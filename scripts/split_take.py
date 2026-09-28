@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """One whole-script voice take -> per-beat wavs and timing.json.
 
-ElevenLabs v3 reads the whole script in one request (hindi-audio-test/eleven_hi.py) so the
+ElevenLabs v3 reads the whole script in one request (scripts/eleven_take.py) so the
 delivery flows line to line. This script takes that single file and produces what
 build_voice.py would have: media/voice/<beat>.wav and media/voice/timing.json in the same
 shape (words relative to their beat's start), so make_specs.py and build_video.py work as is.

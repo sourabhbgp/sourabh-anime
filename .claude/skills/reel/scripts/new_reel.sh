@@ -10,7 +10,7 @@ root=${0:A:h:h:h:h:h}
 skill=${0:A:h:h}
 p=$root/projects/$name
 [ -e $p/video ] && { echo "$p/video already exists"; exit 1; }
-mkdir -p $p/media/runs $p/out $p/cover
+mkdir -p $p/media/runs $p/media/art $p/media/voice $p/out $p/cover
 cd $p
 HYPERFRAMES_SKIP_SKILLS=1 npx --yes hyperframes@0.8.78 init video --non-interactive --example blank >/dev/null
 rm -f video/CLAUDE.md video/AGENTS.md video/index.html
@@ -19,13 +19,18 @@ cp -R $skill/templates/video/. video/
 cat > narration.json <<JSON
 {
   "title": "$name",
-  "engine": "voxcpm2",
-  "tempo": 1.0,
+  "engine": "elevenlabs-whole-take",
+  "voiceNote": "Chinku, Eleven v3: scripts/eleven_take.py then scripts/split_take.py",
   "size": [1080, 1920],
-  "burnCaptions": true,
-  "beats": [
-    {"id": "01-hook", "segments": [{"text": "...", "tone": "...", "pause": 0.2}]}
-  ]
+  "burnCaptions": false,
+  "captionFont": "'Baloo 2'",
+  "fonts": [
+    {"family": "Baloo 2", "src": "assets/fonts/baloo2-devanagari-800.woff2", "weight": 800},
+    {"family": "Baloo 2", "src": "assets/fonts/baloo2-latin-800.woff2", "weight": 800},
+    {"family": "Baloo 2", "src": "assets/fonts/baloo2-devanagari-600.woff2", "weight": 600},
+    {"family": "Baloo 2", "src": "assets/fonts/baloo2-latin-600.woff2", "weight": 600}
+  ],
+  "beats": []
 }
 JSON
 cat > facts.md <<MD

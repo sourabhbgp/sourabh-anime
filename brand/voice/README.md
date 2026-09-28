@@ -2,10 +2,10 @@
 
 **Changed 2026-09-28 (session three): the brand voice is Chinku on ElevenLabs** ("Chinku - Hopeful,
 Calm and Steady", Voice Library, Hindi), model **Eleven v3** with English audio tags per line
-(`[frustrated]`, `[laughs]`...; mapping in `hindi-audio-test/eleven_hi.py`). Sourabh found Aman
+(`[frustrated]`, `[laughs]`...; mapping in `scripts/eleven_take.py`). Sourabh found Aman
 still robotic, picked generation 2 of the first v3 take. He will move to a paid plan before posting
 (free plan is non-commercial and needs "elevenlabs.io" credit). This is his exception to the
-free-tools rule. `eleven_hi.py` runs it by API once `ELEVENLABS_API_KEY` is in `.env` (gitignored);
+free-tools rule. `scripts/eleven_take.py` runs it by API once `ELEVENLABS_API_KEY` is in `.env` (gitignored);
 the first take was made in his browser. Each generation costs about 700 credits per take.
 Starter plan bought 2026-09-28 (commercial use, no credit line). Takes are split into beats with
 `scripts/split_take.py`.

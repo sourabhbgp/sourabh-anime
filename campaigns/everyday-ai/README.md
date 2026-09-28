@@ -43,3 +43,9 @@ performs) before picking.
 
 Nothing posted yet. After each reel: views, watch time, saves, shares, follows, and what we
 learned.
+
+## Reels
+
+| # | Reel | Status | Posted | Results (24 h / 7 d) |
+|---|---|---|---|---|
+| 1 | Fridge ki photo se dinner (`projects/everyday-ai-fridge-dinner-hi/`) | approved 2026-09-28 | not yet | |

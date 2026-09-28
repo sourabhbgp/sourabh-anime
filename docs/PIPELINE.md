@@ -60,3 +60,11 @@ projects/<campaign>-<slug>/
   cover/           cover frame
   out/             rendered MP4s
 ```
+
+## Added in session four (Hindi story reels)
+
+- `scripts/eleven_take.py <script.txt> <out.mp3>`: whole script to one ElevenLabs v3 take (Chinku).
+- `scripts/split_take.py <project> <take.mp3> <script.txt> <beat-id>...`: take to per-beat wavs and
+  `timing.json` (same shape as `build_voice.py`), Whisper Hindi gate per line, pauses capped 0.6 s.
+- `scripts/crop_grid.py <grid.png> <out-dir> <names...>`: cut a ChatGPT 2x2 grid into panels.
+- `build_video.py`: `"fonts"` / `"captionFont"` in narration.json ship woff2 fonts.

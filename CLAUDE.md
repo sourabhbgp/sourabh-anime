@@ -34,8 +34,9 @@ brand) is not this brand.
 - **Nothing private on screen:** no real person's name, number, address, money or health data.
 - **No third-party websites or apps filmed** without consent. Rebuild UI as our own animation.
 - **No em-dashes** anywhere: script, caption, on-screen text.
-- **Plain English** a non-technical viewer follows.
-- Free and open-source tools only. Exception: the voice is ElevenLabs (paid plan, Sourabh's call).
+- **Plain spoken Hindi** (and Hinglish stickers) a non-technical viewer follows.
+- Free and open-source tools only. Exceptions (Sourabh's call): the voice is ElevenLabs (Starter
+  plan), and the art and AI runs use ChatGPT in his Chrome (his account).
 - One batched commit at the end of a session.
 
 ## Where to look
@@ -48,3 +49,4 @@ brand) is not this brand.
 | `docs/PIPELINE.md` | Changing the build scripts |
 | `campaigns/<name>/README.md` | Working on that campaign |
 | `brand/voice/README.md` | The narration voice (Chinku on ElevenLabs v3, Hindi) |
+| `brand/characters/README.md` | The two cartoon characters and how to draw new scenes |

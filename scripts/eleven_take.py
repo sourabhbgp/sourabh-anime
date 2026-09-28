@@ -1,6 +1,7 @@
 """Hindi take on ElevenLabs: the whole script in one request, so the delivery flows line to line.
 
-Usage: python3 eleven_hi.py <script.txt> [model] [voice-name]   ->  <stem>-eleven-<model>.mp3
+Usage: python3 scripts/eleven_take.py <script.txt> <out.mp3> [model] [voice-name]
+Then: .venv-voice/bin/python scripts/split_take.py projects/<reel> <out.mp3> <script.txt> <beat-id>...
 Needs ELEVENLABS_API_KEY in the repo's .env, and the voice added to "My Voices" on elevenlabs.io.
 Models: eleven_v3 (reads [audio tags] for emotion) or eleven_multilingual_v2 (no tags).
 Free plan: non-commercial, credit "elevenlabs.io" when posting.
@@ -8,8 +9,7 @@ Free plan: non-commercial, credit "elevenlabs.io" when posting.
 import json, os, re, sys, urllib.request
 from pathlib import Path
 
-here = Path(__file__).parent
-root = here.parents[2]
+root = Path(__file__).resolve().parent.parent
 for line in (root / ".env").read_text().splitlines():
     if "=" in line and not line.startswith("#"):
         k, v = line.split("=", 1)
@@ -17,8 +17,9 @@ for line in (root / ".env").read_text().splitlines():
 KEY = os.environ["ELEVENLABS_API_KEY"]
 
 script = Path(sys.argv[1])
-model = sys.argv[2] if len(sys.argv) > 2 else "eleven_v3"
-voice_name = sys.argv[3] if len(sys.argv) > 3 else "Chinku"
+out = Path(sys.argv[2])
+model = sys.argv[3] if len(sys.argv) > 3 else "eleven_v3"
+voice_name = sys.argv[4] if len(sys.argv) > 4 else "Chinku"
 
 # Script mood -> v3 audio tag (English tags, v3 reads them in any language).
 TAG = {
@@ -56,6 +57,5 @@ print("characters:", len(text))
 settings = {"stability": 0.5} if model == "eleven_v3" else {"stability": 0.4, "similarity_boost": 0.8, "style": 0.35}
 audio = api(f"/v1/text-to-speech/{voice['voice_id']}?output_format=mp3_44100_128",
             {"text": text, "model_id": model, "language_code": "hi", "voice_settings": settings})
-out = here / f"{script.stem}-eleven-{model}.mp3"
 out.write_bytes(audio)
 print("wrote", out)

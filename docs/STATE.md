@@ -2,20 +2,24 @@
 
 Updated 2026-09-28 (end of session four). **Read this first.**
 
+**Reel one is DONE.** Sourabh watched the final and is satisfied ("the real part is done, we will
+keep improving it"). **Next session: Instagram setup, then post reel one.**
+
 ## What exists
 
-- **Reel one, Hindi, ready for Sourabh's review:** `projects/everyday-ai-fridge-dinner-hi/`
+- **Reel one, Hindi, approved by Sourabh, not yet posted:** `projects/everyday-ai-fridge-dinner-hi/`
   (`out/final.mp4`, 42.6 s; caption `publish.md`; sources `facts.md`). Cartoon story (Mummy and
   Beta), real ChatGPT run, Chinku voice, no subtitles, Hinglish stickers. Fresh-eyes reviews:
   draft 1 and 2 scored 6, draft 3 6.5 (shorter v10 script), then one visual pass (see its
   review notes at the bottom of `publish.md`). Not posted: posting is his action.
-- The English test reel (`projects/everyday-ai-fridge-dinner/`) stays as it was; its
-  `hindi-audio-test/` holds the voice experiments and `eleven_hi.py` (the ElevenLabs recipe).
+- The English test reel (`projects/everyday-ai-fridge-dinner/`) is kept for reference only; its
+  `hindi-audio-test/` holds the voice experiments (Aman/Parler recipe kept on his request).
 - **Characters:** `brand/characters/` (sheet + how to make more scenes consistently).
 - **Voice:** ElevenLabs Chinku, Eleven v3, Starter plan (38,758 credits a month, about 600 to 700 a
   take). Key in `.env` (gitignored, key "instagram-brand", restricted to TTS, voices read,
   alignment, user). `brand/voice/README.md`.
 - **Pipeline additions (session four):**
+  - `scripts/eleven_take.py`: the whole Hindi script to one ElevenLabs take (Chinku, v3 tags).
   - `scripts/split_take.py`: one whole-script ElevenLabs take to per-line beats + `timing.json`
     (Whisper word times, Hindi gate per line, pauses capped at 0.6 s).
   - `scripts/crop_grid.py`: cuts a ChatGPT 2x2 grid image into panels (run with `.venv-parler`,
@@ -58,7 +62,19 @@ Updated 2026-09-28 (end of session four). **Read this first.**
 - The chat engine now lives, restyled light, inside the Hindi reel's scenes; promote a light
   version to `.claude/skills/reel/templates/video/lib/` when reel two reuses it.
 
-## Next
+## Next session: Instagram setup and first post
 
-1. Sourabh reviews `projects/everyday-ai-fridge-dinner-hi/out/final.mp4`, then posts it himself.
-2. Reel two: pick the next everyday AI use, story with the same characters, same pipeline.
+1. **Account:** decide new account vs `@theaceai` (open question 1). Handle, name, bio (Hindi,
+   "roz ek naya AI jugaad"), profile picture (Mummy and Beta from `brand/characters/`), a
+   Creator or Business account for insights. Logging in, creating the account and posting are
+   Sourabh's actions; Claude prepares every text and image and guides him step by step.
+2. **Post reel one:** `projects/everyday-ai-fridge-dinner-hi/out/final.mp4`, cover
+   `cover/cover.png`, caption from `publish.md` (includes the music credit; tick "AI info").
+   Optional before posting: ask the ChatGPT question once by voice so "bol ke poocha" is literal
+   (`publish.md`, review point 2).
+3. After posting: note the date, and check views, watch time and shares after 24 h and 7 days
+   in `campaigns/everyday-ai/README.md`, to judge the campaign.
+4. YouTube Shorts: later, same MP4, once Instagram is running.
+5. If the setup becomes a repeatable process, write it as a skill (`.claude/skills/`).
+
+Then reel two: next everyday AI use, same characters and pipeline (`reel` skill).
