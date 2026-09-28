@@ -17,11 +17,33 @@ Updated 2026-09-28 (session one). **Read this first.**
   `campaigns/everyday-ai/research/fridge-reel.md` (plain fridge-to-recipe tutorials get few
   views; showing the food does better).
 
+## Direction set by Sourabh (2026-09-28, end of session one)
+
+- **Hindi audience.** Reels target Hindi-speaking, non-technical people from his own community
+  (social-media users, not developers). Few quality AI reels exist in Hindi. Tell it as a
+  relatable story (e.g. his mother's daily "aaj kya banau?"), not English-style tips.
+- **Pronunciation is a hard gate.** He rejected the English voice's "paneer". Hindi must sound
+  native, not robotic.
+- **His verdict on reel one:** fine for version one, can be improved.
+- **His verdict on the Hindi test:** audio sounds robotic, and the script reads robotic too
+  (too literal a translation). He will give detailed feedback next session.
+
+## Hindi audio test (session one)
+
+`projects/everyday-ai-fridge-dinner/hindi-audio-test/`: `script-hi.txt` (literal translation of
+reel one), three takes (mp3s are gitignored, still on disk):
+- Edge `hi-IN-SwaraNeural` / `hi-IN-MadhurNeural`: correct pronunciation (Whisper `hi` check),
+  but robotic/newsreader, about 61 s (slow), and a hosted Microsoft service, not open source.
+- VoxCPM2 clone (`vox_hi.py`): unusable, babbles a nonsense phrase mid-take.
+- Not tried yet: AI4Bharat **IndicF5** (open source, Indian-speech trained, clones from a 10 to
+  15 s clip; about 1.5 GB download, needs his OK), Indic Parler-TTS, or **his own recorded voice**
+  (recommended for a personal brand).
+
 ## Open questions (Sourabh's to answer)
 
 1. **Which Instagram account:** new, or existing (`@theaceai` pipeline at
    `/Users/sourabh/Desktop/ace-short-video-pipeline`)?
-2. **Language:** English, Hindi or Hinglish?
+2. **Language:** Hindi (decided). How much English mixed in is still open.
 3. **Face and voice:** faceless with his cloned voice, his own recorded voice, or on camera? The
    current voice is Scrapemill's.
 4. **Look:** brand colours and fonts (placeholders now).
@@ -39,6 +61,8 @@ Updated 2026-09-28 (session one). **Read this first.**
 
 ## Next
 
-1. Sourabh watches `final.mp4` and answers the open questions.
-2. Decide what reel two tests (a different use from the campaign list, or this one with real
-   inputs and his voice).
+1. Take Sourabh's feedback on the Hindi audio and script.
+2. Rewrite the script as natural spoken Hindi storytelling (a person and a moment, not a
+   translation), then test voices: IndicF5 (ask before the download), his own recording.
+3. Pick the Hindi voice, then rebuild the fridge reel in Hindi with the improvements.
+4. Remaining open questions below (account, face/voice, look, chat naming, real inputs).
