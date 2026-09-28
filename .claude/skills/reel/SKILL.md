@@ -65,7 +65,7 @@ The voice is borrowed (`brand/voice/README.md`).
   in `scrapeforge-videos/.claude/skills/tutorial-video/templates/video/lib/console-engine.js`
   shows the camera, cursor and typing ideas), then every reel feeds it a run from `media/runs/`.
 - Other scenes go to parallel agents (`references/scene-agent-brief.md`). Write each
-  `video/specs/<id>.json` from `timing.json` first (duration, words with times relative to the
+  `video/specs/<id>.json` from `timing.json` first (`python3 scripts/make_specs.py projects/<reel>`) (duration, words with times relative to the
   scene start). Split a beat into two scenes with `video/specs/_splits.json`, the second named
   `NNb-`.
 - After a re-voice, retime instead of rebuilding: keep originals in `video/originals/`, then
@@ -86,6 +86,27 @@ npx hyperframes render --quality high --output ../out/final.mp4
 ```
 Fresh-eyes reviewer with no context (`references/review-prompts.md`) on the draft, fix, then the
 pre-publish prompt on the final.
+
+## Learned on reel one (fridge to dinner, 2026-09-28)
+
+- **Chat engine, first version:** `projects/everyday-ai-fridge-dinner/video/lib/chat-engine.js`
+  and `.css` (our own generic chat, "ChatGPT" as plain text title, no logo). HyperFrames
+  sub-compositions cannot load a local script, so it is pasted between `chat-engine BEGIN/END`
+  markers in each chat scene. Promote to `templates/video/lib/` once reel two reuses it.
+- **Give one agent the whole chat sequence**, one the photo scene, one the hook and CTA (so it
+  can pixel-match the loop). Three agents, about 12 to 20 minutes each.
+- **Images:** ChatGPT image generation in Chrome works for stand-in photos. Save with a page
+  `fetch` of the `<img>` src plus an `<a download>` (the page's CSP blocks localhost). Images
+  below the fold stay 0x0 until scrolled into view; fetch the src anyway.
+- **Hindi words in the voice:** a two-word segment like "Paneer bhurji." babbles. Put dish names
+  in one longer line ("Egg fried rice, paneer bhurji, and palak paneer.").
+- **The voice must read the prompt shown**, or a viewer copying from the screen gets a
+  different result from what they heard.
+- **Layout:** captions at y 1300 (band 1290 to 1480), content fills y 230 to 1280. The first
+  draft left the bottom third empty; the review caught it.
+- **Hook:** full-bleed before and after beats a small card. Reviewer: "would not stop" on the
+  card version.
+- Draft render at standard quality: about 1 minute for 35 s.
 
 ## Traps carried over
 

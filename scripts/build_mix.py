@@ -38,7 +38,8 @@ DEFAULT_MUSIC = Path(__file__).parent.parent / "brand/music/wallpaper-kevinmacle
 # music level in dB relative to the voice, and the envelope's timing (seconds)
 # voice loudness per channel: as a stereo mix it reads 3 LU higher, -14, YouTube's reference
 VOICE = -17
-SPEECH, PAUSE, EDGE, DROP = -20, -13, -10, -60
+# reels: music sits closer under the voice than on YouTube (research: 12 to 14 dB under)
+SPEECH, PAUSE, EDGE, DROP = -15, -12, -9, -60
 MIN_PAUSE, ATTACK, LEAD, HOLD, RELEASE, XFADE = 2.0, 0.25, 0.1, 0.3, 0.8, 3
 ENV_RATE = 1000
 

@@ -280,7 +280,7 @@ def main():
         t += d
 
     starts = {b["id"]: b["start"] for b in beats}
-    chapters = [{"title": c["title"], "at": starts[c["at"]]} for c in spec["chapters"]]
+    chapters = [{"title": c["title"], "at": starts[c["at"]]} for c in spec.get("chapters", []) if isinstance(c, dict)]
     (vdir / "timing.json").write_text(json.dumps({"voice": voice, "total": round(t, 3),
                                                    "beats": beats, "chapters": chapters}, indent=1))
     print(f"\nTotal {int(t)//60}:{int(t)%60:02d} ({t:.1f}s). Chapters:")

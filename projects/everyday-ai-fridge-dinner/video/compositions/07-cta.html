@@ -1,0 +1,181 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        .stage { position: absolute; inset: 0; overflow: hidden; font-family: "Inter", sans-serif; color: #EAF0F8; }
+
+        /* LOOP CONTRACT: .bleed, .bleed-img, .shade, .stamp, .stamp-in, .label, .label-in, .gold are byte-identical in 01-hook.html. */
+        .bleed { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+        .bleed-img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 50% 45%; }
+        .bleed-img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+        .shade { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; background: linear-gradient(180deg, rgba(10,16,32,.78) 0%, rgba(10,16,32,.45) 22%, rgba(10,16,32,0) 42%, rgba(10,16,32,0) 62%, rgba(10,16,32,.55) 100%); }
+        .stamp { position: absolute; left: 0; right: 0; top: 318px; display: flex; justify-content: center; }
+        .stamp-in { padding: 14px 48px 22px; border: 9px solid #F2B33D; border-radius: 30px; background: rgba(10,16,32,.72); font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 150px; line-height: 1; letter-spacing: -0.02em; color: #FFFFFF; white-space: nowrap; box-shadow: 0 24px 60px rgba(0,0,0,.5); }
+        .label { position: absolute; left: 0; right: 0; top: 548px; display: flex; justify-content: center; }
+        .label-in { padding: 14px 36px 16px; border-radius: 999px; background: rgba(10,16,32,.82); font-weight: 800; font-size: 54px; line-height: 1; letter-spacing: 0.06em; color: #EAF0F8; white-space: nowrap; box-shadow: 0 12px 30px rgba(0,0,0,.4); }
+        .gold { color: #F2B33D; }
+
+        .disp { font-family: "Montserrat", sans-serif; font-weight: 800; letter-spacing: -0.02em; line-height: 1; }
+        .head { position: absolute; left: 0; right: 0; top: 250px; text-align: center; font-size: 104px; white-space: nowrap; }
+
+        .chat { position: absolute; left: 70px; top: 430px; width: 900px; height: 280px; }
+        .who { position: absolute; left: 0; top: 0; display: flex; align-items: center; gap: 22px; font-size: 46px; font-weight: 600; color: #93A6C4; white-space: nowrap; }
+        .avatar { width: 92px; height: 92px; border-radius: 50%; background: #182241; border: 3px solid #24314F; display: flex; align-items: center; justify-content: center; }
+        .avatar svg { width: 54px; height: 54px; display: block; }
+        .bubble { position: absolute; left: 0; top: 116px; padding: 36px 50px 42px; border-radius: 14px 56px 56px 56px; background: #182241; border: 3px solid #24314F; box-shadow: 0 20px 50px rgba(0,0,0,.45); transform-origin: 0% 0%; }
+        .bubble-text { font-size: 84px; font-weight: 700; line-height: 1; white-space: nowrap; color: #EAF0F8; }
+        .typing { display: flex; gap: 20px; padding: 16px 8px; }
+        .dot { width: 32px; height: 32px; border-radius: 50%; background: #93A6C4; display: block; }
+
+        .plane { position: absolute; left: 390px; top: 770px; width: 300px; height: 300px; border-radius: 50%; background: #F2B33D; display: flex; align-items: center; justify-content: center; box-shadow: 0 30px 80px rgba(242,179,61,.35); }
+        .plane svg { width: 168px; height: 168px; display: block; margin-left: -10px; margin-top: 8px; }
+
+        .pnote { position: absolute; left: 0; right: 0; top: 1150px; display: flex; justify-content: center; align-items: center; gap: 16px; font-size: 40px; font-weight: 600; color: #93A6C4; white-space: nowrap; }
+        .pnote svg { width: 42px; height: 42px; display: block; }
+
+        .follow { position: absolute; left: 150px; top: 290px; width: 780px; height: 196px; }
+        .pill { position: absolute; inset: 0; border-radius: 999px; background: #F2B33D; box-shadow: 0 30px 70px rgba(242,179,61,.3); }
+        .pill2 { position: absolute; inset: 0; border-radius: 999px; background: #182241; border: 5px solid #F2B33D; opacity: 0; }
+        .ptxt { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 24px; font-size: 100px; white-space: nowrap; }
+        .ptxt svg { width: 80px; height: 80px; display: block; }
+        .ptxt1 { color: #0A1020; }
+        .ptxt2 { color: #F2B33D; opacity: 0; font-size: 88px; }
+        .ripple { position: absolute; left: 675px; top: 115px; width: 90px; height: 90px; border-radius: 50%; border: 7px solid #EAF0F8; opacity: 0; }
+        .finger { position: absolute; left: 820px; top: 400px; width: 100px; height: 100px; border-radius: 50%; background: rgba(234,240,248,.85); border: 5px solid #FFFFFF; box-shadow: 0 10px 30px rgba(0,0,0,.4); opacity: 0; }
+
+        .line { position: absolute; left: 0; right: 0; text-align: center; white-space: nowrap; }
+        .line1 { top: 580px; font-size: 136px; }
+        .line2 { top: 736px; font-size: 136px; }
+        .line3 { top: 910px; font-size: 76px; font-weight: 700; color: #93A6C4; }
+        .w { display: inline-block; }
+      </style>
+
+      <div id="07-cta-root" data-composition-id="07-cta" data-width="1080" data-height="1920" style="position:absolute;inset:0">
+        <div class="stage">
+          <div class="head disp" id="07-cta-head">SEND THIS <span class="gold">TO</span></div>
+
+          <div class="chat" id="07-cta-chat">
+            <div class="who" id="07-cta-who">
+              <div class="avatar"><svg viewBox="0 0 24 24" fill="#93A6C4"><circle cx="12" cy="8.5" r="4.2"/><path d="M3.8 21c.8-4.4 4.2-6.6 8.2-6.6s7.4 2.2 8.2 6.6z"/></svg></div>
+              <span>that one person</span>
+            </div>
+            <div class="bubble" id="07-cta-typing"><div class="typing"><span class="dot" id="07-cta-d1"></span><span class="dot" id="07-cta-d2"></span><span class="dot" id="07-cta-d3"></span></div></div>
+            <div class="bubble" id="07-cta-bubble"><div class="bubble-text">what's for dinner?</div></div>
+          </div>
+
+          <div class="plane" id="07-cta-plane">
+            <svg viewBox="0 0 24 24" fill="#0A1020"><path d="M2.5 11.2 21 3.2c.5-.2 1 .3.8.8l-8 18.5c-.2.5-1 .5-1.1-.1l-2-7.6-7.6-2c-.6-.2-.6-.9-.1-1.1z"/></svg>
+          </div>
+
+          <div class="pnote" id="07-cta-pnote">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#F2B33D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h2"/></svg>
+            <span>The exact prompt is in the caption</span>
+          </div>
+
+          <div class="follow" id="07-cta-follow">
+            <div class="pill" id="07-cta-pill"></div>
+            <div class="pill2" id="07-cta-pill2"></div>
+            <div class="ptxt ptxt1 disp" id="07-cta-ptxt1">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#0A1020" stroke-width="3.4" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></svg>
+              <span>FOLLOW</span>
+            </div>
+            <div class="ptxt ptxt2 disp" id="07-cta-ptxt2">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#F2B33D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>
+              <span>FOLLOWING</span>
+            </div>
+            <div class="ripple" id="07-cta-ripple"></div>
+          </div>
+          <div class="finger" id="07-cta-finger"></div>
+
+          <div class="line line1 disp"><span class="w" id="07-cta-w1">1</span> <span class="w" id="07-cta-w2">EVERYDAY</span></div>
+          <div class="line line2 disp gold"><span class="w" id="07-cta-w3">AI</span> <span class="w" id="07-cta-w4">TRICK</span></div>
+          <div class="line line3"><span class="w" id="07-cta-w5">at a time</span></div>
+
+          <div class="bleed" id="07-cta-fridge" style="opacity:0">
+            <div class="bleed-img" id="07-cta-fimg"><img src="assets/img/fridge.jpg" alt="" /></div>
+            <div class="shade"></div>
+          </div>
+          <div class="stamp" id="07-cta-stamp"><div class="stamp-in">1 PHOTO</div></div>
+          <div class="label" id="07-cta-label"><div class="label-in">MY <span class="gold">FRIDGE</span></div></div>
+        </div>
+      </div>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const P = (n) => document.querySelector('[id="07-cta-' + n + '"]');
+          const tl = gsap.timeline({ paused: true });
+
+          // ---------- A: send this to (0 to 3.2), frame 0 already full ----------
+          tl.fromTo(P("head"), { scale: 1.06, opacity: 0.9 }, { scale: 1, opacity: 1, duration: 0.1, ease: "power2.out" }, 0);
+          tl.to(P("head"), { y: -10, scale: 1.02, duration: 2.94, ease: "none" }, 0.1);
+
+          // plane already in place, rocking
+          tl.fromTo(P("plane"), { y: 30, rotation: 4, scale: 0.94 }, { y: 0, rotation: -8, scale: 1, duration: 0.5, ease: "power3.out" }, 0);
+          tl.fromTo(P("plane"), { y: 0 }, { y: -22, duration: 0.53, ease: "sine.inOut", yoyo: true, repeat: 3, immediateRender: false }, 0.5);
+
+          // chat: sender already there, typing dots, then the message
+          tl.fromTo(P("who"), { x: -20 }, { x: 0, duration: 0.5, ease: "power3.out" }, 0);
+          tl.fromTo(P("typing"), { scale: 0.5, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(1.6)" }, 0.3);
+          ["d1", "d2", "d3"].forEach(function (d, i) {
+            tl.fromTo(P(d), { y: 0 }, { y: -16, duration: 0.17, ease: "sine.inOut", yoyo: true, repeat: 3 }, 0.6 + i * 0.1);
+          });
+          tl.to(P("typing"), { scale: 0.6, opacity: 0, duration: 0.15, ease: "power2.in" }, 1.6);
+          tl.fromTo(P("bubble"), { scale: 0.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.42, ease: "back.out(1.5)" }, 1.72);
+          tl.to(P("chat"), { y: -12, duration: 0.9, ease: "none" }, 1.85);
+
+          // small secondary note
+          tl.fromTo(P("pnote"), { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "power3.out" }, 1.0);
+          tl.to(P("pnote"), { y: -8, duration: 3.69, ease: "none" }, 1.45);
+
+          // plane grabs the message and flies off
+          tl.to(P("plane"), { x: 60, y: -260, rotation: -22, scale: 0.8, duration: 0.12, ease: "power2.out" }, 2.94);
+          tl.to(P("plane"), { x: 760, y: -1000, rotation: -30, scale: 0.5, duration: 0.34, ease: "power2.in" }, 3.06);
+          tl.to(P("chat"), { x: 700, y: -560, scale: 0.25, rotation: -12, opacity: 0, duration: 0.34, ease: "power2.in" }, 3.04);
+          tl.to(P("head"), { y: -60, opacity: 0, duration: 0.24, ease: "power2.in" }, 3.04);
+
+          // ---------- B: follow (3.2 to 5.1) ----------
+          tl.fromTo(P("follow"), { y: 60, scale: 0.7, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.4, ease: "back.out(1.5)" }, 3.22);
+          tl.fromTo(P("finger"), { x: 120, y: 160, opacity: 0, scale: 1.2 }, { x: 0, y: 0, opacity: 1, scale: 1, duration: 0.25, ease: "power3.out" }, 3.4);
+          tl.to(P("finger"), { scale: 0.8, duration: 0.08, ease: "power2.in" }, 3.62);
+          tl.to(P("follow"), { scale: 0.93, duration: 0.08, ease: "power2.in" }, 3.62);
+          tl.to(P("follow"), { scale: 1, duration: 0.3, ease: "back.out(2)" }, 3.7);
+          tl.to(P("finger"), { scale: 1, x: 60, y: 90, opacity: 0, duration: 0.3, ease: "power2.in" }, 3.72);
+          tl.set(P("ripple"), { opacity: 0 }, 0);
+          tl.fromTo(P("ripple"), { scale: 0.4, opacity: 0.9 }, { scale: 4, opacity: 0, duration: 0.55, ease: "power2.out", immediateRender: false }, 3.7);
+          tl.to(P("pill"), { opacity: 0, duration: 0.2, ease: "none" }, 3.72);
+          tl.to(P("pill2"), { opacity: 1, duration: 0.2, ease: "none" }, 3.72);
+          tl.to(P("ptxt1"), { opacity: 0, y: -20, duration: 0.18, ease: "power2.in" }, 3.72);
+          tl.fromTo(P("ptxt2"), { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 3.8);
+          tl.to(P("follow"), { y: -10, duration: 1.16, ease: "none" }, 4.0);
+
+          // "1 everyday AI trick at a time", each word just before it is said
+          const pop = function (n, t) {
+            tl.fromTo(P(n), { y: 50, scale: 0.8, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.36, ease: "back.out(1.5)" }, t);
+          };
+          pop("w1", 3.78); pop("w2", 3.98); pop("w3", 4.36); pop("w4", 4.72); pop("w5", 4.86);
+
+          // ---------- C: exit, fridge returns as the 01-hook frame 0 ----------
+          tl.to([P("follow"), P("w1"), P("w2"), P("w3"), P("w4"), P("w5")], { y: -50, opacity: 0, duration: 0.24, ease: "power2.in", stagger: 0.02 }, 5.16);
+          tl.to(P("pnote"), { y: 40, opacity: 0, duration: 0.22, ease: "power2.in" }, 5.14);
+
+          // 01-hook frame 0: fimg scale 1.06; stamp rotation -4 scale 1 y 0; label y 0 opacity 1.
+          // Each arrives short of it and drifts into it at 01's own rate, so the loop cut is seamless.
+          tl.set(P("fridge"), { opacity: 1 }, 5.28);
+          tl.fromTo(P("fridge"), { y: 1920 }, { y: 0, duration: 0.36, ease: "expo.out" }, 5.28);
+          tl.fromTo(P("fimg"), { scale: 1.0388 }, { scale: 1.06, duration: 0.76, ease: "none" }, 5.28);
+          tl.fromTo(P("stamp"), { y: 0, rotation: -12, scale: 1.8, opacity: 0 }, { y: 0, rotation: -4.26, scale: 0.9922, opacity: 1, duration: 0.2, ease: "expo.out" }, 5.5);
+          tl.to(P("stamp"), { y: 0, rotation: -4, scale: 1, duration: 0.34, ease: "none" }, 5.7);
+          tl.fromTo(P("label"), { y: 40, opacity: 0 }, { y: 2.8, opacity: 1, duration: 0.18, ease: "power3.out" }, 5.62);
+          tl.to(P("label"), { y: 0, duration: 0.24, ease: "none" }, 5.8);
+
+          window.__timelines["07-cta"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

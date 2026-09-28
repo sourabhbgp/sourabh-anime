@@ -15,6 +15,7 @@ are hand-built motion graphics, one per beat. Nothing is screen-recorded.
 | Step | Command | Reads | Writes |
 |---|---|---|---|
 | voice | `.venv-voice/bin/python scripts/build_voice.py projects/<r>` | `narration.json` | `media/voice/<beat>.wav`, `timing.json` |
+| specs | `python3 scripts/make_specs.py projects/<r>` | `timing.json`, `_splits.json` | `video/specs/<scene>.json` (duration, word times) |
 | retime | `python3 scripts/retime_scene.py projects/<r>/video <ids>` after a re-voice | `video/originals/`, new specs | scenes and sfx remapped word by word |
 | sfx | `node scripts/collect_sfx.mjs projects/<r>/video > projects/<r>/video/assets/sfx-cues.json` | `compositions/*.sfx.json` | cue map |
 | mix | `python3 scripts/build_mix.py projects/<r>` | voice, cues, `brand/music/` | `video/assets/audio/mix.wav` (about -14 LUFS) |

@@ -18,8 +18,8 @@ time window.**
   - top, y 0 to 220: account name, "Reels" header
   - bottom, y 1500 to 1920: caption text, audio line, username
   - right, x 940 to 1080, y 900 to 1500: like, comment, share buttons
-- **Caption band, y 1170 to 1340:** host captions. Keep scene text out of it.
-- **Main content lives in x 70 to 930, y 240 to 1150.** The grid cover (the part shown in the
+- **Caption band, y 1290 to 1480:** host captions (`captionTop` 1300, 68px). Keep scene text out of it.
+- **Main content lives in x 60 to 960, y 230 to 1280.** Fill it: empty dark space above the caption band is wasted on a phone. The grid cover (the part shown in the
   profile grid, a centred 3:4 or 1:1 crop) should read on its own: put the hook's key visual
   in the middle.
 

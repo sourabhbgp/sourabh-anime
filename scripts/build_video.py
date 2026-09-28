@@ -11,7 +11,7 @@ word-by-word captions, and the one mixed audio track.
 
 Canvas: "size": [w, h] in narration.json, default [1080, 1920] (9:16 reel).
 Options in narration.json: "burnCaptions" (default true: reels are watched
-muted), "captionTop" (px, default 1180), "chapters" labels (default off),
+muted), "captionTop" (px, default 1300), "chapters" labels (default off),
 "progressBar" (default off).
 
 Carried over from the Scrapemill tutorial pipeline (scrapeforge-videos), where
@@ -76,7 +76,7 @@ html, body { width: {W}px; height: {H}px; overflow: hidden; background: #0A1020;
   radial-gradient(700px 700px at 10% 105%, rgba(242,179,61,.06), transparent 70%),
   radial-gradient(600px 800px at 100% 40%, rgba(80,120,255,.05), transparent 70%); }
 .cap { position: absolute; left: 0; right: 0; top: {CAP}px; display: flex; justify-content: center; }
-.cap span.l { display: inline-block; max-width: {CAPW}px; text-align: center; font: 800 58px/1.2 Montserrat, Inter, sans-serif;
+.cap span.l { display: inline-block; max-width: {CAPW}px; text-align: center; font: 800 68px/1.18 Montserrat, Inter, sans-serif;
   padding: 12px 26px; border-radius: 18px; background: rgba(10,16,32,.66); }
 .cap .w { color: rgba(234,240,248,.45); }
 .chap { position: absolute; left: 70px; top: 230px; display: flex; align-items: center; gap: 14px;
@@ -97,7 +97,7 @@ def build_host(project, v, timing, splits):
     spec = json.loads((project / "narration.json").read_text())
     W, H = size(project)
     css = (HOST_CSS.replace("{W}", str(W)).replace("{H}", str(H))
-           .replace("{CAP}", str(spec.get("captionTop", 1180))).replace("{CAPW}", str(W - 180)))
+           .replace("{CAP}", str(spec.get("captionTop", 1300))).replace("{CAPW}", str(W - 180)))
     body, tl = [], []
     body.append(f'<div id="bg" class="clip" data-start="0" data-duration="{total}" data-track-index="0"></div>')
     body.append(f'<div id="grain" class="clip" data-start="0" data-duration="{total}" data-track-index="1"></div>')

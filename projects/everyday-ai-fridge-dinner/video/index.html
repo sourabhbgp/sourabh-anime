@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>Your fridge photo becomes tonight&#x27;s dinner</title>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0A1020; }
+#root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: Inter, sans-serif; }
+#bg { position: absolute; inset: 0; background: radial-gradient(1100px 1300px at 50% -10%, #18244A 0%, #0A1020 62%); }
+#grain { position: absolute; inset: 0; opacity: .5; background:
+  radial-gradient(700px 700px at 10% 105%, rgba(242,179,61,.06), transparent 70%),
+  radial-gradient(600px 800px at 100% 40%, rgba(80,120,255,.05), transparent 70%); }
+.cap { position: absolute; left: 0; right: 0; top: 1300px; display: flex; justify-content: center; }
+.cap span.l { display: inline-block; max-width: 900px; text-align: center; font: 800 68px/1.18 Montserrat, Inter, sans-serif;
+  padding: 12px 26px; border-radius: 18px; background: rgba(10,16,32,.66); }
+.cap .w { color: rgba(234,240,248,.45); }
+.chap { position: absolute; left: 70px; top: 230px; display: flex; align-items: center; gap: 14px;
+  font: 600 30px/1 Inter, sans-serif; color: #93A6C4; letter-spacing: .02em; }
+.chap i { display: block; width: 11px; height: 11px; border-radius: 50%; background: #F2B33D; }
+#prog { position: absolute; left: 0; bottom: 0; width: 1080px; height: 6px; background: #F2B33D; transform-origin: 0 50%; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="36.384" data-width="1080" data-height="1920">
+<div id="bg" class="clip" data-start="0" data-duration="36.384" data-track-index="0"></div>
+<div id="grain" class="clip" data-start="0" data-duration="36.384" data-track-index="1"></div>
+<div id="sc-01-hook" data-composition-id="01-hook" data-composition-src="compositions/01-hook.html" data-start="0.0" data-duration="3.152" data-track-index="2" data-width="1080" data-height="1920"></div>
+<div id="sc-02-snap" data-composition-id="02-snap" data-composition-src="compositions/02-snap.html" data-start="3.152" data-duration="3.637" data-track-index="2" data-width="1080" data-height="1920"></div>
+<div id="sc-03-prompt" data-composition-id="03-prompt" data-composition-src="compositions/03-prompt.html" data-start="6.789" data-duration="7.649" data-track-index="2" data-width="1080" data-height="1920"></div>
+<div id="sc-04-scan" data-composition-id="04-scan" data-composition-src="compositions/04-scan.html" data-start="14.438" data-duration="5.15" data-track-index="2" data-width="1080" data-height="1920"></div>
+<div id="sc-05-options" data-composition-id="05-options" data-composition-src="compositions/05-options.html" data-start="19.588" data-duration="4.93" data-track-index="2" data-width="1080" data-height="1920"></div>
+<div id="sc-06-pick" data-composition-id="06-pick" data-composition-src="compositions/06-pick.html" data-start="24.518" data-duration="5.825" data-track-index="2" data-width="1080" data-height="1920"></div>
+<div id="sc-07-cta" data-composition-id="07-cta" data-composition-src="compositions/07-cta.html" data-start="30.343" data-duration="6.041" data-track-index="2" data-width="1080" data-height="1920"></div>
+<div id="cap0" class="clip cap" data-start="-0.05" data-duration="0.86" data-track-index="4"><span class="l"><span class="w" id="cw1">This</span> <span class="w" id="cw2">photo</span> <span class="w" id="cw3">of</span> <span class="w" id="cw4">my</span></span></div>
+<div id="cap1" class="clip cap" data-start="0.83" data-duration="1.6" data-track-index="4"><span class="l"><span class="w" id="cw5">fridge</span> <span class="w" id="cw6">just</span> <span class="w" id="cw7">became</span> <span class="w" id="cw8">tonight&#x27;s</span></span></div>
+<div id="cap2" class="clip cap" data-start="2.45" data-duration="0.6" data-track-index="4"><span class="l"><span class="w" id="cw9">dinner.</span></span></div>
+<div id="cap3" class="clip cap" data-start="3.102" data-duration="1.46" data-track-index="4"><span class="l"><span class="w" id="cw10">Open</span> <span class="w" id="cw11">ChatGPT,</span> <span class="w" id="cw12">tap</span> <span class="w" id="cw13">the</span></span></div>
+<div id="cap4" class="clip cap" data-start="4.582" data-duration="0.901" data-track-index="4"><span class="l"><span class="w" id="cw14">plus,</span> <span class="w" id="cw15">and</span> <span class="w" id="cw16">send</span> <span class="w" id="cw17">a</span></span></div>
+<div id="cap5" class="clip cap" data-start="5.503" data-duration="1.14" data-track-index="4"><span class="l"><span class="w" id="cw18">photo</span> <span class="w" id="cw19">of</span> <span class="w" id="cw20">your</span> <span class="w" id="cw21">fridge.</span></span></div>
+<div id="cap6" class="clip cap" data-start="6.739" data-duration="1.005" data-track-index="4"><span class="l"><span class="w" id="cw22">Then</span> <span class="w" id="cw23">type</span> <span class="w" id="cw24">this.</span></span></div>
+<div id="cap7" class="clip cap" data-start="7.764" data-duration="0.64" data-track-index="4"><span class="l"><span class="w" id="cw25">What</span> <span class="w" id="cw26">can</span> <span class="w" id="cw27">I</span> <span class="w" id="cw28">make</span></span></div>
+<div id="cap8" class="clip cap" data-start="8.424" data-duration="0.96" data-track-index="4"><span class="l"><span class="w" id="cw29">for</span> <span class="w" id="cw30">dinner</span> <span class="w" id="cw31">in</span> <span class="w" id="cw32">under</span></span></div>
+<div id="cap9" class="clip cap" data-start="9.404" data-duration="0.936" data-track-index="4"><span class="l"><span class="w" id="cw33">thirty</span> <span class="w" id="cw34">minutes?</span></span></div>
+<div id="cap10" class="clip cap" data-start="10.36" data-duration="0.86" data-track-index="4"><span class="l"><span class="w" id="cw35">Only</span> <span class="w" id="cw36">use</span> <span class="w" id="cw37">what</span> <span class="w" id="cw38">you</span></span></div>
+<div id="cap11" class="clip cap" data-start="11.24" data-duration="1.24" data-track-index="4"><span class="l"><span class="w" id="cw39">can</span> <span class="w" id="cw40">see,</span> <span class="w" id="cw41">plus</span> <span class="w" id="cw42">basic</span></span></div>
+<div id="cap12" class="clip cap" data-start="12.5" data-duration="1.041" data-track-index="4"><span class="l"><span class="w" id="cw43">spices.</span> <span class="w" id="cw44">Give</span> <span class="w" id="cw45">me</span> <span class="w" id="cw46">three</span></span></div>
+<div id="cap13" class="clip cap" data-start="13.561" data-duration="0.66" data-track-index="4"><span class="l"><span class="w" id="cw47">options.</span></span></div>
+<div id="cap14" class="clip cap" data-start="14.388" data-duration="1.402" data-track-index="4"><span class="l"><span class="w" id="cw48">It</span> <span class="w" id="cw49">reads</span> <span class="w" id="cw50">every</span> <span class="w" id="cw51">shelf.</span></span></div>
+<div id="cap15" class="clip cap" data-start="15.81" data-duration="2.184" data-track-index="4"><span class="l"><span class="w" id="cw52">Eggs,</span> <span class="w" id="cw53">paneer,</span> <span class="w" id="cw54">rice,</span> <span class="w" id="cw55">spinach,</span></span></div>
+<div id="cap16" class="clip cap" data-start="18.014" data-duration="0.8" data-track-index="4"><span class="l"><span class="w" id="cw56">even</span> <span class="w" id="cw57">the</span> <span class="w" id="cw58">carrots</span> <span class="w" id="cw59">in</span></span></div>
+<div id="cap17" class="clip cap" data-start="18.834" data-duration="0.684" data-track-index="4"><span class="l"><span class="w" id="cw60">the</span> <span class="w" id="cw61">drawer.</span></span></div>
+<div id="cap18" class="clip cap" data-start="19.538" data-duration="0.7" data-track-index="4"><span class="l"><span class="w" id="cw62">And</span> <span class="w" id="cw63">gives</span> <span class="w" id="cw64">you</span> <span class="w" id="cw65">three</span></span></div>
+<div id="cap19" class="clip cap" data-start="20.258" data-duration="1.925" data-track-index="4"><span class="l"><span class="w" id="cw66">dinners.</span> <span class="w" id="cw67">Egg</span> <span class="w" id="cw68">fried</span> <span class="w" id="cw69">rice,</span></span></div>
+<div id="cap20" class="clip cap" data-start="22.203" data-duration="1.54" data-track-index="4"><span class="l"><span class="w" id="cw70">paneer</span> <span class="w" id="cw71">bhurji,</span> <span class="w" id="cw72">and</span> <span class="w" id="cw73">palak</span></span></div>
+<div id="cap21" class="clip cap" data-start="23.763" data-duration="0.78" data-track-index="4"><span class="l"><span class="w" id="cw74">paneer.</span></span></div>
+<div id="cap22" class="clip cap" data-start="24.668" data-duration="1.1" data-track-index="4"><span class="l"><span class="w" id="cw75">ChatGPT&#x27;s</span> <span class="w" id="cw76">pick?</span></span></div>
+<div id="cap23" class="clip cap" data-start="25.788" data-duration="1.117" data-track-index="4"><span class="l"><span class="w" id="cw77">The</span> <span class="w" id="cw78">paneer</span> <span class="w" id="cw79">bowl,</span> <span class="w" id="cw80">because</span></span></div>
+<div id="cap24" class="clip cap" data-start="26.925" data-duration="0.88" data-track-index="4"><span class="l"><span class="w" id="cw81">the</span> <span class="w" id="cw82">rice</span> <span class="w" id="cw83">is</span> <span class="w" id="cw84">already</span></span></div>
+<div id="cap25" class="clip cap" data-start="27.825" data-duration="1.261" data-track-index="4"><span class="l"><span class="w" id="cw85">cooked.</span> <span class="w" id="cw86">Dinner</span> <span class="w" id="cw87">in</span> <span class="w" id="cw88">about</span></span></div>
+<div id="cap26" class="clip cap" data-start="29.106" data-duration="1.0" data-track-index="4"><span class="l"><span class="w" id="cw89">twenty</span> <span class="w" id="cw90">minutes.</span></span></div>
+<div id="cap27" class="clip cap" data-start="30.293" data-duration="1.08" data-track-index="4"><span class="l"><span class="w" id="cw91">Send</span> <span class="w" id="cw92">this</span> <span class="w" id="cw93">to</span> <span class="w" id="cw94">whoever</span></span></div>
+<div id="cap28" class="clip cap" data-start="31.393" data-duration="1.58" data-track-index="4"><span class="l"><span class="w" id="cw95">always</span> <span class="w" id="cw96">asks</span> <span class="w" id="cw97">what&#x27;s</span> <span class="w" id="cw98">for</span></span></div>
+<div id="cap29" class="clip cap" data-start="32.993" data-duration="1.217" data-track-index="4"><span class="l"><span class="w" id="cw99">dinner.</span> <span class="w" id="cw100">And</span> <span class="w" id="cw101">follow</span> <span class="w" id="cw102">for</span></span></div>
+<div id="cap30" class="clip cap" data-start="34.23" data-duration="1.14" data-track-index="4"><span class="l"><span class="w" id="cw103">one</span> <span class="w" id="cw104">everyday</span> <span class="w" id="cw105">AI</span> <span class="w" id="cw106">trick</span></span></div>
+<div id="cap31" class="clip cap" data-start="35.39" data-duration="0.8" data-track-index="4"><span class="l"><span class="w" id="cw107">at</span> <span class="w" id="cw108">a</span> <span class="w" id="cw109">time.</span></span></div>
+<audio id="mix" src="assets/audio/mix.wav" data-start="0" data-duration="36.384" data-track-index="20" data-volume="1"></audio>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.to("#cw1", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 0.0);
+tl.to("#cw2", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 0.18);
+tl.to("#cw3", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 0.48);
+tl.to("#cw4", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 0.7);
+tl.to("#cw5", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 0.88);
+tl.to("#cw6", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 1.2);
+tl.to("#cw7", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 1.68);
+tl.to("#cw8", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 1.96);
+tl.to("#cw9", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 2.5);
+tl.to("#cw10", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 3.152);
+tl.to("#cw11", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 3.607);
+tl.to("#cw12", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 4.312);
+tl.to("#cw13", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 4.472);
+tl.to("#cw14", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 4.632);
+tl.to("#cw15", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 5.113);
+tl.to("#cw16", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 5.213);
+tl.to("#cw17", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 5.433);
+tl.to("#cw18", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 5.553);
+tl.to("#cw19", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 5.753);
+tl.to("#cw20", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 5.993);
+tl.to("#cw21", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 6.113);
+tl.to("#cw22", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 6.789);
+tl.to("#cw23", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 6.989);
+tl.to("#cw24", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 7.229);
+tl.to("#cw25", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 7.814);
+tl.to("#cw26", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 8.014);
+tl.to("#cw27", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 8.214);
+tl.to("#cw28", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 8.314);
+tl.to("#cw29", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 8.474);
+tl.to("#cw30", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 8.654);
+tl.to("#cw31", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 8.894);
+tl.to("#cw32", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 9.194);
+tl.to("#cw33", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 9.454);
+tl.to("#cw34", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 9.774);
+tl.to("#cw35", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 10.41);
+tl.to("#cw36", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 10.67);
+tl.to("#cw37", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 10.93);
+tl.to("#cw38", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 11.15);
+tl.to("#cw39", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 11.29);
+tl.to("#cw40", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 11.45);
+tl.to("#cw41", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 11.97);
+tl.to("#cw42", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 12.21);
+tl.to("#cw43", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 12.55);
+tl.to("#cw44", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 13.231);
+tl.to("#cw45", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 13.371);
+tl.to("#cw46", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 13.471);
+tl.to("#cw47", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 13.611);
+tl.to("#cw48", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 14.438);
+tl.to("#cw49", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 14.538);
+tl.to("#cw50", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 14.858);
+tl.to("#cw51", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 15.358);
+tl.to("#cw52", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 15.86);
+tl.to("#cw53", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 16.36);
+tl.to("#cw54", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 17.0);
+tl.to("#cw55", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 17.5);
+tl.to("#cw56", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 18.064);
+tl.to("#cw57", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 18.264);
+tl.to("#cw58", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 18.444);
+tl.to("#cw59", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 18.704);
+tl.to("#cw60", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 18.884);
+tl.to("#cw61", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 18.964);
+tl.to("#cw62", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 19.588);
+tl.to("#cw63", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 19.688);
+tl.to("#cw64", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 19.908);
+tl.to("#cw65", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 20.068);
+tl.to("#cw66", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 20.308);
+tl.to("#cw67", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 21.073);
+tl.to("#cw68", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 21.233);
+tl.to("#cw69", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 21.533);
+tl.to("#cw70", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 22.253);
+tl.to("#cw71", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 22.773);
+tl.to("#cw72", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 23.073);
+tl.to("#cw73", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 23.413);
+tl.to("#cw74", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 23.813);
+tl.to("#cw75", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 24.718);
+tl.to("#cw76", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 25.318);
+tl.to("#cw77", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 25.838);
+tl.to("#cw78", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 25.998);
+tl.to("#cw79", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 26.398);
+tl.to("#cw80", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 26.775);
+tl.to("#cw81", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 26.975);
+tl.to("#cw82", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 27.155);
+tl.to("#cw83", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 27.355);
+tl.to("#cw84", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 27.555);
+tl.to("#cw85", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 27.875);
+tl.to("#cw86", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 28.456);
+tl.to("#cw87", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 28.716);
+tl.to("#cw88", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 28.956);
+tl.to("#cw89", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 29.156);
+tl.to("#cw90", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 29.496);
+tl.to("#cw91", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 30.343);
+tl.to("#cw92", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 30.623);
+tl.to("#cw93", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 30.923);
+tl.to("#cw94", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 31.143);
+tl.to("#cw95", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 31.443);
+tl.to("#cw96", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 31.963);
+tl.to("#cw97", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 32.403);
+tl.to("#cw98", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 32.903);
+tl.to("#cw99", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 33.043);
+tl.to("#cw100", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 33.6);
+tl.to("#cw101", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 33.72);
+tl.to("#cw102", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 34.04);
+tl.to("#cw103", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 34.28);
+tl.to("#cw104", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 34.48);
+tl.to("#cw105", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 34.86);
+tl.to("#cw106", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 35.22);
+tl.to("#cw107", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 35.44);
+tl.to("#cw108", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 35.56);
+tl.to("#cw109", {color: "#FFFFFF", duration: 0.12, ease: "none"}, 35.64);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

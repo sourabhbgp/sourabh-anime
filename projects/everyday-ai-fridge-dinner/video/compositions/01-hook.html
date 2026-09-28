@@ -1,0 +1,101 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        .stage { position: absolute; inset: 0; overflow: hidden; font-family: "Inter", sans-serif; color: #EAF0F8; }
+
+        /* LOOP CONTRACT: .bleed, .bleed-img, .shade, .stamp, .stamp-in, .label, .label-in, .gold are byte-identical in 07-cta.html. */
+        .bleed { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+        .bleed-img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 50% 45%; }
+        .bleed-img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+        .shade { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; background: linear-gradient(180deg, rgba(10,16,32,.78) 0%, rgba(10,16,32,.45) 22%, rgba(10,16,32,0) 42%, rgba(10,16,32,0) 62%, rgba(10,16,32,.55) 100%); }
+        .stamp { position: absolute; left: 0; right: 0; top: 318px; display: flex; justify-content: center; }
+        .stamp-in { padding: 14px 48px 22px; border: 9px solid #F2B33D; border-radius: 30px; background: rgba(10,16,32,.72); font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 150px; line-height: 1; letter-spacing: -0.02em; color: #FFFFFF; white-space: nowrap; box-shadow: 0 24px 60px rgba(0,0,0,.5); }
+        .label { position: absolute; left: 0; right: 0; top: 548px; display: flex; justify-content: center; }
+        .label-in { padding: 14px 36px 16px; border-radius: 999px; background: rgba(10,16,32,.82); font-weight: 800; font-size: 54px; line-height: 1; letter-spacing: 0.06em; color: #EAF0F8; white-space: nowrap; box-shadow: 0 12px 30px rgba(0,0,0,.4); }
+        .gold { color: #F2B33D; }
+
+        .scanwrap { position: absolute; left: 0; right: 0; top: 0; height: 0; opacity: 0; }
+        .scanband { position: absolute; left: 0; right: 0; top: -220px; height: 220px; background: linear-gradient(180deg, rgba(242,179,61,0) 0%, rgba(242,179,61,.38) 100%); }
+        .scanline { position: absolute; left: 0; right: 0; top: -6px; height: 12px; background: #F2B33D; box-shadow: 0 0 34px 10px rgba(242,179,61,.75); }
+        .flash { position: absolute; inset: 0; background: #FFF6E0; opacity: 0; }
+        .arrow { position: absolute; left: 490px; top: 352px; width: 100px; height: 84px; opacity: 0; }
+        .arrow svg { width: 100px; height: 84px; display: block; }
+        .big { position: absolute; left: 0; right: 0; text-align: center; font-family: "Montserrat", sans-serif; font-weight: 800; letter-spacing: -0.02em; line-height: 1; white-space: nowrap; text-shadow: 0 8px 36px rgba(0,0,0,.65); }
+        .t1 { top: 448px; font-size: 124px; color: #FFFFFF; }
+        .t2 { top: 580px; font-size: 176px; color: #F2B33D; }
+      </style>
+
+      <div id="01-hook-root" data-composition-id="01-hook" data-width="1080" data-height="1920" style="position:absolute;inset:0">
+        <div class="stage">
+          <div class="bleed" id="01-hook-fridge">
+            <div class="bleed-img" id="01-hook-fimg"><img src="assets/img/fridge.jpg" alt="" /></div>
+          </div>
+
+          <div class="bleed" id="01-hook-bwipe">
+            <div class="bleed" id="01-hook-binner">
+              <div class="bleed-img" id="01-hook-bimg"><img src="assets/img/bhurji-bowl.jpg" alt="" /></div>
+            </div>
+          </div>
+
+          <div class="shade"></div>
+          <div class="flash" id="01-hook-flash"></div>
+          <div class="scanwrap" id="01-hook-scan"><div class="scanband"></div><div class="scanline"></div></div>
+
+          <div class="stamp" id="01-hook-stamp"><div class="stamp-in">1 PHOTO</div></div>
+          <div class="label" id="01-hook-label"><div class="label-in">MY <span class="gold">FRIDGE</span></div></div>
+
+          <div class="arrow" id="01-hook-arrow">
+            <svg viewBox="0 0 100 84" fill="none" stroke="#F2B33D" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path d="M50 6v62M20 44l30 30 30-30"/></svg>
+          </div>
+          <div class="big t1" id="01-hook-t1">TONIGHT'S</div>
+          <div class="big t2" id="01-hook-t2">DINNER</div>
+        </div>
+      </div>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const P = (n) => document.querySelector('[id="01-hook-' + n + '"]');
+          const tl = gsap.timeline({ paused: true });
+
+          // Frame 0 state (LOOP CONTRACT, mirrored by the end of 07-cta):
+          // fimg scale 1.06; stamp rotation -4 scale 1 y 0; label y 0 opacity 1.
+          // Rates: fimg +0.0286 scale/s; stamp +0.0231 scale/s, +0.77 deg/s; label -11.8 px/s.
+          tl.fromTo(P("fimg"), { scale: 1.06 }, { scale: 1.10, duration: 1.4, ease: "none" }, 0);
+          tl.fromTo(P("stamp"), { y: 0, rotation: -4, scale: 1 }, { y: 0, rotation: -3, scale: 1.03, duration: 1.3, ease: "none" }, 0);
+          tl.fromTo(P("label"), { y: 0, opacity: 1 }, { y: -10, duration: 0.85, ease: "none" }, 0);
+          tl.to(P("label"), { y: -40, opacity: 0, duration: 0.2, ease: "power2.in" }, 0.85);
+
+          // Gold scan line sweeps down and wipes the fridge into the dinner
+          tl.fromTo(P("scan"), { opacity: 0 }, { opacity: 1, duration: 0.06, ease: "none" }, 0.62);
+          tl.fromTo(P("scan"), { y: 0 }, { y: 1920, duration: 0.62, ease: "power2.inOut" }, 0.66);
+          tl.fromTo(P("bwipe"), { y: -1920 }, { y: 0, duration: 0.62, ease: "power2.inOut" }, 0.66);
+          tl.fromTo(P("binner"), { y: 1920 }, { y: 0, duration: 0.62, ease: "power2.inOut" }, 0.66);
+          tl.to(P("scan"), { opacity: 0, duration: 0.08, ease: "none" }, 1.26);
+          tl.fromTo(P("bimg"), { scale: 1.22, y: 90 }, { scale: 1.15, y: 90, duration: 0.8, ease: "power2.out" }, 0.66);
+          tl.to(P("bimg"), { scale: 1.1, y: 70, duration: 1.68, ease: "none" }, 1.46);
+          tl.fromTo(P("flash"), { opacity: 0.4 }, { opacity: 0, duration: 0.4, ease: "power2.out", immediateRender: false }, 1.26);
+
+          // "1 PHOTO" shrinks to a chip at the top, arrow points down to the dinner
+          tl.to(P("stamp"), { y: -118, rotation: 0, scale: 0.5, duration: 0.32, ease: "power3.inOut" }, 1.32);
+          tl.to(P("stamp"), { y: -124, scale: 0.52, duration: 1.48, ease: "none" }, 1.64);
+          tl.fromTo(P("arrow"), { y: -30, opacity: 0, scale: 0.5 }, { y: 0, opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.8)" }, 1.5);
+          tl.to(P("arrow"), { y: 10, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 1 }, 1.9);
+
+          // TONIGHT'S DINNER slams in
+          tl.fromTo(P("t1"), { scale: 1.8, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.28, ease: "expo.out" }, 1.62);
+          tl.fromTo(P("t2"), { scale: 1.8, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.28, ease: "expo.out" }, 1.78);
+          tl.to(P("t1"), { scale: 1.03, y: -6, duration: 1.24, ease: "none" }, 1.9);
+          tl.to(P("t2"), { scale: 1.04, y: -6, duration: 1.08, ease: "none" }, 2.06);
+
+          window.__timelines["01-hook"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

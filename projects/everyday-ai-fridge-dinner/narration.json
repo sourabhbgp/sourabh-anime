@@ -1,0 +1,133 @@
+{
+ "title": "Your fridge photo becomes tonight's dinner",
+ "engine": "voxcpm2",
+ "tempo": 1.05,
+ "size": [
+  1080,
+  1920
+ ],
+ "burnCaptions": true,
+ "beats": [
+  {
+   "id": "01-hook",
+   "segments": [
+    {
+     "text": "This photo of my fridge just became tonight's dinner.",
+     "tone": "Warm, slightly amazed, like showing a friend a neat trick. Stress 'tonight's dinner'.",
+     "pause": 0.25
+    }
+   ]
+  },
+  {
+   "id": "02-snap",
+   "segments": [
+    {
+     "text": "Open ChatGPT, tap the plus,",
+     "tone": "Quick and clear, giving simple steps.",
+     "pause": 0.1
+    },
+    {
+     "text": "and send a photo of your fridge.",
+     "tone": "Quick and clear, friendly.",
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "id": "03-prompt",
+   "segments": [
+    {
+     "text": "Then type this.",
+     "tone": "Leaning in, this is the important part.",
+     "pause": 0.15
+    },
+    {
+     "text": "What can I make for dinner in under thirty minutes?",
+     "tone": "Reading out a question, natural, curious.",
+     "pause": 0.1
+    },
+    {
+     "text": "Only use what you can see, plus basic spices.",
+     "tone": "Firm, this detail matters.",
+     "pause": 0.05
+    },
+    {
+     "text": "Give me three options.",
+     "tone": "Simple, finishing the request.",
+     "pause": 0.25
+    }
+   ]
+  },
+  {
+   "id": "04-scan",
+   "segments": [
+    {
+     "text": "It reads every shelf.",
+     "tone": "Impressed, calm.",
+     "pause": 0.1
+    },
+    {
+     "text": "Eggs, paneer, rice, spinach,",
+     "tone": "Listing quickly, light rhythm.",
+     "pause": 0.05
+    },
+    {
+     "text": "even the carrots in the drawer.",
+     "tone": "Amused, a small smile.",
+     "pause": 0.25
+    }
+   ]
+  },
+  {
+   "id": "05-options",
+   "segments": [
+    {
+     "text": "And gives you three dinners.",
+     "tone": "Clear, a reveal.",
+     "pause": 0.15
+    },
+    {
+     "text": "Egg fried rice, paneer bhurji, and palak paneer.",
+     "tone": "Listing three dishes, upbeat and clear, each name distinct.",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "06-pick",
+   "segments": [
+    {
+     "text": "ChatGPT's pick? The paneer bowl,",
+     "tone": "Playful question, then answer.",
+     "pause": 0.05
+    },
+    {
+     "text": "because the rice is already cooked.",
+     "tone": "Explaining, pleased, it makes sense.",
+     "pause": 0.1
+    },
+    {
+     "text": "Dinner in about twenty minutes.",
+     "tone": "Satisfied, the payoff. Stress 'twenty minutes'.",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "07-cta",
+   "segments": [
+    {
+     "text": "Send this to whoever always asks what's for dinner.",
+     "tone": "Playful, knowing smile, friendly.",
+     "pause": 0.15
+    },
+    {
+     "text": "And follow for one everyday AI trick at a time.",
+     "tone": "Warm, inviting, ending.",
+     "pause": 0.4
+    }
+   ]
+  }
+ ],
+ "captionTop": 1300
+}

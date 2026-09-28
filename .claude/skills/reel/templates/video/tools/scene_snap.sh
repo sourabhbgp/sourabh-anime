@@ -16,7 +16,7 @@ cat > $work/index.html <<HTML
 <!doctype html><html><head><meta charset="UTF-8"><script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
 <style>*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#0A1020}
 #root{position:relative;width:1080px;height:1920px}#bg{position:absolute;inset:0;background:radial-gradient(1100px 1300px at 50% -10%,#16203C 0%,#0A1020 62%)}
-#capzone,.ui{position:absolute;background:repeating-linear-gradient(45deg,rgba(255,255,255,.04) 0 12px,transparent 12px 24px)}#capzone{left:0;right:0;top:1170px;height:170px}.ui.top{left:0;right:0;top:0;height:220px}.ui.bot{left:0;right:0;bottom:0;height:420px}.ui.side{right:0;top:900px;width:140px;height:600px}</style></head>
+#capzone,.ui{position:absolute;background:repeating-linear-gradient(45deg,rgba(255,255,255,.04) 0 12px,transparent 12px 24px)}#capzone{left:0;right:0;top:1290px;height:190px}.ui.top{left:0;right:0;top:0;height:220px}.ui.bot{left:0;right:0;bottom:0;height:420px}.ui.side{right:0;top:900px;width:140px;height:600px}</style></head>
 <body><div id="root" data-composition-id="main" data-start="0" data-duration="$dur" data-width="1080" data-height="1920">
 <div id="bg" class="clip" data-start="0" data-duration="$dur" data-track-index="0"></div>
 <div id="capzone" class="clip" data-start="0" data-duration="$dur" data-track-index="3"></div>
