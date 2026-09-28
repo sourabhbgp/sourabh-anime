@@ -56,8 +56,10 @@ Sourabh's action.
 .venv-voice/bin/python scripts/build_voice.py projects/<reel>
 ```
 Check every flagged line with `whisper-large-v3-turbo` before acting; most flags are spelling.
-**Hindi reels use Aman (Indic Parler-TTS)**, not the borrowed English voice; recipe and gate in
-`brand/voice/README.md`. Until `build_voice.py` has a parler engine, run `parler_hi.py` + `check_hi.py`.
+**Hindi reels use Chinku (ElevenLabs v3)**: one request for the whole script
+(`projects/everyday-ai-fridge-dinner/hindi-audio-test/eleven_hi.py <script.txt>`, needs the key in
+`.env`), then `.venv-voice/bin/python scripts/split_take.py projects/<reel> <take.mp3> <script.txt>
+<beat-id>...` for per-beat wavs, `timing.json` and the per-line Hindi gate.
 
 ### 5. Scenes
 - **Chat engine: not built yet.** The core visual for AI-use reels is a chat that looks real:
@@ -118,6 +120,14 @@ pre-publish prompt on the final.
   for him with `open <url>`). A Xet download stalled at 270 MB; `HF_HUB_DISABLE_XET=1` fixed it.
   Delete models with `huggingface_hub.scan_cache_dir().delete_revisions`, since blobs live in a
   shared store outside the model folder.
+
+## Learned on the Hindi fridge reel (session four)
+
+- **Art:** ChatGPT image in Sourabh's Chrome, one character sheet (`brand/characters/`), then 2x2
+  grids in the same chat; `scripts/crop_grid.py` cuts panels. About two images per voice line.
+- **No subtitles** for Hindi reels (`"burnCaptions": false`); Hinglish stickers carry muted viewers.
+- Ship fonts (`"fonts"` in narration.json and `@font-face` in scenes): the render has none.
+- Review order of costs: slow setup, fast how-to step, flat chat block, unreal chat UI. See STATE.
 
 ## Traps carried over
 

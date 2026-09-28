@@ -98,6 +98,13 @@ def build_host(project, v, timing, splits):
     W, H = size(project)
     css = (HOST_CSS.replace("{W}", str(W)).replace("{H}", str(H))
            .replace("{CAP}", str(spec.get("captionTop", 1300))).replace("{CAPW}", str(W - 180)))
+    # non-Latin captions (Hindi): the render machine has no system fonts, so ship the woff2s.
+    # "fonts": [{"family", "src" (relative to video/), "weight"}], "captionFont": "'Baloo 2'"
+    for f in spec.get("fonts", []):
+        css = (f"@font-face {{ font-family: '{f['family']}'; src: url('{f['src']}') format('woff2');"
+               f" font-weight: {f.get('weight', 400)}; }}\n") + css
+    if spec.get("captionFont"):
+        css = css.replace("font: 800 68px/1.18 Montserrat,", f"font: 800 68px/1.25 {spec['captionFont']}, Montserrat,")
     body, tl = [], []
     body.append(f'<div id="bg" class="clip" data-start="0" data-duration="{total}" data-track-index="0"></div>')
     body.append(f'<div id="grain" class="clip" data-start="0" data-duration="{total}" data-track-index="1"></div>')

@@ -1,0 +1,16 @@
+{
+  "title": "Fridge ki photo se dinner (Hindi)",
+  "engine": "elevenlabs-whole-take",
+  "voiceNote": "Chinku, Eleven v3, whole script in one request (hindi-audio-test/eleven_hi.py); split with scripts/split_take.py",
+  "size": [1080, 1920],
+  "burnCaptions": false,
+  "captionTop": 1300,
+  "captionFont": "'Baloo 2'",
+  "fonts": [
+    {"family": "Baloo 2", "src": "assets/fonts/baloo2-devanagari-800.woff2", "weight": 800},
+    {"family": "Baloo 2", "src": "assets/fonts/baloo2-latin-800.woff2", "weight": 800},
+    {"family": "Baloo 2", "src": "assets/fonts/baloo2-devanagari-600.woff2", "weight": 600},
+    {"family": "Baloo 2", "src": "assets/fonts/baloo2-latin-600.woff2", "weight": 600}
+  ],
+  "beats": []
+}

@@ -1,0 +1,170 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: 'Baloo 2'; font-weight: 800; font-style: normal; src: url('assets/fonts/baloo2-devanagari-800.woff2') format('woff2'); unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FF; }
+        @font-face { font-family: 'Baloo 2'; font-weight: 800; font-style: normal; src: url('assets/fonts/baloo2-latin-800.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+        [id="13-follow-root"] { position: absolute; inset: 0; overflow: hidden; }
+        .stage { position: absolute; inset: 0; overflow: hidden; font-family: 'Baloo 2', sans-serif; font-weight: 800; }
+        .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 0 0; }
+        .cam img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+        .bnc { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 50% 40%; }
+        .vig { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,10,0,.28) 0%, rgba(20,10,0,0) 20%, rgba(20,10,0,0) 70%, rgba(20,10,0,.4) 100%); }
+
+        .sticker { position: absolute; left: 0; right: 0; display: flex; justify-content: center; opacity: 0; }
+        .pill { padding: 6px 50px 0; border-radius: 999px; background: #FFC83D; border: 9px solid #1B1206; box-shadow: 0 14px 0 #1B1206; font-size: 112px; line-height: 1.12; color: #1B1206; white-space: nowrap; }
+        .w { display: inline-block; }
+        .ai { color: #E8452C; }
+
+        .btnwrap { position: absolute; left: 240px; top: 1150px; width: 600px; height: 190px; opacity: 0; }
+        .btn { position: absolute; inset: 0; border-radius: 999px; background: #E8452C; border: 10px solid #1B1206; box-shadow: 0 16px 0 #1B1206; }
+        .btn2 { position: absolute; inset: 0; border-radius: 999px; background: #FFFFFF; border: 10px solid #1B1206; box-shadow: 0 16px 0 #1B1206; opacity: 0; }
+        .btxt { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 26px; font-size: 124px; line-height: 1; color: #FFFFFF; white-space: nowrap; padding-top: 12px; }
+        .btxt2 { color: #1B1206; opacity: 0; }
+        .ico { width: 92px; height: 92px; display: block; overflow: visible; margin-top: -12px; }
+        .ripple { position: absolute; left: 342px; top: 46px; width: 100px; height: 100px; border-radius: 50%; border: 9px solid #FFFFFF; opacity: 0; }
+
+        .doodle { position: absolute; overflow: visible; }
+        .doodle path { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
+        .ink { stroke: #1B1206; stroke-width: 18; }
+        .lit { stroke: #FFFFFF; stroke-width: 9; }
+        .gold { stroke: #FFC83D; stroke-width: 9; }
+        .tick path { stroke-dasharray: 1; stroke-dashoffset: 1; fill: none; stroke: #1B1206; stroke-width: 20; stroke-linecap: round; stroke-linejoin: round; }
+
+        .endshot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; opacity: 0; }
+        .endkb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .endkb img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; }
+        .hand { position: absolute; left: 560px; top: 1240px; width: 200px; height: 240px; opacity: 0; transform-origin: 30% 5%; }
+        .hand svg { width: 100%; height: 100%; display: block; overflow: visible; }
+      </style>
+
+      <div id="13-follow-root" data-composition-id="13-follow" data-width="1080" data-height="1920">
+        <div class="stage">
+          <div class="bnc" id="13-follow-bnc"><div class="cam" id="13-follow-cam"><img src="assets/img/s14.png" alt="" /></div></div>
+          <div class="vig"></div>
+
+          <!-- wave lines by both waving hands -->
+          <svg class="doodle" id="13-follow-waveL" style="left:20px; top:640px; width:200px; height:220px" viewBox="0 0 200 220">
+            <path class="ink" pathLength="1" d="M60 30 Q 20 80 50 140 M110 60 Q 80 100 100 150" />
+            <path class="lit" pathLength="1" d="M60 30 Q 20 80 50 140 M110 60 Q 80 100 100 150" />
+          </svg>
+          <svg class="doodle" id="13-follow-waveR" style="left:840px; top:360px; width:200px; height:220px" viewBox="0 0 200 220">
+            <path class="ink" pathLength="1" d="M60 30 Q 110 60 90 130 M20 70 Q 60 100 40 160" />
+            <path class="lit" pathLength="1" d="M60 30 Q 110 60 90 130 M20 70 Q 60 100 40 160" />
+          </svg>
+
+          <div class="sticker" id="13-follow-st" style="top:290px;">
+            <div class="pill"><span class="w">Roz</span> <span class="w">ek</span> <span class="w ai" id="13-follow-ai">AI</span> <span class="w">jugaad</span></div>
+          </div>
+
+          <div class="btnwrap" id="13-follow-btn">
+            <div class="btn" id="13-follow-b1"></div>
+            <div class="btn2" id="13-follow-b2"></div>
+            <div class="btxt" id="13-follow-t1">
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"><path d="M12 4v16M4 12h16" /></svg>
+              <span>Follow</span>
+            </div>
+            <div class="btxt btxt2" id="13-follow-t2">
+              <svg class="ico tick" id="13-follow-tick" viewBox="0 0 24 24"><path pathLength="1" style="stroke-width:4" d="M4 12.5l5 5L20 6.5" /></svg>
+              <span>Follow</span>
+            </div>
+            <div class="ripple" id="13-follow-ripple"></div>
+          </div>
+
+          <!-- tap burst lines around the press point -->
+          <svg class="doodle" id="13-follow-burst" style="left:452px; top:1080px; width:360px; height:320px" viewBox="0 0 360 320">
+            <path class="ink" pathLength="1" d="M120 70 L90 20 M200 55 L210 0 M275 95 L325 60 M60 140 L10 125" />
+            <path class="gold" pathLength="1" d="M120 70 L90 20 M200 55 L210 0 M275 95 L325 60 M60 140 L10 125" />
+          </svg>
+
+          <!-- cartoon pointing hand -->
+          <div class="hand" id="13-follow-hand">
+            <svg viewBox="0 0 100 120">
+              <path d="M30 6 C 30 0, 42 0, 42 6 L42 50 L48 48 C 52 44, 60 46, 60 52 L64 50 C 68 46, 76 48, 76 54 L80 54 C 84 50, 92 54, 92 60 L92 86 C 92 104, 80 116, 62 116 L48 116 C 36 116, 28 108, 22 98 L8 74 C 4 66, 12 60, 18 64 L30 78 Z" fill="#FFE2C4" stroke="#1B1206" stroke-width="6" stroke-linejoin="round" />
+              <path d="M42 50 L42 66 M60 52 L60 66 M76 54 L76 68" fill="none" stroke="#1B1206" stroke-width="4" stroke-linecap="round" />
+            </svg>
+          </div>
+
+          <!-- loop match cut: Mummy with the ladle, framed like the first frame of 02-ask -->
+          <div class="endshot" id="13-follow-end"><div class="endkb" id="13-follow-endkb"><img src="assets/img/s02.png" alt="" /></div></div>
+        </div>
+      </div>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const P = (n) => document.querySelector('[id="13-follow-' + n + '"]');
+          const Q = (n) => document.querySelectorAll('[id="13-follow-' + n + '"] path');
+          const tl = gsap.timeline({ paused: true });
+          const cam = function (s, px, py, cx, cy) {
+            const cl = (v, lo) => Math.min(0, Math.max(lo, v));
+            return { scale: s, x: cl(cx - s * px, 1080 - 1080 * s), y: cl(cy - s * py, 1920 - 1920 * s) };
+          };
+          const C = P("cam");
+          const draw = (n, t, d) => tl.fromTo(Q(n), { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: d, ease: "power2.out", stagger: 0.04 }, t);
+
+          // ---- camera: one slow push toward both faces for the whole scene ----
+          const A0 = cam(1.10, 540, 960, 540, 960);
+          const A1 = cam(1.20, 500, 700, 540, 760);
+          tl.fromTo(C, A0, Object.assign({ duration: 3.14, ease: "sine.out" }, A1), 0);
+
+          // waving lines, wiggling
+          draw("waveL", 0.05, 0.3); draw("waveR", 0.12, 0.3);
+          tl.fromTo(P("waveL"), { rotation: -8 }, { rotation: 8, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 7 }, 0.1);
+          tl.fromTo(P("waveR"), { rotation: 8 }, { rotation: -8, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 7 }, 0.1);
+          tl.to([P("waveL"), P("waveR")], { opacity: 0, duration: 0.2, ease: "power2.in" }, 2.5);
+
+          // sticker "Roz ek AI jugaad": pops on "roz" (0.16), AI bumps on "AI" (1.6)
+          tl.fromTo(P("st"), { opacity: 1, scale: 0.3, rotation: -10, y: 40 }, { opacity: 1, scale: 1, rotation: -3, y: 0, duration: 0.36, ease: "back.out(1.7)", immediateRender: false }, 0.1);
+          tl.set(P("st"), { opacity: 0 }, 0);
+          tl.to(P("st"), { rotation: -1.5, scale: 1.03, y: -10, duration: 2.29, ease: "none" }, 0.45);
+          tl.fromTo(P("ai"), { scale: 1, rotation: 0 }, { scale: 1.35, rotation: -8, duration: 0.16, ease: "power2.out" }, 1.46);
+          tl.to(P("ai"), { scale: 1, rotation: 0, duration: 0.3, ease: "back.out(2.5)" }, 1.62);
+
+          // ---- Follow button: pop, tap on "follow" (2.36) ----
+          // on screen from frame 0, settles in, then nudges for attention before the tap
+          tl.fromTo(P("btn"), { opacity: 1, scale: 0.9, y: 24, rotation: -5 }, { opacity: 1, scale: 1, y: 0, rotation: -2, duration: 0.35, ease: "back.out(1.7)" }, 0);
+          // steady pulse until the hand arrives
+          tl.to(P("btn"), { scale: 1.07, rotation: 1, duration: 0.25, ease: "sine.inOut", yoyo: true, repeat: 5 }, 0.45);
+          tl.to(P("btn"), { scale: 1.1, rotation: -4, duration: 0.12, ease: "sine.inOut", yoyo: true, repeat: 1 }, 1.95);
+          // happy bounce of the characters on the beats ("ek", "AI", "jugaad")
+          [1.02, 1.5, 1.88].forEach(function (t) {
+            tl.fromTo(P("bnc"), { scale: 1, y: 0 }, { scale: 1.045, y: -14, duration: 0.12, ease: "power2.out", immediateRender: false }, t);
+            tl.to(P("bnc"), { scale: 1, y: 0, duration: 0.24, ease: "back.out(2)" }, t + 0.12);
+          });
+          tl.fromTo(P("bnc"), { scale: 1, y: 0 }, { scale: 1.03, y: -8, duration: 0.2, ease: "sine.inOut", yoyo: true, repeat: 1 }, 0.4);
+          tl.fromTo(P("hand"), { opacity: 0, x: 40, y: 260, rotation: 8 }, { opacity: 1, x: 0, y: 0, rotation: 0, duration: 0.24, ease: "power3.out" }, 2.04);
+          // press
+          tl.to(P("hand"), { y: -26, scale: 0.9, duration: 0.07, ease: "power2.in" }, 2.26);
+          tl.to(P("btn"), { scale: 0.92, y: 10, duration: 0.07, ease: "power2.in" }, 2.26);
+          tl.to(P("btn"), { scale: 1, y: 0, duration: 0.26, ease: "back.out(2.2)" }, 2.33);
+          tl.to(P("hand"), { y: 0, scale: 1, duration: 0.14, ease: "power2.out" }, 2.33);
+          tl.to(P("hand"), { x: 30, y: 200, opacity: 0, duration: 0.22, ease: "power2.in" }, 2.46);
+          // state swap: red Follow becomes white with a drawn tick
+          tl.to(P("b2"), { opacity: 1, duration: 0.12, ease: "none" }, 2.33);
+          tl.to(P("t1"), { opacity: 0, duration: 0.1, ease: "none" }, 2.33);
+          tl.to(P("t2"), { opacity: 1, duration: 0.12, ease: "none" }, 2.33);
+          tl.fromTo(Q("tick"), { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.18, ease: "power2.out" }, 2.36);
+          tl.fromTo(P("ripple"), { scale: 0.4, opacity: 0.9 }, { scale: 5, opacity: 0, duration: 0.4, ease: "power2.out", immediateRender: false }, 2.33);
+          draw("burst", 2.3, 0.18);
+          tl.to(P("burst"), { opacity: 0, duration: 0.2, ease: "power2.in" }, 2.5);
+          // settle: tiny drift to the end
+          tl.to(P("btn"), { rotation: -1, y: -6, duration: 0.15, ease: "none" }, 2.59);
+
+          // ---- last 0.4 s: hard cut to Mummy with the ladle, landing exactly on 02-ask's first frame (scale 1.1, x 30) ----
+          const T_END = 2.74;
+          tl.set(P("endkb"), { transformOrigin: "576px 420px" }, 0);
+          tl.set(P("end"), { opacity: 1 }, T_END);
+          tl.fromTo(P("endkb"), { scale: 1.085, x: 30, y: 0 }, { scale: 1.1, x: 30, y: 0, duration: 3.14 - T_END, ease: "none", immediateRender: false }, T_END);
+
+          window.__timelines["13-follow"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

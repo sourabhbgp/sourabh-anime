@@ -7,6 +7,8 @@ still robotic, picked generation 2 of the first v3 take. He will move to a paid 
 (free plan is non-commercial and needs "elevenlabs.io" credit). This is his exception to the
 free-tools rule. `eleven_hi.py` runs it by API once `ELEVENLABS_API_KEY` is in `.env` (gitignored);
 the first take was made in his browser. Each generation costs about 700 credits per take.
+Starter plan bought 2026-09-28 (commercial use, no credit line). Takes are split into beats with
+`scripts/split_take.py`.
 
 **Keep Aman (Parler) installed:** Sourabh wants to experiment with it again later. Do not delete `.venv-parler` or the model cache.
 

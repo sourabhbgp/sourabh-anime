@@ -1,0 +1,118 @@
+/* chat-engine.css: our own generic AI chat UI for 9:16 reels (1080x1920).
+   Pair with chat-engine.js. Sub-compositions cannot load local files, so both are pasted
+   verbatim into each scene between the "chat-engine BEGIN/END" markers.
+   Geometry (screen px): panel x 40..1000, y 210..1280. Header 100 tall. Message viewport
+   panel-local y 100..916 (screen 310..1126, 816 tall). Composer: 24px inset from the panel's
+   bottom; compact 120 tall, with an attachment 277 tall. Option cards 235 tall on a 255 step.
+   All sizes are fixed (border-box) so scenes can compute positions without measuring. */
+.ce-stage, .ce-stage * { box-sizing: border-box; }
+.ce-stage { position: absolute; inset: 0; font-family: Inter, sans-serif; color: #EAF0F8; }
+.ce-glow { position: absolute; left: 20px; top: 250px; width: 1000px; height: 1000px; border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(70,98,170,.30), rgba(70,98,170,0)); }
+.ce-panel { position: absolute; left: 40px; top: 210px; width: 960px; height: 1070px; border-radius: 52px;
+  overflow: hidden; background: linear-gradient(180deg, #141D34 0%, #0F1629 100%);
+  border: 1.5px solid #24314F;
+  box-shadow: 0 50px 120px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.03) inset; }
+.ce-head { position: absolute; left: 0; right: 0; top: 0; height: 100px; display: flex; align-items: center;
+  justify-content: space-between; padding: 0 34px; border-bottom: 1px solid rgba(36,49,79,.8); }
+.ce-head .ttl { font: 700 40px/1 Inter, sans-serif; letter-spacing: -0.01em; color: #EAF0F8; }
+.ce-head .ic { width: 44px; height: 44px; opacity: .75; }
+.ce-view { position: absolute; left: 0; right: 0; top: 100px; height: 816px; overflow: hidden;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 44px, #000 100%);
+  mask-image: linear-gradient(to bottom, transparent 0, #000 44px, #000 100%); }
+.ce-scroll { position: absolute; left: 0; top: 0; width: 960px; height: 816px; }
+
+/* empty state */
+.ce-empty { position: absolute; left: 0; right: 0; top: 250px; display: flex; flex-direction: column; align-items: center; gap: 26px; }
+.ce-empty .spk { position: relative; width: 150px; height: 150px; }
+.ce-empty .spk .halo { position: absolute; inset: -40px; border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(147,166,196,.28), rgba(147,166,196,0)); }
+.ce-empty .spk svg { position: absolute; inset: 0; width: 150px; height: 150px; }
+.ce-empty .hi { font: 700 58px/1.1 Inter, sans-serif; letter-spacing: -0.01em; color: #EAF0F8; }
+
+/* composer */
+.ce-comp { position: absolute; left: 24px; right: 24px; bottom: 24px; padding: 18px; border-radius: 60px;
+  background: #182241; border: 1.5px solid #2A3960; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+.ce-comp.tall { border-radius: 44px; }
+.ce-comp .att { display: block; height: 140px; margin: 0 0 14px 8px; }
+.ce-comp .att .th { position: relative; width: 140px; height: 140px; border-radius: 24px; overflow: hidden;
+  border: 1.5px solid #34467A; }
+.ce-comp .att img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.ce-comp .row { display: flex; align-items: flex-end; gap: 16px; }
+.ce-btn { position: relative; flex: 0 0 84px; width: 84px; height: 84px; border-radius: 50%; display: grid; place-items: center; }
+.ce-btn svg { width: 42px; height: 42px; }
+.ce-btn.plus { background: #22305A; border: 1.5px solid #34467A; }
+.ce-btn.send { background: #2A3960; }
+.ce-btn.send.on { background: #EAF0F8; }
+.ce-field { flex: 1 1 auto; min-height: 84px; padding: 12px 4px; font: 500 44px/60px Inter, sans-serif; color: #EAF0F8;
+  position: relative; word-wrap: break-word; }
+.ce-field .ph { position: absolute; left: 4px; top: 12px; white-space: nowrap; color: #6F82A3; }
+.ce-field .caret { display: inline-block; width: 3px; height: 48px; margin-left: 2px; vertical-align: -8px;
+  background: #F2B33D; border-radius: 2px; }
+
+/* user message: photo above a text bubble, right aligned, anchored by its bottom */
+.ce-user { position: absolute; right: 32px; display: flex; flex-direction: column; align-items: flex-end; gap: 14px; }
+.ce-user .img { width: 220px; height: 220px; border-radius: 28px; overflow: hidden; border: 1.5px solid #34467A; }
+.ce-user .img img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.ce-user .bub { max-width: 800px; padding: 22px 28px; border-radius: 36px 36px 12px 36px; background: #24335E;
+  border: 1.5px solid #30437A; font: 500 46px/1.35 Inter, sans-serif; color: #EAF0F8; }
+.ce-hl { border-radius: 10px; padding: 0 4px; margin: 0 -4px; background-color: rgba(242,179,61,0);
+  -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+
+/* AI side */
+.ce-ava { position: absolute; left: 24px; width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center;
+  background: #1B2645; border: 1.5px solid #2E3E6A; }
+.ce-ava svg { width: 36px; height: 36px; }
+.ce-dots { position: absolute; left: 104px; height: 64px; width: 128px; border-radius: 32px; background: #182241;
+  border: 1.5px solid #26345A; display: flex; align-items: center; justify-content: center; gap: 12px; }
+.ce-dots i { display: block; width: 16px; height: 16px; border-radius: 50%; background: #93A6C4; opacity: .55; }
+.ce-say { position: absolute; left: 104px; right: 24px; font: 500 40px/1.4 Inter, sans-serif; color: #93A6C4;
+  white-space: nowrap; overflow: hidden; text-overflow: clip;
+  -webkit-mask-image: linear-gradient(to right, #000 40%, transparent 88%); mask-image: linear-gradient(to right, #000 40%, transparent 88%); }
+
+/* option card: fixed 235 tall */
+.ce-card { position: absolute; left: 24px; right: 24px; height: 235px; border-radius: 32px; padding: 16px;
+  display: flex; gap: 28px; align-items: center; background: #151F38; border: 1.5px solid #26345A;
+  box-shadow: 0 14px 34px rgba(0,0,0,.28); }
+.ce-card .ph { position: relative; flex: 0 0 200px; width: 200px; height: 200px; border-radius: 24px; overflow: hidden; }
+.ce-card .ph img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.ce-card .tx { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; min-width: 0; }
+.ce-card .nm { font: 700 52px/1.08 Inter, sans-serif; letter-spacing: -0.015em; color: #EAF0F8; }
+.ce-card .chip { display: inline-flex; align-items: center; gap: 10px; padding: 6px 18px 6px 14px; border-radius: 999px;
+  font: 600 36px/1.2 Inter, sans-serif; color: #93A6C4; background: #1D2950; font-variant-numeric: tabular-nums; }
+.ce-card .chip svg { width: 32px; height: 32px; }
+.ce-card .ring { position: absolute; inset: -6px; border-radius: 37px; border: 4px solid #F2B33D; opacity: 0;
+  box-shadow: 0 0 36px rgba(242,179,61,.35); }
+
+/* "my pick" card */
+.ce-pick { position: absolute; left: 24px; right: 24px; border-radius: 32px; padding: 26px 32px 30px;
+  background: linear-gradient(180deg, #1A2447, #141D36); border: 1.5px solid #2E3E6A; }
+.ce-pick .lbl { display: flex; align-items: center; gap: 10px; font: 700 34px/1 Inter, sans-serif; letter-spacing: .08em;
+  text-transform: uppercase; color: #93A6C4; margin-bottom: 18px; }
+.ce-pick .lbl svg { width: 34px; height: 34px; }
+.ce-pick .txt { font: 500 44px/1.35 Inter, sans-serif; color: #EAF0F8; }
+.ce-pick .txt b { font-weight: 700; }
+
+/* photo picker sheet (inside the panel, rises from its bottom) */
+.ce-sheet { position: absolute; left: 0; right: 0; bottom: 0; height: 760px; border-radius: 40px 40px 0 0;
+  background: #1A2340; border-top: 1.5px solid #2E3E6A; box-shadow: 0 -30px 60px rgba(0,0,0,.45); }
+.ce-sheet .grab { position: absolute; left: 50%; top: 16px; width: 84px; height: 8px; margin-left: -42px; border-radius: 4px; background: #3A4A74; }
+.ce-sheet .st { position: absolute; left: 32px; top: 50px; font: 700 42px/1 Inter, sans-serif; color: #EAF0F8; }
+.ce-sheet .sm { position: absolute; right: 32px; top: 55px; font: 600 36px/1 Inter, sans-serif; color: #93A6C4; }
+.ce-sheet .tile { position: absolute; width: 296px; height: 296px; border-radius: 22px; overflow: hidden; background: #22305A; }
+.ce-sheet .tile .blur { position: absolute; inset: -40px; width: calc(100% + 80px); height: calc(100% + 80px); object-fit: cover; filter: blur(16px) brightness(.62) saturate(.9); }
+.ce-sheet .tile img.sharp { display: block; width: 100%; height: 100%; object-fit: cover; }
+.ce-sheet .tile .pring { position: absolute; inset: 0; border-radius: 22px; border: 6px solid #F2B33D; opacity: 0; }
+.ce-sheet .tile .chk { position: absolute; right: 14px; top: 14px; width: 52px; height: 52px; border-radius: 50%;
+  background: #F2B33D; display: grid; place-items: center; opacity: 0; }
+.ce-sheet .tile .chk svg { width: 30px; height: 30px; }
+
+/* flying photo, finger tap, ripple (stage level, screen coordinates) */
+.ce-fly { position: absolute; left: 0; top: 0; border-radius: 22px; overflow: hidden; opacity: 0; transform-origin: 0 0;
+  box-shadow: 0 24px 50px rgba(0,0,0,.5); }
+.ce-fly img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.ce-finger { position: absolute; left: -44px; top: -44px; width: 88px; height: 88px; border-radius: 50%;
+  background: rgba(234,240,248,.30); border: 3px solid rgba(234,240,248,.9);
+  box-shadow: 0 10px 30px rgba(0,0,0,.4); opacity: 0; }
+.ce-ripple { position: absolute; left: -44px; top: -44px; width: 88px; height: 88px; border-radius: 50%;
+  border: 5px solid #F2B33D; opacity: 0; }

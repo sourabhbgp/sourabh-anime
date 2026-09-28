@@ -1,0 +1,121 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "Baloo 2"; font-weight: 800; font-style: normal; src: url("assets/fonts/baloo2-devanagari-800.woff2") format("woff2"); unicode-range: U+0900-097F, U+1CD0-1CFF, U+200C-200D, U+20A8, U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FF; }
+        @font-face { font-family: "Baloo 2"; font-weight: 800; font-style: normal; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+        .stage { position: absolute; inset: 0; overflow: hidden; font-family: "Baloo 2", sans-serif; font-weight: 800; background: #2A1810; }
+        .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+        .kb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .kb img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; }
+        .dd { position: absolute; overflow: visible; }
+        .dd path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+        .shade { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; background: linear-gradient(180deg, rgba(20,10,4,.28) 0%, rgba(20,10,4,0) 16%, rgba(20,10,4,0) 70%, rgba(20,10,4,.35) 100%); }
+        .stk { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; }
+        .stk-in { background: #FFC83D; color: #2A1810; font-family: "Baloo 2", sans-serif; font-weight: 800; line-height: 1.28; text-align: center; white-space: nowrap; border: 9px solid #2A1810; border-radius: 40px; box-shadow: 12px 14px 0 #2A1810; }
+.kv { top: 270px; }
+        .kv .stk-in { font-size: 150px; line-height: 1.05; padding: 26px 60px 16px; }
+      </style>
+
+      <div id="03-kuchbhi-root" data-composition-id="03-kuchbhi" data-width="1080" data-height="1920" style="position:absolute;inset:0">
+        <div class="stage">
+          <div class="cam" id="03-kuchbhi-cam">
+            <div class="shot" id="03-kuchbhi-a"><div class="kb" id="03-kuchbhi-akb"><img src="assets/img/s03.png" alt="" /></div></div>
+            <div class="shot" id="03-kuchbhi-b" style="opacity:0"><div class="kb" id="03-kuchbhi-bkb"><img src="assets/img/s03.png" alt="" /></div></div>
+          </div>
+          <div class="shade"></div>
+          <div class="stk kv" id="03-kuchbhi-stk" style="opacity:0"><div class="stk-in">Kuch v</div></div>
+        </div>
+      </div>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const SID = "03-kuchbhi";
+          const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+          const NS = "http://www.w3.org/2000/svg";
+          const DEF = {
+            sweat: { color: "#8FD3FF", out: "#2A1810", cw: 7, ow: 14, fill: true,
+              paths: ["M50 8 C44 26 22 48 22 66 C22 84 36 94 50 94 C64 94 78 84 78 66 C78 48 56 26 50 8 Z", "M38 64 C36 72 40 80 46 82"] },
+            lines: { color: "#FFFFFF", out: "#2A1810", cw: 8, ow: 16,
+              paths: ["M50 8 L50 36", "M14 30 L32 48", "M86 30 L68 48"] },
+            qmark: { color: "#FFC83D", out: "#2A1810", cw: 9, ow: 19,
+              paths: ["M28 34 C28 10 74 8 74 34 C74 52 50 52 50 70", "M50 88 L50 89"] },
+            anger: { color: "#FF4D4D", out: "#2A1810", cw: 8, ow: 16,
+              paths: ["M40 12 C43 30 30 40 12 40", "M60 12 C57 30 70 40 88 40", "M40 88 C43 70 30 60 12 60", "M60 88 C57 70 70 60 88 60"] },
+            wave: { color: "#FFFFFF", out: "#2A1810", cw: 7, ow: 15,
+              paths: ["M22 30 C34 42 34 58 22 70", "M42 16 C62 36 62 64 42 84", "M62 4 C88 34 88 66 62 96"] },
+            scribble: { color: "#2A1810", out: "#FFFFFF", cw: 6, ow: 14,
+              paths: ["M20 52 C8 24 46 10 58 30 C70 8 98 28 82 50 C98 72 62 92 50 72 C38 94 4 78 20 52 Z", "M34 52 C38 36 62 34 64 48 C66 62 44 64 42 52 C40 42 54 40 55 50"] }
+          };
+          function doodle(parent, name, kind, x, y, size, rot) {
+            const d = DEF[kind];
+            const svg = document.createElementNS(NS, "svg");
+            svg.setAttribute("viewBox", "0 0 100 100");
+            svg.setAttribute("class", "dd");
+            svg.setAttribute("id", SID + "-" + name);
+            svg.style.left = (x - size / 2) + "px"; svg.style.top = (y - size / 2) + "px";
+            svg.style.width = size + "px"; svg.style.height = size + "px";
+            gsap.set(svg, { rotation: rot, transformOrigin: "50% 50%" });
+            svg.style.opacity = "0";
+            const segs = [];
+            d.paths.forEach((pd, i) => {
+              const o = document.createElementNS(NS, "path");
+              o.setAttribute("d", pd); o.setAttribute("stroke", d.out); o.setAttribute("stroke-width", d.ow);
+              const c = document.createElementNS(NS, "path");
+              c.setAttribute("d", pd); c.setAttribute("stroke", d.color); c.setAttribute("stroke-width", d.cw);
+              if (d.fill && i === 0) { c.style.fill = d.color; c.style.fillOpacity = "0"; }
+              svg.appendChild(o); svg.appendChild(c);
+              segs.push([o, c]);
+            });
+            parent.appendChild(svg);
+            segs.forEach((pair) => pair.forEach((p) => { const L = p.getTotalLength(); p.style.strokeDasharray = L; p.style.strokeDashoffset = L; p.__L = L; }));
+            return { svg, segs, fill: d.fill ? segs[0][1] : null };
+          }
+          function draw(tl, dd, t, dur, stag) {
+            tl.fromTo(dd.svg, { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(2)" }, t);
+            dd.segs.forEach((pair, i) => pair.forEach((p) => {
+              tl.fromTo(p, { strokeDashoffset: p.__L }, { strokeDashoffset: 0, duration: dur, ease: "power2.out" }, t + i * stag);
+            }));
+            if (dd.fill) tl.fromTo(dd.fill, { fillOpacity: 0 }, { fillOpacity: 1, duration: 0.15, ease: "none" }, t + dur * 0.8);
+          }
+          function shake(tl, el, t, amp) {
+            const k = [[1, -0.6], [-0.9, 0.8], [0.7, -0.9], [-0.6, 0.5], [0.4, -0.3], [-0.2, 0.2], [0, 0]];
+            k.forEach((v, i) => tl.to(el, { x: v[0] * amp, y: v[1] * amp, duration: 0.04, ease: "none" }, t + i * 0.04));
+          }
+
+          const tl = gsap.timeline({ paused: true });
+          const akb = P("akb"), bkb = P("bkb");
+          gsap.set(akb, { transformOrigin: "540px 900px" });
+          gsap.set(bkb, { transformOrigin: "560px 720px" });
+
+          // Wide: lazy pan across Beta on the sofa
+          tl.fromTo(akb, { scale: 1.1, x: 34, y: 0 }, { scale: 1.16, x: -30, y: -10, duration: 1.12, ease: "sine.inOut" }, 0);
+          const wv = doodle(akb, "wv", "wave", 860, 660, 150, -10);
+          draw(tl, wv, 0.5, 0.25, 0.07);
+          tl.to(wv.svg, { rotation: 6, x: 10, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 1 }, 0.76);
+
+          // Hard reframe (a cut on the same drawing) just before "kuch bhi"
+          tl.fromTo(P("b"), { opacity: 0 }, { opacity: 1, duration: 0.02, ease: "none" }, 1.12);
+          tl.fromTo(bkb, { scale: 1.5, x: 60, y: 110 }, { scale: 1.42, x: 50, y: 120, duration: 0.5, ease: "power2.out" }, 1.12);
+          tl.to(bkb, { scale: 1.46, x: 30, y: 128, duration: 0.44, ease: "none" }, 1.62);
+          const wv2 = doodle(bkb, "wv2", "wave", 800, 640, 130, -10);
+          draw(tl, wv2, 1.42, 0.22, 0.06);
+          tl.to(wv2.svg, { rotation: 8, x: 8, duration: 0.2, ease: "sine.inOut", yoyo: true, repeat: 1 }, 1.64);
+
+          // "Kuch v" stamps in
+          tl.fromTo(P("stk"), { scale: 2.4, opacity: 0, rotation: 14 }, { scale: 1, opacity: 1, rotation: 6, duration: 0.24, ease: "back.out(1.6)" }, 1.12);
+          shake(tl, P("cam"), 1.22, 12);
+          tl.to(P("stk"), { scale: 1.05, rotation: 4, y: -12, duration: 0.7, ease: "none" }, 1.36);
+          window.__timelines["03-kuchbhi"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

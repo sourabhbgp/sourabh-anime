@@ -1,0 +1,18 @@
+# Hindi story script v10. Male narrator. One line per segment: [emotion, pace] text
+# Changes from v9: hook is mummy's question itself (4 words by about 1.6 s, same words as the frame-1 on-screen text), wry tag after it.
+# Setup cut from 4 lines to 3 before the turn; jugaad tease merged with the photo, so ChatGPT is named at about word 25 (about 10 s) instead of 14 s. Total 96 words, about 38 s at 2.5 words/s.
+# Prompt line is v9 segment 8 word for word minus the leading "phir" (matches the sent message on screen).
+# Self-critique pass: line 2 cut to the classic one-word dodge "kuch bhi" (still paid off by line 9); tease is a spoken beat "aaj jugaad:" then the photo; "jhat se jawab" cut for length, the excited read plus the on-screen pop carry the speed; "ye reel" cut from the send line.
+# Pick line matches the real Hindi run: egg fried rice, from the leftover cooked rice, under 20 min.
+# Send line ends on "wahi sawaal", echoing "roz ka sawaal" in the hook, so the loop reads as an answer to it.
+[exasperated, fast] खाने में क्या बनाऊँ? रोज़ का सवाल!
+[careless, quick] मैं बोलता, कुछ भी!
+[deadpan, slow] मम्मी बोली, फिर तू ही बोलेगा, ये क्या बना दिया!
+[playful, steady] आज जुगाड़: फ्रिज की फोटो ChatGPT पे!
+[suspicious, slow] मम्मी हँसी, अब फोन खाना बनाएगा?
+[casual, steady] बोल के पूछा, इससे आधे घंटे में क्या बन सकता है? तीन ऑप्शन दो, बेस्ट भी बताओ।
+[excited, fast] झट से जवाब! एग फ्राइड राइस, पालक पनीर, मसाला एग राइस!
+[confident, steady] बेस्ट? बचे चावल का एग फ्राइड राइस, बीस मिनट में!
+[teasing, steady] मम्मी बोली, फोन तुझसे समझदार निकला, तेरी तरह कुछ भी नहीं बोलता!
+[playful, quick] मम्मी को भेजो, वरना कल फिर वही सवाल!
+[friendly, fast] रोज़ एक नया AI जुगाड़, फॉलो करो!

@@ -1,0 +1,190 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: 'Baloo 2'; font-weight: 800; font-style: normal; src: url('assets/fonts/baloo2-latin-800.woff2') format('woff2'); }
+
+        [id="12-send-root"] { position: absolute; inset: 0; overflow: hidden; }
+        .stage { position: absolute; inset: 0; overflow: hidden; font-family: 'Baloo 2', sans-serif; font-weight: 800; }
+        .shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+        .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 0 0; }
+        .cam img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+        .vig { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,10,0,.28) 0%, rgba(20,10,0,0) 20%, rgba(20,10,0,0) 78%, rgba(20,10,0,.35) 100%); }
+
+        .sticker { position: absolute; left: 0; right: 0; display: flex; justify-content: center; opacity: 0; }
+        .pill { padding: 14px 50px 4px; border-radius: 44px; background: #FFC83D; border: 9px solid #1B1206; box-shadow: 0 14px 0 #1B1206; color: #1B1206; white-space: nowrap; text-align: center; }
+        .l1 { display: flex; justify-content: center; align-items: center; gap: 22px; font-size: 80px; line-height: 1.05; }
+        .l2 { display: block; font-size: 104px; line-height: 1.1; }
+        .ico { width: 96px; height: 96px; display: block; overflow: visible; margin-top: -10px; }
+        .ico path { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
+        .ico .pi { stroke: #1B1206; stroke-width: 7; }
+        .ico .pf { fill: #FFFFFF; stroke: none; stroke-dasharray: none; stroke-dashoffset: 0; opacity: 0; }
+        .fly { position: absolute; left: 0; top: 0; width: 96px; height: 96px; opacity: 0; }
+        .fly svg { width: 100%; height: 100%; display: block; overflow: visible; }
+
+        .doodle { position: absolute; overflow: visible; }
+        .doodle path { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
+        .ink { stroke: #1B1206; stroke-width: 22; }
+        .lit { stroke: #FFFFFF; stroke-width: 11; }
+        .gold { stroke: #FFC83D; stroke-width: 9; }
+        .pink { stroke: #FF5A7A; stroke-width: 9; }
+        .ks { position: absolute; left: 110px; top: 1110px; width: 800px; display: flex; justify-content: center; opacity: 0; }
+        .kpill { padding: 16px 46px 6px; border-radius: 40px; background: #FFC83D; border: 9px solid #1B1206; box-shadow: 12px 14px 0 #1B1206; color: #1B1206; font-size: 100px; line-height: 1.08; text-align: center; white-space: nowrap; }
+        .qk { stroke: #1B1206; stroke-width: 26; }
+        .qy { stroke: #FFC83D; stroke-width: 13; }
+      </style>
+
+      <div id="12-send-root" data-composition-id="12-send" data-width="1080" data-height="1920">
+        <div class="stage">
+          <div class="shot" id="12-send-shotA">
+            <div class="cam" id="12-send-cam"><img src="assets/img/s13.png" alt="" /></div>
+            <div class="vig"></div>
+
+            <!-- wink sparkle by his closed eye -->
+            <svg class="doodle" id="12-send-wink" style="left:150px; top:640px; width:200px; height:200px" viewBox="0 0 200 200">
+              <path class="ink" pathLength="1" d="M100 20 Q 108 92 180 100 Q 108 108 100 180 Q 92 108 20 100 Q 92 92 100 20 Z" />
+              <path class="gold" pathLength="1" d="M100 20 Q 108 92 180 100 Q 108 108 100 180 Q 92 108 20 100 Q 92 92 100 20 Z" />
+            </svg>
+
+            <!-- trail of the share plane, from the sticker icon down to Mummy -->
+            <svg class="doodle" id="12-send-trail" style="left:0; top:0; width:1080px; height:1920px" viewBox="0 0 1080 1920">
+              <path class="ink" pathLength="1" d="M700 400 C 800 380, 900 440, 880 520 C 860 600, 760 580, 790 520 C 820 470, 900 520, 860 600" />
+              <path class="lit" id="12-send-route" pathLength="1" d="M700 400 C 800 380, 900 440, 880 520 C 860 600, 760 580, 790 520 C 820 470, 900 520, 860 600" />
+            </svg>
+
+            <svg class="doodle" id="12-send-hearts" style="left:720px; top:560px; width:240px; height:220px" viewBox="0 0 240 220">
+              <path class="ink" pathLength="1" d="M60 90 C 40 60, 10 80, 30 110 L60 140 L90 110 C 110 80, 80 60, 60 90 Z" />
+              <path class="pink" pathLength="1" d="M60 90 C 40 60, 10 80, 30 110 L60 140 L90 110 C 110 80, 80 60, 60 90 Z" />
+              <path class="ink" pathLength="1" d="M170 40 C 158 22, 138 34, 150 54 L170 74 L190 54 C 202 34, 182 22, 170 40 Z" />
+              <path class="pink" pathLength="1" d="M170 40 C 158 22, 138 34, 150 54 L170 74 L190 54 C 202 34, 182 22, 170 40 Z" />
+            </svg>
+
+            <!-- "warna ...": exasperation marks by Mummy -->
+            <svg class="doodle" id="12-send-uff" style="left:560px; top:560px; width:200px; height:200px" viewBox="0 0 200 200">
+              <path class="ink" pathLength="1" d="M60 40 L90 100 M110 20 L115 90 M160 40 L135 100" />
+              <path class="lit" pathLength="1" d="M60 40 L90 100 M110 20 L115 90 M160 40 L135 100" />
+            </svg>
+
+            <div class="fly" id="12-send-fly">
+              <svg viewBox="0 0 100 100">
+                <path d="M8 52 L92 14 L66 88 L50 62 Z" fill="#FFFFFF" stroke="#1B1206" stroke-width="7" stroke-linejoin="round" />
+                <path d="M50 62 L92 14 L40 56" fill="#DDE6F2" stroke="#1B1206" stroke-width="6" stroke-linejoin="round" />
+              </svg>
+            </div>
+
+            <div class="sticker" id="12-send-st" style="top:290px;">
+              <div class="pill">
+                <span class="l1"><span>Ye reel</span>
+                  <svg class="ico" id="12-send-ico" viewBox="0 0 100 100">
+                    <path class="pf" d="M8 52 L92 14 L66 88 L50 62 Z" id="12-send-icofill" />
+                    <path class="pi" pathLength="1" d="M8 52 L92 14 L66 88 L50 62 Z M50 62 L92 14" />
+                  </svg>
+                </span>
+                <span class="l2">Mummy ko bhejo</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- callback: Mummy with the ladle, "kal phir wahi sawaal" -->
+          <div class="shot" id="12-send-shotB" style="opacity:0">
+            <div class="cam" id="12-send-cam2"><img src="assets/img/s02.png" alt="" /></div>
+            <div class="vig"></div>
+            <svg class="doodle" id="12-send-q" style="left:0; top:0; width:1080px; height:1920px" viewBox="0 0 1080 1920">
+              <path class="qk" pathLength="1" d="M110 420 C 110 330, 250 330, 240 410 C 232 460, 180 470, 180 530 M180 600 L180 604" />
+              <path class="qy" pathLength="1" d="M110 420 C 110 330, 250 330, 240 410 C 232 460, 180 470, 180 530 M180 600 L180 604" />
+              <path class="qk" pathLength="1" d="M720 330 C 720 260, 830 260, 822 324 C 816 364, 776 372, 776 420 M776 476 L776 479" />
+              <path class="qy" pathLength="1" d="M720 330 C 720 260, 830 260, 822 324 C 816 364, 776 372, 776 420 M776 476 L776 479" />
+            </svg>
+            <div class="ks" id="12-send-ks"><div class="kpill">Kal phir<br />wahi sawaal!</div></div>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const P = (n) => document.querySelector('[id="12-send-' + n + '"]');
+          const Q = (n) => document.querySelectorAll('[id="12-send-' + n + '"] path');
+          const tl = gsap.timeline({ paused: true });
+          const cam = function (s, px, py, cx, cy) {
+            const cl = (v, lo) => Math.min(0, Math.max(lo, v));
+            return { scale: s, x: cl(cx - s * px, 1080 - 1080 * s), y: cl(cy - s * py, 1920 - 1920 * s) };
+          };
+          const draw = (n, t, d, e) => tl.fromTo(Q(n), { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: d, ease: e || "power2.out", stagger: 0.04 }, t);
+
+          // Word times (spec). Re-time these when the new spec lands.
+          const D = 3.28;         // scene duration (v10)
+          const T_BHEJO = 1.10;   // "bhejo"
+          const T_WARNA = 1.76;   // "warna"
+          const T_KAL = 2.12;     // "kal"
+          const T_SAWAAL = 2.78;  // "sawaal"
+          const T_CUT = T_KAL - 0.12; // hard cut to Mummy with the ladle for "kal phir wahi sawaal"
+
+          // ---- A: close on the wink, slow pull-out ----
+          const C = P("cam");
+          const A0 = cam(1.24, 450, 880, 540, 900);
+          const A1 = cam(1.10, 520, 940, 540, 960);
+          tl.fromTo(C, A0, Object.assign({ duration: 1.6, ease: "sine.out" }, A1), 0);
+          draw("wink", 0.12, 0.3);
+          tl.fromTo(P("wink"), { scale: 0.6, rotation: -20 }, { scale: 1.1, rotation: 25, duration: 0.9, ease: "sine.inOut" }, 0.12);
+          tl.to(P("wink"), { scale: 0, rotation: 60, duration: 0.25, ease: "power2.in" }, 1.02);
+
+          // sticker "Ye reel [plane] Mummy ko bhejo" lands before "ye reel"
+          tl.fromTo(P("st"), { opacity: 0, scale: 0.4, rotation: 10, y: 40 }, { opacity: 1, scale: 1, rotation: -3, y: 0, duration: 0.42, ease: "back.out(1.7)" }, 0.18);
+          tl.to(P("st"), { rotation: -1.5, scale: 1.03, y: -8, duration: T_CUT - 0.62, ease: "none" }, 0.6);
+          // the send icon draws itself in the sticker, then fills white
+          tl.fromTo(Q("ico"), { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.32, ease: "power2.out" }, 0.4);
+          tl.fromTo(P("icofill"), { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "none" }, 0.66);
+          tl.fromTo(P("ico"), { rotation: 0, scale: 1 }, { rotation: -10, scale: 1.12, duration: 0.09, ease: "sine.inOut", yoyo: true, repeat: 1 }, 0.74);
+
+          // ---- on "bhejo": the icon launches as a paper plane and loops down to Mummy ----
+          const route = P("route");
+          const L = route.getTotalLength();
+          const N = 18, T0 = T_BHEJO - 0.16, DUR = 0.62;
+          const pts = [];
+          for (let i = 0; i <= N; i++) { const p = route.getPointAtLength(L * i / N); pts.push({ x: p.x - 48, y: p.y - 48 }); }
+          const ang = (i) => { const a = pts[Math.max(0, i - 1)], b = pts[Math.min(N, i + 1)]; return Math.atan2(b.y - a.y, b.x - a.x) * 180 / Math.PI + 22; };
+          const F = P("fly");
+          tl.to(P("ico"), { opacity: 0.25, scale: 0.8, duration: 0.08, ease: "none" }, T0);
+          tl.fromTo(F, { x: pts[0].x, y: pts[0].y, rotation: ang(0), scale: 1, opacity: 0 }, { opacity: 1, scale: 1.3, duration: 0.08, ease: "power2.out" }, T0);
+          for (let i = 1; i <= N; i++) {
+            tl.to(F, { x: pts[i].x, y: pts[i].y, rotation: ang(i), duration: DUR / N, ease: "none" }, T0 + DUR * (i - 1) / N);
+          }
+          draw("trail", T0, DUR, "none");
+          tl.to(F, { scale: 0.2, opacity: 0, duration: 0.16, ease: "power2.in" }, T0 + DUR);
+          tl.to(P("trail"), { opacity: 0, duration: 0.25, ease: "power2.in" }, T0 + DUR + 0.12);
+          tl.to(P("ico"), { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, T0 + DUR);
+          draw("hearts", T0 + DUR - 0.06, 0.28);
+          tl.fromTo(P("hearts"), { scale: 0.7, y: 20 }, { scale: 1, y: -30, duration: T_CUT - (T0 + DUR - 0.06), ease: "power1.out" }, T0 + DUR - 0.06);
+
+          // ---- "warna": quick punch toward Mummy peeking ----
+          const B0 = cam(1.18, 931, 695, 820, 760);
+          const B1 = cam(1.30, 931, 695, 820, 760);
+          const B2 = cam(1.34, 931, 700, 820, 750);
+          tl.fromTo(C, B0, Object.assign({ duration: 0.24, ease: "expo.out", immediateRender: false }, B1), T_WARNA - 0.14);
+          tl.fromTo(C, B1, Object.assign({ duration: T_CUT - (T_WARNA + 0.1), ease: "none", immediateRender: false }, B2), T_WARNA + 0.1);
+          draw("uff", T_WARNA - 0.02, 0.22);
+
+          // ---- hard cut: Mummy with the ladle, "kal phir wahi sawaal" ----
+          tl.set(P("shotA"), { opacity: 0 }, T_CUT);
+          tl.set(P("shotB"), { opacity: 1 }, T_CUT);
+          const C2 = P("cam2");
+          tl.fromTo(C2, cam(1.36, 700, 470, 540, 700), Object.assign({ duration: D - T_CUT, ease: "sine.out" }, cam(1.50, 690, 470, 540, 680)), T_CUT);
+          tl.fromTo(P("shotB"), { x: 22, scale: 1.05 }, { x: 0, scale: 1.05, duration: 0.1, ease: "power2.out" }, T_CUT);
+          draw("q", T_CUT + 0.08, 0.24);
+          tl.fromTo(P("q"), { scale: 1, rotation: 0, transformOrigin: "50% 25%" }, { scale: 1.05, rotation: 0, duration: D - T_CUT - 0.3, ease: "sine.out" }, T_CUT + 0.3);
+          tl.fromTo(P("ks"), { opacity: 0, scale: 0.4, rotation: 10, y: 50 }, { opacity: 1, scale: 1, rotation: -3, y: 0, duration: 0.36, ease: "back.out(1.7)" }, T_KAL - 0.06);
+          tl.to(P("ks"), { rotation: -1, y: -10, scale: 1.02, duration: D - T_KAL - 0.3, ease: "none" }, T_KAL + 0.3);
+          // comic ladle jolt on "sawaal"
+          tl.fromTo(P("shotB"), { x: 0, rotation: 0, scale: 1.05 }, { x: 12, rotation: 0.8, scale: 1.05, duration: 0.05, ease: "sine.inOut", yoyo: true, repeat: 3, immediateRender: false }, T_SAWAAL - 0.08);
+
+          window.__timelines["12-send"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

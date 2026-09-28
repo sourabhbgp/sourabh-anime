@@ -1,0 +1,169 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "Baloo 2"; font-weight: 800; font-style: normal; src: url("assets/fonts/baloo2-devanagari-800.woff2") format("woff2"); unicode-range: U+0900-097F, U+1CD0-1CFF, U+200C-200D, U+20A8, U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FF; }
+        @font-face { font-family: "Baloo 2"; font-weight: 800; font-style: normal; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+        .stage { position: absolute; inset: 0; overflow: hidden; font-family: "Baloo 2", sans-serif; font-weight: 800; background: #2A1810; }
+        .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+        .kb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .kb img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; }
+        .dd { position: absolute; overflow: visible; }
+        .dd path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+        .shade { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; background: linear-gradient(180deg, rgba(20,10,4,.28) 0%, rgba(20,10,4,0) 16%, rgba(20,10,4,0) 70%, rgba(20,10,4,.35) 100%); }
+        .stk { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; }
+        .stk-in { background: #FFC83D; color: #2A1810; font-family: "Baloo 2", sans-serif; font-weight: 800; line-height: 1.28; text-align: center; white-space: nowrap; border: 9px solid #2A1810; border-radius: 40px; box-shadow: 12px 14px 0 #2A1810; }
+.ov { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .flash { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; background: #FFFFFF; opacity: 0; }
+        .q { top: 930px; }
+        .q .stk-in { font-size: 118px; line-height: 1.12; padding: 30px 54px 18px; }
+        .q .l2 { display: block; font-size: 132px; }
+        .pay { top: 1080px; }
+        .pay .stk-in { background: #FFFFFF; font-size: 80px; line-height: 1.08; padding: 26px 50px 18px; }
+        .pay .big { display: block; font-size: 118px; color: #D93A1E; }
+      </style>
+
+      <div id="01-hook-root" data-composition-id="01-hook" data-width="1080" data-height="1920" style="position:absolute;inset:0">
+        <div class="stage">
+          <div class="cam" id="01-hook-cam">
+            <div class="shot" id="01-hook-a"><div class="kb" id="01-hook-akb"><img src="assets/img/s02b.png" alt="" /></div></div>
+            <div class="shot" id="01-hook-f" style="opacity:0"><div class="kb" id="01-hook-fkb"><img src="assets/img/01-fridge.png" alt="" /></div></div>
+            <div class="shot" id="01-hook-p" style="opacity:0"><div class="kb" id="01-hook-pkb"><img src="assets/img/s11.png" alt="" /></div></div>
+            <div class="shot" id="01-hook-b" style="opacity:0"><div class="kb" id="01-hook-bkb"><img src="assets/img/s02.png" alt="" /></div></div>
+          </div>
+          <div class="shade"></div>
+          <div class="ov" id="01-hook-ov"></div>
+          <div class="stk q" id="01-hook-q"><div class="stk-in" id="01-hook-qin">Khane mein<span class="l2">kya banau?</span></div></div>
+          <div class="stk pay" id="01-hook-pay" style="opacity:0"><div class="stk-in" id="01-hook-payin">Fridge ki photo =<span class="big">20 min dinner!</span></div></div>
+        </div>
+      </div>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const SID = "01-hook";
+          const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+          const NS = "http://www.w3.org/2000/svg";
+          const DEF = {
+            sweat: { color: "#8FD3FF", out: "#2A1810", cw: 7, ow: 14, fill: true,
+              paths: ["M50 8 C44 26 22 48 22 66 C22 84 36 94 50 94 C64 94 78 84 78 66 C78 48 56 26 50 8 Z", "M38 64 C36 72 40 80 46 82"] },
+            lines: { color: "#FFFFFF", out: "#2A1810", cw: 8, ow: 16,
+              paths: ["M50 8 L50 36", "M14 30 L32 48", "M86 30 L68 48"] },
+            qmark: { color: "#FFC83D", out: "#2A1810", cw: 9, ow: 19,
+              paths: ["M28 34 C28 10 74 8 74 34 C74 52 50 52 50 70", "M50 88 L50 89"] },
+            anger: { color: "#FF4D4D", out: "#2A1810", cw: 8, ow: 16,
+              paths: ["M40 12 C43 30 30 40 12 40", "M60 12 C57 30 70 40 88 40", "M40 88 C43 70 30 60 12 60", "M60 88 C57 70 70 60 88 60"] },
+            wave: { color: "#FFFFFF", out: "#2A1810", cw: 7, ow: 15,
+              paths: ["M22 30 C34 42 34 58 22 70", "M42 16 C62 36 62 64 42 84", "M62 4 C88 34 88 66 62 96"] },
+            scribble: { color: "#2A1810", out: "#FFFFFF", cw: 6, ow: 14,
+              paths: ["M20 52 C8 24 46 10 58 30 C70 8 98 28 82 50 C98 72 62 92 50 72 C38 94 4 78 20 52 Z", "M34 52 C38 36 62 34 64 48 C66 62 44 64 42 52 C40 42 54 40 55 50"] }
+          };
+          function doodle(parent, name, kind, x, y, size, rot) {
+            const d = DEF[kind];
+            const svg = document.createElementNS(NS, "svg");
+            svg.setAttribute("viewBox", "0 0 100 100");
+            svg.setAttribute("class", "dd");
+            svg.setAttribute("id", SID + "-" + name);
+            svg.style.left = (x - size / 2) + "px"; svg.style.top = (y - size / 2) + "px";
+            svg.style.width = size + "px"; svg.style.height = size + "px";
+            gsap.set(svg, { rotation: rot, transformOrigin: "50% 50%" });
+            svg.style.opacity = "0";
+            const segs = [];
+            d.paths.forEach((pd, i) => {
+              const o = document.createElementNS(NS, "path");
+              o.setAttribute("d", pd); o.setAttribute("stroke", d.out); o.setAttribute("stroke-width", d.ow);
+              const c = document.createElementNS(NS, "path");
+              c.setAttribute("d", pd); c.setAttribute("stroke", d.color); c.setAttribute("stroke-width", d.cw);
+              if (d.fill && i === 0) { c.style.fill = d.color; c.style.fillOpacity = "0"; }
+              svg.appendChild(o); svg.appendChild(c);
+              segs.push([o, c]);
+            });
+            parent.appendChild(svg);
+            segs.forEach((pair) => pair.forEach((p) => { const L = p.getTotalLength(); p.style.strokeDasharray = L; p.style.strokeDashoffset = L; p.__L = L; }));
+            return { svg, segs, fill: d.fill ? segs[0][1] : null };
+          }
+          function draw(tl, dd, t, dur, stag) {
+            tl.fromTo(dd.svg, { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(2)" }, t);
+            dd.segs.forEach((pair, i) => pair.forEach((p) => {
+              tl.fromTo(p, { strokeDashoffset: p.__L }, { strokeDashoffset: 0, duration: dur, ease: "power2.out" }, t + i * stag);
+            }));
+            if (dd.fill) tl.fromTo(dd.fill, { fillOpacity: 0 }, { fillOpacity: 1, duration: 0.15, ease: "none" }, t + dur * 0.8);
+          }
+          function shake(tl, el, t, amp) {
+            const k = [[1, -0.6], [-0.9, 0.8], [0.7, -0.9], [-0.6, 0.5], [0.4, -0.3], [-0.2, 0.2], [0, 0]];
+            k.forEach((v, i) => tl.to(el, { x: v[0] * amp, y: v[1] * amp, duration: 0.04, ease: "none" }, t + i * 0.04));
+          }
+
+          const tl = gsap.timeline({ paused: true });
+          const akb = P("akb"), fkb = P("fkb"), pkb = P("pkb"), bkb = P("bkb"), ov = P("ov");
+          gsap.set(akb, { transformOrigin: "468px 430px" });
+          gsap.set(fkb, { transformOrigin: "540px 700px" });
+          gsap.set(pkb, { transformOrigin: "560px 800px" });
+          gsap.set(bkb, { transformOrigin: "576px 420px" });
+          const cut = (id, t) => tl.fromTo(P(id), { opacity: 0 }, { opacity: 1, duration: 0.001, ease: "none", immediateRender: false }, t);
+          const hide = (id, t) => tl.fromTo(P(id), { opacity: 1 }, { opacity: 0, duration: 0.001, ease: "none", immediateRender: false }, t);
+          gsap.set([P("f"), P("p"), P("b")], { opacity: 0 });
+
+          // 0 to 0.95: tight on Mummy's exasperated face, the question stuck under it
+          tl.fromTo(akb, { scale: 1.55, x: 72, y: 130 }, { scale: 1.68, x: 60, y: 150, duration: 0.95, ease: "power1.in" }, 0);
+          tl.fromTo(P("qin"), { scale: 0.86, rotation: -7 }, { scale: 1, rotation: -4, duration: 0.34, ease: "back.out(2.2)" }, 0);
+          tl.to(P("qin"), { rotation: -2, y: -10, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 1 }, 0.34);
+          const att = doodle(akb, "att", "lines", 650, 300, 110, 34);
+          const att2 = doodle(akb, "att2", "lines", 290, 300, 100, -34);
+          draw(tl, att, 0.06, 0.16, 0.04);
+          draw(tl, att2, 0.16, 0.16, 0.04);
+          tl.to(att.svg, { scale: 1.22, rotation: 44, duration: 0.13, ease: "sine.inOut", yoyo: true, repeat: 3 }, 0.24);
+          tl.to(att2.svg, { scale: 1.22, rotation: -44, duration: 0.13, ease: "sine.inOut", yoyo: true, repeat: 3 }, 0.28);
+
+          // Question marks pop on "kya"
+          const q1 = doodle(ov, "q1", "qmark", 130, 470, 190, -14);
+          const q2 = doodle(ov, "q2", "qmark", 945, 360, 200, 14);
+          const q3 = doodle(ov, "q3", "qmark", 930, 720, 160, 26);
+          draw(tl, q1, 0.42, 0.16, 0.1);
+          draw(tl, q2, 0.54, 0.16, 0.1);
+          draw(tl, q3, 0.66, 0.16, 0.1);
+
+          // 0.95: hard cut to the payoff, the fridge
+          cut("f", 0.95);
+          hide("q", 0.95);
+          hide("ov", 0.95);
+          tl.fromTo(fkb, { scale: 1.3, x: 0, y: 0 }, { scale: 1.14, y: -20, duration: 0.4, ease: "power2.out" }, 0.95);
+          tl.to(fkb, { scale: 1.11, duration: 0.1, ease: "none" }, 1.35);
+          tl.fromTo(P("pay"), { opacity: 0 }, { opacity: 1, duration: 0.001, ease: "none" }, 0.95);
+          tl.fromTo(P("payin"), { scale: 1.5, rotation: 8 }, { scale: 1, rotation: 3, duration: 0.2, ease: "expo.out" }, 0.95);
+          shake(tl, P("cam"), 0.99, 12);
+
+          // 1.45: hard cut to the plate
+          cut("p", 1.45);
+          tl.fromTo(pkb, { scale: 1.3, x: 0, y: -140 }, { scale: 1.2, x: 10, y: -150, duration: 0.4, ease: "power2.out" }, 1.45);
+          tl.to(pkb, { scale: 1.17, x: 16, duration: 0.25, ease: "none" }, 1.85);
+          tl.to(P("payin"), { scale: 1.08, rotation: 1, duration: 0.1, ease: "power2.out" }, 1.46);
+          tl.to(P("payin"), { scale: 1.02, rotation: 2, duration: 0.25, ease: "back.out(2)" }, 1.56);
+          tl.to(P("payin"), { scale: 1.04, y: -8, duration: 0.29, ease: "none" }, 1.81);
+          const sp = doodle(pkb, "sp", "lines", 820, 700, 150, 40);
+          draw(tl, sp, 1.5, 0.16, 0.04);
+
+          // 2.1: hard cut back to Mummy, the daily question again
+          cut("b", 2.1);
+          hide("pay", 2.1);
+          tl.fromTo(bkb, { scale: 1.16, x: 30, y: 0 }, { scale: 1.3, x: -24, y: 16, duration: 0.68, ease: "power1.out" }, 2.1);
+          tl.fromTo(P("q"), { opacity: 0 }, { opacity: 1, duration: 0.001, ease: "none", immediateRender: false }, 2.1);
+          tl.fromTo(ov, { opacity: 0 }, { opacity: 1, duration: 0.001, ease: "none", immediateRender: false }, 2.1);
+          tl.fromTo(P("qin"), { scale: 0.7, rotation: -9, y: 0 }, { scale: 1, rotation: -4, y: 0, duration: 0.28, ease: "back.out(2.2)", immediateRender: false }, 2.1);
+          tl.to(P("qin"), { scale: 1.04, rotation: -3, y: -8, duration: 0.4, ease: "none" }, 2.38);
+          tl.fromTo([q1.svg, q2.svg, q3.svg], { scale: 0.6 }, { scale: 1, duration: 0.24, ease: "back.out(2.4)", stagger: 0.06, immediateRender: false }, 2.12);
+          tl.to(q1.svg, { rotation: -4, y: -14, duration: 0.4, ease: "sine.inOut" }, 2.38);
+          tl.to(q2.svg, { rotation: 6, y: -12, duration: 0.36, ease: "sine.inOut" }, 2.42);
+          tl.to(q3.svg, { rotation: 16, y: -10, duration: 0.3, ease: "sine.inOut" }, 2.46);
+          window.__timelines["01-hook"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

@@ -1,0 +1,528 @@
+<!doctype html>
+<html><head><meta charset="UTF-8"></head><body>
+<template>
+<style>
+@font-face { font-family: 'Baloo 2'; font-style: normal; font-weight: 800;
+  src: url('assets/fonts/baloo2-latin-800.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+[id="09-answer-root"] { position: absolute; inset: 0; }
+/* ==== chat-engine.css BEGIN (copy of lib/chat-engine.css, do not edit here) ==== */
+/* chat-engine.css: our own generic AI chat UI for 9:16 reels (1080x1920).
+   Pair with chat-engine.js. Sub-compositions cannot load local files, so both are pasted
+   verbatim into each scene between the "chat-engine BEGIN/END" markers.
+   Geometry (screen px): panel x 40..1000, y 210..1280. Header 100 tall. Message viewport
+   panel-local y 100..916 (screen 310..1126, 816 tall). Composer: 24px inset from the panel's
+   bottom; compact 120 tall, with an attachment 277 tall. Option cards 235 tall on a 255 step.
+   All sizes are fixed (border-box) so scenes can compute positions without measuring. */
+.ce-stage, .ce-stage * { box-sizing: border-box; }
+.ce-stage { position: absolute; inset: 0; font-family: Inter, sans-serif; color: #EAF0F8; }
+.ce-glow { position: absolute; left: 20px; top: 250px; width: 1000px; height: 1000px; border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(70,98,170,.30), rgba(70,98,170,0)); }
+.ce-panel { position: absolute; left: 40px; top: 210px; width: 960px; height: 1070px; border-radius: 52px;
+  overflow: hidden; background: linear-gradient(180deg, #141D34 0%, #0F1629 100%);
+  border: 1.5px solid #24314F;
+  box-shadow: 0 50px 120px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.03) inset; }
+.ce-head { position: absolute; left: 0; right: 0; top: 0; height: 100px; display: flex; align-items: center;
+  justify-content: space-between; padding: 0 34px; border-bottom: 1px solid rgba(36,49,79,.8); }
+.ce-head .ttl { font: 700 40px/1 Inter, sans-serif; letter-spacing: -0.01em; color: #EAF0F8; }
+.ce-head .ic { width: 44px; height: 44px; opacity: .75; }
+.ce-view { position: absolute; left: 0; right: 0; top: 100px; height: 816px; overflow: hidden;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 44px, #000 100%);
+  mask-image: linear-gradient(to bottom, transparent 0, #000 44px, #000 100%); }
+.ce-scroll { position: absolute; left: 0; top: 0; width: 960px; height: 816px; }
+
+/* empty state */
+.ce-empty { position: absolute; left: 0; right: 0; top: 250px; display: flex; flex-direction: column; align-items: center; gap: 26px; }
+.ce-empty .spk { position: relative; width: 150px; height: 150px; }
+.ce-empty .spk .halo { position: absolute; inset: -40px; border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(147,166,196,.28), rgba(147,166,196,0)); }
+.ce-empty .spk svg { position: absolute; inset: 0; width: 150px; height: 150px; }
+.ce-empty .hi { font: 700 58px/1.1 Inter, sans-serif; letter-spacing: -0.01em; color: #EAF0F8; }
+
+/* composer */
+.ce-comp { position: absolute; left: 24px; right: 24px; bottom: 24px; padding: 18px; border-radius: 60px;
+  background: #182241; border: 1.5px solid #2A3960; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+.ce-comp.tall { border-radius: 44px; }
+.ce-comp .att { display: block; height: 140px; margin: 0 0 14px 8px; }
+.ce-comp .att .th { position: relative; width: 140px; height: 140px; border-radius: 24px; overflow: hidden;
+  border: 1.5px solid #34467A; }
+.ce-comp .att img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.ce-comp .row { display: flex; align-items: flex-end; gap: 16px; }
+.ce-btn { position: relative; flex: 0 0 84px; width: 84px; height: 84px; border-radius: 50%; display: grid; place-items: center; }
+.ce-btn svg { width: 42px; height: 42px; }
+.ce-btn.plus { background: #22305A; border: 1.5px solid #34467A; }
+.ce-btn.send { background: #2A3960; }
+.ce-btn.send.on { background: #EAF0F8; }
+.ce-field { flex: 1 1 auto; min-height: 84px; padding: 12px 4px; font: 500 44px/60px Inter, sans-serif; color: #EAF0F8;
+  position: relative; word-wrap: break-word; }
+.ce-field .ph { position: absolute; left: 4px; top: 12px; white-space: nowrap; color: #6F82A3; }
+.ce-field .caret { display: inline-block; width: 3px; height: 48px; margin-left: 2px; vertical-align: -8px;
+  background: #F2B33D; border-radius: 2px; }
+
+/* user message: photo above a text bubble, right aligned, anchored by its bottom */
+.ce-user { position: absolute; right: 32px; display: flex; flex-direction: column; align-items: flex-end; gap: 14px; }
+.ce-user .img { width: 220px; height: 220px; border-radius: 28px; overflow: hidden; border: 1.5px solid #34467A; }
+.ce-user .img img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.ce-user .bub { max-width: 800px; padding: 22px 28px; border-radius: 36px 36px 12px 36px; background: #24335E;
+  border: 1.5px solid #30437A; font: 500 46px/1.35 Inter, sans-serif; color: #EAF0F8; }
+.ce-hl { border-radius: 10px; padding: 0 4px; margin: 0 -4px; background-color: rgba(242,179,61,0);
+  -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+
+/* AI side */
+.ce-ava { position: absolute; left: 24px; width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center;
+  background: #1B2645; border: 1.5px solid #2E3E6A; }
+.ce-ava svg { width: 36px; height: 36px; }
+.ce-dots { position: absolute; left: 104px; height: 64px; width: 128px; border-radius: 32px; background: #182241;
+  border: 1.5px solid #26345A; display: flex; align-items: center; justify-content: center; gap: 12px; }
+.ce-dots i { display: block; width: 16px; height: 16px; border-radius: 50%; background: #93A6C4; opacity: .55; }
+.ce-say { position: absolute; left: 104px; right: 24px; font: 500 40px/1.4 Inter, sans-serif; color: #93A6C4;
+  white-space: nowrap; overflow: hidden; text-overflow: clip;
+  -webkit-mask-image: linear-gradient(to right, #000 40%, transparent 88%); mask-image: linear-gradient(to right, #000 40%, transparent 88%); }
+
+/* option card: fixed 235 tall */
+.ce-card { position: absolute; left: 24px; right: 24px; height: 235px; border-radius: 32px; padding: 16px;
+  display: flex; gap: 28px; align-items: center; background: #151F38; border: 1.5px solid #26345A;
+  box-shadow: 0 14px 34px rgba(0,0,0,.28); }
+.ce-card .ph { position: relative; flex: 0 0 200px; width: 200px; height: 200px; border-radius: 24px; overflow: hidden; }
+.ce-card .ph img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.ce-card .tx { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; min-width: 0; }
+.ce-card .nm { font: 700 52px/1.08 Inter, sans-serif; letter-spacing: -0.015em; color: #EAF0F8; }
+.ce-card .chip { display: inline-flex; align-items: center; gap: 10px; padding: 6px 18px 6px 14px; border-radius: 999px;
+  font: 600 36px/1.2 Inter, sans-serif; color: #93A6C4; background: #1D2950; font-variant-numeric: tabular-nums; }
+.ce-card .chip svg { width: 32px; height: 32px; }
+.ce-card .ring { position: absolute; inset: -6px; border-radius: 37px; border: 4px solid #F2B33D; opacity: 0;
+  box-shadow: 0 0 36px rgba(242,179,61,.35); }
+
+/* "my pick" card */
+.ce-pick { position: absolute; left: 24px; right: 24px; border-radius: 32px; padding: 26px 32px 30px;
+  background: linear-gradient(180deg, #1A2447, #141D36); border: 1.5px solid #2E3E6A; }
+.ce-pick .lbl { display: flex; align-items: center; gap: 10px; font: 700 34px/1 Inter, sans-serif; letter-spacing: .08em;
+  text-transform: uppercase; color: #93A6C4; margin-bottom: 18px; }
+.ce-pick .lbl svg { width: 34px; height: 34px; }
+.ce-pick .txt { font: 500 44px/1.35 Inter, sans-serif; color: #EAF0F8; }
+.ce-pick .txt b { font-weight: 700; }
+
+/* photo picker sheet (inside the panel, rises from its bottom) */
+.ce-sheet { position: absolute; left: 0; right: 0; bottom: 0; height: 760px; border-radius: 40px 40px 0 0;
+  background: #1A2340; border-top: 1.5px solid #2E3E6A; box-shadow: 0 -30px 60px rgba(0,0,0,.45); }
+.ce-sheet .grab { position: absolute; left: 50%; top: 16px; width: 84px; height: 8px; margin-left: -42px; border-radius: 4px; background: #3A4A74; }
+.ce-sheet .st { position: absolute; left: 32px; top: 50px; font: 700 42px/1 Inter, sans-serif; color: #EAF0F8; }
+.ce-sheet .sm { position: absolute; right: 32px; top: 55px; font: 600 36px/1 Inter, sans-serif; color: #93A6C4; }
+.ce-sheet .tile { position: absolute; width: 296px; height: 296px; border-radius: 22px; overflow: hidden; background: #22305A; }
+.ce-sheet .tile .blur { position: absolute; inset: -40px; width: calc(100% + 80px); height: calc(100% + 80px); object-fit: cover; filter: blur(16px) brightness(.62) saturate(.9); }
+.ce-sheet .tile img.sharp { display: block; width: 100%; height: 100%; object-fit: cover; }
+.ce-sheet .tile .pring { position: absolute; inset: 0; border-radius: 22px; border: 6px solid #F2B33D; opacity: 0; }
+.ce-sheet .tile .chk { position: absolute; right: 14px; top: 14px; width: 52px; height: 52px; border-radius: 50%;
+  background: #F2B33D; display: grid; place-items: center; opacity: 0; }
+.ce-sheet .tile .chk svg { width: 30px; height: 30px; }
+
+/* flying photo, finger tap, ripple (stage level, screen coordinates) */
+.ce-fly { position: absolute; left: 0; top: 0; border-radius: 22px; overflow: hidden; opacity: 0; transform-origin: 0 0;
+  box-shadow: 0 24px 50px rgba(0,0,0,.5); }
+.ce-fly img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.ce-finger { position: absolute; left: -44px; top: -44px; width: 88px; height: 88px; border-radius: 50%;
+  background: rgba(234,240,248,.30); border: 3px solid rgba(234,240,248,.9);
+  box-shadow: 0 10px 30px rgba(0,0,0,.4); opacity: 0; }
+.ce-ripple { position: absolute; left: -44px; top: -44px; width: 88px; height: 88px; border-radius: 50%;
+  border: 5px solid #F2B33D; opacity: 0; }
+/* ==== chat-engine.css END ==== */
+/* ==== chat-sequence extras (08-prompt, 09-answer, 10-pick share this block) ====
+   Same geometry as 06-photo .chatcam: a 738x954 panel zoomed 1.3x to screen x 40..999, y 240..1480.
+   Light warm theme. Author-space text stays left of x 692 (screen 940).
+   Pushes scale the scroll layer only, so the header never moves. */
+.fx-bgk { position: absolute; inset: 0; overflow: hidden; background: #F3E6D6; }
+.fx-bgk img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block;
+  filter: blur(26px) saturate(1.05); transform-origin: 50% 50%; }
+.fx-bgk .wash { position: absolute; inset: 0; background: rgba(255,247,238,.38); }
+.fx-zoom { position: absolute; left: 0; top: 0; width: 738px; height: 954px; transform-origin: 0 0; transform: translate(40px, 240px) scale(1.3); }
+.fx-zoom .ce-glow { display: none; }
+.fx-zoom .ce-panel { left: 0; top: 0; width: 738px; height: 954px; background: #FFFFFF; border: 1.5px solid #E6E1DA;
+  box-shadow: 0 40px 90px rgba(80,50,20,.28); }
+.fx-zoom .ce-head { border-bottom: 1px solid #ECECEC; }
+.fx-zoom .ce-head .ttl { color: #0D0D0D; }
+.fx-zoom .ce-view { height: 700px; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 14px, #000 100%);
+  mask-image: linear-gradient(to bottom, transparent 0, #000 14px, #000 100%); }
+.fx-zoom .ce-scroll { width: 738px; height: 700px; transform-origin: 369px 350px; }
+.fx-zoom .ce-comp { right: 34px; background: #F4F4F4; border: 1.5px solid #E3E3E3; box-shadow: 0 6px 18px rgba(0,0,0,.06); }
+.fx-zoom .ce-btn.plus { background: #FFFFFF; border: 1.5px solid #DADADA; }
+.fx-zoom .ce-btn.send { background: #D7D7D7; }
+.fx-zoom .ce-btn.send.on { background: #0D0D0D; }
+.fx-zoom .ce-field { color: #0D0D0D; }
+.fx-zoom .ce-field .ph { color: #8E8E8E; }
+.fx-zoom .ce-user { right: 46px; gap: 12px; }
+.ce-user .img.tall { width: 280px; height: 498px; border-radius: 28px; border: 1.5px solid #E3E3E3; }
+.fx-zoom .ce-user .bub { max-width: 600px; padding: 18px 26px; border-radius: 30px; background: #F0F0F0; border: none;
+  font-size: 40px; line-height: 1.35; color: #0D0D0D; }
+.fx-zoom .ce-ava { left: 20px; width: 56px; height: 56px; background: #FFFFFF; border: 1.5px solid #E3E3E3; }
+.fx-zoom .ce-ava svg { width: 32px; height: 32px; }
+.fx-zoom .ce-ava svg path { fill: #0D0D0D; }
+.fx-zoom .ce-dots { left: 88px; height: 56px; width: 116px; background: #F4F4F4; border: 1.5px solid #E6E6E6; }
+.fx-zoom .ce-dots i { background: #6B6B6B; }
+.fx-zoom .ce-ripple { left: -2px; top: -2px; border-color: #0D0D0D; }
+.fx-ill { position: absolute; inset: 0; overflow: hidden; background: #3A2616; }
+.fx-ill .kb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 50% 50%; }
+.fx-ill .kb img { display: block; width: 1080px; height: 1920px; object-fit: cover; }
+.fx-ill .vig { position: absolute; inset: 0;
+  background: radial-gradient(130% 85% at 50% 42%, rgba(40,20,5,0) 58%, rgba(40,20,5,.38) 100%); }
+.fx-say { position: absolute; left: 88px; width: 560px; font: 500 40px/1.4 Inter, sans-serif; color: #0D0D0D; }
+.fx-card { position: absolute; left: 20px; width: 668px; border-radius: 26px; padding: 0 18px 0 16px;
+  display: flex; align-items: center; gap: 14px; background: #FFFFFF; border: 1.5px solid #E5E5E5;
+  box-shadow: 0 6px 16px rgba(0,0,0,.06); font-family: Inter, sans-serif; }
+.fx-card .ring { position: absolute; inset: -6px; border-radius: 31px; border: 5px solid #F2B33D; opacity: 0;
+  box-shadow: 0 0 30px rgba(242,179,61,.45); }
+.fx-card .tx { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; min-width: 0; }
+.fx-card .nm { font: 700 47px/1.08 Inter, sans-serif; letter-spacing: -0.02em; color: #0D0D0D; }
+.fx-card .meta { display: flex; align-items: center; gap: 10px; }
+.fx-chip { display: inline-flex; align-items: center; gap: 8px; padding: 4px 14px 4px 10px; border-radius: 999px;
+  font: 600 32px/1.2 Inter, sans-serif; color: #5D5D5D; background: #F0F0F0; font-variant-numeric: tabular-nums; }
+.fx-chip svg { width: 28px; height: 28px; }
+.fx-best { display: inline-block; padding: 4px 18px; border-radius: 999px; font: 800 30px/1.2 Inter, sans-serif;
+  color: #1A1204; background: #F7C548; }
+.fx-medal { position: relative; flex: 0 0 58px; width: 58px; height: 58px; border-radius: 50%;
+  display: grid; place-items: center; font: 800 32px/1 Inter, sans-serif; font-variant-numeric: tabular-nums; }
+.fx-medal::after { content: ''; position: absolute; inset: 5px; border-radius: 50%; border: 2px solid rgba(255,255,255,.55); }
+.fx-medal.g { color: #5A3C05; background: radial-gradient(circle at 34% 28%, #FFEFB0 0%, #F7C548 45%, #C98E14 100%); box-shadow: 0 0 0 3px #A87612; }
+.fx-medal.s { color: #3A4556; background: radial-gradient(circle at 34% 28%, #FFFFFF 0%, #D5DCE6 45%, #8F9BAD 100%); box-shadow: 0 0 0 3px #7D889A; }
+.fx-medal.b { color: #4A2710; background: radial-gradient(circle at 34% 28%, #FFD6B0 0%, #E09A5E 45%, #A65C25 100%); box-shadow: 0 0 0 3px #8C4C1C; }
+.fx-mini { display: inline-grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; vertical-align: -6px;
+  font: 800 24px/1 Inter, sans-serif; color: #5A3C05; background: radial-gradient(circle at 34% 28%, #FFEFB0 0%, #F7C548 45%, #C98E14 100%);
+  box-shadow: 0 0 0 3px #A87612; margin: 0 4px; }
+.fx-pick { position: absolute; left: 20px; width: 668px; border-radius: 26px; padding: 20px 26px 22px;
+  background: #F7F7F8; border: 1.5px solid #E3E3E3; box-shadow: 0 -10px 30px rgba(0,0,0,.10);
+  font: 500 40px/1.4 Inter, sans-serif; color: #0D0D0D; }
+.fx-pick b { font-weight: 700; }
+.fx-hl { border-radius: 8px; padding: 0 4px; margin: 0 -4px; background-color: rgba(255,224,138,0);
+  -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+/* dictation composer (08) */
+.fx-zoom .fx-dict { height: 306px; }
+.fx-dtext { height: 168px; margin-bottom: 12px; padding: 0 44px 0 16px; font: 500 40px/54px Inter, sans-serif; color: #0D0D0D; }
+.fx-dtext .caret { display: inline-block; width: 3px; height: 42px; margin-left: 4px; vertical-align: -7px; background: #0D0D0D; border-radius: 2px; }
+.fx-wave { flex: 1 1 auto; height: 84px; display: flex; align-items: center; justify-content: center; gap: 8px; }
+.fx-wave i { display: block; width: 8px; height: 52px; border-radius: 4px; background: #0D0D0D; transform: scaleY(.2); }
+.fx-btns { position: relative; flex: 0 0 84px; width: 84px; height: 84px; }
+.fx-btns .ce-btn { position: absolute; left: 0; top: 0; }
+.fx-mic { background: #0D0D0D; }
+.fx-pulse { position: absolute; left: 0; top: 0; width: 84px; height: 84px; border-radius: 50%; border: 4px solid #0D0D0D; opacity: 0; }
+/* cartoon doodles over the illustrations */
+.fx-steam { position: absolute; width: 90px; height: 270px; opacity: 0; filter: blur(2px); }
+.fx-spark { position: absolute; width: 70px; height: 70px; transform: scale(0); }
+.fx-fleck { position: absolute; left: 0; top: 0; border-radius: 45%; opacity: 0; border: 2px solid rgba(59,42,30,.6); }
+/* ==== chat-sequence extras END ==== */
+/* plain-text assistant answer (09, 10) */
+.fx-ans { position: absolute; left: 24px; width: 640px; font: 500 40px/1.4 Inter, sans-serif; color: #0D0D0D; }
+.fx-ans .p { margin: 0 0 14px; }
+.fx-ans .it { margin: 0 0 14px; }
+.fx-ans .nm { font: 700 43px/1.28 Inter, sans-serif; letter-spacing: -0.015em; }
+.fx-ans .nm .tag { font-weight: 500; }
+.fx-ans .tm { font-variant-numeric: tabular-nums; }
+.fx-ans .fx-mini { width: 40px; height: 40px; font-size: 23px; vertical-align: -5px; margin: 0 8px 0 2px; }
+.fx-mini.s { color: #3A4556; background: radial-gradient(circle at 34% 28%, #FFFFFF 0%, #D5DCE6 45%, #8F9BAD 100%); box-shadow: 0 0 0 3px #7D889A; }
+.fx-mini.b { color: #4A2710; background: radial-gradient(circle at 34% 28%, #FFD6B0 0%, #E09A5E 45%, #A65C25 100%); box-shadow: 0 0 0 3px #8C4C1C; }
+.fx-hw { border-radius: 6px; background-color: rgba(255,226,122,0); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.fx-dstk { position: absolute; left: 540px; top: 420px; padding: 2px 44px 10px; border-radius: 999px; white-space: nowrap;
+  font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 84px; line-height: 1.15; color: #3B2A1E;
+  background: #FFC83D; border: 7px solid #3B2A1E; box-shadow: 9px 11px 0 #3B2A1E; }
+
+.p09-bang { position: absolute; width: 120px; height: 200px; transform-origin: 50% 100%; }
+.p09-bang svg { width: 120px; height: 200px; }
+</style>
+<div id="09-answer-root" data-composition-id="09-answer" data-width="1080" data-height="1920">
+  <div class="ce-stage">
+    <div class="fx-bgk"><img id="09-answer-bgimg" src="assets/img/s10.png" alt=""><div class="wash"></div></div>
+    <div class="fx-zoom">
+    <div class="ce-panel">
+      <div class="ce-head">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#5D5D5D" stroke-width="2" stroke-linecap="round"><path d="M4 8h16M4 16h10"/></svg>
+        <div class="ttl">ChatGPT</div>
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#5D5D5D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6"/><path d="M17.5 3.5l3 3L12 15l-4 1 1-4z"/></svg>
+      </div>
+
+      <div class="ce-view">
+        <div class="ce-scroll" id="09-answer-scroll">
+          <div class="ce-user" style="top:40px"><div class="img tall"><img src="assets/img/01-fridge.png" alt=""></div></div>
+          <div class="ce-user" style="top:550px"><div class="bub">Isse aadhe ghante mein kya ban sakta hai? Teen option do, best bhi batao.</div></div>
+          <div class="ce-dots" id="09-answer-dots" style="top:780px;left:24px"><i id="09-answer-d0"></i><i id="09-answer-dd1"></i><i id="09-answer-dd2"></i></div>
+          <div class="fx-ans" id="09-answer-ans" style="top:780px">
+            <div class="p" id="09-answer-say"></div>
+            <div class="it" id="09-answer-i1"><div class="nm"><span class="fx-mini" id="09-answer-m1">1</span>1. <span class="fx-hw" id="09-answer-a0">Spicy </span><span class="fx-hw" id="09-answer-a1">Egg </span><span class="fx-hw" id="09-answer-a2">Fried </span><span class="fx-hw" id="09-answer-a3">Rice</span>, <span class="tag fx-hw" id="09-answer-best">Best</span></div><div class="tm">Time: 15-20 min</div></div>
+            <div class="it" id="09-answer-i2"><div class="nm"><span class="fx-mini s" id="09-answer-m2">2</span>2. <span class="fx-hw" id="09-answer-b0">Palak </span><span class="fx-hw" id="09-answer-b1">Paneer </span><span class="fx-hw" id="09-answer-b2">+ </span><span class="fx-hw" id="09-answer-b3">Rice</span></div><div class="tm">Time: 25-30 min</div></div>
+            <div class="it" id="09-answer-i3"><div class="nm"><span class="fx-mini b" id="09-answer-m3">3</span>3. <span class="fx-hw" id="09-answer-c0">Masala </span><span class="fx-hw" id="09-answer-c1">Egg </span><span class="fx-hw" id="09-answer-c2">&amp; </span><span class="fx-hw" id="09-answer-c3">Tomato </span><span class="fx-hw" id="09-answer-c4">Rice</span></div><div class="tm">Time: 20-25 min</div></div>
+            <div class="p" id="09-answer-pick"><span class="w">Meri</span> <span class="w">pick:</span> <span class="w fx-mini">1</span><span class="w"><b>Spicy</b></span> <span class="w"><b>Egg</b></span> <span class="w"><b>Fried</b></span> <span class="w"><b>Rice</b>,</span> <span class="fx-hw" id="09-answer-hl"><span class="w">20</span> <span class="w">min</span> <span class="w">ke</span> <span class="w">andar</span></span> <span class="w">ho</span> <span class="w">jayega</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="ce-comp" id="09-answer-comp1">
+        <div class="row">
+          <div class="ce-btn plus"><svg viewBox="0 0 24 24" fill="none" stroke="#0D0D0D" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></div>
+          <div class="ce-field"><span class="ph">Message</span></div>
+          <div class="ce-btn send" style="color:#FFFFFF"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></div>
+        </div>
+      </div>
+
+    </div>
+    </div>
+  </div>
+  <!-- reaction shot: Mummy and Beta surprised -->
+  <div class="fx-ill" id="09-answer-ill">
+    <div class="kb" id="09-answer-kb"><img src="assets/img/s08.png" alt=""></div>
+    <div class="vig"></div>
+    <div class="p09-bang" id="09-answer-b1" style="left:80px;top:260px">
+      <svg viewBox="0 0 120 200"><path d="M40 8 H84 L74 128 H50 Z" fill="#FFC83D" stroke="#3B2A1E" stroke-width="7" stroke-linejoin="round"/><circle cx="62" cy="165" r="22" fill="#FFC83D" stroke="#3B2A1E" stroke-width="7"/></svg>
+    </div>
+    <div class="p09-bang" id="09-answer-b2" style="left:945px;top:230px">
+      <svg viewBox="0 0 120 200"><path d="M40 8 H84 L74 128 H50 Z" fill="#FFC83D" stroke="#3B2A1E" stroke-width="7" stroke-linejoin="round"/><circle cx="62" cy="165" r="22" fill="#FFC83D" stroke="#3B2A1E" stroke-width="7"/></svg>
+    </div>
+    <svg class="fx-spark" id="09-answer-s1" style="left:150px;top:1150px" viewBox="-12 -12 24 24"><path d="M0 -12 C1 -3 3 -1 12 0 C3 1 1 3 0 12 C-1 3 -3 1 -12 0 C-3 -1 -1 -3 0 -12Z" fill="#FFE27A" stroke="#3B2A1E" stroke-width="1.2"/></svg>
+    <svg class="fx-spark" id="09-answer-s2" style="left:600px;top:1000px" viewBox="-12 -12 24 24"><path d="M0 -12 C1 -3 3 -1 12 0 C3 1 1 3 0 12 C-1 3 -3 1 -12 0 C-3 -1 -1 -3 0 -12Z" fill="#FFF6E6" stroke="#3B2A1E" stroke-width="1.2"/></svg>
+    <svg class="fx-spark" id="09-answer-s3" style="left:840px;top:820px" viewBox="-12 -12 24 24"><path d="M0 -12 C1 -3 3 -1 12 0 C3 1 1 3 0 12 C-1 3 -3 1 -12 0 C-3 -1 -1 -3 0 -12Z" fill="#FFE27A" stroke="#3B2A1E" stroke-width="1.2"/></svg>
+  </div>
+  <div class="fx-dstk" id="09-answer-d1">Egg Fried Rice!</div>
+  <div class="fx-dstk" id="09-answer-d2">Palak Paneer!</div>
+  <div class="fx-dstk" id="09-answer-d3">Masala Egg Rice!</div>
+</div>
+<script>
+// engine and scene share one block: the runtime scopes each <script> separately
+// ==== chat-engine.js BEGIN (copy of lib/chat-engine.js, do not edit here) ====
+// chat-engine.js: deterministic helpers for the chat UI in chat-engine.css.
+// Usage (inside a scene's single <script>, the runtime scopes each <script> separately,
+// so paste this file above the scene code in the same block):
+//   const tl = gsap.timeline({ paused: true });
+//   const C = ChatEngine(tl, 3.637);             // scene duration from specs/<id>.json
+//   C.typeText(el, "Hello", 0.3, 1.2);           // characters appear 0.3..1.2 s
+//   C.streamWords(el, "A longer answer", 0.2, 0.9);
+//   C.bubbleIn(el, 1.4);  C.tap(finger, ripple, x, y, 2.0);  C.dots([d1,d2,d3], 5, 6.6);
+//   C.hl(span, 2.3, true);  C.hook(t => { ... pure function of time ... });
+//   C.finish();                                  // adds the driver, renders t=0
+//   register tl under the scene id on window.__timelines
+// Every text state and hook is a pure function of timeline time, rendered by one driver
+// tween spanning the whole scene, so any seek order gives the same frame.
+function ChatEngine(tl, dur) {
+  const GOLD = '#F2B33D', INK = '#EAF0F8';
+  const texts = [], hooks = [];
+  const E = { GOLD, INK };
+  const clamp01 = v => Math.max(0, Math.min(1, v));
+  E.clamp01 = clamp01;
+  // state applied now and as a time-0 set (GSAP reverts zero-time sets on seek to 0)
+  E.set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+
+  // text reveal: o.before shown before t0, o.clearAt/o.cleared swap the text out later
+  E.typeText = (el, text, t0, t1, o = {}) => {
+    texts.push({ el, text, t0, t1, mode: 'char', before: o.before || '', clearAt: o.clearAt, cleared: o.cleared || '' });
+    return t1;
+  };
+  E.streamWords = (el, text, t0, t1, o = {}) => {
+    texts.push({ el, text, words: text.split(' '), t0, t1, mode: 'word', before: o.before || '', clearAt: o.clearAt, cleared: o.cleared || '' });
+    return t1;
+  };
+  E.hook = fn => hooks.push(fn);
+  function render(t) {
+    for (const s of texts) {
+      let str;
+      if (s.clearAt != null && t >= s.clearAt) str = s.cleared;
+      else if (t < s.t0) str = s.before;
+      else {
+        const p = clamp01((t - s.t0) / (s.t1 - s.t0));
+        str = s.mode === 'char' ? s.text.slice(0, Math.round(p * s.text.length))
+                                : s.words.slice(0, Math.round(p * s.words.length)).join(' ');
+      }
+      if (s.el.__ceLast !== str) { s.el.textContent = str; s.el.__ceLast = str; }
+    }
+    for (const h of hooks) h(t);
+  }
+  E.finish = () => {
+    const p = { t: 0 };
+    tl.to(p, { t: dur - 0.005, duration: dur - 0.005, ease: 'none', onUpdate: () => render(p.t) }, 0);
+    render(0);
+  };
+
+  // message entrance: rise + settle
+  E.bubbleIn = (el, t, o = {}) => tl.fromTo(el,
+    { autoAlpha: 0, y: o.y != null ? o.y : 60, scale: o.s != null ? o.s : 0.94 },
+    { autoAlpha: 1, y: 0, scale: 1, duration: o.d || 0.5, ease: o.ease || 'expo.out',
+      transformOrigin: o.origin || '50% 100%', immediateRender: o.ir != null ? o.ir : true }, t);
+
+  // finger dot travels to (x,y) and presses at t, gold ripple from the contact point
+  E.tap = (fg, rp, x, y, t, o = {}) => {
+    const mv = o.move || 0.45;
+    tl.to(fg, { x, y, duration: mv, ease: 'power3.inOut' }, t - mv - 0.03);
+    tl.to(fg, { scale: 0.76, duration: 0.08, ease: 'power2.in' }, t - 0.06);
+    tl.to(fg, { scale: 1, duration: 0.3, ease: 'back.out(2)' }, t + 0.04);
+    tl.set(rp, { x, y }, t);
+    tl.fromTo(rp, { scale: 0.35, opacity: 0.95 }, { scale: 2.5, opacity: 0, duration: 0.55, ease: 'power2.out', immediateRender: false }, t);
+    return t;
+  };
+
+  // typing indicator: dots bounce with a finite, even number of half-cycles (ends at rest)
+  E.dots = (els, t0, t1) => {
+    els.forEach((el, i) => {
+      const st = t0 + i * 0.12, span = t1 - st; if (span <= 0) return;
+      const n = Math.max(1, Math.floor(span / 0.5)), d = Math.min(0.25, span / (2 * n));
+      tl.to(el, { y: -12, opacity: 1, duration: d, ease: 'sine.inOut', yoyo: true, repeat: n * 2 - 1 }, st);
+    });
+  };
+
+  // gold highlight on an inline span (colours only)
+  E.hl = (el, t, on = true, d = 0.3) => tl.to(el, {
+    color: on ? GOLD : INK, backgroundColor: on ? 'rgba(242,179,61,0.22)' : 'rgba(242,179,61,0)',
+    duration: d, ease: 'power2.out' }, t);
+
+  // caret blink as discrete sets between t0 and t1
+  E.blink = (el, t0, t1, period = 0.5) => {
+    for (let k = 0, t = t0; t < t1; k++, t = t0 + k * period / 2) tl.set(el, { opacity: k % 2 ? 1 : 0 }, t);
+    tl.set(el, { opacity: 1 }, t1);
+  };
+
+  // slow hold drift
+  E.drift = (el, t, d, v = {}) => tl.to(el, Object.assign({ scale: 1.02, duration: d, ease: 'sine.inOut' }, v), t);
+
+  // square photo flight between two screen rects {x,y,w}; el is w0 x w0 at left/top 0
+  E.fly = (el, a, b, t, d = 0.55) => {
+    tl.set(el, { x: a.x, y: a.y, scale: 1, autoAlpha: 1 }, t);
+    tl.to(el, { x: b.x, duration: d, ease: 'power2.inOut' }, t);
+    tl.to(el, { y: b.y, duration: d, ease: 'back.in(1.4)' }, t);
+    tl.to(el, { scale: b.w / a.w, duration: d, ease: 'power2.inOut' }, t);
+    return t + d;
+  };
+  return E;
+}
+// ==== chat-engine.js END ====
+// ==== chat-sequence helpers (shared by 08-prompt, 09-answer, 10-pick) ====
+function FX(tl, C) {
+  const F = {};
+  const cl = C.clamp01;
+  // camera: put screen point (fx,fy) of the unscaled layer at (tx,ty) with scale s (layer origin 0 0)
+  F.camV = (s, fx, fy, tx, ty) => ({ scale: s, x: tx - fx * s, y: ty - fy * s });
+  F.cam = (el, t, d, s, fx, fy, tx, ty, ease) =>
+    tl.to(el, Object.assign(F.camV(s, fx, fy, tx == null ? fx : tx, ty == null ? fy : ty), { duration: d, ease: ease || 'power2.inOut' }), t);
+  // speech envelope from word start times: 0..1
+  F.env = (times, lag) => t => {
+    let e = 0;
+    for (const w of times) { const u = (t - w - (lag || 0.1)) / 0.17; e += Math.exp(-u * u); }
+    return Math.min(1, e);
+  };
+  // waveform bars: scaleY from the envelope, pure function of t
+  F.wave = (bars, env, t0, t1) => C.hook(t => {
+    const on = t >= t0 && t <= t1;
+    bars.forEach((b, i) => {
+      const e = on ? env(t) : 0;
+      const osc = 0.35 + 0.65 * Math.abs(Math.sin(t * (7 + (i % 5) * 1.3) + i * 1.1));
+      b.style.transform = 'scaleY(' + (0.16 + 0.84 * e * osc).toFixed(3) + ')';
+    });
+  });
+  // rising steam wisps, looping as a pure function of t inside [t0,t1]
+  F.steam = (els, t0, t1, rise, period) => C.hook(t => {
+    els.forEach((el, i) => {
+      if (t < t0 || t > t1) { el.style.opacity = 0; return; }
+      const p = (((t - t0) / (period || 1.5)) + i * 0.31) % 1;
+      const fade = cl((t - t0) / 0.2);
+      const sway = Math.sin((t - t0) * 3 + i * 1.7) * 12;
+      el.style.opacity = (Math.sin(Math.PI * p) * 0.85 * fade).toFixed(3);
+      el.style.transform = 'translate(' + sway.toFixed(1) + 'px,' + (-p * (rise || 160)).toFixed(1) + 'px) scale(' + (0.8 + p * 0.5).toFixed(3) + ')';
+    });
+  });
+  // sparkles: staggered pop-in at t0, then twinkle (scale + spin)
+  F.twinkle = (els, t0, t1) => C.hook(t => {
+    els.forEach((el, i) => {
+      const a = t - t0 - i * 0.09;
+      if (t < t0 || t > t1 || a < 0) { el.style.transform = 'scale(0)'; return; }
+      const pop = a < 0.3 ? Math.sin(cl(a / 0.3) * Math.PI * 0.62) / Math.sin(Math.PI * 0.62) : 1;
+      const tw = 0.72 + 0.38 * Math.abs(Math.sin(a * 4.2 + i * 1.3));
+      el.style.transform = 'scale(' + (pop * tw).toFixed(3) + ') rotate(' + (a * 60 + i * 25).toFixed(1) + 'deg)';
+    });
+  });
+  // Ken Burns on an illustration
+  F.kb = (el, t, d, a, b) => tl.fromTo(el, a, Object.assign({ duration: d, ease: 'sine.inOut', immediateRender: false }, b), t);
+  // hard cut: show/hide a layer at t
+  F.show = (el, t, on) => tl.set(el, { autoAlpha: on ? 1 : 0 }, t);
+  // word-by-word reveal of pre-split spans
+  F.words = (spans, t0, t1) => C.hook(t => {
+    const n = Math.round(cl((t - t0) / (t1 - t0)) * spans.length);
+    spans.forEach((s, i) => { const v = i < n ? '1' : '0'; if (s.style.opacity !== v) s.style.opacity = v; });
+  });
+  // rice-toss flecks: looping arcs from (x0,y0), pure function of t
+  F.flecks = (els, t0, t1, spec) => C.hook(t => {
+    els.forEach((el, i) => {
+      const s = spec[i];
+      if (t < t0 || t > t1) { el.style.opacity = 0; return; }
+      const p = (((t - t0) / s.per) + s.ph) % 1;
+      const x = s.x + s.vx * p, y = s.y - s.h * 4 * p * (1 - p);
+      el.style.opacity = (Math.min(1, Math.sin(Math.PI * p) * 2.2)).toFixed(3);
+      el.style.transform = 'translate(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px) rotate(' + (p * 540 + i * 40).toFixed(0) + 'deg)';
+    });
+  });
+  return F;
+}
+// ==== chat-sequence helpers END ====
+
+
+(function () {
+  const ID = '09-answer', DUR = 5.0;
+  const $ = s => document.getElementById(ID + '-' + s);
+  const ids = (p, n) => [...Array(n)].map((_, i) => $(p + i));
+  window.__timelines = window.__timelines || {};
+  const tl = gsap.timeline({ paused: true });
+  const C = ChatEngine(tl, DUR);
+  const F = FX(tl, C);
+  const scroll = $('scroll');
+  // words (spec v10): Jhat 0.115 se 0.805 jawab 0.985 | Egg 1.745 fried rice | palak 2.745 paneer | masala 3.785 egg rice
+  const INTRO = 'Haan, is fridge mein 30 minutes ke andar 3 solid options ban sakte hain:';
+  const CUT_IN = 0.3, CUT_OUT = 1.35;
+  const LIST_Y = -770, ORIG = '230px 1000px';
+  const HL = '#FFE27A', CLR = 'rgba(255,226,122,0)';
+  const swipe = (els, t, on) => els.forEach((el, i) =>
+    tl.to(el, { backgroundColor: on ? HL : CLR, duration: on ? 0.12 : 0.25, ease: 'none' }, t + (on ? i * 0.06 : 0)));
+
+  tl.fromTo($('bgimg'), { scale: 1.22 }, { scale: 1.14, duration: DUR - 0.01, ease: 'sine.inOut' }, 0);
+
+  // ---- the answer arrives: dots, then plain text starts streaming ----
+  C.set0(scroll, { y: -100, scale: 1, transformOrigin: ORIG });
+  tl.to(scroll, { y: -160, duration: 0.2, ease: 'power3.out' }, 0);
+  tl.fromTo($('dots'), { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.12, ease: 'power3.out' }, 0);
+  C.dots([$('d0'), $('dd1'), $('dd2')], 0.02, 0.2);
+  tl.to($('dots'), { opacity: 0, duration: 0.06 }, 0.19);
+  C.streamWords($('say'), INTRO, 0.2, 1.2);
+  C.set0($('pick'), { opacity: 0 });
+
+  // ---- CUT_IN .. CUT_OUT: reaction shot on "jhat se jawab!" ----
+  C.set0($('ill'), { autoAlpha: 0 });
+  F.show($('ill'), CUT_IN, true);
+  F.show($('ill'), CUT_OUT, false);
+  F.kb($('kb'), CUT_IN, CUT_OUT - CUT_IN, { scale: 1.1, x: 0, y: 20 }, { scale: 1.28, x: 10, y: -30 });
+  [['b1', 0.36, -14], ['b2', 0.5, 12]].forEach(([k, t, r]) => {
+    C.set0($(k), { scale: 0, rotation: r });
+    tl.to($(k), { scale: 1, duration: 0.26, ease: 'back.out(2.4)' }, t);
+    tl.to($(k), { rotation: -r * 0.6, y: -12, duration: 0.6, ease: 'sine.inOut' }, t + 0.26);
+  });
+  F.twinkle([$('s1'), $('s2'), $('s3')], 0.5, CUT_OUT);
+
+  // ---- back to the chat: plain list, each dish lands on its name with a highlighter swipe + sticker ----
+  tl.set(scroll, { y: LIST_Y }, CUT_OUT);
+  const LAND = [1.6, 2.6, 3.64];
+  const NAMES = [ids('a', 4), ids('b', 4), ids('c', 5)];
+  const STK = [[-5, -40], [4, 30], [-3, -20]];
+  LAND.forEach((t, i) => {
+    const n = i + 1;
+    C.set0($('i' + n), { autoAlpha: 0 });
+    tl.fromTo($('i' + n), { autoAlpha: 0, y: 30 }, { autoAlpha: 1, y: 0, duration: 0.3, ease: 'power3.out', immediateRender: false }, t);
+    tl.fromTo($('m' + n), { scale: 0.2, rotation: -150 }, { scale: 1, rotation: 0, duration: 0.45, ease: 'back.out(2)', immediateRender: false }, t + 0.05);
+    swipe(NAMES[i], t + 0.14, true);
+    if (i > 0) swipe(NAMES[i - 1], t + 0.1, false);
+    // big dish sticker pops over the chat, then gets out of the way
+    const d = $('d' + n);
+    C.set0(d, { xPercent: -50, yPercent: -50, x: STK[i][1], scale: 0, rotation: STK[i][0] * 3, autoAlpha: 0 });
+    tl.to(d, { scale: 1, rotation: STK[i][0], autoAlpha: 1, duration: 0.28, ease: 'back.out(2.2)' }, t - 0.1);
+    tl.to(d, { scale: 1.06, duration: 0.45, ease: 'sine.inOut' }, t + 0.18);
+    tl.to(d, { scale: 0.6, autoAlpha: 0, y: -40, duration: 0.2, ease: 'power2.in' }, t + 0.66);
+  });
+  // hand-off to 10: option one lights up again while the camera leans in on it
+  swipe(NAMES[2], 4.35, false);
+  swipe(NAMES[0], 4.4, true);
+  tl.fromTo(scroll, { scale: 1 }, { scale: 1.02, duration: 4.3 - CUT_OUT, ease: 'sine.inOut', immediateRender: false }, CUT_OUT);
+  tl.to(scroll, { scale: 1.06, duration: DUR - 4.3 - 0.01, ease: 'sine.inOut' }, 4.3);
+
+  C.finish();
+  window.__timelines[ID] = tl;
+})();
+</script>
+</template>
+</body></html>

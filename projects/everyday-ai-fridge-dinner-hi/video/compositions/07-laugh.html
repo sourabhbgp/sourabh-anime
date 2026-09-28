@@ -1,0 +1,117 @@
+<!doctype html>
+<html><head><meta charset="UTF-8"></head><body>
+<template>
+<style>
+@font-face { font-family: 'Baloo 2'; font-weight: 800; font-style: normal; font-display: block;
+  src: url('assets/fonts/baloo2-latin-800.woff2') format('woff2'); }
+[id="07-laugh-root"] { position: absolute; inset: 0; }
+#\30 7-laugh-root { position: absolute; inset: 0; }
+.cam { position: absolute; inset: 0; overflow: hidden; }
+.shake { position: absolute; inset: 0; }
+.stage { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 0 0; }
+.stage img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; }
+.dood { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; pointer-events: none; }
+.sq { fill: none; stroke: #2A1606; stroke-width: 12; stroke-linecap: round; stroke-linejoin: round; }
+.sq.w { stroke: #FFFFFF; stroke-width: 10; }
+.haha-wrap { position: absolute; left: 60px; top: 290px; width: 560px; height: 200px; font-family: 'Baloo 2', sans-serif; }
+.haha { position: absolute; left: 0; top: 0; display: block; font: 800 100px/1 'Baloo 2', sans-serif; color: #FFC83D; white-space: nowrap;
+  -webkit-text-stroke: 18px #2A1606; paint-order: stroke fill; text-shadow: 0 9px 0 #2A1606; }
+.q { position: absolute; left: 800px; top: 250px; font: 800 220px/1 'Baloo 2', sans-serif; color: #FFFFFF;
+  -webkit-text-stroke: 24px #2A1606; paint-order: stroke fill; text-shadow: 0 10px 0 #2A1606; }
+.spk { fill: #FFF3C4; }
+.sk-row { position: absolute; left: 60px; width: 870px; top: 1130px; height: 330px; display: flex; justify-content: center; align-items: center; font-family: 'Baloo 2', sans-serif; }
+.sk { display: block; text-align: center; font: 800 118px/0.98 'Baloo 2', sans-serif; color: #2A1606; background: #FFC83D;
+  padding: 30px 50px 14px; border-radius: 52px; border: 7px solid #2A1606; box-shadow: 0 14px 0 #2A1606, 0 24px 50px rgba(0,0,0,.35); white-space: nowrap; }
+</style>
+<div id="07-laugh-root" data-composition-id="07-laugh" data-width="1080" data-height="1920">
+  <div class="cam">
+    <div class="shake" id="07-laugh-shake">
+      <div class="stage" id="07-laugh-stage"><img src="assets/img/s07.png" alt=""></div>
+    </div>
+  </div>
+  <!-- laugh squiggles beside Mummy's face (shot B framing) -->
+  <svg class="dood" viewBox="0 0 1080 1920" id="07-laugh-lines">
+    <path class="sq" d="M 905 470 Q 935 455 960 480"/>
+    <path class="sq" d="M 915 560 L 990 548"/>
+    <path class="sq" d="M 905 645 Q 940 668 972 650"/>
+    <path class="sq" d="M 880 395 L 925 350"/>
+  </svg>
+  <div class="haha-wrap"><div class="haha" id="07-laugh-haha">Ha ha</div></div>
+  <!-- shot C: glint on Beta's phone -->
+  <svg class="dood" viewBox="0 0 1080 1920" id="07-laugh-glint">
+    <path class="sq w" d="M 692 548 L 742 498"/>
+    <path class="sq w" d="M 705 610 L 775 602"/>
+    <path class="sq w" d="M 660 525 L 670 460"/>
+    <path class="spk" id="07-laugh-s1" d="M 730 460 C 734 476 734 476 750 480 C 734 484 734 484 730 500 C 726 484 726 484 710 480 C 726 476 726 476 730 460 Z"/>
+  </svg>
+  <div class="q" id="07-laugh-q">?</div>
+  <div class="sk-row"><div class="sk" id="07-laugh-sk">Phone khana<br>banayega?</div></div>
+</div>
+<script>
+(function () {
+  const ID = '07-laugh', DUR = 2.7;
+  const $ = s => document.getElementById(ID + '-' + s);
+  window.__timelines = window.__timelines || {};
+  const tl = gsap.timeline({ paused: true });
+  const stage = $('stage'), shake = $('shake');
+  const cam = (s, ox, oy, dx = 0, dy = 0) => {
+    const M = 18;
+    let x = ox * (1 - s) + dx, y = oy * (1 - s) + dy;
+    x = Math.min(-M, Math.max(1080 * (1 - s) + M, x));
+    y = Math.min(-M, Math.max(1920 * (1 - s) + M, y));
+    return { scale: s, x, y };
+  };
+  const shot = (t0, t1, a, b, ease, first) => tl.fromTo(stage, a, Object.assign({ duration: t1 - t0, ease: ease || 'sine.out', immediateRender: !!first }, b), t0);
+  const doShake = (t, amp) => {
+    const seq = [[1, -0.7], [-0.85, 0.6], [0.6, -0.5], [-0.4, 0.3], [0.2, -0.15], [0, 0]];
+    seq.forEach((p, i) => tl.to(shake, { x: p[0] * amp, y: p[1] * amp, duration: 0.05, ease: 'none' }, t + i * 0.05));
+  };
+  const draw = (p, t, d) => {
+    const len = p.getTotalLength();
+    p.style.strokeDasharray = `${len}`; p.style.strokeDashoffset = `${len}`;
+    tl.fromTo(p, { strokeDashoffset: len }, { strokeDashoffset: 0, duration: d, ease: 'power2.out', immediateRender: false }, t);
+  };
+
+  // shot A "Mummy" (0 to 0.9): both of them, slow push toward Mummy
+  shot(0, 0.94, cam(1.12, 650, 0, -30, 0), cam(1.22, 650, 0, 0, 0), 'sine.inOut', true);
+
+  // shot B "hansi" (1.0): hard cut close on Mummy laughing, shake, ha ha + squiggles
+  const TB = 0.94;
+  shot(TB, 1.62, cam(1.75, 640, 0, 0, 0), cam(1.85, 640, 0, 10, 0), 'sine.out', false);
+  doShake(TB, 18);
+  const haha = $('haha');
+  tl.fromTo(haha, { scale: 0.2, rotation: -24, opacity: 0 }, { scale: 1, rotation: -9, opacity: 1, duration: 0.36, ease: 'back.out(2.2)', transformOrigin: '50% 60%' }, 0.9);
+  tl.to(haha, { rotation: -4, y: -6, duration: 0.12, ease: 'sine.inOut', yoyo: true, repeat: 3 }, 1.26);
+  tl.to(haha, { scale: 0.3, opacity: 0, duration: 0.12, ease: 'power2.in' }, 1.44);
+  const lines = $('lines');
+  Array.from(lines.children).forEach((p, i) => draw(p, 0.96 + i * 0.04, 0.2));
+  tl.fromTo(lines, { scale: 1 }, { scale: 1.06, duration: 0.14, ease: 'sine.inOut', yoyo: true, repeat: 3, svgOrigin: '900 540', immediateRender: false }, 1.18);
+  tl.to(lines, { opacity: 0, duration: 0.1, ease: 'power2.in' }, 1.46);
+
+  // shot C "ab phone khana" (1.62): cut to Beta and his phone, proud glint
+  const TC = 1.56;
+  shot(TC, 2.22, cam(1.6, 470, 640, 0, 0), cam(1.72, 470, 640, -24, 0), 'sine.out', false);
+  const glint = $('glint');
+  Array.from(glint.querySelectorAll('.sq')).forEach((p, i) => draw(p, 1.62 + i * 0.05, 0.18));
+  tl.fromTo($('s1'), { scale: 0, rotation: -60 }, { scale: 1.6, rotation: 0, duration: 0.3, ease: 'back.out(2.4)', svgOrigin: '730 480' }, 1.64);
+  tl.to(glint, { opacity: 0, duration: 0.12, ease: 'power2.in' }, 2.1);
+
+  // shot D "banayega?" (2.34): pull back out to both, question mark bobs by Mummy
+  const TD = 2.22;
+  shot(TD, DUR - 0.005, cam(1.34, 600, 560, 0, 0), cam(1.16, 600, 560, 0, 0), 'expo.out', false);
+  const q = $('q');
+  tl.fromTo(q, { scale: 0.2, rotation: 30, opacity: 0 }, { scale: 1, rotation: 12, opacity: 1, duration: 0.34, ease: 'back.out(2.4)', transformOrigin: '50% 90%' }, 2.2);
+  tl.to(q, { rotation: 4, y: -10, duration: DUR - 0.005 - 2.54, ease: 'sine.inOut' }, 2.54);
+
+  // the skeptic line as a sticker, lands before "ab phone" (1.52) and holds to the end
+  const sk = $('sk');
+  tl.fromTo(sk, { scale: 0.3, rotation: -14, opacity: 0 }, { scale: 1, rotation: -4, opacity: 1, duration: 0.3, ease: 'back.out(1.9)' }, 1.36);
+  tl.to(sk, { rotation: -2, scale: 1.03, duration: 0.5, ease: 'sine.inOut' }, 1.7);
+  tl.to(sk, { rotation: -5, scale: 1.07, duration: 0.12, ease: 'power2.out' }, 2.22);
+  tl.to(sk, { rotation: -3, scale: 1.04, duration: DUR - 0.005 - 2.34, ease: 'sine.inOut' }, 2.34);
+
+  window.__timelines[ID] = tl;
+})();
+</script>
+</template>
+</body></html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>Fridge ki photo se dinner (Hindi)</title>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<style>@font-face { font-family: 'Baloo 2'; src: url('assets/fonts/baloo2-latin-600.woff2') format('woff2'); font-weight: 600; }
+@font-face { font-family: 'Baloo 2'; src: url('assets/fonts/baloo2-devanagari-600.woff2') format('woff2'); font-weight: 600; }
+@font-face { font-family: 'Baloo 2'; src: url('assets/fonts/baloo2-latin-800.woff2') format('woff2'); font-weight: 800; }
+@font-face { font-family: 'Baloo 2'; src: url('assets/fonts/baloo2-devanagari-800.woff2') format('woff2'); font-weight: 800; }
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0A1020; }
+#root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: Inter, sans-serif; }
+#bg { position: absolute; inset: 0; background: radial-gradient(1100px 1300px at 50% -10%, #18244A 0%, #0A1020 62%); }
+#grain { position: absolute; inset: 0; opacity: .5; background:
+  radial-gradient(700px 700px at 10% 105%, rgba(242,179,61,.06), transparent 70%),
+  radial-gradient(600px 800px at 100% 40%, rgba(80,120,255,.05), transparent 70%); }
+.cap { position: absolute; left: 0; right: 0; top: 1300px; display: flex; justify-content: center; }
+.cap span.l { display: inline-block; max-width: 900px; text-align: center; font: 800 68px/1.25 'Baloo 2', Montserrat, Inter, sans-serif;
+  padding: 12px 26px; border-radius: 18px; background: rgba(10,16,32,.66); }
+.cap .w { color: rgba(234,240,248,.45); }
+.chap { position: absolute; left: 70px; top: 230px; display: flex; align-items: center; gap: 14px;
+  font: 600 30px/1 Inter, sans-serif; color: #93A6C4; letter-spacing: .02em; }
+.chap i { display: block; width: 11px; height: 11px; border-radius: 50%; background: #F2B33D; }
+#prog { position: absolute; left: 0; bottom: 0; width: 1080px; height: 6px; background: #F2B33D; transform-origin: 0 50%; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="42.64" data-width="1080" data-height="1920">
+<div id="bg" class="clip" data-start="0" data-duration="42.64" data-track-index="0"></div>
+<div id="grain" class="clip" data-start="0" data-duration="42.64" data-track-index="1"></div>
+<div id="sc-01-hook" data-composition-id="01-hook" data-composition-src="compositions/01-hook.html" data-start="0.0" data-duration="2.78" data-track-index="2" data-width="1080" data-height="1920"></div>
+<div id="sc-03-kuchbhi" data-composition-id="03-kuchbhi" data-composition-src="compositions/03-kuchbhi.html" data-start="2.78" data-duration="2.06" data-track-index="2" data-width="1080" data-height="1920"></div>
+<div id="sc-04-deadpan" data-composition-id="04-deadpan" data-composition-src="compositions/04-deadpan.html" data-start="4.84" data-duration="3.92" data-track-index="2" data-width="1080" data-height="1920"></div>
+<div id="sc-05-jugaad" data-composition-id="05-jugaad" data-composition-src="compositions/05-jugaad.html" data-start="8.76" data-duration="3.94" data-track-index="2" data-width="1080" data-height="1920"></div>
+<div id="sc-07-laugh" data-composition-id="07-laugh" data-composition-src="compositions/07-laugh.html" data-start="12.7" data-duration="2.7" data-track-index="2" data-width="1080" data-height="1920"></div>
+<div id="sc-08-prompt" data-composition-id="08-prompt" data-composition-src="compositions/08-prompt.html" data-start="15.4" data-duration="6.335" data-track-index="2" data-width="1080" data-height="1920"></div>
+<div id="sc-09-answer" data-composition-id="09-answer" data-composition-src="compositions/09-answer.html" data-start="21.735" data-duration="5.005" data-track-index="2" data-width="1080" data-height="1920"></div>
+<div id="sc-10-pick" data-composition-id="10-pick" data-composition-src="compositions/10-pick.html" data-start="26.74" data-duration="4.32" data-track-index="2" data-width="1080" data-height="1920"></div>
+<div id="sc-11-tease" data-composition-id="11-tease" data-composition-src="compositions/11-tease.html" data-start="31.06" data-duration="5.16" data-track-index="2" data-width="1080" data-height="1920"></div>
+<div id="sc-12-send" data-composition-id="12-send" data-composition-src="compositions/12-send.html" data-start="36.22" data-duration="3.28" data-track-index="2" data-width="1080" data-height="1920"></div>
+<div id="sc-13-follow" data-composition-id="13-follow" data-composition-src="compositions/13-follow.html" data-start="39.5" data-duration="3.14" data-track-index="2" data-width="1080" data-height="1920"></div>
+<audio id="mix" src="assets/audio/mix.wav" data-start="0" data-duration="42.64" data-track-index="20" data-volume="1"></audio>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>
