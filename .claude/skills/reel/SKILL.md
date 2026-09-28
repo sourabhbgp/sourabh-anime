@@ -56,7 +56,8 @@ Sourabh's action.
 .venv-voice/bin/python scripts/build_voice.py projects/<reel>
 ```
 Check every flagged line with `whisper-large-v3-turbo` before acting; most flags are spelling.
-The voice is borrowed (`brand/voice/README.md`).
+**Hindi reels use Aman (Indic Parler-TTS)**, not the borrowed English voice; recipe and gate in
+`brand/voice/README.md`. Until `build_voice.py` has a parler engine, run `parler_hi.py` + `check_hi.py`.
 
 ### 5. Scenes
 - **Chat engine: not built yet.** The core visual for AI-use reels is a chat that looks real:
@@ -107,6 +108,16 @@ pre-publish prompt on the final.
 - **Hook:** full-bleed before and after beats a small card. Reviewer: "would not stop" on the
   card version.
 - Draft render at standard quality: about 1 minute for 35 s.
+
+- **Hindi script craft:** `docs/research/hindi-reel-scripts.md` has the checklist. A translated
+  English script sounds robotic in any voice; write in Hindi from a family moment, friendly and
+  funny, with an emotion tag on every line so the voice is not one flat tone.
+- **Never print Devanagari in the terminal** (replies, diffs): it garbles Sourabh's screen and
+  looks like a hang. Write Hindi to files and show it on a browser page (Artifact), with audio.
+- **Hugging Face downloads:** gated models 403 until he clicks "Agree" on the model page (open it
+  for him with `open <url>`). A Xet download stalled at 270 MB; `HF_HUB_DISABLE_XET=1` fixed it.
+  Delete models with `huggingface_hub.scan_cache_dir().delete_revisions`, since blobs live in a
+  shared store outside the model folder.
 
 ## Traps carried over
 

@@ -47,4 +47,4 @@ brand) is not this brand.
 | `.claude/skills/reel/SKILL.md` | Making any reel: phases, gates, commands |
 | `docs/PIPELINE.md` | Changing the build scripts |
 | `campaigns/<name>/README.md` | Working on that campaign |
-| `brand/voice/README.md` | The narration voice (borrowed for now) |
+| `brand/voice/README.md` | The narration voice (Aman, Indic Parler-TTS, Hindi) |

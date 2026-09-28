@@ -1,19 +1,37 @@
-# Voice (borrowed for now)
+# Voice
 
-**This is the Scrapemill channel voice, copied from `scrapeforge-videos` as a stand-in.** A
-personal brand should sound like Sourabh, so the end state is his own voice: record 5 to 10
-minutes on a phone in a quiet room, then clone from a clip or LoRA-train VoxCPM2 (see "Later"
-below). Until he decides, `reference.flac` is the Scrapemill voice and every reel made with it
-sounds like that channel. Open question in `docs/STATE.md`. Hindi or Hinglish narration has not
-been tested with this model.
+**The brand voice is Aman (Indic Parler-TTS), chosen by Sourabh on 2026-09-28** from Rohit and
+Aman on the Hindi story script. His words: the pronunciation and everything Aman does is very
+good. Male, Hindi, reads Devanagari, and follows a per-line emotion and pace.
 
-Setup (once): `/opt/homebrew/bin/python3.12 -m venv .venv-voice && .venv-voice/bin/pip install
-mlx-audio==0.5.6 mlx-whisper==0.4.3 soundfile`. The models are already in the Hugging Face cache
-on this Mac (`VoxCPM2-8bit`, `whisper-large-v3-turbo`).
+| | |
+|---|---|
+| Model | `ai4bharat/indic-parler-tts` (Apache 2.0, gated: accepted on his HF account), 3.5 GB in the HF cache. Its description tokenizer is `google/flan-t5-large` (tokenizer files only) |
+| Env | `.venv-parler` (Python 3.12, parler-tts from GitHub, torch MPS). Separate from `.venv-voice`, which keeps mlx-audio and mlx-whisper |
+| Recipe | `projects/everyday-ai-fridge-dinner/hindi-audio-test/parler_hi.py` (speaker `Aman`, seed 0). Script lines are `[mood, pace] text`; the mood maps to words in the description |
+| Gate | `check_hi.py` (run with `.venv-voice`): Whisper `language="hi"` per line, match >= 0.8. Aman scored 15 of 15 |
+| Speed | about 4 s of compute per line on the M5, a whole take in about 1 minute |
+| Respelling | Latin words the model should hear in Devanagari go in `SAY` (ChatGPT, AI). Captions keep the real spelling |
 
-The notes below are from the Scrapemill project and still describe how the voice works.
+Not wired into `scripts/build_voice.py` yet (it still speaks VoxCPM2). Do that when the Hindi reel
+is built: add an `"engine": "parler"` path that calls the same recipe, keeps the per-segment cache
+and word timings.
+
+Known: the first take ran 56 s for 138 words because of pauses and a moderate pace; tighten the
+pauses and try "slightly fast" before cutting words.
+
+**No voice cloning in this model.** Parler has fixed voices. If Sourabh wants his own voice later:
+IndicF5 (MIT, 1.4 GB, clones from a 10 to 15 s clip, gated) is the free option; ElevenLabs is the
+paid one (breaks the free-tools rule, his call). Tried and dropped on 2026-09-28: Edge hi-IN
+voices (flat newsreader, hosted), VoxCPM2 Hindi clone (babbles), Rumik-oss-1 (female voices only,
+non-commercial licence, deleted).
 
 ---
+
+## The old English voice (Scrapemill's, borrowed; used by test reel one)
+
+`reference.flac` below is the Scrapemill channel voice. It is kept only because reel one's
+English build uses it.
 
 
 **Changed 2026-09-27 (session nine):** Sourabh did not like the first voice's accent on video

@@ -1,6 +1,6 @@
 # State
 
-Updated 2026-09-28 (session one). **Read this first.**
+Updated 2026-09-28 (session two). **Read this first.**
 
 ## What exists
 
@@ -28,24 +28,37 @@ Updated 2026-09-28 (session one). **Read this first.**
 - **His verdict on the Hindi test:** audio sounds robotic, and the script reads robotic too
   (too literal a translation). He will give detailed feedback next session.
 
-## Hindi audio test (session one)
+## Hindi voice: decided (session two)
 
-`projects/everyday-ai-fridge-dinner/hindi-audio-test/`: `script-hi.txt` (literal translation of
-reel one), three takes (mp3s are gitignored, still on disk):
-- Edge `hi-IN-SwaraNeural` / `hi-IN-MadhurNeural`: correct pronunciation (Whisper `hi` check),
-  but robotic/newsreader, about 61 s (slow), and a hosted Microsoft service, not open source.
-- VoxCPM2 clone (`vox_hi.py`): unusable, babbles a nonsense phrase mid-take.
-- Not tried yet: AI4Bharat **IndicF5** (open source, Indian-speech trained, clones from a 10 to
-  15 s clip; about 1.5 GB download, needs his OK), Indic Parler-TTS, or **his own recorded voice**
-  (recommended for a personal brand).
+**Aman, Indic Parler-TTS**, chosen by Sourabh ("pronunciation and everything Aman is using is
+very good"). Recipe, env and gate: `brand/voice/README.md`. Takes and scripts live in
+`projects/everyday-ai-fridge-dinner/hindi-audio-test/` (`script-hi-v3.txt`, `parler_hi.py`,
+`check_hi.py`; wavs gitignored). Listening page (private):
+https://claude.ai/artifact/TocMjYnmcYZS1rTkwbpECy
+
+Tried and dropped: Edge hi-IN (flat), VoxCPM2 Hindi (babbles), Rumik-oss-1 (female only, NC
+licence, deleted). Parler cannot clone; his own voice later means IndicF5 (free) or ElevenLabs
+(paid). He asked about both, undecided.
+
+## Hindi script: in progress
+
+- `script-hi-v3.txt`: male narrator, story told from a family moment (back from office, mom's
+  "aaj kya banau?", dal chawal every day, full fridge, ChatGPT photo, paneer bhurji, dal chawal ki
+  chhutti). An emotion and pace tag per line. Aman read it well; Sourabh has **not** approved the
+  script, and **next session starts with the script.**
+- Tone he set: friendly, casual, funny, never corporate. Research with the checklist:
+  `docs/research/hindi-reel-scripts.md` (the Hindi mom-plus-AI story space is nearly empty).
+- The take ran 56 s; target 35 to 45 s.
+- The spoken prompt is Hindi but the real ChatGPT run (run 02) was English. A Hindi reel needs a
+  fresh real run with the Hindi prompt before anything is posted.
 
 ## Open questions (Sourabh's to answer)
 
 1. **Which Instagram account:** new, or existing (`@theaceai` pipeline at
    `/Users/sourabh/Desktop/ace-short-video-pipeline`)?
 2. **Language:** Hindi (decided). How much English mixed in is still open.
-3. **Face and voice:** faceless with his cloned voice, his own recorded voice, or on camera? The
-   current voice is Scrapemill's.
+3. **Face and voice:** voice is Aman for now. His own cloned voice (IndicF5 free, or ElevenLabs
+   paid) and on-camera are still open.
 4. **Look:** brand colours and fonts (placeholders now).
 5. **Chat UI naming:** the rebuilt chat says "ChatGPT" as plain text (no logo) so muted viewers
    know which app. Keep, or go fully generic?
@@ -61,8 +74,9 @@ reel one), three takes (mp3s are gitignored, still on disk):
 
 ## Next
 
-1. Take Sourabh's feedback on the Hindi audio and script.
-2. Rewrite the script as natural spoken Hindi storytelling (a person and a moment, not a
-   translation), then test voices: IndicF5 (ask before the download), his own recording.
-3. Pick the Hindi voice, then rebuild the fridge reel in Hindi with the improvements.
-4. Remaining open questions below (account, face/voice, look, chat naming, real inputs).
+1. **Script first:** rework `script-hi-v3.txt` with Sourabh (the office scene should be true for
+   him; tighten to 35 to 45 s). Use the research checklist.
+2. Fresh real ChatGPT run with the Hindi prompt and a real fridge photo from his kitchen.
+3. Wire `"engine": "parler"` into `scripts/build_voice.py` (per-segment cache, word timings), then
+   rebuild the fridge reel in Hindi with Aman.
+4. Remaining open questions above (account, face, look, chat naming).
