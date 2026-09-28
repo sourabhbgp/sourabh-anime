@@ -1,5 +1,15 @@
 # Voice
 
+**Changed 2026-09-28 (session three): the brand voice is Chinku on ElevenLabs** ("Chinku - Hopeful,
+Calm and Steady", Voice Library, Hindi), model **Eleven v3** with English audio tags per line
+(`[frustrated]`, `[laughs]`...; mapping in `hindi-audio-test/eleven_hi.py`). Sourabh found Aman
+still robotic, picked generation 2 of the first v3 take. He will move to a paid plan before posting
+(free plan is non-commercial and needs "elevenlabs.io" credit). This is his exception to the
+free-tools rule. `eleven_hi.py` runs it by API once `ELEVENLABS_API_KEY` is in `.env` (gitignored);
+the first take was made in his browser. Each generation costs about 700 credits per take.
+
+**Keep Aman (Parler) installed:** Sourabh wants to experiment with it again later. Do not delete `.venv-parler` or the model cache.
+
 **The brand voice is Aman (Indic Parler-TTS), chosen by Sourabh on 2026-09-28** from Rohit and
 Aman on the Hindi story script. His words: the pronunciation and everything Aman does is very
 good. Male, Hindi, reads Devanagari, and follows a per-line emotion and pace.

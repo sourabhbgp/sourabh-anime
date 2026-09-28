@@ -35,7 +35,7 @@ brand) is not this brand.
 - **No third-party websites or apps filmed** without consent. Rebuild UI as our own animation.
 - **No em-dashes** anywhere: script, caption, on-screen text.
 - **Plain English** a non-technical viewer follows.
-- Free and open-source tools only.
+- Free and open-source tools only. Exception: the voice is ElevenLabs (paid plan, Sourabh's call).
 - One batched commit at the end of a session.
 
 ## Where to look
@@ -47,4 +47,4 @@ brand) is not this brand.
 | `.claude/skills/reel/SKILL.md` | Making any reel: phases, gates, commands |
 | `docs/PIPELINE.md` | Changing the build scripts |
 | `campaigns/<name>/README.md` | Working on that campaign |
-| `brand/voice/README.md` | The narration voice (Aman, Indic Parler-TTS, Hindi) |
+| `brand/voice/README.md` | The narration voice (Chinku on ElevenLabs v3, Hindi) |

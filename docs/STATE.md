@@ -1,6 +1,6 @@
 # State
 
-Updated 2026-09-28 (session two). **Read this first.**
+Updated 2026-09-28 (end of session three). **Read this first.**
 
 ## What exists
 
@@ -40,17 +40,47 @@ Tried and dropped: Edge hi-IN (flat), VoxCPM2 Hindi (babbles), Rumik-oss-1 (fema
 licence, deleted). Parler cannot clone; his own voice later means IndicF5 (free) or ElevenLabs
 (paid). He asked about both, undecided.
 
-## Hindi script: in progress
+## Session three recap (2026-09-28)
 
-- `script-hi-v3.txt`: male narrator, story told from a family moment (back from office, mom's
-  "aaj kya banau?", dal chawal every day, full fridge, ChatGPT photo, paneer bhurji, dal chawal ki
-  chhutti). An emotion and pace tag per line. Aman read it well; Sourabh has **not** approved the
-  script, and **next session starts with the script.**
-- Tone he set: friendly, casual, funny, never corporate. Research with the checklist:
-  `docs/research/hindi-reel-scripts.md` (the Hindi mom-plus-AI story space is nearly empty).
-- The take ran 56 s; target 35 to 45 s.
-- The spoken prompt is Hindi but the real ChatGPT run (run 02) was English. A Hindi reel needs a
-  fresh real run with the Hindi prompt before anything is posted.
+- Script rewritten from his hook ("aaj phir se wahi dikkat"): research on viral Hindi hooks
+  (`docs/research/hooks-and-length.md`), four critic rounds (final 8.5 and 7 of 10), then his edits
+  (jugaad tease, asking by voice, follow line). Now v8, 114 words.
+- Voice moved from Aman to ElevenLabs Chinku (below). Aman stays installed for later experiments.
+- Terminal: Hindi text made Ghostty jump. Fixed with `grapheme-width-method = legacy` in his
+  Ghostty config; it applies to new tabs and windows. Hindi still never goes through the main thread.
+- **Next session starts with the visual brainstorm** (animated characters telling the story).
+
+## Voice: changed to ElevenLabs Chinku (session three)
+
+Aman sounded robotic to him. Chinku (ElevenLabs Voice Library, Eleven v3, audio tags) chosen: take
+`hindi-audio-test/script-hi-v8-chinku-v3-gen2.mp3` (48.5 s, Whisper 0.93, listen for "egg" heard as
+"ek"). Paid plan before posting. `brand/voice/README.md` has the details.
+
+## Hindi script: v8 with audio, waiting on Sourabh (session three)
+
+- v8 = v7 + his changes: tease "par aaj maine ek jugaad lagaya", asks ChatGPT by voice ("bol ke
+  poocha"), follow line last ("roz ek naya AI jugaad, follow karo!"; B and C variants in
+  `hindi-audio-test/endings-hi.txt`). 114 words, Aman take 48.6 s (`script-hi-v8-aman.wav`, pause
+  scale 0.7), 13/13 lines pass Whisper after re-rendering line 6 (first take said "trej" for fridge).
+- `parler_hi.py` now takes `[speaker] [seed] [script] [pause]`, output named after the script.
+- Download steps: skipped on purpose (would repeat in every reel). Animated characters for the
+  story: Sourabh wants to brainstorm the visual style later.
+
+
+- `projects/everyday-ai-fridge-dinner/script-hi.txt` (= `hindi-audio-test/script-hi-v7.txt`), 105 words,
+  about 43 s, 12 segments. Opens on his line "aaj phir se wahi dikkat yaar!", then mummy's "khane mein
+  kya banau?"; jokes on the routine (mom predicts "tu hi bolega ye kya bana diya", doubts "phone khana
+  banayega?", ends "phone tujhse samajhdaar nikla"); send line loops to the hook.
+- Four rounds, fresh critics each round (rubric critic, native Hindi comedy writer): final 8.5 and 7.
+  Rubric and critiques in the session scratchpad; the rubric's rules are in this file's research docs.
+- Review page (private): https://claude.ai/artifact/V9MmEAei1bCb1jsUjMkvsB
+- New research: `docs/research/hooks-and-length.md` (hook 4 to 6 words by 2 s, wry not whiny; Aman
+  2.45 words/s so 85 to 105 words; beat timing; send-line ending).
+- Frame 1 must show "khane mein kya banau?" as text: the voice line alone does not name the problem.
+- Lines 8 to 10 wait on the fresh Hindi ChatGPT run (type segment 8 without "maine likha").
+- Hindi is never written from the main thread: subagents write Hindi files, pages are built by
+  python reading the file. Ghostty set to `grapheme-width-method = legacy` (new tabs) to stop the
+  jumping screen.
 
 ## Open questions (Sourabh's to answer)
 
@@ -74,9 +104,9 @@ licence, deleted). Parler cannot clone; his own voice later means IndicF5 (free)
 
 ## Next
 
-1. **Script first:** rework `script-hi-v3.txt` with Sourabh (the office scene should be true for
-   him; tighten to 35 to 45 s). Use the research checklist.
-2. Fresh real ChatGPT run with the Hindi prompt and a real fridge photo from his kitchen.
-3. Wire `"engine": "parler"` into `scripts/build_voice.py` (per-segment cache, word timings), then
+1. Sourabh: follow line (A/B/C), length (48.5 s), ElevenLabs paid plan + API key in `.env`.
+   Visual style (animated characters for the story) is his next brainstorm.
+2. Fresh real ChatGPT run (asked by voice) with the Hindi prompt and a real fridge photo from his kitchen.
+3. Wire an `"engine": "eleven"` path into `scripts/build_voice.py` (word timings via Whisper) (per-segment cache, word timings), then
    rebuild the fridge reel in Hindi with Aman.
 4. Remaining open questions above (account, face, look, chat naming).

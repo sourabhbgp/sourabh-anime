@@ -1,6 +1,6 @@
 """Hindi test: Indic Parler-TTS, one call per script line, emotion and pace from its [tag].
 
-Usage: .venv-parler/bin/python parler_hi.py [speaker] [seed]   ->  parler-<speaker>.wav + lines/
+Usage: .venv-parler/bin/python parler_hi.py [speaker] [seed] [script] [pause]  ->  <script-stem>-<speaker>.wav + lines/
 The brand voice is Aman, seed 0 (chosen 2026-09-28).
 """
 import re, sys, json
@@ -12,6 +12,9 @@ from transformers import AutoTokenizer
 here = Path(__file__).parent
 speaker = sys.argv[1] if len(sys.argv) > 1 else "Aman"
 seed = int(sys.argv[2]) if len(sys.argv) > 2 else 0
+script = Path(sys.argv[3]) if len(sys.argv) > 3 else here / "script-hi-v3.txt"
+pause = float(sys.argv[4]) if len(sys.argv) > 4 else 1.0  # scales the gaps between lines
+tag = f"{script.stem}-{speaker.lower()}"
 
 # Words the model should hear in Devanagari (captions keep the real spelling).
 SAY = {"ChatGPT": "चैटजीपीटी", "AI": "एआई"}
@@ -21,11 +24,13 @@ MOOD = {
     "amused": "an amused, playful", "exasperated": "an exasperated", "frustrated": "a frustrated",
     "playful": "a playful, teasing", "casual": "a casual, conversational", "excited": "an excited, surprised",
     "happy": "a happy, cheerful", "friendly": "a warm, friendly",
+    "careless": "a careless, offhand", "suspicious": "a doubtful, amused", "confident": "a confident, clear",
+    "teasing": "a teasing, playful", "warm": "a warm, friendly", "relieved": "a relieved, happy",
 }
 PACE = {"slow": "slightly slow", "steady": "moderate", "fast": "slightly fast"}
 
 lines = []
-for raw in (here / "script-hi-v3.txt").read_text().splitlines():
+for raw in script.read_text().splitlines():
     m = re.match(r"\[(\w+), (\w+)\] (.+)", raw.strip())
     if m:
         lines.append(m.groups())
@@ -37,7 +42,7 @@ tok = AutoTokenizer.from_pretrained(name)
 dtok = AutoTokenizer.from_pretrained(model.config.text_encoder._name_or_path)
 sr = model.config.sampling_rate
 
-out_dir = here / "lines" / f"parler-{speaker.lower()}"
+out_dir = here / "lines" / tag
 out_dir.mkdir(parents=True, exist_ok=True)
 parts, meta = [], []
 for i, (mood, pace, text) in enumerate(lines):
@@ -55,10 +60,10 @@ for i, (mood, pace, text) in enumerate(lines):
                                prompt_input_ids=p.input_ids, prompt_attention_mask=p.attention_mask)
     a = audio.cpu().numpy().squeeze().astype(np.float32)
     sf.write(out_dir / f"{i:02d}.wav", a, sr)
-    parts += [a, np.zeros(int(sr * (0.35 if text.endswith(("।", "?", "!", "...")) else 0.2)), np.float32)]
+    parts += [a, np.zeros(int(sr * pause * (0.35 if text.endswith(("।", "?", "!", "...")) else 0.2)), np.float32)]
     meta.append({"i": i, "text": text, "mood": mood, "pace": pace, "sec": round(len(a) / sr, 2)})
     print(i, mood, meta[-1]["sec"], flush=True)
 
-sf.write(here / f"parler-{speaker.lower()}.wav", np.concatenate(parts), sr)
+sf.write(here / f"{tag}.wav", np.concatenate(parts), sr)
 (out_dir / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
-print("wrote", here / f"parler-{speaker.lower()}.wav", round(sum(len(x) for x in parts) / sr, 1), "s")
+print("wrote", here / f"{tag}.wav", round(sum(len(x) for x in parts) / sr, 1), "s")

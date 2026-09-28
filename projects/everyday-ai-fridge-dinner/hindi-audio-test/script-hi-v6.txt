@@ -1,0 +1,28 @@
+# Hindi story script v6 (draft). Male narrator. One line per segment: [emotion, pace] text
+# On-screen text from frame 1: खाने में क्या बनाऊँ? (in Devanagari), so the problem is visible before the voice names it.
+# Hook: Sourabh's words, split in two. Line 2 makes clear mummy is the one asking.
+# Setup joke (recognition, mom wins, the problem is the routine and nobody having an idea, not her cooking): the son says "kuch bhi", then complains at the table. Mom calls it out before it happens.
+# Middle laugh: mummy's skeptical aside while the photo goes to ChatGPT ("phone khana banayega ab?"). It sets up the ending: she doubts the phone, then says it is smarter than her son.
+# Tease is a spoken open loop ("to is baar kya kiya, suno").
+# Segment 8 is the prompt. It is ONE line, shown on screen and typed into the fresh real Hindi ChatGPT run exactly as written (without the leading "aur likha,"). "Aadhe ghante" is used instead of "tees minute" so it does not blur with "teen".
+# Segments 9 to 11 are PENDING the fresh Hindi run. The English run gave egg fried rice, paneer bhurji, palak paneer; it picked bhurji because rice was already cooked; about 20 min. If the Hindi run differs, change these lines to match it, not the other way round.
+# Ending: mom's roast pays off "kuch bhi" (callback), then the send line echoes "wahi dikkat" so the reel loops.
+# "Dal ki chhutti" removed: it read as a jab at mom's cooking.
+[frustrated, fast] आज फिर से वही दिक्कत यार!
+[exasperated, fast] मम्मी ने पूछा, खाने में क्या बनाऊँ?
+[careless, quick] मैंने बोला, कुछ भी बना लो।
+[deadpan, slow] मम्मी बोलीं, फिर तू ही बोलेगा, ये क्या बनाया!
+[playful, steady] तो इस बार क्या किया, सुनो।
+[casual, steady] फ्रिज की फोटो खींची, ChatGPT पे डाली,
+[suspicious, slow] मम्मी बोलीं, फोन खाना बनाएगा अब?
+[casual, slow] और लिखा, सिर्फ़ इनसे आधे घंटे में क्या बनेगा? तीन ऑप्शन, एक चुनो।
+[excited, fast] झट से जवाब, एग फ्राइड राइस, पनीर भुर्जी, पालक पनीर!
+[amused, steady] ChatGPT बोला, भुर्जी बनाओ, बचे चावल के साथ।
+[relieved, warm] बीस मिनट में खाना तैयार!
+[teasing, steady] मम्मी बोलीं, ये कुछ भी तो नहीं बोलता, तुझसे समझदार है।
+[warm, steady] मम्मी को भेजो, वरना कल फिर वही दिक्कत।
+# Runner-up setup jokes (swap in for segment 4; recount words, cap is 105):
+# (a) मम्मी बोलीं, ठीक है, कल से कुछ भी तू ही बनाना। (mom hands him the job)
+# (b) फ्रिज पूरा भरा पड़ा है, फिर भी सब बोलते हैं, कुछ है ही नहीं। (fridge-paradox list-then-twist; could replace segment 7 as the middle joke instead)
+# Runner-up middle joke (swap for segment 7): मम्मी बोलीं, अब फ्रिज की रील बनेगी? (meta Instagram joke, breaks the fourth wall)
+# Runner-up ending (swap for segment 12): मम्मी बोलीं, चलो, किसी ने तो कुछ भी के अलावा कुछ बोला। / or callback to setup: और आज किसी ने नहीं बोला, ये क्या बनाया!

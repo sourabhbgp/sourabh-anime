@@ -1,0 +1,34 @@
+# Hindi story script v7 (final draft). Male narrator. One line per segment: [emotion, pace] text
+# On-screen text from frame 1: खाने में क्या बनाऊँ? (in Devanagari), so the problem is visible before the voice names it.
+# Hook: Sourabh's words, split in two. Line 2 makes clear mummy is the one asking.
+# Setup joke (recognition, mom wins, the problem is the routine and nobody having an idea, not her cooking): the son says "kuch bhi", mom predicts his whine at the table ("ye kya bana diya").
+# Middle laugh: mummy's skeptical aside while the photo goes to ChatGPT ("ab phone khana banayega?"). It sets up the ending: she doubts the phone, then says it is smarter than her son.
+# Tease (segment 5) turns the story: "par aaj maine ek jugaad lagaya" (but today I pulled a trick).
+# Attribution: one form only, "boli" (not "bolin", safer for the TTS). Varied: "ne poocha", "boli", "hansi", "boli". Listen to Aman on "हँसी"; if it garbles, use "ऊपर से मम्मी," (+1 word, then cut "ही" in line 4).
+# Spoken markers: yaar (1), arre (9), bas (10).
+# Segment 8 is the prompt. The spoken question, without the leading "phir bol ke poocha," (he asks by speaking, not typing), is said into ChatGPT's mic in the fresh real Hindi run with the fridge photo attached, and appears on screen as the sent message. The exact spoken question: इससे आधे घंटे में क्या बन सकता है? तीन ऑप्शन दो, बेस्ट भी बताओ। It asks for half an hour, three options, and for ChatGPT itself to name the best one. "Aadhe ghante" is used instead of "tees minute" so it does not blur with "teen".
+# Segments 9 and 10 are PENDING the fresh Hindi run. The English run gave egg fried rice, paneer bhurji, palak paneer; it picked bhurji because rice was already cooked; about 20 min. If the Hindi run differs, change these lines to match it, not the other way round.
+# Voice risks to check in the take: hansi (seg 7), egg fried rice (seg 9).
+# Segment 10 merges v6's pick line and the "20 minute" line to pay for the longer prompt and payoff.
+# Ending (11, 12): mom's roast names the phone first (pays off her doubt in line 7), then "teri tarah kuch bhi nahi bolta" (pays off the son's "kuch bhi"). "Teri tarah" is there so it cannot be heard as "it says nothing at all". Then the send line echoes "phir wahi dikkat" so the reel loops.
+[frustrated, fast] आज फिर से वही दिक्कत यार!
+[exasperated, fast] मम्मी ने पूछा, खाने में क्या बनाऊँ?
+[careless, quick] मैंने बोला, कुछ भी बना लो।
+[deadpan, slow] मम्मी बोली, फिर तू ही बोलेगा, ये क्या बना दिया!
+[playful, steady] पर आज मैंने एक जुगाड़ लगाया।
+[casual, steady] फ्रिज की फोटो ChatGPT पे डाली,
+[suspicious, slow] मम्मी हँसी, अब फोन खाना बनाएगा?
+[casual, steady] फिर बोल के पूछा, इससे आधे घंटे में क्या बन सकता है? तीन ऑप्शन दो, बेस्ट भी बताओ।
+[excited, fast] अरे, झट से जवाब! एग फ्राइड राइस, पनीर भुर्जी, पालक पनीर!
+[confident, steady] उसने भुर्जी चुनी, बचे चावल के साथ। बस बीस मिनट!
+[teasing, steady] मम्मी बोली, फोन तुझसे समझदार निकला, तेरी तरह कुछ भी नहीं बोलता!
+[warm, steady] ये वीडियो मम्मी को भेजो, वरना फिर वही दिक्कत।
+[friendly, fast] रोज़ एक नया AI जुगाड़, फॉलो करो!
+# Runner-ups (recount words, cap is 105):
+# Fridge paradox (critic B, most relatable line; dropped for the word cap): फ्रिज पूरा भरा पड़ा है, फिर भी कुछ है ही नहीं! Best slot: before line 6 or replacing the tease on line 5.
+# Setup (segment 4): मम्मी बोली, ठीक है, कल से कुछ भी तू ही बनाना। (mom hands him the job)
+# Middle (segment 7): मम्मी बोली, अब फ्रिज की रील बनेगी? (meta Instagram joke; confuses older viewers)
+# Ending (segment 11), if "teri tarah" tests badly: मम्मी बोली, ये फोन तो तुझसे समझदार निकला, "कुछ भी" तो नहीं बोलता! (funnier on paper, but heard aloud it can mean "it says nothing at all")
+# Middle-stretch laugh idea (critic B), no room: मतलब कल के चावल भी निपट गए!
+# Segment 13 is the follow call-to-action, currently variant A.
+# Ending test variants (voice renders all three): A रोज़ एक नया AI जुगाड़, फॉलो करो! / B AI यूज़ करो, स्मार्ट बनो। फॉलो करो! / C ऐसे ही AI के देसी जुगाड़ के लिए, फॉलो करो!
