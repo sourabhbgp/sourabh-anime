@@ -1,0 +1,25 @@
+# rendered output and raw media: large, regenerable
+projects/*/out/
+projects/*/media/*
+!projects/*/media/runs/
+*.mp4
+*.mov
+*.wav
+*.mp3
+!brand/music/*.mp3
+
+# credentials: never commit
+.auth/
+*.session.json
+.env
+.env.*
+
+node_modules/
+__pycache__/
+.venv/
+.venv-voice/
+.DS_Store
+
+# regenerable composition artifacts
+projects/*/video/snapshots/
+projects/*/video/assets/audio/
