@@ -25,6 +25,9 @@ They need the exact words to type, shown plainly.
 These are starting points, not a plan. Check demand first (what similar creators post and what
 performs) before picking.
 
+- **Next (reel two): fake news busting.** Mummy believes a viral fake from a relative or WhatsApp;
+  Beta checks it with ChatGPT; "AI bhi galat ho sakta hai, asli news pe check karo". May become a
+  series of its own
 - A photo of the fridge becomes tonight's dinner plan
 - A confusing bill, report or letter explained in simple words
 - A polite complaint or leave message written in seconds

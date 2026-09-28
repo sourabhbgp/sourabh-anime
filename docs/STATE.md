@@ -1,9 +1,9 @@
 # State
 
-Updated 2026-09-28 (end of session five). **Read this first.**
+Updated 2026-09-28 (end of session six). **Read this first.**
 
-**Reel one is POSTED** on **@sourabh.anime** (2026-09-28, evening). Next: watch how it does,
-then reel two on a new idea with two fixes from Sourabh's review (safe zones, caption).
+**Reel one is POSTED** on **@sourabh.anime** (2026-09-28, evening). Session six chose reel two's
+topic and researched animation (nothing adopted). Next: reel two in the reel-one comic style.
 
 ## What exists
 
@@ -29,6 +29,19 @@ then reel two on a new idea with two fixes from Sourabh's review (safe zones, ca
 - **Look:** animated cartoon, never realistic photos. Claude makes the art and the AI run.
 - **No subtitles.** Short Hinglish stickers in Latin letters. Captions in Hinglish; bio English.
 - **Target:** at least 8/10 from a fresh-eyes reviewer.
+
+## Session six (research only, nothing finalized)
+
+- **Reel two topic: fake news busting.** A viral fake (from a relative, WhatsApp, a neighbour or
+  social media) that Mummy believes; Beta checks it with ChatGPT; ends "AI bhi galat ho sakta hai,
+  asli news pe check karo". Could become a series inside everyday-ai. Needs a real, already
+  debunked fake and a real ChatGPT run.
+- **Animation (talking mouths, gestures, walking): tried and rejected.** Stay on the reel-one
+  comic workflow. Summary, costs and what to test if reopened: `docs/research/animation/README.md`
+  (read only if the question comes back). Test code and clips: `lab/animation-tests/`.
+- **Hard rule from Sourabh:** same character look and same voice in every reel; any future
+  animation tool must animate our exact drawing and take our own audio (his cloned voice later).
+- ChatGPT: his plan changed (shows "Go"); the free plan ran out of images mid-session.
 
 ## Learned in session five (already in the `reel` skill)
 
@@ -61,5 +74,6 @@ then reel two on a new idea with two fixes from Sourabh's review (safe zones, ca
 2. **Caption research** into `docs/research/captions.md`: what top Hindi and Hinglish reel
    creators put in captions (hook line, a question for comments, keywords for search, length),
    so the caption adds to the video instead of repeating it.
-3. **Reel two** with a new idea (`reel` skill), safe-zone gate on every draft, new caption style.
+3. **Reel two: fake news busting** (`reel` skill, reel-one comic style), safe-zone gate on every
+   draft, new caption style.
 4. Later: his own avatar and voice (open question 1); YouTube Shorts with the same MP4.
