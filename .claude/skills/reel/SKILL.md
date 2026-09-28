@@ -1,6 +1,6 @@
 ---
 name: reel
-description: Use when making an Instagram reel end to end, or changing, re-voicing or re-rendering one. The proven path is a Hindi cartoon story reel (Mummy and Beta) about an everyday AI use: a real AI run, ChatGPT-image art in 2x2 grids, the Chinku ElevenLabs voice split into beats, parallel HyperFrames scene agents, Hinglish stickers (no subtitles), the sound mix, fresh-eyes reviews and the 9:16 render.
+description: Use when making an Instagram reel end to end, or changing, re-voicing or re-rendering one. The proven path is a Hindi cartoon story reel (Mummy and Beta) about an everyday AI use: a real AI run, ChatGPT-image art in 2x2 grids, the Chinku ElevenLabs voice split into beats, parallel HyperFrames scene agents, Hinglish stickers (no subtitles), the sound mix, fresh-eyes reviews, the 9:16 render with a safe-zone check, and staging the post on his phone.
 ---
 
 # Reel, version one
@@ -35,8 +35,10 @@ final review 7/10, postable). Copy its structure. Improve this file after every 
 6 scenes    make_specs.py, 4 parallel agents (3 to 4 beats each)            gate: each snapshotted
 7 sound     collect_sfx, build_mix, build_video, lint                       gate: 0 errors
 8 render    draft -> fresh-eyes review -> fixes -> final -> pre-publish     gate: "postable", aim 8/10
+                                                                             gate: safe-zone sheet clean
+9 post      AirDrop to phone -> iPhone Mirroring -> stage in the app        Sourabh taps Share
 ```
-Then `cover/cover.png` (a strong early frame) and `publish.md` (Hinglish caption, hashtags,
+Then `cover/cover.png` (a strong early frame) and `publish.md` (Hinglish caption, 5 hashtags,
 music credit, review trail).
 
 ### 1 to 3. Idea, run, script
@@ -91,11 +93,32 @@ Fresh reviewer each round, no context (`references/review-prompts.md`, adapted: 
 reply without Devanagari). Stop after about three rounds and hand over the MP4 with the
 remaining points in `publish.md`.
 
+**Safe-zone gate (every draft and the final):**
+`.claude/skills/reel/scripts/safe_zone_sheet.sh out/draft-N.mp4 /tmp/sheet.png`, then look at the
+sheet. Nothing that matters (sticker, chat text, face, "Follow") may touch red or the frame edge.
+Reel one failed this once posted: the hook sticker ran off the left edge, "Samajhdar phone" was
+cut at the right, and the chat panels and "+ Follow" sat under the right-side buttons. Build
+stickers inside x 60 to 940 from the start; tilt and shake must stay inside too.
+
+### 9. Post (Sourabh taps Share)
+- Handle @sourabh.anime (Creator). Web login fails for this account; post from the phone app.
+- Files to the phone: select the MP4 and cover in Finder, then Share, AirDrop (the phone must be
+  unlocked, so iPhone Mirroring off). Then open iPhone Mirroring and stage the reel: select the
+  video, no suggested audio, caption, cover from camera roll, "Add AI label" on. Stop at Share.
+- Mirroring input: typing garbles (the key press-and-hold accent menu), and long pastes get cut.
+  Paste the caption in 2 or 3 chunks and check each; add hashtags with the Hashtags button plus
+  a pasted word. Instagram allows 5 hashtags at most.
+- Photos permission: always "Limit Access", select only our files, never browse his library.
+- **Caption: rethink before reel two.** Reel one's caption retold the whole video like a
+  subtitle. Sourabh wants it researched (what a caption should do that the video does not):
+  write the findings to `docs/research/captions.md` before writing reel two's.
+
 ## Settings that matter
 
 - `narration.json`: `"burnCaptions": false`, `"fonts"` (Baloo 2 woff2 in `video/assets/fonts/`)
   and `"captionFont"`. The render machine has no system fonts; every scene declares `@font-face`.
-- Instagram zones: keep text out of y < 230, y > 1500, and x > 940 between y 900 and 1500.
+- Instagram zones: keep text out of y < 230, y > 1500, x > 940 between y 900 and 1500, and a
+  60 px side margin (research numbers; confirm once against a real posted reel on his phone).
 - Music: `brand/music/` (Kevin MacLeod, CC BY, credit in the caption).
 
 ## Traps

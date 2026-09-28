@@ -6,7 +6,7 @@ Posting is Sourabh's action. Upload `out/final.mp4`, cover `cover/cover.png`.
 
 Roz shaam ka sawaal: "aaj khane mein kya banau?" 😅
 
-Is baar maine fridge ki photo ChatGPT ko bheji aur bol ke poocha:
+Is baar maine fridge ki photo ChatGPT ko bheji aur poocha:
 "Isse aadhe ghante mein kya ban sakta hai? Teen option do, best bhi batao."
 
 Jawab: Spicy Egg Fried Rice, 20 minute mein, bache hue chawal se. 🍳🍚
@@ -15,13 +15,16 @@ Aap bhi try karo: ChatGPT app kholo, + dabao, fridge ki photo daalo, aur yahi sa
 
 Ye video mummy ko bhejo! Roz ek naya AI jugaad, follow karo. 🙏
 
-#AIjugaad #ChatGPTHindi #KhaneMeinKyaBanau #MummyKaSawaal #IndianMom #DesiHumour #AIinHindi #EggFriedRice #KitchenHacks
+#AIjugaad #ChatGPTHindi #KhaneMeinKyaBanau #AIinHindi #DesiHumour
 
-Music: "Wallpaper" by Kevin MacLeod (incompetech.com)
+Music: Wallpaper by Kevin MacLeod (incompetech.com)
 Licensed under Creative Commons: By Attribution 4.0
-http://creativecommons.org/licenses/by/4.0/
+creativecommons.org/licenses/by/4.0
 
 ## Notes
+
+- Instagram allows at most 5 hashtags per caption (2026-09). Pasting into the app via iPhone
+  Mirroring drops text; paste in chunks and add hashtags with the Hashtags button.
 
 - Illustrations and the fridge picture are AI-made (ChatGPT image); the ChatGPT answer shown is a
   real run (`facts.md`). If Instagram asks, tick "AI info" / made with AI.

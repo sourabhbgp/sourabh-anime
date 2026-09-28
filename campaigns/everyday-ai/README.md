@@ -1,6 +1,6 @@
 # Campaign: everyday AI
 
-Status: idea, not started. Opened 2026-09-28.
+Status: running. Opened 2026-09-28; reel one posted 2026-09-28 on @sourabh.anime.
 
 ## The idea
 
@@ -41,11 +41,11 @@ performs) before picking.
 
 ## Results
 
-Nothing posted yet. After each reel: views, watch time, saves, shares, follows, and what we
+After each reel: views, watch time, saves, shares, follows, and what we
 learned.
 
 ## Reels
 
 | # | Reel | Status | Posted | Results (24 h / 7 d) |
 |---|---|---|---|---|
-| 1 | Fridge ki photo se dinner (`projects/everyday-ai-fridge-dinner-hi/`) | approved 2026-09-28 | not yet | |
+| 1 | Fridge ki photo se dinner (`projects/everyday-ai-fridge-dinner-hi/`) | posted | 2026-09-28 | (check 29 Sep and 5 Oct) |
