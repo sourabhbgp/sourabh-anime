@@ -152,6 +152,18 @@ The title must read as natural Hindi on its own: no half-phrases.
 - Fallback: AirDrop to his phone and stage through iPhone Mirroring (paste captions in chunks,
   Photos "Limit Access").
 
+### 13. YouTube Shorts (@thesourabhanime, rules in `docs/research/youtube-shorts.md`)
+- Same MP4 except the ending: the narrator says "subscribe karo" and the sticker reads
+  "Subscribe karo". Record both endings in the voice step so they match; reel two re-voiced only
+  its last line (`projects/everyday-ai-ac-16-hi/youtube/`, a context line before it and a guard
+  line after it, 3 takes, keep one Whisper hears exactly, pad to the old beat length).
+- Render the variant in a copy of the reel (scratchpad), never over `final.mp4`; output
+  `out/final-youtube.mp4`, upload text in `publish-youtube.md`.
+- Studio (chrome-devtools, his Chrome): upload, title (the caption's first line), description
+  (caveat, question, AI line, full MacLeod credit, hashtags), Not made for kids, paid promotion
+  No, AI use No (animated), language Hindi, category Education (Sourabh). Custom thumbnail
+  needs phone verification (pending), else pick the best auto frame. Stop at Publish.
+
 ## Settings that matter
 
 - `narration.json`: `"burnCaptions": false` (no subtitles), Baloo 2 fonts; every scene declares

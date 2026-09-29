@@ -1,0 +1,120 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: 'Baloo 2'; font-weight: 800; font-style: normal; src: url('assets/fonts/baloo2-latin-800.woff2') format('woff2'); }
+
+        [id="16-comment-root"] { position: absolute; inset: 0; overflow: hidden; }
+        .stage { position: absolute; inset: 0; overflow: hidden; font-family: 'Baloo 2', sans-serif; font-weight: 800; }
+        .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 0 0; }
+        .cam img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+        .vig { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,10,30,.22) 0%, rgba(5,10,30,0) 18%, rgba(5,10,30,0) 74%, rgba(5,10,30,.34) 100%); }
+        .doodle { position: absolute; overflow: visible; }
+        .doodle path { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
+        .ink { stroke: #1B1206; stroke-width: 12; }
+        .lit { stroke: #FFFFFF; stroke-width: 6; }
+        .breeze path { fill: none; stroke: #DDF3FF; stroke-width: 6; stroke-linecap: round; stroke-dasharray: 0.34 0.66; }
+        .glow { position: absolute; width: 100px; height: 64px; border-radius: 50%; background: radial-gradient(closest-side, rgba(150,240,255,.95), rgba(150,240,255,0)); opacity: 0.5; }
+        .lcd { position: absolute; width: 44px; height: 30px; border-radius: 6px; background: #0E2A3A; border: 3px solid #7FE3FF; color: #9CF6FF; font-size: 22px; line-height: 28px; text-align: center; }
+        .sticker { position: absolute; left: 0; right: 0; display: flex; justify-content: center; opacity: 0; }
+        .pill { display: flex; align-items: center; gap: 18px; padding: 10px 42px 0; border-radius: 999px; background: #FFC83D; border: 9px solid #1B1206; box-shadow: 0 12px 0 #1B1206; font-size: 84px; line-height: 1.12; color: #1B1206; white-space: nowrap; }
+        .card { display: block; padding: 18px 44px 8px; border-radius: 40px; background: #FFC83D; border: 9px solid #1B1206; box-shadow: 0 14px 0 #1B1206; font-size: 88px; line-height: 1.06; color: #1B1206; text-align: center; white-space: nowrap; }
+        .green { background: #7BE07F; }
+        .white { background: #FFFFFF; }
+        .redp { background: #E8452C; color: #FFFFFF; }
+        .red { color: #E8452C; }
+        .ico { width: 84px; height: 84px; display: block; overflow: visible; margin-top: -8px; }
+        .w { display: inline-block; }
+      </style>
+
+      <div id="16-comment-root" data-composition-id="16-comment" data-width="1080" data-height="1920">
+        <div class="stage">
+          <div class="cam" id="16-comment-cam">
+            <img src="assets/img/p41.png" alt="" />
+            <div class="glow" id="16-comment-glow" style="left:851px; top:322px;"></div>
+            <div class="lcd" id="16-comment-lcd" style="left:878px; top:339px;">24</div>
+          </div>
+          <svg class="doodle breeze" id="16-comment-breeze" style="left:0; top:0; width:1080px; height:1920px" viewBox="0 0 1080 1920">
+            <path pathLength="1" d="M600 440 C 560 500, 640 560, 590 640" />
+            <path pathLength="1" d="M720 440 C 680 500, 760 560, 710 640" />
+            <path pathLength="1" d="M840 440 C 800 500, 880 560, 830 640" />
+          </svg>
+          <div class="vig"></div>
+
+          <!-- "Remote kiske paas?" with a remote doodle -->
+          <div class="sticker" id="16-comment-st1" style="top:268px; left:170px;">
+            <div class="card white" style="text-align:left;"><span class="w"><span class="red">Remote</span></span><br /><span class="w">kiske paas?</span></div>
+          </div>
+          <div id="16-comment-remwrap" style="position:absolute; left:0; top:0; width:1080px; height:1920px; opacity:0; transform-origin:185px 355px;">
+          <svg class="doodle" id="16-comment-rem" style="left:130px; top:250px; width:110px; height:210px" viewBox="0 0 110 210">
+            <path d="M22 10 H 88 Q 100 10 100 22 V 188 Q 100 200 88 200 H 22 Q 10 200 10 188 V 22 Q 10 10 22 10 Z" style="fill:#F2F4F7; stroke:#1B1206; stroke-width:7; stroke-dasharray:none; stroke-dashoffset:0" />
+            <path d="M24 26 H 86 V 76 H 24 Z" style="fill:#0E2A3A; stroke:#1B1206; stroke-width:4; stroke-dasharray:none; stroke-dashoffset:0" />
+            <path d="M36 104 a 8 8 0 1 0 0.1 0 M 74 104 a 8 8 0 1 0 0.1 0 M36 142 a 8 8 0 1 0 0.1 0 M 74 142 a 8 8 0 1 0 0.1 0" style="fill:#C9CFD8; stroke:#1B1206; stroke-width:4; stroke-dasharray:none; stroke-dashoffset:0" />
+          </svg>
+          <div id="16-comment-remtxt" style="position:absolute; left:148px; top:278px; width:74px; text-align:center; font-size:34px; line-height:1; color:#9CF6FF;">24</div>
+          </div>
+
+          <div class="sticker" id="16-comment-st2" style="top:1180px;">
+            <div class="pill"><svg class="ico" viewBox="0 0 100 100"><path d="M14 18 H 86 Q 94 18 94 26 V 62 Q 94 70 86 70 H 46 L 26 88 L 30 70 H 14 Q 6 70 6 62 V 26 Q 6 18 14 18 Z" fill="#FFFFFF" stroke="#1B1206" stroke-width="7" stroke-linejoin="round" /><path d="M26 38 H 74 M26 52 H 60" stroke="#1B1206" stroke-width="7" stroke-linecap="round" /></svg><span>Comment karo</span></div>
+          </div>
+          <div class="sticker" id="16-comment-st3" style="top:1350px;">
+            <div class="pill redp" id="16-comment-fol"><svg class="ico" viewBox="0 0 100 100"><path d="M50 14 V 86 M14 50 H 86" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" /></svg><span>Subscribe karo</span></div>
+          </div>
+          <div id="16-comment-ripple" style="position:absolute; left:490px; top:1370px; width:100px; height:100px; border-radius:50%; border:8px solid #FFFFFF; opacity:0;"></div>
+        </div>
+      </div>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const P = (n) => document.querySelector('[id="16-comment-' + n + '"]');
+          const Q = (n) => document.querySelectorAll('[id="16-comment-' + n + '"] path');
+          const tl = gsap.timeline({ paused: true });
+          const pop = (el, t, rot) => tl.fromTo(el, { opacity: 0, scale: 0.4, rotation: (rot || 0) + 10, y: 40 }, { opacity: 1, scale: 1, rotation: rot || 0, y: 0, duration: 0.36, ease: "back.out(1.7)", immediateRender: false }, t);
+          const out = (el, t) => tl.to(el, { opacity: 0, scale: 0.7, y: -30, duration: 0.22, ease: "power2.in" }, t);
+
+          const D = 5.496;   // spec (1 s of silence after "karo")
+          gsap.set([P("st1"), P("st2"), P("st3"), P("remwrap"), P("ripple")], { opacity: 0 });
+          // camera continues from 15's last frame (1.06, -34, -50) and eases on a little
+          tl.fromTo(P("cam"), { scale: 1.06, x: -34, y: -50 }, { scale: 1.09, x: -50, y: -80, duration: D - 0.4, ease: "sine.inOut" }, 0);
+          tl.to(P("cam"), { scale: 1.092, x: -51, y: -81, duration: 0.38, ease: "none" }, D - 0.4);
+          tl.fromTo(P("glow"), { scale: 1, opacity: 0.45 }, { scale: 1.5, opacity: 0.95, duration: 0.6, ease: "sine.inOut", yoyo: true, repeat: 7 }, 0);
+          tl.fromTo(Q("breeze"), { strokeDashoffset: 0.9 }, { strokeDashoffset: -1.4, duration: D - 0.02, ease: "none", stagger: 0.2 }, 0);
+          tl.fromTo(P("breeze"), { opacity: 0.5, y: 0 }, { opacity: 0.5, y: 20, duration: D - 0.02, ease: "none" }, 0);
+
+          // "remote" 1.024: the question card and the remote doodle
+          pop(P("st1"), 0.86, -3);
+          tl.fromTo(P("remwrap"), { opacity: 0, scale: 0.3, rotation: -30 }, { opacity: 1, scale: 1, rotation: -12, duration: 0.36, ease: "back.out(2)", immediateRender: false }, 0.92);
+          tl.to(P("remwrap"), { rotation: 8, duration: 0.16, ease: "sine.inOut", yoyo: true, repeat: 5 }, 1.3);
+          tl.to(P("st1"), { scale: 1.03, rotation: -1, duration: 2.6, ease: "sine.inOut" }, 1.3);
+
+          // "Comment" 2.438
+          pop(P("st2"), 2.30, 2);
+          tl.to(P("st2"), { scale: 1.03, rotation: 0, duration: 1.6, ease: "sine.inOut" }, 2.7);
+
+          // "subscribe" 3.74, tap on "karo" 4.12 (YouTube version)
+          pop(P("st3"), 3.60, -2);
+          tl.to(P("fol"), { scale: 0.92, duration: 0.07, ease: "power2.in" }, 4.09);
+          tl.to(P("fol"), { scale: 1.0, duration: 0.24, ease: "back.out(2.4)" }, 4.16);
+          tl.fromTo(P("ripple"), { scale: 0.4, opacity: 0.9 }, { scale: 4, opacity: 0, duration: 0.4, ease: "power2.out", immediateRender: false }, 4.13);
+          tl.to(P("st3"), { rotation: -1, y: -4, duration: 0.6, ease: "sine.out" }, 4.40);
+          // hold through the silence: gentle pulses, a second tap about 0.5 s before the end
+          tl.to(P("st2"), { scale: 1.0, rotation: 1, y: -6, duration: D - 4.3 - 0.02, ease: "sine.inOut" }, 4.3);
+          tl.to(P("st1"), { scale: 1.05, rotation: 0, y: -6, duration: D - 3.9 - 0.02, ease: "sine.inOut" }, 3.9);
+          tl.to(P("remwrap"), { rotation: -4, duration: 0.18, ease: "sine.inOut", yoyo: true, repeat: 3 }, 4.2);
+          tl.to(P("fol"), { scale: 1.05, duration: 0.2, ease: "sine.inOut", yoyo: true, repeat: 1 }, 4.5);
+          tl.to(P("fol"), { scale: 0.92, duration: 0.07, ease: "power2.in" }, 4.97);
+          tl.to(P("fol"), { scale: 1.0, duration: 0.24, ease: "back.out(2.4)" }, 5.04);
+          tl.fromTo(P("ripple"), { scale: 0.4, opacity: 0.9 }, { scale: 4, opacity: 0, duration: 0.4, ease: "power2.out", immediateRender: false }, 5.01);
+          tl.to(P("st3"), { rotation: -2, y: -8, duration: D - 5.0 - 0.02, ease: "sine.inOut" }, 5.0);
+
+          window.__timelines["16-comment"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>
