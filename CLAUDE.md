@@ -44,7 +44,8 @@ brand) is not this brand.
 - Every new reel starts on its own branch from `main`: `git switch -c reel/NN-slug` (reel two was
   `reel/02-ac-16`). All work for that reel (script, voice, art, scenes, skill and doc
   improvements) is committed there.
-- One batched commit at the end of each session, on the reel's branch.
+- One batched commit at the end of each session, on the reel's branch, pushed to `origin`
+  (private repo github.com/sourabhbgp/instagram-brand).
 - When the reel is posted and the session's learnings are written into the skill and docs, merge
   the branch into `main` (fast-forward) and keep the branch name as the record of that reel.
 - Git is the archive: delete superseded files (old takes, drafts, rejected art) instead of
