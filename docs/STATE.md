@@ -1,6 +1,7 @@
 # State
 
-Updated 2026-09-29 (end of session seven). **Read this first.**
+Updated 2026-09-29 (end of session eight: YouTube Shorts channel @thesourabhanime set up, reel two
+posted there with a "subscribe karo" ending; see Next session item 3). **Read this first.**
 
 **Two reels posted on @sourabh.anime.** Reel two ("AC solah pe", 68 s) went live 2026-09-29 and
 set the new standard: a four-voice family dialogue, Sourabh's own plot, a researched storyboard,
