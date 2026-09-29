@@ -161,8 +161,10 @@ The title must read as natural Hindi on its own: no half-phrases.
   `out/final-youtube.mp4`, upload text in `publish-youtube.md`.
 - Studio (chrome-devtools, his Chrome): upload, title (the caption's first line), description
   (caveat, question, AI line, full MacLeod credit, hashtags), Not made for kids, paid promotion
-  No, AI use No (animated), language Hindi, category Education (Sourabh). Custom thumbnail
-  needs phone verification (pending), else pick the best auto frame. Stop at Publish.
+  No, AI use No (animated), language Hindi, category Education (Sourabh). Upload
+  `cover/cover.png` as the thumbnail BEFORE handing over (channel is phone-verified since
+  2026-09-29); if an upload is ever refused, stop and tell him before he publishes. Stop at
+  Publish. After he publishes, do the rest yourself: post and pin the comment question.
 
 ## Settings that matter
 

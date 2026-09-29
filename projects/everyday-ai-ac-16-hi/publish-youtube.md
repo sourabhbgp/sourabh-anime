@@ -39,7 +39,8 @@ Cut, joined and mixed under our voices for this video.
 - Category: Education (Sourabh's call). Language: Hindi. Paid promotion: No. Comments on.
   Visibility: Public.
 
-Staged in Studio 2026-09-29 with all of the above; Sourabh taps Publish.
+Published 2026-09-29 by Sourabh. After publishing: cover.png set as thumbnail (after his phone
+verification) and the comment question posted and pinned.
 Link: https://youtube.com/shorts/cnbm72uws4U
 
 ## Right after publishing

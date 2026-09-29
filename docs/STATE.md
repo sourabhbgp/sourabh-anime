@@ -46,8 +46,7 @@ Everything learned is in the `reel` skill (version two) and `references/script-r
 3. **YouTube Shorts:** channel "Sourabh Kumar", @thesourabhanime (Brand Account under his
    Google login, ID UC6JqCn5_hmCc8SjBTrWXadA; @sourabh.anime was taken). Reel two posted there
    2026-09-29 (https://youtube.com/shorts/cnbm72uws4U, "subscribe karo" ending,
-   `projects/everyday-ai-ac-16-hi/publish-youtube.md`). Open: phone verification (his step) to
-   upload custom thumbnails, then swap in `cover/cover.png`; pinned comment; channel banner.
+   `projects/everyday-ai-ac-16-hi/publish-youtube.md`). Channel phone-verified; cover.png thumbnail and pinned comment done. Open: channel banner.
    Every reel from now on gets both endings (reel skill, step 13).
 4. Unconfirmed: the Instagram safe-zone numbers are research numbers; confirm once against a
    posted reel on his phone.
