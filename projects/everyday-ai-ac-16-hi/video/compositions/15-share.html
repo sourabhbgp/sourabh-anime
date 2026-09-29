@@ -1,0 +1,131 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: 'Baloo 2'; font-weight: 800; font-style: normal; src: url('assets/fonts/baloo2-latin-800.woff2') format('woff2'); }
+
+        [id="15-share-root"] { position: absolute; inset: 0; overflow: hidden; }
+        .stage { position: absolute; inset: 0; overflow: hidden; font-family: 'Baloo 2', sans-serif; font-weight: 800; }
+        .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 0 0; }
+        .cam img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+        .vig { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,10,30,.22) 0%, rgba(5,10,30,0) 18%, rgba(5,10,30,0) 74%, rgba(5,10,30,.34) 100%); }
+        .doodle { position: absolute; overflow: visible; }
+        .doodle path { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
+        .ink { stroke: #1B1206; stroke-width: 12; }
+        .lit { stroke: #FFFFFF; stroke-width: 6; }
+        .breeze path { fill: none; stroke: #DDF3FF; stroke-width: 6; stroke-linecap: round; stroke-dasharray: 0.34 0.66; }
+        .glow { position: absolute; width: 100px; height: 64px; border-radius: 50%; background: radial-gradient(closest-side, rgba(150,240,255,.95), rgba(150,240,255,0)); opacity: 0.5; }
+        .lcd { position: absolute; width: 44px; height: 30px; border-radius: 6px; background: #0E2A3A; border: 3px solid #7FE3FF; color: #9CF6FF; font-size: 22px; line-height: 28px; text-align: center; }
+        .sticker { position: absolute; left: 0; right: 0; display: flex; justify-content: center; opacity: 0; }
+        .pill { display: flex; align-items: center; gap: 18px; padding: 10px 42px 0; border-radius: 999px; background: #FFC83D; border: 9px solid #1B1206; box-shadow: 0 12px 0 #1B1206; font-size: 84px; line-height: 1.12; color: #1B1206; white-space: nowrap; }
+        .card { display: block; padding: 18px 44px 8px; border-radius: 40px; background: #FFC83D; border: 9px solid #1B1206; box-shadow: 0 14px 0 #1B1206; font-size: 88px; line-height: 1.06; color: #1B1206; text-align: center; white-space: nowrap; }
+        .green { background: #7BE07F; }
+        .white { background: #FFFFFF; }
+        .redp { background: #E8452C; color: #FFFFFF; }
+        .red { color: #E8452C; }
+        .ico { width: 84px; height: 84px; display: block; overflow: visible; margin-top: -8px; }
+        .w { display: inline-block; }
+      </style>
+
+      <div id="15-share-root" data-composition-id="15-share" data-width="1080" data-height="1920">
+        <div class="stage">
+          <div class="cam" id="15-share-cam">
+            <img src="assets/img/p41.png" alt="" />
+            <div class="glow" id="15-share-glow" style="left:851px; top:322px;"></div>
+            <div class="lcd" id="15-share-lcd" style="left:878px; top:339px;">24</div>
+          </div>
+          <svg class="doodle breeze" id="15-share-breeze" style="left:0; top:0; width:1080px; height:1920px" viewBox="0 0 1080 1920">
+            <path pathLength="1" d="M600 440 C 560 500, 640 560, 590 640" />
+            <path pathLength="1" d="M720 440 C 680 500, 760 560, 710 640" />
+            <path pathLength="1" d="M840 440 C 800 500, 880 560, 830 640" />
+          </svg>
+          <div class="vig"></div>
+
+          <!-- "Phas gaya!" callback over Beta, arrow down to him -->
+          <div class="sticker" id="15-share-st1" style="top:520px; left:300px; right:60px;">
+            <div class="pill white">Phas gaya!</div>
+          </div>
+          <svg class="doodle" id="15-share-arr" style="left:640px; top:640px; width:80px; height:100px" viewBox="0 0 80 100">
+            <path class="ink" pathLength="1" d="M40 6 L40 80 M18 58 L40 84 L62 58" />
+            <path class="lit" pathLength="1" d="M40 6 L40 80 M18 58 L40 84 L62 58" />
+          </svg>
+
+          <!-- "Aap bach jao!" -->
+          <div class="sticker" id="15-share-st2" style="top:450px;">
+            <div class="pill green">Aap bach jao!</div>
+          </div>
+
+          <!-- main share card -->
+          <div class="sticker" id="15-share-st3" style="top:1190px;">
+            <div class="card"><span class="w"><span class="red" id="15-share-solah" style="display:inline-block">Solah</span> wale dost</span><br /><span class="w" style="display:inline-flex; align-items:center; gap:20px;">ko bhejo! <svg class="ico" id="15-share-ico" viewBox="0 0 100 100"><path d="M8 52 L92 14 L66 88 L50 62 Z" fill="#FFFFFF" stroke="#1B1206" stroke-width="7" stroke-linejoin="round" /><path d="M50 62 L92 14 L40 56" fill="#DDE6F2" stroke="#1B1206" stroke-width="6" stroke-linejoin="round" /></svg></span></div>
+          </div>
+
+          <!-- the send: plane flies off the card -->
+          <svg class="doodle" id="15-share-trail" style="left:0; top:0; width:1080px; height:1920px" viewBox="0 0 1080 1920">
+            <path class="lit" id="15-share-route" pathLength="1" style="stroke-width: 7;" d="M780 1330 C 880 1280, 925 1160, 915 1030 C 905 910, 935 800, 925 700 C 918 640, 900 600, 880 560" />
+          </svg>
+          <div class="doodle" id="15-share-fly" style="left:0; top:0; width:90px; height:90px; opacity:0">
+            <svg viewBox="0 0 100 100" style="width:100%; height:100%; overflow:visible"><path d="M8 52 L92 14 L66 88 L50 62 Z" fill="#FFFFFF" stroke="#1B1206" stroke-width="7" stroke-linejoin="round" style="stroke-dasharray:none; stroke-dashoffset:0" /><path d="M50 62 L92 14 L40 56" fill="#DDE6F2" stroke="#1B1206" stroke-width="6" stroke-linejoin="round" style="stroke-dasharray:none; stroke-dashoffset:0" /></svg>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const P = (n) => document.querySelector('[id="15-share-' + n + '"]');
+          const Q = (n) => document.querySelectorAll('[id="15-share-' + n + '"] path');
+          const tl = gsap.timeline({ paused: true });
+          const pop = (el, t, rot) => tl.fromTo(el, { opacity: 0, scale: 0.4, rotation: (rot || 0) + 10, y: 40 }, { opacity: 1, scale: 1, rotation: rot || 0, y: 0, duration: 0.36, ease: "back.out(1.7)", immediateRender: false }, t);
+          const out = (el, t) => tl.to(el, { opacity: 0, scale: 0.7, y: -30, duration: 0.22, ease: "power2.in" }, t);
+
+          const D = 5.545;   // spec
+          gsap.set([P("st1"), P("st2"), P("st3"), P("fly")], { opacity: 0 });
+          gsap.set(Q("trail"), { strokeDashoffset: 1 });
+          // camera: the family wide shot, slow push toward the sofa (ends where 16 starts)
+          tl.fromTo(P("cam"), { scale: 1.0, x: 0, y: 0 }, { scale: 1.06, x: -34, y: -50, duration: D - 0.02, ease: "sine.inOut" }, 0);
+          tl.fromTo(P("glow"), { scale: 1, opacity: 0.45 }, { scale: 1.5, opacity: 0.95, duration: 0.6, ease: "sine.inOut", yoyo: true, repeat: 7 }, 0);
+          tl.fromTo(Q("breeze"), { strokeDashoffset: 0.9 }, { strokeDashoffset: -1.6, duration: D - 0.02, ease: "none", stagger: 0.2 }, 0);
+          tl.fromTo(P("breeze"), { opacity: 0.5, y: -10 }, { opacity: 0.5, y: 20, duration: D - 0.02, ease: "none" }, 0);
+
+          // "Beta toh phas gaya" (phas 0.916)
+          pop(P("st1"), 0.78, -4);
+          tl.fromTo(Q("arr"), { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.2, ease: "power2.out" }, 0.92);
+          tl.fromTo(P("arr"), { y: 0 }, { y: 10, duration: 0.14, ease: "sine.inOut", yoyo: true, repeat: 3, immediateRender: false }, 1.1);
+          out(P("st1"), 1.46);
+          tl.to(P("arr"), { opacity: 0, duration: 0.2, ease: "power2.in" }, 1.46);
+
+          // "Aap bach jao" (bach 2.063)
+          pop(P("st2"), 1.92, 3);
+          tl.to(P("st2"), { scale: 1.04, rotation: 1, duration: 1.2, ease: "sine.inOut" }, 2.3);
+          out(P("st2"), 3.42);
+
+          // "ye video solah wale dost ko bhejo" (solah 3.643, bhejo 4.766)
+          pop(P("st3"), 3.50, -2);
+          tl.fromTo(P("solah"), { scale: 1 }, { scale: 1.18, duration: 0.12, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, 3.62);
+          tl.fromTo(P("ico"), { rotation: 0, scale: 1 }, { rotation: -14, scale: 1.2, duration: 0.1, ease: "sine.inOut", yoyo: true, repeat: 1 }, 4.52);
+          // the plane launches on "bhejo"
+          const route = P("route"); const L = route.getTotalLength(); const N = 16, T0 = 4.64, DUR = 0.5;
+          const pts = []; for (let i = 0; i <= N; i++) { const p = route.getPointAtLength(L * i / N); pts.push({ x: p.x - 45, y: p.y - 45 }); }
+          const ang = (i) => { const a = pts[Math.max(0, i - 1)], b = pts[Math.min(N, i + 1)]; return Math.atan2(b.y - a.y, b.x - a.x) * 180 / Math.PI + 22; };
+          const F = P("fly");
+          tl.fromTo(F, { x: pts[0].x, y: pts[0].y, rotation: ang(0), opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1.1, duration: 0.06, ease: "none", immediateRender: false }, T0);
+          for (let i = 1; i <= N; i++) tl.to(F, { x: pts[i].x, y: pts[i].y, rotation: ang(i), duration: DUR / N, ease: "none" }, T0 + DUR * (i - 1) / N);
+          tl.fromTo(Q("trail"), { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: DUR, ease: "none", immediateRender: false }, T0);
+          tl.to(F, { scale: 0.3, opacity: 0, duration: 0.14, ease: "power2.in" }, T0 + DUR);
+          tl.to(P("trail"), { opacity: 0, duration: 0.2, ease: "power2.in" }, T0 + DUR + 0.05);
+          tl.to(P("st3"), { scale: 1.06, rotation: 0, duration: 0.1, ease: "power2.out" }, 4.76);
+          tl.to(P("st3"), { scale: 1.0, rotation: -1, duration: 0.24, ease: "back.out(2)" }, 4.86);
+          // clear the card in the last 0.3 s (16 opens with a new question)
+          out(P("st3"), 5.28);
+
+          window.__timelines["15-share"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

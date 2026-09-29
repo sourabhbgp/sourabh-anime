@@ -1,0 +1,242 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: 'Baloo 2'; font-weight: 800; font-style: normal; src: url('assets/fonts/baloo2-latin-800.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+        @font-face { font-family: 'Baloo 2'; font-weight: 800; font-style: normal; src: url('assets/fonts/baloo2-devanagari-800.woff2') format('woff2'); unicode-range: U+0900-097F, U+1CD0-1CFF, U+200C-200D, U+20A8, U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FF; }
+
+
+        [id="13-bill-tum-root"] { position: absolute; inset: 0; overflow: hidden; }
+        .stage { position: absolute; inset: 0; overflow: hidden; font-family: 'Baloo 2', sans-serif; font-weight: 800; }
+        .shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+        .shk { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 0 0; }
+        .lay { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .cam img, .lay img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+        .vig { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,10,30,.26) 0%, rgba(5,10,30,0) 20%, rgba(5,10,30,0) 76%, rgba(5,10,30,.34) 100%); }
+
+        .doodle { position: absolute; overflow: visible; }
+        .doodle path { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
+        .ink { stroke: #1B1206; stroke-width: 16; }
+        .lit { stroke: #FFFFFF; stroke-width: 8; }
+        .gold { stroke: #FFC83D; stroke-width: 8; }
+        .breeze path { fill: none; stroke: #DDF3FF; stroke-width: 7; stroke-linecap: round; stroke-dasharray: 0.34 0.66; }
+
+        .lcd { position: absolute; width: 58px; height: 40px; border-radius: 8px; background: #0E2A3A; border: 3px solid #7FE3FF; color: #9CF6FF; font-size: 30px; line-height: 38px; text-align: center; box-shadow: 0 0 18px 6px rgba(120,230,255,.55); }
+        .glow { position: absolute; width: 120px; height: 80px; border-radius: 50%; background: radial-gradient(closest-side, rgba(150,240,255,.95), rgba(150,240,255,0)); opacity: 0.5; }
+        .billline { stroke: #9AA3B2; stroke-width: 7; stroke-linecap: round; fill: none; }
+        .bill text { font-family: 'Baloo 2', sans-serif; font-weight: 800; }
+        .bill path, .bill rect { stroke-dasharray: none; stroke-dashoffset: 0; }
+        .bill path.ring { fill: none; stroke: #E0301E; stroke-width: 5; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
+        .billhead { stroke: #5E6778; stroke-width: 12; stroke-linecap: round; fill: none; }
+        .drop { position: absolute; width: 40px; height: 58px; opacity: 0; }
+        .drop svg { width: 100%; height: 100%; display: block; overflow: visible; }
+
+        .sticker { position: absolute; left: 0; right: 0; display: flex; justify-content: center; opacity: 0; }
+        .pill { display: block; padding: 10px 44px 0; border-radius: 999px; background: #FFC83D; border: 9px solid #1B1206; box-shadow: 0 14px 0 #1B1206; font-size: 92px; line-height: 1.12; color: #1B1206; white-space: nowrap; }
+        .red { color: #E8452C; }
+
+        /* enlarged bill callout (same bill as scene 03) */
+        .callout { position: absolute; left: 250px; top: 1030px; width: 580px; padding: 22px 36px 18px; background: #FBF8F1; border: 6px solid #1B1206; border-radius: 18px; box-shadow: 0 12px 0 rgba(27,18,6,.85); opacity: 0; transform-origin: 50% 50%; }
+        .callout .c-hd { font-size: 58px; line-height: 1; color: #22406E; padding-top: 6px; }
+        .callout .c-rule { height: 5px; background: #D4CCBF; border-radius: 3px; margin: 12px 0; }
+        .callout .c-it { font-size: 46px; line-height: 1.12; color: #3A3530; white-space: nowrap; }
+        .callout .c-hot { position: relative; display: inline-block; }
+        .callout .c-ring { position: absolute; left: -22px; top: -12px; width: calc(100% + 44px); height: calc(100% + 16px); overflow: visible; }
+        .callout .c-ring path { fill: none; stroke: #E0301E; stroke-width: 6; stroke-linecap: round; vector-effect: non-scaling-stroke; stroke-dasharray: 1; stroke-dashoffset: 1; }
+        .callout .c-tot { display: flex; align-items: baseline; gap: 22px; }
+        .callout .c-lb { font-size: 38px; color: #5A5046; }
+        .callout .c-amt { font-size: 96px; line-height: 1.02; color: #D62B1F; white-space: nowrap; }
+      </style>
+
+      <div id="13-bill-tum-root" data-composition-id="13-bill-tum" data-width="1080" data-height="1920">
+        <div class="stage">
+
+          <!-- S33: both parents turn to Beta, same smug smile -->
+          <div class="shot" id="13-bill-tum-shotA">
+            <div class="cam" id="13-bill-tum-camA">
+              <img src="assets/img/p31.png" alt="" />
+              <div class="glow" id="13-bill-tum-glowA" style="left:741px; top:272px;"></div>
+              <div class="lcd" id="13-bill-tum-lcdA" style="left:772px; top:292px;">24</div>
+              <!-- smug glints by each parent's eyes -->
+              <svg class="doodle" id="13-bill-tum-glintP" style="left:385px; top:715px; width:70px; height:70px" viewBox="0 0 100 100">
+                <path class="ink" pathLength="1" d="M50 8 Q 55 45 92 50 Q 55 55 50 92 Q 45 55 8 50 Q 45 45 50 8 Z" />
+                <path class="gold" pathLength="1" d="M50 8 Q 55 45 92 50 Q 55 55 50 92 Q 45 55 8 50 Q 45 45 50 8 Z" />
+              </svg>
+              <svg class="doodle" id="13-bill-tum-glintM" style="left:745px; top:720px; width:60px; height:60px" viewBox="0 0 100 100">
+                <path class="ink" pathLength="1" d="M50 8 Q 55 45 92 50 Q 55 55 50 92 Q 45 55 8 50 Q 45 45 50 8 Z" />
+                <path class="gold" pathLength="1" d="M50 8 Q 55 45 92 50 Q 55 55 50 92 Q 45 55 8 50 Q 45 45 50 8 Z" />
+              </svg>
+            </div>
+            <svg class="doodle breeze" id="13-bill-tum-breezeA" style="left:0; top:130px; width:1080px; height:1920px" viewBox="0 0 1080 1920">
+              <path pathLength="1" d="M200 300 C 320 270, 420 340, 540 310 S 760 280, 880 320" />
+              <path pathLength="1" d="M140 400 C 260 370, 380 440, 500 410 S 720 380, 860 420" />
+              <path pathLength="1" d="M260 490 C 380 460, 480 530, 600 500 S 800 470, 900 510" />
+            </svg>
+            <div class="vig"></div>
+          </div>
+
+          <!-- S34: insert, the bill slapped into his hand, Papa's hand on his shoulder -->
+          <div class="shot" id="13-bill-tum-shotB" style="opacity:0">
+            <div class="shk" id="13-bill-tum-shkB">
+              <div class="cam" id="13-bill-tum-camB">
+                <img src="assets/img/p32.png" alt="" />
+                <svg class="doodle bill" id="13-bill-tum-billB" style="left:0; top:0; width:1080px; height:1920px" viewBox="0 0 1080 1920">
+                  <g transform="matrix(0.353 0.083 -0.2361 0.2759 647 642)">
+                    <text x="30" y="262" font-size="94" fill="#22406E">BIJLI BILL</text>
+                    <rect x="40" y="285" width="760" height="12" fill="#D4CCBF" />
+                    <text x="40" y="395" font-size="92" fill="#3A3530">Beta ka room:</text>
+                    <text x="40" y="495" font-size="92" fill="#3A3530">16°C, raat bhar</text>
+                    <rect x="40" y="545" width="760" height="12" fill="#D4CCBF" />
+                    <text x="90" y="660" font-size="100" fill="#5A5046">Total</text>
+                    <text x="80" y="900" font-size="230" fill="#D62B1F">&#8377; 4,860</text>
+                  </g>
+                </svg>
+                <!-- slap burst at the hand -->
+                <svg class="doodle" id="13-bill-tum-burst" style="left:250px; top:900px; width:260px; height:240px" viewBox="0 0 260 240">
+                  <path class="ink" pathLength="1" d="M110 60 L80 10 M60 110 L8 90 M70 170 L20 200 M160 40 L175 0" />
+                  <path class="lit" pathLength="1" d="M110 60 L80 10 M60 110 L8 90 M70 170 L20 200 M160 40 L175 0" />
+                </svg>
+                <!-- pat lines by Papa's hand -->
+                <svg class="doodle" id="13-bill-tum-pat" style="left:330px; top:150px; width:200px; height:160px" viewBox="0 0 200 160">
+                  <path class="ink" pathLength="1" d="M60 90 L110 40 M100 120 L170 80 M40 50 L70 10" />
+                  <path class="gold" pathLength="1" d="M60 90 L110 40 M100 120 L170 80 M40 50 L70 10" />
+                </svg>
+              </div>
+            </div>
+            <div class="vig"></div>
+          </div>
+
+          <!-- S35: the freeze, medium shot with the room. Frozen smile, only the eyes move (p33, p34, p33) -->
+          <div class="shot" id="13-bill-tum-shotC" style="opacity:0">
+            <div class="shk" id="13-bill-tum-trem">
+            <div class="cam" id="13-bill-tum-camC">
+              <div class="lay" id="13-bill-tum-p33"><img src="assets/img/p33.png" alt="" /></div>
+              <div class="lay" id="13-bill-tum-p34" style="opacity:0"><img src="assets/img/p34.png" alt="" /></div>
+              <div class="drop" id="13-bill-tum-drop" style="left:676px; top:830px;">
+                <svg viewBox="0 0 44 64"><path d="M22 4 C 30 22, 40 34, 40 44 C 40 54, 32 61, 22 61 C 12 61, 4 54, 4 44 C 4 34, 14 22, 22 4 Z" fill="#BFEAFF" stroke="#1B1206" stroke-width="4" /><path d="M14 42 C 14 36, 17 32, 20 30" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" /></svg>
+              </div>
+            </div>
+            </div>
+            <div class="vig"></div>
+          </div>
+
+          <div class="callout" id="13-bill-tum-call">
+            <div class="c-hd">BIJLI BILL</div>
+            <div class="c-rule"></div>
+            <div class="c-it">Beta ka room:</div>
+            <div class="c-it"><span class="c-hot">16°C, raat bhar<svg class="c-ring" id="13-bill-tum-ring" viewBox="0 0 100 40" preserveAspectRatio="none"><path pathLength="1" d="M8 8 C 30 0, 80 0, 95 10 C 104 20, 96 36, 70 38 C 45 40, 10 38, 3 28 C -2 18, 6 8, 22 5" /></svg></span></div>
+            <div class="c-rule"></div>
+            <div class="c-tot"><span class="c-lb">Total</span><span class="c-amt">&#8377; 4,860</span></div>
+          </div>
+
+          <div class="sticker" id="13-bill-tum-st" style="top:250px;">
+            <div class="pill">Bill ab <span class="red">Beta</span> ka</div>
+          </div>
+
+        </div>
+      </div>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const P = (n) => document.querySelector('[id="13-bill-tum-' + n + '"]');
+          const Q = (n) => document.querySelectorAll('[id="13-bill-tum-' + n + '"] path');
+          const tl = gsap.timeline({ paused: true });
+          // camera: point (px,py) of the panel lands at (cx,cy); clamped so no edge shows (m = spare px for shakes)
+          const cam = function (s, px, py, cx, cy, m) {
+            m = m || 0;
+            const cl = (v, lo) => Math.min(-m, Math.max(lo + m, v));
+            return { scale: s, x: cl(cx - s * px, 1080 - 1080 * s), y: cl(cy - s * py, 1920 - 1920 * s) };
+          };
+          const draw = (n, t, d) => tl.fromTo(Q(n), { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: d, ease: "power2.out", stagger: 0.04 }, t);
+
+          const D = 4.369;          // scene duration (spec)
+          const T_BILL = 1.386;     // "bill"
+          const T_BHAROGE = 1.826;  // "bharoge" (speech ends 2.26)
+          const CUT_B = 2.264;      // 54.66 abs: Papa has finished the line, the slap
+          const CUT_C = 2.85;       // the freeze (1.52 s)
+          const T_P34 = 3.25;       // eyes slide to the parents
+          const T_P33 = 3.75;       // back to the bill
+          const T_ST = 3.40;        // sticker, after "bharoge"
+
+          // initial state (zero-time tl.set is reverted on seek to 0)
+          gsap.set([P("shotB"), P("shotC"), P("p34"), P("st"), P("drop"), P("call")], { opacity: 0 });
+          gsap.set(P("shotA"), { opacity: 1 });
+          gsap.set(P("p33"), { opacity: 1 });
+
+          // ---- S33: the smug turn holds for Papa's whole line ----
+          const A = P("camA");
+          tl.fromTo(A, { scale: 1, x: 0, y: 0 }, { scale: 1.035, x: -10, y: -30, duration: 1.22, ease: "sine.inOut" }, 0);
+          // on "bill tum bharoge" the frame leans in toward Papa (the speaker) and Beta
+          tl.fromTo(A, { scale: 1.035, x: -10, y: -30 }, { scale: 1.07, x: 0, y: -60, duration: 0.3, ease: "expo.out", immediateRender: false }, 1.24);
+          tl.fromTo(A, { scale: 1.07, x: 0, y: -60 }, { scale: 1.085, x: 0, y: -75, duration: CUT_B - 1.54, ease: "none", immediateRender: false }, 1.54);
+          // the AC "24" glow pulses once at the top edge
+          tl.fromTo(P("lcdA"), { scale: 1 }, { scale: 1.25, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 1 }, 0.35);
+          tl.fromTo(P("glowA"), { scale: 1, opacity: 0.5 }, { scale: 1.8, opacity: 1, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 1 }, 0.35);
+          // smug glints just after "Achha", Papa's glints again on "bharoge"
+          draw("glintP", 0.18, 0.2);
+          draw("glintM", 0.3, 0.2);
+          tl.fromTo(P("glintP"), { scale: 0.5, rotation: -20 }, { scale: 1.15, rotation: 40, duration: 0.8, ease: "sine.out" }, 0.18);
+          tl.fromTo(P("glintM"), { scale: 0.5, rotation: 20 }, { scale: 1.15, rotation: -40, duration: 0.8, ease: "sine.out" }, 0.3);
+          tl.to([P("glintP"), P("glintM")], { scale: 0, duration: 0.2, ease: "power2.in" }, 1.0);
+          tl.to(P("glintP"), { scale: 1.3, rotation: 120, duration: 0.25, ease: "back.out(2)" }, T_BHAROGE - 0.1);
+          tl.to(P("glintP"), { scale: 0, rotation: 180, duration: 0.2, ease: "power2.in" }, 2.02);
+          // breeze lines drifting under the AC
+          tl.fromTo(Q("breezeA"), { strokeDashoffset: 0.9 }, { strokeDashoffset: -0.8, duration: CUT_B, ease: "none", stagger: 0.12 }, 0);
+          tl.fromTo(P("breezeA"), { x: -30, opacity: 0.55 }, { x: 60, opacity: 0.55, duration: CUT_B, ease: "none" }, 0);
+
+          // ---- S34: the insert slams in once the line is done ----
+          tl.set(P("shotA"), { opacity: 0 }, CUT_B);
+          tl.set(P("shotB"), { opacity: 1 }, CUT_B);
+          const B = P("camB");
+          tl.fromTo(B, cam(1.16, 560, 900, 560, 920), Object.assign({ duration: 0.12, ease: "expo.out", immediateRender: false }, cam(1.09, 560, 900, 540, 940)), CUT_B);
+          tl.fromTo(P("shkB"), { x: 0, y: 0 }, { x: 6, y: -5, duration: 0.04, ease: "sine.inOut", yoyo: true, repeat: 3, immediateRender: false }, 2.30);
+          draw("burst", 2.29, 0.1);
+          tl.to(P("burst"), { opacity: 0, scale: 1.2, duration: 0.15, ease: "power2.in" }, 2.48);
+          // pan 40 px to Papa's hand on the shoulder, with the pat
+          tl.fromTo(B, cam(1.09, 560, 900, 540, 940), Object.assign({ duration: 0.2, ease: "power3.inOut", immediateRender: false }, cam(1.09, 560, 900, 580, 960)), 2.46);
+          tl.fromTo(B, cam(1.09, 560, 900, 580, 960), Object.assign({ duration: CUT_C - 2.66, ease: "none", immediateRender: false }, cam(1.10, 560, 900, 584, 964)), 2.66);
+          draw("pat", 2.50, 0.1);
+          tl.fromTo(P("pat"), { y: 0 }, { y: 8, duration: 0.05, ease: "sine.inOut", yoyo: true, repeat: 3, immediateRender: false }, 2.52);
+
+          // ---- S35: the freeze (medium shot, room visible, push capped at 1.08) ----
+          tl.set(P("shotB"), { opacity: 0 }, CUT_C);
+          tl.set(P("shotC"), { opacity: 1 }, CUT_C);
+          const C = P("camC");
+          tl.fromTo(C, cam(1.03, 567, 893, 568, 888), Object.assign({ duration: D - CUT_C - 0.02, ease: "power1.inOut", immediateRender: false }, cam(1.08, 567, 893, 569, 887)), CUT_C);
+          gsap.set(P("trem"), { transformOrigin: "50% 50%" });
+          tl.fromTo(P("trem"), { rotation: 0, x: 0 }, { rotation: 0.25, x: 2, duration: 0.34, ease: "sine.inOut", yoyo: true, repeat: 3, immediateRender: false }, 2.95);
+          // the bill grows out of his paper into a readable callout, then the red ring on the line
+          const CL = P("call");
+          gsap.set(CL, { opacity: 0 });
+          tl.fromTo(CL, { opacity: 1, scale: 0.3, x: 36, y: -80, rotation: 0 }, { opacity: 1, scale: 1, x: 0, y: 0, rotation: -3, duration: 0.3, ease: "back.out(1.5)", immediateRender: false }, 2.90);
+          tl.to(CL, { scale: 1.03, rotation: -2, duration: D - 3.2 - 0.02, ease: "sine.inOut" }, 3.2);
+          const ring = document.querySelectorAll('[id="13-bill-tum-ring"] path');
+          tl.fromTo(ring, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.3, ease: "power2.inOut", immediateRender: false }, 3.08);
+          // eyes slide: cut to p34 (aligned -10 px), the frame follows the look 30 px
+          tl.set(P("p33"), { opacity: 0 }, T_P34);
+          tl.set(P("p34"), { opacity: 1 }, T_P34);
+          tl.fromTo(P("p34"), { x: -10 }, { x: -22, duration: 0.3, ease: "power2.out", immediateRender: false }, T_P34);
+          tl.fromTo(P("trem"), { y: 0, scale: 1 }, { y: 6, scale: 1.01, duration: 0.09, ease: "power2.in", yoyo: true, repeat: 1, immediateRender: false }, 3.50);
+          tl.set(P("p34"), { opacity: 0 }, T_P33);
+          tl.set(P("p33"), { opacity: 1 }, T_P33);
+          // sweat drop slides down his temple
+          tl.fromTo(P("drop"), { opacity: 0, y: -14, scale: 0.6 }, { opacity: 1, y: 0, scale: 1, duration: 0.12, ease: "back.out(2)", immediateRender: false }, T_P33 + 0.04);
+          tl.to(P("drop"), { y: 80, duration: 0.42, ease: "power1.in" }, T_P33 + 0.16);
+          tl.to(P("drop"), { opacity: 0, duration: 0.08, ease: "none" }, T_P33 + 0.52);
+
+          // sticker after "bharoge" and after the ring
+          tl.fromTo(P("st"), { opacity: 0, scale: 0.4, rotation: 10, y: 40 }, { opacity: 1, scale: 1, rotation: -4, y: 0, duration: 0.34, ease: "back.out(1.7)", immediateRender: false }, T_ST);
+          tl.to(P("st"), { rotation: -2, scale: 1.04, y: -8, duration: D - T_ST - 0.34 - 0.02, ease: "none" }, T_ST + 0.34);
+
+          window.__timelines["13-bill-tum"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

@@ -1,0 +1,156 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: 'Baloo 2'; font-weight: 800; font-style: normal; src: url('assets/fonts/baloo2-latin-800.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+        [id="11-bachat-root"] { position: absolute; inset: 0; overflow: hidden; }
+        .stage { position: absolute; inset: 0; overflow: hidden; font-family: 'Baloo 2', sans-serif; font-weight: 800; }
+        .shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 50% 50%; }
+        .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 0 0; }
+        .cam img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+        .ov { position: absolute; overflow: visible; }
+
+        .lcd { position: absolute; left: 420px; top: 856px; width: 290px; height: 225px; border-radius: 14px; background: linear-gradient(160deg, #D8F6E0, #A9E3BB); box-shadow: inset 0 0 0 4px rgba(27,18,6,.55), 0 0 36px rgba(160,255,190,.7); display: flex; align-items: center; justify-content: center; opacity: 0; }
+        .lcd .num { color: #10301C; font-size: 170px; line-height: 1; padding-top: .1em; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+        .lcd svg { position: absolute; left: 16px; top: 14px; width: 46px; height: 46px; }
+        .ir path { fill: none; stroke: #FFFFFF; stroke-width: 9; stroke-linecap: round; }
+        .ir { filter: drop-shadow(0 0 6px rgba(120,220,255,.95)); }
+
+        .breeze { filter: drop-shadow(0 0 6px rgba(60,160,255,.95)); }
+        .breeze path { fill: none; stroke: #E4F9FF; stroke-width: 12; stroke-linecap: round; }
+        .scrap { position: absolute; width: 34px; height: 24px; background: #FFFDF6; border: 3px solid #1B1206; border-radius: 3px; }
+        .doodle path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+        .spk path { fill: #FFE27A; stroke: #1B1206; stroke-width: 4; }
+
+        /* BEGIN carried from S29: stamp and 3 to 6 percent card (identical in 10, 11 and 12) */
+        .stamp { position: absolute; left: 160px; top: 290px; width: 720px; height: 150px; display: flex; align-items: center; justify-content: center; transform: rotate(-8deg); border: 10px solid #D7263D; border-radius: 22px; outline: 4px solid #D7263D; outline-offset: 8px; background: rgba(255,255,255,.82); color: #D7263D; font-size: 104px; line-height: 1; padding-top: 12px; white-space: nowrap; }
+        .card { position: absolute; left: 100px; top: 1160px; width: 800px; height: 230px; display: flex; flex-direction: column; align-items: center; justify-content: center; background: #FFFFFF; border: 8px solid #1B1206; border-radius: 30px; box-shadow: 0 12px 0 #1B1206; color: #1B1206; font-size: 58px; line-height: 1.08; text-align: center; padding-top: 8px; }
+        .card .hl { color: #D7263D; }
+        /* END carried from S29 */
+      </style>
+
+      <div id="11-bachat-root" data-composition-id="11-bachat" data-width="1080" data-height="1920">
+        <div class="stage">
+
+          <!-- ============ S30: p37 thumb on the remote, "24" lights ============ -->
+          <div class="shot" id="11-bachat-shR">
+            <div class="cam" id="11-bachat-camR">
+              <img src="assets/img/p37.png" alt="" />
+              <div class="lcd" id="11-bachat-lcd">
+                <svg viewBox="-24 -24 48 48"><path d="M0 -20 V20 M-17 -10 L17 10 M-17 10 L17 -10" stroke="#10301C" stroke-width="5" stroke-linecap="round" fill="none" /></svg>
+                <span class="num" id="11-bachat-num">24</span>
+              </div>
+              <svg class="ov ir" id="11-bachat-ir" style="left:440px; top:600px; width:260px; height:240px" viewBox="0 0 260 240">
+                <path id="11-bachat-ir1" d="M90 200 Q130 175 170 200" />
+                <path id="11-bachat-ir2" d="M60 150 Q130 110 200 150" />
+                <path id="11-bachat-ir3" d="M30 100 Q130 45 230 100" />
+              </svg>
+            </div>
+          </div>
+
+          <!-- ============ S31: p28 hero wide, cool breeze sweeps the room ============ -->
+          <div class="shot" id="11-bachat-shH">
+            <div class="cam" id="11-bachat-camH">
+              <img src="assets/img/p28.png" alt="" />
+              <svg class="ov breeze" id="11-bachat-br1" style="left:0; top:0; width:1080px; height:1400px" viewBox="0 0 1080 1400">
+                <path pathLength="1" d="M340 420 C 260 520, 140 560, 90 680 S 80 860, 40 960" />
+                <path pathLength="1" d="M760 420 C 840 520, 960 560, 990 680 S 1000 860, 1040 960" />
+                <path pathLength="1" d="M470 420 C 450 470, 380 510, 330 545" />
+                <path pathLength="1" d="M630 420 C 650 470, 700 500, 690 520" />
+              </svg>
+              <svg class="ov breeze" id="11-bachat-br2" style="left:0; top:0; width:1080px; height:1600px" viewBox="0 0 1080 1600">
+                <path pathLength="1" d="M40 1460 C 220 1420, 340 1500, 520 1450 S 800 1400, 1040 1470" />
+              </svg>
+              <div class="scrap" id="11-bachat-s1" style="left:70px; top:1440px"></div>
+              <div class="scrap" id="11-bachat-s2" style="left:880px; top:1470px"></div>
+              <div class="scrap" id="11-bachat-s3" style="left:420px; top:1500px"></div>
+              <svg class="ov spk" id="11-bachat-k1" style="left:520px; top:520px; width:70px; height:70px" viewBox="-14 -14 28 28"><path d="M0 -12 C1 -3 3 -1 12 0 C3 1 1 3 0 12 C-1 3 -3 1 -12 0 C-3 -1 -1 -3 0 -12Z" /></svg>
+              <svg class="ov spk" id="11-bachat-k2" style="left:790px; top:470px; width:60px; height:60px" viewBox="-14 -14 28 28"><path d="M0 -12 C1 -3 3 -1 12 0 C3 1 1 3 0 12 C-1 3 -3 1 -12 0 C-3 -1 -1 -3 0 -12Z" /></svg>
+              <svg class="ov spk" id="11-bachat-k3" style="left:300px; top:640px; width:56px; height:56px" viewBox="-14 -14 28 28"><path d="M0 -12 C1 -3 3 -1 12 0 C3 1 1 3 0 12 C-1 3 -3 1 -12 0 C-3 -1 -1 -3 0 -12Z" /></svg>
+            </div>
+          </div>
+
+          <!-- carried from S29, held to the last frame (12-sukoon exits them) -->
+          <div class="stamp" id="11-bachat-stamp">24 se 26 best</div>
+          <div class="card" id="11-bachat-card">
+            <span class="hl">1 degree upar =</span>
+            <span>lagbhag 3 se 6% bijli</span>
+            <span>bach sakti hai</span>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const ID = "11-bachat";
+          const P = (n) => document.querySelector('[id="' + ID + '-' + n + '"]');
+          const tl = gsap.timeline({ paused: true });
+          const DUR = 3.631, CUT = 1.283;
+          const cam = function (s, px, py, cx, cy) {
+            const cl = (v, lo) => Math.min(0, Math.max(lo, v));
+            return { scale: s, x: cl(cx - s * px, 1080 - 1080 * s), y: cl(cy - s * py, 1920 - 1920 * s) };
+          };
+          const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+
+          set0(P("shR"), { autoAlpha: 1 });
+          set0(P("shH"), { autoAlpha: 0 });
+          tl.set(P("shR"), { autoAlpha: 0 }, CUT);
+          tl.set(P("shH"), { autoAlpha: 1 }, CUT);
+
+          // stamp and card hold their S29 state for the whole scene
+          set0(P("stamp"), { opacity: 1, rotation: -8, scale: 1 });
+          set0(P("card"), { opacity: 1, scale: 1, y: 0 });
+
+          // ---------- S30 (0 to 1.283): remote ----------
+          tl.fromTo(P("camR"), cam(1.0, 565, 968, 565, 968), Object.assign({ duration: CUT, ease: "sine.inOut" }, cam(1.08, 565, 968, 565, 968)), 0);
+          // thumb presses: small dips on each beep
+          [0.33, 0.58].forEach((t) => tl.fromTo(P("shR"), { y: 0, scale: 1 }, { y: 6, scale: 0.995, duration: 0.06, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, t));
+          // LCD: backlight on at the first beep, "24" pops at 0.60 (before "chaubees" 0.73)
+          set0(P("lcd"), { opacity: 0, rotation: 4, skewX: 3 });
+          set0(P("num"), { opacity: 0, scale: 1.5 });
+          tl.to(P("lcd"), { opacity: 1, duration: 0.08, ease: "none" }, 0.33);
+          tl.to(P("num"), { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(2.5)" }, 0.6);
+          tl.fromTo(P("lcd"), { boxShadow: "inset 0 0 0 4px rgba(27,18,6,.55), 0 0 36px rgba(160,255,190,.7)" }, { boxShadow: "inset 0 0 0 4px rgba(27,18,6,.55), 0 0 70px rgba(160,255,190,1)", duration: 0.25, ease: "sine.inOut", yoyo: true, repeat: 1, immediateRender: false }, 0.6);
+          // IR signal waves up toward the AC on each beep
+          const ir = [P("ir1"), P("ir2"), P("ir3")];
+          [0.33, 0.58, 0.8].forEach((t) => {
+            tl.fromTo(ir, { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.08, stagger: 0.05, ease: "none", immediateRender: false }, t);
+            tl.to(ir, { opacity: 0, y: -30, duration: 0.18, stagger: 0.05, ease: "power1.in" }, t + 0.1);
+          });
+          set0(ir, { opacity: 0 });
+
+          // ---------- S31 (1.283 to 3.631): hero wide, breeze ----------
+          tl.fromTo(P("camH"), cam(1.02, 540, 800, 540, 800), Object.assign({ duration: DUR - CUT, ease: "sine.out" }, cam(1.08, 540, 760, 540, 800)), CUT);
+          const b1 = document.querySelectorAll('[id="11-bachat-br1"] path');
+          const b2 = document.querySelectorAll('[id="11-bachat-br2"] path');
+          tl.fromTo(b1, { strokeDasharray: "0.3 0.1", strokeDashoffset: 1, opacity: 0.95 }, { strokeDashoffset: -0.8, duration: DUR - CUT, ease: "power1.out", stagger: 0.04 }, CUT);
+          tl.fromTo(b2, { strokeDasharray: "0.22 0.12", strokeDashoffset: 1, opacity: 0.8 }, { strokeDashoffset: -0.9, duration: DUR - CUT, ease: "none", stagger: 0.08 }, CUT + 0.1);
+          // parallax: near breeze layer drifts faster than the panel
+          tl.fromTo(P("br2"), { x: -40 }, { x: 40, duration: DUR - CUT, ease: "none" }, CUT);
+          tl.fromTo(P("br1"), { y: -10 }, { y: 12, duration: DUR - CUT, ease: "none" }, CUT);
+          // paper scraps flutter across in the breeze
+          const scr = [["s1", 360, -50, 200], ["s2", -320, -60, -220], ["s3", 240, -40, 260]];
+          scr.forEach(([n, dx, dy, rot], i) => {
+            tl.fromTo(P(n), { x: 0, y: 0, rotation: 0, opacity: 0 }, { x: dx, rotation: rot, duration: DUR - CUT - 0.1, ease: "sine.inOut" }, CUT + 0.05 * i);
+            tl.to(P(n), { opacity: 1, duration: 0.15 }, CUT + 0.05 * i);
+            tl.to(P(n), { y: dy, duration: (DUR - CUT) / 2, ease: "sine.inOut", yoyo: true, repeat: 1 }, CUT + 0.05 * i);
+          });
+          // sparkles around the hero on "bachat" (sparkle cue 2.73)
+          [["k1", 2.66], ["k2", 2.74], ["k3", 2.82]].forEach(([n, t]) => {
+            tl.fromTo(P(n), { scale: 0, rotation: -30, opacity: 1 }, { scale: 1.2, rotation: 0, duration: 0.22, ease: "back.out(3)" }, t);
+            tl.to(P(n), { scale: 0.9, rotation: 20, duration: 0.5, ease: "sine.inOut" }, t + 0.22);
+          });
+          set0([P("k1"), P("k2"), P("k3")], { scale: 0 });
+
+          window.__timelines[ID] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

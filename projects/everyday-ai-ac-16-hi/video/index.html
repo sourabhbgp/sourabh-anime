@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>everyday-ai-ac-16-hi</title>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<style>@font-face { font-family: 'Baloo 2'; src: url('assets/fonts/baloo2-latin-600.woff2') format('woff2'); font-weight: 600; }
+@font-face { font-family: 'Baloo 2'; src: url('assets/fonts/baloo2-devanagari-600.woff2') format('woff2'); font-weight: 600; }
+@font-face { font-family: 'Baloo 2'; src: url('assets/fonts/baloo2-latin-800.woff2') format('woff2'); font-weight: 800; }
+@font-face { font-family: 'Baloo 2'; src: url('assets/fonts/baloo2-devanagari-800.woff2') format('woff2'); font-weight: 800; }
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0A1020; }
+#root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: Inter, sans-serif; }
+#bg { position: absolute; inset: 0; background: radial-gradient(1100px 1300px at 50% -10%, #18244A 0%, #0A1020 62%); }
+#grain { position: absolute; inset: 0; opacity: .5; background:
+  radial-gradient(700px 700px at 10% 105%, rgba(242,179,61,.06), transparent 70%),
+  radial-gradient(600px 800px at 100% 40%, rgba(80,120,255,.05), transparent 70%); }
+.cap { position: absolute; left: 0; right: 0; top: 1300px; display: flex; justify-content: center; }
+.cap span.l { display: inline-block; max-width: 900px; text-align: center; font: 800 68px/1.25 'Baloo 2', Montserrat, Inter, sans-serif;
+  padding: 12px 26px; border-radius: 18px; background: rgba(10,16,32,.66); }
+.cap .w { color: rgba(234,240,248,.45); }
+.chap { position: absolute; left: 70px; top: 230px; display: flex; align-items: center; gap: 14px;
+  font: 600 30px/1 Inter, sans-serif; color: #93A6C4; letter-spacing: .02em; }
+.chap i { display: block; width: 11px; height: 11px; border-radius: 50%; background: #F2B33D; }
+#prog { position: absolute; left: 0; bottom: 0; width: 1080px; height: 6px; background: #F2B33D; transform-origin: 0 50%; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="68.377" data-width="1080" data-height="1920">
+<div id="bg" class="clip" data-start="0" data-duration="68.377" data-track-index="0"></div>
+<div id="grain" class="clip" data-start="0" data-duration="68.377" data-track-index="1"></div>
+<div id="sc-01-heat" data-composition-id="01-heat" data-composition-src="compositions/01-heat.html" data-start="0.0" data-duration="3.371" data-track-index="2" data-width="1080" data-height="1920"></div>
+<div id="sc-02-papa-in" data-composition-id="02-papa-in" data-composition-src="compositions/02-papa-in.html" data-start="3.371" data-duration="4.352" data-track-index="2" data-width="1080" data-height="1920"></div>
+<div id="sc-03-mummy-bill" data-composition-id="03-mummy-bill" data-composition-src="compositions/03-mummy-bill.html" data-start="7.723" data-duration="3.842" data-track-index="2" data-width="1080" data-height="1920"></div>
+<div id="sc-04-remote-de" data-composition-id="04-remote-de" data-composition-src="compositions/04-remote-de.html" data-start="11.565" data-duration="1.382" data-track-index="2" data-width="1080" data-height="1920"></div>
+<div id="sc-05-mat-dena" data-composition-id="05-mat-dena" data-composition-src="compositions/05-mat-dena.html" data-start="12.947" data-duration="3.342" data-track-index="2" data-width="1080" data-height="1920"></div>
+<div id="sc-06-escape" data-composition-id="06-escape" data-composition-src="compositions/06-escape.html" data-start="16.289" data-duration="4.553" data-track-index="2" data-width="1080" data-height="1920"></div>
+<div id="sc-07-prompt" data-composition-id="07-prompt" data-composition-src="compositions/07-prompt.html" data-start="20.842" data-duration="5.381" data-track-index="2" data-width="1080" data-height="1920"></div>
+<div id="sc-08-answer" data-composition-id="08-answer" data-composition-src="compositions/08-answer.html" data-start="26.223" data-duration="6.171" data-track-index="2" data-width="1080" data-height="1920"></div>
+<div id="sc-09-aaram" data-composition-id="09-aaram" data-composition-src="compositions/09-aaram.html" data-start="32.394" data-duration="4.175" data-track-index="2" data-width="1080" data-height="1920"></div>
+<div id="sc-10-koshish" data-composition-id="10-koshish" data-composition-src="compositions/10-koshish.html" data-start="36.569" data-duration="8.647" data-track-index="2" data-width="1080" data-height="1920"></div>
+<div id="sc-11-bachat" data-composition-id="11-bachat" data-composition-src="compositions/11-bachat.html" data-start="45.216" data-duration="3.631" data-track-index="2" data-width="1080" data-height="1920"></div>
+<div id="sc-12-sukoon" data-composition-id="12-sukoon" data-composition-src="compositions/12-sukoon.html" data-start="48.847" data-duration="2.748" data-track-index="2" data-width="1080" data-height="1920"></div>
+<div id="sc-13-bill-tum" data-composition-id="13-bill-tum" data-composition-src="compositions/13-bill-tum.html" data-start="51.595" data-duration="4.369" data-track-index="2" data-width="1080" data-height="1920"></div>
+<div id="sc-14-follow" data-composition-id="14-follow" data-composition-src="compositions/14-follow.html" data-start="55.964" data-duration="1.372" data-track-index="2" data-width="1080" data-height="1920"></div>
+<div id="sc-15-share" data-composition-id="15-share" data-composition-src="compositions/15-share.html" data-start="57.336" data-duration="5.545" data-track-index="2" data-width="1080" data-height="1920"></div>
+<div id="sc-16-comment" data-composition-id="16-comment" data-composition-src="compositions/16-comment.html" data-start="62.881" data-duration="5.496" data-track-index="2" data-width="1080" data-height="1920"></div>
+<audio id="mix" src="assets/audio/mix.wav" data-start="0" data-duration="68.377" data-track-index="20" data-volume="1"></audio>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

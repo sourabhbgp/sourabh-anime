@@ -1,0 +1,351 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: 'Baloo 2'; font-weight: 800; font-style: normal; src: url('assets/fonts/baloo2-latin-800.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+        [id="10-koshish-root"] { position: absolute; inset: 0; overflow: hidden; }
+        .stage { position: absolute; inset: 0; overflow: hidden; font-family: 'Baloo 2', sans-serif; font-weight: 800; }
+        .shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 50% 40%; }
+        .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 0 0; }
+        .cam img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+        .ov { position: absolute; overflow: visible; }
+        .fill { position: absolute; inset: 0; }
+        .warm-mul { background: rgb(255, 168, 118); mix-blend-mode: multiply; opacity: .62; }
+        .cool-mul { background: rgb(150, 196, 255); mix-blend-mode: multiply; opacity: .8; }
+        .hot { background: radial-gradient(closest-side, rgba(255, 90, 40, .55), rgba(255, 90, 40, 0)); mix-blend-mode: screen; }
+        .wash { background: radial-gradient(closest-side, rgba(120, 205, 255, .75), rgba(120, 205, 255, .35) 55%, rgba(120, 205, 255, 0)); mix-blend-mode: screen; }
+
+        .face .ln { fill: none; stroke: #1B1206; stroke-width: 10; stroke-linecap: round; stroke-linejoin: round; }
+        .face .th { fill: none; stroke: #1B1206; stroke-width: 5; stroke-linecap: round; }
+        .face .tt { fill: #FFFFFF; stroke: #1B1206; stroke-width: 8; }
+        .face .bl { fill: #FF8FA3; opacity: .75; }
+        .face .rd { fill: #FF6B5B; opacity: .55; }
+
+        .disp { position: absolute; border-radius: 16px; background: #0B1822; border: 5px solid #1B1206; display: flex; align-items: center; justify-content: center; box-shadow: inset 0 0 0 3px rgba(255,255,255,.08); }
+        .dg { line-height: 1; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; padding-top: .08em; }
+        .dg.cool { color: #9AF0FF; text-shadow: 0 0 14px rgba(120,225,255,.95), 0 0 30px rgba(120,225,255,.6); }
+        .dg.red { color: #FF6A55; text-shadow: 0 0 14px rgba(255,70,40,.95), 0 0 34px rgba(255,60,30,.7); }
+
+        .drop path { fill: #7FD3FF; stroke: #1B1206; stroke-width: 6; }
+        .drop ellipse { fill: #FFFFFF; }
+        .puff { fill: #FFFFFF; stroke: #1B1206; stroke-width: 5; }
+        .wind { filter: drop-shadow(0 0 5px rgba(60,160,255,.95)); }
+        .wind path { fill: none; stroke: #DDF7FF; stroke-linecap: round; stroke-width: 14; }
+        .doodle path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+        .ink { stroke: #1B1206; stroke-width: 20; }
+        .lit { stroke: #FFFFFF; stroke-width: 10; }
+        .redl { stroke: #FF4A3D; stroke-width: 11; }
+
+        .streak { position: absolute; inset: 0; opacity: 0; background: repeating-linear-gradient(180deg, rgba(255,236,210,0) 0 38px, rgba(255,236,210,.75) 38px 44px, rgba(255,236,210,0) 44px 90px, rgba(255,190,140,.55) 90px 93px, rgba(255,236,210,0) 93px 150px); }
+
+        /* the bill: lines only, no amount */
+        .billclip { position: absolute; overflow: hidden; }
+        .bill { position: absolute; left: 0; bottom: 0; width: 100%; height: 640px; background: #FFFDF6; border: 5px solid #1B1206; border-top: 0; border-radius: 0 0 10px 10px;
+          background-image: repeating-linear-gradient(180deg, rgba(0,0,0,0) 0 22px, #9AA3AE 22px 29px, rgba(0,0,0,0) 29px 44px); background-position: 30px 0; background-size: 200px 100%; background-repeat: repeat-y; }
+        .bill .rl { position: absolute; left: 0; right: 0; bottom: 0; height: 26px; background: linear-gradient(180deg, #E9E3D3, #FFFDF6 45%, #CFC6B2); border-top: 4px solid #1B1206; }
+        .bill .tot { position: absolute; right: 20px; width: 70px; height: 12px; border-radius: 6px; background: #1B1206; }
+        .slot { position: absolute; background: #1B1206; border-radius: 8px; }
+
+        .zz { position: absolute; color: #FFFFFF; -webkit-text-stroke: 12px #1B1206; paint-order: stroke fill; line-height: 1; opacity: 0; text-shadow: 0 6px 0 rgba(27,18,6,.85); }
+
+        /* BEGIN carried from S29: stamp and 3 to 6 percent card (identical in 10, 11 and 12) */
+        .stamp { position: absolute; left: 160px; top: 290px; width: 720px; height: 150px; display: flex; align-items: center; justify-content: center; transform: rotate(-8deg); border: 10px solid #D7263D; border-radius: 22px; outline: 4px solid #D7263D; outline-offset: 8px; background: rgba(255,255,255,.82); color: #D7263D; font-size: 104px; line-height: 1; padding-top: 12px; white-space: nowrap; }
+        .card { position: absolute; left: 100px; top: 1160px; width: 800px; height: 230px; display: flex; flex-direction: column; align-items: center; justify-content: center; background: #FFFFFF; border: 8px solid #1B1206; border-radius: 30px; box-shadow: 0 12px 0 #1B1206; color: #1B1206; font-size: 58px; line-height: 1.08; text-align: center; padding-top: 8px; }
+        .card .hl { color: #D7263D; }
+        /* END carried from S29 */
+        .imp { position: absolute; left: 0; top: 0; width: 1080px; height: 700px; }
+      </style>
+
+      <div id="10-koshish-root" data-composition-id="10-koshish" data-width="1080" data-height="1920">
+        <div class="stage">
+
+          <!-- ============ S26: p27 AC close, warm: the 16 AC strains ============ -->
+          <div class="shot" id="10-koshish-shW">
+            <div class="cam" id="10-koshish-camW">
+              <img src="assets/img/p27.png" alt="" />
+              <div class="fill warm-mul"></div>
+              <div class="ov hot" id="10-koshish-hotW" style="left:-160px; top:330px; width:1400px; height:760px"></div>
+              <svg class="ov" id="10-koshish-puffW" style="left:0; top:0; width:1080px; height:600px" viewBox="0 0 1080 600">
+                <g id="10-koshish-pw1"><circle class="puff" cx="220" cy="480" r="34" /><circle class="puff" cx="258" cy="462" r="26" /><circle class="puff" cx="190" cy="458" r="22" /></g>
+                <g id="10-koshish-pw2"><circle class="puff" cx="560" cy="478" r="30" /><circle class="puff" cx="594" cy="458" r="24" /><circle class="puff" cx="532" cy="456" r="20" /></g>
+                <g id="10-koshish-pw3"><circle class="puff" cx="860" cy="480" r="34" /><circle class="puff" cx="826" cy="460" r="24" /><circle class="puff" cx="894" cy="456" r="22" /></g>
+              </svg>
+              <svg class="ov face" style="left:150px; top:540px; width:470px; height:182px" viewBox="0 0 440 170">
+                <path class="ln" d="M68 22 L146 46" /><path class="ln" d="M372 22 L294 46" />
+                <path class="ln" d="M84 58 L140 82 L84 106" /><path class="ln" d="M356 58 L300 82 L356 106" />
+                <ellipse cx="46" cy="128" rx="26" ry="13" class="rd" /><ellipse cx="394" cy="128" rx="26" ry="13" class="rd" />
+                <rect x="158" y="112" width="124" height="50" rx="16" class="tt" />
+                <path class="th" d="M160 137 H280 M189 113 V161 M220 113 V161 M251 113 V161" />
+              </svg>
+              <div class="disp" style="left:690px; top:556px; width:236px; height:140px"><span class="dg red" id="10-koshish-d16W" style="font-size:112px">16</span></div>
+              <!-- sweat drops flying off the AC -->
+              <svg class="ov drop" id="10-koshish-sw1" style="left:92px; top:500px; width:56px; height:80px" viewBox="0 0 100 150"><path d="M50 8 C 62 40 90 70 90 100 A 40 40 0 0 1 10 100 C 10 70 38 40 50 8 Z" /><ellipse cx="36" cy="98" rx="9" ry="16" /></svg>
+              <svg class="ov drop" id="10-koshish-sw2" style="left:930px; top:500px; width:56px; height:80px" viewBox="0 0 100 150"><path d="M50 8 C 62 40 90 70 90 100 A 40 40 0 0 1 10 100 C 10 70 38 40 50 8 Z" /><ellipse cx="36" cy="98" rx="9" ry="16" /></svg>
+              <svg class="ov drop" id="10-koshish-sw3" style="left:130px; top:520px; width:46px; height:66px" viewBox="0 0 100 150"><path d="M50 8 C 62 40 90 70 90 100 A 40 40 0 0 1 10 100 C 10 70 38 40 50 8 Z" /><ellipse cx="36" cy="98" rx="9" ry="16" /></svg>
+              <svg class="ov drop" id="10-koshish-sw4" style="left:900px; top:520px; width:46px; height:66px" viewBox="0 0 100 150"><path d="M50 8 C 62 40 90 70 90 100 A 40 40 0 0 1 10 100 C 10 70 38 40 50 8 Z" /><ellipse cx="36" cy="98" rx="9" ry="16" /></svg>
+              <svg class="ov drop" id="10-koshish-sw5" style="left:640px; top:548px; width:40px; height:58px" viewBox="0 0 100 150"><path d="M50 8 C 62 40 90 70 90 100 A 40 40 0 0 1 10 100 C 10 70 38 40 50 8 Z" /><ellipse cx="36" cy="98" rx="9" ry="16" /></svg>
+            </div>
+          </div>
+
+          <!-- ============ Beta reaction: p19 ============ -->
+          <div class="shot" id="10-koshish-shB">
+            <div class="cam" id="10-koshish-camB">
+              <img src="assets/img/p19.png" alt="" />
+              <svg class="ov drop" id="10-koshish-gulp" style="left:668px; top:690px; width:32px; height:46px" viewBox="0 0 100 150"><path d="M50 8 C 62 40 90 70 90 100 A 40 40 0 0 1 10 100 C 10 70 38 40 50 8 Z" /><ellipse cx="36" cy="98" rx="9" ry="16" /></svg>
+            </div>
+          </div>
+
+          <!-- ============ S27: p26 wide, warm: the 16 AC strains, the clock spins ============ -->
+          <div class="shot" id="10-koshish-shR">
+            <div class="cam" id="10-koshish-camR">
+              <img src="assets/img/p26.png" alt="" />
+              <div class="fill warm-mul"></div>
+              <div class="ov hot" style="left:120px; top:330px; width:900px; height:480px"></div>
+              <!-- clock: our hands start at 2:00, then spin -->
+              <svg class="ov" style="left:127px; top:591px; width:180px; height:180px" viewBox="-90 -90 180 180">
+                <g id="10-koshish-hr"><line x1="0" y1="0" x2="0" y2="-30" stroke="#1B1206" stroke-width="7" stroke-linecap="round" /></g>
+                <g id="10-koshish-mn"><line x1="0" y1="0" x2="0" y2="-46" stroke="#1B1206" stroke-width="5" stroke-linecap="round" /></g>
+                <circle cx="0" cy="0" r="5" fill="#1B1206" />
+                <g id="10-koshish-arcs" opacity="0">
+                  <path d="M 0 -84 A 84 84 0 0 1 72 -43" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round" />
+                  <path d="M 0 84 A 84 84 0 0 1 -72 43" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round" />
+                  <path d="M 84 0 A 84 84 0 0 1 60 59" stroke="#1B1206" stroke-width="5" fill="none" stroke-linecap="round" />
+                  <path d="M -84 0 A 84 84 0 0 1 -60 -59" stroke="#1B1206" stroke-width="5" fill="none" stroke-linecap="round" />
+                </g>
+              </svg>
+              <svg class="ov" style="left:0; top:0; width:1080px; height:600px" viewBox="0 0 1080 600">
+                <g id="10-koshish-pr1"><circle class="puff" cx="400" cy="452" r="18" /><circle class="puff" cx="420" cy="442" r="13" /></g>
+                <g id="10-koshish-pr2"><circle class="puff" cx="560" cy="450" r="16" /><circle class="puff" cx="578" cy="440" r="12" /></g>
+                <g id="10-koshish-pr3"><circle class="puff" cx="730" cy="452" r="18" /><circle class="puff" cx="712" cy="442" r="13" /></g>
+              </svg>
+              <svg class="ov face" style="left:385px; top:462px; width:226px; height:87px" viewBox="0 0 440 170">
+                <path class="ln" d="M68 22 L146 46" /><path class="ln" d="M372 22 L294 46" />
+                <path class="ln" d="M84 58 L140 82 L84 106" /><path class="ln" d="M356 58 L300 82 L356 106" />
+                <rect x="158" y="112" width="124" height="50" rx="16" class="tt" />
+                <path class="th" d="M160 137 H280 M189 113 V161 M220 113 V161 M251 113 V161" />
+              </svg>
+              <div class="disp" style="left:662px; top:466px; width:116px; height:74px; border-width:4px; border-radius:12px"><span class="dg red" id="10-koshish-d16R" style="font-size:58px">16</span></div>
+              <svg class="ov drop" id="10-koshish-sr1" style="left:330px; top:450px; width:30px; height:44px" viewBox="0 0 100 150"><path d="M50 8 C 62 40 90 70 90 100 A 40 40 0 0 1 10 100 C 10 70 38 40 50 8 Z" /><ellipse cx="36" cy="98" rx="9" ry="16" /></svg>
+              <svg class="ov drop" id="10-koshish-sr2" style="left:780px; top:450px; width:30px; height:44px" viewBox="0 0 100 150"><path d="M50 8 C 62 40 90 70 90 100 A 40 40 0 0 1 10 100 C 10 70 38 40 50 8 Z" /><ellipse cx="36" cy="98" rx="9" ry="16" /></svg>
+            </div>
+          </div>
+
+          <!-- ============ S28: p04 meter: disc whirs, the bill feeds out ============ -->
+          <div class="shot" id="10-koshish-shM">
+            <div class="cam" id="10-koshish-camM">
+              <img src="assets/img/p04.png" alt="" />
+              <!-- our round window with the meter disc -->
+              <svg class="ov" style="left:463px; top:672px; width:160px; height:160px" viewBox="-80 -80 160 160">
+                <circle cx="0" cy="0" r="70" fill="#2A2522" stroke="#1B1206" stroke-width="6" />
+                <circle cx="0" cy="0" r="60" fill="#E9EEF2" />
+                <g id="10-koshish-disc">
+                  <circle cx="0" cy="0" r="52" fill="#C3CAD3" stroke="#6B7480" stroke-width="3" />
+                  <path d="M0 0 L 0 -52 A 52 52 0 0 1 36.8 -36.8 Z" fill="#E23A2E" />
+                  <line x1="0" y1="0" x2="0" y2="52" stroke="#1B1206" stroke-width="7" />
+                  <line x1="0" y1="0" x2="-45" y2="26" stroke="#6B7480" stroke-width="4" />
+                  <circle cx="0" cy="0" r="9" fill="#1B1206" />
+                </g>
+                <circle id="10-koshish-blur" cx="0" cy="0" r="40" fill="none" stroke="#E23A2E" stroke-width="22" opacity="0" stroke-dasharray="180 72" />
+                <circle cx="0" cy="0" r="60" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="3" />
+              </svg>
+              <!-- speed lines round the meter -->
+              <svg class="ov doodle" id="10-koshish-speed" style="left:0; top:0; width:1080px; height:1400px; opacity:0" viewBox="0 0 1080 1400">
+                <path class="ink" d="M300 560 L240 540 M290 700 L220 700 M300 840 L240 860" /><path class="lit" d="M300 560 L240 540 M290 700 L220 700 M300 840 L240 860" />
+                <path class="ink" d="M820 560 L880 540 M830 700 L900 700 M820 840 L880 860" /><path class="lit" d="M820 560 L880 540 M830 700 L900 700 M820 840 L880 860" />
+              </svg>
+              <div class="slot" style="left:405px; top:1232px; width:300px; height:16px"></div>
+              <div class="billclip" style="left:425px; top:1240px; width:260px; height:620px">
+                <div class="bill" id="10-koshish-bill">
+                  <div class="tot" style="top:110px"></div><div class="tot" style="top:250px"></div><div class="tot" style="top:390px"></div><div class="tot" style="top:530px"></div>
+                  <div class="rl"></div>
+                </div>
+              </div>
+              <!-- red "going up" arrows beside the bill -->
+              <svg class="ov doodle" id="10-koshish-up1" style="left:250px; top:1250px; width:140px; height:180px; opacity:0" viewBox="0 0 140 180"><path class="ink" d="M70 160 L70 30 M30 70 L70 25 L110 70" /><path class="redl" d="M70 160 L70 30 M30 70 L70 25 L110 70" /></svg>
+              <svg class="ov doodle" id="10-koshish-up2" style="left:720px; top:1250px; width:140px; height:180px; opacity:0" viewBox="0 0 140 180"><path class="ink" d="M70 160 L70 30 M30 70 L70 25 L110 70" /><path class="redl" d="M70 160 L70 30 M30 70 L70 25 L110 70" /></svg>
+            </div>
+          </div>
+
+          <!-- ============ Papa reaction: p24 jaw drop ============ -->
+          <div class="shot" id="10-koshish-shP">
+            <div class="cam" id="10-koshish-camP"><img src="assets/img/p24.png" alt="" /></div>
+          </div>
+
+          <!-- ============ S29: p27 cool again: the 24 AC rests; stamp and sticker ============ -->
+          <div class="shot" id="10-koshish-shC">
+            <div class="cam" id="10-koshish-camC">
+              <img src="assets/img/p27.png" alt="" />
+              <div class="fill cool-mul"></div>
+              <div class="ov wash" style="left:-200px; top:420px; width:1480px; height:900px; opacity:.55"></div>
+              <svg class="ov wind" id="10-koshish-windC" style="left:0; top:0; width:1080px; height:1500px; opacity:.3" viewBox="0 0 1080 1500">
+                <path pathLength="1" d="M230 860 C 190 940, 120 980, 110 1070 S 150 1190, 100 1260" />
+                <path pathLength="1" d="M420 862 C 410 950, 360 1000, 370 1090 S 420 1200, 380 1280" />
+                <path pathLength="1" d="M640 862 C 650 950, 700 1000, 690 1090 S 640 1200, 680 1280" />
+                <path pathLength="1" d="M840 860 C 870 940, 920 990, 900 1070 S 850 1190, 890 1260" />
+              </svg>
+              <svg class="ov face" id="10-koshish-faceC" style="left:150px; top:540px; width:470px; height:182px" viewBox="0 0 440 170">
+                <path class="ln" d="M74 76 Q110 110 146 76" /><path class="ln" d="M294 76 Q330 110 366 76" />
+                <ellipse cx="58" cy="124" rx="28" ry="15" class="bl" /><ellipse cx="382" cy="124" rx="28" ry="15" class="bl" />
+                <path class="ln" d="M182 132 Q220 160 258 132" />
+              </svg>
+              <div class="disp" style="left:690px; top:556px; width:236px; height:140px"><span class="dg cool" style="font-size:112px; opacity:.72">24</span></div>
+            </div>
+          </div>
+
+          <div class="streak" id="10-koshish-streak"></div>
+
+          <!-- stamp impact lines -->
+          <svg class="imp doodle" id="10-koshish-imp" viewBox="0 0 1080 700" style="opacity:0">
+            <path class="ink" d="M150 270 L100 240 M140 420 L85 440 M890 250 L945 225 M900 400 L950 420" />
+            <path class="lit" d="M150 270 L100 240 M140 420 L85 440 M890 250 L945 225 M900 400 L950 420" />
+          </svg>
+          <div class="stamp" id="10-koshish-stamp">24 se 26 best</div>
+          <div class="card" id="10-koshish-card">
+            <span class="hl">1 degree upar =</span>
+            <span>lagbhag 3 se 6% bijli</span>
+            <span>bach sakti hai</span>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const ID = "10-koshish";
+          const P = (n) => document.querySelector('[id="' + ID + '-' + n + '"]');
+          const tl = gsap.timeline({ paused: true });
+          const DUR = 8.647, C1 = 2.2, RB = 2.9, C2 = 4.9, C3 = 7.79, BILL = 6.0, PA = 6.65, PB = 7.3;
+          const cam = function (s, px, py, cx, cy) {
+            const cl = (v, lo) => Math.min(0, Math.max(lo, v));
+            return { scale: s, x: cl(cx - s * px, 1080 - 1080 * s), y: cl(cy - s * py, 1920 - 1920 * s) };
+          };
+          const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+
+          // ---- shot visibility ----
+          const shots = [["shW", 0, C1], ["shB", C1, RB], ["shR", RB, C2], ["shM", C2, PA], ["shP", PA, PB], ["shC", C3, 99]];
+          shots.forEach(([n, a, b]) => {
+            set0(P(n), { autoAlpha: a === 0 ? 1 : 0 });
+            if (a > 0) tl.set(P(n), { autoAlpha: 1 }, a);
+            if (b < DUR) tl.set(P(n), { autoAlpha: 0 }, b);
+          });
+          // back to the (longer) bill after Papa's reaction
+          tl.set(P("shM"), { autoAlpha: 1 }, PB);
+          tl.set(P("shM"), { autoAlpha: 0 }, C3);
+
+          // ---------- Beta reaction (2.2 to 2.9): p19, worried gulp ----------
+          tl.fromTo(P("camB"), cam(1.03, 570, 760, 555, 740), Object.assign({ duration: RB - C1, ease: "sine.out" }, cam(1.08, 570, 760, 555, 740)), C1);
+          tl.fromTo(P("shB"), { y: 0 }, { y: 10, duration: 0.1, ease: "sine.inOut", yoyo: true, repeat: 1, immediateRender: false }, 2.5);
+          tl.fromTo(P("gulp"), { opacity: 0, y: -20, scale: 0.4 }, { opacity: 1, y: 0, scale: 1, duration: 0.18, ease: "back.out(2)" }, 2.3);
+          tl.to(P("gulp"), { y: 40, duration: 0.5, ease: "power1.in" }, 2.4);
+
+          // ---------- Papa reaction (6.65 to 7.3): p24 jaw drop, punch in ----------
+          tl.fromTo(P("camP"), cam(1.03, 540, 720, 540, 720), Object.assign({ duration: 0.18, ease: "expo.out" }, cam(1.08, 560, 720, 540, 720)), PA);
+          tl.fromTo(P("camP"), cam(1.08, 560, 720, 540, 720), Object.assign({ duration: PB - PA - 0.18, ease: "none", immediateRender: false }, cam(1.1, 560, 720, 540, 720)), PA + 0.18);
+          tl.fromTo(P("shP"), { x: 0 }, { x: 8, duration: 0.04, ease: "sine.inOut", yoyo: true, repeat: 5, immediateRender: false }, PA + 0.02);
+
+          // ---------- S26 (0 to 2.33): whip in, strain ----------
+          tl.fromTo(P("streak"), { opacity: 1, x: 260 }, { opacity: 0, x: -260, duration: 0.22, ease: "power2.out" }, 0);
+          tl.fromTo(P("camW"), cam(1.16, 760, 700, 540, 700), Object.assign({ duration: 0.24, ease: "expo.out" }, cam(1.04, 540, 700, 540, 700)), 0);
+          tl.fromTo(P("camW"), cam(1.04, 540, 700, 540, 700), Object.assign({ duration: C1 - 0.24, ease: "none", immediateRender: false }, cam(1.07, 540, 700, 540, 700)), 0.24);
+          // continuous low shake, 4 px
+          tl.fromTo(P("shW"), { x: -4, y: 2 }, { x: 4, y: -2, duration: 0.05, ease: "sine.inOut", yoyo: true, repeat: 41 }, 0.24);
+          // hot glow throbs
+          tl.fromTo(P("hotW"), { opacity: 0.6 }, { opacity: 1, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 6 }, 0);
+          // "16" lights red at 0.48 (before "solah" 0.605)
+          set0(P("d16W"), { opacity: 1, scale: 1 });
+          tl.to(P("d16W"), { scale: 1.3, duration: 0.1, ease: "power2.out" }, 0.48);
+          tl.to(P("d16W"), { scale: 1, duration: 0.2, ease: "back.out(2.5)" }, 0.58);
+          tl.to(P("d16W"), { opacity: 0.8, duration: 0.12, ease: "none", yoyo: true, repeat: 11 }, 0.8);
+          // sweat drops fly
+          const fly = (el, t, dx, up, down, d) => {
+            tl.fromTo(el, { opacity: 0, x: 0, y: 0, rotation: 0 }, { opacity: 1, duration: 0.06 }, t);
+            tl.to(el, { x: dx, rotation: dx > 0 ? 40 : -40, duration: d, ease: "none" }, t);
+            tl.to(el, { y: -up, duration: d * 0.4, ease: "power2.out" }, t);
+            tl.to(el, { y: down, duration: d * 0.6, ease: "power2.in" }, t + d * 0.4);
+            tl.to(el, { opacity: 0, duration: 0.1 }, t + d - 0.1);
+          };
+          fly(P("sw1"), 0.3, -70, 70, 180, 0.7);
+          fly(P("sw2"), 0.45, 60, 80, 170, 0.7);
+          fly(P("sw3"), 0.9, -90, 50, 220, 0.75);
+          fly(P("sw4"), 1.05, 80, 60, 210, 0.75);
+          fly(P("sw1"), 1.5, -60, 80, 170, 0.7);
+          fly(P("sw2"), 1.6, 50, 70, 160, 0.65);
+          // sweat drop on its face slides down
+          tl.fromTo(P("sw5"), { opacity: 0, y: -20, scale: 0.4 }, { opacity: 1, y: 0, scale: 1, duration: 0.2, ease: "back.out(2)" }, 0.55);
+          tl.to(P("sw5"), { y: 110, duration: 1.2, ease: "power1.in" }, 0.8);
+          tl.to(P("sw5"), { opacity: 0, duration: 0.15 }, 1.9);
+          // steam puffs rise off the top
+          const puff = (el, t, rise, d) => {
+            tl.fromTo(el, { opacity: 0, y: 30, scale: 0.5, transformOrigin: "50% 100%" }, { opacity: 1, y: 0, scale: 1, duration: 0.18, ease: "back.out(2)" }, t);
+            tl.to(el, { y: -rise, scale: 1.4, opacity: 0, duration: d, ease: "power1.out" }, t + 0.18);
+          };
+          puff(P("pw1"), 0.2, 150, 0.7); puff(P("pw2"), 0.55, 160, 0.7); puff(P("pw3"), 0.85, 150, 0.7);
+          puff(P("pw1"), 1.2, 150, 0.7); puff(P("pw2"), 1.45, 160, 0.65); puff(P("pw3"), 1.6, 150, 0.6);
+
+          // ---------- S27 (2.33 to 4.73): wide, clock spins ----------
+          tl.fromTo(P("camR"), cam(1.16, 420, 650, 420, 650), Object.assign({ duration: C2 - RB, ease: "sine.out" }, cam(1.06, 450, 660, 470, 650)), RB);
+          tl.fromTo(P("shR"), { x: -3, y: 1 }, { x: 3, y: -1, duration: 0.05, ease: "sine.inOut", yoyo: true, repeat: 39 }, RB);
+          set0(P("hr"), { rotation: 60, svgOrigin: "0 0" });
+          set0(P("mn"), { rotation: 0, svgOrigin: "0 0" });
+          // spin from 3.45 (before "koshish" 3.58)
+          tl.to(P("mn"), { rotation: 2520, duration: C2 - 3.45, ease: "power1.in", svgOrigin: "0 0" }, 3.45);
+          tl.to(P("hr"), { rotation: 60 + 210, duration: C2 - 3.45, ease: "power1.in", svgOrigin: "0 0" }, 3.45);
+          set0(P("arcs"), { opacity: 0, rotation: 0, svgOrigin: "0 0" });
+          tl.to(P("arcs"), { opacity: 1, duration: 0.1 }, 3.45);
+          tl.to(P("arcs"), { rotation: 900, duration: C2 - 3.45, ease: "power1.in", svgOrigin: "0 0" }, 3.45);
+          // thermometer stays hot, trembling
+          tl.fromTo(P("d16R"), { opacity: 1 }, { opacity: 0.75, duration: 0.12, ease: "none", yoyo: true, repeat: 16 }, RB);
+          puff(P("pr1"), 2.92, 90, 0.6); puff(P("pr2"), 3.15, 90, 0.6); puff(P("pr3"), 3.35, 90, 0.6);
+          puff(P("pr1"), 3.7, 90, 0.6); puff(P("pr2"), 4.0, 90, 0.55); puff(P("pr3"), 4.25, 90, 0.5);
+          fly(P("sr1"), 3.0, -40, 30, 90, 0.6);
+          fly(P("sr2"), 3.25, 40, 30, 90, 0.6);
+          fly(P("sr1"), 3.9, -40, 30, 90, 0.6);
+          fly(P("sr2"), 4.15, 40, 30, 90, 0.6);
+
+          // ---------- S28a (4.73 to 6.08): meter push-in, disc whirs faster ----------
+          tl.fromTo(P("camM"), cam(1.0, 545, 960, 545, 960), Object.assign({ duration: BILL - C2, ease: "power2.inOut" }, cam(1.12, 545, 800, 545, 820)), C2);
+          set0(P("disc"), { rotation: 0, svgOrigin: "0 0" });
+          tl.to(P("disc"), { rotation: 3600, duration: C3 - C2, ease: "power2.in", svgOrigin: "0 0" }, C2);
+          set0(P("blur"), { opacity: 0, rotation: 0, svgOrigin: "0 0" });
+          tl.to(P("blur"), { opacity: 0.55, duration: 1.8, ease: "power2.in" }, C2 + 0.4);
+          tl.to(P("blur"), { rotation: 4000, duration: C3 - C2, ease: "power2.in", svgOrigin: "0 0" }, C2);
+          tl.fromTo(P("speed"), { opacity: 0, scale: 0.9, transformOrigin: "545px 700px" }, { opacity: 1, scale: 1, duration: 0.3, ease: "power2.out" }, 5.3);
+          tl.to(P("speed"), { scale: 1.05, duration: 0.1, ease: "sine.inOut", yoyo: true, repeat: 23 }, 5.6);
+
+          // ---------- S28b (6.08 to 7.79): the bill feeds out, pan down ----------
+          tl.fromTo(P("camM"), cam(1.12, 545, 800, 545, 820), Object.assign({ duration: C3 - BILL, ease: "sine.inOut", immediateRender: false }, cam(1.12, 545, 880, 545, 820)), BILL);
+          set0(P("bill"), { y: -652 });
+          tl.to(P("bill"), { y: -652 + 150, duration: 0.45, ease: "power2.out" }, BILL);
+          tl.to(P("bill"), { y: -652 + 520, duration: C3 - BILL - 0.45, ease: "none" }, BILL + 0.45);
+          tl.fromTo(P("bill"), { rotation: 0, transformOrigin: "50% 0%" }, { rotation: 1.5, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 4 }, BILL + 0.2);
+          // red up arrows on "badhta" (6.44)
+          tl.fromTo(P("up1"), { opacity: 0, y: 40, scale: 0.6 }, { opacity: 1, y: 0, scale: 1, duration: 0.25, ease: "back.out(2)" }, 6.34);
+          tl.fromTo(P("up2"), { opacity: 0, y: 40, scale: 0.6 }, { opacity: 1, y: 0, scale: 1, duration: 0.25, ease: "back.out(2)" }, 6.44);
+          tl.to([P("up1"), P("up2")], { y: -24, duration: 0.2, ease: "sine.inOut", yoyo: true, repeat: 4 }, 6.7);
+
+          // ---------- S29 (7.79 to 8.647): 24 AC rests; ka-ching, stamp, sticker ----------
+          tl.fromTo(P("camC"), cam(1.03, 540, 700, 540, 700), Object.assign({ duration: DUR - C3, ease: "sine.out" }, cam(1.045, 540, 700, 540, 700)), C3);
+          tl.fromTo(P("faceC"), { y: 0 }, { y: 5, duration: 0.4, ease: "sine.inOut", yoyo: true, repeat: 1 }, C3);
+          const wC = document.querySelectorAll('[id="10-koshish-windC"] path');
+          tl.fromTo(wC, { strokeDasharray: "0.26 0.08", strokeDashoffset: 0 }, { strokeDashoffset: -0.5, duration: DUR - C3, ease: "none" }, C3);
+          // stamp slams at 7.93, 10 px shake
+          set0(P("stamp"), { opacity: 0, rotation: -8, scale: 2.2 });
+          tl.to(P("stamp"), { opacity: 1, scale: 1, duration: 0.12, ease: "power3.in" }, 7.93);
+          tl.fromTo(P("shC"), { x: 0, y: 0 }, { x: 10, y: -6, duration: 0.04, ease: "sine.inOut", yoyo: true, repeat: 3, immediateRender: false }, 8.05);
+          tl.fromTo(P("imp"), { opacity: 0, scale: 0.9, transformOrigin: "520px 365px" }, { opacity: 1, scale: 1.08, duration: 0.14, ease: "power2.out" }, 8.05);
+          tl.to(P("imp"), { opacity: 0, duration: 0.15, ease: "power2.in" }, 8.22);
+          // sticker pops at 8.23, settled by 8.57
+          set0(P("card"), { opacity: 0, scale: 0.5, y: 50 });
+          tl.to(P("card"), { opacity: 1, scale: 1, y: 0, duration: 0.34, ease: "back.out(1.7)" }, 8.23);
+
+          window.__timelines[ID] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

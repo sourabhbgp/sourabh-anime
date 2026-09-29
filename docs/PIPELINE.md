@@ -61,10 +61,15 @@ projects/<campaign>-<slug>/
   out/             rendered MP4s
 ```
 
-## Added in session four (Hindi story reels)
+## Hindi dialogue reels (from reel two)
 
-- `scripts/eleven_take.py <script.txt> <out.mp3>`: whole script to one ElevenLabs v3 take (Chinku).
+- `scripts/eleven_dialogue.py <script.txt> <out.mp3>`: the whole scene to one ElevenLabs v3 Text to
+  Dialogue take, each `[SPEAKER, mood, pace]` line in its cast voice (`brand/voice/cast.json`).
 - `scripts/split_take.py <project> <take.mp3> <script.txt> <beat-id>...`: take to per-beat wavs and
-  `timing.json` (same shape as `build_voice.py`), Whisper Hindi gate per line, pauses capped 0.6 s.
+  `timing.json`: chunked Whisper (Hindi), cuts at the middle of real pauses, edge fades,
+  `# HOLD n` / `# LEAD n` silences, pace tempo (fast 1.0, normal 0.95, slow 0.92), 0.15 s lead-in.
 - `scripts/crop_grid.py <grid.png> <out-dir> <names...>`: cut a ChatGPT 2x2 grid into panels.
+- `scripts/upscale_art.sh <png>...`: Real-ESRGAN (cartoon model) 4x, down to 1440 wide (`*-hd.png`).
+- `build_mix.py --music <file>`: music must be exactly the reel's length; SFX come from the reel's
+  `media/sfx/` first, then the shared library.
 - `build_video.py`: `"fonts"` / `"captionFont"` in narration.json ship woff2 fonts.

@@ -1,0 +1,261 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "Baloo 2"; font-weight: 800; font-style: normal; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+        [id="07-prompt-root"] { position: absolute; inset: 0; }
+        /* ==== ac16 chat look BEGIN (same block in 07-prompt and 08-answer) ====
+           Our own plain light chat, "ChatGPT" as plain text, no logo. A 623x908 panel zoomed 1.3x
+           to screen x 90..900, y 260..1440 (storyboard box). Author 40px text = 52px on screen. */
+        .q-stage, .q-stage * { box-sizing: border-box; }
+        .q-stage { position: absolute; inset: 0; overflow: hidden; background: #F3E6D6; font-family: Inter, sans-serif; }
+        .q-bgk { position: absolute; inset: 0; overflow: hidden; }
+        .q-bgk img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; filter: blur(24px) saturate(1.05); }
+        .q-bgk .wash { position: absolute; inset: 0; background: rgba(255,244,230,.34); }
+        .q-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .q-zoom { position: absolute; left: 0; top: 0; width: 623px; height: 908px; transform-origin: 0 0; transform: translate(90px, 260px) scale(1.3); }
+        .q-panel { position: absolute; left: 0; top: 0; width: 623px; height: 908px; border-radius: 44px; overflow: hidden;
+          background: #FFFFFF; border: 1.5px solid #E6E1DA; box-shadow: 0 40px 90px rgba(80,50,20,.30); }
+        .q-head { position: absolute; left: 0; right: 0; top: 0; height: 96px; display: flex; align-items: center; justify-content: space-between;
+          padding: 0 30px; border-bottom: 1px solid #ECECEC; }
+        .q-head .ttl { font: 700 38px/1 Inter, sans-serif; letter-spacing: -0.01em; color: #0D0D0D; }
+        .q-head svg { width: 40px; height: 40px; }
+        .q-view { position: absolute; left: 0; right: 0; top: 96px; height: 672px; overflow: hidden;
+          -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 16px, #000 100%); mask-image: linear-gradient(to bottom, transparent 0, #000 16px, #000 100%); }
+        .q-scroll { position: absolute; left: 0; top: 0; width: 623px; padding: 22px 26px 0; display: flex; flex-direction: column; }
+        .q-ub { align-self: flex-end; max-width: 500px; padding: 16px 24px; border-radius: 30px; background: #F0F0F0;
+          font: 500 40px/1.35 Inter, sans-serif; color: #0D0D0D; }
+        .q-ans { margin-top: 34px; padding: 0 4px; font: 500 40px/1.42 Inter, sans-serif; color: #0D0D0D; }
+        .q-ans .p { margin: 0 0 22px; }
+        .q-w { position: relative; display: inline-block; z-index: 0; }
+        .q-w .sw { position: absolute; left: -5px; right: -5px; top: 9%; bottom: 4%; border-radius: 8px; z-index: -1; transform-origin: 0 50%; transform: scaleX(0); }
+        .q-w .sw.red { background: #FF9C9C; }
+        .q-w .sw.yel { background: #FFE27A; }
+        .q-comp { position: absolute; left: 22px; right: 22px; bottom: 22px; padding: 14px; border-radius: 44px; background: #F4F4F4; border: 1.5px solid #E3E3E3; }
+        .q-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+        .q-btn { position: relative; flex: 0 0 76px; width: 76px; height: 76px; border-radius: 50%; display: grid; place-items: center; }
+        .q-btn svg { width: 38px; height: 38px; }
+        .q-btn.plus { background: #FFFFFF; border: 1.5px solid #DADADA; }
+        .q-btn.send { background: #D7D7D7; }
+        .q-ph { flex: 1 1 auto; font: 500 40px/1 Inter, sans-serif; color: #8E8E8E; }
+        .q-ripple { position: absolute; left: -2px; top: -2px; width: 80px; height: 80px; border-radius: 50%; border: 5px solid #0D0D0D; opacity: 0; }
+        .q-shot { position: absolute; inset: 0; overflow: hidden; background: #2A1810; }
+        .q-shot .kb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .q-shot .kb img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; }
+        .q-shot .vig { position: absolute; inset: 0; background: radial-gradient(130% 85% at 50% 45%, rgba(20,10,4,0) 58%, rgba(20,10,4,.36) 100%); }
+        .dd { position: absolute; overflow: visible; }
+        .dd path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+        /* ==== ac16 chat look END ==== */
+        .q-typedwrap { max-height: 240px; overflow: hidden; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 12px); mask-image: linear-gradient(to bottom, transparent 0, #000 12px); display: flex; flex-direction: column; justify-content: flex-end; }
+        .q-typed { padding: 6px 12px 16px; font: 500 44px/56px Inter, sans-serif; color: #0D0D0D; word-wrap: break-word; }
+        .q-kbd { position: absolute; left: 0; right: 0; bottom: 0; height: 292px; background: #D5D8DE; padding: 14px 6px 0; }
+        .q-kr { display: flex; justify-content: center; gap: 7px; margin-bottom: 11px; }
+        .q-k { position: relative; width: 53px; height: 58px; border-radius: 9px; background: #FFFFFF; box-shadow: 0 2px 0 #9DA1A9;
+          display: grid; place-items: center; font: 400 30px/1 Inter, sans-serif; color: #0D0D0D; }
+        .q-k.fn { background: #AEB3BD; font-size: 22px; }
+        .q-k.on { background: #9EA3AD; }
+        .q-typed .g { display: inline-block; border-radius: 8px; background: #FFD34D; box-shadow: 0 0 0 4px #FFD34D; color: #0D0D0D; font-weight: 700; }
+        .q-typed .caret { display: inline-block; width: 4px; height: 50px; margin-left: 3px; vertical-align: -9px; background: #0D0D0D; border-radius: 2px; }
+        .q-typed .ph { color: #8E8E8E; }
+        .q-dots { position: absolute; left: 390px; top: 420px; width: 300px; height: 112px; border-radius: 56px; background: #FFFFFF;
+          border: 6px solid #2A1810; box-shadow: 8px 10px 0 #2A1810; display: flex; align-items: center; justify-content: center; gap: 26px; }
+        .q-dots i { display: block; width: 34px; height: 34px; border-radius: 50%; background: #2A1810; }
+      </style>
+
+      <div id="07-prompt-root" data-composition-id="07-prompt" data-width="1080" data-height="1920">
+        <div class="q-stage">
+          <div class="q-bgk"><img id="07-prompt-bgimg" src="assets/img/p22.png" alt="" /><div class="wash"></div></div>
+          <div class="q-cam" id="07-prompt-cam">
+            <div class="q-zoom">
+              <div class="q-panel">
+                <div class="q-head">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="#5D5D5D" stroke-width="2" stroke-linecap="round"><path d="M4 8h16M4 16h10"/></svg>
+                  <div class="ttl">ChatGPT</div>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="#5D5D5D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6"/><path d="M17.5 3.5l3 3L12 15l-4 1 1-4z"/></svg>
+                </div>
+                <div class="q-view">
+                  <div class="q-scroll" id="07-prompt-scroll">
+                    <div class="q-ub" id="07-prompt-ub">AC 16 pe chalane se kamra jaldi thanda hota hai kya? Ya 24 pe rakhna sahi hai? Simple Hindi mein, chhota jawab do.</div>
+                  </div>
+                </div>
+                <div class="q-comp" id="07-prompt-comp" style="bottom:304px">
+                  <div class="q-typedwrap"><div class="q-typed" id="07-prompt-typedbox"><span id="07-prompt-ph" class="ph"></span><span id="07-prompt-t1"></span><span class="g" id="07-prompt-g16"></span><span id="07-prompt-t2"></span><span class="caret" id="07-prompt-caret"></span></div></div>
+                  <div class="q-row">
+                    <div class="q-btn plus"><svg viewBox="0 0 24 24" fill="none" stroke="#0D0D0D" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></div>
+                    <div class="q-btn send" id="07-prompt-send"><svg viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg><div class="q-ripple" id="07-prompt-ripple"></div></div>
+                  </div>
+                </div>
+                <div class="q-kbd" id="07-prompt-kbd"></div>
+              </div>
+            </div>
+          </div>
+          <!-- S18b: parents peer down at the phone -->
+          <div class="q-shot" id="07-prompt-s23"><div class="kb" id="07-prompt-kb23"><img src="assets/img/p23.png" alt="" /></div><div class="vig"></div></div>
+          <!-- S19: the phone's point of view, loading dots -->
+          <div class="q-shot" id="07-prompt-s38"><div class="kb" id="07-prompt-kb38"><img src="assets/img/p38.png" alt="" /></div><div class="vig"></div>
+            <div class="q-dots" id="07-prompt-dots"><i id="07-prompt-d0"></i><i id="07-prompt-d1"></i><i id="07-prompt-d2"></i></div>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const SID = "07-prompt", DUR = 5.382;
+          const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+          const NS = "http://www.w3.org/2000/svg";
+          const tl = gsap.timeline({ paused: true });
+          const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+          const clamp01 = (v) => Math.max(0, Math.min(1, v));
+          const hooks = [];
+          const hook = (fn) => hooks.push(fn);
+
+          // the real prompt (media/runs/2026-09-29-ac-16.md, prompt 1), typed as Beta reads it
+          const PR = "AC 16 pe chalane se kamra jaldi thanda hota hai kya? Ya 24 pe rakhna sahi hai? Simple Hindi mein, chhota jawab do.";
+          // [chars typed by the end, start, end]; word times from specs/07-prompt.json
+          const SCHED = [
+            [3, 0.0, 0.1],     // "AC "
+            [6, 0.78, 0.86],   // "16 "  (solah 0.947)
+            [9, 1.14, 1.22],   // "pe "  (1.263)
+            [17, 1.4, 1.53],   // "chalane " (1.537)
+            [20, 1.86, 1.93],  // "se " (1.979)
+            [26, 2.14, 2.26],  // "kamra " (2.274)
+            [32, 2.8, 2.92],   // "jaldi " (2.947)
+            [39, 3.19, 3.31],  // "thanda " (3.326)
+            [44, 3.52, 3.62],  // "hota " (3.642)
+            [48, 3.82, 3.9],   // "hai " (3.937)
+            [53, 3.93, 4.02],  // "kya? " (4.042)
+          ];
+          // the rest of the real prompt types in word by word before send (not spoken)
+          (() => { let c = 53; const ws = PR.slice(53).split(" "), a = 4.08, b = 4.7, d = (b - a) / ws.length;
+            ws.forEach((w, i) => { c += w.length + (i < ws.length - 1 ? 1 : 0); SCHED.push([c, a + i * d, a + (i + 0.8) * d]); }); })();
+          const SEND = 4.76, CUT23 = 1.86, BACK = 2.66, CUT38 = 4.98;
+          const typedAt = (t) => {
+            let n = 0, prev = 0;
+            for (const [c, a, b] of SCHED) {
+              if (t >= b) { n = c; } else if (t > a) { n = prev + Math.round((c - prev) * clamp01((t - a) / (b - a))); break; } else break;
+              prev = c;
+            }
+            return n;
+          };
+          const t1 = P("t1"), g16 = P("g16"), t2 = P("t2"), caret = P("caret"), ph = P("ph");
+          hook((t) => {
+            const n = t >= SEND + 0.03 ? 0 : typedAt(t);
+            const a = PR.slice(0, Math.min(n, 3)), b = n > 3 ? PR.slice(3, Math.min(n, 5)) : "", c = n > 5 ? PR.slice(5, n) : "";
+            if (t1.__l !== a) { t1.textContent = a; t1.__l = a; }
+            if (g16.__l !== b) { g16.textContent = b; g16.__l = b; g16.style.visibility = b ? "visible" : "hidden"; }
+            if (t2.__l !== c) { t2.textContent = c; t2.__l = c; }
+            const p = n === 0 ? "Message" : "";
+            if (ph.__l !== p) { ph.textContent = p; ph.__l = p; }
+            const typing = SCHED.some(([, s, e]) => t >= s - 0.05 && t <= e + 0.1);
+            caret.style.opacity = (t >= SEND + 0.03) ? "0" : (typing || (t % 0.5) < 0.28 ? "1" : "0");
+          });
+          // our own drawn keyboard; the key of each typed letter flashes (Beta's thumbs)
+          const kbd = P("kbd"), KEYS = {};
+          [["q","w","e","r","t","y","u","i","o","p"], ["a","s","d","f","g","h","j","k","l"], ["^","z","x","c","v","b","n","m","<"], ["123","?"," ",".","ret"]].forEach((row) => {
+            const r = document.createElement("div"); r.className = "q-kr";
+            row.forEach((k) => {
+              const d = document.createElement("div");
+              const fn = k.length > 1 || k === "^" || k === "<";
+              d.className = "q-k" + (fn ? " fn" : "");
+              if (k === " ") { d.style.width = "270px"; d.textContent = "space"; d.style.fontSize = "22px"; }
+              else if (k === "ret") { d.style.width = "110px"; d.textContent = "return"; }
+              else if (k === "123") { d.style.width = "80px"; d.textContent = "123"; }
+              else if (k === "^") { d.style.width = "70px"; d.textContent = "\u21E7"; }
+              else if (k === "<") { d.style.width = "70px"; d.textContent = "\u232B"; }
+              else d.textContent = k;
+              r.appendChild(d); KEYS[k] = d;
+            });
+            kbd.appendChild(r);
+          });
+          let lastKey = null;
+          hook((t) => {
+            let key = null;
+            if (t < SEND) {
+              const n = typedAt(t), m = typedAt(Math.max(0, t - 0.07));
+              if (n > m && n > 0) { const ch = PR[n - 1].toLowerCase(); key = KEYS[ch] ? ch : (/[0-9]/.test(ch) ? "123" : (ch === "," ? "." : null)); }
+            } else if (t < SEND + 0.1) key = "ret";
+            if (key !== lastKey) {
+              if (lastKey && KEYS[lastKey]) KEYS[lastKey].classList.remove("on");
+              if (key && KEYS[key]) KEYS[key].classList.add("on");
+              lastKey = key;
+            }
+          });
+
+          // "16" goes gold with a little pop before "solah"
+          tl.fromTo(g16, { scale: 1 }, { scale: 1.25, duration: 0.1, ease: "power2.out", immediateRender: false }, 0.84);
+          tl.to(g16, { scale: 1, duration: 0.25, ease: "back.out(3)" }, 0.94);
+
+          // background and camera drift on the chat (never still)
+          tl.fromTo(P("bgimg"), { scale: 1.12 }, { scale: 1.2, duration: DUR - 0.01, ease: "sine.inOut" }, 0);
+          const cam = P("cam");
+          set0(cam, { transformOrigin: "495px 1000px", scale: 1, y: 0 });
+          tl.to(cam, { scale: 1.02, y: -6, duration: CUT23, ease: "sine.inOut" }, 0);
+          tl.fromTo(cam, { scale: 1.02, y: -6 }, { scale: 1.035, y: -14, duration: SEND - BACK, ease: "sine.inOut", immediateRender: false }, BACK);
+
+          // send: button goes live, tap, the prompt flies up into the chat as a bubble
+          const send = P("send");
+          set0(send, { backgroundColor: "#D7D7D7" });
+          tl.to(send, { backgroundColor: "#0D0D0D", duration: 0.12, ease: "none" }, 0.02);
+          tl.to(send, { scale: 0.82, duration: 0.05, ease: "power2.in" }, SEND - 0.04);
+          tl.to(send, { scale: 1, backgroundColor: "#D7D7D7", duration: 0.16, ease: "back.out(2.5)" }, SEND + 0.02);
+          tl.fromTo(P("ripple"), { scale: 0.4, opacity: 0.9 }, { scale: 2.2, opacity: 0, duration: 0.25, ease: "power2.out", immediateRender: false }, SEND);
+          // keyboard dismisses after send, composer drops to the bottom, the whole bubble shows
+          tl.fromTo(P("kbd"), { y: 0 }, { y: 340, duration: 0.13, ease: "power2.in", immediateRender: false }, SEND + 0.03);
+          tl.fromTo(P("comp"), { y: 0 }, { y: 290, duration: 0.13, ease: "power2.in", immediateRender: false }, SEND + 0.03);
+          const ub = P("ub");
+          tl.fromTo(P("scroll"), { y: 0 }, { y: -6, duration: 0.14, ease: "power3.out", immediateRender: false }, SEND + 0.02);
+          set0(ub, { autoAlpha: 0 });
+          tl.fromTo(ub, { autoAlpha: 0, y: 420, scale: 0.9 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.12, ease: "expo.out", transformOrigin: "100% 100%", immediateRender: false }, SEND + 0.02);
+
+          // ---- S18b cutaway: Papa and Mummy peer down at the phone ----
+          const s23 = P("s23"), kb23 = P("kb23");
+          set0(s23, { autoAlpha: 0 });
+          tl.set(s23, { autoAlpha: 1 }, CUT23); tl.set(s23, { autoAlpha: 0 }, BACK);
+          gsap.set(kb23, { transformOrigin: "540px 700px" });
+          tl.fromTo(kb23, { scale: 1.04, y: 0 }, { scale: 1.1, y: 16, duration: BACK - CUT23, ease: "sine.out", immediateRender: false }, CUT23);
+
+          // ---- S19: phone's point of view, three faces, loading dots, a sweat drop ----
+          const s38 = P("s38"), kb38 = P("kb38");
+          set0(s38, { autoAlpha: 0 });
+          tl.set(s38, { autoAlpha: 1 }, CUT38);
+          gsap.set(kb38, { transformOrigin: "540px 820px" });
+          tl.fromTo(kb38, { scale: 1.03 }, { scale: 1.08, duration: DUR - CUT38 - 0.01, ease: "sine.out", immediateRender: false }, CUT38);
+          const dots = P("dots");
+          set0(dots, { autoAlpha: 0, scale: 0.4 });
+          tl.to(dots, { autoAlpha: 1, scale: 1, duration: 0.22, ease: "back.out(2.4)" }, CUT38 + 0.03);
+          const dd = [P("d0"), P("d1"), P("d2")];
+          hook((t) => {
+            dd.forEach((el, i) => {
+              if (t < CUT38) { el.style.transform = "translateY(0px)"; el.style.opacity = "0.5"; return; }
+              const ph2 = (t - CUT38) * 7.5 - i * 0.9;
+              const up = Math.max(0, Math.sin(ph2));
+              el.style.transform = "translateY(" + (-16 * up).toFixed(1) + "px)";
+              el.style.opacity = (0.45 + 0.55 * up).toFixed(3);
+            });
+          });
+          // sweat drop slides down Papa's temple
+          const drop = document.createElementNS(NS, "svg");
+          drop.setAttribute("viewBox", "0 0 100 100"); drop.setAttribute("class", "dd"); drop.setAttribute("id", SID + "-drop");
+          drop.style.left = "455px"; drop.style.top = "640px"; drop.style.width = "84px"; drop.style.height = "84px";
+          drop.innerHTML = '<path d="M50 8 C44 26 22 48 22 66 C22 84 36 94 50 94 C64 94 78 84 78 66 C78 48 56 26 50 8 Z" stroke="#2A1810" stroke-width="12" style="fill:#8FD3FF"/><path d="M38 64 C36 72 40 80 46 82" stroke="#FFFFFF" stroke-width="6"/>';
+          kb38.appendChild(drop);
+          set0(drop, { autoAlpha: 0, scale: 0.3, y: 0 });
+          tl.to(drop, { autoAlpha: 1, scale: 1, duration: 0.12, ease: "back.out(2)" }, 5.02);
+          tl.to(drop, { y: 80, duration: 0.24, ease: "power2.in" }, 5.12);
+
+          // one driver renders every hook as a pure function of time
+          const pr = { t: 0 };
+          const render = (t) => hooks.forEach((h) => h(t));
+          tl.to(pr, { t: DUR - 0.005, duration: DUR - 0.005, ease: "none", onUpdate: () => render(pr.t) }, 0);
+          render(0);
+          window.__timelines[SID] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

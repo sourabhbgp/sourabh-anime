@@ -151,7 +151,9 @@ def main():
     names = sorted({n for _, n, _ in events})
     sfx_dir = out / "sfx"; sfx_dir.mkdir(exist_ok=True)
     for n in names:
-        shutil.copy(SFX_LIB / f"{n}.mp3", sfx_dir / f"{n}.mp3")
+        # the reel's own sounds (media/sfx, with CREDITS.md) first, then the shared library
+        own = project / "media/sfx" / f"{n}.mp3"
+        shutil.copy(own if own.exists() else SFX_LIB / f"{n}.mp3", sfx_dir / f"{n}.mp3")
 
     # 3. music: looped to length, ending on time, riding the envelope
     mwav, skip = prepare_music(music, total, work)

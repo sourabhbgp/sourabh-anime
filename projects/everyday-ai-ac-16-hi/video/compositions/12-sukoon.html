@@ -1,0 +1,140 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: 'Baloo 2'; font-weight: 800; font-style: normal; src: url('assets/fonts/baloo2-latin-800.woff2') format('woff2'); }
+
+        [id="12-sukoon-root"] { position: absolute; inset: 0; overflow: hidden; }
+        .stage { position: absolute; inset: 0; overflow: hidden; font-family: 'Baloo 2', sans-serif; font-weight: 800; }
+        .shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+        .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 0 0; }
+        .cam img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+        .vig { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,10,30,.26) 0%, rgba(5,10,30,0) 20%, rgba(5,10,30,0) 76%, rgba(5,10,30,.34) 100%); }
+
+        .doodle { position: absolute; overflow: visible; }
+        .doodle path { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
+        .ink { stroke: #1B1206; stroke-width: 14; }
+        .gold { stroke: #FFC83D; stroke-width: 7; }
+        .breeze path { fill: none; stroke: #DDF3FF; stroke-width: 7; stroke-linecap: round; stroke-dasharray: 0.34 0.66; }
+
+        /* BEGIN carried from S29: stamp and 3 to 6 percent card (same position as 10 and 11) */
+        .stamp { position: absolute; left: 160px; top: 290px; width: 720px; height: 150px; display: flex; align-items: center; justify-content: center; transform: rotate(-8deg); border: 10px solid #D7263D; border-radius: 22px; outline: 4px solid #D7263D; outline-offset: 8px; background: rgba(255,255,255,.82); color: #D7263D; font-size: 104px; line-height: 1; padding-top: 12px; white-space: nowrap; }
+        .card { position: absolute; left: 100px; top: 1160px; width: 800px; height: 230px; display: flex; flex-direction: column; align-items: center; justify-content: center; background: #FFFFFF; border: 8px solid #1B1206; border-radius: 30px; box-shadow: 0 12px 0 #1B1206; color: #1B1206; font-size: 58px; line-height: 1.08; text-align: center; padding-top: 8px; }
+        .card .hl { color: #D7263D; }
+        /* END carried from S29 */
+      </style>
+
+      <div id="12-sukoon-root" data-composition-id="12-sukoon" data-width="1080" data-height="1920">
+        <div class="stage">
+
+          <!-- S32a: Papa sinks into the armchair, blissful -->
+          <div class="shot" id="12-sukoon-shotA">
+            <div class="cam" id="12-sukoon-camA">
+              <img src="assets/img/p29.png" alt="" />
+              <svg class="doodle" id="12-sukoon-spk" style="left:0; top:0; width:1080px; height:1920px" viewBox="0 0 1080 1920">
+                <path class="ink" pathLength="1" d="M250 820 Q 256 854 290 860 Q 256 866 250 900 Q 244 866 210 860 Q 244 854 250 820 Z" />
+                <path class="gold" pathLength="1" d="M250 820 Q 256 854 290 860 Q 256 866 250 900 Q 244 866 210 860 Q 244 854 250 820 Z" />
+                <path class="ink" pathLength="1" d="M560 754 Q 567 793 606 800 Q 567 807 560 846 Q 553 807 514 800 Q 553 793 560 754 Z" />
+                <path class="gold" pathLength="1" d="M560 754 Q 567 793 606 800 Q 567 807 560 846 Q 553 807 514 800 Q 553 793 560 754 Z" />
+                <path class="ink" pathLength="1" d="M545 934 Q 549 956 571 960 Q 549 964 545 986 Q 541 964 519 960 Q 541 956 545 934 Z" />
+                <path class="gold" pathLength="1" d="M545 934 Q 549 956 571 960 Q 549 964 545 986 Q 541 964 519 960 Q 541 956 545 934 Z" />
+              </svg>
+            </div>
+            <svg class="doodle breeze" id="12-sukoon-breezeA" style="left:0; top:180px; width:1080px; height:1920px" viewBox="0 0 1080 1920">
+              <path pathLength="1" d="M900 520 C 780 560, 700 520, 580 580 S 380 620, 240 700" />
+              <path pathLength="1" d="M940 640 C 820 680, 740 640, 620 700 S 420 740, 280 820" />
+              <path pathLength="1" d="M880 780 C 760 820, 680 780, 560 840 S 360 880, 220 960" />
+            </svg>
+            <div class="vig"></div>
+          </div>
+
+          <!-- S32b: Mummy on the sofa arm, belan lowered, calm smile (hold on the laugh) -->
+          <div class="shot" id="12-sukoon-shotB" style="opacity:0">
+            <div class="cam" id="12-sukoon-camB"><img src="assets/img/p30.png" alt="" /></div>
+            <svg class="doodle breeze" id="12-sukoon-breezeB" style="left:0; top:0; width:1080px; height:1920px" viewBox="0 0 1080 1920">
+              <path pathLength="1" d="M200 540 C 320 580, 400 540, 520 600 S 720 640, 880 700" />
+              <path pathLength="1" d="M150 680 C 270 720, 350 680, 470 740 S 670 780, 840 840" />
+              <path pathLength="1" d="M230 820 C 350 860, 430 820, 550 880 S 750 920, 900 980" />
+            </svg>
+            <div class="vig"></div>
+          </div>
+
+          <!-- carried from S29, held until 52.20 abs -->
+          <div class="stamp" id="12-sukoon-stamp">24 se 26 best</div>
+          <div class="card" id="12-sukoon-card">
+            <span class="hl">1 degree upar =</span>
+            <span>lagbhag 3 se 6% bijli</span>
+            <span>bach sakti hai</span>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const P = (n) => document.querySelector('[id="12-sukoon-' + n + '"]');
+          const Q = (n) => document.querySelectorAll('[id="12-sukoon-' + n + '"] path');
+          const tl = gsap.timeline({ paused: true });
+          const cam = function (s, px, py, cx, cy) {
+            const cl = (v, lo) => Math.min(0, Math.max(lo, v));
+            return { scale: s, x: cl(cx - s * px, 1080 - 1080 * s), y: cl(cy - s * py, 1920 - 1920 * s) };
+          };
+
+          const D = 2.748;        // scene duration (spec)
+          const T_SUKOON = 0.748; // "sukoon"
+          const CUT = 1.452;      // 51.10 abs: cut to Mummy
+          const T_EXIT = 2.40;    // stamp and card gone by 2.60 (52.20 abs + fade)
+
+          gsap.set(P("shotA"), { opacity: 1 });
+          gsap.set(P("shotB"), { opacity: 0 });
+          gsap.set([P("stamp"), P("card")], { opacity: 1 });
+          gsap.set(P("stamp"), { rotation: -8 });
+
+          // ---- S32a: slow pull-out 1.10 to 1.03 while he sinks 10 px ----
+          const A = P("camA");
+          tl.fromTo(A, cam(1.10, 413, 912, 440, 900), Object.assign({ duration: CUT, ease: "sine.out" }, cam(1.03, 413, 912, 440, 920)), 0);
+          // bliss sparkles land just before "sukoon"
+          tl.fromTo(Q("spk"), { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.22, ease: "power2.out", stagger: 0.05 }, T_SUKOON - 0.16);
+          gsap.set(P("spk"), { opacity: 0 });
+          tl.fromTo(P("spk"), { opacity: 1, y: 0 }, { opacity: 1, y: -24, duration: CUT - T_SUKOON, ease: "sine.out", immediateRender: false }, T_SUKOON - 0.16);
+          tl.to(P("spk"), { opacity: 0, duration: 0.2, ease: "power2.in" }, CUT - 0.22);
+          // breeze from the AC washing over him
+          tl.fromTo(Q("breezeA"), { strokeDashoffset: 0.9 }, { strokeDashoffset: -0.6, duration: CUT, ease: "none", stagger: 0.14 }, 0);
+          tl.fromTo(P("breezeA"), { x: 30, y: -20, opacity: 0.55 }, { x: -40, y: 20, opacity: 0.55, duration: CUT, ease: "none" }, 0);
+
+          // ---- S32b: cut to Mummy, micro push 1 percent, breeze keeps passing ----
+          tl.set(P("shotA"), { opacity: 0 }, CUT);
+          tl.set(P("shotB"), { opacity: 1 }, CUT);
+          const B = P("camB");
+          tl.fromTo(B, cam(1.03, 704, 667, 660, 690), Object.assign({ duration: D - CUT - 0.02, ease: "sine.out", immediateRender: false }, cam(1.045, 704, 667, 660, 690)), CUT);
+          tl.fromTo(Q("breezeB"), { strokeDashoffset: 0.9 }, { strokeDashoffset: -0.4, duration: D - CUT - 0.02, ease: "none", stagger: 0.14, immediateRender: false }, CUT);
+          tl.fromTo(P("breezeB"), { x: -30, opacity: 0.55 }, { x: 40, opacity: 0.55, duration: D - CUT - 0.02, ease: "none", immediateRender: false }, CUT);
+
+          // ---- life in the pauses ----
+          // Papa breathes out, content (slow scale swell on the whole shot)
+          tl.fromTo(P("shotA"), { scale: 1 }, { scale: 1.02, duration: 0.55, ease: "sine.inOut", yoyo: true, repeat: 1, transformOrigin: "45% 35%" }, 0.3);
+          // Mummy: settles onto the sofa arm, slow head-tilt rock, then two soft belan taps in her lap (a hint of what is coming)
+          tl.fromTo(P("shotB"), { scale: 1.035, rotation: 0, y: 8, transformOrigin: "55% 40%" }, { scale: 1.03, rotation: 0.7, y: 0, duration: 0.45, ease: "power2.out", immediateRender: false }, CUT);
+          tl.to(P("shotB"), { rotation: -0.5, duration: 0.8, ease: "sine.inOut" }, CUT + 0.45);
+          [1.95, 2.20].forEach(function (t) {
+            tl.to(P("shotB"), { y: 5, duration: 0.05, ease: "power2.in" }, t);
+            tl.to(P("shotB"), { y: 0, duration: 0.12, ease: "power2.out" }, t + 0.05);
+          });
+          tl.to(P("shotB"), { rotation: 0, duration: D - 2.37 - 0.02, ease: "sine.inOut" }, 2.37);
+
+          // ---- stamp and card: held (tiny breath), then exit at 52.20 ----
+          tl.fromTo(P("stamp"), { scale: 1 }, { scale: 1.015, duration: T_EXIT, ease: "sine.inOut" }, 0);
+          tl.fromTo(P("card"), { scale: 1, y: 0 }, { scale: 1.01, y: -6, duration: T_EXIT, ease: "sine.inOut" }, 0);
+          tl.to(P("stamp"), { opacity: 0, scale: 0.85, y: -30, duration: 0.2, ease: "power2.in" }, T_EXIT);
+          tl.to(P("card"), { opacity: 0, scale: 0.9, y: 40, duration: 0.2, ease: "power2.in" }, T_EXIT);
+
+          window.__timelines["12-sukoon"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

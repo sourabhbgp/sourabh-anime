@@ -1,18 +1,17 @@
-# Characters
+# Characters and home
 
-`mummy-beta-sheet.png`: the series' two characters (MUMMY and BETA), made with ChatGPT image on
-2026-09-28 in the chat https://chatgpt.com/c/6aba54d7-1154-83e8-8dfc-fba52ad5cc4f. Generic people,
-no real likeness. Keep generating new scenes in that same chat (or re-upload this sheet) so they
-stay consistent.
+All art is made in ONE ChatGPT image chat so the style stays the same:
+https://chatgpt.com/c/6aba54d7-1154-83e8-8dfc-fba52ad5cc4f (keep asking there).
 
-The prompt that made it:
+- `mummy-beta-sheet.png`: MUMMY (early 50s, hair in a neat bun, bindi, salwar kurta with green
+  dupatta, often a belan) and BETA (about 30, messy curly hair, navy t-shirt, grey track pants,
+  phone and remote). Generic people, no real likeness.
+- `family-sheet-papa.png`: PAPA (about 55, receding grey hair, thick moustache, rectangular
+  glasses, light blue half-sleeve office shirt, grey trousers, office bag, handkerchief), with
+  the three together at relative heights.
+- `home-location-sheet.png`: the living room (front door LEFT, kitchen doorway RIGHT, olive sofa
+  centre, white split AC above it, ceiling fan, TV, clock, lamp, plants, painting), the room from
+  the sofa, the lane outside, and the pale yellow house with the blue gate.
 
-> A character sheet for an animated Instagram reel series set in an ordinary Indian middle-class
-> home. Style: modern 2D animated cartoon, like a warm Indian animated short, clean bold outlines,
-> soft cel shading, bright friendly colours, expressive faces, slightly exaggerated proportions.
-> MUMMY: Indian mother in her early 50s, warm and witty, round face, hair in a bun, small bindi,
-> cotton salwar kurta with dupatta, often holds a steel ladle. BETA: her son, about 30, casual,
-> messy hair, light stubble, simple t-shirt and track pants, always has his phone. No text.
-
-Scenes: ask for a clean 2x2 grid of four equal vertical 9:16 panels with thin white gutters, no
-text, main action in the top two-thirds; cut with `scripts/crop_grid.py`.
+Drawing rules (characters at most half the frame, faces match the voice, AC off/on continuity,
+2x2 grids, upscaling): the `reel` skill, step 6.

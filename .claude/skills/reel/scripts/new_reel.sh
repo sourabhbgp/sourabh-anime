@@ -19,8 +19,8 @@ cp -R $skill/templates/video/. video/
 cat > narration.json <<JSON
 {
   "title": "$name",
-  "engine": "elevenlabs-whole-take",
-  "voiceNote": "Chinku, Eleven v3: scripts/eleven_take.py then scripts/split_take.py",
+  "engine": "elevenlabs-dialogue",
+  "voiceNote": "Cast brand/voice/cast.json, Eleven v3 Text to Dialogue: scripts/eleven_dialogue.py then scripts/split_take.py",
   "size": [1080, 1920],
   "burnCaptions": false,
   "captionFont": "'Baloo 2'",

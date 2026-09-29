@@ -25,8 +25,8 @@ Real content (use exactly, shorten only where marked): <the prompt typed, the an
 from media/runs/>. Do not invent AI output.
 
 Design brief: <3 to 5 beats of what should move and when, keyed to phrases>.
-Keywords only as labels (captions carry the sentences). Keep out of the caption band and the
-Instagram UI zones in DESIGN.md. No em-dashes. Never: <barred words>.
+Stickers are short Hinglish labels in Latin letters (no subtitles). Keep everything inside the
+Instagram safe zones in DESIGN.md (x 60 to 940), including during moves. No em-dashes. Never: <barred words>.
 
 Deliverables: video/compositions/<id>.html (root id `<id>-root`, data-composition-id `<id>`,
 timeline key `<id>`, timeline within the spec duration) and video/compositions/<id>.sfx.json.
@@ -42,5 +42,5 @@ you were unsure about. Do not edit other files.
 
 Scene ids start with a digit (`02-prompt`), so agents must style the root with
 `[id="02-prompt-root"]` or an inner wrapper. Fonts set on the root are ignored: set
-Inter/Montserrat on the scene's wrappers. For a sequence across beats (one chat across three
+Baloo 2 (the reel's woff2 fonts, @font-face in every scene) on the scene's wrappers. For a sequence across beats (one chat across three
 beats), give one agent all of them so the cuts line up.

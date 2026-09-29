@@ -1,0 +1,249 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "Baloo 2"; font-weight: 800; font-style: normal; font-display: block; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+        [id="01-heat-root"] { position: absolute; inset: 0; }
+        .h1-stage { position: absolute; inset: 0; overflow: hidden; font-family: "Baloo 2", sans-serif; font-weight: 800; background: #2A1810; }
+        .h1-shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+        .h1-sh, .h1-kb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .h1-kb img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; }
+        .h1-stage .dd { position: absolute; overflow: visible; }
+        .h1-stage .dd path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+        .h1-ov { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .h1-shade { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; background: linear-gradient(180deg, rgba(20,10,4,.22) 0%, rgba(20,10,4,0) 15%, rgba(20,10,4,0) 72%, rgba(20,10,4,.30) 100%); }
+        /* thermometer overlay (rides the p01 push) */
+        .h1-tube { position: absolute; left: 505px; top: 545px; width: 24px; height: 840px; border-radius: 12px; background: linear-gradient(90deg, #E9DFD2 0%, #FFFBF4 45%, #E4D8C8 100%); }
+        .h1-merc { position: absolute; left: 510px; top: 545px; width: 14px; height: 850px; border-radius: 7px; background: linear-gradient(90deg, #B3121B 0%, #F0343A 50%, #B3121B 100%); transform-origin: 50% 100%; }
+        .h1-bulbglow { position: absolute; left: 457px; top: 1347px; width: 120px; height: 120px; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,70,60,.75), rgba(255,70,60,0)); }
+        .h1-rays { position: absolute; left: 690px; top: -30px; width: 380px; height: 380px; }
+        /* heat haze */
+        .h1-haze { position: absolute; left: -60px; top: 1130px; width: 1200px; height: 420px; }
+        .h1-haze svg { position: absolute; left: 0; width: 1200px; height: 60px; overflow: visible; }
+        .h1-haze path { fill: none; stroke: rgba(255,255,255,.34); stroke-width: 7; stroke-linecap: round; }
+        .h1-hazeglow { position: absolute; left: 0; top: 60px; width: 1200px; height: 300px; background: linear-gradient(180deg, rgba(255,246,220,0) 0%, rgba(255,246,220,.20) 50%, rgba(255,246,220,0) 100%); }
+        /* sun flare for the gate shot */
+        .h1-flare { position: absolute; left: -170px; top: -180px; width: 640px; height: 640px; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,255,236,.95) 0%, rgba(255,236,160,.55) 35%, rgba(255,220,120,0) 100%); }
+        /* stickers */
+        .h1-big { position: absolute; left: 330px; top: 340px; width: 420px; height: 170px; transform-origin: 50% 50%; }
+        .h1-big-in { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: #E63B2E; color: #FFFFFF; border: 9px solid #2A1810; border-radius: 40px; box-shadow: 12px 14px 0 #2A1810; font-size: 124px; line-height: 1; letter-spacing: -0.01em; }
+        .h1-num { position: relative; display: inline-block; width: 148px; height: 124px; }
+        .h1-num span { position: absolute; left: 0; top: 0; width: 148px; text-align: center; line-height: 1.06; }
+        .h1-deg { display: inline-block; line-height: 1.06; }
+        .h1-time { position: absolute; left: 80px; top: 375px; width: 510px; height: 84px; transform-origin: 0% 50%; }
+        .h1-time-in { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 14px; background: #FFC83D; color: #2A1810; border: 7px solid #2A1810; border-radius: 32px; box-shadow: 9px 10px 0 #2A1810; font-size: 54px; line-height: 1; white-space: nowrap; }
+        .h1-time-in svg { width: 50px; height: 50px; flex: 0 0 50px; }
+        .h1-time-in .t { padding-top: 6px; }
+      </style>
+
+      <div id="01-heat-root" data-composition-id="01-heat" data-width="1080" data-height="1920" style="position:absolute;inset:0">
+        <div class="h1-stage">
+          <!-- S01 thermometer -->
+          <div class="h1-shot" id="01-heat-s1"><div class="h1-sh" id="01-heat-s1sh"><div class="h1-kb" id="01-heat-s1kb">
+            <img src="assets/img/p01.png" alt="" />
+            <svg class="h1-rays" id="01-heat-rays" viewBox="0 0 100 100"><g stroke="#FFF4B8" stroke-width="3.2" stroke-linecap="round" opacity=".85">
+              <path d="M50 4 L50 20"/><path d="M50 80 L50 96"/><path d="M4 50 L20 50"/><path d="M80 50 L96 50"/>
+              <path d="M17.5 17.5 L28.8 28.8"/><path d="M71.2 71.2 L82.5 82.5"/><path d="M17.5 82.5 L28.8 71.2"/><path d="M71.2 28.8 L82.5 17.5"/>
+            </g></svg>
+            <div class="h1-tube" id="01-heat-tube"></div>
+            <div class="h1-merc" id="01-heat-merc"></div>
+            <div class="h1-bulbglow" id="01-heat-glow"></div>
+          </div></div></div>
+          <!-- S02 lane -->
+          <div class="h1-shot" id="01-heat-s2" style="opacity:0"><div class="h1-sh" id="01-heat-s2sh"><div class="h1-kb" id="01-heat-s2kb">
+            <img src="assets/img/p02.png" alt="" />
+          </div></div></div>
+          <!-- S03a house -->
+          <div class="h1-shot" id="01-heat-s3" style="opacity:0"><div class="h1-sh" id="01-heat-s3sh"><div class="h1-kb" id="01-heat-s3kb">
+            <img src="assets/img/p03.png" alt="" />
+          </div></div></div>
+          <!-- S03b Papa at the gate -->
+          <div class="h1-shot" id="01-heat-s4" style="opacity:0"><div class="h1-sh" id="01-heat-s4sh"><div class="h1-kb" id="01-heat-s4kb">
+            <img src="assets/img/p40.png" alt="" />
+          </div></div></div>
+
+          <div class="h1-shade"></div>
+          <div class="h1-ov" id="01-heat-hazew"><div class="h1-haze" id="01-heat-haze">
+            <div class="h1-hazeglow"></div>
+            <svg id="01-heat-hz1" style="top:40px" viewBox="0 0 1200 60"><path d="M0 30 C50 10 100 10 150 30 C200 50 250 50 300 30 C350 10 400 10 450 30 C500 50 550 50 600 30 C650 10 700 10 750 30 C800 50 850 50 900 30 C950 10 1000 10 1050 30 C1100 50 1150 50 1200 30"/></svg>
+            <svg id="01-heat-hz2" style="top:150px" viewBox="0 0 1200 60"><path d="M0 30 C60 8 120 8 180 30 C240 52 300 52 360 30 C420 8 480 8 540 30 C600 52 660 52 720 30 C780 8 840 8 900 30 C960 52 1020 52 1080 30 C1140 8 1170 8 1200 30"/></svg>
+            <svg id="01-heat-hz3" style="top:260px" viewBox="0 0 1200 60"><path d="M0 30 C45 12 90 12 135 30 C180 48 225 48 270 30 C315 12 360 12 405 30 C450 48 495 48 540 30 C585 12 630 12 675 30 C720 48 765 48 810 30 C855 12 900 12 945 30 C990 48 1035 48 1080 30 C1125 12 1170 12 1200 30"/></svg>
+          </div></div>
+          <div class="h1-flare" id="01-heat-flare" style="opacity:0"></div>
+          <div class="h1-ov" id="01-heat-ov"></div>
+
+          <div class="h1-time" id="01-heat-time" style="opacity:0"><div class="h1-time-in" id="01-heat-timein">
+            <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="#FFFFFF" stroke="#2A1810" stroke-width="10"/><path d="M50 50 L50 22" stroke="#2A1810" stroke-width="9" stroke-linecap="round"/><path d="M50 50 L70 38" stroke="#E63B2E" stroke-width="9" stroke-linecap="round"/></svg>
+            <span class="t">Dopahar 2 baje</span>
+          </div></div>
+          <div class="h1-big" id="01-heat-big"><div class="h1-big-in" id="01-heat-bigin">
+            <span class="h1-num"><span id="01-heat-n38">38</span><span id="01-heat-n39">39</span><span id="01-heat-n40">40</span><span id="01-heat-n41">41</span><span id="01-heat-n42">42</span><span id="01-heat-n43">43</span><span id="01-heat-n44">44</span><span id="01-heat-n45">45</span></span><span class="h1-deg">°C</span>
+          </div></div>
+        </div>
+      </div>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const SID = "01-heat";
+          const DUR = 3.371;
+          const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+          const NS = "http://www.w3.org/2000/svg";
+          // BEGIN shared doodle kit (same in 01 to 05)
+          const DEF = {
+            sweat: { color: "#8FD3FF", out: "#2A1810", cw: 7, ow: 14, fill: true,
+              paths: ["M50 8 C44 26 22 48 22 66 C22 84 36 94 50 94 C64 94 78 84 78 66 C78 48 56 26 50 8 Z", "M38 64 C36 72 40 80 46 82"] },
+            lines: { color: "#FFFFFF", out: "#2A1810", cw: 8, ow: 16,
+              paths: ["M50 8 L50 36", "M14 30 L32 48", "M86 30 L68 48"] },
+            anger: { color: "#FF4D4D", out: "#2A1810", cw: 8, ow: 16,
+              paths: ["M40 12 C43 30 30 40 12 40", "M60 12 C57 30 70 40 88 40", "M40 88 C43 70 30 60 12 60", "M60 88 C57 70 70 60 88 60"] },
+            steam: { color: "#FFFFFF", out: "#2A1810", cw: 8, ow: 16,
+              paths: ["M30 94 C14 78 44 66 28 50 C14 36 40 24 30 6", "M62 96 C46 80 76 68 60 52 C46 38 72 26 62 8"] },
+            wiggle: { color: "#FFF6D0", out: "#2A1810", cw: 7, ow: 14,
+              paths: ["M10 50 C22 30 34 70 46 50 C58 30 70 70 82 50 C88 40 92 44 94 50"] }
+          };
+          function doodle(parent, name, kind, x, y, size, rot) {
+            const d = DEF[kind];
+            const svg = document.createElementNS(NS, "svg");
+            svg.setAttribute("viewBox", "0 0 100 100");
+            svg.setAttribute("class", "dd");
+            svg.setAttribute("id", SID + "-" + name);
+            svg.style.left = (x - size / 2) + "px"; svg.style.top = (y - size / 2) + "px";
+            svg.style.width = size + "px"; svg.style.height = size + "px";
+            gsap.set(svg, { rotation: rot, transformOrigin: "50% 50%", opacity: 0 });
+            const segs = [];
+            d.paths.forEach((pd, i) => {
+              const o = document.createElementNS(NS, "path");
+              o.setAttribute("d", pd); o.setAttribute("stroke", d.out); o.setAttribute("stroke-width", d.ow);
+              const c = document.createElementNS(NS, "path");
+              c.setAttribute("d", pd); c.setAttribute("stroke", d.color); c.setAttribute("stroke-width", d.cw);
+              if (d.fill && i === 0) { c.style.fill = d.color; c.style.fillOpacity = "0"; }
+              svg.appendChild(o); svg.appendChild(c);
+              segs.push([o, c]);
+            });
+            parent.appendChild(svg);
+            segs.forEach((pair) => pair.forEach((p) => { const L = p.getTotalLength(); p.style.strokeDasharray = L; p.style.strokeDashoffset = L; p.__L = L; }));
+            return { svg, segs, fill: d.fill ? segs[0][1] : null };
+          }
+          function draw(tl, dd, t, dur, stag) {
+            tl.fromTo(dd.svg, { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(2)", immediateRender: false }, t);
+            dd.segs.forEach((pair, i) => pair.forEach((p) => {
+              tl.fromTo(p, { strokeDashoffset: p.__L }, { strokeDashoffset: 0, duration: dur, ease: "power2.out", immediateRender: false }, t + i * stag);
+            }));
+            if (dd.fill) tl.fromTo(dd.fill, { fillOpacity: 0 }, { fillOpacity: 1, duration: 0.12, ease: "none", immediateRender: false }, t + dur * 0.8);
+          }
+          function shake(tl, el, t, amp) {
+            const k = [[1, -0.6], [-0.9, 0.8], [0.7, -0.9], [-0.6, 0.5], [0.4, -0.3], [-0.2, 0.2], [0, 0]];
+            k.forEach((v, i) => tl.to(el, { x: v[0] * amp, y: v[1] * amp, duration: 0.04, ease: "none" }, t + i * 0.04));
+          }
+          // END shared doodle kit
+
+          const tl = gsap.timeline({ paused: true });
+          const cut = (id, t) => tl.fromTo(P(id), { opacity: 0 }, { opacity: 1, duration: 0.001, ease: "none", immediateRender: false }, t);
+          const hide = (id, t) => tl.fromTo(P(id), { opacity: 1 }, { opacity: 0, duration: 0.001, ease: "none", immediateRender: false }, t);
+          gsap.set([P("s2"), P("s3"), P("s4"), P("time"), P("flare")], { opacity: 0 });
+
+          // ---- S01 0.00 to 0.60: thermometer ECU, mercury climbs, 38 to 45 (done by 0.525)
+          const s1kb = P("s1kb");
+          gsap.set(s1kb, { transformOrigin: "517px 900px" });
+          tl.fromTo(s1kb, { scale: 1.0 }, { scale: 1.07, duration: 0.6, ease: "none" }, 0);
+          tl.fromTo(P("rays"), { rotation: 0, scale: 1 }, { rotation: 28, scale: 1.1, duration: 0.6, ease: "none" }, 0);
+          const merc = P("merc");
+          gsap.set(merc, { scaleY: 0.52 });
+          tl.fromTo(merc, { scaleY: 0.52 }, { scaleY: 0.86, duration: 0.525, ease: "power1.inOut" }, 0);
+          tl.to(merc, { scaleY: 0.845, duration: 0.075, ease: "sine.inOut" }, 0.525);
+          tl.fromTo(P("glow"), { scale: 0.8, opacity: 0.5 }, { scale: 1.25, opacity: 1, duration: 0.15, ease: "sine.inOut", yoyo: true, repeat: 3 }, 0);
+          const nums = [38, 39, 40, 41, 42, 43, 44, 45];
+          nums.forEach((n, i) => {
+            const el = P("n" + n);
+            gsap.set(el, { opacity: i === 0 ? 1 : 0 });
+            if (i > 0) tl.fromTo(el, { opacity: 0 }, { opacity: 1, duration: 0.001, ease: "none", immediateRender: false }, i * 0.075);
+            if (i < nums.length - 1) tl.fromTo(el, { opacity: 1 }, { opacity: 0, duration: 0.001, ease: "none", immediateRender: false }, (i + 1) * 0.075);
+          });
+          const big = P("big"), bigin = P("bigin");
+          gsap.set(big, { x: 0, y: 0, scale: 1, rotation: -4 });
+          tl.fromTo(bigin, { scale: 0.92 }, { scale: 1, duration: 0.25, ease: "back.out(2)" }, 0);
+          tl.to(bigin, { scale: 1.12, duration: 0.06, ease: "power2.out" }, 0.5);
+          tl.to(bigin, { scale: 1.0, duration: 0.04, ease: "power1.out" }, 0.56);
+          // heat haze wobble for the whole outdoor stretch
+          [["hz1", 26, 0.52], ["hz2", -30, 0.6], ["hz3", 22, 0.46]].forEach((h, i) => {
+            const el = P(h[0]);
+            const n = Math.floor(2.15 / h[2]);
+            tl.fromTo(el, { x: 0, scaleY: 1 }, { x: h[1], scaleY: 1.8, duration: h[2], ease: "sine.inOut", yoyo: true, repeat: n - 1 }, 0);
+          });
+          tl.fromTo(P("haze"), { opacity: 0.75 }, { opacity: 1, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 3 }, 0);
+
+          // ---- S02 0.60 to 1.60: the lane, pan left to right, crows lift off
+          cut("s2", 0.6);
+          const s2kb = P("s2kb");
+          tl.fromTo(s2kb, { scale: 1.10, x: 40, y: 0 }, { scale: 1.12, x: -40, y: -10, duration: 1.0, ease: "none" }, 0.6);
+          // "45" shrinks to a chip top-left (centre 540,425 to 205,310, scale 0.6)
+          tl.to(big, { x: -335, y: -115, scale: 0.6, rotation: -2, duration: 0.25, ease: "power3.inOut" }, 0.6);
+          tl.fromTo(P("time"), { opacity: 0, x: -120 }, { opacity: 1, x: 0, duration: 0.35, ease: "expo.out", immediateRender: false }, 0.72);
+          tl.to(P("time"), { x: 8, duration: 1.1, ease: "none" }, 1.07);
+          tl.to(big, { x: -329, duration: 1.1, ease: "none" }, 0.9);
+          // pulse just before "paintalis" (1.676)
+          tl.to(bigin, { scale: 1.2, duration: 0.1, ease: "power2.out" }, 1.56);
+          tl.to(bigin, { scale: 1.0, duration: 0.22, ease: "back.out(2.5)" }, 1.66);
+          // our crows: two silhouettes flap off the wire (drawn birds already sit there)
+          const ov = P("ov");
+          function crow(name, x, y, s) {
+            const g = document.createElementNS(NS, "svg");
+            g.setAttribute("viewBox", "0 0 100 60"); g.setAttribute("class", "dd"); g.setAttribute("id", SID + "-" + name);
+            g.style.left = x + "px"; g.style.top = y + "px"; g.style.width = s + "px"; g.style.height = (s * 0.6) + "px";
+            const w = document.createElementNS(NS, "path");
+            w.setAttribute("d", "M50 30 C40 14 22 2 2 4 C14 14 24 28 32 40 C36 50 42 56 46 58 L44 66 L56 66 L54 58 C58 56 64 50 68 40 C76 28 86 14 98 4 C78 2 60 14 50 30 Z M50 24 A8 8 0 1 1 49.9 24 Z");
+            w.style.fill = "#1B1512"; w.style.stroke = "none";
+            g.appendChild(w); ov.appendChild(g);
+            gsap.set(g, { opacity: 0, transformOrigin: "50% 60%" });
+            return g;
+          }
+          const c1 = crow("c1", 640, 250, 130), c2 = crow("c2", 770, 290, 112);
+          [[c1, 0.75, -260, -250], [c2, 0.8, -150, -280]].forEach((c) => {
+            const [el, t, dx, dy] = c;
+            tl.fromTo(el, { opacity: 0 }, { opacity: 1, duration: 0.001, immediateRender: false }, t);
+            tl.fromTo(el, { x: 0, y: 0 }, { x: dx, y: dy, duration: 0.8, ease: "power1.in", immediateRender: false }, t);
+            tl.fromTo(el, { scaleY: 1 }, { scaleY: 0.45, duration: 0.09, ease: "sine.inOut", yoyo: true, repeat: 7, immediateRender: false }, t);
+            tl.to(el, { opacity: 0, duration: 0.1 }, t + 0.7);
+          });
+
+          // ---- S03a 1.60 to 2.20: house exterior, push toward the gate
+          cut("s3", 1.6);
+          const s3kb = P("s3kb");
+          gsap.set(s3kb, { transformOrigin: "600px 1000px" });
+          tl.fromTo(s3kb, { scale: 1.0 }, { scale: 1.10, duration: 0.6, ease: "power1.inOut" }, 1.6);
+          tl.fromTo(P("s3sh"), { y: 0 }, { y: 5, duration: 0.2, ease: "sine.inOut", yoyo: true, repeat: 1 }, 1.62);
+
+          // ---- S03b 2.20 to 3.371: Papa melts at the gate ("garmi" 2.597), shoves it
+          cut("s4", 2.2);
+          hide("hazew", 2.2);
+          const s4kb = P("s4kb");
+          gsap.set(s4kb, { transformOrigin: "540px 840px" });
+          tl.fromTo(s4kb, { scale: 1.02 }, { scale: 1.07, duration: 1.0, ease: "none", immediateRender: false }, 2.2);
+          // chips stay top-left over the house wall (redrawn p40 keeps Papa in the middle band)
+          tl.fromTo(bigin, { scale: 1.12 }, { scale: 1.0, duration: 0.2, ease: "back.out(2.5)", immediateRender: false }, 2.2);
+          tl.fromTo(P("flare"), { opacity: 0, scale: 0.7 }, { opacity: 0.9, scale: 1.1, duration: 0.18, ease: "power2.out", immediateRender: false }, 2.2);
+          tl.to(P("flare"), { opacity: 0.45, scale: 1.0, duration: 0.2, ease: "sine.inOut" }, 2.38);
+          tl.to(P("flare"), { opacity: 0.95, scale: 1.15, duration: 0.12, ease: "power2.out" }, 2.48);
+          tl.to(P("flare"), { opacity: 0.5, scale: 1.0, duration: 0.4, ease: "sine.inOut" }, 2.6);
+          const sw1 = doodle(s4kb, "sw1", "sweat", 612, 758, 38, 12);
+          const sw2 = doodle(s4kb, "sw2", "sweat", 450, 790, 36, -14);
+          draw(tl, sw1, 2.26, 0.14, 0.03);
+          draw(tl, sw2, 2.36, 0.14, 0.03);
+          tl.to(sw1.svg, { y: 50, duration: 0.7, ease: "power1.in" }, 2.4);
+          tl.to(sw2.svg, { y: 45, duration: 0.65, ease: "power1.in" }, 2.5);
+          // the shove at 3.25: 6 px lurch forward, cut on action into the door bang at 3.371
+          tl.to(s4kb, { scale: 1.09, x: -6, y: 4, duration: 0.07, ease: "power2.out" }, 3.25);
+          tl.to(s4kb, { scale: 1.085, x: -4, duration: 0.04, ease: "power1.out" }, 3.32);
+
+          if (tl.duration() > DUR) console.warn(SID + " timeline too long", tl.duration());
+          window.__timelines[SID] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

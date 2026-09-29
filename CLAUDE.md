@@ -19,8 +19,8 @@ brand) is not this brand.
   independent critic agent (given this repo's rules as the rubric) instead of asking him. Ask
   only for side effects: spending money, downloading big things, posting, logging in.
 - **Brief answers.** Answer what was asked, lead with it, no recap of the project.
-- **He reviews the finished video only**, not partial samples. Script approved, then straight to
-  a rendered, reviewed MP4.
+- **He approves three things:** the script (text), the complete audio, then the finished MP4.
+  Never partial samples. The audio is final before any video work starts.
 - **Everything moves.** A still frame under narration is the failure he named on video one.
 - **Lean default context.** This file and `STATE.md` say only what is used now. Research goes in
   `docs/research/` and is read on demand.
@@ -35,9 +35,21 @@ brand) is not this brand.
 - **No third-party websites or apps filmed** without consent. Rebuild UI as our own animation.
 - **No em-dashes** anywhere: script, caption, on-screen text.
 - **Plain spoken Hindi** (and Hinglish stickers) a non-technical viewer follows.
-- Free and open-source tools only. Exceptions (Sourabh's call): the voice is ElevenLabs (Starter
-  plan), and the art and AI runs use ChatGPT in his Chrome (his account).
-- One batched commit at the end of a session.
+- Free and open-source tools only. Exceptions (Sourabh's call): the voices are ElevenLabs (Starter
+  plan, voices ONLY, never sound effects or music), and the art and AI runs use ChatGPT in his
+  Chrome (his account).
+
+## Git: one branch per reel
+
+- Every new reel starts on its own branch from `main`: `git switch -c reel/NN-slug` (reel two was
+  `reel/02-ac-16`). All work for that reel (script, voice, art, scenes, skill and doc
+  improvements) is committed there.
+- One batched commit at the end of each session, on the reel's branch.
+- When the reel is posted and the session's learnings are written into the skill and docs, merge
+  the branch into `main` (fast-forward) and keep the branch name as the record of that reel.
+- Git is the archive: delete superseded files (old takes, drafts, rejected art) instead of
+  keeping copies around. Git keeps each reel's sources (script, run, grids and sheets, voice
+  take, sounds, music, scenes); derived images and renders stay local (see `.gitignore`).
 
 ## Where to look
 
@@ -48,5 +60,6 @@ brand) is not this brand.
 | `.claude/skills/reel/SKILL.md` | Making any reel: phases, gates, commands |
 | `docs/PIPELINE.md` | Changing the build scripts |
 | `campaigns/<name>/README.md` | Working on that campaign |
-| `brand/voice/README.md` | The narration voice (Chinku on ElevenLabs v3, Hindi) |
-| `brand/characters/README.md` | The two cartoon characters and how to draw new scenes |
+| `brand/voice/README.md` | The cast: each character's fixed voice (ElevenLabs), `cast.json` |
+| `brand/characters/README.md` | Papa, Mummy, Beta and the home: sheets and the art chat |
+| `docs/ideas.md` | Picking the next reel or campaign |

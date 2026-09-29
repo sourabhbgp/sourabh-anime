@@ -1,0 +1,63 @@
+# Script rules (Sourabh's feedback, collected from reels one and two)
+
+Read before writing or approving any script. Every rule here came from something he had to
+correct once; he should never have to say it again.
+
+## Process
+
+1. **The script is the most important part.** Spend real time on it: research
+   (`docs/research/comedy-scripts.md`, `hindi-reel-scripts.md`, `hooks-and-length.md`), write
+   several different concepts, have independent critics score them, then refine one.
+2. **Show Sourabh the script (romanized, in chat) before any voice is recorded.** He approves
+   words; he often has his own plot. When he gives a plot, write HIS plot well, do not replace it.
+3. **Never copy his words verbatim when he gives a direction** ("do not copy me, I just gave you
+   direction"): turn his idea into better, natural lines of your own.
+4. Hindi is written by subagents into files, never printed in the terminal (Devanagari garbles
+   it). Show him romanized text.
+
+## Story
+
+- A real family moment first: a hot, sweaty problem, a fight, a person trapped in the middle.
+  The character who uses AI must have a NATURAL reason to (reel two: Beta holds the remote,
+  both parents shout at him, he asks ChatGPT to save himself).
+- **Every twist needs a planted reason.** Reel two's "bill tum bharoge" read as random to
+  reviewers until the bill showed "Beta ka room: 16°C, raat bhar" earlier.
+- **Never reuse a line, joke or beat from an earlier reel** (reel two's first draft had "ab phone
+  sikhayega AC chalana", a copy of reel one's "phone sikhayega khana banana"). Keep a
+  do-not-repeat list in `docs/research/comedy-scripts.md` and check it.
+- **Explain the fact so a normal person gets it: the reason AND the benefit**, in everyday
+  words, no jargon (no "compressor", "capacity"). Reel two: "zyada der chalta hai" confused him;
+  the fix: "Chaubees pe kamra thanda hote hi AC aaram kar leta hai. Par solah pe, AC kamre ko
+  solah tak laane ki koshish mein chalta hi rehta hai, aur bill badhta hi rehta hai." If the
+  clearer line says more than the AI run said, ask ChatGPT a real follow-up in the same chat and
+  base the line on that answer (everything the AI "says" is real).
+- Put the silent beats in the script too: pauses, a character looking left and right, a
+  reaction with no words (`# HOLD n` lines, `# SEE:` notes).
+
+## Language (plain spoken Hindi a non-technical viewer follows)
+
+- **"Tum", never "tu"**, with the verbs to match ("Tum remote do", "Tum mat dena", "bill tum
+  bharoge").
+- Commands to elders or in a family: "AC **chalao**", not "AC chala".
+- Numbers as Hindi words in Devanagari in the voice script (solah, chaubees) so the voice says
+  them right; Latin digits on screen.
+- English words people really say stay in Latin letters: AC, bill, remote, ChatGPT, video,
+  comment, follow.
+- A word the voice keeps mispronouncing gets a clearer word, not a fight: "bijli bach sakti hai"
+  was heard as "badh sakti hai" (the opposite), so it became "bijli ki bachat".
+- No em-dashes or en-dashes anywhere. No real names, numbers, addresses, money or health data
+  (a clearly fictional prop amount like "₹ 4,860" on a cartoon bill is fine, listed in facts.md).
+
+## Length and pace
+
+- Dialogue comedy lands at about 2 words per second. Short lines, one idea each.
+- Angry lines are fast; calm and explaining lines slower (the pace tag sets playback speed:
+  fast 1.0, normal 0.95, slow 0.92, see `scripts/split_take.py`). Too slow is as bad as too fast.
+- Pauses go AFTER a punchline (0.6 to 1.2 s), never before it.
+
+## Ending (standing rule)
+
+- Characters end on the punchline. **The NARRATOR always speaks the closing ask**: a named share
+  ask ("ye video solah wale dost ko bhejo"), one open comment question tied to the story
+  ("Aapke ghar remote kiske paas rehta hai?"), then follow. Never "comment a word or number"
+  (Instagram demotes it). Hold the end card about 1 s after the last word so "Follow" reads.

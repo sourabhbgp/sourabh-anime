@@ -1,0 +1,209 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: 'Baloo 2'; font-weight: 800; font-style: normal; src: url('assets/fonts/baloo2-latin-800.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+        [id="09-aaram-root"] { position: absolute; inset: 0; overflow: hidden; }
+        .stage { position: absolute; inset: 0; overflow: hidden; font-family: 'Baloo 2', sans-serif; font-weight: 800; }
+        .shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 50% 40%; }
+        .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 0 0; }
+        .cam img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+        .ov { position: absolute; overflow: visible; }
+        .fill { position: absolute; inset: 0; pointer-events: none; }
+        .cool-mul { background: rgb(150, 196, 255); mix-blend-mode: multiply; opacity: 0; }
+        .wash { background: radial-gradient(closest-side, rgba(120, 205, 255, .75), rgba(120, 205, 255, .35) 55%, rgba(120, 205, 255, 0)); mix-blend-mode: screen; }
+
+        /* our AC face (4 states in one svg) */
+        .face .ln { fill: none; stroke: #1B1206; stroke-width: 10; stroke-linecap: round; stroke-linejoin: round; }
+        .face .ew { fill: #FFFFFF; stroke: #1B1206; stroke-width: 8; }
+        .face .pu { fill: #1B1206; }
+        .face .sh { fill: #FFFFFF; }
+        .face .bl { fill: #FF8FA3; opacity: .75; }
+
+        /* our display plate */
+        .disp { position: absolute; border-radius: 16px; background: #0B1822; border: 5px solid #1B1206; display: flex; align-items: center; justify-content: center; box-shadow: inset 0 0 0 3px rgba(255,255,255,.08); }
+        .disp .dg { color: #9AF0FF; line-height: 1; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; text-shadow: 0 0 14px rgba(120,225,255,.95), 0 0 30px rgba(120,225,255,.6); padding-top: .08em; }
+
+        .wind { filter: drop-shadow(0 0 5px rgba(60,160,255,.95)); }
+        .wind path { fill: none; stroke: #DDF7FF; stroke-linecap: round; }
+        .zz { position: absolute; color: #FFFFFF; -webkit-text-stroke: 12px #1B1206; paint-order: stroke fill; line-height: 1; opacity: 0; text-shadow: 0 6px 0 rgba(27,18,6,.85); }
+      </style>
+
+      <div id="09-aaram-root" data-composition-id="09-aaram" data-width="1080" data-height="1920">
+        <div class="stage">
+
+          <!-- ============ S24: p26 living-room wide, the 24 AC cools the room ============ -->
+          <div class="shot" id="09-aaram-shA">
+            <div class="cam" id="09-aaram-camA">
+              <img src="assets/img/p26.png" alt="" />
+              <div class="fill cool-mul" id="09-aaram-coolA"></div>
+              <div class="ov wash" id="09-aaram-wash" style="left:-140px; top:250px; width:1410px; height:1150px; opacity:0"></div>
+
+              <!-- fan: our spin arcs around the drawn hub -->
+              <svg class="ov" id="09-aaram-fan" style="left:0; top:0; width:1080px; height:600px" viewBox="0 0 1080 600">
+                <ellipse id="09-aaram-fan1" cx="578" cy="262" rx="330" ry="62" pathLength="1" style="fill:none; stroke:rgba(255,255,255,.75); stroke-width:7; stroke-linecap:round; stroke-dasharray:.14 .19" />
+                <ellipse id="09-aaram-fan2" cx="578" cy="262" rx="260" ry="46" pathLength="1" style="fill:none; stroke:rgba(255,255,255,.55); stroke-width:5; stroke-linecap:round; stroke-dasharray:.1 .23" />
+              </svg>
+
+              <!-- wall clock: our hands at 2:00 -->
+              <svg class="ov" style="left:157px; top:621px; width:120px; height:120px" viewBox="-60 -60 120 120">
+                <line x1="0" y1="0" x2="0" y2="-30" stroke="#1B1206" stroke-width="7" stroke-linecap="round" transform="rotate(60)" />
+                <line x1="0" y1="0" x2="0" y2="-46" stroke="#1B1206" stroke-width="5" stroke-linecap="round" />
+                <g id="09-aaram-sec"><line x1="0" y1="8" x2="0" y2="-48" stroke="#D8262B" stroke-width="2.5" stroke-linecap="round" /></g>
+                <circle cx="0" cy="0" r="5" fill="#1B1206" />
+              </svg>
+
+              <!-- cool wind lines out of the vent -->
+              <svg class="ov wind" id="09-aaram-windA" style="left:0; top:0; width:1080px; height:1200px" viewBox="0 0 1080 1200">
+                <path pathLength="1" style="stroke-width:12" d="M420 600 C 390 660, 330 690, 300 760 S 290 860, 250 900" />
+                <path pathLength="1" style="stroke-width:12" d="M500 602 C 490 680, 450 720, 450 790 S 470 880, 440 930" />
+                <path pathLength="1" style="stroke-width:12" d="M600 602 C 610 680, 650 720, 650 790 S 630 880, 660 930" />
+                <path pathLength="1" style="stroke-width:12" d="M700 600 C 730 660, 790 690, 820 760 S 830 860, 870 900" />
+              </svg>
+
+              <!-- our AC face (working, eyes open) and display on the drawn AC -->
+              <svg class="ov face" id="09-aaram-faceA" style="left:385px; top:462px; width:226px; height:87px" viewBox="0 0 440 170">
+                <g><ellipse cx="110" cy="72" rx="36" ry="42" class="ew" /><circle cx="118" cy="80" r="17" class="pu" /><circle cx="124" cy="72" r="6" class="sh" /></g>
+                <g><ellipse cx="330" cy="72" rx="36" ry="42" class="ew" /><circle cx="338" cy="80" r="17" class="pu" /><circle cx="344" cy="72" r="6" class="sh" /></g>
+                <path class="ln" d="M170 128 Q220 164 270 128" />
+              </svg>
+              <div class="disp" id="09-aaram-dispA" style="left:662px; top:466px; width:116px; height:74px; border-width:4px; border-radius:12px"><span class="dg" style="font-size:58px">24</span></div>
+            </div>
+          </div>
+
+          <!-- ============ S25: p27 AC close, cool; the AC closes its eyes and rests ============ -->
+          <div class="shot" id="09-aaram-shB">
+            <div class="cam" id="09-aaram-camB">
+              <img src="assets/img/p27.png" alt="" />
+              <div class="fill cool-mul" id="09-aaram-coolB" style="opacity:.8"></div>
+              <div class="ov wash" style="left:-200px; top:420px; width:1480px; height:900px; opacity:.55"></div>
+
+              <svg class="ov wind" id="09-aaram-windB" style="left:0; top:0; width:1080px; height:1500px" viewBox="0 0 1080 1500">
+                <path pathLength="1" style="stroke-width:14" d="M230 860 C 190 940, 120 980, 110 1070 S 150 1190, 100 1260" />
+                <path pathLength="1" style="stroke-width:14" d="M420 862 C 410 950, 360 1000, 370 1090 S 420 1200, 380 1280" />
+                <path pathLength="1" style="stroke-width:14" d="M640 862 C 650 950, 700 1000, 690 1090 S 640 1200, 680 1280" />
+                <path pathLength="1" style="stroke-width:14" d="M840 860 C 870 940, 920 990, 900 1070 S 850 1190, 890 1260" />
+              </svg>
+
+              <svg class="ov face" id="09-aaram-faceB" style="left:150px; top:540px; width:470px; height:182px" viewBox="0 0 440 170">
+                <g id="09-aaram-work">
+                  <g id="09-aaram-eL"><ellipse cx="110" cy="72" rx="36" ry="42" class="ew" /><circle cx="118" cy="80" r="17" class="pu" /><circle cx="124" cy="72" r="6" class="sh" /></g>
+                  <g id="09-aaram-eR"><ellipse cx="330" cy="72" rx="36" ry="42" class="ew" /><circle cx="338" cy="80" r="17" class="pu" /><circle cx="344" cy="72" r="6" class="sh" /></g>
+                  <path class="ln" id="09-aaram-mW" d="M170 128 Q220 164 270 128" />
+                </g>
+                <g id="09-aaram-rest">
+                  <path class="ln rl" pathLength="1" d="M74 76 Q110 110 146 76" />
+                  <path class="ln rl" pathLength="1" d="M294 76 Q330 110 366 76" />
+                  <ellipse id="09-aaram-bl1" cx="58" cy="124" rx="28" ry="15" class="bl" />
+                  <ellipse id="09-aaram-bl2" cx="382" cy="124" rx="28" ry="15" class="bl" />
+                  <path class="ln" d="M182 132 Q220 160 258 132" />
+                </g>
+              </svg>
+              <div class="disp" id="09-aaram-dispB" style="left:690px; top:556px; width:236px; height:140px"><span class="dg" id="09-aaram-dgB" style="font-size:112px">24</span></div>
+            </div>
+          </div>
+
+          <!-- ============ S25b: p30 Mummy calm satisfied nod ============ -->
+          <div class="shot" id="09-aaram-shM">
+            <div class="cam" id="09-aaram-camM"><img src="assets/img/p30.png" alt="" /></div>
+          </div>
+
+          <!-- zzz: screen space, float up the wall above the resting AC -->
+          <div id="09-aaram-zw" style="position:absolute; inset:0">
+          <div class="zz" id="09-aaram-z1" style="left:600px; top:400px; font-size:90px">z</div>
+          <div class="zz" id="09-aaram-z2" style="left:680px; top:350px; font-size:116px">z</div>
+          <div class="zz" id="09-aaram-z3" style="left:770px; top:300px; font-size:148px">Z</div>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const ID = "09-aaram";
+          const P = (n) => document.querySelector('[id="' + ID + '-' + n + '"]');
+          const tl = gsap.timeline({ paused: true });
+          const DUR = 4.175, CUT = 2.205;
+          const cam = function (s, px, py, cx, cy) {
+            const cl = (v, lo) => Math.min(0, Math.max(lo, v));
+            return { scale: s, x: cl(cx - s * px, 1080 - 1080 * s), y: cl(cy - s * py, 1920 - 1920 * s) };
+          };
+          const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+
+          // visibility of the two shots
+          set0(P("shA"), { autoAlpha: 1 });
+          set0(P("shB"), { autoAlpha: 0 });
+          tl.set(P("shA"), { autoAlpha: 0 }, CUT);
+          tl.set(P("shB"), { autoAlpha: 1 }, CUT);
+          const MUM = 3.35;
+          set0(P("shM"), { autoAlpha: 0 });
+          tl.set(P("shB"), { autoAlpha: 0 }, MUM);
+          tl.set(P("shM"), { autoAlpha: 1 }, MUM);
+          set0(P("zw"), { autoAlpha: 1 });
+          tl.set(P("zw"), { autoAlpha: 0 }, MUM);
+          // Mummy: calm satisfied nod (two nods), micro push
+          tl.fromTo(P("camM"), cam(1.04, 700, 700, 620, 700), Object.assign({ duration: DUR - MUM, ease: "sine.out" }, cam(1.09, 700, 700, 620, 700)), MUM);
+          tl.fromTo(P("shM"), { y: 0, rotation: 0 }, { y: 14, rotation: 0, duration: 0.13, ease: "sine.inOut", yoyo: true, repeat: 3, immediateRender: false }, MUM + 0.12);
+
+          // ---------- S24 (0 to 2.205) ----------
+          // slow push toward the AC 1.00 to 1.08
+          tl.fromTo(P("camA"), cam(1.0, 566, 700, 566, 700), Object.assign({ duration: CUT, ease: "sine.inOut" }, cam(1.08, 566, 640, 566, 640)), 0);
+          // fan arcs turn (dash flows round the ellipse)
+          tl.fromTo(P("fan1"), { strokeDashoffset: 0 }, { strokeDashoffset: -2.4, duration: CUT, ease: "none" }, 0);
+          tl.fromTo(P("fan2"), { strokeDashoffset: 0.2 }, { strokeDashoffset: -1.9, duration: CUT, ease: "none" }, 0);
+          // clock second hand ticks
+          set0(P("sec"), { rotation: 0, svgOrigin: "0 0" });
+          [0.35, 1.35].forEach((t, i) => tl.to(P("sec"), { rotation: 6 * (i + 1), duration: 0.12, ease: "back.out(3)", svgOrigin: "0 0" }, t));
+          // cool wind out of the vent: draw on, then flow
+          const wA = document.querySelectorAll('[id="09-aaram-windA"] path');
+          tl.fromTo(wA, { strokeDasharray: "0.26 0.08", strokeDashoffset: 1, opacity: 0 }, { strokeDashoffset: -0.6, opacity: 1, duration: CUT, ease: "none", stagger: 0.05 }, 0);
+          // cool blue wash spreads from the AC, peaks at 1.02 (before "thanda" 1.16)
+          tl.fromTo(P("wash"), { opacity: 0, scale: 0.25, transformOrigin: "50% 26%" }, { opacity: 0.95, scale: 1.05, duration: 0.95, ease: "power2.out" }, 0.07);
+          tl.to(P("wash"), { opacity: 0.6, scale: 1.12, duration: 1.1, ease: "sine.inOut" }, 1.05);
+          tl.fromTo(P("coolA"), { opacity: 0 }, { opacity: 0.6, duration: 0.95, ease: "power2.out" }, 0.07);
+          tl.to(P("coolA"), { opacity: 0.5, duration: 1.1, ease: "sine.inOut" }, 1.05);
+          // AC face works: tiny bob; display glows
+          tl.fromTo(P("faceA"), { y: 0 }, { y: -3, duration: 0.25, ease: "sine.inOut", yoyo: true, repeat: 7 }, 0.05);
+          tl.fromTo(P("dispA"), { scale: 1 }, { scale: 1.06, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 1 }, 0.1);
+
+          // ---------- S25 (2.205 to 4.175) ----------
+          tl.fromTo(P("camB"), cam(1.03, 540, 700, 540, 700), Object.assign({ duration: DUR - CUT, ease: "sine.out" }, cam(1.07, 540, 690, 540, 690)), CUT);
+          tl.fromTo(P("shB"), { scale: 1 }, { scale: 1.01, duration: 0.95, ease: "sine.inOut", yoyo: true, repeat: 1 }, CUT);
+          // wind strong at first, then eases to a gentle breath as the AC rests
+          const wB = document.querySelectorAll('[id="09-aaram-windB"] path');
+          tl.fromTo(wB, { strokeDasharray: "0.26 0.08", strokeDashoffset: 0.5, opacity: 1 }, { strokeDashoffset: -1.1, duration: DUR - CUT, ease: "power1.out", stagger: 0.03 }, CUT);
+          tl.to(wB, { opacity: 0.28, duration: 0.8, ease: "power2.inOut" }, 2.55);
+          // eyes close into a resting smile, done at 2.50 (before "aaram" 2.63)
+          set0(P("work"), { autoAlpha: 1 });
+          set0(P("rest"), { autoAlpha: 0 });
+          set0([P("eL"), P("eR")], { scaleY: 1, transformOrigin: "50% 50%" });
+          tl.to([P("eL"), P("eR")], { scaleY: 0.06, duration: 0.2, ease: "power2.in" }, 2.26);
+          tl.to(P("mW"), { opacity: 0, duration: 0.12 }, 2.34);
+          tl.set(P("work"), { autoAlpha: 0 }, 2.46);
+          tl.set(P("rest"), { autoAlpha: 1 }, 2.46);
+          tl.fromTo(document.querySelectorAll('[id="09-aaram-rest"] .rl'), { strokeDasharray: 1, strokeDashoffset: 0.6 }, { strokeDashoffset: 0, duration: 0.14, ease: "power2.out" }, 2.46);
+          tl.fromTo([P("bl1"), P("bl2")], { opacity: 0, scale: 0.4, transformOrigin: "50% 50%" }, { opacity: 0.75, scale: 1, duration: 0.3, ease: "back.out(2)" }, 2.5);
+          tl.fromTo(P("faceB"), { y: 0 }, { y: 6, duration: 0.8, ease: "sine.inOut", yoyo: true, repeat: 1 }, 2.5);
+          // display dims to a calm glow once resting
+          tl.to(P("dgB"), { opacity: 0.72, duration: 0.6, ease: "sine.inOut" }, 2.6);
+          // zzz float up, staggered, two waves
+          const zf = (el, t, dx, dy) => {
+            tl.fromTo(el, { opacity: 0, x: 0, y: 40, scale: 0.5, rotation: -10 }, { opacity: 1, y: 0, scale: 1, rotation: 0, duration: 0.3, ease: "back.out(2)" }, t);
+            tl.to(el, { x: dx, y: dy, rotation: 8, duration: 0.85, ease: "sine.inOut" }, t + 0.3);
+            tl.to(el, { opacity: 0, duration: 0.2, ease: "power2.in" }, t + 0.95);
+          };
+          zf(P("z1"), 2.6, 30, -70);
+          zf(P("z2"), 2.76, 30, -80);
+          zf(P("z3"), 2.92, 20, -90);
+
+          window.__timelines[ID] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

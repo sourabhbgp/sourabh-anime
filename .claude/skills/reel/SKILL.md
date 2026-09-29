@@ -1,125 +1,163 @@
 ---
 name: reel
-description: Use when making an Instagram reel end to end, or changing, re-voicing or re-rendering one. The proven path is a Hindi cartoon story reel (Mummy and Beta) about an everyday AI use: a real AI run, ChatGPT-image art in 2x2 grids, the Chinku ElevenLabs voice split into beats, parallel HyperFrames scene agents, Hinglish stickers (no subtitles), the sound mix, fresh-eyes reviews, the 9:16 render with a safe-zone check, and staging the post on his phone.
+description: Use when making an Instagram reel end to end, or changing, re-voicing or re-rendering one. The proven path is a Hindi cartoon family story (Papa, Mummy, Beta, deep narrator) about an everyday AI use: script approved by Sourabh, a real ChatGPT run, each character in their own ElevenLabs voice (one dialogue take split into beats), a researched storyboard, ChatGPT-image art in 2x2 grids (characters at most half the frame), free sounds and CC BY music, parallel HyperFrames scene agents, fresh-eyes reviews, the safe-zone gate, a designed cover, a short caption, and staging the post in Chrome.
 ---
 
-# Reel, version one
+# Reel, version two
 
-Proven on reel one, `projects/everyday-ai-fridge-dinner-hi/` (2026-09-28, Sourabh satisfied,
-final review 7/10, postable). Copy its structure. Improve this file after every reel.
+Proven on reel two, `projects/everyday-ai-ac-16-hi/` ("AC solah pe", posted 2026-09-29, final
+pre-publish review 8/10). Copy its structure. Improve this file after every reel.
 
 ## Non-negotiables
 
-- **Everything shown is real.** A prompt on screen went into a real AI tool; the answer shown is
-  what it returned (shortened fine, invented never). Save the run in `media/runs/`, list it in
-  `facts.md`. If the reel says "bol ke poocha", ask by voice in the run, or say typed.
-- **Nothing private on screen.** Characters are generic (no real likeness).
-- **No third-party app filmed.** Rebuild the chat as our own light, plain chat UI, "ChatGPT" as
-  plain text, no logo.
-- No em-dashes anywhere (voice, stickers, chat text, caption). Plain Hindi a non-technical
-  viewer follows.
-- **Sourabh judges the finished reel only.** Decide routine things yourself; he asked Claude to
-  make the art and do the AI run itself, in his Chrome.
-- Free tools, except ElevenLabs (his paid Starter plan) and ChatGPT (his account). One batched
-  commit per session. Posting is always Sourabh's action.
+- **Everything shown is real.** Every prompt and AI answer (on screen or said by the narrator as
+  the AI's answer) comes from a real ChatGPT run, saved in `media/runs/`, listed in `facts.md`.
+  Shortened is fine, invented never. Need a clearer explanation? Ask a real follow-up in the
+  same chat.
+- **Nothing private on screen.** Generic characters. Fictional prop amounts only.
+- **No third-party app filmed.** The chat is our own light UI, "ChatGPT" as plain text, no logo.
+- No em-dashes. Plain spoken Hindi. Rules for every script: `references/script-rules.md`.
+- **ElevenLabs is for voices only** (limited credits). Sounds and music come from free sources.
+  ChatGPT (his Chrome, his account) makes the art and the AI run.
+- **Posting is always Sourabh's action.** Stage everything, stop at Share.
+- **Git: one branch per reel** (`reel/NN-slug`, see CLAUDE.md), one batched commit per session.
 
-## The path
+## The path and its gates
 
 ```
-0 scaffold  .claude/skills/reel/scripts/new_reel.sh <campaign>-<slug>
-1 idea      one everyday problem a Hindi family has, one AI result          gate: advisor agrees
-2 real run  in ChatGPT (his Chrome), save prompt + answer + screenshot      gate: on-screen text has a run
-3 script    Hindi, 85 to 95 words, 35 to 40 s, "[mood, pace] text" lines   gate: one critic round
-4 voice     eleven_take.py -> split_take.py -> timing.json                   gate: per-line Hindi match
-5 art       character sheet chat -> 2x2 grids -> crop_grid.py              gate: ~2 images per line
-6 scenes    make_specs.py, 4 parallel agents (3 to 4 beats each)            gate: each snapshotted
-7 sound     collect_sfx, build_mix, build_video, lint                       gate: 0 errors
-8 render    draft -> fresh-eyes review -> fixes -> final -> pre-publish     gate: "postable", aim 8/10
-                                                                             gate: safe-zone sheet clean
-9 post      AirDrop to phone -> iPhone Mirroring -> stage in the app        Sourabh taps Share
+0 branch     git switch -c reel/NN-slug; .claude/skills/reel/scripts/new_reel.sh <campaign>-<slug>
+1 idea       docs/ideas.md; funny first, one fact (followers-first phase)       gate: advisor agrees
+2 real run   ChatGPT in his Chrome; save prompt, answer, screenshot              gate: every AI line has a run
+3 script     research, several concepts, critics, refine                         gate: SOURABH APPROVES the text
+4 voice      eleven_dialogue.py -> split_take.py -> timing.json                  gate: judge agent + edges quiet
+             complete audio on a listening page                                   gate: SOURABH APPROVES the audio
+5 storyboard director agent + critic (shots, silent beats, sound, safe zones)   gate: critic 8/10
+6 art        sheets -> 2x2 grids -> crop -> upscale_art.sh                        gate: contact sheet checked
+7 sound      free SFX (Commons CC0/PD, Kenney CC0, synthesized) + MacLeod music
+8 scenes     make_specs.py, 4 parallel scene agents                               gate: each snapshotted, lint 0
+9 render     draft -> fresh reviewer -> fixes (x2 to 3) -> pre-publish -> final  gate: postable, aim 8/10
+                                                                                  gate: safe-zone sheet clean
+10 cover     designed cover (see below)
+11 caption   publish.md (docs/research/captions.md)
+12 post      Chrome, instagram.com; stop at Share; pinned credit comment after
 ```
-Then `cover/cover.png` (a strong early frame) and `publish.md` (Hinglish caption, 5 hashtags,
-music credit, review trail).
+**Audio is final before any video work starts.** Sourabh reviews the script (text), the audio
+(listening page) and then only the finished MP4.
 
-### 1 to 3. Idea, run, script
-- Tell it as a family moment (Mummy asks, Beta dodges, jugaad, Mummy's punchline), funny, never
-  formal. `docs/research/hooks-and-length.md` and `docs/research/hindi-reel-scripts.md`.
-- **Structure that reviewers rewarded:** frame one is the problem, face-close, with the question
-  as a sticker; the payoff flashed by 1 s; the AI named by 8 to 10 s; the how-to step slow enough
-  to copy (tap "+", Photos or Camera, send); a character reaction every ~2 s through the chat;
-  the punchline sticker; share line that loops back to the hook; follow line last.
-- The voice reads the prompt exactly as the chat shows it.
-- Hindi is written by subagents into files, never printed in the main thread (it garbles his
-  terminal). Ask them to reply romanized.
+### 2 and 3. Run and script
+- Read `references/script-rules.md` first, every time.
+- Line format: `[SPEAKER, mood, pace] text` (SPEAKER = a key of `brand/voice/cast.json`),
+  plus `# SEE:` visual notes, `# HOLD n` (silence after a line) and `# LEAD n` (silence before
+  the first line, for an establishing shot). Keep `script-roman.txt` in step with `script-hi.txt`.
+- Script concepts as a small workflow: three writers with different comedy engines, two critics,
+  merge. Critics use CLAUDE.md, `script-rules.md` and the comedy research as the rubric.
 
-### 4. Voice (Chinku, ElevenLabs v3)
+### 4. Voice (cast in `brand/voice/cast.json`)
 ```bash
-python3 scripts/eleven_take.py projects/<reel>/script-hi.txt projects/<reel>/media/voice/take.mp3
+python3 scripts/eleven_dialogue.py projects/<reel>/script-hi.txt projects/<reel>/media/voice/take.mp3
 .venv-voice/bin/python scripts/split_take.py projects/<reel> projects/<reel>/media/voice/take.mp3 \
-    projects/<reel>/script-hi.txt 01-hook 02-... (one beat id per script line)
+    projects/<reel>/script-hi.txt 01-x 02-y ...   # one beat id per spoken line
 ```
-About 600 to 700 credits a take (Starter: 38,758 a month). Lines under 0.8 match: have a
-subagent romanize what Whisper heard; Latin "ChatGPT" and the flapped "jugaad" score low but are fine.
+- One Text to Dialogue request for the whole scene (natural hand-offs), stability from
+  `cast.json` (`0.0`, creative, for expression). About 600 credits a take.
+- `split_take.py` transcribes in short chunks (Whisper drops stretches of long files), cuts in
+  the middle of real pauses, fades edges, applies HOLD/LEAD and the pace tempo.
+- **Gate: a judge agent** reads `heard.txt` (script vs what Whisper heard per beat, romanized) and
+  checks every beat starts and ends in silence. Digits and English words scoring low are fine;
+  a key word misheard in two takes is real.
+- **Fix single lines, not the take:** regenerate that line 2 to 4 times alone, keep one Whisper
+  confirms, splice it into `take.mp3` at the pause (ffmpeg), re-split. A line that ENDS a request
+  gets its last word cut off: add a throwaway guard line from another voice after it and cut
+  that off at the pause.
+- Give him the COMPLETE audio (all beats joined) on a local listening page, never a sample.
 
-### 5. Art (ChatGPT image, Sourabh's Chrome)
-- Reuse `brand/characters/` (sheet, prompt, and the art chat link). Keep asking in that chat.
-- Ask for "a clean 2x2 grid of four EQUAL vertical 9:16 panels, thin straight white gutters, no
-  text, main action in the top two-thirds", four scenes per message. Cartoon only, props too.
-- Save: in the chat page, `fetch(img.src)` to a blob, `<a download>` into ~/Downloads, then move
-  into `media/art/`. Chrome must allow chatgpt.com multiple downloads (done once).
-- `.venv-parler/bin/python scripts/crop_grid.py media/art/gridN.png media/art s05 s06 s07 s08`,
-  then copy the panels into `video/assets/img/`.
+### 5. Storyboard
+- A director agent writes `storyboard.md` from `docs/research/filmmaking-shorts.md`: every shot
+  with time, background, shot size, expression, camera move, sticker, SFX and music cue; silent
+  beats (establishing heat, a "trapped" look left and right, a frozen reaction); the ART LIST in
+  grids of four; the SOUND LIST. Then a critic applies fixes (buildable from still panels?).
+- Silent beats become `# HOLD` / `# LEAD` lines and a re-split: no re-recording.
 
-### 6. Scenes
-- `python3 scripts/make_specs.py projects/<reel>` writes each beat's duration and word times.
-- Four agents in one message (`references/scene-agent-brief.md`): story open, idea + photo, the
-  whole chat sequence, the ending. Give each the romanized voice lines, the image list with what
-  each shows, the real run (`video/assets/data/run.json`) and the look: full-bleed Ken Burns, hard
-  cuts every 1 to 2 s, punch-ins, comic shake, drawn SVG doodles, Hinglish stickers in Baloo 2 800.
-- Agents are resumable with SendMessage: send review fixes and new specs to the same agent.
-- Chat look: copy the light chat from reel one's `05-jugaad.html` / `08-prompt.html` (panel 738x954
-  at 1.3x, y 240 to 1480, text 52 px+, plain numbered answer, highlighter swipes, no cards).
+### 6. Art (ChatGPT image, the art chat in `brand/characters/README.md`)
+- **Characters fill at most about half the frame; the room, house or street always shows.**
+  Medium or wide shots only, no face-filling close-ups. Push-ins on character shots at or
+  under about 1.1x.
+- **Faces match the recorded voice at the same intensity** (mildly annoyed = raised eyebrow,
+  tight lips; only a shouted line gets a shouting face).
+- **Continuity:** the AC is OFF (warm light) until it is switched to 24, then ON (cool blue). Say
+  it in every prompt.
+- Sheets first (a new character, the location sheet), then "a clean 2x2 grid of four EQUAL
+  vertical 9:16 panels, thin white gutters, no text or numbers anywhere, faces in the middle
+  band". Clocks, displays and bills blank: we draw numbers as overlays.
+- Save: `fetch(img.src)` in the page, `<a download>`, move from ~/Downloads. Crop with
+  `.venv-parler/bin/python scripts/crop_grid.py`, then **`scripts/upscale_art.sh`** (panels come
+  out ~464 px wide; Real-ESRGAN makes them sharp at 1440). Keep an `ART-MAP.md` (which grid slot
+  is which panel) so `video/assets/img/` can be rebuilt.
+- Check all panels on one contact sheet before scenes.
 
-### 7 and 8. Sound, render, review
+### 7. Sound and music
+- SFX from Wikimedia Commons (CC0 / public domain / CC BY only, generic User-Agent, no personal
+  email), Kenney CC0 packs, or synthesized (numpy/ffmpeg). Never sites whose robots.txt forbids
+  audio downloads (BigSoundBank). Files in `media/sfx/` with `CREDITS.md`; `build_mix.py` looks
+  there before the shared library.
+- Music: Kevin MacLeod (incompetech, CC BY 4.0). A lively track for the fight, a lighter one for
+  the release, joined with a 0.6 s crossfade into ONE file of exactly the reel's length (rebuild
+  it whenever the length changes, or the mixer loops it).
+
+### 8. Scenes
+- `python3 scripts/make_specs.py projects/<reel>`; four agents in one message
+  (`references/scene-agent-brief.md`), each owning a storyboard section, told: the storyboard,
+  the voice lines, the art list, the real run (`video/assets/data/run.json`), the sound names.
+- Agents are resumable with SendMessage: send review fixes to the same agent. Cross-scene seams
+  (a stamp that carries over a cut) must be agreed between the two agents.
+- Every picture is synced to its line; the speaker is on screen when they speak; everything
+  moves; stickers in Latin Hinglish, Baloo 2 800, inside x 60 to 940.
+
+### 9. Render and review
 ```bash
 node scripts/collect_sfx.mjs projects/<reel>/video > projects/<reel>/video/assets/sfx-cues.json
-python3 scripts/build_mix.py projects/<reel>
+python3 scripts/build_mix.py projects/<reel> --music projects/<reel>/media/music/music-<name>.mp3
 python3 scripts/build_video.py projects/<reel>
 cd projects/<reel>/video && npx hyperframes lint
-npx hyperframes render --quality standard --output ../out/draft-1.mp4   # about 75 s
+npx hyperframes render --quality standard --output ../out/draft-N.mp4
 npx hyperframes render --quality high --output ../out/final.mp4
+.claude/skills/reel/scripts/safe_zone_sheet.sh out/draft-N.mp4 /tmp/sheet.png   # every draft
 ```
-Fresh reviewer each round, no context (`references/review-prompts.md`, adapted: no subtitles,
-reply without Devanagari). Stop after about three rounds and hand over the MP4 with the
-remaining points in `publish.md`.
+- Fresh reviewer each round, no context (`references/review-prompts.md`: no subtitles, reply
+  without Devanagari, state his deliberate choices so they are judged as executed). Picture-only
+  fixes go straight to the scene agents; anything that changes his decisions (story, opening,
+  audio) goes to him as a short choice with a recommendation.
+- Safe zones: nothing that matters in y < 230, y > 1500, x > 940 between y 900 and 1500, or the
+  60 px side margins, including during tilt and shake.
 
-**Safe-zone gate (every draft and the final):**
-`.claude/skills/reel/scripts/safe_zone_sheet.sh out/draft-N.mp4 /tmp/sheet.png`, then look at the
-sheet. Nothing that matters (sticker, chat text, face, "Follow") may touch red or the frame edge.
-Reel one failed this once posted: the hook sticker ran off the left edge, "Samajhdar phone" was
-cut at the right, and the chat panels and "+ Follow" sat under the right-side buttons. Build
-stickers inside x 60 to 940 from the start; tilt and shake must stay inside too.
+### 10. Cover
+A designed cover, not a raw frame: the key character panel full-bleed with the room visible, a
+clear question as the title (reel two: "AC kitne pe chalayein?" / red 16 vs blue 24 badges /
+"Jaldi thanda kaun karega?"), the red series pill "Ghar ki bahas, AI ka faisla". All text
+auto-sized inside the margins and inside the 3:4 profile-grid crop (y 240 to 1680), faces clear.
+The title must read as natural Hindi on its own: no half-phrases.
 
-### 9. Post (Sourabh taps Share)
-- Handle @sourabh.anime (Creator). Web login fails for this account; post from the phone app.
-- Files to the phone: select the MP4 and cover in Finder, then Share, AirDrop (the phone must be
-  unlocked, so iPhone Mirroring off). Then open iPhone Mirroring and stage the reel: select the
-  video, no suggested audio, caption, cover from camera roll, "Add AI label" on. Stop at Share.
-- Mirroring input: typing garbles (the key press-and-hold accent menu), and long pastes get cut.
-  Paste the caption in 2 or 3 chunks and check each; add hashtags with the Hashtags button plus
-  a pasted word. Instagram allows 5 hashtags at most.
-- Photos permission: always "Limit Access", select only our files, never browse his library.
-- **Caption: rethink before reel two.** Reel one's caption retold the whole video like a
-  subtitle. Sourabh wants it researched (what a caption should do that the video does not):
-  write the findings to `docs/research/captions.md` before writing reel two's.
+### 11. Caption (`publish.md`, rules in `docs/research/captions.md`)
+- Short and simple, clean punctuation and spacing: a one-line hook question, one line only the
+  video cannot say (the caveat), one open question, one AI-disclosure line, 2 to 5 hashtags
+  (#AIjugaad is the fixed brand tag). Never retell the video. No share/tag/comment asks.
+- The CC BY music credit goes in a comment posted and pinned right after Share, not the caption.
+
+### 12. Post (Chrome, @sourabh.anime)
+- instagram.com in his Chrome is logged in. Create, Post. The browser tool uploads only files
+  under 10 MB: open Finder at the MP4 (`open -R`) and ask him to drag it in once.
+- Crop "Original"; Next; cover via "Select From Computer" (file upload); Next; caption; "Add AI
+  label" ON; alt text (Accessibility); Advanced: comments ON, auto-captions OFF. Stop at Share.
+- Going Back to change the cover keeps the caption; re-check it with the page's text.
+- Fallback: AirDrop to his phone and stage through iPhone Mirroring (paste captions in chunks,
+  Photos "Limit Access").
 
 ## Settings that matter
 
-- `narration.json`: `"burnCaptions": false`, `"fonts"` (Baloo 2 woff2 in `video/assets/fonts/`)
-  and `"captionFont"`. The render machine has no system fonts; every scene declares `@font-face`.
-- Instagram zones: keep text out of y < 230, y > 1500, x > 940 between y 900 and 1500, and a
-  60 px side margin (research numbers; confirm once against a real posted reel on his phone).
-- Music: `brand/music/` (Kevin MacLeod, CC BY, credit in the caption).
+- `narration.json`: `"burnCaptions": false` (no subtitles), Baloo 2 fonts; every scene declares
+  `@font-face` (the render machine has no system fonts; the ₹ sign needs the Devanagari subset).
+- `brand/voice/cast.json` is the fixed cast; `brand/characters/` holds the character and location
+  sheets.
 
 ## Traps
 
@@ -127,9 +165,8 @@ stickers inside x 60 to 940 from the start; tilt and shake must stay inside too.
   fonts on wrappers, not the root. Lint warns on digit ids: harmless.
 - Zero-time `tl.set` is reverted when seeking to 0: set initial state with `gsap.set` too.
 - Sub-compositions cannot load local scripts: paste shared code between BEGIN/END markers.
-- `build_mix.py` imports from `build_video.py`: they travel together.
+- `build_mix.py` and `split_take.py` import from `build_video.py` / `build_voice.py`: keep them.
+- ffmpeg: seek on the INPUT (`-ss` before `-i`) when you add filters, or filter times use the
+  take's clock (this once silenced every beat after the first).
+- ElevenLabs Text to Dialogue ignores the `speed` setting; pace is applied in `split_take.py`.
 - No OS screen recorder: build visuals, don't record them.
-- Hugging Face: gated models 403 until he clicks "Agree"; delete models with
-  `huggingface_hub.scan_cache_dir().delete_revisions` (shared blob store).
-- The English test reel (`projects/everyday-ai-fridge-dinner/`) used the older English path
-  (`build_voice.py`, VoxCPM2, burned-in captions). Kept for reference only.

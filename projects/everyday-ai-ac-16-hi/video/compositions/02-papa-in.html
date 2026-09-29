@@ -1,0 +1,207 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "Baloo 2"; font-weight: 800; font-style: normal; font-display: block; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+        [id="02-papa-in-root"] { position: absolute; inset: 0; }
+        .k02-stage { position: absolute; inset: 0; overflow: hidden; font-family: "Baloo 2", sans-serif; font-weight: 800; background: #2A1810; }
+        .k02-shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+        .k02-sh, .k02-kb, .k02-ov { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .k02-kb img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; }
+        .k02-stage .dd { position: absolute; overflow: visible; }
+        .k02-stage .dd path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+        .k02-shade { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; background: linear-gradient(180deg, rgba(20,10,4,.22) 0%, rgba(20,10,4,0) 15%, rgba(20,10,4,0) 72%, rgba(20,10,4,.30) 100%); }
+        .k02-stk { position: absolute; transform-origin: 50% 50%; }
+        .k02-stk-in { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: #FFC83D; color: #2A1810; border: 9px solid #2A1810; border-radius: 40px; box-shadow: 12px 14px 0 #2A1810; line-height: 1; white-space: nowrap; letter-spacing: -0.01em; }
+        .k02-stk-in span { display: block; padding-top: 8px; }
+        .k02-clock { position: absolute; overflow: visible; }
+        .k02-fan { position: absolute; left: 415px; top: -140px; width: 520px; height: 520px; border-radius: 50%; background: conic-gradient(from 0deg, rgba(60,36,20,.0) 0deg, rgba(60,36,20,.22) 20deg, rgba(60,36,20,0) 60deg, rgba(60,36,20,0) 120deg, rgba(60,36,20,.22) 140deg, rgba(60,36,20,0) 180deg, rgba(60,36,20,0) 240deg, rgba(60,36,20,.22) 260deg, rgba(60,36,20,0) 300deg, rgba(60,36,20,0) 360deg); }
+        .k02-glare { position: absolute; left: -300px; top: 300px; width: 900px; height: 1100px; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,255,240,.95), rgba(255,250,220,.5) 45%, rgba(255,250,220,0)); }
+        .k02-flash { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; background: #FFFFFF; }
+        .k02-ac { left: 130px; top: 440px; width: 480px; height: 160px; }
+        .k02-ac .k02-stk-in { font-size: 110px; background: #FFFFFF; }
+        .k02-ac .k02-stk-in b { color: #E63B2E; font-weight: 800; }
+
+      </style>
+
+      <div id="02-papa-in-root" data-composition-id="02-papa-in" data-width="1080" data-height="1920" style="position:absolute;inset:0">
+        <div class="k02-stage">
+          <div class="k02-shot" id="02-papa-in-a"><div class="k02-sh" id="02-papa-in-ash"><div class="k02-kb" id="02-papa-in-akb">
+            <img src="assets/img/p05.png" alt="" />
+            <div class="k02-fan" id="02-papa-in-fan"></div>
+            <div class="k02-glare" id="02-papa-in-glare"></div>
+          </div></div></div>
+          <div class="k02-shot" id="02-papa-in-b" style="opacity:0"><div class="k02-sh" id="02-papa-in-bsh"><div class="k02-kb" id="02-papa-in-bkb">
+            <img src="assets/img/p06.png" alt="" />
+          </div></div></div>
+          <div class="k02-shot" id="02-papa-in-c" style="opacity:0"><div class="k02-sh" id="02-papa-in-csh"><div class="k02-kb" id="02-papa-in-ckb">
+            <img src="assets/img/p07.png" alt="" />
+          </div></div></div>
+          <div class="k02-shot" id="02-papa-in-d" style="opacity:0"><div class="k02-sh" id="02-papa-in-dsh"><div class="k02-kb" id="02-papa-in-dkb">
+            <img src="assets/img/p08.png" alt="" />
+          </div></div></div>
+          <div class="k02-shade"></div>
+          <div class="k02-ov" id="02-papa-in-ov"></div>
+          <div class="k02-flash" id="02-papa-in-flash" style="opacity:0"></div>
+          <div class="k02-stk k02-ac" id="02-papa-in-ac" style="opacity:0"><div class="k02-stk-in" id="02-papa-in-acin"><span>AC: <b>16!</b></span></div></div>
+
+        </div>
+      </div>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const SID = "02-papa-in";
+          const DUR = 4.352;
+          const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+          const NS = "http://www.w3.org/2000/svg";
+          // BEGIN shared doodle kit (same in 01 to 05)
+          const DEF = {
+            sweat: { color: "#8FD3FF", out: "#2A1810", cw: 7, ow: 14, fill: true,
+              paths: ["M50 8 C44 26 22 48 22 66 C22 84 36 94 50 94 C64 94 78 84 78 66 C78 48 56 26 50 8 Z", "M38 64 C36 72 40 80 46 82"] },
+            lines: { color: "#FFFFFF", out: "#2A1810", cw: 8, ow: 16,
+              paths: ["M50 8 L50 36", "M14 30 L32 48", "M86 30 L68 48"] },
+            anger: { color: "#FF4D4D", out: "#2A1810", cw: 8, ow: 16,
+              paths: ["M40 12 C43 30 30 40 12 40", "M60 12 C57 30 70 40 88 40", "M40 88 C43 70 30 60 12 60", "M60 88 C57 70 70 60 88 60"] },
+            steam: { color: "#FFFFFF", out: "#2A1810", cw: 8, ow: 16,
+              paths: ["M30 94 C14 78 44 66 28 50 C14 36 40 24 30 6", "M62 96 C46 80 76 68 60 52 C46 38 72 26 62 8"] },
+            wiggle: { color: "#FFF6D0", out: "#2A1810", cw: 7, ow: 14,
+              paths: ["M10 50 C22 30 34 70 46 50 C58 30 70 70 82 50 C88 40 92 44 94 50"] }
+          };
+          function doodle(parent, name, kind, x, y, size, rot) {
+            const d = DEF[kind];
+            const svg = document.createElementNS(NS, "svg");
+            svg.setAttribute("viewBox", "0 0 100 100");
+            svg.setAttribute("class", "dd");
+            svg.setAttribute("id", SID + "-" + name);
+            svg.style.left = (x - size / 2) + "px"; svg.style.top = (y - size / 2) + "px";
+            svg.style.width = size + "px"; svg.style.height = size + "px";
+            gsap.set(svg, { rotation: rot, transformOrigin: "50% 50%", opacity: 0 });
+            const segs = [];
+            d.paths.forEach((pd, i) => {
+              const o = document.createElementNS(NS, "path");
+              o.setAttribute("d", pd); o.setAttribute("stroke", d.out); o.setAttribute("stroke-width", d.ow);
+              const c = document.createElementNS(NS, "path");
+              c.setAttribute("d", pd); c.setAttribute("stroke", d.color); c.setAttribute("stroke-width", d.cw);
+              if (d.fill && i === 0) { c.style.fill = d.color; c.style.fillOpacity = "0"; }
+              svg.appendChild(o); svg.appendChild(c);
+              segs.push([o, c]);
+            });
+            parent.appendChild(svg);
+            segs.forEach((pair) => pair.forEach((p) => { const L = p.getTotalLength(); p.style.strokeDasharray = L; p.style.strokeDashoffset = L; p.__L = L; }));
+            return { svg, segs, fill: d.fill ? segs[0][1] : null };
+          }
+          function draw(tl, dd, t, dur, stag) {
+            tl.fromTo(dd.svg, { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(2)", immediateRender: false }, t);
+            dd.segs.forEach((pair, i) => pair.forEach((p) => {
+              tl.fromTo(p, { strokeDashoffset: p.__L }, { strokeDashoffset: 0, duration: dur, ease: "power2.out", immediateRender: false }, t + i * stag);
+            }));
+            if (dd.fill) tl.fromTo(dd.fill, { fillOpacity: 0 }, { fillOpacity: 1, duration: 0.12, ease: "none", immediateRender: false }, t + dur * 0.8);
+          }
+          function shake(tl, el, t, amp) {
+            const k = [[1, -0.6], [-0.9, 0.8], [0.7, -0.9], [-0.6, 0.5], [0.4, -0.3], [-0.2, 0.2], [0, 0]];
+            k.forEach((v, i) => tl.to(el, { x: v[0] * amp, y: v[1] * amp, duration: 0.04, ease: "none" }, t + i * 0.04));
+          }
+          // END shared doodle kit
+          // clock face cover with hands at 2:00 (drawn over the art clock)
+          function clock(parent, name, cx, cy, r) {
+            const svg = document.createElementNS(NS, "svg");
+            svg.setAttribute("viewBox", "-50 -50 100 100"); svg.setAttribute("class", "k02-clock"); svg.setAttribute("id", SID + "-" + name);
+            svg.style.left = (cx - r) + "px"; svg.style.top = (cy - r) + "px"; svg.style.width = (2 * r) + "px"; svg.style.height = (2 * r) + "px";
+            let h = '<circle r="47" fill="#F3EBDD" stroke="#6B4424" stroke-width="5"/>';
+            for (let i = 0; i < 12; i++) { const a = i * Math.PI / 6; const r1 = i % 3 === 0 ? 30 : 34; h += '<line x1="' + (Math.sin(a) * r1).toFixed(2) + '" y1="' + (-Math.cos(a) * r1).toFixed(2) + '" x2="' + (Math.sin(a) * 40).toFixed(2) + '" y2="' + (-Math.cos(a) * 40).toFixed(2) + '" stroke="#3A2A1E" stroke-width="' + (i % 3 === 0 ? 5 : 3) + '" stroke-linecap="round"/>'; }
+            h += '<line x1="0" y1="0" x2="17.3" y2="-10" stroke="#2A1810" stroke-width="7" stroke-linecap="round"/>';
+            h += '<line x1="0" y1="0" x2="0" y2="-33" stroke="#2A1810" stroke-width="4.5" stroke-linecap="round"/>';
+            h += '<circle r="4.5" fill="#C0392B"/>';
+            svg.innerHTML = h; parent.appendChild(svg); return svg;
+          }
+          const tl = gsap.timeline({ paused: true });
+          const cut = (id, t) => tl.fromTo(P(id), { opacity: 0 }, { opacity: 1, duration: 0.001, ease: "none", immediateRender: false }, t);
+          const hide = (id, t) => tl.fromTo(P(id), { opacity: 1 }, { opacity: 0, duration: 0.001, ease: "none", immediateRender: false }, t);
+          gsap.set([P("b"), P("c"), P("d"), P("ac"), P("flash")], { opacity: 0 });
+          const ov = P("ov");
+
+          // ---- S04 0.00 to 1.03: door bangs open, WS living room
+          const akb = P("akb");
+          gsap.set(akb, { transformOrigin: "270px 750px" });
+          tl.fromTo(akb, { scale: 1.04 }, { scale: 1.04, duration: 0.2, ease: "none" }, 0);
+          tl.to(akb, { scale: 1.10, duration: 0.83, ease: "power1.inOut" }, 0.2);
+          shake(tl, P("ash"), 0.0, 16);
+          tl.fromTo(P("flash"), { opacity: 0.55 }, { opacity: 0, duration: 0.16, ease: "power2.out" }, 0);
+          tl.fromTo(P("glare"), { opacity: 1, scale: 1.1 }, { opacity: 0.45, scale: 0.95, duration: 0.6, ease: "power2.out" }, 0);
+          tl.fromTo(P("fan"), { rotation: 0 }, { rotation: 720, duration: 1.03, ease: "none" }, 0);
+          clock(akb, "clk", 928, 548, 47);
+          const bang = doodle(akb, "bang", "lines", 290, 540, 150, -30);
+          draw(tl, bang, 0.02, 0.12, 0.03);
+          tl.to(bang.svg, { scale: 1.2, opacity: 0, duration: 0.35, ease: "power1.in" }, 0.5);
+          const alarm = doodle(akb, "alarm", "lines", 830, 600, 110, 10);
+          draw(tl, alarm, 0.14, 0.12, 0.03);
+          tl.to(alarm.svg, { scale: 1.2, rotation: 18, duration: 0.14, ease: "sine.inOut", yoyo: true, repeat: 3 }, 0.34);
+          const thud = doodle(akb, "thud", "lines", 190, 1180, 120, 180);
+          draw(tl, thud, 0.43, 0.1, 0.02);
+          shake(tl, P("ash"), 0.43, 5);
+
+          // ---- S05 1.03 to 1.73: CU Papa wringing the handkerchief, snaps in on "bhatti"
+          cut("b", 1.03);
+          const bkb = P("bkb");
+          gsap.set(bkb, { transformOrigin: "525px 645px" });
+          tl.fromTo(bkb, { scale: 1.02 }, { scale: 1.08, duration: 0.1, ease: "expo.out", immediateRender: false }, 1.03);
+          tl.to(bkb, { scale: 1.1, duration: 0.57, ease: "none" }, 1.13);
+          shake(tl, P("bsh"), 1.13, 8);
+          const st1 = doodle(bkb, "st1", "steam", 420, 440, 110, -16);
+          const st2 = doodle(bkb, "st2", "steam", 640, 430, 110, 16);
+          draw(tl, st1, 1.06, 0.2, 0.05);
+          draw(tl, st2, 1.1, 0.2, 0.05);
+          tl.to(st1.svg, { y: -40, scale: 1.1, duration: 0.5, ease: "sine.out" }, 1.2);
+          tl.to(st2.svg, { y: -44, scale: 1.1, duration: 0.5, ease: "sine.out" }, 1.22);
+          const d1 = doodle(bkb, "d1", "sweat", 435, 610, 44, -20);
+          const d2 = doodle(bkb, "d2", "sweat", 625, 600, 42, 20);
+          draw(tl, d1, 1.2, 0.1, 0.02);
+          draw(tl, d2, 1.24, 0.1, 0.02);
+          tl.to(d1.svg, { x: -40, y: 40, duration: 0.4, ease: "power1.in" }, 1.3);
+          tl.to(d2.svg, { x: 40, y: 45, duration: 0.4, ease: "power1.in" }, 1.34);
+          tl.to([st1.svg, st2.svg], { opacity: 0, duration: 0.001 }, 1.73);
+
+          // ---- S06 1.73 to 2.83: over the shoulder, finger jab at Beta
+          cut("c", 1.73);
+          const ckb = P("ckb");
+          gsap.set(ckb, { transformOrigin: "870px 870px" });
+          tl.fromTo(ckb, { scale: 1.04, y: -12 }, { scale: 1.03, y: 0, duration: 0.12, ease: "power3.out", immediateRender: false }, 1.73);
+          tl.to(ckb, { scale: 1.07, duration: 0.95, ease: "power2.inOut" }, 1.85);
+          const jab = doodle(ckb, "jab", "lines", 735, 800, 100, 60);
+          draw(tl, jab, 1.8, 0.12, 0.03);
+          const bs = doodle(ckb, "bs", "sweat", 868, 790, 36, 18);
+          draw(tl, bs, 2.1, 0.12, 0.02);
+          tl.to(bs.svg, { y: 30, duration: 0.6, ease: "power1.in" }, 2.2);
+
+          // ---- S07 2.83 to 4.352 (runs on into 03): CU Papa shouting, "AC: 16!"
+          cut("d", 2.83);
+          const dkb = P("dkb");
+          gsap.set(dkb, { transformOrigin: "555px 750px" });
+          tl.fromTo(dkb, { scale: 1.0 }, { scale: 1.03, duration: 0.72, ease: "none", immediateRender: false }, 2.83);
+          tl.to(dkb, { scale: 1.08, duration: 0.14, ease: "expo.out" }, 3.55);
+          tl.to(dkb, { scale: 1.1, duration: 0.65, ease: "none" }, 3.69);
+          shake(tl, P("dsh"), 3.57, 12);
+          const ac = P("ac"), acin = P("acin");
+          gsap.set(ac, { rotation: -6 });
+          tl.fromTo(ac, { opacity: 0 }, { opacity: 1, duration: 0.001, immediateRender: false }, 2.85);
+          tl.fromTo(acin, { scale: 1.6 }, { scale: 1, duration: 0.2, ease: "expo.out", immediateRender: false }, 2.85);
+          tl.to(acin, { scale: 1.1, duration: 0.08, ease: "power2.out" }, 3.57);
+          tl.to(acin, { scale: 1.0, duration: 0.2, ease: "back.out(2.5)" }, 3.65);
+          tl.to(acin, { scale: 1.04, duration: 0.45, ease: "none" }, 3.85);
+          const ang = doodle(dkb, "ang", "anger", 640, 625, 80, 10);
+          draw(tl, ang, 2.9, 0.14, 0.03);
+          tl.to(ang.svg, { scale: 1.25, duration: 0.15, ease: "sine.inOut", yoyo: true, repeat: 3 }, 3.1);
+          tl.to(ang.svg, { scale: 1.25, duration: 0.15, ease: "sine.inOut", yoyo: true, repeat: 3 }, 3.7);
+
+          if (tl.duration() > DUR) console.warn(SID + " timeline too long", tl.duration());
+          window.__timelines[SID] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

@@ -1,0 +1,263 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "Baloo 2"; font-weight: 800; font-style: normal; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+        [id="08-answer-root"] { position: absolute; inset: 0; }
+        /* ==== ac16 chat look BEGIN (same block in 07-prompt and 08-answer) ====
+           Our own plain light chat, "ChatGPT" as plain text, no logo. A 623x908 panel zoomed 1.3x
+           to screen x 90..900, y 260..1440 (storyboard box). Author 40px text = 52px on screen. */
+        .q-stage, .q-stage * { box-sizing: border-box; }
+        .q-stage { position: absolute; inset: 0; overflow: hidden; background: #F3E6D6; font-family: Inter, sans-serif; }
+        .q-bgk { position: absolute; inset: 0; overflow: hidden; }
+        .q-bgk img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; filter: blur(24px) saturate(1.05); }
+        .q-bgk .wash { position: absolute; inset: 0; background: rgba(255,244,230,.34); }
+        .q-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .q-zoom { position: absolute; left: 0; top: 0; width: 623px; height: 908px; transform-origin: 0 0; transform: translate(90px, 260px) scale(1.3); }
+        .q-panel { position: absolute; left: 0; top: 0; width: 623px; height: 908px; border-radius: 44px; overflow: hidden;
+          background: #FFFFFF; border: 1.5px solid #E6E1DA; box-shadow: 0 40px 90px rgba(80,50,20,.30); }
+        .q-head { position: absolute; left: 0; right: 0; top: 0; height: 96px; display: flex; align-items: center; justify-content: space-between;
+          padding: 0 30px; border-bottom: 1px solid #ECECEC; }
+        .q-head .ttl { font: 700 38px/1 Inter, sans-serif; letter-spacing: -0.01em; color: #0D0D0D; }
+        .q-head svg { width: 40px; height: 40px; }
+        .q-view { position: absolute; left: 0; right: 0; top: 96px; height: 672px; overflow: hidden;
+          -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 16px, #000 100%); mask-image: linear-gradient(to bottom, transparent 0, #000 16px, #000 100%); }
+        .q-scroll { position: absolute; left: 0; top: 0; width: 623px; padding: 22px 26px 0; display: flex; flex-direction: column; }
+        .q-ub { align-self: flex-end; max-width: 500px; padding: 16px 24px; border-radius: 30px; background: #F0F0F0;
+          font: 500 40px/1.35 Inter, sans-serif; color: #0D0D0D; }
+        .q-ans { margin-top: 34px; padding: 0 4px; font: 500 40px/1.42 Inter, sans-serif; color: #0D0D0D; }
+        .q-ans .p { margin: 0 0 22px; }
+        .q-w { position: relative; display: inline-block; z-index: 0; }
+        .q-w .sw { position: absolute; left: -5px; right: -5px; top: 9%; bottom: 4%; border-radius: 8px; z-index: -1; transform-origin: 0 50%; transform: scaleX(0); }
+        .q-w .sw.red { background: #FF9C9C; }
+        .q-w .sw.yel { background: #FFE27A; }
+        .q-comp { position: absolute; left: 22px; right: 22px; bottom: 22px; padding: 14px; border-radius: 44px; background: #F4F4F4; border: 1.5px solid #E3E3E3; }
+        .q-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+        .q-btn { position: relative; flex: 0 0 76px; width: 76px; height: 76px; border-radius: 50%; display: grid; place-items: center; }
+        .q-btn svg { width: 38px; height: 38px; }
+        .q-btn.plus { background: #FFFFFF; border: 1.5px solid #DADADA; }
+        .q-btn.send { background: #D7D7D7; }
+        .q-ph { flex: 1 1 auto; font: 500 40px/1 Inter, sans-serif; color: #8E8E8E; }
+        .q-ripple { position: absolute; left: -2px; top: -2px; width: 80px; height: 80px; border-radius: 50%; border: 5px solid #0D0D0D; opacity: 0; }
+        .q-shot { position: absolute; inset: 0; overflow: hidden; background: #2A1810; }
+        .q-shot .kb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .q-shot .kb img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; }
+        .q-shot .vig { position: absolute; inset: 0; background: radial-gradient(130% 85% at 50% 45%, rgba(20,10,4,0) 58%, rgba(20,10,4,.36) 100%); }
+        .dd { position: absolute; overflow: visible; }
+        .dd path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+        /* ==== ac16 chat look END ==== */
+        .a8-ac { position: absolute; }
+        [id="08-answer-ans"] { font-size: 52px; line-height: 1.36; }
+        [id="08-answer-ans"] .q-w .sw.yel { right: -13px; }
+        .a8-disp { position: absolute; border-radius: 12px; background: #1B2330; border: 4px solid #2A1810; display: grid; place-items: center; overflow: hidden; }
+        .a8-disp b { display: block; font: 800 60px/1 Inter, sans-serif; color: #8FF0FF; letter-spacing: 0.02em; font-variant-numeric: tabular-nums;
+          text-shadow: 0 0 12px rgba(143,240,255,.9), 0 0 26px rgba(80,200,255,.6); }
+        .a8-face { position: absolute; width: 180px; height: 100px; }
+        .a8-face .eye { position: absolute; top: 8px; width: 26px; height: 40px; border-radius: 50%; background: #2A1810; }
+        .a8-face .eye.l { left: 42px; } .a8-face .eye.r { right: 42px; }
+        .a8-face svg { position: absolute; left: 50px; top: 50px; width: 80px; height: 40px; overflow: visible; }
+        .a8-wind { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+        .a8-wind path { fill: none; stroke-linecap: round; }
+        .a8-eq { position: absolute; left: 485px; top: 900px; width: 200px; height: 163px; }
+        .a8-stk { position: absolute; left: 0; width: 1080px; top: 1216px; display: flex; justify-content: center; }
+        .a8-stk-in { background: #FFC83D; color: #2A1810; font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 104px; line-height: 1.05;
+          white-space: nowrap; padding: 22px 50px 8px; border: 9px solid #2A1810; border-radius: 40px; box-shadow: 12px 14px 0 #2A1810; }
+      </style>
+
+      <div id="08-answer-root" data-composition-id="08-answer" data-width="1080" data-height="1920">
+        <div class="q-stage">
+          <div class="q-bgk"><img id="08-answer-bgimg" src="assets/img/p22.png" alt="" /><div class="wash"></div></div>
+          <div class="q-cam" id="08-answer-cam">
+            <div class="q-zoom">
+              <div class="q-panel">
+                <div class="q-head">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="#5D5D5D" stroke-width="2" stroke-linecap="round"><path d="M4 8h16M4 16h10"/></svg>
+                  <div class="ttl">ChatGPT</div>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="#5D5D5D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6"/><path d="M17.5 3.5l3 3L12 15l-4 1 1-4z"/></svg>
+                </div>
+                <div class="q-view">
+                  <div class="q-scroll" id="08-answer-scroll">
+                    <div class="q-ub">AC 16 pe chalane se kamra jaldi thanda hota hai kya? Ya 24 pe rakhna sahi hai? Simple Hindi mein, chhota jawab do.</div>
+                    <div class="q-ans" id="08-answer-ans">
+                      <div class="p" id="08-answer-p1"><span class="q-w"><span class="sw red" id="08-answer-swn"></span>Nahi,</span> 16°C par AC chalane se room jaldi thanda nahi hota.</div>
+                      <div class="p" id="08-answer-p2"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="q-comp">
+                  <div class="q-row">
+                    <div class="q-btn plus"><svg viewBox="0 0 24 24" fill="none" stroke="#0D0D0D" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></div>
+                    <div class="q-ph">Message</div>
+                    <div class="q-btn send"><svg viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- S21a: Papa's jaw drops -->
+          <div class="q-shot" id="08-answer-s24"><div class="kb" id="08-answer-kb24"><img src="assets/img/p24.png" alt="" /></div><div class="vig"></div></div>
+          <!-- S21b: Mummy's told-you-so smirk -->
+          <div class="q-shot" id="08-answer-s39"><div class="kb" id="08-answer-kb39"><img src="assets/img/p39.png" alt="" /></div><div class="vig"></div></div>
+          <!-- S23: two identical ACs, 16 and 24, same breeze -->
+          <div class="q-shot" id="08-answer-s25"><div class="kb" id="08-answer-kb25"><img src="assets/img/p25.png" alt="" />
+            <svg class="a8-wind" id="08-answer-wind" viewBox="0 0 1080 1920"></svg>
+            <div class="a8-face" id="08-answer-fl" style="left:150px;top:604px"><i class="eye l" id="08-answer-fle"></i><i class="eye r" id="08-answer-fre"></i><svg viewBox="0 0 80 40"><path d="M6 6 Q40 38 74 6" fill="none" stroke="#2A1810" stroke-width="9" stroke-linecap="round"/></svg></div>
+            <div class="a8-face" id="08-answer-fr" style="left:668px;top:630px"><i class="eye l" id="08-answer-rle"></i><i class="eye r" id="08-answer-rre"></i><svg viewBox="0 0 80 40"><path d="M6 6 Q40 38 74 6" fill="none" stroke="#2A1810" stroke-width="9" stroke-linecap="round"/></svg></div>
+            <div class="a8-disp" id="08-answer-dl" style="left:372px;top:600px;width:128px;height:84px"><b id="08-answer-dlt">16</b></div>
+            <div class="a8-disp" id="08-answer-dr" style="left:858px;top:626px;width:124px;height:82px"><b id="08-answer-drt">24</b></div>
+            <svg class="a8-eq" id="08-answer-eq" viewBox="0 0 160 130"><rect x="10" y="14" width="140" height="36" rx="16" fill="#FFC83D" stroke="#2A1810" stroke-width="9"/><rect x="10" y="80" width="140" height="36" rx="16" fill="#FFC83D" stroke="#2A1810" stroke-width="9"/></svg>
+          </div></div>
+          <div class="a8-stk" id="08-answer-stk"><div class="a8-stk-in">Speed same!</div></div>
+        </div>
+      </div>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const SID = "08-answer", DUR = 6.171;
+          const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+          const NS = "http://www.w3.org/2000/svg";
+          const tl = gsap.timeline({ paused: true });
+          const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+          const clamp01 = (v) => Math.max(0, Math.min(1, v));
+          const hooks = [];
+          const hook = (fn) => hooks.push(fn);
+          const C24 = 2.1, C39 = 2.6, C25 = 3.08;
+          const cut = (el, a, b) => { set0(el, { autoAlpha: 0 }); tl.set(el, { autoAlpha: 1 }, a); if (b != null) tl.set(el, { autoAlpha: 0 }, b); };
+
+          // ---- S20 (0 to 0.93): the real answer pops on "Nahi", red swipe, punch-in ----
+          tl.fromTo(P("bgimg"), { scale: 1.14 }, { scale: 1.22, duration: DUR - 0.01, ease: "sine.inOut" }, 0);
+          const scroll = P("scroll");
+          set0(scroll, { y: -392, scale: 1, transformOrigin: "300px 640px" });
+          tl.to(scroll, { scale: 1.05, y: -400, duration: C24, ease: "sine.out" }, 0);
+          const ans = P("ans");
+          tl.fromTo(ans, { autoAlpha: 0.2, y: 26, scale: 0.95 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.18, ease: "back.out(2)", transformOrigin: "0% 0%", immediateRender: true }, 0);
+          const swn = P("swn");
+          set0(swn, { scaleX: 0 });
+          tl.to(swn, { scaleX: 1, duration: 0.2, ease: "power2.out" }, 0.0);
+          // sentence two streams in word by word (already there when the chat comes back)
+          const S2 = "AC generally apni capacity ke hisaab se hi cooling karta hai.".split(" ");
+          const p2 = P("p2");
+          const YEL = [3, 4, 5, 6, 7]; // capacity ke hisaab se hi
+          const spans = S2.map((w, i) => {
+            const s = document.createElement("span");
+            if (YEL.includes(i)) { s.className = "q-w"; s.innerHTML = '<span class="sw yel"></span>' + w; }
+            else s.textContent = w;
+            p2.appendChild(s); if (i < S2.length - 1) p2.appendChild(document.createTextNode(" "));
+            return s;
+          });
+          hook((t) => {
+            const n = Math.round(clamp01((t - 0.28) / 0.55) * S2.length);
+            spans.forEach((s, i) => { const v = i < n ? "1" : "0"; if (s.style.opacity !== v) s.style.opacity = v; });
+          });
+
+          // ---- S21a (0.93 to 1.63): Papa's jaw drops ----
+          const s24 = P("s24"), kb24 = P("kb24");
+          cut(s24, C24, C39);
+          gsap.set(kb24, { transformOrigin: "620px 900px" });
+          tl.fromTo(kb24, { scale: 1.02 }, { scale: 1.07, duration: 0.14, ease: "power3.out", immediateRender: false }, C24);
+          tl.to(kb24, { scale: 1.1, y: 8, duration: C39 - C24 - 0.14, ease: "sine.out" }, C24 + 0.14);
+          const qx = document.createElementNS(NS, "svg");
+          qx.setAttribute("viewBox", "0 0 200 140"); qx.setAttribute("class", "dd"); qx.setAttribute("id", SID + "-qx");
+          qx.style.left = "520px"; qx.style.top = "300px"; qx.style.width = "240px"; qx.style.height = "168px";
+          qx.innerHTML = '<g style="fill:none;stroke-linecap:round;stroke-linejoin:round">' +
+            '<path d="M40 44 C40 16 96 12 96 44 C96 66 68 66 68 88" stroke="#2A1810" stroke-width="30"/><path d="M68 118 L68 119" stroke="#2A1810" stroke-width="34"/>' +
+            '<path d="M140 20 L140 84" stroke="#2A1810" stroke-width="30"/><path d="M140 118 L140 119" stroke="#2A1810" stroke-width="34"/>' +
+            '<path d="M40 44 C40 16 96 12 96 44 C96 66 68 66 68 88" stroke="#FFC83D" stroke-width="15"/><path d="M68 118 L68 119" stroke="#FFC83D" stroke-width="19"/>' +
+            '<path d="M140 20 L140 84" stroke="#FF6B6B" stroke-width="15"/><path d="M140 118 L140 119" stroke="#FF6B6B" stroke-width="19"/></g>';
+          s24.appendChild(qx);
+          set0(qx, { autoAlpha: 0, scale: 0.3, rotation: -20, transformOrigin: "50% 100%" });
+          tl.to(qx, { autoAlpha: 1, scale: 1, rotation: 8, duration: 0.22, ease: "back.out(2.6)" }, C24 + 0.06);
+          tl.to(qx, { rotation: -4, y: -10, duration: 0.2, ease: "sine.inOut", yoyo: true, repeat: 1 }, C24 + 0.3);
+
+          // ---- S21b (1.63 to 2.33): Mummy, smug, head-tilt rock ----
+          const s39 = P("s39"), kb39 = P("kb39");
+          cut(s39, C39, C25);
+          gsap.set(kb39, { transformOrigin: "660px 800px" });
+          tl.fromTo(kb39, { scale: 1.07, rotation: -1.2 }, { scale: 1.09, rotation: 1.2, duration: 0.35, ease: "sine.inOut", immediateRender: false }, C39);
+          tl.to(kb39, { scale: 1.1, rotation: 0, duration: C25 - C39 - 0.35, ease: "sine.inOut" }, C39 + 0.35);
+          const spk = document.createElementNS(NS, "svg");
+          spk.setAttribute("viewBox", "-12 -12 24 24"); spk.setAttribute("class", "dd"); spk.setAttribute("id", SID + "-spk");
+          spk.style.left = "790px"; spk.style.top = "290px"; spk.style.width = "110px"; spk.style.height = "110px";
+          spk.innerHTML = '<path d="M0 -12 C1 -3 3 -1 12 0 C3 1 1 3 0 12 C-1 3 -3 1 -12 0 C-3 -1 -1 -3 0 -12Z" style="fill:#FFE27A" stroke="#2A1810" stroke-width="1.4"/>';
+          s39.appendChild(spk);
+          set0(spk, { scale: 0, rotation: 0 });
+          tl.to(spk, { scale: 1, rotation: 90, duration: 0.25, ease: "back.out(2.4)" }, C39 + 0.05);
+          tl.to(spk, { scale: 0.7, rotation: 180, duration: 0.4, ease: "sine.inOut" }, C39 + 0.3);
+
+          // ---- S22 (2.33 to 3.08): back on the chat, yellow swipe on the key phrase ----
+          spans.filter((s, i) => YEL.includes(i)).forEach((s, k) => {
+            const sw = s.querySelector(".sw");
+            set0(sw, { scaleX: 0 });
+            tl.to(sw, { scaleX: 1, duration: 0.09, ease: "none" }, 1.45 + k * 0.07);
+          });
+
+          // ---- S23 (3.08 to end): two identical ACs, 16 and 24, the same breeze ----
+          const s25 = P("s25"), kb25 = P("kb25");
+          cut(s25, C25, null);
+          gsap.set(kb25, { transformOrigin: "540px 740px" });
+          tl.fromTo(kb25, { scale: 1.04 }, { scale: 1.065, duration: DUR - C25 - 0.01, ease: "sine.inOut", immediateRender: false }, C25);
+          // 4 px bob of the whole panel (faces and displays ride with it)
+          tl.fromTo(kb25, { y: -4 }, { y: 4, duration: 0.6, ease: "sine.inOut", yoyo: true, repeat: 4, immediateRender: false }, C25);
+          const dl = P("dl"), dr = P("dr"), dlt = P("dlt"), drt = P("drt");
+          set0(dlt, { opacity: 1, scale: 1 }); set0(drt, { opacity: 1, scale: 1 });
+          tl.fromTo(dlt, { scale: 1 }, { scale: 1.3, duration: 0.12, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 3.11);
+          tl.fromTo(drt, { scale: 1 }, { scale: 1.3, duration: 0.12, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 4.43);
+          tl.fromTo(dl, { scale: 1 }, { scale: 1.15, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 3.11);
+          tl.fromTo(dr, { scale: 1 }, { scale: 1.15, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 4.43);
+          // faces: calm smile, blink now and then
+          const blink = (els, t) => { tl.to(els, { scaleY: 0.12, duration: 0.06, ease: "power2.in" }, t); tl.to(els, { scaleY: 1, duration: 0.08, ease: "power2.out" }, t + 0.07); };
+          const fl = P("fl"), fr = P("fr");
+          set0(fl, { scale: 1 }); set0(fr, { scale: 1 });
+          tl.fromTo(fl, { scale: 0.85 }, { scale: 1, duration: 0.3, ease: "back.out(2.5)", immediateRender: false }, 3.11);
+          tl.fromTo(fr, { scale: 0.85 }, { scale: 1, duration: 0.3, ease: "back.out(2.5)", immediateRender: false }, 4.43);
+          blink([P("fle"), P("fre")], 3.9); blink([P("rle"), P("rre")], 5.05); blink([P("fle"), P("fre"), P("rle"), P("rre")], 5.8);
+          // wind: same lines, same length, same phase; left from 16 on, right joins in step at 24
+          const wind = P("wind");
+          const mk = (x, y) => {
+            const d = "M" + x + " " + y + " c 20 50 -20 100 0 150 s -20 100 0 150";
+            const o = document.createElementNS(NS, "path"); o.setAttribute("d", d); o.setAttribute("stroke", "#FFFFFF"); o.setAttribute("stroke-width", "22"); o.style.opacity = 0.75;
+            const c = document.createElementNS(NS, "path"); c.setAttribute("d", d); c.setAttribute("stroke", "#4FB6FF"); c.setAttribute("stroke-width", "12");
+            wind.appendChild(o); wind.appendChild(c);
+            return [o, c];
+          };
+          const LEFT = [[200, 812], [310, 815], [420, 818]].map(([x, y]) => mk(x, y));
+          const RIGHT = [[720, 838], [800, 840], [880, 842]].map(([x, y]) => mk(x, y));
+          const L = 300, SEG = 150;
+          [...LEFT, ...RIGHT].forEach((pr) => pr.forEach((p) => { p.style.strokeDasharray = SEG + " " + (L - SEG); }));
+          const W0 = 3.15, W1 = 3.15, PER = 0.8;
+          hook((t) => {
+            const ph = ((t - W0) / PER) % 1;
+            const off = -L * (ph < 0 ? ph + 1 : ph);
+            const on = (a) => clamp01((t - a) / 0.15);
+            const draw = (set, a) => set.forEach((pr, i) => pr.forEach((p) => {
+              p.style.strokeDashoffset = off.toFixed(1);
+              p.style.visibility = t >= a ? "visible" : "hidden";
+              if (p.getAttribute("stroke") !== "#FFFFFF") p.style.opacity = on(a).toFixed(3);
+            }));
+            draw(LEFT, W0); draw(RIGHT, W1);
+          });
+          // the big "=" and the verdict sticker
+          const eq = P("eq");
+          set0(eq, { autoAlpha: 0, scale: 0.2, rotation: -30 });
+          tl.to(eq, { autoAlpha: 1, scale: 1, rotation: 0, duration: 0.25, ease: "back.out(2.6)" }, 5.38);
+          tl.to(eq, { scale: 1.08, duration: 0.5, ease: "sine.inOut" }, 5.64);
+          const stk = P("stk");
+          set0(stk, { autoAlpha: 0, scale: 2.2, rotation: 10 });
+          tl.to(stk, { autoAlpha: 1, scale: 1, rotation: -3, duration: 0.2, ease: "back.out(1.6)" }, 5.51);
+          tl.to(stk, { scale: 1.04, rotation: -2, y: -6, duration: DUR - 5.75 - 0.01, ease: "sine.inOut" }, 5.75);
+
+          const pr = { t: 0 };
+          const render = (t) => hooks.forEach((h) => h(t));
+          tl.to(pr, { t: DUR - 0.005, duration: DUR - 0.005, ease: "none", onUpdate: () => render(pr.t) }, 0);
+          render(0);
+          window.__timelines[SID] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

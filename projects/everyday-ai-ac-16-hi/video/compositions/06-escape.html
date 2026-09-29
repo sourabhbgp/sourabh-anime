@@ -1,0 +1,152 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "Baloo 2"; font-weight: 800; font-style: normal; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+        [id="06-escape-root"] { position: absolute; inset: 0; }
+        .e6-stage { position: absolute; inset: 0; overflow: hidden; background: #2A1810; font-family: "Baloo 2", sans-serif; font-weight: 800; }
+        .e6-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .e6-shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+        .e6-kb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .e6-kb img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; }
+        .dd { position: absolute; overflow: visible; }
+        .dd path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+        .e6-glow { position: absolute; border-radius: 50%; background: radial-gradient(closest-side, rgba(150,210,255,.75), rgba(120,190,255,0)); mix-blend-mode: screen; }
+        .e6-flash { position: absolute; inset: 0; background: #FFFFFF; opacity: 0; }
+        .e6-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,10,4,.30) 0%, rgba(20,10,4,0) 15%, rgba(20,10,4,0) 72%, rgba(20,10,4,.35) 100%); }
+        .e6-stk { position: absolute; left: 0; width: 1080px; top: 300px; display: flex; justify-content: center; }
+        .e6-stk-in { background: #FFC83D; color: #2A1810; font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 96px; line-height: 0.98;
+          text-align: center; white-space: nowrap; padding: 26px 50px 14px; border: 9px solid #2A1810; border-radius: 40px; box-shadow: 12px 14px 0 #2A1810; }
+        .e6-stk-in .gp { color: #2A1810; }
+      </style>
+
+      <div id="06-escape-root" data-composition-id="06-escape" data-width="1080" data-height="1920">
+        <div class="e6-stage">
+          <div class="e6-cam" id="06-escape-cam">
+            <!-- S15: Beta, palm up, "stop" -->
+            <div class="e6-shot" id="06-escape-a"><div class="e6-kb" id="06-escape-akb"><img src="assets/img/p20.png" alt="" /></div></div>
+            <!-- S16: Beta whips out his phone -->
+            <div class="e6-shot" id="06-escape-b"><div class="e6-kb" id="06-escape-bkb"><img src="assets/img/p21.png" alt="" />
+              <div class="e6-glow" id="06-escape-bglow" style="left:510px;top:860px;width:280px;height:280px"></div></div></div>
+            <!-- S17: both parents lean in to peek -->
+            <div class="e6-shot" id="06-escape-c"><div class="e6-kb" id="06-escape-ckb"><img src="assets/img/p22.png" alt="" />
+              <div class="e6-glow" id="06-escape-cglow" style="left:370px;top:900px;width:300px;height:300px"></div></div></div>
+          </div>
+          <div class="e6-shade"></div>
+          <div class="e6-flash" id="06-escape-flash"></div>
+          <div class="e6-stk" id="06-escape-stk"><div class="e6-stk-in" id="06-escape-stkin">ChatGPT ka<br />faisla final</div></div>
+        </div>
+      </div>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const SID = "06-escape", DUR = 4.554;
+          const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+          const NS = "http://www.w3.org/2000/svg";
+          const INK = "#2A1810";
+          const DEF = {
+            lines: { color: "#FFFFFF", out: INK, cw: 8, ow: 16, paths: ["M50 8 L50 36", "M14 30 L32 48", "M86 30 L68 48"] },
+            qmark: { color: "#FFC83D", out: INK, cw: 9, ow: 19, paths: ["M28 34 C28 10 74 8 74 34 C74 52 50 52 50 70", "M50 88 L50 89"] },
+            bulb: { color: "#FFE27A", out: INK, cw: 6, ow: 13, fill: true,
+              paths: ["M50 10 C30 10 18 26 21 43 C23 55 34 61 37 72 L63 72 C66 61 77 55 79 43 C82 26 70 10 50 10 Z", "M39 81 L61 81", "M42 90 L58 90", "M43 42 C46 34 54 34 57 42"] },
+            rays: { color: "#FFE27A", out: INK, cw: 7, ow: 15, paths: ["M50 4 L50 18", "M14 22 L24 32", "M86 22 L76 32", "M4 56 L18 56", "M96 56 L82 56"] }
+          };
+          function doodle(parent, name, kind, x, y, size, rot) {
+            const d = DEF[kind];
+            const svg = document.createElementNS(NS, "svg");
+            svg.setAttribute("viewBox", "0 0 100 100");
+            svg.setAttribute("class", "dd");
+            svg.setAttribute("id", SID + "-" + name);
+            svg.style.left = (x - size / 2) + "px"; svg.style.top = (y - size / 2) + "px";
+            svg.style.width = size + "px"; svg.style.height = size + "px";
+            gsap.set(svg, { rotation: rot, transformOrigin: "50% 50%", opacity: 0 });
+            const segs = [];
+            d.paths.forEach((pd, i) => {
+              const o = document.createElementNS(NS, "path");
+              o.setAttribute("d", pd); o.setAttribute("stroke", d.out); o.setAttribute("stroke-width", d.ow);
+              const c = document.createElementNS(NS, "path");
+              c.setAttribute("d", pd); c.setAttribute("stroke", d.color); c.setAttribute("stroke-width", d.cw);
+              if (d.fill && i === 0) { c.style.fill = d.color; c.style.fillOpacity = "0"; }
+              svg.appendChild(o); svg.appendChild(c);
+              segs.push([o, c]);
+            });
+            parent.appendChild(svg);
+            segs.forEach((pair) => pair.forEach((p) => { const L = p.getTotalLength() || 1; p.style.strokeDasharray = L; p.style.strokeDashoffset = L; p.__L = L; }));
+            return { svg, segs, fill: d.fill ? segs[0][1] : null };
+          }
+          function draw(tl, dd, t, dur, stag) {
+            tl.fromTo(dd.svg, { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(2)", immediateRender: false }, t);
+            dd.segs.forEach((pair, i) => pair.forEach((p) => {
+              tl.fromTo(p, { strokeDashoffset: p.__L }, { strokeDashoffset: 0, duration: dur, ease: "power2.out", immediateRender: false }, t + i * stag);
+            }));
+            if (dd.fill) tl.fromTo(dd.fill, { fillOpacity: 0 }, { fillOpacity: 1, duration: 0.15, ease: "none", immediateRender: false }, t + dur * 0.8);
+          }
+          function shake(tl, el, t, amp) {
+            const k = [[1, -0.6], [-0.9, 0.8], [0.7, -0.9], [-0.6, 0.5], [0.4, -0.3], [-0.2, 0.2], [0, 0]];
+            k.forEach((v, i) => tl.to(el, { x: v[0] * amp, y: v[1] * amp, duration: 0.04, ease: "none" }, t + i * 0.04));
+          }
+          const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+
+          const tl = gsap.timeline({ paused: true });
+          const A = P("a"), B = P("b"), C = P("c");
+          const akb = P("akb"), bkb = P("bkb"), ckb = P("ckb");
+          const T1 = 1.06, T2 = 2.71;
+
+          // hard cuts between the three shots
+          set0(A, { autoAlpha: 1 }); set0(B, { autoAlpha: 0 }); set0(C, { autoAlpha: 0 });
+          tl.set(A, { autoAlpha: 0 }, T1); tl.set(B, { autoAlpha: 1 }, T1);
+          tl.set(B, { autoAlpha: 0 }, T2); tl.set(C, { autoAlpha: 1 }, T2);
+
+          // ---- S15 (0 to 1.06): freeze, quick pull-out reveal, then drift ----
+          gsap.set(akb, { transformOrigin: "540px 820px" });
+          tl.fromTo(akb, { scale: 1.12, x: 0, y: 0 }, { scale: 1.04, duration: 0.42, ease: "expo.out" }, 0);
+          tl.to(akb, { scale: 1.07, x: -10, y: -8, duration: T1 - 0.42, ease: "sine.inOut" }, 0.42);
+          tl.fromTo(P("flash"), { opacity: 0.55 }, { opacity: 0, duration: 0.18, ease: "power2.out", immediateRender: true }, 0);
+          const st1 = doodle(akb, "st1", "lines", 335, 745, 170, -12);
+          draw(tl, st1, 0.08, 0.2, 0.05);
+          tl.to(st1.svg, { scale: 1.12, duration: 0.2, ease: "sine.inOut", yoyo: true, repeat: 3 }, 0.3);
+
+          // ---- S16 (1.06 to 2.71): phone out, light bulb pops before "ChatGPT" ----
+          gsap.set(bkb, { transformOrigin: "560px 900px" });
+          tl.fromTo(bkb, { scale: 1.02, x: 0, y: 0 }, { scale: 1.1, x: 8, y: 10, duration: T2 - T1, ease: "sine.out", immediateRender: false }, T1);
+          const bglow = P("bglow");
+          set0(bglow, { opacity: 0 });
+          tl.to(bglow, { opacity: 0.9, duration: 0.18, ease: "power2.out" }, T1);
+          tl.to(bglow, { opacity: 0.45, scale: 1.1, duration: 0.35, ease: "sine.inOut", yoyo: true, repeat: 3 }, T1 + 0.2);
+          const rays = doodle(bkb, "rays", "rays", 700, 405, 300, 8);
+          const bulb = doodle(bkb, "bulb", "bulb", 700, 430, 210, 8);
+          tl.fromTo(bulb.svg, { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.26, ease: "back.out(2.6)", immediateRender: false }, 1.11);
+          bulb.segs.forEach((pair) => pair.forEach((p) => tl.fromTo(p, { strokeDashoffset: p.__L }, { strokeDashoffset: 0, duration: 0.14, ease: "power2.out", immediateRender: false }, 1.11)));
+          tl.fromTo(bulb.fill, { fillOpacity: 0 }, { fillOpacity: 1, duration: 0.1, ease: "none", immediateRender: false }, 1.15);
+          draw(tl, rays, 1.2, 0.16, 0.03);
+          tl.to(rays.svg, { scale: 1.12, duration: 0.22, ease: "sine.inOut", yoyo: true, repeat: 5 }, 1.4);
+          tl.to(bulb.svg, { rotation: -6, y: -8, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 3 }, 1.4);
+
+          // ---- S17 (2.71 to end): parents lean in, verdict sticker slams before "final" ----
+          gsap.set(ckb, { transformOrigin: "540px 820px" });
+          tl.fromTo(ckb, { scale: 1.04, x: 0, y: 0 }, { scale: 1.1, x: 0, y: 16, duration: DUR - T2, ease: "sine.inOut", immediateRender: false }, T2);
+          const cglow = P("cglow");
+          set0(cglow, { opacity: 0 });
+          tl.to(cglow, { opacity: 0.8, duration: 0.2, ease: "power2.out" }, T2);
+          tl.to(cglow, { opacity: 0.45, scale: 1.12, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 4 }, T2 + 0.25);
+          const q = doodle(ckb, "q", "qmark", 140, 450, 130, -12);
+          draw(tl, q, 2.95, 0.2, 0.05);
+          tl.to(q.svg, { rotation: 6, y: -10, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 3 }, 3.2);
+
+          const stk = P("stk");
+          set0(stk, { opacity: 0, scale: 2.4, rotation: -12 });
+          tl.to(stk, { opacity: 1, scale: 1, rotation: -4, duration: 0.2, ease: "back.out(1.6)" }, 3.73);
+          shake(tl, P("cam"), 3.8, 14);
+          tl.to(stk, { scale: 1.04, rotation: -3, y: -8, duration: DUR - 4.0 - 0.01, ease: "sine.inOut" }, 4.0);
+
+          window.__timelines[SID] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

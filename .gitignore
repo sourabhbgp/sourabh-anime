@@ -33,3 +33,22 @@ lab/*/clip*/assets/
 lab/*/clip*/snaps*/
 lab/*/clip*/index.html
 lab/*/tools/Rhubarb*/
+
+# reels from reel two on: git keeps the SOURCES a reel cannot regenerate; derived images stay local
+# (video/assets/img is rebuilt from media/art via the reel's media/art/ART-MAP.md)
+projects/*/video/assets/img/
+!projects/*/media/art/
+projects/*/media/art/*
+!projects/*/media/art/grid*.png
+!projects/*/media/art/00-*.png
+!projects/*/media/art/p40.png
+!projects/*/media/art/ART-MAP.md
+!projects/*/media/voice/
+projects/*/media/voice/*
+!projects/*/media/voice/take.mp3
+!projects/*/media/voice/timing.json
+!projects/*/media/sfx/
+!projects/*/media/sfx/*.mp3
+!projects/*/media/music/
+projects/*/media/music/*
+!projects/*/media/music/music-*.mp3

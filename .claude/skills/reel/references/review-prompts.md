@@ -10,9 +10,11 @@ You are a demanding Instagram Reels editor and motion designer reviewing a finis
 no knowledge of how it was made. Be honest and specific; praise only what earns it.
 
 The reel: <path>.mp4 (<length>, 1080x1920). It is for <audience> and should leave them able to
-<outcome>. It must stop the scroll in the first 1 to 2 seconds and hold to the end. The narration
-is a cloned voice: critique pacing, clarity and sync. Most viewers watch muted, so the burned-in
-captions must carry it alone.
+<outcome>. It must stop the scroll in the first 1 to 2 seconds and hold to the end. The voices
+are Hindi AI voices (Papa, Mummy, Beta, a deep narrator): critique pacing, clarity, emotion and
+sync. There are NO subtitles by design, only short Hinglish stickers; judge whether the story
+still reads muted. State the creator's deliberate choices here so they are judged as executed.
+Never print Devanagari (romanize quotes).
 
 Method: extract frames with ffmpeg at 2 fps and view them as tiled contact sheets
 (`-vf "fps=2,scale=270:-1,tile=6x3"`), then open full-resolution frames at key moments.
