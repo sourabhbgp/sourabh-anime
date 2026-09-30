@@ -1,0 +1,178 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: 'Baloo 2'; font-weight: 800; font-style: normal; src: url('assets/fonts/baloo2-latin-800.woff2') format('woff2'); }
+
+        [id="13-mummy-kuch-root"] { position: absolute; inset: 0; overflow: hidden; }
+        .stage { position: absolute; inset: 0; overflow: hidden; font-family: 'Baloo 2', sans-serif; font-weight: 800; }
+        .shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+        .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 0 0; }
+        .lay { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .cam img.panel { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+        .vig { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,10,30,.24) 0%, rgba(5,10,30,0) 18%, rgba(5,10,30,0) 74%, rgba(5,10,30,.34) 100%); }
+
+        /* our text on the drawn blank note, small (the fridge through the doorway) */
+        .note { position: absolute; left: 927px; top: 672px; width: 62px; height: 132px; transform-origin: 31px 60px; }
+        .note .paper { position: absolute; left: 0; top: 0; width: 62px; height: 132px; border-radius: 3px; background: #E8452C; opacity: 0; }
+        .note .txt { position: absolute; left: 0; right: 0; top: 36px; text-align: center; font-size: 21px; line-height: 0.95; color: #16110A; letter-spacing: -0.03em; transform: rotate(-3deg); }
+        .note svg { position: absolute; left: 6px; top: 33px; width: 50px; height: 54px; overflow: visible; opacity: 0.85; }
+        .ring { position: absolute; left: 906px; top: 654px; width: 104px; height: 168px; border-radius: 50%; border: 7px solid #E8452C; box-shadow: 0 0 18px 4px rgba(232,69,44,.6); opacity: 0; }
+
+        .doodle { position: absolute; overflow: visible; }
+        .doodle path { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
+        .ink { stroke: #1B1206; stroke-width: 16; }
+        .gold { stroke: #FFC83D; stroke-width: 8; }
+
+        .sticker { position: absolute; opacity: 0; }
+        .pill { display: block; padding: 10px 44px 0; border-radius: 999px; background: #FFC83D; border: 9px solid #1B1206; box-shadow: 0 14px 0 #1B1206; font-size: 92px; line-height: 1.12; color: #1B1206; white-space: nowrap; }
+        .red { color: #E8452C; }
+        .bub { position: absolute; left: 110px; top: 272px; width: 560px; height: 230px; opacity: 0; transform-origin: 300px 210px; }
+        .bub svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+        .bub .bt { position: absolute; left: 0; right: 0; top: 34px; text-align: center; font-size: 100px; line-height: 1.05; color: #1B1206; white-space: nowrap; }
+      </style>
+
+      <div id="13-mummy-kuch-root" data-composition-id="13-mummy-kuch" data-width="1080" data-height="1920">
+        <div class="stage">
+
+          <!-- S21 + S22a: p12 (TALKING, "Kuch bhi!") then p14 (the freeze), same cam, cut by opacity -->
+          <div class="shot" id="13-mummy-kuch-shotA">
+            <div class="cam" id="13-mummy-kuch-camA">
+              <div class="lay" id="13-mummy-kuch-p12">
+                <img class="panel" src="assets/img/p12.png" alt="" />
+                <img class="mouth" id="13-mummy-kuch-m0" src="assets/img/mouths/p12/mouth0.png" style="position:absolute; left:368.2px; top:540px; width:405px; height:405px; opacity:1" alt="" />
+                <img class="mouth" id="13-mummy-kuch-m1" src="assets/img/mouths/p12/mouth1.png" style="position:absolute; left:368.2px; top:540px; width:405px; height:405px; opacity:0" alt="" />
+                <img class="mouth" id="13-mummy-kuch-m2" src="assets/img/mouths/p12/mouth2.png" style="position:absolute; left:368.2px; top:540px; width:405px; height:405px; opacity:0" alt="" />
+                <img class="mouth" id="13-mummy-kuch-m3" src="assets/img/mouths/p12/mouth3.png" style="position:absolute; left:368.2px; top:540px; width:405px; height:405px; opacity:0" alt="" />
+              </div>
+              <div class="lay" id="13-mummy-kuch-p14" style="opacity:0">
+                <img class="panel" src="assets/img/p14.png" alt="" />
+              </div>
+              <div class="ring" id="13-mummy-kuch-ring"></div>
+              <div class="note" id="13-mummy-kuch-note">
+                <div class="paper" id="13-mummy-kuch-flash"></div>
+                <div class="txt">KUCH<br />BHI</div>
+                <svg viewBox="0 0 84 96"><path d="M10 12 L 74 84 M 74 12 L 10 84" stroke="#E0321E" stroke-width="7" stroke-linecap="round" fill="none" /></svg>
+              </div>
+            </div>
+            <div class="vig"></div>
+          </div>
+
+          <!-- S22b: Beta's slow sly grin, apron pulled off (p13b, silent; scene 14 continues this shot) -->
+          <div class="shot" id="13-mummy-kuch-shotB" style="opacity:0">
+            <div class="cam" id="13-mummy-kuch-camB">
+              <img class="panel" src="assets/img/p13b.png" alt="" />
+              <svg class="doodle" id="13-mummy-kuch-spk" style="left:745px; top:420px; width:70px; height:70px" viewBox="0 0 100 100">
+                <path class="ink" pathLength="1" d="M50 8 Q 55 45 92 50 Q 55 55 50 92 Q 45 55 8 50 Q 45 45 50 8 Z" />
+                <path class="gold" pathLength="1" d="M50 8 Q 55 45 92 50 Q 55 55 50 92 Q 45 55 8 50 Q 45 45 50 8 Z" />
+              </svg>
+            </div>
+            <div class="vig"></div>
+          </div>
+
+          <!-- her words, a speech bubble above her head (clear of the face), tail toward her -->
+          <div class="bub" id="13-mummy-kuch-bub">
+            <svg viewBox="0 0 560 230"><path d="M60 10 H500 Q550 10 550 60 V110 Q550 160 500 160 H330 L300 222 L270 160 H60 Q10 160 10 110 V60 Q10 10 60 10 Z" fill="#FFFFFF" stroke="#1B1206" stroke-width="9" stroke-linejoin="round" /></svg>
+            <div class="bt">Kuch <span class="red">bhi!</span></div>
+          </div>
+
+          <!-- "Pakdi gayi!" bottom band (the top band would cover his face in p13b) -->
+          <div class="sticker" id="13-mummy-kuch-st" style="left:60px; right:140px; top:1180px; display:flex; justify-content:center;">
+            <div class="pill">Pakdi <span class="red">gayi!</span></div>
+          </div>
+
+        </div>
+      </div>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const P = (n) => document.querySelector('[id="13-mummy-kuch-' + n + '"]');
+          const Q = (n) => document.querySelectorAll('[id="13-mummy-kuch-' + n + '"] path');
+          const tl = gsap.timeline({ paused: true });
+          const cam = function (s, px, py, cx, cy, m) {
+            m = m || 0;
+            const cl = (v, lo) => Math.min(-m, Math.max(lo + m, v));
+            return { scale: s, x: cl(cx - s * px, 1080 - 1080 * s), y: cl(cy - s * py, 1920 - 1920 * s) };
+          };
+          const move = (el, a, b, t, d, ease) => tl.fromTo(el, a, Object.assign({ duration: d, ease: ease || "none", immediateRender: false }, b), t);
+          const draw = (n, t, d) => tl.fromTo(Q(n), { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: d, ease: "power2.out", stagger: 0.04, immediateRender: false }, t);
+
+          /* BEGIN lipflap */
+          function lipflap(tl, ids, states, t0) {  // ids: [m0,m1,m2,m3] element ids; t0: scene time the line starts
+            const el = ids.map((i) => document.querySelector('[id="' + i + '"]'));
+            el.forEach((e, k) => gsap.set(e, { opacity: k === 0 ? 1 : 0 }));
+            let prev = 0;
+            states.forEach((s, f) => {
+              if (s === prev) return;
+              el.forEach((e, k) => tl.set(e, { opacity: k === s ? 1 : 0 }, t0 + f / 30));
+              prev = s;
+            });
+            el.forEach((e, k) => tl.set(e, { opacity: k === 0 ? 1 : 0 }, t0 + states.length / 30));  // rest after
+          }
+          /* END lipflap */
+
+          const D = 2.733;        // spec
+          const CUT_F = 25 / 30;    // frame 25: speech done, cut to p14 (the freeze)
+          const HOLD = CUT_F + 0.2;
+          const CUT_B = 1.75;     // 53.55 abs: Beta's grin
+          const FX = 570, FY = 742;   // Mummy's face (mouth box centre) in p12/p14 cam space
+          const CX = 530;             // face sits a little left so the note stays inside x 1020 at 1.10
+          const BX = 610, BY = 399;   // Beta's face in p13b cam space (mouth box centre)
+
+          gsap.set([P("p14"), P("shotB"), P("st"), P("ring"), P("flash"), P("bub")], { opacity: 0 });
+          gsap.set([P("shotA"), P("p12")], { opacity: 1 });
+          gsap.set(P("camA"), cam(1.06, FX, FY, CX, FY));
+          gsap.set(P("camB"), cam(1, BX, BY, BX, BY));
+
+          // ---- S21: cut in at 1.06, quick push to 1.09 on "Kuch bhi!" ----
+          move(P("camA"), cam(1.06, FX, FY, CX, FY), cam(1.085, FX, FY, CX, FY), 0, 0.3, "expo.out");
+          move(P("camA"), cam(1.085, FX, FY, CX, FY), cam(1.09, FX, FY, CX, FY), 0.3, CUT_F - 0.3);
+          const ST = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 2, 2, 1, 1, 1, 1, 3, 3, 3, 3, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0];
+          lipflap(tl, ["13-mummy-kuch-m0", "13-mummy-kuch-m1", "13-mummy-kuch-m2", "13-mummy-kuch-m3"], ST.slice(0, 25), 0);
+
+          // speech bubble names the line at once (speech starts 0.37), holds through the freeze
+          const B = P("bub");
+          tl.fromTo(B, { opacity: 0, scale: 0.4, rotation: -8 }, { opacity: 1, scale: 1, rotation: -3, duration: 0.24, ease: "back.out(2)", immediateRender: false }, 0.30);
+          tl.to(B, { scale: 1.03, rotation: -2, duration: 0.5, ease: "none" }, 0.54);
+          tl.to(B, { rotation: 1, scale: 1.02, duration: 0.3, ease: "sine.inOut" }, 1.10);
+          tl.to(B, { scale: 1.05, duration: CUT_B - 1.40, ease: "none" }, 1.40);
+          tl.set(B, { opacity: 0 }, CUT_B);
+
+          // ---- S22a: the freeze. p14 at the same transform, dead still 0.2 s, then micro push to 1.10 ----
+          tl.set(P("p12"), { opacity: 0 }, CUT_F);
+          tl.set(P("p14"), { opacity: 1 }, CUT_F);
+          move(P("camA"), cam(1.09, FX, FY, CX, FY), cam(1.10, FX, FY, CX, FY), HOLD, CUT_B - HOLD);
+          // the note flashes red at 1.10 (52.90 abs): paper blinks red twice, note pops, a red ring pulses round it
+          const N = P("note");
+          tl.fromTo(P("flash"), { opacity: 0 }, { opacity: 0.85, duration: 0.07, ease: "none", yoyo: true, repeat: 3, immediateRender: false }, 1.10);
+          tl.fromTo(N, { scale: 1, rotation: 0 }, { scale: 1.3, rotation: -6, duration: 0.12, ease: "back.out(2)", immediateRender: false }, 1.10);
+          tl.to(N, { scale: 1.15, rotation: 3, duration: 0.2, ease: "sine.inOut" }, 1.22);
+          tl.to(N, { scale: 1.12, rotation: 0, duration: 0.3, ease: "sine.inOut" }, 1.42);
+          tl.fromTo(P("ring"), { opacity: 0, scale: 1.5 }, { opacity: 1, scale: 1, duration: 0.18, ease: "power3.out", immediateRender: false }, 1.10);
+          tl.to(P("ring"), { scale: 1.08, duration: 0.14, ease: "sine.inOut", yoyo: true, repeat: 1 }, 1.30);
+          tl.to(P("ring"), { opacity: 0.8, duration: 0.15, ease: "none" }, 1.58);
+
+          // ---- S22b: Beta's sly grin, slow push 1.00 to 1.05 on his face (scene 14 opens at 1.05) ----
+          tl.set(P("shotA"), { opacity: 0 }, CUT_B);
+          tl.set(P("shotB"), { opacity: 1 }, CUT_B);
+          move(P("camB"), cam(1, BX, BY, BX, BY), cam(1.05, BX, BY, BX, BY), CUT_B, D - CUT_B - 0.013, "sine.out");
+          // sparkle on his grin 1.90 (53.70 abs)
+          draw("spk", 1.90, 0.16);
+          tl.fromTo(P("spk"), { scale: 0.4, rotation: 0 }, { scale: 1.15, rotation: 60, duration: 0.5, ease: "sine.out", immediateRender: false }, 1.90);
+          tl.to(P("spk"), { scale: 0, duration: 0.15, ease: "power2.in" }, 2.50);
+          // "Pakdi gayi!" pops 1.82, stays to the cut
+          const S = P("st");
+          tl.fromTo(S, { opacity: 0, scale: 0.4, rotation: 10, y: 40 }, { opacity: 1, scale: 1, rotation: -4, y: 0, duration: 0.34, ease: "back.out(1.7)", immediateRender: false }, 1.82);
+          tl.to(S, { rotation: -2, scale: 1.04, y: -6, duration: D - 2.16 - 0.013, ease: "none" }, 2.16);
+
+          window.__timelines["13-mummy-kuch"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

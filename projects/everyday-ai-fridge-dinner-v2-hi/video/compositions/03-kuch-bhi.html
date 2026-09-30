@@ -1,0 +1,156 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "Baloo 2"; font-weight: 800; font-style: normal; font-display: block; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+        [id="03-kuch-bhi-root"] { position: absolute; inset: 0; }
+        .stage { position: absolute; inset: 0; overflow: hidden; background: #2A1810; font-family: "Baloo 2", sans-serif; font-weight: 800; }
+        .cam, .shot, .sh, .kb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .shot { overflow: hidden; }
+        .kb img.panel { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; }
+        .mouth { display: block; }
+        .dd { position: absolute; overflow: visible; }
+        .dd path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+        .glow { position: absolute; border-radius: 50%; mix-blend-mode: screen; }
+        .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,10,4,.28) 0%, rgba(20,10,4,0) 14%, rgba(20,10,4,0) 74%, rgba(20,10,4,.32) 100%); }
+        .stk { position: absolute; transform-origin: 50% 50%; }
+        .stk-in { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; border: 9px solid #2A1810; border-radius: 40px; box-shadow: 12px 14px 0 #2A1810; line-height: 1; white-space: nowrap; letter-spacing: -0.01em; font-family: "Baloo 2", sans-serif; font-weight: 800; }
+        .stk-in span { display: block; padding-top: 8px; }
+      </style>
+
+      <div id="03-kuch-bhi-root" data-composition-id="03-kuch-bhi" data-width="1080" data-height="1920">
+        <div class="stage">
+<div class="shot" id="03-kuch-bhi-a"><div class="sh" id="03-kuch-bhi-ash"><div class="kb" id="03-kuch-bhi-akb"><img class="panel" src="assets/img/p04.png" alt="" /><img class="mouth" id="03-kuch-bhi-am0" src="assets/img/mouths/p04/mouth0.png" style="position:absolute; left:372.0px; top:789.8px; width:375.0px; height:375.0px; opacity:1" alt="" /><img class="mouth" id="03-kuch-bhi-am1" src="assets/img/mouths/p04/mouth1.png" style="position:absolute; left:372.0px; top:789.8px; width:375.0px; height:375.0px; opacity:0" alt="" /><img class="mouth" id="03-kuch-bhi-am2" src="assets/img/mouths/p04/mouth2.png" style="position:absolute; left:372.0px; top:789.8px; width:375.0px; height:375.0px; opacity:0" alt="" /><img class="mouth" id="03-kuch-bhi-am3" src="assets/img/mouths/p04/mouth3.png" style="position:absolute; left:372.0px; top:789.8px; width:375.0px; height:375.0px; opacity:0" alt="" /><div class="glow" id="03-kuch-bhi-pg" style="left:380px;top:820px;width:400px;height:400px;background:radial-gradient(closest-side, rgba(150,210,255,.55), rgba(120,190,255,0))"></div></div></div></div>
+<div class="shot" id="03-kuch-bhi-b" style="opacity:0"><div class="sh" id="03-kuch-bhi-bsh"><div class="kb" id="03-kuch-bhi-bkb"><img class="panel" src="assets/img/p06.png" alt="" /></div></div></div>
+<div class="shot" id="03-kuch-bhi-c" style="opacity:0"><div class="sh" id="03-kuch-bhi-csh"><div class="kb" id="03-kuch-bhi-ckb"><img class="panel" src="assets/img/p05.png" alt="" /></div></div></div>
+<div class="shade"></div>
+<div class="stk" id="03-kuch-bhi-bub" style="left:560px;top:560px;width:370px;height:160px;opacity:0;transform-origin:15% 100%"><svg class="dd" viewBox="0 0 370 260" style="left:0;top:0;width:370px;height:260px"><path d="M70 130 L40 225 L135 140 Z" style="fill:#FFFFFF" stroke="#2A1810" stroke-width="9" stroke-linejoin="round" /></svg><div class="stk-in" style="background:#FFFFFF;color:#2A1810;font-size:78px;border-radius:70px"><span>kuch bhi...</span></div></div>
+<div class="stk" id="03-kuch-bhi-stk" style="left:200px;top:270px;width:680px;height:150px;opacity:0"><div class="stk-in" style="background:#FF4D4D;color:#FFFFFF;font-size:104px"><span>Rule toda!</span></div></div>
+        </div>
+      </div>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const SID = "03-kuch-bhi", DUR = 3.221;
+
+          const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+          const NS = "http://www.w3.org/2000/svg";
+          const INK = "#2A1810";
+          const DEF = {
+            lines: { color: "#FFFFFF", out: INK, cw: 8, ow: 16, paths: ["M50 8 L50 36", "M14 30 L32 48", "M86 30 L68 48"] },
+            qmark: { color: "#FFC83D", out: INK, cw: 9, ow: 19, paths: ["M28 34 C28 10 74 8 74 34 C74 52 50 52 50 70", "M50 88 L50 89"] },
+            sparkle: { color: "#FFF3B0", out: INK, cw: 6, ow: 13, fill: true, paths: ["M50 6 C53 36 64 47 94 50 C64 53 53 64 50 94 C47 64 36 53 6 50 C36 47 47 36 50 6 Z"] },
+            sweat: { color: "#8FD3FF", out: INK, cw: 7, ow: 14, fill: true, paths: ["M50 8 C44 26 22 48 22 66 C22 84 36 94 50 94 C64 94 78 84 78 66 C78 48 56 26 50 8 Z", "M38 64 C36 72 40 80 46 82"] },
+            slap: { color: "#FFFFFF", out: INK, cw: 8, ow: 16, paths: ["M20 20 L38 38", "M50 6 L50 30", "M80 20 L62 38", "M8 56 L30 54"] }
+          };
+          function doodle(parent, name, kind, x, y, size, rot) {
+            const d = DEF[kind];
+            const svg = document.createElementNS(NS, "svg");
+            svg.setAttribute("viewBox", "0 0 100 100");
+            svg.setAttribute("class", "dd");
+            svg.setAttribute("id", SID + "-" + name);
+            svg.style.left = (x - size / 2) + "px"; svg.style.top = (y - size / 2) + "px";
+            svg.style.width = size + "px"; svg.style.height = size + "px";
+            gsap.set(svg, { rotation: rot, transformOrigin: "50% 50%", opacity: 0 });
+            const segs = [];
+            d.paths.forEach((pd, i) => {
+              const o = document.createElementNS(NS, "path");
+              o.setAttribute("d", pd); o.setAttribute("stroke", d.out); o.setAttribute("stroke-width", d.ow);
+              const c = document.createElementNS(NS, "path");
+              c.setAttribute("d", pd); c.setAttribute("stroke", d.color); c.setAttribute("stroke-width", d.cw);
+              if (d.fill && i === 0) { c.style.fill = d.color; c.style.fillOpacity = "0"; }
+              svg.appendChild(o); svg.appendChild(c);
+              segs.push([o, c]);
+            });
+            parent.appendChild(svg);
+            segs.forEach((pair) => pair.forEach((p) => { const L = p.getTotalLength() || 1; p.style.strokeDasharray = L; p.style.strokeDashoffset = L; p.__L = L; }));
+            return { svg, segs, fill: d.fill ? segs[0][1] : null };
+          }
+          function draw(tl, dd, t, dur, stag) {
+            tl.fromTo(dd.svg, { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(2)", immediateRender: false }, t);
+            dd.segs.forEach((pair, i) => pair.forEach((p) => {
+              tl.fromTo(p, { strokeDashoffset: p.__L }, { strokeDashoffset: 0, duration: dur, ease: "power2.out", immediateRender: false }, t + i * stag);
+            }));
+            if (dd.fill) tl.fromTo(dd.fill, { fillOpacity: 0 }, { fillOpacity: 1, duration: 0.12, ease: "none", immediateRender: false }, t + dur * 0.8);
+          }
+          function drawn(dd) {  // fully drawn from frame one
+            gsap.set(dd.svg, { opacity: 1 });
+            dd.segs.forEach((pair) => pair.forEach((p) => { p.style.strokeDashoffset = 0; }));
+            if (dd.fill) dd.fill.style.fillOpacity = "1";
+          }
+          function shake(tl, el, t, amp) {
+            const k = [[1, -0.6], [-0.9, 0.8], [0.7, -0.9], [-0.6, 0.5], [0.4, -0.3], [-0.2, 0.2], [0, 0]];
+            k.forEach((v, i) => tl.to(el, { x: v[0] * amp, y: v[1] * amp, duration: 0.04, ease: "none" }, t + i * 0.04));
+          }
+          const tl = gsap.timeline({ paused: true });
+          const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+          const cutTo = (from, to, t) => { tl.set(from, { opacity: 0 }, t); tl.set(to, { opacity: 1 }, t); };
+          /* BEGIN lipflap */
+          function lipflap(tl, ids, states, t0) {  // ids: [m0,m1,m2,m3] element ids; t0: scene time the line starts
+            const el = ids.map((i) => document.querySelector('[id="' + i + '"]'));
+            el.forEach((e, k) => gsap.set(e, { opacity: k === 0 ? 1 : 0 }));
+            let prev = 0;
+            states.forEach((s, f) => {
+              if (s === prev) return;
+              el.forEach((e, k) => tl.set(e, { opacity: k === s ? 1 : 0 }, t0 + f / 30));
+              prev = s;
+            });
+            el.forEach((e, k) => tl.set(e, { opacity: k === 0 ? 1 : 0 }, t0 + states.length / 30));  // rest after
+          }
+          /* END lipflap */
+          const mids = (tag) => [0, 1, 2, 3].map((k) => SID + "-" + tag + "m" + k);
+
+
+          const A = P("a"), B = P("b"), C = P("c");
+          const akb = P("akb"), bkb = P("bkb"), ckb = P("ckb");
+          const TF = 1.74, T1 = 2.19, T2 = 2.69;
+          set0(A, { opacity: 1 }); set0(B, { opacity: 0 }); set0(C, { opacity: 0 });
+          cutTo(A, B, T1); cutTo(B, C, T2);
+          lipflap(tl, mids("a"), [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 3, 3, 0, 0, 2, 2, 2, 2, 1, 1, 2, 2, 3, 3, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 0);
+          // ---- S05: bored Beta, slow drift, phone glow flicker
+          gsap.set(akb, { transformOrigin: "560px 1060px" });
+          set0(akb, { scale: 1.0 });
+          tl.to(akb, { scale: 1.04, duration: TF, ease: "none" }, 0);
+          const pg = P("pg");
+          set0(pg, { opacity: 0.5 });
+          [0.8, 0.45, 0.7, 0.5, 0.85, 0.55].forEach((o, i) => tl.to(pg, { opacity: o, duration: 0.14, ease: "sine.inOut" }, 0.05 + i * 0.28));
+          // speech bubble names the rule he just broke
+          const bub = P("bub");
+          set0(bub, { opacity: 0, scale: 0.3, rotation: -6 });
+          tl.to(bub, { opacity: 1, scale: 1, rotation: 3, duration: 0.25, ease: "back.out(1.8)" }, 0.82);
+          tl.to(bub, { scale: 1.04, rotation: 2, y: -6, duration: 0.85, ease: "sine.inOut" }, 1.07);
+          tl.to(bub, { scale: 1.1, rotation: -2, duration: 0.08, ease: "power2.out" }, 1.76);
+          tl.set(bub, { opacity: 0 }, T1);
+          // ---- S06a freeze: drift stops dead, one snap to 1.07, "Rule toda!" slams
+          tl.to(akb, { scale: 1.07, duration: 0.05, ease: "power4.out" }, 1.76);
+          const stk = P("stk");
+          set0(stk, { opacity: 0, scale: 1.9, rotation: -12 });
+          tl.to(stk, { opacity: 1, scale: 1, rotation: -5, duration: 0.14, ease: "back.out(1.1)" }, 1.79);
+          shake(tl, P("ash"), 1.86, 6);
+          tl.to(stk, { scale: 1.05, duration: 0.25, ease: "sine.inOut" }, 1.95);
+          tl.set(stk, { opacity: 0 }, T1);
+          // ---- S06b: Mummy already smiling, micro push, sparkle on her smile
+          gsap.set(bkb, { transformOrigin: "595px 571px" });
+          tl.fromTo(bkb, { scale: 1.0 }, { scale: 1.03, duration: T2 - T1, ease: "none", immediateRender: false }, T1);
+          const sp = doodle(bkb, "sp", "sparkle", 740, 520, 90, 0);
+          draw(tl, sp, 2.24, 0.12, 0);
+          tl.to(sp.svg, { rotation: 45, scale: 1.2, duration: 0.3, ease: "sine.inOut" }, 2.38);
+          // ---- S07 begins: Beta caught, push 1.00 to 1.05 over 12.90 to 16.18 (continues in 04-nahi)
+          gsap.set(ckb, { transformOrigin: "584.3px 977.8px" });
+          tl.fromTo(ckb, { scale: 1.0 }, { scale: 1.0 + 0.05 * (DUR - T2) / 3.28, duration: DUR - T2, ease: "none", immediateRender: false }, T2);
+          const sh = doodle(ckb, "sh", "lines", 590, 600, 150, 0);
+          draw(tl, sh, 2.72, 0.12, 0.03);
+          tl.to(sh.svg, { scale: 1.12, duration: 0.2, ease: "sine.inOut" }, 2.92);
+
+          if (tl.duration() > DUR) console.warn(SID + " timeline too long", tl.duration());
+          window.__timelines[SID] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

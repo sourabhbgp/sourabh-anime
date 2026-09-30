@@ -48,6 +48,18 @@ correct once; he should never have to say it again.
 - No em-dashes or en-dashes anywhere. No real names, numbers, addresses, money or health data
   (a clearly fictional prop amount like "₹ 4,860" on a cartoon bill is fine, listed in facts.md).
 
+## Emotion (Sourabh, 2026-09-30: "emotion is important, remember this")
+
+- Emotion is written into the script, line by line, before he sees it. A take with no emotion
+  "looks very bold" and gets rejected (fridge remake take one).
+- Each line's mood must be a real Eleven v3 tag (the `TAG` map in `scripts/eleven_dialogue.py`);
+  unknown words like "stern", "flat" pass through weakly.
+- Add inline reaction cues where a real person would make them: `[sighs]`, `[gulps]`,
+  `[laughs softly]`, `[gasps]`. `split_take.py` ignores them when matching words.
+- The narrator is a warm, amused storyteller (amused, warm, playful, friendly), not "confident"
+  on every line.
+- Cast only the characters the story needs; mom and son alone is fine.
+
 ## Length and pace
 
 - Dialogue comedy lands at about 2 words per second. Short lines, one idea each.

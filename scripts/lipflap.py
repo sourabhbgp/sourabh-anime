@@ -1,13 +1,20 @@
 """Anime-style lip flap: voice loudness per frame -> mouth state 0..3 (closed, half, open, wide).
 
-Usage: python lipflap.py <voice.wav> [fps] > states.json
+Usage: python scripts/lipflap.py <voice.wav> [fps] [--cap START END MAX]... > states.json
+  --cap: limit the mouth to MAX between START and END seconds (a hum "hmm" is lips nearly closed).
 Rules: open on syllable peaks, half in the dips between them; never open longer than 4 frames; hold each shape at least two
 frames; closed in pauses; the mouth leads the sound by one frame.
 """
 import json, subprocess, sys
 import numpy as np
 
-wav, fps = sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else 30
+args = sys.argv[1:]
+caps = []
+while "--cap" in args:
+    i = args.index("--cap")
+    caps.append(tuple(float(x) for x in args[i + 1:i + 4]))
+    del args[i:i + 4]
+wav, fps = args[0], int(args[1]) if len(args) > 1 else 30
 sr = 16000
 raw = subprocess.run(["ffmpeg", "-v", "error", "-i", wav, "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"],
                      capture_output=True, check=True).stdout
@@ -42,4 +49,7 @@ while i < len(states):
     i += 2
 out = out[:len(states)]
 out = out[1:] + [0]                                    # one frame ahead of the sound
+for a0, a1, mx in caps:
+    for f in range(int(a0 * fps), min(len(out), int(a1 * fps))):
+        out[f] = min(out[f], int(mx))
 json.dump({"fps": fps, "states": out}, sys.stdout)

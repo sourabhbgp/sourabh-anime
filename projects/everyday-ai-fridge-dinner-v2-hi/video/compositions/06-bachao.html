@@ -1,0 +1,148 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "Baloo 2"; font-weight: 800; font-style: normal; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+        [id="06-bachao-root"] { position: absolute; inset: 0; }
+        .b6-stage { position: absolute; inset: 0; overflow: hidden; background: #2A1810; font-family: "Baloo 2", sans-serif; font-weight: 800; }
+        .b6-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .b6-whip { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .b6-kb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .b6-kb img.panel { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; }
+        .b6-kb img.mouth { position: absolute; display: block; }
+        .b6-glow { position: absolute; left: 260px; top: 300px; width: 700px; height: 900px; border-radius: 50%;
+          background: radial-gradient(closest-side, rgba(215,235,255,.55), rgba(190,220,255,0)); mix-blend-mode: screen; }
+        .b6-streak { position: absolute; inset: 0; background: repeating-linear-gradient(180deg, rgba(255,236,200,.0) 0 22px, rgba(255,236,200,.55) 22px 30px, rgba(255,236,200,0) 30px 64px); }
+        .b6-stk { position: absolute; left: 110px; top: 262px; width: 460px; height: 230px; display: flex; flex-direction: column; align-items: center; justify-content: center;
+          background: #FF4F45; color: #FFFFFF; border: 9px solid #2A1810; border-radius: 40px; box-shadow: 12px 14px 0 #2A1810; white-space: nowrap; }
+        .b6-stk .a { font-size: 72px; line-height: 1; padding-top: 12px; }
+        .b6-stk .b { font-size: 124px; line-height: 0.95; letter-spacing: 0.01em; }
+        .b6-shot { position: absolute; inset: 0; overflow: hidden; background: #111; }
+        .b6-shot .kb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .b6-shot .kb img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; }
+        .b6-vf { position: absolute; inset: 0; }
+        .b6-br { position: absolute; width: 120px; height: 120px; border-color: #FFFFFF; border-style: solid; border-width: 0; filter: drop-shadow(0 2px 4px rgba(0,0,0,.5)); }
+        .b6-shut { position: absolute; left: 480px; top: 1360px; width: 120px; height: 120px; border-radius: 50%; border: 8px solid #FFFFFF; box-sizing: border-box; display: grid; place-items: center; }
+        .b6-shut i { display: block; width: 84px; height: 84px; border-radius: 50%; background: #FFFFFF; }
+        .b6-focus { position: absolute; left: 660px; top: 560px; width: 320px; height: 260px; border: 5px solid #FFD34D; border-radius: 10px; box-sizing: border-box; }
+        .b6-flash { position: absolute; inset: 0; background: #FFFFFF; opacity: 0; }
+      </style>
+
+      <div id="06-bachao-root" data-composition-id="06-bachao" data-width="1080" data-height="1920">
+        <div class="b6-stage">
+          <!-- S10: Beta at the open fridge, panicked, talking (p08) -->
+          <div class="b6-cam" id="06-bachao-cam">
+            <div class="b6-whip" id="06-bachao-whip">
+              <div class="b6-kb" id="06-bachao-kb">
+                <img class="panel" src="assets/img/p08.png" alt="" />
+                <img class="mouth" id="06-bachao-m0" src="assets/img/mouths/p08/mouth0.png" style="left:564.0px; top:359.2px; width:405px; height:405px; opacity:1" alt="" />
+                <img class="mouth" id="06-bachao-m1" src="assets/img/mouths/p08/mouth1.png" style="left:564.0px; top:359.2px; width:405px; height:405px; opacity:0" alt="" />
+                <img class="mouth" id="06-bachao-m2" src="assets/img/mouths/p08/mouth2.png" style="left:564.0px; top:359.2px; width:405px; height:405px; opacity:0" alt="" />
+                <img class="mouth" id="06-bachao-m3" src="assets/img/mouths/p08/mouth3.png" style="left:564.0px; top:359.2px; width:405px; height:405px; opacity:0" alt="" />
+                <div class="b6-glow" id="06-bachao-glow"></div>
+              </div>
+            </div>
+            <div class="b6-streak" id="06-bachao-streak"></div>
+          </div>
+          <div class="b6-stk" id="06-bachao-stk"><div class="a">ChatGPT,</div><div class="b">SOS!</div></div>
+
+          <!-- S11: the real photo inside our own camera viewfinder -->
+          <div class="b6-shot" id="06-bachao-s11">
+            <div class="kb" id="06-bachao-kb11"><img src="assets/img/fridge-photo.png" alt="" /></div>
+            <div class="b6-vf">
+              <div class="b6-br" style="left:80px; top:260px; border-left-width:10px; border-top-width:10px; border-top-left-radius:18px"></div>
+              <div class="b6-br" style="left:880px; top:260px; border-right-width:10px; border-top-width:10px; border-top-right-radius:18px"></div>
+              <div class="b6-br" style="left:80px; top:1180px; border-left-width:10px; border-bottom-width:10px; border-bottom-left-radius:18px"></div>
+              <div class="b6-br" style="left:880px; top:1180px; border-right-width:10px; border-bottom-width:10px; border-bottom-right-radius:18px"></div>
+              <div class="b6-focus" id="06-bachao-focus"></div>
+              <div class="b6-shut" id="06-bachao-shut"><i id="06-bachao-shuti"></i></div>
+            </div>
+            <div class="b6-flash" id="06-bachao-flash"></div>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const SID = "06-bachao", DUR = 2.636;
+          const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+          const tl = gsap.timeline({ paused: true });
+          const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+          function shake(el, t, amp) {
+            const k = [[1, -0.6], [-0.9, 0.8], [0.7, -0.9], [-0.6, 0.5], [0.4, -0.3], [-0.2, 0.2], [0, 0]];
+            k.forEach((v, i) => tl.to(el, { x: v[0] * amp, y: v[1] * amp, duration: 0.04, ease: "none" }, t + i * 0.04));
+          }
+
+          /* BEGIN lipflap */
+          function lipflap(tl, ids, states, t0) {  // ids: [m0,m1,m2,m3] element ids; t0: scene time the line starts
+            const el = ids.map((i) => document.querySelector('[id="' + i + '"]'));
+            el.forEach((e, k) => gsap.set(e, { opacity: k === 0 ? 1 : 0 }));
+            let prev = 0;
+            states.forEach((s, f) => {
+              if (s === prev) return;
+              el.forEach((e, k) => tl.set(e, { opacity: k === s ? 1 : 0 }, t0 + f / 30));
+              prev = s;
+            });
+            el.forEach((e, k) => tl.set(e, { opacity: k === 0 ? 1 : 0 }, t0 + states.length / 30));  // rest after
+          }
+          /* END lipflap */
+
+          const CUT = 2.13, SHUT = 2.33;
+
+          // ---- S10 (0 to 2.13): whip pan in from the right, push on his face 1.02 to 1.05 ----
+          const whip = P("whip"), kb = P("kb");
+          gsap.set(whip, { transformOrigin: "540px 960px" });
+          tl.fromTo(whip, { x: 110, scale: 1.21 }, { x: 0, scale: 1, duration: 0.16, ease: "power3.out", immediateRender: true }, 0);
+          tl.fromTo(P("streak"), { opacity: 0.85, x: 0 }, { opacity: 0, x: -120, duration: 0.18, ease: "power2.out", immediateRender: true }, 0);
+          gsap.set(kb, { transformOrigin: "760px 620px" });
+          tl.fromTo(kb, { scale: 1.02 }, { scale: 1.05, duration: CUT, ease: "sine.inOut", immediateRender: true }, 0);
+          // cold fridge light pulses on him
+          const glow = P("glow");
+          set0(glow, { opacity: 0.35, scale: 1 });
+          tl.to(glow, { opacity: 0.7, scale: 1.06, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 5 }, 0.1);
+
+          // mouth: "ChatGPT, bachao!" (t0 = 0, beat start)
+          lipflap(tl, [SID + "-m0", SID + "-m1", SID + "-m2", SID + "-m3"],
+            [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 3, 3, 3, 3, 2, 2, 2, 2, 1, 1, 2, 2, 0, 0, 2, 2, 2, 2, 0, 0, 2, 2, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 3, 3, 1, 1, 2, 2, 3, 3, 1, 1, 3, 3, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 0);
+
+          // "ChatGPT, SOS!" sticker
+          const stk = P("stk");
+          set0(stk, { autoAlpha: 0, scale: 2.2, rotation: -14 });
+          // lands on "ChatGPT" (voice at 0.40), gets a second hit with the shake on "bachao" (1.65)
+          tl.to(stk, { autoAlpha: 1, scale: 1, rotation: -5, duration: 0.2, ease: "back.out(1.6)" }, 0.22);
+          tl.to(stk, { rotation: -2, y: -8, duration: 1.1, ease: "sine.inOut" }, 0.45);
+          tl.to(stk, { scale: 1.14, rotation: 3, duration: 0.08, ease: "power2.out" }, 1.55);
+          tl.to(stk, { scale: 1, rotation: -3, duration: 0.3, ease: "back.out(2.5)" }, 1.63);
+          shake(P("cam"), 1.55, 10);
+          tl.set(stk, { autoAlpha: 0 }, CUT);
+
+          // ---- S11 (2.13 to end): the real photo in our viewfinder, shutter ----
+          const s11 = P("s11"), kb11 = P("kb11");
+          set0(s11, { autoAlpha: 0 });
+          tl.set(s11, { autoAlpha: 1 }, CUT);
+          gsap.set(kb11, { transformOrigin: "540px 900px" });
+          tl.fromTo(kb11, { scale: 1.01 }, { scale: 1.04, duration: DUR - CUT - 0.01, ease: "sine.out", immediateRender: false }, CUT);
+          const focus = P("focus");
+          set0(focus, { scale: 1.35, opacity: 0 });
+          tl.to(focus, { scale: 1, opacity: 1, duration: 0.14, ease: "power3.out" }, CUT + 0.02);
+          tl.to(focus, { borderColor: "#35D08A", duration: 0.05, ease: "none" }, SHUT - 0.05);
+          const shuti = P("shuti");
+          set0(shuti, { scale: 1 });
+          tl.to(shuti, { scale: 0.72, duration: 0.05, ease: "power2.in" }, SHUT - 0.04);
+          tl.to(shuti, { scale: 1, duration: 0.14, ease: "back.out(2.5)" }, SHUT + 0.03);
+          const flash = P("flash");
+          set0(flash, { opacity: 0 });
+          tl.to(flash, { opacity: 0.95, duration: 0.03, ease: "none" }, SHUT);
+          tl.to(flash, { opacity: 0, duration: 0.1, ease: "power2.out" }, SHUT + 0.04);
+
+          window.__timelines[SID] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

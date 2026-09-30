@@ -22,6 +22,12 @@ Everything learned is in the `reel` skill (version two) and `references/script-r
   Mummy Kahani, Beta Chinku. **Characters and home:** `brand/characters/`.
 - **Ideas backlog:** `docs/ideas.md`. **Research:** `docs/research/` (read on demand).
 
+- **Reel three candidate** (2026-09-30, branch `reel/03-fridge-dinner-v2`): reel one's fridge plot
+  remade in the reel-two standard, "Kuch bhi ki saza", Mummy and Beta only, with **lip flap** (talking
+  mouths, approved on `lab/lip-flap/`). `projects/everyday-ai-fridge-dinner-v2-hi/out/final.mp4`
+  (71.5 s, pre-publish check 7.5/10, no blockers), `cover/cover.png`, `publish.md`. Waiting for
+  Sourabh's MP4 approval; YouTube version only after that (`youtube/` holds a parked ending take).
+
 ## Direction (Sourabh)
 
 - **Followers first:** funny family story first, one useful fact second. Informative-only series

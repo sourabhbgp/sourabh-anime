@@ -1,0 +1,171 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "Baloo 2"; font-weight: 800; font-style: normal; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+        @font-face { font-family: "Baloo 2"; font-weight: 600; font-style: normal; src: url("assets/fonts/baloo2-latin-600.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+        [id="08-options-root"] { position: absolute; inset: 0; }
+        /* ==== fridge chat look BEGIN (same block in 07-prompt, 08-options, 09-best) ====
+           Our own plain light chat, "ChatGPT" as plain grey text, no logo. Panel x 90..900, y 260..1440. */
+        .fc-stage, .fc-stage * { box-sizing: border-box; }
+        .fc-stage { position: absolute; inset: 0; overflow: hidden; background: #1D140E; font-family: "Baloo 2", sans-serif; }
+        .fc-bg { position: absolute; inset: 0; overflow: hidden; }
+        .fc-bg img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; filter: blur(26px) saturate(1.05) brightness(0.62); }
+        .fc-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .fc-panel { position: absolute; left: 90px; top: 260px; width: 810px; height: 1180px; border-radius: 36px; overflow: hidden; background: #FFFFFF; box-shadow: 0 40px 90px rgba(0,0,0,.5); }
+        .fc-head { position: absolute; left: 0; right: 0; top: 0; height: 84px; border-bottom: 2px solid #EFEFEF; display: flex; align-items: center; justify-content: center;
+          font-family: "Baloo 2", sans-serif; font-weight: 600; font-size: 40px; line-height: 1; padding-top: 6px; color: #7A7A7A; }
+        .fc-thumb { position: absolute; left: 40px; top: 104px; width: 150px; height: 191px; border-radius: 18px; overflow: hidden; background: #DDD; transform-origin: 0 0; }
+        .fc-thumb img { position: absolute; left: 0; top: 0; width: 100%; height: auto; display: block; }
+        .fc-ub { position: absolute; left: 204px; top: 104px; width: 576px; padding: 16px 26px 12px; border-radius: 30px; background: #F0F0F0;
+          font-family: "Baloo 2", sans-serif; font-weight: 600; font-size: 40px; line-height: 46px; color: #161616; }
+        .fc-ans { position: absolute; left: 36px; top: 318px; width: 740px; font-family: "Baloo 2", sans-serif; font-weight: 600; font-size: 40px; line-height: 48px; color: #161616; }
+        .fc-dots { position: absolute; left: 36px; top: 322px; width: 150px; height: 74px; border-radius: 37px; background: #F0F0F0; display: flex; align-items: center; justify-content: center; gap: 16px; }
+        .fc-dots i { display: block; width: 20px; height: 20px; border-radius: 50%; background: #555555; }
+        .fc-card { position: absolute; left: 30px; width: 750px; height: 220px; }
+        .fc-card .bg { position: absolute; left: 0; top: 0; width: 750px; height: 500px; background: #FFF4DF; border-radius: 28px / 63.6px; transform-origin: 0 0; transform: scaleY(0.44); box-shadow: 0 8px 20px rgba(90,60,20,.18); }
+        .fc-row { position: absolute; left: 0; top: 0; width: 750px; height: 220px; display: flex; align-items: center; gap: 26px; padding: 0 22px 0 24px; }
+        .fc-num { flex: 0 0 64px; width: 64px; height: 64px; border-radius: 50%; background: #2A2A2A; color: #FFFFFF; display: grid; place-items: center;
+          font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 40px; line-height: 1; padding-top: 6px; }
+        .fc-name { flex: 1 1 auto; font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 46px; line-height: 50px; color: #161616; padding-top: 6px; padding-left: 8px; }
+        .fc-hl { background-image: linear-gradient(#FFE066, #FFE066); background-repeat: no-repeat; background-position: 0 70%; background-size: 0% 78%; border-radius: 8px; }
+        .fc-chip { flex: 0 0 auto; display: flex; align-items: center; gap: 8px; height: 64px; padding: 0 18px 0 12px; border-radius: 32px; background: #ECE7DE; color: #2A2A2A;
+          font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 34px; line-height: 1; white-space: nowrap; }
+        .fc-chip .ic { position: relative; width: 40px; height: 40px; }
+        .fc-chip .ic svg { position: absolute; inset: 0; width: 40px; height: 40px; }
+        .fc-chip span { padding-top: 5px; }
+        .fc-chip .ic svg + svg { opacity: 0; }
+        .fc-use { position: absolute; left: 24px; top: 226px; width: 702px; display: flex; flex-wrap: wrap; gap: 16px 14px; }
+        .fc-use b { display: block; width: 100%; font-family: "Baloo 2", sans-serif; font-weight: 600; font-size: 38px; line-height: 40px; color: #8A7A60; }
+        .fc-use i { display: block; font-style: normal; padding: 12px 24px 4px; border-radius: 34px; background: #FFFFFF; border: 3px solid #E8D6B0;
+          font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 44px; line-height: 50px; color: #2A2A2A; white-space: nowrap; }
+        .fc-best { position: absolute; left: -9px; top: 45px; width: 130px; height: 130px; }
+        .fc-best svg { position: absolute; inset: 0; width: 130px; height: 130px; }
+        .fc-best b { position: absolute; left: 0; right: 0; top: 50px; text-align: center; font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 31px; line-height: 1; color: #2A1810; }
+        /* ==== fridge chat look END ==== */
+      </style>
+
+      <div id="08-options-root" data-composition-id="08-options" data-width="1080" data-height="1920">
+        <div class="fc-stage">
+          <div class="fc-bg"><img id="08-options-bgimg" src="assets/img/p08.png" alt="" /></div>
+          <div class="fc-cam" id="08-options-cam">
+            <div class="fc-panel" id="08-options-panel">
+              <div class="fc-head">ChatGPT</div>
+              <div class="fc-thumb"><img src="assets/img/fridge-photo.png" alt="" /></div>
+              <div class="fc-ub">Isse aadhe ghante mein kya ban sakta hai? Teen option do, best bhi batao.</div>
+              <div class="fc-dots" id="08-options-dots"><i id="08-options-d0"></i><i id="08-options-d1"></i><i id="08-options-d2"></i></div>
+              <div class="fc-ans" id="08-options-ans"></div>
+                <div class="fc-card" id="08-options-c1" style="top:440px">
+                  <div class="bg" id="08-options-c1bg"></div>
+                  <div class="fc-row">
+                    <div class="fc-num" id="08-options-c1num">1</div>
+                    <div class="fc-name"><span class="fc-hl" id="08-options-c1hl">Spicy Egg Fried Rice</span></div>
+                    <div class="fc-chip" id="08-options-c1chip"><div class="ic"><svg id="08-options-c1clk" viewBox="0 0 40 40"><circle cx="20" cy="21" r="15" fill="none" stroke="currentColor" stroke-width="4"/><path d="M20 12 L20 21 L26 25" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg><svg id="08-options-c1tick" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="#FFFFFF"/><path d="M11 21 L18 27 L29 14" fill="none" stroke="#1E9E5C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div><span>15-20 min</span></div>
+                  </div>
+                  <div class="fc-use" id="08-options-c1use"></div>
+                  <div class="fc-best" id="08-options-c1best"><svg viewBox="0 0 160 160"><path id="08-options-c1ros" d="M80.0 4.0 L92.5 17.2 L109.1 9.8 L115.6 26.8 L133.7 26.3 L133.2 44.4 L150.2 50.9 L142.8 67.5 L156.0 80.0 L142.8 92.5 L150.2 109.1 L133.2 115.6 L133.7 133.7 L115.6 133.2 L109.1 150.2 L92.5 142.8 L80.0 156.0 L67.5 142.8 L50.9 150.2 L44.4 133.2 L26.3 133.7 L26.8 115.6 L9.8 109.1 L17.2 92.5 L4.0 80.0 L17.2 67.5 L9.8 50.9 L26.8 44.4 L26.3 26.3 L44.4 26.8 L50.9 9.8 L67.5 17.2 Z" fill="#F2B33D" stroke="#2A1810" stroke-width="6" stroke-linejoin="round"/><circle cx="80" cy="80" r="50" fill="#FFD76A" stroke="#2A1810" stroke-width="5"/></svg><b>Best</b></div>
+                </div>
+                <div class="fc-card" id="08-options-c2" style="top:680px">
+                  <div class="bg" id="08-options-c2bg"></div>
+                  <div class="fc-row">
+                    <div class="fc-num" id="08-options-c2num">2</div>
+                    <div class="fc-name"><span class="fc-hl" id="08-options-c2hl">Palak Paneer + Rice</span></div>
+                    <div class="fc-chip" id="08-options-c2chip"><div class="ic"><svg id="08-options-c2clk" viewBox="0 0 40 40"><circle cx="20" cy="21" r="15" fill="none" stroke="currentColor" stroke-width="4"/><path d="M20 12 L20 21 L26 25" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg><svg id="08-options-c2tick" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="#FFFFFF"/><path d="M11 21 L18 27 L29 14" fill="none" stroke="#1E9E5C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div><span>25-30 min</span></div>
+                  </div>
+                </div>
+                <div class="fc-card" id="08-options-c3" style="top:920px">
+                  <div class="bg" id="08-options-c3bg"></div>
+                  <div class="fc-row">
+                    <div class="fc-num" id="08-options-c3num">3</div>
+                    <div class="fc-name"><span class="fc-hl" id="08-options-c3hl">Masala Egg &amp; Tomato Rice</span></div>
+                    <div class="fc-chip" id="08-options-c3chip"><div class="ic"><svg id="08-options-c3clk" viewBox="0 0 40 40"><circle cx="20" cy="21" r="15" fill="none" stroke="currentColor" stroke-width="4"/><path d="M20 12 L20 21 L26 25" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg><svg id="08-options-c3tick" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="#FFFFFF"/><path d="M11 21 L18 27 L29 14" fill="none" stroke="#1E9E5C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div><span>20-25 min</span></div>
+                  </div>
+                </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const SID = "08-options", DUR = 4.372;
+          const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+          const tl = gsap.timeline({ paused: true });
+          const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+          const clamp01 = (v) => Math.max(0, Math.min(1, v));
+          const hooks = [];
+          const hook = (fn) => hooks.push(fn);
+
+          // C2 and C3: the answer's first line, three cards on "teen", times go green on "aadhe ghante ke andar"
+          tl.fromTo(P("bgimg"), { scale: 1.12 }, { scale: 1.15, duration: DUR - 0.01, ease: "sine.inOut", immediateRender: true }, 0);
+          const cam = P("cam");
+          gsap.set(cam, { transformOrigin: "495px 360px" });
+          tl.fromTo(cam, { scale: 1 }, { scale: 1.06, duration: DUR - 0.01, ease: "none", immediateRender: true }, 0);
+
+          // loading dots carried over from 07, gone as the answer starts
+          const dots = P("dots");
+          set0(dots, { autoAlpha: 1 });
+          tl.set(dots, { autoAlpha: 0 }, 0.04);
+          const dd = [P("d0"), P("d1"), P("d2")];
+          const D0 = 3.54 - 3.807; // same phase as 07
+          hook((t) => {
+            dd.forEach((el, i) => {
+              const up = Math.max(0, Math.sin((t - D0) * 9 - i * 0.9));
+              el.style.transform = "translateY(" + (-12 * up).toFixed(1) + "px)";
+              el.style.opacity = (0.45 + 0.55 * up).toFixed(3);
+            });
+          });
+
+          // the real answer's first line types in
+          const ANS = "Haan, is fridge mein 30 minutes ke andar 3 solid options ban sakte hain:";
+          const ans = P("ans");
+          hook((t) => {
+            const n = Math.round(clamp01((t - 0.03) / 0.75) * ANS.length);
+            const s = ANS.slice(0, n);
+            if (ans.__l !== s) { ans.textContent = s; ans.__l = s; }
+          });
+
+          // three cards pop, one per beat of "teen"
+          [1, 2, 3].forEach((k, i) => {
+            const c = P("c" + k);
+            set0(c, { autoAlpha: 0, y: 60, scale: 0.9, transformOrigin: "50% 50%" });
+            tl.to(c, { autoAlpha: 1, y: 0, scale: 1, duration: 0.32, ease: "back.out(1.4)" }, 1.1 + i * 0.2);
+          });
+          set0(P("c1best"), { autoAlpha: 0 });
+          set0(P("c1use"), { autoAlpha: 0 });
+
+          // the cards breathe one after another while the narrator counts (no still stretch)
+          [1, 2, 3].forEach((k, i) => {
+            tl.to(P("c" + k), { scale: 1.025, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 1 }, 1.95 + i * 0.22);
+          });
+          // the drumroll starts under the end of the line: card 1 begins to pulse (09 carries on)
+          tl.to(P("c1"), { scale: 1.035, duration: 0.11, ease: "sine.inOut", yoyo: true, repeat: 3 }, 3.92);
+          // the time chips turn green with a tick
+          [1, 2, 3].forEach((k, i) => {
+            const t = 2.83 + i * 0.2;
+            const chip = P("c" + k + "chip"), clk = P("c" + k + "clk"), tick = P("c" + k + "tick");
+            set0(chip, { backgroundColor: "#ECE7DE", color: "#2A2A2A", scale: 1 });
+            set0(clk, { autoAlpha: 1 });
+            set0(tick, { autoAlpha: 0, scale: 0.3, transformOrigin: "50% 50%" });
+            tl.to(chip, { backgroundColor: "#2DBE73", color: "#FFFFFF", duration: 0.08, ease: "none" }, t);
+            tl.to(chip, { scale: 1.12, duration: 0.08, ease: "power2.out" }, t);
+            tl.to(chip, { scale: 1, duration: 0.2, ease: "back.out(2.5)" }, t + 0.08);
+            tl.to(clk, { autoAlpha: 0, duration: 0.06, ease: "none" }, t);
+            tl.to(tick, { autoAlpha: 1, scale: 1, duration: 0.2, ease: "back.out(2.6)" }, t);
+          });
+
+          const pr = { t: 0 };
+          const render = (t) => hooks.forEach((h) => h(t));
+          tl.to(pr, { t: DUR - 0.005, duration: DUR - 0.005, ease: "none", onUpdate: () => render(pr.t) }, 0);
+          render(0);
+          window.__timelines[SID] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

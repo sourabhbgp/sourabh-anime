@@ -94,6 +94,15 @@ python3 scripts/eleven_dialogue.py projects/<reel>/script-hi.txt projects/<reel>
   out ~464 px wide; Real-ESRGAN makes them sharp at 1440). Keep an `ART-MAP.md` (which grid slot
   is which panel) so `video/assets/img/` can be rebuilt.
 - Check all panels on one contact sheet before scenes.
+- **Talking panels get lip flap** (approved 2026-09-30, `lab/lip-flap/`): waist-up, face about a
+  third of the panel width (under ~300 px on the 1080 frame the flap reads small), mouth closed and
+  clear. Per panel: `scripts/align_mouths.py crop` the face box, upload `face-1024.png` to the art
+  chat for a 2x2 mouth grid (closed, slightly open, open, wide, in the panel's mood), then
+  `align_mouths.py cut` (lines up, skin-matches, feathers; check `check.png`). States per beat:
+  `scripts/lipflap.py <beat.wav>` (`--cap` keeps a hum closed). Write `video/LIPFLAP.md` (positions
+  in cam space plus the snippet) for the scene agents; model: the fridge remake's.
+- In the art chat, send with the Send button, not Return (a long typed prompt was lost once);
+  download only after the new image's alt appears (a too-early fetch saved the previous grid).
 
 ### 7. Sound and music
 - SFX from Wikimedia Commons (CC0 / public domain / CC BY only, generic User-Agent, no personal
@@ -153,8 +162,10 @@ The title must read as natural Hindi on its own: no half-phrases.
   Photos "Limit Access").
 
 ### 13. YouTube Shorts (@thesourabhanime, rules in `docs/research/youtube-shorts.md`)
+- **Only after Sourabh approves the Instagram final MP4** (his rule, 2026-09-30: building both at
+  once means redoing both if anything is wrong). No YouTube voice line, scene or render before that.
 - Same MP4 except the ending: the narrator says "subscribe karo" and the sticker reads
-  "Subscribe karo". Record both endings in the voice step so they match; reel two re-voiced only
+  "Subscribe karo". Re-voice only the last line then; reel two re-voiced only
   its last line (`projects/everyday-ai-ac-16-hi/youtube/`, a context line before it and a guard
   line after it, 3 takes, keep one Whisper hears exactly, pad to the old beat length).
 - Render the variant in a copy of the reel (scratchpad), never over `final.mp4`; output
@@ -184,3 +195,8 @@ The title must read as natural Hindi on its own: no half-phrases.
   take's clock (this once silenced every beat after the first).
 - ElevenLabs Text to Dialogue ignores the `speed` setting; pace is applied in `split_take.py`.
 - No OS screen recorder: build visuals, don't record them.
+- `split_take.py` word times can be off by up to about 1 s on some beats (fridge remake 06, 07,
+  09): the lip flap is safe (it reads loudness), but stickers keyed to spec words land late. Tell
+  scene agents to check word times against the beat wav's loudness before timing a sticker.
+- Cover: build it as HTML (`cover/cover.html`, Baloo 2 from `video/assets/fonts`) and render with
+  headless Chrome (`--headless=new --window-size=1080,1920 --screenshot`), so it can be edited.

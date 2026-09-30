@@ -1,0 +1,43 @@
+# Publish: Kuch bhi ki saza (Hindi, fridge remake)
+
+Not posted yet. Posting is Sourabh's action. Upload `out/final.mp4` (after the final render), cover
+`cover/cover.png` (source `cover/cover.html`, rendered with headless Chrome). Caption rules:
+`docs/research/captions.md`.
+
+## Caption (copy from here)
+
+Aaj dinner mein kya banega? Fridge ki photo ChatGPT ko dikhao 🍳
+
+Ek baat: ChatGPT ne wahi cheezein use ki jo photo mein saaf dikh rahi thi. Toh photo fridge ka darwaza poora khol ke, achhi roshni mein lo.
+
+Aapke ghar sabse jaldi kaunsi dish ban jaati hai? 👇
+
+(Cartoon aur awaazein AI se bani hain. ChatGPT ka jawab asli hai.)
+
+#ChatGPTHindi #KitchenTips #AIjugaad
+
+## Pinned comment (post and pin right after Share)
+
+```
+Music: "Pixel Peeker Polka - faster" and "Easy Lemon" by Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0
+http://creativecommons.org/licenses/by/4.0/
+Cut, joined and mixed under our voices for this reel.
+```
+
+## Why each block is there
+
+- **Line 1** has the search words ("dinner mein kya banega", "fridge ki photo", "ChatGPT") and
+  works alone in the feed; it does not give away the twist.
+- **The caveat** is the run's own basis: the pick used "jo ingredients clearly dikh rahe hain"
+  (`media/runs/2026-09-28-fridge-hindi.md`), so the tip (open the door fully) adds what the video
+  cannot say, nothing stronger than the run.
+- **The question** is a different one from the video's ("kuch bhi kaun bolta hai"), easy for a
+  mummy to answer in a few words.
+- **No bait asks**, 3 hashtags with the fixed brand tag, one AI line, credit in the pinned comment.
+
+## Settings (Instagram, @sourabh.anime)
+
+Crop Original; cover from `cover/cover.png`; "Add AI label" ON; alt text: "Cartoon family: Mummy
+bans the words kuch bhi, Beta says them and has to cook, asks ChatGPT with a fridge photo, makes
+egg fried rice, then Mummy says kuch bhi herself." Comments ON, auto-captions OFF.

@@ -87,7 +87,8 @@ def main():
     parsed, holds, paces = [], {}, []
     for raw in script.read_text().splitlines():
         if m := re.match(r"\[(?:([A-Z]+), )?\w+, (\w+)\] (.+)", raw.strip()):
-            parsed.append((m.group(1), m.group(3)))
+            # inline v3 audio tags ([sighs], [laughs]...) are performance cues, not words
+            parsed.append((m.group(1), re.sub(r"\[[^\]]*\]\s*", "", m.group(3)).strip()))
             paces.append(m.group(2))
         elif h := re.match(r"#\s*(?:HOLD|LEAD)\s+([\d.]+)", raw.strip()):
             # after a line: silence after that beat; before the first line: extra lead-in

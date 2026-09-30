@@ -1,0 +1,203 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: 'Baloo 2'; font-weight: 800; font-style: normal; src: url('assets/fonts/baloo2-latin-800.woff2') format('woff2'); }
+
+        [id="11-hotel-root"] { position: absolute; inset: 0; overflow: hidden; }
+        .stage { position: absolute; inset: 0; overflow: hidden; font-family: 'Baloo 2', sans-serif; font-weight: 800; }
+        .shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+        .shk { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 0 0; }
+        .cam img.panel { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+        .vig { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,10,30,.24) 0%, rgba(5,10,30,0) 18%, rgba(5,10,30,0) 74%, rgba(5,10,30,.34) 100%); }
+
+        /* our text on the drawn blank note, small (the fridge through the doorway) */
+        .note { position: absolute; left: 927px; top: 672px; width: 62px; height: 132px; transform-origin: 31px 12px; }
+        .note .txt { position: absolute; left: 0; right: 0; top: 36px; text-align: center; font-size: 21px; line-height: 0.95; color: #16110A; letter-spacing: -0.03em; transform: rotate(-3deg); }
+        .note svg { position: absolute; left: 6px; top: 33px; width: 50px; height: 54px; overflow: visible; opacity: 0.85; }
+
+        .doodle { position: absolute; overflow: visible; }
+        .doodle path { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
+        .ink { stroke: #1B1206; stroke-width: 16; }
+        .gold { stroke: #FFC83D; stroke-width: 8; }
+        .steam { filter: blur(2.5px); }
+        .steam path { fill: none; stroke: rgba(255,255,255,0.7); stroke-width: 16; stroke-linecap: round; stroke-dasharray: 0.22 0.78; }
+
+        .sticker { position: absolute; opacity: 0; }
+        .card { display: block; padding: 10px 36px 4px; border-radius: 34px; background: #FFFFFF; border: 9px solid #1B1206; box-shadow: 0 12px 0 #1B1206; color: #1B1206; text-align: center; white-space: nowrap; }
+        .stars { display: flex; justify-content: center; gap: 6px; height: 46px; }
+        .stars svg { width: 46px; height: 46px; display: block; overflow: visible; }
+        .big { font-size: 76px; line-height: 1.0; }
+        .pill { display: block; padding: 10px 44px 0; border-radius: 999px; background: #FFC83D; border: 9px solid #1B1206; box-shadow: 0 14px 0 #1B1206; font-size: 84px; line-height: 1.12; color: #1B1206; white-space: nowrap; }
+        .red { color: #E8452C; }
+      </style>
+
+      <div id="11-hotel-root" data-composition-id="11-hotel" data-width="1080" data-height="1920">
+        <div class="stage">
+
+          <!-- S19: Mummy at the table, "Waah! Hotel jaisa! Ek plate aur!" (p12, TALKING) -->
+          <div class="shot" id="11-hotel-shotA">
+            <div class="shk" id="11-hotel-shkA">
+              <div class="cam" id="11-hotel-camA">
+                <img class="panel" src="assets/img/p12.png" alt="" />
+                <div class="note" id="11-hotel-note">
+                  <div class="txt">KUCH<br />BHI</div>
+                  <svg viewBox="0 0 84 96"><path d="M10 12 L 74 84 M 74 12 L 10 84" stroke="#E0321E" stroke-width="7" stroke-linecap="round" fill="none" /></svg>
+                </div>
+                <img class="mouth" id="11-hotel-m0" src="assets/img/mouths/p12/mouth0.png" style="position:absolute; left:368.2px; top:540px; width:405px; height:405px; opacity:1" alt="" />
+                <img class="mouth" id="11-hotel-m1" src="assets/img/mouths/p12/mouth1.png" style="position:absolute; left:368.2px; top:540px; width:405px; height:405px; opacity:0" alt="" />
+                <img class="mouth" id="11-hotel-m2" src="assets/img/mouths/p12/mouth2.png" style="position:absolute; left:368.2px; top:540px; width:405px; height:405px; opacity:0" alt="" />
+                <img class="mouth" id="11-hotel-m3" src="assets/img/mouths/p12/mouth3.png" style="position:absolute; left:368.2px; top:540px; width:405px; height:405px; opacity:0" alt="" />
+                <!-- "Waah" sparkles either side of her face -->
+                <svg class="doodle" id="11-hotel-spkL" style="left:300px; top:520px; width:80px; height:80px" viewBox="0 0 100 100">
+                  <path class="ink" pathLength="1" d="M50 8 Q 55 45 92 50 Q 55 55 50 92 Q 45 55 8 50 Q 45 45 50 8 Z" />
+                  <path class="gold" pathLength="1" d="M50 8 Q 55 45 92 50 Q 55 55 50 92 Q 45 55 8 50 Q 45 45 50 8 Z" />
+                </svg>
+                <svg class="doodle" id="11-hotel-spkR" style="left:760px; top:560px; width:66px; height:66px" viewBox="0 0 100 100">
+                  <path class="ink" pathLength="1" d="M50 8 Q 55 45 92 50 Q 55 55 50 92 Q 45 55 8 50 Q 45 45 50 8 Z" />
+                  <path class="gold" pathLength="1" d="M50 8 Q 55 45 92 50 Q 55 55 50 92 Q 45 55 8 50 Q 45 45 50 8 Z" />
+                </svg>
+                <svg class="doodle" id="11-hotel-spkP" style="left:840px; top:980px; width:60px; height:60px" viewBox="0 0 100 100">
+                  <path class="ink" pathLength="1" d="M50 8 Q 55 45 92 50 Q 55 55 50 92 Q 45 55 8 50 Q 45 45 50 8 Z" />
+                  <path class="gold" pathLength="1" d="M50 8 Q 55 45 92 50 Q 55 55 50 92 Q 45 55 8 50 Q 45 45 50 8 Z" />
+                </svg>
+                <!-- steam off her plate -->
+                <svg class="steam" id="11-hotel-steamA" style="position:absolute; left:640px; top:900px; width:170px; height:170px; overflow:visible" viewBox="0 0 170 170">
+                  <path pathLength="1" d="M35 165 C 15 130, 55 105, 35 70 C 20 45, 45 25, 35 0" />
+                  <path pathLength="1" d="M90 168 C 70 132, 110 105, 90 70 C 75 45, 100 25, 90 4" />
+                  <path pathLength="1" d="M140 162 C 120 128, 160 104, 140 70 C 125 45, 150 25, 140 0" />
+                </svg>
+              </div>
+            </div>
+            <div class="vig"></div>
+          </div>
+
+          <!-- S20 (start): Beta, proud, chest puff (p13; silent here, his line is scene 12) -->
+          <div class="shot" id="11-hotel-shotB" style="opacity:0">
+            <div class="cam" id="11-hotel-camB">
+              <img class="panel" src="assets/img/p13.png" alt="" />
+              <svg class="steam" id="11-hotel-steamB" style="position:absolute; left:640px; top:730px; width:220px; height:230px; overflow:visible" viewBox="0 0 220 230">
+                <path pathLength="1" d="M40 225 C 18 180, 62 150, 40 110 C 24 75, 52 45, 40 0" />
+                <path pathLength="1" d="M110 228 C 88 185, 132 150, 110 110 C 94 75, 122 45, 110 5" />
+                <path pathLength="1" d="M178 222 C 156 180, 200 150, 178 110 C 162 75, 190 45, 178 0" />
+              </svg>
+            </div>
+            <div class="vig"></div>
+          </div>
+
+          <!-- "5 star!" top band, x 120 to 560 -->
+          <div class="sticker" id="11-hotel-st5" style="left:150px; top:272px; transform-origin: 50% 50%;">
+            <div class="card">
+              <div class="stars">
+                <svg id="11-hotel-s1" viewBox="0 0 100 100"><path d="M50 6 L62 38 L96 38 L68 58 L79 92 L50 71 L21 92 L32 58 L4 38 L38 38 Z" fill="#FFC83D" stroke="#1B1206" stroke-width="8" stroke-linejoin="round" /></svg>
+                <svg id="11-hotel-s2" viewBox="0 0 100 100"><path d="M50 6 L62 38 L96 38 L68 58 L79 92 L50 71 L21 92 L32 58 L4 38 L38 38 Z" fill="#FFC83D" stroke="#1B1206" stroke-width="8" stroke-linejoin="round" /></svg>
+                <svg id="11-hotel-s3" viewBox="0 0 100 100"><path d="M50 6 L62 38 L96 38 L68 58 L79 92 L50 71 L21 92 L32 58 L4 38 L38 38 Z" fill="#FFC83D" stroke="#1B1206" stroke-width="8" stroke-linejoin="round" /></svg>
+                <svg id="11-hotel-s4" viewBox="0 0 100 100"><path d="M50 6 L62 38 L96 38 L68 58 L79 92 L50 71 L21 92 L32 58 L4 38 L38 38 Z" fill="#FFC83D" stroke="#1B1206" stroke-width="8" stroke-linejoin="round" /></svg>
+                <svg id="11-hotel-s5" viewBox="0 0 100 100"><path d="M50 6 L62 38 L96 38 L68 58 L79 92 L50 71 L21 92 L32 58 L4 38 L38 38 Z" fill="#FFC83D" stroke="#1B1206" stroke-width="8" stroke-linejoin="round" /></svg>
+              </div>
+              <div class="big"><span class="red">5</span> star!</div>
+            </div>
+          </div>
+
+          <!-- "Masterchef Beta" bottom band -->
+          <div class="sticker" id="11-hotel-stM" style="left:60px; right:140px; top:1180px; display:flex; justify-content:center;">
+            <div class="pill">Masterchef <span class="red">Beta</span></div>
+          </div>
+
+        </div>
+      </div>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const P = (n) => document.querySelector('[id="11-hotel-' + n + '"]');
+          const Q = (n) => document.querySelectorAll('[id="11-hotel-' + n + '"] path');
+          const tl = gsap.timeline({ paused: true });
+          const cam = function (s, px, py, cx, cy, m) {
+            m = m || 0;
+            const cl = (v, lo) => Math.min(-m, Math.max(lo + m, v));
+            return { scale: s, x: cl(cx - s * px, 1080 - 1080 * s), y: cl(cy - s * py, 1920 - 1920 * s) };
+          };
+          const move = (el, a, b, t, d, ease) => tl.fromTo(el, a, Object.assign({ duration: d, ease: ease || "none", immediateRender: false }, b), t);
+          const draw = (n, t, d) => tl.fromTo(Q(n), { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: d, ease: "power2.out", stagger: 0.04, immediateRender: false }, t);
+
+          /* BEGIN lipflap */
+          function lipflap(tl, ids, states, t0) {  // ids: [m0,m1,m2,m3] element ids; t0: scene time the line starts
+            const el = ids.map((i) => document.querySelector('[id="' + i + '"]'));
+            el.forEach((e, k) => gsap.set(e, { opacity: k === 0 ? 1 : 0 }));
+            let prev = 0;
+            states.forEach((s, f) => {
+              if (s === prev) return;
+              el.forEach((e, k) => tl.set(e, { opacity: k === s ? 1 : 0 }, t0 + f / 30));
+              prev = s;
+            });
+            el.forEach((e, k) => tl.set(e, { opacity: k === 0 ? 1 : 0 }, t0 + states.length / 30));  // rest after
+          }
+          /* END lipflap */
+
+          const D = 4.438;      // spec
+          const CUT_B = 3.45;   // 48.30 abs: speech done (48.25), cut to proud Beta
+          // Mummy's face (mouth box centre) in p12 cam space
+          const FX = 570, FY = 742;
+
+          gsap.set(P("shotB"), { opacity: 0 });
+          gsap.set(P("shotA"), { opacity: 1 });
+          gsap.set([P("st5"), P("stM")], { opacity: 0 });
+          gsap.set(P("camA"), cam(1, FX, FY, FX, FY));
+
+          // ---- S19: slow push 1.00 to 1.06 on her face (drifts a little left so the note stays inside) ----
+          move(P("camA"), cam(1, FX, FY, FX, FY), cam(1.06, FX, FY, 556, FY), 0, CUT_B, "sine.inOut");
+          // "Ek" 2.42: the plate goes out, a 12 px nudge screen-right
+          tl.fromTo(P("shkA"), { x: 0 }, { x: 12, duration: 0.22, ease: "power3.out", immediateRender: false }, 2.30);
+          // gasp sparkles
+          draw("spkL", 0.05, 0.18);
+          draw("spkR", 0.12, 0.18);
+          tl.fromTo(P("spkL"), { scale: 0.4, rotation: -30 }, { scale: 1.15, rotation: 40, duration: 0.9, ease: "sine.out", immediateRender: false }, 0.05);
+          tl.fromTo(P("spkR"), { scale: 0.4, rotation: 30 }, { scale: 1.1, rotation: -40, duration: 0.9, ease: "sine.out", immediateRender: false }, 0.12);
+          tl.to([P("spkL"), P("spkR")], { scale: 0, duration: 0.2, ease: "power2.in" }, 1.0);
+          // plate sparkle on "plate" 2.96
+          draw("spkP", 2.82, 0.16);
+          tl.fromTo(P("spkP"), { scale: 0.4, rotation: 0 }, { scale: 1.2, rotation: 60, duration: 0.45, ease: "sine.out", immediateRender: false }, 2.82);
+          tl.to(P("spkP"), { scale: 0, duration: 0.15, ease: "power2.in" }, 3.28);
+          // plate steam
+          tl.fromTo(Q("steamA"), { strokeDashoffset: 0 }, { strokeDashoffset: -0.9, duration: CUT_B, ease: "none", stagger: 0.2, immediateRender: false }, 0);
+          tl.fromTo(P("steamA"), { y: 0, opacity: 0.8 }, { y: -30, opacity: 0.8, duration: CUT_B, ease: "none", immediateRender: false }, 0);
+
+          // her line (states sliced at the cut; speech ends 3.37)
+          const ST = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 1, 1, 2, 2, 3, 3, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 2, 2, 0, 0, 3, 3, 3, 3, 2, 2, 3, 3, 1, 1, 0, 0, 3, 3, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 2, 2, 0, 0, 2, 2, 3, 3, 1, 1, 2, 2, 3, 3, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0];
+          lipflap(tl, ["11-hotel-m0", "11-hotel-m1", "11-hotel-m2", "11-hotel-m3"], ST.slice(0, 103), 0);
+
+          // "5 star!" before "Hotel" 1.30
+          const S5 = P("st5");
+          tl.fromTo(S5, { opacity: 0, scale: 0.4, rotation: 10, y: 40 }, { opacity: 1, scale: 1, rotation: -4, y: 0, duration: 0.34, ease: "back.out(1.7)", immediateRender: false }, 1.15);
+          ["s1", "s2", "s3", "s4", "s5"].forEach((s, i) => tl.fromTo(P(s), { scale: 0, rotation: -60 }, { scale: 1, rotation: 0, duration: 0.28, ease: "back.out(2.2)", immediateRender: false }, 1.26 + i * 0.07));
+          tl.to(S5, { rotation: -2, scale: 1.04, y: -8, duration: CUT_B - 1.49, ease: "none" }, 1.49);
+          tl.set(S5, { opacity: 0 }, CUT_B);
+
+          // ---- S20: cut to Beta, chest puff 1.00 to 1.03, holds for his line (scene 12 opens at 1.035) ----
+          tl.set(P("shotA"), { opacity: 0 }, CUT_B);
+          tl.set(P("shotB"), { opacity: 1 }, CUT_B);
+          const BX = 677, BY = 381;   // Beta's face in p13 cam space (mouth box centre)
+          gsap.set(P("camB"), cam(1, BX, BY, BX, BY));
+          move(P("camB"), cam(1, BX, BY, BX, BY), cam(1.03, BX, BY, BX, BY), 3.50, 0.3, "back.out(2)");
+          move(P("camB"), cam(1.03, BX, BY, BX, BY), cam(1.035, BX, BY, BX, BY), 3.80, D - 3.80);
+          // kadhai steam (continues in scene 12 from offset -0.247)
+          tl.fromTo(Q("steamB"), { strokeDashoffset: 0 }, { strokeDashoffset: -0.247, duration: D - CUT_B, ease: "none", immediateRender: false }, CUT_B);
+          gsap.set(P("steamB"), { opacity: 0.75 });
+          // "Masterchef Beta" pops 3.55, exits 4.40
+          const SM = P("stM");
+          tl.fromTo(SM, { opacity: 0, scale: 0.4, rotation: -8, y: 40 }, { opacity: 1, scale: 1, rotation: 3, y: 0, duration: 0.32, ease: "back.out(1.7)", immediateRender: false }, 3.55);
+          // holds to the cut; scene 12 carries it on from exactly this state (rotation 1, scale 1.03) and exits it at 1.05 to 1.25
+          tl.to(SM, { rotation: 1, scale: 1.03, duration: D - 3.87, ease: "none" }, 3.87);
+
+          window.__timelines["11-hotel"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

@@ -66,6 +66,15 @@ def prepare_music(music, total, work):
     # most tracks carry a long decay and silence at the ends: it would leave a
     # hole at every loop, so cut where the music is still playing; the final
     # fade makes the ending
+    raw = probe_len(music)
+    if abs(raw - total) <= 1.0:
+        # built to the reel's length (the reel skill's rule): play it once as it is, never trim or
+        # loop it (a trim once made reel two's 68.38 s track 67.26 s and the mixer looped it)
+        out = work / "music.wav"
+        gain = VOICE + 3 - loudness(music)
+        run(["ffmpeg", "-v", "error", "-y", "-i", str(music), "-af",
+             f"volume={gain:.2f}dB,apad=whole_dur={total:.3f}", "-ar", "48000", "-ac", "2", str(out)])
+        return out, max(0.0, probe_len(out) - total)
     trim = "silenceremove=start_periods=1:start_threshold={}dB"
     clean = work / "music-trimmed.wav"
     run(["ffmpeg", "-v", "error", "-y", "-i", str(music), "-af",

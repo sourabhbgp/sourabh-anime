@@ -2,6 +2,8 @@
 
 Usage: python3 scripts/eleven_dialogue.py <script.txt> <out.mp3> [cast.json]
 Script lines: "[SPEAKER, mood, pace] text" (SPEAKER = a key of brand/voice/cast.json).
+The mood becomes the line's leading v3 audio tag; inline tags in the text ([sighs], [gulps],
+[laughs], [whispers]) pass through for emotion inside a line (split_take.py drops them).
 Uses Text to Dialogue (Eleven v3), so hand-offs between speakers sound like one scene. Voice
 Library ids work without adding them to My Voices. Then split with scripts/split_take.py as usual.
 """
@@ -26,7 +28,8 @@ TAG = {
     "teasing": "teasing", "warm": "warmly", "friendly": "cheerfully", "happy": "happy",
     "amused": "amused", "relieved": "relieved", "angry": "angry", "proud": "proudly",
     "sheepish": "sheepishly", "shouting": "shouting", "whispering": "whispers",
-    "sarcastic": "sarcastically",
+    "sarcastic": "sarcastically", "nervous": "nervously", "mischievous": "mischievously",
+    "surprised": "surprised", "panicked": "panicked", "distracted": "distracted",
 }
 
 inputs = []

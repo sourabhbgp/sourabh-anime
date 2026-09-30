@@ -1,0 +1,111 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: 'Baloo 2'; font-weight: 800; font-style: normal; src: url('assets/fonts/baloo2-latin-800.woff2') format('woff2'); }
+
+        [id="15-mummy-bachao-root"] { position: absolute; inset: 0; overflow: hidden; }
+        .stage { position: absolute; inset: 0; overflow: hidden; font-family: 'Baloo 2', sans-serif; font-weight: 800; }
+        .wrap { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 482px 780px; }
+        .cam img.panel { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+        .cam img.mouth { position: absolute; display: block; }
+        .vig { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,10,30,.22) 0%, rgba(5,10,30,0) 18%, rgba(5,10,30,0) 74%, rgba(5,10,30,.34) 100%); }
+        .sticker { position: absolute; left: 0; right: 0; display: flex; justify-content: center; opacity: 0; }
+        .pill { display: flex; align-items: center; gap: 18px; padding: 10px 40px 0; border-radius: 999px; background: #FFC83D; border: 9px solid #1B1206; box-shadow: 0 12px 0 #1B1206; font-size: 70px; line-height: 1.12; color: #1B1206; white-space: nowrap; }
+        .red { color: #E8452C; }
+        .doodle { position: absolute; overflow: visible; }
+        .doodle path { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
+        .ink { stroke: #1B1206; stroke-width: 10; }
+        .lit { stroke: #FFFFFF; stroke-width: 5; }
+      </style>
+
+      <div id="15-mummy-bachao-root" data-composition-id="15-mummy-bachao" data-width="1080" data-height="1920">
+        <div class="stage">
+          <div class="wrap" id="15-mummy-bachao-shk">
+            <div class="cam" id="15-mummy-bachao-cam">
+              <img class="panel" src="assets/img/p15.png" alt="" />
+              <img class="mouth" id="15-mummy-bachao-m0" src="assets/img/mouths/p15/mouth0.png" style="position:absolute; left:257.2px; top:499.5px; width:450px; height:450px; opacity:1" alt="" />
+              <img class="mouth" id="15-mummy-bachao-m1" src="assets/img/mouths/p15/mouth1.png" style="position:absolute; left:257.2px; top:499.5px; width:450px; height:450px; opacity:0" alt="" />
+              <img class="mouth" id="15-mummy-bachao-m2" src="assets/img/mouths/p15/mouth2.png" style="position:absolute; left:257.2px; top:499.5px; width:450px; height:450px; opacity:0" alt="" />
+              <img class="mouth" id="15-mummy-bachao-m3" src="assets/img/mouths/p15/mouth3.png" style="position:absolute; left:257.2px; top:499.5px; width:450px; height:450px; opacity:0" alt="" />
+            </div>
+          </div>
+          <div class="vig"></div>
+
+          <!-- panic marks beside Mummy's head, on "bachao" -->
+          <svg class="doodle" id="15-mummy-bachao-pan" style="left:130px; top:430px; width:130px; height:220px" viewBox="0 0 130 220">
+            <path class="ink" pathLength="1" d="M100 30 L 40 10 M 110 110 L 20 110 M 100 190 L 40 210" />
+            <path class="lit" pathLength="1" d="M100 30 L 40 10 M 110 110 L 20 110 M 100 190 L 40 210" />
+          </svg>
+
+          <!-- "Ab Mummy ki baari!" lands after "bachao" -->
+          <div class="sticker" id="15-mummy-bachao-st" style="top:1180px;">
+            <div class="pill">Ab <span class="red">Mummy</span> ki baari!</div>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          /* BEGIN lipflap */
+          function lipflap(tl, ids, states, t0) {  // ids: [m0,m1,m2,m3] element ids; t0: scene time the line starts
+            const el = ids.map((i) => document.querySelector('[id="' + i + '"]'));
+            el.forEach((e, k) => gsap.set(e, { opacity: k === 0 ? 1 : 0 }));
+            let prev = 0;
+            states.forEach((s, f) => {
+              if (s === prev) return;
+              el.forEach((e, k) => tl.set(e, { opacity: k === s ? 1 : 0 }, t0 + f / 30));
+              prev = s;
+            });
+            el.forEach((e, k) => tl.set(e, { opacity: k === 0 ? 1 : 0 }, t0 + states.length / 30));  // rest after
+          }
+          /* END lipflap */
+
+          const P = (n) => document.querySelector('[id="15-mummy-bachao-' + n + '"]');
+          const Q = (n) => document.querySelectorAll('[id="15-mummy-bachao-' + n + '"] path');
+          const tl = gsap.timeline({ paused: true });
+          const pop = (el, t, rot) => tl.fromTo(el, { opacity: 0, scale: 0.4, rotation: (rot || 0) + 10, y: 40 }, { opacity: 1, scale: 1, rotation: rot || 0, y: 0, duration: 0.36, ease: "back.out(1.7)", immediateRender: false }, t);
+          const D = 2.87;   // spec
+
+          gsap.set(P("cam"), { scale: 1.04, y: -16 });
+          gsap.set(P("shk"), { x: 0, y: 0 });
+          gsap.set(P("st"), { opacity: 0 });
+          gsap.set(P("pan"), { opacity: 1 });
+          gsap.set(Q("pan"), { strokeDashoffset: 1 });
+
+          // cut on action: the apron lands, the panel drops 16 px and settles
+          tl.fromTo(P("cam"), { y: -16 }, { y: 0, duration: 0.24, ease: "back.out(2.2)" }, 0);
+          // push on Mummy's face, 1.04 to 1.10 by "bachao" end (58.95 abs = 1.61)
+          tl.fromTo(P("cam"), { scale: 1.04 }, { scale: 1.10, duration: 1.61, ease: "power1.inOut" }, 0);
+          // hold drift (no more scale): a slow rise over the silence
+          tl.to(P("cam"), { y: -8, duration: D - 1.61 - 0.02, ease: "sine.inOut" }, 1.61);
+
+          // 12 px shake just before "bachao" (58.40 abs = 1.06)
+          [12, -10, 8, -5, 3, 0].forEach((x, i) => tl.to(P("shk"), { x: x, y: i % 2 ? 3 : -3, duration: 0.045, ease: "sine.inOut" }, 1.06 + i * 0.045));
+          tl.to(P("shk"), { y: 0, duration: 0.05 }, 1.33);
+          // panic marks draw on with the shout, then clear
+          tl.fromTo(Q("pan"), { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.16, ease: "power2.out", stagger: 0.03, immediateRender: false }, 1.08);
+          tl.fromTo(P("pan"), { x: 0 }, { x: -10, duration: 0.12, ease: "sine.inOut", yoyo: true, repeat: 5, immediateRender: false }, 1.26);
+          tl.to(P("pan"), { opacity: 0, duration: 0.2, ease: "power2.in" }, 2.0);
+
+          // "Ab Mummy ki baari!" 59.05 abs = 1.71
+          pop(P("st"), 1.71, -2);
+          tl.to(P("st"), { scale: 1.04, rotation: 1, duration: 0.8, ease: "sine.inOut" }, 2.07);
+          tl.to(P("st"), { opacity: 0, scale: 0.7, y: -30, duration: 0.2, ease: "power2.in" }, 2.64);
+
+          // Mummy's line, t0 = 0
+          lipflap(tl, ["15-mummy-bachao-m0", "15-mummy-bachao-m1", "15-mummy-bachao-m2", "15-mummy-bachao-m3"],
+            [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 3, 3, 2, 2, 1, 1, 0, 0, 3, 3, 0, 0, 3, 3, 1, 1, 3, 3, 2, 2, 2, 2, 2, 2, 1, 1, 3, 3, 3, 3, 3, 3, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 0);
+
+          window.__timelines["15-mummy-bachao"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

@@ -1,0 +1,102 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: 'Baloo 2'; font-weight: 800; font-style: normal; src: url('assets/fonts/baloo2-latin-800.woff2') format('woff2'); }
+
+        [id="14-aapka-root"] { position: absolute; inset: 0; overflow: hidden; }
+        .stage { position: absolute; inset: 0; overflow: hidden; font-family: 'Baloo 2', sans-serif; font-weight: 800; }
+        .wrap { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 610px 399px;  /* same anchor as scene 13 ends on (p13b face), no jump at the cut */ }
+        .cam img.panel { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+        .cam img.mouth { position: absolute; display: block; }
+        .vig { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,10,30,.22) 0%, rgba(5,10,30,0) 18%, rgba(5,10,30,0) 74%, rgba(5,10,30,.34) 100%); }
+        .sticker { position: absolute; left: 0; right: 0; display: flex; justify-content: center; opacity: 0; }
+        .pill { display: flex; align-items: center; gap: 18px; padding: 10px 42px 0; border-radius: 999px; background: #FFC83D; border: 9px solid #1B1206; box-shadow: 0 12px 0 #1B1206; font-size: 84px; line-height: 1.12; color: #1B1206; white-space: nowrap; }
+        .doodle { position: absolute; overflow: visible; }
+        .doodle path { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
+        .ink { stroke: #1B1206; stroke-width: 10; }
+        .lit { stroke: #FFFFFF; stroke-width: 5; }
+      </style>
+
+      <div id="14-aapka-root" data-composition-id="14-aapka" data-width="1080" data-height="1920">
+        <div class="stage">
+          <div class="wrap" id="14-aapka-slide">
+            <div class="wrap" id="14-aapka-jig">
+              <div class="cam" id="14-aapka-cam">
+                <img class="panel" src="assets/img/p13b.png" alt="" />
+                <img class="mouth" id="14-aapka-m0" src="assets/img/mouths/p13b/mouth0.png" style="position:absolute; left:422.2px; top:211.5px; width:375px; height:375px; opacity:1" alt="" />
+                <img class="mouth" id="14-aapka-m1" src="assets/img/mouths/p13b/mouth1.png" style="position:absolute; left:422.2px; top:211.5px; width:375px; height:375px; opacity:0" alt="" />
+                <img class="mouth" id="14-aapka-m2" src="assets/img/mouths/p13b/mouth2.png" style="position:absolute; left:422.2px; top:211.5px; width:375px; height:375px; opacity:0" alt="" />
+                <img class="mouth" id="14-aapka-m3" src="assets/img/mouths/p13b/mouth3.png" style="position:absolute; left:422.2px; top:211.5px; width:375px; height:375px; opacity:0" alt="" />
+              </div>
+            </div>
+          </div>
+          <div class="vig"></div>
+
+          <!-- laugh ticks beside his head (hehe marks), drawn during the laugh -->
+          <svg class="doodle" id="14-aapka-ha" style="left:190px; top:260px; width:160px; height:200px" viewBox="0 0 160 200">
+            <path class="ink" pathLength="1" d="M120 40 L 60 20 M 130 100 L 50 100 M 120 160 L 60 180" />
+            <path class="lit" pathLength="1" d="M120 40 L 60 20 M 130 100 L 50 100 M 120 160 L 60 180" />
+          </svg>
+        </div>
+      </div>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          /* BEGIN lipflap */
+          function lipflap(tl, ids, states, t0) {  // ids: [m0,m1,m2,m3] element ids; t0: scene time the line starts
+            const el = ids.map((i) => document.querySelector('[id="' + i + '"]'));
+            el.forEach((e, k) => gsap.set(e, { opacity: k === 0 ? 1 : 0 }));
+            let prev = 0;
+            states.forEach((s, f) => {
+              if (s === prev) return;
+              el.forEach((e, k) => tl.set(e, { opacity: k === s ? 1 : 0 }, t0 + f / 30));
+              prev = s;
+            });
+            el.forEach((e, k) => tl.set(e, { opacity: k === 0 ? 1 : 0 }, t0 + states.length / 30));  // rest after
+          }
+          /* END lipflap */
+
+          const P = (n) => document.querySelector('[id="14-aapka-' + n + '"]');
+          const Q = (n) => document.querySelectorAll('[id="14-aapka-' + n + '"] path');
+          const tl = gsap.timeline({ paused: true });
+          const D = 2.812;   // spec
+
+          // S22b continues with no cut: p13b from 1.05, anchored on his face, push to 1.10
+          gsap.set(P("cam"), { scale: 1.05 });
+          gsap.set([P("jig"), P("slide")], { x: 0, y: 0 });
+          gsap.set(P("ha"), { opacity: 1 });
+          gsap.set(Q("ha"), { strokeDashoffset: 1 });
+          tl.fromTo(P("cam"), { scale: 1.05 }, { scale: 1.10, duration: 2.3, ease: "sine.out" }, 0);
+
+          // the laugh (55.1 to 55.9 abs = 0.57 to 1.37): 3 px jiggle at about 5 Hz
+          tl.fromTo(P("jig"), { x: 0, y: 0 }, { x: 3, y: -2, duration: 0.05, ease: "sine.out", immediateRender: false }, 0.57);
+          for (let i = 0; i < 7; i++) {
+            const s = i % 2 === 0 ? -3 : 3;
+            tl.to(P("jig"), { x: s, y: i % 2 === 0 ? 1 : -2, duration: 0.1, ease: "sine.inOut" }, 0.62 + i * 0.1);
+          }
+          tl.to(P("jig"), { x: 0, y: 0, duration: 0.05, ease: "sine.out" }, 1.32);
+          // hehe ticks draw on, wobble, clear
+          tl.fromTo(Q("ha"), { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.16, ease: "power2.out", stagger: 0.02, immediateRender: false }, 0.6);
+          tl.fromTo(P("ha"), { x: 0, rotation: 0 }, { x: -8, rotation: -6, duration: 0.2, ease: "sine.inOut", yoyo: true, repeat: 3, immediateRender: false }, 0.78);
+          tl.to(P("ha"), { opacity: 0, duration: 0.2, ease: "power2.in" }, 1.42);
+
+          // 56.70 abs = 2.17: he steps toward Mummy with the apron, slide 20 px screen-left
+          tl.fromTo(P("slide"), { x: 0 }, { x: -20, duration: 0.34, ease: "power2.inOut", immediateRender: false }, 2.17);
+
+          // Beta's line, t0 = 0 (the beat's own audio start)
+          lipflap(tl, ["14-aapka-m0", "14-aapka-m1", "14-aapka-m2", "14-aapka-m3"],
+            [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 3, 3, 1, 1, 1, 1, 0, 0, 0, 0, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 2, 2, 1, 1, 3, 3, 2, 2, 3, 3, 3, 3, 0, 0, 1, 1, 3, 3, 2, 2, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 0);
+
+          window.__timelines["14-aapka"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

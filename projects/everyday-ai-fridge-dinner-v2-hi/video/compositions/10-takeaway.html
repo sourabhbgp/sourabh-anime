@@ -1,0 +1,192 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: 'Baloo 2'; font-weight: 800; font-style: normal; src: url('assets/fonts/baloo2-latin-800.woff2') format('woff2'); }
+
+        [id="10-takeaway-root"] { position: absolute; inset: 0; overflow: hidden; }
+        .stage { position: absolute; inset: 0; overflow: hidden; font-family: 'Baloo 2', sans-serif; font-weight: 800; }
+        .shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+        .shk { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 0 0; }
+        .cam img.panel { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+        .vig { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,10,30,.24) 0%, rgba(5,10,30,0) 18%, rgba(5,10,30,0) 74%, rgba(5,10,30,.34) 100%); }
+
+        /* our text on the drawn blank note (same style as the other note scenes) */
+        .note { position: absolute; left: 138px; top: 858px; width: 92px; height: 232px; transform-origin: 46px 20px; }
+        .note .txt { position: absolute; left: 0; right: 0; top: 64px; text-align: center; font-size: 33px; line-height: 0.95; color: #16110A; letter-spacing: -0.03em; transform: rotate(-3deg); }
+        .note svg { position: absolute; left: 8px; top: 58px; width: 76px; height: 84px; overflow: visible; opacity: 0.85; }
+
+        .steam { filter: blur(2.5px); }
+        .steam path { fill: none; stroke: rgba(255,255,255,0.7); stroke-width: 18; stroke-linecap: round; stroke-dasharray: 0.22 0.78; }
+        .aroma path { fill: none; stroke: #FFE6A8; stroke-width: 13; stroke-linecap: round; stroke-dasharray: 0.45 0.55; }
+        .flame { position: absolute; border-radius: 50%; background: radial-gradient(closest-side, rgba(120,190,255,.95), rgba(60,120,255,.55) 45%, rgba(60,120,255,0)); }
+
+        /* the lesson: one big card, built with the narrator */
+        .eqcard { position: absolute; left: 60px; top: 1030px; width: 540px; padding: 18px 24px 12px; background: #FFFFFF; border: 10px solid #1B1206; border-radius: 40px; box-shadow: 0 16px 0 #1B1206; text-align: center; color: #1B1206; opacity: 0; transform-origin: 50% 50%; }
+        .eqcard .ln { display: block; font-size: 82px; line-height: 1.06; white-space: nowrap; opacity: 0; }
+        .eqcard .ln.gold { display: inline-block; margin-top: 8px; padding: 6px 30px 0; border-radius: 24px; background: #FFC83D; border: 7px solid #1B1206; font-size: 86px; line-height: 1.04; }
+        .sticker { position: absolute; opacity: 0; }
+        .pill { display: flex; align-items: center; gap: 18px; padding: 10px 44px 0; border-radius: 999px; background: #FFC83D; border: 9px solid #1B1206; box-shadow: 0 14px 0 #1B1206; font-size: 92px; line-height: 1.12; color: #1B1206; white-space: nowrap; }
+        .pill svg { width: 78px; height: 78px; margin-top: -10px; overflow: visible; }
+      </style>
+
+      <div id="10-takeaway-root" data-composition-id="10-takeaway" data-width="1080" data-height="1920">
+        <div class="stage">
+
+          <!-- S17: Beta at the stove, wide (p09) -->
+          <div class="shot" id="10-takeaway-shotA">
+            <div class="cam" id="10-takeaway-camA">
+              <img class="panel" src="assets/img/p09.png" alt="" />
+              <div class="note" id="10-takeaway-noteA">
+                <div class="txt">KUCH<br />BHI</div>
+                <svg viewBox="0 0 84 96"><path d="M10 12 L 74 84 M 74 12 L 10 84" stroke="#E0321E" stroke-width="6" stroke-linecap="round" fill="none" /></svg>
+              </div>
+              <div class="flame" id="10-takeaway-flameA" style="left:470px; top:995px; width:150px; height:46px;"></div>
+              <svg class="steam" id="10-takeaway-steamA" style="position:absolute; left:450px; top:690px; width:180px; height:230px; overflow:visible" viewBox="0 0 180 230">
+                <path pathLength="1" d="M40 225 C 20 180, 60 150, 40 110 C 25 75, 50 45, 40 0" />
+                <path pathLength="1" d="M92 228 C 72 185, 112 150, 92 110 C 77 75, 102 45, 92 5" />
+                <path pathLength="1" d="M142 222 C 122 180, 162 150, 142 110 C 127 75, 152 45, 142 0" />
+              </svg>
+            </div>
+            <div class="vig"></div>
+          </div>
+
+          <!-- S18a: the kadhai toss, insert (p10) -->
+          <div class="shot" id="10-takeaway-shotB" style="opacity:0">
+            <div class="shk" id="10-takeaway-shkB">
+              <div class="cam" id="10-takeaway-camB">
+                <img class="panel" src="assets/img/p10.png" alt="" />
+                <div class="flame" id="10-takeaway-flameB" style="left:440px; top:1405px; width:470px; height:120px;"></div>
+                <svg class="steam" id="10-takeaway-steamB" style="position:absolute; left:240px; top:320px; width:600px; height:640px; overflow:visible" viewBox="0 0 600 640">
+                  <path pathLength="1" d="M90 630 C 50 520, 150 440, 100 330 C 60 240, 140 150, 100 0" />
+                  <path pathLength="1" d="M250 635 C 210 520, 310 440, 260 330 C 220 240, 300 150, 260 10" />
+                  <path pathLength="1" d="M410 630 C 370 520, 470 440, 420 330 C 380 240, 460 150, 420 0" />
+                  <path pathLength="1" d="M540 620 C 500 520, 590 450, 545 340 C 510 250, 580 170, 545 40" />
+                </svg>
+              </div>
+            </div>
+            <div class="vig"></div>
+          </div>
+
+          <!-- S18c: Mummy sniffs round the door (p11) -->
+          <div class="shot" id="10-takeaway-shotD" style="opacity:0">
+            <div class="shk" id="10-takeaway-shkD">
+              <div class="cam" id="10-takeaway-camD">
+                <img class="panel" src="assets/img/p11.png" alt="" />
+                <svg class="aroma" id="10-takeaway-aroma" style="position:absolute; left:0; top:0; width:1080px; height:1920px; overflow:visible" viewBox="0 0 1080 1920">
+                  <path pathLength="1" d="M120 520 C 220 460, 300 560, 400 500 S 580 430, 660 470 S 740 450, 770 425" />
+                  <path pathLength="1" d="M90 640 C 200 580, 290 680, 400 610 S 590 540, 680 560 S 750 500, 775 440" />
+                  <path pathLength="1" d="M160 420 C 260 370, 340 450, 440 400 S 600 360, 690 390 S 745 400, 768 415" />
+                </svg>
+              </div>
+            </div>
+            <div class="vig"></div>
+          </div>
+
+          <!-- the lesson card (S17 only), centred on the counter, below Beta's face -->
+          <div class="eqcard" id="10-takeaway-card">
+            <span class="ln" id="10-takeaway-c1">Fridge photo</span>
+            <span class="ln" id="10-takeaway-c2">+ time</span>
+            <span class="ln gold" id="10-takeaway-c3">= Dinner!</span>
+          </div>
+
+          <!-- "20 min" payoff over the toss insert, top band -->
+          <div class="sticker" id="10-takeaway-st20" style="left:60px; right:140px; top:280px; display:flex; justify-content:center;">
+            <div class="pill">20 min <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="#35B96F" stroke="#1B1206" stroke-width="8" /><path d="M28 52 L44 68 L73 34" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+          </div>
+
+        </div>
+      </div>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const P = (n) => document.querySelector('[id="10-takeaway-' + n + '"]');
+          const Q = (n) => document.querySelectorAll('[id="10-takeaway-' + n + '"] path');
+          const tl = gsap.timeline({ paused: true });
+          // camera: panel point (px,py) lands at (cx,cy); clamped so no edge shows (m = spare px for shakes)
+          const cam = function (s, px, py, cx, cy, m) {
+            m = m || 0;
+            const cl = (v, lo) => Math.min(-m, Math.max(lo + m, v));
+            return { scale: s, x: cl(cx - s * px, 1080 - 1080 * s), y: cl(cy - s * py, 1920 - 1920 * s) };
+          };
+          const move = (el, a, b, t, d, ease) => tl.fromTo(el, a, Object.assign({ duration: d, ease: ease || "none", immediateRender: false }, b), t);
+
+          const D = 6.835;     // spec
+          const CUT_B = 4.54;  // 42.55 abs: speech done, montage
+          const CUT_D = 6.04;  // the toss insert holds to here (the p09 recut is dropped)
+
+          // initial state (zero-time tl.set is reverted on seek to 0)
+          gsap.set([P("shotB"), P("shotD"), P("st20")], { opacity: 0 });
+          gsap.set(P("shotA"), { opacity: 1 });
+          gsap.set([P("card"), P("c1"), P("c2"), P("c3")], { opacity: 0 });
+          gsap.set(P("camA"), cam(1, 730, 660, 730, 660));
+
+          // flame flicker (finite yoyo)
+          const flick = (id, t, d) => tl.fromTo(P(id), { opacity: 0.55, scaleY: 0.9 }, { opacity: 1, scaleY: 1.15, duration: 0.11, ease: "sine.inOut", yoyo: true, repeat: 2 * Math.floor(d / 0.22) - 1, immediateRender: false }, t);
+          // steam: dashes travel up the wisps, the whole wisp drifts up
+          const steam = (id, t, d, rise) => {
+            tl.fromTo(Q(id), { strokeDashoffset: 0 }, { strokeDashoffset: -1.2, duration: d, ease: "none", stagger: 0.15, immediateRender: false }, t);
+            tl.fromTo(P(id), { y: 0 }, { y: -rise, duration: d, ease: "none", immediateRender: false }, t);
+          };
+
+          // ---- S17: 0 to 4.54, slow push toward Beta 1.00 to 1.06 ----
+          // push toward Beta to 1.10, lifting him and the kadhai clear of the card (lower left)
+          move(P("camA"), cam(1, 730, 660, 730, 660), cam(1.10, 730, 660, 720, 600), 0, CUT_B, "sine.inOut");
+          flick("flameA", 0.05, CUT_B - 0.1);
+          steam("steamA", 0, CUT_B, 40);
+          tl.fromTo(P("steamA"), { opacity: 0.55 }, { opacity: 0.85, duration: 1.2, ease: "sine.out", immediateRender: false }, 0.3);
+          // the note answers the equation: a small wiggle on "ghar mein hai" (40.86 abs = 2.85)
+          tl.fromTo(P("noteA"), { rotation: 0, scale: 1 }, { rotation: -5, scale: 1.06, duration: 0.1, ease: "power2.out", immediateRender: false }, 2.80);
+          tl.to(P("noteA"), { rotation: 4, duration: 0.12, ease: "sine.inOut" }, 2.90);
+          tl.to(P("noteA"), { rotation: 0, scale: 1, duration: 0.2, ease: "back.out(2)" }, 3.02);
+
+          // the lesson card, line by line, each line just before its word
+          const C = P("card");
+          tl.fromTo(C, { opacity: 0, scale: 0.6, y: 50, rotation: 4 }, { opacity: 1, scale: 1, y: 0, rotation: -2, duration: 0.36, ease: "back.out(1.6)", immediateRender: false }, 0.80);
+          const line = (id, t) => tl.fromTo(P(id), { opacity: 0, scale: 0.5, y: 30 }, { opacity: 1, scale: 1, y: 0, duration: 0.3, ease: "back.out(2)", immediateRender: false }, t);
+          line("c1", 0.84);   // before "photo" 0.974
+          line("c2", 1.51);   // before "time" 1.663
+          line("c3", 4.14);   // before "dinner" 4.306
+          tl.fromTo(C, { rotation: -2, scale: 1 }, { rotation: -1, scale: 1.03, duration: 4.10 - 1.16, ease: "none", immediateRender: false }, 1.16);
+          tl.to(C, { scale: 1.07, rotation: -3, duration: 0.12, ease: "power2.out", yoyo: true, repeat: 1 }, 4.24);
+          tl.set(C, { opacity: 0 }, CUT_B);
+
+          // ---- S18a: the toss insert, 4.54 to 6.04 (holds through the old recut) ----
+          tl.set(P("shotA"), { opacity: 0 }, CUT_B);
+          tl.set(P("shotB"), { opacity: 1 }, CUT_B);
+          move(P("camB"), cam(1.04, 540, 900, 540, 900), cam(1.10, 540, 900, 540, 900), CUT_B, CUT_D - CUT_B);
+          // two toss bobs, 14 px up
+          tl.fromTo(P("shkB"), { y: 0 }, { y: -14, duration: 0.1, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, 4.59);
+          tl.fromTo(P("shkB"), { y: 0 }, { y: -14, duration: 0.1, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, 4.99);
+          tl.fromTo(P("shkB"), { y: 0 }, { y: -14, duration: 0.1, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, 5.51);
+          flick("flameB", CUT_B, CUT_D - CUT_B);
+          steam("steamB", CUT_B, CUT_D - CUT_B, 80);
+          // "20 min" with a tick: the chat's timer paid off
+          const S20 = P("st20");
+          tl.fromTo(S20, { opacity: 0, scale: 0.4, rotation: 10, y: 40 }, { opacity: 1, scale: 1, rotation: -4, y: 0, duration: 0.34, ease: "back.out(1.7)", immediateRender: false }, 4.90);
+          tl.to(S20, { rotation: -2, scale: 1.04, y: -8, duration: CUT_D - 5.24, ease: "none" }, 5.24);
+          tl.set(S20, { opacity: 0 }, CUT_D);
+          tl.fromTo(P("steamB"), { opacity: 0.7 }, { opacity: 0.95, duration: 0.4, ease: "sine.out", immediateRender: false }, CUT_B);
+
+          // ---- S18c: Mummy's sniff, 6.04 to the end ----
+          tl.set(P("shotB"), { opacity: 0 }, CUT_D);
+          tl.set(P("shotD"), { opacity: 1 }, CUT_D);
+          move(P("camD"), cam(1, 730, 380, 730, 380), cam(1.05, 730, 380, 730, 380), CUT_D, D - CUT_D - 0.02, "sine.out");
+          // aroma swirls drift in from the left to her nose
+          tl.fromTo(Q("aroma"), { strokeDashoffset: 0.55 }, { strokeDashoffset: -0.5, duration: D - CUT_D - 0.02, ease: "none", stagger: 0.08, immediateRender: false }, CUT_D);
+          tl.fromTo(P("aroma"), { opacity: 0, x: -40 }, { opacity: 0.9, x: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, CUT_D);
+          // lean-in nudge (she leans in, toward the kitchen)
+          tl.fromTo(P("shkD"), { x: 0 }, { x: -6, duration: 0.18, ease: "power2.out", immediateRender: false }, 6.34);
+
+          window.__timelines["10-takeaway"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

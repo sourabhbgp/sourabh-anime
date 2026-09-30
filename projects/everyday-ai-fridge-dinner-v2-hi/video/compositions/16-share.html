@@ -1,0 +1,103 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: 'Baloo 2'; font-weight: 800; font-style: normal; src: url('assets/fonts/baloo2-latin-800.woff2') format('woff2'); }
+
+        [id="16-share-root"] { position: absolute; inset: 0; overflow: hidden; }
+        .stage { position: absolute; inset: 0; overflow: hidden; font-family: 'Baloo 2', sans-serif; font-weight: 800; }
+        .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 520px 660px; }
+        .cam img.panel { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+        .vig { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,10,30,.22) 0%, rgba(5,10,30,0) 18%, rgba(5,10,30,0) 74%, rgba(5,10,30,.34) 100%); }
+        .note { position: absolute; left: 84px; top: 800px; width: 92px; height: 232px; transform-origin: 46px 20px; }
+        .note .t { position: absolute; left: 0; right: 0; text-align: center; font-size: 31px; line-height: 1; color: #16110D; letter-spacing: -0.02em; }
+        .note svg { position: absolute; left: 0; top: 0; width: 92px; height: 232px; overflow: visible; }
+        .steam path { fill: none; stroke: rgba(255,255,255,0.95); stroke-width: 13; stroke-linecap: round; stroke-dasharray: 0.3 0.7; }
+        .sticker { position: absolute; left: 0; right: 0; display: flex; justify-content: center; opacity: 0; }
+        .card { display: block; padding: 16px 40px 6px; border-radius: 40px; background: #FFFFFF; border: 9px solid #1B1206; box-shadow: 0 14px 0 #1B1206; font-size: 80px; line-height: 1.04; color: #1B1206; text-align: center; white-space: nowrap; }
+        .red { color: #E8452C; }
+        .w { display: inline-block; }
+        .ico { width: 84px; height: 84px; display: block; overflow: visible; margin-top: -8px; }
+      </style>
+
+      <div id="16-share-root" data-composition-id="16-share" data-width="1080" data-height="1920">
+        <div class="stage">
+          <div class="cam" id="16-share-cam">
+            <img class="panel" src="assets/img/p16.png" alt="" />
+            <!-- our note text on the drawn sheet -->
+            <div class="note" id="16-share-note">
+              <div class="t" style="top:24px; transform:rotate(-2deg);">KUCH</div><div class="t" style="top:186px; transform:rotate(-1deg);">BHI</div>
+              <svg viewBox="0 0 92 232"><path d="M12 22 L 80 214 M 80 22 L 12 214" stroke="#E0231C" stroke-width="7" stroke-linecap="round" fill="none" /></svg>
+            </div>
+            <!-- steam off the kadhai -->
+            <svg class="steam" id="16-share-steam" style="position:absolute; left:340px; top:700px; width:160px; height:200px; overflow:visible" viewBox="0 0 160 200">
+              <path pathLength="1" d="M40 190 C 20 150, 60 120, 40 80 C 25 50, 50 30, 40 0" />
+              <path pathLength="1" d="M85 195 C 65 155, 105 125, 85 85 C 70 55, 95 35, 85 5" />
+              <path pathLength="1" d="M128 190 C 108 150, 148 120, 128 80 C 113 50, 138 30, 128 0" />
+            </svg>
+          </div>
+          <div class="vig"></div>
+
+          <!-- share card, bottom band -->
+          <div class="sticker" id="16-share-st" style="top:1160px;">
+            <div class="card"><span class="w"><span class="red">Kuch bhi</span> wale ko</span><br /><span class="w" style="display:inline-flex; align-items:center; gap:20px;">share karo <svg class="ico" id="16-share-ico" viewBox="0 0 100 100"><path d="M8 52 L92 14 L66 88 L50 62 Z" fill="#FFFFFF" stroke="#1B1206" stroke-width="7" stroke-linejoin="round" /><path d="M50 62 L92 14 L40 56" fill="#DDE6F2" stroke="#1B1206" stroke-width="6" stroke-linejoin="round" /></svg></span></div>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const P = (n) => document.querySelector('[id="16-share-' + n + '"]');
+          const Q = (n) => document.querySelectorAll('[id="16-share-' + n + '"] path');
+          const tl = gsap.timeline({ paused: true });
+          const pop = (el, t, rot) => tl.fromTo(el, { opacity: 0, scale: 0.4, rotation: (rot || 0) + 10, y: 40 }, { opacity: 1, scale: 1, rotation: rot || 0, y: 0, duration: 0.36, ease: "back.out(1.7)", immediateRender: false }, t);
+          const D = 4.204;   // spec
+
+          gsap.set(P("cam"), { scale: 1.0, x: 0, y: 0 });
+          gsap.set(P("st"), { opacity: 0 });
+          gsap.set(P("note"), { rotation: 0, scale: 1 });
+          gsap.set(P("ico"), { x: 0, y: 0, rotation: 0, scale: 1 });
+
+          // end card: a real push toward Mummy at the stove, 1.00 to 1.10, drifting a little screen-left
+          tl.fromTo(P("cam"), { scale: 1.0, x: 0 }, { scale: 1.10, x: 14, duration: D - 0.3, ease: "power1.inOut" }, 0);
+          // steam rises all the way through
+          tl.fromTo(Q("steam"), { strokeDashoffset: 1 }, { strokeDashoffset: -1.2, duration: D - 0.02, ease: "none", stagger: 0.25 }, 0);
+          tl.fromTo(P("steam"), { opacity: 0.7, y: 10 }, { opacity: 0.85, y: -14, duration: D - 0.02, ease: "sine.inOut" }, 0);
+
+          // "kuch" 61.06 abs = 0.85: the note on the fridge wiggles
+          tl.fromTo(P("note"), { rotation: 0, scale: 1 }, { rotation: -6, scale: 1.08, duration: 0.1, ease: "power2.out", immediateRender: false }, 0.68);
+          tl.to(P("note"), { rotation: 5, duration: 0.12, ease: "sine.inOut" }, 0.78);
+          tl.to(P("note"), { rotation: -3, duration: 0.12, ease: "sine.inOut" }, 0.90);
+          tl.to(P("note"), { rotation: 0, scale: 1, duration: 0.2, ease: "back.out(2)" }, 1.02);
+
+          // share card lands at 0.25, on "Ghar ke kuch bhi wale"
+          pop(P("st"), 0.25, -2);
+          tl.to(P("st"), { scale: 1.03, rotation: -1, duration: 0.6, ease: "sine.inOut" }, 0.62);
+          // send-arrow pulse once it lands
+          tl.to(P("ico"), { scale: 1.25, rotation: -10, duration: 0.12, ease: "power2.out" }, 0.66);
+          tl.to(P("ico"), { scale: 1, rotation: 0, duration: 0.26, ease: "back.out(2.4)" }, 0.78);
+          // the plane flies out of the card, loops round under the card (stays above y 1500) and pops back in from below (1.10 to 2.30)
+          const loop = [[60, 60, 40], [40, 150, 110], [-90, 180, 170], [-230, 140, 220], [-220, 40, 290], [-40, 120, 340], [0, 0, 360]];
+          loop.forEach((k, i) => tl.to(P("ico"), { x: k[0], y: k[1], rotation: k[2], scale: i === loop.length - 1 ? 1 : 1.3, duration: 0.17, ease: "none" }, 1.10 + i * 0.17));
+          tl.set(P("ico"), { rotation: 0 }, 2.30);
+          tl.to(P("st"), { scale: 1.06, rotation: 0, duration: 0.1, ease: "power2.out" }, 2.29);
+          tl.to(P("st"), { scale: 1.0, rotation: -1, duration: 0.26, ease: "back.out(2)" }, 2.39);
+          // "share" 3.105: card bumps; the plane flicks on "karo" 3.39
+          tl.to(P("st"), { scale: 1.06, rotation: 1, duration: 0.1, ease: "power2.out" }, 2.98);
+          tl.to(P("st"), { scale: 1.02, rotation: -1, duration: 0.3, ease: "back.out(2)" }, 3.08);
+          tl.to(P("ico"), { x: 22, y: -22, rotation: -18, duration: 0.12, ease: "power2.out" }, 3.39);
+          tl.to(P("ico"), { x: 0, y: 0, rotation: 0, duration: 0.3, ease: "back.out(2.4)" }, 3.51);
+          // clears before 17 opens with the question
+          tl.to(P("st"), { opacity: 0, scale: 0.7, y: -30, duration: 0.2, ease: "power2.in" }, 3.96);
+
+          window.__timelines["16-share"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

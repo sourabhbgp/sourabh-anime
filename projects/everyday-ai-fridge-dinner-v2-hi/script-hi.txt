@@ -1,0 +1,48 @@
+# Hindi dialogue script v2, "kuch bhi ki saza". Remake of reel one's plot (Sourabh asked 2026-09-30) in the reel-two standard.
+# v2 (Sourabh on v1's audio): only Mummy and Beta (plus narrator), Papa cut; more emotion (inline v3 tags, warmer narrator).
+# One spoken line per beat: [SPEAKER, mood, pace] text. "# HOLD n" = n seconds of silence after the line above.
+# Inline [tags] are performance cues for Eleven v3 (split_take.py ignores them).
+# Run: media/runs/2026-09-28-fridge-hindi.md. Beta's prompt line = the prompt's first sentence word for word; the chat screen shows the full prompt.
+# Narrator's answer lines = the run: three options, all within half an hour (15-20, 25-30, 20-25 min); pick Spicy Egg Fried Rice, "20 min ke andar", uses the cooked rice.
+# Plants: Mummy's rule (line 2) catches Beta (line 3), then catches Mummy herself (line 13); "Kitchen tumhara" returns as "Kitchen aapka"; "ChatGPT, bachao!" twice.
+# LEAD 0.4
+[NARRATOR, amused, normal] आज इस घर में कुछ भी बोलना मना है।
+# SEE: Mummy slaps a paper note on the fridge door: big "KUCH BHI" with a red cross (text drawn as an overlay). Beta sprawled on the sofa scrolling his phone.
+[MUMMY, exasperated, normal] [sighs] रात को क्या बनाऊँ? और सुनो... जो कुछ भी बोलेगा, खाना वही बनाएगा!
+# SEE: Mummy, hands on hips, tired face, then a finger raised for the rule.
+[BETA, distracted, fast] हम्म... कुछ भी।
+# HOLD 1.2
+# SEE: silent: Beta's thumb freezes on the phone; he looks up slowly; Mummy is already smiling.
+[BETA, nervous, fast] [gulps] मतलब... कुछ भी नहीं!
+[MUMMY, mischievous, slow] [laughs softly] Kitchen तुम्हारा, बेटा।
+# SEE: Mummy drops her apron over Beta's head, sweet smile.
+# HOLD 0.6
+[BETA, panicked, fast] ChatGPT, बचाओ!
+# SEE: kitchen, fridge open: palak, paneer, eggs, tomatoes, onions, a steel bowl of cooked rice; Beta in the apron takes a photo of it.
+[BETA, nervous, normal] इससे आधे घंटे में क्या बन सकता है?
+# SEE: our own chat screen (no logo): the fridge photo, then the full prompt typed: "Isse aadhe ghante mein kya ban sakta hai? Teen option do, best bhi batao." Send; loading dots.
+# HOLD 0.6
+[NARRATOR, amused, normal] Photo देख के तीन option, तीनों आधे घंटे के अंदर।
+# SEE: three answer cards pop in with times: Spicy Egg Fried Rice 15-20 min, Palak Paneer + Rice 25-30 min, Masala Egg & Tomato Rice 20-25 min.
+[NARRATOR, warm, normal] सबसे best: spicy egg fried rice. Fridge के पके चावल से, बीस मिनट के अंदर।
+# SEE: the first card gets a gold "Best" badge; the steel bowl of rice glows; a "20 min" timer sticker.
+[NARRATOR, warm, normal] Fridge की photo और time बताओ, जो घर में है उसी से dinner.
+# HOLD 2.0
+# SEE: silent cooking montage: Beta tosses rice in a kadhai, egg cracks, steam; Mummy's nose appears round the kitchen door, sniffing.
+[MUMMY, surprised, fast] [gasps] वाह! Hotel जैसा! एक plate और!
+# SEE: dining table, Mummy eating happily, holding out her plate; Beta proud.
+# HOLD 0.6
+[BETA, proud, normal] तो मम्मी... कल क्या बनाऊँ?
+[MUMMY, happy, fast] कुछ भी!
+# HOLD 1.5
+# SEE: silent: Mummy freezes mid-bite; her eyes go to the fridge note; Beta grins slowly.
+[BETA, mischievous, slow] [laughs] Kitchen आपका, मम्मी।
+# SEE: Beta drapes the apron over Mummy's shoulders.
+[MUMMY, panicked, fast] ChatGPT, बचाओ!
+# SEE: Mummy grabs Beta's phone with both hands.
+# HOLD 0.8
+[NARRATOR, playful, normal] घर के कुछ भी वाले के साथ ये video share करो।
+# SEE: end card: Mummy in the apron with the phone, Beta laughing; share sticker "Kuch bhi wale ko share karo" with a send arrow, inside the safe zone.
+[NARRATOR, friendly, normal] आपके घर सबसे ज़्यादा कुछ भी कौन बोलता है? Comment करो, और follow करो।
+# SEE: question sticker "Sabse zyada kuch bhi kaun bolta hai?" with a comment bubble, then "Follow karo" bounces in.
+# HOLD 1.0

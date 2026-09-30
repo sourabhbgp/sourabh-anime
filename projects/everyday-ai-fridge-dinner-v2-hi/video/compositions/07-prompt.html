@@ -1,0 +1,296 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "Baloo 2"; font-weight: 800; font-style: normal; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+        @font-face { font-family: "Baloo 2"; font-weight: 600; font-style: normal; src: url("assets/fonts/baloo2-latin-600.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+        [id="07-prompt-root"] { position: absolute; inset: 0; }
+        /* ==== fridge chat look BEGIN (same block in 07-prompt, 08-options, 09-best) ====
+           Our own plain light chat, "ChatGPT" as plain grey text, no logo. Panel x 90..900, y 260..1440. */
+        .fc-stage, .fc-stage * { box-sizing: border-box; }
+        .fc-stage { position: absolute; inset: 0; overflow: hidden; background: #1D140E; font-family: "Baloo 2", sans-serif; }
+        .fc-bg { position: absolute; inset: 0; overflow: hidden; }
+        .fc-bg img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; filter: blur(26px) saturate(1.05) brightness(0.62); }
+        .fc-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .fc-panel { position: absolute; left: 90px; top: 260px; width: 810px; height: 1180px; border-radius: 36px; overflow: hidden; background: #FFFFFF; box-shadow: 0 40px 90px rgba(0,0,0,.5); }
+        .fc-head { position: absolute; left: 0; right: 0; top: 0; height: 84px; border-bottom: 2px solid #EFEFEF; display: flex; align-items: center; justify-content: center;
+          font-family: "Baloo 2", sans-serif; font-weight: 600; font-size: 40px; line-height: 1; padding-top: 6px; color: #7A7A7A; }
+        .fc-thumb { position: absolute; left: 40px; top: 104px; width: 150px; height: 191px; border-radius: 18px; overflow: hidden; background: #DDD; transform-origin: 0 0; }
+        .fc-thumb img { position: absolute; left: 0; top: 0; width: 100%; height: auto; display: block; }
+        .fc-ub { position: absolute; left: 204px; top: 104px; width: 576px; padding: 16px 26px 12px; border-radius: 30px; background: #F0F0F0;
+          font-family: "Baloo 2", sans-serif; font-weight: 600; font-size: 40px; line-height: 46px; color: #161616; }
+        .fc-ans { position: absolute; left: 36px; top: 318px; width: 740px; font-family: "Baloo 2", sans-serif; font-weight: 600; font-size: 40px; line-height: 48px; color: #161616; }
+        .fc-dots { position: absolute; left: 36px; top: 322px; width: 150px; height: 74px; border-radius: 37px; background: #F0F0F0; display: flex; align-items: center; justify-content: center; gap: 16px; }
+        .fc-dots i { display: block; width: 20px; height: 20px; border-radius: 50%; background: #555555; }
+        .fc-card { position: absolute; left: 30px; width: 750px; height: 220px; }
+        .fc-card .bg { position: absolute; left: 0; top: 0; width: 750px; height: 500px; background: #FFF4DF; border-radius: 28px / 63.6px; transform-origin: 0 0; transform: scaleY(0.44); box-shadow: 0 8px 20px rgba(90,60,20,.18); }
+        .fc-row { position: absolute; left: 0; top: 0; width: 750px; height: 220px; display: flex; align-items: center; gap: 26px; padding: 0 22px 0 24px; }
+        .fc-num { flex: 0 0 64px; width: 64px; height: 64px; border-radius: 50%; background: #2A2A2A; color: #FFFFFF; display: grid; place-items: center;
+          font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 40px; line-height: 1; padding-top: 6px; }
+        .fc-name { flex: 1 1 auto; font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 46px; line-height: 50px; color: #161616; padding-top: 6px; padding-left: 8px; }
+        .fc-hl { background-image: linear-gradient(#FFE066, #FFE066); background-repeat: no-repeat; background-position: 0 70%; background-size: 0% 78%; border-radius: 8px; }
+        .fc-chip { flex: 0 0 auto; display: flex; align-items: center; gap: 8px; height: 64px; padding: 0 18px 0 12px; border-radius: 32px; background: #ECE7DE; color: #2A2A2A;
+          font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 34px; line-height: 1; white-space: nowrap; }
+        .fc-chip .ic { position: relative; width: 40px; height: 40px; }
+        .fc-chip .ic svg { position: absolute; inset: 0; width: 40px; height: 40px; }
+        .fc-chip span { padding-top: 5px; }
+        .fc-chip .ic svg + svg { opacity: 0; }
+        .fc-use { position: absolute; left: 24px; top: 226px; width: 702px; display: flex; flex-wrap: wrap; gap: 16px 14px; }
+        .fc-use b { display: block; width: 100%; font-family: "Baloo 2", sans-serif; font-weight: 600; font-size: 38px; line-height: 40px; color: #8A7A60; }
+        .fc-use i { display: block; font-style: normal; padding: 12px 24px 4px; border-radius: 34px; background: #FFFFFF; border: 3px solid #E8D6B0;
+          font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 44px; line-height: 50px; color: #2A2A2A; white-space: nowrap; }
+        .fc-best { position: absolute; left: -9px; top: 45px; width: 130px; height: 130px; }
+        .fc-best svg { position: absolute; inset: 0; width: 130px; height: 130px; }
+        .fc-best b { position: absolute; left: 0; right: 0; top: 50px; text-align: center; font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 31px; line-height: 1; color: #2A1810; }
+        /* ==== fridge chat look END ==== */
+        .p7-stage { position: absolute; inset: 0; overflow: hidden; background: #2A1810; font-family: "Baloo 2", sans-serif; font-weight: 800; }
+        .p7-stage * { box-sizing: border-box; }
+        .p7-kb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .p7-kb img.panel { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; }
+        .p7-kb img.mouth { position: absolute; display: block; }
+        .p7-glow { position: absolute; left: 260px; top: 300px; width: 700px; height: 900px; border-radius: 50%;
+          background: radial-gradient(closest-side, rgba(215,235,255,.55), rgba(190,220,255,0)); mix-blend-mode: screen; }
+        .p7-drop { position: absolute; left: 842px; top: 520px; width: 44px; height: 60px; overflow: visible; }
+        .p7-stk { position: absolute; left: 90px; top: 270px; width: 330px; height: 130px; display: flex; align-items: center; justify-content: center; gap: 10px; white-space: nowrap;
+          background: #FFC83D; color: #2A1810; font-size: 76px; line-height: 1; border: 9px solid #2A1810; border-radius: 40px; box-shadow: 12px 14px 0 #2A1810; }
+        .p7-stk span { padding-top: 12px; }
+        .p7-stk svg { flex: 0 0 66px; width: 66px; height: 66px; overflow: visible; }
+        /* the phone-screen inset while he speaks: x 90..640, y 900..1300 */
+        .p7-ph { position: absolute; left: 90px; top: 900px; width: 550px; height: 400px; border-radius: 40px; background: #FFFFFF; border: 10px solid #161616;
+          box-shadow: 0 24px 60px rgba(0,0,0,.45); overflow: hidden; }
+        .p7-ph-head { position: absolute; left: 0; right: 0; top: 0; height: 56px; border-bottom: 2px solid #EFEFEF; display: flex; align-items: center; justify-content: center;
+          font-family: "Baloo 2", sans-serif; font-weight: 600; font-size: 32px; line-height: 1; padding-top: 6px; color: #7A7A7A; }
+        .p7-ph-comp { position: absolute; left: 12px; right: 12px; top: 68px; bottom: 12px; border-radius: 30px; background: #F4F4F4; border: 2px solid #E3E3E3; }
+        .p7-ph-thumb { position: absolute; left: 16px; top: 14px; width: 104px; height: 132px; border-radius: 14px; overflow: hidden; background: #DDD; box-shadow: 0 4px 10px rgba(0,0,0,.2); }
+        .p7-ph-thumb img { position: absolute; left: 0; top: 0; width: 100%; height: auto; display: block; }
+        .p7-ph-row { position: absolute; left: 14px; right: 14px; bottom: 12px; display: flex; align-items: flex-end; gap: 12px; }
+        .p7-ph-btn { position: relative; flex: 0 0 60px; width: 60px; height: 60px; border-radius: 50%; display: grid; place-items: center; }
+        .p7-ph-btn svg { width: 32px; height: 32px; }
+        .p7-ph-btn.plus { background: #FFFFFF; border: 2px solid #CFCFCF; }
+        .p7-ph-btn.send { background: #161616; }
+        .p7-ph-typed { flex: 1 1 auto; height: 124px; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end;
+          font-family: "Baloo 2", sans-serif; font-weight: 600; font-size: 38px; line-height: 42px; color: #161616; }
+        .p7-ph-typed .ph { color: #8E8E8E; }
+        .p7-caret { display: inline-block; width: 4px; height: 36px; margin-left: 2px; vertical-align: -5px; background: #161616; border-radius: 2px; }
+        .p7-ph-menu { position: absolute; left: 20px; top: 96px; display: flex; align-items: center; gap: 12px; padding: 14px 28px 10px 18px; border-radius: 34px; background: #FFFFFF;
+          border: 3px solid #161616; box-shadow: 0 10px 24px rgba(0,0,0,.2); font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 46px; line-height: 1; color: #161616; white-space: nowrap; }
+        .p7-ph-menu svg { width: 50px; height: 50px; margin-top: -4px; }
+        .p7-tap { position: absolute; left: 14px; top: 296px; width: 84px; height: 84px; border-radius: 50%; background: rgba(40,120,255,.35); border: 5px solid rgba(40,120,255,.9); }
+        /* full chat composer (after the inset grows) */
+        .p7-comp { position: absolute; left: 22px; right: 22px; top: 996px; height: 160px; padding: 16px 16px 16px 16px; border-radius: 40px; background: #F4F4F4; border: 2px solid #E3E3E3; display: flex; align-items: flex-end; gap: 14px; }
+        .p7-typed { flex: 1 1 auto; height: 128px; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end;
+          font-family: "Baloo 2", sans-serif; font-weight: 600; font-size: 38px; line-height: 44px; color: #161616; }
+        .p7-plus { position: relative; flex: 0 0 76px; width: 76px; height: 76px; border-radius: 50%; background: #FFFFFF; border: 2px solid #CFCFCF; display: grid; place-items: center; }
+        .p7-plus svg { width: 40px; height: 40px; }
+        .p7-send { position: relative; flex: 0 0 76px; width: 76px; height: 76px; border-radius: 50%; background: #161616; display: grid; place-items: center; }
+        .p7-send svg { width: 38px; height: 38px; }
+        .p7-ripple { position: absolute; left: -2px; top: -2px; width: 80px; height: 80px; border-radius: 50%; border: 5px solid #161616; opacity: 0; }
+      </style>
+
+      <div id="07-prompt-root" data-composition-id="07-prompt" data-width="1080" data-height="1920">
+        <div class="p7-stage">
+          <!-- S12: same p08, Beta asks, nervous; talking -->
+          <div class="p7-kb" id="07-prompt-kb">
+            <img class="panel" src="assets/img/p08.png" alt="" />
+            <img class="mouth" id="07-prompt-m0" src="assets/img/mouths/p08/mouth0.png" style="left:564.0px; top:359.2px; width:405px; height:405px; opacity:1" alt="" />
+            <img class="mouth" id="07-prompt-m1" src="assets/img/mouths/p08/mouth1.png" style="left:564.0px; top:359.2px; width:405px; height:405px; opacity:0" alt="" />
+            <img class="mouth" id="07-prompt-m2" src="assets/img/mouths/p08/mouth2.png" style="left:564.0px; top:359.2px; width:405px; height:405px; opacity:0" alt="" />
+            <img class="mouth" id="07-prompt-m3" src="assets/img/mouths/p08/mouth3.png" style="left:564.0px; top:359.2px; width:405px; height:405px; opacity:0" alt="" />
+            <div class="p7-glow" id="07-prompt-glow"></div>
+            <svg class="p7-drop" id="07-prompt-drop" viewBox="0 0 44 60"><path d="M22 2 C18 16 4 28 4 40 C4 52 12 58 22 58 C32 58 40 52 40 40 C40 28 26 16 22 2 Z" fill="#9FDCFF" stroke="#2A1810" stroke-width="4"/><path d="M13 40 C12 46 15 50 19 51" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/></svg>
+          </div>
+          <div class="p7-stk" id="07-prompt-stk">
+            <svg viewBox="0 0 100 100"><circle cx="50" cy="56" r="38" fill="#FFFFFF" stroke="#2A1810" stroke-width="9"/><path d="M40 8 L60 8 M50 8 L50 18 M80 24 L86 18" stroke="#2A1810" stroke-width="9" stroke-linecap="round" fill="none"/><path id="07-prompt-swh" d="M50 56 L50 30" stroke="#FF4F45" stroke-width="8" stroke-linecap="round"/><circle cx="50" cy="56" r="6" fill="#2A1810"/></svg>
+            <span>30 min</span>
+          </div>
+
+          <!-- his phone screen, inset over the lower left of p08 (clear of his face) -->
+          <div class="p7-ph" id="07-prompt-ph">
+            <div class="p7-ph-head">ChatGPT</div>
+            <div class="p7-ph-comp">
+              <div class="p7-ph-thumb" id="07-prompt-ithumb"><img src="assets/img/fridge-photo.png" alt="" /></div>
+              <div class="p7-ph-row">
+                <div class="p7-ph-btn plus" id="07-prompt-iplus"><svg viewBox="0 0 24 24" fill="none" stroke="#161616" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></div>
+                <div class="p7-ph-typed"><div><span class="ph" id="07-prompt-iph">Message</span><span id="07-prompt-ityped"></span><span class="p7-caret" id="07-prompt-icaret"></span></div></div>
+                <div class="p7-ph-btn send"><svg viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></div>
+              </div>
+            </div>
+            <div class="p7-ph-menu" id="07-prompt-imenu"><svg viewBox="0 0 24 24" fill="none" stroke="#161616" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg><span style="padding-top:8px">+ Photo</span></div>
+            <div class="p7-tap" id="07-prompt-itap"></div>
+          </div>
+
+          <!-- S13: the inset grows into the full chat (our own UI), C1 -->
+          <div class="fc-stage" id="07-prompt-chat">
+            <div class="fc-bg"><img id="07-prompt-bgimg" src="assets/img/p08.png" alt="" /></div>
+            <div class="fc-cam" id="07-prompt-cam">
+              <div class="fc-panel" id="07-prompt-panel">
+                <div class="fc-head">ChatGPT</div>
+                <div class="fc-thumb" id="07-prompt-thumb"><img src="assets/img/fridge-photo.png" alt="" /></div>
+                <div class="fc-ub" id="07-prompt-ub">Isse aadhe ghante mein kya ban sakta hai? Teen option do, best bhi batao.</div>
+                <div class="fc-dots" id="07-prompt-dots"><i id="07-prompt-d0"></i><i id="07-prompt-d1"></i><i id="07-prompt-d2"></i></div>
+                <div class="p7-comp" id="07-prompt-comp">
+                  <div class="p7-plus"><svg viewBox="0 0 24 24" fill="none" stroke="#161616" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></div>
+                  <div class="p7-typed"><div><span id="07-prompt-typed"></span><span class="p7-caret" id="07-prompt-caret"></span></div></div>
+                  <div class="p7-send" id="07-prompt-send"><svg viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg><div class="p7-ripple" id="07-prompt-ripple"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const SID = "07-prompt", DUR = 3.807;
+          const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+          const tl = gsap.timeline({ paused: true });
+          const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+          const clamp01 = (v) => Math.max(0, Math.min(1, v));
+          const hooks = [];
+          const hook = (fn) => hooks.push(fn);
+
+          /* BEGIN lipflap */
+          function lipflap(tl, ids, states, t0) {  // ids: [m0,m1,m2,m3] element ids; t0: scene time the line starts
+            const el = ids.map((i) => document.querySelector('[id="' + i + '"]'));
+            el.forEach((e, k) => gsap.set(e, { opacity: k === 0 ? 1 : 0 }));
+            let prev = 0;
+            states.forEach((s, f) => {
+              if (s === prev) return;
+              el.forEach((e, k) => tl.set(e, { opacity: k === s ? 1 : 0 }, t0 + f / 30));
+              prev = s;
+            });
+            el.forEach((e, k) => tl.set(e, { opacity: k === 0 ? 1 : 0 }, t0 + states.length / 30));  // rest after
+          }
+          /* END lipflap */
+
+          // Timing from the measured voice (media/voice/07-prompt.wav): speech 0.45 to 2.77.
+          const INSET = 0.0, PLUS = 0.08, PICK = 0.22, PHOTO = 0.28, CHAT = 2.79, SEND = 3.43, DOTS = 3.54;
+
+          // ---- S12 (0 to 2.79): p08 recut at 1.05 pushing to 1.10 on his face ----
+          const kb = P("kb");
+          gsap.set(kb, { transformOrigin: "760px 620px" });
+          tl.fromTo(kb, { scale: 1.05 }, { scale: 1.1, duration: CHAT, ease: "sine.inOut", immediateRender: true }, 0);
+          const glow = P("glow");
+          set0(glow, { opacity: 0.35, scale: 1 });
+          tl.to(glow, { opacity: 0.6, scale: 1.05, duration: 0.35, ease: "sine.inOut", yoyo: true, repeat: 7 }, 0);
+          const drop = P("drop");
+          set0(drop, { autoAlpha: 0, scale: 0.3, y: 0, transformOrigin: "50% 0%" });
+          tl.to(drop, { autoAlpha: 1, scale: 1, duration: 0.14, ease: "back.out(2)" }, 1.25);
+          tl.to(drop, { y: 70, duration: 0.9, ease: "power2.in" }, 1.4);
+          tl.to(drop, { autoAlpha: 0, duration: 0.15, ease: "power2.in" }, 2.2);
+
+          lipflap(tl, [SID + "-m0", SID + "-m1", SID + "-m2", SID + "-m3"],
+            [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 0, 0, 1, 1, 3, 3, 2, 2, 3, 3, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 1, 1, 3, 3, 2, 2, 1, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 3, 3, 3, 3, 1, 1, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 3, 3, 2, 2, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 0);
+
+          // "30 min" chip pops before "aadhe" (0.72), stopwatch hand ticks round
+          const stk = P("stk"), swh = P("swh");
+          set0(stk, { autoAlpha: 0, scale: 2.1, rotation: 12 });
+          tl.to(stk, { autoAlpha: 1, scale: 1, rotation: -4, duration: 0.2, ease: "back.out(1.6)" }, 0.58);
+          tl.to(stk, { scale: 1.05, rotation: -2, y: -6, duration: CHAT - 0.8, ease: "sine.inOut" }, 0.78);
+          set0(swh, { rotation: 0, svgOrigin: "50 56" });
+          tl.to(swh, { rotation: 360, duration: CHAT - 0.65, ease: "none" }, 0.62);
+          tl.set(stk, { autoAlpha: 0 }, CHAT);
+
+          // ---- the phone inset: "+", "+ Photo", the photo slides in and stays, the prompt types with his words ----
+          const ph = P("ph");
+          set0(ph, { autoAlpha: 1, y: 0, scale: 1, transformOrigin: "50% 100%" });
+          tl.fromTo(ph, { y: 120, scale: 0.9 }, { y: 0, scale: 1, duration: 0.14, ease: "power3.out", immediateRender: false }, INSET);
+          tl.to(ph, { y: -6, duration: CHAT - 0.2, ease: "sine.inOut" }, 0.15);
+          const iplus = P("iplus"), imenu = P("imenu"), itap = P("itap"), ithumb = P("ithumb");
+          // "+" sits at inset (26+30, 400-20-12-30) = (56, 338) in inset coords; menu icon at about (54, 136)
+          set0(itap, { autoAlpha: 0, x: 0, y: 0, scale: 0.5, transformOrigin: "50% 50%" });
+          tl.to(itap, { autoAlpha: 1, scale: 1, duration: 0.04, ease: "power2.out" }, PLUS - 0.03);
+          tl.to(iplus, { scale: 0.8, backgroundColor: "#DDE8FF", duration: 0.04, ease: "power2.in" }, PLUS);
+          tl.to(iplus, { scale: 1, backgroundColor: "#FFFFFF", duration: 0.12, ease: "back.out(2.5)" }, PLUS + 0.05);
+          set0(iplus, { scale: 1, backgroundColor: "#FFFFFF" });
+          set0(imenu, { autoAlpha: 0, scale: 0.4, y: 40, transformOrigin: "10% 100%" });
+          tl.to(imenu, { autoAlpha: 1, scale: 1, y: 0, duration: 0.08, ease: "back.out(2)" }, PLUS + 0.02);
+          tl.to(itap, { x: -2, y: -200, duration: 0.07, ease: "power2.inOut" }, PICK - 0.08);
+          tl.to(itap, { scale: 0.7, duration: 0.04, ease: "power2.in" }, PICK);
+          tl.to(imenu, { scale: 1.08, backgroundColor: "#DDE8FF", duration: 0.04, ease: "power2.out" }, PICK);
+          tl.to(imenu, { autoAlpha: 0, scale: 0.8, duration: 0.08, ease: "power2.in" }, PICK + 0.08);
+          tl.to(itap, { autoAlpha: 0, scale: 1.4, duration: 0.1, ease: "power2.out" }, PICK + 0.05);
+          // the photo slides in slowly, pulses once, then stays attached for the whole line
+          set0(ithumb, { autoAlpha: 0, y: 260, scale: 0.8, transformOrigin: "50% 50%" });
+          tl.to(ithumb, { autoAlpha: 1, y: 0, scale: 1, duration: 0.3, ease: "power3.out" }, PHOTO);
+          tl.to(ithumb, { scale: 1.1, duration: 0.12, ease: "power2.out", yoyo: true, repeat: 1 }, PHOTO + 0.32);
+
+          // the real prompt, word by word with his words; the unspoken rest types after his line
+          const PR = "Isse aadhe ghante mein kya ban sakta hai? Teen option do, best bhi batao.";
+          const WT = [0.45, 0.72, 1.0, 1.32, 1.93, 2.15, 2.48, 2.64, 2.9, 2.98, 3.06, 3.13, 3.2, 3.27, 3.33];
+          const SCHED = []; let c = 0;
+          PR.split(" ").forEach((w, i) => { c += w.length + (i ? 1 : 0); SCHED.push([c, WT[i] - 0.1, WT[i] - 0.1 + Math.min(0.12, 0.02 * w.length + 0.04)]); });
+          const typedAt = (t) => {
+            let n = 0, prev = 0;
+            for (const [cc, a, b] of SCHED) {
+              if (t >= b) n = cc; else if (t > a) { n = prev + Math.round((cc - prev) * clamp01((t - a) / (b - a))); break; } else break;
+              prev = cc;
+            }
+            return n;
+          };
+          const ityped = P("ityped"), iph = P("iph"), icaret = P("icaret"), typed = P("typed"), caret = P("caret");
+          hook((t) => {
+            const n = t >= SEND + 0.02 ? 0 : typedAt(t);
+            const s = PR.slice(0, n).replace(/^ /, "");
+            if (ityped.__l !== s) { ityped.textContent = s; ityped.__l = s; }
+            if (typed.__l !== s) { typed.textContent = s; typed.__l = s; }
+            const p = n === 0 ? "Message" : "";
+            if (iph.__l !== p) { iph.textContent = p; iph.__l = p; }
+            const on = SCHED.some(([, a, b]) => t >= a - 0.05 && t <= b + 0.12) || (t % 0.5) < 0.28;
+            icaret.style.opacity = on ? "1" : "0";
+            caret.style.opacity = t >= SEND + 0.02 ? "0" : (on ? "1" : "0");
+          });
+
+          // ---- S13 (2.79 to end): the inset grows into the full chat ----
+          const chat = P("chat"), panel = P("panel");
+          set0(chat, { autoAlpha: 0 });
+          tl.to(chat, { autoAlpha: 1, duration: 0.05, ease: "none" }, CHAT);
+          tl.to(ph, { scale: 1.45, x: 130, y: -250, autoAlpha: 0, duration: 0.06, ease: "power2.in" }, CHAT);
+          tl.fromTo(P("bgimg"), { scale: 1.1 }, { scale: 1.12, duration: DUR - CHAT - 0.01, ease: "sine.inOut", immediateRender: false }, CHAT);
+          set0(panel, { x: 0, y: 0, scale: 1, transformOrigin: "405px 590px" });
+          // inset centre (365, 1100) vs panel centre (495, 850)
+          tl.fromTo(panel, { x: -130, y: 250, scale: 0.55 }, { x: 0, y: 0, scale: 1, duration: 0.26, ease: "power3.out", immediateRender: false }, CHAT);
+
+          // the photo sits big above the composer, then shrinks to the top on send
+          const thumb = P("thumb");
+          const BX = 450 - 40, BY = 520 - 104, BS = 330 / 150;
+          set0(thumb, { autoAlpha: 1, x: BX, y: BY, scale: BS });
+          tl.to(thumb, { x: 0, y: 0, scale: 1, duration: 0.14, ease: "power3.inOut" }, SEND + 0.02);
+
+          const send = P("send");
+          set0(send, { scale: 1 });
+          tl.to(send, { scale: 0.8, duration: 0.04, ease: "power2.in" }, SEND - 0.03);
+          tl.to(send, { scale: 1, duration: 0.12, ease: "back.out(2.5)" }, SEND + 0.01);
+          tl.fromTo(P("ripple"), { scale: 0.4, opacity: 0.9 }, { scale: 2.2, opacity: 0, duration: 0.22, ease: "power2.out", immediateRender: false }, SEND);
+          tl.fromTo(P("comp"), { y: 0, autoAlpha: 1 }, { y: 220, autoAlpha: 0, duration: 0.14, ease: "power2.in", immediateRender: false }, SEND + 0.03);
+          const ub = P("ub");
+          set0(ub, { autoAlpha: 0, y: 0, scale: 1 });
+          tl.fromTo(ub, { autoAlpha: 0, y: 860, scale: 0.9 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.14, ease: "expo.out", transformOrigin: "100% 100%", immediateRender: false }, SEND + 0.02);
+
+          const dots = P("dots");
+          set0(dots, { autoAlpha: 0, scale: 0.5, transformOrigin: "0% 50%" });
+          tl.to(dots, { autoAlpha: 1, scale: 1, duration: 0.14, ease: "back.out(2.2)" }, DOTS);
+          const dd = [P("d0"), P("d1"), P("d2")];
+          hook((t) => {
+            dd.forEach((el, i) => {
+              const up = t < DOTS ? 0 : Math.max(0, Math.sin((t - DOTS) * 9 - i * 0.9));
+              el.style.transform = "translateY(" + (-12 * up).toFixed(1) + "px)";
+              el.style.opacity = (0.45 + 0.55 * up).toFixed(3);
+            });
+          });
+
+          const pr = { t: 0 };
+          const render = (t) => hooks.forEach((h) => h(t));
+          tl.to(pr, { t: DUR - 0.005, duration: DUR - 0.005, ease: "none", onUpdate: () => render(pr.t) }, 0);
+          render(0);
+          window.__timelines[SID] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>
