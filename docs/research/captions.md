@@ -41,7 +41,10 @@ to add what the video cannot: a hook for the feed, search words, the fine print 
 11. **Credits (corrected again 2026-09-30): the CAPTION's last line.** Sourabh asked for the
     common practice; CC BY guides for Instagram Reels say caption (a pinned comment is the TikTok
     workaround). The older reasoning below still holds for why a comment would be legal, but we
-    follow the common way. Old note: a pinned comment, not the caption. CC BY 4.0 s.3(a)(2) lets the
+    follow the common way. Sources: inkslop.com/blog/cc-by-attribution-guide (Reels: "in the caption";
+    TikTok: caption or pinned comment), silvermansound.com/creative-commons-music-licensing-guide,
+    incompetech.com/music/royalty-free/faq.html (only "easy to find"),
+    wiki.creativecommons.org/wiki/Recommended_practices_for_attribution. Old note: a pinned comment, not the caption. CC BY 4.0 s.3(a)(2) lets the
     credit be given "in any reasonable manner based on the medium, means, and context";
     incompetech asks only that "a person who wants to know where the music came from should
     have no difficulty in finding it" and names the description *or the video itself* for

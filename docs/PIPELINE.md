@@ -73,3 +73,19 @@ projects/<campaign>-<slug>/
 - `build_mix.py --music <file>`: music must be exactly the reel's length; SFX come from the reel's
   `media/sfx/` first, then the shared library.
 - `build_video.py`: `"fonts"` / `"captionFont"` in narration.json ship woff2 fonts.
+- `eleven_dialogue.py` also passes inline v3 tags in a line (`[sighs]`, `[gulps]`, `[laughs softly]`)
+  and maps more moods (`TAG`); `split_take.py` strips inline `[tags]` before matching words.
+- `build_mix.py`: a music file within 1 s of the reel's length plays as it is (no silence trim, no
+  loop); longer or shorter files are still trimmed and looped.
+
+## Lip flap (from reel three)
+
+- `scripts/align_mouths.py crop <panel-hd.png> <x> <y> <size> <dir>`: cut a square face box, write
+  `face.png`, `face-1024.png` (for the art chat) and `box.json`.
+- `scripts/align_mouths.py cut <dir> <grid.png> <mx> <my>`: cut the ChatGPT 2x2 mouth grid, line each
+  face up with `face.png` (scale and shift search on eyes and nose), match the skin tone, feather a
+  mouth ellipse: `mouth0..3.png` plus `check.png`.
+- `scripts/lipflap.py <beat.wav> [fps] [--cap START END MAX]`: mouth state 0..3 per frame from
+  loudness (open on syllable peaks, half in dips, held on twos, closed in pauses, one frame early).
+- Scenes place the four mouths inside the panel's camera wrapper and swap them with the `lipflap`
+  snippet; positions and states per reel in `video/LIPFLAP.md`.

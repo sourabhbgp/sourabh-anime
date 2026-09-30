@@ -43,3 +43,4 @@ learned.
 |---|---|---|---|---|
 | 1 | Fridge ki photo se dinner (`projects/everyday-ai-fridge-dinner-hi/`) | posted | 2026-09-28 | (ask Sourabh) |
 | 2 | AC solah pe: ghar ki bahas, AI ka faisla (`projects/everyday-ai-ac-16-hi/`) | posted | 2026-09-29 | (ask Sourabh: 30 Sep and 6 Oct) |
+| 3 | Kuch bhi ki saza, fridge remake with lip flap (`projects/everyday-ai-fridge-dinner-v2-hi/`); [Instagram](https://www.instagram.com/sourabh.anime/reel/Dd6VjCxPx7D/), [YouTube](https://youtube.com/shorts/ovDjyGCRS2A) | posted | 2026-09-30 | (ask Sourabh: 1 Oct and 7 Oct) |

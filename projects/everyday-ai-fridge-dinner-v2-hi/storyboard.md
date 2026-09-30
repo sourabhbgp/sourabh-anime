@@ -1,5 +1,10 @@
 # Storyboard: Kuch bhi ki saza (reel three, fridge dinner v2)
 
+> **Superseded opening (2026-09-30):** sections A and the narrator opener below describe the first
+> cut. The posted reel opens on Mummy asking, Beta's "kuch bhi", the rule, her writing the note and a
+> next-day time jump: see `script-hi.txt` (v3/v4) and compositions `01-sawaal` to `02-aaj`, with the
+> grid 5 panels (q01 to q04). The ending order is now table (16) then kitchen (17). Total 79.7 s.
+
 Director's plan, 2026-09-30. Audio is final (17 beats, 71.46 s, `media/voice/timing.json`). Cast:
 Mummy, Beta, off-screen narrator. No Papa anywhere. Research behind the choices:
 `docs/research/filmmaking-shorts.md`. Script: `script-roman.txt` (SEE notes in `script-hi.txt`).

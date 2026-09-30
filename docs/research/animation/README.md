@@ -1,4 +1,9 @@
-# Animation research (session six, 2026-09-28): nothing finalized
+# Animation research (session six, 2026-09-28)
+
+**Update 2026-09-30: anime-style lip flap is ADOPTED** (Sourabh approved `lab/lip-flap/`; used on every
+talking shot from reel three). Tools: `scripts/align_mouths.py`, `scripts/lipflap.py`; method in
+`lab/lip-flap/README.md` and the reel skill, step 6. Puppets, gestures and walk cycles below are
+still NOT adopted.
 
 Question: can the reels move like real cartoons (talking mouths, gestures, walking) instead of
 still comic panels, with free tools? **Answer so far: no method passed.** Reels stay on the reel-one

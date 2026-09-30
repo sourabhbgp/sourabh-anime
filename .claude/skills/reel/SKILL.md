@@ -205,7 +205,9 @@ The title must read as natural Hindi on its own: no half-phrases.
   No, AI use No (animated), language Hindi, category Education (Sourabh). Upload
   `cover/cover.png` as the thumbnail BEFORE handing over (channel is phone-verified since
   2026-09-29); if an upload is ever refused, stop and tell him before he publishes. Stop at
-  Publish. After he publishes, do the rest yourself: post and pin the comment question.
+  Publish. After he publishes, do the rest yourself: post and pin the comment question (a scripted
+  or devtools click on "Pin" did not take on reel three; he pinned it; his YouTube flow notes are
+  still to come, so do not redesign this step before he gives them).
 
 ## Settings that matter
 

@@ -1,7 +1,7 @@
 # Animation tests (session six, 2026-09-28)
 
 Can our cartoon characters talk, blink, gesture and walk with free tools, rendered in our own
-HyperFrames pipeline? Summary and research: `docs/research/animation/README.md`. Not finalized: no method passed.
+HyperFrames pipeline? Summary and research: `docs/research/animation/README.md`. Not finalized: no method passed. (Lip flap was later adopted, 2026-09-30: see `lab/lip-flap/`.)
 
 All clips use one Chinku line (`voice/line.txt`, romanized in `voice/line-roman.txt`), made with
 `tools/eleven_timed.py` (ElevenLabs `with-timestamps`, eleven_v3 works: per-character timings).
