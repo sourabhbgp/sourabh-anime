@@ -181,7 +181,10 @@ The title must read as natural Hindi on its own: no half-phrases.
   line after it, 3 takes, keep one Whisper hears exactly, pad to the old beat length).
 - Render the variant in a copy of the reel (scratchpad), never over `final.mp4`; output
   `out/final-youtube.mp4`, upload text in `publish-youtube.md`.
-- Studio (chrome-devtools, his Chrome): upload, title (the caption's first line), description
+- Studio (chrome-devtools, his Chrome): switch to the channel first
+  (`youtube.com/channel_switcher?next=https://studio.youtube.com/channel/UC6JqCn5_hmCc8SjBTrWXadA`;
+  Studio opens on another channel by default). Set the title with `fill`, not select-all and type
+  (Studio prefills the file name and select-all missed it once: "final youtubeAaj..."). Upload, title (the caption's first line), description
   (caveat, question, AI line, full MacLeod credit, hashtags), Not made for kids, paid promotion
   No, AI use No (animated), language Hindi, category Education (Sourabh). Upload
   `cover/cover.png` as the thumbnail BEFORE handing over (channel is phone-verified since
