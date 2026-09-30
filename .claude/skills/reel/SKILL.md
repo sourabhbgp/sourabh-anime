@@ -154,8 +154,12 @@ The title must read as natural Hindi on its own: no half-phrases.
 - The CC BY music credit goes in a comment posted and pinned right after Share, not the caption.
 
 ### 12. Post (Chrome, @sourabh.anime)
-- instagram.com in his Chrome is logged in. Create, Post. The browser tool uploads only files
-  under 10 MB: open Finder at the MP4 (`open -R`) and ask him to drag it in once.
+- instagram.com in his Chrome is logged in; several accounts are signed in, so check the top-right
+  name is sourabh.anime (switch from the account switcher, no password). Create, Post.
+- **Upload with chrome-devtools** (`take_snapshot`, then `upload_file` on "Select From Computer"):
+  no size limit (a 117 MB MP4 went in, 2026-09-30), so no drag needed. Same for the cover.
+- The caption box autocompletes hashtags: a click away from an open suggestion list swapped
+  #AIjugaad for #jugaadu. Type the caption ending in a space, then check it in the snapshot.
 - Crop "Original"; Next; cover via "Select From Computer" (file upload); Next; caption; "Add AI
   label" ON; alt text (Accessibility); Advanced: comments ON, auto-captions OFF. Stop at Share.
 - Going Back to change the cover keeps the caption; re-check it with the page's text.
