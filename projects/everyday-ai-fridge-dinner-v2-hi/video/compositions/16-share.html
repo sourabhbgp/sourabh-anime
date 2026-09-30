@@ -10,13 +10,9 @@
 
         [id="16-share-root"] { position: absolute; inset: 0; overflow: hidden; }
         .stage { position: absolute; inset: 0; overflow: hidden; font-family: 'Baloo 2', sans-serif; font-weight: 800; }
-        .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 520px 660px; }
+        .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 482px 780px; }
         .cam img.panel { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
         .vig { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,10,30,.22) 0%, rgba(5,10,30,0) 18%, rgba(5,10,30,0) 74%, rgba(5,10,30,.34) 100%); }
-        .note { position: absolute; left: 84px; top: 800px; width: 92px; height: 232px; transform-origin: 46px 20px; }
-        .note .t { position: absolute; left: 0; right: 0; text-align: center; font-size: 31px; line-height: 1; color: #16110D; letter-spacing: -0.02em; }
-        .note svg { position: absolute; left: 0; top: 0; width: 92px; height: 232px; overflow: visible; }
-        .steam path { fill: none; stroke: rgba(255,255,255,0.95); stroke-width: 13; stroke-linecap: round; stroke-dasharray: 0.3 0.7; }
         .sticker { position: absolute; left: 0; right: 0; display: flex; justify-content: center; opacity: 0; }
         .card { display: block; padding: 16px 40px 6px; border-radius: 40px; background: #FFFFFF; border: 9px solid #1B1206; box-shadow: 0 14px 0 #1B1206; font-size: 80px; line-height: 1.04; color: #1B1206; text-align: center; white-space: nowrap; }
         .red { color: #E8452C; }
@@ -27,18 +23,7 @@
       <div id="16-share-root" data-composition-id="16-share" data-width="1080" data-height="1920">
         <div class="stage">
           <div class="cam" id="16-share-cam">
-            <img class="panel" src="assets/img/p16.png" alt="" />
-            <!-- our note text on the drawn sheet -->
-            <div class="note" id="16-share-note">
-              <div class="t" style="top:24px; transform:rotate(-2deg);">KUCH</div><div class="t" style="top:186px; transform:rotate(-1deg);">BHI</div>
-              <svg viewBox="0 0 92 232"><path d="M12 22 L 80 214 M 80 22 L 12 214" stroke="#E0231C" stroke-width="7" stroke-linecap="round" fill="none" /></svg>
-            </div>
-            <!-- steam off the kadhai -->
-            <svg class="steam" id="16-share-steam" style="position:absolute; left:340px; top:700px; width:160px; height:200px; overflow:visible" viewBox="0 0 160 200">
-              <path pathLength="1" d="M40 190 C 20 150, 60 120, 40 80 C 25 50, 50 30, 40 0" />
-              <path pathLength="1" d="M85 195 C 65 155, 105 125, 85 85 C 70 55, 95 35, 85 5" />
-              <path pathLength="1" d="M128 190 C 108 150, 148 120, 128 80 C 113 50, 138 30, 128 0" />
-            </svg>
+            <img class="panel" src="assets/img/p15.png" alt="" />
           </div>
           <div class="vig"></div>
 
@@ -58,22 +43,12 @@
           const pop = (el, t, rot) => tl.fromTo(el, { opacity: 0, scale: 0.4, rotation: (rot || 0) + 10, y: 40 }, { opacity: 1, scale: 1, rotation: rot || 0, y: 0, duration: 0.36, ease: "back.out(1.7)", immediateRender: false }, t);
           const D = 4.204;   // spec
 
-          gsap.set(P("cam"), { scale: 1.0, x: 0, y: 0 });
+          gsap.set(P("cam"), { scale: 1.10, x: 0, y: -8 });
           gsap.set(P("st"), { opacity: 0 });
-          gsap.set(P("note"), { rotation: 0, scale: 1 });
           gsap.set(P("ico"), { x: 0, y: 0, rotation: 0, scale: 1 });
 
-          // end card: a real push toward Mummy at the stove, 1.00 to 1.10, drifting a little screen-left
-          tl.fromTo(P("cam"), { scale: 1.0, x: 0 }, { scale: 1.10, x: 14, duration: D - 0.3, ease: "power1.inOut" }, 0);
-          // steam rises all the way through
-          tl.fromTo(Q("steam"), { strokeDashoffset: 1 }, { strokeDashoffset: -1.2, duration: D - 0.02, ease: "none", stagger: 0.25 }, 0);
-          tl.fromTo(P("steam"), { opacity: 0.7, y: 10 }, { opacity: 0.85, y: -14, duration: D - 0.02, ease: "sine.inOut" }, 0);
-
-          // "kuch" 61.06 abs = 0.85: the note on the fridge wiggles
-          tl.fromTo(P("note"), { rotation: 0, scale: 1 }, { rotation: -6, scale: 1.08, duration: 0.1, ease: "power2.out", immediateRender: false }, 0.68);
-          tl.to(P("note"), { rotation: 5, duration: 0.12, ease: "sine.inOut" }, 0.78);
-          tl.to(P("note"), { rotation: -3, duration: 0.12, ease: "sine.inOut" }, 0.90);
-          tl.to(P("note"), { rotation: 0, scale: 1, duration: 0.2, ease: "back.out(2)" }, 1.02);
+          // p15 continues from 15's last frame (1.10, y -8, same anchor): a slow pull and drift while the card plays
+          tl.fromTo(P("cam"), { scale: 1.10, x: 0, y: -8 }, { scale: 1.05, x: -10, y: -22, duration: D - 0.3, ease: "sine.inOut" }, 0);
 
           // share card lands at 0.25, on "Ghar ke kuch bhi wale"
           pop(P("st"), 0.25, -2);

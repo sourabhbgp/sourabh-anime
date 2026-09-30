@@ -1,15 +1,21 @@
-# Hindi dialogue script v2, "kuch bhi ki saza". Remake of reel one's plot (Sourabh asked 2026-09-30) in the reel-two standard.
+# Hindi dialogue script v3, "kuch bhi ki saza". Remake of reel one's plot (Sourabh asked 2026-09-30) in the reel-two standard.
 # v2 (Sourabh on v1's audio): only Mummy and Beta (plus narrator), Papa cut; more emotion (inline v3 tags, warmer narrator).
 # One spoken line per beat: [SPEAKER, mood, pace] text. "# HOLD n" = n seconds of silence after the line above.
 # Inline [tags] are performance cues for Eleven v3 (split_take.py ignores them).
 # Run: media/runs/2026-09-28-fridge-hindi.md. Beta's prompt line = the prompt's first sentence word for word; the chat screen shows the full prompt.
 # Narrator's answer lines = the run: three options, all within half an hour (15-20, 25-30, 20-25 min); pick Spicy Egg Fried Rice, "20 min ke andar", uses the cooked rice.
 # Plants: Mummy's rule (line 2) catches Beta (line 3), then catches Mummy herself (line 13); "Kitchen tumhara" returns as "Kitchen aapka"; "ChatGPT, bachao!" twice.
-# LEAD 0.4
-[NARRATOR, amused, normal] आज इस घर में कुछ भी बोलना मना है।
-# SEE: Mummy slaps a paper note on the fridge door: big "KUCH BHI" with a red cross (text drawn as an overlay). Beta sprawled on the sofa scrolling his phone.
-[MUMMY, exasperated, normal] [sighs] रात को क्या बनाऊँ? और सुनो... जो कुछ भी बोलेगा, खाना वही बनाएगा!
-# SEE: Mummy, hands on hips, tired face, then a finger raised for the rule.
+# v3 (Sourabh, after the v2 MP4): the opening shows the problem first (Mummy asks, Beta says kuch bhi, she makes the rule and writes it on the fridge), narrator opener dropped; a narrator time jump "Agle din shaam..." before Mummy asks again (Sourabh: right after the rule, asking again made no sense). Opening recorded separately: media/voice/opening/.
+[MUMMY, tired, normal] रात को क्या बनाऊँ?
+[BETA, distracted, fast] कुछ भी।
+# HOLD 0.6
+[MUMMY, exasperated, fast] [sighs] रोज़ कुछ भी! कुछ भी नाम की कोई सब्ज़ी नहीं होती!
+[MUMMY, stern, normal] आज से rule: जो कुछ भी बोलेगा, खाना वही बनाएगा!
+[MUMMY, firm, normal] Fridge पे लिख के लगा रही हूँ, कोई भूलना मत!
+[NARRATOR, amused, slow] अगले दिन शाम...
+# SEE: time jump: clock spins, sticker "Agle din", evening light, the KUCH BHI note still on the fridge.
+[MUMMY, sweet, normal] आज क्या बनाऊँ?
+# SEE: Mummy writes KUCH BHI with a big cross on paper and slaps it on the fridge door.
 [BETA, distracted, fast] हम्म... कुछ भी।
 # HOLD 1.2
 # SEE: silent: Beta's thumb freezes on the phone; he looks up slowly; Mummy is already smiling.

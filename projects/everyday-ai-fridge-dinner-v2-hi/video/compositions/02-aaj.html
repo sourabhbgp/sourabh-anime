@@ -1,0 +1,126 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "Baloo 2"; font-weight: 800; font-style: normal; font-display: block; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+        [id="02-aaj-root"] { position: absolute; inset: 0; }
+        .stage { position: absolute; inset: 0; overflow: hidden; background: #2A1810; font-family: "Baloo 2", sans-serif; font-weight: 800; }
+        .cam, .shot, .sh, .kb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .shot { overflow: hidden; }
+        .kb img.panel { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; }
+        .mouth { display: block; }
+        .dd { position: absolute; overflow: visible; }
+        .dd path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+        .glow { position: absolute; border-radius: 50%; mix-blend-mode: screen; }
+        .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,10,4,.28) 0%, rgba(20,10,4,0) 14%, rgba(20,10,4,0) 74%, rgba(20,10,4,.32) 100%); }
+        .stk { position: absolute; transform-origin: 50% 50%; }
+        .stk-in { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; border: 9px solid #2A1810; border-radius: 40px; box-shadow: 12px 14px 0 #2A1810; line-height: 1; white-space: nowrap; letter-spacing: -0.01em; font-family: "Baloo 2", sans-serif; font-weight: 800; }
+        .stk-in span { display: block; padding-top: 8px; }
+      </style>
+
+      <div id="02-aaj-root" data-composition-id="02-aaj" data-width="1080" data-height="1920">
+        <div class="stage">
+<div class="shot" id="02-aaj-a"><div class="sh" id="02-aaj-ash"><div class="kb" id="02-aaj-akb"><img class="panel" src="assets/img/p06.png" alt="" /><img class="mouth" id="02-aaj-am0" src="assets/img/mouths/p06/mouth0.png" style="position:absolute; left:385.5px; top:268.9px; width:420.0px; height:420.0px; opacity:1" alt="" /><img class="mouth" id="02-aaj-am1" src="assets/img/mouths/p06/mouth1.png" style="position:absolute; left:385.5px; top:268.9px; width:420.0px; height:420.0px; opacity:0" alt="" /><img class="mouth" id="02-aaj-am2" src="assets/img/mouths/p06/mouth2.png" style="position:absolute; left:385.5px; top:268.9px; width:420.0px; height:420.0px; opacity:0" alt="" /><img class="mouth" id="02-aaj-am3" src="assets/img/mouths/p06/mouth3.png" style="position:absolute; left:385.5px; top:268.9px; width:420.0px; height:420.0px; opacity:0" alt="" /></div></div></div>
+<div class="shade"></div>
+        </div>
+      </div>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const SID = "02-aaj", DUR = 1.866;
+
+          const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+          const NS = "http://www.w3.org/2000/svg";
+          const INK = "#2A1810";
+          const DEF = {
+            lines: { color: "#FFFFFF", out: INK, cw: 8, ow: 16, paths: ["M50 8 L50 36", "M14 30 L32 48", "M86 30 L68 48"] },
+            qmark: { color: "#FFC83D", out: INK, cw: 9, ow: 19, paths: ["M28 34 C28 10 74 8 74 34 C74 52 50 52 50 70", "M50 88 L50 89"] },
+            sparkle: { color: "#FFF3B0", out: INK, cw: 6, ow: 13, fill: true, paths: ["M50 6 C53 36 64 47 94 50 C64 53 53 64 50 94 C47 64 36 53 6 50 C36 47 47 36 50 6 Z"] },
+            sweat: { color: "#8FD3FF", out: INK, cw: 7, ow: 14, fill: true, paths: ["M50 8 C44 26 22 48 22 66 C22 84 36 94 50 94 C64 94 78 84 78 66 C78 48 56 26 50 8 Z", "M38 64 C36 72 40 80 46 82"] },
+            slap: { color: "#FFFFFF", out: INK, cw: 8, ow: 16, paths: ["M20 20 L38 38", "M50 6 L50 30", "M80 20 L62 38", "M8 56 L30 54"] },
+            wiggle: { color: "#FFF6D0", out: INK, cw: 7, ow: 14, paths: ["M10 50 C22 30 34 70 46 50 C58 30 70 70 82 50 C88 40 92 44 94 50"] },
+            anger: { color: "#FF4D4D", out: INK, cw: 8, ow: 16, paths: ["M40 12 C43 30 30 40 12 40", "M60 12 C57 30 70 40 88 40", "M40 88 C43 70 30 60 12 60", "M60 88 C57 70 70 60 88 60"] },
+            steam: { color: "#FFFFFF", out: INK, cw: 8, ow: 16, paths: ["M30 94 C14 78 44 66 28 50 C14 36 40 24 30 6", "M62 96 C46 80 76 68 60 52 C46 38 72 26 62 8"] }
+          };
+          function doodle(parent, name, kind, x, y, size, rot) {
+            const d = DEF[kind];
+            const svg = document.createElementNS(NS, "svg");
+            svg.setAttribute("viewBox", "0 0 100 100");
+            svg.setAttribute("class", "dd");
+            svg.setAttribute("id", SID + "-" + name);
+            svg.style.left = (x - size / 2) + "px"; svg.style.top = (y - size / 2) + "px";
+            svg.style.width = size + "px"; svg.style.height = size + "px";
+            gsap.set(svg, { rotation: rot, transformOrigin: "50% 50%", opacity: 0 });
+            const segs = [];
+            d.paths.forEach((pd, i) => {
+              const o = document.createElementNS(NS, "path");
+              o.setAttribute("d", pd); o.setAttribute("stroke", d.out); o.setAttribute("stroke-width", d.ow);
+              const c = document.createElementNS(NS, "path");
+              c.setAttribute("d", pd); c.setAttribute("stroke", d.color); c.setAttribute("stroke-width", d.cw);
+              if (d.fill && i === 0) { c.style.fill = d.color; c.style.fillOpacity = "0"; }
+              svg.appendChild(o); svg.appendChild(c);
+              segs.push([o, c]);
+            });
+            parent.appendChild(svg);
+            segs.forEach((pair) => pair.forEach((p) => { const L = p.getTotalLength() || 1; p.style.strokeDasharray = L; p.style.strokeDashoffset = L; p.__L = L; }));
+            return { svg, segs, fill: d.fill ? segs[0][1] : null };
+          }
+          function draw(tl, dd, t, dur, stag) {
+            tl.fromTo(dd.svg, { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(2)", immediateRender: false }, t);
+            dd.segs.forEach((pair, i) => pair.forEach((p) => {
+              tl.fromTo(p, { strokeDashoffset: p.__L }, { strokeDashoffset: 0, duration: dur, ease: "power2.out", immediateRender: false }, t + i * stag);
+            }));
+            if (dd.fill) tl.fromTo(dd.fill, { fillOpacity: 0 }, { fillOpacity: 1, duration: 0.12, ease: "none", immediateRender: false }, t + dur * 0.8);
+          }
+          function drawn(dd) {  // fully drawn from frame one
+            gsap.set(dd.svg, { opacity: 1 });
+            dd.segs.forEach((pair) => pair.forEach((p) => { p.style.strokeDashoffset = 0; }));
+            if (dd.fill) dd.fill.style.fillOpacity = "1";
+          }
+          function shake(tl, el, t, amp) {
+            const k = [[1, -0.6], [-0.9, 0.8], [0.7, -0.9], [-0.6, 0.5], [0.4, -0.3], [-0.2, 0.2], [0, 0]];
+            k.forEach((v, i) => tl.to(el, { x: v[0] * amp, y: v[1] * amp, duration: 0.04, ease: "none" }, t + i * 0.04));
+          }
+          const tl = gsap.timeline({ paused: true });
+          const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+          const cutTo = (from, to, t) => { tl.set(from, { opacity: 0 }, t); tl.set(to, { opacity: 1 }, t); };
+          /* BEGIN lipflap */
+          function lipflap(tl, ids, states, t0) {  // ids: [m0,m1,m2,m3] element ids; t0: scene time the line starts
+            const el = ids.map((i) => document.querySelector('[id="' + i + '"]'));
+            el.forEach((e, k) => gsap.set(e, { opacity: k === 0 ? 1 : 0 }));
+            let prev = 0;
+            states.forEach((s, f) => {
+              if (s === prev) return;
+              el.forEach((e, k) => tl.set(e, { opacity: k === s ? 1 : 0 }, t0 + f / 30));
+              prev = s;
+            });
+            el.forEach((e, k) => tl.set(e, { opacity: k === 0 ? 1 : 0 }, t0 + states.length / 30));  // rest after
+          }
+          /* END lipflap */
+          const mids = (tag) => [0, 1, 2, 3].map((k) => SID + "-" + tag + "m" + k);
+
+
+          const akb = P("akb");
+          lipflap(tl, mids("a"), [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 3, 3, 0, 0, 1, 1, 3, 3, 3, 3, 2, 2, 3, 3, 1, 1, 2, 2, 3, 3, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 0);
+          gsap.set(akb, { transformOrigin: "595.5px 571px" });
+          set0(akb, { scale: 1.0 });
+          tl.to(akb, { scale: 1.06, duration: DUR - 0.01, ease: "sine.out" }, 0);
+          // the apron held out now reads as a trap: sparkles on it, one by her smile
+          [[830, 820, 70, 0.1], [880, 1080, 56, 0.45], [800, 1300, 64, 0.8], [720, 470, 80, 1.3]].forEach((s, i) => {
+            const d = doodle(akb, "tw" + i, "sparkle", s[0], s[1], s[2], 0);
+            draw(tl, d, s[3], 0.12, 0);
+            tl.to(d.svg, { rotation: 45, scale: 1.25, duration: 0.25, ease: "sine.inOut", yoyo: true, repeat: 1 }, s[3] + 0.15);
+          });
+
+          if (tl.duration() > DUR) console.warn(SID + " timeline too long", tl.duration());
+          window.__timelines[SID] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

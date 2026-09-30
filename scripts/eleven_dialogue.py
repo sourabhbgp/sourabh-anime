@@ -29,7 +29,8 @@ TAG = {
     "amused": "amused", "relieved": "relieved", "angry": "angry", "proud": "proudly",
     "sheepish": "sheepishly", "shouting": "shouting", "whispering": "whispers",
     "sarcastic": "sarcastically", "nervous": "nervously", "mischievous": "mischievously",
-    "surprised": "surprised", "panicked": "panicked", "distracted": "distracted",
+    "surprised": "surprised", "tired": "tired", "stern": "sternly", "firm": "firmly",
+    "sweet": "sweetly", "panicked": "panicked", "distracted": "distracted",
 }
 
 inputs = []

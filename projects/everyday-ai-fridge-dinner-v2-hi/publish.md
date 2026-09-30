@@ -38,6 +38,7 @@ Cut, joined and mixed under our voices for this reel.
 
 ## Settings (Instagram, @sourabh.anime)
 
-Crop Original; cover from `cover/cover.png`; "Add AI label" ON; alt text: "Cartoon family: Mummy
-bans the words kuch bhi, Beta says them and has to cook, asks ChatGPT with a fridge photo, makes
-egg fried rice, then Mummy says kuch bhi herself." Comments ON, auto-captions OFF.
+Crop Original; cover from `cover/cover.png`; "Add AI label" ON; alt text: "Cartoon family: tired of
+hearing kuch bhi, Mummy makes a rule that whoever says it cooks and sticks it on the fridge; next
+evening Beta says it again, asks ChatGPT with a fridge photo, makes egg fried rice, then Mummy says
+kuch bhi herself." Comments ON, auto-captions OFF.
