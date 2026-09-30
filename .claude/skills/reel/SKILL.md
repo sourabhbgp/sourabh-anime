@@ -160,6 +160,12 @@ The title must read as natural Hindi on its own: no half-phrases.
   no size limit (a 117 MB MP4 went in, 2026-09-30), so no drag needed. Same for the cover.
 - The caption box autocompletes hashtags: a click away from an open suggestion list swapped
   #AIjugaad for #jugaadu. Type the caption ending in a space, then check it in the snapshot.
+- **After he taps Share, do not touch that tab** until Instagram says "Your reel has been shared"
+  and the reel is on the profile. Navigating the tab away mid-upload lost the first share of the
+  fridge remake (2026-09-30); it had to be staged again.
+- **Music credit goes in the caption** (last line), not a pinned comment (researched 2026-09-30:
+  guides for Reels say caption; Sourabh: follow what most do). Format: titles, Kevin MacLeod
+  (incompetech.com), CC BY 4.0 with the licence link, "Cut and mixed under our voices".
 - Crop "Original"; Next; cover via "Select From Computer" (file upload); Next; caption; "Add AI
   label" ON; alt text (Accessibility); Advanced: comments ON, auto-captions OFF. Stop at Share.
 - Going Back to change the cover keeps the caption; re-check it with the page's text.

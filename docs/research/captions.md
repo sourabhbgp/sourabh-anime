@@ -37,8 +37,11 @@ to add what the video cannot: a hook for the feed, search words, the fine print 
    one emoji, hashtags (quotes below). Ours may run to about 300 only because of the caveat
    line; nothing else earns the space. 0 to 2 emojis, Hinglish in Latin letters, no em-dashes.
 10. **Order:** hook, caveat (if the reel shows a number), one question the video did not
-    already ask, AI line, hashtags. Credit goes in the pinned comment (rule 11).
-11. **Credits (corrected): a pinned comment, not the caption.** CC BY 4.0 s.3(a)(2) lets the
+    already ask, AI line, hashtags, then the music credit line (rule 11).
+11. **Credits (corrected again 2026-09-30): the CAPTION's last line.** Sourabh asked for the
+    common practice; CC BY guides for Instagram Reels say caption (a pinned comment is the TikTok
+    workaround). The older reasoning below still holds for why a comment would be legal, but we
+    follow the common way. Old note: a pinned comment, not the caption. CC BY 4.0 s.3(a)(2) lets the
     credit be given "in any reasonable manner based on the medium, means, and context";
     incompetech asks only that "a person who wants to know where the music came from should
     have no difficulty in finding it" and names the description *or the video itself* for

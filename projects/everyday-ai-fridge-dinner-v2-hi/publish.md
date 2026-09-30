@@ -16,7 +16,15 @@ Aapke ghar sabse jaldi kaunsi dish ban jaati hai? 👇
 
 #ChatGPTHindi #KitchenTips #AIjugaad
 
-## Pinned comment (post and pin right after Share)
+Music: "Pixel Peeker Polka - faster" and "Easy Lemon" by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0). Cut and mixed under our voices.
+
+## Music credit: in the caption (Sourabh, 2026-09-30)
+
+Guides for Instagram Reels put CC BY music credit in the caption (a pinned comment is the TikTok
+workaround); Sourabh: follow what most people do. The last caption line above carries it. The
+old pinned-comment block below is kept only as a record.
+
+## Pinned comment (old approach, not used for this reel)
 
 ```
 Music: "Pixel Peeker Polka - faster" and "Easy Lemon" by Kevin MacLeod (incompetech.com)
