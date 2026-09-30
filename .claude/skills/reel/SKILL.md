@@ -142,7 +142,8 @@ npx hyperframes render --quality high --output ../out/final.mp4
 ### 10. Cover
 A designed cover, not a raw frame: the key character panel full-bleed with the room visible, a
 clear question as the title (reel two: "AC kitne pe chalayein?" / red 16 vs blue 24 badges /
-"Jaldi thanda kaun karega?"), the red series pill "Ghar ki bahas, AI ka faisla". All text
+"Jaldi thanda kaun karega?"). No repeated taglines or series pills across reels (Sourabh, 2026-09-30:
+"Ghar ki bahas, AI ka faisla" was reel two's; each cover gets its own line, e.g. a tease of the tip). All text
 auto-sized inside the margins and inside the 3:4 profile-grid crop (y 240 to 1680), faces clear.
 The title must read as natural Hindi on its own: no half-phrases.
 

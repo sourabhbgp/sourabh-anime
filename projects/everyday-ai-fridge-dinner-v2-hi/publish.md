@@ -1,7 +1,7 @@
 # Publish: Kuch bhi ki saza (Hindi, fridge remake)
 
 Not posted yet. Posting is Sourabh's action. Upload `out/final.mp4` (after the final render), cover
-`cover/cover.png` (source `cover/cover.html`, rendered with headless Chrome). Caption rules:
+`cover/cover.png` (source `cover/cover.html`, rendered with headless Chrome). Cover text: "Aaj khana kaun banayega?" / crossed-out "KUCH BHI" / "bola, toh apron tumhara!" / pill "Fridge ki photo se 20 min mein dinner" (reel two's series pill not reused). Caption rules:
 `docs/research/captions.md`.
 
 ## Caption (copy from here)
