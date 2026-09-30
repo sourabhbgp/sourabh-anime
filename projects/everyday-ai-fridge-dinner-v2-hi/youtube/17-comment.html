@@ -1,0 +1,112 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: 'Baloo 2'; font-weight: 800; font-style: normal; src: url('assets/fonts/baloo2-latin-800.woff2') format('woff2'); }
+
+        [id="17-comment-root"] { position: absolute; inset: 0; overflow: hidden; }
+        .stage { position: absolute; inset: 0; overflow: hidden; font-family: 'Baloo 2', sans-serif; font-weight: 800; }
+        .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .camA { transform-origin: 0 0; }
+        .note { position: absolute; left: 84px; top: 800px; width: 92px; height: 232px; transform-origin: 46px 20px; }
+        .note .t { position: absolute; left: 0; right: 0; text-align: center; font-size: 31px; line-height: 1; color: #16110D; letter-spacing: -0.02em; }
+        .note svg { position: absolute; left: 0; top: 0; width: 92px; height: 232px; overflow: visible; }
+        .steam path { fill: none; stroke: rgba(255,255,255,0.95); stroke-width: 13; stroke-linecap: round; stroke-dasharray: 0.3 0.7; }
+        .cam img.panel { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+        .vig { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,10,30,.22) 0%, rgba(5,10,30,0) 18%, rgba(5,10,30,0) 74%, rgba(5,10,30,.34) 100%); }
+        .sticker { position: absolute; left: 0; right: 0; display: flex; justify-content: center; opacity: 0; }
+        .card { position: relative; display: block; padding: 14px 40px 4px 40px; border-radius: 40px; background: #FFFFFF; border: 9px solid #1B1206; box-shadow: 0 14px 0 #1B1206; font-size: 64px; line-height: 1.02; color: #1B1206; text-align: left; white-space: nowrap; }
+        .pill { display: flex; align-items: center; gap: 18px; padding: 10px 42px 0; border-radius: 999px; background: #E8452C; border: 9px solid #1B1206; box-shadow: 0 12px 0 #1B1206; font-size: 80px; line-height: 1.12; color: #FFFFFF; white-space: nowrap; }
+        .red { color: #E8452C; }
+        .w { display: inline-block; }
+        .bub { position: absolute; right: -52px; top: -44px; width: 104px; height: 104px; transform-origin: 50% 80%; }
+        .bub svg { width: 100%; height: 100%; display: block; overflow: visible; }
+        .ico { width: 80px; height: 80px; display: block; overflow: visible; margin-top: -8px; }
+      </style>
+
+      <div id="17-comment-root" data-composition-id="17-comment" data-width="1080" data-height="1920">
+        <div class="stage">
+          <!-- p16: she really is cooking now; note on the fridge, steam off the kadhai -->
+          <div class="cam camA" id="17-comment-camA">
+            <img class="panel" src="assets/img/p16.png" alt="" />
+            <!-- our note text on the drawn sheet -->
+            <div class="note" id="17-comment-note">
+              <div class="t" style="top:24px; transform:rotate(-2deg);">KUCH</div><div class="t" style="top:186px; transform:rotate(-1deg);">BHI</div>
+              <svg viewBox="0 0 92 232"><path d="M12 22 L 80 214 M 80 22 L 12 214" stroke="#E0231C" stroke-width="7" stroke-linecap="round" fill="none" /></svg>
+            </div>
+            <!-- steam off the kadhai -->
+            <svg class="steam" id="17-comment-steam" style="position:absolute; left:340px; top:700px; width:160px; height:200px; overflow:visible" viewBox="0 0 160 200">
+              <path pathLength="1" d="M40 190 C 20 150, 60 120, 40 80 C 25 50, 50 30, 40 0" />
+              <path pathLength="1" d="M85 195 C 65 155, 105 125, 85 85 C 70 55, 95 35, 85 5" />
+              <path pathLength="1" d="M128 190 C 108 150, 148 120, 128 80 C 113 50, 138 30, 128 0" />
+            </svg>
+          </div>
+          <div class="vig"></div>
+
+          <!-- question sticker, top band, with a comment bubble on its corner -->
+          <div class="sticker" id="17-comment-q" style="top:278px; left:70px; right:auto; transform-origin:240px 120px;">
+            <div class="card"><span class="w">Sabse zyada</span><br /><span class="w"><span class="red w" id="17-comment-kb" style="transform-origin: 50% 60%; margin-right: 8px;">kuch bhi</span> kaun</span><br /><span class="w">bolta hai?</span>
+              <div class="bub" id="17-comment-bub"><svg viewBox="0 0 100 100"><path d="M14 14 H 86 Q 96 14 96 24 V 62 Q 96 72 86 72 H 46 L 24 92 L 28 72 H 14 Q 4 72 4 62 V 24 Q 4 14 14 14 Z" fill="#FFC83D" stroke="#1B1206" stroke-width="7" stroke-linejoin="round" /><path d="M24 36 H 76 M24 52 H 58" stroke="#1B1206" stroke-width="7" stroke-linecap="round" fill="none" /></svg></div>
+            </div>
+          </div>
+
+          <!-- Follow karo, bottom band -->
+          <div class="sticker" id="17-comment-f" style="top:1200px;">
+            <div class="pill" id="17-comment-fol"><svg class="ico" viewBox="0 0 100 100"><path d="M50 12 C 30 12 24 30 24 46 L 24 64 L 14 76 L 86 76 L 76 64 L 76 46 C 76 30 70 12 50 12 Z" fill="#FFFFFF" /><circle cx="50" cy="86" r="9" fill="#FFFFFF" /></svg><span>Subscribe karo</span></div>
+          </div>
+          <div id="17-comment-ripple" style="position:absolute; left:490px; top:1215px; width:100px; height:100px; border-radius:50%; border:8px solid #FFFFFF; opacity:0;"></div>
+        </div>
+      </div>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const P = (n) => document.querySelector('[id="17-comment-' + n + '"]');
+          const Q = (n) => document.querySelectorAll('[id="17-comment-' + n + '"] path');
+          const tl = gsap.timeline({ paused: true });
+          const pop = (el, t, rot) => tl.fromTo(el, { opacity: 0, scale: 0.4, rotation: (rot || 0) + 10, y: 40 }, { opacity: 1, scale: 1, rotation: rot || 0, y: 0, duration: 0.36, ease: "back.out(1.7)", immediateRender: false }, t);
+          const D = 7.042;   // spec (1.0 s end hold after "karo")
+          const CUT = 3.53;  // 67.95 abs, before "Comment": the bubble bounces
+
+          gsap.set(P("camA"), { scale: 1.0, x: 0, y: 0, opacity: 1 });
+          gsap.set([P("q"), P("f"), P("ripple")], { opacity: 0 });
+          gsap.set([P("bub"), P("kb"), P("fol")], { scale: 1, rotation: 0, y: 0 });
+
+          // push toward Mummy at the stove (her face ~520,660 held still), then a slow drift toward Beta for the follow ask
+          tl.fromTo(P("camA"), { scale: 1.0, x: 0, y: 0 }, { scale: 1.08, x: -42, y: -53, duration: 3.4, ease: "sine.inOut" }, 0);
+          tl.to(P("camA"), { x: -66, y: -40, duration: D - 3.4 - 0.45, ease: "sine.inOut" }, 3.4);
+          // steam rises all the way through
+          tl.fromTo(Q("steam"), { strokeDashoffset: 1 }, { strokeDashoffset: -1.6, duration: D - 0.02, ease: "none", stagger: 0.25 }, 0);
+          tl.fromTo(P("steam"), { opacity: 0.7, y: 10 }, { opacity: 0.85, y: -16, duration: D - 0.02, ease: "sine.inOut" }, 0);
+
+          // question sticker lands with "Aapke" and stays to the end
+          pop(P("q"), 0.0, -2);
+          tl.fromTo(P("bub"), { scale: 0.3, rotation: -25 }, { scale: 1, rotation: -8, duration: 0.34, ease: "back.out(2.2)", immediateRender: false }, 0.12);
+          tl.to(P("q"), { scale: 1.03, rotation: -1, duration: 1.6, ease: "sine.inOut" }, 0.4);
+          // "kuch" 1.916: the red words punch
+          tl.fromTo(P("kb"), { scale: 1 }, { scale: 1.1, duration: 0.12, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, 1.78);
+          tl.to(P("q"), { scale: 1.0, rotation: 0, duration: 1.4, ease: "sine.inOut" }, 2.05);
+          // "Comment" 3.695: the bubble bounces 
+          tl.to(P("bub"), { y: -26, scale: 1.25, rotation: 6, duration: 0.14, ease: "power2.out" }, CUT);
+          tl.to(P("bub"), { y: 0, scale: 1, rotation: -8, duration: 0.34, ease: "bounce.out" }, CUT + 0.14);
+          tl.to(P("bub"), { rotation: 4, duration: 0.14, ease: "sine.inOut", yoyo: true, repeat: 3 }, CUT + 0.55);
+          tl.to(P("q"), { scale: 1.03, rotation: -1, y: -6, duration: D - CUT - 0.5, ease: "sine.inOut" }, CUT + 0.1);
+
+          // YouTube ending: "subscribe" 4.96, "karo" 5.30: Subscribe karo bounces in at 4.80, tap on "karo" 5.30
+          pop(P("f"), 4.80, -2);
+          tl.to(P("fol"), { scale: 0.92, duration: 0.07, ease: "power2.in" }, 5.26);
+          tl.to(P("fol"), { scale: 1.0, duration: 0.24, ease: "back.out(2.4)" }, 5.33);
+          tl.fromTo(P("ripple"), { scale: 0.4, opacity: 0.9 }, { scale: 4, opacity: 0, duration: 0.4, ease: "power2.out", immediateRender: false }, 5.30);
+          tl.to(P("fol"), { scale: 1.05, duration: 0.25, ease: "sine.inOut", yoyo: true, repeat: 3 }, 5.65);
+          tl.to(P("f"), { rotation: -1, y: -6, duration: D - 5.6 - 0.02, ease: "sine.inOut" }, 5.6);
+
+          window.__timelines["17-comment"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>
