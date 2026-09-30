@@ -113,6 +113,16 @@ Teen option do, best bhi batao." 7 "Jhat se jawab! Egg fried rice, palak paneer,
 nikla, teri tarah kuch bhi nahi bolta!" 10 "Mummy ko bhejo, varna kal phir wahi sawaal!"
 11 "Roz ek naya AI jugaad, follow karo!" Caption: "Ye video mummy ko bhejo! Roz ek naya AI jugaad".
 
+Reel three (fridge remake, "Kuch bhi ki saza") lines: "Raat ko kya banaun?" / "Kuch bhi." / "Roz kuch
+bhi! Kuch bhi naam ki koi sabzi nahi hoti!" / "Aaj se rule: jo kuch bhi bolega, khana wahi banayega!" /
+"Fridge pe likh ke laga rahi hoon, koi bhoolna mat!" / "Agle din shaam..." / "Aaj kya banaun?" / "Hmm...
+kuch bhi." / "Matlab... kuch bhi nahi!" / "Kitchen tumhara, beta." / "ChatGPT, bachao!" / "Isse aadhe
+ghante mein kya ban sakta hai?" / "Waah! Hotel jaisa! Ek plate aur!" / "Toh Mummy... kal kya banaun?" /
+"Kitchen aapka, Mummy." / narrator: "Ghar ke kuch bhi wale ke saath ye video share karo", "Aapke ghar
+sabse zyada kuch bhi kaun bolta hai?". Beats used: the banned-word rule, the rule-maker caught by her
+own rule, the apron handed back, "ChatGPT, bachao!" as a callback. Cover: "Aaj khana kaun banayega?",
+crossed-out KUCH BHI, "Fridge ki photo se 20 min mein dinner".
+
 Patterns to avoid (what Sourabh actually flagged):
 - **Doubt-the-phone beat:** "ab phone khana banayega?" = "ab phone sikhayega AC chalana?" (AC v1, cut in v2; keep it cut, and no "ab phone X karega" variant).
 - **Phone smarter than a person** ("phone tujhse samajhdar nikla").

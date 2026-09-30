@@ -20,6 +20,15 @@ correct once; he should never have to say it again.
 - A real family moment first: a hot, sweaty problem, a fight, a person trapped in the middle.
   The character who uses AI must have a NATURAL reason to (reel two: Beta holds the remote,
   both parents shout at him, he asks ChatGPT to save himself).
+- **Show the problem before any rule or twist, and who does what.** The fridge remake opened on
+  the narrator saying "kuch bhi bolna mana hai" and Sourabh found it confusing: why is it banned,
+  who put the note up? The fix: Mummy asks, Beta says "kuch bhi", she is fed up and makes the rule
+  herself, saying she is writing it on the fridge. Every prop that matters gets a line or an
+  action that shows who made it.
+- **Let time pass before a repeat.** Asking again right after the rule made Beta look dumb; a
+  narrator time jump ("Agle din shaam...") plus a sticker made the repeat a habit, and funny.
+- **A remake is allowed when Sourabh asks for one** (reel one's plot became reel three): keep the
+  plot spine, write every line new, and apply every rule here.
 - **Every twist needs a planted reason.** Reel two's "bill tum bharoge" read as random to
   reviewers until the bill showed "Beta ka room: 16°C, raat bhar" earlier.
 - **Never reuse a line, joke or beat from an earlier reel** (reel two's first draft had "ab phone

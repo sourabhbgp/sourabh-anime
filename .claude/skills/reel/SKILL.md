@@ -1,12 +1,14 @@
 ---
 name: reel
-description: Use when making an Instagram reel end to end, or changing, re-voicing or re-rendering one. The proven path is a Hindi cartoon family story (Papa, Mummy, Beta, deep narrator) about an everyday AI use: script approved by Sourabh, a real ChatGPT run, each character in their own ElevenLabs voice (one dialogue take split into beats), a researched storyboard, ChatGPT-image art in 2x2 grids (characters at most half the frame), free sounds and CC BY music, parallel HyperFrames scene agents, fresh-eyes reviews, the safe-zone gate, a designed cover, a short caption, and staging the post in Chrome.
+description: Use when making an Instagram reel (and its YouTube Shorts twin) end to end, or changing, re-voicing or re-rendering one. The proven path is a Hindi cartoon family story (only the characters it needs, deep narrator) about an everyday AI use: script with emotion approved by Sourabh, a real ChatGPT run, each character in their own ElevenLabs voice, a researched storyboard, ChatGPT-image art in 2x2 grids with lip-flap mouths on talking panels, free sounds and CC BY music, parallel HyperFrames scene agents, fresh-eyes reviews, the safe-zone gate, a designed cover, a short caption with the music credit, staging the post in Chrome, then the YouTube version.
 ---
 
-# Reel, version two
+# Reel, version three
 
-Proven on reel two, `projects/everyday-ai-ac-16-hi/` ("AC solah pe", posted 2026-09-29, final
-pre-publish review 8/10). Copy its structure. Improve this file after every reel.
+Proven on reel three, `projects/everyday-ai-fridge-dinner-v2-hi/` ("Kuch bhi ki saza", posted
+2026-09-30 on Instagram and YouTube, pre-publish 7.5/10, lip flap on every talking shot). Reel two
+(`projects/everyday-ai-ac-16-hi/`) is the model for a three-character fight. Copy their structure.
+Improve this file after every reel.
 
 ## Non-negotiables
 
@@ -33,13 +35,15 @@ pre-publish review 8/10). Copy its structure. Improve this file after every reel
              complete audio on a listening page                                   gate: SOURABH APPROVES the audio
 5 storyboard director agent + critic (shots, silent beats, sound, safe zones)   gate: critic 8/10
 6 art        sheets -> 2x2 grids -> crop -> upscale_art.sh                        gate: contact sheet checked
+             talking panels -> one mouth grid each -> align_mouths.py            gate: check.png clean
 7 sound      free SFX (Commons CC0/PD, Kenney CC0, synthesized) + MacLeod music
 8 scenes     make_specs.py, 4 parallel scene agents                               gate: each snapshotted, lint 0
 9 render     draft -> fresh reviewer -> fixes (x2 to 3) -> pre-publish -> final  gate: postable, aim 8/10
                                                                                   gate: safe-zone sheet clean
 10 cover     designed cover (see below)
 11 caption   publish.md (docs/research/captions.md)
-12 post      Chrome, instagram.com; stop at Share; pinned credit comment after
+12 post      Chrome, instagram.com; credit in the caption; stop at Share          gate: live on the profile
+13 youtube   only after he approves the Instagram MP4; subscribe ending; stop at Publish
 ```
 **Audio is final before any video work starts.** Sourabh reviews the script (text), the audio
 (listening page) and then only the finished MP4.
@@ -70,6 +74,11 @@ python3 scripts/eleven_dialogue.py projects/<reel>/script-hi.txt projects/<reel>
   gets its last word cut off: add a throwaway guard line from another voice after it and cut
   that off at the pause.
 - Give him the COMPLETE audio (all beats joined) on a local listening page, never a sample.
+- **A script change after the take** (he re-plotted the fridge opening twice): record ONLY the
+  new lines as their own small take (the line before as context, a guard line after, 3 takes),
+  split it, level each new beat to the matching old beat with a LUFS gain (ebur128), then rebuild
+  `timing.json` with the new beats and every later beat shifted (`media/voice/opening/` in the
+  fridge remake). Mark the new lines NEW on the listening page.
 
 ### 5. Storyboard
 - A director agent writes `storyboard.md` from `docs/research/filmmaking-shorts.md`: every shot
@@ -111,7 +120,9 @@ python3 scripts/eleven_dialogue.py projects/<reel>/script-hi.txt projects/<reel>
   there before the shared library.
 - Music: Kevin MacLeod (incompetech, CC BY 4.0). A lively track for the fight, a lighter one for
   the release, joined with a 0.6 s crossfade into ONE file of exactly the reel's length (rebuild
-  it whenever the length changes, or the mixer loops it).
+  it whenever the length changes, or the mixer loops it). Keep the builder as a script with the
+  length and the switch point as variables (`media/sfx/make/music.sh` in the fridge remake);
+  `build_mix.py` plays a file within 1 s of the reel's length as it is (no trim, no loop).
 
 ### 8. Scenes
 - `python3 scripts/make_specs.py projects/<reel>`; four agents in one message
@@ -121,6 +132,11 @@ python3 scripts/eleven_dialogue.py projects/<reel>/script-hi.txt projects/<reel>
   (a stamp that carries over a cut) must be agreed between the two agents.
 - Every picture is synced to its line; the speaker is on screen when they speak; everything
   moves; stickers in Latin Hinglish, Baloo 2 800, inside x 60 to 940.
+- **No panel carries more than about 4 s of lines in a row.** The fridge opening sat on one
+  Mummy panel for 13 of 14 s and the reviewer called it not postable; four new panels (tired,
+  hands up, writing the note, Beta's shrug) fixed it. Plan panel variety in the storyboard.
+- **Frame 0 carries text** (the feed preview is the paused first frame), and every sticker lands
+  on or just before its word.
 
 ### 9. Render and review
 ```bash
@@ -151,7 +167,7 @@ The title must read as natural Hindi on its own: no half-phrases.
 - Short and simple, clean punctuation and spacing: a one-line hook question, one line only the
   video cannot say (the caveat), one open question, one AI-disclosure line, 2 to 5 hashtags
   (#AIjugaad is the fixed brand tag). Never retell the video. No share/tag/comment asks.
-- The CC BY music credit goes in a comment posted and pinned right after Share, not the caption.
+- The CC BY music credit is the caption's LAST line (researched 2026-09-30, see step 12).
 
 ### 12. Post (Chrome, @sourabh.anime)
 - instagram.com in his Chrome is logged in; several accounts are signed in, so check the top-right
