@@ -6,6 +6,9 @@ in. Read it when picking or writing the next reel.
 
 **Rule: no conclusions until we have many reels.** Everything below is a guess to test, not a law.
 
+**Dates on everything:** every reading carries the date it was taken and each reel's posting date
+and age; every learning carries the date it was written (and the date it was changed or dropped).
+
 ## How to read the numbers
 
 - Source: Instagram web insights. Open the reel at `instagram.com/p/<code>/` while logged in as
@@ -19,10 +22,11 @@ in. Read it when picking or writing the next reel.
 
 ## Readings
 
-### 2026-10-01 (three reels, account three days old)
+### Reading 1: 2026-10-01 (three reels, account three days old)
 
 | | Reel 1: fridge, old style | Reel 2: AC 16 | Reel 3: fridge remake, "Kuch bhi ki saza" |
 |---|---|---|---|
+| Posted | 2026-09-28 | 2026-09-29 | 2026-09-30 |
 | Code | Dd1YqObzf8E | Dd4Av1eB_ID | Dd6VjCxPx7D |
 | Age at reading | 3 days | 2 days | 19 hours |
 | Views | 903 | 1,924 | 58,470 |
@@ -35,41 +39,54 @@ in. Read it when picking or writing the next reel.
 | Profile visits | 2 | 1 | 63 |
 | Follows | 2 | 1 | 63 |
 
-Account: 79 followers. Watch time and skip rate: not yet collected (app only).
+Account on 2026-10-01: 79 followers. Watch time and skip rate: not yet collected (app only).
 
-Comments on reel three: almost all laughing emojis, plus "My mummy & me". Nobody answered the
+Comments on reel three (2026-10-01): almost all laughing emojis, plus "My mummy & me". Nobody answered the
 comment question, and nobody asked about AI.
 
 ## What we learned so far
 
-1. **Shares decided reach, not likes.** Likes per view were about the same on all three (2.5 to
+Each item: date written. When a later reading changes one, add the new date and what changed.
+
+1. **[2026-10-01]** **Shares decided reach, not likes.** Likes per view were about the same on all three (2.5 to
    3%), so people enjoyed each reel about equally. Shares per view were not: reel three got 3.4%,
    more shares than likes (rare), and Instagram pushed it to 47k strangers. Watch shares per view
    as the main number.
-2. **Why reel three was shared (Sourabh's read, 2026-10-01):** the story turns around at the end.
+2. **[2026-10-01]** **Why reel three was shared (Sourabh's read):** the story turns around at the end.
    Mummy made the rule ("whoever says kuch bhi cooks"), and in the end Mummy herself says "kuch
    bhi" and gets caught by her own rule. It is very funny, and it happens in almost every Indian
    home, so people relate and send it to their own family ("My mummy & me"). Relatable home moment
    + a twist where the rule-maker gets caught = the thing to try again.
-3. **How the reel is made matters a lot.** Reels one and three have the same plot. The remake
+3. **[2026-10-01]** **How the reel is made matters a lot.** Reels one and three have the same plot. The remake
    (lip flap, emotion in every line, only the needed characters, quick panels, a payoff twist)
    took shares per view from 1.8% to 3.4% and views from 903 to 58k. The reel skill's standard is
    working.
-4. **A share ask alone is not enough.** All three reels ended with a share ask. Reel three's
+4. **[2026-10-01]** **A share ask alone is not enough.** All three reels ended with a share ask. Reel three's
    ("share with your home's kuch bhi person") named a person everyone has, which may help; the
    story is what made people want to send it.
-5. **The useful fact is a bonus that still lands:** 269 saves on reel three. Funny first, one fact
+5. **[2026-10-01]** **The useful fact is a bonus that still lands:** 269 saves on reel three. Funny first, one fact
    second, holds.
-6. **Weak spot: followers.** 63 follows from 47k viewers (0.13%). Everyone who visited the profile
+6. **[2026-10-01]** **Weak spot: followers.** 63 follows from 47k viewers (0.13%). Everyone who visited the profile
    followed, but very few visited. People laugh, share and scroll on. Ideas to test: a recurring
    series feel (same family, "next episode" promise), more posts on the profile, a clear reason to
    follow at the end.
-7. **Reel two (AC) was the weakest on shares (0.7%).** A family argument, but less of a "this is
+7. **[2026-10-01]** **Reel two (AC) was the weakest on shares (0.7%).** A family argument, but less of a "this is
    exactly my house" moment and no rule-maker-gets-caught twist. One data point only.
 
 ## To test in the next reels
+
+Added 2026-10-01.
 
 - A relatable everyday Indian-home moment with a twist on the person in charge (does it repeat?).
 - Shares per view at 24 h and 7 days for every reel.
 - Something that turns viewers into followers (series name, episode promise).
 - Ask Sourabh for average watch time and skip rate from the app for each reel.
+
+## Log
+
+| Date | What was done |
+|---|---|
+| 2026-09-28 | Reel one posted (fridge, single narrator, old style) |
+| 2026-09-29 | Reel two posted (AC 16, Papa, Mummy, Beta) |
+| 2026-09-30 | Reel three posted (fridge remake "Kuch bhi ki saza", lip flap) |
+| 2026-10-01 | Reading 1 taken from Instagram web insights for all three reels; learnings 1 to 7 written, with Sourabh's read of why reel three went viral; this document started |
