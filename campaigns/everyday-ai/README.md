@@ -34,13 +34,12 @@ picking the next reel.
 
 ## Results
 
-After each reel: views, watch time, saves, shares, follows, and what we
-learned.
+All numbers and what we learn from them live in [`docs/analytics.md`](../../docs/analytics.md).
 
 ## Reels
 
-| # | Reel | Status | Posted | Results (24 h / 7 d) |
+| # | Reel | Status | Posted | Results |
 |---|---|---|---|---|
-| 1 | Fridge ki photo se dinner (`projects/everyday-ai-fridge-dinner-hi/`) | posted | 2026-09-28 | (ask Sourabh) |
-| 2 | AC solah pe: ghar ki bahas, AI ka faisla (`projects/everyday-ai-ac-16-hi/`) | posted | 2026-09-29 | (ask Sourabh: 30 Sep and 6 Oct) |
-| 3 | Kuch bhi ki saza, fridge remake with lip flap (`projects/everyday-ai-fridge-dinner-v2-hi/`); [Instagram](https://www.instagram.com/sourabh.anime/reel/Dd6VjCxPx7D/), [YouTube](https://youtube.com/shorts/ovDjyGCRS2A) | posted | 2026-09-30 | (ask Sourabh: 1 Oct and 7 Oct) |
+| 1 | Fridge ki photo se dinner (`projects/everyday-ai-fridge-dinner-hi/`) | posted | 2026-09-28 | [analytics](../../docs/analytics.md) |
+| 2 | AC solah pe: ghar ki bahas, AI ka faisla (`projects/everyday-ai-ac-16-hi/`) | posted | 2026-09-29 | [analytics](../../docs/analytics.md) |
+| 3 | Kuch bhi ki saza, fridge remake with lip flap (`projects/everyday-ai-fridge-dinner-v2-hi/`); [Instagram](https://www.instagram.com/sourabh.anime/reel/Dd6VjCxPx7D/), [YouTube](https://youtube.com/shorts/ovDjyGCRS2A) | posted | 2026-09-30 | [analytics](../../docs/analytics.md) |

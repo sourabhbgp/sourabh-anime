@@ -64,3 +64,4 @@ brand) is not this brand.
 | `brand/voice/README.md` | The cast: each character's fixed voice (ElevenLabs), `cast.json` |
 | `brand/characters/README.md` | Papa, Mummy, Beta and the home: sheets and the art chat |
 | `docs/ideas.md` | Picking the next reel or campaign |
+| `docs/analytics.md` | Reel numbers and what they teach; read when picking or writing a reel, add a reading after each check |

@@ -27,7 +27,7 @@ held for long. Everything learned is in the `reel` skill (version three) and
 - **Cast** (fixed): `brand/voice/cast.json`: Narrator Yatin (deep), Papa, Mummy Kahani, Beta Chinku.
   **Characters and home:** `brand/characters/`; the kitchen and dining sheet is reel three's
   `media/art/00-kitchen-sheet.png`.
-- **Ideas backlog:** `docs/ideas.md`. **Research:** `docs/research/` (read on demand).
+- **Analytics:** `docs/analytics.md` (readings and learnings). **Ideas backlog:** `docs/ideas.md`. **Research:** `docs/research/` (read on demand).
 
 ## Direction (Sourabh)
 
@@ -47,8 +47,9 @@ held for long. Everything learned is in the `reel` skill (version three) and
 
 ## Next session
 
-1. **Results:** ask Sourabh for numbers on all three reels (views, watch time, shares, saves,
-   follows at 24 h and 7 days) and log them in `campaigns/everyday-ai/README.md`.
+1. **Analytics:** first reading done 2026-10-01 in `docs/analytics.md` (reel three: 58k views,
+   2,016 shares). Read it before picking reel four; ask Sourabh for watch time and skip rate (app
+   only) and add a 7-day reading.
 2. **Reel four:** pick from `docs/ideas.md` (fake news busting, or another family argument). New
    branch `reel/04-<slug>`, follow the `reel` skill from step 0.
 3. **YouTube flow:** take his notes and rework step 13 of the reel skill.
