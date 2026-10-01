@@ -1,27 +1,34 @@
 {
- "_note": "Who speaks each role (ElevenLabs). A brand asset: the same voice for the same character in every reel. Library voices are used by id through Text to Dialogue (no My Voices slot); PAPA is our own Voice Design voice (slot in My Voices; recipe in brand/voice/README.md). Pitch targets: docs/research/character-voices.md.",
- "NARRATOR": {
-  "voice_id": "7eRpHPIAaX3Z8JIv8xfg",
-  "name": "Yatin - Rich, Deep and Suspenseful",
-  "why": "very deep (median ~97 Hz, target 85 to 100), Sourabh asked for a deep narrator distinct from the family; replaces Chinku"
- },
- "PAPA": {
-  "voice_id": "cxcIb9XWNl2qKGZzAhga",
-  "name": "Papa - Sourabh brand (designed)",
-  "why": "our own ElevenLabs Voice Design voice (recipe in brand/voice/README.md), picked by Sourabh 2026-09-29: sounds older and expressive; ~139 Hz. Library voices were too young (Krishna) or too bold and flat (Mohan)"
- },
- "MUMMY": {
-  "voice_id": "ZthnDvLLxYzM9qeFVSJe",
-  "name": "Kahani - Deep, Calm and Serious",
-  "why": "mother's voice, ~215 Hz (target 195 to 220); Sourabh: fine for now"
- },
- "BETA": {
-  "voice_id": "72Yhu2umA2KfWxdhDK8c",
-  "name": "Chinku - Hopeful, Calm and Steady",
-  "why": "reel one's voice; Sourabh 2026-09-29: the son keeps this voice in every reel (LOCKED). ~165 to 178 Hz, inside Beta's target"
- },
- "_settings": {
-  "stability": 0.0,
-  "why": "Sourabh picked creative mode (most emotional) for Papa 2026-09-29; Text to Dialogue has one setting per take"
- }
+  "_note": "Who speaks each role (ElevenLabs). A brand asset: the same voice for the same character in every reel. Library voices are used by id through Text to Dialogue (no My Voices slot); PAPA is our own Voice Design voice (slot in My Voices; recipe in brand/voice/README.md). Pitch targets: docs/research/character-voices.md.",
+  "NARRATOR": {
+    "voice_id": "7eRpHPIAaX3Z8JIv8xfg",
+    "name": "Yatin - Rich, Deep and Suspenseful",
+    "why": "very deep (median ~97 Hz, target 85 to 100), Sourabh asked for a deep narrator distinct from the family; replaces Chinku"
+  },
+  "PAPA": {
+    "voice_id": "cxcIb9XWNl2qKGZzAhga",
+    "name": "Papa - Sourabh brand (designed)",
+    "why": "our own ElevenLabs Voice Design voice (recipe in brand/voice/README.md), picked by Sourabh 2026-09-29: sounds older and expressive; ~139 Hz. Library voices were too young (Krishna) or too bold and flat (Mohan)"
+  },
+  "MUMMY": {
+    "voice_id": "ZthnDvLLxYzM9qeFVSJe",
+    "name": "Kahani - Deep, Calm and Serious",
+    "why": "mother's voice, ~215 Hz (target 195 to 220); Sourabh: fine for now"
+  },
+  "BETA": {
+    "voice_id": "72Yhu2umA2KfWxdhDK8c",
+    "name": "Chinku - Hopeful, Calm and Steady",
+    "why": "reel one's voice; Sourabh 2026-09-29: the son keeps this voice in every reel (LOCKED). ~165 to 178 Hz, inside Beta's target"
+  },
+  "CHATGPT": {
+    "name": "Neha P - Young Smart & Calm AI Assistant",
+    "voice_id": "05ZfQq88eZ308OUIb3nk",
+    "why": "ChatGPT's spoken steps (reel four, 2026-10-01). Sourabh asked for ChatGPT's default voice; that voice is OpenAI's and not available, so a calm young female assistant voice from the ElevenLabs library (Hindi), distinct from Mummy (Kahani)."
+  },
+  "_settings": {
+    "stability": 0.0,
+    "why": "Sourabh picked creative mode (most emotional) for Papa 2026-09-29; Text to Dialogue has one setting per take",
+    "model": "eleven_v4",
+    "model_why": "Eleven v4 (released 2026-09-28, most emotive, Text to Dialogue + Hindi); switched for reel four on 2026-10-01 after Sourabh asked. Reels one to three used eleven_v3."
+  }
 }

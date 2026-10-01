@@ -40,6 +40,20 @@ correct once; he should never have to say it again.
   solah tak laane ki koshish mein chalta hi rehta hai, aur bill badhta hi rehta hai." If the
   clearer line says more than the AI run said, ask ChatGPT a real follow-up in the same chat and
   base the line on that answer (everything the AI "says" is real).
+- **Lines sound like real people talking, never clipped to fit a word count** (Sourabh,
+  2026-10-01: "you are trying to forcefully fit the script"). "Kahin ja rahi ho?" became "Haan,
+  achhi. Kahin ja rahi ho kya?"; "Birthday bhoolna maaf, par ye gaana kabhi nahi" became
+  "Birthday bhoolna toh maaf hai... lekin ye gaana, kabhi mat gaana!". If the reel runs long, cut
+  a whole beat, not words from lines. And length is secondary (Sourabh, same day): "it's okay to
+  make it longer if the story is interesting; forcing it to fit makes the whole story useless."
+  Cut only beats that are slack or confusing, never just for time.
+- **Guilt and panic must make sense.** Asking Mummy for chai on her birthday is normal, not a
+  crime; a "maine chai mangwa li!" panic line read as nonsense (birthday reel, 2026-10-01). The
+  character feels bad about the real miss (forgetting), nothing else.
+- **The family is comfortable middle class, not poor.** No "Rs 47 in the wallet", no "aakhri
+  roti" sacrifice memories (birthday reel, 2026-10-01).
+- **A joke prop stays a joke.** The re-gifted soan papdi ("teen ghar ghoom ke aayi hai") is
+  rejected; making it the gift box later undid the joke.
 - Put the silent beats in the script too: pauses, a character looking left and right, a
   reaction with no words (`# HOLD n` lines, `# SEE:` notes).
 
@@ -63,6 +77,11 @@ correct once; he should never have to say it again.
   "looks very bold" and gets rejected (fridge remake take one).
 - Each line's mood must be a real Eleven v3 tag (the `TAG` map in `scripts/eleven_dialogue.py`);
   unknown words like "stern", "flat" pass through weakly.
+- **Tags only where needed** (Sourabh, 2026-10-01: "you are always adding a tag at the start; only add a
+  tag when necessary"). A mood tag or a [sighs]/[gasps] at the start of every line puts sounds before
+  the words. Use mood `plain` (no tag) when the words carry the emotion; keep a cue only where the
+  moment needs it (one sigh before a sad line, a laugh inside a tease). Eleven v4 drops a [laughs] at
+  the very end of a line: put it inside the line.
 - Add inline reaction cues where a real person would make them: `[sighs]`, `[gulps]`,
   `[laughs softly]`, `[gasps]`. `split_take.py` ignores them when matching words.
 - The narrator is a warm, amused storyteller (amused, warm, playful, friendly), not "confident"

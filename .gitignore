@@ -48,6 +48,8 @@ projects/*/media/art/*
 projects/*/media/voice/*
 !projects/*/media/voice/take.mp3
 !projects/*/media/voice/timing.json
+# the assembled voice when lines were re-recorded and spliced (take.mp3 alone no longer rebuilds the beats)
+!projects/*/media/voice/voice-full.mp3
 !projects/*/media/sfx/
 !projects/*/media/sfx/*.mp3
 !projects/*/media/music/

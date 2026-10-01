@@ -1,7 +1,13 @@
 # Characters and home
 
-All art is made in ONE ChatGPT image chat so the style stays the same:
-https://chatgpt.com/c/6aba54d7-1154-83e8-8dfc-fba52ad5cc4f (keep asking there).
+**A fresh ChatGPT image chat for every reel** (Sourabh, 2026-10-01: one long chat for all reels gets
+cluttered and the quality drops). The style and faces come from the reference sheets in this folder,
+uploaded at the start of each reel's chat and re-attached with every grid, not from chat history.
+Each reel's `media/art/ART-MAP.md` records its chat link. Reels one to three used the old shared chat
+https://chatgpt.com/c/6aba54d7-1154-83e8-8dfc-fba52ad5cc4f (do not continue it).
+
+New reusable sheets made for a reel (an outfit, a room, a prop) are copied here so later reels can
+reuse them.
 
 - `mummy-beta-sheet.png`: MUMMY (early 50s, hair in a neat bun, bindi, salwar kurta with green
   dupatta, often a belan) and BETA (about 30, messy curly hair, navy t-shirt, grey track pants,

@@ -19,6 +19,27 @@ informative series wait until the account has a real audience.
   relative or WhatsApp; Beta checks it with ChatGPT; "AI bhi galat ho sakta hai, asli news pe
   check karo". Can be played as a family argument ("Mausi ne bheja hai, sach hi hoga!").
 
+## Reel four candidates (2026-10-01, second list)
+
+Sourabh: do not copy a pattern from the analytics (the first list was all "rule-maker gets
+caught", built on reel three; rejected). Start from a real everyday problem in an Indian home
+where AI actually helps, like the AC and the dinner reels, and let each story find its own joke.
+
+- **Anniversary bhool gaye:** Papa remembers at 9 pm that today is the anniversary. Panic, no
+  gift, shops closing. Beta and ChatGPT write a wish or shayari in Papa's own words in a minute.
+- **Haldi ka daag:** wedding in two hours, haldi on Papa's only good white kurta. ChatGPT gives
+  a home fix with what is in the house.
+- **Tulsi sookh rahi hai:** Mummy's tulsi is turning yellow, everyone gets blamed. A photo to
+  ChatGPT: the cause (often too much water) and what to do.
+- **Bijli ka bill samjhao:** the bill doubled, Papa suspects everyone. ChatGPT reads the bill
+  photo in simple words (units, slab, why it jumped). Prop bill, made-up numbers.
+- **Chhutti ki application:** Papa needs leave for a family wedding and his draft to the boss
+  is a disaster. ChatGPT writes a polite one in seconds.
+- **Homework mein Papa fail:** Beta's maths homework, Papa insists he knows it, gets it wrong.
+  ChatGPT explains the method simply without just giving the answer.
+- **Goa ka plan, 20 hazaar mein:** everyone wants a different trip. ChatGPT plans three days on
+  a fixed budget.
+
 ## Everyday AI uses (from the campaign's first list)
 
 - A photo of the fridge becomes tonight's dinner plan (DONE: reel one)

@@ -1,0 +1,34 @@
+# PART 2 of 2. Hindi dialogue script, 2026-10-01. Devanagari twin of script-roman.txt (approved): same lines, same order, same holds.
+# Continues projects/everyday-ai-mummy-birthday-hi (part 1). Opens with a one-line recap and the knock replayed, then the card, the song and the ending.
+# One spoken line per beat: [SPEAKER, mood, pace] text. "# HOLD n" = n seconds of silence after the line above; "# LEAD n" = before the first line.
+# Inline [tags] are performance cues for Eleven v3 (split_take.py ignores them).
+# Cast: Mummy, Beta, narrator. No AI on screen in this part (the card was made with the real run in part 1).
+# LEAD 0.3
+# SEE: FRAME 0: a big red countdown "02:00" and a small corner sticker "Part 2". Fast recap montage under the line: the saree twirl, "Haan... Sunday", the drawer, ChatGPT steps, the crooked card.
+[NARRATOR, amused, normal] बेटा मम्मी का birthday भूल गया... और अब सिर्फ़ दो मिनट बचे हैं।
+# SEE: 11:58, her dark room, countdown "01:59" in red. She lies facing the wall, still in the saree. Knock.
+[BETA, whispering, slow] मम्मी... सो गई क्या?
+[MUMMY, hurt, normal] हाँ। सो गई।
+# HOLD 0.5
+# SEE: he kneels by the bed and holds the card out in both hands.
+[BETA, tender, slow] Happy Birthday, मम्मी। ये आपके लिए।
+# SEE: the countdown freezes at 01:30 and turns green: sticker "Time pe!" She turns, takes the card, spots her own rolled ribbon on the bow, opens it: the old shaadi-card print shows inside.
+[MUMMY, surprised, normal] ये तो... मेरे drawer का सामान है!
+# SEE: she opens the card in silence. Close on the card in her hands, his big messy writing; as her eyes move along it, Beta says the line himself, softly. His eyes go wet.
+[BETA, tender, slow] मम्मी, आप मेरी हर चीज़ संभाल के रखती हो...
+[BETA, emotional, slow] अब से... मैं आपको संभाल के रखूँगा।
+# HOLD 1.0
+# SEE: she looks up at him over the card, eyes full, lips pressed together, holding it in (Sourabh: very emotional, almost crying, but she does NOT cry).
+[MUMMY, emotional, slow] [voice catching] पागल...
+# SEE: she pulls him into a tight hug; hold on the hug, music swells.
+# HOLD 1.5
+[BETA, excited, fast] और अब... आपके लिए एक गाना!
+# SEE: he stands, grabs her hairbrush as a mic, eyes shut, full drama.
+[BETA, playful, slow] [sings] मम्मी मेरी प्यारी, संभाले दुनिया सारी!
+# SEE: his voice cracks on "saari"; a street dog outside howls along (sound only). Made-up rhyme. Voice note: sung badly; fallback in the voice step.
+[MUMMY, sarcastic, fast] Birthday भूल गए, चलो माफ़ किया... [laughs] पर बेटा, तुम गाना मत गाया करो!
+# SEE: hands over her ears, scrunched in mock agony, teasing him about his singing, then laughing. Then she puts the new card in her drawer, right on top of his class 2 crayon card: two cards from him, years apart. She shuts it gently.
+# HOLD 0.8
+[NARRATOR, amused, normal] जो birthday भूल जाता है, उसके साथ ये video share करो।
+[NARRATOR, friendly, normal] मम्मी ने आपकी कौनसी चीज़ संभाल के रखी है? Comment में बताओ, और follow करो।
+# HOLD 1.0

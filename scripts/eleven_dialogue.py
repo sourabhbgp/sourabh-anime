@@ -31,6 +31,7 @@ TAG = {
     "sarcastic": "sarcastically", "nervous": "nervously", "mischievous": "mischievously",
     "surprised": "surprised", "tired": "tired", "stern": "sternly", "firm": "firmly",
     "sweet": "sweetly", "panicked": "panicked", "distracted": "distracted",
+    "sad": "sad", "hurt": "hurt", "emotional": "emotional", "tender": "softly", "hopeful": "hopeful",
 }
 
 inputs = []
@@ -40,14 +41,17 @@ for raw in script.read_text().splitlines():
         who, mood, _pace, text = m.groups()
         if who not in cast or who.startswith("_"):
             sys.exit(f"{who} is not in the cast")
-        inputs.append({"text": f"[{TAG.get(mood, mood)}] {text}", "voice_id": cast[who]["voice_id"]})
+        # mood "plain": no leading tag (Sourabh 2026-10-01: a tag on every line adds sounds before the words;
+        # tag only the lines whose emotion the words alone do not carry)
+        lead = "" if mood == "plain" else f"[{TAG.get(mood, mood)}] "
+        inputs.append({"text": f"{lead}{text}", "voice_id": cast[who]["voice_id"]})
 # the take's last word was cut off once; a trailing pause lets it finish
 inputs[-1]["text"] += " [pause]"
 print("lines:", len(inputs), "characters:", sum(len(i["text"]) for i in inputs))
 
 req = urllib.request.Request(
     "https://api.elevenlabs.io/v1/text-to-dialogue?output_format=mp3_44100_128", method="POST",
-    data=json.dumps({"model_id": "eleven_v3", "language_code": "hi", "inputs": inputs,
+    data=json.dumps({"model_id": cast.get("_settings", {}).get("model", "eleven_v3"), "language_code": "hi", "inputs": inputs,
                      **({"settings": {"stability": cast["_settings"]["stability"]}} if "_settings" in cast else {})}).encode(),
     headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"], "Content-Type": "application/json"})
 with urllib.request.urlopen(req) as r:

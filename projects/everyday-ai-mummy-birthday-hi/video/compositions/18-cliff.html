@@ -1,0 +1,202 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: 'Baloo 2'; font-weight: 800; font-style: normal; src: url('assets/fonts/baloo2-latin-800.woff2') format('woff2'); }
+
+        [id="18-cliff-root"] { position: absolute; inset: 0; overflow: hidden; }
+        .stage { position: absolute; inset: 0; overflow: hidden; font-family: 'Baloo 2', sans-serif; font-weight: 800; }
+        .shk { position: absolute; inset: 0; }
+        .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .cam img.panel { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+        .layer { position: absolute; inset: 0; }
+        .mouth { position: absolute; display: block; }
+        .desat { position: absolute; left: -60px; top: -60px; width: 1200px; height: 2040px; background: #808080; mix-blend-mode: saturation; opacity: 0; }
+        .glow { position: absolute; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,196,110,0.95), rgba(255,160,60,0.45) 55%, rgba(255,140,40,0) 100%); mix-blend-mode: screen; }
+        .zz { position: absolute; display: block; width: 120px; height: 120px; line-height: 120px; text-align: center; color: #FFFFFF; text-shadow: 0 0 0 #1B1206, 4px 0 0 #1B1206, -4px 0 0 #1B1206, 0 4px 0 #1B1206, 0 -4px 0 #1B1206, 3px 3px 0 #1B1206, -3px 3px 0 #1B1206, 3px -3px 0 #1B1206, -3px -3px 0 #1B1206, 0 8px 0 rgba(27,18,6,0.6); opacity: 0; }
+        .vig { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,10,30,.22) 0%, rgba(5,10,30,0) 18%, rgba(5,10,30,0) 74%, rgba(5,10,30,.34) 100%); }
+        .grain { position: absolute; left: -40px; top: -40px; width: 1160px; height: 2000px; opacity: 0; mix-blend-mode: overlay; }
+        /* countdown chip: x 640..920, y 255..395 (storyboard spec) */
+        .cd-chip { position: absolute; left: 640px; top: 255px; width: 280px; height: 140px; border-radius: 28px; background: #D7263D; color: #FFFFFF;
+          box-shadow: 0 10px 26px rgba(0,0,0,.42); font-family: "Baloo 2", sans-serif; font-weight: 800; text-align: center; transform-origin: 100% 0; }
+        .cd-glow { position: absolute; left: -10px; top: -10px; right: -10px; bottom: -10px; border-radius: 36px; border: 6px solid rgba(255,90,100,.85); box-shadow: 0 0 28px rgba(255,40,60,.9); opacity: 0; }
+        .cd-lbl { position: absolute; left: 0; right: 0; top: 16px; font-size: 36px; line-height: 1; letter-spacing: -0.02em; white-space: nowrap; }
+        .cd-time { position: absolute; left: 0; right: 0; top: 54px; height: 76px; display: flex; justify-content: center; font-size: 62px; line-height: 76px; }
+        .cd-time span { display: block; width: 37px; text-align: center; }
+        .cd-time span.c { width: 18px; }
+        .cd-chip, .cd-chip * { box-sizing: border-box; }
+        .cdg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 920px 255px; pointer-events: none; }
+        /* Part 2 sticker (same box in 17, 18, 19) */
+        .p2 { position: absolute; left: 300px; top: 1180px; width: 480px; height: 160px; box-sizing: border-box; border-radius: 40px; background: #E8452C; border: 9px solid #1B1206; box-shadow: 0 14px 0 #1B1206; color: #FFFFFF; font-size: 116px; line-height: 160px; text-align: center; white-space: nowrap; opacity: 0; }
+        .p2 b { position: absolute; left: 0; right: 0; top: -2px; font-weight: 800; line-height: 150px; }
+      </style>
+      <style>
+        .card { position: absolute; left: 70px; top: 262px; width: 530px; height: 116px; box-sizing: border-box; border-radius: 36px; background: #FFFFFF; border: 9px solid #1B1206; box-shadow: 0 12px 0 #1B1206; color: #1B1206; font-size: 60px; line-height: 108px; text-align: center; white-space: nowrap; opacity: 0; transform-origin: 30% 50%; }
+        .card .red { color: #E8452C; }
+        .drop { position: absolute; width: 46px; height: 66px; display: block; overflow: visible; opacity: 0; }
+      </style>
+
+      <div id="18-cliff-root" data-composition-id="18-cliff" data-width="1080" data-height="1920">
+        <div class="stage">
+          <!-- shot A (58.62 to 60.22): p29, the freeze holds -->
+          <div class="cam" id="18-cliff-cam" style="transform-origin: 430px 960px;">
+            <img class="panel" src="assets/img/p29.png" alt="" style="transform: translate(-23px, -1px);" />
+            <div class="glow" id="18-cliff-glow" style="left:730px; top:760px; width:270px; height:64px;"></div>
+            <div class="desat" id="18-cliff-ds"></div>
+            <div class="zz" id="18-cliff-z1" style="left:420px; top:545px; font-size:84px;">Z</div>
+            <div class="zz" id="18-cliff-z2" style="left:320px; top:440px; font-size:108px;">Z</div>
+            <div class="zz" id="18-cliff-z3" style="left:200px; top:320px; font-size:132px;">Z</div>
+          </div>
+          <!-- shot B (60.22 to 61.62): p27, Beta waiting at her door, the card behind his back (mouth closed: panel is state 0) -->
+          <div class="cam" id="18-cliff-camB" style="transform-origin: 300px 690px; opacity: 0;">
+            <img class="panel" src="assets/img/p27.png" alt="" />
+            <svg class="drop" id="18-cliff-drop" viewBox="0 0 46 66" style="left:452px; top:560px;">
+              <path d="M23 3 C 30 18, 42 32, 42 44 A 19 19 0 0 1 4 44 C 4 32, 16 18, 23 3 Z" fill="#9FD8FF" stroke="#1B1206" stroke-width="4" stroke-linejoin="round" />
+              <path d="M14 42 C 14 36, 17 32, 20 29" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" fill="none" />
+            </svg>
+          </div>
+          <!-- shot C (61.62 to the end of the reel, continues in 19): p28, eyes shut again, sulking; one slow continuous push -->
+          <div class="cam" id="18-cliff-camC" style="transform-origin: 430px 960px; opacity: 0;">
+            <img class="panel" src="assets/img/p28.png" alt="" />
+            <div class="glow" id="18-cliff-glowC" style="left:730px; top:760px; width:270px; height:64px;"></div>
+          </div>
+          <div class="vig"></div>
+          <svg class="grain" id="18-cliff-grain" viewBox="0 0 1160 2000" preserveAspectRatio="none">
+            <filter id="18-cliff-gf"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" /><feColorMatrix type="saturate" values="0" /></filter>
+            <rect width="1160" height="2000" filter="url(#18-cliff-gf)" />
+          </svg>
+
+          <div class="cdg" id="18-cliff-cdg">
+          <div class="cd-chip" id="18-cliff-cd"><div class="cd-glow" id="18-cliff-cdglow"></div><div class="cd-lbl">Birthday khatam</div><div class="cd-time"><span id="18-cliff-cd0">5</span><span id="18-cliff-cd1">9</span><span class="c">:</span><span id="18-cliff-cd2">0</span><span id="18-cliff-cd3">0</span></div></div>
+          </div>
+
+          <div class="card" id="18-cliff-q">Maanegi ya <span class="red" id="18-cliff-nahi" style="display:inline-block; transform-origin: 0% 60%;">nahi?</span></div>
+
+          <div class="p2" id="18-cliff-p2"><b>Part 2</b></div>
+        </div>
+      </div>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const ID = "18-cliff";
+          const P = (n) => document.querySelector('[id="' + ID + '-' + n + '"]');
+          const tl = gsap.timeline({ paused: true });
+          const D = 5.668;      // spec
+          const S0 = 58.62;     // reel time of this scene's start
+          const B = 1.60;       // 60.22 cut to Beta waiting at her door
+          const C = 3.00;       // 61.62 back to her: eyes shut again ("Mummy naraz hai"), held to the end of the reel
+          const RATE = 0.10 / (D - C + 5.497);   // p28 push 1.00 -> 1.10 over the rest of the reel (continues in 19)
+          const K0 = 1.06 + 0.04 * (2.505 - 1.94) / 2.70;   // 17's last scale: the push continues at the same speed
+
+
+          // ---- frame 0: exactly where 17 ended (frozen p29, Zs mid-air, Part 2 at rest) ----
+          gsap.set(P("cam"), { scale: K0, opacity: 1 });
+          gsap.set(P("camB"), { scale: 1.0, opacity: 0 });
+          gsap.set(P("camC"), { scale: 1.0, opacity: 0 });
+          gsap.set(P("ds"), { opacity: 0.3 });
+          gsap.set(P("grain"), { opacity: 0.12, x: 0, y: 0 });
+          gsap.set([P("glow"), P("glowC")], { opacity: 0.8 });
+          gsap.set(P("z1"), { opacity: 1, scale: 1, x: 0, y: 0, rotation: -8 });
+          gsap.set(P("z2"), { opacity: 1, scale: 1, x: 0, y: 0, rotation: 6 });
+          gsap.set(P("z3"), { opacity: 1, scale: 0.9, x: 0, y: 0, rotation: -10 });
+          gsap.set(P("p2"), { opacity: 1, scale: 1, rotation: -3, y: 0 });
+          gsap.set(P("cdg"), { scale: 1 });
+          gsap.set([P("q"), P("drop")], { opacity: 0 });
+          const fl = [0.5, 0.95, 0.65, 0.4, 0.9, 0.6, 1.0, 0.5, 0.85, 0.45, 0.95, 0.7];
+          const jit = [[0, 0], [-14, 9], [11, -6], [-6, -13], [16, 12], [-11, 4], [7, -15], [-17, -8], [13, 6], [-4, 15]];
+
+          // ---- shot A (58.62 to 60.22): the freeze holds, the push keeps its speed from 17 ----
+          tl.fromTo(P("cam"), { scale: K0 }, { scale: K0 + 0.0148 * B, duration: B, ease: "none" }, 0);
+          for (let i = 0; i * 0.16 + 0.12 < B; i++) tl.to(P("glow"), { opacity: fl[i % fl.length], duration: 0.12, ease: "sine.inOut" }, 0.04 + i * 0.16);
+          for (let i = 0, t = 0.067; t < B; i++, t += 0.067) tl.set(P("grain"), { x: jit[(i + 4) % jit.length][0], y: jit[(i + 4) % jit.length][1] }, t);
+          // the countdown grows from its top-right corner before "Do minute" (58.70), holds 1 s, settles
+          tl.to(P("cdg"), { scale: 1.25, duration: 0.18, ease: "back.out(2)" }, 0.08);
+          tl.to(P("cdg"), { scale: 1.0, duration: 0.3, ease: "power2.inOut" }, 1.08);
+          // Part 2 breathes
+          tl.to(P("p2"), { scale: 1.04, rotation: -1, duration: 1.4, ease: "sine.inOut" }, 0.1);
+          tl.to(P("p2"), { scale: 1.0, rotation: -3, duration: 1.4, ease: "sine.inOut" }, 1.5);
+          tl.to(P("p2"), { scale: 1.04, rotation: -1, duration: 1.0, ease: "sine.inOut" }, 2.9);
+          tl.to(P("p2"), { scale: 1.0, rotation: -3, duration: D - 3.9 - 0.04, ease: "sine.inOut" }, 3.9);
+
+          // ---- shot B (60.22 to 61.62): Beta waiting with the card, nervous; live colour, a sweat drop ----
+          tl.set(P("cam"), { opacity: 0 }, B);
+          tl.set(P("camB"), { opacity: 1 }, B);
+          tl.set(P("grain"), { opacity: 0 }, B);
+          tl.fromTo(P("camB"), { scale: 1.0 }, { scale: 1.04, duration: C - B, ease: "none", immediateRender: false }, B);
+          tl.fromTo(P("drop"), { opacity: 0, y: -10, scale: 0.5 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)", immediateRender: false }, B + 0.12);
+          tl.to(P("drop"), { y: 96, duration: 0.55, ease: "power2.in" }, B + 0.26);
+          tl.to(P("drop"), { opacity: 0, duration: 0.12, ease: "power1.in" }, B + 0.78);
+
+          // ---- shot C (61.62 on): her again, eyes shut, sulking; slow continuous push, door light flickers ----
+          tl.set(P("camB"), { opacity: 0 }, C);
+          tl.set(P("camC"), { opacity: 1 }, C);
+          tl.fromTo(P("camC"), { scale: 1.0 }, { scale: 1.0 + RATE * (D - C), duration: D - C, ease: "none", immediateRender: false }, C);
+          for (let i = 0; i * 0.16 + 0.12 < D - C - 0.02; i++) tl.to(P("glowC"), { opacity: fl[(i + 3) % fl.length], duration: 0.12, ease: "sine.inOut" }, C + 0.02 + i * 0.16);
+          // "Maanegi ya nahi?" lands before "Maanegi" (62.67)
+          const Q = 3.93;
+          tl.fromTo(P("q"), { opacity: 0, scale: 0.4, rotation: 8, y: 30 }, { opacity: 1, scale: 1, rotation: -2, y: 0, duration: 0.34, ease: "back.out(1.7)", immediateRender: false }, Q);
+          tl.to(P("q"), { rotation: 0, scale: 1.03, duration: 1.0, ease: "sine.inOut" }, Q + 0.36);
+          // "nahi" (63.70): the red word punches
+          tl.fromTo(P("nahi"), { scale: 1, rotation: 0 }, { scale: 1.1, rotation: -4, duration: 0.1, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, 5.02);
+          tl.to(P("q"), { opacity: 0, scale: 0.7, y: -20, duration: 0.2, ease: "power2.in" }, D - 0.24);
+
+          // shared countdown machinery (byte-identical block from the 11-15 generator)
+          const SID = ID, DUR = D, BS = S0;
+          const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+          const hooks = [];
+          const hook = (fn) => hooks.push(fn);
+          /* BEGIN countdown (identical in every scene; T = reel time) */
+          // 60:00 at reel 0.00, one tick per second; flip to 05:00 at 47.55 and to 02:00 at 52.30 (0.35 s roll); 01:59 at 53.30
+          function cdSecs(T) {
+            const roll = (t0, a, b) => { const p = Math.min(1, Math.max(0, (T - t0) / 0.35)); return Math.round(a + (b - a) * (1 - Math.pow(1 - p, 3))); };
+            if (T < 47.55) return 3600 - Math.floor(Math.max(0, T - 19.7) + 1e-6);
+            if (T < 47.90) return roll(47.55, 3600 - Math.floor(47.55 - 19.7 + 1e-6), 300);
+            if (T < 52.30) return 300 - Math.floor(T - 47.55 + 1e-6);
+            if (T < 52.65) return roll(52.30, 300 - Math.floor(52.30 - 47.55 + 1e-6), 120);
+            return Math.max(0, 120 - Math.floor(T - 52.30 + 1e-6));
+          }
+          function cdDigits(T) {
+            const s = cdSecs(T), m = Math.floor(s / 60), r = s % 60;
+            return [Math.floor(m / 10), m % 10, Math.floor(r / 10), r % 10].map(String);
+          }
+          const cdEls = [0, 1, 2, 3].map((k) => P("cd" + k));
+          hook((t) => { const d = cdDigits(BS + t); cdEls.forEach((e, k) => { if (e.__v !== d[k]) { e.textContent = d[k]; e.__v = d[k]; } }); });
+          // flips: a quick bump; from 53.30 full red with a pulse every second
+          function cdFlip(T) { const t = T - BS; if (t < 0 || t > DUR - 0.4) return;
+            tl.to(P("cd"), { scale: 1.1, rotation: -3, duration: 0.08, ease: "power2.out" }, t);
+            tl.to(P("cd"), { scale: 1, rotation: 0, duration: 0.3, ease: "back.out(2.4)" }, t + 0.35); }
+          set0(P("cd"), { scale: 1, rotation: 0 });
+          set0(P("cdglow"), { opacity: 0 });
+          cdFlip(47.55); cdFlip(52.30);
+          for (let T = 53.30; T < BS + DUR - 0.05; T += 1) {
+            const t = T - BS; if (t < 0) continue;
+            tl.to(P("cdglow"), { opacity: 1, duration: 0.08, ease: "none" }, t);
+            tl.to(P("cd"), { scale: 1.04, duration: 0.18, ease: "power2.out" }, t);
+            tl.to(P("cd"), { scale: 1, duration: 0.3, ease: "sine.inOut" }, t + 0.2);
+            tl.to(P("cdglow"), { opacity: 0.45, duration: 0.4, ease: "sine.inOut" }, t + 0.2);
+          }
+          if (BS >= 53.30) set0(P("cdglow"), { opacity: 0.6 });
+          // time-plan strip fill (if the scene has one): minutes used, mapped onto ChatGPT's six blocks
+          const TPB = [0, 5, 15, 30, 40, 50, 60];
+          function tpFrac(T) { const m = (3600 - cdSecs(T)) / 60; let k = 0; while (k < 5 && m >= TPB[k + 1]) k++;
+            return Math.max(0.012, (k + Math.min(1, (m - TPB[k]) / (TPB[k + 1] - TPB[k]))) / 6); }
+          if (P("tpfill")) hook((t) => { P("tpfill").style.transform = "scaleX(" + tpFrac(BS + t).toFixed(4) + ")"; });
+          /* END countdown */
+          // keep the timeline inside the spec: trim any tween (e.g. the last chip pulse) that would run past it
+          tl.getChildren(false, true, false).forEach((tw) => { const st = tw.startTime(); if (st + tw.duration() > DUR - 0.005) tw.duration(Math.max(0.01, DUR - 0.005 - st)); });
+          const pr = { t: 0 };
+          const render = (t) => hooks.forEach((h) => h(t));
+          tl.to(pr, { t: DUR - 0.005, duration: DUR - 0.005, ease: "none", onUpdate: () => render(pr.t) }, 0);
+          render(0);
+
+          window.__timelines[ID] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

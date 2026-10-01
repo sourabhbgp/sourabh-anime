@@ -88,6 +88,14 @@ python3 scripts/eleven_dialogue.py projects/<reel>/script-hi.txt projects/<reel>
 - Silent beats become `# HOLD` / `# LEAD` lines and a re-split: no re-recording.
 
 ### 6. Art (ChatGPT image, the art chat in `brand/characters/README.md`)
+- **FRAMING GATE (Sourabh's standing rule; he must never have to repeat it).** Characters fill at most about
+  half the frame; the room, house or street always shows; camera push-ins end at or under 1.10x. Never ask
+  for "waist-up" or "close" framing in an art prompt: talking panels are MEDIUM-WIDE (head to knees, character
+  about half the panel height, room on both sides). A small lip flap is the accepted trade-off (reel four,
+  2026-10-02: waist-up prompts plus 1.2 to 1.3x pushes made Beta and Mummy fill 70 to 80 percent of the frame
+  and he caught it). Gate after the contact sheet: a separate checker agent judges ONLY framing on every
+  panel; any panel over half is redrawn before scenes start. Gate before every render:
+  `python3 scripts/check_framing.py projects/<reel>` must pass (it fails on any camera scale over 1.10).
 - **Characters fill at most about half the frame; the room, house or street always shows.**
   Medium or wide shots only, no face-filling close-ups. Push-ins on character shots at or
   under about 1.1x.
@@ -144,6 +152,7 @@ node scripts/collect_sfx.mjs projects/<reel>/video > projects/<reel>/video/asset
 python3 scripts/build_mix.py projects/<reel> --music projects/<reel>/media/music/music-<name>.mp3
 python3 scripts/build_video.py projects/<reel>
 cd projects/<reel>/video && npx hyperframes lint
+python3 ../../../scripts/check_framing.py ..   # framing gate: must pass
 npx hyperframes render --quality standard --output ../out/draft-N.mp4
 npx hyperframes render --quality high --output ../out/final.mp4
 .claude/skills/reel/scripts/safe_zone_sheet.sh out/draft-N.mp4 /tmp/sheet.png   # every draft
