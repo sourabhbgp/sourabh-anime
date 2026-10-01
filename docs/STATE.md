@@ -1,7 +1,7 @@
 # State
 
-Updated 2026-09-30 (end of session nine: lip flap approved, reel one's plot remade as reel three and
-posted on Instagram and YouTube). **Read this first.**
+Updated 2026-10-01 (end of session ten: analytics only. Reel three went viral: 58k views and 2,016
+shares in 19 h; first reading and learnings in `docs/analytics.md`). **Read this first.**
 
 **Three reels posted on @sourabh.anime, two on YouTube @thesourabhanime.** Reel three ("Kuch bhi ki
 saza", 80 s) is the new standard: only the characters the story needs (Mummy, Beta, narrator), emotion
@@ -49,8 +49,11 @@ held for long. Everything learned is in the `reel` skill (version three) and
 
 1. **Analytics:** first reading done 2026-10-01 in `docs/analytics.md` (reel three: 58k views,
    2,016 shares). Read it before picking reel four; ask Sourabh for watch time and skip rate (app
-   only) and add a 7-day reading.
+   only) and add a 7-day reading. Sourabh's read of why reel three worked: the rule-maker (Mummy)
+   gets caught by her own rule at the end, it is funny, and it happens in every Indian home.
 2. **Reel four:** pick from `docs/ideas.md` (fake news busting, or another family argument). New
    branch `reel/04-<slug>`, follow the `reel` skill from step 0.
 3. **YouTube flow:** take his notes and rework step 13 of the reel skill.
-4. Unconfirmed: the Instagram safe-zone numbers are research numbers; confirm once on his phone.
+4. **DMs:** first fan DM (a small creator asking which apps we use) answered 2026-10-01. Rules: show
+   Sourabh the reply first, never follow anyone, fans and creators go to General (phone app only).
+5. Unconfirmed: the Instagram safe-zone numbers are research numbers; confirm once on his phone.
