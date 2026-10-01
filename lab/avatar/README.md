@@ -16,3 +16,26 @@ stay local (`.gitignore`); this note keeps the lessons.
 - **Sourabh's calls:** age 19 (not 17), homely and not gadget-y (goggles and robots rejected),
   plain dark clothes (an oversized tee and shorts at home, grey tee), Beta's messy hair, livelier
   expressions, and a subtle brass key as the one mystery item.
+
+## Signature item round (after version one)
+
+Sourabh: the key is a mystery, not a differentiator. He wants something like Luffy's hat or Naruto's
+headband, so the face is not "any AI young man". He liked the navy oversized tee and black shorts
+look best (`navy-look.png`, from `outfits-sheet.png`).
+
+- **Rejected by him:** gamchha around the neck or as a headband ("he is not a field worker, he is
+  modern and educated"), headphones ("very common"), and a blue hair streak, a backwards cap or a
+  chest emblem (all "common"). Also glasses and a hair antenna (`signature-test.png`).
+- **Design round:** three independent designer agents (silhouette and shape, Indian audience
+  memory, anime storytelling) proposed nine concepts. An independent critic scored them: Prompt Note
+  7.5, symbol note 7.5, brass binder clip 6, focus clip, highlighter and charger 5.5, sweater knot
+  and hair knot 5, pencil 4.5. None reached 9.
+- **Critic's merged concept, about 9: the Prompt Note.** A palm-sized canary-yellow sticky note
+  (`#FFD23F`) on the upper left chest of the navy tee, tilted about 10 degrees, bottom-right corner
+  curling, with a hand-drawn `>_` (the prompt cursor). Words are never drawn by the image model:
+  when a reel needs one, it is a HyperFrames overlay on a blank note. Comedy: the note sets up the
+  joke, Mummy sticks the dhobi list on him. Hero: what he writes comes true, and the note becomes
+  his crest. Runner-up: Dadaji's brass binder clip (kept for a superhero film).
+- **Test:** `prompt-note-test.png`, four poses. The note stayed the same in size, place and tilt, and
+  the glyph stayed clean, in all four. Sourabh has not decided yet. He will look at other anime
+  for ideas and brainstorm again.

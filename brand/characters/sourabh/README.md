@@ -1,5 +1,10 @@
 # Sourabh (the avatar), version one
 
+> **Work in progress on the branch `character/main-character-development`, not adopted.** Sourabh
+> paused on 2026-10-01 to think it over: the main character stays with us forever, so it is not
+> rushed. `main` keeps the old workflow (Beta) until he finalises this and merges it.
+> Latest candidate signature: the Prompt Note (`lab/avatar/README.md`).
+
 The brand character: Sourabh at 19, drawn from his real photos. **Version one locked 2026-10-01**
 (session eleven); it will be refined later. The tests and the likeness-judge reasoning are in `lab/avatar/`.
 
