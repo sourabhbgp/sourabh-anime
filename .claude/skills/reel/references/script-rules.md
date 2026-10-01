@@ -43,6 +43,24 @@ correct once; he should never have to say it again.
 - Put the silent beats in the script too: pauses, a character looking left and right, a
   reaction with no words (`# HOLD n` lines, `# SEE:` notes).
 
+## The son is SOURABH (from reel four, 2026-10-01)
+
+- The son is the avatar, named Sourabh (`brand/characters/sourabh/`). Mix how the parents address
+  him: sometimes "Sourabh", sometimes "beta". Use the name often enough that viewers learn it.
+  The speaker key stays `Beta` (Chinku's voice in `brand/voice/cast.json`) until his own voice
+  is ready.
+
+## The key (mystery item, Sourabh 2026-10-01)
+
+- The avatar (`brand/characters/sourabh/`) always wears a small antique brass key on a black
+  thread. **Show it in every reel, at least once**, as a background beat of 1 to 2 seconds: a
+  `# SEE:` note where the key catches the light or glows faintly for about half a second (the
+  glow is added in the scene, not drawn in the art), or he touches it without thinking.
+- **Never explain it.** No character mentions it, and it never appears in the caption, the cover
+  or replies to comments. The funny family story stays the whole reel; the key never interrupts it.
+- The backstory exists but stays secret until the page is big. It gets revealed slowly, and only
+  when Sourabh decides.
+
 ## Language (plain spoken Hindi a non-technical viewer follows)
 
 - **"Tum", never "tu"**, with the verbs to match ("Tum remote do", "Tum mat dena", "bill tum

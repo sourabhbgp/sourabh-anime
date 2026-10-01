@@ -93,6 +93,10 @@ python3 scripts/eleven_dialogue.py projects/<reel>/script-hi.txt projects/<reel>
   under about 1.1x.
 - **Faces match the recorded voice at the same intensity** (mildly annoyed = raised eyebrow,
   tight lips; only a shouted line gets a shouting face).
+- **The avatar's key:** every panel with him shows the small dull brass key on a black thread
+  (subtle, not highlighted; spec in `brand/characters/sourabh/README.md`). Attach `face-final.png`
+  to every prompt with him and check that the jaw has not gone slim. The glow in the
+  `script-rules.md` key beat is a scene effect, not drawn.
 - **Continuity:** the AC is OFF (warm light) until it is switched to 24, then ON (cool blue). Say
   it in every prompt.
 - Sheets first (a new character, the location sheet), then "a clean 2x2 grid of four EQUAL

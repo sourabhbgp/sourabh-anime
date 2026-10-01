@@ -64,3 +64,7 @@ projects/*/media/sfx/make/commons/
 projects/*/media/art/mouths/*/*
 !projects/*/media/art/mouths/*/grid.png
 !projects/*/media/art/mouths/*/box.json
+
+# avatar tests: keep the notes; his real photos and the test images stay local
+lab/avatar/ref/
+lab/avatar/*.png
