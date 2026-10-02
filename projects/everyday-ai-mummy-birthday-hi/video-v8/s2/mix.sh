@@ -1,11 +1,12 @@
 #!/bin/zsh
-# S2 mix: voice + Hand Trolley piano (continuous clock from reel 19.17, ducked) + a few soft real sounds. No hum.
+# S2 mix: voice + Hand Trolley piano (continuous clock from reel 19.17, volume envelope keyed on the voice, see ../duck_expr.py: gap 8 dB under the voice, speech 16.5 dB under, ramps 0.5 s) + a few soft real sounds. No hum.
 set -e
 cd ${0:A:h}/../..
 K=media/sfx/make/kenney
 D=20.96
-F="[1:a]volume=0.16,aformat=channel_layouts=stereo[mus];[0:a]aformat=channel_layouts=stereo,asplit=2[v1][v2];
-[mus][v2]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[duck];
+GAP=${GAP:--3.4}; SP=${SP:--12.5}
+E=$(python3 video-v8/duck_expr.py video-v8/s2/voice.wav $GAP $SP)
+F="[1:a]volume='$E':eval=frame,aformat=channel_layouts=stereo[duck];[0:a]aformat=channel_layouts=stereo[v1];
 [2:a]adelay=170|170,volume=0.22[t1];[3:a]adelay=670|670,volume=0.22[t2];
 [4:a]adelay=16900|16900,volume=0.35[cl];[5:a]adelay=17050|17050,volume=0.18[tk];
 [6:a]adelay=19500|19500,volume=0.30[f1];[7:a]adelay=19950|19950,volume=0.30[f2];[8:a]adelay=20400|20400,volume=0.30[f3];

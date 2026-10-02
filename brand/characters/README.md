@@ -1,6 +1,6 @@
 # Characters and home
 
-**A fresh ChatGPT image chat for every reel** (Sourabh, 2026-10-01: one long chat for all reels gets
+**A fresh ChatGPT image chat for every reel, and for every batch of two or three scenes inside a reel** (2026-10-02) (Sourabh, 2026-10-01: one long chat for all reels gets
 cluttered and the quality drops). The style and faces come from the reference sheets in this folder,
 uploaded at the start of each reel's chat and re-attached with every grid, not from chat history.
 Each reel's `media/art/ART-MAP.md` records its chat link. Reels one to three used the old shared chat
@@ -18,6 +18,11 @@ reuse them.
 - `home-location-sheet.png`: the living room (front door LEFT, kitchen doorway RIGHT, olive sofa
   centre, white split AC above it, ceiling fan, TV, clock, lamp, plants, painting), the room from
   the sofa, the lane outside, and the pale yellow house with the blue gate.
+- `beta-class2-photo.png`: the family photo of little Beta (about 7, class 2, school uniform, messy
+  curly hair, gap-tooth grin) holding up his crayon card (sun, red heart, Mummy in a pink saree
+  holding his hand, grass) with a BLANK white band at the top of the card for our own lettering.
+  Her lock screen photo; made for reel four (panel `s4i-photo`, grid I, 2026-10-02), shown in part 1
+  S6 and recreated in the same pose in part 2. No text in the art.
 
 Drawing rules (characters at most half the frame, faces match the voice, AC off/on continuity,
 2x2 grids, upscaling): the `reel` skill, step 6.

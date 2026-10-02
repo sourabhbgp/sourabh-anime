@@ -37,8 +37,8 @@ the art plus a small white highlight overlay exactly on it) so "he did not even 
 | # | Time | Shot | Panel | Move | Voice |
 |---|---|---|---|---|---|
 | 1 | 0.00 to 2.60 | Insert: wall calendar, blank grid; our overlay draws a small red heart around today's date, "Mummy" in red | s1a-calendar | push 1.00 to 1.07 | Narrator starts |
-| 2 | 2.60 to 6.00 | Wide hall: Sourabh lying full length on the sofa, phone over his face, earbud in | s1a-wide | linear push 1.00 to 1.10 on him with a 22 px drift (no settle), phone glow flickers, thumb taps (soft-masked thumb region dips 2 px in a scrolling rhythm) | "...aur Sourabh ko yaad hi nahi." |
-| 3 | 6.00 to 9.80 | Mummy just out of her bedroom doorway, both hands lifting the pallu, head turned toward the sofa, eyes looking left and down at his feet on the sofa end at the far left edge (round 5 art, grid G) | s1a-twirl, talking | twirl in the first 0.6 s: the frame turns about her feet 1.7 deg clockwise, 0.7 back, settles (inner scale 1.08 about her face so no edge shows); then a slow push to 1.10 on her face; skirt and pallu sway (soft-masked lower body skews up to 1.2 deg) | "Beta! Dekho na... kaisi lag rahi hoon?" |
+| 2 | 2.60 to 6.00 | Wide hall: Sourabh lying full length on the sofa, phone over his face, earbud in | s1a-wide | linear push 1.00 to 1.10 on him with a 22 px drift (no settle), phone glow flickers (no thumb taps: no cut-out of the still ever moves) | "...aur Sourabh ko yaad hi nahi." |
+| 3 | 6.00 to 9.80 | Mummy just out of her bedroom doorway, both hands lifting the pallu, head turned toward the sofa, eyes looking left and down at his feet on the sofa end at the far left edge (round 5 art, grid G) | s1a-twirl, talking | NO rotation (the 1.7 deg twirl swung the top of the room, removed 2026-10-02): only a slow push 1.08 to 1.10 on her face from 6.0 to 9.8 (no skirt sway: whole-panel moves only) | "Beta! Dekho na... kaisi lag rahi hoon?" |
 | 4 | 9.80 to 12.10 | Sourabh on the sofa, head on a cushion, eyes on the phone, bored, earbud in (about 40 px) | s1a-beta, talking | push 1.00 to 1.03 | "Haan haan... theek lag rahi ho." |
 | 5 | 12.10 to 13.00 | Reaction: her smile held one beat too long, mouth closed (mouth0), eyes still on him | s1a-twirl | push 1.00 to 1.03 on her face | silence |
 | 6 | 13.00 to 14.30 | Mummy with her purse, the SAME frame as shot 7 (front door side of the hall): smile gone, lips pressed, corners down, one eyebrow up, a little let down, eyes left and down on him (round 6 art) | s1b-odd | slow creep 1.00 to 1.03 (same origin as shot 7, which picks up at 1.03, so the cut changes only her face) | silence |
@@ -70,6 +70,12 @@ kaise jaaun?" 7.6 to 9.0. Ask Maps (voice-over) wish 9.4 to 11.6, "Paidal lagbha
 14.4, "Aapke raaste mein Gole Market padega" 14.8 to 16.9, "jahan mithai ki dukaanein hain" 17.2 to 18.7 (beat ends 18.76), then the
 2.2 s hold (was 1.0; lengthened 2026-10-02 so the glance breathes).
 
+On-screen words (2026-10-02 fix): each word appears 0.1 s before it is spoken. Word times = timing.json minus the trimmed
+lead (05-janamdin: scene = raw - 0.237; 06-shubh: scene = raw + 9.245, both checked against silencedetect on
+`video-v8/s2/voice.wav`), corrected to the audio where the aligner was off (it puts "Birla" on her laugh and starts phrases
+0.1 to 0.2 s early; "dheron" and "shubhkaamnaayein" were placed from the envelope and the "sh" fricative). The card's first
+line (q0 to q3) lags her voice while the card grows in; it never leads.
+
 The phone screen in the insert (B4) is only about 260 px wide in the frame, too small for 40 px text. So the
 insert shows our map UI on the phone itself (map, route, the coral "Ask Maps" button, the mic) AND a big floating
 "Ask Maps" card above the phone (our own design, magnified screen) that carries the words at 44 px or more.
@@ -80,19 +86,86 @@ insert shows our map UI on the phone itself (map, route, the coral "Ask Maps" bu
 | 2 | 1.95 to 4.75 | Mummy medium-wide speaking to the phone at chest level, shy laugh; him small on the sofa behind. Sticker "Maps kholo > Ask Maps > bolke poocho" | C1, talking | drift 10 px, push 1.00 to 1.04 | laugh, "Birla Mandir jaana hai." |
 | 3 | 4.75 to 7.45 | Over her shoulder (gajra, jhumka, saree): her phone in hand, its screen our listening UI (mapped onto the art screen), him on the sofa beyond with white wireless earbuds, not looking. A shorter "Ask Maps" card (top 390) types only this sentence: "Raaste mein mithai ki dukaan batao," | F1 `s2f-ots` (round 3) | push 1.00 to 1.05 past her toward him, drift 10 px; the card floats up 8 px | "Raaste mein mithai ki dukaan batao," |
 | 4 | 7.45 to 9.40 | Mummy talking again | C1, talking | push 1.04 to 1.07 | "aur paidal kaise jaaun?" |
-| 5 | 9.40 to 11.60 | Insert: her question shrinks to the top; the reply types: "Janamdin ki dheron shubhkaamnaayein!" | B4 | tight: plate 1.06 to 1.10 on the card area, the reply card itself grows 1.00 to 1.06 | Ask Maps wish |
+| 5 | 9.40 to 11.60 | Insert: her question shrinks to the top; the reply types on the voice: "Janamdin" 9.40, "ki" 10.01, "dheron" 10.22, "shubhkaamnaayein!" 10.79 | B4 | tight: plate 1.06 to 1.10 on the card area, the reply card itself grows 1.00 to 1.06 | Ask Maps wish |
 | 6 | 11.60 to 13.30 | She smiles at the phone, touched (the phone wished her) | C2 | slow push 1.00 to 1.03 | "Paidal lagbhag..." |
-| 7 | 13.30 to 16.85 | Full-frame cut-in on her phone SCREEN (our own Ask Maps UI drawn in HTML, the blurred hall behind): map with the route drawing, "21 min paidal" chip, "Birla Mandir" flag, "Gole Market" sweet-shop pin; the whole reply types and FINISHES ("...dukaanein hain." up at 16.36, held 0.5 s). Her fingertips on the left edge, thumb, palm, gold bangles and a sliver of saree at the bottom | HTML (no art) | push 1.00 to 1.04, rising 14 px | "...ikkees minute lagenge. Aapke raaste mein Gole Market padega," |
-| 8 | 16.85 to 19.40 (2.55 s) | She lowers the phone and looks at her son, smiling (0.7 s); HARD CUT at 17.55 to the falter panel: same spot, her smile fading, a small disappointed look at him (not crying). He never looks up; his phone glow flickers and a thumb-tap glint shows at 17.95, 18.60, 19.10. Wireless earbuds (art cords painted out: `s2c-glance-nocord.png`, `s2f-falter-nocord-hd.png`). A 0.4 s dissolve was tried and dropped: the two panels' rooms do not line up and the fan, AC and sofa ghosted | C3, then F2 `s2f-falter` | hold 1.00 to 1.03 (0.8 s), then push 1.03 to 1.07 drifting 40 px toward him; a faint cool wash (10 %) fades in with the drift | "jahan mithai ki dukaanein hain." then the 2.2 s hold |
-| 9 | 19.40 to 20.96 (1.56 s) | Cut: she walks out of a metro exit in the morning crowd, small in frame, phone in hand. A small floating "Ask Maps" route card in the clear sky top left: the "21 min paidal" chip (46 px) is in by 19.62 (up 1.3 s), the route draws 19.45 to 19.95, the sweet-shop pin drops at 19.70 | C4 | push 1.02 to 1.05, drift 16 px with her; the card floats up 10 px | hold |
+| 7 | 13.30 to 16.95 | Full-frame cut-in on her phone SCREEN (our own Ask Maps UI drawn in HTML, the blurred hall behind): map with the route drawing, "21 min paidal" chip, "Birla Mandir" flag, "Gole Market" sweet-shop pin and label (15.70, on "Gole"). The reply types ON THE VOICE: "Paidal lagbhag 21" at the cut (already spoken), "minute" 13.48, "lagenge." 13.78, "Aapke" 14.71, "raaste" 14.95, "mein" 15.46, "Gole" 15.70, "Market" 16.05, "padega," 16.44. "jahan mithai ki dukaanein hain" is spoken under shot 8 (17.21 to 18.76), so it is NOT shown (it used to be up by 16.36, a second ahead of the voice). Her fingertips on the left edge, thumb, palm, gold bangles and a sliver of saree at the bottom | HTML (no art) | push 1.00 to 1.04, rising 14 px | "...ikkees minute lagenge. Aapke raaste mein Gole Market padega," |
+| 8 | 16.95 to 19.45 (2.5 s) | She lowers the phone and looks at her son, smiling, held 1.5 s (was 0.7, 2026-10-02: the beat "the phone wished her, her son did not" needs the smile to land); HARD CUT at 18.45 to the falter panel (1.0 s): same spot, her smile fading, a small disappointed look at him (not crying). He never looks up; his phone glow flickers and a thumb-tap glint shows at 17.95, 18.30 (smile panel) and 18.70, 19.15 (falter panel). Wireless earbuds (art cords painted out: `s2c-glance-nocord.png`, `s2f-falter-nocord-hd.png`). A 0.4 s dissolve was tried and dropped: the two panels' rooms do not line up and the fan, AC and sofa ghosted | C3, then F2 `s2f-falter` | hold 1.00 to 1.03 over the smile (1.5 s), then on the falter push 1.03 to 1.07 drifting 40 px toward him; a faint cool wash (10 %) fades in with the drift (0.9 s) | "jahan mithai ki dukaanein hain." then the 2.2 s hold |
+| 9 | 19.45 to 20.96 (1.51 s) | Cut: she walks out of a metro exit in the morning crowd, small in frame, phone in hand. A small floating "Ask Maps" route card in the clear sky top left: the "21 min paidal" chip (46 px) is in by 19.67 (up 1.3 s), the route draws 19.50 to 20.00, the sweet-shop pin drops at 19.75 | C4 | push 1.02 to 1.05, drift 16 px with her; the card floats up 10 px | hold |
 
-Sound S2 (as built, `video-v8/s2/mix.wav`): "Hand Trolley" piano bed at 0.16 under the voice (sidechain ducked,
-started at 19.17 s into the track so it continues from S1), no room tone, hum or ambience loop (Sourabh, S1 feedback).
-Two very soft taps (Kenney click_003, 0.22) on the screen taps at 0.17 and 0.67, a cloth rustle and a soft bangle
-tink as she lowers the phone (16.9, 17.05), three soft concrete footsteps under shot 9 (19.5, 19.95, 20.4).
-Loudness -14 LUFS (two-pass), built by `video-v8/s2/mix.sh`. Nothing on the reply arrival.
+Sound S2 (reel-wide bed, `video-v8/mix/`, 2026-10-02): the light cue (Touching Moments Two, levelled, started
+LIGHT_OFF = 0.8 s into the track so its quietest rest no longer falls on her laugh pause at 2.6 to 3.2) continues from S1
+with no restart, ducked by `duck_expr.py`; short pauses (0.25 to 1.2 s) lift the music part way (GAP - 4 dB, 0.3 s ramps), so
+the pause after "janamdin hai..." now sits at about -31 to -21 LUFS momentary instead of -57. No room tone, hum or ambience
+loop. Foley in `video-v8/mix/foley.txt` (reel time): two very soft taps (Kenney click_003, 0.22) on the screen taps at 0.17
+and 0.67, a cloth rustle and a soft bangle tink as she lowers the phone (16.98, 17.13, moved with the 16.95 cut), three soft
+concrete footsteps under shot 9 (19.5, 19.95, 20.4). Nothing on the reply arrival. `video-v8/s2/mix.sh` is history only.
 
 Art: grid C (C1 Mummy medium-wide talking to the phone at chest level, him small on the sofa behind; C2 same
 framing, silent, smiling softly at the phone; C3 same framing, phone lowered, head turned toward the sofa where he
 still plays; C4 wide outdoor: she walks out of a metro station exit in morning light, crowd, phone in hand, small
 in frame). B4 (`s1b-phone`) is reused for inserts 1 and 5 only (round 3: it was four times). Grid F (`media/art/v8-gridF.png`, round 3): F1 `s2f-ots` over-the-shoulder, F2 `s2f-falter` (smile fading, cord painted out), spares `s2f-ots2` (wider over-the-shoulder) and `s2f-falter2` (smile gone, eyes lowered).
+
+## S3. Home, the sweets (40.13 to 49.00, LIGHT turning; scene time 0 to 8.87)
+
+Voice windows (scene time, from `video-v8/s3/states.json`): Mummy "Lo beta, mandir ka prasad." 0.0 to 2.2, "Tumhari
+pasand ki kaju katli bhi laayi hoon." 2.65 to 5.3; Beta "Mummy," 5.63 to 6.0, "baad mein!" 6.17 to 6.7, "Rakh do
+wahin." 6.93 to 7.47; the hurt hold to 8.87 (1.4 s: the script's 1.0 s plus 0.4 s, 2026-10-02). White wireless earbud on him in every shot of him (in the art and
+in the s3h-wave mouth overlays). No sticker (none needed).
+
+| # | Scene time | Shot | Panel | Move | Voice |
+|---|---|---|---|---|---|
+| 1 | 0.00 to 2.45 | Mummy just in at the open front door, box held out, happy, eyes toward him | s3h-give, talking | push 1.00 to 1.04 on her, pan 12 px the way she walks in | "Lo beta, mandir ka prasad." |
+| 2 | 2.45 to 3.90 | Cutaway: him at the window, phone in hand on a call, hand DOWN, busy laughing at the phone; he does not hear her (the raised hand belongs only to his own line, shot 4) | s3h-busy, silent (closed smile in the art, no mouth overlay) | push 1.000 to 1.035 centred on his face, drift 8 px left | her VO "Tumhari pasand ki kaju katli" |
+| 3 | 3.90 to 5.40 | Back on her, a little closer on her and the box, hopeful | s3h-give, talking | 1.04 to 1.07, pan to 16 px | "...bhi laayi hoon." |
+| 4 | 5.40 to 6.70 | Him again, now with his hand raised to her for his own line, held still (no cut-out wave: it shook the room), his lip flap and the push carry it | s3h-wave, talking | 1.035 to 1.065, drift to 16 px left | "Mummy, baad mein!" |
+| 5 | 6.70 to 7.50 | Insert (0.8 s, was 0.65; cut the moment his "baad mein!" ends at 6.70): her hands set the box on the coffee table (lands 7.30 with the tap, unchanged) | s3h-hands | whole-panel camera settle: 1.02 at y -6 to 1.03 at y 0 over 6.70 to 7.30, then 1.035 | his VO "Rakh do wahin." |
+| 6 | 7.50 to 8.87 | The hold: she stands by the table, eyes down, hands folded, the box in front of her; he behind at the window, back half turned, still on the call | s3h-hurt | slow push 1.000 to 1.025 on her face over 1.37 s, a faint cool wash (12 %) fades in | silence; Hand Trolley fading out (reel 46.5 to 49.5) while the sad cue fades in under it from reel 47.8 |
+
+Sound S3 (reel-wide mix, `video-v8/mix/`): Hand Trolley continues and fades out across the end (qsin, 46.5 to 49.5, set in
+`music.sh`), overlapped by the sad cue fading in from 47.8 (see Music below). Foley in `foley.txt`: a soft front door (door-close-soft, 0.25) at 40.15 as she comes in, a cloth rustle
+(Kenney cloth2, 0.30) at 47.25 as she bends, and a light wood tap (Kenney impactWood_light_002, 0.12) at 47.43 as the
+box lands. Nothing comic, no room tone. Built by `zsh video-v8/mix/mix.sh` then `slice.sh 3` -> `video-v8/s3/mix.wav`.
+
+Art (ART-MAP.md, v8 S3 and S4): `v8-gridH2.png` H2-1 `s3h-give`, H2-2 `s3h-wave` (talking, mouth grids in
+`media/art/mouths/`), `v8-gridH.png` H3 `s3h-hands`, `v8-gridJ.png` J4 `s3h-hurt` (orange late light: the light turns
+here). `s3h-busy` (shot 2: him hand down on the call, closed smile, no overlay; 2026-10-02 fix, source in ART-MAP). Overlays: s3h-give left 202.5 top 657.4 size 247.5; s3h-wave left 708.8 top 631.1 size 217.5 (both panels
+1440x2567).
+
+## S4. The wishes (49.00 to 61.00, SAD, silent; scene time 0 to 12.0)
+
+Paced 12.0 s version (`video/compositions/s4.html`, `LONG = true`, 2026-10-02; the 6.0 s cut stays in the `T` table as
+`LONG = false`). It shows "she smiles reading them" (s4i-look). No stickers, no pops (cards slide in with sine.out, no
+overshoot), no dings, no class 2 photo anywhere.
+
+| # | Scene time | Shot | Panel | Move | Sound |
+|---|---|---|---|---|---|
+| 1 | 0.00 to 3.00 | Full-frame cut-in on her phone (S2 shot 7 look: blurred room behind, her fingertips, thumb, bangles): our own lock screen, plain soft rose-lavender wallpaper, padlock, "12:10". Three white cards slide up softly, one by one, at 0.4, 1.3, 2.2: N "Neha" "Happy birthday Mummy!", M "Mausi" "Janamdin mubarak ho didi", P "Padosan" "Happy birthday bhabhi ji" (names 40 px, text 46 px, "abhi" 32 px) | HTML (no art) | push 1.00 to 1.03, rising 10 px | the sad cue's first full note on the cut (still fading in) |
+| 2 | 3.00 to 5.00 | Hard cut. She smiles reading the wishes, small in the room | s4i-look | slow push 1.00 to 1.10 about her face (580, 715) so the smile is larger, plus a soft warm phone glow (screen-blend overlay at the phone and her face, fades in from 3.1 to 0.7) | sad cue |
+| 3 | 5.00 to 7.90 | Hard cut. Over her shoulder: the same lock screen warped onto her phone (homography; `s4i-ots-front.png` keeps her fingers and thumb in front), he at the window, back to her, laughing on his call (held still: no cut-out bob). The frame lifts slowly from her phone up to him (her look up). A faint cool wash from 6.2. Click at 6.9: screen goes dark glass in 0.12 s | s4i-ots | scale 1.07 to 1.04, y -58 to +34 (phone to him), sine | soft click (Kenney click_003, 0.20) at 6.9 (reel 55.90) |
+| 4 | 7.40 to 12.00 | 0.5 s dissolve (7.40 to 7.90) to the coffee table: mithai box unopened, her jasmine gajra wilting. Afternoon turns to evening 7.90 to 9.40: a darker, less saturated copy fades in, a blue dusk multiply from the lower left, the window glow goes deeper orange, a vignette; then the script's 3.0 s hold. Five dust motes drift up in the window light | s4i-pillow | push 1.00 to 1.035 on the box and gajra | sad cue only |
+
+Sound S4 (reel-wide mix): one cue in `video-v8/mix/foley.txt`, the screen-off click at reel 55.90. No buzz, no dings.
+The sad cue carries the silent scene about 6 dB under the dialogue level (see Music below). Slice `video-v8/s4/mix.wav`.
+
+### Music (reel-wide, `video-v8/mix/music.sh`, 2026-10-02)
+
+- Light to sad is one overlapped equal-power (qsin) crossfade, no dead air: Hand Trolley fades out 46.5 to 49.5, Sad Trio
+  fades in 47.8 to 50.8, started 35.6 s into the track (the soft tail of a note under the fade; its first full note lands on
+  the S4 cut). Sad Trio then runs continuously through S5 to S8 under the ducking.
+- Sad Trio is levelled (two slow compressors, 10 s pre-roll so they have settled) and set to -22.5 LUFS integrated: short-term
+  within about +-3 dB; the old +17 dB accent at reel 51.2 and the near-silence at the end of the old S4 are gone.
+- Levels (music stem short-term, dialogue about -19 before loudnorm): silent S4 -24.7 to -27, S6 -24 to -26 (about 6 under);
+  gaps about -25.5 to -27 (7 to 8 under); under speech S1 to S3 about -34, S5 about -35 to -36, S8 about -33.5 (15 to 17 under).
+  Ducking: GAP -3.5 dB, SP -13.5 (to S4), SP_SAD -12 (from S4), SILENT_UP +1 in S4 and S6 (windows read from assembly.json).
+
+Art: grid J (`media/art/v8-gridJ.png`): J1 `s4i-ots`, J2 `s4i-look` (long version only), J3 `s4i-pillow`. Derived:
+`video/assets/img/v8/s4i-ots-front.png` (s4i-ots-hd with the grey screen cut out by colour key inside the screen quad,
+flood fill from the centre, closed and feathered 0.8 px). s4i-photo is not used in S4.
+
+## Open items (Sourabh)
+
+- DONE 2026-10-02: "Touching Moments Two - Higher" replaced "Hand Trolley" (Sourabh picked it from light-options.html).
+  Original note: replace "Hand Trolley" for S1 to S3. It is too jaunty; S1 to S3 already carry disappointment. Wanted: slow,
+  wistful, a little sad and disappointed, close in sound to "Sad Trio" (piano, cello) so the move into the sad cue at S4
+  is barely noticed; or one track whose mood darkens on its own. Swap in `video-v8/mix/music.sh` (the light cue), then
+  rerun the reel-wide mix and re-slice; scenes do not change.

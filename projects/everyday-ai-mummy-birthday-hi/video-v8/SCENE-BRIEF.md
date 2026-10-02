@@ -8,30 +8,67 @@ creator's intent), `storyboard.md` (style wrapper, modes, S1 table), `POSTMORTEM
 `/Users/sourabh/Desktop/instagram-brand/projects/everyday-ai-mummy-birthday-hi/` unless they start with `scripts/`
 (repo root `/Users/sourabh/Desktop/instagram-brand/`).
 
+## Locked scenes
+
+- S1 and S2 are FINAL (Sourabh, 2026-10-02): do not change `video/compositions/s1.html` or `s2.html`. Only the shared
+  reel-wide mix may change their audio (re-slice and re-render before the final join).
+
 ## Hard rules
 
-- The audio is FINAL and approved: `media/voice/part1/voice-full.wav` (114.6 s); scene and beat start times are in
+- The audio is FINAL and approved: `media/voice/part1/voice-full.wav` (length in assembly.json); scene and beat start times are in
   `media/voice/part1/assembly.json`. Never re-record or re-time. Slice your scene's window from it.
 - Characters at most about HALF the frame, MEDIUM-WIDE or wider, the room always visible; camera scale at or under 1.10.
 - Every talking shot has lip flap (only the speaking face moves). Narrator, Ask Maps and Neha are voice-over.
 - Everything moves: one slow move per shot (push, drift), nothing frozen.
+- NEVER warp, rotate or skew a cut-out PART of a still (a hand wave, a skirt sway, a head bob, thumb taps): the
+  background inside that region moves too and the room shakes (Sourabh caught it in S3, 2026-10-02). Body motion
+  only by swapping separately drawn poses (two art panels, anime-style), or not at all. Whole-panel camera moves,
+  lip-flap mouths and our own overlays are fine.
 - No em-dashes or en-dashes anywhere. No real UI or logos (Google Maps, BGMI): draw our own.
 - Never print Devanagari in the terminal.
 - LIGHT scenes (S1 to S3): cuts every 1.5 to 3 s, a soft Hinglish sticker at most where the script asks.
   SAD scenes (S4 to S7): shots 2 to 4 s plus the script's holds, NO stickers, NO pops or bouncy easing, NO comic SFX,
-  cooler darker grade, only quiet real sounds, one sad piano cue ("Heartbreaking", Kevin MacLeod), her small in frame.
+  cooler darker grade, only quiet real sounds, one sad cue ("Sad Trio", Kevin MacLeod, levelled in the reel-wide mix), her small in frame.
 - Faces match the voice intensity.
+- His game must read as BGMI / PUBG at a glance (Sourabh, 2026-10-02: viewers relate): our own battle-royale art on
+  his monitor (helmeted soldier, backpack, grass, wooden house, parachute) plus our own HTML HUD (minimap with a blue
+  zone, squad bars, '1 LEFT'), animated; never the real BGMI UI or logo.
 - NO looped room tone or hum (amb-bedroom, amb-night): the creator heard it as a machine running (S1, 2026-10-02).
   Piano plus voice plus a few real foley sounds only.
 - Do not rush: let reactions breathe (S1 felt rushed; its gaps were lengthened). Timings come from assembly.json,
   which is rebuilt by `video-v8/assemble.py` (edit only the gaps there).
 
+## THE KEY PROP: the class 2 photo (Sourabh, 2026-10-02, the hook into part 2)
+
+- `brand/characters/beta-class2-photo.png` (art: media/art/s4i-photo-hd.png): little Sourabh, class 2, gap-tooth grin,
+  holding up his crayon card. Our crayon lettering "Happy Birthday Mummy" goes on the card's blank band (band corners
+  in frame space approx. TL 195,812 TR 1012,902 BL 195,970 BR 1012,1060 on the full photo; tilted about 6 degrees;
+  one line about 65 to 70 px, crayon red, hand-drawn look).
+- It appears ONLY in S6: when she wakes her phone in the dark, it is her lock screen, composited onto every phone
+  screen in S6 (art screens are blank), lighting her face; the long hold is on it; her thumb touches his face; screen
+  off. Never in S1 to S5.
+- In part 2 he finds the same card, saved by his mother in the cupboard, and recreates the photo in the same pose.
+
+## Music level (ducking), Sourabh 2026-10-02, checked against docs/research/sad-emotion-sound.md
+
+The music must RISE when nobody speaks and sit LOW under speech. S1's first mix had the music about 20 dB under the voice
+even in the gaps, so silent beats felt empty. Targets (measure with ffmpeg ebur128 short-term loudness, 3 s windows):
+- under speech: music about 15 to 18 dB below the voice;
+- in gaps and silent beats: music about 8 dB below the dialogue level (e.g. dialogue around -16 LUFS short-term, music
+  in gaps around -24), rising and falling over 0.4 to 0.6 s, never pumping or jumping;
+- do it with a higher base music level plus stronger sidechain ducking (or a volume envelope keyed to the voice
+  windows from assembly.json); final mix loudnorm I=-14, TP=-1.5.
+- Proven recipe: `video-v8/duck_expr.py` (music volume envelope from the voice's speech windows, 0.5 s ramps,
+  silences under 1.2 s stay ducked) called from `video-v8/s1/mix.sh` and `video-v8/s2/mix.sh`: copy that pattern.
+
 ## Steps
 
 1. **Plan.** Add a section `## S<n>` to `storyboard.md` in the S1 table format: shots with times (from
    assembly.json), panel, move, voice; sound; art list (2x2 grids of four).
-2. **Art** (ChatGPT image in Sourabh's Chrome, the reel's art chat
-   https://chatgpt.com/c/6abe9f07-c184-83ee-9edd-8ec03d343660). Use the claude-in-chrome tools (load them with
+2. **Art** (ChatGPT image in Sourabh's Chrome). Start a FRESH ChatGPT chat for each batch of scenes (Sourabh,
+   2026-10-02: long chats lose quality); first message: the reference sheets, 1 or 2 approved continuity panels, and
+   the full style wrapper. Record each chat link in media/art/ART-MAP.md. (S1 to S4 used
+   https://chatgpt.com/c/6abe9f07-c184-83ee-9edd-8ec03d343660.) Use the claude-in-chrome tools (load them with
    ToolSearch in one call: tabs_context_mcp, tabs_create_mcp, navigate, computer, find, javascript_tool, file_upload,
    browser_batch, tabs_close_mcp). Gotchas found on S1:
    - `find` "file input" gives a ref (it was ref_336); `file_upload` the sheets from `brand/characters/`
@@ -82,3 +119,15 @@ creator's intent), `storyboard.md` (style wrapper, modes, S1 table), `POSTMORTEM
    Verify mouths in 2 or 3 rendered frames (ffmpeg -ss, crop the face, Read).
 7. **Report** to the orchestrator: what you made, file paths, any departure from the script and why. Close any Chrome
    tab you opened. Do not commit.
+
+## Reel-wide mix (2026-10-02, replaces step 5 "Sound" music work and the per-scene `s<n>/mix.sh`)
+
+Music never restarts at scene joins, so scene builders no longer make their own music or run `s<n>/mix.sh` (kept only as history).
+One bed for all of part 1 lives in `video-v8/mix/`: `music.sh` (Hand Trolley from 0, qsin fade out S4+0.5-3 to S4+0.5, overlapped
+by the sad cue `SAD=` (levelled, from `SAD_OFF` s into the track) fading in from S4-1.2 over 3 s, running on through S7, qsin crossfade at
+S8 start into `END=` (none when END == SAD); scene times read from assembly.json; ducked with `duck_expr.py` (short pauses of 0.25 to 1.2 s lift the music part way, so it never drops out under a breath), a little higher in silent S4 and S6; the light cue starts `LIGHT_OFF`=0.8 s into its track), `foley.txt` + `foley.sh` (cues at REEL time), `mix.sh` (voice + music + foley, one loudnorm pass
+I=-14 TP=-1.5 -> `mix/mix-full.wav`), `slice.sh <n>` (scene window from `assembly.json` -> `video-v8/s<n>/mix.wav`).
+Builder: add your scene's foley lines to `video-v8/mix/foley.txt` (`time file gain [src_start src_dur]`, reel time, under your
+scene header), run `zsh video-v8/mix/mix.sh`, then `zsh video-v8/mix/slice.sh <n>`, copy to `render/assets/audio/mix.wav`, render.
+Adding foley changes the loudnorm gain slightly for the whole reel, so re-slice and re-render finished scenes before the final join.
+Swap the sad or calm track with `SAD=media/music/<file> END=media/music/<file> zsh video-v8/mix/mix.sh` (levels auto-match Hand Trolley).

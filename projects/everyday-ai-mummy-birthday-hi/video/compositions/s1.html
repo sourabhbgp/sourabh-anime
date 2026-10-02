@@ -19,12 +19,10 @@
   <div class="ink" id="s1-mummy" style="left:615px;top:1000px">Mummy</div>
 </div></div>
 <div class="shot" id="s1-b" style="opacity:0"><div class="kb" id="s1-bkb"><img class="panel" src="assets/img/v8/s1a-wide.png" alt="" />
-  <div id="s1-thumb" style="position:absolute;left:0;top:0;width:1080px;height:1920px;-webkit-mask-image:radial-gradient(circle 34px at 466px 948px, #000 55%, transparent 100%);mask-image:radial-gradient(circle 34px at 466px 948px, #000 55%, transparent 100%)"><img src="assets/img/v8/s1a-wide.png" alt="" style="position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover;display:block" /></div>
   <div id="s1-glow" style="position:absolute;left:250px;top:780px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle at 50% 50%, rgba(200,230,255,.85) 0%, rgba(170,210,255,.45) 30%, rgba(150,190,255,0) 70%);mix-blend-mode:screen;opacity:0"></div>
   <svg id="s1-wbud" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible;pointer-events:none"><defs><radialGradient id="s1-wg" cx="0.38" cy="0.32" r="0.75"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.6" stop-color="#EEEEEE"/><stop offset="1" stop-color="#B9B9B9"/></radialGradient></defs><g transform="translate(306 1021) rotate(-35) scale(0.42)"><rect x="-3.8" y="2" width="7.6" height="30" rx="3.8" fill="url(#s1-wg)" stroke="#2B1A12" stroke-width="1.4" vector-effect="non-scaling-stroke"/><ellipse cx="0" cy="0" rx="10" ry="9" fill="url(#s1-wg)" stroke="#2B1A12" stroke-width="1.4" vector-effect="non-scaling-stroke"/><ellipse cx="-3" cy="-3" rx="3.2" ry="2.2" fill="#FFFFFF" opacity="0.9"/></g></svg>
 </div></div>
 <div class="shot" id="s1-c" style="opacity:0"><div class="kb" id="s1-ctw"><div class="kb" id="s1-ckb"><img class="panel" src="assets/img/v8/s1a-twirl.png" alt="" />
-  <div id="s1-sway" style="position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:680px 900px;-webkit-mask-image:linear-gradient(180deg, transparent 0px, transparent 880px, #000 1000px, #000 1920px), linear-gradient(90deg, transparent 0px, transparent 215px, #000 260px, #000 1040px, transparent 1080px);-webkit-mask-composite:source-in;mask-image:linear-gradient(180deg, transparent 0px, transparent 880px, #000 1000px, #000 1920px), linear-gradient(90deg, transparent 0px, transparent 215px, #000 260px, #000 1040px, transparent 1080px);mask-composite:intersect"><img src="assets/img/v8/s1a-twirl.png" alt="" style="position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover;display:block" /></div>
   <img class="mouth" id="s1-twm0" src="assets/img/mouths/s1a-twirl/mouth0.png" style="left:405.0px;top:246.8px;width:300.0px;height:300.0px;opacity:1" alt="" /><img class="mouth" id="s1-twm1" src="assets/img/mouths/s1a-twirl/mouth1.png" style="left:405.0px;top:246.8px;width:300.0px;height:300.0px;opacity:0" alt="" /><img class="mouth" id="s1-twm2" src="assets/img/mouths/s1a-twirl/mouth2.png" style="left:405.0px;top:246.8px;width:300.0px;height:300.0px;opacity:0" alt="" /><img class="mouth" id="s1-twm3" src="assets/img/mouths/s1a-twirl/mouth3.png" style="left:405.0px;top:246.8px;width:300.0px;height:300.0px;opacity:0" alt="" /></div></div></div>
 <div class="shot" id="s1-d" style="opacity:0"><div class="kb" id="s1-dkb"><img class="panel" src="assets/img/v8/s1a-beta.png" alt="" />
   <img class="mouth" id="s1-bem0" src="assets/img/mouths/s1a-beta/mouth0.png" style="left:142.5px;top:675.8px;width:345.0px;height:345.0px;opacity:1" alt="" /><img class="mouth" id="s1-bem1" src="assets/img/mouths/s1a-beta/mouth1.png" style="left:142.5px;top:675.8px;width:345.0px;height:345.0px;opacity:0" alt="" /><img class="mouth" id="s1-bem2" src="assets/img/mouths/s1a-beta/mouth2.png" style="left:142.5px;top:675.8px;width:345.0px;height:345.0px;opacity:0" alt="" /><img class="mouth" id="s1-bem3" src="assets/img/mouths/s1a-beta/mouth3.png" style="left:142.5px;top:675.8px;width:345.0px;height:345.0px;opacity:0" alt="" />
@@ -72,29 +70,14 @@ window.__timelines = window.__timelines || {};
   // round 4: steady linear push (no settle at the end) plus a 22 px drift right toward him, so it never sits still
   set0(P("bkb"), { scale: 1.0, x: 0, y: 0 });
   tl.to(P("bkb"), { scale: 1.10, x: 22, y: -10, duration: 3.4, ease: "none" }, 2.6);
-  // thumb taps: a soft-masked copy of the panel around his thumb dips 2 px in a scrolling rhythm
-  const TAP = [0, 0.18, 0.31, 0.52, 0.66, 0.79, 1.05, 1.2, 1.33, 1.6, 1.74, 1.87, 2.12, 2.26, 2.5, 2.63, 2.76, 3.02, 3.15];
-  set0(P("thumb"), { y: 0 });
-  TAP.forEach((t) => { tl.set(P("thumb"), { y: 2.2 }, 2.6 + t); tl.set(P("thumb"), { y: 0 }, 2.6 + t + 0.07); });
+  // (no thumb taps: a moving cut-out of the still shook the room; the phone glow flicker carries "he is scrolling")
   const GLOW = [0.45, 0.62, 0.38, 0.55, 0.70, 0.42, 0.33, 0.58, 0.66, 0.40, 0.52, 0.30, 0.61, 0.48, 0.68, 0.36, 0.57];
   set0(P("glow"), { opacity: 0 });
   GLOW.forEach((o, k) => tl.set(P("glow"), { opacity: o }, 2.6 + k * 0.2));
-  // 3 twirl (round 5 art: grid G, she looks left and down at him on the sofa). The outer wrapper turns about her
-  // feet (680, 1650): a clear little twirl in the first 0.6 s (1.7 deg clockwise, 0.7 back, settle). The inner .kb
-  // scales about her face (700, 420) so the head is not cropped: 1.08 during the twirl (no edge shows, checked
-  // numerically, 5 px margin at the extreme), then a slow push to 1.10 on her face. The skirt and pallu still sway.
-  gsap.set(P("ctw"), { transformOrigin: "680px 1650px" }); set0(P("ctw"), { rotation: 0 });
-  tl.to(P("ctw"), { rotation: 1.7, duration: 0.24, ease: "power2.out" }, 6.0);
-  tl.to(P("ctw"), { rotation: -0.7, duration: 0.2, ease: "sine.inOut" }, 6.24);
-  tl.to(P("ctw"), { rotation: 0, duration: 0.16, ease: "sine.out" }, 6.44);
+  // 3 she looks left and down at him on the sofa (round 5 art: grid G). No rotation at all (a whole-panel turn swung the top of the room; creator note 2026-10-02):
+  // only the push on her face (about 700, 420), 1.08 to 1.10, running from the cut so it never sits still.
   gsap.set(P("ckb"), { transformOrigin: "700px 420px" }); set0(P("ckb"), { scale: 1.08 });
-  tl.to(P("ckb"), { scale: 1.10, duration: 3.2, ease: "sine.inOut" }, 6.6);
-  set0(P("sway"), { skewX: 0 });
-  tl.to(P("sway"), { skewX: 1.2, duration: 0.3, ease: "sine.out" }, 6.0);
-  tl.to(P("sway"), { skewX: -0.8, duration: 0.6, ease: "sine.inOut" }, 6.3);
-  tl.to(P("sway"), { skewX: 0.5, duration: 1.1, ease: "sine.inOut" }, 6.9);
-  tl.to(P("sway"), { skewX: -0.4, duration: 1.1, ease: "sine.inOut" }, 8.0);
-  tl.to(P("sway"), { skewX: 0, duration: 0.7, ease: "sine.inOut" }, 9.1);
+  tl.to(P("ckb"), { scale: 1.10, duration: 3.8, ease: "sine.inOut" }, 6.0);
   lipflap(tl, mids("tw"), ST.tw, 6.0);
   // 4 Beta on the sofa: barely moves (bored)
   gsap.set(P("dkb"), { transformOrigin: "320px 860px" }); set0(P("dkb"), { scale: 1.0 });

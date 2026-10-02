@@ -23,3 +23,68 @@ scripts/upscale_art.sh $A/p??.png $A/loc-*.png
 
 Notes from the contact sheet: p19 (crooked fold) already shows the pink paper on the front; p25's tiny scribble is
 covered by an overlay; p02 and p05 faces are small for lip flap (see mouths/).
+
+## v8 S3 and S4 (2026-10-02, art chat above, sheets re-uploaded with each grid)
+
+Prompts: storyboard.md style wrapper (LATE MORNING; Beta with a white wireless earbud, no cable), panel lines
+per the S3/S4 plan. Panels picked across grids; superseded panels deleted.
+
+| Grid | Panels kept | Notes |
+|---|---|---|
+| `v8-gridH.png` | H3 `s3h-hands` | H1, H2 too big (80 % of frame); H4 had him with the phone at his ear |
+| `v8-gridH2.png` | H2-1 `s3h-give` (talking), H2-2 `s3h-wave` (talking) | pulled back to about half the frame |
+| `v8-gridI.png` | I1 `s4i-photo` (copied to `brand/characters/beta-class2-photo.png`) | I2 phone at ear, I3 too big, I4 light too flat: redone in grid J. Photo is for S6 and part 2 only (not shown in S4) |
+| `v8-gridJ.png` | J1 `s4i-ots`, J2 `s4i-look`, J3 `s4i-pillow`, J4 `s3h-hurt` | fix grid: phone low, earbud visible, her smaller, orange late-afternoon light, wilted gajra |
+
+Mouths (`mouths/<panel>/`, face box x y size on the 1440 hd panel; mouth centre in face.png px):
+s3h-give 270 880 330, mouth 260 218 (happy smile); s3h-wave 945 845 290, mouth 182 175 (mouth0 is a CLOSED
+smile, while the art has a toothy grin: keep a mouth overlay on at all times in that shot).
+
+```bash
+$py scripts/crop_grid.py $A/v8-gridH.png $A s3h-give0 s3h-wave0 s3h-hands s3h-hurt0   # keep s3h-hands only
+$py scripts/crop_grid.py $A/v8-gridH2.png $A s3h-give s3h-wave s3h-hands2 s3h-hurt2   # keep give, wave
+$py scripts/crop_grid.py $A/v8-gridI.png $A s4i-photo s4i-ots0 s4i-look0 s4i-pillow0  # keep s4i-photo
+$py scripts/crop_grid.py $A/v8-gridJ.png $A s4i-ots s4i-look s4i-pillow s3h-hurt
+scripts/upscale_art.sh $A/s3h-*.png $A/s4i-*.png
+```
+
+## v8 S5 and S6 (2026-10-02)
+
+Chats: grids K and L and the game image in the old art chat above; from grid M on (S5 kitchen, S6, s3h-busy, mouth
+grids) a NEW art chat, the chat for S5 onward: https://chatgpt.com/c/6abfa151-7884-83e8-b06c-b8c0af17f39c (old chat
+got too long). Its first message uploaded the five sheets (mummy-beta, mummy-saree, home-location, home-night, kitchen)
+plus `s5r-door.png` for her S5 look, and restated the style wrapper.
+
+Looks fixed for S5 (copy these words into any later prompt):
+- Mummy, evening: pale mint-green cotton saree with a thin maroon border, plain, no buttis, pallu over the left
+  shoulder, matching mint blouse, a few thin glass bangles, small gold stud earrings, red bindi, neat low bun, no gajra.
+- Beta in his room: navy t-shirt, grey track pants, black over-ear headphones HALF ON (left cup on his left ear, right
+  cup pushed back off his right ear, right ear bare), no microphone. S7 should keep this (he slides them off).
+- His room: bed with a plain blue sheet on the left under a window (dusk sky), open door to the lit hall in the back
+  wall, wooden desk on the right with one PC monitor (blank pale blue screen), desk lamp, pen cup, two posters with
+  abstract shapes, patterned rug.
+- S6: pale lavender cotton nightie, long soft braid over one shoulder, bangles, studs; her bedroom from home-night-sheet.
+
+| Grid | Panels kept | Notes |
+|---|---|---|
+| `v8-gridK.png` | none | Mummy stood in his doorway during the scold, he was too big, headphones fully on |
+| `v8-gridK2.png` | K1 `s5r-angry` (talking), K2 `s5r-glance` | K3, K4 superseded by grid L |
+| `v8-gridL.png` | L1 `s5r-ots` (big monitor), L2 `s5r-hand`, L3 `s5r-plate`, L4 `s5r-door` (talking) | |
+| `s5-game.png` (1672x941, single) | `s5-game`, `s5-game-hd` (1920x1080, Real-ESRGAN 2x) | our own battle-royale scene, no HUD; builders composite it on the monitor and draw the HUD |
+| `v8-gridM.png` | M1 (replaced by edit), M2 `s5k-spoon`, M3 `s5k-cook` | M1 eyes looked at the window and she was 64 % tall; M4 showed her smiling face big |
+| `s5k-call.png` (single, edit of M1 in two passes) | `s5k-call` (talking) | pulled back to about 42 % height, eyes to the doorway on the left |
+| `s5k-cover.png` (single) | `s5k-cover` | hands only, domed steel cover over the thali (kheer, two kaju katli) |
+| `v8-gridN.png` | N1 `s6a-switch`, N2 `s6a-bed`, N3 `s6a-thumb`, N4 `s6a-dark` | |
+| `s3h-busy.png` (single, edit of s3h-wave) | `s3h-busy` | S3 fix: hand down, eyes on the phone, closed grin; room regenerated, about 5 % larger than s3h-wave |
+
+Screen masks (white = blank screen, feathered) in `screens/<panel>-screen-mask.png` for the his-room panels and
+s6a-thumb: composite the game or the class 2 photo through the mask so heads, the pen cup and her thumb stay in front.
+
+```bash
+$py scripts/crop_grid.py $A/v8-gridK2.png $A s5r-angry s5r-glance s5r-plate0 s5r-door0   # keep angry, glance
+$py scripts/crop_grid.py $A/v8-gridL.png $A s5r-ots s5r-hand s5r-plate s5r-door
+$py scripts/crop_grid.py $A/v8-gridM.png $A s5k-call0 s5k-spoon s5k-cook s5k-cover0      # keep spoon, cook
+$py scripts/crop_grid.py $A/v8-gridN.png $A s6a-switch s6a-bed s6a-thumb s6a-dark
+scripts/upscale_art.sh $A/s5r-*.png $A/s5k-*.png $A/s6a-*.png $A/s3h-busy.png
+~/tools/realesrgan/realesrgan-ncnn-vulkan -i $A/s5-game.png -o /tmp/g.png -m ~/tools/realesrgan/models -n realesr-animevideov3 -s 2   # then resize to 1920x1080: s5-game-hd.png
+```

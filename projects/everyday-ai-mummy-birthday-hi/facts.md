@@ -15,5 +15,5 @@ history; that run, `media/runs/2026-10-01-card.md`, may be used again in part 2.
 | Shops shut at 11 pm (narrator) | "Gyarah baj chuke hain... dukaanein bhi band ho gayi hain." | story claim, consistent with the run's closing times (Bangla Sweet House 10 pm, Odeon 9:30 pm, Kaleva 11 pm); the clock reads 11:05 |
 | Characters | Mummy and Beta (Sourabh in the story), generic cartoon characters (no real likeness) | ChatGPT image, the reel's art chat (media/art/ART-MAP.md) |
 | Voices | Narrator Yatin, Mummy Kahani, Beta Chinku, Ask Maps Riya Rao, Neha Tara (ElevenLabs Eleven v4) | brand/voice/cast.json; takes in media/voice/s1..s8 |
-| Music | "Hand Trolley" and "Heartbreaking", Kevin MacLeod (incompetech.com), CC BY 4.0 | media/music/CREDITS.md |
+| Music | "Touching Moments Two - Higher" and "Sad Trio", Kevin MacLeod (incompetech.com), CC BY 4.0 | media/music/CREDITS.md |
 | Sounds | free SFX (Wikimedia Commons CC0/PD, Kenney CC0, synthesized) | media/sfx/CREDITS.md |

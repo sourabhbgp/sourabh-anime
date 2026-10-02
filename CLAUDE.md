@@ -37,7 +37,8 @@ brand) is not this brand.
 - **Plain spoken Hindi** (and Hinglish stickers) a non-technical viewer follows.
 - Free and open-source tools only. Exceptions (Sourabh's call): the voices are ElevenLabs (Starter
   plan, voices ONLY, never sound effects or music), and the art and AI runs use ChatGPT in his
-  Chrome (his account).
+  Chrome (his account). Music may also be generated with Google Gemini (Lyria) in his Chrome (approved
+  2026-10-02, instrumental only; free CC BY tracks stay the default).
 
 ## Git: one branch per reel
 

@@ -257,7 +257,7 @@ window.__timelines = window.__timelines || {};
 
   // ---- cuts (hard) ----
   const ALL = ["ins", "ots", "talk", "smile", "fs", "glance", "metro"];
-  const CUTS = [["ins", 0], ["talk", 1.95], ["ots", 4.75], ["talk", 7.45], ["ins", 9.40], ["smile", 11.60], ["fs", 13.30], ["glance", 16.85], ["metro", 19.40]];
+  const CUTS = [["ins", 0], ["talk", 1.95], ["ots", 4.75], ["talk", 7.45], ["ins", 9.40], ["smile", 11.60], ["fs", 13.30], ["glance", 16.95], ["metro", 19.45]];
   ALL.forEach((s) => set0(P(s), { opacity: s === "ins" ? 1 : 0 }));
   CUTS.forEach(([s, t]) => { if (t === 0) return; ALL.forEach((o) => tl.set(P(o), { opacity: o === s ? 1 : 0 }, t)); });
 
@@ -279,33 +279,34 @@ window.__timelines = window.__timelines || {};
   lipflap(tl, mids("tk"), ST.t2, 7.45);
   gsap.set(P("smilekb"), { transformOrigin: "560px 640px" }); set0(P("smilekb"), { scale: 1.0 });
   tl.to(P("smilekb"), { scale: 1.035, duration: 1.7, ease: "sine.out" }, 11.60);
-  // 8 the glance (16.85 to 19.40): hold on her smile 0.8 s, then the frame drifts toward him on the sofa; he never looks up
+  // 8 the glance (16.95 to 19.45): hold on her smile 1.5 s (16.95 to 18.45, slow push 1.00 to 1.03), then HARD CUT to the falter
+  // as the frame drifts toward him on the sofa (18.45 to 19.45); he never looks up
   gsap.set(P("glancekb"), { transformOrigin: "820px 650px" }); set0(P("glancekb"), { scale: 1.0, x: 0 });
-  tl.to(P("glancekb"), { scale: 1.03, duration: 0.8, ease: "sine.out" }, 16.85);
-  tl.to(P("glancekb"), { scale: 1.07, x: 40, duration: 1.75, ease: "sine.inOut" }, 17.65);
-  set0(P("cool"), { opacity: 0 }); tl.to(P("cool"), { opacity: 1, duration: 1.6, ease: "sine.inOut" }, 17.65);
+  tl.to(P("glancekb"), { scale: 1.03, duration: 1.5, ease: "sine.out" }, 16.95);
+  tl.to(P("glancekb"), { scale: 1.07, x: 40, duration: 1.0, ease: "sine.inOut" }, 18.45);
+  set0(P("cool"), { opacity: 0 }); tl.to(P("cool"), { opacity: 1, duration: 0.9, ease: "sine.inOut" }, 18.45);
   // the falter: hard cut from the smiling glance to her fading smile as the push begins
-  set0(P("flt"), { opacity: 0 }); tl.set(P("flt"), { opacity: 1 }, 17.55);
-  [[17.5, 0.6], [17.95, 0.7], [18.2, 0.4], [18.6, 0.75], [18.85, 0.35], [19.1, 0.65]].forEach(([t, o]) => tl.to(P("fglow"), { opacity: o, duration: 0.12, ease: "none" }, t));
+  set0(P("flt"), { opacity: 0 }); tl.set(P("flt"), { opacity: 1 }, 18.45);
+  [[18.45, 0.6], [18.7, 0.7], [18.95, 0.4], [19.15, 0.75], [19.35, 0.5]].forEach(([t, o]) => tl.to(P("fglow"), { opacity: o, duration: 0.12, ease: "none" }, t));
   set0(P("fglint"), { opacity: 0, scale: 0.4, transformOrigin: "20px 20px" });
-  [17.95, 18.6, 19.1].forEach((t) => { tl.set(P("fglint"), { opacity: 0.95, scale: 0.4 }, t); tl.to(P("fglint"), { opacity: 0, scale: 1.2, duration: 0.25, ease: "power1.out" }, t); });
+  [18.7, 19.15].forEach((t) => { tl.set(P("fglint"), { opacity: 0.95, scale: 0.4 }, t); tl.to(P("fglint"), { opacity: 0, scale: 1.2, duration: 0.25, ease: "power1.out" }, t); });
   // his phone: screen glow flickers, a thumb-tap glint (fixed times)
   set0(P("pglow"), { opacity: 0.35 });
-  [[16.85, 0.35], [17.25, 0.6], [17.5, 0.3], [17.95, 0.7], [18.2, 0.4], [18.6, 0.75], [18.85, 0.35], [19.1, 0.65]].forEach(([t, o]) => tl.to(P("pglow"), { opacity: o, duration: 0.12, ease: "none" }, t));
+  [[16.95, 0.35], [17.35, 0.6], [17.6, 0.3], [17.95, 0.7], [18.2, 0.4]].forEach(([t, o]) => tl.to(P("pglow"), { opacity: o, duration: 0.12, ease: "none" }, t));
   set0(P("glint"), { opacity: 0, scale: 0.4, transformOrigin: "20px 20px" });
-  [17.95, 18.6, 19.1].forEach((t) => { tl.set(P("glint"), { opacity: 0.95, scale: 0.4 }, t); tl.to(P("glint"), { opacity: 0, scale: 1.2, duration: 0.25, ease: "power1.out" }, t); });
-  // 9 metro (19.40 to 20.96): drift with her, a small floating route card in the clear sky
+  [17.95, 18.3].forEach((t) => { tl.set(P("glint"), { opacity: 0.95, scale: 0.4 }, t); tl.to(P("glint"), { opacity: 0, scale: 1.2, duration: 0.25, ease: "power1.out" }, t); });
+  // 9 metro (19.45 to 20.96): drift with her, a small floating route card in the clear sky
   gsap.set(P("metrokb"), { transformOrigin: "560px 1000px" }); set0(P("metrokb"), { scale: 1.02, x: 0 });
-  tl.to(P("metrokb"), { scale: 1.05, x: -16, duration: 1.56, ease: "none" }, 19.40);
+  tl.to(P("metrokb"), { scale: 1.05, x: -16, duration: 1.51, ease: "none" }, 19.45);
   set0(P("mcard"), { opacity: 0, y: 20 });
-  tl.to(P("mcard"), { opacity: 1, y: 0, duration: 0.25, ease: "power2.out" }, 19.40);
-  tl.to(P("mcard"), { y: -10, duration: 1.2, ease: "sine.inOut" }, 19.75);
+  tl.to(P("mcard"), { opacity: 1, y: 0, duration: 0.25, ease: "power2.out" }, 19.45);
+  tl.to(P("mcard"), { y: -10, duration: 1.2, ease: "sine.inOut" }, 19.76);
   const mr = P("mroute"), ML = mr.getTotalLength(); mr.style.strokeDasharray = ML; set0(mr, { strokeDashoffset: ML });
-  tl.to(mr, { strokeDashoffset: 0, duration: 0.5, ease: "power1.inOut" }, 19.45);
+  tl.to(mr, { strokeDashoffset: 0, duration: 0.5, ease: "power1.inOut" }, 19.50);
   set0(P("mpin"), { opacity: 0, scale: 0.6, transformOrigin: "150px 86px" });
-  tl.to(P("mpin"), { opacity: 1, scale: 1, duration: 0.25, ease: "power2.out" }, 19.70);
+  tl.to(P("mpin"), { opacity: 1, scale: 1, duration: 0.25, ease: "power2.out" }, 19.75);
   set0(P("mchip"), { opacity: 0, y: 10 });
-  tl.to(P("mchip"), { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 19.42);
+  tl.to(P("mchip"), { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 19.47);
 
   // ---- phone screen geometry: screen (x,y) -> frame (x,y), same homography as .scr ----
   const M = [0.95554148, 0.32540484, 256, -0.17129500, 0.87005970, 872, 0.00006043, -0.00002817];
@@ -338,7 +339,7 @@ window.__timelines = window.__timelines || {};
   // reply on the phone: lines reset to grey reply lines
   tl.set([P("sl1"), P("sl2"), P("sl3"), P("sl4")], { background: "#E8B3A6", scaleX: 0 }, 9.40);
   tl.set(P("smic"), { opacity: 0 }, 9.40);
-  [[9.45, 10.4], [10.4, 11.5], [12.2, 13.3], [14.8, 16.8]].forEach(([a, b], i) => tl.to(P("sl" + (i + 1)), { scaleX: 1, duration: b - a, ease: "none" }, a));
+  [[9.45, 10.4], [10.4, 11.6], [12.2, 13.3], [14.8, 16.9]].forEach(([a, b], i) => tl.to(P("sl" + (i + 1)), { scaleX: 1, duration: b - a, ease: "none" }, a));
   // ---- the big card ----
   const lq = P("lq"), lm = P("lm");
   gsap.set(lq, { transformOrigin: "50% 100%" });
@@ -355,7 +356,9 @@ window.__timelines = window.__timelines || {};
     });
   });
   // her words, typed as she says them
-  const QT = [0.85, 1.0, 1.2, 1.5, 3.1, 3.4, 3.8, 4.1, 5.05, 5.4, 5.65, 6.0, 6.2, 6.7, 7.65, 8.1, 8.45, 8.8];
+  // word times = spoken onset (05-janamdin timing.json minus the 0.237 s trimmed lead, phrase onsets from silencedetect on s2/voice.wav) minus 0.1;
+  // q0 to q3 are held back until the card has grown in (it lags her voice, it never leads it)
+  const QT = [0.85, 1.0, 1.2, 1.5, 3.1, 3.54, 3.86, 4.21, 4.89, 5.39, 5.66, 6.13, 6.27, 6.61, 7.56, 8.15, 8.52, 8.83];
   // only "Aaj mera janamdin hai..." is ever seen on this card (the insert cuts away at 1.95), so the card fits that one line
   QT.forEach((t, i) => { if (i > 3) { P("q" + i).style.display = "none"; return; } set0(P("q" + i), { opacity: 0 }); tl.set(P("q" + i), { opacity: 1 }, t); });
   // reply view (9.40)
@@ -366,7 +369,9 @@ window.__timelines = window.__timelines || {};
   tl.set(lq, { top: 300, height: 400, transformOrigin: "50% 45%", scale: 1.06, x: 12 }, 9.40);
   tl.to(lq, { scale: 1.0, x: -8, duration: 2.2, ease: "sine.inOut" }, 9.40);
   tl.set(lq, { scale: 1 }, 11.60);
-  [9.45, 9.95, 10.15, 10.55].forEach((t, i) => { set0(P("r" + i), { opacity: 0, y: 8 }); tl.to(P("r" + i), { opacity: 1, y: 0, duration: 0.2, ease: "power1.out" }, t); });
+  // 06-shubh: scene = raw + 9.245 (beat at 9.41, 0.165 s lead trimmed; checked on silencedetect); onsets from the audio envelope
+  // (Janamdin 9.41, ki 10.11, dheron 10.32, shubhkaamnaayein 10.89), each shown 0.1 s before it is spoken
+  [9.40, 10.01, 10.22, 10.79].forEach((t, i) => { set0(P("r" + i), { opacity: 0, y: 8 }); tl.to(P("r" + i), { opacity: 1, y: 0, duration: 0.2, ease: "power1.out" }, t); });
 
   // 3 over the shoulder (4.75 to 7.45): slow push past her toward him on the sofa; her words keep typing
   gsap.set(P("otskb"), { transformOrigin: "720px 900px" }); set0(P("otskb"), { scale: 1.0, x: 0 });
@@ -385,16 +390,20 @@ window.__timelines = window.__timelines || {};
 
   // 7 full-frame phone screen (13.30 to 16.85): slow push, the map and the whole reply finish before the cut
   gsap.set(P("fskb"), { transformOrigin: "540px 900px" }); set0(P("fskb"), { scale: 1.0, y: 0 });
-  tl.to(P("fskb"), { scale: 1.04, y: -14, duration: 3.55, ease: "sine.inOut" }, 13.30);
+  tl.to(P("fskb"), { scale: 1.04, y: -14, duration: 3.65, ease: "sine.inOut" }, 13.30);
   const fr = P("froute"), FL = fr.getTotalLength(); fr.style.strokeDasharray = FL; set0(fr, { strokeDashoffset: FL });
   tl.to(fr, { strokeDashoffset: 0, duration: 1.0, ease: "power1.inOut" }, 13.40);
   set0(P("fB"), { opacity: 0, y: 8 }); tl.to(P("fB"), { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 14.25);
   set0(P("fchip"), { opacity: 0, y: 12 }); tl.to(P("fchip"), { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 13.75);
   set0(P("fpin"), { opacity: 0, scale: 0.6, transformOrigin: "330px 330px" });
-  tl.to(P("fpin"), { opacity: 1, scale: 1, duration: 0.3, ease: "power2.out" }, 15.45);
-  set0(P("fG"), { opacity: 0, x: -10 }); tl.to(P("fG"), { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 15.6);
-  [13.32, 13.42, 13.52, 13.62, 13.75].forEach((t, i) => { set0(P("fa" + i), { opacity: 0 }); tl.set(P("fa" + i), { opacity: 1 }, t); });
-  [14.85, 15.05, 15.25, 15.45, 15.62, 15.85, 16.02, 16.12, 16.20, 16.28, 16.36].forEach((t, i) => { set0(P("fb" + i), { opacity: 0 }); tl.set(P("fb" + i), { opacity: 1 }, t); });
+  tl.to(P("fpin"), { opacity: 1, scale: 1, duration: 0.3, ease: "power2.out" }, 15.70);
+  set0(P("fG"), { opacity: 0, x: -10 }); tl.to(P("fG"), { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 15.72);
+  // reply words on spoken onsets minus 0.1 (Paidal 12.23, lagbhag 12.62, ikkees 13.21 are spoken before this shot, so they are up at its first frames;
+  // minute 13.58, lagenge 13.88, Aapke 14.81, raaste 15.05, mein 15.56, Gole 15.80, Market 16.15, padega 16.54).
+  // "jahan mithai ki dukaanein hain" is spoken 17.21 to 18.76, under the glance shot, so it is never shown here (fb6 to fb10 hidden).
+  [13.30, 13.32, 13.34, 13.48, 13.78].forEach((t, i) => { set0(P("fa" + i), { opacity: 0 }); tl.set(P("fa" + i), { opacity: 1 }, t); });
+  [14.71, 14.95, 15.46, 15.70, 16.05, 16.44].forEach((t, i) => { set0(P("fb" + i), { opacity: 0 }); tl.set(P("fb" + i), { opacity: 1 }, t); });
+  [6, 7, 8, 9, 10].forEach((i) => { P("fb" + i).style.display = "none"; });
 
   // ---- sticker (soft, one) ----
   set0(P("stk"), { opacity: 0, y: 14 });

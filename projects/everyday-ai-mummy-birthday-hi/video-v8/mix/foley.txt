@@ -1,0 +1,24 @@
+# Foley cues at REEL time (seconds). Paths relative to the project root.
+# columns: time  file  gain(linear)  [src_start  src_dur]   (src_dur makes a short trimmed cue with 0.08 s in / 0.12 s out fades)
+# Scene builders: add your lines under your scene header, then run video-v8/mix/mix.sh and video-v8/mix/slice.sh <n>.
+# --- S1 (0 to 19.17)
+6.30   media/sfx/saree-swish.mp3  0.45
+3.10   media/sfx/game-blips.mp3   0.12  2  0.5
+4.50   media/sfx/game-blips.mp3   0.12  5  0.5
+9.85   media/sfx/game-blips.mp3   0.12  8  0.5
+11.00  media/sfx/game-blips.mp3   0.12  11 0.5
+# --- S2 (19.17 to 40.13): S2-local times + 19.17
+19.34  media/sfx/make/kenney/kenney_interface-sounds/Audio/click_003.ogg  0.22
+19.84  media/sfx/make/kenney/kenney_interface-sounds/Audio/click_003.ogg  0.22
+36.15  media/sfx/make/kenney/kenney_rpg-audio/Audio/cloth1.ogg            0.35
+36.30  media/sfx/earring-tink.mp3                                         0.18
+38.67  media/sfx/make/kenney/kenney_impact-sounds/Audio/footstep_concrete_000.ogg 0.30
+39.12  media/sfx/make/kenney/kenney_impact-sounds/Audio/footstep_concrete_001.ogg 0.30
+39.57  media/sfx/make/kenney/kenney_impact-sounds/Audio/footstep_concrete_002.ogg 0.30
+# --- S3 to S8: add cues here
+# --- S3 (40.13 to 49.0): S3-local times + 40.13. Soft front door as she comes in, cloth as she bends, the box set on the table (7.30)
+40.15  media/sfx/door-close-soft.mp3                                      0.25
+47.25  media/sfx/make/kenney/kenney_rpg-audio/Audio/cloth2.ogg            0.30
+47.43  media/sfx/make/kenney/kenney_impact-sounds/Audio/impactWood_light_002.ogg 0.12
+# --- S4 (49.0 to 61.0, LONG 12 s version): silent. One quiet screen-off click at S4-local 6.9 (no buzz, no dings)
+55.90  media/sfx/make/kenney/kenney_interface-sounds/Audio/click_003.ogg  0.20

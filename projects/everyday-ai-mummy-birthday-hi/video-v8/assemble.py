@@ -24,8 +24,8 @@ seq = [
  ('S2', beat('s2/mum1', '05-janamdin')), 0.4,
  (None, beat('s2/riya', '06-shubh')), 2.2,                    # S2 review: let 'her son did not look up' breathe
  ('S3', beat('s3/f1', '07-prasad')), 0.3,
- (None, beat('s3/f1', '08-baad-mein')), 1.0,
- ('S4 silent', None), 6.0,
+ (None, beat('s3/f1', '08-baad-mein')), 1.4,                  # S3 review: her hurt face holds longer
+ ('S4 silent', None), 12.0,                                    # S4 builder: 12 s for a sad pace (smile shot, table hold)
  ('S5', beat('s5/f2', '09-kheer')), 0.05,
  (None, beat('s5/f2', '10-dimaag')), 6.0,
  (None, beat('s5/f2', '11-khaana')), 1.0,

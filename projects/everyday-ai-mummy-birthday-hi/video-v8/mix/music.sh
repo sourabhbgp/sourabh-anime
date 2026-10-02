@@ -1,0 +1,78 @@
+#!/bin/zsh
+# One continuous music bed for the whole of part 1 -> video-v8/mix/music-full.wav (ducked under the voice).
+#   LIGHT (Touching Moments Two - Higher; was hand-trolley.mp3) from reel 0, fades out (qsin) HT_OUT_S..HT_OUT_E;
+#   SAD (from SAD_OFF s into the track) fades in (qsin) from SAD_IN for SAD_FADE s, OVERLAPPING the Hand Trolley fade
+#   (equal-power crossfade, no dead air), and runs on through S5 to S7 under the ducking;
+#   at S8 start crossfades (qsin, XF_D s) into END. If END == SAD no restart happens: the cue just keeps running (END_TRIM dB lift).
+# Levelling (2026-10-02): Sad Trio's own dynamics are uneven (a 3 s silent intro, single piano notes that bloom and decay,
+#   phrase ends near silence). The sad cue goes through LEV (two slow compressors) with a PRE s pre-roll so the leveller has
+#   settled before the cue starts, then is set to SAD_LUFS integrated. Result: short-term loudness within about +-3 dB.
+#   SAD_OFF=35.6 starts on the soft tail of a note under the Hand Trolley fade; its first full note lands on the S4 cut (reel 49.0),
+#   still half faded in (chosen by measuring momentary loudness across the join for offsets 34.5, 35.2, 35.6).
+# Ducking: duck_expr.py on voice-full.wav (GAP dB in gaps, SP dB under speech before S4, SP_SAD after, 0.5 s ramps; pauses of
+#   0.25 to 1.2 s inside speech lift partly to GAP-4 dB with 0.3 s ramps) plus SILENT_UP dB extra in the silent
+# sad scenes S4 and S6 (windows read from assembly.json; the music carries them).
+# Targets (dialogue short-term about -19 LUFS before loudnorm): silent S4/S6 about 6 dB under, gaps about 8 under, speech 15 to 18 under.
+set -e
+cd ${0:A:h}/../..
+M=media/music
+W=video-v8/mix
+LIGHT=${LIGHT:-$M/touching-moments-two.mp3}   # Sourabh 2026-10-02: Touching Moments Two - Higher instead of Hand Trolley
+SAD=${SAD:-$M/sad-trio.mp3}   # Sourabh 2026-10-02: Sad Trio instead of Heartbreaking
+END=${END:-$SAD}
+VOICE=media/voice/part1/voice-full.wav
+# the light cue is levelled to -22.5 LUFS (Hand Trolley's level, which the ducking was tuned on)
+# LIGHT_OFF (2026-10-02): the light cue starts 0.8 s into Touching Moments Two. From 0 its quietest stretch (track 20.8 to 22.8,
+#   -45 to -57 LUFS momentary, a rest between phrases) landed on her 0.57 s laugh pause in S2 (reel 21.8 to 22.37) and the mix
+#   fell to about -57 dB. At 0.8 that pause gets the next phrase (-26 to -30) and S1's silent beat (reel 12 to 14.6) gains too;
+#   the cost is a softer last 0.7 s before the S2 join (offsets 0 to 6 s compared on every voice pause up to reel 46).
+LIGHT_OFF=${LIGHT_OFF:-0.8}
+ffmpeg -y -hide_banner -loglevel error -ss $LIGHT_OFF -i $LIGHT -af "loudnorm=I=-22.5:TP=-2,aresample=48000,afade=t=in:d=0.3" -ac 2 $W/light-lev.wav
+TOTAL=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $VOICE)
+# scene starts from assembly.json: S4 S5 S6 S7 S8
+read S4 S5 S6 S7 S8 <<< $(python3 - <<'PY'
+import json
+a = json.load(open("media/voice/part1/assembly.json"))
+sc = {x["scene"].split()[0]: x["t"] for x in reversed(a) if x["scene"][:1] == "S" and x["scene"][1:2].isdigit()}
+print(*(sc[k] for k in ("S4", "S5", "S6", "S7", "S8")))
+PY
+)
+HT_OUT_E=${HT_OUT_E:-$(python3 -c "print(round($S4+0.5,3))")}; HT_OUT_S=${HT_OUT_S:-$(python3 -c "print(round($HT_OUT_E-3.0,3))")}
+SAD_IN=${SAD_IN:-$(python3 -c "print(round($S4-1.2,3))")}; SAD_FADE=${SAD_FADE:-3}; SAD_OFF=${SAD_OFF:-35.6}
+XF_MID=${XF_MID:-$S8}; XF_D=${XF_D:-3}; END_OFF=${END_OFF:-0}
+GAP=${GAP:--3.5}; SP=${SP:--13.5}; SP_SAD=${SP_SAD:--12}; SILENT_UP=${SILENT_UP:-1}
+HT_G=${HT_G:-2.5}; SAD_LUFS=${SAD_LUFS:--22.5}; END_LUFS=${END_LUFS:--22.5}; END_TRIM=${END_TRIM:-0}
+LEV=${LEV:-acompressor=threshold=-44dB:ratio=5:attack=600:release=3000:makeup=8:knee=8,acompressor=threshold=-26dB:ratio=3:attack=1500:release=5000:knee=6}
+PRE=10
+ST="aformat=sample_rates=48000:channel_layouts=stereo"
+lufs() { ffmpeg -hide_banner -i "$1" -af ebur128 -f null - 2>&1 | grep -A1 "Integrated" | grep "I:" | awk '{print $2}'; }
+# levelled cue: <src> <offset> <out>, PRE s of pre-roll for the leveller, then trimmed off; long enough to reach the reel end
+lev() { local p=$(python3 -c "print(min($PRE,$2))"); local s=$(python3 -c "print($2-$p)"); local d=$(python3 -c "print($TOTAL-$SAD_IN+$p+2)")
+  ffmpeg -y -v error -ss $s -t $d -i $1 -af "$ST,$LEV,atrim=start=$p,asetpts=PTS-STARTPTS" -ar 48000 $3; }
+lev $SAD $SAD_OFF $W/sad-lev.wav
+SAD_G=$(python3 -c "print(round($SAD_LUFS-($(lufs $W/sad-lev.wav)),2))")
+XS=$(python3 -c "print(round($XF_MID-$XF_D/2,3))"); XE=$(python3 -c "print(round($XF_MID+$XF_D/2,3))")
+# light part (to S4) ducks SP under speech; the sad part SP_SAD (the levelled piano is sparser, so it sits a little higher)
+E="if(lt(t,$S4),$(python3 video-v8/duck_expr.py $VOICE $GAP $SP 2>/dev/null),$(python3 video-v8/duck_expr.py $VOICE $GAP $SP_SAD 2>/dev/null))"
+# extra lift in the silent sad scenes S4 and S6, 0.6 s ramps inside each window
+BUMP="max(min(clip((t-$S4)/0.6,0,1),clip(($S5-t)/0.6,0,1)),min(clip((t-$S6)/0.6,0,1),clip(($S7-t)/0.6,0,1)))"
+EF="($E)*pow(10,($SILENT_UP*($BUMP))/20)"
+SD=$(python3 -c "print(int($SAD_IN*1000))")
+HT="[0:a]$ST,atrim=0:$HT_OUT_E,asetpts=PTS-STARTPTS,volume=${HT_G}dB,afade=t=out:st=$HT_OUT_S:d=$(python3 -c "print($HT_OUT_E-$HT_OUT_S)"):curve=qsin[ht]"
+if [[ "$END" == "$SAD" ]]; then
+  GRAPH="$HT;[1:a]$ST,volume=${SAD_G}dB,afade=t=in:st=0:d=${SAD_FADE}:curve=qsin,adelay=$SD|$SD,volume='pow(10,(${END_TRIM}*clip((t-$XS)/$XF_D,0,1))/20)':eval=frame[sad];[ht][sad]amix=inputs=2:normalize=0:duration=longest"
+  IN=(-i $W/light-lev.wav -i $W/sad-lev.wav)
+  echo "levels: SAD $SAD_LUFS LUFS (gain ${SAD_G} dB on the levelled cue), lift ${END_TRIM} dB from $XS"
+else
+  lev $END $END_OFF $W/end-lev.wav
+  END_G=$(python3 -c "print(round($END_LUFS-($(lufs $W/end-lev.wav)),2))")
+  ED=$(python3 -c "print(int($XS*1000))")
+  GRAPH="$HT;[1:a]$ST,volume=${SAD_G}dB,afade=t=in:st=0:d=${SAD_FADE}:curve=qsin,atrim=0:$(python3 -c "print($XE-$SAD_IN)"),afade=t=out:st=$(python3 -c "print($XS-$SAD_IN)"):d=${XF_D}:curve=qsin,adelay=$SD|$SD[sad];
+[2:a]$ST,volume=${END_G}dB,afade=t=in:st=0:d=${XF_D}:curve=qsin,adelay=$ED|$ED[end];
+[ht][sad][end]amix=inputs=3:normalize=0:duration=longest"
+  IN=(-i $W/light-lev.wav -i $W/sad-lev.wav -i $W/end-lev.wav)
+  echo "levels: SAD $SAD_LUFS LUFS (gain ${SAD_G} dB), END $END_LUFS LUFS (gain ${END_G} dB)"
+fi
+ffmpeg -y -v error ${IN[@]} -filter_complex "$GRAPH,volume='$EF':eval=frame,apad,atrim=0:${TOTAL}[o]" -map "[o]" -ar 48000 $W/music-full.wav
+rm -f $W/sad-lev.wav $W/end-lev.wav
+echo "music-full.wav $(ffprobe -v error -show_entries format=duration -of csv=p=0 $W/music-full.wav) s; HT out $HT_OUT_S-$HT_OUT_E, SAD (from ${SAD_OFF} s) in $SAD_IN-$(python3 -c "print($SAD_IN+$SAD_FADE)"), silent lift S4 $S4-$S5 and S6 $S6-$S7, S8 $XS-$XE"

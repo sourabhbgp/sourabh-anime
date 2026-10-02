@@ -15,9 +15,17 @@ branch `reel/04-mummy-birthday`, NOT merged to main). **Read this first.**
 - **Part 1 audio APPROVED** (114 s): `media/voice/part1/part1-full.mp3`, beat map `assembly.json`; per-scene takes in
   `media/voice/s1..s8/`. New cast: ASKMAPS (Riya Rao), NEHA (Tara, his real sister, name approved on screen). Narrator calm,
   own take at STABILITY=0.5.
-- **Next: video, scene by scene** (Sourabh approves each scene before the next): S1 first. Sad scenes (S4 to S7) follow the
-  research: no stickers, pops or comic sounds; one sad piano cue; long holds; small in frame. Old v5 art and scenes are
-  mostly night and saree; reuse only what fits.
+- **Video (v8), built by agents** (`projects/everyday-ai-mummy-birthday-hi/video-v8/SCENE-BRIEF.md` is the builders'
+  brief; one builder per scene, a fresh reviewer scores, Sourabh sees only 8.5+). Status 2026-10-02 evening:
+  S1 and S2 FINAL (locked by Sourabh); S3 and S4 passed review (8.6, 8.7), shown as `out/v8-s1-s4.mp4`, awaiting
+  his word; S5 and S6 art in progress (fresh ChatGPT art chat per batch, link in `media/art/ART-MAP.md`); S7, S8 next.
+  Timing source of truth: `video-v8/assemble.py` (only gaps editable) -> `media/voice/part1/assembly.json` (126.09 s).
+  Audio: ONE reel-wide mix in `video-v8/mix/` (music.sh: Hand Trolley light, Sad Trio levelled, overlapping
+  crossfades; duck_expr.py ducking; foley.txt; mix.sh; slice.sh). Scenes: `video/compositions/s1..s4.html`, renders
+  in `video-v8/s<n>/render/`. Join: trim S1 to 575 and S3 to 266 frames, one continuous mix underneath.
+  Open (Sourabh): replace "Hand Trolley" with something slow and wistful (storyboard.md, Open items); his game must
+  read as BGMI/PUBG (our own art plus HTML HUD on his monitor). Backup music research: `docs/research/sad-music-backup.md`;
+  Gemini Lyria allowed but shelved.
 
 **Three reels posted on @sourabh.anime, two on YouTube @thesourabhanime.** Reel three ("Kuch bhi ki
 saza", 80 s) is the new standard: only the characters the story needs (Mummy, Beta, narrator), emotion
