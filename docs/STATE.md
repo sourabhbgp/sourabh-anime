@@ -1,7 +1,7 @@
 # State
 
-Updated 2026-10-02 (session twelve: reel four part 1 rebuilt; script and audio approved, video next;
-branch `reel/04-mummy-birthday`, NOT merged to main). **Read this first.**
+Updated 2026-10-02 night (end of session twelve: reel four part 1 v8 finished, LIVE on YouTube, Instagram ready but not
+posted; branch `reel/04-mummy-birthday`, NOT merged to main). Start at "Next session" below. **Read this first.**
 
 ## Reel four, where it stands (branch `reel/04-mummy-birthday`)
 
@@ -72,16 +72,31 @@ held for long. Everything learned is in the `reel` skill (version three) and
 3. Reel one and reel three share a plot: archive reel one? (His call; suggested once.)
 4. The YouTube publish flow needs work; he will explain what to change.
 
-## Next session
+## Next session (written 2026-10-02 night, end of session twelve; branch `reel/04-mummy-birthday`, NOT merged)
 
-0. **Reel four part 1:** video scene by scene from S1 (branch `reel/04-mummy-birthday`; do not merge).
-1. **Analytics:** first reading done 2026-10-01 in `docs/analytics.md` (reel three: 58k views,
-   2,016 shares). Read it before picking reel four; ask Sourabh for watch time and skip rate (app
-   only) and add a 7-day reading. Sourabh's read of why reel three worked: the rule-maker (Mummy)
-   gets caught by her own rule at the end, it is funny, and it happens in every Indian home.
-2. **Reel four:** pick from `docs/ideas.md` (fake news busting, or another family argument). New
-   branch `reel/04-<slug>`, follow the `reel` skill from step 0.
-3. **YouTube flow:** take his notes and rework step 13 of the reel skill.
-4. **DMs:** first fan DM (a small creator asking which apps we use) answered 2026-10-01. Rules: show
-   Sourabh the reply first, never follow anyone, fans and creators go to General (phone app only).
-5. Unconfirmed: the Instagram safe-zone numbers are research numbers; confirm once on his phone.
+0. **Reel four part 1 is LIVE on YouTube** (youtube.com/shorts/tUDuV2YWA8k, comment pinned). **Instagram is NOT posted yet.**
+   Everything for it is ready locally: `out/final-instagram.mp4` (133.6 s, approved), `cover/cover.png` (poster: him on
+   the sofa on top, her in the dark room below, "Mummy ka Birthday" / "Sabko yaad tha... bete ko nahi." / Part 1, bold
+   Baloo 2), `publish.md` (caption, music credit last line).
+1. **First: the hook.** Sourabh: "we missed a strong hook in the first 3 seconds." Plan (in `docs/analytics.md`):
+   build an Instagram-only opening with a 2 to 3 s flash-forward of the S6 moment (her sad face in the dark, the class
+   2 "Happy Birthday Mummy" photo on her phone) plus the cover line, then cut to the morning; YouTube keeps the
+   calendar opening; compare 3 s hold / swipe-away after 1 to 2 days. Ask him first, then build via agents (builder +
+   fresh reviewer, 8.5+), render a new Instagram master (never overwrite `final-instagram.mp4`: new file), stage the post
+   at his time and stop at Share.
+2. **Read the numbers** of the YouTube Short after 1 to 2 days (stayed-to-watch, average % viewed) into `docs/analytics.md`.
+3. **Part 2** (script exists from v5 in `projects/everyday-ai-mummy-birthday-2-hi/`, needs a rethink to match part 1 v8:
+   he finds the class 2 card his mother kept in the cupboard and recreates the photo; the card from her saved things;
+   the payoff warm music). Same agent pipeline.
+4. After Instagram is posted and learnings are written: merge the branch to main (fast-forward), only when Sourabh says.
+5. Open: where to store heavy media (art, audio, renders) since GitHub is code only; it is local only, not backed up.
+   Older items: DMs rules (show reply first), the Instagram safe-zone numbers unconfirmed on his phone.
+
+### How part 1 v8 was built (reuse for part 2)
+- Agents do the work (`video-v8/SCENE-BRIEF.md` is the builder brief): art agent (Chrome, fresh ChatGPT chat per batch,
+  time cap, 2 to 3 tries per image), a builder per scene (no Chrome), a fresh reviewer per scene (show Sourabh only 8.5+),
+  Sonnet for mechanical steps. Scene timing source: `video-v8/assemble.py` (edit gaps only) -> assembly.json.
+- One reel-wide mix (`video-v8/mix/`: music.sh light "Touching Moments Two - Higher" crossfading into "Sad Trio";
+  duck_expr.py; light_fill.py; foley.txt; mix.sh; slice.sh; always take the `.lock`). Final join lays one continuous
+  mix-full.wav under the trimmed scene videos (HyperFrames changes per-scene audio levels).
+- YouTube variant in `video-v8/yt/` (subscribe line, s8-yt.html) -> `out/final-youtube.mp4`.

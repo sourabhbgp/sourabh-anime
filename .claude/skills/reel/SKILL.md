@@ -245,3 +245,20 @@ The title must read as natural Hindi on its own: no half-phrases.
   scene agents to check word times against the beat wav's loudness before timing a sticker.
 - Cover: build it as HTML (`cover/cover.html`, Baloo 2 from `video/assets/fonts`) and render with
   headless Chrome (`--headless=new --window-size=1080,1920 --screenshot`), so it can be edited.
+
+## Reel four lessons (2026-10-02, part 1 v8; v5 had scored 2/10)
+
+- **Emotional reels need two modes.** LIGHT (quick cuts, soft stickers) and SAD (shots 2 to 4 s, one or two long holds,
+  no stickers, pops, bouncy easing or comic sounds, cooler grade, real quiet sounds only). Research:
+  `docs/research/sad-emotion-visuals.md`, `sad-emotion-sound.md`, `emotional-shorts-pacing.md`; post-mortem in the
+  reel's `POSTMORTEM.md`. No tears: sadness in the face only. The voice track needs real pauses for the holds.
+- **Music:** ONE reel-wide mix, slow equal-power crossfades (never a hard stop), ducked 15 to 18 dB under speech and
+  rising to about 8 dB under in gaps; never a looped room tone (reads as a machine). Pick tracks by ear with him on a
+  listening page with previews over the real voice.
+- **Never warp part of a still** (hand waves, sways, bobs shake the room); swap drawn poses or use whole-panel moves.
+  Gestures only on the speaker's own line; continuity of props and outfits across scenes.
+- **Agents do the work**, with a written builder brief and a fresh reviewer per scene and for the full reel; show him
+  only 8.5+. One Chrome user at a time; fresh ChatGPT chat per batch; time caps on art retries.
+- **Covers are posters:** an image that tells the conflict, the title plus one short curiosity hook, bold readable
+  font (audience mostly women 24 to 40), never cursive.
+- **Hook:** the first 3 s must carry the strongest image or question (part 1 opened on a calendar; he flagged it).
