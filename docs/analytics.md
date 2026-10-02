@@ -90,3 +90,13 @@ Added 2026-10-01.
 | 2026-09-29 | Reel two posted (AC 16, Papa, Mummy, Beta) |
 | 2026-09-30 | Reel three posted (fridge remake "Kuch bhi ki saza", lip flap) |
 | 2026-10-01 | Reading 1 taken from Instagram web insights for all three reels; learnings 1 to 7 written, with Sourabh's read of why reel three went viral; this document started |
+
+## 2026-10-02: reel four part 1, hook question (to read on 2026-10-04)
+
+- Sourabh's feedback right after the YouTube publish: "we do not have a strong hook; in the first three seconds we
+  did not put something important; if people give it time they will like it."
+- Opening as published on YouTube (shorts/tUDuV2YWA8k): wall calendar with a drawn heart, calm narrator context line.
+  The strongest image (her in the dark with his class 2 photo) comes only at 1:22.
+- Proposed test: Instagram version opens with a 2 to 3 s flash-forward of that S6 moment plus the cover line, YouTube
+  keeps the calendar opening. Read: YouTube "stayed to watch" vs "swiped away", average % viewed; Instagram skip
+  rate and 3 s hold. No conclusion from one pair; log it.
