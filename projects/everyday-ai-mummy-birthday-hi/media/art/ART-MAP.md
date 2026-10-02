@@ -140,3 +140,17 @@ Vibes, OFL, in `video/assets/fonts/`).
 ```bash
 scripts/upscale_art.sh $A/cover-poster.png
 ```
+
+## Cover poster 2 (2026-10-02, replaces cover-poster in cover/cover.html)
+
+Sourabh's top/bottom idea. Fresh chat https://chatgpt.com/c/6abfdc9e-8e3c-83ee-bbc9-667097b6a19d, uploaded
+`brand/characters/mummy-beta-sheet.png`, `home-location-sheet.png`, `home-night-sheet.png`, `s1a-wide.png`,
+`s6a-bed-sad.png`. One attempt (of 3 allowed), kept: `cover-poster2.png` (941x1672, single image, no text): TOP the
+hall in the evening, Sourabh sprawled on the olive sofa, black over-ear headphones, phone up, blue glow, happy;
+a dark seam at about 45 to 55 % height (title band); BOTTOM her dark room, light off, Mummy in bed in the lavender
+nightie and braid, amber phone glow, very sad, no tears. Used by `cover/cover.html` (Cinzel, Great Vibes, Playfair
+800 italic for the hook "Sabko yaad tha... bete ko nahi.").
+
+```bash
+scripts/upscale_art.sh $A/cover-poster2.png
+```

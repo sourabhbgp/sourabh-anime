@@ -83,7 +83,7 @@ S7_DIP=${S7_DIP:-5}
 S7DIP="pow(10,-($S7_DIP*min(clip((t-$S7F)/1,0,1),clip(($S8+1-t)/1,0,1)))/20)"
 EF="($E)*pow(10,($SILENT_UP*($BUMP))/20)*$HOLE*$DIP*$S7DIP"
 SD=$(python3 -c "print(int($SAD_IN*1000))")
-HT="[0:a]$ST,atrim=0:$HT_OUT_E,asetpts=PTS-STARTPTS,volume=${HT_G}dB,afade=t=out:st=$HT_OUT_S:d=$(python3 -c "print($HT_OUT_E-$HT_OUT_S)"):curve=qsin[ht]"
+HT="[0:a]$ST,atrim=0:$HT_OUT_E,asetpts=PTS-STARTPTS,volume=${HT_G}dB,afade=t=out:st=$HT_OUT_S:d=$(python3 -c "print($HT_OUT_E-$HT_OUT_S)"):curve=qsin,apad=whole_dur=${TOTAL}[ht]"   # apad: amix dropped the sad cue at random when [ht] ended early (found 2026-10-02)
 if [[ "$END" == "$SAD" ]]; then
   GRAPH="$HT;[1:a]$ST,volume=${SAD_G}dB,afade=t=in:st=0:d=${SAD_FADE}:curve=qsin,adelay=$SD|$SD,volume='pow(10,(${END_TRIM}*clip((t-$XS)/$XF_D,0,1))/20)':eval=frame[sad];[ht][sad]amix=inputs=2:normalize=0:duration=longest"
   IN=(-i $W/light-lev.wav -i $W/sad-lev.wav)
