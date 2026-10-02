@@ -1,10 +1,10 @@
 # Publish: Mummy ka birthday, part 1 (Hindi, reel four)
 
-Posting is Sourabh's action. Upload `out/final.mp4` (after the final render), cover `cover/cover.png`
-(source `cover/cover.html`, rendered with headless Chromium at 1080x1920). Cover: art `s6a-bed-sad-hd.png`
-(Mummy in bed at night, phone light on her face, room visible); title "Mummy ka birthday / yaad rehta
-hai?"; sub "Phone ne wish kiya, bete ne nahi."; small "Part 1" mark bottom left. No line reused from
-earlier covers. Caption rules: `docs/research/captions.md`.
+Posting is Sourabh's action. Upload `out/final-instagram-b.mp4` (version B, approved 2026-10-03: the ear fix and the
+short Ask Maps scene; see `video-v9b/PLAN.md`), cover `cover/cover.png`
+(source `cover/cover.html`, rendered with headless Chromium at 1080x1920). Cover: a poster, him on the sofa on top,
+her in the dark room below; title "Mummy ka birthday", sub "Sabko yaad tha... bete ko nahi." (still true in version B:
+the family wishes her in S4), "Part 1" mark. No line reused from earlier covers. Caption rules: `docs/research/captions.md`.
 
 ## Caption (copy from here)
 

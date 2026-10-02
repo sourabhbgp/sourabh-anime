@@ -154,3 +154,37 @@ nightie and braid, amber phone glow, very sad, no tears. Used by `cover/cover.ht
 ```bash
 scripts/upscale_art.sh $A/cover-poster2.png
 ```
+
+## Version B (2026-10-03)
+
+Art chat (fresh): https://chatgpt.com/c/6ac01028-4b3c-83ee-8c24-fadf7a8f4f7b. Method for every fix: upload a square
+crop of the hd panel (resized to 1024), ask for an edit that changes only the fault, align the edit back onto the
+panel (best fit by mean abs diff), and paste only a feathered ellipse, so everything outside it is pixel-identical to
+the original. Raw edits kept as `*-raw1.png` (`s7a-game-b-raw2.png` for s7a).
+
+| File | From | Notes |
+|---|---|---|
+| `s5r-angry-b.png` (1440x2552) | `s5r-angry` hd | Sourabh: "two ears". Near cup now sits ON his near ear (no skin ear on that side), headband over the head, far cup still pushed back. Upload crop 700,750 size 700; edit (1254 px) fits at scale 1.0, offset 0. Pasted ellipse 812,885 to 1014,1178, blur 10. Mouth area (overlays `mouths/s5r-angry/`, alpha box 1005,1127 to 1139,1217) unchanged (max diff 1), so the lip-flap set still fits. |
+| `s5k-hurt.png` (1440x2557) | `s5k-call` hd | Her face only: smile gone, brows up and drawn together, eyes wide, lips parted, eyes still to the doorway. Upload crop 500,640 size 560; edit fits at 561 px placed 499,643. Pasted face ellipse 712,838 to 874,1004, blur 9. Small white cheek dot at about 822,948 painted out (blurred cheek patch) so nothing reads as a tear. Mouth changed, so the s5k-call mouth set does NOT fit: use it as a still (no lip flap). |
+| `s7a-game-b.png` (1440x2554) | `s7a-game` hd | Same two-ear fault, fixed the same way. Upload crop 650,700 size 700; first edit left the old cup behind the new one (two cups), so a second edit removed it (`s7a-game-b-raw2.png`, kept). Fits at 738 px placed 651,703. Pasted ellipse 745,862 to 968,1165, blur 10. Face outside the ellipse untouched; screen mask still fits (screen area unchanged). |
+| `s5r-ots-b.png` (1440x2552) | `s5r-ots` hd | Back view: skin ear showed beside the cup; now the cup sits on the ear and hides it, right edge of the cup unchanged. Upload crop 250,1000 size 700; edit fits at 704 px placed 249,1001 (lower desk area drifted, so not pasted). Pasted ellipse 515,1270 to 700,1535, blur 10, multiplied by the inverse of the screen mask (dilated 9 px), so the screen area is pixel-identical (max diff 0) and `screens/s5r-ots-screen-mask.png` still fits. |
+
+Zoom check of the other his-room headphone panels (2026-10-03): `s5r-glance` has the same fault (bare near ear with the
+cup behind it) (not used now, left as is); `s5r-ots` (back view, ear beside the cup) is fixed as `s5r-ots-b` above.
+`s7a-freeze`, `s7b-guilt2`: headphones round the neck, fine. `s7b-guilt`: headphones fine, but it has a tear drop and streak
+under his near eye (no-tears rule); it is not used in the current compositions (only s7b-guilt2 is).
+
+### Hook v3 set: s5k-mid-phone, s5k-mid-look, s5k-mid-hurt (2026-10-03)
+
+The panel came from the version B chat above (uploads: `s5k-call.png` + `mummy-saree-sheet.png`). Sourabh then asked for a
+new session, so the look and hurt edits came from a FRESH chat: https://chatgpt.com/c/6ac0214b-9658-83ee-bd4e-4044a87e3516.
+All three are 1440x2556 and pixel-identical outside the face oval (changed box 583,887 to 881,1193).
+
+| File | Notes |
+|---|---|
+| `s5k-mid-phone.png` | Try 1 was full body again, try 2 too close; try 3 (`s5k-mid-phone-raw3.png`) framing kept: head top at about 32 %, frame cut at mid-shins, face about 1.5x s5k-call (hairline to chin 270 px vs 180), doorway frame on the left edge, stove and pot on the right. Sourabh: no one holds a phone screen-out, so an edit of raw3 (`-raw4.png`) turned the phone round: she holds it at chest height, screen toward HER, we see the plain dark back (camera lens, no logo), four fingers wrapped round it, thumb hidden behind. Upscaled with `scripts/upscale_art.sh`. Her eyes then looked past the phone, so a face edit (`s5k-mid-phone-gaze-raw.png`, of hd crop 420,820 size 640) put her eyes down on the phone; pasted at 641 px placed 420,820, ellipse 615,945 to 860,1175, blur 9. No screen mask (dropped: wish cards are an overlay beside her). |
+| `s5k-mid-look.png` | Face only, on s5k-mid-phone: looked up toward the doorway on the left, brows lifted, hopeful closed smile. ChatGPT kept turning the face, so the crop was uploaded MIRRORED with "look right" and the result mirrored back (`s5k-mid-look-raw3.png`). Pasted at 641 px placed 420,820, ellipse 598,900 to 866,1182, blur 8 (a smaller oval left a ghost of the old brow). |
+| `s5k-mid-hurt.png` | Face only, same mirror trick (`s5k-mid-hurt-raw1.png`): brows up and together, eyes wide toward the doorway, lips parted. No tears, no cheek dots. Fit 641 px placed 420,821, same ellipse. No mouth sets made for this set (stills). |
+
+Hook v3 dropped (Sourabh, 2026-10-03): the s5k-mid set above is not used in any cut, and `s5k-mid-hurt2` and
+`s5r-angry-tight` (with its mouth set) were cancelled before any art was saved.

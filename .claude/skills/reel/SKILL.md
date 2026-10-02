@@ -161,6 +161,12 @@ npx hyperframes render --quality high --output ../out/final.mp4
   without Devanagari, state his deliberate choices so they are judged as executed). Picture-only
   fixes go straight to the scene agents; anything that changes his decisions (story, opening,
   audio) goes to him as a short choice with a recommendation.
+- **Anatomy check at full size** (reel four, 2026-10-03: Beta's headphone cup sat behind a bare ear, "two ears", and
+  passed the art agent and four reviews because contact sheets are too small to show it; it went out on YouTube).
+  The art agent and every reviewer crop each character's face and hands at full size: ears, eyes, fingers, phone
+  grip (screen toward the holder, never toward us), headphones, tears. "Headphones half on" prompts drew the near cup
+  behind the ear: ask for the near cup ON the ear. Reviewer scores are necessary, not sufficient: a lenient review
+  gave a hook 8.8 that Sourabh rated 6; I look at the key frames myself before he sees anything.
 - Safe zones: nothing that matters in y < 230, y > 1500, x > 940 between y 900 and 1500, or the
   60 px side margins, including during tilt and shake.
 

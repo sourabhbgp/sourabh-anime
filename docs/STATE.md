@@ -1,7 +1,7 @@
 # State
 
-Updated 2026-10-02 night (end of session twelve: reel four part 1 v8 finished, LIVE on YouTube, Instagram ready but not
-posted; branch `reel/04-mummy-birthday`, NOT merged to main). Start at "Next session" below. **Read this first.**
+Updated 2026-10-03 (session thirteen: reel four part 1 version B made and approved for Instagram, not posted yet;
+branch `reel/04-mummy-birthday`, NOT merged to main). Start at "Next session" below. **Read this first.**
 
 ## Reel four, where it stands (branch `reel/04-mummy-birthday`)
 
@@ -74,16 +74,13 @@ held for long. Everything learned is in the `reel` skill (version three) and
 
 ## Next session (written 2026-10-02 night, end of session twelve; branch `reel/04-mummy-birthday`, NOT merged)
 
-0. **Reel four part 1 is LIVE on YouTube** (youtube.com/shorts/tUDuV2YWA8k, comment pinned). **Instagram is NOT posted yet.**
-   Everything for it is ready locally: `out/final-instagram.mp4` (133.6 s, approved), `cover/cover.png` (poster: him on
-   the sofa on top, her in the dark room below, "Mummy ka Birthday" / "Sabko yaad tha... bete ko nahi." / Part 1, bold
-   Baloo 2), `publish.md` (caption, music credit last line).
-1. **First: the hook.** Sourabh: "we missed a strong hook in the first 3 seconds." Plan (in `docs/analytics.md`):
-   build an Instagram-only opening with a 2 to 3 s flash-forward of the S6 moment (her sad face in the dark, the class
-   2 "Happy Birthday Mummy" photo on her phone) plus the cover line, then cut to the morning; YouTube keeps the
-   calendar opening; compare 3 s hold / swipe-away after 1 to 2 days. Ask him first, then build via agents (builder +
-   fresh reviewer, 8.5+), render a new Instagram master (never overwrite `final-instagram.mp4`: new file), stage the post
-   at his time and stop at Share.
+0. **Post reel four part 1 on Instagram on 2026-10-04** (Sourabh's action; stage it at his time, stop at Share):
+   `projects/everyday-ai-mummy-birthday-hi/out/final-instagram-b.mp4` (version B, 126.9 s, approved 2026-10-03),
+   `cover/cover.png`, `publish.md` (caption, music credit last line). Version B = version A with only the ear fix (his
+   headphone cup sat behind a bare ear: two ears; also in the live YouTube video, left as is) and a short Ask Maps
+   scene (directions only, no birthday wish, 21 s -> 14 s). How: `video-v9b/PLAN.md`. No hook and no A/B test: three
+   hook versions were rejected by Sourabh (best 6.5 to 7 from a strict reviewer; a lenient reviewer had said 8.8).
+1. After posting: pin the comment question, check settings, then the analytics reading.
 2. **Read the numbers** of the YouTube Short after 1 to 2 days (stayed-to-watch, average % viewed) into `docs/analytics.md`.
 3. **Part 2** (script exists from v5 in `projects/everyday-ai-mummy-birthday-2-hi/`, needs a rethink to match part 1 v8:
    he finds the class 2 card his mother kept in the cupboard and recreates the photo; the card from her saved things;

@@ -100,3 +100,7 @@ Added 2026-10-01.
 - Proposed test: Instagram version opens with a 2 to 3 s flash-forward of that S6 moment plus the cover line, YouTube
   keeps the calendar opening. Read: YouTube "stayed to watch" vs "swiped away", average % viewed; Instagram skip
   rate and 3 s hold. No conclusion from one pair; log it.
+- 2026-10-03: test dropped. Three hook openings were built (his scold as a flash-forward; wishes then the scold; the
+  kitchen version) and Sourabh rejected all three, so Instagram gets the same calendar opening. The Instagram cut
+  (version B) is 7 s shorter: the Ask Maps scene drops the birthday wish (he felt viewers read it as filler). So the
+  YouTube vs Instagram numbers compare a 21 s vs 14 s S2, not a hook; still no conclusion from one pair.
