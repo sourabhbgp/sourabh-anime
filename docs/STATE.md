@@ -1,25 +1,23 @@
 # State
 
-Updated 2026-10-02 (end of session eleven: reel four, part 1, rendered and REJECTED by Sourabh at 2/10;
-work continues on branch `reel/04-mummy-birthday`, NOT merged to main). **Read this first.**
+Updated 2026-10-02 (session twelve: reel four part 1 rebuilt; script and audio approved, video next;
+branch `reel/04-mummy-birthday`, NOT merged to main). **Read this first.**
 
 ## Reel four, where it stands (branch `reel/04-mummy-birthday`)
 
-- **Story:** "Mummy ka birthday", split in two reels with a cliffhanger. Part 1 (`projects/everyday-ai-mummy-birthday-hi/`):
-  Beta forgets, Mausi's text, Mummy's drawer ("kuch nahi phenkti"), soan papdi joke, his class 2 crayon card, ChatGPT
-  step by step from a real run (`media/runs/2026-10-01-card.md`), the knock, "Haan. So gayi.", cliffhanger. Part 2
-  (`projects/everyday-ai-mummy-birthday-2-hi/`): card given, Beta's line, "Pagal...", bad song, "gaana mat gaaya karo".
-- **Approved by Sourabh:** both scripts and both audios (Eleven v4; ChatGPT steps voiced by Neha P, `brand/voice/cast.json`).
-- **Part 1 video:** storyboard, art (fresh art chat, sheets copied to `brand/characters/`), 17 lip-flap mouth sets, SFX and
-  music, 19 scenes, 3 drafts and a high-quality `out/final.mp4` (local). Sourabh rated it **2/10, "worst"**.
-  He did not say why yet. **Next session: ask him first what is wrong** before touching anything, then rework on this branch.
-  Known weaknesses (from reviews and his notes): framing (characters 70 to 80 percent of the frame on the drawer, hook and
-  bed shots; he said do not redraw art without asking), the opening, the ChatGPT middle, a long narrator ending; reviewers
-  scored drafts 6 and 6.5.
-- **New this session:** framing gate `scripts/check_framing.py` (must pass before every render; in the reel skill);
-  `scripts/revoice_line.py` (re-record one line, keep the best try); fresh ChatGPT art chat per reel; mood "plain" and
-  tag-only-when-needed in `scripts/eleven_dialogue.py`; script rules (natural lines, length secondary, guilt must make sense,
-  not poor, joke props stay jokes).
+- **2026-10-02 (session twelve): rebuilt from scratch.** v5 was rated 2/10; why: `projects/everyday-ai-mummy-birthday-hi/POSTMORTEM.md`
+  (comedy pace, pops and comic music on sad beats, no holds). Research: `docs/research/sad-emotion-visuals.md`,
+  `sad-emotion-sound.md`, `emotional-shorts-pacing.md`.
+- **Part 1 script v8 APPROVED** (`script-roman.txt`, Sourabh's own story: morning saree, Mummy half-asks him for help then asks
+  Google Maps "Ask Maps" for the temple route with a sweet shop (real run `media/runs/2026-10-02-ask-maps.md`), sweets brush-off,
+  wishes on her lock screen, harsh scold, food kept, dark room with the class 2 card photo, sister Neha's voice note, silent
+  realisation, narrator cliffhanger). Critics scored it 8.6.
+- **Part 1 audio APPROVED** (114 s): `media/voice/part1/part1-full.mp3`, beat map `assembly.json`; per-scene takes in
+  `media/voice/s1..s8/`. New cast: ASKMAPS (Riya Rao), NEHA (Tara, his real sister, name approved on screen). Narrator calm,
+  own take at STABILITY=0.5.
+- **Next: video, scene by scene** (Sourabh approves each scene before the next): S1 first. Sad scenes (S4 to S7) follow the
+  research: no stickers, pops or comic sounds; one sad piano cue; long holds; small in frame. Old v5 art and scenes are
+  mostly night and saree; reuse only what fits.
 
 **Three reels posted on @sourabh.anime, two on YouTube @thesourabhanime.** Reel three ("Kuch bhi ki
 saza", 80 s) is the new standard: only the characters the story needs (Mummy, Beta, narrator), emotion
@@ -65,7 +63,7 @@ held for long. Everything learned is in the `reel` skill (version three) and
 
 ## Next session
 
-0. **Reel four part 1:** ask Sourabh what made it 2/10, then rework (branch `reel/04-mummy-birthday`; do not merge).
+0. **Reel four part 1:** video scene by scene from S1 (branch `reel/04-mummy-birthday`; do not merge).
 1. **Analytics:** first reading done 2026-10-01 in `docs/analytics.md` (reel three: 58k views,
    2,016 shares). Read it before picking reel four; ask Sourabh for watch time and skip rate (app
    only) and add a 7-day reading. Sourabh's read of why reel three worked: the rule-maker (Mummy)

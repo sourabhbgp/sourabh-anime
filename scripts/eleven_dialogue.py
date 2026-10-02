@@ -52,7 +52,9 @@ print("lines:", len(inputs), "characters:", sum(len(i["text"]) for i in inputs))
 req = urllib.request.Request(
     "https://api.elevenlabs.io/v1/text-to-dialogue?output_format=mp3_44100_128", method="POST",
     data=json.dumps({"model_id": cast.get("_settings", {}).get("model", "eleven_v3"), "language_code": "hi", "inputs": inputs,
-                     **({"settings": {"stability": cast["_settings"]["stability"]}} if "_settings" in cast else {})}).encode(),
+                     # STABILITY=0.5 env override: the narrator is recorded in his own calmer take (Sourabh 2026-10-02:
+                     # "narrator only gives context, keep him less expressive"); 0.0 creative stays for the family
+                     "settings": {"stability": float(os.environ.get("STABILITY", cast.get("_settings", {}).get("stability", 0.5)))}}).encode(),
     headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"], "Content-Type": "application/json"})
 with urllib.request.urlopen(req) as r:
     out.write_bytes(r.read())

@@ -1,51 +1,96 @@
-# PART 1 of 2. Hindi dialogue script v5 (split), 2026-10-01. Devanagari twin of script-roman.txt: same lines, same order, same holds.
-# One spoken line per beat: [SPEAKER, mood, pace] text. "# HOLD n" = n seconds of silence after the line above; "# LEAD n" = before the first line.
-# Inline [tags] are performance cues for Eleven v3 (split_take.py ignores them).
-# Cast: Mummy, Beta, narrator, CHATGPT (ChatGPT's spoken steps, its own calm assistant voice). AI lines: media/runs/2026-10-01-card.md (words dropped, never invented).
-# Spine: Mummy keeps everything (her drawer). Hook: two misses in 5 s with the stakes on screen from frame 0.
-# Emotion: a silent beat of Mummy alone, waiting for his wish; the card is made from HER saved things; his one line
-#   ("aap meri har cheez sambhaal ke rakhti ho... ab se main aapko sambhaal ke rakhunga") pays off the drawer.
-# Emotion arc (Sourabh, approval 2026-10-01): hook = Mummy hopeful then hurt and sad (in the voice); Beta in a hurry;
-#   the card = the emotional peak (voice carries it); ending = happy, with a laugh.
-# Split into two reels (Sourabh 2026-10-01, after the 86 s audio): part 1 ends at the knock on a cliffhanger.
+# PART 1 of 2. Script v8 (romanized, English gloss), 2026-10-02. Sourabh's new story, after three critics
+#   (emotion 6.5, Hindi 7, retention 6) on v6; v7 re-scored 8.0, v8 has its five fixes (8.6).
+# Cast (speaker keys): NARRATOR (Yatin), MUMMY (Kahani), BETA = the son, named Sourabh in the story (Chinku's
+#   voice), ASKMAPS (Google Maps' AI, a new calm assistant voice), NEHA (his younger sister, voice note only, a NEW
+#   voice; not Neha P, which is ChatGPT's). ASKMAPS and NEHA get added to brand/voice/cast.json at the audio step.
+#   Neha is Sourabh's REAL sister: he approved her real name on screen (2026-10-02); she becomes a recurring
+#   character; always "Neha", never "Choti".
+# AI use: Mummy asks Google Maps "Ask Maps" by voice for the walking route to the temple with a sweet shop on the
+#   way. Real run: media/runs/2026-10-02-ask-maps.md (words dropped, never invented). Our own screen, no logo.
+# Emotion plan (docs/research/sad-emotion-*.md): S1 to S3 light and quick; from S4 on, slow and quiet: no
+#   stickers, no pops, no comic sounds, one sad piano cue, holds where marked. The scold is harsh but human.
+# Props planted and paid off with no line: the lock screen photo (S4, S6, part 2), the kaju katli box (S3, S4,
+#   S7), her gajra (S1, S4), the covered plate (S5, S7). The lock screen photo (little Sourabh, class 2, gap-tooth
+#   grin, holding his crayon card "Happy Birthday Mummy", very cute) is recreated in part 2 in the same pose.
+# Rules kept: characters about half the frame, room always visible; lip flap on every talking shot.
+
+# ===== S1. Morning, the hall (light) =====
 # LEAD 0.2
-# SEE: FRAME 0: wall clock 10:55 PM. Mummy in a new silk saree in front of Beta on the sofa, a small plate of mithai untouched beside her (dressed up all day, waiting). Big sticker "Raat ke 11 baje... aur Beta ko abhi tak yaad nahi". Beta gaming, never looks up.
-[MUMMY, hopeful, normal] बेटा, पता है आज क्या दिन है?
-[BETA, distracted, fast] हाँ... Sunday.
-# HOLD 0.5
-# SEE: her smile drops a notch; she does a little twirl right in his line of sight.
-[MUMMY, hurt, normal] [sighs] अच्छा... देखो ना, कैसी लग रही हूँ?
-[BETA, distracted, fast] हम्म, अच्छी। कहीं जाना है क्या?
-# HOLD 0.5
-[MUMMY, sad, slow] [sighs] नहीं... मैं तो सोने जा रही हूँ।
-# SEE: SILENT BEAT (emotion plant): her room, she sits on the edge of the bed in the saree, looks at her phone: the lock screen is a photo of little Beta, class 2, proudly holding up a crayon card "Happy Birthday Mummy". She takes off her earrings slowly and wipes one eye. Soft music.
-# HOLD 2.5
-# SEE: Beta's phone buzzes: our own plain notification (no app look, relation label only): Mausi "Mummy ko birthday wish kiya?"
-[BETA, surprised, fast] [gasps] अरे! आज मम्मी का birthday है?
-# SEE: he looks at her shut door; sticker "Isliye nayi saree!" Clock 11:00; a red countdown "Birthday khatam: 60:00" starts and stays on screen. Shutters down outside. He pulls open the hall showcase drawer, sticker "Mummy ka khazana": gift paper ironed flat, ribbons rolled up, old shaadi cards in a rubber band (blank backs only), a mithai box on top, and, on top, that same class 2 crayon card "Happy Birthday Mummy".
-[BETA, excited, fast] अरे, सोन पापड़ी!
-# SEE: trophy pose; he reads the old gift tags on the box (three, crossed out, relation labels only: "Padosan ki taraf se"); face falls; puts it back.
-[BETA, deadpan, slow] ये तो तीन घर घूम के आई है।
-# HOLD 0.4
-# SEE: under the box, his old crayon card from class 2, "Happy Birthday Mummy", the same one on her phone wallpaper. He picks it up; the music softens for a moment.
-[BETA, plain, slow] ये तो मेरा class दो वाला card है...
-[BETA, plain, normal] आज फिर से मम्मी के लिए card बनाऊँगा!
-# SEE: he opens ChatGPT in our own light chat screen (no logo). The real prompt types out on screen: "Mummy ka birthday bhool gaya, ek ghanta hai, dukaanein band. Ghar mein purana shaadi card, gift paper, ribbon aur sketch pen hai. Card kaise banaun? Step by step batao." Sticker with the copyable trick: "Ghar mein kya hai + kitna time + step by step batao".
-[BETA, plain, fast] ChatGPT, घर की चीज़ों से birthday card कैसे बनाऊँ? Step by step बताओ!
-# SEE: STEP 1 sticker; the real step highlights; he opens the old shaadi card, then folds it corner to corner, crooked.
-[CHATGPT, plain, normal] पुराना शादी card खोलो।
-[BETA, plain, fast] थोड़ा टेढ़ा हो गया... चलेगा, चलेगा।
-# SEE: STEP 2 sticker; the real step "Gift paper ... front par chipkao. Uske upar ... bada likho: MUMMY" highlights; gift paper on the front, glue on every finger, tongue out while lettering; MUMMY comes out huge; her rolled ribbon becomes a lopsided bow. Countdown jumps to "05:00" with a sticker "55 min baad...", ticking.
-[CHATGPT, plain, normal] Gift paper front पर चिपकाओ, और उसके ऊपर बड़ा लिखो... MUMMY।
-# SEE: STEP 3 sticker; on screen his real follow-up (prompt 2) types and the real line from answer 2 highlights. He holds the pen over the blank inside, stuck.
-[CHATGPT, plain, normal] Grammar, handwriting की tension मत लेना। जो याद आए, वैसे ही लिखो।
-# SEE: he looks at the open drawer: everything of his she kept, his class 2 crayon card on top. Music turns soft. He writes one line in big messy letters; we do not read it yet. Countdown "02:00".
-# HOLD 0.8
-# SEE: 11:58, her dark room, countdown "01:59" in red. She lies facing the wall, still in the saree. Knock.
-[BETA, whispering, slow] मम्मी... सो गई क्या?
-[MUMMY, hurt, normal] हाँ। सो गई।
-# HOLD 0.5
-# SEE: her one eye opens a crack toward the door; countdown 01:59 ticking red; freeze. Sticker "Part 2". (Caption: "Part 2 kal" and "Aapne kabhi Mummy ka birthday bhoola hai?"; once part 2 is live, "Part 2 profile pe".)
-[NARRATOR, playful, normal] दो मिनट बचे हैं... और मम्मी नाराज़ है। मानेगी या नहीं?
-[NARRATOR, friendly, normal] Part दो आ रहा है। Follow कर लो, ताकि miss ना हो।
+# SEE: 7:30 am, warm sunlight. Calendar on the wall, today's date with a small heart drawn on it; fast push
+#   across to Sourabh lying full length on the sofa, feet on the armrest, phone over his face, game sounds.
+[NARRATOR, plain, normal] आज सौरभ की मम्मी का birthday है... और सौरभ को याद ही नहीं।
+# SEE: Mummy comes out of her room in a new silk saree, gajra in her hair, ready for the mandir. A little twirl.
+[MUMMY, excited, normal] बेटा! देखो ना... कैसी लग रही हूँ?
+[BETA, distracted, fast] हाँ हाँ... ठीक लग रही हो।
+# HOLD 1.0
+# SEE: he never looks up. Her smile stays one second too long, then a small odd face (lips pressed, one eyebrow
+#   up). She picks up her purse, turns back to him, about to ask for help.
+[MUMMY, hopeful, normal] बेटा, मुझे मंदिर तक ले...
+# SEE: she stops mid-line. He has earphones in, thumbs racing, he did not even hear. She looks at him, then
+#   at the phone in her hand. A small breath; she decides not to ask him.
+# HOLD 1.5
+
+# ===== S2. Ask Maps (light, the AI use) =====
+# SEE: same hall, him blurred in the background on the sofa. Close-up of our own map screen: her finger taps an
+#   "Ask Maps" button (our own shape, no logo), then the mic. Sticker: "Maps kholo > Ask Maps > bolke poocho".
+[MUMMY, sweet, normal] आज मेरा जन्मदिन है... [laughs softly] बिड़ला मंदिर जाना है। रास्ते में मिठाई की दुकान बताओ, और पैदल कैसे जाऊँ?
+[ASKMAPS, warm, normal] जन्मदिन की ढेरों शुभकामनाएं! पैदल लगभग इक्कीस मिनट लगेंगे। आपके रास्ते में गोल मार्केट पड़ेगा, जहाँ मिठाई की दुकानें हैं।
+# SEE: she smiles at the phone, then looks at her son two steps away, who still has not looked up. The phone
+#   wished her. Her son did not. Cut: she walks out of the metro exit, the route drawing on her phone, a
+#   sweet-shop pin on it, card "21 min paidal", and she walks on happily.
+# HOLD 1.0
+
+# ===== S3. Home, the sweets (light turning) =====
+# SEE: late morning. She comes in with a mithai box. Sourabh at the window, on a call, laughing.
+[MUMMY, happy, normal] लो बेटा, मंदिर का प्रसाद। तुम्हारी पसंद की काजू कतली भी लाई हूँ।
+[BETA, distracted, fast] मम्मी, बाद में! रख दो वहीं।
+# SEE: the box goes down on the table. Her face. The comic music stops dead. Only the fan and the clock.
+# HOLD 1.0
+
+# ===== S4. The wishes (sad begins) =====
+# SEE: SILENT. Her lock screen (little Sourabh, class 2, holding his crayon card) fills with wishes one by one,
+#   the photo half hidden behind them: "Happy birthday Mummy!" (Neha), "Janamdin mubarak ho didi" (Mausi),
+#   "Happy birthday bhabhi ji" (Padosan). She smiles, looks up at him: back to her, laughing on the call. Click:
+#   screen off. The sad piano begins. Then, on the same table, the light turns orange in 1.5 s: the mithai box
+#   still unopened, her gajra beside it, wilting. Evening.
+# HOLD 3.0
+
+# ===== S5. Evening, the scold (sad, the sharp act) =====
+# SEE: kitchen, she has changed into an everyday saree; she calls toward his room, brightly.
+[MUMMY, hopeful, normal] बेटा! आज खीर बनाऊँ या गाजर का हलवा? आज तो...
+# SEE: his room, headphones half on, our own game screen "SQUAD: 1 LEFT", last circle, jaw tight. He cuts her off.
+[BETA, angry, fast] क्या है यार मम्मी! सुबह से दिमाग खा रही हो! जो बनाना है बना लो, अभी game चल रहा है!
+# SEE: TRUE SILENCE about 1 s, even the game ducked. Kitchen: small in frame, her back three-quarter to us, her
+#   hand slowly lets go of the spoon.
+# HOLD 3.0
+# SEE: his hand stops on the mouse for half a second; a glance at the door; the game beeps; he goes back.
+# HOLD 1.0
+# SEE: SILENT: she cooks alone, slow push. She covers a plate and sets it on his desk; he does not turn.
+# HOLD 2.0
+[MUMMY, tender, slow] खाना रख दिया है, बेटा... जब time मिले, खा लेना।
+# HOLD 1.0
+
+# ===== S6. Night, her room (sad, the long hold) =====
+# SEE: SILENT. Light switch click. Dark. She wakes her phone, hoping: the lock screen is clean now, no new
+#   messages, just little Sourabh and his crayon card. The phone's light on her face. Slow push to the photo; her
+#   thumb touches his face on the screen. One tear, no sound. Screen off. Dark.
+# HOLD 7.0
+
+# ===== S7. His room, the voice note (the turn) =====
+# SEE: hard cut, loud: our own battle-royale game on his PC (not BGMI's real screen), he is winning. Phone buzz,
+#   label "Neha (voice note)"; he taps it without looking, annoyed.
+[NEHA, friendly, normal] भैया! मम्मी को birthday wish किया ना? क्या gift दिया?
+# SEE: he freezes and slowly slides his headphones off; the game goes muffled; behind him "ELIMINATED", unnoticed.
+#   Grey flashes with her own voice echoing softly ("kaisi lag rahi hoon?", "kaju katli bhi laayi hoon"), then his
+#   own "dimaag kha rahi ho!" back, louder. He lifts the cover off the plate: kheer, and two pieces of kaju katli
+#   beside it.
+# HOLD 1.5
+# SEE: SILENT, his face only (no line, Sourabh 2026-10-02).
+# HOLD 1.5
+
+# ===== S8. Cliffhanger and the ask =====
+# SEE: he looks at her shut door; the clock says 11:05.
+[NARRATOR, plain, normal] ग्यारह बज चुके हैं... दुकानें भी बंद हो गई हैं। और मम्मी का birthday खत्म होने में बस एक घंटा बचा है।
+# HOLD 1.0
+[NARRATOR, plain, normal] आप सौरभ होते, तो क्या करते? Comment में बताओ। ये video उस भाई या बहन को भेजो जो मम्मी का birthday भूल जाता है, और Part 2 के लिए follow करो।
 # HOLD 1.0
