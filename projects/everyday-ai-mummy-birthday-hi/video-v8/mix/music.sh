@@ -56,7 +56,19 @@ XS=$(python3 -c "print(round($XF_MID-$XF_D/2,3))"); XE=$(python3 -c "print(round
 E="if(lt(t,$S4),$(python3 video-v8/duck_expr.py $VOICE $GAP $SP 2>/dev/null),$(python3 video-v8/duck_expr.py $VOICE $GAP $SP_SAD 2>/dev/null))"
 # extra lift in the silent sad scenes S4 and S6, 0.6 s ramps inside each window
 BUMP="max(min(clip((t-$S4)/0.6,0,1),clip(($S5-t)/0.6,0,1)),min(clip((t-$S6)/0.6,0,1),clip(($S7-t)/0.6,0,1)))"
-EF="($E)*pow(10,($SILENT_UP*($BUMP))/20)"
+# S5 true silence (2026-10-02, S5 builder): after his scold (end of beat 10-dimaag) the music drops out in 0.15 s, stays out
+# HOLE_HOLD s, then comes back over HOLE_IN s ("music enters after the hurt lands"). HOLE_HOLD=0 turns it off.
+read H0 <<< $(python3 -c "import json;a=json.load(open('media/voice/part1/assembly.json'));b=[x for x in a if x['beat']=='10-dimaag'][0];print(round(b['t']+b['dur'],3))")
+HOLE_HOLD=${HOLE_HOLD:-1.0}; HOLE_IN=${HOLE_IN:-3.0}   # 2026-10-02: return over 3 s (was 2.0)
+# DIP: the silent beats after the scold sit DIP_DB lower (reviewer: the return swelled to -14.7 LUFS momentary near speech level;
+#   target about -24 short-term, never above about -20 momentary). Held from H0 to her line (V0 = S5 + 15.98), 0.6 s in, 0.8 s out.
+DIP_DB=${DIP_DB:-7}
+V0=$(python3 -c "print(round($S5+15.98,3))")
+H1=$(python3 -c "print(round($H0+0.15+$HOLE_HOLD+$HOLE_IN,3))")
+HOLE="(1-0.98*min(clip((t-$H0)/0.15,0,1),clip(($H1-t)/$HOLE_IN,0,1)))"
+[[ "$HOLE_HOLD" == "0" ]] && HOLE=1
+DIP="pow(10,-($DIP_DB*min(clip((t-$H0)/0.6,0,1),clip(($V0+0.6-t)/0.8,0,1)))/20)"
+EF="($E)*pow(10,($SILENT_UP*($BUMP))/20)*$HOLE*$DIP"
 SD=$(python3 -c "print(int($SAD_IN*1000))")
 HT="[0:a]$ST,atrim=0:$HT_OUT_E,asetpts=PTS-STARTPTS,volume=${HT_G}dB,afade=t=out:st=$HT_OUT_S:d=$(python3 -c "print($HT_OUT_E-$HT_OUT_S)"):curve=qsin[ht]"
 if [[ "$END" == "$SAD" ]]; then

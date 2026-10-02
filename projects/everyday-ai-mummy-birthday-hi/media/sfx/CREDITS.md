@@ -96,3 +96,6 @@ like a library sound (`riser`, `typing`) overrides it for this reel only.
   `clock-tick.mp3` (made from it).
 
 Nothing in the SFX needs credit (CC0, public domain, or ours). Credit to Kenney is optional.
+
+Reel four S5 (2026-10-02): `make/game-shot-1..3.wav` (muffled distant shots: brown noise, lowpass 900 Hz, a low sine thump,
+exponential fade) and `make/game-beep.wav` (880 Hz, 0.12 s) are synthesized with ffmpeg here: ours, no credit needed.

@@ -50,8 +50,8 @@ brand) is not this brand.
 - When the reel is posted and the session's learnings are written into the skill and docs, merge
   the branch into `main` (fast-forward) and keep the branch name as the record of that reel.
 - Git is the archive: delete superseded files (old takes, drafts, rejected art) instead of
-  keeping copies around. Git keeps each reel's sources (script, run, grids and sheets, voice
-  take, sounds, music, scenes); derived images and renders stay local (see `.gitignore`).
+  keeping copies around. Git keeps code and text only (script, run notes, scenes, docs); heavy media (art, mouths, voice takes,
+  sounds, music, renders) stays local until a media storage is chosen (Sourabh, 2026-10-02: GitHub is for code).
 
 ## Where to look
 

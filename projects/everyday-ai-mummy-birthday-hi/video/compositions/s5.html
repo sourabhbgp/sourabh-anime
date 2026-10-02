@@ -1,0 +1,266 @@
+<!doctype html>
+<html><head><meta charset="UTF-8" /></head><body>
+<template>
+<style>
+@font-face { font-family: "Baloo 2"; font-weight: 800; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); }
+[id="s5-root"] { position: absolute; inset: 0; }
+.stage { position: absolute; inset: 0; overflow: hidden; background: #1A1410; }
+.shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+.kb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.kb img.panel { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; }
+.mouth { position: absolute; display: block; }
+/* game screen, laid out in the panel's own hd pixels, then scaled to the cover crop */
+.hdsp { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.gwrap { position: absolute; inset: 0; -webkit-mask-size: 100% 100%; mask-size: 100% 100%; }
+.gscr { position: absolute; left: 0; top: 0; width: 1600px; height: 1200px; transform-origin: 0 0; overflow: hidden; background: #6FA0D8; }
+.gscr.blur { filter: blur(3px); }
+.gpan { position: absolute; left: 0; top: 0; width: 2133px; height: 1200px; }
+.gpan img { position: absolute; left: 0; top: 0; width: 2133px; height: 1200px; display: block; }
+.flash { position: absolute; left: 990px; top: 690px; width: 90px; height: 90px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,250,210,1) 0%, rgba(255,200,80,.85) 35%, rgba(255,140,30,0) 72%); opacity: 0; }
+.hud { position: absolute; inset: 0; font-family: "Baloo 2", "Arial Black", sans-serif; font-weight: 800; color: #fff; }
+.sq { position: absolute; left: 470px; top: 46px; padding: 6px 34px 0; height: 128px; line-height: 128px; font-size: 96px; letter-spacing: 2px;
+  background: rgba(10,14,20,.62); border-radius: 18px; text-shadow: 0 3px 0 rgba(0,0,0,.6); }
+.sq b { color: #FFD43A; }
+.mm { position: absolute; left: 1270px; top: 40px; width: 300px; height: 300px; overflow: hidden; border: 6px solid rgba(255,255,255,.85); border-radius: 8px;
+  background: radial-gradient(circle at 30% 40%, #8DB35A 0%, #6E9447 45%, #5B7E3C 100%); }
+.mmz { position: absolute; left: 160px; top: 150px; width: 280px; height: 280px; margin: -140px 0 0 -140px; border-radius: 50%;
+  border: 7px solid #3D8BFF; box-shadow: 0 0 0 600px rgba(40,90,220,.45); }
+.mmw { position: absolute; left: 118px; top: 100px; width: 104px; height: 104px; border-radius: 50%; border: 5px solid #fff; }
+.mmp { position: absolute; left: 140px; top: 168px; width: 26px; height: 26px; border-radius: 50%; background: #FFD43A; border: 4px solid #111; }
+.team { position: absolute; left: 470px; top: 215px; width: 300px; }
+.team i { display: block; position: relative; height: 30px; margin-bottom: 16px; background: rgba(10,14,20,.6); border-radius: 6px; }
+.team i.ok u { position: absolute; left: 0; top: 0; bottom: 0; background: #E4453A; border-radius: 6px; }
+.team i.dn { background: rgba(120,120,120,.55); }
+.team i.dn::after { content: ""; position: absolute; left: 124px; top: -8px; width: 46px; height: 46px;
+  background: linear-gradient(45deg, transparent 43%, #E4453A 43%, #E4453A 57%, transparent 57%), linear-gradient(-45deg, transparent 43%, #E4453A 43%, #E4453A 57%, transparent 57%); }
+.ammo { position: absolute; left: 640px; top: 1030px; font-size: 104px; line-height: 1; text-shadow: 0 4px 0 rgba(0,0,0,.6); }
+.ammo s { text-decoration: none; color: rgba(255,255,255,.7); font-size: 70px; }
+.xh { position: absolute; left: 790px; top: 590px; width: 40px; height: 40px;
+  background: linear-gradient(#fff,#fff) center/6px 40px no-repeat, linear-gradient(#fff,#fff) center/40px 6px no-repeat; opacity: .85; }
+.dmg { position: absolute; inset: 0; box-shadow: inset 0 0 160px 50px rgba(230,30,30,.85); opacity: 0; }
+.sglow { position: absolute; inset: 0; mix-blend-mode: screen; opacity: 0;
+  background: radial-gradient(ellipse 520px 700px at 1080px 900px, rgba(150,200,255,.5) 0%, rgba(150,200,255,0) 100%); }
+.cool { position: absolute; inset: 0; background: #2E4A6B; mix-blend-mode: multiply; opacity: 0; }
+.dim { position: absolute; inset: 0; background: rgb(12,22,44); opacity: 0; }
+.shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,10,4,.22) 0%, rgba(20,10,4,0) 14%, rgba(20,10,4,0) 78%, rgba(20,10,4,.26) 100%); }
+</style>
+<div id="s5-root" data-composition-id="s5" data-width="1080" data-height="1920">
+<div class="stage">
+<!-- a: s5k-call 0.00 to 2.40 -->
+<div class="shot" id="s5-a" style="opacity:1"><div class="kb" id="s5-akb">
+  <img class="panel" src="assets/img/v8/s5k-call.png" alt="" />
+  <img class="mouth" id="s5-am0" src="assets/img/mouths/s5k-call/mouth0.png" style="left:517.5px;top:585.7px;width:202.7px;height:202.7px;opacity:1" alt="" />
+  <img class="mouth" id="s5-am1" src="assets/img/mouths/s5k-call/mouth1.png" style="left:517.5px;top:585.7px;width:202.7px;height:202.7px;opacity:0" alt="" />
+  <img class="mouth" id="s5-am2" src="assets/img/mouths/s5k-call/mouth2.png" style="left:517.5px;top:585.7px;width:202.7px;height:202.7px;opacity:0" alt="" />
+  <img class="mouth" id="s5-am3" src="assets/img/mouths/s5k-call/mouth3.png" style="left:517.5px;top:585.7px;width:202.7px;height:202.7px;opacity:0" alt="" />
+  <div class="cool" id="s5-acool"></div><div class="dim" id="s5-adim"></div>
+</div></div>
+<!-- b: s5r-ots 2.40 to 3.90 -->
+<div class="shot" id="s5-b" style="opacity:0"><div class="kb" id="s5-bkb">
+  <img class="panel" src="assets/img/v8/s5r-ots.png" alt="" />
+  <div class="hdsp" style="width:1440px;height:2552px;transform:translate(-1.69px,-0.00px) scale(0.752351)"><div class="gwrap" style="-webkit-mask-image:url(assets/img/v8/s5r-ots-scr.png);mask-image:url(assets/img/v8/s5r-ots-scr.png)">
+    <div class="gscr" style="transform:matrix3d(0.30183545,-0.078339542,0,-7.0967768e-05,-0.011249747,0.43225056,0,-1.7853527e-06,0,0,1,0,712,1018,0,1)">
+      <div class="gpan" id="s5-bpan"><img src="assets/img/v8/s5-game.png" alt="" /><div class="flash" id="s5-bfl"></div></div>
+      <div class="hud">
+        <div class="sq">SQUAD: <b>1 LEFT</b></div>
+        <div class="mm"><div class="mmz" id="s5-bzone"></div><div class="mmw"></div><div class="mmp"></div></div>
+        <div class="team"><i class="ok"><u style="width:38%"></u></i><i class="dn"></i><i class="dn"></i><i class="dn"></i></div>
+        <div class="ammo">24 <s>| 120</s></div>
+        <div class="xh"></div>
+        <div class="dmg" id="s5-bdmg"></div>
+      </div>
+    </div>
+  </div></div>
+  <div class="sglow" id="s5-bgl" style="background:radial-gradient(ellipse 460px 620px at 380px 1000px, rgba(150,200,255,.5) 0%, rgba(150,200,255,0) 100%)"></div>
+  <div class="cool" id="s5-bcool"></div><div class="dim" id="s5-bdim"></div>
+</div></div>
+<!-- c: s5k-call 3.90 to 5.05 -->
+<div class="shot" id="s5-c" style="opacity:0"><div class="kb" id="s5-ckb">
+  <img class="panel" src="assets/img/v8/s5k-call.png" alt="" />
+  <img class="mouth" id="s5-cm0" src="assets/img/mouths/s5k-call/mouth0.png" style="left:517.5px;top:585.7px;width:202.7px;height:202.7px;opacity:1" alt="" />
+  <img class="mouth" id="s5-cm1" src="assets/img/mouths/s5k-call/mouth1.png" style="left:517.5px;top:585.7px;width:202.7px;height:202.7px;opacity:0" alt="" />
+  <img class="mouth" id="s5-cm2" src="assets/img/mouths/s5k-call/mouth2.png" style="left:517.5px;top:585.7px;width:202.7px;height:202.7px;opacity:0" alt="" />
+  <img class="mouth" id="s5-cm3" src="assets/img/mouths/s5k-call/mouth3.png" style="left:517.5px;top:585.7px;width:202.7px;height:202.7px;opacity:0" alt="" />
+  <div class="cool" id="s5-ccool"></div><div class="dim" id="s5-cdim"></div>
+</div></div>
+<!-- d: s5r-angry 5.05 to 7.80 -->
+<div class="shot" id="s5-d" style="opacity:0"><div class="kb" id="s5-dkb">
+  <img class="panel" src="assets/img/v8/s5r-angry.png" alt="" />
+  <div class="hdsp" style="width:1440px;height:2552px;transform:translate(-1.69px,-0.00px) scale(0.752351)"><div class="gwrap" style="-webkit-mask-image:url(assets/img/v8/s5r-angry-scr.png);mask-image:url(assets/img/v8/s5r-angry-scr.png)">
+    <div class="gscr" style="transform:matrix3d(0.096300343,-0.087864167,0,-7.8096396e-05,-0.023157893,0.31721053,0,-1.3157894e-05,0,0,1,0,1386,950,0,1)">
+      <div class="gpan" id="s5-dpan"><img src="assets/img/v8/s5-game.png" alt="" /><div class="flash" id="s5-dfl"></div></div>
+      <div class="hud">
+        <div class="sq">SQUAD: <b>1 LEFT</b></div>
+        <div class="mm"><div class="mmz" id="s5-dzone"></div><div class="mmw"></div><div class="mmp"></div></div>
+        <div class="team"><i class="ok"><u style="width:38%"></u></i><i class="dn"></i><i class="dn"></i><i class="dn"></i></div>
+        <div class="ammo">24 <s>| 120</s></div>
+        <div class="xh"></div>
+        <div class="dmg" id="s5-ddmg"></div>
+      </div>
+    </div>
+  </div></div>
+  <div class="sglow" id="s5-dgl" style="background:radial-gradient(ellipse 460px 620px at 1080px 860px, rgba(150,200,255,.5) 0%, rgba(150,200,255,0) 100%)"></div>
+  <img class="mouth" id="s5-dm0" src="assets/img/mouths/s5r-angry/mouth0.png" style="left:630.3px;top:677.1px;width:255.8px;height:255.8px;opacity:1" alt="" />
+  <img class="mouth" id="s5-dm1" src="assets/img/mouths/s5r-angry/mouth1.png" style="left:630.3px;top:677.1px;width:255.8px;height:255.8px;opacity:0" alt="" />
+  <img class="mouth" id="s5-dm2" src="assets/img/mouths/s5r-angry/mouth2.png" style="left:630.3px;top:677.1px;width:255.8px;height:255.8px;opacity:0" alt="" />
+  <img class="mouth" id="s5-dm3" src="assets/img/mouths/s5r-angry/mouth3.png" style="left:630.3px;top:677.1px;width:255.8px;height:255.8px;opacity:0" alt="" />
+  <div class="cool" id="s5-dcool"></div><div class="dim" id="s5-ddim"></div>
+</div></div>
+<!-- e: s5r-ots 7.80 to 8.95 -->
+<div class="shot" id="s5-e" style="opacity:0"><div class="kb" id="s5-ekb">
+  <img class="panel" src="assets/img/v8/s5r-ots.png" alt="" />
+  <div class="hdsp" style="width:1440px;height:2552px;transform:translate(-1.69px,-0.00px) scale(0.752351)"><div class="gwrap" style="-webkit-mask-image:url(assets/img/v8/s5r-ots-scr.png);mask-image:url(assets/img/v8/s5r-ots-scr.png)">
+    <div class="gscr" style="transform:matrix3d(0.30183545,-0.078339542,0,-7.0967768e-05,-0.011249747,0.43225056,0,-1.7853527e-06,0,0,1,0,712,1018,0,1)">
+      <div class="gpan" id="s5-epan"><img src="assets/img/v8/s5-game.png" alt="" /><div class="flash" id="s5-efl"></div></div>
+      <div class="hud">
+        <div class="sq">SQUAD: <b>1 LEFT</b></div>
+        <div class="mm"><div class="mmz" id="s5-ezone"></div><div class="mmw"></div><div class="mmp"></div></div>
+        <div class="team"><i class="ok"><u style="width:38%"></u></i><i class="dn"></i><i class="dn"></i><i class="dn"></i></div>
+        <div class="ammo">24 <s>| 120</s></div>
+        <div class="xh"></div>
+        <div class="dmg" id="s5-edmg"></div>
+      </div>
+    </div>
+  </div></div>
+  <div class="sglow" id="s5-egl" style="background:radial-gradient(ellipse 460px 620px at 380px 1000px, rgba(150,200,255,.5) 0%, rgba(150,200,255,0) 100%)"></div>
+  <div class="cool" id="s5-ecool"></div><div class="dim" id="s5-edim"></div>
+</div></div>
+<!-- f: s5r-angry 8.95 to 10.25 -->
+<div class="shot" id="s5-f" style="opacity:0"><div class="kb" id="s5-fkb">
+  <img class="panel" src="assets/img/v8/s5r-angry.png" alt="" />
+  <div class="hdsp" style="width:1440px;height:2552px;transform:translate(-1.69px,-0.00px) scale(0.752351)"><div class="gwrap" style="-webkit-mask-image:url(assets/img/v8/s5r-angry-scr.png);mask-image:url(assets/img/v8/s5r-angry-scr.png)">
+    <div class="gscr" style="transform:matrix3d(0.096300343,-0.087864167,0,-7.8096396e-05,-0.023157893,0.31721053,0,-1.3157894e-05,0,0,1,0,1386,950,0,1)">
+      <div class="gpan" id="s5-fpan"><img src="assets/img/v8/s5-game.png" alt="" /><div class="flash" id="s5-ffl"></div></div>
+      <div class="hud">
+        <div class="sq">SQUAD: <b>1 LEFT</b></div>
+        <div class="mm"><div class="mmz" id="s5-fzone"></div><div class="mmw"></div><div class="mmp"></div></div>
+        <div class="team"><i class="ok"><u style="width:38%"></u></i><i class="dn"></i><i class="dn"></i><i class="dn"></i></div>
+        <div class="ammo">24 <s>| 120</s></div>
+        <div class="xh"></div>
+        <div class="dmg" id="s5-fdmg"></div>
+      </div>
+    </div>
+  </div></div>
+  <div class="sglow" id="s5-fgl" style="background:radial-gradient(ellipse 460px 620px at 1080px 860px, rgba(150,200,255,.5) 0%, rgba(150,200,255,0) 100%)"></div>
+  <img class="mouth" id="s5-fm0" src="assets/img/mouths/s5r-angry/mouth0.png" style="left:630.3px;top:677.1px;width:255.8px;height:255.8px;opacity:1" alt="" />
+  <img class="mouth" id="s5-fm1" src="assets/img/mouths/s5r-angry/mouth1.png" style="left:630.3px;top:677.1px;width:255.8px;height:255.8px;opacity:0" alt="" />
+  <img class="mouth" id="s5-fm2" src="assets/img/mouths/s5r-angry/mouth2.png" style="left:630.3px;top:677.1px;width:255.8px;height:255.8px;opacity:0" alt="" />
+  <img class="mouth" id="s5-fm3" src="assets/img/mouths/s5r-angry/mouth3.png" style="left:630.3px;top:677.1px;width:255.8px;height:255.8px;opacity:0" alt="" />
+  <div class="cool" id="s5-fcool"></div><div class="dim" id="s5-fdim"></div>
+</div></div>
+<!-- g: s5k-spoon 10.25 to 13.00 -->
+<div class="shot" id="s5-g" style="opacity:0"><div class="kb" id="s5-gkb">
+  <img class="panel" src="assets/img/v8/s5k-spoon.png" alt="" />
+  <div class="cool" id="s5-gcool"></div><div class="dim" id="s5-gdim"></div>
+</div></div>
+<!-- h: s5r-hand 13.00 to 14.50 -->
+<div class="shot" id="s5-h" style="opacity:0"><div class="kb" id="s5-hkb">
+  <img class="panel" src="assets/img/v8/s5r-hand.png" alt="" />
+  <div class="hdsp" style="width:1440px;height:2557px;transform:translate(-0.63px,-0.00px) scale(0.750880)"><div class="gwrap" style="-webkit-mask-image:url(assets/img/v8/s5r-hand-scr.png);mask-image:url(assets/img/v8/s5r-hand-scr.png)">
+    <div class="gscr" style="transform:matrix3d(0.30534741,-0.097878084,0,-0.00014390421,-0.071202532,0.8298365,0,-3.9556963e-05,0,0,1,0,897,172,0,1)">
+      <div class="gpan" id="s5-hpan"><img src="assets/img/v8/s5-game.png" alt="" /><div class="flash" id="s5-hfl"></div></div>
+      <div class="hud">
+        <div class="sq">SQUAD: <b>1 LEFT</b></div>
+        <div class="mm"><div class="mmz" id="s5-hzone"></div><div class="mmw"></div><div class="mmp"></div></div>
+        <div class="team"><i class="ok"><u style="width:38%"></u></i><i class="dn"></i><i class="dn"></i><i class="dn"></i></div>
+        <div class="ammo">24 <s>| 120</s></div>
+        <div class="xh"></div>
+        <div class="dmg" id="s5-hdmg"></div>
+      </div>
+    </div>
+  </div></div>
+  <div class="sglow" id="s5-hgl" style="background:radial-gradient(ellipse 460px 620px at 640px 1300px, rgba(150,200,255,.5) 0%, rgba(150,200,255,0) 100%)"></div>
+  <div class="cool" id="s5-hcool"></div><div class="dim" id="s5-hdim"></div>
+</div></div>
+<!-- j: s5k-cover 14.50 to 15.95 -->
+<div class="shot" id="s5-j" style="opacity:0"><div class="kb" id="s5-jkb">
+  <img class="panel" src="assets/img/v8/s5k-cover.png" alt="" />
+  <div class="cool" id="s5-jcool"></div><div class="dim" id="s5-jdim"></div>
+</div></div>
+<!-- k: s5r-door 15.95 to 21.06 -->
+<div class="shot" id="s5-k" style="opacity:0"><div class="kb" id="s5-kkb">
+  <img class="panel" src="assets/img/v8/s5r-door.png" alt="" />
+  <div class="hdsp" style="width:1440px;height:2601px;transform:translate(-0.00px,-15.38px) scale(0.750000)"><div class="gwrap" style="-webkit-mask-image:url(assets/img/v8/s5r-door-scr.png);mask-image:url(assets/img/v8/s5r-door-scr.png)">
+    <div class="gscr blur" style="transform:matrix3d(0.15663526,-0.027260399,0,-1.9374334e-05,0.007672414,0.16511494,0,5.7471265e-06,0,0,1,0,1043,1282,0,1)">
+      <div class="gpan" id="s5-kpan"><img src="assets/img/v8/s5-game.png" alt="" /><div class="flash" id="s5-kfl"></div></div>
+      <div class="hud">
+        <div class="sq">SQUAD: <b>1 LEFT</b></div>
+        <div class="mm"><div class="mmz" id="s5-kzone"></div><div class="mmw"></div><div class="mmp"></div></div>
+        <div class="team"><i class="ok"><u style="width:38%"></u></i><i class="dn"></i><i class="dn"></i><i class="dn"></i></div>
+        <div class="ammo">24 <s>| 120</s></div>
+        <div class="xh"></div>
+        <div class="dmg" id="s5-kdmg"></div>
+      </div>
+    </div>
+  </div></div>
+  <div class="sglow" id="s5-kgl" style="background:radial-gradient(ellipse 460px 620px at 760px 1060px, rgba(150,200,255,.5) 0%, rgba(150,200,255,0) 100%)"></div>
+  <img class="mouth" id="s5-km0" src="assets/img/mouths/s5r-door/mouth0.png" style="left:360.0px;top:359.6px;width:247.5px;height:247.5px;opacity:1" alt="" />
+  <img class="mouth" id="s5-km1" src="assets/img/mouths/s5r-door/mouth1.png" style="left:360.0px;top:359.6px;width:247.5px;height:247.5px;opacity:0" alt="" />
+  <img class="mouth" id="s5-km2" src="assets/img/mouths/s5r-door/mouth2.png" style="left:360.0px;top:359.6px;width:247.5px;height:247.5px;opacity:0" alt="" />
+  <img class="mouth" id="s5-km3" src="assets/img/mouths/s5r-door/mouth3.png" style="left:360.0px;top:359.6px;width:247.5px;height:247.5px;opacity:0" alt="" />
+  <div class="cool" id="s5-kcool"></div><div class="dim" id="s5-kdim"></div>
+</div></div>
+<div class="shade"></div>
+</div></div>
+<script>
+window.__timelines = window.__timelines || {};
+(function () {
+  // generated by video-v8/s5/make_s5.py (edit there). Scene time 0 = reel 61.00, DUR 21.06.
+  // voice (scene time, whisper + silencedetect): Mummy "Beta!" 0.0 to 0.47, "Aaj kheer banaun ya gajar ka halwa?" 0.6 to 3.45,
+  // "Aaj toh..." 3.8 to 5.06; Beta cuts in 5.06: "Kya hai yaar Mummy!" to 5.96, "Subah se dimaag kha rahi ho!" 6.26 to 7.5,
+  // "Jo banana hai bana lo," 7.9 to 8.9, "abhi game chal raha hai!" 9.26 to 10.14; silence 10.18 to 15.98;
+  // Mummy "Khaana rakh diya hai, beta..." 15.98 to 17.62, "jab time mile," 18.06 to 19.18, "kha lena." 19.36 to 19.96; hold to 21.06
+  const SID = "s5", DUR = 21.06;
+  const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+  const tl = gsap.timeline({ paused: true });
+  const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+  const ST = [3, 3, 3, 1, 1, 0, 0, 3, 3, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 3, 3, 3, 3, 2, 2, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 3, 3, 3, 3, 2, 2, 2, 2, 1, 1, 3, 3, 3, 3, 3, 3, 2, 2, 1, 1, 2, 2, 3, 3, 3, 3, 3, 3, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 1, 1, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 1, 1, 3, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 2, 2, 2, 2, 2, 2, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 3, 3, 3, 3, 2, 2, 3, 3, 1, 1, 2, 2, 2, 2, 1, 1, 0, 0, 2, 2, 3, 3, 1, 1, 2, 2, 3, 3, 3, 3, 2, 2, 1, 1, 3, 3, 2, 2, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 3, 3, 3, 3, 1, 1, 2, 2, 3, 3, 2, 2, 1, 1, 0, 0, 1, 1, 3, 3, 3, 3, 1, 1, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 2, 2, 3, 3, 1, 1, 3, 3, 2, 2, 2, 2, 2, 2, 1, 1, 2, 2, 3, 3, 2, 2, 1, 1, 2, 2, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 3, 3, 1, 1, 2, 2, 3, 3, 1, 1, 0, 0, 3, 3, 2, 2, 3, 3, 3, 3, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 2, 2, 2, 2, 3, 3, 1, 1, 3, 3, 3, 3, 2, 2, 3, 3, 0, 0, 0, 0, 0, 0, 3, 3, 3, 3, 1, 1, 2, 2, 3, 3, 1, 1, 2, 2, 2, 2, 0, 0, 3, 3, 3, 3, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 0, 0, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 1, 1, 2, 2, 3, 3, 3, 3, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 2, 2, 3, 3, 2, 2, 2, 2, 1, 1, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0];
+  // mouth states for one talking shot: the scene's states from t0 to t1, closed outside
+  function lipflap(tag, t0, t1) {
+    const el = [0, 1, 2, 3].map((k) => P(tag + "m" + k));
+    el.forEach((e, k) => set0(e, { opacity: k === 0 ? 1 : 0 }));
+    const f0 = Math.round(t0 * 30), f1 = Math.min(ST.length, Math.round(t1 * 30));
+    let prev = 0;
+    for (let f = f0; f < f1; f++) { const s = ST[f]; if (s === prev) continue; el.forEach((e, k) => tl.set(e, { opacity: k === s ? 1 : 0 }, f / 30)); prev = s; }
+    el.forEach((e, k) => tl.set(e, { opacity: k === 0 ? 1 : 0 }, f1 / 30));
+  }
+  const SHOTS = [["a", 0.0, 2.4, true, false], ["b", 2.4, 3.9, false, true], ["c", 3.9, 5.05, true, false], ["d", 5.05, 7.8, true, true], ["e", 7.8, 8.95, false, true], ["f", 8.95, 10.25, true, true], ["g", 10.25, 13.0, false, false], ["h", 13.0, 14.5, false, true], ["j", 14.5, 15.95, false, false], ["k", 15.95, 21.06, true, true]];
+  const MOVE = {"a": [[560, 720], 1.0, 1.04, "sine.out"], "b": [[760, 980], 1.02, 1.07, "sine.inOut"], "c": [[560, 720], 1.04, 1.06, "sine.out"], "d": [[760, 800], 1.0, 1.06, "sine.out"], "e": [[760, 980], 1.07, 1.1, "none"], "f": [[760, 800], 1.06, 1.08, "none"], "g": [[480, 1000], 1.0, 1.04, "sine.inOut"], "h": [[640, 1300], 1.0, 1.03, "none"], "j": [[560, 1300], 1.0, 1.05, "sine.inOut"], "k": [[480, 520], 1.0, 1.05, "sine.inOut"]};
+  const GUN = [2.75, 3.15, 3.55, 5.55, 8.05, 8.4, 8.72, 9.55], BEEP = 14.0;
+  SHOTS.forEach(([s, t0, t1, talk, game], i) => {
+    // hard cuts everywhere except a 0.4 s dissolve from the scold into the silent kitchen (sad mode)
+    if (i > 0) {
+      if (s === "g") { tl.to(P(s), { opacity: 1, duration: 0.01, ease: "none" }, t0); }
+      else tl.set(P(s), { opacity: 1 }, t0);
+      tl.set(P(SHOTS[i - 1][0]), { opacity: 0 }, t0 + (s === "g" ? 0.01 : 0));
+    }
+    const [o, a, b, ease] = MOVE[s];
+    gsap.set(P(s + "kb"), { transformOrigin: o[0] + "px " + o[1] + "px" }); set0(P(s + "kb"), { scale: a });
+    tl.to(P(s + "kb"), { scale: b, duration: t1 - t0, ease: ease }, t0);
+    if (talk) lipflap(s, t0, t1);
+    if (game) {
+      // the game is alive: one continuous slow pan by scene time (so every cut-in agrees), the blue zone closes in
+      set0(P(s + "pan"), { x: -60 }); tl.to(P(s + "pan"), { x: -320, duration: DUR, ease: "none" }, 0);
+      set0(P(s + "zone"), { scale: 1.0 }); tl.to(P(s + "zone"), { scale: 0.62, duration: DUR, ease: "none" }, 0);
+      set0(P(s + "fl"), { opacity: 0 }); set0(P(s + "gl"), { opacity: 0.55 });
+      GUN.forEach((g) => { tl.set(P(s + "fl"), { opacity: 1 }, g); tl.set(P(s + "fl"), { opacity: 0 }, g + 0.07);
+        tl.set(P(s + "gl"), { opacity: 0.85 }, g); tl.to(P(s + "gl"), { opacity: 0.55, duration: 0.18, ease: "none" }, g + 0.03); });
+      // the beep: the screen pulses red (zone damage), pulling him back
+      set0(P(s + "dmg"), { opacity: 0 });
+      tl.to(P(s + "dmg"), { opacity: 1, duration: 0.08, ease: "none" }, BEEP); tl.to(P(s + "dmg"), { opacity: 0, duration: 0.4, ease: "sine.out" }, BEEP + 0.12);
+      tl.to(P(s + "dmg"), { opacity: 0.8, duration: 0.08, ease: "none" }, BEEP + 0.25); tl.to(P(s + "dmg"), { opacity: 0, duration: 0.4, ease: "sine.out" }, BEEP + 0.37);
+    }
+    // cool, darker grade from the silent kitchen on (sad mode); the spoon shot eases into it
+    set0(P(s + "cool"), { opacity: 0 });
+    // kitchen shots (g, j) take the strong grade (30 %) plus a dim layer that pulls the warm highlights down
+    set0(P(s + "dim"), { opacity: 0 });
+    if (s === "g") { tl.to(P(s + "cool"), { opacity: 0.30, duration: 2.5, ease: "sine.inOut" }, t0); tl.to(P(s + "dim"), { opacity: 0.16, duration: 2.5, ease: "sine.inOut" }, t0); }
+    else if (s === "j") { set0(P(s + "cool"), { opacity: 0.30 }); set0(P(s + "dim"), { opacity: 0.16 }); }
+    else if (t0 > 10.2) set0(P(s + "cool"), { opacity: 0.16 });
+  });
+  tl.set({}, {}, DUR);
+  window.__timelines[SID] = tl;
+})();
+</script>
+</template></body></html>

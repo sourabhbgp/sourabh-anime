@@ -73,8 +73,10 @@ Looks fixed for S5 (copy these words into any later prompt):
 | `s5-game.png` (1672x941, single) | `s5-game`, `s5-game-hd` (1920x1080, Real-ESRGAN 2x) | our own battle-royale scene, no HUD; builders composite it on the monitor and draw the HUD |
 | `v8-gridM.png` | M1 (replaced by edit), M2 `s5k-spoon`, M3 `s5k-cook` | M1 eyes looked at the window and she was 64 % tall; M4 showed her smiling face big |
 | `s5k-call.png` (single, edit of M1 in two passes) | `s5k-call` (talking) | pulled back to about 42 % height, eyes to the doorway on the left |
+| `mouths/s5k-call/grid.png` | mouth set for `s5k-call` (her hopeful smile kept) | own new chat 2026-10-02: https://chatgpt.com/c/6abfbfb9-b6d4-83e8-a482-f03934cf40b3 |
 | `s5k-cover.png` (single) | `s5k-cover` | hands only, domed steel cover over the thali (kheer, two kaju katli) |
 | `v8-gridN.png` | N1 `s6a-switch`, N2 `s6a-bed`, N3 `s6a-thumb`, N4 `s6a-dark` | |
+| `s6a-bed-sad-raw.png` (single, edit of s6a-bed-hd) | `s6a-bed-sad`, `s6a-bed-sad-hd` (replaces s6a-bed in S6) | Sourabh 2026-10-02: no tears, very sad face at the photo. Own new chat https://chatgpt.com/c/6abfc872-faf4-83ee-ab01-2851b4ba3f4c (uploaded s6a-bed-hd + mummy-saree-sheet; first try kept). Room drifted slightly, so only her face was pasted onto s6a-bed-hd (raw scaled x1.5287, shifted dx 1 dy -2, ellipse 105,1150 to 395,1410, blur 18) and a small white cheek dot by her outer eye at (318,1263) painted out so nothing reads as a tear |
 | `s3h-busy.png` (single, edit of s3h-wave) | `s3h-busy` | S3 fix: hand down, eyes on the phone, closed grin; room regenerated, about 5 % larger than s3h-wave |
 
 Screen masks (white = blank screen, feathered) in `screens/<panel>-screen-mask.png` for the his-room panels and
@@ -87,4 +89,34 @@ $py scripts/crop_grid.py $A/v8-gridM.png $A s5k-call0 s5k-spoon s5k-cook s5k-cov
 $py scripts/crop_grid.py $A/v8-gridN.png $A s6a-switch s6a-bed s6a-thumb s6a-dark
 scripts/upscale_art.sh $A/s5r-*.png $A/s5k-*.png $A/s6a-*.png $A/s3h-busy.png
 ~/tools/realesrgan/realesrgan-ncnn-vulkan -i $A/s5-game.png -o /tmp/g.png -m ~/tools/realesrgan/models -n realesr-animevideov3 -s 2   # then resize to 1920x1080: s5-game-hd.png
+```
+
+## v8 S7 and S8 (2026-10-02)
+
+New art chat for S7 onward: https://chatgpt.com/c/6abfc549-1410-83ee-95d9-83a0dfd5ecd6. First message uploaded
+mummy-beta-sheet, home-location-sheet, home-night-sheet plus `s5r-ots.png`, `s5r-angry.png` (his room and look) and
+`s5k-cover.png` (the domed cover, kheer, two kaju katli), with the style wrapper set to NIGHT (about 11 pm, ceiling
+light off, desk lamp and blue monitor glow, dark window, dark hall) and the covered thali left on his desk.
+Both grids came out right first time (no redos).
+
+| Grid | Panels | Notes |
+|---|---|---|
+| `v8-gridO.png` | O1 `s7a-game`, O2 `s7a-phone`, O3 `s7a-freeze`, O4 `s7b-cover` | game: leaning in, scowl, chin on hand, headphones half on, dark phone and covered thali on the desk; phone: insert, lit blank screen, hand reaching; freeze: eyes wide, hands sliding the headphones down to his neck; cover: hands lift the dome, kheer and two kaju katli |
+| `v8-gridP.png` | P1 `s7b-guilt`, P2 `s8a-door`, P3 `s8a-clock`, P4 `s7b-guilt2` | guilt: headphones round his neck, both hands in his hair, wet eyes with a tear, thali uncovered; door: from his doorway, dark hall, her shut door far right with a warm line under it; clock: round wall clock, BLANK face, dark hall; guilt2: wider variant from the bed side, head bowed |
+
+Monitors in the his-room panels sit at the right edge, only about 130 to 180 px of screen showing on the hd panel.
+Screen masks (as before, white = blank screen, feathered) and corner points (hd px, extreme points of the mask; the
+monitor's right side runs off the panel edge):
+- `screens/s7a-game-screen-mask.png` TL 1342,926 TR 1436,914 BR 1438,1346 BL 1329,1307
+- `screens/s7a-freeze-screen-mask.png` TL 1262,829 TR 1436,803 BR 1438,1267 BL 1254,1211
+- `screens/s7a-phone-screen-mask.png` (phone, tilted) top corners 309,1291 and 659,1197, bottom 1013,1694 and 624,1793
+- `screens/s7b-guilt-screen-mask.png` TL 1308,846 TR 1436,828 BR 1438,1306 BL 1301,1257
+- `screens/s7b-guilt2-screen-mask.png` TL 1308,850 TR 1436,830 BR 1438,1228 BL 1303,1188
+Clock face on `s8a-clock-hd` (1440x2592): centre 806,843, radius about 300 (bbox 505,535 to 1107,1153).
+Thin white gutter slivers (3 to 4 px) on: s7b-guilt right, s7b-guilt2 left, s8a-door left, s8a-clock right: start pushes at 1.03.
+
+```bash
+$py scripts/crop_grid.py $A/v8-gridO.png $A s7a-game s7a-phone s7a-freeze s7b-cover
+$py scripts/crop_grid.py $A/v8-gridP.png $A s7b-guilt s8a-door s8a-clock s7b-guilt2
+scripts/upscale_art.sh $A/s7a-{game,phone,freeze}.png $A/s7b-{cover,guilt,guilt2}.png $A/s8a-{door,clock}.png
 ```

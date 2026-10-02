@@ -17,8 +17,7 @@ branch `reel/04-mummy-birthday`, NOT merged to main). **Read this first.**
   own take at STABILITY=0.5.
 - **Video (v8), built by agents** (`projects/everyday-ai-mummy-birthday-hi/video-v8/SCENE-BRIEF.md` is the builders'
   brief; one builder per scene, a fresh reviewer scores, Sourabh sees only 8.5+). Status 2026-10-02 evening:
-  S1 and S2 FINAL (locked by Sourabh); S3 and S4 passed review (8.6, 8.7), shown as `out/v8-s1-s4.mp4`, awaiting
-  his word; S5 and S6 art in progress (fresh ChatGPT art chat per batch, link in `media/art/ART-MAP.md`); S7, S8 next.
+  S1 to S6 FINAL (approved by Sourabh 2026-10-02; clips `out/v8-s1-s4.mp4`, `out/v8-s5-s6.mp4`); S7 and S8 being built; S5 and S6 art in progress (fresh ChatGPT art chat per batch, link in `media/art/ART-MAP.md`); S7, S8 next.
   Timing source of truth: `video-v8/assemble.py` (only gaps editable) -> `media/voice/part1/assembly.json` (126.09 s).
   Audio: ONE reel-wide mix in `video-v8/mix/` (music.sh: Hand Trolley light, Sad Trio levelled, overlapping
   crossfades; duck_expr.py ducking; foley.txt; mix.sh; slice.sh). Scenes: `video/compositions/s1..s4.html`, renders
@@ -63,6 +62,8 @@ held for long. Everything learned is in the `reel` skill (version three) and
   chat stretch and a long last shot).
 
 ## Open questions (Sourabh's)
+
+0. Where to store heavy media (art, audio, renders): not GitHub (2026-10-02). Until then it stays local only, not backed up.
 
 1. His own avatar (a cartoon of him) and his own cloned voice.
 2. Brand colours and fonts beyond the current cover style.

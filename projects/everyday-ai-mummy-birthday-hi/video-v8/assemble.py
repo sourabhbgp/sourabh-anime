@@ -29,7 +29,7 @@ seq = [
  ('S5', beat('s5/f2', '09-kheer')), 0.05,
  (None, beat('s5/f2', '10-dimaag')), 6.0,
  (None, beat('s5/f2', '11-khaana')), 1.0,
- ('S6 silent', None), 8.0,
+ ('S6 silent', None), 14.0,                                    # S6 builder: 14 s (photo held about 5 s at a sad pace)
  ('S7', None), 0.8,
  (None, beat('s7/tara', '12-neha', 'highpass=f=300,lowpass=f=3800,')), 0.9,
  ('echo', echo('s1/f1', '02-kaisi', 3, 6, 'e1')), 0.35,

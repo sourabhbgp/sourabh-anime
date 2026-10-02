@@ -10,7 +10,8 @@ creator's intent), `storyboard.md` (style wrapper, modes, S1 table), `POSTMORTEM
 
 ## Locked scenes
 
-- S1 and S2 are FINAL (Sourabh, 2026-10-02): do not change `video/compositions/s1.html` or `s2.html`. Only the shared
+- S1 to S6 are FINAL (Sourabh, 2026-10-02): do not change `video/compositions/s1.html` to `s6.html` (S5 is generated
+  by `video-v8/s5/make_s5.py`: do not change it either). Only the shared
   reel-wide mix may change their audio (re-slice and re-render before the final join).
 
 ## Hard rules
