@@ -120,3 +120,23 @@ $py scripts/crop_grid.py $A/v8-gridO.png $A s7a-game s7a-phone s7a-freeze s7b-co
 $py scripts/crop_grid.py $A/v8-gridP.png $A s7b-guilt s8a-door s8a-clock s7b-guilt2
 scripts/upscale_art.sh $A/s7a-{game,phone,freeze}.png $A/s7b-{cover,guilt,guilt2}.png $A/s8a-{door,clock}.png
 ```
+
+S7 cover lift (2026-10-02, reviewer note: show the lift, real kaju katli). Fresh chat
+https://chatgpt.com/c/6abfcda3-f528-83e8-b79b-72c1f38c378d, uploaded `s7b-cover-hd.png`, two single-image edits (one
+attempt each, no redos): (a) `s7b-cover-closed` the same shot with the dome still closed on the thali, his hand on the
+knob; (b) `s7b-cover-lifted` the original lifted pose with the sweets redrawn as two thin diamond kaju katli with silver
+varq. Both are 934x1685 full frames from the same chat and match each other closely (thali, desk, lamp, keyboard), so no
+paste-back was needed. Upscaled with `scripts/upscale_art.sh` to 1440x2598. `s7b-cover` (O4, thick white blocks) is no
+longer used.
+
+## Cover poster (2026-10-02)
+
+Fresh chat https://chatgpt.com/c/6abfd8c2-34d8-83ee-8b3a-3f1ef005dfb5, uploaded `brand/characters/mummy-beta-sheet.png`,
+`s6a-bed-sad.png`, `s7a-game.png`. One attempt (of 3 allowed), kept: `cover-poster.png` (941x1672, single image, no
+text): same night, two rooms split by one centre wall; Mummy in bed lit amber by her phone (left), Sourabh at his
+desk lit blue by the monitor (right); dark top third for the title. Used by `cover/cover.html` (Cinzel and Great
+Vibes, OFL, in `video/assets/fonts/`).
+
+```bash
+scripts/upscale_art.sh $A/cover-poster.png
+```

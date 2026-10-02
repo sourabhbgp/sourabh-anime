@@ -41,3 +41,24 @@
 # --- S6 (82.06 to 96.06, 14.0 s): silent. Light switch click at S6-local 0.9, screen-off click at 11.5 (both very soft)
 82.96  media/sfx/make/kenney/kenney_interface-sounds/Audio/switch_007.ogg 0.20  0  0.3
 93.56  media/sfx/make/kenney/kenney_interface-sounds/Audio/click_003.ogg  0.16
+# --- S7 (96.06 to 111.42): S7-local + 96.06. Loud game opening (three shots), a very soft phone buzz as the desk phone
+#   lights, the game dropping under the voice note, cloth as the headphones come off (3.15), two far muffled hits while
+#   he is frozen, then nothing; a soft steel clink as he lifts the cover (11.70, the lift cut). The echoes are in the voice track.
+96.14  media/sfx/make/game-shot-1.wav  0.10
+96.39  media/sfx/make/game-shot-3.wav  0.09
+96.46  media/sfx/phone-buzz.mp3        0.08
+96.64  media/sfx/make/game-shot-2.wav  0.10
+97.36  media/sfx/make/game-shot-1.wav  0.05
+98.16  media/sfx/make/game-shot-3.wav  0.04
+98.81  media/sfx/make/game-shot-2.wav  0.035
+99.21  media/sfx/make/kenney/kenney_rpg-audio/Audio/cloth1.ogg            0.18
+99.36  media/sfx/make/game-shot-1.wav  0.025
+99.56  media/sfx/make/game-shot-2.wav  0.02
+107.76 media/sfx/make/kenney/kenney_impact-sounds/Audio/impactMetal_light_000.ogg 0.10
+# --- S8 (112.92 to 133.59): S8-local + 112.92. Clock shot 0.0 to 3.7 only: four faint one-shot ticks (tick, tock) on the
+#   second hand's steps at S8-local 0.4, 1.4, 2.4, 3.4. Each trim starts 0.10 s before its transient (past the 0.08 s fade-in),
+#   so the line time is the step minus 0.10. Nothing else (the narrator and the music carry the rest).
+113.22 media/sfx/clock-tick.mp3  0.08  0.90  0.30
+114.22 media/sfx/clock-tick.mp3  0.08  0.40  0.30
+115.22 media/sfx/clock-tick.mp3  0.08  0.90  0.30
+116.22 media/sfx/clock-tick.mp3  0.08  0.40  0.30

@@ -126,8 +126,8 @@ even in the gaps, so silent beats felt empty. Targets (measure with ffmpeg ebur1
 Music never restarts at scene joins, so scene builders no longer make their own music or run `s<n>/mix.sh` (kept only as history).
 One bed for all of part 1 lives in `video-v8/mix/`: `music.sh` (Hand Trolley from 0, qsin fade out S4+0.5-3 to S4+0.5, overlapped
 by the sad cue `SAD=` (levelled, from `SAD_OFF` s into the track) fading in from S4-1.2 over 3 s, running on through S7, qsin crossfade at
-S8 start into `END=` (none when END == SAD); scene times read from assembly.json; ducked with `duck_expr.py` (short pauses of 0.25 to 1.2 s lift the music part way, so it never drops out under a breath), a little higher in silent S4 and S6; the light cue starts `LIGHT_OFF`=0.8 s into its track), `foley.txt` + `foley.sh` (cues at REEL time), `mix.sh` (voice + music + foley, one loudnorm pass
-I=-14 TP=-1.5 -> `mix/mix-full.wav`), `slice.sh <n>` (scene window from `assembly.json` -> `video-v8/s<n>/mix.wav`).
+S8 start into `END=` (none when END == SAD); scene times read from assembly.json; ducked with `duck_expr.py` (short pauses of 0.25 to 1.2 s lift the music part way, so it never drops out under a breath), a little higher in silent S4 and S6; the light cue starts `LIGHT_OFF`=0.8 s into its track), `foley.txt` + `foley.sh` (cues at REEL time), `mix.sh` (voice + music + foley, static gain to
+I=-14 then a 4x oversampled true-peak limiter at -1.5 dBTP or under -> `mix/mix-full.wav`; the light cue's rests are bridged by `light_fill.py`), `slice.sh <n>` (scene window from `assembly.json` -> `video-v8/s<n>/mix.wav`).
 Builder: add your scene's foley lines to `video-v8/mix/foley.txt` (`time file gain [src_start src_dur]`, reel time, under your
 scene header), run `zsh video-v8/mix/mix.sh`, then `zsh video-v8/mix/slice.sh <n>`, copy to `render/assets/audio/mix.wav`, render.
 Adding foley changes the loudnorm gain slightly for the whole reel, so re-slice and re-render finished scenes before the final join.

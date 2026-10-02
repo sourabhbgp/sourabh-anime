@@ -157,6 +157,14 @@ The sad cue carries the silent scene about 6 dB under the dialogue level (see Mu
 - Levels (music stem short-term, dialogue about -19 before loudnorm): silent S4 -24.7 to -27, S6 -24 to -26 (about 6 under);
   gaps about -25.5 to -27 (7 to 8 under); under speech S1 to S3 about -34, S5 about -35 to -36, S8 about -33.5 (15 to 17 under).
   Ducking: GAP -3.5 dB, SP -13.5 (to S4), SP_SAD -12 (from S4), SILENT_UP +1 in S4 and S6 (windows read from assembly.json).
+- Rest fill (2026-10-02, full review): Touching Moments Two rests between phrases; where a rest hit a gap or a join the music fell
+  to about -44 LUFS momentary (S1 hold 5.5 to 6.4, S1/S2 join 19.1, S2/S3 join 40.0). `mix/light_fill.py` crossfades in a soft
+  wash of the same cue (long dark reverb, gain-ridden, 0.25 s look-ahead so note onsets are not boosted) over reel 3.6 to 6.6
+  (-24 dB RMS), 10.4 to 12.4, 18.4 to 22.0, 33.3 to 34.9 and 38.7 to 40.5 (-28). LIGHT_OFF stays 0.8 (an offset search of 0 to
+  15 s could not clear every rest). Music at mix gain now: S1 hold -28 to -25 short-term (-28 to -19 momentary), 19.1 about -25
+  momentary, 40.0 about -24; short-term never under -32 except the S3/S4 turn (47.8 to 49.0) and the S5 scold hole (71.9 to 74.8).
+- Final level (2026-10-02): `mix.sh` no longer uses loudnorm (it fell back to dynamic mode); one static gain to -14 LUFS and a 4x
+  oversampled alimiter at -1.9 dB: mix-full.wav -14.1 LUFS, -1.9 dBTP (the AAC in v8-part1.mp4 reads -1.54 dBTP).
 
 Art: grid J (`media/art/v8-gridJ.png`): J1 `s4i-ots`, J2 `s4i-look` (long version only), J3 `s4i-pillow`. Derived:
 `video/assets/img/v8/s4i-ots-front.png` (s4i-ots-hd with the grey screen cut out by colour key inside the screen quad,
@@ -222,7 +230,7 @@ the tear glint and streak overlay were removed). Nothing is cut out of a panel a
 | 1 | 0.00 to 2.40 | Her room, lamp on; she stands at the switch by the door, back to us. Click at 0.90: a darker copy plus a cool blue multiply come in over 0.08 s and the lamp shade goes dark; a soft slanted cool wash from the window side (large linear plus very wide radial anchored off frame right, screen blend, low opacity; no spotlight oval) | s6a-switch | push 1.03 to 1.065 on her | switch click (Kenney switch_007, 0.20, 0.3 s trim) at reel 82.96 |
 | 2 | 2.40 to 4.20 | Hard cut: she lies in the dark, the phone face down by her hand, the line of hall light under the door | s6a-dark | push 1.03 to 1.06 on her | Sad Trio |
 | 3 | 4.20 to 6.40 | Hard cut: she lies in bed holding the phone up (its back to us). Her face: deep, quiet sadness (heavy lids, eyes fixed on the phone, brows drawn up in the middle, mouth corners down; no tears). At 4.50 she wakes it: soft warm glow (round 3: opacity about half, wider falloff, amber, no white halo) comes up on her face and the phone edge | s6a-bed-sad | push 1.03 to 1.07 on her face | Sad Trio |
-| 4 | 6.40 to 9.35 | Hard cut: full-frame phone: our own lock screen, "11:48", padlock, NO notifications; wallpaper is the class 2 photo with crayon "Happy Birthday Mummy" on the card band, ONE layout shared with shot 5 (photo 1050 px wide, left -110, top 500 in screen units; full lettering visible here; moved up 100 from 600 on 2026-10-02 so the thumb sits on his cheek) (photo on screen about 5.1 s with shot 5). Her hand mostly out of frame: three fingertips about 40 px past the left edge, the thumb tip at the bottom right; skin shaded from the screen side, soft dark-brown line, 1.3 px blur, soft shadow on the screen | HTML + `s6-photo.png` | push 1.00 to 1.05 toward his face | Sad Trio |
+| 4 | 6.40 to 9.35 | Hard cut: full-frame phone: our own lock screen, "10:45" (was 11:48; changed 2026-10-02 after the full review so it comes before S7's 11:02 and S8's 11:05), padlock, NO notifications; wallpaper is the class 2 photo with crayon "Happy Birthday Mummy" on the card band, ONE layout shared with shot 5 (photo 1050 px wide, left -110, top 500 in screen units; full lettering visible here; moved up 100 from 600 on 2026-10-02 so the thumb sits on his cheek) (photo on screen about 5.1 s with shot 5). Her hand mostly out of frame: three fingertips about 40 px past the left edge, the thumb tip at the bottom right; skin shaded from the screen side, soft dark-brown line, 1.3 px blur, soft shadow on the screen | HTML + `s6-photo.png` | push 1.00 to 1.05 toward his face | Sad Trio |
 | 5 | 9.35 to 12.00 | HARD CUT at 9.35 (was a 0.5 s dissolve 9.10 to 9.60; no frame shows both) to her thumb on the screen, thumb on his cheek (photo identical to shot 4: width 1050 px in screen space, left -110, top 500, so the thumb rests on his cheek side, the gap-tooth grin stays clear and "Happy Birthday Mu" shows; the photo reaches past the screen edge, no mirrored fill) (`s6a-thumb-front.png` keeps thumb and bezel in front). Screen off at 11.50: dark glass in 0.12 s, glow goes, shot dims | s6a-thumb | push 1.03 to 1.07 on the thumb | screen-off click (click_003, 0.16) at reel 93.56 |
 | 6 | 12.00 to 14.00 | Hard cut: dark. She lies with the phone face down, moonlit window, hall light line, her face still and sad (the art has no tear; the tear overlay was removed 2026-10-02), no sound | s6a-dark | push 1.03 to 1.08 on her face | Sad Trio |
 
@@ -235,6 +243,86 @@ hd (792, 1252), tilted 6.4 degrees, red 222,36,36); `s6a-thumb-front.png` = s6a-
 `media/art/screens/s6a-thumb-screen-mask.png`. Screen quad on s6a-thumb-hd (line fit to the mask edges, grown 3.5 %):
 TL 650,405 TR 1061,455 BL 502,1271 BR 921,1333. Panels from `v8-gridN.png` (N1 to N4); s6a-bed is replaced by `s6a-bed-sad` (see ART-MAP). s6a-bed shows the back of the
 phone, so nothing is composited there.
+
+## S7. His room, the voice note (96.06 to 112.92, the turn, then SAD; scene time 0 to 16.86)
+
+Built 2026-10-02 (`video/compositions/s7.html`, generated by `video-v8/s7/make_s7.py`; render `out/v8-s7.mp4`). Voice
+(scene time, silencedetect -40 dB): Neha (phone-filtered) "Bhaiya!" 0.80 to 1.26, "Mummy ko birthday wish kiya na?" 1.45 to
+3.02, "Kya gift diya?" 3.42 to 4.11; echoes e1 5.01 to 6.75, e2 7.10 to 9.20, e3 (his own, louder) 9.54 to 11.36; silence
+11.23 to 16.86. No stickers, no comic sounds, NO tears (Sourabh: the guilt is the face and the hands on his head; the small
+painted tear drop on s7b-guilt2 is retouched out in the derived image, s7b-guilt is not used). Only whole-panel pushes
+(start 1.03, at or under 1.08) plus a slow sideways drift on the memories; overlays are our screens, light, mouths, grade.
+
+His game on the monitor sliver: the screen quads are fitted to the masks (top, bottom and left edges as lines) with the right
+edge put at x 1470 (30 px past the panel), so the virtual screen (VW x 1200 square units) is just the visible part and our HUD
+is left-aligned in it: "1 LEFT" pill, "KILLS 7", squad bars, ammo "24", muzzle flashes. Quads (hd px, TL TR BR BL, VW):
+s7a-game 1337,927 1470,909 1470,1361 1329,1309 (394); s7a-freeze 1253,830 1470,797 1470,1280 1262,1216 (586);
+s7b-guilt2 1304,850 1470,824 1470,1240 1305,1190 (524). ELIMINATED: the game greys and darkens, a dark red band, white
+Bebas Neue caps (OFL, `video/assets/fonts/bebasneue-regular.ttf`) sized to 84 % of the visible width (107 units on freeze,
+about 22 px cap height in frame), a faint red spill on the wall beside it.
+Phone insert: our own voice note card (indigo, amber play button and waveform, "Neha", "voice note", avatar "N", 11:02;
+no green, no ticks) on a 600 x 1000 div warped onto the s7a-phone screen quad TL 309,1291 TR 659,1197 BR 1013,1694
+BL 624,1793 grown 5 % about its centre, clipped by the mask so his thumb stays in front; the play button sits under the
+thumb tip. Desk phones lit from the buzz: s7a-game 1012,1630 1106,1623 1176,1688 1078,1704; s7a-freeze 1010,1474
+1093,1471 1170,1517 1086,1529.
+
+| # | Scene time | Shot | Panel | Move | Voice / sound |
+|---|---|---|---|---|---|
+| 1 | 0.00 to 0.80 | Loud: he leans in, winning; three shots (muzzle flash, screen light flickers); at 0.40 the desk phone lights | s7a-game | 1.03 to 1.05 | game shots, soft buzz |
+| 2 | 0.80 to 3.15 | Insert: his thumb taps (ripple 0.80), play turns to pause, the waveform fills amber over her 3.3 s, timer 0:00 to 0:03 | s7a-phone | 1.03 to 1.07 on the screen | Neha "Bhaiya! Mummy ko birthday wish kiya na?" |
+| 3 | 3.15 to 4.85 | He froze, headphones slid down to his neck; cool grade and vignette come in; behind him the game is hit twice (3.30, 3.50, soft red edge), ELIMINATED at 3.66, unnoticed. Grey dip from 4.55 | s7a-freeze | 1.03 to 1.06 (origin right, the sliver stays) | "Kya gift diya?", cloth as the headphones come off |
+| 4 | 4.85 to 6.92 | Memory, grey: her hopeful twirl, lip flap on the echo | s1a-twirl | 1.04 to 1.075, drift 14 px left | e1 "kaisi lag rahi hoon?" |
+| 5 | 6.92 to 9.37 | Memory, grey: she offers the box | s3h-give | 1.04 to 1.075, drift 14 px right | e2 "kaju katli bhi laayi hoon" |
+| 6 | 9.37 to 11.20 | Memory, a little less grey: his own angry face (S5 game on his screen); the cut waits for the echo tail (voice ends 11.36, mouth closed from 11.17) | s5r-angry | 1.04 to 1.08, drift 12 px left | e3 "dimaag kha rahi ho!" |
+| 7 | 11.20 to 11.70 | Back from grey: a direct 0.5 s cross-dissolve (10.95 to 11.45) from memory e3 into the covered thali, his hand on the dome's knob | s7b-cover-closed | 1.03 to 1.07 on the kheer, one push across shots 7 and 7b | quiet |
+| 7b | 11.70 to 12.60 | HARD CUT on the clink: dome lifted, kheer and two thin diamond kaju katli with silver varq | s7b-cover-lifted | (same push continues) | soft steel clink at 11.70 |
+| 8 | 12.60 to 16.86 | Silent: wide, head bowed, both hands on his head; the dead game behind him | s7b-guilt2 | 1.03 to 1.07 on him | silence, the sad cue |
+
+Grey dips (flat #4A4D54, full at the cut, 0.3 s in and out) between the memories only: 4.55/4.85/5.15, 6.62/6.92/7.22, 9.07/9.37/9.67. The
+fourth dip (10.95/11.20/11.45, into the present) was replaced on 2026-10-02 (full review: a flat grey frame at reel 107.3 to 107.5) by
+the cross-dissolve (`XF` in `make_s7.py`).
+Cover grade (2026-10-02 review): the cover pair was the warmest shot; now `filter: saturate(.5) brightness(.88)` plus the #2E4A6B multiply at 0.34, close to the guilt shot (frame mean R minus B about 20 vs 16). The lift cut moved from 11.25 to 11.70 (11.25 was 0.05 s after the new 11.20 cut), the clink cue with it (`foley.txt` 107.76).
+Sound S7 (reel-wide mix): 11 foley lines in `foley.txt` under S7 (shots at 0.10 to 0.035 falling, buzz 0.08, cloth1 0.18,
+two far hits 0.025 and 0.02, impactMetal_light_000 0.10 at the lift cut 11.70). Length (2026-10-02): the guilt hold was lengthened by 1.5 s: S7 is 16.86 s, shot 8 (s7b-guilt2) now 12.60 to 16.86 (4.26 s, push 1.03 to 1.07). Music over the "S7 silent face" window (108.42 to 112.92) sits 5 dB lower (S7_DIP in `mix/music.sh`, 1 s ramps, 1 s return after S8 starts) so the hold stays near -24 LUFS short-term.
+
+## S8. The clock, her door, the ask (112.92 to 133.59, SAD, then a calm end card; scene time 0 to 20.665)
+
+Built 2026-10-02 (`video/compositions/s8.html`; render `out/v8-s8.mp4`, 20.665 s). Narrator only (no lip flap). Voice (scene
+time, silencedetect + whisper): "Gyarah baj chuke hain..." 0.00 to 1.52, "dukaanein bhi band ho gayi hain." 1.84 to 3.39,
+"Aur Mummy ka birthday khatam hone mein" 3.96 to 6.1, "bas ek ghanta bacha hai." 6.16 to 7.86, hold to 8.86; "Aap Sourabh
+hote, toh kya karte?" 8.86 to 11.14, "Comment mein batao." 11.32 to 12.38, share line 12.76 to 17.32, "aur part 2 ke liye"
+17.5 to 18.7, "follow karo." 18.9 to 19.62, hold to 20.665. Every push starts at 1.03 (white gutter slivers: s8a-clock right,
+s8a-door left, s7b-guilt2 left; checked on the render, none show). No stickers, no pops, no bouncy easing, no sparkles.
+
+| # | Scene time | Shot | Panel | Move | Voice |
+|---|---|---|---|---|---|
+| 1 | 0.00 to 3.70 | The wall clock in the dark hall. OUR hands in SVG on the blank face read 11:05 (hour 332.5 deg, minute 30 deg), dark navy with a soft shadow; 60 muted tick marks and numerals 1 to 12 (Baloo 2) so it reads at a glance; a thin muted red second hand from :20 steps 6 deg at 0.4, 1.4, 2.4, 3.4 (0.07 s, power2.out) | s8a-clock | push 1.03 to 1.075 on the dial (frame 601, 618) | "Gyarah baj chuke hain... dukaanein bhi band ho gayi hain." |
+| 2 | 3.70 to 6.10 | From his doorway: the dark hall, her shut door, the warm line of light under it (our soft screen-blend glow on the line breathes once) | s8a-door | push 1.03 to 1.08 toward her door | "Aur Mummy ka birthday khatam hone mein" |
+| 3 | 6.10 to 20.665 | Him from the bed side, head bowed, hands in his hair; the game left on his monitor, dim, blurred and still (s5-game warped onto the screen mask, brightness .42). From 8.05 the end card plays over this same moving shot: a soft dark band (linear gradient, y 410 to 1330, up to .56) fades in behind the text over 0.8 s, no blur; only the last 2.5 s (from 18.165) the whole frame darkens to .6 | s7b-guilt2 | one even push 1.03 to 1.10 (linear, 6.10 to the end, so it never stops) plus the 26 px / 14 px drift | "bas ek ghanta bacha hai." then beat 15 |
+
+End card (Hinglish only, Baloo 2, warm off-white, column centred at x 510 inside x 60 to 960, text y 540 to 1175): each line
+fades in over 0.75 s with a 12 px rise (sine.out), just before the narrator says it: "Aap Sourabh hote / toh kya karte?" (80 px)
+at 8.55; a line-drawn speech bubble plus "Comment karo" (60 px, warm gold) at 11.00; "Part 2 jald aa raha hai" (50 px, softer)
+at 17.15; a "Follow" outline chip (54 px) at 18.45. Nothing new after 19.2, so "Follow" holds over the last 1.0 s.
+Added 2026-10-02 (fix): a share line, a small SVG paper-plane icon plus "Us bhai ya behen ko bhejo" (52 px, warm gold, top 902,
+between "Comment karo" and "Part 2"), fades in at 14.45 (just before "bhejo", spoken about 14.6 to 15.17) so the long share ask (12.85
+to 17.31) is no longer an empty stretch. The background under the card drifts 26 px left and 14 px up (sine.inOut,
+8.05 to the end) on top of the push (still 1.03 to 1.10, no part-warps).
+Changed 2026-10-02 (full review: the blurred dark card was static for about 15 s): the blur layer is gone; his shot stays visible
+and moving under the card, the text sits on a soft dark gradient band, and only the last 2.5 s go to the darker card.
+
+Sound S8 (reel-wide mix): four faint one-shot ticks in `foley.txt` under S8 (`clock-tick.mp3`, tick and tock trims of 0.30 s,
+gain 0.08, foley peak about -28 dBFS) on the second hand's steps, clock shot only; nothing else. Sad Trio under the narrator
+from the reel-wide bed. Re-sliced 2026-10-02 (`slice.sh 8`): pauses read about -28 dB RMS (about -26 LUFS short-term), the music is there.
+The scene MP4's audio is muxed from `s8/mix.wav` after the HyperFrames render (HyperFrames attenuated this hot slice by 7.5 dB: integrated
+-12.5 became -20.0 LUFS; the mux keeps it exact).
+
+Departures: the orchestrator's order was door, then clock. The clock opens S8 instead, so it is on screen while the narrator says
+"Gyarah baj chuke hain" (0.00 to 1.52); the door then carries "Aur Mummy ka birthday khatam hone mein" and he comes back on
+"bas ek ghanta bacha hai". A sub-second door shot before the clock would break the sad pace. Continuity: his monitor here shows
+the game dim and still; S7's last shot of him (s7b-guilt / guilt2) must agree. Panels: `v8-gridP.png` (P2 s8a-door, P3 s8a-clock,
+P4 s7b-guilt2). Derived: `video/assets/img/v8/s7b-guilt2-scr.png` (alpha = `media/art/screens/s7b-guilt2-screen-mask.png`);
+screen quad on s7b-guilt2-hd TL 1308,850 TR 1760,812 BR 1760,1240 BL 1303,1188 (right side extended past the panel edge, the mask clips it).
 
 ## Open items (Sourabh)
 

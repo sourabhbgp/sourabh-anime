@@ -35,7 +35,7 @@ seq = [
  ('echo', echo('s1/f1', '02-kaisi', 3, 6, 'e1')), 0.35,
  ('echo', echo('s3/f1', '07-prasad', 8, 12, 'e2')), 0.35,
  ('echo', echo('s5/f2', '10-dimaag', 4, 9, 'e3', -20)), 1.0,
- ('S7 silent face', None), 3.0,
+ ('S7 silent face', None), 4.5,                                # S7 builder: guilt hold 4 to 4.5 s at a sad pace
  ('S8', beat('s8/n1', '14-ghanta')), 1.0,
  (None, beat('s8/n1', '15-follow')), 1.0,
 ]

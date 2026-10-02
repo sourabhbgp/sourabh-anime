@@ -252,12 +252,13 @@ window.__timelines = window.__timelines || {};
       tl.to(P(s + "dmg"), { opacity: 0.8, duration: 0.08, ease: "none" }, BEEP + 0.25); tl.to(P(s + "dmg"), { opacity: 0, duration: 0.4, ease: "sine.out" }, BEEP + 0.37);
     }
     // cool, darker grade from the silent kitchen on (sad mode); the spoon shot eases into it
-    set0(P(s + "cool"), { opacity: 0 });
-    // kitchen shots (g, j) take the strong grade (30 %) plus a dim layer that pulls the warm highlights down
-    set0(P(s + "dim"), { opacity: 0 });
+    // one set per layer (two tl.set calls at time 0 on one element raced on seek and left shot j ungraded
+    // except for one frame at 15.80); shot j is graded from its first frame
+    let coolV = 0, dimV = 0;
+    if (s === "j") { coolV = 0.30; dimV = 0.16; }
+    else if (s !== "g" && t0 > 10.2) coolV = 0.16;
+    set0(P(s + "cool"), { opacity: coolV }); set0(P(s + "dim"), { opacity: dimV });
     if (s === "g") { tl.to(P(s + "cool"), { opacity: 0.30, duration: 2.5, ease: "sine.inOut" }, t0); tl.to(P(s + "dim"), { opacity: 0.16, duration: 2.5, ease: "sine.inOut" }, t0); }
-    else if (s === "j") { set0(P(s + "cool"), { opacity: 0.30 }); set0(P(s + "dim"), { opacity: 0.16 }); }
-    else if (t0 > 10.2) set0(P(s + "cool"), { opacity: 0.16 });
   });
   tl.set({}, {}, DUR);
   window.__timelines[SID] = tl;

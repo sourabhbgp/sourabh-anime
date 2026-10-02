@@ -28,6 +28,14 @@ VOICE=media/voice/part1/voice-full.wav
 #   the cost is a softer last 0.7 s before the S2 join (offsets 0 to 6 s compared on every voice pause up to reel 46).
 LIGHT_OFF=${LIGHT_OFF:-0.8}
 ffmpeg -y -hide_banner -loglevel error -ss $LIGHT_OFF -i $LIGHT -af "loudnorm=I=-22.5:TP=-2,aresample=48000,afade=t=in:d=0.3" -ac 2 $W/light-lev.wav
+# LIGHT_FILL (2026-10-02, full review of part 1): the piano has a rest between phrases about every 6 to 8 s. Where one lands on
+#   a gap, a scene join or long ducked speech the music fell to -40 to -49 LUFS momentary in this stem (reel 5.5 to 6.4 S1 hold,
+#   19.1 S1/S2 join, 40.0 S2/S3 join, 10.7 to 12.2 and 33.9 to 34.7 under speech). light_fill.py crossfades in a soft wash of the
+#   same cue (long dark reverb, gain-ridden to FILL_DB RMS with a 0.25 s look-ahead so note onsets are never boosted) over each
+#   window (reel time, 0.45 s qsin ramps; "@dB" sets one window's own level: the S1 hold gap is short, so it sits higher). No offset search fixed them all (0 to 15 s tried; the best worst case was -39).
+#   The S3/S4 turn rest (reel 47.9 to 49.3) stays: the dip into S4 is intended.
+LIGHT_FILL=${LIGHT_FILL:-3.6-6.6@-24,10.4-12.4,18.4-22.0,33.3-34.9,38.7-40.5}; FILL_DB=${FILL_DB:--28}
+[[ -n "$LIGHT_FILL" ]] && { /Users/sourabh/Desktop/instagram-brand/.venv-parler/bin/python video-v8/mix/light_fill.py $W/light-lev.wav $W/light-fill.wav "$LIGHT_FILL" $FILL_DB 30 && mv $W/light-fill.wav $W/light-lev.wav; }
 TOTAL=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $VOICE)
 # scene starts from assembly.json: S4 S5 S6 S7 S8
 read S4 S5 S6 S7 S8 <<< $(python3 - <<'PY'
@@ -68,7 +76,12 @@ H1=$(python3 -c "print(round($H0+0.15+$HOLE_HOLD+$HOLE_IN,3))")
 HOLE="(1-0.98*min(clip((t-$H0)/0.15,0,1),clip(($H1-t)/$HOLE_IN,0,1)))"
 [[ "$HOLE_HOLD" == "0" ]] && HOLE=1
 DIP="pow(10,-($DIP_DB*min(clip((t-$H0)/0.6,0,1),clip(($V0+0.6-t)/0.8,0,1)))/20)"
-EF="($E)*pow(10,($SILENT_UP*($BUMP))/20)*$HOLE*$DIP"
+# S7 silent face (marker "S7 silent face" to S8, 2026-10-02): the hold read -18 LUFS short-term; target about -24, so the music
+#   sits S7_DIP dB lower (1 s ramp in at the marker, held to S8, 1 s ramp back up after S8 starts).
+S7F=$(python3 -c "import json;a=json.load(open('media/voice/part1/assembly.json'));print([x['t'] for x in a if x['scene']=='S7 silent face'][0])")
+S7_DIP=${S7_DIP:-5}
+S7DIP="pow(10,-($S7_DIP*min(clip((t-$S7F)/1,0,1),clip(($S8+1-t)/1,0,1)))/20)"
+EF="($E)*pow(10,($SILENT_UP*($BUMP))/20)*$HOLE*$DIP*$S7DIP"
 SD=$(python3 -c "print(int($SAD_IN*1000))")
 HT="[0:a]$ST,atrim=0:$HT_OUT_E,asetpts=PTS-STARTPTS,volume=${HT_G}dB,afade=t=out:st=$HT_OUT_S:d=$(python3 -c "print($HT_OUT_E-$HT_OUT_S)"):curve=qsin[ht]"
 if [[ "$END" == "$SAD" ]]; then
