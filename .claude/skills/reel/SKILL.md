@@ -209,13 +209,17 @@ The title must read as natural Hindi on its own: no half-phrases.
 - Studio (chrome-devtools, his Chrome): switch to the channel first
   (`youtube.com/channel_switcher?next=https://studio.youtube.com/channel/UC6JqCn5_hmCc8SjBTrWXadA`;
   Studio opens on another channel by default). Set the title with `fill`, not select-all and type
-  (Studio prefills the file name and select-all missed it once: "final youtubeAaj..."). Upload, title (the caption's first line), description
+  (Studio prefills the file name and select-all missed it once: "final youtubeAaj..."). Follow the Scrapemill flow (`/Users/sourabh/Desktop/scrapeforge-videos/.claude/skills/youtube-publish/SKILL.md`):
+  save as Unlisted (if Studio leaves it a draft while checks run, Edit draft and save Unlisted again after
+  "Checks complete"), an independent agent verifies the logged-out page against publish-youtube.md, then he makes it
+  Public. Upload, title (the caption's first line), description
   (caveat, question, AI line, full MacLeod credit, hashtags), Not made for kids, paid promotion
   No, AI use No (animated), language Hindi, category Education (Sourabh). Upload
   `cover/cover.png` as the thumbnail BEFORE handing over (channel is phone-verified since
   2026-09-29); if an upload is ever refused, stop and tell him before he publishes. Stop at
-  Publish. After he publishes, do the rest yourself: post and pin the comment question (a scripted
-  or devtools click on "Pin" did not take on reel three; he pinned it; his YouTube flow notes are
+  Publish. After he publishes, do the rest yourself: post and pin the comment question (reel four, 2026-10-02:
+  worked via devtools: insertText into `ytd-commentbox #contenteditable-root`, the thread's action menu, Pin, then the
+  dialog's Pin; check "Pinned by @thesourabhanime"; reel three's click had not taken; his YouTube flow notes are
   still to come, so do not redesign this step before he gives them).
 
 ## Settings that matter

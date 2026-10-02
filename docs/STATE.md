@@ -18,7 +18,7 @@ branch `reel/04-mummy-birthday`, NOT merged to main). **Read this first.**
 - **Video (v8), built by agents** (`projects/everyday-ai-mummy-birthday-hi/video-v8/SCENE-BRIEF.md` is the builders'
   brief; one builder per scene, a fresh reviewer scores, Sourabh sees only 8.5+). Status 2026-10-02 evening:
   ALL 8 scenes done; master APPROVED (`out/final-instagram.mp4`, 133.6 s); YouTube variant `out/final-youtube.mp4`
-  uploaded UNLISTED 2026-10-02 (youtube.com/shorts/tUDuV2YWA8k), verified; Sourabh makes it Public. Instagram ready
+  PUBLISHED on YouTube 2026-10-02 (youtube.com/shorts/tUDuV2YWA8k), comment question pinned. Instagram ready
   (cover/cover.png poster, publish.md), to stage on 2026-10-03 at his chosen time; S5 and S6 art in progress (fresh ChatGPT art chat per batch, link in `media/art/ART-MAP.md`); S7, S8 next.
   Timing source of truth: `video-v8/assemble.py` (only gaps editable) -> `media/voice/part1/assembly.json` (126.09 s).
   Audio: ONE reel-wide mix in `video-v8/mix/` (music.sh: Hand Trolley light, Sad Trio levelled, overlapping
