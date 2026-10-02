@@ -66,3 +66,6 @@ projects/*/media/sfx/make/commons/
 projects/*/media/art/mouths/*/*
 !projects/*/media/art/mouths/*/grid.png
 !projects/*/media/art/mouths/*/box.json
+
+# reel four v8: per-scene render hosts are copies of video/ assets
+projects/*/video-v8/*/render/

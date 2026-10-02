@@ -1,0 +1,408 @@
+<!doctype html>
+<html><head><meta charset="UTF-8" /></head><body>
+<template>
+<style>
+@font-face { font-family: "Baloo 2"; font-weight: 800; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); }
+@font-face { font-family: "Baloo 2"; font-weight: 600; src: url("assets/fonts/baloo2-latin-600.woff2") format("woff2"); }
+[id="s2-root"] { position: absolute; inset: 0; }
+.stage { position: absolute; inset: 0; overflow: hidden; background: #2A1810; }
+.shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+.kb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.kb img.panel { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; }
+.mouth { position: absolute; display: block; }
+.shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,10,4,.22) 0%, rgba(20,10,4,0) 14%, rgba(20,10,4,0) 78%, rgba(20,10,4,.26) 100%); }
+.ui { font-family: "Baloo 2", sans-serif; color: #2B2340; }
+/* the phone screen: a 300x600 canvas warped onto the screen in the art */
+.scr { position: absolute; left: 0; top: 0; width: 300px; height: 600px; overflow: hidden; transform-origin: 0 0; background: #F3ECDD;
+  transform: matrix3d(0.95554148,-0.17129500,0,0.00006043,0.32540484,0.87005970,0,-0.00002817,0,0,1,0,256,872,0,1); }
+.scr svg { position: absolute; left: 0; top: 0; }
+.s-search { position: absolute; left: 16px; top: 44px; width: 268px; height: 50px; border-radius: 25px; background: #fff; box-shadow: 0 3px 8px rgba(0,0,0,.15); }
+.s-search i { position: absolute; left: 54px; top: 20px; width: 150px; height: 10px; border-radius: 5px; background: #D9D2E3; }
+.spark { position: absolute; border-radius: 50%; background: linear-gradient(135deg, #FF8A4C, #E8435A); }
+.spark svg { position: absolute; left: 18%; top: 18%; width: 64%; height: 64%; }
+.s-ask { position: absolute; left: 62px; top: 520px; width: 176px; height: 58px; border-radius: 29px; background: linear-gradient(135deg, #FF8A4C, #E8435A); box-shadow: 0 4px 10px rgba(232,67,90,.45);
+  color: #fff; font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 27px; line-height: 58px; padding-left: 58px; white-space: nowrap; }
+.s-ask svg { position: absolute; left: 16px; top: 14px; width: 30px; height: 30px; }
+.s-sheet { position: absolute; left: 0; top: 600px; width: 300px; height: 380px; border-radius: 26px 26px 0 0; background: #fff; box-shadow: 0 -4px 14px rgba(0,0,0,.18); }
+.s-line { position: absolute; left: 28px; height: 12px; border-radius: 6px; background: #CFC6DC; transform-origin: 0 50%; }
+.s-mic { position: absolute; left: 112px; top: 200px; width: 76px; height: 76px; border-radius: 50%; background: linear-gradient(135deg, #FF8A4C, #E8435A); }
+.s-mic svg { position: absolute; left: 20px; top: 16px; width: 36px; height: 44px; }
+.s-ring { position: absolute; left: 112px; top: 200px; width: 76px; height: 76px; border-radius: 50%; border: 5px solid #FF8A4C; opacity: 0; }
+/* the big card above the phone (our magnified screen) */
+.lens { position: absolute; left: 70px; width: 860px; border-radius: 40px; background: #FFFFFF; box-shadow: 0 22px 50px rgba(30,12,4,.45); overflow: hidden; }
+.lens .top { position: absolute; left: 0; top: 0; right: 0; height: 10px; background: linear-gradient(90deg, #FF8A4C, #E8435A); }
+.lh { position: absolute; left: 36px; top: 30px; height: 70px; display: flex; align-items: center; }
+.lh .spark { position: relative; width: 62px; height: 62px; margin-right: 18px; }
+.lh b { font-weight: 800; font-size: 46px; line-height: 1; padding-top: 8px; color: #2B2340; }
+.listen { position: absolute; right: 36px; top: 34px; height: 62px; width: 150px; border-radius: 31px; background: #FFF0EA; }
+.listen i { position: absolute; top: 15px; width: 12px; height: 32px; border-radius: 6px; background: #E8435A; transform-origin: 50% 50%; }
+.qtext { position: absolute; left: 40px; right: 40px; bottom: 34px; top: 118px; display: flex; flex-direction: column; justify-content: flex-end; overflow: hidden; }
+.qtext p { margin: 0; font-weight: 600; font-size: 52px; line-height: 1.16; color: #2B2340; }
+.w { opacity: 0; }
+.qb { position: absolute; right: 36px; top: 120px; max-width: 760px; padding: 12px 26px 6px; border-radius: 28px 28px 8px 28px; background: #EFEAF4; color: #6B6380; font-weight: 600; font-size: 44px; line-height: 1.15; white-space: nowrap; }
+.rtext { position: absolute; left: 40px; right: 40px; top: 210px; }
+.rtext p { margin: 0; font-weight: 800; font-size: 58px; line-height: 1.12; color: #2B2340; }
+.rtext .hot { color: #E8435A; }
+.mapbox { position: absolute; left: 20px; top: 108px; width: 820px; height: 276px; border-radius: 26px; overflow: hidden; background: #F3ECDD; }
+.lbl { position: absolute; padding: 6px 18px 0; border-radius: 22px; background: #fff; box-shadow: 0 3px 8px rgba(0,0,0,.18); font-weight: 800; font-size: 40px; line-height: 50px; white-space: nowrap; color: #2B2340; }
+.chip { position: absolute; padding: 8px 26px 0; border-radius: 30px; background: #0E8C8C; color: #fff; font-weight: 800; font-size: 46px; line-height: 58px; white-space: nowrap; box-shadow: 0 4px 12px rgba(0,0,0,.25); }
+.mtext { position: absolute; left: 40px; right: 40px; top: 404px; }
+.mtext p { position: absolute; left: 0; right: 0; top: 0; margin: 0; font-weight: 700; font-weight: 800; font-size: 46px; line-height: 1.14; color: #2B2340; }
+.ptr { position: absolute; width: 0; height: 0; border-left: 26px solid transparent; border-right: 26px solid transparent; border-top: 26px solid #fff; }
+/* shot 7: full-frame cut-in on her phone screen (our own map UI), her hand holding it */
+.fs-bg { position: absolute; left: -60px; top: -60px; width: 1200px; height: 2040px; object-fit: cover; filter: blur(22px) brightness(.78) saturate(1.1); }
+.fs-ph { position: absolute; left: 92px; top: 150px; width: 896px; height: 1720px; border-radius: 86px; background: #1F1B24; box-shadow: 0 30px 70px rgba(20,8,2,.55); }
+.fs-scr { position: absolute; left: 20px; top: 20px; right: 20px; bottom: 20px; border-radius: 68px; background: #FBF8F3; overflow: hidden; }
+.fs-hd { position: absolute; left: 44px; top: 70px; height: 74px; display: flex; align-items: center; }
+.fs-hd .spark { position: relative; width: 70px; height: 70px; margin-right: 20px; }
+.fs-hd b { font-weight: 800; font-size: 54px; line-height: 1; padding-top: 8px; color: #2B2340; }
+.fs-q { position: absolute; right: 40px; top: 168px; padding: 12px 28px 4px; border-radius: 30px 30px 8px 30px; background: #EFEAF4; color: #6B6380; font-weight: 600; font-size: 44px; line-height: 1.2; white-space: nowrap; }
+.fs-map { position: absolute; left: 30px; top: 262px; width: 796px; height: 640px; border-radius: 36px; overflow: hidden; background: #F3ECDD; }
+.fs-txt { position: absolute; left: 50px; right: 46px; top: 940px; }
+.fs-txt p { margin: 0 0 14px; font-weight: 800; font-size: 50px; line-height: 1.18; color: #2B2340; }
+.fs-notch { position: absolute; left: 50%; top: 22px; width: 150px; height: 34px; margin-left: -75px; border-radius: 17px; background: #1F1B24; }
+/* sticker: Latin Hinglish, Baloo 2 800, soft */
+.stk { position: absolute; left: 80px; top: 262px; width: 840px; height: 92px; display: flex; align-items: center; justify-content: center; white-space: nowrap;
+  background: #FFFFFF; color: #2A1810; border: 6px solid #2A1810; border-radius: 30px; box-shadow: 8px 10px 0 #2A1810;
+  font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 44px; }
+.stk span { display: block; padding-top: 8px; }
+.stk em { font-style: normal; color: #E8435A; }
+.stk s { text-decoration: none; color: #9A8C80; padding: 0 14px; }
+</style>
+<div id="s2-root" data-composition-id="s2" data-width="1080" data-height="1920">
+<div class="stage">
+
+<!-- INSERT: her hand, the phone, him blurred behind (used four times) -->
+<div class="shot" id="s2-ins"><div class="kb" id="s2-inskb">
+  <img class="panel" src="assets/img/v8/s1b-phone.png" alt="" />
+  <div class="scr ui" id="s2-scr">
+    <svg width="300" height="600" viewBox="0 0 300 600">
+      <rect width="300" height="600" fill="#F3ECDD"/>
+      <rect x="182" y="150" width="110" height="120" rx="14" fill="#CFE3B5"/>
+      <rect x="10" y="330" width="90" height="110" rx="14" fill="#CFE3B5"/>
+      <circle cx="150" cy="300" r="48" fill="#E9DEC8" stroke="#fff" stroke-width="14"/>
+      <g stroke="#fff" stroke-width="16" stroke-linecap="round" fill="none">
+        <path d="M-10 520 L320 380"/><path d="M40 -10 L150 300 L260 610"/><path d="M-10 230 L320 120"/><path d="M150 300 L320 300"/><path d="M-10 300 L150 300"/>
+      </g>
+      <path id="s2-sroute" opacity="0" d="M70 505 L118 392 L150 300 L196 196 L232 112" fill="none" stroke="#0E8C8C" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="70" cy="505" r="12" fill="#0E8C8C" stroke="#fff" stroke-width="5"/>
+      <g id="s2-sflag"><path d="M232 112 L232 70" stroke="#2B2340" stroke-width="5"/><path d="M232 70 L262 80 L232 92 Z" fill="#F28C28"/></g>
+      <g id="s2-spin" opacity="0"><path d="M150 300 C136 280 128 270 128 258 A22 22 0 1 1 172 258 C172 270 164 280 150 300 Z" fill="#E2457A" stroke="#fff" stroke-width="4"/><circle cx="150" cy="257" r="8" fill="#fff"/></g>
+    </svg>
+    <div class="s-search"><div class="spark" style="left:10px;top:9px;width:32px;height:32px"><svg viewBox="0 0 24 24"><path d="M12 1 C13 8 16 11 23 12 C16 13 13 16 12 23 C11 16 8 13 1 12 C8 11 11 8 12 1 Z" fill="#fff"/></svg></div><i></i></div>
+    <div class="s-ask" id="s2-sask"><svg viewBox="0 0 24 24"><path d="M12 1 C13 8 16 11 23 12 C16 13 13 16 12 23 C11 16 8 13 1 12 C8 11 11 8 12 1 Z" fill="#fff"/></svg>Ask Maps</div>
+    <div class="s-sheet" id="s2-ssheet">
+      <div class="s-line" id="s2-sl1" style="top:40px;width:240px"></div>
+      <div class="s-line" id="s2-sl2" style="top:66px;width:210px"></div>
+      <div class="s-line" id="s2-sl3" style="top:92px;width:226px"></div>
+      <div class="s-line" id="s2-sl4" style="top:118px;width:150px"></div>
+      <div class="s-ring" id="s2-sr1"></div><div class="s-ring" id="s2-sr2"></div>
+      <div class="s-mic" id="s2-smic"><svg viewBox="0 0 36 44"><rect x="10" y="2" width="16" height="26" rx="8" fill="#fff"/><path d="M4 20 C4 30 10 35 18 35 C26 35 32 30 32 20" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M18 35 L18 42" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg></div>
+    </div>
+  </div>
+  <img class="panel" src="assets/img/v8/s2-phone-front.png" alt="" />
+  <svg id="s2-finger" viewBox="0 0 120 1000" style="position:absolute;left:0;top:0;width:120px;height:1000px;overflow:visible">
+    <defs><linearGradient id="s2-fgr" x1="0" x2="1"><stop offset="0" stop-color="#F6B57A"/><stop offset=".55" stop-color="#EE9C5C"/><stop offset="1" stop-color="#D9834A"/></linearGradient></defs>
+    <path d="M60 6 C86 6 100 26 100 54 L104 170 C112 200 118 260 118 1000 L4 1000 C4 300 14 210 20 170 L22 54 C22 26 34 6 60 6 Z" fill="url(#s2-fgr)" stroke="#2A1810" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M42 20 C46 12 74 12 78 20 L79 48 C72 56 48 56 41 48 Z" fill="#FBD7B8" stroke="#B9774A" stroke-width="3"/>
+    <path d="M36 120 C50 128 72 128 86 120" stroke="#B9774A" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M44 132 C56 136 66 136 78 132" stroke="#B9774A" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M30 250 C50 258 76 258 98 250" stroke="#B9774A" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  </svg>
+  <div id="s2-tap" style="position:absolute;left:0;top:0;width:70px;height:70px;margin:-35px 0 0 -35px;border-radius:50%;border:5px solid #fff;opacity:0"></div>
+</div>
+  <!-- big card: question and reply -->
+  <div class="lens ui" id="s2-lq" style="top:576px;height:220px">
+    <div class="top"></div>
+    <div class="lh"><div class="spark"><svg viewBox="0 0 24 24"><path d="M12 1 C13 8 16 11 23 12 C16 13 13 16 12 23 C11 16 8 13 1 12 C8 11 11 8 12 1 Z" fill="#fff"/></svg></div><b>Ask Maps</b></div>
+    <div class="listen" id="s2-listen"><i id="s2-b1" style="left:30px"></i><i id="s2-b2" style="left:56px"></i><i id="s2-b3" style="left:82px"></i><i id="s2-b4" style="left:108px"></i></div>
+    <div class="qtext" id="s2-qtext"><p><span class="w" id="s2-q0">Aaj</span> <span class="w" id="s2-q1">mera</span> <span class="w" id="s2-q2">janamdin</span> <span class="w" id="s2-q3">hai...</span> <span class="w" id="s2-q4">Birla</span> <span class="w" id="s2-q5">Mandir</span> <span class="w" id="s2-q6">jaana</span> <span class="w" id="s2-q7">hai.</span> <span class="w" id="s2-q8">Raaste</span> <span class="w" id="s2-q9">mein</span> <span class="w" id="s2-q10">mithai</span> <span class="w" id="s2-q11">ki</span> <span class="w" id="s2-q12">dukaan</span> <span class="w" id="s2-q13">batao,</span> <span class="w" id="s2-q14">aur</span> <span class="w" id="s2-q15">paidal</span> <span class="w" id="s2-q16">kaise</span> <span class="w" id="s2-q17">jaaun?</span></p></div>
+    <div class="qb" id="s2-qb" style="opacity:0">...aur paidal kaise jaaun?</div>
+    <div class="rtext" id="s2-rtext" style="opacity:0"><p><span class="w" id="s2-r0">Janamdin</span> <span class="w" id="s2-r1">ki</span> <span class="w" id="s2-r2">dheron</span> <span class="w hot" id="s2-r3">shubhkaamnaayein!</span></p></div>
+    <div class="ptr" id="s2-ptr" style="left:330px;top:394px;display:none"></div>
+  </div>
+</div>
+
+<!-- shot 3: over her shoulder, her phone in hand, him on the sofa beyond, not looking -->
+<div class="shot" id="s2-ots" style="opacity:0"><div class="kb" id="s2-otskb">
+  <img class="panel" src="assets/img/v8/s2f-ots.png" alt="" />
+  <div class="scr ui" style="border-radius:26px;transform:matrix3d(0.48681673,-0.06265707,0,-0.00012531,-0.19001382,0.56727652,0,-0.00001189,0,0,1,0,672,1140,0,1)">
+    <svg width="300" height="600" viewBox="0 0 300 600">
+      <rect width="300" height="600" fill="#F3ECDD"/>
+      <rect x="182" y="150" width="110" height="120" rx="14" fill="#CFE3B5"/>
+      <g stroke="#fff" stroke-width="16" stroke-linecap="round" fill="none"><path d="M-10 230 L320 120"/><path d="M40 -10 L150 300"/></g>
+    </svg>
+    <div class="s-search"><div class="spark" style="left:10px;top:9px;width:32px;height:32px"><svg viewBox="0 0 24 24"><path d="M12 1 C13 8 16 11 23 12 C16 13 13 16 12 23 C11 16 8 13 1 12 C8 11 11 8 12 1 Z" fill="#fff"/></svg></div><i></i></div>
+    <div class="s-sheet" style="top:220px">
+      <div class="s-line" style="top:40px;width:240px"></div>
+      <div class="s-line" style="top:66px;width:210px"></div>
+      <div class="s-line" id="s2-osl3" style="top:92px;width:226px"></div>
+      <div class="s-ring" id="s2-or1"></div><div class="s-ring" id="s2-or2"></div>
+      <div class="s-mic"><svg viewBox="0 0 36 44"><rect x="10" y="2" width="16" height="26" rx="8" fill="#fff"/><path d="M4 20 C4 30 10 35 18 35 C26 35 32 30 32 20" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M18 35 L18 42" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg></div>
+    </div>
+  </div>
+</div>
+  <div class="lens ui" id="s2-oq" style="top:390px;height:290px">
+    <div class="top"></div>
+    <div class="lh"><div class="spark"><svg viewBox="0 0 24 24"><path d="M12 1 C13 8 16 11 23 12 C16 13 13 16 12 23 C11 16 8 13 1 12 C8 11 11 8 12 1 Z" fill="#fff"/></svg></div><b>Ask Maps</b></div>
+    <div class="listen"><i id="s2-ob1" style="left:30px"></i><i id="s2-ob2" style="left:56px"></i><i id="s2-ob3" style="left:82px"></i><i id="s2-ob4" style="left:108px"></i></div>
+    <div class="qtext"><p><span class="w" id="s2-oq0">Aaj</span> <span class="w" id="s2-oq1">mera</span> <span class="w" id="s2-oq2">janamdin</span> <span class="w" id="s2-oq3">hai...</span> <span class="w" id="s2-oq4">Birla</span> <span class="w" id="s2-oq5">Mandir</span> <span class="w" id="s2-oq6">jaana</span> <span class="w" id="s2-oq7">hai.</span> <span class="w" id="s2-oq8">Raaste</span> <span class="w" id="s2-oq9">mein</span> <span class="w" id="s2-oq10">mithai</span> <span class="w" id="s2-oq11">ki</span> <span class="w" id="s2-oq12">dukaan</span> <span class="w" id="s2-oq13">batao,</span> <span class="w" id="s2-oq14">aur</span> <span class="w" id="s2-oq15">paidal</span> <span class="w" id="s2-oq16">kaise</span> <span class="w" id="s2-oq17">jaaun?</span></p></div>
+  </div>
+</div>
+
+<!-- shot 7: full-frame cut-in on her phone screen -->
+<div class="shot" id="s2-fs" style="opacity:0"><img class="fs-bg" src="assets/img/v8/s1b-phone.png" alt="" /><div class="kb" id="s2-fskb">
+  <div class="fs-ph" id="s2-fsph"><div class="fs-scr ui">
+    <div class="fs-notch"></div>
+    <div class="fs-hd"><div class="spark"><svg viewBox="0 0 24 24"><path d="M12 1 C13 8 16 11 23 12 C16 13 13 16 12 23 C11 16 8 13 1 12 C8 11 11 8 12 1 Z" fill="#fff"/></svg></div><b>Ask Maps</b></div>
+    <div class="fs-q">...aur paidal kaise jaaun?</div>
+    <div class="fs-map">
+      <svg width="796" height="640" viewBox="0 0 796 640" style="position:absolute;left:0;top:0">
+        <rect width="796" height="640" fill="#F3ECDD"/>
+        <rect x="500" y="380" width="250" height="200" rx="24" fill="#CFE3B5"/>
+        <rect x="40" y="40" width="210" height="150" rx="24" fill="#CFE3B5"/>
+        <rect x="560" y="60" width="180" height="110" rx="20" fill="#E4DCCB"/>
+        <circle cx="330" cy="330" r="70" fill="#E9DEC8" stroke="#fff" stroke-width="22"/>
+        <g stroke="#fff" stroke-width="26" stroke-linecap="round" fill="none">
+          <path d="M-20 560 L820 470"/><path d="M180 -20 L330 330 L470 680"/><path d="M-20 250 L820 160"/><path d="M330 330 L820 330"/><path d="M-20 330 L330 330"/><path d="M620 -20 L700 680"/>
+        </g>
+        <path id="s2-froute" d="M90 540 L200 450 L330 330 L520 220 L690 130" fill="none" stroke="#0E8C8C" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="90" cy="540" r="22" fill="#0E8C8C" stroke="#fff" stroke-width="8"/>
+        <g id="s2-fflag"><path d="M690 130 L690 60" stroke="#2B2340" stroke-width="8"/><path d="M690 60 L742 78 L690 96 Z" fill="#F28C28"/><circle cx="690" cy="130" r="12" fill="#2B2340"/></g>
+        <g id="s2-fpin"><path d="M330 330 C306 296 290 278 290 256 A40 40 0 1 1 370 256 C370 278 354 296 330 330 Z" fill="#E2457A" stroke="#fff" stroke-width="6"/>
+          <rect x="311" y="240" width="38" height="27" rx="5" fill="#fff"/><path d="M311 248 L349 248" stroke="#E2457A" stroke-width="4"/><circle cx="330" cy="234" r="7" fill="#fff"/></g>
+      </svg>
+      <div class="lbl" id="s2-fG" style="left:120px;top:356px;font-size:42px">Gole Market</div>
+      <div class="lbl" id="s2-fB" style="left:420px;top:40px;font-size:42px">Birla Mandir</div>
+      <div class="chip" id="s2-fchip" style="left:300px;top:540px;font-size:48px;line-height:60px">21 min paidal</div>
+    </div>
+    <div class="fs-txt">
+      <p><span class="w" id="s2-fa0">Paidal</span> <span class="w" id="s2-fa1">lagbhag</span> <span class="w" id="s2-fa2">21</span> <span class="w" id="s2-fa3">minute</span> <span class="w" id="s2-fa4">lagenge.</span></p>
+      <p><span class="w" id="s2-fb0">Aapke</span> <span class="w" id="s2-fb1">raaste</span> <span class="w" id="s2-fb2">mein</span> <span class="w" id="s2-fb3" style="color:#E2457A">Gole</span> <span class="w" id="s2-fb4" style="color:#E2457A">Market</span> <span class="w" id="s2-fb5">padega,</span> <span class="w" id="s2-fb6">jahan</span> <span class="w" id="s2-fb7">mithai</span> <span class="w" id="s2-fb8">ki</span> <span class="w" id="s2-fb9">dukaanein</span> <span class="w" id="s2-fb10">hain.</span></p>
+    </div>
+  </div></div>
+  <!-- her hand: fingertips on the left edge, thumb and palm at the bottom, gold bangles, a sliver of saree -->
+  <svg id="s2-fhand" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible">
+    <defs><linearGradient id="s2-fsk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6B57A"/><stop offset=".6" stop-color="#EE9C5C"/><stop offset="1" stop-color="#D9834A"/></linearGradient>
+      <linearGradient id="s2-fgold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE08A"/><stop offset=".5" stop-color="#E9B23C"/><stop offset="1" stop-color="#B47A1C"/></linearGradient></defs>
+    <path d="M-20 1980 L-20 1700 C80 1640 160 1700 260 1800 L330 1980 Z" fill="#D81B6A" stroke="#2A1810" stroke-width="6"/>
+    <path d="M-20 1760 C70 1710 150 1750 230 1830" stroke="#E9B23C" stroke-width="26" fill="none"/>
+    <g stroke="#2A1810" stroke-width="6" stroke-linejoin="round">
+      <path d="M60 1250 C92 1236 118 1252 116 1282 L112 1330 C110 1356 84 1366 62 1356 Z" fill="url(#s2-fsk)"/>
+      <path d="M56 1400 C92 1384 120 1402 118 1434 L114 1484 C112 1510 84 1520 60 1510 Z" fill="url(#s2-fsk)"/>
+      <path d="M58 1554 C92 1540 118 1558 116 1588 L112 1632 C108 1656 82 1664 60 1654 Z" fill="url(#s2-fsk)"/>
+      <path d="M380 1990 C420 1880 520 1810 640 1790 C720 1720 790 1640 860 1610 C900 1594 930 1612 922 1650 C910 1700 860 1770 820 1830 C860 1880 880 1940 880 1990 Z" fill="url(#s2-fsk)"/>
+    </g>
+    <path d="M700 1740 C730 1730 760 1734 780 1748" stroke="#B9774A" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M868 1622 C890 1614 908 1622 910 1640" stroke="#FBD7B8" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <g stroke="#7A4E12" stroke-width="4">
+      <path d="M560 1890 C600 1810 700 1790 800 1822 L806 1858 C716 1830 626 1846 590 1906 Z" fill="url(#s2-fgold)"/>
+      <path d="M584 1934 C624 1856 726 1840 816 1872 L818 1906 C740 1882 652 1896 612 1950 Z" fill="url(#s2-fgold)"/>
+    </g>
+  </svg>
+</div></div>
+
+<div class="shot" id="s2-talk" style="opacity:0"><div class="kb" id="s2-talkkb"><img class="panel" src="assets/img/v8/s2c-talk.png" alt="" />
+  <img class="mouth" id="s2-tkm0" src="assets/img/mouths/s2c-talk/mouth0.png" style="left:270px;top:498.4px;width:270px;height:270px;opacity:1" alt="" /><img class="mouth" id="s2-tkm1" src="assets/img/mouths/s2c-talk/mouth1.png" style="left:270px;top:498.4px;width:270px;height:270px;opacity:0" alt="" /><img class="mouth" id="s2-tkm2" src="assets/img/mouths/s2c-talk/mouth2.png" style="left:270px;top:498.4px;width:270px;height:270px;opacity:0" alt="" /><img class="mouth" id="s2-tkm3" src="assets/img/mouths/s2c-talk/mouth3.png" style="left:270px;top:498.4px;width:270px;height:270px;opacity:0" alt="" /></div></div>
+<div class="shot" id="s2-smile" style="opacity:0"><div class="kb" id="s2-smilekb"><img class="panel" src="assets/img/v8/s2c-smile.png" alt="" /></div></div>
+<div class="shot" id="s2-glance" style="opacity:0"><div class="kb" id="s2-glancekb"><img class="panel" src="assets/img/v8/s2c-glance-nocord.png" alt="" />
+  <div id="s2-pglow" style="position:absolute;left:345px;top:810px;width:160px;height:160px;border-radius:50%;background:radial-gradient(circle at 50% 50%, rgba(200,230,255,.9) 0%, rgba(170,210,255,.45) 32%, rgba(150,190,255,0) 70%);mix-blend-mode:screen;opacity:0"></div>
+  <svg id="s2-glint" viewBox="0 0 40 40" style="position:absolute;left:404px;top:868px;width:40px;height:40px;overflow:visible;opacity:0"><path d="M20 2 C21 15 25 19 38 20 C25 21 21 25 20 38 C19 25 15 21 2 20 C15 19 19 15 20 2 Z" fill="#FFFFFF"/></svg>
+  <svg id="s2-gbud" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible;pointer-events:none"><defs><radialGradient id="s2-gg" cx="0.38" cy="0.32" r="0.75"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.6" stop-color="#EEEEEE"/><stop offset="1" stop-color="#B9B9B9"/></radialGradient></defs><g transform="translate(275 935) rotate(-30) scale(0.7)"><rect x="-3.8" y="2" width="7.6" height="30" rx="3.8" fill="url(#s2-gg)" stroke="#2B1A12" stroke-width="1.4" vector-effect="non-scaling-stroke"/><ellipse cx="0" cy="0" rx="10" ry="9" fill="url(#s2-gg)" stroke="#2B1A12" stroke-width="1.4" vector-effect="non-scaling-stroke"/><ellipse cx="-3" cy="-3" rx="3.2" ry="2.2" fill="#FFFFFF" opacity="0.9"/></g></svg>
+  <!-- the falter: same spot, her smile fading (hard cut as the push begins) -->
+  <div id="s2-flt" style="position:absolute;left:0;top:0;width:1080px;height:1920px;opacity:0"><img class="panel" src="assets/img/v8/s2f-falter.png" alt="" />
+    <div id="s2-fglow" style="position:absolute;left:280px;top:815px;width:160px;height:160px;border-radius:50%;background:radial-gradient(circle at 50% 50%, rgba(200,230,255,.9) 0%, rgba(170,210,255,.45) 32%, rgba(150,190,255,0) 70%);mix-blend-mode:screen;opacity:0.35"></div>
+    <svg id="s2-fglint" viewBox="0 0 40 40" style="position:absolute;left:340px;top:870px;width:40px;height:40px;overflow:visible;opacity:0"><path d="M20 2 C21 15 25 19 38 20 C25 21 21 25 20 38 C19 25 15 21 2 20 C15 19 19 15 20 2 Z" fill="#FFFFFF"/></svg>
+  </div>
+</div><div id="s2-cool" style="position:absolute;inset:0;background:rgba(40,48,80,.10);opacity:0"></div></div>
+<div class="shot" id="s2-metro" style="opacity:0"><div class="kb" id="s2-metrokb"><img class="panel" src="assets/img/v8/s2c-metro.png" alt="" />
+</div>
+  <div class="lens ui" id="s2-mcard" style="left:50px;top:250px;width:380px;height:350px;border-radius:30px">
+    <div class="top" style="height:8px"></div>
+    <div class="lh" style="left:22px;top:18px;height:52px"><div class="spark" style="width:44px;height:44px;margin-right:12px"><svg viewBox="0 0 24 24"><path d="M12 1 C13 8 16 11 23 12 C16 13 13 16 12 23 C11 16 8 13 1 12 C8 11 11 8 12 1 Z" fill="#fff"/></svg></div><b style="font-size:34px">Ask Maps</b></div>
+    <div style="position:absolute;left:16px;top:80px;width:348px;height:168px;border-radius:20px;overflow:hidden;background:#F3ECDD">
+      <svg width="348" height="168" viewBox="0 0 348 168" style="position:absolute;left:0;top:0">
+        <rect width="348" height="168" fill="#F3ECDD"/>
+        <rect x="230" y="96" width="96" height="60" rx="12" fill="#CFE3B5"/><rect x="18" y="12" width="80" height="46" rx="12" fill="#CFE3B5"/>
+        <g stroke="#fff" stroke-width="12" stroke-linecap="round" fill="none"><path d="M-10 146 L360 110"/><path d="M80 -10 L150 86 L210 180"/><path d="M-10 74 L360 26"/><path d="M150 86 L360 86"/></g>
+        <path id="s2-mroute" d="M30 140 L90 116 L150 86 L230 60 L310 38" fill="none" stroke="#0E8C8C" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="30" cy="140" r="10" fill="#0E8C8C" stroke="#fff" stroke-width="4"/>
+        <g id="s2-mflag"><path d="M310 38 L310 8" stroke="#2B2340" stroke-width="4"/><path d="M310 8 L334 16 L310 24 Z" fill="#F28C28"/></g>
+        <g id="s2-mpin"><path d="M150 86 C138 68 130 60 130 50 A20 20 0 1 1 170 50 C170 60 162 68 150 86 Z" fill="#E2457A" stroke="#fff" stroke-width="4"/><rect x="141" y="42" width="18" height="13" rx="3" fill="#fff"/></g>
+      </svg>
+    </div>
+    <div class="chip" id="s2-mchip" style="left:44px;top:266px;font-size:46px;line-height:58px">21 min paidal</div>
+  </div>
+</div>
+
+<div class="stk" id="s2-stk" style="opacity:0"><span>Maps kholo<s>&gt;</s><em>Ask Maps</em><s>&gt;</s>bolke poocho</span></div>
+<div class="shade"></div>
+</div></div>
+<script>
+window.__timelines = window.__timelines || {};
+(function () {
+  const SID = "s2", DUR = 20.96;
+  const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+  const tl = gsap.timeline({ paused: true });
+  const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+  function lipflap(tl, ids, states, t0) {
+    const el = ids.map((i) => document.querySelector('[id="' + i + '"]'));
+    let prev = -1;
+    states.forEach((s, f) => { if (s === prev) return; el.forEach((e, k) => tl.set(e, { opacity: k === s ? 1 : 0 }, t0 + f / 30)); prev = s; });
+    el.forEach((e, k) => tl.set(e, { opacity: k === 0 ? 1 : 0 }, t0 + states.length / 30));
+  }
+  const mids = (tag) => [0, 1, 2, 3].map((k) => SID + "-" + tag + "m" + k);
+  const ST = {"t1":[0,0,3,3,2,2,1,2,2,1,1,0,0,1,1,2,2,1,1,0,0,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,3,3,2,2,3,3,3,3,1,1,3,3,2,2,2,2,3,3,1,1,1,1,2,2,2,2,2,2,2,2,1,1,2,2,0,0,0,0,0,0,0,0,0,0],"t2":[0,0,0,0,0,0,3,3,3,3,1,1,0,0,0,0,0,0,0,0,3,3,3,3,2,2,3,3,1,1,2,2,2,2,0,0,3,3,2,2,3,3,2,2,1,1,2,2,0,0,0,0,0,0,0,0,0,0,2]};
+  mids("tk").forEach((i, k) => set0(document.querySelector('[id="' + i + '"]'), { opacity: k === 0 ? 1 : 0 }));
+
+  // ---- cuts (hard) ----
+  const ALL = ["ins", "ots", "talk", "smile", "fs", "glance", "metro"];
+  const CUTS = [["ins", 0], ["talk", 1.95], ["ots", 4.75], ["talk", 7.45], ["ins", 9.40], ["smile", 11.60], ["fs", 13.30], ["glance", 16.85], ["metro", 19.40]];
+  ALL.forEach((s) => set0(P(s), { opacity: s === "ins" ? 1 : 0 }));
+  CUTS.forEach(([s, t]) => { if (t === 0) return; ALL.forEach((o) => tl.set(P(o), { opacity: o === s ? 1 : 0 }, t)); });
+
+  // ---- camera moves ----
+  // four inserts on the same plate, each framed differently:
+  // 1 push in on the phone screen; 3 pull back from her hair side, drifting right; 5 starts tight on the screen and the reply card, pulls back while drifting right to left;
+  // 7 starts tight on him and the phone and eases back, drifting the other way
+  set0(P("inskb"), { scale: 1.0, x: 0, y: 0, transformOrigin: "420px 1150px" });
+  [[0, 1.95, "420px 1150px", { scale: 1.00, x: 0, y: 0 }, { scale: 1.05, x: 0, y: 0 }],
+   [9.40, 11.60, "600px 1100px", { scale: 1.10, x: 50, y: -70 }, { scale: 1.07, x: -30, y: -50 }]].forEach(([a, b, o, v0, v1]) => {
+    tl.set(P("inskb"), { transformOrigin: o, ...v0 }, a); tl.to(P("inskb"), { ...v1, duration: b - a, ease: "sine.inOut" }, a);
+  });
+  gsap.set(P("talkkb"), { transformOrigin: "400px 640px" });
+  set0(P("talkkb"), { scale: 1.0, x: 10 });
+  tl.to(P("talkkb"), { scale: 1.04, x: 0, duration: 2.8, ease: "sine.inOut" }, 1.95);
+  tl.set(P("talkkb"), { scale: 1.04, x: 0 }, 7.45);
+  tl.to(P("talkkb"), { scale: 1.07, x: -8, duration: 1.95, ease: "sine.inOut" }, 7.45);
+  lipflap(tl, mids("tk"), ST.t1, 1.95);
+  lipflap(tl, mids("tk"), ST.t2, 7.45);
+  gsap.set(P("smilekb"), { transformOrigin: "560px 640px" }); set0(P("smilekb"), { scale: 1.0 });
+  tl.to(P("smilekb"), { scale: 1.035, duration: 1.7, ease: "sine.out" }, 11.60);
+  // 8 the glance (16.85 to 19.40): hold on her smile 0.8 s, then the frame drifts toward him on the sofa; he never looks up
+  gsap.set(P("glancekb"), { transformOrigin: "820px 650px" }); set0(P("glancekb"), { scale: 1.0, x: 0 });
+  tl.to(P("glancekb"), { scale: 1.03, duration: 0.8, ease: "sine.out" }, 16.85);
+  tl.to(P("glancekb"), { scale: 1.07, x: 40, duration: 1.75, ease: "sine.inOut" }, 17.65);
+  set0(P("cool"), { opacity: 0 }); tl.to(P("cool"), { opacity: 1, duration: 1.6, ease: "sine.inOut" }, 17.65);
+  // the falter: hard cut from the smiling glance to her fading smile as the push begins
+  set0(P("flt"), { opacity: 0 }); tl.set(P("flt"), { opacity: 1 }, 17.55);
+  [[17.5, 0.6], [17.95, 0.7], [18.2, 0.4], [18.6, 0.75], [18.85, 0.35], [19.1, 0.65]].forEach(([t, o]) => tl.to(P("fglow"), { opacity: o, duration: 0.12, ease: "none" }, t));
+  set0(P("fglint"), { opacity: 0, scale: 0.4, transformOrigin: "20px 20px" });
+  [17.95, 18.6, 19.1].forEach((t) => { tl.set(P("fglint"), { opacity: 0.95, scale: 0.4 }, t); tl.to(P("fglint"), { opacity: 0, scale: 1.2, duration: 0.25, ease: "power1.out" }, t); });
+  // his phone: screen glow flickers, a thumb-tap glint (fixed times)
+  set0(P("pglow"), { opacity: 0.35 });
+  [[16.85, 0.35], [17.25, 0.6], [17.5, 0.3], [17.95, 0.7], [18.2, 0.4], [18.6, 0.75], [18.85, 0.35], [19.1, 0.65]].forEach(([t, o]) => tl.to(P("pglow"), { opacity: o, duration: 0.12, ease: "none" }, t));
+  set0(P("glint"), { opacity: 0, scale: 0.4, transformOrigin: "20px 20px" });
+  [17.95, 18.6, 19.1].forEach((t) => { tl.set(P("glint"), { opacity: 0.95, scale: 0.4 }, t); tl.to(P("glint"), { opacity: 0, scale: 1.2, duration: 0.25, ease: "power1.out" }, t); });
+  // 9 metro (19.40 to 20.96): drift with her, a small floating route card in the clear sky
+  gsap.set(P("metrokb"), { transformOrigin: "560px 1000px" }); set0(P("metrokb"), { scale: 1.02, x: 0 });
+  tl.to(P("metrokb"), { scale: 1.05, x: -16, duration: 1.56, ease: "none" }, 19.40);
+  set0(P("mcard"), { opacity: 0, y: 20 });
+  tl.to(P("mcard"), { opacity: 1, y: 0, duration: 0.25, ease: "power2.out" }, 19.40);
+  tl.to(P("mcard"), { y: -10, duration: 1.2, ease: "sine.inOut" }, 19.75);
+  const mr = P("mroute"), ML = mr.getTotalLength(); mr.style.strokeDasharray = ML; set0(mr, { strokeDashoffset: ML });
+  tl.to(mr, { strokeDashoffset: 0, duration: 0.5, ease: "power1.inOut" }, 19.45);
+  set0(P("mpin"), { opacity: 0, scale: 0.6, transformOrigin: "150px 86px" });
+  tl.to(P("mpin"), { opacity: 1, scale: 1, duration: 0.25, ease: "power2.out" }, 19.70);
+  set0(P("mchip"), { opacity: 0, y: 10 });
+  tl.to(P("mchip"), { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 19.42);
+
+  // ---- phone screen geometry: screen (x,y) -> frame (x,y), same homography as .scr ----
+  const M = [0.95554148, 0.32540484, 256, -0.17129500, 0.87005970, 872, 0.00006043, -0.00002817];
+  const H = (x, y) => { const w = M[6] * x + M[7] * y + 1; return [(M[0] * x + M[1] * y + M[2]) / w, (M[3] * x + M[4] * y + M[5]) / w]; };
+  const ask = H(150, 549), mic = H(150, 600 - 380 + 238);  // mic centre once the sheet is up (sheet top 220)
+  // finger: tip at (60, 8) of its svg; rotated a little to come from lower right
+  const fg = P("finger"); gsap.set(fg, { transformOrigin: "60px 8px", rotation: -24 });
+  const tip = (p) => ({ x: p[0] - 60, y: p[1] - 8 });
+  set0(fg, { ...tip([ask[0] + 170, ask[1] + 300]), opacity: 1 });
+  tl.to(fg, { ...tip(ask), duration: 0.16, ease: "power2.out" }, 0);
+  tl.to(fg, { scale: 0.94, duration: 0.06, yoyo: true, repeat: 1 }, 0.16);
+  tl.to(fg, { ...tip(mic), duration: 0.22, ease: "power2.inOut" }, 0.42);
+  tl.to(fg, { scale: 0.94, duration: 0.06, yoyo: true, repeat: 1 }, 0.66);
+  tl.to(fg, { ...tip([mic[0] + 220, mic[1] + 520]), duration: 0.4, ease: "power2.in" }, 0.86);
+  tl.set(fg, { opacity: 0 }, 1.3);
+  const tp = P("tap");
+  set0(tp, { left: ask[0], top: ask[1], opacity: 0, scale: 0.4 });
+  tl.set(tp, { opacity: 0.95, scale: 0.4 }, 0.17); tl.to(tp, { opacity: 0, scale: 1.5, duration: 0.3, ease: "power1.out" }, 0.17);
+  tl.set(tp, { left: mic[0], top: mic[1], opacity: 0.95, scale: 0.4 }, 0.67); tl.to(tp, { opacity: 0, scale: 1.5, duration: 0.3, ease: "power1.out" }, 0.67);
+
+  // phone UI states
+  set0(P("sask"), { scale: 1, transformOrigin: "50% 50%" });
+  tl.to(P("sask"), { scale: 0.92, duration: 0.07, yoyo: true, repeat: 1 }, 0.16);
+  set0(P("ssheet"), { y: 0 });
+  tl.to(P("ssheet"), { y: -380, duration: 0.26, ease: "power2.out" }, 0.24);
+  ["sl1", "sl2", "sl3", "sl4"].forEach((l, i) => set0(P(l), { scaleX: 0 }));
+  [[0.9, 1.7], [3.1, 4.3], [5.1, 6.9], [7.7, 8.9]].forEach(([a, b], i) => tl.to(P("sl" + (i + 1)), { scaleX: 1, duration: b - a, ease: "none" }, a));
+  set0(P("sr1"), { opacity: 0, scale: 1 }); set0(P("sr2"), { opacity: 0, scale: 1 });
+  for (let k = 0; k < 12; k++) { const t = 0.75 + k * 0.72; ["sr1", "sr2"].forEach((r, j) => { tl.fromTo(P(r), { opacity: 0.8, scale: 1 }, { opacity: 0, scale: 1.7, duration: 0.7, ease: "sine.out", immediateRender: false }, t + j * 0.36); }); }
+  // reply on the phone: lines reset to grey reply lines
+  tl.set([P("sl1"), P("sl2"), P("sl3"), P("sl4")], { background: "#E8B3A6", scaleX: 0 }, 9.40);
+  tl.set(P("smic"), { opacity: 0 }, 9.40);
+  [[9.45, 10.4], [10.4, 11.5], [12.2, 13.3], [14.8, 16.8]].forEach(([a, b], i) => tl.to(P("sl" + (i + 1)), { scaleX: 1, duration: b - a, ease: "none" }, a));
+  // ---- the big card ----
+  const lq = P("lq"), lm = P("lm");
+  gsap.set(lq, { transformOrigin: "50% 100%" });
+  set0(lq, { opacity: 0, scale: 0.35, y: 260 });
+  tl.to(lq, { opacity: 1, scale: 1, y: 0, duration: 0.32, ease: "power2.out" }, 0.24);
+  // listening bars
+  ["b1", "b2", "b3", "b4"].forEach((b, i) => set0(P(b), { scaleY: 0.35 }));
+  const talkWin = [[0.8, 2.0], [3.0, 4.4], [5.0, 7.1], [7.6, 9.0]];
+  talkWin.forEach(([a, b]) => {
+    for (let t = a; t < b; t += 0.24) ["b1", "b2", "b3", "b4"].forEach((bb, i) => {
+      const h = [0.9, 0.5, 1.0, 0.6, 0.8, 0.4][(Math.round(t * 10) + i * 2) % 6];
+      tl.to(P(bb), { scaleY: h, duration: 0.12, ease: "sine.inOut" }, t + i * 0.03);
+      tl.to(P(bb), { scaleY: 0.35, duration: 0.12, ease: "sine.inOut" }, t + 0.12 + i * 0.03);
+    });
+  });
+  // her words, typed as she says them
+  const QT = [0.85, 1.0, 1.2, 1.5, 3.1, 3.4, 3.8, 4.1, 5.05, 5.4, 5.65, 6.0, 6.2, 6.7, 7.65, 8.1, 8.45, 8.8];
+  // only "Aaj mera janamdin hai..." is ever seen on this card (the insert cuts away at 1.95), so the card fits that one line
+  QT.forEach((t, i) => { if (i > 3) { P("q" + i).style.display = "none"; return; } set0(P("q" + i), { opacity: 0 }); tl.set(P("q" + i), { opacity: 1 }, t); });
+  // reply view (9.40)
+  tl.set(P("listen"), { opacity: 0 }, 9.40);
+  tl.set(P("qtext"), { opacity: 0 }, 9.40);
+  set0(P("qb"), { opacity: 0 }); tl.set(P("qb"), { opacity: 1 }, 9.40);
+  set0(P("rtext"), { opacity: 0 }); tl.set(P("rtext"), { opacity: 1 }, 9.40);
+  tl.set(lq, { top: 300, height: 400, transformOrigin: "50% 45%", scale: 1.06, x: 12 }, 9.40);
+  tl.to(lq, { scale: 1.0, x: -8, duration: 2.2, ease: "sine.inOut" }, 9.40);
+  tl.set(lq, { scale: 1 }, 11.60);
+  [9.45, 9.95, 10.15, 10.55].forEach((t, i) => { set0(P("r" + i), { opacity: 0, y: 8 }); tl.to(P("r" + i), { opacity: 1, y: 0, duration: 0.2, ease: "power1.out" }, t); });
+
+  // 3 over the shoulder (4.75 to 7.45): slow push past her toward him on the sofa; her words keep typing
+  gsap.set(P("otskb"), { transformOrigin: "720px 900px" }); set0(P("otskb"), { scale: 1.0, x: 0 });
+  tl.to(P("otskb"), { scale: 1.05, x: -10, duration: 2.7, ease: "sine.inOut" }, 4.75);
+  set0(P("oq"), { y: 0 }); tl.to(P("oq"), { y: -8, duration: 2.7, ease: "sine.inOut" }, 4.75);
+  QT.forEach((t, i) => { if (t < 4.75) { P("oq" + i).style.display = "none"; return; } set0(P("oq" + i), { opacity: 0 }); tl.set(P("oq" + i), { opacity: 1 }, t); });
+  set0(P("osl3"), { scaleX: 0.1 }); tl.to(P("osl3"), { scaleX: 1, duration: 1.8, ease: "none" }, 5.1);
+  for (let k = 0; k < 4; k++) { const t = 4.8 + k * 0.72; ["or1", "or2"].forEach((r, j) => { tl.fromTo(P(r), { opacity: 0.8, scale: 1 }, { opacity: 0, scale: 1.7, duration: 0.7, ease: "sine.out", immediateRender: false }, t + j * 0.36); }); }
+  set0(P("or1"), { opacity: 0 }); set0(P("or2"), { opacity: 0 });
+  ["ob1", "ob2", "ob3", "ob4"].forEach((b) => set0(P(b), { scaleY: 0.35 }));
+  for (let t = 5.0; t < 7.1; t += 0.24) ["ob1", "ob2", "ob3", "ob4"].forEach((bb, i) => {
+    const h = [0.9, 0.5, 1.0, 0.6, 0.8, 0.4][(Math.round(t * 10) + i * 2) % 6];
+    tl.to(P(bb), { scaleY: h, duration: 0.12, ease: "sine.inOut" }, t + i * 0.03);
+    tl.to(P(bb), { scaleY: 0.35, duration: 0.12, ease: "sine.inOut" }, t + 0.12 + i * 0.03);
+  });
+
+  // 7 full-frame phone screen (13.30 to 16.85): slow push, the map and the whole reply finish before the cut
+  gsap.set(P("fskb"), { transformOrigin: "540px 900px" }); set0(P("fskb"), { scale: 1.0, y: 0 });
+  tl.to(P("fskb"), { scale: 1.04, y: -14, duration: 3.55, ease: "sine.inOut" }, 13.30);
+  const fr = P("froute"), FL = fr.getTotalLength(); fr.style.strokeDasharray = FL; set0(fr, { strokeDashoffset: FL });
+  tl.to(fr, { strokeDashoffset: 0, duration: 1.0, ease: "power1.inOut" }, 13.40);
+  set0(P("fB"), { opacity: 0, y: 8 }); tl.to(P("fB"), { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 14.25);
+  set0(P("fchip"), { opacity: 0, y: 12 }); tl.to(P("fchip"), { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 13.75);
+  set0(P("fpin"), { opacity: 0, scale: 0.6, transformOrigin: "330px 330px" });
+  tl.to(P("fpin"), { opacity: 1, scale: 1, duration: 0.3, ease: "power2.out" }, 15.45);
+  set0(P("fG"), { opacity: 0, x: -10 }); tl.to(P("fG"), { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 15.6);
+  [13.32, 13.42, 13.52, 13.62, 13.75].forEach((t, i) => { set0(P("fa" + i), { opacity: 0 }); tl.set(P("fa" + i), { opacity: 1 }, t); });
+  [14.85, 15.05, 15.25, 15.45, 15.62, 15.85, 16.02, 16.12, 16.20, 16.28, 16.36].forEach((t, i) => { set0(P("fb" + i), { opacity: 0 }); tl.set(P("fb" + i), { opacity: 1 }, t); });
+
+  // ---- sticker (soft, one) ----
+  set0(P("stk"), { opacity: 0, y: 14 });
+  tl.to(P("stk"), { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, 2.15);
+  tl.to(P("stk"), { opacity: 0, duration: 0.25, ease: "power1.in" }, 9.15);
+
+  tl.set({}, {}, DUR);
+  window.__timelines[SID] = tl;
+})();
+</script>
+</template></body></html>

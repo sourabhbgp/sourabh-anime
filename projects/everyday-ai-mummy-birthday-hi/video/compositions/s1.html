@@ -1,0 +1,134 @@
+<!doctype html>
+<html><head><meta charset="UTF-8" /></head><body>
+<template>
+<style>
+@font-face { font-family: "Baloo 2"; font-weight: 800; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); }
+[id="s1-root"] { position: absolute; inset: 0; }
+.stage { position: absolute; inset: 0; overflow: hidden; background: #2A1810; }
+.shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+.kb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.kb img.panel { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; }
+.mouth { position: absolute; display: block; }
+.shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,10,4,.22) 0%, rgba(20,10,4,0) 14%, rgba(20,10,4,0) 78%, rgba(20,10,4,.26) 100%); }
+.ink { position: absolute; font-family: "Baloo 2", sans-serif; font-weight: 800; color: #D7263D; font-size: 40px; transform: rotate(-6deg); white-space: nowrap; }
+</style>
+<div id="s1-root" data-composition-id="s1" data-width="1080" data-height="1920">
+<div class="stage">
+<div class="shot" id="s1-a"><div class="kb" id="s1-akb"><img class="panel" src="assets/img/v8/s1a-calendar.png" alt="" />
+  <svg id="s1-heart" viewBox="0 0 100 100" style="position:absolute;left:600px;top:878px;width:140px;height:140px;overflow:visible"><path id="s1-hp" d="M50 86 C20 64 6 48 10 30 C14 14 36 10 50 30 C64 10 86 14 90 30 C94 48 80 64 50 86 Z" fill="none" stroke="#D7263D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <div class="ink" id="s1-mummy" style="left:615px;top:1000px">Mummy</div>
+</div></div>
+<div class="shot" id="s1-b" style="opacity:0"><div class="kb" id="s1-bkb"><img class="panel" src="assets/img/v8/s1a-wide.png" alt="" />
+  <div id="s1-thumb" style="position:absolute;left:0;top:0;width:1080px;height:1920px;-webkit-mask-image:radial-gradient(circle 34px at 466px 948px, #000 55%, transparent 100%);mask-image:radial-gradient(circle 34px at 466px 948px, #000 55%, transparent 100%)"><img src="assets/img/v8/s1a-wide.png" alt="" style="position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover;display:block" /></div>
+  <div id="s1-glow" style="position:absolute;left:250px;top:780px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle at 50% 50%, rgba(200,230,255,.85) 0%, rgba(170,210,255,.45) 30%, rgba(150,190,255,0) 70%);mix-blend-mode:screen;opacity:0"></div>
+  <svg id="s1-wbud" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible;pointer-events:none"><defs><radialGradient id="s1-wg" cx="0.38" cy="0.32" r="0.75"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.6" stop-color="#EEEEEE"/><stop offset="1" stop-color="#B9B9B9"/></radialGradient></defs><g transform="translate(306 1021) rotate(-35) scale(0.42)"><rect x="-3.8" y="2" width="7.6" height="30" rx="3.8" fill="url(#s1-wg)" stroke="#2B1A12" stroke-width="1.4" vector-effect="non-scaling-stroke"/><ellipse cx="0" cy="0" rx="10" ry="9" fill="url(#s1-wg)" stroke="#2B1A12" stroke-width="1.4" vector-effect="non-scaling-stroke"/><ellipse cx="-3" cy="-3" rx="3.2" ry="2.2" fill="#FFFFFF" opacity="0.9"/></g></svg>
+</div></div>
+<div class="shot" id="s1-c" style="opacity:0"><div class="kb" id="s1-ctw"><div class="kb" id="s1-ckb"><img class="panel" src="assets/img/v8/s1a-twirl.png" alt="" />
+  <div id="s1-sway" style="position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:680px 900px;-webkit-mask-image:linear-gradient(180deg, transparent 0px, transparent 880px, #000 1000px, #000 1920px), linear-gradient(90deg, transparent 0px, transparent 215px, #000 260px, #000 1040px, transparent 1080px);-webkit-mask-composite:source-in;mask-image:linear-gradient(180deg, transparent 0px, transparent 880px, #000 1000px, #000 1920px), linear-gradient(90deg, transparent 0px, transparent 215px, #000 260px, #000 1040px, transparent 1080px);mask-composite:intersect"><img src="assets/img/v8/s1a-twirl.png" alt="" style="position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover;display:block" /></div>
+  <img class="mouth" id="s1-twm0" src="assets/img/mouths/s1a-twirl/mouth0.png" style="left:405.0px;top:246.8px;width:300.0px;height:300.0px;opacity:1" alt="" /><img class="mouth" id="s1-twm1" src="assets/img/mouths/s1a-twirl/mouth1.png" style="left:405.0px;top:246.8px;width:300.0px;height:300.0px;opacity:0" alt="" /><img class="mouth" id="s1-twm2" src="assets/img/mouths/s1a-twirl/mouth2.png" style="left:405.0px;top:246.8px;width:300.0px;height:300.0px;opacity:0" alt="" /><img class="mouth" id="s1-twm3" src="assets/img/mouths/s1a-twirl/mouth3.png" style="left:405.0px;top:246.8px;width:300.0px;height:300.0px;opacity:0" alt="" /></div></div></div>
+<div class="shot" id="s1-d" style="opacity:0"><div class="kb" id="s1-dkb"><img class="panel" src="assets/img/v8/s1a-beta.png" alt="" />
+  <img class="mouth" id="s1-bem0" src="assets/img/mouths/s1a-beta/mouth0.png" style="left:142.5px;top:675.8px;width:345.0px;height:345.0px;opacity:1" alt="" /><img class="mouth" id="s1-bem1" src="assets/img/mouths/s1a-beta/mouth1.png" style="left:142.5px;top:675.8px;width:345.0px;height:345.0px;opacity:0" alt="" /><img class="mouth" id="s1-bem2" src="assets/img/mouths/s1a-beta/mouth2.png" style="left:142.5px;top:675.8px;width:345.0px;height:345.0px;opacity:0" alt="" /><img class="mouth" id="s1-bem3" src="assets/img/mouths/s1a-beta/mouth3.png" style="left:142.5px;top:675.8px;width:345.0px;height:345.0px;opacity:0" alt="" />
+  <svg id="s1-bbud" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible;pointer-events:none"><defs><radialGradient id="s1-bg" cx="0.38" cy="0.32" r="0.75"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.6" stop-color="#EEEEEE"/><stop offset="1" stop-color="#B9B9B9"/></radialGradient></defs><g transform="translate(198 924) rotate(-24) scale(1.0)"><rect x="-3.8" y="2" width="7.6" height="30" rx="3.8" fill="url(#s1-bg)" stroke="#2B1A12" stroke-width="2" vector-effect="non-scaling-stroke"/><ellipse cx="0" cy="0" rx="10" ry="9" fill="url(#s1-bg)" stroke="#2B1A12" stroke-width="2" vector-effect="non-scaling-stroke"/><ellipse cx="-3" cy="-3" rx="3.2" ry="2.2" fill="#FFFFFF" opacity="0.9"/></g></svg></div></div>
+<div class="shot" id="s1-r" style="opacity:0"><div class="kb" id="s1-rkb"><img class="panel" src="assets/img/v8/s1a-twirl.png" alt="" />
+  <img class="mouth" id="s1-rm0" src="assets/img/mouths/s1a-twirl/mouth0.png" style="left:405.0px;top:246.8px;width:300.0px;height:300.0px;opacity:1" alt="" /></div></div>
+<div class="shot" id="s1-e" style="opacity:0"><div class="kb" id="s1-ekb"><img class="panel" src="assets/img/v8/s1b-odd.png" alt="" /></div></div>
+<div class="shot" id="s1-f" style="opacity:0"><div class="kb" id="s1-fkb"><img class="panel" src="assets/img/v8/s1b-ask.png" alt="" />
+  <img class="mouth" id="s1-asm0" src="assets/img/mouths/s1b-ask/mouth0.png" style="left:450.0px;top:246.8px;width:300.0px;height:300.0px;opacity:1" alt="" /><img class="mouth" id="s1-asm1" src="assets/img/mouths/s1b-ask/mouth1.png" style="left:450.0px;top:246.8px;width:300.0px;height:300.0px;opacity:0" alt="" /><img class="mouth" id="s1-asm2" src="assets/img/mouths/s1b-ask/mouth2.png" style="left:450.0px;top:246.8px;width:300.0px;height:300.0px;opacity:0" alt="" /><img class="mouth" id="s1-asm3" src="assets/img/mouths/s1b-ask/mouth3.png" style="left:450.0px;top:246.8px;width:300.0px;height:300.0px;opacity:0" alt="" /></div></div>
+<div class="shot" id="s1-h" style="opacity:0"><div class="kb" id="s1-hkb"><img class="panel" src="assets/img/v8/s1b-falter.png" alt="" /></div></div>
+<div class="shot" id="s1-g" style="opacity:0"><div class="kb" id="s1-gkb"><img class="panel" src="assets/img/v8/s1b-two.png" alt="" />
+  <svg id="s1-ebud" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible;pointer-events:none"><defs><filter id="s1-eblur" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="1.1"/></filter><filter id="s1-eglowf" x="-2" y="-2" width="5" height="5"><feGaussianBlur stdDeviation="5"/></filter></defs><circle id="s1-eglow" cx="166" cy="922" r="13" fill="#FFFFFF" opacity="0.35" filter="url(#s1-eglowf)"/><g transform="translate(166 922) rotate(45)"><ellipse cx="0" cy="0" rx="9.5" ry="5.8" fill="#FFFFFF" opacity="0.9" filter="url(#s1-eblur)"/><ellipse cx="-2.5" cy="-1.5" rx="3.2" ry="1.8" fill="#FFFFFF"/></g></svg>
+  <svg id="s1-pulse" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible;pointer-events:none;opacity:0"><g fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"><path d="M152 900 A26 26 0 0 0 152 944"/><path d="M142 889 A38 38 0 0 0 142 955"/></g></svg></div></div>
+<div class="shade"></div>
+</div></div>
+<script>
+window.__timelines = window.__timelines || {};
+(function () {
+  const SID = "s1", DUR = 19.17;
+  const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+  const tl = gsap.timeline({ paused: true });
+  const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+  function lipflap(tl, ids, states, t0) {
+    const el = ids.map((i) => document.querySelector('[id="' + i + '"]'));
+    el.forEach((e, k) => gsap.set(e, { opacity: k === 0 ? 1 : 0 }));
+    let prev = 0;
+    states.forEach((s, f) => { if (s === prev) return; el.forEach((e, k) => tl.set(e, { opacity: k === s ? 1 : 0 }, t0 + f / 30)); prev = s; });
+    el.forEach((e, k) => tl.set(e, { opacity: k === 0 ? 1 : 0 }, t0 + states.length / 30));
+  }
+  const mids = (tag) => [0, 1, 2, 3].map((k) => SID + "-" + tag + "m" + k);
+  // mouth states per 30 fps frame, sliced from video-v8/s1/states.json at each talking shot's start
+  const ST = {"tw": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 3, 3, 3, 3, 1, 1, 3, 3, 3, 3, 1, 1, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 1, 1, 1, 1, 2, 2, 2, 2, 1, 1, 2, 2, 3, 3, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 0, 0, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 1, 1, 3, 3, 2, 2, 2, 2, 0, 0, 0, 0, 0], "be": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 3, 3, 1, 1, 3, 3, 2, 2, 3, 3, 3, 3, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 3, 3, 1, 1, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 0, 0, 0, 0], "as": [0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 1, 1, 0, 0, 3, 3, 3, 3, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 3, 3, 2, 2, 3, 3, 1, 1, 3, 3, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 2, 2, 3, 3, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 1, 1, 0, 0, 0, 0, 0, 0]};
+  // cuts (voice: narrator 0 to 5.33, Mummy 6.83 to 9.63, Beta 10.23 to 11.99, Mummy 14.59 to 16.67, she holds silent on the ask panel to 17.3)
+  // round 5: she falters on her own panel (s1b-falter, same framing as the ask) from 16.67, hard cut
+  const shots = [["a", 0], ["b", 2.6], ["c", 6.0], ["d", 9.8], ["r", 12.1], ["e", 13.0], ["f", 14.3], ["h", 16.67], ["g", 17.3]];
+  shots.forEach(([s, t], i) => { set0(P(s), { opacity: i === 0 ? 1 : 0 }); if (i > 0) { tl.set(P(shots[i - 1][0]), { opacity: 0 }, t); tl.set(P(s), { opacity: 1 }, t); } });
+  // 1 calendar: slow push, the heart draws early, then "Mummy"
+  gsap.set(P("akb"), { transformOrigin: "670px 948px" }); set0(P("akb"), { scale: 1.0 });
+  tl.to(P("akb"), { scale: 1.07, duration: 2.6, ease: "sine.inOut" }, 0);
+  const hp = P("hp"); const L = hp.getTotalLength(); hp.style.strokeDasharray = L; set0(hp, { strokeDashoffset: L });
+  tl.to(hp, { strokeDashoffset: 0, duration: 0.7, ease: "power2.inOut" }, 0.4);
+  set0(P("mummy"), { opacity: 0, x: -10 }); tl.to(P("mummy"), { opacity: 1, x: 0, duration: 0.4, ease: "power2.out" }, 1.05);
+  // 2 wide: push toward him on the sofa (his face and phone), phone glow flickers
+  gsap.set(P("bkb"), { transformOrigin: "400px 960px" });
+  // round 4: steady linear push (no settle at the end) plus a 22 px drift right toward him, so it never sits still
+  set0(P("bkb"), { scale: 1.0, x: 0, y: 0 });
+  tl.to(P("bkb"), { scale: 1.10, x: 22, y: -10, duration: 3.4, ease: "none" }, 2.6);
+  // thumb taps: a soft-masked copy of the panel around his thumb dips 2 px in a scrolling rhythm
+  const TAP = [0, 0.18, 0.31, 0.52, 0.66, 0.79, 1.05, 1.2, 1.33, 1.6, 1.74, 1.87, 2.12, 2.26, 2.5, 2.63, 2.76, 3.02, 3.15];
+  set0(P("thumb"), { y: 0 });
+  TAP.forEach((t) => { tl.set(P("thumb"), { y: 2.2 }, 2.6 + t); tl.set(P("thumb"), { y: 0 }, 2.6 + t + 0.07); });
+  const GLOW = [0.45, 0.62, 0.38, 0.55, 0.70, 0.42, 0.33, 0.58, 0.66, 0.40, 0.52, 0.30, 0.61, 0.48, 0.68, 0.36, 0.57];
+  set0(P("glow"), { opacity: 0 });
+  GLOW.forEach((o, k) => tl.set(P("glow"), { opacity: o }, 2.6 + k * 0.2));
+  // 3 twirl (round 5 art: grid G, she looks left and down at him on the sofa). The outer wrapper turns about her
+  // feet (680, 1650): a clear little twirl in the first 0.6 s (1.7 deg clockwise, 0.7 back, settle). The inner .kb
+  // scales about her face (700, 420) so the head is not cropped: 1.08 during the twirl (no edge shows, checked
+  // numerically, 5 px margin at the extreme), then a slow push to 1.10 on her face. The skirt and pallu still sway.
+  gsap.set(P("ctw"), { transformOrigin: "680px 1650px" }); set0(P("ctw"), { rotation: 0 });
+  tl.to(P("ctw"), { rotation: 1.7, duration: 0.24, ease: "power2.out" }, 6.0);
+  tl.to(P("ctw"), { rotation: -0.7, duration: 0.2, ease: "sine.inOut" }, 6.24);
+  tl.to(P("ctw"), { rotation: 0, duration: 0.16, ease: "sine.out" }, 6.44);
+  gsap.set(P("ckb"), { transformOrigin: "700px 420px" }); set0(P("ckb"), { scale: 1.08 });
+  tl.to(P("ckb"), { scale: 1.10, duration: 3.2, ease: "sine.inOut" }, 6.6);
+  set0(P("sway"), { skewX: 0 });
+  tl.to(P("sway"), { skewX: 1.2, duration: 0.3, ease: "sine.out" }, 6.0);
+  tl.to(P("sway"), { skewX: -0.8, duration: 0.6, ease: "sine.inOut" }, 6.3);
+  tl.to(P("sway"), { skewX: 0.5, duration: 1.1, ease: "sine.inOut" }, 6.9);
+  tl.to(P("sway"), { skewX: -0.4, duration: 1.1, ease: "sine.inOut" }, 8.0);
+  tl.to(P("sway"), { skewX: 0, duration: 0.7, ease: "sine.inOut" }, 9.1);
+  lipflap(tl, mids("tw"), ST.tw, 6.0);
+  // 4 Beta on the sofa: barely moves (bored)
+  gsap.set(P("dkb"), { transformOrigin: "320px 860px" }); set0(P("dkb"), { scale: 1.0 });
+  tl.to(P("dkb"), { scale: 1.03, duration: 2.3, ease: "none" }, 9.8);
+  lipflap(tl, mids("be"), ST.be, 9.8);
+  // 4b reaction: her smile held one beat too long after his "theek lag rahi ho" (mouth closed)
+  gsap.set(P("rkb"), { transformOrigin: "680px 450px" }); set0(P("rkb"), { scale: 1.0 });
+  tl.to(P("rkb"), { scale: 1.03, duration: 0.9, ease: "sine.inOut" }, 12.1);
+  // 5 the odd face: a slow creep in (round 6 art: s1b-ask with only the face changed), ends at 1.03 where the ask shot picks up the push
+  gsap.set(P("ekb"), { transformOrigin: "640px 520px" }); set0(P("ekb"), { scale: 1.0 });
+  tl.to(P("ekb"), { scale: 1.03, duration: 1.3, ease: "sine.inOut" }, 13.0);
+  // 6 the half-ask: she leans toward the sofa
+  gsap.set(P("fkb"), { transformOrigin: "640px 520px" }); set0(P("fkb"), { scale: 1.03, x: 0 });
+  tl.to(P("fkb"), { scale: 1.05, x: -14, duration: 2.37, ease: "sine.inOut" }, 14.3);
+  lipflap(tl, mids("as"), ST.as, 14.3);
+  // 6b the falter (16.67 to 17.3): hard cut to the same framing, smile fading, eyes still on him; the push continues
+  gsap.set(P("hkb"), { transformOrigin: "640px 520px" }); set0(P("hkb"), { scale: 1.05, x: -14 });
+  tl.to(P("hkb"), { scale: 1.065, x: -22, duration: 0.63, ease: "sine.out" }, 16.67);
+  // 7 two-shot (17.3), round 5 art (grid G): her face neutral, a little let down, eyes on her phone.
+  // His earbud (art, about 16 px) gets a white highlight overlay at its exact spot (166, 922) so it reads on a
+  // phone; push 1.00 to 1.08 on it, a two-arc sound pulse by the ear for 1.2 s, then drift toward her
+  gsap.set(P("gkb"), { transformOrigin: "166px 922px" }); set0(P("gkb"), { scale: 1.0, x: 0 });
+  tl.to(P("gkb"), { scale: 1.08, duration: 1.0, ease: "sine.inOut" }, 17.3);
+  tl.to(P("gkb"), { x: -70, duration: 0.87, ease: "sine.inOut" }, 18.3);
+  set0(P("pulse"), { opacity: 0 });
+  tl.to(P("pulse"), { opacity: 0.75, duration: 0.25, ease: "sine.out" }, 17.5);
+  tl.to(P("pulse"), { opacity: 0.45, duration: 0.35, ease: "sine.inOut" }, 17.75);
+  tl.to(P("pulse"), { opacity: 0.75, duration: 0.3, ease: "sine.inOut" }, 18.1);
+  tl.to(P("pulse"), { opacity: 0, duration: 0.3, ease: "sine.in" }, 18.4);
+  set0(P("eglow"), { opacity: 0.25 });
+  tl.to(P("eglow"), { opacity: 0.55, duration: 0.35, ease: "sine.inOut" }, 17.5);
+  tl.to(P("eglow"), { opacity: 0.3, duration: 0.5, ease: "sine.inOut" }, 18.4);
+  tl.set({}, {}, DUR);
+  window.__timelines[SID] = tl;
+})();
+</script>
+</template></body></html>
