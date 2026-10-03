@@ -42,3 +42,10 @@ the one full-size anatomy line in step 9 (session thirteen).
   lessons files are the fix to consider at fold time.
 - Hook C (Sourabh's idea, 2026-10-03): call cut off by his shout, spoon drops in slow motion, silence, slow rewind, 1 s
   pause, then the narrator. He wanted MORE silence and slower motion than my first cut ("little rushed").
+- Hook C shipped (2026-10-03, DeCEQO_u4qh). What made it pass where three hooks failed: HIS idea, built as a scene of
+  its own (new close-up art: hand, spoon, floor), anger first, a physical beat (the spoon) instead of a face, real
+  silence, slow motion, then a rewind. He reviews the hook ALONE before it is joined to the reel.
+- No music in a hook: silence and one clang carry it (Sourabh agreed). Music enters with the story after the rewind.
+- AI label stays ON for every reel: Meta requires it for realistic-sounding AI audio (our ElevenLabs voices), even
+  though cartoon visuals alone would not need it.
+- Fine polish he does not want: when he says the hook works, small fixes (face size, 0.4 s) are not worth a rebuild.
