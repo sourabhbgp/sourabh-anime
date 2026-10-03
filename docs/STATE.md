@@ -90,19 +90,9 @@ Part 1 is LIVE everywhere:
 4. Open: where to store heavy media (art, audio, renders); it is local only, not backed up. Older: DM rules, the
    Instagram safe-zone numbers unconfirmed on his phone.
 
-### Session thirteen learnings (fold into the skill at the end of reel four, not before)
-- **Hooks bolted on after the cut did not work.** Three hook openings for part 1 (his scold as a flash-forward; wishes
-  then the scold; an evening-kitchen set with her hurt face) were rejected (Sourabh 6/10; strict reviewers 6.5 and
-  7.0; a lenient reviewer had said 8.8). Plan the hook in the SCRIPT for part 2, and show him the opening early.
-- **Art faults hide in contact sheets.** Beta's near headphone cup sat behind a bare ear ("two ears") through the art
-  agent and four reviews, and is live on YouTube. Crop every face and hand at full size (ears, fingers, phone grip:
-  screen toward the holder, never toward us, tears). Prompt "near cup ON his ear", not "headphones half on". The
-  reel skill already got this one line this session (step 9).
-- **Reviewer 8.5 is necessary, not sufficient**: I look at key frames myself before he sees anything.
-- **Do not flip-flop on scope**: I cancelled art to save time and he wanted quality ("do not compromise").
-- **Filler**: viewers read a long AI-chat scene as filler; keep the AI use short and on the story (S2 went 21 s -> 14 s).
-- Caption entry on Instagram web: insert each paragraph with execCommand('insertText') and press Enter twice between
-  them (one insertText with newlines drops the line breaks and glues "#AIjugaadMusic").
+### Learnings so far: `projects/everyday-ai-mummy-birthday-hi/LEARNINGS.md`
+Every session on reel four ADDS its learnings there (dated). When part 2 is posted, fold the whole file into the reel
+skill and docs (Sourabh, 2026-10-03), then merge. Nothing goes only into chat.
 
 ### How part 1 v8 was built (reuse for part 2)
 - Agents do the work (`video-v8/SCENE-BRIEF.md` is the builder brief): art agent (Chrome, fresh ChatGPT chat per batch,
