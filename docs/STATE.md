@@ -1,7 +1,7 @@
 # State
 
-Updated 2026-10-03 (session thirteen: reel four part 1 version B made and approved for Instagram, not posted yet;
-branch `reel/04-mummy-birthday`, NOT merged to main). Start at "Next session" below. **Read this first.**
+Updated 2026-10-03 afternoon (end of session thirteen: reel four part 1 LIVE on Instagram and YouTube; next is
+part 2 on the SAME branch `reel/04-mummy-birthday`, NOT merged to main). Start at "Next session" below. **Read this first.**
 
 ## Reel four, where it stands (branch `reel/04-mummy-birthday`)
 
@@ -18,8 +18,7 @@ branch `reel/04-mummy-birthday`, NOT merged to main). Start at "Next session" be
 - **Video (v8), built by agents** (`projects/everyday-ai-mummy-birthday-hi/video-v8/SCENE-BRIEF.md` is the builders'
   brief; one builder per scene, a fresh reviewer scores, Sourabh sees only 8.5+). Status 2026-10-02 evening:
   ALL 8 scenes done; master APPROVED (`out/final-instagram.mp4`, 133.6 s); YouTube variant `out/final-youtube.mp4`
-  PUBLISHED on YouTube 2026-10-02 (youtube.com/shorts/tUDuV2YWA8k), comment question pinned. Instagram ready
-  (cover/cover.png poster, publish.md), to stage on 2026-10-03 at his chosen time; S5 and S6 art in progress (fresh ChatGPT art chat per batch, link in `media/art/ART-MAP.md`); S7, S8 next.
+  PUBLISHED on YouTube 2026-10-02 (youtube.com/shorts/tUDuV2YWA8k), Instagram posted 2026-10-03 as version B (see Next session); S5 and S6 art in progress (fresh ChatGPT art chat per batch, link in `media/art/ART-MAP.md`); S7, S8 next.
   Timing source of truth: `video-v8/assemble.py` (only gaps editable) -> `media/voice/part1/assembly.json` (126.09 s).
   Audio: ONE reel-wide mix in `video-v8/mix/` (music.sh: Hand Trolley light, Sad Trio levelled, overlapping
   crossfades; duck_expr.py ducking; foley.txt; mix.sh; slice.sh). Scenes: `video/compositions/s1..s4.html`, renders
@@ -72,22 +71,38 @@ held for long. Everything learned is in the `reel` skill (version three) and
 3. Reel one and reel three share a plot: archive reel one? (His call; suggested once.)
 4. The YouTube publish flow needs work; he will explain what to change.
 
-## Next session (written 2026-10-02 night, end of session twelve; branch `reel/04-mummy-birthday`, NOT merged)
+## Next session (written 2026-10-03, end of session thirteen; branch `reel/04-mummy-birthday`, NOT merged)
 
-0. **Post reel four part 1 on Instagram on 2026-10-04** (Sourabh's action; stage it at his time, stop at Share):
-   `projects/everyday-ai-mummy-birthday-hi/out/final-instagram-b.mp4` (version B, 126.9 s, approved 2026-10-03),
-   `cover/cover.png`, `publish.md` (caption, music credit last line). Version B = version A with only the ear fix (his
-   headphone cup sat behind a bare ear: two ears; also in the live YouTube video, left as is) and a short Ask Maps
-   scene (directions only, no birthday wish, 21 s -> 14 s). How: `video-v9b/PLAN.md`. No hook and no A/B test: three
-   hook versions were rejected by Sourabh (best 6.5 to 7 from a strict reviewer; a lenient reviewer had said 8.8).
-1. After posting: pin the comment question, check settings, then the analytics reading.
-2. **Read the numbers** of the YouTube Short after 1 to 2 days (stayed-to-watch, average % viewed) into `docs/analytics.md`.
-3. **Part 2** (script exists from v5 in `projects/everyday-ai-mummy-birthday-2-hi/`, needs a rethink to match part 1 v8:
-   he finds the class 2 card his mother kept in the cupboard and recreates the photo; the card from her saved things;
-   the payoff warm music). Same agent pipeline.
-4. After Instagram is posted and learnings are written: merge the branch to main (fast-forward), only when Sourabh says.
-5. Open: where to store heavy media (art, audio, renders) since GitHub is code only; it is local only, not backed up.
-   Older items: DMs rules (show reply first), the Instagram safe-zone numbers unconfirmed on his phone.
+Part 1 is LIVE everywhere:
+- Instagram 2026-10-03 about 3 pm IST: https://www.instagram.com/sourabh.anime/reel/DeBr2TXNRA2/ (version B,
+  `out/final-instagram-b.mp4`, 2:07: version A with the ear fix and the short Ask Maps scene; `video-v9b/PLAN.md`).
+- YouTube 2026-10-02: youtube.com/shorts/tUDuV2YWA8k (version A, still has the two-ear shots; left as is).
+- No pinned comments on story reels, on either platform, unless Sourabh asks (2026-10-03).
+
+1. **Part 2 of reel four, on the same branch** (Sourabh: do not merge, do not update skills yet, we are mid-reel).
+   Script exists from v5 in `projects/everyday-ai-mummy-birthday-2-hi/` and needs a rethink to match part 1: he finds
+   the class 2 card his mother kept in the cupboard and recreates the photo; the card from her saved things; warm
+   payoff music. Same gates (script text, complete audio, finished MP4) and the same agent pipeline (below).
+2. Read the numbers of both part 1 posts after 1 to 2 days into `docs/analytics.md` (Reading 2 is there; posting-time
+   notes: Sourabh decided timing does not matter much while we experiment).
+3. Only when reel four (both parts) is done and Sourabh says: fold the learnings below into the reel skill, then merge
+   the branch to main (fast-forward).
+4. Open: where to store heavy media (art, audio, renders); it is local only, not backed up. Older: DM rules, the
+   Instagram safe-zone numbers unconfirmed on his phone.
+
+### Session thirteen learnings (fold into the skill at the end of reel four, not before)
+- **Hooks bolted on after the cut did not work.** Three hook openings for part 1 (his scold as a flash-forward; wishes
+  then the scold; an evening-kitchen set with her hurt face) were rejected (Sourabh 6/10; strict reviewers 6.5 and
+  7.0; a lenient reviewer had said 8.8). Plan the hook in the SCRIPT for part 2, and show him the opening early.
+- **Art faults hide in contact sheets.** Beta's near headphone cup sat behind a bare ear ("two ears") through the art
+  agent and four reviews, and is live on YouTube. Crop every face and hand at full size (ears, fingers, phone grip:
+  screen toward the holder, never toward us, tears). Prompt "near cup ON his ear", not "headphones half on". The
+  reel skill already got this one line this session (step 9).
+- **Reviewer 8.5 is necessary, not sufficient**: I look at key frames myself before he sees anything.
+- **Do not flip-flop on scope**: I cancelled art to save time and he wanted quality ("do not compromise").
+- **Filler**: viewers read a long AI-chat scene as filler; keep the AI use short and on the story (S2 went 21 s -> 14 s).
+- Caption entry on Instagram web: insert each paragraph with execCommand('insertText') and press Enter twice between
+  them (one insertText with newlines drops the line breaks and glues "#AIjugaadMusic").
 
 ### How part 1 v8 was built (reuse for part 2)
 - Agents do the work (`video-v8/SCENE-BRIEF.md` is the builder brief): art agent (Chrome, fresh ChatGPT chat per batch,

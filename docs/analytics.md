@@ -44,6 +44,23 @@ Account on 2026-10-01: 79 followers. Watch time and skip rate: not yet collected
 Comments on reel three (2026-10-01): almost all laughing emojis, plus "My mummy & me". Nobody answered the
 comment question, and nobody asked about AI.
 
+### Reading 2: 2026-10-03 about 2 pm IST (Instagram web; posting times from the reel pages)
+
+| | Reel 1 | Reel 2 | Reel 3 |
+|---|---|---|---|
+| Posted (IST) | 28 Sep 19:54 | 29 Sep 20:20 | 30 Sep 18:00 |
+| Views (account dashboard, 30 days) | 1.1k | 2.4k | 164,475 (138,856 viewers, 99.3% non-followers) |
+| Reel 3 detail | | | 5,404 likes, 48 comments, 955 saves, 9,398 shares (5.7% per view), 331 follows |
+
+Account: 309 followers, 165,716 views and 486 profile visits in 30 days. Reel 3 grew from 58,470 views at 19 h to
+164,475 at about 68 h, so it kept being pushed for days 2 and 3 (web has no hour-by-hour views curve; the app may).
+
+"Most active times" (followers, web) has data for Thursday 1 Oct only, in 3-hour slots labelled 12a to 9p: 136, 145,
+136, 140, 66, 32, 66, 95. Read in IST that peaks at 3 to 6 am, which is not believable for an Indian audience; read as
+Pacific time (IST = PT + 12.5 h) the slots become 12:30 pm to 12:30 am IST high (136 to 145), 12:30 to 9:30 am IST low
+(32 to 95). The PT reading is my inference, not confirmed. Reel 3's visible comments (a sample) cluster at
+11 am to 4:30 pm and 10:30 pm to 1:40 am IST, which fits the PT reading. The first comments came 4.5 h after posting.
+
 ## What we learned so far
 
 Each item: date written. When a later reading changes one, add the new date and what changed.
@@ -90,6 +107,8 @@ Added 2026-10-01.
 | 2026-09-29 | Reel two posted (AC 16, Papa, Mummy, Beta) |
 | 2026-09-30 | Reel three posted (fridge remake "Kuch bhi ki saza", lip flap) |
 | 2026-10-01 | Reading 1 taken from Instagram web insights for all three reels; learnings 1 to 7 written, with Sourabh's read of why reel three went viral; this document started |
+| 2026-10-03 | Reading 2: reel 3 at 164k views; one day of follower active times; comment times; posting-time guess (6 pm IST) |
+| 2026-10-03 | Reel four part 1 posted on Instagram about 3 pm IST (version B, 2:07, DeBr2TXNRA2); YouTube version A live since 2026-10-02 night |
 
 ## 2026-10-02: reel four part 1, hook question (to read on 2026-10-04)
 
