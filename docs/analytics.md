@@ -109,6 +109,7 @@ Added 2026-10-01.
 | 2026-10-01 | Reading 1 taken from Instagram web insights for all three reels; learnings 1 to 7 written, with Sourabh's read of why reel three went viral; this document started |
 | 2026-10-03 | Reading 2: reel 3 at 164k views; one day of follower active times; comment times; posting-time guess (6 pm IST) |
 | 2026-10-03 | Reel four part 1 posted on Instagram about 3 pm IST (version B, 2:07, DeBr2TXNRA2); YouTube version A live since 2026-10-02 night |
+| 2026-10-03 | Version B had about 12 s average watch (Sourabh, app); he deleted it. Version C (spoon hook in front, 2:21) posted about 6:15 pm IST: DeCEQO_u4qh. Compare its average watch and 3 s hold with B's 12 s |
 
 ## 2026-10-02: reel four part 1, hook question (to read on 2026-10-04)
 

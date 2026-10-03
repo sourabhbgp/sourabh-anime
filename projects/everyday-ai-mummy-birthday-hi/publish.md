@@ -1,6 +1,10 @@
 # Publish: Mummy ka birthday, part 1 (Hindi, reel four)
 
-Posting is Sourabh's action. Upload `out/final-instagram-b.mp4` (version B, approved 2026-10-03: the ear fix and the
+**LIVE (version C, 2026-10-03 about 6:15 pm IST): https://www.instagram.com/sourabh.anime/reel/DeCEQO_u4qh/** =
+version B with the spoon hook in front (`out/final-instagram-c.mp4`, 2:21, `video-v9c/hook/PLAN.md`); version B's post
+(DeBr2TXNRA2) was deleted by Sourabh first. Same cover, caption and settings.
+
+Posting is Sourabh's action. (Before C:) Upload `out/final-instagram-b.mp4` (version B, approved 2026-10-03: the ear fix and the
 short Ask Maps scene; see `video-v9b/PLAN.md`), cover `cover/cover.png`
 (source `cover/cover.html`, rendered with headless Chromium at 1080x1920). Cover: a poster, him on the sofa on top,
 her in the dark room below; title "Mummy ka birthday", sub "Sabko yaad tha... bete ko nahi." (still true in version B:

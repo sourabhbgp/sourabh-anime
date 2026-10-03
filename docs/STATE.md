@@ -74,11 +74,18 @@ held for long. Everything learned is in the `reel` skill (version three) and
 ## Next session (written 2026-10-03, end of session thirteen; branch `reel/04-mummy-birthday`, NOT merged)
 
 Part 1 is LIVE everywhere:
-- Instagram 2026-10-03 about 3 pm IST: https://www.instagram.com/sourabh.anime/reel/DeBr2TXNRA2/ (version B,
+- Instagram NOW: version C (spoon hook + B, 2:21) https://www.instagram.com/sourabh.anime/reel/DeCEQO_u4qh/ posted 2026-10-03
+  about 6:15 pm IST, `out/final-instagram-c.mp4`, `video-v9c/hook/PLAN.md`; B (12 s average watch) was deleted.
+- Earlier, deleted: Instagram 2026-10-03 about 3 pm IST: https://www.instagram.com/sourabh.anime/reel/DeBr2TXNRA2/ (version B,
   `out/final-instagram-b.mp4`, 2:07: version A with the ear fix and the short Ask Maps scene; `video-v9b/PLAN.md`).
 - YouTube 2026-10-02: youtube.com/shorts/tUDuV2YWA8k (version A, still has the two-ear shots; left as is).
 - No pinned comments on story reels, on either platform, unless Sourabh asks (2026-10-03).
 
+0. **Part 2 process (Sourabh, 2026-10-03): try reel three's FAST path first**: hook planned in the script; script and
+   audio approved; ONE director pass for the full storyboard; all art in one or two batches up front; every scene builder
+   launched together in parallel; one full-reel review, then his preview. If it does not work, fall back to scene by scene
+   (part 1's v8 way, below). Idea for later (fold time): fixed role agents in `.claude/agents/` with their own capped
+   lessons files (director, hook, art, builder, reviewer with his-vs-its scores), so agents stop starting from zero.
 1. **Part 2 of reel four, on the same branch** (Sourabh: do not merge, do not update skills yet, we are mid-reel).
    Script exists from v5 in `projects/everyday-ai-mummy-birthday-2-hi/` and needs a rethink to match part 1: he finds
    the class 2 card his mother kept in the cupboard and recreates the photo; the card from her saved things; warm

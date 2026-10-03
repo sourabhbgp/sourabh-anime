@@ -188,3 +188,28 @@ All three are 1440x2556 and pixel-identical outside the face oval (changed box 5
 
 Hook v3 dropped (Sourabh, 2026-10-03): the s5k-mid set above is not used in any cut, and `s5k-mid-hurt2` and
 `s5r-angry-tight` (with its mouth set) were cancelled before any art was saved.
+
+## Hook C (2026-10-03)
+
+Art chat (fresh): https://chatgpt.com/c/6ac0e1ca-3634-83ee-acac-57b391d8d530. First message uploaded
+`brand/characters/mummy-beta-sheet.png` (the saree sheet is the pink silk look, so not used), `s5k-call.png`,
+`s5k-spoon.png`, and the style wrapper rewritten for EVENING in that kitchen, her everyday sage-green saree with the thin
+red-maroon border and the bangles as in the kitchen panels (thin gold and green glass, not plain gold). The half-frame line
+was kept for the medium-wide panel only. Edits use the Version B method (square crop, edit, fit back, feathered paste).
+
+| File | Notes |
+|---|---|
+| `hk-grid1.png` | One try. TL `hk-grip`, TR (release, not used: pot and camera shifted), BL `hk-floor`, BR `hk-still`. |
+| `hk-grip-hd.png` (1440x2568) | Right hand (four fingers wrapped, thumb behind) on a steel ladle with a loop handle, in a steel pot of kheer with nuts, steam, blue flame. |
+| `hk-open-hd.png` | Edit of hk-grip: hand open, palm down, no spoon anywhere. Four fingertips, the thumb only peeks behind the index (back of the right hand toward camera). Tiny feather smudge on the top edge of the bangles at about 320,730. Upload crop 100,420 size 1340; edit (`hk-open-raw1.png`) fits at 1334 px placed 102,424. Pasted hand ellipse 300,540 to 990,1170, spoon band polygon 560,900 / 800,880 / 1000,1440 / 840,1480 and pot ellipse 760,1360 to 1280,1700, blur 14. Outside those, pixel-identical to hk-grip. |
+| `hk-release-hd.png` | hk-open plus `hk-spoon-cut-alpha` composited (scale 0.72, rotated 30 deg, loop just under her fingertips at about 790,1080, bowl in front of the pot). Built here because ChatGPT's release edit re-framed the pot. Layout reference only: the bowl overlaps the pot front and reads as leaning, so the slow-motion fall should be hk-spoon-cut-alpha animated over hk-open, not a cut to this still. |
+| `hk-spoon-cut.png` (1254 sq) | The ladle alone on flat #00FF00 (corners 3,250,4), no shadow. `hk-spoon-cut-alpha.png` (1157x1124) is it keyed and despilled (loop hole transparent). |
+| `hk-floor-hd.png` (1440x2571) | Low floor shot: ladle and kheer splash on cream tiles, her bare feet (left foot five toes, right foot cut by the frame) and the red-bordered hem, jute mat behind. |
+| `hk-floor-empty-hd.png` | Edit of hk-floor without spoon and kheer. First edit zoomed out (deleted); second (`hk-floor-empty-raw2.png`, crop 80,1120 size 980, told not to re-frame) fits by edge match at 974 px placed 78,1120. Pasted polygon round the spoon and splash (x 100 to 1030, y 1190 to 2030), blur 14. Drops right of the crop filled by blurred-surround fill, and one tile line the edit drew was continued to the tile junction by copying its own band. Feet, hem, mat and everything above y 1168 pixel-identical. |
+| `hk-still-hd.png` (1440x2571) | Medium-wide, three-quarter back view, head lowered, arms down, on the jute mat; she is about half the frame height. |
+| `s5k-hurt-hd.png` (= `s5k-hurt.png`, 1440x2557) | Face edit of s5k-call-hd (upload crop 500,640 size 560, `s5k-hurt-raw1.png`): smile gone, brows up and together, eyes wide, lips parted, same gaze as s5k-call. Fits at 560 px placed 500,644; pasted ellipse 705,830 to 880,1010, blur 10; changed box 683,807 to 894,1033. No tears, no cheek dots. Mouth changed, so the s5k-call mouth set does not fit (still only). |
+
+```bash
+$py scripts/crop_grid.py $A/hk-grid1.png $A hk-grip hk-release hk-floor hk-still   # hk-release crop not used
+scripts/upscale_art.sh $A/hk-{grip,floor,still}.png
+```

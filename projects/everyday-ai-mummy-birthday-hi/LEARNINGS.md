@@ -30,3 +30,15 @@ the one full-size anatomy line in step 9 (session thirteen).
 ## Session fourteen and later (part 2)
 
 (add here)
+
+### 2026-10-03 (session fourteen): hook research
+- Viral emotional shorts open on a CHARACTER line with the conflict at 0 to 1 s; none on a narrator, an object or a
+  flash-forward (`docs/research/emotional-shorts-openings.md`). Our calendar plus calm narrator opening is the opposite.
+- Critic scores swing (one gave its own fix 9.0, two blind critics 7.0 and 7.3 on the same idea): always score blind,
+  with two critics, and never let a critic score its own fix. Options and scores: `HOOK-OPTIONS.md`.
+- Process: part 1 took two days because scenes were built one or two at a time with art in batches (one Chrome),
+  plus late hook rework. Reel three's path (one storyboard, art up front, all scene agents at once) took under an hour.
+  Part 2 tries the fast path first (Sourabh, 2026-10-03). Agents start from zero each time: role agents with their own
+  lessons files are the fix to consider at fold time.
+- Hook C (Sourabh's idea, 2026-10-03): call cut off by his shout, spoon drops in slow motion, silence, slow rewind, 1 s
+  pause, then the narrator. He wanted MORE silence and slower motion than my first cut ("little rushed").
