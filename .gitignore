@@ -72,3 +72,12 @@ projects/*/video-v8/*/render/
 projects/*/video-v8/yt/s8-render/
 projects/*/video-v8/yt/t?/
 projects/*/video-v9b/*/render/
+
+# images in projects are heavy media: keep local (Sourabh 2026-10-02: GitHub is for code); runs stay in git
+projects/**/*.png
+projects/**/*.jpg
+projects/**/*.jpeg
+projects/**/*.webp
+!projects/**/media/runs/**
+projects/*/video-p2/**/render/
+projects/*/video-v9c/**/render/

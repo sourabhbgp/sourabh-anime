@@ -61,6 +61,40 @@ Pacific time (IST = PT + 12.5 h) the slots become 12:30 pm to 12:30 am IST high 
 (32 to 95). The PT reading is my inference, not confirmed. Reel 3's visible comments (a sample) cluster at
 11 am to 4:30 pm and 10:30 pm to 1:40 am IST, which fits the PT reading. The first comments came 4.5 h after posting.
 
+### Reading 3: 2026-10-05 about 6 pm IST (reel four part 1, version C, about 48 h old; Instagram web)
+
+| | Reel 4 part 1 (v C, DeCEQO_u4qh, 2:21) | Reel 3 (Reading 2, 68 h) |
+|---|---|---|
+| Views | 2,296,089 (1,791,863 viewers, 99.9% non-followers) | 164,475 |
+| Likes | 181,590 (**7.9%** per view) | 5,404 (3.3%) |
+| Shares | 30,553 (**1.3%**) | 9,398 (5.7%) |
+| Saves | 11,414 (0.50%) | 955 (0.58%) |
+| Comments | 2,244 (1,096 top-level read in full) | 48 |
+| Follows | 5,314 (0.30% of viewers) | 331 (0.24%) |
+
+Account: 309 followers (2026-10-03) to **5,188** (2026-10-05). 4 posts.
+
+Comment timing (IST): first at 20:18 on 10-03 (2 h after posting), steady through the night, a big wave 10-04 07:00
+to 13:00 (about 720 of 1,096), then almost none after 13:00 on 10-04. Watch whether views also flattened then.
+
+What the 1,096 comments say (counts are keyword matches, rough):
+- **"Main kabhi Saurabh nahi hoti/hota"** is the main reply (about 240 name him; top: "we are not Saurabh and we
+  wouldn't want to be", 2.7k likes). People answered the reel's question by saying it is not them.
+- **Anger at Saurabh** (about 110): slap him, chappal, "chullu bhar paani mein doob maro", plenty of abuse words. The
+  character is hated, and he carries Sourabh's own name.
+- **Sad** (about 320 with crying emojis, "rula diya", "I have only tears"). Many from people whose mother has died
+  (1.7k likes on one), and mothers saying "mera beta bhi aisa hai".
+- **Most liked comment (5.4k, 65 replies): "Phir bhi mummy ko beta hi pyara hota hai"**: the wallpaper shows only
+  the son while the daughter (Neha) remembered. About a dozen more on son favouritism, and some on the husband
+  ("pati kahan hai").
+- **What they would do in the hour**: hug and say sorry (about 55), Blinkit/Zepto cake (about 35), feed her the kheer
+  and kaju katli. One: "Kis kis ko laga Blinkit ka ad hai".
+- **Part 2 asks** (about 50, "Iska part 2 aana chahiye warna unfollow"); one asks for downloads to be allowed.
+- Laughs: "my mom is Saurabh" (216 likes), with replies saying it made them laugh mid-cry.
+- Others: Gen Z and phone blame (about 20); Delhi viewers recognise the route ("Birla mandir ke paas rehti hu");
+  narrator compared to Neelesh Misra; "What kind of grown man still plays video games".
+- **AI: almost nothing.** One asks which tools made the video; no comment mentions Ask Maps or Google Maps.
+
 ## What we learned so far
 
 Each item: date written. When a later reading changes one, add the new date and what changed.
@@ -90,6 +124,16 @@ Each item: date written. When a later reading changes one, add the new date and 
 7. **[2026-10-01]** **Reel two (AC) was the weakest on shares (0.7%).** A family argument, but less of a "this is
    exactly my house" moment and no rule-maker-gets-caught twist. One data point only.
 
+8. **[2026-10-05]** **Sad story: huge likes and follows, few shares.** Part 1 got 2.4 times reel three's likes per
+   view and slightly more follows per viewer, but a quarter of its shares per view, and still reached 14 times the
+   views. Learning 1 needs a change: shares are not the only thing that drives reach (likes, and probably watch time,
+   count too). Funny gets shared; sad gets liked, commented and followed. One sad reel only.
+9. **[2026-10-05]** **The audience took it personally.** They hate Saurabh, side with Mummy, and read a son-vs-daughter
+   story into it. Part 2 owes them the payoff they are asking for (he makes it right) and has a live thread to handle
+   with care (Neha remembered, the wallpaper shows only him).
+10. **[2026-10-05]** **The AI angle did not land.** Zero comments about Ask Maps. The story carried the reel; the AI
+   fact was invisible in the comments.
+
 ## To test in the next reels
 
 Added 2026-10-01.
@@ -110,6 +154,7 @@ Added 2026-10-01.
 | 2026-10-03 | Reading 2: reel 3 at 164k views; one day of follower active times; comment times; posting-time guess (6 pm IST) |
 | 2026-10-03 | Reel four part 1 posted on Instagram about 3 pm IST (version B, 2:07, DeBr2TXNRA2); YouTube version A live since 2026-10-02 night |
 | 2026-10-03 | Version B had about 12 s average watch (Sourabh, app); he deleted it. Version C (spoon hook in front, 2:21) posted about 6:15 pm IST: DeCEQO_u4qh. Compare its average watch and 3 s hold with B's 12 s |
+| 2026-10-05 | Reading 3: reel four part 1 v C at 2.3M views, 30.5k shares, 5,314 follows; all 1,096 top-level comments read; learnings 8 to 10 |
 
 ## 2026-10-02: reel four part 1, hook question (to read on 2026-10-04)
 

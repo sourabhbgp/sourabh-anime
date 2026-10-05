@@ -1,0 +1,137 @@
+<!doctype html>
+<html><head><meta charset="UTF-8" /></head><body>
+<template>
+<style>
+[id="s4-root"] { position: absolute; inset: 0; }
+@font-face { font-family: "Baloo 2"; font-weight: 800; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); }
+@font-face { font-family: "Gaegu"; font-weight: 700; src: url("assets/fonts/gaegu-700.ttf") format("truetype"); }
+.stage { position: absolute; inset: 0; overflow: hidden; background: #05060C; }
+.shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+.kb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.kb img.panel { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; }
+.glow { position: absolute; inset: 0; mix-blend-mode: screen; }
+.cool { position: absolute; inset: 0; background: #6E7FB8; mix-blend-mode: multiply; }
+.vig { position: absolute; inset: 0; background: radial-gradient(ellipse 760px 1150px at 50% 52%, rgba(6,8,20,0) 58%, rgba(6,8,20,.42) 100%); }
+.dark { position: absolute; inset: 0; background: #000; }
+.hdsp { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.mwrap { position: absolute; inset: 0; -webkit-mask-size: 100% 100%; mask-size: 100% 100%; }
+.mfill { position: absolute; inset: 0; background: radial-gradient(ellipse 60% 55% at 50% 45%, #B4CBF0 0%, #9DB8E8 55%, #8AA6DA 100%); }
+.mnoise { position: absolute; inset: 0; opacity: .07; mix-blend-mode: overlay;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='7'/></filter><rect width='240' height='240' filter='url(%23n)'/></svg>"); }
+.moff { position: absolute; inset: 0; background: #05070C; }
+.lbl { position: absolute; left: 0; top: 0; transform-origin: 0 0; mix-blend-mode: multiply; display: flex; align-items: center;
+  justify-content: center; font-family: "Gaegu", sans-serif; font-weight: 700; color: #23367A; white-space: nowrap; }
+.stamp { position: absolute; left: 80px; font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 64px; line-height: 72px;
+  color: #FFC46B; background: rgba(20,14,30,.55); border-radius: 22px; padding: 14px 24px 8px; text-shadow: 0 3px 14px rgba(0,0,0,.5); }
+</style>
+<div id="s4-root" data-composition-id="s4" data-width="1080" data-height="1920">
+<div class="stage">
+<!-- u: p2s4-untie 0.00 to 1.80 -->
+<div class="shot" id="s4-u" style="opacity:1"><div class="kb" id="s4-ukb">
+  <img class="panel" src="assets/img/p2/p2s4-untie.png" alt="" />
+  <div class="glow" style="background:radial-gradient(ellipse 52px 10px at 646px 829px, rgba(170,200,255,0.45) 0%, rgba(170,200,255,0.203) 40%, rgba(170,200,255,0.054) 72%, rgba(170,200,255,0) 100%)"></div>
+  <div class="cool" style="opacity:0.22"></div><div class="vig"></div>
+</div></div>
+<!-- b: p2s4-ins-box 1.80 to 4.20 -->
+<div class="shot" id="s4-b" style="opacity:0"><div class="kb" id="s4-bkb">
+  <img class="panel" src="assets/img/p2/p2s4-ins-box.png" alt="" />
+  <div id="s4-btwo0" style="position:absolute;inset:0;opacity:0"><img class="panel" src="assets/img/p2/p2s4-ins-elephant.png" alt="" /></div>
+  <div class="cool" style="opacity:0.14"></div><div class="vig"></div>
+</div></div>
+<!-- p: p2s4-ins-photo 4.20 to 6.10 -->
+<div class="shot" id="s4-p" style="opacity:0"><div class="kb" id="s4-pkb">
+  <img class="panel" src="assets/img/p2/p2s4-ins-photo.png" alt="" />
+  <div class="cool" style="opacity:0.12"></div><div class="vig"></div>
+</div></div>
+<!-- s: p2s4-ins-photo 6.10 to 7.40 -->
+<div class="shot" id="s4-s" style="opacity:0"><div class="kb" id="s4-skb">
+  <img class="panel" src="assets/img/p2/p2s4-ins-photo.png" alt="" />
+  <div class="cool" style="opacity:0.12"></div><div class="vig"></div>
+</div></div>
+<!-- c: p2s4-ins-card 7.40 to 9.20 -->
+<div class="shot" id="s4-c" style="opacity:0"><div class="kb" id="s4-ckb">
+  <img class="panel" src="assets/img/p2/p2s4-ins-card.png" alt="" />
+  <div class="cool" style="opacity:0.12"></div><div class="vig"></div>
+</div></div>
+<!-- f: p2s4-face2 9.20 to 13.20 -->
+<div class="shot" id="s4-f" style="opacity:0"><div class="kb" id="s4-fkb">
+  <img class="panel" src="assets/img/p2/p2s4-face2.png" alt="" />
+  <div id="s4-ftwo0" style="position:absolute;inset:0;opacity:0"><img class="panel" src="assets/img/p2/p2s4-face-blink2.png" alt="" /></div>
+  <div id="s4-ftwo1" style="position:absolute;inset:0;opacity:0"><img class="panel" src="assets/img/p2/p2s4-face-mouth2.png" alt="" /></div>
+  <div class="cool" style="opacity:0.22"></div><div class="vig"></div>
+</div></div>
+<!-- i: p2s4-idea2 13.20 to 14.80 -->
+<div class="shot" id="s4-i" style="opacity:0"><div class="kb" id="s4-ikb">
+  <img class="panel" src="assets/img/p2/p2s4-idea2.png" alt="" />
+  <div id="s4-itwo0" style="position:absolute;inset:0;opacity:0"><img class="panel" src="assets/img/p2/p2s4-idea-set2.png" alt="" /></div>
+  <div class="glow" style="background:radial-gradient(ellipse 52px 10px at 632px 704px, rgba(170,200,255,0.45) 0%, rgba(170,200,255,0.203) 40%, rgba(170,200,255,0.054) 72%, rgba(170,200,255,0) 100%)"></div>
+  <div class="cool" style="opacity:0.22"></div><div class="vig"></div>
+</div></div>
+<!-- g: p2s4-ins-glue 14.80 to 16.00 -->
+<div class="shot" id="s4-g" style="opacity:0"><div class="kb" id="s4-gkb">
+  <img class="panel" src="assets/img/p2/p2s4-ins-glue.png" alt="" />
+  <div id="s4-gtwo0" style="position:absolute;inset:0;opacity:0"><img class="panel" src="assets/img/p2/p2s4-ins-glue-crack.png" alt="" /></div>
+  <div class="cool" style="opacity:0.14"></div><div class="vig"></div>
+</div></div>
+<!-- ph: p2s4-phone2 16.00 to 17.00 -->
+<div class="shot" id="s4-ph" style="opacity:0"><div class="kb" id="s4-phkb">
+  <img class="panel" src="assets/img/p2/p2s4-phone2.png" alt="" />
+  <div class="glow" id="s4-phglow" style="background:radial-gradient(ellipse 142px 158px at 540px 828px, rgba(190,215,255,0.22) 0%, rgba(190,215,255,0.099) 40%, rgba(190,215,255,0.026) 72%, rgba(190,215,255,0) 100%), radial-gradient(ellipse 98px 90px at 592px 970px, rgba(190,215,255,0.28) 0%, rgba(190,215,255,0.126) 40%, rgba(190,215,255,0.034) 72%, rgba(190,215,255,0) 100%)"></div>
+  <div class="cool" style="opacity:0.22"></div><div class="vig"></div>
+</div></div>
+</div></div>
+<script>
+window.__timelines = window.__timelines || {};
+(function () {
+  // generated by video-p2/s4/make_s4.py (edit there). Silent scene, 17.0 s; S4 0.00 = the end of S3.
+  // Sad mode: sine easing only, no pops; hard cuts; pose changes are drawn panels (dissolves, swaps, a blink).
+  const SID = "s4", DUR = 17.0;
+  const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+  const tl = gsap.timeline({ paused: true });
+  const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+
+  // ---- hard cuts
+  const SHOTS = [["u", 0.0, 1.8], ["b", 1.8, 4.2], ["p", 4.2, 6.1], ["s", 6.1, 7.4], ["c", 7.4, 9.2], ["f", 9.2, 13.2], ["i", 13.2, 14.8], ["g", 14.8, 16.0], ["ph", 16.0, 17.0]];
+  SHOTS.forEach(([s, t0], i) => { set0(P(s), { opacity: i === 0 ? 1 : 0 }); if (i > 0) { tl.set(P(SHOTS[i - 1][0]), { opacity: 0 }, t0); tl.set(P(s), { opacity: 1 }, t0); } });
+
+  // ---- one slow whole-panel move per shot (scale <= 1.10); the second poses ride the same push
+  gsap.set(P("ukb"), { transformOrigin: "540px 1349px" }); set0(P("ukb"), { scale: 1.03, x: 0, y: 0 });
+  tl.to(P("ukb"), { scale: 1.06, x: 0, duration: 1.80, ease: "sine.inOut" }, 0.00);
+  gsap.set(P("bkb"), { transformOrigin: "518px 1036px" }); set0(P("bkb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("bkb"), { scale: 1.05, x: 0, duration: 2.40, ease: "sine.inOut" }, 1.80);
+  gsap.set(P("pkb"), { transformOrigin: "544px 547px" }); set0(P("pkb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("pkb"), { scale: 1.04, x: 0, duration: 1.90, ease: "sine.inOut" }, 4.20);
+  tl.to(P("pkb"), { y: -24, duration: 0.80, ease: "sine.inOut" }, 5.30);
+  gsap.set(P("skb"), { transformOrigin: "550px 950px" }); set0(P("skb"), { scale: 1.62, x: 0, y: 0 }); /* framing-ok */
+  tl.to(P("skb"), { scale: 1.68, x: 0, duration: 1.30, ease: "sine.inOut" }, 6.10); /* framing-ok */
+  gsap.set(P("ckb"), { transformOrigin: "540px 751px" }); set0(P("ckb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("ckb"), { scale: 1.03, x: 0, duration: 1.80, ease: "sine.inOut" }, 7.40);
+  gsap.set(P("fkb"), { transformOrigin: "532px 832px" }); set0(P("fkb"), { scale: 1.03, x: 0, y: 0 });
+  tl.to(P("fkb"), { scale: 1.06, x: 0, duration: 4.00, ease: "sine.inOut" }, 9.20);
+  gsap.set(P("ikb"), { transformOrigin: "675px 970px" }); set0(P("ikb"), { scale: 1.03, x: 0, y: 0 });
+  tl.to(P("ikb"), { scale: 1.06, x: -22, duration: 1.60, ease: "sine.inOut" }, 13.20);
+  gsap.set(P("gkb"), { transformOrigin: "420px 746px" }); set0(P("gkb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("gkb"), { scale: 1.03, x: 0, duration: 1.20, ease: "sine.inOut" }, 14.80);
+  gsap.set(P("phkb"), { transformOrigin: "592px 933px" }); set0(P("phkb"), { scale: 1.03, x: 0, y: 0 });
+  tl.to(P("phkb"), { scale: 1.06, x: 0, duration: 1.00, ease: "sine.inOut" }, 16.00);
+
+  // ---- drawn poses: dissolves (the elephant changes hands; the hand to his mouth), hard swaps, the blink
+  set0(P("btwo0"), { opacity: 0 });
+  tl.to(P("btwo0"), { opacity: 1, duration: 0.15, ease: "sine.inOut" }, 3.100);
+  set0(P("ftwo0"), { opacity: 0 });
+  tl.set(P("ftwo0"), { opacity: 1 }, 10.500); tl.set(P("ftwo0"), { opacity: 0 }, 10.633);
+  set0(P("ftwo1"), { opacity: 0 });
+  tl.to(P("ftwo1"), { opacity: 1, duration: 0.15, ease: "sine.inOut" }, 11.250);
+  set0(P("itwo0"), { opacity: 0 });
+  tl.set(P("itwo0"), { opacity: 1 }, 14.100);
+  set0(P("gtwo0"), { opacity: 0 });
+  tl.set(P("gtwo0"), { opacity: 1 }, 15.450);
+
+  // ---- the phone's glow on his face: steady, then brightness down
+  set0(P("phglow"), { opacity: 1 }); tl.to(P("phglow"), { opacity: 0.4, duration: 0.3, ease: "sine.inOut" }, 16.35);
+
+  tl.set({}, {}, DUR);
+  window.__timelines[SID] = tl;
+})();
+</script>
+</template></body></html>

@@ -1,32 +1,205 @@
-# PART 2 of 2 (romanized, English gloss), 2026-10-01. Continues projects/everyday-ai-mummy-birthday-hi (part 1).
-# Opens with a one-line recap and the knock replayed (hook for new viewers), then the card, the song and the ending.
-# Cast: Mummy, Beta, narrator. No AI on screen in this part (the card was made with the real run in part 1).
-# LEAD 0.3
-# SEE: FRAME 0: a big red countdown "02:00" and a small corner sticker "Part 2". Fast recap montage under the line: the saree twirl, "Haan... Sunday", the drawer, ChatGPT steps, the crooked card.
-[NARRATOR, amused, normal] Beta Mummy ka birthday bhool gaya... aur ab sirf do minute bache hain. (Beta forgot Mummy's birthday... and now only two minutes are left.)
-# SEE: 11:58, her dark room, countdown "01:59" in red. She lies facing the wall, still in the saree. Knock.
-[BETA, whispering, slow] Mummy... so gayi kya? (Mummy... are you asleep?)
-[MUMMY, hurt, normal] Haan. So gayi. (Yes. I'm asleep.)
-# HOLD 0.5
-# SEE: he kneels by the bed and holds the card out in both hands.
-[BETA, tender, slow] Happy Birthday, Mummy. Ye aapke liye. (Happy Birthday, Mummy. This is for you.)
-# SEE: the countdown freezes at 01:30 and turns green: sticker "Time pe!" She turns, takes the card, spots her own rolled ribbon on the bow, opens it: the old shaadi-card print shows inside.
-[MUMMY, surprised, normal] Ye toh... mere drawer ka saamaan hai! (This is... stuff from my drawer!)
-# SEE: she opens the card in silence. Close on the card in her hands, his big messy writing; as her eyes move along it, Beta says the line himself, softly. His eyes go wet.
-[BETA, tender, slow] Mummy, aap meri har cheez sambhaal ke rakhti ho... (Mummy, you keep every little thing of mine safe...)
-[BETA, emotional, slow] Ab se... main aapko sambhaal ke rakhunga. (From now on... I'll keep you safe.)
+# PART 2 of 2. Script v6 "Iss baar sach mein" (D4 + critic H fixes; romanized, English gloss), 2026-10-05.
+# Length estimate: about 2:15 to 2:30 at voice pace (S1 16 s, quiet middle S2 to S6 about 40 s, S7 31, S8 9, S9 20,
+#   S10 5, S11 14, plus holds); the real figure comes from the voice take, holds trimmed to it.
+# Cast: MUMMY (Kahani), BETA = Sourabh, early twenties (Chinku), NEHA (Tara, phone filter, voice only, no face art),
+#   NARRATOR (Yatin, calm take, STABILITY 0.5). No CHATGPT voice: the phone is on silent, the AI is read on screen.
+# Register: Beta calls her "aap" with the casual Delhi "-ho" verbs part 1 used; Mummy says "tum". Never "tu".
+# AI use: Beta WHISPERS to ChatGPT (voice mode, headphones on) how to make a card with no chart paper and no glue. Real run
+#   media/runs/2026-10-05-card-no-glue.md (listed in facts.md); on screen only the prompt, "Bilkul." and run steps 1, 3,
+#   4, words dropped never added, the run's dash shown as a full stop. Our own chat screen, no logo.
+# Part 1 audio: none, except his shout "dimaag kha rahi ho!" low and muffled under one S1 recap cut.
+# Dramatic irony: the viewer sees her lock screen at frame 0 (the opening shot). Beta NEVER sees it (Sourabh, 2026-10-05: it stays the audience's secret; she never shows or says it). Nobody
+#   tells him. The box holds the photo print and the card; he never learns the photo is on her phone.
+# Emotion plan: S1 to S6 quiet and sad (no stickers except "Part 2", the time, and the one S5 problem sticker; no pops,
+#   no comic sounds; no music in S1 and S2; one soft piano cue from the box). S7 the reveal (music drops out, then a
+#   warm cue). S8 warm. S9 light (relief laughter). No cooking anywhere: she is awake, every sound is a risk.
+# Faces: sad faces are drawn only as eyes shining, brows up, lips pressed, chin tight, eyes down.
+# Two-pose moves (never warp one still): hand up / hand down at the door, palm on the almirah / door open, her head
+#   lifted / lying back, palm on cheek / thumb moved, photo face / laughing on his shoulder. Backgrounds never move.
+# Talking shots (lip flap): MUMMY in S1, S7, S8, S9; BETA in S7, S8, S9. NEHA is phone audio only.
+# Numbers in the voice as Hindi words (pachaas, baarah); digits only on screen.
+# Rules kept: characters about half the frame, room always visible; no knock-and-"so gayi kya", no hug-and-"Pagal",
+#   no hairbrush mic, no v5 lyric or tease, no "sambhaal ke rakhunga", no card-in-drawer ending.
+
+# ===== S1. 11:06 pm, her room: the call (hook and recap) =====
+# LOCKED 2026-10-05. AUDIO APPROVED: media/voice/s1/approved/s1-audio.mp3 (take 7), beats in approved/beats/ (timing.json).
+# LEAD 0.2
+# SEE: FRAME 0 continues EXACTLY from part 1's last image of her (`s6a-bed-sad`, Sourabh 2026-10-05): her bedroom in
+#   the dark, she lies on her side in bed in the pale lavender cotton nightie, long braid over one shoulder, the phone's
+#   light on her face. No music: fan, clock.
+# SEE: (Sourabh, 2026-10-05, FINAL ORDER) 0 to 4 s: her sad face, a soft dissolve to the class 2 photo on her lock
+#   screen (her thumb on his face), Sad Trio at part 1's level. Then CUT to the dark hall: Sourabh outside her door,
+#   his hand raised to knock (he came to say sorry). At that instant: the music stops dead; impact + REAL phone ring
+#   (loudest moment), the whole screen vibrates. FREEZE on him with his hand in the air: colour drains, "PART 2"
+#   (bold) slides in like a movie title; HOLD the pause at least 2 s (Sourabh); the ring keeps going.
+# SEE: unfreeze in her room: the phone rings in her hand, "Neha" on the screen. She prepares herself SLOWLY (about
+#   4 s, Sourabh: it was rushed): her face falls a little at the name, eyes close for a breath, a finger pressed under
+#   one eye (no tears), she sits up, smooths her hair, the smile switches on; (her daughter must not hear she is sad): a breath,
+#   sits up, smooths her hair, puts on a smile; then answers on speaker. AUDIO APPROVED 2026-10-05:
+#   media/voice/s1/approved/00-hello.wav (take 1).
+[MUMMY, nervous, normal] Hello... [clears throat] haan beti, bolo. (Hello... yes dear, tell me.)
+[NEHA, suspicious, fast] Mummy, sach sach batao... Bhaiya ne aaj aapko wish kiya ya nahi? (Mummy, tell me the truth... did Bhaiya wish you today or not?)
+# SEE: a beat. She sits up straighter and puts a smile into her voice that her eyes do not have.
+[MUMMY, plain, normal] Haan... haan, kiya na! (Yes... yes, he did!)
+# SEE: (Sourabh, 2026-10-05) ONE black-and-white memory of the scolding only, like part 1's grey flashes: she smiles
+#   at his doorway, then he shouts at her; his part 1 line "dimaag kha rahi ho!" low and muffled under it. No twirl, no
+#   spoon. Fade back to colour on her face, the smile held. Music: soft strings bed from the opening; the sad piano
+#   (Sad Trio) joins at her lie.
+[MUMMY, plain, normal] Subah subah, sabse pehle. (First thing in the morning, before anyone.)
+[NEHA, suspicious, normal] Pakka? Mujhe toh Bhaiya ne reply bhi nahi kiya. (Sure? Bhaiya didn't even reply to me.)
+[MUMMY, tender, normal] Arre, busy hoga... bachcha hai woh. Chalo, so jao, raat ho gayi. (Oh, he must be busy... he's just a kid. Come on, go to sleep, it's late.)
+# SEE: she ends the call; the smile drops at once. She puts the phone face down on the pillow and sits in the dark.
+# HOLD 1.2
+# SEE: hard cut, the dark hall: Sourabh still outside her door, his hand still raised; he heard every word, her lie
+#   for him. His hand comes down slowly (two drawn poses plus an in-between). He turns and walks back to his room,
+#   head down (leads straight into S2).
+# HOLD 2.0
+
+# ===== S2. His room: guilt, his own face (sad) =====
+# LOCKED 2026-10-05 (Sourabh). Silent, about 6 s, no voice.
+# SEE: (Sourabh, 2026-10-05: no focus on the game; keep the flow.) He walks back into his room slowly, head down,
+#   guilty. The PC is still on behind him, its screen soft and unreadable (no game UI shown). He does not sit, does not
+#   pause anything: he reaches down and switches it off at once. The screen goes black; the fan winds down; silence.
+# SEE: in the black monitor his own reflection looks back at him: half frame, his face lit only by the hall light,
+#   the room around him. He cannot hold his own gaze; he looks down, ashamed. Slow push, at or under 1.10x. 11:10 on
+#   the phone face down on the desk beside the covered plate (no beat on it).
+# SEE: SILENT (Sourabh, 2026-10-05: no narrator here; no time stamp). Hold on his ashamed face in the black screen,
+#   the fan winding down to nothing. He breathes out and looks toward the door: he has to do something, he does not
+#   know what.
+# HOLD 4.0
+
+# SEE: (Sourabh, 2026-10-05) over his turn from the black screen toward the door: his INNER VOICE (a thought, no lip
+#   flap), guilt, pain and hurry in it.
+[BETA, plain, fast] Kya karoon... kuch samajh nahi aa raha. Baarah bajne wale hain... [gulps] Almari mein dekhta hoon, shayad kuch mil jaaye. (What do I do... I can't think. It's almost twelve... let me look in the almirah, maybe I'll find something.)
+
+# ===== S3. The hall almirah: looking for any idea at all (careful) =====
+# (Sourabh, 2026-10-05: no time stamps in S2 and S3; add the confusion beat before the almirah.)
+# SEE: the dark hall, her shut door with the thin line of light under it. He comes out IN A HURRY (time is short),
+#   lost for a second (looks one way, the other), his eyes land on the tall steel almirah, he goes straight to it.
+# SEE: he eases the steel almirah door open quietly, eyes on her door (no hinge-lift beat, no handle or squeak sound).
+# SEE: his phone torch. He searches IN A HURRY (quicker hands, faster cuts), at random for ANY idea, face blank, pushing things aside without a plan. Quick inserts, about 0.8 s each: wedding
+#   cards in a rubber band; gift paper folded flat as if ironed; a stack of polythene bags folded into neat triangles
+#   (the "Mummy sab sambhaal ke rakhti hai" shelf every Indian home has).
+# SEE: at the very bottom, behind her sarees, TWO old saree boxes tied with string, side by side, labelled in her
+#   handwriting "Neha" and "Sourabh" (answers the "beta hi pyaara" comments with no word: she keeps both children's
+#   things alike). He stops. He takes his.
+# SEE: he lifts out his box and, with it, the loose things he pushed aside (wedding cards, gift paper, a ribbon roll,
+#   the pen dabba), carries it all to his room, and eases his door shut until the latch clicks without a sound.
+
+# ===== S4. The box, in his room (the emotional turn, silent) =====
+# LOCKED 2026-10-05 (Sourabh): silent, no voice; soft piano rises (the same continuous bed).
+# SEE: his room, the desk lamp low, his door just shut. He sits on the floor with the box, unties the string.
+# SEE: SILENT, one thing at a time, each kept neatly with a small paper slip in her handwriting: a paper boat
+#   ("Class 1"); a clay elephant whose trunk was glued back on ("Class 3").
+# SEE: then a printed PHOTO, a little faded: little Sourabh in class 2, gap-tooth grin, holding his crayon card "HAPPY
+#   BIRTHDAY MUMMY": the SAME photo as on her lock screen (viewers know it from S1; he has no idea it is on her phone).
+#   He holds it. Under it, in a plastic sleeve, the card itself, with her slip "Sourabh ka pehla card, Class 2".
+#   He opens it: inside, a seven-year-old's pencil: "MUMY I LUV YOU. SOURABH 2-B".
 # HOLD 1.0
-# SEE: she looks up at him over the card, eyes full, lips pressed together, holding it in (Sourabh: very emotional, almost crying, but she does NOT cry).
-[MUMMY, emotional, slow] [voice catching] Pagal... (You silly boy...)
-# SEE: she pulls him into a tight hug; hold on the hug, music swells.
-# HOLD 1.5
-[BETA, excited, fast] Aur ab... aapke liye ek gaana! (And now... a song for you!)
-# SEE: he stands, grabs her hairbrush as a mic, eyes shut, full drama.
-[BETA, playful, slow] [sings] Mummy meri pyaari, sambhaale duniya saari! (My dear Mummy, who keeps the whole world safe!)
-# SEE: his voice cracks on "saari"; a street dog outside howls along (sound only). Made-up rhyme. Voice note: sung badly; fallback in the voice step.
-[MUMMY, sarcastic, fast] Birthday bhool gaye, chalo maaf kiya... [laughs] par beta, tum gaana mat gaaya karo! (You forgot my birthday, fine, forgiven... but son, please don't ever sing!)
-# SEE: hands over her ears, scrunched in mock agony, teasing him about his singing, then laughing. Then she puts the new card in her drawer, right on top of his class 2 crayon card: two cards from him, years apart. She shuts it gently.
+# SEE: his face, half frame, the photo and the card in his hands: deep guilt and love: eyes shining (no tears), brows
+#   up and together, lips pressed, the back of his hand to his mouth (no hugging the photo: Sourabh 2026-10-06). She kept all of it.
+#   That was his first card, and he never made another.
+# HOLD 2.5
+# SEE: the idea arrives: he looks from the photo and the card to the craft things he carried in (wedding cards, gift
+#   paper, ribbon, sketch pens): he will make that same card again. He looks for paper: no chart paper anywhere. He
+#   twists the glue stick from the pen dabba: dried, it cracks. He turns his phone to silent, brightness down.
+
+# ===== S5. ChatGPT, whispered, then the card (practical, short) =====
+# AUDIO APPROVED 2026-10-06: media/voice/s5/approved/s5-audio.mp3 (take 1, 12% faster).
+# LOCKED 2026-10-06 (Sourabh): he whispers, says what he wants to make and the problem, shows each material as he names it.
+#   Real run: media/runs/2026-10-05-card-no-glue.md (his words = the real prompt; ChatGPT's words = the real answer,
+#   steps 1 and 3, shortened only).
+# SEE: he puts his headphones ON (the ones that shut Mummy out all day, now helping him), holds the phone low, opens
+#   ChatGPT's voice mode (our own screen, no logo). Talking shot (him), whisper, small lip flap.
+[BETA, whispering, fast] Mummy ka birthday hai, ek ghanta bacha hai... card banana hai, par na chart paper hai, na glue. Kya karun? (It's Mummy's birthday, an hour left... I have to make a card, but there's no chart paper, no glue. What do I do?)
+# SEE: (Sourabh, 2026-10-06: keep it short) under his whisper, quick inserts of what he has: the old wedding card, the
+#   gift paper, the ribbon roll, the sketch pens, the cracked glue stick. Shown, not listed in words.
+[CHATGPT, tender, normal] Purana shaadi card kholo, ek clean piece kaat lo... glue nahi hai, toh ribbon se baandh do. (Open the old wedding card, cut out a clean piece... no glue, then tie it with the ribbon.)
+# SEE: ChatGPT in his headphones (slightly filtered), our own voice-mode screen; sticker "Glue nahi? Ribbon se baandh do".
+# SEE: he looks at the ribbon roll; a small nod: he can do this.
+# HOLD 0.6
+
+# ===== S6. MERGED into S5 (Sourabh, 2026-10-06): the card making, fast; no scissors falling, no cut to her room =====
+# SEE: a FAST montage right after ChatGPT's answer, about 5 s, quick cuts on the music: his hands cut a clean piece from
+#   the old wedding card; he draws, copying the old class 2 card propped beside him (sun, heart, Mummy in a pink saree
+#   holding a boy's hand), his grown-up drawing wobblier than the child's; he writes the same words inside; gift paper
+#   on the front and the ribbon tied round it; the finished card in his hands. No time stamps.
+
+# ===== S7. Her door, 11:55: the sorry he cannot say, the card (sad to turning) =====
+# SEE: her door. He sets the covered plate on the hall table beside it, the card held behind his back. He raises his hand
+#   to knock, the same hand that came down at 11:06. This time he knocks, twice, softly.
 # HOLD 0.8
-[NARRATOR, amused, normal] Jo birthday bhool jaata hai, uske saath ye video share karo. (Share this video with the one who forgets birthdays.)
-[NARRATOR, friendly, normal] Mummy ne aapki kaunsi cheez sambhaal ke rakhi hai? Comment mein batao, aur follow karo. (What of yours has your Mummy kept safe? Tell us in the comments, and follow.)
+# SEE: the latch. She opens the door herself (awake, phone in hand), in the same lavender nightie and braid, a
+#   dupatta pulled round her shoulders, tired eyes, face guarded. Even now, her first words are about him. (TALK: her.)
+[MUMMY, tired, normal] Khaana kha liya, beta? (Have you eaten, son?)
+# SEE: that lands on him. He swallows. (TALK: him.)
+[BETA, nervous, slow] Abhi nahi... (Not yet...)
+# SEE: AWKWARD (Sourabh, 2026-10-05): he knows the shout hurt her, so he will not say it back to her; he cannot find
+#   the words. He looks at the floor, thumb rubbing the card's edge. (TALK: him.)
+[BETA, nervous, slow] [gulps] Mummy, woh... shaam ko... main... (Mummy, that... in the evening... I...)
+# SEE: she cuts him off, gently, before he can say it (the mirror: in the evening he cut her off). She will not admit
+#   it hurt. Her mouth makes a small smile; her eyes do not: they shine, drop to the floor, come back. Lips pressed
+#   after the line. Her face says everything her words deny (Sourabh: Mummy never says she is hurt). (TALK: her.)
+[MUMMY, tender, normal] Arre, koi baat nahi, beta. Tum busy the... sab theek hai. (Oh, it's nothing, son. You were busy... everything's fine.)
+# SEE: SILENT, awkward: he cannot look at her; he is the one who looks wrecked. She smooths her dupatta. The fan.
+# HOLD 1.0
+# SEE: she sees how bad he feels, and, being his mother, she comforts HIM and lightens it (Sourabh, 2026-10-05). A
+#   small tilt of her head, a gentle tease, her eyes going to the card he is half hiding behind him. (TALK: her.)
+[MUMMY, teasing, normal] Aur ye peeche kya chhupa rahe ho? (And what are you hiding behind you?)
+# SEE: he gives a small broken laugh, caught again. Her eyes still shine; she is smiling for him. Then he looks
+#   straight at her, the way he did not look at her all day. (TALK: him.)
+[BETA, emotional, slow] Aaj toh aapka birthday hai, Mummy. Happy birthday. (Today is your birthday, Mummy. Happy birthday.)
+# SEE: the first time he has said it all day. He holds out the card in both hands. She sees the front: the crayon
+#   drawing redrawn exactly like the class 2 card (sun, red heart, Mummy in a pink saree holding his hand) and the same
+#   big crooked letters "HAPPY BIRTHDAY MUMMY", the ribbon round it. Her brows lift; she knows this card. She unties the
+#   ribbon and opens it: inside, copied exactly from the child's card, the same words and the same spelling, "MUMY I LUV
+#   YOU. SOURABH 2-B" (Sourabh, 2026-10-05: he repeats what he did as a child; no new message). She reads it in silence.
+# HOLD 1.5
+# SEE: SILENT. No reveal, ever (Sourabh, 2026-10-05: she never says or shows that she loves him; he never learns
+#   about the lock screen). She looks at the card a long moment. His face: brows up, chin tight, lips pressed, eyes down. She puts her
+#   palm on his cheek (pose 1); her thumb moves once over his face (pose 2). Eyes shining; she nods once, then, being
+#   Mummy, turns practical. Warm piano begins.
+# HOLD 1.5
+
+# ===== S8. The kaju katli (warm, then too much) =====
+# SEE: they sit on the edge of her bed, the lamp on. He has brought in the plate from the hall table and lifts the
+#   cover: her kheer, and the two pieces of kaju katli she bought for him at the mandir (the mithai he waved away that
+#   morning: "Mummy, baad mein!"). He picks up one piece and holds it to her mouth, the birthday way. (TALK: him.)
+[BETA, tender, slow] Pehle aap... phir main khaunga. (You first... then I'll eat.)
+# SEE: she eats it from his hand, eyes on him. Then she picks up the second piece and holds it to HIS mouth. He shakes
+#   his head a little, about to say "baad mein". She does not let him. (TALK: her.)
+[MUMMY, teasing, slow] Baad mein nahi... abhi. (Not later... now.)
+# SEE: he eats it. And now it is too much for her: the whole day comes up at once. She looks down at the card in her
+#   lap, lips pressed, chin trembling, eyes shining, breathing in to hold it (no tears drawn). SILENT.
+# HOLD 2.0
+# SEE: he sees her like this and cannot bear it: he did this to her. He wants her smiling, not like this. He looks
+#   around, desperate, and does the one thing he is terrible at. He sits up straight, clears his throat. (TALK: him.)
+
+# ===== S9. The song (the turn to happy) =====
+# SEE: he sings to her, eyes shut, full drama, terribly off key, voice cracking. The WORDS are full of love and about
+#   her (the gajra, the kheer, how she keeps every little thing of his, how she says "sab theek hai"); the SINGING is
+#   awful. (Sourabh, 2026-10-05: the same song will be sung beautifully in a future reel.) Record as its own take.
+# SONG: PLACEHOLDER, its own pass with Sourabh later. Brief: four short lines to the happy-birthday tune or a simple
+#   made-up tune, loving and specific to her, funny only because of how he sings it.
+[BETA, playful, slow] [sings] Meri Mummy ki kheer sabse meethi... meri har cheez woh sambhaal ke rakhti... (My Mummy's kheer is the sweetest... she keeps every little thing of mine...)
+# SEE: midway she covers her mouth: half laugh, half cry. She dabs the corner of her eye with her dupatta (a tear about
+#   to come, never falling), and hides it behind a sarcastic face, one eyebrow up. (TALK: her.)
+[MUMMY, sarcastic, normal] [laughs softly] Bas karo, beta... isse achha toh tum game hi khel lo! (Stop it, son... you'd do better to just go play your game!)
+# SEE: he bursts out laughing, caught; she laughs too, for real now, and pulls his ear lightly. The room is warm. Music
+#   turns bright.
+# HOLD 1.0
+
+# ===== S10. 12:00 (warm, the last image) =====
+# SEE: 11:59. He has just said goodnight and gone; her room, the lamp low. She sits with the new card propped on her bedside table next
+#   to the plate. She types to Neha (our own UI, Latin): "Bhaiya ne wish kiya. Iss baar sach mein." Send.
+# SEE: the last image: she wakes her phone. The same lock screen as in part 1's saddest moment: little Sourabh in
+#   class 2 with his crayon card. Her thumb touches his face on the screen, the same move as part 1, but now she is
+#   smiling. Beside the phone, the new card, the same drawing. The clock flips 11:59 to 12:00. He never knows. Slow
+#   push. Music rises, settles.
+# HOLD 2.0
+
+# ===== S11. Narrator close =====
+[NARRATOR, plain, normal] Dukaanein band thin, toh ChatGPT ne bas itna bataya ki ghar ki cheezon se card kaise banega... par card mein jo likha tha, woh Sourabh ka apna tha. (The shops were shut, so ChatGPT only told him how to make a card from things at home... but what was written in it was Sourabh's own.)
+[NARRATOR, warm, normal] Ye video apni Mummy ko bhejo. Aur comment mein batao, aapki Mummy ke phone pe kiski photo lagi hai? Aur aisi kahaniyon ke liye follow karo. (Send this video to your Mummy. And tell us in the comments, whose photo is on your Mummy's phone? And follow for more stories like this.)
+# SEE: end card over her lock screen and the new card at 12:00, gently moving.
 # HOLD 1.0

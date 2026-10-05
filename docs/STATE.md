@@ -1,6 +1,6 @@
 # State
 
-Updated 2026-10-03 afternoon (end of session thirteen: reel four part 1 LIVE on Instagram and YouTube; next is
+Updated 2026-10-06 (session fifteen: part 2 S1 to S4 built; see Next session). Earlier: 2026-10-03 afternoon (end of session thirteen: reel four part 1 LIVE on Instagram and YouTube; next is
 part 2 on the SAME branch `reel/04-mummy-birthday`, NOT merged to main). Start at "Next session" below. **Read this first.**
 
 ## Reel four, where it stands (branch `reel/04-mummy-birthday`)
@@ -35,8 +35,8 @@ held for long. Everything learned is in the `reel` skill (version three) and
 
 ## What exists
 
-- **Account @sourabh.anime** (Creator, "Sourabh Kumar"; bio "Making AI simple for everyday life /
-  Short animated stories in Hindi, for everyone"). Profile picture is temporary
+- **Account @sourabh.anime** (Creator, "Sourabh Kumar"; bio set 2026-10-04: "Learn AI through stories / Roz ke kaam, AI se aasaan / New Hindi episode every week /
+  Original stories & characters", with emojis; name field still "Sourabh | Animated Stories"). Profile picture is temporary
   (`brand/profile/profile-temp.png`). Instagram is logged in inside his Chrome with several accounts:
   check the account before staging; uploads go in through chrome-devtools (no drag needed).
 - **YouTube @thesourabhanime** (Brand Account "Sourabh Kumar", ID UC6JqCn5_hmCc8SjBTrWXadA,
@@ -71,31 +71,36 @@ held for long. Everything learned is in the `reel` skill (version three) and
 3. Reel one and reel three share a plot: archive reel one? (His call; suggested once.)
 4. The YouTube publish flow needs work; he will explain what to change.
 
-## Next session (written 2026-10-03, end of session thirteen; branch `reel/04-mummy-birthday`, NOT merged)
+## Next session (written 2026-10-06, end of session fifteen; branch `reel/04-mummy-birthday`, NOT merged)
 
-Part 1 is LIVE everywhere:
-- Instagram NOW: version C (spoon hook + B, 2:21) https://www.instagram.com/sourabh.anime/reel/DeCEQO_u4qh/ posted 2026-10-03
-  about 6:15 pm IST, `out/final-instagram-c.mp4`, `video-v9c/hook/PLAN.md`; B (12 s average watch) was deleted.
-- Earlier, deleted: Instagram 2026-10-03 about 3 pm IST: https://www.instagram.com/sourabh.anime/reel/DeBr2TXNRA2/ (version B,
-  `out/final-instagram-b.mp4`, 2:07: version A with the ear fix and the short Ask Maps scene; `video-v9b/PLAN.md`).
-- YouTube 2026-10-02: youtube.com/shorts/tUDuV2YWA8k (version A, still has the two-ear shots; left as is).
-- No pinned comments on story reels, on either platform, unless Sourabh asks (2026-10-03).
+**Part 1 numbers (2026-10-05):** 2.3M views, 181.6k likes, 30.5k shares, 5,314 follows; account 309 -> 5,188 (Reading 3
+in `docs/analytics.md`). Part 2 script came from those comments.
 
-0. **Part 2 process (Sourabh, 2026-10-03): try reel three's FAST path first**: hook planned in the script; script and
-   audio approved; ONE director pass for the full storyboard; all art in one or two batches up front; every scene builder
-   launched together in parallel; one full-reel review, then his preview. If it does not work, fall back to scene by scene
-   (part 1's v8 way, below). Idea for later (fold time): fixed role agents in `.claude/agents/` with their own capped
-   lessons files (director, hook, art, builder, reviewer with his-vs-its scores), so agents stop starting from zero.
-1. **Part 2 of reel four, on the same branch** (Sourabh: do not merge, do not update skills yet, we are mid-reel).
-   Script exists from v5 in `projects/everyday-ai-mummy-birthday-2-hi/` and needs a rethink to match part 1: he finds
-   the class 2 card his mother kept in the cupboard and recreates the photo; the card from her saved things; warm
-   payoff music. Same gates (script text, complete audio, finished MP4) and the same agent pipeline (below).
-2. Read the numbers of both part 1 posts after 1 to 2 days into `docs/analytics.md` (Reading 2 is there; posting-time
-   notes: Sourabh decided timing does not matter much while we experiment).
-3. Only when reel four (both parts) is done and Sourabh says: fold the learnings below into the reel skill, then merge
-   the branch to main (fast-forward).
-4. Open: where to store heavy media (art, audio, renders); it is local only, not backed up. Older: DM rules, the
-   Instagram safe-zone numbers unconfirmed on his phone.
+**Part 2 is built scene by scene (Sourabh: one scene at a time, he confirms script, then audio, then visual).**
+Project `projects/everyday-ai-mummy-birthday-2-hi/`. Script (romanized, the source of truth, LOCKED notes per scene):
+`script-roman.txt`; Hindi voice lines `script-hi.txt`; real AI run `media/runs/2026-10-05-card-no-glue.md`.
+- DONE and approved: S1 (`video-p2/s1/render/s1-v7.mp4`, 49.2 s: her photo moment, his knock, the ring + PART 2
+  freeze, her slow preparation, the lie, the B/W scold flashback, he walks back), S2 (`s2-v6`, his face in the black
+  screen + his inner voice), S3 (`s3-v5`, confusion, hurried almirah search, the Neha and Sourabh boxes), S4 (`s4-v4`,
+  the box: boat, elephant, the class 2 photo print, "Sourabh ka pehla card, Class 2", his face; no photo hug).
+  Joined S1 to S4: `out/p2-s1-s4.mp4` (1:29) by `video-p2/join_s1_s4.sh` (one continuous music bed: Sad Trio +
+  Unraveling strings, S1's end fade dropped; piano swells on two cuts kept on purpose).
+- IN PROGRESS: S5 = ChatGPT whispered + the fast card montage (old S6 merged; no scissors fall). Audio APPROVED:
+  `media/voice/s5/approved/s5-audio.mp3` (take 1, 12% faster, about 13.5 s). Art agent was drawing grids J (whisper,
+  listen, nod, done) and K (cut, draw, write, tie) + the p2s5-whisper mouth set (ART-MAP.md). Next: check the art,
+  then a builder (copy video-p2/s4's structure), Sourabh reviews, then add S5 to the join.
+- NEXT: S7 (her door: the sorry he cannot say, "Aur ye peeche kya chhupa rahe ho?", the card), S8 (kaju katli), S9 (the
+  song: lyrics still to write together, sarcastic and funny), S10 (12:00, her lock screen, smiling), S11 (narrator
+  close). Show Sourabh each scene's script first.
+- Length: about 2:52 estimated; trim S1 at the end (my 5 cuts list), maybe drop the narrator's ChatGPT line.
+- Music: keep the current bed; a "fast emotional" test for S4 is in `video-p2/s4/music-fast/` (he kept the bed).
+- Credits for the caption: Sad Trio (Kevin MacLeod, CC BY 4.0), Unraveling (Scott Buckley, CC BY 4.0), phone ring
+  (Work With Sounds / Technical Museum of Slovenia, CC BY 4.0).
+
+**How Sourabh wants the work run (2026-10-05/06):** one level of agents only (I launch every agent; none launches
+its own); I check every output myself at full size before passing it on; after every review he sees the video, the
+score and the issues and only then says what to fix; scores are not the final word. Art: 2x2 grids for new whole
+panels, single edits for face/pose; one Chrome user at a time; held cards/photos/phones face the holder.
 
 ### Learnings so far: `projects/everyday-ai-mummy-birthday-hi/LEARNINGS.md`
 Every session on reel four ADDS its learnings there (dated). When part 2 is posted, fold the whole file into the reel

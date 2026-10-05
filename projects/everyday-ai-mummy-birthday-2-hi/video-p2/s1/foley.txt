@@ -1,0 +1,75 @@
+# Part 2 S1 foley: time file gain [src_start src_dur] [lowpass_hz]   (scene time; P1 = part 1 project dir)
+# v7 FINAL ORDER (2026-10-05): LEAD 15.90; every cue after this block = voice time + 15.90.
+# Files carry 0.05 s of lead silence (cue = sound time - 0.05). The clock runs on one grid (x.15, even seconds = tick) all scene,
+# OFF from the ring to the cut to her room (4.60 to 6.80: the freeze stops time).
+0.15  P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+1.15  P1/media/sfx/clock-tick.mp3 0.03 0.48 0.30
+2.15  P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+3.15  P1/media/sfx/clock-tick.mp3 0.03 0.48 0.30
+4.15  P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+# 4.60 the impact and RING 1 (real bell, strike A 4.60, B 5.20 + decay + dark tail): the loudest moment
+4.55  video-p2/s1/sfx/impact.wav 0.32
+4.55  video-p2/s1/sfx/ring1.wav 0.38
+# 4.85 PART 2 whoosh into the low hit at 5.20
+4.81  video-p2/s1/sfx/whoosh-hit.wav 1.0
+# 6.00 RING 2 (A 6.00, B 6.60), inside the freeze
+5.95  video-p2/s1/sfx/ring2.wav 0.22
+# 8.40 RING 3 and 10.80 RING 4 in her hand while she prepares; ring 4 cut dead by her tap at 11.90
+8.35  video-p2/s1/sfx/ring3.wav 0.26
+10.75 video-p2/s1/sfx/ring4.wav 0.26
+# 7.60 she sits up against the pillow: bedsheet rustle
+7.60  P1/media/sfx/swish-soft.mp3  0.08 0 0.49 3000
+11.85 video-p2/s1/sfx/tap.wav 1.0
+7.15  P1/media/sfx/clock-tick.mp3 0.03 0.48 0.30
+8.15  P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+9.15  P1/media/sfx/clock-tick.mp3 0.03 0.48 0.30
+10.15  P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+11.15  P1/media/sfx/clock-tick.mp3 0.03 0.48 0.30
+12.15  P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+13.15  P1/media/sfx/clock-tick.mp3 0.03 0.48 0.30
+14.15  P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+15.15  P1/media/sfx/clock-tick.mp3 0.03 0.48 0.30
+# the hall end: his arm coming down (hall-mid 44.35), the turn (46.45), two slow steps (47.75, 48.55)
+44.25 P1/media/sfx/swish-soft.mp3  0.05 0 0.49 2000
+46.45 P1/media/sfx/swish-soft.mp3  0.04 0 0.49 2000
+47.75 video-p2/s2/sfx/step-slide.wav 0.70
+48.55 video-p2/s2/sfx/step-slide.wav 0.56
+# Room clock, her room, under the call: tick (trim 0.98) and tock (trim 0.48) alternating; the transients are at 1.00 and 0.50 in the file, 0.02 into each trim, so it lands ON the cue time once a second, 0.25 to 8.25
+16.15  P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+17.15  P1/media/sfx/clock-tick.mp3 0.03 0.48 0.30
+18.15  P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+19.15  P1/media/sfx/clock-tick.mp3 0.03 0.48 0.30
+20.15  P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+21.15  P1/media/sfx/clock-tick.mp3 0.03 0.48 0.30
+22.15  P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+23.15  P1/media/sfx/clock-tick.mp3 0.03 0.48 0.30
+24.15  P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+# 8.80 to 11.95: clock OFF (the three memories)
+28.15 P1/media/sfx/clock-tick.mp3 0.03 0.48 0.30
+29.15 P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+30.15 P1/media/sfx/clock-tick.mp3 0.03 0.48 0.30
+31.15 P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+32.15 P1/media/sfx/clock-tick.mp3 0.03 0.48 0.30
+33.15 P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+34.15 P1/media/sfx/clock-tick.mp3 0.03 0.48 0.30
+35.15 P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+36.15 P1/media/sfx/clock-tick.mp3 0.03 0.48 0.30
+37.15 P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+38.15 P1/media/sfx/clock-tick.mp3 0.03 0.48 0.30
+39.15 P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+40.15 P1/media/sfx/clock-tick.mp3 0.03 0.48 0.30
+# after the call: the clock is the only sound, louder; the hall clock from the hard cut at 27.25
+41.15 P1/media/sfx/clock-tick.mp3 0.06 0.98 0.30
+42.15 P1/media/sfx/clock-tick.mp3 0.06 0.48 0.30
+43.15 P1/media/sfx/clock-tick.mp3 0.08 0.98 0.30
+44.15 P1/media/sfx/clock-tick.mp3 0.08 0.48 0.30
+45.15 P1/media/sfx/clock-tick.mp3 0.08 0.98 0.30
+# she sits up: bedsheet rustle, low-passed 3 kHz
+# call ends: our falling two-note tone (peak about -35 dBFS (made at -30, gain 0.56))
+40.20 video-p2/s1/sfx/call-end.wav 0.56
+# phone face down on the pillow (peak about -37 dBFS (made at -32, gain 0.56))
+41.85 video-p2/s1/sfx/pillow-thump.wav 0.79   # raised 3 dB over the music bed (2026-10-05)
+# his arm coming down: cloth whisper, low-passed 2 kHz
+46.15 P1/media/sfx/clock-tick.mp3 0.08 0.48 0.30
+47.15 P1/media/sfx/clock-tick.mp3 0.08 0.98 0.30
+48.15 P1/media/sfx/clock-tick.mp3 0.08 0.48 0.30

@@ -31,6 +31,26 @@ the one full-size anatomy line in step 9 (session thirteen).
 
 (add here)
 
+### 2026-10-05 (session fifteen): part 1 results, part 2 script start
+- Held objects face the HOLDER (Sourabh, 2026-10-06, S4): the card and photo were drawn facing the camera, so he looked
+  at their backs; the art model does this by default, like the phone-screen fault. Prompt "the drawing faces HIM, we
+  see the plain back"; checker agents must check every held card, photo and phone for which way it faces. Show the
+  front only in a separate insert.
+- Process (Sourabh, 2026-10-05): one level of agents only, I orchestrate and check every output myself; after every
+  review show him the video, score and issues and fix only what he agrees; the viral part 1 did not pass 8.5.
+- Part 1 v C at about 48 h: 2.3M views, 181.6k likes (7.9%), 30.5k shares (1.3%), 11.4k saves, 2,244 comments, 5,314
+  follows; account 309 -> 5,188 followers (`docs/analytics.md` Reading 3). The sad story got likes and follows; reel
+  three's comedy got shares.
+- Comments as script input for part 2: viewers hate Saurabh (the creator's own name), ask for sorry, a hug and the
+  kheer fed back to her, reject gifts and delivery ("Blinkit ka ad hai?"); the top comment (5.4k) reads son preference
+  into the son-only wallpaper; nobody mentioned the AI (Ask Maps). All of it goes into the writer brief
+  (`projects/everyday-ai-mummy-birthday-2-hi/WRITER-BRIEF.md`).
+- Sourabh (2026-10-05): part 2 goes step by step like part 1, he confirms each step, scene design one scene at a time
+  ("we can't compromise"). This replaces the fast-path plan in STATE item 0.
+- Instagram comments can be read in full from the logged-in page with the web API (`/api/v1/media/<id>/comments/`,
+  min_id paging, 0.7 s apart, in a background async loop); get the text out by writing it into the page and using
+  get_page_text (the JS tool output caps near 1k characters; CSP blocks localhost POSTs; clipboard is denied).
+
 ### 2026-10-03 (session fourteen): hook research
 - Viral emotional shorts open on a CHARACTER line with the conflict at 0 to 1 s; none on a narrator, an object or a
   flash-forward (`docs/research/emotional-shorts-openings.md`). Our calendar plus calm narrator opening is the opposite.
