@@ -99,6 +99,10 @@ Project `projects/everyday-ai-mummy-birthday-2-hi/`. Script (romanized, the sour
     frame): add one quick shot of them all laid out on the rug.
   - S5 (2): the first whisper shot holds 5 s on one drawing.
   - S5 (3): in the writing shot the words appear on the left page while his pen rests on the right page.
+  - S4 (Sourabh, 2026-10-06): as he goes through the old things she saved, a short emotional line from him (inner
+    voice or a broken whisper), direction only, not his exact words: she kept every little thing of his. Drafts to
+    offer: "Mummy ne... sab kuch sambhaal ke rakha hai. Meri har ek cheez." / "Itne saal... aur maine ek card
+    tak nahi diya." Record with the S2 inner-voice settings (BETA, low, breaking); place it on the photo/card beat.
   - S4 to S5 cut: his headphones jump from his neck to his ears (the script says he puts them ON): add a short
     "headphones on" beat or start S5 on that action.
   - Music: the piano swells on the S2 to S3 and S3 to S4 cuts (kept for now); S4 music choice (kept the bed).
