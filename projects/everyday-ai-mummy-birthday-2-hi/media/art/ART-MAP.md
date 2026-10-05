@@ -405,3 +405,49 @@ $py $A/edits/fitpaste.py paste $A/p2s4-idea-hd.png $A/edits/p2s4-idea2-photo-raw
 $py $A/edits/fitpaste.py paste $A/p2s4-idea-set-hd.png $A/edits/p2s4-idea2-photo-raw1.png 376 1103 605 $A/p2s4-idea-set2-hd.png 6 poly 625,1235 860,1235 860,1475 625,1475
 $py $A/edits/fitpaste.py paste $A/p2s4-phone-hd.png $A/edits/p2s4-phone2-photo-raw1.png 498 1252 553 $A/p2s4-phone2-hd.png 6 poly 530,1490 715,1490 715,1428 925,1428 945,1665 530,1665
 ```
+
+## S5 (with the merged S6 card montage): ChatGPT whispered, then the card (2026-10-06)
+
+Chat (fresh, Sourabh's Chrome, all four images and the mouth grid in it): https://chatgpt.com/c/6ac412ce-e5cc-83e8-bd6f-074e0ac8c2ea .
+Grid J uploads: `brand/characters/mummy-beta-sheet.png`, `edits/ref-idea2-941.png` (p2s4-idea2-hd), `edits/ref-class2-photo-941.png`;
+the S4 wrapper adapted (headphones ON both ears in all four panels). Grid K, L and the cut re-upload `edits/ref-insphoto-941.png`
+(p2s4-ins-photo-hd) and the class 2 photo. All first tries. Every card band and inside page is BLANK (text goes in code).
+Contact sheet: `check/p2s5-contact.jpg` (whisper listen nod done / cut draw write tie card-hero card-hero2).
+
+| Slot | Panel | hd size | Notes |
+|---|---|---|---|
+| J TL | `p2s5-whisper` (TALK) | 1440x2568 | headphones on, phone (dark back toward us) in his right hand under his chin, glow on his face, small worried whisper mouth; about 45 percent tall, bed, door, lamp visible. Mouth set below |
+| J TR | `p2s5-listen` | 1440x2568 | phone low in his lap (back toward us), left hand on the ear cup, eyes down, small hopeful smile |
+| J BL | `p2s5-nod` | 1440x2571 | phone face down on the rug, pulls the red ribbon off the roll, determined small smile, brows set |
+| J BR | `p2s5-done` | 1440x2571 | holds the finished card up in both hands, drawing toward HIM: we see a red-and-gold back with the red ribbon and bow; small tired smile; scraps, scissors, pens on the rug. The box is gone in this panel (only the lid at lower left): later beat, a cut hides it |
+| K TL | (superseded) | | K cut drew a red inside; replaced by the single cut image below. K draw and K tie had a fully gift-wrapped front, replaced by grid L |
+| K BL | `p2s5-write` | 1440x2580 | top-down, folded card open, inside cream and BLANK with a thin red-gold border, his right hand with a black pen at the left page, left hand holding it. Writing quad: left page about x 110 to 700, y 820 to 1600 in hd (measure in scene) |
+| L TL | `p2s5-card-hero` (NEW, hero) | 1440x2562 | top-down, the finished card fills most of the frame: off-white with a red-gold border, wobbly copy of the class 2 drawing, a gift-paper strip round the lower part held ONLY by the red ribbon and bow; the old card in its sleeve peeks in top right. BLANK lettering band about x 211 to 1280, y 653 to 915 (for "HAPPY BIRTHDAY MUMMY") |
+| L TR | `p2s5-card-hero2` (spare) | 1440x2556 | the same card at a slight angle, the old class 2 card beside it for comparison, elephant and boat top. Blank band at top of the card (tilted; measure in scene) |
+| L BL | `p2s5-draw` | 1440x2580 | top-down, the same card, sun, heart and boy done, Mummy outlined, his right hand colouring her saree with a pink pen; the old card propped at the top; blank band on top |
+| L BR | `p2s5-tie` | 1440x2575 | top-down, his two hands pulling the bow tight over the gift-paper strip; ribbon roll beside |
+| single | `p2s5-cut` | 1440x2559 | top-down, opened wedding card (red outside, off-white inside with red-gold border), red scissors cutting an off-white rectangle out, offcuts beside, elephant and ribbon top. Raw `edits/p2s5-cut2-raw.png` |
+
+Checked at full size: headphones over both ears (no ear showing), five fingers, phone screens face him, no text or
+logos, no tears; him at about 45 percent of the frame, room on both sides. Known small mismatch: the hero card's
+drawing is only a little wobblier than the child's (the difference reads best in `p2s5-card-hero2` side by side).
+
+Mouths: `mouths/p2s5-whisper/` (closed, slightly open, open, wide; all small whisper shapes), `check/p2s5-whisper-mouths.png`.
+The panel's own mouth is slightly open; mouth0 closes it. The phone's top edge is just right of the mouth ellipse.
+
+```bash
+$py scripts/crop_grid.py $A/p2-gridJ.png $A p2s5-whisper p2s5-listen p2s5-nod p2s5-done
+$py scripts/crop_grid.py $A/p2-gridK.png $A p2s5-cutK p2s5-drawK p2s5-write p2s5-tieK   # only p2s5-write kept
+$py scripts/crop_grid.py $A/p2-gridL.png $A p2s5-card-hero p2s5-card-hero2 p2s5-draw p2s5-tie
+cp $A/edits/p2s5-cut2-raw.png $A/p2s5-cut.png
+scripts/upscale_art.sh $A/p2s5-{whisper,listen,nod,done,write,card-hero,card-hero2,draw,tie,cut}.png
+$py scripts/align_mouths.py crop $A/p2s5-whisper-hd.png 610 790 380 $A/mouths/p2s5-whisper
+$py scripts/align_mouths.py cut  $A/mouths/p2s5-whisper $A/mouths/p2s5-whisper/grid.png 195 240
+```
+
+S5 text quads (hd px TL TR BR BL, flood fill of the blank paper; baked by `video-p2/s5/make_art.py`):
+- `p2s5-card-hero` front band 219,675 1228,655 1248,903 210,918; `p2s5-tie` front band 111,753 984,558 1046,783 159,982:
+  "HAPPY BIRTHDAY" / "MUMMY" (S4 crayon recipe, seed 7, the same on both). `p2s5-draw` band left blank (not lettered yet).
+- `p2s5-write` left page 142,818 683,825 715,1712 238,1753; text quad 170,862 690,868 700,1330 182,1334, THREE lines
+  "MUMY" / "I LUV YOU." / "SOURABH 2-B" (his grown-up hand: Patrick Hand OFL, black ink; the child's card in S4 is two
+  lines). Written copy `p2s5-write.png`, blank `p2s5-write0.png` (write-on in make_s5.py).

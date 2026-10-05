@@ -85,13 +85,23 @@ Project `projects/everyday-ai-mummy-birthday-2-hi/`. Script (romanized, the sour
   the box: boat, elephant, the class 2 photo print, "Sourabh ka pehla card, Class 2", his face; no photo hug).
   Joined S1 to S4: `out/p2-s1-s4.mp4` (1:29) by `video-p2/join_s1_s4.sh` (one continuous music bed: Sad Trio +
   Unraveling strings, S1's end fade dropped; piano swells on two cuts kept on purpose).
-- IN PROGRESS: S5 = ChatGPT whispered + the fast card montage (old S6 merged; no scissors fall). Audio APPROVED:
-  `media/voice/s5/approved/s5-audio.mp3` (take 1, 12% faster, about 13.5 s). Art agent was drawing grids J (whisper,
-  listen, nod, done) and K (cut, draw, write, tie) + the p2s5-whisper mouth set (ART-MAP.md). Next: check the art,
-  then a builder (copy video-p2/s4's structure), Sourabh reviews, then add S5 to the join.
+- DONE: S5 = ChatGPT whispered + the fast card montage + a close-up of the finished card (old S6 merged; no scissors
+  fall): `video-p2/s5/render/s5-v1.mp4` (21.1 s), approved 2026-10-06. Joined S1 to S5: `out/p2-s1-s5.mp4` (about
+  1:50) by `video-p2/join_s1_s5.sh`. Note for S7: the card inside reads in three lines ("MUMY" / "I LUV YOU." /
+  "SOURABH 2-B"); keep that layout when she opens it.
 - NEXT: S7 (her door: the sorry he cannot say, "Aur ye peeche kya chhupa rahe ho?", the card), S8 (kaju katli), S9 (the
   song: lyrics still to write together, sarcastic and funny), S10 (12:00, her lock screen, smiling), S11 (narrator
-  close). Show Sourabh each scene's script first.
+  close). Show Sourabh each scene's script first. Start the new session at S7 (session sixteen).
+- FINE-TUNING LIST (Sourabh, 2026-10-06: revisit all at the end, once the whole reel is joined):
+  - S1: the five trims (opening 0.5 s, the prep 1 s, the hello gap 1 s, the hold after the smile drop 1 s, his hall
+    walk 1.5 s); her hope face when the phone first rings in her room.
+  - S5 (1): the materials are not all clearly shown under his whisper (wedding card, gift paper, ribbon only half in
+    frame): add one quick shot of them all laid out on the rug.
+  - S5 (2): the first whisper shot holds 5 s on one drawing.
+  - S5 (3): in the writing shot the words appear on the left page while his pen rests on the right page.
+  - S4 to S5 cut: his headphones jump from his neck to his ears (the script says he puts them ON): add a short
+    "headphones on" beat or start S5 on that action.
+  - Music: the piano swells on the S2 to S3 and S3 to S4 cuts (kept for now); S4 music choice (kept the bed).
 - Length: about 2:52 estimated; trim S1 at the end (my 5 cuts list), maybe drop the narrator's ChatGPT line.
 - Music: keep the current bed; a "fast emotional" test for S4 is in `video-p2/s4/music-fast/` (he kept the bed).
 - Credits for the caption: Sad Trio (Kevin MacLeod, CC BY 4.0), Unraveling (Scott Buckley, CC BY 4.0), phone ring
