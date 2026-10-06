@@ -28,7 +28,9 @@ Deactivation and deletion; the delete page is blocked for Claude). ChromeXT is k
 New page, zero followers, so strangers decide reach: lead with the most shared reel.
 
 1. Reel three ("Kuch bhi ki saza", 5.7% shares per view on Instagram): **posted 2026-10-06 about 1:40 pm IST**,
-   https://www.facebook.com/reel/972639058529413/
+   https://www.facebook.com/reel/972639058529413/ . Sourabh deleted it (few views) and it was **reposted
+   2026-10-06 5:34 pm IST**: https://www.facebook.com/reel/1427065886293058/ , poster cover as thumbnail.
+   A deleted reel's old link still opens for 30 days (trash); check the page's Reels tab, not the link.
 2. Reel four part 1: one or two days later.
 3. Reel four part 2: when finished.
 4. Reel two (AC 16): later, filler only (weakest on shares).
@@ -43,3 +45,8 @@ New page, zero followers, so strangers decide reach: lead with the most shared r
 - **Do not set a custom thumbnail while the video is still uploading:** saving the thumbnail closed the
   whole composer and the first upload was lost. Post first; change the thumbnail afterwards if needed.
 - After Post, leave that tab alone; check from another tab (page Reels tab or Content Library).
+- **Thumbnail after posting:** Professional dashboard, Content Library, the reel's "...", Edit post, Thumbnail,
+  "Choose a thumbnail", Upload the reel's `cover/cover.png` (same 9:16 poster as Instagram), Save. Business
+  Suite's Edit Post cannot change it (video edit greyed out), and the reel viewer's menu has no option.
+- **AI label: always ON.** Meta requires it for realistic-sounding AI audio (our ElevenLabs voices), and the
+  ChatGPT art carries C2PA signals Meta reads anyway. Matches the caption's AI line.
