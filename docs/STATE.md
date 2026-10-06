@@ -71,6 +71,35 @@ held for long. Everything learned is in the `reel` skill (version three) and
 3. Reel one and reel three share a plot: archive reel one? (His call; suggested once.)
 4. The YouTube publish flow needs work; he will explain what to change.
 
+
+## PAUSED 2026-10-06 evening (session sixteen), S7 mid-rework. START HERE.
+
+S7 (her door, the card) script approved (script-roman.txt S7; drafts/critics in `P2/concepts/s7/`; research
+`docs/research/tearjerker-reunion-craft.md`, `tearjerker-ads-analysis.md`). Audio approved: `P2/media/voice/s7/approved/`
+("Voice breaks on 'Mummy' B"; no whisper). Built: `video-p2/s7/` (STORYBOARD.md, make_art.py, make_s7.py, mix, render
+`render/s7-v2.mp4` 52.4 s), joined `out/p2-s1-s7.mp4`. Reviews `review-1.md` (7), `review-2.md` (8, far too lenient).
+Kaju katli (S8) decision postponed by Sourabh.
+
+**Sourabh's v2 feedback, ALL to do (he called v2 rubbish at 8/10; reviewer and I missed these):**
+1. SPATIAL CONTINUITY: after the handover they must stay CLOSE in one continuous space. Today the cuts go POV card insert
+   -> wide over-shoulder with her back at the door and him far away -> card again -> apart again. Re-plan shots from the
+   handover to the palm so positions never jump (new close two-shot / her face panels with him near, card in her hands).
+2. BEFORE "ye peeche kya chhupa rahe ho?": she notices; push in / insert on his hand hiding the card behind his back,
+   THEN she asks.
+3. NEW LINE: after his "Happy birthday... Mummy" she REPLIES first, THEN opens the card. Needs his audio approval.
+   Recorded options in `P2/media/voice/s7/reply/` (each after his approved line): a = "Tumhein... yaad tha?" (a1 clean),
+   b = "Thank you, beta." (guard "haan" bleeds into b1/b3, trim at the pause ~1.32 s), c = "Arre... yaad tha tumhein?"
+   (c2, c3 clean). Next: listening page with a1, c2, c3, b1-trimmed; he picks; splice after beat 06 at a matching level.
+4. Frames "not aligning" around the card opening: check every cut for pose/position jumps.
+5. All review-2 issues: palm too small (new closer waist-up two-shot art); her reading face must hold back tears (lids
+   low, lips pressed, inner brows up, no smile); "Happy birthday" beat -4 dB; click at the S5/S7 join (5 ms crossfade);
+   card-open sfx much quieter + low-pass; recognition silence back to 1.5 s (clock tick); her concern face held ~1.3 s
+   (cut right after "Sab theek hai"); knocks need a soft wooden thump under the tap; push onto the door during his wait
+   (her silhouette must show a braid, not a bun); slow the fast push on him at ~21.8 s.
+Process for next session: me first check spatial continuity across EVERY cut myself (positions, who is where, card in
+whose hands), then director re-plans the end of S7, art agent, builder, a STRICT fresh reviewer told to check geography
+across cuts. Show Sourabh only after I have checked it myself.
+
 ## Next session (written 2026-10-06, end of session fifteen; branch `reel/04-mummy-birthday`, NOT merged)
 
 **Part 1 numbers (2026-10-05):** 2.3M views, 181.6k likes, 30.5k shares, 5,314 follows; account 309 -> 5,188 (Reading 3

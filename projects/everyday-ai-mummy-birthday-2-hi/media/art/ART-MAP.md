@@ -451,3 +451,159 @@ S5 text quads (hd px TL TR BR BL, flood fill of the blank paper; baked by `video
 - `p2s5-write` left page 142,818 683,825 715,1712 238,1753; text quad 170,862 690,868 700,1330 182,1334, THREE lines
   "MUMY" / "I LUV YOU." / "SOURABH 2-B" (his grown-up hand: Patrick Hand OFL, black ink; the child's card in S4 is two
   lines). Written copy `p2s5-write.png`, blank `p2s5-write0.png` (write-on in make_s5.py).
+
+## S7: her door, 11:55 (2026-10-06)
+
+Chats (fresh, Sourabh's Chrome; uploads of `brand/characters/mummy-beta-sheet.png`, `edits/ref-s5r-door-941.png` (P1
+s5r-door, ONLY for the dupatta colour), `edits/ref-hall-up-900.png`, `edits/ref-b-talk2-941.png`, `edits/ref-done-941.png`,
+`edits/ref-card-front-941.png` (crop 100,450 to 1340,2350 of p2s5-card-hero-hd), plus the S7 panels named below):
+- Grid M (three tries in one chat): https://chatgpt.com/c/6ac4c525-b67c-83ec-a57b-a5a5097af562 . Try 1 drew her at 70 to
+  80 percent of the height (`edits/p2-gridM-try1.png`, not used); try 2 = `p2-gridM.png`; try 3 (a middle framing for the
+  doorway) = `p2-gridM2.png`.
+- Grid N + the single `him` redraw: https://chatgpt.com/c/6ac4c6e7-ecc0-83ee-ac6c-999220cddafa (also uploaded `p2s7-door.png`).
+  The grid's TL drew Mummy in the doorway behind him (wrong angle, he was 70 percent tall); replaced by a single 9:16
+  image `edits/p2s7-him-raw2.png`.
+- Grid O + the single `palm` redraw: https://chatgpt.com/c/6ac4c866-c9e8-83ee-81a9-627c9ad3ee9b (uploaded `p2s7-door.png`,
+  `edits/p2s7-him-raw2.png`). Grid O TL had them at about 80 percent; replaced by a single 9:16 `edits/p2s7-palm-raw2.png`.
+- Every edit and the three mouth grids: https://chatgpt.com/c/6ac4c985-cf7c-83e8-adf0-24db5c590f12
+
+Sourabh (2026-10-06, during the art): at 11:55 she has not slept yet but was about to, so she looks a little SLEEPY
+(heavy half-lowered lids, soft drowsy eyes, a little puffy, hair a bit loose, braid a bit messy; awake enough to talk, no
+yawn). The grids were drawn before this; `door`, `mum`, `ots` and `palm` got a "sleepy" head edit (below) that is now
+their base; the awake versions are kept as `edits/p2s7-{door,mum,ots,palm}-awake-hd.png`. `dupatta` (eyes closed) was
+left as drawn. The SPARES (`mum-b`, `palm-b`, `dupatta-b`) are NOT sleepy-edited.
+
+| Slot | Panel | hd size | Notes |
+|---|---|---|---|
+| M TL | `p2s7-dupatta` | 1440x2568 | sits on the bed edge pulling the mint dupatta on with both hands, eyes closed, small pressed smile; phone (dark, face down) on the sheet by the pillow; lamp low; her door SHUT, no line. About 55 percent of the height (head to feet sitting), room both sides |
+| M2 TL | `p2s7-door` (TALK, sleepy) | 1440x2568 | full body in the open doorway (about 62 percent head to feet), right hand on the door edge, lamp-lit room behind, chest of drawers with the domed plate RIGHT of the door, warm spill on the tiles |
+| M2 BL | `p2s7-mum` (TALK, sleepy) | 1440x2580 | waist-up in the doorway (face about 26 percent of the width), same doorway angle as `door` but closer; plate at the lower right; hands below the frame |
+| M2 BR | `p2s7-ots` (sleepy) | 1440x2580 | over his LEFT shoulder (his hair, ear area and a headphone cup dark at the lower left, about 30 percent of the width); she waist-up in the doorway; plate right |
+| M TR | `p2s7-door-wide` (ALTERNATIVE to `door`, awake, no mouth set) | 1440x2568 | the storyboard framing: she in the open doorway from the hall, full body about 45 percent of the height, a lot of dark hall above, chest of drawers with the domed plate fully in frame right. Face small (about 120 px on the 1080 frame). Using it costs one sleepy face edit and one mouth grid |
+| M2 TR | `p2s7-mum-b` (SPARE, awake) | 1440x2568 | a closer angle from the right (face about 26 percent of the width, she fills more of the frame) |
+| N TR | `p2s7-hand` (INSERT) | 1440x2710 | his two hands hold the card out (red-and-gold BACK, ribbon tied, bow), her bangled right hand takes the top edge; taller than 9:16 (crop at cover) |
+| N BL | `p2s7-thumb` (INSERT, POV) | 1440x2570 | her two hands hold the card upright toward her; face BLANK off-white in a red-gold border; flower gift-paper strip + tied ribbon and bow at the bottom; thumbs on the side edges |
+| N BR | `p2s7-inside` (INSERT, POV) | 1440x2586 | the card open, both pages BLANK cream in a red-gold border, ribbon loose over her fingers, gift paper loose |
+| single | `p2s7-him` (TALK) | 1440x2559 | `edits/p2s7-him-raw2.png`: reverse angle from her doorway (her door frame a warm sliver on both edges), he stands mid-hall head to feet about 55 percent, card corner at his hip behind his back, slides on, headphones on the neck, his room glowing blue at the far end. Face then edited (below) |
+| single | `p2s7-palm` (sleepy) | 1440x2559 | `edits/p2s7-palm-raw2.png`: wide two-shot from down the hall, each about 42 percent; her right palm on his LEFT cheek, card held flat to her chest (red-and-gold back out) with the ribbon hanging; his eyes lowered; chest of drawers with the plate right |
+| O TR | `p2s7-palm-b` (SPARE, awake) | 1440x2557 | the same moment from behind him, both about 80 percent tall (over the framing rule) |
+| O BL | `p2s7-dupatta-b` (SPARE) | 1440x2566 | standing, swinging the dupatta round her shoulders, eyes closed; about 70 percent tall |
+| O BR | `p2s7-hall` (SPARE) | 1440x2572 | side-on at her shut door, fist raised, card behind his back (tied ribbon), plate on the chest, warm line under the door |
+
+Single edits (Version B: square crop of the hd panel resized to 1024, edit, fit back with `edits/fitpaste.py` (border
+fit; `ringfit.py` tried for mum), feathered paste; outside the mask pixel-identical to the base). Polygons are hd px
+(`edits/s7poly.py` converts the 600 px view coordinates used while drawing them):
+
+| File | Base | Upload / raw / placement / mask |
+|---|---|---|
+| `p2s7-door-hd` (sleepy) | `edits/p2s7-door-awake-hd` | `edits/door-sleepy-crop-470-520-620.png`; raw `edits/p2s7-door-sleepy-raw1.png` at 470,520 size 620 (mad 4.7); poly 573,603 780,551 966,582 1012,727 992,861 961,954 992,975 992,1109 878,1109 858,975 811,933 728,954 635,913 568,830, blur 10 (head, loose hair, upper braid) |
+| `p2s7-mum-hd` (sleepy) | `edits/p2s7-mum-awake-hd` | `edits/mum-sleepy-crop-440-560-680.png`; raw `edits/p2s7-mum-sleepy-raw1.png` at 428,582 size 695 (ring mad 13.3: the raw redrew the head a little lower); poly 542,685 780,628 984,673 1058,843 1035,991 1012,1093 1046,1104 1046,1212 922,1212 910,1093 837,1059 723,1070 621,1036 559,934, blur 12 |
+| `p2s7-ots-hd` (sleepy) | `edits/p2s7-ots-awake-hd` | `edits/ots-sleepy-crop-540-580-660.png`; raw `edits/p2s7-ots-sleepy-raw1.png` at 541,597 size 661 (mad 12.5); poly 644,723 870,684 1068,734 1134,888 1112,1020 1090,1097 1123,1108 1123,1212 991,1212 980,1130 903,1136 815,1130 727,1075 656,954, blur 12 (neck included: a face-only cut left a double chin line). Also removes a small dark dot the grid drew on her cheek |
+| `p2s7-palm-hd` (sleepy) | `edits/p2s7-palm-awake-hd` | `edits/palm-sleepy-crop-800-860-340.png`; raw `edits/p2s7-palm-sleepy-raw1.png` at 799,864 size 342 (mad 8.5); poly 840,917 959,897 1035,951 1041,1047 1021,1109 970,1109 942,1087 885,1078 845,1030, blur 6 |
+| `p2s7-him-hd` (ashamed) | `edits/p2s7-him-orig-hd` | The single drew a small sheepish smile and cheek dots; mouth and brows only: lips pressed flat, corners down, no dots. `edits/him-crop-420-560-520.png`; raw `edits/p2s7-him-base-raw1.png` at 420,561 size 520 (mad 3.2); ellipse 545,720 to 755,890, blur 8 |
+| `p2s7-ots-hb-hd` | `p2s7-ots-hd` (sleepy) | Smile gone, lips softly pressed, inner brows up, eyes open and shining, drowsy lids. `edits/ots-crop-560-600-620.png`; raw `edits/p2s7-ots-hb-raw1.png` at 560,615 size 621 (mad 9.0); ellipse 735,790 to 1030,1095, blur 12 (face only: hair identical to ots) |
+| `p2s7-ots-recog-hd` | `p2s7-ots-hd` | Eyes down at her waist, widened, brows up, lips parted. Same upload; raw `edits/p2s7-ots-recog-raw1.png` at 557,608 size 637 (mad 12.8); the ots sleepy head poly, blur 12 (the raw drew the head a little larger: a face-only ellipse doubled the ear) |
+| `p2s7-ots-read-hd` | `p2s7-ots-recog-hd` (deliberately, for the 36.30 HARD swap: read carries recog's hair, so only the face changes) | Eyes closed in the long blink, lips pressed, inner brows up (a faint soft smile remains in the mouth). Upload `edits/ots-crop-560-600-620.png` (the sleepy ots); raw `edits/p2s7-ots-read-raw1.png` at 556,608 size 638 (mad 14.8 vs ots); ellipse 690,770 to 1040,1115, blur 12 (wide enough to take the raw's own ear: a narrower ellipse doubled the earring or ghosted the open eye). recog vs read differ only inside 659,741 to 1071,1143 |
+| `p2s7-him-up-hd` | `p2s7-him-hd` (ashamed) | Eyes up, straight at her, brows up and together, lips closed, no smile; the head lifts a touch. `edits/him2-crop-420-560-520.png`; raw `edits/p2s7-him-up-raw1.png` at 420,561 size 520 (mad 5.0); poly 520,621 680,595 788,655 788,777 758,846 719,907 598,907 559,837 528,759, blur 8 (hair and neck included) |
+| `p2s7-thumb-on-hd` | `p2s7-thumb-hd` | Her LEFT thumb (image left; her right hand cannot reach the boy) lies on the blank card with its tip on the boy's face point. Upload `edits/thumb-crop-0-560-800-marked.png` (red marker dot at the point, not drawn back); raw `edits/p2s7-thumb-on-raw1.png` at 0,573 size 800 (mad 9.6); poly 53,973 200,926 307,886 427,833 600,846 627,973 507,1146 453,1226 347,1240 267,1200 160,1146 53,1080, blur 4. Changed box 47,829 to 631,1248. A faint join on the gift-paper strip under the thumb root (about 300,1220): the builder's thumb mask should end at the strip's top edge |
+| `p2s7-palm2-hd` | `p2s7-palm-hd` (sleepy) | Her thumb one stroke toward his ear, his small shy smile, eyes still low. `edits/palm-crop-560-820-700.png`; raw `edits/p2s7-palm2-raw1.png` at 559,821 size 701 (mad 4.9); poly 612,925 700,913 764,948 770,1042 729,1106 671,1112 630,1053, blur 6 (her face, the card and both bodies pixel-identical) |
+
+Card quads (hd px TL TR BR BL, edge-line fit of the blank paper, `quad` method in the S7 art session):
+- `p2s7-thumb` blank front (above the gift strip): 233,421 1121,320 1199,1098 312,1220. `p2s7-thumb-on`: identical
+  outside the changed box above.
+- `p2s5-card-hero` front, the matching region (off-white face above its gift strip, measured by eye on a 100 px grid):
+  213,672 1248,667 1253,1720 208,1720. Mapping it onto the thumb quad puts the drawn BOY's face (hero 525,1350) at
+  **559,904** in `p2s7-thumb` hd px (the thumb-on target). The builder re-measures after compositing.
+- `p2s7-inside` right page 713,530 1316,407 1270,1283 725,1374; left page about 160,428 720,512 720,1372 172,1292 (by eye;
+  re-measure). S5 wrote on the LEFT page.
+
+Mouth sets (`mouths/<panel>/mouth0..3.png`, check.png checked; box = x y size on the hd panel; overlay at scale 1 in a
+1080x1920 frame: left = x*0.75, top = y*0.75 - off, size*0.75):
+
+| Panel | Expression kept | Face box (hd) | Mouth centre (face px) | off | left, top, size (1080x1920) |
+|---|---|---|---|---|---|
+| `p2s7-door` | small warm smile, drowsy kind eyes | 560 640 380 | 211, 227 | 3.0 | 420, 477, 285 |
+| `p2s7-mum` | tender smile, drowsy shining eyes | 580 750 380 | 221, 251 | 7.5 | 435, 555, 285 |
+| `p2s7-him` | (round 1 face, SUPERSEDED: see round 2) | 515 690 300 | 165, 181 | -0.4 | 386, 518, 225 |
+
+Checked at full size: headphones round his neck (both cups on the neck) in `him`, `him-up`, `palm`, `palm2`, `hall`;
+slides on; her bangles, studs, bindi, braid and the same pale mint dupatta with the maroon border in every Mummy panel;
+no tears or cheek dots on the used panels; every card face and page blank; card BACK toward the camera in `him`,
+`hand`, `palm`; phone face down in `dupatta`; door shut with no line in `dupatta`. Contact sheet:
+`video-p2/s7/contact-sheet.jpg`. Known compromises: see the S7 art report (framing of `door`/`mum`, small faces in `him`
+and `palm`, ribbon in `palm` drawn still round the card with long loose tails).
+
+```bash
+$py scripts/crop_grid.py $A/p2-gridM.png $A p2s7-dupatta p2s7-door-wide x2 x3   # dupatta, and door-wide as the framing alternative
+$py scripts/crop_grid.py $A/p2-gridM2.png $A p2s7-door p2s7-mum-b p2s7-mum p2s7-ots
+# grid N: crop_grid finds only one column (the two rows' gutters differ); cropped per row: TR 500,0 to 941,830
+# (hand), BL 0,835 to 469,1672 (thumb), BR 475,835 to 941,1672 (inside)
+$py scripts/crop_grid.py $A/p2-gridO.png $A p2s7-palm-b x p2s7-dupatta-b p2s7-hall
+cp $A/edits/p2s7-him-raw2.png $A/p2s7-him.png; cp $A/edits/p2s7-palm-raw2.png $A/p2s7-palm.png
+scripts/upscale_art.sh $A/p2s7-{dupatta,door-wide,door,mum,mum-b,ots,him,hand,thumb,inside,palm,palm-b,dupatta-b,hall}.png
+for p in door mum ots palm; do cp $A/p2s7-$p-hd.png $A/edits/p2s7-$p-awake-hd.png; done; cp $A/p2s7-him-hd.png $A/edits/p2s7-him-orig-hd.png
+$py $A/edits/fitpaste.py paste $A/edits/p2s7-door-awake-hd.png $A/edits/p2s7-door-sleepy-raw1.png 470 520 620 $A/p2s7-door-hd.png 10 poly 573,603 780,551 966,582 1012,727 992,861 961,954 992,975 992,1109 878,1109 858,975 811,933 728,954 635,913 568,830
+$py $A/edits/fitpaste.py paste $A/edits/p2s7-mum-awake-hd.png $A/edits/p2s7-mum-sleepy-raw1.png 428 582 695 $A/p2s7-mum-hd.png 12 poly 542,685 780,628 984,673 1058,843 1035,991 1012,1093 1046,1104 1046,1212 922,1212 910,1093 837,1059 723,1070 621,1036 559,934
+$py $A/edits/fitpaste.py paste $A/edits/p2s7-ots-awake-hd.png $A/edits/p2s7-ots-sleepy-raw1.png 541 597 661 $A/p2s7-ots-hd.png 12 poly 644,723 870,684 1068,734 1134,888 1112,1020 1090,1097 1123,1108 1123,1212 991,1212 980,1130 903,1136 815,1130 727,1075 656,954
+$py $A/edits/fitpaste.py paste $A/edits/p2s7-palm-awake-hd.png $A/edits/p2s7-palm-sleepy-raw1.png 799 864 342 $A/p2s7-palm-hd.png 6 poly 840,917 959,897 1035,951 1041,1047 1021,1109 970,1109 942,1087 885,1078 845,1030
+$py $A/edits/fitpaste.py paste $A/edits/p2s7-him-orig-hd.png $A/edits/p2s7-him-base-raw1.png 420 561 520 $A/p2s7-him-hd.png 8 ellipse 545 720 755 890
+$py $A/edits/fitpaste.py paste $A/p2s7-ots-hd.png $A/edits/p2s7-ots-hb-raw1.png 560 615 621 $A/p2s7-ots-hb-hd.png 12 ellipse 735 790 1030 1095
+$py $A/edits/fitpaste.py paste $A/p2s7-ots-hd.png $A/edits/p2s7-ots-recog-raw1.png 557 608 637 $A/p2s7-ots-recog-hd.png 12 poly 644,723 870,684 1068,734 1134,888 1112,1020 1090,1097 1123,1108 1123,1212 991,1212 980,1130 903,1136 815,1130 727,1075 656,954
+$py $A/edits/fitpaste.py paste $A/p2s7-ots-recog-hd.png $A/edits/p2s7-ots-read-raw1.png 556 608 638 $A/p2s7-ots-read-hd.png 12 ellipse 690 770 1040 1115
+$py $A/edits/fitpaste.py paste $A/p2s7-him-hd.png $A/edits/p2s7-him-up-raw1.png 420 561 520 $A/p2s7-him-up-hd.png 8 poly 520,621 680,595 788,655 788,777 758,846 719,907 598,907 559,837 528,759
+$py $A/edits/fitpaste.py paste $A/p2s7-thumb-hd.png $A/edits/p2s7-thumb-on-raw1.png 0 573 800 $A/p2s7-thumb-on-hd.png 4 poly 53,973 200,926 307,886 427,833 600,846 627,973 507,1146 453,1226 347,1240 267,1200 160,1146 53,1080
+$py $A/edits/fitpaste.py paste $A/p2s7-palm-hd.png $A/edits/p2s7-palm2-raw1.png 559 821 701 $A/p2s7-palm2-hd.png 6 poly 612,925 700,913 764,948 770,1042 729,1106 671,1112 630,1053
+$py scripts/align_mouths.py crop $A/p2s7-door-hd.png 560 640 380 $A/mouths/p2s7-door
+$py scripts/align_mouths.py cut  $A/mouths/p2s7-door $A/mouths/p2s7-door/grid.png 211 227
+$py scripts/align_mouths.py crop $A/p2s7-mum-hd.png 580 750 380 $A/mouths/p2s7-mum
+$py scripts/align_mouths.py cut  $A/mouths/p2s7-mum $A/mouths/p2s7-mum/grid.png 221 251
+$py scripts/align_mouths.py crop $A/p2s7-him-hd.png 515 690 300 $A/mouths/p2s7-him
+$py scripts/align_mouths.py cut  $A/mouths/p2s7-him $A/mouths/p2s7-him/grid.png 165 181
+```
+
+### S7 round 2 (2026-10-06, after Sourabh's v1 review)
+
+Chat (fresh): https://chatgpt.com/c/6ac4e5c2-0aa0-83ec-81f4-30915d426582 (all round 2 edits, the stepback single and four
+mouth grids; two "error on my side" replies were retried once each). Round 1 versions kept for the record:
+`edits/p2s7-{palm,palm2,him,him-up}-v1-hd.png`.
+
+| File | Base | What / upload / raw / placement / mask |
+|---|---|---|
+| `p2s7-knock-back-hd` (NEW) | `p2s1-knock-close-hd` | Fist pulled back about a hand's width from the wood, wrist cocked. Upload `edits/knock-crop-0-400-1200.png`; raw `edits/p2s7-knock-back-raw1.png` at 0,400 size 1200 (mad 13.1); poly 200,900 236,580 320,430 600,416 1184,416 1184,860 880,1070 630,1584 0,1584 0,1170, blur 8. Door, handle, sleeve edge, the warm line (below y 1600) pixel-identical. The pasted door inside the polygon is the raw's redraw (same planks; a faint softer shadow where the old fist was) |
+| `p2s7-knock-hit-hd` (NEW) | `p2s1-knock-close-hd` | Knuckles ON the wood (fist a touch further in and higher, arm straighter). Raw `edits/p2s7-knock-hit-raw1.png` at 0,405 size 1227 (mad 11.0). The raw's door planks sit a few px off the base's, so a plain paste ghosted plank lines; built with `edits/armswap.py` instead: the base arm is erased by per-column vertical interpolation of the door (grooves stay exactly where they are), then only the raw's arm (skin plus a thin outline) is laid on. `armswap.py base raw 0 405 1227 out 200,900 236,580 360,412 1180,412 1180,860 880,1070 630,1600 0,1600 0,1170` (OLDGROW 20, NEWGROW 8). Sequence: knock-close (raised) -> knock-back -> knock-hit by hard swaps |
+| `p2s7-palm-hd` (v2) | `edits/p2s7-palm-v1-hd` | Ribbon UNTIED (no bow, hangs straight from her fingers) and her palm moved up onto his cheek (fingers on the cheek, thumb toward the cheekbone). Upload `edits/palm-r2-crop-560-820-700.png`; raw `edits/p2s7-palm-r2-raw1.png` at 560,824 size 700 (mad 7.4); two polys: hand 636,966 723,948 747,1042 723,1106 822,1164 799,1211 671,1135 648,1077 and card/ribbon 834,1137 978,1137 989,1281 951,1479 849,1479 838,1287, blur 6. Both faces pixel-identical to v1 |
+| `p2s7-palm2-hd` (v2) | `p2s7-palm-hd` (v2) | Rebuilt from the NEW palm (not palm2 v1), because the hand moved: a palm2 built on its old base would jump hands across the 0.4 s dissolve. Thumb one stroke toward his ear, his small shy smile. Upload `edits/palm-r2b-crop-560-820-700.png`; raw `edits/p2s7-palm2-r2-raw1.png` at 561,819 size 709 (mad 10.8); poly 612,925 700,908 764,942 776,1048 735,1112 671,1118 630,1053, blur 6. Ribbon and her face identical to palm |
+| `p2s7-him-hd` (v2) | `edits/p2s7-him-orig-hd` | ASHAMED: heavy lowered lids (no white above the iris), eyes down, brows drawn together and up, lips pressed flat. Upload `edits/him-crop-420-560-520.png`; raw `edits/p2s7-him-r2-raw1.png` at 420,561 size 520 (mad 5.1); poly 520,621 680,595 788,655 788,777 758,846 719,907 598,907 559,837 528,759, blur 8 |
+| `p2s7-him-up-hd` (v2) | `p2s7-him-hd` (v2) | Eyes up to her, lids still heavy, brows up and together, lips pressed. Upload `edits/him3-crop-420-560-520.png`; raw `edits/p2s7-him-up-raw1.png` -> `edits/p2s7-him-up-r2-raw1.png` at 420,565 size 521 (mad 5.6); same poly, blur 8 |
+| `p2s7-stepback-hd` (NEW single) | | From the hall side (her door RIGHT, shut, warm line under it; chest of drawers with the domed plate right of it; hanging plant, prints, rug, his room glowing blue far behind): he stands a step back from her door, side-on, card behind his back (a red edge at his hip), headphones round the neck, slides on; head to feet about 48 percent of the height. Uploads `mummy-beta-sheet.png`, `edits/ref-hall-up-900.png`, `p2s7-hall.png`, `edits/p2s7-him-raw2.png`; raw `edits/p2s7-stepback-raw1.png` cropped 18,30 to 923,1639 (drops warm frame strips the raw drew on both edges) to `p2s7-stepback.png`, upscaled. Face then edited to anxious-ashamed (the raw had wide eyes, a little smile, a cheek dot): base kept as `edits/p2s7-stepback-orig-hd.png`; upload `edits/stepback-face-480-600-360.png`; raw `edits/p2s7-stepback-face-raw2.png` (try 1 errored) at 481,600 size 362 (mad 4.3); poly 600,690 732,684 792,750 780,828 750,870 678,876 636,828 612,768, blur 6 |
+| `p2s7-dooropen-hd` (NEW) | `p2s7-stepback-hd` | Her door opened inward a hand's width at the handle side, a warm wedge of lamp light across the tiles toward him, her dark shape barely visible in the gap (no face). Upload `edits/stepback-full-905.png` (the whole panel); raw `edits/p2s7-dooropen-raw2.png` (try 1 errored), fitted full-frame with `edits/fullfit.py` (scale 1.025, dx 16, dy 32, mad 7.1); poly 980,0 1262,0 1262,1990 1100,2240 900,2560 420,2560 640,1880 985,1760, blur 14. He, the hall, the chest and the plate are pixel-identical outside the door and the floor wedge. The spill reaches his feet but not his body (the raw drew almost no light on him) |
+| `p2s7-door-concern-hd` (NEW) | `p2s7-door-hd` | Soft worried eyes on him, still sleepy, concerned brows, lips closed, no smile. Upload `edits/door-crop-470-520-620.png`; raw `edits/p2s7-door-concern-raw1.png` at 470,520 size 620 (fit 469,520 622, mad 4.0); ellipse 600,640 to 860,900, blur 10 |
+| `p2s7-door-tease-hd` (NEW) | `p2s7-door-hd` | Brighter playful eyes (less sleepy), brows lifted, warm teasing closed smile, head tilted a little more. Same upload; raw `edits/p2s7-door-tease-raw1.png` at 468,531 size 631 (mad 12.9: the raw redrew the head tilted and a little lower); poly 585,610 780,560 960,590 1005,727 985,861 950,960 905,1000 800,960 728,950 640,905 580,830, blur 12 (head only, above the dupatta) |
+
+New mouth sets (the old `p2s7-door` set does NOT fit door-tease or door-concern; the old him set was replaced):
+
+| Panel | Expression kept | Face box (hd) | Mouth centre (face px) | off | left, top, size (1080x1920) |
+|---|---|---|---|---|---|
+| `p2s7-door-tease` | playful bright eyes, teasing smile (mouth3 = the soft laugh) | 560 650 380 | 200, 190 | 3.0 | 420, 485, 285 |
+| `p2s7-door-concern` | worried, no smile | 560 640 380 | 200, 218 | 3.0 | 420, 477, 285 |
+| `p2s7-him` (v2 face) | ashamed, lids heavy, small hesitant shapes | 515 690 300 | 142, 161 | -0.4 | 386, 518, 225 |
+
+```bash
+$py $A/edits/fitpaste.py paste $A/p2s1-knock-close-hd.png $A/edits/p2s7-knock-back-raw1.png 0 400 1200 $A/p2s7-knock-back-hd.png 8 poly 200,900 236,580 320,430 600,416 1184,416 1184,860 880,1070 630,1584 0,1584 0,1170
+$py $A/edits/armswap.py $A/p2s1-knock-close-hd.png $A/edits/p2s7-knock-hit-raw1.png 0 405 1227 $A/p2s7-knock-hit-hd.png 200,900 236,580 360,412 1180,412 1180,860 880,1070 630,1600 0,1600 0,1170
+$py $A/edits/fitpaste.py paste $A/edits/p2s7-palm-v1-hd.png $A/edits/p2s7-palm-r2-raw1.png 560 824 700 $A/p2s7-palm-hd.png 6 poly 636,966 723,948 747,1042 723,1106 822,1164 799,1211 671,1135 648,1077 poly 834,1137 978,1137 989,1281 951,1479 849,1479 838,1287
+$py $A/edits/fitpaste.py paste $A/p2s7-palm-hd.png $A/edits/p2s7-palm2-r2-raw1.png 561 819 709 $A/p2s7-palm2-hd.png 6 poly 612,925 700,908 764,942 776,1048 735,1112 671,1118 630,1053
+$py $A/edits/fitpaste.py paste $A/edits/p2s7-him-orig-hd.png $A/edits/p2s7-him-r2-raw1.png 420 561 520 $A/p2s7-him-hd.png 8 poly 520,621 680,595 788,655 788,777 758,846 719,907 598,907 559,837 528,759
+$py $A/edits/fitpaste.py paste $A/p2s7-him-hd.png $A/edits/p2s7-him-up-r2-raw1.png 420 565 521 $A/p2s7-him-up-hd.png 8 poly 520,621 680,595 788,655 788,777 758,846 719,907 598,907 559,837 528,759
+$py -c "from PIL import Image; Image.open('$A/edits/p2s7-stepback-raw1.png').convert('RGB').crop((18,30,923,1639)).save('$A/p2s7-stepback.png')"; scripts/upscale_art.sh $A/p2s7-stepback.png; cp $A/p2s7-stepback-hd.png $A/edits/p2s7-stepback-orig-hd.png
+$py $A/edits/fitpaste.py paste $A/edits/p2s7-stepback-orig-hd.png $A/edits/p2s7-stepback-face-raw2.png 481 600 362 $A/p2s7-stepback-hd.png 6 poly 600,690 732,684 792,750 780,828 750,870 678,876 636,828 612,768
+$py $A/edits/fullfit.py $A/p2s7-stepback-hd.png $A/edits/p2s7-dooropen-raw2.png $A/p2s7-dooropen-hd.png 14 980,0 1262,0 1262,1990 1100,2240 900,2560 420,2560 640,1880 985,1760
+$py $A/edits/fitpaste.py paste $A/p2s7-door-hd.png $A/edits/p2s7-door-concern-raw1.png 470 520 620 $A/p2s7-door-concern-hd.png 10 ellipse 600 640 860 900
+$py $A/edits/fitpaste.py paste $A/p2s7-door-hd.png $A/edits/p2s7-door-tease-raw1.png 468 531 631 $A/p2s7-door-tease-hd.png 12 poly 585,610 780,560 960,590 1005,727 985,861 950,960 905,1000 800,960 728,950 640,905 580,830
+$py scripts/align_mouths.py crop $A/p2s7-door-tease-hd.png 560 650 380 $A/mouths/p2s7-door-tease
+$py scripts/align_mouths.py cut  $A/mouths/p2s7-door-tease $A/mouths/p2s7-door-tease/grid.png 200 190
+$py scripts/align_mouths.py crop $A/p2s7-door-concern-hd.png 560 640 380 $A/mouths/p2s7-door-concern
+$py scripts/align_mouths.py cut  $A/mouths/p2s7-door-concern $A/mouths/p2s7-door-concern/grid.png 200 218
+$py scripts/align_mouths.py crop $A/p2s7-him-hd.png 515 690 300 $A/mouths/p2s7-him
+$py scripts/align_mouths.py cut  $A/mouths/p2s7-him $A/mouths/p2s7-him/grid.png 142 161
+```

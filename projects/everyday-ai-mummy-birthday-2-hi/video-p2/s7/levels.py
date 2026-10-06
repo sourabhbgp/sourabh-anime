@@ -1,0 +1,18 @@
+# Per-window levels of the S7 stems as they will sit in the S1 to S7 join (voice + foley at G1 + X, music at X).
+#   .venv-voice/bin/python video-p2/s7/levels.py [X]   (run from the P2 root after mix.sh)
+import subprocess, sys, json, numpy as np
+X = float(sys.argv[1]) if len(sys.argv) > 1 else 1.6; G1 = 14.9
+def rd(f): return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar','48000','-f','f32le','-'],capture_output=True).stdout,np.float32).astype(float)
+W = "video-p2/s7"; v = rd(f"{W}/voice.wav") * 10 ** ((G1 + X) / 20); f = rd(f"{W}/foley.wav") * 10 ** ((G1 + X) / 20); m = rd(f"{W}/music.wav") * 10 ** (X / 20)
+st = lambda sid: float(subprocess.run(["python3", f"{W}/make_s7.py", "--start", sid], capture_output=True, text=True).stdout)
+def db(x): return 20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9)
+def pk(x): return 20 * np.log10(np.abs(x).max() + 1e-9)
+S = {k: st(k) for k in ["kc","pl","dp","sb","d1","m2","d2","h3","ot","hd","c1","rc","c2","in","rd","pm"]}
+rows = [("clock shot", 0, S["kc"]), ("knock", S["kc"], S["pl"]), ("her side", S["pl"], S["sb"]), ("his side wait", S["sb"], S["d1"]),
+        ("her first line", S["d1"], S["m1"] if "m1" in S else S["d1"] + 3), ("koi baat", S["m2"] + 2.9, S["m2"] + 4.0), ("tease", S["d2"] + 1.0, S["h3"]),
+        ("HB hold", S["ot"] + 1.4, S["hd"]), ("handover", S["hd"], S["c1"]), ("card front", S["c1"], S["rc"]), ("silence", S["rc"], S["rc"] + 1.5),
+        ("recog tail", S["rc"] + 1.5, S["c2"]), ("thumb", S["c2"], S["in"]), ("inside", S["in"], S["rd"]), ("reads", S["rd"], S["pm"]),
+        ("palm rise", S["pm"], S["pm"] + 2.0), ("palm end", S["pm"] + 2.0, S["pm"] + 3.4)]
+for l, a, b in rows:
+    s_ = slice(int(a * 48000), int(b * 48000))
+    print(f"{l:15s} {a:6.2f}-{b:6.2f} voice {db(v[s_]):6.1f} music {db(m[s_]):6.1f} foley rms {db(f[s_]):6.1f} pk {pk(f[s_]):6.1f}")

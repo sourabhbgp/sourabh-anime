@@ -69,3 +69,14 @@ the one full-size anatomy line in step 9 (session thirteen).
 - AI label stays ON for every reel: Meta requires it for realistic-sounding AI audio (our ElevenLabs voices), even
   though cartoon visuals alone would not need it.
 - Fine polish he does not want: when he says the hook works, small fixes (face size, 0.4 s) are not worth a rebuild.
+
+### 2026-10-06 (session sixteen): S7, the card scene
+- Emotional face-to-face lines are hesitant and choked, never whispered (Sourabh rejected "near whisper" on "Happy
+  birthday... Mummy"); whisper only when the story needs quiet.
+- Research-backed scripting worked: two research agents (craft, ad case studies), three writers with different angles,
+  two blind critics, my merge. He approved it in one pass.
+- A reviewer gave v2 8/10 while Sourabh called it rubbish: the review checked single frames, not GEOGRAPHY across cuts
+  (after the handover they jumped apart: close insert, then her back at the door and him far away). Reviewers and I must
+  check where every character stands and who holds what across every cut, and that a noticed thing gets its own beat
+  (she notices the hidden card before asking about it), and that a gift gets a reply before it is opened.
+- Builder mixes need a listen-level check against the plan: v1's piano was at -84 dB (inaudible) where the plan said -20.
