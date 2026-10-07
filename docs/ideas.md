@@ -59,3 +59,10 @@ where AI actually helps, like the AC and the dinner reels, and let each story fi
   - UPI "galti se paise bhej diye, wapas karo"
   - OTP share karne wala call ("OTP kisi ko nahi")
   - Job or lottery offer that asks for a fee first
+
+## Pipeline: faster, cheaper art (Sourabh, 2026-10-06, "later")
+ChatGPT in Chrome is the slow step (S7 v3: about 66 min for 15 images) and Plus has a daily image cap. Test later on
+five or six S8 edits, side by side with the ChatGPT art: (1) OpenAI API `gpt-image-1-mini` medium with a small spend
+limit (about $0.02 to $0.03 an image; gpt-image-2 medium about $0.07 with references, high about $0.19); (2) Qwen-Image-Edit
+(Apache 2.0) on a rented GPU for one hour (about $0.40 to $1 an hour), maybe with a LoRA trained on our ~230 panels.
+His Mac (M5, 16 GB) cannot run the big open models at a useful speed. Plus stays the default until a test wins.

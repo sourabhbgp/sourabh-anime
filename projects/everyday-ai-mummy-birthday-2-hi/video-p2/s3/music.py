@@ -9,8 +9,8 @@ DUR = float(sys.argv[1]) if len(sys.argv) > 1 else 10.70
 import re
 S2_DUR = float(re.search(r'DUR = "s2", ([0-9.]+)', open("video-p2/s2/make_s2.py").read()).group(1))   # where S2 leaves the bed
 S2_END_DB = -3.0                 # and at what level (s2/music.py EASE end; its voice duck has released by then)
-S1_DUR, LEAD, TAIL_DB = 49.20, 15.90, 5.0
-S1_LAYERS = [("unraveling.mp3", 8.0, 5.25, -32.0, 1.5, 1.5), ("sad-trio.mp3", 21.6, 4.90 + LEAD, -29.0, 1.2, 1.5)]
+S1_DUR, TAIL_DB = 29.70, 5.0   # v12 S1 (2026-10-07, the hook rework; v11 43.10, v10 44.30, v9 53.20, v8 47.20, v7 49.20)
+S1_LAYERS = [("unraveling.mp3", 35.62, 15.37, -29.3, 1.5, 1.5), ("sad-trio.mp3", 36.99, 18.69, -28.8, 1.2, 1.5)]   # v12 (s1/music.py prints these): same end positions (49.95, 48.00), v11 gains (-11.1, +8.4 dB)
 EASE = [(0.0, S2_END_DB), (DUR, S2_END_DB)]   # flat at S2's end level (low)
 
 import os; JOIN = os.environ.get("JOIN") == "1"   # JOIN=1 (join_s1_s3.sh): no 10 ms end guard, writes music-join.wav

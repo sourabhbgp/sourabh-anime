@@ -12,7 +12,7 @@ V=video-p2; O=out; T=$O/join-tmp; mkdir -p $T; OUT=$O/p2-s1-s4
 D2=$(python3 -c "import re;print(re.search(r'DUR = \"s2\", ([0-9.]+)', open('$V/s2/make_s2.py').read()).group(1))")
 D3=$(python3 $V/s3/make_s3.py --dur)
 D4=$(python3 $V/s4/make_s4.py --dur)
-NOFADE=1 /Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python $V/s1/music.py 49.20 15.90 > /dev/null
+NOFADE=1 /Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python $V/s1/music.py 29.70 > /dev/null
 JOIN=1 /Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python $V/s2/music.py $D2 > /dev/null   # music-join.wav: no end guard
 JOIN=1 /Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python $V/s3/music.py $D3 > /dev/null
 JOIN=1 /Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python $V/s4/music.py $D4 > /dev/null
@@ -24,7 +24,7 @@ def rd(f, n):
     y = np.zeros((n, 2)); y[:min(n, len(x))] = x[:n]; return y
 def wr(f, x):
     with wave.open(f, "wb") as o: o.setnchannels(2); o.setsampwidth(4); o.setframerate(SR); o.writeframes((np.clip(x, -1, 1) * 2147483647).astype("<i4").tobytes())
-L = [int(round(d * SR)) for d in (49.20, float(sys.argv[1]), float(sys.argv[2]), float(sys.argv[3]))]
+L = [int(round(d * SR)) for d in (29.70, float(sys.argv[1]), float(sys.argv[2]), float(sys.argv[3]))]
 V = "video-p2"
 pre = np.concatenate([rd(f"{V}/s1/voice.wav", L[0]) + rd(f"{V}/s1/foley.wav", L[0]), rd(f"{V}/s2/voice.wav", L[1]) + rd(f"{V}/s2/foley.wav", L[1]), rd(f"{V}/s3/foley.wav", L[2]), rd(f"{V}/s4/foley.wav", L[3])])
 mus = np.concatenate([rd(f"{V}/s1/music-join.wav", L[0]), rd(f"{V}/s2/music-join.wav", L[1]), rd(f"{V}/s3/music-join.wav", L[2]), rd(f"{V}/s4/music-join.wav", L[3])])
@@ -41,7 +41,7 @@ for pass in 1 2 3 4 5; do
   python3 -c "import sys; sys.exit(0 if abs($I+14)<=0.15 and $TP<=-1.5 else 1)" && break
   X=$(python3 -c "print(round($X+(-14-($I)),2))")
 done
-printf "file '%s'\n" ../../$V/s1/render/s1-v7.mp4 ../../$V/s2/render/s2-v6.mp4 ../../$V/s3/render/s3-v5.mp4 ../../$V/s4/render/s4-v4.mp4 > $T/list.txt
+printf "file '%s'\n" ../../$V/s1/render/s1-v11.mp4 ../../$V/s2/render/s2-v6.mp4 ../../$V/s3/render/s3-v6.mp4 ../../$V/s4/render/s4-v4.mp4 > $T/list.txt
 ffmpeg -y -v error -f concat -safe 0 -i $T/list.txt -an -c:v copy $T/video.mp4
 ffmpeg -y -v error -i $T/video.mp4 -i $T/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest $OUT.mp4
 cp $T/mix.wav $OUT-mix.wav

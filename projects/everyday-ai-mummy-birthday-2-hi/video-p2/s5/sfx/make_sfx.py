@@ -55,3 +55,12 @@ save("ribbon-pull.wav", pad(peak_to(np.concatenate([norm(pull), np.zeros(int(0.0
 # the screen tap that opens voice mode: a 6 ms dull glass tick (band noise 1.5 to 5 kHz), no tone
 k = int(0.006 * SR); save("screen-tap.wav", pad(peak_to(band_noise(0.006, 1500, 5000) * np.hanning(k), -44)))
 print("wrote scissors.wav ribbon-pull.wav screen-tap.wav")
+
+# ---- S5 v2 (2026-10-07): the camera opening, and the felt-tip squeak of the montage
+# ui-tick: 8 ms of band noise 3 to 6 kHz under a hanning window, peak -48 dBFS (a phone's tiny camera-on tick)
+k = int(0.008 * SR); save("ui-tick.wav", pad(peak_to(band_noise(0.008, 3000, 6000) * np.hanning(k), -48)))
+# pen-squeak: 0.18 s of band noise 1.5 to 4 kHz with a slow 6 Hz amplitude wobble (a felt tip dragged on card), -44 dBFS
+n = int(0.18 * SR); tt = np.arange(n) / SR
+wob = 0.6 + 0.4 * np.sin(2 * np.pi * 6 * tt + 0.7)
+save("pen-squeak.wav", pad(peak_to(band_noise(0.18, 1500, 4000) * wob * env(n, 0.02, 0.05), -44)))
+print("wrote ui-tick.wav pen-squeak.wav")

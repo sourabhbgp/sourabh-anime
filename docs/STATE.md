@@ -1,6 +1,6 @@
 # State
 
-Updated 2026-10-06 (session fifteen: part 2 S1 to S4 built; see Next session). Earlier: 2026-10-03 afternoon (end of session thirteen: reel four part 1 LIVE on Instagram and YouTube; next is
+Updated 2026-10-07 (end of session seventeen, PAUSED; see the top section). Earlier: 2026-10-06 (session fifteen: part 2 S1 to S4 built; see Next session). Earlier: 2026-10-03 afternoon (end of session thirteen: reel four part 1 LIVE on Instagram and YouTube; next is
 part 2 on the SAME branch `reel/04-mummy-birthday`, NOT merged to main). Start at "Next session" below. **Read this first.**
 
 ## Reel four, where it stands (branch `reel/04-mummy-birthday`)
@@ -72,6 +72,61 @@ held for long. Everything learned is in the `reel` skill (version three) and
 4. The YouTube publish flow needs work; he will explain what to change.
 
 
+## PAUSED 2026-10-07 (end of session seventeen). START HERE.
+
+Full part 2 reel joined: `projects/everyday-ai-mummy-birthday-2-hi/out/p2-full-v1.mp4`, 2:58 (177.97 s, under the 3:00
+cap), by `video-p2/join_full.sh`. Scenes: S1 v12 (29.70, new cold-open hook), S2 v6, S3 v6 (smile fix), S4 v5 (photo,
+B/W flashback, her handwriting, inner voice), S5 v2 (ChatGPT live camera, the copy), S7 v5 (her door, new flat card,
+the grin), S9 v3 (the song with changing faces + S11 narrator + approved end card). S6, S8, S10 do not exist.
+
+**Sourabh's verdict:** HAPPY with the last scenes, especially the singing part (S9). NOT satisfied with the starting
+hook and the story overall (the beginning). Next session: rethink the hook and the story start from scratch with him
+(script first, text approved before any voice), then fine-tune. Do not change branch.
+
+Still open: the S9 bright music pick (Heartwarming placeholder; candidates in media/voice/s9/music/listen.html); the
+fine-tuning list below (sound design pass over the whole reel, his falling face on the S1 split freeze, Mummy's S1
+expressions, S5 materials and writing shots, the S4 to S5 headphones); per-platform narrator line for the PART 2 title
+(IG "Link a reel" button bottom left; YouTube Related video). Trim plan (`video-p2/TRIM-PLAN.md`) no longer needed for
+length but useful for pace.
+
+## 2026-10-06 night (session seventeen): CARD REWORK under way. START HERE.
+
+Done this session (branch `reel/04-mummy-birthday`, P2 = `projects/everyday-ai-mummy-birthday-2-hi`):
+- S7 her reply APPROVED: "Thank you, thank you beta!" bright (take F1), `P2/media/voice/s7/approved/beats/07-reply.wav`
+  after `06-hb-cut.wav` (-4 dB, cut 0.9 s after "Mummy."). Rule: a mother never adds to a guilty son's guilt.
+- S7 v3 plan (`video-p2/s7/STORYBOARD-v3.md`), art, v4 render `video-p2/s7/render/s7-v4.mp4` (52.7 s), joined
+  `out/p2-s1-s7.mp4`. Strict review `video-p2/s7/review-3.md`: 7.5. My continuity check `video-p2/s7/CONTINUITY-CHECK.md`.
+- Sourabh then rejected the CARD itself (it did not match the lock-screen photo; ribbon and opening made no sense at
+  her door; "SOURABH 2-B" read as a code). New direction = "CARD REWORK" block at the top of `P2/script-roman.txt`:
+  one flat white card, the photo's drawing redrawn, no ribbon, no opening, no writing; he holds it up at his chest like
+  the photo. The photo's FACE (the gap-tooth grin) is the point, not the drawing.
+- S4 inner voice APPROVED: take 2, `P2/media/voice/s4i/approved/thought.wav` ("Mummy ne... sab kuch sambhaal ke rakha
+  hai. [sighs] Meri har ek cheez.").
+- S5 v2 APPROVED (ChatGPT voice mode with the LIVE CAMERA; lines written for the story, Sourabh: no verbatim run
+  needed): `P2/media/voice/s5/v2/approved/s5-audio.mp3` (14.8 s). Sanity run `P2/media/runs/2026-10-06-camera-card.md`.
+- Proposed S4 photo beats (photo comes alive, her handwriting on the back, inner voice, contrast, the idea) written in
+  the script as "S4 v2, THE PHOTO": WAITING for his yes (the memory flash is strikeable; needs a younger Mummy).
+- Before posting: final narrator line for the PART 2 title per platform (IG: "Link a reel" button bottom left, so maybe "...link neeche hai"; YouTube: Related video). Approved for now: "...link description mein hai" (s1n take A).
+- S1 v11 ("better", Sourabh 2026-10-07): `video-p2/s1/render/s1-v11.mp4`, 43.1 s. Flashback removed; cinematic silent
+  PART 2 title with the narrator (s1n take A); one ring; prep removed (tap to answer kept); the class 2 photo ONLY on
+  the opening lock screen, call screens show just "Neha". "Subah subah, sabse pehle." kept (decide at the full join).
+  Joined `out/p2-s1-s7.mp4` 2:37.
+- S3 v6 ("better", 2026-10-07): his smile removed in `p2s3-see-alm` and `p2s3-hurry` (worried, urgent). S1 to S3 joined: `out/p2-s1-s3-v4.mp4` (1:06).
+- 2026-10-07: S8 (kaju katli) DROPPED and S10 (12:00) REMOVED (length; both to the movie version). S9 song approved (audio "Short 1", 20.5 s). After S9 only the S11 narrator close.
+- S11 narrator close APPROVED (take 1, 9.4 s, `media/voice/s11/approved/s11-audio.mp3`): "(soft laugh) Sourabh ki kahani abhi baaki hai... Comment mein batao, aapne apni Mummy ko last gift kya diya tha? Aur follow karo." Starts over S9's laughter.
+- APPROVED (to see it): S7 ends on the grin beat: he looks up, holds the card at his chest like the photo, shy grown-up grin, about 2 s.
+- S10 new lock screen (Sourabh, 2026-10-06): NOT in the reel for now (length). Keep for fine-tuning and for the planned
+  MOVIE cut (part 1 + part 2 + everything, no time limit): she replaces the old lock-screen photo with a new one of
+  grown-up him holding the new card, then goes to sleep smiling. That is the movie's ending.
+
+Next: once he answers, ONE director brief for S4, S5, S7 (plan together, build S4 -> S5 -> S7 one at a time with his
+gates). Art first, once: the old card = exactly the card in `brand/characters/beta-class2-photo.png`; the new card = a
+wobblier copy; one file each, reused in S4, S5, S7, S10. Carry over review-3 issues that survive: #1 palm (wider,
+his smile hidden), #2 door vs mum-hand (hand side and dupatta drape differ, confirmed), #4 recognition reads as alarm,
+#5 audio (reply -2 dB, dead stretch 37 to 44 s, piano entry). S5's duration changes, so S7's music continuation and the
+join scripts shift; fix the S4 to S5 headphones jump while S5 is rebuilt. Art cost note: ChatGPT Plus has a daily image
+cap (hit tonight; Sourabh upgraded his plan); API/rented-GPU test idea in `docs/ideas.md`.
+
 ## PAUSED 2026-10-06 evening (session sixteen), S7 mid-rework. START HERE.
 
 S7 (her door, the card) script approved (script-roman.txt S7; drafts/critics in `P2/concepts/s7/`; research
@@ -122,6 +177,12 @@ Project `projects/everyday-ai-mummy-birthday-2-hi/`. Script (romanized, the sour
   song: lyrics still to write together, sarcastic and funny), S10 (12:00, her lock screen, smiling), S11 (narrator
   close). Show Sourabh each scene's script first. Start the new session at S7 (session sixteen).
 - FINE-TUNING LIST (Sourabh, 2026-10-06: revisit all at the end, once the whole reel is joined):
+  - SOUND DESIGN pass over the whole joined reel (Sourabh, 2026-10-07): the music bed, transitions between scenes,
+    foley and room sound designed as one piece and better (levels, where music enters/leaves, silences, the S4
+    inner voice sitting too low, the S9 bright cue). Plan it with a sound-design agent before mixing.
+  - S1 v12 (2026-10-07): his face on the split-frame freeze must FALL (he heard her lie): one new face edit on
+    `p2s1-hall-up2`. Her expressions through the call need work (the lie smile, the tired eyes, the drop). She is
+    on SPEAKER on purpose (that is why we hear Neha): keep it.
   - S1: the five trims (opening 0.5 s, the prep 1 s, the hello gap 1 s, the hold after the smile drop 1 s, his hall
     walk 1.5 s); her hope face when the phone first rings in her room.
   - S5 (1): the materials are not all clearly shown under his whisper (wedding card, gift paper, ribbon only half in

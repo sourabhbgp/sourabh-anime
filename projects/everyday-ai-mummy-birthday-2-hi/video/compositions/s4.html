@@ -23,6 +23,9 @@
   justify-content: center; font-family: "Gaegu", sans-serif; font-weight: 700; color: #23367A; white-space: nowrap; }
 .stamp { position: absolute; left: 80px; font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 64px; line-height: 72px;
   color: #FFC46B; background: rgba(20,14,30,.55); border-radius: 22px; padding: 14px 24px 8px; text-shadow: 0 3px 14px rgba(0,0,0,.5); }
+.shot.grey { filter: grayscale(.9) brightness(.78) contrast(.88); }   /* S1 / part 1 S7 memory look */
+.mem { position: absolute; inset: 0; background: radial-gradient(ellipse 640px 1020px at 50% 46%, rgba(40,40,44,0) 52%, rgba(30,30,34,.62) 100%); }
+.dip { position: absolute; inset: 0; background: #4A4D54; opacity: 0; }
 </style>
 <div id="s4-root" data-composition-id="s4" data-width="1080" data-height="1920">
 <div class="stage">
@@ -38,97 +41,157 @@
   <div id="s4-btwo0" style="position:absolute;inset:0;opacity:0"><img class="panel" src="assets/img/p2/p2s4-ins-elephant.png" alt="" /></div>
   <div class="cool" style="opacity:0.14"></div><div class="vig"></div>
 </div></div>
-<!-- p: p2s4-ins-photo 4.20 to 6.10 -->
+<!-- p: p2s4-ins-photo-noslip 4.20 to 5.40 -->
 <div class="shot" id="s4-p" style="opacity:0"><div class="kb" id="s4-pkb">
-  <img class="panel" src="assets/img/p2/p2s4-ins-photo.png" alt="" />
+  <img class="panel" src="assets/img/p2/p2s4-ins-photo-noslip.png" alt="" />
   <div class="cool" style="opacity:0.12"></div><div class="vig"></div>
 </div></div>
-<!-- s: p2s4-ins-photo 6.10 to 7.40 -->
-<div class="shot" id="s4-s" style="opacity:0"><div class="kb" id="s4-skb">
-  <img class="panel" src="assets/img/p2/p2s4-ins-photo.png" alt="" />
+<!-- pr: p2s4-print 5.40 to 7.75 -->
+<div class="shot" id="s4-pr" style="opacity:0"><div class="kb" id="s4-prkb">
+  <img class="panel" src="assets/img/p2/p2s4-print.png" alt="" />
+  <img id="s4-prov" src="assets/img/p2/p2s4-print-ov.png" alt="" style="position:absolute;left:285.000px;top:401.625px;width:577.500px;height:780.000px" />
+  <img id="s4-provg" src="assets/img/p2/p2s4-print-ov.png" alt="" style="position:absolute;left:285.000px;top:401.625px;width:577.500px;height:780.000px;filter:grayscale(.9) brightness(.78) contrast(.88);opacity:0" />
+  <div class="cool" style="opacity:0.12"></div><div class="vig"></div>
+</div><div class="mem" id="s4-prmem" style="opacity:0"></div></div>
+<!-- x1: p2s4-photo 7.45 to 8.10 -->
+<div class="shot grey" id="s4-x1" style="opacity:0"><div class="kb" id="s4-x1kb">
+  <img class="panel" src="assets/img/p2/p2s4-photo.png" alt="" />
+</div><div class="mem"></div></div>
+<!-- fh: p2s4-fb-hold 8.10 to 9.40 -->
+<div class="shot grey" id="s4-fh" style="opacity:0"><div class="kb" id="s4-fhkb">
+  <img class="panel" src="assets/img/p2/p2s4-fb-hold.png" alt="" />
+</div><div class="mem"></div></div>
+<!-- x2: p2s4-photo 9.40 to 10.00 -->
+<div class="shot grey" id="s4-x2" style="opacity:0"><div class="kb" id="s4-x2kb">
+  <img class="panel" src="assets/img/p2/p2s4-photo.png" alt="" />
+</div><div class="mem"></div></div>
+<!-- ft: p2s4-fb-take 10.00 to 10.80 -->
+<div class="shot grey" id="s4-ft" style="opacity:0"><div class="kb" id="s4-ftkb">
+  <img class="panel" src="assets/img/p2/p2s4-fb-take.png" alt="" />
+</div><div class="mem"></div></div>
+<!-- fg: p2s4-fb-hug 10.80 to 12.20 -->
+<div class="shot grey" id="s4-fg" style="opacity:0"><div class="kb" id="s4-fgkb">
+  <img class="panel" src="assets/img/p2/p2s4-fb-hug.png" alt="" />
+</div><div class="mem"></div></div>
+<!-- pq: p2s4-print 12.20 to 13.10 -->
+<div class="shot" id="s4-pq" style="opacity:0"><div class="kb" id="s4-pqkb">
+  <img class="panel" src="assets/img/p2/p2s4-print.png" alt="" />
+  <img id="s4-pqov" src="assets/img/p2/p2s4-print-ov.png" alt="" style="position:absolute;left:285.000px;top:401.625px;width:577.500px;height:780.000px" />
   <div class="cool" style="opacity:0.12"></div><div class="vig"></div>
 </div></div>
-<!-- c: p2s4-ins-card 7.40 to 9.20 -->
-<div class="shot" id="s4-c" style="opacity:0"><div class="kb" id="s4-ckb">
-  <img class="panel" src="assets/img/p2/p2s4-ins-card.png" alt="" />
+<!-- bk: p2s4-print-back 13.10 to 15.10 -->
+<div class="shot" id="s4-bk" style="opacity:0"><div class="kb" id="s4-bkkb">
+  <img class="panel" src="assets/img/p2/p2s4-print-back.png" alt="" />
   <div class="cool" style="opacity:0.12"></div><div class="vig"></div>
 </div></div>
-<!-- f: p2s4-face2 9.20 to 13.20 -->
+<!-- p2: p2s4-ins-photo-noslip 15.10 to 16.40 -->
+<div class="shot" id="s4-p2" style="opacity:0"><div class="kb" id="s4-p2kb">
+  <img class="panel" src="assets/img/p2/p2s4-ins-photo-noslip.png" alt="" />
+  <div class="cool" style="opacity:0.12"></div><div class="vig"></div>
+</div></div>
+<!-- x3: p2s4-photo 16.40 to 17.10 -->
+<div class="shot" id="s4-x3" style="opacity:0"><div class="kb" id="s4-x3kb">
+  <img class="panel" src="assets/img/p2/p2s4-photo.png" alt="" />
+</div></div>
+<!-- f: p2s4-face2 17.10 to 20.70 -->
 <div class="shot" id="s4-f" style="opacity:0"><div class="kb" id="s4-fkb">
   <img class="panel" src="assets/img/p2/p2s4-face2.png" alt="" />
   <div id="s4-ftwo0" style="position:absolute;inset:0;opacity:0"><img class="panel" src="assets/img/p2/p2s4-face-blink2.png" alt="" /></div>
   <div id="s4-ftwo1" style="position:absolute;inset:0;opacity:0"><img class="panel" src="assets/img/p2/p2s4-face-mouth2.png" alt="" /></div>
   <div class="cool" style="opacity:0.22"></div><div class="vig"></div>
 </div></div>
-<!-- i: p2s4-idea2 13.20 to 14.80 -->
+<!-- i: p2s4-idea2 20.70 to 22.30 -->
 <div class="shot" id="s4-i" style="opacity:0"><div class="kb" id="s4-ikb">
   <img class="panel" src="assets/img/p2/p2s4-idea2.png" alt="" />
   <div id="s4-itwo0" style="position:absolute;inset:0;opacity:0"><img class="panel" src="assets/img/p2/p2s4-idea-set2.png" alt="" /></div>
   <div class="glow" style="background:radial-gradient(ellipse 52px 10px at 632px 704px, rgba(170,200,255,0.45) 0%, rgba(170,200,255,0.203) 40%, rgba(170,200,255,0.054) 72%, rgba(170,200,255,0) 100%)"></div>
   <div class="cool" style="opacity:0.22"></div><div class="vig"></div>
 </div></div>
-<!-- g: p2s4-ins-glue 14.80 to 16.00 -->
-<div class="shot" id="s4-g" style="opacity:0"><div class="kb" id="s4-gkb">
-  <img class="panel" src="assets/img/p2/p2s4-ins-glue.png" alt="" />
-  <div id="s4-gtwo0" style="position:absolute;inset:0;opacity:0"><img class="panel" src="assets/img/p2/p2s4-ins-glue-crack.png" alt="" /></div>
-  <div class="cool" style="opacity:0.14"></div><div class="vig"></div>
-</div></div>
-<!-- ph: p2s4-phone2 16.00 to 17.00 -->
+<!-- ph: p2s4-phone2 22.30 to 23.30 -->
 <div class="shot" id="s4-ph" style="opacity:0"><div class="kb" id="s4-phkb">
   <img class="panel" src="assets/img/p2/p2s4-phone2.png" alt="" />
   <div class="glow" id="s4-phglow" style="background:radial-gradient(ellipse 142px 158px at 540px 828px, rgba(190,215,255,0.22) 0%, rgba(190,215,255,0.099) 40%, rgba(190,215,255,0.026) 72%, rgba(190,215,255,0) 100%), radial-gradient(ellipse 98px 90px at 592px 970px, rgba(190,215,255,0.28) 0%, rgba(190,215,255,0.126) 40%, rgba(190,215,255,0.034) 72%, rgba(190,215,255,0) 100%)"></div>
   <div class="cool" style="opacity:0.22"></div><div class="vig"></div>
 </div></div>
+<div class="dip" id="s4-dip"></div>
+<div id="s4-flash" style="position:absolute;inset:0;background:#fff;opacity:0"></div>
 </div></div>
 <script>
 window.__timelines = window.__timelines || {};
 (function () {
-  // generated by video-p2/s4/make_s4.py (edit there). Silent scene, 17.0 s; S4 0.00 = the end of S3.
-  // Sad mode: sine easing only, no pops; hard cuts; pose changes are drawn panels (dissolves, swaps, a blink).
-  const SID = "s4", DUR = 17.0;
+  // generated by video-p2/s4/make_s4.py (edit there). S4 v5, 23.3 s; S4 0.00 = the end of S3.
+  // Sad mode: sine easing only, no pops; hard cuts, one cross-dissolve (the matched print -> photo).
+  const SID = "s4", DUR = 23.3;
   const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
   const tl = gsap.timeline({ paused: true });
   const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
 
-  // ---- hard cuts
-  const SHOTS = [["u", 0.0, 1.8], ["b", 1.8, 4.2], ["p", 4.2, 6.1], ["s", 6.1, 7.4], ["c", 7.4, 9.2], ["f", 9.2, 13.2], ["i", 13.2, 14.8], ["g", 14.8, 16.0], ["ph", 16.0, 17.0]];
-  SHOTS.forEach(([s, t0], i) => { set0(P(s), { opacity: i === 0 ? 1 : 0 }); if (i > 0) { tl.set(P(SHOTS[i - 1][0]), { opacity: 0 }, t0); tl.set(P(s), { opacity: 1 }, t0); } });
+  // ---- shot visibility: hard cuts, or a fade in over the shot before (which is hidden when the fade ends)
+  const VIS = [["u", 0.0, 1.8, 0], ["b", 1.8, 4.2, 0], ["p", 4.2, 5.4, 0], ["pr", 5.4, 7.75, 0], ["x1", 7.45, 8.1, 0.3], ["fh", 8.1, 9.4, 0], ["x2", 9.4, 10.0, 0], ["ft", 10.0, 10.8, 0], ["fg", 10.8, 12.2, 0], ["pq", 12.2, 13.1, 0], ["bk", 13.1, 15.1, 0], ["p2", 15.1, 16.4, 0], ["x3", 16.4, 17.1, 0], ["f", 17.1, 20.7, 0], ["i", 20.7, 22.3, 0], ["ph", 22.3, 23.3, 0]];
+  VIS.forEach(([s, on, off, fade], i) => {
+    set0(P(s), { opacity: i === 0 ? 1 : 0 });
+    if (i > 0) { if (fade > 0) tl.to(P(s), { opacity: 1, duration: fade, ease: "sine.inOut" }, on); else tl.set(P(s), { opacity: 1 }, on); }
+    if (off < DUR) tl.set(P(s), { opacity: 0 }, off);
+  });
 
-  // ---- one slow whole-panel move per shot (scale <= 1.10); the second poses ride the same push
+  // ---- one slow whole-panel move per shot; shot 4 one push + roll into the grin (matched to shot 5's photo)
   gsap.set(P("ukb"), { transformOrigin: "540px 1349px" }); set0(P("ukb"), { scale: 1.03, x: 0, y: 0 });
-  tl.to(P("ukb"), { scale: 1.06, x: 0, duration: 1.80, ease: "sine.inOut" }, 0.00);
+  tl.to(P("ukb"), { scale: 1.06, x: 0, y: 0, duration: 1.80, ease: "sine.inOut" }, 0.00);
   gsap.set(P("bkb"), { transformOrigin: "518px 1036px" }); set0(P("bkb"), { scale: 1.00, x: 0, y: 0 });
-  tl.to(P("bkb"), { scale: 1.05, x: 0, duration: 2.40, ease: "sine.inOut" }, 1.80);
+  tl.to(P("bkb"), { scale: 1.05, x: 0, y: 0, duration: 2.40, ease: "sine.inOut" }, 1.80);
   gsap.set(P("pkb"), { transformOrigin: "544px 547px" }); set0(P("pkb"), { scale: 1.00, x: 0, y: 0 });
-  tl.to(P("pkb"), { scale: 1.04, x: 0, duration: 1.90, ease: "sine.inOut" }, 4.20);
-  tl.to(P("pkb"), { y: -24, duration: 0.80, ease: "sine.inOut" }, 5.30);
-  gsap.set(P("skb"), { transformOrigin: "550px 950px" }); set0(P("skb"), { scale: 1.62, x: 0, y: 0 }); /* framing-ok */
-  tl.to(P("skb"), { scale: 1.68, x: 0, duration: 1.30, ease: "sine.inOut" }, 6.10); /* framing-ok */
-  gsap.set(P("ckb"), { transformOrigin: "540px 751px" }); set0(P("ckb"), { scale: 1.00, x: 0, y: 0 });
-  tl.to(P("ckb"), { scale: 1.03, x: 0, duration: 1.80, ease: "sine.inOut" }, 7.40);
+  tl.to(P("pkb"), { scale: 1.04, x: 0, y: 0, duration: 1.20, ease: "sine.inOut" }, 4.20);
+  gsap.set(P("prkb"), { transformOrigin: "586.59px 705.38px" }); set0(P("prkb"), { scale: 1.00, rotation: 0, x: 0, y: 0 }); /* framing-ok */
+  tl.to(P("prkb"), { scale: 2.3729, rotation: 6.214, duration: 2.20, ease: "sine.inOut" }, 5.40); /* framing-ok */
+  gsap.set(P("x1kb"), { transformOrigin: "581px 575px" }); set0(P("x1kb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("x1kb"), { scale: 1.02, x: 0, y: 0, duration: 0.65, ease: "sine.inOut" }, 7.45);
+  gsap.set(P("fhkb"), { transformOrigin: "300px 1048px" }); set0(P("fhkb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("fhkb"), { scale: 1.04, x: 0, y: 0, duration: 1.30, ease: "sine.inOut" }, 8.10);
+  gsap.set(P("x2kb"), { transformOrigin: "581px 575px" }); set0(P("x2kb"), { scale: 1.02, x: 0, y: 0 });
+  tl.to(P("x2kb"), { scale: 1.03, x: 0, y: 0, duration: 0.60, ease: "sine.inOut" }, 9.40);
+  gsap.set(P("ftkb"), { transformOrigin: "675px 793px" }); set0(P("ftkb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("ftkb"), { scale: 1.03, x: 0, y: 0, duration: 0.80, ease: "sine.inOut" }, 10.00);
+  gsap.set(P("fgkb"), { transformOrigin: "615px 618px" }); set0(P("fgkb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("fgkb"), { scale: 1.04, x: 0, y: 0, duration: 1.40, ease: "sine.inOut" }, 10.80);
+  gsap.set(P("pqkb"), { transformOrigin: "578px 651px" }); set0(P("pqkb"), { scale: 1.10, x: 0, y: 0 });
+  tl.to(P("pqkb"), { scale: 1.04, x: 0, y: 0, duration: 0.90, ease: "sine.inOut" }, 12.20);
+  gsap.set(P("bkkb"), { transformOrigin: "564px 707px" }); set0(P("bkkb"), { scale: 1.05, x: 0, y: 0 }); /* framing-ok */
+  tl.to(P("bkkb"), { scale: 1.11, x: 0, y: 0, duration: 2.00, ease: "sine.inOut" }, 13.10); /* framing-ok */
+  gsap.set(P("p2kb"), { transformOrigin: "570px 1203px" }); set0(P("p2kb"), { scale: 1.04, x: 0, y: 0 });
+  tl.to(P("p2kb"), { scale: 1.08, x: 0, y: -22, duration: 1.30, ease: "sine.inOut" }, 15.10);
+  gsap.set(P("x3kb"), { transformOrigin: "581px 583px" }); set0(P("x3kb"), { scale: 1.12, x: 0, y: 0 }); /* framing-ok */
+  tl.to(P("x3kb"), { scale: 1.15, x: 0, y: 0, duration: 0.70, ease: "sine.inOut" }, 16.40); /* framing-ok */
   gsap.set(P("fkb"), { transformOrigin: "532px 832px" }); set0(P("fkb"), { scale: 1.03, x: 0, y: 0 });
-  tl.to(P("fkb"), { scale: 1.06, x: 0, duration: 4.00, ease: "sine.inOut" }, 9.20);
+  tl.to(P("fkb"), { scale: 1.06, x: 0, y: 0, duration: 3.60, ease: "sine.inOut" }, 17.10);
   gsap.set(P("ikb"), { transformOrigin: "675px 970px" }); set0(P("ikb"), { scale: 1.03, x: 0, y: 0 });
-  tl.to(P("ikb"), { scale: 1.06, x: -22, duration: 1.60, ease: "sine.inOut" }, 13.20);
-  gsap.set(P("gkb"), { transformOrigin: "420px 746px" }); set0(P("gkb"), { scale: 1.00, x: 0, y: 0 });
-  tl.to(P("gkb"), { scale: 1.03, x: 0, duration: 1.20, ease: "sine.inOut" }, 14.80);
+  tl.to(P("ikb"), { scale: 1.06, x: -22, y: 0, duration: 1.60, ease: "sine.inOut" }, 20.70);
   gsap.set(P("phkb"), { transformOrigin: "592px 933px" }); set0(P("phkb"), { scale: 1.03, x: 0, y: 0 });
-  tl.to(P("phkb"), { scale: 1.06, x: 0, duration: 1.00, ease: "sine.inOut" }, 16.00);
+  tl.to(P("phkb"), { scale: 1.06, x: 0, y: 0, duration: 1.00, ease: "sine.inOut" }, 22.30);
 
-  // ---- drawn poses: dissolves (the elephant changes hands; the hand to his mouth), hard swaps, the blink
+  // ---- drawn poses: dissolves, swaps, the blink
   set0(P("btwo0"), { opacity: 0 });
   tl.to(P("btwo0"), { opacity: 1, duration: 0.15, ease: "sine.inOut" }, 3.100);
   set0(P("ftwo0"), { opacity: 0 });
-  tl.set(P("ftwo0"), { opacity: 1 }, 10.500); tl.set(P("ftwo0"), { opacity: 0 }, 10.633);
+  tl.set(P("ftwo0"), { opacity: 1 }, 17.850); tl.set(P("ftwo0"), { opacity: 0 }, 17.983);
   set0(P("ftwo1"), { opacity: 0 });
-  tl.to(P("ftwo1"), { opacity: 1, duration: 0.15, ease: "sine.inOut" }, 11.250);
+  tl.to(P("ftwo1"), { opacity: 1, duration: 0.15, ease: "sine.inOut" }, 18.475);
   set0(P("itwo0"), { opacity: 0 });
-  tl.set(P("itwo0"), { opacity: 1 }, 14.100);
-  set0(P("gtwo0"), { opacity: 0 });
-  tl.set(P("gtwo0"), { opacity: 1 }, 15.450);
+  tl.set(P("itwo0"), { opacity: 1 }, 21.600);
+
+  // ---- shot 4: the print (only) turns grey and the memory vignette comes in
+  set0(P("provg"), { opacity: 0 }); tl.to(P("provg"), { opacity: 1, duration: 0.50, ease: "sine.inOut" }, 7.10);
+  set0(P("prmem"), { opacity: 0 }); tl.to(P("prmem"), { opacity: 1, duration: 0.50, ease: "sine.inOut" }, 7.10);
+
+  // ---- the click: two white frames (30 fps), then the photo
+  set0(P("flash"), { opacity: 0 }); tl.set(P("flash"), { opacity: 1 }, 9.395); tl.set(P("flash"), { opacity: 0.5 }, 9.425); tl.set(P("flash"), { opacity: 0 }, 9.455);
+
+  // ---- back to now: a grey dip (S1 recipe)
+  set0(P("dip"), { opacity: 0 });
+  tl.to(P("dip"), { opacity: 1, duration: 0.15, ease: "sine.inOut" }, 12.05);
+  tl.to(P("dip"), { opacity: 0, duration: 0.20, ease: "sine.inOut" }, 12.20);
 
   // ---- the phone's glow on his face: steady, then brightness down
-  set0(P("phglow"), { opacity: 1 }); tl.to(P("phglow"), { opacity: 0.4, duration: 0.3, ease: "sine.inOut" }, 16.35);
+  set0(P("phglow"), { opacity: 1 }); tl.to(P("phglow"), { opacity: 0.4, duration: 0.3, ease: "sine.inOut" }, 22.65);
 
   tl.set({}, {}, DUR);
   window.__timelines[SID] = tl;

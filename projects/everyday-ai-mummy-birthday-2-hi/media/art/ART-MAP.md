@@ -607,3 +607,362 @@ $py scripts/align_mouths.py cut  $A/mouths/p2s7-door-concern $A/mouths/p2s7-door
 $py scripts/align_mouths.py crop $A/p2s7-him-hd.png 515 690 300 $A/mouths/p2s7-him
 $py scripts/align_mouths.py cut  $A/mouths/p2s7-him $A/mouths/p2s7-him/grid.png 142 161
 ```
+
+### S7 v3 (2026-10-06, STORYBOARD-v3 art list; PARTIAL: the ChatGPT image limit was reached)
+
+Chats (fresh, Sourabh's Chrome). Uploads for both art chats: `mummy-beta-sheet.png`, `edits/ref-hall-up-900.png`,
+`edits/ref-s5r-door-941.png`, `edits/ref-done-941.png`, `edits/ref-card-front-941.png`, and new 941 px copies
+`edits/ref-s7door-941.png`, `edits/ref-s7palm-941.png`, `edits/ref-s7ots-941.png` (Grid Q also got
+`edits/p2s7-two-give-raw1.png` as the "moment before"). The storyboard style wrapper was used verbatim.
+- Grid P + singles: https://chatgpt.com/c/6ac50410-52d8-83ee-b7c4-f819410b4b9b . `p2-gridP.png` drew everyone at 70 to
+  80 percent of the height and the hide insert from BEHIND him: no panel kept. Each panel redrawn as a single 9:16.
+- Grid Q + singles: https://chatgpt.com/c/6ac5078c-92bc-83e8-b147-67a00aad2669 . `p2-gridQ.png`: BR kept (`pov-open`);
+  TL/TR drew her head-to-waist at 75 percent (redrawn as singles); BL (`pov-front`) kept first, then redrawn because its
+  blank face was 1.31:1 (S5's lettered face is square: a 24 percent squash of the drawing); the grid BL is kept as
+  `edits/p2s7-pov-front-grid-hd.png`.
+- Edits and the mouth grid: https://chatgpt.com/c/6ac50a67-e044-83ec-9c73-d798fee78f47
+
+| Panel | Source | hd size | Notes |
+|---|---|---|---|
+| `p2s7-two-step` | single `edits/p2s7-two-step-raw1.png` | 1440x2559 | side-on from the hall, him LEFT with the card (tied, back up) low in both hands, her RIGHT on the threshold, LEFT hand on the door edge, braid screen right; chest of drawers with the domed plate right, rug left, his blue room far left. Head to feet about 45 percent. He has a hint of a smile (small at frame size); the card reads a little thick |
+| `p2s7-two-give` | single `edits/p2s7-two-give-raw1.png` | 1440x2559 | same axis, closer (bottom edge at their knees, heads at about 32 percent from the top; head to waist about 40 percent): four hands on the tied card at waist height; his eyes down, lips pressed; her warm closed smile, shining eyes, slightly worried brows (the hidden hurt) |
+| `p2s7-palm-close` | single `edits/p2s7-palm-close-raw1.png` | 1440x2559 | same camera and scale as two-give: her right palm on his cheek (fingers toward his mouth, thumb hidden), left hand holds the closed card at her chest, ribbon UNTIED hanging; her small true smile; his eyes lowered, hands at his sides |
+| `p2s7-hide` | single `edits/p2s7-hide-raw1.png` | 1440x2559 | insert from the FRONT, chest to knees: the card's red-gold corner and tied bow peek past his right hip (screen left), his fingers on its edge; his hand reads as half behind him rather than pressed to his back |
+| `p2s7-ots2` (TALK) | single `edits/p2s7-ots2-raw1.png` (kept as `edits/p2s7-ots2-orig-hd.png`), then a BRIGHT face edit | 1440x2559 | over his shoulder (curly head, ear, headphone cup on the neck, navy shoulder at the LEFT third); she stands on the threshold head to feet (head-to-waist about 36 percent, whole figure about 70 percent), closed tied card upright at lower chest in both hands, back to us. Bright edit: upload `edits/ots2face-crop-560-560-600.png`; raw `edits/p2s7-ots2-bright-raw1.png` at 560,560 size 600 (mad 3.5); ellipse 680,750 to 1000,1060, blur 12 |
+| `p2s7-ots2-offer` | single `edits/p2s7-ots2-offer-raw1.png` | 1440x2559 | the same camera (background identical in layout): his two hands reach in from the lower left holding the tied card at her waist height; her hands at her sides (right hand hidden behind the card); soft tired small smile |
+| `p2s7-pov-front` | single `edits/p2s7-pov-front-raw2.png` | 1440x2559 | her standing view: card upright at chest, BLANK face (square-ish) in the red-gold border, gift strip with the tied bow, thumbs on the side edges at strip height; his navy t-shirt, headphones and hands beyond, a thin dupatta strip at the bottom |
+| `p2s7-pov-open` | Grid Q BR | 1440x2588 | the card open, both pages blank cream, ribbon loose over her fingers, gift strip pieces loose; his torso and slides beyond. The bottom edge has a big fold of mint dupatta (reads a little like a lap) |
+
+Card quads (hd px TL TR BR BL, edge-line fit of the paper, scratchpad `quad.py`):
+- `p2s7-pov-front` blank face (above the gift strip): **348,675 1079,662 1103,1355 341,1366** (about 735 x 690; S5's face
+  is 1040 x 1050: a 7 percent squash). Mapping `HERO_Q` onto it puts the drawn BOY's face (hero 525,1350) at
+  **571,1114** hd (the `pov-thumb` target; marked on `edits/povthumb-crop-150-900-700-marked.png`).
+- `p2s7-pov-open` left page about 154,578 705,654 710,1530 97,1240; right page about 708,652 1295,566 1338,1290 718,1533;
+  the fold at x 708 (y 700) to 713 (y 1350). By flood fill, the gift-strip pieces cover the lower outer corners: re-measure.
+
+Single edits (Version B; outside the mask pixel-identical; changed boxes from `fitpaste.py`):
+
+| File | Base | Upload / raw / placement / mask |
+|---|---|---|
+| `p2s7-door-notice-hd` | `p2s7-door-tease-hd` | Eyes down-left, lids a little lowered. Upload `edits/doortease-crop-470-520-620.png`; raw `edits/p2s7-door-notice-raw1.png` at 470,525 size 620 (mad 4.9); poly 610,690 700,630 860,625 945,680 945,760 880,790 760,795 745,828 640,830 605,780, blur 5. Changed box 595,616 to 953,842; rows from 840 down max diff 2. BUT the door-tease mouth sprites reach up over her lower (screen-left) eye (alpha up to 255 at about hd 700 to 735, 795 to 820), so the tease set would paint the old eye back: a NEW set `mouths/p2s7-door-notice/` = the tease mouths with their RGB replaced by door-notice pixels wherever the panel changed (same box 560 650 380, same mouth centre 200,190, same overlay 420, 485, 285); `check.png` clean |
+| `p2s7-mum-hand-hd` | `p2s7-mum-hd` | Her LEFT forearm rising beside the braid, hand on the door edge, bangles, lavender sleeve. Try 1 (`edits/p2s7-mum-hand-raw1.png`, crop 700,1000,740) drew the arm crossing her body and redrew the drape: not used. Upload `edits/mumhand-crop-700-1150-740.png`; raw `edits/p2s7-mum-hand-raw2.png` at 699,1153 size 741 (mad 5.9); poly 1068,1316 1191,1308 1198,1520 1134,1563 1134,1686 1076,1674 1060,1520, blur 5. Changed box 1052,1301 to 1204,1695; face box (580,750,380) diff 0, so the `mum` mouth set fits |
+| `p2s7-dooropen-braid-hd` | `p2s7-dooropen-hd` | Head silhouette with the braid down over the shoulder (no bun) in the lit gap. Try 1 (`edits/p2s7-dooropen-braid-raw1.png`, crop 760,560,680) cut the head off: not used. Upload `edits/dooropen-crop-800-330-640.png`; raw `edits/p2s7-dooropen-braid-raw2.png`; fit said 796,331 size 620 (mad 10.1) but the raw's gap sat 11 px right, so placed at **785**,331 size 620; poly 1182,430 1214,430 1214,880 1182,880 (the gap only), blur 2. Changed box 1178,426 to 1218,884 |
+| `p2s7-ots2-offer-hb-hd` | `p2s7-ots2-offer-hd` | Moved: inner brows up, eyes wide and shining, lips softly pressed (a trace of the smile stays). Upload `edits/offerface-crop-560-560-600.png`; raw `edits/p2s7-ots2-offer-hb-raw1.png` at 560,568 size 600 (mad 5.3); ellipse 680,750 to 1000,1065, blur 12 |
+| `p2s7-ots2-down-hd` | `p2s7-ots2-hd` | Eyes down on the card, tender small smile, inner brows a little up. Upload `edits/ots2face2-crop-560-560-600.png` (from the bright ots2); raw `edits/p2s7-ots2-down-raw1.png` at 559,568 size 603 (mad 6.6); ellipse 680,750 to 1000,1065, blur 12 |
+| `p2s7-ots2-recog-hd` | `p2s7-ots2-hd` | Eyes widened (looking down-forward), brows up, lips parted, no smile. Same upload; raw `edits/p2s7-ots2-recog-raw1.png` at 555,565 size 607 (mad 6.5); ellipse 680,750 to 1000,1065, blur 12 |
+
+NOT MADE (image limit): `p2s7-ots2-untie`, `p2s7-ots2-press`, `p2s7-ots2-press-up`, `p2s7-pov-thumb`, `p2s7-palm-close2`.
+Their uploads are ready: `edits/ots2full2-crop-440-600-1000.png` (untie and press, from the bright ots2),
+`edits/povthumb-crop-150-900-700-marked.png` (red dot at the boy point 571,1114), `edits/palmclose-crop-300-800-600.png`.
+
+Mouth set (`mouths/p2s7-ots2/`, check.png clean; the BRIGHT smiling shapes: closed smile, slightly open, open, a
+little more open):
+
+| Panel | Expression kept | Face box (hd) | Mouth centre (face px) | off | left, top, size (1080x1920) |
+|---|---|---|---|---|---|
+| `p2s7-ots2` | bright warm smile, smiling shining eyes, arched brows | 640 700 400 | 182, 268 | (builder: as the v2 sets) | 480, 525 - off, 300 |
+| `p2s7-door-notice` | the tease mouths with notice's eyes (derived, see above) | 560 650 380 | 200, 190 | 3.0 | 420, 485, 285 |
+
+```bash
+$py scripts/crop_grid.py $A/p2-gridQ.png <tmp> x x x p2s7-pov-open   # gridQ BR only
+for p in two-step two-give palm-close hide ots2 ots2-offer; do cp $A/edits/p2s7-$p-raw1.png $A/p2s7-$p.png; done
+cp $A/edits/p2s7-pov-front-raw2.png $A/p2s7-pov-front.png
+scripts/upscale_art.sh $A/p2s7-{two-step,two-give,palm-close,hide,ots2,ots2-offer,pov-front,pov-open}.png
+cp $A/p2s7-ots2-hd.png $A/edits/p2s7-ots2-orig-hd.png
+$py $A/edits/fitpaste.py paste $A/edits/p2s7-ots2-orig-hd.png $A/edits/p2s7-ots2-bright-raw1.png 560 560 600 $A/p2s7-ots2-hd.png 12 ellipse 680 750 1000 1060
+$py $A/edits/fitpaste.py paste $A/p2s7-door-tease-hd.png $A/edits/p2s7-door-notice-raw1.png 470 525 620 $A/p2s7-door-notice-hd.png 5 poly 610,690 700,630 860,625 945,680 945,760 880,790 760,795 745,828 640,830 605,780
+$py $A/edits/fitpaste.py paste $A/p2s7-mum-hd.png $A/edits/p2s7-mum-hand-raw2.png 699 1153 741 $A/p2s7-mum-hand-hd.png 5 poly 1068,1316 1191,1308 1198,1520 1134,1563 1134,1686 1076,1674 1060,1520
+$py $A/edits/fitpaste.py paste $A/p2s7-dooropen-hd.png $A/edits/p2s7-dooropen-braid-raw2.png 785 331 620 $A/p2s7-dooropen-braid-hd.png 2 poly 1182,430 1214,430 1214,880 1182,880
+$py $A/edits/fitpaste.py paste $A/p2s7-ots2-offer-hd.png $A/edits/p2s7-ots2-offer-hb-raw1.png 560 568 600 $A/p2s7-ots2-offer-hb-hd.png 12 ellipse 680 750 1000 1065
+$py $A/edits/fitpaste.py paste $A/p2s7-ots2-hd.png $A/edits/p2s7-ots2-down-raw1.png 559 568 603 $A/p2s7-ots2-down-hd.png 12 ellipse 680 750 1000 1065
+$py $A/edits/fitpaste.py paste $A/p2s7-ots2-hd.png $A/edits/p2s7-ots2-recog-raw1.png 555 565 607 $A/p2s7-ots2-recog-hd.png 12 ellipse 680 750 1000 1065
+$py scripts/align_mouths.py crop $A/p2s7-ots2-hd.png 640 700 400 $A/mouths/p2s7-ots2
+$py scripts/align_mouths.py cut  $A/mouths/p2s7-ots2 $A/mouths/p2s7-ots2/grid.png 182 268
+# door-notice mouths: tease mouths, RGB replaced by door-notice pixels where |notice - tease| > 0 (weight min(1, diff/12))
+```
+Contact sheet: `video-p2/s7/snap/v3-art-sheet.jpg`; face and hand crops: `video-p2/s7/snap/v3-art-faces.jpg`.
+
+### S7 v3 framing fix by CROP (me, 2026-10-06, after checking the art at full size)
+The `ots2` family (ots2, ots2-down, ots2-offer, ots2-offer-hb, ots2-recog, and the edits still to make on them) was
+drawn with her full body a few metres beyond his shoulder: the exact v2 "far apart" break. Fix without new images: the
+builder crops every ots2-family panel to the SAME box, x 160, y 470, width 900 to 960, 9:16 (her head to hips, card at
+her chest, his hair, ear and headphone cup at the left edge), then pushes as planned. `two-step`: crop x 240, y 620,
+width 960, 9:16 (both head to feet, gap closing, closer than `him`). Test: `video-p2/s7/snap/v3-croptest.jpg`.
+Mouth boxes for `ots2` must be offset by the crop (the builder applies the crop after the flap composite, or shifts the box).
+Builder (v3 build, 2026-10-06): width **920** used (box 160,470 920x1636; two-step 240,620 960x1707), each crop resized to
+1440x2560 by `video-p2/s7/make_art.py` (boxes in `make_s7.py` CROP); the ots2 mouth box is shifted by the crop in
+`make_s7.py`. `mouths/p2s7-door-notice/box.json` written (same box and centre as door-tease). pov-open left page used for
+the inside words: 140,584 704,650 704,1496 92,1450 (cap 47 frame px at scale 1.0).
+
+### S7 v3, the last five edits (2026-10-06, after the plan upgrade)
+
+Chats: https://chatgpt.com/c/6ac517a7-d34c-83e8-8be6-e9dbb429cd44 (pov-thumb tries 1 and 2, the untie and press HANDS,
+two face tries that redrew the head tilt and were not used) and https://chatgpt.com/c/6ac50a67-e044-83ec-9c73-d798fee78f47
+(the earlier edits chat, where "image A" is the bright ots2 face: the untie/press/press-up faces, pov-thumb try 3,
+palm-close2). The ots2 edits are split into a HANDS-AND-CARD paste and a FACE paste, both on the uncropped bright
+`p2s7-ots2-hd`; every changed pixel lies inside the coordinator's crop box (x 160 to 1080, y 470 to 2106).
+
+| File | Base | Upload / raw / placement / mask |
+|---|---|---|
+| `p2s7-pov-thumb-hd` | `p2s7-pov-front-hd` | Her LEFT thumb lifted off the border onto the blank face. Try 1 (`edits/p2s7-pov-thumb-raw1.png`, crop 150,900,700) drew the whole hand bigger: not used. Upload `edits/povthumb-crop-0-880-1120-marked.png` (red dot at the boy point 571,1114); try 2 `edits/p2s7-pov-thumb-raw2.png` used (try 3 `-raw3` drew the thumb on the border edge, not used). Placed at **-9**,863 size 1145 (fit said 0,863; the raw's card border sat 9 px right); poly 0,1130 286,1121 630,1130 658,1197 630,1321 572,1378 477,1436 410,2008 0,2008, blur 5. The raw also redrew her wrist and bangles about 120 px higher, so rows 1998 to 2162 left of x 250 are rebuilt by `edits/forearmfix.py` (vertical interpolation of skin, outline and background between the raw forearm above and the base forearm below). Changed box 0,1111 to 657,2162. Thumb tip at about **592,1166**, nail centre about 560,1180: about 50 px BELOW the computed boy point 571,1114 (the thumb lands on the boy's chin/neck rather than his face; the builder checks it on the composite). A faint shading step on the forearm at y about 2000 (soft, lower left) |
+| `p2s7-ots2-untie-hd` | `p2s7-ots2-hd` (bright) | Hands: upload `edits/ots2hands-crop-500-1080-640.png`; raw `edits/p2s7-ots2-untie-hands-raw1.png` at 500,1080 size 639 (mad 21: the raw redrew the dupatta folds slightly; the polygon keeps to hands, card and ribbon) poly 532,1208 692,1192 980,1213 1039,1347 1039,1533 969,1549 729,1555 719,1693 644,1693 633,1555 564,1539 527,1432, blur 6 (kept as `edits/p2s7-ots2-untie-handsonly-hd.png`). Her right fingers pull the ribbon end, bow undone, one long end hanging past the card; left hand on the card's right edge. Face: raw `edits/p2s7-ots2-untie-face-raw3.png` at 557,562 size 612 (mad 7.0), ellipse 680,750 to 1000,1065, blur 12: eyes down, lips parted, inner brows up, no smile. Face tries 1 and 2 (`-raw1`, `-raw2`) redrew the head upright: not used. Changed box 514,734 to 1052,1704 |
+| `p2s7-ots2-press-hd` | `p2s7-ots2-hd` (bright) | Hands: same upload; raw `edits/p2s7-ots2-press-hands-raw1.png` at 502,1090 size 634 (mad 20) poly 617,1181 959,1171 1017,1293 1028,1533 948,1555 873,1565 868,1699 697,1699 708,1555 623,1555 591,1432 596,1293, blur 6 (kept as `edits/p2s7-ots2-press-handsonly-hd.png`): card closed, pressed flat to her upper chest under both spread hands, ribbon untied hanging down her front. Face: raw `edits/p2s7-ots2-press-face-raw3.png` (a second pass on `-raw2` that flattened the mouth) at 555,563 size 606 (mad 8.8), ellipse 680,750 to 1000,1065, blur 12: lids low, inner brows up, lips pressed flat with the corners down, chin tight, no smile, no tears. Face try 1 (`-raw1`, upright head) not used. Changed box 578,734 to 1038,1712 |
+| `p2s7-ots2-press-up-hd` | `p2s7-ots2-press-hd` | Eyes lift to him, lids still heavy, lips still pressed. Raw `edits/p2s7-ots2-press-up-raw1.png` (an edit of the press face raw3) at 557,562 size 612 (mad 7.7); ellipse 665,760 to 1005,950 (eyes and brows only), blur 8. Changed box 664,751 to 1019,962 |
+| `p2s7-palm-close-hd` (REPLACED, hand fix) | `edits/p2s7-palm-close-grid-hd.png` (the old single) | Her palm now flat on his cheek, thumb toward his cheekbone, fingers back toward his ear, nothing near his mouth. Upload `edits/palmclose-crop-300-800-600.png`; raw `edits/p2s7-palm-close2-raw2.png` at 296,801 size 605 (mad 7.5); poly 402,977 538,967 614,1003 629,1068 598,1134 573,1194 629,1245 674,1275 679,1366 598,1371 518,1285 483,1235 457,1184 417,1104, blur 6 (his face, her hand and forearm). Try `-raw1` (crop 300,800,600) drifted the whole arm and head: not used |
+| `p2s7-palm-close2-hd` | `p2s7-palm-close-hd` (the replaced one) | Thumb one stroke up onto his cheekbone. Upload `edits/palmclose-v2-crop-300-800-600.png`; raw `edits/p2s7-palm-close2-raw3.png` at 297,802 size 604 (mad 7.7); poly 403,978 539,968 614,1003 629,1069 599,1134 580,1150 520,1158 465,1145 418,1104, blur 5 (above the bangles: a lower edge doubled them). Changed box 398,966 to 633,1166. His shy smile is NOT visible: her palm covers his mouth in this profile (the cheek blush also fades a little) |
+
+Contact sheet of these: `video-p2/s7/snap/v3-art-sheet-5.jpg` (ots2 items shown in the crop box); full-size crops
+`video-p2/s7/snap/v3-art-faces-5.jpg`.
+Builder (v4 build): the card-front drawing on pov-front AND pov-thumb slides **30 hd px down** inside the blank face
+(`make_art.py` CARD_DY; the drawn blank paper shows as top margin, the grass slips under the gift strip), so the boy's
+face lands at 571,1144 and the edit's thumb (tip about 592,1166) rests on his mouth and cheek, eyes visible. pov-thumb =
+that composite with the edit's whole changed hand laid on top (diff over 20 in the changed box, biggest piece; over the
+card face no dilation, 1 px feather).
+
+### S3 face fixes (2026-10-07, Sourabh flagged: he read HAPPY, he is guilty and in a hurry)
+
+Chat: https://chatgpt.com/c/6ac5473a-1a08-83ec-993f-a76a879702e5 (the S7 card-rework edits chat). Originals kept as
+`edits/p2s3-see-alm-orig-hd.png`, `edits/p2s3-hurry-orig-hd.png`. Face only, first tries; no smile, brows up and
+together, eyes a little wide and urgent; headphones on the neck unchanged. Diff: changed boxes below, rest identical.
+
+| File | Upload / raw / placement / mask |
+|---|---|
+| `p2s3-see-alm-hd` | `edits/cr-seealm-crop-490-560-420.png`; raw `edits/cr-p2s3-see-alm-raw1.png` at 490,566 size 420 (mad 5.1); ellipse 655,715 to 805,905, blur 6; changed box 645,709 to 803,909. Lips pressed, a worried flicker of hope |
+| `p2s3-hurry-hd` | `edits/cr-hurry-crop-490-660-420.png`; raw `edits/cr-p2s3-hurry-raw1.png` at 489,666 size 422 (mad 4.7); ellipse 675,805 to 815,970, blur 6; changed box 670,804 to 814,977. Lips slightly parted |
+
+Sheet: `video-p2/s3/snap/cr-art-sheet.jpg` (old and new side by side).
+
+## Card rework (2026-10-06 night to 10-07; CARD-ASSETS.md, S4 v5, S5 v2, S7 v4)
+
+### Shared card assets (code: `video-p2/card/make_card.py`, out `media/art/card/`, LETTER=1)
+
+```bash
+LETTER=1 .venv-parler/bin/python projects/everyday-ai-mummy-birthday-2-hi/video-p2/card/make_card.py old    # card-old*, hand-mask
+LETTER=1 .venv-parler/bin/python projects/everyday-ai-mummy-birthday-2-hi/video-p2/card/make_card.py print  # print-front, print-back
+LETTER=1 .venv-parler/bin/python projects/everyday-ai-mummy-birthday-2-hi/video-p2/card/make_card.py new    # card-new*, parts (needs card-new-raw.png + .box)
+```
+
+- The card in `beta-class2-photo.png` is BENT (its top edge curves from slope 0.2 at the left to flat at the right), so
+  the rectification is a Coons patch over the measured outline, not a homography. Corners (hd photo px): TL 264,1086,
+  TR 1349,1207, BR 1256,2221, BL 87,2085 (the plan's BR/BL were estimates); top and bottom edge points are in the script.
+  Inset 6 px inside the outline. Measured aspect about 1.12; output is the plan's 1380 x 1200 (1.15), a 3 percent stretch.
+- `card-old-blank.png` (from beta-class2, no words) and `card-old.png` (the SAME warp of P1 `s6-photo.png`: P1's crayon
+  "Happy Birthday Mummy" pixel for pixel). The boy's two hands (left and right edge strips) are repainted: mask = skin or
+  dark in the outer 170 px strips, largest edge blobs, dilated 24 px (`card/hand-mask.png`); fill = a 2nd-order fit of the
+  nearby paper plus synthesized grain at the card's own grain level. Checked with boosted contrast: no hand ghost.
+- `card-old-aged.png` (RGBA): yellowed toward the edges, 22 px rounded corners, one soft crease lower left.
+- `print-front.png` 1600 x 2400 (2:3 outer), 64 px white border, picture = s6-photo crop y 140 to 2362, saturation
+  -15 percent, warm tint, faint sheen. `print-back.png` same size: off-white paper, yellowed edge, "Mera Sourabh, Class 2." /
+  "Pehla card." Gaegu 700, ball-pen blue #23367A at 92 percent multiply, 2 degree tilt, per-letter jitter (seeds 31, 32).
+- `card-new.png`: the ONE asset edit (edits chat https://chatgpt.com/c/6ac53997-1bfc-83e8-99d3-c27af4e24110), upload
+  `card-old-blank.png` (unlettered, so the art stays blank and the words stay a code toggle). Try 1 (`card/cr-card-new-raw1.png`)
+  moved the sun up into the lettering band (about 5 percent off). Try 2 (`card/cr-card-new-raw2.png` = `card-new-raw.png`,
+  box 0 0 1344 1170) asked for traced positions and an empty band: every element within about 2 percent of the old card,
+  smooth felt-tip lines, cream page, the pencil band line kept. Levels matched to the old paper (`card-new-nolet.png`),
+  then the words in his sketch-pen hand (`marker_letters`: same layout and tilt as the old card's letters, more jitter,
+  solid red #D6222C). Gate: overlay at 50 percent `card-old` vs `card-new` (checked: a visible copy, marker not crayon).
+- Part layers for the S5 montage (RGBA, 1380 x 1200, ink only, soft 1.5 px edge): `card-new-sun` (sun + the words band),
+  `-heart`, `-boy` (boy + left grass, split at x 712: the held hands are one ink blob), `-mummy`. The faint pencil guide
+  lines are left out of every part. Two tiny grey pencil dashes beside the boy remain in `-boy` (a few px).
+
+### Chats (fresh per batch, Sourabh's Chrome)
+- Grid R (3 tries): https://chatgpt.com/c/6ac53bd5-0fb8-83e8-a97e-dc47053b689b . Uploads `mummy-beta-sheet.png`,
+  `beta-class2-photo.png`, `mummy-saree-sheet.png`, the plan wrapper verbatim.
+- Grid S: https://chatgpt.com/c/6ac53d80-8b74-83ec-9c5a-e35bf575ee7c . Uploads `edits/ref-hall-up-900.png`,
+  `edits/ref-insphoto-941.png` (941 px p2s4-ins-photo), `edits/ref-cut-941.png` (941 px p2s5-cut).
+- S4/S5 edits: https://chatgpt.com/c/6ac53e39-0414-83ee-83d7-826e142222e8
+- Grid U, U2 and the palm single: https://chatgpt.com/c/6ac5458e-c6d4-83ee-afb7-5b0f9a41e2ab . Uploads
+  `mummy-beta-sheet.png`, `edits/ref-hall-up-900.png`, `edits/ref-ots2-941.png`, `edits/ref-him-941.png`,
+  `edits/ref-twostep-941.png`, `edits/ref-class2-photo-941.png`; plan wrapper with the card and shawl sentences.
+- S7 edits (and the two S3 faces): https://chatgpt.com/c/6ac5473a-1a08-83ec-993f-a76a879702e5
+
+### Grid slots
+
+| Slot | Panel | hd | Notes |
+|---|---|---|---|
+| R TL, TR, BL | (not kept) | | people 65 to 100 percent of the height, the card face toward us |
+| R BR | `mummy-young-sheet` | 1440x2784 | young Mummy full body, pink saree, low bun, bindi, sindoor, mangalsutra, bangles. Copied to `brand/characters/mummy-young-sheet.png` (+ README line). Likeness to `p2s7-door`: same bindi, brows, eyes; rounder and fuller face (asked "fuller cheeks"), reads younger but only moderately like the same woman |
+| R2 TL | `p2s4-fb-hold` | 1440x2565 | both head to feet, about 45 percent tall, card edge-on toward her, she crouches with the camera at her eye (her eyes closed as she aims) |
+| R2 TR, BL, BR | (not kept) | | she stood upright at 65 percent |
+| R3 TL | `p2s4-fb-take` | 1440x2565 | she kneels at his height, holds the card (back to us), moved smile, camera on her wrist strap; he grins, hands behind his back; about 53 percent |
+| R3 TR | spare `p2s4-fb-take-up` | 1440x2565 | the same, her eyes lifted to him |
+| R3 BL | spare `p2s4-fb-hug-close` | 1440x2572 | the hug a step closer, 68 percent (over half) |
+| R3 BR | `p2s4-fb-hug` | 1440x2572 | the hug at the take's distance, about 53 percent: card flat to her chest (back out), eyes closed, warm smile, hand in his curls, camera hanging. No tears |
+| S TL | `p2s4-print` | 1440x2569 | blank grey print with a white border in his two hands, the box below. The print is about 55 percent of the width (asked 80) and about 0.73 wide-to-tall (2:3 is 0.67) |
+| S TR | `p2s4-print-back` | 1440x2563 | blank back, thumbs on the lower corners, 0.67 |
+| S BL | grid copy kept as `edits/p2s5-copy-grid-hd.png` | 1440x2572 | the cream card lies on the open wedding card (its red-gold border round it); the pen tip was at the upper RIGHT and a small orange mark sat on the card: fixed by the copy edit below |
+| S BR | `p2s5-side` | 1440x2566 | two blank cards side by side (white left, cream right), pens, scissors, cut pieces. Cards read about 1.37 wide-to-tall (looking down: perspective) |
+| U TR | `p2s7-pov-card` | 1440x2566 | blank landscape front, her thumbs on the side edges, his slides beyond, the dupatta at the bottom. Card quad (hd, TL TR BR BL): **160,1112 1267,1054 1284,1760 178,1806** |
+| U TL, BL, BR | (not kept) | | pov-him and pov-grin filled 80 percent; the palm put her hand over his near cheek and turned his face away |
+| U2 TL | `p2s7-pov-him` | 1440x2563 | her doorway view down the hall, him head to feet (about 70 percent tall, full body, hall all round), blank card at his chest. Face: shining eyes, a small closed smile more than "ashamed" |
+| U2 TR | `p2s7-pov-grin` | 1440x2563 | the SAME camera, his head and card in the same place (checked side by side), the shy toothy grin; her two hands reach in at the bottom edge but do not touch the card |
+| U2 BL, BR | (not kept) | | the palm again on his near cheek |
+| single | `p2s7-palm-v4` | 1440x2559 | raw `edits/cr-p2s7-palm-v4-raw1.png`. Him LEFT turned toward us, eyes low, ashamed, face visible; her right hand at his FAR temple and cheek; landscape red-gold card at her chest; both head to feet, about 75 percent tall (the hall all round) |
+
+### Single edits (Version B: square crop, edit, `fitpaste.py` back, feathered; outside the mask identical to the base)
+
+| File | Base | Upload / raw / placement / mask / notes |
+|---|---|---|
+| `p2s4-ins-photo-noslip-hd` | `p2s4-ins-photo-hd` | `edits/cr-insphoto-crop-270-850-1000.png`; raw `edits/cr-p2s4-noslip-raw1.png` at 270,850 size 1000 (mad 6.0); poly 420,1140 1160,1140 1160,1400 420,1400, blur 8; changed 401,1120 to 1179,1419. Slip gone, sleeve continues |
+| `p2s5-hpon-hd` | `p2s5-whisper-hd` | `edits/cr-whisper-crop-100-560-1300.png`; raw `edits/cr-p2s5-hpon-raw1.png` at 96,572 size 1304 (mad 13.5); poly 170,600 1280,600 1280,1830 170,1830, blur 10. Both hands at the cups, cups already over the ears (pressing them on, not mid-lift), phone face down in his lap, eyes down. The mask is the whole figure box, so bits of the bed, desk and rug inside it are the raw's redraw (changed 145,575 to 1305,1855) |
+| `p2s5-cut-land-hd` | `p2s5-cut-hd` | CODE (`edits/cutland.py`): both ChatGPT tries (`edits/cr-p2s5-cut-land-raw1.png`, `-raw2.png`, upload `edits/cr-cut-crop-300-900-1000.png`) drew two stacked rectangles and moved the hands (fit mad 24), not used. The portrait outline and its tone are replaced by a fitted page colour; one landscape rectangle TL 436,1062, TR 846,968, BR 900,1300, BL 478,1388 is drawn under the blade. A faint lighter tone of the old piece is still visible near its old top-left edge |
+| `p2s5-copy-hd`, `p2s5-copy-b-hd` | grid S BL (`edits/p2s5-copy-grid-hd.png`) | BUILT AS A PAIR by `edits/copypair.py`. The first versions (crop 0,800: `-yel-raw1`, `-b-raw1..3`) cut his hand flat at the crop top and left the old yellow hand in copy-b: replaced. New upload `edits/cr-copy-crop-0-560-1440.png` (reaches above the pens); raws `edits/cr-p2s5-copy-yel-raw2.png` (yellow tip at the cream card's upper LEFT) and `edits/cr-p2s5-copy-b-raw4.png` (yellow hand gone, PINK tip at the cream card's lower right; his left hand at the lower edge as before). Both raws line up with each other (mad 6.3) but not with the grid panel (mad 43: the rug was repainted), so copy = the whole yel-raw2 square laid on the grid panel (30 px feather at y 560 and 2000) and copy-b = copy with only the right-hand region (poly 700,0 1440,0 1440,950 1180,950 1000,700 700,430 in square px) from raw4: a hard swap changes only the hands. Seam: the pen caps above the pile double slightly at y 560 to 590 (rug area, top of the frame); the cream card is a little larger than in the grid panel (both copy panels agree) |
+| `p2s7-door-v4-hd` | `p2s7-door-hd` | uploads `edits/cr-door-crop-200-860-1240.png` + `edits/cr-ots2ref-crop-160-470-920.png`; raw `edits/cr-p2s7-door-v4-raw1.png` at 199,860 size 1241 (mad 4.7); poly 560,920 910,900 910,1300 990,1310 1000,1960 560,1980 540,1400, blur 8; changed 524,884 to 1011,1997. Shawl round both shoulders, both ends down her front; face and the hand on the door outside the mask |
+| `p2s7-mum-hand-v4-hd` | `p2s7-mum-hand-hd` | try 1 (with door-v4 as reference) moved her a quarter of the frame (mad 39), not used. Try 2 `edits/cr-p2s7-mum-hand-v4-raw2.png` from `edits/cr-mumhand-crop-300-700-1140.png` at 302,712 size 1133 (mad 13.9); poly 560,1200 1420,1200 1420,1840 560,1840, blur 8 (below the face box, so the `mum` mouth set fits). Her left hand on the door frame edge at chest height, other hand down. The door LEAF itself is not drawn (frame edge only) |
+| `p2s7-two-step-v4-hd` | `p2s7-two-step-hd` | `edits/cr-twostep-crop-100-800-1200.png`; raw `edits/cr-p2s7-two-step-v4-raw1.png` at 99,803 size 1202 (mad 11.8); poly 360,1130 780,1130 780,2050 360,2050, blur 8. Card at his chest, red-gold back nearly edge-on, back heel lifting; he looks down at the card |
+| `p2s7-ots2-offer-v4-hd` | `p2s7-ots2-offer-hd` | `edits/cr-offer-crop-300-1100-1000.png`; raw `edits/cr-p2s7-ots2-offer-v4-raw1.png` at 298,1101 size 1003 (mad 8.3); poly 455,1470 920,1470 920,2100 455,2100, blur 6. His hands and card gone. A sliver of his old forearm stays at about y 2140, below the ots2 crop box (ends 2106) |
+| `p2s7-ots2-take-hd` | `p2s7-ots2-offer-v4-hd` | try 1 (`edits/cr-offerv4-crop-250-650-1190.png`, raw `-take-raw1`) cut his forearm flat at the crop bottom (y 1844) and left her old side hand below it: replaced. Try 2: upload `edits/cr-offerv4-crop-0-700-1440.png`; raw `edits/cr-p2s7-ots2-take-raw2.png` at 0,702 size 1440 (mad 11.5); poly 380,1250 1300,1250 1300,2140 300,2140 300,1700 + ellipse 680,750 to 1000,1065, blur 8; changed 285,734 to 1320,2139. Four hands on the landscape card, his forearms from his own shoulder, her warm closed smile |
+| `p2s7-ots2-v4-hd` | `p2s7-ots2-hd` | `edits/cr-ots2hands-crop-360-900-900.png`; raw `edits/cr-p2s7-ots2-v4-raw1.png` at 358,902 size 903 (mad 6.3); poly 600,1180 1030,1180 1030,1600 600,1600, blur 6; face box untouched |
+| `p2s7-ots2-recog-soft-hd` | `p2s7-ots2-v4-hd` | `edits/cr-ots2face-crop-560-560-600.png` (the face is the same on ots2 and ots2-v4); try 1 redrew the head tilt (mad 24), not used; try 2 `edits/cr-p2s7-ots2-recog-soft-raw2.png` at 565,565 size 627 (mad 18.3); ellipse 680,750 to 1000,1065, blur 12. No smile, brows up, lips parted, eyes down-left. Check the ellipse edge at the hairline on screen |
+| `p2s7-ots2-press-v4-hd` | `p2s7-ots2-press-hd` | `edits/cr-press-crop-400-950-1000.png`; raw `edits/cr-p2s7-ots2-press-v4-raw1.png` at 398,953 size 973 (mad 6.9); poly 600,1110 1070,1110 1070,1900 600,1900, blur 6. Landscape card flat to her chest, no ribbon; face above the mask (the `press-up` eyes re-lay as before) |
+| `p2s7-hide-v4-hd` | `p2s7-hide-hd` | `edits/cr-hide-crop-0-600-1100.png`; raw `edits/cr-p2s7-hide-v4-raw1.png` at 0,608 size 1100 (mad 5.4); poly 0,620 540,620 540,1690 0,1690, blur 8. One red-gold corner at his hip, fingers over it. The rug is gone only inside the crop: the rug strip BELOW y 1690 at the left edge is still there (crop it in the build or one more edit) |
+| `p2s7-pov-thumb-hd` | `p2s7-pov-card-hd` | the composite first: `card-new.png` warped into the quad above (`edits/p2s7-pov-card-composite-marked.png`, the drawn boy's face at **552,1529**, red dot); upload `edits/cr-povthumb-crop-0-800-1440-marked.png`; raw `edits/cr-p2s7-pov-thumb-raw1.png` at 0,801 size 1440 (mad 11.0); pasted onto the BLANK pov-card by poly 0,1380 100,1405 160,1392 168,1400 290,1400 290,1530 380,1528 500,1513 556,1514 576,1540 562,1580 470,1602 342,1652 330,1720 350,1780 300,1900 300,2240 0,2240, blur 3, then specks of the raw's drawing round the tip cleared. Thumb tip at about 560,1540 (on the boy's face when the card is composited). Inside the quad the pasted area has the raw's slightly lighter paper (covered by the composite); a few px of drawing specks may remain above the tip: lay only the skin |
+| `p2s7-palm-v4b-hd` | `p2s7-palm-v4-hd` | `edits/cr-palmv4-crop-200-450-800.png`; raw `edits/cr-p2s7-palm-v4b-raw1.png` at 199,451 size 801 (mad 7.8); poly 330,600 620,560 700,640 700,900 600,930 380,920 320,780, blur 6. Her hand slid down on his cheek (it is on his NEAR side here), his small shy smile, eyes still low |
+| `p2s7-palm-v4c-hd` | `p2s7-palm-v4b-hd` | `edits/cr-palmv4b-crop-150-450-1000.png`; raw `edits/cr-p2s7-palm-v4c-raw1.png` at 150,448 size 1000 (mad 24: her face was redrawn, kept out of the mask); poly 420,640 780,640 1140,860 1140,1300 420,1300 (wide enough to remove v4b's card at her chest) + ellipse 330,620 to 600,900, blur 8. Four hands on the card between them, his eyes up to her. A soft seam crosses her braid at about y 1300 |
+
+NOT MADE: the `pov-him` mouth grid (DECIDED fallback: the whole "Happy birthday... Mummy" line plays on her face; pov-him
+holds his breath only, no flap).
+
+Sheets: `video-p2/s4/snap/cr-art-sheet.jpg`, `video-p2/s5/snap/cr-art-sheet.jpg`, `video-p2/s7/snap/cr-art-sheet.jpg`; 1:1 hand crops `video-p2/s5/snap/cr-art-hands.jpg` (S4 and S5 hands), `video-p2/s7/snap/cr-art-hands.jpg`.
+
+Lesson for the art chat: ChatGPT does NOT keep the framing when hands move inside a crop that cuts the hand (copy-b zoomed twice, take cut the arm): crop so the whole hand and arm fit inside the square, and pair edits that must swap (make both from the same crop, then lay one region of the second on the first).
+
+```bash
+A=projects/everyday-ai-mummy-birthday-2-hi/media/art; py=.venv-parler/bin/python
+$py scripts/crop_grid.py $A/p2-gridR.png <tmp> x x x mummy-young-sheet
+$py scripts/crop_grid.py $A/p2-gridR2.png <tmp> p2s4-fb-hold x x x
+$py scripts/crop_grid.py $A/p2-gridR3.png <tmp> p2s4-fb-take p2s4-fb-take-up p2s4-fb-hug-close p2s4-fb-hug
+$py scripts/crop_grid.py $A/p2-gridS.png <tmp> p2s4-print p2s4-print-back p2s5-copy p2s5-side
+$py scripts/crop_grid.py $A/p2-gridU.png <tmp> x p2s7-pov-card x x
+$py scripts/crop_grid.py $A/p2-gridU2.png <tmp> p2s7-pov-him p2s7-pov-grin x x
+cp $A/edits/cr-p2s7-palm-v4-raw1.png $A/p2s7-palm-v4.png   # then scripts/upscale_art.sh on each
+# edits: fitpaste.py paste <base> <raw> <px> <py> <size> <out> <blur> <masks> with the numbers in the table
+$py $A/edits/cutland.py        # p2s5-cut-land
+```
+
+## S9: the song (2026-10-07, STORYBOARD v2 art list)
+
+Uploads with each grid: `brand/characters/mummy-beta-sheet.png`, `edits/ref-hall-up-900.png`, 941 px copies
+`edits/s9ref-ots2v4-941.png`, `edits/s9ref-povgrin-941.png`, `edits/s9ref-twostepv4-941.png`, `edits/s9ref-doorv4-941.png`,
+and (grid V only) `edits/s9ref-cover-941.png` (P1 s7b-cover-closed). Wrapper = the S7 v4 wrapper plus the S9 sentence.
+Generated in parallel in up to three ChatGPT tabs (no rate limit hit).
+
+Chats:
+- Grid V + singles `mic`, `panic`: https://chatgpt.com/c/6ac56d48-2b50-83ec-ad19-dfc051c315e8
+- Grid W + singles `kneel`, `pull` (2 tries), `low` (2 tries), `ears`: https://chatgpt.com/c/6ac56ede-9c4c-83ec-b2bf-3fca0e88d740
+- Edits A (ots2-well, ots2-up, panic-look, mic-ahem, spoon-up, sing-strain, sing-caught, pull-b, low-brow try 2): https://chatgpt.com/c/6ac57041-c94c-83ee-b06c-9b945c303f5a
+- Edits B (low-glance, low-twitch, low-brow try 1, low-break): https://chatgpt.com/c/6ac57374-a4b8-83e8-8232-d49038db6334
+- Mouth grids: sing https://chatgpt.com/c/6ac575b9-a20c-83ec-b0be-435175550bdb , kneel https://chatgpt.com/c/6ac57751-bed4-83e8-88d9-5f7929c258e2 , ears https://chatgpt.com/c/6ac577ec-2130-83e8-8c83-9ae58a89f0cc
+
+### Panels
+
+| Source | Panel | hd | Notes |
+|---|---|---|---|
+| V TR | `p2s9-spoon` (INSERT) | 1440x2364 | his RIGHT hand in from the left closes on the spoon on the plate rim, handle left, closed dome; the top reads as plain wood |
+| V BR | `p2s9-sing` (TALK) | 1440x2781 | her view down at him on his RIGHT knee, face up, eyes shut, mouth open; spoon in his right hand (screen left) bowl under the chin, left palm on heart; headphones on the neck; lavender hem and dupatta at the bottom edge; figure about 40 percent tall. Bottom row of grid V is taller than 9:16: crop in the build |
+| V TL, BL | (not kept) | | panic and mic at 70 to 80 percent: redrawn as singles |
+| single | `p2s9-mic` | 1440x2561 | `edits/p2s9-mic-raw1.png`. The S7 hall camera, him head to slides about 30 percent tall, eyes shut, chin up, spoon right hand under the chin, left palm on heart. Smaller than `pov-grin`: **builder crop 83,113 1203x2139 (scale 1.197) matches pov-grin's body within a few percent** (checked by overlay) |
+| single | `p2s9-panic` | 1440x2559 | `edits/p2s9-panic-raw1.png`: SAME camera and background as `mic` (overlay identical), hands empty at his sides, small panic face. Use the same crop box as `mic` |
+| W (all four) | (not kept) | | `edits/p2-gridW-try1.png` = `p2-gridW.png`. TL had the spoon in his LEFT hand; TR/BL drew her about 85 percent tall and did not match each other; BR card in her left hand |
+| single | `p2s9-kneel` (TALK) | 1440x2559 | `edits/p2s9-kneel-raw1.png`. Side two-shot as two-step: him LEFT on his right knee, chest toward us, spoon in his RIGHT hand (screen left) bowl under the chin, left palm on heart, eyes shut, mouth open (reads joyful more than agony); her RIGHT about 50 percent tall, confused, card in her right hand, braid screen right; no spoon on the plate. His face is small (about 150 hd px wide) |
+| single | `p2s9-pull` | 1440x2559 | `edits/p2s9-pull-raw1.png` (try 1 of 2; try 2 `-raw2` drew the card arm crossing her body, not used). Same camera as `kneel` (overlay matches). Both laughing, she pinches his near ear; spoon lowered in his right hand. **Card in her LEFT hand, pinch with her RIGHT** (both tries mirrored the plan) |
+| single | `p2s9-low` | 1440x2561 | `edits/p2s9-low-raw2.png` (try 2). Low camera behind his kneeling head (lower left), she ON the threshold, head to below the knees about 75 percent tall (try 1 `-raw1` = full body 50 percent but face about 60 px and off the threshold, kept as the framing alternative, no edits on it). Card in her right hand at the waist (screen left), braid screen right, plate right. Face worried-confused |
+| single | `p2s9-ears` (TALK) | 1440x2561 | `edits/p2s9-ears-raw1.png`: same camera and background as `low` (her head about 3 percent right). Card flat on her RIGHT ear (screen left), bare LEFT palm on her left ear, laughing, no tears, bangles |
+
+### Single edits (Version B: square crop, edit, `fitpaste.py` back, feathered; outside the mask identical to the base)
+
+| File | Base | Upload / raw / placement / mask / changed box |
+|---|---|---|
+| `p2s9-ots2-well-hd` | `p2s7-ots2-v4-hd` | `edits/cr-ots2face-crop-560-560-600.png`; raw `edits/p2s9-ots2-well-raw1.png` at 560,560 size 600 (mad 3.1); ellipse 680,750 to 1000,1065, blur 12; changed 668,734 to 1019,1076. Eyes down, welling, inner brows up, lips pressed, chin tight, no drops |
+| `p2s9-ots2-up-hd` | `p2s7-ots2-v4-hd` | `edits/s9-ots2up-crop-390-650-1050.png`; raw `edits/p2s9-ots2-up-raw1.png` at 388,658 size 1052 (mad 12.3: head redrawn upright); pasted by `edits/s9_upfix.py` (poly over head, both arms and card, blur 14, plus a 95 px vertical ramp at the bottom); changed 485,669 to 1285,1704 (inside the ots2 crop box except x over 1080 at the dupatta edge). Looks up puzzled, left fingertip at the outer corner of her left eye (screen right), right hand alone holds the card. A soft blend of two dupatta borders at about y 1640 to 1700, x 1060 |
+| `p2s9-panic-look-hd` | `p2s9-panic-hd` | `edits/s9-panic-crop-450-500-520.png`; raw `edits/p2s9-panic-look-raw1.png` at 450,501 size 520 (mad 2.9); ellipse 605,725 to 805,855, blur 8; changed 607,721 to 816,866. **Eyes dart to screen RIGHT** (the plan said left): the domed plate is drawn at screen right in every POV panel (pov-grin, panic, mic), so his look lands on the visible plate. A left-look needs one more edit |
+| `p2s9-mic-ahem-hd` | `p2s9-mic-hd` | `edits/s9-mic-crop-400-460-580.png`; raw `edits/p2s9-mic-ahem-raw1.png` at 395,466 size 604 (mad 7.6); ellipse 585,615 to 845,900, blur 8; changed 570,601 to 843,917. Cheeks puffed, lips pressed, chin tucked, eyes shut; spoon unchanged |
+| `p2s9-spoon-up-hd` | `p2s9-spoon-hd` | `edits/s9-spoon-crop-0-400-1440.png`; raw `edits/p2s9-spoon-up-raw1.png` at 0,390 size 1440 (mad 24 from the moved hand); poly 0,1050 700,1080 1200,1300 1220,1740 0,1760 + poly 30,392 1000,392 1000,720 30,720, blur 10; changed 2,392 to 1236,1770. Spoon lifted to the top left in his hand, rim empty |
+| `p2s9-sing-strain-hd` | `p2s9-sing-hd` | `edits/s9-sing-crop-200-200-1200.png`; raw `edits/p2s9-sing-strain-raw1.png` at 199,206 size 1202 (mad 9.2); ellipse 470,330 to 910,830 + poly 520,680 810,680 810,1230 520,1230, blur 10; changed 460,311 to 927,1250. Eyes squeezed, teeth bared, brows knotted, fist clenched; spoon a little higher, still under the chin |
+| `p2s9-sing-caught-hd` | `p2s9-sing-hd` | same upload; raw `edits/p2s9-sing-caught-raw1.png` at 198,208 size 1203 (mad 11.3); ellipse 470,330 to 910,830 + poly 240,640 880,640 880,1400 240,1400, blur 8; changed 226,314 to 921,1408. Eyes open, sheepish frozen grin, spoon lowered to mid chest. A faint soft edge at the elbow (y about 1400) |
+| `p2s9-low-glance-hd` | `p2s9-low-hd` | `edits/s9-low-crop-480-430-700.png` (one crop for all four low edits); raw `edits/p2s9-low-glance-raw1.png` at 480,430 size 700 (mad 3.0); ellipse 660,590 to 960,885, blur 10; changed 646,586 to 960,898. Eyes down-left to the card, small pressed smile |
+| `p2s9-low-twitch-hd` | `p2s9-low-hd` | raw `edits/p2s9-low-twitch-raw1.png` at 480,432 size 701 (mad 5.9); same ellipse; changed 646,579 to 970,904. Eyes narrowed, one mouth corner pulling up |
+| `p2s9-low-brow-hd` | `p2s9-low-hd` | try 1 (`-raw1`, edits B) too subtle, not used; try 2 `edits/p2s9-low-brow-raw2.png` (edits A) at 479,432 size 725 (mad 6.9); ellipse 655,585 to 965,890, blur 10; changed 645,573 to 981,908. Her left brow (screen right) arched high, the other low, lips pressed sideways |
+| `p2s9-low-break-hd` | `p2s9-low-hd` | raw `edits/p2s9-low-break-raw1.png` at 480,430 size 702 (mad 11.5); ellipse 630,560 to 990,900 + poly 540,820 1160,820 1160,1100 540,1100, blur 12; changed 517,550 to 1163,1125. Eyes crinkled shut, lips clamped in a smile, cheeks up, shoulders lifted; card hand untouched |
+| `p2s9-pull-b-hd` | `p2s9-pull-hd` | `edits/s9-pull-crop-180-500-1050.png`; raw `edits/p2s9-pull-b-raw1.png` at 179,500 size 1052 (mad 20); poly 290,870 690,860 850,585 1172,575 1172,912 900,930 720,1060 700,1265 290,1265, blur 8; changed 277,565 to 1188,1281. His head tips toward her hand, both laughing harder. Soft seams on her right shoulder and sleeve (dupatta) |
+
+### Mouth sets (`mouths/<panel>/mouth0..3.png`, check.png checked: mouth0 closed covers the base's open mouth in all three)
+
+| Panel | Grid order (mouth0..3) | Face box (hd x y size) | Mouth centre (face px) |
+|---|---|---|---|
+| `p2s9-sing` | closed, open, wide "aa", rounded "oo" | 380 380 500 | 320, 290 |
+| `p2s9-kneel` | closed, slightly open, open, wide "aa" | 350 950 300 | 174, 195 |
+| `p2s9-ears` | closed smile, slightly open, open, wide laugh | 690 540 380 | 152, 285 |
+
+Sheets: `video-p2/s9/snap/art-sheet.jpg` (ots2 items in the S7 crop box), `video-p2/s9/snap/art-faces.jpg` (full-res face and hand crops).
+
+```bash
+A=projects/everyday-ai-mummy-birthday-2-hi/media/art; py=.venv-parler/bin/python
+$py scripts/crop_grid.py $A/p2-gridV.png <tmp> x p2s9-spoon x p2s9-sing
+cp $A/edits/p2s9-mic-raw1.png $A/p2s9-mic.png; cp $A/edits/p2s9-panic-raw1.png $A/p2s9-panic.png
+cp $A/edits/p2s9-kneel-raw1.png $A/p2s9-kneel.png; cp $A/edits/p2s9-pull-raw1.png $A/p2s9-pull.png
+cp $A/edits/p2s9-low-raw2.png $A/p2s9-low.png; cp $A/edits/p2s9-ears-raw1.png $A/p2s9-ears.png
+scripts/upscale_art.sh $A/p2s9-{spoon,sing,mic,panic,kneel,pull,low,ears}.png
+# edits: fitpaste.py paste <base> <raw> <px> <py> <size> <out> <blur> <masks> with the numbers above; ots2-up: $py $A/edits/s9_upfix.py
+$py scripts/align_mouths.py crop $A/p2s9-sing-hd.png 380 380 500 $A/mouths/p2s9-sing && $py scripts/align_mouths.py cut $A/mouths/p2s9-sing $A/mouths/p2s9-sing/grid.png 320 290
+$py scripts/align_mouths.py crop $A/p2s9-kneel-hd.png 350 950 300 $A/mouths/p2s9-kneel && $py scripts/align_mouths.py cut $A/mouths/p2s9-kneel $A/mouths/p2s9-kneel/grid.png 174 195
+$py scripts/align_mouths.py crop $A/p2s9-ears-hd.png 690 540 380 $A/mouths/p2s9-ears && $py scripts/align_mouths.py cut $A/mouths/p2s9-ears $A/mouths/p2s9-ears/grid.png 152 285
+```
+
+## S9 v3: his face changes while he sings (2026-10-07, STORYBOARD v3 art list)
+
+11 new images, all first or second try. Uploads for both panels (one message each): `brand/characters/mummy-beta-sheet.png`,
+`edits/ref-hall-up-900.png`, `edits/s9ref-ots2v4-941.png`, `edits/s9ref-povgrin-941.png`, `edits/s9ref-twostepv4-941.png`,
+`edits/s9ref-doorv4-941.png`, NEW `edits/s9ref-kneel-941.png` (941 px of `p2s9-kneel-hd`) and `edits/s9ref-sing-941.png`
+(941 px of `p2s9-sing-hd`). Wrapper + S9 sentence + single-image line verbatim, then the plan's panel text. Three tabs in
+parallel, no rate limit.
+
+Chats:
+- `hero` (2 tries): https://chatgpt.com/c/6ac58171-dfd4-83ee-b1b1-df95b70ac763
+- `side`: https://chatgpt.com/c/6ac5818e-b038-83ec-beac-49e8af1970dd
+- `sing-pop`, `sing-peek` try 1: https://chatgpt.com/c/6ac581ca-6f88-83ee-9fdb-3550da2b4d19 ; `sing-peek` try 2: https://chatgpt.com/c/6ac584fe-62a8-83e8-a18f-e47bdd1f5b5d
+- `hero-wink`: https://chatgpt.com/c/6ac5834d-fbc4-83ec-8f72-f5b41b0b4668 ; `side-wince`: https://chatgpt.com/c/6ac58357-c0bc-83e8-956c-f06ac93d7bc5
+- Mouth grids: side https://chatgpt.com/c/6ac584fc-f8a0-83ee-bb61-e5f3d91c890c , hero-wink https://chatgpt.com/c/6ac58628-0dc8-83ee-9f47-79d9717067ef ,
+  sing-pop https://chatgpt.com/c/6ac586cf-898c-83ee-ba06-d78fd38d6f6d , side-wince https://chatgpt.com/c/6ac586d0-b760-83ee-9132-77f242b88d98 ,
+  hero (link not recorded, a fresh chat)
+
+### Panels (singles, 941x1672 raw, `upscale_art.sh` to 1440x2559)
+
+| Panel | Raw | Notes |
+|---|---|---|
+| `p2s9-hero` (TALK) | `edits/p2s9-hero-raw1.png` (try 1 of 2) | Low angle up from her threshold (her lavender hem and dupatta ends across the bottom edge), hall ceiling, prints and his blue room behind. Right knee down, left foot forward (as `kneel`); spoon in his RIGHT hand on the panel's LEFT, bowl under the chin, left palm on heart; eyes shut, brows up, chin up, big open mouth. **He is about 63 percent of the height (head to knee), more than the plan's half**: try 2 (`-raw2`, asked 45 percent) drew him at about 33 percent with a face too small for flap and the hero feel gone, not used. A dark cabinet edge at the far left (no plate). Head top about 17 percent from the top |
+| `p2s9-side` (TALK) | `edits/p2s9-side-raw1.png` | Him LEFT on his right knee facing RIGHT, a three-quarter profile (not a pure profile), about 56 percent tall; spoon under the chin in his RIGHT (near) hand, LEFT arm reaching across and pointing at the card; wide eyes, proud open grin. Her at the right edge from the shoulders down, red-gold card back out at waist height, bangles; chest of drawers with the covered plate, no spoon. **Prompt change:** the plan's "RIGHT hand (the FAR hand) / LEFT hand (the NEAR hand)" is impossible when he faces right from this side (his right side faces us), so the near/far words were dropped and the hands kept (spoon RIGHT, point LEFT) |
+
+### Single edits (Version B; outside the mask identical to the base)
+
+| File | Base | Upload / raw / placement / mask / changed box |
+|---|---|---|
+| `p2s9-sing-pop-hd` | `p2s9-sing-hd` | `edits/s9-sing-crop-200-200-1200.png`; raw `edits/p2s9-sing-pop-raw1.png` at 200,200 size 1200 (mad 3.6); ellipse 470,330 to 910,830, blur 12; changed 448,301 to 936,853. Eyes popped wide looking up at us, brows high, huge open proud grin |
+| `p2s9-sing-peek-hd` | `p2s9-sing-hd` | try 1 (`-raw1`) zoomed out and repainted the pants navy (fit mad 30), not used. Try 2 (asked "do not zoom out") raw `edits/p2s9-sing-peek-raw2.png` at 200,200 size 1200; same ellipse, blur 12; changed 452,303 to 936,855. Right eye (screen left) squeezed, left eye (screen right) open glancing up and sideways, that brow cocked, wobbly open "aa" with teeth |
+| `p2s9-hero-wink-hd` | `p2s9-hero-hd` | `edits/s9-hero-crop-300-250-800.png`; raw `edits/p2s9-hero-wink-raw1.png` at 301,251 size 799 (mad 3.3); ellipse 545,425 to 900,750, blur 10; changed 527,403 to 909,775. His left eye (screen right) winked, the other open with a sly side look, one brow up, open grin |
+| `p2s9-side-wince-hd` | `p2s9-side-hd` | `edits/s9-side-crop-200-450-1000.png`; raw `edits/p2s9-side-wince-raw1.png` at 200,450 size 1000 (mad 6.5); poly 280,560 730,540 950,720 1150,880 1150,1050 1040,1200 1010,1300 820,1310 730,1260 715,1010 600,1000 420,990 290,900, blur 8 (covers the old pointing arm down to the elbow: a first, smaller mask left a ghost forearm); changed 265,525 to 1169,1325. Left hand scratching the top-side of his head (elbow up, five fingers in the hair, more the side than the back), squinted sideways glance toward the card, clenched-teeth "eek" grin, brows up in the middle; spoon hand, her and the card untouched |
+
+### Mouth sets (check.png checked: mouth0 covers the base's open mouth in all five)
+
+| Panel | Grid order (mouth0..3) | Face box (hd x y size) | Mouth centre (face px) |
+|---|---|---|---|
+| `p2s9-hero` | closed, slightly open, open, wide "aa" | 520 420 400 | 205, 225 |
+| `p2s9-hero-wink` | closed sly grin, slightly open, open, wide "aa" | 520 420 400 | 200, 230 |
+| `p2s9-side` | closed proud grin, slightly open, open, rounded "oo" | 430 650 400 | 200, 245 |
+| `p2s9-side-wince` | closed teeth grin, slightly open, open, rounded "oo" | 400 640 420 | 205, 245 |
+| `p2s9-sing-pop` | closed proud grin, open, wide "aa", rounded "oo" | 380 380 500 | 315, 280 |
+
+The `side` closed mouth softens the jaw line a little at the profile edge (fine at phone size). Sheet:
+`video-p2/s9/snap/v3-art-sheet.jpg` (six panels, then the five mouth check strips).
+
+```bash
+A=projects/everyday-ai-mummy-birthday-2-hi/media/art; py=.venv-parler/bin/python
+cp $A/edits/p2s9-hero-raw1.png $A/p2s9-hero.png; cp $A/edits/p2s9-side-raw1.png $A/p2s9-side.png
+scripts/upscale_art.sh $A/p2s9-hero.png $A/p2s9-side.png
+# edits: $py $A/edits/fitpaste.py paste <base> <raw> <px> <py> <size> <out> <blur> <shapes> with the numbers above
+$py scripts/align_mouths.py crop $A/p2s9-hero-hd.png 520 420 400 $A/mouths/p2s9-hero && $py scripts/align_mouths.py cut $A/mouths/p2s9-hero $A/mouths/p2s9-hero/grid.png 205 225
+$py scripts/align_mouths.py crop $A/p2s9-hero-wink-hd.png 520 420 400 $A/mouths/p2s9-hero-wink && $py scripts/align_mouths.py cut $A/mouths/p2s9-hero-wink $A/mouths/p2s9-hero-wink/grid.png 200 230
+$py scripts/align_mouths.py crop $A/p2s9-side-hd.png 430 650 400 $A/mouths/p2s9-side && $py scripts/align_mouths.py cut $A/mouths/p2s9-side $A/mouths/p2s9-side/grid.png 200 245
+$py scripts/align_mouths.py crop $A/p2s9-side-wince-hd.png 400 640 420 $A/mouths/p2s9-side-wince && $py scripts/align_mouths.py cut $A/mouths/p2s9-side-wince $A/mouths/p2s9-side-wince/grid.png 205 245
+$py scripts/align_mouths.py crop $A/p2s9-sing-pop-hd.png 380 380 500 $A/mouths/p2s9-sing-pop && $py scripts/align_mouths.py cut $A/mouths/p2s9-sing-pop $A/mouths/p2s9-sing-pop/grid.png 315 280
+```

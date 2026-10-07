@@ -2,24 +2,34 @@
 # (it is added after the voice+foley loudness gain, before the limiter). Two layers, both CC BY 4.0 (credit in the caption):
 #   strings: "Unraveling" by Scott Buckley, from 5 s into the file, scene 0.00, 2 s fade in, about -32 LUFS
 #   piano:   "Sad Trio" by Kevin MacLeod, from 20 s into the file, at Mummy's lie line, 2 s fade in, about -29 LUFS
-# Ducked 13 dB under any voice (envelope from voice.wav, 0.25 s hold), up 2 dB in the grey memory, 8 dB dips under the
+# Ducked 13 dB under any voice (envelope from voice.wav, 0.25 s hold), 8 dB dips under the
 # Part 2 whoosh-hit and buzz, the call-end tone and the pillow thump so they sit clearly above.
+# v8 (2026-10-06): the grey scold flashback is removed (no +2 dB memory lift) and the timeline after voice 9.40 is 2.00 s
+# earlier (DUR 47.20); the layers still play their files straight through, so the bed is one continuous piece.
+# v9 (2026-10-06 night): 6.00 s of silence inserted in the freeze (the cinematic PART 2 title + narrator): DUR 53.20, LEAD 21.90;
+# no music from 4.57 (Sad Trio's hard stop) to the cut to her room at 12.80, where the strings fade back in.
 import subprocess, sys, wave, numpy as np
 W = "video-p2/s1"; M = "../everyday-ai-mummy-birthday-hi/media/music/candidates"; SR = 48000
-DUR, LEAD = float(sys.argv[1]), float(sys.argv[2])
+import json; TM = json.load(open(f"{W}/times.json"))   # v12: every time comes from make_s1.py (times.json)
+DUR = float(sys.argv[1]) if len(sys.argv) > 1 else TM["DUR"]
 import os; NOFADE = os.environ.get("NOFADE") == "1"   # NOFADE=1 writes music-join.wav (no end fade) for the S1 to S3 join
 # file, file offset, scene start, scene end (None = to the end), LUFS, fade in, fade out, level envelope [(t, dB)], leveller
-# v5 opening (OPENING-PLAN.md, no narrator): Sad Trio from 117.0 (the passage part 1 ended on, two note onsets) through
-#   part 1's leveller (video-v9b/mix/music.sh LEV, 10 s pre-roll) at -20 LUFS (part 1 S6 as posted: -19.3), full level from
-#   0 (0.15 s fade), HARD STOP at 2.97 (10 ms): the ring comes out of silence. No music under ring 1 (3.00 to 4.40).
-#   Strings ("Unraveling", 5.0) creep in under the freeze from 4.45 (-36 rising to -30 by the unfreeze), dip about 8 dB at
-#   the tap, then carry on (ducked) under Neha into the lie line, where Sad Trio (20.0) joins at -29 as before.
-LEV = "acompressor=threshold=-44dB:ratio=5:attack=600:release=3000:makeup=8:knee=8,acompressor=threshold=-26dB:ratio=3:attack=1500:release=5000:knee=6"
-LAYERS = [("sad-trio.mp3", 115.40, 0.00, 4.57, -20.0, 0.15, 0.01, None, LEV),   # v7: the same passage end (119.97), stops dead at 4.57 before the ring
-          ("unraveling.mp3", 8.0, 5.25, None, -32.0, 1.5, 1.5, [(5.25, -6), (6.80, 0), (11.60, 2), (11.90, 4), (12.20, 6), (5.55 + LEAD, 6), (7.55 + LEAD, 0), (27.25 + LEAD, 0), (28.75 + LEAD, 5)], None),
-          ("sad-trio.mp3", 21.6, 4.90 + LEAD, None, -29.0, 1.2, 1.5, [(4.90 + LEAD, 0), (27.25 + LEAD, 0), (28.75 + LEAD, 5)], None)]
-DIPS = [(24.25 + LEAD, 24.95 + LEAD, -8.0), (25.85 + LEAD, 26.50 + LEAD, -14.0)]          # scene time: whoosh-hit + buzz + tap, call-end, pillow thump
-MEMORY = (8.85 + LEAD, 11.95 + LEAD)
+# v12 HOOK REWORK (2026-10-07, DUR 29.70): NO music in the hook or the freeze (0 to BACK_AT: her face, the lie, him at her
+# door, the split freeze, PART 2, the narrator). The bed starts after the title: the strings ("Unraveling") fade in softly
+# from silence as we come back to her room (BACK_AT, 1.5 s), under Neha's "Pakka?"; the piano ("Sad Trio") joins on her
+# "Arre, busy hoga..." shot (PIANO_AT, 1.2 s), where she covers for him again. +5 dB tail from the hall (M_AT), as v11.
+# S2's continuation is kept EXACT: each layer's file offset is chosen so it reaches the same file position at S1's end
+# (strings 49.95, piano 48.00), so S2 to S7 continue the bed unchanged (their music.py mirror these LAYERS for S1's gain).
+OFF_B = TM["OFF_B"]; BACK = TM["BACK_AT"]
+PIANO_AT = round(17.45 + OFF_B, 2)                              # 18.67: shot j ("Arre, busy hoga...")
+K_AT, M_AT, CALLEND = round(25.25 + OFF_B, 2), round(26.25 + OFF_B, 2), round(24.30 + OFF_B, 2)   # the pillow, the hall end, the call-end tone
+END_S, END_P = 49.95, 48.00                                    # file positions at S1's end (S2 starts there)
+# The LUFS targets keep v11's ABSOLUTE layer gains (strings -11.1 dB, piano +8.4 dB): the shorter v12 segments measure
+# louder/quieter, and -32/-29 would have moved the S2 to S5 continuation by -2.7/-0.2 dB. Same file region, same level as v11.
+LAYERS = [("unraveling.mp3", round(END_S - (DUR - BACK), 3), BACK, None, -29.3, 1.5, 1.5, [(BACK, 0), (M_AT, 0), (M_AT + 1.5, 5)], None),
+          ("sad-trio.mp3", round(END_P - (DUR - PIANO_AT), 3), PIANO_AT, None, -28.8, 1.2, 1.5, [(PIANO_AT, 0), (M_AT, 0), (M_AT + 1.5, 5)], None)]
+DIPS = [(CALLEND - 0.05, CALLEND + 0.65, -8.0), (K_AT + 0.10, K_AT + 0.75, -14.0)]   # the call-end tone + smile drop, the pillow thump
+print("S1_LAYERS for s2 to s5 music.py:", [(f, off, t0, tg, fi, fo) for f, off, t0, _, tg, fi, fo, _, _ in LAYERS])
 
 def dec(f, off, dur, af=None, pre=10.0):
     if af:   # leveller with a pre-roll so it has settled, then the pre-roll is trimmed off
@@ -57,7 +67,6 @@ hold = 12; a2 = act.copy()   # v5: 0.12 s hold so short pauses in the call lift 
 for i in np.where(act)[0]: a2[i:i + hold] = True
 t = np.arange(len(a2)) / 100
 tgt = np.where(a2, -13.0, 0.0)
-tgt += np.where((t > MEMORY[0]) & (t < MEMORY[1]) & ~a2, 2.0, 0.0)
 for a, b, d in DIPS: tgt = np.where((t > a) & (t < b), np.minimum(tgt, d), tgt)
 env = np.zeros_like(tgt); e = 0.0
 for i, x in enumerate(tgt):   # attack 80 ms going down, release 400 ms coming up

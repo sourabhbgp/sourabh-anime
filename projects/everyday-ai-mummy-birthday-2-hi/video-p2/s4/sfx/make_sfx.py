@@ -76,3 +76,16 @@ c2 = int(0.004 * SR); k2 = band_noise(0.004, 3000, 7000) * np.exp(-np.arange(c2)
 sw = np.zeros(int(0.04 * SR)); sw[:c] += norm(k1); j = int(0.03 * SR); sw[j:j + c2] += 0.55 * norm(k2)
 save("switch-click.wav", peak_to(pad(sw), -42))
 print("string-slide, clay-tick, cap-pull, glue-twist, glue-snap, switch-click")
+
+# v5 shutter (her little compact camera, S4 shot 7): two 6 ms mechanical clicks 40 ms apart (band 2 to 6 kHz) plus a
+# 25 ms soft motor whirr after them (a 900 Hz buzz in noise, band 1 to 4 kHz); peak -36. Appended last so the shared
+# rng leaves the earlier sounds unchanged.
+c = int(0.006 * SR)
+k1 = band_noise(0.006, 2000, 6000) * np.exp(-np.arange(c) / (0.0011 * SR))
+k2 = band_noise(0.006, 2000, 6000) * np.exp(-np.arange(c) / (0.0011 * SR))
+n = int(0.11 * SR); sh = np.zeros(n); sh[:c] += norm(k1); j = int(0.04 * SR); sh[j:j + c] += 0.8 * norm(k2)
+w = int(0.025 * SR); tw = np.arange(w) / SR
+whirr = fft_band(rng.standard_normal(w) * (0.6 + 0.4 * np.sign(np.sin(2 * np.pi * 900 * tw))), 1000, 4000, 3) * np.sin(np.pi * tw / 0.025)
+j2 = int(0.052 * SR); sh[j2:j2 + w] += 0.22 * norm(whirr)
+save("shutter.wav", peak_to(pad(sh), -36))
+print("shutter")

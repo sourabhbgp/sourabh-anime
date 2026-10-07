@@ -14,7 +14,7 @@ DUR=$(python3 $W/make_s5.py --dur)
 VOICE_AT=$(python3 $W/make_s5.py --lead)   # the approved mp3 from 0.00 at LEAD (its own speech onset 0.26 s)
 mI() { ffmpeg -hide_banner -i "$1" -af ebur128=peak=true -f null - 2>&1 | grep -A1 "Integrated" | grep "I:" | awk '{print $2}'; }
 mTP() { ffmpeg -hide_banner -i "$1" -af ebur128=peak=true -f null - 2>&1 | grep -A1 "True peak" | grep "Peak:" | awk '{print $2}'; }
-SRC=media/voice/s5/approved/s5-audio.mp3
+SRC=media/voice/s5/v2/approved/s5-audio.mp3
 VG=$(python3 -c "print(round(-27.2-($(mI $SRC)),2))")
 ms=$(python3 -c "print(int(round($VOICE_AT*1000)))")
 ffmpeg -y -v error -i $SRC -af "aresample=48000,aformat=channel_layouts=mono,volume=${VG}dB,adelay=${ms}:all=1,apad=whole_dur=$DUR" -t $DUR -ar 48000 -ac 1 -c:a pcm_s16le $W/voice.wav

@@ -15,14 +15,13 @@
 .glow { position: absolute; inset: 0; mix-blend-mode: screen; }
 .cool { position: absolute; inset: 0; background: #6E7FB8; mix-blend-mode: multiply; }
 .vig { position: absolute; inset: 0; background: radial-gradient(ellipse 760px 1150px at 50% 52%, rgba(6,8,20,0) 58%, rgba(6,8,20,.42) 100%); }
-.shot.grey { filter: grayscale(.9) brightness(.78) contrast(.88); }   /* part 1 S7 memory flashes */
-.mem { position: absolute; inset: 0; background: radial-gradient(ellipse 640px 1020px at 50% 46%, rgba(40,40,44,0) 52%, rgba(30,30,34,.62) 100%); }
-.dip { position: absolute; inset: 0; background: #4A4D54; opacity: 0; }
 .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,10,4,.22) 0%, rgba(20,10,4,0) 14%, rgba(20,10,4,0) 78%, rgba(20,10,4,.26) 100%); }
 /* our own call screen (no real OS or app look), 800 x 1680 units, warped onto the s6a-thumb screen (part 1 S6 quad) */
 .scr { position: absolute; left: 0; top: 0; width: 800px; height: 1680px; transform-origin: 0 0;
   transform: matrix3d(0.38633546,0.04389754,0,-0.0000150394,-0.07400590,0.38600467,0,-0.0000147366,0,0,1,0,484.152,274.627,0,1); }
 .call { position: absolute; inset: 0; overflow: hidden; background: #2A2030; }
+/* v10: the plain dark call screen (no photo): soft plum and night-blue glows on near-black, like a blurred gradient */
+.pbg { position: absolute; inset: 0; background: radial-gradient(ellipse 620px 760px at 220px 360px, rgba(92,64,128,.85) 0%, rgba(92,64,128,0) 100%), radial-gradient(ellipse 640px 820px at 640px 1380px, rgba(44,72,118,.80) 0%, rgba(44,72,118,0) 100%), linear-gradient(180deg, #241C33 0%, #15111E 100%); }
 .call .cbg { position: absolute; left: -200px; top: -200px; width: 1200px; height: 2137px; filter: blur(40px) brightness(.7); }
 .call .cwp { position: absolute; left: 76px; top: 244px; width: 648px; height: 1153px; filter: brightness(.85);
   -webkit-mask-image: radial-gradient(ellipse 64% 70% at 50% 52%, #000 80%, rgba(0,0,0,0) 100%); mask-image: radial-gradient(ellipse 64% 70% at 50% 52%, #000 80%, rgba(0,0,0,0) 100%); }
@@ -30,8 +29,8 @@
 .call .cbot { position: absolute; left: 0; right: 0; bottom: 0; height: 30%; background: linear-gradient(0deg, rgba(14,10,22,.55) 0%, rgba(14,10,22,.25) 55%, rgba(14,10,22,0) 100%); }   /* review 3: lighter, so the photo fills the lower third */
 .call .cst { position: absolute; left: 60px; right: 50px; top: 34px; height: 44px; font-weight: 600; font-size: 40px; line-height: 44px; color: #fff; }
 .call .cgl { position: absolute; right: 0; top: 4px; width: 108px; height: 36px; }
-.call .cname { position: absolute; left: 0; right: 0; top: 92px; text-align: center; font-weight: 800; font-size: 110px; line-height: 1; color: #fff; text-shadow: 0 4px 18px rgba(0,0,0,.5); }
-.call .ctime { position: absolute; left: 0; right: 0; top: 206px; height: 60px; text-align: center; font-weight: 600; font-size: 56px; line-height: 60px; color: rgba(255,255,255,.88); text-shadow: 0 2px 12px rgba(0,0,0,.75); }
+.call .cname { position: absolute; left: 0; right: 0; top: 430px; text-align: center; font-weight: 800; font-size: 110px; line-height: 1; color: #fff; text-shadow: 0 4px 18px rgba(0,0,0,.5); }
+.call .ctime { position: absolute; left: 0; right: 0; top: 550px; height: 60px; text-align: center; font-weight: 600; font-size: 56px; line-height: 60px; color: rgba(255,255,255,.88); text-shadow: 0 2px 12px rgba(0,0,0,.75); }
 .call .ctime span { position: absolute; left: 0; right: 0; }
 .call .crow { position: absolute; left: 0; right: 0; top: 895px; height: 150px; }
 .call .cbtn { position: absolute; top: 0; width: 150px; height: 150px; border-radius: 75px; background: rgba(255,255,255,.22); border: 2px solid rgba(255,255,255,.3); }
@@ -85,8 +84,11 @@
 .card .l1 { font-size: 60px; line-height: 70px; }
 .card .l2 { font-size: 84px; line-height: 96px; color: #FFC46B; }
 /* v5 title over the freeze (stage layer, outside every push): Baloo 2 800 */
-.ttl2 { position: absolute; left: 0; top: 430px; width: 1080px; text-align: center; font-family: "Baloo 2", sans-serif; }
-.ttl2 .t1 { font-weight: 800; font-size: 190px; line-height: 1; letter-spacing: 8px; color: #FFF4E6; text-shadow: 0 6px 28px rgba(0,0,0,.65); }
+.ttl2 { position: absolute; left: 0; top: 1090px; width: 1080px; text-align: center; font-family: "Baloo 2", sans-serif; transform-origin: 540px 150px; }   /* v9: centred in the safe zone (block centre about y 880) */
+.lb { position: absolute; left: 0; width: 1080px; height: 211px; background: #000; }   /* v9 letterbox, 11 percent each */
+.lbt { top: 0; } .lbb { bottom: 0; }
+.ttlsc { position: absolute; inset: 0; background: radial-gradient(ellipse 640px 300px at 540px 1240px, rgba(0,0,0,.42) 0%, rgba(0,0,0,.18) 60%, rgba(0,0,0,0) 100%); }   /* soft dark behind the title (it sits on his forearm) */
+.ttl2 .t1 { font-weight: 800; font-size: 190px; line-height: 1; letter-spacing: 2px; color: #FFF4E6; text-shadow: 0 6px 28px rgba(0,0,0,.65); }
 .ttl2 .rule { height: 6px; width: 0; margin: 20px auto 0; border-radius: 3px; background: #FFC46B; }
 .ttl2 .t2 { font-weight: 600; font-size: 60px; line-height: 70px; margin-top: 14px; color: rgba(255,214,170,.92); text-shadow: 0 3px 14px rgba(0,0,0,.6); }
 /* v4 title card (full screen, black): Baloo 2 800, no cursive */
@@ -96,154 +98,20 @@
 </style>
 <div id="s1-root" data-composition-id="s1" data-width="1080" data-height="1920">
 <div class="stage"><div class="shk" id="s1-shk">
-<!-- p: p1/s6a-bed-sad 0.00 to 1.60 -->
-<div class="shot" id="s1-p" style="opacity:0"><div class="kb" id="s1-pkb">
-  <img class="panel" src="assets/img/p1/s6a-bed-sad.png" alt="" />
-  <div style="position:absolute;inset:0;mix-blend-mode:multiply;background:radial-gradient(ellipse 230px 210px at 70px 1070px, rgba(226,150,92,1) 0%, rgba(240,186,140,1) 45%, rgba(255,255,255,1) 100%)"></div>
-  <div class="glow" style="background:radial-gradient(ellipse 400px 370px at 200px 960px, rgba(255,176,102,.18) 0%, rgba(255,160,90,.08) 40%, rgba(255,150,80,.03) 72%, rgba(255,150,80,0) 100%), radial-gradient(ellipse 230px 230px at 115px 1060px, rgba(255,190,125,.15) 0%, rgba(255,175,110,0) 100%)"></div>
-  <div class="vig"></div>
-</div></div>
-<!-- x: p2/p2s1-phone-ins 1.60 to 3.00 -->
-<div class="shot" id="s1-x" style="opacity:0"><div class="kb" id="s1-xkb">
-  <img class="panel" src="assets/img/p2/p2s1-phone-ins.png" alt="" />
-  <div class="hdsp" style="width:1440px;height:2598px;transform:translate(-0.00px,-14.25px) scale(0.750000)"><div class="gwrap" style="-webkit-mask-image:url(assets/img/p2/p2s1-phone-ins-scr.png);mask-image:url(assets/img/p2/p2s1-phone-ins-scr.png)"><div class="scr ui" style="transform:matrix3d(0.544759465,0.0498741953,0,-2.21487213e-07,-0.121707317,0.483582993,0,-2.61448662e-05,0,0,1,0,650,528,0,1)"><div class="lock" id="s1-xalock">
-    <img class="wp" src="assets/img/p1/s6-photo.png" alt="" />
-    <div class="tint"></div>
-    <svg class="lk" viewBox="0 0 40 52"><rect x="4" y="22" width="32" height="26" rx="6" fill="#fff"/><path d="M11 22 V15 A9 9 0 0 1 29 15 V22" stroke="#fff" stroke-width="5" fill="none"/></svg>
-    <div class="tm">11:06</div>
-    </div></div></div></div>
-  <div class="glow" style="background:radial-gradient(ellipse 260px 220px at 330px 1060px, rgba(255,200,140,.22) 0%, rgba(255,190,130,0) 100%)"></div>
-  <div class="vig"></div>
-</div></div>
-<!-- hu: p2/p2s1-hall-up2 3.00 to 3.80 -->
-<div class="shot" id="s1-hu" style="opacity:0"><div class="kb" id="s1-hukb">
-  <img class="panel" src="assets/img/p2/p2s1-hall-up2.png" alt="" />
-  <div class="glow" style="background:radial-gradient(ellipse 200px 70px at 835px 1345px, rgba(255,170,80,.30) 0%, rgba(255,160,70,0) 100%)"></div>
-  <div class="vig"></div>
-</div></div>
-<!-- kc: p2/p2s1-knock-close 3.80 to 6.80 -->
-<div class="shot" id="s1-kc" style="opacity:0"><div class="kb" id="s1-kckb">
-  <img class="panel" src="assets/img/p2/p2s1-knock-close.png" alt="" id="s1-kcimg" />
-  <div id="s1-kcfv" style="position:absolute;inset:0;opacity:0;background:radial-gradient(ellipse 620px 1000px at 50% 45%, rgba(0,0,0,0) 45%, rgba(0,0,0,.45) 100%)"></div>
-  <div class="glow" style="background:radial-gradient(ellipse 330px 70px at 600px 1800px, rgba(255,170,80,.28) 0%, rgba(255,160,70,0) 100%)"></div>
-  <div class="vig"></div>
-</div></div>
-<!-- u: p1/s6a-thumb 6.80 to 7.60 -->
-<div class="shot" id="s1-u" style="opacity:0"><div class="kb" id="s1-ukb">
-  <img class="panel" src="assets/img/p1/s6a-thumb.png" alt="" />
-  <div class="scr ui"><div class="lock" id="s1-ualock">
-    <img class="wp" src="assets/img/p1/s6-photo.png" alt="" />
-    <div class="tint"></div>
-    <svg class="lk" viewBox="0 0 40 52"><rect x="4" y="22" width="32" height="26" rx="6" fill="#fff"/><path d="M11 22 V15 A9 9 0 0 1 29 15 V22" stroke="#fff" stroke-width="5" fill="none"/></svg>
-    <div class="tm">11:06</div>
-    <div class="inc" id="s1-uain">
-      <div class="iname">Neha</div><div class="isub">Incoming call</div>
-      <div class="crow">
-        <div class="cbtn end"><svg viewBox="0 0 64 64"><path d="M8 36 C20 24 44 24 56 36 L52 44 L42 40 L41 33 C35 31 29 31 23 33 L22 40 L12 44 Z" fill="#fff"/></svg></div>
-        <div class="cbtn ans" id="s1-uaans"><i class="rip" id="s1-uarip"></i><svg viewBox="0 0 64 64"><path d="M8 36 C20 24 44 24 56 36 L52 44 L42 40 L41 33 C35 31 29 31 23 33 L22 40 L12 44 Z" fill="#fff" transform="rotate(-135 32 34)"/></svg></div>
-        <div class="cbtn"><svg viewBox="0 0 64 64"><path d="M10 14 H54 A4 4 0 0 1 58 18 V42 A4 4 0 0 1 54 46 H26 L14 56 V46 H10 A4 4 0 0 1 6 42 V18 A4 4 0 0 1 10 14 Z" fill="#fff"/></svg></div>
-      </div>
-    </div>
-  </div></div><div class="glow" id="s1-ubloom" style="opacity:0;background:radial-gradient(ellipse 300px 460px at 640px 640px, rgba(255,236,200,.55) 0%, rgba(255,214,160,.18) 55%, rgba(255,200,140,0) 100%)"></div>
-  <img class="panel" src="assets/img/p1/s6a-thumb-front.png" alt="" />
-  <div style="position:absolute;inset:0;mix-blend-mode:soft-light;background:radial-gradient(ellipse 380px 520px at 700px 900px, rgba(255,190,120,.7) 0%, rgba(255,190,120,0) 100%)"></div>
-  <div class="vig"></div>
-</div></div>
-<!-- pr: p2/p2s1-prep-fall 7.60 to 11.60 -->
-<div class="shot" id="s1-pr" style="opacity:0"><div class="kb" id="s1-prkb">
-  <img class="panel" src="assets/img/p2/p2s1-prep-fall.png" alt="" />
-  <img class="panel" src="assets/img/p2/p2s1-prep-breath.png" alt="" id="s1-pb" style="opacity:0" />
-  <img class="panel" src="assets/img/p2/p2s1-prep-eye.png" alt="" id="s1-pe" style="opacity:0" />
-  <img class="panel" src="assets/img/p2/p2s1-prep-smile.png" alt="" id="s1-ps" style="opacity:0" />
-  <div class="glow" style="background:radial-gradient(ellipse 260px 240px at 360px 760px, rgba(255,176,102,.14) 0%, rgba(255,160,90,.05) 55%, rgba(255,150,80,0) 100%), radial-gradient(ellipse 200px 170px at 480px 1060px, rgba(255,190,125,.16) 0%, rgba(255,175,110,0) 100%)"></div>
-  <div class="cool" style="opacity:0.1"></div><div class="vig"></div>
-</div></div>
-<!-- a: p1/s6a-thumb 11.60 to 12.20 -->
-<div class="shot" id="s1-a" style="opacity:1"><div class="kb" id="s1-akb">
-  <img class="panel" src="assets/img/p1/s6a-thumb.png" alt="" />
-  <div class="scr ui"><div class="lock" id="s1-alock">
-    <img class="wp" src="assets/img/p1/s6-photo.png" alt="" />
-    <div class="tint"></div>
-    <svg class="lk" viewBox="0 0 40 52"><rect x="4" y="22" width="32" height="26" rx="6" fill="#fff"/><path d="M11 22 V15 A9 9 0 0 1 29 15 V22" stroke="#fff" stroke-width="5" fill="none"/></svg>
-    <div class="tm">11:06</div>
-    <div class="inc" id="s1-ain">
-      <div class="iname">Neha</div><div class="isub">Incoming call</div>
-      <div class="crow">
-        <div class="cbtn end"><svg viewBox="0 0 64 64"><path d="M8 36 C20 24 44 24 56 36 L52 44 L42 40 L41 33 C35 31 29 31 23 33 L22 40 L12 44 Z" fill="#fff"/></svg></div>
-        <div class="cbtn ans" id="s1-aans"><i class="rip" id="s1-arip"></i><svg viewBox="0 0 64 64"><path d="M8 36 C20 24 44 24 56 36 L52 44 L42 40 L41 33 C35 31 29 31 23 33 L22 40 L12 44 Z" fill="#fff" transform="rotate(-135 32 34)"/></svg></div>
-        <div class="cbtn"><svg viewBox="0 0 64 64"><path d="M10 14 H54 A4 4 0 0 1 58 18 V42 A4 4 0 0 1 54 46 H26 L14 56 V46 H10 A4 4 0 0 1 6 42 V18 A4 4 0 0 1 10 14 Z" fill="#fff"/></svg></div>
-      </div>
-    </div>
-  </div><div class="call" id="s1-acall" style="opacity:0">
-    <img class="cbg" src="assets/img/p1/s6-photo.png" alt="" />
-    <img class="cwp" src="assets/img/p1/s6-photo.png" alt="" />
-    <div class="ctop"></div><div class="cbot"></div>
-    <div class="cst"><span>11:06</span>
-      <svg viewBox="0 0 120 40" class="cgl"><g fill="#fff"><rect x="0" y="26" width="8" height="12" rx="2"/><rect x="12" y="19" width="8" height="19" rx="2"/><rect x="24" y="11" width="8" height="27" rx="2"/><rect x="36" y="3" width="8" height="35" rx="2" opacity=".45"/></g>
-        <rect x="62" y="8" width="48" height="26" rx="6" fill="none" stroke="#fff" stroke-width="3"/><rect x="66" y="12" width="26" height="18" rx="3" fill="#fff"/><rect x="112" y="16" width="5" height="10" rx="2" fill="#fff"/></svg></div>
-    <div class="cname" id="s1-aname">Neha</div>
-    <div class="ctime"><span id="s1-t4">0:00</span><span id="s1-t5" style="opacity:0">0:01</span><span id="s1-t6" style="opacity:0">0:02</span></div>
-    <div class="crow">
-      <div class="cbtn"><svg viewBox="0 0 64 64"><rect x="24" y="8" width="16" height="30" rx="8" fill="#fff"/><path d="M16 30 A16 16 0 0 0 48 30" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M32 46 V56 M24 56 H40" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg></div>
-      <div class="cbtn spk"><svg viewBox="0 0 64 64"><path d="M10 25 H20 L33 14 V50 L20 39 H10 Z" fill="#fff"/><path d="M40 24 A11 11 0 0 1 40 40" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/><path d="M45 17 A20 20 0 0 1 45 47" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/></svg><div class="spon" id="s1-spon"><svg viewBox="0 0 64 64"><path d="M10 25 H20 L33 14 V50 L20 39 H10 Z" fill="#2A2233"/><path d="M40 24 A11 11 0 0 1 40 40" stroke="#2A2233" stroke-width="4.5" fill="none" stroke-linecap="round"/><path d="M45 17 A20 20 0 0 1 45 47" stroke="#2A2233" stroke-width="4.5" fill="none" stroke-linecap="round"/></svg></div></div>
-      <div class="cbtn end"><svg viewBox="0 0 64 64"><path d="M8 36 C20 24 44 24 56 36 L52 44 L42 40 L41 33 C35 31 29 31 23 33 L22 40 L12 44 Z" fill="#fff"/></svg></div>
-    </div>
-  </div></div>
-  <img class="panel" src="assets/img/p1/s6a-thumb-front.png" alt="" />
-  <div id="s1-aglow" style="position:absolute;inset:0;mix-blend-mode:soft-light;background:radial-gradient(ellipse 380px 520px at 700px 900px, rgba(255,190,120,.7) 0%, rgba(255,190,120,0) 100%)"></div>
-  <div class="vig"></div>
-</div></div>
-<!-- hh: p2/p2s1-a-talk3 12.20 to 16.30 -->
-<div class="shot" id="s1-hh" style="opacity:0"><div class="kb" id="s1-hhkb">
-  <img class="panel" src="assets/img/p2/p2s1-a-talk3.png" alt="" />
-  <img class="mouth" id="s1-hhm0" src="assets/img/mouths/p2s1-a-talk3/mouth0.png" style="left:171.3px;top:556.7px;width:285.9px;height:285.9px;opacity:1" alt="" /><img class="mouth" id="s1-hhm1" src="assets/img/mouths/p2s1-a-talk3/mouth1.png" style="left:171.3px;top:556.7px;width:285.9px;height:285.9px;opacity:0" alt="" /><img class="mouth" id="s1-hhm2" src="assets/img/mouths/p2s1-a-talk3/mouth2.png" style="left:171.3px;top:556.7px;width:285.9px;height:285.9px;opacity:0" alt="" /><img class="mouth" id="s1-hhm3" src="assets/img/mouths/p2s1-a-talk3/mouth3.png" style="left:171.3px;top:556.7px;width:285.9px;height:285.9px;opacity:0" alt="" />
-  <div style="position:absolute;inset:0;mix-blend-mode:multiply;background:rgb(178,214,255)"></div>
-  <div class="glow" style="background:radial-gradient(ellipse 260px 240px at 330px 720px, rgba(255,176,102,.16) 0%, rgba(255,160,90,.06) 55%, rgba(255,150,80,0) 100%), radial-gradient(ellipse 180px 160px at 460px 860px, rgba(255,190,125,.14) 0%, rgba(255,175,110,0) 100%)"></div>
-  <div class="cool" style="opacity:0.1"></div><div class="vig"></div>
-</div></div>
-<!-- a3: p1/s6a-thumb 16.30 to 18.35 -->
-<div class="shot" id="s1-a3" style="opacity:0"><div class="kb" id="s1-a3kb">
-  <img class="panel" src="assets/img/p1/s6a-thumb.png" alt="" />
-  <div class="scr ui"><div class="lock" id="s1-zalock">
-    <img class="wp" src="assets/img/p1/s6-photo.png" alt="" />
-    <div class="tint"></div>
-    <svg class="lk" viewBox="0 0 40 52"><rect x="4" y="22" width="32" height="26" rx="6" fill="#fff"/><path d="M11 22 V15 A9 9 0 0 1 29 15 V22" stroke="#fff" stroke-width="5" fill="none"/></svg>
-    <div class="tm">11:06</div>
-    <div class="inc" id="s1-zain">
-      <div class="iname">Neha</div><div class="isub">Incoming call</div>
-      <div class="crow">
-        <div class="cbtn end"><svg viewBox="0 0 64 64"><path d="M8 36 C20 24 44 24 56 36 L52 44 L42 40 L41 33 C35 31 29 31 23 33 L22 40 L12 44 Z" fill="#fff"/></svg></div>
-        <div class="cbtn ans" id="s1-zaans"><i class="rip" id="s1-zarip"></i><svg viewBox="0 0 64 64"><path d="M8 36 C20 24 44 24 56 36 L52 44 L42 40 L41 33 C35 31 29 31 23 33 L22 40 L12 44 Z" fill="#fff" transform="rotate(-135 32 34)"/></svg></div>
-        <div class="cbtn"><svg viewBox="0 0 64 64"><path d="M10 14 H54 A4 4 0 0 1 58 18 V42 A4 4 0 0 1 54 46 H26 L14 56 V46 H10 A4 4 0 0 1 6 42 V18 A4 4 0 0 1 10 14 Z" fill="#fff"/></svg></div>
-      </div>
-    </div>
-  </div><div class="call" id="s1-zacall" style="opacity:0">
-    <img class="cbg" src="assets/img/p1/s6-photo.png" alt="" />
-    <img class="cwp" src="assets/img/p1/s6-photo.png" alt="" />
-    <div class="ctop"></div><div class="cbot"></div>
-    <div class="cst"><span>11:06</span>
-      <svg viewBox="0 0 120 40" class="cgl"><g fill="#fff"><rect x="0" y="26" width="8" height="12" rx="2"/><rect x="12" y="19" width="8" height="19" rx="2"/><rect x="24" y="11" width="8" height="27" rx="2"/><rect x="36" y="3" width="8" height="35" rx="2" opacity=".45"/></g>
-        <rect x="62" y="8" width="48" height="26" rx="6" fill="none" stroke="#fff" stroke-width="3"/><rect x="66" y="12" width="26" height="18" rx="3" fill="#fff"/><rect x="112" y="16" width="5" height="10" rx="2" fill="#fff"/></svg></div>
-    <div class="cname" id="s1-zaname">Neha</div>
-    <div class="ctime"><span id="s1-zt4">0:04</span><span id="s1-zt5" style="opacity:0">0:05</span><span id="s1-zt6" style="opacity:0">0:06</span></div>
-    <div class="crow">
-      <div class="cbtn"><svg viewBox="0 0 64 64"><rect x="24" y="8" width="16" height="30" rx="8" fill="#fff"/><path d="M16 30 A16 16 0 0 0 48 30" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M32 46 V56 M24 56 H40" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg></div>
-      <div class="cbtn spk"><svg viewBox="0 0 64 64"><path d="M10 25 H20 L33 14 V50 L20 39 H10 Z" fill="#fff"/><path d="M40 24 A11 11 0 0 1 40 40" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/><path d="M45 17 A20 20 0 0 1 45 47" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/></svg><div class="spon" id="s1-zspon"><svg viewBox="0 0 64 64"><path d="M10 25 H20 L33 14 V50 L20 39 H10 Z" fill="#2A2233"/><path d="M40 24 A11 11 0 0 1 40 40" stroke="#2A2233" stroke-width="4.5" fill="none" stroke-linecap="round"/><path d="M45 17 A20 20 0 0 1 45 47" stroke="#2A2233" stroke-width="4.5" fill="none" stroke-linecap="round"/></svg></div></div>
-      <div class="cbtn end"><svg viewBox="0 0 64 64"><path d="M8 36 C20 24 44 24 56 36 L52 44 L42 40 L41 33 C35 31 29 31 23 33 L22 40 L12 44 Z" fill="#fff"/></svg></div>
-    </div>
-  </div></div>
-  <img class="panel" src="assets/img/p1/s6a-thumb-front.png" alt="" />
-  <div style="position:absolute;inset:0;mix-blend-mode:soft-light;background:radial-gradient(ellipse 380px 520px at 700px 900px, rgba(255,190,120,.7) 0%, rgba(255,190,120,0) 100%)"></div>
-  <div class="vig"></div>
-</div></div>
-<!-- b: p2/p2s1-c-talk2 18.35 to 20.85 -->
-<div class="shot" id="s1-b" style="opacity:0"><div class="kb" id="s1-bkb">
-  <img class="panel" src="assets/img/p2/p2s1-c-talk2.png" alt="" />
-  <img class="mouth" id="s1-bm0" src="assets/img/mouths/p2s1-c-talk2/mouth0.png" style="left:435.0px;top:504.4px;width:255.0px;height:255.0px;opacity:1" alt="" />
+<!-- o1: p2/p2s1-c-drop2 0.00 to 2.30 -->
+<div class="shot" id="s1-o1" style="opacity:0"><div class="kb" id="s1-o1kb">
+  <img class="panel" src="assets/img/p2/p2s1-c-drop2.png" alt="" />
   <div class="glow" style="background:radial-gradient(ellipse 280px 260px at 565px 680px, rgba(255,176,102,.16) 0%, rgba(255,160,90,.06) 55%, rgba(255,150,80,0) 100%), radial-gradient(ellipse 200px 160px at 585px 930px, rgba(255,190,125,.14) 0%, rgba(255,175,110,0) 100%)"></div>
   <div class="cool" style="opacity:0.1"></div><div class="vig"></div>
 </div></div>
-<!-- c: p2/p2s1-a-talk3 20.85 to 24.75 -->
+<!-- o2: p2/p2s1-b-talk3 2.30 to 5.20 -->
+<div class="shot" id="s1-o2" style="opacity:0"><div class="kb" id="s1-o2kb">
+  <img class="panel" src="assets/img/p2/p2s1-b-talk3.png" alt="" />
+  <img class="mouth" id="s1-o2m0" src="assets/img/mouths/p2s1-b-talk3/mouth0.png" style="left:224.6px;top:630.7px;width:255.3px;height:255.3px;opacity:1" alt="" />
+  <div class="glow" style="background:radial-gradient(ellipse 260px 240px at 360px 760px, rgba(255,176,102,.14) 0%, rgba(255,160,90,.05) 55%, rgba(255,150,80,0) 100%), radial-gradient(ellipse 200px 170px at 480px 1060px, rgba(255,190,125,.16) 0%, rgba(255,175,110,0) 100%)"></div>
+  <div class="cool" style="opacity:0.1"></div><div class="vig"></div>
+</div></div>
+<!-- c: p2/p2s1-a-talk3 5.20 to 8.70 -->
 <div class="shot" id="s1-c" style="opacity:0"><div class="kb" id="s1-ckb">
   <img class="panel" src="assets/img/p2/p2s1-a-talk3.png" alt="" />
   <img class="mouth" id="s1-cm0" src="assets/img/mouths/p2s1-a-talk3/mouth0.png" style="left:171.3px;top:556.7px;width:285.9px;height:285.9px;opacity:1" alt="" /><img class="mouth" id="s1-cm1" src="assets/img/mouths/p2s1-a-talk3/mouth1.png" style="left:171.3px;top:556.7px;width:285.9px;height:285.9px;opacity:0" alt="" /><img class="mouth" id="s1-cm2" src="assets/img/mouths/p2s1-a-talk3/mouth2.png" style="left:171.3px;top:556.7px;width:285.9px;height:285.9px;opacity:0" alt="" /><img class="mouth" id="s1-cm3" src="assets/img/mouths/p2s1-a-talk3/mouth3.png" style="left:171.3px;top:556.7px;width:285.9px;height:285.9px;opacity:0" alt="" />
@@ -251,39 +119,24 @@
   <div class="glow" style="background:radial-gradient(ellipse 260px 240px at 330px 720px, rgba(255,176,102,.16) 0%, rgba(255,160,90,.06) 55%, rgba(255,150,80,0) 100%), radial-gradient(ellipse 180px 160px at 460px 860px, rgba(255,190,125,.14) 0%, rgba(255,175,110,0) 100%)"></div>
   <div class="cool" style="opacity:0.1"></div><div class="vig"></div>
 </div></div>
-<!-- r: p1/s5r-door 24.75 to 25.65 -->
-<div class="shot grey" id="s1-r" style="opacity:0"><div class="kb" id="s1-rkb">
-  <img class="panel" src="assets/img/p1/s5r-door.png" alt="" />
-  <div class="mem"></div>
-</div></div>
-<!-- e: p1/s5r-angry-b 25.65 to 27.85 -->
-<div class="shot grey" id="s1-e" style="opacity:0"><div class="kb" id="s1-ekb">
-  <img class="panel" src="assets/img/p1/s5r-angry-b.png" alt="" />
-  <div class="hdsp" style="width:1440px;height:2552px;transform:translate(-1.69px,-0.00px) scale(0.752351)"><div class="gwrap" style="-webkit-mask-image:url(assets/img/p1/s5r-angry-scr.png);mask-image:url(assets/img/p1/s5r-angry-scr.png)">
-    <div class="gscr" style="transform:matrix3d(0.096300343,-0.087864167,0,-7.8096396e-05,-0.023157893,0.31721053,0,-1.3157894e-05,0,0,1,0,1386,950,0,1)">
-      <div class="gpan" style="transform:translateX(-160px)"><img src="assets/img/p1/s5-game.png" alt="" /></div>
-      <div class="hud">
-        <div class="sq">SQUAD: <b>1 LEFT</b></div>
-        <div class="mm"><div class="mmz" style="transform:scale(0.8)"></div><div class="mmw"></div><div class="mmp"></div></div>
-        <div class="team"><i class="ok"><u style="width:38%"></u></i><i class="dn"></i><i class="dn"></i><i class="dn"></i></div>
-        <div class="ammo">24 <s>| 120</s></div>
-        <div class="xh"></div>
-      </div>
-    </div>
+<!-- sp: split freeze (p2s1-hall-up2 | p2s1-a-talk3) 8.70 to 15.37 -->
+<div class="shot" id="s1-sp" style="opacity:0"><div id="s1-spf" style="position:absolute;inset:0">
+  <div class="kb" id="s1-sphkb">
+    <img class="panel" src="assets/img/p2/p2s1-hall-up2.png" alt="" />
+    <div class="glow" style="background:radial-gradient(ellipse 200px 70px at 835px 1345px, rgba(255,170,80,.30) 0%, rgba(255,160,70,0) 100%)"></div>
+    <div class="vig"></div>
+  </div>
+  <div id="s1-spm" style="position:absolute;inset:0;clip-path:inset(0% 100% 0% 0%)"><div class="kb" id="s1-spmkb">
+    <img class="panel" src="assets/img/p2/p2s1-a-talk3.png" alt="" />
+    <img class="mouth" id="s1-spmm0" src="assets/img/mouths/p2s1-a-talk3/mouth0.png" style="left:171.3px;top:556.7px;width:285.9px;height:285.9px;opacity:1" alt="" />
+    <div style="position:absolute;inset:0;mix-blend-mode:multiply;background:rgb(178,214,255)"></div>
+    <div class="glow" style="background:radial-gradient(ellipse 260px 240px at 330px 720px, rgba(255,176,102,.16) 0%, rgba(255,160,90,.06) 55%, rgba(255,150,80,0) 100%), radial-gradient(ellipse 180px 160px at 460px 860px, rgba(255,190,125,.14) 0%, rgba(255,175,110,0) 100%)"></div>
+    <div class="cool" style="opacity:0.10"></div><div class="vig"></div>
   </div></div>
-  <div class="sglow" style="opacity:.55;background:radial-gradient(ellipse 460px 620px at 1080px 860px, rgba(150,200,255,.5) 0%, rgba(150,200,255,0) 100%)"></div>
-  <img class="mouth" id="s1-em0" src="assets/img/mouths/s5r-angry/mouth0.png" style="left:630.3px;top:677.1px;width:255.8px;height:255.8px;opacity:1" alt="" /><img class="mouth" id="s1-em1" src="assets/img/mouths/s5r-angry/mouth1.png" style="left:630.3px;top:677.1px;width:255.8px;height:255.8px;opacity:0" alt="" /><img class="mouth" id="s1-em2" src="assets/img/mouths/s5r-angry/mouth2.png" style="left:630.3px;top:677.1px;width:255.8px;height:255.8px;opacity:0" alt="" /><img class="mouth" id="s1-em3" src="assets/img/mouths/s5r-angry/mouth3.png" style="left:630.3px;top:677.1px;width:255.8px;height:255.8px;opacity:0" alt="" />
-  <div class="mem"></div>
-</div></div>
-<!-- g: p2/p2s1-b-talk3 27.85 to 30.15 -->
-<div class="shot" id="s1-g" style="opacity:0"><div class="kb" id="s1-gkb">
-  <img class="panel" src="assets/img/p2/p2s1-b-talk3.png" alt="" />
-  <img class="mouth" id="s1-gm0" src="assets/img/mouths/p2s1-b-talk3/mouth0.png" style="left:224.6px;top:630.7px;width:255.3px;height:255.3px;opacity:1" alt="" /><img class="mouth" id="s1-gm1" src="assets/img/mouths/p2s1-b-talk3/mouth1.png" style="left:224.6px;top:630.7px;width:255.3px;height:255.3px;opacity:0" alt="" /><img class="mouth" id="s1-gm2" src="assets/img/mouths/p2s1-b-talk3/mouth2.png" style="left:224.6px;top:630.7px;width:255.3px;height:255.3px;opacity:0" alt="" /><img class="mouth" id="s1-gm3" src="assets/img/mouths/p2s1-b-talk3/mouth3.png" style="left:224.6px;top:630.7px;width:255.3px;height:255.3px;opacity:0" alt="" />
-  <div class="glow" style="background:radial-gradient(ellipse 260px 240px at 360px 760px, rgba(255,176,102,.14) 0%, rgba(255,160,90,.05) 55%, rgba(255,150,80,0) 100%), radial-gradient(ellipse 200px 170px at 480px 1060px, rgba(255,190,125,.16) 0%, rgba(255,175,110,0) 100%)"></div>
-  <div class="mem" id="s1-gmem"></div>
-  <div class="cool" style="opacity:0.1"></div><div class="vig"></div>
-</div></div>
-<!-- h: p2/p2s1-a-talk3 30.15 to 31.30 -->
+  <div id="s1-spd" style="position:absolute;top:0;left:0;width:10px;height:1920px;margin-left:-5px;background:linear-gradient(90deg,#05060A 0%,#0B0C14 40%,#2A2230 50%,#0B0C14 60%,#05060A 100%);opacity:0"></div>
+  </div>
+  <div id="s1-spfv" style="position:absolute;inset:0;opacity:0;background:radial-gradient(ellipse 620px 1000px at 50% 45%, rgba(0,0,0,0) 45%, rgba(0,0,0,.45) 100%)"></div></div>
+<!-- h: p2/p2s1-a-talk3 15.37 to 16.64 -->
 <div class="shot" id="s1-h" style="opacity:0"><div class="kb" id="s1-hkb">
   <img class="panel" src="assets/img/p2/p2s1-a-talk3.png" alt="" />
   <img class="mouth" id="s1-hm0" src="assets/img/mouths/p2s1-a-talk3/mouth0.png" style="left:171.3px;top:556.7px;width:285.9px;height:285.9px;opacity:1" alt="" />
@@ -291,13 +144,13 @@
   <div class="glow" style="background:radial-gradient(ellipse 260px 240px at 330px 720px, rgba(255,176,102,.16) 0%, rgba(255,160,90,.06) 55%, rgba(255,150,80,0) 100%), radial-gradient(ellipse 180px 160px at 460px 860px, rgba(255,190,125,.14) 0%, rgba(255,175,110,0) 100%)"></div>
   <div class="cool" style="opacity:0.1"></div><div class="vig"></div>
 </div></div>
-<!-- hc: p2/p2s1-hall-up2 31.30 to 32.50 -->
+<!-- hc: p2/p2s1-hall-up2 16.64 to 17.84 -->
 <div class="shot" id="s1-hc" style="opacity:0"><div class="kb" id="s1-hckb">
   <img class="panel" src="assets/img/p2/p2s1-hall-up2.png" alt="" />
   <div class="glow" style="background:radial-gradient(ellipse 200px 70px at 835px 1345px, rgba(255,170,80,.30) 0%, rgba(255,160,70,0) 100%)"></div>
   <div class="vig"></div>
 </div></div>
-<!-- h2: p2/p2s1-a-talk3 32.50 to 33.35 -->
+<!-- h2: p2/p2s1-a-talk3 17.84 to 18.69 -->
 <div class="shot" id="s1-h2" style="opacity:0"><div class="kb" id="s1-h2kb">
   <img class="panel" src="assets/img/p2/p2s1-a-talk3.png" alt="" />
   <img class="mouth" id="s1-h2m0" src="assets/img/mouths/p2s1-a-talk3/mouth0.png" style="left:171.3px;top:556.7px;width:285.9px;height:285.9px;opacity:1" alt="" />
@@ -305,7 +158,7 @@
   <div class="glow" style="background:radial-gradient(ellipse 260px 240px at 330px 720px, rgba(255,176,102,.16) 0%, rgba(255,160,90,.06) 55%, rgba(255,150,80,0) 100%), radial-gradient(ellipse 180px 160px at 460px 860px, rgba(255,190,125,.14) 0%, rgba(255,175,110,0) 100%)"></div>
   <div class="cool" style="opacity:0.1"></div><div class="vig"></div>
 </div></div>
-<!-- j: p2/p2s1-c-talk2 33.35 to 41.65 -->
+<!-- j: p2/p2s1-c-talk2 18.69 to 26.49 -->
 <div class="shot" id="s1-j" style="opacity:0"><div class="kb" id="s1-jkb">
   <img class="panel" src="assets/img/p2/p2s1-c-talk2.png" alt="" />
   <img class="mouth" id="s1-jm0" src="assets/img/mouths/p2s1-c-talk2/mouth0.png" style="left:435.0px;top:504.4px;width:255.0px;height:255.0px;opacity:1" alt="" /><img class="mouth" id="s1-jm1" src="assets/img/mouths/p2s1-c-talk2/mouth1.png" style="left:435.0px;top:504.4px;width:255.0px;height:255.0px;opacity:0" alt="" /><img class="mouth" id="s1-jm2" src="assets/img/mouths/p2s1-c-talk2/mouth2.png" style="left:435.0px;top:504.4px;width:255.0px;height:255.0px;opacity:0" alt="" /><img class="mouth" id="s1-jm3" src="assets/img/mouths/p2s1-c-talk2/mouth3.png" style="left:435.0px;top:504.4px;width:255.0px;height:255.0px;opacity:0" alt="" />
@@ -313,14 +166,14 @@
   <div class="glow" style="background:radial-gradient(ellipse 280px 260px at 565px 680px, rgba(255,176,102,.16) 0%, rgba(255,160,90,.06) 55%, rgba(255,150,80,0) 100%), radial-gradient(ellipse 200px 160px at 585px 930px, rgba(255,190,125,.14) 0%, rgba(255,175,110,0) 100%)"></div>
   <div class="cool" style="opacity:0.1"></div><div class="vig"></div>
 </div></div>
-<!-- k: p2/p2s1-pillow 41.65 to 43.15 -->
+<!-- k: p2/p2s1-pillow 26.49 to 27.49 -->
 <div class="shot" id="s1-k" style="opacity:0"><div class="kb" id="s1-kkb">
   <img class="panel" src="assets/img/p2/p2s1-pillow.png" alt="" />
   <div class="glow" id="s1-kglow" style="background:radial-gradient(ellipse 330px 250px at 470px 1010px, rgba(255,170,90,.30) 0%, rgba(255,150,70,.10) 60%, rgba(255,150,70,0) 100%)"></div>
   <img class="panel" src="assets/img/p2/p2s1-pillow.png" alt="" id="s1-kdim" style="opacity:0;filter:brightness(.5) saturate(.7);-webkit-mask-image:radial-gradient(ellipse 360px 300px at 470px 1010px, #000 55%, rgba(0,0,0,0) 100%);mask-image:radial-gradient(ellipse 360px 300px at 470px 1010px, #000 55%, rgba(0,0,0,0) 100%)" />
   <div class="cool" style="opacity:0.1"></div><div class="vig"></div>
 </div></div>
-<!-- m: p2/p2s1-hall-up2 43.15 to 46.45 -->
+<!-- m: p2/p2s1-hall-up2 27.49 to 29.70 -->
 <div class="shot" id="s1-m" style="opacity:0"><div class="kb" id="s1-mkb">
   <img class="panel" src="assets/img/p2/p2s1-hall-up2.png" alt="" />
   <img class="panel" src="assets/img/p2/p2s1-hall-mid.png" alt="" id="s1-mmid" style="opacity:0" />
@@ -328,88 +181,52 @@
   <div class="glow" style="background:radial-gradient(ellipse 200px 70px at 835px 1345px, rgba(255,170,80,.30) 0%, rgba(255,160,70,0) 100%)"></div>
   <div class="vig"></div>
 </div></div>
-<!-- m4: p2/p2s1-hall-turn 46.45 to 47.65 -->
-<div class="shot" id="s1-m4" style="opacity:0"><div class="kb" id="s1-m4kb">
-  <img class="panel" src="assets/img/p2/p2s1-hall-turn.png" alt="" />
-  <div class="vig"></div>
-</div></div>
-<!-- m5: p2/p2s1-hall-walk 47.65 to 49.20 -->
-<div class="shot" id="s1-m5" style="opacity:0"><div class="kb" id="s1-m5kb">
-  <img class="panel" src="assets/img/p2/p2s1-hall-walk.png" alt="" />
-  <div class="vig"></div>
-</div></div>
 </div>
-<div class="dip" id="s1-dip"></div>
-<div class="ttl2" id="s1-ttl2"><div class="t1">PART 2</div><div class="rule" id="s1-ttlr"></div><div class="t2" id="s1-ttl2b">Mummy ka birthday</div></div>
+<div class="ttlsc" id="s1-ttlsc"></div>
+<div class="lb lbt" id="s1-lbt"></div><div class="lb lbb" id="s1-lbb"></div>
+<div class="ttl2" id="s1-ttl2"><div class="t1" id="s1-ttlt">PART 2</div><div class="rule" id="s1-ttlr"></div><div class="t2" id="s1-ttl2b">Mummy ka birthday</div></div>
 </div></div>
 <script>
 window.__timelines = window.__timelines || {};
 (function () {
-  // generated by video-p2/s1/make_s1.py (edit there). Scene time 0 = part 2 start. DUR 49.2 = approved s1-audio.mp3
-  // (26.89 s, used untouched, delayed by LEAD 3.50) plus appended silence. Voice times below are VOICE time (add 3.50): Neha 0.50 to 4.83, Mummy 02 5.78 to 8.68,
-  // baked shout 9.98 to 10.75, Mummy 03 12.10 to 14.08, Neha 04 14.43 to 17.30, Mummy 05a 17.68 to 20.40, 05b 20.70 to 24.20.
+  // generated by video-p2/s1/make_s1.py (edit there). v12 (the hook rework): all times come from make_s1.py. Scene time 0 = part 2 start. DUR 29.7.
+  // Voice = two untouched slices of the approved s1-audio.mp3 (A at 0: Neha 01 from 0.22, Mummy 02 5.50 to 8.38; B from 15.52: Neha 04, Mummy 05) + the narrator at 9.66.
   // Every hard cut sits in a voice gap. Sad mode: sine easing only, no pops, no bounce.
-  const SID = "s1", DUR = 49.2;
+  const SID = "s1", DUR = 29.7;
   const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
   const tl = gsap.timeline({ paused: true });
   const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
   const tw = (el, a, b, t, d, ease) => tl.fromTo(el, a, Object.assign({ duration: d, ease: ease || "none", immediateRender: false }, b), t);
 
   // ---- hard cuts
-  const SHOTS = [["p", 0.0, 1.6], ["x", 1.6, 3.0], ["hu", 3.0, 3.8], ["kc", 3.8, 6.8], ["u", 6.8, 7.6], ["pr", 7.6, 11.6], ["a", 11.6, 12.2], ["hh", 12.2, 16.3], ["a3", 16.3, 18.35], ["b", 18.35, 20.85], ["c", 20.85, 24.75], ["r", 24.75, 25.65], ["e", 25.65, 27.85], ["g", 27.85, 30.15], ["h", 30.15, 31.3], ["hc", 31.3, 32.5], ["h2", 32.5, 33.35], ["j", 33.35, 41.65], ["k", 41.65, 43.15], ["m", 43.15, 46.45], ["m4", 46.45, 47.65], ["m5", 47.65, 49.2]];
-  const XF = {"x": 0.5};   // soft dissolves (centred on the cut), every other cut hard
+  const SHOTS = [["o1", 0.0, 2.3], ["o2", 2.3, 5.2], ["c", 5.2, 8.7], ["sp", 8.7, 15.37], ["h", 15.37, 16.64], ["hc", 16.64, 17.84], ["h2", 17.84, 18.69], ["j", 18.69, 26.49], ["k", 26.49, 27.49], ["m", 27.49, 29.7]];
+  const XF = {};   // soft dissolves (centred on the cut), every other cut hard
   SHOTS.forEach(([s, t0], i) => { set0(P(s), { opacity: i === 0 ? 1 : 0 }); if (i > 0) {
     if (XF[s]) { const d = XF[s]; tl.fromTo(P(s), { opacity: 0 }, { opacity: 1, duration: d, ease: "sine.inOut", immediateRender: false }, t0 - d / 2); tl.set(P(SHOTS[i - 1][0]), { opacity: 0 }, t0 + d / 2); }
     else { tl.set(P(SHOTS[i - 1][0]), { opacity: 0 }, t0); tl.set(P(s), { opacity: 1 }, t0); } } });
 
   // ---- one slow whole-panel move per shot (scale <= 1.10; gutter panels start at 1.03)
-  gsap.set(P("pkb"), { transformOrigin: "200px 980px" }); set0(P("pkb"), { scale: 1.030, x: 0, y: 0 });
-  tl.to(P("pkb"), { scale: 1.070, x: 0, y: 0, duration: 1.60, ease: "sine.inOut" }, 0.00);
-  gsap.set(P("xkb"), { transformOrigin: "600px 736px" }); set0(P("xkb"), { scale: 1.030, x: 0, y: 0 });
-  tl.to(P("xkb"), { scale: 1.070, x: -14, y: 0, duration: 1.40, ease: "sine.inOut" }, 1.60);
-  gsap.set(P("hukb"), { transformOrigin: "640px 640px" }); set0(P("hukb"), { scale: 1.030, x: 0, y: 0 });
-  tl.to(P("hukb"), { scale: 1.060, x: 0, y: 0, duration: 0.80, ease: "sine.inOut" }, 3.00);
-  gsap.set(P("kckb"), { transformOrigin: "760px 500px" }); set0(P("kckb"), { scale: 1.040, x: 0, y: 0 });
-  tl.to(P("kckb"), { scale: 1.070, x: 0, y: 0, duration: 1.00, ease: "none" }, 3.80);
-  gsap.set(P("ukb"), { transformOrigin: "600px 640px" }); set0(P("ukb"), { scale: 1.060, x: 0, y: 0 });
-  tl.to(P("ukb"), { scale: 1.080, x: 0, y: 0, duration: 0.80, ease: "sine.inOut" }, 6.80);
-  gsap.set(P("prkb"), { transformOrigin: "352px 758px" }); set0(P("prkb"), { scale: 1.000, x: 0, y: 0 });
-  tl.to(P("prkb"), { scale: 1.040, x: 0, y: 0, duration: 4.00, ease: "sine.inOut" }, 7.60);
-  gsap.set(P("akb"), { transformOrigin: "600px 640px" }); set0(P("akb"), { scale: 1.070, x: 0, y: 0 });
-  tl.to(P("akb"), { scale: 1.080, x: 0, y: 0, duration: 0.60, ease: "sine.inOut" }, 11.60);
-  gsap.set(P("hhkb"), { transformOrigin: "315px 700px" }); set0(P("hhkb"), { scale: 1.020, x: 0, y: 0 });
-  tl.to(P("hhkb"), { scale: 1.050, x: 0, y: 0, duration: 4.10, ease: "sine.inOut" }, 12.20);
-  gsap.set(P("a3kb"), { transformOrigin: "600px 640px" }); set0(P("a3kb"), { scale: 1.040, x: 0, y: 0 });
-  tl.to(P("a3kb"), { scale: 1.070, x: 0, y: 0, duration: 2.05, ease: "sine.inOut" }, 16.30);
-  gsap.set(P("bkb"), { transformOrigin: "60px 300px" }); set0(P("bkb"), { scale: 1.060, x: 0, y: 0 });
-  tl.to(P("bkb"), { scale: 1.100, x: 0, y: 0, duration: 2.50, ease: "sine.inOut" }, 18.35);
+  gsap.set(P("o1kb"), { transformOrigin: "562px 632px" }); set0(P("o1kb"), { scale: 1.040, x: 0, y: 0 });
+  tl.to(P("o1kb"), { scale: 1.075, x: 0, y: 0, duration: 2.30, ease: "sine.inOut" }, 0.00);
+  gsap.set(P("o2kb"), { transformOrigin: "352px 758px" }); set0(P("o2kb"), { scale: 1.030, x: 0, y: 0 });
+  tl.to(P("o2kb"), { scale: 1.070, x: 0, y: 0, duration: 2.90, ease: "sine.inOut" }, 2.30);
   gsap.set(P("ckb"), { transformOrigin: "315px 700px" }); set0(P("ckb"), { scale: 1.030, x: 0, y: 0 });
-  tl.to(P("ckb"), { scale: 1.060, x: 0, y: 0, duration: 3.90, ease: "sine.inOut" }, 20.85);
-  gsap.set(P("rkb"), { transformOrigin: "484px 484px" }); set0(P("rkb"), { scale: 1.030, x: 0, y: 0 });
-  tl.to(P("rkb"), { scale: 1.060, x: 0, y: 0, duration: 0.90, ease: "sine.inOut" }, 24.75);
-  gsap.set(P("ekb"), { transformOrigin: "760px 800px" }); set0(P("ekb"), { scale: 1.040, x: 0, y: 0 });
-  tl.to(P("ekb"), { scale: 1.080, x: 0, y: 0, duration: 2.20, ease: "sine.inOut" }, 25.65);
-  gsap.set(P("gkb"), { transformOrigin: "352px 758px" }); set0(P("gkb"), { scale: 1.000, x: 0, y: 0 });
-  tl.to(P("gkb"), { scale: 1.040, x: 0, y: 0, duration: 2.30, ease: "sine.inOut" }, 27.85);
+  tl.to(P("ckb"), { scale: 1.065, x: 0, y: 0, duration: 3.50, ease: "sine.inOut" }, 5.20);
   gsap.set(P("hkb"), { transformOrigin: "315px 700px" }); set0(P("hkb"), { scale: 1.060, x: 0, y: 0 });
-  tl.to(P("hkb"), { scale: 1.090, x: 0, y: 0, duration: 1.15, ease: "sine.inOut" }, 30.15);
+  tl.to(P("hkb"), { scale: 1.090, x: 0, y: 0, duration: 1.27, ease: "sine.inOut" }, 15.37);
   gsap.set(P("hckb"), { transformOrigin: "640px 640px" }); set0(P("hckb"), { scale: 1.060, x: 0, y: 0 });
-  tl.to(P("hckb"), { scale: 1.070, x: 0, y: 0, duration: 1.20, ease: "sine.inOut" }, 31.30);
+  tl.to(P("hckb"), { scale: 1.070, x: 0, y: 0, duration: 1.20, ease: "sine.inOut" }, 16.64);
   gsap.set(P("h2kb"), { transformOrigin: "315px 700px" }); set0(P("h2kb"), { scale: 1.080, x: 0, y: 0 });
-  tl.to(P("h2kb"), { scale: 1.090, x: 0, y: 0, duration: 0.85, ease: "sine.inOut" }, 32.50);
+  tl.to(P("h2kb"), { scale: 1.090, x: 0, y: 0, duration: 0.85, ease: "sine.inOut" }, 17.84);
   gsap.set(P("jkb"), { transformOrigin: "562px 632px" }); set0(P("jkb"), { scale: 1.030, x: 0, y: 0 });
-  tl.to(P("jkb"), { scale: 1.090, x: 0, y: 0, duration: 8.30, ease: "sine.inOut" }, 33.35);
+  tl.to(P("jkb"), { scale: 1.090, x: 0, y: 0, duration: 7.80, ease: "sine.inOut" }, 18.69);
   gsap.set(P("kkb"), { transformOrigin: "470px 1000px" }); set0(P("kkb"), { scale: 1.000, x: 0, y: 0 });
-  tl.to(P("kkb"), { scale: 1.040, x: 0, y: 0, duration: 1.50, ease: "sine.inOut" }, 41.65);
+  tl.to(P("kkb"), { scale: 1.030, x: 0, y: 0, duration: 1.00, ease: "sine.inOut" }, 26.49);
   gsap.set(P("mkb"), { transformOrigin: "640px 640px" }); set0(P("mkb"), { scale: 1.030, x: 0, y: 0 });
-  tl.to(P("mkb"), { scale: 1.090, x: 0, y: 0, duration: 3.30, ease: "sine.inOut" }, 43.15);
-  gsap.set(P("m4kb"), { transformOrigin: "560px 760px" }); set0(P("m4kb"), { scale: 1.030, x: 0, y: 0 });
-  tl.to(P("m4kb"), { scale: 1.060, x: 0, y: 0, duration: 1.20, ease: "sine.inOut" }, 46.45);
-  gsap.set(P("m5kb"), { transformOrigin: "450px 820px" }); set0(P("m5kb"), { scale: 1.030, x: 0, y: 0 });
-  tl.to(P("m5kb"), { scale: 1.080, x: 0, y: 0, duration: 1.55, ease: "sine.inOut" }, 47.65);
+  tl.to(P("mkb"), { scale: 1.080, x: 0, y: 0, duration: 2.21, ease: "sine.inOut" }, 27.49);
 
-  // ---- lip flap: her voice only (states.json from the Neha-and-shout-muted copy; shot e from the +35 dB shout copy)
-  const FLAPS = [["hh", 12.2, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 2, 2, 3, 3, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 2, 2, 3, 3, 0, 0, 3, 3, 3, 3, 1, 1, 2, 2, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 3, 3, 3, 3, 3, 3, 2, 2, 0, 0, 2, 2, 3, 3, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 2, 2, 1, 1, 2, 2, 3, 3, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0]], ["c", 20.85, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 0, 0, 2, 2, 2, 2, 0, 0, 0, 0, 2, 2, 0, 0, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 1, 1, 1, 1, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0]], ["e", 25.65, [0, 0, 0, 0, 0, 0, 0, 2, 2, 3, 3, 2, 2, 3, 3, 1, 1, 1, 1, 3, 3, 3, 3, 1, 1, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0]], ["g", 27.85, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 3, 3, 2, 2, 1, 1, 3, 3, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 0, 0, 0, 0, 3, 3, 2, 2, 3, 3, 3, 3, 1, 1, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0]], ["j", 33.35, [0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 3, 3, 3, 3, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 1, 1, 3, 3, 2, 2, 0, 0, 1, 1, 2, 2, 2, 2, 1, 1, 3, 3, 2, 2, 2, 2, 3, 3, 1, 1, 3, 3, 2, 2, 3, 3, 2, 2, 0, 0, 3, 3, 2, 2, 2, 2, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 2, 2, 1, 1, 0, 0, 0, 0, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 3, 3, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 3, 3, 3, 3, 1, 1, 3, 3, 3, 3, 2, 2, 0, 0, 0, 0, 0, 0, 2, 2, 3, 3, 3, 3, 0, 0, 0, 0, 3, 3, 2, 2, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]]];
+  // ---- lip flap: her voice only (states.json from the Neha-and-shout-muted copy)
+  const FLAPS = [["c", 5.2, [0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 0, 0, 2, 2, 2, 2, 0, 0, 0, 0, 2, 2, 0, 0, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 1, 1, 1, 1, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]], ["j", 18.69, [0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 3, 3, 3, 3, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 1, 1, 3, 3, 2, 2, 0, 0, 1, 1, 2, 2, 2, 2, 1, 1, 3, 3, 2, 2, 2, 2, 3, 3, 1, 1, 3, 3, 2, 2, 3, 3, 2, 2, 0, 0, 3, 3, 2, 2, 2, 2, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 2, 2, 1, 1, 0, 0, 0, 0, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 3, 3, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 3, 3, 3, 3, 1, 1, 3, 3, 3, 3, 2, 2, 0, 0, 0, 0, 0, 0, 2, 2, 3, 3, 3, 3, 0, 0, 0, 0, 3, 3, 2, 2, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]]];
   FLAPS.forEach(([s, t0, st]) => {
     const el = [0, 1, 2, 3].map((k) => P(s + "m" + k));
     el.forEach((e, k) => set0(e, { opacity: k === 0 ? 1 : 0 }));
@@ -418,66 +235,46 @@ window.__timelines = window.__timelines || {};
     el.forEach((e, k) => tl.set(e, { opacity: k === 0 ? 1 : 0 }, t0 + st.length / 30));
   });
 
-  // ---- shot a: lock screen (1.50), Neha calls at RING_AT (the incoming sheet slides up over the photo), her thumb taps
-  // answer at ANSWER_AT (press and a ring ripple under the thumb), the call screen at CONNECT_AT, speaker ON, timer 0:00 up
-  // v4: the call is ringing when we come back (BACK_AT), the sheet is already up; no caller name until her voice (NAME_AT)
-  set0(P("aname"), { opacity: 1 });   // the tap shot shows "Neha"
-  // ---- v7: 4.60 the RING as his knuckle is about to touch: jolt; 4.80 FREEZE on knock-close (push killed, 1-frame flash, grey)
-  set0(P("kc"), { x: 0, y: 0 }); set0(P("u"), { x: 0, y: 0 });
-  tl.set(P("kc"), { x: 0, y: 14 }, 4.6000); tl.set(P("kc"), { x: -9, y: 0 }, 4.6333); tl.set(P("kc"), { x: 0, y: 6 }, 4.6667); tl.set(P("kc"), { x: -1, y: 1 }, 4.7000); tl.set(P("kc"), { x: -3, y: 0 }, 4.7333); tl.set(P("kc"), { x: -3, y: 0 }, 4.7667); tl.set(P("kc"), { x: 0, y: 0 }, 4.8000);
-  set0(P("kcimg"), { filter: "brightness(1) saturate(1) contrast(1)" });
-  tl.set(P("kcimg"), { filter: "brightness(1.18) saturate(1) contrast(1)" }, 4.8);
-  tl.to(P("kcimg"), { filter: "brightness(0.85) saturate(0.4) contrast(1.06)", duration: 0.10, ease: "sine.out" }, 4.8333);
-  set0(P("kcfv"), { opacity: 0 }); tl.to(P("kcfv"), { opacity: 1, duration: 0.3, ease: "sine.out" }, 4.8);
-  tl.to(P("kckb"), { scale: 1.08, duration: 1.40, ease: "sine.in" }, 5.40);   // imperceptible creep after the stop has read
-  // PART 2 slides in onto the low hit, rule draws, line rises; out before the cut to her room
-  set0(P("ttl2"), { x: -1100, opacity: 0, filter: "blur(10px)" }); tl.set(P("ttl2"), { opacity: 1 }, 4.85);
-  tl.to(P("ttl2"), { x: 0, filter: "blur(0px)", duration: 0.35, ease: "sine.out" }, 4.85);
-  set0(P("ttlr"), { width: 0 }); tl.to(P("ttlr"), { width: 360, duration: 0.30, ease: "sine.out" }, 5.25);
-  set0(P("ttl2b"), { opacity: 0, y: 10 }); tl.to(P("ttl2b"), { opacity: 1, y: 0, duration: 0.30, ease: "sine.out" }, 5.50);
-  tl.to(P("ttl2"), { x: 1100, duration: 0.30, ease: "sine.in" }, 6.45); tl.to(P("ttl2"), { opacity: 0, duration: 0.10, ease: "none" }, 6.65);
-  // her room: the phone ringing in her hand, "Neha"; the phone's own shake on the strike, screen glow pulses
-  tl.set(P("u"), { x: 3, y: 3 }, 6.8000); tl.set(P("u"), { x: -2, y: 1 }, 6.8333); tl.set(P("u"), { x: 1, y: 3 }, 6.8667); tl.set(P("u"), { x: 3, y: -3 }, 6.9000); tl.set(P("u"), { x: 3, y: -3 }, 6.9333); tl.set(P("u"), { x: 0, y: -3 }, 6.9667); tl.set(P("u"), { x: 0, y: 0 }, 7.0000);
-  set0(P("ubloom"), { opacity: 0.4 }); tl.to(P("ubloom"), { opacity: 1, duration: 0.04, ease: "none" }, 6.80); tl.to(P("ubloom"), { opacity: 0.4, duration: 0.3, ease: "sine.out" }, 7.10);
-  // the preparation: prep-fall, then breath, eye, smile dissolve in (0.3 s each), slow
-  [["pb", 8.6], ["pe", 9.6], ["ps", 10.6]].forEach(([id, t]) => { set0(P(id), { opacity: 0 }); tl.to(P(id), { opacity: 1, duration: 0.3, ease: "sine.inOut" }, t - 0.15); });
-  // a3: the connected call screen (speaker ON, "Neha", timer running)
-  set0(P("zalock"), { opacity: 0 }); set0(P("zacall"), { opacity: 1 }); set0(P("zspon"), { opacity: 1 }); set0(P("zaname"), { opacity: 1 });
-  set0(P("zt4"), { opacity: 1 }); set0(P("zt5"), { opacity: 0 }); set0(P("zt6"), { opacity: 0 });
-  tl.set(P("zt4"), { opacity: 0 }, 16.98); tl.set(P("zt5"), { opacity: 1 }, 16.98); tl.set(P("zt5"), { opacity: 0 }, 17.98); tl.set(P("zt6"), { opacity: 1 }, 17.98);
-  // whole-frame vibration on every ring burst (the viewer's own phone buzzing): 30 Hz jitter, eased in and out, overscan 1.012
-  set0(P("shk"), { x: 0, y: 0, filter: "blur(0px)" });
-  tl.set(P("shk"), { x: 1.11, y: -1.43 }, 4.6000); tl.set(P("shk"), { x: 2.86, y: 1.55 }, 4.6333); tl.set(P("shk"), { x: -2.16, y: -0.65 }, 4.6667); tl.set(P("shk"), { x: -4.87, y: -3.68 }, 4.7000); tl.set(P("shk"), { x: 1.73, y: 3.11 }, 4.7333); tl.set(P("shk"), { x: -3.72, y: 2.35 }, 4.7667); tl.set(P("shk"), { x: -1.45, y: 0.55 }, 4.8000); tl.set(P("shk"), { x: 3.82, y: -3.03 }, 4.8333); tl.set(P("shk"), { x: -3.40, y: -0.79 }, 4.8667); tl.set(P("shk"), { x: 4.26, y: -0.83 }, 4.9000); tl.set(P("shk"), { x: 2.30, y: -2.19 }, 4.9333); tl.set(P("shk"), { x: 0.90, y: 1.27 }, 4.9667); tl.set(P("shk"), { x: 0, y: 0 }, 5.0000); tl.set(P("shk"), { filter: "blur(0.7px)" }, 4.6000); tl.set(P("shk"), { filter: "blur(0px)" }, 5.0000); tl.set(P("shk"), { x: -0.08, y: -0.17 }, 5.2000); tl.set(P("shk"), { x: -0.45, y: -0.40 }, 5.2333); tl.set(P("shk"), { x: -0.31, y: 0.14 }, 5.2667); tl.set(P("shk"), { x: 0.65, y: -0.42 }, 5.3000); tl.set(P("shk"), { x: 0.82, y: -0.63 }, 5.3333); tl.set(P("shk"), { x: 0.00, y: 0.49 }, 5.3667); tl.set(P("shk"), { x: 0.80, y: 0.82 }, 5.4000); tl.set(P("shk"), { x: 0.87, y: -0.80 }, 5.4333); tl.set(P("shk"), { x: 0.64, y: -0.87 }, 5.4667); tl.set(P("shk"), { x: -0.06, y: -0.20 }, 5.5000); tl.set(P("shk"), { x: -0.08, y: -0.47 }, 5.5333); tl.set(P("shk"), { x: -0.05, y: 0.10 }, 5.5667); tl.set(P("shk"), { x: 0, y: 0 }, 5.6000); tl.set(P("shk"), { x: 0.10, y: -0.29 }, 6.0000); tl.set(P("shk"), { x: 0.33, y: -0.21 }, 6.0333); tl.set(P("shk"), { x: 0.06, y: -0.29 }, 6.0667); tl.set(P("shk"), { x: 0.30, y: 0.01 }, 6.1000); tl.set(P("shk"), { x: 0.71, y: -0.85 }, 6.1333); tl.set(P("shk"), { x: -0.20, y: 0.97 }, 6.1667); tl.set(P("shk"), { x: -0.95, y: -0.78 }, 6.2000); tl.set(P("shk"), { x: 0.42, y: 0.92 }, 6.2333); tl.set(P("shk"), { x: -0.72, y: -0.54 }, 6.2667); tl.set(P("shk"), { x: 0.29, y: 0.02 }, 6.3000); tl.set(P("shk"), { x: 0.48, y: -0.42 }, 6.3333); tl.set(P("shk"), { x: -0.22, y: -0.17 }, 6.3667); tl.set(P("shk"), { x: 0, y: 0 }, 6.4000); tl.set(P("shk"), { x: -0.11, y: -0.38 }, 6.6000); tl.set(P("shk"), { x: -0.05, y: -1.15 }, 6.6333); tl.set(P("shk"), { x: 0.29, y: -0.70 }, 6.6667); tl.set(P("shk"), { x: -1.22, y: -1.53 }, 6.7000); tl.set(P("shk"), { x: -0.88, y: -0.97 }, 6.7333); tl.set(P("shk"), { x: 2.37, y: 0.77 }, 6.7667); tl.set(P("shk"), { x: 1.81, y: -0.11 }, 6.8000); tl.set(P("shk"), { x: -1.95, y: 0.61 }, 6.8333); tl.set(P("shk"), { x: 1.04, y: 2.11 }, 6.8667); tl.set(P("shk"), { x: -1.83, y: -1.72 }, 6.9000); tl.set(P("shk"), { x: 0.81, y: -0.75 }, 6.9333); tl.set(P("shk"), { x: -0.72, y: -0.63 }, 6.9667); tl.set(P("shk"), { x: 0, y: 0 }, 7.0000); tl.set(P("shk"), { x: 0.54, y: 0.07 }, 8.4000); tl.set(P("shk"), { x: 1.42, y: 0.93 }, 8.4333); tl.set(P("shk"), { x: -0.08, y: -0.68 }, 8.4667); tl.set(P("shk"), { x: -0.81, y: -1.74 }, 8.5000); tl.set(P("shk"), { x: 2.43, y: -0.53 }, 8.5333); tl.set(P("shk"), { x: -0.16, y: -0.55 }, 8.5667); tl.set(P("shk"), { x: 0.27, y: 2.11 }, 8.6000); tl.set(P("shk"), { x: 0.85, y: -0.05 }, 8.6333); tl.set(P("shk"), { x: 0.92, y: 1.41 }, 8.6667); tl.set(P("shk"), { x: 0.49, y: 0.14 }, 8.7000); tl.set(P("shk"), { x: -1.04, y: -1.18 }, 8.7333); tl.set(P("shk"), { x: 0.29, y: 0.38 }, 8.7667); tl.set(P("shk"), { x: 0, y: 0 }, 8.8000); tl.set(P("shk"), { filter: "blur(0.3px)" }, 8.4000); tl.set(P("shk"), { filter: "blur(0px)" }, 8.8000); tl.set(P("shk"), { x: 0.49, y: -0.35 }, 9.0000); tl.set(P("shk"), { x: -0.22, y: -1.38 }, 9.0333); tl.set(P("shk"), { x: 0.31, y: 0.23 }, 9.0667); tl.set(P("shk"), { x: -1.04, y: 0.74 }, 9.1000); tl.set(P("shk"), { x: 1.90, y: -0.34 }, 9.1333); tl.set(P("shk"), { x: 0.59, y: 0.45 }, 9.1667); tl.set(P("shk"), { x: 0.29, y: -1.41 }, 9.2000); tl.set(P("shk"), { x: -2.30, y: 2.34 }, 9.2333); tl.set(P("shk"), { x: 1.55, y: 2.10 }, 9.2667); tl.set(P("shk"), { x: 1.28, y: -1.39 }, 9.3000); tl.set(P("shk"), { x: -0.95, y: -0.26 }, 9.3333); tl.set(P("shk"), { x: 0.23, y: 0.30 }, 9.3667); tl.set(P("shk"), { x: 0, y: 0 }, 9.4000); tl.set(P("shk"), { x: 0.26, y: -0.05 }, 10.8000); tl.set(P("shk"), { x: -0.78, y: 0.32 }, 10.8333); tl.set(P("shk"), { x: -0.50, y: 0.62 }, 10.8667); tl.set(P("shk"), { x: -1.48, y: 1.57 }, 10.9000); tl.set(P("shk"), { x: -2.07, y: 2.34 }, 10.9333); tl.set(P("shk"), { x: 2.33, y: 0.86 }, 10.9667); tl.set(P("shk"), { x: 0.62, y: -1.47 }, 11.0000); tl.set(P("shk"), { x: 0.51, y: -0.26 }, 11.0333); tl.set(P("shk"), { x: 0.42, y: -1.94 }, 11.0667); tl.set(P("shk"), { x: 1.19, y: 0.54 }, 11.1000); tl.set(P("shk"), { x: 0.90, y: 0.82 }, 11.1333); tl.set(P("shk"), { x: -0.73, y: -0.38 }, 11.1667); tl.set(P("shk"), { x: 0, y: 0 }, 11.2000); tl.set(P("shk"), { filter: "blur(0.3px)" }, 10.8000); tl.set(P("shk"), { filter: "blur(0px)" }, 11.2000); tl.set(P("shk"), { x: 0.12, y: -0.17 }, 11.4000); tl.set(P("shk"), { x: -0.79, y: 0.55 }, 11.4333); tl.set(P("shk"), { x: 1.26, y: -0.12 }, 11.4667); tl.set(P("shk"), { x: -0.06, y: 0.17 }, 11.5000); tl.set(P("shk"), { x: 1.01, y: 0.32 }, 11.5333); tl.set(P("shk"), { x: -1.00, y: -0.62 }, 11.5667); tl.set(P("shk"), { x: -1.28, y: -0.53 }, 11.6000); tl.set(P("shk"), { x: -0.61, y: 1.41 }, 11.6333); tl.set(P("shk"), { x: -0.99, y: -1.02 }, 11.6667); tl.set(P("shk"), { x: -0.49, y: 0.08 }, 11.7000); tl.set(P("shk"), { x: 0.78, y: -0.09 }, 11.7333); tl.set(P("shk"), { x: -0.12, y: 0.37 }, 11.7667); tl.set(P("shk"), { x: 0, y: 0 }, 11.8000);
-  set0(P("aans"), { scale: 1 }); tl.to(P("aans"), { scale: 0.9, duration: 0.06, ease: "sine.out" }, 11.9); tl.to(P("aans"), { scale: 1, duration: 0.12, ease: "sine.inOut" }, 11.96);
-  set0(P("arip"), { scale: 1, opacity: 0 }); tl.fromTo(P("arip"), { scale: 1, opacity: 0.85 }, { scale: 1.7, opacity: 0, duration: 0.32, ease: "sine.out", immediateRender: false }, 11.9);
-  set0(P("alock"), { opacity: 1 }); tl.to(P("alock"), { opacity: 0, duration: 0.08, ease: "sine.inOut" }, 11.98);
-  set0(P("acall"), { opacity: 0 }); tl.to(P("acall"), { opacity: 1, duration: 0.08, ease: "sine.inOut" }, 11.98);
-  set0(P("spon"), { opacity: 0 }); tl.to(P("spon"), { opacity: 1, duration: 0.08, ease: "none" }, 12.08);
-  set0(P("t4"), { opacity: 1 }); set0(P("t5"), { opacity: 0 }); set0(P("t6"), { opacity: 0 });
-  tl.set(P("t4"), { opacity: 0 }, 12.98); tl.set(P("t5"), { opacity: 1 }, 12.98);
-  tl.set(P("t5"), { opacity: 0 }, 13.98); tl.set(P("t6"), { opacity: 1 }, 13.98);
-
-
-
-  // ---- the grey memory: a grey dip into it (part 1 S7), and her face (g) opens grey and fades back to colour
-  set0(P("dip"), { opacity: 0 });
-  tl.to(P("dip"), { opacity: 1, duration: 0.15, ease: "sine.inOut" }, 24.60);
-  tl.to(P("dip"), { opacity: 0, duration: 0.20, ease: "sine.inOut" }, 24.75);
-  set0(P("g"), { filter: "grayscale(0.9) brightness(0.78) contrast(0.88)" });
-  tl.to(P("g"), { filter: "grayscale(0) brightness(1) contrast(1)", duration: 0.55, ease: "sine.inOut" }, 27.85);
-  set0(P("gmem"), { opacity: 1 }); tl.to(P("gmem"), { opacity: 0, duration: 0.55, ease: "sine.inOut" }, 27.85);
+  // ---- v12 sp: him outside her door (hall-up2 full frame, a slow push), then the FREEZE at FREEZE_AT: a 1-frame flash,
+  // her half (the lie smile) wipes in from the left over 0.30 s while the hall slides right so his face sits in the right
+  // half; a thin dark seam divides them; v11's freeze grade (brightness .85, saturate .4) and vignette; both halves creep
+  gsap.set(P("sphkb"), { transformOrigin: "640px 600px" }); set0(P("sphkb"), { scale: 1.03, x: 0, y: 0 });
+  tl.to(P("sphkb"), { scale: 1.05, duration: 0.80, ease: "none" }, 8.7);
+  tl.to(P("sphkb"), { x: 170, duration: 0.30, ease: "sine.inOut" }, 9.5);
+  tl.to(P("sphkb"), { scale: 1.08, duration: 5.57, ease: "sine.inOut" }, 9.80);
+  gsap.set(P("spmkb"), { transformOrigin: "315px 700px" }); set0(P("spmkb"), { scale: 1.03, x: -20 });
+  tl.to(P("spmkb"), { scale: 1.065, x: 0, duration: 5.87, ease: "sine.inOut" }, 9.5);
+  set0(P("spm"), { clipPath: "inset(0% 100% 0% 0%)" });
+  tl.to(P("spm"), { clipPath: "inset(0% 50% 0% 0%)", duration: 0.30, ease: "sine.inOut" }, 9.5);
+  set0(P("spd"), { x: 0, opacity: 0 }); tl.set(P("spd"), { opacity: 1 }, 9.5);
+  tl.to(P("spd"), { x: 540, duration: 0.30, ease: "sine.inOut" }, 9.5);
+  set0(P("spf"), { filter: "brightness(1) saturate(1) contrast(1)" });
+  tl.set(P("spf"), { filter: "brightness(1.18) saturate(1) contrast(1)" }, 9.5);
+  tl.to(P("spf"), { filter: "brightness(0.85) saturate(0.4) contrast(1.06)", duration: 0.10, ease: "sine.out" }, 9.5333);
+  set0(P("spfv"), { opacity: 0 }); tl.to(P("spfv"), { opacity: 1, duration: 0.3, ease: "sine.out" }, 9.5);
+  // the cinematic title moment (silent, v9 to v11): bars and PART 2 together, the narrator, 0.5 s of silence, then the
+  // title fades and the bars slide out, and we are back in her room at BACK_AT
+  set0(P("lbt"), { y: -215 }); set0(P("lbb"), { y: 215 });
+  tl.to(P("lbt"), { y: 0, duration: 0.6, ease: "sine.inOut" }, 9.5); tl.to(P("lbb"), { y: 0, duration: 0.6, ease: "sine.inOut" }, 9.5);
+  set0(P("ttl2"), { opacity: 0, scale: 1.04 }); tl.to(P("ttl2"), { opacity: 1, scale: 1.0, duration: 0.7, ease: "sine.out" }, 9.70);
+  set0(P("ttlt"), { letterSpacing: "2px" }); tl.to(P("ttlt"), { letterSpacing: "14px", duration: 2.2, ease: "sine.out" }, 9.70);
+  set0(P("ttlr"), { width: 0 }); tl.to(P("ttlr"), { width: 360, duration: 0.7, ease: "sine.inOut" }, 10.00);
+  set0(P("ttl2b"), { opacity: 0, y: 8 }); tl.to(P("ttl2b"), { opacity: 1, y: 0, duration: 0.6, ease: "sine.out" }, 10.10);
+  set0(P("ttlsc"), { opacity: 0 }); tl.to(P("ttlsc"), { opacity: 1, duration: 0.7, ease: "sine.out" }, 9.70);
+  tl.to([P("ttl2"), P("ttlsc")], { opacity: 0, duration: 0.40, ease: "sine.in" }, 14.82);
+  tl.to(P("lbt"), { y: -215, duration: 0.5, ease: "sine.inOut" }, 14.87); tl.to(P("lbb"), { y: 215, duration: 0.5, ease: "sine.inOut" }, 14.87);
 
   // ---- shot j: the call ends, the smile drops at once (c-drop, a face-only edit, on the same push)
-  set0(P("jdrop"), { opacity: 0 }); tl.set(P("jdrop"), { opacity: 1 }, 40.35);
-  const jc = P("jcheek"); if (jc) { set0(jc, { opacity: 0 }); tl.set(jc, { opacity: 1 }, 40.35); }
+  set0(P("jdrop"), { opacity: 0 }); tl.set(P("jdrop"), { opacity: 1 }, 25.69);
+  const jc = P("jcheek"); if (jc) { set0(jc, { opacity: 0 }); tl.set(jc, { opacity: 1 }, 25.69); }
 
   // ---- shot k: the glow leaking from under the phone dies away
-  const kg = P("kglow"); if (kg) { set0(kg, { opacity: 1 }); tl.to(kg, { opacity: 0, duration: 0.6, ease: "sine.inOut" }, 41.85); }
-  const kd = P("kdim"); if (kd) { set0(kd, { opacity: 0 }); tl.to(kd, { opacity: 1, duration: 0.6, ease: "sine.inOut" }, 41.85); }
+  const kg = P("kglow"); if (kg) { set0(kg, { opacity: 1 }); tl.to(kg, { opacity: 0, duration: 0.6, ease: "sine.inOut" }, 26.69); }
+  const kd = P("kdim"); if (kd) { set0(kd, { opacity: 0 }); tl.to(kd, { opacity: 1, duration: 0.6, ease: "sine.inOut" }, 26.69); }
 
   // ---- shot m: hand up, then the hand comes down (a drawn pose, dissolved in 0.5 s; the room is pixel-identical)
   set0(P("mmid"), { opacity: 0 }); set0(P("mdown"), { opacity: 0 });
-  tl.set(P("mmid"), { opacity: 1 }, 44.35); tl.set(P("mdown"), { opacity: 1 }, 45.25); tl.set(P("mmid"), { opacity: 0 }, 45.30);
+  tl.set(P("mmid"), { opacity: 1 }, 28.09); tl.set(P("mdown"), { opacity: 1 }, 28.69); tl.set(P("mmid"), { opacity: 0 }, 28.74);
 
   tl.set({}, {}, DUR);
   window.__timelines[SID] = tl;

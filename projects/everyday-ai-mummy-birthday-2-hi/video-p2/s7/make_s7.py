@@ -1,22 +1,24 @@
-# Generates video/compositions/s7.html AND video-p2/s7/foley.txt (part 2, S7: her door, 11:55; the sorry he cannot say,
-# the card).   python3 video-p2/s7/make_s7.py   (--dur prints the scene length, --lead the voice offset, --start <shot>)
-# Plan: video-p2/s7/STORYBOARD.md (shot table, sound list, music plan). Audio APPROVED and FIXED:
-# media/voice/s7/approved/s7-audio.mp3 (the six beats back to back, 26.00 s) laid at LEAD = 5.24. Every cut and flap
-# window is on the voice windows RE-MEASURED on the beat wavs (20 ms RMS, speech over -40 dBFS, any sound over -45;
-# they match the storyboard's table to 0.02 s), scene time:
-#   01 MUMMY "Khaana kha liya, beta?" 5.50-7.00 | 02 BETA (off) "Abhi" 7.65-8.17 "nahi..." 8.51-9.51
-#   03 BETA gulp 10.80-10.92, "Mummy," 11.44-11.96, "woh..." 12.22-12.68, "shaam ko..." 13.06-14.10, "main..." 14.44-15.00
-#   04 MUMMY "Arre," 15.37-15.81 "koi baat nahi, beta..." 16.21-17.37 "busy the na tum." 17.93-18.95 "Sab theek hai." 19.51-20.19
-#   05 MUMMY "Achha..." 21.59-23.07, soft laugh 23.19-23.79, "ye peeche kya chhupa rahe ho?" 24.11-25.83
-#   06 BETA hesitation breath 27.15-27.57, "Happy birthday... Mummy." 28.19-29.37, the hold to 31.24
-# Lip flap: states.json = scripts/lipflap.py on s7-audio.mp3 (voice time; frame 0 = LEAD) with the laugh capped at 2
-#   (.venv-voice/bin/python scripts/lipflap.py media/voice/s7/approved/s7-audio.mp3 30 --cap 17.95 18.55 2),
-#   gated to the ON-SCREEN speaker's windows; mouth0 everywhere else. Mummy's soft lines never open to the wide
-#   "aa" (3 -> 2): a whisper-level tender voice. No mouth overlay on a shot that dissolves to a face edit.
-# SAD / quiet mode: no stickers, no pops, sine easing only, every shot one whole-panel push; pose changes are drawn panels
-# (two face-only dissolves, the other pose changes hard swaps, see the note above SHOTS). The card art (front composite, thumb, inside
-# words) is baked by make_art.py. The clock hands are our own SVG on the blank dial (P1 s8.html recipe), 11:55.
-import json, math, re, subprocess, sys
+# Generates video/compositions/s7.html AND video-p2/s7/foley.txt (part 2, S7 v5 render = STORYBOARD-v4, the CARD REWORK,
+# with the DECIDED fallback for the line: pov-him holds his breath only, the whole "Happy birthday... Mummy." plays over
+# HER face on ots2-offer-v4, as approved; CARD-ASSETS.md "DECIDED").   python3 video-p2/s7/make_s7.py   (--dur scene length, --lead voice offset,
+# --start <shot>, --crops the crop boxes as JSON for make_art.py)
+# Plan: video-p2/s7/STORYBOARD-v4.md over STORYBOARD-v3.md (shots 1 to 14 as v3 with the v4 art swaps). Audio APPROVED and FIXED, never re-cut:
+# video-p2/s7/voice-src.wav = assemble_voice.py (s7-audio.mp3 0.00 to 21.63 + beats/06-hb-cut.wav + beats/07-reply.wav,
+# 27.79 s) laid at LEAD = 9.59. Voice windows RE-MEASURED on that file (20 ms RMS, speech over -40 dBFS, any sound over
+# -45): they match the storyboard's table to 0.04 s, scene time:
+#   01 MUMMY "Khaana kha liya, beta?" 9.85-11.35 | 02 BETA (off) "Abhi" 12.01-12.51 "nahi..." 12.85-13.87
+#   03 BETA gulp 15.13-15.27, "Mummy," 15.79-16.31, "woh..." 16.57-17.01, "shaam ko..." 17.41-18.45, "main..." 18.79-19.35
+#   04 MUMMY "Arre," 19.71-20.17 "koi baat nahi, beta..." 20.55-21.73 "busy the na tum." 22.27-23.31 "Sab theek hai." 23.87-24.55
+#   05 MUMMY "Achha..." 25.93-27.43, soft laugh 27.53-28.15, "ye peeche kya chhupa rahe ho?" 28.47-30.17
+#   06 BETA breath 31.59-31.83, "Happy birthday... Mummy." 32.57-33.71 (-4 dB baked in the beat file)
+#   07 MUMMY laugh 34.69-34.95, "Thank you," 35.21-35.91, "thank you" 36.17-36.85, "beta!" 36.93-37.17
+# Lip flap: states.json = scripts/lipflap.py on voice-src.wav (voice time; frame 0 = LEAD), the beat 05 laugh capped at 2
+#   (.venv-voice/bin/python scripts/lipflap.py video-p2/s7/voice-src.wav 30 --cap 17.95 18.55 2 > video-p2/s7/states.json),
+#   gated to the ON-SCREEN speaker's windows; mouth0 everywhere else.
+# SAD / quiet mode: no stickers, no pops, sine easing only, every shot one whole-panel push (max 1.10); pose changes are
+# drawn panels joined by hard swaps (start == end) or face-only dissolves. The card art (front composite, inside words)
+# and the v3 CROPS are baked by make_art.py. The clock hands are our own SVG on the blank dial (P1 s8.html recipe), 11:55.
+import json, re, sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -27,102 +29,110 @@ from p2lib import fit, BASE_CSS, FW, FH
 
 SID = "s7"
 IMG = ROOT / "video/assets/img"
-# v2 (review 1, Sourabh 2026-10-06): the KNOCK is a visible action in silence. The music is out by the end of the clock
-# shot; fist back -> hit (knock 1) -> back -> hit (knock 2), 0.70 s apart, hard swaps with the sound on the hit frame,
-# then a held beat of silence before her side. The opening grows by SH; everything from the old 2.10 (her side) on is
-# shifted by SH. The table below keeps the storyboard's (v1) times; X() maps them to v2 scene time.
-SH = 1.35
-KNOCK = [("back", 1.20), ("hit", 1.75), ("back", 2.00), ("hit", 2.45), ("back", 2.70)]   # pose changes; the knocks on the hits
+LEAD, DUR = 9.59, 51.45
+
+# ---- STAND-INS: art not made yet (image limit). While the real file is missing from media/art, the shot uses the stand-in.
+# When the real one lands (and make_art.py has copied/cropped it), it is used automatically; then delete its line here.
+STANDIN = {}   # empty since 2026-10-06 late: untie, press, press-up, pov-thumb, palm-close2 all drawn (ART-MAP "the last five edits")
+# ---- the v3 framing fix by CROP (ART-MAP "S7 v3 framing fix by CROP"): hd box x, y, width (9:16), the SAME box for a family
+OTS2C = (160, 470, 920)
+CROP = {n: OTS2C for n in ("ots2", "ots2-v4", "ots2-down-v4", "ots2-offer-v4", "ots2-offer-hb-v4", "ots2-take", "ots2-recog-soft",
+                           "ots2-press-v4", "ots2-press-up-v4")}      # "ots2" = the mouth set's frame (MOUTH below)
+CROP["two-step-v4"] = (240, 620, 960)
+POVC = (264, 420, 960)          # pov-him and pov-grin: ONE box (the rhyme), him head to knees, closer than the two-step
+for n in ("pov-him", "pov-grin"): CROP[n] = POVC
+PALMC = (220, 400, 1000)        # palm-v4 / v4b / v4c: one box, both people bigger than in the two-step (never wider)
+for n in ("palm-v4", "palm-v4b", "palm-v4c"): CROP[n] = PALMC
+CROP["hide-v4"] = (0, 0, 950)   # drops the rug strip left below y 1690 (ART-MAP)
+
+def real(n): return (ROOT / f"media/art/p2s7-{n}-hd.png").exists()
+def pan(n):
+    """panel path for a p2s7 name, through the stand-in map"""
+    if n in STANDIN and not real(n): n = STANDIN[n]
+    return f"p2/p2s7-{n}"
+ACTIVE_STANDINS = {k: v for k, v in STANDIN.items() if not real(k)}
+
+def cpt(n, x, y):
+    """hd panel px -> px of the cropped panel as make_art.py saves it (1440 wide)"""
+    if n not in CROP: return (x, y)
+    cx, cy, w = CROP[n]; f = 1440 / w
+    return (round((x - cx) * f), round((y - cy) * f))
+
+# ---- shot table, v3 scene time (STORYBOARD-v3). Each row:
+# (sid, panel, t0, t1, (scale from, to), view centre from, to [panel px of the file in assets], base mouth key or None,
+#  [(pose panel, t0, t1, mouth key or None)] layers: t0 == t1 is a HARD swap, else a dissolve, cool grade, note)
+FACE = {"door": (750, 830), "mum": (770, 930), "mumeye": (770, 890), "him": (665, 820), "himeye": (665, 780)}
+KNOCK_C = (700, 730)                          # between the fist back and the knuckles on the door, p2s7-knock-* hd px
+KNOCK = [("back", 1.20), ("hit", 1.75), ("back", 2.00), ("hit", 2.45), ("back", 2.70)]
 HITS = [t for k, t in KNOCK if k == "hit"]
-# v2 G (Sourabh): after her side, HIS side waiting: p2s7-stepback (he has stepped back to the middle of the hall) in
-# silence with the clock, then her latch and a 0.4 s dissolve to p2s7-dooropen (a hand's width, her warm light over him,
-# her shape in the gap) with a very soft creak, then her face. This inserts DOOR_SB + DOOR_OPEN before the old 4.55.
-DOOR_SB, DOOR_OPEN = 1.80, 1.20
-SH2 = SH + DOOR_SB + DOOR_OPEN
-XMAP = [(2.10, SH), (4.55, SH2)]                          # v1 time from which each shift applies
-def X(t):
-    d = 0.0
-    for a, k in XMAP:
-        if t >= a - 1e-9: d = k
-    return round(t + d, 3)
-LEAD = X(5.24)
-DUR = X(48.00)
-# Pose changes whose start == end are HARD swaps (v1 render, frames checked at full size): him -> him-up (0.3 s) and
-# recog -> read (0.5 s) dissolves showed doubled, ghosted eyes mid-way; thumb -> thumb-on showed a see-through thumb even
-# at 0.15 s (S4's lesson). The face-only ots -> ots-hb (0.6 s) and palm -> palm2 (0.4 s) dissolves stay: clean mid-way.
-
-# (shot, panel, start, end, (scale from, to), view centre from, view centre to [panel px], [(pose, t0, t1)] dissolves,
-#  hard swap (pose, t) or None, mouth set or None, cool grade, note)
-SB_C = (800, 900)          # between him (645,725) and the door gap, p2s7-stepback hd px
-PALM_C = (790, 980)        # between their faces (him 680,975; her 905,985) in the ribbon-loose p2s7-palm
-KNOCK_C = (700, 730)       # between the fist back (475,725) and the knuckles on the door (910,700), p2s7-knock-* hd px
-FACE = {"door": (750, 830), "mum": (770, 930), "mumeye": (770, 890), "him": (665, 820), "himeye": (665, 780),
-        "ots": (882, 930), "otseye": (882, 890), "otschin": (882, 1000)}
+SB_C0, SB_C1 = (800, 900), (1198, 700)        # stepback: between him and the door -> the lit gap (dooropen-braid gap x 1182..1214)
+O2_EYE = cpt("ots2", 835, 840); O2_FACE = cpt("ots2", 840, 880); O2_CHIN = cpt("ots2", 840, 960)   # her face in the ots2 family
+O2_CARD = cpt("ots2", 820, 1150)              # between her face and the card at her chest
+TS_HIM, TS_MID = cpt("two-step-v4", 500, 1100), cpt("two-step-v4", 760, 1100)
+PH_C = cpt("pov-him", 735, 1075)                # between his face and the card
+PG_C = cpt("pov-grin", 722, 1000)               # his grin, the card still in frame
+PC_C, PT_C = (720, 1430), (552, 1529)           # pov-card: the drawing; the drawn boy's face (no crop)
+PM_C = cpt("palm-v4", 710, 760)                 # between their faces
+HI_C = cpt("hide-v4", 330, 1060)   # two-step: on him, then between them
+D2_C0 = FACE["door"]; D2_C1 = (FACE["door"][0] - 40, FACE["door"][1] + 40)
 SHOTS = [
-    ("ck", "p1/s8a-clock",       0.00,  1.20, (1.03, 1.06), (801, 840), (801, 840), [], None, None, .10, "the hall clock, 11:55 (white sliver right: from 1.03)"),
-    ("kc", "p2/p2s1-knock-close", 1.20, 2.10, (1.03, 1.06), (1000, 640), (1000, 640), [], None, None, 0, "the knock: back, hit, back, hit, then the held silence"),
-    ("pl", "p2/p2s1-pillow",     2.10,  2.95, (1.00, 1.04), (620, 1350), (620, 1350), [], None, None, .10, "her side: the knocks, the phone face down"),
-    ("dp", "p2/p2s7-dupatta",    2.95,  4.55, (1.00, 1.04), (700, 1000), (700, 1000), [], None, None, .06, "the dupatta pulled on, eyes closed, one breath"),
-    ("d1", "p2/p2s7-door",       4.55,  7.53, (1.00, 1.04), FACE["door"], FACE["door"], [], None, "door", .04, "the put-on smile; Khaana kha liya, beta?"),
-    ("m1", "p2/p2s7-mum",        7.53, 10.70, (1.00, 1.03), FACE["mumeye"], FACE["mumeye"], [], None, None, .03, "listening: Abhi... nahi..."),
-    ("h1", "p2/p2s7-him",       10.70, 13.00, (1.00, 1.07), FACE["him"], FACE["him"], [], None, "him", .06, "the gulp; Mummy, woh..."),
-    ("m2", "p2/p2s7-mum",       13.00, 17.40, (1.00, 1.05), FACE["mum"], FACE["mum"], [], None, "mum", .03, "LONG HOLD 1: shaam ko... main... / Arre, koi baat nahi, beta..."),
-    ("h2", "p2/p2s7-him",       17.40, 18.60, (1.04, 1.10), FACE["him"], FACE["him"], [], None, None, .06, "her kindness lands on him"),
-    ("m3", "p2/p2s7-mum",       18.60, 20.85, (1.02, 1.05), FACE["mumeye"], FACE["mumeye"], [], None, "mum", .03, "...tum. Sab theek hai. Then the silent hold"),
-    ("d2", "p2/p2s7-door",      20.85, 25.95, (1.00, 1.05), FACE["door"], (FACE["door"][0] - 40, FACE["door"][1] + 40), [], None, "door", .04, "concern, then the tease (drift 30 frame px left and down)"),
-    ("h3", "p2/p2s7-him",       25.95, 28.05, (1.03, 1.10), FACE["himeye"], FACE["himeye"], [("p2/p2s7-him-up", 26.90, 26.90)], None, None, .06, "caught; he looks up"),
-    ("ot", "p2/p2s7-ots",       28.05, 31.30, (1.00, 1.05), FACE["otseye"], FACE["otseye"], [("p2/p2s7-ots-hb", 29.45, 30.05)], None, None, .03, "LONG HOLD 2: Happy birthday... Mummy."),
-    ("hd", "p2/p2s7-hand",      31.30, 32.80, (1.03, 1.06), (730, 1050), (730, 1050), [], None, None, 0, "the handover (sliver left: from 1.03)"),
-    ("c1", "p2/p2s7-thumb",     32.80, 34.00, (1.00, 1.03), (700, 760), (700, 760), [], None, None, 0, "THE CARD FRONT: the viewer first"),
-    ("rc", "p2/p2s7-ots-recog", 34.00, 37.40, (1.00, 1.03), FACE["otseye"], FACE["otseye"], [], ("p2/p2s7-ots-read", 36.30), None, .03, "LONG HOLD 3: recognition, the near-silence"),
-    ("c2", "p2/p2s7-thumb",     37.40, 38.90, (1.03, 1.07), (700, 760), (559, 904), [("p2/p2s7-thumb-on", 37.90, 37.90)], None, None, 0, "her thumb on the drawn boy's face"),
-    ("in", "p2/p2s7-inside",    38.90, 41.80, (1.20, 1.24), (435, 730), (435, 730), [], None, None, 0, "the inside, legible (POV insert pushed for a 56 px cap)"),
-    ("rd", "p2/p2s7-ots-read",  41.80, 44.60, (1.00, 1.04), FACE["otschin"], FACE["otschin"], [], None, None, .03, "she reads: the long blink held (review 1: no reset to the recognition face)"),
-    ("pm", "p2/p2s7-palm",      44.60, 48.00, (1.00, 1.10), PALM_C, PALM_C, [("p2/p2s7-palm2", 46.30, 46.70)], None, None, .04, "THE PALM; cut before any hug"),
+    ("ck", "p1/s8a-clock",         0.00,  1.20, (1.03, 1.06), (801, 840), (801, 840), None, [], .10, "the hall clock, 11:55"),
+    ("kc", "p2/p2s7-knock-back",   1.20,  3.45, (1.03, 1.06), KNOCK_C, KNOCK_C, None, [], 0, "the knock: back, hit, back, hit, then the held silence"),
+    ("pl", "p2/p2s1-pillow",       3.45,  4.30, (1.00, 1.04), (620, 1350), (620, 1350), None, [], .10, "her side: the phone face down"),
+    ("dp", pan("dupatta"),         4.30,  5.90, (1.00, 1.04), (700, 1000), (700, 1000), None, [], .06, "the dupatta pulled on, eyes closed, one breath"),
+    ("sb", pan("stepback"),        5.90,  8.90, (1.00, 1.08), SB_C0, SB_C1, None, [(pan("dooropen-braid"), 7.70, 8.10, None)], .06,
+     "he waits mid-hall; the latch; the door opens a hand's width (her braid in the gap)"),
+    ("d1", pan("door-v4"),            8.90, 11.88, (1.00, 1.04), FACE["door"], FACE["door"], "door", [], .04, "the put-on smile; Khaana kha liya, beta?"),
+    ("m1", pan("mum-hand-v4"),       11.88, 15.05, (1.00, 1.03), FACE["mumeye"], FACE["mumeye"], None, [], .03, "listening: Abhi... nahi..."),
+    ("h1", pan("him"),            15.05, 17.35, (1.00, 1.05), FACE["him"], FACE["him"], "him", [], .06, "the gulp; Mummy, woh..."),
+    ("m2", pan("mum-hand-v4"),       17.35, 21.75, (1.00, 1.05), FACE["mum"], FACE["mum"], "mum", [], .03, "LONG HOLD 1: shaam ko... main... / Arre, koi baat nahi, beta..."),
+    ("h2", pan("him"),            21.75, 22.95, (1.07, 1.10), FACE["him"], FACE["him"], None, [], .06, "her kindness lands on him"),
+    ("m3", pan("mum-hand-v4"),       22.95, 24.60, (1.02, 1.04), FACE["mumeye"], FACE["mumeye"], "mum", [], .03, "...tum. Sab theek hai."),
+    ("d2", pan("door-concern-v4"), 24.60, 27.30, (1.00, 1.04), D2_C0, D2_C1, None,
+     [(pan("door-tease-v4"), 25.89, 25.89, "tease"), (pan("door-notice-v4"), 26.55, 26.55, "notice")], .04,
+     "concern held 1.29 s, then the bright Achha..., then her eyes drop to his hidden hand"),
+    ("hi", pan("hide-v4"),        27.30, 28.36, (1.00, 1.06), HI_C, HI_C, None, [], .04, "INSERT: his hand presses the card out of sight (her laugh)"),
+    ("d3", pan("door-tease-v4"),     28.36, 30.30, (1.04, 1.06), D2_C1, D2_C1, "tease", [], .04, "ye peeche kya chhupa rahe ho?"),
+    # ---- v4 tail (STORYBOARD-v4 from 30.30, the DECIDED fallback at 31.75 / 32.55)
+    ("h3", pan("him"),            30.30, 31.10, (1.07, 1.09), FACE["himeye"], FACE["himeye"], None, [(pan("him-up"), 30.70, 30.70, None)], .06, "caught; he looks up (held 0.40)"),
+    ("ts", pan("two-step-v4"),    31.10, 31.75, (1.00, 1.04), TS_HIM, TS_MID, None, [], .04, "the step to arm's length, the card lifted to his chest"),
+    ("ph", pan("pov-him"),        31.75, 32.55, (1.00, 1.03), PH_C, PH_C, None, [], .03, "HER POV: the photo come alive, his breath only (fallback, no flap)"),
+    ("of", pan("ots2-offer-v4"),  32.55, 34.50, (1.00, 1.04), O2_EYE, O2_EYE, None, [(pan("ots2-offer-hb-v4"), 33.05, 33.60, None)], .03,
+     "LONG HOLD 2: Happy birthday... Mummy. over her face (as approved); her face moves"),
+    ("tk", pan("ots2-take"),      34.50, 35.15, (1.04, 1.05), O2_EYE, O2_EYE, None, [], .03, "the take, same camera: four hands, her closed smile (her laugh)"),
+    ("o2", pan("ots2-v4"),        35.15, 38.15, (1.00, 1.04), O2_FACE, O2_FACE, "ots2", [(pan("ots2-down-v4"), 37.45, 37.45, None)], .03,
+     "Thank you, thank you beta! bright; then her eyes go down to the card"),
+    ("pc", pan("pov-card"),       38.15, 39.35, (1.00, 1.04), PC_C, PC_C, None, [], 0, "THE CARD FRONT: the viewer first (the held note)"),
+    ("rc", pan("ots2-recog-soft"), 39.35, 41.55, (1.00, 1.03), O2_EYE, O2_EYE, None, [], .03, "LONG HOLD 3: recognition, moved not alarmed; the one silence"),
+    ("pt", pan("pov-thumb"),      41.55, 43.05, (1.03, 1.06), PC_C, PT_C, None, [], 0, "her thumb on the drawn boy's face"),
+    ("pr", pan("ots2-press-v4"),  43.05, 45.25, (1.00, 1.04), O2_CHIN, O2_CHIN, None, [(pan("ots2-press-up-v4"), 44.25, 44.25, None)], .03,
+     "the card to her heart; she holds back tears; her eyes lift to him (hard swap 44.25)"),
+    ("pm", pan("palm-v4b"),       45.25, 48.65, (1.00, 1.05), PM_C, PM_C, None, [], .04,
+     "THE PALM: palm-v4b held (her palm on his cheek, his face and small shy smile visible); the v4 -> v4b dissolve ghosted her hand and bangles, so dropped"),
+    ("pv", pan("palm-v4c"),       48.65, 49.25, (1.05, 1.06), PM_C, PM_C, None, [], .04, "the hand-back: four hands on the card, his eyes up to her"),
+    ("pg", pan("pov-grin"),       49.25, 51.45, (1.00, 1.04), PG_C, PG_C, None, [], .03, "THE GRIN: the photo, grown up, smiling; hard cut to S8"),
 ]
-# v1 times -> v2 scene time; the knock shot runs from 1.20 to the shifted start of her side
-SHOTS = [(sid, pan, X(a) if sid != "kc" else a, X(b), sc, c0, c1, [(q, X(da), X(db)) for q, da, db in dis],
-          (sw[0], X(sw[1])) if sw else None, ms, cool, note) for sid, pan, a, b, sc, c0, c1, dis, sw, ms, cool, note in SHOTS]
-KBACK, KHIT = "p2/p2s7-knock-back", "p2/p2s7-knock-hit"
-KNOCK_ART = (IMG / f"{KBACK}.png").exists() and (IMG / f"{KHIT}.png").exists()
-if KNOCK_ART:   # the drawn knock: base = fist back, the hit pose hard-swapped on and off
-    SHOTS = [(s[0], KBACK) + s[2:5] + (KNOCK_C, KNOCK_C) + s[7:] if s[0] == "kc" else s for s in SHOTS]
-# G: his side waiting, then the door opens (new panels; until they land, `him` stands in for both, no dissolve)
-SB, DO = "p2/p2s7-stepback", "p2/p2s7-dooropen"
-t_sb = X(4.55) - DOOR_SB - DOOR_OPEN; t_do = t_sb + DOOR_SB
-DOOR_ART = (IMG / f"{SB}.png").exists() and (IMG / f"{DO}.png").exists()
-LATCH_T = t_do - 0.08
-sb = ("sb", SB if DOOR_ART else "p2/p2s7-him", t_sb, X(4.55), (1.00, 1.05), SB_C, SB_C,
-      [(DO, t_do, t_do + 0.40)] if DOOR_ART else [], None, None, .06, "his side: he waits mid-hall; the latch; the door opens a hand's width")
-SHOTS.insert([s[0] for s in SHOTS].index("d1"), sb)
-# H: the tease shot opens on her concern (she sees he is unhappy) and dissolves to the put-on brightness as "Achha..." starts
-CON, TEA = "p2/p2s7-door-concern", "p2/p2s7-door-tease"
-TEASE_ART = (IMG / f"{CON}.png").exists() and (IMG / f"{TEA}.png").exists()
-# a HARD swap 0.05 s before "Achha..." (v2 draft: the asked 0.4 s dissolve doubled her eyes and face outline mid-way;
-# the edit moved her head a little)
-TEASE_DIS = (X(21.59) - 0.05, X(21.59) - 0.05)
-if TEASE_ART:
-    SHOTS = [(s[0], CON) + s[2:7] + ([(TEA, *TEASE_DIS)],) + s[8:9] + ("tease",) + s[10:] if s[0] == "d2" else s for s in SHOTS]
+# a stand-in layer identical to its base (press-up on press, palm-close2 on palm-close) is dropped, not swapped to itself
+SHOTS = [s[:8] + ([l for l in s[8] if l[0] != s[1]],) + s[9:] for s in SHOTS]
 START = {s[0]: s[2] for s in SHOTS}
-CLOSE = {"in"}                                            # POV insert pushed past 1.10 for legibility: /* framing-ok */
+KBACK, KHIT = "p2/p2s7-knock-back", "p2/p2s7-knock-hit"
 
-# lip flap: per mouth set, the panel's face box (hd px, media/art/mouths/<panel>/box.json), the speaker's windows
-# (scene s, the measured onsets), the max state
-MOUTH = {"door": ("p2s7-door", (560, 640, 380), [(5.50, 7.00), (21.59, 23.07), (23.19, 23.79), (24.11, 25.83)], 2),
-         "mum":  ("p2s7-mum",  (580, 750, 380), [(15.37, 15.81), (16.21, 17.37), (17.93, 18.95), (19.51, 20.19)], 2),
-         "him":  ("p2s7-him",  (515, 690, 300), [(11.44, 11.96), (12.22, 12.68)], 3)}
-_TB = ROOT / "media/art/mouths/p2s7-door-tease/box.json"
-MOUTH["tease"] = ("p2s7-door-tease", tuple(json.load(open(_TB))["box"]) if _TB.exists() else (560, 650, 380), MOUTH["door"][2][1:], 2)
-MOUTH = {k: (n, b, [(X(a), X(c)) for a, c in w], cap) for k, (n, b, w, cap) in MOUTH.items()}
-# a mouth set is used only when its own grid exists for the CURRENT face (v2 redrew `him` and added `door-tease`; another
-# face's mouths would paste the old face back): without it the shot plays without flap and the build says so
-MOUTH_OK = {k: (ROOT / f"media/art/mouths/{v[0]}/mouth3.png").exists() and (ROOT / f"media/art/mouths/{v[0]}/box.json").exists()
-            and json.load(open(ROOT / f"media/art/mouths/{v[0]}/box.json"))["box"] == list(v[1]) for k, v in MOUTH.items()}
+# lip flap: per mouth set, (mouth dir, face box hd px as in its box.json, crop key or None, the speaker's windows in scene s, max state)
+MOUTH = {"door":   ("p2s7-door", (560, 640, 380), None, [(9.85, 11.35)], 2),
+         "mum":    ("p2s7-mum",  (580, 750, 380), None, [(19.72, 20.16), (20.56, 21.72), (22.28, 23.30), (23.86, 24.54)], 2),
+         "him":    ("p2s7-him",  (515, 690, 300), None, [(15.79, 16.31), (16.57, 17.03)], 3),
+         "tease":  ("p2s7-door-tease", (560, 650, 380), None, [(25.94, 27.27), (28.46, 30.18)], 2),
+         "notice": ("p2s7-door-notice", (560, 650, 380), None, [(25.94, 27.27)], 2),
+         "ots2":   ("p2s7-ots2", (640, 700, 400), "ots2", [(35.17, 35.91), (36.17, 36.85), (36.93, 37.17)], 3)}
+def _ok(k):
+    d = ROOT / f"media/art/mouths/{MOUTH[k][0]}"
+    return (d / "mouth3.png").exists() and (d / "box.json").exists() and json.load(open(d / "box.json"))["box"] == list(MOUTH[k][1])
+MOUTH_OK = {k: _ok(k) for k in MOUTH}
 if not all(MOUTH_OK.values()): print("NO FLAP (mouth set missing):", [k for k, ok in MOUTH_OK.items() if not ok])
 ST = json.load(open(HERE / "states.json"))["states"]
 
 def flap_states(key, t0, t1):
-    _, _, wins, cap = MOUTH[key]; out = []
+    wins, cap = MOUTH[key][3], MOUTH[key][4]; out = []
     for k in range(round((t1 - t0) * 30)):
         t = t0 + k / 30; f = round((t - LEAD) * 30)
         on = any(a - 1 / 30 <= t < b for a, b in wins) and 0 <= f < len(ST)
@@ -148,10 +158,12 @@ def img(src, extra=""):
         return f'<div class="panel" style="position:absolute;inset:0;background:#141826;color:#8892b0;font:700 48px sans-serif;display:flex;align-items:center;justify-content:center">MISSING {src}</div>'
     return f'<img class="panel" src="assets/img/{src}.png" alt=""{extra} />'
 
-def mouths(sid, key, panel):
-    name, (x, y, sz), _, _ = MOUTH[key]
+def mouths(pre, key, panel):
+    name, (x, y, sz), ck, _, _ = MOUTH[key]
+    if ck:                                                  # the face box moved by the crop
+        cx, cy, w = CROP[ck]; f = 1440 / w; x, y, sz = (x - cx) * f, (y - cy) * f, sz * f
     s, ox, oy = fit(panel_h(panel)); L, T, S = x * s - ox, y * s - oy, sz * s
-    return "".join(f'<img class="mouth" id="s7-{sid}m{k}" src="assets/img/mouths/{name}/mouth{k}.png" style="left:{L:.1f}px;top:{T:.1f}px;width:{S:.1f}px;height:{S:.1f}px;opacity:{1 if k == 0 else 0}" alt="" />' for k in range(4))
+    return "".join(f'<img class="mouth" id="s7-{pre}m{k}" src="assets/img/mouths/{name}/mouth{k}.png" style="left:{L:.1f}px;top:{T:.1f}px;width:{S:.1f}px;height:{S:.1f}px;opacity:{1 if k == 0 else 0}" alt="" />' for k in range(4))
 
 # ---- the clock (shot 1): P1 s8.html's own SVG (ticks, numerals, shadowed hands), hands set to 11:55
 def clock_svg():
@@ -166,44 +178,37 @@ def clock_svg():
     return svg
 TICKS = [0.25, 1.10]                                      # the second hand's two steps (6 degrees each, from :20)
 
-# S1's warm line under her door (the knock-close shot, steady) and the cool multiply per shot
-KC_GLOW = "radial-gradient(ellipse 330px 70px at 600px 1800px, rgba(255,170,80,.28) 0%, rgba(255,160,70,0) 100%)"
-
 def build():
     shots = []
-    for sid, panel, t0, t1, sc, c0, c1, dis, swap, mset, cool, note in SHOTS:
+    for sid, panel, t0, t1, sc, c0, c1, mset, layers, cool, note in SHOTS:
         body = [img(panel)]
         if sid == "ck": body.append(clock_svg())
-        if sid == "kc":
-            if KNOCK_ART: body.append(f'<div id="s7-khit" style="position:absolute;inset:0;opacity:0">{img(KHIT)}</div>')
-            else: body.append(f'<div class="glow" style="background:{KC_GLOW}"></div>')
-        for k, (pose, a, b) in enumerate(dis):
-            inner = mouths(sid, mset, pose) if mset == "tease" and MOUTH_OK[mset] else ""
+        if sid == "kc": body.append(f'<div id="s7-khit" style="position:absolute;inset:0;opacity:0">{img(KHIT)}</div>')
+        if mset and MOUTH_OK[mset]: body.append(mouths(sid, mset, panel))          # base mouths UNDER every pose layer
+        for k, (pose, a, b, lm) in enumerate(layers):
+            inner = mouths(f"{sid}d{k}", lm, pose) if lm and MOUTH_OK[lm] else ""
             body.append(f'<div id="s7-{sid}d{k}" style="position:absolute;inset:0;opacity:0">{img(pose)}{inner}</div>')
-        if swap: body.append(f'<div id="s7-{sid}sw" style="position:absolute;inset:0;opacity:0">{img(swap[0])}</div>')
-        if mset and mset != "tease" and MOUTH_OK[mset]: body.append(mouths(sid, mset, panel))
         if cool: body.append(f'<div class="cool" style="opacity:{cool}"></div>')
         body.append('<div class="vig"></div>')
         shots.append(f'<!-- {sid}: {panel} {t0:.2f} to {t1:.2f}: {note} -->\n<div class="shot" id="s7-{sid}" style="opacity:{1 if sid == SHOTS[0][0] else 0}"><div class="kb" id="s7-{sid}kb">\n  '
                      + "\n  ".join(body) + "\n</div></div>")
 
     move, poses, flaps = [], [], []
-    for sid, panel, t0, t1, (a, b), c0, c1, dis, swap, mset, cool, note in SHOTS:
+    for sid, panel, t0, t1, (a, b), c0, c1, mset, layers, cool, note in SHOTS:
         xa, ya = view(panel, a, c0); xb, yb = view(panel, b, c1)
-        ok = " /* framing-ok */" if sid in CLOSE else ""
-        move.append(f'  gsap.set(P("{sid}kb"), {{ transformOrigin: "0px 0px" }}); set0(P("{sid}kb"), {{ scale: {a:.2f}, x: {xa}, y: {ya} }});{ok}')
-        move.append(f'  tl.to(P("{sid}kb"), {{ scale: {b:.2f}, x: {xb}, y: {yb}, duration: {t1 - t0:.2f}, ease: "sine.inOut" }}, {t0:.2f});{ok}')
-        for k, (pose, da, db) in enumerate(dis):
+        move.append(f'  gsap.set(P("{sid}kb"), {{ transformOrigin: "0px 0px" }}); set0(P("{sid}kb"), {{ scale: {a:.2f}, x: {xa}, y: {ya} }});')
+        move.append(f'  tl.to(P("{sid}kb"), {{ scale: {b:.2f}, x: {xb}, y: {yb}, duration: {t1 - t0:.2f}, ease: "sine.inOut" }}, {t0:.2f});')
+        for k, (pose, da, db, lm) in enumerate(layers):
             if db - da < 1e-6: poses.append(f'  set0(P("{sid}d{k}"), {{ opacity: 0 }}); tl.set(P("{sid}d{k}"), {{ opacity: 1 }}, {da:.3f});')
             else: poses.append(f'  set0(P("{sid}d{k}"), {{ opacity: 0 }}); tl.to(P("{sid}d{k}"), {{ opacity: 1, duration: {db - da:.3f}, ease: "sine.inOut" }}, {da:.3f});')
-        if swap: poses.append(f'  set0(P("{sid}sw"), {{ opacity: 0 }}); tl.set(P("{sid}sw"), {{ opacity: 1 }}, {swap[1]:.2f});')
+            if lm and MOUTH_OK[lm]: flaps.append([f"{sid}d{k}", t0, flap_states(lm, t0, t1)])
         if mset and MOUTH_OK[mset]: flaps.append([sid, t0, flap_states(mset, t0, t1)])
     shots_js = [[s[0], s[2], s[3]] for s in SHOTS]
 
     JS = f'''window.__timelines = window.__timelines || {{}};
 (function () {{
   // generated by video-p2/s7/make_s7.py (edit there). {DUR} s; S7 0.00 = the end of S5; the approved voice at {LEAD} s.
-  // SAD / quiet: sine easing only, no pops, no stickers; hard cuts; pose changes are drawn panels (dissolves, one swap).
+  // SAD / quiet: sine easing only, no pops, no stickers; hard cuts; pose changes are drawn panels (hard swaps, face-only dissolves).
   const SID = "{SID}", DUR = {DUR};
   const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
   const tl = gsap.timeline({{ paused: true }});
@@ -213,7 +218,7 @@ def build():
   const SHOTS = {json.dumps(shots_js)};
   SHOTS.forEach(([s, t0], i) => {{ set0(P(s), {{ opacity: i === 0 ? 1 : 0 }}); if (i > 0) {{ tl.set(P(SHOTS[i - 1][0]), {{ opacity: 0 }}, t0); tl.set(P(s), {{ opacity: 1 }}, t0); }} }});
 
-  // ---- one slow whole-panel move per shot (character panels <= 1.05; the inside insert closer, marked)
+  // ---- one slow whole-panel move per shot (all <= 1.10)
 {chr(10).join(move)}
 
   // ---- the clock: the second hand from :20, one 6 degree step on each tick
@@ -221,9 +226,9 @@ def build():
   {json.dumps(TICKS)}.forEach((t, i) => tl.to(P("sec"), {{ rotation: 120 + 6 * (i + 1), duration: 0.07, ease: "power2.out", svgOrigin: "801 840" }}, t));
 
   // ---- the knock: fist back / knuckles on the door, hard swaps, the knock sound on each hit frame
-  {"" if not KNOCK_ART else "set0(P('khit'), { opacity: 0 }); " + " ".join(f"tl.set(P('khit'), {{ opacity: {1 if k == 'hit' else 0} }}, {t:.2f});" for k, t in KNOCK)}
+  set0(P('khit'), {{ opacity: 0 }}); {" ".join(f"tl.set(P('khit'), {{ opacity: {1 if k == 'hit' else 0} }}, {t:.2f});" for k, t in KNOCK)}
 
-  // ---- drawn poses: face-only dissolves, the thumb's short dissolve, the recognition's hard swap into the blink
+  // ---- drawn poses: hard swaps and face-only dissolves
 {chr(10).join(poses)}
 
   // ---- lip flap: only the on-screen speaker, only on her or his own words; mouth0 otherwise
@@ -261,42 +266,52 @@ def build():
     out.write_text(html)
     (ROOT / "video/specs").mkdir(exist_ok=True); (ROOT / "video/specs/s7.json").write_text(json.dumps({"duration": DUR}) + "\n")
     print("wrote", out, len(html), "bytes;", sum(len(f[2]) for f in flaps), "flap frames")
+    if ACTIVE_STANDINS: print("STAND-INS active:", ", ".join(f"{k} -> {v}" for k, v in ACTIVE_STANDINS.items()))
 
-# ---- foley.txt (the cue format of s5/mix.sh: time file gain [src_start src_dur] [filter]); scene time
+# ---- foley.txt (the cue format of s5/mix.sh: time file gain [src_start src_dur] [filter]); scene time (STORYBOARD-v3 SOUND LIST)
 S7S = "video-p2/s7/sfx"
 CLOCK_G, TICK_G = float(__import__("os").environ.get("CLOCK_G", "0.03")), 0.06
 KNOCK_G = (0.085, 0.077)
-SILENCE = (X(34.00), X(35.50))                           # the ONE true silence (the recognition): no clock, no music
-FOLEY = [  # (time in v2 scene time, file, gain, extra, note); review 1: the card's sounds up about 9.5 dB (x3)
-    (HITS[0], "P1/media/sfx/knock.mp3", KNOCK_G[0], "", "KNOCK 1: knuckles on her door, a clear wooden tuk, on the hit frame (P1's knuckle knock)"),
+KNOCK_BODY_G = (0.185, 0.167)     # sfx/knock-body.wav (peak -20 dBFS) -> -34.7 dBFS: 10 dB under the tap's measured peak (-24.7 at 0.085)
+CLOCK_A, CLOCK_B, CLOCK_C = 4.35, 39.35, 40.85
+CLOCK_UP = (36.35, 39.35, 1.413)                  # review-3 #6: the last ticks +3 dB so their stop is felt
+CARD_G = float(__import__("os").environ.get("CARD_G", "0.125"))   # once a second 4.35 .. 39.35 (that tick ON the cut), silence, back at -6 dB
+FOLEY = [  # (time, file, gain, extra, note)
+    (HITS[0], "P1/media/sfx/knock.mp3", KNOCK_G[0], "", "KNOCK 1: knuckles on her door, on the hit frame (P1's knuckle knock)"),
+    (HITS[0], f"{S7S}/knock-body.wav", KNOCK_BODY_G[0], "", "its wooden body (review-2 issue 8), same onset"),
     (HITS[1], "P1/media/sfx/knock.mp3", KNOCK_G[1], "", "KNOCK 2, a little softer"),
-    (X(2.68), "P1/media/sfx/swish-soft.mp3", 0.04, "0 0.15 1500", "the phone set face down on the pillow (soft cloth)"),
-    (X(3.05), "P1/media/sfx/swish-soft.mp3", 0.05, "0 0.49 2500", "the dupatta pulled round her shoulders"),
-    (X(3.70), "P1/media/sfx/swish-soft.mp3", 0.03, "0 0.49 1200", "a breath in (no voice)"),
-    (LATCH_T, "video-p2/s3/sfx/latch-soft.wav", 6.3, "", "her door latch, heard from his side in the silence (S3's, about -32 dBFS)"),
-    (t_do + 0.02, "P1/media/sfx/door-creak.mp3", 0.03, "0 1.13 2000", "the door opens a hand's width: a very soft creak (Sourabh, v2), low-passed"),
-    (t_do + 0.05, f"{S7S}/door-swing.wav", 1.0, "", "soft low air as it swings"),
-    (X(20.70), "P1/media/sfx/swish-soft.mp3", 0.03, "0 0.49 2000", "she smooths her dupatta"),
-    (X(31.45), "P1/media/sfx/paper-rustle.mp3", 0.12, "0 0.20 hp800", "the card passes between their fingers"),
-    (X(32.10), f"{S7S}/bangle.wav", 3.0, "", "her bangles, one touch"),
-    (X(38.95), "video-p2/s5/sfx/ribbon-pull.wav", 0.55, "0 0.30", "the ribbon slides off"),
-    (X(39.15), "P1/media/sfx/paper-open.mp3", 0.15, "", "the card opens"),
-    (X(43.30), "P1/media/sfx/swish-soft.mp3", 0.02, "0 0.12 800", "a swallow, felt (cloth band only)"),
-    (X(44.75), f"{S7S}/bangle.wav", 3.0, "", "her bangles, one touch"),
+    (HITS[1], f"{S7S}/knock-body.wav", KNOCK_BODY_G[1], "", "its wooden body, 10 percent softer"),
+    (4.03, "P1/media/sfx/swish-soft.mp3", 0.04, "0 0.15 1500", "the phone set face down on the pillow (soft cloth)"),
+    (4.40, "P1/media/sfx/swish-soft.mp3", 0.05, "0 0.49 2500", "the dupatta pulled round her shoulders"),
+    (5.05, "P1/media/sfx/swish-soft.mp3", 0.03, "0 0.49 1200", "a breath in (no voice)"),
+    (7.62, "video-p2/s3/sfx/latch-soft.wav", 6.3, "", "her door latch, heard from his side in the silence"),
+    (7.72, "P1/media/sfx/door-creak.mp3", 0.03, "0 1.13 2000", "the door opens a hand's width: a very soft creak, low-passed"),
+    (7.75, f"{S7S}/door-swing.wav", 1.0, "", "soft low air as it swings"),
+    (27.40, "P1/media/sfx/paper-rustle.mp3", 0.03, "0 0.10 hp1200", "his thumb presses the card behind his back (under her laugh)"),
+    (31.12, "P1/media/sfx/swish-soft.mp3", 0.03, "0 0.15 600", "his slide on the tile as he steps up: one felt scuff"),
+    (34.55, "P1/media/sfx/paper-fold-crease.mp3", CARD_G, "0 0.12 hp600", "the stiff card between their fingers (card stock, audible)"),
+    (34.70, f"{S7S}/bangle.wav", 3.0, "", "her bangles, one touch as she takes it"),
+    (43.07, "P1/media/sfx/swish-soft.mp3", 0.02, "0 0.12 1500", "the card meets her chest (cloth)"),
+    (43.07, "P1/media/sfx/paper-fold-crease.mp3", 0.03, "0 0.06", "and a hint of card"),
+    (43.65, "P1/media/sfx/swish-soft.mp3", 0.02, "0 0.12 800", "a swallow, felt (cloth band only)"),
+    (45.40, f"{S7S}/bangle.wav", 3.0, "", "her bangles at the palm"),
+    (48.70, "P1/media/sfx/paper-fold-crease.mp3", round(CARD_G * 0.6, 4), "0 0.12 hp600", "the card back into his hands, softer"),
 ]
 def write_foley():
-    L = ["# GENERATED by make_s7.py (edit FOLEY / CLOCK_G there). Part 2 S7 foley: time file gain [src_start src_dur] [filter]",
+    L = ["# GENERATED by make_s7.py (edit FOLEY / CLOCK_G there). Part 2 S7 v5 foley: time file gain [src_start src_dur] [filter]",
          "# (scene time; P1 = part 1 project dir; filter: a number = low-pass Hz, hpN = high-pass, lpN = low-pass).",
-         "# The house is asleep: every sound small and real. No room tone, no fan, no creak, nothing on the card or the thumb.",
-         f"# The hall clock: the second hand's tick and tock at 0.25 and 1.10 (gain {TICK_G}); nothing under the two knocks; then once",
-         f"# a second from 0.70 s after knock 2 (gain {CLOCK_G}, low-passed 1.5 kHz, about -45 dB RMS in the joined mix); OUT",
-         f"# {SILENCE[0]:.2f} to {SILENCE[1]:.2f} (the recognition, the one silence)."]
+         "# The house is asleep: every sound small and real. No room tone, no fan, no creak but the door's, nothing on the card front or thumb.",
+         f"# The hall clock: tick and tock at 0.25 and 1.10 (gain {TICK_G}); then once a second {CLOCK_A:.2f} to {CLOCK_B:.2f} (gain {CLOCK_G},",
+         f"# low-passed 1.5 kHz; the {CLOCK_B:.2f} tick ON the cut to her recognition), THE ONE SILENCE to {CLOCK_C:.2f} (1.5 s), then -6 dB."]
     L.append(f"{TICKS[0]:<6.2f} P1/media/sfx/clock-tick.mp3 {TICK_G} 0.40 0.30"); L.append(f"{TICKS[1]:<6.2f} P1/media/sfx/clock-tick.mp3 {TICK_G} 0.90 0.30")
-    t, k = round(HITS[1] + 0.70, 2), 0
+    t, k = CLOCK_A, 0
     while t < DUR - 0.05:
-        if not (SILENCE[0] - 0.3 <= t < SILENCE[1]):
-            L.append(f"{t:<6.2f} P1/media/sfx/clock-tick.mp3 {CLOCK_G} {'0.40' if k % 2 == 0 else '0.90'} 0.30 1500")
-        t = round(t + 1, 2); k += 1
+        if t <= CLOCK_B + 1e-6 or t >= CLOCK_C - 1e-6:
+            g = CLOCK_G if t <= CLOCK_B + 1e-6 else round(CLOCK_G / 2, 4)
+            if CLOCK_UP[0] - 1e-6 <= t <= CLOCK_UP[1] + 1e-6: g = round(g * CLOCK_UP[2], 4)
+            # the source's click starts 0.100 s into the 0.40 / 0.90 trims (measured): trimmed from 0.495 / 0.995 so it sounds ON the grid
+            L.append(f"{t:<6.2f} P1/media/sfx/clock-tick.mp3 {g} {'0.495' if k % 2 == 0 else '0.995'} 0.205 1500")
+        t = round(t + (1.5 if abs(t - CLOCK_B) < 1e-6 else 1.0), 2); k += 1
     for t, f, g, ex, note in FOLEY:
         L.append(f"# {note}"); L.append(f"{t:<6.2f} {f} {g} {ex}".rstrip())
     (HERE / "foley.txt").write_text("\n".join(L) + "\n")
@@ -304,7 +319,6 @@ def write_foley():
 if __name__ == "__main__":
     if "--dur" in sys.argv: print(f"{DUR:.2f}")
     elif "--lead" in sys.argv: print(f"{LEAD:.2f}")
-    elif "--sh" in sys.argv: print(f"{SH:.2f}")
-    elif "--xmap" in sys.argv: print(json.dumps(XMAP))
+    elif "--crops" in sys.argv: print(json.dumps(CROP))
     elif "--start" in sys.argv: print(f"{START[sys.argv[sys.argv.index('--start') + 1]]:.2f}")
     else: build(); write_foley(); print("wrote foley.txt;", " ".join(f"{s[0]}:{s[2]:.2f}" for s in SHOTS), "end", DUR)

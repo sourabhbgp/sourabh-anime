@@ -1,33 +1,33 @@
 #!/bin/zsh
-# Part 2 S1 mix: approved voice (padded to 30.30 s) + foley.txt cues, NO music.
+# Part 2 S1 mix: approved voice + the narrator, foley.txt cues, then the music bed (music.py).
 # Static gain to I=-14 LUFS, then a 4x oversampled true-peak limiter (part 1 video-v8/mix/mix.sh method) so TP <= -1.5 dBTP.
-# Stems kept for the reel-wide mix (Sourabh, 2026-10-05): voice.wav (approved mp3 + silence to 30.30) and foley.wav
-#   (the cues below at unity scene gain, before the loudness pass). mix.wav is the scene preview only.
-# MUSIC BED (laid later, reel-wide, like part 1 video-v8/mix): none under the hook (Neha's first line, 0.00 to about 4.95);
-#   a soft sad bed enters around Mummy's "Haan... kiya na!" (beat 02, voice from 5.78) and runs through the recap cuts
-#   (8.80 to 11.95) and on under the tail (24.45 to 30.30); track and exact entry chosen later by ear. The tail holds are
-#   built to work with a quiet bed under them (the clock stays audible above it).
+# Stems kept for the reel-wide mix: voice.wav (voice + narrator), foley.wav (the cues at unity scene gain). mix.wav = scene preview.
+# v12 HOOK REWORK (2026-10-07): times come from times.json (written by make_s1.py). voice.wav = TWO untouched slices of the
+#   approved s1-audio.mp3, both edges inside digital zero (asserted, 50 ms each side): A = mp3 A0 to A1 at scene 0 (Neha 01,
+#   Mummy 02), B = mp3 B0 to the end at scene B0 + OFF_B (Neha 04, Mummy 05). Dropped: 00-hello.wav and Mummy 03 "Subah
+#   subah, sabse pehle." (the v12 block's cut list). The narrator (approved s1n narr.wav, -5 dB, about -27 LUFS) at NARR_AT.
+#   No music in the hook: the bed starts after the title (music.py).
 # Run from anywhere: zsh video-p2/s1/mix.sh   -> video-p2/s1/mix.wav (and render/assets/audio/mix.wav)
 set -e
 cd ${0:A:h}/../..          # P2 project root
-W=video-p2/s1; P1=../everyday-ai-mummy-birthday-hi; DUR=49.20; LEAD_MS=15900; HELLO_MS=12200   # v7: the voice starts 15.90 s in; the hello line (approved 00-hello.wav) at 12.20
-# voice.wav = approved mp3 untouched + silence to 30.30, except the baked part 1 shout (9.98 to 10.75, nobody else speaks
-#   9.90 to 10.85) raised +7 dB with 0.05 s sine ramps (review 2: it sat about -37 dB mean, too quiet to land).
-ffmpeg -y -v error -i media/voice/s1/approved/s1-audio.mp3 -i media/voice/s1/approved/00-hello.wav -filter_complex "[0:a]aresample=48000,aformat=channel_layouts=mono,adelay=${LEAD_MS}:all=1[v];[1:a]aresample=48000,aformat=channel_layouts=mono,adelay=${HELLO_MS}:all=1[h];[v][h]amix=inputs=2:normalize=0:duration=longest,apad=whole_dur=$DUR" -t $DUR -ar 48000 -ac 1 -c:a pcm_s16le $W/voice-raw.wav   # v6: + "Hello... haan beti, bolo." (approved/00-hello.wav, take 1)
-/Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python - $W <<'PY'
-import sys, wave, numpy as np
-W = sys.argv[1]
-with wave.open(f"{W}/voice-raw.wav") as r: n = r.getnframes(); sr = r.getframerate(); ch = r.getnchannels(); x = np.frombuffer(r.readframes(n), "<i2").astype(float)
-t = np.arange(len(x) // ch).repeat(ch) / sr
-a, b, ramp, gdb = 9.90 + 15.90, 10.85 + 15.90, 0.05, 7.0   # shifted by the opening LEAD
-up = np.clip((t - a) / ramp, 0, 1); dn = np.clip((b - t) / ramp, 0, 1)
-w = np.sin(np.minimum(up, dn) * np.pi / 2) ** 2
-y = x * 10 ** (gdb * w / 20)
-print("shout window peak after boost: %.1f dBFS" % (20 * np.log10(np.abs(y[(t > a) & (t < b)]).max() / 32768)))
-assert np.abs(y).max() < 32767
-with wave.open(f"{W}/voice.wav", "wb") as o: o.setnchannels(ch); o.setsampwidth(2); o.setframerate(sr); o.writeframes(y.astype("<i2").tobytes())
-PY
-rm -f $W/voice-raw.wav
+W=video-p2/s1; P1=../everyday-ai-mummy-birthday-hi; NARR_DB=-5.0
+DUR=$(python3 -c "import json;print(json.load(open('$W/times.json'))['DUR'])")
+/Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python - $W $NARR_DB <<'PY2'
+import sys, json, wave, subprocess, numpy as np
+W, NDB = sys.argv[1], float(sys.argv[2]); T = json.load(open(f"{W}/times.json")); SR = 48000
+def dec(f): return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-ac", "1", "-ar", str(SR), "-f", "s16le", "-"], capture_output=True, check=True).stdout, "<i2").astype(np.int32)
+x = dec("media/voice/s1/approved/s1-audio.mp3"); nar = dec("media/voice/s1n/approved/narr.wav")
+S = lambda t: int(round(t * SR))
+for e in (T["A0"], T["A1"], T["B0"]):
+    assert not x[S(e) - 2400:S(e) + 2400].any(), f"slice edge {e} is not digital silence"
+n = S(T["DUR"]); y = np.zeros(n + SR, np.float64)
+a = x[S(T["A0"]):S(T["A1"])]; y[:len(a)] += a
+b = x[S(T["B0"]):]; i0 = S(T["B0"] + T["OFF_B"]); y[i0:i0 + len(b)] += b
+j0 = S(T["NARR_AT"]); y[j0:j0 + len(nar)] += nar * 10 ** (NDB / 20)
+y = np.clip(np.round(y[:n]), -32768, 32767).astype("<i2")
+with wave.open(f"{W}/voice.wav", "wb") as o: o.setnchannels(1); o.setsampwidth(2); o.setframerate(SR); o.writeframes(y.tobytes())
+print("voice.wav: A %.2f s at 0, B %.2f s at %.2f, narrator at %.2f, %.2f s" % (len(a) / SR, len(b) / SR, i0 / SR, j0 / SR, n / SR))
+PY2
 python3 - "$P1" "$DUR" <<'PY'
 import sys, subprocess
 p1, total = sys.argv[1], sys.argv[2]; ins = []; fl = []; mix = []
@@ -60,8 +60,8 @@ for pass in 1 2 3 4; do
   G=$(python3 -c "print(round($G+(-14-($I)),2))"); python3 -c "import sys; sys.exit(0 if $TP>-1.5 else 1)" && LIM=$(python3 -c "print(round($LIM-($TP+1.5)-0.1,2))") || true
 done
 mv $W/mix.wav $W/mix-nomusic.wav   # stem: the scene without music (voice + foley, -14 LUFS)
-# MUSIC (Sourabh, 2026-10-05): music.wav at final levels (video-p2/s1/music.py), added after the voice+foley gain, then the limiter
-/Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python $W/music.py $DUR 15.90
+# MUSIC (Sourabh, 2026-10-05; v12 none in the hook): music.wav at final levels (video-p2/s1/music.py), added after the voice+foley gain, then the limiter
+/Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python $W/music.py $DUR
 for pass in 1 2 3 4; do
   ffmpeg -y -v error -i $W/pre.wav -i $W/music.wav -filter_complex "[0:a]volume=${G}dB[a];[1:a]aformat=sample_rates=48000:channel_layouts=stereo[m];[a][m]amix=inputs=2:normalize=0:duration=first,aresample=192000,alimiter=limit=$(python3 -c "print(round(10**($LIM/20),4))"):attack=2:release=60:level=0,aresample=48000" -c:a pcm_s16le $W/mix.wav
   I=$(mI $W/mix.wav); TP=$(mTP $W/mix.wav); echo "music pass $pass: gain $G dB, limit $LIM dB -> I $I LUFS, TP $TP dBTP"

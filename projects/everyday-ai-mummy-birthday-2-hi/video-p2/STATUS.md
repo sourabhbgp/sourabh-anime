@@ -42,6 +42,8 @@ Every agent has stopped and nothing is running. Nothing is committed and no Chro
   - recap 1 is `s1a-twirl` then `s1b-two`
   - recap 2 is `s5r-angry-b`, with the shout raised 7 dB from 9.90 to 10.85
   - recap 3 is `hk-grip`, then `hk-open`, then `hk-floor`, with a pot-front layer `hk-pot-front.png`
+  - v8 (2026-10-06): ALL recap / flashback cuts and the shout are REMOVED (Sourabh); S1 is 47.20 s, `render/s1-v8.mp4`
+  - v9 (2026-10-06 night): the cinematic PART 2 title moment: silent freeze from 4.80, letterbox, title fades up, the narrator (6.84 to 11.16), ring again 12.00, her room 12.80; S1 is 53.20 s, `render/s1-v9.mp4` (everything after old 6.00 is +6.00)
 - Builder files are all in `video-p2/s1/`:
   - `make_s1.py`
   - `mix.sh`, with `foley.txt` and `sfx/` (the synthesized call-end tone and thump, and their CREDITS)

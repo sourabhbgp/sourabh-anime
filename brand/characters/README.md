@@ -26,3 +26,6 @@ reuse them.
 
 Drawing rules (characters at most half the frame, faces match the voice, AC off/on continuity,
 2x2 grids, upscaling): the `reel` skill, step 6.
+- `mummy-young-sheet.png`: YOUNG MUMMY (the same Mummy about fifteen years younger, late thirties, fuller face, no
+  grey, low bun, red bindi, sindoor, black-bead mangalsutra, thin gold bangles, PINK cotton saree with a darker-pink
+  border). Made for reel four part 2's S4 flashback (grid R, 2026-10-06). Full body front view.

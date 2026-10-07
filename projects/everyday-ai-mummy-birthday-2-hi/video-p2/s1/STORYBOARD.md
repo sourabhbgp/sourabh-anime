@@ -1,5 +1,62 @@
 # Part 2, S1 storyboard: 11:06 pm, her room, the call (hook and recap)
 
+**v12 HOOK REWORK (Sourabh, 2026-10-07; script-roman.txt "S1 v12 HOOK REWORK"): S1 29.70 s (891 frames, render/s1-v12.mp4).**
+Cold open MID-CALL, no ring, no music. Times live in make_s1.py (also written to times.json for mix.sh, music.py, foley).
+| shot | panel | scene time | what |
+|---|---|---|---|
+| o1 | p2s1-c-drop2 (her sad face, no flap) | 0.00 to 2.30 | Neha "Mummy, sach sach batao..." from 0.22 |
+| o2 | p2s1-b-talk3 (hold) | 2.30 to 5.20 | "...Bhaiya ne aaj aapko wish kiya ya nahi?", the pause |
+| c | p2s1-a-talk3 (flap) | 5.20 to 8.70 | the forced smile, "Haan... haan, kiya na!" 5.50 to 8.38 |
+| sp | p2s1-hall-up2, then SPLIT | 8.70 to 15.37 | him at her door, hand raised; FREEZE 9.50: 1-frame flash, her half (a-talk3, mouth closed) wipes in from the left over 0.30 s while the hall slides right 170 px (his face near x 810), a 10 px dark seam at x 540; v11 freeze grade + vignette; both halves creep. Bars + PART 2 (now at top 1090, under both faces) from 9.50; narrator at 9.66 (speech 10.00 to 14.32); 0.50 s silence; title out 14.82, bars out 14.87 |
+| h, hc, h2 | a-talk3 hold, hall-up2, a-talk3 hold | 15.37 to 18.69 | Neha "Pakka? Mujhe toh Bhaiya ne reply bhi nahi kiya." (from 15.64) |
+| j | p2s1-c-talk2 (flap), c-drop2 at 25.69 | 18.69 to 26.49 | "Arre, busy hoga... bachcha hai woh. Chalo, so jao, raat ho gayi."; call-end tone 25.54; the smile drops |
+| k | p2s1-pillow | 26.49 to 27.49 | phone face down |
+| m | hall-up2, mid 28.09, down2 28.69 | 27.49 to 29.70 | his hand comes down (no turn, no walk: S2 opens on his walk) |
+Voice: two untouched slices of the approved mp3 (A 0.28 to 9.00 at 0; B 14.28 to end at 15.52, OFF_B 1.24), edges in digital zero (asserted). Dropped: lock screen, ring, call screen, tap, 00-hello.wav, Mummy 03 "Subah subah, sabse pehle.", the turn and walk-away.
+Music: none 0 to 15.37. Strings from 15.37 (1.5 s fade in, file 35.62), piano from 18.69 (j, file 36.99); both reach 49.95 / 48.00 at S1's end and keep v11's absolute gains (targets -29.3 / -28.8), so S2 to S7 continue unchanged (their S1_LAYERS updated). Clock ticks quiet in the hook, off 9.50 to 15.37, on again after.
+
+**v11 (Sourabh, 2026-10-07): her preparation (pr, p2s1-prep-fall) is REMOVED; S1 43.10 s (1293 frames, render/s1-v11.mp4).**
+"Neha" calling (u 10.32 to 11.32) -> her thumb taps answer (a 11.32, tap 11.57, connected 11.61, speaker ON) -> "Hello..."
+(hh 11.71; 00-hello.wav at 11.37). ONE ring (ring2.wav from 9.62), stopped by the tap with a 0.12 s fade; the second
+ring's strike and its vibration are gone. LEAD 15.07; every time after the tap is 1.20 s earlier than v10. Music: strings
+from file 17.17 so S2 still continues at 49.95 / 48.00. foley.txt rewritten from make_s1.py.
+
+**v10 (Sourabh, 2026-10-06 night): the S1 trims, 53.20 -> 44.30 s (1329 frames, render/s1-v10.mp4).** All times now live
+in make_s1.py's v10 block (no more +INS). Opening -0.50 (p 0 to 1.30, x 1.30 to 2.50, hu 2.50, kc 3.30); ring 4.10,
+FREEZE 4.30. Title moment -1.75: bars (0.6 s) and PART 2 (0.7 s fade) in together at 4.30, narr.wav at 4.46 (speech 4.80
+to 9.12), 0.50 s of silence, RESTART 9.62 (bars out 9.77, title gone 10.12). Ring ONCE (ring2.wav from 9.62, strikes A and
+B, its decay) plus only strike A of a second ring (ring3.wav 0 to 0.58 at 12.02, faded before its B); her room 10.32 (u
+0.60), prep 10.92 to 12.52 (prep-fall, breath 11.37, smile 11.92; the finger-under-the-eye beat is cut), tap 12.77.
+00-hello.wav at 12.57 (its breath under the tap, "Hello" 13.17; tap to "Hello" 0.40, was 0.90; the rest is the approved
+take's breath, not cut); her face at 12.92 (hello flap from frame 10, mouth closed at the cut). LEAD 16.27 (hello + 3.70 as
+before). The voice splice is widened to original 9.10 to 11.90 (same digital silence): the pause after "kiya na!" is 0.62 s
+(was 1.42). Smile drop to the pillow 0.80 (was 1.30), pillow 1.00 (was 1.50); the hall m 2.60 (mid +0.90, down +1.60), turn
+0.90, walk 1.08 (was 3.30, 1.20, 1.55). PHONE SCREEN: the class 2 photo shows ONLY on the lock screen in shot x; the
+incoming (u, a) and in-call (a, a3) screens are our plain dark gradient with just "Neha" (incoming: end + answer buttons,
+answer under her thumb; in call: timer, mic, speaker ON, end; the name sits at the same height on both, and the call
+screen connects 0.04 s after the tap, so the tap shot shows the connected screen before the cut). Music: same layers; the strings and piano file offsets are
+chosen so S1 ends at the same file positions (49.95, 48.00), so S2 to S7 continue unchanged (their music.py S1_LAYERS
+updated); clock re-laid one tick a second; foley.txt rewritten from the v10 times.
+
+**v9 (Sourabh, 2026-10-06 night): the PART 2 title moment is cinematic, with the narrator.** 6.00 s inserted in the
+freeze (make_s1.py `INS`; LEAD 21.90; DUR 53.20, 1596 frames, render/s1-v9.mp4). 4.60 ring 1 and the knuckle jolt as
+before; 4.80 FREEZE: ring 1 and the impact cut with a 0.12 s fade (silent by 4.93), no music (Sad Trio already stopped at
+4.57, the strings no longer creep in under the freeze), no foley, the whoosh-hit and the 4.80 to 5.60 vibration removed.
+4.80 to 5.30 black letterbox bars (211 px, 11 percent each) slide in, sine. 5.30 to 6.20 "PART 2" (Baloo 2 800, 190 px)
+fades up and settles from scale 1.04 to 1.00 while its letter spacing opens 2 to 14 px (2.2 s); the rule and "Mummy ka
+birthday" follow softly; block centred at y 880 with a soft dark scrim behind it (it sits on his forearm). A very slow push
+on the frozen frame (1.07 to 1.095, 5.00 to 12.80). 6.50 narr.wav ("Part 1 nahi dekha? Toh pehle wo dekhiye... link
+description mein hai.", speech 6.84 to 11.16, -5 dB = about -27 LUFS, S1's dialogue loudness; no lip flap). Silence. 12.00
+the RING again (ring2.wav from its start, gain 0.32, A 12.00, B 12.60; the restart vibration 3x for the jolt). 12.20 title
+fades, 12.25 bars slide out, 12.80 the cut to her room as before. Strings come back on that cut (file 9.55, where v8 was at
+its cut, 1.5 s fade in), so the bed from there and S2's continuation are unchanged. Everything after old 6.00 is +6.00.
+
+**v8 (Sourabh, 2026-10-06): the black-and-white scold flashback is REMOVED** (shots r and e, the grey dip, g's grey open, the
+muffled part 1 shout). Voice 9.40 to 11.40 (digital silence around the shout) is spliced out, so the scene is 2.00 s shorter
+(47.20, render/s1-v8.mp4) and every time after voice 9.40 is 2.00 s earlier. Her lie face a-talk3 (shot c) now runs on from
+"Haan... haan, kiya na!" through the 1.4 s pause (mouth closed, one push), then b-talk3 for "Subah subah". make_s1.py is the
+source of truth; the tables below are the v1 plan.
+
 Director: 2026-10-05. Script: `../../script-roman.txt` section S1 (approved). Audio: `../../media/voice/s1/approved/s1-audio.mp3`
 (take 7, 26.89 s, approved, never re-cut inside). Part 1 paths below are relative to
 `projects/everyday-ai-mummy-birthday-hi/` (P1 = that folder), part 2 paths to `projects/everyday-ai-mummy-birthday-2-hi/` (P2).

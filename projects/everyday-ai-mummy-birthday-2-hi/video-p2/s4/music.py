@@ -6,15 +6,18 @@
 #   JOIN=1: no 10 ms end guard, writes music-join.wav (for the join script)
 import os, re, subprocess, sys, wave, numpy as np
 W = "video-p2/s4"; M = "../everyday-ai-mummy-birthday-hi/media/music/candidates"; SR = 48000
-DUR = float(sys.argv[1]) if len(sys.argv) > 1 else 16.20
+DUR = float(sys.argv[1]) if len(sys.argv) > 1 else 23.30
 S2_DUR = float(re.search(r'DUR = "s2", ([0-9.]+)', open("video-p2/s2/make_s2.py").read()).group(1))
 S3_DUR = float(subprocess.run(["python3", "video-p2/s3/make_s3.py", "--dur"], capture_output=True, text=True, check=True).stdout)
-S1_DUR, LEAD, TAIL_DB = 49.20, 15.90, 5.0
-S1_LAYERS = [("unraveling.mp3", 8.0, 5.25, -32.0, 1.5, 1.5), ("sad-trio.mp3", 21.6, 4.90 + LEAD, -29.0, 1.2, 1.5)]
-RISE = float(os.environ.get("RISE", "4.20"))   # the piano's rise start (storyboard: 0.5 s earlier if 4.20 lands in a gap)
-IDEA = float(subprocess.run(["python3", "video-p2/s4/make_s4.py", "--start", "i"], capture_output=True, text=True, check=True).stdout)   # the idea shot
-EASE = {"unraveling.mp3": [(0.0, -3.0), (RISE, -3.0), (RISE + 2.0, -1.0), (IDEA, -1.0), (IDEA + 2.0, -3.0), (DUR, -3.0)],
-        "sad-trio.mp3":   [(0.0, -3.0), (RISE, -3.0), (RISE + 2.0, 1.0), (IDEA, 1.0), (IDEA + 2.0, -3.0), (DUR, -3.0)]}
+S1_DUR, TAIL_DB = 29.70, 5.0   # v12 S1 (2026-10-07, the hook rework; v11 43.10, v10 44.30, v9 53.20, v8 47.20, v7 49.20)
+S1_LAYERS = [("unraveling.mp3", 35.62, 15.37, -29.3, 1.5, 1.5), ("sad-trio.mp3", 36.99, 18.69, -28.8, 1.2, 1.5)]   # v12 (s1/music.py prints these): same end positions (49.95, 48.00), v11 gains (-11.1, +8.4 dB)
+# v5 (STORYBOARD-v5 music table), every point from make_s4.py --times: the piano rises on the photo (shot 3) and the
+# memory rides the same bed; back to now the bed steps down under his inner voice (a thought sits on top, as S2); it
+# lifts on the hold on his face after the voice, then steps back to -3 dB for the decision (S5 starts at this level)
+TM = __import__("json").loads(subprocess.run(["python3", "video-p2/s4/make_s4.py", "--times"], capture_output=True, text=True, check=True).stdout)
+ST = TM["start"]; RISE = float(os.environ.get("RISE", ST["p"])); NOW = ST["pq"]; VEND = TM["voice_end"]; IDEA = ST["i"]; PHN = ST["ph"]
+EASE = {"unraveling.mp3": [(0.0, -3.0), (RISE, -3.0), (RISE + 2.0, -1.0), (NOW, -1.0), (NOW + 1.0, -4.0), (VEND, -4.0), (IDEA, -1.0), (PHN, -3.0), (DUR, -3.0)],
+        "sad-trio.mp3":   [(0.0, -3.0), (RISE, -3.0), (RISE + 2.0, 1.0), (NOW, 1.0), (NOW + 1.0, -2.0), (VEND, -2.0), (IDEA, 1.0), (PHN, -3.0), (DUR, -3.0)]}
 JOIN = os.environ.get("JOIN") == "1"
 PRE = 0.05   # decode 50 ms early and drop it: an mp3 seek starts with a few ms of ramp
 

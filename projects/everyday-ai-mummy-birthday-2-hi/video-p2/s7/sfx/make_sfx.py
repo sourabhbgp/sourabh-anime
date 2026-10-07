@@ -42,3 +42,17 @@ m = int(0.08 * SR); j = int(0.025 * SR); bg = np.zeros(j + m)
 bg[:m] += tick(4720, 6390); bg[j:j + m] += 0.7 * tick(5180, 7010)
 save("bangle.wav", peak_to(pad(bg), -44))
 print("door-swing, bangle")
+
+# knock-body (v3, review-2 issue 8): the wooden body under each knuckle tap: a 170 Hz sine (3 ms attack, 150 ms
+# exponential decay) with brown noise low-passed 400 Hz under it, then a very short small-room tail (two quiet reflections
+# at 18 and 31 ms, -14 dB). Peak -20 dBFS; foley.txt sets it about 10 dB under the tap's peak.
+m = int(0.40 * SR); t = np.arange(m) / SR
+env = np.minimum(t / 0.003, 1) * np.exp(-t / 0.150 * 3)
+body = np.sin(2 * np.pi * 170 * t) * env
+nz = fft_band(norm(brown(m + 9600))[4800:4800 + m], 30, 400, 3) * np.minimum(t / 0.003, 1) * np.exp(-t / 0.06)
+kb = body + 0.35 * norm(nz)
+r = 10 ** (-14 / 20); out = kb.copy()
+for d in (0.018, 0.031):
+    k = int(d * SR); out[k:] += r * kb[:-k]
+save("knock-body.wav", peak_to(pad(out, pre=0.0018), -20))   # its onset on the tap's (knock.mp3 starts 2.4 ms in)
+print("knock-body")

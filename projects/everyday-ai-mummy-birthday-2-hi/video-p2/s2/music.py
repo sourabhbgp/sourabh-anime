@@ -1,16 +1,16 @@
 # S2 music: S1's bed carried on unbroken (Sourabh, 2026-10-05: one continuous feel under the silent S2, low).
 # Writes video-p2/s2/music.wav at FINAL levels (added after the foley gain, before the limiter, as S1).
-# S1 (video-p2/s1/music.py) ends at 49.20 with two layers at their tail level (+5 dB, unducked: no voice there):
-#   strings "Unraveling" (Scott Buckley, CC BY 4.0): file 8.0 + (49.20 - 5.25) = 51.95 s at S2 0.00
-#   piano  "Sad Trio" (Kevin MacLeod, CC BY 4.0):    file 21.6 + (49.20 - 20.80) = 50.00 s at S2 0.00
+# S1 (video-p2/s1/music.py) ends at 29.70 (v12; v11 43.10, v10 44.30, v9 53.20) with two layers at their tail level (+5 dB, unducked: no voice there):
+#   strings "Unraveling" (Scott Buckley, CC BY 4.0): file 35.62 + (29.70 - 15.37) = 49.95 s at S2 0.00 (v12)
+#   piano  "Sad Trio" (Kevin MacLeod, CC BY 4.0):    file 36.99 + (29.70 - 18.69) = 48.00 s at S2 0.00 (v12)
 # The gains are S1's own (its segment LUFS gain recomputed exactly as S1 does), not a re-normalised 7.6 s slice.
 # NOTE for the join: S1's music.py fades both layers out over its last 1.5 s (fout); the reel-wide mix must drop that
 # fade or S2 enters on a level step. S2 has no fade in and only a 10 ms guard at its end (S3 continues the bed).
 import subprocess, sys, wave, numpy as np
 W = "video-p2/s2"; M = "../everyday-ai-mummy-birthday-hi/media/music/candidates"; SR = 48000
 DUR = float(sys.argv[1]) if len(sys.argv) > 1 else 11.90
-S1_DUR, LEAD, TAIL_DB = 49.20, 15.90, 5.0
-S1_LAYERS = [("unraveling.mp3", 8.0, 5.25, -32.0, 1.5, 1.5), ("sad-trio.mp3", 21.6, 4.90 + LEAD, -29.0, 1.2, 1.5)]
+S1_DUR, TAIL_DB = 29.70, 5.0   # v12 S1 (2026-10-07, the hook rework; v11 43.10, v10 44.30, v9 53.20, v8 47.20, v7 49.20)
+S1_LAYERS = [("unraveling.mp3", 35.62, 15.37, -29.3, 1.5, 1.5), ("sad-trio.mp3", 36.99, 18.69, -28.8, 1.2, 1.5)]   # v12 (s1/music.py prints these): same end positions (49.95, 48.00), v11 gains (-11.1, +8.4 dB)
 EASE = [(0.0, 0.0), (1.2, -3.0), (DUR, -3.0)]   # level change across S2 (dB): the join level, then 3 dB lower ("low") so the step, click and fan stay clear
 
 import os; JOIN = os.environ.get("JOIN") == "1"   # JOIN=1 (join_s1_s3.sh): no 10 ms end guard, writes music-join.wav

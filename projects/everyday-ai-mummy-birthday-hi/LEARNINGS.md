@@ -80,3 +80,25 @@ the one full-size anatomy line in step 9 (session thirteen).
   check where every character stands and who holds what across every cut, and that a noticed thing gets its own beat
   (she notices the hidden card before asking about it), and that a gift gets a reply before it is opened.
 - Builder mixes need a listen-level check against the plan: v1's piano was at -84 dB (inaudible) where the plan said -20.
+
+## 2026-10-06, session seventeen (part 2 S7 v3)
+- Her reply to "Happy birthday... Mummy" is "Thank you, thank you beta!" said BRIGHT (take F1). Sourabh rejected
+  "Tumhein yaad tha?" (a mother never adds to a guilty son's guilt; he can only answer yes or no) and a soft sad
+  "Thank you, beta" (a mother hides her sadness from her son; she says it happily to lift him).
+- Continuity has to be checked as a table (who is where, distance, card in whose hands, which hand on the door) at
+  every cut, from frames of the real render, before any review. v2 passed a reviewer at 8 with the card vanishing from
+  her hands and him jumping between 3 m and arm's length. File: `video-p2/s7/CONTINUITY-CHECK.md`.
+- Re-plan rule from it: once the characters come close, framings only get closer (two-shot, over-the-shoulder, POV),
+  one screen side per character, and a step-up is shown as a cut on action into a side two-shot.
+- Card rework (Sourabh, 2026-10-06 night): a callback prop must look EXACTLY like its first appearance (the lock-screen
+  photo's card); the remake drifted (border, gift paper, ribbon, "HAPPY BIRTHDAY", "SOURABH 2-B" inside) and the payoff
+  stopped connecting. Every prop needs a reason in the scene it is in: the ribbon only made sense in the ChatGPT tip, not
+  at her door; opening a card that only repeats old text is dead time. Show the copying side by side (old and new).
+- Rule change (Sourabh, 2026-10-06): AI answers in a reel can be written for the story as long as the FEATURE shown is
+  real (ChatGPT voice mode with the live camera). Fold into CLAUDE.md "Everything shown is real" at the end of the reel.
+- The emotional point of a callback photo is the FACE in it (his gap-tooth grin), not the prop in his hands.
+- 2026-10-07: parallel work paid off: three scene builders at once (each touching only its own scene files) and one art
+  agent driving 3 ChatGPT tabs. A cold open mid-conflict ("Bhaiya ne wish kiya ya nahi?" -> her lie -> him at the door)
+  cut S1 from 43 s to 29.7 s; Sourabh still wants the hook and story start rethought. The song worked once the joke was
+  on HIM (his drawing never improved), the words rhymed, it was recorded fast (school-band march), and his face changed
+  on every line with quick angle cuts. Narrator at the end: keep it short and start it while the story still moves.

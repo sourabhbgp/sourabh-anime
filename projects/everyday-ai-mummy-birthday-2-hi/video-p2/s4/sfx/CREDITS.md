@@ -1,6 +1,6 @@
 # Part 2 S4 sounds
 
-- `string-slide.wav`, `clay-tick.wav`, `cap-pull.wav`, `glue-twist.wav`, `glue-snap.wav`, `switch-click.wav`: synthesized
+- `string-slide.wav`, `clay-tick.wav`, `cap-pull.wav`, `glue-twist.wav`, `glue-snap.wav`, `switch-click.wav`, `shutter.wav` (v5, her little camera): synthesized
   here by `make_sfx.py`. Our own.
 - Reused from S3 (ours): `video-p2/s3/sfx/box-slide.wav`, `poly-crinkle.wav`.
 - Hall clock: part 1 `media/sfx/clock-tick.mp3` (Wikimedia Commons "LA2 kitchen clock" by LA2, public domain).
