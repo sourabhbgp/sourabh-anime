@@ -966,3 +966,416 @@ $py scripts/align_mouths.py crop $A/p2s9-side-hd.png 430 650 400 $A/mouths/p2s9-
 $py scripts/align_mouths.py crop $A/p2s9-side-wince-hd.png 400 640 420 $A/mouths/p2s9-side-wince && $py scripts/align_mouths.py cut $A/mouths/p2s9-side-wince $A/mouths/p2s9-side-wince/grid.png 205 245
 $py scripts/align_mouths.py crop $A/p2s9-sing-pop-hd.png 380 380 500 $A/mouths/p2s9-sing-pop && $py scripts/align_mouths.py cut $A/mouths/p2s9-sing-pop $A/mouths/p2s9-sing-pop/grid.png 315 280
 ```
+
+## S1 v13 hook and S6/S7/S8 (2026-10-07, art agent, three parallel ChatGPT tabs)
+
+Storyboards: `video-p2/s1v13/STORYBOARD.md` and `video-p2/s6s8/STORYBOARD.md` (ART LIST prompts used verbatim). No rate
+limit; one "error on my side" on v13 Grid B (resent "Please try again" in the same chat, worked). Reference uploads were
+downsized copies in `edits/`: `ref-home-night-1672.png`, `ref-mummy-beta-1672.png` (the two sheets), `v13ref-bedsad-941.png`
+(P1 `s6a-bed-sad-hd`), `v13ref-ctalk2-941.png`, `v13ref-sitdark-941.png`, `s6ref-s7-stepback-941.png`,
+`s6ref-s2-switch2-941.png`, `s6ref-s9-spoon-941.png`, `s6ref-s7-door-v4-941.png`, `s6ref-s7-two-step-v4-941.png`.
+Contact sheets: `contact-v13.jpg`, `contact-s6s8.jpg`.
+
+### Grids
+
+| Grid | Chat | Uploads | Tries | Slots (TL TR BL BR) |
+|---|---|---|---|---|
+| `p2v13-gridA.png` | https://chatgpt.com/c/6ac601f1-e3d8-83ec-af65-4646211fba21 | sheets, bedsad, ctalk2 | 1 | `p2s1v13-room-wide`, `-window`, `-bed-foot`, `-bed-side` |
+| `p2v13-gridB.png` | https://chatgpt.com/c/6ac60242-6dfc-83ec-95f1-78ac5b92a3e2 | sheets, bedsad, ctalk2, sitdark | 1 (plus one server error resend) | `p2s1v13-sit-talk` (TALKING), `-sit-front`, `-door-dark`, `-sit-wide` |
+| `p2s6-gridA.png` | https://chatgpt.com/c/6ac60258-a53c-83ec-aea7-8d6e639eee40 | sheets, stepback, switch2, spoon | 2 | `p2s6-desk` (via the desk edit below; raw panel kept as `edits/p2s6-desk-orig*.png`), `p2s6-tiptoe`, `p2s6-knock`, `p2s6-setdown` |
+| `p2s6-gridB.png` | https://chatgpt.com/c/6ac602d1-3ce8-83ec-b9fc-9b9cfac5716d | sheets, spoon, door-v4 | 2 | `p2s6-bump`, `p2s6-open`, `p2s6-floor-dome`, `p2s6-recover` |
+| `p2s6-gridC.png` | https://chatgpt.com/c/6ac60321-4778-83ee-af31-7316cad6d84b | sheets, two-step-v4, spoon, door-v4 | 2 | `p2s8-take`, `p2s8-bite`, `p2s8-feed`, `p2s8-laugh` |
+
+Retry notes (the try-1 grids were deleted; the files above are the kept try):
+- s6 A try 1: desk panel had two domes and him at about 56 percent; knock panel him at about 80 percent and the chest beside,
+  not near. Try 2 ("one plate only, camera further back, him about half"): knock about 45 percent, chest with dome at his
+  right side. The desk panel STILL drew a second dome at the desk's right end: removed with a single edit (below).
+- s6 B try 1: everything warm orange, comic motion lines, floor dome right side up. Try 2: cool blue for panels 1 to 3,
+  warm only at the door strip in 2 and in panel 4, dome upside down (hollow up) on the tiles, no motion lines.
+- s6 C try 1: both full body at about 75 to 80 percent of the height. Try 2 ("camera much further back, each about half"):
+  about 47 percent. C1 (insert) unchanged: the kaju katli are drawn as flat squares, not diamonds.
+
+```bash
+A=projects/everyday-ai-mummy-birthday-2-hi/media/art; py=.venv-parler/bin/python
+$py scripts/crop_grid.py $A/p2v13-gridA.png $A p2s1v13-room-wide p2s1v13-window p2s1v13-bed-foot p2s1v13-bed-side
+$py scripts/crop_grid.py $A/p2v13-gridB.png $A p2s1v13-sit-talk p2s1v13-sit-front p2s1v13-door-dark p2s1v13-sit-wide
+$py scripts/crop_grid.py $A/p2s6-gridA.png $A p2s6-desk0 p2s6-tiptoe p2s6-knock p2s6-setdown   # desk0 -> edits/p2s6-desk-orig
+$py scripts/crop_grid.py $A/p2s6-gridB.png $A p2s6-bump p2s6-open p2s6-floor-dome p2s6-recover
+$py scripts/crop_grid.py $A/p2s6-gridC.png $A p2s8-take p2s8-bite p2s8-feed p2s8-laugh
+scripts/upscale_art.sh $A/p2s1v13-*.png $A/p2s6-{desk0,tiptoe,knock,setdown,bump,open,floor-dome,recover}.png $A/p2s8-{take,bite,feed,laugh}.png
+```
+
+Panel notes (hd 1440 wide; framing checked at full size: every character at or under about half the height, room visible):
+- `p2s1v13-bed-side` 1440x2598: she fills about half the width, face upper middle, one hand under the chin (four fingers
+  and thumb read), bangles; door shut right. Her face is lit warm by the moonlight band (reads skin tone, not a lamp).
+- `p2s1v13-sit-talk` 1440x2561: she is about 40 percent of the height, worried, mouth closed, turned right to the door.
+- Gutter slivers: `p2s6-desk` (right and bottom edge), `p2s6-setdown` (left and top), faint on `p2s6-open`; start pushes
+  at 1.03. `p2s6-tiptoe` is 2508 tall (1881 at 1080 wide): needs at least a 1.03 push to cover 1920.
+- No phone in any v13 panel; lamp off; no light under her door; no tears anywhere. Headphones round his neck in all s6/s8.
+
+### Single edits (Version B: `edits/fitpaste.py`, outside the mask pixel-identical to the base)
+
+Each edit in a fresh chat with only its crop (s6 E3 and E2 also uploaded `p2s6-open`/`p2s6-floor-dome` 900 px refs).
+
+| File | Base | Chat | Upload crop (x,y,size) | Raw / fit | Mask, blur |
+|---|---|---|---|---|---|
+| `p2s1v13-bed-half-hd` (E1) | `p2s1v13-bed-side-hd` | https://chatgpt.com/c/6ac603ab-00f8-83e8-81eb-594fff202aa9 | `edits/v13-bedside-face-180-820-640.png` | `edits/p2s1v13-bed-half-raw1.png` 640 at 180,820 (mad 3.4) | ellipse 250 940 710 1300, 12 |
+| `p2s1v13-bed-closed-hd` (E2) | same | https://chatgpt.com/c/6ac604a2-d508-83e8-aba0-ecef27d413c7 | same crop | `-raw1` 640 at 180,820 (mad 3.5) | ellipse 250 940 710 1300, 12 (a smaller ellipse left the pillow-side eye open) |
+| `p2s1v13-bed-wet-hd` (E3) | same | https://chatgpt.com/c/6ac6051c-b7cc-83e8-b6de-6bf27d914c66 | `edits/v13-bedside-facehands-120-820-800.png` | `-raw1` 800 at 120,820 (mad 6.1) | ellipse 250 940 710 1300 + poly 260,1260 760,1260 780,1580 240,1580, 12. Both hands pull the blanket under the chin, glassy eyes, no tears |
+| `p2s1v13-bed-startle-hd` (E4) | same | https://chatgpt.com/c/6ac604a6-d10c-83e8-9c98-b92b369cfc40 | face crop | `-raw1` 640 at 180,820 (mad 6.8) | ellipse 215 880 720 1320, 14 (whole face: the raw moved the brows and bindi; a small ellipse ghosted). Jaw slightly different from bed-side: fine on a hard swap |
+| `p2s1v13-bed-startle-wet-hd` (E4 on E3, local, 2026-10-07) | `p2s1v13-bed-wet-hd` | none (local paste, review 1 B2) | `p2s1v13-bed-startle-hd` | `video-p2/s1v13/make_startle_wet.py` | ellipse 215 880 720 1320 MINUS the E3 hands polygon 260,1260 760,1260 780,1580 240,1580, blur 14: the startle face over the wet panel, so the clutching hands and blanket carry through the clang swap. Used in S1 v13 shot 11 |
+| `p2s6-desk-hd` | `edits/p2s6-desk-orig-hd.png` | https://chatgpt.com/c/6ac60520-f86c-83ec-a902-047ac8b39392 | `edits/s6-desk0-crop-940-1100-500.png` | `edits/p2s6-desk-raw1.png` 500 at 940,1100 (mad 7.2) | poly 1170,1270 1440,1270 1440,1510 1170,1510, 8. Second dome removed |
+| `p2s7-door-v4-open-hd` (s6 E3) | `p2s7-door-v4-hd` | https://chatgpt.com/c/6ac605c5-29dc-83e8-9f1b-07a36cab9434 | `edits/s7-doorv4-chest-940-1200-500.png` (+ `edits/s6ref-open-1000.png`) | try 2 `edits/p2s7-door-v4-open-raw2.png` placed 500 at 940,**1225** (fit said 1200; shifted 25 px down so its chest edge meets the base) | poly 985,1375 1385,1375 1385,1700 985,1700, 8. Try 1 drew the plate higher and ghosted the old rim |
+| `p2s7-door-worry-hd` (E4) | `p2s7-door-v4-open-hd` | https://chatgpt.com/c/6ac608d0-b6c8-83ee-a6b1-943b3997fb23 | `edits/s7-doorv4open-face-450-550-700.png` | `-raw1` 700 at 450,550 (mad 4.4) | ellipse 600 640 910 940 + poly 560,900 1010,900 1010,1190 560,1190, 10. Eyes wide, brows up, lips parted, near dupatta end slipped off the shoulder |
+| `p2s7-door-down-hd` (E5) | `p2s7-door-worry-hd` | https://chatgpt.com/c/6ac609f5-a658-83ee-b8d2-7992fa55a0f2 | `edits/s7-doorworry-face-550-600-450.png` | `-raw1` 450 at 550,600 (mad 2.2) | ellipse 610 680 900 880, 10 |
+| `p2s6-knock-mid-hd` (E1) | `p2s6-knock-hd` | https://chatgpt.com/c/6ac606cb-3a84-83ee-83b0-51f1dce6e690 | `edits/s6-knock-crop-640-650-700.png` | `-raw1` 700 at 640,650 (mad 6.8) | poly 680,670 1250,670 1250,1095 1080,1095 1080,1325 958,1325 958,1262 680,1262, 6 (ends at the waist: the legs below stay the base's). Fist down, eyes down; the card hand's elbow points back, AWAY from the dome (the dome is in front of him in this camera) |
+| `p2s6-freeze-hd` (E2) | `p2s6-knock-mid-hd` | https://chatgpt.com/c/6ac608bf-5f84-83ec-9a46-b9ce454e26ed | `edits/s6-knockmid-crop-140-650-1300.png` (+ open, floor-dome refs) | `-raw1` 1300 at 140,650 (mad 6.4) | poly 680,670 1100,670 1100,1325 958,1325 958,1262 680,1262 + poly 1090,1050 1385,1050 1385,1280 1090,1280 + poly 955,1610 1185,1610 1185,1835 955,1835, 8. Eyes squeezed, plate uncovered, dome hollow-up on the tiles by his feet |
+| `p2s8-take-b-hd` (E7) | `p2s8-take-hd` | https://chatgpt.com/c/6ac606cf-f5e8-83ee-9956-cad40ff13338 | `edits/s8-take-crop-0-600-1440.png` | `-raw1` 1440 at 0,600 (mad 11.8, hands redrawn) | poly 0,700 1180,700 1300,900 1440,900 1440,1950 0,1950, 16. Dome down over the plate, right hand on the knob, katli in the left fingers; her hands and card above are the base's |
+
+### Mouth set
+
+| Panel | Grid order (mouth0..3) | Face box (hd x y size) | Mouth centre | Chat | 1080x1920 overlay at scale 1 (H 2561, off 0.375) |
+|---|---|---|---|---|---|
+| `p2s1v13-sit-talk` | closed worried, slightly open, open "o", wide "aa" | 540 860 400 | 200, 240 | https://chatgpt.com/c/6ac607e9-0130-83ec-85c8-e77c7f791d00 | left 405.0, top 644.6, size 300.0 |
+
+`check.png` checked: mouth0 matches the panel's closed mouth.
+
+```bash
+$py scripts/align_mouths.py crop $A/p2s1v13-sit-talk-hd.png 540 860 400 $A/mouths/p2s1v13-sit-talk && $py scripts/align_mouths.py cut $A/mouths/p2s1v13-sit-talk $A/mouths/p2s1v13-sit-talk/grid.png 200 240
+```
+
+### Fixes after review (2026-10-07): kaju katli shape, gutter strips
+
+Kaju katli made diamond (silver-white) by Version B region edits; each chat uploaded its crop plus `edits/s6ref-open-900.png`
+as the diamond reference. The pre-fix panels are kept as `edits/p2s8-{take,take-b,bite}-squares-hd.png` (bases for the pastes).
+
+| File | Chat | Upload crop | Raw / placement | Mask, blur |
+|---|---|---|---|---|
+| `p2s8-take-b-hd` | https://chatgpt.com/c/6ac60bfd-1148-83ee-8749-374a285b537a | `edits/katli-p2s8-take-b-150-850-450.png` | `edits/p2s8-take-b-katli-raw1.png` 450 at 150,850 (mad 2.2) | poly 265,1015 485,1015 485,1175 265,1175, 6. Held piece now a diamond |
+| `p2s8-take-hd` | https://chatgpt.com/c/6ac60bf8-6cfc-83ee-a322-0760bec9039a | `edits/katli-p2s8-take-350-1300-550.png` | `edits/p2s8-take-katli-raw1.png` 550 at 350,1300 (mad 3.2) | poly 500,1425 700,1425 700,1580 640,1600 500,1600, 5. Held piece diamond; **the piece lying on the plate is still a rectangle** (the redo hit the image cap) |
+| `p2s8-bite-hd` | https://chatgpt.com/c/6ac60c01-d958-83ee-b81c-313b71c85c0a | `edits/katli-p2s8-bite-760-880-360.png` | `edits/p2s8-bite-katli-raw1.png` 360 at 760,880 (mad 4.0) | poly 880,1010 990,1010 990,1090 880,1090, 5. Piece at her lips now angled with a silver top (reads as katli; tiny on screen) |
+| `p2s8-feed-hd` | https://chatgpt.com/c/6ac60cc3-f748-83ee-b7ff-5efb16b1aa7b | `edits/katli-p2s8-feed-560-720-360.png` | NOT MADE: image cap | unchanged (small white rounded piece at his lips) |
+
+ChatGPT limit: "You're out of image creations for now. Try again at 9:16 PM." (2026-10-07, after about 40 images today).
+Open after the cap: the plate piece in `p2s8-take` and the piece in `p2s8-feed`.
+
+Gutter strips trimmed (then resized back to 1440 wide): `p2s6-desk-hd` crop 0,0 to 1433,2518 (was 5 px right, 9 px bottom
+white) now 1440x2530; `p2s6-setdown-hd` crop 6,10 to 1440,2615 (was 4 px left, 8 px top) now 1440x2616. The desk paste
+coordinates above refer to the untrimmed panel: rebuild = paste, then trim.
+
+## Free account batch (2026-10-07 evening, ChatGPT "TheGetch Jobs / Free", other Chrome profile)
+
+Six images, no cap message. Downloads in the new profile were blocked after the first until Sourabh allowed them.
+
+| Image | Chat | Uploads | Result |
+|---|---|---|---|
+| `p2v13-gridC.png` (hook redraw) | https://chatgpt.com/c/6ac61790-0ff0-83ee-9077-83d083dd3c18 | `edits/v13ref-{bed-side,room-wide,door-dark}-1000.png`, `edits/v13ref-bedsad-941.png` | TL `p2s1v13-sit-talk` (NEW, mouth closed, leaning to the door), TR `p2s1v13-rise-mid` (on one forearm, mouth slightly open, hand gripping the blanket), BL `p2s1v13-head-lift`, BR `p2s1v13-sit-front` (NEW spare). Bed-side camera axis: wardrobe and door behind her right, window right, lamp off, braid on her left shoulder, gold-trim neckline. rise-mid shows a bangle on each wrist. The old sit-talk/sit-front and their mouth set are in `edits/p2s1v13-sit-{talk,front}-old*.png`, `mouths/p2s1v13-sit-talk-old/` |
+| mouth grid | https://chatgpt.com/c/6ac6186d-86ac-83ee-8dd7-9f10c7eb936d | `mouths/p2s1v13-sit-talk/face-1024.png` | `mouths/p2s1v13-sit-talk/` box 590 710 360, mouth centre 165,243; check.png good. Overlay at 1080 (H 2570): left 442.5, top 529.1, size 270 |
+| feed edit (old plan) | https://chatgpt.com/c/6ac61a8a-4038-83ee-8f3a-5344bc44d8c7 | `edits/s8-bite-941.png`, S7 two-step, open | `p2s8-feed-hd` replaced by a full redraw from bite's camera (raw `edits/p2s8-feed2-raw1.png`, upscaled; old in `edits/p2s8-feed-old*`): she feeds him, card landscape. Superseded by gridD below |
+| `p2s8-gridD.png` (S8 beat) | https://chatgpt.com/c/6ac61b23-0128-83ee-ba17-1c3be54ea3bf | `edits/ref8-{p2s8-bite,p2s7-two-step-v4,p2s6-open,p2s9-spoon}-1000.png` | `p2s8-two-take`, `p2s8-two-bite`, `p2s8-two-feed`, `p2s8-two-laugh`: one camera for all four, lid off beside the plate. WEAK: both about 60 percent of the height (over half); card portrait in take/bite, landscape only in feed; plate katli read square at full size |
+| `p2s6-gridE.png` (crash fixes, try 2 in the same chat) | https://chatgpt.com/c/6ac61bc9-cd44-83ec-aaf9-576955af8274 | `edits/ref9-{p2s6-floor-dome,p2s6-setdown,p2s7-door-v4}-1000.png`, `edits/ref8-p2s6-open-1000.png` | `p2s6-floor-dome` (NEW: rounded dome upside down, slides at left, door closed with the blue line; old in `edits/p2s6-floor-dome-old*`), `p2s6-floor-pov` (door open, warm light over the tiles), `p2s6-setdown2` (cool blue, fingers at and under the rim), `p2s6-setdown2-spare`. Try 1 drew a straight-sided pot |
+
+```bash
+$py scripts/crop_grid.py $A/p2v13-gridC.png $A p2s1v13-sit-talk p2s1v13-rise-mid p2s1v13-head-lift p2s1v13-sit-front
+$py scripts/crop_grid.py $A/p2s8-gridD.png $A p2s8-two-take p2s8-two-bite p2s8-two-feed p2s8-two-laugh
+$py scripts/crop_grid.py $A/p2s6-gridE.png $A p2s6-floor-dome p2s6-floor-pov p2s6-setdown2 p2s6-setdown2-spare
+scripts/upscale_art.sh <those pngs>
+$py scripts/align_mouths.py crop $A/p2s1v13-sit-talk-hd.png 590 710 360 $A/mouths/p2s1v13-sit-talk && $py scripts/align_mouths.py cut $A/mouths/p2s1v13-sit-talk $A/mouths/p2s1v13-sit-talk/grid.png 165 243
+```
+
+### Free account, round 2 (2 images, packed; no cap)
+
+| Image | Chat | Result |
+|---|---|---|
+| `p2s8-gridF.png` (S8 redo; gridD moved to `edits/p2s8-gridD-old.png`) | https://chatgpt.com/c/6ac61da8-1e94-83e8-927c-351e5d72944b | `p2s8-two-{take,bite,feed,laugh}` re-cropped from F: one camera pulled back (about 54 percent tall), card LANDSCAPE red-gold in all four, far room dark, diamond katli, lid off. Uploads `edits/ref8-*-1000.png` |
+| `edits/pack1-out.png` (3x2 small fixes from `edits/pack1-in.png`, cells 496 px at x 0/520/1040, y 0/528) | https://chatgpt.com/c/6ac61eab-c718-83ee-913e-33b15b107f40 | cells cut to `edits/pack1-<name>.png`, pasted back (Version B; pre-fix bases kept as `edits/<panel>-pre-pack-hd.png`) as below |
+
+| Cell | Into | Placement (x y size) | Mask, blur |
+|---|---|---|---|
+| take-plate | `p2s8-take-hd` | 380 1380 480 | poly 480,1575 745,1575 745,1710 480,1710 + poly 690,1405 860,1405 860,1565 690,1565, 8. Diamond katli (two on the plate plus the one in his fingers), cashews in the kheer |
+| take-card | `p2s8-take-hd`, `p2s8-take-b-hd` | 960 80 480 (fit mad 31: hands redrawn) | poly 1010,110 1440,110 1440,545 1010,545, 14. Card landscape; a soft blur where her lower hand meets the mask edge |
+| tiptoe-room | `p2s6-tiptoe-hd` | 60 760 400 | poly 250,1000 440,1000 440,1190 250,1190, 8. Far-room monitor off |
+| knock-room | `p2s6-knock-hd`, `p2s6-knock-mid-hd`, `p2s6-freeze-hd` | 339 880 481 | poly 470,1050 660,1050 660,1210 470,1210, 8 |
+| risemid-wrist | `p2s1v13-rise-mid-hd` | 99 1300 480 | poly 245,1485 365,1485 365,1615 245,1615, 6. Bangle removed (one bangle left) |
+| sittalk-be | NEW `p2s1v13-sit-talk-be-hd` (from sit-talk) | 558 680 421 | ellipse 680 890 830 1010, 8. Mouth parted on "Be-" |
+
+## Free account, round 3 (2026-10-07 night): S3 search, S6 hands, dome-off, S4 slips, S9 seam, S5 rebuild
+
+Account checked: "TheGetch Jobs / Free". 9 images, no cap (two "error on my side" resends, not counted). Rule kept: the
+panel being fixed was never uploaded as a reference (crops of it are only the edit input).
+
+| Image | Chat | Result |
+|---|---|---|
+| `p2s3-gridS.png` | https://chatgpt.com/c/6ac62b1b-9e94-83ee-8506-5c2cbb292bae | `p2s3-search-bed` (phone torch under the bed), `-mattress`, `-desk`, `-lost`. Refs: desk-fixed, p2s2 switch2/walk/door-look2 |
+| `p2s6-gridH.png` | https://chatgpt.com/c/6ac62b67-404c-83ee-94a2-1a7562df4145 | `p2s6-tiptoe`, `p2s6-desk` (FINAL), spares `-tiptoe-b`, `-desk-b`. One flat hand under the plate, card hand behind. Old ones `edits/p2s6-{tiptoe,desk}-prehands-hd.png` |
+| `edits/pack2/out0.png` (in0, 4x2, 368 px cells) | https://chatgpt.com/c/6ac63770-dfe4-83ec-94f7-d23e042d92fc | dome off: two-step-v4, door, ots2, ots2-v4, low, side, pull-b (mum cell rejected: zoomed) |
+| `edits/pack2/out1.png` (in1) | https://chatgpt.com/c/6ac63771-d304-83ee-8a9e-40b58f27a0dc | pull-b neck cell used once, then superseded; S8 cells rejected (zoomed, mad 40) |
+| `edits/pack2/out2.png` (in2, 3x2, 496 px) | https://chatgpt.com/c/6ac637ea-fca8-83ee-aa82-050f92929963 | `p2s3-search-lost` tidied (blanket on bed, drawers closed, floor clear); spoon and slips cells rejected |
+| `edits/pack2/out3.png` (in3, 4x2) | https://chatgpt.com/c/6ac63be7-e540-83ee-8d91-f1fa87e8606d | dome off: mum-hand-v4, panic, kneel, ears, spoon, spoon-up, side-wince; `p2s4-ins-box` slips removed |
+| `edits/pack2/out4.png` (in4, 3x2) | https://chatgpt.com/c/6ac63bed-81a8-83e8-9b16-b3ef63820f24 | p2s8-two-take/-bite/-feed/-laugh: side dome removed, ONE katli on the plate; `p2s4-ins-elephant` slips removed; ear-tug cell -> new `p2s9-pull-b` |
+| `p2s5-gridA.png` | https://chatgpt.com/c/6ac63c3b-8148-83ee-abe9-bce7c8ffd303 | `p2s5-cut2`, `p2s5-draw-a`, `p2s5-draw-b`, `p2s5-side2` (DOCTOR (f) Grid S5-A prompt verbatim) |
+| `p2s5-gridB.png` (resend after a server error) | https://chatgpt.com/c/6ac63e3c-8fe4-83ee-93cf-b7f52218da3b | `p2s5-camfeed`, `p2s5-pov-hand`, `p2s5-listen2`, `p2s5-listen2-smile`. Refs: whisper, camera-things (layout), cut (rug); NOT the old listen |
+| `edits/pack2/out5.png` (in5, 3x2) | https://chatgpt.com/c/6ac63ea1-63f8-83ec-99c7-7538794e9d32 | things on the rug in `p2s5-hpon` and `p2s5-whisper` (wedding card, six pens, white card); NEW `p2s5-hpon-lift`, NEW `p2s5-whisper-plead` |
+
+Paste-back: `edits/pack2/pastecells.py <out> <layout> name[:box]` (cells in `edits/pack2/cells.py`): finds each cell, auto
+diff mask limited to the box, feathered; outside the mask pixel-identical; every pre-edit panel kept as
+`edits/<panel>-pre-pack2-hd.png`. Shared-camera panels got the SAME pixels by copying the changed mask: door ->
+door-tease, door-notice; door-v4-open -> door-v4 (now dome-off), door-concern-v4, door-tease-v4, door-notice-v4 (bases from
+`video/assets/img/p2/`); ots2-v4 -> ots2-recog-soft; low -> low-glance/-twitch/-brow/-break; pull-b's chest -> pull.
+`p2s9-pull-b` is now p2s9-pull plus only the ear-tug region (420,670 to 1114,1284): the old head paste and neck edge are gone.
+S9 seam check at full size: pull-b fixed; spoon, spoon-up, low (+edits), side, side-wince, panic, kneel, ears, pull: no seams.
+`p2s9-mic`: fixed in "Last fixes" below.
+
+### Physics / hands check (one line per panel; who holds what, how, works?)
+- p2s3-search-bed: R hand phone (grip), L palm on floor. OK. -mattress: both hands lift the corner. OK. -desk: L hand on desk edge, R on knee. OK. -lost: arms loose. OK.
+- p2s6-desk: L palm flat under the plate, R behind back with card. OK (was: lid knob). -desk-b same. OK.
+- p2s6-tiptoe: L palm under the plate at chest, R behind back with card. OK (was: plate floating). -tiptoe-b same. OK.
+- p2s6-knock / knock-mid / freeze: plate on the chest, L fist / arm, R behind back with card. OK.
+- p2s6-setdown2: fingers at and under the rim, thumb on top. OK. p2s6-bump: elbow against the dome. OK. floor-dome / floor-pov: no hands. OK.
+- p2s7-door(-tease/-notice), door-v4 family, mum-hand-v4: her hand on the door edge or at her side; plate uncovered on the chest. OK.
+- p2s7-ots2 / ots2-v4 / recog-soft: card in both her hands. OK. two-step-v4: card in his hands. OK. palm-v4b/c: her palm on his cheek, card in her other hand. OK.
+- p2s7-knock-back / knock-hit: fist only; dome still on (BEFORE the crash). OK.
+- p2s8-two-take: he pinches one katli; her card in one hand. OK. -bite: he holds the katli at her mouth. OK. -feed: her fingers at his mouth. OK. -laugh: his hand over mouth. OK.
+- p2s8-take / take-b (close-ups): R hand on the dome knob lifting, L fingers pinch a katli. OK (lid lifted by its knob is correct).
+- p2s9-spoon / spoon-up: his hand holds the spoon by the handle; plate uncovered. OK. low / side / side-wince / kneel / panic / ears / pull / pull-b: spoon in his right hand, card in her hand, pinch at the ear. OK.
+- p2s5-pov-hand: R hand, thumb on the left edge, fingers behind. OK. listen2(-smile): one palm on the ear cup, phone in the other hand over the lap (mirrored from the plan, physically fine). OK. cut2: R scissors blades in the paper, L flat. OK. draw-a/-b: R pen, L fingertips on the card. OK. side2: R fingertips leaving the card. OK. hpon-lift: both hands on the cups at the jaw. OK.
+
+Weak: S5 listen2 rug shows only the card/pens (no box, lid, boat, elephant as in hpon/whisper); side2's two cards differ slightly in size; S5-A draw panels show the old card flat, not propped. Card faces stay code (DOCTOR "Card faces"), so no outline-stage art was drawn.
+
+### Last fixes (no new ChatGPT images)
+- `p2s5-listen2`, `p2s5-listen2-smile`: the rug now matches `p2s5-whisper` exactly (same camera): whisper's pixels pasted
+  under a shape mask (rug below y 1880, the open box incl. its top edge poly 350,1712 800,1700 1110,1745 1110,1880 350,1880,
+  slides strip 0..330 x 1820..1880, right strip 1110..1440 x 1690..1880), blur 5; him unchanged. Bases `edits/p2s5-listen2*-pre-rug-hd.png`.
+- `p2s9-mic`: panic's dome-off patch aligned by context (offset 0,+1, mad 3.3) and pasted, mask dilated 9 / blur 6. Base `edits/p2s9-mic-pre-pack2-hd.png`.
+
+### Polish (2026-10-07 late): S4 seam, S5 card consistency (3 images)
+- `p2s4-ins-box`, `p2s4-ins-elephant`: the 1 px white vertical line (hd x 221 / x 1158) interpolated out; the slip-removal patch
+  tone-matched to the box floor (`edits/pack2/tonematch.py`, ring band, pale slip pixels excluded) and the leftover pale smudge
+  flattened to the floor plane. Bases `edits/<panel>-pre-seam-hd.png`.
+- `p2s5-gridD.png` (try 2 in the same chat; try 1 kept as `edits/p2s5-gridD-try1.png`): https://chatgpt.com/c/6ac643aa-4d88-83ee-a7f0-b56570a0d82e .
+  NEW `p2s5-camfeed` (wedding card now the thick red gold-flower frame, whole), `p2s5-draw-a`, `p2s5-side2`; old v1 panels in
+  `edits/p2s5-{camfeed,draw-a,draw-b,side2}-v1*`. White old card and cream new piece the same size, about 1.45:1, in every panel;
+  draw-a/side2 share the layout (box TL, elephant TR, wedding card with its hole, white card above the cream card, pens left).
+- `p2s5-draw-b`: built FROM draw-a so the layout cannot jump at 18.75: edit https://chatgpt.com/c/6ac644d8-6138-83ee-861b-557edc7b3483 of
+  `edits/s5-drawa-crop-0-1100-1440.png` -> `edits/p2s5-drawb-raw1.png` (fit 1440 at 0,1100, mad 10.5), pasted poly 0,1430 470,1430
+  470,1700 560,1700 560,1525 955,1520 955,1400 1440,1380 1440,2588 0,2588, blur 8. Above that line (box, elephant, wedding card,
+  white card, cream card top) pixel-identical to draw-a. Pink pen tip at the cream card's right edge; row red, blue, green, yellow
+  (capped). The grid's own draw-b is kept as `edits/p2s5-draw-b-v2gen-hd.png`.
+- cut2 keeps its thick floral frame (now matches camfeed, draw-a, side2).
+
+### Seam audit (2026-10-07 late)
+Every panel with an `edits/<panel>-pre-(pack|pack2|seam|rug)-hd.png` was diffed against it: all changed pixels lie inside the
+intended region (chest top, plate, rug strip, ear-tug, slips). Fixed during the audit: `p2s9-spoon` and `p2s9-spoon-up` (paste
+reached the cell's top edge at y 600: re-pasted with the mask limited to the plate area), `p2s5-listen2(-smile)` (bottom 5 rows
+were black: whisper is 5 px shorter; filled), edge columns/rows copied from the pasted cell edge on hpon, whisper, listen2(-smile),
+door, door-tease, door-notice, two-bite, two-laugh, pull, pull-b, take, take-b (1 to 6 px). After the fix no row or column spike
+above 8 inside any panel.
+NOT from today's patches: `p2s7-mum-hand-v4` has a hard horizontal seam at y 1842 across her body from the 2026-10-06 v4 pose
+edit (poly bottom edge 1840, blur 8); her left hand below the bangle was cut off by it. Needs a generated fix (open, see REDRAW).
+
+### Doorway arms + mum-hand seam (2026-10-07 night, free account)
+- `edits/pack2/out6.png` (in6, 3 cells; https://chatgpt.com/c/6ac65113-fb5c-83ee-9db4-3a2651ac40cc): door-side arm now runs from her
+  door-side shoulder (sleeve continuous) to the hand on the door edge; the other arm hangs at her side with a full hand.
+  Pasted into `p2s7-door`, `p2s7-door-v4`, `p2s7-mum-hand-v4` (bases `edits/<panel>-pre-arms-hd.png`), and the same pixels into the
+  face-edit siblings `door-tease`, `door-notice` (region diff 0.02) and `door-concern-v4`, `door-tease-v4`, `door-notice-v4` (1.1 to 1.3).
+  `mum-hand-v4`: the y 1842 seam band force-pasted from the cell (rows 1770 to 1920, blur 14): seam gone, full left hand back
+  (the repainted hand is slightly soft). Audit: changes only inside x 480-1249, y 882-2030 (no face, no plate); no row/col spike above 4.3.
+  NOTE: in6 was built from crops of the panels being fixed, uploaded before the creator's "never upload the mistake" rule arrived.
+- Tiptoe/desk: grid K (side view, one arm hidden: still ambiguous) and grid L (both arms clear but he is about 65 percent tall and the
+  room/hall differ) REJECTED (`edits/p2s6-gridK-rejected.png`, `edits/p2s6-gridL-tooBig.png`). Clean character-free backgrounds made:
+  `edits/bg-empty-hall.png`, `edits/bg-empty-room.png` (https://chatgpt.com/c/6ac65288-ffb0-83ee-92d1-52ac48b3d44d). Grid M (both hands
+  under the plate, card tucked, him at most half height, on those backgrounds) was SENT but not collected: the browser link dropped.
+
+### Local-only fixes (2026-10-07 night, no ChatGPT; bases `edits/<panel>-pre-local-hd.png`)
+- Monitors dark (`edits/local/darkmon.py` and a shape-filtered pass): p2s3-search-bed/-mattress/-desk/-lost (desk monitor), far-room
+  monitors in p2s6-tiptoe, -tiptoe-b, p2s7-two-step-v4, p2s7-him (+him-up has none), p2s9-side, -side-wince, -kneel, -panic, -mic, -pull, -pull-b.
+  p2s6-knock/-mid/-freeze: no lit screen found (unchanged). search-lost also got its old y 1146 paste edge softened (80 px ramp).
+- p2s7-him, p2s7-him-up: the covered plate on the far chest removed (pot mirrored, chest top filled). WEAK: the filled chest top is soft/flat.
+- Fallen dome (`edits/local/putdome.py`, sprite `edits/local/dome-sprite.png` cut from p2s6-floor-dome, warm-tinted, soft contact
+  shadow): door, door-tease, door-notice, door-v4, door-concern-v4, door-tease-v4, door-notice-v4 (cx 860, bottom 2470, w 210);
+  p2s8-two-take/-bite/-feed/-laugh (760, 2300, 220); p2s9-kneel/-pull/-pull-b (1060, 2300, 210); p2s9-panic/-mic (1080, 2380, 200);
+  p2s9-side/-side-wince (1180, 2470, 230). mum-hand-v4 and p2s9-low show no floor (skipped). Not added: p2s7-two-step-v4.
+- Spoon insert: NOT done locally. spoon-up's resting spoon covers plate floor that no other panel shows clean (harmonic fill left a
+  dark smudge, reverted), and the two panels' plates are drawn about 12,14 px apart with different detail. Needs one generated edit.
+Audit: every change lies inside its intended box; no row/col spike above 2.3.
+- Fallen dome also in `p2s7-door-v4-open` and `p2s7-door-worry` (same sprite, tint, shadow, cx 860 bottom 2470 w 210; floor identical
+  to door-v4 there, diff 0.0). Audit: change box 756,2291 to 968,2496 only, row spike 1.9, col spike 0.9. Bases `edits/<panel>-pre-local-hd.png`.
+
+## Plus batch (2026-10-07 ~9:20 PM, account "qyg7uh8ij / Plus" confirmed), 3 images, no cap
+Uploads: only `edits/pack2/in7.png` (crops of the current reflection panel, no mistake), `edits/bg-empty-hall.png`,
+`edits/bg-empty-room.png` and the character sheet. No mistake panel uploaded.
+| Image | Chat | Result |
+|---|---|---|
+| `edits/pack2/out7.png` (4x2 faces) | https://chatgpt.com/c/6ac66a84-3174-83ec-b11a-820f85bb2a9c | `p2s2-refl-e1..e8-hd.png` = `p2s2-reflect-guilty-hd` + face only (crop 520,760 size 600, cell fit mad 2.6 to 2.7, ellipse 620,805 to 1020,1315 blur 14). e1 numb, e2 worried, e3 blink, e4 eyes down, e5 knit, e6 lips pressed, e7 glassy (no tears), e8 gaze right. Faces slightly softer than the base (368 px cells) |
+| `p2s6-gridN.png` | https://chatgpt.com/c/6ac66ae3-27b4-83e8-9441-b69d6da376ea | NEW `p2s6-tiptoe` (TL) and `p2s6-tiptoe-b` (BL): toward camera down the empty hall, BOTH palms under the rim, thumbs on top, card tucked (red edge at the hip), about 45 percent tall; NEW `p2s6-desk` (TR): both hands under the plate at the desk. `p2s6-desk-b` (BR) is a back-three-quarter turn with one hand hidden: spare only. Old ones `edits/p2s6-*-pre-gridN-hd.png` |
+| `p2s79-gridNear.png` | https://chatgpt.com/c/6ac66ae9-0b6c-83ee-820c-0a9c20670f35 | CANDIDATES (not swapped in): `p2s7-him-near`, `p2s7-him-up-near`, `p2s9-panic-near`, `p2s9-mic-near`, him about 1 m from her door on the empty hall. WEAK: he is head-to-knee about 80 percent of the frame (over half) and drawn with light stubble (face drift) |
+- Mummy doorway (item 3): no new image (her panels all contain the old arm, so none could be uploaded). The arms were already redrawn in the
+  free round (ART-MAP "Doorway arms"); tonight the cell edges were feathered (door family rows 1620-1700, mum-hand-v4 columns 480-560).
+  A faint double hem of the dupatta remains near y 1650 to 1700 in the door family.
+
+## Plus round 2 (2026-10-07 ~9:40 PM, "qyg7uh8ij / Plus"), 5 images, no cap
+Uploads: character sheet only (him), `edits/door-v4-masked-1000.png` (door-v4 with her painted out grey: no character), the
+head-only crop `edits/local/mum-head-ref.png` (no arms), and `edits/pack2/in8.png` (crops of the NEW base face).
+| Image | Chat | Use |
+|---|---|---|
+| `edits/local/him-alone.png` | https://chatgpt.com/c/6ac66d34-0550-83ec-b405-827536de2dfd | him alone on grey, clean-shaven, 4 poses -> keyed (`edits/local/keyput.py`) onto `edits/local/bghall-hd.png` (bg-empty-hall upscaled), feet at x 760 y 2380, height 1300 px (= half of 2607), warm tint, contact shadow |
+| `edits/local/doorway-empty.png` | https://chatgpt.com/c/6ac66d39-80a8-83ee-86c8-5c3309ee1aa4 | door-v4 with her removed (empty lit doorway, dome on the floor) -> `edits/local/bgdoor-hd.png` |
+| `edits/local/mum-alone.png` | https://chatgpt.com/c/6ac66d3f-5fa8-83ec-955d-ec3d944151fe | rejected (face/body off-model) |
+| `edits/local/mum-alone2.png` | https://chatgpt.com/c/6ac66ec6-2160-83ec-928f-65791f9b9c6a | her alone on grey from the head ref; cell 1 keyed onto bgdoor (`edits/local/mumcomp.py`: feet x 745 y 2200, height 1605, warm tint) = `edits/local/mum-door-base.png` |
+| `edits/pack2/out8.png` (3x2 faces of the new base) | https://chatgpt.com/c/6ac66fd8-5128-83ee-b59e-3735925ae328 | concern, tease, notice, worry, down; face ellipse 582,660 to 812,905 blur 12 |
+New panels (old ones `edits/<panel>-pre-near-hd.png` / `-pre-recomp-hd.png`):
+- `p2s7-him`, `p2s7-him-up`, `p2s9-panic`, `p2s9-mic` (1440x2607): him about 1 m from her door, half the frame height, hall both sides.
+  Face centres for the builder: him (736,1291), him-up (732,1262), panic (758,1253), mic (730,1275). Old FACE/MICC boxes in make_s7v7/make_s9 no longer match.
+- `p2s7-door-v4`, `p2s7-door`, `p2s7-door-v4-open` = new base (warm put-on smile); `p2s7-door-concern-v4`, `-tease-v4`, `-notice-v4`,
+  `-tease`, `-notice`, `p2s7-door-worry`, `p2s7-door-down` = base + face edit. All 1440x2569. Her bindi now at (697,720), face centre about (697,790):
+  the old `door` mouth set and FACE["door"] (750,830) no longer match. Arms: right hand full below the bangles at her thigh; left arm from
+  her shoulder, sleeve continuous, hand on the door edge. Worry no longer has the slipped dupatta.
+- `p2s7-mum-hand-v4` NOT redone (different, closer camera): still the feathered arm fix.
+- `p2s6-desk`, `p2s6-desk-b`: were 2463/2490 tall (short of 1920 at 1080 wide, the black strip): centre-cropped to 9:16 and rescaled to 1440x2565.
+Seam scan: after filling the 4 upscale edge rows/cols, no full-width row or column spike in any new panel.
+
+## Plus round 3 (2026-10-07 ~10 PM, "qyg7uh8ij / Plus"), 4 images, no cap
+- Him shirt: the four "him near" panels re-keyed from `edits/local/him-a{1..4}-navy-hd.png` (shirt pixels scaled to the two-step navy,
+  now about RGB 35,43,67 vs 31,39,65). Trousers (grey, white side stripe) and slides (black, white straps) already match.
+- Fallen dome added to `p2s7-him`, `-him-up`, `p2s9-panic`, `-mic` (foreground floor by her door: cx 1130, bottom 2560, w 270).
+- Mummy re-drawn alone with the S8 costume (`edits/local/mum-costume-ref.png`, crop of p2s8-two-take: correct costume, no arm
+  mistake) + head ref: https://chatgpt.com/c/6ac67189-8600-83ee-a6f4-b4cb2df0a002 (`edits/local/mum-alone3.png`, cell 1). Dupatta now
+  diagonal over her left shoulder to the right hip, red border visible, stronger lavender, border hem. Door hand = her LEFT hand on
+  the picture's RIGHT, the same side as the old doorway panels (no side switch). Recomposited (`mumcomp.py`) = new
+  `edits/local/mum-door-base.png`; faces re-made on it: https://chatgpt.com/c/6ac67235-1da4-83ee-baad-847e44f259f8 (`out9`), ellipse 560,660 to 800,910.
+  Written: door-v4, door, door-v4-open (base face); concern-v4, tease-v4, notice-v4, tease, notice, worry, down. Her bindi now (650,722),
+  face centre about (680,790).
+- `p2s7-him` mouth set (old set to `mouths/p2s7-him-old`): https://chatgpt.com/c/6ac6731f-9248-83ee-9151-6ef45af541ef (`out10`, cells 1-4
+  assembled to `mouths/p2s7-him/grid.png`); box 610 1160 260, mouth centre 147,170; check.png good. Cells 5-6 of that image came back
+  as his face (wrong), so panic-look / mic-ahem were redone in https://chatgpt.com/c/6ac6743a-8d80-83e8-8abb-15cc274e0b23 (`out11`):
+  `p2s9-panic-look-hd` (eyes darted right; ellipse 665,1150 to 855,1330) and `p2s9-mic-ahem-hd` (cheeks puffed, eyes shut; ellipse
+  630,1150 to 830,1400) on the NEW panic/mic. Old ones in `edits/*-pre-near-hd.png`.
+Weak: a few pale fringe pixels from the grey key remain on the top edge of his hair and hers (visible only at full size).
+- Nightie tone matched to S7/S8 (lavender mask in her area scaled 0.89/0.88/0.90: now RGB about 184,117,145, the same as
+  p2s8-two-take 183,114,144 and two-step 169,102,134; hue ratio b/r 0.80 vs 0.79) in all ten new doorway panels.
+- Doorway mouth sets (1 image, 3 faces x 4 states packed): https://chatgpt.com/c/6ac67ac2-99d0-83ee-b654-d8b1dafa4515 (`edits/pack2/out12.png`,
+  rows split into 2x2 grids). `mouths/p2s7-door` (on p2s7-door-v4), `mouths/p2s7-door-tease` (on -tease-v4), `mouths/p2s7-door-notice`
+  (on -notice-v4); all box 490 610 380; mouth centres 211,223 / 211,217 / 217,211; check.png good. Old sets in `mouths/*-old`.
+  BUILDER: make_s7v7.py MOUTH0 boxes must change to (490, 610, 380) for door, tease and notice (the box.json check fails otherwise).
+
+### Doorway, combined method (2026-10-07 late, Plus)
+- New method (creator): ChatGPT gets the character-free background + the costume/head references in one message and places her itself.
+  https://chatgpt.com/c/6ac67fa0-d0a8-83ee-a7ef-86efec64289a : uploads `edits/local/doorway-empty.png`, `edits/local/mum-shawl-ref.png`
+  (p2s7-mum-hand-v4 chest crop, no hands), `edits/local/mum-head-ref.png`. Result `edits/local/mum-indoor.png` -> upscaled
+  `edits/local/doorbase2-hd.png` = `edits/local/mum-door-base.png`. Wide shawl over both shoulders, red border diagonal to the right
+  hip, drape at the left of the picture (matches mum-hand-v4); left hand on the door edge from her left shoulder; right hand full below
+  the bangle; about half the frame; ChatGPT's own light and floor shadow. (The local sash/shawl composites are superseded:
+  `edits/local/mum-door-base-sash.png`, `mum-shawl.png`.)
+- Faces on it: https://chatgpt.com/c/6ac68074-88d0-83ec-9fca-a6d73affeabf (`out14`, crop 490,630 size 360, ellipse 585,700 to 780,915 blur 11).
+  Written: door-v4, door, door-v4-open (base face); concern-v4, tease-v4, notice-v4, tease, notice, worry, down. Face centre about (670,800).
+- MOUTH SETS: NOT made for the new faces. The packed 3x4 mouth sheet (`edits/pack2/in15.png`, crop 490,630 size 360) was uploaded but the
+  tab was lost and the browser came back on the FREE account. The previous sets (made on the sash faces) are moved to
+  `mouths/p2s7-door*-sash` and do not match: no flap on door/tease/notice until the sheet is run (one image, then cut each row with
+  align_mouths.py, box 490 630 360).
+- Doorway mouth sets DONE on the combined-method faces: https://chatgpt.com/c/6ac6821e-fef8-83ee-8dc5-7a35b6d952ee (`edits/pack2/out15.png`).
+  `mouths/p2s7-door` (on p2s7-door-v4), `-door-tease` (on -tease-v4), `-door-notice` (on -notice-v4): box 490 630 360, mouth centres
+  206,217 / 206,217 / 200,212; check.png good (closed mouth matches, eyes/brows keep each face). BUILDER: MOUTH0 boxes = (490, 630, 360).
+
+### Image plan (2026-10-07 23:10, reel-art skill)
+| # | Item | Full/small | Depends on | Uploads (why mistake-free) | Image |
+|---|---|---|---|---|---|
+| 1 | p2s7-mum-hand-v4 redraw | full | none | mumhand-masked-1000 (she is greyed out), mum-shawl-ref (chest only, no hands), mum-head-ref (head only) | A (tab 1) |
+| 2 | p2s9-spoon + spoon-up, one spoon | full (2 panels) | none | spoon-masked-900 (both spoons and the hand greyed out) | B (tab 2) |
+| 3 | mum-hand-v4 mouth set | small | 1 | crop of the new #1 face | C (after A) |
+- #1 `p2s7-mum-hand-v4` (combined method): https://chatgpt.com/c/6ac6841d-aeb0-83ee-9ccb-754bff596d5d (`edits/local/mumhand-new.png`,
+  upscaled 1440x2580; old in `edits/p2s7-mum-hand-v4-pre-combined-hd.png`). Check: left hand on the door edge, arm from her left shoulder,
+  sleeve continuous; right hand full below the bangle; shawl over both shoulders, red border diagonal (matches the doorway set); plate
+  with kheer, two katli, spoon on the rim (pre-S8 state). Same close framing as the old panel (she is bigger than half: unchanged camera).
+- #3 `mouths/p2s7-mum` (old to `mouths/p2s7-mum-old`): https://chatgpt.com/c/6ac684e4-7de4-83ec-93bc-7b234445f70b (`out16`); box 570 640 380,
+  mouth centre 205,226; check.png good. BUILDER: MOUTH0 "mum" box = (570, 640, 380).
+- #2 `p2s9-spoon`, `p2s9-spoon-up` (combined method on the masked panel): https://chatgpt.com/c/6ac68422-b02c-83ee-9aa4-069bec312a5f
+  (`edits/local/spoon-new.png`, 2 panels, upscaled 1440x2562; old in `edits/*-pre-combined-hd.png`). ONE spoon: in spoon his hand pinches
+  it on the plate rim; in spoon-up he holds it up and the plate has no spoon. Plate, bowl, katli in the same place in both (same image).
+  Note: only ONE katli on this plate (as the old panels).
+
+### Image plan (2026-10-07 23:25): him near, redo as generated images
+| # | Item | Full/small | Depends on | Uploads (why mistake-free) | Image |
+|---|---|---|---|---|---|
+| 1 | p2s7-him, -him-up, p2s9-panic, -mic (2x2) | full | none | edits/bg-empty-hall.png (no character), edits/local/him-ref-twostep.png (him only from p2s7-two-step-v4, correct outfit) | A |
+| 2 | panic-look, mic-ahem, him mouth set (6 cells) | small | 1 | crops of the new A panels | B |
+| 3 | p2s5-hpon (neck start), -hpon-lift (cups at cheeks, band behind neck), -hpon-on (on), spare | full | none | edits/local/ref-whisper-1000.png (p2s5-whisper: headphones correctly ON both ears, same room/rug) | C (parallel) |
+S5 headband check (full size): hpon = on (band over head, cups on ears, hands on cups) OK; hpon-lift BROKEN (band over head, cups at neck);
+whisper, whisper-plead, listen2, listen2-smile = on, OK; pov-hand, camfeed, cut2, draw-a/-b, side2 = no head.
+- A (him near, generated in the hall, no compositing): https://chatgpt.com/c/6ac68900-65e8-83e8-a54f-8ec2e92e8190, try 2 (try 1 he was about
+  70 percent tall: `edits/p2s79-gridHim-try1-toobig.png`). `p2s7-him`, `-him-up`, `p2s9-panic`, `-mic` (1440x2578/2581) from
+  `p2s79-gridHim2.png`; old in `edits/*-pre-gen-hd.png`. About 43 percent tall; ChatGPT drew the upturned dome on the floor by his feet and
+  the warm spill. Hands: him/him-up both behind the back (red card edge at the hip in him), panic arms at sides, mic right hand spoon at the
+  mouth + left palm on chest. PASS. He now stands a few metres down the hall (half-frame rule wins over "1 m").
+- B (small items): him mouth set from https://chatgpt.com/c/6ac68a2c-d58c-83ee-8781-79203f3ab730 (`out17`, cells 1-4): `mouths/p2s7-him`,
+  box 650 740 260, mouth centre 128,180, check.png good (small face: flap reads small). Cells 5-6 came back wrong (copied his face), so
+  panic-look / mic-ahem were redone in https://chatgpt.com/c/6ac68a9f-42ec-83ee-a127-da2671ef65a2 (`out18`): `p2s9-panic-look-hd` (eyes darted
+  right, ellipse 660,670 to 825,835) and `p2s9-mic-ahem-hd` (cheeks puffed, eyes shut; ellipse 610,690 to 775,855). BUILDER: MOUTH0 "him" = (650, 740, 260).
+- C (S5 headphones, parallel tab): https://chatgpt.com/c/6ac68b63-a980-83ee-9657-7016e85d07fe (`p2s5-gridH.png`). `p2s5-hpon` = neck start
+  (band behind the neck, both hands on both cups), `p2s5-hpon-lift` = cups at the cheeks, band still behind the neck, `p2s5-hpon-on` = band
+  over the head, cups on both ears, hands leaving; spare `p2s5-hpon-on-b` (hands in lap). Old in `edits/p2s5-hpon*-pre-band-hd.png`. PASS.
+  Note: this grid's camera is a little wider than p2s5-whisper (more rug, room); same room, rug and props.
+
+### Him near at adult scale + card section (2026-10-07/08, Plus, reel-art skill)
+- Him near, try 3 in https://chatgpt.com/c/6ac68900-65e8-83e8-a54f-8ec2e92e8190 (`p2s79-gridHim3.png`): adult scale (top of the chest of drawers at
+  his hip, head well up the door), about half the frame by camera distance, blue ambient + warm spill on his front, ChatGPT-drawn dome
+  by his feet. `p2s7-him`, `-him-up`, `p2s9-panic`, `-mic`; previous (grid 2) set kept in `edits/gridHim2-set/`. Hands PASS.
+- Card image A (2x2, parallel with B): https://chatgpt.com/c/6ac68d9d-2868-83ec-84f6-3779123b5960 (`p2card-gridA.png`). Uploads: two-step-v4 and
+  two-laugh (camera refs, costumes correct, dome on floor), him-ref-twostep, mum-shawl-ref (no hands). `p2s7-give-v8` (card out, both hands on
+  the card edges), `p2s7-give-v8b` (her hands rising) [both centre-cropped to 9:16, 1440x2564/2565], `p2s8-two-quiet` (her card at waist, he rubs
+  his neck with his right hand), `p2s8-two-spoon` (spoon in her right hand handle toward him, card in her left; he looks down). Dome on the
+  floor in all four; plate kheer + katli; spoon off the plate in two-spoon. Hands PASS (count 2+2 each).
+- Card image B (4x2 small, parallel): https://chatgpt.com/c/6ac68da1-b24c-83ec-858c-605c5f3cfd64 (`edits/pack2/in19.png` -> `out19.png`):
+  `p2s7-hug-v8` / `-hug-v8b` (eyes closed, moved, no tears) on p2s7-ots2-press-v4 (cell placed 500,620 size 520, face polygon mask, blur 10;
+  a faint soft patch below her right earring), the new `mouths/p2s7-him` (box 690 640 260, centre 120,175, check good), `p2s9-panic-look`
+  (eyes right), `p2s9-mic-ahem` (cheeks puffed) on the new panels.
+- Card image C (after A): https://chatgpt.com/c/6ac68f6f-0e38-83ee-8efd-e121b56c928b (`out20`): `mouths/p2s7-give-v8` box 330 620 260, mouth
+  centre 150,180, check good (profile, small face); spares (blink, look down) in `edits/pack2/give-spare1/2.png`.
+- Local fix: dome removed from the plate in `p2s7-ots2-take` and `p2s7-ots2-press-v4` (pasted from ots2-v4, same camera; changes only in
+  x 1124-1440, y 1494-2005); bases `edits/*-pre-card-hd.png`.
+BUILDER mouth boxes: give (330, 620, 260), him (690, 640, 260).
+
+### Image plan (2026-10-08 card fixes)
+| # | Item | Full/small | Depends | Uploads (why mistake-free) | Image |
+|---|---|---|---|---|---|
+| 1 | p2s7-hug-v8 (eyes closed) + -v8b (opening), full panels | full | none | ref p2s7-ots2-press-v4 (camera, costume; open eyes are not the fault), mum-head-ref | A |
+| 2 | p2s8-two-pick, -two-offer (talk), -two-look, -two-idea | full | none | ref p2s8-two-quiet, p2s8-two-spoon (correct camera, card, lid, katli) | B |
+| 3 | p2s7-pov-thumb regenerate | full | none | ref p2s7-pov-card (no thumb, blank card) | C |
+| 4 | mouth set on p2s8-two-offer (her) | small | 2 | crop of the new panel | D |
+- 1 Hug (full panels, no face paste): https://chatgpt.com/c/6ac6988f-2638-83ee-b6dc-d55bfbf6b6ce, try 2 (try 1 came out as two over-tall panels):
+  `edits/local/hug-new2.png` -> `p2s7-hug-v8` (eyes closed), `p2s7-hug-v8b` (eyes opening) [centre-cropped to 9:16], spares `-v8c` (head
+  bowed more), `-v8d` (bigger smile). Over-shoulder camera, card hugged with both hands, red back to us, plate with 2 katli + spoon, no lid on
+  the plate, no tears. Old edits in `edits/p2s7-hug-v8*-pre-regen-hd.png`. NOTE: a new drawing of press-v4's camera, not identical: the
+  press-v4 -> hug change is now a cut, not a face-only dissolve.
+- 2 Spoon beats: https://chatgpt.com/c/6ac698cb-216c-83ee-9b97-4bc640588ce7 (`edits/local/spoonbeats.png`): `p2s8-two-pick` (she lifts the spoon),
+  `p2s8-two-offer` (spoon out, handle first, mouth open: TALK), `p2s8-two-look` (he holds and looks at the spoon), `p2s8-two-idea` (he looks up,
+  mischief arriving; she puzzled). Card in her left hand in all four, lid on the floor, one katli. PASS.
+- 3 `p2s7-pov-thumb`: https://chatgpt.com/c/6ac698d4-9884-83ee-b3d7-cc773e24be6c (edit of pov-card): her left thumb on the card's lower-left front,
+  card blank (drawing composited in code). NOTE: the card is drawn larger and lower than in pov-card: re-measure the card quad.
+- 4 `mouths/p2s8-two-offer`: https://chatgpt.com/c/6ac699f3-5504-83ec-91e7-32fcf4a7ec61 (`out21`): box 880 400 280, mouth centre 105,210;
+  mouth0 closed soft smile (the panel's drawn mouth is open: keep mouth0 on when she is silent). check.png good.
+| 5 | p2s8-two-mic, -two-ahem, -two-yekya, spare | full | none | ref p2s8-two-idea (correct: camera, card, lid, katli) | E |
+- 5 Mic beats in the two-shot (fixes the distance jump to p2s9-mic): https://chatgpt.com/c/6ac69f6e-bc3c-83ee-b831-8cdbd5d612a1 (`edits/local/micbeats.png`,
+  upload ref p2s8-two-idea): `p2s8-two-mic` (spoon at his mouth, eyes shut, palm on chest; she puzzled), `p2s8-two-ahem` (cheeks puffed),
+  `p2s8-two-yekya` (her brows up, confused amused smile), spare `p2s8-two-sing` (his mouth open). Card in her left hand, lid on the floor,
+  one katli. Hands PASS (2+2). Same camera as two-look/-idea.
+
+### Prop-uniqueness fix + scan (2026-10-08)
+- Duplicate plate on the far hall chest in `p2s9-side`, `p2s9-side-wince`: plate area greyed in crops (`edits/pack2/in22.png`, mistake not uploaded),
+  chest top refilled by ChatGPT https://chatgpt.com/c/6ac6a39d-7c24-83ee-b9a1-7a50b7e71aa3, pasted back under the ellipse (arm/finger kept):
+  changes only in x 824-1100, y 838-1007. Bases `edits/*-pre-prop-hd.png`.
+- Scan of all 47 S7/S8/S9 panels at full size (one plate on the chest beside her door, one lid on the floor after the crash, one card, one
+  spoon): found a SECOND spoon lying on the plate while he holds the spoon in `p2s9-kneel`, `p2s9-pull`, `p2s9-pull-b`, `p2s9-ears`, `p2s9-low`
+  (+ low-glance/-twitch/-brow/-break, same pixels). Spoon greyed (`in23.png`), plate refilled by ChatGPT
+  https://chatgpt.com/c/6ac6a472-8720-83ec-bccd-d9078d163e15, pasted under the spoon ellipse only (each change box about 150 x 50 px).
+- Everything else consistent: plate only beside her door; lid on the floor in every post-crash wide; card his until the take, hers after;
+  S8 two-* plates have no spoon after she lifts it; hero/sing/mic singles show no plate. Not used but noted: p2s9-spoon/-spoon-up insert
+  (spoon on/in hand, fine), old far panels p2s9-mic/-panic (no plate).
+| 6 | p2s7-hug-v8/-v8b wider (2 panels) | full | none | ref p2s7-door-v4 (correct doorway, costume, arms), ref p2s7-hug-v8 (pose only; the crop is the fault, not in the pose) | F |
+- 6 Hug, wider: https://chatgpt.com/c/6ac6a817-1d04-83ee-ac5a-4cc707daf79f (`edits/local/hug-wide.png`): `p2s7-hug-v8` (eyes closed), `-v8b` (opening),
+  spares `-v8c`, `-v8d`. Her whole figure to the feet, headroom about 1/10, centred in the lit doorway, about 50 percent tall, braid/arms/shawl
+  inside the frame; plate with kheer + one katli, no lid; card red back to us, both hands. His shoulder is a soft dark edge on the left (about
+  1/5 of the width, was 1/3). Old (cropped) ones in `edits/p2s7-hug-v8*-pre-wide-hd.png`.
+- 7 Hug MEDIUM (creator exception to the half-frame rule): https://chatgpt.com/c/6ac6a8f8-5b04-83e8-8ee2-0600ffaf7fd0 try 2 (`edits/local/hug-med2.png`;
+  try 1 `hug-med.png` too close, shawl cut at the right). `p2s7-hug-v8` (eyes closed), `-v8b` (opening), spares `-v8c`, `-v8d`. Headroom about
+  1/5, she spans head to shins (about 62 percent of the height above mid-thigh), shawl and braid inside both edges, lamp and room behind,
+  his soft head and shoulder lower left, plate on the chest at the right edge. Wide versions kept in `edits/p2s7-hug-v8*-pre-medium-hd.png`.

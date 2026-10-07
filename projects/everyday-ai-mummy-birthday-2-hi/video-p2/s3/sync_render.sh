@@ -1,8 +1,10 @@
 #!/bin/zsh
 # Refresh the render host video-p2/s3/render/ from the P2 video project (composition, p2 art, fonts) and the mix.
-# Then: cd video-p2/s3/render && npx --yes hyperframes@0.8.78 render --quality high --output s3.mp4
+# Then: cd video-p2/s3/render && npx --yes hyperframes@0.8.78 render --quality high --output s3-v7.mp4
 set -e
 cd ${0:A:h}/../..
+# v7: the room-search art (media/art/p2s3-search-*-hd.png) copied in when it exists; a missing one renders as a labelled card
+for n in bed mattress desk lost; do [[ -f media/art/p2s3-search-$n-hd.png ]] && cp media/art/p2s3-search-$n-hd.png video/assets/img/p2/p2s3-search-$n.png || echo "PLACEHOLDER p2s3-search-$n"; done
 python3 video-p2/s3/make_s3.py; DUR=$(python3 video-p2/s3/make_s3.py --dur)
 R=video-p2/s3/render
 mkdir -p $R/compositions $R/assets/img $R/assets/audio

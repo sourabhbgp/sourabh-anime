@@ -213,7 +213,8 @@ def sleeve_card(a):
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
     for n in PLAIN: shutil.copy(ART / f"p2s4-{n}-hd.png", OUT / f"p2s4-{n}.png")
-    for n in ("ins-box", "ins-elephant"):   # slips pixel-identical in both: same text
+    for n in ("ins-box", "ins-elephant"):   # 2026-10-07 (v5b): the art agent REMOVED the slips (no "Class" labels on screen): copy only
+        shutil.copy(ART / f"p2s4-{n}-hd.png", OUT / f"p2s4-{n}.png"); continue
         a = load(n)
         a = pen(a, ["Class 3"], SLIP_BOX["Class 3"], 0.75, 2.0, f"{n} Class 3", 11)
         a = pen(a, ["Class", "1"], SLIP_BOX["Class 1"], 0.90, -1.5, f"{n} Class 1", 12, lh=0.90, max_h=0.98)

@@ -1,6 +1,6 @@
 # State
 
-Updated 2026-10-07 (end of session seventeen, PAUSED; see the top section). Earlier: 2026-10-06 (session fifteen: part 2 S1 to S4 built; see Next session). Earlier: 2026-10-03 afternoon (end of session thirteen: reel four part 1 LIVE on Instagram and YouTube; next is
+Updated 2026-10-08 ~2 AM (end of session eighteen; see the top section).
 part 2 on the SAME branch `reel/04-mummy-birthday`, NOT merged to main). Start at "Next session" below. **Read this first.**
 
 ## Reel four, where it stands (branch `reel/04-mummy-birthday`)
@@ -71,6 +71,72 @@ held for long. Everything learned is in the `reel` skill (version three) and
 3. Reel one and reel three share a plot: archive reel one? (His call; suggested once.)
 4. The YouTube publish flow needs work; he will explain what to change.
 
+
+## 2026-10-08 ~2 AM: END OF SESSION EIGHTEEN. START HERE.
+
+**Part 2 "version one" = `projects/everyday-ai-mummy-birthday-2-hi/out/p2-version-one.mp4`** (copy of out/p2-full-v3.mp4,
+2:58.30, A/V exact). Build: `video-p2/join_full_v3.sh` (sound pass v3, notes `video-p2/sound-v3/NOTES.md`). Scenes: S1 v13
+draft10, S2 v8d (reflection emotions), S3 v7c (room search), S4 v5c, S5 v3c (headphones in 3 steps), S6 draft11 (tiptoe,
+crash), S7 v9 (door, card section per `video-p2/card-rethink/PLAN.md` option B), S8 v2, S9 v7 (spoon, song). Shot lists and
+swap notes: `video-p2/s6s8/SWAP.md`. New approved audio today: her "Beta? Kya hua?" (s1x take L), narrator "Ek ghanta pehle"
+(s1n2 B, combo s1n3), Mummy "Khaana kha lo, beta." (s8k take B).
+
+**Next session (Sourabh):** find the remaining issues, compare with part 1 (`projects/everyday-ai-mummy-birthday-hi/out/
+final-instagram-c.mp4`, the pace benchmark), improve, and reduce the time. The low-risk trim list (about 10 s) is ready in
+`video-p2/TRIM-10S.md` (re-check its reel times against version one: the card section grew). Then: high-quality render of
+every scene (most are standard-quality drafts), cover, caption, YouTube variant.
+Known leftovers: in S9 "side" shots Mummy shows only as an arm + card at the right edge (art, would need a redraw); the him
+singles in S7/S9 stand a little down the hall (half-frame rule; Sourabh may want them closer).
+
+**New process (all saved):** `.claude/skills/reel-art/SKILL.md` (load before any image: plan table, pack images, parallel
+tabs, never upload a wrong image, place characters by giving ChatGPT the empty background + correct reference, pose in words,
+one prop one place, full-size checks + seam audit). Memory: Codex second brain, speaker on screen, continuity + physics review,
+QuickTime playback check, part 1 pace benchmark, medium shot for emotional peaks, image generation rule.
+Accounts: Plus "qyg7uh8ij" (cap ~40/day), free "TheGetch Jobs" profile in Chrome (2 to 3/day).
+
+## 2026-10-07 ~9:10 PM update. START HERE.
+Sound pass v3 accepted by Sourabh ("fine"): baseline join is now `video-p2/join_full_v3.sh` -> `out/p2-full-v3.mp4`
+(notes `video-p2/sound-v3/NOTES.md`; room-sound trial in; ROOM=0 removes it). In progress: S9 song re-cut (min shot 1.2 s,
+him per lyric line, her 3 reactions); S2 v8 (stay on the reflection through the inner voice, 8 face expressions
+p2s2-refl-e1..e8 from the 9:18 PM art batch; back-view shot removed). 9:18 PM art batch: see REDRAW-2116.md.
+
+## 2026-10-07 ~8:30 PM (session eighteen, usage limit). START HERE.
+Latest full reel: `out/p2-full-v2.mp4` 2:51.00 (S1 v13 draft10, S2 v7c, S3 v7c, S4 v5c, S5 v3b, S6 draft8, S7 v7 draft6,
+S8 draft6, S9 v4 draft5), A/V exact, join re-encodes. Done since: S2 line without "Almari", ChatGPT line ends "Perfect
+nahi chahiye", dark monitors, lid stays fallen and visible, one katli, one spoon, smooth S8->S9 and song music, levels,
+small "Part 2" pill removed; title font kept as is (Sourabh). Review v3 7.0.
+LEFT (all need new ChatGPT images; free account "Thegetch Jobs" and Plus both capped this evening; NEVER upload a wrong image):
+1. Mummy doorway panels (p2s7-mum-hand-v4 + the -v4 family): missing left hand, arm from chest (on HOLD by Sourabh).
+2. Him ~3 m down the hall in her-view shots (S7 ~1:39/1:47/1:55, S9 start ~2:22): redraw nearer her door.
+3. p2s6-tiptoe (both hands on plate, card in waistband) is DROPPED for now; p2s9-spoon-up dropped.
+Open choices (unanswered): S9 song re-cut, S3 slower holds, S2 trim. Then: sound pass, final review, cover, caption, YouTube.
+
+## PAUSED 2026-10-07 ~4:55 PM (session eighteen, usage limit; resume after 5:40 PM). START HERE.
+
+Part 2 STORY v7 "THE CRASH" (script-roman.txt top block). Done and approved by Sourabh: hook S1 v13 draft9
+(13.3 s, no flashback, no gasp; her call take L `media/voice/s1x/approved/`; narrator "Part 1 nahi dekha? Toh pehle wo
+dekhiye..." + 0.6 s + "Ek ghanta pehle" take B `media/voice/s1n3/approved/narr-combo.wav`; clang `media/sfx/clang/`
+clang-near/-through-door approved; clang gain set so it is not crushed). Crash in the HALL (S6), S7 v6 new door opening,
+S8 kaju katli, S2 v7 (no walk-in). Full join `out/p2-full-v2.mp4` 2:49.87 via `video-p2/join_full_v2.sh` (now RE-ENCODES:
+stream copy froze QuickTime after S1). Full review `out/REVIEW-full-v2.md` 6.5/10.
+IN FLIGHT when paused (agents may have stopped mid-task; check their outputs/files, re-brief if needed):
+- Art (free ChatGPT account, Chrome profile "Thegetch Jobs"): S3 room-search grid (p2s3-search-bed/-mattress/-desk/-lost),
+  p2s6-tiptoe fix (plate floats, both hands behind back), p2s6-desk fix (lifts plate by the lid knob), lid REMOVED from the
+  plate in every later S7/S8/S9 panel (lid stays fallen), one katli on plate in p2s8-two-take, S4 "Class 1/3" labels off,
+  S9 ear-pull head seam, PHYSICS check (who holds what, would it work) on every S3/S6-S9 panel.
+- S7-S9 builder: lid stays fallen (remove lid-back-on), 1.0 s pause before "Arre, koi baat nahi... busy the na tum",
+  card jump S7->S8 (grin before palm), payoff photo-pose shot 2.0 s, smooth S8->S9 (no dead air), S6 clang +4 dB, S9 head
+  part-warp check, then rejoin.
+- S3 builder: S3 v7 with the room-search frames before the almirah.
+- S5 doctor: `video-p2/s5/DOCTOR.md` (every broken image, expression, abrupt music in/out) + rebuild plan. Sourabh: S5 has
+  many broken images and music jumping in and out; rebuild it.
+- AGENTS STOPPED at the pause (art, S7-S9 builder, S5 doctor; killed mid-task, resume by SendMessage or re-brief). S3 v7 DONE (15.40 s, 4 room-search placeholders until art lands; join now 2:54.07; S9 music.py reads S3 length live). Art agent rule added: never upload the broken panel as reference.
+- My own frame-by-frame QC of v2: shot sheets in scratchpad myqc/ (110 shots) not yet reviewed.
+Still to get from Sourabh: his images #2 ("hand is missing") and #4 (a frame/scene to remove) did not arrive.
+Open after that: sound pass with `docs/research/sound-skill-draft.md` (distance per line, gentle limiter, cue sheet,
+varied room-sound trial, speech peaks squashed 9 to 14 dB); optional S9 song re-cut / S2-S3 tighten / S7-S9 framing (his
+call, asked but unanswered). Rules added today (memory): Codex second brain, parallel art tabs, image packing (4 per
+grid, 6 to 8 small items per image), continuity + hands + physics review, QuickTime playback check, part 1 = pace benchmark.
 
 ## PAUSED 2026-10-07 (end of session seventeen). START HERE.
 

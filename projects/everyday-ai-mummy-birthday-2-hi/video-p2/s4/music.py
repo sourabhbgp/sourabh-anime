@@ -5,6 +5,7 @@
 # ease back to -3 dB as the idea arrives (S5 starts at this level). Writes video-p2/s4/music.wav at FINAL levels.
 #   JOIN=1: no 10 ms end guard, writes music-join.wav (for the join script)
 import os, re, subprocess, sys, wave, numpy as np
+import sys as _s; _s.path.insert(0, "video-p2"); import bedpos   # PINNED positions (bedpos.py)
 W = "video-p2/s4"; M = "../everyday-ai-mummy-birthday-hi/media/music/candidates"; SR = 48000
 DUR = float(sys.argv[1]) if len(sys.argv) > 1 else 23.30
 S2_DUR = float(re.search(r'DUR = "s2", ([0-9.]+)', open("video-p2/s2/make_s2.py").read()).group(1))
@@ -44,7 +45,7 @@ for f, off, t0, target, fin, fout in S1_LAYERS:
     fi = int(fin * SR); seg[:fi] *= (np.sin(np.linspace(0, np.pi / 2, fi)) ** 2)[:, None]
     fo = int(fout * SR); seg[-fo:] *= (np.cos(np.linspace(0, np.pi / 2, fo)) ** 2)[:, None]
     g = 10 ** ((target - lufs(seg)) / 20) * 10 ** (TAIL_DB / 20)
-    pos = off + (S1_DUR - t0) + S2_DUR + S3_DUR
+    pos = bedpos.p4(f)   # PINNED (bedpos.py): the positions S4 v5 was approved on, whatever S2/S3 lengths are
     cont = np.zeros((n, 2)); c = dec(f"{M}/{f}", pos, DUR)[:n]; cont[:len(c)] = c
     layer = cont * g * (10 ** (curve(EASE[f], t) / 20))[:, None]; layers[f] = layer; out += layer
     print(f"{f}: S1 gain {20*np.log10(g) - TAIL_DB:+.1f} dB + tail {TAIL_DB:+.0f} dB, from file {pos:.2f} s (S3 {S3_DUR:.2f})")

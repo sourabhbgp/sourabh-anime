@@ -114,6 +114,12 @@ def card_on(base, quad, sheet, sat=0.95, specks=False):
     if specks:     # small non-paper islands on the face (the edit's drawing specks round the thumb tip) become paper
         isl = (inq > 0.5) & ~pap; lab, n = ndimage.label(isl); sz = ndimage.sum(isl, lab, range(1, n + 1))
         small = np.isin(lab, 1 + np.nonzero(sz < 600)[0]); pap = pap | ndimage.binary_dilation(small, iterations=2)
+    # 2026-10-08 (the "finger overlapping" bug): her thumb's light highlights passed as paper, so the drawing was laid over
+    # her thumb. Skin (red well over green, coloured) is never paper; dilated 3 px so the thumb's outline stays on top too.
+    r_, g_, b_ = base[..., 0], base[..., 1], base[..., 2]
+    skin = ((r_ - g_) > 55) & ((base.max(2) - base.min(2)) > 70)
+    skin = ndimage.binary_dilation(ndimage.binary_opening(skin, iterations=1), iterations=3)
+    pap = pap & ~skin
     pap = pap.astype(float)
     alpha = np.clip(ndimage.gaussian_filter(pap, 1.0), 0, 1) * inq
     s = np.asarray(sheet, float); sp = s[(s.mean(2) > 200) & ((s.max(2) - s.min(2)) < 90)].mean(0)
@@ -177,10 +183,16 @@ if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True); OUT1.mkdir(parents=True, exist_ok=True)
     for n in PLAIN: shutil.copy(ART / f"p2s7-{n}-hd.png", OUT / f"p2s7-{n}.png")
     shutil.copy(P1ART / "s8a-clock-hd.png", OUT1 / "s8a-clock.png")
-    for m in ("door", "mum", "him", "door-tease", "door-notice", "ots2"):   # the v3 mouth sets (ART-MAP S7), reused
+    for m in ("door", "mum", "him", "door-tease", "door-notice", "ots2", "give-v8"):   # the v3 mouth sets (ART-MAP S7), reused
         d = ROOT / f"video/assets/img/mouths/p2s7-{m}"; d.mkdir(parents=True, exist_ok=True)
+        if not all((ART / f"mouths/p2s7-{m}/mouth{k}.png").exists() for k in range(4)):
+            print(f"mouth set p2s7-{m} not there (being made): skipped"); continue
         for k in range(4): shutil.copy(ART / f"mouths/p2s7-{m}/mouth{k}.png", d / f"mouth{k}.png")
-    for face, (old, new) in RELAY.items(): save(relay(face, old, new), f"{face}-v4")
+    for face, (old, new) in RELAY.items():
+        # 2026-10-07 (lid stays fallen): the art agent now delivers the finished <face>-v4-hd (dome removed); use it as is.
+        # The relay from the old face edit would bring the dome back (the old door-concern/tease/notice still have it).
+        if (ART / f"p2s7-{face}-v4-hd.png").exists(): save(load(f"{face}-v4"), f"{face}-v4"); print(f"{face}-v4: delivered art used (no relay)")
+        else: save(relay(face, old, new), f"{face}-v4")
     sheet, _ = wide_card()
     save(card_on(load("pov-him"), Q_HIM, sheet), "pov-him")
     save(card_on(load("pov-grin"), Q_GRIN, sheet), "pov-grin")

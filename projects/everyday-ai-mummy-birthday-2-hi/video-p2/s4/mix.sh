@@ -18,7 +18,10 @@ python3 $W/make_s4.py >/dev/null
 DUR=$(python3 $W/make_s4.py --dur); LEAD=$(python3 $W/make_s4.py --lead)
 mI() { ffmpeg -hide_banner -i "$1" -af ebur128=peak=true -f null - 2>&1 | grep -A1 "Integrated" | grep "I:" | awk '{print $2}'; }
 mTP() { ffmpeg -hide_banner -i "$1" -af ebur128=peak=true -f null - 2>&1 | grep -A1 "True peak" | grep "Peak:" | awk '{print $2}'; }
-SRC=media/voice/s4i/approved/thought.wav
+# v5c (2026-10-07, full review v3 #9): "Mummy ne..." was 3 LU over the rest of the thought: per-phrase levelled
+# (video-p2/phrase_level.py, cuts only (--maxup 0) so the [sighs] and the breaths are never lifted): -3.2 dB on "Mummy ne..."
+/Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python video-p2/phrase_level.py media/voice/s4i/approved/thought.wav media/voice/s4i/approved/thought-levelled.wav --maxup 0 >/dev/null
+SRC=media/voice/s4i/approved/thought-levelled.wav
 VG=$(python3 -c "print(round(-27.2-($(mI $SRC)),2))")
 VG7=$(python3 -c "print(round(-27.2-($(mI media/voice/s7/approved/s7-audio.mp3))-3,2))")
 LA=media/voice/s7/approved/beats/05-peeche.wav; LS=1.79; LE=2.50; LAT=10.14   # laugh onset is 0.01 s into the cut

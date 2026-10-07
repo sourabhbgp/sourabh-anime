@@ -25,7 +25,8 @@ def crop(im, box):
 
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
-    CROP = json.loads(subprocess.run(["python3", str(HERE / "make_s9.py"), "--crops"], capture_output=True, text=True, check=True).stdout)
+    import os
+    CROP = json.loads(subprocess.run(["python3", str(HERE / os.environ.get("S9_MAKE", "make_s9.py")), "--crops"], capture_output=True, text=True, check=True).stdout)
     done, missing = [], []
     for p in sorted(ART.glob("p2s9-*-hd.png")):
         n = p.name[5:-7]

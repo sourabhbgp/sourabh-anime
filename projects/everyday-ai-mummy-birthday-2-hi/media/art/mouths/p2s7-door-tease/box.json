@@ -1,50 +1,50 @@
 {
- "panel": "p2s7-door-tease-hd.png",
+ "panel": "p2s7-door-tease-v4-hd.png",
  "box": [
-  560,
-  650,
-  380
+  490,
+  630,
+  360
  ],
  "mouth": [
-  200.0,
-  190.0
+  206.0,
+  217.0
  ],
  "fits": [
   {
    "mouth": 0,
-   "scale": 0.9575,
+   "scale": 0.995,
    "shift": [
-    -9,
-    -7
+    0,
+    0
    ],
-   "err": 8.79
+   "err": 6.41
   },
   {
    "mouth": 1,
-   "scale": 0.97,
+   "scale": 0.995,
    "shift": [
-    -8,
-    -6
+    0,
+    0
    ],
-   "err": 8.11
+   "err": 6.23
   },
   {
    "mouth": 2,
-   "scale": 0.965,
+   "scale": 0.995,
    "shift": [
-    -9,
-    -5
+    0,
+    0
    ],
-   "err": 8.48
+   "err": 6.34
   },
   {
    "mouth": 3,
-   "scale": 0.9675,
+   "scale": 0.995,
    "shift": [
-    -7,
-    -3
+    0,
+    0
    ],
-   "err": 8.74
+   "err": 6.25
   }
  ]
 }

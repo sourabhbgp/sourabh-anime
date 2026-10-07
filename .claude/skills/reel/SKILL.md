@@ -88,6 +88,17 @@ python3 scripts/eleven_dialogue.py projects/<reel>/script-hi.txt projects/<reel>
 - Silent beats become `# HOLD` / `# LEAD` lines and a re-split: no re-recording.
 
 ### 6. Art (ChatGPT image, the art chat in `brand/characters/README.md`)
+- **REQUIRED:** every art agent loads the `reel-art` skill (`.claude/skills/reel-art/SKILL.md`) before its first image, and every art brief says so.
+- **NEVER UPLOAD A WRONG IMAGE (Sourabh's hard rule, repeated many times on 2026-10-07).** To fix a panel, never upload
+  that panel or any image (or crop) that contains the mistake: ChatGPT copies it and the same error comes back. Upload only
+  character-free backgrounds and the character sheets; describe the pose in words (which hand, where, how it holds what);
+  to place a character into a scene, give ChatGPT the character-free background AND a correct character/costume reference
+  in one message and let ChatGPT draw her into it (Sourabh, 2026-10-07: local compositing of separately drawn pieces
+  looked wrong and wasted time); local compositing only for tiny props. Before every upload,
+  name the file and confirm it has no mistake in it. Every art-agent brief repeats this rule.
+- **Pack images:** full panels 4 per 2x2 grid, small fixes (faces, mouths, inserts) 6 to 8 per image; count before generating.
+- **Physics and seams:** for every panel, which hand holds what and would it really work; diff every patched panel
+  against its pre-edit file (changes only inside the intended box, no straight seam lines).
 - **FRAMING GATE (Sourabh's standing rule; he must never have to repeat it).** Characters fill at most about
   half the frame; the room, house or street always shows; camera push-ins end at or under 1.10x. Never ask
   for "waist-up" or "close" framing in an art prompt: talking panels are MEDIUM-WIDE (head to knees, character

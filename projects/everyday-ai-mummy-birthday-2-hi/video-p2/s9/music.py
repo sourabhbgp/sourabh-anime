@@ -12,10 +12,11 @@
 # Writes video-p2/s9/music.wav at FINAL levels (the mix adds it after the voice/foley gain).
 #   JOIN=1: no 10 ms end guard, 5 ms of pre-roll before S9 0.00 (the join's crossfade with S7), writes music-join.wav
 import os, subprocess, sys, wave, numpy as np
+import sys as _s; _s.path.insert(0, "video-p2"); import bedpos   # PINNED positions (bedpos.py)
 # ---- the scene lengths before S9 (reel order S1 S2 S3 S4 S5 S7; S6 and S8 do not exist): the RENDERS' real durations
 S1_DUR = 29.70        # v12 S1 (2026-10-07, the hook rework; v11 43.10)
 S2_DUR = 11.90        # S2 v6
-S3_DUR = 11.20        # S3 v6
+S3_DUR = float(subprocess.run(["python3", "video-p2/s3/make_s3.py", "--dur"], capture_output=True, text=True, check=True).stdout)   # S3 v7 15.40 (v6 11.20); read live so S9 stays on the chain bed.py builds
 S4_DUR = 23.30        # S4 v5 (699 frames)
 S5_DUR = 617 / 30     # S5 v2 (617 frames)
 S7_DUR = 1544 / 30    # S7 v5 (1544 frames, 51.4667)
@@ -64,7 +65,7 @@ for f, off, t0, target, fin, fout in S1_LAYERS:
     fi = int(fin * SR); seg[:fi] *= (np.sin(np.linspace(0, np.pi / 2, fi)) ** 2)[:, None]
     fo = int(fout * SR); seg[-fo:] *= (np.cos(np.linspace(0, np.pi / 2, fo)) ** 2)[:, None]
     g = 10 ** ((target - lufs(seg)) / 20) * 10 ** (TAIL_DB / 20)
-    pos = off + (S1_DUR - t0) + S2_DUR + S3_DUR + S4_DUR + S5_DUR + S7_DUR
+    pos = bedpos.p5end(f) + S7_DUR   # PINNED chain (bedpos.py): S9 = S6's start (p5end) + S7 v5, as s6s8/bed.py
     cont = np.zeros((n, 2)); c = dec(f"{M}/{f}", pos - XF, min(DUR, 3.0) + XF)[:n]; cont[:len(c)] = c
     db = curve(EASE[f], t); gain = 10 ** (db / 20); gain[db <= OFF + 0.01] = 0.0
     out += cont * g * gain[:, None]

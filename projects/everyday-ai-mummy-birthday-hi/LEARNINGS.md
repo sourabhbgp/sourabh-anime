@@ -102,3 +102,15 @@ the one full-size anatomy line in step 9 (session thirteen).
   cut S1 from 43 s to 29.7 s; Sourabh still wants the hook and story start rethought. The song worked once the joke was
   on HIM (his drawing never improved), the words rhymed, it was recorded fast (school-band march), and his face changed
   on every line with quick angle cuts. Narrator at the end: keep it short and start it while the story still moves.
+
+## 2026-10-07 (session eighteen, part 2 rework)
+- Codex CLI (gpt-6-astra, ChatGPT Plus login) set up as a second brain: blind briefs in a scratchpad folder, Opus agent and Codex run independently, compared side by side.
+- ChatGPT image generation runs in 2 to 3 tabs at once; builders scaffold with placeholders while art generates (Sourabh: everything parallel).
+- Reviewer's main job after each scene: continuity across every cut (who holds the card, who is in which room, lid and lamp state). One break blocks the scene.
+- Voice: a loud call to another room needed a throwaway context line before it in Text to Dialogue (take L); tags alone came out soft.
+- Image generation rule (Sourabh): full panels 4 per grid; small items (emotions, mouths, inserts) 6 to 8 per image; fixes batched; count images before generating.
+- Joins: never stream-copy scene renders made at different qualities (h264 level 4.0 vs 5.0): QuickTime froze on S1's last frame while audio ran on. join_full_v2.sh now re-encodes with -fps_mode passthrough (frame-exact). Check the join in QuickTime-like playback, not only ffmpeg frame grabs.
+- 2026-10-08: card section rebuilt three times; the fixes that worked: speaker on screen, no repeated shots, a real pause
+  before the comic turn, the emotional peak as a medium shot, one camera per beat (no distance jumps), props in one place.
+- Art agents: compositing people locally and uploading broken panels as references cost hours and dozens of images; the
+  reel-art skill now forbids both. Rate each section honestly before showing Sourabh.

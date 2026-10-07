@@ -1,0 +1,69 @@
+{
+ "NARR_WAV": "media/voice/s1n3/approved/narr-short.wav",
+ "NARR2_WAV": "media/voice/s1n2/approved/ek-ghanta-pehle.wav",
+ "NARR2_AT": 10.85,
+ "DUR": 13.3,
+ "CRASH": 5.2,
+ "STARTLE": 5.2667,
+ "RISE": 5.47,
+ "SIT": 5.7,
+ "HER_ON": 5.9,
+ "NARR2_ON": 11.15,
+ "NARR2_LEN": 1.14,
+ "HER_AT": 5.85,
+ "HER_END": 7.15,
+ "FREEZE": 7.4,
+ "NARR_AT": 7.56,
+ "NARR_END": 10.55,
+ "EKG_AT": 11.15,
+ "SHOTS": [
+  [
+   "rw",
+   "p2/p2s1v13-room-wide",
+   0.0,
+   1.4
+  ],
+  [
+   "win",
+   "p2/p2s1v13-window",
+   1.4,
+   2.1
+  ],
+  [
+   "ft",
+   "p2/p2s1v13-bed-foot",
+   2.1,
+   2.9
+  ],
+  [
+   "bs",
+   "p2/p2s1v13-bed-side",
+   2.9,
+   4.4
+  ],
+  [
+   "wt",
+   "p2/p2s1v13-bed-wet",
+   4.4,
+   5.2667
+  ],
+  [
+   "st",
+   "p2/p2s1v13-bed-startle-wet",
+   5.2667,
+   5.47
+  ],
+  [
+   "rm",
+   "p2/p2s1v13-rise-mid",
+   5.47,
+   5.7
+  ],
+  [
+   "tk",
+   "p2/p2s1v13-sit-talk",
+   5.7,
+   13.3
+  ]
+ ]
+}

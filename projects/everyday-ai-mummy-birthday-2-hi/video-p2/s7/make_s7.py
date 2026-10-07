@@ -128,7 +128,7 @@ def _ok(k):
     d = ROOT / f"media/art/mouths/{MOUTH[k][0]}"
     return (d / "mouth3.png").exists() and (d / "box.json").exists() and json.load(open(d / "box.json"))["box"] == list(MOUTH[k][1])
 MOUTH_OK = {k: _ok(k) for k in MOUTH}
-if not all(MOUTH_OK.values()): print("NO FLAP (mouth set missing):", [k for k, ok in MOUTH_OK.items() if not ok])
+if not all(MOUTH_OK.values()): print("NO FLAP (mouth set missing):", [k for k, ok in MOUTH_OK.items() if not ok], file=sys.stderr)   # stderr: --crops is parsed by make_art.py
 ST = json.load(open(HERE / "states.json"))["states"]
 
 def flap_states(key, t0, t1):

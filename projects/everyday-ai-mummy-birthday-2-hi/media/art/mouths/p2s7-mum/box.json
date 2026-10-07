@@ -1,50 +1,50 @@
 {
- "panel": "p2s7-mum-hd.png",
+ "panel": "p2s7-mum-hand-v4-hd.png",
  "box": [
-  580,
-  750,
+  570,
+  640,
   380
  ],
  "mouth": [
-  221.0,
-  251.0
+  205.0,
+  226.0
  ],
  "fits": [
   {
    "mouth": 0,
-   "scale": 1.05,
+   "scale": 1.0,
    "shift": [
-    -1,
-    11
+    0,
+    0
    ],
-   "err": 10.31
+   "err": 5.35
   },
   {
    "mouth": 1,
-   "scale": 1.0525,
+   "scale": 1.0,
    "shift": [
-    -4,
-    11
+    0,
+    0
    ],
-   "err": 8.7
+   "err": 5.64
   },
   {
    "mouth": 2,
-   "scale": 1.04,
+   "scale": 1.0,
    "shift": [
-    -1,
-    11
+    0,
+    0
    ],
-   "err": 9.27
+   "err": 5.57
   },
   {
    "mouth": 3,
-   "scale": 1.0475,
+   "scale": 1.0,
    "shift": [
-    -4,
-    12
+    0,
+    0
    ],
-   "err": 8.31
+   "err": 5.84
   }
  ]
 }

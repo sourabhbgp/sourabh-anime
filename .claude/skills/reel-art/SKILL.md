@@ -1,0 +1,85 @@
+---
+name: reel-art
+description: Use when generating, fixing or editing any ChatGPT image for a reel (panels, grids, face or mouth edits, props, redraws), or when briefing an art agent; also when a panel shows a wrong pose, missing hand, seam, costume jump or wrong prop.
+---
+
+# Reel art (ChatGPT images)
+
+Every rule here was paid for with a wasted image or a mistake Sourabh caught (reel four part 2, 2026-10-07: about 75 images
+for one part, most of them fixes). Violating the letter of a rule is violating its spirit.
+
+## Before generating anything: the image plan
+
+Write this table first, in the art brief or ART-MAP, and count:
+
+| # | Item | Full panel or small part | Depends on (image #) | Uploads (file, and why it is mistake-free) | Packed into image |
+|---|---|---|---|---|---|
+
+- Full scene panels: **4 per image** (2x2 grid of equal 9:16 panels, thin white gutters, no text).
+- Small parts (a face expression, a mouth set, an eye change, a hand, a prop insert, a fix): **6 to 8 per image**
+  (3x2 or 4x2 grid of the same crop), then crop, upscale, paste back feathered.
+- Fixes are always batched into such grids. One edit per image is a waste.
+- Every item with an empty "Depends on" is **submitted at the same time, each in its own tab** (2 to 3 tabs). Only truly
+  dependent items wait (a mouth set waits for its base face; nothing else waits).
+
+## Uploads: never a wrong image
+
+- **Never upload an image, or a crop of one, that contains the mistake being fixed.** ChatGPT copies it and the mistake
+  comes back (the plate held by its lid came back three times).
+- Allowed uploads: character-free backgrounds, character sheets, and crops of panels where the character is CORRECT
+  (state in the plan why the crop is mistake-free: e.g. "chest only, the broken arm is outside the crop").
+- Before each upload, name the file and confirm it has no mistake in it.
+
+## Placing a character into a scene
+
+Give ChatGPT, in ONE message, the character-free background plus the correct character/costume references, and ask it to
+draw the character into that background in a written pose, same camera and framing. Let ChatGPT do placement, light and
+shadow, and draw any props in the scene too. **Never** cut out a character (or a visible prop like a fallen lid) and paste
+it onto a background locally: Sourabh rejected every such shot as pasted-looking (2026-10-07). Local edits are only for
+invisible-scale fixes: darkening a screen, cleaning a seam, removing a small object.
+
+## Write the pose in words
+
+For every character in every panel: which hand holds what, how (under, around, pinch), where the other hand is, which
+shoulder each arm comes from, where they look, how far from the other character (e.g. "about 1 m from her doorway").
+Physics must work: a plate is carried with a hand UNDER it, never by its lid knob; no object without a hand; no third hand.
+
+## Continuity: carry the state across every shot
+
+Keep a running state list for the scene and put the relevant lines in every prompt:
+- outfit and colours (exact: "navy t-shirt", "lavender nightie, sage dupatta as a wide shawl over BOTH shoulders, red
+  border diagonal down the front"), hair (braid side), accessories (bangles count, headphones on neck)
+- props and their state (lid on / off / on the floor; how many sweets on the plate; which spoon where)
+- every prop exists in ONE place only: check backgrounds for duplicates (a second plate on a far chest of drawers,
+  2026-10-08)
+- light (night blue, warm lamp spill only after the door opens; a switched-off monitor is DARK)
+- room tidiness after a search, which side of the door a hand is on, distances between people
+- clean-shaven faces stay clean-shaven; face expressions match the line's emotion; no tears
+
+## Framing
+
+Characters at most about half the frame height, room visible on both sides. Never ask for "close" or "waist-up".
+
+## Checks before keeping any image (full size, not a contact sheet)
+
+1. Hands and arms: count them; every arm attached to the right shoulder; every hand complete.
+2. Physics of every held object.
+3. Continuity against the state list and the shots just before and after.
+4. Seams: diff every patched panel against its pre-edit file (changes only inside the intended box) and scan for
+   full-width straight lines. A paste band once cut through a character's body and passed three checks at 360 px.
+5. Framing (half frame) and anatomy (eyes, ears, fingers, headphone cups on the ear).
+Write one line per panel in ART-MAP: who holds what, how, pass/fail.
+
+## Accounts and limits
+
+- Confirm the account name shown in ChatGPT (bottom left) before generating. If it is not the one the brief names, stop.
+- Plus caps at roughly 40 images per day; free gives 2 to 3. On a cap, report the exact message and reset time.
+- Download only after the new image's alt appears; send with the Send button, not Return.
+
+## Red flags: stop and re-read this skill
+
+- "I'll just upload the panel so ChatGPT sees what to change"
+- "This one fix is small, I'll do it as its own image"
+- "I'll wait for this image before submitting the next one" (when it does not depend on it)
+- "I'll draw her alone and composite her in"
+- "It looks fine on the contact sheet"

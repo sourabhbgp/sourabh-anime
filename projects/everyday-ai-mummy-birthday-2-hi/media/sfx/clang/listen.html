@@ -1,0 +1,11 @@
+<!doctype html><meta charset="utf-8"><title>Clang listen</title>
+<body style="font-family:sans-serif;max-width:560px;margin:24px auto">
+<h3>New (real recordings)</h3><div id="n"></div>
+<h3>Old (synthesized, one tone)</h3><div id="o"></div>
+<h3>Other</h3><div id="x"></div>
+<script>
+const row=(id,l,f)=>document.getElementById(id).insertAdjacentHTML('beforeend',`<p><b>${l}</b> <small>${f}</small><br><audio controls src="${f}"></audio></p>`);
+row('n','Near (hall, S6)','clang2-near.wav');row('n','Through her door (hook S1)','clang2-through-door.wav');
+row('o','Near (old)','clang-near.wav');row('o','Through door (old)','clang-through-door.wav');
+[["spoon-tink-muffled.wav","Spoon tink, muffled"],["footsteps-chappal-2.wav","Chappal steps x2"],["latch-soft.wav","Latch"],["step-slide.wav","Slide pad"]].forEach(([f,l])=>row('x',l,f));
+</script></body>

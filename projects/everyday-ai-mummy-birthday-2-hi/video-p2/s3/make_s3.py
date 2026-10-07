@@ -24,7 +24,18 @@ IMG = ROOT / "video/assets/img/p2"
 
 # (shot, base panel, duration, [(second drawn pose, swap time from the shot's start)]). Poses are hard swaps on the
 # same push (dissolves ghosted: see-through doors and hands), never a warp of part of a still.
-CUTS = [
+# v7 (2026-10-07, STORY v7): before the hall, he searches HIS OWN room in a hurry (under the bed, under the mattress,
+# under the desk), then stands lost; then the hall and the almirah as v6. V=6 in the environment rebuilds v6 exactly.
+import os
+V7 = os.environ.get("V", "7") != "6"
+ROOM = [
+    ("sb", "p2s3-search-bed",      1.00, []),   # on his knees, looking under his bed
+    ("sm", "p2s3-search-mattress", 1.00, []),   # lifts the mattress corner, looks under it
+    ("sd", "p2s3-search-desk",     1.00, []),   # crouched, under his desk, a drawer pulled
+    ("sl", "p2s3-search-lost",     1.20, []),   # stands in the middle of his room, lost
+] if V7 else []
+CUTS = ROOM + [
+    ("l", "p2s3-see-alm", 0.80, []) if V7 else   # v7: the hall is just "his eyes land on the almirah" (he was already lost in his room)
     ("l", "p2s3-lost-left", 1.80, [("p2s3-lost-right", 0.55), ("p2s3-see-alm", 1.15)]),  # out in the hall, lost: one way, the other, eyes land on the almirah
     ("k", "p2s3-hurry",     0.90, []),                          # straight to it
     ("a", "p2s3-alm-open",  1.40, []),   # hard cut from hurry (hand on the handle): the door already easing open, eyes on her door
@@ -50,18 +61,19 @@ DUR = round(_t, 2)
 POSE_XFORM = {"p2s3-lost-right": (-8, -1, 1.001), "p2s3-see-alm": (0, 13, 1.0)}
 LIGHT_OUT = 0.50                           # h: warm to cool under his door after the swap
 
-MOVES = {"l": (1.00, 1.04), "k": (1.00, 1.05), "a": (1.00, 1.06), "b": (1.00, 1.05), "c": (1.00, 1.06), "d": (1.00, 1.06), "e": (1.00, 1.06),
+MOVES = {"sb": (1.00, 1.05), "sm": (1.00, 1.05), "sd": (1.00, 1.05), "sl": (1.00, 1.04), "l": (1.00, 1.04), "k": (1.00, 1.05), "a": (1.00, 1.06), "b": (1.00, 1.05), "c": (1.00, 1.06), "d": (1.00, 1.06), "e": (1.00, 1.06),
          "f": (1.00, 1.06), "g": (1.00, 1.04), "h": (1.04, 1.10)}   # h: closer on his door (review: too small)
-GUTTER = {"l", "k", "a", "b", "c", "d", "e", "f", "g", "h"}   # l, k: 3 to 4 px white slivers on two edges (measured)   # slivers: ART-MAP list plus torch R, paper R, bags L (measured on the render)
+GUTTER = {"sb", "sm", "sd", "sl", "l", "k", "a", "b", "c", "d", "e", "f", "g", "h"}   # l, k: 3 to 4 px white slivers on two edges (measured)   # slivers: ART-MAP list plus torch R, paper R, bags L (measured on the render)
 # transform origin in PANEL px: a between him and her door, b the beam on the shelf, f on the Sourabh slip's right
 # corner (the art draws that slip out to frame x 973, past the 940 safe line, and the panel's full width is already in
 # frame, so no crop can pull it in; an origin on that corner keeps the push from carrying it any further right),
 # h his door far down the hall
-ORIGIN = {"l": (760, 1050), "k": (1060, 950), "a": (950, 1150),   # l between him and the almirah; k his face at the almirah
+ORIGIN = {"sb": (560, 1400), "sm": (420, 880), "sd": (740, 1260), "sl": (500, 740),   # v7 room shots: his face (measured on the panels)
+          "l": (760, 1050), "k": (1060, 950), "a": (950, 1150),   # l between him and the almirah; k his face at the almirah
            "b": (1120, 1350), "c": (720, 1290), "d": (720, 1290), "e": (720, 1300),
           "f": (1298, 1615), "g": (900, 1150), "h": (703, 1000)}
 DRIFT = {"c": (0, -8), "d": (12, 0), "e": (-10, 0), "g": (8, 0)}   # frame px: the hand's direction (cards up, paper right, bags left); g toward her door
-EASE = {"c": "sine.out", "d": "sine.out", "e": "sine.out", "b": "sine.out", "k": "sine.out"}   # the hurried shots start quick (no overshoot); rest sine.inOut
+EASE = {"sb": "sine.out", "sm": "sine.out", "sd": "sine.out", "c": "sine.out", "d": "sine.out", "e": "sine.out", "b": "sine.out", "k": "sine.out"}   # the hurried shots start quick (no overshoot); rest sine.inOut
 # review r2 fault 3: the bottom shelf (the two boxes, blank slips) out of the torch beam in the inserts, so the find
 # is a surprise: a dark gradient inside the push (it rides the picture). (frame y where it starts, y where it is full)
 SHELF_DARK = {"c": (1420, 1545), "d": (1390, 1490), "e": (1450, 1610)}
@@ -218,7 +230,13 @@ def build():
 
 # ---- foley.txt (mix_silent.sh format: time file gain [src_start src_dur] [filter]), cue times from the shots
 CLOCK_G = 0.0105
-FOLEY = [  # (shot, offset from its start or None for absolute, file, gain, extra, note)
+FOLEY = ([  # v7 room search (quick, quiet: Mummy is awake): Kenney CC0 cloth, our synth thump and breath, Commons PD drawer
+    ("sb", 0.06, "P1/media/sfx/make/kenney/kenney_rpg-audio/Audio/cloth3.ogg", 0.025, "", "bed sheet lifted (cloth3, -29)"),
+    ("sb", 0.50, "video-p2/s3/sfx/breath-hurry.wav", 1.4, "", "his quick breath under the bed (-32)"),
+    ("sm", 0.55, "video-p2/s3/sfx/mattress-thump.wav", 1.35, "", "mattress corner dropped back (-28)"),
+    ("sd", 0.10, "P1/media/sfx/drawer-open.mp3", 0.03, "0 0.60 lp2500", "desk drawer pulled (-29)"),
+    ("sl", 0.25, "video-p2/s3/sfx/breath-lost.wav", 1.3, "", "his breath out, lost (-31)"),
+] if V7 else []) + [  # (shot, offset from its start or None for absolute, file, gain, extra, note)
     ("b", -0.06, "video-p2/s3/sfx/torch-click.wav", 0.8, "", "phone torch on, 2 frames BEFORE the cut to the lit torch (-32 dBFS)"),
     ("c", 0.08, "P1/media/sfx/paper-rustle.mp3", 0.022, "0 0.30 hp500", "wedding cards riffle (-29)"),
     ("d", 0.08, "P1/media/sfx/paper-fold-crease.mp3", 0.028, "0 0.25", "gift paper slide (-29.5)"),

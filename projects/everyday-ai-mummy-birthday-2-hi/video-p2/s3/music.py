@@ -4,6 +4,7 @@
 # S2's end point (file positions + 7.60) with S1's own gains and the same -3 dB, flat: no fade in, no step, 10 ms guard.
 #   strings "Unraveling" (Scott Buckley, CC BY 4.0): file 59.55 s at S3 0.00;  piano "Sad Trio" (Kevin MacLeod, CC BY 4.0): 57.60 s
 import subprocess, sys, wave, numpy as np
+import sys as _s; _s.path.insert(0, "video-p2"); import bedpos   # PINNED positions (bedpos.py)
 W = "video-p2/s3"; M = "../everyday-ai-mummy-birthday-hi/media/music/candidates"; SR = 48000
 DUR = float(sys.argv[1]) if len(sys.argv) > 1 else 10.70
 import re
@@ -31,7 +32,7 @@ for f, off, t0, target, fin, fout in S1_LAYERS:
     fi = int(fin * SR); seg[:fi] *= (np.sin(np.linspace(0, np.pi / 2, fi)) ** 2)[:, None]
     fo = int(fout * SR); seg[-fo:] *= (np.cos(np.linspace(0, np.pi / 2, fo)) ** 2)[:, None]
     g = 10 ** ((target - lufs(seg)) / 20) * 10 ** (TAIL_DB / 20)
-    cont = dec(f"{M}/{f}", off + (S1_DUR - t0) + S2_DUR, DUR)[:n]
+    cont = dec(f"{M}/{f}", bedpos.s3_start(f), DUR)[:n]   # pinned: ends exactly where S4 starts (bedpos.py)
     out[:len(cont)] += cont * g
     print(f"{f}: S1 gain {20*np.log10(g) - TAIL_DB:+.1f} dB + tail {TAIL_DB:+.0f} dB, from file {off + S1_DUR - t0 + S2_DUR:.2f} s")
 out *= (10 ** (np.interp(np.arange(n) / SR, [a for a, _ in EASE], [d for _, d in EASE]) / 20))[:, None]

@@ -26,51 +26,69 @@
 </style>
 <div id="s3-root" data-composition-id="s3" data-width="1080" data-height="1920">
 <div class="stage">
-<!-- l: p2s3-lost-left 0.00 to 1.80 -->
-<div class="shot" id="s3-l" style="opacity:1"><div class="kb" id="s3-lkb">
-  <img class="panel" src="assets/img/p2/p2s3-lost-left.png" alt="" />
-  <div id="s3-ltwo" style="position:absolute;inset:0;opacity:0"><img class="panel" src="assets/img/p2/p2s3-lost-right.png" alt="" style="transform-origin:0 0;transform:translate(-8px,-1px) scale(1.001)" /></div>
-  <div id="s3-ltwo1" style="position:absolute;inset:0;opacity:0"><img class="panel" src="assets/img/p2/p2s3-see-alm.png" alt="" style="transform-origin:0 0;transform:translate(0px,13px) scale(1.0)" /></div>
-  <div class="glow" style="background:radial-gradient(ellipse 82px 52px at 922px 1320px, rgba(255,190,120,0.4) 0%, rgba(255,190,120,0.180) 40%, rgba(255,190,120,0.048) 72%, rgba(255,190,120,0) 100%)"></div>
+<!-- sb: p2s3-search-bed 0.00 to 1.00 -->
+<div class="shot" id="s3-sb" style="opacity:1"><div class="kb" id="s3-sbkb">
+  <img class="panel" src="assets/img/p2/p2s3-search-bed.png" alt="" />
   <div class="cool" style="opacity:.22"></div><div class="vig"></div>
 </div></div>
-<!-- k: p2s3-hurry 1.80 to 2.70 -->
+<!-- sm: p2s3-search-mattress 1.00 to 2.00 -->
+<div class="shot" id="s3-sm" style="opacity:0"><div class="kb" id="s3-smkb">
+  <img class="panel" src="assets/img/p2/p2s3-search-mattress.png" alt="" />
+  <div class="cool" style="opacity:.22"></div><div class="vig"></div>
+</div></div>
+<!-- sd: p2s3-search-desk 2.00 to 3.00 -->
+<div class="shot" id="s3-sd" style="opacity:0"><div class="kb" id="s3-sdkb">
+  <img class="panel" src="assets/img/p2/p2s3-search-desk.png" alt="" />
+  <div class="cool" style="opacity:.22"></div><div class="vig"></div>
+</div></div>
+<!-- sl: p2s3-search-lost 3.00 to 4.20 -->
+<div class="shot" id="s3-sl" style="opacity:0"><div class="kb" id="s3-slkb">
+  <img class="panel" src="assets/img/p2/p2s3-search-lost.png" alt="" />
+  <div class="cool" style="opacity:.22"></div><div class="vig"></div>
+</div></div>
+<!-- l: p2s3-see-alm 4.20 to 5.00 -->
+<div class="shot" id="s3-l" style="opacity:0"><div class="kb" id="s3-lkb">
+  <img class="panel" src="assets/img/p2/p2s3-see-alm.png" alt="" />
+  <div class="glow" style="background:radial-gradient(ellipse 82px 52px at 922px 1309px, rgba(255,190,120,0.4) 0%, rgba(255,190,120,0.180) 40%, rgba(255,190,120,0.048) 72%, rgba(255,190,120,0) 100%)"></div>
+  <div class="cool" style="opacity:.22"></div><div class="vig"></div>
+</div></div>
+<!-- k: p2s3-hurry 5.00 to 5.90 -->
 <div class="shot" id="s3-k" style="opacity:0"><div class="kb" id="s3-kkb">
   <img class="panel" src="assets/img/p2/p2s3-hurry.png" alt="" />
   <div class="glow" style="background:radial-gradient(ellipse 82px 52px at 998px 1291px, rgba(255,190,120,0.4) 0%, rgba(255,190,120,0.180) 40%, rgba(255,190,120,0.048) 72%, rgba(255,190,120,0) 100%)"></div>
   <div class="cool" style="opacity:.22"></div><div class="vig"></div>
 </div></div>
-<!-- a: p2s3-alm-open 2.70 to 4.10 -->
+<!-- a: p2s3-alm-open 5.90 to 7.30 -->
 <div class="shot" id="s3-a" style="opacity:0"><div class="kb" id="s3-akb">
   <img class="panel" src="assets/img/p2/p2s3-alm-open.png" alt="" />
   <div class="glow" style="background:radial-gradient(ellipse 83px 53px at 927px 1359px, rgba(255,190,120,0.4) 0%, rgba(255,190,120,0.180) 40%, rgba(255,190,120,0.048) 72%, rgba(255,190,120,0) 100%)"></div>
   <div class="cool" style="opacity:.22"></div><div class="vig"></div>
 </div></div>
-<!-- b: p2s3-torch 4.10 to 5.00 -->
+<!-- b: p2s3-torch 7.30 to 8.20 -->
 <div class="shot" id="s3-b" style="opacity:0"><div class="kb" id="s3-bkb">
   <img class="panel" src="assets/img/p2/p2s3-torch.png" alt="" />
   <img class="panel" src="assets/img/p2/p2s3-torch-noline.png" alt="" />
   <div class="cool" style="opacity:.22"></div><div class="vig"></div>
 </div></div>
-<!-- c: p2s3-ins-cards 5.00 to 5.60 -->
+<!-- c: p2s3-ins-cards 8.20 to 8.80 -->
 <div class="shot" id="s3-c" style="opacity:0"><div class="kb" id="s3-ckb">
   <img class="panel" src="assets/img/p2/p2s3-ins-cards.png" alt="" />
   <div style="position:absolute;inset:0;background:linear-gradient(180deg, rgba(4,5,12,0) 1420px, rgba(4,5,12,.62) 1482px, rgba(4,5,12,.95) 1545px, rgba(4,5,12,.97) 1920px)"></div>
   <div class="cool" style="opacity:.22"></div><div class="vig"></div>
 </div></div>
-<!-- d: p2s3-ins-paper 5.60 to 6.20 -->
+<!-- d: p2s3-ins-paper 8.80 to 9.40 -->
 <div class="shot" id="s3-d" style="opacity:0"><div class="kb" id="s3-dkb">
   <img class="panel" src="assets/img/p2/p2s3-ins-paper.png" alt="" />
   <div style="position:absolute;inset:0;background:linear-gradient(180deg, rgba(4,5,12,0) 1390px, rgba(4,5,12,.62) 1440px, rgba(4,5,12,.95) 1490px, rgba(4,5,12,.97) 1920px)"></div>
   <div class="cool" style="opacity:.22"></div><div class="vig"></div>
 </div></div>
-<!-- e: p2s3-ins-bags 6.20 to 6.80 -->
+<!-- e: p2s3-ins-bags 9.40 to 10.00 -->
 <div class="shot" id="s3-e" style="opacity:0"><div class="kb" id="s3-ekb">
   <img class="panel" src="assets/img/p2/p2s3-ins-bags.png" alt="" />
   <div style="position:absolute;inset:0;background:linear-gradient(180deg, rgba(4,5,12,0) 1450px, rgba(4,5,12,.62) 1530px, rgba(4,5,12,.95) 1610px, rgba(4,5,12,.97) 1920px)"></div>
   <div class="cool" style="opacity:.22"></div><div class="vig"></div>
 </div></div>
-<!-- f: p2s3-boxes 6.80 to 8.60 -->
+<!-- f: p2s3-boxes 10.00 to 11.80 -->
 <div class="shot" id="s3-f" style="opacity:0"><div class="kb" id="s3-fkb">
   <img class="panel" src="assets/img/p2/p2s3-boxes.png" alt="" />
   <div class="lbl" id="s3-f-neha" style="width:600px;height:200px;font-size:163.9px;opacity:.92;transform:matrix3d(0.286407219,-0.0534404963,0,-0.000103402895,-0.442597293,0.0207593063,0,-0.000290468133,0,0,1,0,405,1083.75,0,1)">Neha</div>
@@ -78,12 +96,12 @@
   <div id="s3-ftwo" style="position:absolute;inset:0;opacity:0"><img class="panel" src="assets/img/p2/p2s3-pull.png" alt="" /><div class="lbl" id="s3-f0-neha" style="width:600px;height:200px;font-size:163.9px;opacity:.92;transform:matrix3d(0.316299749,-0.00233753137,0,-5.88621967e-05,-0.411289889,0.0952619667,0,-0.000219612764,0,0,1,0,403.5,1084.5,0,1)">Neha</div><div class="lbl" id="s3-f0-sourabh" style="width:600px;height:200px;font-size:163.9px;opacity:.92;transform:matrix3d(0.288443186,-0.095310011,0,-0.000146267203,-0.513569693,0.0591349105,0,-0.000277493606,0,0,1,0,702,1267.5,0,1)">Sourabh</div></div>
   <div class="cool" style="opacity:.22"></div><div class="vig"></div>
 </div></div>
-<!-- g: p2s3-take 8.60 to 9.80 -->
+<!-- g: p2s3-take 11.80 to 13.00 -->
 <div class="shot" id="s3-g" style="opacity:0"><div class="kb" id="s3-gkb">
   <img class="panel" src="assets/img/p2/p2s3-take.png" alt="" />
   <div class="cool" style="opacity:.22"></div><div class="vig"></div>
 </div></div>
-<!-- h: p2s3-door-ajar 9.80 to 11.20 -->
+<!-- h: p2s3-door-ajar 13.00 to 14.40 -->
 <div class="shot" id="s3-h" style="opacity:0"><div class="kb" id="s3-hkb">
   <img class="panel" src="assets/img/p2/p2s3-door-ajar.png" alt="" />
   <img class="panel" src="assets/img/p2/p2s3-door-ajar.png" alt="" style="filter:brightness(1.45);-webkit-mask-image:radial-gradient(ellipse 248px 420px at 527px 695px, #000 0%, rgba(0,0,0,.6) 45%, rgba(0,0,0,0) 100%);mask-image:radial-gradient(ellipse 248px 420px at 527px 695px, #000 0%, rgba(0,0,0,.6) 45%, rgba(0,0,0,0) 100%)" />
@@ -98,50 +116,56 @@
 <script>
 window.__timelines = window.__timelines || {};
 (function () {
-  // generated by video-p2/s3/make_s3.py (edit there). Silent scene, 11.2 s; S3 0.00 = reel S1 37.90.
+  // generated by video-p2/s3/make_s3.py (edit there). Silent scene, 14.4 s; S3 0.00 = reel S1 37.90.
   // Sad mode: sine easing only, no pops; hard cuts, hard pose swaps (l: lost left, right, sees the almirah; k: to it;
   // a: palm, open; inserts in a hurry; f: boxes, pull; take; h: door ajar, closing, shut on the latch).
-  const SID = "s3", DUR = 11.2;
+  const SID = "s3", DUR = 14.4;
   const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
   const tl = gsap.timeline({ paused: true });
   const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
 
   // ---- hard cuts
-  const SHOTS = [["l", 0.0, 1.8], ["k", 1.8, 2.7], ["a", 2.7, 4.1], ["b", 4.1, 5.0], ["c", 5.0, 5.6], ["d", 5.6, 6.2], ["e", 6.2, 6.8], ["f", 6.8, 8.6], ["g", 8.6, 9.8], ["h", 9.8, 11.2]];
+  const SHOTS = [["sb", 0.0, 1.0], ["sm", 1.0, 2.0], ["sd", 2.0, 3.0], ["sl", 3.0, 4.2], ["l", 4.2, 5.0], ["k", 5.0, 5.9], ["a", 5.9, 7.3], ["b", 7.3, 8.2], ["c", 8.2, 8.8], ["d", 8.8, 9.4], ["e", 9.4, 10.0], ["f", 10.0, 11.8], ["g", 11.8, 13.0], ["h", 13.0, 14.4]];
   SHOTS.forEach(([s, t0], i) => { set0(P(s), { opacity: i === 0 ? 1 : 0 }); if (i > 0) { tl.set(P(SHOTS[i - 1][0]), { opacity: 0 }, t0); tl.set(P(s), { opacity: 1 }, t0); } });
 
   // ---- one slow whole-panel move per shot (scale <= 1.10); the second pose rides the same push
-  gsap.set(P("lkb"), { transformOrigin: "570px 787px" }); set0(P("lkb"), { scale: 1.03, x: 0, y: 0 });
-  tl.to(P("lkb"), { scale: 1.06, x: 0, y: 0, duration: 1.80, ease: "sine.inOut" }, 0.00);
+  gsap.set(P("sbkb"), { transformOrigin: "420px 1049px" }); set0(P("sbkb"), { scale: 1.03, x: 0, y: 0 });
+  tl.to(P("sbkb"), { scale: 1.06, x: 0, y: 0, duration: 1.00, ease: "sine.out" }, 0.00);
+  gsap.set(P("smkb"), { transformOrigin: "315px 657px" }); set0(P("smkb"), { scale: 1.03, x: 0, y: 0 });
+  tl.to(P("smkb"), { scale: 1.06, x: 0, y: 0, duration: 1.00, ease: "sine.out" }, 1.00);
+  gsap.set(P("sdkb"), { transformOrigin: "555px 938px" }); set0(P("sdkb"), { scale: 1.03, x: 0, y: 0 });
+  tl.to(P("sdkb"), { scale: 1.06, x: 0, y: 0, duration: 1.00, ease: "sine.out" }, 2.00);
+  gsap.set(P("slkb"), { transformOrigin: "375px 545px" }); set0(P("slkb"), { scale: 1.03, x: 0, y: 0 });
+  tl.to(P("slkb"), { scale: 1.06, x: 0, y: 0, duration: 1.20, ease: "sine.inOut" }, 3.00);
+  gsap.set(P("lkb"), { transformOrigin: "570px 777px" }); set0(P("lkb"), { scale: 1.03, x: 0, y: 0 });
+  tl.to(P("lkb"), { scale: 1.06, x: 0, y: 0, duration: 0.80, ease: "sine.inOut" }, 4.20);
   gsap.set(P("kkb"), { transformOrigin: "795px 706px" }); set0(P("kkb"), { scale: 1.03, x: 0, y: 0 });
-  tl.to(P("kkb"), { scale: 1.06, x: 0, y: 0, duration: 0.90, ease: "sine.out" }, 1.80);
+  tl.to(P("kkb"), { scale: 1.06, x: 0, y: 0, duration: 0.90, ease: "sine.out" }, 5.00);
   gsap.set(P("akb"), { transformOrigin: "713px 864px" }); set0(P("akb"), { scale: 1.03, x: 0, y: 0 });
-  tl.to(P("akb"), { scale: 1.06, x: 0, y: 0, duration: 1.40, ease: "sine.inOut" }, 2.70);
+  tl.to(P("akb"), { scale: 1.06, x: 0, y: 0, duration: 1.40, ease: "sine.inOut" }, 5.90);
   gsap.set(P("bkb"), { transformOrigin: "840px 1011px" }); set0(P("bkb"), { scale: 1.03, x: 0, y: 0 });
-  tl.to(P("bkb"), { scale: 1.06, x: 0, y: 0, duration: 0.90, ease: "sine.out" }, 4.10);
+  tl.to(P("bkb"), { scale: 1.06, x: 0, y: 0, duration: 0.90, ease: "sine.out" }, 7.30);
   gsap.set(P("ckb"), { transformOrigin: "540px 962px" }); set0(P("ckb"), { scale: 1.03, x: 0, y: 0 });
-  tl.to(P("ckb"), { scale: 1.06, x: 0, y: -8, duration: 0.60, ease: "sine.out" }, 5.00);
+  tl.to(P("ckb"), { scale: 1.06, x: 0, y: -8, duration: 0.60, ease: "sine.out" }, 8.20);
   gsap.set(P("dkb"), { transformOrigin: "540px 959px" }); set0(P("dkb"), { scale: 1.03, x: 0, y: 0 });
-  tl.to(P("dkb"), { scale: 1.06, x: 12, y: 0, duration: 0.60, ease: "sine.out" }, 5.60);
+  tl.to(P("dkb"), { scale: 1.06, x: 12, y: 0, duration: 0.60, ease: "sine.out" }, 8.80);
   gsap.set(P("ekb"), { transformOrigin: "540px 962px" }); set0(P("ekb"), { scale: 1.03, x: 0, y: 0 });
-  tl.to(P("ekb"), { scale: 1.06, x: -10, y: 0, duration: 0.60, ease: "sine.out" }, 6.20);
+  tl.to(P("ekb"), { scale: 1.06, x: -10, y: 0, duration: 0.60, ease: "sine.out" }, 9.40);
   gsap.set(P("fkb"), { transformOrigin: "974px 1211px" }); set0(P("fkb"), { scale: 1.03, x: 0, y: 0 });
-  tl.to(P("fkb"), { scale: 1.06, x: 0, y: 0, duration: 1.80, ease: "sine.inOut" }, 6.80);
+  tl.to(P("fkb"), { scale: 1.06, x: 0, y: 0, duration: 1.80, ease: "sine.inOut" }, 10.00);
   gsap.set(P("gkb"), { transformOrigin: "675px 847px" }); set0(P("gkb"), { scale: 1.03, x: 0, y: 0 });
-  tl.to(P("gkb"), { scale: 1.06, x: 8, y: 0, duration: 1.20, ease: "sine.inOut" }, 8.60);
+  tl.to(P("gkb"), { scale: 1.06, x: 8, y: 0, duration: 1.20, ease: "sine.inOut" }, 11.80);
   gsap.set(P("hkb"), { transformOrigin: "527px 733px" }); set0(P("hkb"), { scale: 1.04, x: 0, y: 0 });
-  tl.to(P("hkb"), { scale: 1.10, x: 0, y: 0, duration: 1.40, ease: "sine.inOut" }, 9.80);
+  tl.to(P("hkb"), { scale: 1.10, x: 0, y: 0, duration: 1.40, ease: "sine.inOut" }, 13.00);
 
   // ---- two drawn poses, hard-swapped on the same push (never a warp of part of a still)
-  set0(P("ltwo"), { opacity: 0 }); tl.set(P("ltwo"), { opacity: 1 }, 0.55);
-  set0(P("ltwo1"), { opacity: 0 }); tl.set(P("ltwo1"), { opacity: 1 }, 1.15);
-  set0(P("ftwo"), { opacity: 0 }); tl.set(P("ftwo"), { opacity: 1 }, 7.9);
-  set0(P("htwo"), { opacity: 0 }); tl.set(P("htwo"), { opacity: 1 }, 10.25);
-  set0(P("htwo1"), { opacity: 0 }); tl.set(P("htwo1"), { opacity: 1 }, 10.55);
+  set0(P("ftwo"), { opacity: 0 }); tl.set(P("ftwo"), { opacity: 1 }, 11.1);
+  set0(P("htwo"), { opacity: 0 }); tl.set(P("htwo"), { opacity: 1 }, 13.45);
+  set0(P("htwo1"), { opacity: 0 }); tl.set(P("htwo1"), { opacity: 1 }, 13.75);
   // the light under his door goes out: warm held at the swap, fading as the cool line comes up
-  set0(P("hcool"), { opacity: 0 }); tl.to(P("hcool"), { opacity: 1, duration: 0.80, ease: "sine.inOut" }, 10.25);
-  set0(P("hwarm"), { opacity: 0 }); tl.set(P("hwarm"), { opacity: 1 }, 10.25);
-  tl.to(P("hwarm"), { opacity: 0, duration: 0.80, ease: "sine.inOut" }, 10.25);
+  set0(P("hcool"), { opacity: 0 }); tl.to(P("hcool"), { opacity: 1, duration: 0.80, ease: "sine.inOut" }, 13.45);
+  set0(P("hwarm"), { opacity: 0 }); tl.set(P("hwarm"), { opacity: 1 }, 13.45);
+  tl.to(P("hwarm"), { opacity: 0, duration: 0.80, ease: "sine.inOut" }, 13.45);
 
   tl.set({}, {}, DUR);
   window.__timelines[SID] = tl;
