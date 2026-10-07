@@ -33,13 +33,20 @@ New page, zero followers, so strangers decide reach: lead with the most shared r
    A deleted reel's old link still opens for 30 days (trash); check the page's Reels tab, not the link.
 2. Reel four part 1: one or two days later.
 3. Reel four part 2: when finished.
-4. Reel two (AC 16): later, filler only (weakest on shares).
+4. Reel two (AC 16): moved up by Sourabh, **posted 2026-10-07 about 7:16 pm IST**,
+   https://www.facebook.com/reel/1786914182543242/ , Instagram caption plus the music credit as the last line,
+   AI label on, poster `cover/cover.png` as thumbnail.
 5. Reel one: not posted (same story as reel three).
 
 ## How to post a reel (what worked)
 
-- Upload through chrome-devtools `upload_file` on facebook.com/reels/create/ while acting as the page
-  (the Claude in Chrome upload tool caps files at 10 MB; the MP4 is about 120 MB).
+- Use Sourabh's own Chrome (Claude in Chrome, the browser logged into sourabhbgp1994@gmail.com); the
+  chrome-devtools Chrome is not logged into Facebook.
+- Upload on facebook.com/reels/create/ while acting as the page. The Claude in Chrome upload tool caps a file
+  at 10 MB and the MP4 is about 100 MB, so: `split -b 9000000` the MP4 in the scratchpad, add a hidden
+  `<input type=file>` to the page that stores each piece's arrayBuffer, upload the pieces one by one, join them
+  into `new File([...], 'final.mp4', {type:'video/mp4'})`, check the size, then set it on Facebook's video
+  input with a DataTransfer and fire `change` (worked 2026-10-07).
 - Next, Next, then paste the Instagram caption from the reel's `publish.md` (music credit stays the last line),
   turn "Add AI label" on, wait for "Your reel is safe to publish!", then Post.
 - **Do not set a custom thumbnail while the video is still uploading:** saving the thumbnail closed the
