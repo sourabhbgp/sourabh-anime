@@ -16,6 +16,7 @@ mI() { ffmpeg -hide_banner -i "$1" -af ebur128=peak=true -f null - 2>&1 | grep -
 mTP() { ffmpeg -hide_banner -i "$1" -af ebur128=peak=true -f null - 2>&1 | grep -A1 "True peak" | grep "Peak:" | awk '{print $2}'; }
 /Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python $W/splice_voice_v3b.py >/dev/null
 SRC=media/voice/s5/v2/approved/s5-audio-v3b.wav   # v3b: "wahi is card ki jaan hogi" removed (splice_voice_v3b.py)
+if [[ $V3B == 1 && $V3 == 1 && $FILLER == 1 ]]; then /Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python $W/cut_voice_v3.py; SRC=$W/s5-audio-v3-noperfect.wav; fi   # V3: "Perfect nahi chahiye..." removed
 VG=$(python3 -c "print(round(-27.2-($(mI media/voice/s5/v2/approved/s5-audio.mp3)),2))")   # gain from the full approved take: v3b keeps v3 levels
 ms=$(python3 -c "print(int(round($VOICE_AT*1000)))")
 ffmpeg -y -v error -i $SRC -af "aresample=48000,aformat=channel_layouts=mono,volume=${VG}dB,adelay=${ms}:all=1,apad=whole_dur=$DUR" -t $DUR -ar 48000 -ac 1 -c:a pcm_s16le $W/voice-v3.wav

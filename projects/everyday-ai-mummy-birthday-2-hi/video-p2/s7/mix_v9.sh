@@ -49,6 +49,9 @@ parts, last = [], 0
 for item in sys.argv[3].split():
     t, d = (float(v) for v in item.split(":")); k = int(round(t * sr))
     seg = x[last:k]; print(f"hold {d:.2f} s at voice {t:.3f}: |max| around the cut {np.abs(x[max(k-480,0):k+480]).max() / 32768:.4f}")
+    if d < 0:   # V3B: a cut in true silence (the samples from t for -d s are removed; |max| printed at both edges)
+        e = k + int(round(-d * sr)); print(f"   cut to {t - d:.3f}: |max| at the far edge {np.abs(x[max(e-480,0):e+480]).max() / 32768:.4f}")
+        parts.append(seg); last = e; continue
     parts += [seg, np.zeros(int(round(d * sr)), "<i2")]; last = k
 parts.append(x[last:]); y = np.concatenate(parts)
 w = wave.open(sys.argv[2], "wb"); w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(y.tobytes())

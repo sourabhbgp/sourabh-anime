@@ -196,6 +196,7 @@ The title must read as natural Hindi on its own: no half-phrases.
 - The CC BY music credit is the caption's LAST line (researched 2026-09-30, see step 12).
 
 ### 12. Post (Chrome, @sourabh.anime)
+- Posting can go through the official API with the `insta-upload` skill; Chrome (below) remains the fallback.
 - instagram.com in his Chrome is logged in; several accounts are signed in, so check the top-right
   name is sourabh.anime (switch from the account switcher, no password). Create, Post.
 - **Upload with chrome-devtools** (`take_snapshot`, then `upload_file` on "Select From Computer"):

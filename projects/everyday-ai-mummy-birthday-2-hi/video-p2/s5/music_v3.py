@@ -18,9 +18,15 @@ WIN, MAXC, PADS = 1.5, float(os.environ.get("RIDER_MAX", "4.0")), 1.5           
 # v3b (2026-10-07): "wahi is card ki jaan hogi" is gone, so the turn to hope starts as "Perfect nahi chahiye..." ends
 # (13.50) and rises over 2.4 s into the making (15.90, the old 16.80 minus the 0.90 s the scene lost)
 TURN0, TURN1 = 13.50, 15.90
-EASE = {"unraveling.mp3": [(0.0, -3.0), (1.00, -3.0), (1.57, -8.0), (7.76, -8.0), (8.40, -7.0), (TURN0, -7.0), (TURN1, 0.0), (DUR, 0.0)],
-        "sad-trio.mp3":   [(0.0, -3.0), (1.00, -3.0), (1.57, -8.0), (7.76, -8.0), (8.40, -7.0), (TURN0, -7.0), (TURN1, 2.0), (DUR, 2.0)]}   # the end sits +1 dB over the doctor's -1/+1: the source is quiet at 19 to 21 s
-TARGET = [(0.0, 0.0), (1.00, 0.0), (1.57, -5.0), (7.76, -5.0), (8.40, -4.0), (TURN0, -4.0), (TURN1, 1.0), (DUR, 1.0)]
+# FILLER (version five, FILLER-CUT.md #8/#9): the voice and everything to the montage 0.40 earlier; the rise keeps its 2.40 s
+_FS = 0.40 if os.environ.get("FILLER") == "1" and os.environ.get("S5_TIGHT", "1") == "1" else 0.0
+if _FS and os.environ.get("V3D") == "1" and os.environ.get("V3B") == "1": _FS = round(_FS + 26 / 30, 4)   # V3D: the headphones shot gone
+TURN0, TURN1 = round(TURN0 - _FS, 2), round(TURN0 - _FS + 2.40, 2)
+if _FS and os.environ.get("V3") == "1" and os.environ.get("V3B") == "1": TURN0, TURN1 = round(TURN0 - 1.20, 2), round(TURN1 - 1.20, 2)   # V3: "Perfect nahi chahiye..." and cam3 gone: the turn starts on the cut after "...banao."
+_sh = lambda t: max(0.01, round(t - _FS, 2))   # (V3D: the first points land at the start)
+EASE = {"unraveling.mp3": [(0.0, -3.0), (_sh(1.00), -3.0), (_sh(1.57), -8.0), (_sh(7.76), -8.0), (_sh(8.40), -7.0), (TURN0, -7.0), (TURN1, 0.0), (DUR, 0.0)],
+        "sad-trio.mp3":   [(0.0, -3.0), (_sh(1.00), -3.0), (_sh(1.57), -8.0), (_sh(7.76), -8.0), (_sh(8.40), -7.0), (TURN0, -7.0), (TURN1, 2.0), (DUR, 2.0)]}   # the end sits +1 dB over the doctor's -1/+1: the source is quiet at 19 to 21 s
+TARGET = [(0.0, 0.0), (_sh(1.00), 0.0), (_sh(1.57), -5.0), (_sh(7.76), -5.0), (_sh(8.40), -4.0), (TURN0, -4.0), (TURN1, 1.0), (DUR, 1.0)]
 # PINNED handoff: S5 spans bedpos.S5_SPAN (22.00) file seconds, so S6 starts at the same file point as before. The scene is
 # shorter (v3b 21.10), so the bed SKIPS the difference once, on the cut to the scissors (a story beat), with an equal-power
 # crossfade XS long, at the quietest point of both streams within SKIP_WIN (measured below)

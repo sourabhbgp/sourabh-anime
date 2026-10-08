@@ -61,6 +61,7 @@ brand) is not this brand.
 | `docs/BRIEF.md` | The goal, the audience, how campaigns work |
 | `.claude/skills/reel/SKILL.md` | Making any reel: phases, gates, commands |
 | `.claude/skills/reel-art/SKILL.md` | Any ChatGPT image or art-agent brief (load it first) |
+| `.claude/skills/insta-upload/SKILL.md` | Posting a reel or trial reel by API, reel insights, token, API errors |
 | `docs/PIPELINE.md` | Changing the build scripts |
 | `campaigns/<name>/README.md` | Working on that campaign |
 | `brand/voice/README.md` | The cast: each character's fixed voice (ElevenLabs), `cast.json` |

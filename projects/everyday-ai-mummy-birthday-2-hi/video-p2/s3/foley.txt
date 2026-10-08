@@ -9,36 +9,23 @@
 3.25   P1/media/sfx/clock-tick.mp3 0.0105 0.90 0.30
 4.25   P1/media/sfx/clock-tick.mp3 0.0105 0.40 0.30
 5.25   P1/media/sfx/clock-tick.mp3 0.0105 0.90 0.30
-6.25   P1/media/sfx/clock-tick.mp3 0.0105 0.40 0.30
-7.25   P1/media/sfx/clock-tick.mp3 0.0105 0.90 0.30
-8.25   P1/media/sfx/clock-tick.mp3 0.0105 0.40 0.30
-9.25   P1/media/sfx/clock-tick.mp3 0.0105 0.90 0.30
-10.25  P1/media/sfx/clock-tick.mp3 0.0105 0.40 0.30
-11.25  P1/media/sfx/clock-tick.mp3 0.0105 0.90 0.30
-12.25  P1/media/sfx/clock-tick.mp3 0.0105 0.40 0.30
-13.25  P1/media/sfx/clock-tick.mp3 0.0105 0.90 0.30
-14.25  P1/media/sfx/clock-tick.mp3 0.0105 0.40 0.30
-# bed sheet lifted (cloth3, -29)
-0.06   P1/media/sfx/make/kenney/kenney_rpg-audio/Audio/cloth3.ogg 0.025
-# his quick breath under the bed (-32)
-0.50   video-p2/s3/sfx/breath-hurry.wav 1.4
-# mattress corner dropped back (-28)
-1.55   video-p2/s3/sfx/mattress-thump.wav 1.35
-# desk drawer pulled (-29)
-2.10   P1/media/sfx/drawer-open.mp3 0.03 0 0.60 lp2500
-# his breath out, lost (-31)
-3.25   video-p2/s3/sfx/breath-lost.wav 1.3
-# phone torch on, 2 frames BEFORE the cut to the lit torch (-32 dBFS)
-7.24   video-p2/s3/sfx/torch-click.wav 0.8
-# wedding cards riffle (-29)
-8.28   P1/media/sfx/paper-rustle.mp3 0.022 0 0.30 hp500
-# gift paper slide (-29.5)
-8.88   P1/media/sfx/paper-fold-crease.mp3 0.028 0 0.25
-# polythene crinkle (-29)
-9.48   video-p2/s3/sfx/poly-crinkle.wav 1.0
-# his box slides out on the pull (-30)
-11.15  video-p2/s3/sfx/box-slide.wav 0.8
-# the loose things settle on the lid (-29)
-12.15  P1/media/sfx/paper-rustle.mp3 0.016 0 0.30 lp3000
-# his door's latch on the shut pose, held: almost no sound (-37)
-13.75  video-p2/s3/sfx/latch-soft.wav 1.0
+# the bed sheet / mattress corner lifted (Kenney CC0 cloth3)
+0.08   P1/media/sfx/make/kenney/kenney_rpg-audio/Audio/cloth3.ogg 0.025
+# his quick breath as he looks under it (synth)
+0.45   video-p2/s3/sfx/breath-hurry.wav 1.4
+# the corner dropped back (synth)
+1.00   video-p2/s3/sfx/mattress-thump.wav 1.35
+# the almirah door released, held quiet (synth latch)
+1.40   video-p2/s3/sfx/latch-soft.wav 3.0
+# the door easing open: a very soft low creak (S7's door recipe, quieter)
+1.55   P1/media/sfx/door-creak.mp3 0.02 0 1.13 1500
+# his breath out, eyes on her door (synth)
+2.20   video-p2/s3/sfx/breath-lost.wav 1.3
+# his box off the shelf, on the cut (the slide, softer)
+4.20   video-p2/s3/sfx/box-slide.wav 0.6
+# the loose things settle on the lid
+4.55   P1/media/sfx/paper-rustle.mp3 0.016 0 0.30 lp3000
+# a soft slide step, carrying it (S6's tiptoe pad, lower)
+4.90   media/sfx/clang/step-slide.wav 0.35
+# and another
+5.45   media/sfx/clang/step-slide.wav 0.3

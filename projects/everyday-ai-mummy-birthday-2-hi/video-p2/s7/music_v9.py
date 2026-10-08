@@ -32,12 +32,14 @@ def arise(t0, t1, lev, n=12):   # an AMPLITUDE sine rise from silence (a dB ramp
 sys.path.insert(0, "video-p2/s6s8"); import bed as _bed
 OUT_END = S.Ms(31.60)
 _tp = lambda pts: [p for p in mp(cut(pts)) if p[0] < OUT_END - 1.75 - 1e-6]
-EASE = {"sad-trio.mp3":   [(0.0, OFF)] + _bed.eqp(2.90, 1.50, LOW_P, 2.90, 4.40, out=False) + [(S.Ms(9.30), LOW_P)] + _tp(V5["sad-trio.mp3"])[1:]
+RE = round(2.90 - S.TRIM - S.EXTRA, 2)
+if S.V3: RE = max(RE, 0.0)   # V3: the opening is 1.50 shorter; the piano still rises from silence over 1.50 s, from 0.00   # trim (2026-10-08): the piano re-entry moves with every later time (v9 2.90 -> 1.20, under her worry face)
+EASE = {"sad-trio.mp3":   [(0.0, OFF)] + _bed.eqp(RE, 1.50, LOW_P, RE, RE + 1.50, out=False) + [(S.Ms(9.30), LOW_P)] + _tp(V5["sad-trio.mp3"])[1:]
                           + _bed.eqp(OUT_END - 1.75, 1.75, TALK_P, OUT_END - 1.75, OUT_END) + [(OUT_END + 0.01, OFF)]
-                          + arise(S.T(12.30), S.T(13.80), IN_P) + [(S.T(15.60), READ_P)],
+                          + arise(S.T(S.HG0 + 0.20), S.T(S.HG0 + 1.70), IN_P) + [(S.T(S.SEND), READ_P)],   # (v9: 12.30, 13.80, 15.60)
         "unraveling.mp3": [(0.0, OFF)] + _tp(V5["unraveling.mp3"])
                           + _bed.eqp(OUT_END - 1.75, 1.75, TALK_S, OUT_END - 1.75, OUT_END) + [(OUT_END + 0.01, OFF)]
-                          + [(S.T(13.80), OFF)] + _bed.eqp(S.T(13.80), 1.80, -4.0, S.T(13.80), S.T(15.60), out=False)}
+                          + [(S.T(S.SEND - 1.80), OFF)] + _bed.eqp(S.T(S.SEND - 1.80), 1.80, -4.0, S.T(S.SEND - 1.80), S.T(S.SEND), out=False)}   # the strings' 1.80 s rise ends with S7 (v9: 13.80 to 15.60)
 EASE = {k: v + [(DUR, v[-1][1])] for k, v in EASE.items()}
 J = os.environ.get("JOIN") == "1"
 bed.render("s7v6", DUR, EASE, "video-p2/s7/music-join-v9.wav" if J else "video-p2/s7/music-v9.wav", join=J)

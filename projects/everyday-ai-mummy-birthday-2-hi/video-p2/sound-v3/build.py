@@ -11,7 +11,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib import *
 import room as ROOM
 
-V = "video-p2"; T = "out/join-tmp-v3"; os.makedirs(T, exist_ok=True)
+V = "video-p2"; T = os.environ.get("JT", "out/join-tmp-v3"); os.makedirs(T, exist_ok=True)   # JT: the tmp dir (join_full_v3.sh)
 s1 = sys.argv[1]; D = [float(x) for x in sys.argv[2:11]]; XEST = float(sys.argv[11]) if len(sys.argv) > 11 else 1.5
 L = [int(round(d * SR)) for d in D]; OFF = np.concatenate([[0], np.cumsum(L)]); N = int(OFF[-1])
 G1DB = float(os.environ.get("G1", "14.9")); CEIL = float(os.environ.get("LIM", "-2.0"))
@@ -21,7 +21,9 @@ NAMES = ["S1", "S2", "S3", "S4", "S5", "S6", "S7", "S8", "S9"]
 CARD = os.environ.get("CARD", "1") == "1" and os.path.exists(f"{V}/s7/voice-v8.wav") and os.path.exists(f"{V}/s9/voice-v6.wav")
 FINAL = CARD and os.path.exists(f"{V}/s7/voice-v9.wav") and os.path.exists(f"{V}/s9/voice-v7.wav")   # the FINAL card plan: S7 v9 / S9 v7
 S7V_ = "v9" if FINAL else "v8"; S9V_ = "v7" if FINAL else "v6"
-S9SH = (11.10 if FINAL else 2.90) if CARD else 0.0      # S9 v6: every v5 time + 2.90; S9 v7: + 11.10
+def _lead(mk): return float(subprocess.run(["python3", mk, "--lead"], capture_output=True, text=True, check=True).stdout)
+S9SH = (_lead(f"{V}/s9/make_s9v7.py") - 2.90 if FINAL else 2.90) if CARD else 0.0      # S9 v6: every v5 time + 2.90; S9 v7: + 11.10 (v7 trim 2026-10-08: + 9.10, from its LEAD)
+S7SH = _lead(f"{V}/s7/make_s7v9.py") - 5.29 if FINAL else 0.0   # S7 v9 trim (2026-10-08): the talk moves with LEAD (5.29 -> 3.59)
 
 # ---------------------------------------------------------------- dialogue
 VOICE = [f"{s1}/voice.wav", (f"{V}/s2/voice-v8.wav" if os.path.exists(f"{V}/s2/voice-v8.wav") else f"{V}/s2/voice-v7.wav"), None, f"{V}/s4/voice.wav", f"{V}/s5/voice-v3.wav",
@@ -29,12 +31,26 @@ VOICE = [f"{s1}/voice.wav", (f"{V}/s2/voice-v8.wav" if os.path.exists(f"{V}/s2/v
 # (group, scene-local start, end, perspective). Perspective rows from docs/research/sound-skill-draft.md B.2:
 #   dry = narrator / inner voice / headphones (no room); bedroom_close, hall_close = close row (wet 18 to 20 dB under);
 #   keep = left exactly as the scene stem has it (no ride, no room).
-GROUPS = {0: [("mummy_call", 5.6, 7.4, "bedroom_call"), ("narr", 7.6, 13.3, "dry")],
+# S1 times from S1DIR/times.json (v14 "crash first", 2026-10-08); the v13 numbers when its times are the v13 draft10 ones
+S1T = json.load(open(f"{s1}/times.json")) if os.path.exists(f"{s1}/times.json") else {"CRASH": 5.20, "HER_AT": 5.85, "FREEZE": 7.40, "NARR_AT": 7.56}
+S1_CALL = (round(S1T["HER_AT"] - 0.25, 2), S1T["FREEZE"])                          # v13: 5.60 to 7.40
+S1_NARR0 = round((S1T.get("NARR_AT") or S1T["FREEZE"]) + 0.04, 2)                  # v13: 7.60 (NARR_AT 7.56); v14 (no short line): FREEZE + 0.04
+S1_CRASH = S1T["CRASH"]
+S6_CLANG = float(subprocess.run(["python3", f"{V}/s6/make_s6.py", "--clang"], capture_output=True, text=True, check=True).stdout)   # draft11 5.50
+S5_SH = round(float(subprocess.run(["python3", f"{V}/s5/make_s5v3.py", "--lead"], capture_output=True, text=True, check=True).stdout) - 1.30, 2)   # FILLER: -0.40
+# S4 and S9 times from their make scripts (2026-10-08, version four tightened both; the v5 / v7 numbers come back with S4_TIGHT=0 / S9_TIGHT=0)
+S4TM = json.loads(subprocess.run(["python3", f"{V}/s4/make_s4.py", "--times"], capture_output=True, text=True, check=True).stdout)
+S4_LEAD = S4TM["lead"]                                                                  # v5 13.20
+S4_FT = float(subprocess.run(["python3", f"{V}/s4/make_s4.py", "--lat"], capture_output=True, text=True, check=True).stdout) - 0.14   # her laugh onset - 0.14 (v5: ft 10.00)
+S9_TH = float(subprocess.run(["python3", f"{V}/s9/make_s9v7.py", "--thought"], capture_output=True, text=True, check=True).stdout) if FINAL else -1.0   # V3 (else -1)
+S9_KH = float(subprocess.run(["python3", f"{V}/s9/make_s9v7.py", "--khaana"], capture_output=True, text=True, check=True).stdout) if FINAL else 4.80   # v7 4.80
+GROUPS = {0: [("mummy_call", S1_CALL[0], S1_CALL[1], "bedroom_call"), ("narr", S1_NARR0, D[0], "dry")],
           1: [("thought_s2", 0.0, 7.47, "dry")],
-          3: [("flash_laugh", 9.9, 11.0, "keep"), ("thought_s4", 12.9, 19.6, "dry")],
-          4: [("whisper", 1.2, 7.1, "bedroom_close"), ("chatgpt", 7.5, 13.7, "dry")],
-          6: [("talk_s7", 5.2, 35.5 if CARD else 37.3, "hall_close")],
-          8: ([("khaana", 4.80, 7.40, "hall_close")] if FINAL else []) + [(g, a + S9SH, b + S9SH, p) for g, a, b, p in [("throat", 2.7, 3.75, "hall_close_noride"), ("talk_s9", 3.75, 19.5, "hall_close"), ("narr_laugh", 19.5, 20.75, "dry_noride"), ("narr", 20.75, 29.84, "dry")]]}   # FINAL: her "Khaana kha lo, beta." in S9 v7
+          3: [("flash_laugh", round(S4_FT - 0.10, 2), round(S4_FT + 1.00, 2), "keep"), ("thought_s4", round(S4_LEAD - 0.30, 2), round(S4_LEAD + 6.40, 2), "dry")],   # v5 (9.9, 11.0), (12.9, 19.6)
+          4: [("whisper", round(1.2 + S5_SH, 2), round(7.1 + S5_SH, 2), "bedroom_close"), ("chatgpt", round(7.5 + S5_SH, 2), round(13.7 + S5_SH, 2), "dry")],
+          6: [("talk_s7", 5.2 + S7SH, (35.5 if CARD else 37.3) + S7SH, "hall_close")],
+          8: ([("khaana", S9_KH, round(S9_KH + 2.60, 2), "hall_close")] if FINAL and S9_KH >= 0 else [])
+     + ([("thought_s4", round(S9_TH - 0.10, 2), round(S9_TH + 2.40, 2), "dry")] if S9_TH >= 0 else []) + [(g, a + S9SH, b + S9SH, p) for g, a, b, p in [("throat", 2.7, 3.75, "hall_close_noride"), ("talk_s9", 3.75, 19.5, "hall_close"), ("narr_laugh", 19.5, 20.75, "dry_noride"), ("narr", 20.75, 29.84, "dry")]]}   # FINAL: her "Khaana kha lo, beta." in S9 v7; V3: his S9 inner voice instead, ridden with the S4 thought group
 TOL = {"narr": 1.0}; TOL_DEF = 2.0; MAXC = 4.0; MAXUP = 3.0
 RT = {"bedroom": 0.40, "hall": 0.70}; WET_UNDER = {"bedroom_call": 17.0, "bedroom_close": 20.0, "hall_close": 19.0, "hall_close_noride": 19.0}
 
@@ -53,6 +69,7 @@ def ff(x, chain):     # run a mono or stereo float array through an ffmpeg filte
         y = rd(f"{d}/o.wav", len(x), ch); return y[:, 0] if x.ndim == 1 else y
 
 def phrases(x, a, b):
+    a = max(a, 0.0)   # (v3d: a group may start before 0)
     seg = segments(x[int(a * SR):int(b * SR)], thr_db=-42 - G1DB, min_sil=0.1, min_len=0.08)
     return [(a + s, a + e) for s, e in seg]
 
@@ -89,7 +106,7 @@ vout = np.zeros((N, 2)); comp_gr = {}
 for i in raw:
     x = raw[i] * env[i]; y = np.zeros((L[i], 2))
     for g, a, b, p in GROUPS[i]:
-        A, B = int(a * SR), min(int(b * SR), L[i]); seg = x[A:B].copy()
+        A, B = max(0, int(a * SR)), min(int(b * SR), L[i]); seg = x[A:B].copy()   # (v3d: a group may start before 0)
         if not np.abs(seg).max(): continue
         if p != "keep":
             lvl = gl[g] - G1DB                                    # group speech loudness in stem scale
@@ -139,15 +156,15 @@ fo = np.concatenate([rd(f, L[i]) for i, f in enumerate(FOLEY)])
 def wgain(x, t0, t1, db, ramp=0.02):
     a, b, r = int(t0 * SR), int(t1 * SR), int(ramp * SR); g = np.ones(len(x)); v = 10 ** (db / 20)
     g[a:b] = v; g[a - r:a] = np.linspace(1, v, r); g[b:b + r] = np.linspace(v, 1, r); return x * g[:, None]
-FOLEY_GAIN = {"S1 clang (hook)": (0, 5.12, 7.0, float(os.environ.get("CLANG1_DB", "-1.0"))),
-              "S6 clang (his side)": (5, 5.42, 7.0, float(os.environ.get("CLANG6_DB", "2.0"))),
+FOLEY_GAIN = {"S1 clang (hook)": (0, round(S1_CRASH - 0.08, 2), round(S1_CRASH + 1.80, 2), float(os.environ.get("CLANG1_DB", "-1.0"))),
+              "S6 clang (his side)": (5, round(S6_CLANG - 0.08, 2), round(S6_CLANG + 1.50, 2), float(os.environ.get("CLANG6_DB", "2.0"))),
               "S3 search foley": (2, 0.0, D[2], float(os.environ.get("S3_DB", "6.0")))}
 for k, (i, a, b, db) in FOLEY_GAIN.items(): fo = wgain(fo, OFF[i] / SR + a, OFF[i] / SR + b, db)
 wr(f"{T}/foley.wav", fo)
 
 # ---------------------------------------------------------------- room-sound trial
 speech_ref = float(np.median([l["lufs_v3"] for l in lines if l["persp"] not in ("dry", "keep", "behind_door")]))
-room, room_info = ROOM.build(N, OFF / SR, D, speech_ref - G1DB)
+room, room_info = ROOM.build(N, OFF / SR, D, speech_ref - G1DB, crash_t=S1_CRASH, room_from=S1T.get("ROOM_FROM"))
 wr(f"{T}/room.wav", room)
 
 # ---------------------------------------------------------------- music: v2 chain, then v3 envelope fixes
@@ -183,11 +200,11 @@ if len(nz):
     st = t9 + 13.0 + S9SH + nz[0] / SR; a0 = int(st * SR); sub = mus[a0:a0 + int(1.2 * SR)]; ramp(sub, 0, 1.2, "in")
     MUSIC_FIX.append(f"S9 re-entry: 1.2 s qsin fade in {st:.2f} to {st + 1.2:.2f}")
 # M-fix 3: a 4 dB suck-out in the 150 ms before the S6 clang (the music stops dead ON the clang, as before)
-tc = OFF[5] / SR + 5.50; a, b = int((tc - 0.15) * SR), int(tc * SR); mus[a:b] *= np.linspace(1, 10 ** (-4 / 20), b - a)[:, None]
+tc = OFF[5] / SR + S6_CLANG; a, b = int((tc - 0.15) * SR), int(tc * SR); mus[a:b] *= np.linspace(1, 10 ** (-4 / 20), b - a)[:, None]
 MUSIC_FIX.append(f"S6 pre-clang duck: -4 dB over {tc - 0.15:.2f} to {tc:.2f}")
 # M-fix 4: the S4 piano swells (peaks -8 dBFS final) right under the first thought phrase "Mummy ne..." (S4 13.35 to 14.04):
 # phone check had the words only 5 dB over the music. Dip the bed 4 dB under that phrase, 0.3 s qsin ramps each side.
-a0, a1, r = OFF[3] / SR + 13.15, OFF[3] / SR + 14.15, 0.3; g = 10 ** (-4 / 20)
+a0, a1, r = OFF[3] / SR + S4_LEAD - 0.05, OFF[3] / SR + S4_LEAD + 0.95, 0.3; g = 10 ** (-4 / 20)   # v5 13.15 to 14.15
 A, B, R = int(a0 * SR), int(a1 * SR), int(r * SR); w = np.sin(np.linspace(0, np.pi / 2, R)) ** 2
 mus[A - R:A] *= (1 - (1 - g) * w)[:, None]; mus[A:B] *= g; mus[B:B + R] *= (g + (1 - g) * w)[:, None]
 MUSIC_FIX.append(f"S4 thought 'Mummy ne...': bed -4 dB {a0:.2f} to {a1:.2f} (0.3 s ramps)")

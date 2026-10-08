@@ -20,9 +20,13 @@ OV = json.loads((HERE / "print-ov.json").read_text())
 # (shot, base panel, duration, [(second pose, offset from the shot's start, kind, length)]). kind: "dis" a dissolve
 # (kept to 0.15 s, centred on the storyboard's midpoint: longer dissolves showed see-through hands, v1 review), "swap"
 # a hard swap, "blink" on for `length` then off. Never a warp of part of a still.
+# v5 tight (2026-10-08, version four, TRIM-10S #9 to #11): u 1.80 -> 1.30, b 2.40 -> 1.80 (elephant 1.30 -> 0.95), pq 0.90 -> 0.60;
+# every fixed time below now follows its shot (v5 numbers in the comments). S4_TIGHT=0 rebuilds v5 exactly.
+import os
+TIGHT = os.environ.get("S4_TIGHT", "1") == "1"
 CUTS = [
-    ("u",   "p2s4-untie",          1.80, []),                                         # 1 unties the string (v4)
-    ("b",   "p2s4-ins-box",        2.40, [("p2s4-ins-elephant", 1.30, "dis", 0.15)]), # 2 boat, elephant, her slips (v4)
+    ("u",   "p2s4-untie",          1.30 if TIGHT else 1.80, []),                                         # 1 unties the string (v4)
+    ("b",   "p2s4-ins-box",        1.80 if TIGHT else 2.40, [("p2s4-ins-elephant", 0.95 if TIGHT else 1.30, "dis", 0.15)]), # 2 boat, elephant, her slips (v4)
     ("p",   "p2s4-ins-photo-noslip", 1.20, []),                                       # 3 the print lifted; the old card in its sleeve
     ("pr",  "p2s4-print",          2.20, []),                                         # 4 the print in his hands: the push into the grin
     ("x1",  "p2s4-photo",          0.50, []),                                         # 5 the exact photo, grey (matched dissolve in)
@@ -30,7 +34,7 @@ CUTS = [
     ("x2",  "p2s4-photo",          0.60, []),                                         # 7 THE CLICK: white frames, the photo, grey
     ("ft",  "p2s4-fb-take",        0.80, []),                                         # 8 she holds his card, moved
     ("fg",  "p2s4-fb-hug",         1.40, []),                                         # 9 she hugs the card (hard cut)
-    ("pq",  "p2s4-print",          0.90, []),                                         # 10 back to now (grey dip), colour
+    ("pq",  "p2s4-print",          0.60 if TIGHT else 0.90, []),                                         # 10 back to now (grey dip), colour
     ("bk",  "p2s4-print-back",     2.00, []),                                         # 11 the back: her words; his voice
     ("p2",  "p2s4-ins-photo-noslip", 1.30, []),                                       # 12 what she kept: the card in its sleeve
     ("x3",  "p2s4-photo",          0.70, []),                                         # 13 CONTRAST A: that boy's grin, colour
@@ -39,6 +43,37 @@ CUTS = [
     ("i",   "p2s4-idea2",          1.60, [("p2s4-idea-set2", 0.90, "swap", 0)]),      # 15 the idea (v4)
     ("ph",  "p2s4-phone2",         1.00, []),                                         # 16 phone to silent (v4)
 ]
+# v6 "held" TEST (2026-10-08, Sourabh: process quick; emotional beats FEWER frames, each held long, the sound and voice carrying
+# them). S4_HELD=1. Process as v5 tight (u, b, p: p also shows the old card in its sleeve, which S5 needs); the print pushed long
+# into the grin (pr); ONE grey transition in (x1, the matched dissolve); the flashback as two held frames, fh (she aims, the
+# click) and fg (she hugs the card, her laugh); back to now by the grey dip ON the cut to the back of the print (bk, held
+# through "Mummy ne... sab kuch sambhaal ke rakha hai" and into the sigh); his face (f) held through "Meri har ek cheez" and
+# after (blink and hand-to-mouth kept on the same words as v5); the idea, the phone as now. Dropped: x2, ft, pq, p2, x3.
+HELD = os.environ.get("S4_HELD") == "1"
+if HELD:
+    VOX = 0.10                               # the voice file starts 0.10 into bk (as v5: LEAD = bk + 0.10)
+    BK_D = round(VOX + 3.30, 2)              # bk: to voice file 3.30 (inside the sigh 2.94 to 4.15; 'Meri' at 4.15)
+    F_IN = round(4.15 - 3.30, 2)             # f starts 0.85 before 'Meri'
+    FILLER = __import__("os").environ.get("FILLER") == "1"   # FILLER-CUT.md #5, #6, #7, #21, #22 (version five): u 0.80, b 1.30 (elephant 0.65), ph dropped, pr 3.00 -> 2.40, f 4.00 -> 3.60
+    CUTS = [r for r in CUTS if r[0] in ("u", "b", "p")] + [
+        ("pr",  "p2s4-print",          2.40 if FILLER else 3.00, []),
+        ("x1",  "p2s4-photo",          0.50, []),
+        ("fh",  "p2s4-fb-hold",        2.20, []),
+        ("fg",  "p2s4-fb-hug",         2.60, []),
+        ("bk",  "p2s4-print-back",     BK_D, []),
+        ("f",   "p2s4-face2",          3.60 if FILLER else 4.00, [("p2s4-face-blink2", round(F_IN + 0.50, 3), "blink", 0.133),   # v5: blink at 'Meri' + 0.50
+                                            ("p2s4-face-mouth2", round(F_IN + 0.95, 3), "dis", 0.15)]),   # v5: the hand to his mouth at 'Meri' + 0.95
+        ("i",   "p2s4-idea2",          1.60, [("p2s4-idea-set2", 0.90, "swap", 0)]),
+        ("ph",  "p2s4-phone2",         1.00, []),
+    ]
+    if FILLER:
+        CUTS = [("u", "p2s4-untie", 0.80, []), ("b", "p2s4-ins-box", 1.30, [("p2s4-ins-elephant", 0.65, "dis", 0.15)])] + [r for r in CUTS if r[0] not in ("u", "b", "ph")]
+    # SINGLE (2026-10-08, Sourabh: one drawing per shot, a slow push only): the box insert holds the open box (boat and
+    # elephant both in it, no lift dissolve); his face holds the hand-at-his-mouth drawing (the line "Meri har ek cheez" is
+    # his breaking point; no blink, no dissolve); the idea holds one face (no set swap)
+    SINGLE = os.environ.get("SINGLE") == "1"
+    if SINGLE:
+        CUTS = [(r[0], {"f": "p2s4-face-mouth2"}.get(r[0], r[1]), r[2], [] if r[0] in ("b", "f", "i") else r[3]) for r in CUTS]
 SHOTS, POSES, START = [], {}, {}
 _t = 0.0
 for sid, panel, d, poses in CUTS:
@@ -48,16 +83,17 @@ for sid, panel, d, poses in CUTS:
 DUR = round(_t, 2)
 END = {s: t1 for s, _, _, t1 in SHOTS}
 # cross-shot dissolves: (shot, fade from, fade to): the shot fades in over the one before, which is hidden at the end
-XIN = {"x1": (7.45, 7.75)}   # take -> hug is a HARD cut at 10.80: the 0.4 s dissolve showed two see-through boys (v5 check)
+XIN = {"x1": (round(START["x1"] - 0.15, 2), round(START["x1"] + 0.15, 2))}   # v5 (7.45, 7.75)   # take -> hug is a HARD cut at 10.80: the 0.4 s dissolve showed two see-through boys (v5 check)
 VIS = {s: (XIN[s][0] if s in XIN else t0, t1) for s, _, t0, t1 in SHOTS}
 for s, (a, b) in XIN.items():
     prev = SHOTS[[x[0] for x in SHOTS].index(s) - 1][0]; VIS[prev] = (VIS[prev][0], b)
-VIS["pr"] = (VIS["pr"][0], 7.60)   # shot 4's push ends at the dissolve's midpoint (held to 7.75 under it)
-LEAD = 13.20                       # the inner voice file from 0.00 here
-VOICE_END = 19.40                  # its last word ends 19.15
-GREY = (7.10, 7.60)                # shot 4: the print (only) turns grey, the .mem vignette comes in
-MEM_DIP = (12.05, 12.20, 12.40)    # back to now: grey dip in, cut at its peak, out (S1 recipe, 0.15 in, 0.20 out)
-CLICK = 9.40                       # the white frames (two at 30 fps: 1, then 0.5)
+VIS["pr"] = (VIS["pr"][0], START["x1"])   # v5 7.60   # shot 4's push ends at the dissolve's midpoint (held to 7.75 under it)
+LEAD = round(START["bk"] + 0.10, 2)   # v5 13.20                       # the inner voice file from 0.00 here
+VOICE_END = round(LEAD + 6.20, 2)   # v5 19.40                  # its last word ends 19.15
+GREY = (round(START["x1"] - 0.50, 2), START["x1"])   # v5 (7.10, 7.60)                # shot 4: the print (only) turns grey, the .mem vignette comes in
+_NOW = START.get("pq", START["bk"])   # back to now: pq (v5) or, held, the cut to bk
+MEM_DIP = (round(_NOW - 0.15, 2), _NOW, round(_NOW + 0.20, 2))   # v5 (12.05, 12.20, 12.40)    # back to now: grey dip in, cut at its peak, out (S1 recipe, 0.15 in, 0.20 out)
+CLICK = START["x2"] if "x2" in START else round(START["fh"] + 1.50, 2)   # held: the click 1.50 into fh   # v5 9.40                       # the white frames (two at 30 fps: 1, then 0.5)
 
 FB = {"x1", "fh", "x2", "ft", "fg"}            # the memory: .shot.grey + .mem, no night grade
 PHOTO = {"x1", "x2", "x3"}
@@ -138,7 +174,7 @@ def build():
         if sid in FB: outer.append('<div class="mem"></div>')
         if sid == "pr": outer.append('<div class="mem" id="s4-prmem" style="opacity:0"></div>')
         cls = "shot grey" if sid in FB else "shot"
-        shots.append(f'<!-- {sid}: {panel} {VIS[sid][0]:.2f} to {VIS[sid][1] if sid != "pr" else 7.75:.2f} -->\n<div class="{cls}" id="s4-{sid}" style="opacity:{1 if sid == SHOTS[0][0] else 0}"><div class="kb" id="s4-{sid}kb">\n  '
+        shots.append(f'<!-- {sid}: {panel} {VIS[sid][0]:.2f} to {VIS[sid][1] if sid != "pr" else XIN["x1"][1]:.2f} -->\n<div class="{cls}" id="s4-{sid}" style="opacity:{1 if sid == SHOTS[0][0] else 0}"><div class="kb" id="s4-{sid}kb">\n  '
                      + "\n  ".join(body) + "\n</div>" + "".join(outer) + "</div>")
 
     move_lines, warn = [], []
@@ -172,7 +208,8 @@ def build():
                 pose_lines.append(f'  tl.set(P("{n}"), {{ opacity: 1 }}, {ts:.3f});')
             else:
                 pose_lines.append(f'  tl.set(P("{n}"), {{ opacity: 1 }}, {ts:.3f}); tl.set(P("{n}"), {{ opacity: 0 }}, {ts + ln:.3f});')
-    t_ph = START["ph"]
+    t_ph = START.get("ph")   # (version five: no ph shot)
+    PHJS = (f'  set0(P("phglow"), {{ opacity: 1 }}); tl.to(P("phglow"), {{ opacity: {DIM_TO}, duration: {DIM_LEN}, ease: "sine.inOut" }}, {t_ph + DIM_AT:.2f});') if t_ph is not None else ""
     # visibility: [shot, on time, off time, fade-in length]
     vis = []
     for sid, _, t0, t1 in SHOTS:
@@ -219,7 +256,7 @@ def build():
   tl.to(P("dip"), {{ opacity: 0, duration: {MEM_DIP[2] - MEM_DIP[1]:.2f}, ease: "sine.inOut" }}, {MEM_DIP[1]:.2f});
 
   // ---- the phone's glow on his face: steady, then brightness down
-  set0(P("phglow"), {{ opacity: 1 }}); tl.to(P("phglow"), {{ opacity: {DIM_TO}, duration: {DIM_LEN}, ease: "sine.inOut" }}, {t_ph + DIM_AT:.2f});
+{PHJS}
 
   tl.set({{}}, {{}}, DUR);
   window.__timelines[SID] = tl;
@@ -254,13 +291,13 @@ def build():
 # ---- foley.txt (mix_silent.sh format: time file gain [src_start src_dur] [filter]), cue times from the shots
 S3_CLOCK_G = 0.0105
 CLOCK_G = round(S3_CLOCK_G / 2, 4)
-CLOCK_OFF = (7.60, 12.20)   # the memory is daytime, not this house tonight: no hall clock
+CLOCK_OFF = (START["x1"], START.get("pq", START["bk"]))   # v5 (7.60, 12.20)   # the memory is daytime, not this house tonight: no hall clock
 S4S = "video-p2/s4/sfx"; S3S = "video-p2/s3/sfx"
 FOLEY = [  # (shot, offset from its start, file, gain, extra, note)
     ("u", 0.45, f"{S4S}/string-slide.wav", 1.0, "", "cotton string pulled through its knot (-42 at source)"),
-    ("u", 1.40, f"{S3S}/box-slide.wav", 0.5, "0 0.25 1500", "box lid lifted off"),
+    ("u", (0.60 if HELD and FILLER else 0.95) if TIGHT else 1.40, f"{S3S}/box-slide.wav", 0.5, "0 0.25 1500", "box lid lifted off"),
     ("b", 0.00, "P1/media/sfx/paper-rustle.mp3", 0.014, "0 0.30 hp800", "paper boat lifted (the rustle peaks 0.15 in, at 1.95)"),
-    ("b", 1.30, f"{S4S}/clay-tick.wav", 1.0, "", "clay elephant lifted off the cardboard"),
+    ("b", (0.65 if HELD and FILLER else 0.95) if TIGHT else 1.30, f"{S4S}/clay-tick.wav", 1.0, "", "clay elephant lifted off the cardboard"),
     ("p", 0.00, "P1/media/sfx/paper-fold-crease.mp3", 0.006, "0.10 0.25", "stiff photo print lifted (the crease peaks at 4.25)"),
     ("x2", 0.00, f"{S4S}/shutter.wav", 1.0, "", "her little camera: the click (synth, about -36 dBFS)"),
     ("fg", 0.05, "P1/media/sfx/swish-soft.mp3", 0.012, "0 0.45 1500", "cloth: the hug"),
@@ -287,6 +324,10 @@ def write_foley():
             L.append(f"{t:<6.2f} P1/media/sfx/clock-tick.mp3 {CLOCK_G} {'0.40' if n % 2 == 0 else '0.90'} 0.30 1200")
         t = round(t + 1, 2); n += 1
     for sid, o, f, g, ex, note in FOLEY:
+        if HELD and sid == "x2": sid, o = "fh", 1.50   # the shutter on the click
+        if sid not in START: continue   # (held: shots dropped)
+        if HELD and SINGLE and (("clay-tick" in f) or (sid == "f")): continue   # SINGLE: no elephant lift, the hand is already at his mouth
+        if HELD and sid == "f": o = round(F_IN + 0.95, 2)   # the cloth on the hand to his mouth (v5 'Meri' + 0.95)
         L.append(f"# {note}"); L.append(f"{START[sid] + o:<6.2f} {f} {g} {ex}".rstrip())
     (HERE / "foley.txt").write_text("\n".join(L) + "\n")
 
@@ -295,4 +336,5 @@ if __name__ == "__main__":
     elif "--start" in sys.argv: print(f"{START[sys.argv[sys.argv.index('--start') + 1]]:.2f}")
     elif "--times" in sys.argv: print(json.dumps({"start": START, "dur": DUR, "lead": LEAD, "voice_end": VOICE_END}))
     elif "--lead" in sys.argv: print(f"{LEAD:.2f}")
+    elif "--lat" in sys.argv: print(f"{START['ft'] + 0.14:.2f}" if "ft" in START else f"{START['fg'] + 0.30:.2f}")   # held: her laugh 0.30 into the hug   # her laugh onset (mix.sh; v5 10.14)
     else: build(); write_foley(); print("wrote foley.txt;", " ".join(f"{s_}:{a_:.2f}" for s_, _, a_, _ in SHOTS), "end", DUR)

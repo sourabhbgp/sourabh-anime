@@ -110,3 +110,90 @@ def label_size(slips_frame, words):
         qw = ((q[1][0] - q[0][0]) ** 2 + (q[1][1] - q[0][1]) ** 2) ** .5
         notes.append(f"{wd}: fills {fs * GAEGU_W[wd] / w * 100:.0f}% of its slip, cap {fs * GAEGU_CAP * qw / w:.0f} frame px")
     return fs, notes
+
+
+# ---- lip-flap gate (2026-10-08, v3b: Sourabh saw the mouth move while nobody spoke) ------------------------------------
+def frame_db(path, fps=30, gains=()):
+    """loudness of an audio file per video frame (dBFS, 1/fps windows from the file start), plain python (no numpy).
+    gains: [(t0, t1, dB)] applied first (the mix's own gain windows, so the gate sees what the viewer hears)."""
+    import math, subprocess
+    from array import array
+    sr = 16000
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(path), "-ac", "1", "-ar", str(sr), "-f", "s16le", "-"], capture_output=True, check=True).stdout
+    a = array("h"); a.frombytes(raw); hop = sr // fps; out = []
+    for f in range(len(a) // hop):
+        seg = a[f * hop:(f + 1) * hop]; db = 20 * math.log10(math.sqrt(sum(x * x for x in seg) / len(seg)) / 32768 + 1e-9)
+        t = f / fps; db += sum(g for t0, t1, g in gains if t0 <= t < t1); out.append(db)
+    return out
+
+def gate_flap(st, en, rel=24.0):
+    """mouth open only on voiced frames: a frame whose loudness is more than rel dB under the loudest open frame of this
+    shot is closed (a breath, a room tail, a quiet consonant edge never opens the mouth); a lone open frame is closed too.
+    en: dB per frame aligned with st (None where there is no voice)."""
+    st = list(st); lv = [e for s, e in zip(st, en) if s and e is not None]
+    if not lv: return [0] * len(st)
+    thr = max(lv) - rel
+    st = [s if (s and e is not None and e >= thr) else 0 for s, e in zip(st, en)]
+    return [0 if (s and (i == 0 or not st[i - 1]) and (i == len(st) - 1 or not st[i + 1])) else s for i, s in enumerate(st)]
+
+def gate_flap2(st, en, rel=12.0, blip=4, gap=2, keep=6.0):
+    """GATE2 (2026-10-08, v3c): stricter. The shot's speech level = median loudness of its voiced frames (within 30 dB of its
+    loudest); a frame opens only within rel dB of that level. Then any open run shorter than `blip` frames with at least
+    `gap` closed frames on both sides is closed, unless it reaches within `keep` dB of the speech level (a real short syllable)."""
+    import statistics
+    st = list(st); lv = [e for s, e in zip(st, en) if s and e is not None]
+    if not lv: return [0] * len(st), []
+    pk = max(lv); voiced = sorted(e for e in lv if e >= pk - 30); lvl = statistics.median(voiced); thr = lvl - rel
+    st = [s if (s and e is not None and e >= thr) else 0 for s, e in zip(st, en)]
+    removed, i, n = [], 0, len(st)
+    while i < n:
+        if not st[i]: i += 1; continue
+        j = i
+        while j < n and st[j]: j += 1
+        before = i - max([k for k in range(i) if st[k]] or [-10**6]) - 1 if i else 10**6
+        after = (min([k for k in range(j, n) if st[k]] or [10**6]) - j)
+        if j - i < blip and before >= gap and after >= gap and max(en[k] for k in range(i, j) if en[k] is not None) < lvl - keep:   # a short run reaching within keep dB of the speech level is a real short syllable: kept
+            removed.append((i, j)); st[i:j] = [0] * (j - i)
+        i = j
+    return st, removed
+
+def frame_db2(path, gains=()):
+    """per 30 fps frame: the LOUDER of its two half-frame windows (so a word that starts mid-frame opens on that frame)"""
+    h = frame_db(path, fps=60, gains=gains)
+    return [max(h[2 * f], h[2 * f + 1]) for f in range(len(h) // 2)]
+
+def gate_flap3(st, en, rel=12.0, fill=4, breath=6.0, minword=4):
+    """GATE3 (2026-10-08, v3d, Sourabh: 'the mouth should open on the word's start'): word-smooth flap.
+    voiced = frames within rel dB of the shot's speech level (median of its open frames' loudness) where the speaker's
+    window is open (st given as the old states, 0 outside the window); gaps of `fill` frames or less between voiced frames
+    are filled (one word, or syllables of one word, never close inside); a run shorter than `minword` frames whose loudest
+    frame is more than `breath` dB under the speech level is a breath / click: closed. Inside a word the mouth always moves
+    (the old state, or 1 where it was 0); outside words it is closed. Returns (states, words as (first, last) frames)."""
+    import statistics
+    n = len(st); lv = [e for s, e in zip(st, en) if s and e is not None]
+    if not lv: return [0] * n, []
+    pk = max(lv); lvl = statistics.median(sorted(e for e in lv if e >= pk - 30)); thr = lvl - rel
+    win = [bool(s) for s in st]
+    for i in range(n):                       # the speaker's window, 2 frames of slack each side (onsets are never cut)
+        if st[i]:
+            for k in range(max(0, i - 2), min(n, i + 3)): win[k] = True
+    v = [win[i] and en[i] is not None and en[i] >= thr for i in range(n)]
+    i = 0
+    while i < n:                             # fill short gaps between voiced frames
+        if v[i]:
+            j = i + 1
+            while j < n and not v[j]: j += 1
+            if j < n and j - i - 1 <= fill: 
+                for k in range(i + 1, j): v[k] = True
+            i = j
+        else: i += 1
+    words, i = [], 0
+    while i < n:
+        if not v[i]: i += 1; continue
+        j = i
+        while j < n and v[j]: j += 1
+        if j - i < minword and max(en[k] for k in range(i, j)) < lvl - breath:
+            for k in range(i, j): v[k] = False
+        else: words.append((i, j - 1))
+        i = j
+    return [max(st[i], 1) if v[i] else 0 for i in range(n)], words

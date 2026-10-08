@@ -12,13 +12,13 @@
 # Output: out/p2-full-v3.mp4 (+ -mix.wav, -phone.wav = mono band-limited phone check copy).
 set -e
 cd ${0:A:h}/..             # P2 project root
-V=video-p2; O=out; T=$O/join-tmp-v3; mkdir -p $T; OUT=$O/p2-full-v3
+V=video-p2; O=out; T=${JT:-$O/join-tmp-v3}; mkdir -p $T; OUT=${OUT:-$O/p2-full-v3}; export JT=$T OUT   # JT / OUT env (2026-10-08): build a new name without touching p2-full-v3
 VPY=/Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python
 pick() { for f in "$@"; do [[ -f $f ]] && { echo $f; return; }; done; echo $1; }
 S1DIR=${S1DIR:-$V/s1v13}
 S1V=${S1V:-$(pick $S1DIR/render/s1v13.mp4 $S1DIR/render/s1-v13.mp4 $(ls -t $S1DIR/render/*.mp4 2>/dev/null | head -1))}
 S2V=${S2V:-$V/s2/render/s2-v8d.mp4};   # S2 v8d (reflection-only; dark glass, lifted reflection, no pale flash); stems voice-v8 / foley-v8 (sound-v3/build.py), music-join-v7 (same length)
- S3V=$V/s3/render/s3-v7c.mp4; S4V=$V/s4/render/s4-v5c.mp4; S5V=$V/s5/render/s5-v3c.mp4
+S3V=${S3V:-$V/s3/render/s3-v7c.mp4}; S4V=${S4V:-$V/s4/render/s4-v5c.mp4}; S5V=${S5V:-$V/s5/render/s5-v3c.mp4}
 S6V=${S6V:-$(pick $V/s6/render/s6.mp4 $(ls -t $V/s6/render/s6-*.mp4 2>/dev/null | head -1))}
 S7V=${S7V:-$(pick $V/s7/render/s7-v9.mp4 $(ls -t $V/s7/render/s7-v9-*.mp4 2>/dev/null | head -1))}   # S7 v9 (FINAL card section)
 S8V=${S8V:-$(pick $V/s8v2/render/s8v2.mp4 $(ls -t $V/s8v2/render/s8v2-*.mp4 2>/dev/null | head -1))}   # S8 v2
@@ -58,7 +58,7 @@ for build in 1 2; do
   XLAST=$X; echo "X moved to $X dB: rebuilding the voice stem with that estimate"
 done
 printf "file '%s'\n" ${S1V:A} ${S2V:A} ${S3V:A} ${S4V:A} ${S5V:A} ${S6V:A} ${S7V:A} ${S8V:A} ${S9V:A} > $T/list.txt
-ffmpeg -y -v error -f concat -safe 0 -i $T/list.txt -an -c:v libx264 -preset medium -crf 16 -pix_fmt yuv420p -profile:v high -fps_mode passthrough -video_track_timescale 15360 $T/video.mp4   # exactly as v2
+ffmpeg -y -v error -f concat -safe 0 -i $T/list.txt -an -c:v libx264 -preset ${VPRESET:-medium} -crf ${VCRF:-16} -pix_fmt yuv420p -profile:v high -fps_mode passthrough -video_track_timescale 15360 $T/video.mp4   # exactly as v2 (VCRF / VPRESET env, 2026-10-08: the final HQ join uses a lower CRF)
 for try in 1 2 3; do
   ffmpeg -y -v error -i $T/video.mp4 -i $T/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest $OUT.mp4
   ATP=$(mTP $OUT.mp4); AI=$(mI $OUT.mp4); echo "after AAC: I $AI LUFS, TP $ATP dBTP"

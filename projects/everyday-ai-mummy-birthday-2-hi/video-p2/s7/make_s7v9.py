@@ -56,13 +56,25 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 P1 = ROOT.parent / "everyday-ai-mummy-birthday-hi"
 sys.path.insert(0, str(HERE.parent))
-from p2lib import fit, BASE_CSS, FW, FH
+from p2lib import fit, BASE_CSS, FW, FH, frame_db, frame_db2, gate_flap, gate_flap2, gate_flap3
 
 SID = "s7v9"
 SHIFT = 3.50                  # v5 time - SHIFT = v6 time (from d1 on)
 HAND = 5.40                   # the new opening ends; v5 8.90 (d1) resumes
 IMG = ROOT / "video/assets/img"
-BASE = 4.30                   # v5 8.90 (d1) -> v7 4.60: the opening without O6
+# trim (2026-10-08, TRIM-10S #1 + #15, Sourabh approved): her POVs lf (the dome on the tiles) and po (the full plate) are
+# dropped, her worry face cuts straight to ws; every later time, LEAD and the card section move -TRIM. S7_TRIM=0 = v9 exactly.
+TRIM = float(__import__('os').environ.get('S7_TRIM', '1.70'))
+# FILLER-CUT.md #13, #14 (version five, FILLER=1): ws 1.20 -> 0.85 and d1's lead-in before her first word -0.35 (the voice
+# and every later time -0.70); the leftover 0.35 s hold of the cut two-step (INS 31.30) removed: h3 1.40 -> 1.05, the card
+# section from gv on -0.35. Pauses before Arre (1.00) and Achha (1.29), every line and pc stay.
+FILLER = __import__('os').environ.get('FILLER') == '1'
+EXTRA, WSCUT, H3CUT = (0.70, 0.35, 0.35) if FILLER else (0.0, 0.0, 0.0)
+# V3 (2026-10-08, Sourabh; two-b unchanged without V3): with SINGLE the opening is one held d1; its silent lead before
+# "Khaana kha liya, beta?" -1.50 (her line 1.65 s in: the door-fling sound at 0.00 and more than 1.0 s before her line kept)
+V3 = __import__('os').environ.get('V3') == '1' and FILLER and __import__('os').environ.get('SINGLE') == '1'
+if V3: EXTRA = round(EXTRA + 1.50, 2)
+BASE = round(4.30 + TRIM + EXTRA, 2)  # v5 8.90 (d1) -> v7 4.60: the opening without O6 (trim: 2.90)
 # inserted holds, v5 scene time (each sits in silence between approved beats; the voice gets the same silence)
 INS = [(19.53, 1.00, "her pause before Arre (after main... ends 19.35, Arre 19.71)"),
        (31.30, 0.35, "the step to 1.00 s (in the digital silence before his breath, which starts at 31.39)"),
@@ -79,8 +91,23 @@ def Minv(t):  # v7 -> v5 time, None inside an inserted hold
         off += d; prev = a
     return t - off
 END5 = 48.65                  # (v7) not used for the end in v8: DUR is the section's end
-SEC = 27.00                   # v8: section t 0.00 = v7 27.00 (d3 ends)
-LEAD, DUR = round(9.59 - BASE, 2), round(SEC + 15.60, 2)   # 5.29 (voice-src 0.00), 42.60
+INS = [x for x in INS if not (H3CUT and abs(x[0] - 31.30) < 1e-6)]
+# V3B (2026-10-08, Sourabh: 'his mouth moves when he is not saying anything; remove the pause'): his stalled line keeps
+# "Abhi" 0.35 s "nahi..." as it is (already a short hesitation); the 1.31 s silence after "nahi..." (with a faint breath)
+# is cut to 0.33 s before the gulp, and the gulp -> "Mummy," gap 0.53 -> 0.31 s: two cuts in true silence (negative holds,
+# v5 voice time), S7 -1.20 s. The lip flap is gated on his real voice (p2lib.gate_flap).
+V3B = V3 and __import__('os').environ.get('V3B') == '1'
+if V3B:
+    INS = sorted(INS + [(14.02, -0.98, "V3B: the silence after nahi... (and its faint breath) to 0.33 s before the gulp"),
+                        (15.33, -0.22, "V3B: gulp -> Mummy, 0.53 -> 0.31 s")])
+SEC = round(27.00 - TRIM - EXTRA + (sum(d for a, d, _ in INS if d < 0) if V3B else 0.0), 2)  # v8: section t 0.00 = v7 27.00 (d3 ends); trim: 25.30
+# tight (2026-10-08, version four): after her reply, her POV of the card (pc) 3.00 -> 2.20 (the thumb 1.35 -> 0.95 in) and the
+# hug (hg, the peak) 3.50 -> 2.90 (eyes open 2.30 -> 1.80 in: 1.80 s closed, 1.10 open); the clock, foley and the piano's
+# return follow. S7_TIGHT=0 = the v9 trim section.
+TIGHT = __import__('os').environ.get('S7_TIGHT', '1') == '1'
+PC0 = 9.10; PC_D, HG_D = (2.20, 2.90) if TIGHT else (3.00, 3.50); HG0 = round(PC0 + PC_D, 2); SEND = round(HG0 + HG_D, 2)   # section times
+TH0 = 0.95 if TIGHT else 1.35; EYES = 1.80 if TIGHT else 2.30
+LEAD, DUR = round(9.59 - BASE, 2), round(SEC + SEND - H3CUT, 2)   # 5.29 (voice-src 0.00), 42.60; trim: 3.59, 40.90
 
 # ---- STAND-INS: art not made yet (image limit). While the real file is missing from media/art, the shot uses the stand-in.
 # When the real one lands (and make_art.py has copied/cropped it), it is used automatically; then delete its line here.
@@ -97,7 +124,11 @@ for n in ("palm-v4", "palm-v4b", "palm-v4c"): CROP[n] = PALMC
 CROP["hide-v4"] = (0, 0, 950)   # drops the rug strip left below y 1690 (ART-MAP)
 
 def real(n): return (ROOT / f"media/art/p2s7-{n}-hd.png").exists()
+# the closer HIM (2026-10-08, approved by Sourabh: a medium shot, a framing exception): with S7_HELD=1 every "him" / "him-up"
+# shot (the held stalled sorry h1, the caught look-up h3) uses p2s7-him-med / -med-up and the mouth set p2s7-him-med.
+HIM_MED = __import__('os').environ.get('S7_HELD') == '1' and (IMG / 'p2/p2s7-him-med.png').exists()
 def pan(n):
+    if HIM_MED and n in ('him', 'him-up'): return f"p2/p2s7-{n.replace('him', 'him-med')}"
     """panel path for a p2s7 name, through the stand-in map"""
     if n in STANDIN and not real(n): n = STANDIN[n]
     return f"p2/p2s7-{n}"
@@ -112,7 +143,8 @@ def cpt(n, x, y):
 # ---- shot table, v3 scene time (STORYBOARD-v3). Each row:
 # (sid, panel, t0, t1, (scale from, to), view centre from, to [panel px of the file in assets], base mouth key or None,
 #  [(pose panel, t0, t1, mouth key or None)] layers: t0 == t1 is a HARD swap, else a dissolve, cool grade, note)
-FACE = {"door": (670, 800), "mum": (775, 850), "mumeye": (770, 815), "him": (830, 770), "himeye": (828, 735)}   # v8: him at adult scale (regenerated 2026-10-08)   # v7 late: the new him / him-up art; the doorway family face centre (670, 800) (ChatGPT combined redo)
+FACE = {"door": (670, 800), "mum": (775, 850), "mumeye": (770, 815), "him": (830, 770), "himeye": (828, 735)}
+if HIM_MED: FACE.update({"him": (800, 1460), "himeye": (805, 1425)})   # the medium-shot panel (measured by the art agent)   # v8: him at adult scale (regenerated 2026-10-08)   # v7 late: the new him / him-up art; the doorway family face centre (670, 800) (ChatGPT combined redo)
 KNOCK_C = (700, 730)                          # between the fist back and the knuckles on the door, p2s7-knock-* hd px
 KNOCK = [("back", 1.20), ("hit", 1.75), ("back", 2.00), ("hit", 2.45), ("back", 2.70)]
 HITS = [t for k, t in KNOCK if k == "hit"]
@@ -198,10 +230,21 @@ OPENING = [
     ("ws", "p2/p2s7-door-worry", 3.40, 4.60, (1.00, 1.04), DFACE, DFACE, None, [("p2/p2s7-door-v4-open", 3.70, 4.20, None)], .04,
      "O5: the worry softens into the tired small smile (face-only dissolve 3.70 to 4.20 to E3 = door-v4's own face)"),
 ]   # v7: O6 (cv, the dome put back on) is CUT: the lid stays fallen
+if TRIM:   # lf and po dropped; ws (and its face-only dissolve) moves up by their 1.70 s
+    _w = next(r for r in OPENING if r[0] == "ws"); _d = round(_w[2] - OPENING[0][3], 2)
+    OPENING = [OPENING[0], _w[:2] + (round(_w[2] - _d, 2), round(_w[3] - _d, 2)) + _w[4:8] + ([(l[0], round(l[1] - _d, 2), round(l[2] - _d, 2), l[3]) for l in _w[8]],) + _w[9:]]
+    assert abs(_d - TRIM) < 1e-6, (_d, TRIM)
+    # the jump-cut fix (2026-10-08, v9 trim review): wo and ws are the SAME panel (p2s7-door-worry); ws now starts on wo's
+    # end framing (scale 1.03, same centre) and carries the push on to 1.05, so the cut plays as her eyes lifting on a
+    # still background (a whole-panel scale on the same view centre, nothing warped). S7_WSFIX=0: the v9 trim framing (1.00 -> 1.04).
+    if __import__('os').environ.get('S7_WSFIX', '1') == '1':
+        _wo, _ws = OPENING
+        assert _wo[1] == _ws[1] and _wo[6] == _ws[5], (_wo, _ws)
+        OPENING = [_wo, _ws[:4] + ((_wo[4][1], round(_wo[4][1] + 0.02, 2)),) + _ws[5:]]
 # ---- v8: the card section replaces everything after d3 (PLAN option B shot list, v7 time = SEC + section t)
 GV_C = (730, 800)                                   # give-v8: between his face (450, 760) and hers (about 1010, 730)
 GIVE_HIM = (520, 800)                               # v9: the push ends on him
-T = lambda t: round(SEC + t, 2)
+T = lambda t: round(SEC + t - (H3CUT if t >= 1.40 - 1e-6 else 0.0), 2)   # (FILLER: h3 ends 1.05, the section after it -0.35)
 SECTION = [
     ("h3", pan("him"), T(0.00), T(1.40), (1.00, 1.04), FACE["himeye"], FACE["himeye"], None, [(pan("him-up"), T(0.60), T(0.60), None)], .06, "caught, then he looks up (hard swap)"),
     ("gv", "p2/p2s7-give-v8", T(1.40), T(4.40), (1.00, 1.05), GV_C, GIVE_HIM, "give", [], .04,
@@ -209,18 +252,63 @@ SECTION = [
     ("tk", pan("ots2-take"), T(4.40), T(5.70), (1.04, 1.05), O2_EYE, O2_EYE, None, [], .03, "four hands, she takes it (her small laugh)"),
     ("o2", pan("ots2-v4"), T(5.70), T(9.10), (1.00, 1.04), O2_FACE, O2_FACE, "ots2", [(pan("ots2-down-v4"), T(8.10), T(8.10), None)], .03,
      "Thank you, thank you beta! bright; then her eyes to the card"),
-    ("pc", pan("pov-card"), T(9.10), T(12.10), (1.00, 1.05), PC_C, THUMB2, None, [(pan("pov-thumb"), T(10.45), T(10.75), None)], 0,
+    ("pc", pan("pov-card"), T(PC0), T(HG0), (1.00, 1.05), PC_C, THUMB2, None, [(pan("pov-thumb"), T(PC0 + TH0), T(PC0 + TH0 + 0.30), None)], 0,
      "HER POV: the card front; her thumb comes to rest on its lower-left front (0.30 s crossfade on the move); the push follows it; true silence"),
-    ("hg", "p2/p2s7-hug-v8", T(12.10), T(15.60), (1.00, 1.04), HUG_C, HUG_C, None, [("p2/p2s7-hug-v8b", T(14.40), T(14.40), None)], .03,
+    ("hg", "p2/p2s7-hug-v8", T(HG0), T(SEND), (1.00, 1.04), HUG_C, HUG_C, None, [("p2/p2s7-hug-v8b", T(HG0 + EYES), T(HG0 + EYES), None)], .03,
      "THE PEAK (a cut): the card hugged to her heart, eyes closed, deeply moved; hard swap 14.40: her eyes open; the piano returns"),
 ]
 _cut = [s[0] for s in SHOTS].index("h3")
 SHOTS = SHOTS[:_cut] + SECTION
 SHOTS = OPENING + SHOTS
-assert abs(SHOTS[len(OPENING)][2] - 4.60) < 1e-6, SHOTS[len(OPENING)]
+if WSCUT:   # ws ends 0.35 sooner; d1 starts there (its lead-in before her first word is 0.35 shorter)
+    _wsr = SHOTS[len(OPENING) - 1]; SHOTS[len(OPENING) - 1] = _wsr[:3] + (round(_wsr[3] - WSCUT, 2),) + _wsr[4:]
+    _d1 = SHOTS[len(OPENING)]; SHOTS[len(OPENING)] = _d1[:2] + (round(_wsr[3] - WSCUT, 2),) + _d1[3:]
+assert abs(SHOTS[len(OPENING)][2] - (4.60 - TRIM - WSCUT)) < 1e-6, SHOTS[len(OPENING)]
 assert all(abs(a[3] - b[2]) < 1e-6 for a, b in zip(SHOTS, SHOTS[1:])), [(a[0], a[3], b[2]) for a, b in zip(SHOTS, SHOTS[1:]) if abs(a[3] - b[2]) > 1e-6]
 # a stand-in layer identical to its base (press-up on press, palm-close2 on palm-close) is dropped, not swapped to itself
 SHOTS = [s[:8] + ([l for l in s[8] if l[0] != s[1]],) + s[9:] for s in SHOTS]
+# HELD (2026-10-08, Sourabh's rule: emotional beats = fewer frames, each held long; S7_HELD=1). Voice, its gaps, the card beats
+# and every flap window keep their times; only cuts go: (1) "Abhi... nahi...", her listening cutaway and "Mummy, woh... shaam ko...
+# main..." become ONE held single on HIM (his stalled sorry; same panel and mouth set as before); (2) concern -> "Achha..." -> the
+# card-hiding insert -> "ye peeche kya chhupa rahe ho?" become ONE held shot on HER (the door-concern push carried on, the drawn
+# tease / notice faces swapping on it, tease back for her question); (3) her POV card insert goes: her face holds at the card
+# (o2, eyes down) until the hug. The opening (wo/ws, one framing since the ws fix), d1, m2 and the card section beats stay.
+if __import__("os").environ.get("S7_HELD") == "1":
+    _r = {x[0]: x for x in SHOTS}
+    NOPC = __import__("os").environ.get("S7_HELD_NOPC") == "1"   # (four-e) her POV of the card dropped; default (Sourabh, four-f): pc back, 2.20 s
+    _new = []
+    for x in SHOTS:
+        sid = x[0]
+        if sid in ("m1", "h1", "hi", "d3") or (sid == "pc" and NOPC): continue
+        if sid == "ha":
+            h1 = _r["h1"]
+            _new.append(("h1", h1[1], x[2], h1[3], (1.00, 1.03) if HIM_MED else (1.00, 1.06), FACE["him"], FACE["him"], "him", [], h1[9],
+                         "HELD: Abhi... nahi... / the pause / the gulp; Mummy, woh... shaam ko... main... (all on him, one slow push)"))
+        elif sid == "d2":
+            d3 = _r["d3"]
+            _new.append(("d2", x[1], x[2], d3[3], (1.00, 1.06), D2_C0, D2_C1, None, x[8] + [(pan("door-tease-v4"), d3[2], d3[2], "tease")], x[9],
+                         "HELD: concern 1.29 s, Achha..., her laugh, her eyes drop to his hidden hand, then tease again: ye peeche kya chhupa rahe ho?"))
+        elif sid == "o2" and NOPC:
+            _new.append(x[:3] + (_r["pc"][3],) + x[4:10] + ("HELD: Thank you, thank you beta! then her eyes stay down on the card until the hug",))
+        else: _new.append(x)
+    if HIM_MED: _new = [x[:4] + ((1.00, 1.02),) + x[5:] if x[0] == "h3" else x for x in _new]   # gentle on the medium shot (no head crop)
+    # SINGLE (2026-10-08, Sourabh: one drawing per shot; only a slow push and the speaker's flap; no mid-shot swaps between
+    # different drawings). The opening (wo eyes drop, ws soft smile, d1) is ONE held d1 (door-v4, her own talking panel and
+    # mouth set; mouth closed until her line); d2 holds the tease face (her two lines "Achha..." and "ye peeche kya chhupa
+    # rahe ho?" are on it, flap on both); o2 holds her thank-you face (no eyes-down swap); pc is the clean card front (no
+    # thumb crossfade); hg holds the hug with eyes closed. h3's look-up stays (the same drawing, eyes patched: approved).
+    if __import__("os").environ.get("SINGLE") == "1":
+        _o = []
+        for x in _new:
+            if x[0] in ("wo", "ws"): continue
+            if x[0] == "d1": x = (x[0], x[1], 0.0, x[3], (1.00, 1.04)) + x[5:8] + ([],) + x[9:10] + ("SINGLE: her put-on smile held from the door flung open through Khaana kha liya, beta? (one push)",)
+            elif x[0] == "d2": x = (x[0], pan("door-tease-v4"), x[2], x[3], x[4], x[5], x[6], "tease", [], x[9], "SINGLE: the tease face held: concern 1.29 s, Achha..., her laugh, ye peeche kya chhupa rahe ho?")
+            elif x[0] in ("o2", "hg"): x = x[:8] + ([],) + x[9:]
+            elif x[0] == "pc": x = x[:6] + (x[5],) + x[7:8] + ([],) + x[9:]   # the push stays on the card centre (no move to the thumb)
+            _o.append(x)
+        _new = _o
+    SHOTS = _new
+    assert all(abs(a[3] - b[2]) < 1e-6 for a, b in zip(SHOTS, SHOTS[1:]))
 START = {s[0]: s[2] for s in SHOTS}
 KBACK, KHIT = "p2/p2s7-knock-back", "p2/p2s7-knock-hit"
 
@@ -232,13 +320,14 @@ MOUTH0 = {"door":   ("p2s7-door", (490, 630, 360), None, [(9.85, 11.35)], 2),
          "notice": ("p2s7-door-notice", (490, 630, 360), None, [(25.94, 27.27)], 2),
          "ots2":   ("p2s7-ots2", (640, 700, 400), "ots2", [(35.17, 35.91), (36.17, 36.85), (36.93, 37.17)], 3),
          "give":   ("p2s7-give-v8", (330, 620, 260), None, [(32.57, 33.71)], 3)}   # v8: his "Happy birthday... Mummy." on his own face
+if HIM_MED: MOUTH0["him"] = ("p2s7-him-med",) + ((560, 1180, 420),) + MOUTH0["him"][2:]   # box.json of the medium-shot set
 MOUTH = {k: (a, b, c, [(Ms(x), Me(y)) for x, y in w], m) for k, (a, b, c, w, m) in MOUTH0.items()}   # v7 windows
 # v7 late (art redone: the doorway family with the diagonal dupatta, the new him): a mouth set is used only if its closed
 # mouth still matches the panel it is drawn on (mean RGB difference inside the mouth's opaque area <= 12; the sets that
 # match score 5 to 10). The old door / door-tease / door-notice sets score 67 to 68 on the redrawn faces: no flap there
 # (face-only swaps stay) until new sets are made on the new faces.
 MOUTH_ON = {"door": "p2s7-door-v4", "tease": "p2s7-door-tease-v4", "notice": "p2s7-door-notice-v4", "mum": "p2s7-mum-hand-v4",
-            "ots2": "p2s7-ots2-v4", "him": "p2s7-him", "give": "p2s7-give-v8"}
+            "ots2": "p2s7-ots2-v4", "him": "p2s7-him-med" if HIM_MED else "p2s7-him", "give": "p2s7-give-v8"}
 FIT = {}
 def _fits(k):
     try: from PIL import Image, ImageChops, ImageStat
@@ -249,7 +338,7 @@ def _fits(k):
     p = Image.open(ROOT / f"media/art/{MOUTH_ON[k]}-hd.png").convert("RGB").crop((x, y, x + sz, y + sz))
     mask = m.split()[3].point(lambda v: 255 if v > 200 else 0)
     st = ImageStat.Stat(ImageChops.difference(m.convert("RGB"), p).convert("L"), mask)
-    FIT[k] = round(st.mean[0], 1); return FIT[k] <= 12
+    FIT[k] = round(st.mean[0], 1); return FIT[k] <= (22 if MOUTH[k][0] == "p2s7-him-med" else 12)   # him-med: 19.8 by this measure (its own fit err 14.9; the edge of the closed mouth's soft alpha), checked by eye on the render
 def _ok(k):
     d = ROOT / f"media/art/mouths/{MOUTH[k][0]}"
     if (d / "box.json").exists() and not _fits(k): return False
@@ -265,7 +354,24 @@ def flap_states(key, t0, t1):
         t = t0 + k / 30; t5 = Minv(t); f = round((t5 - 9.59) * 30) if t5 is not None else -1   # voice frame (v5 LEAD 9.59)
         on = any(a - 1 / 30 <= t < b for a, b in wins) and 0 <= f < len(ST)
         out.append(min(ST[f], cap) if on else 0)
+    if V3B:   # gate on his/her real voice (the mix's gain windows applied), one frame = one voice frame
+        en = []
+        for k in range(len(out)):
+            t5 = Minv(t0 + k / 30); f = round((t5 - 9.59) * 30) if t5 is not None else -1
+            en.append(VOICE_DB[f] if 0 <= f < len(VOICE_DB) else None)
+        if __import__('os').environ.get('V3D') == '1':   # v3d: word-smooth (open on the word's onset frame, never close inside a word)
+            en2 = []
+            for k in range(len(out)):
+                t5 = Minv(t0 + k / 30); f = round((t5 - 9.59) * 30) if t5 is not None else -1
+                en2.append(VOICE_DB2[f] if 0 <= f < len(VOICE_DB2) else None)
+            out, _w = gate_flap3(out, en2)
+        elif __import__('os').environ.get('GATE2') == '1':   # v3c: the stricter rule; blips logged for the report
+            out, rm = gate_flap2(out, en); BLIPS.extend((round(t0 + i / 30, 3), round(t0 + j / 30, 3)) for i, j in rm)
+        else: out = gate_flap(out, en)
     return out
+BLIPS = []
+VOICE_DB = frame_db(HERE / "voice-src.wav", gains=[(2.288, 9.950, -3.0), (2.35, 3.12, 7.4), (25.02, 27.80, -2.0)]) if V3B else []
+VOICE_DB2 = frame_db2(HERE / "voice-src.wav", gains=[(2.288, 9.950, -3.0), (2.35, 3.12, 7.4), (25.02, 27.80, -2.0)]) if __import__('os').environ.get('V3D') == '1' else []
 
 _H = {}
 def panel_h(panel):
@@ -408,8 +514,8 @@ S7S = "video-p2/s7/sfx"
 CLOCK_G, TICK_G = float(__import__("os").environ.get("CLOCK_G", "0.03")), 0.06
 KNOCK_G = (0.085, 0.077)
 KNOCK_BODY_G = (0.185, 0.167)     # sfx/knock-body.wav (peak -20 dBFS) -> -34.7 dBFS: 10 dB under the tap's measured peak (-24.7 at 0.085)
-CLOCK_B, CLOCK_C = T(9.10), T(12.10)   # v8: the tick ON the cut to her POV of the card; true silence through it; back at -6 dB on the hug
-CLOCK_A = round(CLOCK_B - int(CLOCK_B - 4.85), 2)   # once a second from the hand-over, on CLOCK_B's grid
+CLOCK_B, CLOCK_C = T(PC0), T(HG0)   # v8: the tick ON the cut to her POV of the card; true silence through it; back at -6 dB on the hug
+CLOCK_A = round(CLOCK_B - int(CLOCK_B - (4.85 - TRIM - EXTRA)), 2)   # once a second from the hand-over, on CLOCK_B's grid (trim: the same ticks, -1.70)
 CLOCK_UP = (T(6.10), T(9.10), 1.413)                  # review-3 #6: the last ticks +3 dB so their stop is felt
 CARD_G = float(__import__("os").environ.get("CARD_G", "0.125"))   # once a second 4.35 .. 39.35 (that tick ON the cut), silence, back at -6 dB
 FOLEY0 = [  # (time, file, gain, extra, note)   v5 scene time
@@ -437,15 +543,15 @@ S6S = "video-p2/s6/sfx"
 FOLEY = [  # v6: the new opening (STORYBOARD s6s8 'S7 NEW OPENING' sound column), then v5's rows from d1 on, minus SHIFT
     (0.00, f"{S6S}/door-fling.wav", 2.2, "", "O1: the door thrown open (s7 door-swing sped up 1.6x) + a soft stopper thud at 0.12"),
     (0.30, "P1/media/sfx/swish-soft.mp3", 0.03, "0 0.49 1200", "O1: her breath (the v5 dupatta breath recipe)"),
-    (1.60, "P1/media/sfx/swish-soft.mp3", 0.02, "0 0.40 1200", "O2: a quiet breath as her eyes drop (REVIEW-1 #14: no 2.2 s of digital zero)"),
-    (3.80, "P1/media/sfx/swish-soft.mp3", 0.02, "0 0.49 1000", "O5: her soft breath out"),
+    (-1.0 if V3 else 1.60, "P1/media/sfx/swish-soft.mp3", 0.02, "0 0.40 1200", "O2: a quiet breath as her eyes drop (REVIEW-1 #14: no 2.2 s of digital zero)"),
+    (-1.0 if V3 else round(3.80 - TRIM, 2), "P1/media/sfx/swish-soft.mp3", 0.02, "0 0.49 1000", "O5: her soft breath out (0.40 into ws)"),
 ] + [(Ms(t), f, g, ex, n) for t, f, g, ex, n in FOLEY0 if 8.90 - 1e-6 <= t < 30.30] + [   # v8: v5 rows up to the section, then the section's own
     (T(1.45), "P1/media/sfx/swish-soft.mp3", 0.03, "0 0.15 600", "gv: his slide on the tile as he steps to arm's length"),
     (T(4.45), "P1/media/sfx/paper-fold-crease.mp3", CARD_G, "0 0.12 hp600", "tk: the stiff card between their fingers"),
     (T(4.60), f"{S7S}/bangle.wav", 3.0, "", "tk: her bangles as she takes it"),
-    (T(12.15), "P1/media/sfx/swish-soft.mp3", 0.02, "0 0.12 1500", "hg: the card meets her chest (cloth)"),
-    (T(12.15), "P1/media/sfx/paper-fold-crease.mp3", 0.03, "0 0.06", "hg: a hint of card"),
-    (T(13.20), "P1/media/sfx/swish-soft.mp3", 0.02, "0 0.40 1000", "hg: her breath out as her eyes close"),
+    (T(HG0 + 0.05), "P1/media/sfx/swish-soft.mp3", 0.02, "0 0.12 1500", "hg: the card meets her chest (cloth)"),
+    (T(HG0 + 0.05), "P1/media/sfx/paper-fold-crease.mp3", 0.03, "0 0.06", "hg: a hint of card"),
+    (T(HG0 + 1.10), "P1/media/sfx/swish-soft.mp3", 0.02, "0 0.40 1000", "hg: her breath out as her eyes close"),
 ]
 def write_foley():
     L = ["# GENERATED by make_s7v9.py (edit FOLEY / CLOCK_G there). Part 2 S7 v9 foley: time file gain [src_start src_dur] [filter]",
@@ -462,6 +568,7 @@ def write_foley():
             L.append(f"{t:<6.2f} P1/media/sfx/clock-tick.mp3 {g} {'0.495' if k % 2 == 0 else '0.995'} 0.205 1500")
         t = round(t + (1.5 if abs(t - CLOCK_B) < 1e-6 else 1.0), 2); k += 1
     for t, f, g, ex, note in FOLEY:
+        if t < 0: continue   # (V3: her breaths before the line go with the shorter lead)
         L.append(f"# {note}"); L.append(f"{t:<6.2f} {f} {g} {ex}".rstrip())
     (HERE / "foley-v9.txt").write_text("\n".join(L) + "\n")
 

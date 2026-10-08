@@ -18,8 +18,13 @@ SRC=media/voice/s9/approved/s9-audio.mp3; NAR=media/voice/s11/approved/s11-audio
 ffmpeg -y -v error -i $NAR -t $NUSE -ar 48000 -ac 1 -c:a pcm_s16le $W/_nar.wav
 VG=$(python3 -c "print(round(-27.2-($(mI $SRC)),2))"); NG=$(python3 -c "print(round(-27.2-($(mI $W/_nar.wav)),2))")
 ms=$(python3 -c "print(int(round($VOICE_AT*1000)))"); mn=$(python3 -c "print(int(round($NARR_AT*1000)))")
-mk=$(python3 -c "print(int(round($(python3 $W/make_s9v7.py --khaana)*1000)))")   # v7: her approved line, unity gain (-27.5 LUFS, the target is -27.2)
-ffmpeg -y -v error -i $SRC -i $W/_nar.wav -i media/voice/s8k/approved/khaana-kha-lo.wav -filter_complex "[2:a]aresample=48000,aformat=channel_layouts=mono,adelay=${mk}:all=1[k];[0:a]aresample=48000,aformat=channel_layouts=mono,volume=${VG}dB,adelay=${ms}:all=1[s];[1:a]aresample=48000,aformat=channel_layouts=mono,afade=t=out:st=$(python3 -c "print($NUSE-0.05)"):d=0.05,volume=${NG}dB,adelay=${mn}:all=1[n];[s][n][k]amix=inputs=3:normalize=0:duration=longest,apad=whole_dur=$DUR" -t $DUR -ar 48000 -ac 1 -c:a pcm_s16le $W/voice-v7.wav
+mk=$(python3 -c "print(max(0, int(round($(python3 $W/make_s9v7.py --khaana)*1000))))")   # v7: her approved line, unity gain (-27.5 LUFS, the target is -27.2)
+TH=$(python3 $W/make_s9v7.py --thought)
+if [[ $TH != "-1" ]]; then   # V3 (2026-10-08): his inner voice instead of her line; S2/S4 thought treatment (dry, HP 80 Hz, +1.5 dB at 220 Hz), matched to S1's voice level (-27.2 LUFS) as S4
+  TSRC=media/voice/s9i/approved/thought.wav; TG=$(python3 -c "print(round(-27.2-($(mI $TSRC)),2))"); mt=$(python3 -c "print(int(round($TH*1000)))")
+  K_IN=$TSRC; K_CH="[2:a]aresample=48000,aformat=channel_layouts=mono,highpass=f=80,bass=g=1.5:f=220:t=s:w=0.8,volume=${TG}dB,adelay=${mt}:all=1[k];"; echo "thought: gain $TG dB at $TH s"
+else K_IN=media/voice/s8k/approved/khaana-kha-lo.wav; K_CH="[2:a]aresample=48000,aformat=channel_layouts=mono,adelay=${mk}:all=1[k];"; fi
+ffmpeg -y -v error -i $SRC -i $W/_nar.wav -i $K_IN -filter_complex "${K_CH}[0:a]aresample=48000,aformat=channel_layouts=mono,volume=${VG}dB,adelay=${ms}:all=1[s];[1:a]aresample=48000,aformat=channel_layouts=mono,afade=t=out:st=$(python3 -c "print($NUSE-0.05)"):d=0.05,volume=${NG}dB,adelay=${mn}:all=1[n];[s][n][k]amix=inputs=3:normalize=0:duration=longest,apad=whole_dur=$DUR" -t $DUR -ar 48000 -ac 1 -c:a pcm_s16le $W/voice-v7.wav
 rm -f $W/_nar.wav
 echo "voice: song gain $VG dB at $VOICE_AT s, narrator gain $NG dB at $NARR_AT s -> $(mI $W/voice-v7.wav) LUFS"
 python3 - "$P1" "$DUR" "$W" <<'PY'

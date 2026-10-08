@@ -27,7 +27,16 @@ IMG = ROOT / "video/assets/img/p2"
 # v7 (2026-10-07, STORY v7): before the hall, he searches HIS OWN room in a hurry (under the bed, under the mattress,
 # under the desk), then stands lost; then the hall and the almirah as v6. V=6 in the environment rebuilds v6 exactly.
 import os
-V7 = os.environ.get("V", "7") != "6"
+V7 = os.environ.get("V", "9") != "6"
+V10 = os.environ.get("S3_HELD") == "1"   # S3 v10 "held" TEST (2026-10-08): S3_HELD=1 (the default stays v9; not V=: the join scripts use $V)
+# v8 (2026-10-08, TRIM-10S, Sourabh approved): "sl" (lost in his room) and "l" (eyes land on the almirah) dropped: the desk
+# search cuts straight to "k" (hurry to the almirah, hand on the handle); inserts "d" (gift paper) and "e" (bags) dropped,
+# "c" (wedding cards) stays; their foley rows go with them. 14.40 -> 11.20. V=7 rebuilds v7 exactly.
+# v9 (2026-10-08, version four): "h" (his door far down the hall, ajar / closing / shut) dropped with its latch foley: "g"
+# (he takes his box) hard cuts to S4. 11.20 -> 9.80. V=8 rebuilds v8.
+V8 = os.environ.get("V", "9") not in ("6", "7")
+V9 = os.environ.get("V", "9") not in ("6", "7", "8")
+DROP = ({"sl", "l", "d", "e"} if V8 else set()) | ({"h"} if V9 else set())
 ROOM = [
     ("sb", "p2s3-search-bed",      1.00, []),   # on his knees, looking under his bed
     ("sm", "p2s3-search-mattress", 1.00, []),   # lifts the mattress corner, looks under it
@@ -48,6 +57,19 @@ CUTS = ROOM + [
     ("g", "p2s3-take",      1.20, []),                          # he takes his box, Neha's stays
     ("h", "p2s3-door-ajar", 1.40, [("p2s3-door-closing", 0.45), ("p2s3-door-shut", 0.75)]),  # ajar, closing, shut on the latch; hard cut to S4
 ]
+CUTS = [r for r in CUTS if r[0] not in DROP]
+# v10 "held" (2026-10-08, Sourabh's test: part 1 held one frame longer with a slow push, the sound carrying it; part 2 cuts
+# every 1.2 s). Four held shots, one slow continuous push each, no pose swap except f's pull (the same framing):
+# his room search (sm, the mattress: his face readable), the almirah door easing open (a), the wedding cards (c: S5's
+# "Shaadi card ka safed hissa lo" needs them seen), the two boxes and his pull (f), hard cut to S4 (his box on his rug).
+if V10:
+    FILLER = __import__("os").environ.get("FILLER") == "1"   # FILLER-CUT.md #1 to #4 (2026-10-08, version five): sm 2.00 -> 1.30, a 2.00 -> 1.50, c 1.40 -> 1.00, f 2.20 -> 1.80 (pull 1.30 -> 0.95)
+    CUTS = [("sm", "p2s3-search-mattress", 1.30 if FILLER else 2.00, []), ("a", "p2s3-alm-open", 1.50 if FILLER else 2.00, []), ("c", "p2s3-ins-cards", 1.00 if FILLER else 1.40, []),
+            ("f", "p2s3-boxes", 1.80 if FILLER else 2.20, [("p2s3-pull", 0.95 if FILLER else 1.30)])]
+    # SINGLE (2026-10-08, Sourabh): one drawing per shot; the wedding-cards insert out, the take (g: he stands with his box,
+    # the phone torch on, leaving with it) back: mattress -> almirah -> the two boxes (no pull swap) -> take -> S4
+    if __import__("os").environ.get("SINGLE") == "1":
+        CUTS = [CUTS[0], CUTS[1], ("f", "p2s3-boxes", 1.40, []), ("g", "p2s3-take", 1.60, [])]
 SHOTS, SECOND, START = [], {}, {}
 _t = 0.0
 for sid, panel, d, poses in CUTS:
@@ -73,9 +95,10 @@ ORIGIN = {"sb": (560, 1400), "sm": (420, 880), "sd": (740, 1260), "sl": (500, 74
            "b": (1120, 1350), "c": (720, 1290), "d": (720, 1290), "e": (720, 1300),
           "f": (1298, 1615), "g": (900, 1150), "h": (703, 1000)}
 DRIFT = {"c": (0, -8), "d": (12, 0), "e": (-10, 0), "g": (8, 0)}   # frame px: the hand's direction (cards up, paper right, bags left); g toward her door
-EASE = {"sb": "sine.out", "sm": "sine.out", "sd": "sine.out", "c": "sine.out", "d": "sine.out", "e": "sine.out", "b": "sine.out", "k": "sine.out"}   # the hurried shots start quick (no overshoot); rest sine.inOut
+EASE = {} if V10 else {"sb": "sine.out", "sm": "sine.out", "sd": "sine.out", "c": "sine.out", "d": "sine.out", "e": "sine.out", "b": "sine.out", "k": "sine.out"}   # the hurried shots start quick (no overshoot); rest sine.inOut
 # review r2 fault 3: the bottom shelf (the two boxes, blank slips) out of the torch beam in the inserts, so the find
 # is a surprise: a dark gradient inside the push (it rides the picture). (frame y where it starts, y where it is full)
+if V10: MOVES.update({"sm": (1.03, 1.09), "a": (1.03, 1.09), "c": (1.03, 1.08), "f": (1.03, 1.09)})   # v10: one slow push each (max 1.10)
 SHELF_DARK = {"c": (1420, 1545), "d": (1390, 1490), "e": (1450, 1610)}
 
 # light lines (screen-blend glows, steady): her door's warm line (shots a and h), his door's cool line (h, shut pose,
@@ -177,8 +200,13 @@ def build():
             n = f"{sid}two{k or ''}"
             dis_lines.append(f'  set0(P("{n}"), {{ opacity: 0 }}); tl.set(P("{n}"), {{ opacity: 1 }}, {ts});')
     shots_js = [[sid, t0, t1] for sid, _, t0, t1 in SHOTS]
-    _, h0 = SECOND["h"][0]; h1 = SECOND["h"][-1][1] + LIGHT_OUT   # the light goes out from the closing pose (9.75) to past the latch: no warm flash back at the shut swap
+    _, h0 = SECOND["h"][0] if "h" in SECOND else (None, 0.0); h1 = (SECOND["h"][-1][1] + LIGHT_OUT) if "h" in SECOND else 0.0   # the light goes out from the closing pose (9.75) to past the latch: no warm flash back at the shut swap
 
+    HJS = (f'''  // the light under his door goes out: warm held at the swap, fading as the cool line comes up
+  set0(P("hcool"), {{ opacity: 0 }}); tl.to(P("hcool"), {{ opacity: 1, duration: {h1 - h0:.2f}, ease: "sine.inOut" }}, {h0});
+  set0(P("hwarm"), {{ opacity: 0 }}); tl.set(P("hwarm"), {{ opacity: 1 }}, {h0});
+  tl.to(P("hwarm"), {{ opacity: 0, duration: {h1 - h0:.2f}, ease: "sine.inOut" }}, {h0});
+''') if "h" in SECOND else ""
     JS = f'''window.__timelines = window.__timelines || {{}};
 (function () {{
   // generated by video-p2/s3/make_s3.py (edit there). Silent scene, {DUR} s; S3 0.00 = reel S1 37.90.
@@ -198,11 +226,7 @@ def build():
 
   // ---- two drawn poses, hard-swapped on the same push (never a warp of part of a still)
 {chr(10).join(dis_lines)}
-  // the light under his door goes out: warm held at the swap, fading as the cool line comes up
-  set0(P("hcool"), {{ opacity: 0 }}); tl.to(P("hcool"), {{ opacity: 1, duration: {h1 - h0:.2f}, ease: "sine.inOut" }}, {h0});
-  set0(P("hwarm"), {{ opacity: 0 }}); tl.set(P("hwarm"), {{ opacity: 1 }}, {h0});
-  tl.to(P("hwarm"), {{ opacity: 0, duration: {h1 - h0:.2f}, ease: "sine.inOut" }}, {h0});
-
+{HJS}
   tl.set({{}}, {{}}, DUR);
   window.__timelines[SID] = tl;
 }})();'''
@@ -245,6 +269,24 @@ FOLEY = ([  # v7 room search (quick, quiet: Mummy is awake): Kenney CC0 cloth, o
     ("g", 0.35, "P1/media/sfx/paper-rustle.mp3", 0.016, "0 0.30 lp3000", "the loose things settle on the lid (-29)"),
     ("h", 0.75, "video-p2/s3/sfx/latch-soft.wav", 1.0, "", "his door's latch on the shut pose, held: almost no sound (-37)"),
 ]
+if V10:   # v10: the sound carries the held shots (all our own / free files already in the project; no ElevenLabs)
+    FOLEY = [
+        ("sm", 0.08, "P1/media/sfx/make/kenney/kenney_rpg-audio/Audio/cloth3.ogg", 0.025, "", "the bed sheet / mattress corner lifted (Kenney CC0 cloth3)"),
+        ("sm", 0.45, "video-p2/s3/sfx/breath-hurry.wav", 1.4, "", "his quick breath as he looks under it (synth)"),
+        ("sm", 1.00 if FILLER else 1.55, "video-p2/s3/sfx/mattress-thump.wav", 1.35, "", "the corner dropped back (synth)"),
+        ("a", 0.10, "video-p2/s3/sfx/latch-soft.wav", 3.0, "", "the almirah door released, held quiet (synth latch)"),
+        ("a", 0.25, "P1/media/sfx/door-creak.mp3", 0.02, "0 1.13 1500", "the door easing open: a very soft low creak (S7's door recipe, quieter)"),
+        ("a", 0.90 if FILLER else 1.10, "video-p2/s3/sfx/breath-lost.wav", 1.3, "", "his breath out, eyes on her door (synth)"),
+        ("c", 0.10, "P1/media/sfx/paper-rustle.mp3", 0.022, "0 0.30 hp500", "wedding cards riffle"),
+        ("f", 1.00 if FILLER else 1.35, "video-p2/s3/sfx/box-slide.wav", 0.8, "", "his box slides out on the pull"),
+    ]
+    if __import__("os").environ.get("SINGLE") == "1":   # no pull on screen: the box comes off the shelf on the cut to the take
+        FOLEY = [r for r in FOLEY if r[0] not in ("c", "f")] + [
+            ("g", 0.00, "video-p2/s3/sfx/box-slide.wav", 0.6, "", "his box off the shelf, on the cut (the slide, softer)"),
+            ("g", 0.35, "P1/media/sfx/paper-rustle.mp3", 0.016, "0 0.30 lp3000", "the loose things settle on the lid"),
+            ("g", 0.70, "media/sfx/clang/step-slide.wav", 0.35, "", "a soft slide step, carrying it (S6's tiptoe pad, lower)"),
+            ("g", 1.25, "media/sfx/clang/step-slide.wav", 0.30, "", "and another"),
+        ]
 def write_foley():
     L = ["# GENERATED by make_s3.py (edit FOLEY / CLOCK_G there). Part 2 S3 foley: time file gain [src_start src_dur] [filter]",
          "# (scene time; P1 = part 1 project dir; filter: a number = low-pass Hz, hpN = high-pass, lpN = low-pass).",
@@ -255,9 +297,11 @@ def write_foley():
     while t < DUR - 0.05:
         L.append(f"{t:<6.2f} P1/media/sfx/clock-tick.mp3 {CLOCK_G} {'0.40' if n % 2 == 0 else '0.90'} 0.30"); t = round(t + 1, 2); n += 1
     for sid, o, f, g, ex, note in FOLEY:
+        if sid in DROP: continue   # v8: the dropped shots' sounds go with them
         L.append(f"# {note}"); L.append(f"{START[sid] + o:<6.2f} {f} {g} {ex}".rstrip())
     (HERE / "foley.txt").write_text("\n".join(L) + "\n")
 
 if __name__ == "__main__":
     if "--dur" in sys.argv: print(f"{DUR:.2f}")
+    elif "--hall" in sys.argv: print(f"{START[next(k for k in ('l', 'k', 'a') if k in START)]:.2f}")   # the first hall shot (sound-v3/room.py)
     else: build(); write_foley(); print("wrote foley.txt;", " ".join(f"{s_}:{a_:.2f}" for s_, _, a_, _ in SHOTS), "end", DUR)

@@ -44,11 +44,12 @@ def afade(t0, t1, lev, out=True, n=12):
 # drops most of the level in its last tenth and read as a 0.3 s cut); then about 0.3 s of silence before the throat clear
 sys.path.insert(0, "video-p2/s6s8"); import bed as _bed
 # (creator, 2026-10-08) the end of S8 v2's 3.50 s equal-power fade (it starts at S8 4.53 = S9 -1.47): silence by S9 2.03
-EASE = {"sad-trio.mp3":   _bed.eqp(-1.47, 3.50, PALM_P, 0.0, 2.03) + [(DUR, OFF)],
-        "unraveling.mp3": _bed.eqp(-1.47, 3.50, PALM_S, 0.0, 2.03) + [(DUR, OFF)]}
+_F0 = float(subprocess.run(["python3", "video-p2/s8/make_s8v2.py", "--fade"], capture_output=True, text=True, check=True).stdout) - _bed.S8_DUR   # (v2 -1.47; tight -1.07)
+EASE = {"sad-trio.mp3":   _bed.eqp(_F0, 3.50, PALM_P, 0.0, _F0 + 3.50) + [(DUR, OFF)],
+        "unraveling.mp3": _bed.eqp(_F0, 3.50, PALM_S, 0.0, _F0 + 3.50) + [(DUR, OFF)]}
 # the bright cue: FULL = its loudness at full level (LUFS, final mix); ducks in dB under it
 FULL, DUCK_HER, DUCK_NARR, GAP_RISE = (float(os.environ.get(k, v)) for k, v in (("FULL", "-22.0"), ("DUCK_HER", "-8.0"), ("DUCK_NARR", "-9.0"), ("GAP_RISE", "4.0")))
-SHIFT = 11.10                      # v7: the song 11.10 s later (make_s9v7.py)
+SHIFT = float(subprocess.run(["python3", "video-p2/s9/make_s9v7.py", "--lead"], capture_output=True, text=True, check=True).stdout) - 2.90   # v7: the song 11.10 s later (make_s9v7.py; trim 2026-10-08: 9.10, read from its LEAD)
 B_IN = 14.48 + SHIFT
 N = lambda t: NARR_AT + t        # S11 file time -> scene time (windows: soft laugh 0.02 to 1.12, words 1.28 to 3.46, 4.06 to 4.78, 5.20 to 7.78, 8.26 to 9.28)
 BRIGHT = _bed.eqp(B_IN, 1.50, DUCK_HER, B_IN, B_IN + 1.50, out=False) + [   # (creator) an equal-power rise over 1.50 s from her laugh, straight to the level under her line (no burst)

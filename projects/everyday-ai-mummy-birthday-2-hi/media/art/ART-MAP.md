@@ -1379,3 +1379,39 @@ BUILDER mouth boxes: give (330, 620, 260), him (690, 640, 260).
   try 1 `hug-med.png` too close, shawl cut at the right). `p2s7-hug-v8` (eyes closed), `-v8b` (opening), spares `-v8c`, `-v8d`. Headroom about
   1/5, she spans head to shins (about 62 percent of the height above mid-thigh), shawl and braid inside both edges, lamp and room behind,
   his soft head and shoulder lower left, plate on the chest at the right edge. Wide versions kept in `edits/p2s7-hug-v8*-pre-medium-hd.png`.
+
+### Image plan (2026-10-08): `him-near` (S7 stalled sorry, him nearer her door; Sourabh approved)
+Framing resolution: "1 to 1.5 m from her door" + "at most about half the frame" + "bigger face" cannot hold head to feet
+(gridNear 80 percent and gridHim try 1 70 percent were rejected). So a MEDIUM framing like the hug-medium exception: frame
+cuts at about the knees, his visible figure about 50 to 55 percent of the height, head top about a third down (hall
+ceiling, hanging plant, prints above), about 35 to 40 percent of the width, hall and doors visible both sides. No plate in
+this shot (the chest with the plate is beside her door, behind the camera; the approved `him` shows none). Lid: the
+upturned steel lid's rim at the bottom right foreground if the frame shows floor there, else out of frame (stated).
+| # | Item | Full/small | Depends on | Uploads (why mistake-free) | Image |
+|---|---|---|---|---|---|
+| 1 | `p2s7-him-near` (eyes down) + fallback eyes-up + 2 spares, 2x2 | full | none | `edits/bg-empty-hall.png` (no character), `brand/characters/mummy-beta-sheet.png`, `edits/local/him-near-ref-crop.png` (crop 560,560 to 1080,1760 of `p2s7-him-hd`: him only, costume, headphones, card at his right hip behind the back all correct; the far position is the frame, outside the crop) | A |
+| 2 | mouth0..3 (closed, slightly open, open, wide) + eyes-up caught face + 3 spares on the A face crop, 4x2 | small | 1 | crop of the new A face | B |
+`him-near-up` = A base + the eyes-up face pasted (same pixels outside the face: the hard swap keeps the room still).
+`himeye` in make_s7v9 is only a zoom centre on `him`, not a separate face: no eye-down face needed.
+- Account "qyg7uh8ij / Plus" confirmed. 3 images, no cap.
+- A, grid: https://chatgpt.com/c/6ac748c3-5f84-83ec-938d-974ed50a9234 . Try 1 (`edits/p2s7-gridHimMed-try1-toobig.png`) drew him
+  head to shins about 85 percent tall: not kept. Try 2 = `p2s7-gridHimMed.png` (TL/BL full body about 58 percent, face no bigger
+  than the old `him`: spares `edits/p2s7-him-med-full.png`; TR/BR medium). KEPT TR = `p2s7-him-med` (hd 1440x2574, left 4 gutter
+  columns and bottom 4 rows trimmed, rescaled); BR spare `edits/p2s7-him-med-b.png` (head bowed more).
+  Named `-med` because `p2s7-him-near(-hd)` already exist (the 2026-10-07 gridNear candidates; `p2s7-him-near-hd.png` was
+  overwritten by mistake for a moment and rebuilt with upscale_art.sh from its unchanged `p2s7-him-near.png`).
+| Panel | Check (full size) |
+|---|---|
+| `p2s7-him-med` | PASS. Medium: frame cuts at the upper thighs, head top 44 percent down, figure about 56 percent of the height, about 40 percent of the width; hall ceiling, prints, hanging plant, both chests, his blue room far end visible. Both arms from their own shoulders, both hands behind the back; red card corner past his RIGHT hip (picture left). Navy tee, grey track pants white stripes, headphones round the neck (both cups), clean-shaven, faint blush, no dots, no tears. Eyes down, lips pressed, guilty, no smile. Warm spill on his front and the right floor. No plate (behind the camera), lid below the frame (not visible). Face about 18 percent of the width (old `him` about 12). Row 2093 / col 367 spikes are the rug edge and the far door edge (drawn) |
+| `p2s7-him-med-up` | PASS. = `him-med` + eyes up (cell 5 of B): `edits/p2s7-him-med-c5-raw1.png` at 558,1197 size 386 (mad 15.9), ellipse 690,1350 to 940,1475 blur 8; changed box 670,1333 to 941,1495 only. Eyes straight at her, brows up and together, lips pressed (base mouth) |
+- B, faces 4x2: https://chatgpt.com/c/6ac74a5d-30f0-83ec-ab2b-f13eb5cb7b7d (upload `mouths/p2s7-him-med/face-1024.png` = crop
+  560,1180 size 420 of the new base). `edits/pack2/out24-him-med.png`: cells 1-4 mouths -> `mouths/p2s7-him-med/grid.png` (2x2 assembled);
+  cell 5 eyes up (used), cells 6 (eyes up, lips parted), 7 (blink), 8 (eyes down, lips parted) saved as `edits/p2s7-him-med-c{6,7,8}-raw1.png`
+  (spares; paste with the same placement 558 1197 386).
+- `mouths/p2s7-him-med`: box 560 1180 420, mouth centre 243,334. Cut with a SMALLER mouth ellipse (rx 0.085 W, ry 0.055 W instead of
+  0.2/0.135: the default ellipse reached his chin and doubled the jaw line, the chin sits just under the mouth here) and a
+  low-frequency skin-tone match (gaussian 8 px, mouth hole excluded) that removed a light oval patch. Both saved as `edits/local/align_mouths_small.py` (a copy of
+  `scripts/align_mouths.py` with the rx/ry line changed) and `edits/local/tonefix.py <dir> 243 334`; check.png good (jaw intact, no patch). The set fits `him-med-up` too
+  (the up edit ends above the mouth ellipse).
+BUILDER: him-med face centre about (800, 1460) hd, eyes (805, 1425) for "himeye"; MOUTH0 "him" = (560, 1180, 420) on `p2s7-him-med`
+(1080 frame: left 420, top 885, size 315 at scale 0.75). Assets: `video/assets/img/p2/p2s7-him-med.png`, `p2s7-him-med-up.png`.

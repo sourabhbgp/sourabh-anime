@@ -1,6 +1,6 @@
 # State
 
-Updated 2026-10-08 ~2 AM (end of session eighteen; see the top section).
+Updated 2026-10-08 ~5 PM (end of session nineteen; see the top section).
 part 2 on the SAME branch `reel/04-mummy-birthday`, NOT merged to main). Start at "Next session" below. **Read this first.**
 
 ## Reel four, where it stands (branch `reel/04-mummy-birthday`)
@@ -71,6 +71,18 @@ held for long. Everything learned is in the `reel` skill (version three) and
 3. Reel one and reel three share a plot: archive reel one? (His call; suggested once.)
 4. The YouTube publish flow needs work; he will explain what to change.
 
+
+## 2026-10-08 ~5 PM: END OF SESSION NINETEEN. START HERE.
+
+**Part 2 FINAL = `projects/everyday-ai-mummy-birthday-2-hi/out/p2-final.mp4`** (= out/p2-v3d.mp4, 2:11.2, HQ). Cover
+`cover/cover.png` (part 1's design, big Part 2 pill), caption + music credit in `publish.md` (Sad Trio, Heartwarming:
+MacLeod; Unraveling: Scott Buckley). Sourabh posts it himself (phone app; he decides trial or normal). Build switches:
+S3_HELD=1 S4_HELD=1 S7_HELD=1 FILLER=1 SINGLE=1 V3=1 V3B=1 GATE2=1 V3D=1 (see join notes in the builder reports).
+Open: his thought-face shot at about 1:41 uses the wide-eyed `p2s9-panic-near` (a new drawing was offered, not asked).
+**Instagram API is set up** (app sourabh-anime-publisher, Page token in `.env.instagram`, never expires; data access to
+2027-01-06): `scripts/ig_publish.py` (check, dry-run post, --post, trial), `scripts/ig_insights.py`, skill
+`insta-upload`. Setup log: `docs/research/instagram-api-setup.md`. YouTube paused (Instagram only).
+After he posts: record the link in publish.md and docs/analytics.md, read insights after 24 to 48 h.
 
 ## 2026-10-08 ~2 AM: END OF SESSION EIGHTEEN. START HERE.
 

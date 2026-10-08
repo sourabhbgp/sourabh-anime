@@ -45,7 +45,7 @@ out *= (_fade * 10 ** (-3.0 / 20))[:, None]          # EASE above, as code: sile
 # v5: ducked under his inner voice (voice.wav, made by mix.sh) as S1 ducks under speech: 13 dB, 0.12 s hold,
 # attack 80 ms down, release 250 ms up, so the bed rises in the gaps and after the last word
 try:
-    with wave.open(f"{W}/voice-v7.wav") as r:
+    with wave.open(f"{W}/voice-v8.wav" if os.path.exists(f"{W}/voice-v8.wav") else f"{W}/voice-v7.wav") as r:   # (2026-10-08) the voice S2 v8 really plays (v8 tight moved it -1.70; v8d = v7 timing)
         ch = r.getnchannels(); v = np.frombuffer(r.readframes(r.getnframes()), "<i2").astype(float).reshape(-1, ch).mean(1) / 32768
 except FileNotFoundError:
     v = np.zeros(n)

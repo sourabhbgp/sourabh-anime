@@ -5,14 +5,14 @@ from scipy.signal import butter, sosfilt
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib import *
 X3, LIM3 = float(sys.argv[1]), float(sys.argv[2]); G1 = float(os.environ.get("G1", "14.9"))
-T2, T3 = "out/join-tmp-v2/", "out/join-tmp-v3/"; J = json.load(open(T3 + "lines.json")); OFF = J["offsets"]
+T2, T3 = "out/join-tmp-v2/", os.environ.get("JT", "out/join-tmp-v3") + "/"; OUTB = os.environ.get("OUT", "out/p2-full-v3"); J = json.load(open(T3 + "lines.json")); OFF = J["offsets"]
 R = {}
 
 def ebu(f):
     o = subprocess.run(["ffmpeg", "-hide_banner", "-i", f, "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
     s = o[o.rfind("Summary:"):]; g = lambda k: float(re.search(k + r":\s+(-?[\d.]+)", s).group(1))
     return dict(I=g("I"), LRA=g("LRA"), TP=g("Peak"))
-R["loudness"] = {"v2 mp4": ebu("out/p2-full-v2.mp4"), "v3 wav": ebu(T3 + "mix.wav"), "v3 mp4": ebu("out/p2-full-v3.mp4")}
+R["loudness"] = {"v2 mp4": ebu("out/p2-full-v2.mp4"), "v3 wav": ebu(T3 + "mix.wav"), "v3 mp4": ebu(OUTB + ".mp4")}
 
 # ---- bus limiter: pre-limiter vs output (v2 rebuilt with its X 1.5 and ceiling -2.3)
 def lim_stats(pre, out, ceil_db, lag=0):
@@ -75,6 +75,7 @@ R["room"] = {"close_speech_LUFS_preX": round(close, 1)}
 for nm, spans in [("her room", [J["room"]["spans_reel_s"]["her room"]]), ("his room", J["room"]["spans_reel_s"]["his room"]), ("hall", J["room"]["spans_reel_s"]["hall"])]:
     seg = np.concatenate([room[int(a * SR):int(b * SR)] for a, b in spans]); lu = gated_lufs(seg)
     h = int(3 * SR); st = [lufs(seg[j:j + h]) for j in range(0, len(seg) - h, h // 2)]
+    if not st: st = [lu]   # (2026-10-08) a span under 3 s (her room before the v14b clang, 1.60 s): its integrated level
     R["room"][nm] = {"integrated_LUFS": round(lu, 1), "under_close_speech_LU": round(close - lu, 1), "loudest_3s_LUFS": round(max(st), 1),
                      "loudest_3s_under_speech_LU": round(close - max(st), 1), "quietest_3s_LUFS": round(min(st), 1)}
 R["room"]["hum_check_dB"] = J["room"]["hum_check_peak_over_third_octave_median_dB"]
@@ -106,12 +107,12 @@ R["phone_summary"] = {"v2 min voice-over-rest dB": min(p["v2_dB"] for p in ph), 
                       "v3 median dB": float(np.median([p["v3_dB"] for p in ph])), "v2 median dB": float(np.median([p["v2_dB"] for p in ph]))}
 R["mono_fold"] = {"music L/R correlation (negative = phase cancellation in mono)": round(float(np.corrcoef(mv3[:, 0], mv3[:, 1])[0, 1]), 3),
                   "music mono fold vs a centred source dB (-3 = uncorrelated wide recording, no cancellation)": round(float(lufs(0.5 * (mv3[:, :1] + mv3[:, 1:])) - lufs(mv3) + 3.01), 2)}
-fm = rd("out/p2-full-v3-mix.wav"); R["mono_fold"]["full mix mono minus stereo (dB, +3.01 corrected)"] = round(float(lufs(0.5 * (fm[:, :1] + fm[:, 1:])) - lufs(fm) + 3.01), 2)
+fm = rd(OUTB + "-mix.wav"); R["mono_fold"]["full mix mono minus stereo (dB, +3.01 corrected)"] = round(float(lufs(0.5 * (fm[:, :1] + fm[:, 1:])) - lufs(fm) + 3.01), 2)
 
 # ---- durations
 pr = lambda f, s: float(subprocess.run(["ffprobe", "-v", "error", "-select_streams", s, "-show_entries", "stream=duration", "-of", "csv=p=0", f], capture_output=True, text=True).stdout)
-R["durations"] = {"v3 video": pr("out/p2-full-v3.mp4", "v:0"), "v3 audio": pr("out/p2-full-v3.mp4", "a:0"), "v2 video": pr("out/p2-full-v2.mp4", "v:0"), "v2 audio": pr("out/p2-full-v2.mp4", "a:0"),
-                  "v3 frames": int(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-count_packets", "-show_entries", "stream=nb_read_packets", "-of", "csv=p=0", "out/p2-full-v3.mp4"], capture_output=True, text=True).stdout)}
+R["durations"] = {"v3 video": pr(OUTB + ".mp4", "v:0"), "v3 audio": pr(OUTB + ".mp4", "a:0"), "v2 video": pr("out/p2-full-v2.mp4", "v:0"), "v2 audio": pr("out/p2-full-v2.mp4", "a:0"),
+                  "v3 frames": int(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-count_packets", "-show_entries", "stream=nb_read_packets", "-of", "csv=p=0", OUTB + ".mp4"], capture_output=True, text=True).stdout)}
 R["lines"] = lines; R["X"] = X3; R["LIM"] = LIM3
 json.dump(R, open(T3 + "measure.json", "w"), indent=1, default=float)
 for k, v in R.items():

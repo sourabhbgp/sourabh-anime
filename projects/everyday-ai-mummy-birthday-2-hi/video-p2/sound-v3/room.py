@@ -10,6 +10,7 @@
 import numpy as np
 from scipy.signal import butter, sosfilt, welch
 from lib import SR, gated_lufs, lufs
+import subprocess
 
 def smooth(n, rate_hz, seed, ctrl=50):
     """A smooth random curve, zero mean, unit std, with energy below rate_hz (never periodic)."""
@@ -80,13 +81,17 @@ def presence(n, spans):
         if fo: k = int(fo * SR); w[max(0, B - k):B] = np.cos(np.linspace(0, np.pi / 2, B - max(0, B - k))) ** 2
     return w
 
-def build(n, o, D, ref):
+def build(n, o, D, ref, crash_t=5.20, room_from=None):
     end = n / SR; S = lambda k, t: o[k] + t            # scene k (0 = S1) local time t -> reel time
-    crash = S(0, 5.20); hall3 = S(2, 4.20); s4 = S(3, 0); mem_a, mem_b = S(3, 7.60), S(3, 12.20); s6walk = S(5, 0.90)
+    H3 = float(subprocess.run(["python3", "video-p2/s3/make_s3.py", "--hall"], capture_output=True, text=True, check=True).stdout)   # S3's first hall shot (v7 4.20, v8 3.00)
+    _s4 = __import__("json").loads(subprocess.run(["python3", "video-p2/s4/make_s4.py", "--times"], capture_output=True, text=True, check=True).stdout)["start"]
+    crash = S(0, crash_t); hall3 = S(2, H3); s4 = S(3, 0); mem_a, mem_b = S(3, _s4["x1"]), S(3, _s4.get("pq", _s4["bk"])); s6walk = S(5, float(subprocess.run(["python3", "video-p2/s6/make_s6.py", "--walk"], capture_output=True, text=True, check=True).stdout))   # draft11 0.90   # the memory (v5 7.60, 12.20)
     info = {}
     # --- her room
     her_bed = set_lufs(fan(n, 101), ref - 28); her_cr = set_lufs(crickets(n, 202, 2.2), ref - 33)
-    w_her = presence(n, [(0.0, crash, 0.05, 0.03)])
+    # room_from (S1 v14c, 2026-10-08, Sourabh): before the clang only the clock; her room comes in AFTER the clang (1.0 s rise
+    # under her line) and crosses into his room at the S1/S2 cut. None: the v13/v14 design (her room until the crash, then silence)
+    w_her = presence(n, [(0.0, crash, 0.05, 0.03)] if room_from is None else [(S(0, room_from), o[1] + 0.6, 1.0, 0.6)])
     # --- his room
     his_bed = set_lufs(air(n, 303, 70, 900), ref - 31); his_cr = set_lufs(crickets(n, 404, 4.5, 0.5), ref - 35)
     veh = vehicle(n, S(3, 1.2), 6.0, 505, True) + vehicle(n, S(4, 13.8), 6.5, 606, False)
@@ -94,16 +99,18 @@ def build(n, o, D, ref):
     w_his = presence(n, [(S(1, 0), hall3 + 0.3, 1.2, 0.6), (s4, mem_a + 0.25, 0.3, 0.5), (mem_b - 0.25, s6walk + 0.4, 0.5, 0.8)])
     # --- the hall
     hall_bed = set_lufs(air(n, 707, 60, 650), ref - 32)
-    hv = vehicle(n, S(2, 6.0), 6.5, 808, False); hk = hv[int(S(2, 8.6) * SR):int(S(2, 9.4) * SR)]
+    _vd = min(6.5, round(D[2] - (H3 + 1.8) + 0.3, 2)); _vp = H3 + 1.8 + 0.55 * _vd   # (2026-10-08) the pass ends with the hall; its loudest point
+    hv = vehicle(n, S(2, H3 + 1.8), _vd, 808, False)
+    hk = hv[int(S(2, _vp - 0.4) * SR):int(S(2, _vp + 0.4) * SR)]   # the level is set on its loudest 0.8 s (v7: 8.6 to 9.4; a fixed window missed a short pass: S3 v10 filler)
     hall_veh = hv * 10 ** ((ref - 27 - lufs(hk)) / 20)
     w_hall = presence(n, [(hall3 - 0.3, s4, 0.6, 0.3), (s6walk - 0.4, end, 0.8, 1.5)])
     her = (her_bed + her_cr) * w_her[:, None]; his = (his_bed + his_cr) * w_his[:, None] + his_veh * w_his[:, None]
     hall = hall_bed * w_hall[:, None] + hall_veh * w_hall[:, None]
     info["levels_LU_under_close_speech"] = {"her room fan": 28, "her room crickets (events)": 33, "his room air": 31,
         "his room crickets (events)": 35, "his room far vehicle (loudest 0.8 s)": 26, "hall air": 32, "hall far vehicle (loudest 0.8 s)": 27}
-    info["spans_reel_s"] = {"her room": [0.0, round(crash, 2)], "his room": [[round(o[1], 2), round(hall3, 2)], [round(s4, 2), round(mem_a, 2)], [round(mem_b, 2), round(s6walk, 2)]],
+    info["spans_reel_s"] = {"her room": [0.0, round(crash, 2)] if room_from is None else [round(S(0, room_from), 2), round(o[1], 2)], "his room": [[round(o[1], 2), round(hall3, 2)], [round(s4, 2), round(mem_a, 2)], [round(mem_b, 2), round(s6walk, 2)]],
                             "hall": [[round(hall3, 2), round(s4, 2)], [round(s6walk, 2), round(end, 2)]], "silent (memory)": [round(mem_a, 2), round(mem_b, 2)]}
-    info["vehicles_reel_s"] = [round(S(3, 1.2), 2), round(S(4, 13.8), 2), round(S(2, 6.0), 2)]
+    info["vehicles_reel_s"] = [round(S(3, 1.2), 2), round(S(4, 13.8), 2), round(S(2, H3 + 1.8), 2)]
     # tonal check: the largest narrow peak in the bed spectra over their 1/3-octave neighbourhood (a hum shows as > 10 dB)
     def peak_over_smooth(x):
         f, P = welch(x[:SR * 40, 0], fs=SR, nperseg=16384)          # 40 s averaged: noise bins settle, a hum stands out

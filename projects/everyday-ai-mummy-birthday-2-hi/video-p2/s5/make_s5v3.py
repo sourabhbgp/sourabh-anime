@@ -15,12 +15,18 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(HERE.parent))
-from p2lib import fit, glow, matrix3d, quad_frame, BASE_CSS, FW, FH
+from p2lib import fit, glow, matrix3d, quad_frame, BASE_CSS, FW, FH, frame_db, frame_db2, gate_flap, gate_flap2, gate_flap3
 
 SID = "s5"
 IMG = ROOT / "video/assets/img/p2"
 ART = ROOT / "media/art"
-VOICE = ROOT / "media/voice/s5/v2/approved/s5-audio-v3b.wav"   # v3b: the approved take cut at 12.24 (splice_voice_v3b.py): "wahi is card ki jaan hogi" removed
+VOICE = ROOT / "media/voice/s5/v2/approved/s5-audio-v3b.wav"
+# V3B (2026-10-08, Sourabh, version 3b): ChatGPT's closing "Perfect nahi chahiye..." removed: the v3b take cut at 11.00 (in the clean silence
+# after "...phir se banao." ends 10.90; "Perfect" starts 11.21), a 50 ms fade 10.95 to 11.00 (cut_voice_v3.py). cam3 (under that
+# phrase) goes; l2 (his smile) gets 1.05 s; S5 -1.20 s. V3=0: v3b as before.
+import os as _os
+V3S5 = _os.environ.get("V3B") == "1" and _os.environ.get("V3") == "1" and _os.environ.get("FILLER") == "1"   # (v3b: V3B=1)
+if V3S5: VOICE = HERE / "s5-audio-v3-noperfect.wav"   # v3b: the approved take cut at 12.24 (splice_voice_v3b.py): "wahi is card ki jaan hogi" removed
 LEAD = 1.30
 
 def opt(name, fallback):   # an optional panel (small-fix sheet / the BR spare): used when its art exists
@@ -45,12 +51,44 @@ SHOTS = [
     ("db",   "p2s5-draw-b-0",  17.85, 19.05),  # 11 pink pen: + boy; + Mummy at 18.30; the lettering last at 18.70
     ("side", "p2s5-side2",     19.05, 21.10),  # 12 side by side, his fingertips letting go; hold
 ]
+# v3 tight (2026-10-08, version four, TRIM-10S #12/#13): the montage cut 1.50 -> 1.10, da 1.70 -> 1.30 (the heart 0.85 in,
+# as before), side 2.05 -> 1.45; db keeps its 1.20 and its beats; foley follows its shot. S5_TIGHT=0 = v3c exactly.
+import os
+TIGHT = os.environ.get("S5_TIGHT", "1") == "1"
+NEWD = {"cut": 1.10, "da": 1.30, "side": 1.45} if TIGHT else {}
+# FILLER-CUT.md #8, #9 (version five, FILLER=1): headphones 1.55 -> 1.15 (all three poses: 0.50/1.00 -> 0.38/0.75), the voice and
+# every time to the montage -0.40 (SH); the scissors shot dropped (l2 cuts to da, the cut-out window already in the card)
+FILLER = os.environ.get("FILLER") == "1" and TIGHT
+if FILLER: NEWD.update({"hp": 1.15, "cut": 0})
+if FILLER and V3S5: NEWD.update({"cam3": 0, "l2": 1.05})
+# V3D (2026-10-08, Sourabh): the headphones-on shot (three poses) goes; S5 opens on him already wearing them, whispering
+# (the whisper panel, his mouth set), 0.30 s before his first word: the voice and every later time -26 frames (0.8667 s)
+V3D = _os.environ.get('V3D') == '1' and V3S5
+D3 = 26 / 30 if V3D else 0.0
+if V3D: NEWD.update({"hp": 0, "w1": round(2.60 + 1.15 - D3, 4)})   # w1 opens S5
+def SH(t): return round(t - 0.40 - D3, 4) if FILLER and t >= 1.0 else t   # the voice region (1.55 to 14.65) and the cups moment move -0.40   # side 1.45 (not 1.40): keeps S5 on whole frames (19.70 = 591)
+_old = {s: (a, b) for s, _, a, b in SHOTS}
+def _remap(rows):
+    out, t = [], rows[0][2]
+    for s_, p_, a, b in rows:
+        d = NEWD.get(s_, round(b - a, 2))
+        if d == 0: continue   # dropped
+        out.append((s_, p_, round(t, 2), round(t + d, 2))); t += d
+    return out
+SHOTS = _remap(SHOTS)
+def MAP(t):   # an old (v3c) time inside a shot -> the same beat in the new shot (offset kept, clipped to the new length)
+    for s_, a, b in ((x[0], x[2], x[3]) for x in SHOTS):
+        a0, b0 = _old[s_]
+        if FILLER and s_ not in ("da", "db", "side"): continue   # (voice region: SH)
+        if a0 - 1e-6 <= t < b0 + 1e-6: return round(min(a + (t - a0), b - 0.05), 2)
+    return t
 START = {s: a for s, _, a, _ in SHOTS}
 END_ = {s: b for s, _, _, b in SHOTS}
 DUR = SHOTS[-1][3]
-POV = {"cam1", "cam2", "cam3"}
-SWAP = {"hp": [("p2s5-hpon-lift", 0.50), ("p2s5-hpon-on", 1.00)], "da": [("p2s5-draw-a-1", 17.00)],
-        "db": [("p2s5-draw-b-1", 18.30), ("p2s5-draw-b-2", 18.70)]}   # + Mummy 19.20; the lettering LAST, its own beat 19.60
+POV = {s for s in ("cam1", "cam2", "cam3") if s in START}   # (V3: no cam3)
+if FILLER: LEAD = SH(LEAD)   # 1.30 -> 0.90
+SWAP = {"hp": [("p2s5-hpon-lift", 0.38 if FILLER else 0.50), ("p2s5-hpon-on", 0.75 if FILLER else 1.00)], "da": [("p2s5-draw-a-1", MAP(17.00))],
+        "db": [("p2s5-draw-b-1", MAP(18.30)), ("p2s5-draw-b-2", MAP(18.70))]}   # + Mummy 19.20; the lettering LAST, its own beat 19.60
 WHISPER = {"w1", "w2"}
 # measured (frame px, after the cover fit, on the wall, window and door): hpon-lift's room sits 15 px left, 4 px low of
 # hpon's; hpon-on lines up (err 9.4 at 0, 0). Whole panel, never part of it.
@@ -79,6 +117,8 @@ FEED = {
     "cam2": [(9.75, 0.49, 0.34, 1.45), (12.40, 0.75, 0.67, 1.50)],                          # cream page -> old card (the instruction)
     "cam3": [(12.40, 0.75, 0.67, 1.50), (14.20, 0.75, 0.68, 1.65)],                         # in on the boy and Mummy
 }
+FEED = {k: [(SH(r[0]),) + tuple(r[1:]) for r in v] for k, v in FEED.items()}
+FEED = {k: v for k, v in FEED.items() if k in START}   # (V3: no cam3)
 ORB_DOWN = 0.45                                          # cam3: the orb shrinks to the bottom edge over its first 0.45 s
 
 def png_size(p):
@@ -165,8 +205,16 @@ def build():
         t0, t1 = START[sid], END_[sid]
         f0, f1 = max(0, round((t0 - LEAD) * 30)), round((t1 - LEAD) * 30)
         lead0 = [0] * max(0, round((LEAD - t0) * 30))
-        flaps.append([sid, t0, (lead0 + ST[f0:f1])[:round((t1 - t0) * 30)]])
+        st_ = (lead0 + ST[f0:f1])[:round((t1 - t0) * 30)]
+        if _os.environ.get("V3B") == "1" and V3S5:   # V3B: his whisper flap gated on his real voice (no breath opens the mouth)
+            vdb = frame_db(VOICE); en = [vdb[f] if 0 <= f < len(vdb) else None for f in (round((t0 + k / 30 - LEAD) * 30) for k in range(len(st_)))]
+            if _os.environ.get('V3D') == '1':   # v3d: word-smooth
+                vdb2 = frame_db2(VOICE); en2 = [vdb2[f] if 0 <= f < len(vdb2) else None for f in (round((t0 + k / 30 - LEAD) * 30) for k in range(len(st_)))]
+                st_ = gate_flap3(st_, en2)[0]
+            else: st_ = gate_flap2(st_, en)[0] if _os.environ.get('GATE2') == '1' else gate_flap(st_, en)   # v3c: the stricter rule
+        flaps.append([sid, t0, st_])
     env = voice_env(); GPT0 = LEAD + 6.30
+    ORBJS = (f'  set0(P("cam3orbw"), {{ y: 0, scale: 1 }}); tl.to(P("cam3orbw"), {{ y: 250, scale: 0.55, duration: {ORB_DOWN}, ease: "sine.inOut" }}, {START["cam3"]});') if "cam3" in START else ""
     orbs = {sid: [(t, v if t >= GPT0 else round(v * 0.3, 3)) for t, v in env if START[sid] <= t < END_[sid]] for sid in POV}
     lgl = {sid: [(t, v) for t, v in env if START[sid] <= t < END_[sid]] for sid in ("l1", "l2")}
     shots_js = [[sid, t0, t1] for sid, _, t0, t1 in SHOTS]
@@ -207,7 +255,7 @@ def build():
     env.forEach(([t, v]) => {{ tl.to(P(s + "orb"), {{ scale: 0.92 + 0.2 * v, duration: 1 / 30, ease: "none" }}, t); tl.to(P(s + "orbglow"), {{ opacity: 0.35 + 0.6 * v, scale: 0.9 + 0.3 * v, duration: 1 / 30, ease: "none" }}, t); }});
   }});
   // cam3: the orb (and its glow) drops to the bottom edge, small, so nothing sits over the drawing
-  set0(P("cam3orbw"), {{ y: 0, scale: 1 }}); tl.to(P("cam3orbw"), {{ y: 250, scale: 0.55, duration: {ORB_DOWN}, ease: "sine.inOut" }}, {START["cam3"]});
+{ORBJS}
 
   // ---- listen: the phone's light on his face and hands follows the voice in his ears
   Object.entries({json.dumps(lgl)}).forEach(([s, env]) => {{ set0(P(s + "glow"), {{ opacity: 0.35 }}); env.forEach(([t, v]) => tl.to(P(s + "glow"), {{ opacity: 0.35 + 0.65 * v, duration: 1 / 30, ease: "none" }}, t)); }});
@@ -255,22 +303,24 @@ def build():
 # (mix-nomusic-v3.wav): snips -24, rustle -34, pen squeaks -32, cloth breath -36; all high-passed 200 Hz above the strings.
 S3_CLOCK_G = 0.0105
 CLOCK_G = round(S3_CLOCK_G / 2, 4)
-CUPS_ON = 1.00
+CUPS_ON = 0.75 if FILLER else 1.00
+if V3D: CUPS_ON = 0.0
 S5S = "video-p2/s5/sfx"
 FOLEY = [  # (time, file, gain, extra, note)
-    (1.00, "P1/media/sfx/swish-soft.mp3", 0.03, "0 0.15 hp1000", "the headphone cups go ON (pose 3 at 1.00)"),
-    (4.18, f"{S5S}/ui-tick.wav", 1.0, "", "the camera opens (a tiny UI tick)"),
-    (14.80, f"{S5S}/scissors.wav", 1.05, "0 0.14 hp200", "snip 1 (-24)"),
-    (15.35, f"{S5S}/scissors.wav", 1.05, "0.28 0.115 hp200", "snip 2 (-24)"),
-    (15.80, "P1/media/sfx/paper-rustle.mp3", 0.0126, "0 0.25 hp200", "the piece comes free (-34)"),
-    (16.20, f"{S5S}/pen-squeak.wav", 1.26, "0 0.235 hp200", "felt tip: the sun (-32)"),
-    (17.05, f"{S5S}/pen-squeak.wav", 1.26, "0 0.235 hp200", "felt tip: the heart (-32)"),
-    (17.90, f"{S5S}/pen-squeak.wav", 1.26, "0 0.235 hp200", "felt tip: the boy (-32)"),
-    (18.32, f"{S5S}/pen-squeak.wav", 1.26, "0 0.235 hp200", "felt tip: Mummy (-32)"),
-    (18.72, f"{S5S}/pen-squeak.wav", 1.26, "0 0.235 hp200", "felt tip: the lettering, last (-32)"),
-    (19.30, "P1/media/sfx/swish-soft.mp3", 0.0071, "0 0.40 hp200", "a breath out, as cloth (-36)"),
+    (-1.0 if V3D else CUPS_ON, "P1/media/sfx/swish-soft.mp3", 0.03, "0 0.15 hp1000", "the headphone cups go ON (pose 3 at 1.00)"),
+    (SH(4.18), f"{S5S}/ui-tick.wav", 1.0, "", "the camera opens (a tiny UI tick)"),
+    (MAP(14.80), f"{S5S}/scissors.wav", 1.05, "0 0.14 hp200", "snip 1 (-24)"),
+    (MAP(15.35) if not TIGHT else round(START.get("cut", 0) + 0.55, 2), f"{S5S}/scissors.wav", 1.05, "0.28 0.115 hp200", "snip 2 (-24)"),
+    (MAP(15.80) if not TIGHT else round(START.get("cut", 0) + 0.95, 2), "P1/media/sfx/paper-rustle.mp3", 0.0126, "0 0.25 hp200", "the piece comes free (-34)"),
+    (MAP(16.20), f"{S5S}/pen-squeak.wav", 1.26, "0 0.235 hp200", "felt tip: the sun (-32)"),
+    (MAP(17.05), f"{S5S}/pen-squeak.wav", 1.26, "0 0.235 hp200", "felt tip: the heart (-32)"),
+    (MAP(17.90), f"{S5S}/pen-squeak.wav", 1.26, "0 0.235 hp200", "felt tip: the boy (-32)"),
+    (MAP(18.32), f"{S5S}/pen-squeak.wav", 1.26, "0 0.235 hp200", "felt tip: Mummy (-32)"),
+    (MAP(18.72), f"{S5S}/pen-squeak.wav", 1.26, "0 0.235 hp200", "felt tip: the lettering, last (-32)"),
+    (MAP(19.30), "P1/media/sfx/swish-soft.mp3", 0.0071, "0 0.40 hp200", "a breath out, as cloth (-36)"),
 ]
 
+if FILLER: FOLEY = [r for r in FOLEY if "scissors" not in r[1] and "comes free" not in r[4]]   # the cut shot is gone
 def write_foley():
     sys.path.insert(0, str(HERE.parent)); import bedpos
     d3 = bedpos.s3_dur(); d4 = bedpos.S4_DUR
@@ -283,6 +333,7 @@ def write_foley():
         L.append(f"{t:<6.2f} P1/media/sfx/clock-tick.mp3 {round(CLOCK_G * (0.6 if on else 1), 4)} {'0.40' if k % 2 == 0 else '0.90'} 0.30 {700 if on else 1200}")
         t = round(t + 1, 2); k += 1
     for tt, f, g, ex, note in FOLEY:
+        if tt < 0: continue   # (V3D: the cups-on sound goes with the headphones shot)
         L.append(f"# {note}"); L.append(f"{tt:<6.2f} {f} {g} {ex}".rstrip())
     (HERE / "foley-v3.txt").write_text("\n".join(L) + "\n")
 

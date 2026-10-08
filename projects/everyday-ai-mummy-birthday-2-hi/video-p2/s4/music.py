@@ -16,7 +16,8 @@ S1_LAYERS = [("unraveling.mp3", 35.62, 15.37, -29.3, 1.5, 1.5), ("sad-trio.mp3",
 # memory rides the same bed; back to now the bed steps down under his inner voice (a thought sits on top, as S2); it
 # lifts on the hold on his face after the voice, then steps back to -3 dB for the decision (S5 starts at this level)
 TM = __import__("json").loads(subprocess.run(["python3", "video-p2/s4/make_s4.py", "--times"], capture_output=True, text=True, check=True).stdout)
-ST = TM["start"]; RISE = float(os.environ.get("RISE", ST["p"])); NOW = ST["pq"]; VEND = TM["voice_end"]; IDEA = ST["i"]; PHN = ST["ph"]
+ST = TM["start"]; RISE = float(os.environ.get("RISE", ST["p"])); NOW = ST.get("pq", ST["bk"]);   # (S4 v6 held: no pq, back to now on the bk cut)
+VEND = TM["voice_end"]; IDEA = ST["i"]; PHN = ST.get("ph", round(IDEA + 0.80, 2))   # (version five: no ph: back to -3 dB by mid-idea)
 EASE = {"unraveling.mp3": [(0.0, -3.0), (RISE, -3.0), (RISE + 2.0, -1.0), (NOW, -1.0), (NOW + 1.0, -4.0), (VEND, -4.0), (IDEA, -1.0), (PHN, -3.0), (DUR, -3.0)],
         "sad-trio.mp3":   [(0.0, -3.0), (RISE, -3.0), (RISE + 2.0, 1.0), (NOW, 1.0), (NOW + 1.0, -2.0), (VEND, -2.0), (IDEA, 1.0), (PHN, -3.0), (DUR, -3.0)]}
 JOIN = os.environ.get("JOIN") == "1"

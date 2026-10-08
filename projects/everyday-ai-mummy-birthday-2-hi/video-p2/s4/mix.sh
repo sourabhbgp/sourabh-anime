@@ -24,7 +24,7 @@ mTP() { ffmpeg -hide_banner -i "$1" -af ebur128=peak=true -f null - 2>&1 | grep 
 SRC=media/voice/s4i/approved/thought-levelled.wav
 VG=$(python3 -c "print(round(-27.2-($(mI $SRC)),2))")
 VG7=$(python3 -c "print(round(-27.2-($(mI media/voice/s7/approved/s7-audio.mp3))-3,2))")
-LA=media/voice/s7/approved/beats/05-peeche.wav; LS=1.79; LE=2.50; LAT=10.14   # laugh onset is 0.01 s into the cut
+LA=media/voice/s7/approved/beats/05-peeche.wav; LS=1.79; LE=2.50; LAT=$(python3 $W/make_s4.py --lat)   # laugh onset is 0.01 s into the cut (v5 10.14; follows the ft shot)
 ms=$(python3 -c "print(int(round($LEAD*1000)))"); lms=$(python3 -c "print(int(round($LAT*1000)))")
 ffmpeg -y -v error -i $SRC -i $LA -filter_complex "\
 [0:a]aresample=48000,aformat=channel_layouts=mono,highpass=f=80,bass=g=1.5:f=220:t=s:w=0.8,volume=${VG}dB,adelay=${ms}:all=1[t];\

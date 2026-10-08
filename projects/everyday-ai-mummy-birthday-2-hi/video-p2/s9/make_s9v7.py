@@ -38,17 +38,41 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(HERE.parent))
-from p2lib import fit, BASE_CSS, FW, FH
+from p2lib import fit, BASE_CSS, FW, FH, frame_db, frame_db2, gate_flap, gate_flap2, gate_flap3
 
 SID = "s9v7"
-SHIFT = 11.10                    # v7: every v5 time from the kneel on + SHIFT
-KHAANA_AT = 4.80                 # her line (file 0.00) on the S9 clock; speech 4.97 to 7.10
+SINGLE = __import__("os").environ.get("SINGLE") == "1"
+# trim (2026-10-08, Sourabh approved): sl ends 0.50 sooner (the idea swap stays at 9.20), mc 1.30 -> 0.80, yk 1.50 -> 0.80,
+# the throat clear 0.20 (was 0.50) into ma: -2.00; everything from the throat clear on (song, S11, end card) moves -2.00.
+# S9_TRIM=0 rebuilds v7 exactly.
+TRIM = float(__import__('os').environ.get('S9_TRIM', '2.00')) != 0
+# tight (2026-10-08, version four): the quiet qt 3.00 -> 2.00 and the spoon pick pk 1.50 -> 1.00: everything after moves -1.50
+# (her line, the idea, the song, S11, the end card unchanged relative to each other). S9_TIGHT=0 = the v7 trim.
+TIGHT = __import__('os').environ.get('S9_TIGHT', '1') == '1' and TRIM
+# FILLER-CUT.md #16 to #19 (version five, FILLER=1): qt 2.00 -> 1.50, pk (the spoon lift) dropped, sl's look 1.50 -> 1.10 (the idea
+# face keeps its 1.00), the end card tail 1.00 -> 0.60. Her line, the idea, the song, S11 unchanged relative to each other.
+FILLER = __import__('os').environ.get('FILLER') == '1' and TIGHT
+# V3 (2026-10-08, Sourabh; version two-b stays as it is without V3): her spoon offer and "Khaana kha lo, beta." go; after the
+# quiet: HIS VIEW of her, still a little sad (hv, p2s9-ots2-well, the card in her hands), HIS FACE with his inner voice
+# "Mummy... abhi bhi udaas hain." (th, p2s9-panic-near, mouth closed: a thought), he takes the spoon himself (si, the spoon
+# insert p2s9-spoon), then the idea face as before. Everything from the mic on moves +2.10 against FILLER.
+V3 = __import__('os').environ.get('V3') == '1' and FILLER
+THOUGHT_AT = 3.20 if V3 else None   # media/voice/s9i/approved/thought.wav (2.30 s) from 0.10 into th
+# V3B (2026-10-08, Sourabh: "after the spoon pick until the singing starts: 2 s, smooth, fewer frames"): from the spoon insert's
+# end (6.80) to the first sung word exactly 2.00 s: the idea face 0.82, then ONE shot, the spoon raised as a mic with the AHEM
+# (p2s8-two-ahem; the throat clear 0.20 in), then the kneel as before. Her "ye kya" (yk) and the mic shot (mc) go; the song
+# and every song shot unchanged, 2.88 s sooner.
+V3B = V3 and __import__('os').environ.get('V3B') == '1'
+PRE_CUT = (((4.18 if V3B else 1.30) if V3 else 3.40) if FILLER else 1.50) if TIGHT else 0.0   # tight: qt -1.00, pk -0.50; filler: qt -1.50, pk -1.50, sl look -0.40
+KH_CUT = (3.00 if FILLER else 1.50) if TIGHT else 0.0    # her line moves with qt and pk only
+SHIFT = (9.10 if TRIM else 11.10) - PRE_CUT  # v7: every v5 time from the kneel on + SHIFT (trim: 9.10; tight: 7.60)
+KHAANA_AT = -1.0 if V3 else round(4.80 - KH_CUT, 2)   # tight: 3.30;                 # her line (file 0.00) on the S9 clock; speech 4.97 to 7.10
 IMG = ROOT / "video/assets/img"
 LEAD = 2.90 + SHIFT              # v7 14.00: file 0.00 (the throat clear)
 NARR_AT = 19.55 + SHIFT          # v7 30.65; S11 file 0.00: her last sound 19.38 + 0.17; his soft laugh (file 0.02 to 1.12) lands on the pull
 NARR_LAST = 9.28                 # S11 file: his last word "karo" ends (RMS, -45 dBFS)
 NARR_USE = 9.43                  # the approved cut of the S11 take ("cut at 9.43 s before the guard")
-TAIL = 1.00                      # the END CARD holds after his last word (no fade to black: the card is the last frame;
+TAIL = 0.60 if FILLER else 1.00                      # the END CARD holds after his last word (no fade to black: the card is the last frame;
                                  # the pill lands on "follow karo" at 28.29, so 1.0 s more lets the handle be read)
 DUR = round((NARR_AT + NARR_LAST + TAIL) * 30) / 30      # 29.8333 (895 frames)
 # ---- END CARD (Sourabh, 2026-10-07): S1's PART 2 title family (Baloo 2 800/600, the thin gold rule #FFC46B), over a soft
@@ -133,6 +157,7 @@ for a, b in (("panic-look", "panic"), ("mic-ahem", "mic"), ("spoon-up", "spoon")
     PT[f"p2s9-{a}"] = PT[f"p2s9-{b}"]
 for n in ("ots2-well", "ots2-up"): PT[f"p2s9-{n}"] = PT["p2s7-ots2-v4"]
 for _n in ("quiet", "pick", "offer", "look", "idea", "mic", "yekya", "ahem"): PT[f"p2s8-two-{_n}"] = {"mid": (750, 1000)}   # v7: between their faces, plate and spoon in frame
+PT["p2s9-panic-near"] = {"face": (720, 440)}   # V3: measured on the panel (hd px)
 PT_DEFAULT = {"eye": (720, 900), "face": (720, 950), "mid": (720, 1100), "spoon": (720, 1280), "hand": (720, 1000)}   # unmeasured real art: refine
 def ctr(a, k):
     p = PT.get(a.split("/")[-1], {}).get(k) or PT.get(a.split("/")[-1], {}).get("face") or PT_DEFAULT[k]
@@ -178,7 +203,36 @@ PRE = [
     ("yk", "tyekya",   12.00, 13.50, (1.00, 1.02), "mid",  None, [], .03, "her 'ye kya?': confused, brows knit, the card in her hand (two-shot)"),
     ("ma", "tahem",    13.50, 14.76, (1.03, 1.05), "mid",  None, [], .03, "the AHEM (throat clear 14.00) on the two-shot; rides straight into the song"),
 ]
+if TRIM:   # (sid, t0, t1) new times; sl keeps its idea swap at 9.20
+    _NT = {"sl": (7.70, 10.20), "mc": (10.20, 11.00), "yk": (11.00, 11.80), "ma": (11.80, 3.66 + SHIFT + PRE_CUT)}
+    PRE = [r[:2] + _NT[r[0]] + r[4:] if r[0] in _NT else r for r in PRE]
+if PRE_CUT:   # tight: qt and pk shorter, the rest of PRE moves up
+    _NT2 = {"qt": (0.00, 2.00), "pk": (2.00, 3.00)}
+    if FILLER:   # qt 1.50, no pk, ho 1.50 to 4.70, sl 4.70 to 6.80 (the idea swap 1.10 in), then -3.40
+        _NT2 = {"qt": (0.00, 1.50), "ho": (1.50, 4.70), "sl": (4.70, 6.80)}
+        PRE = [r for r in PRE if r[0] != "pk"]
+        PRE = [r[:7] + ([(l[0], 5.80) + tuple(l[2:]) for l in r[7]],) + r[8:] if r[0] == "sl" else r for r in PRE]
+    if V3:
+        _NT2 = {"qt": (0.00, 1.50), "hv": (1.50, 3.10), "th": (3.10, 5.80), "si": (5.80, 6.80), "sl": (6.80, 8.90)}
+        if V3B: _NT2.update({"sl": (6.80, 7.62), "ma": (7.62, round(3.66 + 9.10 - PRE_CUT, 2))})
+        _q = [r for r in PRE if r[0] == "qt"]
+        PRE = _q + [
+            ("hv", "ots2-well",  1.50, 3.10, (1.00, 1.03), "eye",   None, [], .03, "V3 HIS VIEW: her, still a little sad, eyes on the card in her hands (one drawing, slow push)"),
+            ("th", "panic-near", 3.10, 5.80, (1.00, 1.03), "face",  None, [], .03, "V3 HIS FACE: his inner voice 'Mummy... abhi bhi udaas hain.' (a thought: mouth closed, no flap)"),
+            ("si", "spoon",      5.80, 6.80, (1.00, 1.03), "spoon", None, [], 0,   "V3 INSERT: he takes the spoon off the plate himself"),
+        ] + [r for r in PRE if r[0] not in ("qt", "ho") + (("mc", "yk") if V3B else ())]
+    PRE = [r[:2] + (_NT2[r[0]] if r[0] in _NT2 else (round(r[2] - PRE_CUT, 2), round(r[3] - PRE_CUT, 2))) + r[4:]
+           + () for r in PRE]
+    PRE = [r[:7] + ([(l[0], round(l[1] - PRE_CUT, 2)) + tuple(l[2:]) for l in r[7]],) + r[8:] if r[0] not in _NT2 else r for r in PRE]
+if TRIM:
+    assert abs(LEAD - 0.20 - [r for r in PRE if r[0] == "ma"][0][2]) < 1e-6   # the throat clear 0.20 into ma
 SHOTS = PRE + [_sh(r) for r in SHOTS if r[0] not in ("w1", "pn", "sp", "mc")]
+# SINGLE (2026-10-08, Sourabh: one drawing per shot, only a slow push and the speaker's flap; no mid-shot swap between
+# different drawings): sl holds the idea face (the comic turn), tw the eyebrow up, sg the singing face (flap through the
+# whole line), pl the ear pull without the tug swaps. SINGLE=0 = the swaps as before.
+if SINGLE:
+    _BASE = {"sl": "idea", "tw": "low-brow"}
+    SHOTS = [r[:1] + (_BASE.get(r[0], r[1]),) + r[2:7] + ([],) + r[8:] if r[0] in ("sl", "tw", "sg", "pl") else r for r in SHOTS]
 # (creator, 2026-10-08: nothing cut at the frame edge) the ear pull pushed to 1.10 cut her head at the top: 1.00 -> 1.04 on the middle
 SHOTS = [r[:4] + ((1.00, 1.04), "mid") + r[6:] if r[0] == "pl" else r for r in SHOTS]
 assert all(abs(a[3] - b[2]) < 1e-6 for a, b in zip(SHOTS, SHOTS[1:])), [(a[0], a[3], b[2]) for a, b in zip(SHOTS, SHOTS[1:])]
@@ -186,7 +240,7 @@ START = {s[0]: s[2] for s in SHOTS}
 
 # lip flap: mouth set -> (speaker, windows in scene s, max state)
 FLAPW = {"kneel":      ("him", [(3.88, 4.84)], 3),                     # v5: Hap-py birth-
-         "sing":       ("him", [(12.00, 12.90), (13.70, 14.24)], 3),    # v5b: Kyunki drawing, ab tak (the L4 close)
+         "sing":       ("him", [(12.00, 14.80)] if SINGLE else [(12.00, 12.90), (13.70, 14.24)], 3),   # SINGLE: one drawing, the flap on the whole L4 line    # v5b: Kyunki drawing, ab tak (the L4 close)
          "hero":       ("him", [(4.88, 6.40)], 3),                      # v5: -day Mum-my
          "sing-pop":   ("him", [(6.84, 7.80)], 3),                      # (not used in v5)
          "side":       ("him", [(6.40, 8.40)], 3),                      # v5b: the -my tail, Class 2 mein jo ba-
@@ -199,7 +253,7 @@ def mouth_box(m):
     if not ((real(m) or m == "two-offer") and (d / "box.json").exists() and all((d / f"mouth{k}.png").exists() for k in range(4))): return None
     return json.load(open(d / "box.json"))["box"]
 FLAPW = {k: (w, [(a + SHIFT, b + SHIFT) for a, b in wins], c) for k, (w, wins, c) in FLAPW.items()}   # v6/v7
-FLAPW["two-offer"] = ("khaana", [(4.97, 7.10)], 3)   # v7: Khaana kha lo, beta. (gated: mouth0 closed outside it)
+FLAPW["two-offer"] = ("khaana", [(round(KHAANA_AT + 0.17, 2), round(KHAANA_AT + 2.30, 2))], 3)   # (v7: 4.97 to 7.10)   # v7: Khaana kha lo, beta. (gated: mouth0 closed outside it)
 MOUTH_OK = {m: mouth_box(m) is not None for m in MOUTHSETS}
 ST = {w: json.load(open(HERE / f"states-{w}.json"))["states"] for w in ("him", "her", "khaana")}   # khaana: scripts/lipflap.py on the take
 ST0 = {"him": None, "her": None, "khaana": KHAANA_AT}   # the file 0.00 of each states array (None = LEAD)
@@ -210,7 +264,19 @@ def flap_states(m, t0, t1):
         t = t0 + k / 30; f = round((t - (ST0[who] if ST0[who] is not None else LEAD)) * 30)
         on = any(a - 1 / 30 <= t < b for a, b in wins) and 0 <= f < len(st)
         out.append(min(st[f], cap) if on else 0)
+    if V3B and who in ("him", "her"):   # V3B: the mouth opens only on the sung / spoken sound of the song take
+        if not SONG_DB: SONG_DB.extend(frame_db(ROOT / "media/voice/s9/approved/s9-audio.mp3"))
+        en = [SONG_DB[f] if 0 <= f < len(SONG_DB) else None for f in (round((t0 + k / 30 - LEAD) * 30) for k in range(len(out)))]
+        if __import__('os').environ.get('V3D') == '1':   # v3d: word-smooth
+            if not SONG_DB2: SONG_DB2.extend(frame_db2(ROOT / "media/voice/s9/approved/s9-audio.mp3"))
+            en2 = [SONG_DB2[f] if 0 <= f < len(SONG_DB2) else None for f in (round((t0 + k / 30 - LEAD) * 30) for k in range(len(out)))]
+            out, _w = gate_flap3(out, en2)
+        elif __import__('os').environ.get('GATE2') == '1':   # v3c: the stricter rule; blips logged for the report
+            out, rm = gate_flap2(out, en); BLIPS.extend((round(t0 + i / 30, 3), round(t0 + j / 30, 3)) for i, j in rm)
+        else: out = gate_flap(out, en)
     return out
+BLIPS = []
+SONG_DB = []; SONG_DB2 = []
 
 _H = {}
 def panel_h(a):
@@ -353,15 +419,16 @@ FOLEY = [  # (time, file, gain, extra, note)
     (21.52, f"{S7S}/bangle.wav", 1.6, "", "her bangles, the second tug, softer"),
 ]
 FOLEY = [  # v7: the set-up's sounds (the hall clock, soft, in the silence 0.80 to 11.10), then v5's from her ears on, + SHIFT
-    (3.60, f"{S9S}/spoon-clink.wav", 0.6, "", "pk: the spoon lifted off the steel plate, a soft tink"),
-    (14.74, "P1/media/sfx/swish-soft.mp3", 0.04, "0 0.15 2500", "his track pants as he drops"),
-    (14.76, f"{S9S}/knee.wav", 1.0, "", "his knee on the tile, on the cut to the kneel"),
-] + [(round(0.80 + k, 2), "P1/media/sfx/clock-tick.mp3", 0.02, f"{'0.495' if k % 2 == 0 else '0.995'} 0.205 1500", "the hall clock (S7's), soft") for k in range(11)] + [(round(t + SHIFT, 2), f, g, ex, n) for t, f, g, ex, n in FOLEY if t >= 14.0]
+    (6.10 if V3 else -1.0 if FILLER else 2.50 if PRE_CUT else 3.60, f"{S9S}/spoon-clink.wav", 0.6, "", "pk: the spoon lifted off the steel plate, a soft tink (0.50 / 0.60 into pk)"),
+    (round(3.64 + SHIFT, 2), "P1/media/sfx/swish-soft.mp3", 0.04, "0 0.15 2500", "his track pants as he drops"),
+    (round(3.66 + SHIFT, 2), f"{S9S}/knee.wav", 1.0, "", "his knee on the tile, on the cut to the kneel"),
+] + [(round(0.80 + k, 2), "P1/media/sfx/clock-tick.mp3", 0.02, f"{'0.495' if k % 2 == 0 else '0.995'} 0.205 1500", "the hall clock (S7's), soft") for k in range(11) if 0.80 + k < LEAD - 0.6] + [(round(t + SHIFT, 2), f, g, ex, n) for t, f, g, ex, n in FOLEY if t >= 14.0]
 def write_foley():
     L = ["# GENERATED by make_s9v7.py (edit FOLEY there). Part 2 S9 v7 foley: time file gain [src_start src_dur] [filter]",
          "# (scene time; P1 = part 1 project dir; filter: a number = low-pass Hz, hpN = high-pass, lpN = low-pass).",
          "# Sad mode to 2.20 (only the card), then small real sounds; the throat clear is the first comic sound (in the voice)."]
     for t, f, g, ex, note in FOLEY:
+        if t < 0: continue   # (FILLER: the pk spoon lift goes with its shot)
         L.append(f"# {note}"); L.append(f"{t:<6.2f} {f} {g} {ex}".rstrip())
     (HERE / "foley-v7.txt").write_text("\n".join(L) + "\n")
 
@@ -369,6 +436,7 @@ if __name__ == "__main__":
     if "--dur" in sys.argv: print(f"{DUR:.4f}")
     elif "--lead" in sys.argv: print(f"{LEAD:.2f}")
     elif "--khaana" in sys.argv: print(f"{KHAANA_AT:.2f}")
+    elif "--thought" in sys.argv: print(f"{THOUGHT_AT:.2f}" if THOUGHT_AT is not None else "-1")
     elif "--narr" in sys.argv: print(f"{NARR_AT:.2f}")
     elif "--crops" in sys.argv: print(json.dumps(CROP))
     elif "--standins" in sys.argv: print(json.dumps(ACTIVE_STANDINS))

@@ -14,7 +14,7 @@ S1_LAYERS = [("unraveling.mp3", 35.62, 15.37, -29.3, 1.5, 1.5), ("sad-trio.mp3",
 S2_DUR = float(re.search(r'DUR = "s2", ([0-9.]+)', open("video-p2/s2/make_s2.py").read()).group(1))   # v6 11.90 (see above)
 S3_DUR = float(subprocess.run(["python3", "video-p2/s3/make_s3.py", "--dur"], capture_output=True, text=True, check=True).stdout)
 S4_DUR, S5_DUR, S7V5_DUR = 23.30, 617 / 30, 1544 / 30
-S8_DUR = float(os.environ.get("S8_DUR", "6.00" if os.path.exists("video-p2/s8/make_s8v2.py") else "4.00"))   # S8 v2 (card section, 2026-10-08): 6.00
+S8_DUR = float(os.environ.get("S8_DUR") or (subprocess.run(["python3", "video-p2/s8/make_s8v2.py", "--dur"], capture_output=True, text=True, check=True).stdout if os.path.exists("video-p2/s8/make_s8v2.py") else "4.00"))   # live (2026-10-08, version four)   # S8 v2 (card section, 2026-10-08): 6.00
 def frames(d): return math.ceil(d * 30 - 1e-6) / 30          # hyperframes renders ceil(DUR * 30) frames (51.45 -> 1544)
 S7_MAKE = os.environ.get("S7_MAKE", next(f for f in ("video-p2/s7/make_s7v9.py", "video-p2/s7/make_s7v8.py", "video-p2/s7/make_s7v7.py", "video-p2/s7/make_s7v6.py") if os.path.exists(f)))   # the S7 version in the reel
 S7V6_DUR = frames(float(subprocess.run(["python3", S7_MAKE, "--dur"], capture_output=True, text=True).stdout or 47.95))   # (name kept: the CURRENT S7's length)
