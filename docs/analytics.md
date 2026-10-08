@@ -155,6 +155,7 @@ Added 2026-10-01.
 | 2026-10-03 | Reel four part 1 posted on Instagram about 3 pm IST (version B, 2:07, DeBr2TXNRA2); YouTube version A live since 2026-10-02 night |
 | 2026-10-03 | Version B had about 12 s average watch (Sourabh, app); he deleted it. Version C (spoon hook in front, 2:21) posted about 6:15 pm IST: DeCEQO_u4qh. Compare its average watch and 3 s hold with B's 12 s |
 | 2026-10-05 | Reading 3: reel four part 1 v C at 2.3M views, 30.5k shares, 5,314 follows; all 1,096 top-level comments read; learnings 8 to 10 |
+| 2026-10-08 | Reel four part 2 posted on Instagram 5:30 PM IST, normal post (DeO4Y9MNYS-, 2:11, final v3d); posted by Claude in Chrome on Sourabh's instruction |
 
 ## 2026-10-02: reel four part 1, hook question (to read on 2026-10-04)
 

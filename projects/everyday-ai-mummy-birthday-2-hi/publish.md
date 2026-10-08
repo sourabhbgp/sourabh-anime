@@ -1,5 +1,9 @@
 # Publish: Mummy ka birthday, part 2 (Hindi, reel four)
 
+**LIVE (normal post, not trial) 2026-10-08 5:30 PM IST: https://www.instagram.com/reel/DeO4Y9MNYS-/** (media id
+18659697697004066), posted by Claude in Chrome on Sourabh's instruction: `out/p2-final.mp4`, cover `cover/cover.png`,
+caption below, AI label ON, comments ON, auto-captions OFF.
+
 Posting is Sourabh's action. **FINAL (Sourabh, 2026-10-08 ~5 PM): `out/p2-final.mp4`** = `out/p2-v3d.mp4` (2:11.2; v3: his "Mummy... abhi bhi udaas hain" beat replaces "Khaana kha lo", "Perfect nahi chahiye" cut, spoon-to-song 2 s, word-smooth lip flap, no headphones transition, no hall walk). Superseded: `out/p2-version-two-b.mp4` (2:19.4, was the locked 6 PM file). Earlier: `out/p2-version-two.mp4` (2:19.2; a copy of
 `out/p2-version-five.mp4`). Cover: `cover/cover.png` = part 1's cover with a bigger "Part 2" pill (Sourabh, 2026-10-08). Plan: post as a TRIAL reel first (shown to
 non-followers); the Trial toggle sits below the caption in the phone app; on instagram.com check whether it appears,
