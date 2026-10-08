@@ -81,3 +81,8 @@ projects/**/*.webp
 !projects/**/media/runs/**
 projects/*/video-p2/**/render/
 projects/*/video-v9c/**/render/
+
+# blender lab: layers, sources and renders stay local
+lab/*/layers/
+lab/*/src/
+lab/*/out/
