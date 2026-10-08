@@ -82,7 +82,10 @@ Open: his thought-face shot at about 1:41 uses the wide-eyed `p2s9-panic-near` (
 **Instagram API is set up** (app sourabh-anime-publisher, Page token in `.env.instagram`, never expires; data access to
 2027-01-06): `scripts/ig_publish.py` (check, dry-run post, --post, trial), `scripts/ig_insights.py`, skill
 `insta-upload`. Setup log: `docs/research/instagram-api-setup.md`. YouTube paused (Instagram only).
-After he posts: record the link in publish.md and docs/analytics.md, read insights after 24 to 48 h.
+Next session (Sourabh): (1) read part 2 insights after 24 to 48 h (`scripts/ig_insights.py reel https://www.instagram.com/reel/DeO4Y9MNYS-/ --write`);
+(2) turn the learnings into ROLE SKILLS (director, actor/animator, designer, artist, editor, sound) and keep improving
+them; source: `projects/everyday-ai-mummy-birthday-2-hi/LEARNINGS.md` (session nineteen block) plus part 1's LEARNINGS.md.
+Branch reel/04-mummy-birthday merged into main 2026-10-08.
 
 ## 2026-10-08 ~2 AM: END OF SESSION EIGHTEEN. START HERE.
 
