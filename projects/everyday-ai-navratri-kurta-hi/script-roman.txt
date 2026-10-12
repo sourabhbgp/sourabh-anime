@@ -1,9 +1,11 @@
-# Reel five "Agle saal bhi chalega" (Navratri kurta). Script v3.1 (romanized, English gloss), 2026-10-12.
+# Reel five "Agle saal bhi chalega" (Navratri kurta). Script v4 (romanized, English gloss), 2026-10-12.
+# v4 (Sourabh after hearing v3.1 audio): Beta is 19, modern Hinglish; numbers spoken in English (thirty-eight,
+#   forty-two, nineteen), never Hindi number words. Beta tries to fold the cuff himself and fails before the chai.
 # v3.1: v3 plus the fixes 2 of 3 v3 reviews agreed on (hook "XL?!" only; short ChatGPT line; silent typing at the
 #   mela; "Kurta meri chai pee gaya"). v3 reviews: director 6.8, Codex 7.2, panel 8/7.5/8, all three would share.
 # v3 = v2 plus only the fixes two or more v2 reviews agreed on (director 7.0, Codex 7.0, panel 8/7/8, all three
 #   would share), and ChatGPT's lines made true to the real runs (media/runs/2026-10-12-kurta-size.md).
-# Cast (speaker keys, all in brand/voice/cast.json): MUMMY, BETA (about 29), CHATGPT (reply voice), NARRATOR (closing
+# Cast (speaker keys, all in brand/voice/cast.json): MUMMY, BETA (19, modern Hinglish), CHATGPT (reply voice), NARRATOR (closing
 #   ask only). Cutaway: little Beta (about 7), silent, one panel. No Papa, no Neha.
 # Register: Mummy says "tum" and "beta"; Beta says "aap" with casual verbs. Fixed through the reel.
 # AI use: plain ChatGPT chat, kurta size from the chest measurement. Real runs, two new chats, typed prompts:
@@ -42,7 +44,7 @@
 [BETA, playful, normal] Is baar kurta pehenna hai, Mummy, usmein rehna nahi. Isse poochh lo. (This time I want to wear a kurta, Mummy, not live in one. Ask this.)
 # SEE: Mummy takes the phone and types with one finger, reading aloud as she types. Screen: "Chhati 38 inch. Kurta
 #   kaunsa size?"
-[MUMMY, plain, normal] Chhati adtees inch. Kurta kaunsa size? (Chest thirty-eight inches. Which kurta size?)
+[MUMMY, plain, normal] Chhati thirty-eight inch. Kurta kaunsa size? (Chest thirty-eight inches. Which kurta size?)
 # SEE: the reply builds in big type: "M". Then ONE line under it: "Brand ka size chart dekho".
 [CHATGPT, warm, normal] Aam taur pe M. Brand ka size chart bhi dekh lijiye. (Usually M. Do check the brand's size chart too.)
 [MUMMY, playful, fast] Haan haan, samajh gayi. (Yes, yes, got it.)
@@ -60,11 +62,13 @@
 #   cuff, grinning gap-toothed. Pop. Hard cut back.
 # HOLD 1.8
 # SEE: Beta pats his OWN stomach, deadpan, joking at himself. Mummy keeps her eyes on his face, never on his body.
-[BETA, deadpan, normal] Mummy, main untees saal ka hoon. Ab sirf chaudai mein badhta hoon. (Mummy, I'm twenty-nine. These days I only grow sideways.)
+[BETA, deadpan, normal] Mummy, main nineteen ka hoon. Height ruk gayi hai. Ab sirf width mein badh raha hoon. (Mummy, I'm nineteen. My height has stopped. Now I only grow in width.)
 [MUMMY, happy, normal] Toh? Badh toh rahe ho. (So? You ARE growing.)
 # HOLD 0.6
 # SEE: she beams, case closed, and reaches for his cuff to fold it. He pulls his arm back, chin up, proud.
-[BETA, sarcastic, normal] Rehne do, Mummy. Aise hi theek hai. (Leave it, Mummy. It's fine like this.)
+[BETA, sarcastic, normal] Rehne do, Mummy. Main manage kar lunga. (Leave it, Mummy. I'll manage.)
+# SEE: he tries to fold the cuff himself with the other sleeve-covered hand; it unrolls straight back. He pretends
+#   that was fine. About 1.5 s, silent.
 # HOLD 0.4
 
 # ===== S4. THE TURN: present day only (silent, no stickers, no pops) =====
@@ -91,8 +95,8 @@
 # SEE: she turns the phone to him, beaming, her thumb pressed over just the "42": the big "XL" shows.
 # HOLD 0.6
 # SEE: Beta squints, lifts her thumb off the screen with one finger, reads the "42".
-[BETA, surprised, fast] Bayalis?! Mummy, adtees hai! (Forty-two?! Mummy, it's thirty-eight!)
-[MUMMY, sweet, normal] Aaj adtees hai. (Today it's thirty-eight.)
+[BETA, surprised, fast] Forty-two?! Mummy, thirty-eight hai! (Forty-two?! Mummy, it's thirty-eight!)
+[MUMMY, sweet, normal] Aaj thirty-eight hai. (Today it's thirty-eight.)
 # HOLD 1.0
 # SEE: he stares at her; she pockets the phone, all innocence. He bursts out laughing. The crowd thickens near the
 #   Ravan; before she reaches for him, he holds out his free hand to her. She takes it. They walk into the lights,

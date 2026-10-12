@@ -21,9 +21,12 @@ words, and retired rules: `EVIDENCE.md` (read on demand).
    script, romanized, in files. When Sourabh gave a plot, all three write HIS plot; they differ in how.
 4. **Score with `RUBRIC.md`:** gates, ten criteria, two blind critics (director and viewer lens) and a three-person
    audience panel. Sourabh sees it when it clears the bar defined there (two rounds max). A critic never scores its own fix.
-5. **Merge** the best beats yourself; check every rule below; show Sourabh the romanized script with one honest note
-   on what is still weak.
-6. Critics judge clarity and logic well, feel badly (scores never predicted results). His notes outrank any score.
+5. **Merge** the best beats yourself; check every rule below; show Sourabh the romanized script as a director's read
+   (`SCENES.md`: per scene the place, who is in frame, sound and music, each line with its action, and what every pause
+   and sticker is for; he cannot judge lines without the scene), with one honest note on what is still weak.
+6. He may ask to hear the complete audio (every scene, never a sample) before approving the text (reel five,
+   2026-10-12): then record the full take from the merged script and the listening page is what he approves.
+7. Critics judge clarity and logic well, feel badly (scores never predicted results). His notes outrank any score.
 
 ## Story
 
@@ -44,6 +47,9 @@ words, and retired rules: `EVIDENCE.md` (read on demand).
 
 - A character beat with conflict at second 0, a face in frame 1, a physical sound (clang, crash), real silence, no
   music; the narrator only after. No narrator or object opening, no recap, no "pichhle part mein".
+- **Vary the hook device; explore new ones.** Parts 1 and 2 both opened on a later moment, then rewound ("Ek ghanta
+  pehle"); for reel five he wanted something different (2026-10-12). Not a ban: offer new devices first, and the
+  used one may sit in the list as one option. Name each hook's device in the script header.
 - Sourabh sees the hook alone before the rest is joined.
 
 ## The AI moment
@@ -59,7 +65,8 @@ words, and retired rules: `EVIDENCE.md` (read on demand).
 - Plain spoken Hindi, written from scratch, never translated. "Tum", never "tu"; "AC chalao" not "chala". Keep a
   character's register (tum/aap) fixed through the reel.
 - Lines sound like people talking, never clipped to fit a count: if it runs long, cut a whole beat.
-- Numbers as Hindi words in the voice script, digits on screen. English words people really say stay Latin (AC,
+- Numbers are spoken in ENGLISH (thirty-eight, nineteen; Sourabh 2026-10-12: nobody says adtees or untees), digits
+  on screen. Beta is a modern 19 to 20 year old: natural Hinglish ("height ruk gayi hai", "manage kar lunga"). English words people really say stay Latin (AC,
   bill, ChatGPT). A word the voice mispronounces gets a clearer word.
 - Hindi goes in files written by agents, never printed in the terminal; Sourabh sees romanized text.
 - No em-dashes or en-dashes. No real names (Neha is approved), numbers, addresses, money or health data.

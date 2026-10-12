@@ -43,7 +43,8 @@ be there.** A premise is not an idea until it has all three. Raw evidence and hi
    If you cannot, it is one joke: 45 to 60 s at most, or find the story.
 3. **Feeling.** What does the viewer feel at the end? Warmth or a sting beats a pure gag for follows.
 4. **AI with a reason.** A character in trouble uses a real feature because it solves THEIR problem. AI does the
-   practical part, never the love or the apology. Not a USE we already showed (what the AI did for the story; a tool
+   practical part, never the love or the apology. If AI does not fit naturally, skip it: a forced AI scene is worse
+   than none (Sourabh, 2026-10-12). A short AI line that is itself a joke is the cheapest fit. Not a USE we already showed (what the AI did for the story; a tool
    like photo upload may repeat for a new use). Used so far: fridge photo to dinner, AC 16 vs 24 fact, Ask Maps route
    with a sweet shop, live camera help making a card.
 5. **New.** No plot, joke or AI use from an earlier reel; not a copied analytics pattern. Search whether the joke is
