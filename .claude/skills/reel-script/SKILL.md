@@ -87,7 +87,8 @@ words, and retired rules: `EVIDENCE.md` (read on demand).
 
 ## Length and pace
 
-- Length follows the story (watch time rose with every longer reel). Dialogue at about 2 words per second; angry
+- **Never stretch** (Sourabh, 2026-10-12: "if it is 30 seconds also, that's fine"). Every beat is a laugh or a
+  story turn; cut the rest. Length follows the story both ways (watch time rose with longer reels when the story earned it). Dialogue at about 2 words per second; angry
   lines fast, calm ones only slightly slower. Pause after a punchline (0.6 to 1.2 s), never before. Cut process
   beats (walking, searching, setup) first; keep emotional holds. Reel four part 1 is the pace benchmark.
 
