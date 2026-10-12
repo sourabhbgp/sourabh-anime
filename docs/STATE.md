@@ -72,6 +72,14 @@ skills, `reel-idea` and `reel-script` (2026-10-12).
 4. The YouTube publish flow needs work; he will explain what to change.
 
 
+## 2026-10-12: reel five (Navratri kurta) in progress, branch reel/05-navratri
+
+- Script v6.5 "Bechara" (SCENES.md), audio media/voice/listen-v6.html (58.6 s). S1 video built (draft 6).
+- OPEN, Sourabh's call: the narrator CTA line is not settled. He wants a CTA analysis first (an independent agent,
+  our numbers: where viewers drop, what got shares and comments), then a CTA skill. Do this before the reel is final.
+- Skills built this session: reel-idea, reel-script (+RUBRIC), reel-sound router + sound-ambience, sound-sfx-comedy,
+  sound-mix (from YouTube caption research, docs/research/sound-learning/).
+
 ## 2026-10-08 ~5 PM: END OF SESSION NINETEEN. START HERE.
 
 **Part 2 FINAL = `projects/everyday-ai-mummy-birthday-2-hi/out/p2-final.mp4`** (= out/p2-v3d.mp4, 2:11.2, HQ). Cover
