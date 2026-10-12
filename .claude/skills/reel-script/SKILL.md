@@ -37,6 +37,10 @@ words, and retired rules: `EVIDENCE.md` (read on demand).
 - **Every twist needs a planted reason** shown earlier (reel two's bill showed "16 C, raat bhar" first).
 - **Logic of the house:** guilt, panic and actions must make sense in a real home (asking for chai is not a crime;
   no cooking noise when she sleeps). Comfortable middle-class family: no poverty props.
+- **Why would a real person do this, here, now?** Check every action and prop against real life and culture (reel
+  five: a Ravan poster in a shop is wrong, he is the villain; snapping off a price tag before buying makes no sense).
+- **Every scene is a full place:** what is around them, who else is there, and its layered sound (traffic, crowd,
+  festival music far off). Write it in the director's read.
 - **Never replay what viewers already saw** (a scold, a voice note, a recap). **A joke prop stays a joke.**
 - **Mummy:** calls the son "Beta"; never adds to his guilt; hides her own hurt from him; cares at once even when hurt.
   Jokes aim at the situation or the son, never mock her.

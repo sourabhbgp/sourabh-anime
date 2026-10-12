@@ -1,31 +1,41 @@
-# Reel five, director's read v5.1 "Twelve saal baad bhi" (Sourabh's shop structure), 2026-10-12
+# Reel five, director's read v5.2 "Twelve saal baad bhi" (Sourabh's shop structure), 2026-10-12
 
-Hook device: **tilt-up reveal** (camera rises from his feet to his face), started on a sound; story runs straight
+Hook device: **tilt-up reveal** as he steps out of the trial room (camera rises from his feet to his face), started on
+the curtain sound; story runs straight
 forward, no time jumps. Length: about 50 s. Light reel: comic stickers and pops allowed. Numbers spoken in English.
 Cast: MUMMY, BETA (19), OTHER MOM (new voice, about 35), LITTLE BOY (about 7, silent), CHATGPT (screen only, no voice),
 NARRATOR (closing ask only). "Sticker" = small Hinglish text that pops on with a tiny "pop" sound.
+v5.2 (Sourabh): no Ravan poster (he is the villain; nobody displays him), no tag-snapping (nobody removes a tag
+before buying): the hook is the trial-room curtain, and the shop is a full festival-rush scene with layered sound.
 v5.1 = v5 plus the fixes the panel and both critics agreed on (reviews: panel 8/7/8, director 6.3, Codex 5.7).
 
 ---
 
-## S1. The reveal (0:00 to 0:07): a readymade clothes shop, evening
+## S1. The reveal (0:00 to 0:07): a readymade clothes shop, evening rush during Navratri
 
-**Place:** a busy middle-class readymade shop. Shelves of folded kurtas, two tall mirrors side by side, marigold
-garlands on the counter, a big **"Dussehra Sale"** banner, a small Ravan poster in the window. Warm tube lights.
-**Sound:** NO music yet. Shop sound: a bhajan from a small speaker, plastic packets rustling, a shopkeeper far off
-calling "Dussehra offer, Dussehra offer!" (crowd sound, not a cast voice).
+**Place:** a busy middle-class readymade shop on a market road, evening rush, two days before Dussehra. The front is
+open to the street: through it we see scooters, a cycle rickshaw, festive lights strung across the road, and a Durga
+pandal's lit gate in the distance. Inside: shelves of kurtas in plastic packets, a shop boy on a stool pulling packets
+down, three or four other customers (a mother bargaining, a girl holding a dupatta to the light), marigold torans on
+the door, a "Navratri Dussehra Sale" banner, and on the wall behind the counter a small framed photo of Durga Maa with
+a garland and an incense stick burning. A trial room with a curtain; two tall mirrors side by side next to it.
+**Sound (busy, layered, never one looped hum):** street traffic through the open front (scooter horns, an engine
+revving, a rickshaw bell), crowd chatter and a bargaining voice ("Bhaiya, thoda kam karo"), plastic packets rustling,
+the shop boy calling "Ye wala dekho, didi!", a garba song drifting from the pandal far away, a dhol now and then.
+NO music track yet (the festival sound is the music).
 
-1. **SNAP** at 0 s: Mummy snaps the price-tag thread with her teeth. The camera rises fast (about 1.5 s) from his
-   sports shoes, up a mustard kurta hem below his knees, sleeves hanging past his fingers, to **his face**: deadpan,
-   suffering, in the mirror. Mummy beside him, holding the tag ("XL" readable), delighted.
+1. **SRRRK** at 0 s: the trial-room curtain rings slide open. Beta steps out to show her. The camera rises fast
+   (about 1.5 s) from his sports shoes, up a mustard kurta hem below his knees, sleeves hanging past his fingers, to
+   **his face**: deadpan, suffering. Mummy, waiting outside the trial room with two more packets in her arms, lights up.
    Sticker in the corner: **"Dussehra shopping"**.
    **MUMMY:** Perfect, beta! Dussehra pe yahi pehenna.
 2. **BETA:** Kya yaar Mummy, main bada ho gaya hoon. Ab toh sahi size dila do.
-   *Pause 0.4 s.*
+   *Pause 0.4 s. A scooter horn outside fills it.*
 
 ## S2. Her logic (0:07 to 0:18)
 
-**Sound:** a light playful music track starts softly under the voices; shop sound continues.
+**Sound:** a light playful music track starts softly under the voices; the street and shop sound stays under it,
+a little lower (traffic, chatter, packets), so the festival never disappears.
 
 3. **MUMMY** (warm, matter-of-fact): Bada kahan hua hai? Abhi toh badh rahe ho.
 4. Beta pats his own stomach, deadpan (he jokes about himself; Mummy never looks at his body).
@@ -45,7 +55,7 @@ calling "Dussehra offer, Dussehra offer!" (crowd sound, not a cast voice).
 
 ## S4. The other mirror (0:26 to 0:36): he sees himself
 
-**Sound:** the playful music stays, just a little lower (no sudden emotional turn).
+**Sound:** the playful music stays, a little lower (no sudden emotional turn); shop chatter and a far-off dhol under it.
 
 8. At the mirror right beside them, the **OTHER MOM** holds a big kurta against a little boy (about 7) who is already
    wearing one: hem down to his shins, sleeves swallowing his hands.
@@ -64,7 +74,8 @@ calling "Dussehra offer, Dussehra offer!" (crowd sound, not a cast voice).
     **BETA:** Bhai... twelve saal baad bhi yahi sunoge.
     *Pause 0.6 s.*
 13. The boy grins. Beta holds up a sleeve-covered hand; the boy high-fives it with his own sleeve. Muffled "thup". The
-    two moms burst out laughing; the warm music lifts here, on the high-five.
+    two moms burst out laughing; the warm music lifts here, on the high-five. Behind them the shop rush goes on: the
+    shop boy calls out, a scooter honks outside, the garba song swells for a moment from the pandal.
 
 ## S6. Narrator close (0:45 to 0:51)
 
@@ -80,4 +91,4 @@ calling "Dussehra offer, Dussehra offer!" (crowd sound, not a cast voice).
 new characters (other mom, little boy drawn as a small Beta; one face sheet first). The tilt-up is a fast camera move
 over one tall still (no part of the picture warps).
 **Open (Sourabh):** both critics wanted his face in frame 1 instead of the shoes; the tilt-up is kept because it is
-Sourabh's idea, made fast and started on the SNAP.
+Sourabh's idea, made fast and started on the curtain sound.
