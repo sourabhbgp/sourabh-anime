@@ -1,12 +1,59 @@
 {
  "id": "s1-reveal",
- "duration": 11.176,
+ "duration": 12.988,
  "beats": [
   {
-   "id": "01-ekdum-fit",
-   "speaker": "MUMMY",
+   "id": "00-call",
    "start": 0.0,
+   "duration": 2.727,
+   "speaker": "MUMMY",
+   "scene": "S1",
+   "hold_after": 0.0,
+   "file": "v6/final/00-call.wav",
+   "new": true,
+   "gain_db": 3.7,
+   "words": [
+    {
+     "w": "सौरभ,",
+     "s": 0.329,
+     "e": 0.508,
+     "seg": 0
+    },
+    {
+     "w": "हो",
+     "s": 0.866,
+     "e": 1.161,
+     "seg": 0
+    },
+    {
+     "w": "गया?",
+     "s": 1.161,
+     "e": 1.434,
+     "seg": 0
+    },
+    {
+     "w": "बाहर",
+     "s": 1.624,
+     "e": 2.066,
+     "seg": 0
+    },
+    {
+     "w": "निकलो!",
+     "s": 2.066,
+     "e": 2.424,
+     "seg": 0
+    }
+   ]
+  },
+  {
+   "id": "01-ekdum-fit",
+   "start": 2.727,
    "duration": 5.613,
+   "speaker": "MUMMY",
+   "scene": "S1",
+   "hold_after": 0.0,
+   "file": "beats/01-ekdum-fit.wav",
+   "new": false,
    "words": [
     {
      "w": "एकदम",
@@ -46,55 +93,80 @@
    ]
   },
   {
-   "id": "02-kisko",
+   "id": "02-papa-dono",
+   "start": 8.34,
+   "duration": 4.248,
    "speaker": "BETA",
-   "start": 5.613,
-   "duration": 3.763,
+   "scene": "S1",
+   "hold_after": 0.4,
+   "file": "v6/final/02-papa-dono.wav",
+   "new": true,
+   "gain_db": 0.2,
    "words": [
     {
-     "w": "Fit",
-     "s": 5.691,
-     "e": 5.859
+     "w": "हाँ",
+     "s": 0.0,
+     "e": 0.152,
+     "seg": 0
+    },
+    {
+     "w": "मम्मी,",
+     "s": 0.526,
+     "e": 1.053,
+     "seg": 0
+    },
+    {
+     "w": "अब",
+     "s": 1.537,
+     "e": 1.747,
+     "seg": 0
     },
     {
      "w": "तो",
-     "s": 6.196,
-     "e": 6.386
+     "s": 1.747,
+     "e": 1.916,
+     "seg": 0
     },
     {
-     "w": "है,",
-     "s": 6.386,
-     "e": 6.596
+     "w": "मैं",
+     "s": 1.916,
+     "e": 2.211,
+     "seg": 0
     },
     {
-     "w": "मम्मी।",
-     "s": 6.596,
-     "e": 7.038
+     "w": "और",
+     "s": 2.211,
+     "e": 2.358,
+     "seg": 0
     },
     {
-     "w": "बस",
-     "s": 7.321,
-     "e": 7.679
+     "w": "पापा",
+     "s": 2.358,
+     "e": 2.8,
+     "seg": 0
     },
     {
-     "w": "पता",
-     "s": 7.679,
-     "e": 8.079
+     "w": "दोनों",
+     "s": 2.8,
+     "e": 3.326,
+     "seg": 0
     },
     {
-     "w": "नहीं",
-     "s": 8.079,
-     "e": 8.311
+     "w": "यही",
+     "s": 3.326,
+     "e": 3.537,
+     "seg": 0
     },
     {
-     "w": "किसको।",
-     "s": 8.311,
-     "e": 8.732
+     "w": "पहनेंगे।",
+     "s": 3.537,
+     "e": 4.168,
+     "seg": 0
     }
    ]
   }
  ],
  "audio": "assets/audio/mix.wav",
- "opener": 1.8,
- "note": "beats times are relative to the voice; add opener (1.8 s) for scene time"
+ "opener": 2.727,
+ "note": "v6.5: beat start = scene time; word times relative to their beat"
 }

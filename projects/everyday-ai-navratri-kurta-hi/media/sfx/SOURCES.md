@@ -33,3 +33,26 @@ Helper functions (pink noise, smooth random drift, band filters, BS.1770 loudnes
   at 2.2 s; the raw public-domain street recordings fit an open shop front better.
 - Commons dhol recordings (DHOL BEAT.wav CC BY 3.0, Dhol Thap Punjab Folk CC BY-SA 4.0), the Indic hackathon chatter
   and the Cebu market (CC BY-SA 4.0): not CC0 or public domain.
+
+## Draft 5 (2026-10-12): real recordings replace the synthesized curtain and garba (Sourabh heard clicking at 0:02 to 0:03)
+
+Built by `make/s1_opener_mix.py` into `video/assets/audio/mix.wav` (opener + shop bed `s1-shop-bed-v4.wav` + voice).
+Freesound files are the site's HQ previews (CC0 sounds), fetched with a generic User-Agent, in `src/freesound/`.
+Each checked with the AST classifier (`make/ast_check.py`, MIT/ast-finetuned-audioset-10-10-0.4593); AudioSet has no
+"curtain" class, so the curtain is judged on its metal-sliding labels.
+
+| File | Page | Author | Licence | Used for | AST top labels (segment) |
+|---|---|---|---|---|---|
+| fs-344363_6128004.mp3 | https://freesound.org/people/amholma/sounds/344363/ | amholma ("Shower Curtain Slide") | CC0 | the trial-room curtain SRRRK on the cut: one pull, file 0.58 to 1.75 s, 4th-order top cut at 5 kHz, small room | Mechanisms 0.19, Gears 0.06, Ratchet/pawl 0.05, Creak 0.04 (0.3 to 2.4 s) |
+| fs-172446_166333.mp3 | https://freesound.org/people/makbulchowdhury/sounds/172446/ | makbulchowdhury ("Dhol outside") | CC0 | the pandal dhol in the opener: file 4.0 s on, mono, top cut 4 kHz, open-air room, panned left | Music 0.76, Drum 0.64, Percussion 0.48, Bass drum 0.22 (4 to 8 s) |
+
+Fetched and rejected (all CC0): curtain candidates 202014, 272436, 345102, 106132, 521218 (labels camera, coin, cash
+register, shuffling cards), 466304 (one continuous noise, "Sliding door / Train"), 168006 (weak labels); dhol 418780
+(wood-block and tubular-bell labels), 712286 (dhol-tasha, sharp tasha). Dandiya: no clean CC0 rhythm found (331476 is
+one stick hit), so the dandiya clicks are dropped. Commons dhol files are CC BY-SA (not used).
+
+Removed: the synthesized `curtain()` (impulse ring clicks; a sample-step scan found a click at 2.05 s in draft 4) and
+`garba()` (dandiya/manjira click bursts). Kept synthesized: the cloth whoosh (filtered pink noise, smooth envelope,
+now a 60 ms tail fade) and the scooter engine (opener only, 0 to 1.5 s). Click scan (`make/click_scan.py`, first 4 s):
+draft 4 had 1 event over 8x local step (2.05 s); draft 5 has 0 (the softest flags at 5x are the real ring scrape at
+2.0 to 2.3 s and the rickshaw bell at 0.5 s).

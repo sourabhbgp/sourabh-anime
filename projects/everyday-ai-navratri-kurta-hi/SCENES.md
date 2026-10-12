@@ -15,7 +15,7 @@ No music in S1; a light playful track from S2, ducked under every line.
 
 ---
 
-## S1. Festival street, then the reveal (0:00 to 0:11), APPROVED (Beta's line changed 2026-10-12: the Papa joke moved here)
+## S1. Festival street, then the reveal (0:00 to 0:13), FINAL 2026-10-12 (out/s1-final.mp4 = draft 7) (Beta's line changed 2026-10-12: the Papa joke moved here)
 
 0. Festival street opener (1.8 s): the camera glides from the lit Durga pandal across the market road (string lights,
    marigold, garba girls with dandiya sticks, a scooter, a rickshaw, balloons) to our shop's open front and pushes in
