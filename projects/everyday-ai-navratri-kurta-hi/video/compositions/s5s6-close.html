@@ -1,0 +1,64 @@
+<template id="s5s6-close-template">
+<div id="s5s6-close-root" data-composition-id="s5s6-close" data-width="1080" data-height="1920">
+<style>
+  @font-face { font-family: 'Baloo 2'; font-weight: 800; font-style: normal; src: url('assets/fonts/baloo2-latin-800.woff2') format('woff2'); }
+  [id="s5s6-close-root"] { position: absolute; inset: 0; overflow: hidden; background: #2a160c; }
+  #s5s6-close-root .shot { position: absolute; inset: 0; overflow: hidden; }
+  #s5s6-close-root .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  #s5s6-close-root .cam img { position: absolute; display: block; }
+  #s5s6-close-root .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,8,2,.55) 0%, rgba(20,8,2,.35) 45%, rgba(20,8,2,.6) 100%); opacity: 0; }
+  #s5s6-close-root .card { position: absolute; left: 140px; top: 300px; width: 800px; text-align: center; font-family: 'Baloo 2', sans-serif; font-weight: 800; opacity: 0; }
+  #s5s6-close-root .pill { display: inline-block; padding: 18px 64px 8px; border-radius: 999px; background: #F2B33D; color: #2A1608;
+    font-size: 132px; line-height: 1.05; border: 7px solid #2A1608; box-shadow: 0 12px 0 rgba(42,22,8,.85); white-space: nowrap; }
+</style>
+
+<!-- S5 + S6, reel 51.802 to 58.581 (scene clock = reel minus 51.802).
+     shot 13 laugh.jpg = r4-p4-hd: the shared chuckle (no words: no lip flap, the faces are drawn laughing)   0.000 to 0.848
+     shot 14 shop.jpg  = m2-ending-c-4x at 3072x2048, shown 2880x1920 at scale 1: ONE moving shot, a pull-back
+       (1.10 to 1.00) gliding right from Beta and Mummy past the other mother and the boy to the two other mothers
+       holding too-big kurtas on their kids. Beta and Mummy leave frame left on purpose ("every mother").
+       Cut at 0.848 = the narrator's first word (52.65 in the voice envelope; his JSON word times are unreliable).
+     End card: "Follow karo" from 4.75 (just before "aur follow karo", reel 56.55) to the end. Narrator line is PARKED:
+     the recorded v6 take is a placeholder. -->
+<div class="shot" id="s5s6-close-laugh">
+  <div class="cam" id="s5s6-close-cam-laugh">
+    <img src="assets/img/s5s6/laugh.jpg" style="left:-1.69px;top:0;width:1083.4px;height:1920px" alt="" />
+  </div>
+</div>
+<div class="shot" id="s5s6-close-shop">
+  <div class="cam" id="s5s6-close-cam-shop">
+    <img src="assets/img/s5s6/shop.jpg" style="left:0;top:0;width:2880px;height:1920px" alt="" />
+  </div>
+  <div class="shade" id="s5s6-close-shade"></div>
+  <div class="card" id="s5s6-close-card"><span class="pill">Follow karo</span></div>
+</div>
+
+<script>
+(function () {
+  const q = (id) => document.querySelector('[id="s5s6-close-' + id + '"]');
+  const tl = gsap.timeline({ paused: true });
+  const T_SHOP = 0.848, T_CARD = 4.75, END = 6.779;
+  const LAUGH = q("laugh"), SHOP = q("shop"), camL = q("cam-laugh"), camS = q("cam-shop");
+  gsap.set(LAUGH, { opacity: 1 }); gsap.set(SHOP, { opacity: 0 });
+  gsap.set(q("shade"), { opacity: 0 }); gsap.set(q("card"), { opacity: 0, y: 40, scale: 0.9 });
+
+  // shot 13: the chuckle, a gentle push between the two laughing faces (ends 1.04x)
+  tl.fromTo(camL, { transformOrigin: "420px 700px", scale: 1.0 }, { scale: 1.04, duration: T_SHOP, ease: "none" }, 0);
+
+  // shot 14: the pull-back and glide over the whole shop. Window centre goes from image x 553 / y 889 at 1.10x
+  // (Beta + Mummy, people about half the frame) to x 1976 / y 960 at 1.00x (the other mothers with their kids).
+  tl.set(LAUGH, { opacity: 0 }, T_SHOP); tl.set(SHOP, { opacity: 1 }, T_SHOP);
+  gsap.set(camS, { transformOrigin: "0 0", x: -68, y: -18, scale: 1.10 });                       /* moving-shot */
+  tl.fromTo(camS, { x: -68, y: -18, scale: 1.10 }, { x: -1436, y: 0, scale: 1.0, duration: END - T_SHOP - 0.1, ease: "sine.inOut" }, T_SHOP);   /* moving-shot */
+
+  // end card: the frame darkens a little, "Follow karo" pops in (light mode), then holds and drifts
+  tl.fromTo(q("shade"), { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.out" }, T_CARD - 0.1);
+  tl.fromTo(q("card"), { opacity: 0, y: 40, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(1.4)" }, T_CARD);   /* framing-ok */
+  tl.to(q("card"), { scale: 1.03, duration: END - T_CARD - 0.5, ease: "sine.inOut" }, T_CARD + 0.45);   /* framing-ok */
+
+  window.__timelines = window.__timelines || {};
+  window.__timelines["s5s6-close"] = tl;
+})();
+</script>
+</div>
+</template>

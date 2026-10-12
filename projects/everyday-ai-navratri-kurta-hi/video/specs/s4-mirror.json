@@ -1,0 +1,222 @@
+{
+ "id": "s4-mirror",
+ "duration": 14.18,
+ "reel_start": 37.622,
+ "note": "hand-written from timing-v6.json (start = reel time minus reel_start; word times stay relative to each beat). Narrator word times are unreliable: cut from the wav envelope.",
+ "beats": [
+  {
+   "id": "12-boy",
+   "start": 0.0,
+   "duration": 2.896,
+   "speaker": "BOY",
+   "scene": "S4",
+   "hold_after": 0.0,
+   "file": "v6/final/12-boy.wav",
+   "new": true,
+   "gain_db": -2.4,
+   "words": [
+    {
+     "w": "मम्मीईई,",
+     "s": 0.166,
+     "e": 0.419,
+     "seg": 0
+    },
+    {
+     "w": "ये",
+     "s": 0.926,
+     "e": 1.684,
+     "seg": 0
+    },
+    {
+     "w": "बड़ा",
+     "s": 1.684,
+     "e": 2.253,
+     "seg": 0
+    },
+    {
+     "w": "है!",
+     "s": 2.253,
+     "e": 2.674,
+     "seg": 0
+    }
+   ]
+  },
+  {
+   "id": "13-othermom",
+   "start": 2.896,
+   "duration": 3.929,
+   "speaker": "OTHERMOM",
+   "scene": "S4",
+   "hold_after": 0.0,
+   "file": "v6/final/13-othermom.wav",
+   "new": true,
+   "gain_db": -3.2,
+   "words": [
+    {
+     "w": "अभी",
+     "s": 0.0,
+     "e": 0.433,
+     "seg": 0
+    },
+    {
+     "w": "बड़ा",
+     "s": 0.433,
+     "e": 0.917,
+     "seg": 0
+    },
+    {
+     "w": "लग",
+     "s": 0.917,
+     "e": 1.148,
+     "seg": 0
+    },
+    {
+     "w": "रहा",
+     "s": 1.148,
+     "e": 1.443,
+     "seg": 0
+    },
+    {
+     "w": "है।",
+     "s": 1.443,
+     "e": 1.612,
+     "seg": 0
+    },
+    {
+     "w": "दिवाली",
+     "s": 1.858,
+     "e": 2.574,
+     "seg": 0
+    },
+    {
+     "w": "तक",
+     "s": 2.574,
+     "e": 2.805,
+     "seg": 0
+    },
+    {
+     "w": "fit",
+     "s": 2.889,
+     "e": 2.974,
+     "seg": 0
+    },
+    {
+     "w": "हो",
+     "s": 3.142,
+     "e": 3.332,
+     "seg": 0
+    },
+    {
+     "w": "जाएगा!",
+     "s": 3.332,
+     "e": 3.774,
+     "seg": 0
+    }
+   ]
+  },
+  {
+   "id": "14-haye",
+   "start": 6.825,
+   "duration": 3.571,
+   "speaker": "MUMMY",
+   "scene": "S4",
+   "hold_after": 1.0,
+   "file": "v6/final/14-haye.wav",
+   "new": true,
+   "gain_db": 7.1,
+   "words": [
+    {
+     "w": "हाय...",
+     "s": 0.123,
+     "e": 0.414,
+     "seg": 0
+    },
+    {
+     "w": "बेचारे",
+     "s": 0.996,
+     "e": 1.735,
+     "seg": 0
+    },
+    {
+     "w": "के",
+     "s": 1.735,
+     "e": 1.909,
+     "seg": 0
+    },
+    {
+     "w": "तो",
+     "s": 1.909,
+     "e": 2.061,
+     "seg": 0
+    },
+    {
+     "w": "हाथ",
+     "s": 2.061,
+     "e": 2.561,
+     "seg": 0
+    },
+    {
+     "w": "ही",
+     "s": 2.561,
+     "e": 2.648,
+     "seg": 0
+    },
+    {
+     "w": "नहीं",
+     "s": 2.648,
+     "e": 2.909,
+     "seg": 0
+    },
+    {
+     "w": "दिख",
+     "s": 2.909,
+     "e": 3.104,
+     "seg": 0
+    },
+    {
+     "w": "रहे।",
+     "s": 3.104,
+     "e": 3.387,
+     "seg": 0
+    }
+   ]
+  },
+  {
+   "id": "15-bechara",
+   "start": 11.396,
+   "duration": 2.784,
+   "speaker": "BETA",
+   "scene": "S4",
+   "hold_after": 0.0,
+   "file": "v6/final/15-bechara.wav",
+   "new": true,
+   "gain_db": 1.6,
+   "words": [
+    {
+     "w": "हाँ,",
+     "s": 0.0,
+     "e": 0.662,
+     "seg": 0
+    },
+    {
+     "w": "मम्मी।",
+     "s": 0.662,
+     "e": 1.104,
+     "seg": 0
+    },
+    {
+     "w": "दोनों",
+     "s": 1.344,
+     "e": 2.102,
+     "seg": 0
+    },
+    {
+     "w": "बेचारे।",
+     "s": 2.102,
+     "e": 2.628,
+     "seg": 0
+    }
+   ]
+  }
+ ]
+}

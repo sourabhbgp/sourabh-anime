@@ -1,0 +1,118 @@
+{
+ "id": "s5s6-close",
+ "duration": 6.779,
+ "reel_start": 51.802,
+ "note": "hand-written from timing-v6.json (start = reel time minus reel_start; word times stay relative to each beat). Narrator word times are unreliable: cut from the wav envelope.",
+ "beats": [
+  {
+   "id": "16-laugh",
+   "start": 0.0,
+   "duration": 0.85,
+   "speaker": "MUMMY",
+   "scene": "S5",
+   "hold_after": 0.0,
+   "file": "v6/final/16-laugh.wav",
+   "new": true,
+   "gain_db": -3.7,
+   "words": []
+  },
+  {
+   "id": "17-narrator",
+   "start": 0.56,
+   "duration": 5.219,
+   "speaker": "NARRATOR",
+   "scene": "S6",
+   "hold_after": 1.0,
+   "overlap_before": 0.25,
+   "file": "v6/final/17-narrator.wav",
+   "new": true,
+   "gain_db": 2.4,
+   "words": [
+    {
+     "w": "आपकी",
+     "s": 0.0,
+     "e": 0.465,
+     "seg": 0
+    },
+    {
+     "w": "मम्मी",
+     "s": 0.465,
+     "e": 0.781,
+     "seg": 0
+    },
+    {
+     "w": "भी",
+     "s": 0.781,
+     "e": 0.907,
+     "seg": 0
+    },
+    {
+     "w": "ऐसा",
+     "s": 0.907,
+     "e": 1.138,
+     "seg": 0
+    },
+    {
+     "w": "करती",
+     "s": 1.138,
+     "e": 1.454,
+     "seg": 0
+    },
+    {
+     "w": "हैं?",
+     "s": 1.728,
+     "e": 1.752,
+     "seg": 0
+    },
+    {
+     "w": "Share",
+     "s": 1.888,
+     "e": 2.025,
+     "seg": 0
+    },
+    {
+     "w": "करो,",
+     "s": 2.299,
+     "e": 2.552,
+     "seg": 0
+    },
+    {
+     "w": "comment",
+     "s": 2.736,
+     "e": 2.919,
+     "seg": 0
+    },
+    {
+     "w": "में",
+     "s": 3.287,
+     "e": 3.456,
+     "seg": 0
+    },
+    {
+     "w": "बताओ,",
+     "s": 3.456,
+     "e": 3.814,
+     "seg": 0
+    },
+    {
+     "w": "और",
+     "s": 3.814,
+     "e": 4.382,
+     "seg": 0
+    },
+    {
+     "w": "follow",
+     "s": 4.482,
+     "e": 4.582,
+     "seg": 0
+    },
+    {
+     "w": "करो।",
+     "s": 4.782,
+     "e": 5.077,
+     "seg": 0
+    }
+   ]
+  }
+ ]
+}

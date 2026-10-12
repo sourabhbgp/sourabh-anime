@@ -1,0 +1,125 @@
+<template id="s4-mirror-template">
+<div id="s4-mirror-root" data-composition-id="s4-mirror" data-width="1080" data-height="1920">
+<style>
+  [id="s4-mirror-root"] { position: absolute; inset: 0; overflow: hidden; background: #2a160c; }
+  #s4-mirror-root .shot { position: absolute; inset: 0; overflow: hidden; }
+  #s4-mirror-root .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  #s4-mirror-root .cam img { position: absolute; display: block; }
+</style>
+
+<!-- S4 "The other mirror", reel 37.622 to 51.802 (scene clock = reel minus 37.622). Panels cover the frame (cover scale
+     per file); mouths sit in the same .cam as their panel so a push moves both. No part of a still is ever warped:
+     only whole-panel moves and drawn pose swaps.
+     shot 8  boy.jpg      = fx2-p2-hd BOY "Mummyyy, ye bada hai!"              0.000 to 2.896
+     shot 9  othermom.jpg = fx2-p3-hd OTHER MOM "Abhi bada lag raha hai..."    2.896 to 6.825
+     shot 10 haye.jpg     = r2-p3-hd  MUMMY "Haye... bechare ke toh..."       6.825 to 10.27
+     shot 11A look-a.jpg  = r3-p3-hd  her look, eyes on the boy (silent)       10.27 to 10.85
+     shot 11B look-b.jpg  = fx2-p1-hd her look, eyes frame-left on her son   10.85 to 11.396
+     shot 12 dono.jpg     = fx2-p4-hd BETA "Haan, Mummy. Dono bechare."         11.396 to 14.18 -->
+<div class="shot" id="s4-mirror-boy">
+  <div class="cam" id="s4-mirror-cam-boy">
+    <img src="assets/img/s4/boy.jpg" style="left:0.00px;top:-3.00px;width:1080.00px;height:1926.00px" alt="" />
+    <img class="mouth" id="s4-mirror-bm0" src="assets/img/s4/mouths/s4-8-boy-v2/mouth0.png" style="left:135.00px;top:657.00px;width:337.50px;height:337.50px;opacity:1" alt="" />
+    <img class="mouth" id="s4-mirror-bm1" src="assets/img/s4/mouths/s4-8-boy-v2/mouth1.png" style="left:135.00px;top:657.00px;width:337.50px;height:337.50px;opacity:0" alt="" />
+    <img class="mouth" id="s4-mirror-bm2" src="assets/img/s4/mouths/s4-8-boy-v2/mouth2.png" style="left:135.00px;top:657.00px;width:337.50px;height:337.50px;opacity:0" alt="" />
+    <img class="mouth" id="s4-mirror-bm3" src="assets/img/s4/mouths/s4-8-boy-v2/mouth3.png" style="left:135.00px;top:657.00px;width:337.50px;height:337.50px;opacity:0" alt="" />
+  </div>
+</div>
+<div class="shot" id="s4-mirror-mom">
+  <div class="cam" id="s4-mirror-cam-mom">
+    <img src="assets/img/s4/othermom.jpg" style="left:0.00px;top:-4.12px;width:1080.00px;height:1928.25px" alt="" />
+    <img class="mouth" id="s4-mirror-om0" src="assets/img/s4/mouths/s4-9-othermom-v2/mouth0.png" style="left:570.00px;top:385.88px;width:330.00px;height:330.00px;opacity:1" alt="" />
+    <img class="mouth" id="s4-mirror-om1" src="assets/img/s4/mouths/s4-9-othermom-v2/mouth1.png" style="left:570.00px;top:385.88px;width:330.00px;height:330.00px;opacity:0" alt="" />
+    <img class="mouth" id="s4-mirror-om2" src="assets/img/s4/mouths/s4-9-othermom-v2/mouth2.png" style="left:570.00px;top:385.88px;width:330.00px;height:330.00px;opacity:0" alt="" />
+    <img class="mouth" id="s4-mirror-om3" src="assets/img/s4/mouths/s4-9-othermom-v2/mouth3.png" style="left:570.00px;top:385.88px;width:330.00px;height:330.00px;opacity:0" alt="" />
+  </div>
+</div>
+<div class="shot" id="s4-mirror-haye">
+  <div class="cam" id="s4-mirror-cam-haye">
+    <img src="assets/img/s4/haye.jpg" style="left:0.00px;top:-3.00px;width:1080.00px;height:1926.00px" alt="" />
+    <img class="mouth" id="s4-mirror-mm0" src="assets/img/s4/mouths/s4-10-mummy/mouth0.png" style="left:412.50px;top:522.00px;width:255.00px;height:255.00px;opacity:1" alt="" />
+    <img class="mouth" id="s4-mirror-mm1" src="assets/img/s4/mouths/s4-10-mummy/mouth1.png" style="left:412.50px;top:522.00px;width:255.00px;height:255.00px;opacity:0" alt="" />
+    <img class="mouth" id="s4-mirror-mm2" src="assets/img/s4/mouths/s4-10-mummy/mouth2.png" style="left:412.50px;top:522.00px;width:255.00px;height:255.00px;opacity:0" alt="" />
+    <img class="mouth" id="s4-mirror-mm3" src="assets/img/s4/mouths/s4-10-mummy/mouth3.png" style="left:412.50px;top:522.00px;width:255.00px;height:255.00px;opacity:0" alt="" />
+  </div>
+</div>
+<div class="shot" id="s4-mirror-la">
+  <div class="cam" id="s4-mirror-cam-la">
+    <img src="assets/img/s4/look-a.jpg" style="left:0.00px;top:-4.12px;width:1080.00px;height:1928.25px" alt="" />
+  </div>
+</div>
+<div class="shot" id="s4-mirror-lb">
+  <div class="cam" id="s4-mirror-cam-lb">
+    <img src="assets/img/s4/look-b.jpg" style="left:0.00px;top:-3.00px;width:1080.00px;height:1926.00px" alt="" />
+  </div>
+</div>
+<div class="shot" id="s4-mirror-dono">
+  <div class="cam" id="s4-mirror-cam-dono">
+    <img src="assets/img/s4/dono.jpg" style="left:0.00px;top:-4.12px;width:1080.00px;height:1928.25px" alt="" />
+    <img class="mouth" id="s4-mirror-be0" src="assets/img/s4/mouths/s4-12-beta-v2/mouth0.png" style="left:82.50px;top:348.38px;width:330.00px;height:330.00px;opacity:1" alt="" />
+    <img class="mouth" id="s4-mirror-be1" src="assets/img/s4/mouths/s4-12-beta-v2/mouth1.png" style="left:82.50px;top:348.38px;width:330.00px;height:330.00px;opacity:0" alt="" />
+    <img class="mouth" id="s4-mirror-be2" src="assets/img/s4/mouths/s4-12-beta-v2/mouth2.png" style="left:82.50px;top:348.38px;width:330.00px;height:330.00px;opacity:0" alt="" />
+    <img class="mouth" id="s4-mirror-be3" src="assets/img/s4/mouths/s4-12-beta-v2/mouth3.png" style="left:82.50px;top:348.38px;width:330.00px;height:330.00px;opacity:0" alt="" />
+  </div>
+</div>
+
+<script>
+(function () {
+  const q = (id) => document.querySelector('[id="s4-mirror-' + id + '"]');
+  const tl = gsap.timeline({ paused: true });
+  const T_MOM = 2.896, T_HAYE = 6.825, T_LA = 10.27, T_LB = 10.85, T_DONO = 11.396, END = 14.18;
+  const shots = ["boy", "mom", "haye", "la", "lb", "dono"].map(q);
+  const [BOY, MOM, HAYE, LA, LB, DONO] = shots;
+  const cam = (k) => q("cam-" + k);
+
+  // initial state (gsap.set too: zero-time tl.set is reverted when seeking to 0)
+  shots.forEach((s, i) => gsap.set(s, { opacity: i === 0 ? 1 : 0 }));
+
+  // shot 8 (fx2-p2): the boy whines, slow push toward his face (ends 1.06x); shot 9 (fx2-p3): a cut to his mother
+  // tugging his seam, slow push toward her face (ends 1.06x)
+  gsap.set(cam("boy"), { transformOrigin: "315px 877px", scale: 1.0 });
+  tl.fromTo(cam("boy"), { transformOrigin: "315px 877px", scale: 1.0 }, { scale: 1.06, duration: T_MOM, ease: "sine.inOut" }, 0);
+  tl.set(BOY, { opacity: 0 }, T_MOM); tl.set(MOM, { opacity: 1 }, T_MOM);
+  tl.fromTo(cam("mom"), { transformOrigin: "730px 567px", scale: 1.0 }, { scale: 1.06, duration: T_HAYE - T_MOM, ease: "sine.inOut" }, T_MOM);
+
+  // shot 10: Mummy's soft "Haye...": a slow, gentle push toward her face (ends 1.06x), no stickers
+  tl.set(MOM, { opacity: 0 }, T_HAYE); tl.set(HAYE, { opacity: 1 }, T_HAYE);
+  tl.fromTo(cam("haye"), { transformOrigin: "599px 683px", scale: 1.0 }, { scale: 1.06, duration: T_LA - T_HAYE, ease: "sine.inOut" }, T_HAYE);
+
+  // shots 11A and 11B: her look, two drawn poses, a plain cut between them (backgrounds differ, a dissolve would ghost);
+  // each drifts very slightly
+  tl.set(HAYE, { opacity: 0 }, T_LA); tl.set(LA, { opacity: 1 }, T_LA);
+  tl.fromTo(cam("la"), { transformOrigin: "640px 700px", scale: 1.01 }, { scale: 1.03, duration: T_LB - T_LA, ease: "none" }, T_LA);
+  tl.set(LA, { opacity: 0 }, T_LB); tl.set(LB, { opacity: 1 }, T_LB);
+  tl.fromTo(cam("lb"), { transformOrigin: "470px 590px", scale: 1.02 }, { scale: 1.04, duration: T_DONO - T_LB, ease: "none" }, T_LB);
+
+  // shot 12: Beta and the boy, both arms up; slow push between Beta's face and the frame centre (ends 1.05x)
+  tl.set(LB, { opacity: 0 }, T_DONO); tl.set(DONO, { opacity: 1 }, T_DONO);
+  tl.fromTo(cam("dono"), { transformOrigin: "264px 558px", scale: 1.0 }, { scale: 1.05, duration: END - T_DONO, ease: "sine.out" }, T_DONO);
+
+  /* BEGIN lipflap */
+  function lipflap(tl, ids, states, t0) {
+    const el = ids.map((i) => document.querySelector('[id="' + i + '"]'));
+    el.forEach((e, k) => gsap.set(e, { opacity: k === 0 ? 1 : 0 }));
+    let prev = 0;
+    states.forEach((s, f) => {
+      if (s === prev) return;
+      el.forEach((e, k) => tl.set(e, { opacity: k === s ? 1 : 0 }, t0 + f / 30));
+      prev = s;
+    });
+    el.forEach((e, k) => tl.set(e, { opacity: k === 0 ? 1 : 0 }, t0 + states.length / 30));
+  }
+  /* END lipflap */
+  const ids = (p) => [0, 1, 2, 3].map((i) => "s4-mirror-" + p + i);
+  // mouth0 is drawn from the first frame on every talking panel
+  lipflap(tl, ids("bm"), [0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 1, 1, 2, 2, 1, 1, 2, 2, 3, 3, 3, 3, 3, 3, 1, 1, 2, 2, 3, 3, 2, 2, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 1, 1, 1, 1, 0, 0, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 3, 3, 2, 2, 3, 3, 2, 2, 1, 1, 2, 2, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0], 0);            // 12-boy
+  lipflap(tl, ids("om"), [0, 1, 1, 3, 3, 2, 2, 0, 0, 3, 3, 3, 3, 1, 1, 1, 1, 2, 2, 3, 3, 1, 1, 3, 3, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 2, 2, 2, 2, 2, 2, 3, 3, 1, 1, 2, 2, 2, 2, 0, 0, 3, 3, 2, 2, 0, 0, 0, 0, 0, 0, 3, 3, 2, 2, 2, 2, 3, 3, 1, 1, 2, 2, 2, 2, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0], T_MOM);        // 13-othermom
+  lipflap(tl, ids("mm"), [0, 0, 0, 0, 0, 1, 1, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 0, 0, 2, 2, 2, 2, 1, 1, 2, 2, 0, 0, 2, 2, 2, 2, 0, 0, 2, 2, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 1, 1, 0, 0, 0, 0, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 0, 0, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0], T_HAYE);      // 14-haye (capped at state 2: tender, soft)
+  lipflap(tl, ids("be"), [0, 0, 0, 0, 0, 0, 0, 1, 1, 2, 2, 3, 3, 1, 1, 3, 3, 3, 3, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 1, 1, 1, 1, 3, 3, 2, 2, 1, 1, 2, 2, 2, 2, 3, 3, 2, 2, 1, 1, 2, 2, 0, 0, 3, 3, 3, 3, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0], T_DONO);      // 15-bechara
+
+  window.__timelines = window.__timelines || {};
+  window.__timelines["s4-mirror"] = tl;
+})();
+</script>
+</div>
+</template>

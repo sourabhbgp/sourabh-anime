@@ -56,3 +56,20 @@ Removed: the synthesized `curtain()` (impulse ring clicks; a sample-step scan fo
 now a 60 ms tail fade) and the scooter engine (opener only, 0 to 1.5 s). Click scan (`make/click_scan.py`, first 4 s):
 draft 4 had 1 event over 8x local step (2.05 s); draft 5 has 0 (the softest flags at 5x are the real ring scrape at
 2.0 to 2.3 s and the rickshaw bell at 0.5 s).
+
+## S2 and S3, draft 1 (2026-10-12): `make/s2s3_mix.py`
+
+Shop bed: the S1 draft 7 layers rebuilt as one continuous bed (same files and offsets, S1's normalizations), so S2
+continues the same street and crowd recordings where S1 stops (its S1 stretch matches `s1-shop-bed-v7.wav` to 0.08 LU).
+
+| File | Page | Author | Licence | Used for | AST top labels |
+|---|---|---|---|---|---|
+| `../music/fluffing-a-duck.mp3` | https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100593 | Kevin MacLeod | CC BY 4.0 | light playful music from S2's first frame, 17 LU under speech (picked over "Carefree" and "Monkeys Spinning Monkeys": least energy in the 1 to 4 kHz speech band, 4 % vs 9 % and 22 %) | - |
+| `src/freesound/fs-819602_9141240.mp3` | https://freesound.org/people/EvilMania/sounds/819602/ | EvilMania ("Nikon D750 Shutter Sound") | CC0 | phone camera shutter on the tag photo (file 0.57 to 0.95 s) | Single-lens reflex camera 0.82, Camera 0.33 |
+| `src/Plastic_bag.ogg` | https://commons.wikimedia.org/wiki/File:Plastic_bag.ogg | soerena | Public domain | soft packet crinkle as Mummy leans in (file 10.6 to 10.95 s) | Crunch, Crumpling/crinkling (weak, 0.1) |
+
+Rejected (CC0): Freesound 636540 (android shutter: labels Crunch), 824848 (good labels, long noisy pre-roll), 831761,
+738231 (Coin dropping). Commons "Canon T50 shutter noise" and "Holga shutter" are CC BY-SA (not used).
+
+Caption credit for the music (last line):
+Music: "Fluffing a Duck" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0, http://creativecommons.org/licenses/by/4.0/

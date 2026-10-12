@@ -32,8 +32,13 @@ Drawing rules (characters at most half the frame, faces match the voice, AC off/
 - `shop-navratri-sheet.png`: the readymade clothes shop of reel five (Navratri evening, no people): wide to the trial
   room (maroon curtain on a ring rod, two tall mirrors to its right, blank banner), the open street front (scooters,
   rickshaw, lights, lit pandal gate), the counter with the framed Durga picture and incense, low view at the open
-  curtain. Grid A, 2026-10-12.
+  curtain. Grid A, 2026-10-12. Semi-realistic render style, NOT the character style: use it for layout and props
+  only and ask for the shop redrawn in the flat 2D cartoon style in every panel prompt.
 - `beta19-kurta-costume-sheet.png`: BETA at 19 (clean-shaven, same curly hair) in the two-sizes-too-big mustard kurta
   (hem below the knee, sleeves past the fingertips, dropped shoulders), grey track pants, white sports shoes: front,
   arms out, side; plus MUMMY's going-out look (brown handbag on her right shoulder, kurta packets in her left arm).
   Grid B, 2026-10-12.
+- `othermom-boy-sheet.png`: the OTHER family of reel five (not related to Beta or Mummy): OTHER MOM (about 35, slim, oval
+  face, long low braid, purple salwar suit, light pink dupatta, no bag) and her LITTLE BOY (about 7, round chubby face,
+  short neat side-parted hair, royal-blue kurta far too big, sleeves over his hands, white pyjama and sneakers): front
+  views, arms out, the pair for height. Grid G2, 2026-10-12.
