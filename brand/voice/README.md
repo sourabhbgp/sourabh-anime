@@ -10,6 +10,10 @@ Same voice for the same character in every reel.
 | Papa (~55) | "Papa - Sourabh brand", our own Voice Design voice (in My Voices) | ~139 Hz | Sourabh picked it: sounds older and expressive; library voices sounded young or flat |
 | Mummy (~50) | Kahani, Deep, Calm and Serious (library) | ~215 Hz | mother's voice; mildly irritated, never shrill |
 | Beta (~30) | Chinku, Hopeful, Calm and Steady (library) | ~170 Hz | reel one's voice; **locked** for the son |
+| Other mom (~35), key `OTHERMOM` | Pari M, Relatable Hindi Friend (library) | ~279 Hz | reel five's mother at the second mirror: on the same test line she sits 3.4 semitones above Mummy (~229 Hz), so her echo of Mummy's line reads as another, younger woman; casual everyday delivery. Five warmer candidates sat within 1.5 st of Mummy |
+| Little boy (~7), key `BOY` | Amit, Children Cartoon Character (library) | ~281 Hz | reel five's boy: no child age label exists, so picked among Hindi "kids character" voices by measure on the same whining line: pitch in the child range (others ran 330 to 390 Hz, cartoon-squeaky) and Whisper clear; an adult cartoon voice by its description, not yet judged by ear. Runner-up Hafiz |
+
+Speaker keys have no underscores: `eleven_dialogue.py` and `split_take.py` read `[A-Z]+` only.
 
 Pitch targets and sources: `docs/research/character-voices.md` (narrator < Papa < Beta < Mummy so
 the family is easy to tell apart). Library voices work by id without a My Voices slot; a designed

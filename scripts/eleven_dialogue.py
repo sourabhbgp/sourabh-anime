@@ -32,6 +32,7 @@ TAG = {
     "surprised": "surprised", "tired": "tired", "stern": "sternly", "firm": "firmly",
     "sweet": "sweetly", "panicked": "panicked", "distracted": "distracted",
     "sad": "sad", "hurt": "hurt", "emotional": "emotional", "tender": "softly", "hopeful": "hopeful",
+    "whiny": "whining",  # a small child complaining (reel five BOY)
 }
 
 inputs = []

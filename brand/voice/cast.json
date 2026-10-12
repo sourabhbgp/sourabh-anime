@@ -40,5 +40,15 @@
     "voice_id": "3ASzHLgF5ivYU8p8b79n",
     "name": "Tara - Warm, Responsive AI Assistant",
     "why": "Neha, Sourabh's real younger sister, recurring character (picked by Sourabh 2026-10-02 over Lipakshi and Paaro). Bright, about 290 Hz. In voice notes add a phone filter (highpass 300, lowpass 3800)."
+  },
+  "OTHERMOM": {
+    "voice_id": "06llJPvI62CjqSWOX9Gp",
+    "name": "Pari M - Relatable Hindi Friend",
+    "why": "the other mother at the shop mirror, about 35 (reel five, 2026-10-12). Picked by measure, not by ear: on the same test line ('Bada kahan hai? Abhi toh badh rahe ho!') she sits at ~279 Hz median vs MUMMY ~229 Hz (3.4 semitones higher, so the echo of Mummy's line reads as a different, younger woman); Whisper heard every word; casual unscripted everyday-dialogue delivery. Rejected: Vidya Chatty (249 Hz), Mahi (251), Nandini (248), Shanaya (246), Rhea Emotional (239): all within 1.5 st of Mummy."
+  },
+  "BOY": {
+    "voice_id": "NbvR1eY6Q8ivACdEO8PV",
+    "name": "Amit - Children Cartoon Character",
+    "why": "a little boy about 7 (reel five, 2026-10-12). The library has no child age label; picked among Hindi 'kids character' voices by measure on the same whining test line ('Mummy, bada hai!'): ~281 Hz median, inside the 250 to 320 Hz child range (Bhola 359, Bholu 370, Kavya 392, Hafiz 333 ran higher, cartoon-squeaky); Whisper heard every word; slightly higher F2 than an adult woman on the same line (weak evidence, one LPC estimate). By its description an adult cartoon voice. Runner-up: Hafiz (LkSPBLr5WF7APTCqF4ZJ). Not yet judged by ear."
   }
 }

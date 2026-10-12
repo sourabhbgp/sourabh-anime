@@ -8,8 +8,16 @@ description: Use when spotting, choosing, timing or fixing foley, impacts or sou
 Load `reel-sound` first (order of work, sound sheet, two modes). Sad mode overrides everything here (no pops,
 whooshes, stings, comic music). Raw evidence: `docs/research/sound-learning/notes-animation-comedy.md`.
 
+## Real recordings, not synthesized hits
+
+- Click- or impulse-built synthesized sounds (curtain rings, dandiya sticks, rattles) read as "something clicking" and
+  get noticed: use a real CC0/PD recording, AST-classified, or leave the sound out. PROVEN (Sourabh 2026-10-12, reel
+  five S1 draft 4)
+
 ## How much to sound
 
+- No visible cause, no sound: an action we never see (a curtain cut from closed to open) gets no sound. PROVEN
+  (Sourabh 2026-10-12, reel five S1 curtain)
 - Every visible cause gets a sound or a written reason for silence; for still panels a cut, pose swap, sticker pop or prop appearing counts as a movement. GUESS (NhKTP5_LfU8 03:15, 03:31)
 - But the joke line and the punch pose are cleared: under them every other sound and the comic music drop out. GUESS (sbUrWuyJ43Q 06:17)
 - A punchline pause gets nothing. PROVEN (Sourabh 2026-10-12)

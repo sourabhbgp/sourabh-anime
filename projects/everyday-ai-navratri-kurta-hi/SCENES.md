@@ -1,29 +1,34 @@
-# Reel five, director's read v6 "Bechara" (Sourabh's shop spine), 2026-10-12
+# Reel five, director's read v6.1 "Bechara" (Sourabh's shop spine), 2026-10-12
 
 Merged from three writers (v6-A, B, C) after blind review: panel picked C (8.0 avg), director picked C (7.4), Codex
 picked A (7.3; C too much explaining and a scoreboard that enjoys Mummy being caught). So: C's story, no scoreboard,
-less explaining. About 40 s. Light comedy. Numbers spoken in English. Beta always LEFT, Mummy RIGHT, the other mother
+less explaining. v6.1 (Sourabh): the AI beat is now the online price check (real run
+media/runs/2026-10-12-price-compare.md), replacing the size beat. About 48 s. Light comedy. Numbers spoken in English. Beta always LEFT, Mummy RIGHT, the other mother
 and the little boy at the second mirror further right (softly visible from the first wide shot on).
 Cast: MUMMY, BETA (19), OTHER MOM (about 35, new voice), LITTLE BOY (about 7, three words, new child voice),
 CHATGPT (screen only), NARRATOR (closing ask only).
 
-**Place and sound (whole reel):** the busy readymade shop at the Navratri evening rush. Under every scene: street
-traffic through the open front (scooter horns, a rickshaw bell), crowd chatter, packets rustling, the shop boy calling,
-a far dhol from the pandal. No music in S1; a light playful track from S2, ducked under every line.
+**Place and sound (whole reel, per the sound skills):** the busy readymade shop at the Navratri evening rush. Inside:
+the far street through the open front as one continuous bed (light top cut, no horns, engines or bells unless seen),
+a soft shop murmur that thins while people talk; nothing new in a punchline pause; no sound without a visible cause.
+No music in S1; a light playful track from S2, ducked under every line.
 
 ---
 
-## S1. The reveal (0:00 to 0:09), APPROVED AND RECORDED
+## S1. Festival street, then the reveal (0:00 to 0:11), APPROVED AND RECORDED
 
-1. SRRRK: the trial-room curtain opens. Low shot on his shoes and the too-long hem, a quick tilt up to his deadpan face
-   in the oversized mustard kurta.
+0. Festival street opener (1.8 s): the camera glides from the lit Durga pandal across the market road (string lights,
+   marigold, garba girls with dandiya sticks, a scooter, a rickshaw, balloons) to our shop's open front and pushes in
+   to the closed maroon curtain at the back. Real street sound, a far real dhol, a rickshaw bell, the scooter.
+1. Cut (the beds hand over, no curtain sound): low shot on his shoes and the too-long hem, a fast whip up (soft
+   whoosh) to his deadpan face in the oversized mustard kurta.
 2. Over Beta's shoulder, his giant sleeve in front: Mummy, delighted, two kurta packets in her arm.
    **MUMMY:** Ekdum fit, beta! Dussehra pe yahi pehenna.
 3. Beta at eye level, arms a little out, sleeves swallowing his hands.
    **BETA** (sarcastic): Fit toh hai, Mummy. Bas pata nahi kisko.
-   *Pause: a scooter horn outside.*
+   *Pause: nothing new, the shop just breathes (punchline pause).*
 
-## S2. Her logic (0:09 to 0:18)
+## S2. Her logic (0:11 to 0:20)
 
 4. Mummy tugs the shoulder seam of his kurta into place, as if that fixes it. A small "XL" sticker points at the kurta.
    **MUMMY** (warm, matter-of-fact): Bada kahan hai? Abhi toh badh rahe ho.
@@ -32,36 +37,41 @@ a far dhol from the pandal. No music in S1; a light playful track from S2, ducke
 6. **MUMMY** (happy, case closed, a small wave of the hand): Toh? Badh toh rahe ho.
    *Pause 0.6 s: she wins with his own joke.*
 
-## S3. His last weapon (0:18 to 0:24)
+## S3. His last weapon: online price (0:20 to 0:29)
 
-7. He shakes one hand out of the sleeve to grab his phone and holds it up. Screen (our own design, held 1.5 s):
-   "Chhati 38 inch. Kurta kaunsa size?" and a big **"M"** (real run).
-   **BETA:** ChatGPT toh M bol raha hai!
-8. Mummy pushes the phone aside with one finger, warmly, and straightens his collar.
-   **MUMMY** (sweet): ChatGPT ne tumhe bachpan mein dekha hai?
+7. He shakes one hand out of the sleeve, photographs the price tag on his cuff with his phone and sends it to ChatGPT.
+   **BETA:** Ruko. ChatGPT se online check karta hoon.
+8. Screen (our own chat design, no real brand or site names, invented prices; held about 2 s): the tag photo, then
+   "Online check kiya", a short list: the same kurta at about half the shop price, and next to it "XL: Sold out"; other
+   sites near the shop price (true to the real run of 2026-10-12).
+   **BETA** (triumphant, turning the phone to her): Mummy, online aadhe daam mein hai!
+9. Mummy leans in and reads the small print.
+   **MUMMY:** XL... sold out.
+   *Beat 0.4 s.*
+   **MUMMY** (delighted, as if this proves everything): Dekha? Sab XL hi le rahe hain.
    *Pause 0.6 s: he has nothing.*
 
-## S4. The other mirror (0:24 to 0:34)
+## S4. The other mirror (0:29 to 0:39)
 
-9. At the second mirror, the little boy (about 7) in a kurta down to his shins, sleeves over his hands, tugs at it.
+10. At the second mirror, the little boy (about 7) in a kurta down to his shins, sleeves over his hands, tugs at it.
    **LITTLE BOY** (whiny): Mummy, bada hai!
-10. His mother tugs his shoulder seam, exactly as Mummy did.
+11. His mother tugs his shoulder seam, exactly as Mummy did.
     **OTHER MOM:** Bada kahan hai? Abhi toh badh rahe ho!
-11. Mummy turns, sees the boy, and her heart melts, without thinking.
+12. Mummy turns, sees the boy, and her heart melts, without thinking.
     **MUMMY** (pitying, soft): Haye... bechare ke haath hi nahi dikh rahe.
-12. Her eyes go slowly from the boy's empty sleeves to her own son's empty sleeves. *Hold 1 s: she has caught herself.*
-13. Beta lifts both arms exactly like the boy, sleeves flopping.
+13. Her eyes go slowly from the boy's empty sleeves to her own son's empty sleeves. *Hold 1 s: she has caught herself.*
+14. Beta lifts both arms exactly like the boy, sleeves flopping.
     **BETA** (deadpan): Haan, Mummy. Bechara.
 
-## S5. Both laugh (0:34 to 0:37)
+## S5. Both laugh (0:39 to 0:42)
 
-14. Mummy bursts out laughing and swats his arm.
+15. Mummy bursts out laughing and swats his arm.
     **MUMMY:** [laughs] Chup!
     Beta laughs too. The little boy lifts a floppy sleeve at Beta; Beta lifts his back. The music lifts.
 
-## S6. Narrator close (0:37 to 0:43)
+## S6. Narrator close (0:42 to 0:48)
 
-15. The camera pulls back and rises over the whole busy shop (other mothers holding too-big clothes against their
+16. The camera pulls back and rises over the whole busy shop (other mothers holding too-big clothes against their
     kids too).
     **NARRATOR** (calm, plain): Family group mein share karo. Aapke bachpan ka sabse bada kapda kaunsa tha? Comment karo,
     aur follow karo.
@@ -69,7 +79,7 @@ a far dhol from the pandal. No music in S1; a light playful track from S2, ducke
 
 ---
 
-**Laughs in order:** "kisko" / "width" / "Toh? Badh toh rahe ho" / "bachpan mein dekha hai?" / the other mom's echo /
+**Laughs in order:** "kisko" / "width" / "Toh? Badh toh rahe ho" / "Sab XL hi le rahe hain" / the other mom's echo /
 "Haye... bechare" and her look / "Haan, Mummy. Bechara." (the biggest) / "Chup!" and the shared laugh.
 **Cut from the three drafts:** the scoreboard, "Height ruk gayi hai", "Second opinion lete hain", the "L packet" coda,
 the twelve-years line, the moms' age exchange.
