@@ -29,3 +29,11 @@ Drawing rules (characters at most half the frame, faces match the voice, AC off/
 - `mummy-young-sheet.png`: YOUNG MUMMY (the same Mummy about fifteen years younger, late thirties, fuller face, no
   grey, low bun, red bindi, sindoor, black-bead mangalsutra, thin gold bangles, PINK cotton saree with a darker-pink
   border). Made for reel four part 2's S4 flashback (grid R, 2026-10-06). Full body front view.
+- `shop-navratri-sheet.png`: the readymade clothes shop of reel five (Navratri evening, no people): wide to the trial
+  room (maroon curtain on a ring rod, two tall mirrors to its right, blank banner), the open street front (scooters,
+  rickshaw, lights, lit pandal gate), the counter with the framed Durga picture and incense, low view at the open
+  curtain. Grid A, 2026-10-12.
+- `beta19-kurta-costume-sheet.png`: BETA at 19 (clean-shaven, same curly hair) in the two-sizes-too-big mustard kurta
+  (hem below the knee, sleeves past the fingertips, dropped shoulders), grey track pants, white sports shoes: front,
+  arms out, side; plus MUMMY's going-out look (brown handbag on her right shoulder, kurta packets in her left arm).
+  Grid B, 2026-10-12.

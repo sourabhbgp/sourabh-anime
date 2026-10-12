@@ -79,6 +79,9 @@ python3 scripts/eleven_dialogue.py projects/<reel>/script-hi.txt projects/<reel>
   fridge remake). Mark the new lines NEW on the listening page.
 
 ### 5. Storyboard
+- **Camera with a reason (Sourabh, 2026-10-12, reel five experiment):** an angle changes only when the story's point of
+  view changes; at most one camera move per scene (a tilt that IS the reveal, a push toward the moment that matters).
+  A moving shot needs its own single upscaled image larger than the frame. Record what the angles did in LEARNINGS.
 - A director agent writes `storyboard.md` from `docs/research/filmmaking-shorts.md`: every shot
   with time, background, shot size, expression, camera move, sticker, SFX and music cue; silent
   beats (establishing heat, a "trapped" look left and right, a frozen reaction); the ART LIST in
@@ -98,7 +101,8 @@ python3 scripts/eleven_dialogue.py projects/<reel>/script-hi.txt projects/<reel>
 - **Physics and seams:** for every panel, which hand holds what and would it really work; diff every patched panel
   against its pre-edit file (changes only inside the intended box, no straight seam lines).
 - **FRAMING GATE (Sourabh's standing rule; he must never have to repeat it).** Characters fill at most about
-  half the frame; the room, house or street always shows; camera push-ins end at or under 1.10x. Never ask
+  half the frame; the room, house or street always shows; camera push-ins end at or under 1.10x (exception, 2026-10-12: a moving shot over its own larger image may travel
+  further, marked `/* moving-shot */`, as long as the character stays at most half the frame at every moment). Never ask
   for "waist-up" or "close" framing in an art prompt: talking panels are MEDIUM-WIDE (head to knees, character
   about half the panel height, room on both sides). A small lip flap is the accepted trade-off (reel four,
   2026-10-02: waist-up prompts plus 1.2 to 1.3x pushes made Beta and Mummy fill 70 to 80 percent of the frame
