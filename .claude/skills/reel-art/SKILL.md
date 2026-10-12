@@ -38,6 +38,12 @@ shadow, and draw any props in the scene too. **Never** cut out a character (or a
 it onto a background locally: Sourabh rejected every such shot as pasted-looking (2026-10-07). Local edits are only for
 invisible-scale fixes: darkening a screen, cleaning a seam, removing a small object.
 
+## Other people look like other people
+
+A stranger (another mother, another child, a shopkeeper) gets a clearly different face, hair, skin shade and outfit
+colours from our cast, and never our cast's sheets as uploads (reel five, 2026-10-12: the other boy came out as a
+small Beta and Sourabh caught it). Write the differences in the prompt.
+
 ## Write the pose in words
 
 For every character in every panel: which hand holds what, how (under, around, pinch), where the other hand is, which

@@ -13,7 +13,7 @@ about half the frame; faces match the voice; batch into grids; parallel tabs whe
 - MUMMY: cream printed salwar kurta, green dupatta, brown bag on her right shoulder, two kurta packets in her left arm
   (two, clearly). RIGHT of Beta.
 - OTHER MOM (about 35, new): different face and outfit from Mummy (e.g. a pink salwar suit, hair in a low braid, no bag
-  or a small purse), at the SECOND mirror, further right. LITTLE BOY (about 7, new, a small Beta-like face, messy hair):
+  or a small purse), at the SECOND mirror, further right. LITTLE BOY (about 7, new, a DIFFERENT child from another family: rounder face, short neat hair, not Beta-like):
   in a bright kurta far too big (hem to his shins, sleeves covering his hands), white small sneakers.
 - The shop: busy evening, warm light, shelves of packets, the second mirror right next to the first. No Ravan, no text.
 - The price tag: a small white tag hanging from Beta's left cuff on a thread (blank, we letter it).
