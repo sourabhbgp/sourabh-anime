@@ -19,8 +19,8 @@ words, and retired rules: `EVIDENCE.md` (read on demand).
    Findings go to `docs/research/`.
 3. **Three writers, three different engines** (e.g. escalation comedy, nostalgia, role swap). Each writes the full
    script, romanized, in files. When Sourabh gave a plot, all three write HIS plot; they differ in how.
-4. **Two blind critics with different lenses** (a director: clarity, logic, pace; a viewer: would I watch, feel,
-   share). Rubric: this skill + CLAUDE.md. A critic never scores its own fix.
+4. **Score with `RUBRIC.md`:** gates, ten criteria, two blind critics (director and viewer lens) and a three-person
+   audience panel. Sourabh sees it when it clears the bar defined there (two rounds max). A critic never scores its own fix.
 5. **Merge** the best beats yourself; check every rule below; show Sourabh the romanized script with one honest note
    on what is still weak.
 6. Critics judge clarity and logic well, feel badly (scores never predicted results). His notes outrank any score.

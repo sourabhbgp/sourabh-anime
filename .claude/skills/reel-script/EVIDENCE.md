@@ -257,3 +257,14 @@ GUESS (one point or untested): A4 rule-maker twist; A6 comments as input; A7 seq
 dramatic-irony secret; release-laugh drives sharing; object payoff and fumbled apology; comment question on viewer's
 own life (2 of 3); cliffhanger effect; AI must not do the love; whispered AI use; repeated AI use reads as
 repetition; S7 writers/critics method causes approval; Codex second brain; first turn in 8 to 10 s.
+
+## Changelog
+
+- 2026-10-12 (reel five, first use): three writers (A escalation, B then/now, C surprise), blind critics: director
+  A 7.0, B 7.5, C 7.1; Codex A 6.4, B 6.6, C 5.6 (both picked B). Merge v1: director 7.4, Codex 6.0 (gate fail:
+  childhood-flashback mirror repeats part 2). v2: director 7.0, Codex 7.0, panel 8/7/8, all three would share.
+  Lessons: blind critics plateau near 7 and swing about 0.5 on noise; Fresh is capped when the premise is common
+  (a 2026 Flipkart ad used it), so Fresh now scores execution; the three-persona panel gave the most consistent,
+  actionable "feel" notes (scroll points, top laugh, who they would send it to). Bar changed from "9+ from both
+  critics" to "every flaw raised by 2 of 3 reviews fixed, panel 8+, two rounds max, then Sourabh".
+- Real runs before writing the AI lines settle numbers early (38 gives M, 42 gives XL); do them before v1 next time.
