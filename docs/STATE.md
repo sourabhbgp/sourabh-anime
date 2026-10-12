@@ -148,7 +148,7 @@ IN FLIGHT when paused (agents may have stopped mid-task; check their outputs/fil
 - AGENTS STOPPED at the pause (art, S7-S9 builder, S5 doctor; killed mid-task, resume by SendMessage or re-brief). S3 v7 DONE (15.40 s, 4 room-search placeholders until art lands; join now 2:54.07; S9 music.py reads S3 length live). Art agent rule added: never upload the broken panel as reference.
 - My own frame-by-frame QC of v2: shot sheets in scratchpad myqc/ (110 shots) not yet reviewed.
 Still to get from Sourabh: his images #2 ("hand is missing") and #4 (a frame/scene to remove) did not arrive.
-Open after that: sound pass with `docs/research/sound-skill-draft.md` (distance per line, gentle limiter, cue sheet,
+Open after that: sound pass with the reel-sound skill (was `docs/research/sound-skill-draft.md`) (distance per line, gentle limiter, cue sheet,
 varied room-sound trial, speech peaks squashed 9 to 14 dB); optional S9 song re-cut / S2-S3 tighten / S7-S9 framing (his
 call, asked but unanswered). Rules added today (memory): Codex second brain, parallel art tabs, image packing (4 per
 grid, 6 to 8 small items per image), continuity + hands + physics review, QuickTime playback check, part 1 = pace benchmark.

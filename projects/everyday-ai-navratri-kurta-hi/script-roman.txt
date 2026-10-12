@@ -1,189 +1,72 @@
-# Reel five "Agle saal bhi chalega" (Navratri kurta). Script v4 (romanized, English gloss), 2026-10-12.
-# v4 (Sourabh after hearing v3.1 audio): Beta is 19, modern Hinglish; numbers spoken in English (thirty-eight,
-#   forty-two, nineteen), never Hindi number words. Beta tries to fold the cuff himself and fails before the chai.
-# v3.1: v3 plus the fixes 2 of 3 v3 reviews agreed on (hook "XL?!" only; short ChatGPT line; silent typing at the
-#   mela; "Kurta meri chai pee gaya"). v3 reviews: director 6.8, Codex 7.2, panel 8/7.5/8, all three would share.
-# v3 = v2 plus only the fixes two or more v2 reviews agreed on (director 7.0, Codex 7.0, panel 8/7/8, all three
-#   would share), and ChatGPT's lines made true to the real runs (media/runs/2026-10-12-kurta-size.md).
-# Cast (speaker keys, all in brand/voice/cast.json): MUMMY, BETA (19, modern Hinglish), CHATGPT (reply voice), NARRATOR (closing
-#   ask only). Cutaway: little Beta (about 7), silent, one panel. No Papa, no Neha.
-# Register: Mummy says "tum" and "beta"; Beta says "aap" with casual verbs. Fixed through the reel.
-# AI use: plain ChatGPT chat, kurta size from the chest measurement. Real runs, two new chats, typed prompts:
-#   "Chhati 38 inch. Kurta kaunsa size?" -> M (an M kurta is cut at a 42 inch chest, so already 4 inches bigger than
-#   the body; check the brand's size chart). "Chhati 42 inch. Kurta kaunsa size?" -> XL. The spoken lines below are
-#   shortened from those answers, nothing added. The numbers are the character's, invented.
-# Time jumps: one "Aaj subah" (kitchen, bright daylight, sticker) and one comic cutaway of about 1.8 s (mela, warm
-#   faded tint, caption "Tab bhi"). No flashback block, no recreated pose.
-# Length: 146 spoken words (counted by script, method in note 5), about 72 s of speech plus about 15.5 s of holds
-#   and silent actions: about 88 s.
-# Tone: light. Comic stickers and pops in S1 to S3 and S5; none during the fold (S4), soft warm music only.
-# Overhang: XL on a 38 chest is two sizes up: sleeves cover his fingers to the tips, hem just below the knee,
-#   shoulder seams sliding down his arms. Believable, not a costume.
-# Planted props: the chai cup on the table (S1, pays off S4); the measuring tape round Beta's neck (S2, where 38 came
-#   from); the "Chhati ... inch. Kurta kaunsa size?" prompt (S2, retyped in S5); her reach for his cuff (S3, the fold
-#   in S4).
+# Reel five "Twelve saal baad bhi" (Navratri kurta). Script v5.3 (romanized, English gloss), 2026-10-12.
+# v5.3 (Sourabh after hearing S1): S1 back to the first version's sarcasm ("Fit toh hai, Mummy. Bas pata nahi kisko."),
+#   Mummy opens "Ekdum fit, beta!", and her S2 reply becomes "Bada kahan hai?" (answers his sarcasm).
+# Words exactly as SCENES.md, director's read v5.2 (approved by Sourabh as the story). Old v4 script and its voice
+#   run: media/voice/old-v3/ and git history.
+# Hook device: tilt-up reveal on the trial-room curtain sound (camera rises from his shoes to his face in about 1.5 s).
+# Cast (speaker keys): MUMMY, BETA (19, modern Hinglish), OTHER_MOM (about 35, NEW: no voice in cast.json yet),
+#   NARRATOR (closing ask only). Silent: LITTLE BOY (about 7). ChatGPT is screen only, no voice.
+# Register: Mummy says "tum" and "beta"; Beta says "Mummy" and "tum" (sunoge). Fixed through the reel.
+# Numbers spoken in English (nineteen, twelve); digits on screen (38, M).
+# Tone: light. Comic stickers and pops allowed. Length about 50 s.
 
-# ===== S1. THE HOOK: living room, afternoon, the day before the mela =====
-# SEE: frame 1: Beta STANDING in the middle of the room, already wearing the new mustard kurta: sleeves over his
-#   fingers, hem below his knees, shoulder seams halfway down his arms. Arms a little out, flat face. A cloth-shop
-#   carry bag on the sofa behind him, a cup of chai on the side table, marigold toran on the door. Mummy steps in and
-#   gives his shoulder two proud pats: THUMP THUMP (the cloth puffs). Silence, no music.
-[MUMMY, proud, normal] Waah! Ekdum fit. (Wow! A perfect fit.)
+# ===== S1. The reveal (0:00 to 0:07): readymade clothes shop, evening rush during Navratri =====
+# SEE: SRRRK at 0 s: trial-room curtain rings slide open. Beta steps out. Camera rises fast (about 1.5 s) from his
+#   sports shoes, up a mustard kurta hem below his knees, sleeves past his fingers, to his face: deadpan, suffering.
+#   Mummy outside the trial room, two more packets in her arms, lights up.
+# SOUND: street traffic through the open front (scooter horns, an engine, a rickshaw bell), crowd chatter, plastic
+#   packets, a dhol far away now and then. No music track.
+# LEAD 1.5
+[MUMMY, excited, normal] Ekdum fit, beta! Dussehra pe yahi pehenna. (A perfect fit, beta! Wear this one for Dussehra.)
+# VOICE: Beta's line is reused exactly from the v3.1 take Sourabh liked (media/voice/old-v3/02-kisko.wav); not re-recorded.
 [BETA, sarcastic, normal] Fit toh hai, Mummy. Bas pata nahi kisko. (It fits, Mummy. I just don't know whom.)
+# SEE: pause, a scooter horn outside fills it.
+# HOLD 0.4
+
+# ===== S2. Her logic (0:07 to 0:18) =====
+# SOUND: a light playful music track starts softly under the voices; street and shop sound stays under it.
+[MUMMY, warm, normal] Bada kahan hai? Abhi toh badh rahe ho. (Where is it big? You are still growing.)
+# SEE: Beta pats his own stomach, deadpan (he jokes about himself; Mummy never looks at his body).
+[BETA, deadpan, normal] Mummy, main nineteen ka hoon. Height ruk gayi hai. Ab sirf width mein badh raha hoon. (Mummy, I am nineteen. My height has stopped. Now I only grow in width.)
+# SEE: Mummy happy, case closed, a little wave of the hand.
+[MUMMY, happy, fast] Toh? Badh toh rahe ho. (So? You are growing.)
+# SEE: she wins with his own joke.
 # HOLD 0.6
-# SEE: he lifts one arm: the shop's size tag dangles from the sleeve cuff, swinging below his hidden hand: "XL".
-#   Stickers: "XL??" and, on the toran, "Kal mela!"
-[BETA, exasperated, fast] XL?! (XL?!)
-# SEE: Mummy only smiles, very calm. A little too calm.
-# HOLD 0.4
 
-# ===== S2. AAJ SUBAH: kitchen, bright daylight (the AI moment, about 12 s from question to answer) =====
-# SEE: sticker "Aaj subah". Bright kitchen, a clearly different light. Mummy, purse on her shoulder, about to leave for
-#   the market. Beta in his T-shirt in the doorway, a cloth measuring tape still round his neck, phone held out to her
-#   with ChatGPT open (our own screen, no logo).
-[BETA, playful, normal] Is baar kurta pehenna hai, Mummy, usmein rehna nahi. Isse poochh lo. (This time I want to wear a kurta, Mummy, not live in one. Ask this.)
-# SEE: Mummy takes the phone and types with one finger, reading aloud as she types. Screen: "Chhati 38 inch. Kurta
-#   kaunsa size?"
-[MUMMY, plain, normal] Chhati thirty-eight inch. Kurta kaunsa size? (Chest thirty-eight inches. Which kurta size?)
-# SEE: the reply builds in big type: "M". Then ONE line under it: "Brand ka size chart dekho".
-[CHATGPT, warm, normal] Aam taur pe M. Brand ka size chart bhi dekh lijiye. (Usually M. Do check the brand's size chart too.)
-[MUMMY, playful, fast] Haan haan, samajh gayi. (Yes, yes, got it.)
-# SEE: she hands the phone back and walks out, purse swinging.
-# HOLD 0.4
-
-# ===== S3. Back to now: her logic, and his last stand =====
-# SEE: hard cut back to the living room, Beta in the XL, the tag swinging from his cuff.
-[BETA, frustrated, normal] Mummy, M bola tha na? (Mummy, it said M, didn't it?)
-[MUMMY, sweet, normal] Haan, suna tha maine. (Yes, I heard it.)
-# HOLD 0.3
-[MUMMY, sweet, normal] Par bada kahan hai? Abhi toh badh rahe ho, beta. (But where is it big? You're still growing, beta.)
-# SEE: COMIC CUTAWAY, about 1.8 s, warm faded tint, caption "Tab bhi": the same little face, Beta at about 7, at the
-#   mela in a mustard kurta that reaches his ankles, sleeves flopping a foot past his hands, gola stick poking out of a
-#   cuff, grinning gap-toothed. Pop. Hard cut back.
-# HOLD 1.8
-# SEE: Beta pats his OWN stomach, deadpan, joking at himself. Mummy keeps her eyes on his face, never on his body.
-[BETA, deadpan, normal] Mummy, main nineteen ka hoon. Height ruk gayi hai. Ab sirf width mein badh raha hoon. (Mummy, I'm nineteen. My height has stopped. Now I only grow in width.)
-[MUMMY, happy, normal] Toh? Badh toh rahe ho. (So? You ARE growing.)
-# HOLD 0.6
-# SEE: she beams, case closed, and reaches for his cuff to fold it. He pulls his arm back, chin up, proud.
-[BETA, sarcastic, normal] Rehne do, Mummy. Main manage kar lunga. (Leave it, Mummy. I'll manage.)
-# SEE: he tries to fold the cuff himself with the other sleeve-covered hand; it unrolls straight back. He pretends
-#   that was fine. About 1.5 s, silent.
-# HOLD 0.4
-
-# ===== S4. THE TURN: present day only (silent, no stickers, no pops) =====
-# SEE: Beta sits, dignified, and picks up his chai from the side table. The sleeve slides down over his fingers and the
-#   cuff dips straight into the tea. Small "plop". He lifts it out, dripping, and looks at it.
-[BETA, deadpan, normal] Lo. Kurta meri chai pee gaya. (There. The kurta drank my tea.)
-# SEE: Mummy, without a word, takes the cup out of his hand, sets it down, takes his wrist. This time he lets her.
-#   Soft warm music comes in. She folds the sleeve once, twice. Pats the cuff. (Both about half the frame; room visible.)
-# HOLD 0.8
-# SEE: before she reaches for it, Beta lifts his other arm to her on his own: surrender. Hold on the arm held out
-#   between them, then on his face (sheepish, a little soft) and hers (a small surprised smile she hides at once).
-# HOLD 1.5
-# SEE: she folds it. Once, twice. Pat. She puts the chai back in his hand; his fingers close round the cup, free. He
-#   sips. Neither says anything.
+# ===== S3. The AI line (0:18 to 0:26): his last weapon =====
+# SEE: Beta shakes one hand out of the sleeve to reach his phone, turns the screen to her, triumphant. Screen (our own
+#   chat design, no logo), held 1.5 s: "Chhati 38 inch. Kurta kaunsa size?", a big "M", and under it:
+#   "M kurte mein pehle se jagah hoti hai".
+[BETA, excited, fast] Aur ChatGPT ne bhi M bola hai! (And ChatGPT also said M!)
+# SEE: Mummy gently pushes the phone aside with one finger, warmly, and straightens his collar.
+[MUMMY, sweet, normal] ChatGPT ne tumhe bachpan mein dekha hai? (Has ChatGPT seen you as a child?)
+# SEE: he has no answer. Sticker "Game over". He slowly lowers the phone.
 # HOLD 0.8
 
-# ===== S5. The mela, next evening (short coda, the biggest laugh) =====
-# SEE: the mela at dusk, full colour: lights, jhoola, a tall Ravan far back, loudspeaker bhajan. Beta in the mustard
-#   kurta, cuffs folded, a kala khatta gola in his hand. Beta busy with his gola (eyes on it). Mummy beside him on her own
-#   phone, typing with one finger in SILENCE, a sly glance at him, the morning prompt with one number changed. The
-#   screen holds about 1 s, readable:
-#   "Chhati 42 inch. Kurta kaunsa size?"
-[CHATGPT, warm, normal] Aam taur pe XL. (Usually XL.)
-# SEE: she turns the phone to him, beaming, her thumb pressed over just the "42": the big "XL" shows.
-# HOLD 0.6
-# SEE: Beta squints, lifts her thumb off the screen with one finger, reads the "42".
-[BETA, surprised, fast] Forty-two?! Mummy, thirty-eight hai! (Forty-two?! Mummy, it's thirty-eight!)
-[MUMMY, sweet, normal] Aaj thirty-eight hai. (Today it's thirty-eight.)
-# HOLD 1.0
-# SEE: he stares at her; she pockets the phone, all innocence. He bursts out laughing. The crowd thickens near the
-#   Ravan; before she reaches for him, he holds out his free hand to her. She takes it. They walk into the lights,
-#   backs to camera, his folded cuffs swinging. LAST IMAGE.
+# ===== S4. The other mirror (0:26 to 0:36): he sees himself =====
+# SOUND: the playful music stays, a little lower; shop chatter and a far-off dhol under it.
+# SEE: at the mirror right beside them, the other mom holds a big kurta against a little boy (about 7) already wearing
+#   one: hem down to his shins, sleeves swallowing his hands.
+[OTHER_MOM, warm, normal] Arre, abhi toh badh rahe ho, beta. (Oh, you are still growing, beta.)
+# SEE: Beta turns. The little boy has exactly Beta's suffering face. They look at each other.
 # HOLD 1.2
+# SEE: both boys at the same moment lift their arms and look at their empty sleeves. Same gesture, two sizes.
+# HOLD 0.8
 
-# ===== S6. Narrator close (over the last image, the two of them walking) =====
-[NARRATOR, warm, normal] Family group mein share karo. Aapki Mummy ka kaunsa dialogue aaj tak nahi badla? Comment mein batao, aur follow karo. (Share it in the family group. Which line of your Mummy's has never changed to this day? Tell us in the comments, and follow.)
+# ===== S5. The two moms, and the last laugh (0:36 to 0:45) =====
+# SEE: the two mothers notice each other. A knowing smile, mother to mother.
+[OTHER_MOM, friendly, normal] Kitne saal ka hai? (How old is he?)
+[MUMMY, proud, normal] Mera wala nineteen ka hai. Abhi bhi badh raha hai. (Mine is nineteen. Still growing.)
+# SEE: the other mom nods, impressed. Beta's face drops.
+# HOLD 0.5
+# SEE: Beta crouches next to the boy, resigned, like a senior giving advice.
+[BETA, tired, normal] Bhai... twelve saal baad bhi yahi sunoge. (Bro... twelve years later you will still hear this.)
+# HOLD 0.6
+# SEE: the boy grins. Beta holds up a sleeve-covered hand; the boy high-fives it with his own sleeve. Muffled "thup".
+#   The two moms burst out laughing; the warm music lifts on the high-five. The shop rush goes on behind them.
+
+# ===== S6. Narrator close (0:45 to 0:51) =====
+# SOUND: the music continues under the narrator, then ends cleanly on the end card.
+[NARRATOR, plain, normal] Ye video family group mein share karo. Mummy shopping pe kya kehti hain? Comment karo, aur follow karo. (Share this video in the family group. What does your Mummy say when shopping? Comment, and follow.)
+# SEE: end card, hold so "Follow" can be read.
 # HOLD 1.0
-
-
-# =====================================================================================================================
-# NOTES (v3)
-# =====================================================================================================================
-#
-# 1. Logline: Beta has Mummy ask ChatGPT his kurta size; it says M, she says "haan haan" and brings XL because he is
-#    "still growing". He refuses the fold out of pride until the sleeve drinks his chai; then he holds out the other
-#    arm himself. At the mela she asks ChatGPT the same question for a 42 chest and shows him only the answer.
-#
-# 2. Escalation in three lines:
-#    - The kurta is not his size; ChatGPT said M; she heard it, and says it is not big, he is still growing.
-#    - He says he only grows sideways now (his joke on himself); she takes it as proof: "Badh toh rahe ho."
-#    - He refuses the fold ("Aise hi theek hai"), the sleeve drinks his chai; at the mela she asks the AI about next
-#      year's chest and hides the number.
-#
-# 3. The turn: present day, silent. Planted in S3 (she reaches for his cuff, he pulls back out of pride). The cuff dips
-#    in his chai; this time he lets her fold it, and before she asks he holds out the other arm: a surrender. Held
-#    1.5 s on both faces. She hands his tea back; his fingers are free. Reciprocated at the mela: in the crowd he
-#    offers her his free hand before she reaches. Nobody says anything.
-#
-# 4. Laugh beats (in order):
-#    - "Fit toh hai, Mummy. Bas pata nahi kisko." (hook, medium)
-#    - "Is baar kurta pehenna hai, usmein rehna nahi." (small to medium)
-#    - "Haan haan, samajh gayi." then "Haan, suna tha maine. Par bada kahan hai? Abhi toh badh rahe ho, beta." with
-#      the "Tab bhi" cutaway (medium)
-#    - "Ab sirf chaudai mein badhta hoon." / "Toh? Badh toh rahe ho." (medium to big)
-#    - "Rehne do, Mummy. Aise hi theek hai." then "Lo. Meri chai kurta pee gaya." (medium; pride, then the plop)
-#    - The thumb over "42" / "Bayalis?! Mummy, adtees hai!" / "Aaj adtees hai." (biggest, last third, about 72 s;
-#      the prompt is now seen before the thumb, so it reads at once)
-#
-# 5. Count: 146 spoken words (Mummy 41, Beta 62, ChatGPT 23, Narrator 20; by script: [SPEAKER] lines only, tags,
-#    inline cues and glosses removed). About 72 s of
-#    speech at 2 words per second. Written holds 11.4 s plus silent actions outside holds (tag lift, chai dunk, the
-#    S5 typing, the hand at the mela: about 4 s): about 88 s. AI beat (her question plus the answer): 6 + 19 = 25
-#    words, about 11 to 12 s. Trim order if long: the HOLD 0.3 and the two HOLD 0.4s first.
-#
-# 6. Honest weakest point: the AI moment is still the reel's slowest stretch and the most "explained". The true answer
-#    (M, already four inches bigger, check the brand's chart) is useful, but it is 19 spoken words in an otherwise
-#    quick reel, and two v2 panelists nearly scrolled or heard "an ad" at 12 to 14 s. Everything else now rests on
-#    planted props; this beat rests only on the viewer wanting the tip. Second: the turn still carries the heart
-#    without memory (only the 1.8 s comic cutaway sets up "to her he is still seven"), so the 1.5 s hold on the two
-#    faces must be drawn well.
-#
-# 7. Agreed fixes taken (coordinator's list, from the v2 reviews):
-#    1) Fold planted: in S3 she reaches for his cuff and he pulls back. Wording changed from the proposed "Modna mat,
-#       Mummy. Wapas karna hai." to "Rehne do, Mummy. Aise hi theek hai.": "wapas karna hai" means returning her gift,
-#       which breaks the brief's rule (he never refuses her gift; viewers hated him after part 1). Pride ("it's fine
-#       like this", plainly not fine) keeps him likeable, echoes the hook's "Fit toh hai", and the chai dunk breaks it.
-#       The offered arm now reads as surrender.
-#    2) Hook line is now "XL? Mummy, ye mere naap ka nahi hai."; the AI is not named before S2. The phone held up as
-#       evidence is cut. S3 opens with one plain question, "Mummy, M bola tha na?", so "Haan, suna tha maine" (kept)
-#       has its cue.
-#    3) Mela: she retypes the morning prompt with one number changed, on her own phone, readable about 1 s; her thumb
-#       covers only the "42". ChatGPT's "Aam taur pe XL" is true to run 2 ("generally best"), a full phrase rather than
-#       the bare "Toh XL" the panel found unreal.
-#    4) "Tab bhi" cutaway lengthened to about 1.8 s, same face as Beta's so it reads as him.
-#    5) Gola drop and the "Logic: Mummy" sticker cut. "Bilkul. Bada nahi lungi" is now "Haan haan, samajh gayi."
-#       (playful, not a promise). "Haan, suna tha maine" kept.
-#    6) XL tag hangs from the sleeve cuff.
-#    7) Chai cup on the side table in S1; measuring tape round Beta's neck in S2.
-#    8) Mela hand-offer is the last image; the 1.5 s hold on the two faces kept; about 88 s.
-#    Also, by the real run: ChatGPT's morning line no longer says "bada mat lijiye" (the run never said it); it says
-#    what the run said: M, the kurta is already cut bigger (42 vs 38, "chaar inch"), check the brand's chart.
-#    Nothing else reopened.
-#
-# 8. Do-not-repeat check, re-run 2026-10-12 against all four projects/*/script-roman.txt (ac-16, fridge-dinner-v2,
-#    mummy-birthday, mummy-birthday-2), spoken lines and SEE devices.
-#    Result: PASS.
-#    - New v3 lines checked: "ye mere naap ka nahi", "M bola tha na", "haan haan, samajh gayi", "rehne do", "aise hi
-#      theek hai", "kaunsa size". No reuse. "Haan haan" opens part 1's distracted "Haan haan... theek lag rahi ho"
-#      (Beta, ignoring her); here it is Mummy, playful, a different speaker and sense. "Theek hai" appears in part 2
-#      ("Sab theek hai", Mummy hiding hurt); here it is Beta's pride, a common phrase in a different beat.
-#    - Part 2's flashback-mirror device: not used (no flashback block, no recreated pose; the cutaway is comic and not
-#      mirrored).
-#    - AC reel's referee: not used; the AI is no longer named in the hook, and his reason is his own plan.
-#    - Fridge reel's Mummy turning to the AI herself: structural echo, flagged in v2; motive and outcome differ.
-#    - Part 2 feeding beat: none (the gola is only held).
-#    - AI use (size from a chest measurement) is new; share ask is "share karo" to a place, not "X ko bhejo" or "us
-#      bhai ya behen"; no doubting the phone, no "jugaad", one CTA chain; the last beat is his offered hand, not a
-#      Mummy put-down. No "ek size bada lo", "agle saal bhi chalega" never said aloud.

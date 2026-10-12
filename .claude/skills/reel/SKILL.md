@@ -36,7 +36,7 @@ Improve this file after every reel.
 5 storyboard director agent + critic (shots, silent beats, sound, safe zones)   gate: critic 8/10
 6 art        sheets -> 2x2 grids -> crop -> upscale_art.sh                        gate: contact sheet checked
              talking panels -> one mouth grid each -> align_mouths.py            gate: check.png clean
-7 sound      free SFX (Commons CC0/PD, Kenney CC0, synthesized) + MacLeod music
+7 sound      reel-sound skill (sound sheet, free SFX, CC BY music, one reel-wide mix)
 8 scenes     make_specs.py, 4 parallel scene agents                               gate: each snapshotted, lint 0
 9 render     draft -> fresh reviewer -> fixes (x2 to 3) -> pre-publish -> final  gate: postable, aim 8/10
                                                                                   gate: safe-zone sheet clean
@@ -131,15 +131,9 @@ python3 scripts/eleven_dialogue.py projects/<reel>/script-hi.txt projects/<reel>
   download only after the new image's alt appears (a too-early fetch saved the previous grid).
 
 ### 7. Sound and music
-- SFX from Wikimedia Commons (CC0 / public domain / CC BY only, generic User-Agent, no personal
-  email), Kenney CC0 packs, or synthesized (numpy/ffmpeg). Never sites whose robots.txt forbids
-  audio downloads (BigSoundBank). Files in `media/sfx/` with `CREDITS.md`; `build_mix.py` looks
-  there before the shared library.
-- Music: Kevin MacLeod (incompetech, CC BY 4.0). A lively track for the fight, a lighter one for
-  the release, joined with a 0.6 s crossfade into ONE file of exactly the reel's length (rebuild
-  it whenever the length changes, or the mixer loops it). Keep the builder as a script with the
-  length and the switch point as variables (`media/sfx/make/music.sh` in the fridge remake);
-  `build_mix.py` plays a file within 1 s of the reel's length as it is (no trim, no loop).
+- Load the **reel-sound** skill: sources and licences, sound sheet per scene, modes, ambience, music
+  ducking, impacts, loudness. Commons downloads use a generic User-Agent (no personal email); files
+  go in `media/sfx/` with `CREDITS.md`, where `build_mix.py` looks before the shared library.
 
 ### 8. Scenes
 - `python3 scripts/make_specs.py projects/<reel>`; four agents in one message
@@ -268,9 +262,7 @@ The title must read as natural Hindi on its own: no half-phrases.
   no stickers, pops, bouncy easing or comic sounds, cooler grade, real quiet sounds only). Research:
   `docs/research/sad-emotion-visuals.md`, `sad-emotion-sound.md`, `emotional-shorts-pacing.md`; post-mortem in the
   reel's `POSTMORTEM.md`. No tears: sadness in the face only. The voice track needs real pauses for the holds.
-- **Music:** ONE reel-wide mix, slow equal-power crossfades (never a hard stop), ducked 15 to 18 dB under speech and
-  rising to about 8 dB under in gaps; never a looped room tone (reads as a machine). Pick tracks by ear with him on a
-  listening page with previews over the real voice.
+- **Music and room sound:** the **reel-sound** skill (one reel-wide mix, crossfades, ducking, no looped tone).
 - **Never warp part of a still** (hand waves, sways, bobs shake the room); swap drawn poses or use whole-panel moves.
   Gestures only on the speaker's own line; continuity of props and outfits across scenes.
 - **Agents do the work**, with a written builder brief and a fresh reviewer per scene and for the full reel; show him

@@ -3,7 +3,7 @@
 Why: the creator wants us to mix like a sound engineer, not only pick sounds. This doc adds what
 `sad-emotion-sound.md` (sad cues, track shortlist, ducking levels), `sad-music-backup.md` and the
 reel skill section 7 do not already cover: perspective, impacts and limiting, music cue craft,
-room sound, emotion craft, phone playback. The draft checklist for agents is `sound-skill-draft.md`.
+room sound, emotion craft, phone playback. The checklist for agents is the reel-sound skill (`.claude/skills/reel-sound/`).
 
 Tags, as in `sad-emotion-sound.md`: a URL is the source; [obs] is our own inference or physics we
 derived, a starting point to test by ear. [summary] means the number came from a search-result

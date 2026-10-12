@@ -7,6 +7,8 @@ Cast: MUMMY, BETA (19), OTHER MOM (new voice, about 35), LITTLE BOY (about 7, si
 NARRATOR (closing ask only). "Sticker" = small Hinglish text that pops on with a tiny "pop" sound.
 v5.2 (Sourabh): no Ravan poster (he is the villain; nobody displays him), no tag-snapping (nobody removes a tag
 before buying): the hook is the trial-room curtain, and the shop is a full festival-rush scene with layered sound.
+v5.3 (Sourabh after hearing S1): S1 back to the first version's sarcasm ("Fit toh hai, Mummy. Bas pata nahi
+kisko.", the v3.1 take reused as is), Mummy opens "Ekdum fit, beta!", and S2 opens "Bada kahan hai?" (answers it).
 v5.1 = v5 plus the fixes the panel and both critics agreed on (reviews: panel 8/7/8, director 6.3, Codex 5.7).
 
 ---
@@ -27,9 +29,8 @@ NO music track yet (the festival sound is the music).
 1. **SRRRK** at 0 s: the trial-room curtain rings slide open. Beta steps out to show her. The camera rises fast
    (about 1.5 s) from his sports shoes, up a mustard kurta hem below his knees, sleeves hanging past his fingers, to
    **his face**: deadpan, suffering. Mummy, waiting outside the trial room with two more packets in her arms, lights up.
-   Sticker in the corner: **"Dussehra shopping"**.
-   **MUMMY:** Perfect, beta! Dussehra pe yahi pehenna.
-2. **BETA:** Kya yaar Mummy, main bada ho gaya hoon. Ab toh sahi size dila do.
+   **MUMMY** (delighted, proud): Ekdum fit, beta! Dussehra pe yahi pehenna.
+2. **BETA** (sarcastic, deadpan): Fit toh hai, Mummy. Bas pata nahi kisko.
    *Pause 0.4 s. A scooter horn outside fills it.*
 
 ## S2. Her logic (0:07 to 0:18)
@@ -37,7 +38,7 @@ NO music track yet (the festival sound is the music).
 **Sound:** a light playful music track starts softly under the voices; the street and shop sound stays under it,
 a little lower (traffic, chatter, packets), so the festival never disappears.
 
-3. **MUMMY** (warm, matter-of-fact): Bada kahan hua hai? Abhi toh badh rahe ho.
+3. **MUMMY** (warm, matter-of-fact): Bada kahan hai? Abhi toh badh rahe ho.
 4. Beta pats his own stomach, deadpan (he jokes about himself; Mummy never looks at his body).
    **BETA:** Mummy, main nineteen ka hoon. Height ruk gayi hai. Ab sirf width mein badh raha hoon.
 5. **MUMMY** (happy, case closed, a little wave of the hand): Toh? Badh toh rahe ho.

@@ -1,0 +1,50 @@
+# Reel five "Twelve saal baad bhi" (Navratri kurta). Hindi voice script v5.3, from script-roman.txt v5.3 (same words, same order).
+# Speakers: MUMMY, BETA (family take, stability 0.0), OTHER_MOM (NEW: needs a cast.json voice, and the speaker
+#   regex in eleven_dialogue.py / split_take.py is [A-Z]+, which skips OTHER_MOM silently), NARRATOR (own take, STABILITY=0.5).
+# Numbers spoken in English, written in Latin (nineteen, twelve). English words people say stay Latin.
+# Hook device: tilt-up reveal on the trial-room curtain sound.
+
+# ===== S1. The reveal: readymade clothes shop, evening rush during Navratri =====
+# SEE: SRRRK curtain at 0 s; camera rises from his shoes to his face (about 1.5 s); Mummy lights up.
+# LEAD 1.5
+[MUMMY, excited, normal] एकदम fit, बेटा! दशहरा पे यही पहनना।
+# VOICE: reused exactly from old-v3/02-kisko.wav (not re-recorded).
+[BETA, sarcastic, normal] Fit तो है, मम्मी। बस पता नहीं किसको।
+# SEE: pause, a scooter horn outside fills it.
+# HOLD 0.4
+
+# ===== S2. Her logic =====
+[MUMMY, warm, normal] बड़ा कहाँ है? अभी तो बढ़ रहे हो।
+# SEE: Beta pats his own stomach, deadpan.
+[BETA, deadpan, normal] मम्मी, मैं nineteen का हूँ। Height रुक गई है। अब सिर्फ़ width में बढ़ रहा हूँ।
+[MUMMY, happy, fast] तो? बढ़ तो रहे हो।
+# HOLD 0.6
+
+# ===== S3. The AI line =====
+# SEE: phone screen: "Chhati 38 inch. Kurta kaunsa size?", a big "M", "M kurte mein pehle se jagah hoti hai".
+[BETA, excited, fast] और ChatGPT ने भी M बोला है!
+# SEE: Mummy pushes the phone aside with one finger, straightens his collar.
+[MUMMY, sweet, normal] ChatGPT ने तुम्हें बचपन में देखा है?
+# SEE: sticker "Game over". He lowers the phone.
+# HOLD 0.8
+
+# ===== S4. The other mirror =====
+# SEE: the other mom holds a big kurta against a little boy (about 7) already swallowed by one.
+[OTHER_MOM, warm, normal] अरे, अभी तो बढ़ रहे हो, बेटा।
+# SEE: Beta and the boy look at each other: same suffering face.
+# HOLD 1.2
+# SEE: both lift their arms and look at their empty sleeves.
+# HOLD 0.8
+
+# ===== S5. The two moms, and the last laugh =====
+[OTHER_MOM, friendly, normal] कितने साल का है?
+[MUMMY, proud, normal] मेरा वाला nineteen का है। अभी भी बढ़ रहा है।
+# HOLD 0.5
+# SEE: Beta crouches next to the boy.
+[BETA, tired, normal] भाई... twelve साल बाद भी यही सुनोगे।
+# HOLD 0.6
+# SEE: sleeve high-five, muffled "thup"; the moms laugh.
+
+# ===== S6. Narrator close =====
+[NARRATOR, plain, normal] ये video family group में share करो। मम्मी shopping पे क्या कहती हैं? Comment करो, और follow करो।
+# HOLD 1.0
