@@ -42,6 +42,8 @@ words, and retired rules: `EVIDENCE.md` (read on demand).
 - **Every scene is a full place:** what is around them, who else is there, and its layered sound (traffic, crowd,
   festival music far off). Write it in the director's read.
 - **Never replay what viewers already saw** (a scold, a voice note, a recap). **A joke prop stays a joke.**
+- **Names:** the name "Sourabh" is heard exactly once per reel, where a real person would say it (reel five: Mummy calling
+  him out of the trial room, "Sourabh, ho gaya? Bahar niklo!"), never repeated, never decorative; Mummy calls him "Beta" (Sourabh 2026-10-12).
 - **Mummy:** calls the son "Beta"; never adds to his guilt; hides her own hurt from him; cares at once even when hurt.
   Jokes aim at the situation or the son, never mock her.
 - **Payoff is an act or object, not a sentence.** Nobody says how they feel; the narrator never explains it.
@@ -95,8 +97,11 @@ words, and retired rules: `EVIDENCE.md` (read on demand).
 ## Ending
 
 - Characters end on the punchline or gesture; a short warm coda after the peak; end high, never on a tear.
-- **The narrator speaks the closing ask:** a named share ask, ONE open comment question about the viewer's own life
-  ("Aap Sourabh hote toh?"), then follow. Never "comment a word or number".
+- **The narrator speaks the closing ask, share first** (Sourabh 2026-10-12: share is the most valuable): short (about
+  3 to 4 s) because the biggest drop is at the CTA: it starts over the story's last laugh (reel five: a slow soft laugh,
+  then "Aapki Mummy bhi aisa karti hain? Share karo, comment mein batao, aur follow karo."). Order: share, comment,
+  follow. The narrator's ask has power (viewers do what he asks), so the comment ask is a real question about the
+  viewer's own life, never a bare "comment karo". Never "comment a word or number".
 
 ## Do-not-repeat check (before showing him)
 

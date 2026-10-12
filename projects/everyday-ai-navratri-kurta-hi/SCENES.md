@@ -20,6 +20,8 @@ No music in S1; a light playful track from S2, ducked under every line.
 0. Festival street opener (1.8 s): the camera glides from the lit Durga pandal across the market road (string lights,
    marigold, garba girls with dandiya sticks, a scooter, a rickshaw, balloons) to our shop's open front and pushes in
    to the closed maroon curtain at the back. Real street sound, a far real dhol, a rickshaw bell, the scooter.
+   As the camera reaches the curtain, Mummy's voice from just outside the trial room (off screen, the curtain on screen):
+   **MUMMY:** Sourabh, ho gaya? Bahar niklo!
 1. Cut (the beds hand over, no curtain sound): low shot on his shoes and the too-long hem, a fast whip up (soft
    whoosh) to his deadpan face in the oversized mustard kurta.
 2. Over Beta's shoulder, his giant sleeve in front: Mummy, delighted, two kurta packets in her arm.
@@ -62,26 +64,25 @@ No music in S1; a light playful track from S2, ducked under every line.
     **MUMMY** (pitying, soft): Haye... bechare ke toh haath hi nahi dikh rahe.
 13. Her eyes go slowly from the boy's empty sleeves to her own son's empty sleeves. *Hold 1 s: she has caught herself.*
 14. Beta lifts both arms exactly like the boy, sleeves flopping.
-    **BETA** (deadpan): Haan, Mummy. Bechara.
+    **BETA** (deadpan): Haan, Mummy. Dono bechare.
 
 ## S5. Both laugh (0:39 to 0:42)
 
 15. Mummy bursts out laughing and swats his arm.
-    **MUMMY:** [laughs] Chal hatt!
+    (No line: Mummy just bursts out laughing; Beta laughs with her.)
     Beta laughs too. The little boy lifts a floppy sleeve at Beta; Beta lifts his back. The music lifts.
 
 ## S6. Narrator close (0:42 to 0:48)
 
 16. The camera pulls back and rises over the whole busy shop (other mothers holding too-big clothes against their
     kids too).
-    **NARRATOR** (calm, plain): Ye video family group mein daal do. Aapki Mummy ne kaunsa kapda "fit ho jayega" bolke dilaya
-    tha? Comment karo, aur follow karo.
+    **NARRATOR** (starts over their laugh, a slow soft laugh, then calm): [laughs softly] Aapki Mummy bhi aisa karti hain? Share karo, comment mein batao, aur follow karo.
     *Hold 1 s on the end card.*
 
 ---
 
 **Laughs in order:** "main aur Papa dono" / "Bas phail raha hoon" / "Toh phailo na!" / "Sab XL hi le rahe hain" / the other mom's echo /
-"Haye... bechare" and her look / "Haan, Mummy. Bechara." (the biggest) / "Chup!" and the shared laugh.
+"Haye... bechare" and her look / "Haan, Mummy. Dono bechare." (the biggest) / "Chup!" and the shared laugh.
 **Cut from the three drafts:** the scoreboard, "Height ruk gayi hai", "Second opinion lete hain", the "L packet" coda,
 the twelve-years line, the moms' age exchange.
 **Fallback if "Bechara" reads as Beta being mean:** the other mother adds "Agle saal, ekdum fit!" and the boy answers a

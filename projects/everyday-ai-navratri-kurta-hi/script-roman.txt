@@ -1,28 +1,32 @@
-# Reel five "Bechara" (Navratri kurta). Script v6.3 (romanized, English gloss), 2026-10-12.
-# Words exactly as SCENES.md v6.3 (Sourabh rewrote S2, moved the Papa joke into S1 and cut "Chup karo", naturalness pass on S3 to S6;
+# Reel five "Bechara" (Navratri kurta). Script v6.5 (romanized, English gloss), 2026-10-12.
+# Words exactly as SCENES.md v6.5 (Sourabh rewrote S2, moved the Papa joke into S1, cut "Chup karo", added Mummy's opener call,
+#   S5 is laughter only, short narrator close;
 #   Sourabh's shop spine; the AI beat is the online price check,
 #   real run media/runs/2026-10-12-price-compare.md). Older scripts: git history and media/voice/old-v3/.
-# S1: Mummy's line is recorded (s1b take 3, kept); Beta's S1 line is NEW in v6.3 (media/voice/v6/s1-beta/).
+# S1: Mummy's "Ekdum fit" is recorded (s1b take 3, kept); her opener call is NEW in v6.5; Beta's S1 line is v6.3.
 # Cast (speaker keys in brand/voice/cast.json): MUMMY, BETA (19, modern Hinglish), OTHERMOM (about 35, new voice),
 #   BOY (about 7, new voice, three words), NARRATOR (closing ask only, own take at STABILITY=0.5). ChatGPT: screen only.
 # Places: Beta always LEFT, Mummy RIGHT, the other mother and the little boy at the second mirror further right.
 # Register: Mummy says "tum" and "beta"; Beta says "Mummy". Numbers spoken in English (nineteen). Light comedy.
 # Holds below are only the ones SCENES.md writes.
 
-# ===== S1. The reveal (0:00 to 0:09): busy readymade shop, Navratri evening rush =====
+# ===== S1. Festival street, then the reveal (0:00 to 0:11): busy readymade shop, Navratri evening rush =====
 # SEE: SRRRK, the trial-room curtain opens. Low shot on his shoes and the too-long hem, quick tilt up to his deadpan
 #   face in the oversized mustard kurta. Over his shoulder: Mummy, delighted, two kurta packets in her arm.
 # SOUND: street traffic through the open front (scooter horns, a rickshaw bell), crowd chatter, packets, the shop boy
 #   calling, a far dhol from the pandal. No music in S1.
+# SEE: opener (1.8 s): street push to the shop's closed curtain; Mummy calls from just outside the trial room (off screen).
+[MUMMY, warm, normal] [calling out] Sourabh, ho gaya? Bahar niklo! (Sourabh, are you done? Come out!)
+# SEE: cut, low shot on his shoes, fast whip up to his face (the lead below is inside the recorded "Ekdum fit" beat).
 # LEAD 1.5
 [MUMMY, excited, normal] Ekdum fit, beta! Dussehra pe yahi pehenna. (A perfect fit, beta! Wear this one for Dussehra.)
 # SEE: Beta at eye level, arms a little out, sleeves swallowing his hands.
-# VOICE: NEW line 2026-10-12 (record; match the sarcastic deadpan of old-v3/02-kisko.wav).
+# VOICE: v6.3 line (media/voice/v6/s1-beta take 2), matched to the sarcastic deadpan of old-v3/02-kisko.wav.
 [BETA, sarcastic, normal] Haan Mummy, ab toh main aur Papa dono yahi pehnenge. (Sure, Mummy, now Papa and I will both wear this one.)
 # SEE: pause, a scooter horn outside fills it.
 # HOLD 0.4
 
-# ===== S2. Her logic (0:09 to 0:20) =====
+# ===== S2. Her logic (0:11 to 0:20) =====
 # SOUND: a light playful track starts, ducked under every line.
 # SEE: Mummy tugs the shoulder seam of his kurta into place, as if that fixes it. A small "XL" sticker points at it.
 [MUMMY, warm, normal] Abhi bada lag raha hai. Diwali tak fit ho jayega. (It looks big now. It will fit by Diwali.)
@@ -57,15 +61,16 @@
 # HOLD 1.0
 # SEE: Beta lifts both arms exactly like the boy, sleeves flopping.
 # VOICE: deadpan in his normal register; tagged sarcastic (the deadpan tag dropped him to about 87 Hz, gruff, in v6.1).
-[BETA, sarcastic, normal] Haan, Mummy. Bechara. (Yes, Mummy. Poor thing.)
+[BETA, sarcastic, normal] Haan, Mummy. Dono bechare. (Yes, Mummy. Both of us, poor things.)
 
 # ===== S5. Both laugh (0:39 to 0:42) =====
 # SEE: Mummy bursts out laughing and swats his arm. Beta laughs too. The boy lifts a floppy sleeve at Beta; Beta lifts
 #   his back. The music lifts.
-[MUMMY, plain, fast] [laughs] Chal hatt! (Oh, go on with you!)
+[MUMMY, plain, fast] [laughs] (No words: she bursts out laughing; Beta laughs with her. About 1.5 s.)
 
 # ===== S6. Narrator close (0:42 to 0:48) =====
 # SEE: the camera pulls back and rises over the whole busy shop (other mothers holding too-big clothes against their kids).
-[NARRATOR, plain, normal] Ye video family group mein daal do. Aapki Mummy ne kaunsa kapda "fit ho jayega" bolke dilaya tha? Comment karo, aur follow karo. (Drop this video in the family group. Which piece of clothing did your Mummy buy you saying "it will fit"? Comment, and follow.)
+# VOICE: his own take at STABILITY=0.5; starts over the end of their laugh (about 0.5 s overlap). About 3 to 4 s.
+[NARRATOR, warm, normal] [laughs softly] Aapki Mummy bhi aisa karti hain? Share karo, comment mein batao, aur follow karo. (Does your Mummy do this too? Share, tell us in the comments, and follow.)
 # SEE: end card, hold so "Follow" can be read.
 # HOLD 1.0
