@@ -1,12 +1,13 @@
-# Reel five "Bechara" (Navratri kurta). Script v6.1 (romanized, English gloss), 2026-10-12.
-# Words exactly as SCENES.md, director's read v6.1 (Sourabh's shop spine; the AI beat is the online price check,
+# Reel five "Bechara" (Navratri kurta). Script v6.2 (romanized, English gloss), 2026-10-12.
+# Words exactly as SCENES.md v6.2 (Sourabh rewrote S2, added the Papa exchange, naturalness pass on S3 to S6;
+#   Sourabh's shop spine; the AI beat is the online price check,
 #   real run media/runs/2026-10-12-price-compare.md). Older scripts: git history and media/voice/old-v3/.
 # S1 is APPROVED AND RECORDED (media/voice/s1-voice.wav): Mummy's new take (s1b take 3) and Beta's v3.1 line reused.
 # Cast (speaker keys in brand/voice/cast.json): MUMMY, BETA (19, modern Hinglish), OTHERMOM (about 35, new voice),
 #   BOY (about 7, new voice, three words), NARRATOR (closing ask only, own take at STABILITY=0.5). ChatGPT: screen only.
 # Places: Beta always LEFT, Mummy RIGHT, the other mother and the little boy at the second mirror further right.
 # Register: Mummy says "tum" and "beta"; Beta says "Mummy". Numbers spoken in English (nineteen). Light comedy.
-# Holds below are only the ones SCENES.md writes. About 42 s.
+# Holds below are only the ones SCENES.md writes.
 
 # ===== S1. The reveal (0:00 to 0:09): busy readymade shop, Navratri evening rush =====
 # SEE: SRRRK, the trial-room curtain opens. Low shot on his shoes and the too-long hem, quick tilt up to his deadpan
@@ -21,23 +22,27 @@
 # SEE: pause, a scooter horn outside fills it.
 # HOLD 0.4
 
-# ===== S2. Her logic (0:09 to 0:18) =====
+# ===== S2. Her logic (0:09 to 0:20) =====
 # SOUND: a light playful track starts, ducked under every line.
 # SEE: Mummy tugs the shoulder seam of his kurta into place, as if that fixes it. A small "XL" sticker points at it.
-[MUMMY, warm, normal] Bada kahan hai? Abhi toh badh rahe ho. (Where is it big? You are still growing.)
+[MUMMY, warm, normal] Abhi bada lag raha hai. Diwali tak fit ho jayega. (It looks big now. It will fit by Diwali.)
 # SEE: Beta pats his own stomach, deadpan (his joke on himself; Mummy never looks at his body).
-[BETA, deadpan, normal] Mummy, main nineteen ka hoon. Ab sirf width mein badh raha hoon. (Mummy, I am nineteen. Now I only grow in width.)
+[BETA, deadpan, normal] Mummy, main ab lamba nahi ho raha. Bas phail raha hoon. (Mummy, I'm not getting taller any more. I'm just spreading out.)
 # SEE: Mummy happy, case closed, a small wave of the hand.
-[MUMMY, happy, fast] Toh? Badh toh rahe ho. (So? You are growing.)
+[MUMMY, happy, fast] Toh phailo na! Fit ho jayega. (Then spread out! It will fit.)
 # SEE: she wins with his own joke.
 # HOLD 0.6
+# SEE: Beta flaps the empty sleeves at her, sarcastic.
+[BETA, sarcastic, normal] Mummy, sach batao. Ye mere liye le rahi ho ya Papa ke liye? (Mummy, tell me the truth. Are you buying this for me or for Papa?)
+# SEE: she gets the sarcasm, eyes narrowing, a tiny smile she hides.
+[MUMMY, playful, fast] [chuckles] Chup karo! (Oh, hush!)
 
-# ===== S3. His last weapon: online price (0:18 to 0:26) =====
+# ===== S3. His last weapon: online price (0:20 to 0:29) =====
 # SEE: he shakes one hand out of the sleeve, photographs the price tag on his cuff and sends it to ChatGPT.
-[BETA, confident, normal] Ruko. ChatGPT se online check karta hoon. (Wait. I'll check online with ChatGPT.)
+[BETA, confident, normal] Ek minute, Mummy. ChatGPT pe price check karta hoon. (One minute, Mummy. I'll do a price check on ChatGPT.)
 # SEE: screen, our own chat design, held about 2 s: the tag photo, "Online check kiya", the same kurta at about half
 #   the shop price with "XL: Sold out" next to it; other sites near the shop price. He turns the phone to her.
-[BETA, excited, fast] Mummy, online aadhe daam mein hai! (Mummy, it is half the price online!)
+[BETA, excited, fast] Mummy, online half price mein hai! (Mummy, it is half the price online!)
 # SEE: Mummy leans in and reads the small print.
 [MUMMY, plain, normal] XL... sold out. (XL... sold out.)
 # HOLD 0.4
@@ -45,25 +50,26 @@
 # SEE: he has nothing.
 # HOLD 0.6
 
-# ===== S4. The other mirror (0:26 to 0:35) =====
+# ===== S4. The other mirror (0:29 to 0:39) =====
 # SEE: at the second mirror, the little boy (about 7) in a kurta down to his shins, sleeves over his hands, tugs at it.
-[BOY, whiny, normal] Mummy, bada hai! (Mummy, it's big!)
+[BOY, whiny, normal] Mummyyy, ye bada hai! (Mummyyy, this is big!)
 # SEE: his mother tugs his shoulder seam, exactly as Mummy did.
-[OTHERMOM, warm, normal] Bada kahan hai? Abhi toh badh rahe ho! (Where is it big? You are still growing!)
+[OTHERMOM, warm, normal] Abhi bada lag raha hai. Diwali tak fit ho jayega! (It looks big now. It will fit by Diwali!)
 # SEE: Mummy turns, sees the boy, and her heart melts, without thinking.
-[MUMMY, tender, slow] Haye... bechare ke haath hi nahi dikh rahe. (Aww... the poor thing's hands don't even show.)
+[MUMMY, tender, slow] Haye... bechare ke toh haath hi nahi dikh rahe. (Aww... the poor thing, his hands don't even show.)
 # SEE: her eyes go slowly from the boy's empty sleeves to her own son's empty sleeves. She has caught herself.
 # HOLD 1.0
 # SEE: Beta lifts both arms exactly like the boy, sleeves flopping.
-[BETA, deadpan, normal] Haan, Mummy. Bechara. (Yes, Mummy. Poor thing.)
+# VOICE: deadpan in his normal register; tagged sarcastic (the deadpan tag dropped him to about 87 Hz, gruff, in v6.1).
+[BETA, sarcastic, normal] Haan, Mummy. Bechara. (Yes, Mummy. Poor thing.)
 
-# ===== S5. Both laugh (0:35 to 0:38) =====
+# ===== S5. Both laugh (0:39 to 0:42) =====
 # SEE: Mummy bursts out laughing and swats his arm. Beta laughs too. The boy lifts a floppy sleeve at Beta; Beta lifts
 #   his back. The music lifts.
-[MUMMY, plain, fast] [laughs] Chup! (Hush!)
+[MUMMY, plain, fast] [laughs] Chal hatt! (Oh, go on with you!)
 
-# ===== S6. Narrator close (0:38 to 0:44) =====
+# ===== S6. Narrator close (0:42 to 0:48) =====
 # SEE: the camera pulls back and rises over the whole busy shop (other mothers holding too-big clothes against their kids).
-[NARRATOR, plain, normal] Family group mein share karo. Aapke bachpan ka sabse bada kapda kaunsa tha? Comment karo, aur follow karo. (Share it in the family group. What was the biggest piece of clothing of your childhood? Comment, and follow.)
+[NARRATOR, plain, normal] Ye video family group mein daal do. Aapki Mummy ne kaunsa kapda "fit ho jayega" bolke dilaya tha? Comment karo, aur follow karo. (Drop this video in the family group. Which piece of clothing did your Mummy buy you saying "it will fit"? Comment, and follow.)
 # SEE: end card, hold so "Follow" can be read.
 # HOLD 1.0

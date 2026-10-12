@@ -1,7 +1,7 @@
-# Reel five "Bechara" (Navratri kurta). Hindi voice script v6.1, from script-roman.txt v6.1 (same words, same order).
+# Reel five "Bechara" (Navratri kurta). Hindi voice script v6.2, from script-roman.txt v6.2 (same words, same order).
 # Speakers: MUMMY, BETA, OTHERMOM, BOY (family take, stability 0.0), NARRATOR (own take, STABILITY=0.5).
-# Numbers spoken in English, written in Latin (nineteen). English words people say stay Latin (online, width,
-#   sold out, ChatGPT). XL is written "X L" so the voice says the two letters (Whisper heard "XL" this way in v3).
+# Numbers spoken in English, written in Latin (nineteen). English words people say stay Latin (online, half price,
+#   price check, ChatGPT, sold out, family group, video, fit). The boy's "Mummyyy" is drawn out. XL is written "X L" so the voice says the two letters (Whisper heard "XL" this way in v3).
 # S1 is recorded (media/voice/s1-voice.wav); the take files for S2 to S6 are media/voice/v6/family/family.txt and
 #   media/voice/v6/narrator/narrator.txt; media/voice/v6/assemble_v6.py builds full-v6.wav and listen-v6.html.
 
@@ -13,29 +13,31 @@
 # HOLD 0.4
 
 # ===== S2. Her logic =====
-[MUMMY, warm, normal] बड़ा कहाँ है? अभी तो बढ़ रहे हो।
-[BETA, deadpan, normal] मम्मी, मैं nineteen का हूँ। अब सिर्फ़ width में बढ़ रहा हूँ।
-[MUMMY, happy, fast] तो? बढ़ तो रहे हो।
+[MUMMY, warm, normal] अभी बड़ा लग रहा है। दिवाली तक fit हो जाएगा।
+[BETA, deadpan, normal] मम्मी, मैं अब लंबा नहीं हो रहा। बस फैल रहा हूँ।
+[MUMMY, happy, fast] तो फैलो ना! Fit हो जाएगा।
 # HOLD 0.6
+[BETA, sarcastic, normal] मम्मी, सच बताओ। ये मेरे लिए ले रही हो या पापा के लिए?
+[MUMMY, playful, fast] [chuckles] चुप करो!
 
 # ===== S3. His last weapon: online price =====
-[BETA, confident, normal] रुको। ChatGPT से online check करता हूँ।
-[BETA, excited, fast] मम्मी, online आधे दाम में है!
+[BETA, confident, normal] एक minute, मम्मी। ChatGPT पे price check करता हूँ।
+[BETA, excited, fast] मम्मी, online half price में है!
 [MUMMY, plain, normal] X L... sold out.
 # HOLD 0.4
 [MUMMY, happy, normal] देखा? सब X L ही ले रहे हैं।
 # HOLD 0.6
 
 # ===== S4. The other mirror =====
-[BOY, whiny, normal] मम्मी, बड़ा है!
-[OTHERMOM, warm, normal] बड़ा कहाँ है? अभी तो बढ़ रहे हो!
-[MUMMY, tender, slow] हाय... बेचारे के हाथ ही नहीं दिख रहे।
+[BOY, whiny, normal] मम्मीईई, ये बड़ा है!
+[OTHERMOM, warm, normal] अभी बड़ा लग रहा है। दिवाली तक fit हो जाएगा!
+[MUMMY, tender, slow] हाय... बेचारे के तो हाथ ही नहीं दिख रहे।
 # HOLD 1.0
-[BETA, deadpan, normal] हाँ, मम्मी। बेचारा।
+[BETA, sarcastic, normal] हाँ, मम्मी। बेचारा।
 
 # ===== S5. Both laugh =====
-[MUMMY, plain, fast] [laughs] चुप!
+[MUMMY, plain, fast] [laughs] चल हट!
 
 # ===== S6. Narrator close =====
-[NARRATOR, plain, normal] Family group में share करो। आपके बचपन का सबसे बड़ा कपड़ा कौनसा था? Comment करो, और follow करो।
+[NARRATOR, plain, normal] ये video family group में डाल दो। आपकी मम्मी ने कौनसा कपड़ा "fit हो जाएगा" बोलके दिलाया था? Comment करो, और follow करो।
 # HOLD 1.0

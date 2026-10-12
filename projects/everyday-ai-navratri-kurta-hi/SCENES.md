@@ -31,20 +31,23 @@ No music in S1; a light playful track from S2, ducked under every line.
 ## S2. Her logic (0:11 to 0:20)
 
 4. Mummy tugs the shoulder seam of his kurta into place, as if that fixes it. A small "XL" sticker points at the kurta.
-   **MUMMY** (warm, matter-of-fact): Bada kahan hai? Abhi toh badh rahe ho.
+   **MUMMY** (warm, matter-of-fact): Abhi bada lag raha hai. Diwali tak fit ho jayega.
 5. Beta pats his own stomach, deadpan (his joke on himself; Mummy never looks at his body).
-   **BETA:** Mummy, main nineteen ka hoon. Ab sirf width mein badh raha hoon.
-6. **MUMMY** (happy, case closed, a small wave of the hand): Toh? Badh toh rahe ho.
+   **BETA:** Mummy, main ab lamba nahi ho raha. Bas phail raha hoon.
+6. **MUMMY** (happy, case closed, a small wave of the hand): Toh phailo na! Fit ho jayega.
    *Pause 0.6 s: she wins with his own joke.*
+6b. Beta flaps the empty sleeves at her, sarcastic.
+   **BETA:** Mummy, sach batao. Ye mere liye le rahi ho ya Papa ke liye?
+   **MUMMY** (she gets the sarcasm, eyes narrowing, a tiny smile she hides): Chup karo!
 
 ## S3. His last weapon: online price (0:20 to 0:29)
 
 7. He shakes one hand out of the sleeve, photographs the price tag on his cuff with his phone and sends it to ChatGPT.
-   **BETA:** Ruko. ChatGPT se online check karta hoon.
+   **BETA:** Ek minute, Mummy. ChatGPT pe price check karta hoon.
 8. Screen (our own chat design, no real brand or site names, invented prices; held about 2 s): the tag photo, then
    "Online check kiya", a short list: the same kurta at about half the shop price, and next to it "XL: Sold out"; other
    sites near the shop price (true to the real run of 2026-10-12).
-   **BETA** (triumphant, turning the phone to her): Mummy, online aadhe daam mein hai!
+   **BETA** (triumphant, turning the phone to her): Mummy, online half price mein hai!
 9. Mummy leans in and reads the small print.
    **MUMMY:** XL... sold out.
    *Beat 0.4 s.*
@@ -54,11 +57,11 @@ No music in S1; a light playful track from S2, ducked under every line.
 ## S4. The other mirror (0:29 to 0:39)
 
 10. At the second mirror, the little boy (about 7) in a kurta down to his shins, sleeves over his hands, tugs at it.
-   **LITTLE BOY** (whiny): Mummy, bada hai!
+   **LITTLE BOY** (whiny): Mummyyy, ye bada hai!
 11. His mother tugs his shoulder seam, exactly as Mummy did.
-    **OTHER MOM:** Bada kahan hai? Abhi toh badh rahe ho!
+    **OTHER MOM:** Abhi bada lag raha hai. Diwali tak fit ho jayega!
 12. Mummy turns, sees the boy, and her heart melts, without thinking.
-    **MUMMY** (pitying, soft): Haye... bechare ke haath hi nahi dikh rahe.
+    **MUMMY** (pitying, soft): Haye... bechare ke toh haath hi nahi dikh rahe.
 13. Her eyes go slowly from the boy's empty sleeves to her own son's empty sleeves. *Hold 1 s: she has caught herself.*
 14. Beta lifts both arms exactly like the boy, sleeves flopping.
     **BETA** (deadpan): Haan, Mummy. Bechara.
@@ -66,15 +69,15 @@ No music in S1; a light playful track from S2, ducked under every line.
 ## S5. Both laugh (0:39 to 0:42)
 
 15. Mummy bursts out laughing and swats his arm.
-    **MUMMY:** [laughs] Chup!
+    **MUMMY:** [laughs] Chal hatt!
     Beta laughs too. The little boy lifts a floppy sleeve at Beta; Beta lifts his back. The music lifts.
 
 ## S6. Narrator close (0:42 to 0:48)
 
 16. The camera pulls back and rises over the whole busy shop (other mothers holding too-big clothes against their
     kids too).
-    **NARRATOR** (calm, plain): Family group mein share karo. Aapke bachpan ka sabse bada kapda kaunsa tha? Comment karo,
-    aur follow karo.
+    **NARRATOR** (calm, plain): Ye video family group mein daal do. Aapki Mummy ne kaunsa kapda "fit ho jayega" bolke dilaya
+    tha? Comment karo, aur follow karo.
     *Hold 1 s on the end card.*
 
 ---
