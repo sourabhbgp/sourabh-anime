@@ -135,8 +135,9 @@ python3 scripts/eleven_dialogue.py projects/<reel>/script-hi.txt projects/<reel>
   download only after the new image's alt appears (a too-early fetch saved the previous grid).
 
 ### 7. Sound and music
-- Load the **reel-sound** skill: sources and licences, sound sheet per scene, modes, ambience, music
-  ducking, impacts, loudness. Commons downloads use a generic User-Agent (no personal email); files
+- Load the **reel-sound** router (sources and licences, order of work, sound sheet, modes), then its sub-skills:
+  **sound-ambience** (beds, outside heard from inside, pauses), **sound-sfx-comedy** (foley, hits, comic timing),
+  **sound-mix** (voices, music ducking, loudness, phone check). Commons downloads use a generic User-Agent (no personal email); files
   go in `media/sfx/` with `CREDITS.md`, where `build_mix.py` looks before the shared library.
 
 ### 8. Scenes
@@ -266,7 +267,7 @@ The title must read as natural Hindi on its own: no half-phrases.
   no stickers, pops, bouncy easing or comic sounds, cooler grade, real quiet sounds only). Research:
   `docs/research/sad-emotion-visuals.md`, `sad-emotion-sound.md`, `emotional-shorts-pacing.md`; post-mortem in the
   reel's `POSTMORTEM.md`. No tears: sadness in the face only. The voice track needs real pauses for the holds.
-- **Music and room sound:** the **reel-sound** skill (one reel-wide mix, crossfades, ducking, no looped tone).
+- **Music and room sound:** the **reel-sound** router and its sub-skills (one reel-wide mix, crossfades, ducking, no looped tone).
 - **Never warp part of a still** (hand waves, sways, bobs shake the room); swap drawn poses or use whole-panel moves.
   Gestures only on the speaker's own line; continuity of props and outfits across scenes.
 - **Agents do the work**, with a written builder brief and a fresh reviewer per scene and for the full reel; show him

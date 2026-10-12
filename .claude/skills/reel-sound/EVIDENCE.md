@@ -1,10 +1,16 @@
 # Sound evidence log (reel-sound)
 
-Raw evidence behind the rules in SKILL.md: Sourabh's words, measured numbers, filter chains, and retired rules. Read on
+Raw evidence behind the rules in `reel-sound` and its sub-skills (`sound-ambience`, `sound-sfx-comedy`,
+`sound-mix`): Sourabh's words, measured numbers, filter chains, and retired rules. Read on
 demand. Tags: PROVEN = his words or 2+ mixes; GUESS = one point or research; OBSOLETE = overturned.
 Full research with sources: `docs/research/sound-engineering.md` (2026-10-07), `docs/research/sad-emotion-sound.md`
 (2026-10-02). The uninstalled draft `docs/research/sound-skill-draft.md` was folded into this skill on 2026-10-12 and
 deleted (git history keeps it).
+
+Changelog:
+- 2026-10-12: folded the whystorio sound skill (section E) and the draft into SKILL.md.
+- 2026-10-12: research 2026-10-12 merged (caption study of 14 videos: `docs/research/sound-learning/notes-ambience.md`,
+  `notes-animation-comedy.md`, `notes-mixing-phone.md`); skill split into a router plus three sub-skills; conflicts in G.
 
 ## A. Sourabh's words (newest last)
 
@@ -23,6 +29,8 @@ deleted (git history keeps it).
 - 2026-10-07: agreed to TRY a varied, never-looping room sound 25 to 35 dB under speech; hard music stops only at
   story turns (hook crash, hurt line, comic button), everything else crossfades.
 - 2026-10-07: part 2 sound pass v3 (`video-p2/sound-v3/NOTES.md`, room trial in, two hard stops kept): "fine".
+- 2026-10-12, reel five shop: inside the shop during dialogue, no street hits (horns, engines, bells) under or between
+  lines unless their source is seen; a punchline pause gets nothing. Lessons are general, for every reel.
 
 ## B. Measured (part 2 sound v3, 2026-10-07)
 
@@ -85,7 +93,10 @@ Cut music just before a downbeat after a full phrase (bar = 240/BPM s); beatless
 | Voice buried | Lower the music or drop its lead under speech; do not raise the master |
 | Off-screen voice sounds pasted on | Listener-room IR and lower direct level; a low-pass alone is not enough |
 | Room feels dead | Small real sounds and a textured unlooped bed, not a hum |
-| Room sounds like a machine | It is looping or steady: remove it, rebuild from fresh seeded noise with level drift |
+| Street hit distracts in a talk scene | Remove it unless its source is seen; never in a punchline pause |
+| Shop sounds closed | Open front: lowpass 4 to 8 kHz only, not a heavy muffle |
+| Joke gets lost | Clear the punch beat: drop other SFX, pops and comic music under it |
+| Room sounds like a machine | It is looping or steady: remove it; rebuild from real unlooped recordings with drift (seeded noise only as faint glue) |
 | Music change feels jumpy | Move it to a story change or phrase end; 3 s qsin crossfade or a pre-lap |
 | Impact has no weight | Pre-hit duck, strike plus body plus tail, keep a 1 to 3 kHz body |
 | Music pumps | Slower release (0.7 to 1 s) or a drawn envelope |
@@ -122,3 +133,25 @@ Sources: `/Users/sourabh/Desktop/whystorio/.claude/skills/sound-artist/SKILL.md`
   loop); anything else is silence-trimmed and looped with 3 s qsin crossfades. So build the music as ONE file of the
   reel's exact length and rebuild it whenever the length changes (fridge remake `media/sfx/make/music.sh`), or the
   mixer loops it.
+
+## G. Research 2026-10-12: conflicts and how they were resolved
+
+Sources: 4cGCL4KVXhA, GHlnEhnvXQc, XBsPONPk0LY, eyH-a964kAs, -t0KxVOyAX0, NtalWiwYiYA (ambience); VK2tsL4tQKo,
+NhKTP5_LfU8, sbUrWuyJ43Q, r3dmywRy3ns, 4cbE9RPHJh8 (animation and comedy); uB6niANrvEo, 7q1PeGsmhn8, lB0F6nO1Heo
+(mixing, phone). Captions only except one ebur128 measurement of 4cGCL4KVXhA.
+
+- Duck timing: ours dips before the word; Boykin dips after the line starts. Kept both as If/Do rows in sound-mix
+  (soft bed and small dip: early; dense track or big dip: on the first syllable), the late dip to test.
+- Gap rise: Sourabh's "higher when they don't" (up to 8 dB under) stands; a 4 to 6 dB cap in short gaps is a GUESS to test.
+- Room sound: the noise-built room he called "fine" stays the accepted trial; recorded layers (Boykin: "skip noise")
+  are a GUESS to A/B.
+- Loudness: our -14 LUFS (accepted on part 2) stands over the mixer's web -16; his short-term ceiling added as GUESS.
+- Crossfade law: equal power for different rooms, equal gain when the same file continues (If/Do in sound-ambience).
+- Density arc: pros start dense on an establishing wide; our reels open on a hook with no music, so an If/Do row.
+- Cartoon "sound every movement" vs comedy "clear the joke": both kept; the punch beat is cleared (and Sourabh's own
+  rule, 2026-10-12, makes the punchline pause PROVEN empty).
+- Causeless comic cues (motif, sting) vs our cause rule: the cause rule stands; one causeless cue per reel, light mode,
+  to test.
+- Pass order: dialogue first (ours, Boykin) kept; Thrasher's SFX-first noted as to test.
+- Festival bed: 18 to 25 dB under became 22 to 25 while people talk (measured pros 22 to 28).
+- Open front: research says light top cut only (4 to 8 kHz); the heavy "just the bass" muffle is for walls and cars.
