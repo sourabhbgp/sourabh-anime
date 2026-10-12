@@ -1,8 +1,8 @@
-# Reel five "Bechara" (Navratri kurta). Script v6.2 (romanized, English gloss), 2026-10-12.
-# Words exactly as SCENES.md v6.2 (Sourabh rewrote S2, added the Papa exchange, naturalness pass on S3 to S6;
+# Reel five "Bechara" (Navratri kurta). Script v6.3 (romanized, English gloss), 2026-10-12.
+# Words exactly as SCENES.md v6.3 (Sourabh rewrote S2, moved the Papa joke into S1 and cut "Chup karo", naturalness pass on S3 to S6;
 #   Sourabh's shop spine; the AI beat is the online price check,
 #   real run media/runs/2026-10-12-price-compare.md). Older scripts: git history and media/voice/old-v3/.
-# S1 is APPROVED AND RECORDED (media/voice/s1-voice.wav): Mummy's new take (s1b take 3) and Beta's v3.1 line reused.
+# S1: Mummy's line is recorded (s1b take 3, kept); Beta's S1 line is NEW in v6.3 (media/voice/v6/s1-beta/).
 # Cast (speaker keys in brand/voice/cast.json): MUMMY, BETA (19, modern Hinglish), OTHERMOM (about 35, new voice),
 #   BOY (about 7, new voice, three words), NARRATOR (closing ask only, own take at STABILITY=0.5). ChatGPT: screen only.
 # Places: Beta always LEFT, Mummy RIGHT, the other mother and the little boy at the second mirror further right.
@@ -17,8 +17,8 @@
 # LEAD 1.5
 [MUMMY, excited, normal] Ekdum fit, beta! Dussehra pe yahi pehenna. (A perfect fit, beta! Wear this one for Dussehra.)
 # SEE: Beta at eye level, arms a little out, sleeves swallowing his hands.
-# VOICE: reused exactly from old-v3/02-kisko.wav (not re-recorded).
-[BETA, sarcastic, normal] Fit toh hai, Mummy. Bas pata nahi kisko. (It fits, Mummy. I just don't know whom.)
+# VOICE: NEW line 2026-10-12 (record; match the sarcastic deadpan of old-v3/02-kisko.wav).
+[BETA, sarcastic, normal] Haan Mummy, ab toh main aur Papa dono yahi pehnenge. (Sure, Mummy, now Papa and I will both wear this one.)
 # SEE: pause, a scooter horn outside fills it.
 # HOLD 0.4
 
@@ -32,10 +32,6 @@
 [MUMMY, happy, fast] Toh phailo na! Fit ho jayega. (Then spread out! It will fit.)
 # SEE: she wins with his own joke.
 # HOLD 0.6
-# SEE: Beta flaps the empty sleeves at her, sarcastic.
-[BETA, sarcastic, normal] Mummy, sach batao. Ye mere liye le rahi ho ya Papa ke liye? (Mummy, tell me the truth. Are you buying this for me or for Papa?)
-# SEE: she gets the sarcasm, eyes narrowing, a tiny smile she hides.
-[MUMMY, playful, fast] [chuckles] Chup karo! (Oh, hush!)
 
 # ===== S3. His last weapon: online price (0:20 to 0:29) =====
 # SEE: he shakes one hand out of the sleeve, photographs the price tag on his cuff and sends it to ChatGPT.

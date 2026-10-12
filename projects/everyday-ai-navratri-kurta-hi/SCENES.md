@@ -15,7 +15,7 @@ No music in S1; a light playful track from S2, ducked under every line.
 
 ---
 
-## S1. Festival street, then the reveal (0:00 to 0:11), APPROVED AND RECORDED
+## S1. Festival street, then the reveal (0:00 to 0:11), APPROVED (Beta's line changed 2026-10-12: the Papa joke moved here)
 
 0. Festival street opener (1.8 s): the camera glides from the lit Durga pandal across the market road (string lights,
    marigold, garba girls with dandiya sticks, a scooter, a rickshaw, balloons) to our shop's open front and pushes in
@@ -25,7 +25,7 @@ No music in S1; a light playful track from S2, ducked under every line.
 2. Over Beta's shoulder, his giant sleeve in front: Mummy, delighted, two kurta packets in her arm.
    **MUMMY:** Ekdum fit, beta! Dussehra pe yahi pehenna.
 3. Beta at eye level, arms a little out, sleeves swallowing his hands.
-   **BETA** (sarcastic): Fit toh hai, Mummy. Bas pata nahi kisko.
+   **BETA** (sarcastic): Haan Mummy, ab toh main aur Papa dono yahi pehnenge.
    *Pause: nothing new, the shop just breathes (punchline pause).*
 
 ## S2. Her logic (0:11 to 0:20)
@@ -36,9 +36,7 @@ No music in S1; a light playful track from S2, ducked under every line.
    **BETA:** Mummy, main ab lamba nahi ho raha. Bas phail raha hoon.
 6. **MUMMY** (happy, case closed, a small wave of the hand): Toh phailo na! Fit ho jayega.
    *Pause 0.6 s: she wins with his own joke.*
-6b. Beta flaps the empty sleeves at her, sarcastic.
-   **BETA:** Mummy, sach batao. Ye mere liye le rahi ho ya Papa ke liye?
-   **MUMMY** (she gets the sarcasm, eyes narrowing, a tiny smile she hides): Chup karo!
+
 
 ## S3. His last weapon: online price (0:20 to 0:29)
 
@@ -82,7 +80,7 @@ No music in S1; a light playful track from S2, ducked under every line.
 
 ---
 
-**Laughs in order:** "kisko" / "width" / "Toh? Badh toh rahe ho" / "Sab XL hi le rahe hain" / the other mom's echo /
+**Laughs in order:** "main aur Papa dono" / "Bas phail raha hoon" / "Toh phailo na!" / "Sab XL hi le rahe hain" / the other mom's echo /
 "Haye... bechare" and her look / "Haan, Mummy. Bechara." (the biggest) / "Chup!" and the shared laugh.
 **Cut from the three drafts:** the scoreboard, "Height ruk gayi hai", "Second opinion lete hain", the "L packet" coda,
 the twelve-years line, the moms' age exchange.

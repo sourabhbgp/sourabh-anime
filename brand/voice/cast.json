@@ -47,8 +47,8 @@
     "why": "the other mother at the shop mirror, about 35 (reel five, 2026-10-12). Picked by measure, not by ear: on the same test line ('Bada kahan hai? Abhi toh badh rahe ho!') she sits at ~279 Hz median vs MUMMY ~229 Hz (3.4 semitones higher, so the echo of Mummy's line reads as a different, younger woman); Whisper heard every word; casual unscripted everyday-dialogue delivery. Rejected: Vidya Chatty (249 Hz), Mahi (251), Nandini (248), Shanaya (246), Rhea Emotional (239): all within 1.5 st of Mummy."
   },
   "BOY": {
-    "voice_id": "NbvR1eY6Q8ivACdEO8PV",
-    "name": "Amit - Children Cartoon Character",
-    "why": "a little boy about 7 (reel five, 2026-10-12). The library has no child age label; picked among Hindi 'kids character' voices by measure on the same whining test line ('Mummy, bada hai!'): ~281 Hz median, inside the 250 to 320 Hz child range (Bhola 359, Bholu 370, Kavya 392, Hafiz 333 ran higher, cartoon-squeaky); Whisper heard every word; slightly higher F2 than an adult woman on the same line (weak evidence, one LPC estimate). By its description an adult cartoon voice. Runner-up: Hafiz (LkSPBLr5WF7APTCqF4ZJ). Not yet judged by ear."
+    "voice_id": "nUX4UWK0Tf1qh5zvFZWR",
+    "name": "Mini - Lively Cute Little female",
+    "why": "a little boy about 7 (reel five, 2026-10-12, v6.3). Sourabh: the first pick (Amit) did not sound like a 7 to 8 year old; measured, Amit's formants sat BELOW an adult woman's on the same line (an adult cartoon voice). Mini is a Hindi library voice described as the authentic voice of a little girl; at 7 boys and girls sound nearly the same. On the same whining line ('Mummyyy, ye bada hai!') her formants are about 15% above an adult woman's (F2 ~2710 vs 2338 Hz, F3 ~3470 vs 3040: a small vocal tract), her speaking pitch in the library sample is ~257 Hz (child range; whining lifts it to ~400), Whisper heard the words. Also tested: Mithi, Kavya (kid narrator), Chutki (child-like formants, higher and squeakier), Amit and Sonu (adult). ElevenLabs Voice Design refused a child voice prompt (403, safety guidelines). Fallback recipe if ever needed: an adult female line shifted with rubberband (+3 st pitch and formants, then -1.5 st pitch with formants kept). Not yet judged by ear."
   }
 }
