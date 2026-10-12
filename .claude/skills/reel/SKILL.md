@@ -18,7 +18,7 @@ Improve this file after every reel.
   same chat.
 - **Nothing private on screen.** Generic characters. Fictional prop amounts only.
 - **No third-party app filmed.** The chat is our own light UI, "ChatGPT" as plain text, no logo.
-- No em-dashes. Plain spoken Hindi. Rules for every script: `references/script-rules.md`.
+- No em-dashes. Plain spoken Hindi. Ideas: the **reel-idea** skill. Scripts: the **reel-script** skill.
 - **ElevenLabs is for voices only** (limited credits). Sounds and music come from free sources.
   ChatGPT (his Chrome, his account) makes the art and the AI run.
 - **Posting is always Sourabh's action.** Stage everything, stop at Share.
@@ -28,9 +28,9 @@ Improve this file after every reel.
 
 ```
 0 branch     git switch -c reel/NN-slug; .claude/skills/reel/scripts/new_reel.sh <campaign>-<slug>
-1 idea       docs/ideas.md; funny first, one fact (followers-first phase)       gate: advisor agrees
+1 idea       reel-idea skill                                                     gate: Sourabh picks
 2 real run   ChatGPT in his Chrome; save prompt, answer, screenshot              gate: every AI line has a run
-3 script     research, several concepts, critics, refine                         gate: SOURABH APPROVES the text
+3 script     reel-script skill (writers, blind critics, merge)                    gate: SOURABH APPROVES the text
 4 voice      eleven_dialogue.py -> split_take.py -> timing.json                  gate: judge agent + edges quiet
              complete audio on a listening page                                   gate: SOURABH APPROVES the audio
 5 storyboard director agent + critic (shots, silent beats, sound, safe zones)   gate: critic 8/10
@@ -49,12 +49,10 @@ Improve this file after every reel.
 (listening page) and then only the finished MP4.
 
 ### 2 and 3. Run and script
-- Read `references/script-rules.md` first, every time.
+- Load the **reel-script** skill first, every time (story, language, emotion, process).
 - Line format: `[SPEAKER, mood, pace] text` (SPEAKER = a key of `brand/voice/cast.json`),
   plus `# SEE:` visual notes, `# HOLD n` (silence after a line) and `# LEAD n` (silence before
   the first line, for an establishing shot). Keep `script-roman.txt` in step with `script-hi.txt`.
-- Script concepts as a small workflow: three writers with different comedy engines, two critics,
-  merge. Critics use CLAUDE.md, `script-rules.md` and the comedy research as the rubric.
 
 ### 4. Voice (cast in `brand/voice/cast.json`)
 ```bash

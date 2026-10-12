@@ -30,8 +30,8 @@ part 2 on the SAME branch `reel/04-mummy-birthday`, NOT merged to main). Start a
 **Three reels posted on @sourabh.anime, two on YouTube @thesourabhanime.** Reel three ("Kuch bhi ki
 saza", 80 s) is the new standard: only the characters the story needs (Mummy, Beta, narrator), emotion
 written into every line, anime-style lip flap on every talking shot, a motivated opening, no panel
-held for long. Everything learned is in the `reel` skill (version three) and
-`references/script-rules.md`.
+held for long. Everything learned is in the `reel` skill (version three); ideas and scripts now have their own
+skills, `reel-idea` and `reel-script` (2026-10-12).
 
 ## What exists
 

@@ -18,6 +18,9 @@ brand) is not this brand.
 - **Decide it yourself.** Make routine calls, state the assumption, and use the advisor or an
   independent critic agent (given this repo's rules as the rubric) instead of asking him. Ask
   only for side effects: spending money, downloading big things, posting, logging in.
+- **Push back, never just agree.** His ideas and calls get the same honest critique as ours: say
+  what is weak, what is risky and what you would do instead, even when he sounds sure. Agreeing
+  by default is the failure he named (2026-10-12).
 - **Brief answers.** Answer what was asked, lead with it, no recap of the project.
 - **He approves three things:** the script (text), the complete audio, then the finished MP4.
   Never partial samples. The audio is final before any video work starts.
@@ -29,8 +32,8 @@ brand) is not this brand.
 
 - **Nothing posts itself.** The pipeline produces the MP4, cover and caption text. Posting is
   Sourabh's action.
-- **Everything shown is real:** every prompt and AI answer on screen comes from a real run, saved
-  in the reel's `media/runs/` and listed in its `facts.md`.
+- **Every AI feature shown is real:** it exists and works the way the reel shows it. The AI's lines
+  may be written for the story (Sourabh, 2026-10-06); a real run in `media/runs/` is the sanity check.
 - **Nothing private on screen:** no real person's name, number, address, money or health data.
 - **No third-party websites or apps filmed** without consent. Rebuild UI as our own animation.
 - **No em-dashes** anywhere: script, caption, on-screen text.
@@ -60,6 +63,8 @@ brand) is not this brand.
 | `docs/STATE.md` | **Always, first.** What exists, open questions, what is next |
 | `docs/BRIEF.md` | The goal, the audience, how campaigns work |
 | `.claude/skills/reel/SKILL.md` | Making any reel: phases, gates, commands |
+| `.claude/skills/reel-idea/SKILL.md` | Picking or judging the next reel idea |
+| `.claude/skills/reel-script/SKILL.md` | Writing or critiquing any script (load it first) |
 | `.claude/skills/reel-art/SKILL.md` | Any ChatGPT image or art-agent brief (load it first) |
 | `.claude/skills/insta-upload/SKILL.md` | Posting a reel or trial reel by API, reel insights, token, API errors |
 | `docs/PIPELINE.md` | Changing the build scripts |
