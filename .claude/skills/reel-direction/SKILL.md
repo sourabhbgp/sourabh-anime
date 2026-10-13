@@ -77,6 +77,8 @@ A hard cut to new faces reads as "another story started". PROVEN (Sourabh 2026-1
 - A panel that moves is ordered larger than the frame with its start and end both composed; every move eases out
   over at least 0.5 s. GUESS (ZiXIX-CQerg 01:00, 04:15)
 - One master per place gives the wide and the crops; crops of one drawing cannot break continuity. GUESS (AyDbN1hpFzA 05:15)
+- A phone or screen overlay never hides the speaker: small beside the face while he talks, larger only for the
+  answer, and it opens compact (no empty box). GUESS (reel five final 1)
 - A cut to the room wide, people small, is the awkward silence. GUESS (Ux3mN3dTmQE 08:45)
 
 ## Wording a panel for ChatGPT
@@ -98,5 +100,6 @@ Never "standing side by side", never "a table in front of them".
 
 ## Changelog
 
+- 2026-10-13: first use (reel five S2 to S6), accepted; screen-overlay rule added.
 - 2026-10-13: created from three caption + frame research passes (37 sources, 10 real scenes cut by cut) and
   Sourabh's notes on reel five draft 1 (garland counter, the other family by hard cut).

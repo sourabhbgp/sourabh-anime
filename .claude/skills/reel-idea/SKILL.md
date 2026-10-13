@@ -20,7 +20,7 @@ be there.** A premise is not an idea until it has all three. Raw evidence and hi
 | Longer is fine when the story is good; watch time rose with length | PROVEN (5 reels) | avg watch 14, 27, 43, 57, 76 s |
 | A sequel reaches far less than its part 1 | GUESS | part 2 193k vs part 1 2.3M, better per-view rates |
 | Comment question about the viewer's own life gets answers | GUESS (2 of 3) | "Aap Sourabh hote toh?", "last gift kya diya?" |
-| Audience: women ~24 to 40, Hindi, non-technical | PROVEN | Sourabh, 2026-10-02 |
+| Audience: leans female (about 60%) but mostly 18 to 34 (daughters and sons more than mothers), Hindi, non-technical | GUESS (small API sample) | Sourabh assumed women 24 to 40 (2026-10-02); API Oct sample 2026-10-13, docs/analytics.md |
 
 ## Where ideas come from (in this order)
 

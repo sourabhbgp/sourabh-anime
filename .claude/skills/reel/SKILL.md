@@ -194,7 +194,13 @@ The title must read as natural Hindi on its own: no half-phrases.
   (#AIjugaad is the fixed brand tag). Never retell the video. No share/tag/comment asks.
 - The CC BY music credit is the caption's LAST line (researched 2026-09-30, see step 12).
 
-### 12. Post (Chrome, @sourabh.anime)
+### 12. Post (API first: `insta-upload` skill; Chrome is the fallback)
+- **Always the designed cover** via `--cover-url` (tmpfiles JPEG), never a video frame; open `cover.png` for Sourabh to
+  SEE before his go (reel five, 2026-10-13: he asked four times and was shown only a description). If the plan changes
+  (trial failed, re-post), redo the whole checklist: cover, caption, settings.
+- Trial reels: the API flag did not work (reel five went out normal); a trial goes through the phone app.
+
+#### 12b. Post in Chrome (fallback, @sourabh.anime)
 - Posting can go through the official API with the `insta-upload` skill; Chrome (below) remains the fallback.
 - instagram.com in his Chrome is logged in; several accounts are signed in, so check the top-right
   name is sourabh.anime (switch from the account switcher, no password). Create, Post.

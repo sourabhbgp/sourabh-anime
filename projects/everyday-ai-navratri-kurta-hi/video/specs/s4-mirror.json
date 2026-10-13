@@ -1,8 +1,8 @@
 {
  "id": "s4-mirror",
- "duration": 14.18,
- "reel_start": 37.622,
- "note": "hand-written from timing-v6.json (start = reel time minus reel_start; word times stay relative to each beat). Narrator word times are unreliable: cut from the wav envelope.",
+ "reel_start": 42.019,
+ "duration": 13.557,
+ "note": "hand-written from timing-v6.json (audio v6.7; start = reel time minus reel_start; word times stay relative to each beat). Word times can be off by about 0.3 s: cut from the wav envelope.",
  "beats": [
   {
    "id": "12-boy",
@@ -43,80 +43,68 @@
   },
   {
    "id": "13-othermom",
-   "start": 2.896,
-   "duration": 3.929,
+   "start": 2.895,
+   "duration": 3.306,
    "speaker": "OTHERMOM",
    "scene": "S4",
    "hold_after": 0.0,
    "file": "v6/final/13-othermom.wav",
    "new": true,
-   "gain_db": -3.2,
+   "gain_db": -2.5,
    "words": [
     {
-     "w": "अभी",
+     "w": "दो",
      "s": 0.0,
-     "e": 0.433,
+     "e": 0.505,
      "seg": 0
     },
     {
-     "w": "बड़ा",
-     "s": 0.433,
-     "e": 0.917,
+     "w": "बार",
+     "s": 0.505,
+     "e": 0.737,
      "seg": 0
     },
     {
-     "w": "लग",
-     "s": 0.917,
-     "e": 1.148,
+     "w": "धुलेगा,",
+     "s": 0.737,
+     "e": 1.284,
      "seg": 0
     },
     {
-     "w": "रहा",
-     "s": 1.148,
-     "e": 1.443,
+     "w": "अपने",
+     "s": 1.284,
+     "e": 1.937,
      "seg": 0
     },
     {
-     "w": "है।",
-     "s": 1.443,
-     "e": 1.612,
+     "w": "आप",
+     "s": 1.937,
+     "e": 2.126,
      "seg": 0
     },
     {
-     "w": "दिवाली",
-     "s": 1.858,
-     "e": 2.574,
-     "seg": 0
-    },
-    {
-     "w": "तक",
-     "s": 2.574,
-     "e": 2.805,
-     "seg": 0
-    },
-    {
-     "w": "fit",
-     "s": 2.889,
-     "e": 2.974,
+     "w": "छोटा",
+     "s": 2.126,
+     "e": 2.505,
      "seg": 0
     },
     {
      "w": "हो",
-     "s": 3.142,
-     "e": 3.332,
+     "s": 2.505,
+     "e": 2.674,
      "seg": 0
     },
     {
-     "w": "जाएगा!",
-     "s": 3.332,
-     "e": 3.774,
+     "w": "जाएगा।",
+     "s": 2.674,
+     "e": 3.116,
      "seg": 0
     }
    ]
   },
   {
    "id": "14-haye",
-   "start": 6.825,
+   "start": 6.202,
    "duration": 3.571,
    "speaker": "MUMMY",
    "scene": "S4",
@@ -183,7 +171,7 @@
   },
   {
    "id": "15-bechara",
-   "start": 11.396,
+   "start": 10.773,
    "duration": 2.784,
    "speaker": "BETA",
    "scene": "S4",

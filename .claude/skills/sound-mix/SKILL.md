@@ -49,6 +49,11 @@ Raw evidence: `docs/research/sound-learning/notes-mixing-phone.md`.
 - No 3 s window louder than about -10 LUFS short-term; too dynamic makes viewers ride the volume. GUESS (uB6niANrvEo 30:40, 45:21)
 - Speech across scene joins within 1 LU. GUESS
 
+## Replacing one line
+
+- Lock each speaker's gain and the music reference to the approved version, so a new take changes only its own line;
+  every hard-coded time after it shifts by the length difference (reel five v6.6 to v6.7). GUESS
+
 ## Checks before any reviewer
 
 - Phone sim and mono fold-down (EVIDENCE C chain): every word clear, hits still read as their material. GUESS

@@ -12,3 +12,5 @@
   (flowers in front of a face) and looks like one set; use head-to-toe figures and floor. The other family arrived by a
   hard cut and felt like a new story: establish them in the background early, let the boy's voice come in off screen,
   and move the camera from our pair to them so all four are in one space; Mummy's line is seen from her side (her POV).
+
+Folded into the skills 2026-10-13 (reel-script, reel-idea, reel-direction, reel-art, sound-mix, reel, insta-upload).

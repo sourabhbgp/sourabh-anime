@@ -47,6 +47,9 @@ words, and retired rules: `EVIDENCE.md` (read on demand).
 - **Mummy:** calls the son "Beta"; never adds to his guilt; hides her own hurt from him; cares at once even when hurt.
   Jokes aim at the situation or the son, never mock her.
 - **Payoff is an act or object, not a sentence.** Nobody says how they feel; the narrator never explains it.
+- **An echo repeats the logic, not the words:** a second character saying the same sentence is flat; same mother
+  logic in new words lands ("Do baar dhulega, apne aap chhota ho jayega"). No line or word twice in one reel (a second
+  "Chup kar" was dropped). PROVEN (Sourabh 2026-10-13)
 - Cast only who the story needs. Put silent beats in the script (`# HOLD n`, `# SEE:`).
 
 ## Hook (first 3 seconds, written in the script, never bolted on after)
@@ -63,6 +66,13 @@ words, and retired rules: `EVIDENCE.md` (read on demand).
 - A character in trouble uses a REAL feature for a natural reason; short (8 to 14 s); AI does the practical part,
   never the love. Its lines may be written for the story if the feature really works that way (2026-10-06).
 - Explain the fact with the reason AND the benefit in everyday words, no jargon.
+- **Motive first:** the character says what he WANTS before reaching for the phone, so the AI is a move in the
+  story, not an insert. PROVEN (reel five: a sudden price check "came from nowhere"; "Aur ye ₹1,599 ka hai?" read as a
+  curious shopper; fixed by "Itne mein toh online mera size aa jayega. Ruko.")
+- **Show the how** in about 3 s: the input (a photo, a spoken question in the character's words) and the answer on our
+  own screen, so a viewer can copy it. PROVEN (Sourabh 2026-10-13: "that step is missing")
+- **Real-run the exact flow shown** (photo, words, what comes back) before the audio; write the screen to match what
+  really came back (reel five: no brand on the tag gave "similar" kurtas, so the screen says "Similar kurta, online").
 - Open problem: viewers have never noticed the AI (0 comments in 3 reels). Try something new each reel to make it
   land, and record what was tried in `EVIDENCE.md`.
 
@@ -84,6 +94,8 @@ words, and retired rules: `EVIDENCE.md` (read on demand).
   the line, not at the end.
 - **Narrator: calm, plain, gives context only** (not "amused" or jokey). Emotional face-to-face lines are hesitant and
   voiced, never whispered unless the story needs quiet. No tears anywhere; write "eyes shining, lips pressed".
+- **A laugh needs words to laugh through:** "haha" syllables sound mechanical; write a short laughed line ("[laughing]
+  Chup kar!") and offset the partner's chuckle by 0.2 to 0.4 s. PROVEN (reel five S5, 2026-10-13)
 - **Light reel:** comic timing, stickers, pops allowed. **Sad beats:** no stickers, pops or comic music; few frames,
   long holds; leave breathing room in the voice. Never one comedy style over a sad beat.
 
@@ -97,11 +109,14 @@ words, and retired rules: `EVIDENCE.md` (read on demand).
 ## Ending
 
 - Characters end on the punchline or gesture; a short warm coda after the peak; end high, never on a tear.
-- **The narrator speaks the closing ask, share first** (Sourabh 2026-10-12: share is the most valuable): short (about
-  3 to 4 s) because the biggest drop is at the CTA: it starts over the story's last laugh (reel five: a slow soft laugh,
-  then "Aapki Mummy bhi aisa karti hain? Share karo, comment mein batao, aur follow karo."). Order: share, comment,
-  follow. The narrator's ask has power (viewers do what he asks), so the comment ask is a real question about the
-  viewer's own life, never a bare "comment karo". Never "comment a word or number".
+- **The narrator speaks the closing ask, share first** (share is the most valuable), about 4 to 5 s, starting over the
+  story's last laugh (the biggest drop is at the CTA). Order: share, comment, follow, each word with its on-screen pill.
+- **Share ask names who to send it to, in the reel's own word** ("Ghar ke bechare ke saath share karo"; reel 3's
+  "ghar ke kuch bhi wale ke saath", our best share rate). It must fit EVERY viewer (the audience is mostly 18 to 34,
+  some mothers): "Aapki Mummy bhi aisa karti hain?" spoke only to the children. PROVEN (Sourabh 2026-10-13)
+- **The comment ask is spoken ("comment karo") after a real question about the viewer's own life** ("Aapka kab fit
+  hua?"); only such questions got answered (part 1). Never a bare "comment karo", never "comment a word or number".
+  Analysis: `projects/everyday-ai-navratri-kurta-hi/cta/`.
 
 ## Do-not-repeat check (before showing him)
 

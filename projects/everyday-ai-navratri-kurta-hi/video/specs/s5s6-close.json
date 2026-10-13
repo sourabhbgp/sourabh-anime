@@ -1,115 +1,140 @@
 {
  "id": "s5s6-close",
- "duration": 6.779,
- "reel_start": 51.802,
- "note": "hand-written from timing-v6.json (start = reel time minus reel_start; word times stay relative to each beat). Narrator word times are unreliable: cut from the wav envelope.",
+ "reel_start": 55.576,
+ "duration": 8.399,
+ "note": "hand-written from timing-v6.json (audio v6.7; start = reel time minus reel_start; word times stay relative to each beat). Word times can be off by about 0.3 s: cut from the wav envelope.",
  "beats": [
   {
    "id": "16-laugh",
    "start": 0.0,
-   "duration": 0.85,
+   "duration": 1.81,
    "speaker": "MUMMY",
    "scene": "S5",
    "hold_after": 0.0,
    "file": "v6/final/16-laugh.wav",
    "new": true,
-   "gain_db": -3.7,
-   "words": []
+   "gain_db": 4.4,
+   "words": [
+    {
+     "w": "chup",
+     "s": 0.7,
+     "e": 0.82,
+     "seg": 0
+    },
+    {
+     "w": "kar!",
+     "s": 0.98,
+     "e": 1.36,
+     "seg": 0
+    }
+   ]
   },
   {
    "id": "17-narrator",
-   "start": 0.56,
-   "duration": 5.219,
+   "start": 1.52,
+   "duration": 5.879,
    "speaker": "NARRATOR",
    "scene": "S6",
    "hold_after": 1.0,
    "overlap_before": 0.25,
    "file": "v6/final/17-narrator.wav",
    "new": true,
-   "gain_db": 2.4,
+   "gain_db": 3.1,
    "words": [
     {
-     "w": "आपकी",
-     "s": 0.0,
-     "e": 0.465,
+     "w": "घर",
+     "s": 0.03,
+     "e": 0.367,
      "seg": 0
     },
     {
-     "w": "मम्मी",
-     "s": 0.465,
-     "e": 0.781,
+     "w": "के",
+     "s": 0.367,
+     "e": 0.556,
      "seg": 0
     },
     {
-     "w": "भी",
-     "s": 0.781,
-     "e": 0.907,
+     "w": "बेचारे",
+     "s": 0.677,
+     "e": 0.798,
      "seg": 0
     },
     {
-     "w": "ऐसा",
-     "s": 0.907,
-     "e": 1.138,
+     "w": "के",
+     "s": 1.041,
+     "e": 1.23,
      "seg": 0
     },
     {
-     "w": "करती",
-     "s": 1.138,
-     "e": 1.454,
+     "w": "साथ",
+     "s": 1.23,
+     "e": 1.483,
      "seg": 0
     },
     {
-     "w": "हैं?",
-     "s": 1.728,
-     "e": 1.752,
-     "seg": 0
-    },
-    {
-     "w": "Share",
-     "s": 1.888,
-     "e": 2.025,
-     "seg": 0
-    },
-    {
-     "w": "करो,",
-     "s": 2.299,
-     "e": 2.552,
-     "seg": 0
-    },
-    {
-     "w": "comment",
-     "s": 2.736,
-     "e": 2.919,
-     "seg": 0
-    },
-    {
-     "w": "में",
-     "s": 3.287,
-     "e": 3.456,
-     "seg": 0
-    },
-    {
-     "w": "बताओ,",
-     "s": 3.456,
-     "e": 3.814,
-     "seg": 0
-    },
-    {
-     "w": "और",
-     "s": 3.814,
-     "e": 4.382,
-     "seg": 0
-    },
-    {
-     "w": "follow",
-     "s": 4.482,
-     "e": 4.582,
+     "w": "share",
+     "s": 1.572,
+     "e": 1.662,
      "seg": 0
     },
     {
      "w": "करो।",
-     "s": 4.782,
-     "e": 5.077,
+     "s": 1.841,
+     "e": 2.156,
+     "seg": 0
+    },
+    {
+     "w": "आपका",
+     "s": 2.421,
+     "e": 2.863,
+     "seg": 0
+    },
+    {
+     "w": "कब",
+     "s": 2.863,
+     "e": 3.157,
+     "seg": 0
+    },
+    {
+     "w": "fit",
+     "s": 3.21,
+     "e": 3.263,
+     "seg": 0
+    },
+    {
+     "w": "हुआ?",
+     "s": 3.368,
+     "e": 3.578,
+     "seg": 0
+    },
+    {
+     "w": "Comment",
+     "s": 3.76,
+     "e": 3.838,
+     "seg": 0
+    },
+    {
+     "w": "करो,",
+     "s": 4.238,
+     "e": 4.512,
+     "seg": 0
+    },
+    {
+     "w": "और",
+     "s": 4.692,
+     "e": 5.05,
+     "seg": 0
+    },
+    {
+     "w": "follow",
+     "s": 5.05,
+     "e": 5.366,
+     "seg": 0
+    },
+    {
+     "w": "करो।",
+     "s": 5.366,
+     "e": 5.724,
      "seg": 0
     }
    ]

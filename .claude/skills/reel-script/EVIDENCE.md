@@ -268,3 +268,17 @@ repetition; S7 writers/critics method causes approval; Codex second brain; first
   actionable "feel" notes (scroll points, top laugh, who they would send it to). Bar changed from "9+ from both
   critics" to "every flaw raised by 2 of 3 reviews fixed, panel 8+, two rounds max, then Sourabh".
 - Real runs before writing the AI lines settle numbers early (38 gives M, 42 gives XL); do them before v1 next time.
+
+## Reel five (Navratri kurta), 2026-10-13
+- AI beat "came from nowhere": nobody mentioned price, then Beta checked it online. "Aur ye ₹1,599 ka hai?" read as "being
+  curious ... where I can get this cheaper", not a weapon. Fixed by a stated goal: "Itne mein toh online mera size aa
+  jayega. Ruko." and his size sold out online; Mummy: "Dekha? Mata Rani bhi yahi chahti hain." (approved).
+- "That step is missing": viewers must see HOW (photo of the tag, the spoken question, the answer). Added about 3 s.
+- Other mother repeating "Diwali tak fit ho jayega" word for word: "I don't want to repeat"; "agle saal tak..." and four
+  more rejected as "do not like all three"; picked "Do baar dhulega, apne aap chhota ho jayega."
+- Laugh from "haha" syllables "looks too mechanical"; fixed with "[laughing] Chup kar!" plus an offset chuckle.
+  A second "Chup kar" in S1 was proposed and dropped: "we can't repeat something here".
+- CTA: "Aapki Mummy bhi aisa karti hain?" only relevant to the son; "pehne ya pehnaye", "'fit ho jayega' kaun bolta
+  hai", "Har ghar mein ek bada kurta" rejected; "Apne bechare ke saath share karo" liked; his edit "Ghar ke bechare";
+  he wanted the spoken "comment karo" kept. Final: "Ghar ke bechare ke saath share karo. Aapka kab fit hua? Comment
+  karo, aur follow karo."

@@ -1,7 +1,7 @@
 # State
 
-Updated 2026-10-08 ~5 PM (end of session nineteen; see the top section).
-part 2 on the SAME branch `reel/04-mummy-birthday`, NOT merged to main). Start at "Next session" below. **Read this first.**
+Updated 2026-10-13 ~6 PM (reel five posted; branch reel/05-navratri merged into main). **Read "2026-10-13" below first.**
+
 
 ## Reel four, where it stands (branch `reel/04-mummy-birthday`)
 
@@ -72,13 +72,19 @@ skills, `reel-idea` and `reel-script` (2026-10-12).
 4. The YouTube publish flow needs work; he will explain what to change.
 
 
-## 2026-10-12: reel five (Navratri kurta) in progress, branch reel/05-navratri
+## 2026-10-13: reel five POSTED. START HERE.
 
-- Script v6.5 "Bechara" (SCENES.md), audio media/voice/listen-v6.html (58.6 s). S1 video built (draft 6).
-- OPEN, Sourabh's call: the narrator CTA line is not settled. He wants a CTA analysis first (an independent agent,
-  our numbers: where viewers drop, what got shares and comments), then a CTA skill. Do this before the reel is final.
-- Skills built this session: reel-idea, reel-script (+RUBRIC), reel-sound router + sound-ambience, sound-sfx-comedy,
-  sound-mix (from YouTube caption research, docs/research/sound-learning/).
+- **Live:** https://www.instagram.com/reel/DebxpeVD1oh/ (2026-10-13 5:40 PM IST, normal reel, designed cover, via API).
+  Final `projects/everyday-ai-navratri-kurta-hi/out/reel-final-1.mp4` (64.0 s), audio v6.7, caption in `publish.md`.
+  A first post (5:34 PM, sent as trial but went out normal, video-frame cover) was deleted.
+- **New skill `reel-direction`** (shots, camera, staging) from YouTube caption + frame research
+  (`docs/research/direction-learning/`). Learnings of this reel are folded into reel-script, reel-idea, reel-art,
+  reel-direction, sound-mix, reel and insta-upload (with their EVIDENCE files).
+- **Instagram API:** `trial_params` does NOT work on our route (trials via the phone app). Covers go by `--cover-url`
+  (tmpfiles JPEG, method from ~/Desktop/personal-brand).
+- **Next:** read reel five's numbers after 24 to 48 h (`scripts/ig_insights.py reel https://www.instagram.com/reel/DebxpeVD1oh/ --write`),
+  shares per view is the number to watch; then the CTA skill from those numbers (analysis in `cta/`); confirm the
+  audience split in the app's Audience tab.
 
 ## 2026-10-08 ~5 PM: END OF SESSION NINETEEN. START HERE.
 

@@ -22,3 +22,8 @@ reel; OBSOLETE = overturned. Add a line after every reel: what the shots did and
   Nine-Nine cut by cut), `notes-stills-vertical.md` (13 sources; Pratilipi 9:16 Hindi motion comic and Blue Box
   frame by frame). Media deleted after the notes.
 - Gaps: no source for 9:16 two-group staging, a maximum still hold, or an Indian vertical cartoon studied frame by frame.
+- **2026-10-13, reel five draft 2 accepted** ("good enough"): S2 to S6 restaged by STORYBOARD-v2 (planted family, S4
+  reveal move, Mummy's POV, new low angle for the button). First use of this skill. PROVEN that the restage fixed both notes.
+- **2026-10-13, final 1:** a full-frame phone screen hid the speaker for about 9 s and opened as an empty white box;
+  fixed with a smaller phone beside his face that grows only for the answer. Rule: keep the speaker visible under any
+  screen overlay. GUESS (Sourabh: "fine" to reduce it)
