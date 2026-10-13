@@ -66,6 +66,9 @@ Then `post ... --cover-url "$dl"`. `cover_url` wins over `thumb_offset`. The vid
 `--trial manual` (he graduates it in the Instagram app) or `--trial auto` (`SS_PERFORMANCE`). Graduation is
 not in the API. A trial reel gets no share_to_feed. The API silently ignores unknown parameters, so after the
 first trial post check in the app that it really is a trial.
+**FAILED 2026-10-13 (reel five, Debw6D0Douq):** `trial_params` MANUAL was sent through this Facebook Login route and the
+reel went out as a normal post (read back is_shared_to_feed=true, profile posts +1, Sourabh confirmed in the app).
+Until a fix is proven, a trial reel goes through the phone app (Trial toggle), not this script.
 
 ## Not in the API
 

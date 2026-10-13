@@ -1,6 +1,6 @@
 # Publish: Dussehra ki shopping (Navratri kurta, Hindi, reel five)
 
-**POSTED 2026-10-13 5:34 PM IST via API: https://www.instagram.com/reel/Debw6D0Douq/** (media id 18127789249869915), sent as TRIAL (trial_params MANUAL), AI label read back true, cover = frame at 14 s. API reads is_shared_to_feed=true and the reel shows on the profile Reels grid (posts 5 to 6), so whether it is really a trial is UNCONFIRMED: check in the app.
+**LIVE (normal reel) 2026-10-13 5:40 PM IST: https://www.instagram.com/reel/DebxpeVD1oh/** (media id 18025548212879006), via API, designed cover `cover/cover.jpg` (tmpfiles cover_url), caption below, AI label ON. The first post (Debw6D0Douq, 5:34 PM, sent as trial but went out normal, video-frame cover) was deleted by Sourabh.
 
 
 **Posting plan: TRIAL reel via the API (`insta-upload` skill), pending Sourabh's approval of the final MP4.** Nothing is
@@ -22,13 +22,13 @@ kaun banayega?", "AC kitne pe chalayein?"). No series pill.
 
 Dussehra ki shopping mein Mummy ne kurta itna bada liya ki haath hi gayab ho gaye 😅
 
-Ek kaam ki baat: dukaan pe hi price tag ki photo ChatGPT ko bhejo aur poocho "ye kurta M size mein online sasta kahan milega?". Wo online dhoondh ke milte-julte kurte aur unke daam bata deta hai (brand tag pe ho toh wahi kurta bhi). Par daam aur stock roz badalte hain, isliye khareedne se pehle site pe size khud check karo.
+Ek kaam ki baat: dukaan pe price tag ki photo ChatGPT ko bhejo aur poocho "ye kurta M size mein online sasta kahan milega?". Wo online milte-julte kurte aur unke daam dhoondh deta hai. Bas khareedne se pehle site pe size aur stock khud check kar lo.
 
-Aapki Mummy shopping pe kaunsi line sabse zyada bolti hain?
+Aapki Mummy shopping pe kaunsi line sabse zyada bolti hain? 👇
 
 (Cartoon aur awaazein AI se bani hain.)
 
-#DussehraShopping #ChatGPT #AIHindi #AIjugaad
+#DussehraShopping #Navratri #ChatGPT #AIHindi #AIjugaad
 
 Music: "Fluffing a Duck" by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0). Cut and mixed under our voices.
 

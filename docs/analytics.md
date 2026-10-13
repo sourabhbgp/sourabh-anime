@@ -188,7 +188,7 @@ Added 2026-10-01.
 | 2026-10-05 | Reading 3: reel four part 1 v C at 2.3M views, 30.5k shares, 5,314 follows; all 1,096 top-level comments read; learnings 8 to 10 |
 | 2026-10-08 | Reel four part 2 posted on Instagram 5:30 PM IST, normal post (DeO4Y9MNYS-, 2:11, final v3d); posted by Claude in Chrome on Sourabh's instruction |
 | 2026-10-13 | Reading 4 (Graph API, ig_insights.py): DeO4Y9MNYS-, DeCEQO_u4qh, Dd6VjCxPx7D, Dd4Av1eB_ID, Dd1YqObzf8E |
-| 2026-10-13 | Reel five (Navratri kurta, 64 s) posted 5:34 PM IST via API as a trial (MANUAL): Debw6D0Douq; trial status to confirm in the app |
+| 2026-10-13 | Reel five (Navratri kurta, 64 s): first post 5:34 PM IST (Debw6D0Douq, sent as trial, went out normal, no designed cover) deleted; reposted 5:40 PM IST as a normal reel with the designed cover: DebxpeVD1oh |
 
 ## 2026-10-02: reel four part 1, hook question (to read on 2026-10-04)
 

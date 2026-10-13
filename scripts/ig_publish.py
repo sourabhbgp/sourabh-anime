@@ -454,7 +454,7 @@ def cmd_post(args):
             api.die("Refusing: no sendable cover. Pass --cover-url URL or --thumb-offset MS.")
         if args.cover_url:
             try:
-                req = urllib.request.Request(args.cover_url, method="HEAD")
+                req = urllib.request.Request(args.cover_url, headers={"User-Agent": "curl/8.7.1"})  # tmpfiles 403s HEAD/python UA
                 with urllib.request.urlopen(req, timeout=30) as r:
                     ctype = r.headers.get("Content-Type", "")
                 if "image/jpeg" not in ctype:
