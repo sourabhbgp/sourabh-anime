@@ -95,6 +95,37 @@ What the 1,096 comments say (counts are keyword matches, rough):
   narrator compared to Neelesh Misra; "What kind of grown man still plays video games".
 - **AI: almost nothing.** One asks which tools made the video; no comment mentions Ask Maps or Google Maps.
 
+### Reading 4: 2026-10-13 about 4 pm IST (Graph API, 5 reels)
+
+| | DeO4Y9MNYS- | DeCEQO_u4qh | Dd6VjCxPx7D | Dd4Av1eB_ID | Dd1YqObzf8E |
+|---|---|---|---|---|---|
+| Caption first line | Mummy ka birthday bhool gaye, aur ek ghanta bacha ho, toh ky | Mummy ka birthday yaad hai, ya phone se fursat nahi? 💔 | Aaj dinner mein kya banega? Fridge ki photo ChatGPT ko dikha | AC 16 pe chalane se kamra jaldi thanda hota hai? 🥵 | Roz shaam ka sawaal: “aaj khane mein kya banau?” 😅 |
+| Posted (IST) | 2026-10-08 17:30 | 2026-10-03 18:05 | 2026-09-30 18:00 | 2026-09-29 20:20 | 2026-09-28 19:54 |
+| Age at reading | 4.9 days | 9.9 days | 12.9 days | 13.8 days | 14.8 days |
+| Views | 214,673 | 3,223,416 | 313,948 | 41,680 | 26,026 |
+| Reach | 161,219 | 2,536,640 | 259,924 | 37,744 | 21,640 |
+| Likes (per view) | 29,317 (13.7%) | 248,219 (7.7%) | 11,640 (3.7%) | 1,168 (2.8%) | 620 (2.4%) |
+| Shares (per view) | 1,714 (0.8%) | 42,782 (1.3%) | 17,641 (5.6%) | 480 (1.2%) | 167 (0.6%) |
+| Saves (per view) | 1,583 (0.7%) | 16,372 (0.5%) | 1,806 (0.6%) | 129 (0.3%) | 70 (0.3%) |
+| Comments (per view) | 135 (0.1%) | 3,099 (0.1%) | 84 (0.0%) | 7 (0.0%) | 4 (0.0%) |
+| Total interactions | 33,179 | 316,309 | 31,629 | 1,820 | 874 |
+| Avg watch (s) | 77.0 | 57.5 | 43.1 | 26.9 | 13.9 |
+| Total watch time (h) | 3,612 | 41,200 | 3,169 | 265 | 86 |
+| Link | https://www.instagram.com/reel/DeO4Y9MNYS-/ | https://www.instagram.com/reel/DeCEQO_u4qh/ | https://www.instagram.com/reel/Dd6VjCxPx7D/ | https://www.instagram.com/reel/Dd4Av1eB_ID/ | https://www.instagram.com/reel/Dd1YqObzf8E/ |
+
+Account at reading: 7,400 followers.
+
+Source: Graph API v26.0 media insights (avg watch converted from ms; total watch time in hours). Follows and profile visits per reel are not in the API.
+
+### Audience 2026-10-13 (Graph API, timeframe this_month, a small sample only)
+
+- Reached (about 1,470 in the sample): women 653, men 482, unknown 334 (58% women of known). Age 18-24 49%, 25-34 35%,
+  35-44 11%, 45+ 3%, 13-17 2%.
+- Engaged (63 in the sample): women 34, men 22, unknown 7 (61% women of known). Age 18-24 63%, 25-34 24%, 35-44 10%.
+- follower_demographics returned empty breakdowns (all timeframes); last_30/90_days are no longer supported for
+  reached/engaged. Read: the audience leans female but is mostly 18 to 34 (daughters more than mothers); confirm with
+  the app's Audience tab.
+
 ## What we learned so far
 
 Each item: date written. When a later reading changes one, add the new date and what changed.
@@ -156,6 +187,7 @@ Added 2026-10-01.
 | 2026-10-03 | Version B had about 12 s average watch (Sourabh, app); he deleted it. Version C (spoon hook in front, 2:21) posted about 6:15 pm IST: DeCEQO_u4qh. Compare its average watch and 3 s hold with B's 12 s |
 | 2026-10-05 | Reading 3: reel four part 1 v C at 2.3M views, 30.5k shares, 5,314 follows; all 1,096 top-level comments read; learnings 8 to 10 |
 | 2026-10-08 | Reel four part 2 posted on Instagram 5:30 PM IST, normal post (DeO4Y9MNYS-, 2:11, final v3d); posted by Claude in Chrome on Sourabh's instruction |
+| 2026-10-13 | Reading 4 (Graph API, ig_insights.py): DeO4Y9MNYS-, DeCEQO_u4qh, Dd6VjCxPx7D, Dd4Av1eB_ID, Dd1YqObzf8E |
 
 ## 2026-10-02: reel four part 1, hook question (to read on 2026-10-04)
 

@@ -10,48 +10,53 @@
   #s3-price-root .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
   #s3-price-root .cam img { position: absolute; display: block; }
   #s3-price-root .ink { font-family: "Baloo 2", sans-serif; }
-  /* price lettered on the blank tag in the insert (tag body about x 700 to 840, y 800 to 985, leaning -8 deg) */
-  #s3-price-root .tagtext { position: absolute; left: 712px; top: 838px; width: 118px; height: 130px; transform: rotate(-8deg);
-    text-align: center; color: #2B1A12; font-weight: 800; }
-  #s3-price-root .tagtext .sz { font-size: 50px; line-height: 50px; letter-spacing: -0.02em; }
-  #s3-price-root .tagtext .pr { font-size: 30px; line-height: 34px; margin-top: 8px; }
+  /* price lettered on the blank tag in the insert (tag body about x 700 to 840, y 800 to 985, leaning -8 deg); no size */
+  #s3-price-root .tagtext { position: absolute; left: 712px; top: 862px; width: 118px; height: 80px; transform: rotate(-8deg);
+    text-align: center; color: #2B1A12; font-weight: 800; font-size: 34px; line-height: 40px; }
   #s3-price-root .flash { position: absolute; inset: 0; background: #FFFFFF; opacity: 0; }
   #s3-price-root .dim { position: absolute; inset: 0; background: rgba(24, 10, 4, 0.62); }
 
-  /* the phone screen: our own light chat UI, no logos, no site names (strings from the real run, unchanged) */
+  /* the phone screen: our own light chat UI ("ChatGPT" as plain text, no logo, no real app filmed) */
   #s3-price-root .phone { position: absolute; left: 330px; top: 340px; width: 420px; height: 960px; border-radius: 52px; background: #1B1B22;
     padding: 14px; box-shadow: 0 24px 50px rgba(0, 0, 0, 0.55); }
   #s3-price-root .scr { position: absolute; inset: 14px; border-radius: 40px; background: #F7F5F0; overflow: hidden; color: #1E1E24; }
   #s3-price-root .bar { height: 78px; display: flex; align-items: center; justify-content: center; border-bottom: 2px solid #E3DED3;
     font-size: 34px; font-weight: 800; color: #1E1E24; padding-top: 10px; }
-  #s3-price-root .me { position: absolute; right: 18px; top: 96px; width: 300px; background: #E6E0D2; border-radius: 26px 26px 8px 26px; padding: 14px; }
-  #s3-price-root .photo { height: 128px; border-radius: 14px; background: #E2A92C; position: relative; overflow: hidden; }
-  #s3-price-root .photo .t { position: absolute; left: 104px; top: 14px; width: 82px; height: 104px; background: #FFFDF6; border-radius: 6px;
-    transform: rotate(-6deg); text-align: center; color: #2B1A12; font-weight: 800; box-shadow: 0 3px 0 rgba(0,0,0,0.18); }
-  #s3-price-root .photo .t .a { font-size: 36px; line-height: 40px; margin-top: 12px; }
-  #s3-price-root .photo .t .b { font-size: 22px; line-height: 24px; }
-  #s3-price-root .me .q { font-size: 32px; line-height: 36px; font-weight: 600; margin-top: 10px; }
-  #s3-price-root .ans { position: absolute; left: 20px; right: 20px; top: 380px; }
-  #s3-price-root .ans .h { font-size: 38px; line-height: 44px; font-weight: 800; margin-bottom: 12px; }
-  #s3-price-root .row { position: relative; height: 136px; border-radius: 22px; background: #FFFFFF; border: 3px solid #E3DED3; margin-bottom: 14px; padding: 8px 18px; }
-  #s3-price-root .row .site { font-size: 32px; line-height: 36px; font-weight: 600; color: #6B6862; }
-  #s3-price-root .row .price { position: absolute; right: 18px; top: 6px; font-size: 52px; line-height: 60px; font-weight: 800; color: #1E1E24; }
-  #s3-price-root .row .st { position: absolute; left: 18px; bottom: 10px; font-size: 32px; line-height: 40px; font-weight: 800; padding: 0 12px; border-radius: 12px; }
-  #s3-price-root .row .st.out { background: #FDE3E1; color: #C42B22; }
-  #s3-price-root .row .st.ok { background: #DDF4E6; color: #17804A; }
-  #s3-price-root .row .off { position: absolute; right: 18px; bottom: 12px; font-size: 32px; line-height: 38px; font-weight: 800; color: #17804A; }
-  #s3-price-root .hl { position: absolute; inset: -3px; border-radius: 22px; border: 6px solid #F2A900; opacity: 0; }
-
-  #s3-price-root .row .st.out { transform-origin: 85% 50%; }
+  #s3-price-root .me { position: absolute; right: 14px; top: 92px; width: 300px; background: #E6E0D2; border-radius: 26px 26px 8px 26px; padding: 12px; }
+  #s3-price-root .photo { height: 110px; border-radius: 14px; background: #E2A92C; position: relative; overflow: hidden; }
+  #s3-price-root .photo .sl { position: absolute; left: -30px; top: 40px; width: 150px; height: 110px; background: #C98F1C; border-radius: 40px; transform: rotate(-18deg); }
+  #s3-price-root .photo .t { position: absolute; left: 150px; top: 14px; width: 84px; height: 82px; background: #FFFDF6; border-radius: 6px;
+    transform: rotate(-6deg); text-align: center; color: #2B1A12; font-weight: 800; box-shadow: 0 3px 0 rgba(0,0,0,0.18); font-size: 24px; line-height: 28px; padding-top: 26px; }
+  #s3-price-root .photo .t::before { content: ""; position: absolute; left: 36px; top: 8px; width: 10px; height: 10px; border-radius: 50%; background: #CFC6B4; }
+  #s3-price-root .me .q { font-size: 30px; line-height: 34px; font-weight: 600; margin-top: 8px; min-height: 34px; }
+  #s3-price-root .me .q span { opacity: 0; }
+  #s3-price-root .ans { position: absolute; left: 16px; right: 16px; top: 388px; }
+  #s3-price-root .ans .h { font-size: 34px; line-height: 40px; font-weight: 800; margin-bottom: 10px; }
+  #s3-price-root .row { position: relative; height: 104px; border-radius: 20px; background: #FFFFFF; border: 3px solid #E3DED3; margin-bottom: 10px; padding: 6px 16px; }
+  #s3-price-root .row .site { font-size: 30px; line-height: 34px; font-weight: 600; color: #6B6862; }
+  #s3-price-root .row .price { position: absolute; right: 16px; top: 2px; font-size: 46px; line-height: 54px; font-weight: 800; color: #1E1E24; }
+  #s3-price-root .row .st { position: absolute; left: 14px; bottom: 8px; font-size: 30px; line-height: 38px; font-weight: 800; padding: 0 10px; border-radius: 12px;
+    background: #FDE3E1; color: #C42B22; transform-origin: 30% 50%; }
+  #s3-price-root .row .off { position: absolute; right: 16px; bottom: 10px; font-size: 30px; line-height: 36px; font-weight: 800; color: #17804A; }
+  #s3-price-root .hl { position: absolute; inset: -3px; border-radius: 20px; border: 6px solid #F2A900; opacity: 0; }
+  /* input bar: voice typing (a mic and a moving level) */
+  #s3-price-root .inp { position: absolute; left: 16px; right: 16px; bottom: 16px; height: 66px; border-radius: 33px; background: #FFFFFF; border: 3px solid #E3DED3; }
+  #s3-price-root .inp .mic { position: absolute; right: 6px; top: 4px; width: 52px; height: 52px; border-radius: 50%; background: #E6E0D2; }
+  #s3-price-root .inp .mic svg { position: absolute; left: 12px; top: 10px; width: 28px; height: 32px; fill: none; stroke: #1E1E24; stroke-width: 2.4; stroke-linecap: round; }
+  #s3-price-root .inp .lv { position: absolute; left: 24px; top: 16px; height: 28px; display: flex; gap: 6px; align-items: center; }
+  #s3-price-root .inp .lv i { display: block; width: 6px; height: 26px; border-radius: 3px; background: #1E1E24; transform-origin: 50% 50%; transform: scaleY(0.2); }
 </style>
 
-<!-- S3 "Price check", reel 24.862 to 37.622 (scene clock = reel minus 24.862). Plan: STORYBOARD-v2.md shots 4 to 9.
-     shot 4 C.jpg  = v2-C-hd (0.7556, left -4.04): Beta single, continued from s2-logic   0.000 to 2.300 (BETA 08 to "...pe")
-     shot 5 tag.jpg = i2-p4-hd (reused insert): phone over the tag, shutter flash 3.42        2.300 to 3.440
-     shot 6 phone screen over C dimmed (BETA voice 09 "Mummy, online half price mein hai!")   3.440 to 5.988 (reel 30.85)
-     shot 7 D.jpg  = v2-D-hd (0.75, top -7.875): front two-shot, MUMMY "XL..."              5.988 to 7.038 (reel 31.90)
-     shot 8 the same phone over D dimmed, pushed in on row 1; the chip pulses on "sold"       7.038 to 8.888 (reel 33.75)
-     shot 9 D again (same push carries on underneath): "Dekha? Sab XL hi le rahe hain." + hold 8.888 to 12.760 -->
+<!-- S3 "Price check" (audio v6.7), reel 24.862 to 42.019 (scene clock = reel minus 24.862).
+     shot 4 C.jpg = v2-C-hd (0.7556, left -4.04): Beta single, continued from s2-logic; BETA 08 "Itne mein toh online mera
+       size aa jayega. Ruko."                                                                         0.000 to 3.360
+     shot 5 tag.jpg = i2-p4-hd: phone over the tag (price only, no size), shutter flash 3.69       3.360 to 3.950
+     shot 6 our chat screen over C dimmed (Beta small behind, his flap runs): the tag photo attached, voice typing
+       4.22 to 8.63 (BETA 09 "ChatGPT, ye kurta M size mein online sasta kahan milega?", the question types word by word
+       from 5.36), answer 8.63 to 9.40, Site 1 row lights on "Half" 9.86 (BETA 10), the "M: Sold out" chips grow on "M"
+       11.62 and pulse once on "sold" 12.40                                                       3.950 to 13.300
+     shot 7 D.jpg = v2-D-hd (0.75, top -7.875): two-shot, MUMMY 11 "Dekha? Mata Rani bhi yahi chahti hain." + hold
+                                                                                                    13.300 to 17.157 -->
 <div class="shot" id="s3-price-a">
   <div class="cam" id="s3-price-cam-a">
     <img src="assets/img/v2/C.jpg" style="left:-4.04px;top:0;width:1088.07px;height:1920px" alt="" />
@@ -66,7 +71,7 @@
 <div class="shot" id="s3-price-b">
   <div class="cam" id="s3-price-cam-b">
     <img src="assets/img/s3/tag.jpg" style="left:0;top:-4.12px;width:1080px;height:1928.25px" alt="" />
-    <div class="tagtext ink"><div class="sz">XL</div><div class="pr">&#8377;1,599</div></div>
+    <div class="tagtext ink">&#8377;1,599</div>
   </div>
 </div>
 
@@ -78,7 +83,6 @@
     <img id="s3-price-dm2" src="assets/img/v2/mouths/v2-D-mummy/mouth2.png" style="left:384.75px;top:584.625px;width:285px;height:285px;opacity:0" alt="" />
     <img id="s3-price-dm3" src="assets/img/v2/mouths/v2-D-mummy/mouth3.png" style="left:384.75px;top:584.625px;width:285px;height:285px;opacity:0" alt="" />
   </div>
-  <div class="dim" id="s3-price-dimd"></div>
 </div>
 
 <div class="shot" id="s3-price-c">
@@ -86,14 +90,18 @@
     <div class="scr">
       <div class="bar">ChatGPT</div>
       <div class="me" id="s3-price-me">
-        <div class="photo"><div class="t"><div class="a">XL</div><div class="b">&#8377;1,599</div></div></div>
-        <div class="q">Yahi kurta online kitne ka hai?</div>
+        <div class="photo"><div class="sl"></div><div class="t">&#8377;1,599</div></div>
+        <div class="q" id="s3-price-q"><span>Ye</span> <span>kurta</span> <span>M</span> <span>size</span> <span>mein</span> <span>online</span> <span>sasta</span> <span>kahan</span> <span>milega?</span></div>
       </div>
       <div class="ans">
-        <div class="h" id="s3-price-h">Online check kiya:</div>
-        <div class="row" id="s3-price-r1"><div class="hl" id="s3-price-hl"></div><div class="site">Site 1</div><div class="price">&#8377;799</div><div class="st out" id="s3-price-chip">XL: Sold out</div><div class="off">50% off</div></div>
-        <div class="row" id="s3-price-r2"><div class="site">Site 2</div><div class="price">&#8377;1,449</div><div class="st out">XL: Sold out</div></div>
-        <div class="row" id="s3-price-r3"><div class="site">Site 3</div><div class="price">&#8377;1,599</div><div class="st ok">XL: Hai</div></div>
+        <div class="h" id="s3-price-h">Similar kurta, online</div>
+        <div class="row" id="s3-price-r1"><div class="hl" id="s3-price-hl"></div><div class="site">Site 1</div><div class="price">&#8377;799</div><div class="st" id="s3-price-st1">M: Sold out</div><div class="off">50% off</div></div>
+        <div class="row" id="s3-price-r2"><div class="site">Site 2</div><div class="price">&#8377;949</div><div class="st" id="s3-price-st2">M: Sold out</div></div>
+        <div class="row" id="s3-price-r3"><div class="site">Site 3</div><div class="price">&#8377;1,099</div><div class="st" id="s3-price-st3">M: Sold out</div></div>
+      </div>
+      <div class="inp" id="s3-price-inp">
+        <div class="lv" id="s3-price-lv"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="mic"><svg viewBox="0 0 24 28" aria-hidden="true"><rect x="8" y="2" width="8" height="15" rx="4"/><path d="M4 13a8 8 0 0 0 16 0M12 21v5"/></svg></div>
       </div>
     </div>
   </div>
@@ -105,62 +113,66 @@
 (function () {
   const q = (id) => document.querySelector('[id="s3-price-' + id + '"]');
   const tl = gsap.timeline({ paused: true });
-  const A = q("a"), B = q("b"), C = q("c"), D = q("d"), dimd = q("dimd");
+  const A = q("a"), B = q("b"), C = q("c"), D = q("d");
   const camA = q("cam-a"), camB = q("cam-b"), camD = q("cam-d");
   const dim = q("dim"), phone = q("phone"), me = q("me"), h = q("h"), r1 = q("r1"), r2 = q("r2"), r3 = q("r3"), hl = q("hl"), flash = q("flash");
-  const chip = q("chip");
+  const words = Array.from(q("q").querySelectorAll("span"));
+  const bars = Array.from(q("lv").querySelectorAll("i"));
+  const chips = [q("st1"), q("st2"), q("st3")];
 
-  // 08-price-check 0 ("pe" ~2.04, "price" ~2.44); 09-half-price 3.552 ("half" 5.18); 10-sold-out 6.071 ("X" 6.30,
-  // "sold" 7.49); 11-dekha 9.260 (words 9.38 to 11.99); punchline hold to 12.76.
-  const CUT_B = 2.30, SNAP = 3.42, CUT_C = 3.44, CUT_D = 5.988, CUT_X = 7.038, CUT_D2 = 8.888, END = 12.76;
-  // C's linear push shared with s2-logic: 1.000 at reel 24.300 to 1.030 at reel 27.162
-  const C_S0 = 1.0 + 0.03 * (24.862 - 24.300) / (27.162 - 24.300);
+  // Times from the beat envelopes (v6.7): 08 0 to 3.36 ("Ruko" ~2.9); 09 3.860 ("ChatGPT," 4.21, the question 5.36 to
+  // 8.63); 10 9.622 ("Half price mein hai!" 9.82 to 10.97, "M" 11.62, "sold out" 12.37 to 13.12); 11-dekha 13.266.
+  const CUT_B = 3.36, SNAP = 3.69, CUT_C = 3.95, CUT_D = 13.30, END = 17.157;
+  const MIC0 = 4.22, MIC1 = 8.63, ANS = 8.66, HALF = 9.80, MM = 11.60, SOLD = 12.38;
+  const WT = [5.36, 5.58, 5.82, 6.12, 6.42, 6.68, 7.08, 7.66, 7.92];    // word onsets: Ye kurta M size mein online sasta kahan milega?
+  // C's linear push shared with s2-logic: 1.000 at reel 24.300 to 1.030 at reel 28.222 (the insert)
+  const C_S0 = 1.0 + 0.03 * (24.862 - 24.300) / (28.222 - 24.300);
 
-  gsap.set(A, { opacity: 1 }); gsap.set([B, C, D], { opacity: 0 }); gsap.set(dimd, { opacity: 0 });
+  gsap.set(A, { opacity: 1 }); gsap.set([B, C, D], { opacity: 0 });
   gsap.set(camA, { transformOrigin: "540px 700px", scale: C_S0 });
   gsap.set(dim, { opacity: 0 });
   gsap.set(phone, { opacity: 0, scale: 0.4, transformOrigin: "50% 50%" });
-  gsap.set([me, h, r1, r2, r3], { opacity: 0, y: 30 }); gsap.set(hl, { opacity: 0 }); gsap.set(flash, { opacity: 0 });
+  gsap.set([me, h, r1, r2, r3], { opacity: 0, y: 24 }); gsap.set(hl, { opacity: 0 }); gsap.set(flash, { opacity: 0 });
+  gsap.set(words, { opacity: 0 }); gsap.set(bars, { scaleY: 0.2 }); gsap.set(chips, { scale: 1 });
 
-  // shot 4 (cont.): Beta's counter-attack, the push carried over from S2
+  // shot 4 (cont.): Beta's plan, the push carried over from S2
   tl.fromTo(camA, { transformOrigin: "540px 700px", scale: C_S0 }, { scale: 1.03, duration: CUT_B, ease: "none" }, 0);
 
-  // shot 5 insert: the phone comes over the tag (whole-panel push 1.02 -> 1.08), shutter flash at 3.42
+  // shot 5 insert: the phone comes over the tag (whole-panel push 1.02 -> 1.06), shutter flash at 3.69
   tl.set(B, { opacity: 1 }, CUT_B);
-  tl.fromTo(camB, { transformOrigin: "770px 820px", scale: 1.02, x: 0, y: 0 }, { scale: 1.08, x: -10, y: 12, duration: CUT_C - CUT_B, ease: "sine.inOut" }, CUT_B);
+  tl.fromTo(camB, { transformOrigin: "770px 820px", scale: 1.02, x: 0, y: 0 }, { scale: 1.06, x: -8, y: 10, duration: CUT_C - CUT_B, ease: "sine.out" }, CUT_B);
   tl.fromTo(flash, { opacity: 0 }, { opacity: 0.75, duration: 0.03, ease: "none" }, SNAP);
   tl.to(flash, { opacity: 0, duration: 0.16, ease: "power2.out" }, SNAP + 0.05);
 
-  // shot 6: the screen, big and flat, over Beta's panel dimmed (his voice); C keeps drifting underneath
+  // shot 6: the chat screen over Beta dimmed; C keeps drifting underneath, his flap runs (he is the voice typing)
   tl.set(B, { opacity: 0 }, CUT_C); tl.set(C, { opacity: 1 }, CUT_C);
-  tl.fromTo(dim, { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power1.out" }, CUT_C);
-  tl.fromTo(camA, { scale: 1.03 }, { scale: 1.05, duration: CUT_D - CUT_C, ease: "sine.out", immediateRender: false }, CUT_C);
-  tl.fromTo(phone, { scale: 0.4 }, { scale: 1.42, duration: 0.42, ease: "back.out(1.2)" }, CUT_C + 0.04);  /* framing-ok */
-  tl.fromTo(phone, { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "none" }, CUT_C + 0.04);
-  tl.fromTo(me, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 3.70);
-  tl.fromTo(h, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 3.98);
-  tl.fromTo(r1, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.32, ease: "power3.out" }, 4.18);
-  tl.fromTo(r2, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.32, ease: "power3.out" }, 4.30);
-  tl.fromTo(r3, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.32, ease: "power3.out" }, 4.42);
-  tl.fromTo(hl, { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power2.out" }, 4.98);         // the half-price row, before "half"
-  tl.fromTo(r1, { scale: 1 }, { scale: 1.04, duration: 0.22, ease: "back.out(2)", yoyo: true, repeat: 1, immediateRender: false }, 4.98);  /* framing-ok */
-  tl.fromTo(phone, { y: 0 }, { y: -14, duration: CUT_D - 3.9, ease: "sine.inOut", immediateRender: false }, 3.9);
+  tl.set(dim, { opacity: 1 }, CUT_C);
+  tl.fromTo(camA, { scale: 1.03 }, { scale: 1.06, duration: CUT_D - CUT_C, ease: "sine.out", immediateRender: false }, CUT_C);
+  tl.fromTo(phone, { scale: 0.4 }, { scale: 1.42, duration: 0.4, ease: "back.out(1.2)" }, CUT_C);  /* framing-ok */
+  tl.fromTo(phone, { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "none" }, CUT_C);
+  tl.fromTo(me, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.28, ease: "power3.out" }, 4.10);     // the tag photo is attached
+  // voice typing: the level bars move irregularly while he speaks, the words land on his voice
+  const seq = [0.9, 0.4, 0.7, 1.0, 0.5, 0.8, 0.3, 0.95, 0.6, 0.45, 0.85, 0.35];
+  for (let t = MIC0, k = 0; t < MIC1 - 0.05; t += 0.1, k++) {
+    bars.forEach((b, i) => tl.set(b, { scaleY: 0.25 + 0.75 * seq[(i * 5 + k * 7) % seq.length] }, t));
+  }
+  tl.set(bars, { scaleY: 0.2 }, MIC1);
+  words.forEach((w, i) => tl.fromTo(w, { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "none" }, WT[i]));
+  // the answer
+  tl.fromTo(h, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.28, ease: "power3.out" }, ANS);
+  tl.fromTo(r1, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, ANS + 0.16);
+  tl.fromTo(r2, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, ANS + 0.30);
+  tl.fromTo(r3, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, ANS + 0.44);
+  tl.fromTo(hl, { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power2.out" }, HALF);                     // "Half price mein hai!"
+  tl.fromTo(r1, { scale: 1 }, { scale: 1.04, duration: 0.22, ease: "back.out(2)", yoyo: true, repeat: 1, immediateRender: false }, HALF);  /* framing-ok */
+  tl.to(chips, { scale: 1.08, duration: 0.35, ease: "power2.out", stagger: 0.05 }, MM);                        // "M..."  /* framing-ok */
+  tl.to(chips, { scale: 1.2, duration: 0.14, ease: "power2.out", stagger: 0.06 }, SOLD);                       // "sold out"  /* framing-ok */
+  tl.to(chips, { scale: 1.08, duration: 0.45, ease: "sine.out", stagger: 0.06 }, SOLD + 0.16);  /* framing-ok */
+  tl.fromTo(phone, { y: 0 }, { y: -12, duration: CUT_D - 4.4, ease: "sine.inOut", immediateRender: false }, 4.4);
 
-  // shot 7: the front two-shot, Mummy reads; one slow push across shots 7 and 9 (ends 1.06x)
-  tl.set(C, { opacity: 0 }, CUT_D); tl.set(A, { opacity: 0 }, CUT_D); tl.set(D, { opacity: 1 }, CUT_D);
-  tl.fromTo(camD, { transformOrigin: "560px 800px", scale: 1.0 }, { scale: 1.06, duration: END - CUT_D, ease: "sine.inOut" }, CUT_D);
-
-  // shot 8: back to the same screen over the two-shot dimmed (we stay in the shop): the phone pushes in on row 1
-  // (1.42 -> 1.62, row 1 held in place), the "XL: Sold out" chip grows a little and pulses once on "sold" (7.49)
-  tl.set(C, { opacity: 1 }, CUT_X);
-  tl.set(dimd, { opacity: 1 }, CUT_X);
-  tl.fromTo(phone, { scale: 1.42, y: -14 }, { scale: 1.62, y: -21.6, duration: 0.6, ease: "power2.out", immediateRender: false }, CUT_X);  /* framing-ok */
-  tl.fromTo(chip, { scale: 1.0 }, { scale: 1.08, duration: 0.5, ease: "power2.out" }, CUT_X + 0.1);  /* framing-ok */
-  tl.to(chip, { scale: 1.18, duration: 0.14, ease: "power2.out" }, 7.40);  /* framing-ok */
-  tl.to(chip, { scale: 1.08, duration: 0.5, ease: "sine.out" }, 7.54);  /* framing-ok */
-
-  // shot 9: back on the two-shot for "Dekha?", then his deflated profile in the hold
-  tl.set(C, { opacity: 0 }, CUT_D2); tl.set(dimd, { opacity: 0 }, CUT_D2);
+  // shot 7: the front two-shot for "Dekha? Mata Rani bhi yahi chahti hain." and the hold (slow push, ends 1.05x)
+  tl.set([A, C], { opacity: 0 }, CUT_D); tl.set(D, { opacity: 1 }, CUT_D);
+  tl.fromTo(camD, { transformOrigin: "560px 800px", scale: 1.0 }, { scale: 1.05, duration: END - CUT_D, ease: "sine.out" }, CUT_D);
 
   /* BEGIN lipflap */
   function lipflap(tl, ids, states, t0) {
@@ -176,10 +188,10 @@
   }
   /* END lipflap */
   const ids = (p) => [0, 1, 2, 3].map((i) => "s3-price-" + p + i);
-  lipflap(tl, ids("am"), [0, 0, 0, 0, 0, 3, 3, 3, 3, 1, 1, 1, 1, 3, 3, 2, 2, 1, 1, 0, 0, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 3, 3, 2, 2, 1, 1, 3, 3, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 2, 2, 3, 3, 1, 1, 0, 0, 0, 0, 3, 3, 3, 3, 1, 1, 0, 0, 2, 2, 1, 1, 0, 0, 2, 2, 1, 1, 0, 0, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 0);        // 08-price-check (Beta on C; the insert covers its last words)
-  lipflap(tl, ids("am"), [0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 3, 3, 3, 3, 3, 3, 1, 1, 2, 2, 0, 0, 0, 0, 0, 0, 2, 2, 3, 3, 1, 1, 2, 2, 3, 3, 3, 3, 2, 2, 1, 1, 1, 1, 3, 3, 2, 2, 0, 0, 0, 0, 3, 3, 3, 3, 1, 1, 0, 0, 1, 1, 3, 3, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 0], 3.552);    // 09-half-price (Beta on C, dimmed under the screen)
-  lipflap(tl, ids("dm"), [0, 0, 0, 3, 3, 3, 3, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 3, 3, 3, 3, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 1, 1, 1, 1, 2, 2, 2, 2, 1, 1, 3, 3, 2, 2, 3, 3, 2, 2, 1, 1, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0], 6.071);    // 10-sold-out (Mummy on D; "sold out" plays over the chip)
-  lipflap(tl, ids("dm"), [0, 0, 0, 0, 0, 0, 0, 2, 2, 3, 3, 1, 1, 0, 0, 3, 3, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 3, 3, 1, 1, 1, 1, 1, 1, 3, 3, 2, 2, 0, 0, 0, 0, 3, 3, 3, 3, 3, 3, 3, 3, 1, 1, 2, 2, 3, 3, 2, 2, 3, 3, 1, 1, 3, 3, 3, 3, 2, 2, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0], 9.26);     // 11-dekha (Mummy on D)
+  lipflap(tl, ids("am"), [0, 0, 0, 0, 0, 1, 1, 2, 2, 0, 0, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 1, 1, 2, 2, 3, 3, 1, 1, 2, 2, 3, 3, 1, 1, 2, 2, 3, 3, 2, 2, 2, 2, 1, 1, 3, 3, 2, 2, 0, 0, 3, 3, 2, 2, 1, 1, 1, 1, 3, 3, 3, 3, 2, 2, 3, 3, 1, 1, 1, 1, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 3, 3, 1, 1, 2, 2, 0, 0, 0, 0, 0, 0], 0);        // 08-price-check (Beta on C)
+  lipflap(tl, ids("am"), [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 3, 3, 2, 2, 1, 1, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 3, 3, 1, 1, 1, 1, 3, 3, 2, 2, 0, 0, 3, 3, 3, 3, 1, 1, 0, 0, 3, 3, 3, 3, 2, 2, 1, 1, 0, 0, 3, 3, 3, 3, 2, 2, 1, 1, 2, 2, 3, 3, 3, 3, 2, 2, 1, 1, 0, 0, 2, 2, 3, 3, 2, 2, 2, 2, 1, 1, 2, 2, 0, 0, 0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 3, 3, 1, 1, 2, 2, 3, 3, 1, 1, 2, 2, 2, 2, 3, 3, 1, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0], 3.86);     // 09-ask-chatgpt (Beta on C, small and dimmed behind the screen)
+  lipflap(tl, ids("am"), [0, 0, 0, 0, 0, 0, 0, 1, 1, 3, 3, 2, 2, 1, 1, 0, 0, 0, 0, 2, 2, 2, 2, 1, 1, 0, 0, 1, 1, 2, 2, 3, 3, 3, 3, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 3, 3, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 2, 2, 2, 2, 2, 2, 3, 3, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 9.622);    // 10-half-sold (Beta on C, dimmed)
+  lipflap(tl, ids("dm"), [0, 0, 0, 3, 3, 1, 1, 3, 3, 2, 2, 1, 1, 2, 2, 3, 3, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 3, 3, 1, 1, 2, 2, 0, 0, 3, 3, 3, 3, 3, 3, 3, 3, 1, 1, 3, 3, 2, 2, 3, 3, 3, 3, 1, 1, 3, 3, 3, 3, 2, 2, 3, 3, 0, 0, 3, 3, 3, 3, 1, 1, 0, 0, 2, 2, 3, 3, 1, 1, 3, 3, 2, 2, 1, 1, 1, 1, 0, 0, 0, 0], 13.266);   // 11-dekha (Mummy on D)
 
   window.__timelines = window.__timelines || {};
   window.__timelines["s3-price"] = tl;

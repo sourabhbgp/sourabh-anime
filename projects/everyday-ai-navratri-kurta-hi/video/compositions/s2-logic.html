@@ -68,8 +68,8 @@
 
   // 03-bada-lag 0 ("bada" 0.53); 04-phail 3.985 ("Bas" ~6.76); 05-phailo 8.657 (words to 11.09); pause to 11.874.
   const CUT_B = 3.985, CUT_E = 8.657, CUT_C = 11.312, END = 11.874;
-  // C's push is one linear move shared with s3-price: 1.000 at reel 24.300 to 1.030 at reel 27.162 (s3 CUT_B)
-  const C_S1 = 1.0 + 0.03 * (END - CUT_C) / (27.162 - 24.300);
+  // C's push is one linear move shared with s3-price: 1.000 at reel 24.300 to 1.030 at reel 28.222 (s3 CUT_B, audio v6.7)
+  const C_S1 = 1.0 + 0.03 * (END - CUT_C) / (28.222 - 24.300);
 
   gsap.set(A, { opacity: 1 }); gsap.set([B, E, C], { opacity: 0 });
   gsap.set(xl, { opacity: 0, scale: 0.4, rotation: -8, transformOrigin: "50% 60%" });

@@ -1,9 +1,9 @@
-# Reel five "Bechara" (Navratri kurta). Hindi voice script v6.5, from script-roman.txt v6.5 (same words, same order).
+# Reel five "Bechara" (Navratri kurta). Hindi voice script v6.6, from script-roman.txt v6.6 (same words, same order).
 # Speakers: MUMMY, BETA, OTHERMOM, BOY (family take, stability 0.0), NARRATOR (own take, STABILITY=0.5).
 # Numbers spoken in English, written in Latin (nineteen). English words people say stay Latin (online, half price,
 #   price check, ChatGPT, sold out, family group, video, fit). The boy's "Mummyyy" is drawn out. XL is written "X L" so the voice says the two letters (Whisper heard "XL" this way in v3).
 # S1 is recorded (media/voice/s1-voice.wav); the take files for S2 to S6 are media/voice/v6/family/family.txt and
-#   media/voice/v6/narrator/narrator.txt; media/voice/v6/assemble_v6.py builds full-v6.wav and listen-v6.html.
+#   media/voice/v6/narrator66/narrator3.txt (v6.6b); media/voice/v6/assemble_v6.py builds full-v6.wav and listen-v6.html.
 
 # ===== S1. The reveal =====
 # VOICE: NEW v6.5 opener call (media/voice/v6/call/), off screen through the curtain.
@@ -21,24 +21,31 @@
 # HOLD 0.6
 
 # ===== S3. His last weapon: online price =====
-[BETA, confident, normal] एक minute, मम्मी। ChatGPT पे price check करता हूँ।
-[BETA, excited, fast] मम्मी, online half price में है!
-[MUMMY, plain, normal] X L... sold out.
-# HOLD 0.4
-[MUMMY, happy, normal] देखा? सब X L ही ले रहे हैं।
+# VOICE v6.7: line 1 is cut from the v6.6d take after "Ruko" (v6/fix-pc/make_cut.py); lines 2 to 4 are NEW (v6/s3v67:
+#   the ChatGPT line from take 4, "Half price" and "Dekha" from take 2). Holds give gaps of about 1.0 s (tag photo,
+#   shutter) and 1.2 s (the answer on screen) between the spoken sounds, counting each beat's own lead and tail.
+[BETA, confident, normal] इतने में तो online मेरा size आ जाएगा। रुको।
+# HOLD 0.5
+[BETA, deliberate, normal] ChatGPT, ये कुर्ता M size में online सस्ता कहाँ मिलेगा?
+# HOLD 0.77
+[BETA, excited, normal] Half price में है! [pause] M, sold out.
+[MUMMY, delighted, normal] देखा? माता रानी भी यही चाहती हैं।
 # HOLD 0.6
 
 # ===== S4. The other mirror =====
 [BOY, whiny, normal] मम्मीईई, ये बड़ा है!
-[OTHERMOM, warm, normal] अभी बड़ा लग रहा है। दिवाली तक fit हो जाएगा!
+# VOICE: NEW v6.6 line (media/voice/v6/fix-om/ take 3), matter-of-fact, sure, a little dismissive, warm.
+[OTHERMOM, casual, normal] दो बार धुलेगा, अपने आप छोटा हो जाएगा।
 [MUMMY, tender, slow] हाय... बेचारे के तो हाथ ही नहीं दिख रहे।
 # HOLD 1.0
 [BETA, sarcastic, normal] हाँ, मम्मी। दोनों बेचारे।
 
 # ===== S5. Both laugh =====
-# VOICE: no words; laughter only (Mummy bursts out laughing, Beta laughs with her), media/voice/v6/laugh/.
-[MUMMY, plain, fast] [laughs]
+# VOICE: NEW v6.6c (media/voice/v6/laugh66/ take 2): Mummy laughs through the two words (a real laugh before and after, no
+#   "haha" syllables); Beta's own breathy chuckle starts 0.22 s after her first laugh, under her, not in sync.
+[MUMMY, amused, fast] [laughing] चुप कर!
 
 # ===== S6. Narrator close =====
-[NARRATOR, warm, normal] [laughs softly] आपकी मम्मी भी ऐसा करती हैं? Share करो, comment में बताओ, और follow करो।
+# VOICE: NEW v6.6b line (media/voice/v6/narrator66/ take 3, own take STABILITY=0.5, no laugh tag), warm, a soft smile.
+[NARRATOR, warm, normal] घर के बेचारे के साथ share करो। आपका कब fit हुआ? Comment करो, और follow करो।
 # HOLD 1.0

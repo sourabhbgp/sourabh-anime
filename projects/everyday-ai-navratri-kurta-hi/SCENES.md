@@ -40,26 +40,27 @@ No music in S1; a light playful track from S2, ducked under every line.
    *Pause 0.6 s: she wins with his own joke.*
 
 
-## S3. His last weapon: online price (0:20 to 0:29)
+## S3. His last weapon: online price (v6.7, Sourabh 2026-10-13)
 
-7. He shakes one hand out of the sleeve, photographs the price tag on his cuff with his phone and sends it to ChatGPT.
-   **BETA:** Ek minute, Mummy. ChatGPT pe price check karta hoon.
-8. Screen (our own chat design, no real brand or site names, invented prices; held about 2 s): the tag photo, then
-   "Online check kiya", a short list: the same kurta at about half the shop price, and next to it "XL: Sold out"; other
-   sites near the shop price (true to the real run of 2026-10-12).
-   **BETA** (triumphant, turning the phone to her): Mummy, online half price mein hai!
-9. Mummy leans in and reads the small print.
-   **MUMMY:** XL... sold out.
-   *Beat 0.4 s.*
-   **MUMMY** (delighted, as if this proves everything): Dekha? Sab XL hi le rahe hain.
+7. He shakes one hand out of the sleeve, sure of himself.
+   **BETA** (a confident plan, slightly smug: he has found his way out of this kurta): Itne mein toh online mera size aa jayega. Ruko.
+8. Insert: he photographs the price tag on his cuff (shutter click). *Gap about 1.0 s.*
+9. He holds the phone up and talks to it (voice typing).
+   **BETA** (clear, a bit deliberate, confident): ChatGPT, ye kurta M size mein online sasta kahan milega?
+10. Screen (our own chat design, no real brand or site names, invented prices): the answer appears, the same kurta at
+   about half the shop price, and next to it "M: Sold out". *Gap about 1.2 s while it appears.*
+   **BETA** (excited, then deflating mid-line, a small drop and pause before M): Half price mein hai! ...M, sold out.
+11. **MUMMY** (delighted, as if this proves everything; warm, not mocking): Dekha? Mata Rani bhi yahi chahti hain.
    *Pause 0.6 s: he has nothing.*
+   *(v6.7 removed "Mummy, online half price mein hai!", "XL... sold out." and "Dekha? Sab XL hi le rahe hain.")*
 
 ## S4. The other mirror (0:29 to 0:39)
 
 10. At the second mirror, the little boy (about 7) in a kurta down to his shins, sleeves over his hands, tugs at it.
    **LITTLE BOY** (whiny): Mummyyy, ye bada hai!
 11. His mother tugs his shoulder seam, exactly as Mummy did.
-    **OTHER MOM:** Abhi bada lag raha hai. Diwali tak fit ho jayega!
+    **OTHER MOM** (matter-of-fact, totally sure, a little dismissive, warm, not mocking): Do baar dhulega, apne aap chhota ho jayega.
+    *(v6.6, Sourabh 2026-10-13; was "Abhi bada lag raha hai. Diwali tak fit ho jayega!")*
 12. Mummy turns, sees the boy, and her heart melts, without thinking.
     **MUMMY** (pitying, soft): Haye... bechare ke toh haath hi nahi dikh rahe.
 13. Her eyes go slowly from the boy's empty sleeves to her own son's empty sleeves. *Hold 1 s: she has caught herself.*
@@ -68,15 +69,17 @@ No music in S1; a light playful track from S2, ducked under every line.
 
 ## S5. Both laugh (0:39 to 0:42)
 
-15. Mummy bursts out laughing and swats his arm.
-    (No line: Mummy just bursts out laughing; Beta laughs with her.)
-    Beta laughs too. The little boy lifts a floppy sleeve at Beta; Beta lifts his back. The music lifts.
+15. Mummy bursts out laughing and swats his arm, caught out and amused.
+    **MUMMY** (laughing through it, a real laugh before and around the words): Chup kar!
+    *(v6.6c, Sourabh 2026-10-13; was laughter only, which sounded mechanical.)*
+    Beta's own short breathy chuckle comes in just after hers (about 0.2 s), not in sync. The little boy lifts a floppy sleeve at Beta; Beta lifts his back. The music lifts.
 
 ## S6. Narrator close (0:42 to 0:48)
 
 16. The camera pulls back and rises over the whole busy shop (other mothers holding too-big clothes against their
     kids too).
-    **NARRATOR** (starts over their laugh, a slow soft laugh, then calm): [laughs softly] Aapki Mummy bhi aisa karti hain? Share karo, comment mein batao, aur follow karo.
+    **NARRATOR** (starts over the end of their laugh; warm, friendly, a soft smile in the voice, calm, not slow): Ghar ke bechare ke saath share karo. Aapka kab fit hua? Comment karo, aur follow karo.
+    *(v6.6b, Sourabh 2026-10-13; was "Aapki Mummy bhi aisa karti hain? Share karo, comment mein batao, aur follow karo.")*
     *Hold 1 s on the end card.*
 
 ---

@@ -226,3 +226,17 @@ The shared laugh (51.70 to about 53.00) plays on panel H, not on M's small start
 faces swapped to laughing faces (a small-parts image: Mummy laugh x2, Beta laugh x2, drawn on H's face crops), the
 boy lifting a sleeve if available. M then starts its pull-back from its own start frame under the narrator. The
 laugh faces take the reserve batch's slot; the G eyes-left faces share that image.
+
+## Audio v6.7 restage (approved audio 2026-10-13, 63.975 s; as built in reel-final-1)
+
+Scene starts: S1 0, S2 12.988, S3 24.862 (17.157 s), S4 42.019 (13.557 s), S5/S6 55.576 (8.399 s). S1 and S2 unchanged.
+
+| # | Time | Shot | Line |
+|---|---|---|---|
+| 4 | 24.30 to 28.22 | C, Beta single (push carried over from S2) | BETA "Itne mein toh online mera size aa jayega. Ruko." |
+| 5 | 28.22 to 28.81 | `i2-p4` insert, tag shows the price only (no size), shutter flash 28.55 | (click) |
+| 6 | 28.81 to 38.16 | our chat screen over C dimmed: tag photo attached 28.96, voice typing 29.08 to 33.49 (question word by word from 30.22), answer "Similar kurta, online" 33.52 to 34.3 (Site 1 ₹799 50% off, Site 2 ₹949, Site 3 ₹1,099, each "M: Sold out"), Site 1 lights on "Half" 34.66, chips grow on "M" 36.46 and pulse on "sold" 37.24 | BETA "ChatGPT, ye kurta M size mein online sasta kahan milega?" / "Half price mein hai! ... M, sold out." |
+| 7 | 38.16 to 42.02 | D, front two-shot, Mummy's mouth set, hold to the cut | MUMMY "Dekha? Mata Rani bhi yahi chahti hain." |
+| 10 to 13 | 42.02 to 55.58 | R reveal (move 42.30 to 43.90), F 44.91, G 48.22 (eyes swap 51.97), H 52.79 | as before |
+| 13b | 55.58 to 57.73 | H, laugh layers on the real bursts (`media/voice/v6/laugh/peaks.json`): Mummy first (55.61), Beta 55.99, "Chup kar" on her open frames, she settles to her smile 57.52 | laugh |
+| 14 | 57.73 to 63.98 | M pull-back 57.83 to 61.23; pills "Share karo" 58.49, "Comment karo" 60.95, "Follow karo" 62.07 | NARRATOR |
