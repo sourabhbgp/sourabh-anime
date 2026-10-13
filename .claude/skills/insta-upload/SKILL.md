@@ -46,14 +46,20 @@ python3 scripts/ig_insights.py reel https://www.instagram.com/reel/<code>/ [--wr
 - `--ai-label yes` sends `is_ai_generated=true` (Meta changelog 2026-06-22). Default off. Step 12 of the
   reel skill turns the AI label ON, so pass it, then check the label in the app after posting.
 
-## Cover (open decision, ask Sourabh before the first API post)
+## Cover: temporary public JPEG link (decided 2026-10-13)
 
-The API takes only a public `cover_url` (JPEG) or `thumb_offset` (a video frame). There is no upload path
-for a local cover file, so `post --post` refuses until one is chosen. Options:
-- `--thumb-offset MS`, then Sourabh sets the designed cover in the Instagram app (if the app offers
-  "Edit cover" on a posted reel; not verified).
-- `--cover-url` with a temporary public link (a tunnel or host: his call, it is a download or a third party).
-- Baking the cover into the video changes the approved MP4: only with his new approval.
+The API takes only a public `cover_url` (JPEG, at most 8 MB) or `thumb_offset`; no local file upload. Use the method
+proven four times in `~/Desktop/personal-brand` (`.claude/skills/reel-publish`): convert the cover to JPEG
+(`ffmpeg -i cover.png -q:v 2 cover.jpg`), host it on tmpfiles.org for about 60 min, and pass the signed `/dl/` link:
+
+```
+page=$(curl -s -F "file=@cover.jpg" https://tmpfiles.org/api/v1/upload | python3 -c 'import sys,json;print(json.load(sys.stdin)["data"]["url"])')
+dl=$(curl -sL "$page" | grep -o 'class="download" href="[^"]*"' | cut -d'"' -f4)
+curl -sL -o /dev/null -w "$dl %{content_type} %{size_download}\n" "$dl"   # must be image/jpeg and the right size
+```
+
+Then `post ... --cover-url "$dl"`. `cover_url` wins over `thumb_offset`. The video still goes by our resumable upload
+(Facebook Login token), so only the cover is hosted. Tell Sourabh in the dry run that the cover goes through tmpfiles.
 
 ## Trial reels
 

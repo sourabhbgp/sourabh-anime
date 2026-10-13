@@ -1,8 +1,12 @@
 # Publish: Dussehra ki shopping (Navratri kurta, Hindi, reel five)
 
+**POSTED 2026-10-13 5:34 PM IST via API: https://www.instagram.com/reel/Debw6D0Douq/** (media id 18127789249869915), sent as TRIAL (trial_params MANUAL), AI label read back true, cover = frame at 14 s. API reads is_shared_to_feed=true and the reel shows on the profile Reels grid (posts 5 to 6), so whether it is really a trial is UNCONFIRMED: check in the app.
+
+
 **Posting plan: TRIAL reel via the API (`insta-upload` skill), pending Sourabh's approval of the final MP4.** Nothing is
-posted yet. Posting is Sourabh's action (he approves; the skill stages and posts on his word). Final MP4: not chosen
-yet (needs his approval). Cover: `cover/cover.png` (source `cover/cover.html`). Caption rules:
+posted yet. Posting is Sourabh's action (he approves; the skill stages and posts on his word). Final MP4: `out/reel-final-1.mp4`
+(64.0 s, 63.5 MB, sha256 67cb4c3c58421b96..., approved by Sourabh 2026-10-13). Trial: MANUAL, AI label ON. Cover: for the
+trial, a video frame (thumb_offset 14000 ms), Sourabh's call; designed cover `cover/cover.png` kept for later. Caption rules:
 `docs/research/captions.md`. Music and sound sources checked in `publish-credits.md`.
 
 ## Cover
