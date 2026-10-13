@@ -8,3 +8,7 @@
   moved into S1); lines must be natural spoken Hinglish ("Bas phail raha hoon", not "width mein badh raha hoon"); never
   stretch; the CTA needs its own analysis (parked).
 - Camera: angles only with a story reason, one move per scene; moving shots need their own larger image.
+- Draft 1 (2026-10-13, Sourabh): the garland counter across the bottom of S2 to S5 reads as a memorial portrait
+  (flowers in front of a face) and looks like one set; use head-to-toe figures and floor. The other family arrived by a
+  hard cut and felt like a new story: establish them in the background early, let the boy's voice come in off screen,
+  and move the camera from our pair to them so all four are in one space; Mummy's line is seen from her side (her POV).

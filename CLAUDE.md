@@ -65,6 +65,7 @@ brand) is not this brand.
 | `.claude/skills/reel/SKILL.md` | Making any reel: phases, gates, commands |
 | `.claude/skills/reel-idea/SKILL.md` | Picking or judging the next reel idea |
 | `.claude/skills/reel-script/SKILL.md` | Writing or critiquing any script (load it first) |
+| `.claude/skills/reel-direction/SKILL.md` | Planning shots, camera angles, moves and staging (the storyboard) |
 | `.claude/skills/reel-art/SKILL.md` | Any ChatGPT image or art-agent brief (load it first) |
 | `.claude/skills/insta-upload/SKILL.md` | Posting a reel or trial reel by API, reel insights, token, API errors |
 | `docs/PIPELINE.md` | Changing the build scripts |

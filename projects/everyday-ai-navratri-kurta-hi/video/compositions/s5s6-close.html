@@ -12,22 +12,26 @@
     font-size: 132px; line-height: 1.05; border: 7px solid #2A1608; box-shadow: 0 12px 0 rgba(42,22,8,.85); white-space: nowrap; }
 </style>
 
-<!-- S5 + S6, reel 51.802 to 58.581 (scene clock = reel minus 51.802).
-     shot 13 laugh.jpg = r4-p4-hd: the shared chuckle (no words: no lip flap, the faces are drawn laughing)   0.000 to 0.848
-     shot 14 shop.jpg  = m2-ending-c-4x at 3072x2048, shown 2880x1920 at scale 1: ONE moving shot, a pull-back
-       (1.10 to 1.00) gliding right from Beta and Mummy past the other mother and the boy to the two other mothers
-       holding too-big kurtas on their kids. Beta and Mummy leave frame left on purpose ("every mother").
-       Cut at 0.848 = the narrator's first word (52.65 in the voice envelope; his JSON word times are unreliable).
-     End card: "Follow karo" from 4.75 (just before "aur follow karo", reel 56.55) to the end. Narrator line is PARKED:
-     the recorded v6 take is a placeholder. -->
-<div class="shot" id="s5s6-close-laugh">
-  <div class="cam" id="s5s6-close-cam-laugh">
-    <img src="assets/img/s5s6/laugh.jpg" style="left:-1.69px;top:0;width:1083.4px;height:1920px" alt="" />
+<!-- S5 + S6, reel 51.802 to 58.581 (scene clock = reel minus 51.802). Plan: STORYBOARD-v2.md shot 14 + Coordinator change.
+     shot 13b H.jpg = v2-H-hd, same placement and push as the end of s4-mirror (H_S0 to 1.05, linear), Mummy's and
+       Beta's laugh faces (whole-face layers at their box.json, laugh0/laugh1 alternating through the laugh)  0.000 to 1.198
+     shot 14 M.jpg = v2-M-4x shown 1976x2964 (1.9297 frame px per v2-M px). THE S6 MOVE (moving shot): start window
+       560x996 at v2-M x 200, y 30 (the four, laughing, drawn), held 1.198 to 1.298, then pull back and rise to the full
+       height at x 60 (the whole busy shop, the four small at the back) 1.298 to 4.698 (reel 53.10 to 56.50), sine.inOut.
+     End card: "Follow karo" from 4.75 (reel 56.55, just before "aur follow karo") to the end. -->
+<div class="shot" id="s5s6-close-h">
+  <div class="cam" id="s5s6-close-cam-h">
+    <img src="assets/img/v2/H.jpg" style="left:0;top:-18.75px;width:1080px;height:1957.5px" alt="" />
+    <img src="assets/img/v2/mouths/v2-H-beta/mouth0.png" style="left:90.75px;top:183.75px;width:300px;height:300px" alt="" />
+    <img id="s5s6-close-bl0" src="assets/img/v2/mouths/v2-H-beta-laugh/laugh0.png" style="left:90.75px;top:183.75px;width:300px;height:300px;opacity:1" alt="" />
+    <img id="s5s6-close-bl1" src="assets/img/v2/mouths/v2-H-beta-laugh/laugh1.png" style="left:90.75px;top:183.75px;width:300px;height:300px;opacity:0" alt="" />
+    <img id="s5s6-close-ml0" src="assets/img/v2/mouths/v2-H-mummy-laugh/laugh0.png" style="left:467.25px;top:419.25px;width:225px;height:225px;opacity:1" alt="" />
+    <img id="s5s6-close-ml1" src="assets/img/v2/mouths/v2-H-mummy-laugh/laugh1.png" style="left:467.25px;top:419.25px;width:225px;height:225px;opacity:0" alt="" />
   </div>
 </div>
-<div class="shot" id="s5s6-close-shop">
-  <div class="cam" id="s5s6-close-cam-shop">
-    <img src="assets/img/s5s6/shop.jpg" style="left:0;top:0;width:2880px;height:1920px" alt="" />
+<div class="shot" id="s5s6-close-m">
+  <div class="cam" id="s5s6-close-cam-m">
+    <img src="assets/img/v2/M.jpg" style="left:0;top:0;width:1976px;height:2964px" alt="" />
   </div>
   <div class="shade" id="s5s6-close-shade"></div>
   <div class="card" id="s5s6-close-card"><span class="pill">Follow karo</span></div>
@@ -37,19 +41,25 @@
 (function () {
   const q = (id) => document.querySelector('[id="s5s6-close-' + id + '"]');
   const tl = gsap.timeline({ paused: true });
-  const T_SHOP = 0.848, T_CARD = 4.75, END = 6.779;
-  const LAUGH = q("laugh"), SHOP = q("shop"), camL = q("cam-laugh"), camS = q("cam-shop");
-  gsap.set(LAUGH, { opacity: 1 }); gsap.set(SHOP, { opacity: 0 });
+  const T_M = 1.198, T_CARD = 4.75, END = 6.779;
+  const H = q("h"), M = q("m"), camH = q("cam-h"), camM = q("cam-m");
+  const bl0 = q("bl0"), bl1 = q("bl1"), ml0 = q("ml0"), ml1 = q("ml1");
+  const H_S0 = 1.0 + 0.05 * (51.802 - 49.018) / (53.0 - 49.018);
+  gsap.set(H, { opacity: 1 }); gsap.set(M, { opacity: 0 });
   gsap.set(q("shade"), { opacity: 0 }); gsap.set(q("card"), { opacity: 0, y: 40, scale: 0.9 });
+  gsap.set(camH, { transformOrigin: "380px 330px", scale: H_S0 });
+  gsap.set([bl0, ml0], { opacity: 1 }); gsap.set([bl1, ml1], { opacity: 0 });
 
-  // shot 13: the chuckle, a gentle push between the two laughing faces (ends 1.04x)
-  tl.fromTo(camL, { transformOrigin: "420px 700px", scale: 1.0 }, { scale: 1.04, duration: T_SHOP, ease: "none" }, 0);
+  // shot 13b: the shared laugh on H, the push carried over from s4-mirror
+  tl.fromTo(camH, { transformOrigin: "380px 330px", scale: H_S0 }, { scale: 1.05, duration: T_M, ease: "none" }, 0);
+  // the two laugh drawings alternate through the laugh (16-laugh 0 to 0.85), then rest on laugh0
+  [0.17, 0.51].forEach((t) => { tl.set([bl1, ml1], { opacity: 1 }, t); tl.set([bl0, ml0], { opacity: 0 }, t); });
+  [0.34, 0.70].forEach((t) => { tl.set([bl0, ml0], { opacity: 1 }, t); tl.set([bl1, ml1], { opacity: 0 }, t); });
 
-  // shot 14: the pull-back and glide over the whole shop. Window centre goes from image x 553 / y 889 at 1.10x
-  // (Beta + Mummy, people about half the frame) to x 1976 / y 960 at 1.00x (the other mothers with their kids).
-  tl.set(LAUGH, { opacity: 0 }, T_SHOP); tl.set(SHOP, { opacity: 1 }, T_SHOP);
-  gsap.set(camS, { transformOrigin: "0 0", x: -68, y: -18, scale: 1.10 });                       /* moving-shot */
-  tl.fromTo(camS, { x: -68, y: -18, scale: 1.10 }, { x: -1436, y: 0, scale: 1.0, duration: END - T_SHOP - 0.1, ease: "sine.inOut" }, T_SHOP);   /* moving-shot */
+  // shot 14, THE S6 MOVE: pull back and rise from the four to the whole shop as the narrator speaks to every family
+  tl.set(H, { opacity: 0 }, T_M); tl.set(M, { opacity: 1 }, T_M);
+  gsap.set(camM, { transformOrigin: "0px 0px", x: -385.9, y: -57.9, scale: 1.0 });                                      /* moving-shot */
+  tl.fromTo(camM, { x: -385.9, y: -57.9, scale: 1.0 }, { x: -75, y: 0, scale: 0.647773, duration: 3.4, ease: "sine.inOut", immediateRender: false }, T_M + 0.1);   /* moving-shot */
 
   // end card: the frame darkens a little, "Follow karo" pops in (light mode), then holds and drifts
   tl.fromTo(q("shade"), { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.out" }, T_CARD - 0.1);

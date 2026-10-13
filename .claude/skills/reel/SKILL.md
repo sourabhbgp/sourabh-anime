@@ -79,6 +79,8 @@ python3 scripts/eleven_dialogue.py projects/<reel>/script-hi.txt projects/<reel>
   fridge remake). Mark the new lines NEW on the listening page.
 
 ### 5. Storyboard
+- **REQUIRED:** the director agent and the critic load the `reel-direction` skill first (scene plan, new characters,
+  comedy staging, 9:16 composition, panel wording, storyboard check).
 - **Camera with a reason (Sourabh, 2026-10-12, reel five experiment):** an angle changes only when the story's point of
   view changes; at most one camera move per scene (a tilt that IS the reveal, a push toward the moment that matters).
   A moving shot needs its own single upscaled image larger than the frame. Record what the angles did in LEARNINGS.

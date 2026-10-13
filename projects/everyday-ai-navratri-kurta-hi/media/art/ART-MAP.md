@@ -227,3 +227,99 @@ Mouth sets (D9 4x2 split to 2x2, D10 2x2), check.png looked at, aligned, no seam
 180,880,450, mouth 240,293), `mouths/s4-9-othermom-v2` (fx2-p3-hd box 760,520,440, mouth 213,242),
 `mouths/s4-12-beta-v2` (fx2-p4-hd box 110,470,440, mouth 242,279). The older `s4-8-boy`, `s4-9-othermom`,
 `s4-12-beta` sets belong to the replaced R4 panels. Contact sheet rebuilt with these panels (shot 13 stays `r4-p4`).
+
+# S2 to S6 redraw v2 (2026-10-13, plan `STORYBOARD-v2.md` + its Coordinator change)
+
+Why: no table, counter, packet stack or garland across the bottom in front of anyone (read as a memorial photo);
+head-to-toe figures, floor in the bottom quarter; marigold only above head height; the other family (G2) never
+looks like Beta or Mummy. Nothing with the garland counter (r1, r2, r3, r3b, fx, fx2, m2-ending-*, c3-mummyB) and no
+old boy (j, G) is uploaded.
+
+## Image plan (count 9)
+
+| # | Item | Full or small | Depends on | Uploads (why mistake-free) | Packed into |
+|---|---|---|---|---|---|
+| 1 | Grid S2/S3: A, B, D, E | 4 full | none | `beta19-kurta-costume-sheet` (approved costumes, plain bg), `othermom-boy-sheet` (G2, the other pair, plain bg, not our cast), `r4-p1-hd` (room and all four, head to toe, no counter; style and room only, camera NOT copied), `c3-betaA-hd` (S1 Beta single, correct, no strip: B's camera) | 2x2 |
+| 2 | Grid S3/S4: C, F, G, H | 4 full | none | same four | 2x2 |
+| 3 | R, S4 reveal master | 1 full, 2:3 | none | costume sheet, G2 sheet, `r4-p1-hd` (staging NOT copied: the pair must be further back) | single |
+| 4 | M, high master | 1 full, 2:3 | none | costume sheet, G2 sheet, `r4-p1-hd` | single |
+| 5 | Mouths A-Mummy + B-Beta | 8 small | 1 | face crops of A and B after checks | 4x2 |
+| 6 | Mouths D-Mummy + E-Mummy | 8 small | 1 | face crops of D and E | 4x2 |
+| 7 | Mouths F-other mom + G-Mummy | 8 small | 2 | face crops of F and G | 4x2 |
+| 8 | Mouths H-Beta + C-Beta | 8 small | 2 | face crops of H and C | 4x2 |
+| 9 | H laugh faces (Mummy x2, Beta x2) + G eyes-left (x2) | 6 small | 2 | face crops of H and G | 3x2 |
+
+`shop-navratri-sheet` is NOT uploaded: its BL panel is the garlanded counter. `fx-p4`, `r4-p3`, `r4-p4` are not
+uploaded (brief's allowed list). Mouth states: closed, slightly open, open, wide "aa" (lipflap.py state 3 = loudest).
+G eyes-left: ChatGPT drew eyes frame-right four times before; if image 9 fails, the irises are moved locally on G-hd.
+
+## What was run (2026-10-13)
+
+Account "qyg7uh8ij / Plus" confirmed in the account menu before the first send. Images used: **12** (plan said 9; over
+by 3, reasons below). No cap message. One chat per request:
+grid 1 (A, B, D, E) https://chatgpt.com/c/6acdf635-f0b0-83ee-9b5c-8b81d1006927 ·
+grid 2 (C, F, G, H) https://chatgpt.com/c/6acdf67c-11ec-83e8-a406-988297ad5f9a ·
+R try 1 https://chatgpt.com/c/6acdf6d0-0eb8-83ee-9f07-c97339032172 ·
+M https://chatgpt.com/c/6acdf6ec-1dc8-83ec-abd1-0f66c026f32c ·
+grid 3 redraw (D, E, F, G) https://chatgpt.com/c/6acdf90d-3350-83ee-a2fa-016d7ebb3c04 ·
+R try 2 https://chatgpt.com/c/6acdf931-27c4-83ec-ad32-058dd112b6c8 ·
+R try 3 https://chatgpt.com/c/6acdfa6c-0d64-83ee-839c-3d64db7c109c ·
+mouths A+B https://chatgpt.com/c/6acdf980-5fb0-83ee-942c-287e190304d5 ·
+mouths C+H https://chatgpt.com/c/6acdf98b-aa2c-83ee-8642-d62cef5e6796 ·
+mouths D+E https://chatgpt.com/c/6acdfa72-0814-83e8-bace-b2c7e5a0850f ·
+mouths F+G https://chatgpt.com/c/6acdfa77-2160-83ee-aede-bd67f0c715bb ·
+laugh + eyes https://chatgpt.com/c/6acdfa7c-e57c-83e8-afb8-4c5b42097792
+
+Why 12: grid 1's D (74 %) and E (75 %) and grid 2's F (66 %) and G (68 %) were over half the frame, so one redraw grid
+(grid 3) with "camera about 4 m away, head top at about 25 %, shoes at about 72 %, ceiling lights visible above the
+heads"; that wording worked (all four 48 to 55 %). R took three tries: try 1 put our pair at 59 % of the full image
+height (a 70 % start window would hold them at 85 %), try 2 came back 9:16 with the pair at the same depth as ours,
+try 3 ("WIDE VIEW OF A LONG, DEEP SHOP", feet at 85 %, far pair in the upper right) passes with a smaller start zoom.
+Uploads every time: `beta19-kurta-costume-sheet`, `othermom-boy-sheet`, `r4-p1-hd` (room only), `c3-betaA-hd` (B and
+C camera only), and face crops of passing panels. No r1/r2/r3/fx/fx2/m2/c3-mummyB/j/G image and no failed v2 panel
+was uploaded. Grids: `grid-V1.png` (A, B, D-old, E-old), `grid-V2.png` (C, F-old, G-old, H), `grid-V3.png` (D, E, F,
+G kept), `grid-V-mouths*.png`, `grid-V-laughEyes.png`. The rejected D/E/F/G (grid 1/2 slots) and R tries 1 and 2
+were deleted.
+
+## Kept panels (framing = head top to shoe bottom / panel height, measured on the -hd)
+
+| Shot | File | Who holds what, how | Framing | Check |
+|---|---|---|---|---|
+| 1 | `v2-A-hd.png` | Mummy's RIGHT hand pinches the seam of Beta's LEFT shoulder (her arm reaches across, hand complete); LEFT forearm under 2 packets; bag strap on her right shoulder. Beta in the curtain gap on the doormat, arms down, sleeves over hands, one tag on his LEFT cuff. Other pair at the right by the mirrors, mother's hand on the boy's back, boy facing the mirror. No foreground. | Beta 59 %, Mummy 57 % | PASS (marginal, same as S1's 58 %). Note: the pair stands closer to Mummy than the floor plan's 1.5 m. |
+| 2 | `v2-B-hd.png` | Beta's RIGHT arm bent across his body, sleeve end on his stomach, no fingers; LEFT arm down with the tag. Mirrors empty. | 60 % | PASS (marginal) |
+| 3 | `v2-E-hd.png` | Mummy's RIGHT hand raised in an open-palm wave (5 fingers), LEFT arm under the packets, bag on her right shoulder; open shop front with string lights behind. Low camera. | 50 % | PASS. Eyeline checked pixel by pixel: both irises sit at the LEFT end of their eye whites (looking up and to frame left, toward Beta). |
+| 4 | `v2-C-hd.png` | Beta's RIGHT arm raised in front, empty sleeve hanging; LEFT arm down with the tag; mirrors empty. | 56 % | PASS |
+| 5 | `i2-p4-hd.png` (reused) | as before | insert | PASS |
+| 7, 9 | `v2-D-hd.png` | Beta turned 3/4 to frame right, his near RIGHT hand out of the sleeve holding the dark phone up toward Mummy (back of phone to camera); far LEFT arm down, tag on that cuff. Mummy leaning in, delighted, LEFT arm under the packets, bag strap on her right shoulder. Boy (both sleeves tugging his kurta front) and his mother behind at the right. | Beta 52 %, Mummy 48 % | PASS |
+| 10 | `v2-R.png` (1024x1536), `v2-R-4x.png` (4096x6144) | Beta at the trial-room doorframe, arms down, deflated, tag on LEFT cuff, no phone; Mummy at his right, packets in LEFT arm, bag on right shoulder, head turned right, pleased. Far upper right (x 745 to 990 of 1024, heads at about 41 %): the boy facing mirror 2 tugging his sleeves, his pout in the reflection; his mother beside him looking down. Open floor between. | our pair 49 % of image height | PASS with a changed move: the start window can be at most about 1.2x (720x1280 at x 0, y 256), which holds our pair at about 59 % and keeps the other mother (from x 745) just out; end frame full height at x 160 shows all four. The storyboard's 1.43x start would put them at about 70 %. Background has a second curtain further down the wall (reads as another trial room). |
+| 11 | `v2-F-hd.png` | Other mother's RIGHT hand pinches the boy's NEAR shoulder seam (his right shoulder, not the left the brief named); her left hand hidden behind him; boy sulking, sleeves over his hands. Different face, braid, purple suit; boy round face, side parting, royal blue. | 53 % | PASS. Geography note: the trial-room curtain shows at the left behind them (from Mummy's spot it should be behind the camera). |
+| 12 | `v2-G-hd.png` + `v2-G-eyesleft-hd.png` | Mummy's RIGHT hand flat on her chest, LEFT arm under the packets, bag on her right shoulder, pitying face; Beta small at the back left by the doorframe, tag on LEFT cuff. Foreground: purple sleeve and a bangled hand at the right edge (about 10 % width). | 55 % | PASS. Eyes-left copy: ChatGPT again drew the eyes to frame right (image 12 cells 5 and 6, 6th failure), so the near iris was moved locally inside its eye lens (changed box 873,747 to 912,768 only, 628 px; pre-edit = `v2-G-hd.png`); the far iris already sits centre-left. Looked at 4x: clean, eyes read frame left. |
+| 13 | `v2-H-hd.png` | Low camera. Beta both arms straight out, sleeves flopping, no fingers; his RIGHT sleeve end leaves the frame at the left edge; the tag on his LEFT cuff is not visible (cuff behind Mummy's shoulder line). Mummy centre, half-smile, LEFT arm under packets, bag right shoulder. Boy arms out, his mother behind smiling. | Beta 60 % | PASS (marginal size; sleeve exits frame; tag hidden) |
+| 13b laugh | `v2-H-hd.png` + face layers | Mummy and Beta laughing, eyes squeezed, swapped in as whole-face layers on the H drawing. | | PASS (checked at full size) |
+| 14 | `v2-M.png` (1024x1536), `v2-M-4x.png` (4096x6144) | High camera. The four laughing at the mirrors: Mummy's RIGHT hand on Beta's arm, packets in her left arm, bag right shoulder; the boy lifts a floppy blue sleeve toward Beta; Beta's tag on his LEFT cuff. Below: two other mothers holding too-big kurtas (yellow, green) on their kids, a shop boy on a stool at a high shelf, a shopper. Foreground: rack edge and a man's head bottom right. | four span x 230 to 735 (49 % of width) | PASS. The storyboard's 45 %-width start window clips them; use about 55 % width (x 200 to 760). |
+
+## Lip flap and face layers (`mouths/<set>/`, mouth0..3 + check.png; all check.png looked at: aligned, skin matched, no seam)
+
+| Set | Panel | Box x,y,size | Mouth centre in face.png | Source |
+|---|---|---|---|---|
+| v2-A-mummy | v2-A-hd | 545,680,420 | 184,262 | grid-V-mouthsAB top |
+| v2-B-beta | v2-B-hd | 422,600,360 | 204,256 | grid-V-mouthsAB bottom |
+| v2-C-beta | v2-C-hd | 531,570,360 | 220,252 | grid-V-mouthsCH top |
+| v2-H-beta | v2-H-hd | 121,270,400 | 240,275 | grid-V-mouthsCH bottom |
+| v2-D-mummy | v2-D-hd | 513,790,380 | 143,261 | grid-V-mouthsDE top (covers "XL..." and "Dekha? ...") |
+| v2-E-mummy | v2-E-hd | 580,800,360 | 149,239 | grid-V-mouthsDE bottom |
+| v2-F-othermom | v2-F-hd | 650,500,340 | 170,238 | grid-V-mouthsFG top |
+| v2-G-mummy | v2-G-hd | 700,560,380 | 219,238 | grid-V-mouthsFG bottom |
+| v2-G-mummy-eyesleft | v2-G-eyesleft-hd | 700,560,380 | 219,238 | same mouths, but the mouth ellipse reaches the near eye (alpha 255 there), so the edited eye pixels (face box 173,187 to 212,208) were copied into each mouth layer; check.png over the eyes-left face: eyes stay left in all four states. Use THIS set on the eyes-left copy. |
+| v2-H-mummy-laugh | v2-H-hd | 623,584,300 | laugh0, laugh1 (whole-face RGBA) | grid-V-laughEyes cells 1, 2 |
+| v2-H-beta-laugh | v2-H-hd | 121,270,400 | laugh0, laugh1 (whole-face RGBA) | grid-V-laughEyes cells 3, 4 |
+
+Laugh layers: ChatGPT returned portrait cells (384x512) for square uploads, so `align_mouths.py` could not cut them;
+they were aligned with a scale and shift search on the hair, ears and collar ring and saved as feathered whole-face
+layers (`laugh*-check.png` = before and after). Place each layer at its box x,y. Cells 7 and 8 (E eyes-left) came back
+as a mirrored face: unused.
+
+`v2-H-laugh-hd.png` = H with laugh0 layers composited (preview and static fallback).
+
+Contact sheet: `s2s6-v2-contact.png` (panels 2560 high, in shot order, with the G eyes-left copy and H with
+laugh faces).

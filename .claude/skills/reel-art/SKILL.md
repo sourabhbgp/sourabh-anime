@@ -66,6 +66,11 @@ Keep a running state list for the scene and put the relevant lines in every prom
 
 Characters at most about half the frame height, room visible on both sides. Never ask for "close" or "waist-up".
 
+- Get the half-frame size with head-to-toe figures and floor in the bottom quarter, never a counter or table across the
+  bottom in front of them. A strip of flowers or a garland in front of a person reads as a memorial portrait (Sourabh,
+  2026-10-13: "looks like someone is dead"), and one foreground prop repeated in every shot looks like a set.
+- Vary the foreground across shots; no single frame device for a whole scene.
+
 ## Checks before keeping any image (full size, not a contact sheet)
 
 1. Hands and arms: count them; every arm attached to the right shoulder; every hand complete.

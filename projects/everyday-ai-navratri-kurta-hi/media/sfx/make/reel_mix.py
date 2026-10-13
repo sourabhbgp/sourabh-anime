@@ -1,4 +1,4 @@
-"""Reel five, the ONE reel-wide mix (draft 1, 2026-10-12). Replaces the per-scene WAVs (mix.wav as a track, s2-mix,
+"""Reel five, the ONE reel-wide mix (draft 1, 2026-10-12; draft 2 changes 2026-10-13 marked below). Replaces the per-scene WAVs (mix.wav as a track, s2-mix,
 s3-mix, s4-mix, s5s6-mix); s1_v7_mix.py, s2s3_mix.py and s4s6_mix.py stay as the record of how each part was designed.
 
 Layers (reel clock, 0 to 58.581 s):
@@ -11,15 +11,17 @@ Layers (reel clock, 0 to 58.581 s):
   shop's room, panned 62/38 toward the open front) and the CC0 crowd murmur (mono centre), every normalization taken
   from the S1 stretch only (as s2s3_mix.py), so it equals S1's bed and then keeps going. Levels: S1 thin -4 dB as
   approved; S2's first frame glides a further -2 over 1.5 s (music in, bed never gone); flat under all talk, the cleared
-  pauses and the "Haye" hold; opens to -3 on the pull-back (52.3 to 53.3, a wide); cosine out 57.45 to 58.45.
+  pauses and the "Haye" hold; opens to -3 on the pull-back (53.0 to 54.0, a wide; draft 2); cosine out 57.45 to 58.45.
   Crowd layer 2 (from 77 s) runs out of the 118 s file at reel ~43.7: 1 s equal-power crossfade under the other
   mother's line into the file's 18 s onward (the opener used 12 to 15.5 s).
 - Music "Fluffing a Duck" (Kevin MacLeod, incompetech.com, CC BY 4.0): ONE stem from S2's first frame (track 0 s),
   0.9 s fade in; gain = S2/S3 speech loudness minus the track's first 8 s; -17 dB under words, -13 in non-cleared gaps
   of 0.6 s or more (dip 0.25 s ahead, back over 0.6 s), 2.5 dB carve at 1 to 4 kHz under words; cleared (stays down):
   after "Toh phailo na" and after "Sab XL hi le rahe hain"; soft -5 dB dip from just before "Haye..." through the hold
-  and "Dono bechare" (no rise in those pauses), back up on the laugh by the pull-back (52.65), +3 dB by 53.4, cosine
-  out 57.45 to 58.45; the last frames are quiet.
+  and "Dono bechare" (no rise in those pauses), back up on the laugh by the pull-back (53.0), +2 dB by 53.8 (draft 2, was +3), cosine
+  out 57.30 to the bar line at 58.19 (draft 2); the last frames are quiet.
+- Voice perspective (draft 2): the boy's off-screen whine (37.6 to 39.2, camera still on our pair) sits slightly right
+  (constant-power pan 0.25) and a touch duller (70 % blend of a 4 kHz zero-phase low-pass), back to centre by 39.5.
 - Foley, visible cause only: the phone shutter on the seen flash (S3 3.42 = reel 28.282, Freesound 819602 CC0).
   REMOVED: the packet crinkle at the S3 shot-6 cut (nothing is seen moving there; Sourabh's no-visible-cause rule).
 - Loudness: one static gain for the whole reel, then a 4x-oversampled lookahead limiter (1 ms attack, 150 ms
@@ -29,12 +31,12 @@ import json, subprocess, wave
 from pathlib import Path
 import numpy as np
 from numpy.lib.stride_tricks import sliding_window_view
-from scipy.signal import butter, sosfilt, fftconvolve, lfilter, resample_poly
+from scipy.signal import butter, sosfilt, sosfiltfilt, fftconvolve, lfilter, resample_poly
 M = Path(__file__).resolve().parent; SFX = M.parent; VOICE = SFX.parent / "voice"; SRC = SFX / "src"
 MUS = SFX.parent / "music"; R = SFX.parent.parent; AUD = R / "video/assets/audio"
 SR = 48000
 OP, S1_END, S2_END, S3_END, S4_END, END = 2.727, 12.988, 24.862, 37.622, 51.802, 58.581
-PULL = S4_END + 0.848                     # s5s6-close.html T_SHOP: the pull-back starts
+PULL = 53.0                               # s5s6-close.html T_M (reel 53.00): cut to M, the pull-back starts
 SNAP = S2_END + 3.42                      # s3-price.html SNAP: the shutter flash
 VCEIL = -3.5                              # dBFS (S1 units) peak cap on the S2-S6 voice stem
 CEIL = -2.0                               # dBTP on the WAV, headroom for AAC
@@ -140,7 +142,7 @@ cm = np.stack([cm, cm], 1) / np.sqrt(2); cm = cm * 10 ** ((ref - 23 - lufs(cm[:N
 tb = (o - P + np.arange(NB)) / SR                    # reel clock of the bed samples
 first = bt["01-ekdum-fit"]["words"][0]["s"] + bt["01-ekdum-fit"]["start"] - 0.05   # S1's thin: into Mummy's first word
 bed_db = glide(tb, [(first - 0.7, 0), (first - 0.05, -4), (S1_END, -4), (S1_END + 1.5, -6),
-                    (52.3, -6), (53.3, -3), (57.45, -3), (58.45, -40), (END, -60)])
+                    (PULL, -6), (PULL + 1.0, -3), (57.45, -3), (58.45, -40), (END, -60)])
 bed = (street_in + cm) * (10 ** (bed_db / 20))[:, None]
 bed[:2 * P] *= np.sin(np.linspace(0, np.pi / 2, 2 * P))[:, None]     # S1's 2-frame equal-power fade-in on the cut
 bed = band(bed, 40, None)
@@ -158,7 +160,11 @@ for (a0, a1), (b0, b1) in zip(spans, spans[1:]):
         pts += [(g0, -17.0), (min(g0 + 0.6, g1), -13.0), (g1, -13.0), (b0 - 0.02, -17.0)]; rises.append((round(a1, 2), round(b0, 2)))
 pts.append((END, -17.0))
 ts, ds = zip(*sorted(pts)); mdb = np.interp(t, ts, ds)
-mdb += glide(t, [(44.05, 0), (44.40, -5), (51.70, -5), (PULL, 0), (53.4, 3), (57.45, 3), (58.45, -50), (END, -80)])
+# lift on the pull-back +2 (was +3: narrator wants music 15 to 18 dB under him); the fade ends on the bar line at
+# track 45.204 = reel 58.192 (bars of 1.967 s, 4-bar phrases from track 31.435 / 39.303 / 47.171; the phrase end
+# itself, reel 60.16, is past the reel, so the nearest bar end is used)
+MFADE0, MFADE1 = 57.30, S1_END + 45.204 - 0.03
+mdb += glide(t, [(44.05, 0), (44.40, -5), (51.70, -5), (PULL, 0), (PULL + 0.8, 2), (MFADE0, 2), (MFADE1, -50), (END, -80)])
 speech = np.zeros(N)
 for a, b in spans: speech[int(max(0, a - 0.2) * SR):int((b + 0.25) * SR)] = 1
 speech = np.convolve(speech, np.ones(int(0.12 * SR)) / int(0.12 * SR), "same")
@@ -194,7 +200,13 @@ v = np.zeros(N); v[N1:len(full)] = full[N1:]
 # S2-S6 lines peak up to 6 dB harder than S1's loudest syllable (8.81 s, -3.7 dBFS here): tame them on the voice stem
 # (sound-mix: pre-limiter peak at most 3 dB over the bus ceiling), so no later line peaks above VCEIL
 v_lim, vgr = limiter(np.stack([v, v], 1), VCEIL, 1.0, 60.0); v = v_lim[:, 0]
-mix += v[:, None]
+# the boy's off-screen whine (12-boy) while the camera is still close on our pair: slightly right and a touch duller,
+# back to centre and full by the end frame of the S4 move (s4-mirror.html: move 37.90 to 39.50)
+w_off = glide(t, [(37.56, 0), (37.64, 1), (39.20, 1), (39.50, 0)])
+th = (0.25 * w_off + 1) * np.pi / 4
+v_dull = sosfiltfilt(butter(2, 4000, "lowpass", fs=SR, output="sos"), v)
+v_off = v + 0.7 * w_off * (v_dull - v)
+mix += np.stack([v_off * np.cos(th), v_off * np.sin(th)], 1) * np.sqrt(2)
 print(f"S1 reel vs approved mix.wav (before gain): max diff {np.abs(mix[:N1 - int(0.7 * SR)] - s1[:N1 - int(0.7 * SR)]).max():.5f}")
 
 # ---------- loudness: one static gain + 4x true-peak lookahead limiter ----------
@@ -233,4 +245,9 @@ for name, x in {"bed": bed_full, "music": music * gain, "full": out}.items():
         l_ = l_[l_ > -60] if (l_ > -60).any() else l_
         row.append(f"{j:6.2f}: step {np.abs(np.diff(l_)).max():4.1f} dB, range {l_.min():5.1f}..{l_.max():5.1f}")
     print(f"{name:6s}", " | ".join(row))
+nar = clusters(["17-narrator"]); nar = [(max(a_, 53.5), min(b_, 57.0)) for a_, b_ in nar if b_ > 53.5 and a_ < 57.0]
+vs = np.concatenate([v[int(a_ * SR):int(b_ * SR)] for a_, b_ in nar]) * gain
+ms = np.concatenate([music[int(a_ * SR):int(b_ * SR)] for a_, b_ in nar]) * gain
+print(f"narrator 53.5 to 57.0: voice {lufs(np.stack([vs, vs], 1)):.1f} LUFS, music under it {lufs(ms):.1f} LUFS, "
+      f"music {lufs(np.stack([vs, vs], 1)) - lufs(ms):.1f} dB under the narrator")
 print(AUD / "reel-mix.wav")

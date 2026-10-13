@@ -1,0 +1,102 @@
+---
+name: reel-direction
+description: Use when planning shots, camera angles, camera moves or staging for a reel scene (the storyboard), briefing panels so the composition is directed, introducing a new character, placing two groups in one place, or when a draft feels flat, samey, confusing about who is where, or "like another story started".
+---
+
+# Directing a reel (shots, camera, staging)
+
+Our pictures are still 9:16 panels from ChatGPT with lip flap; we cut between them and allow one camera move per
+scene over its own larger image. Every rule below must be buildable that way. Characters at most about half the frame
+(`reel-art`). Evidence and history: `EVIDENCE.md`. Research notes (read on demand):
+`docs/research/direction-learning/notes-*.md` (geography, comedy dialogue, stills and vertical) and
+`docs/research/filmmaking-shorts.md`.
+
+## Before any panel: the scene plan
+
+Write this per scene at the top of the storyboard:
+1. **What the scene is about in one line,** and when it changes ("together in body, apart in opinion; she wins").
+   Shots follow this, not who is talking. GUESS (mn2Dcy-NDTw 04:00)
+2. **Floor plan and the line:** where each person stands, who is screen left and right, which way each faces. Sides
+   never flip within a beat. PROVEN (reel five: Beta left, Mummy right held; FobYdp19LR0 01:50)
+3. **The setups:** draw one wide master of the place (everyone on the floor), one stacked two-shot, one single per
+   speaker; reuse them for the whole argument, and save one angle not yet seen for the button. GUESS (Bob's Burgers,
+   King of the Hill cut lists; xpV8go0iKeE)
+4. **The one move and its motive:** a look, a voice from elsewhere, a reveal. No move without a motive. PROVEN
+   (Sourabh 2026-10-12 "camera with a reason")
+
+## New people in the same place
+
+A hard cut to new faces reads as "another story started". PROVEN (Sourabh 2026-10-13, reel five S4). Instead:
+- **Plant them early:** small and silent in a wide we have already seen, 2 to 3 s, before they matter. GUESS
+  (T4hfGzDtzXk 01:30; Bluey)
+- **First appearance inside a known frame,** own shot second; a person can enter the edge of an existing shot. GUESS
+  (GI4fW4om64w 00:24 to 00:51)
+- **Someone we know notices them, then we cut to what they see:** their look motivates the cut. GUESS (FVR8zz8ci2k 03:00)
+- **Or the scene's move does it:** a pan or tilt over one master from our pair to them, easing to a stop. In 9:16 a
+  tilt has more room: our pair low and near, the new pair higher and further back. GUESS (ZiXIX-CQerg 00:00)
+- **Their voice can come first,** off screen, slightly distant and to their side, until we see them. GUESS (J-cut)
+- **They face toward our people,** not frontal like new heroes; their panel shows who they are without words (same
+  problem as ours). GUESS (iW0bKUfvH2c 01:15)
+- **Come home to the master** with both groups so they share one space; the payoff plays there. GUESS (Bluey 12 s hold)
+
+## Comedy dialogue
+
+- **Setup where both are visible; the punch gets its own picture** (a new size or angle, a hand or prop insert, not a
+  face-filling close-up). One idea per panel. GUESS (3FOzD4Sfgag 03:00 to 03:37)
+- **The listener rides in the speaker's panel:** stack the silent one behind the speaker, so each line also shows a
+  reaction with no extra cut. GUESS (Bob's Burgers, King of the Hill)
+- **Camera on whoever the story is about,** not on each new speaker; cutting per speaker is hectic. A line may play
+  over the listener's face (stop the flap, draw the reaction). GUESS (_qMDuDLaY9E 01:00)
+- **Fill a pause with a small action or a new drawing,** never a frozen talking face. GUESS (5UE3jz_O_EM 04:30)
+- **Things entering or leaving a held frame are funny:** a prop slides in from the edge (an overlay), or the frame
+  holds a beat on the empty space. GUESS (3FOzD4Sfgag 05:15)
+- **Physical business goes to the wide; words to singles; the longest hold to the turn.** GUESS (cut lists)
+- **Identical framings repeated read as a set,** unless the point is a comparison; then break the pattern at the punch.
+  GUESS (FobYdp19LR0 05:20; q-XoLPmZZl4 02:00)
+
+## 9:16 composition
+
+- **Two people stack in depth,** one nearer and lower, one further and higher, never side by side at half height.
+  GUESS (f3Zu_w9uk3A 02:30; q52vmcoqLIM 05:30)
+- **Faces about 30 to 40% from the top,** floor near the bottom third line, nothing important in the bottom 20%
+  (captions). GUESS (sSQm4wz5V_U 07:15)
+- **Half-frame size comes from the floor, never a strip in front:** head-to-toe figures, floor in the bottom quarter.
+  A counter or garland across the bottom of every shot reads as a memorial portrait and a set. PROVEN (Sourabh
+  2026-10-13)
+- **Foreground, when used:** one item, dark or soft, at a side edge (a cropped shoulder, a doorframe), at most a
+  quarter of the frame, never over a face or hands, and different every shot. GUESS (FobYdp19LR0 06:40; b7BZNwI1DnI 04:00)
+- **Pull people off the wall:** camera looking into a corner, a step of floor between them and the furniture. GUESS
+  (ANdLOY4rW04 08:30)
+- **Angle meaning:** eye level by default; slightly low on the one with power, slightly high on the one who lost.
+  GUESS (Ux3mN3dTmQE 08:00)
+
+## Holds and moves
+
+- Establishing 1 to 2 s; singles 2 to 5 s; a two-shot carrying several lines may hold 8 to 13 s only with flap,
+  blinks and a slow move. GUESS (xpV8go0iKeE, HplXVtdaThw)
+- A panel that moves is ordered larger than the frame with its start and end both composed; every move eases out
+  over at least 0.5 s. GUESS (ZiXIX-CQerg 01:00, 04:15)
+- One master per place gives the wide and the crops; crops of one drawing cannot break continuity. GUESS (AyDbN1hpFzA 05:15)
+- A cut to the room wide, people small, is the awkward silence. GUESS (Ux3mN3dTmQE 08:45)
+
+## Wording a panel for ChatGPT
+
+Always state: camera height and angle; "camera looking into the corner of the room, floor visible in the bottom
+quarter"; who is nearer (lower, bigger) and who further (higher, smaller); "faces in the upper third"; at most one
+foreground item, dark, at a side edge; for a move: "tall (or wide) image, start frame on X, end frame on Y".
+Never "standing side by side", never "a table in front of them".
+
+## Storyboard check (the critic runs this)
+
+1. Every scene has its one-line point, floor plan and setups.
+2. No new character arrives by a hard cut to their face; each is planted, noticed or revealed by the move.
+3. Sides never flip; eyelines point at who they talk to.
+4. No foreground strip; foregrounds differ shot to shot; no two consecutive panels with the same framing unless a
+   comparison is meant.
+5. Every cut has a reason (a look, a turn, a punch); every move has a motive and eases out.
+6. The button has an angle not used before in the scene.
+
+## Changelog
+
+- 2026-10-13: created from three caption + frame research passes (37 sources, 10 real scenes cut by cut) and
+  Sourabh's notes on reel five draft 1 (garland counter, the other family by hard cut).
