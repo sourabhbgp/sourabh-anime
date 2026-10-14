@@ -44,6 +44,7 @@ Improve this file after every reel.
 11 caption   publish.md (docs/research/captions.md)
 12 post      Chrome, instagram.com; credit in the caption; stop at Share          gate: live on the profile
 13 youtube   only after he approves the Instagram MP4; subscribe ending; stop at Publish
+14 clean     once live: scripts/clean_reel.sh projects/<reel> --yes (frees renders, drafts)
 ```
 **Audio is final before any video work starts.** Sourabh reviews the script (text), the audio
 (listening page) and then only the finished MP4.
@@ -199,6 +200,10 @@ The title must read as natural Hindi on its own: no half-phrases.
   SEE before his go (reel five, 2026-10-13: he asked four times and was shown only a description). If the plan changes
   (trial failed, re-post), redo the whole checklist: cover, caption, settings.
 - Trial reels: the API flag did not work (reel five went out normal); a trial goes through the phone app.
+
+- **Once the reel is live, clean up** (Sourabh, 2026-10-14): `.claude/skills/reel/scripts/clean_reel.sh
+  projects/<reel> --yes` deletes render frames, join-tmp and draft MP4/WAVs (~45 GB over five reels). It keeps
+  the final MP4s (Instagram re-compresses, so its download is not a master), art, voices, music and tracked code.
 
 #### 12b. Post in Chrome (fallback, @sourabh.anime)
 - Posting can go through the official API with the `insta-upload` skill; Chrome (below) remains the fallback.

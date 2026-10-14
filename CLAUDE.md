@@ -55,6 +55,8 @@ brand) is not this brand.
 - Git is the archive: delete superseded files (old takes, drafts, rejected art) instead of
   keeping copies around. Git keeps code and text only (script, run notes, scenes, docs); heavy media (art, mouths, voice takes,
   sounds, music, renders) stays local until a media storage is chosen (Sourabh, 2026-10-02: GitHub is for code).
+- Once a reel is live, free the disk: `.claude/skills/reel/scripts/clean_reel.sh projects/<reel> --yes`
+  (render frames and drafts go; final MP4s, art, voices and music stay).
 
 ## Where to look
 
