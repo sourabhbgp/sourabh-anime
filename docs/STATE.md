@@ -1,6 +1,6 @@
 # State
 
-Updated 2026-10-13 ~6 PM (reel five posted; branch reel/05-navratri merged into main). **Read "2026-10-13" below first.**
+Updated 2026-10-15 (analytics session; branch analytics/setup merged into main). **Read "2026-10-15" below first.**
 
 
 ## Reel four, where it stands (branch `reel/04-mummy-birthday`)
@@ -72,7 +72,19 @@ skills, `reel-idea` and `reel-script` (2026-10-12).
 4. The YouTube publish flow needs work; he will explain what to change.
 
 
-## 2026-10-13: reel five POSTED. START HERE.
+## 2026-10-15: analytics skill, monetization parked. START HERE.
+
+- **`reel-analytics` skill:** live numbers from the official API when Sourabh asks (`scripts/ig_insights.py`
+  reels / account / audience / comments / raw). Nothing stored or scheduled (his call). Meta app renamed
+  **sourabh-anime** (one app per account, same tokens). Research: `docs/research/instagram-analytics-*.md`.
+- **Numbers on 2026-10-15:** 8,645 followers; about 163K profile visits since launch; R4 p2 has the best completion
+  (61%) and lowest skip (18.7%); part 1 has 3,123 comments.
+- **Monetization: parked** in `monetization/` (README lists his own ideas: YouTube long films, more languages, AI
+  Sourabh companion). He disagrees with the research directions; nothing decided.
+- **Later:** storing daily numbers for his own dashboard (Meta keeps account data 90 days only).
+- **Next:** something else (Sourabh's pick, new session). Still open from 2026-10-13: CTA skill, reel five read.
+
+## 2026-10-13: reel five POSTED.
 
 - **Live:** https://www.instagram.com/reel/DebxpeVD1oh/ (2026-10-13 5:40 PM IST, normal reel, designed cover, via API).
   Final `projects/everyday-ai-navratri-kurta-hi/out/reel-final-1.mp4` (64.0 s), audio v6.7, caption in `publish.md`.
