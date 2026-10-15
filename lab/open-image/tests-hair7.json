@@ -1,0 +1,50 @@
+[
+ {
+  "id": "HAIR-22-b-curl",
+  "engine": "klein",
+  "refs": [
+   "out/HAIR-14-longer-b.png"
+  ],
+  "low_ram": true,
+  "prompt": "Edit: add one single glossy curl of hair that loops at the front of his fringe above his right eyebrow. Keep everything else exactly the same: the same messy layered hair length and shape, the same face, his right eye (left side of the image) honey gold and his left eye dark brown, warm brown skin, smile, indigo wrap top, background, anime style and framing.",
+  "w": 1024,
+  "h": 1024,
+  "seed": 5
+ },
+ {
+  "id": "HAIR-22-b-volume",
+  "engine": "klein",
+  "refs": [
+   "out/HAIR-14-longer-b.png"
+  ],
+  "low_ram": true,
+  "prompt": "Edit: give the top of his hair a bit more volume and lift, slightly taller on top. Keep everything else exactly the same: the same messy layered hair length and shape, the same face, his right eye (left side of the image) honey gold and his left eye dark brown, warm brown skin, smile, indigo wrap top, background, anime style and framing.",
+  "w": 1024,
+  "h": 1024,
+  "seed": 5
+ },
+ {
+  "id": "HAIR-22-b-parted",
+  "engine": "klein",
+  "refs": [
+   "out/HAIR-14-longer-b.png"
+  ],
+  "low_ram": true,
+  "prompt": "Edit: part the front fringe slightly so more of his gold eye shows, strands sweeping to the side over the brown eye. Keep everything else exactly the same: the same messy layered hair length and shape, the same face, his right eye (left side of the image) honey gold and his left eye dark brown, warm brown skin, smile, indigo wrap top, background, anime style and framing.",
+  "w": 1024,
+  "h": 1024,
+  "seed": 5
+ },
+ {
+  "id": "HAIR-22-b-windswept",
+  "engine": "klein",
+  "refs": [
+   "out/HAIR-14-longer-b.png"
+  ],
+  "low_ram": true,
+  "prompt": "Edit: the same hair, but blown slightly by a breeze, a few strands lifting to one side. Keep everything else exactly the same: the same messy layered hair length and shape, the same face, his right eye (left side of the image) honey gold and his left eye dark brown, warm brown skin, smile, indigo wrap top, background, anime style and framing.",
+  "w": 1024,
+  "h": 1024,
+  "seed": 5
+ }
+]

@@ -56,3 +56,12 @@ Base image: `lab/open-image/out/MG2-M02-full.png` (local). Live lab page: https:
   hair shapes are ignored by Z-Image text prompts (edit with FLUX.2-klein instead); "spiky + orange" becomes
   Goku and "cap + spiky" becomes a Pokemon trainer; small face traits vanish in full-body images.
 - **Next (his call): work on his FACE first: close-ups, face structure variations, then lock it and train a LoRA.**
+
+### Hair round (2026-10-16)
+- Sourabh's favourite hair so far: `lab/open-image/out/HAIR-14-longer-b.png` (messy layered black hair, front fringe
+  to the eyebrows, sides past the ears). Good neighbours: `HAIR-20-b-collar` (a touch shorter at the back),
+  `HAIR-22-b-volume` (more lift), `HAIR-22-b-windswept`.
+- FLUX.2-klein 4B limits found: no sense of "a little" (small edits change nothing or everything), "spikes" and
+  "long bangs" go wild, it rewrites all the hair when asked to change only the back, and it confuses left and right
+  (covered the gold eye). Options raised: ChatGPT for precise hair design, or test Qwen-Image-Edit-2511 (20B, Apache)
+  on free Hugging Face GPU time; masks need a licence-safe model.

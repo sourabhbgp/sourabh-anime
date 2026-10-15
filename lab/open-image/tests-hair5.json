@@ -1,0 +1,38 @@
+[
+ {
+  "id": "HAIR-20-b-jaw",
+  "engine": "klein",
+  "refs": [
+   "out/HAIR-14-longer-b.png"
+  ],
+  "low_ram": true,
+  "prompt": "Edit: make the long hair at the back and sides only a LITTLE shorter, trimmed by a few centimetres: it now ends at his jawline, still messy and layered. Keep EVERYTHING else exactly the same: the same messy front fringe, the same top, the same messy layered style, the same face, his right eye (left side of the image) honey gold and his left eye dark brown, warm brown skin, smile, indigo wrap top, background, anime style and framing.",
+  "w": 1024,
+  "h": 1024,
+  "seed": 5
+ },
+ {
+  "id": "HAIR-20-b-midneck",
+  "engine": "klein",
+  "refs": [
+   "out/HAIR-14-longer-b.png"
+  ],
+  "low_ram": true,
+  "prompt": "Edit: make the long hair at the back and sides only a LITTLE shorter, trimmed by a few centimetres: it now ends at the middle of his neck, still messy and layered. Keep EVERYTHING else exactly the same: the same messy front fringe, the same top, the same messy layered style, the same face, his right eye (left side of the image) honey gold and his left eye dark brown, warm brown skin, smile, indigo wrap top, background, anime style and framing.",
+  "w": 1024,
+  "h": 1024,
+  "seed": 5
+ },
+ {
+  "id": "HAIR-20-b-collar",
+  "engine": "klein",
+  "refs": [
+   "out/HAIR-14-longer-b.png"
+  ],
+  "low_ram": true,
+  "prompt": "Edit: make the long hair at the back and sides only a LITTLE shorter, trimmed by a few centimetres: it now ends just above his collar, a little above the shoulders, still messy and layered. Keep EVERYTHING else exactly the same: the same messy front fringe, the same top, the same messy layered style, the same face, his right eye (left side of the image) honey gold and his left eye dark brown, warm brown skin, smile, indigo wrap top, background, anime style and framing.",
+  "w": 1024,
+  "h": 1024,
+  "seed": 5
+ }
+]

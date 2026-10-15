@@ -27,6 +27,8 @@ def cmd_for(t, out):
         c = ["mflux-generate-flux2-edit", "-m", KLEIN, "--base-model", "flux2-klein-4b", "--image-paths", *refs]
     else:
         c = ["mflux-generate-flux2", "-m", KLEIN, "--base-model", "flux2-klein-4b"]
+    if t.get("low_ram"):
+        c += ["--low-ram"]
     return c + ["--prompt", t["prompt"], "--width", w, "--height", h, "--seed", seed, "--output", out]
 
 

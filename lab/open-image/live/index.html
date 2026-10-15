@@ -37,7 +37,7 @@ dialog img{max-width:96vw;max-height:94vh;display:block;cursor:zoom-out}
 </style>
 <div class="wrap">
   <h1>Main character lab</h1>
-  <p class="lede">Eight new manga-India designs, made on your Mac. Each image appears here as soon as it is generated, with my full-size review (hands zoomed). Full sheet first, then an action shot and a close-up drawn from that sheet.</p>
+  <p class="lede">The gold-eye boy, close-ups only. One thing changes at a time: hairstyle first, then face shape, then eye colours. Each image appears here as soon as it is made on your Mac, with my full-size review.</p>
   <span class="live"><span class="dot"></span><span id="count">Live</span></span>
   <div id="latest"></div>
   <div id="list"></div>
@@ -47,11 +47,12 @@ dialog img{max-width:96vw;max-height:94vh;display:block;cursor:zoom-out}
 <script src="data.js"></script>
 <script>
 const D=window.LIVE||[],C=window.CONCEPTS||{},L={pass:"Pass",fail:"Fail",partial:"Partial",pending:"Reviewing"};
-const kind=id=>id.endsWith("-full")?"Full sheet":id.endsWith("-action")?"Action":id.endsWith("-face")?"Close-up":id.split("-").pop();
+const LEN={sharp:"Sasuke-inspired",hint:"hint",medium:"medium",strong:"strong",fL:"front longer",fS:"front shorter",f0:"front same",bL:"back longer",bS:"back shorter",b0:"back same"};
+const kind=id=>id==="FACE-00-base"?"Current hair":id==="HAIR-14-longer-b"?"Your favourite":/^(HAIR|FACE|EYE)-/.test(id)?id.split("-").slice(2).map(p=>LEN[p]||p).join(" "):id.endsWith("-full")?"Full sheet":id.endsWith("-action")?"Action":id.endsWith("-face")?"Close-up":id.split("-").pop();
 document.getElementById("count").textContent=`Live: ${D.length} image${D.length===1?"":"s"} so far`;
 if(D.length){const x=D[D.length-1],c=C[x.group]||{};
  document.getElementById("latest").innerHTML=`<div class="latest"><img src="${x.id}.jpg" alt="${x.id}"><div><span class="lab">Newest</span><h2>${c.name||x.group}: ${kind(x.id)}</h2><span class="pill ${x.status}">${L[x.status]}</span><p class="note">${x.note}</p></div></div>`;}
-const groups=Object.keys(C).sort((a,b)=>(b==='AMB')-(a==='AMB'));let h="";
+const groups=Object.keys(C).sort((a,b)=>((b==='FACE')*2+(b==='AMB'))-((a==='FACE')*2+(a==='AMB')));let h="";
 for(const g of groups){const c=C[g],items=D.filter(x=>x.group===g);
  h+=`<section class="concept"><h3>${c.name} <span class="lab" style="display:inline">critic rank ${c.rank}</span></h3><p class="meta">${c.pitch} <b>Mark:</b> ${c.mark} <b>Story:</b> ${c.story}</p>`;
  h+=items.length?`<div class="row">${items.map(x=>`<div class="cell"><span class="lab">${kind(x.id)} <span class="pill ${x.status}">${L[x.status]}</span></span><img loading="lazy" src="${x.id}.jpg" alt="${c.name} ${kind(x.id)}"><span class="note">${x.note}</span></div>`).join("")}</div>`:`<p class="empty">Waiting to be generated.</p>`;
