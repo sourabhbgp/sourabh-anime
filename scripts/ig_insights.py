@@ -153,8 +153,22 @@ def cmd_audience(env, token, args):
 
 def cmd_comments(env, token, args):
     mid = api.media_id_from(args.media, env)
-    data = api.get(f"{mid}/comments", token, limit=100,
-                   fields="text,timestamp,like_count,replies{text,timestamp,like_count}").get("data", [])
+    data, after, limit = [], None, 50
+    for _ in range(1000):  # every page, not just the first
+        params = dict(limit=limit, fields="text,timestamp,like_count,replies{text,timestamp,like_count}")
+        if after:
+            params["after"] = after
+        try:
+            page = api.get(f"{mid}/comments", token, **params)
+        except api.GraphError as e:
+            if e.code == 1 and limit > 10:  # "reduce the amount of data": smaller pages
+                limit //= 2
+                continue
+            raise
+        data += page.get("data", [])
+        after = page.get("paging", {}).get("cursors", {}).get("after")
+        if not page.get("paging", {}).get("next") or not after:
+            break
     print(json.dumps(data, ensure_ascii=False, indent=1))
 
 
