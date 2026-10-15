@@ -39,3 +39,20 @@ look best (`navy-look.png`, from `outfits-sheet.png`).
 - **Test:** `prompt-note-test.png`, four poses. The note stayed the same in size, place and tilt, and
   the glyph stayed clean, in all four. Sourabh has not decided yet. He will look at other anime
   for ideas and brainstorm again.
+
+## Main character chosen: Ambi, the gold-eye boy (2026-10-15, open models on the Mac)
+
+Sourabh dropped the "clone of me" avatar: the lead is an ORIGINAL manga-India character, name to come.
+After 8 manga-India concepts (`concepts-manga-2026-10-15.md`) and 14 single-trait ideas, he picked
+**M02 Ambi**: right eye honey gold, left eye dark brown (heterochromia), messy black hair with one front
+curl, slim 19, warm brown skin, indigo wrap top with a mustard sash, black dhoti-cut trousers, mustard sandals.
+Base image: `lab/open-image/out/MG2-M02-full.png` (local). Live lab page: https://claude.ai/artifact/TfZRiZAPWDyxstdYKyDq5S
+
+- His idea: the eye colour can change in the story (both eyes gold when something happens); a clean
+  single edit can do it (AMB-03).
+- Liked as options to borrow: Indian angrakha cut (AMB-04), sleek fringe showing only the gold eye (AMB-08),
+  white birth lock (N05), red and blue odd sneakers (N08), yellow monsoon cape (N09).
+- Lessons: edits sometimes lose or swap the gold eye (check every image); laughing with eyes shut hides it;
+  hair shapes are ignored by Z-Image text prompts (edit with FLUX.2-klein instead); "spiky + orange" becomes
+  Goku and "cap + spiky" becomes a Pokemon trainer; small face traits vanish in full-body images.
+- **Next (his call): work on his FACE first: close-ups, face structure variations, then lock it and train a LoRA.**

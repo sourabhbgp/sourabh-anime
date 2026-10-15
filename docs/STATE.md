@@ -1,7 +1,8 @@
 # State
 
 > Branch `character/main-character-development`: avatar work (Sourabh v1, `brand/characters/sourabh/`,
-> `lab/avatar/README.md`). 2026-10-15: v1 reads angry, not cute; redesign toward the family's soft cartoon style.
+> `lab/avatar/README.md`). 2026-10-15: v1 dropped (not a clone of him). Chosen lead: Ambi, the gold-eye manga-India boy (`lab/avatar/README.md`).
+> Images now made locally (mflux, Z-Image-Turbo + FLUX.2-klein, `lab/open-image/README.md`). NEXT: his face close-ups and structure.
 
 Updated 2026-10-15 (analytics session; branch analytics/setup merged into main). **Read "2026-10-15" below first.**
 
