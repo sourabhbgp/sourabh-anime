@@ -37,3 +37,14 @@ derive every new image (sheets, expressions, LoRA training set) from it. Do not 
 - Eye physics: nose pointing to the RIGHT of the picture shows the gold eye nearer; nose to the LEFT shows brown nearer.
 - NEVER: the cross-shaped anger vein mark (or any symbol) on his forehead/head (Sourabh 2026-10-16). No fangs or pointed teeth; normal flat human teeth always. Angry should include SERIOUS shonen-hero anger (heavy eye shadow, hard glare), not only comic.
 - NO STICKERS / comic effects on him at all: no steam puffs, sweat drops, shock lines, sparkles, marks or symbols (Sourabh 2026-10-16). Expression comes from the face only.
+
+## Face LoRA v1 (started 2026-10-16 ~05:05)
+- Data: 36 locked images upscaled to 1254 then 1024 (`brand/characters/lead/full/`, local), captions in
+  `lab/open-image/train/lead/data/` (trigger word `leadboy`, placeholder until he is named; identity left to the
+  trigger, captions describe only what varies).
+- Mac (mflux) test: ~40 s/step at 768 px, swap to 9 GB, free memory dipped to 11%: too slow for real training.
+- Kaggle (free, T4 15 GB) with ai-toolkit, Z-Image-Turbo + Ostris training adapter, qfloat8, low_vram:
+  768 px ran out of memory; 512 px fits at ~24 s/step. v1 = 1500 steps, 512 px, checkpoint every 250,
+  ~10 h, kernel `sourabhbgp/leadboy-lora-train-v1`. RunPod 24 GB (~$0.50/run) is the faster option if needed.
+- Next: download checkpoints (`kaggle kernels output sourabhbgp/leadboy-lora-train-v1`), test each on the Mac
+  (z-image-turbo + LoRA), pick the best. Rotate the Kaggle token after this run.
