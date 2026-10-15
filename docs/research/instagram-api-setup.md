@@ -11,7 +11,7 @@ Nothing posts itself: the script only posts when Sourabh says so (CLAUDE.md hard
 1. **Developer account.** Open https://developers.facebook.com, log in with your Facebook account, and finish
    "Register as a developer" if asked (it may ask to verify a phone number or email).
 2. **Create the app.** My Apps > Create app.
-   - Name: `sourabh-anime-publisher` (any name; nobody else sees it).
+   - Name: `sourabh-anime` (named after the account; one app for posting, insights and everything else).
    - Use case: the Instagram one ("Manage messaging and content on Instagram" or similar).
    - Business portfolio: skip / "I don't want to connect" if offered.
 3. **Instagram setup.** In the app's dashboard: Instagram > **API setup with Instagram login**.
@@ -72,7 +72,7 @@ Nothing posts itself: the script only posts when Sourabh says so (CLAUDE.md hard
 
 ## Progress log
 
-- 2026-10-08: app **sourabh-anime-publisher** created (App ID 1758683445915280, Development mode, no business
+- 2026-10-08: app **sourabh-anime-publisher** created (renamed **sourabh-anime** on 2026-10-15, same App ID and tokens; App ID 1758683445915280, Development mode, no business
   portfolio, contact sourabhkhg@gmail.com). Its dashboard offers only "API setup with Facebook login" (no Instagram
   Login setup in this new app flow). Permissions added (Ready for testing): instagram_basic, instagram_content_publish,
   instagram_manage_insights, instagram_manage_comments, pages_show_list, pages_read_engagement (business_management

@@ -1,11 +1,13 @@
 ---
 name: insta-upload
-description: Use when posting a finished reel to Instagram (@sourabh.anime), posting a trial reel, staging a reel container, checking reel numbers, views, watch time or insights, writing a reading into docs/analytics.md, checking the Instagram token, or when an Instagram Graph API call fails (error codes like 2207026, 2207042, container ERROR or EXPIRED).
+description: Use when posting a finished reel to Instagram (@sourabh.anime), posting a trial reel, staging a reel container, checking the Instagram token, or when an Instagram Graph API call fails (error codes like 2207026, 2207042, container ERROR or EXPIRED).
 ---
 
-# Instagram upload and insights (official API)
+# Instagram upload (official API)
 
-Two stdlib scripts call Meta's official Instagram API (Facebook Login route, graph.facebook.com v26.0,
+Reel numbers and insights: the `reel-analytics` skill.
+
+`scripts/ig_publish.py` calls Meta's official Instagram API (Facebook Login route, graph.facebook.com v26.0,
 Page token from `.env.instagram`). **Nothing posts itself:** `post` is a dry run unless `--post` is given.
 Chrome posting (reel skill step 12) stays the fallback.
 
@@ -22,7 +24,7 @@ Chrome posting (reel skill step 12) stays the fallback.
    blindly (the script refuses to publish a container that is already PUBLISHED).
 6. After publish: open the permalink (Chrome if needed) and confirm it is live, with the right cover and
    caption. Record the URL, media id and date (IST) in the reel's `publish.md` and a row in the Log table
-   of `docs/analytics.md`. Insights after 24 to 48 h.
+   of `docs/analytics.md`. Numbers after 24 to 48 h (`reel-analytics` skill).
 
 Caption: the block under `## Caption` in the reel's `publish.md` (pass the .md itself), music credit as the
 last line, no em or en dashes. No pinned comment on story reels.
@@ -37,12 +39,8 @@ python3 scripts/ig_publish.py post   REEL.mp4 --caption .../publish.md --cover .
         # add --post only at step 5; --stage-only uploads and stops at FINISHED (no publish)
 python3 scripts/ig_publish.py publish CONTAINER_ID [--post]   # publish a staged container (expires in 24 h)
 python3 scripts/ig_publish.py status  CONTAINER_ID
-python3 scripts/ig_insights.py recent 4 [--write]
-python3 scripts/ig_insights.py reel https://www.instagram.com/reel/<code>/ [--write]
 ```
 
-- `--write` adds a new `### Reading N` block at the end of the Readings section of `docs/analytics.md`
-  plus a Log row; it never edits old readings. Empty cells mean no data yet (up to 48 h lag), not 0.
 - `--ai-label yes` sends `is_ai_generated=true` (Meta changelog 2026-06-22). Default off. Step 12 of the
   reel skill turns the AI label ON, so pass it, then check the label in the app after posting.
 

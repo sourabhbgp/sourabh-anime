@@ -69,7 +69,8 @@ brand) is not this brand.
 | `.claude/skills/reel-script/SKILL.md` | Writing or critiquing any script (load it first) |
 | `.claude/skills/reel-direction/SKILL.md` | Planning shots, camera angles, moves and staging (the storyboard) |
 | `.claude/skills/reel-art/SKILL.md` | Any ChatGPT image or art-agent brief (load it first) |
-| `.claude/skills/insta-upload/SKILL.md` | Posting a reel or trial reel by API, reel insights, token, API errors |
+| `.claude/skills/insta-upload/SKILL.md` | Posting a reel or trial reel by API, token, API errors |
+| `.claude/skills/reel-analytics/SKILL.md` | Any reel numbers: how a reel did, drop-off, best reel, audience (live API) |
 | `docs/PIPELINE.md` | Changing the build scripts |
 | `campaigns/<name>/README.md` | Working on that campaign |
 | `brand/voice/README.md` | The cast: each character's fixed voice (ElevenLabs), `cast.json` |

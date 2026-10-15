@@ -11,11 +11,10 @@ and age; every learning carries the date it was written (and the date it was cha
 
 ## How to read the numbers
 
-- Source: Instagram web insights. Open the reel at `instagram.com/p/<code>/` while logged in as
-  @sourabh.anime (Chrome has several accounts: switch first), click **View Insights**. Web shows
-  views, viewers, follower split, likes, comments, saves, shares, profile activity and follows.
-- Web does **not** show watch time, average watch time, skip rate or retention. Those are only in
-  the phone app: ask Sourabh for them.
+- Source (since 2026-10-15): the official API, live, through the `reel-analytics` skill
+  (`scripts/ig_insights.py`). It gives skip rate, average watch time, completion, rates per reach,
+  daily non-follower share and audience. The retention curve and per-reel follows, profile visits
+  and traffic source are only in the phone app: ask Sourabh for a screenshot.
 - Compare reels by **rates per view** (shares per view, likes per view), not raw counts: a reel
   that is pushed further gets bigger counts on everything.
 - Note the reel's age at each reading (19 h and 7 days are not comparable).

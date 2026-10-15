@@ -82,7 +82,7 @@ skills, `reel-idea` and `reel-script` (2026-10-12).
   reel-direction, sound-mix, reel and insta-upload (with their EVIDENCE files).
 - **Instagram API:** `trial_params` does NOT work on our route (trials via the phone app). Covers go by `--cover-url`
   (tmpfiles JPEG, method from ~/Desktop/personal-brand).
-- **Next:** read reel five's numbers after 24 to 48 h (`scripts/ig_insights.py reel https://www.instagram.com/reel/DebxpeVD1oh/ --write`),
+- **Next:** read reel five's numbers after 24 to 48 h (`reel-analytics` skill),
   shares per view is the number to watch; then the CTA skill from those numbers (analysis in `cta/`); confirm the
   audience split in the app's Audience tab.
 
@@ -93,10 +93,10 @@ skills, `reel-idea` and `reel-script` (2026-10-12).
 MacLeod; Unraveling: Scott Buckley). POSTED 2026-10-08 5:30 PM IST as a normal reel: https://www.instagram.com/reel/DeO4Y9MNYS-/ (Claude in Chrome, on his instruction). Build switches:
 S3_HELD=1 S4_HELD=1 S7_HELD=1 FILLER=1 SINGLE=1 V3=1 V3B=1 GATE2=1 V3D=1 (see join notes in the builder reports).
 Open: his thought-face shot at about 1:41 uses the wide-eyed `p2s9-panic-near` (a new drawing was offered, not asked).
-**Instagram API is set up** (app sourabh-anime-publisher, Page token in `.env.instagram`, never expires; data access to
-2027-01-06): `scripts/ig_publish.py` (check, dry-run post, --post, trial), `scripts/ig_insights.py`, skill
+**Instagram API is set up** (app sourabh-anime, one app for all uses, Page token in `.env.instagram`, never expires; data access to
+2027-01-06): `scripts/ig_publish.py` (check, dry-run post, --post, trial), `scripts/ig_insights.py` (live numbers, `reel-analytics` skill), skill
 `insta-upload`. Setup log: `docs/research/instagram-api-setup.md`. YouTube paused (Instagram only).
-Next session (Sourabh): (1) read part 2 insights after 24 to 48 h (`scripts/ig_insights.py reel https://www.instagram.com/reel/DeO4Y9MNYS-/ --write`);
+Next session (Sourabh): (1) read part 2 insights after 24 to 48 h (`reel-analytics` skill);
 (2) turn the learnings into ROLE SKILLS (director, actor/animator, designer, artist, editor, sound) and keep improving
 them; source: `projects/everyday-ai-mummy-birthday-2-hi/LEARNINGS.md` (session nineteen block) plus part 1's LEARNINGS.md.
 Branch reel/04-mummy-birthday merged into main 2026-10-08.
