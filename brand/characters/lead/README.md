@@ -25,3 +25,13 @@ derive every new image (sheets, expressions, LoRA training set) from it. Do not 
 1. Character sheet from this face: front, three-quarter, side, back + 6 expressions (ChatGPT, this image attached).
 2. Pick ~20 clean images, train his LoRA on the Mac (mflux), test it.
 3. Redraw Mummy and Papa in this same style so they belong to one show.
+
+## Selection (live in `selection.json`, page: https://claude.ai/artifact/TfZRiZAPWDyxstdYKyDq5S)
+- **Locked** = selected for training; **Parked** = kept, not used for now. Nothing is deleted.
+- Angles locked (11): front, 3/4 both sides, profile both sides, back, look up, high 3/4, low 3/4, head tilt.
+  A true "eyes lowered, looking down" is still missing.
+- Happy/laugh locked (7): huge grin, mischief grin, loud laugh, grin with eyes closed, nervous laugh, smug
+  chuckle, belly laugh. Parked: warm smile, big laugh (soft), cheeky grin, shy smile, giggle.
+- Grid panels are ~620 px: for choosing only. Each locked image is regenerated alone at full size before training.
+- He wants him VERY expressive (exaggerated anime faces) from here on.
+- Eye physics: nose pointing to the RIGHT of the picture shows the gold eye nearer; nose to the LEFT shows brown nearer.
