@@ -1,0 +1,283 @@
+<!doctype html>
+<html><head><meta charset="UTF-8" /></head><body>
+<template>
+<style>
+@font-face { font-family: "Baloo 2"; font-weight: 800; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); }
+@font-face { font-family: "Baloo 2"; font-weight: 600; src: url("assets/fonts/baloo2-latin-600.woff2") format("woff2"); }
+[id="s1-root"] { position: absolute; inset: 0; }
+.stage { position: absolute; inset: 0; overflow: hidden; background: #05060C; }
+.shk { position: absolute; inset: 0; transform: scale(1.012); }   /* overscan: the whole-frame vibration never shows an edge */
+.shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+.kb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.kb img.panel { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; }
+.mouth { position: absolute; display: block; }
+.ui { font-family: "Baloo 2", sans-serif; }
+.glow { position: absolute; inset: 0; mix-blend-mode: screen; }
+.cool { position: absolute; inset: 0; background: #6E7FB8; mix-blend-mode: multiply; }
+.vig { position: absolute; inset: 0; background: radial-gradient(ellipse 760px 1150px at 50% 52%, rgba(6,8,20,0) 58%, rgba(6,8,20,.42) 100%); }
+.shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,10,4,.22) 0%, rgba(20,10,4,0) 14%, rgba(20,10,4,0) 78%, rgba(20,10,4,.26) 100%); }
+/* our own call screen (no real OS or app look), 800 x 1680 units, warped onto the s6a-thumb screen (part 1 S6 quad) */
+.scr { position: absolute; left: 0; top: 0; width: 800px; height: 1680px; transform-origin: 0 0;
+  transform: matrix3d(0.38633546,0.04389754,0,-0.0000150394,-0.07400590,0.38600467,0,-0.0000147366,0,0,1,0,484.152,274.627,0,1); }
+.call { position: absolute; inset: 0; overflow: hidden; background: #2A2030; }
+/* v10: the plain dark call screen (no photo): soft plum and night-blue glows on near-black, like a blurred gradient */
+.pbg { position: absolute; inset: 0; background: radial-gradient(ellipse 620px 760px at 220px 360px, rgba(92,64,128,.85) 0%, rgba(92,64,128,0) 100%), radial-gradient(ellipse 640px 820px at 640px 1380px, rgba(44,72,118,.80) 0%, rgba(44,72,118,0) 100%), linear-gradient(180deg, #241C33 0%, #15111E 100%); }
+.call .cbg { position: absolute; left: -200px; top: -200px; width: 1200px; height: 2137px; filter: blur(40px) brightness(.7); }
+.call .cwp { position: absolute; left: 76px; top: 244px; width: 648px; height: 1153px; filter: brightness(.85);
+  -webkit-mask-image: radial-gradient(ellipse 64% 70% at 50% 52%, #000 80%, rgba(0,0,0,0) 100%); mask-image: radial-gradient(ellipse 64% 70% at 50% 52%, #000 80%, rgba(0,0,0,0) 100%); }
+.call .ctop { position: absolute; left: 0; right: 0; top: 0; height: 22%; background: linear-gradient(180deg, rgba(14,10,22,.78) 0%, rgba(14,10,22,.45) 60%, rgba(14,10,22,0) 100%); }
+.call .cbot { position: absolute; left: 0; right: 0; bottom: 0; height: 30%; background: linear-gradient(0deg, rgba(14,10,22,.55) 0%, rgba(14,10,22,.25) 55%, rgba(14,10,22,0) 100%); }   /* review 3: lighter, so the photo fills the lower third */
+.call .cst { position: absolute; left: 60px; right: 50px; top: 34px; height: 44px; font-weight: 600; font-size: 40px; line-height: 44px; color: #fff; }
+.call .cgl { position: absolute; right: 0; top: 4px; width: 108px; height: 36px; }
+.call .cname { position: absolute; left: 0; right: 0; top: 430px; text-align: center; font-weight: 800; font-size: 110px; line-height: 1; color: #fff; text-shadow: 0 4px 18px rgba(0,0,0,.5); }
+.call .ctime { position: absolute; left: 0; right: 0; top: 550px; height: 60px; text-align: center; font-weight: 600; font-size: 56px; line-height: 60px; color: rgba(255,255,255,.88); text-shadow: 0 2px 12px rgba(0,0,0,.75); }
+.call .ctime span { position: absolute; left: 0; right: 0; }
+.call .crow { position: absolute; left: 0; right: 0; top: 895px; height: 150px; }
+.call .cbtn { position: absolute; top: 0; width: 150px; height: 150px; border-radius: 75px; background: rgba(255,255,255,.22); border: 2px solid rgba(255,255,255,.3); }
+.call .cbtn:nth-child(1) { left: 115px; } .call .cbtn:nth-child(2) { left: 325px; } .call .cbtn:nth-child(3) { left: 535px; }
+.call .cbtn.on { background: #FFFFFF; border-color: #FFFFFF; }
+.call .cbtn .spon { position: absolute; left: -2px; top: -2px; width: 150px; height: 150px; border-radius: 75px; background: #FFFFFF; }
+/* lock screen (part 1 S6 layout: her thumb rests on his face) and our incoming-call sheet, same 800 x 1680 screen */
+.lock { position: absolute; left: 0; top: 0; width: 800px; height: 1680px; overflow: hidden; background: #D9B285; }
+.lock img.wp { position: absolute; display: block; left: -110px; top: 500px; width: 1050px; height: 1870px; filter: brightness(.9); }
+.lock .tint { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(30,20,40,.34) 0%, rgba(30,20,40,0) 24%); }
+.lock .lk { position: absolute; left: 50%; top: 66px; width: 36px; height: 48px; margin-left: -18px; }
+.lock .tm { position: absolute; left: 0; right: 0; top: 118px; text-align: center; font-weight: 600; font-size: 150px; line-height: 1; color: #FFFFFF; text-shadow: 0 4px 22px rgba(40,20,40,.45); }
+.inc { position: absolute; left: 0; right: 0; top: 560px; bottom: 0; background: linear-gradient(180deg, rgba(14,10,22,0) 0%, rgba(14,10,22,.62) 16%, rgba(14,10,22,.70) 100%); }
+.inc .iname { position: absolute; left: 0; right: 0; top: 90px; text-align: center; font-weight: 800; font-size: 104px; line-height: 1; color: #fff; text-shadow: 0 4px 18px rgba(0,0,0,.5); }
+.inc .isub { position: absolute; left: 0; right: 0; top: 200px; text-align: center; font-weight: 600; font-size: 48px; line-height: 1; color: rgba(255,255,255,.85); }
+.inc .crow { position: absolute; left: 0; right: 0; top: 335px; height: 150px; }
+.inc .cbtn { position: absolute; top: 0; width: 150px; height: 150px; border-radius: 75px; background: rgba(255,255,255,.22); border: 2px solid rgba(255,255,255,.3); }
+.inc .cbtn:nth-child(1) { left: 115px; } .inc .cbtn:nth-child(2) { left: 325px; } .inc .cbtn:nth-child(3) { left: 535px; }
+.inc .cbtn.end { background: #E5484D; border-color: #E5484D; }
+.inc .cbtn.ans { background: #2FB36A; border-color: #2FB36A; }
+.inc .cbtn svg { position: absolute; left: 35px; top: 35px; width: 80px; height: 80px; }
+.inc .rip { position: absolute; left: -2px; top: -2px; width: 150px; height: 150px; border-radius: 75px; border: 6px solid rgba(255,255,255,.9); box-sizing: border-box; opacity: 0; }
+.call .cbtn.end { background: #E5484D; border-color: #E5484D; }
+.call .cbtn svg { position: absolute; left: 35px; top: 35px; width: 80px; height: 80px; }
+/* his monitor (part 1 S5 game, our own art and HUD) */
+.hdsp { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.gwrap { position: absolute; inset: 0; -webkit-mask-size: 100% 100%; mask-size: 100% 100%; }
+.gscr { position: absolute; left: 0; top: 0; width: 1600px; height: 1200px; transform-origin: 0 0; overflow: hidden; background: #6FA0D8; }
+.gpan { position: absolute; left: 0; top: 0; width: 2133px; height: 1200px; }
+.gpan img { position: absolute; left: 0; top: 0; width: 2133px; height: 1200px; display: block; }
+.hud { position: absolute; inset: 0; font-family: "Baloo 2", sans-serif; font-weight: 800; color: #fff; }
+.sq { position: absolute; left: 470px; top: 46px; padding: 6px 34px 0; height: 128px; line-height: 128px; font-size: 96px; letter-spacing: 2px; background: rgba(10,14,20,.62); border-radius: 18px; text-shadow: 0 3px 0 rgba(0,0,0,.6); }
+.sq b { color: #FFD43A; }
+.mm { position: absolute; left: 1270px; top: 40px; width: 300px; height: 300px; overflow: hidden; border: 6px solid rgba(255,255,255,.85); border-radius: 8px; background: radial-gradient(circle at 30% 40%, #8DB35A 0%, #6E9447 45%, #5B7E3C 100%); }
+.mmz { position: absolute; left: 160px; top: 150px; width: 280px; height: 280px; margin: -140px 0 0 -140px; border-radius: 50%; border: 7px solid #3D8BFF; box-shadow: 0 0 0 600px rgba(40,90,220,.45); }
+.mmw { position: absolute; left: 118px; top: 100px; width: 104px; height: 104px; border-radius: 50%; border: 5px solid #fff; }
+.mmp { position: absolute; left: 140px; top: 168px; width: 26px; height: 26px; border-radius: 50%; background: #FFD43A; border: 4px solid #111; }
+.team { position: absolute; left: 470px; top: 215px; width: 300px; }
+.team i { display: block; position: relative; height: 30px; margin-bottom: 16px; background: rgba(10,14,20,.6); border-radius: 6px; }
+.team i.ok u { position: absolute; left: 0; top: 0; bottom: 0; background: #E4453A; border-radius: 6px; }
+.team i.dn { background: rgba(120,120,120,.55); }
+.team i.dn::after { content: ""; position: absolute; left: 124px; top: -8px; width: 46px; height: 46px; background: linear-gradient(45deg, transparent 43%, #E4453A 43%, #E4453A 57%, transparent 57%), linear-gradient(-45deg, transparent 43%, #E4453A 43%, #E4453A 57%, transparent 57%); }
+.ammo { position: absolute; left: 640px; top: 1030px; font-size: 104px; line-height: 1; text-shadow: 0 4px 0 rgba(0,0,0,.6); }
+.ammo s { text-decoration: none; color: rgba(255,255,255,.7); font-size: 70px; }
+.xh { position: absolute; left: 790px; top: 590px; width: 40px; height: 40px; background: linear-gradient(#fff,#fff) center/6px 40px no-repeat, linear-gradient(#fff,#fff) center/40px 6px no-repeat; opacity: .85; }
+.sglow { position: absolute; inset: 0; mix-blend-mode: screen; }
+/* text: frame 0, the Part 2 pill and the time card (stage level, outside every push) */
+.txt { position: absolute; font-family: "Baloo 2", sans-serif; font-weight: 800; color: #FFF4E6; }
+.pill { left: 80px; top: 250px; padding: 14px 34px 8px; font-size: 58px; line-height: 68px; letter-spacing: 1px; border-radius: 40px; background: rgba(58,34,70,.82); border: 2px solid rgba(255,230,200,.35); }
+.card { left: 80px; top: 1262px; padding: 22px 30px 18px; border-radius: 28px; background: rgba(20,14,30,.55); text-shadow: 0 3px 14px rgba(0,0,0,.5); }
+.card .l1 { font-size: 60px; line-height: 70px; }
+.card .l2 { font-size: 84px; line-height: 96px; color: #FFC46B; }
+/* v5 title over the freeze (stage layer, outside every push): Baloo 2 800 */
+.ttl2 { position: absolute; left: 0; top: 1090px; width: 1080px; text-align: center; font-family: "Baloo 2", sans-serif; transform-origin: 540px 150px; }   /* v9: centred in the safe zone (block centre about y 880) */
+.lb { position: absolute; left: 0; width: 1080px; height: 211px; background: #000; }   /* v9 letterbox, 11 percent each */
+.lbt { top: 0; } .lbb { bottom: 0; }
+.ttlsc { position: absolute; inset: 0; background: radial-gradient(ellipse 640px 300px at 540px 1240px, rgba(0,0,0,.42) 0%, rgba(0,0,0,.18) 60%, rgba(0,0,0,0) 100%); }   /* soft dark behind the title (it sits on his forearm) */
+.ttl2 .t1 { font-weight: 800; font-size: 190px; line-height: 1; letter-spacing: 2px; color: #FFF4E6; text-shadow: 0 6px 28px rgba(0,0,0,.65); }
+.ttl2 .rule { height: 6px; width: 0; margin: 20px auto 0; border-radius: 3px; background: #FFC46B; }
+.ttl2 .t2 { font-weight: 600; font-size: 60px; line-height: 70px; margin-top: 14px; color: rgba(255,214,170,.92); text-shadow: 0 3px 14px rgba(0,0,0,.6); }
+/* v4 title card (full screen, black): Baloo 2 800, no cursive */
+.ttl { position: absolute; inset: 0; background: #000; display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: "Baloo 2", sans-serif; transform-origin: 540px 900px; }
+.ttl .t1 { font-weight: 800; font-size: 230px; line-height: 1; letter-spacing: 10px; color: #FFF4E6; text-shadow: 0 0 60px rgba(255,200,140,.18); margin-top: -80px; }
+.ttl .t2 { font-weight: 600; font-size: 62px; line-height: 1.2; letter-spacing: 2px; color: rgba(255,214,170,.85); margin-top: 18px; }
+</style>
+<div id="s1-root" data-composition-id="s1" data-width="1080" data-height="1920">
+<div class="stage"><div class="shk" id="s1-shk">
+<!-- o1: p2/p2s1-c-drop2 0.00 to 2.30 -->
+<div class="shot" id="s1-o1" style="opacity:0"><div class="kb" id="s1-o1kb">
+  <img class="panel" src="assets/img/p2/p2s1-c-drop2.png" alt="" />
+  <div class="glow" style="background:radial-gradient(ellipse 280px 260px at 565px 680px, rgba(255,176,102,.16) 0%, rgba(255,160,90,.06) 55%, rgba(255,150,80,0) 100%), radial-gradient(ellipse 200px 160px at 585px 930px, rgba(255,190,125,.14) 0%, rgba(255,175,110,0) 100%)"></div>
+  <div class="cool" style="opacity:0.1"></div><div class="vig"></div>
+</div></div>
+<!-- o2: p2/p2s1-b-talk3 2.30 to 5.20 -->
+<div class="shot" id="s1-o2" style="opacity:0"><div class="kb" id="s1-o2kb">
+  <img class="panel" src="assets/img/p2/p2s1-b-talk3.png" alt="" />
+  <img class="mouth" id="s1-o2m0" src="assets/img/mouths/p2s1-b-talk3/mouth0.png" style="left:224.6px;top:630.7px;width:255.3px;height:255.3px;opacity:1" alt="" />
+  <div class="glow" style="background:radial-gradient(ellipse 260px 240px at 360px 760px, rgba(255,176,102,.14) 0%, rgba(255,160,90,.05) 55%, rgba(255,150,80,0) 100%), radial-gradient(ellipse 200px 170px at 480px 1060px, rgba(255,190,125,.16) 0%, rgba(255,175,110,0) 100%)"></div>
+  <div class="cool" style="opacity:0.1"></div><div class="vig"></div>
+</div></div>
+<!-- c: p2/p2s1-a-talk3 5.20 to 8.70 -->
+<div class="shot" id="s1-c" style="opacity:0"><div class="kb" id="s1-ckb">
+  <img class="panel" src="assets/img/p2/p2s1-a-talk3.png" alt="" />
+  <img class="mouth" id="s1-cm0" src="assets/img/mouths/p2s1-a-talk3/mouth0.png" style="left:171.3px;top:556.7px;width:285.9px;height:285.9px;opacity:1" alt="" /><img class="mouth" id="s1-cm1" src="assets/img/mouths/p2s1-a-talk3/mouth1.png" style="left:171.3px;top:556.7px;width:285.9px;height:285.9px;opacity:0" alt="" /><img class="mouth" id="s1-cm2" src="assets/img/mouths/p2s1-a-talk3/mouth2.png" style="left:171.3px;top:556.7px;width:285.9px;height:285.9px;opacity:0" alt="" /><img class="mouth" id="s1-cm3" src="assets/img/mouths/p2s1-a-talk3/mouth3.png" style="left:171.3px;top:556.7px;width:285.9px;height:285.9px;opacity:0" alt="" />
+  <div style="position:absolute;inset:0;mix-blend-mode:multiply;background:rgb(178,214,255)"></div>
+  <div class="glow" style="background:radial-gradient(ellipse 260px 240px at 330px 720px, rgba(255,176,102,.16) 0%, rgba(255,160,90,.06) 55%, rgba(255,150,80,0) 100%), radial-gradient(ellipse 180px 160px at 460px 860px, rgba(255,190,125,.14) 0%, rgba(255,175,110,0) 100%)"></div>
+  <div class="cool" style="opacity:0.1"></div><div class="vig"></div>
+</div></div>
+<!-- sp: split freeze (p2s1-hall-up2 | p2s1-a-talk3) 8.70 to 15.37 -->
+<div class="shot" id="s1-sp" style="opacity:0"><div id="s1-spf" style="position:absolute;inset:0">
+  <div class="kb" id="s1-sphkb">
+    <img class="panel" src="assets/img/p2/p2s1-hall-up2.png" alt="" />
+    <div class="glow" style="background:radial-gradient(ellipse 200px 70px at 835px 1345px, rgba(255,170,80,.30) 0%, rgba(255,160,70,0) 100%)"></div>
+    <div class="vig"></div>
+  </div>
+  <div id="s1-spm" style="position:absolute;inset:0;clip-path:inset(0% 100% 0% 0%)"><div class="kb" id="s1-spmkb">
+    <img class="panel" src="assets/img/p2/p2s1-a-talk3.png" alt="" />
+    <img class="mouth" id="s1-spmm0" src="assets/img/mouths/p2s1-a-talk3/mouth0.png" style="left:171.3px;top:556.7px;width:285.9px;height:285.9px;opacity:1" alt="" />
+    <div style="position:absolute;inset:0;mix-blend-mode:multiply;background:rgb(178,214,255)"></div>
+    <div class="glow" style="background:radial-gradient(ellipse 260px 240px at 330px 720px, rgba(255,176,102,.16) 0%, rgba(255,160,90,.06) 55%, rgba(255,150,80,0) 100%), radial-gradient(ellipse 180px 160px at 460px 860px, rgba(255,190,125,.14) 0%, rgba(255,175,110,0) 100%)"></div>
+    <div class="cool" style="opacity:0.10"></div><div class="vig"></div>
+  </div></div>
+  <div id="s1-spd" style="position:absolute;top:0;left:0;width:10px;height:1920px;margin-left:-5px;background:linear-gradient(90deg,#05060A 0%,#0B0C14 40%,#2A2230 50%,#0B0C14 60%,#05060A 100%);opacity:0"></div>
+  </div>
+  <div id="s1-spfv" style="position:absolute;inset:0;opacity:0;background:radial-gradient(ellipse 620px 1000px at 50% 45%, rgba(0,0,0,0) 45%, rgba(0,0,0,.45) 100%)"></div></div>
+<!-- h: p2/p2s1-a-talk3 15.37 to 16.64 -->
+<div class="shot" id="s1-h" style="opacity:0"><div class="kb" id="s1-hkb">
+  <img class="panel" src="assets/img/p2/p2s1-a-talk3.png" alt="" />
+  <img class="mouth" id="s1-hm0" src="assets/img/mouths/p2s1-a-talk3/mouth0.png" style="left:171.3px;top:556.7px;width:285.9px;height:285.9px;opacity:1" alt="" />
+  <div style="position:absolute;inset:0;mix-blend-mode:multiply;background:rgb(178,214,255)"></div>
+  <div class="glow" style="background:radial-gradient(ellipse 260px 240px at 330px 720px, rgba(255,176,102,.16) 0%, rgba(255,160,90,.06) 55%, rgba(255,150,80,0) 100%), radial-gradient(ellipse 180px 160px at 460px 860px, rgba(255,190,125,.14) 0%, rgba(255,175,110,0) 100%)"></div>
+  <div class="cool" style="opacity:0.1"></div><div class="vig"></div>
+</div></div>
+<!-- hc: p2/p2s1-hall-up2 16.64 to 17.84 -->
+<div class="shot" id="s1-hc" style="opacity:0"><div class="kb" id="s1-hckb">
+  <img class="panel" src="assets/img/p2/p2s1-hall-up2.png" alt="" />
+  <div class="glow" style="background:radial-gradient(ellipse 200px 70px at 835px 1345px, rgba(255,170,80,.30) 0%, rgba(255,160,70,0) 100%)"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- h2: p2/p2s1-a-talk3 17.84 to 18.69 -->
+<div class="shot" id="s1-h2" style="opacity:0"><div class="kb" id="s1-h2kb">
+  <img class="panel" src="assets/img/p2/p2s1-a-talk3.png" alt="" />
+  <img class="mouth" id="s1-h2m0" src="assets/img/mouths/p2s1-a-talk3/mouth0.png" style="left:171.3px;top:556.7px;width:285.9px;height:285.9px;opacity:1" alt="" />
+  <div style="position:absolute;inset:0;mix-blend-mode:multiply;background:rgb(178,214,255)"></div>
+  <div class="glow" style="background:radial-gradient(ellipse 260px 240px at 330px 720px, rgba(255,176,102,.16) 0%, rgba(255,160,90,.06) 55%, rgba(255,150,80,0) 100%), radial-gradient(ellipse 180px 160px at 460px 860px, rgba(255,190,125,.14) 0%, rgba(255,175,110,0) 100%)"></div>
+  <div class="cool" style="opacity:0.1"></div><div class="vig"></div>
+</div></div>
+<!-- j: p2/p2s1-c-talk2 18.69 to 26.49 -->
+<div class="shot" id="s1-j" style="opacity:0"><div class="kb" id="s1-jkb">
+  <img class="panel" src="assets/img/p2/p2s1-c-talk2.png" alt="" />
+  <img class="mouth" id="s1-jm0" src="assets/img/mouths/p2s1-c-talk2/mouth0.png" style="left:435.0px;top:504.4px;width:255.0px;height:255.0px;opacity:1" alt="" /><img class="mouth" id="s1-jm1" src="assets/img/mouths/p2s1-c-talk2/mouth1.png" style="left:435.0px;top:504.4px;width:255.0px;height:255.0px;opacity:0" alt="" /><img class="mouth" id="s1-jm2" src="assets/img/mouths/p2s1-c-talk2/mouth2.png" style="left:435.0px;top:504.4px;width:255.0px;height:255.0px;opacity:0" alt="" /><img class="mouth" id="s1-jm3" src="assets/img/mouths/p2s1-c-talk2/mouth3.png" style="left:435.0px;top:504.4px;width:255.0px;height:255.0px;opacity:0" alt="" />
+  <img class="panel" src="assets/img/p2/p2s1-c-drop2.png" alt="" id="s1-jdrop" style="opacity:0" />
+  <div class="glow" style="background:radial-gradient(ellipse 280px 260px at 565px 680px, rgba(255,176,102,.16) 0%, rgba(255,160,90,.06) 55%, rgba(255,150,80,0) 100%), radial-gradient(ellipse 200px 160px at 585px 930px, rgba(255,190,125,.14) 0%, rgba(255,175,110,0) 100%)"></div>
+  <div class="cool" style="opacity:0.1"></div><div class="vig"></div>
+</div></div>
+<!-- k: p2/p2s1-pillow 26.49 to 27.49 -->
+<div class="shot" id="s1-k" style="opacity:0"><div class="kb" id="s1-kkb">
+  <img class="panel" src="assets/img/p2/p2s1-pillow.png" alt="" />
+  <div class="glow" id="s1-kglow" style="background:radial-gradient(ellipse 330px 250px at 470px 1010px, rgba(255,170,90,.30) 0%, rgba(255,150,70,.10) 60%, rgba(255,150,70,0) 100%)"></div>
+  <img class="panel" src="assets/img/p2/p2s1-pillow.png" alt="" id="s1-kdim" style="opacity:0;filter:brightness(.5) saturate(.7);-webkit-mask-image:radial-gradient(ellipse 360px 300px at 470px 1010px, #000 55%, rgba(0,0,0,0) 100%);mask-image:radial-gradient(ellipse 360px 300px at 470px 1010px, #000 55%, rgba(0,0,0,0) 100%)" />
+  <div class="cool" style="opacity:0.1"></div><div class="vig"></div>
+</div></div>
+<!-- m: p2/p2s1-hall-up2 27.49 to 29.70 -->
+<div class="shot" id="s1-m" style="opacity:0"><div class="kb" id="s1-mkb">
+  <img class="panel" src="assets/img/p2/p2s1-hall-up2.png" alt="" />
+  <img class="panel" src="assets/img/p2/p2s1-hall-mid.png" alt="" id="s1-mmid" style="opacity:0" />
+  <img class="panel" src="assets/img/p2/p2s1-hall-down2.png" alt="" id="s1-mdown" style="opacity:0" />
+  <div class="glow" style="background:radial-gradient(ellipse 200px 70px at 835px 1345px, rgba(255,170,80,.30) 0%, rgba(255,160,70,0) 100%)"></div>
+  <div class="vig"></div>
+</div></div>
+</div>
+<div class="ttlsc" id="s1-ttlsc"></div>
+<div class="lb lbt" id="s1-lbt"></div><div class="lb lbb" id="s1-lbb"></div>
+<div class="ttl2" id="s1-ttl2"><div class="t1" id="s1-ttlt">PART 2</div><div class="rule" id="s1-ttlr"></div><div class="t2" id="s1-ttl2b">Mummy ka birthday</div></div>
+</div></div>
+<script>
+window.__timelines = window.__timelines || {};
+(function () {
+  // generated by video-p2/s1/make_s1.py (edit there). v12 (the hook rework): all times come from make_s1.py. Scene time 0 = part 2 start. DUR 29.7.
+  // Voice = two untouched slices of the approved s1-audio.mp3 (A at 0: Neha 01 from 0.22, Mummy 02 5.50 to 8.38; B from 15.52: Neha 04, Mummy 05) + the narrator at 9.66.
+  // Every hard cut sits in a voice gap. Sad mode: sine easing only, no pops, no bounce.
+  const SID = "s1", DUR = 29.7;
+  const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+  const tl = gsap.timeline({ paused: true });
+  const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+  const tw = (el, a, b, t, d, ease) => tl.fromTo(el, a, Object.assign({ duration: d, ease: ease || "none", immediateRender: false }, b), t);
+
+  // ---- hard cuts
+  const SHOTS = [["o1", 0.0, 2.3], ["o2", 2.3, 5.2], ["c", 5.2, 8.7], ["sp", 8.7, 15.37], ["h", 15.37, 16.64], ["hc", 16.64, 17.84], ["h2", 17.84, 18.69], ["j", 18.69, 26.49], ["k", 26.49, 27.49], ["m", 27.49, 29.7]];
+  const XF = {};   // soft dissolves (centred on the cut), every other cut hard
+  SHOTS.forEach(([s, t0], i) => { set0(P(s), { opacity: i === 0 ? 1 : 0 }); if (i > 0) {
+    if (XF[s]) { const d = XF[s]; tl.fromTo(P(s), { opacity: 0 }, { opacity: 1, duration: d, ease: "sine.inOut", immediateRender: false }, t0 - d / 2); tl.set(P(SHOTS[i - 1][0]), { opacity: 0 }, t0 + d / 2); }
+    else { tl.set(P(SHOTS[i - 1][0]), { opacity: 0 }, t0); tl.set(P(s), { opacity: 1 }, t0); } } });
+
+  // ---- one slow whole-panel move per shot (scale <= 1.10; gutter panels start at 1.03)
+  gsap.set(P("o1kb"), { transformOrigin: "562px 632px" }); set0(P("o1kb"), { scale: 1.040, x: 0, y: 0 });
+  tl.to(P("o1kb"), { scale: 1.075, x: 0, y: 0, duration: 2.30, ease: "sine.inOut" }, 0.00);
+  gsap.set(P("o2kb"), { transformOrigin: "352px 758px" }); set0(P("o2kb"), { scale: 1.030, x: 0, y: 0 });
+  tl.to(P("o2kb"), { scale: 1.070, x: 0, y: 0, duration: 2.90, ease: "sine.inOut" }, 2.30);
+  gsap.set(P("ckb"), { transformOrigin: "315px 700px" }); set0(P("ckb"), { scale: 1.030, x: 0, y: 0 });
+  tl.to(P("ckb"), { scale: 1.065, x: 0, y: 0, duration: 3.50, ease: "sine.inOut" }, 5.20);
+  gsap.set(P("hkb"), { transformOrigin: "315px 700px" }); set0(P("hkb"), { scale: 1.060, x: 0, y: 0 });
+  tl.to(P("hkb"), { scale: 1.090, x: 0, y: 0, duration: 1.27, ease: "sine.inOut" }, 15.37);
+  gsap.set(P("hckb"), { transformOrigin: "640px 640px" }); set0(P("hckb"), { scale: 1.060, x: 0, y: 0 });
+  tl.to(P("hckb"), { scale: 1.070, x: 0, y: 0, duration: 1.20, ease: "sine.inOut" }, 16.64);
+  gsap.set(P("h2kb"), { transformOrigin: "315px 700px" }); set0(P("h2kb"), { scale: 1.080, x: 0, y: 0 });
+  tl.to(P("h2kb"), { scale: 1.090, x: 0, y: 0, duration: 0.85, ease: "sine.inOut" }, 17.84);
+  gsap.set(P("jkb"), { transformOrigin: "562px 632px" }); set0(P("jkb"), { scale: 1.030, x: 0, y: 0 });
+  tl.to(P("jkb"), { scale: 1.090, x: 0, y: 0, duration: 7.80, ease: "sine.inOut" }, 18.69);
+  gsap.set(P("kkb"), { transformOrigin: "470px 1000px" }); set0(P("kkb"), { scale: 1.000, x: 0, y: 0 });
+  tl.to(P("kkb"), { scale: 1.030, x: 0, y: 0, duration: 1.00, ease: "sine.inOut" }, 26.49);
+  gsap.set(P("mkb"), { transformOrigin: "640px 640px" }); set0(P("mkb"), { scale: 1.030, x: 0, y: 0 });
+  tl.to(P("mkb"), { scale: 1.080, x: 0, y: 0, duration: 2.21, ease: "sine.inOut" }, 27.49);
+
+  // ---- lip flap: her voice only (states.json from the Neha-and-shout-muted copy)
+  const FLAPS = [["c", 5.2, [0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 0, 0, 2, 2, 2, 2, 0, 0, 0, 0, 2, 2, 0, 0, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 1, 1, 1, 1, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]], ["j", 18.69, [0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 3, 3, 3, 3, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 1, 1, 3, 3, 2, 2, 0, 0, 1, 1, 2, 2, 2, 2, 1, 1, 3, 3, 2, 2, 2, 2, 3, 3, 1, 1, 3, 3, 2, 2, 3, 3, 2, 2, 0, 0, 3, 3, 2, 2, 2, 2, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 2, 2, 1, 1, 0, 0, 0, 0, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 3, 3, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 3, 3, 3, 3, 1, 1, 3, 3, 3, 3, 2, 2, 0, 0, 0, 0, 0, 0, 2, 2, 3, 3, 3, 3, 0, 0, 0, 0, 3, 3, 2, 2, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]]];
+  FLAPS.forEach(([s, t0, st]) => {
+    const el = [0, 1, 2, 3].map((k) => P(s + "m" + k));
+    el.forEach((e, k) => set0(e, { opacity: k === 0 ? 1 : 0 }));
+    let prev = 0;
+    st.forEach((v, f) => { if (v === prev) return; el.forEach((e, k) => tl.set(e, { opacity: k === v ? 1 : 0 }, t0 + f / 30)); prev = v; });
+    el.forEach((e, k) => tl.set(e, { opacity: k === 0 ? 1 : 0 }, t0 + st.length / 30));
+  });
+
+  // ---- v12 sp: him outside her door (hall-up2 full frame, a slow push), then the FREEZE at FREEZE_AT: a 1-frame flash,
+  // her half (the lie smile) wipes in from the left over 0.30 s while the hall slides right so his face sits in the right
+  // half; a thin dark seam divides them; v11's freeze grade (brightness .85, saturate .4) and vignette; both halves creep
+  gsap.set(P("sphkb"), { transformOrigin: "640px 600px" }); set0(P("sphkb"), { scale: 1.03, x: 0, y: 0 });
+  tl.to(P("sphkb"), { scale: 1.05, duration: 0.80, ease: "none" }, 8.7);
+  tl.to(P("sphkb"), { x: 170, duration: 0.30, ease: "sine.inOut" }, 9.5);
+  tl.to(P("sphkb"), { scale: 1.08, duration: 5.57, ease: "sine.inOut" }, 9.80);
+  gsap.set(P("spmkb"), { transformOrigin: "315px 700px" }); set0(P("spmkb"), { scale: 1.03, x: -20 });
+  tl.to(P("spmkb"), { scale: 1.065, x: 0, duration: 5.87, ease: "sine.inOut" }, 9.5);
+  set0(P("spm"), { clipPath: "inset(0% 100% 0% 0%)" });
+  tl.to(P("spm"), { clipPath: "inset(0% 50% 0% 0%)", duration: 0.30, ease: "sine.inOut" }, 9.5);
+  set0(P("spd"), { x: 0, opacity: 0 }); tl.set(P("spd"), { opacity: 1 }, 9.5);
+  tl.to(P("spd"), { x: 540, duration: 0.30, ease: "sine.inOut" }, 9.5);
+  set0(P("spf"), { filter: "brightness(1) saturate(1) contrast(1)" });
+  tl.set(P("spf"), { filter: "brightness(1.18) saturate(1) contrast(1)" }, 9.5);
+  tl.to(P("spf"), { filter: "brightness(0.85) saturate(0.4) contrast(1.06)", duration: 0.10, ease: "sine.out" }, 9.5333);
+  set0(P("spfv"), { opacity: 0 }); tl.to(P("spfv"), { opacity: 1, duration: 0.3, ease: "sine.out" }, 9.5);
+  // the cinematic title moment (silent, v9 to v11): bars and PART 2 together, the narrator, 0.5 s of silence, then the
+  // title fades and the bars slide out, and we are back in her room at BACK_AT
+  set0(P("lbt"), { y: -215 }); set0(P("lbb"), { y: 215 });
+  tl.to(P("lbt"), { y: 0, duration: 0.6, ease: "sine.inOut" }, 9.5); tl.to(P("lbb"), { y: 0, duration: 0.6, ease: "sine.inOut" }, 9.5);
+  set0(P("ttl2"), { opacity: 0, scale: 1.04 }); tl.to(P("ttl2"), { opacity: 1, scale: 1.0, duration: 0.7, ease: "sine.out" }, 9.70);
+  set0(P("ttlt"), { letterSpacing: "2px" }); tl.to(P("ttlt"), { letterSpacing: "14px", duration: 2.2, ease: "sine.out" }, 9.70);
+  set0(P("ttlr"), { width: 0 }); tl.to(P("ttlr"), { width: 360, duration: 0.7, ease: "sine.inOut" }, 10.00);
+  set0(P("ttl2b"), { opacity: 0, y: 8 }); tl.to(P("ttl2b"), { opacity: 1, y: 0, duration: 0.6, ease: "sine.out" }, 10.10);
+  set0(P("ttlsc"), { opacity: 0 }); tl.to(P("ttlsc"), { opacity: 1, duration: 0.7, ease: "sine.out" }, 9.70);
+  tl.to([P("ttl2"), P("ttlsc")], { opacity: 0, duration: 0.40, ease: "sine.in" }, 14.82);
+  tl.to(P("lbt"), { y: -215, duration: 0.5, ease: "sine.inOut" }, 14.87); tl.to(P("lbb"), { y: 215, duration: 0.5, ease: "sine.inOut" }, 14.87);
+
+  // ---- shot j: the call ends, the smile drops at once (c-drop, a face-only edit, on the same push)
+  set0(P("jdrop"), { opacity: 0 }); tl.set(P("jdrop"), { opacity: 1 }, 25.69);
+  const jc = P("jcheek"); if (jc) { set0(jc, { opacity: 0 }); tl.set(jc, { opacity: 1 }, 25.69); }
+
+  // ---- shot k: the glow leaking from under the phone dies away
+  const kg = P("kglow"); if (kg) { set0(kg, { opacity: 1 }); tl.to(kg, { opacity: 0, duration: 0.6, ease: "sine.inOut" }, 26.69); }
+  const kd = P("kdim"); if (kd) { set0(kd, { opacity: 0 }); tl.to(kd, { opacity: 1, duration: 0.6, ease: "sine.inOut" }, 26.69); }
+
+  // ---- shot m: hand up, then the hand comes down (a drawn pose, dissolved in 0.5 s; the room is pixel-identical)
+  set0(P("mmid"), { opacity: 0 }); set0(P("mdown"), { opacity: 0 });
+  tl.set(P("mmid"), { opacity: 1 }, 28.09); tl.set(P("mdown"), { opacity: 1 }, 28.69); tl.set(P("mmid"), { opacity: 0 }, 28.74);
+
+  tl.set({}, {}, DUR);
+  window.__timelines[SID] = tl;
+})();
+</script>
+</template></body></html>

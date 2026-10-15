@@ -1,0 +1,93 @@
+# Reel five "Bechara" (Navratri kurta). Script v6.6 (romanized, English gloss), 2026-10-13.
+# v6.6 (Sourabh, 2026-10-13): the other mother's S4 line is now "Do baar dhulega, apne aap chhota ho jayega." and the
+#   S3 (v6.7): "Itne mein toh online mera size aa jayega. Ruko." / tag photo / "ChatGPT, ye kurta M size mein online
+#   sasta kahan milega?" / answer on screen / "Half price mein hai! ...M, sold out." / Mummy: "Dekha? Mata Rani bhi yahi
+#   chahti hain." ("Mummy, online half price mein hai!", "XL... sold out." and "Dekha? Sab XL..." removed)
+#   S5 (v6.6c) is Mummy laughing through "Chup kar!" with Beta's chuckle after hers; the
+#   narrator's close is now (v6.6b) "Ghar ke bechare ke saath share karo. Aapka kab fit hua? Comment karo, aur follow karo."
+# Words exactly as SCENES.md v6.6 (Sourabh rewrote S2, moved the Papa joke into S1, cut "Chup karo", added Mummy's opener call,
+#   S5 is laughter only, short narrator close;
+#   Sourabh's shop spine; the AI beat is the online price check,
+#   real run media/runs/2026-10-12-price-compare.md). Older scripts: git history and media/voice/old-v3/.
+# S1: Mummy's "Ekdum fit" is recorded (s1b take 3, kept); her opener call is NEW in v6.5; Beta's S1 line is v6.3.
+# Cast (speaker keys in brand/voice/cast.json): MUMMY, BETA (19, modern Hinglish), OTHERMOM (about 35, new voice),
+#   BOY (about 7, new voice, three words), NARRATOR (closing ask only, own take at STABILITY=0.5). ChatGPT: screen only.
+# Places: Beta always LEFT, Mummy RIGHT, the other mother and the little boy at the second mirror further right.
+# Register: Mummy says "tum" and "beta"; Beta says "Mummy". Numbers spoken in English (nineteen). Light comedy.
+# Holds below are only the ones SCENES.md writes.
+
+# ===== S1. Festival street, then the reveal (0:00 to 0:11): busy readymade shop, Navratri evening rush =====
+# SEE: SRRRK, the trial-room curtain opens. Low shot on his shoes and the too-long hem, quick tilt up to his deadpan
+#   face in the oversized mustard kurta. Over his shoulder: Mummy, delighted, two kurta packets in her arm.
+# SOUND: street traffic through the open front (scooter horns, a rickshaw bell), crowd chatter, packets, the shop boy
+#   calling, a far dhol from the pandal. No music in S1.
+# SEE: opener (1.8 s): street push to the shop's closed curtain; Mummy calls from just outside the trial room (off screen).
+[MUMMY, warm, normal] [calling out] Sourabh, ho gaya? Bahar niklo! (Sourabh, are you done? Come out!)
+# SEE: cut, low shot on his shoes, fast whip up to his face (the lead below is inside the recorded "Ekdum fit" beat).
+# LEAD 1.5
+[MUMMY, excited, normal] Ekdum fit, beta! Dussehra pe yahi pehenna. (A perfect fit, beta! Wear this one for Dussehra.)
+# SEE: Beta at eye level, arms a little out, sleeves swallowing his hands.
+# VOICE: v6.3 line (media/voice/v6/s1-beta take 2), matched to the sarcastic deadpan of old-v3/02-kisko.wav.
+[BETA, sarcastic, normal] Haan Mummy, ab toh main aur Papa dono yahi pehnenge. (Sure, Mummy, now Papa and I will both wear this one.)
+# SEE: pause, a scooter horn outside fills it.
+# HOLD 0.4
+
+# ===== S2. Her logic (0:11 to 0:20) =====
+# SOUND: a light playful track starts, ducked under every line.
+# SEE: Mummy tugs the shoulder seam of his kurta into place, as if that fixes it. A small "XL" sticker points at it.
+[MUMMY, warm, normal] Abhi bada lag raha hai. Diwali tak fit ho jayega. (It looks big now. It will fit by Diwali.)
+# SEE: Beta pats his own stomach, deadpan (his joke on himself; Mummy never looks at his body).
+[BETA, deadpan, normal] Mummy, main ab lamba nahi ho raha. Bas phail raha hoon. (Mummy, I'm not getting taller any more. I'm just spreading out.)
+# SEE: Mummy happy, case closed, a small wave of the hand.
+[MUMMY, happy, fast] Toh phailo na! Fit ho jayega. (Then spread out! It will fit.)
+# SEE: she wins with his own joke.
+# HOLD 0.6
+
+# ===== S3. His last weapon: online price (v6.7) =====
+# SEE: he shakes one hand out of the sleeve, sure of himself: he has found his way out of this kurta.
+# VOICE: v6.7: cut from the v6.6d take (media/voice/v6/fix-pc take 1) right after "Ruko".
+[BETA, confident, normal] Itne mein toh online mera size aa jayega. Ruko. (For this much I'd get my size online. Wait.)
+# SEE: insert, he photographs the price tag on his cuff; the shutter click lands in this gap (about 1.0 s).
+# HOLD 0.5
+# SEE: he holds the phone up and speaks to it (voice typing).
+# VOICE: NEW v6.7 (media/voice/v6/s3v67 take 4): clear, a bit deliberate, confident, talking to his phone.
+[BETA, deliberate, normal] ChatGPT, ye kurta M size mein online sasta kahan milega? (ChatGPT, where will I get this kurta cheaper online in size M?)
+# SEE: screen, our own chat design: the answer appears (about 1.2 s): the same kurta at about half the shop price, "M: Sold out".
+# HOLD 0.77
+# VOICE: NEW v6.7 (take 2): excited, then deflating mid-line, a small drop and a pause before "M".
+[BETA, excited, normal] Half price mein hai! [pause] M, sold out. (It's half price! ...M, sold out.)
+# SEE: Mummy, delighted, as if this proves everything.
+# VOICE: NEW v6.7 (take 2): delighted, warm, not mocking.
+[MUMMY, delighted, normal] Dekha? Mata Rani bhi yahi chahti hain. (See? Mata Rani wants this too.)
+# SEE: he has nothing.
+# HOLD 0.6
+
+# ===== S4. The other mirror (0:29 to 0:39) =====
+# SEE: at the second mirror, the little boy (about 7) in a kurta down to his shins, sleeves over his hands, tugs at it.
+[BOY, whiny, normal] Mummyyy, ye bada hai! (Mummyyy, this is big!)
+# SEE: his mother tugs his shoulder seam, exactly as Mummy did.
+# VOICE: NEW v6.6 line (media/voice/v6/fix-om take 3): matter-of-fact, totally sure, a little dismissive (it is obvious
+#   to her), warm, not mocking. "Do baar" = two times.
+[OTHERMOM, casual, normal] Do baar dhulega, apne aap chhota ho jayega. (Two washes, and it will shrink on its own.)
+# SEE: Mummy turns, sees the boy, and her heart melts, without thinking.
+[MUMMY, tender, slow] Haye... bechare ke toh haath hi nahi dikh rahe. (Aww... the poor thing, his hands don't even show.)
+# SEE: her eyes go slowly from the boy's empty sleeves to her own son's empty sleeves. She has caught herself.
+# HOLD 1.0
+# SEE: Beta lifts both arms exactly like the boy, sleeves flopping.
+# VOICE: deadpan in his normal register; tagged sarcastic (the deadpan tag dropped him to about 87 Hz, gruff, in v6.1).
+[BETA, sarcastic, normal] Haan, Mummy. Dono bechare. (Yes, Mummy. Both of us, poor things.)
+
+# ===== S5. Both laugh (0:39 to 0:42) =====
+# SEE: Mummy bursts out laughing and swats his arm. Beta laughs too. The boy lifts a floppy sleeve at Beta; Beta lifts
+#   his back. The music lifts.
+# VOICE: NEW v6.6c (media/voice/v6/laugh66 take 2): she laughs through the words; Beta's own breathy chuckle starts
+#   about 0.2 s after her first laugh, under her, not in sync. About 1.8 s; the narrator enters over her last giggle.
+[MUMMY, amused, fast] [laughing] Chup kar! (Hush, you! Laughing through it, swatting his arm; Beta chuckles just after her.)
+
+# ===== S6. Narrator close (0:42 to 0:48) =====
+# SEE: the camera pulls back and rises over the whole busy shop (other mothers holding too-big clothes against their kids).
+# VOICE: his own take at STABILITY=0.5; starts over the end of their laugh (0.25 s overlap). About 5.9 s (v6.6).
+# VOICE: NEW v6.6b line (media/voice/v6/narrator66 take 3): warm, friendly, a soft smile, calm (not slow); no laugh tag.
+[NARRATOR, warm, normal] Ghar ke bechare ke saath share karo. Aapka kab fit hua? Comment karo, aur follow karo. (Share this with the poor thing at your home. When did yours fit? Comment, and follow.)
+# SEE: end card, hold so "Follow" can be read.
+# HOLD 1.0

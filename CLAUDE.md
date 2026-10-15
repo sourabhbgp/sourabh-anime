@@ -1,4 +1,4 @@
-# instagram-brand
+# sourabh-anime
 
 Sourabh's personal brand on Instagram: short vertical videos (reels, maybe carousels later) that
 grow an audience and influence around him. Content is run as **campaigns**: a campaign is one
@@ -18,6 +18,9 @@ brand) is not this brand.
 - **Decide it yourself.** Make routine calls, state the assumption, and use the advisor or an
   independent critic agent (given this repo's rules as the rubric) instead of asking him. Ask
   only for side effects: spending money, downloading big things, posting, logging in.
+- **Push back, never just agree.** His ideas and calls get the same honest critique as ours: say
+  what is weak, what is risky and what you would do instead, even when he sounds sure. Agreeing
+  by default is the failure he named (2026-10-12).
 - **Brief answers.** Answer what was asked, lead with it, no recap of the project.
 - **He approves three things:** the script (text), the complete audio, then the finished MP4.
   Never partial samples. The audio is final before any video work starts.
@@ -29,15 +32,16 @@ brand) is not this brand.
 
 - **Nothing posts itself.** The pipeline produces the MP4, cover and caption text. Posting is
   Sourabh's action.
-- **Everything shown is real:** every prompt and AI answer on screen comes from a real run, saved
-  in the reel's `media/runs/` and listed in its `facts.md`.
+- **Every AI feature shown is real:** it exists and works the way the reel shows it. The AI's lines
+  may be written for the story (Sourabh, 2026-10-06); a real run in `media/runs/` is the sanity check.
 - **Nothing private on screen:** no real person's name, number, address, money or health data.
 - **No third-party websites or apps filmed** without consent. Rebuild UI as our own animation.
 - **No em-dashes** anywhere: script, caption, on-screen text.
 - **Plain spoken Hindi** (and Hinglish stickers) a non-technical viewer follows.
 - Free and open-source tools only. Exceptions (Sourabh's call): the voices are ElevenLabs (Starter
   plan, voices ONLY, never sound effects or music), and the art and AI runs use ChatGPT in his
-  Chrome (his account).
+  Chrome (his account). Music may also be generated with Google Gemini (Lyria) in his Chrome (approved
+  2026-10-02, instrumental only; free CC BY tracks stay the default).
 
 ## Git: one branch per reel
 
@@ -45,12 +49,14 @@ brand) is not this brand.
   `reel/02-ac-16`). All work for that reel (script, voice, art, scenes, skill and doc
   improvements) is committed there.
 - One batched commit at the end of each session, on the reel's branch, pushed to `origin`
-  (private repo github.com/sourabhbgp/instagram-brand).
+  (private repo github.com/sourabhbgp/sourabh-anime).
 - When the reel is posted and the session's learnings are written into the skill and docs, merge
   the branch into `main` (fast-forward) and keep the branch name as the record of that reel.
 - Git is the archive: delete superseded files (old takes, drafts, rejected art) instead of
-  keeping copies around. Git keeps each reel's sources (script, run, grids and sheets, voice
-  take, sounds, music, scenes); derived images and renders stay local (see `.gitignore`).
+  keeping copies around. Git keeps code and text only (script, run notes, scenes, docs); heavy media (art, mouths, voice takes,
+  sounds, music, renders) stays local until a media storage is chosen (Sourabh, 2026-10-02: GitHub is for code).
+- Once a reel is live, free the disk: `.claude/skills/reel/scripts/clean_reel.sh projects/<reel> --yes`
+  (render frames and drafts go; final MP4s, art, voices and music stay).
 
 ## Where to look
 
@@ -59,6 +65,12 @@ brand) is not this brand.
 | `docs/STATE.md` | **Always, first.** What exists, open questions, what is next |
 | `docs/BRIEF.md` | The goal, the audience, how campaigns work |
 | `.claude/skills/reel/SKILL.md` | Making any reel: phases, gates, commands |
+| `.claude/skills/reel-idea/SKILL.md` | Picking or judging the next reel idea |
+| `.claude/skills/reel-script/SKILL.md` | Writing or critiquing any script (load it first) |
+| `.claude/skills/reel-direction/SKILL.md` | Planning shots, camera angles, moves and staging (the storyboard) |
+| `.claude/skills/reel-art/SKILL.md` | Any ChatGPT image or art-agent brief (load it first) |
+| `.claude/skills/insta-upload/SKILL.md` | Posting a reel or trial reel by API, token, API errors |
+| `.claude/skills/reel-analytics/SKILL.md` | Any reel numbers: how a reel did, drop-off, best reel, audience (live API) |
 | `docs/PIPELINE.md` | Changing the build scripts |
 | `campaigns/<name>/README.md` | Working on that campaign |
 | `brand/voice/README.md` | The cast: each character's fixed voice (ElevenLabs), `cast.json` |

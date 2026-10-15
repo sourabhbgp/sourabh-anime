@@ -1,0 +1,121 @@
+<template id="s2-logic-template">
+<div id="s2-logic-root" data-composition-id="s2-logic" data-width="1080" data-height="1920">
+<style>
+  @font-face { font-family: "Baloo 2"; font-weight: 800; font-style: normal; font-display: block; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  [id="s2-logic-root"] { position: absolute; inset: 0; overflow: hidden; background: #2a160c; }
+  #s2-logic-root .shot { position: absolute; inset: 0; overflow: hidden; }
+  #s2-logic-root .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  #s2-logic-root .cam img { position: absolute; display: block; }
+  #s2-logic-root .xl { position: absolute; left: 228px; top: 930px; width: 190px; height: 128px; font-family: "Baloo 2", sans-serif; font-weight: 800; }
+  #s2-logic-root .xl-badge { position: absolute; inset: 0; background: #FFFDF6; border: 7px solid #8E1B2B; border-radius: 30px;
+    box-shadow: 0 10px 0 rgba(60, 16, 8, 0.35); color: #8E1B2B; font-size: 104px; line-height: 118px; text-align: center; letter-spacing: -0.02em; }
+  #s2-logic-root .xl-tip { position: absolute; left: 118px; top: -30px; width: 0; height: 0; border-left: 22px solid transparent;
+    border-right: 22px solid transparent; border-bottom: 34px solid #8E1B2B; transform: rotate(28deg); }
+</style>
+
+<!-- S2 "Her logic", reel 12.988 to 24.862 (scene clock = reel minus 12.988). Plan: STORYBOARD-v2.md shots 1 to 4.
+     Panels laid at cover size in a 1080x1920 .cam; mouths in the same .cam at their box.json (panel px x 0.75).
+     shot 1 A.jpg = v2-A-hd (1440x2570, 0.75, top -3.75)  corner master, all four  MUMMY 03-bada-lag   0.000 to 3.985
+     shot 2 B.jpg = v2-B-hd (1440x2570, 0.75, top -3.75)  Beta single           BETA 04-phail         3.985 to 8.657
+     shot 3 E.jpg = v2-E-hd (1440x2581, 0.75, top -7.875) Mummy low power single MUMMY 05-phailo      8.657 to 11.312
+     shot 4 C.jpg = v2-C-hd (1440x2541, 0.7556, left -4.04) Beta single, reaction in the pause  11.312 to 11.874,
+       continues at frame 0 of s3-price with the same camera state (linear push, see C_S0 / C_S1). -->
+<div class="shot" id="s2-logic-a">
+  <div class="cam" id="s2-logic-cam-a">
+    <img src="assets/img/v2/A.jpg" style="left:0;top:-3.75px;width:1080px;height:1927.5px" alt="" />
+    <img id="s2-logic-am0" src="assets/img/v2/mouths/v2-A-mummy/mouth0.png" style="left:408.75px;top:506.25px;width:315px;height:315px;opacity:1" alt="" />
+    <img id="s2-logic-am1" src="assets/img/v2/mouths/v2-A-mummy/mouth1.png" style="left:408.75px;top:506.25px;width:315px;height:315px;opacity:0" alt="" />
+    <img id="s2-logic-am2" src="assets/img/v2/mouths/v2-A-mummy/mouth2.png" style="left:408.75px;top:506.25px;width:315px;height:315px;opacity:0" alt="" />
+    <img id="s2-logic-am3" src="assets/img/v2/mouths/v2-A-mummy/mouth3.png" style="left:408.75px;top:506.25px;width:315px;height:315px;opacity:0" alt="" />
+    <!-- the XL sticker sits on Beta's kurta (inside the cam so it rides the push with the cloth) -->
+    <div class="xl" id="s2-logic-xl"><div class="xl-tip"></div><div class="xl-badge">XL</div></div>
+  </div>
+</div>
+
+<div class="shot" id="s2-logic-b">
+  <div class="cam" id="s2-logic-cam-b">
+    <img src="assets/img/v2/B.jpg" style="left:0;top:-3.75px;width:1080px;height:1927.5px" alt="" />
+    <img id="s2-logic-bm0" src="assets/img/v2/mouths/v2-B-beta/mouth0.png" style="left:316.5px;top:446.25px;width:270px;height:270px;opacity:1" alt="" />
+    <img id="s2-logic-bm1" src="assets/img/v2/mouths/v2-B-beta/mouth1.png" style="left:316.5px;top:446.25px;width:270px;height:270px;opacity:0" alt="" />
+    <img id="s2-logic-bm2" src="assets/img/v2/mouths/v2-B-beta/mouth2.png" style="left:316.5px;top:446.25px;width:270px;height:270px;opacity:0" alt="" />
+    <img id="s2-logic-bm3" src="assets/img/v2/mouths/v2-B-beta/mouth3.png" style="left:316.5px;top:446.25px;width:270px;height:270px;opacity:0" alt="" />
+  </div>
+</div>
+
+<div class="shot" id="s2-logic-e">
+  <div class="cam" id="s2-logic-cam-e">
+    <img src="assets/img/v2/E.jpg" style="left:0;top:-7.875px;width:1080px;height:1935.75px" alt="" />
+    <img id="s2-logic-em0" src="assets/img/v2/mouths/v2-E-mummy/mouth0.png" style="left:435px;top:592.125px;width:270px;height:270px;opacity:1" alt="" />
+    <img id="s2-logic-em1" src="assets/img/v2/mouths/v2-E-mummy/mouth1.png" style="left:435px;top:592.125px;width:270px;height:270px;opacity:0" alt="" />
+    <img id="s2-logic-em2" src="assets/img/v2/mouths/v2-E-mummy/mouth2.png" style="left:435px;top:592.125px;width:270px;height:270px;opacity:0" alt="" />
+    <img id="s2-logic-em3" src="assets/img/v2/mouths/v2-E-mummy/mouth3.png" style="left:435px;top:592.125px;width:270px;height:270px;opacity:0" alt="" />
+  </div>
+</div>
+
+<div class="shot" id="s2-logic-c">
+  <div class="cam" id="s2-logic-cam-c">
+    <img src="assets/img/v2/C.jpg" style="left:-4.04px;top:0;width:1088.07px;height:1920px" alt="" />
+    <img id="s2-logic-cm0" src="assets/img/v2/mouths/v2-C-beta/mouth0.png" style="left:397.19px;top:430.7px;width:272.02px;height:272.02px;opacity:1" alt="" />
+  </div>
+</div>
+
+<script>
+(function () {
+  const q = (id) => document.querySelector('[id="s2-logic-' + id + '"]');
+  const tl = gsap.timeline({ paused: true });
+  const A = q("a"), B = q("b"), E = q("e"), C = q("c");
+  const camA = q("cam-a"), camB = q("cam-b"), camE = q("cam-e"), camC = q("cam-c"), xl = q("xl");
+
+  // 03-bada-lag 0 ("bada" 0.53); 04-phail 3.985 ("Bas" ~6.76); 05-phailo 8.657 (words to 11.09); pause to 11.874.
+  const CUT_B = 3.985, CUT_E = 8.657, CUT_C = 11.312, END = 11.874;
+  // C's push is one linear move shared with s3-price: 1.000 at reel 24.300 to 1.030 at reel 28.222 (s3 CUT_B, audio v6.7)
+  const C_S1 = 1.0 + 0.03 * (END - CUT_C) / (28.222 - 24.300);
+
+  gsap.set(A, { opacity: 1 }); gsap.set([B, E, C], { opacity: 0 });
+  gsap.set(xl, { opacity: 0, scale: 0.4, rotation: -8, transformOrigin: "50% 60%" });
+
+  // shot 1: the corner master, a slow drift toward the pair at the curtain (ends 1.04x)
+  tl.fromTo(camA, { transformOrigin: "420px 820px", scale: 1.0 }, { scale: 1.04, duration: CUT_B, ease: "sine.inOut" }, 0);
+  // XL sticker lands just before "bada", a gentle bob while it holds, out before the cut
+  tl.fromTo(xl, { opacity: 0, scale: 0.4, rotation: -14 }, { opacity: 1, scale: 1, rotation: -8, duration: 0.38, ease: "back.out(1.6)" }, 0.30);  /* framing-ok */
+  tl.to(xl, { y: -10, rotation: -5, duration: 1.4, ease: "sine.inOut" }, 0.70);
+  tl.to(xl, { y: 0, rotation: -8, duration: 1.3, ease: "sine.inOut" }, 2.10);
+  tl.to(xl, { opacity: 0, scale: 0.7, duration: 0.25, ease: "power2.in" }, CUT_B - 0.30);  /* framing-ok */
+
+  // shot 2: Beta's single, slow push toward him (ends 1.05x)
+  tl.set(A, { opacity: 0 }, CUT_B); tl.set(B, { opacity: 1 }, CUT_B);
+  tl.fromTo(camB, { transformOrigin: "450px 700px", scale: 1.0 }, { scale: 1.05, duration: CUT_E - CUT_B, ease: "sine.inOut" }, CUT_B);
+
+  // shot 3: Mummy from low, case closed (ends 1.05x)
+  tl.set(B, { opacity: 0 }, CUT_E); tl.set(E, { opacity: 1 }, CUT_E);
+  tl.fromTo(camE, { transformOrigin: "570px 760px", scale: 1.0 }, { scale: 1.05, duration: CUT_C - CUT_E, ease: "sine.out" }, CUT_E);
+
+  // shot 4: Beta's single from B's camera, his reaction in the pause; push carries over into s3-price
+  tl.set(E, { opacity: 0 }, CUT_C); tl.set(C, { opacity: 1 }, CUT_C);
+  gsap.set(camC, { transformOrigin: "540px 700px", scale: 1.0 });
+  tl.fromTo(camC, { transformOrigin: "540px 700px", scale: 1.0 }, { scale: C_S1, duration: END - CUT_C, ease: "none" }, CUT_C);
+
+  /* BEGIN lipflap */
+  function lipflap(tl, ids, states, t0) {
+    const el = ids.map((i) => document.querySelector('[id="' + i + '"]'));
+    el.forEach((e, k) => gsap.set(e, { opacity: k === 0 ? 1 : 0 }));
+    let prev = 0;
+    states.forEach((s, f) => {
+      if (s === prev) return;
+      el.forEach((e, k) => tl.set(e, { opacity: k === s ? 1 : 0 }, t0 + f / 30));
+      prev = s;
+    });
+    el.forEach((e, k) => tl.set(e, { opacity: k === 0 ? 1 : 0 }, t0 + states.length / 30));
+  }
+  /* END lipflap */
+  const ids = (p) => [0, 1, 2, 3].map((i) => "s2-logic-" + p + i);
+  lipflap(tl, ids("am"), [0, 0, 0, 0, 0, 2, 2, 3, 3, 1, 1, 2, 2, 3, 3, 1, 1, 3, 3, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 1, 1, 2, 2, 2, 2, 0, 0, 2, 2, 3, 3, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 1, 1, 2, 2, 3, 3, 3, 3, 2, 2, 1, 1, 0, 0, 3, 3, 2, 2, 0, 0, 0, 0, 0, 0, 3, 3, 1, 1, 2, 2, 3, 3, 1, 1, 2, 2, 2, 2, 1, 1, 1, 1, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0], 0);        // 03-bada-lag (Mummy on A)
+  lipflap(tl, ids("bm"), [0, 0, 0, 0, 0, 1, 1, 2, 2, 2, 2, 2, 2, 3, 3, 1, 1, 3, 3, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 2, 2, 3, 3, 2, 2, 2, 2, 1, 1, 3, 3, 2, 2, 2, 2, 2, 2, 1, 1, 3, 3, 2, 2, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 3, 3, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1, 2, 2, 2, 2, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0], CUT_B);    // 04-phail (Beta on B)
+  lipflap(tl, ids("em"), [0, 0, 0, 1, 1, 3, 3, 0, 0, 0, 0, 1, 1, 1, 1, 3, 3, 3, 3, 2, 2, 3, 3, 1, 1, 3, 3, 3, 3, 3, 3, 2, 2, 1, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 0, 0, 2, 2, 3, 3, 1, 1, 3, 3, 3, 3, 2, 2, 1, 1, 2, 2, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0], CUT_E);    // 05-phailo (Mummy on E)
+
+  window.__timelines = window.__timelines || {};
+  window.__timelines["s2-logic"] = tl;
+})();
+</script>
+</div>
+</template>

@@ -1,0 +1,50 @@
+{
+ "panel": "p2s7-door-notice-v4-hd.png",
+ "box": [
+  490,
+  630,
+  360
+ ],
+ "mouth": [
+  200.0,
+  212.0
+ ],
+ "fits": [
+  {
+   "mouth": 0,
+   "scale": 1.0,
+   "shift": [
+    -1,
+    0
+   ],
+   "err": 6.67
+  },
+  {
+   "mouth": 1,
+   "scale": 0.995,
+   "shift": [
+    0,
+    0
+   ],
+   "err": 6.75
+  },
+  {
+   "mouth": 2,
+   "scale": 0.995,
+   "shift": [
+    0,
+    0
+   ],
+   "err": 7.07
+  },
+  {
+   "mouth": 3,
+   "scale": 0.995,
+   "shift": [
+    0,
+    0
+   ],
+   "err": 6.54
+  }
+ ]
+}

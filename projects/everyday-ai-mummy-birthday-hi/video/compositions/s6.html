@@ -1,0 +1,174 @@
+<!doctype html>
+<html><head><meta charset="UTF-8" /></head><body>
+<template>
+<style>
+@font-face { font-family: "Baloo 2"; font-weight: 800; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); }
+@font-face { font-family: "Baloo 2"; font-weight: 600; src: url("assets/fonts/baloo2-latin-600.woff2") format("woff2"); }
+[id="s6-root"] { position: absolute; inset: 0; }
+.stage { position: absolute; inset: 0; overflow: hidden; background: #05060C; }
+.shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+.kb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+img.panel { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; }
+.ui { font-family: "Baloo 2", sans-serif; }
+/* our own lock screen at night: the class 2 photo is the wallpaper, a padlock, the time, NO notifications */
+.lock { position: absolute; left: 0; top: 0; overflow: hidden; background: linear-gradient(180deg, #D9B285 0%, #DDB488 100%); }
+.lock img.wp { position: absolute; display: block; }
+.lock .tint { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(30,20,40,.30) 0%, rgba(30,20,40,0) 22%); }
+.lock .lk { position: absolute; left: 50%; top: 66px; width: 36px; height: 48px; margin-left: -18px; }
+.lock .tm { position: absolute; left: 0; right: 0; top: 118px; text-align: center; font-weight: 600; font-size: 150px; line-height: 1; color: #FFFFFF; text-shadow: 0 4px 22px rgba(40,20,40,.45); }
+.off { position: absolute; left: 0; top: 0; width: 100%; height: 100%; background: linear-gradient(160deg, #15141B 0%, #0D0C12 55%, #121118 100%); }
+.off i { position: absolute; left: -200px; top: 0; width: 460px; height: 1900px; background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.05), rgba(255,255,255,0)); transform: rotate(18deg); }
+/* full-frame phone (the S4 geometry) */
+.fs-bg { position: absolute; left: -60px; top: -60px; width: 1200px; height: 2040px; object-fit: cover; filter: blur(24px) brightness(.55) saturate(.9); }
+.fs-ph { position: absolute; left: 92px; top: 150px; width: 896px; height: 1720px; border-radius: 86px; background: #16141B; box-shadow: 0 30px 80px rgba(0,0,0,.6), 0 0 160px rgba(255,200,140,.18); }
+.fs-scr { position: absolute; left: 20px; top: 20px; width: 856px; height: 1680px; border-radius: 68px; overflow: hidden; }
+.fs-notch { position: absolute; left: 50%; top: 22px; width: 150px; height: 34px; margin-left: -75px; border-radius: 17px; background: #16141B; }
+/* the lock screen warped onto the blank phone screen of s6a-thumb (oversized; the front layer keeps her thumb in front) */
+.scr { position: absolute; left: 0; top: 0; width: 800px; height: 1680px; transform-origin: 0 0;
+  transform: matrix3d(0.38633546,0.04389754,0,-0.0000150394,-0.07400590,0.38600467,0,-0.0000147366,0,0,1,0,484.152,274.627,0,1); }
+.vig { position: absolute; inset: 0; background: radial-gradient(ellipse 760px 1150px at 50% 52%, rgba(6,8,20,0) 58%, rgba(6,8,20,.42) 100%); }
+</style>
+<div id="s6-root" data-composition-id="s6" data-width="1080" data-height="1920">
+<div class="stage">
+
+<!-- 1. her room, the lamp on, she at the switch by the door; click: dark, then the moonlight -->
+<div class="shot" id="s6-sw"><div class="kb" id="s6-swkb">
+  <img class="panel" src="assets/img/v8/s6a-switch.png" alt="" />
+  <img class="panel" id="s6-swdark" src="assets/img/v8/s6a-switch.png" alt="" style="filter:brightness(.46) saturate(.6) contrast(1.04)" />
+  <div id="s6-swblue" style="position:absolute;inset:0;mix-blend-mode:multiply;background:linear-gradient(200deg, rgba(165,180,235,1) 0%, rgba(105,118,185,1) 100%)"></div>
+  <div id="s6-swlamp" style="position:absolute;inset:0;mix-blend-mode:multiply;background:radial-gradient(ellipse 120px 150px at 285px 690px, rgba(70,70,95,1) 0%, rgba(255,255,255,1) 100%)"></div>
+  <div id="s6-swmoon" style="position:absolute;inset:0;mix-blend-mode:screen;background:linear-gradient(242deg, rgba(92,118,196,.30) 0%, rgba(78,100,178,.16) 30%, rgba(64,84,160,.06) 58%, rgba(64,84,160,0) 82%), radial-gradient(ellipse 1300px 1700px at 1180px 430px, rgba(96,122,200,.16) 0%, rgba(96,122,200,0) 100%)"></div>
+</div></div>
+
+<!-- 1b. (LONG only) she lies in the dark, the phone face down by her hand -->
+<div class="shot" id="s6-d0" style="opacity:0"><div class="kb" id="s6-d0kb"><img class="panel" src="assets/img/v8/s6a-dark.png" alt="" /></div></div>
+
+<!-- 2. she wakes her phone: its light comes up on her face -->
+<div class="shot" id="s6-bed" style="opacity:0"><div class="kb" id="s6-bedkb">
+  <img class="panel" src="assets/img/v8/s6a-bed-sad.png" alt="" />
+  <img class="panel" id="s6-beddark" src="assets/img/v8/s6a-bed-sad.png" alt="" style="filter:brightness(.42) saturate(.7);-webkit-mask-image:radial-gradient(ellipse 330px 300px at 170px 1000px, #000 55%, rgba(0,0,0,0) 100%);mask-image:radial-gradient(ellipse 330px 300px at 170px 1000px, #000 55%, rgba(0,0,0,0) 100%)" />
+  <div id="s6-bglow" style="position:absolute;inset:0;mix-blend-mode:screen;background:radial-gradient(ellipse 400px 370px at 200px 960px, rgba(255,176,102,.26) 0%, rgba(255,160,90,.12) 40%, rgba(255,150,80,.04) 72%, rgba(255,150,80,0) 100%), radial-gradient(ellipse 230px 230px at 115px 1060px, rgba(255,190,125,.22) 0%, rgba(255,175,110,0) 100%)"></div>
+</div></div>
+
+<!-- 3. full frame: her lock screen, seen for the first time: little Sourabh, class 2, his crayon card -->
+<div class="shot" id="s6-fs" style="opacity:0"><img class="fs-bg" src="assets/img/v8/s6a-thumb.png" alt="" /><div class="kb" id="s6-fskb">
+  <div class="fs-ph"><div class="fs-scr ui"><div class="lock" style="width:856px;height:1680px">
+    <img class="wp" src="assets/img/v8/s6-photo.png" alt="" style="left:-110px;top:500px;width:1050px;height:1870px" />
+    <div class="tint"></div>
+    <svg class="lk" viewBox="0 0 40 52"><rect x="4" y="22" width="32" height="26" rx="6" fill="#fff"/><path d="M11 22 V15 A9 9 0 0 1 29 15 V22" stroke="#fff" stroke-width="5" fill="none"/></svg>
+    <div class="tm">10:45</div>
+  </div><div class="fs-notch"></div></div></div>
+  <!-- her hand in the screen light, mostly out of frame: fingertips just past the left edge, the thumb tip at the bottom right.
+       Painted to sit with the art: shading lit from the screen side, a soft dark-brown line like the panels', edges blurred a little. -->
+  <svg viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible">
+    <defs>
+      <linearGradient id="s6-fsk" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E2A374"/><stop offset=".45" stop-color="#C98656"/><stop offset="1" stop-color="#8E5532"/></linearGradient>
+      <radialGradient id="s6-fsk2" cx=".78" cy=".2" r=".9"><stop offset="0" stop-color="#E6A877"/><stop offset=".55" stop-color="#C07B4C"/><stop offset="1" stop-color="#7E4A2B"/></radialGradient>
+      <filter id="s6-fsoft" x="-20%" y="-20%" width="140%" height="140%">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="1.3" result="b"/>
+        <feDropShadow in="b" dx="-5" dy="6" stdDeviation="9" flood-color="#000" flood-opacity=".38"/>
+      </filter>
+    </defs>
+    <g filter="url(#s6-fsoft)" opacity=".94">
+      <g transform="translate(-64,0)" stroke="#3A2318" stroke-width="3.5" stroke-linejoin="round" stroke-opacity=".85">
+        <path d="M60 1250 C92 1236 118 1252 116 1282 L112 1330 C110 1356 84 1366 62 1356 Z" fill="url(#s6-fsk)"/>
+        <path d="M56 1400 C92 1384 120 1402 118 1434 L114 1484 C112 1510 84 1520 60 1510 Z" fill="url(#s6-fsk)"/>
+        <path d="M58 1554 C92 1540 118 1558 116 1588 L112 1632 C108 1656 82 1664 60 1654 Z" fill="url(#s6-fsk)"/>
+        <g stroke="#F2C49A" stroke-width="4" stroke-linecap="round" fill="none" stroke-opacity=".4">
+          <path d="M106 1268 C110 1290 108 1316 104 1334"/><path d="M108 1420 C112 1444 110 1468 106 1488"/><path d="M106 1574 C110 1596 108 1618 104 1636"/>
+        </g>
+      </g>
+      <g transform="translate(60,150)">
+        <path d="M380 1990 C420 1880 520 1810 640 1790 C720 1720 790 1640 860 1610 C900 1594 930 1612 922 1650 C910 1700 860 1770 820 1830 C860 1880 880 1940 880 1990 Z"
+          fill="url(#s6-fsk2)" stroke="#3A2318" stroke-width="3.5" stroke-linejoin="round" stroke-opacity=".85"/>
+        <path d="M842 1628 C870 1618 896 1622 904 1640" stroke="#F2C49A" stroke-width="5" fill="none" stroke-linecap="round" opacity=".55"/>
+        <path d="M700 1740 C730 1730 760 1734 780 1748" stroke="#7A4A2C" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/>
+      </g>
+    </g>
+  </svg>
+</div><div id="s6-fsoff" class="off" style="opacity:0;left:112px;top:170px;width:856px;height:1680px;border-radius:68px"></div></div>
+
+<!-- 4. her thumb on the screen, on his face; screen off -->
+<div class="shot" id="s6-th" style="opacity:0"><div class="kb" id="s6-thkb">
+  <img class="panel" src="assets/img/v8/s6a-thumb.png" alt="" />
+  <div class="scr ui"><div class="lock" style="width:800px;height:1680px">
+    <!-- ONE wallpaper layout shared with the full-frame shot (same left/top/size in screen units): her thumb rests on his cheek;
+         the photo reaches past the screen's right edge, so no mirrored fill is needed -->
+    <img class="wp" src="assets/img/v8/s6-photo.png" alt="" style="left:-110px;top:500px;width:1050px;height:1870px" />
+    <div class="tint"></div>
+    <svg class="lk" viewBox="0 0 40 52"><rect x="4" y="22" width="32" height="26" rx="6" fill="#fff"/><path d="M11 22 V15 A9 9 0 0 1 29 15 V22" stroke="#fff" stroke-width="5" fill="none"/></svg>
+    <div class="tm">10:45</div>
+  </div><div class="off" id="s6-thoff" style="opacity:0"><i></i></div></div>
+  <img class="panel" src="assets/img/v8/s6a-thumb-front.png" alt="" />
+  <div id="s6-thglow" style="position:absolute;inset:0;mix-blend-mode:soft-light;background:radial-gradient(ellipse 380px 520px at 760px 900px, rgba(255,190,120,.7) 0%, rgba(255,190,120,0) 100%)"></div>
+  <div id="s6-thdim" style="position:absolute;inset:0;background:rgba(4,6,16,.62);opacity:0"></div>
+</div></div>
+
+<!-- 5. dark: the phone face down, moonlight, a thin line of hall light under the door (no tear: Sourabh 2026-10-02) -->
+<div class="shot" id="s6-dk" style="opacity:0"><div class="kb" id="s6-dkkb">
+  <img class="panel" src="assets/img/v8/s6a-dark.png" alt="" />
+</div></div>
+
+<div class="vig"></div>
+</div></div>
+<script>
+window.__timelines = window.__timelines || {};
+(function () {
+  // All shot times live here. LONG = false: the 8.0 s window the reel has now (reel 82.06 to 90.06).
+  // LONG = true: the paced 14.0 s version asked for in the report (adds the dark opening on the bed, longer holds).
+  const LONG = true;
+  const T = LONG
+    ? { dur: 14.0, click: 0.9, d0: [2.4, 4.2], bed: 4.2, wake: 4.5, fs: 6.4, th: 9.6, dis: 0.5, off: 11.5, dk: 12.0 }
+    : { dur: 8.0, click: 0.6, d0: null, bed: 1.5, wake: 1.7, fs: 2.9, th: 5.0, dis: 0.4, off: 6.1, dk: 6.45 };
+  const SID = "s6", DUR = T.dur;
+  const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+  const tl = gsap.timeline({ paused: true });
+  const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+  const cut = (from, to, t) => { tl.set(P(from), { opacity: 0 }, t); tl.set(P(to), { opacity: 1 }, t); };
+
+  // Panel pushes start at 1.03, not 1.00: s6a-dark, s6a-bed, s6a-switch and s6a-thumb carry a 3 to 5 px white gutter
+  // line on one or two edges from the grid crop, which shows at scale 1.00.
+  // ---- shots: hard cuts, hard cut from the full-frame photo to the thumb shot ----
+  ["sw", "d0", "bed", "fs", "th", "dk"].forEach((n) => set0(P(n), { opacity: n === "sw" ? 1 : 0 }));
+  if (T.d0) { cut("sw", "d0", T.d0[0]); cut("d0", "bed", T.d0[1]); } else cut("sw", "bed", T.bed);
+  cut("bed", "fs", T.fs);
+  cut("fs", "th", T.th - T.dis / 2); // hard cut at the old dissolve midpoint (9.35)
+  cut("th", "dk", T.dk);
+
+  // ---- 1. switch: a slow push on her at the door; click, the lamp goes out, the moonlight comes up ----
+  const swEnd = T.d0 ? T.d0[0] : T.bed;
+  gsap.set(P("swkb"), { transformOrigin: "742px 700px" }); set0(P("swkb"), { scale: 1.03 });
+  tl.to(P("swkb"), { scale: 1.065, duration: swEnd, ease: "sine.inOut" }, 0);
+  ["swdark", "swblue", "swlamp"].forEach((n) => { set0(P(n), { opacity: 0 }); tl.to(P(n), { opacity: 1, duration: 0.08, ease: "none" }, T.click); });
+  set0(P("swmoon"), { opacity: 0 }); tl.to(P("swmoon"), { opacity: 1, duration: 0.8, ease: "sine.inOut" }, T.click + 0.2);
+
+  // ---- 1b. (LONG) in the dark, slow push on her ----
+  if (T.d0) { gsap.set(P("d0kb"), { transformOrigin: "200px 980px" }); set0(P("d0kb"), { scale: 1.03 });
+    tl.to(P("d0kb"), { scale: 1.06, duration: T.d0[1] - T.d0[0], ease: "sine.inOut" }, T.d0[0]); }
+
+  // ---- 2. bed: she wakes the phone, its warm light comes up on her face ----
+  gsap.set(P("bedkb"), { transformOrigin: "200px 980px" }); set0(P("bedkb"), { scale: 1.03 });
+  tl.to(P("bedkb"), { scale: 1.07, duration: T.fs - T.bed, ease: "sine.inOut" }, T.bed);
+  set0(P("beddark"), { opacity: 1 }); tl.to(P("beddark"), { opacity: 0, duration: 0.3, ease: "sine.out" }, T.wake);
+  set0(P("bglow"), { opacity: 0 }); tl.to(P("bglow"), { opacity: 1, duration: 0.5, ease: "sine.out" }, T.wake);
+
+  // ---- 3. the photo, full frame: a slow push toward his face ----
+  gsap.set(P("fskb"), { transformOrigin: "540px 640px" }); set0(P("fskb"), { scale: 1.0 });
+  tl.to(P("fskb"), { scale: 1.05, duration: T.th - T.fs, ease: "sine.inOut" }, T.fs);
+
+  // ---- 4. thumb on his face, a slow push; then the screen goes off and the hand loses its light ----
+  gsap.set(P("thkb"), { transformOrigin: "540px 740px" }); set0(P("thkb"), { scale: 1.03 });
+  tl.to(P("thkb"), { scale: 1.07, duration: T.dk - (T.th - T.dis), ease: "sine.inOut" }, T.th - T.dis);
+  set0(P("thoff"), { opacity: 0 }); tl.to(P("thoff"), { opacity: 1, duration: 0.12, ease: "none" }, T.off);
+  set0(P("thglow"), { opacity: 1 }); tl.to(P("thglow"), { opacity: 0, duration: 0.12, ease: "none" }, T.off);
+  set0(P("thdim"), { opacity: 0 }); tl.to(P("thdim"), { opacity: 1, duration: 0.25, ease: "sine.out" }, T.off);
+
+  // ---- 5. dark: slow push on her, no sound (no tear) ----
+  gsap.set(P("dkkb"), { transformOrigin: "200px 980px" }); set0(P("dkkb"), { scale: 1.03 });
+  tl.to(P("dkkb"), { scale: 1.08, duration: DUR - T.dk, ease: "sine.inOut" }, T.dk);
+
+  tl.set({}, {}, DUR);
+  window.__timelines[SID] = tl;
+})();
+</script>
+</template></body></html>

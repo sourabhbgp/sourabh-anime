@@ -1,0 +1,469 @@
+<!doctype html>
+<html><head><meta charset="UTF-8" /></head><body>
+<template>
+<style>
+@font-face { font-family: "Baloo 2"; font-weight: 800; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); }
+@font-face { font-family: "Baloo 2"; font-weight: 600; src: url("assets/fonts/baloo2-latin-600.woff2") format("woff2"); }
+[id="b-s2-root"] { position: absolute; inset: 0; }
+.stage { position: absolute; inset: 0; overflow: hidden; background: #2A1810; }
+.shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+.kb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.kb img.panel { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; }
+.mouth { position: absolute; display: block; }
+.shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,10,4,.22) 0%, rgba(20,10,4,0) 14%, rgba(20,10,4,0) 78%, rgba(20,10,4,.26) 100%); }
+.ui { font-family: "Baloo 2", sans-serif; color: #2B2340; }
+/* the phone screen: a 300x600 canvas warped onto the screen in the art */
+.scr { position: absolute; left: 0; top: 0; width: 300px; height: 600px; overflow: hidden; transform-origin: 0 0; background: #F3ECDD;
+  transform: matrix3d(0.95554148,-0.17129500,0,0.00006043,0.32540484,0.87005970,0,-0.00002817,0,0,1,0,256,872,0,1); }
+.scr svg { position: absolute; left: 0; top: 0; }
+.s-search { position: absolute; left: 16px; top: 44px; width: 268px; height: 50px; border-radius: 25px; background: #fff; box-shadow: 0 3px 8px rgba(0,0,0,.15); }
+.s-search i { position: absolute; left: 54px; top: 20px; width: 150px; height: 10px; border-radius: 5px; background: #D9D2E3; }
+.spark { position: absolute; border-radius: 50%; background: linear-gradient(135deg, #FF8A4C, #E8435A); }
+.spark svg { position: absolute; left: 18%; top: 18%; width: 64%; height: 64%; }
+.s-ask { position: absolute; left: 62px; top: 520px; width: 176px; height: 58px; border-radius: 29px; background: linear-gradient(135deg, #FF8A4C, #E8435A); box-shadow: 0 4px 10px rgba(232,67,90,.45);
+  color: #fff; font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 27px; line-height: 58px; padding-left: 58px; white-space: nowrap; }
+.s-ask svg { position: absolute; left: 16px; top: 14px; width: 30px; height: 30px; }
+.s-sheet { position: absolute; left: 0; top: 600px; width: 300px; height: 380px; border-radius: 26px 26px 0 0; background: #fff; box-shadow: 0 -4px 14px rgba(0,0,0,.18); }
+.s-line { position: absolute; left: 28px; height: 12px; border-radius: 6px; background: #CFC6DC; transform-origin: 0 50%; }
+.s-mic { position: absolute; left: 112px; top: 200px; width: 76px; height: 76px; border-radius: 50%; background: linear-gradient(135deg, #FF8A4C, #E8435A); }
+.s-mic svg { position: absolute; left: 20px; top: 16px; width: 36px; height: 44px; }
+.s-ring { position: absolute; left: 112px; top: 200px; width: 76px; height: 76px; border-radius: 50%; border: 5px solid #FF8A4C; opacity: 0; }
+/* the big card above the phone (our magnified screen) */
+.lens { position: absolute; left: 70px; width: 860px; border-radius: 40px; background: #FFFFFF; box-shadow: 0 22px 50px rgba(30,12,4,.45); overflow: hidden; }
+.lens .top { position: absolute; left: 0; top: 0; right: 0; height: 10px; background: linear-gradient(90deg, #FF8A4C, #E8435A); }
+.lh { position: absolute; left: 36px; top: 30px; height: 70px; display: flex; align-items: center; }
+.lh .spark { position: relative; width: 62px; height: 62px; margin-right: 18px; }
+.lh b { font-weight: 800; font-size: 46px; line-height: 1; padding-top: 8px; color: #2B2340; }
+.listen { position: absolute; right: 36px; top: 34px; height: 62px; width: 150px; border-radius: 31px; background: #FFF0EA; }
+.listen i { position: absolute; top: 15px; width: 12px; height: 32px; border-radius: 6px; background: #E8435A; transform-origin: 50% 50%; }
+.qtext { position: absolute; left: 40px; right: 40px; bottom: 34px; top: 118px; display: flex; flex-direction: column; justify-content: flex-end; overflow: hidden; }
+.qtext p { margin: 0; font-weight: 600; font-size: 52px; line-height: 1.16; color: #2B2340; }
+.w { opacity: 0; }
+.mapbox { position: absolute; left: 20px; top: 108px; width: 820px; height: 276px; border-radius: 26px; overflow: hidden; background: #F3ECDD; }
+.lbl { position: absolute; padding: 6px 18px 0; border-radius: 22px; background: #fff; box-shadow: 0 3px 8px rgba(0,0,0,.18); font-weight: 800; font-size: 40px; line-height: 50px; white-space: nowrap; color: #2B2340; }
+.chip { position: absolute; padding: 8px 26px 0; border-radius: 30px; background: #0E8C8C; color: #fff; font-weight: 800; font-size: 46px; line-height: 58px; white-space: nowrap; box-shadow: 0 4px 12px rgba(0,0,0,.25); }
+.rtxt { position: absolute; left: 40px; right: 40px; top: 404px; }
+.rtxt p { margin: 0; font-weight: 800; font-size: 54px; line-height: 1.14; color: #2B2340; }
+/* full-frame cut-in on her phone screen (our own map UI), her hand holding it */
+.fs-bg { position: absolute; left: -60px; top: -60px; width: 1200px; height: 2040px; object-fit: cover; filter: blur(22px) brightness(.78) saturate(1.1); }
+.fs-ph { position: absolute; left: 92px; top: 150px; width: 896px; height: 1720px; border-radius: 86px; background: #1F1B24; box-shadow: 0 30px 70px rgba(20,8,2,.55); }
+.fs-scr { position: absolute; left: 20px; top: 20px; right: 20px; bottom: 20px; border-radius: 68px; background: #FBF8F3; overflow: hidden; }
+.fs-hd { position: absolute; left: 44px; top: 70px; height: 74px; display: flex; align-items: center; }
+.fs-hd .spark { position: relative; width: 70px; height: 70px; margin-right: 20px; }
+.fs-hd b { font-weight: 800; font-size: 54px; line-height: 1; padding-top: 8px; color: #2B2340; }
+.fs-q { position: absolute; right: 40px; top: 168px; padding: 12px 28px 4px; border-radius: 30px 30px 8px 30px; background: #EFEAF4; color: #6B6380; font-weight: 600; font-size: 44px; line-height: 1.2; white-space: nowrap; }
+.fs-map { position: absolute; left: 30px; top: 262px; width: 796px; height: 640px; border-radius: 36px; overflow: hidden; background: #F3ECDD; }
+.fs-txt { position: absolute; left: 50px; right: 46px; top: 940px; }
+.fs-txt p { margin: 0 0 14px; font-weight: 800; font-size: 62px; line-height: 1.16; color: #2B2340; }
+.fs-say { position: absolute; left: 50%; top: 1210px; width: 340px; height: 96px; margin-left: -170px; border-radius: 48px; background: #FFF0EA; }
+.fs-say .spark { position: absolute; left: 16px; top: 14px; width: 68px; height: 68px; }
+.fs-say i { position: absolute; top: 26px; width: 16px; height: 44px; border-radius: 8px; background: #E8435A; transform-origin: 50% 50%; }
+.fs-notch { position: absolute; left: 50%; top: 22px; width: 150px; height: 34px; margin-left: -75px; border-radius: 17px; background: #1F1B24; }
+/* sticker: Latin Hinglish, Baloo 2 800, soft */
+.stk { position: absolute; left: 60px; top: 236px; width: 872px; height: 156px; display: flex; align-items: center; justify-content: center; white-space: nowrap; text-align: center; line-height: 1.02;
+  background: #FFFFFF; color: #2A1810; border: 6px solid #2A1810; border-radius: 30px; box-shadow: 8px 10px 0 #2A1810;
+  font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 58px; }
+.stk span { display: block; padding-top: 8px; }
+.stk em { font-style: normal; color: #E8435A; }
+.stk s { text-decoration: none; color: #9A8C80; padding: 0 14px; }
+</style>
+<div id="b-s2-root" data-composition-id="b-s2" data-width="1080" data-height="1920">
+<div class="stage">
+
+<!-- INSERT (B4): her hand, the phone, him blurred behind. Used twice: her question (0 to 1.70), the Gole Market reply (8.60 to 10.67) -->
+<div class="shot" id="b-s2-ins"><div class="kb" id="b-s2-inskb">
+  <img class="panel" src="assets/img/v8/s1b-phone.png" alt="" />
+  <div class="scr ui" id="b-s2-scr">
+    <svg width="300" height="600" viewBox="0 0 300 600">
+      <rect width="300" height="600" fill="#F3ECDD"/>
+      <rect x="182" y="150" width="110" height="120" rx="14" fill="#CFE3B5"/>
+      <rect x="10" y="330" width="90" height="110" rx="14" fill="#CFE3B5"/>
+      <circle cx="150" cy="300" r="48" fill="#E9DEC8" stroke="#fff" stroke-width="14"/>
+      <g stroke="#fff" stroke-width="16" stroke-linecap="round" fill="none">
+        <path d="M-10 520 L320 380"/><path d="M40 -10 L150 300 L260 610"/><path d="M-10 230 L320 120"/><path d="M150 300 L320 300"/><path d="M-10 300 L150 300"/>
+      </g>
+      <path id="b-s2-sroute" opacity="0" d="M70 505 L118 392 L150 300 L196 196 L232 112" fill="none" stroke="#0E8C8C" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="70" cy="505" r="12" fill="#0E8C8C" stroke="#fff" stroke-width="5"/>
+      <g id="b-s2-sflag"><path d="M232 112 L232 70" stroke="#2B2340" stroke-width="5"/><path d="M232 70 L262 80 L232 92 Z" fill="#F28C28"/></g>
+      <g id="b-s2-spin" opacity="0"><path d="M150 300 C136 280 128 270 128 258 A22 22 0 1 1 172 258 C172 270 164 280 150 300 Z" fill="#E2457A" stroke="#fff" stroke-width="4"/><circle cx="150" cy="257" r="8" fill="#fff"/></g>
+    </svg>
+    <div class="s-search"><div class="spark" style="left:10px;top:9px;width:32px;height:32px"><svg viewBox="0 0 24 24"><path d="M12 1 C13 8 16 11 23 12 C16 13 13 16 12 23 C11 16 8 13 1 12 C8 11 11 8 12 1 Z" fill="#fff"/></svg></div><i></i></div>
+    <div class="s-ask" id="b-s2-sask"><svg viewBox="0 0 24 24"><path d="M12 1 C13 8 16 11 23 12 C16 13 13 16 12 23 C11 16 8 13 1 12 C8 11 11 8 12 1 Z" fill="#fff"/></svg>Ask Maps</div>
+    <div class="s-sheet" id="b-s2-ssheet">
+      <div class="s-line" id="b-s2-sl1" style="top:40px;width:240px"></div>
+      <div class="s-line" id="b-s2-sl2" style="top:66px;width:210px"></div>
+      <div class="s-line" id="b-s2-sl3" style="top:92px;width:226px"></div>
+      <div class="s-line" id="b-s2-sl4" style="top:118px;width:150px"></div>
+      <div class="s-ring" id="b-s2-sr1"></div><div class="s-ring" id="b-s2-sr2"></div>
+      <div class="s-mic" id="b-s2-smic"><svg viewBox="0 0 36 44"><rect x="10" y="2" width="16" height="26" rx="8" fill="#fff"/><path d="M4 20 C4 30 10 35 18 35 C26 35 32 30 32 20" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M18 35 L18 42" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg></div>
+    </div>
+  </div>
+  <img class="panel" src="assets/img/v8/s2-phone-front.png" alt="" />
+  <svg id="b-s2-finger" viewBox="0 0 120 1000" style="position:absolute;left:0;top:0;width:120px;height:1000px;overflow:visible">
+    <defs><linearGradient id="b-s2-fgr" x1="0" x2="1"><stop offset="0" stop-color="#F6B57A"/><stop offset=".55" stop-color="#EE9C5C"/><stop offset="1" stop-color="#D9834A"/></linearGradient></defs>
+    <path d="M60 6 C86 6 100 26 100 54 L104 170 C112 200 118 260 118 1000 L4 1000 C4 300 14 210 20 170 L22 54 C22 26 34 6 60 6 Z" fill="url(#b-s2-fgr)" stroke="#2A1810" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M42 20 C46 12 74 12 78 20 L79 48 C72 56 48 56 41 48 Z" fill="#FBD7B8" stroke="#B9774A" stroke-width="3"/>
+    <path d="M36 120 C50 128 72 128 86 120" stroke="#B9774A" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M44 132 C56 136 66 136 78 132" stroke="#B9774A" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M30 250 C50 258 76 258 98 250" stroke="#B9774A" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  </svg>
+  <div id="b-s2-tap" style="position:absolute;left:0;top:0;width:70px;height:70px;margin:-35px 0 0 -35px;border-radius:50%;border:5px solid #fff;opacity:0"></div>
+</div>
+  <!-- big card 1: her question (only "Birla Mandir jaana hai." is seen here) -->
+  <div class="lens ui" id="b-s2-lq" style="top:576px;height:220px">
+    <div class="top"></div>
+    <div class="lh"><div class="spark"><svg viewBox="0 0 24 24"><path d="M12 1 C13 8 16 11 23 12 C16 13 13 16 12 23 C11 16 8 13 1 12 C8 11 11 8 12 1 Z" fill="#fff"/></svg></div><b>Ask Maps</b></div>
+    <div class="listen" id="b-s2-listen"><i id="b-s2-b1" style="left:30px"></i><i id="b-s2-b2" style="left:56px"></i><i id="b-s2-b3" style="left:82px"></i><i id="b-s2-b4" style="left:108px"></i></div>
+    <div class="qtext"><p><span class="w" id="b-s2-q0">Birla</span> <span class="w" id="b-s2-q1">Mandir</span> <span class="w" id="b-s2-q2">jaana</span> <span class="w" id="b-s2-q3">hai.</span></p></div>
+  </div>
+  <!-- big card 2: the reply, Gole Market on the way (map with the sweet-shop pin, the words typed on the voice) -->
+  <div class="lens ui" id="b-s2-lr" style="left:80px;width:840px;top:300px;height:556px;opacity:0">
+    <div class="top"></div>
+    <div class="lh" style="top:26px;height:64px"><div class="spark" style="width:54px;height:54px"><svg viewBox="0 0 24 24"><path d="M12 1 C13 8 16 11 23 12 C16 13 13 16 12 23 C11 16 8 13 1 12 C8 11 11 8 12 1 Z" fill="#fff"/></svg></div><b style="font-size:42px">Ask Maps</b></div>
+    <div class="mapbox" style="width:800px">
+      <svg width="820" height="276" viewBox="0 0 820 276" style="position:absolute;left:0;top:0">
+        <rect width="820" height="276" fill="#F3ECDD"/>
+        <rect x="560" y="150" width="220" height="110" rx="20" fill="#CFE3B5"/><rect x="30" y="20" width="180" height="84" rx="20" fill="#CFE3B5"/><rect x="600" y="16" width="160" height="70" rx="18" fill="#E4DCCB"/>
+        <circle cx="380" cy="150" r="46" fill="#E9DEC8" stroke="#fff" stroke-width="18"/>
+        <g stroke="#fff" stroke-width="22" stroke-linecap="round" fill="none">
+          <path d="M-20 250 L840 200"/><path d="M260 -20 L380 150 L480 300"/><path d="M-20 120 L840 60"/><path d="M380 150 L840 150"/><path d="M-20 150 L380 150"/>
+        </g>
+        <path id="b-s2-rroute" d="M60 240 L200 200 L380 150 L560 96 L720 52" fill="none" stroke="#0E8C8C" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="60" cy="240" r="17" fill="#0E8C8C" stroke="#fff" stroke-width="6"/>
+        <g><path d="M720 52 L720 4" stroke="#2B2340" stroke-width="6"/><path d="M720 4 L760 18 L720 32 Z" fill="#F28C28"/><circle cx="720" cy="52" r="9" fill="#2B2340"/></g>
+        <g id="b-s2-rpin"><path d="M380 150 C360 122 348 108 348 90 A32 32 0 1 1 412 90 C412 108 400 122 380 150 Z" fill="#E2457A" stroke="#fff" stroke-width="5"/>
+          <circle cx="380" cy="90" r="20" fill="#fff"/><circle cx="372" cy="95" r="7" fill="#F2A23A" stroke="#C9741C" stroke-width="2"/><circle cx="388" cy="95" r="7" fill="#F2A23A" stroke="#C9741C" stroke-width="2"/><circle cx="380" cy="83" r="7" fill="#F6B04A" stroke="#C9741C" stroke-width="2"/></g>
+      </svg>
+      <div class="lbl" id="b-s2-rG" style="left:430px;top:168px">Gole Market</div>
+    </div>
+    <div class="rtxt"><p><span class="w" id="b-s2-r0">Aapke</span> <span class="w" id="b-s2-r1">raaste</span> <span class="w" id="b-s2-r2">mein</span> <span class="w" id="b-s2-r3" style="color:#E2457A">Gole</span> <span class="w" id="b-s2-r4" style="color:#E2457A">Market</span> <span class="w" id="b-s2-r5">padega,</span></p></div>
+  </div>
+</div>
+
+<!-- over her shoulder (F1): her phone in hand, him on the sofa beyond, not looking -->
+<div class="shot" id="b-s2-ots" style="opacity:0"><div class="kb" id="b-s2-otskb">
+  <img class="panel" src="assets/img/v8/s2f-ots.png" alt="" />
+  <div class="scr ui" style="border-radius:26px;transform:matrix3d(0.48681673,-0.06265707,0,-0.00012531,-0.19001382,0.56727652,0,-0.00001189,0,0,1,0,672,1140,0,1)">
+    <svg width="300" height="600" viewBox="0 0 300 600">
+      <rect width="300" height="600" fill="#F3ECDD"/>
+      <rect x="182" y="150" width="110" height="120" rx="14" fill="#CFE3B5"/>
+      <g stroke="#fff" stroke-width="16" stroke-linecap="round" fill="none"><path d="M-10 230 L320 120"/><path d="M40 -10 L150 300"/></g>
+    </svg>
+    <div class="s-search"><div class="spark" style="left:10px;top:9px;width:32px;height:32px"><svg viewBox="0 0 24 24"><path d="M12 1 C13 8 16 11 23 12 C16 13 13 16 12 23 C11 16 8 13 1 12 C8 11 11 8 12 1 Z" fill="#fff"/></svg></div><i></i></div>
+    <div class="s-sheet" style="top:220px">
+      <div class="s-line" style="top:40px;width:240px"></div>
+      <div class="s-line" id="b-s2-osl2" style="top:66px;width:210px"></div>
+      <div class="s-line" id="b-s2-osl3" style="top:92px;width:226px"></div>
+      <div class="s-ring" id="b-s2-or1"></div><div class="s-ring" id="b-s2-or2"></div>
+      <div class="s-mic"><svg viewBox="0 0 36 44"><rect x="10" y="2" width="16" height="26" rx="8" fill="#fff"/><path d="M4 20 C4 30 10 35 18 35 C26 35 32 30 32 20" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M18 35 L18 42" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg></div>
+    </div>
+  </div>
+</div>
+  <div class="lens ui" id="b-s2-oq" style="top:430px;height:290px">
+    <div class="top"></div>
+    <div class="lh"><div class="spark"><svg viewBox="0 0 24 24"><path d="M12 1 C13 8 16 11 23 12 C16 13 13 16 12 23 C11 16 8 13 1 12 C8 11 11 8 12 1 Z" fill="#fff"/></svg></div><b>Ask Maps</b></div>
+    <div class="listen"><i id="b-s2-ob1" style="left:30px"></i><i id="b-s2-ob2" style="left:56px"></i><i id="b-s2-ob3" style="left:82px"></i><i id="b-s2-ob4" style="left:108px"></i></div>
+    <div class="qtext"><p><span class="w" id="b-s2-oq0">Raaste</span> <span class="w" id="b-s2-oq1">mein</span> <span class="w" id="b-s2-oq2">mithai</span> <span class="w" id="b-s2-oq3">ki</span> <span class="w" id="b-s2-oq4">dukaan</span> <span class="w" id="b-s2-oq5">batao,</span></p></div>
+  </div>
+</div>
+
+<!-- full-frame cut-in on her phone screen: route, "21 min paidal", the first reply sentence -->
+<div class="shot" id="b-s2-fs" style="opacity:0"><img class="fs-bg" src="assets/img/v8/s1b-phone.png" alt="" /><div class="kb" id="b-s2-fskb">
+  <div class="fs-ph"><div class="fs-scr ui">
+    <div class="fs-notch"></div>
+    <div class="fs-hd"><div class="spark"><svg viewBox="0 0 24 24"><path d="M12 1 C13 8 16 11 23 12 C16 13 13 16 12 23 C11 16 8 13 1 12 C8 11 11 8 12 1 Z" fill="#fff"/></svg></div><b>Ask Maps</b></div>
+    <div class="fs-q">...aur paidal kaise jaaun?</div>
+    <div class="fs-map">
+      <svg width="796" height="640" viewBox="0 0 796 640" style="position:absolute;left:0;top:0">
+        <rect width="796" height="640" fill="#F3ECDD"/>
+        <rect x="500" y="380" width="250" height="200" rx="24" fill="#CFE3B5"/>
+        <rect x="40" y="40" width="210" height="150" rx="24" fill="#CFE3B5"/>
+        <rect x="560" y="60" width="180" height="110" rx="20" fill="#E4DCCB"/>
+        <circle cx="330" cy="330" r="70" fill="#E9DEC8" stroke="#fff" stroke-width="22"/>
+        <g stroke="#fff" stroke-width="26" stroke-linecap="round" fill="none">
+          <path d="M-20 560 L820 470"/><path d="M180 -20 L330 330 L470 680"/><path d="M-20 250 L820 160"/><path d="M330 330 L820 330"/><path d="M-20 330 L330 330"/><path d="M620 -20 L700 680"/>
+        </g>
+        <path id="b-s2-froute" d="M90 540 L200 450 L330 330 L520 220 L690 130" fill="none" stroke="#0E8C8C" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="90" cy="540" r="22" fill="#0E8C8C" stroke="#fff" stroke-width="8"/>
+        <g id="b-s2-fflag"><path d="M690 130 L690 60" stroke="#2B2340" stroke-width="8"/><path d="M690 60 L742 78 L690 96 Z" fill="#F28C28"/><circle cx="690" cy="130" r="12" fill="#2B2340"/></g>
+      </svg>
+      <div class="lbl" id="b-s2-fB" style="left:420px;top:40px;font-size:42px">Birla Mandir</div>
+      <div class="chip" id="b-s2-fchip" style="left:300px;top:540px;font-size:48px;line-height:60px">21 min paidal</div>
+    </div>
+    <div class="fs-txt">
+      <p><span class="w" id="b-s2-fa0">Paidal</span> <span class="w" id="b-s2-fa1">lagbhag</span> <span class="w" id="b-s2-fa2">21</span> <span class="w" id="b-s2-fa3">minute</span> <span class="w" id="b-s2-fa4">lagenge.</span></p>
+    </div>
+    <div class="fs-say"><div class="spark"><svg viewBox="0 0 24 24"><path d="M12 1 C13 8 16 11 23 12 C16 13 13 16 12 23 C11 16 8 13 1 12 C8 11 11 8 12 1 Z" fill="#fff"/></svg></div><i id="b-s2-fv1" style="left:118px"></i><i id="b-s2-fv2" style="left:156px"></i><i id="b-s2-fv3" style="left:194px"></i><i id="b-s2-fv4" style="left:232px"></i><i id="b-s2-fv5" style="left:270px"></i></div>
+  </div></div>
+  <!-- her hand: fingertips on the left edge, thumb and palm at the bottom, gold bangles, a sliver of saree -->
+  <svg viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible">
+    <defs><linearGradient id="b-s2-fsk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6B57A"/><stop offset=".6" stop-color="#EE9C5C"/><stop offset="1" stop-color="#D9834A"/></linearGradient>
+      <linearGradient id="b-s2-fgold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE08A"/><stop offset=".5" stop-color="#E9B23C"/><stop offset="1" stop-color="#B47A1C"/></linearGradient></defs>
+    <path d="M-20 1980 L-20 1700 C80 1640 160 1700 260 1800 L330 1980 Z" fill="#D81B6A" stroke="#2A1810" stroke-width="6"/>
+    <path d="M-20 1760 C70 1710 150 1750 230 1830" stroke="#E9B23C" stroke-width="26" fill="none"/>
+    <g stroke="#2A1810" stroke-width="6" stroke-linejoin="round">
+      <path d="M60 1250 C92 1236 118 1252 116 1282 L112 1330 C110 1356 84 1366 62 1356 Z" fill="url(#b-s2-fsk)"/>
+      <path d="M56 1400 C92 1384 120 1402 118 1434 L114 1484 C112 1510 84 1520 60 1510 Z" fill="url(#b-s2-fsk)"/>
+      <path d="M58 1554 C92 1540 118 1558 116 1588 L112 1632 C108 1656 82 1664 60 1654 Z" fill="url(#b-s2-fsk)"/>
+      <path d="M380 1990 C420 1880 520 1810 640 1790 C720 1720 790 1640 860 1610 C900 1594 930 1612 922 1650 C910 1700 860 1770 820 1830 C860 1880 880 1940 880 1990 Z" fill="url(#b-s2-fsk)"/>
+    </g>
+    <path d="M700 1740 C730 1730 760 1734 780 1748" stroke="#B9774A" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M868 1622 C890 1614 908 1622 910 1640" stroke="#FBD7B8" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <g stroke="#7A4E12" stroke-width="4">
+      <path d="M560 1890 C600 1810 700 1790 800 1822 L806 1858 C716 1830 626 1846 590 1906 Z" fill="url(#b-s2-fgold)"/>
+      <path d="M584 1934 C624 1856 726 1840 816 1872 L818 1906 C740 1882 652 1896 612 1950 Z" fill="url(#b-s2-fgold)"/>
+    </g>
+  </svg>
+</div></div>
+
+<!-- C1: Mummy medium-wide talking to the phone, him small on the sofa behind (lip flap) -->
+<div class="shot" id="b-s2-talk" style="opacity:0"><div class="kb" id="b-s2-talkkb"><img class="panel" src="assets/img/v8/s2c-talk.png" alt="" />
+  <img class="mouth" id="b-s2-tkm0" src="assets/img/mouths/s2c-talk/mouth0.png" style="left:270px;top:498.4px;width:270px;height:270px;opacity:1" alt="" /><img class="mouth" id="b-s2-tkm1" src="assets/img/mouths/s2c-talk/mouth1.png" style="left:270px;top:498.4px;width:270px;height:270px;opacity:0" alt="" /><img class="mouth" id="b-s2-tkm2" src="assets/img/mouths/s2c-talk/mouth2.png" style="left:270px;top:498.4px;width:270px;height:270px;opacity:0" alt="" /><img class="mouth" id="b-s2-tkm3" src="assets/img/mouths/s2c-talk/mouth3.png" style="left:270px;top:498.4px;width:270px;height:270px;opacity:0" alt="" /></div></div>
+
+<!-- C3 glance at her son, then the falter (F2), he never looks up -->
+<div class="shot" id="b-s2-glance" style="opacity:0"><div class="kb" id="b-s2-glancekb"><img class="panel" src="assets/img/v8/s2c-glance-nocord.png" alt="" />
+  <div id="b-s2-pglow" style="position:absolute;left:345px;top:810px;width:160px;height:160px;border-radius:50%;background:radial-gradient(circle at 50% 50%, rgba(200,230,255,.9) 0%, rgba(170,210,255,.45) 32%, rgba(150,190,255,0) 70%);mix-blend-mode:screen;opacity:0"></div>
+  <svg id="b-s2-glint" viewBox="0 0 40 40" style="position:absolute;left:404px;top:868px;width:40px;height:40px;overflow:visible;opacity:0"><path d="M20 2 C21 15 25 19 38 20 C25 21 21 25 20 38 C19 25 15 21 2 20 C15 19 19 15 20 2 Z" fill="#FFFFFF"/></svg>
+  <svg viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible;pointer-events:none"><defs><radialGradient id="b-s2-gg" cx="0.38" cy="0.32" r="0.75"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.6" stop-color="#EEEEEE"/><stop offset="1" stop-color="#B9B9B9"/></radialGradient></defs><g transform="translate(275 935) rotate(-30) scale(0.7)"><rect x="-3.8" y="2" width="7.6" height="30" rx="3.8" fill="url(#b-s2-gg)" stroke="#2B1A12" stroke-width="1.4" vector-effect="non-scaling-stroke"/><ellipse cx="0" cy="0" rx="10" ry="9" fill="url(#b-s2-gg)" stroke="#2B1A12" stroke-width="1.4" vector-effect="non-scaling-stroke"/><ellipse cx="-3" cy="-3" rx="3.2" ry="2.2" fill="#FFFFFF" opacity="0.9"/></g></svg>
+  <div id="b-s2-flt" style="position:absolute;left:0;top:0;width:1080px;height:1920px;opacity:0"><img class="panel" src="assets/img/v8/s2f-falter.png" alt="" />
+    <div id="b-s2-fglow" style="position:absolute;left:280px;top:815px;width:160px;height:160px;border-radius:50%;background:radial-gradient(circle at 50% 50%, rgba(200,230,255,.9) 0%, rgba(170,210,255,.45) 32%, rgba(150,190,255,0) 70%);mix-blend-mode:screen;opacity:0.35"></div>
+    <svg id="b-s2-fglint" viewBox="0 0 40 40" style="position:absolute;left:340px;top:870px;width:40px;height:40px;overflow:visible;opacity:0"><path d="M20 2 C21 15 25 19 38 20 C25 21 21 25 20 38 C19 25 15 21 2 20 C15 19 19 15 20 2 Z" fill="#FFFFFF"/></svg>
+  </div>
+</div><div id="b-s2-cool" style="position:absolute;inset:0;background:rgba(40,48,80,.10);opacity:0"></div>
+  </div>
+
+<!-- C4: she walks out of the metro exit, a small floating route card -->
+<div class="shot" id="b-s2-metro" style="opacity:0"><div class="kb" id="b-s2-metrokb"><img class="panel" src="assets/img/v8/s2c-metro.png" alt="" />
+</div>
+  <div class="lens ui" id="b-s2-mcard" style="left:50px;top:250px;width:380px;height:350px;border-radius:30px">
+    <div class="top" style="height:8px"></div>
+    <div class="lh" style="left:22px;top:18px;height:52px"><div class="spark" style="width:44px;height:44px;margin-right:12px"><svg viewBox="0 0 24 24"><path d="M12 1 C13 8 16 11 23 12 C16 13 13 16 12 23 C11 16 8 13 1 12 C8 11 11 8 12 1 Z" fill="#fff"/></svg></div><b style="font-size:34px">Ask Maps</b></div>
+    <div style="position:absolute;left:16px;top:80px;width:348px;height:168px;border-radius:20px;overflow:hidden;background:#F3ECDD">
+      <svg width="348" height="168" viewBox="0 0 348 168" style="position:absolute;left:0;top:0">
+        <rect width="348" height="168" fill="#F3ECDD"/>
+        <rect x="230" y="96" width="96" height="60" rx="12" fill="#CFE3B5"/><rect x="18" y="12" width="80" height="46" rx="12" fill="#CFE3B5"/>
+        <g stroke="#fff" stroke-width="12" stroke-linecap="round" fill="none"><path d="M-10 146 L360 110"/><path d="M80 -10 L150 86 L210 180"/><path d="M-10 74 L360 26"/><path d="M150 86 L360 86"/></g>
+        <path id="b-s2-mroute" d="M30 140 L90 116 L150 86 L230 60 L310 38" fill="none" stroke="#0E8C8C" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="30" cy="140" r="10" fill="#0E8C8C" stroke="#fff" stroke-width="4"/>
+        <g><path d="M310 38 L310 8" stroke="#2B2340" stroke-width="4"/><path d="M310 8 L334 16 L310 24 Z" fill="#F28C28"/></g>
+        <g id="b-s2-mpin"><path d="M150 86 C138 68 130 60 130 50 A20 20 0 1 1 170 50 C170 60 162 68 150 86 Z" fill="#E2457A" stroke="#fff" stroke-width="4"/><rect x="141" y="42" width="18" height="13" rx="3" fill="#fff"/></g>
+      </svg>
+    </div>
+    <div class="chip" id="b-s2-mchip" style="left:44px;top:266px;font-size:46px;line-height:58px">21 min paidal</div>
+  </div>
+</div>
+
+  <!-- big card 3 (cut to a new angle, over her shoulder): Gole Market close, the sweet shops; "jahan mithai ki dukaanein" typed on the voice -->
+  <div class="lens ui" id="b-s2-lr2" style="left:80px;width:840px;top:240px;height:546px;opacity:0">
+    <div class="top"></div>
+    <div class="lh" style="top:26px;height:64px"><div class="spark" style="width:54px;height:54px"><svg viewBox="0 0 24 24"><path d="M12 1 C13 8 16 11 23 12 C16 13 13 16 12 23 C11 16 8 13 1 12 C8 11 11 8 12 1 Z" fill="#fff"/></svg></div><b style="font-size:42px">Ask Maps</b></div>
+    <div class="mapbox" style="width:800px">
+      <svg width="800" height="276" viewBox="0 0 800 276" style="position:absolute;left:0;top:0">
+        <rect width="800" height="276" fill="#F3ECDD"/>
+        <rect x="20" y="20" width="200" height="90" rx="20" fill="#CFE3B5"/><rect x="590" y="180" width="190" height="80" rx="20" fill="#CFE3B5"/>
+        <circle cx="400" cy="150" r="92" fill="#E9DEC8" stroke="#fff" stroke-width="30"/>
+        <g stroke="#fff" stroke-width="34" stroke-linecap="round" fill="none"><path d="M-20 150 L308 150"/><path d="M492 150 L820 150"/><path d="M400 -20 L400 58"/><path d="M400 242 L400 300"/><path d="M200 300 L335 215"/><path d="M465 85 L640 -20"/></g>
+        <path id="b-s2-r2route" d="M-10 300 L200 300 L335 215 A92 92 0 0 1 465 85 L640 -20" fill="none" stroke="#0E8C8C" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+        <g id="b-s2-sh1"><g transform="translate(400 176) scale(1.62)"><path d="M0 0 C-22 -30 -34 -44 -34 -62 A34 34 0 1 1 34 -62 C34 -44 22 -30 0 0 Z" fill="#E2457A" stroke="#fff" stroke-width="5"/><rect x="-22" y="-78" width="44" height="30" rx="5" fill="#fff"/><path d="M-22 -68 L22 -68" stroke="#E2457A" stroke-width="3"/><circle cx="-10" cy="-78" r="8" fill="#F2A23A" stroke="#C9741C" stroke-width="2"/><circle cx="10" cy="-78" r="8" fill="#F2A23A" stroke="#C9741C" stroke-width="2"/><circle cx="0" cy="-90" r="8" fill="#F6B04A" stroke="#C9741C" stroke-width="2"/></g></g>
+        <g id="b-s2-sh2"><g transform="translate(250 120) scale(0.8)"><path d="M0 0 C-22 -30 -34 -44 -34 -62 A34 34 0 1 1 34 -62 C34 -44 22 -30 0 0 Z" fill="#E2457A" stroke="#fff" stroke-width="5"/><rect x="-22" y="-78" width="44" height="30" rx="5" fill="#fff"/><path d="M-22 -68 L22 -68" stroke="#E2457A" stroke-width="3"/><circle cx="-10" cy="-78" r="8" fill="#F2A23A" stroke="#C9741C" stroke-width="2"/><circle cx="10" cy="-78" r="8" fill="#F2A23A" stroke="#C9741C" stroke-width="2"/><circle cx="0" cy="-90" r="8" fill="#F6B04A" stroke="#C9741C" stroke-width="2"/></g></g>
+        <g id="b-s2-sh3"><g transform="translate(560 250) scale(0.8)"><path d="M0 0 C-22 -30 -34 -44 -34 -62 A34 34 0 1 1 34 -62 C34 -44 22 -30 0 0 Z" fill="#E2457A" stroke="#fff" stroke-width="5"/><rect x="-22" y="-78" width="44" height="30" rx="5" fill="#fff"/><path d="M-22 -68 L22 -68" stroke="#E2457A" stroke-width="3"/><circle cx="-10" cy="-78" r="8" fill="#F2A23A" stroke="#C9741C" stroke-width="2"/><circle cx="10" cy="-78" r="8" fill="#F2A23A" stroke="#C9741C" stroke-width="2"/><circle cx="0" cy="-90" r="8" fill="#F6B04A" stroke="#C9741C" stroke-width="2"/></g></g>
+      </svg>
+      <div class="lbl" id="b-s2-r2G" style="left:470px;top:24px">Gole Market</div>
+      <div class="chip" id="b-s2-r2chip" style="left:20px;top:192px;padding:8px 30px 0;background:#E2457A;font-size:55px;line-height:68px">Mithai ki dukaanein</div>
+    </div>
+    <div class="rtxt" style="top:400px"><p><span class="w" id="b-s2-j0">jahan</span> <span class="w" id="b-s2-j1" style="color:#E2457A">mithai</span> <span class="w" id="b-s2-j2" style="color:#E2457A">ki</span> <span class="w" id="b-s2-j3" style="color:#E2457A">dukaanein</span> <span class="w" id="b-s2-j4">hain.</span></p></div>
+  </div>
+
+<div class="stk" id="b-s2-stk" style="opacity:0"><span>Maps kholo<s>&gt;</s><em>Ask Maps</em><s>&gt;</s><br />bolke poocho</span></div>
+<div class="shade"></div>
+</div></div>
+<script>
+window.__timelines = window.__timelines || {};
+(function () {
+  // Version B S2 (14.24 s, B reel 24.73 to 38.97). No birthday wish. Voice windows (scene time, silencedetect + envelope on
+  // video-v9b/s2/voice.wav): Mummy 0.00 to 1.27 "Birla Mandir jaana hai.", 1.78 to 3.92 "Raaste mein mithai ki dukaan batao,",
+  // 4.44 to 5.81 "aur paidal kaise jaaun?"; Ask Maps 6.21 to 8.37 "Paidal lagbhag ikkees minute lagenge.", 8.80 to 10.90
+  // "Aapke raaste mein Gole Market padega,", 11.19 to 12.74 "jahan mithai ki dukaanein hain."; hold 12.74 to 14.24.
+  const SID = "b-s2", DUR = 14.24;
+  const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+  const tl = gsap.timeline({ paused: true });
+  const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+  function lipflap(tl, ids, states, t0) {
+    const el = ids.map((i) => document.querySelector('[id="' + i + '"]'));
+    let prev = -1;
+    states.forEach((s, f) => { if (s === prev) return; el.forEach((e, k) => tl.set(e, { opacity: k === s ? 1 : 0 }, t0 + f / 30)); prev = s; });
+    el.forEach((e, k) => tl.set(e, { opacity: k === 0 ? 1 : 0 }, t0 + states.length / 30));
+  }
+  const mids = (tag) => [0, 1, 2, 3].map((k) => SID + "-" + tag + "m" + k);
+  // lip flap states for the talk shot, frames 119 to 177 of the B slice (scripts/lipflap.py -> video-v9b/s2/states.json)
+  const ST = [0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,3,3,3,1,1,0,0,0,0,0,0,0,0,3,3,3,3,2,2,3,3,1,1,2,2,2,2,0,0,3,3,2,2,3,3,2,2,1,1,1,1,0,0,0];
+  mids("tk").forEach((i, k) => set0(document.querySelector('[id="' + i + '"]'), { opacity: k === 0 ? 1 : 0 }));
+
+  // ---- cuts (hard, on frame boundaries) ----
+  const F = (n) => n / 30;
+  const T_OTS = F(51), T_TALK = F(119), T_FS = F(178), T_GL = F(238), T_FLT = F(248), T_INS2 = F(258), T_CI = F(320), T_MET = F(380);
+  const ALL = ["ins", "ots", "talk", "fs", "glance", "metro"];
+  const CUTS = [["ins", 0], ["ots", T_OTS], ["talk", T_TALK], ["fs", T_FS], ["glance", T_GL], ["ins", T_INS2], ["ots", T_CI], ["metro", T_MET]];
+  ALL.forEach((s) => set0(P(s), { opacity: s === "ins" ? 1 : 0 }));
+  CUTS.forEach(([s, t]) => { if (t === 0) return; ALL.forEach((o) => tl.set(P(o), { opacity: o === s ? 1 : 0 }, t)); });
+
+  // ---- camera moves ----
+  // insert 1 pushes into the phone screen; insert 2 starts on the screen and the reply card, eases back drifting right to left
+  set0(P("inskb"), { scale: 1.0, x: 0, y: 0, transformOrigin: "420px 1150px" });
+  tl.to(P("inskb"), { scale: 1.05, duration: T_OTS, ease: "sine.inOut" }, 0);
+  tl.set(P("inskb"), { transformOrigin: "600px 1100px", scale: 1.06, x: 30, y: -50 }, T_INS2);
+  tl.to(P("inskb"), { scale: 1.03, x: -10, y: -40, duration: T_CI - T_INS2, ease: "sine.inOut" }, T_INS2);
+  // cut-in (10.67): tighter on the phone and the card, drifting the other way
+  // 10.67: hard cut to a new angle, over her shoulder (him on the sofa beyond), the Gole Market card floating above
+  tl.set(P("otskb"), { transformOrigin: "700px 0px", scale: 1.03, x: 16, y: 0 }, T_CI);
+  tl.to(P("otskb"), { scale: 1.08, x: 0, y: 0, duration: T_MET - T_CI, ease: "sine.inOut" }, T_CI);
+  tl.set(P("oq"), { opacity: 0 }, T_CI);
+  // over the shoulder: slow push past her toward him on the sofa
+  gsap.set(P("otskb"), { transformOrigin: "720px 900px" }); set0(P("otskb"), { scale: 1.0, x: 0 });
+  tl.to(P("otskb"), { scale: 1.05, x: -10, duration: T_TALK - T_OTS, ease: "sine.inOut" }, T_OTS);
+  set0(P("oq"), { y: 0 }); tl.to(P("oq"), { y: -8, duration: T_TALK - T_OTS, ease: "sine.inOut" }, T_OTS);
+  // talk: drift 10 px, push 1.00 to 1.05
+  gsap.set(P("talkkb"), { transformOrigin: "400px 640px" });
+  set0(P("talkkb"), { scale: 1.0, x: 10 });
+  tl.to(P("talkkb"), { scale: 1.05, x: 0, duration: T_FS - T_TALK, ease: "sine.inOut" }, T_TALK);
+  lipflap(tl, mids("tk"), ST, T_TALK);
+  // full-frame phone screen: slow push, rising
+  gsap.set(P("fskb"), { transformOrigin: "540px 900px" }); set0(P("fskb"), { scale: 1.0, y: 0 });
+  tl.to(P("fskb"), { scale: 1.04, y: -14, duration: T_GL - T_FS, ease: "sine.inOut" }, T_FS);
+  // glance: slow push over her smile at him; then hard cut to the falter, drifting toward him, a faint cool wash
+  gsap.set(P("glancekb"), { transformOrigin: "820px 650px" }); set0(P("glancekb"), { scale: 1.0, x: 0 });
+  tl.to(P("glancekb"), { scale: 1.03, duration: T_FLT - T_GL, ease: "sine.out" }, T_GL);
+  tl.to(P("glancekb"), { scale: 1.07, x: 40, duration: T_INS2 - T_FLT, ease: "sine.inOut" }, T_FLT);
+  set0(P("cool"), { opacity: 0 }); tl.to(P("cool"), { opacity: 1, duration: 0.3, ease: "sine.inOut" }, T_FLT);
+  tl.set(P("cool"), { opacity: 0 }, T_INS2);
+  set0(P("flt"), { opacity: 0 }); tl.set(P("flt"), { opacity: 1 }, T_FLT);
+  // his phone: glow flickers and thumb-tap glints (he never looks up)
+  set0(P("pglow"), { opacity: 0.35 });
+  [[7.93, 0.35], [8.05, 0.6], [8.17, 0.7]].forEach(([t, o]) => tl.to(P("pglow"), { opacity: o, duration: 0.12, ease: "none" }, t));
+  set0(P("glint"), { opacity: 0, scale: 0.4, transformOrigin: "20px 20px" });
+  [8.08].forEach((t) => { tl.set(P("glint"), { opacity: 0.95, scale: 0.4 }, t); tl.to(P("glint"), { opacity: 0, scale: 1.2, duration: 0.25, ease: "power1.out" }, t); });
+  [[8.27, 0.6], [8.40, 0.75], [8.52, 0.4]].forEach(([t, o]) => tl.to(P("fglow"), { opacity: o, duration: 0.12, ease: "none" }, t));
+  set0(P("fglint"), { opacity: 0, scale: 0.4, transformOrigin: "20px 20px" });
+  [8.42].forEach((t) => { tl.set(P("fglint"), { opacity: 0.95, scale: 0.4 }, t); tl.to(P("fglint"), { opacity: 0, scale: 1.2, duration: 0.25, ease: "power1.out" }, t); });
+  // metro: drift with her, a small floating route card in the clear sky
+  gsap.set(P("metrokb"), { transformOrigin: "560px 1000px" }); set0(P("metrokb"), { scale: 1.02, x: 0 });
+  tl.to(P("metrokb"), { scale: 1.05, x: -16, duration: DUR - T_MET, ease: "none" }, T_MET);
+  set0(P("mcard"), { opacity: 0, y: 20 });
+  tl.to(P("mcard"), { opacity: 1, y: 0, duration: 0.25, ease: "power2.out" }, T_MET);
+  tl.to(P("mcard"), { y: -10, duration: DUR - T_MET - 0.25, ease: "sine.inOut" }, T_MET + 0.25);
+  const mr = P("mroute"), ML = mr.getTotalLength(); mr.style.strokeDasharray = ML; set0(mr, { strokeDashoffset: ML });
+  tl.to(mr, { strokeDashoffset: 0, duration: 0.45, ease: "power1.inOut" }, T_MET + 0.05);
+  set0(P("mpin"), { opacity: 0, scale: 0.6, transformOrigin: "150px 86px" });
+  tl.to(P("mpin"), { opacity: 1, scale: 1, duration: 0.25, ease: "power2.out" }, T_MET + 0.25);
+  set0(P("mchip"), { opacity: 0, y: 10 });
+  tl.to(P("mchip"), { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, T_MET + 0.02);
+
+  // ---- insert 1: the listening sheet is up, one tap on the mic (0.07), the card grows out of the phone ----
+  const M = [0.95554148, 0.32540484, 256, -0.17129500, 0.87005970, 872, 0.00006043, -0.00002817];
+  const H = (x, y) => { const w = M[6] * x + M[7] * y + 1; return [(M[0] * x + M[1] * y + M[2]) / w, (M[3] * x + M[4] * y + M[5]) / w]; };
+  const ask = H(150, 549), mic = H(150, 600 - 380 + 238);
+  const fg = P("finger"); gsap.set(fg, { transformOrigin: "60px 8px", rotation: -24 });
+  const tip = (p) => ({ x: p[0] - 60, y: p[1] - 8 });
+  set0(fg, { ...tip([mic[0] + 40, mic[1] + 70]), opacity: 1 });
+  tl.to(fg, { ...tip(mic), duration: 0.05, ease: "power2.out" }, 0);
+  tl.to(fg, { scale: 0.94, duration: 0.05, yoyo: true, repeat: 1 }, 0.05);
+  tl.to(fg, { ...tip([mic[0] + 220, mic[1] + 520]), duration: 0.35, ease: "power2.in" }, 0.20);
+  tl.set(fg, { opacity: 0 }, 0.56);
+  const tp = P("tap");
+  set0(tp, { left: mic[0], top: mic[1], opacity: 0, scale: 0.4 });
+  tl.set(tp, { opacity: 0.95, scale: 0.4 }, 0.07); tl.to(tp, { opacity: 0, scale: 1.5, duration: 0.3, ease: "power1.out" }, 0.07);
+  set0(P("ssheet"), { y: -380 });
+  ["sl1", "sl2", "sl3", "sl4"].forEach((l) => set0(P(l), { scaleX: 0 }));
+  tl.to(P("sl1"), { scaleX: 1, duration: 1.0, ease: "none" }, 0.20);
+  set0(P("sr1"), { opacity: 0, scale: 1 }); set0(P("sr2"), { opacity: 0, scale: 1 });
+  for (let k = 0; k < 2; k++) { const t = 0.12 + k * 0.72; ["sr1", "sr2"].forEach((r, j) => { tl.fromTo(P(r), { opacity: 0.8, scale: 1 }, { opacity: 0, scale: 1.7, duration: 0.6, ease: "sine.out", immediateRender: false }, t + j * 0.3); }); }
+  const lq = P("lq");
+  gsap.set(lq, { transformOrigin: "50% 100%" });
+  set0(lq, { opacity: 0, scale: 0.35, y: 260 });
+  tl.to(lq, { opacity: 1, scale: 1, y: 0, duration: 0.26, ease: "power2.out" }, 0.08);
+  tl.set(lq, { opacity: 0 }, T_OTS);
+  ["b1", "b2", "b3", "b4"].forEach((b) => set0(P(b), { scaleY: 0.35 }));
+  for (let t = 0.20; t < 1.3; t += 0.24) ["b1", "b2", "b3", "b4"].forEach((bb, i) => {
+    const h = [0.9, 0.5, 1.0, 0.6, 0.8, 0.4][(Math.round(t * 10) + i * 2) % 6];
+    tl.to(P(bb), { scaleY: h, duration: 0.12, ease: "sine.inOut" }, t + i * 0.03);
+    tl.to(P(bb), { scaleY: 0.35, duration: 0.12, ease: "sine.inOut" }, t + 0.12 + i * 0.03);
+  });
+  // "Birla" is spoken from the cut (0.00): it shows once the card is in (0.34, the one unavoidable lag); then onset - 0.1
+  [0.34, 0.40, 0.66, 1.01].forEach((t, i) => { set0(P("q" + i), { opacity: 0 }); tl.set(P("q" + i), { opacity: 1 }, t); });
+
+  // ---- over the shoulder: "Raaste mein mithai ki dukaan batao," typed on the voice (onset - 0.1) ----
+  [T_OTS, 2.19, 2.46, 2.98, 3.22, 3.60].forEach((t, i) => { set0(P("oq" + i), { opacity: 0 }); tl.set(P("oq" + i), { opacity: 1 }, t); });
+  set0(P("osl2"), { scaleX: 0.1 }); tl.to(P("osl2"), { scaleX: 1, duration: 1.0, ease: "none" }, T_OTS);
+  set0(P("osl3"), { scaleX: 0 }); tl.to(P("osl3"), { scaleX: 1, duration: 1.1, ease: "none" }, 2.8);
+  for (let k = 0; k < 3; k++) { const t = T_OTS + 0.05 + k * 0.72; ["or1", "or2"].forEach((r, j) => { tl.fromTo(P(r), { opacity: 0.8, scale: 1 }, { opacity: 0, scale: 1.7, duration: 0.7, ease: "sine.out", immediateRender: false }, t + j * 0.36); }); }
+  set0(P("or1"), { opacity: 0 }); set0(P("or2"), { opacity: 0 });
+  ["ob1", "ob2", "ob3", "ob4"].forEach((b) => set0(P(b), { scaleY: 0.35 }));
+  for (let t = 1.78; t < 3.9; t += 0.24) ["ob1", "ob2", "ob3", "ob4"].forEach((bb, i) => {
+    const h = [0.9, 0.5, 1.0, 0.6, 0.8, 0.4][(Math.round(t * 10) + i * 2) % 6];
+    tl.to(P(bb), { scaleY: h, duration: 0.12, ease: "sine.inOut" }, t + i * 0.03);
+    tl.to(P(bb), { scaleY: 0.35, duration: 0.12, ease: "sine.inOut" }, t + 0.12 + i * 0.03);
+  });
+
+  // ---- full-frame screen: route draws, Birla Mandir flag, "21 min paidal" on "ikkees", sentence 1 on the voice ----
+  const fr = P("froute"), FL = fr.getTotalLength(); fr.style.strokeDasharray = FL; set0(fr, { strokeDashoffset: FL });
+  tl.to(fr, { strokeDashoffset: 0, duration: 1.0, ease: "power1.inOut" }, T_FS + 0.10);
+  set0(P("fB"), { opacity: 0, y: 8 }); tl.to(P("fB"), { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 6.95);
+  set0(P("fchip"), { opacity: 0, y: 12 }); tl.to(P("fchip"), { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 7.09);
+  // Paidal 6.21, lagbhag 6.60, ikkees 7.19, minute 7.56, lagenge 7.86 (A's checked onsets mapped to B: A scene - 6.02), each shown 0.1 s before
+  // Ask Maps speaking: the bars move with its voice (6.21 to 8.37), rest otherwise
+  ["fv1", "fv2", "fv3", "fv4", "fv5"].forEach((b) => set0(P(b), { scaleY: 0.3 }));
+  for (let t = 6.21; t < 8.3; t += 0.22) ["fv1", "fv2", "fv3", "fv4", "fv5"].forEach((bb, i) => {
+    const h = [0.9, 0.5, 1.0, 0.6, 0.8, 0.4][(Math.round(t * 10) + i * 2) % 6];
+    tl.to(P(bb), { scaleY: h, duration: 0.11, ease: "sine.inOut" }, t + i * 0.025);
+    tl.to(P(bb), { scaleY: 0.3, duration: 0.11, ease: "sine.inOut" }, t + 0.11 + i * 0.025);
+  });
+  [6.11, 6.50, 7.09, 7.46, 7.76].forEach((t, i) => { set0(P("fa" + i), { opacity: 0 }); tl.set(P("fa" + i), { opacity: 1 }, t); });
+
+  // ---- insert 2: the reply card with the Gole Market pin; the phone shows the reply ----
+  set0(P("lr"), { opacity: 0 });
+  tl.set(P("lr"), { opacity: 1, transformOrigin: "50% 45%", scale: 1.03, x: 6 }, T_INS2);
+  tl.to(P("lr"), { scale: 1.0, x: -4, duration: T_CI - T_INS2, ease: "sine.inOut" }, T_INS2);
+  tl.set(P("lr"), { opacity: 0 }, T_CI);
+  // the cut-in card: the sweet shops at Gole Market, then her words typed on the voice
+  set0(P("lr2"), { opacity: 0 });
+  tl.set(P("lr2"), { opacity: 1, transformOrigin: "50% 45%", scale: 1.0, x: -4, y: 0 }, T_CI);
+  tl.to(P("lr2"), { y: -6, duration: T_MET - T_CI, ease: "sine.inOut" }, T_CI);
+  tl.set(P("lr2"), { opacity: 0 }, T_MET);
+  const r2 = P("r2route"), R2L = r2.getTotalLength(); r2.style.strokeDasharray = R2L; set0(r2, { strokeDashoffset: R2L * 0.45 });
+  tl.to(r2, { strokeDashoffset: 0, duration: 0.8, ease: "power1.out" }, T_CI);
+  // the big sweet-shop pin and the chip: one soft 0.2 s pulse each as they appear (no overshoot)
+  set0(P("sh1"), { opacity: 1, scale: 1, transformOrigin: "400px 176px" });
+  tl.to(P("sh1"), { scale: 1.06, duration: 0.1, ease: "sine.out" }, T_CI + 0.05); tl.to(P("sh1"), { scale: 1.0, duration: 0.1, ease: "sine.in" }, T_CI + 0.15);
+  ["sh2", "sh3"].forEach((k, i) => { set0(P(k), { opacity: 0 }); });
+  tl.to(P("sh2"), { opacity: 1, duration: 0.2 }, 11.38); tl.to(P("sh3"), { opacity: 1, duration: 0.2 }, 11.50);
+  gsap.set(P("r2chip"), { transformOrigin: "50% 50%" }); set0(P("r2chip"), { opacity: 0, scale: 1 });
+  tl.to(P("r2chip"), { opacity: 1, duration: 0.12, ease: "power1.out" }, 11.38);
+  tl.to(P("r2chip"), { scale: 1.06, duration: 0.1, ease: "sine.out" }, 11.38); tl.to(P("r2chip"), { scale: 1.0, duration: 0.1, ease: "sine.in" }, 11.48);
+  // jahan 11.19, mithai 11.48, ki 11.94, dukaanein 12.20, hain 12.44 (envelope onsets), each shown 0.1 s before; the card holds to 12.67
+  [11.09, 11.38, 11.84, 12.10, 12.34].forEach((t, i) => { set0(P("j" + i), { opacity: 0, y: 8 }); tl.to(P("j" + i), { opacity: 1, y: 0, duration: 0.12, ease: "power1.out" }, t); });
+  tl.set(P("ssheet"), { y: -150 }, T_INS2);
+  tl.set([P("sl1"), P("sl2"), P("sl3"), P("sl4")], { background: "#E8B3A6", scaleX: 0 }, T_INS2);
+  tl.set([P("smic"), P("sr1"), P("sr2")], { opacity: 0 }, T_INS2);
+  tl.set(P("sroute"), { opacity: 0.55 }, T_INS2);
+  tl.to(P("sl1"), { scaleX: 1, duration: 0.8, ease: "none" }, 8.70);
+  tl.to(P("sl2"), { scaleX: 1, duration: 0.7, ease: "none" }, 9.60);
+  tl.to(P("sl3"), { scaleX: 1, duration: 0.5, ease: "none" }, 10.30);
+  tl.to(P("sl4"), { scaleX: 1, duration: 0.8, ease: "none" }, 11.19);
+  set0(P("spin"), { opacity: 0 }); tl.set(P("spin"), { opacity: 1 }, 9.68);
+  set0(P("rpin"), { opacity: 0, scale: 0.5, transformOrigin: "380px 150px" });
+  tl.to(P("rpin"), { opacity: 1, scale: 1, duration: 0.3, ease: "power2.out" }, 9.68);
+  set0(P("rG"), { opacity: 0, x: -10 }); tl.to(P("rG"), { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 9.70);
+  // Aapke 8.80, raaste 9.03, mein 9.54, Gole 9.78, Market 10.13, padega 10.52, each shown 0.1 s before.
+  // "jahan mithai ki dukaanein hain" is spoken 11.19 to 12.74 under the glance, so it is not shown (as in A).
+  [8.70, 8.93, 9.44, 9.68, 10.03, 10.42].forEach((t, i) => { set0(P("r" + i), { opacity: 0, y: 8 }); tl.to(P("r" + i), { opacity: 1, y: 0, duration: 0.15, ease: "power1.out" }, t); });
+
+  // ---- sticker (soft, one) over insert 1, the shoulder shot and her talking ----
+  set0(P("stk"), { opacity: 0, y: 14 });
+  tl.to(P("stk"), { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, 0.45);
+  tl.to(P("stk"), { opacity: 0, duration: 0.25, ease: "power1.in" }, T_FS - 0.28);
+
+  tl.set({}, {}, DUR);
+  window.__timelines[SID] = tl;
+})();
+</script>
+</template></body></html>

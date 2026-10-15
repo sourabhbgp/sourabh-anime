@@ -1,0 +1,244 @@
+<!doctype html>
+<html><head><meta charset="UTF-8" /></head><body>
+<template>
+<style>
+[id="hook-c-root"] { position: absolute; inset: 0; }
+.stage { position: absolute; inset: 0; overflow: hidden; background: #2A1810; }
+.shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+.kb, .jolt { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.kb img.panel { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; }
+.mouth { position: absolute; display: block; }
+.sp { position: absolute; left: 0; top: 0; width: 0; height: 0; transform-origin: 0 0; }
+.spimg { position: absolute; left: -578.5px; top: -562px; width: 1157px; height: 1124px; max-width: none; transform: scaleX(-1); display: block; }
+.wisp { position: absolute; width: 230px; height: 340px; border-radius: 50%; background: radial-gradient(ellipse at 50% 55%, rgba(255,250,240,.75) 0%, rgba(255,248,236,.32) 38%, rgba(255,245,230,0) 70%); filter: blur(16px); opacity: 0; }
+.shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,10,4,.22) 0%, rgba(20,10,4,0) 14%, rgba(20,10,4,0) 78%, rgba(20,10,4,.26) 100%); }
+.fx { position: absolute; pointer-events: none; }
+</style>
+<div id="hook-c-root" data-composition-id="hook-c" data-width="1080" data-height="1920">
+<div class="stage">
+<!-- a: s5k-call, she calls him (lip flap) -->
+<div class="shot" id="hook-c-a"><div class="kb" id="hook-c-akb"><img class="panel" src="assets/img/v9c/s5k-call.png" alt="" />
+  <img class="mouth" id="hook-c-am0" src="assets/img/mouths/s5k-call/mouth0.png" style="left:517.5px;top:585.7px;width:202.7px;height:202.7px;opacity:1" alt="" /><img class="mouth" id="hook-c-am1" src="assets/img/mouths/s5k-call/mouth1.png" style="left:517.5px;top:585.7px;width:202.7px;height:202.7px;opacity:0" alt="" /><img class="mouth" id="hook-c-am2" src="assets/img/mouths/s5k-call/mouth2.png" style="left:517.5px;top:585.7px;width:202.7px;height:202.7px;opacity:0" alt="" /><img class="mouth" id="hook-c-am3" src="assets/img/mouths/s5k-call/mouth3.png" style="left:517.5px;top:585.7px;width:202.7px;height:202.7px;opacity:0" alt="" />
+</div></div>
+<!-- b: s5k-hurt, same panel, her face drops under his shout -->
+<div class="shot" id="hook-c-b" style="opacity:0"><div class="kb" id="hook-c-bkb"><img class="panel" src="assets/img/v9c/s5k-hurt.png" alt="" /></div></div>
+<!-- c: hk-grip, her hand still on the spoon, steam rising -->
+<div class="shot" id="hook-c-c" style="opacity:0"><div class="kb" id="hook-c-ckb"><img class="panel" src="assets/img/v9c/hk-grip.png" alt="" />
+  <div class="fx" id="hook-c-csteam" style="left:0;top:0;width:1080px;height:1920px"></div>
+</div></div>
+<!-- d: hk-open, the spoon (keyed sprite) slips out of her fingers; her open hand (cut from the same panel) stays on top -->
+<div class="shot" id="hook-c-d" style="opacity:0"><div class="kb" id="hook-c-dkb"><img class="panel" src="assets/img/v9c/hk-open.png" alt="" />
+  <div class="fx" id="hook-c-dsteam" style="left:0;top:0;width:1080px;height:1920px"></div>
+  <div class="sp" id="hook-c-dg2" style="opacity:0"><div class="sp" id="hook-c-dg2m"><div class="sp" id="hook-c-dg2i"><img class="spimg" src="assets/img/v9c/hk-spoon.png" alt="" /></div></div></div>
+  <div class="sp" id="hook-c-dg1" style="opacity:0"><div class="sp" id="hook-c-dg1m"><div class="sp" id="hook-c-dg1i"><img class="spimg" src="assets/img/v9c/hk-spoon.png" alt="" /></div></div></div>
+  <div class="sp" id="hook-c-dsp"><div class="sp" id="hook-c-dspm"><div class="sp" id="hook-c-dspi"><img class="spimg" src="assets/img/v9c/hk-spoon.png" alt="" /></div></div></div>
+  <img class="panel" src="assets/img/v9c/hk-open-hand.png" alt="" />
+</div></div>
+<!-- e: floor, the spoon drifts down and lands; spill splashes; dissolve into the drawn landed spoon -->
+<div class="shot" id="hook-c-e" style="opacity:0"><div class="jolt" id="hook-c-ej"><div class="kb" id="hook-c-ekb"><img class="panel" src="assets/img/v9c/hk-floor-empty.png" alt="" />
+  <div class="fx" id="hook-c-shadow" style="left:220px;top:1052px;width:420px;height:110px;border-radius:50%;background:radial-gradient(ellipse at 50% 50%, rgba(60,25,5,.55) 0%, rgba(60,25,5,.25) 45%, rgba(60,25,5,0) 72%);transform:rotate(30deg);opacity:0"></div>
+  <img class="panel" id="hook-c-spill" src="assets/img/v9c/hk-spill.png" alt="" style="opacity:0" />
+  <div class="sp" id="hook-c-eg2" style="opacity:0"><div class="sp" id="hook-c-eg2m"><div class="sp" id="hook-c-eg2i"><img class="spimg" src="assets/img/v9c/hk-spoon.png" alt="" /></div></div></div>
+  <div class="sp" id="hook-c-eg1" style="opacity:0"><div class="sp" id="hook-c-eg1m"><div class="sp" id="hook-c-eg1i"><img class="spimg" src="assets/img/v9c/hk-spoon.png" alt="" /></div></div></div>
+  <div class="sp" id="hook-c-esp"><div class="sp" id="hook-c-espm"><div class="sp" id="hook-c-espi"><img class="spimg" src="assets/img/v9c/hk-spoon.png" alt="" /></div></div></div>
+  <img class="panel" id="hook-c-ftop" src="assets/img/v9c/hk-floor.png" alt="" style="opacity:0" />
+</div></div></div>
+<!-- f: hk-still, her frozen at the stove -->
+<div class="shot" id="hook-c-f" style="opacity:0"><div class="kb" id="hook-c-fkb"><img class="panel" src="assets/img/v9c/hk-still.png" alt="" /></div></div>
+<!-- g: the first frame of version B, held still (no move, no shade). b-frame0-comp.png = b-frame0.png pre-corrected for the small colour shift of the HyperFrames encode, so the rendered frame matches B frame 0 -->
+<div class="shot" id="hook-c-g" style="opacity:0"><img src="assets/img/v9c/b-frame0-comp.png" alt="" style="position:absolute;left:0;top:0;width:1080px;height:1920px;display:block" /></div>
+<div class="shade" id="hook-c-shade"></div>
+<!-- rewind overlays (ours): warm light, scan lines, streaks, rewind mark, white wash -->
+<div class="fx" id="hook-c-warm" style="inset:0;background:rgba(255,196,130,1);mix-blend-mode:soft-light;opacity:0"></div>
+<div class="fx" id="hook-c-scanbox" style="left:0;top:0;width:1080px;height:1920px;overflow:hidden;opacity:0">
+  <div class="fx" id="hook-c-scan" style="left:0;top:-60px;width:1080px;height:2040px;background:repeating-linear-gradient(180deg, rgba(255,255,255,.075) 0px, rgba(255,255,255,.075) 2px, rgba(0,0,0,0) 2px, rgba(0,0,0,0) 6px)"></div>
+  <div class="fx" id="hook-c-st0" style="left:-20px;top:0;width:1120px;height:18px;background:linear-gradient(180deg, rgba(255,255,255,0), rgba(255,255,255,.30) 50%, rgba(255,255,255,0));filter:blur(1.5px)"></div>
+  <div class="fx" id="hook-c-st1" style="left:-20px;top:0;width:1120px;height:34px;background:linear-gradient(180deg, rgba(255,255,255,0), rgba(255,255,255,.18) 50%, rgba(255,255,255,0));filter:blur(2px)"></div>
+  <div class="fx" id="hook-c-st2" style="left:-20px;top:0;width:1120px;height:10px;background:linear-gradient(180deg, rgba(255,255,255,0), rgba(255,255,255,.34) 50%, rgba(255,255,255,0));filter:blur(1px)"></div>
+</div>
+<svg class="fx" id="hook-c-mark" viewBox="0 0 120 64" style="left:70px;top:262px;width:120px;height:64px;opacity:0;filter:drop-shadow(0 2px 6px rgba(0,0,0,.45))"><path d="M58 6 L58 58 L8 32 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"/><path d="M112 6 L112 58 L62 32 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"/></svg>
+<div class="fx" id="hook-c-wash" style="inset:0;background:#FFFDF8;opacity:0"></div>
+</div></div>
+<script>
+window.__timelines = window.__timelines || {};
+(function () {
+  const SID = "hook-c", DUR = 13.9;
+  const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+  const tl = gsap.timeline({ paused: true });
+  const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+  const tw = (el, a, b, t, d, ease) => tl.fromTo(el, a, Object.assign({ duration: d, ease: ease || "none", immediateRender: false }, b), t);
+  function lipflap(ids, states, t0) {
+    const el = ids.map((i) => document.querySelector('[id="' + i + '"]'));
+    let prev = -1;
+    states.forEach((s, f) => { if (s === prev) return; el.forEach((e, k) => tl.set(e, { opacity: k === s ? 1 : 0 }, t0 + f / 30)); prev = s; });
+    el.forEach((e, k) => tl.set(e, { opacity: k === 0 ? 1 : 0 }, t0 + states.length / 30));
+  }
+  // Audio (hook.wav as built, 13.91 s): everything sits 0.15 s before timeline.json, so the shots do too.
+  // "Beta!" 0.00, "Aaj kheer..." 0.65 to 2.59, his shout 2.51 to 5.01, silence, fall 6.21, clang 8.41, bounces 8.83 and 9.21,
+  // rewind 10.91 to 12.91, clock pause 12.91 to 13.91 (composition 13.90 = 417 frames).
+  const T = { hurt: 2.75, grip: 4.25, fall: 6.21, floor: 7.15, clang: 8.41, b1: 8.83, b2: 9.21, still: 9.45, rw: 10.91, pause: 12.91 };
+  const R = T.rw;
+  // mouth states per 30 fps frame: scripts/lipflap.py on her isolated voice (video-v9c/hook/her-voice.wav, same cut as hook.wav),
+  // so the mouth stays closed from frame 77 while his shout plays
+  const ST = [2, 3, 3, 1, 1, 0, 0, 3, 3, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 3, 3, 1, 1, 2, 2, 2, 2, 1, 1, 0, 0, 0, 0, 1, 1, 2, 2, 3, 3, 1, 1, 2, 2, 3, 3, 3, 3, 3, 3, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 3, 3, 3, 3, 3, 3, 2, 2, 1, 1, 2, 2, 2, 2, 0, 0, 0, 0, 0];
+  const mids = [0, 1, 2, 3].map((k) => SID + "-am" + k);
+  mids.forEach((i, k) => set0(document.querySelector('[id="' + i + '"]'), { opacity: k === 0 ? 1 : 0 }));
+
+  // ---- shot schedule (hard cuts), forward then the rewind back through them
+  const SH = ["a", "b", "c", "d", "e", "f", "g"];
+  const cuts = [[0, "a"], [T.hurt, "b"], [T.grip, "c"], [T.fall, "d"], [T.floor, "e"], [T.still, "f"],
+    [R + 0.24, "e"], [R + 0.48, "d"], [R + 0.74, "c"], [R + 0.98, "b"], [R + 1.22, "a"], [T.pause, "g"]];
+  SH.forEach((s) => set0(P(s), { opacity: s === "a" ? 1 : 0 }));
+  cuts.forEach(([t, on]) => { if (t > 0) SH.forEach((s) => tl.set(P(s), { opacity: s === on ? 1 : 0 }, t)); });
+  set0(P("shade"), { opacity: 1 }); tl.set(P("shade"), { opacity: 0 }, T.pause);
+
+  // ---- 1 and 2: s5k-call then s5k-hurt (same panel, only the face changes), one continuous push 1.00 to 1.06 on her face
+  gsap.set([P("akb"), P("bkb")], { transformOrigin: "620px 700px" });
+  set0(P("akb"), { scale: 1.0 }); set0(P("bkb"), { scale: 1.04 });
+  tw(P("akb"), { scale: 1.0 }, { scale: 1.04 }, 0, T.hurt, "sine.inOut");
+  lipflap(mids, ST, 0);
+  tw(P("bkb"), { scale: 1.04 }, { scale: 1.06 }, T.hurt, T.grip - T.hurt, "sine.out");
+
+  // ---- steam (shots 3 and 4, same framing): soft wisps rising off the kheer, fixed pattern
+  const WISP = [[880, 1060, 0.0, 34, 0.20], [960, 1100, 0.55, -26, 0.17], [800, 1120, 1.1, 22, 0.13], [1010, 1040, 1.6, -18, 0.16], [900, 1140, 0.3, 30, 0.12]];
+  const CYC = 2.3;
+  ["c", "d"].forEach((sh) => {
+    const box = P(sh + "steam");
+    WISP.forEach(([x, y, ph, dx, pk], k) => {
+      const w = document.createElement("div"); w.className = "wisp"; w.id = SID + "-" + sh + "w" + k;
+      w.style.left = (x - 115) + "px"; w.style.top = (y - 170) + "px"; box.appendChild(w);
+      set0(w, { opacity: 0, x: 0, y: 0, scale: 0.8 });
+      for (let t0 = 2.8 + ph; t0 < T.floor; t0 += CYC) {
+        tw(w, { y: 0, x: 0, scale: 0.8 }, { y: -400, x: dx, scale: 1.35 }, t0, CYC, "sine.out");
+        tw(w, { opacity: 0 }, { opacity: pk }, t0, 0.8, "sine.inOut");
+        tw(w, { opacity: pk }, { opacity: 0 }, t0 + 0.8, CYC - 0.8, "sine.in");
+      }
+      if (sh === "c") { // rewind: the steam sinks back into the pot
+        tw(w, { y: -320, x: dx * 0.8, scale: 1.25, opacity: pk * 0.8 }, { y: -40, x: 0, scale: 0.85, opacity: pk * 0.8 }, R + 0.74, 0.24, "none");
+        tl.set(w, { opacity: 0 }, R + 0.98);
+      }
+    });
+  });
+
+  // ---- spoon sprite rig: outer (x, y, rotation) > mid (scaleX, scaleY) > inner (rotation) > mirrored img
+  const RIG = (tag) => ({ o: P(tag), m: P(tag + "m"), i: P(tag + "i") });
+  const pose = (r, p) => { gsap.set(r.o, { x: p.x, y: p.y, rotation: p.a }); gsap.set(r.m, { scaleX: p.s1, scaleY: p.s2 }); gsap.set(r.i, { rotation: p.b }); };
+  const pose0 = (r, p) => { pose(r, p); tl.set(r.o, { x: p.x, y: p.y, rotation: p.a }, 0); tl.set(r.m, { scaleX: p.s1, scaleY: p.s2 }, 0); tl.set(r.i, { rotation: p.b }, 0); };
+  const U = (x, y, a, s) => ({ x, y, a, s1: s, s2: s, b: 0 });
+  [RIG("dsp"), RIG("dg1"), RIG("dg2"), RIG("esp"), RIG("eg1"), RIG("eg2")].forEach((r) => [r.o, r.m, r.i].forEach((e) => gsap.set(e, { transformOrigin: "0px 0px" })));
+  // shot 4 poses (frame px in hk-open): start = the grip spoon, already slipped a little; end = falling out at the bottom
+  const D0 = U(663, 925.5, 21.5, 0.4875), D1 = U(600, 1900, 6, 0.52);
+  // shot 5 poses (frame px in hk-floor-empty): enters from the top, lands on the drawn spoon (affine fit, as rotate-scale-rotate)
+  const E0 = U(300, -180, 8, 0.634), EM = { a: 0, s: 0.527 };
+  const L = { x: 390.806, y: 1088.705, a: -33.323, s1: 0.635, s2: 0.375, b: 30.055 };
+  function fallD(r, lag) {
+    pose0(r, D0);
+    tw(r.o, { x: D0.x, y: D0.y }, { x: D1.x, y: D1.y }, T.fall + lag, T.floor - T.fall, "power2.in");
+    tw(r.o, { rotation: D0.a }, { rotation: D1.a }, T.fall + lag, T.floor - T.fall, "power1.in");
+    tw(r.m, { scaleX: D0.s1, scaleY: D0.s2 }, { scaleX: D1.s1, scaleY: D1.s2 }, T.fall + lag, T.floor - T.fall, "power1.in");
+  }
+  function fallE(r, lag) {
+    pose0(r, E0);
+    const t0 = T.floor + lag, d = T.clang - T.floor, tm = 0.86;
+    tw(r.o, { x: E0.x }, { x: L.x }, t0, d, "sine.out");
+    tw(r.o, { y: E0.y }, { y: L.y }, t0, d, "sine.in");
+    tw(r.o, { rotation: E0.a }, { rotation: EM.a }, t0, tm, "sine.inOut");
+    tw(r.m, { scaleX: E0.s1, scaleY: E0.s2 }, { scaleX: EM.s, scaleY: EM.s }, t0, tm, "sine.inOut");
+    // the last 0.4 s: settles into the floor's perspective
+    tw(r.o, { rotation: EM.a }, { rotation: L.a }, t0 + tm, d - tm, "sine.inOut");
+    tw(r.m, { scaleX: EM.s, scaleY: EM.s }, { scaleX: L.s1, scaleY: L.s2 }, t0 + tm, d - tm, "sine.inOut");
+    tw(r.i, { rotation: 0 }, { rotation: L.b }, t0 + tm, d - tm, "sine.inOut");
+  }
+  const dsp = RIG("dsp"), esp = RIG("esp");
+  fallD(dsp, 0); fallD(RIG("dg1"), 0.04); fallD(RIG("dg2"), 0.08);
+  fallE(esp, 0); fallE(RIG("eg1"), 0.04); fallE(RIG("eg2"), 0.08);
+  // faint motion blur: two trailing copies, only while it moves fastest
+  set0(P("dg1"), { opacity: 0 }); set0(P("dg2"), { opacity: 0 }); set0(P("eg1"), { opacity: 0 }); set0(P("eg2"), { opacity: 0 });
+  tw(P("dg1"), { opacity: 0 }, { opacity: 0.22 }, 6.7, 0.3, "sine.in"); tw(P("dg2"), { opacity: 0 }, { opacity: 0.11 }, 6.7, 0.3, "sine.in");
+  tl.set([P("dg1"), P("dg2")], { opacity: 0 }, T.floor);
+  tw(P("eg1"), { opacity: 0.2 }, { opacity: 0 }, T.floor, 1.1, "sine.in"); tw(P("eg2"), { opacity: 0.1 }, { opacity: 0 }, T.floor, 1.1, "sine.in");
+
+  // ---- 3 and 4 camera: very slow push on the hand
+  gsap.set([P("ckb"), P("dkb")], { transformOrigin: "560px 820px" });
+  set0(P("ckb"), { scale: 1.0 }); set0(P("dkb"), { scale: 1.025 });
+  tw(P("ckb"), { scale: 1.0 }, { scale: 1.025 }, T.grip, T.fall - T.grip, "none");
+  tw(P("dkb"), { scale: 1.025 }, { scale: 1.035 }, T.fall, T.floor - T.fall, "none");
+
+  // ---- 5 and 6: floor. Slow push; clang = landing, one whole-frame jolt, spill splashes, two small bounces, dissolve to the drawn spoon
+  gsap.set(P("ekb"), { transformOrigin: "420px 1100px" });
+  set0(P("ekb"), { scale: 1.0 });
+  tw(P("ekb"), { scale: 1.0 }, { scale: 1.03 }, T.floor, T.still - T.floor, "none");
+  set0(P("ej"), { y: 0 });
+  tl.set(P("ej"), { y: 3 }, T.clang);
+  tw(P("ej"), { y: 3 }, { y: -2 }, T.clang + 0.033, 0.04, "sine.inOut");
+  tw(P("ej"), { y: -2 }, { y: 1 }, T.clang + 0.073, 0.04, "sine.inOut");
+  tw(P("ej"), { y: 1 }, { y: 0 }, T.clang + 0.113, 0.04, "sine.out");
+  gsap.set(P("spill"), { transformOrigin: "545px 1209px" });
+  set0(P("spill"), { opacity: 0, scale: 0.9 });
+  tw(P("spill"), { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1.0 }, T.clang, 0.14, "power2.out");
+  // bounces (frame px up, small turn), landing again exactly on the bounce sounds
+  const bob = (t0, t1, up, rot) => {
+    const h = (t1 - t0) / 2;
+    tw(esp.o, { y: L.y, rotation: L.a }, { y: L.y - up, rotation: L.a + rot }, t0, h, "power2.out");
+    tw(esp.o, { y: L.y - up, rotation: L.a + rot }, { y: L.y, rotation: L.a }, t0 + h, h, "power2.in");
+  };
+  bob(T.clang, T.b1, 11, 1.4); bob(T.b1, T.b2, 5, -0.7);
+  // its shadow on the floor grows as it comes down (gone again under the drawn spoon)
+  gsap.set(P("shadow"), { transformOrigin: "50% 50%" });
+  set0(P("shadow"), { opacity: 0, scale: 1.8, rotation: 30 });
+  tw(P("shadow"), { opacity: 0, scale: 1.8 }, { opacity: 0.6, scale: 1.0 }, 7.55, T.clang - 7.55, "sine.in");
+  tw(P("shadow"), { opacity: 0.6 }, { opacity: 0 }, T.b2 + 0.06, 0.16, "sine.inOut");
+  tw(P("shadow"), { opacity: 0, scale: 1.0 }, { opacity: 0, scale: 1.8 }, R + 0.30, 0.18, "none");
+  set0(P("ftop"), { opacity: 0 });
+  tw(P("ftop"), { opacity: 0 }, { opacity: 1 }, T.b2 + 0.06, 0.16, "sine.inOut"); // short: the drawn spoon differs a little from the sprite
+
+  // ---- 7: hk-still, slow push
+  gsap.set(P("fkb"), { transformOrigin: "520px 900px" });
+  set0(P("fkb"), { scale: 1.0 });
+  tw(P("fkb"), { scale: 1.0 }, { scale: 1.03 }, T.still, R - T.still, "none");
+
+  // ---- 8: REWIND 10.91 to 12.91, shots 7 back to 1, each about 0.24 s, the spoon flying back up into her hand
+  tw(P("fkb"), { scale: 1.03 }, { scale: 1.0 }, R, 0.24, "none");
+  // floor: drawn spoon dissolves back to the sprite, spill pulls back in, the spoon lifts off and flies up out of frame
+  tw(P("ekb"), { scale: 1.03 }, { scale: 1.0 }, R + 0.24, 0.24, "none");
+  tw(P("ftop"), { opacity: 1 }, { opacity: 0 }, R + 0.24, 0.05, "none");
+  tw(P("spill"), { opacity: 1, scale: 1.0 }, { opacity: 0, scale: 0.9 }, R + 0.27, 0.1, "power2.in");
+  tl.set(P("ej"), { y: 0 }, R + 0.24);
+  tw(esp.o, { x: L.x, y: L.y, rotation: L.a }, { x: E0.x, y: E0.y - 120, rotation: E0.a }, R + 0.30, 0.18, "power2.in");
+  tw(esp.m, { scaleX: L.s1, scaleY: L.s2 }, { scaleX: E0.s1, scaleY: E0.s2 }, R + 0.30, 0.18, "power1.in");
+  tw(esp.i, { rotation: L.b }, { rotation: 0 }, R + 0.30, 0.18, "power1.in");
+  // open hand: the spoon rises from below back into her fingers
+  tw(P("dkb"), { scale: 1.035 }, { scale: 1.025 }, R + 0.48, 0.26, "none");
+  tw(dsp.o, { x: D1.x, y: D1.y, rotation: D1.a }, { x: D0.x, y: D0.y, rotation: D0.a }, R + 0.48, 0.24, "power2.out");
+  tw(dsp.m, { scaleX: D1.s1, scaleY: D1.s2 }, { scaleX: D0.s1, scaleY: D0.s2 }, R + 0.48, 0.24, "power2.out");
+  // grip, hurt, call: each push runs backwards, fast
+  tw(P("ckb"), { scale: 1.025 }, { scale: 1.0 }, R + 0.74, 0.24, "none");
+  tw(P("bkb"), { scale: 1.06 }, { scale: 1.04 }, R + 0.98, 0.24, "none");
+  tw(P("akb"), { scale: 1.04 }, { scale: 1.0 }, R + 1.22, T.pause - R - 1.22, "power1.out");
+  // her line backwards: the mouth states reversed, each held two frames
+  const RS = []; for (let k = 0; k < 12; k++) { const s = ST[Math.round(81 - k * 81 / 11)]; RS.push(s, s); }
+  lipflap(mids, RS.slice(0, 23), R + 1.22);
+  // overlays: scan lines with a steady drift, three soft streaks, warm light rising, our rewind mark, then a soft white wash
+  set0(P("scanbox"), { opacity: 0 }); set0(P("scan"), { y: 0 });
+  tw(P("scanbox"), { opacity: 0 }, { opacity: 1 }, R, 0.1, "sine.out");
+  tw(P("scan"), { y: 0 }, { y: 54 }, R, 2.0, "none");
+  tw(P("scanbox"), { opacity: 1 }, { opacity: 0 }, T.pause - 0.25, 0.25, "sine.in");
+  const STK = [["st0", 0.05, 0.62], ["st1", 0.38, 0.8], ["st2", 0.7, 0.55], ["st0", 1.05, 0.62], ["st1", 1.3, 0.75], ["st2", 1.55, 0.5]];
+  ["st0", "st1", "st2"].forEach((s) => set0(P(s), { y: -60 }));
+  STK.forEach(([s, t, d]) => tw(P(s), { y: -60 }, { y: 1960 }, R + t, d, "none"));
+  set0(P("warm"), { opacity: 0 });
+  tw(P("warm"), { opacity: 0 }, { opacity: 0.35 }, R, 1.6, "sine.in");
+  tw(P("warm"), { opacity: 0.35 }, { opacity: 0 }, R + 1.6, 0.4, "sine.in");
+  set0(P("mark"), { opacity: 0 });
+  tw(P("mark"), { opacity: 0 }, { opacity: 0.92 }, R, 0.12, "sine.out");
+  [0.5, 1.0].forEach((t) => { tw(P("mark"), { opacity: 0.92 }, { opacity: 0.62 }, R + t - 0.2, 0.2, "sine.inOut"); tw(P("mark"), { opacity: 0.62 }, { opacity: 0.92 }, R + t, 0.2, "sine.inOut"); });
+  tw(P("mark"), { opacity: 0.92 }, { opacity: 0 }, T.pause - 0.25, 0.25, "sine.in");
+  set0(P("wash"), { opacity: 0 });
+  tw(P("wash"), { opacity: 0 }, { opacity: 0.88 }, T.pause - 0.4, 0.4, "sine.in");
+  // ---- 9: version B's first frame, still; the wash lifts off it, then nothing moves until the join
+  tw(P("wash"), { opacity: 0.88 }, { opacity: 0 }, T.pause, 0.3, "sine.out");
+  tl.set({}, {}, DUR);
+  window.__timelines[SID] = tl;
+})();
+</script>
+</template></body></html>

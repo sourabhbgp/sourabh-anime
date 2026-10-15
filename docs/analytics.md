@@ -11,11 +11,10 @@ and age; every learning carries the date it was written (and the date it was cha
 
 ## How to read the numbers
 
-- Source: Instagram web insights. Open the reel at `instagram.com/p/<code>/` while logged in as
-  @sourabh.anime (Chrome has several accounts: switch first), click **View Insights**. Web shows
-  views, viewers, follower split, likes, comments, saves, shares, profile activity and follows.
-- Web does **not** show watch time, average watch time, skip rate or retention. Those are only in
-  the phone app: ask Sourabh for them.
+- Source (since 2026-10-15): the official API, live, through the `reel-analytics` skill
+  (`scripts/ig_insights.py`). It gives skip rate, average watch time, completion, rates per reach,
+  daily non-follower share and audience. The retention curve and per-reel follows, profile visits
+  and traffic source are only in the phone app: ask Sourabh for a screenshot.
 - Compare reels by **rates per view** (shares per view, likes per view), not raw counts: a reel
   that is pushed further gets bigger counts on everything.
 - Note the reel's age at each reading (19 h and 7 days are not comparable).
@@ -43,6 +42,88 @@ Account on 2026-10-01: 79 followers. Watch time and skip rate: not yet collected
 
 Comments on reel three (2026-10-01): almost all laughing emojis, plus "My mummy & me". Nobody answered the
 comment question, and nobody asked about AI.
+
+### Reading 2: 2026-10-03 about 2 pm IST (Instagram web; posting times from the reel pages)
+
+| | Reel 1 | Reel 2 | Reel 3 |
+|---|---|---|---|
+| Posted (IST) | 28 Sep 19:54 | 29 Sep 20:20 | 30 Sep 18:00 |
+| Views (account dashboard, 30 days) | 1.1k | 2.4k | 164,475 (138,856 viewers, 99.3% non-followers) |
+| Reel 3 detail | | | 5,404 likes, 48 comments, 955 saves, 9,398 shares (5.7% per view), 331 follows |
+
+Account: 309 followers, 165,716 views and 486 profile visits in 30 days. Reel 3 grew from 58,470 views at 19 h to
+164,475 at about 68 h, so it kept being pushed for days 2 and 3 (web has no hour-by-hour views curve; the app may).
+
+"Most active times" (followers, web) has data for Thursday 1 Oct only, in 3-hour slots labelled 12a to 9p: 136, 145,
+136, 140, 66, 32, 66, 95. Read in IST that peaks at 3 to 6 am, which is not believable for an Indian audience; read as
+Pacific time (IST = PT + 12.5 h) the slots become 12:30 pm to 12:30 am IST high (136 to 145), 12:30 to 9:30 am IST low
+(32 to 95). The PT reading is my inference, not confirmed. Reel 3's visible comments (a sample) cluster at
+11 am to 4:30 pm and 10:30 pm to 1:40 am IST, which fits the PT reading. The first comments came 4.5 h after posting.
+
+### Reading 3: 2026-10-05 about 6 pm IST (reel four part 1, version C, about 48 h old; Instagram web)
+
+| | Reel 4 part 1 (v C, DeCEQO_u4qh, 2:21) | Reel 3 (Reading 2, 68 h) |
+|---|---|---|
+| Views | 2,296,089 (1,791,863 viewers, 99.9% non-followers) | 164,475 |
+| Likes | 181,590 (**7.9%** per view) | 5,404 (3.3%) |
+| Shares | 30,553 (**1.3%**) | 9,398 (5.7%) |
+| Saves | 11,414 (0.50%) | 955 (0.58%) |
+| Comments | 2,244 (1,096 top-level read in full) | 48 |
+| Follows | 5,314 (0.30% of viewers) | 331 (0.24%) |
+
+Account: 309 followers (2026-10-03) to **5,188** (2026-10-05). 4 posts.
+
+Comment timing (IST): first at 20:18 on 10-03 (2 h after posting), steady through the night, a big wave 10-04 07:00
+to 13:00 (about 720 of 1,096), then almost none after 13:00 on 10-04. Watch whether views also flattened then.
+
+What the 1,096 comments say (counts are keyword matches, rough):
+- **"Main kabhi Saurabh nahi hoti/hota"** is the main reply (about 240 name him; top: "we are not Saurabh and we
+  wouldn't want to be", 2.7k likes). People answered the reel's question by saying it is not them.
+- **Anger at Saurabh** (about 110): slap him, chappal, "chullu bhar paani mein doob maro", plenty of abuse words. The
+  character is hated, and he carries Sourabh's own name.
+- **Sad** (about 320 with crying emojis, "rula diya", "I have only tears"). Many from people whose mother has died
+  (1.7k likes on one), and mothers saying "mera beta bhi aisa hai".
+- **Most liked comment (5.4k, 65 replies): "Phir bhi mummy ko beta hi pyara hota hai"**: the wallpaper shows only
+  the son while the daughter (Neha) remembered. About a dozen more on son favouritism, and some on the husband
+  ("pati kahan hai").
+- **What they would do in the hour**: hug and say sorry (about 55), Blinkit/Zepto cake (about 35), feed her the kheer
+  and kaju katli. One: "Kis kis ko laga Blinkit ka ad hai".
+- **Part 2 asks** (about 50, "Iska part 2 aana chahiye warna unfollow"); one asks for downloads to be allowed.
+- Laughs: "my mom is Saurabh" (216 likes), with replies saying it made them laugh mid-cry.
+- Others: Gen Z and phone blame (about 20); Delhi viewers recognise the route ("Birla mandir ke paas rehti hu");
+  narrator compared to Neelesh Misra; "What kind of grown man still plays video games".
+- **AI: almost nothing.** One asks which tools made the video; no comment mentions Ask Maps or Google Maps.
+
+### Reading 4: 2026-10-13 about 4 pm IST (Graph API, 5 reels)
+
+| | DeO4Y9MNYS- | DeCEQO_u4qh | Dd6VjCxPx7D | Dd4Av1eB_ID | Dd1YqObzf8E |
+|---|---|---|---|---|---|
+| Caption first line | Mummy ka birthday bhool gaye, aur ek ghanta bacha ho, toh ky | Mummy ka birthday yaad hai, ya phone se fursat nahi? 💔 | Aaj dinner mein kya banega? Fridge ki photo ChatGPT ko dikha | AC 16 pe chalane se kamra jaldi thanda hota hai? 🥵 | Roz shaam ka sawaal: “aaj khane mein kya banau?” 😅 |
+| Posted (IST) | 2026-10-08 17:30 | 2026-10-03 18:05 | 2026-09-30 18:00 | 2026-09-29 20:20 | 2026-09-28 19:54 |
+| Age at reading | 4.9 days | 9.9 days | 12.9 days | 13.8 days | 14.8 days |
+| Views | 214,673 | 3,223,416 | 313,948 | 41,680 | 26,026 |
+| Reach | 161,219 | 2,536,640 | 259,924 | 37,744 | 21,640 |
+| Likes (per view) | 29,317 (13.7%) | 248,219 (7.7%) | 11,640 (3.7%) | 1,168 (2.8%) | 620 (2.4%) |
+| Shares (per view) | 1,714 (0.8%) | 42,782 (1.3%) | 17,641 (5.6%) | 480 (1.2%) | 167 (0.6%) |
+| Saves (per view) | 1,583 (0.7%) | 16,372 (0.5%) | 1,806 (0.6%) | 129 (0.3%) | 70 (0.3%) |
+| Comments (per view) | 135 (0.1%) | 3,099 (0.1%) | 84 (0.0%) | 7 (0.0%) | 4 (0.0%) |
+| Total interactions | 33,179 | 316,309 | 31,629 | 1,820 | 874 |
+| Avg watch (s) | 77.0 | 57.5 | 43.1 | 26.9 | 13.9 |
+| Total watch time (h) | 3,612 | 41,200 | 3,169 | 265 | 86 |
+| Link | https://www.instagram.com/reel/DeO4Y9MNYS-/ | https://www.instagram.com/reel/DeCEQO_u4qh/ | https://www.instagram.com/reel/Dd6VjCxPx7D/ | https://www.instagram.com/reel/Dd4Av1eB_ID/ | https://www.instagram.com/reel/Dd1YqObzf8E/ |
+
+Account at reading: 7,400 followers.
+
+Source: Graph API v26.0 media insights (avg watch converted from ms; total watch time in hours). Follows and profile visits per reel are not in the API.
+
+### Audience 2026-10-13 (Graph API, timeframe this_month, a small sample only)
+
+- Reached (about 1,470 in the sample): women 653, men 482, unknown 334 (58% women of known). Age 18-24 49%, 25-34 35%,
+  35-44 11%, 45+ 3%, 13-17 2%.
+- Engaged (63 in the sample): women 34, men 22, unknown 7 (61% women of known). Age 18-24 63%, 25-34 24%, 35-44 10%.
+- follower_demographics returned empty breakdowns (all timeframes); last_30/90_days are no longer supported for
+  reached/engaged. Read: the audience leans female but is mostly 18 to 34 (daughters more than mothers); confirm with
+  the app's Audience tab.
 
 ## What we learned so far
 
@@ -73,6 +154,16 @@ Each item: date written. When a later reading changes one, add the new date and 
 7. **[2026-10-01]** **Reel two (AC) was the weakest on shares (0.7%).** A family argument, but less of a "this is
    exactly my house" moment and no rule-maker-gets-caught twist. One data point only.
 
+8. **[2026-10-05]** **Sad story: huge likes and follows, few shares.** Part 1 got 2.4 times reel three's likes per
+   view and slightly more follows per viewer, but a quarter of its shares per view, and still reached 14 times the
+   views. Learning 1 needs a change: shares are not the only thing that drives reach (likes, and probably watch time,
+   count too). Funny gets shared; sad gets liked, commented and followed. One sad reel only.
+9. **[2026-10-05]** **The audience took it personally.** They hate Saurabh, side with Mummy, and read a son-vs-daughter
+   story into it. Part 2 owes them the payoff they are asking for (he makes it right) and has a live thread to handle
+   with care (Neha remembered, the wallpaper shows only him).
+10. **[2026-10-05]** **The AI angle did not land.** Zero comments about Ask Maps. The story carried the reel; the AI
+   fact was invisible in the comments.
+
 ## To test in the next reels
 
 Added 2026-10-01.
@@ -90,3 +181,24 @@ Added 2026-10-01.
 | 2026-09-29 | Reel two posted (AC 16, Papa, Mummy, Beta) |
 | 2026-09-30 | Reel three posted (fridge remake "Kuch bhi ki saza", lip flap) |
 | 2026-10-01 | Reading 1 taken from Instagram web insights for all three reels; learnings 1 to 7 written, with Sourabh's read of why reel three went viral; this document started |
+| 2026-10-03 | Reading 2: reel 3 at 164k views; one day of follower active times; comment times; posting-time guess (6 pm IST) |
+| 2026-10-03 | Reel four part 1 posted on Instagram about 3 pm IST (version B, 2:07, DeBr2TXNRA2); YouTube version A live since 2026-10-02 night |
+| 2026-10-03 | Version B had about 12 s average watch (Sourabh, app); he deleted it. Version C (spoon hook in front, 2:21) posted about 6:15 pm IST: DeCEQO_u4qh. Compare its average watch and 3 s hold with B's 12 s |
+| 2026-10-05 | Reading 3: reel four part 1 v C at 2.3M views, 30.5k shares, 5,314 follows; all 1,096 top-level comments read; learnings 8 to 10 |
+| 2026-10-08 | Reel four part 2 posted on Instagram 5:30 PM IST, normal post (DeO4Y9MNYS-, 2:11, final v3d); posted by Claude in Chrome on Sourabh's instruction |
+| 2026-10-13 | Reading 4 (Graph API, ig_insights.py): DeO4Y9MNYS-, DeCEQO_u4qh, Dd6VjCxPx7D, Dd4Av1eB_ID, Dd1YqObzf8E |
+| 2026-10-13 | Reel five (Navratri kurta, 64 s): first post 5:34 PM IST (Debw6D0Douq, sent as trial, went out normal, no designed cover) deleted; reposted 5:40 PM IST as a normal reel with the designed cover: DebxpeVD1oh |
+
+## 2026-10-02: reel four part 1, hook question (to read on 2026-10-04)
+
+- Sourabh's feedback right after the YouTube publish: "we do not have a strong hook; in the first three seconds we
+  did not put something important; if people give it time they will like it."
+- Opening as published on YouTube (shorts/tUDuV2YWA8k): wall calendar with a drawn heart, calm narrator context line.
+  The strongest image (her in the dark with his class 2 photo) comes only at 1:22.
+- Proposed test: Instagram version opens with a 2 to 3 s flash-forward of that S6 moment plus the cover line, YouTube
+  keeps the calendar opening. Read: YouTube "stayed to watch" vs "swiped away", average % viewed; Instagram skip
+  rate and 3 s hold. No conclusion from one pair; log it.
+- 2026-10-03: test dropped. Three hook openings were built (his scold as a flash-forward; wishes then the scold; the
+  kitchen version) and Sourabh rejected all three, so Instagram gets the same calendar opening. The Instagram cut
+  (version B) is 7 s shorter: the Ask Maps scene drops the birthday wish (he felt viewers read it as filler). So the
+  YouTube vs Instagram numbers compare a 21 s vs 14 s S2, not a hook; still no conclusion from one pair.

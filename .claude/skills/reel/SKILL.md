@@ -18,7 +18,7 @@ Improve this file after every reel.
   same chat.
 - **Nothing private on screen.** Generic characters. Fictional prop amounts only.
 - **No third-party app filmed.** The chat is our own light UI, "ChatGPT" as plain text, no logo.
-- No em-dashes. Plain spoken Hindi. Rules for every script: `references/script-rules.md`.
+- No em-dashes. Plain spoken Hindi. Ideas: the **reel-idea** skill. Scripts: the **reel-script** skill.
 - **ElevenLabs is for voices only** (limited credits). Sounds and music come from free sources.
   ChatGPT (his Chrome, his account) makes the art and the AI run.
 - **Posting is always Sourabh's action.** Stage everything, stop at Share.
@@ -28,15 +28,15 @@ Improve this file after every reel.
 
 ```
 0 branch     git switch -c reel/NN-slug; .claude/skills/reel/scripts/new_reel.sh <campaign>-<slug>
-1 idea       docs/ideas.md; funny first, one fact (followers-first phase)       gate: advisor agrees
+1 idea       reel-idea skill                                                     gate: Sourabh picks
 2 real run   ChatGPT in his Chrome; save prompt, answer, screenshot              gate: every AI line has a run
-3 script     research, several concepts, critics, refine                         gate: SOURABH APPROVES the text
+3 script     reel-script skill (writers, blind critics, merge)                    gate: SOURABH APPROVES the text
 4 voice      eleven_dialogue.py -> split_take.py -> timing.json                  gate: judge agent + edges quiet
              complete audio on a listening page                                   gate: SOURABH APPROVES the audio
 5 storyboard director agent + critic (shots, silent beats, sound, safe zones)   gate: critic 8/10
 6 art        sheets -> 2x2 grids -> crop -> upscale_art.sh                        gate: contact sheet checked
              talking panels -> one mouth grid each -> align_mouths.py            gate: check.png clean
-7 sound      free SFX (Commons CC0/PD, Kenney CC0, synthesized) + MacLeod music
+7 sound      reel-sound skill (sound sheet, free SFX, CC BY music, one reel-wide mix)
 8 scenes     make_specs.py, 4 parallel scene agents                               gate: each snapshotted, lint 0
 9 render     draft -> fresh reviewer -> fixes (x2 to 3) -> pre-publish -> final  gate: postable, aim 8/10
                                                                                   gate: safe-zone sheet clean
@@ -44,17 +44,16 @@ Improve this file after every reel.
 11 caption   publish.md (docs/research/captions.md)
 12 post      Chrome, instagram.com; credit in the caption; stop at Share          gate: live on the profile
 13 youtube   only after he approves the Instagram MP4; subscribe ending; stop at Publish
+14 clean     once live: scripts/clean_reel.sh projects/<reel> --yes (frees renders, drafts)
 ```
 **Audio is final before any video work starts.** Sourabh reviews the script (text), the audio
 (listening page) and then only the finished MP4.
 
 ### 2 and 3. Run and script
-- Read `references/script-rules.md` first, every time.
+- Load the **reel-script** skill first, every time (story, language, emotion, process).
 - Line format: `[SPEAKER, mood, pace] text` (SPEAKER = a key of `brand/voice/cast.json`),
   plus `# SEE:` visual notes, `# HOLD n` (silence after a line) and `# LEAD n` (silence before
   the first line, for an establishing shot). Keep `script-roman.txt` in step with `script-hi.txt`.
-- Script concepts as a small workflow: three writers with different comedy engines, two critics,
-  merge. Critics use CLAUDE.md, `script-rules.md` and the comedy research as the rubric.
 
 ### 4. Voice (cast in `brand/voice/cast.json`)
 ```bash
@@ -81,6 +80,11 @@ python3 scripts/eleven_dialogue.py projects/<reel>/script-hi.txt projects/<reel>
   fridge remake). Mark the new lines NEW on the listening page.
 
 ### 5. Storyboard
+- **REQUIRED:** the director agent and the critic load the `reel-direction` skill first (scene plan, new characters,
+  comedy staging, 9:16 composition, panel wording, storyboard check).
+- **Camera with a reason (Sourabh, 2026-10-12, reel five experiment):** an angle changes only when the story's point of
+  view changes; at most one camera move per scene (a tilt that IS the reveal, a push toward the moment that matters).
+  A moving shot needs its own single upscaled image larger than the frame. Record what the angles did in LEARNINGS.
 - A director agent writes `storyboard.md` from `docs/research/filmmaking-shorts.md`: every shot
   with time, background, shot size, expression, camera move, sticker, SFX and music cue; silent
   beats (establishing heat, a "trapped" look left and right, a frozen reaction); the ART LIST in
@@ -88,6 +92,26 @@ python3 scripts/eleven_dialogue.py projects/<reel>/script-hi.txt projects/<reel>
 - Silent beats become `# HOLD` / `# LEAD` lines and a re-split: no re-recording.
 
 ### 6. Art (ChatGPT image, the art chat in `brand/characters/README.md`)
+- **REQUIRED:** every art agent loads the `reel-art` skill (`.claude/skills/reel-art/SKILL.md`) before its first image, and every art brief says so.
+- **NEVER UPLOAD A WRONG IMAGE (Sourabh's hard rule, repeated many times on 2026-10-07).** To fix a panel, never upload
+  that panel or any image (or crop) that contains the mistake: ChatGPT copies it and the same error comes back. Upload only
+  character-free backgrounds and the character sheets; describe the pose in words (which hand, where, how it holds what);
+  to place a character into a scene, give ChatGPT the character-free background AND a correct character/costume reference
+  in one message and let ChatGPT draw her into it (Sourabh, 2026-10-07: local compositing of separately drawn pieces
+  looked wrong and wasted time); local compositing only for tiny props. Before every upload,
+  name the file and confirm it has no mistake in it. Every art-agent brief repeats this rule.
+- **Pack images:** full panels 4 per 2x2 grid, small fixes (faces, mouths, inserts) 6 to 8 per image; count before generating.
+- **Physics and seams:** for every panel, which hand holds what and would it really work; diff every patched panel
+  against its pre-edit file (changes only inside the intended box, no straight seam lines).
+- **FRAMING GATE (Sourabh's standing rule; he must never have to repeat it).** Characters fill at most about
+  half the frame; the room, house or street always shows; camera push-ins end at or under 1.10x (exception, 2026-10-12: a moving shot over its own larger image may travel
+  further, marked `/* moving-shot */`, as long as the character stays at most half the frame at every moment). Never ask
+  for "waist-up" or "close" framing in an art prompt: talking panels are MEDIUM-WIDE (head to knees, character
+  about half the panel height, room on both sides). A small lip flap is the accepted trade-off (reel four,
+  2026-10-02: waist-up prompts plus 1.2 to 1.3x pushes made Beta and Mummy fill 70 to 80 percent of the frame
+  and he caught it). Gate after the contact sheet: a separate checker agent judges ONLY framing on every
+  panel; any panel over half is redrawn before scenes start. Gate before every render:
+  `python3 scripts/check_framing.py projects/<reel>` must pass (it fails on any camera scale over 1.10).
 - **Characters fill at most about half the frame; the room, house or street always shows.**
   Medium or wide shots only, no face-filling close-ups. Push-ins on character shots at or
   under about 1.1x.
@@ -118,15 +142,10 @@ python3 scripts/eleven_dialogue.py projects/<reel>/script-hi.txt projects/<reel>
   download only after the new image's alt appears (a too-early fetch saved the previous grid).
 
 ### 7. Sound and music
-- SFX from Wikimedia Commons (CC0 / public domain / CC BY only, generic User-Agent, no personal
-  email), Kenney CC0 packs, or synthesized (numpy/ffmpeg). Never sites whose robots.txt forbids
-  audio downloads (BigSoundBank). Files in `media/sfx/` with `CREDITS.md`; `build_mix.py` looks
-  there before the shared library.
-- Music: Kevin MacLeod (incompetech, CC BY 4.0). A lively track for the fight, a lighter one for
-  the release, joined with a 0.6 s crossfade into ONE file of exactly the reel's length (rebuild
-  it whenever the length changes, or the mixer loops it). Keep the builder as a script with the
-  length and the switch point as variables (`media/sfx/make/music.sh` in the fridge remake);
-  `build_mix.py` plays a file within 1 s of the reel's length as it is (no trim, no loop).
+- Load the **reel-sound** router (sources and licences, order of work, sound sheet, modes), then its sub-skills:
+  **sound-ambience** (beds, outside heard from inside, pauses), **sound-sfx-comedy** (foley, hits, comic timing),
+  **sound-mix** (voices, music ducking, loudness, phone check). Commons downloads use a generic User-Agent (no personal email); files
+  go in `media/sfx/` with `CREDITS.md`, where `build_mix.py` looks before the shared library.
 
 ### 8. Scenes
 - `python3 scripts/make_specs.py projects/<reel>`; four agents in one message
@@ -148,6 +167,7 @@ node scripts/collect_sfx.mjs projects/<reel>/video > projects/<reel>/video/asset
 python3 scripts/build_mix.py projects/<reel> --music projects/<reel>/media/music/music-<name>.mp3
 python3 scripts/build_video.py projects/<reel>
 cd projects/<reel>/video && npx hyperframes lint
+python3 ../../../scripts/check_framing.py ..   # framing gate: must pass
 npx hyperframes render --quality standard --output ../out/draft-N.mp4
 npx hyperframes render --quality high --output ../out/final.mp4
 .claude/skills/reel/scripts/safe_zone_sheet.sh out/draft-N.mp4 /tmp/sheet.png   # every draft
@@ -156,6 +176,12 @@ npx hyperframes render --quality high --output ../out/final.mp4
   without Devanagari, state his deliberate choices so they are judged as executed). Picture-only
   fixes go straight to the scene agents; anything that changes his decisions (story, opening,
   audio) goes to him as a short choice with a recommendation.
+- **Anatomy check at full size** (reel four, 2026-10-03: Beta's headphone cup sat behind a bare ear, "two ears", and
+  passed the art agent and four reviews because contact sheets are too small to show it; it went out on YouTube).
+  The art agent and every reviewer crop each character's face and hands at full size: ears, eyes, fingers, phone
+  grip (screen toward the holder, never toward us), headphones, tears. "Headphones half on" prompts drew the near cup
+  behind the ear: ask for the near cup ON the ear. Reviewer scores are necessary, not sufficient: a lenient review
+  gave a hook 8.8 that Sourabh rated 6; I look at the key frames myself before he sees anything.
 - Safe zones: nothing that matters in y < 230, y > 1500, x > 940 between y 900 and 1500, or the
   60 px side margins, including during tilt and shake.
 
@@ -173,7 +199,18 @@ The title must read as natural Hindi on its own: no half-phrases.
   (#AIjugaad is the fixed brand tag). Never retell the video. No share/tag/comment asks.
 - The CC BY music credit is the caption's LAST line (researched 2026-09-30, see step 12).
 
-### 12. Post (Chrome, @sourabh.anime)
+### 12. Post (API first: `insta-upload` skill; Chrome is the fallback)
+- **Always the designed cover** via `--cover-url` (tmpfiles JPEG), never a video frame; open `cover.png` for Sourabh to
+  SEE before his go (reel five, 2026-10-13: he asked four times and was shown only a description). If the plan changes
+  (trial failed, re-post), redo the whole checklist: cover, caption, settings.
+- Trial reels: the API flag did not work (reel five went out normal); a trial goes through the phone app.
+
+- **Once the reel is live, clean up** (Sourabh, 2026-10-14): `.claude/skills/reel/scripts/clean_reel.sh
+  projects/<reel> --yes` deletes render frames, join-tmp and draft MP4/WAVs (~45 GB over five reels). It keeps
+  the final MP4s (Instagram re-compresses, so its download is not a master), art, voices, music and tracked code.
+
+#### 12b. Post in Chrome (fallback, @sourabh.anime)
+- Posting can go through the official API with the `insta-upload` skill; Chrome (below) remains the fallback.
 - instagram.com in his Chrome is logged in; several accounts are signed in, so check the top-right
   name is sourabh.anime (switch from the account switcher, no password). Create, Post.
 - **Upload with chrome-devtools** (`take_snapshot`, then `upload_file` on "Select From Computer"):
@@ -204,13 +241,17 @@ The title must read as natural Hindi on its own: no half-phrases.
 - Studio (chrome-devtools, his Chrome): switch to the channel first
   (`youtube.com/channel_switcher?next=https://studio.youtube.com/channel/UC6JqCn5_hmCc8SjBTrWXadA`;
   Studio opens on another channel by default). Set the title with `fill`, not select-all and type
-  (Studio prefills the file name and select-all missed it once: "final youtubeAaj..."). Upload, title (the caption's first line), description
+  (Studio prefills the file name and select-all missed it once: "final youtubeAaj..."). Follow the Scrapemill flow (`/Users/sourabh/Desktop/scrapeforge-videos/.claude/skills/youtube-publish/SKILL.md`):
+  save as Unlisted (if Studio leaves it a draft while checks run, Edit draft and save Unlisted again after
+  "Checks complete"), an independent agent verifies the logged-out page against publish-youtube.md, then he makes it
+  Public. Upload, title (the caption's first line), description
   (caveat, question, AI line, full MacLeod credit, hashtags), Not made for kids, paid promotion
   No, AI use No (animated), language Hindi, category Education (Sourabh). Upload
   `cover/cover.png` as the thumbnail BEFORE handing over (channel is phone-verified since
   2026-09-29); if an upload is ever refused, stop and tell him before he publishes. Stop at
-  Publish. After he publishes, do the rest yourself: post and pin the comment question (a scripted
-  or devtools click on "Pin" did not take on reel three; he pinned it; his YouTube flow notes are
+  Publish. After he publishes, do the rest yourself: post and pin the comment question (reel four, 2026-10-02:
+  worked via devtools: insertText into `ytd-commentbox #contenteditable-root`, the thread's action menu, Pin, then the
+  dialog's Pin; check "Pinned by @thesourabhanime"; reel three's click had not taken; his YouTube flow notes are
   still to come, so do not redesign this step before he gives them).
 
 ## Settings that matter
@@ -236,3 +277,18 @@ The title must read as natural Hindi on its own: no half-phrases.
   scene agents to check word times against the beat wav's loudness before timing a sticker.
 - Cover: build it as HTML (`cover/cover.html`, Baloo 2 from `video/assets/fonts`) and render with
   headless Chrome (`--headless=new --window-size=1080,1920 --screenshot`), so it can be edited.
+
+## Reel four lessons (2026-10-02, part 1 v8; v5 had scored 2/10)
+
+- **Emotional reels need two modes.** LIGHT (quick cuts, soft stickers) and SAD (shots 2 to 4 s, one or two long holds,
+  no stickers, pops, bouncy easing or comic sounds, cooler grade, real quiet sounds only). Research:
+  `docs/research/sad-emotion-visuals.md`, `sad-emotion-sound.md`, `emotional-shorts-pacing.md`; post-mortem in the
+  reel's `POSTMORTEM.md`. No tears: sadness in the face only. The voice track needs real pauses for the holds.
+- **Music and room sound:** the **reel-sound** router and its sub-skills (one reel-wide mix, crossfades, ducking, no looped tone).
+- **Never warp part of a still** (hand waves, sways, bobs shake the room); swap drawn poses or use whole-panel moves.
+  Gestures only on the speaker's own line; continuity of props and outfits across scenes.
+- **Agents do the work**, with a written builder brief and a fresh reviewer per scene and for the full reel; show him
+  only 8.5+. One Chrome user at a time; fresh ChatGPT chat per batch; time caps on art retries.
+- **Covers are posters:** an image that tells the conflict, the title plus one short curiosity hook, bold readable
+  font (audience mostly women 24 to 40), never cursive.
+- **Hook:** the first 3 s must carry the strongest image or question (part 1 opened on a calendar; he flagged it).

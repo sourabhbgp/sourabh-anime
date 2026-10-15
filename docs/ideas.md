@@ -19,6 +19,27 @@ informative series wait until the account has a real audience.
   relative or WhatsApp; Beta checks it with ChatGPT; "AI bhi galat ho sakta hai, asli news pe
   check karo". Can be played as a family argument ("Mausi ne bheja hai, sach hi hoga!").
 
+## Reel four candidates (2026-10-01, second list)
+
+Sourabh: do not copy a pattern from the analytics (the first list was all "rule-maker gets
+caught", built on reel three; rejected). Start from a real everyday problem in an Indian home
+where AI actually helps, like the AC and the dinner reels, and let each story find its own joke.
+
+- **Anniversary bhool gaye:** Papa remembers at 9 pm that today is the anniversary. Panic, no
+  gift, shops closing. Beta and ChatGPT write a wish or shayari in Papa's own words in a minute.
+- **Haldi ka daag:** wedding in two hours, haldi on Papa's only good white kurta. ChatGPT gives
+  a home fix with what is in the house.
+- **Tulsi sookh rahi hai:** Mummy's tulsi is turning yellow, everyone gets blamed. A photo to
+  ChatGPT: the cause (often too much water) and what to do.
+- **Bijli ka bill samjhao:** the bill doubled, Papa suspects everyone. ChatGPT reads the bill
+  photo in simple words (units, slab, why it jumped). Prop bill, made-up numbers.
+- **Chhutti ki application:** Papa needs leave for a family wedding and his draft to the boss
+  is a disaster. ChatGPT writes a polite one in seconds.
+- **Homework mein Papa fail:** Beta's maths homework, Papa insists he knows it, gets it wrong.
+  ChatGPT explains the method simply without just giving the answer.
+- **Goa ka plan, 20 hazaar mein:** everyone wants a different trip. ChatGPT plans three days on
+  a fixed budget.
+
 ## Everyday AI uses (from the campaign's first list)
 
 - A photo of the fridge becomes tonight's dinner plan (DONE: reel one)
@@ -38,3 +59,10 @@ informative series wait until the account has a real audience.
   - UPI "galti se paise bhej diye, wapas karo"
   - OTP share karne wala call ("OTP kisi ko nahi")
   - Job or lottery offer that asks for a fee first
+
+## Pipeline: faster, cheaper art (Sourabh, 2026-10-06, "later")
+ChatGPT in Chrome is the slow step (S7 v3: about 66 min for 15 images) and Plus has a daily image cap. Test later on
+five or six S8 edits, side by side with the ChatGPT art: (1) OpenAI API `gpt-image-1-mini` medium with a small spend
+limit (about $0.02 to $0.03 an image; gpt-image-2 medium about $0.07 with references, high about $0.19); (2) Qwen-Image-Edit
+(Apache 2.0) on a rented GPU for one hour (about $0.40 to $1 an hour), maybe with a LoRA trained on our ~230 panels.
+His Mac (M5, 16 GB) cannot run the big open models at a useful speed. Plus stays the default until a test wins.

@@ -1,0 +1,64 @@
+# Foley cues at REEL time (seconds). Paths relative to the project root.
+# columns: time  file  gain(linear)  [src_start  src_dur]   (src_dur makes a short trimmed cue with 0.08 s in / 0.12 s out fades)
+# Scene builders: add your lines under your scene header, then run video-v8/mix/mix.sh and video-v8/mix/slice.sh <n>.
+# --- S1 (0 to 19.17)
+6.30   media/sfx/saree-swish.mp3  0.45
+3.10   media/sfx/game-blips.mp3   0.12  2  0.5
+4.50   media/sfx/game-blips.mp3   0.12  5  0.5
+9.85   media/sfx/game-blips.mp3   0.12  8  0.5
+11.00  media/sfx/game-blips.mp3   0.12  11 0.5
+# --- S2 (19.17 to 40.13): S2-local times + 19.17
+19.34  media/sfx/make/kenney/kenney_interface-sounds/Audio/click_003.ogg  0.22
+19.84  media/sfx/make/kenney/kenney_interface-sounds/Audio/click_003.ogg  0.22
+36.15  media/sfx/make/kenney/kenney_rpg-audio/Audio/cloth1.ogg            0.35
+36.30  media/sfx/earring-tink.mp3                                         0.18
+38.67  media/sfx/make/kenney/kenney_impact-sounds/Audio/footstep_concrete_000.ogg 0.30
+39.12  media/sfx/make/kenney/kenney_impact-sounds/Audio/footstep_concrete_001.ogg 0.30
+39.57  media/sfx/make/kenney/kenney_impact-sounds/Audio/footstep_concrete_002.ogg 0.30
+# --- S3 to S8: add cues here
+# --- S3 (40.13 to 49.0): S3-local times + 40.13. Soft front door as she comes in, cloth as she bends, the box set on the table (7.30)
+40.15  media/sfx/door-close-soft.mp3                                      0.25
+47.25  media/sfx/make/kenney/kenney_rpg-audio/Audio/cloth2.ogg            0.30
+47.43  media/sfx/make/kenney/kenney_impact-sounds/Audio/impactWood_light_002.ogg 0.12
+# --- S4 (49.0 to 61.0, LONG 12 s version): silent. One quiet screen-off click at S4-local 6.9 (no buzz, no dings)
+55.90  media/sfx/make/kenney/kenney_interface-sounds/Audio/click_003.ogg  0.20
+# --- S5 (61.0 to 82.06): S5-local + 61.0. Muffled game shots under the ots cut-ins and his line (none after 70.6),
+#   then nothing 71.18 to 72.2 (true silence for foley and game), spoon set down on the pot, the game beep pulling him back,
+#   cloth as she bends, the covered plate set on his desk. Nothing on her lines.
+63.75  media/sfx/make/game-shot-1.wav  0.08
+64.15  media/sfx/make/game-shot-2.wav  0.07
+64.55  media/sfx/make/game-shot-3.wav  0.08
+66.55  media/sfx/make/game-shot-2.wav  0.06
+69.05  media/sfx/make/game-shot-1.wav  0.08
+69.40  media/sfx/make/game-shot-3.wav  0.07
+69.72  media/sfx/make/game-shot-2.wav  0.08
+70.55  media/sfx/make/game-shot-1.wav  0.06
+73.00  media/sfx/make/kenney/kenney_impact-sounds/Audio/impactMetal_light_001.ogg 0.12
+75.00  media/sfx/make/game-beep.wav    0.10
+75.25  media/sfx/make/game-beep.wav    0.08
+75.60  media/sfx/make/kenney/kenney_rpg-audio/Audio/cloth1.ogg            0.22
+76.20  media/sfx/make/kenney/kenney_impact-sounds/Audio/impactPlate_light_000.ogg 0.12
+# --- S6 (82.06 to 96.06, 14.0 s): silent. Light switch click at S6-local 0.9, screen-off click at 11.5 (both very soft)
+82.96  media/sfx/make/kenney/kenney_interface-sounds/Audio/switch_007.ogg 0.20  0  0.3
+93.56  media/sfx/make/kenney/kenney_interface-sounds/Audio/click_003.ogg  0.16
+# --- S7 (96.06 to 111.42): S7-local + 96.06. Loud game opening (three shots), a very soft phone buzz as the desk phone
+#   lights, the game dropping under the voice note, cloth as the headphones come off (3.15), two far muffled hits while
+#   he is frozen, then nothing; a soft steel clink as he lifts the cover (11.70, the lift cut). The echoes are in the voice track.
+96.14  media/sfx/make/game-shot-1.wav  0.10
+96.39  media/sfx/make/game-shot-3.wav  0.09
+96.46  media/sfx/phone-buzz.mp3        0.08
+96.64  media/sfx/make/game-shot-2.wav  0.10
+97.36  media/sfx/make/game-shot-1.wav  0.05
+98.16  media/sfx/make/game-shot-3.wav  0.04
+98.81  media/sfx/make/game-shot-2.wav  0.035
+99.21  media/sfx/make/kenney/kenney_rpg-audio/Audio/cloth1.ogg            0.18
+99.36  media/sfx/make/game-shot-1.wav  0.025
+99.56  media/sfx/make/game-shot-2.wav  0.02
+107.76 media/sfx/make/kenney/kenney_impact-sounds/Audio/impactMetal_light_000.ogg 0.10
+# --- S8 (112.92 to 133.59): S8-local + 112.92. Clock shot 0.0 to 3.7 only: four faint one-shot ticks (tick, tock) on the
+#   second hand's steps at S8-local 0.4, 1.4, 2.4, 3.4. Each trim starts 0.10 s before its transient (past the 0.08 s fade-in),
+#   so the line time is the step minus 0.10. Nothing else (the narrator and the music carry the rest).
+113.22 media/sfx/clock-tick.mp3  0.08  0.90  0.30
+114.22 media/sfx/clock-tick.mp3  0.08  0.40  0.30
+115.22 media/sfx/clock-tick.mp3  0.08  0.90  0.30
+116.22 media/sfx/clock-tick.mp3  0.08  0.40  0.30

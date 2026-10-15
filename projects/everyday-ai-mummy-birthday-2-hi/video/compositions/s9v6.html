@@ -1,0 +1,231 @@
+<!doctype html>
+<html><head><meta charset="UTF-8" /></head><body>
+<template>
+<style>
+[id="s9v6-root"] { position: absolute; inset: 0; }
+@font-face { font-family: "Baloo 2"; font-weight: 800; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); }
+@font-face { font-family: "Gaegu"; font-weight: 700; src: url("assets/fonts/gaegu-700.ttf") format("truetype"); }
+.stage { position: absolute; inset: 0; overflow: hidden; background: #05060C; }
+.shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+.kb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.kb img.panel { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; }
+.glow { position: absolute; inset: 0; mix-blend-mode: screen; }
+.cool { position: absolute; inset: 0; background: #6E7FB8; mix-blend-mode: multiply; }
+.vig { position: absolute; inset: 0; background: radial-gradient(ellipse 760px 1150px at 50% 52%, rgba(6,8,20,0) 58%, rgba(6,8,20,.42) 100%); }
+.dark { position: absolute; inset: 0; background: #000; }
+.hdsp { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.mwrap { position: absolute; inset: 0; -webkit-mask-size: 100% 100%; mask-size: 100% 100%; }
+.mfill { position: absolute; inset: 0; background: radial-gradient(ellipse 60% 55% at 50% 45%, #B4CBF0 0%, #9DB8E8 55%, #8AA6DA 100%); }
+.mnoise { position: absolute; inset: 0; opacity: .07; mix-blend-mode: overlay;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='7'/></filter><rect width='240' height='240' filter='url(%23n)'/></svg>"); }
+.moff { position: absolute; inset: 0; background: #05070C; }
+.lbl { position: absolute; left: 0; top: 0; transform-origin: 0 0; mix-blend-mode: multiply; display: flex; align-items: center;
+  justify-content: center; font-family: "Gaegu", sans-serif; font-weight: 700; color: #23367A; white-space: nowrap; }
+.stamp { position: absolute; left: 80px; font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 64px; line-height: 72px;
+  color: #FFC46B; background: rgba(20,14,30,.55); border-radius: 22px; padding: 14px 24px 8px; text-shadow: 0 3px 14px rgba(0,0,0,.5); }
+.mouth { position: absolute; display: block; }
+@font-face { font-family: "Baloo 2"; font-weight: 600; src: url("assets/fonts/baloo2-latin-600.woff2") format("woff2"); }
+/* END CARD: the PART 2 title family (S1): Baloo 2, the thin gold rule; stage level, outside every push */
+.egrad { position: absolute; left: 0; top: 880px; width: 1080px; height: 1040px; background: linear-gradient(180deg, rgba(6,6,14,0) 0%, rgba(6,6,14,.45) 18%, rgba(6,6,14,.78) 34%, rgba(6,6,14,.86) 55%, rgba(6,6,14,.90) 100%); }
+.ecard { position: absolute; left: 60px; width: 880px; top: 1120px; text-align: center; font-family: "Baloo 2", sans-serif; }
+.elab { font-weight: 800; font-size: 38px; line-height: 44px; letter-spacing: 8px; color: #FFC46B; padding-left: 8px; text-shadow: 0 2px 10px rgba(0,0,0,.6); }
+.erule { height: 6px; width: 220px; margin: 16px auto 0; border-radius: 3px; background: #FFC46B; }
+.eq { font-weight: 800; font-size: 68px; line-height: 80px; margin-top: 22px; color: #FFF4E6; text-shadow: 0 4px 22px rgba(0,0,0,.7); }
+.epill { display: inline-flex; align-items: center; gap: 14px; margin-top: 28px; padding: 16px 40px 12px 30px; border-radius: 60px; background: #FFFFFF;
+  box-shadow: 0 8px 28px rgba(0,0,0,.45); font-size: 46px; line-height: 56px; color: #1E1830; white-space: nowrap; }
+.epill .eheart { flex: none; margin-top: -4px; }
+.epill .ef { font-weight: 800; }
+.epill .eh { font-weight: 600; color: #4A3F63; margin-left: 4px; }
+</style>
+<div id="s9v6-root" data-composition-id="s9v6" data-width="1080" data-height="1920">
+<div class="stage">
+<!-- qt: quiet = p2/p2s8-two-quiet 0.00 to 1.40: the laugh gone: both look down, nobody moves (the bed fades out, then true silence) -->
+<div class="shot" id="s9v6-qt" style="opacity:1"><div class="kb" id="s9v6-qtkb">
+  <img class="panel" src="assets/img/p2/p2s8-two-quiet.png" alt="" />
+  <div class="cool" style="opacity:0.03"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- hs: spoonhold = p2/p2s8-two-spoon 1.40 to 3.10: still the mother: she holds the spoon out to him, handle first, a 'khaana kha' look -->
+<div class="shot" id="s9v6-hs" style="opacity:0"><div class="kb" id="s9v6-hskb">
+  <img class="panel" src="assets/img/p2/p2s8-two-spoon.png" alt="" />
+  <div class="cool" style="opacity:0.03"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- mc: mic = p2/p2s9-mic 3.10 to 4.40: the spoon is a mic now (the take and turn on the cut): eyes shut, hand on heart -->
+<div class="shot" id="s9v6-mc" style="opacity:0"><div class="kb" id="s9v6-mckb">
+  <img class="panel" src="assets/img/p2/p2s9-mic.png" alt="" />
+  <div class="cool" style="opacity:0.03"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- yk: low = p2/p2s9-low 4.40 to 5.60: her 'ye kya?': confused, brows knit, the card in her hand -->
+<div class="shot" id="s9v6-yk" style="opacity:0"><div class="kb" id="s9v6-ykkb">
+  <img class="panel" src="assets/img/p2/p2s9-low.png" alt="" />
+  <div class="cool" style="opacity:0.03"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- ma: mic-ahem = p2/p2s9-mic-ahem 5.60 to 6.56: back on him: the AHEM (throat clear 5.80); rides straight into the song -->
+<div class="shot" id="s9v6-ma" style="opacity:0"><div class="kb" id="s9v6-makb">
+  <img class="panel" src="assets/img/p2/p2s9-mic-ahem.png" alt="" />
+  <div class="cool" style="opacity:0.03"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- kn: kneel = p2/p2s9-kneel 6.56 to 7.76: L1, WIDE: down on one knee (thump on the cut): Hap-py birth- -->
+<div class="shot" id="s9v6-kn" style="opacity:0"><div class="kb" id="s9v6-knkb">
+  <img class="panel" src="assets/img/p2/p2s9-kneel.png" alt="" />
+  <img class="mouth" id="s9v6-knm0" src="assets/img/mouths/p2s9-kneel/mouth0.png" style="left:155.8px;top:519.2px;width:311.5px;height:311.5px;opacity:1" alt="" /><img class="mouth" id="s9v6-knm1" src="assets/img/mouths/p2s9-kneel/mouth1.png" style="left:155.8px;top:519.2px;width:311.5px;height:311.5px;opacity:0" alt="" /><img class="mouth" id="s9v6-knm2" src="assets/img/mouths/p2s9-kneel/mouth2.png" style="left:155.8px;top:519.2px;width:311.5px;height:311.5px;opacity:0" alt="" /><img class="mouth" id="s9v6-knm3" src="assets/img/mouths/p2s9-kneel/mouth3.png" style="left:155.8px;top:519.2px;width:311.5px;height:311.5px;opacity:0" alt="" />
+  <div class="cool" style="opacity:0.03"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- hr: hero = p2/p2s9-hero 7.76 to 9.30: L1: -day Mum-my... the grand held note, eyes shut, chin up -->
+<div class="shot" id="s9v6-hr" style="opacity:0"><div class="kb" id="s9v6-hrkb">
+  <img class="panel" src="assets/img/p2/p2s9-hero.png" alt="" />
+  <img class="mouth" id="s9v6-hrm0" src="assets/img/mouths/p2s9-hero/mouth0.png" style="left:389.9px;top:315.1px;width:300.1px;height:300.1px;opacity:1" alt="" /><img class="mouth" id="s9v6-hrm1" src="assets/img/mouths/p2s9-hero/mouth1.png" style="left:389.9px;top:315.1px;width:300.1px;height:300.1px;opacity:0" alt="" /><img class="mouth" id="s9v6-hrm2" src="assets/img/mouths/p2s9-hero/mouth2.png" style="left:389.9px;top:315.1px;width:300.1px;height:300.1px;opacity:0" alt="" /><img class="mouth" id="s9v6-hrm3" src="assets/img/mouths/p2s9-hero/mouth3.png" style="left:389.9px;top:315.1px;width:300.1px;height:300.1px;opacity:0" alt="" />
+  <div class="cool" style="opacity:0.03"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- sd: side = p2/p2s9-side 9.30 to 11.30: L2 on HIM: (-my) Class 2 mein jo ba-: proud, his LEFT hand points at the card -->
+<div class="shot" id="s9v6-sd" style="opacity:0"><div class="kb" id="s9v6-sdkb">
+  <img class="panel" src="assets/img/p2/p2s9-side.png" alt="" />
+  <img class="mouth" id="s9v6-sdm0" src="assets/img/mouths/p2s9-side/mouth0.png" style="left:322.4px;top:487.7px;width:300.1px;height:300.1px;opacity:1" alt="" /><img class="mouth" id="s9v6-sdm1" src="assets/img/mouths/p2s9-side/mouth1.png" style="left:322.4px;top:487.7px;width:300.1px;height:300.1px;opacity:0" alt="" /><img class="mouth" id="s9v6-sdm2" src="assets/img/mouths/p2s9-side/mouth2.png" style="left:322.4px;top:487.7px;width:300.1px;height:300.1px;opacity:0" alt="" /><img class="mouth" id="s9v6-sdm3" src="assets/img/mouths/p2s9-side/mouth3.png" style="left:322.4px;top:487.7px;width:300.1px;height:300.1px;opacity:0" alt="" />
+  <div class="cool" style="opacity:0.03"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- lo: low-glance = p2/p2s9-low-glance 11.30 to 12.50: HER REACTION 1: confused, eyes to the card, on the held -ya (the end of L2) and the gap -->
+<div class="shot" id="s9v6-lo" style="opacity:0"><div class="kb" id="s9v6-lokb">
+  <img class="panel" src="assets/img/p2/p2s9-low-glance.png" alt="" />
+  <div class="cool" style="opacity:0.03"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- hw: hero-wink = p2/p2s9-hero-wink 12.50 to 13.70: L3 on HIM: Aaj bhi wahi: the cheeky WINK -->
+<div class="shot" id="s9v6-hw" style="opacity:0"><div class="kb" id="s9v6-hwkb">
+  <img class="panel" src="assets/img/p2/p2s9-hero-wink.png" alt="" />
+  <img class="mouth" id="s9v6-hwm0" src="assets/img/mouths/p2s9-hero-wink/mouth0.png" style="left:389.9px;top:315.1px;width:300.1px;height:300.1px;opacity:1" alt="" /><img class="mouth" id="s9v6-hwm1" src="assets/img/mouths/p2s9-hero-wink/mouth1.png" style="left:389.9px;top:315.1px;width:300.1px;height:300.1px;opacity:0" alt="" /><img class="mouth" id="s9v6-hwm2" src="assets/img/mouths/p2s9-hero-wink/mouth2.png" style="left:389.9px;top:315.1px;width:300.1px;height:300.1px;opacity:0" alt="" /><img class="mouth" id="s9v6-hwm3" src="assets/img/mouths/p2s9-hero-wink/mouth3.png" style="left:389.9px;top:315.1px;width:300.1px;height:300.1px;opacity:0" alt="" />
+  <div class="cool" style="opacity:0.03"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- tw: low-twitch = p2/p2s9-low-twitch 13.70 to 14.90: HER REACTION 2 on the end of L3 (banaya) and the gap: LIPS TWITCH, then the EYEBROW UP (face swap 11.40) -->
+<div class="shot" id="s9v6-tw" style="opacity:0"><div class="kb" id="s9v6-twkb">
+  <img class="panel" src="assets/img/p2/p2s9-low-twitch.png" alt="" />
+  <div id="s9v6-twd0" style="position:absolute;inset:0;opacity:0"><img class="panel" src="assets/img/p2/p2s9-low-brow.png" alt="" /></div>
+  <div class="cool" style="opacity:0.03"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- sg: sing = p2/p2s9-sing 14.90 to 17.70: L4 on HIM, one close: Kyunki drawing (sing + flap); the STRAIN on karna and the pause; ab tak (flap); the PEEK on na aaya and the crack -->
+<div class="shot" id="s9v6-sg" style="opacity:0"><div class="kb" id="s9v6-sgkb">
+  <img class="panel" src="assets/img/p2/p2s9-sing.png" alt="" />
+  <img class="mouth" id="s9v6-sgm0" src="assets/img/mouths/p2s9-sing/mouth0.png" style="left:285.0px;top:285.0px;width:375.0px;height:375.0px;opacity:1" alt="" /><img class="mouth" id="s9v6-sgm1" src="assets/img/mouths/p2s9-sing/mouth1.png" style="left:285.0px;top:285.0px;width:375.0px;height:375.0px;opacity:0" alt="" /><img class="mouth" id="s9v6-sgm2" src="assets/img/mouths/p2s9-sing/mouth2.png" style="left:285.0px;top:285.0px;width:375.0px;height:375.0px;opacity:0" alt="" /><img class="mouth" id="s9v6-sgm3" src="assets/img/mouths/p2s9-sing/mouth3.png" style="left:285.0px;top:285.0px;width:375.0px;height:375.0px;opacity:0" alt="" />
+  <div id="s9v6-sgd0" style="position:absolute;inset:0;opacity:0"><img class="panel" src="assets/img/p2/p2s9-sing-strain.png" alt="" /></div>
+  <div id="s9v6-sgd1" style="position:absolute;inset:0;opacity:0"><img class="panel" src="assets/img/p2/p2s9-sing-peek.png" alt="" /></div>
+  <div class="cool" style="opacity:0.03"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- e1: ears = p2/p2s9-ears 17.70 to 19.20: HER REACTION 3, BREAKING INTO LAUGHTER: ears shut; Bas karo, beta... -->
+<div class="shot" id="s9v6-e1" style="opacity:0"><div class="kb" id="s9v6-e1kb">
+  <img class="panel" src="assets/img/p2/p2s9-ears.png" alt="" />
+  <img class="mouth" id="s9v6-e1m0" src="assets/img/mouths/p2s9-ears/mouth0.png" style="left:517.5px;top:405.2px;width:285.1px;height:285.1px;opacity:1" alt="" /><img class="mouth" id="s9v6-e1m1" src="assets/img/mouths/p2s9-ears/mouth1.png" style="left:517.5px;top:405.2px;width:285.1px;height:285.1px;opacity:0" alt="" /><img class="mouth" id="s9v6-e1m2" src="assets/img/mouths/p2s9-ears/mouth2.png" style="left:517.5px;top:405.2px;width:285.1px;height:285.1px;opacity:0" alt="" /><img class="mouth" id="s9v6-e1m3" src="assets/img/mouths/p2s9-ears/mouth3.png" style="left:517.5px;top:405.2px;width:285.1px;height:285.1px;opacity:0" alt="" />
+  <div class="cool" style="opacity:0.03"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- ct: sing-caught = p2/p2s9-sing-caught 19.20 to 19.84: CAUGHT: eyes open, sheepish (in the pause between her two lines) -->
+<div class="shot" id="s9v6-ct" style="opacity:0"><div class="kb" id="s9v6-ctkb">
+  <img class="panel" src="assets/img/p2/p2s9-sing-caught.png" alt="" />
+  <div class="cool" style="opacity:0.03"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- e2: ears = p2/p2s9-ears 19.84 to 22.30: ...toh tum game hi khel lo! -->
+<div class="shot" id="s9v6-e2" style="opacity:0"><div class="kb" id="s9v6-e2kb">
+  <img class="panel" src="assets/img/p2/p2s9-ears.png" alt="" />
+  <img class="mouth" id="s9v6-e2m0" src="assets/img/mouths/p2s9-ears/mouth0.png" style="left:517.5px;top:405.2px;width:285.1px;height:285.1px;opacity:1" alt="" /><img class="mouth" id="s9v6-e2m1" src="assets/img/mouths/p2s9-ears/mouth1.png" style="left:517.5px;top:405.2px;width:285.1px;height:285.1px;opacity:0" alt="" /><img class="mouth" id="s9v6-e2m2" src="assets/img/mouths/p2s9-ears/mouth2.png" style="left:517.5px;top:405.2px;width:285.1px;height:285.1px;opacity:0" alt="" /><img class="mouth" id="s9v6-e2m3" src="assets/img/mouths/p2s9-ears/mouth3.png" style="left:517.5px;top:405.2px;width:285.1px;height:285.1px;opacity:0" alt="" />
+  <div class="cool" style="opacity:0.03"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- pl: pull = p2/p2s9-pull 22.30 to 32.73: the ear pull (art mirrored, accepted: card in her LEFT, pinch with her RIGHT): tug 19.90, ease 20.75, tug 21.50 and hold under the narrator and the end card -->
+<div class="shot" id="s9v6-pl" style="opacity:0"><div class="kb" id="s9v6-plkb">
+  <img class="panel" src="assets/img/p2/p2s9-pull.png" alt="" />
+  <div id="s9v6-pld0" style="position:absolute;inset:0;opacity:0"><img class="panel" src="assets/img/p2/p2s9-pull-b.png" alt="" /></div>
+  <div id="s9v6-pld1" style="position:absolute;inset:0;opacity:0"><img class="panel" src="assets/img/p2/p2s9-pull-b.png" alt="" /></div>
+  <div class="cool" style="opacity:0.03"></div>
+  <div class="vig"></div>
+</div></div>
+<div class="egrad" id="s9v6-egrad"></div>
+<div class="ecard">
+  <div class="elab" id="s9v6-elab">COMMENT KARO</div>
+  <div class="erule" id="s9v6-erule"></div>
+  <div class="eq" id="s9v6-eq">Aapne Mummy ko last gift<br />kya diya tha?</div>
+  <div class="epill" id="s9v6-epill"><svg class="eheart" viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><path d="M12 21.2l-1.4-1.3C5.4 15.2 2 12.1 2 8.3 2 5.2 4.4 2.8 7.5 2.8c1.7 0 3.4.8 4.5 2.1 1.1-1.3 2.8-2.1 4.5-2.1 3.1 0 5.5 2.4 5.5 5.5 0 3.8-3.4 6.9-8.6 11.6L12 21.2z" fill="#E0475B"/></svg><span class="ef">Follow</span><span class="eh">@sourabh.anime</span></div>
+</div>
+</div></div>
+<script>
+window.__timelines = window.__timelines || {};
+(function () {
+  // generated by video-p2/s9/make_s9.py (edit there). 32.7333 s; S9 0.00 = the end of S7; the song at 5.8 s, the narrator at 22.45 s.
+  const SID = "s9v6", DUR = 32.7333;
+  const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+  const tl = gsap.timeline({ paused: true });
+  const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+
+  // ---- hard cuts
+  const SHOTS = [["qt", 0.0, 1.4], ["hs", 1.4, 3.1], ["mc", 3.1, 4.4], ["yk", 4.4, 5.6], ["ma", 5.6, 6.56], ["kn", 6.56, 7.76], ["hr", 7.76, 9.3], ["sd", 9.3, 11.3], ["lo", 11.3, 12.5], ["hw", 12.5, 13.7], ["tw", 13.7, 14.9], ["sg", 14.9, 17.7], ["e1", 17.7, 19.2], ["ct", 19.2, 19.84], ["e2", 19.84, 22.3], ["pl", 22.3, 32.733333333333334]];
+  SHOTS.forEach(([s, t0], i) => { set0(P(s), { opacity: i === 0 ? 1 : 0 }); if (i > 0) { tl.set(P(SHOTS[i - 1][0]), { opacity: 0 }, t0); tl.set(P(s), { opacity: 1 }, t0); } });
+
+  // ---- one slow whole-panel push per shot (all <= 1.10, sine)
+  gsap.set(P("qtkb"), { transformOrigin: "0px 0px" }); set0(P("qtkb"), { scale: 1.000, x: 0, y: 0 });
+  tl.to(P("qtkb"), { scale: 1.030, x: -32.4, y: 0, duration: 1.400, ease: "sine.inOut" }, 0.00);
+  gsap.set(P("hskb"), { transformOrigin: "0px 0px" }); set0(P("hskb"), { scale: 1.000, x: 0, y: 0 });
+  tl.to(P("hskb"), { scale: 1.040, x: -43.2, y: 0, duration: 1.700, ease: "sine.inOut" }, 1.40);
+  gsap.set(P("mckb"), { transformOrigin: "0px 0px" }); set0(P("mckb"), { scale: 1.000, x: 0, y: 0 });
+  tl.to(P("mckb"), { scale: 1.030, x: -32.4, y: 0, duration: 1.300, ease: "sine.inOut" }, 3.10);
+  gsap.set(P("ykkb"), { transformOrigin: "0px 0px" }); set0(P("ykkb"), { scale: 1.000, x: 0, y: 0 });
+  tl.to(P("ykkb"), { scale: 1.020, x: -21.6, y: 0, duration: 1.200, ease: "sine.inOut" }, 4.40);
+  gsap.set(P("makb"), { transformOrigin: "0px 0px" }); set0(P("makb"), { scale: 1.030, x: -32.4, y: 0 });
+  tl.to(P("makb"), { scale: 1.050, x: -54.0, y: 0, duration: 0.960, ease: "sine.inOut" }, 5.60);
+  gsap.set(P("knkb"), { transformOrigin: "0px 0px" }); set0(P("knkb"), { scale: 1.000, x: 0, y: 0 });
+  tl.to(P("knkb"), { scale: 1.020, x: -21.6, y: 0, duration: 1.200, ease: "sine.inOut" }, 6.56);
+  gsap.set(P("hrkb"), { transformOrigin: "0px 0px" }); set0(P("hrkb"), { scale: 1.000, x: 0, y: 0 });
+  tl.to(P("hrkb"), { scale: 1.040, x: -21.6, y: 0, duration: 1.540, ease: "sine.inOut" }, 7.76);
+  gsap.set(P("sdkb"), { transformOrigin: "0px 0px" }); set0(P("sdkb"), { scale: 1.000, x: 0, y: 0 });
+  tl.to(P("sdkb"), { scale: 1.040, x: -43.2, y: 0, duration: 2.000, ease: "sine.inOut" }, 9.30);
+  gsap.set(P("lokb"), { transformOrigin: "0px 0px" }); set0(P("lokb"), { scale: 1.000, x: 0, y: 0 });
+  tl.to(P("lokb"), { scale: 1.020, x: -21.6, y: 0, duration: 1.200, ease: "sine.inOut" }, 11.30);
+  gsap.set(P("hwkb"), { transformOrigin: "0px 0px" }); set0(P("hwkb"), { scale: 1.040, x: -21.6, y: 0 });
+  tl.to(P("hwkb"), { scale: 1.060, x: -32.4, y: 0, duration: 1.200, ease: "sine.inOut" }, 12.50);
+  gsap.set(P("twkb"), { transformOrigin: "0px 0px" }); set0(P("twkb"), { scale: 1.030, x: -32.4, y: 0 });
+  tl.to(P("twkb"), { scale: 1.050, x: -54.0, y: 0, duration: 1.200, ease: "sine.inOut" }, 13.70);
+  gsap.set(P("sgkb"), { transformOrigin: "0px 0px" }); set0(P("sgkb"), { scale: 1.040, x: 0, y: 0 });
+  tl.to(P("sgkb"), { scale: 1.090, x: 0, y: 0, duration: 2.800, ease: "sine.inOut" }, 14.90);
+  gsap.set(P("e1kb"), { transformOrigin: "0px 0px" }); set0(P("e1kb"), { scale: 1.000, x: 0, y: 0 });
+  tl.to(P("e1kb"), { scale: 1.040, x: -43.2, y: 0, duration: 1.500, ease: "sine.inOut" }, 17.70);
+  gsap.set(P("ctkb"), { transformOrigin: "0px 0px" }); set0(P("ctkb"), { scale: 1.060, x: 0, y: 0 });
+  tl.to(P("ctkb"), { scale: 1.080, x: 0, y: 0, duration: 0.640, ease: "sine.inOut" }, 19.20);
+  gsap.set(P("e2kb"), { transformOrigin: "0px 0px" }); set0(P("e2kb"), { scale: 1.040, x: -43.2, y: 0 });
+  tl.to(P("e2kb"), { scale: 1.070, x: -75.6, y: 0, duration: 2.460, ease: "sine.inOut" }, 19.84);
+  gsap.set(P("plkb"), { transformOrigin: "0px 0px" }); set0(P("plkb"), { scale: 1.000, x: 0, y: 0 });
+  tl.to(P("plkb"), { scale: 1.100, x: -42.5, y: 0, duration: 10.433, ease: "sine.inOut" }, 22.30);
+
+  // ---- drawn poses: hard swaps
+  set0(P("twd0"), { opacity: 0 }); tl.set(P("twd0"), { opacity: 1 }, 14.300);
+  set0(P("sgd0"), { opacity: 0 }); tl.set(P("sgd0"), { opacity: 1 }, 15.800); tl.set(P("sgd0"), { opacity: 0 }, 16.600);
+  set0(P("sgd1"), { opacity: 0 }); tl.set(P("sgd1"), { opacity: 1 }, 17.140);
+  set0(P("pld0"), { opacity: 0 }); tl.set(P("pld0"), { opacity: 1 }, 22.800); tl.set(P("pld0"), { opacity: 0 }, 23.650);
+  set0(P("pld1"), { opacity: 0 }); tl.set(P("pld1"), { opacity: 1 }, 24.400);
+
+  // ---- lip flap: only the on-screen singer / speaker, only on their own sound; mouth0 otherwise
+  const FLAPS = [["kn", 6.56, [0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 3, 3, 3, 3, 3, 3, 2, 2, 0, 0, 2, 2, 1, 1, 1, 1, 3, 3, 3, 3, 3, 3, 1, 1, 0, 0]], ["hr", 7.76, [2, 2, 3, 3, 1, 1, 3, 3, 3, 3, 3, 3, 1, 1, 1, 1, 3, 3, 3, 3, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 3, 3, 3, 3, 3, 3, 2, 2, 1, 1]], ["sd", 9.3, [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 3, 3, 1, 1, 3, 3, 1, 1, 1, 1, 2, 2, 3, 3, 1, 1, 2, 2, 1, 1, 3, 3, 3, 3, 1, 1, 2, 2, 1, 1, 2, 2, 3, 3, 1, 1, 2, 2, 2, 2, 2, 2, 3, 3, 1, 1]], ["hw", 12.5, [3, 3, 3, 3, 3, 3, 2, 2, 1, 1, 1, 1, 3, 3, 2, 2, 2, 2, 2, 2, 1, 1, 3, 3, 3, 3, 1, 1, 2, 2, 2, 2, 2, 2, 1, 1]], ["sg", 14.9, [2, 2, 2, 2, 0, 0, 2, 2, 1, 1, 0, 0, 3, 3, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 3, 3, 0, 0, 0, 0, 3, 3, 2, 2, 1, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]], ["e1", 17.7, [0, 2, 2, 2, 1, 1, 2, 2, 3, 3, 3, 3, 0, 0, 0, 0, 0, 0, 3, 3, 3, 3, 2, 2, 3, 3, 1, 1, 3, 3, 3, 3, 0, 0, 0, 0, 3, 3, 0, 0, 1, 1, 3, 3, 0]], ["e2", 19.84, [2, 2, 2, 2, 1, 1, 3, 3, 2, 2, 0, 0, 3, 3, 3, 3, 0, 0, 2, 2, 3, 3, 1, 1, 1, 1, 3, 3, 3, 3, 0, 0, 3, 3, 0, 0, 3, 3, 2, 2, 3, 3, 2, 2, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 1, 1, 3, 3, 3, 3, 1, 1, 2, 2, 3, 3, 3, 3, 3, 3, 1, 1, 1, 1]]];
+  FLAPS.forEach(([s, t0, st]) => {
+    const el = [0, 1, 2, 3].map((k) => P(s + "m" + k));
+    el.forEach((e, k) => set0(e, { opacity: k === 0 ? 1 : 0 }));
+    let prev = 0;
+    st.forEach((v, f) => { if (v === prev) return; el.forEach((e, k) => tl.set(e, { opacity: k === v ? 1 : 0 }, t0 + f / 30)); prev = v; });
+    el.forEach((e, k) => tl.set(e, { opacity: k === 0 ? 1 : 0 }, t0 + st.length / 30));
+  });
+
+  // ---- END CARD: the gradient rises, then label / rule / question (0.15 s apart) on "Comment mein batao"; the pill on "follow karo"
+  set0(P("egrad"), { opacity: 0, y: 60 }); tl.to(P("egrad"), { opacity: 1, y: 0, duration: 0.9, ease: "sine.inOut" }, 26.060);
+  [["elab", 0], ["erule", 0.15], ["eq", 0.30]].forEach(([k, d]) => { set0(P(k), { opacity: 0, y: 18 }); tl.to(P(k), { opacity: 1, y: 0, duration: 0.55, ease: "sine.out" }, 26.510 + d); });
+  set0(P("epill"), { opacity: 0, y: 18 }); tl.to(P("epill"), { opacity: 1, y: 0, duration: 0.55, ease: "sine.out" }, 31.190);
+
+  tl.set({}, {}, DUR);
+  window.__timelines[SID] = tl;
+})();
+</script>
+</template></body></html>

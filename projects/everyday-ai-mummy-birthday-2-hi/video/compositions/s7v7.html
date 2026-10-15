@@ -1,0 +1,277 @@
+<!doctype html>
+<html><head><meta charset="UTF-8" /></head><body>
+<template>
+<style>
+[id="s7v7-root"] { position: absolute; inset: 0; }
+@font-face { font-family: "Baloo 2"; font-weight: 800; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); }
+@font-face { font-family: "Gaegu"; font-weight: 700; src: url("assets/fonts/gaegu-700.ttf") format("truetype"); }
+.stage { position: absolute; inset: 0; overflow: hidden; background: #05060C; }
+.shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+.kb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.kb img.panel { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; }
+.glow { position: absolute; inset: 0; mix-blend-mode: screen; }
+.cool { position: absolute; inset: 0; background: #6E7FB8; mix-blend-mode: multiply; }
+.vig { position: absolute; inset: 0; background: radial-gradient(ellipse 760px 1150px at 50% 52%, rgba(6,8,20,0) 58%, rgba(6,8,20,.42) 100%); }
+.dark { position: absolute; inset: 0; background: #000; }
+.hdsp { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.mwrap { position: absolute; inset: 0; -webkit-mask-size: 100% 100%; mask-size: 100% 100%; }
+.mfill { position: absolute; inset: 0; background: radial-gradient(ellipse 60% 55% at 50% 45%, #B4CBF0 0%, #9DB8E8 55%, #8AA6DA 100%); }
+.mnoise { position: absolute; inset: 0; opacity: .07; mix-blend-mode: overlay;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='7'/></filter><rect width='240' height='240' filter='url(%23n)'/></svg>"); }
+.moff { position: absolute; inset: 0; background: #05070C; }
+.lbl { position: absolute; left: 0; top: 0; transform-origin: 0 0; mix-blend-mode: multiply; display: flex; align-items: center;
+  justify-content: center; font-family: "Gaegu", sans-serif; font-weight: 700; color: #23367A; white-space: nowrap; }
+.stamp { position: absolute; left: 80px; font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 64px; line-height: 72px;
+  color: #FFC46B; background: rgba(20,14,30,.55); border-radius: 22px; padding: 14px 24px 8px; text-shadow: 0 3px 14px rgba(0,0,0,.5); }
+.mouth { position: absolute; display: block; }
+</style>
+<div id="s7v7-root" data-composition-id="s7v7" data-width="1080" data-height="1920">
+<div class="stage">
+<!-- wo: p2/p2s7-door-worry 0.00 to 1.70: O1 + O2: the door flung open, worried and breathless, dupatta slipped; E5 hard swap 1.10: her eyes drop to his feet -->
+<div class="shot" id="s7v7-wo" style="opacity:1"><div class="kb" id="s7v7-wokb">
+  <img class="panel" src="assets/img/p2/p2s7-door-worry.png" alt="" />
+  <div id="s7v7-wod0" style="position:absolute;inset:0;opacity:0;-webkit-mask-image:radial-gradient(ellipse 125px 165px at 502px 576px, #000 70%, transparent 100%);mask-image:radial-gradient(ellipse 125px 165px at 502px 576px, #000 70%, transparent 100%);"><img class="panel" src="assets/img/p2/p2s7-door-down.png" alt="" /></div>
+  <div class="cool" style="opacity:0.04"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- lf: p2/p2s6-floor-pov 1.70 to 2.50: O3 HER POV: the dome upside down on the tiles, her door open, her lamp light across the floor (REVIEW-1 #1) -->
+<div class="shot" id="s7v7-lf" style="opacity:0"><div class="kb" id="s7v7-lfkb">
+  <img class="panel" src="assets/img/p2/p2s6-floor-pov.png" alt="" />
+  <div class="cool" style="opacity:0.04"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- po: p2/p2s6-open 2.50 to 3.40: O4 HER POV: the full plate, kheer untouched, both katli: he has not eaten -->
+<div class="shot" id="s7v7-po" style="opacity:0"><div class="kb" id="s7v7-pokb">
+  <img class="panel" src="assets/img/p2/p2s6-open.png" alt="" />
+  <div class="glow" style="background:linear-gradient(270deg, rgba(255,170,95,.62) 0%, rgba(255,160,85,.30) 45%, rgba(255,150,80,.06) 85%)"></div>
+  <div class="cool" style="opacity:0.04"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- ws: p2/p2s7-door-worry 3.40 to 4.60: O5: the worry softens into the tired small smile (face-only dissolve 3.70 to 4.20 to E3 = door-v4's own face) -->
+<div class="shot" id="s7v7-ws" style="opacity:0"><div class="kb" id="s7v7-wskb">
+  <div class="panel" style="position:absolute;inset:0;background:url(assets/img/p2/p2s7-door-worry.png) center/cover no-repeat"></div>
+  <div id="s7v7-wsd0" style="position:absolute;inset:0;opacity:0;-webkit-mask-image:radial-gradient(ellipse 125px 165px at 502px 576px, #000 70%, transparent 100%);mask-image:radial-gradient(ellipse 125px 165px at 502px 576px, #000 70%, transparent 100%);"><img class="panel" src="assets/img/p2/p2s7-door-v4-open.png" alt="" /></div>
+  <div class="cool" style="opacity:0.04"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- d1: p2/p2s7-door-v4 4.60 to 7.58: the put-on smile; Khaana kha liya, beta? -->
+<div class="shot" id="s7v7-d1" style="opacity:0"><div class="kb" id="s7v7-d1kb">
+  <img class="panel" src="assets/img/p2/p2s7-door-v4.png" alt="" />
+  <img class="mouth" id="s7v7-d1m0" src="assets/img/mouths/p2s7-door/mouth0.png" style="left:367.5px;top:468.8px;width:270.0px;height:270.0px;opacity:1" alt="" /><img class="mouth" id="s7v7-d1m1" src="assets/img/mouths/p2s7-door/mouth1.png" style="left:367.5px;top:468.8px;width:270.0px;height:270.0px;opacity:0" alt="" /><img class="mouth" id="s7v7-d1m2" src="assets/img/mouths/p2s7-door/mouth2.png" style="left:367.5px;top:468.8px;width:270.0px;height:270.0px;opacity:0" alt="" /><img class="mouth" id="s7v7-d1m3" src="assets/img/mouths/p2s7-door/mouth3.png" style="left:367.5px;top:468.8px;width:270.0px;height:270.0px;opacity:0" alt="" />
+  <div class="cool" style="opacity:0.04"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- ha: p2/p2s7-him 7.58 to 9.80: HIM: Abhi... nahi... (on screen, his mouth set) -->
+<div class="shot" id="s7v7-ha" style="opacity:0"><div class="kb" id="s7v7-hakb">
+  <img class="panel" src="assets/img/p2/p2s7-him.png" alt="" />
+  <img class="mouth" id="s7v7-ham0" src="assets/img/mouths/p2s7-him/mouth0.png" style="left:487.5px;top:548.2px;width:195.0px;height:195.0px;opacity:1" alt="" /><img class="mouth" id="s7v7-ham1" src="assets/img/mouths/p2s7-him/mouth1.png" style="left:487.5px;top:548.2px;width:195.0px;height:195.0px;opacity:0" alt="" /><img class="mouth" id="s7v7-ham2" src="assets/img/mouths/p2s7-him/mouth2.png" style="left:487.5px;top:548.2px;width:195.0px;height:195.0px;opacity:0" alt="" /><img class="mouth" id="s7v7-ham3" src="assets/img/mouths/p2s7-him/mouth3.png" style="left:487.5px;top:548.2px;width:195.0px;height:195.0px;opacity:0" alt="" />
+  <div class="cool" style="opacity:0.06"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- m1: p2/p2s7-mum-hand-v4 9.80 to 10.75: her listening face in the pause after his nahi... -->
+<div class="shot" id="s7v7-m1" style="opacity:0"><div class="kb" id="s7v7-m1kb">
+  <img class="panel" src="assets/img/p2/p2s7-mum-hand-v4.png" alt="" />
+  <div class="cool" style="opacity:0.03"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- h1: p2/p2s7-him 10.75 to 15.22: the gulp; Mummy, woh... shaam ko... main... (all on him) -->
+<div class="shot" id="s7v7-h1" style="opacity:0"><div class="kb" id="s7v7-h1kb">
+  <div class="panel" style="position:absolute;inset:0;background:url(assets/img/p2/p2s7-him.png) center/cover no-repeat"></div>
+  <img class="mouth" id="s7v7-h1m0" src="assets/img/mouths/p2s7-him/mouth0.png" style="left:487.5px;top:548.2px;width:195.0px;height:195.0px;opacity:1" alt="" /><img class="mouth" id="s7v7-h1m1" src="assets/img/mouths/p2s7-him/mouth1.png" style="left:487.5px;top:548.2px;width:195.0px;height:195.0px;opacity:0" alt="" /><img class="mouth" id="s7v7-h1m2" src="assets/img/mouths/p2s7-him/mouth2.png" style="left:487.5px;top:548.2px;width:195.0px;height:195.0px;opacity:0" alt="" /><img class="mouth" id="s7v7-h1m3" src="assets/img/mouths/p2s7-him/mouth3.png" style="left:487.5px;top:548.2px;width:195.0px;height:195.0px;opacity:0" alt="" />
+  <div class="cool" style="opacity:0.06"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- m2: p2/p2s7-mum-hand-v4 15.22 to 21.30: the pause (1.00 s), then Arre, koi baat nahi, beta... busy the na tum. Sab theek hai. -->
+<div class="shot" id="s7v7-m2" style="opacity:0"><div class="kb" id="s7v7-m2kb">
+  <div class="panel" style="position:absolute;inset:0;background:url(assets/img/p2/p2s7-mum-hand-v4.png) center/cover no-repeat"></div>
+  <img class="mouth" id="s7v7-m2m0" src="assets/img/mouths/p2s7-mum/mouth0.png" style="left:427.5px;top:472.5px;width:285.0px;height:285.0px;opacity:1" alt="" /><img class="mouth" id="s7v7-m2m1" src="assets/img/mouths/p2s7-mum/mouth1.png" style="left:427.5px;top:472.5px;width:285.0px;height:285.0px;opacity:0" alt="" /><img class="mouth" id="s7v7-m2m2" src="assets/img/mouths/p2s7-mum/mouth2.png" style="left:427.5px;top:472.5px;width:285.0px;height:285.0px;opacity:0" alt="" /><img class="mouth" id="s7v7-m2m3" src="assets/img/mouths/p2s7-mum/mouth3.png" style="left:427.5px;top:472.5px;width:285.0px;height:285.0px;opacity:0" alt="" />
+  <div class="cool" style="opacity:0.03"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- d2: p2/p2s7-door-concern-v4 21.30 to 24.00: concern held 1.29 s, then the bright Achha..., then her eyes drop to his hidden hand -->
+<div class="shot" id="s7v7-d2" style="opacity:0"><div class="kb" id="s7v7-d2kb">
+  <img class="panel" src="assets/img/p2/p2s7-door-concern-v4.png" alt="" />
+  <div id="s7v7-d2d0" style="position:absolute;inset:0;opacity:0;"><img class="panel" src="assets/img/p2/p2s7-door-tease-v4.png" alt="" /><img class="mouth" id="s7v7-d2d0m0" src="assets/img/mouths/p2s7-door-tease/mouth0.png" style="left:367.5px;top:468.8px;width:270.0px;height:270.0px;opacity:1" alt="" /><img class="mouth" id="s7v7-d2d0m1" src="assets/img/mouths/p2s7-door-tease/mouth1.png" style="left:367.5px;top:468.8px;width:270.0px;height:270.0px;opacity:0" alt="" /><img class="mouth" id="s7v7-d2d0m2" src="assets/img/mouths/p2s7-door-tease/mouth2.png" style="left:367.5px;top:468.8px;width:270.0px;height:270.0px;opacity:0" alt="" /><img class="mouth" id="s7v7-d2d0m3" src="assets/img/mouths/p2s7-door-tease/mouth3.png" style="left:367.5px;top:468.8px;width:270.0px;height:270.0px;opacity:0" alt="" /></div>
+  <div id="s7v7-d2d1" style="position:absolute;inset:0;opacity:0;"><img class="panel" src="assets/img/p2/p2s7-door-notice-v4.png" alt="" /><img class="mouth" id="s7v7-d2d1m0" src="assets/img/mouths/p2s7-door-notice/mouth0.png" style="left:367.5px;top:468.8px;width:270.0px;height:270.0px;opacity:1" alt="" /><img class="mouth" id="s7v7-d2d1m1" src="assets/img/mouths/p2s7-door-notice/mouth1.png" style="left:367.5px;top:468.8px;width:270.0px;height:270.0px;opacity:0" alt="" /><img class="mouth" id="s7v7-d2d1m2" src="assets/img/mouths/p2s7-door-notice/mouth2.png" style="left:367.5px;top:468.8px;width:270.0px;height:270.0px;opacity:0" alt="" /><img class="mouth" id="s7v7-d2d1m3" src="assets/img/mouths/p2s7-door-notice/mouth3.png" style="left:367.5px;top:468.8px;width:270.0px;height:270.0px;opacity:0" alt="" /></div>
+  <div class="cool" style="opacity:0.04"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- hi: p2/p2s7-hide-v4 24.00 to 25.06: INSERT: his hand presses the card out of sight (her laugh) -->
+<div class="shot" id="s7v7-hi" style="opacity:0"><div class="kb" id="s7v7-hikb">
+  <img class="panel" src="assets/img/p2/p2s7-hide-v4.png" alt="" />
+  <div class="cool" style="opacity:0.04"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- d3: p2/p2s7-door-tease-v4 25.06 to 27.00: ye peeche kya chhupa rahe ho? -->
+<div class="shot" id="s7v7-d3" style="opacity:0"><div class="kb" id="s7v7-d3kb">
+  <div class="panel" style="position:absolute;inset:0;background:url(assets/img/p2/p2s7-door-tease-v4.png) center/cover no-repeat"></div>
+  <img class="mouth" id="s7v7-d3m0" src="assets/img/mouths/p2s7-door-tease/mouth0.png" style="left:367.5px;top:468.8px;width:270.0px;height:270.0px;opacity:1" alt="" /><img class="mouth" id="s7v7-d3m1" src="assets/img/mouths/p2s7-door-tease/mouth1.png" style="left:367.5px;top:468.8px;width:270.0px;height:270.0px;opacity:0" alt="" /><img class="mouth" id="s7v7-d3m2" src="assets/img/mouths/p2s7-door-tease/mouth2.png" style="left:367.5px;top:468.8px;width:270.0px;height:270.0px;opacity:0" alt="" /><img class="mouth" id="s7v7-d3m3" src="assets/img/mouths/p2s7-door-tease/mouth3.png" style="left:367.5px;top:468.8px;width:270.0px;height:270.0px;opacity:0" alt="" />
+  <div class="cool" style="opacity:0.04"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- h3: p2/p2s7-him 27.00 to 27.80: caught; he looks up (held 0.40) -->
+<div class="shot" id="s7v7-h3" style="opacity:0"><div class="kb" id="s7v7-h3kb">
+  <div class="panel" style="position:absolute;inset:0;background:url(assets/img/p2/p2s7-him.png) center/cover no-repeat"></div>
+  <div id="s7v7-h3d0" style="position:absolute;inset:0;opacity:0;"><img class="panel" src="assets/img/p2/p2s7-him-up.png" alt="" /></div>
+  <div class="cool" style="opacity:0.06"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- ts: p2/p2s7-two-step-v4 27.80 to 28.80: the step to arm's length, the card lifted to his chest -->
+<div class="shot" id="s7v7-ts" style="opacity:0"><div class="kb" id="s7v7-tskb">
+  <img class="panel" src="assets/img/p2/p2s7-two-step-v4.png" alt="" />
+  <div class="cool" style="opacity:0.04"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- ph: p2/p2s7-pov-him 28.80 to 30.80: HER POV: the photo come alive, his breath only (fallback, no flap) -->
+<div class="shot" id="s7v7-ph" style="opacity:0"><div class="kb" id="s7v7-phkb">
+  <img class="panel" src="assets/img/p2/p2s7-pov-him.png" alt="" />
+  <div class="cool" style="opacity:0.03"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- of: p2/p2s7-ots2-offer-v4 30.80 to 32.75: LONG HOLD 2: Happy birthday... Mummy. over her face (as approved); her face moves -->
+<div class="shot" id="s7v7-of" style="opacity:0"><div class="kb" id="s7v7-ofkb">
+  <img class="panel" src="assets/img/p2/p2s7-ots2-offer-v4.png" alt="" />
+  <div id="s7v7-ofd0" style="position:absolute;inset:0;opacity:0;"><img class="panel" src="assets/img/p2/p2s7-ots2-offer-hb-v4.png" alt="" /></div>
+  <div class="cool" style="opacity:0.03"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- pg: p2/p2s7-pov-grin 32.75 to 34.25: THE GRIN (moved, v7): the photo, grown up, smiling, the card still in his hands; she takes it next -->
+<div class="shot" id="s7v7-pg" style="opacity:0"><div class="kb" id="s7v7-pgkb">
+  <img class="panel" src="assets/img/p2/p2s7-pov-grin.png" alt="" />
+  <div class="cool" style="opacity:0.03"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- tk: p2/p2s7-ots2-take 34.25 to 34.90: the take, same camera: four hands, her closed smile (her laugh) -->
+<div class="shot" id="s7v7-tk" style="opacity:0"><div class="kb" id="s7v7-tkkb">
+  <img class="panel" src="assets/img/p2/p2s7-ots2-take.png" alt="" />
+  <div class="cool" style="opacity:0.03"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- o2: p2/p2s7-ots2-v4 34.90 to 37.90: Thank you, thank you beta! bright; then her eyes go down to the card -->
+<div class="shot" id="s7v7-o2" style="opacity:0"><div class="kb" id="s7v7-o2kb">
+  <img class="panel" src="assets/img/p2/p2s7-ots2-v4.png" alt="" />
+  <img class="mouth" id="s7v7-o2m0" src="assets/img/mouths/p2s7-ots2/mouth0.png" style="left:563.5px;top:270.0px;width:469.6px;height:469.6px;opacity:1" alt="" /><img class="mouth" id="s7v7-o2m1" src="assets/img/mouths/p2s7-ots2/mouth1.png" style="left:563.5px;top:270.0px;width:469.6px;height:469.6px;opacity:0" alt="" /><img class="mouth" id="s7v7-o2m2" src="assets/img/mouths/p2s7-ots2/mouth2.png" style="left:563.5px;top:270.0px;width:469.6px;height:469.6px;opacity:0" alt="" /><img class="mouth" id="s7v7-o2m3" src="assets/img/mouths/p2s7-ots2/mouth3.png" style="left:563.5px;top:270.0px;width:469.6px;height:469.6px;opacity:0" alt="" />
+  <div id="s7v7-o2d0" style="position:absolute;inset:0;opacity:0;"><img class="panel" src="assets/img/p2/p2s7-ots2-down-v4.png" alt="" /></div>
+  <div class="cool" style="opacity:0.03"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- pc: p2/p2s7-pov-card 37.90 to 39.10: THE CARD FRONT: the viewer first (the held note) -->
+<div class="shot" id="s7v7-pc" style="opacity:0"><div class="kb" id="s7v7-pckb">
+  <img class="panel" src="assets/img/p2/p2s7-pov-card.png" alt="" />
+  <div class="vig"></div>
+</div></div>
+<!-- rc: p2/p2s7-ots2-recog-soft 39.10 to 41.30: LONG HOLD 3: recognition, moved not alarmed; the one silence -->
+<div class="shot" id="s7v7-rc" style="opacity:0"><div class="kb" id="s7v7-rckb">
+  <img class="panel" src="assets/img/p2/p2s7-ots2-recog-soft.png" alt="" />
+  <div class="cool" style="opacity:0.03"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- pt: p2/p2s7-pov-thumb 41.30 to 42.80: her thumb on the drawn boy's face -->
+<div class="shot" id="s7v7-pt" style="opacity:0"><div class="kb" id="s7v7-ptkb">
+  <img class="panel" src="assets/img/p2/p2s7-pov-thumb.png" alt="" />
+  <div class="vig"></div>
+</div></div>
+<!-- pr: p2/p2s7-ots2-press-v4 42.80 to 45.00: the card to her heart; she holds back tears; her eyes lift to him (hard swap 44.25) -->
+<div class="shot" id="s7v7-pr" style="opacity:0"><div class="kb" id="s7v7-prkb">
+  <img class="panel" src="assets/img/p2/p2s7-ots2-press-v4.png" alt="" />
+  <div id="s7v7-prd0" style="position:absolute;inset:0;opacity:0;"><img class="panel" src="assets/img/p2/p2s7-ots2-press-up-v4.png" alt="" /></div>
+  <div class="cool" style="opacity:0.03"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- pm: p2/p2s7-palm-v4b 45.00 to 48.40: THE PALM: palm-v4b held (her palm on his cheek, his face and small shy smile visible); the v4 -> v4b dissolve ghosted her hand and bangles, so dropped -->
+<div class="shot" id="s7v7-pm" style="opacity:0"><div class="kb" id="s7v7-pmkb">
+  <img class="panel" src="assets/img/p2/p2s7-palm-v4b.png" alt="" />
+  <div class="cool" style="opacity:0.04"></div>
+  <div class="vig"></div>
+</div></div>
+</div></div>
+<script>
+window.__timelines = window.__timelines || {};
+(function () {
+  // generated by video-p2/s7/make_s7v7.py (edit there). v7: opening 0 to 4.60, then v5 from 8.90 through Ms/Me (holds inserted), grin before the take, ends on the palm. 48.4 s; S7 0.00 = the end of S5; the approved voice at 5.29 s.
+  // SAD / quiet: sine easing only, no pops, no stickers; hard cuts; pose changes are drawn panels (hard swaps, face-only dissolves).
+  const SID = "s7v7", DUR = 48.4;
+  const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+  const tl = gsap.timeline({ paused: true });
+  const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+
+  // ---- hard cuts
+  const SHOTS = [["wo", 0.0, 1.7], ["lf", 1.7, 2.5], ["po", 2.5, 3.4], ["ws", 3.4, 4.6], ["d1", 4.6, 7.58], ["ha", 7.58, 9.8], ["m1", 9.8, 10.75], ["h1", 10.75, 15.22], ["m2", 15.22, 21.3], ["d2", 21.3, 24.0], ["hi", 24.0, 25.06], ["d3", 25.06, 27.0], ["h3", 27.0, 27.8], ["ts", 27.8, 28.8], ["ph", 28.8, 30.8], ["of", 30.8, 32.75], ["pg", 32.75, 34.25], ["tk", 34.25, 34.9], ["o2", 34.9, 37.9], ["pc", 37.9, 39.1], ["rc", 39.1, 41.3], ["pt", 41.3, 42.8], ["pr", 42.8, 45.0], ["pm", 45.0, 48.4]];
+  SHOTS.forEach(([s, t0], i) => { set0(P(s), { opacity: i === 0 ? 1 : 0 }); if (i > 0) { tl.set(P(SHOTS[i - 1][0]), { opacity: 0 }, t0); tl.set(P(s), { opacity: 1 }, t0); } });
+
+  // ---- one slow whole-panel move per shot (all <= 1.10)
+  gsap.set(P("wokb"), { transformOrigin: "0px 0px" }); set0(P("wokb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("wokb"), { scale: 1.03, x: 0, y: 0, duration: 1.70, ease: "sine.inOut" }, 0.00);
+  gsap.set(P("lfkb"), { transformOrigin: "0px 0px" }); set0(P("lfkb"), { scale: 1.04, x: -6.0, y: -76.8 });
+  tl.to(P("lfkb"), { scale: 1.07, x: -21.8, y: -134.4, duration: 0.80, ease: "sine.inOut" }, 1.70);
+  gsap.set(P("pokb"), { transformOrigin: "0px 0px" }); set0(P("pokb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("pokb"), { scale: 1.05, x: -54.0, y: -96.0, duration: 0.90, ease: "sine.inOut" }, 2.50);
+  gsap.set(P("wskb"), { transformOrigin: "0px 0px" }); set0(P("wskb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("wskb"), { scale: 1.04, x: 0, y: 0, duration: 1.20, ease: "sine.inOut" }, 3.40);
+  gsap.set(P("d1kb"), { transformOrigin: "0px 0px" }); set0(P("d1kb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("d1kb"), { scale: 1.04, x: 0, y: 0, duration: 2.98, ease: "sine.inOut" }, 4.60);
+  gsap.set(P("hakb"), { transformOrigin: "0px 0px" }); set0(P("hakb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("hakb"), { scale: 1.03, x: -32.4, y: 0, duration: 2.22, ease: "sine.inOut" }, 7.58);
+  gsap.set(P("m1kb"), { transformOrigin: "0px 0px" }); set0(P("m1kb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("m1kb"), { scale: 1.03, x: -32.4, y: 0, duration: 0.95, ease: "sine.inOut" }, 9.80);
+  gsap.set(P("h1kb"), { transformOrigin: "0px 0px" }); set0(P("h1kb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("h1kb"), { scale: 1.05, x: -54.0, y: 0, duration: 4.47, ease: "sine.inOut" }, 10.75);
+  gsap.set(P("m2kb"), { transformOrigin: "0px 0px" }); set0(P("m2kb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("m2kb"), { scale: 1.05, x: -54.0, y: 0, duration: 6.08, ease: "sine.inOut" }, 15.22);
+  gsap.set(P("d2kb"), { transformOrigin: "0px 0px" }); set0(P("d2kb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("d2kb"), { scale: 1.04, x: 0, y: 0, duration: 2.70, ease: "sine.inOut" }, 21.30);
+  gsap.set(P("hikb"), { transformOrigin: "0px 0px" }); set0(P("hikb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("hikb"), { scale: 1.06, x: 0, y: -115.2, duration: 1.06, ease: "sine.inOut" }, 24.00);
+  gsap.set(P("d3kb"), { transformOrigin: "0px 0px" }); set0(P("d3kb"), { scale: 1.04, x: 0, y: 0 });
+  tl.to(P("d3kb"), { scale: 1.06, x: 0, y: 0, duration: 1.94, ease: "sine.inOut" }, 25.06);
+  gsap.set(P("h3kb"), { transformOrigin: "0px 0px" }); set0(P("h3kb"), { scale: 1.07, x: -75.6, y: 0 });
+  tl.to(P("h3kb"), { scale: 1.09, x: -91.1, y: 0, duration: 0.80, ease: "sine.inOut" }, 27.00);
+  gsap.set(P("tskb"), { transformOrigin: "0px 0px" }); set0(P("tskb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("tskb"), { scale: 1.04, x: -43.2, y: 0, duration: 1.00, ease: "sine.inOut" }, 27.80);
+  gsap.set(P("phkb"), { transformOrigin: "0px 0px" }); set0(P("phkb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("phkb"), { scale: 1.03, x: -5.4, y: 0, duration: 2.00, ease: "sine.inOut" }, 28.80);
+  gsap.set(P("ofkb"), { transformOrigin: "0px 0px" }); set0(P("ofkb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("ofkb"), { scale: 1.04, x: -43.2, y: 0, duration: 1.95, ease: "sine.inOut" }, 30.80);
+  gsap.set(P("pgkb"), { transformOrigin: "0px 0px" }); set0(P("pgkb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("pgkb"), { scale: 1.04, x: 0, y: 0, duration: 1.50, ease: "sine.inOut" }, 32.75);
+  gsap.set(P("tkkb"), { transformOrigin: "0px 0px" }); set0(P("tkkb"), { scale: 1.04, x: -43.2, y: 0 });
+  tl.to(P("tkkb"), { scale: 1.05, x: -54.0, y: 0, duration: 0.65, ease: "sine.inOut" }, 34.25);
+  gsap.set(P("o2kb"), { transformOrigin: "0px 0px" }); set0(P("o2kb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("o2kb"), { scale: 1.04, x: -43.2, y: 0, duration: 3.00, ease: "sine.inOut" }, 34.90);
+  gsap.set(P("pckb"), { transformOrigin: "0px 0px" }); set0(P("pckb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("pckb"), { scale: 1.04, x: -21.6, y: -76.8, duration: 1.20, ease: "sine.inOut" }, 37.90);
+  gsap.set(P("rckb"), { transformOrigin: "0px 0px" }); set0(P("rckb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("rckb"), { scale: 1.03, x: -32.4, y: 0, duration: 2.20, ease: "sine.inOut" }, 39.10);
+  gsap.set(P("ptkb"), { transformOrigin: "0px 0px" }); set0(P("ptkb"), { scale: 1.03, x: -16.2, y: -57.6 });
+  tl.to(P("ptkb"), { scale: 1.06, x: 0, y: -115.2, duration: 1.50, ease: "sine.inOut" }, 41.30);
+  gsap.set(P("prkb"), { transformOrigin: "0px 0px" }); set0(P("prkb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("prkb"), { scale: 1.04, x: -43.2, y: 0, duration: 2.20, ease: "sine.inOut" }, 42.80);
+  gsap.set(P("pmkb"), { transformOrigin: "0px 0px" }); set0(P("pmkb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("pmkb"), { scale: 1.05, x: -16.0, y: 0, duration: 3.40, ease: "sine.inOut" }, 45.00);
+
+
+  // ---- drawn poses: hard swaps and face-only dissolves
+  set0(P("wod0"), { opacity: 0 }); tl.set(P("wod0"), { opacity: 1 }, 1.100);
+  set0(P("wsd0"), { opacity: 0 }); tl.to(P("wsd0"), { opacity: 1, duration: 0.500, ease: "sine.inOut" }, 3.700);
+  set0(P("d2d0"), { opacity: 0 }); tl.set(P("d2d0"), { opacity: 1 }, 22.590);
+  set0(P("d2d1"), { opacity: 0 }); tl.set(P("d2d1"), { opacity: 1 }, 23.250);
+  set0(P("h3d0"), { opacity: 0 }); tl.set(P("h3d0"), { opacity: 1 }, 27.400);
+  set0(P("ofd0"), { opacity: 0 }); tl.to(P("ofd0"), { opacity: 1, duration: 0.550, ease: "sine.inOut" }, 31.300);
+  set0(P("o2d0"), { opacity: 0 }); tl.set(P("o2d0"), { opacity: 1 }, 37.200);
+  set0(P("prd0"), { opacity: 0 }); tl.set(P("prd0"), { opacity: 1 }, 44.000);
+
+  // ---- lip flap: only the on-screen speaker, only on her or his own words; mouth0 otherwise
+  const FLAPS = [["d1", 4.6, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]], ["ha", 7.58, [0, 0, 0, 1, 2, 2, 2, 2, 0, 0, 2, 2, 2, 2, 1, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 0, 0, 1, 1, 3, 3, 3, 3, 2, 2, 3, 3, 1, 1, 3, 3, 3, 3, 3, 3, 2, 2, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]], ["h1", 10.75, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 2, 3, 3, 3, 3, 3, 3, 1, 1, 3, 3, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 2, 2, 3, 3, 3, 3, 3, 3, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 1, 1, 2, 2, 1, 1, 2, 2, 2, 2, 3, 3, 2, 2, 1, 1, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 2, 3, 3, 3, 3, 3, 3, 1, 1, 3, 3, 3, 3, 1, 1, 0, 0, 0, 0, 0]], ["m2", 15.22, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0, 0, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 0, 0, 2, 2, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 0, 0, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 1, 1, 2, 2, 0, 0, 1, 1, 2, 2, 0, 0, 0]], ["d2d0", 21.3, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 2, 2, 1, 1, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 2, 2, 1, 1]], ["d2d1", 21.3, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 2, 2, 1, 1, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 2, 2, 1, 1]], ["d3", 25.06, [0, 0, 2, 2, 2, 2, 1, 1, 2, 2, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 1, 1, 1, 1, 2, 2, 1, 1, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 0, 0, 0, 0]], ["o2", 34.9, [1, 1, 2, 2, 2, 2, 1, 1, 2, 2, 0, 0, 1, 1, 2, 2, 2, 2, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 3, 3, 2, 2, 1, 1, 3, 3, 1, 1, 3, 3, 3, 3, 1, 1, 3, 3, 1, 0, 0, 1, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]];
+  FLAPS.forEach(([s, t0, st]) => {
+    const el = [0, 1, 2, 3].map((k) => P(s + "m" + k));
+    el.forEach((e, k) => set0(e, { opacity: k === 0 ? 1 : 0 }));
+    let prev = 0;
+    st.forEach((v, f) => { if (v === prev) return; el.forEach((e, k) => tl.set(e, { opacity: k === v ? 1 : 0 }, t0 + f / 30)); prev = v; });
+    el.forEach((e, k) => tl.set(e, { opacity: k === 0 ? 1 : 0 }, t0 + st.length / 30));
+  });
+
+  tl.set({}, {}, DUR);
+  window.__timelines[SID] = tl;
+})();
+</script>
+</template></body></html>

@@ -1,0 +1,175 @@
+<!doctype html>
+<html><head><meta charset="UTF-8" /></head><body>
+<template>
+<style>
+[id="s5-root"] { position: absolute; inset: 0; }
+@font-face { font-family: "Baloo 2"; font-weight: 800; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); }
+@font-face { font-family: "Gaegu"; font-weight: 700; src: url("assets/fonts/gaegu-700.ttf") format("truetype"); }
+.stage { position: absolute; inset: 0; overflow: hidden; background: #05060C; }
+.shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+.kb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.kb img.panel { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; }
+.glow { position: absolute; inset: 0; mix-blend-mode: screen; }
+.cool { position: absolute; inset: 0; background: #6E7FB8; mix-blend-mode: multiply; }
+.vig { position: absolute; inset: 0; background: radial-gradient(ellipse 760px 1150px at 50% 52%, rgba(6,8,20,0) 58%, rgba(6,8,20,.42) 100%); }
+.dark { position: absolute; inset: 0; background: #000; }
+.hdsp { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.mwrap { position: absolute; inset: 0; -webkit-mask-size: 100% 100%; mask-size: 100% 100%; }
+.mfill { position: absolute; inset: 0; background: radial-gradient(ellipse 60% 55% at 50% 45%, #B4CBF0 0%, #9DB8E8 55%, #8AA6DA 100%); }
+.mnoise { position: absolute; inset: 0; opacity: .07; mix-blend-mode: overlay;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='7'/></filter><rect width='240' height='240' filter='url(%23n)'/></svg>"); }
+.moff { position: absolute; inset: 0; background: #05070C; }
+.lbl { position: absolute; left: 0; top: 0; transform-origin: 0 0; mix-blend-mode: multiply; display: flex; align-items: center;
+  justify-content: center; font-family: "Gaegu", sans-serif; font-weight: 700; color: #23367A; white-space: nowrap; }
+.stamp { position: absolute; left: 80px; font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 64px; line-height: 72px;
+  color: #FFC46B; background: rgba(20,14,30,.55); border-radius: 22px; padding: 14px 24px 8px; text-shadow: 0 3px 14px rgba(0,0,0,.5); }
+@font-face { font-family: "Baloo 2"; font-weight: 600; src: url("assets/fonts/baloo2-latin-600.woff2") format("woff2"); }
+.mouth { position: absolute; display: block; }
+.pscr { position: absolute; left: 0; top: 0; width: 580px; height: 1180px; transform-origin: 0 0; border-radius: 56px; overflow: hidden; background: #0C0F18; }
+.feed { position: absolute; left: 0; top: 0; display: block; max-width: none; }
+.pshade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8,10,18,.62) 0%, rgba(8,10,18,0) 15%, rgba(8,10,18,0) 56%, rgba(8,10,18,.72) 78%, rgba(8,10,18,.86) 100%); }
+.pname { position: absolute; top: 64px; left: 0; right: 0; text-align: center; font-family: "Baloo 2", sans-serif; font-weight: 600; font-size: 42px; color: #E8ECF5; letter-spacing: .5px; text-shadow: 0 2px 10px rgba(0,0,0,.5); }
+.plive { position: absolute; top: 124px; left: 0; right: 0; text-align: center; font-family: "Baloo 2", sans-serif; font-weight: 600; font-size: 26px; color: #E8ECF5; opacity: .85; }
+.plive i { display: inline-block; width: 13px; height: 13px; border-radius: 50%; background: #FF5A5A; margin-right: 10px; vertical-align: 1px; }
+.orbw { position: absolute; left: 0; top: 0; width: 580px; height: 1180px; transform-origin: 290px 865px; }
+.orb { position: absolute; left: 215px; top: 790px; width: 150px; height: 150px; border-radius: 50%;
+  background: radial-gradient(circle at 40% 34%, #FFFFFF 0%, #D6E8FF 26%, #8DBBFF 58%, #3E70E0 100%); }
+.orbglow { position: absolute; left: 140px; top: 715px; width: 300px; height: 300px; border-radius: 50%; mix-blend-mode: screen;
+  background: radial-gradient(circle, rgba(130,175,255,.55) 0%, rgba(130,175,255,.18) 45%, rgba(130,175,255,0) 70%); }
+.pbtn { position: absolute; bottom: 70px; width: 116px; height: 116px; border-radius: 50%; background: rgba(35,38,47,.92); display: flex; align-items: center; justify-content: center; }
+.pb1 { left: 110px; } .pb2 { right: 110px; }
+</style>
+<div id="s5-root" data-composition-id="s5" data-width="1080" data-height="1920">
+<div class="stage">
+<!-- w1: p2s5-whisper 0.00 to 2.88 -->
+<div class="shot" id="s5-w1" style="opacity:1"><div class="kb" id="s5-w1kb">
+  <img class="panel" src="assets/img/p2/p2s5-whisper.png" alt="" />
+  <img class="mouth" id="s5-w1m0" src="assets/img/mouths/p2s5-whisper/mouth0.png" style="left:457.5px;top:589.5px;width:285.0px;height:285.0px;opacity:1" alt="" /><img class="mouth" id="s5-w1m1" src="assets/img/mouths/p2s5-whisper/mouth1.png" style="left:457.5px;top:589.5px;width:285.0px;height:285.0px;opacity:0" alt="" /><img class="mouth" id="s5-w1m2" src="assets/img/mouths/p2s5-whisper/mouth2.png" style="left:457.5px;top:589.5px;width:285.0px;height:285.0px;opacity:0" alt="" /><img class="mouth" id="s5-w1m3" src="assets/img/mouths/p2s5-whisper/mouth3.png" style="left:457.5px;top:589.5px;width:285.0px;height:285.0px;opacity:0" alt="" />
+  <div class="cool" style="opacity:0.22"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- cam1: p2s5-pov-hand 2.88 to 5.13 -->
+<div class="shot" id="s5-cam1" style="opacity:0"><div class="kb" id="s5-cam1kb">
+  <img class="panel" src="assets/img/p2/p2s5-pov-hand.png" alt="" />
+  <div class="pscr" style="transform:matrix3d(0.579310345,0,0,0,0,0.561864407,0,0,0,0,1,0,318,596.25,0,1)"><img class="feed" id="s5-cam1feed" src="assets/img/p2/p2s5-camfeed.png" alt="" /><div class="pshade"></div><div class="pname">ChatGPT</div><div class="plive"><i></i>Camera</div><div class="orbw" id="s5-cam1orbw"><div class="orbglow" id="s5-cam1orbglow"></div><div class="orb" id="s5-cam1orb"></div></div><div class="pbtn pb1"><svg viewBox="0 0 60 60" width="62" height="62"><rect x="8" y="18" width="34" height="26" rx="6" fill="#E8ECF5"/><path d="M42 27 L54 20 L54 42 L42 35 Z" fill="#E8ECF5"/></svg></div><div class="pbtn pb2"><svg viewBox="0 0 60 60" width="60" height="60"><path d="M18 18 L42 42 M42 18 L18 42" stroke="#E8ECF5" stroke-width="5" stroke-linecap="round"/></svg></div></div><div class="glow" style="background:radial-gradient(ellipse 360px 520px at 486px 928px, rgba(150,185,255,.16) 0%, rgba(150,185,255,0) 100%)"></div>
+  <div class="cool" style="opacity:0.12"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- w2: p2s5-whisper-plead 5.13 to 6.28 -->
+<div class="shot" id="s5-w2" style="opacity:0"><div class="kb" id="s5-w2kb">
+  <img class="panel" src="assets/img/p2/p2s5-whisper-plead.png" alt="" />
+  <img class="mouth" id="s5-w2m0" src="assets/img/mouths/p2s5-whisper/mouth0.png" style="left:457.5px;top:589.5px;width:285.0px;height:285.0px;opacity:1" alt="" /><img class="mouth" id="s5-w2m1" src="assets/img/mouths/p2s5-whisper/mouth1.png" style="left:457.5px;top:589.5px;width:285.0px;height:285.0px;opacity:0" alt="" /><img class="mouth" id="s5-w2m2" src="assets/img/mouths/p2s5-whisper/mouth2.png" style="left:457.5px;top:589.5px;width:285.0px;height:285.0px;opacity:0" alt="" /><img class="mouth" id="s5-w2m3" src="assets/img/mouths/p2s5-whisper/mouth3.png" style="left:457.5px;top:589.5px;width:285.0px;height:285.0px;opacity:0" alt="" />
+  <div class="cool" style="opacity:0.22"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- l1: p2s5-listen2 6.28 to 8.48 -->
+<div class="shot" id="s5-l1" style="opacity:0"><div class="kb" id="s5-l1kb">
+  <img class="panel" src="assets/img/p2/p2s5-listen2.png" alt="" />
+  <div class="glow" id="s5-l1glow" style="background:radial-gradient(ellipse 150px 142px at 540px 670px, rgba(185,210,255,0.14) 0%, rgba(185,210,255,0.063) 40%, rgba(185,210,255,0.017) 72%, rgba(185,210,255,0) 100%), radial-gradient(ellipse 128px 90px at 645px 1105px, rgba(185,210,255,0.2) 0%, rgba(185,210,255,0.090) 40%, rgba(185,210,255,0.024) 72%, rgba(185,210,255,0) 100%);opacity:.35"></div>
+  <div class="cool" style="opacity:0.22"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- cam2: p2s5-pov-hand 8.48 to 11.13 -->
+<div class="shot" id="s5-cam2" style="opacity:0"><div class="kb" id="s5-cam2kb">
+  <img class="panel" src="assets/img/p2/p2s5-pov-hand.png" alt="" />
+  <div class="pscr" style="transform:matrix3d(0.579310345,0,0,0,0,0.561864407,0,0,0,0,1,0,318,596.25,0,1)"><img class="feed" id="s5-cam2feed" src="assets/img/p2/p2s5-camfeed.png" alt="" /><div class="pshade"></div><div class="pname">ChatGPT</div><div class="plive"><i></i>Camera</div><div class="orbw" id="s5-cam2orbw"><div class="orbglow" id="s5-cam2orbglow"></div><div class="orb" id="s5-cam2orb"></div></div><div class="pbtn pb1"><svg viewBox="0 0 60 60" width="62" height="62"><rect x="8" y="18" width="34" height="26" rx="6" fill="#E8ECF5"/><path d="M42 27 L54 20 L54 42 L42 35 Z" fill="#E8ECF5"/></svg></div><div class="pbtn pb2"><svg viewBox="0 0 60 60" width="60" height="60"><path d="M18 18 L42 42 M42 18 L18 42" stroke="#E8ECF5" stroke-width="5" stroke-linecap="round"/></svg></div></div><div class="glow" style="background:radial-gradient(ellipse 360px 520px at 486px 928px, rgba(150,185,255,.16) 0%, rgba(150,185,255,0) 100%)"></div>
+  <div class="cool" style="opacity:0.12"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- l2: p2s5-listen2-smile 11.13 to 12.18 -->
+<div class="shot" id="s5-l2" style="opacity:0"><div class="kb" id="s5-l2kb">
+  <img class="panel" src="assets/img/p2/p2s5-listen2-smile.png" alt="" />
+  <div class="glow" id="s5-l2glow" style="background:radial-gradient(ellipse 150px 142px at 540px 670px, rgba(185,210,255,0.14) 0%, rgba(185,210,255,0.063) 40%, rgba(185,210,255,0.017) 72%, rgba(185,210,255,0) 100%), radial-gradient(ellipse 128px 90px at 645px 1105px, rgba(185,210,255,0.2) 0%, rgba(185,210,255,0.090) 40%, rgba(185,210,255,0.024) 72%, rgba(185,210,255,0) 100%);opacity:.35"></div>
+  <div class="cool" style="opacity:0.22"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- da: p2s5-draw-a-0 12.18 to 13.48 -->
+<div class="shot" id="s5-da" style="opacity:0"><div class="kb" id="s5-dakb">
+  <img class="panel" src="assets/img/p2/p2s5-draw-a-0.png" alt="" />
+  <div id="s5-datwo0" style="position:absolute;inset:0;opacity:0;transform:translate(0px,0px)"><img class="panel" src="assets/img/p2/p2s5-draw-a-1.png" alt="" /></div>
+  <div class="cool" style="opacity:0.08"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- db: p2s5-draw-b-0 13.48 to 14.68 -->
+<div class="shot" id="s5-db" style="opacity:0"><div class="kb" id="s5-dbkb">
+  <img class="panel" src="assets/img/p2/p2s5-draw-b-0.png" alt="" />
+  <div id="s5-dbtwo0" style="position:absolute;inset:0;opacity:0;transform:translate(0px,0px)"><img class="panel" src="assets/img/p2/p2s5-draw-b-1.png" alt="" /></div>
+  <div id="s5-dbtwo1" style="position:absolute;inset:0;opacity:0;transform:translate(0px,0px)"><img class="panel" src="assets/img/p2/p2s5-draw-b-2.png" alt="" /></div>
+  <div class="cool" style="opacity:0.08"></div>
+  <div class="vig"></div>
+</div></div>
+<!-- side: p2s5-side2 14.68 to 16.13 -->
+<div class="shot" id="s5-side" style="opacity:0"><div class="kb" id="s5-sidekb">
+  <img class="panel" src="assets/img/p2/p2s5-side2.png" alt="" />
+  <div class="cool" style="opacity:0.06"></div>
+  <div class="vig"></div>
+</div></div>
+</div></div>
+<script>
+window.__timelines = window.__timelines || {};
+(function () {
+  // generated by video-p2/s5/make_s5v3.py (edit there). S5 v3, 16.13 s; S5 0.00 = the end of S4; the approved voice at 0.0333 s.
+  const SID = "s5", DUR = 16.13;
+  const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+  const tl = gsap.timeline({ paused: true });
+  const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+
+  // ---- hard cuts
+  const SHOTS = [["w1", 0.0, 2.88], ["cam1", 2.88, 5.13], ["w2", 5.13, 6.28], ["l1", 6.28, 8.48], ["cam2", 8.48, 11.13], ["l2", 11.13, 12.18], ["da", 12.18, 13.48], ["db", 13.48, 14.68], ["side", 14.68, 16.13]];
+  SHOTS.forEach(([s, t0], i) => { set0(P(s), { opacity: i === 0 ? 1 : 0 }); if (i > 0) { tl.set(P(SHOTS[i - 1][0]), { opacity: 0 }, t0); tl.set(P(s), { opacity: 1 }, t0); } });
+
+  // ---- one slow whole-panel move per shot (character panels <= 1.08)
+  gsap.set(P("w1kb"), { transformOrigin: "0px 0px" }); set0(P("w1kb"), { scale: 1.03, x: -0.8, y: 0 });
+  tl.to(P("w1kb"), { scale: 1.06, x: -16.5, y: 0, duration: 2.88, ease: "sine.inOut" }, 0.00);
+  gsap.set(P("cam1kb"), { transformOrigin: "0px 0px" }); set0(P("cam1kb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("cam1kb"), { scale: 1.03, x: 0, y: 0, duration: 2.25, ease: "sine.inOut" }, 2.88);
+  gsap.set(P("w2kb"), { transformOrigin: "0px 0px" }); set0(P("w2kb"), { scale: 1.06, x: -56.2, y: 0 });
+  tl.to(P("w2kb"), { scale: 1.08, x: -67.5, y: 0, duration: 1.15, ease: "sine.inOut" }, 5.13);
+  gsap.set(P("l1kb"), { transformOrigin: "0px 0px" }); set0(P("l1kb"), { scale: 1.03, x: -16.2, y: 0 });
+  tl.to(P("l1kb"), { scale: 1.06, x: -32.4, y: 0, duration: 2.20, ease: "sine.inOut" }, 6.28);
+  gsap.set(P("cam2kb"), { transformOrigin: "0px 0px" }); set0(P("cam2kb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("cam2kb"), { scale: 1.03, x: 0, y: 0, duration: 2.65, ease: "sine.inOut" }, 8.48);
+  gsap.set(P("l2kb"), { transformOrigin: "0px 0px" }); set0(P("l2kb"), { scale: 1.06, x: -32.4, y: 0 });
+  tl.to(P("l2kb"), { scale: 1.08, x: -43.2, y: 0, duration: 1.05, ease: "sine.inOut" }, 11.13);
+  gsap.set(P("dakb"), { transformOrigin: "0px 0px" }); set0(P("dakb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("dakb"), { scale: 1.04, x: -43.2, y: -76.8, duration: 1.30, ease: "sine.inOut" }, 12.18);
+  gsap.set(P("dbkb"), { transformOrigin: "0px 0px" }); set0(P("dbkb"), { scale: 1.03, x: -32.4, y: -57.6 });
+  tl.to(P("dbkb"), { scale: 1.06, x: -64.2, y: -115.2, duration: 1.20, ease: "sine.inOut" }, 13.48);
+  gsap.set(P("sidekb"), { transformOrigin: "0px 0px" }); set0(P("sidekb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("sidekb"), { scale: 1.05, x: -11.2, y: -96.0, duration: 1.45, ease: "sine.inOut" }, 14.68);
+
+  // ---- drawn poses and baked card states: hard swaps on the same push (cups on; + heart; + Mummy)
+  [["hptwo0", 0.38], ["hptwo1", 0.75], ["datwo0", 13.03], ["dbtwo0", 13.93], ["dbtwo1", 14.33]].forEach(([n, t]) => { set0(P(n), { opacity: 0 }); tl.set(P(n), { opacity: 1 }, t); });
+
+  // ---- lip flap: his whisper only (small shapes, capped at 2)
+  const FLAPS = [["w1", 0.0, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 1, 1, 1, 1, 2, 2, 2, 2, 1, 1, 2, 2, 1, 0, 0, 0, 0, 0]], ["w2", 5.13, [0, 0, 0, 2, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]];
+  FLAPS.forEach(([s, t0, st]) => {
+    const el = [0, 1, 2, 3].map((k) => P(s + "m" + k));
+    el.forEach((e, k) => set0(e, { opacity: k === 0 ? 1 : 0 }));
+    let prev = 0;
+    st.forEach((v, f) => { if (v === prev) return; el.forEach((e, k) => tl.set(e, { opacity: k === v ? 1 : 0 }, t0 + f / 30)); prev = v; });
+    el.forEach((e, k) => tl.set(e, { opacity: k === 0 ? 1 : 0 }, t0 + st.length / 30));
+  });
+
+  // ---- POV: the live camera feed drifts inside the screen in his hand
+  gsap.set(P("cam1feed"), { transformOrigin: "0px 0px" }); set0(P("cam1feed"), { scale: 0.6611, x: -176.5, y: -64.6 }); /* framing-ok */
+  tl.to(P("cam1feed"), { scale: 0.6611, x: 0, y: -531.0, duration: 1.15, ease: "sine.inOut" }, 2.88); /* framing-ok */
+  tl.to(P("cam1feed"), { scale: 0.6474, x: -352.3, y: -495.6, duration: 1.10, ease: "sine.inOut" }, 4.03); /* framing-ok */
+  gsap.set(P("cam2feed"), { transformOrigin: "0px 0px" }); set0(P("cam2feed"), { scale: 0.6611, x: -176.5, y: -81.7 }); /* framing-ok */
+  tl.to(P("cam2feed"), { scale: 0.6839, x: -404.9, y: -590.0, duration: 2.65, ease: "sine.inOut" }, 8.48); /* framing-ok */
+  const ORBS = {"cam2": [[8.5, 0.071], [8.533, 0.051], [8.567, 0.037], [8.6, 0.36], [8.633, 0.721], [8.667, 0.976], [8.7, 0.96], [8.733, 0.848], [8.767, 0.704], [8.8, 0.67], [8.833, 0.939], [8.867, 0.937], [8.9, 0.875], [8.933, 0.717], [8.967, 0.697], [9.0, 0.582], [9.033, 0.489], [9.067, 0.946], [9.1, 0.927], [9.133, 0.966], [9.167, 0.982], [9.2, 0.954], [9.233, 0.931], [9.267, 0.904], [9.3, 0.876], [9.333, 0.848], [9.367, 0.827], [9.4, 0.824], [9.433, 0.853], [9.467, 0.805], [9.5, 0.707], [9.533, 0.509], [9.567, 0.714], [9.6, 0.895], [9.633, 0.882], [9.667, 0.769], [9.7, 0.899], [9.733, 0.992], [9.767, 1.0], [9.8, 0.943], [9.833, 0.811], [9.867, 0.731], [9.9, 0.649], [9.933, 0.85], [9.967, 0.802], [10.0, 0.756], [10.033, 0.736], [10.067, 0.723], [10.1, 0.694], [10.133, 0.791], [10.167, 0.825], [10.2, 0.692], [10.233, 0.498], [10.267, 0.451], [10.3, 0.5], [10.333, 0.918], [10.367, 1.0], [10.4, 0.951], [10.433, 0.871], [10.467, 0.726], [10.5, 0.614], [10.533, 0.851], [10.567, 0.916], [10.6, 0.764], [10.633, 0.706], [10.667, 0.735], [10.7, 0.686], [10.733, 0.66], [10.767, 0.615], [10.8, 0.595], [10.833, 0.547], [10.867, 0.472], [10.9, 0.415], [10.933, 0.299], [10.967, 0.215], [11.0, 0.155], [11.033, 0.112]], "cam1": [[2.9, 0.013], [2.933, 0.009], [2.967, 0.007], [3.0, 0.186], [3.033, 0.257], [3.067, 0.3], [3.1, 0.287], [3.133, 0.271], [3.167, 0.282], [3.2, 0.258], [3.233, 0.213], [3.267, 0.195], [3.3, 0.175], [3.333, 0.161], [3.367, 0.13], [3.4, 0.093], [3.433, 0.067], [3.467, 0.048], [3.5, 0.035], [3.533, 0.025], [3.567, 0.018], [3.6, 0.013], [3.633, 0.009], [3.667, 0.009], [3.7, 0.22], [3.733, 0.246], [3.767, 0.245], [3.8, 0.244], [3.833, 0.244], [3.867, 0.176], [3.9, 0.195], [3.933, 0.258], [3.967, 0.258], [4.0, 0.264], [4.033, 0.253], [4.067, 0.216], [4.1, 0.192], [4.133, 0.174], [4.167, 0.156], [4.2, 0.129], [4.233, 0.093], [4.267, 0.067], [4.3, 0.048], [4.333, 0.035], [4.367, 0.209], [4.4, 0.236], [4.433, 0.222], [4.467, 0.196], [4.5, 0.178], [4.533, 0.165], [4.567, 0.15], [4.6, 0.179], [4.633, 0.257], [4.667, 0.285], [4.7, 0.282], [4.733, 0.275], [4.767, 0.254], [4.8, 0.224], [4.833, 0.204], [4.867, 0.19], [4.9, 0.164], [4.933, 0.118], [4.967, 0.085], [5.0, 0.061], [5.033, 0.044], [5.067, 0.032], [5.1, 0.023]]};
+  Object.entries(ORBS).forEach(([s, env]) => {
+    set0(P(s + "orb"), { scale: 0.92 }); set0(P(s + "orbglow"), { opacity: 0.35, scale: 0.9 });
+    env.forEach(([t, v]) => { tl.to(P(s + "orb"), { scale: 0.92 + 0.2 * v, duration: 1 / 30, ease: "none" }, t); tl.to(P(s + "orbglow"), { opacity: 0.35 + 0.6 * v, scale: 0.9 + 0.3 * v, duration: 1 / 30, ease: "none" }, t); });
+  });
+  // cam3: the orb (and its glow) drops to the bottom edge, small, so nothing sits over the drawing
+
+
+  // ---- listen: the phone's light on his face and hands follows the voice in his ears
+  Object.entries({"l1": [[6.3, 0.001], [6.333, 0.001], [6.367, 0.0], [6.4, 0.0], [6.433, 0.0], [6.467, 0.0], [6.5, 0.324], [6.533, 0.612], [6.567, 0.745], [6.6, 0.847], [6.633, 0.769], [6.667, 0.965], [6.7, 0.938], [6.733, 0.908], [6.767, 0.873], [6.8, 0.684], [6.833, 0.872], [6.867, 0.951], [6.9, 0.908], [6.933, 0.654], [6.967, 0.576], [7.0, 0.899], [7.033, 0.916], [7.067, 0.904], [7.1, 0.881], [7.133, 0.668], [7.167, 0.481], [7.2, 0.476], [7.233, 0.874], [7.267, 0.944], [7.3, 0.907], [7.333, 0.75], [7.367, 0.624], [7.4, 0.561], [7.433, 0.805], [7.467, 0.849], [7.5, 0.666], [7.533, 0.543], [7.567, 0.639], [7.6, 0.868], [7.633, 0.84], [7.667, 0.896], [7.7, 0.766], [7.733, 0.644], [7.767, 0.822], [7.8, 0.948], [7.833, 0.816], [7.867, 0.654], [7.9, 0.54], [7.933, 0.47], [7.967, 0.85], [8.0, 0.848], [8.033, 0.835], [8.067, 0.819], [8.1, 0.798], [8.133, 0.875], [8.167, 0.857], [8.2, 0.816], [8.233, 0.785], [8.267, 0.703], [8.3, 0.506], [8.333, 0.364], [8.367, 0.262], [8.4, 0.189], [8.433, 0.136], [8.467, 0.098]], "l2": []}).forEach(([s, env]) => { set0(P(s + "glow"), { opacity: 0.35 }); env.forEach(([t, v]) => tl.to(P(s + "glow"), { opacity: 0.35 + 0.65 * v, duration: 1 / 30, ease: "none" }, t)); });
+
+  tl.set({}, {}, DUR);
+  window.__timelines[SID] = tl;
+})();
+</script>
+</template></body></html>

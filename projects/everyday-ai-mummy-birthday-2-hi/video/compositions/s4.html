@@ -1,0 +1,148 @@
+<!doctype html>
+<html><head><meta charset="UTF-8" /></head><body>
+<template>
+<style>
+[id="s4-root"] { position: absolute; inset: 0; }
+@font-face { font-family: "Baloo 2"; font-weight: 800; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); }
+@font-face { font-family: "Gaegu"; font-weight: 700; src: url("assets/fonts/gaegu-700.ttf") format("truetype"); }
+.stage { position: absolute; inset: 0; overflow: hidden; background: #05060C; }
+.shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+.kb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.kb img.panel { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; }
+.glow { position: absolute; inset: 0; mix-blend-mode: screen; }
+.cool { position: absolute; inset: 0; background: #6E7FB8; mix-blend-mode: multiply; }
+.vig { position: absolute; inset: 0; background: radial-gradient(ellipse 760px 1150px at 50% 52%, rgba(6,8,20,0) 58%, rgba(6,8,20,.42) 100%); }
+.dark { position: absolute; inset: 0; background: #000; }
+.hdsp { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.mwrap { position: absolute; inset: 0; -webkit-mask-size: 100% 100%; mask-size: 100% 100%; }
+.mfill { position: absolute; inset: 0; background: radial-gradient(ellipse 60% 55% at 50% 45%, #B4CBF0 0%, #9DB8E8 55%, #8AA6DA 100%); }
+.mnoise { position: absolute; inset: 0; opacity: .07; mix-blend-mode: overlay;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='7'/></filter><rect width='240' height='240' filter='url(%23n)'/></svg>"); }
+.moff { position: absolute; inset: 0; background: #05070C; }
+.lbl { position: absolute; left: 0; top: 0; transform-origin: 0 0; mix-blend-mode: multiply; display: flex; align-items: center;
+  justify-content: center; font-family: "Gaegu", sans-serif; font-weight: 700; color: #23367A; white-space: nowrap; }
+.stamp { position: absolute; left: 80px; font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 64px; line-height: 72px;
+  color: #FFC46B; background: rgba(20,14,30,.55); border-radius: 22px; padding: 14px 24px 8px; text-shadow: 0 3px 14px rgba(0,0,0,.5); }
+.shot.grey { filter: grayscale(.9) brightness(.78) contrast(.88); }   /* S1 / part 1 S7 memory look */
+.mem { position: absolute; inset: 0; background: radial-gradient(ellipse 640px 1020px at 50% 46%, rgba(40,40,44,0) 52%, rgba(30,30,34,.62) 100%); }
+.dip { position: absolute; inset: 0; background: #4A4D54; opacity: 0; }
+</style>
+<div id="s4-root" data-composition-id="s4" data-width="1080" data-height="1920">
+<div class="stage">
+<!-- u: p2s4-untie 0.00 to 0.80 -->
+<div class="shot" id="s4-u" style="opacity:1"><div class="kb" id="s4-ukb">
+  <img class="panel" src="assets/img/p2/p2s4-untie.png" alt="" />
+  <div class="glow" style="background:radial-gradient(ellipse 52px 10px at 646px 829px, rgba(170,200,255,0.45) 0%, rgba(170,200,255,0.203) 40%, rgba(170,200,255,0.054) 72%, rgba(170,200,255,0) 100%)"></div>
+  <div class="cool" style="opacity:0.22"></div><div class="vig"></div>
+</div></div>
+<!-- b: p2s4-ins-box 0.80 to 2.10 -->
+<div class="shot" id="s4-b" style="opacity:0"><div class="kb" id="s4-bkb">
+  <img class="panel" src="assets/img/p2/p2s4-ins-box.png" alt="" />
+  <div class="cool" style="opacity:0.14"></div><div class="vig"></div>
+</div></div>
+<!-- p: p2s4-ins-photo-noslip 2.10 to 3.30 -->
+<div class="shot" id="s4-p" style="opacity:0"><div class="kb" id="s4-pkb">
+  <img class="panel" src="assets/img/p2/p2s4-ins-photo-noslip.png" alt="" />
+  <div class="cool" style="opacity:0.12"></div><div class="vig"></div>
+</div></div>
+<!-- pr: p2s4-print 3.30 to 5.85 -->
+<div class="shot" id="s4-pr" style="opacity:0"><div class="kb" id="s4-prkb">
+  <img class="panel" src="assets/img/p2/p2s4-print.png" alt="" />
+  <img id="s4-prov" src="assets/img/p2/p2s4-print-ov.png" alt="" style="position:absolute;left:285.000px;top:401.625px;width:577.500px;height:780.000px" />
+  <img id="s4-provg" src="assets/img/p2/p2s4-print-ov.png" alt="" style="position:absolute;left:285.000px;top:401.625px;width:577.500px;height:780.000px;filter:grayscale(.9) brightness(.78) contrast(.88);opacity:0" />
+  <div class="cool" style="opacity:0.12"></div><div class="vig"></div>
+</div><div class="mem" id="s4-prmem" style="opacity:0"></div></div>
+<!-- x1: p2s4-photo 5.55 to 6.20 -->
+<div class="shot grey" id="s4-x1" style="opacity:0"><div class="kb" id="s4-x1kb">
+  <img class="panel" src="assets/img/p2/p2s4-photo.png" alt="" />
+</div><div class="mem"></div></div>
+<!-- fh: p2s4-fb-hold 6.20 to 8.40 -->
+<div class="shot grey" id="s4-fh" style="opacity:0"><div class="kb" id="s4-fhkb">
+  <img class="panel" src="assets/img/p2/p2s4-fb-hold.png" alt="" />
+</div><div class="mem"></div></div>
+<!-- fg: p2s4-fb-hug 8.40 to 11.00 -->
+<div class="shot grey" id="s4-fg" style="opacity:0"><div class="kb" id="s4-fgkb">
+  <img class="panel" src="assets/img/p2/p2s4-fb-hug.png" alt="" />
+</div><div class="mem"></div></div>
+<!-- bk: p2s4-print-back 11.00 to 14.40 -->
+<div class="shot" id="s4-bk" style="opacity:0"><div class="kb" id="s4-bkkb">
+  <img class="panel" src="assets/img/p2/p2s4-print-back.png" alt="" />
+  <div class="cool" style="opacity:0.12"></div><div class="vig"></div>
+</div></div>
+<!-- f: p2s4-face-mouth2 14.40 to 18.00 -->
+<div class="shot" id="s4-f" style="opacity:0"><div class="kb" id="s4-fkb">
+  <img class="panel" src="assets/img/p2/p2s4-face-mouth2.png" alt="" />
+  <div class="cool" style="opacity:0.22"></div><div class="vig"></div>
+</div></div>
+<!-- i: p2s4-idea2 18.00 to 19.60 -->
+<div class="shot" id="s4-i" style="opacity:0"><div class="kb" id="s4-ikb">
+  <img class="panel" src="assets/img/p2/p2s4-idea2.png" alt="" />
+  <div class="glow" style="background:radial-gradient(ellipse 52px 10px at 632px 704px, rgba(170,200,255,0.45) 0%, rgba(170,200,255,0.203) 40%, rgba(170,200,255,0.054) 72%, rgba(170,200,255,0) 100%)"></div>
+  <div class="cool" style="opacity:0.22"></div><div class="vig"></div>
+</div></div>
+<div class="dip" id="s4-dip"></div>
+<div id="s4-flash" style="position:absolute;inset:0;background:#fff;opacity:0"></div>
+</div></div>
+<script>
+window.__timelines = window.__timelines || {};
+(function () {
+  // generated by video-p2/s4/make_s4.py (edit there). S4 v5, 19.6 s; S4 0.00 = the end of S3.
+  // Sad mode: sine easing only, no pops; hard cuts, one cross-dissolve (the matched print -> photo).
+  const SID = "s4", DUR = 19.6;
+  const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+  const tl = gsap.timeline({ paused: true });
+  const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+
+  // ---- shot visibility: hard cuts, or a fade in over the shot before (which is hidden when the fade ends)
+  const VIS = [["u", 0.0, 0.8, 0], ["b", 0.8, 2.1, 0], ["p", 2.1, 3.3, 0], ["pr", 3.3, 5.85, 0], ["x1", 5.55, 6.2, 0.3], ["fh", 6.2, 8.4, 0], ["fg", 8.4, 11.0, 0], ["bk", 11.0, 14.4, 0], ["f", 14.4, 18.0, 0], ["i", 18.0, 19.6, 0]];
+  VIS.forEach(([s, on, off, fade], i) => {
+    set0(P(s), { opacity: i === 0 ? 1 : 0 });
+    if (i > 0) { if (fade > 0) tl.to(P(s), { opacity: 1, duration: fade, ease: "sine.inOut" }, on); else tl.set(P(s), { opacity: 1 }, on); }
+    if (off < DUR) tl.set(P(s), { opacity: 0 }, off);
+  });
+
+  // ---- one slow whole-panel move per shot; shot 4 one push + roll into the grin (matched to shot 5's photo)
+  gsap.set(P("ukb"), { transformOrigin: "540px 1349px" }); set0(P("ukb"), { scale: 1.03, x: 0, y: 0 });
+  tl.to(P("ukb"), { scale: 1.06, x: 0, y: 0, duration: 0.80, ease: "sine.inOut" }, 0.00);
+  gsap.set(P("bkb"), { transformOrigin: "518px 1036px" }); set0(P("bkb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("bkb"), { scale: 1.05, x: 0, y: 0, duration: 1.30, ease: "sine.inOut" }, 0.80);
+  gsap.set(P("pkb"), { transformOrigin: "544px 547px" }); set0(P("pkb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("pkb"), { scale: 1.04, x: 0, y: 0, duration: 1.20, ease: "sine.inOut" }, 2.10);
+  gsap.set(P("prkb"), { transformOrigin: "586.59px 705.38px" }); set0(P("prkb"), { scale: 1.00, rotation: 0, x: 0, y: 0 }); /* framing-ok */
+  tl.to(P("prkb"), { scale: 2.3729, rotation: 6.214, duration: 2.40, ease: "sine.inOut" }, 3.30); /* framing-ok */
+  gsap.set(P("x1kb"), { transformOrigin: "581px 575px" }); set0(P("x1kb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("x1kb"), { scale: 1.02, x: 0, y: 0, duration: 0.65, ease: "sine.inOut" }, 5.55);
+  gsap.set(P("fhkb"), { transformOrigin: "300px 1048px" }); set0(P("fhkb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("fhkb"), { scale: 1.04, x: 0, y: 0, duration: 2.20, ease: "sine.inOut" }, 6.20);
+  gsap.set(P("fgkb"), { transformOrigin: "615px 618px" }); set0(P("fgkb"), { scale: 1.00, x: 0, y: 0 });
+  tl.to(P("fgkb"), { scale: 1.04, x: 0, y: 0, duration: 2.60, ease: "sine.inOut" }, 8.40);
+  gsap.set(P("bkkb"), { transformOrigin: "564px 707px" }); set0(P("bkkb"), { scale: 1.05, x: 0, y: 0 }); /* framing-ok */
+  tl.to(P("bkkb"), { scale: 1.11, x: 0, y: 0, duration: 3.40, ease: "sine.inOut" }, 11.00); /* framing-ok */
+  gsap.set(P("fkb"), { transformOrigin: "532px 832px" }); set0(P("fkb"), { scale: 1.03, x: 0, y: 0 });
+  tl.to(P("fkb"), { scale: 1.06, x: 0, y: 0, duration: 3.60, ease: "sine.inOut" }, 14.40);
+  gsap.set(P("ikb"), { transformOrigin: "675px 970px" }); set0(P("ikb"), { scale: 1.03, x: 0, y: 0 });
+  tl.to(P("ikb"), { scale: 1.06, x: -22, y: 0, duration: 1.60, ease: "sine.inOut" }, 18.00);
+
+  // ---- drawn poses: dissolves, swaps, the blink
+
+
+  // ---- shot 4: the print (only) turns grey and the memory vignette comes in
+  set0(P("provg"), { opacity: 0 }); tl.to(P("provg"), { opacity: 1, duration: 0.50, ease: "sine.inOut" }, 5.20);
+  set0(P("prmem"), { opacity: 0 }); tl.to(P("prmem"), { opacity: 1, duration: 0.50, ease: "sine.inOut" }, 5.20);
+
+  // ---- the click: two white frames (30 fps), then the photo
+  set0(P("flash"), { opacity: 0 }); tl.set(P("flash"), { opacity: 1 }, 7.695); tl.set(P("flash"), { opacity: 0.5 }, 7.725); tl.set(P("flash"), { opacity: 0 }, 7.755);
+
+  // ---- back to now: a grey dip (S1 recipe)
+  set0(P("dip"), { opacity: 0 });
+  tl.to(P("dip"), { opacity: 1, duration: 0.15, ease: "sine.inOut" }, 10.85);
+  tl.to(P("dip"), { opacity: 0, duration: 0.20, ease: "sine.inOut" }, 11.00);
+
+  // ---- the phone's glow on his face: steady, then brightness down
+
+
+  tl.set({}, {}, DUR);
+  window.__timelines[SID] = tl;
+})();
+</script>
+</template></body></html>

@@ -1,0 +1,141 @@
+<template id="s1-reveal-template">
+<div id="s1-reveal-root" data-composition-id="s1-reveal" data-width="1080" data-height="1920">
+<style>
+  [id="s1-reveal-root"] { position: absolute; inset: 0; overflow: hidden; background: #2a160c; }
+  #s1-reveal-root .shot { position: absolute; inset: 0; overflow: hidden; }
+  #s1-reveal-root .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  #s1-reveal-root .cam img { position: absolute; display: block; }
+  #s1-reveal-root #s1-reveal-whip { position: absolute; inset: 0; overflow: hidden; }
+</style>
+
+<!-- vertical-only blur for the whip pan (camera tilting up fast) -->
+<svg width="0" height="0" style="position:absolute">
+  <filter id="s1-reveal-vblur" x="-2%" y="-10%" width="104%" height="120%" color-interpolation-filters="sRGB">
+    <feGaussianBlur id="s1-reveal-vblur-g" stdDeviation="0 0" />
+  </filter>
+</svg>
+
+<!-- (o) opener: the festive market road (e1-street-4x, 3:2, shown at 2880x1920), glide right to our shop, push to the
+     closed curtain. No characters of ours in it. Whole image moves only. -->
+<div class="shot" id="s1-reveal-e">
+  <div class="cam" id="s1-reveal-cam-e">
+    <div id="s1-reveal-glide" style="position:absolute;left:0;top:0;width:2880px;height:1920px">
+      <img src="assets/img/s1/street.jpg" style="left:0;top:0;width:2880px;height:1920px" alt="" />
+    </div>
+  </div>
+</div>
+
+<!-- (a) + (b): shoes, whip up, the reveal. Both in one wrapper so the blur covers the join. -->
+<div id="s1-reveal-whip">
+  <div class="shot" id="s1-reveal-a">
+    <!-- c2-p1-hd 1440x2560 -> 1080x1920 -->
+    <div class="cam" id="s1-reveal-cam-a"><img src="assets/img/s1/shoes.png" style="left:0;top:0;width:1080px;height:1920px" alt="" /></div>
+  </div>
+  <div class="shot" id="s1-reveal-b">
+    <!-- m1-tilt (2x of the 4x) 2048x3072 shown at full frame height: 1280x1920, window x 75..1155 -->
+    <div class="cam" id="s1-reveal-cam-b"><img src="assets/img/s1/reveal.jpg" style="left:-75px;top:0;width:1280px;height:1920px" alt="" /></div>
+  </div>
+</div>
+
+<!-- (c) Mummy over Beta's shoulder: c3-mummyA-hd 1440x2549, cover scale 0.7532 -->
+<div class="shot" id="s1-reveal-c">
+  <div class="cam" id="s1-reveal-cam-c">
+    <img src="assets/img/s1/mummy.png" style="left:-2.3px;top:0;width:1084.6px;height:1920px" alt="" />
+    <img class="mouth" id="s1-reveal-mm0" src="assets/img/s1/mouths/p2-mummy/mouth0.png" style="left:600.3px;top:745.7px;width:391.7px;height:391.7px;opacity:1" alt="" />
+    <img class="mouth" id="s1-reveal-mm1" src="assets/img/s1/mouths/p2-mummy/mouth1.png" style="left:600.3px;top:745.7px;width:391.7px;height:391.7px;opacity:0" alt="" />
+    <img class="mouth" id="s1-reveal-mm2" src="assets/img/s1/mouths/p2-mummy/mouth2.png" style="left:600.3px;top:745.7px;width:391.7px;height:391.7px;opacity:0" alt="" />
+    <img class="mouth" id="s1-reveal-mm3" src="assets/img/s1/mouths/p2-mummy/mouth3.png" style="left:600.3px;top:745.7px;width:391.7px;height:391.7px;opacity:0" alt="" />
+  </div>
+</div>
+
+<!-- (d) + (e) Beta, eye level, curtain loose: c3-betaA-hd 1440x2592, cover scale 0.75 -->
+<div class="shot" id="s1-reveal-d">
+  <div class="cam" id="s1-reveal-cam-d">
+    <img src="assets/img/s1/beta.png" style="left:0;top:-12px;width:1080px;height:1944px" alt="" />
+    <img class="mouth" id="s1-reveal-bm0" src="assets/img/s1/mouths/p3-beta/mouth0.png" style="left:367.5px;top:408px;width:285px;height:285px;opacity:1" alt="" />
+    <img class="mouth" id="s1-reveal-bm1" src="assets/img/s1/mouths/p3-beta/mouth1.png" style="left:367.5px;top:408px;width:285px;height:285px;opacity:0" alt="" />
+    <img class="mouth" id="s1-reveal-bm2" src="assets/img/s1/mouths/p3-beta/mouth2.png" style="left:367.5px;top:408px;width:285px;height:285px;opacity:0" alt="" />
+    <img class="mouth" id="s1-reveal-bm3" src="assets/img/s1/mouths/p3-beta/mouth3.png" style="left:367.5px;top:408px;width:285px;height:285px;opacity:0" alt="" />
+  </div>
+</div>
+
+<script>
+(function () {
+  const q = (id) => document.querySelector('[id="s1-reveal-' + id + '"]');
+  const tl = gsap.timeline({ paused: true });
+  const A = q("a"), B = q("b"), C = q("c"), D = q("d");
+  const camA = q("cam-a"), camB = q("cam-b"), camC = q("cam-c"), camD = q("cam-d");
+  const whip = q("whip"), blur = q("vblur-g");
+
+  // Shot times (scene clock, v6.5). Call 0.33 to 2.42 (off screen); Mummy 4.38 to 8.15; Beta 8.34 to 12.51; end 12.988.
+  const OP = 2.727;   // opener length: everything of the old S1 is shifted by it
+  const WHIP0 = OP + 0.80, WHIP1 = OP + 1.00, CUT_C = OP + 1.58, CUT_D = OP + 5.56, END = OP + 10.261;   // v6.5: S1 ends 12.988 (Beta 8.34 to 12.51, 0.4 s hold)
+  const E = q("e"), camE = q("cam-e"), glide = q("glide");
+
+  // initial state (gsap.set as well: zero-time tl.set is reverted when seeking to 0)
+  gsap.set(E, { opacity: 1 }); gsap.set([A, B, C, D], { opacity: 0 });
+  gsap.set(camE, { transformOrigin: "540px 909px", scale: 1.0 }); gsap.set(glide, { x: 0 });
+
+  // (o) 0 to OP: start on the pandal side, glide right to the shop front, then push toward the closed curtain
+  tl.fromTo(glide, { x: 0 }, { x: -1687.5, duration: 1.6, ease: "sine.inOut" }, 0);                         /* moving-shot */
+  tl.fromTo(camE, { scale: 1.0 }, { scale: 1.6, duration: OP - 1.3, ease: "sine.inOut" }, 1.3);              /* moving-shot */
+  tl.set(E, { opacity: 0 }, OP);
+  tl.set(A, { opacity: 1 }, OP);
+  gsap.set(camA, { transformOrigin: "50% 50%", scale: 1.08, y: -70 });
+  gsap.set(camB, { y: -1930 });
+  gsap.set(whip, { filter: "none" });
+  blur.setAttribute("stdDeviation", "0 0");
+
+  // (a) OP to OP+0.80: worm's-eye shoes and long hem, slow upward drift (camera rising: content sinks)
+  tl.fromTo(camA, { scale: 1.08, y: -70 }, { scale: 1.08, y: -10, duration: WHIP0 - OP, ease: "sine.inOut" }, OP);
+
+  // whip pan up 0.80 to 1.00: shoes leave downward, the reveal arrives from above, vertical motion blur
+  tl.set(whip, { filter: "url(#s1-reveal-vblur)" }, WHIP0);
+  tl.set(B, { opacity: 1 }, WHIP0);
+  tl.fromTo(camA, { y: -10 }, { y: 1920, duration: WHIP1 - WHIP0, ease: "power2.inOut" }, WHIP0);  /* moving-shot */
+  tl.fromTo(camB, { y: -1930 }, { y: 0, duration: WHIP1 - WHIP0, ease: "power2.inOut" }, WHIP0);   /* moving-shot: locked to camA, one strip */
+  tl.fromTo(blur, { attr: { stdDeviation: "0 0" } }, { attr: { stdDeviation: "0 46" }, duration: 0.05, ease: "power1.out" }, WHIP0);
+  tl.to(blur, { attr: { stdDeviation: "0 0" }, duration: 0.10, ease: "power2.in" }, WHIP0 + 0.11);
+  tl.set(A, { opacity: 0 }, WHIP1);
+  tl.set(whip, { filter: "none" }, WHIP0 + 0.22);
+
+  // (b) the reveal holds: Beta deadpan in the curtain gap, held wide (full image height), a slow side drift only
+  tl.fromTo(camB, { x: 0 }, { x: -26, duration: CUT_C - WHIP1, ease: "sine.out" }, WHIP1);              /* moving-shot */
+
+  // (c) Mummy's line: cut, slow push toward her face (ends 1.05x)
+  tl.set(B, { opacity: 0 }, CUT_C);
+  tl.set(C, { opacity: 1 }, CUT_C);
+  tl.fromTo(camC, { transformOrigin: "795px 987px", scale: 1.0 }, { scale: 1.05, duration: CUT_D - CUT_C, ease: "sine.inOut" }, CUT_C);
+
+  // (d) Beta's line and (e) the pause with the scooter horn: slow push toward his face (ends 1.06x)
+  tl.set(C, { opacity: 0 }, CUT_D);
+  tl.set(D, { opacity: 1 }, CUT_D);
+  tl.fromTo(camD, { transformOrigin: "545px 577px", scale: 1.0, x: 0 }, { scale: 1.06, x: 6, duration: END - CUT_D, ease: "sine.inOut" }, CUT_D);
+
+  /* BEGIN lipflap */
+  function lipflap(tl, ids, states, t0) {
+    const el = ids.map((i) => document.querySelector('[id="' + i + '"]'));
+    el.forEach((e, k) => gsap.set(e, { opacity: k === 0 ? 1 : 0 }));
+    let prev = 0;
+    states.forEach((s, f) => {
+      if (s === prev) return;
+      el.forEach((e, k) => tl.set(e, { opacity: k === s ? 1 : 0 }, t0 + f / 30));
+      prev = s;
+    });
+    el.forEach((e, k) => tl.set(e, { opacity: k === 0 ? 1 : 0 }, t0 + states.length / 30));
+  }
+  /* END lipflap */
+
+  // 01-ekdum-fit (beat starts at scene OP). mouth0 is always drawn: her bare panel shows teeth.
+  lipflap(tl, ["s1-reveal-mm0", "s1-reveal-mm1", "s1-reveal-mm2", "s1-reveal-mm3"],
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 3, 3, 3, 3, 2, 2, 0, 0, 0, 0, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 2, 2, 3, 3, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 2, 2, 3, 3, 1, 1, 3, 3, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 3, 3, 2, 2, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 0, 0, 3, 3, 3, 3, 3, 3, 2, 2, 1, 1, 3, 3, 3, 3, 0, 0, 2, 2, 3, 3, 3, 3, 2, 2, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0], OP);
+  // 02-papa-dono (v6.5, "Haan Mummy, ab toh main aur Papa dono yahi pehnenge"; beat starts at scene OP + 5.613 = 8.34)
+  lipflap(tl, ["s1-reveal-bm0", "s1-reveal-bm1", "s1-reveal-bm2", "s1-reveal-bm3"],
+    [0, 0, 0, 0, 0, 0, 0, 1, 1, 3, 3, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 3, 3, 0, 0, 0, 0, 3, 3, 2, 2, 2, 2, 2, 2, 1, 1, 3, 3, 3, 3, 3, 3, 1, 1, 0, 0, 3, 3, 2, 2, 0, 0, 3, 3, 3, 3, 1, 1, 1, 1, 1, 1, 2, 2, 3, 3, 2, 2, 3, 3, 1, 1, 2, 2, 3, 3, 2, 2, 1, 1, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0], OP + 5.613);
+
+  window.__timelines = window.__timelines || {};
+  window.__timelines["s1-reveal"] = tl;
+})();
+</script>
+</div>
+</template>

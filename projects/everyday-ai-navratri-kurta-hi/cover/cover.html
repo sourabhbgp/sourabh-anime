@@ -1,0 +1,28 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+/* Reel five cover (Navratri kurta), 2026-10-13. Art: media/art/v2-A-hd.png (S2 panel: Mummy beaming, fixing the seam
+   of the giant mustard kurta; no counter or garland in front). Speech bubble = Mummy's promise; title band at the
+   bottom of the 3:4 profile-grid crop (y 285 to 1635). Font: Baloo 2 ExtraBold, local (OFL). No em-dashes. */
+@font-face{font-family:'Baloo2';font-weight:800;src:url('../video/assets/fonts/baloo2-latin-800.woff2') format('woff2')}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#2a1606}
+.bg{position:absolute;inset:0;background:url('../media/art/v2-A-hd.png') center top/1080px auto no-repeat}
+/* dark warm band at the bottom for the title, light darkening at the top for the bubble */
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,12,2,.35) 0%,rgba(30,12,2,0) 18%,
+  rgba(30,12,2,0) 64%,rgba(30,12,2,.72) 72%,rgba(30,12,2,.9) 80%,rgba(30,12,2,.92) 100%)}
+/* Mummy's speech bubble, tail down to her head (her face at about x 470 to 600, y 460 to 640) */
+#bubble{position:absolute;left:376px;right:40px;top:300px;height:186px;background:#FFFDF6;border:6px solid #2a1606;border-radius:64px;
+  padding:20px 16px 0;text-align:center;font:800 68px/0.98 'Baloo2',sans-serif;color:#2a1606;box-shadow:0 8px 0 rgba(30,12,2,.5)}
+#bubble b{color:#C2410C}
+#tail{position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-events:none}
+#title{position:absolute;left:40px;right:40px;top:1318px;text-align:center}
+#title .k{display:block;font:800 112px/1 'Baloo2',sans-serif;color:#FFF6E4;
+  text-shadow:0 5px 0 rgba(0,0,0,.75),0 0 22px rgba(0,0,0,.7)}
+#title .w{display:block;margin-top:-4px;font:800 176px/1.05 'Baloo2',sans-serif;
+  background:linear-gradient(180deg,#FFE9A8 0%,#FFC94D 50%,#F0A22E 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 6px 0 rgba(20,10,4,.9)) drop-shadow(0 0 24px rgba(255,170,70,.55));padding:0 10px}
+</style></head><body>
+<div class="bg"></div><div class="shade"></div>
+<svg id="tail" viewBox="0 0 1080 1920"><path d="M556 476 L618 476 L600 566 Z" fill="#FFFDF6" stroke="#2a1606" stroke-width="6" stroke-linejoin="round"/></svg>
+<div id="bubble">"<b>Diwali tak</b><br>fit ho jayega!"</div>
+<div id="title"><span class="k">Dussehra ki</span><span class="w">Shopping</span></div>
+</body></html>

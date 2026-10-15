@@ -49,3 +49,11 @@ Report in under 400 words:
 3. One-line verdict: postable as is, or not.
 Do not edit any files.
 ```
+
+
+- **Background stability (every scene review):** compare consecutive frames of each shot; anything in the room
+  (furniture, curtains, walls) that wobbles or jumps while a character part moves means a part-warp: fail it.
+  (Reel four S3, 2026-10-02: a fake hand wave shook the whole room and two reviewers missed it.)
+- **Gestures belong to the speaker's own line:** a listener shown during someone else's line must not already be
+  making the gesture of his own coming line (reel four S3: his "baad mein" wave showed during her line). Cutaways to a
+  listener show him reacting or ignoring, in a neutral pose.

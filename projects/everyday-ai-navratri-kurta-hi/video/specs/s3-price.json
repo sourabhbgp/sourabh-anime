@@ -1,0 +1,258 @@
+{
+ "id": "s3-price",
+ "reel_start": 24.862,
+ "duration": 17.157,
+ "note": "hand-written from timing-v6.json (audio v6.7; start = reel time minus reel_start; word times stay relative to each beat). Word times can be off by about 0.3 s: cut from the wav envelope.",
+ "beats": [
+  {
+   "id": "08-price-check",
+   "start": 0.0,
+   "duration": 3.36,
+   "speaker": "BETA",
+   "scene": "S3",
+   "hold_after": 0.5,
+   "file": "v6/final/08-price-check.wav",
+   "new": true,
+   "gain_db": 0.6,
+   "words": [
+    {
+     "w": "इतने",
+     "s": 0.092,
+     "e": 0.597,
+     "seg": 0
+    },
+    {
+     "w": "में",
+     "s": 0.597,
+     "e": 0.807,
+     "seg": 0
+    },
+    {
+     "w": "तो",
+     "s": 0.807,
+     "e": 0.934,
+     "seg": 0
+    },
+    {
+     "w": "online",
+     "s": 1.049,
+     "e": 1.165,
+     "seg": 0
+    },
+    {
+     "w": "मेरा",
+     "s": 1.397,
+     "e": 1.649,
+     "seg": 0
+    },
+    {
+     "w": "size",
+     "s": 1.739,
+     "e": 1.828,
+     "seg": 0
+    },
+    {
+     "w": "आ",
+     "s": 2.007,
+     "e": 2.134,
+     "seg": 0
+    },
+    {
+     "w": "जाएगा।",
+     "s": 2.134,
+     "e": 2.492,
+     "seg": 0
+    },
+    {
+     "w": "रुको,",
+     "s": 2.92,
+     "e": 3.22,
+     "seg": 0
+    }
+   ]
+  },
+  {
+   "id": "09-ask-chatgpt",
+   "start": 3.86,
+   "duration": 4.992,
+   "speaker": "BETA",
+   "scene": "S3",
+   "hold_after": 0.77,
+   "file": "v6/final/09-ask-chatgpt.wav",
+   "new": true,
+   "gain_db": 0.6,
+   "words": [
+    {
+     "w": "ChatGPT,",
+     "s": 0.052,
+     "e": 0.475,
+     "seg": 0
+    },
+    {
+     "w": "ये",
+     "s": 1.319,
+     "e": 1.719,
+     "seg": 0
+    },
+    {
+     "w": "कुर्ता",
+     "s": 1.719,
+     "e": 2.098,
+     "seg": 0
+    },
+    {
+     "w": "M",
+     "s": 2.098,
+     "e": 2.414,
+     "seg": 0
+    },
+    {
+     "w": "size",
+     "s": 2.414,
+     "e": 2.793,
+     "seg": 0
+    },
+    {
+     "w": "में",
+     "s": 2.793,
+     "e": 3.172,
+     "seg": 0
+    },
+    {
+     "w": "online",
+     "s": 3.172,
+     "e": 3.445,
+     "seg": 0
+    },
+    {
+     "w": "सस्ता",
+     "s": 3.445,
+     "e": 4.161,
+     "seg": 0
+    },
+    {
+     "w": "कहाँ",
+     "s": 4.214,
+     "e": 4.266,
+     "seg": 0
+    },
+    {
+     "w": "मिलेगा?",
+     "s": 4.372,
+     "e": 4.772,
+     "seg": 0
+    }
+   ]
+  },
+  {
+   "id": "10-half-sold",
+   "start": 9.622,
+   "duration": 3.645,
+   "speaker": "BETA",
+   "scene": "S3",
+   "hold_after": 0.0,
+   "file": "v6/final/10-half-sold.wav",
+   "new": true,
+   "gain_db": 0.6,
+   "words": [
+    {
+     "w": "Half",
+     "s": 0.062,
+     "e": 0.346,
+     "seg": 0
+    },
+    {
+     "w": "price",
+     "s": 0.488,
+     "e": 0.631,
+     "seg": 0
+    },
+    {
+     "w": "में",
+     "s": 0.915,
+     "e": 1.104,
+     "seg": 0
+    },
+    {
+     "w": "है!",
+     "s": 1.252,
+     "e": 1.399,
+     "seg": 0
+    },
+    {
+     "w": "M,",
+     "s": 1.694,
+     "e": 2.346,
+     "seg": 0
+    },
+    {
+     "w": "sold",
+     "s": 2.894,
+     "e": 3.146,
+     "seg": 0
+    },
+    {
+     "w": "out.",
+     "s": 3.146,
+     "e": 3.441,
+     "seg": 0
+    }
+   ]
+  },
+  {
+   "id": "11-dekha",
+   "start": 13.266,
+   "duration": 3.29,
+   "speaker": "MUMMY",
+   "scene": "S3",
+   "hold_after": 0.6,
+   "file": "v6/final/11-dekha.wav",
+   "new": true,
+   "gain_db": 5.1,
+   "words": [
+    {
+     "w": "देखा?",
+     "s": 0.306,
+     "e": 0.832,
+     "seg": 0
+    },
+    {
+     "w": "माता",
+     "s": 1.094,
+     "e": 1.357,
+     "seg": 0
+    },
+    {
+     "w": "रानी",
+     "s": 1.487,
+     "e": 1.619,
+     "seg": 0
+    },
+    {
+     "w": "भी",
+     "s": 1.881,
+     "e": 2.028,
+     "seg": 0
+    },
+    {
+     "w": "यही",
+     "s": 2.028,
+     "e": 2.386,
+     "seg": 0
+    },
+    {
+     "w": "चाहती",
+     "s": 2.386,
+     "e": 2.828,
+     "seg": 0
+    },
+    {
+     "w": "हैं।",
+     "s": 2.828,
+     "e": 3.123,
+     "seg": 0
+    }
+   ]
+  }
+ ]
+}

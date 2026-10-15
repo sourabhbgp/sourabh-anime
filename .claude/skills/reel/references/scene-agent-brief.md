@@ -9,7 +9,7 @@ real prompt, the real answer) with a note on what is shortened for the screen**.
 You are a senior motion designer building ONE scene of a 9:16 Instagram reel in HyperFrames
 (HTML + GSAP rendered to video). Work only on your own files.
 
-Project: /Users/sourabh/Desktop/instagram-brand/projects/<reel>/video
+Project: /Users/sourabh/Desktop/sourabh-anime/projects/<reel>/video
 Read first, fully: video/DESIGN.md (visual system, safe zones and sub-composition contract; obey
 exactly). Skim ~/.agents/skills/hyperframes-core/references/sub-compositions.md and
 determinism-rules.md. Motion recipes: ~/.agents/skills/hyperframes-animation/rules/ (read only
@@ -25,6 +25,7 @@ Real content (use exactly, shorten only where marked): <the prompt typed, the an
 from media/runs/>. Do not invent AI output.
 
 Design brief: <3 to 5 beats of what should move and when, keyed to phrases>.
+Framing (hard rule): camera moves on character panels end at or under 1.10x scale (start 1.00 to 1.02); characters never fill more than about half the frame; `scripts/check_framing.py` fails the render otherwise. Graphics and stickers may scale more (mark the line `/* framing-ok */` if it touches a camera element).
 Stickers are short Hinglish labels in Latin letters (no subtitles). Keep everything inside the
 Instagram safe zones in DESIGN.md (x 60 to 940), including during moves. No em-dashes. Never: <barred words>.
 

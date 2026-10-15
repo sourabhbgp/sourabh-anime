@@ -1,0 +1,38 @@
+# Part 2 S1 foley: time file gain [src_start src_dur] [lowpass_hz]   (scene time; P1 = part 1 project dir)
+# v12 HOOK REWORK (2026-10-07, DUR 29.70): from make_s1.py's times (times.json; slice B mp3 time + OFF_B 1.24). Files carry
+# 0.05 s of lead silence (cue = sound time - 0.05). No ring, no tap, no impact: the hook is the call already in progress.
+# The clock: one tick a second (tick and tock alternating), quiet under the call; OFF from the FREEZE (9.50) to the cut
+# back to her room (15.37): the freeze is SILENT (only the narrator); louder after the call ends.
+# the hook (her room, mid-call)
+0.15  P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+1.15  P1/media/sfx/clock-tick.mp3 0.03 0.48 0.30
+2.15  P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+3.15  P1/media/sfx/clock-tick.mp3 0.03 0.48 0.30
+4.15  P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+5.15  P1/media/sfx/clock-tick.mp3 0.03 0.48 0.30
+6.15  P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+7.15  P1/media/sfx/clock-tick.mp3 0.03 0.48 0.30
+8.15  P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+9.15  P1/media/sfx/clock-tick.mp3 0.03 0.48 0.30
+# 9.50 to 15.37 SILENT (split freeze, bars, PART 2, the narrator in voice.wav at 9.66)
+# her room again, the clock quiet under the call
+15.67  P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+16.67  P1/media/sfx/clock-tick.mp3 0.03 0.48 0.30
+17.67  P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+18.67  P1/media/sfx/clock-tick.mp3 0.03 0.48 0.30
+19.67  P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+20.67  P1/media/sfx/clock-tick.mp3 0.03 0.48 0.30
+21.67  P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+22.67  P1/media/sfx/clock-tick.mp3 0.03 0.48 0.30
+23.67  P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+24.67  P1/media/sfx/clock-tick.mp3 0.03 0.48 0.30
+25.67  P1/media/sfx/clock-tick.mp3 0.06 0.98 0.30
+26.67  P1/media/sfx/clock-tick.mp3 0.06 0.48 0.30
+27.67  P1/media/sfx/clock-tick.mp3 0.08 0.98 0.30
+28.67  P1/media/sfx/clock-tick.mp3 0.08 0.48 0.30
+# call ends: our falling two-note tone (mp3 24.30); the smile drops at 25.69
+25.54 video-p2/s1/sfx/call-end.wav 0.56
+# phone face down on the pillow (shot k 26.49)
+26.69 video-p2/s1/sfx/pillow-thump.wav 0.79
+# the hall end: his arm coming down (hall-mid 28.09); no turn, no steps (S2 opens on his walk)
+27.99 P1/media/sfx/swish-soft.mp3  0.05 0 0.49 2000

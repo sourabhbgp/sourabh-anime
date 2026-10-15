@@ -1,0 +1,99 @@
+<template id="s5s6-close-template">
+<div id="s5s6-close-root" data-composition-id="s5s6-close" data-width="1080" data-height="1920">
+<style>
+  @font-face { font-family: 'Baloo 2'; font-weight: 800; font-style: normal; src: url('assets/fonts/baloo2-latin-800.woff2') format('woff2'); }
+  [id="s5s6-close-root"] { position: absolute; inset: 0; overflow: hidden; background: #2a160c; }
+  #s5s6-close-root .shot { position: absolute; inset: 0; overflow: hidden; }
+  #s5s6-close-root .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  #s5s6-close-root .cam img { position: absolute; display: block; }
+  /* end card: three pills stacked over the floor in the lower band (no faces there at any point of the pull-back),
+     a soft dark band behind them so they read over the busy shop */
+  #s5s6-close-root .band { position: absolute; left: 0; right: 0; top: 960px; height: 720px; opacity: 0;
+    background: linear-gradient(180deg, rgba(20,8,2,0) 0%, rgba(20,8,2,.50) 22%, rgba(20,8,2,.58) 70%, rgba(20,8,2,0) 100%); }
+  #s5s6-close-root .pills { position: absolute; left: 60px; width: 880px; top: 1090px; font-family: 'Baloo 2', sans-serif; font-weight: 800; }
+  #s5s6-close-root .pill { position: absolute; left: 50%; display: flex; align-items: center; gap: 22px; white-space: nowrap;
+    border-radius: 999px; background: #F2B33D; color: #2A1608; border: 6px solid #2A1608; box-shadow: 0 10px 0 rgba(42,22,8,.85); opacity: 0; }
+  #s5s6-close-root .pill svg { flex: none; fill: none; stroke: #2A1608; stroke-linecap: round; stroke-linejoin: round; }
+  #s5s6-close-root .pill .tx { padding-top: 8px; }
+  #s5s6-close-root .p1, #s5s6-close-root .p2 { height: 112px; padding: 0 46px 0 36px; font-size: 66px; line-height: 1; }
+  #s5s6-close-root .p1 svg, #s5s6-close-root .p2 svg { width: 62px; height: 62px; stroke-width: 2.4; }
+  #s5s6-close-root .p1 { top: 0; } #s5s6-close-root .p2 { top: 136px; }
+  #s5s6-close-root .p3 { top: 272px; height: 152px; padding: 0 58px 0 44px; font-size: 94px; line-height: 1; border-width: 7px; }
+  #s5s6-close-root .p3 svg { width: 88px; height: 88px; stroke-width: 2.4; }
+</style>
+
+<!-- S5 + S6, reel 55.576 to 63.975 (audio v6.7; scene clock = reel minus 55.576). Plan: STORYBOARD-v2.md shot 14 + Coordinator change.
+     shot 13b H.jpg = v2-H-hd, same placement and push as the end of s4-mirror (H_S0 to 1.05, linear), starting on H's
+       drawn faces; Mummy's and Beta's laugh layers (whole-face, at their box.json) swap on the real bursts   0.000 to 2.158
+     shot 14 M.jpg = v2-M-4x shown 1976x2964 (1.9297 frame px per v2-M px). THE S6 MOVE (moving shot): start window
+       560x996 at v2-M x 200, y 30 (the four, laughing, drawn), held 2.158 to 2.258, then pull back and rise to the full
+       height at x 60 (the whole busy shop, the four small at the back) 2.258 to 5.658 (reel 57.83 to 61.23), sine.inOut.
+     End card: three pills in the lower band (y 1090 to 1514, x 60 to 940), each popping on the narrator's word:
+       "Share karo" 58.55, "Comment karo" 61.01, "Follow karo" 62.13 (largest); the earlier ones dim. -->
+<div class="shot" id="s5s6-close-h">
+  <div class="cam" id="s5s6-close-cam-h">
+    <img src="assets/img/v2/H.jpg" style="left:0;top:-18.75px;width:1080px;height:1957.5px" alt="" />
+    <img src="assets/img/v2/mouths/v2-H-beta/mouth0.png" style="left:90.75px;top:183.75px;width:300px;height:300px" alt="" />
+    <img id="s5s6-close-bl0" src="assets/img/v2/mouths/v2-H-beta-laugh/laugh0.png" style="left:90.75px;top:183.75px;width:300px;height:300px;opacity:1" alt="" />
+    <img id="s5s6-close-bl1" src="assets/img/v2/mouths/v2-H-beta-laugh/laugh1.png" style="left:90.75px;top:183.75px;width:300px;height:300px;opacity:0" alt="" />
+    <img id="s5s6-close-ml0" src="assets/img/v2/mouths/v2-H-mummy-laugh/laugh0.png" style="left:467.25px;top:419.25px;width:225px;height:225px;opacity:1" alt="" />
+    <img id="s5s6-close-ml1" src="assets/img/v2/mouths/v2-H-mummy-laugh/laugh1.png" style="left:467.25px;top:419.25px;width:225px;height:225px;opacity:0" alt="" />
+  </div>
+</div>
+<div class="shot" id="s5s6-close-m">
+  <div class="cam" id="s5s6-close-cam-m">
+    <img src="assets/img/v2/M.jpg" style="left:0;top:0;width:1976px;height:2964px" alt="" />
+  </div>
+  <div class="band" id="s5s6-close-band"></div>
+  <div class="pills" id="s5s6-close-pills">
+    <div class="pill p1" id="s5s6-close-p1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 21 3l-7.5 18-2.8-7.2z"/><path d="M10.7 13.8 21 3"/></svg><span class="tx">Share karo</span></div>
+    <div class="pill p2" id="s5s6-close-p2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-8l-5 4v-4H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="M8 9.5h8M8 12.5h5"/></svg><span class="tx">Comment karo</span></div>
+    <div class="pill p3" id="s5s6-close-p3"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-7 7-7s7 3 7 7"/><path d="M19 8v6M16 11h6"/></svg><span class="tx">Follow karo</span></div>
+  </div>
+</div>
+
+<script>
+(function () {
+  const q = (id) => document.querySelector('[id="s5s6-close-' + id + '"]');
+  const tl = gsap.timeline({ paused: true });
+  const T_M = 2.158, END = 8.399;   // audio v6.7: T_M = reel 57.734, the mix's pull-back
+  const T_P = [58.55, 61.01, 62.13].map((r) => r - 55.576 - 0.06);   // just on the words "Share", "comment", "follow"
+  const H = q("h"), M = q("m"), camH = q("cam-h"), camM = q("cam-m");
+  const bl0 = q("bl0"), bl1 = q("bl1"), ml0 = q("ml0"), ml1 = q("ml1");
+  const H_S0 = 1.0 + 0.05 * (55.576 - 52.793) / (57.734 - 52.793);
+  gsap.set(H, { opacity: 1 }); gsap.set(M, { opacity: 0 });
+  const P = [q("p1"), q("p2"), q("p3")], band = q("band");
+  gsap.set(band, { opacity: 0 }); gsap.set(P, { opacity: 0, xPercent: -50, scale: 0.6, transformOrigin: "50% 50%" });
+  gsap.set(camH, { transformOrigin: "380px 330px", scale: H_S0 });
+  gsap.set([bl0, ml0, bl1, ml1], { opacity: 0 });
+
+  // shot 13b: the shared laugh on H, the push carried over from s4-mirror
+  tl.fromTo(camH, { transformOrigin: "380px 330px", scale: H_S0 }, { scale: 1.05, duration: T_M, ease: "none" }, 0);
+  // the laugh, on the real bursts (media/voice/v6/laugh/peaks.json, reel time): faces start on H's drawn caught
+  // half-smile; Mummy breaks first, Beta after; "Chup kar!" talks on her open laugh frames; she settles to the smile
+  // as the narrator gets going. 0 = H's own face, 1 = laugh0 (soft), 2 = laugh1 (wide). Irregular, no loop.
+  const face = (pair, at, st) => { tl.set(pair[0], { opacity: st === 1 ? 1 : 0 }, at - 55.576); tl.set(pair[1], { opacity: st === 2 ? 1 : 0 }, at - 55.576); };
+  const MUM = [ml0, ml1], BET = [bl0, bl1];
+  [[55.606, 2], [55.76, 1], [56.066, 2], [56.20, 1], [56.266, 2], [56.40, 1], [56.546, 2], [56.70, 1], [56.866, 2], [56.96, 1],
+   [57.106, 2], [57.24, 1], [57.31, 2], [57.40, 1], [57.52, 0]].forEach(([t, st]) => face(MUM, t, st));
+  [[55.986, 2], [56.10, 1], [56.166, 2], [56.30, 1]].forEach(([t, st]) => face(BET, t, st));
+
+  // shot 14, THE S6 MOVE: pull back and rise from the four to the whole shop as the narrator speaks to every family
+  tl.set(H, { opacity: 0 }, T_M); tl.set(M, { opacity: 1 }, T_M);
+  gsap.set(camM, { transformOrigin: "0px 0px", x: -385.9, y: -57.9, scale: 1.0 });                                      /* moving-shot */
+  tl.fromTo(camM, { x: -385.9, y: -57.9, scale: 1.0 }, { x: -75, y: 0, scale: 0.647773, duration: 3.4, ease: "sine.inOut", immediateRender: false }, T_M + 0.1);   /* moving-shot */
+
+  // end card: the band fades in under the first pill; each pill pops once (light mode), the earlier ones dim
+  tl.fromTo(band, { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, T_P[0] - 0.15);
+  P.forEach((el, i) => {
+    tl.fromTo(el, { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.42, ease: "back.out(1.7)" }, T_P[i]);   /* framing-ok */
+    if (i > 0) tl.to(P.slice(0, i), { opacity: 0.55, scale: 0.94, duration: 0.3, ease: "power2.out" }, T_P[i]);   /* framing-ok */
+  });
+  tl.to(P[2], { scale: 1.03, duration: END - T_P[2] - 0.5, ease: "sine.inOut" }, T_P[2] + 0.45);   /* framing-ok */
+
+  window.__timelines = window.__timelines || {};
+  window.__timelines["s5s6-close"] = tl;
+})();
+</script>
+</div>
+</template>

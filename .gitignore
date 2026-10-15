@@ -48,6 +48,8 @@ projects/*/media/art/*
 projects/*/media/voice/*
 !projects/*/media/voice/take.mp3
 !projects/*/media/voice/timing.json
+# the assembled voice when lines were re-recorded and spliced (take.mp3 alone no longer rebuilds the beats)
+!projects/*/media/voice/voice-full.mp3
 !projects/*/media/sfx/
 !projects/*/media/sfx/*.mp3
 !projects/*/media/music/
@@ -67,3 +69,25 @@ projects/*/media/art/mouths/*/*
 
 # avatar tests: his real photos stay local
 lab/avatar/ref/
+
+# reel four v8: per-scene render hosts are copies of video/ assets
+projects/*/video-v8/*/render/
+projects/*/video-v8/yt/s8-render/
+projects/*/video-v8/yt/t?/
+projects/*/video-v9b/*/render/
+
+# images in projects are heavy media: keep local (Sourabh 2026-10-02: GitHub is for code); runs stay in git
+projects/**/*.png
+projects/**/*.jpg
+projects/**/*.jpeg
+projects/**/*.webp
+!projects/**/media/runs/**
+projects/*/video-p2/**/render/
+projects/*/video-v9c/**/render/
+
+# sound learning: captions and audio downloads stay local
+docs/research/sound-learning/audio/
+docs/research/sound-learning/captions/
+docs/research/direction-learning/video/
+docs/research/direction-learning/captions/
+docs/research/direction-learning/frames/

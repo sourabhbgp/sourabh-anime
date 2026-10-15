@@ -1,0 +1,207 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face { font-family: "Baloo 2"; font-weight: 800; font-style: normal; font-display: block; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+        @font-face { font-family: "Baloo 2"; font-weight: 600; font-style: normal; font-display: block; src: url("assets/fonts/baloo2-latin-600.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+        @font-face { font-family: "Gaegu"; font-weight: 700; font-style: normal; font-display: block; src: url("assets/fonts/gaegu-700.ttf") format("truetype"); }
+        [id="09-class2-root"] { position: absolute; inset: 0; }
+        .stage { position: absolute; inset: 0; overflow: hidden; background: #2A1810; font-family: "Baloo 2", sans-serif; font-weight: 800; }
+        .shot, .sh, .kb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .shot { overflow: hidden; }
+        .kb img.panel { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; }
+        .mouth { display: block; }
+        .dd { position: absolute; overflow: visible; }
+        .dd path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+        .glow { position: absolute; border-radius: 50%; mix-blend-mode: screen; }
+        .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,10,4,.30) 0%, rgba(20,10,4,0) 15%, rgba(20,10,4,0) 76%, rgba(20,10,4,.30) 100%); }
+        .stk { position: absolute; transform-origin: 50% 50%; }
+        .stk-in { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; border: 9px solid #2A1810; border-radius: 40px; box-shadow: 12px 14px 0 #2A1810; line-height: 1; white-space: nowrap; letter-spacing: -0.01em; font-family: "Baloo 2", sans-serif; font-weight: 800; }
+        .stk-in span { display: block; padding-top: 8px; }
+        /* crayon lettering (same font and colours as 05-sone's lock screen) */
+        .crayon { position: absolute; font-family: "Gaegu", sans-serif; font-weight: 700; line-height: 0.95; white-space: nowrap; text-align: center; mix-blend-mode: multiply; transform-origin: 50% 50%; }
+        .crayon .r { color: #D7263D; } .crayon .b { color: #2D6BD8; }
+        /* countdown chip: x 640..920, y 255..395 (storyboard spec) */
+        .cd-chip { position: absolute; left: 640px; top: 255px; width: 280px; height: 140px; border-radius: 28px; background: #D7263D; color: #FFFFFF;
+          box-shadow: 0 10px 26px rgba(0,0,0,.42); font-family: "Baloo 2", sans-serif; font-weight: 800; text-align: center; transform-origin: 100% 0; }
+        .cd-glow { position: absolute; left: -10px; top: -10px; right: -10px; bottom: -10px; border-radius: 36px; border: 6px solid rgba(255,90,100,.85); box-shadow: 0 0 28px rgba(255,40,60,.9); opacity: 0; }
+        .cd-lbl { position: absolute; left: 0; right: 0; top: 16px; font-size: 36px; line-height: 1; letter-spacing: -0.02em; white-space: nowrap; }
+        .cd-time { position: absolute; left: 0; right: 0; top: 54px; height: 76px; display: flex; justify-content: center; font-size: 62px; line-height: 76px; }
+        .cd-time span { display: block; width: 37px; text-align: center; }
+        .cd-time span.c { width: 18px; }
+      </style>
+
+      <div id="09-class2-root" data-composition-id="09-class2" data-width="1080" data-height="1920">
+        <div class="stage">
+<div class="shot" id="09-class2-a"><div class="sh" id="09-class2-ash"><div class="kb" id="09-class2-akb"><img class="panel" src="assets/img/p14.png" alt="" /><div class="glow" id="09-class2-cg" style="left:260px;top:380px;width:640px;height:700px;background:radial-gradient(closest-side, rgba(255,214,150,.55), rgba(255,200,120,0))"></div><div class="crayon" id="09-class2-lta" style="left:480px; top:458px; width:300px; transform:rotate(-9deg)"><div style="font-size:44px"><span class="r">H</span><span class="b">a</span><span class="r">p</span><span class="b">p</span><span class="r">y</span> <span class="b">B</span><span class="r">i</span><span class="b">r</span><span class="r">t</span><span class="b">h</span><span class="r">d</span><span class="b">a</span><span class="r">y</span></div><div style="font-size:58px"><span class="b">M</span><span class="r">u</span><span class="b">m</span><span class="r">m</span><span class="b">y</span></div></div></div></div></div>
+<div class="shot" id="09-class2-b" style="opacity:0"><div class="sh" id="09-class2-bsh"><div class="kb" id="09-class2-bkb"><img class="panel" src="assets/img/p15.png" alt="" /><img class="mouth" id="09-class2-bm0" src="assets/img/mouths/p15/mouth0.png" style="position:absolute; left:393.8px; top:295.5px; width:375.0px; height:375.0px; opacity:1" alt="" /><img class="mouth" id="09-class2-bm1" src="assets/img/mouths/p15/mouth1.png" style="position:absolute; left:393.8px; top:295.5px; width:375.0px; height:375.0px; opacity:0" alt="" /><img class="mouth" id="09-class2-bm2" src="assets/img/mouths/p15/mouth2.png" style="position:absolute; left:393.8px; top:295.5px; width:375.0px; height:375.0px; opacity:0" alt="" /><img class="mouth" id="09-class2-bm3" src="assets/img/mouths/p15/mouth3.png" style="position:absolute; left:393.8px; top:295.5px; width:375.0px; height:375.0px; opacity:0" alt="" /><div class="glow" id="09-class2-wg" style="left:250px;top:560px;width:660px;height:640px;background:radial-gradient(closest-side, rgba(255,210,140,.5), rgba(255,190,110,0))"></div><div class="crayon" id="09-class2-ltb" style="left:474px; top:726px; width:310px; transform:rotate(-4deg)"><div style="font-size:31px"><span class="r">H</span><span class="b">a</span><span class="r">p</span><span class="b">p</span><span class="r">y</span> <span class="b">B</span><span class="r">i</span><span class="b">r</span><span class="r">t</span><span class="b">h</span><span class="r">d</span><span class="b">a</span><span class="r">y</span> <span class="b">M</span><span class="r">u</span><span class="b">m</span><span class="r">m</span><span class="b">y</span></div></div></div></div></div>
+<div class="shade"></div>
+<div id="09-class2-pol" style="position:absolute;left:90px;top:260px;width:270px;height:240px;opacity:0;background:#FBF8F1;border-radius:6px;box-shadow:8px 12px 0 rgba(42,24,16,.55);transform-origin:50% 50%">
+  <div style="position:absolute;left:14px;top:14px;width:242px;height:172px;overflow:hidden;border-radius:2px;background:#ccc"><img src="assets/img/p09.png" alt="" style="position:absolute;left:0;top:0;width:242px;height:172px;object-fit:cover;object-position:50% 50%;opacity:.92" /><div style="position:absolute;inset:0;background:rgba(255,236,200,.18)"></div></div>
+  <div style="position:absolute;left:90px;top:-14px;width:96px;height:30px;background:rgba(236,222,180,.85);transform:rotate(4deg)"></div>
+</div>
+<div class="cd-chip" id="09-class2-cd"><div class="cd-glow" id="09-class2-cdglow"></div><div class="cd-lbl">Birthday khatam</div><div class="cd-time"><span id="09-class2-cd0">5</span><span id="09-class2-cd1">9</span><span class="c">:</span><span id="09-class2-cd2">0</span><span id="09-class2-cd3">0</span></div></div>
+        </div>
+      </div>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const SID = "09-class2", DUR = 2.432, BS = 27.61;  // BS = beat start in reel time
+
+          const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+          const NS = "http://www.w3.org/2000/svg";
+          const INK = "#2A1810";
+          const DEF = {
+            lines: { color: "#FFFFFF", out: INK, cw: 8, ow: 16, paths: ["M50 8 L50 36", "M14 30 L32 48", "M86 30 L68 48"] },
+            excl: { color: "#FFC83D", out: INK, cw: 10, ow: 20, paths: ["M50 10 L50 62", "M50 84 L50 85"] },
+            sparkle: { color: "#FFF3B0", out: INK, cw: 6, ow: 13, fill: true, paths: ["M50 6 C53 36 64 47 94 50 C64 53 53 64 50 94 C47 64 36 53 6 50 C36 47 47 36 50 6 Z"] },
+            sweat: { color: "#8FD3FF", out: INK, cw: 7, ow: 14, fill: true, paths: ["M50 8 C44 26 22 48 22 66 C22 84 36 94 50 94 C64 94 78 84 78 66 C78 48 56 26 50 8 Z", "M38 64 C36 72 40 80 46 82"] },
+            heart: { color: "#FF6B8A", out: INK, cw: 6, ow: 13, fill: true, paths: ["M50 88 C20 66 8 48 8 32 C8 18 20 10 32 10 C42 10 48 18 50 24 C52 18 58 10 68 10 C80 10 92 18 92 32 C92 48 80 66 50 88 Z"] }
+          };
+          function doodle(parent, name, kind, x, y, size, rot) {
+            const d = DEF[kind];
+            const svg = document.createElementNS(NS, "svg");
+            svg.setAttribute("viewBox", "0 0 100 100");
+            svg.setAttribute("class", "dd");
+            svg.setAttribute("id", SID + "-" + name);
+            svg.style.left = (x - size / 2) + "px"; svg.style.top = (y - size / 2) + "px";
+            svg.style.width = size + "px"; svg.style.height = size + "px";
+            gsap.set(svg, { rotation: rot, transformOrigin: "50% 50%", opacity: 0 });
+            const segs = [];
+            d.paths.forEach((pd, i) => {
+              const o = document.createElementNS(NS, "path");
+              o.setAttribute("d", pd); o.setAttribute("stroke", d.out); o.setAttribute("stroke-width", d.ow);
+              const c = document.createElementNS(NS, "path");
+              c.setAttribute("d", pd); c.setAttribute("stroke", d.color); c.setAttribute("stroke-width", d.cw);
+              if (d.fill && i === 0) { c.style.fill = d.color; c.style.fillOpacity = "0"; }
+              svg.appendChild(o); svg.appendChild(c);
+              segs.push([o, c]);
+            });
+            parent.appendChild(svg);
+            segs.forEach((pair) => pair.forEach((p) => { const L = p.getTotalLength() || 1; p.style.strokeDasharray = L; p.style.strokeDashoffset = L; p.__L = L; }));
+            return { svg, segs, fill: d.fill ? segs[0][1] : null };
+          }
+          function draw(tl, dd, t, dur, stag) {
+            tl.fromTo(dd.svg, { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(2)", immediateRender: false }, t);
+            dd.segs.forEach((pair, i) => pair.forEach((p) => {
+              tl.fromTo(p, { strokeDashoffset: p.__L }, { strokeDashoffset: 0, duration: dur, ease: "power2.out", immediateRender: false }, t + i * stag);
+            }));
+            if (dd.fill) tl.fromTo(dd.fill, { fillOpacity: 0 }, { fillOpacity: 1, duration: 0.12, ease: "none", immediateRender: false }, t + dur * 0.8);
+          }
+          function shake(tl, el, t, amp, step) {
+            step = step || 0.04;
+            const k = [[1, -0.6], [-0.9, 0.8], [0.7, -0.9], [-0.6, 0.5], [0.4, -0.3], [-0.2, 0.2], [0, 0]];
+            k.forEach((v, i) => tl.to(el, { x: v[0] * amp, y: v[1] * amp, duration: step, ease: "none" }, t + i * step));
+          }
+          const tl = gsap.timeline({ paused: true });
+          const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+          const cutTo = (from, to, t) => { tl.set(from, { opacity: 0 }, t); tl.set(to, { opacity: 1 }, t); };
+          /* BEGIN lipflap */
+          function lipflap(tl, ids, states, t0) {  // ids: [m0,m1,m2,m3] element ids; t0: scene time the line starts
+            const el = ids.map((i) => document.querySelector('[id="' + i + '"]'));
+            el.forEach((e, k) => gsap.set(e, { opacity: k === 0 ? 1 : 0 }));
+            let prev = 0;
+            states.forEach((s, f) => {
+              if (s === prev) return;
+              el.forEach((e, k) => tl.set(e, { opacity: k === s ? 1 : 0 }, t0 + f / 30));
+              prev = s;
+            });
+            // rest after, clamped to the scene (each beat's array runs about one frame past the spec duration)
+            el.forEach((e, k) => tl.set(e, { opacity: k === 0 ? 1 : 0 }, Math.min(t0 + states.length / 30, DUR)));
+          }
+          /* END lipflap */
+          const mids = (tag) => [0, 1, 2, 3].map((k) => SID + "-" + tag + "m" + k);
+          const hooks = [];
+          const hook = (fn) => hooks.push(fn);
+          /* BEGIN countdown (identical in every scene; T = reel time) */
+          // 60:00 at reel 0.00, one tick per second; flip to 05:00 at 47.55 and to 02:00 at 52.30 (0.35 s roll); 01:59 at 53.30
+          function cdSecs(T) {
+            const roll = (t0, a, b) => { const p = Math.min(1, Math.max(0, (T - t0) / 0.35)); return Math.round(a + (b - a) * (1 - Math.pow(1 - p, 3))); };
+            if (T < 47.55) return 3600 - Math.floor(Math.max(0, T - 19.7) + 1e-6);
+            if (T < 47.90) return roll(47.55, 3600 - Math.floor(47.55 - 19.7 + 1e-6), 300);
+            if (T < 52.30) return 300 - Math.floor(T - 47.55 + 1e-6);
+            if (T < 52.65) return roll(52.30, 300 - Math.floor(52.30 - 47.55 + 1e-6), 120);
+            return Math.max(0, 120 - Math.floor(T - 52.30 + 1e-6));
+          }
+          function cdDigits(T) {
+            const s = cdSecs(T), m = Math.floor(s / 60), r = s % 60;
+            return [Math.floor(m / 10), m % 10, Math.floor(r / 10), r % 10].map(String);
+          }
+          const cdEls = [0, 1, 2, 3].map((k) => P("cd" + k));
+          hook((t) => { const d = cdDigits(BS + t); cdEls.forEach((e, k) => { if (e.__v !== d[k]) { e.textContent = d[k]; e.__v = d[k]; } }); });
+          // flips: a quick bump; from 53.30 full red with a pulse every second
+          function cdFlip(T) { const t = T - BS; if (t < 0 || t > DUR - 0.4) return;
+            tl.to(P("cd"), { scale: 1.1, rotation: -3, duration: 0.08, ease: "power2.out" }, t);
+            tl.to(P("cd"), { scale: 1, rotation: 0, duration: 0.3, ease: "back.out(2.4)" }, t + 0.35); }
+          set0(P("cd"), { scale: 1, rotation: 0 });
+          set0(P("cdglow"), { opacity: 0 });
+          cdFlip(47.55); cdFlip(52.30);
+          for (let T = 53.30; T < BS + DUR - 0.05; T += 1) {
+            const t = T - BS; if (t < 0) continue;
+            tl.to(P("cdglow"), { opacity: 1, duration: 0.08, ease: "none" }, t);
+            tl.to(P("cd"), { scale: 1.04, duration: 0.18, ease: "power2.out" }, t);
+            tl.to(P("cd"), { scale: 1, duration: 0.3, ease: "sine.inOut" }, t + 0.2);
+            tl.to(P("cdglow"), { opacity: 0.45, duration: 0.4, ease: "sine.inOut" }, t + 0.2);
+          }
+          if (BS >= 53.30) set0(P("cdglow"), { opacity: 0.6 });
+          // time-plan strip fill (if the scene has one): minutes used, mapped onto ChatGPT's six blocks
+          const TPB = [0, 5, 15, 30, 40, 50, 60];
+          function tpFrac(T) { const m = (3600 - cdSecs(T)) / 60; let k = 0; while (k < 5 && m >= TPB[k + 1]) k++;
+            return Math.max(0.012, (k + Math.min(1, (m - TPB[k]) / (TPB[k + 1] - TPB[k]))) / 6); }
+          if (P("tpfill")) hook((t) => { P("tpfill").style.transform = "scaleX(" + tpFrac(BS + t).toFixed(4) + ")"; });
+          /* END countdown */
+
+
+          const A = P("a"), Bs = P("b"), akb = P("akb"), bkb = P("bkb");
+          const TC = 27.86 - 27.61;   // cut to p15 on "Ye toh"
+          set0(A, { opacity: 1 }); set0(Bs, { opacity: 0 });
+          cutTo(A, Bs, TC);
+          const ST = [0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 0, 0, 2, 2, 2, 2, 2, 2, 3, 3, 0, 0, 2, 2, 3, 3, 1, 1, 2, 2, 1, 1, 2, 2, 3, 3, 1, 1, 2, 2, 3, 3, 2, 2, 3, 3, 0, 0, 2, 2, 3, 3, 1, 1, 1, 1, 1, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0];
+          lipflap(tl, mids("b"), ST.slice(8), 8 / 30);
+          // ---- S14 tail: same scale, glow and sparkle as the end of 08, push finishes at 1.10
+          gsap.set(akb, { transformOrigin: "570px 700px" });
+          set0(akb, { scale: 1.06552 });
+          tl.to(akb, { scale: 1.1, duration: TC, ease: "none" }, 0);
+          set0(P("cg"), { opacity: 0.6 });
+          const sp = doodle(akb, "sp", "sparkle", 300, 478, 80, 30);
+          gsap.set(sp.svg, { opacity: 1 }); sp.segs.forEach((pr) => pr.forEach((p) => { p.style.strokeDashoffset = 0; })); sp.fill.style.fillOpacity = "1";
+          tl.to(sp.svg, { rotation: 45, scale: 0.4, opacity: 0, duration: TC, ease: "power1.in" }, 0);
+          // ---- S15: the soft beat. Very slow push, warm glow breathing, the polaroid callback
+          gsap.set(bkb, { transformOrigin: "580px 640px" });
+          set0(bkb, { scale: 1.0 });
+          tl.to(bkb, { scale: 1.06, duration: DUR - TC, ease: "sine.inOut" }, TC);
+          const wg = P("wg");
+          set0(wg, { opacity: 0.2 });
+          tl.to(wg, { opacity: 0.6, duration: 0.9, ease: "sine.inOut" }, TC + 0.1);
+          tl.to(wg, { opacity: 0.35, duration: 0.8, ease: "sine.inOut" }, TC + 1.0);
+          tl.to(wg, { opacity: 0.55, duration: DUR - TC - 1.8, ease: "sine.inOut" }, TC + 1.8);
+          const pol = P("pol");
+          set0(pol, { opacity: 0, x: -50, y: -40, rotation: -16, scale: 0.9 });
+          const TP = 28.46 - 27.61;
+          tl.to(pol, { opacity: 1, x: 0, y: 0, rotation: -6, scale: 1, duration: 0.5, ease: "power3.out" }, TP - 0.4);
+          tl.to(pol, { rotation: -4, y: 10, scale: 1.02, duration: DUR - TP - 0.1, ease: "sine.inOut" }, TP + 0.1);
+          // two small hearts rise off the card just before "card"
+          const h1 = doodle(bkb, "h1", "heart", 450, 650, 64, -12);
+          const h2 = doodle(bkb, "h2", "heart", 740, 610, 50, 10);
+          const TH = 29.35 - 27.61 - 0.2;
+          draw(tl, h1, TH, 0.18, 0);
+          draw(tl, h2, TH + 0.12, 0.18, 0);
+          tl.to(h1.svg, { y: -60, rotation: -4, duration: DUR - TH - 0.2, ease: "sine.out" }, TH + 0.2);
+          tl.to(h2.svg, { y: -50, rotation: 16, duration: DUR - TH - 0.32, ease: "sine.out" }, TH + 0.32);
+
+          const pr = { t: 0 };
+          const render = (t) => hooks.forEach((h) => h(t));
+          tl.to(pr, { t: DUR - 0.005, duration: DUR - 0.005, ease: "none", onUpdate: () => render(pr.t) }, 0);
+          render(0);
+          if (tl.duration() > DUR) console.warn(SID + " timeline too long", tl.duration());
+          window.__timelines[SID] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

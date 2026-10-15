@@ -1,0 +1,19 @@
+# Part 2 S1 v13 foley: time file gain [src_start src_dur] [lowpass_hz]   (scene time; P1/ = part 1 project, AC/ = reel two
+# project; CLANG = media/sfx/clang/clang-through-door.wav if it exists, else video-p2/s1v13/sfx/clang-placeholder.wav,
+# aligned so its first sample above -30 dB of its peak lands on the time given; its tail (the approved file settles over
+# 1.7 s) is draft6: NOT faded, its natural tail runs under the held breath). The clang and the tink
+# (draft8: the clang is set by peak, not by the old +2 dB, so the limiter never touches it). Times from times.json (make_s1v13.py). No hum beds, no fan, no room tone.
+# the clock: one tick a second, quiet; off for good at the crash (5.20)
+0.15  P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+1.15  P1/media/sfx/clock-tick.mp3 0.03 0.48 0.30
+2.15  P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+3.15  P1/media/sfx/clock-tick.mp3 0.03 0.48 0.30
+4.15  P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+# crickets through the open window (window shot 1.40 to 2.10): two short chirps from reel two's synthesized crickets (ours)
+1.55  AC/media/sfx/crickets.mp3   0.07 0.00 0.42
+1.95  AC/media/sfx/crickets.mp3   0.06 1.18 0.20
+# blanket: soft rustle (the wet shot 4.40), then the sharp rise rustle on the cut to sitting (-6 dB, review 1 M3)
+4.37  P1/media/sfx/make/kenney/kenney_rpg-audio/Audio/cloth2.ogg 0.14 0.03 0.39
+RISE_RUSTLE  P1/media/sfx/make/kenney/kenney_rpg-audio/Audio/cloth1.ogg 0.25 0.05 0.45
+# THE CRASH (the loudest moment so far); draft6: its tail rings out naturally (no fade, no digital hole before her call)
+5.20  CLANG 0.675   # draft9 (option 3): -5.4 dB from 1.26: about 2.4 dB of peak limiting on the strike only, so it lands near the call level and keeps its strike, second hit, bounce and rattle (hits_check.py)

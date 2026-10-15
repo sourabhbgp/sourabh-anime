@@ -1,0 +1,51 @@
+{
+ "panel": "p2s7-door-notice-hd.png",
+ "box": [
+  560,
+  650,
+  380
+ ],
+ "mouth": [
+  200.0,
+  190.0
+ ],
+ "fits": [
+  {
+   "mouth": 0,
+   "scale": 0.9575,
+   "shift": [
+    -9,
+    -7
+   ],
+   "err": 8.79
+  },
+  {
+   "mouth": 1,
+   "scale": 0.97,
+   "shift": [
+    -8,
+    -6
+   ],
+   "err": 8.11
+  },
+  {
+   "mouth": 2,
+   "scale": 0.965,
+   "shift": [
+    -9,
+    -5
+   ],
+   "err": 8.48
+  },
+  {
+   "mouth": 3,
+   "scale": 0.9675,
+   "shift": [
+    -7,
+    -3
+   ],
+   "err": 8.74
+  }
+ ],
+ "note": "derived: the door-tease mouths with door-notice pixels where the panel changed (ART-MAP S7 v3); same box and centre"
+}

@@ -1,0 +1,168 @@
+<!doctype html>
+<html><head><meta charset="UTF-8" /></head><body>
+<template>
+<style>
+@font-face { font-family: "Baloo 2"; font-weight: 800; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); }
+@font-face { font-family: "Baloo 2"; font-weight: 600; src: url("assets/fonts/baloo2-latin-600.woff2") format("woff2"); }
+[id="s1v14-root"] { position: absolute; inset: 0; }
+.stage { position: absolute; inset: 0; overflow: hidden; background: #05060C; }
+.shk { position: absolute; inset: 0; transform: scale(1.012); }   /* overscan: the 8 px clang jolt never shows an edge */
+.shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+.kb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.kb img.panel { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; }
+.mouth { position: absolute; display: block; }
+.glow { position: absolute; inset: 0; mix-blend-mode: screen; }
+.cool { position: absolute; inset: 0; background: #6E7FB8; mix-blend-mode: multiply; }
+.vig { position: absolute; inset: 0; background: radial-gradient(ellipse 760px 1150px at 50% 52%, rgba(6,8,20,0) 58%, rgba(6,8,20,.42) 100%); }
+.cloud { position: absolute; inset: 0; background: #04060F; }
+/* the memory (S4 / part 1 S7 look) */
+.shot.grey { filter: grayscale(.9) brightness(.78) contrast(.88); }
+.mem { position: absolute; inset: 0; background: radial-gradient(ellipse 640px 1020px at 50% 46%, rgba(40,40,44,0) 52%, rgba(30,30,34,.62) 100%); }
+.dip { position: absolute; inset: 0; background: #4A4D54; opacity: 0; }
+/* hook C spoon rig (part 1 hook-c.html) */
+.sp { position: absolute; left: 0; top: 0; width: 0; height: 0; transform-origin: 0 0; }
+.spimg { position: absolute; left: -578.5px; top: -562px; width: 1157px; height: 1124px; max-width: none; transform: scaleX(-1); display: block; }
+/* his monitor (part 1 S5 game, our own art and HUD) */
+.hdsp { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.gwrap { position: absolute; inset: 0; -webkit-mask-size: 100% 100%; mask-size: 100% 100%; }
+.gscr { position: absolute; left: 0; top: 0; width: 1600px; height: 1200px; transform-origin: 0 0; overflow: hidden; background: #6FA0D8; }
+.gpan { position: absolute; left: 0; top: 0; width: 2133px; height: 1200px; }
+.gpan img { position: absolute; left: 0; top: 0; width: 2133px; height: 1200px; display: block; }
+.hud { position: absolute; inset: 0; font-family: "Baloo 2", sans-serif; font-weight: 800; color: #fff; }
+.sq { position: absolute; left: 470px; top: 46px; padding: 6px 34px 0; height: 128px; line-height: 128px; font-size: 96px; letter-spacing: 2px; background: rgba(10,14,20,.62); border-radius: 18px; text-shadow: 0 3px 0 rgba(0,0,0,.6); }
+.sq b { color: #FFD43A; }
+.mm { position: absolute; left: 1270px; top: 40px; width: 300px; height: 300px; overflow: hidden; border: 6px solid rgba(255,255,255,.85); border-radius: 8px; background: radial-gradient(circle at 30% 40%, #8DB35A 0%, #6E9447 45%, #5B7E3C 100%); }
+.mmz { position: absolute; left: 160px; top: 150px; width: 280px; height: 280px; margin: -140px 0 0 -140px; border-radius: 50%; border: 7px solid #3D8BFF; box-shadow: 0 0 0 600px rgba(40,90,220,.45); }
+.mmw { position: absolute; left: 118px; top: 100px; width: 104px; height: 104px; border-radius: 50%; border: 5px solid #fff; }
+.mmp { position: absolute; left: 140px; top: 168px; width: 26px; height: 26px; border-radius: 50%; background: #FFD43A; border: 4px solid #111; }
+.team { position: absolute; left: 470px; top: 215px; width: 300px; }
+.team i { display: block; position: relative; height: 30px; margin-bottom: 16px; background: rgba(10,14,20,.6); border-radius: 6px; }
+.team i.ok u { position: absolute; left: 0; top: 0; bottom: 0; background: #E4453A; border-radius: 6px; }
+.team i.dn { background: rgba(120,120,120,.55); }
+.team i.dn::after { content: ""; position: absolute; left: 124px; top: -8px; width: 46px; height: 46px; background: linear-gradient(45deg, transparent 43%, #E4453A 43%, #E4453A 57%, transparent 57%), linear-gradient(-45deg, transparent 43%, #E4453A 43%, #E4453A 57%, transparent 57%); }
+.ammo { position: absolute; left: 640px; top: 1030px; font-size: 104px; line-height: 1; text-shadow: 0 4px 0 rgba(0,0,0,.6); }
+.ammo s { text-decoration: none; color: rgba(255,255,255,.7); font-size: 70px; }
+.xh { position: absolute; left: 790px; top: 590px; width: 40px; height: 40px; background: linear-gradient(#fff,#fff) center/6px 40px no-repeat, linear-gradient(#fff,#fff) center/40px 6px no-repeat; opacity: .85; }
+.sglow { position: absolute; inset: 0; mix-blend-mode: screen; }
+/* frame 0: the "Part 2" pill (v4 spec) */
+.txt { position: absolute; font-family: "Baloo 2", sans-serif; font-weight: 800; color: #FFF4E6; }
+.pill { left: 80px; top: 250px; padding: 14px 34px 8px; font-size: 58px; line-height: 68px; letter-spacing: 1px; border-radius: 40px; background: rgba(58,34,70,.82); border: 2px solid rgba(255,230,200,.35); }
+/* the v10/v12 PART 2 title moment over the freeze (stage layer, outside every push) */
+.lb { position: absolute; left: 0; width: 1080px; height: 211px; background: #000; }
+.lbt { top: 0; } .lbb { bottom: 0; }
+.ttlsc { position: absolute; inset: 0; background: radial-gradient(ellipse 660px 360px at 540px 1210px, rgba(0,0,0,.46) 0%, rgba(0,0,0,.20) 60%, rgba(0,0,0,0) 100%); }
+.ttl2 { position: absolute; left: 0; top: 1000px; width: 1080px; text-align: center; font-family: "Baloo 2", sans-serif; transform-origin: 540px 150px; }
+.ttl2 .t1 { font-weight: 800; font-size: 190px; line-height: 1; letter-spacing: 2px; color: #FFF4E6; text-shadow: 0 6px 28px rgba(0,0,0,.65); }
+.ttl2 .tg { display: inline-block; }
+.ttl2 .rule { height: 6px; width: 0; margin: 20px auto 0; border-radius: 3px; background: #FFC46B; }
+.ttl2 .t2 { font-weight: 600; font-size: 60px; line-height: 70px; margin-top: 14px; color: rgba(255,214,170,.92); text-shadow: 0 3px 14px rgba(0,0,0,.6); }
+.ekg { position: absolute; left: 0; top: 1350px; width: 1080px; text-align: center; font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 72px; line-height: 80px; color: #FFC46B; text-shadow: 0 3px 14px rgba(0,0,0,.5); }
+</style>
+<div id="s1v14-root" data-composition-id="s1v14" data-width="1080" data-height="1920">
+<div class="stage"><div class="shk" id="s1v14-shk">
+<!-- wt: p2/p2s1v13-bed-wet 0.00 to 1.67 -->
+<div class="shot" id="s1v14-wt" style="opacity:1"><div class="kb" id="s1v14-wtkb">
+  <img class="panel" src="assets/img/p2/p2s1v13-bed-wet.png" alt="" />
+  <div class="glow" id="s1v14-wtmoon" style="background:radial-gradient(ellipse 230px 170px at 285px 860px, rgba(170,200,255,.14) 0%, rgba(150,185,255,0) 100%)"></div>
+  <div style="position:absolute;inset:0;mix-blend-mode:multiply;background:rgb(170,198,255)"></div>
+  <div style="position:absolute;inset:0;mix-blend-mode:color;background:#5A6FB0;opacity:.16"></div>
+  <div class="cool" style="opacity:0.2"></div><div class="vig"></div>
+</div></div>
+<!-- st: p2/p2s1v13-bed-startle-wet 1.67 to 1.87 -->
+<div class="shot" id="s1v14-st" style="opacity:0"><div class="kb" id="s1v14-stkb">
+  <img class="panel" src="assets/img/p2/p2s1v13-bed-startle-wet.png" alt="" />
+  <div class="glow" id="s1v14-stmoon" style="background:radial-gradient(ellipse 230px 170px at 285px 860px, rgba(170,200,255,.14) 0%, rgba(150,185,255,0) 100%)"></div>
+  <div style="position:absolute;inset:0;mix-blend-mode:multiply;background:rgb(170,198,255)"></div>
+  <div style="position:absolute;inset:0;mix-blend-mode:color;background:#5A6FB0;opacity:.16"></div>
+  <div class="cool" style="opacity:0.2"></div><div class="vig"></div>
+</div></div>
+<!-- rm: p2/p2s1v13-rise-mid 1.87 to 2.10 -->
+<div class="shot" id="s1v14-rm" style="opacity:0"><div class="kb" id="s1v14-rmkb">
+  <img class="panel" src="assets/img/p2/p2s1v13-rise-mid.png" alt="" />
+  <div class="glow" id="s1v14-rmmoon" style="background:radial-gradient(ellipse 200px 170px at 345px 765px, rgba(170,200,255,.14) 0%, rgba(150,185,255,0) 100%)"></div>
+  <div style="position:absolute;inset:0;mix-blend-mode:multiply;background:radial-gradient(ellipse 140px 120px at 345px 765px, rgb(150,180,255) 0%, rgba(160,190,255,.9) 50%, rgba(255,255,255,0) 100%)"></div>
+  <div style="position:absolute;inset:0;mix-blend-mode:color;background:radial-gradient(ellipse 140px 120px at 345px 765px, rgba(90,111,176,.28) 0%, rgba(90,111,176,.2) 50%, rgba(90,111,176,0) 100%)"></div>
+  <div class="cool" style="opacity:0.2"></div><div class="vig"></div>
+</div></div>
+<!-- tk: p2/p2s1v13-sit-talk 2.10 to 5.43 -->
+<div class="shot" id="s1v14-tk" style="opacity:0"><div id="s1v14-tkf" style="position:absolute;inset:0"><div id="s1v14-tkbr" style="position:absolute;inset:0"><div class="kb" id="s1v14-tkkb">
+  <img class="panel" src="assets/img/p2/p2s1v13-sit-talk.png" alt="" />
+  <img class="mouth" id="s1v14-tkm0" src="assets/img/mouths/p2s1v13-sit-talk/mouth0.png" style="left:442.5px;top:528.8px;width:270.0px;height:270.0px;opacity:1" alt="" /><img class="mouth" id="s1v14-tkm1" src="assets/img/mouths/p2s1v13-sit-talk/mouth1.png" style="left:442.5px;top:528.8px;width:270.0px;height:270.0px;opacity:0" alt="" /><img class="mouth" id="s1v14-tkm2" src="assets/img/mouths/p2s1v13-sit-talk/mouth2.png" style="left:442.5px;top:528.8px;width:270.0px;height:270.0px;opacity:0" alt="" /><img class="mouth" id="s1v14-tkm3" src="assets/img/mouths/p2s1v13-sit-talk/mouth3.png" style="left:442.5px;top:528.8px;width:270.0px;height:270.0px;opacity:0" alt="" />
+  <div class="glow" id="s1v14-tkmoon" style="background:radial-gradient(ellipse 200px 180px at 577px 664px, rgba(170,200,255,.14) 0%, rgba(150,185,255,0) 100%)"></div>
+  <div style="position:absolute;inset:0;mix-blend-mode:multiply;background:radial-gradient(ellipse 130px 120px at 577px 664px, rgb(150,180,255) 0%, rgba(160,190,255,.9) 50%, rgba(255,255,255,0) 100%)"></div>
+  <div style="position:absolute;inset:0;mix-blend-mode:color;background:radial-gradient(ellipse 130px 120px at 577px 664px, rgba(90,111,176,.28) 0%, rgba(90,111,176,.2) 50%, rgba(90,111,176,0) 100%)"></div>
+  <div class="cool" style="opacity:0.2"></div><div class="vig"></div>
+</div></div></div><div id="s1v14-tkfv" style="position:absolute;inset:0;opacity:0;background:radial-gradient(ellipse 620px 1000px at 50% 42%, rgba(0,0,0,0) 45%, rgba(0,0,0,.45) 100%)"></div></div>
+</div>
+<div class="ttlsc" id="s1v14-ttlsc"></div>
+<div class="lb lbt" id="s1v14-lbt"></div><div class="lb lbb" id="s1v14-lbb"></div>
+<div class="ttl2" id="s1v14-ttl2"><div class="t1" id="s1v14-ttlt"><span class="tg" id="s1v14-tg0">P</span><span class="tg" id="s1v14-tg1">A</span><span class="tg" id="s1v14-tg2">R</span><span class="tg" id="s1v14-tg3">T</span><span class="tg" id="s1v14-tg4">&nbsp;</span><span class="tg" id="s1v14-tg5">2</span></div><div class="rule" id="s1v14-ttlr"></div><div class="t2" id="s1v14-ttl2b">Mummy ka birthday</div></div>
+<div class="ekg" id="s1v14-ekg">Ek ghanta pehle</div>
+</div></div>
+<script>
+window.__timelines = window.__timelines || {};
+(function () {
+  // generated by video-p2/s1v14b/make_s1v14b.py (edit there). S1 v14 "CRASH FIRST" hook. DUR 5.4333.
+  // Voice: her take L at 2.25 (speech 2.30 to 3.55), the narrator at None.
+  // Sad mode: sine easing only, no pops; the two exceptions are the clang jolt (1.6) and the hard music stop (audio).
+  const SID = "s1v14", DUR = 5.4333;
+  const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+  const tl = gsap.timeline({ paused: true });
+  const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+  const tw = (el, a, b, t, d, ease) => tl.fromTo(el, a, Object.assign({ duration: d, ease: ease || "none", immediateRender: false }, b), t);
+
+  // ---- hard cuts (every cut sits in silence or on the clang)
+  const SHOTS = [["wt", 0.0, 1.6667], ["st", 1.6667, 1.87], ["rm", 1.87, 2.1], ["tk", 2.1, 5.4333]];
+  SHOTS.forEach(([s, t0], i) => { set0(P(s), { opacity: i === 0 ? 1 : 0 }); if (i > 0) { tl.set(P(SHOTS[i - 1][0]), { opacity: 0 }, t0); tl.set(P(s), { opacity: 1 }, t0); } });
+
+  // ---- one slow whole-panel move per shot (all scales <= 1.09)
+  gsap.set(P("wtkb"), { transformOrigin: "300px 822px" }); set0(P("wtkb"), { scale: 1.500, x: 148, y: 0 });
+  tl.to(P("wtkb"), { scale: 1.600, x: 178, y: 0, duration: 1.67, ease: "sine.inOut" }, 0.00);
+  gsap.set(P("stkb"), { transformOrigin: "290px 860px" }); set0(P("stkb"), { scale: 1.080, x: 0, y: 0 });
+  tl.to(P("stkb"), { scale: 1.085, x: 0, y: 0, duration: 0.20, ease: "sine.inOut" }, 1.67);
+  gsap.set(P("rmkb"), { transformOrigin: "345px 765px" }); set0(P("rmkb"), { scale: 1.000, x: 0, y: 0 });
+  tl.to(P("rmkb"), { scale: 1.030, x: 0, y: 0, duration: 0.23, ease: "sine.inOut" }, 1.87);
+  gsap.set(P("tkkb"), { transformOrigin: "577px 680px" }); set0(P("tkkb"), { scale: 1.000, x: 0, y: 0 });
+  tl.to(P("tkkb"), { scale: 1.040, x: 0, y: 0, duration: 1.70, ease: "sine.inOut" }, 2.10);
+  // the freeze creep (never fully still under the narrator)
+  tl.to(P("tkkb"), { scale: 1.08, duration: 1.63, ease: "sine.inOut" }, 3.8);
+
+  // ---- frame 0: the Part 2 pill, out by opacity only
+  // (draft10, creator 2026-10-07: the small "Part 2" pill at frame 0 is REMOVED; only the big PART 2 on the freeze stays)
+  // ---- lip flap: the scold on s5r-angry-b, her line on sit-talk (scripts/lipflap.py on the approved files)
+  const FLAPS = [["tk", 2.25, [0, 1, 1, 3, 3, 2, 2, 1, 1, 3, 3, 3, 3, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 3, 3, 3, 3, 1, 1, 3, 3, 3, 3, 3, 3, 2, 2, 1, 1, 0, 0, 0, 0]]];
+  FLAPS.forEach(([s, t0, st]) => {
+    const el = [0, 1, 2, 3].map((k) => P(s + "m" + k));
+    el.forEach((e, k) => set0(e, { opacity: k === 0 ? 1 : 0 }));
+    let prev = 0;
+    st.forEach((v, f) => { if (v === prev) return; el.forEach((e, k) => tl.set(e, { opacity: k === v ? 1 : 0 }, t0 + f / 30)); prev = v; });
+    el.forEach((e, k) => tl.set(e, { opacity: k === 0 ? 1 : 0 }, t0 + st.length / 30));
+  });
+
+
+  // ---- shot 11: THE CLANG: a whole-frame jolt, 3 frames (8 px down, back)
+  set0(P("shk"), { y: 0 });
+  tl.set(P("shk"), { y: 8 }, 1.6); tl.to(P("shk"), { y: 0, duration: 0.1000, ease: "sine.out" }, 1.6333);
+
+  // ---- 14: FREEZE on her, half up, eyes on the door: 1-frame flash, colour drains, freeze vignette
+  set0(P("tkbr"), { filter: "brightness(1)" }); tl.to(P("tkbr"), { filter: "brightness(1)", duration: 0.10, ease: "sine.out" }, 3.8333);   // v14 BRIGHT: the lift goes under the freeze flash
+  set0(P("tkf"), { filter: "brightness(1) saturate(1) contrast(1)" });
+  tl.set(P("tkf"), { filter: "brightness(1.18) saturate(1) contrast(1)" }, 3.8);
+  tl.to(P("tkf"), { filter: "brightness(0.85) saturate(0.4) contrast(1.06)", duration: 0.10, ease: "sine.out" }, 3.8333);
+  set0(P("tkfv"), { opacity: 0 }); tl.to(P("tkfv"), { opacity: 1, duration: 0.3, ease: "sine.out" }, 3.8);
+  // the title moment (approved v10/v12 look): bars, PART 2, the rule, the subtitle; then "Ek ghanta pehle"; HOLD; hard cut
+  set0(P("lbt"), { y: -215 }); set0(P("lbb"), { y: 215 });
+  tl.to(P("lbt"), { y: 0, duration: 0.6, ease: "sine.inOut" }, 3.8); tl.to(P("lbb"), { y: 0, duration: 0.6, ease: "sine.inOut" }, 3.8);
+  set0(P("ttl2"), { opacity: 0, scale: 1.04 }); tl.to(P("ttl2"), { opacity: 1, scale: 1.0, duration: 0.7, ease: "sine.out" }, 4.00);
+  // the v12 letter-spacing spread (2 to 14 px) as per-glyph x moves (lint: letterSpacing snaps to device pixels)
+  for (let k = 0; k < 6; k++) { const g = P("tg" + k); set0(g, { x: 0 }); tl.to(g, { x: (k - 2.5) * 12, duration: 2.2, ease: "sine.out" }, 4.00); }
+  set0(P("ttlr"), { width: 0 }); tl.to(P("ttlr"), { width: 360, duration: 0.7, ease: "sine.inOut" }, 4.30);
+  set0(P("ttl2b"), { opacity: 0, y: 8 }); tl.to(P("ttl2b"), { opacity: 1, y: 0, duration: 0.6, ease: "sine.out" }, 4.40);
+  set0(P("ttlsc"), { opacity: 0 }); tl.to(P("ttlsc"), { opacity: 1, duration: 0.7, ease: "sine.out" }, 4.00);
+  set0(P("ekg"), { opacity: 0, y: 8 }); tl.to(P("ekg"), { opacity: 1, y: 0, duration: 0.5, ease: "sine.out" }, 4.15);
+
+  tl.set({}, {}, DUR);
+  window.__timelines[SID] = tl;
+})();
+</script>
+</template></body></html>

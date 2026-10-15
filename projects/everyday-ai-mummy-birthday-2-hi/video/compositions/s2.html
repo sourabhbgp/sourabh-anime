@@ -1,0 +1,116 @@
+<!doctype html>
+<html><head><meta charset="UTF-8" /></head><body>
+<template>
+<style>
+[id="s2-root"] { position: absolute; inset: 0; }
+@font-face { font-family: "Baloo 2"; font-weight: 800; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); }
+@font-face { font-family: "Gaegu"; font-weight: 700; src: url("assets/fonts/gaegu-700.ttf") format("truetype"); }
+.stage { position: absolute; inset: 0; overflow: hidden; background: #05060C; }
+.shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+.kb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.kb img.panel { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; }
+.glow { position: absolute; inset: 0; mix-blend-mode: screen; }
+.cool { position: absolute; inset: 0; background: #6E7FB8; mix-blend-mode: multiply; }
+.vig { position: absolute; inset: 0; background: radial-gradient(ellipse 760px 1150px at 50% 52%, rgba(6,8,20,0) 58%, rgba(6,8,20,.42) 100%); }
+.dark { position: absolute; inset: 0; background: #000; }
+.hdsp { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.mwrap { position: absolute; inset: 0; -webkit-mask-size: 100% 100%; mask-size: 100% 100%; }
+.mfill { position: absolute; inset: 0; background: radial-gradient(ellipse 60% 55% at 50% 45%, #B4CBF0 0%, #9DB8E8 55%, #8AA6DA 100%); }
+.mnoise { position: absolute; inset: 0; opacity: .07; mix-blend-mode: overlay;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='7'/></filter><rect width='240' height='240' filter='url(%23n)'/></svg>"); }
+.moff { position: absolute; inset: 0; background: #05070C; }
+.lbl { position: absolute; left: 0; top: 0; transform-origin: 0 0; mix-blend-mode: multiply; display: flex; align-items: center;
+  justify-content: center; font-family: "Gaegu", sans-serif; font-weight: 700; color: #23367A; white-space: nowrap; }
+.stamp { position: absolute; left: 80px; font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 64px; line-height: 72px;
+  color: #FFC46B; background: rgba(20,14,30,.55); border-radius: 22px; padding: 14px 24px 8px; text-shadow: 0 3px 14px rgba(0,0,0,.5); }
+[id="s2-stamp"] { left: 80px; }
+</style>
+<div id="s2-root" data-composition-id="s2" data-width="1080" data-height="1920">
+<div class="stage">
+<!-- a: p2s2-walk 0.00 to 1.40 -->
+<div class="shot" id="s2-a" style="opacity:1"><div class="kb" id="s2-akb">
+  <img class="panel" src="assets/img/p2/p2s2-walk.png" alt="" />
+  <img class="panel" src="assets/img/p2/p2s2-walk-step.png" alt="" id="s2-astep" style="opacity:1" />
+  <div class="hdsp" style="width:1440px;height:2554px;transform:translate(-1.27px,-0.00px) scale(0.751762)"><div class="mwrap" style="-webkit-mask-image:url(assets/img/p2/p2s2-walk-scr.png);mask-image:url(assets/img/p2/p2s2-walk-scr.png)"><div class="mfill"></div><div class="mnoise"></div></div></div>
+  <div class="glow" id="s2-amglow" style="background:radial-gradient(ellipse 248px 391px at 1006px 872px, rgba(150,190,255,0.3) 0%, rgba(150,190,255,0.135) 40%, rgba(150,190,255,0.036) 72%, rgba(150,190,255,0) 100%), radial-gradient(ellipse 195px 105px at 938px 1068px, rgba(150,190,255,0.22) 0%, rgba(150,190,255,0.099) 40%, rgba(150,190,255,0.026) 72%, rgba(150,190,255,0) 100%)"></div>
+  <div class="cool" style="opacity:.22"></div><div class="vig"></div>
+</div></div>
+<!-- b: p2s2-switch 1.40 to 1.92 -->
+<div class="shot" id="s2-b" style="opacity:0"><div class="kb" id="s2-bkb">
+  <img class="panel" src="assets/img/p2/p2s2-switch.png" alt="" />
+  <div class="hdsp" style="width:1440px;height:2549px;transform:translate(-2.33px,-0.00px) scale(0.753237)"><div class="mwrap" style="-webkit-mask-image:url(assets/img/p2/p2s2-switch-scr.png);mask-image:url(assets/img/p2/p2s2-switch-scr.png)"><div class="mfill"></div><div class="mnoise"></div></div></div>
+  <div class="glow" id="s2-bmglow" style="background:radial-gradient(ellipse 173px 188px at 736px 836px, rgba(150,190,255,0.42) 0%, rgba(150,190,255,0.189) 40%, rgba(150,190,255,0.050) 72%, rgba(150,190,255,0) 100%), radial-gradient(ellipse 128px 113px at 819px 1220px, rgba(150,190,255,0.34) 0%, rgba(150,190,255,0.153) 40%, rgba(150,190,255,0.041) 72%, rgba(150,190,255,0) 100%), radial-gradient(ellipse 249px 392px at 1007px 874px, rgba(150,190,255,0.34) 0%, rgba(150,190,255,0.153) 40%, rgba(150,190,255,0.041) 72%, rgba(150,190,255,0) 100%)"></div>
+  <div class="cool" style="opacity:.22"></div><div class="vig"></div>
+</div></div>
+<!-- c: p2s2-reflect-guilty 1.92 to 6.95 -->
+<div class="shot" id="s2-c" style="opacity:0"><div class="kb" id="s2-ckb">
+  <div id="s2-cg" style="position:absolute;inset:0;opacity:1"><img class="panel" src="assets/img/p2/p2s2-reflect-guilty.png" alt="" /><div style="position:absolute;left:0;top:0;width:1080px;height:1920px;background:url(assets/img/p2/p2s2-reflect-guilty.png) center/cover no-repeat;filter:blur(0.8px) saturate(.5) brightness(.92);-webkit-mask-image:url(assets/img/p2/p2s2-reflect-scr.png);mask-image:url(assets/img/p2/p2s2-reflect-scr.png);-webkit-mask-size:cover;mask-size:cover;-webkit-mask-position:center;mask-position:center"></div><div class="glow" style="background:radial-gradient(ellipse 44px 22px at 562px 722px, rgba(225,235,255,0.16) 0%, rgba(225,235,255,0.072) 40%, rgba(225,235,255,0.019) 72%, rgba(225,235,255,0) 100%), radial-gradient(ellipse 44px 22px at 668px 740px, rgba(225,235,255,0.16) 0%, rgba(225,235,255,0.072) 40%, rgba(225,235,255,0.019) 72%, rgba(225,235,255,0) 100%)"></div></div>
+  <div id="s2-cblink" style="position:absolute;inset:0;opacity:0"><img class="panel" src="assets/img/p2/p2s2-reflect-blink.png" alt="" /><div style="position:absolute;left:0;top:0;width:1080px;height:1920px;background:url(assets/img/p2/p2s2-reflect-blink.png) center/cover no-repeat;filter:blur(0.8px) saturate(.5) brightness(.92);-webkit-mask-image:url(assets/img/p2/p2s2-reflect-scr.png);mask-image:url(assets/img/p2/p2s2-reflect-scr.png);-webkit-mask-size:cover;mask-size:cover;-webkit-mask-position:center;mask-position:center"></div><div class="glow" style="background:"></div></div>
+  <div id="s2-cdown" style="position:absolute;inset:0;opacity:0"><img class="panel" src="assets/img/p2/p2s2-reflect-down.png" alt="" /><div style="position:absolute;left:0;top:0;width:1080px;height:1920px;background:url(assets/img/p2/p2s2-reflect-down.png) center/cover no-repeat;filter:blur(0.8px) saturate(.5) brightness(.92);-webkit-mask-image:url(assets/img/p2/p2s2-reflect-scr.png);mask-image:url(assets/img/p2/p2s2-reflect-scr.png);-webkit-mask-size:cover;mask-size:cover;-webkit-mask-position:center;mask-position:center"></div><div class="glow" style="background:radial-gradient(ellipse 44px 22px at 566px 733px, rgba(225,235,255,0.16) 0%, rgba(225,235,255,0.072) 40%, rgba(225,235,255,0.019) 72%, rgba(225,235,255,0) 100%), radial-gradient(ellipse 44px 22px at 664px 755px, rgba(225,235,255,0.16) 0%, rgba(225,235,255,0.072) 40%, rgba(225,235,255,0.019) 72%, rgba(225,235,255,0) 100%)"></div></div>
+  <div style="position:absolute;left:0;top:0;width:1080px;height:1920px;background:#4A5E92;mix-blend-mode:color;opacity:0.3;-webkit-mask-image:url(assets/img/p2/p2s2-reflect-scr.png);mask-image:url(assets/img/p2/p2s2-reflect-scr.png);-webkit-mask-size:cover;mask-size:cover;-webkit-mask-position:center;mask-position:center"></div>
+  <div style="position:absolute;left:0;top:0;width:1080px;height:1920px;background:#05070C;opacity:0.4;-webkit-mask-image:url(assets/img/p2/p2s2-reflect-scr.png);mask-image:url(assets/img/p2/p2s2-reflect-scr.png);-webkit-mask-size:cover;mask-size:cover;-webkit-mask-position:center;mask-position:center"></div>
+  <div style="position:absolute;left:0;top:0;width:1080px;height:1920px;background:linear-gradient(48deg, rgba(255,255,255,0) 52%, rgba(255,255,255,.035) 58%, rgba(255,255,255,.065) 63%, rgba(255,255,255,.035) 68%, rgba(255,255,255,0) 74%);-webkit-mask-image:url(assets/img/p2/p2s2-reflect-scr.png);mask-image:url(assets/img/p2/p2s2-reflect-scr.png);-webkit-mask-size:cover;mask-size:cover;-webkit-mask-position:center;mask-position:center"></div>
+  <div id="s2-clit" style="position:absolute;inset:0"><div style="position:absolute;left:0;top:0;width:1080px;height:1920px;background:radial-gradient(ellipse 62% 58% at 48% 44%, #9CB6E4 0%, #7E9BD0 55%, #5F7BB2 100%);opacity:.92;-webkit-mask-image:url(assets/img/p2/p2s2-reflect-scr.png);mask-image:url(assets/img/p2/p2s2-reflect-scr.png);-webkit-mask-size:cover;mask-size:cover;-webkit-mask-position:center;mask-position:center"></div></div>
+  <img class="panel" src="assets/img/p2/p2s2-reflect-phoneglow.png" alt="" id="s2-cphone" style="opacity:0;mix-blend-mode:screen" />
+  <div class="glow" id="s2-cmglow" style="background:radial-gradient(ellipse 465px 172px at 480px 1258px, rgba(150,190,255,0.3) 0%, rgba(150,190,255,0.135) 40%, rgba(150,190,255,0.036) 72%, rgba(150,190,255,0) 100%), radial-gradient(ellipse 195px 315px at 82px 1108px, rgba(150,190,255,0.26) 0%, rgba(150,190,255,0.117) 40%, rgba(150,190,255,0.031) 72%, rgba(150,190,255,0) 100%), radial-gradient(ellipse 570px 480px at 480px 718px, rgba(150,190,255,0.12) 0%, rgba(150,190,255,0.054) 40%, rgba(150,190,255,0.014) 72%, rgba(150,190,255,0) 100%)"></div>
+  <div class="cool" style="opacity:.22"></div><div class="vig"></div>
+  <div class="dark" id="s2-cdark" style="opacity:0"></div>
+</div></div>
+<!-- d: p2s2-door-look2 6.95 to 11.90 -->
+<div class="shot" id="s2-d" style="opacity:0"><div class="kb" id="s2-dkb">
+  <img class="panel" src="assets/img/p2/p2s2-door-look2.png" alt="" />
+  <img class="panel" src="assets/img/p2/p2s2-door-step.png" alt="" id="s2-dstep" style="opacity:0" />
+  <div class="cool" style="opacity:.22"></div><div class="vig"></div>
+  <div class="dark" id="s2-ddark" style="opacity:0.08"></div>
+</div></div>
+
+</div></div>
+<script>
+window.__timelines = window.__timelines || {};
+(function () {
+  // generated by video-p2/s2/make_s2.py (edit there). Silent scene, 11.9 s; S2 0.00 = reel S1 43.10 (v11; v10 44.30, v9 53.20, v8 47.20, v7 49.20).
+  // Sad mode: sine easing only, no pops; hard cuts between shots, hard pose swaps on the same push in c.
+  const SID = "s2", DUR = 11.9;
+  const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+  const tl = gsap.timeline({ paused: true });
+  const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+
+  // ---- hard cuts
+  const SHOTS = [["a", 0.0, 1.4], ["b", 1.4, 1.92], ["c", 1.92, 6.95], ["d", 6.95, 11.9]];
+  SHOTS.forEach(([s, t0], i) => { set0(P(s), { opacity: i === 0 ? 1 : 0 }); if (i > 0) { tl.set(P(SHOTS[i - 1][0]), { opacity: 0 }, t0); tl.set(P(s), { opacity: 1 }, t0); } });
+
+  // ---- one slow whole-panel move per shot (scale <= 1.10)
+  gsap.set(P("akb"), { transformOrigin: "946px 1789px" }); set0(P("akb"), { scale: 1.03, x: 0, y: 0 });
+  tl.to(P("akb"), { scale: 1.06, x: 0, y: 0, duration: 1.40, ease: "sine.inOut" }, 0.00);
+  gsap.set(P("bkb"), { transformOrigin: "947px 1793px" }); set0(P("bkb"), { scale: 1.05, x: 0, y: 0 });
+  tl.to(P("bkb"), { scale: 1.08, x: 0, y: 0, duration: 0.52, ease: "sine.inOut" }, 1.40);
+  gsap.set(P("ckb"), { transformOrigin: "585px 1937px" }); set0(P("ckb"), { scale: 1.03, x: 0, y: 0 });
+  tl.to(P("ckb"), { scale: 1.10, x: 0, y: 0, duration: 5.03, ease: "sine.inOut" }, 1.92);
+  gsap.set(P("dkb"), { transformOrigin: "600px 645px" }); set0(P("dkb"), { scale: 1.03, x: 0, y: 0 });
+  tl.to(P("dkb"), { scale: 1.10, x: 0, y: 0, duration: 4.95, ease: "sine.inOut" }, 6.95);
+
+  // ---- shot a: he arrives mid-step (S1 ends on his walk), the planted pose from 0.8
+  const ds = P("dstep"); if (ds) { set0(ds, { opacity: 0 }); tl.set(ds, { opacity: 1 }, 11.15); }
+  const st = P("astep"); if (st) { set0(st, { opacity: 1 }); tl.set(st, { opacity: 0 }, 0.8); }
+
+  // ---- shot c: the glass is still lit at the cut; at 2.02 it goes black, its blue light dies, the room drops darker
+  set0(P("clit"), { opacity: 1 }); set0(P("cmglow"), { opacity: 1 }); set0(P("cdark"), { opacity: 0 });
+  tl.to(P("clit"), { opacity: 0, duration: 0.12, ease: "sine.out" }, 2.02);
+  tl.to(P("cmglow"), { opacity: 0, duration: 0.2, ease: "sine.out" }, 2.02);
+  tl.to(P("cdark"), { opacity: 0.08, duration: 0.2, ease: "sine.out" }, 2.02);
+
+  // ---- shot c: he meets his own eyes, blinks, cannot hold it (drawn face edits, hard-swapped on the same push)
+  set0(P("cblink"), { opacity: 0 }); tl.set(P("cblink"), { opacity: 1 }, 3.85); tl.set(P("cblink"), { opacity: 0 }, 3.98);
+  set0(P("cdown"), { opacity: 0 }); tl.set(P("cdown"), { opacity: 1 }, 3.98);
+  // the face-down phone lights for a second: cool light spills on the desk round it
+  set0(P("cphone"), { opacity: 0 });
+  tl.to(P("cphone"), { opacity: 1.0, duration: 0.15, ease: "sine.inOut" }, 4.6);
+  tl.to(P("cphone"), { opacity: 0.7, duration: 0.2, ease: "sine.inOut" }, 4.9);
+  tl.to(P("cphone"), { opacity: 0.0, duration: 0.4, ease: "sine.inOut" }, 5.45);
+
+
+  tl.set({}, {}, DUR);
+  window.__timelines[SID] = tl;
+})();
+</script>
+</template></body></html>
