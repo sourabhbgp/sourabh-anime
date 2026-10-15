@@ -35,3 +35,5 @@ derive every new image (sheets, expressions, LoRA training set) from it. Do not 
 - Grid panels are ~620 px: for choosing only. Each locked image is regenerated alone at full size before training.
 - He wants him VERY expressive (exaggerated anime faces) from here on.
 - Eye physics: nose pointing to the RIGHT of the picture shows the gold eye nearer; nose to the LEFT shows brown nearer.
+- NEVER: the cross-shaped anger vein mark (or any symbol) on his forehead/head (Sourabh 2026-10-16). No fangs or pointed teeth; normal flat human teeth always. Angry should include SERIOUS shonen-hero anger (heavy eye shadow, hard glare), not only comic.
+- NO STICKERS / comic effects on him at all: no steam puffs, sweat drops, shock lines, sparkles, marks or symbols (Sourabh 2026-10-16). Expression comes from the face only.

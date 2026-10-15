@@ -39,7 +39,7 @@ dialog img{max-width:96vw;max-height:94vh;display:block;cursor:zoom-out}
   <h1>Main character lab</h1>
   <p class="lede">The locked master face of the lead. Step 1: every angle of this face. Step 2: expressions, one at a time. Then the face add-on (LoRA) is trained on these.</p>
   <span class="live"><span class="dot"></span><span id="count">Live</span></span> <span class="lab" style="margin-left:14px">Locked = selected for training. Parked = kept, not used for now.</span>
-  <div id="latest"></div>
+  <div id="master"></div>
   <div id="list"></div>
 </div>
 <dialog id="zoom"><img id="zi" alt=""></dialog>
@@ -49,12 +49,14 @@ dialog img{max-width:96vw;max-height:94vh;display:block;cursor:zoom-out}
 const D=window.LIVE||[],C=window.CONCEPTS||{},L={pass:"Pass",fail:"Fail",partial:"Partial",pending:"Reviewing",locked:"Locked",parked:"Parked"};
 const LEN={sharp:"Sasuke-inspired",hint:"hint",medium:"medium",strong:"strong",fL:"front longer",fS:"front shorter",f0:"front same",bL:"back longer",bS:"back shorter",b0:"back same"};
 const ANG={"A1-front":"Front","A2-threequarter-left":"3/4 left","A3-threequarter-right-SWAPPED":"3/4 right (swapped)","A4-look-up":"Looking up"};
-const kind=id=>ANG[id]?ANG[id]:/^[BCHL]\d-/.test(id)?id.slice(3).replace(/-/g," "):id==="GPT-3-MASTER"?"Master face (locked)":id.startsWith("GPT-")?id.split("-").slice(2).join(" "):id==="FACE-00-base"?"Current hair":id==="HAIR-14-longer-b"?"Your favourite":/^(HAIR|FACE|EYE)-/.test(id)?id.split("-").slice(2).map(p=>LEN[p]||p).join(" "):id.endsWith("-full")?"Full sheet":id.endsWith("-action")?"Action":id.endsWith("-face")?"Close-up":id.split("-").pop();
+const kind=id=>ANG[id]?ANG[id]:/^[BCHLSXA]\d-/.test(id)?id.slice(3).replace(/-/g," "):id==="GPT-3-MASTER"?"Master face (locked)":id.startsWith("GPT-")?id.split("-").slice(2).join(" "):id==="FACE-00-base"?"Current hair":id==="HAIR-14-longer-b"?"Your favourite":/^(HAIR|FACE|EYE)-/.test(id)?id.split("-").slice(2).map(p=>LEN[p]||p).join(" "):id.endsWith("-full")?"Full sheet":id.endsWith("-action")?"Action":id.endsWith("-face")?"Close-up":id.split("-").pop();
 document.getElementById("count").textContent=`Live: ${D.length} image${D.length===1?"":"s"} so far`;
-if(D.length){const x=D[D.length-1],c=C[x.group]||{};
- document.getElementById("latest").innerHTML=`<div class="latest"><img src="${x.id}.jpg" alt="${x.id}"><div><span class="lab">Newest</span><h2>${c.name||x.group}: ${kind(x.id)}</h2><span class="pill ${x.status}">${L[x.status]}</span><p class="note">${x.note}</p></div></div>`;}
+document.getElementById("master").innerHTML=`<div class="latest" style="border:2px solid var(--pass)"><img src="GPT-3-MASTER.jpg" alt="Master face"><div><span class="lab">Master face, the parent of every image</span><h2>Locked master</h2><span class="pill locked">Locked</span><p class="note">Gold right eye #EAA81A (left of the picture), brown left eye #663928, skin #D69467, short messy black anime hair. Every angle and expression is made from this image.</p></div></div>`;
+const nonMaster=D.filter(x=>x.id!=="GPT-3-MASTER");
+if(nonMaster.length){const x=nonMaster[nonMaster.length-1],c=C[x.group]||{};
+ if(document.getElementById("latest"))document.getElementById("latest").innerHTML=`<div class="latest"><img src="${x.id}.jpg" alt="${x.id}"><div><span class="lab">Newest</span><h2>${c.name||x.group}: ${kind(x.id)}</h2><span class="pill ${x.status}">${L[x.status]}</span><p class="note">${x.note}</p></div></div>`;}
 const groups=Object.keys(C);let h="";
-for(const g of groups){const c=C[g],items=D.filter(x=>x.group===g).sort((a,b)=>(b.status==="locked")-(a.status==="locked"));
+for(const g of groups){const c=C[g],items=D.filter(x=>x.group===g&&x.id!=="GPT-3-MASTER").sort((a,b)=>(b.status==="locked")-(a.status==="locked"));
  h+=`<section class="concept"><h3>${c.name} <span class="lab" style="display:inline">critic rank ${c.rank}</span></h3><p class="meta">${c.pitch} <b>Mark:</b> ${c.mark} <b>Story:</b> ${c.story}</p>`;
  h+=items.length?`<div class="row">${items.map(x=>`<div class="cell${x.status==="parked"?" is-parked":""}"><span class="lab">${kind(x.id)} <span class="pill ${x.status}">${L[x.status]}</span></span><img loading="lazy" src="${x.id}.jpg" alt="${c.name} ${kind(x.id)}"><span class="note">${x.note}</span></div>`).join("")}</div>`:`<p class="empty">Waiting to be generated.</p>`;
  h+=`</section>`;}
