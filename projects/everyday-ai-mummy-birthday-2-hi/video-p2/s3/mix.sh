@@ -6,5 +6,5 @@ set -e
 cd ${0:A:h}/../..          # P2 project root
 python3 video-p2/s3/make_s3.py >/dev/null
 DUR=$(python3 video-p2/s3/make_s3.py --dur)
-/Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python video-p2/s3/music.py $DUR
+/Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python video-p2/s3/music.py $DUR
 exec zsh video-p2/mix_silent.sh s3 $DUR

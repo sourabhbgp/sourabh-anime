@@ -1,7 +1,7 @@
 # S5 v3 art (DOCTOR.md rebuild): copies the new panels into video/assets/img/p2/ and BAKES the card faces into static
 # panels (nothing moves; the making is hard swaps between baked states). A missing art file becomes a labelled 1440 x 2560
 # PLACEHOLDER under the final name (listed in placeholders-v3.json); a bake whose source is missing is skipped.
-#   /Users/sourabh/Desktop/instagram-brand/.venv-parler/bin/python video-p2/s5/make_art_v3.py     (from P2)
+#   /Users/sourabh/Desktop/sourabh-anime/.venv-parler/bin/python video-p2/s5/make_art_v3.py     (from P2)
 # Quads are hd panel px [TL, TR, BR, BL]. PLACEHOLDER values until the art lands: measure them on 40 px gridded crops,
 # then re-run. Card faces go on by MULTIPLY through make_art.py's paper() mask, so his drawn hands and pens stay on top.
 import json, sys

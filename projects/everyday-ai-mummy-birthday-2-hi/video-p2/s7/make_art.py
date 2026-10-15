@@ -1,5 +1,5 @@
 # Bakes S7's art and copies every S7 panel into video/assets/img/p2/ (and P1's clock into img/p1/). Run from the P2
-# project root:   /Users/sourabh/Desktop/instagram-brand/.venv-parler/bin/python video-p2/s7/make_art.py
+# project root:   /Users/sourabh/Desktop/sourabh-anime/.venv-parler/bin/python video-p2/s7/make_art.py
 # v5 (STORYBOARD-v4, the CARD REWORK; v3/v4 bakes are in git history). Deterministic. Quads are hd panel px [TL, TR, BR, BL].
 #  - RE-LAY: the v3 face edits (door-concern/-tease/-notice, ots2-offer-hb, ots2-down, ots2-press-up) laid on the v4 bases:
 #    the new base wherever its own edit changed the old base, EXCEPT where the face edit changed the old base (so the

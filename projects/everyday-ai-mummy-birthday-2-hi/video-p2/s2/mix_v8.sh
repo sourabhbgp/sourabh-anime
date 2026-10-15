@@ -17,8 +17,8 @@ mTP() { ffmpeg -hide_banner -i "$1" -af ebur128=peak=true -f null - 2>&1 | grep 
 # phrase, 40 ms ramps in the pauses, phrases within 0.75 LU of the median; spread 6.1 -> 1.5 LU); the take itself untouched
 # v7c (creator, 2026-10-07): the almirah sentence REMOVED and the line re-ordered by splicing the approved take
 # (video-p2/s2/splice_thought.py, cuts in pauses, 20 ms crossfades), then per-phrase levelled (spread 4.1 -> 1.2 LU)
-/Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python video-p2/s2/splice_thought.py >/dev/null
-/Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python video-p2/phrase_level.py media/voice/s2/approved/thought-v7c.wav media/voice/s2/approved/thought-v7c-levelled.wav >/dev/null
+/Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python video-p2/s2/splice_thought.py >/dev/null
+/Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python video-p2/phrase_level.py media/voice/s2/approved/thought-v7c.wav media/voice/s2/approved/thought-v7c-levelled.wav >/dev/null
 SRC=media/voice/s2/approved/thought-v7c-levelled.wav
 VG=$(python3 -c "print(round(-27.2-($(mI $SRC)),2))")
 ms=$(python3 -c "print(int(round($VOICE_AT*1000)))")
@@ -46,7 +46,7 @@ graph = ";".join(fl) + ";" + "".join(mix) + f"amix=inputs={len(mix)}:normalize=0
 subprocess.run(["ffmpeg", "-y", "-v", "error"] + ins + ["-filter_complex", graph, "-map", "[o]", "-ar", "48000", f"{w}/foley-v8.wav"], check=True)
 print("foley.wav built,", len(mix) - 1, "cues")
 PY
-/Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python $W/music_v7.py $DUR
+/Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python $W/music_v7.py $DUR
 if [[ -f $S1/voice.wav && -f $S1/foley.wav ]]; then
   ffmpeg -y -v error -i $S1/voice.wav -i $S1/foley.wav -filter_complex "[0:a]aformat=sample_rates=48000:channel_layouts=stereo[v];[1:a]aformat=sample_rates=48000:channel_layouts=stereo[f];[v][f]amix=inputs=2:normalize=0:duration=first" -ar 48000 $W/s1pre.wav
   G=$(python3 -c "print(round(-14-($(mI $W/s1pre.wav)),2))"); rm -f $W/s1pre.wav

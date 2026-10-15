@@ -7,8 +7,8 @@
 # Run from anywhere: zsh video-p2/s9/mix.sh -> voice.wav, foley.wav, music.wav (stems), mix-nomusic.wav, mix.wav
 set -e
 cd ${0:A:h}/../..          # P2 project root
-W=video-p2/s9; S1=video-p2/s1; P1=../everyday-ai-mummy-birthday-hi; PY=/Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python
-/Users/sourabh/Desktop/instagram-brand/.venv-parler/bin/python $W/make_art.py >/dev/null; $PY $W/sfx/make_sfx.py >/dev/null; $PY $W/flap_states.py >/dev/null; python3 $W/make_s9.py >/dev/null
+W=video-p2/s9; S1=video-p2/s1; P1=../everyday-ai-mummy-birthday-hi; PY=/Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python
+/Users/sourabh/Desktop/sourabh-anime/.venv-parler/bin/python $W/make_art.py >/dev/null; $PY $W/sfx/make_sfx.py >/dev/null; $PY $W/flap_states.py >/dev/null; python3 $W/make_s9.py >/dev/null
 DUR=$(python3 $W/make_s9.py --dur); VOICE_AT=$(python3 $W/make_s9.py --lead); NARR_AT=$(python3 $W/make_s9.py --narr)
 mI() { ffmpeg -hide_banner -i "$1" -af ebur128=peak=true -f null - 2>&1 | grep -A1 "Integrated" | grep "I:" | awk '{print $2}'; }
 mTP() { ffmpeg -hide_banner -i "$1" -af ebur128=peak=true -f null - 2>&1 | grep -A1 "True peak" | grep "Peak:" | awk '{print $2}'; }

@@ -12,7 +12,7 @@ set -e
 cd ${0:A:h}/../..          # P2 project root
 W=video-p2/s1; P1=../everyday-ai-mummy-birthday-hi; NARR_DB=-5.0
 DUR=$(python3 -c "import json;print(json.load(open('$W/times.json'))['DUR'])")
-/Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python - $W $NARR_DB <<'PY2'
+/Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python - $W $NARR_DB <<'PY2'
 import sys, json, wave, subprocess, numpy as np
 W, NDB = sys.argv[1], float(sys.argv[2]); T = json.load(open(f"{W}/times.json")); SR = 48000
 def dec(f): return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-ac", "1", "-ar", str(SR), "-f", "s16le", "-"], capture_output=True, check=True).stdout, "<i2").astype(np.int32)
@@ -61,7 +61,7 @@ for pass in 1 2 3 4; do
 done
 mv $W/mix.wav $W/mix-nomusic.wav   # stem: the scene without music (voice + foley, -14 LUFS)
 # MUSIC (Sourabh, 2026-10-05; v12 none in the hook): music.wav at final levels (video-p2/s1/music.py), added after the voice+foley gain, then the limiter
-/Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python $W/music.py $DUR
+/Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python $W/music.py $DUR
 for pass in 1 2 3 4; do
   ffmpeg -y -v error -i $W/pre.wav -i $W/music.wav -filter_complex "[0:a]volume=${G}dB[a];[1:a]aformat=sample_rates=48000:channel_layouts=stereo[m];[a][m]amix=inputs=2:normalize=0:duration=first,aresample=192000,alimiter=limit=$(python3 -c "print(round(10**($LIM/20),4))"):attack=2:release=60:level=0,aresample=48000" -c:a pcm_s16le $W/mix.wav
   I=$(mI $W/mix.wav); TP=$(mTP $W/mix.wav); echo "music pass $pass: gain $G dB, limit $LIM dB -> I $I LUFS, TP $TP dBTP"

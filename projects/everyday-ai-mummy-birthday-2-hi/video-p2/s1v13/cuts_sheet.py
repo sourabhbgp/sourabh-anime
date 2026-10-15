@@ -1,6 +1,6 @@
 # Contact sheet of an S1 v13 render: one frame per shot (0.15 s after its cut), mid-shot for shots over 3 s, the blink
 # poses (E1/E2), the spoon fall, the clang jolt, the freeze, the title and "Ek ghanta pehle". Times from times.json.
-#   /Users/sourabh/Desktop/instagram-brand/.venv-parler/bin/python video-p2/s1v13/cuts_sheet.py render/s1v13-draft1.mp4 snap/draft1-sheet.jpg
+#   /Users/sourabh/Desktop/sourabh-anime/.venv-parler/bin/python video-p2/s1v13/cuts_sheet.py render/s1v13-draft1.mp4 snap/draft1-sheet.jpg
 import subprocess, sys, json
 from pathlib import Path
 from PIL import Image, ImageDraw

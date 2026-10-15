@@ -2,10 +2,10 @@
 """Generate scenes 01-din .. 05-sone (hook section) from one shared boilerplate."""
 import json, re, pathlib
 
-V = pathlib.Path("/Users/sourabh/Desktop/instagram-brand/projects/everyday-ai-mummy-birthday-hi/video")
+V = pathlib.Path("/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-mummy-birthday-hi/video")
 LF = (V / "LIPFLAP.md").read_text()
 import importlib.util
-_sp = importlib.util.spec_from_file_location("common", "/private/tmp/claude-501/-Users-sourabh-Desktop-instagram-brand/5d38d1e9-e00a-4428-b46c-b7103f741c9c/scratchpad/gen/common.py")
+_sp = importlib.util.spec_from_file_location("common", "/private/tmp/claude-501/-Users-sourabh-Desktop-sourabh-anime/5d38d1e9-e00a-4428-b46c-b7103f741c9c/scratchpad/gen/common.py")
 _cm = importlib.util.module_from_spec(_sp); _sp.loader.exec_module(_cm)
 _c = _cm.CSS
 CHIP_CSS = _c[_c.index("        /* countdown chip"):_c.index("        /* chat:")]

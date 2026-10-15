@@ -1,5 +1,5 @@
 # One-shots for part 2 S9 (STORYBOARD v2 SOUND LIST). Run from the P2 project root:
-#   /Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python video-p2/s9/sfx/make_sfx.py
+#   /Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python video-p2/s9/sfx/make_sfx.py
 # Deterministic (fixed seed). Peaks as the sound list asks; foley.txt plays them at gain 1.0.
 #  - spoon-clink.wav: the spoon lifted off the steel plate: Kenney CC0 impactPlate_light_001 (fridge-dinner v2's
 #    plate-clink.mp3), first 0.15 s, +4 semitones, high-passed 1 kHz, peak -36 dBFS (small and real).

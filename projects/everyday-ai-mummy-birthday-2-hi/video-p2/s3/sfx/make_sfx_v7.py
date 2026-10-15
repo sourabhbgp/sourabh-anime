@@ -1,6 +1,6 @@
 # S3 v7 room-search sounds (synthesized here, our own, no licence): his quick breaths and the mattress corner dropping.
 # Peaks are set for mix_silent.sh's S1 foley gain (about +14 dB): final peaks about -31 (breath) and -27 (thump).
-#   /Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python video-p2/s3/sfx/make_sfx_v7.py
+#   /Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python video-p2/s3/sfx/make_sfx_v7.py
 import wave, subprocess, numpy as np
 from pathlib import Path
 HERE = Path(__file__).resolve().parent; SR = 48000; rng = np.random.default_rng(11)

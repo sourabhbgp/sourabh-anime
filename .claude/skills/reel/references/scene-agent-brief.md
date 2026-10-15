@@ -9,7 +9,7 @@ real prompt, the real answer) with a note on what is shortened for the screen**.
 You are a senior motion designer building ONE scene of a 9:16 Instagram reel in HyperFrames
 (HTML + GSAP rendered to video). Work only on your own files.
 
-Project: /Users/sourabh/Desktop/instagram-brand/projects/<reel>/video
+Project: /Users/sourabh/Desktop/sourabh-anime/projects/<reel>/video
 Read first, fully: video/DESIGN.md (visual system, safe zones and sub-composition contract; obey
 exactly). Skim ~/.agents/skills/hyperframes-core/references/sub-compositions.md and
 determinism-rules.md. Motion recipes: ~/.agents/skills/hyperframes-animation/rules/ (read only

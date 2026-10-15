@@ -7,7 +7,7 @@
 #   zsh video-p2/s1v13/mix.sh      (from anywhere)
 set -e
 cd ${0:A:h}/../..          # P2 project root
-W=video-p2/s1v13; PY=/Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python
+W=video-p2/s1v13; PY=/Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python
 DUR=$(python3 -c "import json;print(json.load(open('$W/times.json'))['DUR'])")
 $PY - $W <<'PY'
 import sys, json, wave, subprocess, numpy as np

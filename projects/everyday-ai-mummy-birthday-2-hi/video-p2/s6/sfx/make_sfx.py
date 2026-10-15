@@ -1,5 +1,5 @@
 # Synthesized one-shots for part 2 S6 (our own sounds, no third-party audio, no licence). Run from anywhere:
-#   /Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python video-p2/s6/sfx/make_sfx.py
+#   /Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python video-p2/s6/sfx/make_sfx.py
 # Deterministic (fixed seed).
 #  dome-scrape.wav  0.30 s: the steel dome's rim sliding over the steel plate edge as his elbow bumps it (band noise
 #                   2 to 7 kHz with a rough stick-slip flutter, a faint ring), peak -24 dBFS

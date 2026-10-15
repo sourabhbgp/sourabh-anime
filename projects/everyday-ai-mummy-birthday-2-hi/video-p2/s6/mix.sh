@@ -6,7 +6,7 @@
 # Run from anywhere: zsh video-p2/s6/mix.sh -> voice.wav, foley.wav, music.wav (stems), mix-nomusic.wav, mix.wav
 set -e
 cd ${0:A:h}/../..          # P2 project root
-W=video-p2/s6; S1=video-p2/s1; P1=../everyday-ai-mummy-birthday-hi; VPY=/Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python
+W=video-p2/s6; S1=video-p2/s1; P1=../everyday-ai-mummy-birthday-hi; VPY=/Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python
 $VPY $W/sfx/make_sfx.py >/dev/null; python3 $W/make_s6.py >/dev/null
 DUR=$(python3 $W/make_s6.py --dur); AT=$(python3 $W/make_s6.py --line)
 mI() { ffmpeg -hide_banner -i "$1" -af ebur128=peak=true -f null - 2>&1 | grep -A1 "Integrated" | grep "I:" | awk '{print $2}'; }

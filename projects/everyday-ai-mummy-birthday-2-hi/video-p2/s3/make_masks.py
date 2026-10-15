@@ -1,5 +1,5 @@
 # Painted overlays cut from the S3 art (no warps). Run from the P2 project root:
-#   /Users/sourabh/Desktop/instagram-brand/.venv-parler/bin/python video-p2/s3/make_masks.py
+#   /Users/sourabh/Desktop/sourabh-anime/.venv-parler/bin/python video-p2/s3/make_masks.py
 # p2s3-torch-noline.png: in the torch panel a door at the far end of the hall had a warm line under it, but her lit door
 # is beside the almirah (shot 1). This paints the line out in the surrounding colours: warm pixels are pulled to the
 # door's or the floor's own cool colour (panel size RGBA, an img.panel layer over the torch panel).

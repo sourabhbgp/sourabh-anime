@@ -1,5 +1,5 @@
 # Generates video/compositions/s7.html (S7, the turn: the voice note). Run from the project root:
-#   /Users/sourabh/Desktop/instagram-brand/.venv-parler/bin/python video-v8/s7/make_s7.py
+#   /Users/sourabh/Desktop/sourabh-anime/.venv-parler/bin/python video-v8/s7/make_s7.py
 # Also writes the derived images S7 needs into video/assets/img/v8/ (panels, screen masks, s7b-guilt2 with the
 # painted tear drop retouched out: Sourabh's note "no tears", 2026-10-02).
 # Shot table, screen quads, phone UI and flashes live here; the HTML is written out in full (no DOM built at runtime).

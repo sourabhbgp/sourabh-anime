@@ -2,7 +2,7 @@
 
 In:  brand/characters/beta-class2-photo.png (1440x2564)
 Out: video/assets/img/v8/s6-photo.png (derived, not in git)
-Run from the project dir: /Users/sourabh/Desktop/instagram-brand/.venv-parler/bin/python video-v8/s6/make_photo.py
+Run from the project dir: /Users/sourabh/Desktop/sourabh-anime/.venv-parler/bin/python video-v8/s6/make_photo.py
 Band on the hd photo (frame space x 4/3): top edge (260,1088) to (1345,1210), ruled line (240,1295) to (1320,1410);
 centre about (790,1250), tilted 6.4 degrees down to the right. A child's hand: each letter a little rotated and
 off the baseline (fixed seed), waxy grain with paper showing through, a second lighter pass.
@@ -12,7 +12,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from scipy import ndimage
 
-ROOT = "/Users/sourabh/Desktop/instagram-brand/"
+ROOT = "/Users/sourabh/Desktop/sourabh-anime/"
 SRC = ROOT + "brand/characters/beta-class2-photo.png"
 OUT = ROOT + "projects/everyday-ai-mummy-birthday-hi/video/assets/img/v8/s6-photo.png"
 FONT = ROOT + "projects/everyday-ai-mummy-birthday-hi/video/assets/fonts/gaegu-700.ttf"

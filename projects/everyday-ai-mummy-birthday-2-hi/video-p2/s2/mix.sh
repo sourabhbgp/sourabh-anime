@@ -39,7 +39,7 @@ graph = ";".join(fl) + ";" + "".join(mix) + f"amix=inputs={len(mix)}:normalize=0
 subprocess.run(["ffmpeg", "-y", "-v", "error"] + ins + ["-filter_complex", graph, "-map", "[o]", "-ar", "48000", f"{w}/foley.wav"], check=True)
 print("foley.wav built,", len(mix) - 1, "cues")
 PY
-/Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python $W/music.py $DUR
+/Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python $W/music.py $DUR
 if [[ -f $S1/voice.wav && -f $S1/foley.wav ]]; then
   ffmpeg -y -v error -i $S1/voice.wav -i $S1/foley.wav -filter_complex "[0:a]aformat=sample_rates=48000:channel_layouts=stereo[v];[1:a]aformat=sample_rates=48000:channel_layouts=stereo[f];[v][f]amix=inputs=2:normalize=0:duration=first" -ar 48000 $W/s1pre.wav
   G=$(python3 -c "print(round(-14-($(mI $W/s1pre.wav)),2))"); rm -f $W/s1pre.wav

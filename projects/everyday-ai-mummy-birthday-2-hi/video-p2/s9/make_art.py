@@ -1,7 +1,7 @@
 # Copies every S9 panel that exists (media/art/p2s9-<name>-hd.png) into video/assets/img/p2/p2s9-<name>.png, cropped by
 # make_s9.py's CROP boxes, and the S9 mouth sets (media/art/mouths/p2s9-*) into video/assets/img/mouths/. Panels not drawn
 # yet are skipped: make_s9.py then uses their stand-ins (S7 v4 assets already baked by s7/make_art.py). Deterministic.
-# Run from the P2 project root:   /Users/sourabh/Desktop/instagram-brand/.venv-parler/bin/python video-p2/s9/make_art.py
+# Run from the P2 project root:   /Users/sourabh/Desktop/sourabh-anime/.venv-parler/bin/python video-p2/s9/make_art.py
 # The S9 edits are Version B masked pastes on their bases (fitpaste.py), so no re-lay is needed: each is diffed against its
 # base here and the changed area is printed (a check that nothing outside the mask moved: no part warps).
 import json, shutil, subprocess

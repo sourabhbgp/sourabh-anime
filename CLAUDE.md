@@ -1,4 +1,4 @@
-# instagram-brand
+# sourabh-anime
 
 Sourabh's personal brand on Instagram: short vertical videos (reels, maybe carousels later) that
 grow an audience and influence around him. Content is run as **campaigns**: a campaign is one
@@ -49,7 +49,7 @@ brand) is not this brand.
   `reel/02-ac-16`). All work for that reel (script, voice, art, scenes, skill and doc
   improvements) is committed there.
 - One batched commit at the end of each session, on the reel's branch, pushed to `origin`
-  (private repo github.com/sourabhbgp/instagram-brand).
+  (private repo github.com/sourabhbgp/sourabh-anime).
 - When the reel is posted and the session's learnings are written into the skill and docs, merge
   the branch into `main` (fast-forward) and keep the branch name as the record of that reel.
 - Git is the archive: delete superseded files (old takes, drafts, rejected art) instead of

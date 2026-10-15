@@ -1,5 +1,5 @@
 # Generates video/compositions/s5.html (S5, the scold). Run from the project root:
-#   /Users/sourabh/Desktop/instagram-brand/.venv-parler/bin/python video-v8/s5/make_s5.py
+#   /Users/sourabh/Desktop/sourabh-anime/.venv-parler/bin/python video-v8/s5/make_s5.py
 # Shot table, game screen quads and mouth boxes live here; the HTML is written out in full (no DOM built at runtime).
 import json, subprocess, sys
 from pathlib import Path

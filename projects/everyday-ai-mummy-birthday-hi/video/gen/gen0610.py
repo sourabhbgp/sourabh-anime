@@ -2,8 +2,8 @@
 """Scenes 06 to 10 of the mummy-birthday reel: shared CSS + helpers (private to the 06-10 agent)."""
 import json, os
 
-OUT = "/Users/sourabh/Desktop/instagram-brand/projects/everyday-ai-mummy-birthday-hi/video/compositions"
-SPECS = "/Users/sourabh/Desktop/instagram-brand/projects/everyday-ai-mummy-birthday-hi/video/specs"
+OUT = "/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-mummy-birthday-hi/video/compositions"
+SPECS = "/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-mummy-birthday-hi/video/specs"
 
 LATIN = "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
 

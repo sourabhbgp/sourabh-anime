@@ -18,13 +18,13 @@ D3=$(python3 $V/s3/make_s3.py --dur)
 D4=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $V/s4/render/s4-v5.mp4)   # 23.30 (699 frames)
 D5V=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $V/s5/render/s5-v2.mp4)   # 20.5667 (617 frames): the stems are padded to it
 D7V=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $V/s7/render/s7-v5.mp4)   # 51.4667 (1544 frames)
-NOFADE=1 /Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python $V/s1/music.py 29.70 > /dev/null
-JOIN=1 /Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python $V/s2/music.py $D2 > /dev/null   # music-join.wav: no end guard
-JOIN=1 /Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python $V/s3/music.py $D3 > /dev/null
-JOIN=1 /Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python $V/s4/music.py $D4 > /dev/null
-JOIN=1 /Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python $V/s5/music.py $D5V > /dev/null
-JOIN=1 /Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python $V/s7/music.py $D7V > /dev/null
-/Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python - $D2 $D3 $D4 $D5V $D7V <<'PY'
+NOFADE=1 /Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python $V/s1/music.py 29.70 > /dev/null
+JOIN=1 /Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python $V/s2/music.py $D2 > /dev/null   # music-join.wav: no end guard
+JOIN=1 /Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python $V/s3/music.py $D3 > /dev/null
+JOIN=1 /Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python $V/s4/music.py $D4 > /dev/null
+JOIN=1 /Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python $V/s5/music.py $D5V > /dev/null
+JOIN=1 /Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python $V/s7/music.py $D7V > /dev/null
+/Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python - $D2 $D3 $D4 $D5V $D7V <<'PY'
 import subprocess, sys, wave, numpy as np
 SR = 48000
 def rd(f, n):

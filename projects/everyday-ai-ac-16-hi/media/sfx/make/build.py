@@ -2,7 +2,7 @@ import sys
 from lib import *
 import lib
 
-OUT = "/Users/sourabh/Desktop/instagram-brand/projects/everyday-ai-ac-16-hi/media/sfx"
+OUT = "/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-ac-16-hi/media/sfx"
 os.makedirs(OUT, exist_ok=True)
 only = sys.argv[1:]
 

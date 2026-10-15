@@ -15,7 +15,7 @@
 set -e
 cd ${0:A:h}/..             # P2 project root
 V=video-p2; O=out; T=$O/join-tmp-v2; mkdir -p $T; OUT=$O/p2-full-v2
-VPY=/Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python
+VPY=/Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python
 pick() { for f in "$@"; do [[ -f $f ]] && { echo $f; return; }; done; echo $1; }
 S1DIR=${S1DIR:-$V/s1v13}
 S1V=${S1V:-$(pick $S1DIR/render/s1v13.mp4 $S1DIR/render/s1-v13.mp4 $(ls -t $S1DIR/render/*.mp4 2>/dev/null | head -1))}

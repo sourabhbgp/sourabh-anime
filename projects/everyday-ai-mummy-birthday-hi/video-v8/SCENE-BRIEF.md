@@ -5,8 +5,8 @@ For builder agents. S1 was built this way (2026-10-02) and is the model: `video/
 creator's intent), `storyboard.md` (style wrapper, modes, S1 table), `POSTMORTEM.md` (what failed before),
 `docs/research/sad-emotion-visuals.md`, `sad-emotion-sound.md`, `emotional-shorts-pacing.md` (for sad scenes),
 `.claude/skills/reel/SKILL.md` step 6 (framing gate). All paths below are relative to
-`/Users/sourabh/Desktop/instagram-brand/projects/everyday-ai-mummy-birthday-hi/` unless they start with `scripts/`
-(repo root `/Users/sourabh/Desktop/instagram-brand/`).
+`/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-mummy-birthday-hi/` unless they start with `scripts/`
+(repo root `/Users/sourabh/Desktop/sourabh-anime/`).
 
 ## Locked scenes
 
@@ -101,7 +101,7 @@ even in the gaps, so silent beats felt empty. Targets (measure with ffmpeg ebur1
    Overlay position in the 1080x1920 frame: s = 1080/W, off = (H*s - 1920)/2, left = x*s, top = y*s - off, size = size*s.
 4. **Scene.** Copy hd panels to `video/assets/img/v8/<name>.png` and mouths to `video/assets/img/mouths/<panel>/`.
    Slice the scene voice: `ffmpeg -i media/voice/part1/voice-full.wav -ss <start> -t <dur> video-v8/s<n>/voice.wav`.
-   Mouth states: `/Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python scripts/lipflap.py video-v8/s<n>/voice.wav > video-v8/s<n>/states.json`
+   Mouth states: `/Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python scripts/lipflap.py video-v8/s<n>/voice.wav > video-v8/s<n>/states.json`
    (states per 30 fps frame from the slice start; slice the array per talking shot).
    Write `video/compositions/s<n>.html` by copying the structure of `video/compositions/s1.html` (shots, `.kb` push per
    shot, mouth imgs inside the shot's `.kb`, `lipflap()` per talking shot, hard cuts; for sad scenes slow dissolves of

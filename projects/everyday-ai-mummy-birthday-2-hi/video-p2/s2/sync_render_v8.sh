@@ -3,7 +3,7 @@
 # Then: cd video-p2/s2/render-v8 && npx --yes hyperframes@0.8.78 render --quality high --output ../render/s2-v8d.mp4
 set -e
 cd ${0:A:h}/../..
-/Users/sourabh/Desktop/instagram-brand/.venv-parler/bin/python video-p2/s2/refl_art.py && python3 video-p2/s2/make_s2v8.py
+/Users/sourabh/Desktop/sourabh-anime/.venv-parler/bin/python video-p2/s2/refl_art.py && python3 video-p2/s2/make_s2v8.py
 D=$(python3 video-p2/s2/make_s2v8.py --dur)
 R=video-p2/s2/render-v8
 mkdir -p $R/compositions $R/assets/img $R/assets/audio

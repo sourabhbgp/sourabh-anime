@@ -1,5 +1,5 @@
 # Masks and light layers cut from the S2 art (no warps: only light drawn over the still). Run from the P2 project root:
-#   /Users/sourabh/Desktop/instagram-brand/.venv-parler/bin/python video-p2/s2/make_masks.py
+#   /Users/sourabh/Desktop/sourabh-anime/.venv-parler/bin/python video-p2/s2/make_masks.py
 # Writes into video/assets/img/p2/ (panel size, used as img.panel layers with object-fit cover):
 #   p2s2-reflect-phoneglow.png  cool white spill on the desk round the face-down phone (about 40 px soft, far side and long
 #                               edges strongest, the phone's own top face left dark)

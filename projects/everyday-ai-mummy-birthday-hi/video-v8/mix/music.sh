@@ -35,7 +35,7 @@ ffmpeg -y -hide_banner -loglevel error -ss $LIGHT_OFF -i $LIGHT -af "loudnorm=I=
 #   window (reel time, 0.45 s qsin ramps; "@dB" sets one window's own level: the S1 hold gap is short, so it sits higher). No offset search fixed them all (0 to 15 s tried; the best worst case was -39).
 #   The S3/S4 turn rest (reel 47.9 to 49.3) stays: the dip into S4 is intended.
 LIGHT_FILL=${LIGHT_FILL:-3.6-6.6@-24,10.4-12.4,18.4-22.0,33.3-34.9,38.7-40.5}; FILL_DB=${FILL_DB:--28}
-[[ -n "$LIGHT_FILL" ]] && { /Users/sourabh/Desktop/instagram-brand/.venv-parler/bin/python video-v8/mix/light_fill.py $W/light-lev.wav $W/light-fill.wav "$LIGHT_FILL" $FILL_DB 30 && mv $W/light-fill.wav $W/light-lev.wav; }
+[[ -n "$LIGHT_FILL" ]] && { /Users/sourabh/Desktop/sourabh-anime/.venv-parler/bin/python video-v8/mix/light_fill.py $W/light-lev.wav $W/light-fill.wav "$LIGHT_FILL" $FILL_DB 30 && mv $W/light-fill.wav $W/light-lev.wav; }
 TOTAL=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $VOICE)
 # scene starts from assembly.json: S4 S5 S6 S7 S8
 read S4 S5 S6 S7 S8 <<< $(python3 - <<'PY'

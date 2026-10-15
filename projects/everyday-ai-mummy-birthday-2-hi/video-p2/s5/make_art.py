@@ -1,6 +1,6 @@
 # S5 v2 art (CARD REWORK): bakes every card face and the camera view into STATIC panels and copies every S5 panel into
 # video/assets/img/p2/. Nothing here moves: the montage is hard swaps between baked states. Run from the P2 project root:
-#   /Users/sourabh/Desktop/instagram-brand/.venv-parler/bin/python video-p2/s5/make_art.py
+#   /Users/sourabh/Desktop/sourabh-anime/.venv-parler/bin/python video-p2/s5/make_art.py
 # Card assets (LETTER=1): media/art/card/ (video-p2/card/make_card.py, ../CARD-ASSETS.md). Quads are hd panel px
 # [TL, TR, BR, BL], measured by eye on 40 px gridded full-size crops (2026-10-07).
 #  - Ink goes on by MULTIPLY through a paper mask (bright, not orange skin, not dark line), with the hand blobs' holes

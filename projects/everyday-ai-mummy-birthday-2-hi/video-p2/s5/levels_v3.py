@@ -1,6 +1,6 @@
 # The doctor's gate: music stem levels (dBFS RMS per 400 ms, left channel) across S4's last 3 s -> S5 v3 -> S6's first 5.5 s,
 # against the cue sheet (deltas from S4's end level). Builds the JOIN stems first. Run from P2:
-#   /Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python video-p2/s5/levels_v3.py
+#   /Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python video-p2/s5/levels_v3.py
 import json, subprocess, sys, numpy as np
 SR = 48000; PY = sys.executable
 for cmd in (["video-p2/s4/music.py", "23.30"], ["video-p2/s5/music_v3.py", "21.10"], ["video-p2/s6/music.py", "9.20"]):

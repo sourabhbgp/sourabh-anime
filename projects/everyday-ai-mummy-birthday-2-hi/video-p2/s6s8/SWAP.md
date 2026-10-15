@@ -37,7 +37,7 @@ Save it as `media/art/<file>-hd.png`, then run the art step and the scene's comm
 `make_*.py` SHOTS table are panel px measured on these files: check them if a redraw moves the people.
 
 ```
-P=/Users/sourabh/Desktop/instagram-brand/.venv-parler/bin/python
+P=/Users/sourabh/Desktop/sourabh-anime/.venv-parler/bin/python
 $P video-p2/s6s8/make_art.py            # copies + trims every panel, bakes the dark monitor and the dome sprite
 ```
 

@@ -3,7 +3,7 @@
 # video/assets/img/p2/<panel>-scr.png). The layout blocks (monitor, phone, slips, door lines) are drawn from the
 # same tables make_s2.py and make_s3.py use, so the overlays can be checked against them in snapshots.
 # Never overwrites a file that exists (real art) unless --force. Run:
-#   /Users/sourabh/Desktop/instagram-brand/.venv-parler/bin/python video-p2/make_placeholders.py [--force]
+#   /Users/sourabh/Desktop/sourabh-anime/.venv-parler/bin/python video-p2/make_placeholders.py [--force]
 import sys
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter, ImageFont

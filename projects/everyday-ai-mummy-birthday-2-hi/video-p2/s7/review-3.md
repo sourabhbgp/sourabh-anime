@@ -6,7 +6,7 @@ cropped faces, hands, the thumb and the card. I took a 10 fps mouth strip of the
 frame-difference scan for stillness. On audio I measured stereo sample peak, 20 ms speech RMS per line, 0.25 s RMS of
 the mix and the music stem, exact sound onsets from 30 s on, a second-difference click scan at every cut and at the
 S5/S7 join, and the knock decay. Frames are in the scratchpad
-`/private/tmp/claude-501/-Users-sourabh-Desktop-instagram-brand/c0368011-0d92-43ac-941a-622853939c72/scratchpad/r3/`
+`/private/tmp/claude-501/-Users-sourabh-Desktop-sourabh-anime/c0368011-0d92-43ac-941a-622853939c72/scratchpad/r3/`
 (called `R3/` below): `pair/<cut>.jpg` puts the frame before and after each cut side by side, `card/<t>.png` is a
 full-size frame, and `cardsheet.jpg` is the 2 fps sheet for 31 to 52.5.
 

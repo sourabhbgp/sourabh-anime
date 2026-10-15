@@ -1,7 +1,7 @@
 # S1 v13 stand-in clang (used ONLY while media/sfx/clang/clang-through-door.wav does not exist; mix.sh picks the real one).
 # Kenney CC0 impactMetal_heavy_000 strike + a numpy spinning-lid wobble tail (steel modes, accelerating wobble), heard
 # through her door (low-pass 6 kHz, one short reflection). 0.85 s, onset at 0.000, peak -1 dBFS, mono 48 kHz.
-#   /Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python video-p2/s1v13/sfx/make_sfx.py   (from P2)
+#   /Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python video-p2/s1v13/sfx/make_sfx.py   (from P2)
 import subprocess, wave, numpy as np
 from pathlib import Path
 HERE = Path(__file__).resolve().parent; SR = 48000

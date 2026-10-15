@@ -1,7 +1,7 @@
 # Copies the S6 / S7 v6 / S8 panels from media/art/<name>-hd.png into video/assets/img/p2/<name>.png (white gutter
 # strips trimmed, back to 1440 wide), bakes the two code edits, and writes a LABELLED PLACEHOLDER for any panel whose
 # art is missing (re-run after the art lands: real art always wins, placeholders are overwritten). Run from anywhere:
-#   /Users/sourabh/Desktop/instagram-brand/.venv-parler/bin/python video-p2/s6s8/make_art.py
+#   /Users/sourabh/Desktop/sourabh-anime/.venv-parler/bin/python video-p2/s6s8/make_art.py
 # Code edits (deterministic):
 #  - p2s6-desk: the monitor glass painted dark (S2 switched the PC off; the art drew it lit blue)
 #  - p2s6-dome-sprite: the tilted dome cut out of p2s6-bump (alpha polygon, feathered), for S6 shot 7's fall over p2s6-open

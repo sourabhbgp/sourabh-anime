@@ -4,7 +4,7 @@
 # (capped at CAP dB), so a decaying tail does not fade out inside the window. Outside the windows the cue is untouched.
 # usage: light_fill.py in.wav out.wav "a-b,a-b@db,..." [TARGET_DB] [CAP_DB]   (times in seconds of in.wav = reel time;
 #   "@db" gives that window its own target, else TARGET_DB)
-# Run with the repo venv (numpy, scipy): /Users/sourabh/Desktop/instagram-brand/.venv-parler/bin/python
+# Run with the repo venv (numpy, scipy): /Users/sourabh/Desktop/sourabh-anime/.venv-parler/bin/python
 import subprocess, sys
 import numpy as np
 from scipy.signal import fftconvolve

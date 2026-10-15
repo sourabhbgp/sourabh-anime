@@ -16,7 +16,7 @@
 set -e
 cd ${0:A:h}/../..          # P2 project root
 W=video-p2/s7; S1=video-p2/s1; P1=../everyday-ai-mummy-birthday-hi
-[[ -n $SKIP_ART ]] || /Users/sourabh/Desktop/instagram-brand/.venv-parler/bin/python $W/make_art.py >/dev/null; /Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python $W/sfx/make_sfx.py >/dev/null; /Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python $W/assemble_voice.py >/dev/null; /Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python video-p2/s6/sfx/make_sfx.py >/dev/null; python3 $W/make_s7v9.py >/dev/null
+[[ -n $SKIP_ART ]] || /Users/sourabh/Desktop/sourabh-anime/.venv-parler/bin/python $W/make_art.py >/dev/null; /Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python $W/sfx/make_sfx.py >/dev/null; /Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python $W/assemble_voice.py >/dev/null; /Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python video-p2/s6/sfx/make_sfx.py >/dev/null; python3 $W/make_s7v9.py >/dev/null
 DUR=$(python3 $W/make_s7v9.py --dur)
 VOICE_AT=$(python3 $W/make_s7v9.py --lead)   # the approved mp3 from 0.00 at LEAD (its first sound 0.26 s in)
 mI() { ffmpeg -hide_banner -i "$1" -af ebur128=peak=true -f null - 2>&1 | grep -A1 "Integrated" | grep "I:" | awk '{print $2}'; }
@@ -25,7 +25,7 @@ SRC=media/voice/s7/approved/s7-audio.mp3
 VG=$(python3 -c "print(round(-27.2-($(mI $SRC)),2))")
 ms=$(python3 -c "print(int(round($VOICE_AT*1000)))")
 ffmpeg -y -v error -i $W/voice-src.wav -af "aresample=48000,aformat=channel_layouts=mono,volume=-3dB:enable='between(t,2.288,9.950)',volume=-2dB:enable='between(t,25.02,27.80)',volume=+7.4dB:enable='between(t,2.35,3.12)',volume=${VG}dB" -ar 48000 -ac 1 -c:a pcm_s16le $W/_vg.wav   # review v3 (c): his "Abhi" (voice 2.38 to 3.00) +7.4 dB to meet "nahi"
-/Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python - $W/_vg.wav $W/_vi.wav "$(python3 $W/make_s7v9.py --ins)" <<'PY'
+/Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python - $W/_vg.wav $W/_vi.wav "$(python3 $W/make_s7v9.py --ins)" <<'PY'
 import sys, wave, numpy as np
 r = wave.open(sys.argv[1]); x = np.frombuffer(r.readframes(r.getnframes()), "<i2"); sr = r.getframerate()
 # review v3 (d): "Happy birthday... Mummy." (voice 22.90 to 24.15) peaks about 6 dB over the rest of the dialogue and hit
@@ -80,7 +80,7 @@ graph = ";".join(fl) + ";" + "".join(mix) + f"amix=inputs={len(mix)}:normalize=0
 subprocess.run(["ffmpeg", "-y", "-v", "error"] + ins + ["-filter_complex", graph, "-map", "[o]", "-ar", "48000", f"{w}/foley-v9.wav"], check=True)
 print("foley.wav built,", len(mix) - 1, "cues")
 PY
-/Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python $W/music_v9.py $DUR
+/Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python $W/music_v9.py $DUR
 if [[ -f $S1/voice.wav && -f $S1/foley.wav ]]; then
   ffmpeg -y -v error -i $S1/voice.wav -i $S1/foley.wav -filter_complex "[0:a]aformat=sample_rates=48000:channel_layouts=stereo[v];[1:a]aformat=sample_rates=48000:channel_layouts=stereo[f];[v][f]amix=inputs=2:normalize=0:duration=first" -ar 48000 $W/s1pre.wav
   G=$(python3 -c "print(round(-14-($(mI $W/s1pre.wav)),2))"); rm -f $W/s1pre.wav

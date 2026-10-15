@@ -2,7 +2,7 @@ import re
 from common import *
 S = "11-chatgpt"; DUR = 3.968; BS = 33.738
 
-LF = open("/Users/sourabh/Desktop/instagram-brand/projects/everyday-ai-mummy-birthday-hi/video/LIPFLAP.md").read()
+LF = open("/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-mummy-birthday-hi/video/LIPFLAP.md").read()
 def states(k):
     return re.search(r"`" + k + r"`: `(\[.*?\])`", LF).group(1)
 

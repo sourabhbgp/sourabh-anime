@@ -1,5 +1,5 @@
 # Synthesized one-shots for part 2 S1 (our own sounds, no third-party audio). Run:
-#   /Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python video-p2/s1/sfx/make_sfx.py   (from the P2 project root)
+#   /Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python video-p2/s1/sfx/make_sfx.py   (from the P2 project root)
 # Deterministic: fixed numpy seed.
 import numpy as np, wave
 from pathlib import Path

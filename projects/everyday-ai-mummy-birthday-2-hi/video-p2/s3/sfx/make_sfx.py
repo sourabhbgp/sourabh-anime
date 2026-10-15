@@ -1,5 +1,5 @@
 # Synthesized one-shots for part 2 S3 (our own sounds, no third-party audio). Run from the P2 project root:
-#   /Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python video-p2/s3/sfx/make_sfx.py
+#   /Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python video-p2/s3/sfx/make_sfx.py
 # Deterministic: fixed numpy seed. Peaks as the storyboard's SOUND LIST asks (they play at gain 1.0 in foley.txt).
 # Every sound is small: he is trying not to make one.
 import numpy as np, wave

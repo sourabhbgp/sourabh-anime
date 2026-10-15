@@ -10,10 +10,10 @@ cd ${0:A:h}/..             # P2 project root
 V=video-p2; O=out; T=$O/join-tmp; mkdir -p $T; OUT=$O/p2-s1-s3-v2
 D2=$(python3 -c "import re;print(re.search(r'DUR = \"s2\", ([0-9.]+)', open('$V/s2/make_s2.py').read()).group(1))")
 D3=$(python3 $V/s3/make_s3.py --dur)
-NOFADE=1 /Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python $V/s1/music.py 29.70 > /dev/null
-JOIN=1 /Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python $V/s2/music.py $D2 > /dev/null   # music-join.wav: no end guard
-JOIN=1 /Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python $V/s3/music.py $D3 > /dev/null
-/Users/sourabh/Desktop/instagram-brand/.venv-voice/bin/python - $D2 $D3 <<'PY'
+NOFADE=1 /Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python $V/s1/music.py 29.70 > /dev/null
+JOIN=1 /Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python $V/s2/music.py $D2 > /dev/null   # music-join.wav: no end guard
+JOIN=1 /Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python $V/s3/music.py $D3 > /dev/null
+/Users/sourabh/Desktop/sourabh-anime/.venv-voice/bin/python - $D2 $D3 <<'PY'
 import subprocess, sys, wave, numpy as np
 SR = 48000
 def rd(f, n):

@@ -4,7 +4,7 @@
 # 1440 x 2560 placeholder under the final name (mouths: labelled squares), listed in video-p2/s1v13/placeholders.json.
 # --placeholders forces placeholders for every new panel (test only). Copies are made on every run, so a redrawn panel
 # needs no edit anywhere: re-run sync_render.sh.
-#   /Users/sourabh/Desktop/instagram-brand/.venv-parler/bin/python video-p2/s1v13/sync_art.py [--placeholders]
+#   /Users/sourabh/Desktop/sourabh-anime/.venv-parler/bin/python video-p2/s1v13/sync_art.py [--placeholders]
 import json, shutil, sys
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont

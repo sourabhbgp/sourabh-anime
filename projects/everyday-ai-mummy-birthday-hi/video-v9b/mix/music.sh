@@ -42,7 +42,7 @@ ffmpeg -y -hide_banner -loglevel error -ss $LIGHT_OFF -i $LIGHT -af "loudnorm=I=
 #   Maps, the 0.4 s gap at 24.98), 29.0-31.0 (under Ask Maps), 33.3-34.9 (the S2/S3 join at 33.41; the same rest A filled),
 #   38.7-40.5 (S3 "baad mein" at 39.01).
 LIGHT_FILL=${LIGHT_FILL:-3.6-6.6@-24,10.4-12.4,18.4-22.0,24.4-26.4,29.0-31.0,33.3-34.9,38.7-40.5}; FILL_DB=${FILL_DB:--28}
-[[ -n "$LIGHT_FILL" ]] && { /Users/sourabh/Desktop/instagram-brand/.venv-parler/bin/python video-v9b/mix/light_fill.py $W/light-lev.wav $W/light-fill.wav "$LIGHT_FILL" $FILL_DB 30 && mv $W/light-fill.wav $W/light-lev.wav; }
+[[ -n "$LIGHT_FILL" ]] && { /Users/sourabh/Desktop/sourabh-anime/.venv-parler/bin/python video-v9b/mix/light_fill.py $W/light-lev.wav $W/light-fill.wav "$LIGHT_FILL" $FILL_DB 30 && mv $W/light-fill.wav $W/light-lev.wav; }
 TOTAL=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $VOICE)
 # scene starts from assembly.json: S4 S5 S6 S7 S8
 read S4 S5 S6 S7 S8 <<< $(python3 - <<'PY'

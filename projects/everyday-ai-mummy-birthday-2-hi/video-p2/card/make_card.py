@@ -23,7 +23,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from scipy import ndimage
 
-ROOT = "/Users/sourabh/Desktop/instagram-brand/"
+ROOT = "/Users/sourabh/Desktop/sourabh-anime/"
 P1 = ROOT + "projects/everyday-ai-mummy-birthday-hi/"
 P2 = ROOT + "projects/everyday-ai-mummy-birthday-2-hi/"
 BASE = ROOT + "brand/characters/beta-class2-photo.png"

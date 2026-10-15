@@ -28,7 +28,7 @@ Nothing posts itself: the script only posts when Sourabh says so (CLAUDE.md hard
    Standard Access.
 5. **Save the token yourself, never in chat or git.** In the terminal:
    ```
-   ! open -e /Users/sourabh/Desktop/instagram-brand/.env.instagram
+   ! open -e /Users/sourabh/Desktop/sourabh-anime/.env.instagram
    ```
    (create the file if it does not exist) and put in two lines:
    ```

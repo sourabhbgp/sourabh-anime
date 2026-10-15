@@ -1,6 +1,6 @@
 # S4 v5 (CARD REWORK, STORYBOARD-v5.md): bakes S4's text and composites onto the drawn BLANK paper and copies every
 # S4 panel into video/assets/img/p2/. Run from the P2 project root:
-#   /Users/sourabh/Desktop/instagram-brand/.venv-parler/bin/python video-p2/s4/make_art.py
+#   /Users/sourabh/Desktop/sourabh-anime/.venv-parler/bin/python video-p2/s4/make_art.py
 # Deterministic (fixed seeds). Quads are hd panel px [TL, TR, BR, BL], measured on the hd panels (2026-10-07).
 #  - her slips on the box (Gaegu 700, ball-pen blue #23367A at 92 percent): "Class 1", "Class 3" (v4, unchanged)
 #  - PRINT front (CARD-ASSETS, LETTER=1: media/art/card/print-front.png, P1 s6-photo with the crayon lettering) on the

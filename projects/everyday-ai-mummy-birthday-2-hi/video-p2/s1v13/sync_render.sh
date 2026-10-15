@@ -5,7 +5,7 @@
 #   cd video-p2/s1v13/render && npx --yes hyperframes@0.8.78 render --quality standard --output s1v13-draft.mp4
 set -e
 cd ${0:A:h}/../..
-W=video-p2/s1v13; R=$W/render; V=/Users/sourabh/Desktop/instagram-brand
+W=video-p2/s1v13; R=$W/render; V=/Users/sourabh/Desktop/sourabh-anime
 $V/.venv-parler/bin/python $W/sync_art.py $@
 python3 $W/make_s1v13.py
 zsh $W/mix.sh
