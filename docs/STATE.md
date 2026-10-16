@@ -17,9 +17,9 @@
   ChatGPT for precise design edits; Kaggle for training (token in ~/.kaggle/access_token; ROTATE it, it was
   pasted in chat). RunPod (~$0.50/run) if faster training is needed (his call).
 
-**Next:** 1) decide his outfit; 2) v2 training set = v1 + ~15 waist-up/full-body images with clear hands and
-varied backgrounds -> train v2 into `lora/v2/` (never overwrite v1); 3) back up LoRA weights off-machine
-(proposed private Hugging Face repo, needs his OK); 4) restyle Mummy and Papa to match.
+**Next session (his order):** Hugging Face backup + versions, then 1) decide his outfit; 2) v2 training set = v1 + ~15 waist-up/full-body images with clear hands and
+varied backgrounds -> train v2 into `lora/v2/` (never overwrite v1); 3) Hugging Face backup (he approved; local HF login is read-only, so he makes a Write token first,
+then create private repo `sourabhbgp1994/leadboy-lora`, upload `brand/characters/lead/lora/`, tag v1); 4) restyle Mummy and Papa to match.
 
 > Branch `character/main-character-development`: avatar work (Sourabh v1, `brand/characters/sourabh/`,
 > `lab/avatar/README.md`). 2026-10-15: v1 dropped (not a clone of him). Chosen lead: Ambi, the gold-eye manga-India boy (`lab/avatar/README.md`).
