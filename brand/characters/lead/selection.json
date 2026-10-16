@@ -286,5 +286,59 @@
   "group": "MORE",
   "status": "locked",
   "note": "Tired, bored: heavy half-closed lids, slack mouth, slight droop."
+ },
+ {
+  "id": "LORA-test-1500",
+  "group": "LORA",
+  "status": "partial",
+  "note": "Step 1500, prompt without eye colours: face, hair, skin all him in a brand-new scene, but BOTH eyes gold."
+ },
+ {
+  "id": "LORA-0750-market",
+  "group": "LORA",
+  "status": "locked",
+  "note": "Step 750 + eye colours named in the prompt: gold right eye and brown left eye on the correct sides, his face and hair, new scene. Works."
+ },
+ {
+  "id": "LORA-0750-night",
+  "group": "LORA",
+  "status": "locked",
+  "note": "Step 750, night street, black hoodie, serious: gold and brown eyes correct, same hair and face. Skin reads a bit lighter under the street light."
+ },
+ {
+  "id": "LORA-1000-market",
+  "group": "LORA",
+  "status": "locked",
+  "note": "Step 1000, market: gold and brown eyes correct, hair a bit closer to the master's side-swept fringe than step 750, skin tone right."
+ },
+ {
+  "id": "LORA-1000-night",
+  "group": "LORA",
+  "status": "locked",
+  "note": "Step 1000, night: eyes correct, skin a little warmer than step 750, same face. Very close to 750."
+ },
+ {
+  "id": "LORA-1250-market",
+  "group": "LORA",
+  "status": "locked",
+  "note": "Step 1250, market: eyes correct, though the brown eye leans amber. Face slightly rounder and younger than the master."
+ },
+ {
+  "id": "LORA-1250-night",
+  "group": "LORA",
+  "status": "locked",
+  "note": "Step 1250, night: eyes correct, warm brown skin closest to the master of all the night shots, firm jaw. Strong."
+ },
+ {
+  "id": "LORA-1500-market",
+  "group": "LORA",
+  "status": "partial",
+  "note": "Step 1500 (final), market, with eye colours named: the 'brown' eye has gone orange-amber, so the two eyes nearly match. Over-trained on gold; earlier steps keep the brown better."
+ },
+ {
+  "id": "LORA-1500-night",
+  "group": "LORA",
+  "status": "locked",
+  "note": "Step 1500, night: eyes correct here (brown holds in dim light), strong face. The drift to amber shows mainly in bright daylight."
  }
 ]

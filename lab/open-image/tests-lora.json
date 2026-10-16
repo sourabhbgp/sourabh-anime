@@ -1,0 +1,74 @@
+[
+ {
+  "id": "LORA-0750-market",
+  "engine": "zimg",
+  "prompt": "leadboy, laughing, wearing a white t-shirt, standing in a busy Indian street market at sunset, waist up, anime cel shading. heterochromia: his right eye is honey gold and his left eye is dark brown, two different eye colours.",
+  "w": 768,
+  "h": 1024,
+  "seed": 42,
+  "lora": "train/lead/v1-out/out/leadboy_v1/leadboy_v1_000000750.safetensors"
+ },
+ {
+  "id": "LORA-0750-night",
+  "engine": "zimg",
+  "prompt": "leadboy, serious face, wearing a black hoodie, standing on a city street at night under a street lamp, head and shoulders, anime cel shading. heterochromia: his right eye is honey gold and his left eye is dark brown, two different eye colours.",
+  "w": 768,
+  "h": 1024,
+  "seed": 42,
+  "lora": "train/lead/v1-out/out/leadboy_v1/leadboy_v1_000000750.safetensors"
+ },
+ {
+  "id": "LORA-1000-market",
+  "engine": "zimg",
+  "prompt": "leadboy, laughing, wearing a white t-shirt, standing in a busy Indian street market at sunset, waist up, anime cel shading. heterochromia: his right eye is honey gold and his left eye is dark brown, two different eye colours.",
+  "w": 768,
+  "h": 1024,
+  "seed": 42,
+  "lora": "train/lead/v1-out/out/leadboy_v1/leadboy_v1_000001000.safetensors"
+ },
+ {
+  "id": "LORA-1000-night",
+  "engine": "zimg",
+  "prompt": "leadboy, serious face, wearing a black hoodie, standing on a city street at night under a street lamp, head and shoulders, anime cel shading. heterochromia: his right eye is honey gold and his left eye is dark brown, two different eye colours.",
+  "w": 768,
+  "h": 1024,
+  "seed": 42,
+  "lora": "train/lead/v1-out/out/leadboy_v1/leadboy_v1_000001000.safetensors"
+ },
+ {
+  "id": "LORA-1250-market",
+  "engine": "zimg",
+  "prompt": "leadboy, laughing, wearing a white t-shirt, standing in a busy Indian street market at sunset, waist up, anime cel shading. heterochromia: his right eye is honey gold and his left eye is dark brown, two different eye colours.",
+  "w": 768,
+  "h": 1024,
+  "seed": 42,
+  "lora": "train/lead/v1-out/out/leadboy_v1/leadboy_v1_000001250.safetensors"
+ },
+ {
+  "id": "LORA-1250-night",
+  "engine": "zimg",
+  "prompt": "leadboy, serious face, wearing a black hoodie, standing on a city street at night under a street lamp, head and shoulders, anime cel shading. heterochromia: his right eye is honey gold and his left eye is dark brown, two different eye colours.",
+  "w": 768,
+  "h": 1024,
+  "seed": 42,
+  "lora": "train/lead/v1-out/out/leadboy_v1/leadboy_v1_000001250.safetensors"
+ },
+ {
+  "id": "LORA-1500-market",
+  "engine": "zimg",
+  "prompt": "leadboy, laughing, wearing a white t-shirt, standing in a busy Indian street market at sunset, waist up, anime cel shading. heterochromia: his right eye is honey gold and his left eye is dark brown, two different eye colours.",
+  "w": 768,
+  "h": 1024,
+  "seed": 42,
+  "lora": "train/lead/v1-out/out/leadboy_v1/leadboy_v1.safetensors"
+ },
+ {
+  "id": "LORA-1500-night",
+  "engine": "zimg",
+  "prompt": "leadboy, serious face, wearing a black hoodie, standing on a city street at night under a street lamp, head and shoulders, anime cel shading. heterochromia: his right eye is honey gold and his left eye is dark brown, two different eye colours.",
+  "w": 768,
+  "h": 1024,
+  "seed": 42,
+  "lora": "train/lead/v1-out/out/leadboy_v1/leadboy_v1.safetensors"
+ }
+]

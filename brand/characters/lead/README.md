@@ -48,3 +48,7 @@ derive every new image (sheets, expressions, LoRA training set) from it. Do not 
   ~10 h, kernel `sourabhbgp/leadboy-lora-train-v1`. RunPod 24 GB (~$0.50/run) is the faster option if needed.
 - Next: download checkpoints (`kaggle kernels output sourabhbgp/leadboy-lora-train-v1`), test each on the Mac
   (z-image-turbo + LoRA), pick the best. Rotate the Kaggle token after this run.
+- v1 results (Mac, z-image-turbo 8bit + LoRA, prompt "leadboy, ..."): the face, hair and skin come from the
+  trigger alone in new scenes and outfits. Without eye colours in the prompt, both eyes go gold; WITH
+  "his right eye is honey gold and his left eye is dark brown" they come out right at steps 750 to 1250.
+  Step 1500 drifts the brown eye to amber in daylight (over-trained on gold). Pick: step 1000 or 1250.
