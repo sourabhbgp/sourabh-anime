@@ -97,3 +97,7 @@ lab/open-image/out/
 lab/open-image/refs/
 lab/open-image/samples/
 lab/avatar/cute/
+
+# LoRA weights are heavy media: kept local + Hugging Face (private), not GitHub
+*.safetensors
+lab/open-image/train/**/v*-out/
