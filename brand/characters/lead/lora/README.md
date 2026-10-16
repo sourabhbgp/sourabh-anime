@@ -21,4 +21,4 @@ everything else (config, script, captions, checksums) is in git, so any version 
 ## Rules
 - Never overwrite a version folder. A new training = new folder (v2, v3) + a new row above.
 - Record the parent: v2 starts from the v1 dataset plus what was added, so v1 can always be rebuilt.
-- Backup: TODO (proposed: private Hugging Face model repo, one tag per version).
+- Backup: private Hugging Face model repo `sourabhbgp1994/leadboy-lora`, one tag per version (v1 upload pending a write token).
