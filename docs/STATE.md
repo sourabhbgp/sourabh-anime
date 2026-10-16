@@ -1,5 +1,26 @@
 # State
 
+## 2026-10-16: lead character + his first LoRA (branch `character/main-character-development`)
+
+**Read first next session:** `brand/characters/lead/README.md` (look, rules, standard prompt) and
+`brand/characters/lead/lora/README.md` (version registry).
+
+- Lead (name TBD, trigger word `leadboy`): face LOCKED, `brand/characters/lead/master-face.png`. Gold right eye,
+  brown left eye, short messy black anime hair, warm brown skin, 19. Outfit NOT decided (he said so).
+- Rules he set: no stickers/comic effects, no anger-vein mark, no fangs, gold eye always visible, very expressive.
+- 36 locked images (angles + expressions) in `brand/characters/lead/full/` (local). Live lab page:
+  https://claude.ai/artifact/TfZRiZAPWDyxstdYKyDq5S (master pinned, Locked/Parked statuses).
+- LoRA v1 trained on Kaggle (free T4, ai-toolkit, Z-Image-Turbo, 1500 steps 512px). Use step1000 at 1.0 on the
+  Mac (mflux), ~1 min/image. Works: face from text in any scene, laughs, wink; needs the age line and eye line
+  in every prompt. Weak: two-hand poses, full body.
+- Image tools: Mac = mflux (Z-Image-Turbo 8bit for text, FLUX.2-klein-4B 8bit for edits, `lab/open-image/`);
+  ChatGPT for precise design edits; Kaggle for training (token in ~/.kaggle/access_token; ROTATE it, it was
+  pasted in chat). RunPod (~$0.50/run) if faster training is needed (his call).
+
+**Next:** 1) decide his outfit; 2) v2 training set = v1 + ~15 waist-up/full-body images with clear hands and
+varied backgrounds -> train v2 into `lora/v2/` (never overwrite v1); 3) back up LoRA weights off-machine
+(proposed private Hugging Face repo, needs his OK); 4) restyle Mummy and Papa to match.
+
 > Branch `character/main-character-development`: avatar work (Sourabh v1, `brand/characters/sourabh/`,
 > `lab/avatar/README.md`). 2026-10-15: v1 dropped (not a clone of him). Chosen lead: Ambi, the gold-eye manga-India boy (`lab/avatar/README.md`).
 > Images now made locally (mflux, Z-Image-Turbo + FLUX.2-klein, `lab/open-image/README.md`). NEXT: his face close-ups and structure.
