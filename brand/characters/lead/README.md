@@ -56,3 +56,8 @@ derive every new image (sheets, expressions, LoRA training set) from it. Do not 
   thumb clean). Big grins make him look ~12, not 19; red tee + huge grin drifts toward a famous straw-hat
   hero, so avoid red with that grin. Two-hand poses fail (merged hands): the training set had no hands.
   For v2: add waist-up/full-body images with clear hands and an older face, once the outfit is decided.
+- AGE FIX works (2026-10-16): add "He is a 19-year-old young adult man, adult proportions, mature face, defined
+  jawline, slim but grown-up build, broad shoulders, long neck, not a child." Big grins and laughs then read 19,
+  eyes stay correct. The stronger wording adds nothing; LoRA at 0.8 weakens his face. Use LoRA 1.0 (step 1000).
+  STANDARD PROMPT = "leadboy, <action/scene/outfit>." + age line + eye line + "Normal flat teeth. Anime cel
+  shading, expressive anime acting, no stickers, no text." No red tee with the huge grin.

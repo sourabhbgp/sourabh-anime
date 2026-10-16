@@ -376,5 +376,35 @@
   "group": "LORA",
   "status": "partial",
   "note": "Step 1250, huge grin: same as step 1000's, eyes correct and expressive, but childlike and the red tee pulls toward a famous straw-hat hero."
+ },
+ {
+  "id": "LORA-1000-huge-grin-age1",
+  "group": "LORA",
+  "status": "locked",
+  "note": "AGE FIX 1 works: same huge grin but now a lanky 19-year-old with adult proportions, long neck, broad shoulders, smaller head. Eyes correct. Mustard tee, no straw-hat-hero look. Face a bit less detailed (smaller in frame)."
+ },
+ {
+  "id": "LORA-1000-huge-grin-age2",
+  "group": "LORA",
+  "status": "locked",
+  "note": "AGE FIX 2 (strong): nearly identical to fix 1, a 19-year-old with adult build. The milder prompt is enough."
+ },
+ {
+  "id": "LORA-1000-loud-laugh-age1",
+  "group": "LORA",
+  "status": "locked",
+  "note": "AGE FIX 1, loud laugh: clearly older now, longer neck and shoulders, still the same joyful head-back laugh, eyes correct. Compare with the young version above."
+ },
+ {
+  "id": "LORA-1000-loud-laugh-age2",
+  "group": "LORA",
+  "status": "locked",
+  "note": "AGE FIX 2, loud laugh: same as fix 1, older build, eyes correct."
+ },
+ {
+  "id": "LORA-1000-huge-grin-age2-s08",
+  "group": "LORA",
+  "status": "locked",
+  "note": "LoRA at 80% + age prompt: same adult look, grin a bit smaller, face slightly less 'him'. 100% strength is better; the age prompt alone does the job."
  }
 ]
