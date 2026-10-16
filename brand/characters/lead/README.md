@@ -52,3 +52,7 @@ derive every new image (sheets, expressions, LoRA training set) from it. Do not 
   trigger alone in new scenes and outfits. Without eye colours in the prompt, both eyes go gold; WITH
   "his right eye is honey gold and his left eye is dark brown" they come out right at steps 750 to 1250.
   Step 1500 drifts the brown eye to amber in daylight (over-trained on gold). Pick: step 1000 or 1250.
+- Laugh test (step 1000/1250, 2026-10-16): loud laugh and wink+thumbs-up work (eyes correct, teeth normal,
+  thumb clean). Big grins make him look ~12, not 19; red tee + huge grin drifts toward a famous straw-hat
+  hero, so avoid red with that grin. Two-hand poses fail (merged hands): the training set had no hands.
+  For v2: add waist-up/full-body images with clear hands and an older face, once the outfit is decided.
