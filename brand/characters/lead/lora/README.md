@@ -26,3 +26,21 @@ everything else (config, script, captions, checksums) is in git, so any version 
   script, captions and the 36 training PNGs (`lead/v1/dataset/`), all checksums verified. Upload through the website
   (chrome-devtools `upload_file`, no size limit); the local HF token is read-only, used only to verify.
 - Training: Modal (free $30/month, setup in `~/Desktop/personal-brand/experiments/voice-clone/`), not Kaggle (from v2 on).
+
+## v2 (in preparation)
+- Parent: the v1 dataset (36 images) plus new outfit and full-body images, about 56 in all, in
+  `lab/open-image/train/lead/data-v2/` (png + txt pairs). Captions and `images.sha256` go in `v2/` before the run.
+- Files: `v2/modal_train.py` (Modal app `leadboy-lora`), `v2/training-config.yaml`. The image caches ai-toolkit at
+  commit `12395a10` (the code v1 trained with), torch 2.11.0 cu128 and the Z-Image-Turbo + adapter v2 weights.
+- Run from the repo root:
+  `~/Desktop/personal-brand/experiments/voice-clone/.venv/bin/modal run brand/characters/lead/lora/v2/modal_train.py --tag v2`
+  (options: `--data <dir>`, `--steps N` for a test). The data is uploaded to Volume `leadboy-lora-out:/_data/<tag>/`,
+  checkpoints every 250 steps land in `leadboy-lora-out:/<tag>/` and are downloaded to `lab/open-image/train/lead/v2-out/<tag>/`
+  with `stats.json`, `train.log` and the exact `config-used.yaml`.
+- GPU: L40S (46 GB usable). Settings: 2500 steps, buckets 512 and 768 (each image at both sizes, so about 22 passes per size),
+  rank 16, lr 1e-4, adamw8bit, bf16. Quantization and low_vram are off: a smoke test sample read about 21 GB used of 46 GB
+  with the full bf16 model, so the qfloat8 trick v1 needed on a 16 GB T4 is not needed. If Modal ever gives a card
+  under 40 GB, the script turns the v1 memory savers back on by itself.
+- Smoke test 2026-10-18 (20 steps on the v1 data): pass, 0.77 s per step (mixed 512/768), 2.2 min model load,
+  7.8 min wall time including the first image build, Modal cost $0.20.
+- Estimate for the real run: 2500 x 0.77 s = 32 min of steps, about 35 to 45 min in all, about $1.5 to $2.

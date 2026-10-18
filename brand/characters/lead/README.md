@@ -22,7 +22,9 @@ derive every new image (sheets, expressions, LoRA training set) from it. Do not 
   all rounds: `lab/open-image/outfits/outfits.py` (`V1-ringer-tee`). Wrap top/sash, kurtas, Nehru vest dropped.
   Colour: NAVY, chosen by Sourabh after the dim-room test (charcoal also held up; navy kept him crisper).
   Mystery mark, LOCKED 2026-10-18 (Sourabh): a keyhole-shaped BIRTHMARK on the BACK OF HIS RIGHT HAND (round top, short
-  tapered stem, warm brown ~25% darker than skin, soft natural edges; not a tattoo). Day to day: no glow, never explained.
+  tapered stem, warm brown ~25% darker than skin, soft natural edges; not a tattoo). It is skin and TURNS WITH THE HAND (Sourabh): round top toward the fingers,
+  stem toward the wrist; upside down on screen when the hand hangs down. Refs: `birthmark-ref.png` (placement +
+  orientation), `birthmark-shape.png` (shape). Day to day: no glow, never explained.
   Payoff (isekai or shonen, undecided): the mark and both eyes glow honey gold (`lab/open-image/out/G4-mark-glow.png`).
   No other accessories. The Mac model cannot draw it from text; v2 training images must include it.
 
