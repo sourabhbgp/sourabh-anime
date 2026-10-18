@@ -21,7 +21,10 @@ derive every new image (sheets, expressions, LoRA training set) from it. Do not 
   sleeve cuffs, black knee-length shorts. Relatable home clothes; the mustard echoes the gold eye. Prompt clause and
   all rounds: `lab/open-image/outfits/outfits.py` (`V1-ringer-tee`). Wrap top/sash, kurtas, Nehru vest dropped.
   Colour: NAVY, chosen by Sourabh after the dim-room test (charcoal also held up; navy kept him crisper).
-  Accessory: NONE for now (Sourabh). A mystery item comes later with his superhero/AI arc; tests parked.
+  Mystery mark, LOCKED 2026-10-18 (Sourabh): a keyhole-shaped BIRTHMARK on the BACK OF HIS RIGHT HAND (round top, short
+  tapered stem, warm brown ~25% darker than skin, soft natural edges; not a tattoo). Day to day: no glow, never explained.
+  Payoff (isekai or shonen, undecided): the mark and both eyes glow honey gold (`lab/open-image/out/G4-mark-glow.png`).
+  No other accessories. The Mac model cannot draw it from text; v2 training images must include it.
 
 ## Next
 

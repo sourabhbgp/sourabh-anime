@@ -54,10 +54,19 @@ OUTFITS.update({
   "M2-gold-stud": BASE + ", one small round gold stud earring in his right ear only, clearly visible",
   "M3-old-watch": BASE + ", an old analog wristwatch with a scratched round brass case and a worn brown leather strap on his left wrist, clearly visible",
 })
+# Birthmark round (2026-10-18): a keyhole-shaped birthmark that can glow later (isekai or shonen payoff).
+MARK = "a small keyhole-shaped birthmark, a slightly darker brown than his skin, clean bold edges, clearly visible,"
+OUTFITS.update({
+  "K1-mark-neck": BASE + ", " + MARK + " on the right side of his neck just below his ear",
+  "K2-mark-hand": BASE + ", " + MARK + " on the back of his right hand",
+  "K3-mark-forearm": BASE + ", " + MARK + " on the inside of his right forearm",
+  "K4-mark-glow": BASE + ", a small keyhole-shaped birthmark on the back of his right hand glowing bright gold with soft light, "
+                  "BOTH of his eyes glowing bright honey gold, serious determined expression, dim room, the gold glow lighting his face",
+})
 which = sys.argv[1:] or list(OUTFITS)
 log = open(HERE / "prompts.jsonl", "a")
 for k in which:
-    prompt = f"leadboy, {OUTFITS[k]}. {TAIL}" if k.startswith("D") else f"leadboy, {OUTFITS[k]}, {POSE}. {TAIL}"
+    prompt = f"leadboy, {OUTFITS[k]}. {TAIL}" if k.startswith(("D", "K4")) else f"leadboy, {OUTFITS[k]}, {POSE}. {TAIL}"
     t = time.time()
     subprocess.run(["mflux-generate-z-image-turbo", "-m", "OsaurusAI/Z-Image-Turbo-mflux-8bit", "--base-model", "z-image-turbo",
                     "--lora", str(LORA), "1.0", "--seed", str(SEED), "--width", "768", "--height", "1152",
