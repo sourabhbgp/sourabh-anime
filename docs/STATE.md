@@ -1,5 +1,19 @@
 # State
 
+## 2026-10-19: lead LoRA v2 trained (branch `character/main-character-development`)
+
+- Look LOCKED (Sourabh, 2026-10-18): navy ringer tee with mustard collar and cuffs, black shorts, hawai chappal
+  (white sole, navy straps), keyhole BIRTHMARK on the back of the RIGHT hand (turns with the hand, round top toward the
+  fingers; never glows in daily reels; payoff later = mark + both eyes glow). Details: `brand/characters/lead/README.md`.
+- v2 trained on Modal (52 images, 39 min, ~$2): full body, outfit, chappal, hands now work from text. The keyhole is NOT
+  learned (too small/rare in the set). Test images: lab page Step 6, `lab/open-image/train/lead/v2-test/`.
+- Rules learned: back of a right hand to camera = thumb on picture-LEFT (waves show palms); ChatGPT draws the mark
+  upright like a sticker, so pose the right hand fingers-up; fresh reviewer before any set is called done.
+
+**Next session (in order):** 1) ChatGPT (cap resets daily): 10-12 CLOSE-UP shots of his right hand with the keyhole large
+(phone, chai, chin, collar; corrected `birthmark-ref.png`; check thumb side + angle), fresh review; 2) train v3 = v2 set +
+close-ups on Modal (~$2); 3) back up v2/v3 to HF `lead/v2`, `lead/v3`; 4) restyle Mummy and Papa; 5) next reel with him.
+
 ## 2026-10-16: lead character + his first LoRA (branch `character/main-character-development`)
 
 **Read first next session:** `brand/characters/lead/README.md` (look, rules, standard prompt) and
