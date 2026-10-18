@@ -17,8 +17,11 @@ derive every new image (sheets, expressions, LoRA training set) from it. Do not 
 - **Face:** slim face, pointed soft chin, thick straight black brows, small nose, friendly closed
   half smile, ears that stick out a little. 19, slim, not muscular.
 - **Style:** sharp anime cel shading, clean dark outlines, flat colour with one shadow tone.
-- **Default top in this image:** navy `#1C3154` collared shirt (the full outfit is still the indigo wrap
-  top with the mustard sash from the design round; confirm when the body sheet is made).
+- **Outfit, LOCKED 2026-10-18 (Sourabh):** navy oversized ringer tee with mustard yellow ribbed collar and
+  sleeve cuffs, black knee-length shorts. Relatable home clothes; the mustard echoes the gold eye. Prompt clause and
+  all rounds: `lab/open-image/outfits/outfits.py` (`V1-ringer-tee`). Wrap top/sash, kurtas, Nehru vest dropped.
+  Colour: NAVY, chosen by Sourabh after the dim-room test (charcoal also held up; navy kept him crisper).
+  Accessory: NONE for now (Sourabh). A mystery item comes later with his superhero/AI arc; tests parked.
 
 ## Next
 

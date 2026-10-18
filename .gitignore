@@ -101,3 +101,4 @@ lab/avatar/cute/
 # LoRA weights are heavy media: kept local + Hugging Face (private), not GitHub
 *.safetensors
 lab/open-image/train/**/v*-out/
+lab/open-image/outfits/*.png
