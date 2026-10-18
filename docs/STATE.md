@@ -11,7 +11,7 @@
   upright like a sticker, so pose the right hand fingers-up; fresh reviewer before any set is called done.
 
 **Next session (in order):** 1) ChatGPT (cap resets daily): 10-12 CLOSE-UP shots of his right hand with the keyhole large
-(phone, chai, chin, collar; corrected `birthmark-ref.png`; check thumb side + angle), fresh review; 2) train v3 = v2 set +
+(phone, chai, chin, collar; corrected `birthmark-ref.png`; check thumb side + angle; tee FIT line from lead README + image 39 as fit ref), fresh review; 2) train v3 = v2 set +
 close-ups on Modal (~$2); 3) back up v2/v3 to HF `lead/v2`, `lead/v3`; 4) restyle Mummy and Papa; 5) next reel with him.
 
 ## 2026-10-16: lead character + his first LoRA (branch `character/main-character-development`)

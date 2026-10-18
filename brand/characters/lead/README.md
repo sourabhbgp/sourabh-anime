@@ -20,6 +20,8 @@ derive every new image (sheets, expressions, LoRA training set) from it. Do not 
 - **Outfit, LOCKED 2026-10-18 (Sourabh):** navy oversized ringer tee with mustard yellow ribbed collar and
   sleeve cuffs, black knee-length shorts. Relatable home clothes; the mustard echoes the gold eye. Prompt clause and
   all rounds: `lab/open-image/outfits/outfits.py` (`V1-ringer-tee`). Wrap top/sash, kurtas, Nehru vest dropped.
+  FIT (locked 2026-10-19, Sourabh noticed drift): oversized drop-shoulder tee, sleeves end just above the elbow,
+  hem at the hips just covering the shorts' waistband; shorts end just above the knee. Fit reference: v2 image 39.
   Colour: NAVY, chosen by Sourabh after the dim-room test (charcoal also held up; navy kept him crisper).
   Mystery mark, LOCKED 2026-10-18 (Sourabh): a keyhole-shaped BIRTHMARK on the BACK OF HIS RIGHT HAND (round top, short
   tapered stem, warm brown ~25% darker than skin, soft natural edges; not a tattoo). It is skin and TURNS WITH THE HAND (Sourabh): round top toward the fingers,
