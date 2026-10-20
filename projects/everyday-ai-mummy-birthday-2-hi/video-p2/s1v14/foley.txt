@@ -1,0 +1,11 @@
+# Part 2 S1 v14 foley (crash first; from s1v13/foley.txt): time file gain [src_start src_dur] [lowpass_hz]   (scene time; P1/ = part 1
+# project; CLANG = media/sfx/clang/clang-through-door.wav, aligned so its first sample above -30 dB of its peak lands on the time).
+# The room before the clang: her blanket and one clock tick (the room-sound trial adds the fan and crickets in the reel join).
+# blanket: soft rustle as the hook opens on her wet-eyed face (v13 4.37, 0.03 before the wet cut)
+0.00  P1/media/sfx/make/kenney/kenney_rpg-audio/Audio/cloth2.ogg 0.14 0.03 0.39
+# the clock: one quiet tick; off for good at the crash
+0.15  P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+# the sharp rise rustle on the cut to sitting (-6 dB, v13 review 1 M3)
+RISE_RUSTLE  P1/media/sfx/make/kenney/kenney_rpg-audio/Audio/cloth1.ogg 0.25 0.05 0.45
+# THE CRASH: same file and gain as s1v13 draft10; its tail rings out naturally under her call
+0.60  CLANG 0.675

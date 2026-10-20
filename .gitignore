@@ -88,3 +88,13 @@ docs/research/sound-learning/captions/
 docs/research/direction-learning/video/
 docs/research/direction-learning/captions/
 docs/research/direction-learning/frames/
+
+# downloaded sound sources: re-downloadable, heavy
+projects/*/media/sfx/src/
+projects/*/media/sfx/*/src/
+
+# lead character work lives on branch character/main-character-development (paused 2026-10-20);
+# its media stays local. Drop these three lines when that branch merges.
+brand/characters/lead/
+lab/open-image/
+lab/blender-anime/

@@ -1,0 +1,45 @@
+{
+ "NARR_WAV": null,
+ "NARR2_WAV": "media/voice/s1n2/approved/ek-ghanta-pehle.wav",
+ "NARR2_AT": 3.85,
+ "DUR": 5.4333,
+ "CRASH": 1.6,
+ "STARTLE": 1.6667,
+ "RISE": 1.87,
+ "SIT": 2.1,
+ "HER_ON": 2.3,
+ "NARR2_ON": 4.15,
+ "NARR2_LEN": 1.14,
+ "HER_AT": 2.25,
+ "HER_END": 3.55,
+ "FREEZE": 3.8,
+ "NARR_AT": null,
+ "NARR_END": null,
+ "EKG_AT": 4.15,
+ "SHOTS": [
+  [
+   "wt",
+   "p2/p2s1v13-bed-wet",
+   0.0,
+   1.6667
+  ],
+  [
+   "st",
+   "p2/p2s1v13-bed-startle-wet",
+   1.6667,
+   1.87
+  ],
+  [
+   "rm",
+   "p2/p2s1v13-rise-mid",
+   1.87,
+   2.1
+  ],
+  [
+   "tk",
+   "p2/p2s1v13-sit-talk",
+   2.1,
+   5.4333
+  ]
+ ]
+}

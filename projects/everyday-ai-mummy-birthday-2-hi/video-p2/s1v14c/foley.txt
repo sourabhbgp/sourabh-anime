@@ -1,0 +1,9 @@
+# Part 2 S1 v14c foley (2026-10-08, Sourabh on version four: "remove background sound from 0.0 to 1.2 s unless the utensil drop,
+# just keep the clock ticking"): v14b without the blanket rustle at 0.00. Before the clang: ONLY the clock (1 s grid).
+# time file gain [src_start src_dur] [lowpass_hz]   (scene time; P1/ = part 1 project; CLANG = media/sfx/clang/clang-through-door.wav)
+0.15  P1/media/sfx/clock-tick.mp3 0.03 0.98 0.30
+1.15  P1/media/sfx/clock-tick.mp3 0.03 0.48 0.30
+# the sharp rise rustle on the cut to sitting (after the clang; -6 dB, v13 review 1 M3)
+RISE_RUSTLE  P1/media/sfx/make/kenney/kenney_rpg-audio/Audio/cloth1.ogg 0.25 0.05 0.45
+# THE CRASH: same file and gain as s1v13 draft10 / v14 / v14b
+1.60  CLANG 0.675
