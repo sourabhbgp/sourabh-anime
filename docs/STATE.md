@@ -7,7 +7,7 @@
   the new lead is not reel-ready (Mummy and Papa not restyled to match, birthmark not learned by the LoRA).
 - Lead character work is on branch `character/main-character-development` (pushed, NOT merged). There: face and look
   locked, LoRA v2 trained on Modal; its STATE.md has the resume list (hand close-ups, train v3, HF backup of weights,
-  restyle Mummy/Papa). Its images and weights are local only.
+  restyle Mummy/Papa). LoRA v1 and v2 (weights + datasets) are backed up on HF `sourabhbgp1994/sourabh-anime-characters`.
 
 Updated 2026-10-15 (analytics session; branch analytics/setup merged into main). **Read "2026-10-15" below first.**
 
