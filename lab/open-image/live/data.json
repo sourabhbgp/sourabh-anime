@@ -1,0 +1,434 @@
+[
+ {
+  "id": "GPT-3-MASTER",
+  "group": "ANGLES",
+  "status": "locked",
+  "note": "LOCKED master face (2026-10-16). Every angle and expression is made from this."
+ },
+ {
+  "id": "A1-front",
+  "group": "ANGLES",
+  "status": "locked",
+  "note": "Front: matches the master, gold right eye on the left of the picture."
+ },
+ {
+  "id": "A2-threequarter-left",
+  "group": "ANGLES",
+  "status": "locked",
+  "note": "Three-quarter, nose to the left: correct, gold eye is the far one (his right), brown is near. Hair and skin consistent."
+ },
+ {
+  "id": "A4-look-up",
+  "group": "ANGLES",
+  "status": "locked",
+  "note": "Looking up: correct eyes, same face and hair."
+ },
+ {
+  "id": "B1-threequarter-right",
+  "group": "ANGLES",
+  "status": "locked",
+  "note": "Three-quarter, nose to the right: FIXED, the gold eye is now the nearer eye as it should be. Replaces the swapped one."
+ },
+ {
+  "id": "B2-profile-left",
+  "group": "ANGLES",
+  "status": "locked",
+  "note": "Profile, nose to the left: only the brown eye shows, correct. Hair and ear consistent."
+ },
+ {
+  "id": "B3-profile-right",
+  "group": "ANGLES",
+  "status": "locked",
+  "note": "Profile, nose to the right: only the gold eye shows, correct."
+ },
+ {
+  "id": "B4-back",
+  "group": "ANGLES",
+  "status": "locked",
+  "note": "Back of the head: short messy hair at the back, nape visible, matches the front."
+ },
+ {
+  "id": "C2-high-threequarter",
+  "group": "ANGLES",
+  "status": "locked",
+  "note": "High camera, three-quarter, nose to the right: gold eye nearer, correct. Nice dynamic angle."
+ },
+ {
+  "id": "C3-low-threequarter",
+  "group": "ANGLES",
+  "status": "locked",
+  "note": "Low camera, three-quarter, nose to the left: brown eye nearer, gold farther, correct. Chin and jaw hold up from below."
+ },
+ {
+  "id": "C4-head-tilt",
+  "group": "ANGLES",
+  "status": "locked",
+  "note": "Curious head tilt: cute, eyes correct, same hair."
+ },
+ {
+  "id": "H5-huge-grin",
+  "group": "HAPPY",
+  "status": "locked",
+  "note": "Shonen-hero style (your ask): huge ear-to-ear grin with both rows of teeth, eyes wide open and sparkling, gold eye clear. Pure carefree joy."
+ },
+ {
+  "id": "H6-mischief-grin",
+  "group": "HAPPY",
+  "status": "locked",
+  "note": "Huge toothy grin with teeth together and slightly squinted, mischievous eyes: the 'I have a plan' face. Gold eye visible."
+ },
+ {
+  "id": "H7-loud-laugh",
+  "group": "HAPPY",
+  "status": "locked",
+  "note": "Loud laugh, mouth wide open, eyes open: the most energetic. Gold eye visible."
+ },
+ {
+  "id": "H8-grin-eyes-closed",
+  "group": "HAPPY",
+  "status": "locked",
+  "note": "The classic version with eyes closed in happy arcs: the most iconic joy, but the gold eye is hidden, so use it for short beats only."
+ },
+ {
+  "id": "L3-smug-chuckle",
+  "group": "HAPPY",
+  "status": "locked",
+  "note": "Smug teasing chuckle, half-lidded eyes: cool and cheeky, gold eye still visible."
+ },
+ {
+  "id": "L4-belly-laugh",
+  "group": "HAPPY",
+  "status": "locked",
+  "note": "Belly laugh, mouth wide, eyes open: big joy without hiding the gold eye."
+ },
+ {
+  "id": "X5-serious-fury",
+  "group": "ANGRY",
+  "status": "locked",
+  "note": "SERIOUS anger (your reference): hard glare from a dark shadow, deep frown lines, clenched normal teeth, gold eye burning. No stickers, no fangs."
+ },
+ {
+  "id": "X6-cold-anger",
+  "group": "ANGRY",
+  "status": "locked",
+  "note": "Cold quiet anger: mouth a hard line, narrowed eyes under shadow. Intense, still him. No stickers."
+ },
+ {
+  "id": "A5-looking-down",
+  "group": "ANGLES",
+  "status": "locked",
+  "note": "True looking down: eyes lowered at something in his hands, gold eye still visible. Completes the angles."
+ },
+ {
+  "id": "S6-shock-clean",
+  "group": "SURPRISE",
+  "status": "locked",
+  "note": "Total shock, clean: jaw dropped, huge eyes, no lines or stickers. Eyes correct."
+ },
+ {
+  "id": "S7-wonder-clean",
+  "group": "SURPRISE",
+  "status": "locked",
+  "note": "Amazed wonder, clean: shining eyes, small O mouth, pink cheeks; brown eye stayed brown this time."
+ },
+ {
+  "id": "S8-scare-clean",
+  "group": "SURPRISE",
+  "status": "locked",
+  "note": "Startled scare, clean: hair on end, clenched teeth, hunched. No sweat drops."
+ },
+ {
+  "id": "S9-confused-clean",
+  "group": "SURPRISE",
+  "status": "locked",
+  "note": "Confused, clean: one brow up, crooked mouth, head tilt. No sweat drop."
+ },
+ {
+  "id": "L5-nervous-clean",
+  "group": "HAPPY",
+  "status": "locked",
+  "note": "Nervous laugh, clean: sheepish toothy smile, worried brows, eyes sliding away. No sweat drop."
+ },
+ {
+  "id": "X7-sulky-soft",
+  "group": "ANGRY",
+  "status": "locked",
+  "note": "SOFT anger, sulky: side-glance and a small pout, like a son annoyed with Mummy. Clean."
+ },
+ {
+  "id": "X8-irritated-soft",
+  "group": "ANGRY",
+  "status": "locked",
+  "note": "SOFT anger, irritated: small frown, flat mouth, unimpressed eyes. Clean."
+ },
+ {
+  "id": "X9-eyeroll-soft",
+  "group": "ANGRY",
+  "status": "locked",
+  "note": "SOFT anger, eye-roll: eyes up and aside, one brow raised, sideways smirk. Both irises visible. Clean."
+ },
+ {
+  "id": "D1-quiet-sad",
+  "group": "SAD",
+  "status": "locked",
+  "note": "Quiet sadness: dull lowered eyes, brows tilted up, small downturned mouth. No tears."
+ },
+ {
+  "id": "D2-heartbroken",
+  "group": "SAD",
+  "status": "locked",
+  "note": "Heartbroken: brows pushed up together, pressed trembling lip, hurt but dry eyes. The strongest sad."
+ },
+ {
+  "id": "D3-disappointed",
+  "group": "SAD",
+  "status": "locked",
+  "note": "Disappointed: looking away, half-lowered lids, resigned mouth."
+ },
+ {
+  "id": "D4-lonely",
+  "group": "SAD",
+  "status": "locked",
+  "note": "Lonely, withdrawn: head lowered, eyes down and far away, shoulders in."
+ },
+ {
+  "id": "M1-scared",
+  "group": "MORE",
+  "status": "locked",
+  "note": "Scared: wide eyes, pinched raised brows, tense open mouth. No sweat drops."
+ },
+ {
+  "id": "M2-embarrassed",
+  "group": "MORE",
+  "status": "locked",
+  "note": "Embarrassed: strong blush, flustered crooked smile, eyes sliding away. Very readable."
+ },
+ {
+  "id": "M3-thinking",
+  "group": "MORE",
+  "status": "locked",
+  "note": "Thinking: eyes up and aside, one brow raised, pursed mouth. Calm and curious."
+ },
+ {
+  "id": "M4-tired",
+  "group": "MORE",
+  "status": "locked",
+  "note": "Tired, bored: heavy half-closed lids, slack mouth, slight droop."
+ },
+ {
+  "id": "V1-ringer-tee",
+  "group": "LOOK",
+  "status": "locked",
+  "note": "Outfit: navy oversized ringer tee, mustard collar and cuffs, black shorts."
+ },
+ {
+  "id": "D1-navy-dim",
+  "group": "LOOK",
+  "status": "locked",
+  "note": "Navy chosen over charcoal (holds up in a dim evening room)."
+ },
+ {
+  "id": "G4-mark-glow",
+  "group": "LOOK",
+  "status": "locked",
+  "note": "Story payoff only (mark and eyes glow). NEVER in training images or daily reels."
+ },
+ {
+  "id": "G1-mark-hand",
+  "group": "LOOK",
+  "status": "locked",
+  "note": "Keyhole birthmark on the back of the right hand. Shape reference: brand/characters/lead/birthmark-ref.png."
+ },
+ {
+  "id": "T49-scratch-head",
+  "group": "TRAIN",
+  "status": "pass",
+  "note": "#49. Sheepish laugh, scratching head; mark on back of right hand, round top toward the fingers. Eyes closed in the laugh (fine)."
+ },
+ {
+  "id": "T40-profile-left",
+  "group": "TRAIN",
+  "status": "pass",
+  "note": "#40 (redo). Left profile: visible left eye now dark brown, near left hand correctly unmarked, chappal right."
+ },
+ {
+  "id": "T50-reach-shelf",
+  "group": "TRAIN",
+  "status": "pass",
+  "note": "#50. Side view reaching a kitchen shelf; near right hand raised with the mark, round top toward the fingers; visible eye gold (right side). Left hand on the counter clean."
+ },
+ {
+  "id": "T42-back-view",
+  "group": "TRAIN",
+  "status": "pass",
+  "note": "#42. Back view looking over his right shoulder (gold eye), right hand raised showing the back with the mark; thumb on the correct side. Chappal right."
+ },
+ {
+  "id": "T39-threequarter-right",
+  "group": "TRAIN",
+  "status": "pass",
+  "note": "#39 (redo). Three-quarter to the right, right hand up at the collar, mark on its back pointing toward the fingers; gold eye nearest. Chappal right."
+ },
+ {
+  "id": "T41-profile-right",
+  "group": "TRAIN",
+  "status": "pass",
+  "note": "#41 (redo). Right profile, gold eye visible, right hand raised with the mark upright toward the fingers. (Hand is turned a bit flat to camera, normal anime cheat.)"
+ },
+ {
+  "id": "T51-sofa-night",
+  "group": "TRAIN",
+  "status": "pass",
+  "note": "#51 (redo 2). Sofa at night, phone held up in the right hand, back of hand to us with the mark upright. Full body, chappal right, eyes right."
+ },
+ {
+  "id": "T57-stairs",
+  "group": "TRAIN",
+  "status": "pass",
+  "note": "#57. Sitting on the stairs, chin on right fist; mark on the back of that hand pointing toward the fingers. Eyes, chappal and feet right."
+ },
+ {
+  "id": "T55-crouch-pickup",
+  "group": "TRAIN",
+  "status": "pass",
+  "note": "#55 (final). Crouching with the phone held up, gold eye now on the correct side, mark on the back of the right hand pointing toward the fingers. Chappal and feet right."
+ },
+ {
+  "id": "T58-lower-body",
+  "group": "TRAIN",
+  "status": "pass",
+  "note": "#58. Lower body walking: legs, black shorts and hawai chappal clear, five toes each, white sole and navy straps exact."
+ },
+ {
+  "id": "T56-running-hallway",
+  "group": "TRAIN",
+  "status": "fail",
+  "note": "#56. Eyes swapped (gold on the right of the picture). Dropped to save the daily image budget."
+ },
+ {
+  "id": "T1-front-full",
+  "group": "TRAIN",
+  "status": "fail",
+  "note": "#37. Rejected in the fresh review: the hand shown is a palm or a mirrored hand (thumb on the wrong side for the back of a right hand), so the mark sits on the palm."
+ },
+ {
+  "id": "T38-threequarter-left",
+  "group": "TRAIN",
+  "status": "fail",
+  "note": "#38. Rejected in the fresh review: the hand shown is a palm or a mirrored hand (thumb on the wrong side for the back of a right hand), so the mark sits on the palm."
+ },
+ {
+  "id": "T43-walking-corridor",
+  "group": "TRAIN",
+  "status": "fail",
+  "note": "#43. Rejected in the fresh review: the hand shown is a palm or a mirrored hand (thumb on the wrong side for the back of a right hand), so the mark sits on the palm."
+ },
+ {
+  "id": "T46-wave-door",
+  "group": "TRAIN",
+  "status": "fail",
+  "note": "#46. Rejected in the fresh review: the hand shown is a palm or a mirrored hand (thumb on the wrong side for the back of a right hand), so the mark sits on the palm."
+ },
+ {
+  "id": "T47-pointing-kitchen",
+  "group": "TRAIN",
+  "status": "fail",
+  "note": "#47. Rejected in the fresh review: the hand shown is a palm or a mirrored hand (thumb on the wrong side for the back of a right hand), so the mark sits on the palm."
+ },
+ {
+  "id": "T59-low-angle",
+  "group": "TRAIN",
+  "status": "fail",
+  "note": "#59. Rejected in the fresh review: the hand shown is a palm or a mirrored hand (thumb on the wrong side for the back of a right hand), so the mark sits on the palm."
+ },
+ {
+  "id": "T2-phone-right",
+  "group": "TRAIN",
+  "status": "pass",
+  "note": "#44. Angle fixed: the keyhole now turns with the hand (round top toward the knuckles), redrawn locally with the same shape; checked at full size."
+ },
+ {
+  "id": "T45-phone-sideways",
+  "group": "TRAIN",
+  "status": "pass",
+  "note": "#45. Angle fixed: the keyhole now turns with the hand (round top toward the knuckles), redrawn locally with the same shape; checked at full size."
+ },
+ {
+  "id": "T48-thinking-desk",
+  "group": "TRAIN",
+  "status": "pass",
+  "note": "#48. Angle fixed: the keyhole now turns with the hand (round top toward the knuckles), redrawn locally with the same shape; checked at full size."
+ },
+ {
+  "id": "T52-chai-table",
+  "group": "TRAIN",
+  "status": "pass",
+  "note": "#52. Angle fixed: the keyhole now turns with the hand (round top toward the knuckles), redrawn locally with the same shape; checked at full size."
+ },
+ {
+  "id": "T53-bed-phone",
+  "group": "TRAIN",
+  "status": "pass",
+  "note": "#53. Angle fixed: the keyhole now turns with the hand (round top toward the knuckles), redrawn locally with the same shape; checked at full size."
+ },
+ {
+  "id": "T54-balcony",
+  "group": "TRAIN",
+  "status": "pass",
+  "note": "#54. Angle fixed: the keyhole now turns with the hand (round top toward the knuckles), redrawn locally with the same shape; checked at full size."
+ },
+ {
+  "id": "V2-s2500-full",
+  "group": "V2TEST",
+  "status": "partial",
+  "note": "Step 2500, full body from text only. Big win vs v1: full body, outfit, chappal, eyes and face all right, hands clean. Birthmark NOT learned: a small red squiggle near the wrist instead of the keyhole."
+ },
+ {
+  "id": "V2-s2500-hands",
+  "group": "V2TEST",
+  "status": "partial",
+  "note": "Step 2500, chai hand. Face, eyes, outfit and hand all good. Keyhole half-learned: small and on the wrist, not the back of the hand."
+ },
+ {
+  "id": "V2-s2500-scene",
+  "group": "V2TEST",
+  "status": "pass",
+  "note": "Step 2500, kitchen scene (no mark asked in this prompt). Face, eyes, outfit, hands all right; reads 19; strong."
+ },
+ {
+  "id": "V2-s1500-full",
+  "group": "V2TEST",
+  "status": "partial",
+  "note": "Step 1500, full body. Body, outfit, chappal right. Mark even weaker: a thin black squiggle on the back of the hand. Final step (2500) is better."
+ },
+ {
+  "id": "V2-s2000-full",
+  "group": "V2TEST",
+  "status": "partial",
+  "note": "Step 2000, full body. Same as 2500: body, outfit, chappal right; tee still long and baggy; mark a red squiggle. No reason to prefer 2000 over 2500."
+ },
+ {
+  "id": "V2-s2000-hands",
+  "group": "V2TEST",
+  "status": "fail",
+  "note": "Step 2000, chai. Face and eyes fine, tee baggy, and the mark landed on the LEFT wrist as a squiggle. Worse than 2500."
+ },
+ {
+  "id": "V2-s2000-scene",
+  "group": "V2TEST",
+  "status": "pass",
+  "note": "Step 2000, kitchen. Face, eyes, hands right; tee a bit long but close to the locked fit."
+ },
+ {
+  "id": "V2-s1500-hands",
+  "group": "V2TEST",
+  "status": "partial",
+  "note": "Step 1500, chai. Face fine, tee too baggy, no mark."
+ },
+ {
+  "id": "V2-s1500-scene",
+  "group": "V2TEST",
+  "status": "partial",
+  "note": "Step 1500, kitchen. Fine but weaker than 2500."
+ }
+]

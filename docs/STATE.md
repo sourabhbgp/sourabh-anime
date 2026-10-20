@@ -2,6 +2,9 @@
 
 ## 2026-10-19: lead LoRA v2 trained (branch `character/main-character-development`)
 
+**PAUSED 2026-10-20 (Sourabh): back to reels.** Resume here with the "Next session" list below; images, training data
+and logs are local only (gitignored); v2 weights are local only in `brand/characters/lead/lora/v2/` (HF backup not done yet).
+
 - Look LOCKED (Sourabh, 2026-10-18): navy ringer tee with mustard collar and cuffs, black shorts, hawai chappal
   (white sole, navy straps), keyhole BIRTHMARK on the back of the RIGHT hand (turns with the hand, round top toward the
   fingers; never glows in daily reels; payoff later = mark + both eyes glow). Details: `brand/characters/lead/README.md`.

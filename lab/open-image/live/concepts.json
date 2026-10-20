@@ -1,0 +1,74 @@
+{
+ "V2TEST": {
+  "name": "Step 6: LoRA v2 test (made on the Mac from text only, live)",
+  "pitch": "His trained v2 add-on, no reference image: just the word leadboy plus the outfit. Comparing checkpoints at steps 1500, 2000 and 2500 with the same 3 shots (full body with phone, chai hand, kitchen scene).",
+  "mark": "Face and eyes right, outfit and chappal right, hands clean, keyhole on the back of the right hand.",
+  "hair": "",
+  "story": "",
+  "rank": "v2"
+ },
+ "LOOK": {
+  "name": "His locked look (2026-10-18)",
+  "pitch": "Face (master, above), outfit, colour and the mystery birthmark, all chosen by you. Footwear: hawai chappal, white sole, navy straps.",
+  "mark": "Everything below must match this.",
+  "hair": "",
+  "story": "",
+  "rank": "locked"
+ },
+ "TRAIN": {
+  "name": "Step 5: LoRA v2 training images (live)",
+  "pitch": "Locked look on every image: navy ringer tee, black shorts, hawai chappal (white sole, navy straps), keyhole birthmark on the back of the right hand (never glowing), gold right eye, brown left eye. Made one by one in ChatGPT at full size; each checked at full size before it goes in.",
+  "mark": "Five fingers per hand, mark on the right hand only and same shape as the reference, eyes on the right sides, reads 19, outfit exact.",
+  "hair": "",
+  "story": "",
+  "rank": "v2 set"
+ },
+ "ANGLES": {
+  "name": "Step 1: all angles of the locked face (LoRA v1 training set)",
+  "pitch": "Only the locked master face for now. Angle images from ChatGPT will be added here as you pick them; expressions come after, one at a time.",
+  "mark": "Right eye honey gold #EAA81A (left of the picture), left eye dark brown #663928, skin #D69467.",
+  "hair": "",
+  "story": "",
+  "rank": "locked"
+ },
+ "HAPPY": {
+  "name": "Step 2: expressions, one at a time: HAPPY (LoRA v1 training set)",
+  "pitch": "Four kinds of happy, same face, front view. Pick the ones you like; each approved one is then made again alone at full size for training.",
+  "mark": "Gold eye must stay visible, even when he laughs.",
+  "hair": "",
+  "story": "",
+  "rank": "step 2"
+ },
+ "SURPRISE": {
+  "name": "Expression: SURPRISED (exaggerated) (LoRA v1 training set)",
+  "pitch": "Comedy-anime surprise with big shapes and comic effects (shock lines, sweat drops).",
+  "mark": "Gold eye visible, correct side.",
+  "hair": "",
+  "story": "",
+  "rank": "step 2"
+ },
+ "ANGRY": {
+  "name": "Expression: ANGRY (exaggerated, still likeable) (LoRA v1 training set)",
+  "pitch": "Comedy-anime anger with anger veins, steam puffs and fangs, never a villain.",
+  "mark": "Gold eye visible, correct side.",
+  "hair": "",
+  "story": "",
+  "rank": "step 2"
+ },
+ "SAD": {
+  "name": "Expression: SAD (no tears, face only) (LoRA v1 training set)",
+  "pitch": "Deep sadness carried by eyes, brows and mouth; no tears, no effects.",
+  "mark": "Gold eye visible, correct side.",
+  "hair": "",
+  "story": "",
+  "rank": "step 2"
+ },
+ "MORE": {
+  "name": "Expressions: scared, embarrassed, thinking, tired (LoRA v1 training set)",
+  "pitch": "The remaining everyday emotions, face only, no stickers.",
+  "mark": "Gold eye visible, correct side.",
+  "hair": "",
+  "story": "",
+  "rank": "step 2"
+ }
+}

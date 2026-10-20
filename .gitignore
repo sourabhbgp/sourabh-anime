@@ -111,3 +111,19 @@ lab/open-image/live/concepts-full-*.json
 lab/open-image/train/lead/data-v2-orig/
 lab/open-image/train/lead/data-v2-rejected/
 lab/open-image/train/lead/v2-test/*.png
+
+# lead character work (paused 2026-10-20): images, training caches and logs stay local
+brand/characters/lead/angles/
+brand/characters/lead/expressions/
+brand/characters/lead/full/
+brand/characters/lead/birthmark-ref-combined.png
+lab/open-image/live/*.jpg
+lab/open-image/train/lead/data/
+lab/open-image/train/lead/kaggle-ds/
+lab/open-image/train/lead/run-test/
+lab/open-image/train/lead/train-test.json
+**/.mflux_cache/
+*.log
+lab/blender-anime/layers/
+lab/blender-anime/out/
+lab/blender-anime/src/
