@@ -24,7 +24,8 @@ everything else (config, script, captions, checksums) is in git, so any version 
 - Record the parent: v2 starts from the v1 dataset plus what was added, so v1 can always be rebuilt.
 - Backup: private Hugging Face model repo `sourabhbgp1994/sourabh-anime-characters` (created 2026-10-18), one folder
   per character and version (`lead/v1/`, later `mummy/v1/` ...). v1 uploaded 2026-10-18: both weights, config,
-  script, captions and the 36 training PNGs (`lead/v1/dataset/`), all checksums verified. Upload through the website
+  script, captions and the 36 training PNGs (`lead/v1/dataset/`), all checksums verified. v2 uploaded 2026-10-20 (`lead/v2/`: both weights, configs, `modal_train.py`, captions and the 52
+  training PNGs in `lead/v2/dataset/`), every file hash-checked against local. Upload through the website
   (chrome-devtools `upload_file`, no size limit); the local HF token is read-only, used only to verify.
 - Training: Modal (free $30/month, setup in `~/Desktop/personal-brand/experiments/voice-clone/`), not Kaggle (from v2 on).
 

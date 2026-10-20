@@ -3,7 +3,7 @@
 ## 2026-10-19: lead LoRA v2 trained (branch `character/main-character-development`)
 
 **PAUSED 2026-10-20 (Sourabh): back to reels.** Resume here with the "Next session" list below; images, training data
-and logs are local only (gitignored); v2 weights are local only in `brand/characters/lead/lora/v2/` (HF backup not done yet).
+and logs are local only (gitignored); v2 weights + dataset backed up to HF `lead/v2/` (2026-10-20, verified).
 
 - Look LOCKED (Sourabh, 2026-10-18): navy ringer tee with mustard collar and cuffs, black shorts, hawai chappal
   (white sole, navy straps), keyhole BIRTHMARK on the back of the RIGHT hand (turns with the hand, round top toward the
@@ -15,7 +15,7 @@ and logs are local only (gitignored); v2 weights are local only in `brand/charac
 
 **Next session (in order):** 1) ChatGPT (cap resets daily): 10-12 CLOSE-UP shots of his right hand with the keyhole large
 (phone, chai, chin, collar; corrected `birthmark-ref.png`; check thumb side + angle; tee FIT line from lead README + image 39 as fit ref), fresh review; 2) train v3 = v2 set +
-close-ups on Modal (~$2); 3) back up v2/v3 to HF `lead/v2`, `lead/v3`; 4) restyle Mummy and Papa; 5) next reel with him.
+close-ups on Modal (~$2); 3) back up v3 to HF `lead/v3` (v2 done); 4) restyle Mummy and Papa; 5) next reel with him.
 
 ## 2026-10-16: lead character + his first LoRA (branch `character/main-character-development`)
 
