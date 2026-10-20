@@ -92,6 +92,11 @@ A10. **Rejected or parked idea lists and reasons.**
   part 1). Sourabh's merge D: B's opening, NO cooking (she is awake; noise would wake her), handmade card from her
   saving drawer, song as the laugh. Then story v7 (2026-10-07) replaced B's opening too.
 - Lesson: an AI use already shown (cooking/fridge) reads as repetition to returning viewers (critic-1, 2026-10-05).
+- Reel six list (2026-10-20, Diwali/Karwa Chauth calendar; critic scores): A "Kaam aayega" Diwali safai, tin box photo
+  of young Mummy with Nani restored by ChatGPT (7.5, PICKED by Sourabh); B Papa's first Karwa Chauth fast, moonrise
+  lookup (6.5: most overdone setup, weak AI, 8-day deadline); D phone overnight charge (5.9: reel two's engine);
+  E society rangoli (5.8: AI loses to tradition); F Diwali bijli bill (5.5: post-Diwali only, rule-maker pattern,
+  AI usage estimate not real); C Dhanteras shopping (5.0: no turn). He gave no memory this time; picked A as pitched.
 
 A11. **Brand frame for ideas.** Brand = cartoon avatar of Sourabh, role may change (2026-09-28); audience mostly
 women ~24 to 40 (2026-10-02); Hindi, non-technical, his own community (2026-09-28). The son character carries his
