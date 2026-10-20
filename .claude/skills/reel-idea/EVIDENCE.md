@@ -97,6 +97,11 @@ A10. **Rejected or parked idea lists and reasons.**
   lookup (6.5: most overdone setup, weak AI, 8-day deadline); D phone overnight charge (5.9: reel two's engine);
   E society rangoli (5.8: AI loses to tradition); F Diwali bijli bill (5.5: post-Diwali only, rule-maker pattern,
   AI usage estimate not real); C Dhanteras shopping (5.0: no turn). He gave no memory this time; picked A as pitched.
+- Reel six reshape (2026-10-20): he approved v2 of "Kaam aayega" as "better" but asked for "something more emotional, I want
+  to go viral" (only part 1 went viral). My read: v2 had no wound, only nostalgia. He floated a poor boy selling diyas on the
+  road; I pushed back (most saturated Diwali genre, fails "exactly my house", tech-saviour AI risk) and offered "Mol-bhav"
+  (our Mummy haggles with a proud diya boy). He picked "Mummy bhi kisi ki beti hai": safai + Nani (Mummy has not had a
+  Diwali with her own mother since her wedding; Nani arrives at the door on Diwali morning).
 
 A11. **Brand frame for ideas.** Brand = cartoon avatar of Sourabh, role may change (2026-09-28); audience mostly
 women ~24 to 40 (2026-10-02); Hindi, non-technical, his own community (2026-09-28). The son character carries his
