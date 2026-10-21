@@ -50,5 +50,10 @@
     "voice_id": "nUX4UWK0Tf1qh5zvFZWR",
     "name": "Mini - Lively Cute Little female",
     "why": "a little boy about 7 (reel five, 2026-10-12, v6.3). Sourabh: the first pick (Amit) did not sound like a 7 to 8 year old; measured, Amit's formants sat BELOW an adult woman's on the same line (an adult cartoon voice). Mini is a Hindi library voice described as the authentic voice of a little girl; at 7 boys and girls sound nearly the same. On the same whining line ('Mummyyy, ye bada hai!') her formants are about 15% above an adult woman's (F2 ~2710 vs 2338 Hz, F3 ~3470 vs 3040: a small vocal tract), her speaking pitch in the library sample is ~257 Hz (child range; whining lifts it to ~400), Whisper heard the words. Also tested: Mithi, Kavya (kid narrator), Chutki (child-like formants, higher and squeakier), Amit and Sonu (adult). ElevenLabs Voice Design refused a child voice prompt (403, safety guidelines). Fallback recipe if ever needed: an adult female line shifted with rubberband (+3 st pitch and formants, then -1.5 st pitch with formants kept). Not yet judged by ear."
+  },
+  "NANI": {
+    "voice_id": "GvBNHgJBGAiEfLHKZUEN",
+    "name": "Nani v2 - Sourabh brand (designed)",
+    "why": "Mummy's mother, about 78, village grandmother (reel six, 2026-10-21). Our own Voice Design voice (eleven_ttv_v3, guidance 5), round 2 preview a1, picked by Sourabh by ear. Round 1 pick (BsFwm5YeNDZojEPeFqGa, still in My Voices) was rejected: too much echo, 'coming from a closed space'; round 2 descriptions asked for a dry close-mic studio voice. Recipe in brand/voice/README.md; candidates in projects/everyday-ai-diwali-safai-hi/media/voice/nani-cast2/."
   }
 }

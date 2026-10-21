@@ -35,3 +35,15 @@ hoon. Aah, ab thodi thandak aayi, sukoon mila. Achha, chalo, chai bana do." A re
 different voice each time: pick by ear against the reel-two take.
 
 How to make a take, fix a line, pace and check it: the `reel` skill, step 4.
+
+## Nani's voice recipe (reel six, 2026-10-21)
+
+Voice Design, `POST /v1/text-to-voice/design`, model `eleven_ttv_v3`, guidance_scale 5, preview text = her real lines,
+round 2 preview a1 saved as "Nani v2 - Sourabh brand" (id in `cast.json`). Description:
+
+> A 78 year old grandmother from a village in Uttar Pradesh, India, speaking Hindi. Warm, soft, slow and loving, an
+> aged voice with a gentle natural tremor and a little breath, slightly lower pitch. Recorded close to the microphone in
+> a professional studio: completely dry, no reverb, no echo, no room sound, no background noise.
+
+Lesson: the round 1 description had no "dry, close mic" words and Sourabh heard echo ("coming from a closed space"):
+the room is baked into a designed voice, so ask for a dry studio voice in every design description.
