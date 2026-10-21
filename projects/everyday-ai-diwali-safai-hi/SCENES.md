@@ -1,189 +1,216 @@
-# Reel six, "Mummy bhi kisi ki beti hai": director's read v3 (merged, 2026-10-20)
+# Reel six, "Nani ke diye": director's read v4 (merged, 2026-10-21)
 
-Base: writer C (THE MIRROR, `concepts/v3-writer-c.md`), picked by the director and Codex. Merged in: A's "shaadi se
-pehle" stakes and the "Mithai... lene" lie, B's "har saal yahi poochti ho" and the door tattle laugh, Papa's spoken
-plan ("why now, who runs the house"), a shorter spoken AI ask (panel: the full prompt read aloud felt like a tutorial),
-a closing question mothers can answer too. Reviews: `reviews/v3-*-r1.md` (director A 7.3 B 7.2 C 7.5; panel 7 to 9).
-The approved-as-better v2 is kept at `concepts/v2-scenes-approved-better.md`.
+Story: Sourabh's (`STORY-v4.md`, locked 2026-10-21). Base: writer B, THE NOTES (`concepts/v4-writer-b.md`), picked by
+the director (B 7.8, A 7.6, C 7.0), Codex (B 7.3, C 6.7, A 6.1) and the panel (B 8.2, A 7.3, C 7.3). Reviews:
+`reviews/v4-*-r1.md`. Merged in: A's empty courtyard and thumb match cut, C's boxes passed down hand to hand and the
+tiny diya in his grown palm, A and C's last note (replaces B's "Tumhe fursat nahi milti", which added guilt), a plain
+spoken line that Nani is gone (all three reviews: the death was not clear by the loft), 14 parcels 2012 to 2025 (the
+locked count), the boards note cut, the 2022 shelving shared by all three hands, no pressure cooker. The old "Nani at the
+door" read is in git (commit 0a83182).
 
-**Engine: the mirror.** One image carries the reel: the old photo (young Mummy, about nineteen, laughing out loud,
-her head tipped onto Nani's shoulder, Nani's hand resting on top of her head) and the new photo Beta takes on Diwali
-morning in the same pose. Every rhyme below is planted before the photo and paid off at the door.
-**Hook device: "the avalanche"** (kept): one dabba pulled from the loft brings the whole wall of dabbas down on Beta.
-**Name:** "Sourabh" once, Mummy's panicked shout in the hook. After that she says "beta".
-**Cast:** MUMMY, BETA (19; "aap" to Mummy, she says "tum"), NANI (new voice, two short lines, both at the door),
-PAPA (one line in S7, silent at the door), NARRATOR (close only). Young Mummy and Nani's younger self only inside the photo.
-**"Kaam aayega":** said once, by Nani, as the kicker. Nobody says it before. Beta's rule uses "bekaar", not "kaam".
+**Engine: the notes are the clock.** After the hook we stay in this Diwali and only leave it through a note: each note,
+in Nani's own voice, carries us to the Diwali it came with, who shelved that parcel in the rush, and what her hands were
+doing while she made it.
+**Hook device: "the other end of the call"** (Sourabh's pick): Nani's face, wet clay slap, Mummy voice only, click,
+Nani's thumb into the clay.
+**Sad reel** (Sourabh 2026-10-21): sad ending wanted; the blame is the whole family's, busy, never hateful. No tears on
+faces (eyes shining, lips pressed). No stickers, pops or comic sounds after the hook.
 
-## The rhyme map (for the director and the art agents)
+**The thumb (the rhyme that carries the reel):**
 
-| Rhyme | Planted | In the old photo | Paid off at the door |
+| Beat | Thumb |
+|---|---|
+| S1 hook | After the click, Nani presses her thumb into the next diya |
+| S2 door | Mummy's thumb hovers over "Amma, 0:08" and does not press |
+| S2 courtyard | One half-shaped diya on her plank, dried as she left it: no thumbprint |
+| S3 loft | Insert: a rolled diya, a thumbprint in its lip (planted, nobody comments) |
+| S5 years | Every year her thumb presses a print; the hands slower, the plank shorter |
+| S6 night | Mummy fits her thumb into her mother's print; match cut to Nani's thumb in wet clay |
+
+**Second rhyme, the bucket:** last year Mummy soaked MARKET diyas in a bucket during the call; this year the same bucket
+is full of Nani's diyas. No line.
+
+**Timeline (one table, checked):** Beta is 19 now (2026). Parcels every Diwali 2012 to 2025 = 14.
+
+| Year | Beta | Who shelves it | Loft after |
 |---|---|---|---|
-| A hand on top of a head | S1: Mummy's hand on Beta's head, checking him after the avalanche | Nani's hand on young Mummy's head | Nani's hand on Mummy's head, the same hand, the same place |
-| The laugh | Mummy smiles all reel but never laughs out loud (no laugh tag on her before S8) | Young Mummy laughing: head back, eyes squeezed shut, mouth wide | Her first real laugh in the reel is that laugh; Beta photographs it |
-| The crease between their faces | S5: the crease runs exactly between the two faces | | S8: no gap at all, her cheek on Nani's shoulder |
-| The stool | S1: Beta on the steel stool, dabbas fall on him | | S8: Beta on the same stool (fixing the jhaalar), the high angle the old photo was taken from |
-| The dupatta wipe | S2: she wipes the remote on her dupatta | | S8: she wipes her floury hands on it before she opens the door |
-| The ice-cream dabba | S1: the avalanche is a wall of old ice-cream dabbas | | S9: Nani's laddoos come in the same kind of old ice-cream dabba |
-| "Agli baar" | S4: on the call, "agli baar pakka" | | S8: next time came to the door |
+| 2012 | 5 | Mummy (on the stool, toran) | 1 |
+| 2019 | 12 (not shown) | Papa (on the stool, jhaalar) | 8 |
+| 2022 | 15 (hands only) | all three hands pile bags on it, then up | 11 |
+| 2025 | 18 (today's look, party kurta) | Beta (keys, on his way out), during the hook call | 14 |
 
-**Art note (load-bearing):** draw the CLEAN restored photo first (young Mummy from her sheet, a new Nani design, the
-pose above), then age it by script (crease between the faces, fade to pale orange, one torn corner). Draw the S8 freeze
-frame from the same composition. The S9 side by side only works if the two match line for line. Two-pose swaps only
-(no warps): the hand rising onto the head, the head tipping back.
+**Name:** "Sourabh" once, in Nani's first note (a grandmother writes the grandson's name). Mummy says "beta".
+**Cast:** MUMMY, PAPA, BETA (19; "aap" to his parents), NANI (new voice: about 78, warm, unhurried village Hindi, a
+little breath in it; the hook call and every note), NARRATOR (close only). The courier is an arm, a box and a nod.
+**Words kept to one use:** "baad mein" (hook only), "agli" (2012 only), "is baar" (note 1 only), "jala lena" (last
+note only), "Nani ka parcel" (2012 only). No "rakh do".
 
-**Place (S1 to S5):** the passage by the front door, a week before Diwali. Loft (taand) over the kitchen door, steel
-stool under it, almirah open, TV unit with a drawer, new flat TV on the wall. Kabadi pile by the door: tied newspapers,
-an old cooler body, a broken chair, a big kabadi sack. Diwali props in view: new jhaalar in its packet, rangoli colours,
-broom, bucket. Mummy: dupatta tied at the waist. Beta: cloth tied over his hair. Beta picture LEFT, Mummy RIGHT, pile
-far left.
+**Places:**
+- **Nani's courtyard (village):** packed earth, a neem tree, a low wooden plank of drying diyas, a tin basin of wet
+  clay under a cloth, a folded jute sack she sits on, a keypad phone, morning light. Present day: the same courtyard,
+  empty (a background variant, no character).
+- **The flat:** the passage by the front door, the loft (taand) over the kitchen door, the steel stool, a shoe rack,
+  the balcony door open at the end. A brown monsoon stain on the loft ceiling (why the notes are spoiled). In the years
+  only the props and people change: one background.
 
-**Sound:** open window, real Diwali week (a neighbour's painter scraping, a far horn, one kabadiwala call in one gap).
-No music in the hook. Light bouncy track from the end of S1, ducked under lines, still light under the call. Hard stop
-at the clang. S5 room sound only. S6 and S7 quiet room sound, evening. S8 Diwali morning: temple bell far off, a few
-early crackers, a pressure cooker; no music until the camera click. Warm track from the click to the end.
+**Sound plan:** no music in the hook (clay slap, birds, a far tractor, the call click). Present day: open window, Diwali
+week (a neighbour's drill, a far cracker, a kabadiwala call), no music until the first note. From the first note: one
+slow piano and tanpura bed, continuous, never looped, ducked under Nani. Each year brings its own room sound under the
+bed (2012 a far TV jingle, 2019 crackers, 2022 market bustle, 2025 a party car horn). Night: the bed rises in the gaps,
+real crackers far off, the hiss of each wick. Year labels in small plain digits ("2012").
 
 ---
 
-## S1. Hook: the avalanche (0:00 to 0:06)
+## S1. Hook: the other end of the call (0:00 to 0:05), Diwali 2025
 
-# SEE: frame 0: Beta on the stool, face up into the loft, tugging one old ice-cream dabba. It comes free and the whole wall of ice-cream dabbas behind it pours down on him: CLATTER of plastic, lids bouncing on tile. Silence after.
-[MUMMY, panicked, fast] Sourabh! Lagi toh nahi? (Sourabh! Are you hurt?)
-# SEE: she is at the stool in one step and puts her hand flat on top of his head, pressing gently, checking (RHYME 1: hold this pose 0.5 s, it is the photo's hand). He is fine. She picks up one lid, turns it over, breathes out.
-[MUMMY, relieved, normal] [sighs] Uff... dhakkan bhi theek hai. (Phew... the lid's fine too.)
-[BETA, deadpan, normal] Haan. Main bhi theek hoon. (Yes. I'm fine too.)
-# HOLD 0.8
-# SEE: sticker "Dhakkan bhi safe". Music starts on his look. Title sticker top: "Diwali: 7 din baaki".
+# SEE: frame 0: Nani's face, half frame, her courtyard behind her, the plank of drying diyas, clay on her fingers, the keypad phone pinned with her shoulder while her hands keep shaping a diya. SOUND at 0.0: a wet clay slap on the plank.
+[NANI, hopeful, normal] Bitiya, diye mil gaye...? (Dear, did the diyas reach you...?)
+# SEE: Mummy is voice only, phone-filtered, a bucket slosh behind her.
+[MUMMY, distracted, fast] Amma, abhi diye bhigo rahi hoon, baad mein karti hoon. (Amma, I'm soaking diyas right now, I'll call later.)
+# SEE: CLICK. Nani's smile drops for one beat; she looks at the phone in her hand (the one flicker of hurt). Then she sets it on the sack, picks up the next diya and presses her thumb into its lip. Hold on the thumb in the clay. Small plain "2025" in a corner, fades.
+# HOLD 1.4
 
-*She checks him first; the lid is the extra relief. The joke is on the situation; she stays loving.*
+*The everyday "later" every child says. We see the face that pays for it; Mummy stays likeable because we never see hers.*
 
-## S2. His rule, rung one: the remote (0:06 to 0:15)
+## S2. This Diwali: the doorbell (0:05 to 0:20), 2026
 
-# SEE: Beta drops the old remote, dead pens and wires from the TV drawer into the kabadi sack by the door.
-[BETA, confident, normal] Is baar jo bekaar hai, sab kabadi mein. (This time everything useless goes to the kabadi.)
-# SEE: Mummy fishes the remote straight back out of the sack. He points at the new flat TV on the wall: clearly not its match.
-[BETA, teasing, normal] Mummy, wo TV toh kab ka bik gaya! (Mummy, that TV got sold ages ago!)
-[MUMMY, tender, normal] TV gaya hai, beta. Remote ne kya bigaada? (The TV is gone, beta. What did the remote ever do?)
-# SEE: she wipes it on her dupatta (RHYME 5), lays it back in the drawer, almost tucks it in, slides it shut. A small satisfied smile, closed mouth.
-# HOLD 0.8
-# SEE: sticker "Remote: bach gaya". Beta looks at the camera, flat.
-
-## S3. Rung two: the mithai boxes (0:15 to 0:23)
-
-# SEE: Beta comes from the almirah with a tall stack of last Diwali's mithai boxes (our own design, no brand) and shakes the top one: nothing rattles.
-[BETA, exasperated, fast] Pichhli Diwali ke dabbe? Ye toh khaali hain! (Last Diwali's boxes? These are empty!)
-[MUMMY, confident, normal] Abhi khaali hain. (Empty for now.)
-# HOLD 1.0
-# SEE: she takes the stack back to the almirah. As she passes the door she quietly drags the kabadi sack along behind her (in shot, silent). Pan left: the pile is down to the newspapers and the broken chair. Sticker on the pile: "Kabadi: 2 cheezein".
-
-*Biggest laugh of the ladder. The boxes come back full on Diwali, silently, in the background of S8.*
-
-## S4. The call (0:23 to 0:33): the wound, planted light
-
-# SEE: her phone rings in her blouse sleeve; she takes it on her shoulder, still dusting, smiling, quick. Beta back up on the stool, arm deep in the loft.
-[MUMMY, cheerful, fast] Haan Amma... nahi, is baar bhi nahi ho payega. Yahan sab kaun dekhega? [laughs softly] Har saal yahi poochti ho... haan haan, agli baar pakka. (Yes Amma... no, it won't work out this time either. Who'll handle everything here? [laughs softly] You ask the same thing every year... yes yes, next time for sure.)
-# SEE: she cuts it. For half a second the phone stays in her hand and the smile stays on her face with nothing behind it; then she pockets the phone and goes back to the jhaalar packet. Light music still on, ducked.
-# SEE: from above, Beta's hand has stopped in the loft. He looks down at her for one beat, half noticing, then pulls out the last thing at the very back.
-# HOLD 0.6
-
-*"Is baar bhi" and "har saal" carry twenty years without a number. She never complains; the viewer files it and moves on.*
-
-## S5. The tin, the photo (0:33 to 0:52): the turn, slow quiet mode
-
-# SEE: a faded, rusty round biscuit tin (no brand). He shakes it: a dull rattle. He shrugs and tosses it onto the pile: CLANG, the loudest sound in the reel. MUSIC CUTS on the clang.
-# SEE: Mummy turns, sees the tin, freezes. She is past him in two steps, on her knees, the tin in her lap.
-[MUMMY, surprised, soft] Arre... ye toh Amma ka dabba hai. (Oh... this is Amma's tin.)
-# SEE: she prises the lid: old buttons, a ribbon, and under them a folded square of paper. Even the painter outside stops. Room sound only.
-# SEE: insert, held: the faded photo (see the art note): a girl about nineteen with a long braid, laughing out loud, head tipped back onto the shoulder of a woman in a printed saree whose hand rests on top of her head; a village Diwali mela behind them, a giant wheel, paper lanterns. The crease runs exactly between their two faces.
-# HOLD 2.0
-# SEE: Beta crouches beside her. Half frame, room behind. He looks from the laughing girl to Mummy's face (a small smile, closed mouth) and back.
-[BETA, tender, slow] Ye aap ho? Aise hans rahi ho? (That's you? Laughing like that?)
-# SEE: she looks at the photo a long beat before she answers. Eyes shining, lips pressed, the smallest smile.
-[MUMMY, emotional, slow] Shaadi se pehle ki Diwali thi... [pause] Amma ke saath thi na. (It was the Diwali before my wedding... [pause] I was with Amma, wasn't I.)
-# HOLD 1.5
-# SEE: her thumb runs along the crease between the two faces. It does not go. She folds the photo back into the tin, closes it, and puts the tin on the top shelf of the almirah, not the pile. She goes back to the jhaalar, her back to us.
+# SEE: hard cut, loud: the flat, Diwali safai. Mummy on the floor polishing the brass diya stand on spread newspaper; Papa at the balcony door with the jhaalar packet; Beta on the steel stool under the loft, cloth over his hair. SOUND: DOORBELL, the two-note chime.
+# SEE: Mummy drops the rag and is up at once, fast steps, fixing her dupatta, half a smile (old habit). She opens: a courier's arm holds out a box, his other hand points at the neighbour's door. The label is not hers. The door closes.
+# SEE: she stands with someone else's box. Papa has stopped; Beta has stopped on the stool.
+[MUMMY, plain, slow] [laughs softly] Aadat hai... Amma ab kahan bhejengi. (Habit... where would Amma send one from now.)
+# SEE: she takes her phone from her waist, opens the call log: our own screen, "Amma", the last call, "0:08", no date. Her thumb hovers. Bangles still. She does not press. She locks the phone.
 # HOLD 1.2
-# SEE: Beta alone, looking up at the tin on the shelf.
-
-*She knows the TIN (it was her mother's), not what is inside: the photo is a surprise for both. Her five words are
-the whole wound: she laughed like that because she was with her mother. No stickers, pops or music.*
-
-## S6. The AI moment (0:52 to 1:03)
-
-# SEE: the same evening; Mummy's voice off screen at the front door with the sabziwala (she talks normally, room busy). Beta takes the tin down and lays the photo flat on the window ledge in the last daylight.
-[BETA, determined, normal] Ek hi photo hai, aur wo bhi phat rahi hai. (There's only one photo, and even that is tearing.)
-# SEE: phone flat above the photo, shutter click (RHYME: his first photo of them); the photo of the photo in our own chat design ("ChatGPT" as plain text, no logo).
-[BETA, plain, normal] ChatGPT, isko theek kar do. Bas chehre mat badalna. (ChatGPT, fix this. Just don't change the faces.)
-# SEE: while he says it, the full ask types itself on our screen under the photo: "Is purani photo ka crease hata do, rang wapas laao. Chehre bilkul mat badalna." (the how, readable 2 s).
-# LEAD 1.5
-# SEE: the restored image wipes in left to right: crease gone, corner filled, real colour back. Tip sticker held about 2.5 s under the phone: "Photo kheencho + bolo: chehre mat badalna". Beta pinches in on the two faces, then on Nani's hand on the girl's head. Without thinking he touches the top of his own head, where Mummy's hand was this morning (RHYME 1). No line.
-# HOLD 1.0
-# SEE: he puts the original back in the tin, the tin back on the shelf.
-
-*Real run needed before audio (`media/runs/`): photograph a faded, creased print, this exact ask, check what comes back
-and that the faces really stay the same. The screen shows what really came back.*
-
-## S7. The plan, one beat (1:03 to 1:08)
-
-# SEE: night, the drawing room. Papa on the sofa with the newspaper. Beta sits beside him and turns his phone round: the restored photo, the laughing girl, Nani's hand on her head. Through the kitchen door behind them, Mummy rolls out puris, alone, a small closed-mouth smile at nothing.
-[BETA, soft, normal] Papa... ek photo aur kheenchni hai. (Papa... there's one more photo to take.)
-# SEE: Papa looks at the photo a long beat, then past Beta at Mummy in the kitchen. He folds the newspaper, reaches up and takes the car keys off the hook by the door. 
-[PAPA, warm, normal] Diwali ki subah main khud lene jaunga. Ghar hum dono sambhaal lenge. (On Diwali morning I'll go fetch her myself. The two of us will run the house.)
-# SEE: Beta nods. Nobody says anything else.
-# HOLD 1.0
-
-*Papa's line answers both gaps: why now (he fetches her himself, early on the day) and who runs the house ("hum dono").
-It also answers her own "Yahan sab kaun dekhega?" without anyone pointing at it.*
-
-## S8. Diwali morning: the door (1:08 to 1:27), the peak
-
-# SEE: the same passage, clean and bright: rangoli outside the door, diyas in a row on the balcony ledge far left (unlit, morning), on the almirah last year's mithai boxes now full of mithai. Beta on the same steel stool, fixing the jhaalar over the door frame (RHYME 4). Mummy in a new festive saree with the dupatta tucked at her waist again, hands white with atta. Papa "went for flowers" at dawn (no line; she does not ask).  A knock. Beta, up on the stool, just points at the door with his chin.
-# SEE: she wipes her hands on her dupatta (RHYME 5) and opens the door. Nani on the step, small, in a printed saree like the one in the photo, careful not to step on the rangoli. Behind her Papa, yawning, holding her cloth bag, a polythene of loose marigold petals and a few sugarcane stalks from the village; car keys in his fist. One shot says who fetched her and from where.
-# SEE: Mummy's face: for one second she is still a mother (busy, floury, polite smile). Then it goes.
-[MUMMY, stunned, soft] Amma...? (Amma...?)
-# SEE: THE ACT: the dupatta comes loose from her waist as she moves; she goes forward in quick small steps like a girl and bends to touch Nani's feet. Nani does not let her finish: she pulls her up by the shoulders and puts her hand on top of her head (RHYME 1: the photo's hand, exactly). Mummy, eyes shining, lips pressed hard. Nani looks her up and down like any mother.
-[NANI, fussing, normal] Kitni dubli ho gayi ho, bitiya. (How thin you've become, my girl.)
-# SEE: and it breaks: Mummy laughs, the photo laugh, head tipped back onto Nani's shoulder, eyes squeezed shut, mouth wide (RHYME 2, RHYME 3). The first time in the reel she laughs out loud.
-[MUMMY, laughing, fast] [laughing] Yahan koi khilata hi nahi, Amma! (Nobody feeds me here, Amma!)
-# SEE: behind her, Papa and Beta look at each other: she cooks for everyone. Sticker: "Beti mode: ON".
-# SEE: from the stool, Beta's phone is already up. CLICK. A soft white flash; the frame freezes and settles into a photo: the same composition as the old one, line for line. Warm music starts on the click.
-# HOLD 0.8
-# SEE: Beta jumps down and holds out his phone. Insert, the payoff: side by side on his screen, the old photo restored (left) and the new one (right): the same hand on the same head, the same laugh, twenty-odd years apart. Mummy is seeing the restored photo for the first time.
-# SEE: Mummy and Nani lean over the phone together, heads touching, and for a second they are the photo a third time. Mummy's thumb touches the left photo where the crease used to be. Smooth.
+# SEE: Papa comes, picks up the rag from the floor and puts it back in her hand.
+[PAPA, gentle, slow] Pehli Diwali hai... unke bina. (It's the first Diwali... without her.)
+# SEE: cut: Nani's courtyard now. The plank is bare. The clay under its cloth has dried and cracked. On the plank, one half-shaped diya, dried as she left it: no thumbprint. Wind, a far rooster. No Nani.
 # HOLD 1.5
 
-*No tears: eyes shining, lips pressed, then the laugh. Nobody explains anything. The AI fixed a crease; the family
-closed the gap.*
+*Three beats, one fact, no memorial: the wrong parcel, the call she cannot make, Papa's five words, the unfinished diya.
+Now every viewer knows Nani is gone before the loft.*
 
-## S9. Coda: the kicker (1:27 to 1:33)
+## S3. The loft (0:20 to 0:31)
 
-# SEE: Nani, already practical, digs in her cloth bag and hands Mummy her laddoos, packed in an old ice-cream dabba exactly like the ones that fell on Beta in S1 (RHYME 6).
-[NANI, matter-of-fact, normal] Ye lo. Dabba wapas dena, kaam aayega. (Here. Give the dabba back, it'll come in handy.)
-# SEE: Beta turns his head slowly to the camera: now he knows where it all started. Mummy, still laughing a little, hugs the dabba to her and carries it straight to the almirah shelf, next to the full mithai boxes. Papa, behind, shrugs. Sticker on the dabba: "Kabadi rule: fail". Music lifts.
-# HOLD 0.6
+# SEE: Beta on the stool, reaching deep into the loft under the brown stain. He pulls one string-tied newspaper parcel; the stack behind it shifts. SOUND: a long slide of paper; the oldest parcel, its string rotted, splits and clay diyas roll across the tiles (a few, not an avalanche).
+# SEE: Beta's phone torch inside the loft: a wall of identical parcels, newspaper yellowed in layers, postmarks in a row: 2012... 2019... 2022... 2025.
+[BETA, surprised, slow] Mummy... ye sab Nani ne bheje the? [gulps] Ek bhi nahi khula. (Mummy... Nani sent all these? Not one was opened.)
+# SEE: the parcels come down hand to hand, Beta to Papa to Mummy, the opposite of how they went up, every knot still tied but the rotted one. A row of fourteen on the passage floor.
+# SEE: one diya rolls to a stop against Mummy's knee. INSERT (planted, no comment): a thumbprint in its lip. In the split newspaper, a folded paper, water-stained, pencil gone grey. She tilts it to the window, squints, brings it close.
+[MUMMY, hurt, slow] Amma ki likhaai hai... [sighs] padhi nahi jaa rahi. (It's Amma's handwriting... I can't read it.)
+# HOLD 0.8
 
-*The habit the whole ladder laughed at came from Nani: the mirror again, in comedy. "Kaam aayega" is heard once.*
+## S4. The AI: reading her hand (0:31 to 0:42)
 
-## S10. Narrator close (1:33 to 1:40)
+# SEE: Beta comes down off the stool and kneels by her.
+[BETA, tender, normal] Laaiye. Photo khinchta hoon, ChatGPT padh dega. (Give it here. I'll take a photo, ChatGPT will read it.)
+# SEE: he lays the note flat in the window light, smooths it with two fingers. Shutter click. Our own rebuilt chat screen (no logo): the photo of the note, and he types as he says it:
+[BETA, plain, normal] Purani chitthi hai, likhaai mit gayi hai. Kya likha hai? (It's an old letter, the writing has faded. What does it say?)
+# LEAD 0.4
+# SEE: three dots, then the answer fills in Latin Hinglish line by line, matching the note's lines (how-to readable about 3 s: photo in, question in his words, her words back). Mummy leans in; her lips move with the first words. No sticker: sad mode.
 
-# SEE: slow pull back from the doorway: Nani and Mummy side by side on the sofa, Beta's phone with the two photos on the TV unit, the jhaalar, the rangoli. The narrator starts over Mummy's last giggle.
-[NARRATOR, plain, normal] Ye us beti ke saath share karo, jo ab sabki Mummy hai. Maayke mein aakhri Diwali kab thi? Comment karo, follow karo. (Share this with the daughter who is now everyone's Mummy. When was the last Diwali at her mother's home? Comment, follow.)
-# SEE: pills on each word: Share, Comment, Follow.
+*Motive first: she wants to read her mother's hand and cannot. The AI reads; the love is hers.*
+
+## S5. The notes (0:42 to 1:25): four Diwalis
+
+# SEE: as the bubble fills, the phone voice fades into NANI's own voice, warm and close (no phone filter: her writing, not a call).
+
+### Note 1, Diwali 2012 (Beta 5): Mummy shelves it
+[NANI, warm, normal] Is baar chhote chhote diye alag se banaye hain, Sourabh ke liye. Apne haath se lagaaye. (This time I made tiny diyas separately, for Sourabh. Let him set them out with his own hands.)
+# SEE: Nani's hands, 2012: quick and sure, pinching tiny diyas, a whole plank in full rows, her thumb pressing each.
+# SEE: 2012, the passage: market diyas already lit on the balcony ledge. The doorbell; little Beta (5) runs back hugging the parcel, picking at the string. Mummy on the stool tying the toran, pins in her mouth. She takes them out.
+[MUMMY, distracted, fast] Nani ka parcel hai... market wale toh aa gaye. Ye agli Diwali. (It's Nani's parcel... the market ones are already here. These, next Diwali.)
+# SEE: she takes it from his small hands and slides it into the loft beside her. Beta (5) looks up at it a second. Back to the toran. The loft: one parcel.
+# SEE: present: in the split parcel, the tiny diyas. Beta (19) holds one in his palm. His hand is much bigger than it.
+# HOLD 1.2
+
+### Note 2, Diwali 2019: Papa shelves it
+# SEE: Mummy is already untying the next string herself. Shutter. Bubble. Nani's voice.
+[NANI, amused, normal] [laughs softly] Damaad ji se kehna, ladiyaan suljhaate suljhaate kahin tyohaar na nikal jaaye. (Tell son-in-law not to let the festival slip by while he untangles the light strings.)
+# SEE: 2019, the passage: Papa on the stool in a knot of jhaalar, a loop round his neck. The courier holds up the parcel; Papa takes it without looking.
+[PAPA, distracted, fast] Abhi phansa hoon... upar sarka deta hoon. (I'm stuck right now... I'll push it up there.)
+# SEE: he pushes it into the loft beside him. The loft: eight parcels. Nani's hands, 2019: a little slower; the plank a row shorter.
+# SEE: present: Papa reads the line on the screen over Mummy's shoulder. A breath through his nose that is almost a laugh, and then is not.
 # HOLD 1.0
 
-*Share target fits everyone: children send it to Mummy, mothers to their sisters and friends, anyone to their own
-mother. "Maayke" is the reel's word: the comment question is about the viewer's own family and easy to answer.*
+*The one light moment: the note knew him. It makes the next two hurt more. Never a joke at Nani.*
+
+### Note 3, Diwali 2022: everyone's hands
+# SEE: shutter. Bubble. Nani's voice, slower.
+[NANI, tired, slow] Ghutne saath nahi dete, baith ke banaye hain. Thode tedhe hain, chala lena. (My knees don't help, I made them sitting. They're a bit crooked, make do.)
+# SEE: Nani's hands, 2022: she shapes on her lap now, a cushion under her; the diyas lopsided; the plank half empty.
+# SEE: 2022, hands only: the parcel on the shoe rack. Shopping bags land on top of it, one by one: Mummy's (bangles), Papa's (watch), Beta's (phone in the other hand). Days pass in two cuts; the bags go, the parcel goes up. The loft: eleven.
+# HOLD 0.8
+
+### Note 4, Diwali 2025: last year
+# SEE: the newest parcel, top of the row: Beta lifts it and it is light. Inside, only five diyas. Mummy turns it over: the postmark, last Diwali. She knows which call came with it. Shutter. Bubble.
+# SEE: 2025: the doorbell; Beta (18) at the door in a party kurta, keys in hand, phone at his ear, takes the parcel.
+[BETA, friendly, fast] Haan bhai, bas five minute, nikal raha hoon! (Yeah bro, five minutes, I'm leaving!)
+# SEE: he slides it into the loft one-handed on his way out; the door bangs. Behind him, on the balcony floor, Mummy soaks market diyas in a bucket, phone on her shoulder (silent: we heard this call; never replayed). The loft: fourteen.
+# SEE: present: Mummy's face, half frame, the note in her lap. Nani's voice, very slow, breath in it.
+[NANI, tender, slow] Bitiya, is saal thode hi bane. Ungliyan ab kaanpti hain. [pause] Jitne hain, sab jala lena. (Dear, only a few got made this year. My fingers shake now. [pause] Light every one there is.)
+# SEE: Nani's hands, 2025: slow, five diyas on the plank, a long space after them. She rests her hands on her knees.
+# SEE: Mummy, eyes shining, lips pressed, a held breath. She folds the note along its old fold. Beta's hand rests on her shoulder; he does not look at her face. Papa sits down on the stool.
+# HOLD 3.0
+
+*The note was written before the 8-second call. She asks them to light what there is; they will light all fourteen
+years. Nobody says that.*
+
+## S6. Diwali night: her years (1:25 to 1:42)
+
+# SEE: the balcony, afternoon: the same bucket as the hook, full of Nani's diyas soaking, the tiny ones floating on top. Silent. 1.5 s.
+# SEE: night. The market diyas AND every diya she ever sent: the balcony rail, the steps, every window sill, the shoe rack, the loft ledge; the jhaalar on too. The house glows. Real crackers far off; the bed rises.
+# SEE: Beta lights the tiny 2012 diyas one by one, crouched low. Papa sets the crooked 2022 diyas along the rail.
+# SEE: Mummy last, on the balcony floor, the five from last year in her lap. She lights four. She holds the fifth, finds the print in its lip, and fits her own thumb into her mother's thumbprint. It fits. Hold.
+# HOLD 1.5
+# SEE: match cut, 0.8 s: Nani's thumb going into wet clay (the hook shot). Back: Mummy's thumb in the fired print.
+# SEE: she lights it and sets it beside the bucket. Her face in its light: eyes shining, lips pressed, a held breath. No line.
+# HOLD 3.0
+
+## S7. Narrator close (1:42 to 1:49)
+
+# SEE: wide on the glowing house from the street; the bed low under the narrator. Plain pills one per word, quiet style (no pop sound): share, comment, follow.
+[NARRATOR, plain, normal] Jinki Amma ya Nani bas ek phone door hain, unke saath share karo. Aakhri baar fursat se baat kab ki thi? Comment karo, aur follow karo. (Share this with those whose mother or Nani is just one phone call away. When did you last talk to them without hurry? Comment, and follow.)
+# HOLD 1.0
+
+*C's question (Codex's pick): about the viewer's own call, easy to answer with a time, fits a daughter of 22 and a
+mother of 45. The director preferred "kitni der baat ki thi?"; one swap if Sourabh likes it better.*
 
 ---
 
-**Laughs (in order):** "Main bhi theek hoon" (medium), "Remote ne kya bigaada?" (strong), "Abhi khaali hain"
-(strongest of the ladder), "Kitni dubli ho gayi ho, bitiya" + "Yahan koi khilata hi nahi, Amma!" (strong, she turns
-back into a daughter), "Dabba wapas dena, kaam aayega" with Beta's look (strong, last third).
-**Heart (in order):** "is baar bhi nahi... har saal yahi poochti ho" (planted, light), "Amma ka dabba", the photo hold,
-"Aise hans rahi ho?" / "Shaadi se pehle ki Diwali thi... Amma ke saath thi na" (strongest quiet beat), Papa's "Diwali ki
-subah main khud lene jaunga", "Amma...?", the hand on her head, the laugh, the side by side (peak).
-**Length:** 176 spoken words, 15.3 s written holds, about 8 s silent action: about 100 to 110 s (part 1 was 114 s); the real number comes from the take. Trim order if long: S3 hold to 0.6, S9 hold,
-"Yahan sab kaun dekhega?".
-**Weakest point:** the ending recreates a pose from a photo, and part 2 ended on a pose recreated from a photo. The rhymes
-differ (her mother, a hand on a head), but a returning viewer may feel the device. The S8 freeze must match the old photo
-line for line (an art job). NANI is a new voice: one cast slot to design and approve.
+## Logic answered in actions
+
+| Question | Answered by |
+|---|---|
+| Is Nani gone? | Wrong parcel, "Amma ab kahan bhejengi", the unpressed call, Papa's "Pehli Diwali hai... unke bina", the empty courtyard |
+| Why unopened each year | Toran pins, jhaalar knot, shopping bags, party keys; everyone knows what is inside ("market wale toh aa gaye") |
+| Why the notes were never seen | Under the newspaper, inside parcels nobody untied |
+| Why the notes are unreadable | Years of loft heat, the monsoon stain, pencil; the oldest string rotted |
+| Why ChatGPT, not Mummy | She tries first at the window and cannot |
+| Why open the loft now | Diwali safai; Beta is already on the stool |
+| Can old clay diyas burn | They soak them first (the bucket), as every home does |
+
+## Real run needed before audio (`media/runs/`, then `facts.md`)
+
+A short note in Hindi in soft pencil AND one in faded ink on cheap paper, aged (sun, a water drop, folds), photographed
+in window light; ask ChatGPT exactly "Purani chitthi hai, likhaai mit gayi hai. Kya likha hai?" Use whichever it reads.
+If the reading is partial, the screen shows its unsure marker honestly; Nani's voice may still say the story line
+(2026-10-06 rule).
+
+## Art count
+
+1. **Nani, face (2025):** one new character, hook only (two poses: on the call; looking at the phone).
+2. **Nani's hands + plank:** one insert set, four states (2012 full rows quick, 2019, 2022 on her lap, 2025 five).
+3. **Beta 5:** one new look (2012 door, looking up at the loft).
+4. **Empty courtyard:** a background variant of the hook courtyard.
+Beta 15 is hands only; Beta 18 is today's Beta in a party kurta. Mummy and Papa keep today's looks in every year (one
+background, props changed). Thumb-in-print shot drawn big and slow so it reads on a phone (director).
+
+## Count
+
+About 162 spoken words (hook 14, door 11, loft 13, AI 16, notes and years 86, CTA 22). At about 2 words per second
+(Nani slower, about 1.7) that is about 88 s of voice, plus about 18 s of written holds and about 8 s of silent picture
+(courtyard, hand-to-hand, bucket, night): about 105 to 112 s (part 1: 114 s). The real number comes from the take.
+**Trim order if long:** the 2022 shopping bags to one cut, the bucket afternoon shot, the 2019 present reaction.
+
+**Weakest points:** Papa's "Pehli Diwali hai... unke bina" says the fact out loud (the price of clarity; all three
+reviews asked for it). Hands carry a lot of the reel, and hands are the art Sourabh most often catches broken. The AI
+read of faded Hindi pencil is untested.

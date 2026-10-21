@@ -102,6 +102,14 @@ A10. **Rejected or parked idea lists and reasons.**
   road; I pushed back (most saturated Diwali genre, fails "exactly my house", tech-saviour AI risk) and offered "Mol-bhav"
   (our Mummy haggles with a proud diya boy). He picked "Mummy bhi kisi ki beti hai": safai + Nani (Mummy has not had a
   Diwali with her own mother since her wedding; Nani arrives at the door on Diwali morning).
+- Reel six reshape 2 (2026-10-21): round-2 list (photos, Papa's kurta, aarti, Karwa Chauth, Mol-bhav) scored 5.3 to 7.6,
+  v3 8.1; he asked for "above 9/10" (told: critic scores never predicted results; his own plots did). He disliked v3's hook
+  and the remote/boxes ladder ("unnecessary, does not make sense"), kept the story. His new plot: grandchildren give
+  grandparents less and less time; over the years Nani ages, then dies; Mummy too regrets not giving her mother time;
+  link to safai; ChatGPT restores and the photo is framed.
+  Then (same day): "we are not trying to put a blame on [the son], we are trying to put a blame on the family... everyone
+  gets busy and forgets the old people"; "sad ending is very good... part one is about to reach 5 million"; "guilt, sad,
+  all these things I want to show"; CTA to be thought later; asked for multiple ideas around it.
 
 A11. **Brand frame for ideas.** Brand = cartoon avatar of Sourabh, role may change (2026-09-28); audience mostly
 women ~24 to 40 (2026-10-02); Hindi, non-technical, his own community (2026-09-28). The son character carries his
