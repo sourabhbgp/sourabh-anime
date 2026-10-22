@@ -23,5 +23,9 @@ at youtube.com/channel_switcher before opening Studio (Chrome may be on another 
   idea): "Who is Sourabh? / Subscribe to find out. / Also on Instagram: @sourabh.anime". Never spell out the
   gold eye or the birthmark: viewers should notice them. Instagram untouched.
 
-Open: a short teaser of the lead as channel
-trailer before the YouTube link goes in the Instagram bio (an empty channel converts poorly).
+- Instagram @sourabh.anime: YouTube link added to the bio links (title "YouTube") by Sourabh in the app on
+  2026-10-22. Instagram web cannot edit links ("only available on mobile"), and Chrome may be signed into his
+  personal account (sourabh.kr__): check before any Instagram action. Nothing else on Instagram changed.
+
+Open: no videos are public, so the channel is empty for Instagram visitors. Next: a short teaser of Sourabh as
+the channel trailer, then long-form when ready. Merge this branch into main when he decides.
