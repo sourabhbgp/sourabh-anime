@@ -1,0 +1,282 @@
+<template id="s1-hook-template">
+<div id="s1-hook-root" data-composition-id="s1-hook" data-width="1080" data-height="1920">
+<style>
+  @font-face { font-family: "Baloo 2"; font-weight: 600; src: url("assets/fonts/baloo2-latin-600.woff2") format("woff2"); }
+  @font-face { font-family: "Baloo 2"; font-weight: 800; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); }
+  [id="s1-hook-root"] { position: absolute; inset: 0; overflow: hidden; background: #1c140e; }
+  #s1-hook-root .shot { position: absolute; inset: 0; overflow: hidden; }
+  #s1-hook-root .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  #s1-hook-root .cam img { position: absolute; display: block; }
+  #s1-hook-root .abs { position: absolute; }
+
+  /* our own call screen (no app, no brand, no number); 265x535 = the drawn screen of p1 */
+  #s1-hook-root .call { position: absolute; width: 265.3px; height: 535.2px; border-radius: 28px; overflow: hidden;
+    background: linear-gradient(180deg, #1b2130 0%, #10131b 55%, #0b0d12 100%); font-family: "Baloo 2", sans-serif; }
+  #s1-hook-root .call .pill { position: absolute; left: 105px; top: 13px; width: 55px; height: 13px; border-radius: 7px; background: #050608; }
+  #s1-hook-root .call .ring { position: absolute; left: 66.6px; top: 58px; width: 132px; height: 132px; border-radius: 50%;
+    border: 5px solid #F2A93B; }
+  #s1-hook-root .call .avatar { position: absolute; left: 76.6px; top: 68px; width: 112px; height: 112px; border-radius: 50%;
+    background: radial-gradient(circle at 40% 35%, #6b4a3a 0%, #45302a 70%); color: #F6E7D3; font-weight: 800; font-size: 64px;
+    line-height: 112px; text-align: center; }
+  #s1-hook-root .call .name { position: absolute; left: 0; right: 0; top: 206px; text-align: center; color: #FFFFFF;
+    font-weight: 800; font-size: 84px; line-height: 1; letter-spacing: -0.01em; }
+  #s1-hook-root .call .sub { position: absolute; left: 0; right: 0; top: 300px; text-align: center; color: #9AA3B5;
+    font-weight: 600; font-size: 34px; line-height: 1; }
+  #s1-hook-root .call .btn { position: absolute; top: 418px; width: 72px; height: 72px; border-radius: 50%; }
+  #s1-hook-root .call .btn svg { position: absolute; left: 18px; top: 18px; width: 36px; height: 36px; }
+  #s1-hook-root .glow { position: absolute; mix-blend-mode: screen; pointer-events: none;
+    background: radial-gradient(ellipse at center, rgba(205,220,255,0.8) 0%, rgba(205,220,255,0.34) 38%, rgba(205,220,255,0) 68%); }
+  #s1-hook-root .twentyfive { position: absolute; left: 80px; top: 270px; font-family: "Baloo 2", sans-serif; font-weight: 600;
+    font-size: 46px; line-height: 1; color: #FFF6E8; letter-spacing: 0.04em; text-shadow: 0 2px 8px rgba(40,20,5,0.55); }
+</style>
+
+<!-- shared drawings -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <symbol id="s1-hook-handset" viewBox="0 0 24 24">
+      <path fill="#FFFFFF" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/>
+    </symbol>
+    <symbol id="s1-hook-drop" viewBox="0 0 20 28">
+      <path d="M10 1 C10 1 2 12 2 18 a8 8 0 0 0 16 0 C18 12 10 1 10 1 Z" fill="rgba(214,232,250,0.82)" stroke="rgba(255,255,255,0.95)" stroke-width="1.4"/>
+      <ellipse cx="7" cy="18" rx="2" ry="3.2" fill="rgba(255,255,255,0.9)"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- SHOT 1 (0.00 to 2.10): insert, top-down, phone ringing "Amma". p1 1221x2170 shown 1080 wide (scale 0.88452). -->
+<div class="shot" id="s1-hook-s1">
+  <div class="cam" id="s1-hook-cam-1">
+    <img src="assets/img/s1/p1.png" style="left:0;top:0.3px;width:1080px;height:1919.4px" alt="" />
+    <!-- screen light on the wet tiles, pulsing with each buzz -->
+    <div class="glow" id="s1-hook-glow1" style="left:378px;top:515px;width:480px;height:760px"></div>
+    <!-- vibration ticks at the phone's long sides (our marks, the drawn phone never moves) -->
+    <svg class="abs" id="s1-hook-vibL" style="left:448px;top:820px;width:30px;height:150px" viewBox="0 0 30 150">
+      <path d="M22 18 Q8 45 22 72" fill="none" stroke="rgba(255,250,235,0.85)" stroke-width="4" stroke-linecap="round"/>
+      <path d="M12 60 Q-2 90 12 120" fill="none" stroke="rgba(255,250,235,0.6)" stroke-width="4" stroke-linecap="round"/>
+    </svg>
+    <svg class="abs" id="s1-hook-vibR" style="left:760px;top:820px;width:30px;height:150px" viewBox="0 0 30 150">
+      <path d="M8 18 Q22 45 8 72" fill="none" stroke="rgba(255,250,235,0.85)" stroke-width="4" stroke-linecap="round"/>
+      <path d="M18 60 Q32 90 18 120" fill="none" stroke="rgba(255,250,235,0.6)" stroke-width="4" stroke-linecap="round"/>
+    </svg>
+    <!-- the call screen, pinned to the drawn screen quad x 485.6..750.9, y 627.1..1162.3 -->
+    <div class="call" id="s1-hook-call1" style="left:485.6px;top:627.1px">
+      <div class="pill"></div>
+      <div class="ring" id="s1-hook-ring1"></div>
+      <div class="ring" id="s1-hook-pulse1"></div>
+      <div class="avatar">A</div>
+      <div class="name">Amma</div>
+      <div class="sub">calling...</div>
+      <div class="btn" style="left:38px;background:#2FBF71"><svg viewBox="0 0 24 24"><use href="#s1-hook-handset"/></svg></div>
+      <div class="btn" style="left:155.3px;background:#E5484D"><svg viewBox="0 0 24 24" style="transform:rotate(135deg)"><use href="#s1-hook-handset"/></svg></div>
+    </div>
+    <!-- two water drops from her fingertips onto the tile beside the phone (never the screen) -->
+    <div class="abs" id="s1-hook-wet1" style="left:422px;top:1100px;width:40px;height:26px;border-radius:50%;background:rgba(40,30,25,0.28)"></div>
+    <div class="abs" id="s1-hook-wet2" style="left:468px;top:1197px;width:40px;height:26px;border-radius:50%;background:rgba(40,30,25,0.28)"></div>
+    <div class="abs" id="s1-hook-splash1" style="left:412px;top:1093px;width:60px;height:40px;border-radius:50%;border:2.5px solid rgba(235,245,255,0.9)"></div>
+    <div class="abs" id="s1-hook-splash2" style="left:458px;top:1190px;width:60px;height:40px;border-radius:50%;border:2.5px solid rgba(235,245,255,0.9)"></div>
+    <svg class="abs" id="s1-hook-drop1" style="left:427px;top:1132px;width:28px;height:39px"><use href="#s1-hook-drop"/></svg>
+    <svg class="abs" id="s1-hook-drop2" style="left:454px;top:1210px;width:28px;height:39px"><use href="#s1-hook-drop"/></svg>
+  </div>
+</div>
+
+<!-- SHOT 2 (2.10 to 2.65): high wide, hands into the bucket. p2 1220x2169 shown 1080 wide (scale 0.88525). -->
+<div class="shot" id="s1-hook-s2">
+  <div class="cam" id="s1-hook-cam-2">
+    <img src="assets/img/s1/p2.png" style="left:0;top:0;width:1080px;height:1920.1px" alt="" />
+    <!-- ripples, clipped to the water inside the bucket rim -->
+    <div class="abs" id="s1-hook-water" style="left:0;top:930px;width:600px;height:560px;clip-path:ellipse(286px 262px at 292px 268px)">
+      <div class="abs" id="s1-hook-rip1" style="left:135px;top:195px;width:160px;height:130px;border-radius:50%;border:3px solid rgba(225,240,255,0.75)"></div>
+      <div class="abs" id="s1-hook-rip2" style="left:325px;top:220px;width:160px;height:130px;border-radius:50%;border:3px solid rgba(225,240,255,0.75)"></div>
+      <div class="abs" id="s1-hook-rip3" style="left:135px;top:195px;width:160px;height:130px;border-radius:50%;border:2px solid rgba(225,240,255,0.6)"></div>
+      <div class="abs" id="s1-hook-rip4" style="left:325px;top:220px;width:160px;height:130px;border-radius:50%;border:2px solid rgba(225,240,255,0.6)"></div>
+    </div>
+    <div class="glow" id="s1-hook-glow2" style="left:640px;top:1300px;width:380px;height:600px"></div>
+    <!-- the same call screen on the smaller, slightly skewed phone: x 737.4..914.5, y 1435.9..1757.2 -->
+    <div class="call" id="s1-hook-call2" style="left:737.4px;top:1435.9px;transform-origin:0 0;transform:skewX(1.7deg) scale(0.664,0.600)">
+      <div class="pill"></div>
+      <div class="ring"></div>
+      <div class="ring" id="s1-hook-pulse2"></div>
+      <div class="avatar">A</div>
+      <div class="name">Amma</div>
+      <div class="sub">calling...</div>
+      <div class="btn" style="left:38px;background:#2FBF71"><svg viewBox="0 0 24 24"><use href="#s1-hook-handset"/></svg></div>
+      <div class="btn" style="left:155.3px;background:#E5484D"><svg viewBox="0 0 24 24" style="transform:rotate(135deg)"><use href="#s1-hook-handset"/></svg></div>
+    </div>
+  </div>
+</div>
+
+<!-- SHOT 3 (2.65 to 4.05): the one move, tilt up from her diyas to Nani on the phone. tilt-2x 2048x3072 = the 1024x1536
+     image at 2x; window 521x926 (1x) x 190, y 610 -> 230, shown at 2.0729x: image 2122.7x3184.1, left -393.9 -->
+<div class="shot" id="s1-hook-s3">
+  <div class="cam" id="s1-hook-cam-3">
+    <img id="s1-hook-tiltimg" src="assets/img/s1/tilt-2x.jpg" style="left:-393.9px;top:0;width:2122.7px;height:3184.1px" alt="" />
+  </div>
+</div>
+
+<!-- SHOT 4 (4.05 to 8.00): Nani's line, eye level. p4 1223x2174 shown 1080 wide (scale 0.88307).
+     Face box (c3-p4a-hd 430,770 size 360; p4 crop x 110): left 282.6, top 680.0, size 317.9 -->
+<div class="shot" id="s1-hook-s4">
+  <div class="cam" id="s1-hook-cam-4">
+    <img src="assets/img/s1/p4.png" style="left:0;top:0;width:1080px;height:1919.8px" alt="" />
+    <img id="s1-hook-nm0" src="assets/img/s1/mouths/p4-nani/mouth0.png" style="left:282.6px;top:680px;width:317.9px;height:317.9px;opacity:1" alt="" />
+    <img id="s1-hook-nm1" src="assets/img/s1/mouths/p4-nani/mouth1.png" style="left:282.6px;top:680px;width:317.9px;height:317.9px;opacity:0" alt="" />
+    <img id="s1-hook-nm2" src="assets/img/s1/mouths/p4-nani/mouth2.png" style="left:282.6px;top:680px;width:317.9px;height:317.9px;opacity:0" alt="" />
+    <img id="s1-hook-nm3" src="assets/img/s1/mouths/p4-nani/mouth3.png" style="left:282.6px;top:680px;width:317.9px;height:317.9px;opacity:0" alt="" />
+    <img id="s1-hook-nhalf" src="assets/img/s1/mouths/p4-nani/half.png" style="left:282.6px;top:680px;width:317.9px;height:317.9px;opacity:0" alt="" />
+    <img id="s1-hook-nblink" src="assets/img/s1/mouths/p4-nani/blink.png" style="left:282.6px;top:680px;width:317.9px;height:317.9px;opacity:0" alt="" />
+    <!-- one neem leaf drifting down over the wall and door, clear of her -->
+    <svg class="abs" id="s1-hook-leaf" style="left:0;top:0;width:40px;height:20px" viewBox="0 0 40 20">
+      <path d="M2 10 Q14 0 38 9 Q16 21 2 10 Z" fill="#7BA23F" stroke="#4E6E24" stroke-width="1.5"/>
+      <path d="M4 10 Q20 9 36 9" fill="none" stroke="#4E6E24" stroke-width="1.2"/>
+    </svg>
+  </div>
+</div>
+
+<!-- SHOT 5 (8.00 to 8.95): the thumb in the diya. p5 1224x2176 shown 1080 wide (scale 0.88235). -->
+<div class="shot" id="s1-hook-s5">
+  <div class="cam" id="s1-hook-cam-5">
+    <img src="assets/img/s1/p5.png" style="left:0;top:0;width:1080px;height:1920px" alt="" />
+  </div>
+  <div class="twentyfive" id="s1-hook-year">2025</div>
+</div>
+
+<script>
+(function () {
+  const q = (id) => document.querySelector('[id="s1-hook-' + id + '"]');
+  const tl = gsap.timeline({ paused: true, defaults: { immediateRender: false } });
+  // a tween whose start differs from the state before it: set first, so a seek back reverts it cleanly
+  const jump = (el, a, b, t) => { tl.set(el, a, t); tl.fromTo(el, a, b, t); };
+  const S1 = q("s1"), S2 = q("s2"), S3 = q("s3"), S4 = q("s4"), S5 = q("s5");
+  const c1 = q("cam-1"), c2 = q("cam-2"), c3 = q("cam-3"), c4 = q("cam-4"), c5 = q("cam-5");
+
+  // Scene clock (STORYBOARD-S1): cuts 2.10, 2.65, 4.05, 8.00; end 8.95. Mummy 0.20 to 2.05, Nani 4.20 to 7.96.
+  const CUT2 = 2.10, CUT3 = 2.65, CUT4 = 4.05, CUT5 = 8.00, END = 8.95;
+
+  // initial state (gsap.set as well: zero-time tl.set is reverted when seeking to 0). Frame 0 = shot 1 with "Amma".
+  gsap.set(S1, { opacity: 1 }); gsap.set([S2, S3, S4, S5], { opacity: 0 });
+
+  // ---- shot 1: micro drift 1.00 to 1.03 toward the phone; the overlay rides inside the same camera
+  gsap.set(c1, { transformOrigin: "618px 895px", scale: 1.0 });
+  tl.fromTo(c1, { scale: 1.0 }, { scale: 1.03, duration: CUT2, ease: "sine.inOut" }, 0);
+
+  // buzz windows: 0.00 to 0.55, 1.10 to 1.65 (shot 1), 2.15 to 2.50 (shot 2)
+  const glow1 = q("glow1"), glow2 = q("glow2"), vibL = q("vibL"), vibR = q("vibR");
+  const pulse1 = q("pulse1"), pulse2 = q("pulse2"), ring1 = q("ring1");
+  gsap.set(glow1, { opacity: 0.85 }); gsap.set(glow2, { opacity: 0.3 });
+  gsap.set([vibL, vibR], { opacity: 0.8, x: 0 });
+  gsap.set(pulse1, { opacity: 0.8, scale: 1.0 }); gsap.set(pulse2, { opacity: 0, scale: 1.0 });
+  // glow: up while it buzzes, settles between
+  tl.fromTo(glow1, { opacity: 0.85 }, { opacity: 0.35, duration: 0.35, ease: "sine.inOut" }, 0.55);
+  tl.fromTo(glow1, { opacity: 0.35 }, { opacity: 0.85, duration: 0.12, ease: "sine.out" }, 1.10);
+  tl.fromTo(glow1, { opacity: 0.85 }, { opacity: 0.35, duration: 0.35, ease: "sine.inOut" }, 1.65);
+  // the marigold ring breathes out with each buzz (two pulses per buzz)
+  [0.0, 0.28, 1.10, 1.38].forEach((t) => {
+    jump(pulse1, { opacity: 0.8, scale: 1.0 }, { opacity: 0, scale: 1.22, duration: 0.42, ease: "sine.out" }, t);
+  });
+  tl.fromTo(ring1, { opacity: 1 }, { opacity: 0.75, duration: 0.3, ease: "sine.inOut" }, 0.55);
+  tl.fromTo(ring1, { opacity: 0.75 }, { opacity: 1, duration: 0.1, ease: "sine.out" }, 1.10);
+  tl.fromTo(ring1, { opacity: 1 }, { opacity: 0.75, duration: 0.3, ease: "sine.inOut" }, 1.65);
+  // vibration ticks: jitter every 2 frames inside a buzz, gone between buzzes
+  function buzz(els, t0, t1) {
+    tl.set(els, { opacity: 0.8 }, t0);
+    let k = 0;
+    for (let t = t0; t < t1 - 0.001; t += 2 / 30) { tl.set(els, { x: k % 2 ? -3 : 3 }, t); k++; }
+    tl.set(els, { opacity: 0, x: 0 }, t1);
+  }
+  buzz([vibL, vibR], 0.0, 0.55);
+  buzz([vibL, vibR], 1.10, 1.65);
+
+  // drops: form at the fingertip, slip off, land on the tile (drip sounds 0.62, 1.42), ring out, leave a wet spot
+  function drop(n, tForm, tFall, tHit, dx, dy) {
+    const d = q("drop" + n), s = q("splash" + n), w = q("wet" + n);
+    gsap.set(d, { opacity: 0, scale: 0.2, x: 0, y: 0, transformOrigin: "50% 0%" });
+    gsap.set(s, { opacity: 0, scale: 0.3 }); gsap.set(w, { opacity: 0, scale: 0.6 });
+    tl.fromTo(d, { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1.0, duration: tFall - tForm, ease: "sine.in" }, tForm);
+    tl.fromTo(d, { x: 0, y: 0, scale: 1.0 }, { x: dx, y: dy, scale: 0.55, duration: tHit - tFall, ease: "power2.in" }, tFall);
+    tl.set(d, { opacity: 0 }, tHit);
+    jump(s, { opacity: 0.95, scale: 0.3 }, { opacity: 0, scale: 1.0, duration: 0.38, ease: "power2.out" }, tHit);
+    tl.fromTo(w, { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1.0, duration: 0.18, ease: "power2.out" }, tHit);
+  }
+  drop(1, 0.25, 0.55, 0.62, 1, -26);
+  drop(2, 1.05, 1.35, 1.42, 20, -12);
+
+  // ---- cut 2 on the splash: hands into the bucket, the phone left alone, still glowing
+  tl.set(S1, { opacity: 0 }, CUT2); tl.set(S2, { opacity: 1 }, CUT2);
+  gsap.set(c2, { transformOrigin: "540px 1150px", scale: 1.0 });
+  tl.fromTo(c2, { scale: 1.0 }, { scale: 1.03, duration: CUT3 - CUT2, ease: "sine.inOut" }, CUT2);
+  tl.fromTo(glow2, { opacity: 0.3 }, { opacity: 0.95, duration: 0.1, ease: "sine.out" }, 2.15);
+  tl.fromTo(glow2, { opacity: 0.95 }, { opacity: 0.5, duration: 0.15, ease: "sine.inOut" }, 2.50);
+  jump(pulse2, { opacity: 0.8, scale: 1.0 }, { opacity: 0, scale: 1.22, duration: 0.35, ease: "sine.out" }, 2.15);
+  ["rip1", "rip2", "rip3", "rip4"].forEach((id, i) => {
+    const r = q(id);
+    gsap.set(r, { opacity: 0, scale: 0.25 });
+    const t = 2.12 + (i < 2 ? 0 : 0.18) + (i % 2) * 0.05;
+    jump(r, { opacity: 0.85, scale: 0.25 }, { opacity: 0, scale: 1.6, duration: 0.5, ease: "sine.out" }, t);
+  });
+
+  // ---- cut 3: the tilt up (the one move). Ringback leads from 2.50 (J-cut, in the mix).
+  // 2.65 to 3.95: ease in 0.3 s, ease out 0.6 s (one continuous speed curve), hold to 4.05.
+  tl.set(S2, { opacity: 0 }, CUT3); tl.set(S3, { opacity: 1 }, CUT3);
+  const tiltEase = (function () {
+    const T = 1.3, a = 0.3 / T, b = 0.6 / T, v = 1 / (a / 2 + (1 - a - b) + b / 2);
+    return (t) => t < a ? v * t * t / (2 * a) : t < 1 - b ? v * (a / 2 + (t - a)) : 1 - v * (1 - t) * (1 - t) / (2 * b);
+  })();
+  gsap.set(c3, { y: -1264.5 });
+  tl.fromTo(c3, { y: -1264.5 }, { y: -476.8, duration: 1.3, ease: tiltEase }, CUT3);   /* moving-shot: tilt up, whole image, no scale */
+
+  // ---- cut 4 on the ring stopping: Nani's line, drift 1.00 to 1.04 toward her face
+  tl.set(S3, { opacity: 0 }, CUT4); tl.set(S4, { opacity: 1 }, CUT4);
+  gsap.set(c4, { transformOrigin: "442px 839px", scale: 1.0 });
+  tl.fromTo(c4, { scale: 1.0 }, { scale: 1.04, duration: CUT5 - CUT4, ease: "sine.inOut" }, CUT4);
+  // blinks at 4.10 and 6.50: half, closed, closed, half
+  const nh = q("nhalf"), nb = q("nblink");
+  gsap.set([nh, nb], { opacity: 0 });
+  [4.10, 6.50].forEach((t) => {
+    tl.set(nh, { opacity: 1 }, t); tl.set(nh, { opacity: 0 }, t + 1 / 30);
+    tl.set(nb, { opacity: 1 }, t + 1 / 30); tl.set(nb, { opacity: 0 }, t + 3 / 30);
+    tl.set(nh, { opacity: 1 }, t + 3 / 30); tl.set(nh, { opacity: 0 }, t + 4 / 30);
+  });
+  // neem leaf 5.6 to 7.2: down from the canopy over the door, swaying, settles on the earth and fades
+  const leaf = q("leaf");
+  gsap.set(leaf, { x: 900, y: 560, rotation: -20, opacity: 0 });
+  tl.set(leaf, { opacity: 1 }, 5.6);
+  tl.fromTo(leaf, { y: 560 }, { y: 1130, duration: 1.6, ease: "sine.in" }, 5.6);
+  tl.fromTo(leaf, { x: 900, rotation: -20 }, { x: 862, rotation: 25, duration: 0.55, ease: "sine.inOut" }, 5.6);
+  tl.fromTo(leaf, { x: 862, rotation: 25 }, { x: 895, rotation: -15, duration: 0.55, ease: "sine.inOut" }, 6.15);
+  tl.fromTo(leaf, { x: 895, rotation: -15 }, { x: 872, rotation: 10, duration: 0.5, ease: "sine.inOut" }, 6.70);
+  tl.fromTo(leaf, { opacity: 1 }, { opacity: 0, duration: 0.3, ease: "sine.in" }, 7.25);
+
+  /* BEGIN lipflap */
+  function lipflap(tl, ids, states, t0) {
+    const el = ids.map((i) => document.querySelector('[id="' + i + '"]'));
+    el.forEach((e, k) => gsap.set(e, { opacity: k === 0 ? 1 : 0 }));
+    let prev = 0;
+    states.forEach((s, f) => {
+      if (s === prev) return;
+      el.forEach((e, k) => tl.set(e, { opacity: k === s ? 1 : 0 }, t0 + f / 30));
+      prev = s;
+    });
+    el.forEach((e, k) => tl.set(e, { opacity: k === 0 ? 1 : 0 }, t0 + states.length / 30));
+  }
+  /* END lipflap */
+
+  // Nani "Kaam mein hogi... diye toh mil gaye honge." (scripts/lipflap.py media/voice/s1/nani.wav 30), starts 4.20.
+  // Shifted one size down (3->2, 2->1): the drawn wide mouth reads as a laugh; the line is a small private smile.
+  lipflap(tl, ["s1-hook-nm0", "s1-hook-nm1", "s1-hook-nm2", "s1-hook-nm3"],
+    [0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 1, 1, 2, 2, 1, 1, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 1, 1, 1, 1, 2, 2, 1, 1, 1, 1, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 1, 1, 2, 2, 1, 1, 1, 1, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0], 4.20);
+
+  // ---- cut 5 on the clay press: the thumb in the diya, drift 1.00 to 1.04, "2025" fades in and out
+  tl.set(S4, { opacity: 0 }, CUT5); tl.set(S5, { opacity: 1 }, CUT5);
+  gsap.set(c5, { transformOrigin: "577px 1076px", scale: 1.0 });
+  tl.fromTo(c5, { scale: 1.0 }, { scale: 1.04, duration: END - CUT5, ease: "sine.out" }, CUT5);
+  const yr = q("year");
+  gsap.set(yr, { opacity: 0 });
+  tl.fromTo(yr, { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "sine.out" }, 8.10);
+  tl.fromTo(yr, { opacity: 1 }, { opacity: 0, duration: 0.25, ease: "sine.in" }, 8.65);
+
+  window.__timelines = window.__timelines || {};
+  window.__timelines["s1-hook"] = tl;
+})();
+</script>
+</div>
+</template>

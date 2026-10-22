@@ -42,3 +42,8 @@ Drawing rules (characters at most half the frame, faces match the voice, AC off/
   face, long low braid, purple salwar suit, light pink dupatta, no bag) and her LITTLE BOY (about 7, round chubby face,
   short neat side-parted hair, royal-blue kurta far too big, sleeves over his hands, white pyjama and sneakers): front
   views, arms out, the pair for height. Grid G2, 2026-10-12.
+- `nani/nani-sheet.png`: NANI (about 78, rural UP, off-white cotton saree with thin maroon border, pallu over
+  her head, grey hair, red glass bangles, nose stud, faded bindi, old black keypad phone with a rubber band):
+  front, seated with the phone, hands pressing a thumb into a clay diya, two face moods. Reel six, 2026-10-21.
+  `nani/courtyard-balcony-location-sheet.png`: her courtyard (two angles) and the flat's balcony (from above,
+  from the door) of reel six. No people.

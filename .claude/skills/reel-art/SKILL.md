@@ -78,7 +78,7 @@ Characters at most about half the frame height, room visible on both sides. Neve
 3. Continuity against the state list and the shots just before and after.
 4. Seams: diff every patched panel against its pre-edit file (changes only inside the intended box) and scan for
    full-width straight lines. A paste band once cut through a character's body and passed three checks at 360 px.
-5. Framing (half frame) and anatomy (eyes, ears, fingers, headphone cups on the ear).
+5. Framing (half frame) and anatomy (eyes, ears, fingers, headphone cups on the ear). Phone grip: a phone at an ear shows its BACK to the camera (screen and keys against the cheek); a phone being read shows its screen to the holder. Sourabh caught a backwards keypad phone at Nani's ear (2026-10-21): describe the grip in words in every prompt.
 Write one line per panel in ART-MAP: who holds what, how, pass/fail.
 
 ## Accounts and limits

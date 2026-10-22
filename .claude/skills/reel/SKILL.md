@@ -168,6 +168,7 @@ npx hyperframes render --quality standard --output ../out/draft-N.mp4
 npx hyperframes render --quality high --output ../out/final.mp4
 .claude/skills/reel/scripts/safe_zone_sheet.sh out/draft-N.mp4 /tmp/sheet.png   # every draft
 ```
+- **QA first:** an independent agent runs the `reel-qa` skill on every render (scene or full) before the taste review.
 - Fresh reviewer each round, no context (`references/review-prompts.md`: no subtitles, reply
   without Devanagari, state his deliberate choices so they are judged as executed). Picture-only
   fixes go straight to the scene agents; anything that changes his decisions (story, opening,

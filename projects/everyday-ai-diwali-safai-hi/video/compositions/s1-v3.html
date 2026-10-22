@@ -1,0 +1,261 @@
+<template id="s1-v3-template">
+<div id="s1-v3-root" data-composition-id="s1-v3" data-width="1080" data-height="1920">
+<style>
+  @font-face { font-family: "Baloo 2"; font-weight: 600; src: url("assets/fonts/baloo2-latin-600.woff2") format("woff2"); }
+  @font-face { font-family: "Baloo 2"; font-weight: 800; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); }
+  [id="s1-v3-root"] { position: absolute; inset: 0; overflow: hidden; background: #1c140e; }
+  #s1-v3-root .shot { position: absolute; inset: 0; overflow: hidden; }
+  #s1-v3-root .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  #s1-v3-root .cam img { position: absolute; display: block; }
+  #s1-v3-root .abs { position: absolute; }
+  #s1-v3-root .patch { opacity: 0; }
+
+  /* our own call screen (no app, no brand, no number), drawn flat at 265x535, then corner-pinned with matrix3d */
+  #s1-v3-root .call { position: absolute; left: 0; top: 0; width: 265px; height: 535px; border-radius: 26px; overflow: hidden;
+    transform-origin: 0 0; background: linear-gradient(180deg, #1d2333 0%, #11141d 55%, #0b0d12 100%); font-family: "Baloo 2", sans-serif; }
+  #s1-v3-root .call .ring { position: absolute; left: 66.5px; top: 52px; width: 132px; height: 132px; border-radius: 50%; border: 6px solid #F2A93B; }
+  #s1-v3-root .call .avatar { position: absolute; left: 76.5px; top: 62px; width: 112px; height: 112px; border-radius: 50%;
+    background: radial-gradient(circle at 40% 35%, #6b4a3a 0%, #45302a 70%); color: #F6E7D3; font-weight: 800; font-size: 64px;
+    line-height: 112px; text-align: center; }
+  #s1-v3-root .call .name { position: absolute; left: 0; right: 0; top: 196px; text-align: center; color: #FFFFFF;
+    font-weight: 800; font-size: 92px; line-height: 1; letter-spacing: -0.01em; }
+  #s1-v3-root .call .sub { position: absolute; left: 0; right: 0; top: 294px; text-align: center; color: #A3ACBE;
+    font-weight: 600; font-size: 34px; line-height: 1; }
+  #s1-v3-root .call .btn { position: absolute; top: 398px; width: 76px; height: 76px; border-radius: 50%; }
+  #s1-v3-root .call .btn svg { position: absolute; left: 19px; top: 19px; width: 38px; height: 38px; }
+  #s1-v3-root .glow { position: absolute; mix-blend-mode: screen; pointer-events: none; border-radius: 50%;
+    background: radial-gradient(ellipse at center, rgba(205,220,255,0.5) 0%, rgba(205,220,255,0.18) 40%, rgba(205,220,255,0) 68%); }
+  #s1-v3-root .water { position: absolute; overflow: hidden; border-radius: 50%; }
+  #s1-v3-root .rip { position: absolute; border-radius: 50%; border: 3px solid rgba(225,240,255,0.8); opacity: 0; }
+  #s1-v3-root .sun { position: absolute; mix-blend-mode: soft-light; pointer-events: none; border-radius: 50%;
+    background: radial-gradient(ellipse at center, rgba(255,236,190,0.9) 0%, rgba(255,236,190,0) 70%); }
+  #s1-v3-root .year { position: absolute; left: 0; width: 1080px; top: 252px; text-align: center; font-family: "Baloo 2", sans-serif;
+    font-weight: 800; font-size: 96px; line-height: 1; color: #FFFFFF; letter-spacing: 0.04em;
+    text-shadow: 0 0 3px rgba(20,10,4,0.85), 0 3px 10px rgba(20,10,4,0.8), 0 0 28px rgba(20,10,4,0.6); }
+</style>
+
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <symbol id="s1-v3-handset" viewBox="0 0 24 24">
+      <path fill="#FFFFFF" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/>
+    </symbol>
+  </defs>
+</svg>
+
+
+<!-- SHOT 1 (0.00 to 4.37): fc-4x 3456x6144 shown 1080x1920 (x0.3125). Face box 1479,853,1138 -> 462.2,266.6,355.6.
+     Screen quad (frame px) TL 108,1340 TR 228,1340 BR 209,1444 BL 58,1444. One camera: still, pan+zoom to the phone, push into the screen. -->
+<div class="shot" id="s1-v3-s1">
+  <div class="cam" id="s1-v3-cam1">
+    <img src="assets/img/s1/silent/fc-4x.png" style="left:0;top:0;width:1080px;height:1920px" alt="" />
+    <div class="water" id="s1-v3-w1" style="left:850px;top:1035px;width:240px;height:100px"></div>
+    <img class="patch" id="s1-v3-irk" src="assets/img/s1/silent/patches/fc4x-irk.png" style="left:462.2px;top:266.6px;width:355.6px;height:355.6px" alt="" />
+    <img class="patch" id="s1-v3-glance" src="assets/img/s1/silent/patches/fc4x-irk-glance.png" style="left:462.2px;top:266.6px;width:355.6px;height:355.6px" alt="" />
+    <img class="patch" id="s1-v3-huff" src="assets/img/s1/silent/patches/fc4x-huff.png" style="left:462.2px;top:266.6px;width:355.6px;height:355.6px" alt="" />
+    <div class="abs" id="s1-v3-dark1" style="left:0;top:0;width:1080px;height:1920px;background:#000;opacity:0"></div>
+    <div class="glow" id="s1-v3-g1" style="left:-80px;top:1190px;width:460px;height:400px"></div>
+    <div class="call" id="s1-v3-call1"></div>
+  </div>
+</div>
+
+<!-- SHOTS 2 and 3 (4.10 to 9.80): tilt-4x 4096x6144 shown 1280x1920 (x1.25 per 1x px). Nani box (1x) 310,630,210 -> 387.5,787.5,262.5.
+     One element, one camera: medium window 680 wide at (147,300) 1x, hard cut 5.40 to the wide (864 at 80,0), push to 330 at (250,520). -->
+<div class="shot" id="s1-v3-s2">
+  <div class="cam" id="s1-v3-cam2">
+    <img src="assets/img/s1/silent/tilt-4x.png" style="left:0;top:0;width:1280px;height:1920px" alt="" />
+    <img class="patch" id="s1-v3-fading" src="assets/img/s1/silent/patches/nani4x-fading.png" style="left:387.5px;top:787.5px;width:262.5px;height:262.5px" alt="" />
+    <img class="patch" id="s1-v3-still" src="assets/img/s1/silent/patches/nani4x-still.png" style="left:387.5px;top:787.5px;width:262.5px;height:262.5px" alt="" />
+    <img class="patch" id="s1-v3-stillblink" src="assets/img/s1/silent/patches/nani4x-still-blink.png" style="left:387.5px;top:787.5px;width:262.5px;height:262.5px" alt="" />
+    <svg class="abs" id="s1-v3-leaf" style="left:0;top:0;width:40px;height:20px" viewBox="0 0 40 20">
+      <path d="M2 10 Q14 0 38 9 Q16 21 2 10 Z" fill="#7BA23F" stroke="#4E6E24" stroke-width="1.5"/>
+      <path d="M4 10 Q20 9 36 9" fill="none" stroke="#4E6E24" stroke-width="1.2"/>
+    </svg>
+  </div>
+</div>
+
+<!-- SHOT 4 (9.80 to 13.90): p4-sad 1223x2174 shown 1080 wide (x0.88307). Mouth/blink box 320,770,360 -> 282.6,680,317.9 -->
+<div class="shot" id="s1-v3-s3">
+  <div class="cam" id="s1-v3-cam3">
+    <img src="assets/img/s1/silent/p4-sad.png" style="left:0;top:0;width:1080px;height:1919.8px" alt="" />
+    <img class="patch" id="s1-v3-m1" src="assets/img/s1/silent/patches/p4-sad-m1.png" style="left:282.6px;top:680px;width:317.9px;height:317.9px" alt="" />
+    <img class="patch" id="s1-v3-m2" src="assets/img/s1/silent/patches/p4-sad-m2.png" style="left:282.6px;top:680px;width:317.9px;height:317.9px" alt="" />
+    <img class="patch" id="s1-v3-m3" src="assets/img/s1/silent/patches/p4-sad-m3.png" style="left:282.6px;top:680px;width:317.9px;height:317.9px" alt="" />
+    <img class="patch" id="s1-v3-p4blink" src="assets/img/s1/silent/patches/p4-sad-blink.png" style="left:282.6px;top:680px;width:317.9px;height:317.9px" alt="" />
+    <div class="sun" id="s1-v3-sun3" style="left:620px;top:1250px;width:460px;height:300px"></div>
+  </div>
+</div>
+
+<!-- SHOT 5 (13.90 to 16.10): p5 1224x2176 shown 1080 wide; p5-thumb-up on top until the press at 14.25 (hard cut). -->
+<div class="shot" id="s1-v3-s4">
+  <div class="cam" id="s1-v3-cam4">
+    <img src="assets/img/s1/silent/p5.png" style="left:0;top:0;width:1080px;height:1920px" alt="" />
+    <img id="s1-v3-thumbup" src="assets/img/s1/silent/p5-thumb-up.png" style="left:0;top:0;width:1080px;height:1920px" alt="" />
+  </div>
+  <div class="year" id="s1-v3-year">2025</div>
+</div>
+
+<script>
+(function () {
+  const q = (id) => document.querySelector('[id="s1-v3-' + id + '"]');
+  const tl = gsap.timeline({ paused: true, defaults: { immediateRender: false } });
+  const F = 1 / 30;
+  const jump = (el, a, b, t) => { tl.set(el, a, t); tl.fromTo(el, a, b, t); };
+  const easeIO = (T, tin, tout) => {
+    const a = tin / T, b = tout / T, v = 1 / (a / 2 + (1 - a - b) + b / 2);
+    return (t) => t < a ? v * t * t / (2 * a) : t < 1 - b ? v * (a / 2 + (t - a)) : 1 - v * (1 - t) * (1 - t) / (2 * b);
+  };
+  const fade = (el, from, to, t, frames) => tl.fromTo(el, { opacity: from }, { opacity: to, duration: frames * F, ease: "sine.inOut" }, t);
+  const blink = (el, t) => { fade(el, 0, 1, t, 3); fade(el, 1, 0, t + 5 * F, 3); };
+  const fr = (t) => Math.round(t * 30) / 30;
+
+  // Shots: S1 0 to 4.37 (Nani's shot fades in over it 4.10 to 4.37, the dissolve), S2 4.10 to 9.80, S3 to 13.90, S4 to 16.10
+  const sh = { s1: q("s1"), s2: q("s2"), s3: q("s3"), s4: q("s4") };
+  gsap.set(sh.s1, { opacity: 1 }); gsap.set(sh.s2, { opacity: 0 }); gsap.set(sh.s3, { opacity: 0 }); gsap.set(sh.s4, { opacity: 0 });
+  tl.fromTo(sh.s2, { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "none" }, 4.20);
+  tl.set(sh.s1, { opacity: 0 }, 4.45);
+  tl.set(sh.s2, { opacity: 0 }, 9.80); tl.set(sh.s3, { opacity: 1 }, 9.80);
+  tl.set(sh.s3, { opacity: 0 }, 13.90); tl.set(sh.s4, { opacity: 1 }, 13.90);
+  document.querySelectorAll('[id="s1-v3-root"] .patch').forEach((p) => gsap.set(p, { opacity: 0 }));
+
+  // ---- the call screen: flat 265x535 HTML corner-pinned to the drawn screen (homography as matrix3d); also returns the mapper
+  const CALL = '<div class="ring"></div><div class="ring pulse"></div><div class="avatar">A</div><div class="name">Amma</div>' +
+    '<div class="sub">calling...</div>' +
+    '<div class="btn" style="left:36px;background:#2FBF71"><svg viewBox="0 0 24 24"><use href="#s1-v3-handset"/></svg></div>' +
+    '<div class="btn" style="left:153px;background:#E5484D"><svg viewBox="0 0 24 24" style="transform:rotate(135deg)"><use href="#s1-v3-handset"/></svg></div>';
+  function pin(el, quad) {
+    const w = 265, h = 535;
+    const [[x0, y0], [x1, y1], [x2, y2], [x3, y3]] = quad;
+    const dx1 = x1 - x2, dx2 = x3 - x2, dy1 = y1 - y2, dy2 = y3 - y2, sx = x0 - x1 + x2 - x3, sy = y0 - y1 + y2 - y3;
+    const den = dx1 * dy2 - dx2 * dy1, g = (sx * dy2 - dx2 * sy) / den, k = (dx1 * sy - sx * dy1) / den;
+    const a = x1 - x0 + g * x1, b = x3 - x0 + k * x3, d = y1 - y0 + g * y1, e = y3 - y0 + k * y3;
+    const m = [a / w, d / w, 0, g / w, b / h, e / h, 0, k / h, 0, 0, 1, 0, x0, y0, 0, 1];
+    if (el) { el.innerHTML = CALL; el.style.transform = "matrix3d(" + m.map((v) => +v.toFixed(8)).join(",") + ")"; }
+    pin.last = "matrix3d(" + m.map((v) => +v.toFixed(8)).join(",") + ")";
+    return (u, v) => { const W = g * u / w + k * v / h + 1; return [(a * u / w + b * v / h + x0) / W, (d * u / w + e * v / h + y0) / W]; };
+  }
+  const QUAD = [[108, 1340], [228, 1340], [209, 1444], [58, 1444]];
+  const map = pin(q("call1"), QUAD);
+
+  // ---- camera: per-frame keys for a window {s, cx, cy} (zoom s, window centre in world px), zoom geometric, centre linear
+  function path(el, a, b, t0, t1, ease) {
+    const b0 = Math.round(t0 * 30), n = Math.round(t1 * 30) - b0;
+    for (let i = 0; i <= n; i++) {
+      const p = ease(i / n), s = a.s * Math.pow(b.s / a.s, p), cx = a.cx + (b.cx - a.cx) * p, cy = a.cy + (b.cy - a.cy) * p;
+      tl.set(el, { x: 540 - s * cx, y: 960 - s * cy, scale: s }, (b0 + i) / 30 + 0.002);
+    }
+  }
+  const put = (el, st) => gsap.set(el, { transformOrigin: "0 0", x: 540 - st.s * st.cx, y: 960 - st.s * st.cy, scale: st.s });
+
+  // shot 1: still to 1.50, pan + zoom to the phone 1.50 to 3.60 (window x 0..360, y 1071..1711), near-hold, push into the screen
+  const c1 = q("cam1");
+  const A00 = { s: 1, cx: 530, cy: 960 }, A0 = { s: 1.02, cx: 520, cy: 960 }, A1 = { s: 3, cx: 180, cy: 1391 }, A2 = { s: 3.03, cx: 180, cy: 1391 };
+  const [ax, ay] = map(132.5, 118);                         // the avatar centre on the frame
+  const DX = 426, DY = 691, S3 = 5.2, S4 = 5.35;           // where Nani's face centre sits in her medium
+  const anchor = (s) => ({ s, cx: (540 - DX) / s + ax, cy: (960 - DY) / s + ay });
+  put(c1, A00);
+  path(c1, A00, A0, 0, 1.50, (t) => 0.5 - 0.5 * Math.cos(Math.PI * t));
+  path(c1, A0, A1, 1.50, 3.60, easeIO(2.1, 0.7, 0.6));
+  path(c1, A1, A2, 3.60, 3.85, (t) => t * t * (3 - 2 * t));
+  // one continuous ease-in dive into the screen (image + overlay are one wrapper): the screen quad overfills the frame at 4.20
+  path(c1, A2, { s: 26, cx: 150.75, cy: 1392 }, 3.85, 4.20, (t) => t * t);
+  // text, ring, buttons and circle fade to plain dark 3.95 to 4.20 (linear: under 0.15 per frame); Nani dissolves in 4.20 to 4.45
+  const call1el = q("call1");
+  tl.fromTo(call1el.querySelectorAll(".ring, .avatar, .name, .sub, .btn"), { opacity: 1 }, { opacity: 0, duration: 0.25, ease: "none" }, 3.95);
+  tl.fromTo(q("dark1"), { opacity: 0 }, { opacity: 0.3, duration: 0.3, ease: "sine.in" }, 3.90);
+
+  // Mummy's face: irk from frame 0; glance 0.45; huff 1.00; flat (the baked base) 1.30 to 1.50
+  gsap.set(q("irk"), { opacity: 1 });
+  fade(q("glance"), 0, 1, 0.45, 4); tl.set(q("irk"), { opacity: 0 }, fr(0.45 + 4 * F));
+  fade(q("huff"), 0, 1, 1.00, 4); tl.set(q("glance"), { opacity: 0 }, fr(1.00 + 4 * F));
+  fade(q("huff"), 1, 0, 1.30, 6);
+
+  // glow and ring pulse per buzz (0.00, 1.20, 2.45) and the first tring 3.95
+  const g1 = q("g1");
+  gsap.set(g1, { opacity: 1 });
+  const GL = [[0.00, 0.85], [1.20, 0.85], [2.45, 0.85]];
+  GL.forEach(([b, d], i) => {
+    if (i > 0) tl.fromTo(g1, { opacity: 0.3 }, { opacity: 1, duration: 0.12, ease: "sine.out" }, b);
+    tl.fromTo(g1, { opacity: 1 }, { opacity: i === 2 ? 0.14 : 0.3, duration: 0.5, ease: "sine.inOut" }, b + d);
+  });
+  tl.fromTo(g1, { opacity: 0.14 }, { opacity: 0.2, duration: 0.15, ease: "sine.out" }, 3.95);
+  const call1 = q("call1");
+  gsap.set(call1, { filter: "brightness(1.6)" });
+  [0.00, 1.20, 2.45].forEach((b, i) => {
+    if (i > 0) tl.fromTo(call1, { filter: "brightness(1)" }, { filter: "brightness(1.6)", duration: 0.1, ease: "sine.out" }, b);
+    tl.fromTo(call1, { filter: "brightness(1.6)" }, { filter: "brightness(1)", duration: 0.6, ease: "sine.inOut" }, b + 0.25);
+  });
+  const pulse = q("call1").querySelector(".pulse");
+  gsap.set(pulse, { opacity: 0.85, scale: 1 });
+  [0.00, 0.40, 1.20, 1.60, 2.45, 2.85].forEach((t) => jump(pulse, { opacity: 0.85, scale: 1 }, { opacity: 0, scale: 1.25, duration: 0.5, ease: "sine.out" }, t));
+
+  // ---- water ripples (clipped to the water): drip 0.60, stir 1.40 and 1.60, the scrub 2.10
+  function ripples(cont, cx, cy, w, h, times, life) {
+    times.forEach((t) => {
+      const r = document.createElement("div"); r.className = "rip";
+      r.style.cssText = "left:" + (cx - w / 2) + "px;top:" + (cy - h / 2) + "px;width:" + w + "px;height:" + h + "px";
+      cont.appendChild(r);
+      gsap.set(r, { opacity: 0, scale: 0.2 });
+      jump(r, { opacity: 0.8, scale: 0.2 }, { opacity: 0, scale: 1.0, duration: life, ease: "sine.out" }, t);
+    });
+  }
+  ripples(q("w1"), 190, 55, 170, 60, [0.60, 1.40, 1.60, 2.10], 1.1);
+
+  // ---- shots 2 and 3: the tilt image (world px = 1.25 x the 1x px)
+  const c2 = q("cam2");
+  // height of a window w wide is w*1920/1080; centre y = y + h/2
+  const W = (x, y, w) => ({ s: 1080 / (1.25 * w), cx: 1.25 * (x + w / 2), cy: 1.25 * (y + (w * 1920 / 1080) / 2) });
+  const MED = W(147, 300, 680), MED2 = Object.assign({}, W(147, 300, 680), { s: 1080 / (1.25 * 667) }), WIDE = W(80, 0, 864), FACE = W(250, 520, 330);
+  put(c2, MED);
+  path(c2, MED, WIDE, 4.45, 5.40, easeIO(0.95, 0.4, 0.5));
+  path(c2, WIDE, FACE, 5.90, 9.50, easeIO(3.6, 0.8, 1.0));
+  // Nani's face: smile (base) -> fading 7.40 (8 frames) -> still 8.15 (6 frames); blink 9.30
+  fade(q("fading"), 0, 1, 7.40, 8);
+  fade(q("still"), 0, 1, 8.15, 6); tl.set(q("fading"), { opacity: 0 }, fr(8.15 + 6 * F));
+  blink(q("stillblink"), 9.30);
+  // a neem leaf drifts through the wide 5.50 to 6.80 (world px)
+  const leaf = q("leaf");
+  gsap.set(leaf, { x: 880, y: 330, rotation: -20, opacity: 0 });
+  tl.set(leaf, { opacity: 1 }, 5.50);
+  tl.fromTo(leaf, { y: 330 }, { y: 700, duration: 1.3, ease: "sine.in" }, 5.50);
+  tl.fromTo(leaf, { x: 880, rotation: -20 }, { x: 850, rotation: 25, duration: 0.45, ease: "sine.inOut" }, 5.50);
+  tl.fromTo(leaf, { x: 850, rotation: 25 }, { x: 890, rotation: -15, duration: 0.45, ease: "sine.inOut" }, 5.95);
+  tl.fromTo(leaf, { x: 890, rotation: -15 }, { x: 870, rotation: 10, duration: 0.4, ease: "sine.inOut" }, 6.40);
+  tl.fromTo(leaf, { opacity: 1 }, { opacity: 0, duration: 0.2, ease: "sine.in" }, 6.60);
+
+  // ---- shot 4: p4-sad, micro drift, lip flap from nani.wav (placed at 9.93 -> frame 298), blink 11.45
+  const c3 = q("cam3");
+  gsap.set(c3, { transformOrigin: "442px 839px", scale: 1.0 });
+  tl.fromTo(c3, { scale: 1.0 }, { scale: 1.03, duration: 4.1, ease: "sine.inOut" }, 9.80);
+  const FLAP0 = [0, 0, 0, 0, 0, 1, 1, 2, 2, 3, 3, 2, 2, 3, 3, 1, 1, 3, 3, 3, 3, 1, 1, 2, 2, 2, 2, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 3, 3, 2, 2, 1, 1, 3, 3, 1, 1, 1, 1, 3, 3, 3, 3, 2, 2, 2, 2, 1, 1, 2, 2, 3, 3, 3, 3, 1, 1, 3, 3, 2, 2, 2, 2, 3, 3, 1, 1, 2, 2, 2, 2, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0];
+  const FLAP = FLAP0.map((v, i) => { const t = (298 + i) / 30; return (v === 3 && t >= 12.30 && t <= 13.13 && i % 4 !== 0) ? 2 : v; });
+  const mouths = [null, q("m1"), q("m2"), q("m3")];
+  let prev = 0;
+  FLAP.forEach((st, i) => {
+    if (st === prev) return;
+    prev = st;
+    const t = (298 + i) / 30 + 0.002;
+    mouths.forEach((m, k) => { if (m) tl.set(m, { opacity: k === st ? 1 : 0 }, t); });
+  });
+  blink(q("p4blink"), 11.45);
+  const sun = q("sun3");
+  gsap.set(sun, { opacity: 0.25, x: 0 });
+  tl.fromTo(sun, { x: 0 }, { x: -40, duration: 4.1, ease: "sine.inOut" }, 9.80);
+  for (let i = 0; i < 3; i++) { const t = 9.80 + i * 1.37, d = 0.68; tl.fromTo(sun, { opacity: 0.25 }, { opacity: 0.5, duration: d, ease: "sine.inOut" }, t); tl.fromTo(sun, { opacity: 0.5 }, { opacity: 0.25, duration: d, ease: "sine.inOut" }, t + d); }
+
+  // ---- shot 5: thumb above the rim, hard cut to the press 14.25; push 1.00 to 1.05; "2025"
+  const c4 = q("cam4");
+  gsap.set(c4, { transformOrigin: "577px 1076px", scale: 1.0 });
+  tl.fromTo(c4, { scale: 1.0 }, { scale: 1.05, duration: 2.0, ease: easeIO(2.0, 0.5, 0.7) }, 13.90);
+  gsap.set(q("thumbup"), { opacity: 1 });
+  tl.set(q("thumbup"), { opacity: 0 }, 14.25);
+  const yr = q("year");
+  gsap.set(yr, { opacity: 0 });
+  fade(yr, 0, 1, 14.45, 7.5);
+  fade(yr, 1, 0, 15.95, 3);
+
+  window.__timelines = window.__timelines || {};
+  window.__timelines["s1-v3"] = tl;
+})();
+</script>
+</div>
+</template>

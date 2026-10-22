@@ -1,0 +1,310 @@
+<template id="s1-silent-template">
+<div id="s1-silent-root" data-composition-id="s1-silent" data-width="1080" data-height="1920">
+<style>
+  @font-face { font-family: "Baloo 2"; font-weight: 600; src: url("assets/fonts/baloo2-latin-600.woff2") format("woff2"); }
+  @font-face { font-family: "Baloo 2"; font-weight: 800; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); }
+  [id="s1-silent-root"] { position: absolute; inset: 0; overflow: hidden; background: #1c140e; }
+  #s1-silent-root .shot { position: absolute; inset: 0; overflow: hidden; }
+  #s1-silent-root .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  #s1-silent-root .cam img { position: absolute; display: block; }
+  #s1-silent-root .abs { position: absolute; }
+  #s1-silent-root .patch { opacity: 0; }
+
+  /* our own call screen (no app, no brand, no number), drawn flat at 265x535, then corner-pinned with matrix3d */
+  #s1-silent-root .call { position: absolute; left: 0; top: 0; width: 265px; height: 535px; border-radius: 26px; overflow: hidden;
+    transform-origin: 0 0; background: linear-gradient(180deg, #1d2333 0%, #11141d 55%, #0b0d12 100%); font-family: "Baloo 2", sans-serif; }
+  #s1-silent-root .call .ring { position: absolute; left: 66.5px; top: 52px; width: 132px; height: 132px; border-radius: 50%; border: 6px solid #F2A93B; }
+  #s1-silent-root .call .avatar { position: absolute; left: 76.5px; top: 62px; width: 112px; height: 112px; border-radius: 50%;
+    background: radial-gradient(circle at 40% 35%, #6b4a3a 0%, #45302a 70%); color: #F6E7D3; font-weight: 800; font-size: 64px;
+    line-height: 112px; text-align: center; }
+  #s1-silent-root .call .name { position: absolute; left: 0; right: 0; top: 200px; text-align: center; color: #FFFFFF;
+    font-weight: 800; font-size: 84px; line-height: 1; letter-spacing: -0.01em; }
+  #s1-silent-root .call .sub { position: absolute; left: 0; right: 0; top: 294px; text-align: center; color: #A3ACBE;
+    font-weight: 600; font-size: 34px; line-height: 1; }
+  #s1-silent-root .call .btn { position: absolute; top: 398px; width: 76px; height: 76px; border-radius: 50%; }
+  #s1-silent-root .call .btn svg { position: absolute; left: 19px; top: 19px; width: 38px; height: 38px; }
+  #s1-silent-root .glow { position: absolute; mix-blend-mode: screen; pointer-events: none; border-radius: 50%;
+    background: radial-gradient(ellipse at center, rgba(205,220,255,0.5) 0%, rgba(205,220,255,0.18) 40%, rgba(205,220,255,0) 68%); }
+  #s1-silent-root .water { position: absolute; overflow: hidden; border-radius: 50%; }
+  #s1-silent-root .rip { position: absolute; border-radius: 50%; border: 3px solid rgba(225,240,255,0.8); opacity: 0; }
+  #s1-silent-root .sun { position: absolute; mix-blend-mode: soft-light; pointer-events: none; border-radius: 50%;
+    background: radial-gradient(ellipse at center, rgba(255,236,190,0.9) 0%, rgba(255,236,190,0) 70%); }
+  #s1-silent-root .year { position: absolute; left: 0; width: 1080px; top: 252px; text-align: center; font-family: "Baloo 2", sans-serif;
+    font-weight: 800; font-size: 96px; line-height: 1; color: #FFFFFF; letter-spacing: 0.04em;
+    text-shadow: 0 0 3px rgba(20,10,4,0.85), 0 3px 10px rgba(20,10,4,0.8), 0 0 28px rgba(20,10,4,0.6); }
+</style>
+
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <symbol id="s1-silent-handset" viewBox="0 0 24 24">
+      <path fill="#FFFFFF" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- SHOT 1 (0.00 to 1.60): f0 1215x2160 shown 1080x1920 (x0.88889). Screen quad TL 250.7,1136.0 TR 545.8,1135.1 BR 620.4,1433.8 BL 173.3,1433.8 -->
+<div class="shot" id="s1-silent-s1">
+  <div class="cam" id="s1-silent-cam1">
+    <!-- the whole panel sits 40 px lower (QA: her forehead clears y 230; the screen still ends above y 1480). The 40 px of sky
+         left at the top is filled by a vertically mirrored copy of the panel's own top edge (sky and leaves only). -->
+    <div class="abs" id="s1-silent-shift1" style="left:0;top:0;width:1080px;height:1920px;transform:translateY(40px)">
+      <img src="assets/img/s1/silent/f0-flip-fill.png" style="left:0;top:-1920px;width:1080px;height:1920px;transform:scaleY(-1)" alt="" />
+      <img src="assets/img/s1/silent/shot1-f0.png" style="left:0;top:0;width:1080px;height:1920px" alt="" />
+      <div class="water" id="s1-silent-w1" style="left:590px;top:728px;width:360px;height:64px"></div>
+      <div class="glow" id="s1-silent-g1" style="left:60px;top:1000px;width:680px;height:560px"></div>
+      <div class="call" id="s1-silent-call1"></div>
+    </div>
+  </div>
+</div>
+
+<!-- SHOTS 2 and 3 (1.60 to 7.80): fc 1215x2160 shown 1080x1920 (x0.88889). Face box 520,300,400 -> 462.2,266.7,355.6.
+     Phone screen TL 120.9,1336.0  TR 216.9,1338.7  BR 192.0,1446.2  BL 64.9,1443.6. Shot 3 is a second copy of the same panel
+     that picks up the camera where shot 2 ends (1.05), so the 5.80 cut is invisible: the beat change is her face. -->
+<div class="shot" id="s1-silent-s2">
+  <div class="cam" id="s1-silent-cam2">
+    <img src="assets/img/s1/silent/fc.png" style="left:0;top:0;width:1080px;height:1920px" alt="" />
+    <div class="water" id="s1-silent-w2" style="left:850px;top:1035px;width:240px;height:100px"></div>
+    <img class="patch" id="s1-silent-glance" src="assets/img/s1/silent/patches/fc-glance.png" style="left:462.2px;top:266.7px;width:355.6px;height:355.6px" alt="" />
+    <img class="patch" id="s1-silent-hes" src="assets/img/s1/silent/patches/fc-hesitate.png" style="left:462.2px;top:266.7px;width:355.6px;height:355.6px" alt="" />
+    <img class="patch" id="s1-silent-glanceblink" src="assets/img/s1/silent/patches/fc-glance-blink.png" style="left:462.2px;top:266.7px;width:355.6px;height:355.6px" alt="" />
+    <img class="patch" id="s1-silent-hesblink" src="assets/img/s1/silent/patches/fc-hesitate-blink.png" style="left:462.2px;top:266.7px;width:355.6px;height:355.6px" alt="" />
+    <div class="glow" id="s1-silent-g2" style="left:20px;top:1290px;width:240px;height:210px"></div>
+    <div class="call" id="s1-silent-call2"></div>
+  </div>
+</div>
+
+<div class="shot" id="s1-silent-s3">
+  <div class="cam" id="s1-silent-cam3">
+    <img src="assets/img/s1/silent/fc-b.png" style="left:0;top:0;width:1080px;height:1920px" alt="" />
+    <div class="water" id="s1-silent-w3" style="left:850px;top:1035px;width:240px;height:100px"></div>
+    <img class="patch" id="s1-silent-hes3" src="assets/img/s1/silent/patches/fc-hesitate-b.png" style="left:462.2px;top:266.7px;width:355.6px;height:355.6px" alt="" />
+    <img class="patch" id="s1-silent-guilt" src="assets/img/s1/silent/patches/fc-guilt.png" style="left:462.2px;top:266.7px;width:355.6px;height:355.6px" alt="" />
+    <img class="patch" id="s1-silent-guiltblink" src="assets/img/s1/silent/patches/fc-guilt-blink.png" style="left:462.2px;top:266.7px;width:355.6px;height:355.6px" alt="" />
+    <img class="patch" id="s1-silent-busyblink" src="assets/img/s1/silent/patches/fc-busy-blink.png" style="left:462.2px;top:266.7px;width:355.6px;height:355.6px" alt="" />
+    <div class="glow" id="s1-silent-g3" style="left:20px;top:1290px;width:240px;height:210px"></div>
+    <div class="call" id="s1-silent-call3"></div>
+  </div>
+</div>
+
+<!-- SHOT 4 (7.80 to 9.30): w1 1222x2173 shown 1080 wide. Phone glow ~ (196,1477). -->
+<div class="shot" id="s1-silent-s4">
+  <div class="cam" id="s1-silent-cam4">
+    <img src="assets/img/s1/silent/w1.png" style="left:0;top:0;width:1080px;height:1920.5px" alt="" />
+    <div class="water" id="s1-silent-w4" style="left:590px;top:1202px;width:210px;height:40px"></div>
+    <div class="glow" id="s1-silent-g4" style="left:110px;top:1415px;width:170px;height:125px"></div>
+    <div class="call" id="s1-silent-call4"></div>
+  </div>
+</div>
+
+<!-- SHOT 5 (9.30 to 11.60): m5 tilt full height. tilt-2x 2048x3072 = the 1024x1536 image x2. Window 864x1536 (1x) at x 80,
+     shown x1.25: image 1280x1920, left -100. Nani face box (1x) 310,630,210 -> 287.5,787.5,262.5 -->
+<div class="shot" id="s1-silent-s5">
+  <div class="cam" id="s1-silent-cam5">
+    <img src="assets/img/s1/silent/tilt-2x.jpg" style="left:-100px;top:0;width:1280px;height:1920px" alt="" />
+    <img id="s1-silent-hope5" src="assets/img/s1/silent/patches/hope.png" style="left:287.5px;top:787.5px;width:262.5px;height:262.5px" alt="" />
+    <img class="patch" id="s1-silent-hope5blink" src="assets/img/s1/silent/patches/hope-blink.png" style="left:287.5px;top:787.5px;width:262.5px;height:262.5px" alt="" />
+    <svg class="abs" id="s1-silent-leaf" style="left:0;top:0;width:40px;height:20px" viewBox="0 0 40 20">
+      <path d="M2 10 Q14 0 38 9 Q16 21 2 10 Z" fill="#7BA23F" stroke="#4E6E24" stroke-width="1.5"/>
+      <path d="M4 10 Q20 9 36 9" fill="none" stroke="#4E6E24" stroke-width="1.2"/>
+    </svg>
+    <div class="sun" id="s1-silent-sun5" style="left:500px;top:1150px;width:520px;height:300px"></div>
+  </div>
+</div>
+
+<!-- SHOT 6 (11.60 to 14.70): the same image cut in on its axis. Window 680x1209 (1x) at x 147, y 300, shown x1.5881:
+     image 1626.1x2439.2, left -233.4, top -476.4. Face box -> 258.9,524.0,333.5 -->
+<div class="shot" id="s1-silent-s6">
+  <div class="cam" id="s1-silent-cam6">
+    <img src="assets/img/s1/silent/tilt-2x-med.jpg" style="left:-233.4px;top:-476.4px;width:1626.1px;height:2439.2px" alt="" />
+    <img id="s1-silent-hope6" src="assets/img/s1/silent/patches/hope-med.png" style="left:258.9px;top:524px;width:333.5px;height:333.5px" alt="" />
+    <img class="patch" id="s1-silent-still6" src="assets/img/s1/silent/patches/still.png" style="left:258.9px;top:524px;width:333.5px;height:333.5px" alt="" />
+    <img class="patch" id="s1-silent-still6blink" src="assets/img/s1/silent/patches/still-blink.png" style="left:258.9px;top:524px;width:333.5px;height:333.5px" alt="" />
+    <div class="sun" id="s1-silent-sun6" style="left:560px;top:1250px;width:560px;height:340px"></div>
+  </div>
+</div>
+
+<!-- SHOT 7 (14.70 to 16.30): p4 clay hands 1223x2174 shown 1080 wide (x0.88307). P4 blink at 282.6,680,317.9 -->
+<div class="shot" id="s1-silent-s7">
+  <div class="cam" id="s1-silent-cam7">
+    <img src="assets/img/s1/silent/shot8-p4.png" style="left:0;top:0;width:1080px;height:1919.8px" alt="" />
+    <img class="patch" id="s1-silent-p4blink" src="assets/img/s1/mouths/p4-nani/blink.png" style="left:282.6px;top:680px;width:317.9px;height:317.9px" alt="" />
+    <div class="sun" id="s1-silent-sun7" style="left:620px;top:1250px;width:460px;height:300px"></div>
+  </div>
+</div>
+
+<!-- SHOT 8 (16.30 to 18.30): p5 1224x2176 shown 1080 wide. -->
+<div class="shot" id="s1-silent-s8">
+  <div class="cam" id="s1-silent-cam8">
+    <img src="assets/img/s1/silent/shot9-p5.png" style="left:0;top:0;width:1080px;height:1920px" alt="" />
+  </div>
+  <div class="year" id="s1-silent-year">2025</div>
+</div>
+
+<script>
+(function () {
+  const q = (id) => document.querySelector('[id="s1-silent-' + id + '"]');
+  const tl = gsap.timeline({ paused: true, defaults: { immediateRender: false } });
+  const F = 1 / 30;
+  // a tween whose start differs from the state before it: set first, so a seek back reverts it cleanly
+  const jump = (el, a, b, t) => { tl.set(el, a, t); tl.fromTo(el, a, b, t); };
+  // continuous speed curve: ease in over tin, cruise, ease out over tout (seconds of a move of length T)
+  const easeIO = (T, tin, tout) => {
+    const a = tin / T, b = tout / T, v = 1 / (a / 2 + (1 - a - b) + b / 2);
+    return (t) => t < a ? v * t * t / (2 * a) : t < 1 - b ? v * (a / 2 + (t - a)) : 1 - v * (1 - t) * (1 - t) / (2 * b);
+  };
+  // fade one layer, never a pop
+  const fade = (el, from, to, t, frames) => tl.fromTo(el, { opacity: from }, { opacity: to, duration: frames * F, ease: "sine.inOut" }, t);
+  // a blink: in 3 frames, hold 2, out 3
+  const blink = (el, t) => { fade(el, 0, 1, t, 3); fade(el, 1, 0, t + 5 * F, 3); };
+
+  // Cuts (STORYBOARD-S1-silent, revision 3, 18.3 s)
+  const T = [0, 1.60, 5.80, 7.80, 9.30, 11.60, 14.70, 16.30, 18.30];
+  const shots = [1, 2, 3, 4, 5, 6, 7, 8].map((n) => q("s" + n));
+  shots.forEach((s, i) => gsap.set(s, { opacity: i === 0 ? 1 : 0 }));
+  for (let i = 1; i < 8; i++) { tl.set(shots[i - 1], { opacity: 0 }, T[i]); tl.set(shots[i], { opacity: 1 }, T[i]); }
+  document.querySelectorAll('[id="s1-silent-root"] .patch').forEach((p) => gsap.set(p, { opacity: 0 }));
+
+  // ---- call screens: flat 265x535 HTML corner-pinned to each drawn screen (homography as matrix3d)
+  const CALL = '<div class="ring"></div><div class="ring pulse"></div><div class="avatar">A</div><div class="name">Amma</div>' +
+    '<div class="sub">calling...</div>' +
+    '<div class="btn" style="left:36px;background:#2FBF71"><svg viewBox="0 0 24 24"><use href="#s1-silent-handset"/></svg></div>' +
+    '<div class="btn" style="left:153px;background:#E5484D"><svg viewBox="0 0 24 24" style="transform:rotate(135deg)"><use href="#s1-silent-handset"/></svg></div>';
+  function pin(el, quad) {            // quad: TL, TR, BR, BL in frame px
+    const w = 265, h = 535;
+    const [[x0, y0], [x1, y1], [x2, y2], [x3, y3]] = quad;
+    const dx1 = x1 - x2, dx2 = x3 - x2, dy1 = y1 - y2, dy2 = y3 - y2, sx = x0 - x1 + x2 - x3, sy = y0 - y1 + y2 - y3;
+    const den = dx1 * dy2 - dx2 * dy1, g = (sx * dy2 - dx2 * sy) / den, k = (dx1 * sy - sx * dy1) / den;
+    const a = x1 - x0 + g * x1, b = x3 - x0 + k * x3, d = y1 - y0 + g * y1, e = y3 - y0 + k * y3;
+    const m = [a / w, d / w, 0, g / w, b / h, e / h, 0, k / h, 0, 0, 1, 0, x0, y0, 0, 1];
+    el.innerHTML = CALL;
+    el.style.transform = "matrix3d(" + m.map((v) => +v.toFixed(8)).join(",") + ")";
+  }
+  pin(q("call1"), [[250.7, 1136.0], [545.8, 1135.1], [620.4, 1433.8], [173.3, 1433.8]]);
+  pin(q("call2"), [[120.9, 1336.0], [216.9, 1338.7], [192.0, 1446.2], [64.9, 1443.6]]);
+  pin(q("call3"), [[120.9, 1336.0], [216.9, 1338.7], [192.0, 1446.2], [64.9, 1443.6]]);
+  pin(q("call4"), [[205.0, 1449.4], [241.3, 1452.9], [190.0, 1503.3], [148.5, 1501.6]]);
+
+  // ---- the buzz (call lit the whole time it rings; it ends off screen at 13.20, in shot 6): glow + ring pulse per buzz
+  const BUZZ = [0.00, 1.65, 3.30, 4.95, 6.60, 8.25];
+  const glows = [[q("g1"), 0, 1.60], [q("g2"), 1.60, 5.80], [q("g3"), 5.80, 7.80], [q("g4"), 7.80, 9.30]];
+  glows.forEach(([g, a, z]) => {
+    gsap.set(g, { opacity: BUZZ.some((b) => b <= a && a < b + 0.9) ? 0.8 : 0.3 });
+    BUZZ.forEach((b) => {
+      if (b + 0.9 <= a || b >= z) return;
+      if (b > a) tl.fromTo(g, { opacity: 0.3 }, { opacity: 0.8, duration: 0.15, ease: "sine.out" }, b);
+      if (b + 0.9 < z) tl.fromTo(g, { opacity: 0.8 }, { opacity: 0.3, duration: 0.5, ease: "sine.inOut" }, b + 0.9);
+    });
+  });
+  document.querySelectorAll('[id^="s1-silent-call"] .pulse').forEach((p) => gsap.set(p, { opacity: 0, scale: 1 }));
+  const pulse1 = q("call1").querySelector(".pulse"), pulse2 = q("call2").querySelector(".pulse"), pulse3 = q("call3").querySelector(".pulse"), pulse4 = q("call4").querySelector(".pulse");
+  gsap.set(pulse1, { opacity: 0.85, scale: 1 });
+  [[pulse1, 0.00], [pulse1, 0.40], [pulse2, 1.65], [pulse2, 2.05], [pulse2, 3.30], [pulse2, 3.70], [pulse2, 4.95], [pulse2, 5.35], [pulse3, 6.60], [pulse3, 7.00], [pulse4, 8.25], [pulse4, 8.65]]
+    .forEach(([p, t]) => jump(p, { opacity: 0.85, scale: 1 }, { opacity: 0, scale: 1.25, duration: 0.5, ease: "sine.out" }, t));
+
+  // ---- water: slow ripple rings around her hand in the bucket (clipped to the water)
+  function ripples(cont, cx, cy, w, h, times, life) {
+    times.forEach((t) => {
+      const r = document.createElement("div"); r.className = "rip";
+      r.style.cssText = "left:" + (cx - w / 2) + "px;top:" + (cy - h / 2) + "px;width:" + w + "px;height:" + h + "px";
+      cont.appendChild(r);
+      gsap.set(r, { opacity: 0, scale: 0.2 });
+      jump(r, { opacity: 0.8, scale: 0.2 }, { opacity: 0, scale: 1.0, duration: life, ease: "sine.out" }, t);
+    });
+  }
+  ripples(q("w1"), 200, 32, 260, 48, [0.10, 0.85, 1.00], 1.0);                          // drip at 1.00
+  ripples(q("w2"), 190, 55, 170, 60, [1.70, 2.55, 3.40, 4.25, 5.10], 1.2);
+  ripples(q("w3"), 190, 55, 170, 60, [5.85, 6.00, 6.55, 7.10, 7.50], 0.9);           // splash 5.85, scrub
+  ripples(q("w4"), 120, 18, 160, 28, [7.85, 8.45, 9.00], 0.9);
+
+  // ---- shot 1: panel shifted 40 px down (hairline y ~240, screen bottom y ~1474). Only 11 px of slack remain between the
+  // y 230 and y 1480 lines, so the push is 1.00 to 1.008 about the midpoint (hairline 230.3, screen bottom 1479.2 at the end).
+  const c1 = q("cam1");
+  gsap.set(c1, { transformOrigin: "540px 820px", scale: 1.0 });
+  tl.fromTo(c1, { scale: 1.0 }, { scale: 1.008, duration: 1.6, ease: easeIO(1.6, 0.4, 0.5) }, 0);
+
+  // ---- shot 2: eyes down (base) at the cut, glance 2.00, blink 2.6, hesitate 3.10, blink 4.9.
+  // Push from the first frame: 1.00 to 1.05, 1.60 to 5.80, anchored at the phone (x 141) and y 900 so her face top stays
+  // below y 230 (235 at the end) and the screen above y 1480 (1477.5). 1.10 would push one of them out of the safe band.
+  const c2 = q("cam2");
+  gsap.set(c2, { transformOrigin: "141px 900px", scale: 1.0 });
+  tl.fromTo(c2, { scale: 1.0 }, { scale: 1.05, duration: 4.2, ease: easeIO(4.2, 0.8, 0.9) }, 1.60);
+  fade(q("glance"), 0, 1, 2.00, 5);
+  blink(q("glanceblink"), 2.60);
+  fade(q("hes"), 0, 1, 3.10, 5);
+  tl.set(q("glance"), { opacity: 0 }, 3.10 + 5 * F);
+  blink(q("hesblink"), 4.90);
+
+  // ---- shot 3: same panel, camera continues (1.05 eases back to 1.03 as she turns back to the work);
+  // eyes down, guilt flick 6.70 to 7.30 (eased), its blink, back to the busy base
+  const c3 = q("cam3");
+  gsap.set(c3, { transformOrigin: "141px 900px", scale: 1.05 });
+  tl.fromTo(c3, { scale: 1.05 }, { scale: 1.03, duration: 2.0, ease: "sine.inOut" }, 5.80);
+  tl.set(q("hes3"), { opacity: 1 }, 5.80);
+  fade(q("hes3"), 1, 0, 5.85, 6);                // her face eases from the hesitation back down to the diyas
+  fade(q("guilt"), 0, 1, 6.70, 5);
+  fade(q("guiltblink"), 0, 1, 7.30, 3);
+  tl.set(q("guilt"), { opacity: 0 }, 7.30 + 3 * F);
+  fade(q("guiltblink"), 1, 0, 7.30 + 5 * F, 4);
+
+  // ---- shot 4: wide, micro drift
+  const c4 = q("cam4");
+  gsap.set(c4, { transformOrigin: "640px 960px", scale: 1.0 });
+  tl.fromTo(c4, { scale: 1.0 }, { scale: 1.03, duration: 1.5, ease: "sine.inOut" }, 7.80);
+
+  // ---- shot 5: pull-back 1.04 to 1.00 around Nani (9.3 to 11.4); hope; blink 10.6; a neem leaf 9.8 to 11.3
+  const c5 = q("cam5");
+  gsap.set(c5, { transformOrigin: "419px 919px", scale: 1.04 });
+  tl.fromTo(c5, { scale: 1.04 }, { scale: 1.0, duration: 2.1, ease: easeIO(2.1, 0.6, 0.8) }, 9.30);
+  blink(q("hope5blink"), 10.60);
+  const leaf = q("leaf");
+  gsap.set(leaf, { x: 720, y: 560, rotation: -20, opacity: 0 });
+  tl.set(leaf, { opacity: 1 }, 9.80);
+  tl.fromTo(leaf, { y: 560 }, { y: 1150, duration: 1.5, ease: "sine.in" }, 9.80);
+  tl.fromTo(leaf, { x: 720, rotation: -20 }, { x: 690, rotation: 25, duration: 0.5, ease: "sine.inOut" }, 9.80);
+  tl.fromTo(leaf, { x: 690, rotation: 25 }, { x: 728, rotation: -15, duration: 0.5, ease: "sine.inOut" }, 10.30);
+  tl.fromTo(leaf, { x: 728, rotation: -15 }, { x: 705, rotation: 10, duration: 0.5, ease: "sine.inOut" }, 10.80);
+  tl.fromTo(leaf, { opacity: 1 }, { opacity: 0, duration: 0.25, ease: "sine.in" }, 11.05);
+
+  // dappled sun breathing on the earth (whole overlay, nothing of the drawing moves)
+  function sun(el, a, z) {
+    gsap.set(el, { opacity: 0.25, x: 0 });
+    tl.fromTo(el, { x: 0 }, { x: -40, duration: z - a, ease: "sine.inOut" }, a);
+    const n = Math.max(1, Math.round((z - a) / 1.2));
+    for (let i = 0; i < n; i++) {
+      const t = a + i * (z - a) / n, d = (z - a) / n / 2;
+      tl.fromTo(el, { opacity: 0.25 }, { opacity: 0.5, duration: d, ease: "sine.inOut" }, t);
+      tl.fromTo(el, { opacity: 0.5 }, { opacity: 0.25, duration: d, ease: "sine.inOut" }, t + d);
+    }
+  }
+  sun(q("sun5"), 9.30, 11.60); sun(q("sun6"), 11.60, 14.70); sun(q("sun7"), 14.70, 16.30);
+
+  // ---- shot 6: medium; the last ring, dead line 13.20; still patch 13.35 (crossfade), blink 14.2
+  const c6 = q("cam6");
+  gsap.set(c6, { transformOrigin: "425px 691px", scale: 1.0 });
+  tl.fromTo(c6, { scale: 1.0 }, { scale: 1.03, duration: 3.1, ease: "sine.inOut" }, 11.60);
+  fade(q("still6"), 0, 1, 13.35, 5);
+  tl.set(q("hope6"), { opacity: 0 }, 13.35 + 5 * F);
+  gsap.set(q("hope6"), { opacity: 1 });
+  blink(q("still6blink"), 14.20);
+
+  // ---- shot 7: phone in her lap, the small smile; drift to 1.03, blink 15.6
+  const c7 = q("cam7");
+  gsap.set(c7, { transformOrigin: "442px 839px", scale: 1.0 });
+  tl.fromTo(c7, { scale: 1.0 }, { scale: 1.03, duration: 1.6, ease: "sine.inOut" }, 14.70);
+  blink(q("p4blink"), 15.60);
+
+  // ---- shot 8: the thumb; push 1.00 to 1.05 (16.3 to 18.1); "2025" 16.45 to 16.70 in, out 17.95 to 18.20
+  const c8 = q("cam8");
+  gsap.set(c8, { transformOrigin: "577px 1076px", scale: 1.0 });
+  tl.fromTo(c8, { scale: 1.0 }, { scale: 1.05, duration: 1.8, ease: easeIO(1.8, 0.5, 0.7) }, 16.30);
+  const yr = q("year");
+  gsap.set(yr, { opacity: 0 });
+  fade(yr, 0, 1, 16.45, 7.5);
+  fade(yr, 1, 0, 17.95, 7.5);
+
+  window.__timelines = window.__timelines || {};
+  window.__timelines["s1-silent"] = tl;
+})();
+</script>
+</div>
+</template>

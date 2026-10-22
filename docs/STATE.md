@@ -1,5 +1,19 @@
 # State
 
+## 2026-10-22: reel six (branch `reel/06-diwali-safai`), scene 1 built, waiting on Sourabh's watch
+
+- Story locked: "Nani ke diye" (`projects/everyday-ai-diwali-safai-hi/STORY-v4.md`, director's read `SCENES.md`).
+  Post window 1 to 5 Nov (Diwali 8 Nov). Speaking cast Mummy, Nani (new voice v2, `brand/voice/cast.json`), Beta.
+- **S1 v3** (16.1 s): `out/s1-v3-draft-4.mp4`, QA PASS (`reviews/qa-s1-v3-draft-4.md`), storyboard `STORYBOARD-S1-v3.md`,
+  composition `video/compositions/s1-v3.html`, mix `media/sfx/make/s1_v3_mix.py`, art `ART-MAP.md` (last sections).
+  Opened for Sourabh; his reaction is the next input. Open: 0.5 s still at 5.43 to 5.90, synthesized huff at 1.0,
+  loudness set at reel level, Mummy without a guilt beat may read harder.
+- Next: his notes on S1 v3, then S2 onward scene by scene (director, art, sound, scene, QA agents; I orchestrate),
+  handwriting real-run test before the full audio, S5 change (Beta takes the parcel from beside the phone).
+- New this reel: `reel-qa` skill (every render gets independent QA before he sees it), `scripts/align_patch.py`
+  (fast patch aligner), `scripts/flicker_scan.py`, `scripts/dropout_scan.py`.
+- Unanswered: delete the old rejected Nani voice from My Voices? Nani's white saree may read as widow.
+
 ## 2026-10-20: back to reels; lead character PAUSED
 
 - Next: **reel six**. Pick the idea with the `reel-idea` skill, then `git switch -c reel/06-<slug>` from `main` and follow the `reel` skill.

@@ -43,3 +43,5 @@ Open: the exact notes; Nani voice only or seen once; CTA wording; the market loc
   face in her courtyard, clay on her fingers, diyas drying. NANI: "Bitiya, diye mil gaye...?" MUMMY (voice only, home):
   "Amma, abhi diye bhigo rahi hoon, baad mein karti hoon." Click. Nani goes quiet, presses her thumb into the next diya.
   Not opening on her death (both critics). The present day opens on the doorbell false hope.
+- TO TRY after S1 v1 is rendered (Sourabh 2026-10-21): a silent S1 variant, no lines from Mummy or Nani, only
+  background sound, expressions and tension (the unanswered phone, her face, the thumb). Compare the two side by side.

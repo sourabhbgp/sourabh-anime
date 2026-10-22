@@ -63,7 +63,7 @@ real crackers far off, the hiss of each wick. Year labels in small plain digits 
 
 ## S1. Hook: the call she does not pick up (0:00 to 0:06), Diwali 2025
 
-# SEE: frame 0: close on Mummy's phone buzzing on the balcony floor, screen "Amma". Her wet hand hovers over it, dripping. Beside it a bucket of market diyas soaking, and Nani's parcel, just delivered, still string-tied. SOUND at 0.0: the phone buzz on the tiles, bucket water.
+# SEE: frame 0: close on Mummy's phone buzzing on the balcony floor, screen "Amma". Her wet hand hovers over it, dripping. Beside it a bucket of plain terracotta market diyas soaking (smooth, identical, no thumbprint), and Nani's parcel, just delivered, still string-tied. SOUND at 0.0: the phone buzz on the tiles, bucket water.
 [MUMMY, distracted, fast] Baad mein karti hoon... (I'll call her later...)
 # SEE: her hand goes back into the bucket. The phone keeps buzzing.
 # SEE: cut: Nani in her courtyard, half frame, the plank of drying diyas, clay on her fingers, her keypad phone at her ear, its small screen "Bitiya". SOUND: an old plain ring (tring tring, no caller tune), then it stops.
@@ -144,9 +144,9 @@ Beta's half-sentence is also what sends him into the loft.*
 
 ### Note 4, Diwali 2025: last year
 # SEE: the newest parcel, top of the row: Beta lifts it and it is light. Inside, only five diyas. Mummy turns it over: the postmark, last Diwali. She knows which call came with it. Shutter. Bubble.
-# SEE: 2025: the doorbell; Beta (18) at the door in a party kurta, keys in hand, phone at his ear, takes the parcel.
+# SEE: 2025, early afternoon, the hook's call: while Mummy's phone is still ringing out, Beta (18) in a party kurta, keys in hand, phone at his ear, passes the balcony door; the delivered parcel sits by her bucket.
 [BETA, friendly, fast] Haan bhai, bas five minute, nikal raha hoon! (Yeah bro, five minutes, I'm leaving!)
-# SEE: he slides it into the loft one-handed on his way out; the door bangs. Behind him, on the balcony floor, Mummy soaks market diyas in a bucket while her phone rings beside her (silent: we saw this call; never replayed). The loft: fourteen.
+# SEE: he scoops up the parcel without stopping, slides it into the loft one-handed on his way out; the door bangs. Behind him Mummy's hands stay in the bucket (silent: we saw this call; never replayed). The loft: fourteen.
 # SEE: present: Mummy's face, half frame, the note in her lap. Nani's voice, very slow, breath in it.
 [NANI, tender, slow] Bitiya, is saal thode hi bane. Ungliyan ab kaanpti hain. [pause] Jitne hain, sab jala lena. (Dear, only a few got made this year. My fingers shake now. [pause] Light every one there is.)
 # SEE: Nani's hands, 2025: slow, five diyas on the plank, a long space after them. She rests her hands on her knees.

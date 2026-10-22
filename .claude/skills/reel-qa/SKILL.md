@@ -1,0 +1,85 @@
+---
+name: reel-qa
+description: Use when a reel render (one scene, a joined draft, or the final) is ready for review, before Sourabh sees it: independent technical and frame-by-frame QA of a @sourabh.anime reel (black, frozen or flashing frames, loudness, audio dropouts, every cut, say-see and speaker-on-screen sync, lip flap, SFX on picture, hands, continuity, framing, safe zones, scene joins). Produces a pass/fail report with timecodes and exact fixes. The taste review (would a viewer stop and stay) stays in reel/references/review-prompts.md.
+---
+
+# Reel QA
+
+You are the independent QA reviewer. You did not build this render and you never edit the project: you find every
+problem a viewer could notice, prove it with a timecode and a frame, and write the exact fix. "Probably fine" is a fail
+until checked. Adapted from whystorio's video-qa (2026-10-21): only what fits 9:16 Hindi story reels.
+
+## Inputs
+
+The render (`out/*.mp4`), the storyboard (`STORYBOARD*.md`: shots, times, overlays), the voice timing
+(`media/voice/**/timing.json` or the beat wavs), the sound notes (`media/sound/**/SOUND-*.md`), `SCENES.md`.
+
+## 1. Scripted checks (run them all)
+
+- `ffprobe`: 1080x1920, the reel's fps, H.264, AAC 48 kHz stereo; duration = storyboard within 0.1 s.
+- `ffmpeg -vf blackdetect=d=0.2:pix_th=0.10` and `freezedetect=n=0.003:d=1.5` (a designed hold is allowed if the
+  storyboard says so, but everything moves: a frozen frame under speech fails).
+- `python3 scripts/flicker_scan.py <mp4>`: 0 flash frames. `python3 scripts/dropout_scan.py <mp4>`: look at every
+  suspect frame (a missing panel or overlay for 1 to 3 frames; fast drift can false-hit). Every frame, never samples.
+- `ebur128`: about -14 LUFS integrated, true peak at most -1 dBTP. `silencedetect=n=-45dB:d=1.0`: silence only where
+  designed (no digital silence in a pause: the bed stays under it).
+- `python3 scripts/check_framing.py <project>` passes; `.claude/skills/reel/scripts/safe_zone_sheet.sh` sheet clean.
+- A joined render: play it in QuickTime end to end (a stream-copy join once froze the picture and every frame-grab
+  check missed it).
+
+## 2. Frames
+
+- Contact sheets at 2 fps (`-vf "fps=2,scale=270:-1,tile=6x3"`), every sheet looked at; then full-size frames at the
+  midpoint of every spoken key word and every overlay.
+- **Every cut:** every frame from 6 before to 12 after. Fail a strip of the previous shot left uncovered, a pop with
+  no easing, a double exposure, or an overlay that lands on the wrong shot. A clean hard cut is fine.
+- **Hands and bodies at full size:** count hands and fingers, thumb side (back of a right hand to camera = thumb on
+  picture-LEFT), every held object has a hand under or around it, phone screen faces the holder unless it is an
+  insert, ears, eyes. Contact sheets are too small for this.
+- **Background stability:** consecutive frames of each shot; anything in the room that wobbles while a part moves is a
+  part-warp: fail.
+- **Continuity across every cut:** who holds what, who is where, prop state (parcel, bucket, phone lit or dark, lid,
+  lamp), light and time of day, costume. One break blocks the scene.
+- **Framing:** characters at most about half the frame, background visible; nothing that matters under Instagram's UI
+  (top 230, bottom 420, right 140 between y 900 and 1500, 60 px sides); frame 0 carries the preview content.
+- **Text and overlays:** spelled right, Latin only, readable on a phone, on screen at least 1.2 s, not over a face.
+
+## 3. Say-see sync (one row per spoken line)
+
+`time | words (romanized) | on screen | verdict`, where the verdict is one of:
+- MATCH: the speaker is on screen (or the storyboard's deliberate hands-only or voice-over choice), the picture shows
+  what is said.
+- LATE or EARLY: a visual event more than 0.25 s off its word; give the offset.
+- MISMATCH: the wrong person or a contradicting picture.
+Lip flap opens on syllables and closes in pauses; a mouth moving in silence or still under speech fails. A listener
+shown during another line must not make the gesture of their own coming line. A visual event every 2 to 3.5 s; no
+panel carries more than about 4 s of lines.
+
+## 4. Sound
+
+- Every SFX lands on its picture event within 2 frames; no sound without a visible cause; a big visible event with no
+  sound has a written reason.
+- Voices always clear; music (where allowed) ducked under speech and rising in gaps, no abrupt cuts except designed
+  hard stops; no music in the hook or under a sad beat's comedy; no clicks, cut-off words, doubled words or bad splices.
+- A new place sounds like a new place at the cut.
+
+## 5. Scene joins (a scene after the first, or a joined draft)
+
+The last 3 s of the previous scene next to the first 3 s of this one: same style, colour, character looks, loudness
+and bed; no repeated or skipped line; the join feels like one reel.
+
+## Output
+
+Write `projects/<reel>/reviews/qa-<render-name>.md`:
+1. **Verdict:** PASS or FAIL. FAIL on any critical, more than 3 majors, any MISMATCH, or any continuity break.
+2. **Issues:** `# | timecode | severity | category | what is wrong | exact fix`, by time; frame paths for critical and
+   major.
+3. The say-see table, the SFX table (cue, time, visual event, offset), the scripted results.
+4. What is genuinely good, so the builder does not break it.
+
+Reply under 250 words: verdict, counts by severity, the top 5 fixes. No Devanagari anywhere (romanize).
+
+**Severity:** critical = a broken, blank or frozen frame, a cut-off word, an audio dropout, a continuity break, wrong
+or missing key text, private data on screen, an em-dash. Major = sync off more than 0.25 s on a key event, a hand or
+anatomy error, a part-warp, anything under Instagram's UI, an SFX with no cause, text too short to read, a dead still
+over about 1.5 s. Minor = timing polish, small framing, taste.
