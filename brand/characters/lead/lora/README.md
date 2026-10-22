@@ -5,6 +5,7 @@ everything else (config, script, captions, checksums) is in git, so any version 
 
 | Version | Date | Base model | Data | Steps / res | Use | Status |
 |---|---|---|---|---|---|---|
+| v3 | 2026-10-23 | same as v2, Modal L40S | v2's 52 + 11 right-hand close-ups with the keyhole large (60-72, marks softened; `lab/open-image/train/lead/v3-shots.md`) = 63 | 2500 @ 512+768px, rank 16, lr 1e-4 (v2 settings), 37 min, ~$2 | to pick after the test | trained, testing paused |
 | v2 | 2026-10-19 | same + adapter v2, Modal L40S | v1's 36 faces + 16 new (outfit, chappal, keyhole mark, full body, hands) = 52 | 2500 @ 512+768px, rank 16, lr 1e-4, 39 min, ~$1.5-2 | **final (step 2500)** | full body, outfit, chappal, hands OK; keyhole mark NOT learned (squiggle/wrist) -> v3 |
 | v1 | 2026-10-16 | Z-Image-Turbo + Ostris training adapter v2 | 36 head-and-shoulders (11 angles, 24 expressions, master), navy shirt, beige bg | 1500 @ 512px, rank 16, lr 1e-4, Kaggle T4 (~11.5 h) | **step1000** (default), step1250 (alt) | CURRENT |
 

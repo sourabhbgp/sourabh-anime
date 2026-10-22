@@ -1,5 +1,22 @@
 # State
 
+## 2026-10-23: lead LoRA v3 (branch `character/main-character-development`)
+
+- Hand close-ups for the keyhole: 11 images in `lab/open-image/train/lead/v3-new/` (local), shot list, review notes and
+  round 2 in `lab/open-image/train/lead/v3-shots.md`, captions in git. Two fresh reviews; ChatGPT draws the mark as a
+  flat sticker, so marks were softened locally (originals in `v3-new/orig/`); 64 is the new mark reference
+  (`v3-refs/mark-ref-64.png`). 67 (doorframe grip) failed 3 tries, 68 dropped.
+- v3 = data-v3 (63 images) trained on Modal with v2 settings (`brand/characters/lead/lora/v3/`), output in
+  `lab/open-image/train/lead/v3-out/v3/`.
+- TRAINED 2026-10-23 (37 min, L40S, ~$2): checkpoints every 250 in `lab/open-image/train/lead/v3-out/v3/leadboy_v3/`
+  (final = `leadboy_v3.safetensors`, step 2500). Local only; not on HF yet.
+- PAUSED (Sourabh) during the Mac test: only `v3-test/s2500-full.png` made. Resume from the repo root, in
+  `lab/open-image/train/lead`: `python3 v3-test/test_v3.py v3-out/v3/leadboy_v3/leadboy_v3.safetensors s2500`, then
+  `..._000002000.safetensors s2000` and `..._000001500.safetensors s1500` (6 shots each, seed 4242, same as v2's test).
+- Next: test v3 checkpoints vs v2 on the Mac (mark on the back of the right hand in several poses, eyes, outfit),
+  pick a step, back up to HF `lead/v3`; then restyle Mummy and Papa. If the mark still only comes out upright, v4 needs
+  more turned-hand shots (only 69 sideways and 72 upside down).
+
 ## 2026-10-19: lead LoRA v2 trained (branch `character/main-character-development`)
 
 **PAUSED 2026-10-20 (Sourabh): back to reels.** Resume here with the "Next session" list below; images, training data
