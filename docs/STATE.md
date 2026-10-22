@@ -8,7 +8,11 @@
   (public domain, no credit needed) + tanpura rise. Ending: last diya out, empty house, clock tick, sad narrator CTA
   "Jo ghar se door hain, unke saath ye video share karo. Aapki Nani ki kaunsi baat aaj bhi yaad hai? Comment karo,
   follow karo." New cast MAMA (voice only).
-- Next: designed cover (show him first), caption, post 1 to 5 Nov (his action), then learnings into skills, clean.
+- Backup copy: ~/Movies/sourabh-anime/reel6-agli-diwali-final.mp4 (same file, checksum checked).
+- NEXT SESSION (Sourabh, 2026-10-23 evening): on branch reel/06-diwali-safai: designed cover (cover/cover.html, show
+  him first, Nani + one curiosity line, no repeat of earlier cover lines), caption (publish.md; bansuri is public
+  domain, no credit needed; AI-disclosure line), stage the post (insta-upload skill, cover_url), he posts. Then fold
+  LEARNINGS.md into the skills, merge to main, clean_reel.sh. Do not merge before it is posted.
 
 ## 2026-10-22 (later): reel six REPLOTTED to "Agli Diwali"; script APPROVED; full audio in progress
 
