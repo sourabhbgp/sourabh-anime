@@ -1,0 +1,275 @@
+<template id="v5-p4-template">
+<!-- BAG GRADE (BG = v3 bag-night.png, the old zip travel bag under the flat charpai, 1221x2170 shown 1080x1920; v5-p1 frame 0
+     copies these exactly; 2026-10-22 v4):
+     1. room layer: bag-night.png, filter saturate(0.30) brightness(1.22) contrast(0.94); tint rgba(120,130,150,0.08) blend color
+     2. bag layer: bag-night.png again as a div background, filter saturate(1.0) brightness(1.35) contrast(1.0), masked to the bag
+        with -webkit-mask-image/mask-image radial-gradient(ellipse 500px 250px at 478px 1245px, #000 65%, transparent 100%)
+     3. dust: assets/img/v5/p4/dust-bag.png full frame, opacity 0.55; cobweb SVG (#v5-p4-webs) opacity breathing 0.25 to 0.45
+     4. moonlight catch: screen-blend radial glows rgba(215,228,255,0.55) on the zip pull (859, 1142) 130x110 and the near handle
+        (430, 1230) 210x120, opacity 0.35 to 0.55 breathing
+     5. vignette radial-gradient(ellipse 80% 64% at 46% 60%, transparent 50%, rgba(4,6,10,0.45) 100%); S8 dim max 0.32 (p1: none) -->
+<div id="v5-p4-root" data-composition-id="v5-p4" data-width="1080" data-height="1920">
+<style>
+  @font-face { font-family: "Baloo 2"; font-weight: 600; src: url("assets/fonts/baloo2-latin-600.woff2") format("woff2"); }
+  @font-face { font-family: "Baloo 2"; font-weight: 800; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); }
+  [id="v5-p4-root"] { position: absolute; inset: 0; overflow: hidden; background: #000; }
+  #v5-p4-root .shot { position: absolute; inset: 0; overflow: hidden; }
+  #v5-p4-root .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 0 0; }
+  #v5-p4-root .cam img { position: absolute; display: block; }
+  #v5-p4-root .abs, #v5-p4-root .tint { position: absolute; pointer-events: none; }
+  #v5-p4-root .tint { inset: 0; }
+  #v5-p4-root .mote { position: absolute; left: 0; top: 0; width: 8px; height: 8px; border-radius: 50%; pointer-events: none;
+    background: radial-gradient(circle, rgba(225,232,245,0.95) 0%, rgba(225,232,245,0.35) 45%, rgba(225,232,245,0) 75%); }
+  #v5-p4-root .gradeO { filter: saturate(0.5) brightness(0.97) contrast(0.9); }
+  #v5-p4-root .lshade { position: absolute; border-radius: 50%; mix-blend-mode: multiply; pointer-events: none;
+    background: radial-gradient(ellipse at center, rgba(60,60,64,0.45) 0%, rgba(60,60,64,0) 70%); }
+  #v5-p4-root .ray { position: absolute; inset: 0; mix-blend-mode: screen; pointer-events: none; opacity: 0.16;
+    background: linear-gradient(118deg, rgba(0,0,0,0) 30%, rgba(235,238,245,0.6) 40%, rgba(235,238,245,0.6) 46%, rgba(0,0,0,0) 56%); }
+  /* the calendar leaf (our own UI; markup and turn as v5-p1..p3): top-left safe area x 60 to 380, y 250 to 470 */
+  #v5-p4-root .leafbox { position: absolute; left: 70px; top: 252px; width: 300px; height: 212px; perspective: 900px; font-family: "Baloo 2", sans-serif; }
+  #v5-p4-root .page { position: absolute; left: 0; top: 0; width: 300px; height: 212px; border-radius: 6px; overflow: hidden;
+    background: linear-gradient(180deg, #ecebe6 0%, #e2e1db 100%); box-shadow: 0 6px 18px rgba(10,12,16,0.45); transform-origin: 50% 0; }
+  #v5-p4-root .page .bind { position: absolute; left: 0; top: 0; width: 300px; height: 30px; background: #7d3b34; }
+  #v5-p4-root .page .hole { position: absolute; top: 10px; width: 12px; height: 12px; border-radius: 50%; background: #2a2523; }
+  #v5-p4-root .page .l1 { position: absolute; left: 0; width: 300px; top: 40px; text-align: center; color: #5b5550;
+    font-weight: 600; font-size: 44px; line-height: 1; }
+  #v5-p4-root .page .l2 { position: absolute; left: 0; width: 300px; top: 92px; text-align: center; color: #23201e;
+    font-weight: 800; font-size: 96px; line-height: 1; letter-spacing: 0.01em; }
+  #v5-p4-root .page .l2.word { font-size: 82px; top: 98px; }
+  #v5-p4-root .page .shadeP { position: absolute; inset: 0; background: #000; opacity: 0; }
+  #v5-p4-root .gradeBG { filter: saturate(0.30) brightness(1.22) contrast(0.94); }
+  #v5-p4-root .gradeBag { filter: saturate(1.0) brightness(1.35) contrast(1.0);
+    -webkit-mask-image: radial-gradient(ellipse 500px 250px at 478px 1245px, #000 65%, transparent 100%);
+    mask-image: radial-gradient(ellipse 500px 250px at 478px 1245px, #000 65%, transparent 100%); }
+  #v5-p4-root .moon { position: absolute; border-radius: 50%; mix-blend-mode: screen; pointer-events: none;
+    background: radial-gradient(ellipse at center, rgba(215,228,255,0.55) 0%, rgba(215,228,255,0) 70%); }
+  #v5-p4-root .grain { position: absolute; left: -200px; top: -200px; width: 1480px; height: 2320px; pointer-events: none;
+    background-image: url("assets/img/v5/grain-p2.png"); background-size: 512px 512px; mix-blend-mode: overlay; opacity: 0.07; }
+
+
+  /* S8 pills: plain, quiet, white on the dark */
+  /* v4: one row in the dark gap above the bag (x 60 to 940, y 930 to 1010), so the bag itself stays clear */
+  #v5-p4-root .pills { position: absolute; left: 60px; width: 880px; top: 930px; height: 84px; display: flex; justify-content: center; gap: 24px; font-family: "Baloo 2", sans-serif; }
+  #v5-p4-root .pill { position: relative; height: 76px; padding: 0 36px; border-radius: 38px; white-space: nowrap;
+    background: rgba(244,244,242,0.94); color: #15171b; font-weight: 800; font-size: 48px; line-height: 80px; letter-spacing: 0.01em; opacity: 0; }
+</style>
+
+<!-- SECTION O ending (reel 100.53 to 122.15, radio-K): her house, years empty, cold flat grey day (whole-frame grade, saturation about -50),
+     15-frame dissolves through grey, each shot one slow push 1.00 to 1.04. Panels 1087..1088 x 1932..1934 shown 1080x1920 (x0.9935).
+     O1 door + padlock (push to 724,1136); O2 dead tulsi (616,977); O3 clock + shelf (our hands at the drawn centre 660,622, the
+     second hand stepping on every tick of radio-H); O4 upturned pot + diyas (615,1322; the 9:16 panel, the chulha's left edge cut:
+     the wide one cannot hold chulha, pot and diyas in 9:16 either). -->
+<div class="shot" id="v5-p4-sO1">
+  <div class="cam gradeO" id="v5-p4-camO1"><img src="assets/img/v5/empty-lock.png" style="left:0;top:0;width:1080px;height:1920px" alt="" />
+    <svg class="abs dleaf" id="v5-p4-dl1" viewBox="0 0 40 20" style="left:0;top:0;width:46px;height:23px"><path d="M2 10 Q14 0 38 9 Q16 21 2 10 Z" fill="#b08a4a" stroke="#6e5326" stroke-width="1.5"/><path d="M4 10 Q20 9 36 9" fill="none" stroke="#6e5326" stroke-width="1.1"/></svg>
+  </div>
+</div>
+<div class="shot" id="v5-p4-sO2">
+  <div class="cam gradeO" id="v5-p4-camO2"><img src="assets/img/v5/empty-tulsi.png" style="left:0;top:0;width:1080px;height:1920px" alt="" />
+    <div class="lshade" id="v5-p4-ls1" style="left:300px;top:1250px;width:520px;height:230px"></div>
+    <div class="lshade" id="v5-p4-ls2" style="left:620px;top:600px;width:420px;height:300px"></div>
+  </div>
+</div>
+<div class="shot" id="v5-p4-sO3">
+  <div class="cam gradeO" id="v5-p4-camO3"><img src="assets/img/v5/empty-clock.png" style="left:0;top:0;width:1080px;height:1920px" alt="" />
+    <svg class="abs" style="left:0;top:0;width:1080px;height:1920px" viewBox="0 0 1080 1920">
+      <g id="v5-p4-hh"><path d="M 654 640 L 660 500 L 666 640 Z" fill="#2b2420"/><rect x="653" y="505" width="14" height="128" rx="7" fill="#2b2420"/></g>
+      <g id="v5-p4-hm"><rect x="655" y="440" width="10" height="200" rx="5" fill="#2b2420"/></g>
+      <g id="v5-p4-hs"><rect x="658.5" y="430" width="3" height="235" rx="1.5" fill="#7a2c22"/></g>
+      <circle cx="660" cy="622" r="13" fill="#2b2420"/><circle cx="660" cy="622" r="4" fill="#9a8a70"/>
+    </svg>
+    <div class="ray" id="v5-p4-ray"></div>
+    <div id="v5-p4-mO3"></div>
+  </div>
+</div>
+<div class="shot" id="v5-p4-sO4">
+  <div class="cam gradeO" id="v5-p4-camO4"><img src="assets/img/v5/empty-chulha.png" style="left:0;top:0;width:1080px;height:1920px" alt="" />
+    <svg class="abs" id="v5-p4-webO4" style="left:0;top:0;width:1080px;height:1920px" viewBox="0 0 1080 1920">
+      <g fill="none" stroke="rgba(235,235,235,0.9)" stroke-linecap="round" stroke-width="1.1">
+        <path d="M 840 1330 Q 900 1390 960 1420"/><path d="M 820 1360 Q 870 1430 900 1500"/><path d="M 880 1300 Q 960 1330 1040 1350"/>
+        <path d="M 900 1420 Q 950 1470 1000 1460"/>
+      </g>
+    </svg>
+  </div>
+</div>
+<div class="tint" id="v5-p4-coolO" style="background:rgba(120,135,160,0.14);mix-blend-mode:color"></div>
+
+<!-- SHOT O5 BG (9.60 to 21.62 = reel 110.13 to 122.15, colour again; also the reel's frame 0 in v5-p1: copy its grade, dust and cobweb layers): bag-night.png 1221x2170 shown 1080x1920 (x0.8845).
+     v3: the old zip travel bag at frame x 43..912, y 1061..1430, zip pull (859, 1142). Room graded grey, bag colour kept; dust and cobweb overlays; S8 drift 1.00 to 1.05. -->
+<div class="shot" id="v5-p4-sBG">
+  <div class="cam" id="v5-p4-camBG">
+    <img class="gradeBG" src="assets/img/v5/bag-night.png" style="left:0;top:0;width:1080px;height:1920px" alt="" />
+    <div class="tint" style="background:rgba(120,130,150,0.08);mix-blend-mode:color"></div>
+    <div class="gradeBag abs" style="left:0;top:0;width:1080px;height:1920px;background:url('assets/img/v5/bag-night.png') 0 0 / 1080px 1920px no-repeat"></div>
+    <img src="assets/img/v5/p4/dust-bag.png" style="left:0;top:0;width:1080px;height:1920px;opacity:0.55" alt="" />
+    <div class="moon" id="v5-p4-mk" style="left:794px;top:1087px;width:130px;height:110px"></div>
+    <div class="moon" id="v5-p4-ml" style="left:325px;top:1170px;width:210px;height:120px"></div>
+    <svg class="abs" id="v5-p4-webs" style="left:0;top:0;width:1080px;height:1920px" viewBox="0 0 1080 1920">
+      <g fill="none" stroke="rgba(214,220,232,0.9)" stroke-linecap="round">
+        <path d="M 300 1075 Q 270 960 210 880" stroke-width="0.9"/>
+        <path d="M 820 1110 Q 790 990 740 875" stroke-width="1.0"/>
+        <path d="M 870 1135 Q 935 1010 990 905" stroke-width="1.0"/>
+        <path d="M 70 1170 Q 120 1010 230 880" stroke-width="0.9"/>
+        <path d="M 520 1068 Q 560 960 600 870" stroke-width="0.7"/>
+      </g>
+    </svg>
+  </div>
+  <div class="tint" style="background:radial-gradient(ellipse 80% 64% at 46% 60%, rgba(0,0,0,0) 50%, rgba(4,6,10,0.45) 100%)"></div>
+  <div class="tint" id="v5-p4-dim" style="background:#000;opacity:0"></div>
+  <!-- dust specks ABOVE the dim, riding the drift -->
+  <div class="cam" id="v5-p4-motes"></div>
+</div>
+
+<div class="grain" id="v5-p4-grain"></div>
+<div class="tint" id="v5-p4-black" style="background:#6e6e6e;opacity:1"></div>
+
+<div class="leafbox" id="v5-p4-leaf">
+  <div class="page" id="v5-p4-pageB">
+    <div class="bind"></div><div class="hole" style="left:84px"></div><div class="hole" style="left:204px"></div>
+    <div class="l1">Agli</div><div class="l2 word">Diwali</div>
+  </div>
+  <div class="page" id="v5-p4-pageA">
+    <div class="bind"></div><div class="hole" style="left:84px"></div><div class="hole" style="left:204px"></div>
+    <div class="l1">Diwali</div><div class="l2">2026</div>
+    <div class="shadeP" id="v5-p4-pageAsh"></div>
+  </div>
+</div>
+
+<div class="pills" id="v5-p4-pills">
+  <div class="pill" id="v5-p4-p1">Share</div>
+  <div class="pill" id="v5-p4-p2">Comment</div>
+  <div class="pill" id="v5-p4-p3">Follow</div>
+</div>
+<div class="tint" id="v5-p4-end" style="background:#000;opacity:0"></div>
+
+<script>
+(function () {
+  const q = (id) => document.querySelector('[id="v5-p4-' + id + '"]');
+  const tl = gsap.timeline({ paused: true, defaults: { immediateRender: false } });
+  const F = 1 / 30, END = 21.62;
+  const R = (t) => +(t - 100.53).toFixed(3);          // reel time -> scene time (section O clock: this part starts at reel 100.53)
+  let seed = 20221024;                                  // seeded PRNG (mulberry32, as v5-p2)
+  const rnd = () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+  const easeIO = (T, tin, tout) => {
+    const a = tin / T, b = tout / T, v = 1 / (a / 2 + (1 - a - b) + b / 2);
+    return (t) => t < a ? v * t * t / (2 * a) : t < 1 - b ? v * (a / 2 + (t - a)) : 1 - v * (1 - t) * (1 - t) / (2 * b);
+  };
+  const fade = (el, from, to, t, dur, ease) => tl.fromTo(el, { opacity: from }, { opacity: to, duration: dur, ease: ease || "sine.inOut" }, t);
+  const mk = (parent, cls, css) => { const e = document.createElement("div"); e.className = cls; e.style.cssText = css; parent.appendChild(e); return e; };
+
+  // ---- shots O1 door 100.53, O2 tulsi 103.03, O3 clock 105.33, O4 pot 107.83, O5 bag 110.13; each change at the middle of a
+  // 15-frame dissolve through grey (the grey overlay #6e6e6e); the part opens out of grey (the join from the smoke)
+  const shots = [q("sO1"), q("sO2"), q("sO3"), q("sO4"), q("sBG")];
+  const T = [0, R(103.03), R(105.33), R(107.83), R(110.13)];
+  shots.forEach((el, k) => gsap.set(el, { opacity: k === 0 ? 1 : 0 }));
+  for (let k = 1; k < 5; k++) { tl.set(shots[k - 1], { opacity: 0 }, T[k]); tl.set(shots[k], { opacity: 1 }, T[k]); }
+  const grey = q("black"); gsap.set(grey, { opacity: 1 });
+  fade(grey, 1, 0, 0, 7.5 * F, "sine.out");
+  for (let k = 1; k < 5; k++) { fade(grey, 0, 0.85, T[k] - 7.5 * F, 7.5 * F, "sine.in"); fade(grey, 0.85, 0, T[k], 7.5 * F, "sine.out"); }
+  const coolO = q("coolO"); gsap.set(coolO, { opacity: 1 }); tl.set(coolO, { opacity: 0 }, T[4]);
+  const D2 = T[4];
+  // each shot's one move: a slow push 1.00 to 1.04 (through its dissolves)
+  [["camO1", "724px 1136px", 0, T[1] + 0.25], ["camO2", "616px 977px", T[1] - 0.25, T[2] + 0.25], ["camO3", "660px 900px", T[2] - 0.25, T[3] + 0.25],
+   ["camO4", "615px 1322px", T[3] - 0.25, T[4] + 0.25]].forEach(([id, o, a, b]) => {
+    const c = q(id); gsap.set(c, { transformOrigin: o, scale: 1.0 });
+    tl.fromTo(c, { scale: 1.0 }, { scale: 1.04, duration: b - a, ease: "none" }, a); /* camera scale 1.00 to 1.04 */
+  });
+
+  // ---- calendar leaf: "Diwali 2026" turns at the flick (100.63) to "Agli Diwali" (one page, power2.out 0.32 s, as p1..p3),
+  // the page settles, then the leaf leaves by 102.40
+  const leaf = q("leaf"), pA = q("pageA"), pAsh = q("pageAsh"), pB = q("pageB");
+  gsap.set(leaf, { opacity: 0 }); gsap.set(pA, { rotationX: 0, opacity: 1 }); gsap.set(pAsh, { opacity: 0 }); gsap.set(pB, { rotationX: 0 });
+  fade(leaf, 0, 1, 0, 0.08, "none");
+  const TK = R(100.63);
+  tl.fromTo(pA, { rotationX: 0 }, { rotationX: -88, duration: 0.32, ease: "power2.out" }, TK);
+  tl.fromTo(pAsh, { opacity: 0 }, { opacity: 0.45, duration: 0.32, ease: "power2.out" }, TK);
+  tl.set(pA, { opacity: 0 }, TK + 0.32);
+  tl.fromTo(pB, { rotationX: 0 }, { rotationX: -5, duration: 0.20, ease: "sine.out" }, TK + 0.10);
+  tl.fromTo(pB, { rotationX: -5 }, { rotationX: 0, duration: 0.30, ease: "sine.inOut" }, TK + 0.30);
+  fade(leaf, 1, 0, R(102.10), 0.30);
+
+  // O1: one dry neem leaf drifts across the step
+  const dl = q("dl1"); gsap.set(dl, { x: 1100, y: 1420, rotation: 10, opacity: 1 });
+  tl.fromTo(dl, { x: 1100 }, { x: 380, duration: 2.6, ease: "sine.inOut" }, 0.1);
+  tl.fromTo(dl, { y: 1420, rotation: 10 }, { y: 1460, rotation: 200, duration: 2.6, ease: "sine.inOut" }, 0.1);
+  // O2: faint leaf-shadow drift
+  [["ls1", -50, 8], ["ls2", 40, -10]].forEach(([id, dx, dy]) => {
+    const el = q(id); gsap.set(el, { x: 0, y: 0 });
+    tl.fromTo(el, { x: 0, y: 0 }, { x: dx, y: dy, duration: 2.8, ease: "sine.inOut" }, T[1] - 0.25);
+  });
+  // O3: the clock. Ticks of radio-H (radio_v11.py: 101.59 + k x 1.0013; the sample's attack measured 0.04 s earlier).
+  // 2:47 on the face; the second hand steps 6 degrees on each tick (2 frames), the minute hand creeps 0.1 degree per tick.
+  const hh = q("hh"), hm = q("hm"), hs = q("hs");
+  const tick = (k) => R(101.59 + k * 1.0013 - 0.04);
+  gsap.set(hh, { svgOrigin: "660 622", rotation: 83.5 }); gsap.set(hm, { svgOrigin: "660 622", rotation: 282 }); gsap.set(hs, { svgOrigin: "660 622", rotation: 0 });
+  for (let k = 0; k < 23; k++) {
+    const t = tick(k);
+    if (t < T[2] - 0.6 || t > T[3] + 0.4) { if (t < T[2] - 0.6) { gsap.set(hs, { rotation: 6 * (k + 1) }); gsap.set(hm, { rotation: 282 + 0.1 * (k + 1) }); } continue; }
+    tl.fromTo(hs, { rotation: 6 * k }, { rotation: 6 * (k + 1), duration: 2 * F, ease: "power1.out" }, t);
+    tl.fromTo(hm, { rotation: 282 + 0.1 * k }, { rotation: 282 + 0.1 * (k + 1), duration: 2 * F, ease: "none" }, t);
+  }
+  // O3: dust motes in the thin window ray, the ray breathing
+  const ray = q("ray"); gsap.set(ray, { opacity: 0.12 });
+  tl.fromTo(ray, { opacity: 0.12 }, { opacity: 0.2, duration: 1.4, ease: "sine.inOut" }, T[2] - 0.25);
+  tl.fromTo(ray, { opacity: 0.2 }, { opacity: 0.13, duration: 1.4, ease: "sine.inOut" }, T[2] + 1.15);
+  const mO3 = q("mO3");
+  [[420, 760, 470, 900], [560, 1000, 600, 1120], [360, 1150, 400, 1230], [700, 840, 660, 980], [500, 1250, 540, 1340]].forEach(([x0, y0, x1, y1], i) => {
+    const m = mk(mO3, "mote", ""); gsap.set(m, { x: x0, y: y0, opacity: 0 });
+    tl.fromTo(m, { x: x0, y: y0 }, { x: x1, y: y1, duration: 3.0, ease: "none" }, T[2] - 0.25);
+    tl.fromTo(m, { opacity: 0 }, { opacity: 0.6, duration: 1.0, ease: "sine.inOut" }, T[2] - 0.2 + 0.2 * i);
+    tl.fromTo(m, { opacity: 0.6 }, { opacity: 0.15, duration: 1.2, ease: "sine.inOut" }, T[2] + 0.9 + 0.2 * i);
+  });
+  // O4: our cobweb threads between the diyas catch the light
+  const wO4 = q("webO4"); gsap.set(wO4, { opacity: 0.25 });
+  tl.fromTo(wO4, { opacity: 0.25 }, { opacity: 0.55, duration: 1.2, ease: "sine.inOut" }, T[3] - 0.25);
+  tl.fromTo(wO4, { opacity: 0.55 }, { opacity: 0.3, duration: 1.3, ease: "sine.inOut" }, T[3] + 0.95);
+
+  // ---- BG: S8's one move, drift 1.00 to 1.05 with a small slide, from the dissolve to the end; motes ride along above the dim
+  const camBG = q("camBG"), motes = q("motes");
+  [camBG, motes].forEach((c) => {
+    gsap.set(c, { transformOrigin: "478px 1245px", scale: 1.0, x: 0 });
+    tl.fromTo(c, { scale: 1.0, x: 0 }, { scale: 1.05, x: -18, duration: END - D2, ease: "sine.inOut" }, D2); /* camera scale 1.00 to 1.05 */
+  });
+  // cobweb threads catch a little moonlight (opacity breathing, never moving)
+  const webs = q("webs"); gsap.set(webs, { opacity: 0.25 });
+  for (let t = D2, k = 0; t + 1.6 <= END; t += 1.6, k++) tl.fromTo(webs, { opacity: k % 2 ? 0.45 : 0.25 }, { opacity: k % 2 ? 0.25 : 0.45, duration: 1.6, ease: "sine.inOut" }, t);
+  // moonlight catching the zip pull and the near handle, breathing slowly
+  [["mk", 0.4, 0.55, 2.2], ["ml", 0.35, 0.5, 2.6]].forEach(([id, a, b, per]) => {
+    const el = q(id); gsap.set(el, { opacity: a });
+    for (let t = D2, k = 0; t + per <= END; t += per, k++) tl.fromTo(el, { opacity: k % 2 ? b : a }, { opacity: k % 2 ? a : b, duration: per, ease: "sine.inOut" }, t);
+  });
+  const MO = [[610, 900, 650, 1040, 0.45], [420, 950, 470, 1050, 0.4], [760, 960, 720, 1080, 0.45], [560, 880, 600, 1000, 0.4], [880, 930, 830, 1060, 0.35], [300, 920, 340, 1040, 0.35]];
+  MO.forEach(([x0, y0, x1, y1, r], i) => {
+    const m = mk(motes, "mote", ""); gsap.set(m, { x: x0, y: y0, opacity: 0 });
+    tl.fromTo(m, { x: x0, y: y0 }, { x: x1, y: y1, duration: END - D2, ease: "none" }, D2);
+    for (let k = 0; ; k++) {
+      const t = D2 + 0.25 * i + k * 2.4;
+      if (t + 2.4 > END) break;
+      tl.fromTo(m, { opacity: k === 0 ? 0 : 0.12 }, { opacity: r, duration: 1.2, ease: "sine.inOut" }, t);
+      tl.fromTo(m, { opacity: r }, { opacity: 0.12, duration: 1.2, ease: "sine.inOut" }, t + 1.2);
+    }
+  });
+  // 2.0 s of silence on the bag, then it dims slowly under the narrator (112.13 to about 120.4; he ends 121.15), kept readable
+  const dim = q("dim"); gsap.set(dim, { opacity: 0 });
+  tl.fromTo(dim, { opacity: 0 }, { opacity: 0.32, duration: R(120.4) - R(112.13), ease: "sine.inOut" }, R(112.13));
+
+  // pills, 12-frame fades, fully on 0.08 s before each word (radio-K onsets: share 115.13, comment 119.65, follow 120.45)
+  const P = 12 * F;
+  [["p1", 114.65], ["p2", 119.17], ["p3", 119.95]].forEach(([id, st]) => {
+    const el = q(id); gsap.set(el, { opacity: 0 });
+    fade(el, 0, 1, R(st), P);
+  });
+  // fade to black 121.15 to 121.95 (over everything); the last frames are pure black (QA v11)
+  const endB = q("end"); gsap.set(endB, { opacity: 0 });
+  fade(endB, 0, 1, R(121.15), 0.8, "sine.in"); tl.set(endB, { opacity: 1 }, R(121.95));
+
+  // ---- film grain: the reel's one grain (v5-p2), one seeded offset every 2 frames
+  const gr = q("grain");
+  for (let f = 0; f < Math.floor(END * 30) - 1; f += 2) tl.set(gr, { x: Math.round(rnd() * 190), y: Math.round(rnd() * 190) }, f / 30 + 0.001);
+
+  window.__timelines = window.__timelines || {};
+  window.__timelines["v5-p4"] = tl;
+})();
+</script>
+</div>
+</template>

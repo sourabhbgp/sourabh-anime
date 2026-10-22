@@ -1,0 +1,44 @@
+# Reel six "Agli Diwali". Hindi voice script v5, from script-roman.txt v5 (same words, same order). APPROVED 2026-10-22.
+# Speakers: NANI (own takes, STABILITY=1.0), MUMMY, MAMA, BETA, PAPA (STABILITY=0.0), NARRATOR (own take, STABILITY=0.5).
+# English words people say stay Latin (Happy Diwali, video call, train, family group, share, comment, follow). No numbers.
+# Mama's line drops mid-word: the take says the whole word, the beat is cut on its first sound (media/voice/v5).
+# Takes and assembly: media/voice/v5/ (make_takes.py, assemble_v5.py) -> media/voice/full-v5.wav, listen-v5.html.
+
+# ===== S1. 2019, the hook: Agli Diwali pakka =====
+[NANI, hopeful, normal] बिटिया... इस दिवाली आ जाऊँ? कुछ दिन?
+# LEAD 0.2
+[MUMMY, tired, normal] अम्मा... इस बार बहुत लोग आ रहे हैं। अगली दिवाली पक्का।
+[NANI, tender, normal] [laughs softly] हाँ हाँ... ठीक है।
+# HOLD 1.5
+
+# ===== S2. 2019, Diwali night: two lightings (no words) =====
+# HOLD 1.5
+
+# ===== S3. 2022, Mama: ek din =====
+[NANI, hopeful, slow] मुन्ना बेटा... दीदी तो नहीं आ पाई। तुम ही एक दिन आ जाओ? खीर बनाई है।
+[MAMA, hurried, fast] [shouting] अम्मा, हम ससुराल जा रहे हैं... train छूटने वाली है! आपके पास जल्दी आता ह...
+# HOLD 2.0
+
+# ===== S4. 2024, Beta: bas video call =====
+[NANI, shy, normal] सौरभ... रात को एक video call कर लेना? देख लूँगी तुम्हें।
+[BETA, cheerful, fast] हाँ नानी! पक्का करता हूँ, थोड़ी देर में।
+# HOLD 3.0
+
+# ===== S5. 2026, this Diwali: Bas aise hi phone kiya tha =====
+[PAPA, cheerful, fast] प्रणाम अम्मा जी! Happy Diwali! वो अंदर मेहमानों में है... बुलाऊँ?
+# HOLD 1.0
+[NANI, tender, slow] नहीं नहीं, रहने दो... बस ऐसे ही फ़ोन किया था। सबको Happy Diwali कहना।
+# HOLD 1.5
+
+# ===== S6. The last diya (no words) =====
+# HOLD 1.5
+# HOLD 2.0
+
+# ===== S7. Agli Diwali (no words) =====
+# HOLD 3.0
+
+# ===== S8. Narrator close =====
+# LEAD 1.0
+# VOICE: NEW narrator line approved 2026-10-22 (sad, slow, soft; old beat 10 kept as beats/10-narrator.wav), take in media/voice/v5/s8-narrator-sad/
+[NARRATOR, sad, slow] [sighs] जो घर से दूर हैं, उनके साथ ये video share करो। [sadly] आपकी नानी की कौन सी बात आज भी याद है? Comment करो, follow करो।
+# HOLD 1.0

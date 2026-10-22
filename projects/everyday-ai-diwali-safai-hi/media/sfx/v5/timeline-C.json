@@ -1,0 +1,568 @@
+{
+ "reel": "six, v5 Agli Diwali, sound-only cut, version C",
+ "total": 90.873,
+ "sr": 48000,
+ "scenes": [
+  {
+   "scene": "S1",
+   "start": 0.0,
+   "end": 15.341,
+   "title": "2019, the hook: Agli Diwali pakka",
+   "what_plays": "knot + bangles; birds and far radio bhajan; the flat tiny in her earpiece; HARD CUT IN: TV song, kids, doorbell at full size under Mummy; HARD CUT OUT on 'pakka': flat dead, her tail tiny in the earpiece; haan haan; key click, bag drag, one bird"
+  },
+  {
+   "scene": "S2",
+   "start": 15.341,
+   "end": 18.991,
+   "title": "2019, Diwali night: two lightings",
+   "what_plays": "flat at full size (speaker song, crowd, shutter, cracker); HARD CUT to dead quiet: her match strike, wick, bangles, cricket, far children; far thud"
+  },
+  {
+   "scene": "S3",
+   "start": 18.991,
+   "end": 34.365,
+   "title": "2022, Mama: ek din",
+   "what_plays": "tick; ladle stirring brass, far bell, a cricket; platform tiny in the earpiece; it swells and floods her courtyard (phone band, loud) under Mama; dead on the drop: three network tones; ladle on brass; the bell once more"
+  },
+  {
+   "scene": "S4",
+   "start": 34.365,
+   "end": 49.082,
+   "title": "2024, Beta: bas video call",
+   "what_plays": "tick; comb strokes, a cricket; finger tap; crackers and a speaker tiny in the earpiece; Beta in phone band with a cracker behind him; shout, shutter, cracker, call ends; later: only the cricket and the phone's hum, which stops"
+  },
+  {
+   "scene": "S5",
+   "start": 49.082,
+   "end": 66.183,
+   "title": "2026, this Diwali: Bas aise hi phone kiya tha",
+   "what_plays": "tick; three slow key tones; only the breeze; the party tiny in the earpiece; Papa in phone band; her answer close; thumb click: the leak gone"
+  },
+  {
+   "scene": "S6",
+   "start": 66.183,
+   "end": 72.983,
+   "title": "The last diya",
+   "what_plays": "match, wick, breeze; flame flutter close; one low tanpura note very quiet; the flame leans; it goes out: everything stops; 2.0 s true digital silence"
+  },
+  {
+   "scene": "S7",
+   "start": 72.983,
+   "end": 79.983,
+   "title": "Agli Diwali",
+   "what_plays": "paper tick; her theme's opening notes again, solo piano, over the empty step and the dusty bag; one far dove; the last note rings out"
+  },
+  {
+   "scene": "S8",
+   "start": 79.983,
+   "end": 90.873,
+   "title": "Narrator close",
+   "what_plays": "the S7 piano note dies away, silence, the narrator alone, dry, no music; 1 s silence"
+  }
+ ],
+ "voices": [
+  {
+   "id": "01-bitiya",
+   "speaker": "NANI",
+   "start": 0.3,
+   "end": 4.498,
+   "file": "beats/01-bitiya.wav",
+   "row": "close",
+   "note": ""
+  },
+  {
+   "id": "02-agli-diwali",
+   "speaker": "MUMMY",
+   "start": 4.698,
+   "end": 9.806,
+   "file": "beats-c/02-agli-diwali.wav",
+   "row": "close, flat room",
+   "note": ""
+  },
+  {
+   "id": "03-haan-haan",
+   "speaker": "NANI",
+   "start": 9.886,
+   "end": 12.841,
+   "file": "beats-c/03-haan-haan.wav",
+   "row": "close",
+   "note": ""
+  },
+  {
+   "id": "04-munna",
+   "speaker": "NANI",
+   "start": 19.591,
+   "end": 26.695,
+   "file": "beats/04-munna.wav",
+   "row": "close",
+   "note": ""
+  },
+  {
+   "id": "05-mama",
+   "speaker": "MAMA",
+   "start": 26.945,
+   "end": 31.765,
+   "file": "beats/05-mama.wav",
+   "row": "phone band, shouting over the platform",
+   "note": "cut mid-word: the line drops"
+  },
+  {
+   "id": "06-video-call",
+   "speaker": "NANI",
+   "start": 35.415,
+   "end": 41.45,
+   "file": "beats/06-video-call.wav",
+   "row": "close",
+   "note": ""
+  },
+  {
+   "id": "07-pakka",
+   "speaker": "BETA",
+   "start": 41.5,
+   "end": 44.482,
+   "file": "beats/07-pakka.wav",
+   "row": "phone band, a cracker behind him",
+   "note": ""
+  },
+  {
+   "id": "08-pranaam",
+   "speaker": "PAPA",
+   "start": 50.782,
+   "end": 56.234,
+   "file": "beats/08-pranaam.wav",
+   "row": "phone band, party behind him",
+   "note": ""
+  },
+  {
+   "id": "09-rehne-do",
+   "speaker": "NANI",
+   "start": 57.234,
+   "end": 64.683,
+   "file": "beats/09-rehne-do.wav",
+   "row": "close",
+   "note": ""
+  },
+  {
+   "id": "10-narrator",
+   "speaker": "NARRATOR",
+   "start": 80.983,
+   "end": 89.873,
+   "file": "beats/10-narrator.wav",
+   "row": "narrator, dry, centre",
+   "note": ""
+  }
+ ],
+ "events": [
+  {
+   "t": 0.0,
+   "kind": "knot",
+   "what": "cloth bag knot yanked tight, close"
+  },
+  {
+   "t": 0.06,
+   "kind": "bangles",
+   "what": "her bangles clash, close",
+   "seg": 3.9,
+   "d": 0.55,
+   "lv": -31
+  },
+  {
+   "t": 3.51,
+   "kind": "doorbell",
+   "what": "doorbell over everything, on the cut (before her first word)"
+  },
+  {
+   "t": 5.118,
+   "kind": "mattress",
+   "what": "guest mattress flops open, in her pause after 'Amma...'"
+  },
+  {
+   "t": 14.141,
+   "kind": "keyclick",
+   "what": "she ends the call: keypad click; the earpiece TV stops"
+  },
+  {
+   "t": 14.491,
+   "kind": "drag",
+   "what": "the knotted bag dragged under the charpai on packed earth"
+  },
+  {
+   "t": 15.191,
+   "kind": "sparrow",
+   "what": "one bird"
+  },
+  {
+   "t": 15.441,
+   "kind": "match_lost",
+   "what": "Mummy's match strike at the door, lost in the noise"
+  },
+  {
+   "t": 15.921,
+   "kind": "shutter",
+   "what": "selfie shutter over her shoulder"
+  },
+  {
+   "t": 16.141,
+   "kind": "cracker_near",
+   "what": "a cracker right outside, cut dead by the picture cut"
+  },
+  {
+   "t": 16.341,
+   "kind": "match",
+   "what": "R6: Nani's match strike ON the cut, loud in the quiet; the wick catches"
+  },
+  {
+   "t": 17.291,
+   "kind": "bangles",
+   "what": "bangles as she sits back",
+   "seg": 16.3,
+   "d": 0.8,
+   "lv": -40
+  },
+  {
+   "t": 18.091,
+   "kind": "thud_far",
+   "what": "a far flash, then one beat later the soft far thud"
+  },
+  {
+   "t": 19.041,
+   "kind": "tick",
+   "what": "calendar leaf turns: paper tick"
+  },
+  {
+   "t": 19.291,
+   "kind": "bell",
+   "what": "far temple bell",
+   "seg": 0.6,
+   "lv": -41
+  },
+  {
+   "t": 26.561,
+   "kind": "horn",
+   "what": "train horn inside the swelling platform"
+  },
+  {
+   "t": 31.765,
+   "kind": "sit",
+   "what": "network drop: three tones; the platform gone as if a door shut"
+  },
+  {
+   "t": 33.015,
+   "kind": "spoon_bowl",
+   "what": "R4: her steel spoon touches her small steel bowl"
+  },
+  {
+   "t": 33.315,
+   "kind": "bell",
+   "what": "the bell, once more, far",
+   "seg": 3.0,
+   "lv": -43
+  },
+  {
+   "t": 34.415,
+   "kind": "tick",
+   "what": "calendar leaf turns: paper tick"
+  },
+  {
+   "t": 34.615,
+   "kind": "comb",
+   "what": "comb through her hair, slow",
+   "seg": 7.45
+  },
+  {
+   "t": 35.065,
+   "kind": "comb",
+   "what": "comb, second stroke",
+   "seg": 8.5
+  },
+  {
+   "t": 35.365,
+   "kind": "tap",
+   "what": "one careful finger on the green circle"
+  },
+  {
+   "t": 44.532,
+   "kind": "boys",
+   "what": "in the earpiece: a friend's shout and laughter"
+  },
+  {
+   "t": 44.782,
+   "kind": "shutter_tiny",
+   "what": "group selfie shutter, tiny"
+  },
+  {
+   "t": 44.932,
+   "kind": "cracker_tiny",
+   "what": "a cracker; the call ends under it"
+  },
+  {
+   "t": 45.232,
+   "kind": "endbeep",
+   "what": "call-end beeps, tiny"
+  },
+  {
+   "t": 45.582,
+   "kind": "hum_on",
+   "what": "LATER: the propped phone's faint hum"
+  },
+  {
+   "t": 47.282,
+   "kind": "hum_off",
+   "what": "the screen goes dark: the hum stops dead"
+  },
+  {
+   "t": 49.132,
+   "kind": "tick",
+   "what": "calendar leaf turns: paper tick"
+  },
+  {
+   "t": 49.482,
+   "kind": "key",
+   "what": "soft key tone (her one finger)",
+   "digit": "9"
+  },
+  {
+   "t": 49.932,
+   "kind": "key",
+   "what": "soft key tone (her one finger)",
+   "digit": "4"
+  },
+  {
+   "t": 50.462,
+   "kind": "key",
+   "what": "soft key tone (her one finger)",
+   "digit": "7"
+  },
+  {
+   "t": 64.933,
+   "kind": "keyclick",
+   "what": "she ends the call herself, thumb: click; their world never comes back"
+  },
+  {
+   "t": 66.183,
+   "kind": "match",
+   "what": "the match strike; the wick"
+  },
+  {
+   "t": 67.183,
+   "kind": "tanpura_in",
+   "what": "the slow push: one low tanpura note enters, very quiet"
+  },
+  {
+   "t": 69.183,
+   "kind": "gust",
+   "what": "the neem stirs, the flame leans and recovers"
+  },
+  {
+   "t": 70.533,
+   "kind": "gust_out",
+   "what": "a small breeze: the flame bends flat"
+  },
+  {
+   "t": 70.983,
+   "kind": "flame_out",
+   "what": "flame out: tanpura, breeze, flutter all stop. TRUE DIGITAL SILENCE"
+  },
+  {
+   "t": 73.033,
+   "kind": "tick",
+   "what": "the leaf turns one last time: paper tick (the same one)"
+  },
+  {
+   "t": 74.383,
+   "kind": "dove",
+   "what": "one bird, far, once"
+  }
+ ],
+ "beds": [
+  {
+   "bed": "s1_village",
+   "from": 0.0,
+   "to": 15.341,
+   "what": "courtyard morning: birds, village air (553079)"
+  },
+  {
+   "bed": "s1_radio",
+   "from": 0.0,
+   "to": 15.341,
+   "what": "a neighbour's radio bhajan, far (794589, radio band)"
+  },
+  {
+   "bed": "flat",
+   "from": 0.0,
+   "to": 14.141,
+   "what": "THEIR world, one continuous take: TV film song, kids, chatter; full size only between the cuts, otherwise tiny in her earpiece",
+   "full": [
+    [
+     3.51,
+     9.426000000000002
+    ]
+   ]
+  },
+  {
+   "bed": "flat2",
+   "from": 15.341,
+   "to": 16.341,
+   "what": "THEIR Diwali: film song on a speaker, twenty voices, kids (full size, stops dead on the cut)"
+  },
+  {
+   "bed": "s2_night",
+   "from": 16.341,
+   "to": 18.991,
+   "what": "her night: a cricket, children far off"
+  },
+  {
+   "bed": "s3_cricket",
+   "from": 18.991,
+   "to": 34.365,
+   "what": "a cricket (467099), low"
+  },
+  {
+   "bed": "stir",
+   "from": 19.141,
+   "to": 26.441,
+   "what": "ladle scraping the brass pot while she stirs (772079)"
+  },
+  {
+   "bed": "platform",
+   "from": 18.991,
+   "to": 31.765,
+   "what": "THEIR world: Diwali railway platform (566506 + 684835 PA + horn)",
+   "swell": [
+    26.241,
+    26.945
+   ]
+  },
+  {
+   "bed": "s4_cricket",
+   "from": 34.365,
+   "to": 49.082,
+   "what": "a cricket, nothing else near"
+  },
+  {
+   "bed": "beta_world",
+   "from": 35.365,
+   "to": 45.232,
+   "what": "THEIR world: crackers, a speaker, boys laughing (only in her earpiece)"
+  },
+  {
+   "bed": "hum",
+   "from": 45.582,
+   "to": 47.282,
+   "what": "phone hum (synthesized, faint, unsteady)"
+  },
+  {
+   "bed": "breeze",
+   "from": 49.082,
+   "to": 70.983,
+   "what": "breeze in the neem (864398), the only layer left"
+  },
+  {
+   "bed": "papa_world",
+   "from": 50.532,
+   "to": 64.933,
+   "what": "THEIR world: a crowd, a song, 'Happy Diwali!' shouts (451445), only in her earpiece"
+  },
+  {
+   "bed": "flutter",
+   "from": 66.783,
+   "to": 70.983,
+   "what": "the flame's flutter, close (soft, synthesized from shaped noise)"
+  },
+  {
+   "bed": "tanpura",
+   "from": 67.183,
+   "to": 70.983,
+   "what": "one low tanpura note (35476, two octaves down)"
+  }
+ ],
+ "cuts": {
+  "S1_cut_in": 3.51,
+  "S1_cut_out": 9.426,
+  "S2_cut_to_nani": 16.341,
+  "S3_swell": [
+   26.241,
+   26.945
+  ],
+  "S3_drop": 31.765,
+  "S4_call_end": 45.232,
+  "S4_later": 45.582,
+  "S5_thumb": 64.933,
+  "S6_flame_out": 70.983
+ },
+ "digital_zero": [
+  [
+   70.983,
+   73.023
+  ],
+  [
+   80.703,
+   81.013
+  ],
+  [
+   89.723,
+   90.873
+  ]
+ ],
+ "music_C": {
+  "track": "Home Was You (Scott Buckley, CC BY 4.0)",
+  "cues": [
+   {
+    "id": "M1",
+    "in": 17.291,
+    "offset": 0.3,
+    "fade_in": 2.0,
+    "wordless": -12,
+    "under_speech": -20,
+    "duck": [
+     26.241,
+     31.765,
+     -40,
+     0.7
+    ],
+    "back": [
+     32.695,
+     1.5,
+     -12
+    ],
+    "waiting": [
+     45.582,
+     -11
+    ],
+    "out": [
+     46.102,
+     47.282
+    ],
+    "what": "her theme: enters on the bangles as she sits back with twenty diyas; drowned by the platform; back on the bowl; leaves with the screen light"
+   },
+   {
+    "id": "M2",
+    "in": 65.083,
+    "offset": 225.8,
+    "fade_in": 2.5,
+    "wordless": -11,
+    "push": [
+     67.183,
+     -9
+    ],
+    "under_speech": -20,
+    "hard_out": 70.983,
+    "what": "the track's own ending piano; tanpura on the same C; hard stop with the flame"
+   },
+   {
+    "id": "M3",
+    "in": 73.203,
+    "offset": 0.3,
+    "fade_in": 0.3,
+    "wordless": -10,
+    "under_speech": -20,
+    "out": [
+     79.203,
+     80.703
+    ],
+    "what": "the same first notes as S2, over the empty step; ring out"
+   }
+  ]
+ },
+ "notes": "Times in reel seconds. Voice 'start' is the beat file start (its own lead-in is inside the file). Version C: music_C (Home Was You). The A and B cut (3 s S7, Sad Trio) is timeline-AB.json."
+}

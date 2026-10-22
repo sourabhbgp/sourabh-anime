@@ -56,5 +56,11 @@
     "name": "Nani v2 - Sourabh brand (designed)",
     "why": "Mummy's mother, about 78, village grandmother (reel six, 2026-10-21). Our own Voice Design voice (eleven_ttv_v3, guidance 5), round 2 preview a1, picked by Sourabh by ear. Round 1 pick (BsFwm5YeNDZojEPeFqGa, still in My Voices) was rejected: too much echo, 'coming from a closed space'; round 2 descriptions asked for a dry close-mic studio voice. Recipe in brand/voice/README.md; candidates in projects/everyday-ai-diwali-safai-hi/media/voice/nani-cast2/.",
     "record": "Record Nani's lines in their own take at STABILITY=1.0 (Sourabh picked B1, 2026-10-21): at 0.0 creative her designed voice drifted between the halves of one line ('Kaam mein hogi' vs 'diye toh mil gaye honge' sounded like two women)."
+  },
+  "MAMA": {
+    "voice_id": "Gmvuh3emVWte1HxR723B",
+    "name": "Mama - Sourabh brand (designed; saved as 'Mama test b1', rename pending)",
+    "why": "Nani's son, about 50, a busy city man, heard only through a phone (reel six, 2026-10-22). Our own Voice Design voice (eleven_ttv_v3, guidance 5), description b preview 1; recipe in brand/voice/README.md, candidates in projects/everyday-ai-diwali-safai-hi/media/voice/mama-cast/. Picked by measure: on his own shouted line (same text, same take, eleven_v4, stability 0.0) he sits at ~247 Hz vs PAPA ~203 Hz and BETA ~226 Hz (Papa's normal speaking ~139 to 143 Hz, NARRATOR ~97 Hz); his preview median ~204 Hz. His formants are clearly apart from Papa's (F1 592 vs 501, F3 2791 vs 2654 Hz), the dry floor is clean (-86 dB) and Whisper heard every word. Rejected: a2 (~115 Hz preview, formants a twin of Papa's and a noisy floor), a1/a3/b2 (within 1 semitone of Papa), b3 (Beta's range).",
+    "record": "Record at STABILITY=0.0 with [hurried] [shouting]; recorded clean, the phone band and platform are added in the mix."
   }
 }

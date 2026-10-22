@@ -1,5 +1,29 @@
 # State
 
+## 2026-10-23: reel six "Agli Diwali" FINAL MP4 locked (QA postable); next: cover, caption, post
+
+- Final: `projects/everyday-ai-diwali-safai-hi/out/final-instagram.mp4` (2:02, full-v14; parts v5-p1..p4 over
+  `media/sfx/v5/radio-K.wav`). QA `reviews/qa-v5-final-2.md` postable; blind taste 7/10 (`reviews/taste-v5-final.md`).
+- Story `SCENES-v5.md` + `STORYBOARD-v5.md` (sections M to O are the live clock). Music: bansuri raga Bhairav alap
+  (public domain, no credit needed) + tanpura rise. Ending: last diya out, empty house, clock tick, sad narrator CTA
+  "Jo ghar se door hain, unke saath ye video share karo. Aapki Nani ki kaunsi baat aaj bhi yaad hai? Comment karo,
+  follow karo." New cast MAMA (voice only).
+- Next: designed cover (show him first), caption, post 1 to 5 Nov (his action), then learnings into skills, clean.
+
+## 2026-10-22 (later): reel six REPLOTTED to "Agli Diwali"; script APPROVED; full audio in progress
+
+- Sourabh was unhappy with v4 (no hook, 16 s opening). New story (his theme: elders need only time; they keep hoping
+  every festival until they are gone): Nani asks to come for Diwali and is refused; each year her ask shrinks (kuch din,
+  ek din, video call, nothing) while the excuse passes through the family (Mummy, Mama, Beta, Papa); her lit diyas
+  20, 10, 4, 1; the last one goes out in a breeze; an "Agli Diwali" card shows her empty step and the dusty bag.
+  Early years cut between her world and theirs, later years stay only on her. No AI in this reel (his call).
+- **Approved script:** `projects/everyday-ai-diwali-safai-hi/SCENES-v5.md` (story `STORY-v5.md`, brief
+  `WRITER-BRIEF-v5.md`, writers `concepts/v5-writer-*.md`, reviews `reviews/v5-*-r1/r2.md`). CTA as written.
+- Superseded by v5: v4 story, the S1 v3 render (call hook), the loft/notes/AI plan. The Nani voice, sheets, courtyard
+  and faces carry over. New cast: MAMA (voice only, phone).
+- Next: full audio (voice agent running: script-hi/roman, Mama voice design, takes, listening page) -> Sourabh
+  approves audio -> storyboard (reel-direction) -> art -> sound -> scenes. Post window 1 to 5 Nov.
+
 ## 2026-10-22: reel six (branch `reel/06-diwali-safai`), scene 1 built, waiting on Sourabh's watch
 
 - Story locked: "Nani ke diye" (`projects/everyday-ai-diwali-safai-hi/STORY-v4.md`, director's read `SCENES.md`).

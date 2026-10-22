@@ -136,3 +136,8 @@ name and was hated (part 1 comments ~110 angry): the story arc must let him earn
   concept, read no memory files, did no performance research, one critic 6.5. With the skill: the agent judged
   Sourabh's clothes idea on all tests, flagged one-joke and no-AI, kept his plot and strengthened it. Its gaps were
   patched (memory details, date check, meme check, son likeable, deadline days, uses vs tools, his idea scored too).
+
+- 2026-10-22, reel six: Sourabh rejected v4 "Nani ke diye" in build (no hook; S1 ran 16 s) and asked for something
+  easy; I offered going back to "Kaam aayega"; he kept the theme and reshaped it himself: the hook became "Agli Diwali
+  pakka" (Nani asks to visit, refused), years with a shrinking ask, the diya count as the clock, ending on her last
+  diya going out. His words: "we have to find some villain here... the complete family is a villain".

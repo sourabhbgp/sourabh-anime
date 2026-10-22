@@ -1,0 +1,547 @@
+<template id="v5-p2-template">
+<div id="v5-p2-root" data-composition-id="v5-p2" data-width="1080" data-height="1920">
+<style>
+  @font-face { font-family: "Baloo 2"; font-weight: 600; src: url("assets/fonts/baloo2-latin-600.woff2") format("woff2"); }
+  @font-face { font-family: "Baloo 2"; font-weight: 800; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); }
+  [id="v5-p2-root"] { position: absolute; inset: 0; overflow: hidden; background: #07080d; }
+  #v5-p2-root .shot { position: absolute; inset: 0; overflow: hidden; opacity: 0; background: #07080d; }
+  #v5-p2-root .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 0 0; }
+  #v5-p2-root .cam img { position: absolute; display: block; }
+  #v5-p2-root .abs { position: absolute; pointer-events: none; }
+  #v5-p2-root .full { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; pointer-events: none; }
+  #v5-p2-root .patch { opacity: 0; }
+  /* light: additive (screen) glows; every glow is a soft radial, never a hard shape */
+  #v5-p2-root .glow { position: absolute; mix-blend-mode: screen; pointer-events: none; border-radius: 50%; }
+  #v5-p2-root .warm { background: radial-gradient(ellipse at center, rgba(255,186,92,0.85) 0%, rgba(255,150,60,0.35) 38%, rgba(255,140,50,0) 70%); }
+  #v5-p2-root .flame { background: radial-gradient(ellipse at center, rgba(255,232,170,0.95) 0%, rgba(255,180,80,0.45) 35%, rgba(255,150,60,0) 70%); }
+  #v5-p2-root .cool { background: radial-gradient(ellipse at center, rgba(178,204,255,0.75) 0%, rgba(150,180,240,0.28) 42%, rgba(140,170,235,0) 72%); }
+  #v5-p2-root .steam { position: absolute; border-radius: 50%; pointer-events: none; opacity: 0;
+    background: radial-gradient(ellipse at center, rgba(255,250,240,0.55) 0%, rgba(255,248,236,0.18) 45%, rgba(255,248,236,0) 72%); }
+  #v5-p2-root .grain { position: absolute; left: -200px; top: -200px; width: 1480px; height: 2320px; pointer-events: none;
+    background-image: url("assets/img/v5/grain-p2.png"); background-size: 512px 512px; mix-blend-mode: overlay; opacity: 0.07; }
+
+  /* our own call screen on the 2024 smartphone (P1): flat 265x535, corner-pinned with matrix3d */
+  #v5-p2-root .call { position: absolute; left: 0; top: 0; width: 265px; height: 535px; overflow: hidden; transform-origin: 0 0;
+    background: linear-gradient(180deg, #23304a 0%, #151c2c 55%, #0d1119 100%); font-family: "Baloo 2", sans-serif; }
+  #v5-p2-root .call .avatar { position: absolute; left: 82.5px; top: 70px; width: 100px; height: 100px; border-radius: 50%;
+    background: radial-gradient(circle at 40% 35%, #7a5a48 0%, #4a3429 70%); color: #F6E7D3; font-weight: 800; font-size: 58px;
+    line-height: 104px; text-align: center; }
+  #v5-p2-root .call .name { position: absolute; left: 0; right: 0; top: 190px; text-align: center; color: #FFFFFF;
+    font-weight: 800; font-size: 46px; line-height: 1; letter-spacing: 0.02em; }
+  #v5-p2-root .call .sub { position: absolute; left: 0; right: 0; top: 248px; text-align: center; color: #A9B4C8;
+    font-weight: 600; font-size: 26px; line-height: 1; }
+  #v5-p2-root .call .btn { position: absolute; left: 96.5px; top: 386px; width: 72px; height: 72px; border-radius: 50%; background: #2FBF71; }
+  #v5-p2-root .call .btn svg { position: absolute; left: 17px; top: 17px; width: 38px; height: 38px; }
+  #v5-p2-root .call .halo { position: absolute; left: 82.5px; top: 372px; width: 100px; height: 100px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(120,255,170,0.75) 0%, rgba(80,230,140,0.25) 50%, rgba(80,230,140,0) 72%); opacity: 0; }
+  #v5-p2-root .call .sheen { position: absolute; left: -200px; top: -100px; width: 140px; height: 800px; transform: rotate(24deg);
+    background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.16) 50%, rgba(255,255,255,0) 100%); }
+  #v5-p2-root .lock { position: absolute; left: 0; top: 0; width: 160px; height: 440px; transform-origin: 0 0; overflow: hidden; border-radius: 10px;
+    background: linear-gradient(180deg, #2a3f66 0%, #1a2742 55%, #0f1628 100%); font-family: "Baloo 2", sans-serif; text-align: center; }
+  #v5-p2-root .lock .lt { position: absolute; left: 0; width: 160px; top: 92px; color: #F4F7FF; font-weight: 800; font-size: 54px; line-height: 1;
+    letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+  #v5-p2-root .lock .ap { position: absolute; left: 0; width: 160px; top: 150px; color: #C9D4EA; font-weight: 600; font-size: 22px; line-height: 1; }
+  #v5-p2-root .lock .nc { position: absolute; left: 0; width: 160px; top: 214px; color: #AEB9D0; font-weight: 600; font-size: 19px; line-height: 1; }
+  #v5-p2-root .scr { position: absolute; left: 0; top: 0; width: 100px; height: 100px; transform-origin: 0 0; border-radius: 6px;
+    background: linear-gradient(180deg, #e4eeff 0%, #b9cdf2 40%, #9db6e6 100%); box-shadow: 0 0 10px 3px rgba(185,212,255,0.8); }
+
+  /* the calendar leaf (our own UI, identical to v5-p4): small paper page, top-left safe area x 60 to 380, y 250 to 470 */
+  #v5-p2-root .leafbox { position: absolute; left: 70px; top: 252px; width: 300px; height: 212px; perspective: 900px; font-family: "Baloo 2", sans-serif; }
+  #v5-p2-root .page { position: absolute; left: 0; top: 0; width: 300px; height: 212px; border-radius: 6px; overflow: hidden;
+    background: linear-gradient(180deg, #ecebe6 0%, #e2e1db 100%); box-shadow: 0 6px 18px rgba(10,12,16,0.45); transform-origin: 50% 0; }
+  #v5-p2-root .page .bind { position: absolute; left: 0; top: 0; width: 300px; height: 30px; background: #7d3b34; }
+  #v5-p2-root .page .hole { position: absolute; top: 10px; width: 12px; height: 12px; border-radius: 50%; background: #2a2523; }
+  #v5-p2-root .page .l1 { position: absolute; left: 0; width: 300px; top: 40px; text-align: center; color: #5b5550;
+    font-weight: 600; font-size: 44px; line-height: 1; }
+  #v5-p2-root .page .l2 { position: absolute; left: 0; width: 300px; top: 92px; text-align: center; color: #23201e;
+    font-weight: 800; font-size: 96px; line-height: 1; letter-spacing: 0.01em; }
+  #v5-p2-root .page .shadeP { position: absolute; inset: 0; background: #000; opacity: 0; }
+</style>
+
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <symbol id="v5-p2-handset" viewBox="0 0 24 24">
+      <path fill="#FFFFFF" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/>
+    </symbol>
+    <!-- 2024 mid-tone lift (Sourabh final: her eyes must read on a phone): gamma 0.78 per channel lifts mids about 15 %,
+         blacks stay black; no added light. -->
+    <filter id="v5-p2-lift" color-interpolation-filters="sRGB"><feComponentTransfer>
+      <feFuncR type="gamma" amplitude="1" exponent="0.78" offset="0"/><feFuncG type="gamma" amplitude="1" exponent="0.78" offset="0"/>
+      <feFuncB type="gamma" amplitude="1" exponent="0.78" offset="0"/></feComponentTransfer></filter>
+  </defs>
+</svg>
+
+<!-- Part 2 of reel six v5, v2 (STORYBOARD-v5 "v2 PASS" + section L clock, sound cut D, radio-D.wav 119.18 s).
+     S3 (2022, Mama) + H2 + Y2 + S4 (2024, Beta) + H3, nominal reel 26.2 to 69.7 (both joins sit inside year dissolves),
+     rendered with 0.4 s handles: scene time = reel - 25.8, length 44.3 (reel 25.8 to 70.1).
+     Clock frames (CF-2, CF-3) 1:1, no move. One move per scene: S3 a 1.00 to 1.02 drift on K1a/K1b, S4 the same on S24.
+     Faces: no smiles (B). H2 art: the four cf2-kheer-* full panels (cf2-spoon and k1b-pot retired). -->
+
+<!-- 2022 call (ART-MAP v4): full panels call22-ask, -wince, -hurt, -look (1440x2560 shown 1080 wide, x0.75; aligned within 1 px);
+     mouth-only flap call22-v4-{c,s1..s3} (true closed lips c on the ask panel in every pause) at box [300,820,460] -> 225,615,345. No other face patches. -->
+<div class="shot" id="v5-p2-sK">
+  <div style="position:absolute;inset:0;filter:saturate(0.8) brightness(0.93)">
+    <div class="cam" id="v5-p2-camK">
+      <img id="v5-p2-c22ask" src="assets/img/v5/call22-ask.png" style="left:0;top:0;width:1080px;height:1920px" alt="" />
+      <img class="abs" id="v5-p2-km0" src="assets/img/v5/patches/call22-v4-c.png" style="left:225px;top:615px;width:345px;height:345px" alt="" />
+      <img class="patch" id="v5-p2-km1" src="assets/img/v5/patches/call22-v4-s1.png" style="left:225px;top:615px;width:345px;height:345px" alt="" />
+      <img class="patch" id="v5-p2-km2" src="assets/img/v5/patches/call22-v4-s2.png" style="left:225px;top:615px;width:345px;height:345px" alt="" />
+      <img class="patch" id="v5-p2-km3" src="assets/img/v5/patches/call22-v4-s3.png" style="left:225px;top:615px;width:345px;height:345px" alt="" />
+      <img id="v5-p2-c22wince" src="assets/img/v5/call22-wince.png" style="left:0;top:0;width:1080px;height:1920px;opacity:0" alt="" />
+      <img id="v5-p2-c22hurt" src="assets/img/v5/call22-hurt.png" style="left:0;top:0;width:1080px;height:1920px;opacity:0" alt="" />
+      <img id="v5-p2-c22look" src="assets/img/v5/call22-look.png" style="left:0;top:0;width:1080px;height:1920px;opacity:0" alt="" />
+      <div class="glow warm" id="v5-p2-fire1" style="left:560px;top:1560px;width:380px;height:360px"></div>
+      <div class="glow warm" id="v5-p2-fire2" style="left:460px;top:1180px;width:640px;height:560px"></div>
+      <div id="v5-p2-steamK" class="abs" style="left:0;top:0;width:1080px;height:1920px"></div>
+    </div>
+  </div>
+  <div class="full" style="background:rgb(176,182,214);mix-blend-mode:multiply;opacity:0.22"></div>
+  <div class="full" style="background:radial-gradient(ellipse 760px 1100px at 470px 980px, rgba(6,6,16,0) 45%, rgba(6,6,16,0.55) 100%)"></div>
+</div>
+
+
+<!-- 2022 cutaways (taste review v3 #1): crops of the same K panels, no character. Pot: k1a at 2.0x on (810,1150), steam rising.
+     Fire: k1b at 2.2x on (800,1480), the chulha fire under the full pot. Each drifts slowly. -->
+<div class="shot" id="v5-p2-sPot">
+  <div style="position:absolute;inset:0;filter:saturate(0.8) brightness(0.93)">
+    <div class="full" id="v5-p2-dPot"><div class="cam" id="v5-p2-camPot">
+      <img src="assets/img/v5/k1a.png" style="left:0;top:0;width:1080px;height:1920px" alt="" />
+      <div class="glow warm" id="v5-p2-pf1" style="left:640px;top:1470px;width:380px;height:360px"></div>
+      <div class="glow warm" id="v5-p2-pf2" style="left:470px;top:1180px;width:640px;height:560px"></div>
+      <div id="v5-p2-steamP" class="abs" style="left:0;top:0;width:1080px;height:1920px"></div>
+    </div></div>
+  </div>
+  <div class="full" style="background:rgb(176,182,214);mix-blend-mode:multiply;opacity:0.22"></div>
+  <div class="full" style="background:radial-gradient(ellipse 760px 1100px at 540px 960px, rgba(6,6,16,0) 45%, rgba(6,6,16,0.55) 100%)"></div>
+</div>
+<div class="shot" id="v5-p2-sFire">
+  <div style="position:absolute;inset:0;filter:saturate(0.8) brightness(0.93)">
+    <div class="full" id="v5-p2-dFire"><div class="cam" id="v5-p2-camFire">
+      <img src="assets/img/v5/k1b.png" style="left:0;top:0;width:1080px;height:1920px" alt="" />
+      <div class="glow warm" id="v5-p2-ff1" style="left:640px;top:1470px;width:380px;height:360px"></div>
+      <div class="glow warm" id="v5-p2-ff2" style="left:470px;top:1180px;width:640px;height:560px"></div>
+      <div id="v5-p2-steamF" class="abs" style="left:0;top:0;width:1080px;height:1920px"></div>
+    </div></div>
+  </div>
+  <div class="full" style="background:rgb(176,182,214);mix-blend-mode:multiply;opacity:0.22"></div>
+  <div class="full" style="background:radial-gradient(ellipse 760px 1100px at 540px 960px, rgba(6,6,16,0) 45%, rgba(6,6,16,0.55) 100%)"></div>
+</div>
+
+<!-- H2 v5 (Sourabh: she cooked for everyone, nobody came): four FULL panels, no face patches over them.
+     EA eating alone, the full pot and a row of clean unused bowls; ES spoon at her lips; EB close of the full pot and the unused
+     bowls (2.0 s clear); EL she stops and looks at the empty bowls. Cuts or dissolves only (never a crossfade between two poses).
+     Panels: EA cf2-kheer-look, ES cf2-kheer-eat, EB cf2-kheer-pot (insert), EL cf2-kheer-stop (look/eat/stop line up within 2 px:
+     hard cut look->eat; stop comes through the insert). Not registered to clock-cf2b (CF-2 is not used now). The wides' row of bowls
+     were painted out (re-cropped wides 1104x1962, insert = the full pot and her one used bowl). -->
+<div class="shot" id="v5-p2-sEA">
+  <div style="position:absolute;inset:0;filter:saturate(0.8) brightness(0.92)">
+    <div class="cam" id="v5-p2-camEA">
+      <div id="v5-p2-fxEA" class="abs" style="left:0;top:0;width:1080px;height:1920px;z-index:2"></div>
+      <img id="v5-p2-EAimg" src="assets/img/v5/cf2-kheer-look.png" style="left:0;top:0;width:1080px;height:1920px" alt="" />
+    </div>
+  </div>
+  <div class="full" style="background:rgb(170,176,212);mix-blend-mode:multiply;opacity:0.24"></div>
+  <div class="full" style="background:radial-gradient(ellipse 820px 1150px at 520px 1080px, rgba(6,6,16,0) 45%, rgba(6,6,16,0.58) 100%)"></div>
+</div>
+<div class="shot" id="v5-p2-sES">
+  <div style="position:absolute;inset:0;filter:saturate(0.8) brightness(0.92)">
+    <div class="cam" id="v5-p2-camES">
+      <div id="v5-p2-fxES" class="abs" style="left:0;top:0;width:1080px;height:1920px;z-index:2"></div>
+      <img id="v5-p2-ESimg" src="assets/img/v5/cf2-kheer-eat.png" style="left:0;top:0;width:1080px;height:1920px" alt="" />
+    </div>
+  </div>
+  <div class="full" style="background:rgb(170,176,212);mix-blend-mode:multiply;opacity:0.24"></div>
+  <div class="full" style="background:radial-gradient(ellipse 820px 1150px at 520px 1080px, rgba(6,6,16,0) 45%, rgba(6,6,16,0.58) 100%)"></div>
+</div>
+<div class="shot" id="v5-p2-sEB">
+  <div style="position:absolute;inset:0;filter:saturate(0.8) brightness(0.92)">
+    <div class="cam" id="v5-p2-camEB">
+      <div id="v5-p2-fxEB" class="abs" style="left:0;top:0;width:1080px;height:1920px;z-index:2"></div>
+      <img id="v5-p2-EBimg" src="assets/img/v5/cf2-kheer-pot.png" style="left:0;top:0;width:1080px;height:1920px" alt="" />
+    </div>
+  </div>
+  <div class="full" style="background:rgb(170,176,212);mix-blend-mode:multiply;opacity:0.24"></div>
+  <div class="full" style="background:radial-gradient(ellipse 820px 1150px at 520px 1080px, rgba(6,6,16,0) 45%, rgba(6,6,16,0.58) 100%)"></div>
+</div>
+<div class="shot" id="v5-p2-sEL">
+  <div style="position:absolute;inset:0;filter:saturate(0.8) brightness(0.92)">
+    <div class="cam" id="v5-p2-camEL">
+      <div id="v5-p2-fxEL" class="abs" style="left:0;top:0;width:1080px;height:1920px;z-index:2"></div>
+      <img id="v5-p2-ELimg" src="assets/img/v5/cf2-kheer-stop.png" style="left:0;top:0;width:1080px;height:1920px" alt="" />
+    </div>
+  </div>
+  <div class="full" style="background:rgb(170,176,212);mix-blend-mode:multiply;opacity:0.24"></div>
+  <div class="full" style="background:radial-gradient(ellipse 820px 1150px at 520px 1080px, rgba(6,6,16,0) 45%, rgba(6,6,16,0.58) 100%)"></div>
+</div>
+
+<!-- C1 (comb), 1222x2173 shown 1080 wide (x0.88380). No face patch (ART-MAP v4 retires c1-fragile). -->
+<div class="shot" id="v5-p2-sC1">
+  <div style="position:absolute;inset:0;filter:url(#v5-p2-lift) saturate(0.5) brightness(0.8)">
+    <img src="assets/img/v5/c1.png" style="position:absolute;left:0;top:0;width:1080px;height:1920px" alt="" />
+    <div id="v5-p2-flc1" class="abs" style="left:0;top:0;width:1080px;height:1920px"></div>
+  </div>
+  <div class="full" style="background:rgb(132,152,204);mix-blend-mode:multiply;opacity:0.48"></div>
+  <div class="full" style="background:radial-gradient(ellipse 560px 820px at 430px 880px, rgba(5,6,14,0) 34%, rgba(5,6,14,0.84) 100%)"></div>
+</div>
+
+<!-- P1 insert (mirrored panel). Screen glass quad (frame px) TL 361,449 TR 624,442 BR 657,989 BL 399,997; fingertip about (530, 880).
+     The call screen is masked by p1-screen-mask.png (the dark glass only), so her finger and the curled film corner stay on top. -->
+<div class="shot" id="v5-p2-sP1">
+  <div style="position:absolute;inset:0;filter:saturate(0.5) brightness(0.72)">
+    <img src="assets/img/v5/p1.png" style="position:absolute;left:0;top:0;width:1080px;height:1920px" alt="" />
+  </div>
+  <div class="full" style="background:rgb(132,152,204);mix-blend-mode:multiply;opacity:0.48"></div>
+  <div class="full" style="background:radial-gradient(ellipse 660px 960px at 520px 760px, rgba(5,6,14,0) 38%, rgba(5,6,14,0.78) 100%)"></div>
+  <div class="full" style="-webkit-mask-image:url('assets/img/v5/p1-screen-mask.png');mask-image:url('assets/img/v5/p1-screen-mask.png');-webkit-mask-size:1080px 1920px;mask-size:1080px 1920px;opacity:0.94">
+    <div class="call" id="v5-p2-call"></div>
+  </div>
+  <div class="glow cool" id="v5-p2-p1spill" style="left:250px;top:330px;width:520px;height:780px;opacity:0.25"></div>
+</div>
+
+<!-- 2024 call (ART-MAP v4): full panels call24-ask, -listen, -pakka, -after (about 1222x2173 shown 1080x1920; aligned within 1 px);
+     mouth-only flap call24-v4-{c,s1..s3} (c in every pause) at box [280,820,440] -> 247.5,724.7,388.9. Drawn in warm dusk:
+     graded whole-frame to the cold dark 2024 look (darker than 2022, toward CF-3). No added face light. -->
+<div class="shot" id="v5-p2-sS">
+  <div style="position:absolute;inset:0;filter:url(#v5-p2-lift) saturate(0.55) brightness(0.7)">
+    <div class="cam" id="v5-p2-camS">
+      <img id="v5-p2-c24ask" src="assets/img/v5/call24-ask.png" style="left:0;top:0;width:1080px;height:1920px" alt="" />
+      <img class="abs" id="v5-p2-sm0" src="assets/img/v5/patches/call24-v4-c.png" style="left:247.5px;top:724.7px;width:388.9px;height:388.9px" alt="" />
+      <img class="patch" id="v5-p2-sm1" src="assets/img/v5/patches/call24-v4-s1.png" style="left:247.5px;top:724.7px;width:388.9px;height:388.9px" alt="" />
+      <img class="patch" id="v5-p2-sm2" src="assets/img/v5/patches/call24-v4-s2.png" style="left:247.5px;top:724.7px;width:388.9px;height:388.9px" alt="" />
+      <img class="patch" id="v5-p2-sm3" src="assets/img/v5/patches/call24-v4-s3.png" style="left:247.5px;top:724.7px;width:388.9px;height:388.9px" alt="" />
+      <img id="v5-p2-c24listen" src="assets/img/v5/call24-listen.png" style="left:0;top:0;width:1080px;height:1920px;opacity:0" alt="" />
+      <img id="v5-p2-c24pakka" src="assets/img/v5/call24-pakka.png" style="left:0;top:0;width:1080px;height:1920px;opacity:0" alt="" />
+      <img id="v5-p2-c24after" src="assets/img/v5/call24-after.png" style="left:0;top:0;width:1080px;height:1920px;opacity:0" alt="" />
+      <div id="v5-p2-fls" class="abs" style="left:0;top:0;width:1080px;height:1920px"></div>
+      <div class="glow cool" id="v5-p2-fw1" style="left:380px;top:250px;width:560px;height:360px;opacity:0"></div>
+      <div class="glow cool" id="v5-p2-fw2" style="left:40px;top:300px;width:460px;height:320px;opacity:0"></div>
+    </div>
+  </div>
+  <div class="full" style="background:rgb(118,138,200);mix-blend-mode:multiply;opacity:0.58"></div>
+  <div class="full" style="background:radial-gradient(ellipse 560px 820px at 430px 880px, rgba(5,6,14,0) 34%, rgba(5,6,14,0.84) 100%)"></div>
+</div>
+
+<!-- CF-3 relit, 1:1 (case recoloured black). Screen quad TL 840,1193 TR 880,1199 BR 857,1310 BL 814,1302.
+     Lit: the screen light pools on the chaura, wall and earth. Dark: only the drawn diyas and the moonlit grade; no added light on her. -->
+<div class="shot" id="v5-p2-sC3">
+  <div style="position:absolute;inset:0;filter:url(#v5-p2-lift) saturate(0.6) brightness(1.14)">
+    <img src="assets/img/v5/clock-cf3-blk.png" style="position:absolute;left:0;top:0;width:1080px;height:1920px" alt="" />
+    <div id="v5-p2-fl3" class="abs" style="left:0;top:0;width:1080px;height:1920px"></div>
+  </div>
+  <div class="full" style="background:rgb(118,138,200);mix-blend-mode:multiply;opacity:0.5"></div>
+  <div class="full" style="background:radial-gradient(ellipse 700px 720px at 560px 1150px, rgba(3,4,12,0) 0%, rgba(3,4,12,0.04) 40%, rgba(3,4,12,0.4) 75%, rgba(2,3,10,0.66) 100%)"></div>
+  <div class="full" id="v5-p2-dark3" style="background:radial-gradient(ellipse 620px 600px at 560px 1180px, rgba(2,3,8,0.08) 0%, rgba(2,3,8,0.18) 60%, rgba(2,3,8,0.26) 100%);opacity:0"></div>
+  <div class="glow cool" id="v5-p2-pool" style="left:560px;top:960px;width:600px;height:560px"></div>
+  <div class="glow cool" id="v5-p2-wall" style="left:660px;top:920px;width:380px;height:300px;opacity:0.6"></div>
+  <div class="scr" id="v5-p2-scr"></div>
+</div>
+
+<!-- PW (section M): the propped phone, a 4x crop of CF-3 (phone screen centre 848,1251 -> frame 540,900), background soft;
+     our own lock screen crisp on it: 11:58 PM ticks to 11:59 (61.60), "No new calls"; dims 62.10, dark 62.53 with the hum. -->
+<div class="shot" id="v5-p2-sPW">
+  <div style="position:absolute;inset:0;filter:saturate(0.55) brightness(1.05) blur(3px)">
+    <img src="assets/img/v5/clock-cf3-blk.png" style="position:absolute;left:-2852px;top:-4104px;width:4320px;height:7680px" alt="" />
+  </div>
+  <div class="full" style="background:rgb(118,138,200);mix-blend-mode:multiply;opacity:0.5"></div>
+  <div class="full" style="background:radial-gradient(ellipse 620px 900px at 540px 900px, rgba(3,4,12,0) 30%, rgba(3,4,12,0.55) 100%)"></div>
+  <div class="glow cool" id="v5-p2-pwglow" style="left:180px;top:420px;width:720px;height:960px;opacity:0.5"></div>
+  <div class="lock" id="v5-p2-lock">
+    <div class="lt" id="v5-p2-t58">11:58</div><div class="lt" id="v5-p2-t59" style="opacity:0">11:59</div>
+    <div class="ap">PM</div><div class="nc">No new calls</div>
+  </div>
+</div>
+
+<!-- year dissolves pass through a slightly darker frame -->
+<div class="full" id="v5-p2-dip" style="background:#04050a;opacity:0"></div>
+<div class="grain" id="v5-p2-grain"></div>
+<div id="v5-p2-leaves" class="abs" style="left:0;top:0;width:1080px;height:1920px"></div>
+
+<script>
+(function () {
+  const ID = "v5-p2";
+  const q = (id) => document.querySelector('[id="' + ID + '-' + id + '"]');
+  const tl = gsap.timeline({ paused: true, defaults: { immediateRender: false } });
+  const T0 = 21.94, DUR = 44.69;               // section M: reel start of this render (0.4 s before the 22.34 join), its length (to 66.63)
+  const L = (reel) => +(reel - T0).toFixed(4); // reel seconds -> scene seconds
+  const F = 1 / 30;
+  const fade = (el, from, to, t, frames) => tl.fromTo(el, { opacity: from }, { opacity: to, duration: frames * F, ease: "sine.inOut" }, t);
+  const blink = (el, t) => { fade(el, 0, 1, t, 2); fade(el, 1, 0, t + 4 * F, 3); };
+  const xfade = (a, b, t, frames) => { fade(b, 0, 1, t, frames); if (a) tl.set(a, { opacity: 0 }, t + frames * F + 0.001); };
+  let seed = 20221024;                          // seeded PRNG (mulberry32): same pixels every render
+  const rnd = () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+  const p2out = (p) => 1 - (1 - p) * (1 - p), sinIn = (p) => 1 - Math.cos(p * Math.PI / 2), sinIO = (p) => 0.5 - 0.5 * Math.cos(Math.PI * p), sinOut = (p) => Math.sin(p * Math.PI / 2);
+  // a tween given in reel time that may start before this render: clipped at scene 0, starting from its true mid-value
+  function seg(el, prop, a, b, reel0, dur, ease, gEase) {
+    let t0 = L(reel0), d = dur, va = a;
+    if (t0 + d <= 0) { gsap.set(el, { [prop]: b }); return; }
+    if (t0 < 0) { va = a + (b - a) * ease(-t0 / dur); d = dur + t0; t0 = 0; gsap.set(el, { [prop]: va }); }
+    tl.fromTo(el, { [prop]: va }, { [prop]: b, duration: d, ease: gEase }, t0);
+  }
+
+  // ---- shots: dissolves (each later shot fades in above the earlier one), in reel seconds
+  const SH = ["sK", "sEA", "sES", "sEB", "sEL", "sC1", "sP1", "sS", "sC3"].map(q);
+  SH.forEach((s, i) => gsap.set(s, { opacity: i === 0 ? 1 : 0 }));
+  document.querySelectorAll('[id="' + ID + '-root"] .patch').forEach((p) => gsap.set(p, { opacity: 0 }));
+  const DISS = [[39.02, 0], [39.60, 0], [40.77, 0], [43.10, 0], [44.27, 0], [46.12, 0], [46.87, 0], [59.73, 0]];   // face QA v6: never a face over a face (hard cuts; Y2 and S24->CF-3 cut inside a dark dip)   // [start, frames]: K1b->EA, EA->ES (hard cut), ES->EB, EB->EL, Y2 EL->C1 (between the flips), C1->P1, P1->S24, S24->CF-3
+  DISS.forEach(([t, n], i) => { if (n) fade(SH[i + 1], 0, 1, L(t), n); else tl.set(SH[i + 1], { opacity: 1 }, L(t)); tl.set(SH[i], { opacity: 0 }, L(t) + n * F + 0.001); });
+  // the darker frame in the year dissolves: Y1 tail (join at 26.2), Y2 47.77 to 49.37, Y3 head 68.88 (join at 69.7)
+  const dip = q("dip");
+  gsap.set(dip, { opacity: 0.4 });
+  tl.fromTo(dip, { opacity: 0.4 }, { opacity: 0, duration: L(22.84), ease: "sine.out" }, 0);
+  tl.fromTo(dip, { opacity: 0 }, { opacity: 0.88, duration: 0.75, ease: "sine.inOut" }, L(43.52));   // Y2: through a near-black frame, the cut at its darkest
+  tl.fromTo(dip, { opacity: 0.88 }, { opacity: 0, duration: 0.65, ease: "sine.inOut" }, L(44.27));
+  tl.fromTo(dip, { opacity: 0 }, { opacity: 0.8, duration: 0.25, ease: "sine.in" }, L(59.48));      // S24 -> CF-3: a short dark dip, cut at 59.73 (hum on)
+  tl.fromTo(dip, { opacity: 0.8 }, { opacity: 0, duration: 0.25, ease: "sine.out" }, L(59.73));
+  tl.fromTo(dip, { opacity: 0 }, { opacity: 0.22, duration: 66.63 - 65.53, ease: "sine.in" }, L(65.53));
+
+  // ---- flame flicker: a soft warm glow on each drawn flame, opacity and size breathing on a seeded table
+  function flames(cont, pts, t0, t1, size, base, amp) {
+    amp = amp || 1;
+    pts.forEach(([x, y]) => {
+      const g = document.createElement("div");
+      g.className = "glow flame";
+      const w = size, h = size * 1.25;
+      g.style.cssText = "left:" + (x - w / 2) + "px;top:" + (y - h / 2) + "px;width:" + w + "px;height:" + h + "px";
+      cont.appendChild(g);
+      const p = document.createElement("div");
+      p.className = "glow warm";
+      p.style.cssText = "left:" + (x - size * 1.6) + "px;top:" + (y - size * 1.1) + "px;width:" + size * 3.2 + "px;height:" + size * 2.4 + "px";
+      cont.appendChild(p);
+      gsap.set(g, { opacity: base, transformOrigin: "50% 70%" });
+      gsap.set(p, { opacity: base * 0.5 });
+      let t = t0 + rnd() * 0.1, o = base, s = 1;
+      while (t < t1 - 0.02) {
+        const d = Math.min(0.08 + rnd() * 0.16, t1 - t);
+        const o2 = base * (1 - 0.3 * amp + rnd() * 0.3 * amp), s2 = 1 - 0.07 * amp + rnd() * 0.12 * amp;
+        tl.fromTo(g, { opacity: o, scaleY: s }, { opacity: o2, scaleY: s2, duration: d, ease: "sine.inOut" }, t); /* framing-ok */
+        tl.fromTo(p, { opacity: o * 0.5 }, { opacity: o2 * 0.5, duration: d, ease: "sine.inOut" }, t);
+        o = o2; s = s2; t += d;
+      }
+    });
+  }
+  // lip flap from scripts/lipflap.py (states 1,2 -> m1, 3 -> m2)
+  // fine = true (S24, QA v3): 1 -> m1, 2 and 3 -> m2, and no open shape held over 4 frames (alternates m1/m2 every 3)
+  function flap(str, start, m1, m2, until, fine) {
+    const shp = Array.from(str, (c) => { const st = +c; return st === 0 ? 0 : fine ? (st === 1 ? 1 : 2) : (st === 3 ? 2 : 1); });
+    if (fine) for (let i = 0; i < shp.length;) {      // a run of one open shape longer than 4 frames alternates every 3 frames
+      let j = i; while (j < shp.length && shp[j] === shp[i]) j++;
+      if (shp[i] && j - i > 4) for (let k = i; k < j; k++) if (Math.floor((k - i) / 3) % 2) shp[k] = shp[i] === 1 ? 2 : 1;
+      i = j;
+    }
+    let prev = 0;
+    for (let i = 0; i < shp.length; i++) {
+      const t = L(start + i / 30);
+      if (t >= until) break;
+      const sh = shp[i];
+      if (sh === prev) continue;
+      prev = sh;
+      tl.set(m1, { opacity: sh === 1 ? 1 : 0 }, t + 0.002); tl.set(m2, { opacity: sh === 2 ? 1 : 0 }, t + 0.002);
+    }
+    const e = Math.min(until, L(start + str.length / 30)) - 0.01;
+    tl.set(m1, { opacity: 0 }, e); tl.set(m2, { opacity: 0 }, e);
+  }
+
+  // three-mouth flap (subtle call22/call24 sets): state 1 -> s1, 2 -> s2, 3 -> s3 (closed = s0, always on under them)
+  function flap3(str, start, ms, until) {
+    let prev = 0;
+    for (let i = 0; i < str.length; i++) {
+      const t = L(start + i / 30);
+      if (t >= until) break;
+      const sh = +str[i];
+      if (sh === prev) continue;
+      prev = sh;
+      ms.forEach((m, k) => tl.set(m, { opacity: sh === k + 1 ? 1 : 0 }, t + 0.002));
+    }
+    const e = Math.min(until, L(start + str.length / 30)) - 0.01;
+    ms.forEach((m) => tl.set(m, { opacity: 0 }, e));
+  }
+  // ================= S3 2022 call (21.94 to 39.22): ask (her line), wince on the horn, hurt under Mama, look at the dead phone =================
+  const KEND = L(39.22);
+  const camK = q("camK");
+  gsap.set(camK, { transformOrigin: "400px 800px", scale: 1.0 });
+  tl.fromTo(camK, { scale: 1.0 }, { scale: 1.02, duration: KEND, ease: "sine.inOut" }, 0);
+  const FLAP04 = "0000022221133333322112200112222222200000000000000001111222211223311222211332233331122110022221122000000000000000000000022223322113322222233331122331133332222000000000000000000112233112222332211223333221111000000000";
+  flap3(FLAP04, 23.84, [q("km1"), q("km2"), q("km3")], L(32.51));
+  tl.set(q("c22wince"), { opacity: 1 }, L(32.51));          // the horn: hard swap (same body, phone stays wedged)
+  tl.set(q("c22hurt"), { opacity: 1 }, L(34.90));            // face change: hard swap (never one face over another)
+  tl.set(q("c22look"), { opacity: 1 }, L(37.52));           // the drop: phone off the shoulder into her hand (pose change): hard cut
+  // chulha fire light
+  function fireLight(f1, f2, T0f, KEND) {
+    gsap.set(f1, { opacity: 0.55 }); gsap.set(f2, { opacity: 0.16 });
+    let t = T0f, a = 0.55, b = 0.16;
+    while (t < KEND - 0.02) {
+      const d = Math.min(0.12 + rnd() * 0.22, KEND - t), a2 = 0.38 + rnd() * 0.32, b2 = 0.1 + rnd() * 0.12;
+      tl.fromTo(f1, { opacity: a }, { opacity: a2, duration: d, ease: "sine.inOut" }, t);
+      tl.fromTo(f2, { opacity: b }, { opacity: b2, duration: d, ease: "sine.inOut" }, t);
+      a = a2; b = b2; t += d;
+    }
+  }
+  // steam off the kheer, never looping identically
+  function steam(cont, T0s, KEND, x0, xw, y0, sz) {
+    x0 = x0 || 660; xw = xw || 280; y0 = y0 || 1060; sz = sz || 1;
+    let t = T0s - 1.6;
+    while (t < KEND - 0.3) {
+      const s = document.createElement("div"); s.className = "steam";
+      const x = x0 + rnd() * xw, w = (120 + rnd() * 70) * sz, life = 2.4 + rnd() * 1.0, dx = -40 + rnd() * 80;
+      s.style.cssText = "left:" + (x - w / 2) + "px;top:" + (y0 - w * 0.6) + "px;width:" + w + "px;height:" + w * 1.2 + "px";
+      cont.appendChild(s);
+      const t0 = Math.max(T0s, t), end = Math.min(t + life, KEND), p0 = (t0 - t) / life;
+      gsap.set(s, { opacity: 0, x: 0, y: 0, scale: 0.7 });
+      const k = (p) => ({ x: dx * p, y: -360 * sz * p, scale: 0.7 + 0.9 * p });  /* framing-ok */
+      tl.fromTo(s, k(p0), Object.assign(k((end - t) / life), { duration: end - t0, ease: "none" }), t0); /* framing-ok */
+      const peak = 0.42 + rnd() * 0.2, up = Math.max(0, Math.min(t + life * 0.3, end) - t0);
+      if (up > 0) tl.fromTo(s, { opacity: peak * Math.min(1, p0 / 0.3) }, { opacity: peak, duration: up, ease: "sine.out" }, t0);
+      tl.fromTo(s, { opacity: peak }, { opacity: 0, duration: Math.max(0.05, end - Math.max(t0, t + life * 0.3)), ease: "sine.in" }, Math.max(t0, t + life * 0.3));
+      t += 0.42 + rnd() * 0.3;
+    }
+  }
+  fireLight(q("fire1"), q("fire2"), 0, KEND); steam(q("steamK"), 0, KEND, 650, 360, 1250, 1.0);
+  // cutaways: the full pot (open on it, out of the year dissolve), the fire (under Mama's line)
+  const zoom = (cam, s0, cx, cy) => gsap.set(cam, { transformOrigin: "0 0", x: 540 - s0 * cx, y: 960 - s0 * cy, scale: s0 }); /* framing-ok */
+  zoom(q("camPot"), 2.0, 810, 1150); zoom(q("camFire"), 2.2, 800, 1480);
+  gsap.set(q("dPot"), { transformOrigin: "540px 700px", scale: 1 }); gsap.set(q("dFire"), { transformOrigin: "540px 960px", scale: 1 });
+  tl.fromTo(q("dPot"), { scale: 1 }, { scale: 1.04, duration: L(23.65), ease: "sine.inOut" }, 0); /* framing-ok */
+  tl.fromTo(q("dFire"), { scale: 1 }, { scale: 1.04, duration: 37.40 - 35.70, ease: "sine.inOut" }, L(35.70)); /* framing-ok */
+  fireLight(q("pf1"), q("pf2"), 0, L(23.65)); steam(q("steamP"), 0, L(23.65));
+  fireLight(q("ff1"), q("ff2"), L(35.70), L(37.40)); steam(q("steamF"), L(35.70), L(37.40));
+  const sPot = q("sPot"), sFire = q("sFire");
+  gsap.set(sPot, { opacity: 1 }); gsap.set(sFire, { opacity: 0 });
+  tl.set(sPot, { opacity: 0 }, L(23.45));              // to her at the chulha before "Munna beta" (23.84)
+  tl.set(sFire, { opacity: 1 }, L(35.80)); tl.set(sFire, { opacity: 0 }, L(37.20));   // QA v11: hard cuts (never her face through the cutaway)   // back on her face before the drop 37.52
+
+  // ================= H2 (39.02 to 44.62): EA, ES (hard cut 39.60), EB the unused bowls (clear 40.93 to 42.93, the spoon 41.24 on it), EL =================
+  // each panel drifts 1.00 to 1.02 (singles) so no frame is frozen
+  [["camEA", 38.82, 39.60], ["camES", 39.60, 40.93], ["camEB", 40.60, 43.26], ["camEL", 42.93, 44.62]].forEach(([c, t0, t1]) => {
+    const el = q(c); gsap.set(el, { transformOrigin: "540px 1000px", scale: 1 });
+    tl.fromTo(el, { scale: 1 }, { scale: 1.02, duration: t1 - t0, ease: "sine.inOut" }, L(t0));
+  });
+  // diya flicker and steam on the kheer in each panel (1224x2176 panels shown 1080 wide)
+  const WIDE_D = [[900, 1052], [954, 1052], [1008, 1052], [1041, 1052], [615, 1202], [675, 1202], [774, 1292], [840, 1292]];   // re-cropped panels (1104x1962)
+  [["fxEA", 38.82, 39.60], ["fxES", 39.60, 40.93], ["fxEL", 42.93, 44.62]].forEach(([c, t0, t1]) => {
+    flames(q(c), WIDE_D, L(t0), L(t1), 28, 0.5); steam(q(c), L(t0), L(t1), 830, 210, 1570, 0.6);
+  });
+  flames(q("fxEB"), [[324, 180], [420, 180], [576, 376], [675, 376]], L(40.60), L(43.26), 36, 0.5);
+  steam(q("fxEB"), L(40.60), L(43.26), 420, 520, 760, 1.0);
+
+  // ================= S4 2024: C1 establishing (48.17 to 50.73) =================
+  flames(q("flc1"), [[811, 1006], [869, 1006], [998, 856], [1070, 856]], L(43.92), L(46.28), 30, 0.5);
+
+  // ================= P1 insert (50.40 to 51.48): our call screen, the tap 50.99 =================
+  const CALL = '<div class="avatar">S</div><div class="name">Sourabh</div><div class="sub" id="' + ID + '-callsub">mobile</div>' +
+    '<div class="sub" id="' + ID + '-callsub2" style="opacity:0">calling...</div>' +
+    '<div class="halo" id="' + ID + '-halo"></div>' +
+    '<div class="btn"><svg viewBox="0 0 24 24"><use href="#' + ID + '-handset"/></svg></div><div class="sheen" id="' + ID + '-sheen"></div>';
+  function pin(el, quad, w, h) {
+    const [[x0, y0], [x1, y1], [x2, y2], [x3, y3]] = quad;
+    const dx1 = x1 - x2, dx2 = x3 - x2, dy1 = y1 - y2, dy2 = y3 - y2, sx = x0 - x1 + x2 - x3, sy = y0 - y1 + y2 - y3;
+    const den = dx1 * dy2 - dx2 * dy1, g = (sx * dy2 - dx2 * sy) / den, k = (dx1 * sy - sx * dy1) / den;
+    const a = x1 - x0 + g * x1, b = x3 - x0 + k * x3, d = y1 - y0 + g * y1, e = y3 - y0 + k * y3;
+    const m = [a / w, d / w, 0, g / w, b / h, e / h, 0, k / h, 0, 0, 1, 0, x0, y0, 0, 1];
+    el.style.transform = "matrix3d(" + m.map((v) => +v.toFixed(8)).join(",") + ")";
+  }
+  const call = q("call");
+  call.innerHTML = CALL;
+  pin(call, [[361, 449], [624, 442], [657, 989], [399, 997]], 265, 535);
+  const cq = (id) => call.querySelector('[id="' + ID + '-' + id + '"]');
+  const halo = cq("halo"), sheen = cq("sheen");
+  gsap.set(halo, { opacity: 0.25, scale: 1 });
+  tl.fromTo(halo, { opacity: 0.25 }, { opacity: 0.5, duration: 0.25, ease: "sine.inOut" }, L(46.00));
+  tl.fromTo(halo, { opacity: 0.5 }, { opacity: 0.3, duration: 0.25, ease: "sine.inOut" }, L(46.25));
+  tl.fromTo(halo, { opacity: 0.3, scale: 1 }, { opacity: 1, scale: 1.35, duration: 0.12, ease: "sine.out" }, L(46.54)); /* framing-ok */
+  tl.fromTo(halo, { opacity: 1, scale: 1.35 }, { opacity: 0.35, scale: 1.6, duration: 0.2, ease: "sine.inOut" }, L(46.54) + 0.12); /* framing-ok */
+  xfade(cq("callsub"), cq("callsub2"), L(46.58), 4);
+  gsap.set(sheen, { x: 0 });
+  tl.fromTo(sheen, { x: 0 }, { x: 520, duration: 47.03 - 45.95, ease: "none" }, L(45.95));
+  const spill = q("p1spill");
+  tl.fromTo(spill, { opacity: 0.25 }, { opacity: 0.38, duration: 0.15, ease: "sine.out" }, L(46.54));
+  tl.fromTo(spill, { opacity: 0.38 }, { opacity: 0.3, duration: 0.18, ease: "sine.inOut" }, L(46.70));
+
+  // ================= S24 call (46.70 to 59.98): ask, listen (waiting), pakka (thin, not reaching the eyes), listen again, after (phone in lap) =================
+  const camS = q("camS");
+  gsap.set(camS, { transformOrigin: "440px 900px", scale: 1.0 });
+  tl.fromTo(camS, { scale: 1.0 }, { scale: 1.05, duration: 59.98 - 46.70, ease: "power1.out" }, L(46.70));   // QA v10: visible from the start of her line (1.00 to 1.05, front-loaded)
+  const FLAP06 = "00000000000001122221122333322111122110000000000002222112222221100000033333333000000222211222222223300223311003333112233332211000000000000000022221133330000333322221111222222111100000";
+  flap3(FLAP06, 46.59, [q("sm1"), q("sm2"), q("sm3")], L(52.62));
+  tl.set(q("c24listen"), { opacity: 1 }, L(52.62));          // waiting for his answer (hard swap)
+  tl.set(q("c24pakka"), { opacity: 1 }, L(54.65)); tl.set(q("c24listen"), { opacity: 0 }, L(54.65));   // "Haan Nani! Pakka"
+  tl.set(q("c24listen"), { opacity: 1 }, L(57.95)); tl.set(q("c24pakka"), { opacity: 0 }, L(57.95));   // his world laughing: it slips (hard swap)
+  tl.set(q("c24after"), { opacity: 1 }, L(58.95));          // she lowers the phone into her lap (pose change): hard cut
+  flames(q("fls"), [[822, 1083], [885, 1083], [1037, 928]], L(46.70), L(59.98), 30, 0.5);
+  // (no added light on her face: Sourabh 2026-10-22, light only from real sources in the drawing)
+  [[q("fw1"), 49.55], [q("fw2"), 55.45], [q("fw1"), 57.35], [q("fw2"), 59.05]].forEach(([el, t]) => {
+    tl.fromTo(el, { opacity: 0 }, { opacity: 0.16, duration: 0.15, ease: "sine.out" }, L(t));
+    tl.fromTo(el, { opacity: 0.16 }, { opacity: 0, duration: 0.5, ease: "sine.in" }, L(t) + 0.15);
+  });
+
+  // ================= CF-3 + H3 (63.93 to 70.1): she waits; the screen dims, goes dark by itself; the moonlit wait =================
+  flames(q("fl3"), [[645, 1188], [705, 1188], [923, 1053], [1043, 1053]], L(59.48), DUR, 26, 0.5, 2);   // doubled flicker amplitude
+  const scr = q("scr");
+  pin(scr, [[840, 1193], [880, 1199], [857, 1310], [814, 1302]], 100, 100);
+  const pool = q("pool"), wall = q("wall"), dark3 = q("dark3");
+  const ON = { scr: 1, pool: 0.62, wall: 0.55 }, DIM = { scr: 0.42, pool: 0.28, wall: 0.24 };
+  gsap.set(scr, { opacity: ON.scr }); gsap.set(pool, { opacity: ON.pool }); gsap.set(wall, { opacity: ON.wall });
+  tl.fromTo(pool, { opacity: ON.pool }, { opacity: ON.pool * 0.94, duration: 0.45, ease: "sine.inOut", yoyo: true, repeat: 1 }, L(59.73));
+  // auto-dim like a real phone: one smooth step to about 40 percent (65.10 to 65.60), held; off with the hum 65.88 in 3 frames
+  [["scr", scr], ["pool", pool], ["wall", wall]].forEach(([k, el]) => {
+    tl.fromTo(el, { opacity: ON[k] }, { opacity: DIM[k], duration: 0.3, ease: "sine.inOut" }, L(62.10));
+    tl.fromTo(el, { opacity: DIM[k] }, { opacity: 0, duration: 3 * F, ease: "none" }, L(62.53));
+  });
+  tl.fromTo(dark3, { opacity: 0 }, { opacity: 1, duration: 3 * F, ease: "none" }, L(62.53));
+  // ---- PW insert: CF-3 dissolves to it 60.53 (12 frames); minute tick 61.60; dims 62.10; dark 62.53; dissolve back to dark CF-3 (15 frames)
+  const pw = q("sPW"), lock = q("lock"), pwg = q("pwglow");
+  pin(lock, [[508, 668], [668, 692], [576, 1136], [404, 1104]], 160, 440);
+  gsap.set(pw, { opacity: 0 }); gsap.set(lock, { opacity: 1 }); gsap.set(pwg, { opacity: 0.5 });
+  tl.set(pw, { opacity: 1 }, L(60.73));   // QA final: hard cut into the phone insert (no ghost)
+  xfade(q("t58"), q("t59"), L(61.60), 2);
+  tl.fromTo(lock, { opacity: 1 }, { opacity: 0.42, duration: 0.3, ease: "sine.inOut" }, L(62.10));
+  tl.fromTo(pwg, { opacity: 0.5 }, { opacity: 0.2, duration: 0.3, ease: "sine.inOut" }, L(62.10));
+  tl.fromTo(lock, { opacity: 0.42 }, { opacity: 0, duration: 3 * F, ease: "none" }, L(62.53));
+  tl.fromTo(pwg, { opacity: 0.2 }, { opacity: 0, duration: 3 * F, ease: "none" }, L(62.53));
+  tl.set(pw, { opacity: 0 }, L(62.73));   // hard cut back to the dark wait
+
+  // H3: no added light; the doubled diya flicker and the grain keep the wait alive
+
+  // ================= the calendar leaf (markup and turn as v5-p4): page by page through the in-between years =================
+  // each page: lifts and curls over the binding (rotationX 0 to -88, 0.32 s, power2.out) with a shade, then gone; the last page
+  // lifts 5 degrees with the last turn and settles back flat on the settle tap. The leaf leaves 1.25 s after the settle (0.3 s).
+  const LV = q("leaves");
+  function leaf(key, years, flicks, settle, fadeIn, fadeOut) {
+    const box = document.createElement("div");
+    box.className = "leafbox"; box.id = ID + "-leaf" + key;
+    for (let i = years.length - 1; i >= 0; i--) {
+      box.insertAdjacentHTML("beforeend", '<div class="page" id="' + ID + "-pg" + key + i + '"><div class="bind"></div><div class="hole" style="left:84px"></div>' +
+        '<div class="hole" style="left:204px"></div><div class="l1">Diwali</div><div class="l2">' + years[i] + '</div><div class="shadeP"></div></div>');
+    }
+    LV.appendChild(box);
+    const pg = (i) => box.querySelector('[id="' + ID + "-pg" + key + i + '"]');
+    // visibility
+    if (fadeIn === null) gsap.set(box, { opacity: 1 });
+    else { gsap.set(box, { opacity: 0 }); seg(box, "opacity", 0, 1, fadeIn, 0.18, sinIO, "sine.inOut"); }
+    if (fadeOut !== null) seg(box, "opacity", 1, 0, fadeOut, 0.3, sinIO, "sine.inOut");
+    flicks.forEach((t, i) => {
+      const p = pg(i), sh = p.querySelector(".shadeP");
+      gsap.set(p, { rotationX: 0, opacity: 1, transformOrigin: "50% 0%" }); gsap.set(sh, { opacity: 0 });
+      // QA v2 #7: the page lifts ON the flick sound (power2.out, 0.32 s) and is gone by t + 0.32
+      seg(p, "rotationX", 0, -88, t, 0.32, p2out, "power2.out");
+      seg(sh, "opacity", 0, 0.45, t, 0.32, p2out, "power2.out");
+      if (L(t + 0.32) <= 0) gsap.set(p, { opacity: 0 }); else tl.set(p, { opacity: 0 }, L(t + 0.32));
+    });
+    const last = pg(years.length - 1), tl0 = flicks[flicks.length - 1];
+    gsap.set(last, { transformOrigin: "50% 0%", rotationX: 0 });
+    seg(last, "rotationX", 0, -5, tl0 + 0.10, 0.20, sinOut, "sine.out");
+    seg(last, "rotationX", -5, 0, tl0 + 0.30, settle - tl0 - 0.30, sinIO, "sine.inOut");
+  }
+  leaf("A", [2019, 2020, 2021, 2022], [21.34, 21.94, 22.54], 23.14, null, 24.39);    // Y1 (join 22.34: p1 runs the same leaf to 22.74)
+  leaf("B", [2022, 2023, 2024], [43.52, 44.44], 44.90, 43.25, 46.40);                 // Y2: 2023 fully up 43.84 to 44.44, 2024 settled 44.90 to 46.40 (flick 2 sound to move 44.12 -> 44.44, settle tap 44.72 -> 44.90)
+  leaf("C", [2024, 2025, 2026], [65.53, 66.13], 66.73, 65.25, null);                  // Y3 (join 66.23: p3 continues it)
+
+  // ---- film grain: one seeded offset every 2 frames (never a frozen frame)
+  const gr = q("grain");
+  for (let f = 0; f < Math.floor(DUR * 30) - 1; f += 2) tl.set(gr, { x: Math.round(rnd() * 190), y: Math.round(rnd() * 190) }, f / 30 + 0.001);
+
+  window.__timelines = window.__timelines || {};
+  window.__timelines[ID] = tl;
+})();
+</script>
+</div>
+</template>

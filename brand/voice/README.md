@@ -12,6 +12,7 @@ Same voice for the same character in every reel.
 | Beta (~30) | Chinku, Hopeful, Calm and Steady (library) | ~170 Hz | reel one's voice; **locked** for the son |
 | Other mom (~35), key `OTHERMOM` | Pari M, Relatable Hindi Friend (library) | ~279 Hz | reel five's mother at the second mirror: on the same test line she sits 3.4 semitones above Mummy (~229 Hz), so her echo of Mummy's line reads as another, younger woman; casual everyday delivery. Five warmer candidates sat within 1.5 st of Mummy |
 | Little boy (~7), key `BOY` | Mini, Lively Cute Little female (library) | ~257 Hz speaking, ~400 whining | v6.3: the first pick (Amit) measured as an adult voice (formants below an adult woman's). Mini's formants on the same line are ~15% above an adult woman's (a child's small vocal tract); at 7, boys and girls sound nearly the same. Voice Design refused a child prompt (safety block). Fallback: an adult female line shifted up with rubberband (pitch and formants), recipe in `cast.json` |
+| Mama (~50), key `MAMA` | "Mama - Sourabh brand", our own Voice Design voice (reel six) | ~204 Hz preview (raised voice); ~247 vs Papa ~203 on the same shouted line | Nani's son, heard only on the phone; formants and pitch clearly apart from Papa's |
 
 Speaker keys have no underscores: `eleven_dialogue.py` and `split_take.py` read `[A-Z]+` only.
 
@@ -47,3 +48,22 @@ round 2 preview a1 saved as "Nani v2 - Sourabh brand" (id in `cast.json`). Descr
 
 Lesson: the round 1 description had no "dry, close mic" words and Sourabh heard echo ("coming from a closed space"):
 the room is baked into a designed voice, so ask for a dry studio voice in every design description.
+
+## Mama's voice recipe (reel six, 2026-10-22)
+
+Nani's son, about 50, a busy city man, heard only through a phone. Voice Design, `POST /v1/text-to-voice/design`, model
+`eleven_ttv_v3`, guidance_scale 5, two descriptions x 3 previews (no visible credit charge for design calls); description b preview 1
+saved (id in `cast.json`; the API key cannot rename voices, so it shows as "Mama test b1" until renamed in the web app
+to "Mama - Sourabh brand"). Script and previews: `projects/everyday-ai-diwali-safai-hi/media/voice/mama-cast/`.
+Description:
+
+> A busy 50 year old North Indian man speaking Hindi, a son talking to his old mother. Energetic, fast and a little
+> breathless from rushing, raising his voice to be heard, affectionate underneath. Clear, slightly nasal, mid-range male
+> voice, not deep, natural Hindi accent. Recorded close to the microphone in a professional studio: completely dry, no
+> reverb, no echo, no room sound, no background noise.
+
+Preview text (his real line plus filler, the API wants 100+ characters): "Amma, hum sasural ja rahe hain... train
+chhootne wali hai! Aapke paas jaldi aata hoon. Haan Amma, sun rahi ho? Bas, train aa gayi, chalo rakhta hoon!"
+No platform or crowd words in the description: they would bake the noise into the voice (Nani round 1 lesson).
+Pick by measure against PAPA on the SAME line in one take (`mama-cast/test/`): shouting lifts every voice to 200+ Hz, so
+compare like with like; the other description's best preview had formants a twin of Papa's.

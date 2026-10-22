@@ -315,3 +315,314 @@ two arms; tilt: hand at her ear 5 fingers, phone back to camera (orange band), k
   and its top rim about 15 px lower, because in `p5.png` the pressed thumb covers the left of the bowl. That is the pose change itself (no part warp
   can fix it), so the hard cut hides it only if the thumb's arrival is carried by the SFX and a short flash or the press frame; the redrawn hand also
   has a more extended index finger.
+
+---
+
+# v5 "Agli Diwali" (STORYBOARD-v5.md section 4), art agent 2026-10-22
+
+Account checked: "qyg7uh8ij / Plus". Files: `media/art/v5/` (`raw/` grids as downloaded, `crops/` cells and -hd,
+`up/` uploads and layout guides, `prep/` local work), panels for the build in `video/assets/img/v5/`.
+
+## Image plan (count 12, retry budget 4 = 16 worst case)
+
+| # | Item | Full or small | Depends on | Uploads (and why mistake-free) | Packed into |
+|---|---|---|---|---|---|
+| F | F1, F3, F4, F5 (the flat 2019) | 4 full | none | `home-location-sheet.png` (character-free), `up-mummy-fc-upper.png` (fc-4x head to waist: no bucket, phone, parcel or smile) | 2x2 |
+| I | E, E', D1, D2 inserts | 4 full | none | `up-nani-a1a4.png` (sheet A1 + A4 only: no plank, basin, clay, phone), `guide-I.png` (colour blocks, no text) | 2x2 |
+| CF-A | CF-5, CF-1, CF-2, K1a | 4 full | b1-clean | `b1-clean.png` (no props of any year), `up-nani-a1a4.png` | 2x2 |
+| CF-B | CF-3, CF-3 spare, CF-4, CF-7 | 4 full | b1-clean | `b1-clean.png`, `up-nani-a1a4.png`, `up-m5-nani-only.png` (head, shoulders, phone hand; clay painted off; CF-4 only) | 2x2 |
+| CF-6 | CF-6 | 1 full 2:3 | b1-clean | `b1-clean.png`, `up-nani-a1a4.png` | single |
+| S | C1, S24, P1, S26 | 4 full | b1-clean | `b1-clean.png`, `up-nani-a1a4.png`, `guide-S.png` | 2x2 |
+| FS1 | N1 hope/smile-dim faces and mouths, X1 hand boxes | 8 small | none | M5 face box, mouth painted out; M5 hand box (no bundle) | 4x2 |
+| X2 | K1b | in-place edit | CF-A | K1a panel once passed | single |
+| FS2 | F3 Mummy faces and mouths | 7 small | F | F3 face crop | 4x2 |
+| FS3 | K1a, K1b faces and mouths | 8 small | CF-A, X2 | K1a, K1b face crops | 4x2 |
+| FS4 | S24 faces and mouths | 8 small | S | S24 face crop | 4x2 |
+| FS5 | S26 faces and mouths | 8 small | S | S26 face crop | 4x2 |
+
+Order: F and I first (no dependency), b1-clean made locally while they render, then CF-A, CF-B, CF-6, S, then the sheets.
+
+## Local prep (no image)
+
+- `media/art/v5/prep/b1-clean.png` (1440x2559): B1 with the folded sack, the basin + cloth and the diya plank painted out by
+  quilting B1's own earth (`tools/make_b1_clean.py`). Diff vs B1: changes only in rows y 1723 to 2395 (the objects' band),
+  feathered 45 px top and bottom; no straight seam at full size. Door x 600 to 947, y 819 to 1453 (as the storyboard).
+- `up/up-nani-a1a4.png`: sheet A1 (front) + A4 (two faces) only. `up/up-mummy-fc-upper.png`: fc-4x head to waist (no bucket,
+  phone, parcel, no smile). `up/up-m5-nani-only.png`: M5 head, shoulder and phone hand, clay painted off the hand (a faint
+  smudge remains on the index finger). `up/up-b1-charpai-foot.png`: B1 crop x 0-760, y 850-1720 (no props).
+- `up/guide-I.png`, `up/guide-S.png`: colour-block guides (keypad / smartphone blocks, hand blob on the holding side).
+- **Templates** (`tools/make_templates.py`): `up/tpl-CFA.png`, `up/tpl-CFB.png` (2x2, each cell = b1-clean fitted by height
+  at scale 0.2978, x pad 38 px grey, graded night / dusk / moon / pale), `up/tpl-CF6.png` (b1-clean x 0.6 + 80, moon grade),
+  `up/tpl-relight.png` (warm-gold night x2, cold grey day x2, dapple softened). Uploading a template grid and asking ChatGPT to
+  "edit it into the finished image, same positions" is what made the clock panels come back near B1's camera; free-prompted
+  grids came back square and reframed (CF-A try 1).
+
+## Chats (fresh chat per batch) and results
+
+| # | Image | Chat | Result |
+|---|---|---|---|
+| 1 | F (F1, F3, F4, F5) `raw/gridF.png` 1087x1447 | https://chatgpt.com/c/6ad9fc16-e4a4-83ec-ad01-1bf2a8da8b41 | F1 KEPT. F3 FAIL (Mummy ~78 % of height). F4, F5 came out square (539x581): replaced |
+| 2 | I (E, E', D1, D2) `raw/gridI.png` | https://chatgpt.com/c/6ad9fc60-4df4-83e8-90e4-aec7b40176e9 | all four KEPT |
+| 3 | CF-A try 1 `raw/gridCFA.png` (square cells) | https://chatgpt.com/c/6ad9fcdd-47a4-83ee-8ceb-8863ab990991 | REJECTED: reframed square cells, CF-5 pose wrong, K1a keypad FACING camera (backwards phone) |
+| 4 | F redo (F3, F3 alt, F4, F5) `raw/gridF2.png` | https://chatgpt.com/c/6ad9fd8f-9e04-83e8-bf69-8446f29bb92b | F3 (cell 1), F4, F5 KEPT; cell 2 spare |
+| 5 | CF-A try 2 on `tpl-CFA` `raw/gridCFA2.png` | https://chatgpt.com/c/6ad9fe20-daec-83e8-9956-083b92504bf5 | CF-5, CF-1, CF-2, K1a KEPT (CF-5/CF-1 lighting superseded by #9, see below) |
+| 6 | CF-B on `tpl-CFB` `raw/gridCFB.png` | https://chatgpt.com/c/6ad9ff25-5d40-83ec-b628-5213a58bc270 | CF-3, CF-3 spare, CF-4 KEPT; CF-7 breaks the new light rule (warm sun dapple) |
+| 7 | S (C1, S24, P1, S26) `raw/gridS.png` | https://chatgpt.com/c/6ad9ff5b-c4bc-83ec-8726-bc1aef572101 | all KEPT; P1 MIRRORED locally (drawn over her right shoulder with the phone in her LEFT hand; the mirror gives over-the-left-shoulder, phone in RIGHT hand, left index tapping) |
+| 8 | CF-6 single on `tpl-CF6` `raw/cf6.png` | https://chatgpt.com/c/6ad9ff8c-fd88-83e8-b0d9-1e05ea65ec6c | KEPT |
+| 9 | Relight grid (CF-5, CF-1 warm-gold diya night; CF-7 x2 cold grey) on `tpl-relight` | https://chatgpt.com/c/6ada021f-5098-83ec-86ba-2817ca5e727b | (see below) |
+| 10 | FS4 S24 faces (4x2) | https://chatgpt.com/c/6ada029c-6d9c-83ee-9b38-5ae307e0bd21 | (see below) |
+| 9 | Relight grid `raw/gridRL.png` (Sourabh's "Light dies with the diyas") | https://chatgpt.com/c/6ada021f-5098-83ec-86ba-2817ca5e727b | CF-5 (`cf5c`), CF-1 (`cf1c`) warm-gold diya-only night KEPT (replace cf5b/cf1b); CF-7 cold grey day `cf7b` KEPT (cf7c spare, registers worse) |
+| 10 | FS4 S24 faces `raw/gridFS4.png` | https://chatgpt.com/c/6ada029c-6d9c-83ee-9b38-5ae307e0bd21 | all 8 KEPT |
+| 11 | FS5 S26 faces `raw/gridFS5.png` | https://chatgpt.com/c/6ada02c8-09ec-83ee-bf5a-62d7d1339f90 | all 8 KEPT |
+| 12 | FS2 F3 Mummy faces `raw/gridFS2.png` | https://chatgpt.com/c/6ada03b2-3558-83ee-afb6-aa1788946286 | all 8 KEPT |
+| 13 | X2 K1b in-place edit `raw/x2-k1b.png` | https://chatgpt.com/c/6ada0446-b374-83ec-8cfa-8f3caff081d1 | KEPT (box pasted) |
+| 14 | FS1 N1 faces + X1 hands `raw/gridFS1.png` | https://chatgpt.com/c/6ada0551-772c-83e8-801c-1b6ae000abda | 6 face cells KEPT; 2 hand cells REJECTED (bundle ran past the 800 px box) |
+| 15 | FS3 K1a/K1b faces `raw/gridFS3.png` | https://chatgpt.com/c/6ada05cb-6030-83ee-862d-50c2617fff4e | all 8 KEPT |
+| 16 | X1 retry (2 cells, larger 1300 px box) `raw/gridX1b.png` | https://chatgpt.com/c/6ada0662-2674-83e8-80bb-78ad2d030e67 | both KEPT |
+
+**Images generated: 16** (plan 12 + 4 retries: CF-A try 1, F redo, relight for the new light rule, X1 retry). No cap message.
+Uploads, all checked mistake-free before sending: location sheets, `up-nani-a1a4`, `up-mummy-fc-upper`, `up-m5-nani-only`
+(clay off), `up-b1-charpai-foot`, templates (b1-clean only), guides, `up-f1-room` (F1 passed), mouth-blanked face crops
+(`up-*-face-nomouth`, from passed panels), the K1a panel for X2 (passed; only arm/phone/face changed), `up-x1-hand` /
+`up-x1b-hand` (M5 crop, hand correct, no bundle).
+
+## v5 panels for the build (`video/assets/img/v5/`, 9:16, from -hd Real-ESRGAN upscales)
+
+Clock panels are `clock-*.png` 1080x1920, already **registered**: each is rendered from its -hd crop through a global
+scale+shift fitted to `b1-clean.png` (`tools/register.py`, `tools/reg_frames.py`), common window B1 x 110..1342, y 140..2330.
+Door/step edge residual after the fit, frame px (L, R, top, step): see table. **None meets 6 px**: ChatGPT redraws the door
+5 to 10 percent wider/narrower than B1, so a global fit leaves the two door edges about +-8 to 14 px apart in opposite
+directions (a size difference, not a shift). Across panels the door centre and step line hold within about 10 px, which is
+what a hard cut shows. Not redrawn (four retries would not fix ChatGPT's door width); flagged for the director.
+
+| Shot | File | Source | Check (full size) | Reg L/R/top/step |
+|---|---|---|---|---|
+| N1 | M5 `tilt-4x.png` + `patches/x1-yank`, `x1-rest` at box [1950, 3500, 1300] (4x px), + `patches/hope-m1, hope-m2, hope-blink, smile-dim, smile-dim-m1, smile-dim-m2` at box [1240, 2520, 840] | X1 retry, FS1 | Left hand (picture-right) five fingers, 3 red bangles, clay; bundle indigo, knot on top, tiffin lid, on the sack. Patches fade over 160 px at left/top; in context no seam. Knot at 4x x about 2810 (tilt 1x x 702): director to confirm against the N1 window (knot at frame x 880 or less). Face patches err 20 to 21, phone back to camera in all. | n/a |
+| F1 | `f1.png` | F TL | Mummy at the far side about 25 %, phone at right ear, back to camera; two kids (yellow frock, red tee) not like Beta. PASS | |
+| F3 | `f3.png` | F2 TL | Mummy head to feet about 55 % (head to knee about 40 %), mattress held with both hands under it, phone at right ear (back), face ~0.2 width, flat mouth. Girl in green tee on sofa arm. PASS | |
+| F4 | `f4.png` | F2 BL | Mummy crouched picture-right, lit diya, rangoli; one guest in a saree at left (face cut by top edge), a second guest's legs. PASS (one guest more visible than asked) | |
+| F5 | `f5.png` | F2 BR (left aligned) | Bun + green dupatta at picture-left edge (about a quarter), 5 relatives selfie, phone back to camera. PASS | |
+| E | `e.png` | I TL | Left hand from picture-right, 3 red bangles, clay dust, five fingers, pushing the indigo bundle under the leaning charpai. PASS | |
+| E' | `e2.png` | I TR | Same camera, no hand, bundle grey with dust. **Breaks the new light rule (warm sun dapple): grade cold grey in the scene** | |
+| CF-5 | `clock-cf5c.png` | RL TL | Warm-gold diya-only night. Diyas: 5 step, 2 right of door, 4 chaura top, 4 chaura base, 3 left of door = 18 + hers. Her diya and match tip were drawn LIT; both flames painted out locally on the -hd (`crops/cf5c-hd-unlit.png`, diff only x 535..600, y 1424..1484 hd px; a faint speckle stays at the match tip, about 10 frame px) and `clock-cf5c.png` re-rendered: both dark at the cut. Right hand (picture-left) holds the match, left palm under the diya. | -9/+14/-7/-4 |
+| CF-1 | `clock-cf1c.png` | RL TR | Same, diya lit at sack's front-right corner, hands in lap. PASS | -10/+13/-8/-3 |
+| K1a | `k1a.png` + patches `k-down, k-up, k-proud, k-blink, k-m1, k-m2` at box [188, 700, 380] | CF-A2 BR, FS3 | Phone wedged right ear/shoulder, BACK to camera, orange band; left hand stirring with ladle, right hand on pot rim with cloth; no diyas. Patch err 15 to 16. PASS | |
+| K1b | `k1b.png` (k1a + X2 box, diff only x 55..961, y 538..1705) + `k1b-hurt, k1b-look` at box [160, 760, 380] | X2, FS3 | Right hand holds phone in front of face, back of phone (camera lens) to us, back of hand to camera, thumb picture-left, 5 fingers; left hand still on ladle; cloth now lies on the pot rim; wince, no tears. PASS | |
+| CF-2 | `clock-cf2b.png` | CF-A2 BL | 10 diyas (3 step right, 2 strip, 4 chaura top, 1 at sack corner). Steel bowl left hand, spoon right. Dusk. PASS | +10/-14/-4/+10 |
+| C1 | `c1.png` | S TL | Pallu off head, right hand combing, left hand in lap; smartphone in film + green-circle slip on the sack; 4 diyas; stick. PASS | |
+| P1 | `p1.png` | S BL **mirrored** | After the mirror: over her LEFT shoulder, phone in RIGHT hand, LEFT index on the screen, film corner curled, slip with green circle on her knee. Screen dark. Bangles count differs between hands (3 vs 2). PASS with note | |
+| S24 | `s24.png` + patches `s24-shy, -ask, -soft, -bright, -linger, -blink, -m1, -m2` at box [210, 680, 380] | S TR, FS4 | Smartphone at right ear, back to camera, thumb picture-left; comb in lap under left hand; 4 diyas; stick. Patch err 14 to 15. PASS | |
+| CF-3 | `clock-cf3.png` (spare `clock-cf3s.png`) | CF-B TL (TR) | EXACTLY 4 diyas (2 step right, 2 chaura top), smartphone propped on chaura's left side, she in profile facing it, pallu off head, hands in lap, stick. Moonlit ambient: **the new rule wants only a small pool around her and the phone: grade/vignette in the scene** | -11/+11/-6/+9 |
+| D1 / D2 | `d1.png`, `d2.png` | I BL / BR | Over right shoulder, brown shawl; keypad phone with orange band in RIGHT hand, screen up to her, dark; thumb on a key / on the end key, lowered; unlit diya in LEFT hand. PASS | |
+| CF-4 | `clock-cf4.png` | CF-B BL | No diyas; shawl over saree, pallu over head; keypad phone at right ear, back to camera, orange band, five fingers; unlit diya in left hand; stick. PASS | -10/+11/-7/+5 |
+| S26 | `s26.png` + patches `s26-lift, -part, -decide, -smile, -down, -blink, -m1, -m2` at box [242, 700, 380] | S BR, FS5 | Phone at right ear, back to camera; unlit diya in left hand; no diyas; stick; faint smile, eyes shining, no tears. Patch err 14 to 17. PASS | |
+| CF-6 | `cf6-4x.png` (4096x6144) | single | One diya on the step's right corner (unlit), she on the step centre in shawl, LEFT hand match at the wick (matchstick drawn white, unlit), RIGHT hand matchbox in lap, stick, bundle. Registered to b1-clean at the start window: s 0.608 (template 0.600), door residual -9/-8/-2/-4 frame px. Moonlit: **rule wants only face, hands and step lit: do it with the grade + diya glow overlay**. Bundle sits OUTSIDE the charpai (left of its foot), not in the gap | |
+| CF-7 | `cf7-4x.png` (2016x3036) and `clock-cf7b.png` | RL BL | Flat cold grey day, no people, no diyas, sack folded at her spot, shawl over the charpai's top rail, stick, grey bundle at the charpai foot. PASS (bundle beside, not deep in the gap) | -7/+13/+11/-2 |
+
+Mummy F3 patches `m-sweep, m-down, m-sincere, m-blink, m-m1, m-m2, m-m3, m-flat` at box [640, 740, 320] in `f3.png` (err about 25, a
+little higher: her face sits small; check in motion). All boxes in `video/assets/img/v5/patches/box-*.json`.
+
+**Light rule ("Light dies with the diyas") audit of the made panels:** 2019 night (CF-5, CF-1) redrawn warm-gold diya-only; CF-7
+redrawn flat cold grey. Still breaking and left to the scene grade (whole-frame grade + vignette, allowed): CF-3/CF-3 spare (too evenly
+moonlit), CF-4 and CF-6 (moonlit, should fall to near black around her), E' (warm sun dapple, should be cold grey). CF-2, K1a/K1b,
+C1, S24 are dusk (rule accepts). Faces stay readable in all.
+
+Diya counts: CF-5 18 + hers (asked 19 + hers), CF-1 19, CF-2 10, CF-3 4, CF-4 0, CF-6 1 (unlit), CF-7 0.
+Contact sheet: `media/art/v5/contact.png`.
+
+## v5 fixes after review (no new image)
+
+- **Mouth and blink patches recut** with mouth-only / eye-only ellipses (so they stack on any expression patch): `*-m1/-m2/-m3`
+  (s24 242,290,70x40; s26 227,280; k1a 244,300,65x38; f3 164,232,42x26; n1 600,598,135x70 in face px), blinks `s24-blink`,
+  `s26-blink`, `k-blink`, `m-blink`, `hope-blink` eye-only. Stack: base panel + expression patch + mouth patch. `prep/mouth-check.png`
+  clean. `m-blink` is subtle (Mummy's base eyes are already lowered); use it over base, `m-down`, `m-flat` only.
+- **Clock-frame mapping (differs from the storyboard):** registered frames use the window B1 x 110..1342, y 140..2330 at
+  frame = (B1 - (110, 140)) x 0.8766 (not B1 x 0.75), because ChatGPT drew the courtyard 7 to 15 percent larger than the
+  template and B1's outer edges are not in the panels. Converted: door x 429..727, door top y 596, step top y 1150; the S7
+  anchor B1 (400, 1651) is frame (254, 1325). `clock-cf7b-2x.png` (2160x3840) is the registered CF-7 for the S7 push.
+  CF-6 (`cf6-4x.png`) equivalent inset window in its 1x px: x 156..905, y 78..1410.
+- **Safe line:** in the registered frames her sack runs to about y 1700 (CF-1) and 1870 (CF-2); the just-lit diya in CF-1
+  (y about 1640), CF-2's sack-corner diya (y about 1860) and CF-4's lap diya (about 1480) sit at or under y 1480. Director: crop-in
+  or accept.
+- **Bundle continuity break (wide vs insert):** in every clock panel (CF-5, CF-1, CF-2, CF-3, CF-4, CF-6, CF-7) the bundle sits
+  on the earth beside the charpai's foot, outside the shadowed gap; E and E' show it deep inside the gap. CF-7 cuts straight to
+  E'. Options: accept, darken the gap so it reads as one place, or one more image (budget used: 16).
+- P1 is a whole-panel mirror: nose stud, earring side and bangle counts flip (3 on one wrist, 2 on the other).
+- Diya counts above are from the full-size registered frames: CF-5 step row 5, strip 2, chaura top 4, base 4 (3 left of door, partly
+  behind her) ; CF-2 3 + 2 + 4 + 1 = 10; CF-3 2 + 2 = 4.
+
+---
+
+# v2 (STORYBOARD-v5 "v2 PASS", sections F, J, K, L), 2026-10-22
+
+Account "qyg7uh8ij / Plus". Files `media/art/v5/v2/`; build files in `video/assets/img/v5/` and `patches/`.
+**Images: 8** (plan 4, max 6; the extra 2 came from Sourabh's late additions: K's S26 edit and L's freeze cell needed a
+retry image anyway because the HK hand boxes failed). No cap message.
+
+| # | Image | Chat | Result |
+|---|---|---|---|
+| 1 | G1 (N2, N2 spare, L1 step, L1 spare) `gridG1.png` | https://chatgpt.com/c/6ada1905-035c-83ec-9946-f6adf1036248 | N2 + spare KEPT; the step-L1 cells superseded by Sourabh's lying ending (not used) |
+| 2 | FA faces `gridFA.png` | https://chatgpt.com/c/6ada1940-10d4-83ec-8a47-5e27c9e7ed19 | all 8 KEPT |
+| 3 | Lying ending: L1 x2, diya close, aerial `gridG1b.png` | https://chatgpt.com/c/6ada1a1d-b58c-83ee-ae1c-5d50306d0cbc | all KEPT |
+| 4 | J: empty flat charpai night x2 (on `tpl-J`), bag under flat charpai x2 `gridJ.png` | https://chatgpt.com/c/6ada1ab2-155c-83ee-9def-d99a01e495c4 | KEPT (cell 1 and 3) |
+| 5 | HK `gridHK.png` | https://chatgpt.com/c/6ada1b7b-cf30-83ec-9220-620366274fde | 6 face cells KEPT; 2 hand cells FAIL as patches (redrawn zoomed, err 40, seams) |
+| 6 | FB `gridFB.png` | https://chatgpt.com/c/6ada1bae-4604-83ee-9a02-f193ce89971d | all 8 KEPT (cf2-hurt and cf4-listen fit with scale 1.12 to 1.14) |
+| 7 | K: S26 hang-up edit `s26-down-raw.png` | https://chatgpt.com/c/6ada1ca9-3600-83e8-b53c-2d7eec8620a8 | KEPT; one white cheek dot painted out (could read as a tear) |
+| 8 | HK retry: hands still/knot/tied + `n2-freeze` `gridHK2.png` | https://chatgpt.com/c/6ada1ce8-e8e4-83ee-9aba-f49954f52c94 | `n2-freeze` KEPT; hands again redrawn ~1.3x zoomed: kept as standalone square CLOSE inserts, not patches |
+
+Uploads (all mistake-free): b1-clean, `up-nani-a1a4`, `up-s26-costume` (s26 shoulders-up, mouth blanked), lower-face-blanked crops
+of s26, s24, cf1, cf2, c1, cf4, n2 (drawn smiles removed), `up-hk-hands` (N2 hands, correct), `up-l1-face` (L1, passed),
+`tpl-J` (b1-clean moon grade), `up-s26-lowerblank-full` (whole s26, smile blanked).
+
+## Panels (`video/assets/img/v5/`)
+
+| Panel | File | Check (full size) |
+|---|---|---|
+| N2 | `n2.png` (spare `n2-spare.png`) | Phone wedged right ear/shoulder, BACK to camera, orange band; both hands laying the maroon gold-border saree into the indigo cloth; yellow + green blouses; steel tiffin; plank of diyas at right; warm smile; morning dapple. 5 fingers each. Figure head to knees about 50 %. PASS. Not registered to b1-clean (different camera, as storyboard) |
+| N3/N4 hands | `hk-still-sq.png`, `hk-knot-sq.png`, `hk-tied-sq.png` (1440 square) | Two hands, bangles, 5 fingers, saree/cloth continuity. **Not boxes in N2**: ChatGPT zooms them ~1.3x twice; use as close inserts (dissolve), or the builder crops 9:16 from the square |
+| S26-down | `s26-down.png` (same size as s26) | Phone lowered in RIGHT hand, screen up, diya in LEFT hand, face fallen, no smile, no tears; background registers with s26 (door, shawl hem, sack match in a 50 % blend), head a little lower |
+| L1 (lying) | `l1.png` (spare `l1-spare.png`) | Charpai flat, she lies on her side, head at picture-right on a pillow, shawl to the shoulders, hands under her cheek, nothing hanging; eyes open tired; one lit diya on the earth at the charpai head; dusty bundle under the charpai; dark courtyard, neem above. Not a death-bed look. She is about 20 % of height. **The diya is drawn LIT** (flame overlay must sit on it, or paint out for the strike) |
+| L1 diya close | `l1-close.png` | Lit diya sharp, charpai leg + shawl fringe soft behind, the bundle faint in the dark |
+| Aerial | `aerial.png` | Village rooftops lit with diyas and lights, two fireworks; her courtyard dark in the middle band (tiled roof, neem, tulsi platform, a charpai). The neem is beside, not over, the courtyard |
+| Empty night | `clock-empty-night.png` (registered, door L/R/top/step -8/+13/-7/-11 frame px, same as other clock frames) | Charpai flat and empty at picture-left, bundle under it, stick on the wall, moonlight only |
+| Bag night | `bag-night.png` | Bundle under the flat charpai's rope bed, knot intact, tiffin lid, cobwebs, cold moonlight |
+
+## Patches (`video/assets/img/v5/patches/`, boxes in `box-*.json`)
+
+- FA: `s26-listen`, `s26-brave`, `s26-break` (full face), `s26-brave-m1/-m2` (mouth-only), box s26 [242, 700, 380], err 13 to 19;
+  `s24-fragile`, `s24-hear`, `s24-after`, box s24 [210, 680, 380], err 21.
+- HK: `n2-blink`, `n2-brave`, `n2-fall`, `n2-freeze` (face), `n2-hope-m1/-m2`, `n2-brave-m1` (mouth-only), box n2 [420, 930, 420] in
+  `n2.png`, err 16 to 30. Stack mouths on `n2-brave` for "haan haan".
+- FB: `cf1-quiet`, `cf1-glance` (box cf1 [213, 883, 220] in `clock-cf1c.png`), `cf2-hurt` ([170, 1078, 220] `clock-cf2b`), `c1-fragile`
+  ([319, 793, 300] `c1.png`), `cf4-listen` ([134, 822, 220] `clock-cf4`), `s24-plead` (s24 box), `l1-half`, `l1-closed`
+  ([800, 1440, 300] in `l1.png`), err 12 to 35.
+- Checks: `media/art/v5/v2/fa-check.png`, `hk-check.png`, `fb-check.png`, `freeze-check.png`. Contact `media/art/v5/contact-v2.png`.
+
+## v2 additions (hk-empty, k1b-pot, cf2-spoon), 3 images
+
+| Item | Chat | Upload (mistake-free) | Result |
+|---|---|---|---|
+| `hk-empty.png` (1440x2560) | https://chatgpt.com/c/6ada1fae-3580-83ee-8838-966663a2e762 | `up-n2-hkempty-masked.png`: N2 with tiffin, cloth, clothes, forearms/hands and the smile painted grey/flat (no removed prop uploaded) | Bare jute sack, hands in lap (bangles both wrists, 5 fingers), phone in lap under her RIGHT hand, face fallen, no smile. Background registers with N2 (door, charpai, chaura, plank match in a 50 % blend); her figure sits slightly lower/smaller: use a dissolve, not a cut |
+| `patches/k1b-pot.png` (+ spare cell) box k1b [160, 760, 380] | https://chatgpt.com/c/6ada200f-eccc-83e8-987b-0d150446673f | `up-k1b-face-nomouth.png` | Eyes down to picture-right, brows drawn, lips pressed, corners down; err 21.5. Same sheet's spoon cells FAILED as patches (old right hand left below the box = three hands) |
+| `patches/cf2-spoon.png` box [0, 950, 700] in `clock-cf2b.png` | https://chatgpt.com/c/6ada20b2-7e94-83ee-a619-19418055b2cc | `up-cf2-lap.png`: head to lap crop with the old right arm and mouth painted grey/flat | Right hand (picture-left) spoon at her lips, bangles, 5 fingers; left hand still holds the bowl; two hands only; eyes lowered, no smile. Feathered 40 px top/right, 60 px bottom, old arm area fully covered |
+| `patches/cf5-quiet.png`, `cf5-quiet-blink.png` box [245, 870, 230] in `clock-cf5c.png` | https://chatgpt.com/c/6ada2590-3748-83ec-b83d-e6b9e077a67c | `up-cf5-face-nomouth.png` | No smile, eyes low; err 19. Made before CF-5 was cut from the reel: kept, currently unused |
+
+## v3: travel bag, no utensils, hook as full panels (Sourabh's scene 1 notes), 3 images
+
+| Image | Chat | Uploads (mistake-free) | Result |
+|---|---|---|---|
+| Grid A `media/art/v5/v3/gridA.png` | https://chatgpt.com/c/6ada2dc0-30c0-83ec-a03d-157d0cc1c79a | `up-n2-location.png` (hk-empty with Nani masked grey: no bag, no bundle, no tiffin), `up-nani-a1a4.png` | `hook-a1` placing saree (hopeful), `hook-a2` hand stopped, face freezing, `hook-a3` thin brave smile, `hook-a4` phone on the sack, both hands zipping, eyes down. Phone in RIGHT hand at right ear, back + orange band to camera in a1-a3. Old faded blue-grey zip bag, frayed handles, scuffed patch; maroon/yellow/green clothes; NO utensils. 5 fingers each (zoomed). Same camera as N2/hk-empty (not pixel-registered: dissolves between beats) |
+| Grid B `v3/gridB.png` | https://chatgpt.com/c/6ada2dfe-218c-83ee-a3a7-dc41b737873d | `up-nani-a1a4.png`, `up-b1-charpai-foot.png` | `bag-zip` (two hands zipping over the clothes), `bag-push` (LEFT hand from picture-right pushes it under the leaning charpai, day), `bag-night` (replaces the old bundle close: under the FLAT charpai, dusty, cobwebs, moonlit zip pull and handle), B4 prop -> `v3/bag-prop.png` (alpha cut) |
+| Hook mouths `v3/gridHookM.png` | https://chatgpt.com/c/6ada2f3f-848c-83ee-82a4-7e9bdb3082af | mouth-blanked crops of hook-a1 and hook-a3 | `hook-a1-m0..m3` (box [330, 650, 400] in hook-a1), `hook-a3-m0..m3` (same box in hook-a3); mouth-only ellipses, err 18 to 22; `check`: `v3/hookM-check.png`. a3 open mouths read a little warmer than the thin smile |
+
+Bag composited locally (`tools/place_bag.py`: B4 prop scaled to cover the bundle, colour-matched to the bundle's pixels, dust desaturation, soft contact shadow, clipped at the charpai leg in CF-1) over the old bundle in `clock-cf1c`, `clock-cf2b`, `clock-cf7b`, `clock-cf7b-2x`, `clock-empty-night`, `l1`, `l1-spare` (originals kept as `v3/orig-*.png`). Not changed: `clock-cf3`, `clock-cf4` (bundle hidden by Nani), `clock-cf5c` (cut), `cf7-4x.png` and `cf6-4x.png` (retired sources), `l1-close` (bundle a soft blur in the background: still a bundle), `e.png`/`e2.png` (replaced by `bag-push` / `bag-night`; there is no daytime-dusty bag close for E'). Old N2/hk patches and hk-empty still show the cloth bundle or tiffin: superseded by grid A. Contact: `media/art/v5/contact-v3.png`.
+
+## v3b: 2022 kheer for everyone (Sourabh's scene 2 notes), 1 image
+
+Grid `media/art/v5/v3/gridK.png`, https://chatgpt.com/c/6ada3176-0948-83ee-b611-2a0b9a2f0ab9. Uploads: `up-cf2-location.png`
+(clock-cf2b with Nani masked grey: no spoon, no smile copied), `up-nani-a1a4.png`. Replaces `clock-cf2b` + the `cf2-spoon` patch
+(the patch wiped her mouth; do not use `patches/cf2-spoon.png`).
+
+| Panel | File | Check (full size) |
+|---|---|---|
+| P1 | `cf2-kheer-look.png` | ONE small bowl in LEFT hand, spoon in RIGHT lowered into it, eyes on the pot, mouth drawn (closed, pressed), no smile. Big brass pot full, lid leaning, ladle; five clean empty steel bowls in a row. 5 fingers, bangles |
+| P2 | `cf2-kheer-eat.png` | RIGHT hand brings the spoon to her lips, mouth visible at the spoon, eyes lowered, bowl in LEFT hand. PASS |
+| P3 | `cf2-kheer-pot.png` | Low insert: full pot + ladle, five empty bowls in a row, her one used bowl apart with a little kheer and the spoon. PASS |
+| P4 | `cf2-kheer-stop.png` | Bowl in her lap in both hands, spoon in it, looking at the empty bowls, hurt, no smile, no tears. Camera a little closer than P1/P2 (dissolve, not a cut) |
+
+Notes: no tiffin anywhere. Same courtyard and dusk as CF-2 but redrawn (not pixel-registered to clock-cf2b; door/step shift ~10 to 20 px):
+treat as its own setup. The charpai's foot is at the left edge, so the zip bag is not visible in P1/P2/P4. Diyas visible: 2 on the step,
+2 on the earth, 4 on the chaura (8; the CF-2 count of 10 included one at her sack corner, now replaced by the pot). The bowl row sits
+low across the bottom in front of her knees (a low prop row, not over her body). Contact `media/art/v5/contact-v4.png`.
+
+### v3b fix: empty bowls removed (Sourabh: nobody lays out bowls when no one comes), local only, no image
+
+Originals kept as `cf2-kheer-{look,eat,stop,pot}-bowls.png` (local, until the reel ships).
+- `cf2-kheer-look/-eat/-stop.png`: the bowl row sat at the very bottom (y 1970 to 2120 of 2176), so it was removed by a clean **crop**
+  (top 1962 rows, centred 9:16 = 1104x1962; still above 1080x1920), no paint, no seam. Framing about 10 % tighter (she stays
+  under about half the frame); the right edge of the pot is trimmed a little. Quilted paint-outs were tried first and rejected
+  (soft smear, hard seams at the sack edge).
+- `cf2-kheer-pot.png`: the row of five bowls painted out by reflecting the ground below it (crisp texture), columns that would
+  mirror her used bowl/spoon taken from the clean ground at the right (x scale 0.75), 20 px feathers; checked at full size: no
+  ghost rims, no seam. Now: the full brass pot with the ladle, the lid, and her one used bowl with the spoon; nothing else.
+`contact-v4.png` rebuilt.
+
+## v4: talking shots as FULL PANELS, no Nani face patches (Sourabh: S24 face broken), 5 images
+
+Rule: no Nani face patches except mouth-only lip flap cut from the same panel. All earlier Nani face patches (k-*, k1b-*, s24-*, s26-*,
+n2-*, hope*, smile-dim*, cf*-*, c1-fragile, l1-half/closed, hook-a*-m*) are RETIRED for Nani; `cf2-spoon` retired earlier.
+Location refs: each old panel with Nani masked grey (`up-k1a-location`, `up-s24-location`, `up-s26-location`, `up-l1-location`:
+no broken face uploaded), plus `up-nani-a1a4`, `up-s26-costume` for 2026.
+
+| Image | Chat | Panels (`video/assets/img/v5/`) | Check (full size) |
+|---|---|---|---|
+| 2022 `v4/grid22.png` | https://chatgpt.com/c/6ada36cf-3be4-83ee-8cdf-13411afb835b | `call22-ask`, `call22-wince`, `call22-hurt`, `call22-look` | Keypad phone wedged right ear/shoulder, back + orange band to camera; left hand on ladle, right hand on rim with cloth; look: phone in RIGHT hand in front of face, back to camera. Fire light from the chulha. 5 fingers |
+| 2024 `v4/grid24.png` | https://chatgpt.com/c/6ada370b-a704-83ec-8c10-45adaed35868 | `call24-ask`, `call24-listen`, `call24-pakka`, `call24-after` | Smartphone back (lens) to camera in RIGHT hand, thumb picture-left; comb under left hand; pallu on shoulders; 4 diyas; dusk, no phone glow. pakka = thin smile not reaching the eyes; after = phone in lap, face fallen |
+| 2026 `v4/grid26.png` | https://chatgpt.com/c/6ada375e-4c84-83ee-bedd-0b9c4ae44b79 | `call26-listen`, `call26-decide`, `call26-break`, `call26-lower` | Shawl + pallu, keypad back to camera, unlit diya in LEFT hand, moonlight only, no diyas; lower = phone in lap, face fallen. No tears |
+| L1 eyes `v4/gridL1.png` | https://chatgpt.com/c/6ada37b6-f62c-83e8-b4a0-2de4a96796c5 | `lying-half`, `lying-closed` (spares in `v4/l1-*-b.png`) | Bindi present, flat charpai, bag under it, one lit diya at the head, nothing hanging. **Cells came out 3:4**: exported as a right-anchored 9:16 crop (1084x1928): head and diya kept, the shawl's foot end and half the bag cut at the left. Tighter than `l1.png`: use a dissolve |
+| Mouths `v4/gridMouths.png` (3x3) | https://chatgpt.com/c/6ada38b3-43d8-83e8-b878-944739cc0dea | `patches/call22-m1..m3` box [300, 820, 460] in call22-ask; `call24-m1..m3` [280, 820, 440] in call24-ask; `call26-m1..m3` [280, 780, 440] in call26-break | Mouth-only ellipses, err 14 to 24; `media/art/v5/v4/check.png` and a full-size composite (`v4/fullcheck.png`): no doubled lines. The drawn base mouth is already slightly open (closed state = base) |
+
+Not registered pixel-for-pixel to the old k1a/s24/s26 (same camera by description): within a year use crossfades between beats.
+Contact `media/art/v5/contact-v5.png`.
+
+## v5: subtle mouths + A2 quiet disappointment (Sourabh on the hook), 2 images
+
+| Image | Chat | Result |
+|---|---|---|
+| A2 x2 `media/art/v5/v5/gridA2.png` (uploads `up-n2-location`, `up-nani-a1a4`) | https://chatgpt.com/c/6ada4207-83c8-83ee-8962-02e2189a23c1 | `hook-a2.png` = cell 2 (eyes lowered, lids heavy, brows drawn, lips pressed: quiet disappointment, no shock), `hook-a2-spare.png` = cell 1 (softer, eyes still open). Left hand flat on the maroon saree in the bag, phone back to camera in RIGHT hand. Cells came 1:3 tall: 9:16 crop from y 500 of each cell; same framing as A1 by description (dissolve) |
+| Subtle mouth sheet 5x4 `v5/gridMouthsS.png` (mouth-blanked crops of hook-a1, hook-a3, call22-ask, call24-ask, call26-break) | https://chatgpt.com/c/6ada4249-a928-83e8-b0d2-4f82462e7031 | `patches/{hook-a1,hook-a3,call22,call24,call26}-s0..s3`: closed, barely parted, softly open, small "o"; no teeth, no grin; same boxes as before. Full-size composites `v5/subtle-check.png`: no doubled lines. Errors 19 to 24 (call26 32: darker moonlit skin, reads clean). **Supersedes** `hook-a*-m0..m3` (wide toothy grin) and `call*-m1..m3` (audit: call22/24 m3 open too wide) for lip flap. Use s0 as closed when the drawn base mouth is open |
+Contact `media/art/v5/contact-v6.png`.
+
+## v6: family tableau ending (graded to B&W in the scene), 2 images
+
+Uploads (approved sheets / passed crops): `up-mummy-fc-upper`, `brand/characters/family-sheet-papa.png`, `beta19-kurta-costume-sheet.png`,
+`home-night-sheet.png`, `up-f1-room`.
+| Try | Chat | Result |
+|---|---|---|
+| 1 `media/art/v5/v6/gridFam.png` | https://chatgpt.com/c/6ada4790-578c-83ee-8712-16f63c099a01 | REJECTED: tear drops on all three faces, figures 80 to 95 % of the height |
+| 2 `v6/gridFam2.png` | https://chatgpt.com/c/6ada481c-c3b4-83ec-b669-a55da7d70a91 | KEPT: `end-mummy` (phone in RIGHT hand, back to camera, LEFT hand over mouth), `end-papa` (inside the open door, Diwali lights, shoe pile, arms down, eyes lowered), `end-beta` (mustard kurta on the balcony, phone in both hands, screen to him), `end-mummy-spare` (side angle by the TV). Figures about 40 % (Beta about 50 %), room visible; no tears, no open mouths, no smiles (zoomed). Phone screens blank black for the overlays. Papa's eyes are nearly closed behind his glasses (reads as grief, check in B&W) |
+Contact `media/art/v5/contact-v7.png`.
+
+## v7: abandoned house ending (STORYBOARD-v5 section O), 1 image
+
+`media/art/v5/v7/gridAband.png`, https://chatgpt.com/c/6ada4b97-ec7c-83ec-a071-7e60b1035475. Uploads: `b1-clean-1024` (character-free),
+`up-k1a-location` (chulha + pot, Nani masked grey). Panels: `empty-lock.png` (door shut, rusted chain and padlock, dry leaves on the step,
+leaning charpai), `empty-tulsi.png` (dead tulsi, cracked chaura), `empty-clock.png` (round clock face, tick marks only, NO hands, for the
+animated hands; shelf with the keypad phone + orange band and the wooden comb, dust, cobwebs), `empty-chulha.png` (cold chulha full of ash,
+brass pot upturned, three small unused diyas). Cold grey daylight, no people, no memorial items. Doubts: the style drifts semi-realistic
+(painterly textures, less flat-cartoon than the reel); diyas are three loose ones, not a cobwebbed stack; the clock face centre is empty (place
+the hands' pivot at its centre). Contact `media/art/v5/contact-v8.png`.
+**v7 redo (flat cartoon style)**: `v7/gridAband2.png`, https://chatgpt.com/c/6ada4c46-ee60-83ec-9c55-24df9b271e9b, upload `b1-clean-1024` only.
+Replaces the semi-realistic set: `empty-lock/-tulsi/-clock/-chulha.png` (9:16 crops) plus `empty-*-wide.png` (full 3:4 cells, ChatGPT drew 3:4).
+Ink outlines, flat cel shading, palette of b1-clean, cold grey. Clock: tick marks only, no hands. Chulha: diyas stacked under cobwebs, pot
+upturned; the 9:16 crop is right-anchored (cuts the chulha's left edge; use the -wide file for a pan). Contact `contact-v8.png` rebuilt.
+
+## v8: lip flap built from each panel's OWN drawn mouth (no redraw), 0 images
+
+Problem (Sourabh, full-v10 0.5 to 2.6 s): redrawn mouth patches sat lower-right and narrower, the original left corner stayed visible
+(doubled mouth). Fix `media/art/v5/tools/mouth_open.py`: s0 = the original drawn mouth exactly; s1..s3 open the lips by displacing the
+lower lip and chin downward along the drawn mouth line (quadratic fit), displacement 0 at both drawn corners (3 / 6 / 10 px at the
+centre, sine taper), the gap filled with mouth-interior colour. Same centre, same width, same corners; nothing else changes.
+Patches (box = the panel's face box, RGBA): `patches/{hook-a1,hook-a3,call22,call24,call26}-s0..s3.png` (overwrite the earlier subtle
+set), boxes in `patches/box-<name>-mouth.json`. Corners (panel px): hook-a1 523-620, hook-a3 486-607, call22 522-624 (trimmed),
+call24 464-572 (trimmed), call26 506-619. Full-size strips (3x): `media/art/v5/mouthcheck-{hook-a1,hook-a3,call22,call24,call26}.png`.
+**v8b closed states** (`tools/mouth_close2.py`): call22/24/26 were drawn mid-speech (teeth showing), so `*-c` is a true closed mouth: the drawn
+mouth (lips, teeth, interior, corner ticks) inpainted with matched skin, then lips-together drawn along the drawn mouth's own curve from
+its own corners (ink colour and a soft lower-lip tint sampled from the panel). Order: c (silence) -> s1 -> s2 -> s0 (= drawn, most open).
+hook-a1/a3 are drawn closed, so their `-c` = `-s0`. Strips `media/art/v5/mouthcheck-{call22,call24,call26}-v2.png` (c, s1, s2, s0).
+Note: call24-c keeps a faint pink cheek tint under the mouth (from the panel's own shading).
+**v8c closed LIPS** (strips `media/art/v5/mouthcheck-{call22,call24,call26}-v3.png`): `call26-c` = drawn upper and lower lips kept, opening
+removed by moving the lower lip up (`tools/mouth_close3.py`). `call22-c`, `call24-c` (`tools/mouth_close4.py`): drawn mouth inpainted with
+skin, then closed lips drawn on the drawn mouth's own curve and corners: upper-lip band, lower-lip crescent in the colour sampled from the
+drawn lower lip, ink line where they meet. call24's pink shading under the lip is now included in the inpaint (smudge gone).
+
+## v9: proper mouth sheet (c, s1, s2, s3) for call22/24/26, 1 image; cf3 cheek streak
+
+`media/art/v5/v8/gridM4.png` (3x4), https://chatgpt.com/c/6ada5553-6b50-83e8-b840-c73ce458e89a, uploads = `faces/call22|24|26/face-1024.png`
+(align_mouths crop of the panels, correct). Cells aligned with `scripts/align_patch.py` (mouth-only ellipse, err 14 to 22):
+`patches/{call22,call24,call26}-v4-{c,s1,s2,s3}.png`, same face boxes as before. c = closed lips (both lips drawn, no teeth), s1 barely
+parted, s2 soft, s3 most open (teeth edge only). Same lip outline in every state. Strips `media/art/v5/mouthcheck-{call22,call24,call26}-v4.png`.
+**Use the -v4 set for these three; retire `call2x-c`, `-s0..s3`.** hook-a1/a3 keep their `-s0..s3` (drawn closed).
+
+`clock-cf3.png` and `clock-cf3-blk.png` (the H3 profile): the pale grey streak in front of the ear (read as a tear trail) painted out with
+matched skin (box x 283-306, y 1014-1042, feathered); originals `media/art/v5/v8/orig-clock-cf3*.png`.
