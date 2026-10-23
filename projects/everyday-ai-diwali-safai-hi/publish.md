@@ -1,5 +1,12 @@
 # Publish: Agli Diwali (Hindi, reel six)
 
+**LIVE (normal post) 2026-10-23 ~4:35 PM IST: https://www.instagram.com/reel/De1Ztc8NJf2/**, posted by Claude in Chrome
+(chrome-devtools) on Sourabh's instruction: `out/final-instagram.mp4`, cover `cover/cover.png`, caption below, AI label ON
+(shows "AI content"), comments ON, auto-captions OFF. Checked live: caption and line breaks right, cover B in the grid.
+The API route failed first: Meta's upload returned "Video Transcoding Error: both HD and SD progressive failed" four
+times (container ERROR 2207082, 0 bytes received) on a clean file (H.264 High, 1080x1920, 30 fps, AAC, 110 MB); a
+retry was sent with an expired tmpfiles cover link (a web page, not the JPEG). Nothing posted from either try.
+
 Posting is Sourabh's action. Final: `out/final-instagram.mp4` (2:02). Cover: `cover/cover.png` (option B, Sourabh
 2026-10-23: "Is Diwali aa jaaun?" / "Nani har saal poochti rahi...", Nani at night on the phone; options A to D in
 `cover/`). Post window 1 to 5 Nov (Diwali 8 Nov). Caption rules: `docs/research/captions.md`.

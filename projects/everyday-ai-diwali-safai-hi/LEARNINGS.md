@@ -40,3 +40,10 @@
 - Endings rejected: aerial top view, B&W crying family; kept: empty house, padlock, dead tulsi, ticking clock.
 - CTA: share first, no judging ("Jo ghar se door hain..."), warm memory question, short, follow spoken; narrator sad,
   no sigh at the start.
+
+## Posting (2026-10-23)
+- The API upload failed on Meta's side ("both HD and SD progressive failed to transcode", 0 bytes received) on a clean
+  110 MB file; Chrome (chrome-devtools upload_file) posted the same file at once. Fallback works; switch sooner.
+- tmpfiles cover links expire within the hour: re-check the link (must be image/jpeg) right before EVERY post attempt.
+- Chrome caption: execCommand('insertText') with "\n" drops line breaks and glues lines ("#AIjugaadMusic:"); insert
+  line by line with a Shift+Enter keydown between lines, then read the textbox back before Share.

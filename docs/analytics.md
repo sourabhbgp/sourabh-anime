@@ -188,6 +188,7 @@ Added 2026-10-01.
 | 2026-10-08 | Reel four part 2 posted on Instagram 5:30 PM IST, normal post (DeO4Y9MNYS-, 2:11, final v3d); posted by Claude in Chrome on Sourabh's instruction |
 | 2026-10-13 | Reading 4 (Graph API, ig_insights.py): DeO4Y9MNYS-, DeCEQO_u4qh, Dd6VjCxPx7D, Dd4Av1eB_ID, Dd1YqObzf8E |
 | 2026-10-13 | Reel five (Navratri kurta, 64 s): first post 5:34 PM IST (Debw6D0Douq, sent as trial, went out normal, no designed cover) deleted; reposted 5:40 PM IST as a normal reel with the designed cover: DebxpeVD1oh |
+| 2026-10-23 | Reel six "Agli Diwali" posted on Instagram ~4:35 PM IST, normal post (De1Ztc8NJf2, 2:02, cover B), 16 days before Diwali (Sourabh's call, a second Diwali reel planned); API upload failed on Meta's side (transcode), posted by Claude in Chrome on Sourabh's instruction |
 
 ## 2026-10-02: reel four part 1, hook question (to read on 2026-10-04)
 
