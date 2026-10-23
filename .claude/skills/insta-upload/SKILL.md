@@ -98,6 +98,12 @@ scheduling. Do these in the app (or Chrome) if needed.
 | 190 | Token invalid | Regenerate (Token section) |
 | Container ERROR / EXPIRED | Processing failed / older than 24 h | `status ID` shows why; new container |
 
+**Upload refused on Meta's side** (reel six, 2026-10-23: "both HD and SD progressive failed to transcode", container ERROR
+2207082, 0 bytes received, four times, on a clean 110 MB H.264 file): do not keep retrying; post in Chrome (reel skill
+12b) where the same file went in at once. Re-check the tmpfiles cover link (image/jpeg) right before EVERY attempt: it
+expires within the hour. In Chrome, insert the caption line by line (execCommand insertText per line, a Shift+Enter
+keydown between lines; one string with "\n" drops the breaks and glued "#AIjugaadMusic:") and read the textbox back.
+
 ## Meta Social Technologies MCP
 
 Meta's developer MCP (`mcp.facebook.com/devtools`) only searches docs, reads app settings and manages

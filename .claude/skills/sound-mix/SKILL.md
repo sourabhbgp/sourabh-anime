@@ -39,6 +39,8 @@ Raw evidence: `docs/research/sound-learning/notes-mixing-phone.md`.
 - Cut music just before a downbeat after a full phrase (bar = 240/BPM s). GUESS
 - Build the music as ONE file of the reel's exact length, rebuilt when the length changes, or `build_mix.py` loops it. PROVEN (fridge remake)
 - Pick tracks by ear with him on a listening page, previews over the real voice. PROVEN (reel four)
+- **Sad reels: one continuous bed, louder in the gaps** (reel six: a spotted in-and-out score felt off). At the climax
+  release the tension layer and let the melody ring one note out over the silence; a hard music cut there felt odd.
 
 ## Bus and loudness
 

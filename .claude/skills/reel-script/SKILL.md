@@ -51,6 +51,11 @@ words, and retired rules: `EVIDENCE.md` (read on demand).
   logic in new words lands ("Do baar dhulega, apne aap chhota ho jayega"). No line or word twice in one reel (a second
   "Chup kar" was dropped). PROVEN (Sourabh 2026-10-13)
 - Cast only who the story needs. Put silent beats in the script (`# HOLD n`, `# SEE:`).
+- **Two worlds: cut between them early, stay on one character late** (reel six); many scene changes look bad.
+- **A beat several writers find independently is a strong one** (reel six: three engines all found her withdrawing her own
+  ask, "Bas aise hi phone kiya tha"). Keep it.
+- **An implied ending must be shown, not hinted:** all three reviews missed a death told only by a flame going out; a
+  closing card that pays off the hook's promise (empty step, dusty bag) made it land for every viewer.
 
 ## Hook (first 3 seconds, written in the script, never bolted on after)
 
@@ -60,6 +65,8 @@ words, and retired rules: `EVIDENCE.md` (read on demand).
   pehle"); for reel five he wanted something different (2026-10-12). Not a ban: offer new devices first, and the
   used one may sit in the list as one option. Name each hook's device in the script header.
 - Sourabh sees the hook alone before the rest is joined.
+- **A hook needs a villain beat:** love offered, a refusal, the hurt face held (part 1's mechanic). A polite "baad mein
+  karti hoon" costs nothing; make the excuse visible (reel six: mattresses on the floor, room for guests, not for her).
 
 ## The AI moment
 
@@ -117,6 +124,9 @@ words, and retired rules: `EVIDENCE.md` (read on demand).
 - **The comment ask is spoken ("comment karo") after a real question about the viewer's own life** ("Aapka kab fit
   hua?"); only such questions got answered (part 1). Never a bare "comment karo", never "comment a word or number".
   Analysis: `projects/everyday-ai-navratri-kurta-hi/cta/`.
+- **Sad reel CTA** (reel six, his call): share first, no judging ("Jo ghar se door hain, unke saath..."), a warm memory
+  question, short, follow spoken, narrator sad without a sigh. Critics called a spoken "comment karo, follow karo" after a
+  silent ending "like a shop"; he kept it: watch the drop in analytics before changing it.
 
 ## Do-not-repeat check (before showing him)
 

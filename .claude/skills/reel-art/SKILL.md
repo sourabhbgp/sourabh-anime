@@ -49,6 +49,9 @@ small Beta and Sourabh caught it). Write the differences in the prompt.
 For every character in every panel: which hand holds what, how (under, around, pinch), where the other hand is, which
 shoulder each arm comes from, where they look, how far from the other character (e.g. "about 1 m from her doorway").
 Physics must work: a plate is carried with a hand UNDER it, never by its lid knob; no object without a hand; no third hand.
+- **Props at real scale and with a reason:** check size against a body part (a phone is about a hand long, never a
+  tablet); nothing a real person would not do (no utensils in a travel bag, no bowls set out when nobody is coming).
+- **Expression end states drawn explicitly:** a smile that fades ends with the mouth corners DOWN, not neutral.
 
 ## Continuity: carry the state across every shot
 
@@ -80,6 +83,9 @@ Characters at most about half the frame height, room visible on both sides. Neve
    full-width straight lines. A paste band once cut through a character's body and passed three checks at 360 px.
 5. Framing (half frame) and anatomy (eyes, ears, fingers, headphone cups on the ear). Phone grip: a phone at an ear shows its BACK to the camera (screen and keys against the cheek); a phone being read shows its screen to the holder. Sourabh caught a backwards keypad phone at Nani's ear (2026-10-21): describe the grip in words in every prompt.
 Write one line per panel in ART-MAP: who holds what, how, pass/fail.
+- **Emotional beats are full panels, never face patches** (reel six: patches ghosted, wiped mouths, doubled mouth
+  corners). Mouth sheets come from ChatGPT off the face crop, with a true closed-lips state (open mouths freeze as grins
+  in pauses); check the mouth strips myself before render.
 
 ## Accounts and limits
 

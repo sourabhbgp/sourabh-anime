@@ -43,6 +43,8 @@ The render (`out/*.mp4`), the storyboard (`STORYBOARD*.md`: shots, times, overla
 - **Framing:** characters at most about half the frame, background visible; nothing that matters under Instagram's UI
   (top 230, bottom 420, right 140 between y 900 and 1500, 60 px sides); frame 0 carries the preview content.
 - **Text and overlays:** spelled right, Latin only, readable on a phone, on screen at least 1.2 s, not over a face.
+- **Faces and transitions at 2x** (reel six: agent QA missed pasted faces and face-over-face dissolves he saw): crop
+  every 3rd frame of every face at 2x; step through every transition frame by frame.
 
 ## 3. Say-see sync (one row per spoken line)
 
