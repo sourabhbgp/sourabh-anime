@@ -8,7 +8,7 @@ Posting is Sourabh's action. Final: `out/final-instagram.mp4` (2:02). Cover: `co
 
 Har Diwali Nani ka ek hi sawaal hota tha. 🪔
 
-Bade-boodhon ko tohfe nahi chahiye, bas thoda waqt.
+Nani-Dadi ko tohfe nahi chahiye, bas thoda waqt.
 
 Aapne apni Nani ya Dadi ko aakhri baar kab phone kiya tha?
 
