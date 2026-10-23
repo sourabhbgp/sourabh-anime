@@ -1,5 +1,14 @@
 # State
 
+## 2026-10-23 (evening): reel six cover and caption APPROVED; next: post in the window 1 to 5 Nov
+
+- Cover: `projects/everyday-ai-diwali-safai-hi/cover/cover.png` = option B ("Is Diwali aa jaaun?" / "Nani har saal
+  poochti rahi...", Nani at night on the phone); options A to D kept in `cover/`. Caption approved in `publish.md`
+  (no music credit needed: bansuri public domain, tanpura and SFX CC0; named as a courtesy).
+- NEXT: on a day in 1 to 5 Nov, stage the post (insta-upload skill, `--cover-url`, open the cover for him first), he
+  posts. Then fold LEARNINGS.md into the skills, merge to main, clean_reel.sh. Do not merge before it is posted.
+- Character work (LoRA, anime video research) is paused on branch `character/main-character-development`.
+
 ## 2026-10-23: reel six "Agli Diwali" FINAL MP4 locked (QA postable); next: cover, caption, post
 
 - Final: `projects/everyday-ai-diwali-safai-hi/out/final-instagram.mp4` (2:02, full-v14; parts v5-p1..p4 over
