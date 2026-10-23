@@ -1,5 +1,33 @@
 # State
 
+## Session closed 2026-10-24 (branch `character/main-character-development`)
+Next session, his choice: (a) expressions further (poses/stand-up, Rhubarb mouths, v4 LoRA for eye colour stability),
+(b) resume walking with the multiplane street in Blender, (c) back to reels. All lead images: lab page
+https://claude.ai/artifact/TfZRiZAPWDyxstdYKyDq5S (Steps 10 and 11). Local-only extras: Z-Image Fun ControlNet 6.7 GB
+in the HF cache (pose control; delete if disk is needed), Muybridge pose refs were scratch (gone).
+
+## 2026-10-23 (evening): birthmark parked, expression research (branch `character/main-character-development`)
+
+- Birthmark PARKED (Sourabh): not drawn on new lead art; comes later with the story. Tee, eyes, hair stay locked.
+- Focus now: fluid expressions and talking without a video model. Methods animators use (anime kuchipaku, mouth
+  charts + Rhubarb, cut-out rigs, Live2D, hand-drawn keys, 3D toon) in
+  `docs/research/expression-and-lip-sync-methods-2026-10.md`. Proposed test: one lead line with an emotion turn,
+  blink + brow tracks, loudness flap vs Rhubarb mouths side by side.
+- Test BUILT, all images local (`lab/expression-test/`, README has the pipeline and lessons): 32 s "Ten minute",
+  six emotions, `out/ten-minute-v3.mp4` (local). LoRA v2 base + FLUX.2-klein head edits (keys, 4 mouths, blink),
+  `compose.py` cuts faces behind blinks. Every image on the lab page Step 10. Not done: Rhubarb mouths, poses
+  (stand-up), his verdict. If eyes/consistency still fail: v4 LoRA (no birthmark, many expressions, correct eyes).
+- 2026-10-24 walk test (`lab/walk-test/`, lab page Step 11): AI-image walk (pose control + klein, ~13 min/frame)
+  REJECTED by Sourabh ("not even close"): choppy, flickers, feet slide. Research: `docs/research/reports/Anime walk
+  animation methods.md`. Now researching Blender (3D toon / Grease Pencil) for walks; face skills already exist in
+  ~/Desktop/blender-experiments (body, clothes, body rig, walk never built).
+- 2026-10-24 Blender Stage 0 DONE then PARKED (Sourabh: "leave walking for now"). Stand-in body + Rigify + scripted
+  walk with personality dials (his / sad / happy), toon + outlines, on twos, ~0.5 s/frame: he said "yes it feels like
+  anime is walking". Open problem he raised: fitting him INTO the scene (scale vs houses, blur, no ground, no
+  parallax, light). Proposed fix when resumed: multiplane street in Blender (road/wall/houses/sky planes at real
+  distances, matched horizon), character walks forward with a following camera. Report: `docs/research/reports/
+  Blender anime walk pipeline.md`; work: ~/Desktop/blender-experiments/scenes/04-walk-test/.
+
 ## 2026-10-23 (later): direction change + anime video research (branch `character/main-character-development`)
 
 **PAUSED again 2026-10-23 (Sourabh): back to reel six (Diwali).** All of this lives on this branch only.
