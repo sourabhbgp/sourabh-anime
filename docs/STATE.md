@@ -1,5 +1,24 @@
 # State
 
+## 2026-10-23 (later): direction change + anime video research (branch `character/main-character-development`)
+
+**PAUSED again 2026-10-23 (Sourabh): back to reel six (Diwali).** All of this lives on this branch only.
+- v3 test, stopped at 7 images (lab page Step 8): v3 knows the keyhole shape but not its place (shin, wrist, finger,
+  one red wound-like mark), and 2 of 6 images broke the eyes (v2 never did). Mac log: 8-bit baking keeps only 83% of
+  the LoRA, so the test underrates it; retest with `--no-bake-lora` if the LoRA is ever needed again.
+- Sourabh's call: local LoRA is NOT the production tool. ChatGPT + reference images (head-only, fit-40, mark-ref-64)
+  for all lead art. No v4. The 63-image set stays as the asset for any future model (image or video).
+- Goal stated: real 2D Japanese-TV-style animation (walks, wind in hair and clothes, push-ins, runs), 20-30 min
+  episodes later. Research + test in `docs/research/anime-video-models-2026-10.md`: start + end keyframe from ChatGPT
+  -> open video model on Modal (Wan 2.2 FLF best, AniSora close) works; first frame only fails (eyes turn brown).
+  Clips + keyframes on the lab page Step 9.
+- He finds video models too expensive and does not want them for now; asked for options without a video model and
+  for the price of buying a GPU (both written in the research doc). Open choices when resumed: (a) no-video-model
+  limited animation test (4-pose walk grid + sliding background + wind particles, free), (b) cheap batched video test
+  (Lightning 4-step, cheaper GPU) to get the real cost per clip, (c) hardware only after (b).
+- OPEN money item: Modal Volume `anime-video-weights` (138 GB, agent's estimate ~$12/month storage, not verified).
+  Ask Sourabh keep or delete; deleting means ~$1.70 to re-download.
+
 ## 2026-10-23: lead LoRA v3 (branch `character/main-character-development`)
 
 - Hand close-ups for the keyhole: 11 images in `lab/open-image/train/lead/v3-new/` (local), shot list, review notes and

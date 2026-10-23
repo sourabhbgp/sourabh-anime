@@ -13,6 +13,8 @@ SHOTS = {
  "scene": f"leadboy, knee-up, standing in an Indian kitchen talking and laughing, {OUT}, evening light",
 }
 for k, p in SHOTS.items():
+    if (HERE / f"{tag}-{k}.png").exists():  # resume after a pause
+        continue
     subprocess.run(["mflux-generate-z-image-turbo", "-m", "OsaurusAI/Z-Image-Turbo-mflux-8bit", "--base-model", "z-image-turbo",
                     "--lora", lora, "1.0", "--seed", "4242", "--width", "768", "--height", "1152",
                     "--prompt", f"{p}. {TAIL}", "--output", str(HERE / f"{tag}-{k}.png")], check=True)

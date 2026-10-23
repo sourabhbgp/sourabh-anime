@@ -135,3 +135,9 @@ lab/open-image/train/lead/v3-new/orig/
 lab/open-image/train/lead/v3-test/*.png
 lab/open-image/train/lead/v3-train.log
 lab/open-image/train/lead/v3-test/test.log
+
+# anime image-to-video tests (Modal), renders stay local
+lab/anime-video/out/
+lab/anime-video/keyframes/
+lab/anime-video/__pycache__/
+lab/open-image/live/*.mp4

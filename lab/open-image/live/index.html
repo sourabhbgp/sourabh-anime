@@ -58,7 +58,7 @@ if(nonMaster.length){const x=nonMaster[nonMaster.length-1],c=C[x.group]||{};
 const groups=Object.keys(C);let h="";
 for(const g of groups){const c=C[g],items=D.filter(x=>x.group===g&&x.id!=="GPT-3-MASTER").sort((a,b)=>(b.status==="locked")-(a.status==="locked"));
  h+=`<section class="concept"><h3>${c.name} <span class="lab" style="display:inline">critic rank ${c.rank}</span></h3><p class="meta">${c.pitch} <b>Mark:</b> ${c.mark} <b>Story:</b> ${c.story}</p>`;
- h+=items.length?`<div class="row">${items.map(x=>`<div class="cell${x.status==="parked"?" is-parked":""}"><span class="lab">${kind(x.id)} <span class="pill ${x.status}">${L[x.status]}</span></span><img loading="lazy" src="${x.id}.jpg" alt="${c.name} ${kind(x.id)}"><span class="note">${x.note}</span></div>`).join("")}</div>`:`<p class="empty">Waiting to be generated.</p>`;
+ h+=items.length?`<div class="row">${items.map(x=>`<div class="cell${x.status==="parked"?" is-parked":""}"><span class="lab">${kind(x.id)} <span class="pill ${x.status}">${L[x.status]}</span></span>${x.video?`<video src="${x.id}.mp4" poster="${x.id}.jpg" controls loop muted playsinline preload="none" style="width:100%;border-radius:8px;display:block;border:1px solid var(--line)"></video>`:`<img loading="lazy" src="${x.id}.jpg" alt="${c.name} ${kind(x.id)}">`}<span class="note">${x.note}</span></div>`).join("")}</div>`:`<p class="empty">Waiting to be generated.</p>`;
  h+=`</section>`;}
 document.getElementById("list").innerHTML=h;
 const dz=document.getElementById("zoom"),zi=document.getElementById("zi");

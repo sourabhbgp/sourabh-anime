@@ -430,5 +430,153 @@
   "group": "V2TEST",
   "status": "partial",
   "note": "Step 1500, kitchen. Fine but weaker than 2500."
+ },
+ {
+  "id": "V3-60-phone-lamp",
+  "group": "V3SET",
+  "status": "locked",
+  "note": "#60. Phone in the right hand, evening lamp. Mark softened."
+ },
+ {
+  "id": "V3-61-chai",
+  "group": "V3SET",
+  "status": "locked",
+  "note": "#61. Steel chai glass near the chin. Mark softened."
+ },
+ {
+  "id": "V3-62-chin-think",
+  "group": "V3SET",
+  "status": "locked",
+  "note": "#62. Hand at the chin, thinking. Mark softened."
+ },
+ {
+  "id": "V3-63-collar-fix",
+  "group": "V3SET",
+  "status": "locked",
+  "note": "#63. Fixing the mustard collar. Mark softened."
+ },
+ {
+  "id": "V3-64-hand-table",
+  "group": "V3SET",
+  "status": "locked",
+  "note": "#64. Hand flat on a table, over the shoulder. The one soft mark ChatGPT drew right; now the mark reference."
+ },
+ {
+  "id": "V3-65-backpack",
+  "group": "V3SET",
+  "status": "locked",
+  "note": "#65. Gripping a backpack strap. Mark softened."
+ },
+ {
+  "id": "V3-66-neck-rub",
+  "group": "V3SET",
+  "status": "locked",
+  "note": "#66. Rubbing his neck, sheepish. Mark softened, blush smoothed."
+ },
+ {
+  "id": "V3-69-balcony-rail",
+  "group": "V3SET",
+  "status": "locked",
+  "note": "#69. Hand on a balcony rail, mark turned sideways with the hand."
+ },
+ {
+  "id": "V3-70-laptop-typing",
+  "group": "V3SET",
+  "status": "locked",
+  "note": "#70. Typing, seen from his right side; mark upside down with the hand. Redone and softened."
+ },
+ {
+  "id": "V3-71-fist-sunrise",
+  "group": "V3SET",
+  "status": "locked",
+  "note": "#71. Raised fist at sunrise, knuckles to us. Mark softened."
+ },
+ {
+  "id": "V3-72-arm-hanging",
+  "group": "V3SET",
+  "status": "locked",
+  "note": "#72. Arm hanging at his side, fingers down, mark upside down. Softened."
+ },
+ {
+  "id": "V3-s2500-full",
+  "group": "V3TEST",
+  "status": "partial",
+  "note": "Step 2500, full body. Face, eyes, tee, shorts, chappal all right. Keyhole drawn but on his right SHIN, not the hand: v3 knows the shape, not the place, at this distance."
+ },
+ {
+  "id": "V3-s2500-hands",
+  "group": "V3TEST",
+  "status": "partial",
+  "note": "Step 2500, chai. Face, eyes, outfit right. Keyhole drawn but small, on the wrist/forearm, not the back of the hand."
+ },
+ {
+  "id": "V3-s2500-close",
+  "group": "V3TEST",
+  "status": "fail",
+  "note": "Step 2500, phone close-up. BOTH eyes gold (wrong). Mark only a faint smudge on the back of the hand."
+ },
+ {
+  "id": "V3-s2500-hang",
+  "group": "V3TEST",
+  "status": "fail",
+  "note": "Step 2500, arm hanging. Pose ignored (pointing at us). Keyhole on the back of the hand at last, big, but red and jagged like a wound, and upside down the wrong way."
+ },
+ {
+  "id": "V3-s2500-fist",
+  "group": "V3TEST",
+  "status": "partial",
+  "note": "Step 2500, fist. Best of the set: eyes right, keyhole shape clean and skin-coloured, but small and on the index finger, not mid-hand."
+ },
+ {
+  "id": "V3-s2500-scene",
+  "group": "V3TEST",
+  "status": "fail",
+  "note": "Step 2500, kitchen. Eyes SWAPPED (gold on picture-right). Outfit and body right."
+ },
+ {
+  "id": "V3-s2000-full",
+  "group": "V3TEST",
+  "status": "partial",
+  "note": "Step 2000, full body. Eyes, outfit, chappal right. Mark now on the right hand (better than 2500's shin), but orange and blobby at the wrist. Test stopped here."
+ },
+ {
+  "id": "ANIM-k1-start",
+  "group": "ANIM",
+  "status": "pass",
+  "note": "Start keyframe (ChatGPT): eyes shut, building anger, wind and dust on a rooftop at dusk. No hands in frame. Face matches the master."
+ },
+ {
+  "id": "ANIM-k2-end",
+  "group": "ANIM",
+  "status": "pass",
+  "note": "End keyframe (ChatGPT): camera pushed in, eyes open and fierce, gold eye picture-left, brown picture-right, same rooftop and sky."
+ },
+ {
+  "id": "ANIM-wan22-flf",
+  "group": "ANIM",
+  "status": "pass",
+  "note": "Wan 2.2, start + end frame, 5 s, 480p, $0.40, ~5 min. Best: real push-in, eyes open, gold eye picture-left held all through, hair and dust move, stays drawn 2D. Mouth parts for a moment mid-way.",
+  "video": true
+ },
+ {
+  "id": "ANIM-anisora-flf",
+  "group": "ANIM",
+  "status": "partial",
+  "note": "AniSora (anime model), start + end frame, 5 s, 480p, $0.33. Same strong push-in and correct eyes, crisp anime lines, but a dark smudge appears on his cheek mid-clip.",
+  "video": true
+ },
+ {
+  "id": "ANIM-anisora-i2v",
+  "group": "ANIM",
+  "status": "fail",
+  "note": "AniSora, start frame only. Almost no push-in, and both eyes turn brown (it never saw the gold eye). Mouth opens oddly.",
+  "video": true
+ },
+ {
+  "id": "ANIM-wan22-i2v",
+  "group": "ANIM",
+  "status": "fail",
+  "note": "Wan 2.2, start frame only. Slight push-in, both eyes brown. Proof that the end frame is what keeps his look.",
+  "video": true
  }
 ]

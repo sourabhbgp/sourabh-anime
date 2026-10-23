@@ -1,4 +1,28 @@
 {
+ "ANIM": {
+  "name": "Step 9: anime video test (live)",
+  "pitch": "Can open video models animate him like TV anime? One shot: slow push-in on his angry face, eyes opening, wind in the hair, dust. Keyframes from ChatGPT, animated on Modal with Index-AniSora and Wan 2.2 (open source).",
+  "mark": "Face, gold eye picture-left, outfit hold through the motion; reads as drawn 2D, not 3D; smooth, no melting.",
+  "hair": "",
+  "story": "",
+  "rank": "test"
+ },
+ "V3TEST": {
+  "name": "Step 8: LoRA v3 test (Mac, text only, live)",
+  "pitch": "v3 = v2's 52 images + 11 right-hand close-ups. Same seed as v2, six shots per checkpoint (full, chai hand, phone close-up, arm hanging, raised fist, kitchen), steps 2500, 2000, 1500.",
+  "mark": "Keyhole on the BACK of the RIGHT hand, turning with the hand, soft skin, never glowing; eyes and outfit as locked.",
+  "hair": "",
+  "story": "",
+  "rank": "v3"
+ },
+ "V3SET": {
+  "name": "Step 7: LoRA v3 new training images (11 right-hand close-ups)",
+  "pitch": "ChatGPT, one image each at full size, two fresh reviews. Marks softened locally where ChatGPT drew flat stickers.",
+  "mark": "Mark large (a quarter of the hand), round top toward the fingers, thumb on the right side for a right hand.",
+  "hair": "",
+  "story": "",
+  "rank": "v3 set"
+ },
  "V2TEST": {
   "name": "Step 6: LoRA v2 test (made on the Mac from text only, live)",
   "pitch": "His trained v2 add-on, no reference image: just the word leadboy plus the outfit. Comparing checkpoints at steps 1500, 2000 and 2500 with the same 3 shots (full body with phone, chai hand, kitchen scene).",
