@@ -3,8 +3,8 @@
 ## Session closed 2026-10-24 (branch `character/main-character-development`)
 Next session, his choice: (a) expressions further (poses/stand-up, Rhubarb mouths, v4 LoRA for eye colour stability),
 (b) resume walking with the multiplane street in Blender, (c) back to reels. All lead images: lab page
-https://claude.ai/artifact/TfZRiZAPWDyxstdYKyDq5S (Steps 10 and 11). Local-only extras: Z-Image Fun ControlNet 6.7 GB
-in the HF cache (pose control; delete if disk is needed), Muybridge pose refs were scratch (gone).
+https://claude.ai/artifact/TfZRiZAPWDyxstdYKyDq5S (Steps 10 and 11). Z-Image Fun ControlNet (6.7 GB) deleted 2026-10-24 to free disk;
+re-download (alibaba-pai/Z-Image-Turbo-Fun-Controlnet-Union-2.1) if pose control is needed again.
 
 ## 2026-10-23 (evening): birthmark parked, expression research (branch `character/main-character-development`)
 
