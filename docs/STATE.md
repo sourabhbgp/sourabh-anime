@@ -1,5 +1,30 @@
 # State
 
+## Session closed 2026-10-24, evening (branch `character/main-character-development`): analytics + lead voice
+
+- **Analytics (live, 24 Oct):** reel six (Agli Diwali, De1Ztc8NJf2) 18.5M views in 27 h, skip 30%, avg watch 59.7 s
+  of 122 s (49%), shares 23/1k, reposts 6.9/1k (highest). Average viewer leaves in the 12 s wordless gap 57-69 s; a
+  28 s wordless stretch 84-112 s hides the narrator ask. Profile visits only 4.5 per 1k reach (R4 p1 42, R5 49): people
+  do not visit the profile. Top comments blame the kids ("Aise bache kisko naa milee", 34k likes). Sourabh: do not
+  rework reel six; followers are the thing to improve. `scripts/ig_insights.py` REELS still lacks reel six (fix on main).
+- **Lead = Beta** (Sourabh): same person, same name Sourabh (he may keep it), new anime face. His intro should answer
+  the "aise bache" anger. Character bible to lock: name, voice, personality, family, mystery, handle.
+- **Voice research:** `docs/research/reports/Owned voice for the lead.md` (ElevenLabs: no export, its output may not
+  train other models; Indian law protects a real person's voice, not a designed one) and `Choosing the lead voice.md`
+  (casting criteria, Hindi young-hero voice type, scoring sheet, blind-test method).
+- **Voice tests** (`lab/lead-voice/README.md`, page https://claude.ai/artifact/RWEcthjNjEXoA3XcnDcR6F):
+  round 1 VoxCPM2 open model REJECTED ("no model is even close" to ElevenLabs); round 2 nine ElevenLabs designs (spoken
+  by the design model, unfair); round 3 on v4 with reel settings: Chinku, his own clone, designs P/Q/R. All sound
+  better with v4 emotion; he wants the sound improved.
+- **Decision (Sourabh): the lead's voice will be his OWN voice**, so it is his and portable to future models.
+  Next session (his plan, "tomorrow"): record 3-5 min in a quiet room, phone ~15 cm away, varied emotion (script to
+  write, romanized) -> new Instant Voice Clone -> test on the round 3 lines next to Chinku -> if right, 30-60 min
+  for a Professional Voice Clone (Creator plan, $22/month, his approval). Keep every raw recording as his archive.
+- ElevenLabs: ~3,200 credits left until the reset (~28 Oct); all 10 voice slots full (Beta cand 1-3 saved today,
+  "Mama test a2/b1" may be deletable: ask). Turn on the training opt-out in Data use (his login).
+- **Next branch (his call):** a new story-flow branch from `main`: add a MANGA step (still panels from the script,
+  open image models) before building the full video. Separate session.
+
 ## Session closed 2026-10-24 (branch `character/main-character-development`)
 Next session, his choice: (a) expressions further (poses/stand-up, Rhubarb mouths, v4 LoRA for eye colour stability),
 (b) resume walking with the multiplane street in Blender, (c) back to reels. All lead images: lab page
