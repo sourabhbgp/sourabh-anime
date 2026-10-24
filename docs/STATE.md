@@ -1,5 +1,13 @@
 # State
 
+## Branch `story/manga-flow` (started 2026-10-24, from `main`): add a MANGA step to the reel flow
+
+Sourabh's idea: today a script goes straight to video. Add a step between them: turn the approved script into
+manga-style still panels (open-source image models, local or Modal) so the story can be seen and fixed before the full
+film is built. Nothing built yet; start with the brainstorming/planning in a fresh session.
+Lead voice and character work live on `character/main-character-development` (its STATE has the 2026-10-24 notes:
+the lead speaks in Sourabh's own cloned voice; he records 3-5 min next).
+
 ## 2026-10-23 (evening): reel six POSTED (De1Ztc8NJf2, ~4:35 PM IST, Sourabh chose to post early)
 
 - Cover: `projects/everyday-ai-diwali-safai-hi/cover/cover.png` = option B ("Is Diwali aa jaaun?" / "Nani har saal
