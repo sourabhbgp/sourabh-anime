@@ -1,5 +1,11 @@
 # State
 
+## Branch `youtube/01-intro` (2026-10-25/26, worktree `~/Desktop/sourabh-anime-youtube`): YouTube intro, PAUSED
+
+First YouTube video = the intro of the new lead Sourabh (16:9 storytime), answering the Mummy birthday reel's comments.
+Opening chosen: the vertical reel frame breaks open to 16:9. Nothing generated yet. **Resume from
+`projects/youtube-01-intro/HANDOFF.md`** (next step: rough open-model prototype of scene 1).
+
 ## 2026-10-23 (evening): reel six POSTED (De1Ztc8NJf2, ~4:35 PM IST, Sourabh chose to post early)
 
 - Cover: `projects/everyday-ai-diwali-safai-hi/cover/cover.png` = option B ("Is Diwali aa jaaun?" / "Nani har saal
