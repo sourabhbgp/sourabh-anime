@@ -1,16 +1,213 @@
 # State
 
-## Branch `story/manga-flow` (started 2026-10-24, from `main`): add a MANGA step to the reel flow
+## START HERE (2026-10-27, on `main`)
 
-Sourabh's idea: today a script goes straight to video. Add a step between them: turn the approved script into
-manga-style still panels (open-source image models, local or Modal) so the story can be seen and fixed before the full
-film is built. Nothing built yet; start with the brainstorming/planning in a fresh session.
-- 2026-10-24: pipeline research DONE: `docs/research/reports/Animation pipelines idea to film.md` (notes in
-  `docs/research/research_notes/Animation pipelines idea to film/`). Finding: not a manga; a 9:16 greyscale cut sheet
-  (e-conte) that REPLACES the text storyboard, shown as drawings on an HTML sheet only (no animatic video: Sourabh 2026-10-26).
-Lead voice and character work live on `character/main-character-development` (its STATE has the 2026-10-24 notes:
-the lead speaks in Sourabh's own cloned voice; he records 3-5 min next).
+- **`story/manga-flow` MERGED into main (Sourabh, 2026-10-27):** the storyboard step is done and reusable as the
+  `rough-board` skill: every board frame is a ChatGPT grid panel (local model parked), the board is an HTML sheet only
+  (no video), cuts labelled by model, colour-coded cut panels, live `--watch`, film-style pause and glass stats layers,
+  no sticker-style info until Sourabh says so. A different flow later gets a new branch (e.g. `story/manga-flow-v2`).
+- **Next: the YouTube intro**, branch `youtube/01-intro` (worktree `~/Desktop/sourabh-anime-youtube`, resume from its
+  `projects/youtube-01-intro/HANDOFF.md` and `board-opening/CHANGES.md`). Opening board about 70% (28 cuts, 60 s:
+  scold, the pause, comment flood, live stats, "Ab toh... viral ho jaunga", a random card on his face, slap gag).
+  It is an INTRO video, not a story; no references to the Instagram reels after the opening. Next scene planned:
+  "Main hoon kaun?" family roast (open: who appears, off-limit jokes), then the recasting gag, what the channel makes,
+  promise and subscribe. Open: the opening's ending (O16 to O20b) was built for a comments section that is now dropped.
+- Lead character: phase 1 = LoRA klein-v1 (backed up on HF `lead/klein-v1/`). Phase 2 (aged master
+  `brand/characters/lead/master-face-phase2.png`, new 36-image face set, klein-v3) waits until he asks.
+- Pages: klein-v2 test and age fixes https://claude.ai/artifact/SVDRkWzfzUYB1suFye7V9Q
+- Mac has 16 GB: one heavy job at a time; close ChatGPT tabs and watchers when a round is done (it froze 2026-10-26).
 
+## story/manga-flow, what happened (2026-10-24 to 10-27)
+
+- 2026-10-24: pipeline research `docs/research/reports/Animation pipelines idea to film.md`: not a manga, a cut sheet
+  (e-conte) that replaces the text storyboard.
+- 2026-10-26/27: built and tested on the YouTube intro opening: local FLUX.2 klein boards first, then ChatGPT for every
+  frame (Sourabh: quality and faces). No video models (his call). Details in `.claude/skills/rough-board/SKILL.md`.
+
+## 2026-10-26: character branch MERGED into main
+
+- `character/main-character-development` merged (Sourabh): lead work (LoRAs, klein-v1/v2, Ten minute v4, voice tests,
+  hair-wind skill) now on main. Lead phase 1 = klein-v1; phase 2 (aged master) next, on a new branch from main.
+  Below: the branch sessions (10-16 to 10-26) first, then the reel six sessions on main (10-20 to 10-23).
+
+## Session 2026-10-26, later (branch `character/main-character-development`): klein-v2 face LoRA
+
+- **klein-v2 trained** (Modal L40S, 30 min, ~US$1): FLUX.2 klein 4B, face only, the Z-Image v1 36 head-and-shoulder set
+  unchanged (`lab/open-image/train/lead/data/`), klein-v1 settings. Scripts `brand/characters/lead/lora/klein-v2/`, weights
+  local `lab/open-image/train/lead/klein-v2-out/` (not on HF yet).
+- **Test vs klein-v1** (chai, sad, laugh, angry, full body with fit ref; `klein-v2-test/test_klein_v2.py`, page
+  https://claude.ai/artifact/SVDRkWzfzUYB1suFye7V9Q): my pick step 2500, closer to the master face (fringe lock, rounder
+  face), eyes right 5/5, ringer tee obeyed (no navy-shirt leak), full body holds. Weaker: looks younger, smaller laugh.
+- **Decision (Sourabh):** klein-v2 looks 15-16, so **klein-v1 stays the lead LoRA**; klein-v2 parked. Cause: the master
+  face itself reads young; klein-v1 looks 19 because it drifted from it. Backup if ever needed: aged-master options
+  (ChatGPT, 4 steps of aging, eyes/hair kept) in `lab/open-image/train/lead/klein-v2-test/master-aged-options-r1.png`
+  (local); a retrain would re-age the 36 images from a chosen one. Prompt-only age fixes (age-a/b/c) rendered, not reviewed.
+- **Phases (Sourabh 2026-10-26):** PHASE 1 = klein-v1 as the lead LoRA, now. PHASE 2 (later, maybe tonight; he will say
+  when) = new master `brand/characters/lead/master-face-phase2.png` (top-right panel of the aged round, local). Plan:
+  redraw the 36-image face set from it in ChatGPT (11 angles, ~24 expressions, ringer tee; 2x2 grids, ~10 generations),
+  check each (eyes, teeth, no stickers, same face), train klein-v3 on Modal (~$1), test vs klein-v1. My caveats: it reads
+  ~18, so push the jaw slightly older while redrawing; the fringe strand touches the gold eye (rule: never cover it).
+- **klein-v1 backed up to HF** (`lead/klein-v1/`, 133 files hash-checked, 2026-10-26). klein-v2 (parked) is local only.
+
+## Session 2026-10-26 (branch `character/main-character-development`): image models, klein LoRA, Ten minute v4, hair-wind skill
+
+- **Image model test** (page https://claude.ai/artifact/8Di65FoddFgAfzupHre4DF, research `docs/research/local-image-models-2026-10.md`):
+  FLUX 3 Image Klein best quality (free under US$5M revenue; LoRA training on it is a licence grey area, not done).
+  Qwen 2.1, Ideogram 4, Fibo 2.0 are non-commercial: out. Z-Image retired. FLUX.2 klein 4B (Apache) = fast workhorse.
+- **Lead LoRA klein-v1** trained on Modal (L40S, 29 min, ~US$0.94; `brand/characters/lead/lora/klein-v1/`, weights local in
+  `lab/open-image/train/lead/klein-v1-out/`, not yet backed up to HF): about 30 s/image on the Mac, keeps his face, can act.
+- **Modal scripts:** `lab/open-image/flux3-modal/flux3_gen.py` (FLUX 3, ~17 s/img, ~US$0.02) and
+  `lab/open-image/klein-modal/klein_gen.py` (klein + LoRA, 2 to 3 s/img). Sourabh: iterate locally (free); video models
+  (Wan 2.2) dropped for cost.
+- **Ten minute v4** (`lab/expression-test-v4/`, page https://claude.ai/artifact/A3UFfKDL3LtqxMBKZPMGRr): klein LoRA keys,
+  6 body poses, mouths, blinks, background life; hair sway removed.
+- **Hair in wind:** method A (cut-out hair layer, pinned travelling wave, held drawings, wind speed/direction controls),
+  v5 judged ~75 to 80% by Sourabh; written up as skill `.claude/skills/hair-wind/`. Improve later.
+- Mac: one mflux process at a time (two froze it); 15.5 GB of rejected models deleted; disk ~30 GB free.
+- **NEXT SESSION (Sourabh, 2026-10-26), stay on this branch:** train **klein-v2** on FLUX.2 klein 4B from scratch on
+  FACE AND EXPRESSIONS ONLY (head, neck, shoulders; no full body), like Z-Image LoRA v1 (36 head-and-shoulder images:
+  11 angles, 24 expressions, master; `brand/characters/lead/lora/v1/`), which he felt held the face best. Steps: dataset from
+  the v1 face set + newer `brand/characters/lead/expressions/` if they fit, cropped head-and-shoulders, captions (watch the
+  old navy shirt in v1 images: crop tighter or caption it); train on Modal with `lora/klein-v1/modal_train.py` adapted
+  (new folder `lora/klein-v2/`); test locally: chai, sad, laugh, angry + one full-body shot with outfit references
+  (face LoRA + ringer-tee refs), side by side with klein-v1. Outfit/body no longer come from the LoRA.
+  Decided: FROM SCRATCH (not continuing klein-v1): clean A/B, same cost. Dataset checklist: eyes correct in every image
+  (gold picture-left, brown picture-right), wide expression range (sad, angry, shock, laugh, shy, thinking, talking mouth),
+  balanced angles, no birthmark images, old navy collar cropped or captioned, every caption names the expression.
+- Open: email BFL about LoRA on FLUX 3; back up klein-v1 to HF.
+
+## Session closed 2026-10-24, evening (branch `character/main-character-development`): analytics + lead voice
+
+- **Analytics (live, 24 Oct):** reel six (Agli Diwali, De1Ztc8NJf2) 18.5M views in 27 h, skip 30%, avg watch 59.7 s
+  of 122 s (49%), shares 23/1k, reposts 6.9/1k (highest). Average viewer leaves in the 12 s wordless gap 57-69 s; a
+  28 s wordless stretch 84-112 s hides the narrator ask. Profile visits only 4.5 per 1k reach (R4 p1 42, R5 49): people
+  do not visit the profile. Top comments blame the kids ("Aise bache kisko naa milee", 34k likes). Sourabh: do not
+  rework reel six; followers are the thing to improve. `scripts/ig_insights.py` REELS still lacks reel six (fix on main).
+- **Lead = Beta** (Sourabh): same person, same name Sourabh (he may keep it), new anime face. His intro should answer
+  the "aise bache" anger. Character bible to lock: name, voice, personality, family, mystery, handle.
+- **Voice research:** `docs/research/reports/Owned voice for the lead.md` (ElevenLabs: no export, its output may not
+  train other models; Indian law protects a real person's voice, not a designed one) and `Choosing the lead voice.md`
+  (casting criteria, Hindi young-hero voice type, scoring sheet, blind-test method).
+- **Voice tests** (`lab/lead-voice/README.md`, page https://claude.ai/artifact/RWEcthjNjEXoA3XcnDcR6F):
+  round 1 VoxCPM2 open model REJECTED ("no model is even close" to ElevenLabs); round 2 nine ElevenLabs designs (spoken
+  by the design model, unfair); round 3 on v4 with reel settings: Chinku, his own clone, designs P/Q/R. All sound
+  better with v4 emotion; he wants the sound improved.
+- **Decision (Sourabh): the lead's voice will be his OWN voice**, so it is his and portable to future models.
+  Next session (his plan, "tomorrow"): record 3-5 min in a quiet room, phone ~15 cm away, varied emotion (script to
+  write, romanized) -> new Instant Voice Clone -> test on the round 3 lines next to Chinku -> if right, 30-60 min
+  for a Professional Voice Clone (Creator plan, $22/month, his approval). Keep every raw recording as his archive.
+- ElevenLabs: ~3,200 credits left until the reset (~28 Oct); all 10 voice slots full (Beta cand 1-3 saved today,
+  "Mama test a2/b1" may be deletable: ask). Turn on the training opt-out in Data use (his login).
+- **Next branch (his call):** a new story-flow branch from `main`: add a MANGA step (still panels from the script,
+  open image models) before building the full video. Separate session.
+
+## Session closed 2026-10-24 (branch `character/main-character-development`)
+Next session, his choice: (a) expressions further (poses/stand-up, Rhubarb mouths, v4 LoRA for eye colour stability),
+(b) resume walking with the multiplane street in Blender, (c) back to reels. All lead images: lab page
+https://claude.ai/artifact/TfZRiZAPWDyxstdYKyDq5S (Steps 10 and 11). Z-Image Fun ControlNet (6.7 GB) deleted 2026-10-24 to free disk;
+re-download (alibaba-pai/Z-Image-Turbo-Fun-Controlnet-Union-2.1) if pose control is needed again.
+
+## 2026-10-23 (evening): birthmark parked, expression research (branch `character/main-character-development`)
+
+- Birthmark PARKED (Sourabh): not drawn on new lead art; comes later with the story. Tee, eyes, hair stay locked.
+- Focus now: fluid expressions and talking without a video model. Methods animators use (anime kuchipaku, mouth
+  charts + Rhubarb, cut-out rigs, Live2D, hand-drawn keys, 3D toon) in
+  `docs/research/expression-and-lip-sync-methods-2026-10.md`. Proposed test: one lead line with an emotion turn,
+  blink + brow tracks, loudness flap vs Rhubarb mouths side by side.
+- Test BUILT, all images local (`lab/expression-test/`, README has the pipeline and lessons): 32 s "Ten minute",
+  six emotions, `out/ten-minute-v3.mp4` (local). LoRA v2 base + FLUX.2-klein head edits (keys, 4 mouths, blink),
+  `compose.py` cuts faces behind blinks. Every image on the lab page Step 10. Not done: Rhubarb mouths, poses
+  (stand-up), his verdict. If eyes/consistency still fail: v4 LoRA (no birthmark, many expressions, correct eyes).
+- 2026-10-24 walk test (`lab/walk-test/`, lab page Step 11): AI-image walk (pose control + klein, ~13 min/frame)
+  REJECTED by Sourabh ("not even close"): choppy, flickers, feet slide. Research: `docs/research/reports/Anime walk
+  animation methods.md`. Now researching Blender (3D toon / Grease Pencil) for walks; face skills already exist in
+  ~/Desktop/blender-experiments (body, clothes, body rig, walk never built).
+- 2026-10-24 Blender Stage 0 DONE then PARKED (Sourabh: "leave walking for now"). Stand-in body + Rigify + scripted
+  walk with personality dials (his / sad / happy), toon + outlines, on twos, ~0.5 s/frame: he said "yes it feels like
+  anime is walking". Open problem he raised: fitting him INTO the scene (scale vs houses, blur, no ground, no
+  parallax, light). Proposed fix when resumed: multiplane street in Blender (road/wall/houses/sky planes at real
+  distances, matched horizon), character walks forward with a following camera. Report: `docs/research/reports/
+  Blender anime walk pipeline.md`; work: ~/Desktop/blender-experiments/scenes/04-walk-test/.
+
+## 2026-10-23 (later): direction change + anime video research (branch `character/main-character-development`)
+
+**PAUSED again 2026-10-23 (Sourabh): back to reel six (Diwali).** All of this lives on this branch only.
+- v3 test, stopped at 7 images (lab page Step 8): v3 knows the keyhole shape but not its place (shin, wrist, finger,
+  one red wound-like mark), and 2 of 6 images broke the eyes (v2 never did). Mac log: 8-bit baking keeps only 83% of
+  the LoRA, so the test underrates it; retest with `--no-bake-lora` if the LoRA is ever needed again.
+- Sourabh's call: local LoRA is NOT the production tool. ChatGPT + reference images (head-only, fit-40, mark-ref-64)
+  for all lead art. No v4. The 63-image set stays as the asset for any future model (image or video).
+- Goal stated: real 2D Japanese-TV-style animation (walks, wind in hair and clothes, push-ins, runs), 20-30 min
+  episodes later. Research + test in `docs/research/anime-video-models-2026-10.md`: start + end keyframe from ChatGPT
+  -> open video model on Modal (Wan 2.2 FLF best, AniSora close) works; first frame only fails (eyes turn brown).
+  Clips + keyframes on the lab page Step 9.
+- He finds video models too expensive and does not want them for now; asked for options without a video model and
+  for the price of buying a GPU (both written in the research doc). Open choices when resumed: (a) no-video-model
+  limited animation test (4-pose walk grid + sliding background + wind particles, free), (b) cheap batched video test
+  (Lightning 4-step, cheaper GPU) to get the real cost per clip, (c) hardware only after (b).
+- OPEN money item: Modal Volume `anime-video-weights` (138 GB, agent's estimate ~$12/month storage, not verified).
+  Ask Sourabh keep or delete; deleting means ~$1.70 to re-download.
+
+## 2026-10-23: lead LoRA v3 (branch `character/main-character-development`)
+
+- Hand close-ups for the keyhole: 11 images in `lab/open-image/train/lead/v3-new/` (local), shot list, review notes and
+  round 2 in `lab/open-image/train/lead/v3-shots.md`, captions in git. Two fresh reviews; ChatGPT draws the mark as a
+  flat sticker, so marks were softened locally (originals in `v3-new/orig/`); 64 is the new mark reference
+  (`v3-refs/mark-ref-64.png`). 67 (doorframe grip) failed 3 tries, 68 dropped.
+- v3 = data-v3 (63 images) trained on Modal with v2 settings (`brand/characters/lead/lora/v3/`), output in
+  `lab/open-image/train/lead/v3-out/v3/`.
+- TRAINED 2026-10-23 (37 min, L40S, ~$2): checkpoints every 250 in `lab/open-image/train/lead/v3-out/v3/leadboy_v3/`
+  (final = `leadboy_v3.safetensors`, step 2500). Local only; not on HF yet.
+- PAUSED (Sourabh) during the Mac test: only `v3-test/s2500-full.png` made. Resume from the repo root, in
+  `lab/open-image/train/lead`: `python3 v3-test/test_v3.py v3-out/v3/leadboy_v3/leadboy_v3.safetensors s2500`, then
+  `..._000002000.safetensors s2000` and `..._000001500.safetensors s1500` (6 shots each, seed 4242, same as v2's test).
+- Next: test v3 checkpoints vs v2 on the Mac (mark on the back of the right hand in several poses, eyes, outfit),
+  pick a step, back up to HF `lead/v3`; then restyle Mummy and Papa. If the mark still only comes out upright, v4 needs
+  more turned-hand shots (only 69 sideways and 72 upside down).
+
+## 2026-10-19: lead LoRA v2 trained (branch `character/main-character-development`)
+
+**PAUSED 2026-10-20 (Sourabh): back to reels.** Resume here with the "Next session" list below; images, training data
+and logs are local only (gitignored); v2 weights + dataset backed up to HF `lead/v2/` (2026-10-20, verified).
+
+- Look LOCKED (Sourabh, 2026-10-18): navy ringer tee with mustard collar and cuffs, black shorts, hawai chappal
+  (white sole, navy straps), keyhole BIRTHMARK on the back of the RIGHT hand (turns with the hand, round top toward the
+  fingers; never glows in daily reels; payoff later = mark + both eyes glow). Details: `brand/characters/lead/README.md`.
+- v2 trained on Modal (52 images, 39 min, ~$2): full body, outfit, chappal, hands now work from text. The keyhole is NOT
+  learned (too small/rare in the set). Test images: lab page Step 6, `lab/open-image/train/lead/v2-test/`.
+- Rules learned: back of a right hand to camera = thumb on picture-LEFT (waves show palms); ChatGPT draws the mark
+  upright like a sticker, so pose the right hand fingers-up; fresh reviewer before any set is called done.
+
+**Next session (in order):** 1) ChatGPT (cap resets daily): 10-12 CLOSE-UP shots of his right hand with the keyhole large
+(phone, chai, chin, collar; corrected `birthmark-ref.png`; check thumb side + angle; tee FIT line from lead README + image 39 as fit ref), fresh review; 2) train v3 = v2 set +
+close-ups on Modal (~$2); 3) back up v3 to HF `lead/v3` (v2 done); 4) restyle Mummy and Papa; 5) next reel with him.
+
+## 2026-10-16: lead character + his first LoRA (branch `character/main-character-development`)
+
+**Read first next session:** `brand/characters/lead/README.md` (look, rules, standard prompt) and
+`brand/characters/lead/lora/README.md` (version registry).
+
+- Lead (name TBD, trigger word `leadboy`): face LOCKED, `brand/characters/lead/master-face.png`. Gold right eye,
+  brown left eye, short messy black anime hair, warm brown skin, 19. Outfit NOT decided (he said so).
+- Rules he set: no stickers/comic effects, no anger-vein mark, no fangs, gold eye always visible, very expressive.
+- 36 locked images (angles + expressions) in `brand/characters/lead/full/` (local). Live lab page:
+  https://claude.ai/artifact/TfZRiZAPWDyxstdYKyDq5S (master pinned, Locked/Parked statuses).
+- LoRA v1 trained on Kaggle (free T4, ai-toolkit, Z-Image-Turbo, 1500 steps 512px). Use step1000 at 1.0 on the
+  Mac (mflux), ~1 min/image. Works: face from text in any scene, laughs, wink; needs the age line and eye line
+  in every prompt. Weak: two-hand poses, full body.
+- Image tools: Mac = mflux (Z-Image-Turbo 8bit for text, FLUX.2-klein-4B 8bit for edits, `lab/open-image/`);
+  ChatGPT for precise design edits; Kaggle for training (token in ~/.kaggle/access_token; ROTATE it, it was
+  pasted in chat). RunPod (~$0.50/run) if faster training is needed (his call).
+
+**2026-10-18:** HF backup DONE: private repo `sourabhbgp1994/sourabh-anime-characters`, `lead/v1/` (weights, config,
+captions, 36 training PNGs, checksums verified). Training moves to Modal (not Kaggle), see `lora/README.md`.
+
+**Next session (his order):** 1) decide his outfit; 2) v2 training set = v1 + ~15 waist-up/full-body images with clear hands and
+varied backgrounds -> train v2 into `lora/v2/` (never overwrite v1); 3) restyle Mummy and Papa to match.
+
+> Branch `character/main-character-development`: avatar work (Sourabh v1, `brand/characters/sourabh/`,
+> `lab/avatar/README.md`). 2026-10-15: v1 dropped (not a clone of him). Chosen lead: Ambi, the gold-eye manga-India boy (`lab/avatar/README.md`).
+> Images now made locally (mflux, Z-Image-Turbo + FLUX.2-klein, `lab/open-image/README.md`). NEXT: his face close-ups and structure.
 ## 2026-10-23 (evening): reel six POSTED (De1Ztc8NJf2, ~4:35 PM IST, Sourabh chose to post early)
 
 - Cover: `projects/everyday-ai-diwali-safai-hi/cover/cover.png` = option B ("Is Diwali aa jaaun?" / "Nani har saal
