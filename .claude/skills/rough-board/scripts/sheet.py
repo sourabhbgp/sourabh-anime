@@ -109,8 +109,10 @@ def frame(src, ar, layers, small=False, badge=""):
             f'{"".join(layer(L) for L in layers)}{b}</div>')
 
 
-CSS = """:root{--bg:#f2f3f5;--fg:#1c1f26;--mut:#5b6170;--card:#fff;--rule:#d6d9df;--acc:#b07800}
-@media (prefers-color-scheme:dark){:root{--bg:#14161b;--fg:#e7e9ee;--mut:#9aa1af;--card:#1d2027;--rule:#2d313a;--acc:#f0b429}}
+CSS = """:root{--bg:#f2f3f5;--fg:#1c1f26;--mut:#5b6170;--card:#fff;--rule:#d6d9df;--acc:#b07800;
+--dlg:#1f5fbf;--dlg-bg:#e8f0fc;--snd:#1d7a4c;--snd-bg:#e6f4ec;--mov:#a86400;--mov-bg:#fdf1de;--sht:#6a5a8c;--sht-bg:#f0edf6}
+@media (prefers-color-scheme:dark){:root{--bg:#14161b;--fg:#e7e9ee;--mut:#9aa1af;--card:#1d2027;--rule:#2d313a;--acc:#f0b429;
+--dlg:#7fb0ff;--dlg-bg:#1a2639;--snd:#6fd3a0;--snd-bg:#16291f;--mov:#f5b94d;--mov-bg:#2d2312;--sht:#b9a8dc;--sht-bg:#241f30}}
 body{background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif;margin:0;padding:24px max(16px,env(safe-area-inset-left))}
 h1{font-size:24px;margin:0 0 4px}.sum{color:var(--mut);margin:0 0 16px}
 .tabs input{display:none}.tabs label{display:inline-block;padding:8px 18px;border:1px solid var(--rule);border-bottom:none;border-radius:6px 6px 0 0;cursor:pointer;color:var(--mut)}
@@ -123,14 +125,18 @@ article{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:16p
 .mhead{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.mhead .cid{font-size:22px;font-weight:700;letter-spacing:-.01em}
 .mhead .tag{margin-left:auto}
 .chips{display:flex;gap:6px;flex-wrap:wrap}.chips span{font-size:13px;color:var(--mut);background:var(--bg);border:1px solid var(--rule);border-radius:6px;padding:1px 8px}
-.sec{display:flex;flex-direction:column;gap:6px}.sec>h4{margin:0;font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--mut)}
-.say{background:var(--bg);border-radius:8px;padding:10px 12px}.say .who{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:2px}
-.say .who b{font-size:14px;color:var(--acc)}.say .who i{font-size:12px;color:var(--mut);font-style:normal;border:1px solid var(--rule);border-radius:10px;padding:0 7px}
+.sec{display:flex;flex-direction:column;gap:6px;--c:var(--mut);--cb:var(--bg)}
+.sec>h4{margin:0;font-size:11px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--c);display:flex;align-items:center;gap:6px}
+.sec>h4::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c)}
+.sec.dlg{--c:var(--dlg);--cb:var(--dlg-bg)}.sec.snd{--c:var(--snd);--cb:var(--snd-bg)}.sec.mo{--c:var(--mov);--cb:var(--mov-bg)}.sec.shot{--c:var(--sht);--cb:var(--sht-bg)}
+.sec.snd .txt,.sec.mo .txt,.sec.shot .txt{background:var(--cb);border-left:3px solid var(--c);border-radius:0 8px 8px 0;padding:8px 12px}
+.say{background:var(--dlg-bg);border-left:3px solid var(--dlg);border-radius:0 8px 8px 0;padding:10px 12px}.say .who{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:2px}
+.say .who b{font-size:14px;color:var(--dlg)}.say .who i{font-size:12px;color:var(--dlg);font-style:normal;border:1px solid currentColor;border-radius:10px;padding:0 7px;opacity:.85}
 .say p{margin:0;font-size:18px;line-height:1.45;font-weight:600;color:var(--fg)}
 .silent{font-size:14px;color:var(--mut);font-style:italic;margin:0}
 .sec .txt{margin:0;font-size:15px;line-height:1.5;color:var(--fg)}
 .sec.shot .txt{font-size:14px;color:var(--mut)}
-.mo{border-left:3px solid var(--acc);padding-left:10px}
+
 .states{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:8px;margin-top:8px}.states figure{margin:0}
 .srcb{position:absolute;left:6px;top:6px;z-index:5;font:600 12px/1.6 system-ui,sans-serif;padding:0 8px;border-radius:9px;background:rgba(20,22,27,.78);color:#fff}
 .states figcaption{font-size:12px;color:var(--mut);text-align:center}
@@ -268,8 +274,8 @@ def build(live=False):
         rows.append(f'<article id="{c["id"]}"><div class="pic">{pic}</div><div class="meta">'
                     f'<div class="mhead"><span class="cid">{c["id"]}</span><div class="chips">{chips}</div>'
                     + (tag(checks.get(c["id"])) if src else "") + "</div>"
-                    + f'<div class="sec"><h4>Dialogue</h4>{talk}</div>'
-                    + (f'<div class="sec"><h4>Sound</h4><p class="txt">{E(c["sound"])}</p></div>' if c.get("sound") else "")
+                    + f'<div class="sec dlg"><h4>Dialogue</h4>{talk}</div>'
+                    + (f'<div class="sec snd"><h4>Sound</h4><p class="txt">{E(c["sound"])}</p></div>' if c.get("sound") else "")
                     + (f'<div class="sec mo"><h4>Motion</h4><p class="txt">{E(named(mo["note"], names))}</p></div>'
                        if mo.get("note") else "")
                     + f'<div class="sec shot"><h4>Shot</h4><p class="txt">{E(named(c["picture"], names))}</p></div>'
