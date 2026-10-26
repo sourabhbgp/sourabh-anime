@@ -1,5 +1,16 @@
 # YouTube intro: handoff (paused 2026-10-26)
 
+## Resume here (2026-10-27)
+
+- The intro is an INTRODUCTION, funny and entertaining, for old and new viewers; not a story, and after the opening no
+  references to the Instagram reels. The comments-section plan is dropped (Sourabh 2026-10-27).
+- Opening board: `board-opening/` (open `out/sheet.html`; rounds in `CHANGES.md`). About 70% done.
+- Next scene (planned, not written): "Main hoon kaun?" He starts a serious self-intro, the family cuts in with
+  everyday-home roast lines (no reel callbacks), he gives up: "Main Sourabh hoon. Normal ladka. Bas thoda zyada
+  famous." Then: recasting audition (why the face changed), what the channel makes (new mini-gags, AI angle), promise,
+  subscribe with the old Sourabh as stunt double. Open for Sourabh: who is in the roast, off-limit jokes.
+- Fix later in the opening: O16 to O20b end on "Chalo, ab tumhari baari" into a comment section that no longer exists.
+
 Branch `youtube/01-intro` (from `main`), worked in its own worktree `~/Desktop/sourabh-anime-youtube` so it can run
 next to other sessions. Paused by Sourabh before any art was made. Resume here.
 

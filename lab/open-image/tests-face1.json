@@ -1,0 +1,98 @@
+[
+ {
+  "id": "FACE-01-rounder",
+  "engine": "klein",
+  "refs": [
+   "out/FACE-00-base.png"
+  ],
+  "low_ram": true,
+  "prompt": "Edit: a softer rounder face with fuller cheeks and a smaller rounded chin, cuter, still 19. Change only the face shape as described. Keep exactly: messy black hair with the single front curl, his right eye (left side of the image) honey gold and his left eye dark brown, warm brown skin, indigo wrap top, plain warm background, same anime style, same friendly half smile, both eyes open.",
+  "w": 1024,
+  "h": 1024,
+  "seed": 5
+ },
+ {
+  "id": "FACE-02-sharper",
+  "engine": "klein",
+  "refs": [
+   "out/FACE-00-base.png"
+  ],
+  "low_ram": true,
+  "prompt": "Edit: a longer slimmer face with defined cheekbones and a firmer, more angular jaw, a handsome lead-hero look. Change only the face shape as described. Keep exactly: messy black hair with the single front curl, his right eye (left side of the image) honey gold and his left eye dark brown, warm brown skin, indigo wrap top, plain warm background, same anime style, same friendly half smile, both eyes open.",
+  "w": 1024,
+  "h": 1024,
+  "seed": 5
+ },
+ {
+  "id": "FACE-03-bigger-eyes",
+  "engine": "klein",
+  "refs": [
+   "out/FACE-00-base.png"
+  ],
+  "low_ram": true,
+  "prompt": "Edit: bigger, rounder, sparklier anime eyes with large highlights, slightly thinner eyebrows. Change only the face shape as described. Keep exactly: messy black hair with the single front curl, his right eye (left side of the image) honey gold and his left eye dark brown, warm brown skin, indigo wrap top, plain warm background, same anime style, same friendly half smile, both eyes open.",
+  "w": 1024,
+  "h": 1024,
+  "seed": 5
+ },
+ {
+  "id": "FACE-04-thick-brows",
+  "engine": "klein",
+  "refs": [
+   "out/FACE-00-base.png"
+  ],
+  "low_ram": true,
+  "prompt": "Edit: thicker, bolder, straight black eyebrows and slightly narrower eyes, a more confident look. Change only the face shape as described. Keep exactly: messy black hair with the single front curl, his right eye (left side of the image) honey gold and his left eye dark brown, warm brown skin, indigo wrap top, plain warm background, same anime style, same friendly half smile, both eyes open.",
+  "w": 1024,
+  "h": 1024,
+  "seed": 5
+ },
+ {
+  "id": "FACE-05-dimples",
+  "engine": "klein",
+  "refs": [
+   "out/FACE-00-base.png"
+  ],
+  "low_ram": true,
+  "prompt": "Edit: a wider warm smile with deep dimples on both cheeks. Change only the face shape as described. Keep exactly: messy black hair with the single front curl, his right eye (left side of the image) honey gold and his left eye dark brown, warm brown skin, indigo wrap top, plain warm background, same anime style, same friendly half smile, both eyes open.",
+  "w": 1024,
+  "h": 1024,
+  "seed": 5
+ },
+ {
+  "id": "FACE-06-broad-nose",
+  "engine": "klein",
+  "refs": [
+   "out/FACE-00-base.png"
+  ],
+  "low_ram": true,
+  "prompt": "Edit: a slightly broader, rounder Indian nose and fuller lips, more realistic Indian features in the same anime style. Change only the face shape as described. Keep exactly: messy black hair with the single front curl, his right eye (left side of the image) honey gold and his left eye dark brown, warm brown skin, indigo wrap top, plain warm background, same anime style, same friendly half smile, both eyes open.",
+  "w": 1024,
+  "h": 1024,
+  "seed": 5
+ },
+ {
+  "id": "FACE-07-heavy-lids",
+  "engine": "klein",
+  "refs": [
+   "out/FACE-00-base.png"
+  ],
+  "low_ram": true,
+  "prompt": "Edit: slightly heavy-lidded, relaxed half-closed eyes with a cool, calm look, the gold eye still clearly visible. Change only the face shape as described. Keep exactly: messy black hair with the single front curl, his right eye (left side of the image) honey gold and his left eye dark brown, warm brown skin, indigo wrap top, plain warm background, same anime style, same friendly half smile, both eyes open.",
+  "w": 1024,
+  "h": 1024,
+  "seed": 5
+ },
+ {
+  "id": "FACE-08-mole",
+  "engine": "klein",
+  "refs": [
+   "out/FACE-00-base.png"
+  ],
+  "low_ram": true,
+  "prompt": "Edit: add one small dark beauty mole under his left eye on the cheek. Change only the face shape as described. Keep exactly: messy black hair with the single front curl, his right eye (left side of the image) honey gold and his left eye dark brown, warm brown skin, indigo wrap top, plain warm background, same anime style, same friendly half smile, both eyes open.",
+  "w": 1024,
+  "h": 1024,
+  "seed": 5
+ }
+]

@@ -1,0 +1,25 @@
+{
+  "note": "Lead (Beta) voice test lines. Hindi in Devanagari (VoxCPM2 reads Hindi script; romanized text is read as English), English words in Latin. New lines, none from a reel. Romanized originals: docs/research/reports/Owned voice for the lead.md (listening test table).",
+  "design": [
+    {"id": "neutral", "text": "हाँ मम्मी, मैं आ गया। आज खाना बहुत अच्छा बना है, सच में।"},
+    {"id": "trap", "text": "समझ नहीं आया, पढ़ाई के बाद इतनी भूख क्यों लगती है? घर का ठंडा दूध ही पी लेता हूँ।"}
+  ],
+  "moods": [
+    {"id": "1-sad", "style": "choked up and sad, holding back tears, slow, voice breaking", "text": "मैं... मैं बस चाहता था कि आप एक बार पूछ लेते। बस एक बार।"},
+    {"id": "2-angry", "style": "angry and frustrated, fast, loud", "text": "हर बार मैं ही क्यों? मैंने कुछ नहीं किया, समझे आप?"},
+    {"id": "3-shy", "style": "shy and hesitant, soft, nervous pauses", "text": "वो... मतलब... कल आप free हो? नहीं हो तो कोई बात नहीं।"},
+    {"id": "4-laugh", "style": "laughing, amused and surprised", "text": "हाहाहा! अरे यार, उसने सच में AI से पूछ लिया? कमाल है!"},
+    {"id": "5-sigh", "style": "tired, sighing, resigned, slow", "text": "हम्म... ठीक है। कर देता हूँ। जैसे हमेशा करता हूँ।"},
+    {"id": "6-excited", "style": "very excited and proud, fast, energetic", "text": "हो गया! twenty-three seconds में पूरा form भर दिया, देखो!"},
+    {"id": "7-hinglish", "style": "casual, slightly worried, everyday", "text": "मम्मी, battery सिर्फ़ fifteen percent है, charger किधर है?"},
+    {"id": "8-scared", "style": "scared, quiet, almost whispering, trembling", "text": "किसी को मत बताना... मुझे सच में डर लग रहा है।"}
+  ],
+  "voices": {
+    "base": "A 19-year-old young Indian man from North India, speaking natural everyday Hindi with a native Hindi accent. Clear studio audio, no background noise.",
+    "A-bright": "Bright, warm and friendly voice, medium pitch, lively and expressive.",
+    "B-husky": "Slightly husky, warm, relaxed voice with a youthful medium pitch.",
+    "C-playful": "Clear, energetic and playful voice, a little cheeky, very expressive.",
+    "D-gentle": "Soft, gentle and sincere voice, slightly lighter pitch, emotional.",
+    "E-grounded": "Grounded and confident voice, medium-low but clearly youthful, natural and expressive."
+  }
+}

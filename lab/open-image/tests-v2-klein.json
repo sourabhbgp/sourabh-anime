@@ -1,0 +1,125 @@
+[
+ {
+  "id": "B1v2-closeup-zoom",
+  "engine": "klein",
+  "prompt": "Camera zoomed in: a close shot of only the mother from this image, from the waist up, filling half the frame, laughing with her hand over her mouth. The boy is not visible. Same shop behind her, slightly blurred. Keep the exact same hand-drawn cartoon art style, line work, colours and character designs as the reference.",
+  "refs": [
+   "refs/r2-pair-shop.png"
+  ],
+  "w": 768,
+  "h": 1344
+ },
+ {
+  "id": "B2v2-son-only",
+  "engine": "klein",
+  "prompt": "Camera zoomed in on only the boy in the yellow kurta from this image. The mother is not visible. He has turned to face the tall mirror on the left wall and frowns at his reflection, the long sleeves hanging past his hands. Full body, half the frame height. Keep the exact same hand-drawn cartoon art style, line work, colours and character designs as the reference.",
+  "refs": [
+   "refs/r2-pair-shop.png"
+  ],
+  "w": 768,
+  "h": 1344
+ },
+ {
+  "id": "B3v2-reverse-two-refs",
+  "engine": "klein",
+  "prompt": "Image 1 is the boy, image 2 is the mother, both in the same shop. New camera angle from behind the boy: we see only the back of the one boy in the yellow kurta in the left foreground, and the mother facing us across the shop, clapping happily. Exactly two people in the foreground. Keep the exact same hand-drawn cartoon art style, line work, colours and character designs as the reference.",
+  "refs": [
+   "refs/r3-beta-kurta.png",
+   "refs/r1-mummy-shop.png"
+  ],
+  "w": 768,
+  "h": 1344
+ },
+ {
+  "id": "C2v2-phone",
+  "engine": "klein",
+  "prompt": "Edit: the clothes packets are gone. Her left arm now hangs relaxed at her side, empty. Her right hand holds one smartphone up near her face, and she looks at it surprised. Only one phone in the whole image. Change nothing else.",
+  "refs": [
+   "refs/r1-mummy-shop.png"
+  ],
+  "w": 768,
+  "h": 1344
+ },
+ {
+  "id": "C3v2-dupatta",
+  "engine": "klein",
+  "prompt": "Edit: change ONLY the long scarf (dupatta) over her shoulders and her loose trousers from green to deep maroon. The kurta stays cream with small pink flowers. Change nothing else.",
+  "refs": [
+   "refs/r1-mummy-shop.png"
+  ],
+  "w": 768,
+  "h": 1344
+ },
+ {
+  "id": "C5v2-remove-bag",
+  "engine": "klein",
+  "prompt": "Edit: delete the brown leather handbag and its strap. Her right shoulder now shows only the green dupatta, and her right side shows the cream kurta where the bag was. Change nothing else.",
+  "refs": [
+   "refs/r1-mummy-shop.png"
+  ],
+  "w": 768,
+  "h": 1344
+ },
+ {
+  "id": "D1v2-kitchen",
+  "engine": "klein",
+  "prompt": "Image 1 is the character sheet: the plump mother and her 19-year-old son, who is a young adult, as tall as an adult man. Image 2 is the kitchen. Draw that mother standing by the stove in the kitchen from image 2, holding a steel ladle up and scolding. Her grown-up son from image 1, same navy t-shirt and grey track pants, leans with his back against the fridge on the left, looking at his phone. Both full body, about half the frame height. Keep the exact same hand-drawn cartoon art style, line work, colours and character designs as the reference.",
+  "refs": [
+   "refs/r4-mummy-beta-sheet.png",
+   "refs/r7-kitchen.png"
+  ],
+  "w": 768,
+  "h": 1344
+ },
+ {
+  "id": "F3-sourabh-cute-anime",
+  "engine": "klein",
+  "prompt": "Redraw this young man as a cute modern Japanese anime character with cel shading: big shiny eyes, soft round cheeks, gentle smile, soft eyebrows. Keep his messy black hair, the mole on his left cheek, his ears and his warm medium-brown Indian skin colour exactly as in the reference, do not make the skin lighter. Head and shoulders, navy t-shirt, off-white background.",
+  "refs": [
+   "refs/r6-sourabh-face.png"
+  ],
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "id": "F4-sourabh-expressions",
+  "engine": "klein",
+  "prompt": "Make a 2x2 grid of four head-and-shoulders portraits of this same young man as a friendly cartoon character, same face, hair, mole and warm brown skin in all four: top-left cheeky half smile, top-right big laugh with eyes closed, bottom-left surprised with eyebrows up, bottom-right shy smile scratching the back of his head. Navy t-shirt, off-white background, no text.",
+  "refs": [
+   "refs/r6-sourabh-face.png"
+  ],
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "id": "F5-sourabh-in-story",
+  "engine": "klein",
+  "prompt": "Image 1 is the son's face. Image 2 is his mother in a clothes shop. Draw the son from image 1, full body, wearing an oversized yellow kurta and grey track pants, standing next to his mother from image 2 in the same shop. She holds the clothes packets and smiles at him; he looks embarrassed. Both full body, about half the frame height. Same cartoon style as image 2.",
+  "refs": [
+   "refs/r6-sourabh-face.png",
+   "refs/r1-mummy-shop.png"
+  ],
+  "w": 768,
+  "h": 1344
+ },
+ {
+  "id": "G1v2-anime",
+  "engine": "klein",
+  "prompt": "Completely redraw this scene in modern Japanese anime style: cel shading, anime eyes, crisp clean lines, soft glowing light, like a slice-of-life anime film. Do not keep the original drawing style. Same composition, same two characters, same clothes, same shop.",
+  "refs": [
+   "refs/r2-pair-shop.png"
+  ],
+  "w": 768,
+  "h": 1344
+ },
+ {
+  "id": "S1-chain-1",
+  "engine": "klein",
+  "prompt": "The father stands up from the sofa and does a silly dance, arms in the air. The mother laughs with her tea cup. The son looks up from his phone, embarrassed. Same room, same characters, same clothes. Keep the exact same hand-drawn cartoon art style, line work, colours and character designs as the reference.",
+  "refs": [
+   "out/D2-multiref-family.png"
+  ],
+  "w": 1024,
+  "h": 1024
+ }
+]
