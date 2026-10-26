@@ -98,7 +98,10 @@ for _g in ("G1", "G2", "G3"):
     A[_g] = load_rgb(CUT / f"{_g}-lit.png")
     A[_g + "-dark"] = load_rgb(CUT / f"{_g}-dark.png")
 G_PLACEHOLDER = not (P / "media/art/hook/G1-hd.png").exists()  # F1 stands in until G1..G4 are drawn
-STRIKES = [("s1", "E1", cues.FAR), ("s2", "E2", cues.MID), ("s3", "E3", cues.CLOSE)]  # v8: the room only
+# v9.7 (Sourabh 2026-10-27: no thunder without its light; she is seen only in a flash): the second, stronger roar at
+# r2 gets its own flash at her doorway position (E1), brighter than strike 1, three pulses
+R2 = [1.2, 0.3, 1.0, 0.15, 0.6, 0.4, 0.25, 0.16, 0.14]
+STRIKES = [("s1", "E1", cues.FAR), ("r2", "E1", R2), ("s2", "E2", cues.MID), ("s3", "E3", cues.CLOSE)]  # time order
 A["E4-dark"] = load_rgb(CUT / "E4-dark.png")
 # v8: the J plates (fingers round the screen's left edge, then her face) and their clean room; the panel's LEFT edge is
 # the frame's left edge (the fingers touch the very leftmost pixel); scale to the frame height
@@ -254,7 +257,7 @@ JROOM_FRAME = np.asarray(JROOM.transform((W, H), Image.AFFINE, (1 / SJ, 0, 0, 0,
                                          resample=Image.BICUBIC)).astype(np.float32)
 
 
-VERSION = "v9.6"
+VERSION = "v9.7"
 
 
 def compose_hook(cc, t, fidx):
@@ -329,7 +332,7 @@ def compose_hook(cc, t, fidx):
             content = floor + (room_f - floor) * (0.15 + 0.85 * kk)
         frame = content
         dx = dy = 0
-        if any(cc[c] <= t < cc[c] + 0.15 for c in ("s2", "s3")):
+        if any(cc[c] <= t < cc[c] + 0.15 for c in ("r2", "s2", "s3")):
             dx, dy = (int(v) for v in rng.integers(-3, 4, 2))
         if (dx, dy) != (0, 0):
             frame = shake_frame(frame, dx, dy)

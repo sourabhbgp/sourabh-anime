@@ -97,9 +97,10 @@ def timeline():
 
 SOUND_CUES = [  # display only (the mix is built by mix_hook.py); gains in dB
     ("dark", "room_tone + rain", -22, "the floor; rain fades out over the dark empty room"),
-    ("s1", "thunder1", -12, "far"),
-    ("s2", "thunder3", -8, "mid"),
-    ("s3", "thunder4", -9.5, "close; its roll fades out in the dark"),
+    ("s1", "thunder1", -13, "far; cut after its flash"),
+    ("r2", "thunder5", -11.5, "v9.7: the second, stronger roar, on its own flash"),
+    ("s2", "thunder3", -9, "mid"),
+    ("s3", "thunder4", -10.5, "close; its roll fades out in the dark"),
     ("j1", "room tone only", 0, "the fingers: no effect"),
     ("line", "voice (dry, highpass 120 Hz)", -5, "Beta..."),
     ("hit", "hit_rush", 0, "on the last zoom frame; cut dead at black"),

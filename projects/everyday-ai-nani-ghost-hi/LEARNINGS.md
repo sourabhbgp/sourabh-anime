@@ -57,3 +57,7 @@
 - v9.5 notes (2026-10-27): thunder roars twice between strike 1 and strike 2 (the second stronger), and a strong roar
   from frame 0 over the empty room before she is first seen. Built as v9.6 (sound only, no extra flashes; the hit
   still 6.2 dB over every thunder).
+- v9.6 rejected (2026-10-27): "previous sound was better" and "sound is not matching with the frame": NO thunder
+  without its lightning flash (no light = she cannot be seen), so the opening roar went and the second roar got its
+  own flash. Why v9.5 sounded better (sound agent, SOUND-v9.7.md): a quiet first second, and cracks that stand apart
+  (each falls about 20 dB before the next) and climb; v9.6 started at full thunder and merged into one block.

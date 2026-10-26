@@ -5,7 +5,7 @@ All sources are public domain: no caption credit is needed. Built by `hook-test/
 
 | Source file (in `src/`) | Author | Licence (Commons template, checked via the API `extmetadata`, 2026-10-26) | Page | Used for |
 |---|---|---|---|---|
-| `Storm_thunderbolts.ogg` | stephan (pdsounds.org, 2007-06-06) | Public domain (`pd`), released by the author on pdsounds.org; transferred to Commons by Fæ | https://commons.wikimedia.org/wiki/File:Storm_thunderbolts.ogg | thunder1 to thunder4 (cracks at 52.86, 35.21, 272.44, 67.96 s), dread_bed (rumble 68.56 to 72.56 s, Paulstretched), hit_rush (crack at 88.45 s) |
+| `Storm_thunderbolts.ogg` | stephan (pdsounds.org, 2007-06-06) | Public domain (`pd`), released by the author on pdsounds.org; transferred to Commons by Fæ | https://commons.wikimedia.org/wiki/File:Storm_thunderbolts.ogg | thunder1 to thunder5 (cracks at 52.86, 35.21, 272.44, 67.96, 6.26 s; thunder5 added in v9.7 by `hook-test/make_thunder5.py`), dread_bed (rumble 68.56 to 72.56 s, Paulstretched), hit_rush (crack at 88.45 s) |
 | `Thunderstorm_after_hot_summer_day_17_minutes_01_of_04.ogg` | stephan (pdsounds.org, 2007-05-27) | Public domain (`pd`), same origin | https://commons.wikimedia.org/wiki/File:Thunderstorm_after_hot_summer_day_17_minutes_01_of_04.ogg | rain_window (22 to 56 s, no thunder in that stretch) |
 
 Edits (all ours): trimming, high/low-pass filtering, fades, an envelope-following low noise layer under each
