@@ -1,12 +1,13 @@
 # State
 
-## 2026-10-27: reel seven "Nani ghost" (branch `reel/07-nani-ghost`, worktree ~/Desktop/sourabh-anime-reel07), hook test
+## 2026-10-27: reel seven "Nani ghost" (branch `reel/07-nani-ghost`, worktree ~/Desktop/sourabh-anime-reel07): HOOK LOCKED
 
-- Horror experiment: the hook is built and tested before any script; Sourabh decides after seeing it. Plan, rules and
-  build: `projects/everyday-ai-nani-ghost-hi/hook-test/HOOK-TEST.md` (`mux_hook.sh` builds everything); his notes in
-  `LEARNINGS.md`; art in `ART-MAP.md`.
-- Latest: `out/hook-test-v9.0.mp4` (door-frame grab K1-K8 and peek P1-P4 as whole ChatGPT panels). No video models.
-- Next: independent QA (`reviews/qa-hook-test-v9.0.md`), fix, then Sourabh watches. Then: go or no-go on horror, script.
+- Horror experiment: the hook was built and tested before any script. LOCKED by Sourabh: `projects/everyday-ai-nani-ghost-hi/out/hook-test-v10.2.mp4`
+  (11.3 s; QA pass, independent taste 6/10 on v9.8 before its fixes). Plan, timeline and rules: `hook-test/HOOK-TEST.md`;
+  his notes: `LEARNINGS.md`; art: `ART-MAP.md`; sound: `hook-test/SOUND-v9.7.md`. Backup in ~/Movies/sourabh-anime/.
+- No video models (drawn ChatGPT frames only). Thunder only ever on its flash.
+- Next: Sourabh decides go or no-go on horror, then the story and script (reel-script skill). The hook ends on her
+  laugh in black; the "3 din pehle" bridge was cut, so the script decides how the story picks up.
 
 ## 2026-10-23 (evening): reel six POSTED (De1Ztc8NJf2, ~4:35 PM IST, Sourabh chose to post early)
 

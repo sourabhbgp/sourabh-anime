@@ -1,6 +1,12 @@
-# Hook test: Nani at the edge of your screen (2026-10-26, v8.7)
+# Hook test: Nani at the edge of your screen (locked v10.2, 2026-10-27)
 
-## FINAL: v9.8 (Sourabh, 2026-10-27): `out/hook-test-v9.8.mp4` (10.93 s)
+## LOCKED: v10.2 (Sourabh, 2026-10-27): `out/hook-test-v10.2.mp4` (11.30 s); QA `reviews/qa-hook-test-v10.1.md`
+
+v10.2 = the v9.8 timeline below plus: a 10% eased push in the empty first second (the empty room warped to strike 1's
+room so the first flash does not jump), a 12% creep onto her eye from P1 into the rush, and NO rewind and NO card: after
+the hit, black with grain and her laugh x3 to the end (7.73 to 11.30 s). Backup: ~/Movies/sourabh-anime/.
+
+### The v9.8 timeline (10.93 s)
 
 The sections further down describe v8.7 and are history. The final as built (one clock: `cues.py`):
 
