@@ -436,44 +436,67 @@ def main():
         prgb = hand_curve * handzone + face_curve * (1 - handzone)
         Image.fromarray(np.dstack([np.clip(prgb, 0, 255), pa * 255]).round().astype(np.uint8),
                         "RGBA").save(OUT / f"P{i}hand.png")
-    # v8.9 (the door-frame peek): the new K/P panels are used WHOLE, room included (their room is a different
-    # drawing from the J room, so the room switches to theirs at the hard cut in the dark). Graded like the J plates:
-    # the room at the dark-frame level, her hand, hair and face lifted.
+    # v9.4 (Sourabh 2026-10-27: keep the hand size constant): K1..K8 are redrawn (grid K4) in the P room at about the
+    # P hand's size, and all twelve panels play in the P layout (render_hook: P at 70%, its jamb on the old K jamb).
+    # Each panel gets a placement [s, tx, ty]: its panel point q -> s * q + (tx, ty) in P1's panel coordinates. The diya
+    # in the doorway is removed here, non-destructively (Sourabh: no diya). The old K room (grid K3, K*-hd-v3) only
+    # fills the frame above and below the panels. Graded like the J plates.
     import json as _json
-    names = [f"K{i}" for i in range(1, 9)] + [f"P{i}" for i in range(1, 5)]
-    full = {}
-    for nm in names:
-        im = np.asarray(Image.open(ART / f"{nm}-hd.png").convert("RGB")).astype(np.float32)[:1440, :1440]
-        full[nm] = im
-        save(j_curve(im, 1.15), f"{nm}full.png")
-    save(j_curve(np.min(np.stack([full[f"K{i}"] for i in range(1, 9)]), 0), 1.15), "KProom.png")  # the clean K room (min: no hand)
-    # alignment on the ROOM (window, wall, door: x 1150+), never on the hand or hair, which change every frame (v9.0
-    # first try aligned on the left strip and shifted panels up to 145 px: black bars, the hand pushed off the edge).
-    # K1..K8 share one room drawing (shifts of 0 to 7 px, to K5); P1..P4 share another, drawn closer (to P1). The two
-    # rooms do not match, so K8 -> P1 is a hard cut. x comes from the JAMB (the screen edge), y from the room: the
-    # room-only x moved the jamb 5 to 13 px (QA v9.0). K's jamb is found per panel; P's (left edge at panel x 137,
-    # measured on P2, the others' hair confuses the search) is moved onto K5's.
     from numpy.fft import fft2, ifft2
+
+    def no_flame(im):
+        """paint out the diya: the brightest warm spot in the doorway zone, refilled per row from the dark beside it"""
+        g = lum(im)
+        warm = (im[..., 0] - im[..., 2]) > 20
+        zone = np.where(warm, g, 0)[350:1100, 650:1300]
+        y, x = np.unravel_index(zone.argmax(), zone.shape)
+        y, x = y + 350, x + 650
+        if g[y, x] < 120:
+            return im
+        x0, x1, y0, y1 = x - 85, x + 85, y - 110, y + 95
+        out = im.copy()
+        out[y0:y1, x0:x1] = im[y0:y1, x1:x1 + 8].mean(1)[:, None, :]
+        m = np.zeros(g.shape, np.float32)
+        m[y0 + 12:y1 - 12, x0 + 6:x1 - 6] = 1
+        m = ndi.uniform_filter(m, (25, 13))[..., None]
+        return im * (1 - m) + out * m
+
+    def jamb_left(im):
+        g = np.diff(lum(im)[60:330, :260].mean(0))
+        return int(np.argmax(g[20:]) + 20)
 
     def strip(im):
         g = lum(im)[40:700, 1150:1440]
         return (g - g.mean()) * np.hanning(g.shape[0])[:, None] * np.hanning(g.shape[1])[None, :]
-    def jamb_left(im):
-        g = np.diff(lum(im)[60:330, :260].mean(0))
-        return int(np.argmax(g[20:]) + 20)
-    K_JAMB = jamb_left(full["K5"])
-    P_JAMB_DX = K_JAMB - 137.0
-    shifts = {}
-    for nm in names:
-        ref = fft2(strip(full["K5" if nm[0] == "K" else "P1"]))
-        cp = ref * np.conj(fft2(strip(full[nm])))
+
+    def room_shift(ref_im, im):
+        cp = fft2(strip(ref_im)) * np.conj(fft2(strip(im)))
         r = np.abs(ifft2(cp / (np.abs(cp) + 1e-6)))
         y, x = np.unravel_index(r.argmax(), r.shape)
-        y = y - r.shape[0] if y > r.shape[0] // 2 else y
-        x = x - r.shape[1] if x > r.shape[1] // 2 else x
-        shifts[nm] = [P_JAMB_DX if nm[0] == "P" else float(K_JAMB - jamb_left(full[nm])), float(y)]
-    (OUT / "KP-shifts.json").write_text(_json.dumps(shifts, indent=1))
-    print("K/P shifts to K5 (x, y panel px):", shifts)
+        return (float(x - r.shape[1] if x > r.shape[1] // 2 else x), float(y - r.shape[0] if y > r.shape[0] // 2 else y))
+
+    names = [f"K{i}" for i in range(1, 9)] + [f"P{i}" for i in range(1, 5)]
+    full = {}
+    for nm in names:
+        im = np.asarray(Image.open(ART / f"{nm}-hd.png").convert("RGB")).astype(np.float32)[:1440, :1440]
+        full[nm] = no_flame(im)
+        save(j_curve(full[nm], 1.15), f"{nm}full.png")
+    old = [np.asarray(Image.open(ART / f"K{i}-hd-v3.png").convert("RGB")).astype(np.float32)[:1440, :1440]
+           for i in range(1, 9)]
+    k_jamb_old = jamb_left(old[4])  # the old K5 jamb: where the screen edge has been since v9.1
+    save(j_curve(np.min(np.stack(old), 0), 1.15), "KProom.png")  # the fill above and below (old room, no hand)
+    save(j_curve(np.min(np.stack([full[f"K{i}"] for i in range(1, 9)]), 0), 1.15), "Kroom.png")  # new room, no hand
+    # K8 onto P1: a search over scale and shift on the jamb + hand strip (corr 0.745): q_P = 0.86 q_K8 + (-32, -32)
+    KS_, KT_ = 0.86, (-32.0, -32.0)
+    place = {"_k_jamb_old": float(k_jamb_old)}
+    for nm in names:
+        if nm[0] == "P":
+            place[nm] = [1.0, 0.0, room_shift(full["P1"], full[nm])[1]]
+        else:  # each K onto K8 by the room (the jamb finder picks different edges of the new jamb); then K8's placement
+            dx, dy = room_shift(full["K8"], full[nm])
+            place[nm] = [KS_, KS_ * dx + KT_[0], KS_ * dy + KT_[1]]
+    (OUT / "KP-place.json").write_text(_json.dumps(place, indent=1))
+    print("K/P placements [s, tx, ty] in P1 panel px:", place)
     for name, cut in (("J1s", 940.0), ("J2s", 1098.0)):  # the gaps between J3's fingers (measured row profile)
         m = np.clip((cut - rows) / 14.0, 0, 1)
         save(j3_out * m + room * (1 - m), f"{name}-plate.png")

@@ -9,7 +9,7 @@ Master (plan section 4): NO loudness normalisation; fixed gains, then only a tru
 ceiling about -1.5 dBTP). Expect about -20 LUFS integrated with a wide LRA: a horror level.
 Run from the repo root:
   .venv-parler/bin/python projects/everyday-ai-nani-ghost-hi/hook-test/mix_hook.py
-Writes out/hook-test-v9.3-mix.wav (48 kHz stereo) and prints the placed cues and the loudness.
+Writes out/hook-test-v9.4-mix.wav (48 kHz stereo) and prints the placed cues and the loudness.
 """
 import re
 import subprocess
@@ -149,8 +149,8 @@ def main():
         rows += [(s["start"] + t, t, s["version"], n, g, note) for t, n, g, note in log]
     mono = mono[: int(round(total * SR))]
     OUT.mkdir(exist_ok=True)
-    pre = OUT / "hook-test-v9.3-premix.wav"
-    final = OUT / "hook-test-v9.3-mix.wav"
+    pre = OUT / "hook-test-v9.4-premix.wav"
+    final = OUT / "hook-test-v9.4-mix.wav"
 
     def master(gain_db):
         wavfile.write(pre, SR, np.stack([mono, mono], 1).astype(np.float32) * db(gain_db))

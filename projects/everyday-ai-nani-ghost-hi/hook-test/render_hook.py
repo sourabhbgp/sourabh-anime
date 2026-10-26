@@ -254,7 +254,7 @@ JROOM_FRAME = np.asarray(JROOM.transform((W, H), Image.AFFINE, (1 / SJ, 0, 0, 0,
                                          resample=Image.BICUBIC)).astype(np.float32)
 
 
-VERSION = "v9.3"
+VERSION = "v9.4"
 
 
 def compose_hook(cc, t, fidx):
@@ -278,7 +278,7 @@ def compose_hook(cc, t, fidx):
     if PH:
         eye_frame = p_frame_xy(*P4_EYE)
     if FULLKP:
-        eye_frame = p_kp_xy(*P4_EYE_KP, KPSHIFT["P4"][1])
+        eye_frame = p_kp_xy("P4", *P4_EYE_KP)
     if t >= cc["hit"]:
         # the last frame of the rush: her eye fills the frame, rendered sharp from the panel; 2 frames of shake
         n = round((t - cc["hit"]) * FPS)
@@ -460,57 +460,57 @@ def p_layer(i, dx=0.0, dy=0.0, z=1.0, at=None, about=None):
 # v8.9: whole K/P panels (door-frame peek), scaled so the square panel covers the frame height; the frame shows the
 # panel's left 810 px (the jamb on the left edge)
 import json as _json
-FULLKP = (CUT / "K1full.png").exists() and (CUT / "KP-shifts.json").exists()
+FULLKP = (CUT / "K1full.png").exists() and (CUT / "KP-place.json").exists()
 if FULLKP:
     KPF = {nm: Image.open(CUT / f"{nm}full.png").convert("RGB") for nm in
            [f"K{i}" for i in range(1, 9)] + [f"P{i}" for i in range(1, 5)]}
-    KPROOM = Image.open(CUT / "KProom.png").convert("RGB")
-    KPSHIFT = _json.loads((CUT / "KP-shifts.json").read_text())
+    KPROOM = Image.open(CUT / "KProom.png").convert("RGB")  # the old K room: fills above and below
+    KPF[None] = Image.open(CUT / "Kroom.png").convert("RGB")  # the clean new room (the empty room before the hand)
+    KPLACE = _json.loads((CUT / "KP-place.json").read_text())
+    KPLACE[None] = KPLACE["K5"]
 FS = 1.36  # panel px -> frame px (1440 -> 1958: covers 1920 with a little overscan for the alignment shifts)
 FOY = -19.0  # frame y of the panel's top
 P4_EYE_KP = (598.0, 545.0)  # P4's milky eye (panel px), the centre of its white
 P4_EYE_F = None
 
 
-# v9.2 (Sourabh, 2026-10-27): the peek at 70%, so she takes about half the screen. The square P panel then no longer
-# reaches the top of the frame: it sits on the frame's bottom, its jamb on K's jamb, and the clean K room fills above it
-# (a 90 px soft seam). At 70% P's jamb is about as wide as K's (59 x 0.7 = 41 against 38 panel px).
+# v9.2 (Sourabh, 2026-10-27): the peek at 70%, so she takes about half the screen. v9.4: the grab (grid K4, drawn in
+# the P room) plays in the same layout, each panel by its placement [s, tx, ty] (matte.py), so the hand keeps its size.
+# The panels sit on the frame's bottom, P's jamb on the old K jamb; the old K room fills what they leave uncovered
+# (90 px soft seams).
 PZ = 0.70
 FSP = FS * PZ
 P_JAMB = 137.0  # P's jamb left edge (panel px)
-OXP = FS * (P_JAMB + KPSHIFT["P1"][0]) - FSP * P_JAMB if FULLKP else 0.0  # P's jamb lands where K's is
+OXP = FS * KPLACE["_k_jamb_old"] - FSP * P_JAMB if FULLKP else 0.0  # P's jamb lands where K's has been
 FOYP = 1930.0 - FSP * 1440  # P's bottom just under the frame's bottom
 P_SEAM = 90.0
 
 
-def p_kp_xy(px, py, sy=0.0):
-    """P panel point -> frame point (no zoom)"""
-    return (OXP + FSP * px, FOYP + FSP * (py + sy))
+def p_kp_xy(nm, px, py):
+    """panel point -> frame point (no zoom)"""
+    s, tx, ty = KPLACE[nm]
+    return (OXP + FSP * (s * px + tx), FOYP + FSP * (s * py + ty))
 
 
 def kp_frame(nm, z=1.0, about=None, at=None):
-    """a whole K panel (aligned to K5) as the full frame, or a P panel at PZ over the clean K room; optional zoom z
-    moving frame point `about` to `at`"""
-    sx, sy = KPSHIFT.get(nm, [0.0, 0.0]) if nm else (0.0, 0.0)
+    """a K or P panel (or None: the clean room) in the P layout over the old K room; optional zoom z moving frame
+    point `about` to `at`"""
     if about is None:
         about, at = (0.0, 0.0), (0.0, 0.0)
-    if nm and nm[0] == "P":
-        room = kp_frame(None, z, about, at)
-        k = FSP * z
-        ax = (about[0] - at[0] / z - OXP) / FSP
-        ay = (about[1] - at[1] / z - FOYP) / FSP - sy
-        data = (1 / k, 0, ax, 0, 1 / k, ay)
-        rgb = np.asarray(KPF[nm].transform((W, H), Image.AFFINE, data, resample=Image.BICUBIC)).astype(np.float32)
-        # the panel's own row of each frame row: soft seam over the panel's top P_SEAM px (in frame px at z)
-        rows = (np.arange(H, dtype=np.float32) - at[1]) / k + ay
-        a = np.clip(rows * FSP / P_SEAM, 0, 1)[:, None, None]
-        return room * (1 - a) + rgb * a
-    img = KPF[nm] if nm else KPROOM
-    k = FS * z
-    ax = (about[0] - at[0] / z) / FS - sx
-    ay = (about[1] - at[1] / z - FOY) / FS - sy
-    data = (1 / k, 0, ax, 0, 1 / k, ay)
-    return np.asarray(img.transform((W, H), Image.AFFINE, data, resample=Image.BICUBIC)).astype(np.float32)
+    k0 = FS * z
+    data = (1 / k0, 0, (about[0] - at[0] / z) / FS, 0, 1 / k0, (about[1] - at[1] / z - FOY) / FS)
+    room = np.asarray(KPROOM.transform((W, H), Image.AFFINE, data, resample=Image.BICUBIC)).astype(np.float32)
+    s, tx, ty = KPLACE[nm]
+    k = FSP * s * z
+    cx = ((about[0] - at[0] / z - OXP) / FSP - tx) / s
+    cy = ((about[1] - at[1] / z - FOYP) / FSP - ty) / s
+    rgb = np.asarray(KPF[nm].transform((W, H), Image.AFFINE, (1 / k, 0, cx, 0, 1 / k, cy),
+                                       resample=Image.BICUBIC)).astype(np.float32)
+    q = (np.arange(H, dtype=np.float32) - at[1]) / k + cy  # the panel row of each frame row
+    bottom_in = at[1] + (1440.0 - cy) * k < H  # seam the bottom only when the panel ends inside the frame
+    edge = (np.minimum(q, 1440.0 - q) if bottom_in else q) * k
+    a = np.clip(edge / P_SEAM, 0, 1)[:, None, None]
+    return room * (1 - a) + rgb * a
 
 
 def k_layer(i, dx, dy):

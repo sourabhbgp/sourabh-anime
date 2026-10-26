@@ -296,3 +296,78 @@ trimmed), `K1-hd..K8-hd.png`; `gridP3.png`, `P1..P4.png` (about 617 px), `P1-hd.
   as long as the hand), the curtain of hair, one milky white eye with no iris, no dark lids; P4 tilted toward the hand.
   The same dark jamb strip runs along the left border.
 - Room: Jroom's dark blue room in all panels. No gore, no glow.
+
+### Grid L1b: first strike, her in the dark doorway, no diya (2026-10-27)
+
+Sourabh: "make her stand in dark where dia is kept and remove dia from there". New chat
+https://chatgpt.com/c/6adfa84f-90f8-83ee-8000-503f53b42118. Uploads: `H4-hd.png` (the empty room with the diya removed
+locally, checked at 4x gain: no ghost, no diya) + `uploads/ghost-L2-figure.png` (crop of `L2-hd.png`, her figure only:
+hair, one white eye, stained saree, bangles; no diya or flame in the crop).
+
+| # | Item | Full panel or small part | Depends on | Uploads | Packed into |
+|---|---|---|---|---|---|
+| L1b-1..4 | First strike: she stands inside the dark doorway where the diya was, no diya, four depths | full panel | none | `H4-hd.png`, `uploads/ghost-L2-figure.png` | grid L1b |
+
+The first try asked for 9:16 panels and came back 941x1672 with the camera moved closer and higher (bigger door and
+wardrobe, panel 1 feet on the bedroom floor). Kept as `gridL1b-try1.png`, `L1b-1-try1..L1b-4-try1.png`. The one batched
+retry asked for 2:3 panels (grid 1024x1536) traced from image 1 at all four edges. Files: `gridL1b.png`, `L1b-1..L1b-4.png`
+(about 503x759, trimmed 3 px), `L1b-1-hd..L1b-4-hd.png` (1440 wide, 2166 to 2180 high; L1-hd is 1440x2173).
+`L1-hd.png` not touched.
+
+- No diya, candle, flame or warm glow in any panel: warm-pixel count (R > B+40, R > 120) is 0 in all four (the old
+  `L1-hd.png` scores 161 on its diya). Her eye is a small white dot, no iris, no glow halo.
+- Room: still a redraw, not a trace. The door frame and wardrobe are a little bigger and the camera a little closer
+  than H4. Mean difference against `H4-hd.png` is 14.9 to 15.0 of 255 outside the doorway (the old `L1-hd.png` vs H4:
+  10.0). A cut from H4 to L1b shows a small jump of the door and wardrobe; the retry did not fix it.
+- L1b-1: PASS (story), room jump. At the threshold, faintly lit, the most readable; head to toe about 680 px (31%);
+  two hands, five fingers, bangles on both wrists. Her feet sit on the threshold line, in the bedroom light, so she is
+  less "in the dark" than asked.
+- L1b-2: PASS. One step in, on the next room's floor, darker; about 555 px (26%); both hands and bangles, feet on the
+  dark floor; saree and eye read.
+- L1b-3: PASS, very dark. Two steps in; about 510 px (23%); only the eye, the saree and faint hands read; at 4x gain
+  both hands and bangles are there. May vanish on a phone in a short flash.
+- L1b-4: PASS. One step in, half hidden behind the RIGHT jamb of the door frame (the door leaf is on the left, so the
+  frame hides her, not the door); about 560 px (26%); one arm with bangles visible, the other hidden.
+
+### Grid K4: the grab at the peek's scale (2026-10-27)
+
+Why: the K3 hand was far bigger than the P3 hand, so the cut K8 to P1 jumped (Sourabh: "keep the size constant").
+Chat: the P3 chat https://chatgpt.com/c/6adf8c8d-61bc-83ee-95a8-54e4d6186077. 4x2 grid of square panels (1774x887).
+The K3 set is archived as `K1-v3..K8-v3.png`, `K1-hd-v3..K8-hd-v3.png` (`gridK3.png` kept).
+
+- Upload, first try: `cut/P1hand.png` = `P1-hd.png` x 0-300, full height, with the hair beside the hand painted out
+  in flat dark (20, 21, 30) along a hand-outline polygon (no hair or head left; five digits, the jamb and three bangles
+  intact). Kept as `gridK4-try1.png`, `K1-k4try1..K8-k4try1.png`. Rejected: the jamb came out as a thin post, the hand
+  wrapped the panel's left edge, a big draped saree sleeve, and a different, closer room.
+- Retry (the one batched retry): `cut/P1hand.png` + `cut/P1room.png` (`P1-hd.png` x 620-1440, the room only, no hair),
+  asking for P1's wide jamb, P1's room at its scale and style, a thin bony forearm with only a narrow sleeve edge.
+- Files: `gridK4.png`, `K1..K8.png` (432-433 px square; cut at x 2-441, 446-884, 889-1328, 1333-1771 and y 2-441,
+  446-885, trimmed 3 px, a white outer border too), `K1-hd..K8-hd.png` (LANCZOS to 1440x1440, as the P and K3 hd files).
+
+- K1: PASS. Fingertips rise low beside the jamb, four fingers, long yellowed nails. They show the nails (backs of the
+  fingers), not the palm as asked.
+- K2: PASS. The open hand higher, PALM to the viewer, four fingers spread, the thumb at the jamb edge, three red
+  bangles, thin forearm.
+- K3: PASS. Two fingertips touch the jamb's light face, the hand at the grip height (top nail about y 585 of 1440).
+- K4: PASS. The thumb on top of the jamb, two fingers starting to curl round it.
+- K5: PASS. The fingers wrap the jamb: thumb on top, three fingers over the light face (as in P1).
+- K6: PASS. The full grip, the same as K5 with the knuckles a touch higher.
+- K7: PASS. The grip tightens, the forearm and bangles slightly more tensed.
+- K8: FAIL on scale, PASS on pose. The grip matches P1 (thumb on top, three fingers on the jamb's light face, three
+  bangles, the backs of the fingers to the viewer), but the hand is about 1.13x P1's height and 1.24x its width.
+- Every panel: no head, no hair, no face, no body; ash-grey wrinkled skin, long yellowed nails, three red bangles from
+  K2 on, no extra digits. Room difference from K1 (x 800 and up) is 0.9 to 2.2 of 255. The top nail stays within
+  about y 530-600 from K3 to K8.
+- Measurements (hd px, 1440 square): hand height from the top nail tip to the lowest bangle edge: K8 530-1250 = 720,
+  P1 420-1055 = 635, ratio 1.13 (target within 1.10). Hand width from the fingertip to the bangles' right edge: K8
+  60-375 = 315, P1 30-285 = 255, ratio 1.24 (K3's K8 was about 1.65). The jamb's light face: K 152-223 (71 wide) in
+  every panel, P1 138-196 (58 wide), ratio 1.22, right edge 27 px further right. The room is the same layout and
+  style (wardrobe, dark door with the candle, window and tree, bed foot, lamp) but NOT the same drawing: it is drawn
+  about 1.2-1.3x larger (candle to the window's left edge K8 366 px against P1 276; candle at K8 (934, 796) against
+  P1 (1064, 626)).
+- Single-factor fit (K8-hd scaled about its top-left corner, then shifted, against P1-hd; landmarks: top nail y,
+  lowest bangle y, fingertip x, jamb light face left and right x, bangles' right x): best at 0.84 with a shift of
+  (-8, -10) px, residuals at most 22 px of 1440 (x -13, 18, 17, -22; y -15, 15). So K4 is one uniform zoom of
+  about 1.19x of P1 and lines up with P1 at one render constant; no new image is needed for scale.
+- For the builder: show the K panels at 0.84 of P's panel scale (with that shift) and K8 sits on P1. The old KS/PZ values and the
+  "K8 = 1.12 x P + (-30, -130)" fit in `hook-test/render_hook.py` were made for K3 and must be re-registered.
