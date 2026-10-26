@@ -4,14 +4,20 @@ No video: Sourabh reads the board as drawings on a page (2026-10-26).
 
 A cut's optional "motion" is drawn as a style frame: motion-graphics layers over the drawing, a note on how they
 move, and "states" (small frames: the same drawing with the layers at given moments, e.g. start / middle / end).
-Layer types: cards, counter, label, stamp, graph, torn, phone, img, flash, nametag, slate (see layer()).
+Layer types: cards, counter, label, stamp, graph, torn, phone, img, flash, nametag, slate, pause (see layer()).
+Sticker-style info (counter, label, stamp) is off until Sourabh says so (2026-10-26): use pause and in-world screens.
 "references" in cuts.json ([{path, note}]) go on a second tab: reference images (ChatGPT) to compare against.
 
+"checks.json" in the board folder ({"O04": "pass", "O07": "redraw: wrong side"}) holds the verdicts: a separate
+file because board.py rewrites cuts.json after every frame. A drawn cut without a verdict is tagged "not checked".
+
 Usage:
-  python3 sheet.py BOARD_DIR      # out/sheet.html
+  python3 sheet.py BOARD_DIR          # out/sheet.html
+  python3 sheet.py BOARD_DIR --watch  # rebuild on every new frame or verdict; the page reloads itself (Sourabh
+                                      # watches the board fill in one frame at a time, 2026-10-26)
 Cuts with no frame yet show an empty box, so the page works before every frame is drawn.
 """
-import argparse, base64, html, io, json, random
+import argparse, base64, html, io, json, random, time
 from pathlib import Path
 from PIL import Image
 
@@ -85,16 +91,22 @@ def layer(L):
         return f'<div class="mg flash"><span>{E(L["text"])}</span></div>'
     if t == "nametag":
         return f'<div class="mg nametag"><b>{E(L["text"])}</b><span>{E(L.get("sub", ""))}</span></div>'
+    if t == "pause":  # film freeze, not a sticker: dark yellow tint, big see-through pause icon, stopped player bar
+        at = L.get("at", 38)
+        icon = "" if L.get("icon") is False else '<div class="mg pzicon"><i></i><i></i></div>'
+        return (f'<div class="mg pztint" style="opacity:{L.get("tint", 1)}"></div>{icon}'
+                f'<div class="mg pzbar"><b style="width:{at}%"></b><s style="left:{at}%"></s></div>')
     if t == "slate":
         return f'<div class="mg slate"><i></i><span>{E(L["text"])}</span></div>'
     return ""
 
 
-def frame(src, ar, layers, small=False):
+def frame(src, ar, layers, small=False, badge=""):
     cls = "frame small" if small else "frame"
     size = "" if small else f";width:min(100%,calc(70vh*{ar:.4f}))"
+    b = f'<span class="srcb">{E(badge)}</span>' if badge else ""
     return (f'<div class="{cls}" style="aspect-ratio:{ar:.4f}{size}"><img class="base" src="{src}" alt="">'
-            f'{"".join(layer(L) for L in layers)}</div>')
+            f'{"".join(layer(L) for L in layers)}{b}</div>')
 
 
 CSS = """:root{--bg:#f2f3f5;--fg:#1c1f26;--mut:#5b6170;--card:#fff;--rule:#d6d9df;--acc:#b07800}
@@ -110,13 +122,23 @@ article{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:16p
 .meta{font-size:14px;color:var(--mut);min-width:0}.meta p{color:var(--fg);margin:8px 0 0}.line{font-weight:700}.snd{font-style:italic}
 .mo{border-left:3px solid var(--acc);padding-left:8px}.mo b{color:var(--acc);font-size:12px;letter-spacing:.06em}
 .states{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:8px;margin-top:8px}.states figure{margin:0}
+.srcb{position:absolute;left:6px;top:6px;z-index:5;font:600 12px/1.6 system-ui,sans-serif;padding:0 8px;border-radius:9px;background:rgba(20,22,27,.78);color:#fff}
 .states figcaption{font-size:12px;color:var(--mut);text-align:center}
 .ref{max-width:1200px;background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:12px;margin:0 0 12px}
 .ref img{max-width:100%;border-radius:4px;display:block}.ref p{margin:8px 0 0;font-size:14px}
 @media (max-width:760px){article{grid-template-columns:minmax(0,1fr)}}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:1px 8px;border-radius:10px;margin-left:6px;border:1px solid var(--rule)}
+.tag.pass{background:#1f7a3a;color:#fff;border-color:#1f7a3a}.tag.redo{background:#b3261e;color:#fff;border-color:#b3261e}
+.tag.wait{color:var(--mut)}.prog{font-weight:600}
 .frame{position:relative;margin:0 auto;container-type:inline-size;overflow:hidden;border-radius:4px;background:#111}
 .frame .base{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .mg{position:absolute;font-family:"Helvetica Neue",Arial,sans-serif}
+.mg.pztint{inset:0;background:rgba(60,44,8,.42);mix-blend-mode:multiply}
+.mg.pzicon{left:50%;top:46%;width:16%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:rgba(255,255,255,.16);border:2px solid rgba(255,255,255,.55);backdrop-filter:blur(2px);display:flex;gap:9%;align-items:center;justify-content:center}
+.mg.pzicon i{display:block;width:12%;height:42%;background:rgba(255,255,255,.85);border-radius:2px}
+.mg.pzbar{left:4%;right:4%;bottom:5%;height:4px;background:rgba(255,255,255,.3);border-radius:2px}
+.mg.pzbar b{position:absolute;left:0;top:0;bottom:0;background:#f0b429;border-radius:2px}
+.mg.pzbar s{position:absolute;top:50%;width:12px;height:12px;margin:-6px 0 0 -6px;background:#f0b429;border-radius:50%}
 .card{display:flex;align-items:flex-start;gap:1.2cqw;width:27%;background:#fff;color:#111;border-radius:1.4cqw;padding:1.1cqw 1.3cqw;box-shadow:0 .8cqw 2cqw rgba(0,0,0,.5)}
 .card i{flex:none;width:3cqw;height:3cqw;border-radius:50%;background:linear-gradient(135deg,#f9a8d4,#a78bfa)}
 .card div{flex:1;min-width:0}.card s{display:block;width:40%;height:.9cqw;border-radius:.5cqw;background:#ddd;margin:.2cqw 0 .6cqw}
@@ -147,13 +169,43 @@ article{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:16p
 """
 
 
+def tag(v):
+    if not v:
+        return '<span class="tag wait">not checked</span>'
+    if v == "pass":
+        return '<span class="tag pass">passes</span>'
+    return f'<span class="tag redo">{E(v)}</span>'
+
+
 def main():
     global D
     ap = argparse.ArgumentParser()
     ap.add_argument("board_dir")
+    ap.add_argument("--watch", action="store_true")
     a = ap.parse_args()
     D = Path(a.board_dir)
+    if not a.watch:
+        return build()
+    last = None
+    while True:
+        files = [D / "cuts.json", D / "checks.json", *sorted((D / "frames").glob("*.png"))]
+        state = [(f.name, f.stat().st_mtime) for f in files if f.exists()]
+        if state != last:
+            time.sleep(1)  # let a frame finish writing
+            try:
+                build(live=True)
+                last = state
+            except Exception as e:  # cuts.json mid-write: try again next tick
+                print("retry:", e)
+        time.sleep(3)
+
+
+def build(live=False):
     board = json.loads((D / "cuts.json").read_text())
+    cf = D / "checks.json"
+    checks = json.loads(cf.read_text()) if cf.exists() else {}
+    sf = D / "sources.json"  # which model drew each frame: {"O04": "ChatGPT"}; default board["source"]
+    sources = json.loads(sf.read_text()) if sf.exists() else {}
     out = D / "out"
     out.mkdir(exist_ok=True)
     total = sum(float(c["secs"]) for c in board["cuts"])
@@ -170,14 +222,22 @@ def main():
             src = uri(f"frames/{c['id']}.png")
         meta = " · ".join(x for x in (c.get("shot", ""), f"{c['secs']}s", f"at {t:.1f}s") if x)
         mo = c.get("motion") or {}
-        pic = frame(src, ar, mo.get("layers", [])) if src else '<div class="empty">no frame yet</div>'
+        badge = sources.get(c["id"], board.get("source", ""))
+        pic = frame(src, ar, mo.get("layers", []), badge=badge) if src else '<div class="empty">no frame yet</div>'
+        alts = [(v, D / v["dir"] / f"{c['id']}.png") for v in board.get("versions", [])]
+        alts = [(v, f) for v, f in alts if f.exists()]
+        if alts:
+            pic += '<div class="states alts">' + "".join(
+                f'<figure>{frame(uri(str(f.relative_to(D)), 500, 65), ar, [], True, v["label"])}'
+                f'<figcaption>{E(v["label"])} version</figcaption></figure>' for v, f in alts) + "</div>"
         if src and mo.get("states"):
             small = uri(f"frames/{c['id']}.png", 500, 65)
             pic += '<div class="states">' + "".join(
                 f'<figure>{frame(small, ar, s.get("layers", []), True)}<figcaption>{E(s.get("t", ""))}</figcaption></figure>'
                 for s in mo["states"]) + "</div>"
         rows.append(f'<article id="{c["id"]}"><div class="pic">{pic}</div><div class="meta"><b>{c["id"]}</b> {meta}'
-                    f'<p>{E(c["picture"])}</p>'
+                    + (tag(checks.get(c["id"])) if src else "")
+                    + f'<p>{E(c["picture"])}</p>'
                     + (f'<p class="line">{E(c["line"])}</p>' if c.get("line") else "")
                     + (f'<p class="snd">[{E(c["sound"])}]</p>' if c.get("sound") else "")
                     + (f'<p class="mo"><b>MOTION</b> {E(mo["note"])}</p>' if mo.get("note") else "")
@@ -187,8 +247,13 @@ def main():
                    f'<p><b>{E(r["path"])}</b> · {E(r.get("note", ""))}</p></div>' for r in board.get("references", []))
     title = E(board.get("title", "Rough board"))
     n_refs = len(board.get("references", []))
-    page = (f"<title>{title}</title><style>{CSS}</style><h1>{title}</h1>"
-            f'<p class="sum">{len(board["cuts"])} cuts · {total:.1f}s</p>'
+    ids = [c["id"] for c in board["cuts"]]
+    drawn = sum((D / "frames" / f"{i}.png").exists() for i in ids)
+    passed = sum(checks.get(i) == "pass" for i in ids)
+    prog = f'<span class="prog">{drawn} of {len(ids)} drawn, {passed} checked and passing</span> · ' if live else ""
+    page = (f"<title>{title}</title>" + ('<meta http-equiv="refresh" content="10">' if live else "")
+            + f"<style>{CSS}</style><h1>{title}</h1>"
+            f'<p class="sum">{prog}{len(board["cuts"])} cuts · {total:.1f}s</p>'
             '<div class="tabs"><input type="radio" name="t" id="t1" checked><label for="t1">Board</label>'
             f'<input type="radio" name="t" id="t2"><label for="t2">References ({n_refs})</label>'
             f'<div class="pane" id="p1">{"".join(rows)}</div>'

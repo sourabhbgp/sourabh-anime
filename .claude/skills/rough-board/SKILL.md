@@ -42,46 +42,40 @@ Not here: writing the script (`reel-script`), shot craft (`reel-direction`, read
 
 ## Draw, cut, show
 
+**Every board frame is a ChatGPT grid panel** (Sourabh 2026-10-27: the local model cannot match ChatGPT's faces and
+accuracy, and mixing the two shows). Local drawing (`scripts/board.py`, FLUX.2 klein + LoRA) is parked until he decides
+how to use it. Load `reel-art` first and count the grids before generating.
+
+1. **Anchor the place once.** Upload the real panels of the place and cast (for a story that continues a posted reel,
+   that reel's own art) and ask for a pencil 2x2: the empty place, the place with each character. Save in `refs/`.
+2. **Four cuts per image:** a 2x2 grid of equal 16:9 (film) or 9:16 (reel) panels, one cut per panel. Independent
+   grids run in 2 tabs at once; follow-up grids go in the same chat so the style holds.
+3. **Crop and place:** `scripts/crop_grid.py chatgpt/grid-A.png chatgpt O01 O03 O04 O05` (needs numpy and PIL), copy
+   each panel to `frames/<id>.png`, and record the model in `sources.json` (`{"O01": "ChatGPT"}`).
+
 ```bash
-python3 .claude/skills/rough-board/scripts/board.py projects/<story>/board          # draw missing frames
-python3 .claude/skills/rough-board/scripts/board.py projects/<story>/board --only C004 C007   # redraw
-python3 .claude/skills/rough-board/scripts/sheet.py projects/<story>/board          # out/sheet.html
+python3 .claude/skills/rough-board/scripts/sheet.py projects/<story>/board           # out/sheet.html
+python3 .claude/skills/rough-board/scripts/sheet.py projects/<story>/board --watch   # live while frames land
 ```
 
-Local model FLUX.2 klein 4B via mflux (default; `"model": "z-image"` keeps Z-Image Turbo), 20 to 30 s a frame, free.
-A character with a trained LoRA is drawn with it whenever their name is in the `picture`: give them
-`{"look": "...", "lora": {"path": "<abs path>", "scale": 1.0, "trigger": "leadboy"}}` instead of a plain look string
-(the lead: klein-v1, `lab/open-image/train/lead/klein-v1-out/klein-v1/leadboy_klein-v1/leadboy_klein-v1.safetensors`).
-The LoRA face holds in greyscale (tested 2026-10-26), but the lead comes out cleaner than the rough cuts around him.
-A cut can set its own `"aspect"` (a 9:16 reel inside a 16:9 film).
-A pure black or other hand-made frame: save `frames/<id>.png` yourself first, the script skips cuts that have one. The sheet works before
-every frame exists: missing cuts show an empty box.
+Every frame on the sheet carries its model label (`sources.json`); `"versions": [{"dir", "label"}]` in `cuts.json`
+shows older versions of a cut as small labelled pictures beside it. Verdicts go in `checks.json` (green passes, red
+redraw with the reason). Stop the watcher and close ChatGPT tabs when a round is done: the Mac has 16 GB.
 
-A full board runs about 1 minute a frame: start it in the background. `frames/` and `out/` are made for you.
-`places` works like `characters`: name the furniture once ("one long grey sofa") and it stays closer to the same.
-`shot` is a hint the model often ignores; if the size matters, say it in `picture` too ("her face fills half the frame").
-**Write `picture` in camera language, not stage directions** (2026-10-26, A06 test: the same 4B model matched
-ChatGPT's dynamic lean-in once the prompt changed). Name the lens and distance ("wide-angle lens very close to
-him"), what is foreshortened or cropped ("his near forearm reaching toward the camera, cut by the bottom edge"),
-where the face sits ("large in the upper half"), and depth ("the room behind him smaller and softer"). Keep
-`characters` looks to head and top only: naming shorts or shoes pulls a close shot back to full body.
-**Same place across cuts:** draw one anchor of the place (ChatGPT, or the best local frame), then make the other
-cuts there with `mflux-generate-flux2-edit --image-paths <anchor>` + the LoRA ("same room, same style; new
-camera: ..."): the room, light and props carry over (A06 test, image 5).
+**Brief each panel in camera language**, not stage directions: lens and distance, what is cropped, where the face sits,
+depth. Write every hand (which hand, doing what; "exactly two arms each" when two people touch). Looks carry no colour
+words on a greyscale board ("navy" printed a blue shirt). Say "no tears" and "face dry" on any hit, dizzy or sad beat:
+dizzy-after-a-slap drew tears twice. Describe only what is visible ("nobody in the doorway, only her shadow").
 
-Check each frame for four things only: the right people (each reads as their `characters` look: a bandaged or
-extra person fails), on the right sides, doing the action, with the emotion readable. Ignore wrong props, faces and
-clothes that drift, hands and background detail unless the story turns on them.
-A redraw is a new seed with the same text. A frame that fails twice has a text problem, not bad luck: rewrite its
-`picture` simpler (fewer people, one action). Never mention someone who is not in the shot ("BETA is not here yet"
-draws Beta): describe only what is visible.
+Check each frame for four things only: the right people (each reads as their look: a bandaged or extra person fails),
+on the right sides, doing the action, with the emotion readable. Ignore wrong props, faces and clothes that drift,
+hands and background detail unless the story turns on them (the table in "table nayi hai" does). A panel that fails
+twice has a text problem: write it simpler (fewer people, one action).
 
-**Every story frame is drawn by the local model** (Sourabh 2026-10-26). ChatGPT images are references only: list
-them in `"references": [{"path", "note"}]` (they get their own tab on the sheet) and use one as a cut's `"anchor"`
-(`board.py` then draws a klein edit of it: same room and style, new shot from `picture`).
 **Motion graphics** go in a cut's `"motion"`: `note` (how it moves, with timings), `layers` (the style frame) and
-`states` (2 or 3 moments, e.g. start / middle / end). Layer types are listed in `scripts/sheet.py`. Pictures inside
-the graphics (a phone screen, a face flash) are local drawings in `art/`.
+`states` (2 or 3 moments). Layer types are listed in `scripts/sheet.py`. **No sticker-style information** (counters,
+labels, stamps, info bars) until Sourabh says so (2026-10-26): carry it in-world or with film language, e.g. the
+`pause` layer (dark yellow tint, see-through pause icon, stopped player bar) for a freeze.
 Show Sourabh the sheet only (drawings on an HTML page). **Never make a video, animatic or MP4 of the board**
 (Sourabh 2026-10-26: "do not create a video out of it"). He comments by cut id. Each round: change `cuts.json`, redraw
 only the named cuts, rebuild, write what changed and why in `CHANGES.md`. When he says it is locked, the board is
@@ -93,7 +87,7 @@ the brief for final voice and art: every final panel is briefed from its board f
 |---|---|
 | greyscale pencil sketches | coloured, inked or polished |
 | plain frames with the line as a caption | comic pages with speech bubbles |
-| from the local model | from ChatGPT (final art only) |
+| rough pencil panels (ChatGPT) | final colour art |
 | redrawn when the staging is wrong | rerolled for looks, upscaled, face-fixed or lip-flapped |
 
 Colour, if a scene needs a mood decision, goes in a separate row of one small colour frame per scene, never on the
