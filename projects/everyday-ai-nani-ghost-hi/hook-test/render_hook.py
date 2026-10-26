@@ -103,6 +103,14 @@ G_PLACEHOLDER = not (P / "media/art/hook/G1-hd.png").exists()  # F1 stands in un
 R2 = [1.2, 0.3, 1.0, 0.15, 0.6, 0.4, 0.25, 0.16, 0.14]
 STRIKES = [("s1", "E1", cues.FAR), ("r2", "E1", R2), ("s2", "E2", cues.MID), ("s3", "E3", cues.CLOSE)]  # time order
 A["E4-dark"] = load_rgb(CUT / "E4-dark.png")
+# v10.2 (QA v10.1: the room pulled back about 4% at the cut to strike 1): the empty room (H4) is drawn a little smaller
+# and lower than strike 1's room (L1b-2). Fitted on the edges of flash-E4 vs flash-E1 (corr 0.63): E1 = 1.025 x E4
+# about the plate centre, shifted (-8, -64) px. The E4 plate is warped by that, so the cut keeps the room in place.
+_s, _tx, _ty = 1.025, -8.0, -64.0
+_cx, _cy = A["E4-dark"].size[0] / 2, A["E4-dark"].size[1] / 2
+A["E4-dark"] = A["E4-dark"].transform(A["E4-dark"].size, Image.AFFINE,
+                                      (1 / _s, 0, _cx - (_cx + _tx) / _s, 0, 1 / _s, _cy - (_cy + _ty) / _s),
+                                      resample=Image.BICUBIC)
 # v8: the J plates (fingers round the screen's left edge, then her face) and their clean room; the panel's LEFT edge is
 # the frame's left edge (the fingers touch the very leftmost pixel); scale to the frame height
 J = {n: np.asarray(Image.open(CUT / f"{n}-plate.png").convert("RGB")).astype(np.float32)
@@ -257,7 +265,7 @@ JROOM_FRAME = np.asarray(JROOM.transform((W, H), Image.AFFINE, (1 / SJ, 0, 0, 0,
                                          resample=Image.BICUBIC)).astype(np.float32)
 
 
-VERSION = "v10.1"
+VERSION = "v10.2"
 
 
 def compose_hook(cc, t, fidx):
