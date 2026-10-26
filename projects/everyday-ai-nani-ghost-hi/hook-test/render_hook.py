@@ -219,7 +219,7 @@ def drain(c, k):
 
 def strike_at(cc, t):
     """(plate, level): the lightning position on screen and its light level (0 = its own dark frame)"""
-    cur, lvl = STRIKES[0][1], 0.0
+    cur, lvl = "E4", 0.0  # v9.2 (Sourabh): before the first strike the dark room is EMPTY; the first flash shows her
     for cue, plate, pat in STRIKES:
         if t + 1e-6 >= cc[cue]:
             cur = plate
@@ -254,7 +254,7 @@ JROOM_FRAME = np.asarray(JROOM.transform((W, H), Image.AFFINE, (1 / SJ, 0, 0, 0,
                                          resample=Image.BICUBIC)).astype(np.float32)
 
 
-VERSION = "v9.1"
+VERSION = "v9.3"
 
 
 def compose_hook(cc, t, fidx):
@@ -278,8 +278,7 @@ def compose_hook(cc, t, fidx):
     if PH:
         eye_frame = p_frame_xy(*P4_EYE)
     if FULLKP:
-        sx, sy = KPSHIFT["P4"]
-        eye_frame = ((P4_EYE_KP[0] + sx) * FS, FOY + (P4_EYE_KP[1] + sy) * FS)
+        eye_frame = p_kp_xy(*P4_EYE_KP, KPSHIFT["P4"][1])
     if t >= cc["hit"]:
         # the last frame of the rush: her eye fills the frame, rendered sharp from the panel; 2 frames of shake
         n = round((t - cc["hit"]) * FPS)
@@ -305,9 +304,13 @@ def compose_hook(cc, t, fidx):
 
     # --- the room: lightning (H1, H2, H3 in the E slots); each strike dies to its own dark frame (her still there)
     if t < cc["j1"]:
-        zoom = 1.0 + 0.06 * t / cc["j1"]  # one slow push across the room, through the dark empty hold
+        # one slow push across the room, through the dark empty hold; v9.2: 3% more in the empty first second so the
+        # opening visibly moves (QA v9.2: it read as a still black frame)
+        zoom = 1.0 + 0.03 * min(t, cc["s1"]) / max(cc["s1"], 1e-6) + 0.06 * t / cc["j1"]
         plate, lvl = strike_at(cc, t)
         content = a_panel(plate + "-dark", W, H, zoom, 0.0)
+        if t < cc["s1"]:
+            content = content * 1.35  # the empty room before the first strike: dim but readable (luma about 17, not 13)
         if lvl > 0:
             lit = a_panel(plate, W, H, zoom, 0.0)
             if lvl > 1.0:  # the peak brightens the drawn light, cold blue (never washes toward white)
@@ -469,12 +472,40 @@ P4_EYE_KP = (598.0, 545.0)  # P4's milky eye (panel px), the centre of its white
 P4_EYE_F = None
 
 
+# v9.2 (Sourabh, 2026-10-27): the peek at 70%, so she takes about half the screen. The square P panel then no longer
+# reaches the top of the frame: it sits on the frame's bottom, its jamb on K's jamb, and the clean K room fills above it
+# (a 90 px soft seam). At 70% P's jamb is about as wide as K's (59 x 0.7 = 41 against 38 panel px).
+PZ = 0.70
+FSP = FS * PZ
+P_JAMB = 137.0  # P's jamb left edge (panel px)
+OXP = FS * (P_JAMB + KPSHIFT["P1"][0]) - FSP * P_JAMB if FULLKP else 0.0  # P's jamb lands where K's is
+FOYP = 1930.0 - FSP * 1440  # P's bottom just under the frame's bottom
+P_SEAM = 90.0
+
+
+def p_kp_xy(px, py, sy=0.0):
+    """P panel point -> frame point (no zoom)"""
+    return (OXP + FSP * px, FOYP + FSP * (py + sy))
+
+
 def kp_frame(nm, z=1.0, about=None, at=None):
-    """a whole K/P panel (aligned to K5) as the full frame; optional zoom z moving frame point `about` to `at`"""
+    """a whole K panel (aligned to K5) as the full frame, or a P panel at PZ over the clean K room; optional zoom z
+    moving frame point `about` to `at`"""
     sx, sy = KPSHIFT.get(nm, [0.0, 0.0]) if nm else (0.0, 0.0)
-    img = KPF[nm] if nm else KPROOM
     if about is None:
         about, at = (0.0, 0.0), (0.0, 0.0)
+    if nm and nm[0] == "P":
+        room = kp_frame(None, z, about, at)
+        k = FSP * z
+        ax = (about[0] - at[0] / z - OXP) / FSP
+        ay = (about[1] - at[1] / z - FOYP) / FSP - sy
+        data = (1 / k, 0, ax, 0, 1 / k, ay)
+        rgb = np.asarray(KPF[nm].transform((W, H), Image.AFFINE, data, resample=Image.BICUBIC)).astype(np.float32)
+        # the panel's own row of each frame row: soft seam over the panel's top P_SEAM px (in frame px at z)
+        rows = (np.arange(H, dtype=np.float32) - at[1]) / k + ay
+        a = np.clip(rows * FSP / P_SEAM, 0, 1)[:, None, None]
+        return room * (1 - a) + rgb * a
+    img = KPF[nm] if nm else KPROOM
     k = FS * z
     ax = (about[0] - at[0] / z) / FS - sx
     ay = (about[1] - at[1] / z - FOY) / FS - sy

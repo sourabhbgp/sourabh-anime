@@ -46,3 +46,6 @@
   door frame from inside looks like, his door-frame image. Alignment lesson: align panels on the static ROOM (window,
   wall, door), never on the moving hand or hair (that gave shifts up to 145 px, black bars, the hand pushed off the
   edge). K and P are two different room drawings, so K8 -> P1 is a hard cut with the jamb kept at the same x.
+- v9.1 notes from Sourabh (2026-10-27): the peek at 70%, she takes only about half the screen (the half-frame rule
+  holds for the peek too; only the rush fills the frame). Do not show her for the first second: the empty dark room,
+  then the first lightning shows her. Built as v9.2/v9.3 (the empty room lifted so frame 0 is not a black screen).

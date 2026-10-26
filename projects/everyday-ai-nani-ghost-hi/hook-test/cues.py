@@ -46,7 +46,7 @@ def version_cues(voice):
     def n(pat):
         return len(pat) / FPS
     c = {"dark": 0.0}
-    c["s1"] = 0.0                             # strike 1, far (H1), lit on frame 0
+    c["s1"] = 1.0                             # v9.2 (Sourabh): 1 s of the dark empty room, then strike 1 shows her (H1)
     c["s2"] = c["s1"] + n(FAR) + 0.12         # mid (H2) at about 0.35 s
     c["s3"] = c["s2"] + n(MID) + 0.4          # close (H3)
     c["leave"] = c["s3"] + n(CLOSE) + 0.15    # in the dark, H3's dark frame decays to the empty room (H4's dark)
