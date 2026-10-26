@@ -1,5 +1,13 @@
 # State
 
+## START HERE (session closed 2026-10-26, on `main`, clean)
+
+- Next session: Sourabh starts something new (he will say what). Branch from `main` for it.
+- Lead character: phase 1 = LoRA klein-v1 (backed up on HF `lead/klein-v1/`). Phase 2 (aged master
+  `brand/characters/lead/master-face-phase2.png`, new 36-image face set, klein-v3) waits until he asks; plan below.
+- Pages: klein-v2 test and age fixes https://claude.ai/artifact/SVDRkWzfzUYB1suFye7V9Q
+- Disk: ~10 GB free; klein-v1/v2 in-between checkpoints and optimizer.pt files (local, ~1 GB) can go if space is needed.
+
 ## 2026-10-26: character branch MERGED into main
 
 - `character/main-character-development` merged (Sourabh): lead work (LoRAs, klein-v1/v2, Ten minute v4, voice tests,
