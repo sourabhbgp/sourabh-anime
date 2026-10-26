@@ -52,3 +52,5 @@
 - v9.3 notes (2026-10-27): keep the hand size CONSTANT across the grab -> peek cut (the K fist was huge, the P hand
   small): the grab is being redrawn at the peek's scale in the peek's room (grid K4). First strike: she stands back in
   the dark of the doorway where the diya was, and no diya (removed locally from H4, L1 being redrawn: grid L1b).
+- v9.4 note (2026-10-27): 3 to 6 s (the dark hold, the grip holds, the peek) took too long; he wants 1.5 to 2 s.
+  v9.5: dark room to her eye 2.47 s -> 1.49 s (holds cut, the drawn motion kept). Horror pacing: the creep is quick.

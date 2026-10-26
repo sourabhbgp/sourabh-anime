@@ -51,22 +51,20 @@ def version_cues(voice):
     c["s3"] = c["s2"] + n(MID) + 0.4          # close (H3)
     c["leave"] = c["s3"] + n(CLOSE) + 0.15    # in the dark, H3's dark frame decays to the empty room (H4's dark)
     c["leave_end"] = c["leave"] + 0.3
-    c["j1"] = c["leave_end"] + 0.6            # the dark empty room held 0.6 s (slow push, near silence)
-    # v8.4: the hand-drawn grab K1..K8, on twos: K1 to K5 four video frames each (2-frame soft dissolves between),
-    # K5 held 0.3 s, K6 (the squeeze) 0.4 s, K7 0.3 s, then K8 (the pull, 8 px right over 6 frames) held into the peek
-    # v8.5: a little faster: K1 to K5 three frames each, holds about 20% shorter
+    # v9.5 (Sourabh 2026-10-27: 3 to 6 s, the hold and the peek, took too long; 1.5 to 2 s): the dark empty room 0.3 s,
+    # the grab on threes (K1 to K5 three frames each), short holds (K5 0.12, K6 0.15, K7 0.12, K8 0.2), P1 and P2 three
+    # frames each. Dark room to the eye: 2.47 s -> 1.49 s.
+    c["j1"] = c["leave_end"] + 0.3            # the dark empty room (slow push, near silence)
     c["k2"] = c["j1"] + 3 / FPS
     c["k3"] = c["k2"] + 3 / FPS
     c["k4"] = c["k3"] + 3 / FPS
     c["k5"] = c["k4"] + 3 / FPS
-    c["k6"] = c["k5"] + 0.25
-    c["k7"] = c["k6"] + 0.3
-    c["k8"] = c["k7"] + 0.25
-    # v8.7: the peek drawn with the hand, P1..P4 played like the K frames: P1 (hair edge), P2 (top of head) four
-    # frames each, P3 (half face, the white eye) on the lightning, held; then P4 (slight tilt)
-    c["j4"] = c["k8"] + 0.4                   # P1
-    c["p2"] = c["j4"] + 4 / FPS
-    c["peek"] = c["p2"] + 4 / FPS             # P3: the eye, the lightning pulses
+    c["k6"] = c["k5"] + 0.12
+    c["k7"] = c["k6"] + 0.15
+    c["k8"] = c["k7"] + 0.12
+    c["j4"] = c["k8"] + 0.2                   # P1
+    c["p2"] = c["j4"] + 3 / FPS
+    c["peek"] = c["p2"] + 3 / FPS             # P3: the eye, the lightning pulses
     c["p4"] = c["peek"] + 0.5
     c["line"] = c["peek"] + 0.3               # "Beta..." 0.3 s after the eye
     c = {k: fr(v) for k, v in c.items()}
