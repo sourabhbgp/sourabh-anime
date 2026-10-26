@@ -49,3 +49,6 @@
 - v9.1 notes from Sourabh (2026-10-27): the peek at 70%, she takes only about half the screen (the half-frame rule
   holds for the peek too; only the rush fills the frame). Do not show her for the first second: the empty dark room,
   then the first lightning shows her. Built as v9.2/v9.3 (the empty room lifted so frame 0 is not a black screen).
+- v9.3 notes (2026-10-27): keep the hand size CONSTANT across the grab -> peek cut (the K fist was huge, the P hand
+  small): the grab is being redrawn at the peek's scale in the peek's room (grid K4). First strike: she stands back in
+  the dark of the doorway where the diya was, and no diya (removed locally from H4, L1 being redrawn: grid L1b).
