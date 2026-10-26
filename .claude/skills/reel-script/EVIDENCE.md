@@ -282,3 +282,11 @@ repetition; S7 writers/critics method causes approval; Codex second brain; first
   hai", "Har ghar mein ek bada kurta" rejected; "Apne bechare ke saath share karo" liked; his edit "Ghar ke bechare";
   he wanted the spoken "comment karo" kept. Final: "Ghar ke bechare ke saath share karo. Aapka kab fit hua? Comment
   karo, aur follow karo."
+
+## 2026-10-27, YouTube intro opening (comment-pile beat)
+- Rejected: "Gaali bhi di... aur follow bhi kar liya?" ("i do not like this line").
+- His correction: "no one hates him, they hate the character". Never frame the lead as hated by viewers; the anger was
+  at the old character's act in the story. The lead is the hero: he enjoys the chaos.
+- His beat: buried in the comments, sees followers and every video's views climb, mischievous smile, "Ab toh lagta
+  hai... viral ho jaunga." (understatement joke: the numbers must peak on screen before the line).
+- Then trimmed by him: "Ab toh... viral ho jaunga." ("ho jaunga" = not famous yet; the numbers on screen say otherwise).

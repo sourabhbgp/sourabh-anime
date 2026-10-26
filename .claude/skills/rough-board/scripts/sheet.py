@@ -93,9 +93,15 @@ def layer(L):
         return f'<div class="mg nametag"><b>{E(L["text"])}</b><span>{E(L.get("sub", ""))}</span></div>'
     if t == "pause":  # film freeze, not a sticker: dark yellow tint, big see-through pause icon, stopped player bar
         at = L.get("at", 38)
+        views = f'<div class="mg pzviews">{E(L["views"])}</div>' if L.get("views") else ""
         icon = "" if L.get("icon") is False else '<div class="mg pzicon"><i></i><i></i></div>'
         return (f'<div class="mg pztint" style="opacity:{L.get("tint", 1)}"></div>{icon}'
-                f'<div class="mg pzbar"><b style="width:{at}%"></b><s style="left:{at}%"></s></div>')
+                f'<div class="mg pzbar"><b style="width:{at}%"></b><s style="left:{at}%"></s></div>{views}')
+    if t == "stats":  # same glass style as the pause: the paused player's own numbers, not a sticker
+        rows = "".join(f'<div class="r"><span>{E(a)}</span><b>{E(b)}</b></div>' for a, b in L.get("rows", []))
+        head = (f'<div class="hd"><span>{E(L["head"][0])}</span><b>{E(L["head"][1])}</b></div>' if L.get("head") else "")
+        side = "left:3%;right:auto" if L.get("side") == "left" else ""
+        return f'<div class="mg pzstats" style="top:{L.get("y", 8)}%;{side}">{head}{rows}</div>'
     if t == "slate":
         return f'<div class="mg slate"><i></i><span>{E(L["text"])}</span></div>'
     return ""
@@ -153,6 +159,10 @@ article{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:16p
 .mg.pzicon{left:50%;top:46%;width:16%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:rgba(255,255,255,.16);border:2px solid rgba(255,255,255,.55);backdrop-filter:blur(2px);display:flex;gap:9%;align-items:center;justify-content:center}
 .mg.pzicon i{display:block;width:12%;height:42%;background:rgba(255,255,255,.85);border-radius:2px}
 .mg.pzbar{left:4%;right:4%;bottom:5%;height:4px;background:rgba(255,255,255,.3);border-radius:2px}
+.mg.pzviews{left:4%;bottom:8%;font:600 13px/1.4 system-ui,sans-serif;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.mg.pzstats{right:3%;width:34%;background:rgba(20,18,10,.42);border:1px solid rgba(255,255,255,.35);border-radius:12px;backdrop-filter:blur(3px);padding:8px 10px;color:#fff;font:12px/1.5 system-ui,sans-serif}
+.mg.pzstats .hd{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid rgba(255,255,255,.25);padding-bottom:4px;margin-bottom:4px}
+.mg.pzstats .hd b{font-size:20px;color:#f0b429}.mg.pzstats .r{display:flex;justify-content:space-between;gap:8px}.mg.pzstats .r b{color:#f0b429}
 .mg.pzbar b{position:absolute;left:0;top:0;bottom:0;background:#f0b429;border-radius:2px}
 .mg.pzbar s{position:absolute;top:50%;width:12px;height:12px;margin:-6px 0 0 -6px;background:#f0b429;border-radius:50%}
 .card{display:flex;align-items:flex-start;gap:1.2cqw;width:27%;background:#fff;color:#111;border-radius:1.4cqw;padding:1.1cqw 1.3cqw;box-shadow:0 .8cqw 2cqw rgba(0,0,0,.5)}
