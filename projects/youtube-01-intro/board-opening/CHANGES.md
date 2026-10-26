@@ -1,0 +1,29 @@
+# Opening board changes ("Public demand", script `../script-opening/MERGED-v2.md`)
+
+## Round 1 (2026-10-26)
+- 20 cuts (O01 to O20, 52.2 s) from MERGED-v2. Door, side table and comments as in the script.
+- First pass was drawn in the hook A ChatGPT room. Sourabh: the room must be the SAME room as the posted part 1 video.
+  That pass is kept locally in `frames/old-room/` only for comparison.
+- So the anchors are now ChatGPT pencil redraws of the real S5 panels (`refs/room-real-grid.png`, cut into
+  `room-empty`, `room-old-shout`, `room-old-space`, `room-reverse`). The old Sourabh now has his real part 1 look (curly
+  hair, navy tee, grey striped track pants, headphones half on, keyboard and mouse, not a game controller). The table he
+  lifts is the real bedside table by the bed; Mummy's shadow comes through the door in the back wall.
+- Every cut redrawn locally (klein 4B + lead LoRA) as an edit of those anchors. The sheet fills in live
+  (`sheet.py --watch`); verdicts in `checks.json`.
+
+## Round 2 (2026-10-26/27)
+- Real-room pass checked frame by frame; failures (tender pat, plank instead of the bedside table, Mummy drawn in full,
+  roles swapped, third hand, tears twice on O11) redrawn on ChatGPT key moments (`refs/keys-grid.png`), still local frames.
+- Sourabh: no sticker info until he says so. PAUSED bar, view/follower counters and the slap counter removed.
+- Sourabh: the pause is the key action. New beats from ChatGPT staging (`refs/pause-grid.png`): O01b he appears in the
+  doorway, O02 finger up to camera, O02b fingertip taps the lens (ripples; the film freeze lands here: dark yellow tint,
+  see-through pause icon, stopped player bar), O02c the frozen room (pen, water, cable in mid-air) as he strolls in.
+  The pause holds through O03 and O04 and lifts in O08. 23 cuts, 55.2 s, all passing.
+
+## Round 3 (2026-10-27): every frame ChatGPT
+- Sourabh: ChatGPT only, the board included; the local model is parked (its quality and faces do not match).
+- 24 cuts, 56.0 s, all ChatGPT: the pause grid (O01b to O02c), the key-moment grid (O09, O12, O13, O14) and four new
+  grids `chatgpt/grid-A..D.png` (O01, O03 to O08, O10, O11, O15 to O20). All passed first time; O11 finally dry-eyed.
+- New cut O20b: his hand closes over the lens, straight into the comment section.
+- The sheet labels every frame with its model (`sources.json`); the earlier local frames sit beside them as small
+  "Local" versions for comparison.
