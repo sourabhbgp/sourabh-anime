@@ -12,6 +12,11 @@
   face itself reads young; klein-v1 looks 19 because it drifted from it. Backup if ever needed: aged-master options
   (ChatGPT, 4 steps of aging, eyes/hair kept) in `lab/open-image/train/lead/klein-v2-test/master-aged-options-r1.png`
   (local); a retrain would re-age the 36 images from a chosen one. Prompt-only age fixes (age-a/b/c) rendered, not reviewed.
+- **Phases (Sourabh 2026-10-26):** PHASE 1 = klein-v1 as the lead LoRA, now. PHASE 2 (later, maybe tonight; he will say
+  when) = new master `brand/characters/lead/master-face-phase2.png` (top-right panel of the aged round, local). Plan:
+  redraw the 36-image face set from it in ChatGPT (11 angles, ~24 expressions, ringer tee; 2x2 grids, ~10 generations),
+  check each (eyes, teeth, no stickers, same face), train klein-v3 on Modal (~$1), test vs klein-v1. My caveats: it reads
+  ~18, so push the jaw slightly older while redrawing; the fringe strand touches the gold eye (rule: never cover it).
 - **Open:** back up klein-v1 to HF.
 
 ## Session 2026-10-26 (branch `character/main-character-development`): image models, klein LoRA, Ten minute v4, hair-wind skill
