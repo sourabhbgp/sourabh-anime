@@ -1,5 +1,29 @@
 # Hook test: Nani at the edge of your screen (2026-10-26, v8.7)
 
+## FINAL: v9.8 (Sourabh, 2026-10-27): `out/hook-test-v9.8.mp4` (10.93 s)
+
+The sections further down describe v8.7 and are history. The final as built (one clock: `cues.py`):
+
+| t (s) | Picture | Sound |
+|---|---|---|
+| 0.00 | the dark EMPTY room (H4 with the diya painted out, lifted to luma about 17), slow push | room tone + rain, no thunder |
+| 1.00 | strike 1 (FAR): she stands back inside the dark doorway where the diya was (L1 = L1b-2) | thunder1, cut after its flash |
+| 1.90 | r2: a brighter flash, the same doorway position | thunder5, the second, stronger roar |
+| 2.70 | strike 2 (MID, L2) | thunder3 |
+| 3.40 | strike 3 (CLOSE, L3) at the bed; she fades in the dark | thunder4, its roll gone by the fingers |
+| 4.50 | the clean new room (grid K4's room, right side from P1), K1 fingertips rise | room tone only |
+| 4.60 to 5.27 | K2 to K8: the open hand, touch, curl, grip at the jamb (hard cuts, on threes, short holds) | |
+| 5.47 to 5.67 | P1, P2, P3 (the eye on a silent lightning pulse); P4 at 6.17. Peek at 70%, she takes about half the screen | room tone only (no peek thunder) |
+| 5.97 | (P3) | "Beta..." |
+| 7.40 / 7.53 | the rush onto her eye / the hit | the only hit |
+| 7.73 | black, the laugh x3; 8.73 rewind; 9.73 "3 din pehle..." | laugh, its tail reversed under the rewind |
+
+Layout: K and P panels play in one layout (P at 70%, K at 0.86 of that so the hand keeps its size), placed by the room,
+the jamb fixed as the screen edge; the old K3 room fills above the panels with a 90 px seam (`matte.py`, `render_hook.py`
+`kp_frame`). Every drawing change is a hard cut. No diya anywhere. Every thunder crack lands on its flash; no thunder
+without light. Rejected along the way: v9.6 (roars without flashes, thunder from frame 0), v9.9 (strikes spaced 1.4 s,
+13.1 s long). Known open items: the eye's slight halo, K1's fingertips under the bottom bar for a few frames.
+
 Sourabh's hook, built as a test before any script. Goal: the VIEWER gets scared; Nani whispers "Beta..." to the person
 holding the phone, and the hook ends on her low laugh three times, going away. Output: `out/hook-test-v8.7.mp4` (9.57 s).
 

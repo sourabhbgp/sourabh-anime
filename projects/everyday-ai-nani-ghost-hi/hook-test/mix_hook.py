@@ -9,7 +9,7 @@ Master (plan section 4): NO loudness normalisation; fixed gains, then only a tru
 ceiling about -1.5 dBTP). Expect about -20 LUFS integrated with a wide LRA: a horror level.
 Run from the repo root:
   .venv-parler/bin/python projects/everyday-ai-nani-ghost-hi/hook-test/mix_hook.py
-Writes out/hook-test-v9.9-mix.wav (48 kHz stereo) and prints the placed cues and the loudness.
+Writes out/hook-test-v9.8-mix.wav (48 kHz stereo) and prints the placed cues and the loudness.
 """
 import re
 import subprocess
@@ -88,17 +88,22 @@ def version(c, voice_path, log):
     r *= ramp(len(r), [(0, 0), (c["leave"], 0), (c["j1"], -40)])
     put("rain_window", r, 0.0, G["rain"] + AMB_LIFT, fade_out=0.03, note="fades out over the dark empty room")
     # thunder on the room strikes: every crack lands on its own flash (v9.8, Sourabh: no thunder without a flash that
-    # shows her). v9.9: each roll plays out to the next crack (1.4 to 1.5 s later), fading only in the 0.15 s
-    # under it; the close strike's roll dies out in the dark before the fingers. r2 (v9.8): the second, stronger roar, its own flash and its
+    # shows her). After each flash it fades to -20 dB (the next crack masks the rest), except the close strike's
+    # roll, which dies out in the dark before the fingers. r2 (v9.8): the second, stronger roar, its own flash and its
     # own recording (thunder5); every thunder in the hook is a different event of the source, none reused.
-    strikes = [("s1", "thunder1", G["t1"], "far; its roll plays out"),
-               ("r2", "thunder5", G["t5"], "the second, stronger roar: low crack on its flash, its roll plays out"),
+    strikes = [("s1", "thunder1", G["t1"], "far; cut after its flash, as v9.5"),
+               ("r2", "thunder5", G["t5"], "the second, stronger roar: low crack on its flash, short roll"),
                ("s2", "thunder3", G["t3"], "mid"),
                ("s3", "thunder4", G["t4"] - 4.5, "close; its roll gone by the fingers")]
     for i, (cue, snd, g, note) in enumerate(strikes):
         nxt = c[strikes[i + 1][0]] + 0.03 if i + 1 < len(strikes) else c["j1"]
         x = bite(S[snd])
-        if cue == "s3":  # v9.9: s1, r2, s2 roll uncut; only a 0.15 s fade under the next crack, which masks it
+        if cue == "r2":  # the roll carries 0.45 s, then sinks so strike 2's crack lands out of a near-quiet dip
+            x = x * ramp(len(x), [(0, 0), (0.45, 0), (c["s2"] - c[cue] - 0.12, -20), (99, -20)])
+        elif cue != "s3":
+            lit = len({"s1": cues.FAR, "s2": cues.MID}[cue]) / FPS
+            x = x * ramp(len(x), [(0, 0), (lit - 0.05, 0), (lit + 0.07, -20), (99, -20)])
+        else:
             x = x * ramp(len(x), [(0, 0), (c["leave"] - c[cue], 0), (c["j1"] - c[cue], -40)])
         put(snd, x, c[cue], g + AMB_LIFT, until=nxt, fade_out=0.15 if i + 1 < len(strikes) else 0.1, note=note)
     # v9.8 (Sourabh 2026-10-27): no thunder on the peek; room tone only into "Beta..."
@@ -148,8 +153,8 @@ def main():
         rows += [(s["start"] + t, t, s["version"], n, g, note) for t, n, g, note in log]
     mono = mono[: int(round(total * SR))]
     OUT.mkdir(exist_ok=True)
-    pre = OUT / "hook-test-v9.9-premix.wav"
-    final = OUT / "hook-test-v9.9-mix.wav"
+    pre = OUT / "hook-test-v9.8-premix.wav"
+    final = OUT / "hook-test-v9.8-mix.wav"
 
     def master(gain_db):
         wavfile.write(pre, SR, np.stack([mono, mono], 1).astype(np.float32) * db(gain_db))

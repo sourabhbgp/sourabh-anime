@@ -257,7 +257,7 @@ JROOM_FRAME = np.asarray(JROOM.transform((W, H), Image.AFFINE, (1 / SJ, 0, 0, 0,
                                          resample=Image.BICUBIC)).astype(np.float32)
 
 
-VERSION = "v9.9"
+VERSION = "v9.7"
 
 
 def compose_hook(cc, t, fidx):
@@ -309,7 +309,7 @@ def compose_hook(cc, t, fidx):
     if t < cc["j1"]:
         # one slow push across the room, through the dark empty hold; v9.2: 3% more in the empty first second so the
         # opening visibly moves (QA v9.2: it read as a still black frame)
-        zoom = 1.0 + 0.03 * min(t, cc["s1"]) / max(cc["s1"], 1e-6) + 0.06 * t / 4.5  # v9.9: the push keeps v9.8's speed (j1 was 4.5 s) now the strikes are spread out
+        zoom = 1.0 + 0.03 * min(t, cc["s1"]) / max(cc["s1"], 1e-6) + 0.06 * t / cc["j1"]
         plate, lvl = strike_at(cc, t)
         content = a_panel(plate + "-dark", W, H, zoom, 0.0)
         if t < cc["s1"]:

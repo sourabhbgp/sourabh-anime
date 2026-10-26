@@ -1,5 +1,5 @@
 #!/bin/bash
-# Full hook test build: grade/matte, UI, cues, picture, sound, mux -> out/hook-test-v9.9.mp4 (sounds: media/sfx/hook-v2 from make_sfx_v2.py)
+# Full hook test build: grade/matte, UI, cues, picture, sound, mux -> out/hook-test-v9.8.mp4 (sounds: media/sfx/hook-v2 from make_sfx_v2.py)
 # Run from the repo root: projects/everyday-ai-nani-ghost-hi/hook-test/mux_hook.sh [--mux-only]
 set -e
 H="$(cd "$(dirname "$0")" && pwd)"
@@ -12,6 +12,6 @@ if [ "$1" != "--mux-only" ]; then
   "$PY" "$H/render_hook.py"
 fi
 "$PY" "$H/mix_hook.py"
-ffmpeg -y -loglevel error -i "$OUT/hook-test-v9.9-picture.mp4" -i "$OUT/hook-test-v9.9-mix.wav" \
-  -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -shortest -movflags +faststart "$OUT/hook-test-v9.9.mp4"
-ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,bit_rate,duration -of compact "$OUT/hook-test-v9.9.mp4"
+ffmpeg -y -loglevel error -i "$OUT/hook-test-v9.8-picture.mp4" -i "$OUT/hook-test-v9.8-mix.wav" \
+  -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -shortest -movflags +faststart "$OUT/hook-test-v9.8.mp4"
+ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,bit_rate,duration -of compact "$OUT/hook-test-v9.8.mp4"
