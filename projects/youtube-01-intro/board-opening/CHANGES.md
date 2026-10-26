@@ -44,3 +44,4 @@
   reads it ("Main to pehle Saurabh ko 2 rapte maarti", 5.4K likes), smile gone; O07e he turns to the frozen old one,
   sly. The pause lifts on O08. ChatGPT grid `chatgpt/grid-F.png`. 28 cuts, 60.4 s.
 - The yellow stats panel is a board placeholder; the final motion design gets its own style frames.
+- Sourabh: no "most liked" claim (the real #1 is a different comment, 12.5K). The swipe tidies the flood; one random stray card sticks to his face.
