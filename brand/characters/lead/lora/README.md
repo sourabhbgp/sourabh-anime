@@ -22,6 +22,16 @@ everything else (config, script, captions, checksums) is in git, so any version 
 - Known limits: hands in two-hand poses, full body (no such training images); daylight at step 1500 turns
   the brown eye amber.
 
+## Learnings, klein-v2 (2026-10-26)
+- A face-only LoRA copies the master's AGE faithfully: v2 looked 15-16 because `master-face.png` itself reads young.
+  klein-v1 looked 19 only because its full-body data pulled it away from the master.
+- Prompt wording, LoRA strength 0.8, or mixing in klein-v1 (0.7 + 0.4) did NOT age v2: blush and soft cheeks stayed.
+  Age has to be fixed in the training images (phase 2: `../master-face-phase2.png`).
+- What v2 did well: no navy-shirt leak although all 36 images wear it (captions named it), eyes right 5/5 at step 2500,
+  full body held with a fit reference. With 36 images, step 1500 lost the gold eye in the full-body shot.
+- One image cannot train a LoRA (it learns that one pose and smile); ~36 across angles and expressions is the working set.
+- mflux, two LoRAs at once: `--lora-paths A B --lora-scales 0.7 0.4`.
+
 ## Rules
 - Never overwrite a version folder. A new training = new folder (v2, v3) + a new row above.
 - Record the parent: v2 starts from the v1 dataset plus what was added, so v1 can always be rebuilt.

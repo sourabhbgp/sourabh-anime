@@ -85,7 +85,8 @@ Write one line per panel in ART-MAP: who holds what, how, pass/fail.
 
 - Confirm the account name shown in ChatGPT (bottom left) before generating. If it is not the one the brief names, stop.
 - Plus caps at roughly 40 images per day; free gives 2 to 3. On a cap, report the exact message and reset time.
-- Download only after the new image's alt appears; send with the Send button, not Return.
+- Download only after the new image's alt appears; send with the Send button, not Return. Type the prompt as ONE
+  paragraph: a line break in typed text is a Return and sends the prompt half-written (2026-10-26).
 
 ## Red flags: stop and re-read this skill
 
