@@ -1,0 +1,122 @@
+"""One timing source for picture AND sound of the hook test (HOOK-TEST.md timeline).
+
+render_hook.py and mix_hook.py both import this. Run it to print the cue table and write cues.json:
+  .venv-parler/bin/python projects/everyday-ai-nani-ghost-hi/hook-test/cues.py
+"""
+import json
+import wave
+from pathlib import Path
+
+P = Path(__file__).resolve().parents[1]
+FPS = 30
+LABEL = 1.0  # "Version A" / "Version B" card before each version (comparison file only)
+# v4.1 (Sourabh, 2026-10-26): ONE version, her only line is a whispered "Beta..." (no label cards)
+VERSIONS = [
+    ("beta", "media/voice/hook/ghost-beta.wav", None),
+]
+WORD_END = 0.82  # "Beta..." ends here in ghost-beta.wav; the rain and dread bed cut right after it
+# the ending: her low malicious laugh three times, going away (Sourabh 2026-10-26). One constant: he picks the take.
+LAUGH = "media/sfx/hook-v2/laugh/laugh-3b-triple.wav"  # Sourabh's pick (CC0): three laughs back to back, each quieter and farther
+# v5 lightning flicker patterns (fraction of the lit picture per frame; above 1 = overexposed toward white),
+# from the taste review; each strike then holds the position's own dark frame
+# v7.1 (Sourabh: the flashes looked like a floodlight): the peak is a cold blue brightening of the drawn light, at
+# most 1.1x; only the close strike gets one brief brighter frame
+FAR = [1.1, 0.2, 0.9, 0.45, 0.30, 0.20, 0.14]                     # 2 pulses
+MID = [1.1, 0.2, 0.9, 0.1, 0.6, 0.45, 0.30, 0.20, 0.14]           # 3 pulses
+CLOSE = [1.3, 0.75, 0.35, 0.15, 0.55, 0.25, 0.12, 0.40, 0.20, 0.14]  # 1 brief brighter frame + 2 aftershocks
+
+
+def wav_dur(path):
+    with wave.open(str(P / path)) as w:
+        return w.getnframes() / w.getframerate()
+
+
+def fr(t):
+    """snap a time to the frame grid so picture cuts and sound cues share one clock"""
+    return int(t * FPS + 0.5 + 1e-9) / FPS
+
+
+def version_cues(voice):
+    """v8 (coordinator + Sourabh, 2026-10-26): full screen the whole time. Lightning in the room (H1, H2, H3), she leaves
+    in the dark, the dark empty room, then her fingers round the LEFT edge of the screen (J1, J2, J3: the screen's edge is
+    the viewer's phone), her face peeks (J4), "Beta...", silence, the rush onto her eye, the hit, black, the laugh,
+    the rewind, "3 din pehle..." """
+    line_len = wav_dur(voice)
+
+    def n(pat):
+        return len(pat) / FPS
+    c = {"dark": 0.0}
+    c["s1"] = 0.0                             # strike 1, far (H1), lit on frame 0
+    c["s2"] = c["s1"] + n(FAR) + 0.12         # mid (H2) at about 0.35 s
+    c["s3"] = c["s2"] + n(MID) + 0.4          # close (H3)
+    c["leave"] = c["s3"] + n(CLOSE) + 0.15    # in the dark, H3's dark frame decays to the empty room (H4's dark)
+    c["leave_end"] = c["leave"] + 0.3
+    c["j1"] = c["leave_end"] + 0.6            # the dark empty room held 0.6 s (slow push, near silence)
+    # v8.4: the hand-drawn grab K1..K8, on twos: K1 to K5 four video frames each (2-frame soft dissolves between),
+    # K5 held 0.3 s, K6 (the squeeze) 0.4 s, K7 0.3 s, then K8 (the pull, 8 px right over 6 frames) held into the peek
+    # v8.5: a little faster: K1 to K5 three frames each, holds about 20% shorter
+    c["k2"] = c["j1"] + 3 / FPS
+    c["k3"] = c["k2"] + 3 / FPS
+    c["k4"] = c["k3"] + 3 / FPS
+    c["k5"] = c["k4"] + 3 / FPS
+    c["k6"] = c["k5"] + 0.25
+    c["k7"] = c["k6"] + 0.3
+    c["k8"] = c["k7"] + 0.25
+    # v8.7: the peek drawn with the hand, P1..P4 played like the K frames: P1 (hair edge), P2 (top of head) four
+    # frames each, P3 (half face, the white eye) on the lightning, held; then P4 (slight tilt)
+    c["j4"] = c["k8"] + 0.4                   # P1
+    c["p2"] = c["j4"] + 4 / FPS
+    c["peek"] = c["p2"] + 4 / FPS             # P3: the eye, the lightning pulses
+    c["p4"] = c["peek"] + 0.5
+    c["line"] = c["peek"] + 0.3               # "Beta..." 0.3 s after the eye
+    c = {k: fr(v) for k, v in c.items()}
+    c["line_end"] = fr(c["line"] + min(line_len, WORD_END + 0.05))
+    c["rush"] = fr(c["line_end"] + 0.55)      # 0.55 s of silence, the push on her eye still creeping
+    c["hit"] = fr(c["rush"] + 4 / FPS)        # 4 accelerating zoom frames onto her eye; the hit on the next (last)
+    c["black"] = fr(c["hit"] + 6 / FPS)       # 6-frame hold with 2 frames of shake, then black (with grain)
+    c["laugh"] = fr(c["black"] - 1 / FPS)     # the three laughs (not respaced) from the hold's last frame
+    c["rewind"] = fr(c["black"] + 1.0)
+    c["din"] = fr(c["rewind"] + 1.0)
+    c["end"] = fr(c["din"] + 1.2)
+    return c
+
+
+def timeline():
+    """global segments of the comparison file: [(kind, start, end, version, cues)]"""
+    segs, t = [], 0.0
+    for name, voice, label in VERSIONS:
+        if label:
+            segs.append({"kind": "label", "start": t, "end": t + LABEL, "png": label})
+            t += LABEL
+        c = version_cues(voice)
+        segs.append({"kind": "hook", "start": t, "end": t + c["end"], "version": name, "voice": voice, "cues": c})
+        t += c["end"]
+    return segs, fr(t)
+
+
+SOUND_CUES = [  # display only (the mix is built by mix_hook.py); gains in dB
+    ("dark", "room_tone + rain", -22, "the floor; rain fades out over the dark empty room"),
+    ("s1", "thunder1", -12, "far"),
+    ("s2", "thunder3", -8, "mid"),
+    ("s3", "thunder4", -9.5, "close; its roll fades out in the dark"),
+    ("j1", "room tone only", 0, "the fingers: no effect"),
+    ("line", "voice (dry, highpass 120 Hz)", -5, "Beta..."),
+    ("hit", "hit_rush", 0, "on the last zoom frame; cut dead at black"),
+    ("laugh", "laugh x3", -1, "laugh-3b-triple"),
+]
+
+
+if __name__ == "__main__":
+    segs, total = timeline()
+    out = {"fps": FPS, "total": total, "segments": segs}
+    (Path(__file__).parent / "cues.json").write_text(json.dumps(out, indent=1))
+    for s in segs:
+        if s["kind"] != "hook":
+            print(f"{s['start']:6.2f}  label card {s['png']}")
+            continue
+        c = s["cues"]
+        print(f"--- version {s['version']} starts {s['start']:.2f} s (global) ---")
+        for k, v in sorted(c.items(), key=lambda kv: kv[1]):
+            snd = [f"{n} {g:+g} dB" for (cn, n, g, _) in SOUND_CUES if cn == k]
+            print(f"{s['start'] + v:6.2f}  (local {v:5.2f})  {k:10s} {', '.join(snd)}")
+    print(f"total {total:.2f} s")

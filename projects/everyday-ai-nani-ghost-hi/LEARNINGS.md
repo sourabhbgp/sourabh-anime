@@ -1,0 +1,43 @@
+# Learnings: reel seven, Nani ghost (horror experiment)
+
+## 2026-10-26: idea and hook test
+
+- Sourabh wants to try horror: every emotion so far (funny, informative, sad) has been tried, and reel six "Agli
+  Diwali" went viral (people remix its audio and react to it). Idea: ghost Nani, "Diwali pe aa jaun?".
+- My push back: a scary Nani risks mocking the woman viewers cried over; one joke unless the scares escalate and
+  turn; no AI again. Proposed guilt horror (scary 80%, warm turn). He kept the experiment open: hook first, decide
+  after seeing it.
+- His hook: POV of the viewer (Nani scares the person holding the phone, not Beta), doorway jump cuts closer, then the
+  "pop out of phone" trend in a horror way: hand, hands, head over the edge of a reel, head tilts 45, eyes down,
+  "Beta... aa jao", then a rewind to what happened before.
+- Rebuilt reel UI is allowed (our own drawing, no logo); filming the real app is not.
+- Deliberate framing exception: the pop-out head shots and the face rush fill the frame, for the scare only.
+- Worktree setup: the heavy tool folders (.venv-voice, .venv-parler, scripts/node_modules) are symlinked from the main
+  checkout and ignored; .env copied.
+- Hook test v1 REJECTED by Sourabh (2026-10-26): it opened inside a small reel card with the UI from frame 0 and a
+  round glow around it ("looks like a bubble", funny not horror). His rule: open as a NORMAL full-screen scene like
+  every earlier reel; the reel card exists only after the picture is slowly pushed back, right before she comes out.
+  Lightning with thunder instead of firecrackers. Lesson for me: I showed him a render with a layout flaw I had already
+  seen (small card, empty top) instead of fixing it first; check the opening against earlier reels before he sees it.
+- v3 notes from Sourabh (2026-10-26): (1) no comic or "transition" sound effects inside horror: the synthesized
+  creak, pitch-drop slam, tear, stinger and whirr read as funny. Horror sound = room tone, real-sounding thunder,
+  the whisper, silence, and one broadband hit. (2) The pop-out trend is a FULL-WIDTH feed post (header, image, action
+  row, likes, caption) with the person bigger than the image breaking over its edges, not a small reel card. He
+  sent two real examples (a Nescafe post and a "How to create this" tutorial post).
+- Sourabh (2026-10-26): the ghost barely talks. The hook's only voice is one whispered "Beta..."; no "aa jao", no
+  "is Diwali aa jaun". Fewer words, more silence. Carry this into the script: ghost Nani speaks rarely and briefly.
+- v4.1 (2026-10-26): "definitely better", but not fluent enough. His lightning rule: she stands in the dark the whole
+  time and is visible ONLY while the flash lights the room; when it dies, that spot goes dark but she is still there
+  (the dark frame is the same picture with her, unlit), never a cut to the empty room. Transitions need work.
+- v7 (2026-10-26): the room flashes (E panels, drawn as warm sun through the window, graded cold) looked "like a
+  concert outside": bright shafts, glare, floodlight. Lightning art must be dim cold blue with the window-frame shadow
+  (the G panels' look), no sunbeams, shafts or flare; ask for it in the art prompt instead of grading sunlight.
+- v8.4 (2026-10-26): the hand-drawn 8-frame grab (K1-K8) is the right method for the grab. His notes: a little faster,
+  the hand smaller (upscaling it made it soft). Ghost look: milky WHITE eyes (no iris, not glowing), no dark lids,
+  almost all hair with only one eye showing. This overrides the research's "natural eyes" rule for this character.
+- He asked to fake Instagram's UI over the picture so she covers it; declined: the app always draws its UI on top,
+  positions differ per phone, counts change. The bare left screen edge is the place she comes out.
+- Grab direction (2026-10-26): she is INSIDE the screen climbing out, so her hand rises from the room and grips the
+  left edge with the PALM side toward the viewer (the gripping side); the nails and the back of the hand coming in from
+  outside read as backwards. Also: cutouts with straight edges (a chopped head top, a rectangular hair block, bangles
+  with no wrist) are seen at once; draw the hand and the head together, or use whole panels.

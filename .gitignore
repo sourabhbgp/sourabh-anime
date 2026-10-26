@@ -98,3 +98,8 @@ projects/*/media/sfx/*/src/
 brand/characters/lead/
 lab/open-image/
 lab/blender-anime/
+
+# worktrees symlink the heavy tool folders from the main checkout
+/.venv-voice
+/.venv-parler
+scripts/node_modules
