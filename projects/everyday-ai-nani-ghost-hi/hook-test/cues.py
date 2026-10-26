@@ -47,7 +47,10 @@ def version_cues(voice):
         return len(pat) / FPS
     c = {"dark": 0.0}
     c["s1"] = 1.0                             # v9.2 (Sourabh): 1 s of the dark empty room, then strike 1 shows her (H1)
-    c["s2"] = c["s1"] + n(FAR) + 0.12         # mid (H2) at about 0.35 s
+    # v9.6 (Sourabh 2026-10-27): between strike 1 and strike 2 the thunder roars twice, the first as before, the
+    # second stronger; she stays in her dark frame (the slow push) through both
+    c["r2"] = c["s1"] + 0.9                   # the second, stronger roar (sound only)
+    c["s2"] = c["r2"] + 0.8                   # mid (H2)
     c["s3"] = c["s2"] + n(MID) + 0.4          # close (H3)
     c["leave"] = c["s3"] + n(CLOSE) + 0.15    # in the dark, H3's dark frame decays to the empty room (H4's dark)
     c["leave_end"] = c["leave"] + 0.3

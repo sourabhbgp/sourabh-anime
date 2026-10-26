@@ -9,7 +9,7 @@ Master (plan section 4): NO loudness normalisation; fixed gains, then only a tru
 ceiling about -1.5 dBTP). Expect about -20 LUFS integrated with a wide LRA: a horror level.
 Run from the repo root:
   .venv-parler/bin/python projects/everyday-ai-nani-ghost-hi/hook-test/mix_hook.py
-Writes out/hook-test-v9.5-mix.wav (48 kHz stereo) and prints the placed cues and the loudness.
+Writes out/hook-test-v9.6-mix.wav (48 kHz stereo) and prints the placed cues and the loudness.
 """
 import re
 import subprocess
@@ -94,12 +94,21 @@ def version(c, voice_path, log):
     for i, (cue, snd, g, note) in enumerate(strikes):
         nxt = c[strikes[i + 1][0]] + 0.03 if i + 1 < len(strikes) else c["j1"]
         x = bite(S[snd])
-        if cue != "s3":
+        if cue == "s1":  # v9.6: the first roar rolls on (no cut after the flash) and fades out under the second
+            x = x * ramp(len(x), [(0, 0), (c["r2"] - c[cue], 0), (c["r2"] - c[cue] + 0.6, -20), (99, -20)])
+        elif cue != "s3":
             lit = len({"s1": cues.FAR, "s2": cues.MID}[cue]) / FPS
             x = x * ramp(len(x), [(0, 0), (lit - 0.05, 0), (lit + 0.07, -20), (99, -20)])
         else:
             x = x * ramp(len(x), [(0, 0), (c["leave"] - c[cue], 0), (c["j1"] - c[cue], -40)])
         put(snd, x, c[cue], g + AMB_LIFT, until=nxt, fade_out=0.15 if i + 1 < len(strikes) else 0.1, note=note)
+    # v9.6 (Sourabh): a strong roar from frame 0 over the empty dark room, before she is first seen; it gives way to
+    # strike 1's crack (thunder4: the other roars use thunder1/2/3)
+    put("thunder4 (opening roar)", bite(S["thunder4"]), 0.0, G["t1"] + 3 + AMB_LIFT, until=c["s1"] + 0.03,
+        fade_out=0.15, note="the opening roar, as strong as roar 2")
+    # v9.6: the second roar, stronger than the first, between strike 1 and strike 2 (no flash); it ducks under strike 2
+    put("thunder2 (roar 2)", bite(S["thunder2"]), c["r2"], G["t1"] + 3 + AMB_LIFT, until=c["s2"] + 0.03, fade_out=0.15,
+        note="the second roar, 3 dB over the first")
     # v8.1: a soft distant thunder with the lightning flicker on the peek (at least 7 dB under the hit)
     put("thunder2 (soft)", bite(S["thunder2"]), c["peek"], -16 + AMB_LIFT, until=c["line"], fade_out=0.12,
         note="distant, with the peek's lightning; ends before 'Beta'")
@@ -149,8 +158,8 @@ def main():
         rows += [(s["start"] + t, t, s["version"], n, g, note) for t, n, g, note in log]
     mono = mono[: int(round(total * SR))]
     OUT.mkdir(exist_ok=True)
-    pre = OUT / "hook-test-v9.5-premix.wav"
-    final = OUT / "hook-test-v9.5-mix.wav"
+    pre = OUT / "hook-test-v9.6-premix.wav"
+    final = OUT / "hook-test-v9.6-mix.wav"
 
     def master(gain_db):
         wavfile.write(pre, SR, np.stack([mono, mono], 1).astype(np.float32) * db(gain_db))
