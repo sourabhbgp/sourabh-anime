@@ -254,7 +254,7 @@ JROOM_FRAME = np.asarray(JROOM.transform((W, H), Image.AFFINE, (1 / SJ, 0, 0, 0,
                                          resample=Image.BICUBIC)).astype(np.float32)
 
 
-VERSION = "v9.0"
+VERSION = "v9.1"
 
 
 def compose_hook(cc, t, fidx):
@@ -338,11 +338,12 @@ def compose_hook(cc, t, fidx):
               [("j4", "P1"), ("p2", "P2"), ("peek", "P3"), ("p4", "P4")]
         cur = max(i for i, (c, n) in enumerate(seq) if t + 1e-6 >= cc[c])
         frame = kp_frame(seq[cur][1])
+        # hard cuts between drawings (v9.1, QA v9.0: 2-frame crossfades showed two hands, two heads, two eyes); only the
+        # first hand fades in over the clean K room
         nd = (t - cc[seq[cur][0]]) * FPS
-        if nd < 2:
+        if cur == 0 and nd < 2:
             w = (nd + 1) / 3.0
-            prev = kp_frame(seq[cur - 1][1]) if cur > 0 else kp_frame(None)
-            frame = prev * (1 - w) + frame * w
+            frame = kp_frame(None) * (1 - w) + frame * w
     else:
         frame = JROOM_FRAME.copy()
         ks = [f"k{i}" for i in range(2, 9)]

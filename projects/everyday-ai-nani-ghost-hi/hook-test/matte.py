@@ -450,14 +450,19 @@ def main():
     # alignment on the ROOM (window, wall, door: x 1150+), never on the hand or hair, which change every frame (v9.0
     # first try aligned on the left strip and shifted panels up to 145 px: black bars, the hand pushed off the edge).
     # K1..K8 share one room drawing (shifts of 0 to 7 px, to K5); P1..P4 share another, drawn closer (to P1). The two
-    # rooms do not match, so K8 -> P1 is a hard cut; P is moved left so its jamb (panel x about 140 to 196) lands on K's
-    # (about 50 to 88): the screen edge stays put across the cut.
+    # rooms do not match, so K8 -> P1 is a hard cut. x comes from the JAMB (the screen edge), y from the room: the
+    # room-only x moved the jamb 5 to 13 px (QA v9.0). K's jamb is found per panel; P's (left edge at panel x 137,
+    # measured on P2, the others' hair confuses the search) is moved onto K5's.
     from numpy.fft import fft2, ifft2
 
     def strip(im):
         g = lum(im)[40:700, 1150:1440]
         return (g - g.mean()) * np.hanning(g.shape[0])[:, None] * np.hanning(g.shape[1])[None, :]
-    P_JAMB_DX = -99.0
+    def jamb_left(im):
+        g = np.diff(lum(im)[60:330, :260].mean(0))
+        return int(np.argmax(g[20:]) + 20)
+    K_JAMB = jamb_left(full["K5"])
+    P_JAMB_DX = K_JAMB - 137.0
     shifts = {}
     for nm in names:
         ref = fft2(strip(full["K5" if nm[0] == "K" else "P1"]))
@@ -466,7 +471,7 @@ def main():
         y, x = np.unravel_index(r.argmax(), r.shape)
         y = y - r.shape[0] if y > r.shape[0] // 2 else y
         x = x - r.shape[1] if x > r.shape[1] // 2 else x
-        shifts[nm] = [float(x) + (P_JAMB_DX if nm[0] == "P" else 0.0), float(y)]
+        shifts[nm] = [P_JAMB_DX if nm[0] == "P" else float(K_JAMB - jamb_left(full[nm])), float(y)]
     (OUT / "KP-shifts.json").write_text(_json.dumps(shifts, indent=1))
     print("K/P shifts to K5 (x, y panel px):", shifts)
     for name, cut in (("J1s", 940.0), ("J2s", 1098.0)):  # the gaps between J3's fingers (measured row profile)
