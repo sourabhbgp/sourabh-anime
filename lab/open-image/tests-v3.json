@@ -1,0 +1,54 @@
+[
+ {
+  "id": "B2v3-son-mirror",
+  "engine": "klein",
+  "prompt": "The same boy, now seen from the side: he has turned left to face a tall wall mirror and frowns at his reflection, holding up the long yellow sleeves that hang past his hands. Only one boy, plus his reflection inside the mirror frame. Same shop. Full body, half the frame height. Keep the exact same hand-drawn cartoon art style, line work, colours and character designs as the reference.",
+  "refs": [
+   "refs/r3-beta-kurta.png"
+  ],
+  "w": 768,
+  "h": 1344
+ },
+ {
+  "id": "F3v3-cute-anime-skin",
+  "engine": "klein",
+  "prompt": "Redraw this young man as a cute modern Japanese anime character with cel shading: big shiny eyes, soft round cheeks, gentle smile, soft eyebrows. Keep his messy black hair, the mole on his left cheek, and his warm brown Indian skin, the same deep tan as the reference, colour #A86A3D, not pale and not peach. Head and shoulders, navy t-shirt, off-white background.",
+  "refs": [
+   "refs/r6-sourabh-face.png"
+  ],
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "id": "F6-sourabh-fullbody",
+  "engine": "klein",
+  "prompt": "Image 1 shows this young man's face and expressions. Draw him full body, a 19-year-old young adult, standing relaxed with one hand in his pocket and a cheeky half smile: navy oversized t-shirt, black shorts, black slides, same messy black hair, mole on his left cheek, warm brown skin. Plain off-white background. Same cartoon style as image 1.",
+  "refs": [
+   "out/F4-sourabh-expressions.png"
+  ],
+  "w": 768,
+  "h": 1344
+ },
+ {
+  "id": "S1v2-chain-1",
+  "engine": "klein",
+  "prompt": "Edit: the FATHER (the man with glasses, moustache and a light blue shirt, on the left) now stands up in front of the sofa doing a silly dance with both arms in the air. The MOTHER stays seated in the middle laughing, holding her tea cup. The SON stays seated on the right, looking up from his phone, embarrassed. Same room, same characters, same clothes. Keep the exact same hand-drawn cartoon art style, line work, colours and character designs as the reference.",
+  "refs": [
+   "out/D2-multiref-family.png"
+  ],
+  "w": 1024,
+  "h": 1024
+ },
+ {
+  "id": "G1v3-zimg-ref-check",
+  "engine": "zimg",
+  "prompt": "Modern Japanese anime style with cel shading, like a slice-of-life anime film. Indian clothes shop during Navratri with marigold garlands and warm lights, a teenage boy in an oversized yellow kurta and his plump mother in a cream floral kurta and green dupatta holding clothes packets.",
+  "refs": [
+   "out/B3v2-reverse-two-refs.png"
+  ],
+  "w": 768,
+  "h": 1344,
+  "engine2": "zimg",
+  "strength": 0.35
+ }
+]

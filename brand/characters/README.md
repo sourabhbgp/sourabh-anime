@@ -15,6 +15,8 @@ reuse them.
 - `family-sheet-papa.png`: PAPA (about 55, receding grey hair, thick moustache, rectangular
   glasses, light blue half-sleeve office shirt, grey trousers, office bag, handkerchief), with
   the three together at relative heights.
+- `sourabh/`: SOURABH, the son from reel four on (replaces Beta; Sourabh at 19, from his photos). Face, outfits and colour
+  codes in `sourabh/README.md`.
 - `home-location-sheet.png`: the living room (front door LEFT, kitchen doorway RIGHT, olive sofa
   centre, white split AC above it, ceiling fan, TV, clock, lamp, plants, painting), the room from
   the sofa, the lane outside, and the pale yellow house with the blue gate.

@@ -67,6 +67,9 @@ projects/*/media/art/mouths/*/*
 !projects/*/media/art/mouths/*/grid.png
 !projects/*/media/art/mouths/*/box.json
 
+# avatar tests: his real photos stay local
+lab/avatar/ref/
+
 # reel four v8: per-scene render hosts are copies of video/ assets
 projects/*/video-v8/*/render/
 projects/*/video-v8/yt/s8-render/
@@ -93,8 +96,62 @@ docs/research/direction-learning/frames/
 projects/*/media/sfx/src/
 projects/*/media/sfx/*/src/
 
-# lead character work lives on branch character/main-character-development (paused 2026-10-20);
-# its media stays local. Drop these three lines when that branch merges.
-brand/characters/lead/
-lab/open-image/
-lab/blender-anime/
+# open-model tests: images stay local
+lab/open-image/out/
+lab/open-image/refs/
+lab/open-image/samples/
+lab/avatar/cute/
+
+# LoRA weights are heavy media: kept local + Hugging Face (private), not GitHub
+*.safetensors
+lab/open-image/train/**/v*-out/
+lab/open-image/outfits/*.png
+lab/open-image/train/lead/v2-new/
+lab/open-image/train/lead/data-v2/
+lab/open-image/train/lead/v2-out/
+lab/open-image/train/lead/dl.json
+lab/open-image/live/data-full-*.json
+lab/open-image/live/concepts-full-*.json
+lab/open-image/train/lead/data-v2-orig/
+lab/open-image/train/lead/data-v2-rejected/
+lab/open-image/train/lead/v2-test/*.png
+
+# lead character work (paused 2026-10-20): images, training caches and logs stay local
+brand/characters/lead/angles/
+brand/characters/lead/expressions/
+brand/characters/lead/full/
+brand/characters/lead/birthmark-ref-combined.png
+lab/open-image/live/*.jpg
+lab/open-image/train/lead/data/
+lab/open-image/train/lead/kaggle-ds/
+lab/open-image/train/lead/run-test/
+lab/open-image/train/lead/train-test.json
+**/.mflux_cache/
+*.log
+lab/blender-anime/layers/
+lab/blender-anime/out/
+lab/blender-anime/src/
+lab/open-image/train/lead/v3-new/*.png
+lab/open-image/train/lead/v3-new/rejected/
+lab/open-image/train/lead/v3-refs/
+lab/open-image/train/lead/data-v3/*.png
+lab/open-image/train/lead/v3-new/orig/
+lab/open-image/train/lead/v3-test/*.png
+lab/open-image/train/lead/v3-train.log
+lab/open-image/train/lead/v3-test/test.log
+
+# anime image-to-video tests (Modal), renders stay local
+lab/anime-video/out/
+lab/anime-video/keyframes/
+lab/anime-video/__pycache__/
+lab/open-image/live/*.mp4
+lab/expression-test/out/
+lab/walk-test/models/
+lab/walk-test/out/
+lab/lead-voice/out/
+lab/lead-voice/*.log
+
+# klein LoRA runs and tests: weights, optimizer states and test renders stay local
+lab/open-image/train/lead/klein-*-out/
+lab/open-image/train/lead/klein-v2-test/out/
+lab/open-image/train/lead/klein-v2-test/*.png

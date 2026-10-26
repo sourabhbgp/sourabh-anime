@@ -1,0 +1,167 @@
+{
+ "fps": 30,
+ "push": [
+  1.0,
+  1.08
+ ],
+ "audio": "media/voice/full-listen.wav",
+ "segments": [
+  {
+   "start": 0,
+   "end": 4.75,
+   "wav": "media/voice/01-excited.wav",
+   "wav_start": 0.0,
+   "key": "art/face/k1/m0.png",
+   "fade": 0,
+   "blinks": [
+    1.8,
+    3.9,
+    4.72
+   ],
+   "mouths": [
+    "art/face/k1/m0.png",
+    "art/face/k1/m1.png",
+    "art/face/k1/m2.png",
+    "art/face/k1/m3.png"
+   ],
+   "eyes": [
+    "art/face/k1/e2.png"
+   ]
+  },
+  {
+   "start": 4.75,
+   "end": 7.5,
+   "wav": "media/voice/02-confused.wav",
+   "wav_start": 4.888,
+   "key": "art/face/k2-confused-s31.png",
+   "fade": 0,
+   "blinks": [
+    4.72,
+    6.6,
+    7.47
+   ],
+   "mouths": [
+    "art/face/k2/m0.png",
+    "art/face/k2/m1.png",
+    "art/face/k2/m2.png",
+    "art/face/k2/m3.png"
+   ],
+   "eyes": [
+    "art/face/k2/e2.png"
+   ]
+  },
+  {
+   "start": 7.5,
+   "end": 12.15,
+   "wav": "media/voice/03-irritated.wav",
+   "wav_start": 7.657,
+   "key": "art/face/k3-irritated-s31.png",
+   "fade": 0,
+   "blinks": [
+    7.47,
+    9.6,
+    12.12
+   ],
+   "mouths": [
+    "art/face/k3/m0.png",
+    "art/face/k3/m1.png",
+    "art/face/k3/m2.png",
+    "art/face/k3/m3.png"
+   ],
+   "eyes": [
+    "art/face/k3/e2.png"
+   ]
+  },
+  {
+   "start": 12.15,
+   "end": 17.3,
+   "wav": "media/voice/04-angry.wav",
+   "wav_start": 12.307,
+   "key": "art/face/k4-angry-s12.png",
+   "fade": 0,
+   "blinks": [
+    12.12,
+    15.2,
+    17.27
+   ],
+   "mouths": [
+    "art/face/k4/m0.png",
+    "art/face/k4-angry-s12.png",
+    "art/face/k4/m2.png",
+    "art/face/k4/m3.png"
+   ],
+   "eyes": [
+    "art/face/k4/e2.png"
+   ]
+  },
+  {
+   "start": 17.3,
+   "end": 22.5,
+   "wav": "media/voice/05-hurt.wav",
+   "wav_start": 18.627,
+   "key": "art/face/k5-hurt-s35.png",
+   "fade": 0,
+   "blinks": [
+    17.27,
+    18.0,
+    20.9,
+    22.47
+   ],
+   "mouths": [
+    "art/face/k5/m0.png",
+    "art/face/k5/m1.png",
+    "art/face/k5/m2.png",
+    "art/face/k5/m3.png"
+   ],
+   "eyes": [
+    "art/face/k5/e2.png"
+   ]
+  },
+  {
+   "start": 22.5,
+   "end": 27.6,
+   "wav": "media/voice/06-choked.wav",
+   "wav_start": 22.641,
+   "key": "art/face/k6-choked-s33.png",
+   "fade": 0,
+   "blinks": [
+    22.47,
+    24.2,
+    26.6,
+    27.57
+   ],
+   "mouths": [
+    "art/face/k6/m0.png",
+    "art/face/k6/m1.png",
+    "art/face/k6/m2.png",
+    "art/face/k6/m3.png"
+   ],
+   "eyes": [
+    "art/face/k6/e2.png"
+   ]
+  },
+  {
+   "start": 27.6,
+   "end": 32.6,
+   "wav": "media/voice/07-resolve.wav",
+   "wav_start": 27.768,
+   "key": "art/face/k7-resolve-s35.png",
+   "fade": 0,
+   "blinks": [
+    27.57,
+    29.0,
+    31.4,
+    27.57
+   ],
+   "mouths": [
+    "art/face/k7/m0.png",
+    "art/face/k7/m1.png",
+    "art/face/k7/m2.png",
+    "art/face/k7/m3.png"
+   ],
+   "eyes": [
+    "art/face/k7/e2.png"
+   ]
+  }
+ ]
+}

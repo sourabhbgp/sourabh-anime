@@ -1,0 +1,48 @@
+[
+ {
+  "id": "LORA-1000-huge-grin-age1",
+  "engine": "zimg",
+  "prompt": "leadboy with a huge ear-to-ear grin showing both rows of teeth, eyes wide open, eyebrows raised, wearing a mustard yellow t-shirt, standing in a sunny Indian lane, waist up. He is a 19-year-old young adult man, adult proportions, mature face, defined jawline, slim but grown-up build, broad shoulders, long neck, not a child. Heterochromia: his right eye is honey gold and his left eye is dark brown. Normal flat teeth. Anime cel shading, expressive anime acting, no stickers, no text.",
+  "w": 768,
+  "h": 1024,
+  "seed": 7,
+  "lora": "train/lead/v1-out/out/leadboy_v1/leadboy_v1_000001000.safetensors"
+ },
+ {
+  "id": "LORA-1000-huge-grin-age2",
+  "engine": "zimg",
+  "prompt": "leadboy with a huge ear-to-ear grin showing both rows of teeth, eyes wide open, eyebrows raised, wearing a mustard yellow t-shirt, standing in a sunny Indian lane, waist up. He is a 19-year-old college student, young adult man with a lean mature face, sharp defined jawline, high cheekbones, slightly narrower eyes, adult body proportions, about 175 cm tall, not a child, not a kid. Heterochromia: his right eye is honey gold and his left eye is dark brown. Normal flat teeth. Anime cel shading, expressive anime acting, no stickers, no text.",
+  "w": 768,
+  "h": 1024,
+  "seed": 7,
+  "lora": "train/lead/v1-out/out/leadboy_v1/leadboy_v1_000001000.safetensors"
+ },
+ {
+  "id": "LORA-1000-loud-laugh-age1",
+  "engine": "zimg",
+  "prompt": "leadboy laughing out loud with his mouth wide open, head tilted back slightly, eyes open and crinkled with joy, wearing a white t-shirt, sitting on the rooftop of an Indian house at sunset, waist up. He is a 19-year-old young adult man, adult proportions, mature face, defined jawline, slim but grown-up build, broad shoulders, long neck, not a child. Heterochromia: his right eye is honey gold and his left eye is dark brown. Normal flat teeth. Anime cel shading, expressive anime acting, no stickers, no text.",
+  "w": 768,
+  "h": 1024,
+  "seed": 7,
+  "lora": "train/lead/v1-out/out/leadboy_v1/leadboy_v1_000001000.safetensors"
+ },
+ {
+  "id": "LORA-1000-loud-laugh-age2",
+  "engine": "zimg",
+  "prompt": "leadboy laughing out loud with his mouth wide open, head tilted back slightly, eyes open and crinkled with joy, wearing a white t-shirt, sitting on the rooftop of an Indian house at sunset, waist up. He is a 19-year-old college student, young adult man with a lean mature face, sharp defined jawline, high cheekbones, slightly narrower eyes, adult body proportions, about 175 cm tall, not a child, not a kid. Heterochromia: his right eye is honey gold and his left eye is dark brown. Normal flat teeth. Anime cel shading, expressive anime acting, no stickers, no text.",
+  "w": 768,
+  "h": 1024,
+  "seed": 7,
+  "lora": "train/lead/v1-out/out/leadboy_v1/leadboy_v1_000001000.safetensors"
+ },
+ {
+  "id": "LORA-1000-huge-grin-age2-s08",
+  "engine": "zimg",
+  "prompt": "leadboy with a huge ear-to-ear grin showing both rows of teeth, eyes wide open, eyebrows raised, wearing a mustard yellow t-shirt, standing in a sunny Indian lane, waist up. He is a 19-year-old college student, young adult man with a lean mature face, sharp defined jawline, high cheekbones, slightly narrower eyes, adult body proportions, about 175 cm tall, not a child, not a kid. Heterochromia: his right eye is honey gold and his left eye is dark brown. Normal flat teeth. Anime cel shading, expressive anime acting, no stickers, no text.",
+  "w": 768,
+  "h": 1024,
+  "seed": 7,
+  "lora": "train/lead/v1-out/out/leadboy_v1/leadboy_v1_000001000.safetensors",
+  "lora_scale": 0.8
+ }
+]
