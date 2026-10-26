@@ -1,0 +1,291 @@
+[
+ {
+  "title": "Step 1: base frame (pick one)",
+  "note": "Four versions of the base frame with the new klein LoRA, about 37 s each on the Mac. The first image is the v3 base (old Z-Image LoRA) for comparison.",
+  "images": [
+   {
+    "path": "../expression-test/art/base/base-202.png",
+    "cap": "v3 base (old, Z-Image LoRA)"
+   },
+   {
+    "path": "art/base/base-11.png",
+    "cap": "v4 A (seed 11)"
+   },
+   {
+    "path": "art/base/base-22.png",
+    "cap": "v4 B (seed 22)"
+   },
+   {
+    "path": "art/base/base-33.png",
+    "cap": "v4 C (seed 33)"
+   },
+   {
+    "path": "art/base/base-44.png",
+    "cap": "v4 D (seed 44)"
+   }
+  ]
+ },
+ {
+  "title": "Step 2: empty platform plate and pose keys",
+  "note": "All FLUX.2 klein edits of base D on the Mac. The plate (him removed) becomes the moving background layer; the 4 poses carry the hands and body through the call.",
+  "images": [
+   {
+    "path": "art/pose/base.png",
+    "cap": "Base D (chosen)"
+   },
+   {
+    "path": "art/pose/plate.png",
+    "cap": "Empty plate (background layer)"
+   },
+   {
+    "path": "art/pose/p1-tickets.png",
+    "cap": "Pose 1: lifts the tickets (excited)"
+   },
+   {
+    "path": "art/pose/p2-angry.png",
+    "cap": "Pose 2: leans forward (angry)"
+   },
+   {
+    "path": "art/pose/p3-hurt.png",
+    "cap": "Pose 3: sits back, looks at tickets (hurt)"
+   },
+   {
+    "path": "art/pose/p4-stand.png",
+    "cap": "Pose 4: stands with the bag (resolve)"
+   }
+  ]
+ },
+ {
+  "title": "Step 2b: retry the body poses",
+  "note": "In step 2 klein only changed the face for poses 2 to 4. Retry with the new body pose written first, 2 versions each. If the body still does not move, these poses get drawn with FLUX 3 Klein instead.",
+  "images": [
+   {
+    "path": "art/pose/p2b-angry-s3.png",
+    "cap": "Lean forward (angry), try A"
+   },
+   {
+    "path": "art/pose/p2b-angry-s9.png",
+    "cap": "Lean forward (angry), try B"
+   },
+   {
+    "path": "art/pose/p3b-hurt-s3.png",
+    "cap": "Slump back, look down (hurt), try A"
+   },
+   {
+    "path": "art/pose/p3b-hurt-s9.png",
+    "cap": "Slump back, look down (hurt), try B"
+   },
+   {
+    "path": "art/pose/p4b-stand-s3.png",
+    "cap": "Stand with the bag (resolve), try A"
+   },
+   {
+    "path": "art/pose/p4b-stand-s9.png",
+    "cap": "Stand with the bag (resolve), try B"
+   }
+  ]
+ },
+ {
+  "title": "Step 3: the five face keys",
+  "note": "Head-crop edits with klein + LoRA. The confused face (line 2) and a drained 'hold' face (the silence after line 4) are face edits of the base pose. The angry pose had a small sweat drop; it was painted out with the skin colour around it. Row two shows each key with lips closed (m0), the frame all mouth shapes are pasted onto. All eye colours checked: gold picture-left, brown picture-right. The first try at the hold face looked scared with teeth showing and was redone.",
+  "images": [
+   {
+    "path": "art/face/k1/src.png",
+    "cap": "Line 1 excited (pose: lifts tickets)"
+   },
+   {
+    "path": "art/face/k2/key.png",
+    "cap": "Line 2 confused (base pose, face edit)"
+   },
+   {
+    "path": "art/face/k3/src.png",
+    "cap": "Lines 3 and 4 angry (pose: leans forward)"
+   },
+   {
+    "path": "art/face/kh/key.png",
+    "cap": "Hold after line 4: drained (base pose, face edit)"
+   },
+   {
+    "path": "art/face/kh/key-rejected.png",
+    "cap": "Hold, first try (rejected: scared, teeth)"
+   },
+   {
+    "path": "art/face/k4/src.png",
+    "cap": "Lines 5 and 6 hurt (pose: head bowed)"
+   },
+   {
+    "path": "art/face/k5/src.png",
+    "cap": "Line 7 resolve (pose: standing, bag)"
+   },
+   {
+    "path": "art/face/k1/m0.png",
+    "cap": "Line 1, lips closed"
+   },
+   {
+    "path": "art/face/k3/m0.png",
+    "cap": "Angry, lips closed"
+   },
+   {
+    "path": "art/face/k4/m0.png",
+    "cap": "Hurt, lips closed"
+   }
+  ]
+ },
+ {
+  "title": "Step 4: mouths and blinks per key",
+  "note": "Each sheet: key, lips closed, three open mouths, blink (and the two hair-sway drawings where made). Only the mouth or eye area is pasted into the frame. Several blinks came out as winks or squints with the wrong eye colour (keys 1, 2, 5 and the angry key) and were redrawn with a stronger 'both eyes closed' prompt. The angry pose was swapped for the more leaned-forward version (its gold eye was fixed with one edit) so lines 3 and 4 show him leaning in. Hair sway was drawn but removed from the video: it read as two layers of hair swapping.",
+  "images": [
+   {
+    "path": "art/face/sheet-k1.png",
+    "cap": "Line 1 excited"
+   },
+   {
+    "path": "art/face/sheet-k2.png",
+    "cap": "Line 2 confused"
+   },
+   {
+    "path": "art/face/sheet-k3.png",
+    "cap": "Lines 3 and 4 angry (lean pose)"
+   },
+   {
+    "path": "art/face/sheet-kh.png",
+    "cap": "Hold after line 4"
+   },
+   {
+    "path": "art/face/sheet-k4.png",
+    "cap": "Lines 5 and 6 hurt"
+   },
+   {
+    "path": "art/face/sheet-k5.png",
+    "cap": "Line 7 standing"
+   }
+  ]
+ },
+ {
+  "title": "Step 5: the video, Ten minute v4",
+  "note": "32.6 s, 1080x1920, the same voice and timing as v3. What moves: lip flap from the voice, closed-eye blinks, five body poses (lifted tickets, sitting, leaning in angry, drained hold, head bowed, standing with the bag) cut behind blinks, lamp glow flicker, dust motes and moths in the lamp light, light glints along the train windows, and a slow push-in. The background behind him stays the same drawing at every cut.",
+  "video": "out/ten-minute-v4.mp4",
+  "images": [
+   {
+    "path": "out/qa/f60.png",
+    "cap": "2 s, line 1"
+   },
+   {
+    "path": "out/qa/f226.png",
+    "cap": "7.5 s, line 3 lean"
+   },
+   {
+    "path": "out/qa/f330.png",
+    "cap": "11 s, angry"
+   },
+   {
+    "path": "out/qa/f520.png",
+    "cap": "17.3 s, the hold"
+   },
+   {
+    "path": "out/qa/f700.png",
+    "cap": "23.3 s, hurt"
+   },
+   {
+    "path": "out/qa/f900.png",
+    "cap": "30 s, standing"
+   }
+  ]
+ },
+ {
+  "title": "Hair in wind test (v2: front hair moves too)",
+  "note": "v2 after your note: the front hair (the fringe over the forehead, and the strand between the eyes) now moves in the same wind with the same held-drawing timing, small (tips up to about 8 px at the gust), pinned at the hairline. Any small gap it leaves is filled from his own forehead skin in the original, never from the AI plate, so no eye or brow pixel is redrawn; eyes, brows, nose and mouth change only where a fringe tip passes. Everything else is as in v1 (same gust, same dust, no sleeves yet). v1 is kept as hair-wind-test-v1.mp4.",
+  "video": "../hair-wind-test/out/hair-wind-test.mp4",
+  "images": [
+   {
+    "path": "../hair-wind-test/out/gust-frame.png",
+    "cap": "v2 frame at the gust peak (2.6 s)"
+   },
+   {
+    "path": "../hair-wind-test/out/drawings-sheet.png",
+    "cap": "v2: all 46 hair drawings, in order"
+   },
+   {
+    "path": "../hair-wind-test/out/changed-pixels.png",
+    "cap": "v2 changed pixels: left = character only (hair tips and fringe edges), right = full frame (dust, lamp flicker, glints)"
+   },
+   {
+    "path": "../hair-wind-test/out/changed-pixels-v1.png",
+    "cap": "v1 changed pixels, for comparison (fringe frozen)"
+   }
+  ]
+ },
+ {
+  "title": "Hair in wind v3 (strong) and Wan 2.2 (AI video, hair only)",
+  "note": "After 'nothing is moving'. A = v3 of our method: the whole hair mass leans with the gust and the tips wave on top (outer tips travel up to 53 px on the 1080 frame, the fringe lifts up to 29 px), a clear calm, build, peak (about 2.5 s), ease rhythm, brighter dust and anime wind streaks on the same gust. Roots pinned, held drawings, face untouched; the brow stays put behind the moving fringe. Calm vs peak: about 43,000 changed pixels. Weak spots: at the peak the fringe strands go a little wavy and the outer left mass looks slightly stretched. Sleeves not done. B = Wan 2.2 on Modal ($0.66, 8.5 min), the still as first and last frame, and only the hair taken from the video (face, eyes, mouth and body stay the original drawing), held at 10 drawings a second. The model really redraws the locks (natural, no stretching) but the motion is moderate (about 14,000 changed pixels at its peak) and has no clear gust. Files: hair-wind-test-v3.mp4 and hair-wind-wan.mp4.",
+  "video": "../hair-wind-test/out/hair-wind-test-v3.mp4",
+  "images": [
+   {
+    "path": "../hair-wind-test/out/calm-vs-peak-v3.png",
+    "cap": "A (v3): calm frame vs gust peak, full frame"
+   },
+   {
+    "path": "../hair-wind-test/out/drawings-sheet-v3.png",
+    "cap": "A (v3): all 46 drawings (calm, build, peak, ease)"
+   },
+   {
+    "path": "../hair-wind-test/out/changed-pixels-v3.png",
+    "cap": "A (v3): changed pixels, character only (left) and full frame with dust and streaks (right)"
+   },
+   {
+    "path": "../hair-wind-test/out/calm-vs-peak-wan.png",
+    "cap": "B (Wan 2.2, hair only): first frame vs most-moved frame"
+   },
+   {
+    "path": "../hair-wind-test/out/drawings-sheet-wan.png",
+    "cap": "B (Wan 2.2): all 49 held drawings"
+   }
+  ]
+ },
+ {
+  "title": "Hair in wind v4 (front hair more, back hair less)",
+  "note": "After your notes on v3. The fringe is now its own layer on top of the back hair: it swings from the hairline like a real lock (an arc, so strands keep their length and bend in smooth C curves, no curls) and streams downwind; its tips travel up to 35 px on the 1080 frame at the gust peak. The back and outer hair moves less (up to 23 px) and as separate locks (each sector of the head has its own timing), with only a small lean of the whole mass, so the left side no longer stretches. Same gust (calm, build, peak about 3 s, ease), same dust and streaks, held drawings, roots pinned, face untouched, brow continues behind the fringe. Small flaw: faint pale streaks in the skin where the strand between the eyes moves off. Video: hair-wind-test-v4.mp4.",
+  "video": "../hair-wind-test/out/hair-wind-test-v4.mp4",
+  "images": [
+   {
+    "path": "../hair-wind-test/out/calm-vs-peak-v4.png",
+    "cap": "v4: calm frame vs gust peak, full frame"
+   },
+   {
+    "path": "../hair-wind-test/out/drawings-sheet-v4.png",
+    "cap": "v4: all 46 drawings"
+   },
+   {
+    "path": "../hair-wind-test/out/changed-pixels-v4.png",
+    "cap": "v4: changed pixels, character only (left) and full frame (right)"
+   }
+  ]
+ },
+ {
+  "title": "Hair in wind v5 (smooth flow, wind speed and direction controls)",
+  "note": "After 'very zigzag'. New drawings come when the tips have moved a little (at most 7 px, measured largest step 3.6 px), not on a fixed beat, so the motion flows; one slow wave travels across the head from the upwind side instead of each lock wobbling on its own; the gust eases in and out and the hair settles with a slight overshoot; the pale forehead streaks are gone. The tool now takes the wind speed (breeze, steady, strong, storm) and direction, and every motion amount comes from them (table in the research notes). Main clip: breeze to steady from the right, fringe up to 34 px, back up to 23 px. Second clip: strong, 3 s, same tool, the whole mass streams, holds go down to 1 frame. Files: hair-wind-test-v5.mp4, hair-wind-test-v5-strong.mp4.",
+  "video": "../hair-wind-test/out/hair-wind-test-v5.mp4",
+  "images": [
+   {
+    "path": "../hair-wind-test/out/calm-vs-peak-v5.png",
+    "cap": "v5 breeze to steady: calm vs peak, full frame"
+   },
+   {
+    "path": "../hair-wind-test/out/strip-v5.png",
+    "cap": "v5: 12 consecutive drawings through the gust"
+   },
+   {
+    "path": "../hair-wind-test/out/drawings-sheet-v5.png",
+    "cap": "v5: all drawings"
+   },
+   {
+    "path": "../hair-wind-test/out/calm-vs-peak-v5-strong.png",
+    "cap": "v5 strong (3 s): calm vs peak"
+   },
+   {
+    "path": "../hair-wind-test/out/strip-v5-strong.png",
+    "cap": "v5 strong: 12 consecutive drawings"
+   }
+  ]
+ }
+]

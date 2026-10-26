@@ -1,5 +1,22 @@
 # State
 
+## Session 2026-10-26 (branch `character/main-character-development`): image models, klein LoRA, Ten minute v4, hair-wind skill
+
+- **Image model test** (page https://claude.ai/artifact/8Di65FoddFgAfzupHre4DF, research `docs/research/local-image-models-2026-10.md`):
+  FLUX 3 Image Klein best quality (free under US$5M revenue; LoRA training on it is a licence grey area, not done).
+  Qwen 2.1, Ideogram 4, Fibo 2.0 are non-commercial: out. Z-Image retired. FLUX.2 klein 4B (Apache) = fast workhorse.
+- **Lead LoRA klein-v1** trained on Modal (L40S, 29 min, ~US$0.94; `brand/characters/lead/lora/klein-v1/`, weights local in
+  `lab/open-image/train/lead/klein-v1-out/`, not yet backed up to HF): about 30 s/image on the Mac, keeps his face, can act.
+- **Modal scripts:** `lab/open-image/flux3-modal/flux3_gen.py` (FLUX 3, ~17 s/img, ~US$0.02) and
+  `lab/open-image/klein-modal/klein_gen.py` (klein + LoRA, 2 to 3 s/img). Sourabh: iterate locally (free); video models
+  (Wan 2.2) dropped for cost.
+- **Ten minute v4** (`lab/expression-test-v4/`, page https://claude.ai/artifact/A3UFfKDL3LtqxMBKZPMGRr): klein LoRA keys,
+  6 body poses, mouths, blinks, background life; hair sway removed.
+- **Hair in wind:** method A (cut-out hair layer, pinned travelling wave, held drawings, wind speed/direction controls),
+  v5 judged ~75 to 80% by Sourabh; written up as skill `.claude/skills/hair-wind/`. Improve later.
+- Mac: one mflux process at a time (two froze it); 15.5 GB of rejected models deleted; disk ~30 GB free.
+- Next: Sourabh's new task (not set yet). Open: email BFL about LoRA on FLUX 3; back up klein-v1 to HF.
+
 ## Session closed 2026-10-24, evening (branch `character/main-character-development`): analytics + lead voice
 
 - **Analytics (live, 24 Oct):** reel six (Agli Diwali, De1Ztc8NJf2) 18.5M views in 27 h, skip 30%, avg watch 59.7 s
