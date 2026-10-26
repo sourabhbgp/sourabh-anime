@@ -446,25 +446,27 @@ def main():
         im = np.asarray(Image.open(ART / f"{nm}-hd.png").convert("RGB")).astype(np.float32)[:1440, :1440]
         full[nm] = im
         save(j_curve(im, 1.15), f"{nm}full.png")
-    save(j_curve(np.min(np.stack(list(full.values())), 0), 1.15), "KProom.png")  # the clean room (min: no hand)
-    # alignment: K4..K8 and P1..P4 to K5 on the jamb and the gripping hand (left strip), by phase correlation
+    save(j_curve(np.min(np.stack([full[f"K{i}"] for i in range(1, 9)]), 0), 1.15), "KProom.png")  # the clean K room (min: no hand)
+    # alignment on the ROOM (window, wall, door: x 1150+), never on the hand or hair, which change every frame (v9.0
+    # first try aligned on the left strip and shifted panels up to 145 px: black bars, the hand pushed off the edge).
+    # K1..K8 share one room drawing (shifts of 0 to 7 px, to K5); P1..P4 share another, drawn closer (to P1). The two
+    # rooms do not match, so K8 -> P1 is a hard cut; P is moved left so its jamb (panel x about 140 to 196) lands on K's
+    # (about 50 to 88): the screen edge stays put across the cut.
     from numpy.fft import fft2, ifft2
 
     def strip(im):
-        g = lum(im)[300:1300, :420]
+        g = lum(im)[40:700, 1150:1440]
         return (g - g.mean()) * np.hanning(g.shape[0])[:, None] * np.hanning(g.shape[1])[None, :]
-    ref = fft2(strip(full["K5"]))
+    P_JAMB_DX = -99.0
     shifts = {}
     for nm in names:
-        if nm in ("K1", "K2", "K3"):
-            shifts[nm] = [0.0, 0.0]  # the hand rises and reaches: that is the motion, not aligned
-            continue
+        ref = fft2(strip(full["K5" if nm[0] == "K" else "P1"]))
         cp = ref * np.conj(fft2(strip(full[nm])))
         r = np.abs(ifft2(cp / (np.abs(cp) + 1e-6)))
         y, x = np.unravel_index(r.argmax(), r.shape)
         y = y - r.shape[0] if y > r.shape[0] // 2 else y
         x = x - r.shape[1] if x > r.shape[1] // 2 else x
-        shifts[nm] = [float(x), float(y)]
+        shifts[nm] = [float(x) + (P_JAMB_DX if nm[0] == "P" else 0.0), float(y)]
     (OUT / "KP-shifts.json").write_text(_json.dumps(shifts, indent=1))
     print("K/P shifts to K5 (x, y panel px):", shifts)
     for name, cut in (("J1s", 940.0), ("J2s", 1098.0)):  # the gaps between J3's fingers (measured row profile)

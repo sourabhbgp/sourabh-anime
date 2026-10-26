@@ -41,3 +41,8 @@
   left edge with the PALM side toward the viewer (the gripping side); the nails and the back of the hand coming in from
   outside read as backwards. Also: cutouts with straight edges (a chopped head top, a rectangular hair block, bangles
   with no wrist) are seen at once; draw the hand and the head together, or use whole panels.
+- 2026-10-27 (resumed after the laptop shut down mid-build): no video models (Wan etc.), drawn frames only. v9.0 uses
+  the K3/P3 grids WHOLE (room included). The back-of-fingers grip in K4-K8 is accepted: it is what a hand gripping a
+  door frame from inside looks like, his door-frame image. Alignment lesson: align panels on the static ROOM (window,
+  wall, door), never on the moving hand or hair (that gave shifts up to 145 px, black bars, the hand pushed off the
+  edge). K and P are two different room drawings, so K8 -> P1 is a hard cut with the jamb kept at the same x.

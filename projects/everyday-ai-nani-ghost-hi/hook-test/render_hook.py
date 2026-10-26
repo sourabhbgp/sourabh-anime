@@ -464,7 +464,7 @@ if FULLKP:
     KPSHIFT = _json.loads((CUT / "KP-shifts.json").read_text())
 FS = 1.36  # panel px -> frame px (1440 -> 1958: covers 1920 with a little overscan for the alignment shifts)
 FOY = -19.0  # frame y of the panel's top
-P4_EYE_KP = (EYEX, EYEY)  # P4's milky eye (panel px), measured in matte.py
+P4_EYE_KP = (598.0, 545.0)  # P4's milky eye (panel px), the centre of its white
 P4_EYE_F = None
 
 

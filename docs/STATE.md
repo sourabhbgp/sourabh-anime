@@ -1,5 +1,13 @@
 # State
 
+## 2026-10-27: reel seven "Nani ghost" (branch `reel/07-nani-ghost`, worktree ~/Desktop/sourabh-anime-reel07), hook test
+
+- Horror experiment: the hook is built and tested before any script; Sourabh decides after seeing it. Plan, rules and
+  build: `projects/everyday-ai-nani-ghost-hi/hook-test/HOOK-TEST.md` (`mux_hook.sh` builds everything); his notes in
+  `LEARNINGS.md`; art in `ART-MAP.md`.
+- Latest: `out/hook-test-v9.0.mp4` (door-frame grab K1-K8 and peek P1-P4 as whole ChatGPT panels). No video models.
+- Next: independent QA (`reviews/qa-hook-test-v9.0.md`), fix, then Sourabh watches. Then: go or no-go on horror, script.
+
 ## 2026-10-23 (evening): reel six POSTED (De1Ztc8NJf2, ~4:35 PM IST, Sourabh chose to post early)
 
 - Cover: `projects/everyday-ai-diwali-safai-hi/cover/cover.png` = option B ("Is Diwali aa jaaun?" / "Nani har saal
