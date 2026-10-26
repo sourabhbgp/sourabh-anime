@@ -1,5 +1,5 @@
 {
- "title": "YouTube intro: opening 'Public demand' (script MERGED-v2, 20 cuts, about 48 s)",
+ "title": "YouTube intro: opening 'Public demand'",
  "aspect": "16:9",
  "model": "klein",
  "edit": "Same room, same pencil style and light as the image. The curly-haired boy is the boy from the image, in the same drawing style. New shot: ",
@@ -18,28 +18,6 @@
  "places": {
   "ROOM": "his bedroom in the evening: window and bed with a small wooden bedside table on the left, an open door to a lit hall in the back wall, a wooden desk on the right with one PC monitor, a desk lamp, two abstract posters, a patterned rug, a black office chair"
  },
- "references": [
-  {
-   "path": "refs/room-real-grid.png",
-   "note": "ChatGPT, from the real part 1 S5 panels (s5r-angry, s5r-ots, s5r-door): the real room and old Sourabh as pencil anchors. Chat https://chatgpt.com/c/6adf9571-3d30-83e8-b756-325de69e1c7b"
-  },
-  {
-   "path": "refs/room-old-space.png",
-   "note": "Anchor for every cut with the old Sourabh in it."
-  },
-  {
-   "path": "refs/room-empty.png",
-   "note": "Anchor for cuts with only the new Sourabh."
-  },
-  {
-   "path": "refs/keys-grid.png",
-   "note": "ChatGPT key moments for O09, O12, O13, O14 (the cuts the local model could not stage); anchors for those cuts."
-  },
-  {
-   "path": "refs/pause-grid.png",
-   "note": "ChatGPT: the pause action (doorway, finger up, tap on the lens, frozen room); anchors for O01b, O02, O02b, O02c."
-  }
- ],
  "cuts": [
   {
    "id": "O01",
@@ -52,7 +30,7 @@
    ],
    "picture": "Medium shot from the side of the desk: OLDBOY in the office chair, his hands still on the keyboard and mouse, but his whole head and shoulders twisted around away from the monitor toward the open door in the back of the room, eyebrows down, mouth wide open shouting at the door",
    "line": "OLDBOY [irritated, loud]: Kya hai yaar Mummy! Subah se dimaag kha rahi ho!",
-   "sound": "game gunfire, controller clacks",
+   "sound": "game gunfire, keyboard and mouse clacks",
    "seed": 84735
   },
   {
@@ -647,10 +625,9 @@
    }
   }
  ],
- "versions": [
-  {
-   "dir": "frames/local",
-   "label": "Local · FLUX.2 klein 4B"
-  }
- ]
+ "names": {
+  "OLDBOY": "Old Sourabh",
+  "SOURABH": "Sourabh",
+  "MUMMY": "Mummy"
+ }
 }
