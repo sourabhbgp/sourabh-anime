@@ -257,7 +257,7 @@ JROOM_FRAME = np.asarray(JROOM.transform((W, H), Image.AFFINE, (1 / SJ, 0, 0, 0,
                                          resample=Image.BICUBIC)).astype(np.float32)
 
 
-VERSION = "v9.7"
+VERSION = "v10.0"
 
 
 def compose_hook(cc, t, fidx):
@@ -309,7 +309,9 @@ def compose_hook(cc, t, fidx):
     if t < cc["j1"]:
         # one slow push across the room, through the dark empty hold; v9.2: 3% more in the empty first second so the
         # opening visibly moves (QA v9.2: it read as a still black frame)
-        zoom = 1.0 + 0.03 * min(t, cc["s1"]) / max(cc["s1"], 1e-6) + 0.06 * t / cc["j1"]
+        # v10 (QA + taste v9.8: the first second read as a still frame): a visible 10% eased push in the empty first
+        # second, then the slow push on
+        zoom = 1.0 + 0.10 * ease_out(min(t, cc["s1"]) / max(cc["s1"], 1e-6)) + 0.06 * t / cc["j1"]
         plate, lvl = strike_at(cc, t)
         content = a_panel(plate + "-dark", W, H, zoom, 0.0)
         if t < cc["s1"]:
@@ -387,10 +389,13 @@ def compose_hook(cc, t, fidx):
         frame = np.clip(frame * (1.0 + gl * np.array([0.85, 1.0, 1.25], np.float32)), 0, 255)
     # --- her face: a slow 4% push on her eye from the peek to the rush, then the rush onto her eye
     if t >= cc["j4"]:
-        z = 1.0 + 0.04 * min(1.0, (t - cc["j4"]) / (cc["rush"] - cc["j4"]))
+        # v10 (taste v9.8: the peek sat still under "Beta"): a 12% creep onto her eye, easing in toward the rush
+        CREEP = 1.12
+        u = min(1.0, (t - cc["j4"]) / (cc["rush"] - cc["j4"]))
+        z = 1.0 + (CREEP - 1.0) * ease_in(u)
         if t >= cc["rush"]:
             i = round((t - cc["rush"]) * FPS)  # 0..3, accelerating
-            z = 1.04 * (1.0 + (RUSH_END / 1.04 - 1.0) * ((i + 1) / 5.0) ** 2)
+            z = CREEP * (1.0 + (RUSH_END / CREEP - 1.0) * ((i + 1) / 5.0) ** 2)
         frame = zoom_at(frame, z, eye_frame)
     return np.clip(frame, 0, 255)
 
@@ -563,22 +568,11 @@ def rewind_frame(cc, t, fidx, rng):
     src_t = round(src_t * FPS) / FPS
     f = compose_hook(cc, src_t, fidx + 7)
     f = drain(f, 0.55)
-    # per-row horizontal wobble
-    ph = rng.random() * 6.28
-    rows = (np.sin(np.arange(H) / 23.0 + ph) * 5 + rng.normal(0, 1.5, H)).astype(int)
-    idx = (np.arange(W)[None, :] - rows[:, None]) % W
-    f = np.take_along_axis(f, idx[..., None].repeat(3, 2), axis=1)
-    f[..., 0] = np.roll(f[..., 0], 4, axis=1)
-    f[..., 2] = np.roll(f[..., 2], -4, axis=1)
-    f[::2] *= 0.78
-    # tracking band rolling up the frame
-    yb = int((1 - i / n) * (H + 200)) - 100
-    b0, b1 = max(0, yb), min(H, yb + 90)
-    if b1 > b0:
-        noise = rng.normal(120, 60, (b1 - b0, W)).astype(np.float32)[..., None]
-        f[b0:b1] = f[b0:b1] * 0.4 + noise * 0.6
-        f[b0:b1] = np.roll(f[b0:b1], int(rng.integers(20, 60)), axis=1)
-    return np.clip(f * 1.05, 0, 255)
+    # v10 (taste v9.8: the grey VHS bars looked cheap): a clean rewind, the hook running backward fast, drained of
+    # colour, with only a slight colour fringe; no tracking band, no line noise, no scan lines
+    f[..., 0] = np.roll(f[..., 0], 2, axis=1)
+    f[..., 2] = np.roll(f[..., 2], -2, axis=1)
+    return np.clip(f, 0, 255)
 
 
 def label_frame(seg, t):
