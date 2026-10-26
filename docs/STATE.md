@@ -1,5 +1,15 @@
 # State
 
+## Session 2026-10-26, later (branch `character/main-character-development`): klein-v2 face LoRA
+
+- **klein-v2 trained** (Modal L40S, 30 min, ~US$1): FLUX.2 klein 4B, face only, the Z-Image v1 36 head-and-shoulder set
+  unchanged (`lab/open-image/train/lead/data/`), klein-v1 settings. Scripts `brand/characters/lead/lora/klein-v2/`, weights
+  local `lab/open-image/train/lead/klein-v2-out/` (not on HF yet).
+- **Test vs klein-v1** (chai, sad, laugh, angry, full body with fit ref; `klein-v2-test/test_klein_v2.py`, page
+  https://claude.ai/artifact/SVDRkWzfzUYB1suFye7V9Q): my pick step 2500, closer to the master face (fringe lock, rounder
+  face), eyes right 5/5, ringer tee obeyed (no navy-shirt leak), full body holds. Weaker: looks younger, smaller laugh.
+- **Open:** Sourabh's verdict; then back up klein-v1 and klein-v2 to HF.
+
 ## Session 2026-10-26 (branch `character/main-character-development`): image models, klein LoRA, Ten minute v4, hair-wind skill
 
 - **Image model test** (page https://claude.ai/artifact/8Di65FoddFgAfzupHre4DF, research `docs/research/local-image-models-2026-10.md`):
