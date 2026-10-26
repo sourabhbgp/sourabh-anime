@@ -61,3 +61,4 @@
   without its lightning flash (no light = she cannot be seen), so the opening roar went and the second roar got its
   own flash. Why v9.5 sounded better (sound agent, SOUND-v9.7.md): a quiet first second, and cracks that stand apart
   (each falls about 20 dB before the next) and climb; v9.6 started at full thunder and merged into one block.
+- v9.7 note (2026-10-27): remove the small thunder at the peek (around her eye); room tone only into "Beta...". v9.8.

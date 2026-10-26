@@ -9,7 +9,7 @@ Master (plan section 4): NO loudness normalisation; fixed gains, then only a tru
 ceiling about -1.5 dBTP). Expect about -20 LUFS integrated with a wide LRA: a horror level.
 Run from the repo root:
   .venv-parler/bin/python projects/everyday-ai-nani-ghost-hi/hook-test/mix_hook.py
-Writes out/hook-test-v9.7-mix.wav (48 kHz stereo) and prints the placed cues and the loudness.
+Writes out/hook-test-v9.8-mix.wav (48 kHz stereo) and prints the placed cues and the loudness.
 """
 import re
 import subprocess
@@ -33,7 +33,7 @@ LAUGH_GAIN = -1.0  # dB on the file (laugh-3b): the first laugh a little over th
 MASTER_PUSH = 3.5  # v6: dB the limiter may take off the hit's peaks to bring the hook toward -14 LUFS (checked with
 #                    measure_hook.py: the hit stays the loudest event, at least 8 dB over "Beta" in the phone band)
 AMB_LIFT = 5.0  # v6: the first ~6 s (room, rain, thunder, bed) up 5 dB; the whisper and the hit are not lifted
-G = dict(room=-22, rain=-10, t1=-13, t2=-10, t3=-9, t4=-6, t5=-11.5, bed=-14, voice=-5, hit=0)  # SOUND-PLAN section 4; voice -5 (v4.1, QA); v9.7: strikes -1 dB (r2 -1.5) so the hit stays 7 dB+ over thunder
+G = dict(room=-22, rain=-10, t1=-13, t2=-10, t3=-9, t4=-6, t5=-11.5, bed=-14, voice=-5, hit=0)  # SOUND-PLAN section 4; voice -5 (v4.1, QA); v9.8: strikes -1 dB (r2 -1.5) so the hit stays 7 dB+ over thunder
 
 
 def load(path):
@@ -87,9 +87,9 @@ def version(c, voice_path, log):
     r = S["rain_window"][int(2 * SR): int(2 * SR) + int(c["j1"] * SR)].copy()
     r *= ramp(len(r), [(0, 0), (c["leave"], 0), (c["j1"], -40)])
     put("rain_window", r, 0.0, G["rain"] + AMB_LIFT, fade_out=0.03, note="fades out over the dark empty room")
-    # thunder on the room strikes: every crack lands on its own flash (v9.7, Sourabh: no thunder without a flash that
+    # thunder on the room strikes: every crack lands on its own flash (v9.8, Sourabh: no thunder without a flash that
     # shows her). After each flash it fades to -20 dB (the next crack masks the rest), except the close strike's
-    # roll, which dies out in the dark before the fingers. r2 (v9.7): the second, stronger roar, its own flash and its
+    # roll, which dies out in the dark before the fingers. r2 (v9.8): the second, stronger roar, its own flash and its
     # own recording (thunder5); every thunder in the hook is a different event of the source, none reused.
     strikes = [("s1", "thunder1", G["t1"], "far; cut after its flash, as v9.5"),
                ("r2", "thunder5", G["t5"], "the second, stronger roar: low crack on its flash, short roll"),
@@ -106,9 +106,7 @@ def version(c, voice_path, log):
         else:
             x = x * ramp(len(x), [(0, 0), (c["leave"] - c[cue], 0), (c["j1"] - c[cue], -40)])
         put(snd, x, c[cue], g + AMB_LIFT, until=nxt, fade_out=0.15 if i + 1 < len(strikes) else 0.1, note=note)
-    # v8.1: a soft distant thunder with the lightning flicker on the peek (at least 7 dB under the hit)
-    put("thunder2 (soft)", bite(S["thunder2"]), c["peek"], -16 + AMB_LIFT, until=c["line"], fade_out=0.12,
-        note="distant, with the peek's lightning; ends before 'Beta'")
+    # v9.8 (Sourabh 2026-10-27): no thunder on the peek; room tone only into "Beta..."
     # the fingers and the peek: room tone only (no real dry cloth/skin sound in hook-v2, so nothing; no creak/whoosh)
     # the whisper, 0.3 s after the peek
     vo = sosfilt(butter(4, 120, "highpass", fs=SR, output="sos"), load(P / voice_path))  # no plosive pop on "B"
@@ -155,8 +153,8 @@ def main():
         rows += [(s["start"] + t, t, s["version"], n, g, note) for t, n, g, note in log]
     mono = mono[: int(round(total * SR))]
     OUT.mkdir(exist_ok=True)
-    pre = OUT / "hook-test-v9.7-premix.wav"
-    final = OUT / "hook-test-v9.7-mix.wav"
+    pre = OUT / "hook-test-v9.8-premix.wav"
+    final = OUT / "hook-test-v9.8-mix.wav"
 
     def master(gain_db):
         wavfile.write(pre, SR, np.stack([mono, mono], 1).astype(np.float32) * db(gain_db))
