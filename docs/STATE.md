@@ -22,6 +22,9 @@
   old navy shirt in v1 images: crop tighter or caption it); train on Modal with `lora/klein-v1/modal_train.py` adapted
   (new folder `lora/klein-v2/`); test locally: chai, sad, laugh, angry + one full-body shot with outfit references
   (face LoRA + ringer-tee refs), side by side with klein-v1. Outfit/body no longer come from the LoRA.
+  Decided: FROM SCRATCH (not continuing klein-v1): clean A/B, same cost. Dataset checklist: eyes correct in every image
+  (gold picture-left, brown picture-right), wide expression range (sad, angry, shock, laugh, shy, thinking, talking mouth),
+  balanced angles, no birthmark images, old navy collar cropped or captioned, every caption names the expression.
 - Open: email BFL about LoRA on FLUX 3; back up klein-v1 to HF.
 
 ## Session closed 2026-10-24, evening (branch `character/main-character-development`): analytics + lead voice
