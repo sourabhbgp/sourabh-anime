@@ -17,7 +17,7 @@ Usage:
                                       # watches the board fill in one frame at a time, 2026-10-26)
 Cuts with no frame yet show an empty box, so the page works before every frame is drawn.
 """
-import argparse, base64, html, io, json, random, time
+import argparse, base64, html, io, json, random, re, time
 from pathlib import Path
 from PIL import Image
 
@@ -119,8 +119,18 @@ h1{font-size:24px;margin:0 0 4px}.sum{color:var(--mut);margin:0 0 16px}
 h2{font-size:20px;margin:20px 0 10px;max-width:1200px;border-bottom:2px solid var(--rule);padding-bottom:4px}
 article{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:16px;background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:12px;margin:0 0 12px;max-width:1200px}
 .empty{aspect-ratio:16/9;display:grid;place-items:center;background:var(--rule);color:var(--mut)}
-.meta{font-size:14px;color:var(--mut);min-width:0}.meta p{color:var(--fg);margin:8px 0 0}.line{font-weight:700}.snd{font-style:italic}
-.mo{border-left:3px solid var(--acc);padding-left:8px}.mo b{color:var(--acc);font-size:12px;letter-spacing:.06em}
+.meta{min-width:0;display:flex;flex-direction:column;gap:14px;padding:4px 4px 4px 0}
+.mhead{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.mhead .cid{font-size:22px;font-weight:700;letter-spacing:-.01em}
+.mhead .tag{margin-left:auto}
+.chips{display:flex;gap:6px;flex-wrap:wrap}.chips span{font-size:13px;color:var(--mut);background:var(--bg);border:1px solid var(--rule);border-radius:6px;padding:1px 8px}
+.sec{display:flex;flex-direction:column;gap:6px}.sec>h4{margin:0;font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--mut)}
+.say{background:var(--bg);border-radius:8px;padding:10px 12px}.say .who{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:2px}
+.say .who b{font-size:14px;color:var(--acc)}.say .who i{font-size:12px;color:var(--mut);font-style:normal;border:1px solid var(--rule);border-radius:10px;padding:0 7px}
+.say p{margin:0;font-size:18px;line-height:1.45;font-weight:600;color:var(--fg)}
+.silent{font-size:14px;color:var(--mut);font-style:italic;margin:0}
+.sec .txt{margin:0;font-size:15px;line-height:1.5;color:var(--fg)}
+.sec.shot .txt{font-size:14px;color:var(--mut)}
+.mo{border-left:3px solid var(--acc);padding-left:10px}
 .states{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:8px;margin-top:8px}.states figure{margin:0}
 .srcb{position:absolute;left:6px;top:6px;z-index:5;font:600 12px/1.6 system-ui,sans-serif;padding:0 8px;border-radius:9px;background:rgba(20,22,27,.78);color:#fff}
 .states figcaption{font-size:12px;color:var(--mut);text-align:center}
@@ -169,6 +179,22 @@ article{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:16p
 """
 
 
+def named(text, names):
+    """Cast ids (OLDBOY) to the names Sourabh reads (Old Sourabh): board["names"], else Title Case."""
+    return re.sub(r"\b[A-Z][A-Z0-9]{2,}\b", lambda m: names.get(m.group(0), m.group(0)), text)
+
+
+def speeches(line, names):
+    """'SOURABH [warm]: Aur haan. OLDBOY [dizzy]: Phir se?' -> [(name, mood, words), ...]"""
+    ms = list(re.finditer(r"\b([A-Z][A-Z0-9]{2,})\s*(?:\[([^\]]*)\])?\s*:\s*", line or ""))
+    out = []
+    for k, m in enumerate(ms):
+        end = ms[k + 1].start() if k + 1 < len(ms) else len(line)
+        who = names.get(m.group(1), m.group(1).title())
+        out.append((who, m.group(2) or "", line[m.end():end].strip()))
+    return out
+
+
 def tag(v):
     if not v:
         return '<span class="tag wait">not checked</span>'
@@ -206,6 +232,7 @@ def build(live=False):
     checks = json.loads(cf.read_text()) if cf.exists() else {}
     sf = D / "sources.json"  # which model drew each frame: {"O04": "ChatGPT"}; default board["source"]
     sources = json.loads(sf.read_text()) if sf.exists() else {}
+    names = board.get("names", {})
     out = D / "out"
     out.mkdir(exist_ok=True)
     total = sum(float(c["secs"]) for c in board["cuts"])
@@ -220,7 +247,7 @@ def build(live=False):
             with Image.open(f) as im:
                 ar = im.width / im.height
             src = uri(f"frames/{c['id']}.png")
-        meta = " · ".join(x for x in (c.get("shot", ""), f"{c['secs']}s", f"at {t:.1f}s") if x)
+        chips = "".join(f"<span>{E(x)}</span>" for x in (c.get("shot", ""), f"{c['secs']} s", f"{int(t // 60)}:{t % 60:04.1f}") if x)
         mo = c.get("motion") or {}
         badge = sources.get(c["id"], board.get("source", ""))
         pic = frame(src, ar, mo.get("layers", []), badge=badge) if src else '<div class="empty">no frame yet</div>'
@@ -235,12 +262,17 @@ def build(live=False):
             pic += '<div class="states">' + "".join(
                 f'<figure>{frame(small, ar, s.get("layers", []), True)}<figcaption>{E(s.get("t", ""))}</figcaption></figure>'
                 for s in mo["states"]) + "</div>"
-        rows.append(f'<article id="{c["id"]}"><div class="pic">{pic}</div><div class="meta"><b>{c["id"]}</b> {meta}'
-                    + (tag(checks.get(c["id"])) if src else "")
-                    + f'<p>{E(c["picture"])}</p>'
-                    + (f'<p class="line">{E(c["line"])}</p>' if c.get("line") else "")
-                    + (f'<p class="snd">[{E(c["sound"])}]</p>' if c.get("sound") else "")
-                    + (f'<p class="mo"><b>MOTION</b> {E(mo["note"])}</p>' if mo.get("note") else "")
+        says = speeches(c.get("line", ""), names)
+        talk = ("".join(f'<div class="say"><div class="who"><b>{E(w)}</b>{f"<i>{E(m)}</i>" if m else ""}</div>'
+                        f'<p>{E(x)}</p></div>' for w, m, x in says) if says else '<p class="silent">No dialogue</p>')
+        rows.append(f'<article id="{c["id"]}"><div class="pic">{pic}</div><div class="meta">'
+                    f'<div class="mhead"><span class="cid">{c["id"]}</span><div class="chips">{chips}</div>'
+                    + (tag(checks.get(c["id"])) if src else "") + "</div>"
+                    + f'<div class="sec"><h4>Dialogue</h4>{talk}</div>'
+                    + (f'<div class="sec"><h4>Sound</h4><p class="txt">{E(c["sound"])}</p></div>' if c.get("sound") else "")
+                    + (f'<div class="sec mo"><h4>Motion</h4><p class="txt">{E(named(mo["note"], names))}</p></div>'
+                       if mo.get("note") else "")
+                    + f'<div class="sec shot"><h4>Shot</h4><p class="txt">{E(named(c["picture"], names))}</p></div>'
                     + "</div></article>")
         t += float(c["secs"])
     refs = "".join(f'<div class="ref"><img src="{uri(r["path"], 1600, 80)}" alt="">'
@@ -254,10 +286,10 @@ def build(live=False):
     page = (f"<title>{title}</title>" + ('<meta http-equiv="refresh" content="10">' if live else "")
             + f"<style>{CSS}</style><h1>{title}</h1>"
             f'<p class="sum">{prog}{len(board["cuts"])} cuts · {total:.1f}s</p>'
-            '<div class="tabs"><input type="radio" name="t" id="t1" checked><label for="t1">Board</label>'
-            f'<input type="radio" name="t" id="t2"><label for="t2">References ({n_refs})</label>'
-            f'<div class="pane" id="p1">{"".join(rows)}</div>'
-            f'<div class="pane" id="p2">{refs or "<p>No reference images.</p>"}</div></div>')
+            + ('<div class="tabs"><input type="radio" name="t" id="t1" checked><label for="t1">Board</label>'
+               f'<input type="radio" name="t" id="t2"><label for="t2">References ({n_refs})</label>'
+               f'<div class="pane" id="p1">{"".join(rows)}</div><div class="pane" id="p2">{refs}</div></div>'
+               if n_refs else "".join(rows)))
     (out / "sheet.html").write_text(page)
     print(f"{out/'sheet.html'}  {total:.1f}s, {len(board['cuts'])} cuts")
 

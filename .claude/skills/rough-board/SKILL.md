@@ -58,7 +58,7 @@ python3 .claude/skills/rough-board/scripts/sheet.py projects/<story>/board      
 python3 .claude/skills/rough-board/scripts/sheet.py projects/<story>/board --watch   # live while frames land
 ```
 
-Every frame on the sheet carries its model label (`sources.json`); `"versions": [{"dir", "label"}]` in `cuts.json`
+Each cut reads top to bottom: id, chips (shot, length, timecode) and verdict; dialogue as speech boxes (`"names"` in `cuts.json` turns cast ids into the names he reads: OLDBOY is "Old Sourabh"); sound; motion; the shot brief last, small. Every frame on the sheet carries its model label (`sources.json`); `"versions": [{"dir", "label"}]` in `cuts.json`
 shows older versions of a cut as small labelled pictures beside it. Verdicts go in `checks.json` (green passes, red
 redraw with the reason). Stop the watcher and close ChatGPT tabs when a round is done: the Mac has 16 GB.
 
