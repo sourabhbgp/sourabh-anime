@@ -15,7 +15,14 @@
 - **Hair in wind:** method A (cut-out hair layer, pinned travelling wave, held drawings, wind speed/direction controls),
   v5 judged ~75 to 80% by Sourabh; written up as skill `.claude/skills/hair-wind/`. Improve later.
 - Mac: one mflux process at a time (two froze it); 15.5 GB of rejected models deleted; disk ~30 GB free.
-- Next: Sourabh's new task (not set yet). Open: email BFL about LoRA on FLUX 3; back up klein-v1 to HF.
+- **NEXT SESSION (Sourabh, 2026-10-26), stay on this branch:** train **klein-v2** on FLUX.2 klein 4B from scratch on
+  FACE AND EXPRESSIONS ONLY (head, neck, shoulders; no full body), like Z-Image LoRA v1 (36 head-and-shoulder images:
+  11 angles, 24 expressions, master; `brand/characters/lead/lora/v1/`), which he felt held the face best. Steps: dataset from
+  the v1 face set + newer `brand/characters/lead/expressions/` if they fit, cropped head-and-shoulders, captions (watch the
+  old navy shirt in v1 images: crop tighter or caption it); train on Modal with `lora/klein-v1/modal_train.py` adapted
+  (new folder `lora/klein-v2/`); test locally: chai, sad, laugh, angry + one full-body shot with outfit references
+  (face LoRA + ringer-tee refs), side by side with klein-v1. Outfit/body no longer come from the LoRA.
+- Open: email BFL about LoRA on FLUX 3; back up klein-v1 to HF.
 
 ## Session closed 2026-10-24, evening (branch `character/main-character-development`): analytics + lead voice
 
