@@ -13,6 +13,14 @@ LORAS = {
     "v2-2500": V2 / "leadboy_klein-v2.safetensors",
 }
 FIT_REF = LEAD / "data-v2/39.png"
+# age fixes (v2 read as 15-16): stronger adult prompt, weaker LoRA, a little klein-v1 (the older face) mixed in
+AGE = {
+    "age-a": [(LORAS["v2-2500"], 1.0)],
+    "age-b": [(LORAS["v2-2500"], 0.8)],
+    "age-c": [(LORAS["v2-2500"], 0.7), (LORAS["v1"], 0.4)],
+}
+ADULT = ("He is 20 years old, a college-age young adult man: longer oval face, defined jawline and cheekbones, slimmer "
+         "cheeks with no baby fat, visible adam's apple, broad grown-up shoulders, no blush on his cheeks.")
 EYES = "His two eyes are DIFFERENT colours: picture-left eye GOLD, picture-right eye dark BROWN."
 TAIL = ("He is a 19-year-old young adult man, adult proportions, mature face, not a child. Eyes completely dry, no tears. "
         "Normal flat teeth. Anime cel shading, expressive anime acting, no stickers, no text, no marks on his hands.")
@@ -33,19 +41,22 @@ SHOTS = {
 }
 SEED = "42"
 names = sys.argv[1:] or list(LORAS)
+AGE_SHOTS = ("chai", "laugh", "angry")
 (HERE / "out").mkdir(exist_ok=True)
 for ln in names:
-    lora = LORAS[ln]
-    if not lora.exists():
-        print("MISSING", lora, flush=True); continue
+    loras = AGE.get(ln) or [(LORAS[ln], 1.0)]
+    if not all(l.exists() for l, _ in loras):
+        print("MISSING", loras, flush=True); continue
     for sn, (edit, p) in SHOTS.items():
+        if ln in AGE and sn not in AGE_SHOTS:
+            continue
         out = HERE / "out" / f"{sn}-{ln}.png"
         if out.exists():
             continue
         h = "1344" if sn == "fullbody" else "1024"
         cmd = ["mflux-generate-flux2-edit" if edit else "mflux-generate-flux2", "--model", KLEIN, "--base-model", "flux2-klein-4b",
-               "--low-ram", "--steps", "4", "--lora", str(lora), "1.0", "--seed", SEED, "--width", "768", "--height", h,
-               "--prompt", f"{p}. {EYES} {TAIL}", "--output", str(out)]
+               "--low-ram", "--steps", "4", "--lora-paths", *[str(l) for l, _ in loras], "--lora-scales", *[str(w) for _, w in loras], "--seed", SEED, "--width", "768", "--height", h,
+               "--prompt", f"{p}. {EYES} {ADULT + ' ' if ln in AGE else ''}{TAIL}", "--output", str(out)]
         if edit:
             cmd[-2:-2] = ["--image-paths", str(FIT_REF)]
         t = time.time(); r = subprocess.run(cmd, capture_output=True, text=True)

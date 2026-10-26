@@ -8,7 +8,11 @@
 - **Test vs klein-v1** (chai, sad, laugh, angry, full body with fit ref; `klein-v2-test/test_klein_v2.py`, page
   https://claude.ai/artifact/SVDRkWzfzUYB1suFye7V9Q): my pick step 2500, closer to the master face (fringe lock, rounder
   face), eyes right 5/5, ringer tee obeyed (no navy-shirt leak), full body holds. Weaker: looks younger, smaller laugh.
-- **Open:** Sourabh's verdict; then back up klein-v1 and klein-v2 to HF.
+- **Decision (Sourabh):** klein-v2 looks 15-16, so **klein-v1 stays the lead LoRA**; klein-v2 parked. Cause: the master
+  face itself reads young; klein-v1 looks 19 because it drifted from it. Backup if ever needed: aged-master options
+  (ChatGPT, 4 steps of aging, eyes/hair kept) in `lab/open-image/train/lead/klein-v2-test/master-aged-options-r1.png`
+  (local); a retrain would re-age the 36 images from a chosen one. Prompt-only age fixes (age-a/b/c) rendered, not reviewed.
+- **Open:** back up klein-v1 to HF.
 
 ## Session 2026-10-26 (branch `character/main-character-development`): image models, klein LoRA, Ten minute v4, hair-wind skill
 
