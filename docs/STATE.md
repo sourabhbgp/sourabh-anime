@@ -23,7 +23,7 @@
   redraw the 36-image face set from it in ChatGPT (11 angles, ~24 expressions, ringer tee; 2x2 grids, ~10 generations),
   check each (eyes, teeth, no stickers, same face), train klein-v3 on Modal (~$1), test vs klein-v1. My caveats: it reads
   ~18, so push the jaw slightly older while redrawing; the fringe strand touches the gold eye (rule: never cover it).
-- **Open:** back up klein-v1 to HF.
+- **klein-v1 backed up to HF** (`lead/klein-v1/`, 133 files hash-checked, 2026-10-26). klein-v2 (parked) is local only.
 
 ## Session 2026-10-26 (branch `character/main-character-development`): image models, klein LoRA, Ten minute v4, hair-wind skill
 
