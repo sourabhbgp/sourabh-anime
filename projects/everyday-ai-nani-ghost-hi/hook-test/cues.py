@@ -76,9 +76,10 @@ def version_cues(voice):
     c["hit"] = fr(c["rush"] + 4 / FPS)        # 4 accelerating zoom frames onto her eye; the hit on the next (last)
     c["black"] = fr(c["hit"] + 6 / FPS)       # 6-frame hold with 2 frames of shake, then black (with grain)
     c["laugh"] = fr(c["black"] - 1 / FPS)     # the three laughs (not respaced) from the hold's last frame
-    c["rewind"] = fr(c["black"] + 1.0)
-    c["din"] = fr(c["rewind"] + 1.0)
-    c["end"] = fr(c["din"] + 1.2)
+    # v10.1 (Sourabh 2026-10-27): no rewind, no "3 din pehle" card; the hook ends on black with her laugh, when the
+    # third laugh has died away (3.6 s into the take). rewind and din are kept as cue names at the end (never reached)
+    c["end"] = fr(c["laugh"] + 3.6)
+    c["rewind"] = c["din"] = c["end"]
     return c
 
 

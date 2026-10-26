@@ -257,7 +257,7 @@ JROOM_FRAME = np.asarray(JROOM.transform((W, H), Image.AFFINE, (1 / SJ, 0, 0, 0,
                                          resample=Image.BICUBIC)).astype(np.float32)
 
 
-VERSION = "v10.0"
+VERSION = "v10.1"
 
 
 def compose_hook(cc, t, fidx):

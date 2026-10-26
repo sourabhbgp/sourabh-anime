@@ -65,3 +65,4 @@
 - v9.8 note (2026-10-27): the thunder in the first 4 s was too fast; give each roll time. v9.9: strikes 1.0/2.5/3.9/5.3 s, rolls 1.4 to 1.5 s, hook 13.1 s.
 - FINAL (2026-10-27): Sourabh chose v9.8 as the final hook (v9.9's spaced thunder rejected); code restored to v9.8.
 - v10.0 (2026-10-27, from QA + taste on v9.8, Sourabh: do it, then compare with v9.8): visible 10% push in the empty first second, 12% creep onto her eye under "Beta", clean rewind (no grey VHS bars). v9.8 kept for comparison.
+- v10.1 (2026-10-27): v10 is better; no rewind, no "3 din pehle" card: the hook ends on black with her laugh (11.3 s).
