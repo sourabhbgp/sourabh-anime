@@ -62,3 +62,4 @@
   own flash. Why v9.5 sounded better (sound agent, SOUND-v9.7.md): a quiet first second, and cracks that stand apart
   (each falls about 20 dB before the next) and climb; v9.6 started at full thunder and merged into one block.
 - v9.7 note (2026-10-27): remove the small thunder at the peek (around her eye); room tone only into "Beta...". v9.8.
+- v9.8 note (2026-10-27): the thunder in the first 4 s was too fast; give each roll time. v9.9: strikes 1.0/2.5/3.9/5.3 s, rolls 1.4 to 1.5 s, hook 13.1 s.

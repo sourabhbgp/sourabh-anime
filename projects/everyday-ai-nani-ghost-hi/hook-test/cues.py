@@ -49,10 +49,12 @@ def version_cues(voice):
     c["s1"] = 1.0                             # v9.2 (Sourabh): 1 s of the dark empty room, then strike 1 shows her (H1)
     # v9.6 (Sourabh 2026-10-27): between strike 1 and strike 2 the thunder roars twice, the first as before, the
     # second stronger; she stays in her dark frame (the slow push) through both
-    c["r2"] = c["s1"] + 0.9                   # the second, stronger roar (sound only)
-    c["s2"] = c["r2"] + 0.8                   # mid (H2)
-    c["s3"] = c["s2"] + n(MID) + 0.4          # close (H3)
-    c["leave"] = c["s3"] + n(CLOSE) + 0.15    # in the dark, H3's dark frame decays to the empty room (H4's dark)
+    # v9.9 (Sourabh 2026-10-27: "thunder is little fast, not enough time to thunder"): each crack's roll rumbles out
+    # (down about 18 to 20 dB) before the next flash: strikes 1.5, 1.4, 1.4 s apart (were 0.9, 0.8, 0.7)
+    c["r2"] = c["s1"] + 1.5                   # the second, stronger roar, on its own flash (E1)
+    c["s2"] = c["r2"] + 1.4                   # mid (H2)
+    c["s3"] = c["s2"] + 1.4                   # close (H3)
+    c["leave"] = c["s3"] + n(CLOSE) + 0.45    # v9.9: +0.3 s in H3's dark frame so the close roll gets about 1.4 s
     c["leave_end"] = c["leave"] + 0.3
     # v9.5 (Sourabh 2026-10-27: 3 to 6 s, the hold and the peek, took too long; 1.5 to 2 s): the dark empty room 0.3 s,
     # the grab on threes (K1 to K5 three frames each), short holds (K5 0.12, K6 0.15, K7 0.12, K8 0.2), P1 and P2 three
