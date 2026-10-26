@@ -495,6 +495,20 @@ def main():
         else:  # each K onto K8 by the room (the jamb finder picks different edges of the new jamb); then K8's placement
             dx, dy = room_shift(full["K8"], full[nm])
             place[nm] = [KS_, KS_ * dx + KT_[0], KS_ * dy + KT_[1]]
+    # v9.4 QA: the K4 room is a different drawing on the right (a lit window where P has a lamp), so at K8 -> P1 the
+    # window vanished. The right part of every K panel (P1 x > 700, beyond her hand and P1's hair) is taken from P1,
+    # warped into the K panel by its placement, with an 80 px soft seam: one room on the right throughout.
+    qy, qx = np.mgrid[0:1440, 0:1440].astype(np.float32)
+    for nm in names:
+        if nm[0] != "K":
+            continue
+        sc, tx, ty = place[nm]
+        px, py = sc * qx + tx, sc * qy + ty  # the P1 point of each K pixel
+        p1 = np.dstack([ndi.map_coordinates(full["P1"][..., c], [py, px], order=1, mode="nearest") for c in range(3)])
+        m = np.clip((px - 620.0) / 80.0, 0, 1)[..., None]
+        full[nm] = full[nm] * (1 - m) + p1 * m
+        save(j_curve(full[nm], 1.15), f"{nm}full.png")
+    save(j_curve(np.min(np.stack([full[f"K{i}"] for i in range(1, 9)]), 0), 1.15), "Kroom.png")
     (OUT / "KP-place.json").write_text(_json.dumps(place, indent=1))
     print("K/P placements [s, tx, ty] in P1 panel px:", place)
     for name, cut in (("J1s", 940.0), ("J2s", 1098.0)):  # the gaps between J3's fingers (measured row profile)
