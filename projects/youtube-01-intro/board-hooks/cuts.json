@@ -1,0 +1,632 @@
+{
+  "title": "YouTube intro: three hooks with motion design (board round 3)",
+  "aspect": "16:9",
+  "model": "klein",
+  "characters": {
+    "BOY": "Indian teenage boy, simple cartoon style, short spiky hair, plain t-shirt, sits in a gaming chair",
+    "MUMMY": "Indian mother, about 45, hair in a low bun, festive saree with a wide dark border",
+    "SOURABH": {
+      "look": "19-year-old young man, messy jet-black anime hair, oversized ringer t-shirt with a contrasting collar and sleeve cuffs, knee-length shorts, anime style",
+      "lora": {
+        "path": "/Users/sourabh/Desktop/sourabh-anime/lab/open-image/train/lead/klein-v1-out/klein-v1/leadboy_klein-v1/leadboy_klein-v1.safetensors",
+        "scale": 1.0,
+        "trigger": "leadboy"
+      }
+    }
+  },
+  "places": {
+    "ROOM": "a young man's small Indian bedroom at night, gaming monitor glowing on a desk, bed with a crumpled sheet, door, a desk lamp"
+  },
+  "cuts": [
+    {
+      "id": "A01",
+      "scene": "A: Main hu",
+      "secs": 2,
+      "place": "",
+      "shot": "",
+      "picture": "pure dark screen (made by hand)",
+      "line": "",
+      "sound": "typing-click storm, faster and faster",
+      "motion": {
+        "note": "Comment cards pop in all over the dark screen: 3, then 30, then 300, accelerating until the screen is full. Counter ticks up in the corner.",
+        "layers": [
+          {
+            "type": "cards",
+            "texts": [
+              "Main Sourabh nahi hu",
+              "We are not Saurabh and we wouldn't want to be",
+              "I would never be Saurabh lol",
+              "Bhagwan ka shukriya ki main Sourabh nahi hu",
+              "Main Sourabh nahi hu 🙏",
+              "Main Sourabh nahi hu"
+            ],
+            "count": 34,
+            "seed": 3
+          },
+          {
+            "type": "counter",
+            "text": "\"Main Sourabh nahi hu\"  x 337",
+            "x": 50,
+            "y": 88
+          }
+        ]
+      }
+    },
+    {
+      "id": "A02",
+      "scene": "A: Main hu",
+      "secs": 2,
+      "place": "ROOM",
+      "shot": "medium",
+      "picture": "SOURABH stands in his room and raises one hand halfway like answering roll call, sheepish small smile, looking at the camera",
+      "line": "SOURABH: ...Main hu.",
+      "sound": "the click storm stops dead; silence under the line",
+      "motion": {
+        "note": "One card in the middle of the wall tears open like paper; he is behind it. Torn edges fly off left and right.",
+        "layers": [
+          {
+            "type": "torn"
+          }
+        ]
+      },
+      "seed": 69391
+    },
+    {
+      "id": "A03",
+      "scene": "A: Main hu",
+      "secs": 3,
+      "place": "",
+      "shot": "close-up",
+      "picture": "(same frame as round 2 C101) a smartphone held upright in one hand against a plain dark background; on its screen a cartoon drawing: BOY sits in a gaming chair and shouts angrily, mouth wide open, brows down; behind him MUMMY stands silent at the door with a hurt face, mouth closed",
+      "line": "BETA (real part 1 clip): Kya hai yaar Mummy! Subah se dimaag kha rahi ho!",
+      "sound": "real clip audio, phone-thin",
+      "motion": {
+        "note": "Label slides in top-left. View counter under the phone rolls 0 to 47,00,000 in 1.5 s, digits blurring.",
+        "layers": [
+          {
+            "type": "label",
+            "text": "Mummy ka birthday",
+            "x": 4,
+            "y": 8
+          },
+          {
+            "type": "counter",
+            "text": "47,00,000 views",
+            "x": 50,
+            "y": 90,
+            "big": 1
+          }
+        ]
+      },
+      "seed": 30615
+    },
+    {
+      "id": "A04",
+      "scene": "A: Main hu",
+      "secs": 3,
+      "place": "ROOM",
+      "shot": "medium",
+      "picture": "SOURABH in his room glances sideways and up at something huge off to the right, wincing, one eye half shut, teeth clenched",
+      "line": "SOURABH: Ek mahina. 2.5 crore views. Aur sabne mujhe maara.",
+      "sound": "whoosh up with the graph; card pops",
+      "motion": {
+        "note": "A views graph draws itself across the right half and shoots off the top of the frame. Hate cards fly in from the right edge and stick around him.",
+        "layers": [
+          {
+            "type": "graph",
+            "x": 52,
+            "y": 12,
+            "w": 44,
+            "h": 62,
+            "label": "2.5 crore+ views, 1 mahina"
+          },
+          {
+            "type": "cards",
+            "texts": [
+              "Main to pehle Saurabh ko 2 rapte maarti",
+              "2 kam hai, 1000 chaante",
+              "table phek ke maaro"
+            ],
+            "count": 3,
+            "seed": 7,
+            "area": [
+              55,
+              60,
+              98,
+              98
+            ]
+          }
+        ]
+      },
+      "seed": 21065
+    },
+    {
+      "id": "A05",
+      "scene": "A: Main hu",
+      "secs": 3,
+      "place": "ROOM",
+      "shot": "medium close-up",
+      "picture": "SOURABH with a cheeky guilty grin, one hand rubbing his cheek as if he was just slapped, eyes on the camera",
+      "line": "SOURABH: Itne chaante pade... ki chehra hi badal gaya.",
+      "sound": "one big slap on 'chaante'",
+      "motion": {
+        "note": "On the slap, for 3 frames his OLD cartoon face flashes over his head, then snaps back to the new face.",
+        "layers": [
+          {
+            "type": "flash",
+            "text": "old face flash, 3 frames"
+          }
+        ]
+      },
+      "seed": 78902
+    },
+    {
+      "id": "A06",
+      "scene": "A: Main hu",
+      "secs": 3,
+      "place": "ROOM",
+      "shot": "medium close-up",
+      "picture": "(local klein-v1 edit of ChatGPT panel A02g as the room anchor, seed 21) Camera a little further back, eye level: SOURABH seen from about the waist up in his room, one hand on his chest as he talks, calm confident half smile, eyes on the viewer",
+      "line": "SOURABH: Wahi beta hu. Aaj aapke saare comments ka jawaab... ek ek karke.",
+      "sound": "music in",
+      "motion": {
+        "note": "Name tag slides in low-left like a character intro. Title holds 1 s.",
+        "layers": [
+          {
+            "type": "nametag",
+            "text": "SOURABH, 19",
+            "sub": "naya chehra, wahi beta"
+          }
+        ]
+      },
+      "seed": 21
+    },
+    {
+      "id": "B01",
+      "scene": "B: Chaanta counter",
+      "secs": 2,
+      "place": "ROOM",
+      "shot": "medium",
+      "picture": "SOURABH sitting on a chair, his head turned sharply to the side so his face is in profile, eyes squeezed shut, hair flung sideways",
+      "line": "",
+      "sound": "one loud slap, then silence",
+      "motion": {
+        "note": "Counter in the corner flips 0 to 1 on the slap. A cartoon handprint stamps onto his cheek.",
+        "layers": [
+          {
+            "type": "counter",
+            "text": "CHAANTE: 1",
+            "x": 84,
+            "y": 14
+          },
+          {
+            "type": "stamp",
+            "text": "✋",
+            "x": 50,
+            "y": 40
+          }
+        ]
+      },
+      "seed": 9851
+    },
+    {
+      "id": "B02",
+      "scene": "B: Chaanta counter",
+      "secs": 3,
+      "place": "ROOM",
+      "shot": "medium",
+      "picture": "SOURABH sits on a chair facing the camera with his arms crossed, deadpan unbothered face, half closed eyes",
+      "line": "SOURABH: Yeh har comment... ek chaanta hai.",
+      "sound": "each card = a slap, faster and faster",
+      "motion": {
+        "note": "Hate cards pop in one by one; each one is a slap SFX and a head-jerk pose swap. Counter races 12, 340, 1000.",
+        "layers": [
+          {
+            "type": "counter",
+            "text": "CHAANTE: 1000",
+            "x": 84,
+            "y": 14
+          },
+          {
+            "type": "cards",
+            "texts": [
+              "Main to pehle Saurabh ko 2 rapte maarti",
+              "2 kam hai, 1000 chaante",
+              "table phek ke maaro",
+              "5 punch meri taraf se",
+              "Saurabh ko gaali dene wala button ---->",
+              "rapte nahi laat"
+            ],
+            "count": 6,
+            "seed": 11
+          }
+        ]
+      },
+      "seed": 23063
+    },
+    {
+      "id": "B03",
+      "scene": "B: Chaanta counter",
+      "secs": 3,
+      "place": "",
+      "shot": "close-up",
+      "picture": "(same frame as round 2 C101) a smartphone held upright in one hand against a plain dark background; on its screen a cartoon drawing: BOY sits in a gaming chair and shouts angrily, mouth wide open, brows down; behind him MUMMY stands silent at the door with a hurt face, mouth closed",
+      "line": "BETA (real part 1 clip): Kya hai yaar Mummy! Subah se dimaag kha rahi ho!",
+      "sound": "",
+      "motion": {
+        "note": "Evidence: the clip plays on the phone; counter keeps ticking in the corner even here.",
+        "layers": [
+          {
+            "type": "label",
+            "text": "Kyun? Yeh dekho.",
+            "x": 4,
+            "y": 8
+          },
+          {
+            "type": "counter",
+            "text": "CHAANTE: 4,812",
+            "x": 84,
+            "y": 14
+          }
+        ]
+      },
+      "seed": 28577
+    },
+    {
+      "id": "B04",
+      "scene": "B: Chaanta counter",
+      "secs": 3,
+      "place": "ROOM",
+      "shot": "medium",
+      "picture": "SOURABH alone, sitting on a chair, leaning back, looking up at the top right corner of the picture with his mouth open, alarmed",
+      "line": "SOURABH: Mummy ka birthday bhool gaya tha. 2.5 crore views. Ginti hi band ho gayi.",
+      "sound": "",
+      "motion": {
+        "note": "The counter spins so fast it glitches, overheats and breaks into pieces that fall past him. Views graph flashes behind.",
+        "layers": [
+          {
+            "type": "counter",
+            "text": "CHAANTE: ERROR",
+            "x": 80,
+            "y": 14,
+            "broken": 1
+          },
+          {
+            "type": "graph",
+            "x": 6,
+            "y": 14,
+            "w": 36,
+            "h": 50,
+            "label": "2.5 crore+ views"
+          }
+        ]
+      },
+      "seed": 74265
+    },
+    {
+      "id": "B05",
+      "scene": "B: Chaanta counter",
+      "secs": 3,
+      "place": "ROOM",
+      "shot": "medium close-up",
+      "picture": "SOURABH grins and rubs his cheek with one hand, eyes on the camera",
+      "line": "SOURABH: Itna pita... ki chehra hi naya aa gaya.",
+      "sound": "",
+      "motion": {
+        "note": "His face flickers old, new, old, new (pose swaps on 4 slaps), then settles on the new face.",
+        "layers": [
+          {
+            "type": "flash",
+            "text": "old / new / old / new flicker"
+          }
+        ]
+      },
+      "seed": 98786
+    },
+    {
+      "id": "B06",
+      "scene": "B: Chaanta counter",
+      "secs": 3,
+      "place": "ROOM",
+      "shot": "medium",
+      "picture": "SOURABH sits forward on the chair with one hand raised palm out toward the camera, confident half smile",
+      "line": "SOURABH: Bas. Ab meri baari. Comments ka jawaab, ek ek karke.",
+      "sound": "the last card stops in mid-air; music in",
+      "motion": {
+        "note": "A card flying at him freezes in mid-air in front of his palm. Name tag slides in.",
+        "layers": [
+          {
+            "type": "cards",
+            "texts": [
+              "2 kam hai, 1000 chaante"
+            ],
+            "count": 1,
+            "seed": 2,
+            "area": [
+              30,
+              30,
+              45,
+              45
+            ]
+          },
+          {
+            "type": "nametag",
+            "text": "SOURABH, 19",
+            "sub": "naya chehra, wahi beta"
+          }
+        ]
+      },
+      "seed": 58403
+    },
+    {
+      "id": "C01",
+      "scene": "C: Take 1",
+      "secs": 2,
+      "place": "ROOM",
+      "shot": "low angle medium",
+      "picture": "SOURABH strikes a heroic pose in his room, low camera looking up at him, fists on hips, chin up, hair blowing as if in wind, dramatic rim light",
+      "line": "SOURABH (hero voice): Main Sourabh. Mummy ka laadla.",
+      "sound": "big heroic music sting",
+      "motion": {
+        "note": "Clapper slate snaps shut in the corner. Light rays rotate slowly behind him.",
+        "layers": [
+          {
+            "type": "slate",
+            "text": "INTRO  TAKE 1"
+          }
+        ]
+      },
+      "seed": 97139
+    },
+    {
+      "id": "C02",
+      "scene": "C: Take 1",
+      "secs": 2,
+      "place": "ROOM",
+      "shot": "low angle medium",
+      "picture": "SOURABH standing alone in his room, a blank white card stuck flat over his eyes, mouth open in shock, arms frozen out",
+      "line": "",
+      "sound": "record scratch; music dies",
+      "motion": {
+        "note": "A comment card flies in and slaps flat onto his face mid-pose. Hard freeze.",
+        "layers": [
+          {
+            "type": "cards",
+            "texts": [
+              "Laadla?? Birthday toh bhool gaya!"
+            ],
+            "count": 1,
+            "seed": 1,
+            "area": [
+              38,
+              22,
+              62,
+              40
+            ]
+          }
+        ]
+      },
+      "seed": 32916
+    },
+    {
+      "id": "C03",
+      "scene": "C: Take 1",
+      "secs": 3,
+      "place": "",
+      "shot": "close-up",
+      "picture": "(same frame as round 2 C101) a smartphone held upright in one hand against a plain dark background; on its screen a cartoon drawing: BOY sits in a gaming chair and shouts angrily, mouth wide open, brows down; behind him MUMMY stands silent at the door with a hurt face, mouth closed",
+      "line": "BETA (real part 1 clip): Kya hai yaar Mummy! Subah se dimaag kha rahi ho!",
+      "sound": "",
+      "motion": {
+        "note": "SABOOT stamp slams onto the phone. Views counter rolls to 47,00,000.",
+        "layers": [
+          {
+            "type": "stamp",
+            "text": "SABOOT",
+            "x": 72,
+            "y": 30
+          },
+          {
+            "type": "counter",
+            "text": "47,00,000 views",
+            "x": 50,
+            "y": 90,
+            "big": 1
+          }
+        ]
+      },
+      "seed": 53261
+    },
+    {
+      "id": "C04",
+      "scene": "C: Take 1",
+      "secs": 3,
+      "place": "ROOM",
+      "shot": "medium",
+      "picture": "SOURABH stands deflated in his room, shoulders dropped, covered up to his chest in a heap of blank white cards, deadpan face",
+      "line": "SOURABH: Haan. Isliye 2.5 crore views pe sab mujhpe chadh gaye.",
+      "sound": "",
+      "motion": {
+        "note": "Cards keep raining onto the heap. Views graph spikes in the background.",
+        "layers": [
+          {
+            "type": "cards",
+            "texts": [
+              "Main to pehle Saurabh ko 2 rapte maarti",
+              "2 kam hai, 1000 chaante",
+              "table phek ke maaro",
+              "5 punch meri taraf se",
+              "Saurabh ko gaali dene wala button ---->",
+              "rapte nahi laat",
+              "Main Sourabh nahi hu",
+              "We are not Saurabh and we wouldn't want to be"
+            ],
+            "count": 8,
+            "seed": 5,
+            "area": [
+              2,
+              4,
+              98,
+              55
+            ]
+          },
+          {
+            "type": "graph",
+            "x": 64,
+            "y": 10,
+            "w": 32,
+            "h": 40,
+            "label": "2.5 crore+"
+          }
+        ]
+      },
+      "seed": 67047
+    },
+    {
+      "id": "C05",
+      "scene": "C: Take 1",
+      "secs": 3,
+      "place": "ROOM",
+      "shot": "medium",
+      "picture": "SOURABH sits on the edge of his bed, relaxed, elbows on knees, honest small smile, looking at the camera",
+      "line": "SOURABH: Theek hai, asli intro. Main Sourabh, 19. Chehra naya hai, beta wahi.",
+      "sound": "",
+      "motion": {
+        "note": "Slate snaps again: TAKE 2. No music, just the room.",
+        "layers": [
+          {
+            "type": "slate",
+            "text": "INTRO  TAKE 2"
+          }
+        ]
+      },
+      "seed": 15785
+    },
+    {
+      "id": "C06",
+      "scene": "C: Take 1",
+      "secs": 2,
+      "place": "ROOM",
+      "shot": "medium close-up",
+      "picture": "SOURABH sitting on his bed holds up one small blank white card between two fingers, eyebrow raised, smirking at the camera",
+      "line": "SOURABH: Par pehle... aapke ilzaam.",
+      "sound": "music in",
+      "motion": {
+        "note": "The card in his fingers fills in with the first comment as the camera pushes in.",
+        "layers": [
+          {
+            "type": "cards",
+            "texts": [
+              "Main Sourabh nahi hu"
+            ],
+            "count": 1,
+            "seed": 4,
+            "area": [
+              20,
+              30,
+              40,
+              45
+            ]
+          }
+        ]
+      },
+      "seed": 58503
+    },
+    {
+      "id": "A02g",
+      "scene": "A: Main hu, same cuts in ChatGPT art",
+      "secs": 2,
+      "place": "ROOM",
+      "shot": "medium",
+      "picture": "ChatGPT, panel 1 of one 2x2 grid (about 2 min for all four). SOURABH stands in his room and raises one hand halfway like answering roll call, sheepish small smile, looking at the camera",
+      "line": "SOURABH: ...Main hu.",
+      "sound": "the click storm stops dead; silence under the line",
+      "motion": {
+        "note": "One card in the middle of the wall tears open like paper; he is behind it. Torn edges fly off left and right.",
+        "layers": [
+          {
+            "type": "torn"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A04g",
+      "scene": "A: Main hu, same cuts in ChatGPT art",
+      "secs": 3,
+      "place": "ROOM",
+      "shot": "medium",
+      "picture": "ChatGPT, panel 2 of one 2x2 grid (about 2 min for all four). SOURABH in his room glances sideways and up at something huge off to the right, wincing, one eye half shut, teeth clenched",
+      "line": "SOURABH: Ek mahina. 2.5 crore views. Aur sabne mujhe maara.",
+      "sound": "whoosh up with the graph; card pops",
+      "motion": {
+        "note": "A views graph draws itself across the right half and shoots off the top of the frame. Hate cards fly in from the right edge and stick around him.",
+        "layers": [
+          {
+            "type": "graph",
+            "x": 52,
+            "y": 12,
+            "w": 44,
+            "h": 62,
+            "label": "2.5 crore+ views, 1 mahina"
+          },
+          {
+            "type": "cards",
+            "texts": [
+              "Main to pehle Saurabh ko 2 rapte maarti",
+              "2 kam hai, 1000 chaante",
+              "table phek ke maaro"
+            ],
+            "count": 3,
+            "seed": 7,
+            "area": [
+              55,
+              60,
+              98,
+              98
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "A05g",
+      "scene": "A: Main hu, same cuts in ChatGPT art",
+      "secs": 3,
+      "place": "ROOM",
+      "shot": "medium close-up",
+      "picture": "ChatGPT, panel 3 of one 2x2 grid (about 2 min for all four). SOURABH with a cheeky guilty grin, one hand rubbing his cheek as if he was just slapped, eyes on the camera",
+      "line": "SOURABH: Itne chaante pade... ki chehra hi badal gaya.",
+      "sound": "one big slap on 'chaante'",
+      "motion": {
+        "note": "On the slap, for 3 frames his OLD cartoon face flashes over his head, then snaps back to the new face.",
+        "layers": [
+          {
+            "type": "flash",
+            "text": "old face flash, 3 frames"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A06g",
+      "scene": "A: Main hu, same cuts in ChatGPT art",
+      "secs": 3,
+      "place": "ROOM",
+      "shot": "medium close-up",
+      "picture": "ChatGPT, panel 4 of one 2x2 grid (about 2 min for all four). SOURABH leans toward the camera, calm confident half smile, one eyebrow raised",
+      "line": "SOURABH: Wahi beta hu. Aaj aapke saare comments ka jawaab... ek ek karke.",
+      "sound": "music in",
+      "motion": {
+        "note": "Name tag slides in low-left like a character intro. Title holds 1 s.",
+        "layers": [
+          {
+            "type": "nametag",
+            "text": "SOURABH, 19",
+            "sub": "naya chehra, wahi beta"
+          }
+        ]
+      }
+    }
+  ]
+}

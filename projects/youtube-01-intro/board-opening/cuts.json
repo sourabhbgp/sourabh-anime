@@ -1,0 +1,23 @@
+{
+  "title": "YouTube intro: opening 'Public demand' (script MERGED-v2)",
+  "aspect": "16:9",
+  "model": "klein",
+  "edit": "Same room, same pencil style and light as the first image. The cartoon boy is the boy from the second image, in the same simple cartoon style. New shot: ",
+  "characters": {
+    "OLDBOY": "simple cartoon Indian teenage boy, spiky hair, round face, plain light t-shirt and jeans, drawn in a simple flat cartoon style",
+    "SOURABH": {"look": "19-year-old young man, messy jet-black anime hair, dark oversized ringer t-shirt with a light crew collar and sleeve cuffs, anime style",
+                "lora": {"path": "/Users/sourabh/Desktop/sourabh-anime/lab/open-image/train/lead/klein-v1-out/klein-v1/leadboy_klein-v1/leadboy_klein-v1.safetensors", "scale": 1.0, "trigger": "leadboy"}},
+    "MUMMY": "Indian mother, about 45, hair in a low bun, saree"
+  },
+  "places": {"ROOM": "his bedroom in the evening: bed on the left, desk with a glowing monitor and a gaming chair in the middle, door on the right"},
+  "references": [
+    {"path": "refs/room.png", "note": "Room anchor (ChatGPT, from hook A). Every local frame here is an edit of it."},
+    {"path": "art/scold.png", "note": "The old Sourabh reference (second anchor in two-boy cuts)."}
+  ],
+  "cuts": [
+    {"id": "O03", "scene": "Opening", "secs": 3, "place": "ROOM", "shot": "medium wide",
+     "anchor": ["refs/room.png", "art/scold.png"],
+     "picture": "Camera at eye level, a few steps back: OLDBOY sits frozen in the gaming chair on the right, turned toward the door, mouth wide open mid-shout; SOURABH stands on the left beside the chair, scratching the back of his head, embarrassed small wince, looking at the viewer",
+     "line": "SOURABH [embarrassed]: Haan... yeh main hi hoon. Chehra naya hai, banda wahi.", "sound": "footsteps"}
+  ]
+}

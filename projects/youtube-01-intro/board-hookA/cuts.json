@@ -1,0 +1,502 @@
+{
+    "title": "YouTube intro: hook A 'Main hu' (local frames, designed motion)",
+    "aspect": "16:9",
+    "model": "klein",
+    "characters": {
+        "BOY": "Indian teenage boy, simple cartoon style, short spiky hair, plain t-shirt, sits in a gaming chair",
+        "MUMMY": "Indian mother, about 45, hair in a low bun, festive saree with a wide dark border",
+        "SOURABH": {
+            "look": "19-year-old young man, messy jet-black anime hair, dark oversized ringer t-shirt with a light crew collar and sleeve cuffs, anime style",
+            "lora": {
+                "path": "/Users/sourabh/Desktop/sourabh-anime/lab/open-image/train/lead/klein-v1-out/klein-v1/leadboy_klein-v1/leadboy_klein-v1.safetensors",
+                "scale": 1.0,
+                "trigger": "leadboy"
+            }
+        }
+    },
+    "places": {
+        "ROOM": "his small bedroom at night"
+    },
+    "cuts": [
+        {
+            "id": "A01",
+            "scene": "Hook A: Main hu",
+            "secs": 2.5,
+            "place": "",
+            "shot": "",
+            "picture": "dark screen (hand-made), motion graphics only",
+            "line": "",
+            "sound": "one ping, then a typing-click storm, faster and faster",
+            "motion": {
+                "note": "Comment cards pop in all over the dark screen with a small overshoot (scale 0.8 to 1.05 to 1): 3 cards in the first 0.5 s, 30 by 1.5 s, the screen buried by 2.3 s.",
+                "layers": [
+                    {
+                        "type": "cards",
+                        "texts": [
+                            "Main Sourabh nahi hu",
+                            "We are not Saurabh and we wouldn't want to be",
+                            "I would never be Saurabh lol",
+                            "Bhagwan ka shukriya ki main Sourabh nahi hu",
+                            "Main Sourabh nahi hu 🙏",
+                            "Main Sourabh nahi hu 😤",
+                            "Thank god main Sourabh nahi hu"
+                        ],
+                        "count": 40,
+                        "seed": 3
+                    }
+                ],
+                "states": [
+                    {
+                        "t": "0.3 s",
+                        "layers": [
+                            {
+                                "type": "cards",
+                                "texts": [
+                                    "Main Sourabh nahi hu",
+                                    "We are not Saurabh and we wouldn't want to be",
+                                    "I would never be Saurabh lol",
+                                    "Bhagwan ka shukriya ki main Sourabh nahi hu",
+                                    "Main Sourabh nahi hu 🙏",
+                                    "Main Sourabh nahi hu 😤",
+                                    "Thank god main Sourabh nahi hu"
+                                ],
+                                "count": 3,
+                                "seed": 3
+                            }
+                        ]
+                    },
+                    {
+                        "t": "1.4 s",
+                        "layers": [
+                            {
+                                "type": "cards",
+                                "texts": [
+                                    "Main Sourabh nahi hu",
+                                    "We are not Saurabh and we wouldn't want to be",
+                                    "I would never be Saurabh lol",
+                                    "Bhagwan ka shukriya ki main Sourabh nahi hu",
+                                    "Main Sourabh nahi hu 🙏",
+                                    "Main Sourabh nahi hu 😤",
+                                    "Thank god main Sourabh nahi hu"
+                                ],
+                                "count": 14,
+                                "seed": 3
+                            }
+                        ]
+                    },
+                    {
+                        "t": "2.3 s",
+                        "layers": [
+                            {
+                                "type": "cards",
+                                "texts": [
+                                    "Main Sourabh nahi hu",
+                                    "We are not Saurabh and we wouldn't want to be",
+                                    "I would never be Saurabh lol",
+                                    "Bhagwan ka shukriya ki main Sourabh nahi hu",
+                                    "Main Sourabh nahi hu 🙏",
+                                    "Main Sourabh nahi hu 😤",
+                                    "Thank god main Sourabh nahi hu"
+                                ],
+                                "count": 40,
+                                "seed": 3
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "A02",
+            "scene": "Hook A: Main hu",
+            "secs": 2.0,
+            "place": "ROOM",
+            "shot": "medium wide",
+            "anchor": "refs/grid-A-1.png",
+            "picture": "Camera at eye level, a few steps back, natural lens: SOURABH seen from the knees up, standing in the middle of the room, one hand raised halfway beside his head like answering roll call, the other hand in his pocket, sheepish small smile, eyes on the viewer",
+            "line": "SOURABH: ...Main hu.",
+            "sound": "the click storm cuts dead; silence under the line",
+            "motion": {
+                "note": "The card wall splits down the middle and tears open like paper, the halves fly off left and right (0.4 s, ease out), revealing him. Camera holds.",
+                "layers": [
+                    {
+                        "type": "torn"
+                    }
+                ],
+                "states": [
+                    {
+                        "t": "0.0 s",
+                        "layers": [
+                            {
+                                "type": "cards",
+                                "texts": [
+                                    "Main Sourabh nahi hu",
+                                    "We are not Saurabh and we wouldn't want to be",
+                                    "I would never be Saurabh lol",
+                                    "Bhagwan ka shukriya ki main Sourabh nahi hu",
+                                    "Main Sourabh nahi hu 🙏",
+                                    "Main Sourabh nahi hu 😤",
+                                    "Thank god main Sourabh nahi hu"
+                                ],
+                                "count": 40,
+                                "seed": 3
+                            }
+                        ]
+                    },
+                    {
+                        "t": "0.2 s",
+                        "layers": [
+                            {
+                                "type": "torn",
+                                "gap": 8
+                            },
+                            {
+                                "type": "cards",
+                                "texts": [
+                                    "Main Sourabh nahi hu",
+                                    "We are not Saurabh and we wouldn't want to be",
+                                    "I would never be Saurabh lol",
+                                    "Bhagwan ka shukriya ki main Sourabh nahi hu",
+                                    "Main Sourabh nahi hu 🙏",
+                                    "Main Sourabh nahi hu 😤",
+                                    "Thank god main Sourabh nahi hu"
+                                ],
+                                "count": 18,
+                                "seed": 3,
+                                "area": [
+                                    0,
+                                    0,
+                                    40,
+                                    100
+                                ]
+                            },
+                            {
+                                "type": "cards",
+                                "texts": [
+                                    "Main Sourabh nahi hu",
+                                    "We are not Saurabh and we wouldn't want to be",
+                                    "I would never be Saurabh lol",
+                                    "Bhagwan ka shukriya ki main Sourabh nahi hu",
+                                    "Main Sourabh nahi hu 🙏",
+                                    "Main Sourabh nahi hu 😤",
+                                    "Thank god main Sourabh nahi hu"
+                                ],
+                                "count": 18,
+                                "seed": 4,
+                                "area": [
+                                    60,
+                                    0,
+                                    100,
+                                    100
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "t": "0.5 s",
+                        "layers": []
+                    }
+                ]
+            },
+            "seed": 32720
+        },
+        {
+            "id": "A03",
+            "scene": "Hook A: Main hu",
+            "secs": 3.0,
+            "place": "",
+            "shot": "insert",
+            "picture": "dark screen (hand-made) with our own drawn phone and reel screen; the picture inside the phone is a local drawing of the part 1 scold (the final uses the real clip)",
+            "line": "BETA (real part 1 clip): Kya hai yaar Mummy! Subah se dimaag kha rahi ho!",
+            "sound": "real clip audio, thin like a phone speaker",
+            "motion": {
+                "note": "The phone slides up from the bottom (0.3 s). The tag 'Mummy ka birthday' wipes in. The view counter on the phone rolls 0 to 47,00,000 in 1.5 s with blurred digits, landing on the scold's last word.",
+                "layers": [
+                    {
+                        "type": "phone",
+                        "img": "art/scold.png",
+                        "views": "47,00,000"
+                    },
+                    {
+                        "type": "label",
+                        "text": "Mummy ka birthday",
+                        "x": 6,
+                        "y": 10
+                    }
+                ],
+                "states": [
+                    {
+                        "t": "0.2 s",
+                        "layers": [
+                            {
+                                "type": "phone",
+                                "img": "art/scold.png",
+                                "views": "0",
+                                "dy": 25
+                            }
+                        ]
+                    },
+                    {
+                        "t": "1.2 s",
+                        "layers": [
+                            {
+                                "type": "phone",
+                                "img": "art/scold.png",
+                                "views": "12,40,000"
+                            },
+                            {
+                                "type": "label",
+                                "text": "Mummy ka birthday",
+                                "x": 6,
+                                "y": 10
+                            }
+                        ]
+                    },
+                    {
+                        "t": "2.0 s",
+                        "layers": [
+                            {
+                                "type": "phone",
+                                "img": "art/scold.png",
+                                "views": "47,00,000"
+                            },
+                            {
+                                "type": "label",
+                                "text": "Mummy ka birthday",
+                                "x": 6,
+                                "y": 10
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "A04",
+            "scene": "Hook A: Main hu",
+            "secs": 3.0,
+            "place": "ROOM",
+            "shot": "medium",
+            "anchor": "refs/grid-A-1.png",
+            "picture": "one continuous picture of the whole room, no split. Camera at eye level, medium shot from the waist up: SOURABH stands on the left side of the room, turned three-quarters, glancing sideways and up toward the top right corner, wincing, one eye shut, teeth clenched, shoulders hunched; open room and wall on the right side",
+            "line": "SOURABH: Ek mahina. 2.5 crore views. Aur sabne mujhe maara.",
+            "sound": "rising whoosh with the graph; a card pop on 'maara'",
+            "motion": {
+                "note": "A views graph draws itself in the open right half (1.2 s), bends sharply up and punches out of the top of the frame. On 'maara' three hate cards fly in from the right edge and slap down around him.",
+                "layers": [
+                    {
+                        "type": "graph",
+                        "x": 54,
+                        "y": 10,
+                        "w": 42,
+                        "h": 64,
+                        "label": "2.5 crore+ views",
+                        "from": "28 Sep",
+                        "to": "25 Oct"
+                    },
+                    {
+                        "type": "cards",
+                        "texts": [
+                            "Main to pehle Saurabh ko 2 rapte maarti",
+                            "2 kam hai, 1000 chaante",
+                            "table phek ke maaro",
+                            "5 punch meri taraf se"
+                        ],
+                        "count": 3,
+                        "seed": 7,
+                        "area": [
+                            56,
+                            64,
+                            98,
+                            96
+                        ]
+                    }
+                ],
+                "states": [
+                    {
+                        "t": "0.3 s",
+                        "layers": [
+                            {
+                                "type": "graph",
+                                "x": 54,
+                                "y": 10,
+                                "w": 42,
+                                "h": 64,
+                                "label": "",
+                                "from": "28 Sep",
+                                "to": "",
+                                "upto": 8
+                            }
+                        ]
+                    },
+                    {
+                        "t": "1.2 s",
+                        "layers": [
+                            {
+                                "type": "graph",
+                                "x": 54,
+                                "y": 10,
+                                "w": 42,
+                                "h": 64,
+                                "label": "2.5 crore+ views",
+                                "from": "28 Sep",
+                                "to": "25 Oct"
+                            }
+                        ]
+                    },
+                    {
+                        "t": "2.4 s",
+                        "layers": [
+                            {
+                                "type": "graph",
+                                "x": 54,
+                                "y": 10,
+                                "w": 42,
+                                "h": 64,
+                                "label": "2.5 crore+ views",
+                                "from": "28 Sep",
+                                "to": "25 Oct"
+                            },
+                            {
+                                "type": "cards",
+                                "texts": [
+                                    "Main to pehle Saurabh ko 2 rapte maarti",
+                                    "2 kam hai, 1000 chaante",
+                                    "table phek ke maaro",
+                                    "5 punch meri taraf se"
+                                ],
+                                "count": 3,
+                                "seed": 7,
+                                "area": [
+                                    56,
+                                    64,
+                                    98,
+                                    96
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            "seed": 33
+        },
+        {
+            "id": "A05",
+            "scene": "Hook A: Main hu",
+            "secs": 3.0,
+            "place": "ROOM",
+            "shot": "medium close-up",
+            "anchor": "refs/grid-A-1.png",
+            "picture": "Camera a little closer at eye level, from the chest up: SOURABH with a cheeky guilty grin, one hand pressed flat to his cheek as if he was just slapped, eyes on the viewer, head tilted a little",
+            "line": "SOURABH: Itne chaante pade... ki chehra hi badal gaya.",
+            "sound": "one big slap on 'chaante'",
+            "motion": {
+                "note": "On 'chaante' a white impact flash and a 4 px camera shake; for 3 frames his OLD cartoon face replaces the new one, then snaps back. Handprint pops on his cheek.",
+                "layers": [
+                    {
+                        "type": "stamp",
+                        "text": "CHAANTA!",
+                        "x": 76,
+                        "y": 22
+                    }
+                ],
+                "states": [
+                    {
+                        "t": "0.9 s",
+                        "layers": []
+                    },
+                    {
+                        "t": "1.0 s (3 frames)",
+                        "layers": [
+                            {
+                                "type": "img",
+                                "src": "art/oldface.png",
+                                "x": 50,
+                                "y": 36,
+                                "w": 30
+                            },
+                            {
+                                "type": "stamp",
+                                "text": "CHAANTA!",
+                                "x": 76,
+                                "y": 22
+                            }
+                        ]
+                    },
+                    {
+                        "t": "1.2 s",
+                        "layers": [
+                            {
+                                "type": "stamp",
+                                "text": "CHAANTA!",
+                                "x": 76,
+                                "y": 22
+                            }
+                        ]
+                    }
+                ]
+            },
+            "seed": 82605
+        },
+        {
+            "id": "A06",
+            "scene": "Hook A: Main hu",
+            "secs": 3.0,
+            "place": "ROOM",
+            "shot": "medium",
+            "anchor": "refs/grid-A-1.png",
+            "seed": 21,
+            "picture": "Camera a little further back, eye level: SOURABH seen from about the waist up in his room, one hand on his chest as he talks, calm confident half smile, eyes on the viewer",
+            "line": "SOURABH: Wahi beta hu. Aaj aapke saare comments ka jawaab... ek ek karke.",
+            "sound": "music comes in on 'jawaab'",
+            "motion": {
+                "note": "Slow push-in (5%) over the whole cut. On 'wahi beta' the name tag slides in from the left (0.35 s, ease out) and holds to the end.",
+                "layers": [
+                    {
+                        "type": "nametag",
+                        "text": "SOURABH, 19",
+                        "sub": "naya chehra, wahi beta"
+                    }
+                ],
+                "states": [
+                    {
+                        "t": "0.0 s",
+                        "layers": []
+                    },
+                    {
+                        "t": "0.8 s",
+                        "layers": [
+                            {
+                                "type": "nametag",
+                                "text": "SOURABH, 19",
+                                "sub": "naya chehra, wahi beta"
+                            }
+                        ]
+                    }
+                ]
+            }
+        }
+    ],
+    "references": [
+        {
+            "path": "refs/grid-A.png",
+            "note": "ChatGPT, one 2x2 grid with his head crop and outfit ref 39 (about 2 min). Reference only: the room anchor and the acting target."
+        },
+        {
+            "path": "refs/grid-A-1.png",
+            "note": "Anchor for A02, A04, A05, A06: every local frame in this room is an edit of this image."
+        },
+        {
+            "path": "refs/grid-A-2.png",
+            "note": "Acting target for A04 (the wince)."
+        },
+        {
+            "path": "refs/grid-A-3.png",
+            "note": "Acting target for A05 (hand on cheek)."
+        },
+        {
+            "path": "refs/grid-A-4.png",
+            "note": "Acting target for A06 (talking to us)."
+        }
+    ]
+}
