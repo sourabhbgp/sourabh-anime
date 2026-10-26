@@ -1,11 +1,11 @@
 ---
 name: rough-board
-description: Use when a story or script needs to be seen before it is built: drawing a rough storyboard, cut sheet or animatic for a reel or a YouTube film, re-timing or re-staging shots, or when Sourabh says he is "going blind", wants to "see how it looks" first, or comments on board cut ids (C004, C012).
+description: Use when a story or script needs to be seen before it is built: drawing a rough storyboard or cut sheet for a reel or a YouTube film, re-timing or re-staging shots, or when Sourabh says he is "going blind", wants to "see how it looks" first, or comments on board cut ids (C004, C012).
 ---
 
 # Rough board (see the story before building it)
 
-**Goal:** the whole story as rough grey pictures, timed, so Sourabh can watch it, change it and watch again, cheaply,
+**Goal:** the whole story as rough grey pictures on one HTML page, so Sourabh can read it, change it and read again, cheaply,
 before any final voice, art or scene work. A board frame is a thinking tool, never final art. It must look unfinished.
 
 Not here: writing the script (`reel-script`), shot craft (`reel-direction`, read it for staging rules), final art
@@ -13,7 +13,7 @@ Not here: writing the script (`reel-script`), shot craft (`reel-direction`, read
 
 ## The board folder
 
-`projects/<story>/board/`: `cuts.json` (the cut sheet, the only source), `frames/<id>.png`, `out/animatic.mp4`,
+`projects/<story>/board/`: `cuts.json` (the cut sheet, the only source), `frames/<id>.png`,
 `out/sheet.html` (every cut in order, scrolls like a webtoon), `CHANGES.md` (one entry per round).
 
 ## The cut sheet (`cuts.json`)
@@ -45,15 +45,29 @@ Not here: writing the script (`reel-script`), shot craft (`reel-direction`, read
 ```bash
 python3 .claude/skills/rough-board/scripts/board.py projects/<story>/board          # draw missing frames
 python3 .claude/skills/rough-board/scripts/board.py projects/<story>/board --only C004 C007   # redraw
-python3 .claude/skills/rough-board/scripts/animatic.py projects/<story>/board [--audio draft.wav]
+python3 .claude/skills/rough-board/scripts/sheet.py projects/<story>/board          # out/sheet.html
 ```
 
-Local model (Z-Image Turbo via mflux), about 1 minute a frame, free. The animatic runs before every frame exists:
-missing cuts show a grey text card, so timing can be watched on day one.
+Local model FLUX.2 klein 4B via mflux (default; `"model": "z-image"` keeps Z-Image Turbo), 20 to 30 s a frame, free.
+A character with a trained LoRA is drawn with it whenever their name is in the `picture`: give them
+`{"look": "...", "lora": {"path": "<abs path>", "scale": 1.0, "trigger": "leadboy"}}` instead of a plain look string
+(the lead: klein-v1, `lab/open-image/train/lead/klein-v1-out/klein-v1/leadboy_klein-v1/leadboy_klein-v1.safetensors`).
+The LoRA face holds in greyscale (tested 2026-10-26), but the lead comes out cleaner than the rough cuts around him.
+A cut can set its own `"aspect"` (a 9:16 reel inside a 16:9 film).
+A pure black or other hand-made frame: save `frames/<id>.png` yourself first, the script skips cuts that have one. The sheet works before
+every frame exists: missing cuts show an empty box.
 
 A full board runs about 1 minute a frame: start it in the background. `frames/` and `out/` are made for you.
 `places` works like `characters`: name the furniture once ("one long grey sofa") and it stays closer to the same.
 `shot` is a hint the model often ignores; if the size matters, say it in `picture` too ("her face fills half the frame").
+**Write `picture` in camera language, not stage directions** (2026-10-26, A06 test: the same 4B model matched
+ChatGPT's dynamic lean-in once the prompt changed). Name the lens and distance ("wide-angle lens very close to
+him"), what is foreshortened or cropped ("his near forearm reaching toward the camera, cut by the bottom edge"),
+where the face sits ("large in the upper half"), and depth ("the room behind him smaller and softer"). Keep
+`characters` looks to head and top only: naming shorts or shoes pulls a close shot back to full body.
+**Same place across cuts:** draw one anchor of the place (ChatGPT, or the best local frame), then make the other
+cuts there with `mflux-generate-flux2-edit --image-paths <anchor>` + the LoRA ("same room, same style; new
+camera: ..."): the room, light and props carry over (A06 test, image 5).
 
 Check each frame for four things only: the right people (each reads as their `characters` look: a bandaged or
 extra person fails), on the right sides, doing the action, with the emotion readable. Ignore wrong props, faces and
@@ -62,7 +76,14 @@ A redraw is a new seed with the same text. A frame that fails twice has a text p
 `picture` simpler (fewer people, one action). Never mention someone who is not in the shot ("BETA is not here yet"
 draws Beta): describe only what is visible.
 
-Show Sourabh the animatic MP4 and the sheet together. He comments by cut id. Each round: change `cuts.json`, redraw
+**Every story frame is drawn by the local model** (Sourabh 2026-10-26). ChatGPT images are references only: list
+them in `"references": [{"path", "note"}]` (they get their own tab on the sheet) and use one as a cut's `"anchor"`
+(`board.py` then draws a klein edit of it: same room and style, new shot from `picture`).
+**Motion graphics** go in a cut's `"motion"`: `note` (how it moves, with timings), `layers` (the style frame) and
+`states` (2 or 3 moments, e.g. start / middle / end). Layer types are listed in `scripts/sheet.py`. Pictures inside
+the graphics (a phone screen, a face flash) are local drawings in `art/`.
+Show Sourabh the sheet only (drawings on an HTML page). **Never make a video, animatic or MP4 of the board**
+(Sourabh 2026-10-26: "do not create a video out of it"). He comments by cut id. Each round: change `cuts.json`, redraw
 only the named cuts, rebuild, write what changed and why in `CHANGES.md`. When he says it is locked, the board is
 the brief for final voice and art: every final panel is briefed from its board frame.
 

@@ -7,7 +7,7 @@ manga-style still panels (open-source image models, local or Modal) so the story
 film is built. Nothing built yet; start with the brainstorming/planning in a fresh session.
 - 2026-10-24: pipeline research DONE: `docs/research/reports/Animation pipelines idea to film.md` (notes in
   `docs/research/research_notes/Animation pipelines idea to film/`). Finding: not a manga; a 9:16 greyscale cut sheet
-  (e-conte) + timed animatic that REPLACES the text storyboard. Open for Sourabh: audio approval after the animatic for 10/30 min.
+  (e-conte) that REPLACES the text storyboard, shown as drawings on an HTML sheet only (no animatic video: Sourabh 2026-10-26).
 Lead voice and character work live on `character/main-character-development` (its STATE has the 2026-10-24 notes:
 the lead speaks in Sourabh's own cloned voice; he records 3-5 min next).
 

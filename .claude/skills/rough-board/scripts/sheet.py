@@ -1,0 +1,201 @@
+#!/usr/bin/env python3
+"""Build the board sheet: every cut in order on one HTML page (drawing, id, timing, picture, line, sound).
+No video: Sourabh reads the board as drawings on a page (2026-10-26).
+
+A cut's optional "motion" is drawn as a style frame: motion-graphics layers over the drawing, a note on how they
+move, and "states" (small frames: the same drawing with the layers at given moments, e.g. start / middle / end).
+Layer types: cards, counter, label, stamp, graph, torn, phone, img, flash, nametag, slate (see layer()).
+"references" in cuts.json ([{path, note}]) go on a second tab: reference images (ChatGPT) to compare against.
+
+Usage:
+  python3 sheet.py BOARD_DIR      # out/sheet.html
+Cuts with no frame yet show an empty box, so the page works before every frame is drawn.
+"""
+import argparse, base64, html, io, json, random
+from pathlib import Path
+from PIL import Image
+
+E = html.escape
+D = Path(".")
+
+
+def uri(path, size=1100, q=72):
+    p = D / path
+    if not p.exists():
+        return ""
+    im = Image.open(p).convert("RGB")
+    im.thumbnail((size, size))
+    buf = io.BytesIO()
+    im.save(buf, "JPEG", quality=q)
+    return "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode()
+
+
+def card(text, x, y, rot, likes):
+    return (f'<div class="mg card" style="left:{x}%;top:{y}%;transform:translate(-50%,-50%) rotate({rot}deg)">'
+            f'<i></i><div><s></s><span>{E(text)}</span><em>2h · Reply</em></div><b>&#9825;<small>{likes}</small></b></div>')
+
+
+def layer(L):
+    t = L["type"]
+    if t == "cards":
+        r = random.Random(L.get("seed", 1))
+        x0, y0, x1, y1 = L.get("area", [0, 0, 100, 100])
+        texts = L["texts"]
+        out = []
+        for i in range(L.get("count", len(texts))):
+            x = r.uniform(x0 + 10, x1 - 10) if x1 - x0 > 20 else (x0 + x1) / 2
+            y = r.uniform(y0 + 6, y1 - 6) if y1 - y0 > 12 else (y0 + y1) / 2
+            out.append(card(texts[r.randrange(len(texts))], x, y, r.uniform(-8, 8),
+                            r.choice(["2.1k", "845", "12k", "5.4k", "316", "1.2k"])))
+        return "".join(out)
+    if t == "counter":
+        return f'<div class="mg counter" style="left:{L["x"]}%;top:{L["y"]}%">{E(L["text"])}</div>'
+    if t == "label":
+        return f'<div class="mg label" style="left:{L["x"]}%;top:{L["y"]}%">{E(L["text"])}</div>'
+    if t == "stamp":
+        return f'<div class="mg stamp" style="left:{L["x"]}%;top:{L["y"]}%">{E(L["text"])}</div>'
+    if t == "graph":
+        x, y, w, h = L["x"], L["y"], L["w"], L["h"]
+        n = L.get("upto", 20)
+        pts = " ".join(f"{i * 5},{100 - min(108, 2 + 1.27 ** i)}" for i in range(n + 1))
+        head = '<polygon points="96,-10 102,0 91,-1" class="hd"/>' if n >= 20 else ""
+        lab = f'<div class="mg glabel" style="left:{x + w}%;top:{y + 4}%">{E(L["label"])}</div>' if L.get("label") else ""
+        axis = (f'<div class="mg gaxis" style="left:{x}%;top:{y + h + 1}%">{E(L.get("from", ""))}</div>'
+                + (f'<div class="mg gaxis r" style="left:{x + w}%;top:{y + h + 1}%">{E(L["to"])}</div>' if L.get("to") else ""))
+        return (f'<svg class="mg graph" viewBox="0 -10 100 112" preserveAspectRatio="none" '
+                f'style="left:{x}%;top:{y}%;width:{w}%;height:{h}%">'
+                '<line x1="0" y1="25" x2="100" y2="25" class="gr"/><line x1="0" y1="50" x2="100" y2="50" class="gr"/>'
+                '<line x1="0" y1="75" x2="100" y2="75" class="gr"/>'
+                f'<polyline points="0,100 100,100" class="ax"/><polyline points="{pts}" class="ln"/>{head}</svg>{axis}{lab}')
+    if t == "torn":
+        g = L.get("gap", 26)
+        jag = lambda x0, s: " ".join(f"{x0 + s * (2.5 if i % 2 else 0)},{i * 4}" for i in range(26))
+        return ('<svg class="mg torn" viewBox="0 0 100 100" preserveAspectRatio="none">'
+                f'<polygon points="0,0 {jag(50 - g, 1)} 0,100"/><polygon points="100,0 {jag(50 + g, -1)} 100,100"/></svg>')
+    if t == "phone":
+        dy = L.get("dy", 0)
+        return (f'<div class="mg phone" style="transform:translate(-50%,calc(-50% + {dy}%))"><div class="scr">'
+                f'<img src="{uri(L["img"], 700)}" alt=""><div class="ui"><span>&#9825;</span><span>&#9993;</span>'
+                '<span>&#10148;</span></div><div class="cap"><b>@sourabh.anime</b> Mummy ka birthday...</div>'
+                f'<div class="views">&#9654; {E(L["views"])} views</div></div></div>')
+    if t == "img":
+        return (f'<img class="mg ovimg" src="{uri(L["src"], 600)}" '
+                f'style="left:{L["x"]}%;top:{L["y"]}%;width:{L["w"]}%" alt="">')
+    if t == "flash":
+        return f'<div class="mg flash"><span>{E(L["text"])}</span></div>'
+    if t == "nametag":
+        return f'<div class="mg nametag"><b>{E(L["text"])}</b><span>{E(L.get("sub", ""))}</span></div>'
+    if t == "slate":
+        return f'<div class="mg slate"><i></i><span>{E(L["text"])}</span></div>'
+    return ""
+
+
+def frame(src, ar, layers, small=False):
+    cls = "frame small" if small else "frame"
+    size = "" if small else f";width:min(100%,calc(70vh*{ar:.4f}))"
+    return (f'<div class="{cls}" style="aspect-ratio:{ar:.4f}{size}"><img class="base" src="{src}" alt="">'
+            f'{"".join(layer(L) for L in layers)}</div>')
+
+
+CSS = """:root{--bg:#f2f3f5;--fg:#1c1f26;--mut:#5b6170;--card:#fff;--rule:#d6d9df;--acc:#b07800}
+@media (prefers-color-scheme:dark){:root{--bg:#14161b;--fg:#e7e9ee;--mut:#9aa1af;--card:#1d2027;--rule:#2d313a;--acc:#f0b429}}
+body{background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif;margin:0;padding:24px max(16px,env(safe-area-inset-left))}
+h1{font-size:24px;margin:0 0 4px}.sum{color:var(--mut);margin:0 0 16px}
+.tabs input{display:none}.tabs label{display:inline-block;padding:8px 18px;border:1px solid var(--rule);border-bottom:none;border-radius:6px 6px 0 0;cursor:pointer;color:var(--mut)}
+.tabs input:checked+label{background:var(--card);color:var(--fg);font-weight:700}
+.pane{display:none;border-top:1px solid var(--rule);padding-top:16px}#t1:checked~#p1,#t2:checked~#p2{display:block}
+h2{font-size:20px;margin:20px 0 10px;max-width:1200px;border-bottom:2px solid var(--rule);padding-bottom:4px}
+article{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:16px;background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:12px;margin:0 0 12px;max-width:1200px}
+.empty{aspect-ratio:16/9;display:grid;place-items:center;background:var(--rule);color:var(--mut)}
+.meta{font-size:14px;color:var(--mut);min-width:0}.meta p{color:var(--fg);margin:8px 0 0}.line{font-weight:700}.snd{font-style:italic}
+.mo{border-left:3px solid var(--acc);padding-left:8px}.mo b{color:var(--acc);font-size:12px;letter-spacing:.06em}
+.states{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:8px;margin-top:8px}.states figure{margin:0}
+.states figcaption{font-size:12px;color:var(--mut);text-align:center}
+.ref{max-width:1200px;background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:12px;margin:0 0 12px}
+.ref img{max-width:100%;border-radius:4px;display:block}.ref p{margin:8px 0 0;font-size:14px}
+@media (max-width:760px){article{grid-template-columns:minmax(0,1fr)}}
+.frame{position:relative;margin:0 auto;container-type:inline-size;overflow:hidden;border-radius:4px;background:#111}
+.frame .base{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mg{position:absolute;font-family:"Helvetica Neue",Arial,sans-serif}
+.card{display:flex;align-items:flex-start;gap:1.2cqw;width:27%;background:#fff;color:#111;border-radius:1.4cqw;padding:1.1cqw 1.3cqw;box-shadow:0 .8cqw 2cqw rgba(0,0,0,.5)}
+.card i{flex:none;width:3cqw;height:3cqw;border-radius:50%;background:linear-gradient(135deg,#f9a8d4,#a78bfa)}
+.card div{flex:1;min-width:0}.card s{display:block;width:40%;height:.9cqw;border-radius:.5cqw;background:#ddd;margin:.2cqw 0 .6cqw}
+.card span{display:block;font-size:1.75cqw;font-weight:600;line-height:1.25}.card em{display:block;font-style:normal;font-size:1.3cqw;color:#888;margin-top:.4cqw}
+.card b{display:flex;flex-direction:column;align-items:center;color:#e0245e;font-size:2cqw;line-height:1}.card small{font-size:1.2cqw;color:#888;font-weight:400}
+.counter{transform:translate(-50%,-50%);background:rgba(10,10,12,.85);color:#ffd23f;font:800 2.8cqw/1 ui-monospace,Menlo,monospace;padding:1.1cqw 2cqw;border-radius:5cqw;white-space:nowrap;border:.3cqw solid #ffd23f}
+.label{background:#ffd23f;color:#111;font-weight:800;font-size:2.7cqw;padding:.7cqw 1.6cqw;border-radius:.6cqw;box-shadow:0 .5cqw 1.5cqw rgba(0,0,0,.4)}
+.stamp{transform:translate(-50%,-50%) rotate(-10deg);background:#ffd23f;color:#111;border:.5cqw solid #111;font-weight:900;font-size:5.5cqw;padding:.2cqw 2cqw;font-style:italic;box-shadow:.8cqw .8cqw 0 #111}
+.graph{overflow:visible}.graph .gr{stroke:rgba(255,255,255,.2);stroke-width:1;vector-effect:non-scaling-stroke}
+.graph .ax{stroke:rgba(255,255,255,.8);stroke-width:2;fill:none;vector-effect:non-scaling-stroke}
+.graph .ln{stroke:#3ddc84;fill:none;vector-effect:non-scaling-stroke;stroke-width:5;stroke-linejoin:round;filter:drop-shadow(0 0 4px rgba(61,220,132,.8))}.graph .hd{fill:#3ddc84}
+.glabel{transform:translateX(-100%);background:#3ddc84;color:#06210f;font-weight:900;font-size:2.6cqw;padding:.6cqw 1.4cqw;border-radius:.6cqw;white-space:nowrap}
+.gaxis{font-size:1.6cqw;color:#fff;background:rgba(0,0,0,.55);padding:.2cqw .8cqw;border-radius:.4cqw}.gaxis.r{transform:translateX(-100%)}
+.torn{inset:0;width:100%;height:100%}.torn polygon{fill:#101014}
+.phone{left:50%;top:50%;height:88%;aspect-ratio:9/19;background:#0b0b0d;border-radius:4.5cqw;padding:.9cqw;box-shadow:0 0 0 .35cqw #3a3a40,0 2cqw 5cqw rgba(0,0,0,.6)}
+.phone .scr{position:relative;width:100%;height:100%;border-radius:3.8cqw;overflow:hidden;background:#222}
+.phone .scr img{width:100%;height:100%;object-fit:cover;display:block}
+.phone .ui{position:absolute;right:1.2cqw;bottom:22%;display:flex;flex-direction:column;gap:1.6cqw;color:#fff;font-size:2.6cqw;text-shadow:0 0 .6cqw #000}
+.phone .cap{position:absolute;left:1.4cqw;right:5cqw;bottom:12%;color:#fff;font-size:1.4cqw;text-shadow:0 0 .6cqw #000}
+.phone .views{position:absolute;left:50%;bottom:2.5%;transform:translateX(-50%);background:rgba(0,0,0,.75);color:#ffd23f;font:800 2.2cqw/1 ui-monospace,Menlo,monospace;padding:.7cqw 1.4cqw;border-radius:3cqw;white-space:nowrap}
+.ovimg{transform:translate(-50%,-50%);border-radius:50%;aspect-ratio:1;object-fit:cover;box-shadow:0 0 0 .6cqw #fff,0 0 3cqw 1cqw rgba(255,255,255,.9)}
+.flash{left:50%;top:34%;width:26%;aspect-ratio:1;transform:translate(-50%,-50%);border:.5cqw dashed #ff4d4d;border-radius:50%}
+.flash span{position:absolute;left:50%;top:100%;transform:translateX(-50%);white-space:nowrap;background:#ff4d4d;color:#fff;font-weight:800;font-size:2cqw;padding:.3cqw 1cqw;border-radius:.5cqw}
+.nametag{left:4%;bottom:8%;background:rgba(10,10,12,.9);border-left:1.2cqw solid #ffd23f;padding:1.2cqw 2.4cqw;color:#fff}
+.nametag b{display:block;font-size:4.6cqw;letter-spacing:.2cqw;line-height:1.1}.nametag span{font-size:2.1cqw;color:#ffd23f}
+.slate{left:3%;top:4%;background:#111;color:#fff;font-weight:800;font-size:2.6cqw;padding:3.2cqw 1.6cqw 1cqw;border-radius:.6cqw}
+.slate i{position:absolute;left:0;right:0;top:0;height:2.2cqw;background:repeating-linear-gradient(45deg,#fff 0 1.6cqw,#111 1.6cqw 3.2cqw);border-radius:.6cqw .6cqw 0 0}
+"""
+
+
+def main():
+    global D
+    ap = argparse.ArgumentParser()
+    ap.add_argument("board_dir")
+    a = ap.parse_args()
+    D = Path(a.board_dir)
+    board = json.loads((D / "cuts.json").read_text())
+    out = D / "out"
+    out.mkdir(exist_ok=True)
+    total = sum(float(c["secs"]) for c in board["cuts"])
+    rows, t, scene = [], 0.0, None
+    for c in board["cuts"]:
+        if c.get("scene") != scene and isinstance(c.get("scene"), str):
+            rows.append(f'<h2>{E(c["scene"])}</h2>')
+        scene = c.get("scene")
+        f = D / "frames" / f"{c['id']}.png"
+        src, ar = "", 16 / 9
+        if f.exists():
+            with Image.open(f) as im:
+                ar = im.width / im.height
+            src = uri(f"frames/{c['id']}.png")
+        meta = " · ".join(x for x in (c.get("shot", ""), f"{c['secs']}s", f"at {t:.1f}s") if x)
+        mo = c.get("motion") or {}
+        pic = frame(src, ar, mo.get("layers", [])) if src else '<div class="empty">no frame yet</div>'
+        if src and mo.get("states"):
+            small = uri(f"frames/{c['id']}.png", 500, 65)
+            pic += '<div class="states">' + "".join(
+                f'<figure>{frame(small, ar, s.get("layers", []), True)}<figcaption>{E(s.get("t", ""))}</figcaption></figure>'
+                for s in mo["states"]) + "</div>"
+        rows.append(f'<article id="{c["id"]}"><div class="pic">{pic}</div><div class="meta"><b>{c["id"]}</b> {meta}'
+                    f'<p>{E(c["picture"])}</p>'
+                    + (f'<p class="line">{E(c["line"])}</p>' if c.get("line") else "")
+                    + (f'<p class="snd">[{E(c["sound"])}]</p>' if c.get("sound") else "")
+                    + (f'<p class="mo"><b>MOTION</b> {E(mo["note"])}</p>' if mo.get("note") else "")
+                    + "</div></article>")
+        t += float(c["secs"])
+    refs = "".join(f'<div class="ref"><img src="{uri(r["path"], 1600, 80)}" alt="">'
+                   f'<p><b>{E(r["path"])}</b> · {E(r.get("note", ""))}</p></div>' for r in board.get("references", []))
+    title = E(board.get("title", "Rough board"))
+    n_refs = len(board.get("references", []))
+    page = (f"<title>{title}</title><style>{CSS}</style><h1>{title}</h1>"
+            f'<p class="sum">{len(board["cuts"])} cuts · {total:.1f}s</p>'
+            '<div class="tabs"><input type="radio" name="t" id="t1" checked><label for="t1">Board</label>'
+            f'<input type="radio" name="t" id="t2"><label for="t2">References ({n_refs})</label>'
+            f'<div class="pane" id="p1">{"".join(rows)}</div>'
+            f'<div class="pane" id="p2">{refs or "<p>No reference images.</p>"}</div></div>')
+    (out / "sheet.html").write_text(page)
+    print(f"{out/'sheet.html'}  {total:.1f}s, {len(board['cuts'])} cuts")
+
+
+if __name__ == "__main__":
+    main()
