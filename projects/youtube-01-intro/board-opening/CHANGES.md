@@ -27,3 +27,12 @@
 - New cut O20b: his hand closes over the lens, straight into the comment section.
 - The sheet labels every frame with its model (`sources.json`); the earlier local frames sit beside them as small
   "Local" versions for comparison.
+
+## Round 4 (2026-10-27): the comment-pile beat
+- Sourabh: nobody hates him, they hate the character; "Gaali bhi di... aur follow bhi kar liya?" is out. His beat:
+  buried in the comments, he sees the numbers climb, mischievous smile: "Ab toh... viral ho jaunga."
+- Sourabh: the old Sourabh must stay in frame while paused (he had vanished from O05 to O07). New ChatGPT grid
+  `chatgpt/grid-E.png` keeps him frozen mid-shout behind every shot.
+- Stats as motion design in the pause's glass style (not stickers): the paused player shows 4.7M views; in O06 a panel
+  builds followers 46K and every reel's views, Nani's Agli Diwali last at 23.8M, 30.1M total in a month. Live from the
+  API on 2026-10-27; pull again on the day of the render.

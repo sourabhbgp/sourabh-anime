@@ -81,7 +81,8 @@
     "layers": [
      {
       "type": "pause",
-      "at": 38
+      "at": 38,
+      "views": "4.7M views"
      }
     ],
     "states": [
@@ -96,7 +97,8 @@
         "type": "pause",
         "at": 38,
         "icon": false,
-        "tint": 0.6
+        "tint": 0.6,
+        "views": "4.7M views"
        }
       ]
      },
@@ -105,7 +107,8 @@
       "layers": [
        {
         "type": "pause",
-        "at": 38
+        "at": 38,
+        "views": "4.7M views"
        }
       ]
      }
@@ -131,7 +134,8 @@
     "layers": [
      {
       "type": "pause",
-      "at": 38
+      "at": 38,
+      "views": "4.7M views"
      }
     ]
    },
@@ -155,7 +159,8 @@
     "layers": [
      {
       "type": "pause",
-      "at": 38
+      "at": 38,
+      "views": "4.7M views"
      }
     ]
    }
@@ -178,7 +183,8 @@
     "layers": [
      {
       "type": "pause",
-      "at": 38
+      "at": 38,
+      "views": "4.7M views"
      }
     ]
    }
@@ -186,13 +192,13 @@
   {
    "id": "O05",
    "scene": "Opening",
-   "secs": 3,
+   "secs": 2.5,
    "place": "ROOM",
    "shot": "medium close-up",
    "anchor": [
     "refs/room-empty.png"
    ],
-   "picture": "Medium close-up of SOURABH alone, face large in the upper half, eyes squeezed half shut, mouth pressed tight, a heap of paper cards piled up to his chin covering his body",
+   "picture": "SOURABH buried to the chin in a heap of paper cards in the middle of the room, eyes squeezed half shut, mouth pressed tight; OLDBOY frozen mid-shout at the desk behind him (time is paused)",
    "line": "SOURABH [muffled]: Haan haan, samajh gaya. Koi Sourabh nahi banna chahta.",
    "sound": "paper thuds, faster and faster",
    "edit": "Same room, same pencil style and light as the image. New shot: ",
@@ -216,6 +222,12 @@
        100,
        100
       ]
+     },
+     {
+      "type": "pause",
+      "at": 38,
+      "views": "4.7M views",
+      "icon": false
      }
     ],
     "states": [
@@ -295,35 +307,144 @@
   {
    "id": "O06",
    "scene": "Opening",
-   "secs": 3,
+   "secs": 3.5,
    "place": "ROOM",
    "shot": "medium",
    "anchor": [
     "refs/room-empty.png"
    ],
-   "picture": "Medium shot: SOURABH buried to the chest in a heap of paper cards, one arm pushed straight up out of the heap, eyebrows raised high, mouth half open, baffled, looking at the camera",
-   "line": "SOURABH [baffled]: Par ek minute. Gaali bhi di... aur follow bhi kar liya?",
-   "sound": "ticks, a bell",
+   "picture": "SOURABH pushes his head and shoulders out of the card heap and looks up at the numbers floating beside him, eyes widening; OLDBOY still frozen mid-shout at the desk behind",
+   "line": "",
+   "sound": "paper rustle as he pushes out, then soft ticks speeding up with the numbers, one bright chime when they land",
    "edit": "Same room, same pencil style and light as the image. New shot: ",
    "motion": {
-    "note": "The cards stay. (View and follower counters removed: no sticker info, Sourabh 2026-10-26.)",
+    "note": "Still paused. The paused player's view count rolls 1M, 2M, 4.7M. Then a glass panel in the same style as the pause icon slides in from the left, where he is looking: followers climb to 46K, and below it his other videos' views tick up one after another, the Nani reel last and biggest (23.8M). Total lands on 3 crore in 1 month. All numbers live from the API on the day of the render.",
     "layers": [
      {
-      "type": "cards",
-      "texts": [
-       "Main Sourabh nahi hu",
-       "We are not Saurabh and we wouldn't want to be",
-       "Main Sourabh nahi hu 🙏",
-       "Bhagwan ka shukriya ki main Sourabh nahi hu",
-       "Thank god main Sourabh nahi hu"
+      "type": "pause",
+      "at": 38,
+      "views": "4.7M views",
+      "icon": false
+     },
+     {
+      "type": "stats",
+      "head": [
+       "Followers",
+       "46K"
       ],
-      "count": 14,
-      "seed": 6,
-      "area": [
-       0,
-       60,
-       100,
-       100
+      "rows": [
+       [
+        "Agli Diwali",
+        "23.8M"
+       ],
+       [
+        "Mummy ka birthday",
+        "4.7M"
+       ],
+       [
+        "Mummy ka birthday 2",
+        "0.6M"
+       ],
+       [
+        "Kurta",
+        "0.4M"
+       ],
+       [
+        "Fridge",
+        "0.4M"
+       ],
+       [
+        "1 month, total",
+        "30.1M"
+       ]
+      ],
+      "side": "left"
+     }
+    ],
+    "states": [
+     {
+      "t": "0.5 s player",
+      "layers": [
+       {
+        "type": "pause",
+        "at": 38,
+        "views": "2M views",
+        "icon": false
+       }
+      ]
+     },
+     {
+      "t": "1.5 s followers",
+      "layers": [
+       {
+        "type": "pause",
+        "at": 38,
+        "views": "4.7M views",
+        "icon": false
+       },
+       {
+        "type": "stats",
+        "head": [
+         "Followers",
+         "31K"
+        ],
+        "rows": [
+         [
+          "Mummy ka birthday",
+          "4.7M"
+         ],
+         [
+          "Mummy ka birthday 2",
+          "0.6M"
+         ]
+        ],
+        "side": "left"
+       }
+      ]
+     },
+     {
+      "t": "3.0 s landed",
+      "layers": [
+       {
+        "type": "pause",
+        "at": 38,
+        "views": "4.7M views",
+        "icon": false
+       },
+       {
+        "type": "stats",
+        "head": [
+         "Followers",
+         "46K"
+        ],
+        "rows": [
+         [
+          "Agli Diwali",
+          "23.8M"
+         ],
+         [
+          "Mummy ka birthday",
+          "4.7M"
+         ],
+         [
+          "Mummy ka birthday 2",
+          "0.6M"
+         ],
+         [
+          "Kurta",
+          "0.4M"
+         ],
+         [
+          "Fridge",
+          "0.4M"
+         ],
+         [
+          "1 month, total",
+          "30.1M"
+         ]
+        ],
+        "side": "left"
+       }
       ]
      }
     ]
@@ -333,17 +454,61 @@
   {
    "id": "O07",
    "scene": "Opening",
-   "secs": 3.8,
+   "secs": 2.8,
    "place": "ROOM",
-   "shot": "close-up",
+   "shot": "medium close-up",
    "anchor": [
     "refs/room-empty.png"
    ],
-   "picture": "Close-up: SOURABH's face large in the upper half, looking straight into the camera, eyebrows up and apart, mouth slightly open, completely lost; the room behind him soft",
-   "line": "SOURABH [lost]: Matlab gaali dene ke liye notification on kiya hai?",
-   "sound": "ding, then a 0.8 s hold",
+   "picture": "SOURABH still in the card heap up to his chest, looking straight at the camera with a slow mischievous smile, one eyebrow raised, chin slightly down; OLDBOY frozen at the desk, soft behind",
+   "line": "SOURABH [mischievous, sly]: Ab toh... viral ho jaunga.",
+   "sound": "the last tick settles, a small sly sting under the line",
    "edit": "Same room, same pencil style and light as the image. New shot: ",
-   "seed": 40868
+   "seed": 40868,
+   "motion": {
+    "note": "The stats panel stays, dimmed; the smile grows over 1 s before the line; pause beat before 'viral'.",
+    "layers": [
+     {
+      "type": "pause",
+      "at": 38,
+      "views": "4.7M views",
+      "icon": false
+     },
+     {
+      "type": "stats",
+      "head": [
+       "Followers",
+       "46K"
+      ],
+      "rows": [
+       [
+        "Agli Diwali",
+        "23.8M"
+       ],
+       [
+        "Mummy ka birthday",
+        "4.7M"
+       ],
+       [
+        "Mummy ka birthday 2",
+        "0.6M"
+       ],
+       [
+        "Kurta",
+        "0.4M"
+       ],
+       [
+        "Fridge",
+        "0.4M"
+       ],
+       [
+        "1 month, total",
+        "30.1M"
+       ]
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "O08",
