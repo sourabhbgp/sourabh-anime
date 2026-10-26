@@ -36,3 +36,11 @@
 - Stats as motion design in the pause's glass style (not stickers): the paused player shows 4.7M views; in O06 a panel
   builds followers 46K and every reel's views, Nani's Agli Diwali last at 23.8M, 30.1M total in a month. Live from the
   API on 2026-10-27; pull again on the day of the render.
+
+## Round 5 (2026-10-27): from "viral ho jaunga" to the pick
+- Sourabh: after the line he picks the most-liked comment from the flood, then the next scene starts. Chosen
+  transition (Claude's recommendation): O07b he swipes like sorting a phone list, the falling cards snap into a stack
+  sorted by likes; O07c the top card flips out and slaps onto his face (the ego puncture); O07d he peels it off and
+  reads it ("Main to pehle Saurabh ko 2 rapte maarti", 5.4K likes), smile gone; O07e he turns to the frozen old one,
+  sly. The pause lifts on O08. ChatGPT grid `chatgpt/grid-F.png`. 28 cuts, 60.4 s.
+- The yellow stats panel is a board placeholder; the final motion design gets its own style frames.

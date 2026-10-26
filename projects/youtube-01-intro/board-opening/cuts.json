@@ -511,6 +511,118 @@
    }
   },
   {
+   "id": "O07b",
+   "scene": "Opening",
+   "secs": 1.2,
+   "place": "ROOM",
+   "shot": "medium",
+   "picture": "SOURABH in the card heap raises his right hand and swipes one finger sideways through the air; the falling cards freeze in mid-air and snap into one neat tall stack beside his hand; OLDBOY frozen mid-shout at the desk behind",
+   "line": "",
+   "sound": "a soft whoosh on the swipe, then a fast run of paper ticks as the cards snap into the stack",
+   "motion": {
+    "note": "The stats panel slides away with the swipe. The cards in the air re-order into a stack sorted by likes (0.5 s); the top card glows and its heart count is the biggest.",
+    "layers": [
+     {
+      "type": "pause",
+      "at": 38,
+      "icon": false,
+      "views": "4.7M views"
+     },
+     {
+      "type": "cards",
+      "texts": [
+       "Main to pehle Saurabh ko 2 rapte maarti"
+      ],
+      "count": 1,
+      "seed": 2,
+      "area": [
+       8,
+       18,
+       38,
+       34
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "O07c",
+   "scene": "Opening",
+   "secs": 0.9,
+   "place": "ROOM",
+   "shot": "medium close-up",
+   "picture": "The top card has flipped out of the stack and landed flat on SOURABH's face, covering it, his arms stopped mid-air in surprise; OLDBOY frozen behind",
+   "line": "",
+   "sound": "a flat paper slap, then half a second of silence",
+   "motion": {
+    "note": "The card flips out of the stack and slaps onto his face (4 frames). Hold 0.5 s: the puncture.",
+    "layers": [
+     {
+      "type": "pause",
+      "at": 38,
+      "icon": false,
+      "views": "4.7M views"
+     }
+    ]
+   }
+  },
+  {
+   "id": "O07d",
+   "scene": "Opening",
+   "secs": 1.8,
+   "place": "ROOM",
+   "shot": "medium close-up",
+   "picture": "SOURABH peels the card off his face and reads it, his smug smile dropping into a flat, unimpressed face, eyebrows rising; OLDBOY frozen behind",
+   "line": "",
+   "sound": "a paper peel; the room tone stays dead",
+   "motion": {
+    "note": "Insert the card face to camera for 1 s so we can read it: the comment and its 5.4K likes.",
+    "layers": [
+     {
+      "type": "pause",
+      "at": 38,
+      "icon": false,
+      "views": "4.7M views"
+     },
+     {
+      "type": "cards",
+      "texts": [
+       "Main to pehle Saurabh ko 2 rapte maarti"
+      ],
+      "count": 1,
+      "seed": 2,
+      "area": [
+       10,
+       30,
+       45,
+       48
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "O07e",
+   "scene": "Opening",
+   "secs": 1.5,
+   "place": "ROOM",
+   "shot": "medium",
+   "picture": "SOURABH, holding the card, slowly turns his head to look over his shoulder at OLDBOY frozen at the desk, an idea forming, a tiny sly smile at one corner of his mouth",
+   "line": "",
+   "sound": "silence, one slow creak of his turn",
+   "motion": {
+    "note": "Still paused. Hold on the sly smile; the pause lifts on the cut to O08.",
+    "layers": [
+     {
+      "type": "pause",
+      "at": 38,
+      "icon": false,
+      "views": "4.7M views"
+     }
+    ]
+   }
+  },
+  {
    "id": "O08",
    "scene": "Opening",
    "secs": 3,
@@ -519,11 +631,11 @@
    "anchor": [
     "refs/room-old-space.png"
    ],
-   "picture": "Medium wide at eye level: paper cards flying away in the air; SOURABH on the left slowly turning his head to look at OLDBOY on the right in the office chair, who blinks, right hand back on the mouse, eyes on the monitor",
+   "picture": "The pause lifts: SOURABH stands up out of the heap holding the card and turns to OLDBOY, who blinks back to life at the desk, hand back on the mouse, eyes on the monitor",
    "line": "OLDBOY [still in the game]: Kya? Mera match chal raha hai.",
    "sound": "whoosh, colour pops back",
    "motion": {
-    "note": "The pile blows off screen to the right (0.4 s) and the pause lifts: tint, icon and bar fade out as the old one unfreezes. One card stays, glows and drifts to the centre top (0.6 s).",
+    "note": "The pause lifts: tint, icon and bar fade out, the game audio snaps back, the old one unfreezes. He holds the card up beside the old one (0.6 s).",
     "layers": [
      {
       "type": "cards",
