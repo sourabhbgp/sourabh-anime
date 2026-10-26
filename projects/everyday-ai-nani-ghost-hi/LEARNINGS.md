@@ -67,3 +67,4 @@
 - v10.0 (2026-10-27, from QA + taste on v9.8, Sourabh: do it, then compare with v9.8): visible 10% push in the empty first second, 12% creep onto her eye under "Beta", clean rewind (no grey VHS bars). v9.8 kept for comparison.
 - v10.1 (2026-10-27): v10 is better; no rewind, no "3 din pehle" card: the hook ends on black with her laugh (11.3 s).
 - LOCKED (2026-10-27): v10.2 is the final hook (Sourabh: "ok lock it").
+- Story direction (2026-10-27): she haunts Sourabh only, for now. Reference he loved: YouTube Short SARLvesniLc (door peek); study in docs/research/horror-reference-door-peek.md.
