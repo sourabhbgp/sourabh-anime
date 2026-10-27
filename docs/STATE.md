@@ -6,9 +6,8 @@
   lead LoRA, replacing klein-v1. 39-image face set drawn by ChatGPT from `brand/characters/lead/master-face-phase2.png`
   unchanged; trained from scratch on Modal (30 min, under $1). Details, rules and how to use it:
   `brand/characters/lead/lora/README.md` (klein-v3 row + learnings). Page https://claude.ai/artifact/VADiCDKgrR8s6dQRhD7WdX.
-  Weights local: `lab/lead-phase2/klein-v3-out/klein-v3/` (in the phase 2 worktree ~/Desktop/sourabh-anime-phase2).
-  OPEN: HF backup `lead/klein-v3/` needs a WRITE token (cached token is read-only); staged in the session scratchpad,
-  re-stage from the README row if lost.
+  Weights local: `lab/lead-phase2/klein-v3-out/klein-v3/` (main checkout). Backed up on HF `lead/klein-v3/` (weights,
+  configs, script, master, 39 images + captions; 86 files hash-checked 2026-10-27, uploaded through the website).
 - **Intro face shots with v3:** in `projects/youtube-01-intro/final/tools/film_frames.py` switch `HEAD` to
   `master-face-phase2.png`, add the klein-v3 LoRA and `leadboy.` to the prompt (worked example
   `lab/lead-phase2/klein-v3-test/s102h_v3.py`; its S1-02h is black-haired, fixing the "hair brownish" note).
