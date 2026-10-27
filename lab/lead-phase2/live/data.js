@@ -1,7 +1,7 @@
 // Live data for the Phase 2 page. Newest step first; republished as each image lands.
 window.P2 = {
-  status: "Done: klein-v3 tested, my pick v3-2500; the laugh eye is fixed by the prompt. Waiting for Sourabh to approve v3. Then: STATE/PHASE2 notes, HF backup, push, merge to main.",
-  updated: "2026-10-27 23:40",
+  status: "DONE: klein-v3 step 2500 approved by Sourabh and merged to main. It is the lead LoRA now. Open: Hugging Face backup needs a write token. Next: the YouTube intro redraws its face shots with v3.",
+  updated: "2026-10-27 23:55",
   steps: [
     {
       id: "S102H",
