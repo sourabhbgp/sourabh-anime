@@ -9,6 +9,21 @@ references to the Instagram reels after the opening). Board made with the `rough
   promise and subscribe. Open: who appears in the roast and any off-limit jokes; the opening's ending (O16 to O20b)
   was built for a comments section that is now dropped. Resume note: `projects/youtube-01-intro/HANDOFF.md` (top).
 
+## Housekeeping (2026-10-28, on `main`): worktrees merged, media off the Mac
+
+- **One folder:** `youtube/01-intro`, `youtube/channel-setup`, `facebook/page-setup` and `lab/blender-anime` are merged into
+  main and their worktrees deleted (branches kept as records). Work on a branch in THIS folder (`git switch <branch>`); the
+  only other worktree is `~/Desktop/sourabh-anime-reel07` (Nani Ghost, still open, 10 GB local).
+- **Media on Hugging Face:** private dataset `sourabhbgp1994/sourabh-anime-media` (20.1 GB of 100 GB free). All 8 posted
+  reels and the finished lab runs (old LoRA v1/v2/v3/run-test, image tests, Blender, animation tests) were pushed,
+  hash-verified and freed: this folder went from 27 GB to 8.9 GB. Each moved folder has a committed `MEDIA.json`.
+  Tool: `.venv-voice/bin/python scripts/media.py push|verify|free|pull <folder>` (rule in CLAUDE.md "Git" section).
+- **Next reel posted (Nani Ghost first):** prune drafts locally (trace the final's files, show Sourabh the delete list),
+  then `media.py push` + commit `MEDIA.json` + `free`. Old reels on HF stay unpruned unless HF passes ~70%.
+- Keep local: `.venv-parler` (the general image/audio Python, used by the reel skill and Nani Ghost), klein-v1 and
+  klein-v3 weights, the YouTube intro media. HF write token "sourabh-anime" is stored (old "remotion" is read-only);
+  `.venv-voice/bin/hf` is broken (old instagram-brand path): call through `.venv-voice/bin/python`.
+
 ## START HERE (2026-10-27, on `main`)
 
 - **Lead phase 2 DONE and merged (`character/lead-phase2`, Sourabh approved 2026-10-27):** klein-v3 (step 2500) is the
