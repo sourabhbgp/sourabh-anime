@@ -27,7 +27,7 @@ references to the Instagram reels after the opening). Board made with the `rough
   `rough-board` skill: every board frame is a ChatGPT grid panel (local model parked), the board is an HTML sheet only
   (no video), cuts labelled by model, colour-coded cut panels, live `--watch`, film-style pause and glass stats layers,
   no sticker-style info until Sourabh says so. A different flow later gets a new branch (e.g. `story/manga-flow-v2`).
-- **Next: the YouTube intro**, branch `youtube/01-intro` (worktree `~/Desktop/sourabh-anime-youtube`, resume from its
+- **Next: the YouTube intro**, branch `youtube/01-intro` (in this main folder: `git switch youtube/01-intro`; resume from its
   `projects/youtube-01-intro/HANDOFF.md` and `board-opening/CHANGES.md`). Opening board about 70% (28 cuts, 60 s:
   scold, the pause, comment flood, live stats, "Ab toh... viral ho jaunga", a random card on his face, slap gag).
   It is an INTRO video, not a story; no references to the Instagram reels after the opening. Next scene planned:
