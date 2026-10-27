@@ -1,5 +1,7 @@
 # Animation research (session six, 2026-09-28)
 
+**2026-10-09: the anime-stack plan (Blender first, then Live2D, compositing and the rest) is in `anime-stack.md`.**
+
 **Update 2026-09-30: anime-style lip flap is ADOPTED** (Sourabh approved `lab/lip-flap/`; used on every
 talking shot from reel three). Tools: `scripts/align_mouths.py`, `scripts/lipflap.py`; method in
 `lab/lip-flap/README.md` and the reel skill, step 6. Puppets, gestures and walk cycles below are

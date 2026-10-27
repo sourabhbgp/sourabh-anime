@@ -178,3 +178,8 @@ projects/youtube-01-intro/board*/out/
 
 # Facebook cover image: regenerate with brand/facebook/make_cover.py
 brand/facebook/cover.png
+
+# blender lab: layers, sources and renders stay local
+lab/*/layers/
+lab/*/src/
+lab/*/out/
