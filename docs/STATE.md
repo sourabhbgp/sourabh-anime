@@ -2,6 +2,19 @@
 
 ## START HERE (2026-10-27, on `main`)
 
+- **Lead phase 2 DONE and merged (`character/lead-phase2`, Sourabh approved 2026-10-27):** klein-v3 (step 2500) is the
+  lead LoRA, replacing klein-v1. 39-image face set drawn by ChatGPT from `brand/characters/lead/master-face-phase2.png`
+  unchanged; trained from scratch on Modal (30 min, under $1). Details, rules and how to use it:
+  `brand/characters/lead/lora/README.md` (klein-v3 row + learnings). Page https://claude.ai/artifact/VADiCDKgrR8s6dQRhD7WdX.
+  Weights local: `lab/lead-phase2/klein-v3-out/klein-v3/` (in the phase 2 worktree ~/Desktop/sourabh-anime-phase2).
+  OPEN: HF backup `lead/klein-v3/` needs a WRITE token (cached token is read-only); staged in the session scratchpad,
+  re-stage from the README row if lost.
+- **Intro face shots with v3:** in `projects/youtube-01-intro/final/tools/film_frames.py` switch `HEAD` to
+  `master-face-phase2.png`, add the klein-v3 LoRA and `leadboy.` to the prompt (worked example
+  `lab/lead-phase2/klein-v3-test/s102h_v3.py`; its S1-02h is black-haired, fixing the "hair brownish" note).
+- Git: a worktree's `config.worktree` can carry `core.excludesFile` from another worktree (phase 2 had the YouTube one,
+  which hides `brand/characters/lead`); check `git config --show-origin --get-all core.excludesFile` in a new worktree.
+
 - **`story/manga-flow` MERGED into main (Sourabh, 2026-10-27):** the storyboard step is done and reusable as the
   `rough-board` skill: every board frame is a ChatGPT grid panel (local model parked), the board is an HTML sheet only
   (no video), cuts labelled by model, colour-coded cut panels, live `--watch`, film-style pause and glass stats layers,
@@ -12,8 +25,6 @@
   It is an INTRO video, not a story; no references to the Instagram reels after the opening. Next scene planned:
   "Main hoon kaun?" family roast (open: who appears, off-limit jokes), then the recasting gag, what the channel makes,
   promise and subscribe. Open: the opening's ending (O16 to O20b) was built for a comments section that is now dropped.
-- Lead character: phase 1 = LoRA klein-v1 (backed up on HF `lead/klein-v1/`). Phase 2 (aged master
-  `brand/characters/lead/master-face-phase2.png`, new 36-image face set, klein-v3) waits until he asks.
 - Pages: klein-v2 test and age fixes https://claude.ai/artifact/SVDRkWzfzUYB1suFye7V9Q
 - Mac has 16 GB: one heavy job at a time; close ChatGPT tabs and watchers when a round is done (it froze 2026-10-26).
 

@@ -1,7 +1,7 @@
 // Live data for the Phase 2 page. Newest step first; republished as each image lands.
 window.P2 = {
-  status: "Done: klein-v3 tested. My pick v3-2500. Waiting for Sourabh: approve v3 (then backup to HF and merge to main) or ask for a fix of the laugh eye first.",
-  updated: "2026-10-27 23:28",
+  status: "Done: klein-v3 tested, my pick v3-2500; the laugh eye is fixed by the prompt. Waiting for Sourabh to approve v3. Then: STATE/PHASE2 notes, HF backup, push, merge to main.",
+  updated: "2026-10-27 23:40",
   steps: [
     {
       id: "S102H",
@@ -15,11 +15,12 @@ window.P2 = {
     {
       id: "TEST",
       title: "klein-v3 vs klein-v1 (same prompt and seed)",
-      note: "My pick: v3 step 2500 (best likeness to the master, the only step that keeps the gold eye at full-body size). Open problem: the laugh eye. Left: klein-v1, the lead LoRA today. Then klein-v3 checkpoints. Same prompt, seed 42, 4 steps, local Mac.",
+      note: "My pick: v3 step 2500 (best likeness to the master, the only step that keeps the gold eye at full-body size). Left: klein-v1, the lead LoRA today. Then klein-v3 checkpoints. Same prompt, seed 42, 4 steps, local Mac.",
       items: [
         { img: "img/T-chai.jpg", big: true, label: "chai: v1 (current lead) then v3 at steps 2500, 2000, 1500", verdict: "pending", notes: ["v3 (all steps): hair, strand and wider face match the master far better than v1; reads 19-20. Gold eye picture-left in all."] },
         { img: "img/T-sad.jpg", big: true, label: "sad: v1 (current lead) then v3 at steps 2500, 2000, 1500", verdict: "pending", notes: ["v3-2500: hair strand half covers the gold eye. v3-2000 and 1500: gold eye clear. v1 dull gold."] },
-        { img: "img/T-laugh.jpg", big: true, label: "laugh: v1 (current lead) then v3 at steps 2500, 2000, 1500", verdict: "reject", notes: ["PROBLEM in every v3 step: the brown eye is drawn as a blank white eye with no iris (zoomed). v1 keeps both eyes open. Needs a fix (prompt both eyes open, or LoRA weight 0.8) before production."] },
+        { img: "img/T-laugh.jpg", big: true, label: "laugh: v1 (current lead) then v3 at steps 2500, 2000, 1500", verdict: "pending", notes: ["The prompt says eyes squeezed; every v3 step drew the brown eye as a white eye with no iris. A prompt problem, not a LoRA one: fixed below with no retrain."] },
+        { img: "img/T-laughfix.jpg", big: true, label: "Laugh eye fix with v3-2500: as tested | LoRA weight 0.8 | prompt 'both eyes open with visible irises'", verdict: "ok", notes: ["Weight 0.8: a clean wink. Prompt fix: both eyes open, gold left, brown right. Rule for laugh shots: write 'both eyes open with visible irises' (or 'closed in happy arcs')."] },
         { img: "img/T-angry.jpg", big: true, label: "angry: v1 (current lead) then v3 at steps 2500, 2000, 1500", verdict: "pending", notes: ["All good. v3 face closer to the master; fists fine."] },
         { img: "img/T-fullbody.jpg", big: true, label: "fullbody: v1 (current lead) then v3 at steps 2500, 2000, 1500", verdict: "pending", notes: ["Only v3-2500 keeps the gold eye at full-body size (zoomed); 2000 and 1500 turn both eyes amber-brown. Outfit right in all."] }
       ]

@@ -1,4 +1,4 @@
-# Lead phase 2: start here (branch character/lead-phase2, created 2026-10-27)
+# Lead phase 2 (branch character/lead-phase2, 2026-10-27): DONE, klein-v3 step 2500 approved and merged
 
 Why now: the YouTube intro needs one locked face across every shot; Sourabh (2026-10-27): klein-v1 "looks little
 younger". The intro (branch youtube/01-intro, folder ~/Desktop/sourabh-anime-youtube) is paused until this is done.
@@ -18,3 +18,9 @@ younger". The intro (branch youtube/01-intro, folder ~/Desktop/sourabh-anime-you
 - ChatGPT: storyboard, references, design, and fallback only; the local model draws film frames.
 - Two Macs: this one (M5, 16 GB) and the M2 Pro worker (sourabhkumar@192.168.1.12, ~/Desktop/sourabh-anime-worker).
 - Show every image live on an HTML page as it lands; keep Chrome light (thumbnails); one heavy job at a time.
+
+## Outcome (2026-10-27)
+- Master confirmed as is (a "cleaned-up" G0 was rejected: use the confirmed master unchanged).
+- 39 faces (v1's 36 slots + 3 talking/determined), 11 ChatGPT images, all checked at full size; Sourabh approved the set.
+- klein-v3 from scratch on Modal; v3-2500 picked over klein-v1 (likeness, age 19-20, gold eye at full body).
+- Laugh prompts need "both eyes open with visible irises". HF backup waits for a write token.
