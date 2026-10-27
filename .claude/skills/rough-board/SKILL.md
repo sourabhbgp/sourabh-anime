@@ -38,7 +38,9 @@ Not here: writing the script (`reel-script`), shot craft (`reel-direction`, read
 - `line`: romanized Hindi, speaker first. Empty for silent beats. `sound`: only when it carries story.
 - `secs`: about 2.5 Hindi words per second plus 0.5 s; silent reactions 1.5 to 3 s; emotional holds 3 s or more;
   establishing wides at most 5 s. Most cuts land between 2 and 8 s.
-- Ids are stable: a new cut between C004 and C005 is C004b. Never renumber, his notes point at ids.
+- Ids are `S<scene>-NN` (S1-01, S2-07; Sourabh 2026-10-27), and each cut's `"scene"` name ("Scene 2: The roast")
+  becomes a tab on the sheet. Ids are stable: a new cut between S1-04 and S1-05 is S1-04b. Never renumber, his notes
+  point at ids (one clean renumber is allowed when a scene is locked, before final art).
 
 ## Draw, cut, show
 

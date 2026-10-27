@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><title>HD test S1-01b</title>
+<style>
+:root{--bg:#f2f3f5;--fg:#1c1f26;--mut:#5b6170;--card:#fff;--rule:#d6d9df}
+@media (prefers-color-scheme:dark){:root{--bg:#14161b;--fg:#e7e9ee;--mut:#9aa1af;--card:#1d2027;--rule:#2d313a}}
+body{background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif;margin:0;padding:24px 16px}
+h1{font-size:24px;margin:0 0 4px}p.sum{color:var(--mut);margin:0 0 20px;max-width:900px}
+section{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:14px;margin:0 0 16px}
+h2{font-size:18px;margin:0 0 4px}p.n{color:var(--mut);margin:0 0 10px}
+.full{overflow:auto;max-height:80vh;border:1px solid var(--rule)}.full img{display:block;width:1920px;max-width:none}
+</style>
+<h1>HD test: S1-01b at full size</h1>
+<p class="sum">Each image is shown at 100% (1920x1080, scroll inside the box), like a big YouTube screen. Same shot, three ways.</p>
+<section><h2>A: ChatGPT grid frame, upscaled</h2><p class="n">One of 4 panels in a grid (about 830 px wide), Real-ESRGAN to 1920. What the 8.5 s render used.</p>
+<div class="full"><img src="art/chatgpt/S1-01b-hd.png"></div></section>
+<section><h2>B: local model, drawn at 1344x768 from A as the reference, upscaled</h2><p class="n">FLUX.2 klein 4B, about 1 min, 10 GB memory.</p>
+<div class="full"><img src="art/local/S1-01b-a-hd.png"></div></section>
+<section><h2>C: local model, drawn directly at 1920x1088</h2><p class="n">Crispest, but peaked at 20 GB memory on a 16 GB Mac (swaps; risk of a freeze).</p>
+<div class="full"><img src="art/local/S1-01b-direct-hd.png"></div></section>
