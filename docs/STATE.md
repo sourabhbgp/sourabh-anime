@@ -1,5 +1,14 @@
 # State
 
+## Branch `youtube/01-intro` (worktree `~/Desktop/sourabh-anime-youtube`): YouTube intro, ACTIVE (2026-10-27)
+
+An INTRO video of the lead Sourabh, funny and entertaining, for old and brand-new viewers (not a story, no
+references to the Instagram reels after the opening). Board made with the `rough-board` skill (ChatGPT frames only).
+- Opening board `projects/youtube-01-intro/board-opening/` about 70%: 28 cuts, 60 s (`CHANGES.md` rounds 1 to 5).
+- Next: scene 2 "Main hoon kaun?" family roast; then the recasting gag (why the face changed), what the channel makes,
+  promise and subscribe. Open: who appears in the roast and any off-limit jokes; the opening's ending (O16 to O20b)
+  was built for a comments section that is now dropped. Resume note: `projects/youtube-01-intro/HANDOFF.md` (top).
+
 ## START HERE (2026-10-27, on `main`)
 
 - **Lead phase 2 DONE and merged (`character/lead-phase2`, Sourabh approved 2026-10-27):** klein-v3 (step 2500) is the

@@ -1,0 +1,31 @@
+<!doctype html><meta charset="utf-8"><title>S1-01 final test</title>
+<style>
+:root{--bg:#f2f3f5;--fg:#1c1f26;--mut:#5b6170;--card:#fff;--rule:#d6d9df}
+@media (prefers-color-scheme:dark){:root{--bg:#14161b;--fg:#e7e9ee;--mut:#9aa1af;--card:#1d2027;--rule:#2d313a}}
+body{background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif;margin:0;padding:24px 16px;max-width:1200px}
+h1{font-size:24px;margin:0 0 4px}p.sum{color:var(--mut);margin:0 0 20px}
+section{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:14px;margin:0 0 16px}
+h2{font-size:18px;margin:0 0 8px}img{width:100%;display:block;border-radius:4px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}figcaption{color:var(--mut);font-size:14px;margin-top:4px}
+audio{width:100%}@media (max-width:700px){.row{grid-template-columns:1fr}}
+</style>
+<h1>S1-01: local model test</h1>
+<p class="sum">Old Sourabh shouts at Mummy. Every image here is from a local model (no ChatGPT). Voice: the real part 1 take.</p>
+
+<section><h2>Voice (the approved part 1 take, reused)</h2>
+<div class="row">
+<figure><audio controls src="voice/S1-01-short.wav"></audio><figcaption>Short, 2.75 s: "Kya hai yaar Mummy! Subah se dimaag kha rahi ho!"</figcaption></figure>
+<figure><audio controls src="voice/S1-01-full.wav"></audio><figcaption>Full, 5.35 s: adds "Jo banana hai bana lo, abhi game chal raha hai!" (runs under S1-01b; the tap could freeze him mid-word)</figcaption></figure>
+</div></section>
+
+<section><h2>Final frame, 1920x1080 (colour from the board frame + part 1 room as reference, then Real-ESRGAN)</h2>
+<div class="row">
+<figure><img src="art/S1-01-flux3klein-hd.png"><figcaption>A: FLUX.3 klein (local), about 1 min, 13 GB peak</figcaption></figure>
+<figure><img src="art/S1-01-klein4b-hd.png"><figcaption>B: FLUX.2 klein 4B (local), about 1 min, 10 GB peak</figcaption></figure>
+</div></section>
+
+<section><h2>Inputs</h2>
+<div class="row">
+<figure><img src="art/board-S1-01.png"><figcaption>Board frame (locked)</figcaption></figure>
+<figure><img src="art/ref-part1-room.png" style="width:40%"><figcaption>Part 1 colour panel (room, outfit, light)</figcaption></figure>
+</div></section>

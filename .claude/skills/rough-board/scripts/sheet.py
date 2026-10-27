@@ -6,7 +6,8 @@ A cut's optional "motion" is drawn as a style frame: motion-graphics layers over
 move, and "states" (small frames: the same drawing with the layers at given moments, e.g. start / middle / end).
 Layer types: cards, counter, label, stamp, graph, torn, phone, img, flash, nametag, slate, pause (see layer()).
 Sticker-style info (counter, label, stamp) is off until Sourabh says so (2026-10-26): use pause and in-world screens.
-"references" in cuts.json ([{path, note}]) go on a second tab: reference images (ChatGPT) to compare against.
+Each cut's "scene" (a string, e.g. "Scene 2: The roast") gets its own tab, next to an "All" tab with the whole film;
+the clock stays film time on every tab. "references" in cuts.json ([{path, note}]) get the last tab.
 
 "checks.json" in the board folder ({"O04": "pass", "O07": "redraw: wrong side"}) holds the verdicts: a separate
 file because board.py rewrites cuts.json after every frame. A drawn cut without a verdict is tagged "not checked".
@@ -123,7 +124,8 @@ body{background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif;mar
 h1{font-size:24px;margin:0 0 4px}.sum{color:var(--mut);margin:0 0 16px}
 .tabs input{display:none}.tabs label{display:inline-block;padding:8px 18px;border:1px solid var(--rule);border-bottom:none;border-radius:6px 6px 0 0;cursor:pointer;color:var(--mut)}
 .tabs input:checked+label{background:var(--card);color:var(--fg);font-weight:700}
-.pane{display:none;border-top:1px solid var(--rule);padding-top:16px}#t1:checked~#p1,#t2:checked~#p2{display:block}
+.pane{display:none;border-top:1px solid var(--rule);padding-top:16px}
+.tabs label small{font-weight:400;color:var(--mut);margin-left:6px}
 h2{font-size:20px;margin:20px 0 10px;max-width:1200px;border-bottom:2px solid var(--rule);padding-bottom:4px}
 article{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:16px;background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:12px;margin:0 0 12px;max-width:1200px}
 .empty{aspect-ratio:16/9;display:grid;place-items:center;background:var(--rule);color:var(--mut)}
@@ -242,6 +244,25 @@ def main():
         time.sleep(3)
 
 
+def tabs(rows, scenes, refs, n_refs):
+    """All + one tab per scene (when there are several) + references; plain rows when there is only one pane."""
+    if len(scenes) > 1:
+        panes = [("All", f"{sum(v[1] for v in scenes.values()):.1f}s", "".join(rows))]
+        panes += [(k, f"{v[1]:.1f}s", "".join(v[0])) for k, v in scenes.items()]
+    else:
+        panes = [("Board", "", "".join(rows))]
+    if n_refs:
+        panes.append((f"References ({n_refs})", "", refs))
+    if len(panes) == 1:
+        return panes[0][2]
+    show = ",".join(f"#t{i}:checked~#p{i}" for i in range(len(panes)))
+    return (f'<style>{show}{{display:block}}</style><div class="tabs">'
+            + "".join(f'<input type="radio" name="t" id="t{i}"{" checked" if i == 0 else ""}>'
+                      f'<label for="t{i}">{E(n)}{f"<small>{d}</small>" if d else ""}</label>'
+                      for i, (n, d, _) in enumerate(panes))
+            + "".join(f'<div class="pane" id="p{i}">{b}</div>' for i, (_, _, b) in enumerate(panes)) + "</div>")
+
+
 def build(live=False):
     board = json.loads((D / "cuts.json").read_text())
     cf = D / "checks.json"
@@ -253,10 +274,13 @@ def build(live=False):
     out.mkdir(exist_ok=True)
     total = sum(float(c["secs"]) for c in board["cuts"])
     rows, t, scene = [], 0.0, None
+    scenes = {}  # scene name -> [its rows, its seconds], in film order
     for c in board["cuts"]:
         if c.get("scene") != scene and isinstance(c.get("scene"), str):
             rows.append(f'<h2>{E(c["scene"])}</h2>')
         scene = c.get("scene")
+        sc = scenes.setdefault(scene if isinstance(scene, str) else "Board", [[], 0.0])
+        sc[1] += float(c["secs"])
         f = D / "frames" / f"{c['id']}.png"
         src, ar = "", 16 / 9
         if f.exists():
@@ -290,6 +314,7 @@ def build(live=False):
                        if mo.get("note") else "")
                     + f'<div class="sec shot"><h4>Shot</h4><p class="txt">{E(named(c["picture"], names))}</p></div>'
                     + "</div></article>")
+        sc[0].append(rows[-1])
         t += float(c["secs"])
     refs = "".join(f'<div class="ref"><img src="{uri(r["path"], 1600, 80)}" alt="">'
                    f'<p><b>{E(r["path"])}</b> · {E(r.get("note", ""))}</p></div>' for r in board.get("references", []))
@@ -302,10 +327,7 @@ def build(live=False):
     page = (f"<title>{title}</title>" + ('<meta http-equiv="refresh" content="10">' if live else "")
             + f"<style>{CSS}</style><h1>{title}</h1>"
             f'<p class="sum">{prog}{len(board["cuts"])} cuts · {total:.1f}s</p>'
-            + ('<div class="tabs"><input type="radio" name="t" id="t1" checked><label for="t1">Board</label>'
-               f'<input type="radio" name="t" id="t2"><label for="t2">References ({n_refs})</label>'
-               f'<div class="pane" id="p1">{"".join(rows)}</div><div class="pane" id="p2">{refs}</div></div>'
-               if n_refs else "".join(rows)))
+            + tabs(rows, scenes, refs, n_refs))
     (out / "sheet.html").write_text(page)
     print(f"{out/'sheet.html'}  {total:.1f}s, {len(board['cuts'])} cuts")
 

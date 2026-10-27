@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<title>youtube-01-intro hook</title>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; background: #2A1810; }
+#root { position: relative; width: 1920px; height: 1080px; overflow: hidden; }
+</style>
+</head>
+<body>
+<!-- Video only: the audio (part 1 hook.wav cut hard at T.freeze) is muxed with ffmpeg by tools/mux.sh,
+     as part 1's join-c.sh did (HyperFrames changes levels). -->
+<div id="root" data-composition-id="main" data-start="0" data-duration="8.3333" data-width="1920" data-height="1080">
+<div id="sc-hook-yt" data-composition-id="hook-yt" data-composition-src="compositions/hook-yt.html" data-start="0" data-duration="8.3333" data-track-index="2" data-width="1920" data-height="1080"></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

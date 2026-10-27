@@ -1,0 +1,93 @@
+{
+  "title": "YouTube intro, scene 1: phone pull back (board round 2)",
+  "aspect": "16:9",
+  "model": "klein",
+  "characters": {
+    "BOY": "Indian teenage boy, simple cartoon style, short spiky hair, plain t-shirt, sits in a gaming chair",
+    "MUMMY": "Indian mother, about 45, hair in a low bun, festive saree with a wide dark border",
+    "SOURABH": {
+      "look": "19-year-old young man, messy jet-black anime hair, oversized ringer t-shirt with a contrasting collar and sleeve cuffs, knee-length shorts, anime style",
+      "lora": {
+        "path": "/Users/sourabh/Desktop/sourabh-anime/lab/open-image/train/lead/klein-v1-out/klein-v1/leadboy_klein-v1/leadboy_klein-v1.safetensors",
+        "scale": 1.0,
+        "trigger": "leadboy"
+      }
+    }
+  },
+  "places": {
+    "ROOFTOP": "flat roof of an Indian house at dusk, plastic water tank, clothes line with clothes, other rooftops and a low parapet wall"
+  },
+  "cuts": [
+    {
+      "id": "C101",
+      "scene": 1,
+      "secs": 3.0,
+      "place": "",
+      "shot": "close-up",
+      "picture": "a smartphone held upright in one hand in the centre of the frame against a plain dark empty background, its screen filling most of the picture; on the screen a cartoon drawing: BOY sits in a gaming chair and shouts angrily, mouth wide open, brows down; behind him MUMMY stands silent at the door with a hurt face, mouth closed",
+      "line": "BETA (real part 1 clip): Kya hai yaar Mummy! Subah se dimaag kha rahi ho!",
+      "sound": "real part 1 audio, thin like a phone speaker",
+      "seed": 79864
+    },
+    {
+      "id": "C102",
+      "scene": 1,
+      "secs": 2.0,
+      "place": "",
+      "shot": "close-up",
+      "picture": "a smartphone held upright in one hand in the centre of the frame against a plain dark empty background, its screen filling most of the picture; on the screen a cartoon of BOY's angry shouting face, frozen; a plain grey bar along the bottom of the screen",
+      "sound": "view counter races up to 47 lakh; one notification ping",
+      "seed": 26278
+    },
+    {
+      "id": "C103",
+      "scene": 1,
+      "secs": 4.0,
+      "place": "",
+      "shot": "close-up",
+      "picture": "a smartphone held upright in one hand in the centre of the frame against a plain dark empty background, its screen filling most of the picture; a thumb swipes up on the screen, the screen shows a long list of comment rows with small round profile circles",
+      "sound": "pings speed up into a storm, then the scrolling stops (Sourabh picks which comments are readable)",
+      "seed": 84564
+    },
+    {
+      "id": "C104",
+      "scene": 1,
+      "secs": 2.0,
+      "place": "ROOFTOP",
+      "shot": "medium",
+      "picture": "SOURABH from the waist up holds a phone in front of his chest with both hands, looking down at the screen, wincing, teeth clenched, one eye half shut",
+      "sound": "phone sound goes small; evening comes in: far traffic, kids, birds",
+      "seed": 78386
+    },
+    {
+      "id": "C105",
+      "scene": 1,
+      "secs": 3.0,
+      "place": "ROOFTOP",
+      "shot": "medium close-up",
+      "picture": "SOURABH from the chest up looks up from the phone in his hands straight at the camera, caught out, sheepish lopsided smile, eyebrows raised",
+      "line": "SOURABH: Haan... yeh main hi hu.",
+      "seed": 23410
+    },
+    {
+      "id": "C106",
+      "scene": 1,
+      "secs": 3.0,
+      "place": "ROOFTOP",
+      "shot": "medium close-up",
+      "picture": "SOURABH from the chest up holds a phone up beside his own face with the screen turned toward the camera, the screen shows a small angry cartoon boy's face, SOURABH looks at the camera with a playful smirk",
+      "line": "SOURABH: Bas... chehra thoda naya hai.",
+      "seed": 67820
+    },
+    {
+      "id": "C107",
+      "scene": 1,
+      "secs": 2.0,
+      "place": "ROOFTOP",
+      "shot": "medium",
+      "picture": "SOURABH flicks a small blank white card away with one finger, the card flying off toward the sky, he grins, phone lowered in his other hand",
+      "sound": "OPTIONAL hero beat: a comment floats out of the phone and he flicks it away; music starts",
+      "seed": 87474
+    }
+  ]
+}

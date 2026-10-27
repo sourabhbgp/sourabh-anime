@@ -1,0 +1,198 @@
+<!doctype html>
+<html><head><meta charset="UTF-8" /></head><body>
+<template>
+<!--
+  YouTube intro hook (16:9), COPIED from part 1's hook-c.html (sourabh-anime/projects/everyday-ai-mummy-birthday-hi/video/compositions/hook-c.html):
+  shots a, b, c, d with the same T, the same lip flap states (ST), the same pushes, steam and spoon rig. Only the framing changes:
+  - a, b: the original 1080x1920 shot content inside a container scaled 0.5625 at left 656.25 (12 canvas px feather left and right)
+          over bg-kitchen-wide-aligned.png; the push moves both (one kb). Origin 620,700 -> 1005,393.75.
+  - c, d (v5): framed like a, b (bg remap: tools/align_bg.py in out 0.011818 1020.1 1262-1264): the original shot content in the same 0.5625 container over bg-stove-close-aligned.png
+          (hk-grip and hk-open share it); the push wraps both. Origin 560,820 -> 971.25,461.25. The steam also runs in an
+          outer copy (identical tweens) masked to show ONLY past the panel's right feather, so wisps leaving the panel are not
+          cut; inside the panel they stay under the spoon and hand as in hook-c. The spoon never comes near an edge (x 330 to 880).
+  New end: everything freezes at T.freeze, a tint + pause icon + progress bar fade in, hold 1.5 s. No floor shot, no clang.
+-->
+<style>
+[id="hook-yt-root"] { position: absolute; inset: 0; }
+.stage { position: absolute; inset: 0; overflow: hidden; background: #2A1810; }
+.shot16 { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden; }
+.kb16 { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+.kb16 img.bg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; display: block; }
+/* a, b: original panel space, scaled 1080/1920 and centred; 21.333 container px = 12 canvas px feather */
+.vert { position: absolute; left: 656.25px; top: 0; width: 1080px; height: 1920px; overflow: hidden; transform-origin: 0 0; transform: scale(0.5625);
+  -webkit-mask-image: linear-gradient(90deg, rgba(0,0,0,0) 0px, #000 21.333px, #000 1058.667px, rgba(0,0,0,0) 1080px);
+  mask-image: linear-gradient(90deg, rgba(0,0,0,0) 0px, #000 21.333px, #000 1058.667px, rgba(0,0,0,0) 1080px); }
+/* c, d: the hk panels carry a bright 4 px column at their right edge (1436-1439 of 1440 = panel x 1077-1080, hidden at
+   the frame edge in part 1): the same 12 canvas px ramp, ending 3 panel px early on the right so that column never shows */
+.vert.hk { -webkit-mask-image: url(assets/img/mask-hk.png); mask-image: url(assets/img/mask-hk.png);
+  -webkit-mask-size: 1080px 1920px; mask-size: 1080px 1920px; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; }
+.outer.hk { -webkit-mask-image: url(assets/img/mask-hk-outer.png); mask-image: url(assets/img/mask-hk-outer.png);
+  -webkit-mask-size: 1600px 1920px; mask-size: 1600px 1920px; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; }
+/* (QA v5) masks from tools/fix_stove_seams.py: left 12 canvas px; right about 100 canvas px over the tiles, 12 px (ending
+   3 panel px early: the hk panels' bright last 4 px column) lower down; outer = the inverse, past the right edge only */
+/* c, d: steam outside the panel: same panel space, 1600 px wide, visible only from the right feather outwards (inverse of .vert's ramp) */
+.outer { position: absolute; left: 656.25px; top: 0; width: 1600px; height: 1920px; transform-origin: 0 0; transform: scale(0.5625);
+  -webkit-mask-image: linear-gradient(90deg, rgba(0,0,0,0) 0px, rgba(0,0,0,0) 1058.667px, #000 1080px, #000 1600px);
+  mask-image: linear-gradient(90deg, rgba(0,0,0,0) 0px, rgba(0,0,0,0) 1058.667px, #000 1080px, #000 1600px); }
+/* ---- below: hook-c's own classes, unchanged ---- */
+.kb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.kb img.panel, .vert img.panel { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; }
+.mouth { position: absolute; display: block; }
+.sp { position: absolute; left: 0; top: 0; width: 0; height: 0; transform-origin: 0 0; }
+.spimg { position: absolute; left: -578.5px; top: -562px; width: 1157px; height: 1124px; max-width: none; transform: scaleX(-1); display: block; }
+.wisp { position: absolute; width: 230px; height: 340px; border-radius: 50%; background: radial-gradient(ellipse at 50% 55%, rgba(255,250,240,.75) 0%, rgba(255,248,236,.32) 38%, rgba(255,245,230,0) 70%); filter: blur(16px); opacity: 0; }
+.shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,10,4,.22) 0%, rgba(20,10,4,0) 14%, rgba(20,10,4,0) 78%, rgba(20,10,4,.26) 100%); }
+.fx { position: absolute; pointer-events: none; }
+/* ---- the freeze (ours): dark yellow see-through tint, pause icon, player progress bar; no text, no numbers ---- */
+.frz { position: absolute; inset: 0; opacity: 0; pointer-events: none; }
+.frz .tint { position: absolute; inset: 0; background: rgba(120, 88, 8, 0.46); }
+.frz .bar { position: absolute; top: 420px; width: 66px; height: 240px; border-radius: 14px; background: rgba(255, 252, 240, 0.72); box-shadow: 0 4px 22px rgba(40, 24, 0, 0.35); }
+.frz .track { position: absolute; left: 72px; right: 72px; bottom: 58px; height: 7px; border-radius: 4px; background: rgba(255, 250, 235, 0.38); }
+.frz .fill { position: absolute; left: 0; top: 0; height: 7px; width: 7%; border-radius: 4px; background: rgba(255, 214, 92, 0.95); }
+.frz .knob { position: absolute; left: 7%; top: 50%; width: 20px; height: 20px; margin: -10px 0 0 -10px; border-radius: 50%; background: #FFE08A; box-shadow: 0 1px 6px rgba(40, 24, 0, 0.4); }
+</style>
+<div id="hook-yt-root" data-composition-id="hook-yt" data-width="1920" data-height="1080">
+<div class="stage">
+<!-- a: s5k-call, she calls him (lip flap) -->
+<div class="shot16" id="hook-yt-a"><div class="kb16" id="hook-yt-akb"><img class="bg" src="assets/img/bg-kitchen-wide-aligned.png" alt="" />
+  <div class="vert"><img class="panel" src="assets/img/v9c/s5k-call.png" alt="" />
+  <img class="mouth" id="hook-yt-am0" src="assets/img/mouths/s5k-call/mouth0.png" style="left:517.5px;top:585.7px;width:202.7px;height:202.7px;opacity:1" alt="" /><img class="mouth" id="hook-yt-am1" src="assets/img/mouths/s5k-call/mouth1.png" style="left:517.5px;top:585.7px;width:202.7px;height:202.7px;opacity:0" alt="" /><img class="mouth" id="hook-yt-am2" src="assets/img/mouths/s5k-call/mouth2.png" style="left:517.5px;top:585.7px;width:202.7px;height:202.7px;opacity:0" alt="" /><img class="mouth" id="hook-yt-am3" src="assets/img/mouths/s5k-call/mouth3.png" style="left:517.5px;top:585.7px;width:202.7px;height:202.7px;opacity:0" alt="" />
+  </div>
+</div></div>
+<!-- b: s5k-hurt, same panel, her face drops under his shout -->
+<div class="shot16" id="hook-yt-b" style="opacity:0"><div class="kb16" id="hook-yt-bkb"><img class="bg" src="assets/img/bg-kitchen-wide-aligned.png" alt="" />
+  <div class="vert"><img class="panel" src="assets/img/v9c/s5k-hurt.png" alt="" /></div>
+</div></div>
+<!-- c: hk-grip, her hand still on the spoon, steam rising -->
+<div class="shot16" id="hook-yt-c" style="opacity:0"><div class="kb16" id="hook-yt-ckb"><img class="bg" src="assets/img/bg-stove-close-final.png" alt="" />
+  <div class="vert hk"><img class="panel" src="assets/img/v9c/hk-grip.png" alt="" />
+  <div class="fx" id="hook-yt-csteam" style="left:0;top:0;width:1080px;height:1920px"></div>
+  </div>
+  <div class="outer hk"><div class="fx" id="hook-yt-csteamx" style="left:0;top:0;width:1080px;height:1920px"></div></div>
+</div></div>
+<!-- d: hk-open, the spoon (keyed sprite) slips out of her fingers; her open hand (cut from the same panel) stays on top -->
+<div class="shot16" id="hook-yt-d" style="opacity:0"><div class="kb16" id="hook-yt-dkb"><img class="bg" src="assets/img/bg-stove-close-final.png" alt="" />
+  <div class="vert hk"><img class="panel" src="assets/img/v9c/hk-open.png" alt="" />
+  <div class="fx" id="hook-yt-dsteam" style="left:0;top:0;width:1080px;height:1920px"></div>
+  <div class="sp" id="hook-yt-dg2" style="opacity:0"><div class="sp" id="hook-yt-dg2m"><div class="sp" id="hook-yt-dg2i"><img class="spimg" src="assets/img/v9c/hk-spoon.png" alt="" /></div></div></div>
+  <div class="sp" id="hook-yt-dg1" style="opacity:0"><div class="sp" id="hook-yt-dg1m"><div class="sp" id="hook-yt-dg1i"><img class="spimg" src="assets/img/v9c/hk-spoon.png" alt="" /></div></div></div>
+  <div class="sp" id="hook-yt-dsp"><div class="sp" id="hook-yt-dspm"><div class="sp" id="hook-yt-dspi"><img class="spimg" src="assets/img/v9c/hk-spoon.png" alt="" /></div></div></div>
+  <img class="panel" src="assets/img/v9c/hk-open-hand.png" alt="" />
+  </div>
+  <div class="outer hk"><div class="fx" id="hook-yt-dsteamx" style="left:0;top:0;width:1080px;height:1920px"></div></div>
+</div></div>
+<div class="shade" id="hook-yt-shade"></div>
+<!-- the freeze overlay (ours) -->
+<div class="frz" id="hook-yt-frz">
+  <div class="tint"></div>
+  <!-- icon centred at 1490,330 in the tile area, clear of the spoon and her hand --><div class="bar" style="left:1391px;top:210px"></div><div class="bar" style="left:1523px;top:210px"></div>
+  <div class="track"><div class="fill"></div><div class="knob"></div></div>
+</div>
+</div></div>
+<script>
+window.__timelines = window.__timelines || {};
+(function () {
+  const SID = "hook-yt";
+  const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+  // `tl` holds hook-c's shot code unchanged (it is NOT registered). `master` (registered) plays tl up to T.freeze and then
+  // stops pushing its time, so everything inside tl (spoon, trails, steam, push) holds the frame of T.freeze.
+  const tl = gsap.timeline({ paused: true });
+  const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+  const tw = (el, a, b, t, d, ease) => tl.fromTo(el, a, Object.assign({ duration: d, ease: ease || "none", immediateRender: false }, b), t);
+  function lipflap(ids, states, t0) {
+    const el = ids.map((i) => document.querySelector('[id="' + i + '"]'));
+    let prev = -1;
+    states.forEach((s, f) => { if (s === prev) return; el.forEach((e, k) => tl.set(e, { opacity: k === s ? 1 : 0 }, t0 + f / 30)); prev = s; });
+    el.forEach((e, k) => tl.set(e, { opacity: k === 0 ? 1 : 0 }, t0 + states.length / 30));
+  }
+  // Audio: part 1 hook.wav (13.91 s), cut hard at T.freeze by tools/mux.sh. "Beta!" 0.00, "Aaj kheer..." 0.65 to 2.59,
+  // his shout 2.51 to 5.01, silence, fall 6.21 (part 1's clang 8.41 never plays).
+  // T as in hook-c (floor/clang/still kept: the steam loop, fallD and the trails read them).
+  const T = { hurt: 2.75, grip: 4.25, fall: 6.21, floor: 7.15, clang: 8.41, b1: 8.83, b2: 9.21, still: 9.45, rw: 10.91, pause: 12.91 };
+  // NEW: frame 205 = T.fall + 0.623: the spoon's handle top has just dropped clear below her fingertips.
+  T.freeze = 205 / 30;
+  const HOLD = 1.5, DUR = T.freeze + HOLD; // 250 frames
+  // mouth states per 30 fps frame (hook-c, unchanged)
+  const ST = [2, 3, 3, 1, 1, 0, 0, 3, 3, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 3, 3, 1, 1, 2, 2, 2, 2, 1, 1, 0, 0, 0, 0, 1, 1, 2, 2, 3, 3, 1, 1, 2, 2, 3, 3, 3, 3, 3, 3, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 3, 3, 3, 3, 3, 3, 2, 2, 1, 1, 2, 2, 2, 2, 0, 0, 0, 0, 0];
+  const mids = [0, 1, 2, 3].map((k) => SID + "-am" + k);
+  mids.forEach((i, k) => set0(document.querySelector('[id="' + i + '"]'), { opacity: k === 0 ? 1 : 0 }));
+
+  // ---- shot schedule (hard cuts), forward only
+  const SH = ["a", "b", "c", "d"];
+  const cuts = [[0, "a"], [T.hurt, "b"], [T.grip, "c"], [T.fall, "d"]];
+  SH.forEach((s) => set0(P(s), { opacity: s === "a" ? 1 : 0 }));
+  cuts.forEach(([t, on]) => { if (t > 0) SH.forEach((s) => tl.set(P(s), { opacity: s === on ? 1 : 0 }, t)); });
+  set0(P("shade"), { opacity: 1 });
+
+  // ---- 1 and 2: s5k-call then s5k-hurt, one continuous push 1.00 to 1.06 on her face (origin 620,700 in panel px -> 1005,393.75)
+  gsap.set([P("akb"), P("bkb")], { transformOrigin: "1005px 393.75px" });
+  set0(P("akb"), { scale: 1.0 }); set0(P("bkb"), { scale: 1.04 });
+  tw(P("akb"), { scale: 1.0 }, { scale: 1.04 }, 0, T.hurt, "sine.inOut");
+  lipflap(mids, ST, 0);
+  tw(P("bkb"), { scale: 1.04 }, { scale: 1.06 }, T.hurt, T.grip - T.hurt, "sine.out");
+
+  // ---- steam (shots 3 and 4, same framing): soft wisps rising off the kheer, fixed pattern
+  const WISP = [[880, 1060, 0.0, 34, 0.20], [960, 1100, 0.55, -26, 0.17], [800, 1120, 1.1, 22, 0.13], [1010, 1040, 1.6, -18, 0.16], [900, 1140, 0.3, 30, 0.12]];
+  const CYC = 2.3;
+  ["c", "d"].forEach((sh) => {
+    const box = P(sh + "steam"), boxx = P(sh + "steamx");
+    WISP.forEach(([x, y, ph, dx, pk], k) => {
+      // v5: each wisp exists twice (inside the panel, and in the outer layer past its right edge); same tweens on both
+      const w = [box, boxx].map((b, j) => { const e = document.createElement("div"); e.className = "wisp"; e.id = SID + "-" + sh + "w" + k + (j ? "x" : "");
+        e.style.left = (x - 115) + "px"; e.style.top = (y - 170) + "px"; b.appendChild(e); return e; });
+      set0(w, { opacity: 0, x: 0, y: 0, scale: 0.8 });
+      for (let t0 = 2.8 + ph; t0 < T.floor; t0 += CYC) {
+        tw(w, { y: 0, x: 0, scale: 0.8 }, { y: -400, x: dx, scale: 1.35 }, t0, CYC, "sine.out");
+        tw(w, { opacity: 0 }, { opacity: pk }, t0, 0.8, "sine.inOut");
+        tw(w, { opacity: pk }, { opacity: 0 }, t0 + 0.8, CYC - 0.8, "sine.in");
+      }
+    });
+  });
+
+  // ---- spoon sprite rig: outer (x, y, rotation) > mid (scaleX, scaleY) > inner (rotation) > mirrored img
+  const RIG = (tag) => ({ o: P(tag), m: P(tag + "m"), i: P(tag + "i") });
+  const pose = (r, p) => { gsap.set(r.o, { x: p.x, y: p.y, rotation: p.a }); gsap.set(r.m, { scaleX: p.s1, scaleY: p.s2 }); gsap.set(r.i, { rotation: p.b }); };
+  const pose0 = (r, p) => { pose(r, p); tl.set(r.o, { x: p.x, y: p.y, rotation: p.a }, 0); tl.set(r.m, { scaleX: p.s1, scaleY: p.s2 }, 0); tl.set(r.i, { rotation: p.b }, 0); };
+  const U = (x, y, a, s) => ({ x, y, a, s1: s, s2: s, b: 0 });
+  [RIG("dsp"), RIG("dg1"), RIG("dg2")].forEach((r) => [r.o, r.m, r.i].forEach((e) => gsap.set(e, { transformOrigin: "0px 0px" })));
+  // shot 4 poses (frame px in hk-open): start = the grip spoon, already slipped a little; end = falling out at the bottom
+  const D0 = U(663, 925.5, 21.5, 0.4875), D1 = U(600, 1900, 6, 0.52);
+  function fallD(r, lag) {
+    pose0(r, D0);
+    tw(r.o, { x: D0.x, y: D0.y }, { x: D1.x, y: D1.y }, T.fall + lag, T.floor - T.fall, "power2.in");
+    tw(r.o, { rotation: D0.a }, { rotation: D1.a }, T.fall + lag, T.floor - T.fall, "power1.in");
+    tw(r.m, { scaleX: D0.s1, scaleY: D0.s2 }, { scaleX: D1.s1, scaleY: D1.s2 }, T.fall + lag, T.floor - T.fall, "power1.in");
+  }
+  fallD(RIG("dsp"), 0); fallD(RIG("dg1"), 0.04); fallD(RIG("dg2"), 0.08);
+  // faint motion blur: two trailing copies, only while it moves fastest
+  set0(P("dg1"), { opacity: 0 }); set0(P("dg2"), { opacity: 0 });
+  tw(P("dg1"), { opacity: 0 }, { opacity: 0.22 }, 6.7, 0.3, "sine.in"); tw(P("dg2"), { opacity: 0 }, { opacity: 0.11 }, 6.7, 0.3, "sine.in");
+  tl.set([P("dg1"), P("dg2")], { opacity: 0 }, T.floor);
+
+  // ---- 3 and 4 camera: very slow push on the hand
+  gsap.set([P("ckb"), P("dkb")], { transformOrigin: "971.25px 461.25px" }); // 560,820 in panel px
+  set0(P("ckb"), { scale: 1.0 }); set0(P("dkb"), { scale: 1.025 });
+  tw(P("ckb"), { scale: 1.0 }, { scale: 1.025 }, T.grip, T.fall - T.grip, "none");
+  tw(P("dkb"), { scale: 1.025 }, { scale: 1.035 }, T.fall, T.floor - T.fall, "none");
+
+  // ==== master: plays tl from 0 to T.freeze, then holds it there (the freeze)
+  const master = gsap.timeline({ paused: true });
+  tl.time(0);
+  // EPS: master's frame time (n/30 as a float) can land a hair before tl's sets at f/30 (lip flap), which showed each
+  // mouth state one frame late; tl runs 0.5 ms ahead so every set at frame n fires on frame n.
+  const EPS = 0.0005;
+  master.fromTo(tl, { time: EPS }, { time: T.freeze + EPS, duration: T.freeze, ease: "none", immediateRender: false }, 0);
+  master.set(tl, { time: T.freeze + EPS }, T.freeze);
+
+  // ---- VOICE MARKER at T.freeze - 0.45 (6.3833 s): "VOICE: new Sourabh says Pause (to be recorded)". No audio for it yet.
+  master.addLabel("voice-pause", T.freeze - 0.45);
+  master.set({}, {}, T.freeze - 0.45); // marker only, changes nothing
+
+  // ---- the freeze overlay: tint + pause icon + progress bar fade in 0.25 s, then hold
+  gsap.set(P("frz"), { opacity: 0 }); master.set(P("frz"), { opacity: 0 }, 0);
+  master.fromTo(P("frz"), { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "sine.out", immediateRender: false }, T.freeze);
+  master.set({}, {}, DUR);
+  window.__timelines[SID] = master;
+})();
+</script>
+</template></body></html>
