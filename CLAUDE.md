@@ -54,9 +54,10 @@ brand) is not this brand.
   the branch into `main` (fast-forward) and keep the branch name as the record of that reel.
 - Git is the archive: delete superseded files (old takes, drafts, rejected art) instead of
   keeping copies around. Git keeps code and text only (script, run notes, scenes, docs); heavy media (art, mouths, voice takes,
-  sounds, music, renders) stays local until a media storage is chosen (Sourabh, 2026-10-02: GitHub is for code).
-- Once a reel is live, free the disk: `.claude/skills/reel/scripts/clean_reel.sh projects/<reel> --yes`
-  (render frames and drafts go; final MP4s, art, voices and music stay).
+  sounds, music, renders) goes to the private HF dataset `sourabhbgp1994/sourabh-anime-media` (Sourabh, 2026-10-27).
+- Once a reel is live, take its media off the Mac: `.venv-voice/bin/python scripts/media.py push projects/<reel>`
+  (uploads every untracked file, hash-checks it on HF, writes `MEDIA.json`: commit it), then `media.py free projects/<reel>`.
+  `media.py pull projects/<reel>` brings it back. Only the active reel's media stays local.
 
 ## Where to look
 

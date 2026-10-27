@@ -62,17 +62,20 @@ def remote_tree(folder, revision=None):
     return tree
 
 
-def matches(entry, path, size, digest):
-    if entry is None or entry.size != size:
+def matches(entry, f):
+    if entry is None or entry.size != f["size"]:
         return False
     if entry.lfs is not None:
-        return entry.lfs.sha256 == digest
-    return entry.blob_id == git_blob_sha1(ROOT / path)
+        return entry.lfs.sha256 == f["sha256"]
+    if "git_sha1" in f:  # small files HF keeps as plain git blobs
+        return entry.blob_id == f["git_sha1"]
+    local = ROOT / f["path"]  # manifests written before git_sha1: hash-checked at push; size only once freed
+    return entry.blob_id == git_blob_sha1(local) if local.exists() else True
 
 
 def check(folder, files, revision=None):
     tree = remote_tree(folder, revision)
-    return [f["path"] for f in files if not matches(tree.get(f["path"]), f["path"], f["size"], f["sha256"])]
+    return [f["path"] for f in files if not matches(tree.get(f["path"]), f)]
 
 
 def manifest_path(folder):
@@ -91,7 +94,8 @@ def push(folder):
     if not files:
         sys.exit("nothing untracked to push")
     print(f"{folder}: {len(files)} files, {sum(os.path.getsize(ROOT / f) for f in files) / 1e9:.2f} GB; hashing")
-    entries = [{"path": f, "size": os.path.getsize(ROOT / f), "sha256": sha256(ROOT / f)} for f in files]
+    entries = [{"path": f, "size": os.path.getsize(ROOT / f), "sha256": sha256(ROOT / f), "git_sha1": git_blob_sha1(ROOT / f)}
+               for f in files]
     api.create_repo(REPO, repo_type="dataset", private=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=os.environ.get("TMPDIR")) as stage:
         for f in files:  # hard links: the stage costs no disk and holds only the untracked files
@@ -132,6 +136,9 @@ def free(folder, yes):
     if not yes and input("type yes: ").strip() != "yes":
         sys.exit("cancelled")
     for f in files + junk:
+        parent = (ROOT / f).parent  # folders unzipped read-only (sound packs) refuse deletes
+        if not os.access(parent, os.W_OK):
+            os.chmod(parent, parent.stat().st_mode | 0o200)
         os.remove(ROOT / f)
     for d, _, _ in sorted(os.walk(ROOT / folder), key=lambda t: -len(t[0])):
         if d != str(ROOT / folder) and not os.listdir(d):
