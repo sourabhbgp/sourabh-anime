@@ -1,6 +1,6 @@
 # State
 
-## Branch `youtube/01-intro` (worktree `~/Desktop/sourabh-anime-youtube`): YouTube intro, ACTIVE (2026-10-27)
+## Branch `youtube/01-intro` (in this main folder: `git switch youtube/01-intro`; worktree retired 2026-10-27): YouTube intro, ACTIVE
 
 An INTRO video of the lead Sourabh, funny and entertaining, for old and brand-new viewers (not a story, no
 references to the Instagram reels after the opening). Board made with the `rough-board` skill (ChatGPT frames only).
