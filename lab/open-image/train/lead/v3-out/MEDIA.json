@@ -1,0 +1,96 @@
+{
+ "repo": "datasets/sourabhbgp1994/sourabh-anime-media",
+ "commit": "3b5be8cc48d229b95a684bfef290c43a69f09b58",
+ "files": [
+  {
+   "path": "lab/open-image/train/lead/v3-out/v3/config-used.yaml",
+   "size": 1485,
+   "sha256": "d6b01819e065a8b417a1317b3fae7304d6d4a1aee51d16dad9ba0a924fd25419",
+   "git_sha1": "a0ab25ad83d40a9911d2b4e4c88a45f65b151a09"
+  },
+  {
+   "path": "lab/open-image/train/lead/v3-out/v3/leadboy_v3/config.yaml",
+   "size": 1485,
+   "sha256": "d6b01819e065a8b417a1317b3fae7304d6d4a1aee51d16dad9ba0a924fd25419",
+   "git_sha1": "a0ab25ad83d40a9911d2b4e4c88a45f65b151a09"
+  },
+  {
+   "path": "lab/open-image/train/lead/v3-out/v3/leadboy_v3/leadboy_v3.safetensors",
+   "size": 85094336,
+   "sha256": "9385f50cf722a23c360fd485f5d61d7715d779a5da797cd7ace207e13eac64f1",
+   "git_sha1": "f6ad82422c5ee94e63153d25bff2ca17169f8d84"
+  },
+  {
+   "path": "lab/open-image/train/lead/v3-out/v3/leadboy_v3/leadboy_v3_000000250.safetensors",
+   "size": 85094336,
+   "sha256": "9de45c75932805fbe240ea9672d99983fd2fea170de4897453a8a1ef003ddea4",
+   "git_sha1": "35c8b908d4dd8e6a2298a620237787aed25f325a"
+  },
+  {
+   "path": "lab/open-image/train/lead/v3-out/v3/leadboy_v3/leadboy_v3_000000500.safetensors",
+   "size": 85094336,
+   "sha256": "a8babe829dc2f5cc28d4ae634d76f9dc58270297dbaf0781764e1aa783342861",
+   "git_sha1": "00ed315665abbb6b0130882d05e2dcc1de0294a2"
+  },
+  {
+   "path": "lab/open-image/train/lead/v3-out/v3/leadboy_v3/leadboy_v3_000000750.safetensors",
+   "size": 85094336,
+   "sha256": "10059c8f1a5e8e0d0034e717db36aebafd7b603a63f6f1ecd62f4805ecf351e9",
+   "git_sha1": "9c838599b0974f3c7c82847790be11e85e2ac53a"
+  },
+  {
+   "path": "lab/open-image/train/lead/v3-out/v3/leadboy_v3/leadboy_v3_000001000.safetensors",
+   "size": 85094336,
+   "sha256": "10d2c3f49f9f302fe1c8354199fbffa9b6c4c7a09230240dca1bc238f15cc73d",
+   "git_sha1": "9b934e4c1a374aa9e6c68c5725b84a8221132fe9"
+  },
+  {
+   "path": "lab/open-image/train/lead/v3-out/v3/leadboy_v3/leadboy_v3_000001250.safetensors",
+   "size": 85094336,
+   "sha256": "0ff709b34fb9f2ffbf15c9f5b79f81586a0191213f55eecfbfba1595a9e003b5",
+   "git_sha1": "3775770c1ab53ac18144d4b9489c454463619fc3"
+  },
+  {
+   "path": "lab/open-image/train/lead/v3-out/v3/leadboy_v3/leadboy_v3_000001500.safetensors",
+   "size": 85094336,
+   "sha256": "54270a35c01dcf27f6892c3ba45c41acdf04f572f0262fec40259be405164316",
+   "git_sha1": "11ebddf545d9b80c3e2e5e3c1427201bdbf40b44"
+  },
+  {
+   "path": "lab/open-image/train/lead/v3-out/v3/leadboy_v3/leadboy_v3_000001750.safetensors",
+   "size": 85094336,
+   "sha256": "c80af5c06e34dc1f449a322bca3c58c774c22c6b9ea1b7aa9e4ee0a150cc9af3",
+   "git_sha1": "49afcaf9ec635238dfb235240607140128652f12"
+  },
+  {
+   "path": "lab/open-image/train/lead/v3-out/v3/leadboy_v3/leadboy_v3_000002000.safetensors",
+   "size": 85094336,
+   "sha256": "a783d978f2d065820f51b5b324155ffbd7ff67fff7a8ba67352fa7f925422f87",
+   "git_sha1": "80ce2ccbdbabc6b465f4e5253a5df034e1d503b7"
+  },
+  {
+   "path": "lab/open-image/train/lead/v3-out/v3/leadboy_v3/leadboy_v3_000002250.safetensors",
+   "size": 85094336,
+   "sha256": "4519bd9df2dce333263ffb777cb00a5d5be78a4298eb284e690a96f70b868e9b",
+   "git_sha1": "4e993ed1c34029564c87a83d235d95fb851bfc77"
+  },
+  {
+   "path": "lab/open-image/train/lead/v3-out/v3/leadboy_v3/optimizer.pt",
+   "size": 86928933,
+   "sha256": "8638669b17c5e6a054893401f63415e3dae3c9c8550188647699247e4ca20559",
+   "git_sha1": "5ddba76a87897423fa7bf5427f1d1866230fd65f"
+  },
+  {
+   "path": "lab/open-image/train/lead/v3-out/v3/stats.json",
+   "size": 199,
+   "sha256": "021e2d4d9ec3f0d212ba834f1ba384f01eada1aa454e172112dd685f744fa261",
+   "git_sha1": "bc382286fb13b50499a2dec1a813473e17733e90"
+  },
+  {
+   "path": "lab/open-image/train/lead/v3-out/v3/train.log",
+   "size": 554463,
+   "sha256": "3211c27ef5375b90b3c1acb78466de706f503daf363e010bbed8d9ae8d22d7cb",
+   "git_sha1": "3fa896c082711f7d22c6fc257e06b700c7f204f8"
+  }
+ ]
+}

@@ -1,0 +1,600 @@
+{
+ "repo": "datasets/sourabhbgp1994/sourabh-anime-media",
+ "commit": "b72f0e64b7a1fa5af598ccd1f17638d1200d582d",
+ "files": [
+  {
+   "path": "lab/animation-tests/art/beta-parts-1.png",
+   "size": 1523202,
+   "sha256": "2489b0d18b9bc7e0523b22c57bc76b0372bb05abef41f8058612efadae7f7478",
+   "git_sha1": "3a265657b16be8fb24bbdf84160d6c9bb37f57cc"
+  },
+  {
+   "path": "lab/animation-tests/art/beta-parts/contact.png",
+   "size": 1501451,
+   "sha256": "e2086f13aff3d68a32e46e7015648cbb7e8e1d5747bb0147436b85d1240f4989",
+   "git_sha1": "0c3b6ac376a52e16057a7a968cf58b5465126f3c"
+  },
+  {
+   "path": "lab/animation-tests/art/beta-parts/part-01.png",
+   "size": 184283,
+   "sha256": "22cbed18dabef13f74bdc33e6f0ecc3659d4d4c6c7bea28cbc3dbf6c99e836cb",
+   "git_sha1": "a4c72712654339ee4d96ddcd5647fb1409d85238"
+  },
+  {
+   "path": "lab/animation-tests/art/beta-parts/part-02.png",
+   "size": 100109,
+   "sha256": "3c2e729be7c32fdd030f4569903187c36092183ed32c98429f810b734e413861",
+   "git_sha1": "d6aa6c668f3cca4642b24f71aadf7d2549ea58a5"
+  },
+  {
+   "path": "lab/animation-tests/art/beta-parts/part-03.png",
+   "size": 225336,
+   "sha256": "ca153b3c3e1ee658caa96f470a68b818ec50e350946efd6c741d11c5469325bf",
+   "git_sha1": "a11654ea6993e64561357f7088639352719ffd59"
+  },
+  {
+   "path": "lab/animation-tests/art/beta-parts/part-04.png",
+   "size": 98954,
+   "sha256": "6377082eccf896fb3ad656569c884abbabe63d2fd6b2295338bb1102a01f7ea3",
+   "git_sha1": "c9be973a63ac5cb73a0f5ec172eadf9d885eeafb"
+  },
+  {
+   "path": "lab/animation-tests/art/beta-parts/part-05.png",
+   "size": 85684,
+   "sha256": "c1020cc25ead19c6f1efef8e70e8d57cffb7d570ab231f988705ef65f60d34a7",
+   "git_sha1": "4b00e27886f89c94b5b39cdc238392afcf7bc3d3"
+  },
+  {
+   "path": "lab/animation-tests/art/beta-parts/part-06.png",
+   "size": 506637,
+   "sha256": "8d2969248e053a2d8017da450650d22058020fc725a89d8cc6949fdcfeaf0cd4",
+   "git_sha1": "e06a60ee59b30081dfc833d30a681cdacca308a3"
+  },
+  {
+   "path": "lab/animation-tests/art/beta-parts/parts.json",
+   "size": 708,
+   "sha256": "926c56567296b1419044f2a1038406c3bc056765c32a65761b2581a85ab227bf",
+   "git_sha1": "84b22fb70fcc6d60f8d492868e2d7de941eff5fd"
+  },
+  {
+   "path": "lab/animation-tests/art/beta-walk-1.png",
+   "size": 1363277,
+   "sha256": "9538c8145de69bf25a7a420c46371dd944f8b683e4a4298b0062735c3dff4b97",
+   "git_sha1": "0471d04ae0451b306f9129c4f1db14780d894c00"
+  },
+  {
+   "path": "lab/animation-tests/art/beta-walk/contact.png",
+   "size": 1343882,
+   "sha256": "d452f80951dbf9a3b15c0ff66f3cabc87b1a2ad1aa067addc9f0fe5072a63ba8",
+   "git_sha1": "54dec289f1c45ec13352c11372afc4aebbf38847"
+  },
+  {
+   "path": "lab/animation-tests/art/beta-walk/part-01.png",
+   "size": 155645,
+   "sha256": "821954960a66408394d5e0adbdcf801fdfe06bd4421009845b4113b4b56f77a0",
+   "git_sha1": "31a78a2ec06afa1e3c9e2714cefbc3337471c19a"
+  },
+  {
+   "path": "lab/animation-tests/art/beta-walk/part-02.png",
+   "size": 122790,
+   "sha256": "087f7c13fdb91ec8bdd83506e150040ff8e8a3b14bcb051eae88ae74d53474a3",
+   "git_sha1": "d6c8e28744212c21759b66e9c93bb6b893e75247"
+  },
+  {
+   "path": "lab/animation-tests/art/beta-walk/part-03.png",
+   "size": 93497,
+   "sha256": "7ae58aa9e859745fbeed0f11795a4c350e1e30ee7a4d3fb9216ac24ddcfc8b84",
+   "git_sha1": "37dc355d8812393eb0feeec29a4dbe0eeba697f1"
+  },
+  {
+   "path": "lab/animation-tests/art/beta-walk/part-04.png",
+   "size": 88881,
+   "sha256": "e3dd1e7a0a6712933f9da72f663394fcd8b5f923f9b8727513bc5a75e21e2c9e",
+   "git_sha1": "a445c40d2f2fd7bc6a3a8de823a12f628146a873"
+  },
+  {
+   "path": "lab/animation-tests/art/beta-walk/part-05.png",
+   "size": 85711,
+   "sha256": "28a4535762a85553a436e70ec0da5f0b798f14f1d4e310f6f6cec8af6e8fef6f",
+   "git_sha1": "42e3a160e012e703b0d19c55898a57a1c9b9b984"
+  },
+  {
+   "path": "lab/animation-tests/art/beta-walk/part-06.png",
+   "size": 75991,
+   "sha256": "a7d696a49903efd7d5e790e2aa241a8c6f39f95893d2bba750f93a7bab74b7af",
+   "git_sha1": "58294069152a254f2dc4f85a82cb00cc42f71193"
+  },
+  {
+   "path": "lab/animation-tests/art/beta-walk/part-07.png",
+   "size": 135352,
+   "sha256": "880da695a6c6e63be2d38ae8e5f125a05a003a3f92141ab386994763dd1eccf6",
+   "git_sha1": "17ed894bbe2b0be0bd581e1eba98167e79b36e04"
+  },
+  {
+   "path": "lab/animation-tests/art/beta-walk/part-08.png",
+   "size": 117010,
+   "sha256": "3c770f3aeb5ca45e0de1af6e03d7d0e36d8cfc8618fa9066865ae1dd0bfbfdaa",
+   "git_sha1": "58162dd87d75bc3483e2a1327360ebacee31a559"
+  },
+  {
+   "path": "lab/animation-tests/art/beta-walk/parts.json",
+   "size": 916,
+   "sha256": "6dbe38c0b9b2e96a88721d5291c668c25e674eaeb45f2cf6180dee49edee9813",
+   "git_sha1": "f36d7ad6662cf471d1b814f242723c40eb6e67f0"
+  },
+  {
+   "path": "lab/animation-tests/art/room-wide-1920.png",
+   "size": 5544999,
+   "sha256": "88c781ae6849acaa26a35fd7b99ef3bd56294b738112e59f07fb36811d91322c",
+   "git_sha1": "80a77c523019f34abd15fa53408a5b8c420019b5"
+  },
+  {
+   "path": "lab/animation-tests/art/room-wide.png",
+   "size": 1813854,
+   "sha256": "9142f3fb3b5ec0974340f7425d52821b6a324d4e265cd8a89da265125eaeb4d0",
+   "git_sha1": "f0f6b2dcbdfd73bc21c6a2e43693d69daa9a1e69"
+  },
+  {
+   "path": "lab/animation-tests/clip1-scene/assets/baloo2-latin-800.woff2",
+   "size": 18632,
+   "sha256": "3e36c57e37bda5b5f28cf10636d6d3aed4de5250df923f1b203b64ad857c79a7",
+   "git_sha1": "1e41e13dc11ec9247360a1f6a27018f539fd52f0"
+  },
+  {
+   "path": "lab/animation-tests/clip1-scene/assets/bg.png",
+   "size": 2228784,
+   "sha256": "db1b88e7b1cf684355a896080d135e18ae1bc74e59509dd69efb8dcf4849b447",
+   "git_sha1": "8a8c841a9d11c0d40db2e3ff6b68311cbee5e17f"
+  },
+  {
+   "path": "lab/animation-tests/clip1-scene/assets/head.png",
+   "size": 499008,
+   "sha256": "4169f2bbae4faf5e2a47a1bb8dfef9081169bed8ba911730e75c33b626c4a265",
+   "git_sha1": "26f60750e7f4fd197d306b46d281ce69b7a2ed89"
+  },
+  {
+   "path": "lab/animation-tests/clip1-scene/assets/line.mp3",
+   "size": 88233,
+   "sha256": "15ae5daf15aae45d32b9fe1905dd0039f25fcd732b00846301a16526b893ce01",
+   "git_sha1": "809c7caf90d774be42dba43b1c2bfe07104cdf72"
+  },
+  {
+   "path": "lab/animation-tests/clip1-scene/index.html",
+   "size": 11815,
+   "sha256": "c0cb9d79103511308ddfd010465392b613edb67deb2d1075a3d126d0125d708b",
+   "git_sha1": "52247f3455441961b3f4e36160e16f630fdd103c"
+  },
+  {
+   "path": "lab/animation-tests/clip1-scene/snaps-blink/contact-sheet.jpg",
+   "size": 188276,
+   "sha256": "c8118016027b565af684d8e9caf61f5174160c84601600cf064438a1bc15e5ae",
+   "git_sha1": "49f66f6de312fd5cae158ff17b724b08f9084735"
+  },
+  {
+   "path": "lab/animation-tests/clip1-scene/snaps-blink/frame-00-at-1.57s.png",
+   "size": 394303,
+   "sha256": "40e2d70f9ec08d0480099af9c77cbc6d06081f19f274133c3aef211b26e3b89f",
+   "git_sha1": "b195e23cf7142d18ddc3b71099c3739b0772963c"
+  },
+  {
+   "path": "lab/animation-tests/clip1-scene/snaps-blink/frame-01-at-1.62s.png",
+   "size": 394933,
+   "sha256": "23682bb971b5eb48f8000b695685ab5ca4bd32612d0b7986f208442780557fe8",
+   "git_sha1": "fe1df9614ddee45e5fcac71352ea57f25e0c72d3"
+  },
+  {
+   "path": "lab/animation-tests/clip1-scene/snaps-blink/frame-02-at-0.83s.png",
+   "size": 401635,
+   "sha256": "c6e31b837e5b700ef4bbf17a5560bf6942a5bb900477faeabf769792df70a5f6",
+   "git_sha1": "0f2d9a580390e5f1ff65dc09e299eb5a726f246b"
+  },
+  {
+   "path": "lab/animation-tests/clip1-scene/snaps-full/contact-sheet.jpg",
+   "size": 162604,
+   "sha256": "73551f7b1b8827310d315c387d0aa618f87647344be93fafcddade0cefc473b4",
+   "git_sha1": "520f5ec1c19209d74ae90b3e0e7ece2961a91d95"
+  },
+  {
+   "path": "lab/animation-tests/clip1-scene/snaps-full/frame-00-at-1.62s.png",
+   "size": 2113463,
+   "sha256": "a9a5af6b7bbd5328138e36b38f7e6ff1b0aa8b3668f73482e77e6db2877bacc7",
+   "git_sha1": "c5591b478d21954dc7e92661d140ddc1bd3b223c"
+  },
+  {
+   "path": "lab/animation-tests/clip1-scene/snaps-h/contact-sheet.jpg",
+   "size": 236206,
+   "sha256": "a2ba9917fc9b18e5137795a30844d328d9fd208d16dc669ad11432debb679157",
+   "git_sha1": "c0704bf488ec1ff92dabf4bd47e8fd0caa6161fb"
+  },
+  {
+   "path": "lab/animation-tests/clip1-scene/snaps-h/frame-00-at-0.1s.png",
+   "size": 89162,
+   "sha256": "ff98ec3266297a13034d6886611da2c1549e1885f0e92da2cc2a04e961a7dfd0",
+   "git_sha1": "d690d6a3190ebe19aab1f5358f1127dffcf69595"
+  },
+  {
+   "path": "lab/animation-tests/clip1-scene/snaps-h/frame-01-at-0.7s.png",
+   "size": 89555,
+   "sha256": "9c58a0a15ebac2559daa459b82d503db42425bf335ea55c804f2d654428b44dc",
+   "git_sha1": "9894a476a19ce0ca7852601a47359de937c74636"
+  },
+  {
+   "path": "lab/animation-tests/clip1-scene/snaps-h/frame-02-at-0.9s.png",
+   "size": 89616,
+   "sha256": "2fe55114a5301285c1e1646ba3348e6c5b31eeb219b4ad47fbc168a743c16521",
+   "git_sha1": "1ea867e9a8fc93fa3b6b7b2f819990698f73e1bb"
+  },
+  {
+   "path": "lab/animation-tests/clip1-scene/snaps-h/frame-03-at-1.1s.png",
+   "size": 89303,
+   "sha256": "5d1dfa2bbbbc8e9c9288d2a356a5c0d24211b5414a61a53d4b56c74696102c15",
+   "git_sha1": "672fed737efa81d06bc42a8a2b7bc94bc89930cd"
+  },
+  {
+   "path": "lab/animation-tests/clip1-scene/snaps-h/frame-04-at-1.3s.png",
+   "size": 90735,
+   "sha256": "b9439b3f38d0f7a4a60c5f00fa79e45cf12aebc23b3f785d74275a9b5086b817",
+   "git_sha1": "1be69284102989fad693a42bcea4645c40738de0"
+  },
+  {
+   "path": "lab/animation-tests/clip1-scene/snaps-h/frame-05-at-1.9s.png",
+   "size": 88128,
+   "sha256": "80fa49670a3f2050be7d9aaaf16ed460565dc88a5b22c87df7f9f04ddfb4de57",
+   "git_sha1": "94eb9ee5ccbc90dfb4a5a15e3fb6c4776c236f9f"
+  },
+  {
+   "path": "lab/animation-tests/clip1-scene/snaps-t0/contact-sheet.jpg",
+   "size": 170281,
+   "sha256": "b8e735a1694cf0340114e26b51cd725d153b21a37b0c900b71d4f88c9a265ef5",
+   "git_sha1": "c2a992dbe198df55c8089f142c23b89fe7306dd8"
+  },
+  {
+   "path": "lab/animation-tests/clip1-scene/snaps-t0/frame-00-at-0.01s.png",
+   "size": 2204279,
+   "sha256": "70f52d9cfdf9c1bfb217f12c7e6ac21b05e4e83a205510f11483138484b64533",
+   "git_sha1": "61f2dfd4228b9c97c8e40375045878c11c5cb9f7"
+  },
+  {
+   "path": "lab/animation-tests/clip1-scene/snaps/contact-sheet.jpg",
+   "size": 314302,
+   "sha256": "282af42236d46654c2cba5ce963ef90ab44d2aaa817aff445987df94cb09aafe",
+   "git_sha1": "1317a9c92ff5d80c433597d96e03021dac488845"
+  },
+  {
+   "path": "lab/animation-tests/clip1-scene/snaps/frame-00-at-0.27s.png",
+   "size": 206213,
+   "sha256": "24c9b594ea0b264073593cb4f5028a66fb78182b24b31a40ba4761f9697eb017",
+   "git_sha1": "d3b12369919795237fe89bd7013ff4d52b952277"
+  },
+  {
+   "path": "lab/animation-tests/clip1-scene/snaps/frame-01-at-0.437s.png",
+   "size": 202009,
+   "sha256": "4fa4e8275a86d578693f89096cb03005c2854dae39f9cfb4b173acef179d78d2",
+   "git_sha1": "bfceea28343d5cebd3bf94a26e4a494104cbcab6"
+  },
+  {
+   "path": "lab/animation-tests/clip1-scene/snaps/frame-02-at-0.87s.png",
+   "size": 200659,
+   "sha256": "bf32cbf120e7837abbb6c89fc006dc8408cd7f4073d0f7359f6a3d2a76578291",
+   "git_sha1": "f57a06a2b4af9058f9a7f4e3f7e02b60853bcf75"
+  },
+  {
+   "path": "lab/animation-tests/clip1-scene/snaps/frame-03-at-1.603s.png",
+   "size": 188968,
+   "sha256": "7ae4bafc432c0ee0c004ce3e13be9d74ef81cc73fd9a03b398bb8f850fd60b8f",
+   "git_sha1": "0002d0de1a1cb18e166cedaeaf4cd2103dd143ec"
+  },
+  {
+   "path": "lab/animation-tests/clip1-scene/snaps/frame-04-at-2.67s.png",
+   "size": 201383,
+   "sha256": "5dfd497dd0f040c225970770d5ee0f0857be7145064e4fb328cc581853b6941b",
+   "git_sha1": "79006d37b36b33beabdb66f0040ed8c0ebd6bdee"
+  },
+  {
+   "path": "lab/animation-tests/clip1-scene/snaps/frame-05-at-5.337s.png",
+   "size": 200671,
+   "sha256": "d1ea82d372c484af848f0470337e8cd0e408954166277694daf70387509b6479",
+   "git_sha1": "16bb4697df7ee29619734847ffef3dbb8f4d7e72"
+  },
+  {
+   "path": "lab/animation-tests/clip2-parts/assets/baloo2-latin-800.woff2",
+   "size": 18632,
+   "sha256": "3e36c57e37bda5b5f28cf10636d6d3aed4de5250df923f1b203b64ad857c79a7",
+   "git_sha1": "1e41e13dc11ec9247360a1f6a27018f539fd52f0"
+  },
+  {
+   "path": "lab/animation-tests/clip2-parts/assets/line.mp3",
+   "size": 88233,
+   "sha256": "15ae5daf15aae45d32b9fe1905dd0039f25fcd732b00846301a16526b893ce01",
+   "git_sha1": "809c7caf90d774be42dba43b1c2bfe07104cdf72"
+  },
+  {
+   "path": "lab/animation-tests/clip2-parts/assets/part-01.png",
+   "size": 184283,
+   "sha256": "22cbed18dabef13f74bdc33e6f0ecc3659d4d4c6c7bea28cbc3dbf6c99e836cb",
+   "git_sha1": "a4c72712654339ee4d96ddcd5647fb1409d85238"
+  },
+  {
+   "path": "lab/animation-tests/clip2-parts/assets/part-02.png",
+   "size": 100109,
+   "sha256": "3c2e729be7c32fdd030f4569903187c36092183ed32c98429f810b734e413861",
+   "git_sha1": "d6aa6c668f3cca4642b24f71aadf7d2549ea58a5"
+  },
+  {
+   "path": "lab/animation-tests/clip2-parts/assets/part-03.png",
+   "size": 225336,
+   "sha256": "ca153b3c3e1ee658caa96f470a68b818ec50e350946efd6c741d11c5469325bf",
+   "git_sha1": "a11654ea6993e64561357f7088639352719ffd59"
+  },
+  {
+   "path": "lab/animation-tests/clip2-parts/assets/part-04.png",
+   "size": 98954,
+   "sha256": "6377082eccf896fb3ad656569c884abbabe63d2fd6b2295338bb1102a01f7ea3",
+   "git_sha1": "c9be973a63ac5cb73a0f5ec172eadf9d885eeafb"
+  },
+  {
+   "path": "lab/animation-tests/clip2-parts/assets/part-05.png",
+   "size": 85684,
+   "sha256": "c1020cc25ead19c6f1efef8e70e8d57cffb7d570ab231f988705ef65f60d34a7",
+   "git_sha1": "4b00e27886f89c94b5b39cdc238392afcf7bc3d3"
+  },
+  {
+   "path": "lab/animation-tests/clip2-parts/assets/part-06.png",
+   "size": 506637,
+   "sha256": "8d2969248e053a2d8017da450650d22058020fc725a89d8cc6949fdcfeaf0cd4",
+   "git_sha1": "e06a60ee59b30081dfc833d30a681cdacca308a3"
+  },
+  {
+   "path": "lab/animation-tests/clip2-parts/assets/room.png",
+   "size": 1429471,
+   "sha256": "7e84913a83ea5ed1fb9b0d953832a18ab12282704bde0bb0d7afaf8b4dfe97f9",
+   "git_sha1": "c175415b85f483f2d119b86c33dbd662e0ac7066"
+  },
+  {
+   "path": "lab/animation-tests/clip2-parts/index.html",
+   "size": 13375,
+   "sha256": "f353595fc4c1bfe9f8e7edd8518f611765407b82041dcbbea6ead42b7c4b21ae",
+   "git_sha1": "7493a30ff4b76dbdc85d72405ba96124160ca474"
+  },
+  {
+   "path": "lab/animation-tests/clip2-parts/snaps/contact-sheet.jpg",
+   "size": 359340,
+   "sha256": "4868186812948b2736d70d7fa561a778ec9628a1e278a6fedb07899dbd9f5d13",
+   "git_sha1": "bcbc5ad5ce22b574f744394cee3690a2654a0aed"
+  },
+  {
+   "path": "lab/animation-tests/clip2-parts/snaps/frame-00-at-0.1s.png",
+   "size": 1476849,
+   "sha256": "9c255b083d5e411178a632ef64f0be6d0f224725d68ba163d6b18a8e533ac44d",
+   "git_sha1": "3cd1cb1737805b82da2066d60efbc2f14b06344a"
+  },
+  {
+   "path": "lab/animation-tests/clip2-parts/snaps/frame-01-at-0.8s.png",
+   "size": 1490898,
+   "sha256": "c1cfbc4776fab99347bc5800e97b0200ea290aa31824051b4296114c1920086e",
+   "git_sha1": "269f95e665dbd5e0cc0c09a5e3208f3e3432bad4"
+  },
+  {
+   "path": "lab/animation-tests/clip2-parts/snaps/frame-02-at-2s.png",
+   "size": 1483541,
+   "sha256": "9f3bd9fe14bf82fe6bc2342a4e8aa3799368b2be01d614b216f7e6e16ef97ba6",
+   "git_sha1": "0b5890baa1c7254733bf6808b809b2c7b1f1086b"
+  },
+  {
+   "path": "lab/animation-tests/clip2-parts/snaps/frame-03-at-3.6s.png",
+   "size": 1497988,
+   "sha256": "8391525e13630617bc24cb4841bd3655137cb884223677e03e5c0ca58fecdb4a",
+   "git_sha1": "8e2f0da3d41603934b8296173ec591af8cbb3395"
+  },
+  {
+   "path": "lab/animation-tests/clip2-parts/snaps2/contact-sheet.jpg",
+   "size": 206458,
+   "sha256": "2dbc1adcef74bc6a02300592d5597aaab7997a9d5671cc59c6f3408decdd243d",
+   "git_sha1": "50bb4752071e9083e3ab9bbcadd065f72890fa9c"
+  },
+  {
+   "path": "lab/animation-tests/clip2-parts/snaps2/frame-00-at-0.1s.png",
+   "size": 1414152,
+   "sha256": "acacaed04bbb85c25915dcf18955ff70c3e08a0d5620053758d58fc5cc6a925d",
+   "git_sha1": "5463e71fffd73138e51b4d3946ea492eeab691d3"
+  },
+  {
+   "path": "lab/animation-tests/clip2-parts/snaps2/frame-01-at-0.9s.png",
+   "size": 1423032,
+   "sha256": "4a5dc16e4c8463cddabb973782ba39ff134b7aaec4efa0f8846cb681fc106b4f",
+   "git_sha1": "8982d0b517c7ecab6af9cb11aa5db438c7ff5815"
+  },
+  {
+   "path": "lab/animation-tests/clip2-parts/snaps3/contact-sheet.jpg",
+   "size": 28580,
+   "sha256": "bd12e4e88738778d34c5e9208d687233e30010e846bda3d3aa04fc232042b192",
+   "git_sha1": "9171def2c73121aa7359d9f304664d1c53f2da1c"
+  },
+  {
+   "path": "lab/animation-tests/clip2-parts/snaps3/frame-00-at-0.1s.png",
+   "size": 104175,
+   "sha256": "0ffb9e326d0008007c30c62c46238a9b068d6a7720f0aef6e9b5926bc3a0fc43",
+   "git_sha1": "f01c43e0744ed35af64c13ba96fcf543134a813e"
+  },
+  {
+   "path": "lab/animation-tests/clip3-walk/assets/baloo2-latin-800.woff2",
+   "size": 18632,
+   "sha256": "3e36c57e37bda5b5f28cf10636d6d3aed4de5250df923f1b203b64ad857c79a7",
+   "git_sha1": "1e41e13dc11ec9247360a1f6a27018f539fd52f0"
+  },
+  {
+   "path": "lab/animation-tests/clip3-walk/assets/line.mp3",
+   "size": 88233,
+   "sha256": "15ae5daf15aae45d32b9fe1905dd0039f25fcd732b00846301a16526b893ce01",
+   "git_sha1": "809c7caf90d774be42dba43b1c2bfe07104cdf72"
+  },
+  {
+   "path": "lab/animation-tests/clip3-walk/assets/part-01.png",
+   "size": 155645,
+   "sha256": "821954960a66408394d5e0adbdcf801fdfe06bd4421009845b4113b4b56f77a0",
+   "git_sha1": "31a78a2ec06afa1e3c9e2714cefbc3337471c19a"
+  },
+  {
+   "path": "lab/animation-tests/clip3-walk/assets/part-02.png",
+   "size": 122790,
+   "sha256": "087f7c13fdb91ec8bdd83506e150040ff8e8a3b14bcb051eae88ae74d53474a3",
+   "git_sha1": "d6c8e28744212c21759b66e9c93bb6b893e75247"
+  },
+  {
+   "path": "lab/animation-tests/clip3-walk/assets/part-03.png",
+   "size": 93497,
+   "sha256": "7ae58aa9e859745fbeed0f11795a4c350e1e30ee7a4d3fb9216ac24ddcfc8b84",
+   "git_sha1": "37dc355d8812393eb0feeec29a4dbe0eeba697f1"
+  },
+  {
+   "path": "lab/animation-tests/clip3-walk/assets/part-04.png",
+   "size": 88881,
+   "sha256": "e3dd1e7a0a6712933f9da72f663394fcd8b5f923f9b8727513bc5a75e21e2c9e",
+   "git_sha1": "a445c40d2f2fd7bc6a3a8de823a12f628146a873"
+  },
+  {
+   "path": "lab/animation-tests/clip3-walk/assets/part-05.png",
+   "size": 85711,
+   "sha256": "28a4535762a85553a436e70ec0da5f0b798f14f1d4e310f6f6cec8af6e8fef6f",
+   "git_sha1": "42e3a160e012e703b0d19c55898a57a1c9b9b984"
+  },
+  {
+   "path": "lab/animation-tests/clip3-walk/assets/part-06.png",
+   "size": 75991,
+   "sha256": "a7d696a49903efd7d5e790e2aa241a8c6f39f95893d2bba750f93a7bab74b7af",
+   "git_sha1": "58294069152a254f2dc4f85a82cb00cc42f71193"
+  },
+  {
+   "path": "lab/animation-tests/clip3-walk/assets/part-07.png",
+   "size": 135352,
+   "sha256": "880da695a6c6e63be2d38ae8e5f125a05a003a3f92141ab386994763dd1eccf6",
+   "git_sha1": "17ed894bbe2b0be0bd581e1eba98167e79b36e04"
+  },
+  {
+   "path": "lab/animation-tests/clip3-walk/assets/part-08.png",
+   "size": 117010,
+   "sha256": "3c770f3aeb5ca45e0de1af6e03d7d0e36d8cfc8618fa9066865ae1dd0bfbfdaa",
+   "git_sha1": "58162dd87d75bc3483e2a1327360ebacee31a559"
+  },
+  {
+   "path": "lab/animation-tests/clip3-walk/assets/room-wide.png",
+   "size": 5544999,
+   "sha256": "88c781ae6849acaa26a35fd7b99ef3bd56294b738112e59f07fb36811d91322c",
+   "git_sha1": "80a77c523019f34abd15fa53408a5b8c420019b5"
+  },
+  {
+   "path": "lab/animation-tests/clip3-walk/index.html",
+   "size": 10055,
+   "sha256": "7f099d16947de840e8ca02f312175acf7ffa375e2d45c2b3876476b9f1c351c9",
+   "git_sha1": "84417ef3573ca4790f727dea95b16468f83854b9"
+  },
+  {
+   "path": "lab/animation-tests/clip3-walk/snaps/contact-sheet.jpg",
+   "size": 800185,
+   "sha256": "c1782e9ab3e4f04df0a3883047dd6a41482f4d89cbb14909242eb0682948f93a",
+   "git_sha1": "2f7182653a97e7eafdc32b8269def2be09bca069"
+  },
+  {
+   "path": "lab/animation-tests/clip3-walk/snaps/frame-00-at-0.1s.png",
+   "size": 2010154,
+   "sha256": "8a3c7d092e82fc5356a0fcf9fc3f4d4e0ed5c7c989e49fc03aa04565d5f2ae86",
+   "git_sha1": "3d8f83883af6310b71ec4372052c989fc5273195"
+  },
+  {
+   "path": "lab/animation-tests/clip3-walk/snaps/frame-01-at-0.4s.png",
+   "size": 1969833,
+   "sha256": "b3b82302a4725a6dbee472c3a4d9bee80b1cbe8f74abeb35ff92ed4194bda5ef",
+   "git_sha1": "86bfc2d9e9f751ce2efb77876ccb9211b149a0e8"
+  },
+  {
+   "path": "lab/animation-tests/clip3-walk/snaps/frame-02-at-0.7s.png",
+   "size": 1970594,
+   "sha256": "3777991575dadae10edd90be180dc04088d1a30544775e007f1d7c56e5531c09",
+   "git_sha1": "718d1f5fdf78e39e6f18ad89beb909d96f6bd5c6"
+  },
+  {
+   "path": "lab/animation-tests/clip3-walk/snaps/frame-03-at-1s.png",
+   "size": 1817450,
+   "sha256": "ffbbf02c680bc2da85543be4ef21b607a971a106c2823bf11752caa71b5f27db",
+   "git_sha1": "bf554707b000cc63903129bd018133853afa2d90"
+  },
+  {
+   "path": "lab/animation-tests/clip3-walk/snaps/frame-04-at-2.5s.png",
+   "size": 1763399,
+   "sha256": "bfab73b3348524e6784ab61503507409d63d3c579000ba03100642449baf145f",
+   "git_sha1": "bb5c1795966c02dfe2cd778543e46b02787c8d94"
+  },
+  {
+   "path": "lab/animation-tests/clip3-walk/snaps/frame-05-at-5s.png",
+   "size": 1686096,
+   "sha256": "e28a252494d895ad7f4d475a5a570e33416626ec1823a1ac6e0460998ca0dfec",
+   "git_sha1": "100cbcfce916a616e5dfe074cd174c79abe33554"
+  },
+  {
+   "path": "lab/animation-tests/clip3-walk/snaps2/contact-sheet.jpg",
+   "size": 288209,
+   "sha256": "90d6e3e6e624116872a2a5358e381bf06ef8dc4c65cae46baf93c6892cf60dca",
+   "git_sha1": "14460ff1662f2fa106c636c8a6804eb2db1bec0c"
+  },
+  {
+   "path": "lab/animation-tests/clip3-walk/snaps2/frame-00-at-0.5s.png",
+   "size": 2014122,
+   "sha256": "18263efa1c85853bf5ccbcff267d78ac481f7c70cf9d44ee408881dbe2fe26b3",
+   "git_sha1": "a04dfca6cdf23724df8023f50671e4dae014f2f0"
+  },
+  {
+   "path": "lab/animation-tests/clip3-walk/snaps2/frame-01-at-5.9s.png",
+   "size": 1821762,
+   "sha256": "942bb3cdfabaebd969266ff8b026ffc1f37e341562ee87f447a7839cebcfa510",
+   "git_sha1": "97e3ba7d8c3d2e749feea79de7aa3bae15e2ac2a"
+  },
+  {
+   "path": "lab/animation-tests/clips/1-scene-lipsync-eleven-hybrid.mp4",
+   "size": 8355105,
+   "sha256": "3c0b8e168bb230434d875adaa20db202cfa703c8b189cd1b850cbf740c7b52f1",
+   "git_sha1": "a76c97fd016a54abb78e8fcec229e245deabdb5c"
+  },
+  {
+   "path": "lab/animation-tests/clips/1-scene-lipsync-rhubarb-hybrid.mp4",
+   "size": 8369190,
+   "sha256": "19fd8c21e975b5bc3ef4885eefce58258568c8b10cc67fa10e9790d6d2b89e6f",
+   "git_sha1": "def011916dd6ef3f13f911d68affb82c94e59beb"
+  },
+  {
+   "path": "lab/animation-tests/clips/2-parts-puppet-talk.mp4",
+   "size": 5090823,
+   "sha256": "f12d2180c74b020a9b0f57d69a058f44f4592f50edcd2db6d836a1c8bd7114e2",
+   "git_sha1": "b6ab5d256d2f0b45923901dd7efcfc100bc82646"
+  },
+  {
+   "path": "lab/animation-tests/clips/3-walk-and-talk.mp4",
+   "size": 9942283,
+   "sha256": "ee4349c2fec99fb4d8b38653cba54fa0d1c04e481eae1112c16e49882898860a",
+   "git_sha1": "2a955973f7ae6fca970042ae6796ef64d5b0f7f2"
+  },
+  {
+   "path": "lab/animation-tests/clips/old/1-scene-lipsync-eleven.mp4",
+   "size": 8335763,
+   "sha256": "131fbbd3faaa30683eecb95eebbeb5804083fd4c4b3f44451efaa1ae8915fab5",
+   "git_sha1": "48a6368a81b73bf6369d425bc006d33586b64bdc"
+  },
+  {
+   "path": "lab/animation-tests/clips/old/1-scene-lipsync-rhubarb.mp4",
+   "size": 8389088,
+   "sha256": "e00fc8a945602c0966436a74cbb4093a102c77f695dac0343c53b0717b69e050",
+   "git_sha1": "1f4d4fdd641438d421117b3e6e30828fed9dda58"
+  },
+  {
+   "path": "lab/animation-tests/voice/line.mp3",
+   "size": 88233,
+   "sha256": "15ae5daf15aae45d32b9fe1905dd0039f25fcd732b00846301a16526b893ce01",
+   "git_sha1": "809c7caf90d774be42dba43b1c2bfe07104cdf72"
+  },
+  {
+   "path": "lab/animation-tests/voice/line.wav",
+   "size": 174158,
+   "sha256": "f79db3c842186786fcd9f22b7f60838296ae6f73dc09eff8fc23ccd9405d0eee",
+   "git_sha1": "61c1b23df5a07fc7012327e617adeeedc8d9c741"
+  }
+ ]
+}

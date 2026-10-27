@@ -55,7 +55,9 @@ brand) is not this brand.
 - Git is the archive: delete superseded files (old takes, drafts, rejected art) instead of
   keeping copies around. Git keeps code and text only (script, run notes, scenes, docs); heavy media (art, mouths, voice takes,
   sounds, music, renders) goes to the private HF dataset `sourabhbgp1994/sourabh-anime-media` (Sourabh, 2026-10-27).
-- Once a reel is live, take its media off the Mac: `.venv-voice/bin/python scripts/media.py push projects/<reel>`
+- Once a reel is live, first delete its drafts (old versions, rejected art, edit attempts, extra takes, frame dumps): trace
+  what the final used (join script, compositions, mix scripts) and show Sourabh the delete list. Then take the keep set
+  off the Mac: `.venv-voice/bin/python scripts/media.py push projects/<reel>`
   (uploads every untracked file, hash-checks it on HF, writes `MEDIA.json`: commit it), then `media.py free projects/<reel>`.
   `media.py pull projects/<reel>` brings it back. Only the active reel's media stays local.
 
