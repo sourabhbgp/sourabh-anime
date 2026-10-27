@@ -1,0 +1,94 @@
+<title>Lead Phase 2 Face</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<style>
+/* Layout: a single working column; status bar on top, steps below, each image a card with its review notes. */
+:root {
+  --bg: #f3efe6;
+  --panel: #fffdf8;
+  --fg: #1d2233;
+  --muted: #5d6273;
+  --navy: #1f2d5c;
+  --gold: #c98a0a;
+  --line: #ddd5c4;
+  --ok: #2f7a3d;
+  --bad: #b23a2a;
+  --display: "Bricolage Grotesque", "Avenir Next", system-ui, sans-serif;
+  --body: "Atkinson Hyperlegible", "Helvetica Neue", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #12151f; --panel: #1b2030; --fg: #ece7dc; --muted: #a2a7b6; --navy: #9fb2ef;
+    --gold: #f0b432; --line: #2d3346; --ok: #6cc47c; --bad: #ef7a66; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #12151f; --panel: #1b2030; --fg: #ece7dc; --muted: #a2a7b6; --navy: #9fb2ef;
+  --gold: #f0b432; --line: #2d3346; --ok: #6cc47c; --bad: #ef7a66; color-scheme: dark;
+}
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 16px; line-height: 1.5; }
+.wrap { max-width: 1100px; margin: 0 auto; padding-block: 24px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 28px; }
+header { display: grid; gap: 6px; }
+h1 { font-family: var(--display); font-weight: 800; font-size: clamp(28px, 5vw, 44px); margin: 0; letter-spacing: -0.01em; text-wrap: balance; }
+h1 .eye { color: var(--gold); }
+.sub { color: var(--muted); margin: 0; }
+.status { border: 2px solid var(--gold); background: var(--panel); border-radius: 10px; padding: 12px 16px;
+  display: grid; gap: 2px; }
+.status b { font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); }
+.status time { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+section { display: grid; gap: 14px; }
+h2 { font-family: var(--display); font-weight: 600; font-size: 24px; margin: 0; color: var(--navy); }
+.note { color: var(--muted); margin: 0; }
+.grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; overflow: hidden;
+  display: grid; align-content: start; min-width: 0; }
+.card.big { grid-column: 1 / -1; grid-template-columns: minmax(0, 520px) minmax(0, 1fr); }
+.card img { width: 100%; height: auto; display: block; background: var(--line); }
+.card .txt { padding: 12px 14px 16px; display: grid; gap: 8px; align-content: start; min-width: 0; }
+.card.big .txt { padding: 18px 22px; }
+.lab { font-weight: 700; }
+.pill { justify-self: start; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 700;
+  padding: 2px 8px; border-radius: 999px; border: 1px solid currentColor; }
+.pill.pending { color: var(--gold); } .pill.ok { color: var(--ok); } .pill.reject { color: var(--bad); } .pill.ref { color: var(--muted); }
+ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+.tbl { overflow-x: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+td:first-child { font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
+@media (max-width: 720px) { .card.big { grid-template-columns: 1fr; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>Lead Phase 2: <span class="eye">the face</span></h1>
+    <p class="sub">New master, 36-image face set, klein-v3. Newest step on top. Branch character/lead-phase2.</p>
+  </header>
+  <div class="status" id="status"></div>
+  <div id="steps"></div>
+</div>
+
+<script src="data.js"></script>
+<script>
+(function () {
+  var d = window.P2 || { status: "No data", steps: [] };
+  var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  var words = { pending: "Waiting", ok: "Approved", reject: "Rejected", ref: "Reference" };
+  document.getElementById("status").innerHTML = "<b>Status</b><span>" + esc(d.status) + "</span><time>Updated " + esc(d.updated || "") + "</time>";
+  document.getElementById("steps").innerHTML = d.steps.map(function (s) {
+    var table = s.table ? '<div class="tbl"><table><thead><tr>' + s.table[0].map(function (c) { return '<th>' + esc(c) + '</th>'; }).join('') +
+      '</tr></thead><tbody>' + s.table.slice(1).map(function (r) { return '<tr>' + r.map(function (c) { return '<td>' + esc(c) + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>' : '';
+    return '<section id="' + esc(s.id) + '"><h2>' + esc(s.title) + '</h2>' + (s.note ? '<p class="note">' + esc(s.note) + '</p>' : '') + table +
+      '<div class="grid">' + (s.items || []).map(function (it) {
+        return '<article class="card' + (it.big ? ' big' : '') + '"><img loading="lazy" src="' + esc(it.img) + '" alt="' + esc(it.label) + '">' +
+          '<div class="txt"><span class="lab">' + esc(it.label) + '</span>' +
+          (it.verdict ? '<span class="pill ' + esc(it.verdict) + '">' + esc(words[it.verdict] || it.verdict) + '</span>' : '') +
+          (it.notes && it.notes.length ? '<ul>' + it.notes.map(function (n) { return '<li>' + esc(n) + '</li>'; }).join('') + '</ul>' : '') +
+          '</div></article>';
+      }).join('') + '</div></section>';
+  }).join('');
+})();
+</script>

@@ -155,3 +155,14 @@ lab/lead-voice/*.log
 lab/open-image/train/lead/klein-*-out/
 lab/open-image/train/lead/klein-v2-test/out/
 lab/open-image/train/lead/klein-v2-test/*.png
+
+# lead phase 2: heavy media stays local
+lab/lead-phase2/raw/
+lab/lead-phase2/crops/
+lab/lead-phase2/hd/
+lab/lead-phase2/dataset/*.png
+lab/lead-phase2/live/img/
+lab/lead-phase2/klein-v3-out/
+lab/lead-phase2/klein-v3-test/out/
+lab/lead-phase2/*.log
+lab/lead-phase2/klein-v3-test/*.log
