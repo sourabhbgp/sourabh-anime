@@ -68,3 +68,5 @@
 - v10.1 (2026-10-27): v10 is better; no rewind, no "3 din pehle" card: the hook ends on black with her laugh (11.3 s).
 - LOCKED (2026-10-27): v10.2 is the final hook (Sourabh: "ok lock it").
 - Story direction (2026-10-27): she haunts Sourabh only, for now. Reference he loved: YouTube Short SARLvesniLc (door peek); study in docs/research/horror-reference-door-peek.md.
+- Script v2 notes (2026-10-28): too long; no toffee; the hook dream ends on her phone call waking him, relief, a missed
+  call he ignores, his normal day; Mummy's shadow as a false scare; the door peeks cut down.

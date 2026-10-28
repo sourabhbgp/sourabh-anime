@@ -282,3 +282,13 @@ repetition; S7 writers/critics method causes approval; Codex second brain; first
   hai", "Har ghar mein ek bada kurta" rejected; "Apne bechare ke saath share karo" liked; his edit "Ghar ke bechare";
   he wanted the spoken "comment karo" kept. Final: "Ghar ke bechare ke saath share karo. Aapka kab fit hua? Comment
   karo, aur follow karo."
+
+## Reel seven (Nani ghost), 2026-10-28
+- Script v2 (108 s): "this will go lengthy, we have to cut down". The toffee plant and payoff: "I don't want this Toffee
+  thing. This is not right." Removed.
+- Two scares back to back (the horror hook, then the door peeks) "will not scare people": the dream must END on
+  something ordinary (her call ringing wakes him), he relaxes ("just a dream"), sees "Nani, missed call", doubts
+  (someone got her number), ignores it and starts his day. Fear returns only at night. Lesson: after a scare hook,
+  give the viewer a false calm before the next scare.
+- Mummy's shadow under the door: let viewers think it is the ghost, then show it is Mummy (a false scare that resets
+  the tension).
