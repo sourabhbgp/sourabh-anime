@@ -371,3 +371,115 @@ The K3 set is archived as `K1-v3..K8-v3.png`, `K1-hd-v3..K8-hd-v3.png` (`gridK3.
   about 1.19x of P1 and lines up with P1 at one render constant; no new image is needed for scale.
 - For the builder: show the K panels at 0.84 of P's panel scale (with that shift) and K8 sits on P1. The old KS/PZ values and the
   "K8 = 1.12 x P + (-30, -130)" fit in `hook-test/render_hook.py` were made for K3 and must be re-registered.
+
+## Hook v11: suspense only, then the phone ring (2026-10-28)
+
+Sourabh's new hook (SCENES.md S1): no Nani at all. His bedroom door swings open by itself, wind and the curtain,
+lightning shows the empty room and him asleep, a long shadow on the corridor wall, a creep from the doorway to his
+sleeping face and the dark phone on his pillow, silence, the phone lights up and rings, hard cut mid-ring to morning.
+Style: same as the hook test (E1, H4): dark semi-realistic anime, cold blue night, lightning lit versions.
+
+### His room (state for every prompt, used by the whole reel)
+- A 19-year-old's room in a middle-class city flat: SINGLE bed against the left wall (plain dark-grey sheet, one
+  pillow, a navy blanket), a study desk on the right wall with a black PC monitor and keyboard, a chair; a window
+  with an iron grille above the desk (outside: a dark colony park, trees); a bookshelf; one or two posters; a wooden
+  door to the corridor at the back wall, opening INTO the room, hinges on its left. Light curtains on the window.
+- BETA asleep: same Beta as `brand/characters/beta19-kurta-costume-sheet.png` (19, clean-shaven, messy curly hair),
+  in a plain grey t-shirt, the blanket to his chest. His phone (about a hand long, black) face-up on the pillow.
+
+### Image plan
+| # | Item | Full panel or small part | Depends on | Uploads (why mistake-free) | Packed into |
+|---|---|---|---|---|---|
+| R1 | His room, character-free, night dark blue, wide from the doorway: bed left, desk + monitor + window right | full panel | none | `media/art/hook/H4-hd.png` (character-free empty room, style only) | grid R |
+| R2 | His room, character-free, night, reverse: from beside the bed looking at the door, door shut, a thin line of corridor light under it | full panel | none | same | grid R |
+| R3 | R1 in morning daylight, curtains half open | full panel | none | same | grid R |
+| R4 | The flat's corridor, night, from his doorway: long, narrow, main door at the far end with the chain on | full panel | none | same | grid R |
+| N1 | R2 camera: the door ajar a hand's width, black gap | full panel | R2 | R2 | grid N |
+| N2 | R2 camera: the door half open, corridor black | full panel | R2 | R2 | grid N |
+| N3 | R2 camera: the door wide open, lightning-lit: on the corridor wall a long shadow of someone standing just out of sight (no person visible) | full panel | R2 | R2 | grid N |
+| N4 | R1 camera, lightning-lit: Beta asleep in bed, the curtain lifting in the wind | full panel | R1 | R1 + beta19 sheet (face, hair) | grid N |
+| S1 | Close (half frame): Beta's sleeping face on the pillow, the phone dark beside it, night blue | full panel | R1 | R1 + beta19 sheet | grid S |
+| S2 | Same as S1, the phone screen lit, its white glow on his face, he still asleep | full panel | R1 | same | grid S |
+| S3 | R3 camera, morning: Beta jerked up sitting in bed, breathing hard, eyes wide | full panel | R3 | R3 + beta19 sheet | grid S |
+| S4 | R1 camera, night: Beta in bed, awake, phone lighting his face (for S5/S6 later) | full panel | R1 | R1 + beta19 sheet | grid S |
+
+Order: grid R first (one tab); then grids N and S at the same time (two tabs).
+
+### Results (2026-10-28, art agent; account qyg7uh8ij Plus; 4 images kept, plus 1 stopped send, see caveat)
+Files: `media/art/hook11/` (grids, panels, `-hd` 1440 wide Lanczos, `contact.png`). Uploads: R from `hook/H4-hd.png`
+(style only); N and S from R1/R2/R3 hd crops + `hook11/ref/beta19-top.png` (Beta-only top half of the sheet, Mummy cut out).
+Chats: grid R https://chatgpt.com/c/6ae20fb7-4a54-83ee-b3cd-fab44d60d06d ; grid N
+https://chatgpt.com/c/6ae21158-2e18-83ee-8f18-b79ad58b0bbe ; grid S https://chatgpt.com/c/6ae210a4-0460-83ee-8427-7541c94c99f6 ;
+N fix grid https://chatgpt.com/c/6ae211f2-9520-83e8-8128-3ad8dfbfb964
+- **Door hinge, as drawn (now the rule):** hinges on the door's RIGHT edge seen from inside (the bed side), handle on the
+  left; from the doorway (R1) the open leaf sits at the picture-left edge. Consistent in R1, R2, R3, N1-N4, S3, S4 (the
+  room-state line above said "left"; the drawings win).
+- R1 pass: night, from doorway; single bed left (pillow far end), desk + monitor (dark) + grille window right, shelf + 2 abstract posters far wall.
+- R2 pass: reverse from bed head; door shut, faint line under it; desk/window left, bed corner right.
+- R3 pass: R1 in morning, curtains half open, t-shirt on chair, bed rumpled.
+- R4 pass: corridor, main door far end with chain on; no people.
+- N1 pass (from fix grid): door ajar, clear black gap on the handle side. First-grid N1 failed (gap a sliver, read as shut); deleted.
+- N1b pass (extra state): gap two hands wide; optional in-between for the swing.
+- N2 pass: half open, corridor black.
+- N3 pass (from fix grid): wide open, cold blue-white flash, long stretched shadow with long loose hair, hunched (old woman), no figure.
+  First-grid N3 failed (short spiky-haired shadow read as a man / as Beta, not stretched); deleted.
+- N3b pass (alt): same shadow with a plain round head, if the hair hints too much.
+- N4 pass: R1 camera, flash (bolt in the window), curtain billowing in, Beta asleep small in frame, grey tee, phone dark on pillow; 2 arms, 2 hands.
+- S1 pass: close of sleeping face (the planned hook close), pillow + headboard in frame, phone face-up dark beside head, about a hand long; right hand on blanket.
+- S2 pass: same, phone lit plain white, glow on pillow and cheek, still asleep. Caveat: redrawn, not pixel-identical to S1 (fine on the hard cut; glow on face is soft, can be lifted in grade).
+- S3 pass: R3 morning, jerked upright at pillow end, eyes wide, mouth open, palms on mattress, phone lit on pillow; small in frame.
+- S4 pass: R1 night, half-sitting, phone in RIGHT hand at chest, back of phone to camera, glow on face; left hand on blanket.
+- Caveat: another session's unsent ChatGPT draft (a 4x2 head-turn grid prompt) leaked into a fresh composer and went out
+  prefixed to the first grid N send (chat https://chatgpt.com/c/6ae2109f-893c-83ee-932f-ab63b8902fa4, stopped at 88%, not
+  used). Prompts since are cleared and inserted by script and checked before Send.
+
+### Results, fix grid M (2026-10-28, QA `reviews/qa-hook-test-v11.0.md`; 2 images)
+Chats: grid M https://chatgpt.com/c/6ae2195d-6f30-83e8-a733-6af22a66194c (uploads R3, R1, beta19-top);
+M fix https://chatgpt.com/c/6ae219de-9574-83ee-b357-911d5923b7b3 (uploads M3 as the camera/light master, beta19-top).
+- M3 pass (grid M): bright warm sunny room, R3 layout; sitting, shoulders down, right hand on forehead, small embarrassed smile; phone dark on pillow.
+- N4c pass (grid M): N4/R1 camera, night, asleep, hands clasped on blanket, phone dark on pillow, curtains hanging still. No flash (N4 has one); grade to match if cut together.
+- M1 pass (from fix): mid-jerk, half raised on his left elbow, right hand on blanket, eyes wide, small open-mouth inhale; phone dark. First-grid M1 failed (already near upright, wide cartoon yell); deleted. M1b = alt, head higher.
+- M2 pass (from fix): fully upright, both palms on mattress, breathing hard, looking right toward the window; phone dark. First-grid M2 failed (camera moved closer, bed and room shifted vs R3/M1/M3); deleted. M2b = alt, looking toward the door.
+- M1, M2, M3 share one camera (verified on contact.png).
+
+### Results, hook v11.2 grids D, P, M2 (2026-10-28; 4 images: D, P, M2 + one batched fix)
+Chats: grid D https://chatgpt.com/c/6ae21ce5-dbd4-83ee-981b-9f3b81538f80 (upload N1-hd); grid P
+https://chatgpt.com/c/6ae21ced-04b8-83e8-b479-963a5c8804ab (S1-hd, N1-hd, beta19-top; P3 already Sourabh's new
+version); grid M2 https://chatgpt.com/c/6ae21d19-a214-83ec-97a2-f8beabc8718c (R3-hd, beta19-top); fix grid
+https://chatgpt.com/c/6ae21da6-7704-83e8-afe0-7fb10f8df6a3 (D1, P2, MB: all mistake-free) -> D2, D2b, P3, MA.
+- D0 pass: door shut, hair-line at latch side, room very dark, decor near black.
+- D1 pass: hand's-width black slit, nothing in it; registered with D0/D3.
+- D2 pass (fix): same gap, cold light bar through the slit; flat black shadow of sari hem + two feet inside the bar, nothing lit or standing in the room. First-grid D2 failed (real lit feet and sari hem standing in the room = a visible person); deleted. Caveats: the fix frame sits about 4% left of D1 (re-register in comp); the shadow reads hem-near-door, feet-toward-bed (reads well, not strict physics). D2b = alt, longer thinner shadow.
+- D3 pass: same gap, weaker flash, empty light bar.
+- P1 pass: pillow level, face left foreground half in shadow, phone dark right, door slit far behind (about a hand wide).
+- P2 pass: phone lit cold blue-white, light on cheek/ear/pillow, asleep.
+- P3 pass (fix): asleep, brow tight, right hand out on the lit phone about to swipe, faint sweat sheen. First-grid P3 failed (anime tear-shaped sweat drop by the eye: reads as a tear / cartoon); deleted.
+- W1 pass: N1-side camera, very dark, door at hand's-width slit, curtain billowing in.
+- MA pass (fix + local clean): medium, half frame, snapping awake, sweat on forehead/neck, damp hair, sharp breath, right hand gripping blanket. First-grid MA failed (face-filling close-up). Three small sweat drops on the cheek beside the eye removed locally (read as tears); change confined to x170-191, y316-383.
+- MB pass: sitting up slumped, wiping forehead with back of right wrist, left hand on mattress, damp collar, blank stare.
+- MC pass: on the bed edge, bare feet down, elbows on knees, hands pushing hair back. New: dark pyjama trousers (also in MD).
+- MD pass: half-frame close, phone in right hand, back to camera, left hand on knee, tired and uneasy. Caveat: the phone back has a triple-lens bump (iPhone-like); blur/darken the lenses if brand look matters.
+- M2 grid replaces M1/M1b/M2/M2b/M3 (files kept until the coordinator confirms).
+
+### Results, grid ML (2026-10-28; 2 images: ML + PV fix)
+Chats: grid ML https://chatgpt.com/c/6ae22099-a38c-83ee-a500-70b81ffe3cc5 (uploads MA-hd, beta19-top); PV fix
+https://chatgpt.com/c/6ae22135-9910-83ee-a8a1-0a8c8bc6beac (upload MA-hd).
+- ML1 pass (+ local clean): MA's camera and light, lying on his back, phone held above in his LEFT hand (picture-right; asked right, harmless), plain back with one small lens, his right hand on the blanket; sweaty, frightened, reading. Cheek drops beside the eye removed locally (read as tears), box x170-198 y332-404.
+- ML2 pass (+ local clean): head and shoulders on the pillow, phone back at top right in hand, brow tight, unease. Cheek drops removed locally, boxes x150-190 y370-468.
+- PV pass (fix): POV lying flat, ceiling and round light behind, right arm from bottom-right, thumb on the right edge, fingertips on the left, screen plain light grey. First-grid PV/PV2 failed (showed the far wall, posters and shelf face-on = a sitting view, not lying); deleted.
+- PV2 pass (fix): same, screen dark. PVw / PV2w = alts, phone smaller and further.
+
+### Results, grids SH and Y (2026-10-28; 2 images, no fixes)
+Chats: grid SH https://chatgpt.com/c/6ae2245d-2924-83e8-b2b4-62ab5ea44220 (uploads D1-hd, N3-hd); grid Y
+https://chatgpt.com/c/6ae22463-5bd0-83ee-851c-6e0bb360b57e (uploads R3-hd, `ref/beta19-faces.png` = the two front
+heads cropped from the beta19 sheet).
+- SH1 pass: flash through the slit, tall hunched long-haired shadow from the gap up the wall right of the door, reaching toward the bed; nobody visible.
+- SH2 pass: closer, bigger, head and hair over the bed corner, long arm with long fingers reaching along the wall.
+- SH3 pass: weak flash, floor and wall empty.
+- SH4 pass: dark, a few pale hair-like strands low at the edge of the gap, ambiguous.
+- SH caveat: the door leaf is drawn turned further toward camera than D0/D1 (narrower leaf, the slit still a hand wide); SH1-SH4 register with each other, not with D0/D1. Use SH as its own set or re-register in comp.
+- Y1 pass: younger boyish face (matches the sheet), lying, eyes snapped open, mildly startled, phone on the pillow.
+- Y2 pass: turns to the phone, reaches with his hand onto it, groggy squint.
+- Y3 pass: on his back, phone up in his RIGHT hand, plain back to camera, slight frown, left hand on blanket.
+- Y4 pass: same, frown a little tighter, uneasy, mild.
+- Y caveat: ChatGPT returned 3:4 panels; cropped to 9:16 (offsets Y1 20, Y2 15, Y3/Y4 65 px), phone and face kept. The style is softer and more cartoon than the night panels (closer to the sheet, as asked).

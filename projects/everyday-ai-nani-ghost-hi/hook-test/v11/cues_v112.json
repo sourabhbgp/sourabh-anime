@@ -1,0 +1,86 @@
+{
+ "fps": 30,
+ "cues": {
+  "door": 0.0,
+  "d1": 1.4,
+  "gust": 2.2,
+  "w1": 2.6,
+  "flash1": 3.6,
+  "d1b": 4.2,
+  "flash2": 5.0,
+  "d1c": 5.5,
+  "flash3": 6.5,
+  "silence": 7.3,
+  "bangles": 8.1,
+  "light_up": 8.7,
+  "cut": 10.6,
+  "ring_stop": 11.2,
+  "ml": 11.5,
+  "cooker": 11.7,
+  "pv": 12.3,
+  "pv_push": 12.9,
+  "end": 14.4
+ },
+ "shots": [
+  [
+   "door",
+   "D0",
+   "dark"
+  ],
+  [
+   "d1",
+   "D1",
+   "dark"
+  ],
+  [
+   "w1",
+   "W1",
+   "dark"
+  ],
+  [
+   "flash1",
+   "W1",
+   "flash1"
+  ],
+  [
+   "d1b",
+   "D1",
+   "dark"
+  ],
+  [
+   "flash2",
+   "D2",
+   "flash2"
+  ],
+  [
+   "d1c",
+   "D1",
+   "dark"
+  ],
+  [
+   "flash3",
+   "D3",
+   "flash3"
+  ],
+  [
+   "silence",
+   "D1",
+   "dark"
+  ],
+  [
+   "cut",
+   "MA",
+   "day"
+  ],
+  [
+   "ml",
+   "ML",
+   "day"
+  ],
+  [
+   "pv",
+   "PV",
+   "day"
+  ]
+ ]
+}

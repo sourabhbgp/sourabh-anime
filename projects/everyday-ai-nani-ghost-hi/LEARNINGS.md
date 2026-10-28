@@ -71,3 +71,8 @@
 - Script v2 notes (2026-10-28): too long; no toffee; the hook dream ends on her phone call waking him, relief, a missed
   call he ignores, his normal day; Mummy's shadow as a false scare; the door peeks cut down.
 - New hook (2026-10-28): no Nani in the hook; suspense only (door, wind, lightning, shadow, creep to his sleeping face, silence), then the phone ring out of silence is the scare; cut mid-ring to morning. Replaces v10.2.
+- Hook v11.0 to v11.2 notes (2026-10-28): v11.0 "no horror feeling"; door must open only a little; ring longer, not the
+  marimba; horror music wanted. The night is HIS DREAM: never show him asleep or the phone at night; the ring is heard
+  in the dream. The morning ring is an ordinary call (Mummy); the scare is the call log (Nani, 3:12 AM). He stays
+  lying in bed. v11.2: "where is the fear?" (the small feet shadow was too little: bring back a big shadow, into his
+  room); Beta looked too mature and too dramatic: younger, a light natural startled wake; the morning was too rushed.
