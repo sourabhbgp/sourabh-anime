@@ -22,7 +22,9 @@ Cut this session: S1-02f (perspective broken), S1-02j/S1-02jb (zoom-out reveal r
 - No lip flap (motion test; talking is proven and comes back in production).
 
 ## NEXT SESSION (same branch): find how to get fluid motion (close consecutive frames)
-Sourabh: think it through from scratch; image models alone cannot give near-identical frames.
+Sourabh: think it through from scratch; image models alone cannot give near-identical frames. It unlocks the next
+level: expressions, body language, walks. Try EVERY approach on THIS opening (same shots: walk, head turn, wave), so
+progress is measured on the same video.
 Leads already found (read first):
 - `docs/research/head-turn-methods.md` (ranked options: keys + timing, Blender 3D proxy + per-frame redraw, small
   rig for idle motion, full 3D toon) and `docs/research/walk-and-face-reveal.md`.
