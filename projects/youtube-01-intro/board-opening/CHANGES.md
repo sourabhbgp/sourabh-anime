@@ -71,3 +71,36 @@ in the frozen room with the locked outfit (shorts). Frames: three new ChatGPT re
 Sourabh compared 5 looks (final/art/pause-looks/): grey world with the hero in colour wins ("hero was focus more ...
 all focus comes to him"). Every frozen cut (S1-02 to S1-03 and on, while paused): the frozen world desaturated, the
 hero alone in full colour with a cool rim light. Rejected: yellow paused-video tint, cool blue, VHS glitch, particles.
+
+## 2026-10-28: the freeze happens by itself (after watching opening-v1)
+Sourabh: the spoon falls and, a few feet above the floor, everything pauses by itself; the "Pause." word does not sound
+good; cuts were not smooth; footsteps while he stood still; the walk-and-reveal must flow; "Haan main hi hoon" is said
+TO THE AUDIENCE, shy and guilty. New flow: part 1's own grip, slip and floor shot, frozen with the spoon at knee
+height beside her feet (S1-01g); his flip-flop steps into that same frozen frame (S1-02k); from behind him at hip height
+onto frozen Mummy (S1-02l); over his shoulder onto her face (S1-02f); face reveal (S1-02h); hallway walk with real
+strides (S1-02i); room (S1-02j); S1-03 eyes down, guilty, then S1-03b eyes up into the camera, shy smile. Dropped to the
+"Cut 2026-10-28" tab: the drawn spoon slip S1-01c to S1-01f, the tap S1-02, the spoon macro S1-02b, the foot S1-02c, the
+doorway S1-02d, the walk past S1-02e, the gold eye S1-02g. Hero voice: Chinku for now. New panels: chatgpt/grid-G.png.
+Update (same day): Sourabh: no face reveal in the kitchen (S1-02h cut); the gold-eye close-up S1-02g stays. The face is first seen in S1-03 when he turns to the audience. S1-02i: walks away, no glance back. S1-02j: his head hidden behind OLDBOY's head. New panels: chatgpt/grid-H.png.
+Update 2: Sourabh: no face in the hallway either (S1-02i walks away, S1-02ib follows behind). The face reveal is S1-02j: tight on his face in the doorway, a slow zoom out to the wide with the frozen old self (S1-02jb). S1-03 and S1-03b: he talks to the audience.
+Update 3: Sourabh: keep the foot (S1-02c), the doorway past the spoon (S1-02d) and the walk past Mummy (S1-02e): back in, after the freeze. S1-02k (a second foot shot) moved to the Cut tab. Film note: in S1-02d and S1-02e the frozen spoon must sit at knee height by her feet, as frozen in S1-01g.
+Update 4: Sourabh: S1-02l before S1-02e (he looks at her from behind first, then walks past her).
+Update 5: Sourabh: Mummy's pose and the spoon must match across the frozen cuts, and she looks extremely sad (it shows in the eye reflection too). Locked pose written into S1-02d, S1-02l, S1-02e, S1-02f, S1-02g; redrawn together in chatgpt/grid-I.png (3x2, panel 6 = her face reference).
+Update 6: Sourabh on S1-03b: shy fidgeting 'looks weak', the arms-crossed smirk 'looks cocky'; target 'normal and little shy'. Redrawn (chatgpt/grid-K.png) with straight hair locked: S1-03 hand at the back of the head glancing down, S1-03b same pose eyes to camera; options beside S1-03b: hands in pockets, small wave.
+Update 7: Sourabh picked the small wave for S1-03b.
+
+## LOCKED 2026-10-28 (Sourabh): opening S1-00 to S1-03b
+S1-00, S1-01a, S1-01g, S1-02c, S1-02d, S1-02l, S1-02e, S1-02f, S1-02g, S1-02i, S1-02ib, S1-02j, S1-02jb, S1-03, S1-03b. Next: film frames (ChatGPT colour references, local klein-v3 frames, grey-world grade) and render v2.
+
+## Update 2026-10-28 after v3 (Sourabh)
+- Walk parked again ("walk is very complex"): S1-02i is a standing beat from behind, no footsteps, slow push in.
+- Face reveal redesigned: the close-up with zoom out (S1-02j, S1-02jb) rejected and moved to the Cut tab. Four options
+  drawn in ../board-reveal/ (look back, monitor reflection, tilt up, side by side; research in
+  docs/research/walk-and-face-reveal.md). Sourabh picked the look back: S1-02m (behind him in the room, the frozen old
+  self shouting beyond) and S1-02n (he turns his head back over his shoulder to us, shy, 5 to 6 drawn in-betweens, hold).
+- Fluidity: wherever the hero moves, drawn in-betweens on twos (region-limited local redraws), not pose swaps.
+
+## End of session 2026-10-28
+- After v5 (Sourabh): he must not read as stopping each shot (mid-step poses in S1-02d and S1-02i, camera travels
+  with him, cut on motion, steady footsteps); the turn rotates the whole upper body (3 keys, ChatGPT panels).
+- Opening v7 accepted as an okay version (about 50 percent). Fluid motion is the next session's research, same branch.

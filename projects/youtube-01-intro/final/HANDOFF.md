@@ -1,4 +1,39 @@
-# Final video: handoff (2026-10-27, end of session)
+# Final video: handoff
+
+## End of session 2026-10-28: opening v7 = "okay version, about 50%" (Sourabh), paused here
+
+Watch: `render/opening-v7-music.mp4` (B, music, 36.3 s, the version to keep) and `render/opening-v7.mp4` (A).
+Build from final/: `.venv-parler/bin/python tools/build_opening3.py opening-v7 && .venv-parler/bin/python
+tools/build_opening3_mix.py opening-v7 && .venv-parler/bin/python tools/build_opening3_mix.py opening-v7 --music`
+(`--plan` prints the timeline, `--join-test CUT` / `--frames-test CUT:k0:k1` make strips without encoding).
+Final frames: `art/graded3/` (+ `S1-02n-turn/` K1, K2, K3 with PLAY.txt). Drafts: `art/wip/`. QA: `reviews/`
+(v1 to v6b; v7 QA was stopped). Board: `../board-opening/` (locked + update 2026-10-28) and `../board-reveal/`.
+
+Cut order (v7): hook S1-00/S1-01a, freeze S1-01g, S1-02c foot, S1-02d doorway (mid-step), S1-02l behind him at
+Mummy (stop), S1-02e walk past, S1-02g gold eye (stop), S1-02i hallway (mid-stride), S1-02ib, S1-02m/S1-02n look-back
+reveal (whole-body turn, 3 keys), S1-03 "Haan... yeh main hi hoon.", S1-03b wave "Chehra naya hai, banda wahi."
+Cut this session: S1-02f (perspective broken), S1-02j/S1-02jb (zoom-out reveal rejected).
+
+### Known issues (Sourabh: "walking sound but he is standing still", "lots of issues")
+- Footsteps play over legs that hold one pose (S1-02c, d, i): the walk is carried by camera push, step-synced
+  camera dip, cut on motion and the step rhythm only. Footsteps are mandatory; never remove them.
+- Turn K2 to K3: head grows about 15 percent. K1 to K3 are ChatGPT panels (local redraws failed), so lines shimmer.
+- Floor shot S1-01g is a soft crop of part 1; Mummy's hob and the shorts stripe differ across shots.
+- No lip flap (motion test; talking is proven and comes back in production).
+
+## NEXT SESSION (same branch): find how to get fluid motion (close consecutive frames)
+Sourabh: think it through from scratch; image models alone cannot give near-identical frames.
+Leads already found (read first):
+- `docs/research/head-turn-methods.md` (ranked options: keys + timing, Blender 3D proxy + per-frame redraw, small
+  rig for idle motion, full 3D toon) and `docs/research/walk-and-face-reveal.md`.
+- Test 2026-10-28: a ChatGPT ONE-image 6-panel head-turn sheet came out consistent (same room, body, head size,
+  small steps, about 3 percent drift); all local klein sheets failed (`art/wip/turn-sheet/`).
+- Blender proxy phase 1 done: 8 even guide frames matched to the reveal camera (`tools/turn3d_proxy.py`,
+  `art/wip/turn-3d/`); phase 2 (klein drawing over each guide) never run.
+- Chained local region redraws do NOT work for motion (stock angles, size drift, ghosts): see LEARNINGS.md.
+Also pending: the speed review (where the time goes, how to make the pipeline faster).
+
+## Previous: 2026-10-27, end of session
 
 ## Decided today (Sourabh)
 - Pipeline: ChatGPT = storyboard + references + fallback only where the local model fails; the local model (FLUX.2

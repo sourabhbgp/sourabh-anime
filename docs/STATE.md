@@ -4,10 +4,14 @@
 
 An INTRO video of the lead Sourabh, funny and entertaining, for old and brand-new viewers (not a story, no
 references to the Instagram reels after the opening). Board made with the `rough-board` skill (ChatGPT frames only).
-- Opening board `projects/youtube-01-intro/board-opening/` about 70%: 28 cuts, 60 s (`CHANGES.md` rounds 1 to 5).
-- Next: scene 2 "Main hoon kaun?" family roast; then the recasting gag (why the face changed), what the channel makes,
-  promise and subscribe. Open: who appears in the roast and any off-limit jokes; the opening's ending (O16 to O20b)
-  was built for a comments section that is now dropped. Resume note: `projects/youtube-01-intro/HANDOFF.md` (top).
+- **2026-10-28: opening rendered, v7 = "okay version, about 50%" (Sourabh).** Watch
+  `projects/youtube-01-intro/final/render/opening-v7-music.mp4` (36 s: part 1 hook, self-freeze, grey frozen house,
+  look-back face reveal, two lines to camera). Known gaps: steps over static legs, a small head pop in the turn.
+- **Next session, same branch: fluid motion** (how to get close consecutive frames; image models alone can't). Start
+  from `projects/youtube-01-intro/final/HANDOFF.md` (top) and `docs/research/head-turn-methods.md`. Also pending:
+  the speed review (where the time goes).
+- Later: scene 2 "Main hoon kaun?" family roast; recasting gag, what the channel makes, promise, subscribe.
+  Board history: `board-opening/CHANGES.md`. Old resume note: `projects/youtube-01-intro/HANDOFF.md`.
 
 ## Housekeeping (2026-10-28, on `main`): worktrees merged, media off the Mac
 
