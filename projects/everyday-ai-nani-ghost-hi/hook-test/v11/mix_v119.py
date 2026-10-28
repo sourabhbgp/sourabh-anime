@@ -173,7 +173,7 @@ def main():
     # rain on glass, far: -42, lowpass 6 kHz; it draws back to almost nothing for the footsteps (alone), cut at S
     rain = filt(load(V11 / "rain_glass_a.wav")[int(10 * SR):int(10 * SR) + int(S * SR) + 4800], "lowpass", 6000)
     rain = cut_at(rain, 0.0, S)
-    rain = rain * env(len(rain), [(0, 0), (st0 - 0.5, 0), (st0, -14), (S, -16)])
+    rain = rain * env(len(rain), [(0, 0), (st0 - 0.7, 0), (st0 - 0.2, -24), (S, -26)])  # v11.9: the steps truly alone
     put("rain_glass_a (from 10 s, lowpass 6 kHz)", rain, 0.0, full(rain, -42), "far; -14 dB under the footsteps; cut at the last step")
     # the one gust: the strongest of wind_window_a (file 4.25 s) peaking at 2.75 on the curtain
     GUST, peak = 4.25, 2.75
@@ -245,7 +245,7 @@ def main():
     # ---------------- the music bed: -40 rising to -24 at the second flash, dips before the flashes, ducks under the
     # cracks; then it sinks out by the first step (the steps are alone)
     tb = np.arange(int(S * SR)) / SR
-    base_db = np.interp(tb, [0, f2, f2 + 0.5, st0 - 0.05, S], [-40, -24, -26, -60, -90])
+    base_db = np.interp(tb, [0, f2, f2 + 0.5, st0 - 0.3, S], [-40, -24, -26, -70, -90])  # v11.9: out 0.3 s before the steps
 
     def dips(n_layer_db):
         d = np.zeros_like(tb)
@@ -259,7 +259,7 @@ def main():
     bed = pan(bed, 0.0) * db(base_db - L0 + dips(base_db))[:, None]
     bed = cut_at(bed, 0.0, st0 + 0.2)
     put("music bed_a_tension_amb (from 9 s)", bed, 0.0, 0.0, "-40 rising to -24 at the second flash; out by the first step")
-    hi_db = np.interp(tb, [0, 4.0, f2, f2 + 0.5, st0 - 0.05, S], [-90, -34, -28, -30, -60, -90])
+    hi_db = np.interp(tb, [0, 4.0, f2, f2 + 0.5, st0 - 0.3, S], [-90, -34, -28, -30, -70, -90])
     hi = filt(load(V11 / "music/bed_c_dark_strings.wav")[: len(tb)], "highpass", 300)
     L1 = lvl(hi[int(4.0 * SR):int(5.0 * SR)])
     fade_in = np.interp(tb, [4.0, 4.4], [0, 1])[:, None]

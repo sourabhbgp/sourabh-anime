@@ -92,8 +92,8 @@
 # SOUND: ONE hit. Then room tone only.
 # HOLD 1.0
 # SEE: he turns. Nani sits on the very edge of his bed, small in the frame (about a third), lit only by the torch: still,
-#   seated, no lunge, no eye close-up (nothing like the dream). Her dusty knotted cloth bag from reel six on her lap,
-#   both hands on the knot.
+#   seated, no lunge, no eye close-up (nothing like the dream). Her dusty faded BLUE ZIP BAG from reel six (cobwebs on it, as
+#   under her charpai) on her lap, both hands on its handles.
 # HOLD 2.5
 
 # ===== S9. The guest (63.5 to 75.0) =====
@@ -109,7 +109,7 @@
 #   falls across the floor onto her. The torch-white is gone; she is in amber light.
 # SOUND: the soft catch of a wick. The fan ticks again.
 # HOLD 1.0
-# SEE: her fingers loosen the knot of the bag. Then, for the first time, she moves back on the bed and leans against the
+# SEE: her fingers draw the zip of the bag open a little. Then, for the first time, she moves back on the bed and leans against the
 #   wall: a guest who is home. He stands there, still shaking.
 # SOUND: one soft bangle clink.
 # HOLD 2.0
@@ -118,7 +118,7 @@
 
 # ===== S10. Diwali morning (75.0 to 84.5) =====
 # SEE: Diwali morning light. Beta sits on the floor against his bed, still in last night's clothes, eyes open: he has
-#   not slept. Above him, the bed is empty. Her cloth bag lies open, folded flat: unpacked. She stayed.
+#   not slept. Above him, the bed is empty. Her blue zip bag lies open and empty: unpacked. She stayed.
 # SOUND: birds, a far temple bell, the colony waking. No music.
 # HOLD 2.5
 # SOUND: a soft ordinary knock on his door.

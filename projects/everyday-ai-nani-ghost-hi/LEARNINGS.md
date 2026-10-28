@@ -78,3 +78,5 @@
   room); Beta looked too mature and too dramatic: younger, a light natural startled wake; the morning was too rushed.
 - v11.5 note (2026-10-28): the night shots looked like different drawings; keep ONE frame (the first) and change only the camera angle, the curtain, the lightning and the shadows on it. Also: no words in the hook (whisper removed).
 - Eye-in-gap edit rejected (2026-10-28): her face was far too big for the door ("she looks like a giant"). Scale check before keeping any image: a head is about 1/8 of a door's height, eye at about 3/4 of the door; check every image against the door, bed and room at full size.
+- Continuity (2026-10-29): Nani's bag in reel six is a dusty faded BLUE ZIP BAG with handles (under the charpai, cobwebs), not a knotted cloth bundle; script and art follow reel six.
+- S5 v1 (2026-10-29): "S5 does not create the suspense": a lit room, a calm awake boy, homely slippers, a warm steady light strip and a quick reveal of Mummy kill a false scare. Redo: dark room, him frozen, slow uneven steps, a long silence at the door, a slow handle, a face lit from below by a diya (ambiguous), then plainly Mummy.

@@ -21,6 +21,12 @@ Write this table first, in the art brief or ART-MAP, and count:
 - Fixes are always batched into such grids. One edit per image is a waste.
 - Every item with an empty "Depends on" is **submitted at the same time, each in its own tab** (2 to 3 tabs). Only truly
   dependent items wait (a mouth set waits for its base face; nothing else waits).
+- **Same shot, one thing changes = edits of ONE master frame, never grid panels.** When the camera stays and only a
+  small thing changes (a door opening, a curtain, a lightning flash, a shadow, eyes waking, someone in a door gap),
+  draw the master once, then ask ChatGPT to EDIT that frame changing only that thing, and paste back only the changed
+  region. Grid panels redraw the whole room each time and the room jumps on the cut (reel seven hook v11.5, Sourabh:
+  "keep the frame same"). Different shots (wide, close, another place) can still share a 2x2 grid. Plan which shots
+  are masters and which are edits in the image plan, so all scenes can be planned at once.
 
 ## Uploads: never a wrong image
 

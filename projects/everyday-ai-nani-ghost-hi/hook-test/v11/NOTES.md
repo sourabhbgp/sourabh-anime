@@ -314,3 +314,123 @@ the gap from 8.6 (zoom 1.16 -> 1.38 at 9.8, centred on the eye at D1 x 830, y 86
 (1.43). The soft roll on the flash as before; 0.5 s of quiet; the bell at 11.1. Everything after moved +0.3 s.
 Measured: -14.1 LUFS, -1.5 dBTP; bell +10.1 over thunder 2; quiet before the bell -59.9 dBFS phone band; eye roll
 -31.2. Frames: changes after 5.5 s only at the eye flash pulses, the bell punch-in and the cut; min luma 18.3.
+
+# v11.9 (2026-10-29): v11.8 + QA v11.7 fixes
+
+Output `out/hook-test-v11.9.mp4` (20.8 s) + `-contact.png`, `-earshot.png`; older kept. Scripts `*_v119.*`.
+1. Steps (QA #1): every step highpassed 120 Hz, lowpasses opened (6 to 7.5 kHz), steps 1 to 3 lifted 14/13/13 dB in
+   1.5 to 4 kHz; thunder 2's roll and the music out 0.3 s before the first step, the rain -24 under the walk. In 1 to
+   4 kHz each step is 12.4, 16.1, 16.2, 15.6, 20.3, 23.5 dB over the room floor (gate 6) and 4.7 to 15.9 over the
+   0.25 s before it.
+2. Lit gap (QA #2): in both shadow flashes D1's slit (x 768 to 834) is filled with the corridor's cold light; the
+   SHD shadow art unchanged.
+3. Eye (QA #3): EG1's face graded to the lit wall's level (median), only the milky eye kept bright (a small soft
+   mask at D1 (795, 693)); the mouth darkened 70% (no teeth read). The 0.77 s eye flash of v11.8 kept.
+4. Hair (QA #4): +18 over the gap's black, moved up 340 px to her head height under the dark mass.
+5. Dream ring (QA #5): 4th-order low-pass at 2.3 kHz + room in the dream, the first burst matched to the dry ring in
+   the phone band (the hit keeps its level; its sharp WE500 strike added after the filter: first strike 2.5 ms),
+   later dream rings 3 dB further away; the cut opens 1 to 4 kHz by +9.0 dB.
+6. Curtain 20% further down (0.64).
+Measured: -14.1 LUFS, -1.5 dBTP; bell +9.7 over thunder 2; quiet before the bell -58.8 dBFS phone band; cracks over the
+bed +12.4 / +11.8 (thunder 2 0.2 under the 12 gate: unchanged from v11.7/8). Frames: changes only at the designed
+cuts, flashes, the eye flash and the camera's pan; min luma 18.3.
+
+# S2 v1 (2026-10-29): out/s2-v1.mp4 = hook v11.9 picture + S2, the approved joined audio untouched
+
+Build: `render_s2.py` (S2 picture, 20.80 to 36.70, on mix_s2.py v2's clock) -> `out/s2-v1-picture.mp4`; concat with
+`out/hook-test-v11.9-picture.mp4`; mux `out/hook-plus-s2-audio-v2.wav` as is (AAC 256k): 36.70 s, 1101 frames,
+-13.9 LUFS, -1.5 dBTP. Mouth plan per frame: `out/s2-v1-mouths.txt`.
+Picture: 20.80 Y8 (his line, push 1.00 -> 1.04; a cut-in from Y4, the S2 camera is 1.25x closer) with mouths-Y8
+lip flap; 24.30 PV, the Nani row pressed at 24.45 (a press highlight and a touch ripple; there is no drawn thumb
+movement); 24.75 our own calling screen ("Calling...", "Nani", her round photo, red end button); 25.20 Y5 phone at his
+ear for the ring and the operator (no lip flap); 29.15 Y6 lowered onto his chest, the pause and Mummy off screen
+(push 1.00 -> 1.05); 33.75 Y7 with mouth closed (his eyes already turned to her voice), "Aa raha hoon!" with
+mouths-Y7 lip flap, to 36.70. Grade as the hook's morning.
+Lip flap: states from the same dry clips the mix uses (B1 = take-a two pieces at 0.95 tempo, B2 = take-c), per frame
+RMS vs the line's 95th percentile (closed < 0.12, small < 0.32, open < 0.62, wide); the gulp (first 0.5 s) closed;
+every state held at least 2 frames; long open holds stepped to the neighbouring open state every 6 frames. Strip
+checked frame by frame (Y8 626 to 724, Y7 1030 to 1084): closed on the gulp, on the dots pause (687 to 698) and after
+each line, open on every syllable; composites clean (mouth region only, eyes untouched).
+
+# S2 v2 (2026-10-29): out/s2-v2.mp4, QA s2 v1 fixes (audio unchanged)
+
+`render_s2v2.py` -> `out/s2-v2-picture.mp4`, joined to the hook picture, the approved audio muxed as is (36.7 s).
+- One phone shot for the call-back (24.15 to 26.35, push 1.40 -> 1.48 on the screen): Recents, the Nani row pressed at
+  24.55, "Calling... Nani" from 24.85 held through the ring; cut to Y5 at 26.35.
+- Y7 cut on "Beta" at 30.30 (Y6 is the stare and the cooker, 1.15 s); one push across Y6 and Y7 (1.00 -> 1.04, same
+  framing on the cut: only his head turns); Y7 mouth closed until his own line.
+- Beta's nervous line capped at the medium mouth (wide never used; long holds alternate medium/small).
+- Y8, Y6, Y7 extended 240 px right (their last columns stretched, blurred) and 120 px at the bottom (the blanket rows);
+  Y6/Y7 framed at (880, 1440): the hand and phone inside x 940 and at y 1500. Y8 framed 50 px further left (its phone
+  back still reaches x about 1000, QA's accepted minor). Y8 graded x0.95 (cooler) toward Y4's last frame.
+- Not done: the gulp jaw beat (#2), Y7's lower-lip shadow on states 1 and 2 (#11), the eye direction (#3, art).
+
+# S3 + S4 picture v1 (2026-10-29): out/s4-v1-picture.mp4 (hook + S2 v2 + S3 + S4, 43.4 s, no audio yet)
+
+`render_s34.py` -> `out/s34-v1-picture.mp4` (36.70 to 43.40). S3: S3a 36.70, S3b (the phone lit) 37.80 to 38.60,
+S3a to 39.70, one slow push 1.00 -> 1.04. S4: C1 39.70 (cold diya), the wick catches at 40.70 (2 frames), one push
+1.00 -> 1.06 across both; C3 41.90 to 43.40, push 1.00 -> 1.08 into the empty dust rectangle.
+The lit diya: C2 redrew the diya's body (no registration onto C1: correlation 0.59), so only its LIGHT is used:
+the flame (C2 much brighter than C1 near the wick) moved +70/-18 px onto C1's wick tip, and C2's warm glow as added
+light (positive difference, softened, moved with the flame) on C1's own diya and dust; a faint per-frame flicker.
+Waiting: media/sfx/s34 + SOUND-s34.md (the sound agent): the S3/S4 sound is to be appended after the approved S2
+audio, then muxed into out/s4-v1.mp4.
+
+# S3 + S4 sound, out/s4-v1.mp4 (2026-10-29)
+
+`mix_s34.py`: SOUND-s34.md's layers on the picture's clock, appended after the approved hook + S2 audio (unchanged,
+36.70 s) -> `out/s4-v1-audio.wav`; muxed with `out/s4-v1-picture.mp4` -> `out/s4-v1.mp4` (43.4 s).
+Levels: SOUND-s34's "against speech at -18" mapped onto the approved S2 speech (Beta's line, 100 ms RMS -11.4): +6.6 dB.
+S3 (36.70): colony through the window (lowpass 7k, short room, right), far kids, the earbud leak (barely), one far
+cracker 37.30, one buzz through the blanket on S3b (37.80); in and out over 2 frames on the cuts. S4 (39.70): a new
+place on the cut: far crickets (wide), one close cricket left, neem breeze, far dog once 40.10 (lowpass, long room),
+the wick catch peaking on the lit frame 40.70; on C3 (41.90) the close cricket stops dead, the breeze out over 0.3 s,
+the far crickets -6 dB and darker (4 kHz).
+Measured: s4-v1.mp4 -14.4 LUFS integrated (the approved part alone -13.9; S3/S4 are quiet by design, not raised),
+true peak -1.5 dBTP; the S3/S4 part peaks at -14.1 dBFS, average -32.5 dBFS: nothing near the hook's thunder or bell.
+
+# S3 + S4 v2, out/s4-v2.mp4 (2026-10-29): QA s4 v1 fixes (approved S2 audio unchanged)
+
+`render_s34v2.py` + `mix_s34v2.py`; 46.0 s; -14.7 LUFS, -1.5 dBTP (the approved part -13.9; S3/S4 quiet by design).
+- S3 4.0 s (36.70 to 40.70): the phone lit 37.60 to 39.40 with three buzz pulses (the vibration saturated so its
+  rattle sits in 400 Hz to 3 kHz: phone band -30.8 against the bed -41.3); a 1.5 px sway on the push; the earbud leak
+  +4 dB (just audible), the colony -3 dB while the phone rings; the cracker +6 (phone band -29.9).
+- S4: C1 40.70, the far dog +8 with lowpass 3.5k (-28.2); the wick catch +8 dB, its phone-band onset placed 1 frame
+  before the flame (41.67), the crickets ducked 9 dB (close cricket 12) around it: the catch -31 vs the ducked bed -38.5.
+- Flame: only C2's flame (a tight box, far brighter than C1, above its blue base), base moved onto C1's wick tip
+  (+55/-37 px), growing 0.3 to 1.0 over 6 frames, eased; the glow synthetic warm light (no C2 rim/wick ghost).
+- The bag: reel six's own frame (final MP4 at 112 s, saved as media/art/hook11/ref/r6-112-full.png), registered on C3's
+  cot rail (scale 1.17, shift 21/-16), held 42.90 to 43.50, a 1.0 s dissolve to C3 (the bag gone), C3 held 1.5 s, one
+  gentle push 1.00 -> 1.05 across them. The C3 sound drop (close cricket stops, breeze out, crickets -6 and darker) rides
+  the dissolve: phone band -29.8 before, -41.8 on the empty dust.
+
+# S5 v1, out/s5-v1.mp4 (2026-10-29): everything so far + S5, the approved S5 audio as is
+
+`render_s5.py` -> `out/s5-v1-picture.mp4` (46.00 to 59.62, on mix_s5.py's clock moved to start after s4-v2), joined
+to `out/s4-v2-picture.mp4`; audio = `out/s4-v2-audio.wav` + `out/s5-audio-v1.wav` (concatenated, untouched) ->
+`out/s5-v1.mp4` (59.6 s, -14.5 LUFS, -1.5 dBTP). `register_s5.py`: N5b/N5c/N5d register on N5a within 0 to 1 px (one
+camera). Mouth plan per frame: `out/s5-v1-mouths.txt`.
+Picture: 46.00 N5a (slow drift 1.00 -> 1.02); 47.97 N5b on the 3rd step (feet break the strip); from the handle
+(49.91) a slow push on the door (to 1.14); 50.50 N5c on the creak, the gap and the dark shape, the push creeping on;
+52.15 N5d just before Mummy's first word, her lip flap (mouths-N5d, capped at medium: she is tired and low); 56.05
+N5e on his breath (mouth closed through the breath), "Haan, Mummy" with mouths-N5e (capped at medium); 58.22 back to
+N5a's framing, the door shut, the strip lit; 58.82 the switch: the strip (N5a's warm bright pixels under the door)
+goes dark over 2 frames. Mouth strips checked frame by frame: closed before, in the pauses and after each line,
+open on the syllables; composites clean (mouth region only).
+Note: v1 of the S5 audio was built against s4-v1 (S5 at 43.40); appended here after s4-v2 (S5 at 46.00), unchanged.
+
+# S5 v2, out/s5-v2.mp4 (2026-10-29): S4 v2 + S5 v2, audio upto-s5-audio-v7 (approved) as is
+
+`render_s5v2.py` on mix_s5_v5's clock (S5 at 46.02); `register_s5v2.py`: N5h/N5i/N5j on N5g at 0 px. 64.8 s, -14.6
+LUFS, -1.4 dBTP. Beta is N5g's frozen dark figure throughout the door shots: only the door/strip REGION of N5h/N5i/N5j
+(where they differ from N5g, inside the door box) is composited, so no lit-phone Beta and no mask on his skin.
+- N5g + a slow push as the steps come; from step 4 N5h's diya glow grows under the door, flickering, the feet sliding
+  in with steps 5 and 6. The silence: creeping on the door.
+- The creak (54.57 to 55.72): the door opens gradually: the leaf (the region) slides with an eased edge from the shut
+  latch line to N5i's gap; the gap shows N5i (the face colder and darker everywhere but the flame).
+- She leans in (0.35 s before her line): the same eased slide to N5j's wider gap, the push to 1.30 on her face, her lip
+  flap (mouths-N5j, capped at medium; strip checked frame by frame).
+- N5k2 (his relief, eyes closed, phone on his chest) on his breath, "Haan, Mummy" with mouths-N5k2 (capped at medium;
+  closed through the breath; strip checked).
+- Back on the door 6 frames before the thud: the leaf slides shut, ending on the thud (63.19); the glow under the door
+  slides away and fades with her steps.

@@ -41,7 +41,8 @@ eye_roll = mx(ph, C["eye"], C["eye"] + 0.5)
 _b14 = sosfilt(butter(4, [1000, 4000], "bandpass", fs=SR, output="sos"), x)
 _floor = mx(_b14, C["silence"] + 0.3, C["clink"] - 0.02, 0.1)  # the room's own floor (after the walk)
 _bed = [mx(_b14, t - 0.3, t - 0.05, 0.1) for t in cues.STEPS_T]
-steps = [round(mx(_b14, t - 0.02, t + 0.18, 0.1) - max(_floor, b), 1) for t, b in zip(cues.STEPS_T, _bed)]
+steps = [round(mx(_b14, t - 0.02, t + 0.18, 0.1) - _floor, 1) for t in cues.STEPS_T]
+steps_prev = [round(mx(_b14, t - 0.02, t + 0.18, 0.1) - b, 1) for t, b in zip(cues.STEPS_T, _bed)]
 _c = C["cut"]
 cut14 = round(mx(_b14, _c + 0.02, _c + 0.3, 0.1) - mx(_b14, _c - 0.1, _c - 0.005, 0.05), 1)
 seg = np.abs(x[int(C["light_up"] * SR): int((C["light_up"] + 0.1) * SR)])
@@ -57,7 +58,7 @@ print(f"  crack over the bed before it: thunder1 {t1 - bed1:+.1f}, thunder2 {t2 
       f"over the dip: {t1 - pre1:+.1f}, {t2 - pre2:+.1f}")
 print(f"  quiet {C['silence'] + 0.25:.2f}-{K0:.2f} (after the last step) {sil1:.1f}, {C['light_up'] - 0.5:.2f}-{C['light_up']:.2f} "
       f"(after the eye roll, before the bell) {sil2:.1f} dBFS phone band 100 ms (gate <= -50); {silfull:.1f} full band; never zero")
-print(f"  clink {clink:.1f} (100 ms) | eye-flash roll {eye_roll:.1f} | each step over max(room floor, the 0.25 s before it), 1 to 4 kHz: {steps} (gate 6) | the cut opens 1 to 4 kHz by {cut14:+.1f} dB")
+print(f"  clink {clink:.1f} (100 ms) | eye-flash roll {eye_roll:.1f} | each step over the room floor, 1 to 4 kHz: {steps} (gate 6); over the 0.25 s before it: {steps_prev} | the cut opens 1 to 4 kHz by {cut14:+.1f} dB")
 print(f"  ring first strike: half its first-100 ms peak {att:.1f} ms after the light-up time (gate < 10)")
 print(f"  ring 100 ms before the cut {before:.1f} vs after {after:.1f} ({after - before:+.1f} dB)")
 print(f"  the night's build, full band 0.5 s RMS from 0.0: {full_rms}")

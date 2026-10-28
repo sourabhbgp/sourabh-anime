@@ -522,3 +522,58 @@ Chats: EG1 https://chatgpt.com/c/6ae23eae-6d84-83e8-b8c4-b2eb1e0ead37 ; EG2 http
 - EG2-hd pass: dark, faint eye plus a few strands; eye at y about 700 = 1.52 m, about 12 px.
 - Caveat: EG1's eye sits about 42 px higher than EG2's; if they cut together, shift EG1's gap content down 42 px in comp or accept.
 - Shadow scale check (SHD1/SHD2): a cast shadow from a light just behind her in the corridor projects larger than the person, so SHD1 (about 1.9 m tall from the floor) and SHD2 (head near the ceiling) are physically possible projections, not the figure's size.
+
+### Results, scene S2 grid (Y5 to Y8) and mouth sheet (2026-10-29; 2 images)
+Chats: gridS2 https://chatgpt.com/c/6ae24abc-3330-83e8-add9-222794e112fd (uploads Y4-hd, Y3-hd, ref/beta19-faces.png);
+mouths https://chatgpt.com/c/6ae24b44-4934-83ec-be08-d6bbf4900590 (uploads mouths/Y8/face-1024.png, mouths/Y7/face-1024.png). Both tabs closed after download.
+- gridS2 came back as 3:4 panels again; Y5 to Y8 all cropped to 9:16 with the SAME offset (x 40), so they register with each other.
+- Caveat, scale vs Y4: the S2 camera is the same angle but about 1.25x closer than Y4 (ChatGPT matched the 9:16 crop of Y4-hd). Cutting Y4 -> Y5 reads as a small push-in; for an exact match, scale Y4 up 1.25x in comp.
+- Y5 pass: on his back, phone at his RIGHT ear (picture-left), right hand, fingers across the plain back, screen on the cheek; eyes up, uneasy.
+- Y6 pass: phone face down on his chest under his right hand, staring at the ceiling, mouth closed; left hand on blanket.
+- Y7 pass: head turned to picture-left (the door is behind the camera, left), calling out, mouth open mid-word; phone under right hand on chest.
+- Y8 pass: Y4's pose (phone above, right hand, back to camera), mouth closed, lips together.
+- Checked at full size: right hand in every panel, phone about hand length, no tear-like drops or sweat.
+- Mouths: one 4x2 sheet (`mouths/mouthsS2-grid.png`), split into two 2x2 grids and run through `scripts/align_mouths.py cut`.
+  Face boxes on the -hd panels (x, y, size): Y8 = 330, 1000, 640, mouth centre in face.png 419, 412; Y7 = 220, 990, 660,
+  mouth centre 229, 477. Files: `mouths-Y8-0..3.png`, `mouths-Y7-0..3.png` (RGBA, face.png size; 0 closed lips, 1 small,
+  2 open, 3 wide "aa"). Fit error 9.6 to 10.8; check strips `mouths/Y8/check.png`, `mouths/Y7/check.png` look clean (closed states are real closed lips).
+
+### Results, S3 and S4 (2026-10-29; 3 images: S3a, grid C, C2 edit)
+Chats: S3a https://chatgpt.com/c/6ae252d5-300c-83e8-ae13-4558e0f1348e (uploads R3-hd, Y4-hd, ref/beta19-faces.png);
+grid C https://chatgpt.com/c/6ae252da-2db0-83ee-ba9d-42fd1b81fc5d (uploads ref/r6-96, r6-100, r6-112);
+C2 edit https://chatgpt.com/c/6ae2534c-2ed0-83ec-a085-20044c150149 (uploads ref/C1-pad23.png = C1 at 1440 wide + 149 px mirrored, r6-96). All tabs closed.
+- S3a-hd pass (1440x2563, 9:16): R3's camera in warm afternoon light; Beta (young face) standing on the desk chair at the window, both hands up looping the unlit jhalar over the grille, white earbuds, eyes closed nodding with a small smile; about 40% of frame height. Phone face up on the bed, screen dark, about hand size.
+- S3b-hd pass: S3a with ONLY the phone screen lit, done locally (cold white screen polygon + soft blue glow on the blanket); everything else pixel-identical.
+- C1-hd pass: dusk, low by the charpai leg (reel six's blanket and leg), the same clay diya cold with a burnt wick, dust, dry leaves. Diya about 1.8x the leg's width, same ratio as r6-96.
+- C2-hd pass (edit of C1): the diya lit, small warm flame and glow. Caveat: the edit drifted a few px overall (mean diff 5); for a clean cut, composite only the diya and glow region onto C1.
+- C3-hd pass: under the charpai at dusk (r6-112's camera): bag gone, a darker clean rectangle in the dust, torn cobwebs hanging from the frame.
+- Grid C panels came out 0.716 wide; C1, C2, C1b, C3, C3b were cropped to 9:16 (x 150/155, w 1131 at 1440-wide scale) and resized to 1440x2560. C1b/C3b = spare takes.
+
+### Results, S5 (N5a to N5e) and mouths (2026-10-29; 7 images: N5a, N5e, N5b, N5c v1, N5d, N5c v2, mouth sheet)
+Method: N5a = edit of `ref/D0-pad23.png` + Y8-hd (boy into the foreground, light strip under the door); N5b/N5c/N5d
+= edits of N5a (`ref/N5a-pad23.png`), N5c v2 = edit of N5d; all mapped back by resize 1440x2160, crop top 2057.
+Chats: N5a https://chatgpt.com/c/6ae257ed-9c8c-83ee-adf4-91b02d23d348 ; N5e https://chatgpt.com/c/6ae257f3-ed0c-83ee-8fee-6330ece808de ;
+N5b https://chatgpt.com/c/6ae2586c-1b18-83ec-950b-99c0dce3106d ; N5c v1 https://chatgpt.com/c/6ae25873-178c-83ee-af5a-457c26246b64 ;
+N5d https://chatgpt.com/c/6ae25879-9ed4-83ee-807f-10cdab154504 ; N5c v2 https://chatgpt.com/c/6ae2591d-0b54-83ee-9b8c-4216ea4ed195 ;
+mouths https://chatgpt.com/c/6ae25924-3c4c-83e8-93d3-824370e4886f . All tabs closed.
+- N5a-hd pass: D0's room and shut door (diff vs D0 1.7 outside the new parts), warm strip under the door, Beta in the near foreground at picture right, phone in his RIGHT hand above his face, back to camera, blue-white light on him; about a third of frame.
+- N5b-hd pass: two foot shadows break the strip. Boy region drifted a little (diff 5.7): composite only the strip region onto N5a.
+- N5c-hd pass (v2, from N5d): hand's-width gap, warm corridor, dark silhouette with a bun and a hand on the door edge, nothing readable; same height and size as N5d. N5c v1 rejected (silhouette's head about 1.75 m up, too tall and male-looking; deleted).
+- N5d-hd pass: door open about 30 cm, Mummy (sheet face: round, bindi, low bun) sleepy in a pale floral nightie with the green dupatta, left hand on the door edge, warm lit. Scale: door opening 1000 px for 2.1 m; her head about 125 px = 26 cm (about 1/8 of the door), eyes at about 1.4 m: right for a 1.55 m woman. Caveat: the boy and phone drifted (diff 14.3): composite only the door/doorway region onto N5a.
+- N5e-hd pass (1440x2560): close on Beta at night, phone in his RIGHT hand, back to camera, cold glow, eyes half closed, relief, mouth closed; no tears or sweat.
+- Mouths: sheet `mouths/mouthsS5-grid.png`, cut with `scripts/align_mouths.py`. Face boxes on -hd (x, y, size): N5e = 380, 1000, 560, mouth centre in face.png 366, 421 (fit err 8.2 to 10.2); N5d = 752, 698, 150, mouth 67, 103 (fit err 12.4 to 12.7). Files `mouths-N5e-0..3.png`, `mouths-N5d-0..3.png` (0 closed lips, 1 small, 2 open, 3 wide). Caveat: Mummy's face is only 150 px wide at 1440, so her flap reads small unless the camera pushes in on the gap.
+
+### Results, S5 redo (N5g to N5k) and mouths (2026-10-29; 6 images)
+All N5g/h/i edits of `ref/N5a-pad23.png`; N5j = edit of N5i (`ref/N5i-pad23.png`) + `ref/mummy-top.png`; N5k = edit of
+N5e (`ref/N5e-pad23.png`, mirrored 133/134 px sides; back: resize 1707x2559, crop x 133..1573). All tabs closed.
+Chats: N5g https://chatgpt.com/c/6ae25c85-25e0-83ee-b9b8-b8a2e88f8c9a ; N5h https://chatgpt.com/c/6ae25c8a-bb08-83e8-aabe-a6c07b562101 ;
+N5i https://chatgpt.com/c/6ae25c90-8c1c-83ee-8367-f513af53d0b4 ; N5k https://chatgpt.com/c/6ae25c96-61b0-83ec-b05a-5b4cbde873d7 ;
+N5j https://chatgpt.com/c/6ae25d21-40a4-83ec-a291-a73ef964250f ; mouths https://chatgpt.com/c/6ae25d7b-34bc-83e8-8a1d-5712eca58500
+- N5g-hd pass: N5a's camera, room dark (no strip, no phone light), phone face down dark on his chest, blanket gripped at his chin in both hands, eyes wide toward the door, mouth closed.
+- N5h-hd pass: door shut, only a small uneven warm glow under it with two feet shadows. The boy still has the lit phone (from N5a): composite only the under-door strip onto N5g if the room must stay dark.
+- N5i-hd pass: hand's-width gap, dark corridor, her face lit only from below by the diya at chest height, hair loose, half in shadow, eyes catching the flame; recognisably the sheet's Mummy (bindi, round face, normal skin). Scale: head about 130 px = 27 cm, eyes about 1.54 m. Caveat: reads more "peeking mother" than frightening; grade darker / hold the first frames shorter.
+- N5j-hd pass: door about 25 cm open, she leans in, diya in her RIGHT hand at chest height, LEFT hand on the door edge, hair loose, green dupatta, pale floral nightie, sleepy and ordinary. Scale: head about 150 px incl. hair (32 cm), eyes about 1.52 m. Two small specks under her eyes removed locally (boxes x797-810 y729-742, x870-884 y716-730).
+- N5k-hd pass: close, dark, phone screen off, eyes closed in relief, mouth closed.
+- Mouths `mouths-N5k-0..3.png` (box 300, 900, 640; mouth centre in face.png 450, 500; err 8.8 to 9.3) and `mouths-N5j-0..3.png` (box 760, 620, 180; mouth 86, 135; err 10.1 to 10.5). Check strips clean, closed states real closed lips. Mummy's face is 180 px wide: lip flap needs a push-in to read.
+- N5k2-hd pass (replaces N5k, which broke continuity): close, dark, N5g's pose: phone face down and dark on his chest under his RIGHT hand, left hand holding the blanket at his chest, eyes closed in relief, mouth closed, warm diya light on the picture-left side of his face. Chat https://chatgpt.com/c/6ae25ea1-6770-83ec-a357-fa680249a2ef (uploads N5g-hd, N5k-hd). Caveat: blanket sits at upper chest, not quite the chin.
+- Mouths `mouths-N5k2-0..3.png`: box 430, 1000, 600; mouth centre in face.png 422, 404; err 5.4 to 6.0; chat https://chatgpt.com/c/6ae25f03-9f6c-83ee-a430-a361be462612 . Tab closed.
