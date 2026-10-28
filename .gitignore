@@ -183,3 +183,20 @@ brand/facebook/cover.png
 lab/*/layers/
 lab/*/src/
 lab/*/out/
+
+# motion labs (2026-10-29): keep code and notes, not renders, layers or third-party downloads
+lab/blender-walk/src/
+lab/blender-walk/st/
+lab/blender-walk/parts*/
+lab/blender-walk/check/
+lab/blender-walk/render/
+lab/blender-walk/blend/
+lab/draw-test/out/
+lab/draw-test/model-sheet/*.png
+lab/frame-tantra/videos/
+lab/frame-tantra/frames/
+lab/frame-tantra/notes/transcripts/
+lab/frame-tantra/notes/*.json
+lab/frame-tantra/notes/*.csv
+*.blend
+*.blend1

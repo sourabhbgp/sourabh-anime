@@ -129,14 +129,16 @@ def step(level_db):
     return dry + wet * db(-15)
 
 
-for st in TL["steps"]:
+STEPS_ON = False             # Sourabh 2026-10-28 (v9): "remove footstep sound from everywhere" (replaces the mandatory-steps rule)
+for st in TL["steps"] if STEPS_ON else []:
     put(fx, step(STEP_DB), st)
 
 # 5. a soft shimmer on the gold eye
 L = int(1.6 * SR); t = np.arange(L) / SR
 sh = sum(np.sin(2 * np.pi * fr * t + rng.uniform(0, 6)) * rng.uniform(0.5, 1) for fr in [2637, 3136, 3951, 4699, 5274])
 sh = sh * np.minimum(t / 0.25, 1) * np.exp(-t * 2.2)
-put(fx, sh / np.max(np.abs(sh)) * db(SHIMMER_DB), T["S1-02g"] + 0.35)
+if "S1-02g" in T:                                       # the eye shot (cut in v11)
+    put(fx, sh / np.max(np.abs(sh)) * db(SHIMMER_DB), T["S1-02g"] + 0.35)
 
 # 6. his line, split at the pause after "hoon": first half on S1-03, second on S1-03b, each 0.3 s into its cut
 line = load(HERE / "voice/hero-s103-a.mp3")

@@ -64,25 +64,25 @@ CROP_Y = 342                   # band 342..949: the ladle's handle tip to her to
 #  - Footsteps: one steady clock (STEP_PERIOD) through the transit shots, pausing on the stops (see walk_steps()).
 WALK_PX, WALK_Z = 70, 0.06
 WALK = dict(walk=True, motes=True)
+# v11 (Sourabh 2026-10-28): eye shot S1-02g cut; walking shots 0.8 to 0.9 s (was 1.2 to 1.5: "too much pause on
+# each walking frame"); the look at Mummy S1-02l 1.8 s (was 3 s: "pause is also too much"). Pauses only where he sees.
 CUTS = [
     dict(id="hook", src="render/hook-v5.mp4", n=HOOK_FRAMES),
     dict(id="S1-01g", src="floor", n=FLOOR_N, s0=1.0, c0=(0.47, 0.50),
          keys=[(0, 0, 0, 0.006, 0.0), ((FALL + 2) / FPS, 0, 0, 0.003, 0.5)]),
     # QA v6b #2: in c and d he walks TOWARD the camera: a forward push at walking speed (he grows as he comes),
     # not a sideways slide; S1-02c swaps base / -p2 (planted / lifted) on its steps when -p2 exists
-    dict(id="S1-02c", src=f"{G3}/S1-02c.png", n=36, s0=1.02, c0=(0.50, 0.50), keys=[(0, 0, 0, WALK_Z, 0.4)], bob=True,
+    dict(id="S1-02c", src=f"{G3}/S1-02c.png", n=24, s0=1.02, c0=(0.50, 0.50), keys=[(0, 0, 0, WALK_Z, 0.4)], bob=True,
          trans=(6, "dis"), **WALK),                            # out of the freeze: the walk starts here
-    dict(id="S1-02d", src=f"{G3}/S1-02d.png", n=39, s0=1.02, c0=(0.30, 0.50), keys=[(0, 0, 0, WALK_Z, 0.25)], bob=True,
+    dict(id="S1-02d", src=f"{G3}/S1-02d.png", n=24, s0=1.02, c0=(0.30, 0.50), keys=[(0, 0, 0, WALK_Z, 0.25)], bob=True,
          trans=(0, "cut"), **WALK),
-    dict(id="S1-02l", src=f"{G3}/S1-02l.png", n=90, s0=1.0, c0=(0.46, 0.50), keys=[(0, 8, 0, 0.008, 1.0)],
+    dict(id="S1-02l", src=f"{G3}/S1-02l.png", n=54, s0=1.0, c0=(0.46, 0.50), keys=[(0, 8, 0, 0.008, 0.7)],
          trans=(4, "dis"), motes=True),                        # stop: he looks at her; the camera eases down
-    dict(id="S1-02e", src=f"{G3}/S1-02e.png", n=45, s0=1.05, c0=(0.44, 0.50), keys=[(0, WALK_PX, 0, 0.0, 0.3)],
+    dict(id="S1-02e", src=f"{G3}/S1-02e.png", n=27, s0=1.05, c0=(0.44, 0.50), keys=[(0, WALK_PX, 0, 0.0, 0.3)],
          trans=(4, "dis"), **WALK),                            # walks on past her, left to right
-    dict(id="S1-02g", src=f"{G3}/S1-02g.png", n=60, s0=1.0, c0=(0.55, 0.50), keys=[(0, 0, 0, 0.020, 0.8)],
-         trans=(6, "dis")),                                    # stop: the eye
-    dict(id="S1-02i", src=f"{G3}/S1-02i.png", n=45, s0=1.0, c0=(0.50, 0.47), keys=[(0, 6, 0, WALK_Z, 0.3)],
+    dict(id="S1-02i", src=f"{G3}/S1-02i.png", n=27, s0=1.0, c0=(0.50, 0.47), keys=[(0, 6, 0, WALK_Z, 0.3)],
          trans=(6, "dis"), **WALK),                            # hallway: forward track behind him
-    dict(id="S1-02ib", src=f"{G3}/S1-02ib.png", n=36, s0=1.0, c0=(0.56, 0.50), keys=[(0, 10, 0, WALK_Z, 0.25)],
+    dict(id="S1-02ib", src=f"{G3}/S1-02ib.png", n=24, s0=1.0, c0=(0.56, 0.50), keys=[(0, 10, 0, WALK_Z, 0.25)],
          trans=(0, "cut"), **WALK),
     dict(id="S1-02m", src=f"{G3}/S1-02m.png", n=90, s0=1.0, c0=(0.48, 0.48), keys=[(0, 3, 0, 0.012, 0.8)],
          trans=(6, "dis")),                                    # stop: in the room; the camera eases into the slow push

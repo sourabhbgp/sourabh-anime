@@ -1,5 +1,18 @@
 # Final video: handoff
 
+## End of session 2026-10-29: opening v11, three motion routes tested (skill `anime-motion`)
+
+Watch `render/opening-v11-music.mp4` (30.7 s). Build: `.venv-parler/bin/python tools/build_opening3.py opening-v11`
+then `tools/build_opening3_mix.py opening-v11 --music` (venv at the repo root: `../../../.venv-parler/bin/python`).
+- v8: turn S1-02n = 8 drawings (`art/graded3/S1-02n-turn/`, old 3 keys in `S1-02n-turn-3key-v7/`).
+- v9 walk-in on S1-02d removed (drawings kept in `art/wip/inbetween-gpt/walkin/S1-02d-anim-v9-removed/`).
+- v9c/v10/v11: footsteps OFF everywhere (`STEPS_ON = False` in the mix; Sourabh 2026-10-28, replaces the old
+  "footsteps mandatory" rule); eye shot S1-02g cut; walking shots 0.8 to 0.9 s; S1-02l 1.8 s.
+- His open notes on v11: (1) S1-02ib to S1-02m jumps from the hallway into the room: add 1 to 2 drawings of him
+  stepping through the door, or a hidden cut. (2) When he turns, he must talk right away: start the first line on
+  the turn's close shot, cut wide during the line, drop the 3 s hold. S1-02m's 3 s pause before the turn: ask.
+- His earlier camera notes on walks: less zoomed, 1 to 2 steps per shot, change angle sooner, not fast.
+
 ## End of session 2026-10-28: opening v7 = "okay version, about 50%" (Sourabh), paused here
 
 Watch: `render/opening-v7-music.mp4` (B, music, 36.3 s, the version to keep) and `render/opening-v7.mp4` (A).
@@ -16,7 +29,7 @@ Cut this session: S1-02f (perspective broken), S1-02j/S1-02jb (zoom-out reveal r
 
 ### Known issues (Sourabh: "walking sound but he is standing still", "lots of issues")
 - Footsteps play over legs that hold one pose (S1-02c, d, i): the walk is carried by camera push, step-synced
-  camera dip, cut on motion and the step rhythm only. Footsteps are mandatory; never remove them.
+  camera dip, cut on motion and the step rhythm only. (2026-10-28: footsteps removed by Sourabh.)
 - Turn K2 to K3: head grows about 15 percent. K1 to K3 are ChatGPT panels (local redraws failed), so lines shimmer.
 - Floor shot S1-01g is a soft crop of part 1; Mummy's hob and the shorts stripe differ across shots.
 - No lip flap (motion test; talking is proven and comes back in production).

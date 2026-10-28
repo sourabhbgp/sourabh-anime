@@ -6,10 +6,16 @@ An INTRO video of the lead Sourabh, funny and entertaining, for old and brand-ne
 references to the Instagram reels after the opening). Board made with the `rough-board` skill (ChatGPT frames only).
 - **2026-10-28: opening rendered, v7 = "okay version, about 50%" (Sourabh).** Watch
   `projects/youtube-01-intro/final/render/opening-v7-music.mp4` (36 s: part 1 hook, self-freeze, grey frozen house,
-  look-back face reveal, two lines to camera). Known gaps: steps over static legs, a small head pop in the turn.
-- **Next session, same branch: fluid motion** (how to get close consecutive frames; image models alone can't). Start
-  from `projects/youtube-01-intro/final/HANDOFF.md` (top) and `docs/research/head-turn-methods.md`. Also pending:
-  the speed review (where the time goes).
+  look-back face reveal, two lines to camera).
+- **2026-10-28/29: fluid motion session.** Opening now v11 (`final/render/opening-v11-music.mp4`, 30.7 s): look-back
+  turn from 8 ChatGPT in-betweens (0.5 s), eye shot S1-02g cut, walking shots 0.8 to 0.9 s, look at Mummy 1.8 s, NO
+  footstep sounds anywhere (Sourabh). Walk-in in-betweens on S1-02d tried (v9) and removed (he ran).
+  Three motion routes tested; none at the film's bar yet, all improved: ChatGPT in-betweens (in the film), Blender 2D
+  cutout side walk (`lab/blender-walk/`, best side_v7), code-drawn Grease Pencil line art from a model sheet
+  (`lab/draw-test/`, best out/G/G_anim.mp4). Everything learned is in the new **`anime-motion` skill**.
+- **Next, same branch:** his open notes on v11: fill the hallway-to-room jump (S1-02ib to S1-02m: new drawings or a
+  hidden cut), and he talks the moment he turns (no 3 s hold before the wide shot). Open choice for him: the film's
+  look, soft painted stills vs clean TV cel from the model sheet. Also pending: the speed review.
 - Later: scene 2 "Main hoon kaun?" family roast; recasting gag, what the channel makes, promise, subscribe.
   Board history: `board-opening/CHANGES.md`. Old resume note: `projects/youtube-01-intro/HANDOFF.md`.
 
