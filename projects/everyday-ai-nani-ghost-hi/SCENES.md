@@ -7,17 +7,28 @@
 #   Only Beta sees Nani. No AI. One loud hit in the body. Thunder only inside the dream.
 # Length: about 92 s. Spoken words: about 75.
 
-# ===== S1. The dream, then the ring (0 to 10.5) =====
-# The built hook (v10.2) up to the hit: storm, her closer in each flash, fingers round the frame edge, "Beta...", the
-#   rush onto her eye, the hit, black. CHANGE: in the black, her laugh once (not three times), and through it a phone
-#   ringtone starts, muffled, as if inside the dream; the laugh is gone and the ringtone gets clear and close.
-# HOLD 1.2 (black + ringtone)
+# ===== S1. HOOK: the night, nothing shown, then the ring (0 to 9.0) (NEW hook, Sourabh 2026-10-28) =====
+# Rule: build horror suspense only; Nani is NEVER shown in the hook. The scare is the phone ring out of silence.
+# PLACE: his room at night, storm outside, lights off. The camera is something's point of view: it starts at the
+#   doorway and creeps toward the bed where he sleeps (a presence we never see).
+# 0.0  SEE: already moving at frame 0: his bedroom door, ajar, swinging slowly open by itself (2 to 3 drawn states,
+#      hard cuts). SOUND: wind, rain on the glass, a real door creak (recorded, not synthesized).
+# 1.5  SEE: the curtain lifts in the wind; the room is dark blue. SOUND: the wind gusts.
+# 2.5  SEE: a lightning flash lights the room for a moment: empty, his sleeping shape under a blanket on the bed.
+#      SOUND: thunder on the flash.
+# 3.8  SEE: the next flash: on the corridor wall outside the door, a long shadow, as if someone stands just out of
+#      sight. Gone in the dark after it. SOUND: thunder.
+# 5.0  SEE: dark; a slow creep from the doorway toward the bed (the POV moving closer). His face, asleep, in the faint
+#      blue. SOUND: the wind dies, the rain thins. Silence building: only the room.
+# 7.0  SEE: closest: his sleeping face and his phone on the pillow beside it, dark. SOUND: near silence, about 1.5 s.
+# 8.5  SEE: the phone LIGHTS UP. SOUND: the ringtone, LOUD, out of silence (the hook's only hit).
+# 8.8  Hard cut in the MIDDLE of the ring to S2 (morning); the ring carries across the cut.
 
 # ===== S2. Just a dream (10.5 to 21.0) =====
 # PLACE: his room, MORNING, Choti Diwali. Sun through the window, curtains half open, an ordinary messy boy's room.
-# SOUND: the ringtone stops as he wakes. Outside: a bhajan from a neighbour's speaker, a pressure cooker whistle, kids
+# SOUND: the same ring, carried across the cut, stops as he grabs the phone. Outside: a bhajan from a neighbour's speaker, a pressure cooker whistle, kids
 #   setting off a cracker in the colony, a hawker. Ordinary and bright.
-# SEE: hard cut on the ring: Beta jerks up in bed, breathing hard. He looks round: daylight, his room, nothing. He
+# SEE: hard cut mid-ring: Beta jerks up in bed, breathing hard (a bad night). He looks round: daylight, his room, nothing. He
 #   breathes out, rubs his face, half laughs at himself.
 # HOLD 1.5
 # SEE: he picks up his phone. Insert, our own drawn phone screen: "Nani, missed call", her small contact photo, alive,
@@ -142,10 +153,11 @@
 
 # ---------------------------------------------------------------------------------------------------------------------
 # v3 changes (Sourabh, 2026-10-28)
+# - NEW HOOK (second note): no Nani in the hook at all; door, wind, lightning, a shadow, a creep to his sleeping face,
+#   silence, then the phone rings loud and we cut mid-ring to morning. Replaces the built hook v10.2.
 # - The dream ends on her call ringing; he wakes into a bright ordinary morning, relaxes, sees "Nani, missed call",
 #   decides someone else has the number, and gets on with his day (false calm before the night).
 # - Mummy's shadow at his door is a false scare: we think it is her, it is Mummy.
 # - Toffee removed (plant, gift, dabba, Mummy's toffee). The ending is the unpacked bag and Mummy's dream.
 # - Peeks cut from three to two (path of diyas; empty), the knock behind his head kept between them.
-# - The hook's laugh plays once (not three times) and turns into the ringtone; no warm-laugh callback at the end.
 # - About 92 s (v2 was about 108 s).
