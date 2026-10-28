@@ -17,13 +17,16 @@
 #   reaches for the phone as it stops (Mummy hung up). He stays lying and reads Recents: "Mummy, missed call, 8:04 AM",
 #   then "Nani, missed call, 3:12 AM" in red. Ends on his frown.
 
-# ===== S2. Kisi aur ko (about 21 to 28) =====
+# ===== S2. Switched off (about 21 to 30) =====
 # PLACE: his room, morning, he is still lying in bed with the phone. SOUND: morning colony, bhajan far, cooker.
 # SEE: close on him reading the screen.
 [BETA, nervous, slow] [gulps] Nani ka number... teen baje? (Nani's number... at three?)
 # HOLD 0.6
-# SEE: he thinks it through; the fear goes, a shrug, he lets the phone fall on his chest.
-[BETA, plain, normal] Kisi aur ko mil gaya hoga. (Someone else must have got it.)
+# SEE: he frowns and taps "call back" on Nani's row; phone at his ear, still lying.
+# SOUND: one ring tone, then the operator's recorded message (phone filter, flat, female):
+[OPERATOR, plain, normal] The number you are calling is switched off. (recorded network message)
+# SEE: he slowly lowers the phone onto his chest, staring at the ceiling. No line.
+# HOLD 1.0
 # VOICE: Mummy, off screen, from the kitchen, busy.
 [MUMMY, cheerful, fast] Beta, utho! Kab se phone kar rahi hoon. Jhalar lagani hai! (Son, get up! I've been calling you for ages. The lights need putting up!)
 [BETA, plain, fast] Aa raha hoon! (Coming!)
@@ -61,8 +64,8 @@
 # SEE: dark. His phone, on his chest, lights up: INCOMING CALL, "Nani". He stares at it. It keeps ringing.
 # SOUND: the same ringtone as the dream. Rain starts on the window.
 # HOLD 1.5
-# SEE: he answers, to end it (he is sure it is a stranger with her number). Phone at his ear.
-[BETA, plain, normal] Hello? Kaun? (Hello? Who's this?)
+# SEE: the number that was switched off this morning. His thumb shakes; he answers. Phone at his ear.
+[BETA, nervous, slow] [gulps] Hello...? Kaun? (Hello...? Who's this?)
 # SOUND: on the line: crickets (her courtyard), a slow breath, one soft clink of glass bangles.
 # HOLD 1.2
 # VOICE: phone only (filter at the mix). Her own voice: hesitant, polite, voiced, not whispered. Pauses at the dots.
@@ -84,7 +87,7 @@
 # HOLD 2.0
 
 # ===== S8. Behind him (59.0 to 63.5) (Sourabh's beat: the reflection) =====
-# SEE: he shuts the door softly and turns toward his desk, lifting the phone torch. The beam hits the monitor's black
+# SEE: he gets up, pushes the door shut with shaking hands, and turns toward his desk, lifting the phone torch. The beam hits the monitor's black
 #   glass: in it, behind him, on the edge of his bed, a seated figure.
 # SOUND: ONE hit. Then room tone only.
 # HOLD 1.0
