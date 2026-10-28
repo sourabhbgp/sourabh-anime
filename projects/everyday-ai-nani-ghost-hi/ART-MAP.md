@@ -483,3 +483,42 @@ heads cropped from the beta19 sheet).
 - Y3 pass: on his back, phone up in his RIGHT hand, plain back to camera, slight frown, left hand on blanket.
 - Y4 pass: same, frown a little tighter, uneasy, mild.
 - Y caveat: ChatGPT returned 3:4 panels; cropped to 9:16 (offsets Y1 20, Y2 15, Y3/Y4 65 px), phone and face kept. The style is softer and more cartoon than the night panels (closer to the sheet, as asked).
+
+### Results, curtain states on D1 and wake states on Y1 (2026-10-28; 6 single-image edits)
+Method: each edit uploads the exact frame padded to 2:3 (`ref/D1-pad23.png`: D1-hd + 103 px mirrored at the bottom;
+`ref/Y1-pad23.png`: Y1-hd + 133/134 px mirrored at the sides), so ChatGPT's 1024x1536 output maps back by plain
+resize + crop: CB = resize 1440x2160, crop top 1440x2057; Y = resize 1707x2560, crop x 133..1573. Registration
+checked against the source (mean abs luma diff outside the edited region about 1.2 for CB, 3.6 to 4.5 for Y).
+Chats: CB1 https://chatgpt.com/c/6ae237bd-6dc8-83ec-a7d6-ca0182157a0e ; CB2 https://chatgpt.com/c/6ae237c1-b860-83e8-9d82-c78ce4fcdedf ;
+CB3 https://chatgpt.com/c/6ae237c6-1a58-83ee-bed0-0cdbdd9b2680 ; YA https://chatgpt.com/c/6ae23834-65d4-83ee-8b66-09c45560d8c9 ;
+YB https://chatgpt.com/c/6ae23839-3898-83ee-ab8c-a21052c9a33d ; YC https://chatgpt.com/c/6ae23840-6480-83ee-be5d-47e17766d6cc . Raw outputs in `hook11/raw/`.
+- CB1-hd pass: curtain lifted a little inward, same window. Caveat (all CB): the curtain is lit a bit brighter than D1's; grade it down in the mask.
+- CB2-hd pass: strong billow into the room over the desk, attached to the rod.
+- CB3-hd pass: falling back, half settled (close to CB1; use as the return).
+- Y1 cleaned: the small mark/drip under his eye removed locally (box x760-805, y1270-1305 on Y1-hd, feathered); Y1.png re-saved from it.
+- YA-hd pass: asleep, eyes closed, relaxed, mouth closed.
+- YB-hd pass: eyes squeezed shut, brow scrunched, head turned a little toward the phone.
+- YC-hd pass: eyes half open, groggy, mouth slightly open, head lifted a little off the pillow.
+- No tears or marks in YA to YC (checked at full size).
+
+### Results, EG (glimpse in the gap) and SHD (lit shadows) as edits of D1 (2026-10-28; 5 single-image edits)
+Same method as CB (upload `ref/D1-pad23.png`, map back: resize 1440x2160, crop top 2057). EG also uploads
+`ref/nani-eye-ref.png` (head crop of `hook/P3-hd.png`, eye and hair look only). Raw outputs in `hook11/raw/`.
+Chats: EG1 https://chatgpt.com/c/6ae23dcb-cd08-83ee-8b91-58f8d15de098 ; EG2 https://chatgpt.com/c/6ae23dd1-a140-83e8-8d7e-18ad14138c57 ;
+SHD0 https://chatgpt.com/c/6ae23e05-e718-83ee-ab81-2a2b06de31d6 ; SHD1 https://chatgpt.com/c/6ae23e0a-7970-83ee-9141-e40c4eceb283 ;
+SHD2 https://chatgpt.com/c/6ae23e0e-79b0-83ee-9e06-530b4491282c
+- EG1/EG2 first version REJECTED by Sourabh ("she looks like a giant": head about 70 cm, three times real size). Deleted; raw kept in raw/hook11-EG1raw.png / EG2raw.png only as a record, never use.
+- SHD0-hd pass: cold light wedge from the gap across the floor and a glow on the wall left of the door; empty.
+- SHD1-hd pass: soft-edged grey-blue shadow of a long-haired figure on the wall left of the door, rising from the wedge; not a black cut-out.
+- SHD2-hd pass: bigger shadow, head near the ceiling, long-fingered arm reaching toward the window. It reaches into the window/curtain area (that region differs from D1, diff 13.8): mask only the lit wall/floor.
+- All shadows sit in the left two-thirds; right third matches D1 (diff 1.5 to 2.3). Note: light through the gap lighting the same wall beside the door is a cheat, but reads well.
+
+### Results, EG redo at real scale (2026-10-28; 2 edits)
+Scale check (on EG*-hd, D1 geometry): door opening top y about 425, floor y about 1425 = 1000 px for 2.1 m, so 476 px/m;
+a 23 cm head = about 110 px; a 1.5 m eye height = y about 710; the light-switch plate is about 64 px (13 cm). Measured on
+the full-size crops with guide lines drawn.
+Chats: EG1 https://chatgpt.com/c/6ae23eae-6d84-83e8-b8c4-b2eb1e0ead37 ; EG2 https://chatgpt.com/c/6ae23eb4-1a00-83e8-9138-9c6ce74fc8ef
+- EG1-hd pass: thin sliver in the gap, grey hair, one milky eye, cold-lit. Visible head (hair top to chin) about 150 px = 31 cm with hair; eye about 15 px; eye at y about 658 = 1.61 m (a woman about 1.7 m tall: possible, a little tall for Nani).
+- EG2-hd pass: dark, faint eye plus a few strands; eye at y about 700 = 1.52 m, about 12 px.
+- Caveat: EG1's eye sits about 42 px higher than EG2's; if they cut together, shift EG1's gap content down 42 px in comp or accept.
+- Shadow scale check (SHD1/SHD2): a cast shadow from a light just behind her in the corridor projects larger than the person, so SHD1 (about 1.9 m tall from the floor) and SHD2 (head near the ceiling) are physically possible projections, not the figure's size.

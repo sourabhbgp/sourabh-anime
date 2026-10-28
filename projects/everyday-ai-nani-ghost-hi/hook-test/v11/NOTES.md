@@ -247,3 +247,70 @@ Output `out/hook-test-v11.5.mp4` (18.6 s) + `-contact.png`, `-earshot.png`; v11.
 Measured: -14.0 LUFS, -1.5 dBTP; bell +10.2 over thunder 2; quiet before the clink -58.4, after it to the bell -58.6
 dBFS phone band; clink -50.1 (100 ms, phone band); first strike 3.6 ms. Frames: changes only at designed cuts,
 flashes, the 9.4 punch-in and the PV push (largest other frame difference 2.4); min luma 21.1.
+
+# v11.6 (2026-10-28): the night is ONE drawing; the wake; the J-cut ring
+
+Output `out/hook-test-v11.6.mp4` (19.1 s) + `-contact.png`, `-earshot.png`; v11.5 and older kept. Scripts:
+`cues_v116.py`, `register_v116.py` (SH3 onto D1: scale 1.000, shift (-4, 0): the SH set's room = D1's),
+`render_v116.py`, `mix_v116.py`, `measure_v116.py`, `build_v116.sh`.
+
+Night (0 to 11.3), Sourabh's rule: D0 to 1.4, then D1 only (the slit is the night's one drawing change). One camera
+path on D1 (PCHIP through keyframes): slow push; a slight pan/tilt to the curtain (2.2 to 2.9) and back to the door
+(3.55); slow drift; creep to the gap from 7.3; punch-in x1.15 on the bell (9.4) + 2 px jolt.
+- Curtain: CB1/CB2/CB3 composited onto D1 only where they differ from D1 (feathered, x < 700, graded 0.92), cut
+  2.25 CB1, 2.45 CB2, 2.65 CB3, 2.95 CB2, 3.2 CB1, 3.45 back to D1. W1 dropped.
+- Shadows: from SH1/SH2, darkness against the flash glow's local maximum (300 px), right of x 985, above the quilt,
+  holes filled, biggest piece + its hair/fingers, 2 px soft edge; laid on D1's flash-lit version only (they exist only
+  in the light). SH1: scale 0.95 about the foot (1050, 1600), -60 px; SH2: 0.88, -115 px, so the claw sits left of
+  the icon column. The empty flash (6.3): D1 lit, no shadow.
+- SH4's hair strands (SH4 minus SH3 in the slit, x 668 to 734) moved +110 px into D1's slit, from 6.8.
+- Grade: D1 night grade at median 24 + the door's reads lifted (as v11.4/5).
+Diff check of consecutive frames 0 to 11.3: above 6 only at the flashes, the curtain cuts (2.47, 2.67, 2.97, 3.2),
+the pan back (3.1 to 3.2) and the bell punch-in (9.4).
+
+Morning: hard cut 11.3 to YA (asleep), 11.8 YB (eyes squeezed), 12.1 YC (eyes half open, 3/2 px jolt), 12.35 Y1 (eyes
+open), 12.9 Y2 (reaching), 14.1 Y3, 15.3 PV (15.9 push onto Nani), 17.3 Y4 to 19.1. While the phone rings
+(to 13.15) its screen on the pillow is lit (the dark pixels inside the drawn screen, so his fingers stay; a soft glow
+on the pillow), off when it stops.
+
+Sound: the ring is ONE continuous track 9.4 to 13.15 (rings 9.4, 10.0, 11.2, 11.8, 13.0; stops 0.15 s into ring 5 as
+his fingers reach the phone). In the dream: low-pass 4.2 kHz + a little room (-8 dB, 0.11 s decay), matched to the dry
+ring in the phone band over ring 3; ON the cut (2 frames) it opens to the clear, dry phone. Burst levels (phone band,
+200 ms): -7.6, -8.5, -9.4, -9.8 dBFS: the first burst is the loudest moment of the hook. The buzz (vibrate_run, lows
+cut) under it in the morning only, -20 under the ring, stopping with it. Clink at 8.4 as v11.5; cooker 13.6.
+Measured: -14.0 LUFS, -1.5 dBTP; bell +10.3 over thunder 2; quiet before the clink -59.2, before the bell -59.4 dBFS
+phone band; first strike 2.4 ms; ring 100 ms either side of the cut -13.2 / -10.9 (the bell's own ring-up inside
+ring 3; v11.5's dry ring measured +2.0 there).
+
+# v11.7 (2026-10-29): steps alone, the eye glimpse, drawn shadows, QA v11.6 fixes
+
+Output `out/hook-test-v11.7.mp4` (20.5 s) + `-contact.png`, `-earshot.png`; older kept. Scripts `cues_v117.py`,
+`render_v117.py`, `mix_v117.py`, `measure_v117.py`, `build_v117.sh` (register_v117.json = v11.6's).
+Night (D0, then D1 only): 3.6 flash 1 with SHD1 (drawn wedge + cast shadow), thunder 1; 5.0 flash 2 with SHD2, thunder
+2 (roll out by 5.8); 5.9 to 8.6 six footsteps ALONE (no light, no thunder, rain -14 dB, music out), phone band -44 to
+-28 dBFS rising about 3 dB a step, each drier and brighter, the last at the door cut short; camera holds on the door
+and creeps to the gap; 9.07 one bangle clink, the hair hint at the gap; 9.8 ONE flash (2 pulses), EG1's eye in the gap
+only on the 5 frames at level >= 0.9, the gap black before and after (EG2 not used); a soft roll (thunder1 past its
+crack, lowpass 800) out 0.5 s before the bell; 10.8 the bell (J-cut ring as v11.6, punch-in). Empty flash dropped;
+night 12.7 s. Morning as v11.6, +1.4 s (end 20.5).
+SHD1/SHD2: only their changed light/shadow region (wall x 330 to 765, the floor wedge; SHD2's arm in the window left
+out), soft mask from the difference to D1, cold/desaturated like the flash, not pushed past its drawn level.
+QA v11.6: (1) shadows are drawn light now; the old extraction path adds light only (never below the unlit room);
+(2) hair graded to about +10 over the gap's black, dark mass above, tops feathered 18 px; (3) curtain states dissolve
+over 4 frames, curtain at 0.8; (4) after-flash dip eased in over 3 frames; (5) the ringing phone shows our own faint
+incoming-call screen (gradient, grey avatar, two bars, red/green buttons), glow on the pillow, fading off over 3
+frames at 14.55; (6) YA/YB/YC unchanged (new art not drawn).
+Measured: -14.1 LUFS, -1.5 dBTP; bell +10.1 over thunder 2; quiet after the last step and before the bell -59.9 dBFS
+phone band; eye roll -31.3; first strike 2.4 ms. Frames: night changes only at the curtain dissolve, flashes, eye
+flash and the bell punch-in; min luma 22.0.
+
+# v11.8 (2026-10-29): Nani's eye held long enough to see
+
+Output `out/hook-test-v11.8.mp4` (20.8 s) + `-contact.png`, `-earshot.png`; v11.7 kept. Scripts `*_v118.*`.
+Sourabh: "I was not able to see ghost Nani". The eye flash is now 23 frames (9.8 to 10.57): pulse 1 four frames,
+two frames off (the gap black), pulse 2 held bright 12 frames, a 5-frame decay; EG1's eye is in every lit frame
+(level >= 0.2) and fades with the light: about 0.7 s of her eye in total, never in the dark. The camera pushes in on
+the gap from 8.6 (zoom 1.16 -> 1.38 at 9.8, centred on the eye at D1 x 830, y 860) and a little more during the flash
+(1.43). The soft roll on the flash as before; 0.5 s of quiet; the bell at 11.1. Everything after moved +0.3 s.
+Measured: -14.1 LUFS, -1.5 dBTP; bell +10.1 over thunder 2; quiet before the bell -59.9 dBFS phone band; eye roll
+-31.2. Frames: changes after 5.5 s only at the eye flash pulses, the bell punch-in and the cut; min luma 18.3.

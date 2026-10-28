@@ -1,47 +1,31 @@
-# Reel seven "Is Baar Aa Jaaun?" (Nani ghost). Director's read v3 (2026-10-28)
+# Reel seven "Is Baar Aa Jaaun?" (Nani ghost). Director's read v4 (2026-10-29)
 
 # Romanized Hindi, English gloss in brackets. v3 = Sourabh's notes on v2: shorter; no toffee; the dream ends on her
 #   phone call waking him into an ordinary morning (false calm); Mummy's shadow as a false scare; fewer peeks.
 # Cast: BETA (19, "aap" to Mummy and Nani), NANI (ghost: grey skin, milky white eyes, hair loose, red bangles, her old
 #   saree; her own warm voice, hesitant, voiced), MUMMY (seen once at his door, heard twice), NARRATOR (close only).
 #   Only Beta sees Nani. No AI. One loud hit in the body. Thunder only inside the dream.
-# Length: about 92 s. Spoken words: about 75.
+# Length: about 95 s (hook about 21 s). v4: the hook is the built dream hook; S2 rewritten to follow it; the door
+#   peeks (S7) replaced by one dream-comes-true beat.
 
-# ===== S1. HOOK: the night, nothing shown, then the ring (0 to 9.0) (NEW hook, Sourabh 2026-10-28) =====
-# Rule: build horror suspense only; Nani is NEVER shown in the hook. The scare is the phone ring out of silence.
-# PLACE: his room at night, storm outside, lights off. The camera is something's point of view: it starts at the
-#   doorway and creeps toward the bed where he sleeps (a presence we never see).
-# 0.0  SEE: already moving at frame 0: his bedroom door, ajar, swinging slowly open by itself (2 to 3 drawn states,
-#      hard cuts). SOUND: wind, rain on the glass, a real door creak (recorded, not synthesized).
-# 1.5  SEE: the curtain lifts in the wind; the room is dark blue. SOUND: the wind gusts.
-# 2.5  SEE: a lightning flash lights the room for a moment: empty, his sleeping shape under a blanket on the bed.
-#      SOUND: thunder on the flash.
-# 3.8  SEE: the next flash: on the corridor wall outside the door, a long shadow, as if someone stands just out of
-#      sight. Gone in the dark after it. SOUND: thunder.
-# 5.0  SEE: dark; a slow creep from the doorway toward the bed (the POV moving closer). His face, asleep, in the faint
-#      blue. SOUND: the wind dies, the rain thins. Silence building: only the room.
-# 7.0  SEE: closest: his sleeping face and his phone on the pillow beside it, dark. SOUND: near silence, about 1.5 s.
-# 8.5  SEE: the phone LIGHTS UP. SOUND: the ringtone, LOUD, out of silence (the hook's only hit).
-# 8.8  Hard cut in the MIDDLE of the ring to S2 (morning); the ring carries across the cut.
+# ===== S1. HOOK: his dream, then the ring (0 to about 21) = the built hook test v11.9 =====
+# Built and reviewed: out/hook-test-v11.9.mp4, hook-test/v11/NOTES.md. Night = his DREAM, one drawing (his room from
+#   beside the bed, the door): the door opens a hand's width, the curtain billows, two lightning flashes with a
+#   long-haired shadow on the wall (closer the second time), then footsteps alone rising to the door and stopping,
+#   a bangle clink, one flash: her milky eye in the gap (about 0.7 s), quiet, then the old telephone bell. No words.
+#   J-cut: the same ring continues into the bright Choti Diwali morning; he wakes (eyes squeeze, half open, open) and
+#   reaches for the phone as it stops (Mummy hung up). He stays lying and reads Recents: "Mummy, missed call, 8:04 AM",
+#   then "Nani, missed call, 3:12 AM" in red. Ends on his frown.
 
-# ===== S2. Just a dream (10.5 to 21.0) =====
-# PLACE: his room, MORNING, Choti Diwali. Sun through the window, curtains half open, an ordinary messy boy's room.
-# SOUND: the same ring, carried across the cut, stops as he grabs the phone. Outside: a bhajan from a neighbour's speaker, a pressure cooker whistle, kids
-#   setting off a cracker in the colony, a hawker. Ordinary and bright.
-# SEE: hard cut mid-ring: Beta jerks up in bed, breathing hard (a bad night). He looks round: daylight, his room, nothing. He
-#   breathes out, rubs his face, half laughs at himself.
-# HOLD 1.5
-# SEE: he picks up his phone. Insert, our own drawn phone screen: "Nani, missed call", her small contact photo, alive,
-#   smiling.
-# HOLD 1.5
-# SEE: his face: the smile drops. A beat.
-[BETA, nervous, slow] [gulps] Nani... ka number? (Nani's... number?)
+# ===== S2. Kisi aur ko (about 21 to 28) =====
+# PLACE: his room, morning, he is still lying in bed with the phone. SOUND: morning colony, bhajan far, cooker.
+# SEE: close on him reading the screen.
+[BETA, nervous, slow] [gulps] Nani ka number... teen baje? (Nani's number... at three?)
 # HOLD 0.6
-# SEE: he thinks it through; the fear goes, a shrug.
+# SEE: he thinks it through; the fear goes, a shrug, he lets the phone fall on his chest.
 [BETA, plain, normal] Kisi aur ko mil gaya hoga. (Someone else must have got it.)
-# SEE: he drops the phone on the bed, screen down, and gets up.
 # VOICE: Mummy, off screen, from the kitchen, busy.
-[MUMMY, cheerful, fast] Beta, utho! Jhalar lagani hai! (Son, get up! The lights need putting up!)
+[MUMMY, cheerful, fast] Beta, utho! Kab se phone kar rahi hoon. Jhalar lagani hai! (Son, get up! I've been calling you for ages. The lights need putting up!)
 [BETA, plain, fast] Aa raha hoon! (Coming!)
 
 # ===== S3. His day (21.0 to 24.0) =====
@@ -87,19 +71,16 @@
 # SEE: his face drains. The line cuts: three beeps. He turns toward his door to call out.
 [BETA, scared, fast] [breathless] Mumm... (Mum...)
 
-# ===== S7. The door crack (48.0 to 59.0) (the reference ritual, cut to two peeks) =====
-# SOUND: cutting him off: from the end of the corridor, at the main door, three soft knocks, each with the small
-#   chime of glass bangles on wood. The way a guest taps a door and waits.
-# SEE: he is at his own door, opens it a crack. PEEK 1 (POV, the door edge black on the left): the long dark corridor;
-#   the main door at the far end, chain still on. But INSIDE, on the floor, small clay diyas burn in a row from the main
-#   door toward him; the nearest one just outside his door. He shuts it.
-# HOLD 2.0
-# SEE: his back pressed to the door, palms flat on it, face close.
-# SOUND: three soft knocks on HIS door, right behind his head, with the bangle chime. The frame jolts 1 to 2 px on each.
-# SEE: the warm strip of diya light under his door goes out.
-# HOLD 1.2
-# SEE: PEEK 2: he opens the crack again. Black. Every diya out. The corridor empty.
-# SOUND: the rain stops. The fan stops. Near silence, about 2 s: only his breath.
+# ===== S7. The dream comes true (about 8 s) =====
+# The hook's dream already used the door gap, the footsteps, the bangles and her eye. The night body does NOT replay
+#   them as a peek ritual; it calls back the dream in ONE beat, so he (and we) realise the dream is happening for real.
+# SOUND: cutting off his "Mumm...": silence. Then, slow, the SAME door creak as in his dream.
+# SEE: his door, from his bed (the dream's exact camera, now with him in the foreground): it opens by itself a hand's
+#   width, exactly like the dream, and stops. Black gap.
+# HOLD 1.5
+# SEE: his face, lit by the phone: he knows this.
+# SOUND: three soft knocks on the open door's edge, with the chime of glass bangles. Then nothing. Rain stops.
+#   Near silence, about 2 s: only his breath.
 # HOLD 2.0
 
 # ===== S8. Behind him (59.0 to 63.5) (Sourabh's beat: the reflection) =====

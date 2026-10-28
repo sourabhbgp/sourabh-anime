@@ -76,3 +76,5 @@
   in the dream. The morning ring is an ordinary call (Mummy); the scare is the call log (Nani, 3:12 AM). He stays
   lying in bed. v11.2: "where is the fear?" (the small feet shadow was too little: bring back a big shadow, into his
   room); Beta looked too mature and too dramatic: younger, a light natural startled wake; the morning was too rushed.
+- v11.5 note (2026-10-28): the night shots looked like different drawings; keep ONE frame (the first) and change only the camera angle, the curtain, the lightning and the shadows on it. Also: no words in the hook (whisper removed).
+- Eye-in-gap edit rejected (2026-10-28): her face was far too big for the door ("she looks like a giant"). Scale check before keeping any image: a head is about 1/8 of a door's height, eye at about 3/4 of the door; check every image against the door, bed and room at full size.
