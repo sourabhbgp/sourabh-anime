@@ -85,7 +85,7 @@ def pad(a):
     """the plate extended PAD_R px right and PAD_B px down: the last 24 columns / rows stretched, blurred, darkening"""
     h, w = a.shape[:2]
     e = np.asarray(Image.fromarray(a[:, -28:-4].round().astype(np.uint8)).resize((PAD_R + 24, h), Image.BICUBIC)).astype(np.float32)
-    e = gaussian_filter(e, (6, 10, 0)) * np.linspace(1.0, 0.75, PAD_R + 24)[None, :, None]
+    e = gaussian_filter(e, (14, 24, 0)) * np.linspace(0.9, 0.35, PAD_R + 24)[None, :, None]  # falls into shadow
     a = np.concatenate([a[:, :-4], e[:, 20:]], 1)
     b = np.asarray(Image.fromarray(a[-28:-4].round().astype(np.uint8)).resize((a.shape[1], PAD_B + 24), Image.BICUBIC)).astype(np.float32)
     b = gaussian_filter(b, (10, 6, 0)) * np.linspace(1.0, 0.75, PAD_B + 24)[:, None, None]
@@ -112,22 +112,26 @@ DOOR = ((xx >= 700) & (xx <= 1215) & (yy >= 420) & (yy < 1500))
 FLOOR = ((xx >= 700) & (xx <= 1130) & (yy >= 1500) & (yy < 1590)) | ((xx >= 700) & (xx <= 1020) & (yy >= 1590) & (yy < 1700))
 STRIP = ((xx >= 700) & (xx <= 1130) & (yy >= 1480) & (yy < 1600))
 ZONE = gaussian_filter((DOOR | FLOOR).astype(np.float32), 5)[..., None]
-STRIPZ = gaussian_filter(STRIP.astype(np.float32), 6)[..., None]
+STRIPZ = gaussian_filter(STRIP.astype(np.float32), 14)[..., None]
 
 
-def region(n):
-    """n's door/gap/floor-wedge region where it differs from N5g (clipped to the zone: no old lit phone, no Beta)"""
+def region(n, edge):
+    """n's door/gap/floor-wedge region where it differs from N5g (clipped to the zone: no old lit phone, no Beta); the
+    whole gap column (the latch line to the state's leaf edge) is always the state's own (no shut handle in the gap)"""
     d = gaussian_filter(np.abs(A[n] - BASE).max(2), 2)
-    m = np.clip((d - 10.0) / 12.0, 0, 1)[..., None] * ZONE
+    m = np.clip((d - 10.0) / 12.0, 0, 1)
+    gap = ((xx >= 735) & (xx <= edge + 12) & (yy >= 425) & (yy < 1505)).astype(np.float32)
+    m = np.maximum(m, gaussian_filter(gap, 2))[..., None] * ZONE
     return gaussian_filter(m, (3, 3, 0)).clip(0, 1)
 
 
 def light_of(n):
     """n's added light under the door: (n - N5g), positive only, inside the strip (the glow, the feet's shadows)"""
-    return np.maximum(A[n] - BASE, 0) * STRIPZ
+    return np.maximum(A[n] - BASE - 6.0, 0) * STRIPZ  # (above 6 levels: the light only, no flat lift of the strip)
 
 
-M_I, M_J, M_M = region("N5i"), region("N5j"), region("N5m")
+X0, XI, XJ, XM = 770.0, 820.0, 935.0, 915.0
+M_I, M_J, M_M = region("N5i", XI), region("N5j", XJ), region("N5m", XM)
 GLOW_H = light_of("N5h")   # her moving glow (with the feet)
 GLOW_N = light_of("N5n")   # the threshold diya's small steady glow
 
@@ -138,7 +142,7 @@ NEAR_I = np.exp(-(((xx - FL_I[1]) / 45.0) ** 2 + ((yy - FL_I[0]) / 60.0) ** 2))[
 N5I = A["N5i"] * (NEAR_I + (1 - NEAR_I) * np.array([0.36, 0.42, 0.55], np.float32))
 
 
-def diya_only(a, m):
+def diya_only(a, m, edge=XJ):
     """lit by the diya alone: a warm pool round the flame, falling off fast, cold and dark beyond; her face at N5i's
     exposure; the floor wedge at N5i's level"""
     Lj = gaussian_filter(a.mean(2) * m[..., 0], 3)
@@ -150,26 +154,26 @@ def diya_only(a, m):
     tgt = np.nanpercentile(ib[max(0, FL_I[0] - 260):FL_I[0] - 20, FL_I[1] - 90:FL_I[1] + 90], 75)
     cur = np.percentile(out.mean(2)[max(0, fy - 260):max(1, fy - 20), fx - 90:fx + 90], 75)
     out = out * min(1.0, tgt / max(cur, 1.0))
-    out = np.maximum(out, BASE)  # never darker than the dark room itself (no visible box at the zone's edge)
+    gapc = gaussian_filter(((xx >= 735) & (xx <= edge + 12) & (yy >= 425) & (yy < 1505)).astype(np.float32), 2)[..., None]
+    out = out * gapc + np.maximum(out, BASE) * (1 - gapc)  # never darker than the room (no box), but the gap is hers
     return out, np.exp(-r2 / (2 * 60.0 ** 2))[..., None]
 
 
 N5J, NEAR_J = diya_only(A["N5j"], M_J)
-N5M, NEAR_M = diya_only(A["N5m"], M_M)
+N5M, NEAR_M = diya_only(A["N5m"], M_M, XM)
 JM = {i: diya_only(raw("N5j", (MJ[0], MJ[1][i])), M_J)[0] for i in range(4)} if MJ else {0: N5J}
 
 # ---------------------------------------------------------------- Beta's line: N5g-r (relief) with its mouths
 if HAS_R:
     _R = raw("N5g-r")
     M_R = gaussian_filter((np.abs(_R - BASE).max(2) > 10).astype(np.float32), 4)[..., None]
-    M_R = M_R * gaussian_filter((yy > 1450).astype(np.float32) * (xx > 1050), 8)[..., None]  # his face and hands only
+    M_R = M_R * gaussian_filter(((yy > 1600) & (yy < 1960) & (xx > 1150)).astype(np.float32), 8)[..., None]  # his face only
     RM = {i: raw("N5g-r", (MR[0], MR[1][i])) if MR else _R for i in range(4)}
 else:
     M_R, RM = None, None
 
 # ---------------------------------------------------------------- the leaf edge (norm px, on the latch side)
-X0, XI, XJ, XM = 770.0, 820.0, 935.0, 915.0
-LEAF = ((yy >= 420) & (yy < 1500)).astype(np.float32)[..., None]
+LEAF = ((yy >= 420) & (yy < 1540)).astype(np.float32)[..., None]
 
 
 def door_slide(gap_plate, leaf_plate, x_leaf0, xe, x_right=1215.0):
@@ -380,7 +384,7 @@ def main():
     with open(OUT / "s5-v3-mouths.txt", "w") as fh:
         for fi in range(f0, f1):
             t = fi / FPS
-            if LEAN[1] <= t < BEND[0]:
+            if LEAN[1] <= t < G(S["be"]):
                 fh.write(f"{fi} {t:.3f} N5j {mouth_at('N5j', t)}\n")
             elif HAS_R and G(S["be"]) <= t < BACK[1]:
                 fh.write(f"{fi} {t:.3f} N5g-r {mouth_at('N5g-r', t)}\n")

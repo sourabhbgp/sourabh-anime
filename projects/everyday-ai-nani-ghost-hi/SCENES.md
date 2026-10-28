@@ -28,7 +28,7 @@
 # SEE: he slowly lowers the phone onto his chest, staring at the ceiling. No line.
 # HOLD 1.0
 # VOICE: Mummy, off screen, from the kitchen, busy.
-[MUMMY, cheerful, fast] Beta, utho! Kab se phone kar rahi hoon. Jhalar lagani hai! (Son, get up! I've been calling you for ages. The lights need putting up!)
+[MUMMY, cheerful, fast] Sourabh, utho! Kab se phone kar rahi hoon. Jhalar lagani hai! (Sourabh, get up! I've been calling you for ages. The lights need putting up!)
 [BETA, plain, fast] Aa raha hoon! (Coming!)
 
 # ===== S3. His day (21.0 to 24.0) =====
@@ -60,44 +60,44 @@
 # SEE: the door shuts. The strip of light goes dark: she has gone to bed.
 # HOLD 0.8
 
-# ===== S6. She calls again (37.0 to 48.0) =====
-# SEE: dark. His phone, on his chest, lights up: INCOMING CALL, "Nani". He stares at it. It keeps ringing.
-# SOUND: the same ringtone as the dream. Rain starts on the window.
-# HOLD 1.5
+# ===== S6. The call: nobody speaks (Sourabh 2026-10-29: the ghost does not talk) =====
+# SEE: dark. His phone, face down on his chest, buzzes; he turns it over: INCOMING CALL, "Nani". He stares at it.
+# SOUND: the same old telephone bell as the dream. Rain starts on the window.
 # SEE: the number that was switched off this morning. His thumb shakes; he answers. Phone at his ear.
 [BETA, nervous, slow] [gulps] Hello...? Kaun? (Hello...? Who's this?)
-# SOUND: on the line: crickets (her courtyard), a slow breath, one soft clink of glass bangles.
-# HOLD 1.2
-# VOICE: phone only (filter at the mix). Her own voice: hesitant, polite, voiced, not whispered. Pauses at the dots.
-#   Her only line: reel six's "kuch din" has shrunk to one night.
-[NANI, hopeful, slow] Beta... is baar... bas ek raat ke liye... aa jaaun? (Dear... this time... just for one night... may I come?)
-# SEE: his face drains. The line cuts: three beeps. He turns toward his door to call out.
-[BETA, scared, fast] [breathless] Mumm... (Mum...)
+# SOUND: on the line nobody speaks: slow breathing, one clink of glass bangles, a faint crackle, a low hum.
+[BETA, scared, slow] [whispering] Hello...? (Hello...?)
+# SOUND: the breathing comes closer to the phone.
+# SEE: he cuts the call and drops the phone on his chest.
 
-# ===== S7. The dream comes true (about 8 s) =====
-# The hook's dream already used the door gap, the footsteps, the bangles and her eye. The night body does NOT replay
-#   them as a peek ritual; it calls back the dream in ONE beat, so he (and we) realise the dream is happening for real.
-# SOUND: cutting off his "Mumm...": silence. Then, slow, the SAME door creak as in his dream.
-# SEE: his door, from his bed (the dream's exact camera, now with him in the foreground): it opens by itself a hand's
-#   width, exactly like the dream, and stops. Black gap.
-# HOLD 1.5
-# SEE: his face, lit by the phone: he knows this.
-# SOUND: three soft knocks on the open door's edge, with the chime of glass bangles. Then nothing. Rain stops.
-#   Near silence, about 2 s: only his breath.
+# ===== S7. The knocking =====
+# SOUND: one slow knock on his door. Another. Faster, harder, until it is pounding. The door stays shut (no creak).
+#   Then it stops dead. Silence. Then ONE soft knock with a glass-bangle chime (a grandmother's gentle knock).
+# SEE: the door shut (S5 master); his face frozen in the dark.
+# SEE: the small warm glow under his door (the diya Mummy left) flickers and goes out. Dark.
+# SOUND: the rain stops. Near silence, about 2 s: only his breath.
 # HOLD 2.0
 
-# ===== S8. Behind him (59.0 to 63.5) (Sourabh's beat: the reflection) =====
-# SEE: he gets up, pushes the door shut with shaking hands, and turns toward his desk, lifting the phone torch. The beam hits the monitor's black
-#   glass: in it, behind him, on the edge of his bed, a seated figure.
-# SOUND: ONE hit. Then room tone only.
+# ===== S8. The peeks (about 14 s) (Sourabh 2026-10-29: the reference short's pattern) =====
+# After the pounding stops and the diya dies. Each peek she is CLOSER, the third time GONE, then she is on HIS side.
+# SEE: he gets up, terrified, and creeps to his door (hard cut, no walk), hand on the handle.
+[BETA, scared, slow] [whispering] Mummy...? ...Mummy... (Mum...? ...Mum...)
+# SEE: PEEK 1 (POV through the crack, the door edge black on the left): the dark corridor; at the far end something
+#   stands: unclear, a pale shape, long loose hair. He shuts the door.
+# SOUND: the horror drone starts rising. Room tone, his breath.
+# SEE: PEEK 2: it is CLOSER, halfway down the corridor, still not clear (grey skin, hair, an old saree, in shadow).
+# SOUND: one bangle clink. He shuts it fast. The drone climbs.
+# SEE: PEEK 3: the corridor is EMPTY.
+# SOUND: the drone drops away: about 2 s near silence.
+# SEE: he shuts the door slowly and turns round: she is RIGHT IN FRONT OF HIM, inside his room, close: grey skin,
+#   milky white eyes, hair loose, her old saree, red bangles (the only close face in the body; no gore, no teeth).
+# SOUND: ONE hit.
 # HOLD 1.0
-# SEE: he turns. Nani sits on the very edge of his bed, small in the frame (about a third), lit only by the torch: still,
-#   seated, no lunge, no eye close-up (nothing like the dream). Her dusty faded BLUE ZIP BAG from reel six (cobwebs on it, as
-#   under her charpai) on her lap, both hands on its handles.
-# HOLD 2.5
+# SEE: black, a beat.
 
 # ===== S9. The guest (63.5 to 75.0) =====
-# SEE: wide, from the side: him at the desk, her on the bed edge. She does not move toward him. She sits the way an old
+# SEE: from black: she now sits on the very edge of his bed, the dusty blue zip bag on her lap, small in the frame;
+#   him against the door. Wide, from the side: him at the door, her on the bed edge. She does not move toward him. She sits the way an old
 #   relative sits the minute she arrives in someone's house: back straight, on the very edge, bag on her lap, waiting to
 #   be asked. Close: her face, the small unsure smile from reel six.
 # HOLD 3.0

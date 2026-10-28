@@ -434,3 +434,93 @@ LUFS, -1.4 dBTP. Beta is N5g's frozen dark figure throughout the door shots: onl
   closed through the breath; strip checked).
 - Back on the door 6 frames before the thud: the leaf slides shut, ending on the thud (63.19); the glow under the door
   slides away and fades with her steps.
+
+# S5 v3, out/s5-v3.mp4 (2026-10-29): one drawing, the diya at the threshold; audio upto-s5-audio-v8 (approved) as is
+
+`render_s5v3.py` on mix_s5_v8's clock (S5 at 46.02). 66.0 s, -14.6 LUFS, -1.4 dBTP. The whole scene is N5g (padded
+320 px right, 300 px down, the pads blurred into shadow) with door states, light and his face composited, one camera:
+- Masks clipped to the door, the gap column and the floor wedge (no old lit phone, no haze); the gap column is always
+  the state's own (no shut handle floating in it). Her glow under the door is ADDED light (N5h - N5g above 6 levels)
+  inside the strip: a faint flicker from step 3, growing from step 4, the feet sliding in on steps 5 and 6.
+- The creak: N5g's own leaf (handle included) slides with an eased edge to N5i's gap; N5i's face cold and dark except
+  the flame. The reveal (0.5 s before her line): a cross-dissolve of the door region to N5j graded to diya-only light
+  (a warm pool round the flame, falling off fast; her face at N5i's exposure; never darker than the room); the push to
+  1.30 on her face; mouths-N5j (capped at medium); the flicker only near the flame.
+- His line: no close-up; an eased zoom to 1.30 on N5g's angle, his face at frame (600, 1100) (inside the safe zones),
+  the door with her still visible above-left; N5g-r's face only + mouths-N5g-r (capped at medium, closed through the
+  breath).
+- The diya: from his line's end the camera eases back to the door framing; she bends (N5j -> N5m dissolve, graded the
+  same way), the diya down on the clink (63.64); the leaf slides shut over her ending on the thud (64.39); after it
+  N5n's small steady glow stays under the door while her own glow slides off and fades with her steps.
+- Framing: on the door shots his face sits at frame (680, 1250); the white top line (the drawings' border rows) and
+  the drop under his eye cleaned.
+Frames: every S5 frame changes smoothly (largest frame difference 6.9 during the eased push onto his face; no pops,
+no swapped door states, no double handle); both mouth strips checked frame by frame.
+
+# s5-v4 (2026-10-29): no padding anywhere; S2 v3 + S5 v4 + QA s5 v3
+
+`out/s5-v4.mp4` = hook v11.9 + S2 v3 (`render_s2v3.py`) + S3/S4 v2 + S5 v4 (`render_s5v4.py`), audio
+upto-s5-audio-v8 (approved) as is. 66.0 s, -14.6 LUFS, -1.4 dBTP.
+- Padding audit (Sourabh: "half the frame looks blur"): stretched fill was visible in S2 Y8 (20.80 to 24.15), Y5
+  (26.35 to 29.15), Y6/Y7 (29.15 to 36.70) and all of S5. Now: Y8 and Y5 framed inside their own pixels; Y6/Y7 on
+  Y6-ext/Y7-ext as drawn (no paste-back seam), zoom x1.08 with the bottom kept above the original's edge (their
+  outpainted bottom-right blankets differ); S5 on N5g-ext at N5g's scale (N5g's pixels at 0,0; the composites land
+  on the same pixels). Hook, S3, S4: inside real pixels already.
+- QA s5 v3: no dissolves showing two Mummies: N5i holds to her first breath, then a hard cut to N5j (matched
+  exposure); a hard cut to N5m on the clink. His relief face (N5g-r) held to the end of S5. Her glow under the door
+  fades over 9 frames as the door opens. The threshold diya: N5n's glow (moved under the gap where N5m sets it down)
+  from the clink, unbroken through the close and after; the light through the gap onto the floor narrows with the
+  closing leaf. Her moving glow no longer leaves after the thud (she has set her diya down).
+Frames: S5 frame differences only from the eased camera moves and the two hard cuts; checked around the creak,
+the reveal, the clink, the close and the thud frame by frame.
+
+# s5-v5 (2026-10-29): QA s5-v4 + S2 audio v3 (+0.33 s)
+
+`out/s5-v5.mp4` (66.3 s, -14.6 LUFS, -1.4 dBTP) = hook v11.9 + S2 v4 (`render_s2v4.py`, clock of mix_s2_v3: "Aa raha
+hoon!" from 34.81, S2 to 37.03; Y7 = Y6-ext's plate with Y7's head composited in a feathered ellipse, so the room, the
+chair and towel, the curtain light and his hand hold on the cut) + S3/S4 v3 (`render_s34v3.py`, +0.33 s) + S5 v5
+(`render_s5v5.py`, S5 from 46.33): the reveal a real cut on her first word (57.6) straight into the tight framing; the
+gap column clipped to y 446..1496 (the lintel and the threshold); the close slides N5m's own leaf and settles on N5g's
+shut leaf in its last 3 frames (no handle pop); she withdraws: a cut to N5o (the diya alone at the threshold, its
+floor light matched to N5m's) 0.2 s after the clink, the door closes over it; N5g-r's warm rim graded down by half.
+Audio `out/upto-s5-audio-v9.wav` (approved) as is.
+
+# S6 v1, out/s6-v1.mp4 (2026-10-29): s5-v5 + S6 (to the first knock, 82.99); S7 waits for audio s67-v6
+
+`render_s67.py` on mix_s67_v5's clock (S6 from 66.30; `--until 82.99`), audio `upto-s7-audio-v5` up to there.
+N6a/N6b/N6c are edits of N5g-ext (room within 1 level), normalised like S5's plate: one camera with S5; the
+threshold glow (S5's GLOW_N) stays under the door. 66.30 S5's last state, the phone buzzing under his hand (a 1 px
+tremble on the pulses); 68.00 on the bell N6a (phone turned over, lit); 69.30 to 71.55 PVn with our own incoming-call
+screen ("Incoming call", "Nani", her photo, red/green); N6a; 71.85 he answers: N6b, an eased push to his face (1.30,
+face at frame 600, 1100); mouths-N6b on "Hello...? Kaun?" (closed through the gulp and the pause) and the whispered
+"Hello...?" (strip checked frame by frame), closed through the breathing; 82.14 the drop: N6c (head to the door, mouth
+closed), the camera eases back to the door framing. Ready for S7 (knocks/slams with the door jolt, gap flicker, the
+glow dying) on v6's clock.
+
+# s7-v1 (2026-10-29): everything through S7 (94.8 s)
+
+`out/s7-v1.mp4` = hook v11.9 + S2 v4 + S3/S4 v3 + S5 v6 + S6/S7 v2 (`render_s67.py` on mix_s67_v7's clock), audio
+`upto-s7-audio-v7` (approved). S7: the one soft bangle knock (1 px door jolt); the breath behind the door with a very
+slow creep toward it; fourteen slams, the door region jolting 2 to 4 px and the frame 1 to 2 px on each, a hairline
+of light at the latch gap on the three cracks; the dead stop: the camera dead still; the threshold glow flickers and
+dies at 91.85; his frozen face (N6c, mouth closed). QA s5-v5: N5m on the clink, a 0.4 s cut away to his relieved
+face, back on N5o with the door closing (no same-framing vanish); the handle settles over 6 frames; his rim back to
+the drawn orange; Y7's floating lower-lip shadow removed from mouths-Y7-1/2 (originals in mouths/Y7/backup-*).
+Audio note: the approved WAV is -1.4 dBTP, but its soft-clipped slams overshoot in AAC (+0.4 dBTP at 256k, +1.0 at
+320k). The muxed audio passes one oversampled limiter at -3 dBFS sample peak first (`out/s7-v1-audio-master.wav`):
+the MP4 measures -14.9 LUFS, -1.8 dBTP (the slams' peaks a little lower; nothing else touched).
+
+# s7-v2 and s8-v1 (2026-10-29)
+
+`out/s7-v2.mp4` (94.8 s, audio upto-s7-audio-v7b: -14.7 LUFS, -1.4 dBTP) via `render_s67v3.py` (QA s7-v1): no door-leaf
+move: every slam is a whole-frame shake growing 3 to 8 px and decaying over 4 frames, the threshold glow jumping +50%;
+the crack light warm amber, strongest at the floor; on the bell straight to the PVn insert, then N6a held to the
+answer; through the breathing on the line N6b reaction states (face only, on N6b): a swallow as the breath begins, eyes
+to the door on the bangle clink (his whisper on that face), a blink as the breath answers, a swallow as it comes closer;
+the dropped phone's screen dims out before the glow dies.
+`out/s8-v1.mp4` (109.5 s, audio upto-s8-audio-v2: -14.8 LUFS, -1.3 dBTP) via `render_s8.py` on mix_s8_v2: B8 with a
+push in to his face (2.35) by the whisper, mouths-B8 (capped at medium, strip checked); each peek a quick crack opening
+(0.35 s, the dark door edges sliding apart) with a slow push into the corridor (P8a far, P8b closer, P8c empty); on peek
+3 the camera drifts left then right (he looks around), stills on his relief breath, the black door edge sweeps in from
+the left (0.28 s); the hit: hard cut to R8v2 (her full face), a 5 px jolt and a fast tiny push-in, held 1 s; black to
+the end.

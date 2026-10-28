@@ -1,5 +1,24 @@
 # State
 
+## 2026-10-29 (night): reel seven "Is Baar Aa Jaaun?" (Nani ghost): built through S8, PAUSED for the night
+
+- Branch `reel/07-nani-ghost`, worktree ~/Desktop/sourabh-anime-reel07. Script: `projects/everyday-ai-nani-ghost-hi/SCENES.md`
+  (v4 + many scene-by-scene changes; his notes in `LEARNINGS.md`). Story picked from 12 blind angles (`story/angles/`).
+- Latest render: `out/s8-v2.mp4` (1:49, hook + S2 to S8). Sourabh: "better, we will improve tomorrow". QA on it:
+  `reviews/qa-s8-v2.md` (was running at pause). Watch: her figure in peeks 1-2 may now be too dark on a phone.
+- Hook = his dream (v11.9; old v10.2 hook replaced): one frame, door opens a hand's width, shadow flashes, footsteps,
+  her eye in the gap, bell; J-cut ring into the morning; call log Mummy 8:04 / Nani 3:12 AM.
+- Approved audio per scene (media/voice/*/NOTES.md, out/*-audio-*.wav): S2 v3 ("Sourabh, utho!" = the name's one use),
+  S5 v8, S6+S7 v7b (the ghost does NOT speak; silent call, soft knock, breaths, 14 slams), S8 v2 (three peeks, relief,
+  door closing, one-eye reveal from behind the door). ElevenLabs about 2,288 characters left.
+- Build: `hook-test/v11/` (render_*.py, mix_*.py, NOTES.md), art `media/art/hook11/` (ART-MAP "Hook v11" results).
+  Agents this session: art (ChatGPT, qyg7uh8ij), sound/voice, builder, QA (reel-qa) per render.
+- Rules learned (also in LEARNINGS and the reel-art skill): same shot = edits of one master frame; never stretch
+  padding (outpaint); real scale vs the door; close ChatGPT tabs; dark night grade; no words for the ghost.
+- NEXT: Sourabh's notes on s8-v2 (darkness, readability), then S9 (the guest: "Aa... aa jaiye, Nani. Aaram se
+  baithiye."; the diya relights), S10 (morning, Mummy's dream line), S11 (narrator), each script -> audio -> picture
+  -> QA -> him; then full QA, cover, caption. The walking "follow" CTA idea is parked for a later test.
+
 ## 2026-10-27: reel seven "Nani ghost" (branch `reel/07-nani-ghost`, worktree ~/Desktop/sourabh-anime-reel07): HOOK LOCKED
 
 - Horror experiment: the hook was built and tested before any script. LOCKED by Sourabh: `projects/everyday-ai-nani-ghost-hi/out/hook-test-v10.2.mp4`
