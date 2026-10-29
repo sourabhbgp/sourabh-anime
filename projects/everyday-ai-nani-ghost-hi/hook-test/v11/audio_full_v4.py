@@ -35,6 +35,13 @@ t4 = np.arange(len(s4eq)) / SR
 g4 = np.interp(t4, [0, 0.8, 3.2, 3.4, 99], [0.3, 10 ** (-4 / 20), 10 ** (-4 / 20), 1.0, 1.0])
 k4 = 1927824  # S4 stem position in the base (sample-exact: 40.163 s, measured by correlation 1.0)
 a[k4:k4 + len(s4eq)] = s4eq * g4[:, None]
+# Sourabh 2026-10-30: he is not using his phone in S5: Mummy's "Phone rakho," (56.38-57.62) is replaced by the room
+# tone just before her line (54.95-56.35, its last 1.24 s), 40 ms crossfades; her line is now "So jao. Kal Diwali hai."
+c0, c1, xf = int(56.38 * SR), int(57.62 * SR), int(0.04 * SR)
+fill = a[c0 - (c1 - c0) - int(0.03 * SR):c0 - int(0.03 * SR)].copy()
+w = np.ones(c1 - c0)
+w[:xf], w[-xf:] = np.linspace(0, 1, xf), np.linspace(1, 0, xf)
+a[c0:c1] = a[c0:c1] * (1 - w)[:, None] + fill * w[:, None]
 # sound review #7: the S6 phone bell was louder than the hit: -2.5 dB over the rings (70.15 to 73.55, 0.1 s ramps)
 k0, k1, r = int(70.15 * SR), int(73.55 * SR), int(0.1 * SR)
 gb = np.full(k1 - k0, 10 ** (-2.5 / 20))

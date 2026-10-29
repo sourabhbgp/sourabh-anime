@@ -54,7 +54,7 @@
 # SOUND: the handle; the creak; nothing else.
 # HOLD 1.2
 # SEE: it is Mummy, sleepy, her dupatta over her shoulder, her face lit by the corridor light. Ordinary.
-[MUMMY, tired, normal] Phone rakho, so jao. Kal Diwali hai. (Put the phone down, go to sleep. Tomorrow is Diwali.)
+[MUMMY, tired, normal] So jao. Kal Diwali hai. (Go to sleep. Tomorrow is Diwali.)  # 2026-10-30: "Phone rakho," cut (he is not on his phone)
 # SEE: Beta, caught, breathes out.
 [BETA, plain, fast] Haan Mummy. (Yes, Mummy.)
 # SEE: the door shuts. The strip of light goes dark: she has gone to bed.
