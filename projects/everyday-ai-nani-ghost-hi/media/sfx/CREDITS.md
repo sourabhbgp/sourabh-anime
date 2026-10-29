@@ -1,4 +1,3 @@
 - Music: "Nu Flute" by Kevin MacLeod (incompetech.com), CC BY 4.0, http://creativecommons.org/licenses/by/4.0/ (M1 morning, M5 callback; replaced Ishikari Lore). File media/sfx/score/m1/src/Nu Flute.mp3
 - Music: "Unseen Horrors" by Kevin MacLeod (incompetech.com), CC BY 4.0, http://creativecommons.org/licenses/by/4.0/ (M2, S5 steps). File media/sfx/score/m2/src/Unseen Horrors.mp3
-- Music: "Long Note Four" by Kevin MacLeod (incompetech.com), CC BY 4.0, http://creativecommons.org/licenses/by/4.0/ (M3, time passing + the call). File media/sfx/score/m2/src/Long Note Four.mp3
 - Music: "Gathering Darkness" by Kevin MacLeod (incompetech.com), CC BY 4.0, http://creativecommons.org/licenses/by/4.0/ (M4, S8 peeks). File media/sfx/score/m2/src/Gathering Darkness.mp3
