@@ -26,6 +26,20 @@ def rd(f):
 
 a = rd("out/kaun/full-audio-v3-kaun-c.wav")
 s4 = rd("out/s4-audio-v2.wav")
+# sound review #5: S4's crickets came in 10 dB hot on the dissolve and shrill (3-6 kHz): S4 rebuilt from its stem with a
+# 0.8 s rise (from 30%), -4 dB up to the wick moment (back to 0 dB by 3.4 s), a 3 dB cut at 4.5 kHz
+from scipy.signal import iirpeak, lfilter  # noqa: E402
+_b, _a = iirpeak(4500, 1.2, fs=SR)
+s4eq = s4 - 0.29 * lfilter(_b, _a, s4, axis=0)  # -3 dB at 4.5 kHz
+t4 = np.arange(len(s4eq)) / SR
+g4 = np.interp(t4, [0, 0.8, 3.2, 3.4, 99], [0.3, 10 ** (-4 / 20), 10 ** (-4 / 20), 1.0, 1.0])
+k4 = 1927824  # S4 stem position in the base (sample-exact: 40.163 s, measured by correlation 1.0)
+a[k4:k4 + len(s4eq)] = s4eq * g4[:, None]
+# sound review #7: the S6 phone bell was louder than the hit: -2.5 dB over the rings (70.15 to 73.55, 0.1 s ramps)
+k0, k1, r = int(70.15 * SR), int(73.55 * SR), int(0.1 * SR)
+gb = np.full(k1 - k0, 10 ** (-2.5 / 20))
+gb[:r], gb[-r:] = np.linspace(1, gb[0], r), np.linspace(gb[0], 1, r)
+a[k0:k1] *= gb[:, None]
 tail = s4[int(3.8 * SR):int(5.0 * SR)]
 i = int(round(S4S5 * SR))
 # QA full-v4 B#1: the tail came in 12 dB over S4's dying end in one sample (a tick): matched to the level of S4's last

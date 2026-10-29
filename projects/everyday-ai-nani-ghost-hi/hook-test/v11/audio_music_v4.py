@@ -33,7 +33,7 @@ ALL = {c[0]: c for c in [
     ("M4", "m2/src/Gathering Darkness.mp3", 20.0, 100.96, 108.06, 1.0, 0.0, -33.0, -20.0, 0.0),
     ("M5a", "m1/src/Nu Flute.mp3", 0.0, 127.51, 135.80, 1.5, 1.5, -27.0, -27.0, -9.0),
     # Sourabh (horror catalogue page): Unseen Horrors under S9 (Nani unzipping the bag), cut dead before her snap
-    ("M6", "m2/src/Unseen Horrors.mp3", 0.0, 113.60, 122.50, 2.0, 0.0, -30.0, -24.0, -6.0),
+    ("M6", "m2/src/Unseen Horrors.mp3", 0.0, 113.60, 122.50, 2.0, 0.0, -30.0, -24.0, -11.0),  # sound review #6: -11 under his call
     ("M5b", "m1/src/Nu Flute.mp3", 8.0, 139.68, END, 1.0, 1.5, -30.0, -30.0, -8.0),
 ]}
 
@@ -65,10 +65,16 @@ for name, ids in SETS.items():
             # QA full-v4 A#4: the flute (M1/M5) ducked under the room sound too (22 dB under the voices, lost on a
             # phone): it now ducks only on the loud voice lines; M3 keeps the wide duck (the phone bell, his lines)
             lo, span = {"M1": (-16.0, 8.0), "M5a": (-16.0, 8.0), "M5b": (-16.0, 8.0), "M6": (-24.0, 10.0)}.get(cid, (-30.0, 12.0))
-            g *= 10 ** (dk * np.clip((edb[i:i + L] - lo) / span, 0, 1) / 20)
+            act = np.clip((edb[i:i + L] - lo) / span, 0, 1)
+            if cid in ("M1", "M5b"):  # sound review #1: hold the dip through pauses under 2 s, come back up over ~1.5 s
+                act = uniform_filter1d(maximum_filter1d(act, int(2.0 * SR)), int(1.5 * SR))
+            g *= 10 ** (dk * act / 20)
+        if cid == "M1":  # sound review #2: Mummy's far "Sourabh, utho!" (29.2-35.6): a fixed extra -9 dB, 0.5 s ramps
+            tt = a + np.arange(L) / SR
+            g *= 10 ** (np.interp(tt, [29.2, 29.7, 35.1, 35.6], [0, -9, -9, 0]) / 20)
         mus[i:i + len(m)] += m * g[:len(m), None]
     pre = P / f"out/_v4{name}.wav"
-    wavfile.write(pre, SR, ((base + mus) * 10 ** (0.7 / 20)).astype(np.float32))  # +0.7 dB global: near -14 LUFS, AAC TP under -1
+    wavfile.write(pre, SR, ((base + mus) * 10 ** (1.1 / 20)).astype(np.float32))  # +1.1 dB global (after the sound-review trims): about -14.6 LUFS, AAC TP under -1
     out = P / f"out/full-audio-v4-{name}.wav"
     subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-i", str(pre), "-af",
                     "aresample=192000,alimiter=limit=0.79:level=disabled:attack=1:release=150,aresample=48000",
