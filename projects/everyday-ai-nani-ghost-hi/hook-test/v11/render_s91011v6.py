@@ -350,9 +350,13 @@ YA, YC, Y1 = (day_soft(rgb(n)) for n in ("YA", "YC", "Y1"))
 _my = json.loads((ART / "mouths/Y1/box.json").read_text())["box"]
 Y1T = {i: day_soft(with_mouth("Y1", i, _my)) for i in range(4)}
 S10B = day_soft(rgb("S10b"))
+S10B_SIT = day_soft(rgb("S10b-sit")) if (ART / "S10b-sit-hd.png").exists() else None  # he sits up on the bed edge
 YCL, YCR = day_soft(rgb("Y1-confusedL")), day_soft(rgb("Y1-confusedR"))
-YCLM = day_soft(with_mouth_on("Y1-confusedL", "Y1", 0, _my))  # v5: closed lips in silence
-YCRM = {i: day_soft(with_mouth_on("Y1-confusedR", "Y1", i, _my)) for i in range(4)}
+# Sourabh on full-v4b: on waking he looks NORMAL (not terrified, surprised or confused): Y1-normal (ART-MAP)
+_YN = "Y1-normal" if (ART / "Y1-normal-hd.png").exists() else "Y1"
+_YS = "Y1n" if (ART / "mouths-Y1n-0.png").exists() else "Y1"  # the calm mouth sheet for the normal face
+YCLM = day_soft(with_mouth_on(_YN, _YS, 0, _my))  # closed lips in silence
+YCRM = {i: day_soft(with_mouth_on(_YN, _YS, i, _my)) for i in range(4)}
 S10CN = "S10c-open" if has("S10c-open") else "S10c"
 S10C = day_soft(rgb(S10CN))
 FACE_Y = (780.0, 1250.0)
@@ -425,6 +429,8 @@ def frame_at(t):
     if t < S11:                                               # ---------------- S10
         t_breath = S10 + M.T_BREATH + 0.05
         t_open = S10 + M.T_BREATH + 0.70
+        if S10 + M.T_BETA + 2.15 <= t < S10 + M.T_STEPS[0] and S10B_SIT is not None:  # he sits up, about to go out
+            return view(S10B_SIT, 1.06, 870, 1100), "day"
         if t < S10 + M.T_STEPS[0]:
             if t < t_breath:
                 return y_cam(t, YA), "day"
@@ -435,7 +441,7 @@ def frame_at(t):
         if t < S10 + M.T_SWELL:
             u = ease((t - S10 - M.T_STEPS[0]) / (M.T_SWELL - M.T_STEPS[0]))
             return view(S10B, 1.06 + 0.03 * u, 870, 1100), "day"
-        u = ease((t - S10 - M.T_SWELL) / 3.0)
+        u = ease((t - S10 - M.T_SWELL) / 2.0)  # Sourabh: the camera slowly finds the bag, then STAYS on it
         z = 1.0 + 0.12 * u
         cx, cy = at(S10C, z, (560.0, 1290.0), (540, 1050))
         return view(S10C, z, 720 + (cx - 720) * u, 1280 + (cy - 1280) * u), "day"

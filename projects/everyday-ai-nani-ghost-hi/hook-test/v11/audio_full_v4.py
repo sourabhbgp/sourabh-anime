@@ -14,7 +14,7 @@ import numpy as np
 from scipy.io import wavfile
 
 P = Path(__file__).resolve().parents[2]
-SR, S4S5, S11 = 48000, 45.1667, 139.68
+SR, S4S5, S11 = 48000, 45.1667, 140.68  # S10 +1.0 s (the sit hold)
 
 
 def rd(f):
@@ -68,7 +68,7 @@ from scipy.signal import butter, sosfilt  # noqa: E402
 rng = np.random.default_rng(7)
 _bp = butter(2, [60, 400], "bandpass", fs=SR, output="sos")
 # QA full-v4 C#7: also the black beat before S9 (S8's black, about -110 dBFS) gets the same floor
-for t0, t1 in ((144.48, 145.23), (112.83, 113.30)):
+for t0, t1 in ((S11 + 4.80, S11 + 5.55), (112.83, 113.30)):  # (S11-relative: before Nani's swell)
     n0, n1 = int(t0 * SR), int(t1 * SR)
     nz = sosfilt(_bp, rng.normal(0, 1, (n1 - n0, 2)), axis=0)
     nz *= 10 ** (-66 / 20) / np.sqrt((nz ** 2).mean())
