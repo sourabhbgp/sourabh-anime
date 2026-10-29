@@ -26,7 +26,7 @@ from grade_night import grade  # noqa: E402
 
 W, H_, FPS = 1080, 1920, 30
 PARTS = [("hook-test-v12bc", 598), ("s2-v5", 487), ("s3-v3", 120), ("s4-v4", 150), ("s5-v10", 599), ("beat-v2", 105),
-         ("s67-v7", 855), ("s8-v7", 483), ("s9-v5", 428), ("s10-v5", 365), ("cta-v4", 402)]
+         ("s67-v8", 855), ("s8-v8", 483), ("s9-v6", 428), ("s10-v6", 365), ("cta-v4", 376)]
 G0, G1 = 1355, 3396          # night grade, inclusive
 C1, C2 = 1205, 1355          # S3/S4 and S4/S5 cuts (first frame of the new shot)
 P1, D1, Z1, A1 = 45, 24, 0.18, (0.86, 0.30)

@@ -22,3 +22,10 @@ Context: latest render out/full-v3d.mp4 (or full-v3c.mp4). He decides all trims 
    lit itself); make the way in and out smooth. Preview `hook-test/v11/trans_s4_preview.py` -> `out/s4-trans/index.html`:
    push into the window light + 0.8 s dissolve to the sunlit wall; push into the diya + 1.2 s fade through black into S5;
    S4's far crickets 1.2 s under S5's start. APPROVED (Sourabh: "new one looks better"). Final render: keep the diya centred in the last push (it drifts right in the preview).
+
+## Notes on full-v4 (Sourabh, 2026-10-29 21:25)
+10. Reduce the pause before "follow karo" further.
+11. After he wakes up at the end (after fainting): no background music.
+12. S8 door (01:38): the hand gripping the door lever: wrong physics; also the other door shot (lever hand). Fix the art.
+13. S6 call (phone at ear): a few frames are wrong (the picture shifts between frames / wrong mouth); check the whole scene.
+He asked why QA missed these: hands were never zoomed at full size on these shots; registration shifts were not checked.

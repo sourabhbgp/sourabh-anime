@@ -41,6 +41,10 @@ k0, k1, r = int(56.28 * SR), int(59.95 * SR), int(0.12 * SR)
 g = np.full(k1 - k0, 10 ** (-3 / 20))
 g[:r], g[-r:] = np.linspace(1, g[0], r), np.linspace(g[0], 1, r)
 a[k0:k1] *= g[:, None]
+# Sourabh on full-v4: S9 has ONE stammered "Nani...?" (nani3-b) and the zip 6 dB down (media/voice/s910/mix_s910_v3.py)
+s910 = rd("out/s910-audio-v3-nani3-b.wav")
+j9 = int(round(113.244333 * SR))
+a[j9:j9 + len(s910)] = s910[:len(a) - j9]
 s11 = rd("out/bachcho/s11-audio-g1.wav")
 j = int(round(S11 * SR))
 a = np.concatenate([a[:j], s11])

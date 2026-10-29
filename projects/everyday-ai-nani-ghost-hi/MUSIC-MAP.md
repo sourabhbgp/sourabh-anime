@@ -48,3 +48,6 @@ more = M1 M2 M3 M4 M5a M5b; less = M1 M3 M5a M5b. On full-audio-v3 (old door lin
 
 ## M1 + M5 CHANGED (Sourabh): Ishikari Lore sounded Japanese -> Kevin MacLeod "Nu Flute" (his first option)
 Same placements (M1 19.93-41.73; M5a 127.51-135.80; M5b 139.68-end, track from 8 s). Full versions rebuilt.
+
+## After full-v4 (Sourabh): M5a OUT (no music after he wakes); M6 = Unseen Horrors under S9 (113.60-122.50, cut
+before the snap; picked from out/music-horror/index.html). Sets: LESS = M1 M3 M6 M5b; MORE = M1 M2 M3 M4 M6 M5b.

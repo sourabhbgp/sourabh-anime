@@ -131,8 +131,8 @@ def pill(text):
 
 PILLS = [(k, pill(k.upper())) for k in ("share", "comment", "follow")]
 RIGHT = 1004          # the pills' right edge in frame px (Instagram's icon column starts lower, at about y 1050)
-PILL_Y = {"share": 1195, "comment": 1308, "follow": 1415}  # v4 (QA C#3/#4): smaller, higher: clear of the card and
-PILL_S = 0.82                                               # of Instagram's caption zone (below y 1500)
+PILL_Y = {"share": 1190, "comment": 1310, "follow": 1430}  # Sourabh: equal, visible gaps (120 px pitch, ~25 px gap)  # v4 (QA C#3/#4): smaller, higher: clear of the card and
+PILL_S = 0.72                                               # of Instagram's caption zone (below y 1500)
 # (her eye at about y 570, the card about y 750 to 1110; the last pill ends above y 1560, clear of the caption)
 
 
@@ -144,7 +144,7 @@ def overlay(f, t):
             continue
         u = min(1.0, (t - t0) / 0.36)
         s = PILL_S * (0.8 + 0.2 * (1 + 2.70158 * (u - 1) ** 3 + 1.70158 * (u - 1) ** 2))  # back.out(1.5)-like
-        dy = 50 * (1 - u)
+        dy = 25 * (1 - u)  # a shorter slide: the FOLLOW pop stays above the caption zone
         q = p.resize((max(1, round(p.width * s)), max(1, round(p.height * s))), Image.LANCZOS)
         if u < 1:
             al = np.asarray(q).copy()

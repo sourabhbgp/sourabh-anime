@@ -28,6 +28,17 @@ Write this table first, in the art brief or ART-MAP, and count:
   "keep the frame same"). Different shots (wide, close, another place) can still share a 2x2 grid. Plan which shots
   are masters and which are edits in the image plan, so all scenes can be planned at once.
 
+## Animating anything that moves (in-betweens in ONE image)
+
+Sourabh's method (2026-10-28 head turn; restated 2026-10-29 for a door lever, "use it wherever anything moves"):
+- Give ChatGPT the START frame and the END frame (and a MIDDLE key for a big move) of the part that moves, cropped from our
+  shot, and ask for ALL the in-between frames in order in ONE image (a 4x2 grid of the same crop). Never draw the frames
+  one by one in separate images: they will not line up. PROVEN (head turn, reel seven lever)
+- We cut the grid, scale each frame back, align it to the start key on a part that must not move (door plate, background),
+  and paste only the moving region over the one fixed plate, on twos, eased. PROVEN
+- The middle frames go by fast: lower quality there does not matter; the start and end keys must be clean. PROVEN (his words)
+- Default for every moving part (a lever press, a door, a head turn, a hand reaching), without being asked.
+
 ## Uploads: never a wrong image
 
 - **Never upload an image, or a crop of one, that contains the mistake being fixed.** ChatGPT copies it and the mistake
