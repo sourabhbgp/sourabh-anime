@@ -11,3 +11,4 @@
 5. More notes coming from him: some frames to improve, some dialogue to improve ("many things in my mind").
 
 Context: latest render out/full-v3d.mp4 (or full-v3c.mp4). He decides all trims himself (no trimming on my own).
+6. Open from the last build (full-v3d): 0.5 s of digital silence before Nani's CTA line (audio fix); full-v3d not yet QA'd end to end.

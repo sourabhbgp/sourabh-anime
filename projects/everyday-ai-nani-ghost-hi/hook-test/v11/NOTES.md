@@ -691,3 +691,13 @@ render_cta.py -> out/cta-v2-picture.mp4: CTA2 (her eye + the "Follow karo" card,
 her line to the end (no CTA3); a very slow push (z 1.90 -> 2.00); the pills centred in the empty floor under the card
 (y 1185 / 1335 / 1485; clear of her eye and the card; the last pill above y 1560). full-v3c = full-v3b + CTA v2:
 4582 frames, 152.73 s, -14.8 LUFS, -1.7 dBTP. QA full-v3b had not landed: nothing from it is folded.
+
+## full-v3d (2026-10-29, last pass): qa-full-v3b folded (CTA3 items moot: the card shot holds to the end)
+- render_s5v9.py: the eye patch graded to N5g's skin ring (#1); "Haan Mummy": m onset closed 2 frames + the mm (#2).
+- render_s67v6.py: swallow and blink pasted by the eyes/brows/mouth mask (the rim stays) (#3); S7c -> N5g-hold 0.1 s
+  after the flame-out (#4).
+- render_s91011v5.py: zip states hard-swap on their pull frames (the dissolves doubled hands/bag) (#5 #6), pull 5
+  under a 2-frame camera jolt; Y1-confusedL with mouths-Y1 state 0 (#7).
+- render_cta.py v3: S10c -> CTA1 as a dark dip (S10c to 12% over 0.5 s, CTA1 rising over 0.6 s on "Nani kuch"):
+  never two bags (#8); the card shot pushes linearly 1.90 -> 2.14 to the end (#12).
+- Not mine: #9 (digital zero before "Beta", audio). #13 (card text order) left as Sourabh asked for "Follow karo".

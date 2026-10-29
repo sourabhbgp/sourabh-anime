@@ -1,4 +1,7 @@
-"""CTA v2 (Sourabh): CTA2 (her eye and the "Follow karo" card) is the MAIN frame from her line to the end: no cut to
+"""CTA v3 (qa-full-v3b #8 #12): the bag moved in CTA1's edit, so no cross-fade: S10c sinks into the dark (0.5 s)
+and CTA1 rises out of it (0.6 s) on "Nani kuch kehna" (one drawing at a time); the held card shot pushes 1.90 ->
+2.14 (never still). Writes out/cta-v3-picture.mp4.
+CTA v2 (Sourabh): CTA2 (her eye and the "Follow karo" card) is the MAIN frame from her line to the end: no cut to
 CTA3; the pills pop in around it on her words (right of the card, clear of her eye and the card). Writes
 out/cta-v2-picture.mp4. v1: S11 CTA v3 (Sourabh): no black. S10's last frame (S10c-open at its end framing) FREEZES, the push stopped, and
 darkens about 40% over 1 s while the narrator speaks; on "Nani kuch kehna chahti hain" CTA1 (her one eye behind the
@@ -164,16 +167,15 @@ def frame_at(t):
     td = CK["nani_kuch"]
     v = ease((t - td) / 1.6)
     z, cx = Z0 + (Z1 - Z0) * v, CX0 + (CX1 - CX0) * v
-    if t < td:
-        a = S10C
-    elif t < td + 0.6:
-        k = ease((t - td) / 0.6)
-        a = S10C * (1 - k) + C1 * k
+    if t < td:  # v3: a dip: S10c sinks to near black over the 0.5 s before the word
+        a = S10C * (1.0 - 0.88 * ease((t - (td - 0.5)) / 0.5))
+    elif t < td + 0.6:  # CTA1 rises out of the dark
+        a = C1 * (0.12 + 0.88 * ease((t - td) / 0.6))
     elif t < CK["line"]:
         a = C1
     else:  # v2: CTA2 held to the end, its own closer shot (her eye and the card), a very slow push
-        u = ease((t - CK["line"]) / max(CK["end"] - CK["line"], 0.1))
-        z2 = 1.90 + 0.10 * u
+        u = min(max((t - CK["line"]) / max(CK["end"] - CK["line"], 0.1), 0.0), 1.0)  # linear: never a still end
+        z2 = 1.90 + 0.24 * u
         sc = (H_ / C2.shape[0]) * z2
         return overlay(view(C2 * DARK, z2, 430.0 - (540 - W / 2) / sc, 1330.0 - (900 - H_ / 2) / sc), t)
     f = view(a * d, z, cx, CY0)
@@ -197,7 +199,7 @@ def main():
             i = int(np.floor(float(ts) * FPS))
             Image.fromarray(finish(frame_at((i + 0.5) / FPS), i)).save(d / f"t{float(ts):05.2f}.png")
         return
-    dst = OUT / "cta-v2-picture.mp4"
+    dst = OUT / "cta-v3-picture.mp4"
     ff = subprocess.Popen(
         ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H_}", "-r", str(FPS),
          "-i", "-", "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-tune", "grain", "-pix_fmt", "yuv420p",
