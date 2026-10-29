@@ -406,10 +406,10 @@ def frame_at(t):
     if t < T_H:                                               # SNAP: instant, close on her face, hard light
         e = snap_env(t - T_SNAP)
         a = DARK9["SNAP"] * (1 - e) + SNAPLIT * e
-        z = 2.40 + 0.08 * ease((t - T_SNAP) / (T_H - T_SNAP))
+        z = 1.36  # Sourabh: no zoom on her head turning up: the snap holds pull 5's last framing (only the jolt)
         k = round((t - T_SNAP) * FPS)
         dy = {0: 6.0, 1: -4.0, 2: 2.0}.get(k, 0.0)
-        return view(a, z, *at(a, z, HEADC, (540, 820)), 0.0, dy), "m9"
+        return view(a, z, *at(a, z, HEADC, (540, 800)), 0.0, dy), "m9"
     if t < T_BUCKLE:                                          # him close, terror, the laugh going on
         z = 1.95 + 0.10 * ease((t - T_H) / (T_BUCKLE - T_H))
         return f9_face(F9C, z, 860), "night"
