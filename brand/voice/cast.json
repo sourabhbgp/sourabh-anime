@@ -62,5 +62,11 @@
     "name": "Mama - Sourabh brand (designed; saved as 'Mama test b1', rename pending)",
     "why": "Nani's son, about 50, a busy city man, heard only through a phone (reel six, 2026-10-22). Our own Voice Design voice (eleven_ttv_v3, guidance 5), description b preview 1; recipe in brand/voice/README.md, candidates in projects/everyday-ai-diwali-safai-hi/media/voice/mama-cast/. Picked by measure: on his own shouted line (same text, same take, eleven_v4, stability 0.0) he sits at ~247 Hz vs PAPA ~203 Hz and BETA ~226 Hz (Papa's normal speaking ~139 to 143 Hz, NARRATOR ~97 Hz); his preview median ~204 Hz. His formants are clearly apart from Papa's (F1 592 vs 501, F3 2791 vs 2654 Hz), the dry floor is clean (-86 dB) and Whisper heard every word. Rejected: a2 (~115 Hz preview, formants a twin of Papa's and a noisy floor), a1/a3/b2 (within 1 semitone of Papa), b3 (Beta's range).",
     "record": "Record at STABILITY=0.0 with [hurried] [shouting]; recorded clean, the phone band and platform are added in the mix."
+  },
+  "OPERATOR": {
+    "voice_id": "4Mhjd1Q9JRWcKfDQvn26",
+    "name": "Gaia - Customer Service Agent",
+    "why": "the recorded network message 'The number you are calling is switched off' (reel seven S2, 2026-10-29). Neutral Indian English female, not a cast voice (ids and names checked; Riya Rao skipped as the ASKMAPS talent). Picked by measure over Aisiri (Professional Support Agent) and Vidya (News Anchor) on the same line: flattest pitch (8.6 st p10-p90 vs 10.4 and 13.0, ~229 Hz), Whisper heard every word. Mixed through a phone band (300 to 3400 Hz).",
+    "record": "Own take, language_code en, STABILITY=0.5 (1.0 came out MORE inflected, 18.8 st). Candidates: projects/everyday-ai-nani-ghost-hi/media/voice/s2/operator-cast/."
   }
 }
