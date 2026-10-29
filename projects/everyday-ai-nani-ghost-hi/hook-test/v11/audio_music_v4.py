@@ -26,7 +26,9 @@ base = base.astype(np.float64) / 2.0 ** 31
 END = len(base) / SR
 ALL = {c[0]: c for c in [
     ("M1", "m1/src/Nu Flute.mp3", 0.0, 19.93, 41.73, 1.5, 3.5, -27.0, -27.0, -9.0),
-    ("M2", "m2/src/Unseen Horrors.mp3", 0.0, 45.17, 51.94, 1.0, 0.0, -34.0, -24.0, 0.0),
+    # Sourabh: M2 starts at the village diya (S4, the wick catches 43.57), very low, rising slowly through the fade into
+    # the night and under Mummy's steps (a bridge that smooths S4 -> S5), HARD cut on the last step as before
+    ("M2", "m2/src/Unseen Horrors.mp3", 0.0, 43.40, 51.94, 3.0, 0.0, -42.0, -24.0, 0.0),
     ("M3", "m2/src/Long Note Four.mp3", 0.0, 65.43, 84.50, 2.0, 0.0, -31.0, -26.0, -8.0),  # QA B#2: cut on the phone drop
     ("M4", "m2/src/Gathering Darkness.mp3", 20.0, 100.96, 108.06, 1.0, 0.0, -33.0, -20.0, 0.0),
     ("M5a", "m1/src/Nu Flute.mp3", 0.0, 127.51, 135.80, 1.5, 1.5, -27.0, -27.0, -9.0),
@@ -68,7 +70,7 @@ for name, ids in SETS.items():
     wavfile.write(pre, SR, ((base + mus) * 10 ** (0.7 / 20)).astype(np.float32))  # +0.7 dB global: near -14 LUFS, AAC TP under -1
     out = P / f"out/full-audio-v4-{name}.wav"
     subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-i", str(pre), "-af",
-                    "aresample=192000,alimiter=limit=0.84:level=disabled:attack=1:release=150,aresample=48000",
+                    "aresample=192000,alimiter=limit=0.79:level=disabled:attack=1:release=150,aresample=48000",
                     "-c:a", "pcm_s24le", str(out)], check=True)
     pre.unlink()
     aac = P / f"out/_v4{name}.m4a"
