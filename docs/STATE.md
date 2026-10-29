@@ -1,5 +1,16 @@
 # State
 
+## 2026-10-29 (night): reel seven "Nani ghost": feedback session done, FINAL full-v4 built and in QA
+
+- Branch `reel/07-nani-ghost`, worktree ~/Desktop/sourabh-anime-reel07; project `projects/everyday-ai-nani-ghost-hi/`.
+- Latest: `out/full-v4-less.mp4` and `out/full-v4-more.mp4` (same picture, 153.07 s; music LESS = 2 tracks, MORE = 4
+  tracks: Sourabh picks). Build recipe: hook-test/v11/NOTES.md "full-v4" (audio_full_v4.py, audio_music_v4.py,
+  render_s8v7.py, render_cta_v4.py, build_full_v4.py). QA: reviews/qa-full-v4-{A,B,C}.md.
+- This session's changes (all approved): CTA "Bachcho...", S8 "Kaun...? ...Kaun...?", S4 smooth transitions, music
+  (MUSIC-MAP.md), item list in FEEDBACK-NEXT-SESSION.md. Learnings in LEARNINGS.md.
+- Next: fold QA, Sourabh watches the final and gives notes; then cover, caption (music credits: Nu Flute, Long Note
+  Four, + Unseen Horrors and Gathering Darkness if MORE), post (his action).
+
 ## 2026-10-29 (evening): reel seven "Nani ghost": FULL REEL built (full-v3c/v3d, 2:33), session closed for feedback
 
 - Branch `reel/07-nani-ghost`, worktree ~/Desktop/sourabh-anime-reel07; project `projects/everyday-ai-nani-ghost-hi/`.

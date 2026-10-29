@@ -701,3 +701,16 @@ her line to the end (no CTA3); a very slow push (z 1.90 -> 2.00); the pills cent
 - render_cta.py v3: S10c -> CTA1 as a dark dip (S10c to 12% over 0.5 s, CTA1 rising over 0.6 s on "Nani kuch"):
   never two bags (#8); the card shot pushes linearly 1.90 -> 2.14 to the end (#12).
 - Not mine: #9 (digital zero before "Beta", audio). #13 (card text order) left as Sourabh asked for "Follow karo".
+
+## full-v4 (2026-10-29 next session): everything Sourabh approved this session, one script
+- Audio: `audio_full_v4.py` -> out/full-audio-v4.wav (no music): S8 "Kaun...? ...Kaun...?" (kaun-c, mix_s8_v5.py, spliced
+  at 97.1343 x0.888), S4 crickets 1.2 s under S5's start, S11 = out/bachcho/s11-audio-g1.wav from 139.68 (13.39 s), the
+  0.55 s digital zero before Nani's swell filled with -66 dBFS dark room tone (item 6). Ends 153.069.
+  `audio_music_v4.py` -> out/full-audio-v4-more.wav / -less.wav (cue table there; M1/M5 Nu Flute, M2 Unseen Horrors,
+  M3 Long Note Four, M4 Gathering Darkness; less = no M2/M4). No whole-mix squash; -1.5 dBFS 4x limiter only on overs.
+  more -15.2 LUFS / AAC -1.3 dBTP; less -14.8 / -1.4.
+- Picture: `render_s8v7.py` (Kaun lip flap: k closed, au open, n half; no mm closures), `render_cta_v4.py` +
+  `cta_clock_v4.json` (Bachcho onsets from the raw take through the gap keeps and 1.05 tempo; 402 frames),
+  `build_full_v4.py`: join (4592 frames) -> night grade 1355-3396 -> S3 push into the window + 0.8 s dissolve to S4 ->
+  S4 push into the diya (anchored on the flame 0.793/0.607, no drift) + 1.2 s fade through black into graded S5 -> mux.
+  out/full-v4-more.mp4, out/full-v4-less.mp4 (same picture). QA: reviews/qa-full-v4-{A,B,C}.md.

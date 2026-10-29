@@ -86,3 +86,18 @@
 - Hook v12 notes (2026-10-29): remove the second shadow; after the bangle a slow zoom to the door gap, one flash: her face instantly, dim (only the white eyes and a hint of figure), and the phone rings loud instantly with it. S5 -> S6: time must pass before her call (he falls asleep; it is the middle of the night).
 - New ending (2026-10-29): S9 she unpacks the bag on his bed in soft lightning, he whispers 'Nani...?', she lifts her head, the hook's laugh, he faints; S10 morning in bed, normal, Mummy calls him out, he leaves, the camera finds the bag under the bed. CTA to be decided.
 - s10-v1 notes (2026-10-29): Beta's expression too fixed in every scene: he must be terrified and changing (door knocks, the call, the peeks); expressions get their own pass. Horror background music needed in many places, including the bag reveal at the end.
+- Feedback session (2026-10-29 next session), one issue at a time, all approved by ear/eye:
+  CTA "Beta" -> "Bachcho" (audience mostly female; a nani's plural address fits everyone); he hears long pauses in a CTA
+  line as dead time ("reduce that pause"); an instant hard end after a laugh felt abrupt: let the laugh run into a smaller
+  one and fade (about 1 s more).
+  Music: he wanted real music (not only drones) in many places; each track sounded right alone, but he worried that
+  switching tracks often breaks a 2.5 min story's rhythm (research agrees: one family, change only on story turns,
+  scares on silence; docs/research/music-changes-short-form.md). Both MORE and LESS versions built; he decides.
+  Ishikari Lore rejected as "Japanese"; morning = Nu Flute (still East Asian dizi: an Indian bansuri piece may be needed).
+  Beta's bare name calls ("Mummy... Mummy...") felt weak: "Kaun...? ...Kaun...?" at the door (he does not know who it is;
+  echoes the unanswered "Kaun?" on the call). He kept S9's "Nani...? Nani...?".
+  S4 (village) is NOT optional: it tells a new viewer Nani is dead, her bag moved, the diya lit itself. The fix for
+  "random" was the transitions: push into the warm window light -> dissolve to the sunlit wall; push into the diya ->
+  fade through black into the night. Light-to-light matches make a place jump feel motivated.
+  He asked for a fully QA'd final because the reel is going viral and people react to it frame by frame: mouth patches,
+  seams, double mouths and expression patches are checked at full size on every talking shot before he sees anything.

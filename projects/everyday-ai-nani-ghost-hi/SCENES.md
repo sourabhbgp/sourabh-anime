@@ -81,7 +81,7 @@
 # ===== S8. The peeks (about 14 s) (Sourabh 2026-10-29: the reference short's pattern) =====
 # After the pounding stops and the diya dies. Each peek she is CLOSER, the third time GONE, then she is on HIS side.
 # SEE: he gets up, terrified, and creeps to his door (hard cut, no walk), hand on the handle.
-[BETA, scared, slow] [whispering] Mummy...? ...Mummy... (Mum...? ...Mum...)
+[BETA, scared, slow] [whispering] Kaun...? ...Kaun...? (Who...? ...Who...?)
 # SEE: PEEK 1 (POV through the crack, the door edge black on the left): the dark corridor; at the far end something
 #   stands: unclear, a pale shape, long loose hair. He shuts the door.
 # SOUND: the horror drone starts rising. Room tone, his breath.
