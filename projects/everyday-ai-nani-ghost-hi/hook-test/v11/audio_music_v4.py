@@ -20,7 +20,7 @@ sys.argv = sys.argv[:1]
 import preview_full as PF  # noqa: E402
 
 SR = 48000
-SETS = {"more": ["M1", "M2", "M4", "M6", "M5b"], "less": ["M1", "M2", "M6", "M5b"]}  # Sourabh: Long Note Four (M3) removed  # Sourabh: no music after he wakes (M5a out)
+SETS = {"more": ["M1", "M2", "M4", "M6", "M5b"], "less": ["M1", "M2", "M4", "M6", "M5b"]}  # Sourabh: Long Note Four (M3) removed  # Sourabh: no music after he wakes (M5a out)
 _, base = wavfile.read(P / "out/full-audio-v4.wav")
 base = base.astype(np.float64) / 2.0 ** 31
 END = len(base) / SR
