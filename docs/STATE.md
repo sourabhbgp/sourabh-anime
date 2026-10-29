@@ -18,6 +18,7 @@
 - Audio: `out/full-audio-v3.wav` (approved per scene; NOTES in media/voice/*/). Build: `hook-test/v11/` scripts +
   NOTES.md; art `media/art/hook11/` (ART-MAP "Hook v11"). Reviews: `reviews/qa-full-v3b.md` latest.
 - ElevenLabs about 1,900 characters left. ChatGPT: about 120+ images used on 2026-10-29 (no cap hit).
+- His feedback for next session: projects/everyday-ai-nani-ghost-hi/FEEDBACK-NEXT-SESSION.md (start there).
 - Then: cover, caption, posting (insta-upload skill), learnings into skills, merge.
 
 ## 2026-10-29 (night): reel seven "Is Baar Aa Jaaun?" (Nani ghost): built through S8, PAUSED for the night
