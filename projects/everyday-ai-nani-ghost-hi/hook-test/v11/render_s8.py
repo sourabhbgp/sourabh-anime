@@ -25,7 +25,7 @@ P = H.parents[1]
 sys.path.insert(0, str(H))
 sys.path.insert(0, str(P / "media/voice/s5"))
 sys.path.insert(0, str(P / "media/voice/s8"))
-_spec = importlib.util.spec_from_file_location("mix_s8_v2", P / "media/voice/s8/mix_s8_v2.py")  # the approved v2
+_spec = importlib.util.spec_from_file_location("mix_s8_v3", P / "media/voice/s8/mix_s8_v3.py")  # the clock of v3/v4 (peeks 1, 2 +0.7 s)
 M8 = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(M8)
 import render_s5v6 as R5  # noqa: E402  (lip-flap states, ease)
@@ -60,8 +60,29 @@ MB = None
 if HAS_MB:
     MB = (tuple(json.loads((ART / "mouths/B8/box.json").read_text())["box"]),
           [Image.open(ART / f"mouths-B8-{i}.png").convert("RGBA") for i in range(4)])
-B8 = {i: grade(load("B8", (MB[0], MB[1][i]) if MB else None)) for i in (range(4) if MB else [0])}
-PK = {n: grade(load(n)) for n in ("P8a", "P8b", "P8c")}
+_B8N = "B8b" if (ART / "B8b-hd.png").exists() else "B8"  # B8b: the arm on the door fixed (face within 1 px of B8)
+B8 = {i: grade(load(_B8N, (MB[0], MB[1][i]) if MB else None)) for i in (range(4) if MB else [0])}
+def lift(a, boxes, k=3.5):
+    """QA s8-v2 #1: under the dark night grade she must read: inside her box (and the far window, its floor patch)
+    what is brighter than its local background is lifted (her sari, hair edge, the eye's glint); the dark stays dark"""
+    L = a.mean(2)
+    bg = gaussian_filter(L, 30)
+    gain = np.zeros_like(L)
+    for x0, y0, x1, y1, kk in boxes:
+        b = np.zeros_like(L)
+        b[y0:y1, x0:x1] = 1
+        gain = np.maximum(gain, gaussian_filter(b, 20) * kk)
+    add = np.clip(L - bg - 2.0, 0, None) * gain
+    return np.clip(a + add[..., None] * (a / np.maximum(L, 1.0)[..., None]), 0, 255)
+
+
+WINDOW = [(1100, 250, 1420, 760, 1.6), (520, 1150, 980, 1450, 1.4), (560, 2120, 900, 2500, 3.0)]  # the far window, its floor patch, the dead diya
+HER = {"P8a": [(820, 880, 1030, 1300, 10.0)], "P8b": [(760, 640, 1080, 1520, 9.0)], "P8c": []}
+PK = {n: grade(lift(load(n), HER[n] + WINDOW)) for n in ("P8a", "P8b", "P8c")}
+# QA s8-v4: peek 3 as bright as peeks 1 and 2 (the corridor's own level, her box left out)
+_ref = np.median(PK["P8a"][300:1100, 450:1000])
+_cur = np.median(PK["P8c"][300:1100, 450:1000])
+PK["P8c"] = np.clip(PK["P8c"] * (_ref / max(_cur, 1.0)), 0, 255)
 R8 = grade(load("R8v3"))  # v2 (Sourabh): she steps out from behind the door's edge on his side, one milky eye
 R8D = grade(load("R8d"))  # the door closing from his POV
 
@@ -130,7 +151,7 @@ FACE_B8 = (945.0, 735.0)  # his face in B8 (the mouth box centre, drawing px)
 
 def b8_view(t, a):
     """a slow push onto his face over the whisper, then it holds at the door, creeping"""
-    u = R5.ease((t - (G(M8.T_WHISPER) - 0.15)) / 0.6)  # in on his face by the whisper (his face is small)
+    u = R5.ease((t - (G(M8.T_WHISPER) - 0.15)) / 0.6) if t >= G(M8.T_WHISPER) - 0.15 else 0.0  # in on his face by the whisper (his face is small)
     z = 1.0 + 1.35 * u + 0.05 * max(0.0, (t - G(M8.T_OPEN1)) / (G(M8.T_HIT) - G(M8.T_OPEN1)))
     sc = (H_ / a.shape[0]) * z
     fx, fy = 540.0, 860.0
@@ -148,6 +169,19 @@ def _s7_last():
 S7_LAST = _s7_last()  # (the frame itself, 1080 x 1920: the camera moves on it within its own pixels)
 
 
+def _n6d():
+    """N6d (he sits up, feet down off the bed: an edit of N5g-ext) normalised like S5/S6's plate"""
+    im = Image.open(ART / "N6d-hd.png").convert("RGB")
+    sc = 2160 / 2057
+    im = im.resize((round(im.size[0] * sc), round(im.size[1] * sc)), Image.LANCZOS)
+    a = np.asarray(im).astype(np.float32)[:, 36:].copy()
+    a[:5] = a[5]; a[:, -5:] = a[:, -6:-5]; a[-5:] = a[-6]
+    return grade(a)
+
+
+N6D = _n6d()
+
+
 def frame_at(t, fi):
     if t >= G(M8.T_BLACK):
         return np.full((H_, W, 3), 3.0, np.float32)
@@ -159,7 +193,8 @@ def frame_at(t, fi):
         return view(R8, z, R8.shape[1] / 2 - j[0], R8.shape[0] / 2 - j[1])
     if G(M8.T_SHUT3) <= t < np.floor(G(M8.T_HIT) * FPS) / FPS:  # R8d: the door sweeping almost shut (a fast eased pan with it)
         u = R5.ease((t - G(M8.T_SHUT3)) / (G(M8.T_HIT) - G(M8.T_SHUT3)))
-        return view(R8D, 1.0 + 0.04 * u, 720 + 60 * u, 1280)
+        # QA s8-v4: R8d framed on the leaf's right part, its handle (left, x ~640) out of frame; R8v3 untouched
+        return view(R8D, 2.10 + 0.05 * u, 720, 1925)  # the lower leaf and its edge (handle at y 920 to 1290 out)
     for t0, t1, n in PEEKS:
         if t0 <= t < t1:
             u = (t - t0) / (t1 - t0)
@@ -167,7 +202,8 @@ def frame_at(t, fi):
             if n == "P8c":
                 w = min(w, FULLW * (1 - R5.ease((t - (t1 - 0.45)) / 0.45)))
             if n != "P8c":
-                f = view(crack(PK[n], w), 1.0 + 0.10 * R5.ease(u), 720, 1280)  # a slow push into the corridor
+                # the coordinator: the dead diya fully OUT of frame (frame bottom above its smoke at panel y ~2100)
+                f = view(crack(PK[n], w), 1.26 + 0.10 * R5.ease(u), 720, 1010)  # a slow push into the corridor
                 k_sh = (t - (t1 - 4 / FPS)) / (4 / FPS)  # QA #7: the shut: the leaf's dark edge sweeps in from the
                 if k_sh > 0:  # right (hinges on the right) over the last 4 frames
                     xe = W * (1 - R5.ease(min(1.0, k_sh + 0.25)))
@@ -176,7 +212,7 @@ def frame_at(t, fi):
                 return f
             # peek 3: he looks around (the camera drifts left, then right, within P8c), a still beat on his relief,
             # then the black door edge sweeps in from the left across the frame (0.28 s) to the hit
-            z = 1.18
+            z = 1.30
             look = t - G(M8.T_EMPTY)
             if look < 0:
                 dx = 0.0
@@ -187,11 +223,12 @@ def frame_at(t, fi):
             else:
                 dx = 160 - 160 * R5.ease((look - 1.5) / 0.6)
             a = crack(PK[n], w)
-            f = view(a, z, 720 + dx, 1280)
+            f = view(a, z, 720 + dx, 1000)
             return f
-    if t < G(M8.T_WHISPER) - 0.15:  # QA #4: the two steps: his room (S7's last frame), the camera turning with him to
-        u = R5.ease((t - START) / (G(M8.T_WHISPER) - 0.15 - START))  # the door
-        return view(S7_LAST, 1.0 + 0.10 * u, 540 - 40 * u, 960 - 60 * u)
+    if t < G(M8.T_FEET[1]):  # QA s8-v4: on step 2 he is up: cut to B8 there. QA #4: the two steps: his room (S7's last frame), the camera turning with him to
+        u = R5.ease((t - START) / (G(M8.T_FEET[1]) - START))  # the door
+        z = 1.12 + 0.05 * u  # S7's door framing (one camera), he gets up: N6d on the two steps
+        return view(N6D, z, *R5.at(z, R5.FACE_B, R5.BF_FRAME))
     a = B8[mouth_at(t)] if HAS_MB else B8[0]
     return b8_view(t, a)
 
@@ -213,7 +250,7 @@ def main():
             fi = round(float(ts) * FPS)
             Image.fromarray(finish(frame_at(fi / FPS, fi), fi)).save(d / f"f{fi:04d}.png")
         return
-    dst = OUT / "s8-v2-picture.mp4"
+    dst = OUT / "s8-v4-picture.mp4"
     ff = subprocess.Popen(
         ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H_}", "-r", str(FPS),
          "-i", "-", "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-tune", "grain", "-pix_fmt", "yuv420p",
@@ -222,7 +259,7 @@ def main():
         ff.stdin.write(finish(frame_at(fi / FPS, fi), fi).tobytes())
     ff.stdin.close()
     ff.wait()
-    with open(OUT / "s8-v2-mouths.txt", "w") as fh:
+    with open(OUT / "s8-v4-mouths.txt", "w") as fh:
         for fi in range(f0, f1):
             t = fi / FPS
             if G(M8.T_WHISPER) <= t < G(M8.T_OPEN1):

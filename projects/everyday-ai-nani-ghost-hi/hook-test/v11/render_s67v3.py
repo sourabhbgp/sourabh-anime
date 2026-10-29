@@ -160,6 +160,16 @@ _yy, _xx = np.mgrid[0:2160, 0:1440].astype(np.float32)
 GAPLINE[:2160, :1440] = (np.exp(-((_xx - 770) / 3.0) ** 2) * ((_yy > 450) & (_yy < 1495))
                          * np.clip((_yy - 450) / 1045.0, 0, 1) ** 1.5)[..., None]  # strongest at the floor
 AMBER = np.array([235.0, 150.0, 60.0], np.float32)
+# QA s8-v2 #4: the door's outline must read under the dark grade: a faint cold edge light on the frame and the leaf
+# (the drawing's own edges inside the door zone, thin), added before the night grade
+_Ld = N6A.mean(2)
+_gx = np.zeros_like(_Ld); _gy = np.zeros_like(_Ld)
+_gx[:, 1:-1] = _Ld[:, 2:] - _Ld[:, :-2]; _gy[1:-1] = _Ld[2:] - _Ld[:-2]
+_edge = np.clip(np.hypot(_gx, _gy) / 12.0, 0, 1)
+_dz = np.zeros_like(_Ld)
+_dz[400:1520, 690:1230] = 1
+_edge = R5.gaussian_filter(_edge * R5.gaussian_filter(_dz, 8), 1.0)
+DOOR_EDGE = (_edge[..., None] * np.array([42.0, 54.0, 64.0], np.float32))
 
 
 def hits(t):
@@ -190,6 +200,8 @@ def incoming_ui(w=720, h=1560):
     f = lambda nm, px: ImageFont.truetype(str(fonts / nm), px)  # noqa: E731
     im = Image.new("RGBA", (w, h), (12, 14, 20, 255))
     d = ImageDraw.Draw(im)
+    tm = f("DejaVuSans-Bold.ttf", 34)
+    d.text((44, 44), "3:12 AM", font=tm, fill=(225, 228, 236))  # v6 (Sourabh): the time on our UI
     for txt, y, font, col in (("Incoming call", 210, f("DejaVuSans.ttf", 44), (170, 175, 190)),
                               ("Nani", 280, f("DejaVuSans-Bold.ttf", 96), (240, 242, 248))):
         tw = d.textlength(txt, font=font)
@@ -242,10 +254,10 @@ def cam(t):
     z_end = R5.cam(R5.END - 1 / FPS)[0]
     ans = G(M6.T_ANSWER)
     if t < ans:  # S5's end framing creeping on
-        return door_cam(z_end + 0.02 * (t - T0) / (ans - T0))
+        return door_cam(z_end + BEAT_PUSH + 0.02 * (t - T0) / (ans - T0))  # (on from the time-passing beat's push)
     if t < G(M6.T_DROP):  # onto his face for the call
         u = R5.ease((t - ans) / 1.0)
-        c0 = door_cam(z_end + 0.02)
+        c0 = door_cam(z_end + BEAT_PUSH + 0.02)
         c1 = face_cam(1.30 + 0.03 * max(0.0, t - ans - 1.0) / (G(M6.T_DROP) - ans))
         return mix(c0, c1, u)
     u = R5.ease((t - G(M6.T_DROP)) / 0.8)  # back to the door for the knock
@@ -257,6 +269,13 @@ def cam(t):
 
 
 S5_LAST = None
+BEAT_PUSH = 0.03  # the time-passing beat (render_beat.py) pushes this much before S6
+N5P = ext_norm("N5p")  # v6: he is asleep on his side (the beat's end state); the phone lights beside him on the buzz
+_yp, _xp = np.mgrid[0:N5P.shape[0], 0:N5P.shape[1]].astype(np.float32)
+PHONE_P = (1135.0, 1849.0)  # the phone on the pillow in N5p (norm px)
+PHONE_GLOW = (np.exp(-(((_xp - PHONE_P[0]) / 70.0) ** 2 + ((_yp - PHONE_P[1]) / 45.0) ** 2)) * 1.0
+              + np.exp(-(((_xp - PHONE_P[0]) / 220.0) ** 2 + ((_yp - PHONE_P[1]) / 150.0) ** 2)) * 0.35)[..., None] \
+    * np.array([110.0, 135.0, 165.0], np.float32)
 
 
 def frame_at(t, fi):
@@ -265,12 +284,11 @@ def frame_at(t, fi):
         u = (t - PV_IN) / (PV_OUT - PV_IN)
         return R5.view(PVN, 1.18 + 0.06 * R5.ease(u), PV_C[0], PV_C[1])
     if t < G(M6.T_BELL):  # S5's last state, the phone buzzing under his hand
-        if S5_LAST is None:
-            S5_LAST = R5.pad(R5.grade(R5.door_plate(R5.END - 1 / FPS, fi)
-                                      * (1 - R5.M_R) + R5.RM[0] * R5.M_R))
         z, cx, cy = cam(t)
+        lit = R5.ease((t - G(M6.T_BUZZ)) / 0.12) if t >= G(M6.T_BUZZ) else 0.0  # the phone lights on the buzz
+        a = N5P + PHONE_GLOW * lit
         tr = 1.0 if abs(((t - G(M6.T_BUZZ)) % 0.6)) < 0.35 and t >= G(M6.T_BUZZ) else 0.0
-        return R5.view(S5_LAST, z, cx + tr * (fi % 2 - 0.5) * 1.2, cy)
+        return R5.view(R5.grade(a), z, cx + tr * (fi % 2 - 0.5) * 1.2, cy)
     if t < G(M6.T_ANSWER):  # (after the insert) N6a: the phone lit in his hand, his frozen face
         a = N6A
     elif t < G(M6.T_DROP):
@@ -278,6 +296,8 @@ def frame_at(t, fi):
     else:
         a = N6C
     fdx, fdy, gj, fl = hits(t)
+    if t >= G(M6.T_BELL):
+        a = a + DOOR_EDGE
     a = a + GLOW * glow_level(t, fi) * (1 + gj)  # the threshold glow jumps on each slam
     if fl:
         a = a + GAPLINE * AMBER * 0.45 * fl  # the crack light: warm amber (the diya's), strongest near the floor
@@ -308,7 +328,7 @@ def main():
             fi = round(float(ts) * FPS)
             Image.fromarray(finish(frame_at(fi / FPS, fi), fi)).save(d / f"f{fi:04d}.png")
         return
-    dst = OUT / "s67-v3-picture.mp4"
+    dst = OUT / "s67-v4-picture.mp4"
     ff = subprocess.Popen(
         ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H_}", "-r", str(FPS),
          "-i", "-", "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-tune", "grain", "-pix_fmt", "yuv420p",
@@ -317,7 +337,7 @@ def main():
         ff.stdin.write(finish(frame_at(fi / FPS, fi), fi).tobytes())
     ff.stdin.close()
     ff.wait()
-    with open(OUT / "s67-v3-mouths.txt", "w") as fh:
+    with open(OUT / "s67-v4-mouths.txt", "w") as fh:
         for fi in range(f0, f1):
             t = fi / FPS
             if G(M6.T_ANSWER) <= t < G(M6.T_DROP):

@@ -95,39 +95,27 @@
 # HOLD 1.0
 # SEE: black, a beat.
 
-# ===== S9. The guest (63.5 to 75.0) =====
-# SEE: from black: she now sits on the very edge of his bed, the dusty blue zip bag on her lap, small in the frame;
-#   him against the door. Wide, from the side: him at the door, her on the bed edge. She does not move toward him. She sits the way an old
-#   relative sits the minute she arrives in someone's house: back straight, on the very edge, bag on her lap, waiting to
-#   be asked. Close: her face, the small unsure smile from reel six.
-# HOLD 3.0
-# SEE: his face: terror; then his eyes go to the bag on her lap, and he understands she is waiting for an answer. He
-#   lowers the torch, puts it on the desk, and comes one step closer.
-# HOLD 1.0
-[BETA, emotional, slow] [gulps] Aa... aa jaiye, Nani. Aaram se baithiye. (Come... come in, Nani. Sit comfortably.)
-# SEE: hard cut: outside his door, the diya at the threshold catches again; its warm light comes under the door and
-#   falls across the floor onto her. The torch-white is gone; she is in amber light.
-# SOUND: the soft catch of a wick. The fan ticks again.
-# HOLD 1.0
-# SEE: her fingers draw the zip of the bag open a little. Then, for the first time, she moves back on the bed and leans against the
-#   wall: a guest who is home. He stands there, still shaking.
-# SOUND: one soft bangle clink.
-# HOLD 2.0
-# SEE: slow fade to black.
-# HOLD 0.8
+# ===== S9. Unpacking (about 12 s) (Sourabh 2026-10-29: new ending) =====
+# From black after the close-up hit. Dark; soft lightning keeps flickering through the window (low distant thunder,
+#   never loud; thunder only with its flash); in the flashes cold light falls straight on her face.
+# SEE: Beta pressed back against the door, terrified.
+# SEE: Nani sits on the edge of his bed, the dusty faded blue zip bag from reel six on her lap, slowly opening its zip
+#   (unpacking). The first hook's look: grey skin, milky white eyes, long loose grey hair, old saree, red bangles.
+[BETA, scared, slow] [whispering] Nani...? (Nani...?)
+# SEE: she slowly lifts her head toward him.
+# SOUND: the hook's laugh (v10.2), three low laughs, fading.
+# SEE: he faints and collapses onto the floor. Black.
 
-# ===== S10. Diwali morning (75.0 to 84.5) =====
-# SEE: Diwali morning light. Beta sits on the floor against his bed, still in last night's clothes, eyes open: he has
-#   not slept. Above him, the bed is empty. Her blue zip bag lies open and empty: unpacked. She stayed.
-# SOUND: birds, a far temple bell, the colony waking. No music.
-# HOLD 2.5
-# SOUND: a soft ordinary knock on his door.
-# VOICE: Mummy, outside his door, quiet, a little puzzled, holding back her own feeling.
-[MUMMY, tender, slow] Beta... uth gaye? [sighs] Raat Amma sapne mein aayi thi. Bahut saal baad... khush lag rahi thi. (Son... are you up? Last night Amma came in my dream. After so many years... she looked happy.)
-# SEE: his face, half frame: eyes shining, lips pressed. He looks at the empty edge of the bed.
-# HOLD 2.5
+# ===== S10. Morning: the bag (about 10 s) =====
+# SEE: bright Diwali morning. He wakes up IN HIS BED; everything is normal (room tidy, door shut). He is confused: was
+#   it a dream? (The viewer wonders too.)
+# VOICE: Mummy, off screen, from the house, ordinary.
+[MUMMY, plain, normal] Beta, idhar aana! (Son, come here!)
+[BETA, plain, normal] Haan, aata hoon Mummy. (Yes, coming, Mummy.)
+# SEE: he gets up and walks out of the room (cut on his exit, no walk cycle). The camera stays in the empty room, then
+#   moves low, under the bed: her dusty blue bag is there. Only we see it. End.
 
-# ===== S11. Narrator close (84.5 to 92.5) =====
+# ===== S11. CTA: TO BE DECIDED (Sourabh 2026-10-29); old narrator draft below (84.5 to 92.5) =====
 # SEE: dim to dark on the empty bed and the open bag; quiet pills: share, comment, follow.
 # LEAD 0.6
 # VOICE: calm, plain, warm at the question; not sad, no sigh.

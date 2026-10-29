@@ -16,7 +16,7 @@ def grade(f):
     L = f[..., 0] * 0.299 + f[..., 1] * 0.587 + f[..., 2] * 0.114
     # a toe through (L in -> L out): blacks to 0..4, the room's mids pulled down, the sources kept
     XS = [0, 5, 10, 20, 35, 60, 100, 160, 255]
-    YS = [0, 1, 3, 8, 18, 40, 80, 150, 255]
+    YS = [2, 4, 7, 14, 27, 50, 90, 155, 255]  # v3 (Sourabh): halfway back toward s8-v1
     k = np.interp(L, XS, YS) / np.maximum(L, 1e-3)
     # the diya's warm light (and what it lights: her face, the floor pool) is a real source: kept near its level
     warm = np.clip((f[..., 0] - f[..., 2] - 8) / 30.0, 0, 1)

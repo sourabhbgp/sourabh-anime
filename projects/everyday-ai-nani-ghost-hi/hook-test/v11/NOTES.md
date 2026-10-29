@@ -524,3 +524,78 @@ push in to his face (2.35) by the whisper, mouths-B8 (capped at medium, strip ch
 3 the camera drifts left then right (he looks around), stills on his relief breath, the black door edge sweeps in from
 the left (0.28 s); the hit: hard cut to R8v2 (her full face), a 5 px jolt and a fast tiny push-in, held 1 s; black to
 the end.
+
+# s8-v2, s8-v3 (2026-10-29)
+
+`grade_night.py`: a post-grade over S5 to S8 (from 46.33) on the joined picture: a toe curve (v3, Sourabh "a bit more
+light": in 0/5/10/20/35/60/100/160 -> 2/4/7/14/27/50/90/155), the diya's warm light kept near its level, the blue cast
+pulled toward the hook's teal-grey. s8-v2: R8d (the door closing, his POV) on the close, a hard cut to R8v3 on the
+hit's own frame (3237; the S5 picture was 1 frame long: trimmed, the join is now frame-exact: 3285 frames); the shut
+of peeks 1 and 2 (the leaf's dark edge sweeps in from the right over 4 frames); lips closed on each m of "Mummy"; the
+two steps over his room (S7's last frame), the camera turning to the door. s8-v3 (`out/s8-v3.mp4`, 109.5 s, -14.8 LUFS,
+-1.3 dBTP): QA s8-v2: her figure lifted with a mask (what is brighter than its local background inside her box: sari
+luma about 40 to 55 after the grade), the far window, its floor patch and the dead diya lifted the same way; a faint
+cold edge light on the bedroom door's frame and leaf in S6/S7.
+Not done (need art): the dead diya cannot sit at y 1300 to 1450 without a ~3x zoom (it is drawn at panel y 2346 of
+2559): needs P8a/b/c outpainted about 600 px at the bottom (or the diya drawn higher); the steps need a frame of him
+getting up (feet down off the bed).
+
+# s8-v4 (2026-10-29): out/s8-v4.mp4 (110.9 s, -14.7 LUFS, -1.3 dBTP), audio upto-s8-audio-v4 (S7's end silent)
+
+`render_s8.py` on mix_s8_v3's clock (peeks 1 and 2 held 0.7 s longer, their slow push running through; hit 109.31).
+N6d (he sits on the bed edge, feet down: an edit of N5g-ext, normalised like S5/S6's plate, S7's door framing) on the
+two steps, then B8 at the door on the whisper. The peeks framed at 1.26 to 1.36 (peek 3 at 1.30) with the frame bottom
+above the dead diya's smoke: the diya fully out of frame (the glow dying in S7 already told it). s8-v3's night grade.
+
+# v12 sound (2026-10-29): flash 2 gone, the bell on the face
+
+Sound only (the picture is built from the same clock): `cues_v12.py`, `mix_v12.py` -> `out/hook-test-v12-mix.wav` =
+`out/hook-v12-audio.wav` (18.87 s). Sourabh: (1) the second shadow flash and thunder 2 (thunder4) removed; flash 1 +
+thunder 1 kept, its roll now runs on and is gone 0.3 s before the steps; the music peaks at flash 1 (-26) and sinks out
+before the steps. (2) The six footsteps (5.20 to 7.90, 0.7 s earlier) and the bangle clink (8.37) unchanged; near
+silence under the slow zoom (-62 dBFS phone band). (3) The eye flash at 9.10 with a short soft roll (-32, out by 9.9);
+the bell bursts in at 9.17 (2 frames after the face appears), no 0.5 s quiet; the J-cut ring and the morning exactly
+as v11.9, 1.93 s earlier: cut 11.07, ring stop 12.90, cooker 13.37, end 18.87.
+Clock: door 0, D1 1.40, gust 2.10, flash 1 3.60, steps 5.20 to 7.90, clink 8.37, eye 9.10, bell 9.17, cut 11.07,
+yb 11.57, yc 11.87, y1 12.10, y2 12.67, y3 13.87, pv 15.07, pv push 15.67, y4 17.07, end 18.87.
+Levels: the master gain +0.3 dB over the auto value so the morning bed is exactly v11.9's level (S2's bed continues it
+seamlessly): -13.8 LUFS, -1.5 dBTP; AAC 192k -1.5 dBTP. Phone band (200 ms): the bell's first burst -10.1, the
+morning ring -11.5, thunder 1 -22.0: the bell is the loudest hit.
+Joined: `out/hook-plus-s2-audio-v4.wav` (S2 v3 from 18.83) and `out/upto-s8-audio-v5.wav` (108.98 s; everything after
+the hook 1.933 s earlier than in upto-s8-audio-v4; -14.7 LUFS, AAC -1.3 dBTP).
+
+# v12b sound (2026-10-29): 1.8 s for the slow zoom
+
+`cues_v12b.py`, `mix_v12b.py` -> `out/hook-v12b-audio.wav` (19.93 s). v12 with 1.8 s of near silence from the bangle
+clink (8.37) to the eye flash (10.17); the bell 10.23; cut 12.13; end 19.93 (everything from the eye 1.07 s later than
+v12; 0.867 s shorter than v11.9). Morning bed re-matched to v11.9's level (0.0 dB). -13.9 LUFS, AAC 192k -1.5 dBTP.
+Joined: `out/hook-plus-s2-audio-v4b.wav` (S2 from 19.89), `out/upto-s8-audio-v5b.wav` (110.04 s, -14.7 LUFS, AAC -1.1 dBTP).
+
+# s8-v5 (2026-10-29): hook v12b + everything through S8 (110.03 s, -14.7 LUFS, -1.1 dBTP), audio upto-s8-audio-v5b
+
+`render_v12.py` (hook v12b on cues_v12b): no second shadow flash; after the clink (8.37) a slow eased zoom to very
+close on the gap (2.35 at 10.17); ONE soft flash (no hard pulses, decaying over 0.6 s) with her face at once, graded
+way down (face x0.4 of v11.9, only the milky eye bright x1.7); the bell 2 frames later with a jolt, no punch-in; the
+morning as before, earlier (hook 19.93 s, 598 frames). The later scenes' pictures unchanged, joined after it; the
+night grade from 45.46. QA s8-v4: B8 from step 2 (he is up), N6d before it; R8d framed on its lower leaf so no
+handle shows before R8v3 (her frame untouched, not mirrored); peek 3 matched to peeks 1 and 2 (corridor median).
+
+## s8-v6 (2026-10-29)
+Hook v12bc (eye ~1.3 s, zoom creeps under the bell, flash fades to room level, face lifted a little) + S2 v4 + S3/S4 v3
++ S5 v6 (599 frames) + the time-passing beat (render_beat.py: S5's last state -> N5p, bed region only, 1.2 s dissolve,
+slow push; 105 frames) + S6/S7 v4 (opens on N5p, the phone glow on the buzz, PVn "3:12 AM") + S8 v4 (B8b). Night grade
+from 45.4633. 3406 frames, 113.53 s; audio upto-s8-audio-v6 as is: -14.8 LUFS, -1.3 dBTP. out/s8-v6.mp4.
+
+## s10-v1 (2026-10-29): S9 + S10, render_s910.py
+Clock media/voice/s910/mix_s910.py (S9 = frame 3406). S9: F9 (door) -> flash 1 cut to M9 (M9a's bag/hands region from
+1.90) -> F9 2.30, push onto his face, "Nani...?" with mouths-F9 -> flash 2 cut to M9a, M9b's head composited at 5.45,
+flash 3 on it, a slow push to her head -> F9 wide 7.60 -> F9b on the fall 8.55 (2-frame jolt) -> black 9.60.
+M9 set brought to B8b's teal dark (per-channel gain), she is lifted inside her box; the flash = M9-flash/M9 low-pass
+ratio on every state, colder, extra on her face; envelope strike, dip, flicker, decay to the room (never below).
+S9 graded with grade_night.py alone (out/s9-v1-picture-graded.mp4). S10 (day_soft): YA -> YC on the breath -> Y1;
+his reply on Y1 with mouths-Y8 moved onto Y1's mouth (scale 0.62, turned 16 deg, ring colour match, feathered
+ellipse; closed on the m of "Mummy"); S10b from his first step with the door leaf cropped out (steps and door off
+screen); S10c from the drone, slow push to the bag (whole bag in frame); black is the audio's hard cut.
+4082 frames, 136.06 s; audio upto-s10-audio-v1 as is: -14.8 LUFS, -1.3 dBTP. out/s10-v1.mp4.
+Open: Y1's transplanted mouth is a stand-in (a real mouths-Y1 set would be cleaner); S10b's drawn swinging door unused
+(a static motion-blurred leaf would read frozen); no zip-fully-open drawing (pull 2 is heard over F9).
