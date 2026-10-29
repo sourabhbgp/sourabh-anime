@@ -52,3 +52,4 @@ Same placements (M1 19.93-41.73; M5a 127.51-135.80; M5b 139.68-end, track from 8
 ## After full-v4 (Sourabh): M5a OUT (no music after he wakes); M6 = Unseen Horrors under S9 (113.60-122.50, cut
 before the snap; picked from out/music-horror/index.html). Sets: LESS = M1 M3 M6 M5b; MORE = M1 M2 M3 M4 M6 M5b.
 - Sourabh: Long Note Four (M3, the call) removed. LESS = M1 Nu Flute, M6 Unseen Horrors (S9), M5b Nu Flute (CTA); MORE adds M2 Unseen Horrors (steps), M4 Gathering Darkness (peeks).
+- Sourabh: Unseen Horrors (M2, Mummy steps) now in LESS too: LESS = M1, M2, M6, M5b. CTA laugh only after "follow karo" + echo (S11 14.30 s, laugh at 12.35).
