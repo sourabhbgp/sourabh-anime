@@ -350,13 +350,17 @@ YA, YC, Y1 = (day_soft(rgb(n)) for n in ("YA", "YC", "Y1"))
 _my = json.loads((ART / "mouths/Y1/box.json").read_text())["box"]
 Y1T = {i: day_soft(with_mouth("Y1", i, _my)) for i in range(4)}
 S10B = day_soft(rgb("S10b"))
-S10B_SIT = day_soft(rgb("S10b-sit")) if (ART / "S10b-sit-hd.png").exists() else None  # he sits up on the bed edge
+S10B_SIT = day_soft(rgb("S10b-sit-uneasy" if (ART / "S10b-sit-uneasy-hd.png").exists() else "S10b-sit")) if (ART / "S10b-sit-hd.png").exists() else None  # he sits up on the bed edge
 YCL, YCR = day_soft(rgb("Y1-confusedL")), day_soft(rgb("Y1-confusedR"))
-# Sourabh on full-v4b: on waking he looks NORMAL (not terrified, surprised or confused): Y1-normal (ART-MAP)
-_YN = "Y1-normal" if (ART / "Y1-normal-hd.png").exists() else "Y1"
-_YS = "Y1n" if (ART / "mouths-Y1n-0.png").exists() else "Y1"  # the calm mouth sheet for the normal face
+# Sourabh: after the worst night he can NOT look normal: he jolts awake terrified (Y1-shaken, lips parted) over his
+# fast breaths, then settles to uneasy (Y1-uneasy, lips closed) as the breathing slows, through Mummy's call and his reply
+_YK = "Y1-shaken" if (ART / "Y1-shaken-hd.png").exists() else "Y1-confusedL"
+_YN = "Y1-uneasy" if (ART / "Y1-uneasy-hd.png").exists() else "Y1-confusedR"
+_YS = "Y1u" if (ART / "mouths-Y1u-0.png").exists() else "Y1"  # the reply's mouth sheet (agent: Y1u if Y1 did not fit)
+YSHK = day_soft(rgb(_YK))
 YCLM = day_soft(with_mouth_on(_YN, _YS, 0, _my))  # closed lips in silence
 YCRM = {i: day_soft(with_mouth_on(_YN, _YS, i, _my)) for i in range(4)}
+T_CALM = 2.0  # S10-local: the fast breaths (wake-a 0 to 1.54 s, from S10 + 0.45) end here
 S10CN = "S10c-open" if has("S10c-open") else "S10c"
 S10C = day_soft(rgb(S10CN))
 FACE_Y = (780.0, 1250.0)
@@ -435,8 +439,10 @@ def frame_at(t):
             if t < t_breath:
                 return y_cam(t, YA), "day"
             # (YC dropped: the cut from YA to Y1-confusedL lands on his waking breath; a dissolve showed two faces)
-            if t >= S10 + M.T_MUMMY + 0.25:  # Mummy's call and his reply: confusedR, mouths-Y1 (closed while she speaks)
+            if t >= S10 + max(M.T_MUMMY + 0.25, T_CALM):  # Mummy's call and his reply: uneasy, lips closed while she speaks
                 return y_cam(t, YCRM[mouth(LIP_BETA, t)]), "day"
+            if t < S10 + T_CALM:  # the jolt: terrified, lips parted, over the fast breaths
+                return y_cam(t, YSHK), "day"
             return y_cam(t, YCLM), "day"
         if t < S10 + M.T_SWELL:
             u = ease((t - S10 - M.T_STEPS[0]) / (M.T_SWELL - M.T_STEPS[0]))
