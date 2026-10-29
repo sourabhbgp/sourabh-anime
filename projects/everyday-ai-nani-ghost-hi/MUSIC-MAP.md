@@ -58,3 +58,8 @@ before the snap; picked from out/music-horror/index.html). Sets: LESS = M1 M3 M6
 - Sourabh: morning flute fade-out now a 6 s cosine (36.0-42.0; the squared ramp felt instant); after he wakes (S10) no ambience at all (colony/traffic/birds/bell out; mix_s910_v3 S10_AMB=0 with an inaudible floor).
 - Sourabh: no music in the ending or the CTA (M5b out). Music now: M1 Nu Flute (morning), M2 + M6 Unseen Horrors, M4 Gathering Darkness. Bag drone left as is (felt only).
 - Sourabh: the waking breath = a short sequence, fast then calming (take media/voice/s910/takes/wake-a 0-2.75 s, -38 fading to -47, from S10 +0.45), normal to low.
+
+## FINAL MUSIC (Sourabh, 2026-10-30): Ishikari Lore (morning, 0:20-0:42, 6 s fade), Unseen Horrors (village diya ->
+Mummy's steps; S9), Gathering Darkness (peeks). No music in the ending or the CTA. Nu Flute and Long Note Four out.
+Caption credit: Ishikari Lore, Unseen Horrors, Gathering Darkness (Kevin MacLeod, CC BY 4.0). Limiter -2.5 dBFS:
+-14.9 LUFS, AAC -1.1 dBTP. out/full-v4-less.mp4 = the final.

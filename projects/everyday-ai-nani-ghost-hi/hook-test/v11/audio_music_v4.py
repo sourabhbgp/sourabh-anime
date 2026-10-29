@@ -20,7 +20,7 @@ sys.argv = sys.argv[:1]
 import preview_full as PF  # noqa: E402
 
 SR = 48000
-SETS = {"more": ["M1", "M2", "M4", "M6"], "less": ["M1", "M2", "M4", "M6"], "endflute": ["M1", "M2", "M4", "M6", "M5a"], "ishikari": ["M1i", "M2", "M4", "M6"]}  # Sourabh: no music in the ending or the CTA (M5b out)  # Sourabh: Long Note Four (M3) removed  # Sourabh: no music after he wakes (M5a out)
+SETS = {"more": ["M1i", "M2", "M4", "M6"], "less": ["M1i", "M2", "M4", "M6"]}  # FINAL (Sourabh): Ishikari Lore is the morning music  # Sourabh: no music in the ending or the CTA (M5b out)  # Sourabh: Long Note Four (M3) removed  # Sourabh: no music after he wakes (M5a out)
 _, base = wavfile.read(P / "out/full-audio-v4.wav")
 base = base.astype(np.float64) / 2.0 ** 31
 END = len(base) / SR
@@ -78,7 +78,7 @@ for name, ids in SETS.items():
     wavfile.write(pre, SR, ((base + mus) * 10 ** (1.1 / 20)).astype(np.float32))  # +1.1 dB global (after the sound-review trims): about -14.6 LUFS, AAC TP under -1
     out = P / f"out/full-audio-v4-{name}.wav"
     subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-i", str(pre), "-af",
-                    "aresample=192000,alimiter=limit=0.79:level=disabled:attack=1:release=150,aresample=48000",
+                    "aresample=192000,alimiter=limit=0.75:level=disabled:attack=1:release=150,aresample=48000",
                     "-c:a", "pcm_s24le", str(out)], check=True)
     pre.unlink()
     aac = P / f"out/_v4{name}.m4a"
