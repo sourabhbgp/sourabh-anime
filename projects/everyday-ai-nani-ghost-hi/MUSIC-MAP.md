@@ -55,3 +55,4 @@ before the snap; picked from out/music-horror/index.html). Sets: LESS = M1 M3 M6
 - Sourabh: Unseen Horrors (M2, Mummy steps) now in LESS too: LESS = M1, M2, M6, M5b. CTA laugh only after "follow karo" + echo (S11 14.30 s, laugh at 12.35).
 - Sourabh: M2 (Unseen Horrors) now starts at the village diya (43.40), very low (-42) rising to -24 under the steps, hard cut at 51.94 as before; limiter -2 dBFS (AAC TP was -0.5).
 - Sourabh: M4 Gathering Darkness (peeks, Nani closer in the corridor) in LESS too: LESS = M1 M2 M4 M6 M5b (= MORE).
+- Sourabh: morning flute fade-out now a 6 s cosine (36.0-42.0; the squared ramp felt instant); after he wakes (S10) no ambience at all (colony/traffic/birds/bell out; mix_s910_v3 S10_AMB=0 with an inaudible floor).

@@ -25,7 +25,7 @@ _, base = wavfile.read(P / "out/full-audio-v4.wav")
 base = base.astype(np.float64) / 2.0 ** 31
 END = len(base) / SR
 ALL = {c[0]: c for c in [
-    ("M1", "m1/src/Nu Flute.mp3", 0.0, 19.93, 41.73, 1.5, 3.5, -27.0, -27.0, -9.0),
+    ("M1", "m1/src/Nu Flute.mp3", 0.0, 19.93, 42.00, 1.5, 6.0, -27.0, -27.0, -9.0),  # Sourabh: the end was instant: 6 s fade
     # Sourabh: M2 starts at the village diya (S4, the wick catches 43.57), very low, rising slowly through the fade into
     # the night and under Mummy's steps (a bridge that smooths S4 -> S5), HARD cut on the last step as before
     ("M2", "m2/src/Unseen Horrors.mp3", 0.0, 43.40, 51.94, 3.0, 0.0, -42.0, -24.0, 0.0),
@@ -58,7 +58,8 @@ for name, ids in SETS.items():
         g = 10 ** (np.linspace(l0, l1, L) / 20) / 10 ** (-29.0 / 20)
         g[:int(fi * SR)] *= np.linspace(0, 1, int(fi * SR)) ** 2
         k = int((fo or 0.02) * SR)
-        g[-k:] *= np.linspace(1, 0, k) ** 2
+        # a real fade-out is a slow cosine (it was a squared ramp that dropped fast and felt instant, Sourabh)
+        g[-k:] *= np.cos(np.linspace(0, np.pi / 2, k)) ** 2 if fo else np.linspace(1, 0, k)
         i = int(a * SR)
         if dk:
             # QA full-v4 A#4: the flute (M1/M5) ducked under the room sound too (22 dB under the voices, lost on a
