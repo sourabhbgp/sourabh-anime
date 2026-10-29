@@ -20,7 +20,7 @@ sys.argv = sys.argv[:1]
 import preview_full as PF  # noqa: E402
 
 SR = 48000
-SETS = {"more": ["M1", "M2", "M4", "M6"], "less": ["M1", "M2", "M4", "M6"]}  # Sourabh: no music in the ending or the CTA (M5b out)  # Sourabh: Long Note Four (M3) removed  # Sourabh: no music after he wakes (M5a out)
+SETS = {"more": ["M1", "M2", "M4", "M6"], "less": ["M1", "M2", "M4", "M6"], "endflute": ["M1", "M2", "M4", "M6", "M5a"]}  # Sourabh: no music in the ending or the CTA (M5b out)  # Sourabh: Long Note Four (M3) removed  # Sourabh: no music after he wakes (M5a out)
 _, base = wavfile.read(P / "out/full-audio-v4.wav")
 base = base.astype(np.float64) / 2.0 ** 31
 END = len(base) / SR
@@ -31,7 +31,7 @@ ALL = {c[0]: c for c in [
     ("M2", "m2/src/Unseen Horrors.mp3", 0.0, 43.40, 51.94, 3.0, 0.0, -42.0, -24.0, 0.0),
     ("M3", "m2/src/Long Note Four.mp3", 0.0, 65.43, 84.50, 2.0, 0.0, -31.0, -26.0, -8.0),  # QA B#2: cut on the phone drop
     ("M4", "m2/src/Gathering Darkness.mp3", 20.0, 100.96, 108.06, 1.0, 0.0, -33.0, -20.0, 0.0),
-    ("M5a", "m1/src/Nu Flute.mp3", 0.0, 127.51, 135.80, 1.5, 1.5, -27.0, -27.0, -9.0),
+    ("M5a", "m1/src/Nu Flute.mp3", 0.0, 127.70, 137.40, 2.5, 3.0, -27.0, -27.0, -9.0),  # trial: the flute back when he wakes, gone before the bag
     # Sourabh (horror catalogue page): Unseen Horrors under S9 (Nani unzipping the bag), cut dead before her snap
     ("M6", "m2/src/Unseen Horrors.mp3", 0.0, 113.60, 122.50, 2.0, 0.0, -30.0, -24.0, -11.0),  # sound review #6: -11 under his call
     ("M5b", "m1/src/Nu Flute.mp3", 8.0, 139.68, END, 1.0, 1.5, -30.0, -30.0, -8.0),
@@ -66,7 +66,7 @@ for name, ids in SETS.items():
             # phone): it now ducks only on the loud voice lines; M3 keeps the wide duck (the phone bell, his lines)
             lo, span = {"M1": (-16.0, 8.0), "M5a": (-16.0, 8.0), "M5b": (-16.0, 8.0), "M6": (-24.0, 10.0)}.get(cid, (-30.0, 12.0))
             act = np.clip((edb[i:i + L] - lo) / span, 0, 1)
-            if cid in ("M1", "M5b"):  # sound review #1: hold the dip through pauses under 2 s, come back up over ~1.5 s
+            if cid in ("M1", "M5a", "M5b"):  # sound review #1: hold the dip through pauses under 2 s, come back up over ~1.5 s
                 act = uniform_filter1d(maximum_filter1d(act, int(2.0 * SR)), int(1.5 * SR))
             g *= 10 ** (dk * act / 20)
         if cid == "M1":  # sound review #2: Mummy's far "Sourabh, utho!" (29.2-35.6): a fixed extra -9 dB, 0.5 s ramps
