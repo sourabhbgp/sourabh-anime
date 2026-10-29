@@ -360,7 +360,7 @@ _YS = "Y1u" if (ART / "mouths-Y1u-0.png").exists() else "Y1"  # the reply's mout
 YSHK = day_soft(rgb(_YK))
 YCLM = day_soft(with_mouth_on(_YN, _YS, 0, _my))  # closed lips in silence
 YCRM = {i: day_soft(with_mouth_on(_YN, _YS, i, _my)) for i in range(4)}
-T_CALM = 2.0  # S10-local: the fast breaths (wake-a 0 to 1.54 s, from S10 + 0.45) end here
+T_CALM = 1.53  # QA final: the closed-lip uneasy face starts with Mummy's line (her 'Beta' never reads as his)
 S10CN = "S10c-open" if has("S10c-open") else "S10c"
 S10C = day_soft(rgb(S10CN))
 FACE_Y = (780.0, 1250.0)
@@ -431,10 +431,11 @@ def frame_at(t):
     if t < S10:
         return np.zeros((H_, W, 3), np.float32), "day"
     if t < S11:                                               # ---------------- S10
-        t_breath = S10 + M.T_BREATH + 0.05
+        t_breath = S10 + M.T_BREATH - 0.05  # QA final: eyes open with the first gasp
         t_open = S10 + M.T_BREATH + 0.70
-        if S10 + M.T_BETA + 2.15 <= t < S10 + M.T_STEPS[0] and S10B_SIT is not None:  # he sits up, about to go out
-            return view(S10B_SIT, 1.06, 870, 1100), "day"
+        if S10 + M.T_BETA + 2.15 <= t < S10 + M.T_DOOR_OPEN and S10B_SIT is not None:  # he sits up, about to go out:
+            u = ease((t - S10 - M.T_BETA - 2.15) / (M.T_DOOR_OPEN - M.T_BETA - 2.15))  # held to the door sound (QA
+            return view(S10B_SIT, 1.06 + 0.02 * u, 870, 1100), "day"                     # final: no vanishing), a slow push
         if t < S10 + M.T_STEPS[0]:
             if t < t_breath:
                 return y_cam(t, YA), "day"

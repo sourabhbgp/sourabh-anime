@@ -1,5 +1,14 @@
 # State
 
+## 2026-10-30: reel seven "Nani ghost" FINAL, posting this evening (Sourabh posts)
+
+- Post file: `projects/everyday-ai-nani-ghost-hi/out/reel07-final.mp4` (2:35, 120 MB, 6 Mbps two-pass, -15.3 LUFS,
+  -1.8 dBTP); master `out/full-v4-less.mp4`. Build: hook-test/v11/NOTES.md (full-v4) + build_full_v4.py.
+- Final music: Ishikari Lore, Unseen Horrors, Gathering Darkness (Kevin MacLeod, CC BY 4.0: caption credit line).
+- Last checks (reviews/): qa-final.md PASS (picture), sound-final.md PASS; fixes folded. Story ratings: Opus 7 / 6.5,
+  Codex 6.5 / 5.5 (reviews/story-rating-*.md); Sourabh: no story changes. Cover and caption: later today.
+- Last post: reel six Fri 23 Oct ~4:33 PM IST (live API). After posting: LEARNINGS -> skills, merge to main, clean_reel.sh.
+
 ## 2026-10-29 (night): reel seven "Nani ghost": feedback session done, FINAL full-v4 built and in QA
 
 - Branch `reel/07-nani-ghost`, worktree ~/Desktop/sourabh-anime-reel07; project `projects/everyday-ai-nani-ghost-hi/`.

@@ -71,14 +71,15 @@ for name, ids in SETS.items():
                 act = uniform_filter1d(maximum_filter1d(act, int(2.0 * SR)), int(1.5 * SR))
             g *= 10 ** (dk * act / 20)
         if cid in ("M1", "M1i"):  # sound review #2: Mummy's far "Sourabh, utho!" (29.2-35.6): a fixed extra -9 dB, 0.5 s ramps
-            tt = a + np.arange(L) / SR
-            g *= 10 ** (np.interp(tt, [29.2, 29.7, 35.1, 35.6], [0, -9, -9, 0]) / 20)
+            tt = a + np.arange(L) / SR  # + final sound check: -4 dB under the S3 phone buzz (Nani's call set-up, 37.0-39.0)
+            g *= 10 ** ((np.interp(tt, [29.2, 29.7, 35.1, 35.6], [0, -9, -9, 0])
+                         + np.interp(tt, [36.7, 37.0, 39.0, 39.3], [0, -4, -4, 0])) / 20)
         mus[i:i + len(m)] += m * g[:len(m), None]
     pre = P / f"out/_v4{name}.wav"
     wavfile.write(pre, SR, ((base + mus) * 10 ** (1.1 / 20)).astype(np.float32))  # +1.1 dB global (after the sound-review trims): about -14.6 LUFS, AAC TP under -1
     out = P / f"out/full-audio-v4-{name}.wav"
     subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-i", str(pre), "-af",
-                    "aresample=192000,alimiter=limit=0.75:level=disabled:attack=1:release=150,aresample=48000",
+                    "aresample=192000,alimiter=limit=0.71:level=disabled:attack=1:release=150,aresample=48000",
                     "-c:a", "pcm_s24le", str(out)], check=True)
     pre.unlink()
     aac = P / f"out/_v4{name}.m4a"
