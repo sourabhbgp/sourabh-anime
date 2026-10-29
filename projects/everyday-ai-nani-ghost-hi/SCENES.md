@@ -115,21 +115,10 @@
 # SEE: he gets up and walks out of the room (cut on his exit, no walk cycle). The camera stays in the empty room, then
 #   moves low, under the bed: her dusty blue bag is there. Only we see it. End.
 
-# ===== S11. CTA: TO BE DECIDED (Sourabh 2026-10-29); old narrator draft below (84.5 to 92.5) =====
-# SEE: dim to dark on the empty bed and the open bag; quiet pills: share, comment, follow.
-# LEAD 0.6
-# VOICE: calm, plain, warm at the question; not sad, no sigh.
-[NARRATOR, plain, normal] Jinki Nani-Dadi abhi hain, is Diwali unhe ghar bulaa lo. Unke saath share karo. (If your Nani or Dadi is still here, invite them home this Diwali. Share this with them.)
-[NARRATOR, warm, normal] Nani ke ghar ki kaunsi Diwali aaj bhi yaad hai? Comment karo, follow karo. (Which Diwali at Nani's house do you still remember? Comment, follow.)
-# HOLD 0.6
-
-# ---------------------------------------------------------------------------------------------------------------------
-# v3 changes (Sourabh, 2026-10-28)
-# - NEW HOOK (second note): no Nani in the hook at all; door, wind, lightning, a shadow, a creep to his sleeping face,
-#   silence, then the phone rings loud and we cut mid-ring to morning. Replaces the built hook v10.2.
-# - The dream ends on her call ringing; he wakes into a bright ordinary morning, relaxes, sees "Nani, missed call",
-#   decides someone else has the number, and gets on with his day (false calm before the night).
-# - Mummy's shadow at his door is a false scare: we think it is her, it is Mummy.
-# - Toffee removed (plant, gift, dabba, Mummy's toffee). The ending is the unpacked bag and Mummy's dream.
-# - Peeks cut from three to two (path of diyas; empty), the knock behind his head kept between them.
-# - About 92 s (v2 was about 108 s).
+# ===== S11. CTA (Sourabh 2026-10-29) =====
+# Over black after the bag; the narrator mocks Sourabh (he never invited her, so she came herself).
+[NARRATOR, amused, slow] Aur mat bulao Nani ko... [chuckles softly] (Go on, keep not inviting Nani...)
+[NARRATOR, plain, normal] Nani kuch kehna chahti hain. (Nani wants to say something.)
+# SEE: in the dark her face emerges (the first hook's look, hair over her mouth, one milky eye): C1.
+[NANI, eerie, slow] [softly] Beta... share karo. Comment karo... aur follow karo. (Dear... share. Comment... and follow.)
+# SOUND: her laugh, once; hard cut to black.

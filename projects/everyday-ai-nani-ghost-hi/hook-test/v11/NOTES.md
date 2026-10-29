@@ -599,3 +599,95 @@ screen); S10c from the drone, slow push to the bag (whole bag in frame); black i
 4082 frames, 136.06 s; audio upto-s10-audio-v1 as is: -14.8 LUFS, -1.3 dBTP. out/s10-v1.mp4.
 Open: Y1's transplanted mouth is a stand-in (a real mouths-Y1 set would be cleaner); S10b's drawn swinging door unused
 (a static motion-blurred leaf would read frozen); no zip-fully-open drawing (pull 2 is heard over F9).
+
+## full-v1 (2026-10-29): hook to S11 on out/full-audio-v1.wav, nothing trimmed
+render_beat2.py (beat-v2): QA s10-v1 #3, a dark dip (whole frame to 6% from 0.5 s, S5's last state -> N5p swapped at
+1.5 s at the bottom, back up by 2.6 s): never two faces. render_s91011.py: S9 v2 clock (mix_s910_v2), S10, S11
+(mix_s11). QA s10-v1 folded: (1) the M9 set darkened by ONE luminance gain (hue kept), her lift and the flash light are
+luminance lifts of what is brighter than its surround (no box of light), M9 shots get grade_night's toe only (no cold
+pull): off-white saree, grey hair, blue bag; (2) zip states change on each pull's frame (ZIP times), picture times are
+frame centres (the 1-frame lag gone), the faint = F9 close -> F9b wide on the thud (fall clip onset +0.50);
+(4) mouths-Y1 on the reply; (5) S10c-open. S9: F9 wide | flicker 1.00: M9, pulls 1-3 | F9 push, "Nani...?" |
+flicker 5.60: M9, pull 4 | F9 close, "Nani..." (mouths-F9, cap 3) | M9, pull 5 (M9c), slow creep onto her head |
+SNAP 9.44: hard cut close on M9b's head over M9c (hard neutral-cold light, 3-frame jolt), the laugh | F9 close |
+thud: F9b wide | black. S11: black under the narrator; R8v2 (stand-in for C1-face) emerging from the dark over 3 s
+from 0.25 s before her line, slow push, no lip flap; hard cut at 12.52.
+Missing (code picks them up by name when they land): M9z1, M9z3 (pulls 1, 3, 4 hold the previous state), F9-terror,
+C1-face (S11), F9-laugh.
+full-v1 result: 4575 frames, 152.50 s, -14.6 LUFS, -1.2 dBTP (full-audio-v1 as is).
+
+## full-v2 (2026-10-29): the expression states (ART-MAP "Beta terror pass"), nothing trimmed
+- render_s5v7.py (wraps render_s5v6): face-only states on N5g (state minus N5g-ext inside his face box): steps 1/3/5
+  N5g-dart, 2/4/6 N5g's own face (darting); the music cut N5g-hold; the creak N5g-flinch to the reveal. 599 frames.
+- render_s67v4.py (from s67v3): N6a-disbelief after the call screen; N6b-fear on the breathing, N6b-fear2 rising
+  (the whisper stays N6b-door + mouths); N6c-panic on the cut call; from the drop the S7 states (phone dark on the
+  blanket): S7b, S7a on the soft knock (0.6 s), S7b through the breath, S7c hands over ears from the first slam, S7d1
+  on the dead stop, N5g-hold from the flame-out. Screen dimming dropped (no lit phone in S7 now).
+- render_s8v5.py (from s8): the whisper on B8b-fear + mouths-B8b-fear; B8b-fear when silent; Preact1 after peek 1
+  (B8 framing), Preact2 after peek 2 (its own wide shot), Preact3 on peek 3's relief breath (to 0.6 s before shut 3,
+  then the crack closing).
+- render_s91011v3.py: M9z1/M9z3 on their pulls (states after pulls 1-5: M9z1, M9a, M9z3, M9z3, M9c); F9-terror close
+  after the snap, F9-laugh (wide, sliding down the door) from T_FALL-0.25 to the thud, F9b on it; F9-drain not used;
+  S10 Y1-confusedL as the eyes open, Y1-confusedR from Mummy's call, Y1 + mouths-Y1 reply; S11 on CTA-C1.
+full-v2 result: 4575 frames, 152.50 s, -14.6 LUFS, -1.2 dBTP (full-audio-v1 as is). out/full-v2.mp4.
+
+# S4 audio v2 (2026-10-29): one continuous shot
+
+`mix_s4v2b.py` -> `out/s4-audio-v2.wav` (5.0 s, was 5.3) and `out/full-audio-v2.wav` (152.21 s). Same level system as
+mix_s34v2 (SOUND-s34 targets against the approved S2 speech). Courtyard dusk from the cut (far crickets -36, one close
+cricket -42, neem breeze -40, the far dog once at 0.35 s); a very low dread under the tilt (the score's 333220,
+lowpass 900, -50); THE MOMENT at 3.40 s (global 43.56): the wick catch (onset 1 frame before the flame) + a soft low
+swell (a real gust from the hook's wind_window_a, lowpass 1.2 kHz, and a low bowed string note from 507741, lowpass 500;
+no synthesized whoosh), then hollow quiet (close cricket stops dead, breeze out, far crickets -7 dB and darker).
+S4 global 40.16 to 45.16; everything after 0.30 s earlier than in full-audio-v1 (S5 45.16, S6 68.63, S8 97.13,
+S9 113.24, S10 127.51, S11 139.68, end 152.21).
+AAC check on the full file: the S8 hit (now 111.64) overshot to -0.6 dBTP at 192k in this encode (AAC varies with the
+joined content), so it is trimmed 1.5 dB (111.5 to 112.9): AAC 192k -1.7, 256k -1.8, 128k -0.9 dBTP; -14.7 LUFS. Cost:
+the S8 hit now measures -9.1 dBFS (50 ms) vs the S7 slams -7.8.
+
+full-audio-v2 re-rendered (coordinator: the S8 hit must stay the biggest moment): the S7 slams lowered 2.5 dB
+(89.45 to 92.20, growth and rattle kept, one gain) and the S8 hit kept 1.5 dB under its stem level (the least that
+keeps AAC under -1 dBTP: at full level it overshoots to -0.6 at 192k). Measured (50 ms): full band hit -9.1 vs slams
+-10.3; phone band (250 Hz to 8 kHz) hit -11.2 vs slams -18.7 (+7.5 dB) and the bell -11.7. -14.9 LUFS; AAC 192k
+-1.7, 128k -0.8, 256k -1.8 dBTP.
+
+## full-v3 prep (2026-10-29): S4 v4 and the CTA (waiting for full-audio-v3 and QA full-v2)
+- render_s4v4.py: S4T one slow eased tilt (0.25 to 3.25 s) from the photo to the charpai; at 3.40 (frame 102,
+  global 43.567) S4T-b's band (rows 2330 to 3830, feathered) swaps in on one frame: the diya lit AND the bag gone; the
+  flame breathes (its own light, on twos), a tiny push. out/s4-v4-picture.mp4 150 frames (reel 1205 to 1354);
+  out/s3-v3-picture.mp4 = s34-v3's first 120 frames (S3 unchanged). Join: hook v12bc 598 + S2 v4 487 + S3 120 +
+  S4 150 = 1355 frames = 45.167 (S5 at 45.16 in full-audio-v2).
+- render_cta.py (clock in cta_clock.json: PLACEHOLDER until full-audio-v3): S10c-open frozen at S10's last framing
+  (z 1.12, cx 643), 40% darker over 1 s; "Nani kuch kehna" -> CTA1 dissolve 0.6 s, a slow drift to cx 808 / z 1.14 (her
+  pointing hand whole at the drawing's right edge, her eye at the left); her line -> CTA2 in its own closer shot (z 1.9
+  on her eye and the card), "Follow karo" in Permanent Marker (media/fonts, Apache 2.0) perspective-mapped into the card,
+  ink multiplied; "share" -> CTA3 (wide again) and the pills SHARE / COMMENT / FOLLOW (the earlier reels' CTA pill:
+  #F2B33D, #0A1020 Baloo 2 800, back-out pop 0.36 s) right-aligned at x 1004, y 470 / 630 / 790, staying to the end;
+  hard cut to black at the audio's end.
+
+## full-v3 (2026-10-29): S4 v4 + the new CTA on full-audio-v3 (cta_clock.json filled: S11 from 139.68), QA full-v2 NOT
+folded (it landed during the build). Join: hook 598 + S2 v4 487 + S3 120 + S4 150 + S5 v7 599 + beat v2 105 + S6/7 v5
+855 + S8 v5 483 = 3397 (S9 at 113.23); night grade from 45.1633; + S9 v3 428 + S10 v3 365 + CTA 392 = 4582.
+
+## full-v3b (2026-10-29): qa-full-v2 folded
+- #1 render_s2v5.py: lips closed at the envelope dips of "number" (reel 642-643) and "baje" (685-686).
+- #2/#3 render_s5v8.py: only the eyes (and the mouth) change, small feathered ellipses at N5g's own features; no
+  darting alternation (the drawn dart looks away from the door): wide eyes on step 3, + the held-breath mouth on the
+  music cut, the flinch eyes+mouth on the creak. #4: "Haan Mummy": closed on the m onset and on the mm dip.
+- #5/#6/#7/#14 render_s67v5.py: N6b-fear/fear2 pasted by eyes, brows and mouth only (the blue rim and the jaw stay);
+  N6c-panic's screen dims over the 0.35 s before the drop; S7c held through the dead stop to the flame-out, then
+  N5g-hold (S7d1 dropped).
+- #8 render_s8v6.py: B8 in silence = mouths-B8b-fear state 0 (one mouth style, closed).
+- #10/#12/#13/#15/#16/#17/#18 render_s91011v4.py: zip pulls 1-3 dissolve the bag/hands region over 3 frames; pull 4
+  holds M9z3 (a split dissolve held a half-ghost bag); pull 5 dissolves M9z3 -> M9c over 0.4 s; the buckle gets a slow
+  camera sink (whole frame); S10: YA cut to Y1-confusedL on the waking breath (YC dropped: a dissolve showed two
+  faces); Mummy's call and the reply on Y1-confusedR + mouths-Y1 (closed while she speaks); the reply's "Mu" onset and
+  "mm" dip both closed. Not changed: #9 (none needed), #11 (pull 4 has no new drawing), #19 (S11 replaced by the CTA).
+- S5 "Mummy" mm: the take has no envelope dip inside the word: closed at 55% into the voiced run (lip idx 52-53).
+full-v3 result: 4582 frames, 152.73 s, -14.8 LUFS, -1.7 dBTP. full-v3b: same numbers (QA full-v2 folded).
+
+## full-v3c (2026-10-29, last build of the session): CTA v2 (Sourabh)
+render_cta.py -> out/cta-v2-picture.mp4: CTA2 (her eye + the "Follow karo" card, closer shot) is the main frame from
+her line to the end (no CTA3); a very slow push (z 1.90 -> 2.00); the pills centred in the empty floor under the card
+(y 1185 / 1335 / 1485; clear of her eye and the card; the last pill above y 1560). full-v3c = full-v3b + CTA v2:
+4582 frames, 152.73 s, -14.8 LUFS, -1.7 dBTP. QA full-v3b had not landed: nothing from it is folded.

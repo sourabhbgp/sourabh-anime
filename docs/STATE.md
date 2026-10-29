@@ -1,5 +1,25 @@
 # State
 
+## 2026-10-29 (evening): reel seven "Nani ghost": FULL REEL built (full-v3c/v3d, 2:33), session closed for feedback
+
+- Branch `reel/07-nani-ghost`, worktree ~/Desktop/sourabh-anime-reel07; project `projects/everyday-ai-nani-ghost-hi/`.
+- Latest render: `out/full-v3d.mp4` if present (= full-v3c + QA full-v3b fixes), else `out/full-v3c.mp4`. 152.7 s,
+  -14.8 LUFS. Sourabh: "almost 80%"; NEXT SESSION he gives feedback on frames, dialogue, everything. Do NOT trim on
+  my own (memory: story-over-length); he decides all cuts.
+- Story (SCENES.md, many scene-by-scene changes; LEARNINGS.md has every note): hook = his dream (door gap, one
+  shadow, footsteps, bangle, zoom to the gap, her dim face + the bell; J-cut ring into the morning; call log Mummy
+  8:04 / Nani 3:12 AM); S2 "Sourabh, utho!"; S3 lights; S4 one tilt (garlanded photo -> charpai: diya lights, bag
+  vanishes); S5 Mummy's diya false scare; time passing; S6 silent call (ghost never speaks); S7 knock, breaths,
+  slams, complete silence; S8 three peeks (far, closer, empty + relief) -> one-eye reveal from behind the door;
+  S9 she unzips the bag, he calls "Nani...?" twice, she snaps up + laugh, he faints; S10 morning, Mummy calls him out,
+  the bag under the bed; S11 CTA over the frozen bag shot: narrator laughs "Aur mat bulao Nani ko...", "Nani kuch
+  kehna chahti hain", Nani (ghost echo G1) "Beta... share karo. Comment karo... aur follow karo." holding a "Follow
+  karo" card; SHARE/COMMENT/FOLLOW amber pills.
+- Audio: `out/full-audio-v3.wav` (approved per scene; NOTES in media/voice/*/). Build: `hook-test/v11/` scripts +
+  NOTES.md; art `media/art/hook11/` (ART-MAP "Hook v11"). Reviews: `reviews/qa-full-v3b.md` latest.
+- ElevenLabs about 1,900 characters left. ChatGPT: about 120+ images used on 2026-10-29 (no cap hit).
+- Then: cover, caption, posting (insta-upload skill), learnings into skills, merge.
+
 ## 2026-10-29 (night): reel seven "Is Baar Aa Jaaun?" (Nani ghost): built through S8, PAUSED for the night
 
 - Branch `reel/07-nani-ghost`, worktree ~/Desktop/sourabh-anime-reel07. Script: `projects/everyday-ai-nani-ghost-hi/SCENES.md`
