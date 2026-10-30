@@ -1,5 +1,7 @@
 # Publish: Nani ghost (Hindi, reel seven)
 
+**DELETED ~6:30 PM IST 2026-10-30** (Sourabh; ~4,000 views, ~100 likes, 0 comments in ~2 h). **Re-posted as a TRIAL reel** the same evening from his phone app: same `out/reel07-final.mp4`, `cover/cover.jpg`, caption below (files staged in `~/Desktop/reel07-trial/`). Trial link: TBD. Read at 48 to 72 h; if good, Share to everyone on the same trial.
+
 **LIVE (normal post) 2026-10-30 ~4:25 PM IST: https://www.instagram.com/reel/DfHabF9BgC8/**, staged by Claude in desktop Chrome (chrome-devtools), Share tapped by Sourabh. Cover X, caption below, AI label ON, comments ON, auto-captions OFF. Confirmed live via the Graph API (caption correct).
 
 Posting is Sourabh's action (this evening, 2026-10-30, ON HIS WORD ONLY). Route: desktop Chrome (instagram.com), NOT the API (Sourabh). Final video: `out/reel07-final.mp4` (2:35, 120 MB, H.264 High

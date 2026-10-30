@@ -67,6 +67,10 @@ first trial post check in the app that it really is a trial.
 **FAILED 2026-10-13 (reel five, Debw6D0Douq):** `trial_params` MANUAL was sent through this Facebook Login route and the
 reel went out as a normal post (read back is_shared_to_feed=true, profile posts +1, Sourabh confirmed in the app).
 Until a fix is proven, a trial reel goes through the phone app (Trial toggle), not this script.
+Using a trial (Instagram creators blog; checked 2026-10-30): only non-followers see it; insights after about 24 h.
+If it does well, tap "Share to everyone" on the SAME trial (keeps its views and comments); never upload a new copy
+(starts at zero, risks duplicate/unoriginal). If it does badly, leave it as a trial; never delete it (the insights
+are lost). Auto-share after 72 h is ON by default: turn it off when we want to decide from the numbers ourselves.
 
 ## Not in the API
 

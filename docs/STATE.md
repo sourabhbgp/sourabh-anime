@@ -1,5 +1,18 @@
 # State
 
+## 2026-10-30 (evening): reel seven DELETED, re-posted as a TRIAL reel; waiting for insights
+
+- Normal post DfHabF9BgC8 (~4:25 PM IST) deleted by Sourabh ~6:30 PM: about 4,000 views, ~100 likes, 0 comments in
+  ~2 h (lowest of all reels, but judged at 2 h vs the others at days; deleting lost its insights).
+- Re-posted the SAME files (video, cover X, caption) as a TRIAL reel from his phone app, 2026-10-30 evening. Files:
+  `~/Desktop/reel07-trial/` (pulled from HF). The API trial flag is broken (insta-upload skill), so trials go via the app.
+- Plan: read trial insights at about 48 to 72 h (skip rate, avg watch, shares, not likes). Good: "Share to everyone"
+  on the SAME trial (keeps its numbers); never upload a new copy. Bad: leave it as a trial, never delete it.
+- Auto-share after 72 h is on by default: check in the app whether he turned it off (we want to decide ourselves).
+- Open question to test, not conclude: is horror wrong, or was it the 2:35 sequel (needs reel six) with no AI angle?
+- Rule from this: never delete a reel before 72 h; hide/archive instead so the insights stay.
+- Need from Sourabh: the trial reel link (to log it and read insights).
+
 ## 2026-10-30: reel seven "Nani ghost" POSTED and MERGED into main (branch reel/07-nani-ghost kept as the record)
 
 - Closed out: drafts pruned (935 files), keep set (828 files, 2.4 GB) pushed to HF and freed: `media.py pull
