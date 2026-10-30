@@ -1,5 +1,7 @@
 # Publish: Nani ghost (Hindi, reel seven)
 
+**LIVE (normal post) 2026-10-30 ~4:25 PM IST: https://www.instagram.com/reel/DfHabF9BgC8/**, staged by Claude in desktop Chrome (chrome-devtools), Share tapped by Sourabh. Cover X, caption below, AI label ON, comments ON, auto-captions OFF. Confirmed live via the Graph API (caption correct).
+
 Posting is Sourabh's action (this evening, 2026-10-30, ON HIS WORD ONLY). Route: desktop Chrome (instagram.com), NOT the API (Sourabh). Final video: `out/reel07-final.mp4` (2:35, 120 MB, H.264 High
 6 Mbps, AAC). Cover: `cover/cover.png` (+ cover.jpg) = option X, PICKED (night, light suspense, no horror so the ghost stays a surprise: "Raat 3 baje Nani ka call?" / "Par Nani toh...").
 Caption rules: `docs/research/captions.md`. Last post: reel six, Fri 23 Oct ~4:33 PM IST.
