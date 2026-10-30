@@ -7,6 +7,7 @@
 - Final music: Ishikari Lore, Unseen Horrors, Gathering Darkness (Kevin MacLeod, CC BY 4.0: caption credit line).
 - Last checks (reviews/): qa-final.md PASS (picture), sound-final.md PASS; fixes folded. Story ratings: Opus 7 / 6.5,
   Codex 6.5 / 5.5 (reviews/story-rating-*.md); Sourabh: no story changes. Cover and caption: later today.
+- READY TO POST (his word only, desktop Chrome, not the API): out/reel07-final.mp4, cover/cover.png (option X), caption in publish.md.
 - Last post: reel six Fri 23 Oct ~4:33 PM IST (live API). After posting: LEARNINGS -> skills, merge to main, clean_reel.sh.
 
 ## 2026-10-29 (night): reel seven "Nani ghost": feedback session done, FINAL full-v4 built and in QA

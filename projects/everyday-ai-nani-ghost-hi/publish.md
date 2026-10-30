@@ -1,12 +1,12 @@
 # Publish: Nani ghost (Hindi, reel seven)
 
-Posting is Sourabh's action (this evening, 2026-10-30). Final video: `out/reel07-final.mp4` (2:35, 120 MB, H.264 High
-6 Mbps, AAC). Cover: `cover/cover.png` (copy of the option he picks from `cover/cover-A/B/C.png`).
+Posting is Sourabh's action (this evening, 2026-10-30, ON HIS WORD ONLY). Route: desktop Chrome (instagram.com), NOT the API (Sourabh). Final video: `out/reel07-final.mp4` (2:35, 120 MB, H.264 High
+6 Mbps, AAC). Cover: `cover/cover.png` (+ cover.jpg) = option X, PICKED (night, light suspense, no horror so the ghost stays a surprise: "Raat 3 baje Nani ka call?" / "Par Nani toh...").
 Caption rules: `docs/research/captions.md`. Last post: reel six, Fri 23 Oct ~4:33 PM IST.
 
 ## Caption (copy from here)
 
-Raat 3:12 baje Nani ka missed call aaya... 👻
+Raat 3:12 baje Nani ka missed call aaya... 🪔
 
 Pichhli Diwali Nani ko bulaya nahi tha. Is baar woh khud aa gayi.
 
@@ -14,7 +14,7 @@ Aapke ghar mein kabhi raat 3 baje kisi ka call aaya hai?
 
 (Cartoon aur awaazein AI se bani hain.)
 
-#HorrorComedy #Diwali #NaniKiYaad #AIjugaad
+#Diwali #NaniKiYaad #HindiStory #AIjugaad
 
 Music: "Ishikari Lore", "Unseen Horrors", "Gathering Darkness" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0 (creativecommons.org/licenses/by/4.0). Cut and mixed under our voices.
 
