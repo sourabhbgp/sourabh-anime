@@ -32,6 +32,8 @@ REELS = {
     "DeCEQO_u4qh": ("R4 birthday p1", 140.8),
     "DeO4Y9MNYS-": ("R4 birthday p2", 131.2),
     "DebxpeVD1oh": ("R5 kurta", 64.0),
+    "De1Ztc8NJf2": ("R6 agli diwali", 122.0),
+    "DfHvknKOuh_": ("R7 nani ghost TRIAL", 155.0),
 }
 REEL_METRICS = ["views", "reach", "likes", "comments", "shares", "saved", "total_interactions", "reposts",
                 "ig_reels_avg_watch_time", "ig_reels_video_view_total_time", "reels_skip_rate", "total_views"]

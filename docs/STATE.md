@@ -11,7 +11,7 @@
 - Auto-share after 72 h is on by default: check in the app whether he turned it off (we want to decide ourselves).
 - Open question to test, not conclude: is horror wrong, or was it the 2:35 sequel (needs reel six) with no AI angle?
 - Rule from this: never delete a reel before 72 h; hide/archive instead so the insights stay.
-- Need from Sourabh: the trial reel link (to log it and read insights).
+- Trial: https://www.instagram.com/reel/DfHvknKOuh_/ (7:32 PM IST, is_shared_to_feed=false). Insights come through the API: `python3 scripts/ig_insights.py reels`. No auto-share option showed in his app.
 
 ## 2026-10-30: reel seven "Nani ghost" POSTED and MERGED into main (branch reel/07-nani-ghost kept as the record)
 
