@@ -289,3 +289,22 @@ The title must read as natural Hindi on its own: no half-phrases.
 - **Covers are posters:** an image that tells the conflict, the title plus one short curiosity hook, bold readable
   font (audience mostly women 24 to 40), never cursive.
 - **Hook:** the first 3 s must carry the strongest image or question (part 1 opened on a calendar; he flagged it).
+
+## Reel seven lessons (2026-10-30, "Nani ghost", posted DfHabF9BgC8)
+
+- **Feedback one issue at a time:** he gives a list, then we fix and approve each item before the next (one page, one
+  question). Collect all his notes before a full rebuild; trial versions side by side (MORE/LESS music, A/B/C takes).
+- **Music in a 2.5 min story:** few tracks from one family, changes only on story turns, scares on silence; he picked
+  by ear from auditions over the real scene (`media/sfx/score/*/audition_*.py`, horror catalogue page). The ending after a
+  shock gets NO music and NO ambience; slow cosine fades, never a squared ramp (it reads as an instant stop).
+- **QA misses he caught:** a broken door-lever grip and mixed mouth styles in one shot. Both are now reel-qa rules
+  (hands and grip physics in EVERY shot; one mouth source per shot). Animate any moving part with the in-between method
+  (reel-art: start + end frame, all frames in one ChatGPT sheet).
+- **Faces follow the story beat, not neutrality:** after a terrifying night he wakes shaken, then uneasy; breathing
+  matches the face (fast with lips parted, calming with lips closed). Do not read "he looks normal" as an instruction.
+- **Lines must match the picture:** "Phone rakho" was cut because he was not on his phone (cut the phrase from the take,
+  room tone in the gap, lips closed over it: no new voice needed).
+- **Cover for a twist reel:** no spoiler. He wanted a night, light-suspense cover (scared face + "Raat 3 baje Nani ka
+  call?"), not the ghost; the caption stays spoiler-free too (no horror emoji or tag).
+- **Delivery:** the master render is 1.3 GB (grain); post a two-pass 6 Mbps copy (~120 MB). Chrome posting: the caption
+  goes in with a synthetic paste event (keeps line breaks, no hashtag autocomplete), crop Original, cover from file.
