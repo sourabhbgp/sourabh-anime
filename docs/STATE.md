@@ -2,6 +2,10 @@
 
 ## 2026-10-30: reel seven "Nani ghost" POSTED and MERGED into main (branch reel/07-nani-ghost kept as the record)
 
+- Closed out: drafts pruned (935 files), keep set (828 files, 2.4 GB) pushed to HF and freed: `media.py pull
+  projects/everyday-ai-nani-ghost-hi` brings it back. Worktree ~/Desktop/sourabh-anime-reel07 retired.
+- Next: the YouTube intro (`git switch youtube/01-intro` in the main folder), or the next reel (new branch from main).
+
 - Post file: `projects/everyday-ai-nani-ghost-hi/out/reel07-final.mp4` (2:35, 120 MB, 6 Mbps two-pass, -15.3 LUFS,
   -1.8 dBTP); master `out/reel07-final-master.mp4`, final audio `out/reel07-final-audio.wav`. Build: hook-test/v11/NOTES.md (full-v4) + build_full_v4.py.
 - Final music: Ishikari Lore, Unseen Horrors, Gathering Darkness (Kevin MacLeod, CC BY 4.0: caption credit line).
@@ -84,7 +88,7 @@ references to the Instagram reels after the opening). Board made with the `rough
 
 - **One folder:** `youtube/01-intro`, `youtube/channel-setup`, `facebook/page-setup` and `lab/blender-anime` are merged into
   main and their worktrees deleted (branches kept as records). Work on a branch in THIS folder (`git switch <branch>`); the
-  only other worktree is `~/Desktop/sourabh-anime-reel07` (Nani Ghost, still open, 10 GB local).
+  reel07 worktree (Nani Ghost) was retired 2026-10-30 after its merge; its media is on HF (MEDIA.json).
 - **Media on Hugging Face:** private dataset `sourabhbgp1994/sourabh-anime-media` (20.1 GB of 100 GB free). All 8 posted
   reels and the finished lab runs (old LoRA v1/v2/v3/run-test, image tests, Blender, animation tests) were pushed,
   hash-verified and freed: this folder went from 27 GB to 8.9 GB. Each moved folder has a committed `MEDIA.json`.
