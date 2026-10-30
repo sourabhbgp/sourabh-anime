@@ -21,6 +21,23 @@ Write this table first, in the art brief or ART-MAP, and count:
 - Fixes are always batched into such grids. One edit per image is a waste.
 - Every item with an empty "Depends on" is **submitted at the same time, each in its own tab** (2 to 3 tabs). Only truly
   dependent items wait (a mouth set waits for its base face; nothing else waits).
+- **Same shot, one thing changes = edits of ONE master frame, never grid panels.** When the camera stays and only a
+  small thing changes (a door opening, a curtain, a lightning flash, a shadow, eyes waking, someone in a door gap),
+  draw the master once, then ask ChatGPT to EDIT that frame changing only that thing, and paste back only the changed
+  region. Grid panels redraw the whole room each time and the room jumps on the cut (reel seven hook v11.5, Sourabh:
+  "keep the frame same"). Different shots (wide, close, another place) can still share a 2x2 grid. Plan which shots
+  are masters and which are edits in the image plan, so all scenes can be planned at once.
+
+## Animating anything that moves (in-betweens in ONE image)
+
+Sourabh's method (2026-10-28 head turn; restated 2026-10-29 for a door lever, "use it wherever anything moves"):
+- Give ChatGPT the START frame and the END frame (and a MIDDLE key for a big move) of the part that moves, cropped from our
+  shot, and ask for ALL the in-between frames in order in ONE image (a 4x2 grid of the same crop). Never draw the frames
+  one by one in separate images: they will not line up. PROVEN (head turn, reel seven lever)
+- We cut the grid, scale each frame back, align it to the start key on a part that must not move (door plate, background),
+  and paste only the moving region over the one fixed plate, on twos, eased. PROVEN
+- The middle frames go by fast: lower quality there does not matter; the start and end keys must be clean. PROVEN (his words)
+- Default for every moving part (a lever press, a door, a head turn, a hand reaching), without being asked.
 
 ## Uploads: never a wrong image
 

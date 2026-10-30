@@ -183,3 +183,8 @@ brand/facebook/cover.png
 lab/*/layers/
 lab/*/src/
 lab/*/out/
+
+# worktrees symlink the heavy tool folders from the main checkout
+/.venv-voice
+/.venv-parler
+scripts/node_modules

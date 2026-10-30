@@ -1,0 +1,95 @@
+{
+ "fps": 30,
+ "cues": {
+  "door": 0.0,
+  "n1b": 0.5,
+  "n2": 1.0,
+  "curtain": 1.6,
+  "flash1": 2.5,
+  "n2b": 3.0,
+  "flash2": 3.8,
+  "n2c": 4.2,
+  "gust2": 4.4,
+  "creep": 4.6,
+  "step": 5.8,
+  "close": 7.0,
+  "light_up": 8.5,
+  "cut": 8.8,
+  "ring_stop": 9.6,
+  "breath": 10.6,
+  "cooker": 11.0,
+  "end": 12.0
+ },
+ "shots": [
+  [
+   "door",
+   "N1",
+   "dark"
+  ],
+  [
+   "n1b",
+   "N1b",
+   "dark"
+  ],
+  [
+   "n2",
+   "N2",
+   "dark"
+  ],
+  [
+   "curtain",
+   "N4",
+   "dark"
+  ],
+  [
+   "flash1",
+   "N4",
+   "flash1"
+  ],
+  [
+   "n2b",
+   "N2",
+   "dark"
+  ],
+  [
+   "flash2",
+   "N3",
+   "flash2"
+  ],
+  [
+   "n2c",
+   "N4",
+   "dark"
+  ],
+  [
+   "step",
+   "N4c",
+   "dark"
+  ],
+  [
+   "close",
+   "S1",
+   "night"
+  ],
+  [
+   "light_up",
+   "S2",
+   "phone"
+  ],
+  [
+   "cut",
+   "M1",
+   "day"
+  ],
+  [
+   "ring_stop",
+   "M2",
+   "day"
+  ],
+  [
+   "breath",
+   "M3",
+   "day"
+  ]
+ ]
+}

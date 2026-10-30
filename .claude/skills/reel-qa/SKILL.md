@@ -35,7 +35,12 @@ The render (`out/*.mp4`), the storyboard (`STORYBOARD*.md`: shots, times, overla
   no easing, a double exposure, or an overlay that lands on the wrong shot. A clean hard cut is fine.
 - **Hands and bodies at full size:** count hands and fingers, thumb side (back of a right hand to camera = thumb on
   picture-LEFT), every held object has a hand under or around it, phone screen faces the holder unless it is an
-  insert, ears, eyes. Contact sheets are too small for this.
+  insert, ears, eyes. Contact sheets are too small for this. EVERY shot, not only the changed ones, and the grip
+  physics of each held object (a door lever inside the curled fingers, never passing through the hand): Sourabh caught
+  a broken lever grip in reel seven that three QA passes missed (2026-10-29). Dark shots: lift gamma before judging.
+- **One mouth style per shot:** within a shot the mouth must always come from the same source (the mouth sheet);
+  a reaction drawing swapping in its own drawn mouth (a frown, a teeth grimace) between sheet mouths reads as
+  "wrong frames" (Sourabh, reel seven S6). Flag any switch of mouth style, and any open mouth in silence, as a fail.
 - **Background stability:** consecutive frames of each shot; anything in the room that wobbles while a part moves is a
   part-warp: fail.
 - **Continuity across every cut:** who holds what, who is where, prop state (parcel, bucket, phone lit or dark, lid,

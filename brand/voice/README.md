@@ -13,6 +13,7 @@ Same voice for the same character in every reel.
 | Other mom (~35), key `OTHERMOM` | Pari M, Relatable Hindi Friend (library) | ~279 Hz | reel five's mother at the second mirror: on the same test line she sits 3.4 semitones above Mummy (~229 Hz), so her echo of Mummy's line reads as another, younger woman; casual everyday delivery. Five warmer candidates sat within 1.5 st of Mummy |
 | Little boy (~7), key `BOY` | Mini, Lively Cute Little female (library) | ~257 Hz speaking, ~400 whining | v6.3: the first pick (Amit) measured as an adult voice (formants below an adult woman's). Mini's formants on the same line are ~15% above an adult woman's (a child's small vocal tract); at 7, boys and girls sound nearly the same. Voice Design refused a child prompt (safety block). Fallback: an adult female line shifted up with rubberband (pitch and formants), recipe in `cast.json` |
 | Mama (~50), key `MAMA` | "Mama - Sourabh brand", our own Voice Design voice (reel six) | ~204 Hz preview (raised voice); ~247 vs Papa ~203 on the same shouted line | Nani's son, heard only on the phone; formants and pitch clearly apart from Papa's |
+| Phone operator, key `OPERATOR` | Gaia, Customer Service Agent (library) | ~229 Hz | reel seven's recorded "switched off" message: neutral Indian English female, the flattest of three on the same line; own take at stability 0.5, language en, phone band in the mix |
 
 Speaker keys have no underscores: `eleven_dialogue.py` and `split_take.py` read `[A-Z]+` only.
 

@@ -1,5 +1,76 @@
 # State
 
+## 2026-10-30: reel seven "Nani ghost" POSTED and MERGED into main (branch reel/07-nani-ghost kept as the record)
+
+- Post file: `projects/everyday-ai-nani-ghost-hi/out/reel07-final.mp4` (2:35, 120 MB, 6 Mbps two-pass, -15.3 LUFS,
+  -1.8 dBTP); master `out/reel07-final-master.mp4`, final audio `out/reel07-final-audio.wav`. Build: hook-test/v11/NOTES.md (full-v4) + build_full_v4.py.
+- Final music: Ishikari Lore, Unseen Horrors, Gathering Darkness (Kevin MacLeod, CC BY 4.0: caption credit line).
+- Last checks (reviews/): qa-final.md PASS (picture), sound-final.md PASS; fixes folded. Story ratings: Opus 7 / 6.5,
+  Codex 6.5 / 5.5 (reviews/story-rating-*.md); Sourabh: no story changes. Cover and caption: later today.
+- POSTED 2026-10-30 ~4:25 PM IST: https://www.instagram.com/reel/DfHabF9BgC8/ (Chrome; cover X). Next: fold LEARNINGS into the skills, merge reel/07 to main, clean_reel.sh.
+- Last post: reel six Fri 23 Oct ~4:33 PM IST (live API). After posting: LEARNINGS -> skills, merge to main, clean_reel.sh.
+
+## 2026-10-29 (night): reel seven "Nani ghost": feedback session done, FINAL full-v4 built and in QA
+
+- Branch `reel/07-nani-ghost`, worktree ~/Desktop/sourabh-anime-reel07; project `projects/everyday-ai-nani-ghost-hi/`.
+- Latest: `out/full-v4-less.mp4` and `out/full-v4-more.mp4` (same picture, 153.07 s; music LESS = 2 tracks, MORE = 4
+  tracks: Sourabh picks). Build recipe: hook-test/v11/NOTES.md "full-v4" (audio_full_v4.py, audio_music_v4.py,
+  render_s8v7.py, render_cta_v4.py, build_full_v4.py). QA: reviews/qa-full-v4-{A,B,C}.md.
+- This session's changes (all approved): CTA "Bachcho...", S8 "Kaun...? ...Kaun...?", S4 smooth transitions, music
+  (MUSIC-MAP.md), item list in FEEDBACK-NEXT-SESSION.md. Learnings in LEARNINGS.md.
+- Next: fold QA, Sourabh watches the final and gives notes; then cover, caption (music credits: Nu Flute, Long Note
+  Four, + Unseen Horrors and Gathering Darkness if MORE), post (his action).
+
+## 2026-10-29 (evening): reel seven "Nani ghost": FULL REEL built (full-v3c/v3d, 2:33), session closed for feedback
+
+- Branch `reel/07-nani-ghost`, worktree ~/Desktop/sourabh-anime-reel07; project `projects/everyday-ai-nani-ghost-hi/`.
+- Latest render: `out/full-v3d.mp4` if present (= full-v3c + QA full-v3b fixes), else `out/full-v3c.mp4`. 152.7 s,
+  -14.8 LUFS. Sourabh: "almost 80%"; NEXT SESSION he gives feedback on frames, dialogue, everything. Do NOT trim on
+  my own (memory: story-over-length); he decides all cuts.
+- Story (SCENES.md, many scene-by-scene changes; LEARNINGS.md has every note): hook = his dream (door gap, one
+  shadow, footsteps, bangle, zoom to the gap, her dim face + the bell; J-cut ring into the morning; call log Mummy
+  8:04 / Nani 3:12 AM); S2 "Sourabh, utho!"; S3 lights; S4 one tilt (garlanded photo -> charpai: diya lights, bag
+  vanishes); S5 Mummy's diya false scare; time passing; S6 silent call (ghost never speaks); S7 knock, breaths,
+  slams, complete silence; S8 three peeks (far, closer, empty + relief) -> one-eye reveal from behind the door;
+  S9 she unzips the bag, he calls "Nani...?" twice, she snaps up + laugh, he faints; S10 morning, Mummy calls him out,
+  the bag under the bed; S11 CTA over the frozen bag shot: narrator laughs "Aur mat bulao Nani ko...", "Nani kuch
+  kehna chahti hain", Nani (ghost echo G1) "Beta... share karo. Comment karo... aur follow karo." holding a "Follow
+  karo" card; SHARE/COMMENT/FOLLOW amber pills.
+- Audio: `out/full-audio-v3.wav` (approved per scene; NOTES in media/voice/*/). Build: `hook-test/v11/` scripts +
+  NOTES.md; art `media/art/hook11/` (ART-MAP "Hook v11"). Reviews: `reviews/qa-full-v3b.md` latest.
+- ElevenLabs about 1,900 characters left. ChatGPT: about 120+ images used on 2026-10-29 (no cap hit).
+- His feedback for next session: projects/everyday-ai-nani-ghost-hi/FEEDBACK-NEXT-SESSION.md (start there).
+- Then: cover, caption, posting (insta-upload skill), learnings into skills, merge.
+
+## 2026-10-29 (night): reel seven "Is Baar Aa Jaaun?" (Nani ghost): built through S8, PAUSED for the night
+
+- Branch `reel/07-nani-ghost`, worktree ~/Desktop/sourabh-anime-reel07. Script: `projects/everyday-ai-nani-ghost-hi/SCENES.md`
+  (v4 + many scene-by-scene changes; his notes in `LEARNINGS.md`). Story picked from 12 blind angles (`story/angles/`).
+- Latest render: `out/s8-v2.mp4` (1:49, hook + S2 to S8). Sourabh: "better, we will improve tomorrow". QA on it:
+  `reviews/qa-s8-v2.md` (was running at pause). Watch: her figure in peeks 1-2 may now be too dark on a phone.
+- Hook = his dream (v11.9; old v10.2 hook replaced): one frame, door opens a hand's width, shadow flashes, footsteps,
+  her eye in the gap, bell; J-cut ring into the morning; call log Mummy 8:04 / Nani 3:12 AM.
+- Approved audio per scene (media/voice/*/NOTES.md, out/*-audio-*.wav): S2 v3 ("Sourabh, utho!" = the name's one use),
+  S5 v8, S6+S7 v7b (the ghost does NOT speak; silent call, soft knock, breaths, 14 slams), S8 v2 (three peeks, relief,
+  door closing, one-eye reveal from behind the door). ElevenLabs about 2,288 characters left.
+- Build: `hook-test/v11/` (render_*.py, mix_*.py, NOTES.md), art `media/art/hook11/` (ART-MAP "Hook v11" results).
+  Agents this session: art (ChatGPT, qyg7uh8ij), sound/voice, builder, QA (reel-qa) per render.
+- Rules learned (also in LEARNINGS and the reel-art skill): same shot = edits of one master frame; never stretch
+  padding (outpaint); real scale vs the door; close ChatGPT tabs; dark night grade; no words for the ghost.
+- NEXT: Sourabh's notes on s8-v2 (darkness, readability), then S9 (the guest: "Aa... aa jaiye, Nani. Aaram se
+  baithiye."; the diya relights), S10 (morning, Mummy's dream line), S11 (narrator), each script -> audio -> picture
+  -> QA -> him; then full QA, cover, caption. The walking "follow" CTA idea is parked for a later test.
+
+## 2026-10-27: reel seven "Nani ghost" (branch `reel/07-nani-ghost`, worktree ~/Desktop/sourabh-anime-reel07): HOOK LOCKED
+
+- Horror experiment: the hook was built and tested before any script. LOCKED by Sourabh: `projects/everyday-ai-nani-ghost-hi/out/hook-test-v10.2.mp4`
+  (11.3 s; QA pass, independent taste 6/10 on v9.8 before its fixes). Plan, timeline and rules: `hook-test/HOOK-TEST.md`;
+  his notes: `LEARNINGS.md`; art: `ART-MAP.md`; sound: `hook-test/SOUND-v9.7.md`. Backup in ~/Movies/sourabh-anime/.
+- No video models (drawn ChatGPT frames only). Thunder only ever on its flash.
+- Next: Sourabh decides go or no-go on horror, then the story and script (reel-script skill). The hook ends on her
+  laugh in black; the "3 din pehle" bridge was cut, so the script decides how the story picks up.
+
+
 ## Branch `youtube/01-intro` (in this main folder: `git switch youtube/01-intro`; worktree retired 2026-10-27): YouTube intro, ACTIVE
 
 An INTRO video of the lead Sourabh, funny and entertaining, for old and brand-new viewers (not a story, no

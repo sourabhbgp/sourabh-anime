@@ -1,0 +1,4 @@
+@font-face { font-family: "Baloo 2"; font-weight: 800; src: url("../../video/assets/fonts/baloo2-latin-800.woff2") format("woff2"); }
+@font-face { font-family: "Baloo 2"; font-weight: 600; src: url("../../video/assets/fonts/baloo2-latin-600.woff2") format("woff2"); }
+html, body { margin: 0; width: 1080px; height: 1920px; background: transparent; overflow: hidden; }
+.w { position: absolute; inset: 0; font-family: "Baloo 2", sans-serif; font-weight: 800; color: #eef2f7; }

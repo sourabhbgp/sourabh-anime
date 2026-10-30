@@ -1,0 +1,25 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+/* v7: rows inset to x 90 to 990 so the 5% push never carries them into the 60 px side margins; bookmark right
+   edge x 914 (stays left of x 940).
+   v4: a full-width dark-mode FEED POST (our own design, no logo, no real names). The post image is
+   x 0-1080, y 390-1250 (must match POST in render_hook.py); this page draws only the rows around it. */
+.av { position:absolute; left:90px; top:312px; width:58px; height:58px; border-radius:50%; box-sizing:border-box;
+      border:3px solid #7a2630; background:radial-gradient(circle at 50% 38%, #c9c3b8 0 26%, #3b3f48 27% 100%); }
+.handle { position:absolute; left:164px; top:318px; font-size:31px; line-height:46px; }
+.dots { position:absolute; left:936px; top:316px; }
+svg { fill:none; stroke:#eef2f7; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round; }
+.ic { position:absolute; top:1272px; width:54px; height:54px; }
+.likes { position:absolute; left:92px; top:1342px; font-size:28px; line-height:40px; }
+.cap { position:absolute; left:92px; top:1386px; font-size:30px; line-height:44px; font-weight:600; }
+.cap b { font-weight:800; }
+</style></head><body><div class="w">
+<div class="av"></div><div class="handle">nani_ki_diwali</div>
+<svg class="dots" width="54" height="54" viewBox="0 0 24 24"><circle cx="5.5" cy="12" r="1.4" fill="#eef2f7"/><circle cx="12" cy="12" r="1.4" fill="#eef2f7"/><circle cx="18.5" cy="12" r="1.4" fill="#eef2f7"/></svg>
+<svg class="ic" style="left:86px" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-9.2-9.4C1.6 7.6 4 4.5 7.3 4.5c2 0 3.5 1.1 4.7 2.8 1.2-1.7 2.7-2.8 4.7-2.8 3.3 0 5.7 3.1 4.5 6.6-1.7 4.8-9.2 9.4-9.2 9.4z"/></svg>
+<svg class="ic" style="left:164px" viewBox="0 0 24 24"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.4L3.5 20.5l1.5-4.5A8.4 8.4 0 1 1 20.5 11.6z"/></svg>
+<svg class="ic" style="left:242px" viewBox="0 0 24 24"><path d="M21 3.5 10.2 13.8M21 3.5l-6.6 17-4.2-6.7L3.5 9.6 21 3.5z"/></svg>
+<svg class="ic" style="left:860px" viewBox="0 0 24 24"><path d="M6 3.5h12v17l-6-4.6-6 4.6z"/></svg>
+<div class="likes">3,108 likes</div>
+<div class="cap"><b>nani_ki_diwali</b> is Diwali aa jaun?</div>
+</div></body></html>

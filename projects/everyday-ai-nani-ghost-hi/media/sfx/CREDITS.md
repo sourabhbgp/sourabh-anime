@@ -1,0 +1,3 @@
+- Music: "Ishikari Lore" by Kevin MacLeod (incompetech.com), CC BY 4.0, http://creativecommons.org/licenses/by/4.0/ (FINAL morning music, M1). File media/sfx/score/m1/src/Ishikari Lore.mp3
+- Music: "Unseen Horrors" by Kevin MacLeod (incompetech.com), CC BY 4.0, http://creativecommons.org/licenses/by/4.0/ (M2, S5 steps). File media/sfx/score/m2/src/Unseen Horrors.mp3
+- Music: "Gathering Darkness" by Kevin MacLeod (incompetech.com), CC BY 4.0, http://creativecommons.org/licenses/by/4.0/ (M4, S8 peeks). File media/sfx/score/m2/src/Gathering Darkness.mp3

@@ -1,0 +1,15 @@
+{
+  "title": "everyday-ai-nani-ghost-hi",
+  "engine": "elevenlabs-dialogue",
+  "voiceNote": "Cast brand/voice/cast.json, Eleven v3 Text to Dialogue: scripts/eleven_dialogue.py then scripts/split_take.py",
+  "size": [1080, 1920],
+  "burnCaptions": false,
+  "captionFont": "'Baloo 2'",
+  "fonts": [
+    {"family": "Baloo 2", "src": "assets/fonts/baloo2-devanagari-800.woff2", "weight": 800},
+    {"family": "Baloo 2", "src": "assets/fonts/baloo2-latin-800.woff2", "weight": 800},
+    {"family": "Baloo 2", "src": "assets/fonts/baloo2-devanagari-600.woff2", "weight": 600},
+    {"family": "Baloo 2", "src": "assets/fonts/baloo2-latin-600.woff2", "weight": 600}
+  ],
+  "beats": []
+}
