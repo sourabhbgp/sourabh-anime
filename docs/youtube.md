@@ -29,3 +29,12 @@ at youtube.com/channel_switcher before opening Studio (Chrome may be on another 
 
 Open: no videos are public, so the channel is empty for Instagram visitors. Next: a short teaser of Sourabh as
 the channel trailer, then long-form when ready. Merge this branch into main when he decides.
+
+## 2026-10-31: reel six as a Short (draft)
+
+Sourabh's call (a test of how a story reel does on YouTube): reel six "Nani ke diye" uploaded by Claude in Chrome as a
+draft, saved as private, NOT published (he publishes himself). https://youtube.com/shorts/_Y3Nknv5CTI . Title "Har
+Diwali Nani ka ek hi sawaal 🪔 #shorts", description = the Instagram caption + music credit + Instagram handle, custom
+thumbnail = cover B (`cover/cover-yt.jpg`), not made for kids, no paid promotion, AI use = Yes (label, same as the
+Instagram AI label), 10 tags, language Hindi, category Film & Animation, no related video, no subtitles. Checks: no
+issues. Visibility set to Public; stopped at the Publish button for him.

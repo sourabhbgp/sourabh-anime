@@ -191,6 +191,7 @@ Added 2026-10-01.
 | 2026-10-23 | Reel six "Agli Diwali" posted on Instagram ~4:35 PM IST, normal post (De1Ztc8NJf2, 2:02, cover B), 16 days before Diwali (Sourabh's call, a second Diwali reel planned); API upload failed on Meta's side (transcode), posted by Claude in Chrome on Sourabh's instruction |
 | 2026-10-30 | Reel seven "Nani ghost" (horror-comedy follow-up to reel six, 2:35) posted on Instagram ~4:25 PM IST, normal post (DfHabF9BgC8, cover X: night, light suspense, no horror), via desktop Chrome on Sourabh's instruction |
 | 2026-10-30 | Reel seven deleted by Sourabh ~6:30 PM IST after ~2 h: about 4,000 views, ~100 likes, 0 comments (lowest early numbers so far; insights lost with the delete). Same video, cover and caption re-posted as a TRIAL reel from the phone app that evening; read at 48 to 72 h |
+| 2026-10-31 | Trial DfHvknKOuh_ at 18 h (provisional, non-followers only): 1,631 views, 1,398 reach, skip 45.5 % (worst yet), avg watch 25.8 s = 17 % of 2:35 (leaves just after the ~21 s wordless dream hook, in S2), shares 6.4/1k, 0 comments. Final read due 2026-11-01/02 |
 
 ## 2026-10-02: reel four part 1, hook question (to read on 2026-10-04)
 
