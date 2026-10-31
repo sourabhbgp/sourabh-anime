@@ -18,3 +18,9 @@ Story: exhausted, asleep on the desk -> phone buzzes with notifications, screen 
 FLUID: every move = our START + END keys, ChatGPT draws all in-betweens in ONE 4x2 grid (reel-art "Animating anything
 that moves"), pasted on one fixed plate, on twos, eased. Moves: wake-up jolt, head lift to phone, turn to camera, laugh.
 Use Sonnet agents for mechanical steps (credits low); Opus only for taste calls.
+
+## FINAL video (Sourabh 2026-11-01): story-50k-v11.mp4 -> ~/Desktop/story-50k-FINAL.mp4
+v7 base (8-frame wake-up + camera jolt, phone buzz, 30M confetti, sad/laugh/angry faces, floating sheets, THANK YOU ending)
++ per-line expression sets with 4 mouths (expr/E1 sorry, E2 touched, E3 happy). Rejected: hair wind (looked bad),
+aligned/blended wake-up (worse), doubled middle frames (room jumped), big wave (too much; a wave is a small to-and-fro).
+Next time: give ChatGPT the exact words for mouth/face frames; hand wave = small vibration only.
