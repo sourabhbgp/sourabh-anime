@@ -1,5 +1,24 @@
 # State
 
+## 2026-11-01: 50K milestone session CLOSED (on `main`)
+
+- **50K followers** on Instagram (50,093), about 34 days after the first reel; 32.6M views in the last 30 days.
+- **50K thank-you story** FINAL: `lab/poster-50k/story-50k-v14.mp4` (also ~/Desktop/story-50k-FINAL.mp4), 44.8 s, Chinku
+  temp voice, music "Born Of The Sky" (Scott Buckley, CC BY; credit removed from screen at his call). Script reviewed by
+  Opus + Codex to 8-9/10. Plan + timeline: `lab/poster-50k/audio/FINAL.md`. He posts it from the phone, then a "50K" Highlight.
+- **New face everywhere:** profile picture D (laughing lead, `lab/poster-50k/profile-pic-D.png`) on Instagram, YouTube and
+  Facebook; Facebook cover = YouTube rooftop banner crop. The lead is now introduced as the creator ("Aapka... Sourabh").
+- **Bios** (IG + FB, as a list): Learn AI through stories / New Hindi episode every week / (c) Original stories &
+  characters / theofficialsourabh@gmail.com (contact email, display name "Sourabh Anime", 2FA on; IG Email button set).
+- **YouTube:** reel six Nani as a Short (_Y3Nknv5CTI, ~1.6 lakh views day one). Shorts-feed watch hours do NOT count for
+  YPP; route = 3 uploads + 3M Shorts views (90 days). Next: make 2 private Shorts public, post strong reels as Shorts.
+- **Facebook:** Nani reel posted (cover + caption fixed after). Posting to FB is by Chrome; the API token lacks
+  pages_manage_posts. Payout account setup started by him (PAN as TIN).
+- Reel seven trial reel: weak (skip 45.5 %, 17 % completion at 18 h); final read pending.
+- **Next session:** start the next reel (new idea). Animation learnings for it: give ChatGPT the exact spoken words for
+  mouth/face sheets; per-line expression sets beat one face; hand wave = small to-and-fro only; never camera-shake;
+  AI in-betweens drift in framing (align before use, or keep few, held drawings).
+
 ## 2026-10-30 (evening): reel seven DELETED, re-posted as a TRIAL reel; waiting for insights
 
 - Normal post DfHabF9BgC8 (~4:25 PM IST) deleted by Sourabh ~6:30 PM: about 4,000 views, ~100 likes, 0 comments in

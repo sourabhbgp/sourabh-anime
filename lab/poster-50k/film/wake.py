@@ -13,13 +13,13 @@ seq=[(k1,30)]+list(zip(W,[4,4,3,3,3,3,4,4]))
 frames=[]
 for im,n in seq: frames+= [im]*n
 # END key until 3.4+X
-while len(frames)<int((3.4+X)*FPS): frames.append(k2)
+while len(frames)<int((5.6+X)*FPS): frames.append(k2)
 jolt_start=sum(n for _,n in seq)-8  # shake from frame 7 into the END key
 os.makedirs('wk',exist_ok=True)
 for f,im in enumerate(frames):
     k=max(0,1-(f-jolt_start)/14) if f>=jolt_start else 0
     dx=int(18*k*math.sin(f*2.7)); dy=int(18*k*math.cos(f*3.1))
-    z=1.04; w,h=im.size; cw,ch=int(w/z),int(h/z); x=(w-cw)//2+dx; y=(h-ch)//2+dy
+    z=1.04 if f<64 else 1.04+0.14*((f-64)/(len(frames)-64))**0.8; w,h=im.size; cw,ch=int(w/z),int(h/z); x=(w-cw)//2+dx; y=(h-ch)//2+dy
     im.crop((x,y,x+cw,y+ch)).resize((1080,1920),Image.BILINEAR).save(f'wk/{f:04d}.png')
 n0=int(round((1.3+0.04)*FPS))
 subprocess.run(['ffmpeg','-hide_banner','-loglevel','error','-y','-framerate','30','-i','wk/%04d.png','-frames:v',str(n0),'-c:v','libx264','-crf','18','-pix_fmt','yuv420p','seg00.mp4'],check=True)
