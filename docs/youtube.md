@@ -38,3 +38,28 @@ Diwali Nani ka ek hi sawaal 🪔 #shorts", description = the Instagram caption +
 thumbnail = cover B (`cover/cover-yt.jpg`), not made for kids, no paid promotion, AI use = Yes (label, same as the
 Instagram AI label), 10 tags, language Hindi, category Film & Animation, no related video, no subtitles. Checks: no
 issues. Visibility set to Public; stopped at the Publish button for him.
+
+## 2026-11-02: Nani Short went viral; why (Studio, since publish)
+
+Nani (published 2026-10-31): 799,003 views, +4.1K subscribers, 567 comments in about 48 h. Traffic: Shorts feed 95.8%,
+YouTube search 3.1% (generic terms only: "shorts", "short video"), channel pages 0.3%, external 0.3% (mostly WhatsApp),
+other 0.5%. Stayed to watch 65.3%, average view 1:22 of 2:03; Studio flags the intro as holding viewers longer than usual.
+Reading: the feed's test audience stayed, so the feed kept widening it. Tags and search were not the cause. The three
+old Shorts (~1K each) differed in setup too (no `#shorts`, AI label No, category Education, empty channel), but those
+fields do not explain a 95.8% feed share; the opening seconds and the story do. One video: no rule yet.
+
+## 2026-11-02: Mummy ka birthday part 1 re-uploaded with the new hook
+
+Sourabh deleted the old part 1 Short himself (tUDuV2YWA8k, calendar plus narrator opening, 804 views, weak hook).
+New upload = Instagram version C, spoon-drop hook and rewind (`out/final-instagram-c.mp4`, 2:21, pulled from HF into a
+scratch folder, sha256 matches MEDIA.json): https://youtube.com/shorts/oOBNoHsPHxQ . Saved as Private; Sourabh checks
+and publishes. Title "Mummy ka birthday yaad hai, ya phone se fursat nahi? 💔 Part 1 #shorts"; description = Instagram
+caption + full Kevin MacLeod CC BY credit + "Instagram: @sourabh.anime" + hashtags; thumbnail = `cover/cover-youtube.png`
+as JPEG (the PNG is 2.28 MB, over YouTube's 2 MB cap); not for kids, no paid promotion, AI use Yes, 10 tags, Hindi,
+Film & Animation. Checks: no issues. Same setup as Nani, so if it stays low the difference is content, not settings.
+
+How to upload a big file by Claude in Chrome: the extension's file_upload caps at 10 MB. Serve the folder on
+127.0.0.1 with `Access-Control-Allow-Origin: https://studio.youtube.com` and `Access-Control-Allow-Private-Network:
+true`, open Create > Upload videos, then in page JS fetch the file, wrap it in a File, find the `input[type=file]`
+(search shadow roots too), set `.files` from a DataTransfer and dispatch `change`. Same for the thumbnail input
+(`accept` image/jpeg,image/png). Type the description after the title's hashtag suggestions close, and check it landed.
