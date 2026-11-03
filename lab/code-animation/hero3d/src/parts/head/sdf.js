@@ -27,13 +27,20 @@ export const HEAD_SHAPE = {
   // gently curved face plane: big sphere far behind the face
   facePlane: { c: [0, -0.03, -0.27], r: 0.373, k: 0.018 },
   jaw: { c: [0, -0.068, 0.022], r: [0.062, 0.06, 0.064] },
-  chin: { c: [0, -0.107, 0.046], r: [0.025, 0.021, 0.019] },
+  chin: { c: [0, -0.109, 0.05], r: [0.022, 0.019, 0.017] },
   // jaw side line in front view: from below the ear to the chin
   jawLine: { top: [0.082, -0.052], bottom: [0.019, -0.127], k: 0.016 },
   // jaw underside in side view: from chin rising toward the nape
-  under: { chin: [0.058, -0.128], slope: 0.62, k: 0.012 },
-  nose: { c: [0, -0.047, 0.097], r: [0.0045, 0.01, 0.0065], k: 0.006 },
-  neck: { a: [0, -0.06, -0.014], b: [0, -0.115, -0.012], r: 0.03, k: 0.018 },
+  under: { chin: [0.06, -0.128], slope: 0.74, k: 0.01 },
+  // anime nose: a thin bridge capsule down to a small pointed tip (reads in profile, tiny from the front)
+  nose: { a: [0, -0.004, 0.0995], b: [0, -0.0445, 0.1115], r: 0.0024, tip: [0, -0.0455, 0.1105], tipR: [0.0028, 0.0028, 0.0034],
+    under: [0, -0.0525, 0.1015], underR: 0.0022, k: 0.0045 },
+  // brow ridge: a soft shelf above the eyes so the profile has a step at the brow
+  brow: { y: 0.03, h: 0.011, amt: 0.0035, w: 0.06 },
+  // back of the jaw (ramus) and skull base: behind z = ramusZ the head only reaches down to floorY(x)
+  // (low at the centre over the nape, at the ear bottom at the sides), so the profile shows a jaw angle under the ear
+  ramus: { z: -0.006, floorMid: -0.085, floorSide: -0.05, k: 0.008 },
+  neck: { a: [0, -0.06, -0.014], b: [0, -0.115, -0.012], r: 0.03, k: 0.01 },
 };
 
 function cranium(x, y, z) {
@@ -65,14 +72,25 @@ export function sdfFace(x, y, z) {
   const { chin, slope } = S.under; // line: y = chin.y + (chin.z - z) * slope
   let uz = -slope, uy = -1; const ul = Math.hypot(uz, uy); uz /= ul; uy /= ul;
   const du = (z - chin[0]) * uz + (y - chin[1]) * uy;
-  d = smax(d, du, S.under.k);
+  const R = S.ramus;
+  const ax = Math.abs(x), tt = clamp((ax - 0.032) / 0.024, 0, 1), sm = tt * tt * (3 - 2 * tt);
+  const floorY = R.floorMid + (R.floorSide - R.floorMid) * sm;
+  const cut = Math.max(du, Math.min(R.z - z, floorY - y)); // >0 = removed
+  d = smax(d, cut, R.k);
   return d;
 }
 
 export function sdfHead(x, y, z) {
   const S = HEAD_SHAPE;
   let d = sdfFace(x, y, z);
-  d = smin(d, ellipsoid(x, y, z, ...S.nose.c, ...S.nose.r), S.nose.k);
+  // brow shelf: push the front surface out a little in a band at brow height, fading toward the temples
+  const B = S.brow;
+  const front = clamp((z - 0.06) / 0.03, 0, 1);
+  d -= B.amt * Math.exp(-(((y - B.y) / B.h) ** 2)) * Math.exp(-((x / B.w) ** 4)) * front;
+  const N = S.nose;
+  let dn = smin(capsule(x, y, z, ...N.a, ...N.b, N.r), ellipsoid(x, y, z, ...N.tip, ...N.tipR), 0.003);
+  dn = smin(dn, capsule(x, y, z, ...N.tip, ...N.under, N.underR), 0.003); // underside back to the lip: pointed profile
+  d = smin(d, dn, N.k);
   d = smin(d, capsule(x, y, z, ...S.neck.a, ...S.neck.b, S.neck.r), S.neck.k);
   return d;
 }
@@ -103,6 +121,26 @@ export function rayHit(f, o, d, maxT = 0.4, step = 0.002) {
     t0 = t; f0 = f1;
   }
   return null;
+}
+
+/** Like projectFromCentre, but returns the OUTERMOST crossing along the ray (marches in from maxT), so thin
+ *  parts in front of the face (the nose bridge) are not skipped by the bisection. */
+export function projectOutermost(f, c, d, maxT = 0.3, step = 0.0008, reach = 0.03) {
+  const p0 = projectFromCentre(f, c, d, maxT);
+  const t0 = Math.hypot(p0[0] - c[0], p0[1] - c[1], p0[2] - c[2]);
+  // look a little further out for another inside region (a thin part the bisection jumped over)
+  let t = -1;
+  for (let s = t0 + reach; s > t0 + step; s -= step) {
+    if (f(c[0] + d[0] * s, c[1] + d[1] * s, c[2] + d[2] * s) < 0) { t = s; break; }
+  }
+  if (t < 0) return p0;
+  let a = t, b = t + step;
+  for (let i = 0; i < 24; i++) {
+    const m = (a + b) / 2;
+    if (f(c[0] + d[0] * m, c[1] + d[1] * m, c[2] + d[2] * m) < 0) a = m; else b = m;
+  }
+  const tt = (a + b) / 2;
+  return [c[0] + d[0] * tt, c[1] + d[1] * tt, c[2] + d[2] * tt];
 }
 
 /** Surface point in direction d from an interior centre (star-shaped projection). */

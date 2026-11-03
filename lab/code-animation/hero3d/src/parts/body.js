@@ -4,7 +4,7 @@
 import * as THREE from 'three';
 import { inked, flat } from '../toon.js';
 import { ANCHORS as A, COLORS, LINE } from '../spec.js';
-import { loft, smoothLoft, blob, mirrorX, strokeGeo, Curve1D } from './body/geo.js';
+import { loft, smoothLoft, blob, mirrorX, strokeGeo, taperStroke, bumpGeo, Curve1D } from './body/geo.js';
 import { buildHandL } from './body/hand.js';
 import { buildShoeL } from './body/shoe.js';
 
@@ -58,6 +58,10 @@ function local(geo, g) {
 
 // Gentle vertical drape folds, stronger toward the hem; front and back only (sides stay clean).
 const drape = (amt, phase = 0) => (th) => 1 + amt * Math.sin(th * 6 + phase) * Math.abs(Math.sin(th)) ** 1.5;
+// Hem: drape + a little side flare (oversized tee swings out at the sides).
+const hemFlare = (amt, phase, flare) => (th) => drape(amt, phase)(th) * (1 + flare * Math.cos(th) ** 2);
+// Hem slightly uneven (lower at the front-left, higher at the back-right).
+const hemDy = (th) => 0.006 * Math.sin(th * 2 + 0.8) + 0.003 * Math.sin(th * 5 + 0.3);
 
 const TEE_Z = -0.012;
 const NECK_DIP = 0.02; // crew neckline sits lower at the front
@@ -72,17 +76,36 @@ function teeStations() {
     { y: 1.33, rx: 0.19, rz: 0.11, rz2: 0.112, z, n: 2.3 },
     { y: 1.305, rx: 0.214, rz: 0.118, rz2: 0.118, z, n: 2.5 },
     { y: 1.275, rx: 0.218, rz: 0.122, rz2: 0.12, z, n: 2.5 },
-    { y: 1.235, rx: 0.192, rz: 0.125, rz2: 0.12, z, n: 2.6 },
-    { y: 1.16, rx: 0.184, rz: 0.124, rz2: 0.118, z, n: 2.7, d: drape(0.012) },
-    { y: 1.06, rx: 0.172, rz: 0.122, rz2: 0.118, z, n: 2.7, d: drape(0.022, 0.6) },
-    { y: 0.96, rx: 0.181, rz: 0.124, rz2: 0.122, z, n: 2.7, d: drape(0.03, 1.1) },
-    { y: 0.875, rx: 0.186, rz: 0.127, rz2: 0.125, z, n: 2.7, d: drape(0.034, 1.4) },
-    { y: 0.866, rx: 0.184, rz: 0.124, rz2: 0.122, z, n: 2.7, d: drape(0.034, 1.4) },
-    { y: 0.862, rx: 0.16, rz: 0.1, rz2: 0.1, z, n: 2.7 },
+    { y: 1.235, rx: 0.19, rz: 0.125, rz2: 0.12, z, n: 2.45 },
+    { y: 1.16, rx: 0.18, rz: 0.122, rz2: 0.116, z, n: 2.4, d: drape(0.01) },
+    { y: 1.06, rx: 0.17, rz: 0.118, rz2: 0.114, z, n: 2.4, d: drape(0.016, 0.6) },
+    { y: 0.96, rx: 0.178, rz: 0.121, rz2: 0.119, z, n: 2.4, d: hemFlare(0.022, 1.1, 0.02) },
+    { y: 0.875, rx: 0.186, rz: 0.126, rz2: 0.124, z, n: 2.4, d: hemFlare(0.026, 1.4, 0.045), dy: hemDy },
+    { y: 0.866, rx: 0.184, rz: 0.123, rz2: 0.121, z, n: 2.4, d: hemFlare(0.026, 1.4, 0.045), dy: hemDy },
+    { y: 0.862, rx: 0.16, rz: 0.1, rz2: 0.1, z, n: 2.4, dy: hemDy },
     { y: 0.861, pole: true, z },
   ];
 }
-const teeGeo = () => smoothLoft(teeStations(), { seg: 64 });
+// Big anime cloth folds as real ridges (they catch the cel shadow) + chest and shoulder-blade planes.
+function teeRidges() {
+  const R = [];
+  for (const s of [1, -1]) {
+    const F = (x, y, side = 1) => teeAt(s * x, y, side, 0);
+    // front: drape from the drop shoulder toward the chest/belly, armpit pull, hem side folds
+    R.push({ a: F(0.18, 1.3), b: F(0.075, 1.07), w: 0.013, amp: 0.0075, taper: true });
+    R.push({ a: F(0.185, 1.23), b: F(0.12, 1.13), w: 0.011, amp: 0.006, taper: true });
+    R.push({ a: F(0.15, 0.86), b: F(0.135, 1.02), w: 0.014, amp: 0.009, taper: true });
+    R.push({ a: F(0.045, 0.86), b: F(0.05, 0.95), w: 0.012, amp: 0.006, taper: true });
+    R.push({ a: F(0.075, 1.21), w: 0.05, amp: 0.006 }); // chest plane
+    // back: shoulder blades, drape from the shoulder, hem side fold
+    R.push({ a: F(0.085, 1.2, -1), w: 0.05, amp: 0.007 });
+    R.push({ a: F(0.17, 1.29, -1), b: F(0.06, 1.04, -1), w: 0.013, amp: 0.0065, taper: true });
+    R.push({ a: F(0.145, 0.86, -1), b: F(0.13, 1.0, -1), w: 0.014, amp: 0.008, taper: true });
+  }
+  R.push({ a: teeAt(0.0, 0.86, 1, 0), b: teeAt(0.005, 0.92, 1, 0), w: 0.012, amp: -0.004, taper: true }); // centre dip
+  return R;
+}
+const teeGeo = () => bumpGeo(smoothLoft(teeStations(), { seg: 96, step: 0.005 }), teeRidges());
 
 // Point on the tee surface (front side=+1, back=-1) at world x, y, pushed out by `off`.
 const teeCurves = (() => {
@@ -100,16 +123,18 @@ function teeAt(x, y, side = 1, off = 0.003) {
 
 // Ink fold lines on the tee: armpit pulls and a few hem folds (drawn, anime style).
 function teeFolds() {
-  const lines = [];
+  // Tapered ink lines riding just beside each big fold ridge (shadow side), anime style.
+  const L = [];
+  const T = (pts, side, r, off = 0.0085) => L.push(taperStroke(pts.map(([x, y]) => teeAt(x, y, side, off)), r));
   for (const s of [1, -1]) {
-    for (const side of [1, -1]) {
-      lines.push(strokeGeo([[0.178, 1.215], [0.15, 1.175], [0.125, 1.15]].map(([x, y]) => teeAt(s * x, y, side, 0.004)), 0.0017));
-      lines.push(strokeGeo([[0.172, 1.18], [0.155, 1.15]].map(([x, y]) => teeAt(s * x, y, side, 0.004)), 0.0014));
-    }
-    lines.push(strokeGeo([[0.06, 0.885], [0.064, 0.93]].map(([x, y]) => teeAt(s * x, y, 1, 0.0035)), 0.0013));
+    T([[s * 0.17, 1.285], [s * 0.125, 1.18], [s * 0.088, 1.09]], 1, 0.0019);
+    T([[s * 0.178, 1.218], [s * 0.15, 1.17], [s * 0.128, 1.14]], 1, 0.0016);
+    T([[s * 0.142, 0.875], [s * 0.136, 0.94], [s * 0.132, 0.99]], 1, 0.0017);
+    T([[s * 0.16, 1.275], [s * 0.11, 1.16], [s * 0.07, 1.06]], -1, 0.0017);
+    T([[s * 0.138, 0.875], [s * 0.13, 0.97]], -1, 0.0015);
   }
-  lines.push(strokeGeo([[0.1, 0.885], [0.096, 0.94], [0.093, 0.965]].map(([x, y]) => teeAt(x, y, 1, 0.0035)), 0.0014));
-    return lines;
+  T([[0.05, 0.875], [0.052, 0.93]], 1, 0.0013, 0.0075);
+  return L;
 }
 
 // Drop-shoulder armhole seam on the sleeve (upper-arm frame): high on the outside, low in the armpit.
@@ -143,9 +168,9 @@ function shortsSeatGeo() {
     { y: 0.995, rx: 0.13, rz: 0.094, rz2: 0.098, n: 2.5, z: -0.012 },
     { y: 0.96, rx: 0.15, rz: 0.1, rz2: 0.11, n: 2.6, z: -0.012 },
     { y: 0.89, rx: 0.158, rz: 0.102, rz2: 0.1, n: 2.6, z: -0.012 },
-    { y: 0.83, rx: 0.152, rz: 0.098, rz2: 0.09, n: 2.5, z: -0.012 },
-    { y: 0.79, rx: 0.11, rz: 0.08, rz2: 0.088, z: -0.012 },
-    { y: 0.775, pole: true, z: -0.012 },
+    { y: 0.83, rx: 0.15, rz: 0.098, rz2: 0.094, n: 2.5, z: -0.012 },
+    { y: 0.78, rx: 0.13, rz: 0.085, rz2: 0.088, n: 2.3, z: -0.012 },
+    { y: 0.755, pole: true, z: -0.012 },
   ], { seg: 48 });
 }
 
@@ -214,9 +239,9 @@ const thighSkinGeo = (len) => smoothLoft([
 const shortsLegGeo = () => smoothLoft([
   { y: 0.07, pole: true },
   { y: 0.05, rx: 0.068, rx2: 0.058, rz: 0.076, rz2: 0.082 },
-  { y: 0.0, rx: 0.084, rx2: 0.074, rz: 0.088, rz2: 0.088 },
-  { y: -0.1, rx: 0.081, rx2: 0.07, rz: 0.083, rz2: 0.082, d: drape(0.02, 0.4) },
-  { y: -0.22, rx: 0.076, rx2: 0.066, rz: 0.077, rz2: 0.078, d: drape(0.025, 0.9) },
+  { y: 0.0, rx: 0.084, rx2: 0.074, rz: 0.088, rz2: 0.098 },
+  { y: -0.1, rx: 0.081, rx2: 0.07, rz: 0.083, rz2: 0.092, d: drape(0.02, 0.4) },
+  { y: -0.22, rx: 0.076, rx2: 0.066, rz: 0.077, rz2: 0.082, d: drape(0.025, 0.9) },
   { y: -0.33, rx: 0.077, rx2: 0.067, rz: 0.078, rz2: 0.078, d: drape(0.03, 1.2) },
   { y: -0.352, rx: 0.079, rx2: 0.069, rz: 0.08, rz2: 0.08, d: drape(0.03, 1.2) },
   { y: -0.356, rx: 0.066, rx2: 0.058, rz: 0.066, rz2: 0.066 },

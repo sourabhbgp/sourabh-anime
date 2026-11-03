@@ -55,6 +55,19 @@ phalanx has round overlapping ends, so curling later will not open gaps. Mesh na
 - Forearm twist: the wrist is a rigid piece; for pronation add a twist joint or skin the lower forearm.
 - Finger curl axis is local Z (negative = toward the palm on the left hand; mirrored on the right).
 
+## Round 2 changes (orchestrator review)
+- Tee: rounder sections (superellipse 2.4 instead of 2.7), real cloth fold ridges pushed along the normals
+  (`bumpGeo`): drape from each drop shoulder toward the belly, armpit pulls, hem side folds front and back,
+  chest planes and shoulder-blade planes, a small centre dip at the hem. Each big fold has a tapered ink line
+  (`taperStroke`) beside it. Hem is slightly uneven (`hemDy`) and flares a little at the sides (`hemFlare`).
+- Shorts: seat goes lower and the leg tubes are fuller at the back, so the side-view step is now a slight kink.
+- Hands: palm about 10% slimmer, knuckle bumps on the back of the hand, a tendon ridge, and PIP knuckle bumps
+  on the middle phalanges. Still loosely curled.
+- Shoes: upper and sole use a lower cel threshold (-0.66 and -0.45) so the heel reads white from the back.
+  There is also a small heel pull tab.
+- The neck is unchanged (the head agent's chin shadow depends on its width at y 1.40 to 1.46).
+- Round 2 shots: `shots/body2-front.png`, `body2-q34.png`, `body2-side.png`, `body2-back.png`, `body2-bust.png`.
+
 ## Reused open code and research (Sourabh asked for open building blocks first)
 - REUSED: scottstts/Threejs-Awesome-Graphics-Agent-Skills, MIT (c) 2026 Scott Sun,
   https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills
@@ -78,9 +91,10 @@ phalanx has round overlapping ends, so curling later will not open gaps. Mesh na
   in this project repo.
 
 ## What is weak
-1. Torso is still a fairly rigid box: no chest/back plane change, folds are few and drawn, hem is a straight
-   line. Side view has a small step where the shorts seat meets the leg tubes at the back.
-2. Hands read as hands at 2x but are generic: no knuckle or nail detail, palm a bit flat and wide in q34.
-3. Shoes are simple slip-on shapes; the heel reads as a grey mass from the back (shadow tone on the sole).
+1. The torso sides are still nearly vertical in the front view, and the hem flare reads a little puffy. The
+   folds are static shapes (fine for Phase 1, but they will need skinning or blend shapes when he moves).
+2. Hands: the knuckles are subtle (shading only, no ink) and there are no nails. They read at 2x but not as
+   expressive hands.
+3. Shoes are simple slip-on shapes. A slight kink remains at the back where the shorts seat meets the legs.
 - No shared-file changes needed. A debug hook would help: main.js does not expose the scene on window, so
   hiding parts for checks meant editing my own file temporarily.

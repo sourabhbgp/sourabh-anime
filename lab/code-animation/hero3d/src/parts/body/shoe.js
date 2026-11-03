@@ -48,15 +48,28 @@ export function topAt(at) {
 export function buildShoeL() {
   const g = new THREE.Group();
   g.name = 'shoeL';
-  const upper = inked(shoeLoft(UPPER, { n: 2.4, poleBack: { at: -0.069, h: -0.024 }, poleFront: { at: 0.189, h: -0.05 }, xShift: toeIn }), COLORS.shoe, LINE.body * 0.8);
+  const upper = inked(shoeLoft(UPPER, { n: 2.4, poleBack: { at: -0.069, h: -0.024 }, poleFront: { at: 0.189, h: -0.05 }, xShift: toeIn }), COLORS.shoe, LINE.body * 0.8, { threshold: -0.66 });
   upper.name = 'shoeUpperL';
   g.add(upper);
 
   const SOLE = UPPER.map((r) => ({ at: r.at, w: r.w + 0.005, wi: r.wi + 0.005, top: -0.054, bot: -0.08 }));
   SOLE[0] = { ...SOLE[0], w: 0.03, wi: 0.03 };
-  const sole = inked(shoeLoft(SOLE, { n: 5, poleBack: { at: -0.073, h: -0.067 }, poleFront: { at: 0.195, h: -0.067 }, xShift: toeIn }), COLORS.sole, LINE.body * 0.8);
+  const sole = inked(shoeLoft(SOLE, { n: 5, poleBack: { at: -0.073, h: -0.067 }, poleFront: { at: 0.195, h: -0.067 }, xShift: toeIn }), COLORS.sole, LINE.body * 0.8, { threshold: -0.45 });
   sole.name = 'shoeSoleL';
   g.add(sole);
+
+  // Heel pull tab: a small rounded strip up the back so the heel never reads as a block.
+  const tab = inked(smoothLoft([
+    { y: -0.036, pole: true },
+    { y: -0.03, rx: 0.0085, rz: 0.004 },
+    { y: 0.004, rx: 0.0095, rz: 0.0042 },
+    { y: 0.016, rx: 0.0085, rz: 0.0038 },
+    { y: 0.021, pole: true },
+  ], { seg: 16, step: 0.004 }), COLORS.shoe, LINE.detail, { threshold: -0.66 });
+  tab.position.set(0, 0, -0.0645);
+  tab.rotation.x = -0.12;
+  tab.name = 'shoeHeelTabL';
+  g.add(tab);
 
   // Ink details: collar opening, laces, toe-cap seam.
   const ink = flat(COLORS.line);

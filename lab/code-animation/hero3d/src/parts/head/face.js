@@ -226,16 +226,73 @@ export const NOSE_PATCH = { w: 0.03, h: 0.036 };
 export function drawNose(ctx) {
   const W = ctx.canvas.width, Hh = ctx.canvas.height;
   ctx.clearRect(0, 0, W, Hh);
+  // One small soft cel shadow under the tip, on the shadow side (picture left). No lines, no nostrils.
+  // Patch spans y -0.064..-0.028 (head-local); the nose tip sits at ~-0.0455 = canvas v ~0.49.
   ctx.fillStyle = SKIN_SH;
   ctx.beginPath();
-  ctx.moveTo(W * 0.47, Hh * 0.2);
-  ctx.quadraticCurveTo(W * 0.4, Hh * 0.55, W * 0.36, Hh * 0.72);
-  ctx.quadraticCurveTo(W * 0.42, Hh * 0.78, W * 0.52, Hh * 0.76);
-  ctx.quadraticCurveTo(W * 0.46, Hh * 0.6, W * 0.47, Hh * 0.2);
+  ctx.moveTo(W * 0.5, Hh * 0.47);                                   // just under the tip
+  ctx.quadraticCurveTo(W * 0.53, Hh * 0.6, W * 0.47, Hh * 0.66);    // underside toward the lip
+  ctx.quadraticCurveTo(W * 0.37, Hh * 0.66, W * 0.35, Hh * 0.6);    // soft round end on the shadow side
+  ctx.quadraticCurveTo(W * 0.42, Hh * 0.56, W * 0.5, Hh * 0.47);
+  ctx.closePath();
   ctx.fill();
-  // tip: one short soft line under the tip (no nostrils)
-  ctx.strokeStyle = hex(0x8a5236); ctx.lineCap = 'round'; ctx.lineWidth = Hh * 0.03;
+}
+
+// ---------------------------------------------------------------- profile eye
+// Side-view anime eye ("<" wedge opening toward the front), drawn for a patch projected from the side.
+// Canvas u runs along Z (back -> front = left -> right), v along Y. Geometry in metres: zf = front edge of the eye.
+export const PROFILE_PATCH = { z0: 0.045, z1: 0.112, h: 0.06 };
+export function drawProfileEye(ctx, { iris, open = 1, zf = 0.096 }) {
+  const W = ctx.canvas.width, Hh = ctx.canvas.height;
+  const { z0, z1, h } = PROFILE_PATCH;
+  const P = (z, dy) => [((z - z0) / (z1 - z0)) * W, Hh / 2 - (dy / h) * Hh];
+  const sx = W / (z1 - z0);
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.clearRect(0, 0, W, Hh);
+  const o = Math.max(0.04, open);
+  const FT = P(zf, 0.0145 * o), FB = P(zf - 0.002, -0.0125 * o), C = P(zf - 0.027, 0.0015);
+  const eyePath = new Path2D();
+  eyePath.moveTo(...FT);
+  eyePath.quadraticCurveTo(...P(zf - 0.013, 0.0115 * o), ...C);
+  eyePath.quadraticCurveTo(...P(zf - 0.012, -0.0115 * o), ...FB);
+  eyePath.quadraticCurveTo(...P(zf + 0.0012, 0), ...FT);
+  eyePath.closePath();
+  if (open > 0.08) {
+    ctx.save();
+    ctx.clip(eyePath);
+    ctx.fillStyle = hex(COLORS.eyeWhite[0]); ctx.fillRect(0, 0, W, Hh);
+    ctx.fillStyle = hex(COLORS.eyeWhite[1]);
+    ctx.fillRect(0, 0, W, P(0, 0.006 * o)[1]);
+    // iris: narrow tall ellipse at the front of the eye
+    const col = new THREE.Color(iris);
+    const [ix, iy] = P(zf - 0.0055, -0.0005);
+    const rx = 0.0058 * sx, ry = (0.0145 / h) * Hh;
+    const grd = ctx.createLinearGradient(0, iy - ry, 0, iy + ry);
+    grd.addColorStop(0, '#' + col.clone().multiplyScalar(0.35).getHexString());
+    grd.addColorStop(0.5, '#' + col.clone().multiplyScalar(0.8).getHexString());
+    grd.addColorStop(1, '#' + col.clone().lerp(new THREE.Color(0xffffff), 0.2).getHexString());
+    ctx.fillStyle = grd;
+    ctx.beginPath(); ctx.ellipse(ix, iy, rx, ry, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#' + col.clone().multiplyScalar(0.12).getHexString();
+    ctx.beginPath(); ctx.ellipse(ix + rx * 0.15, iy - ry * 0.05, rx * 0.45, ry * 0.42, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#ffffff';
+    ctx.beginPath(); ctx.ellipse(ix - rx * 0.2, iy - ry * 0.4, rx * 0.32, ry * 0.16, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.restore();
+  }
+  // upper lash: thick wedge from the front-top back to the corner, with an outer flick
+  const t = (0.0036 / h) * Hh;
+  ctx.fillStyle = INK;
   ctx.beginPath();
-  ctx.moveTo(W * 0.45, Hh * 0.78); ctx.quadraticCurveTo(W * 0.52, Hh * 0.8, W * 0.58, Hh * 0.77);
-  ctx.stroke();
+  ctx.moveTo(FT[0] + 0.0012 * sx, FT[1] - t * 0.6);
+  ctx.quadraticCurveTo(...P(zf - 0.013, 0.0115 * o + 0.0034), ...P(zf - 0.034, -0.0015)); // flick tip
+  ctx.quadraticCurveTo(...P(zf - 0.013, 0.011 * o - 0.0004), FT[0] - 0.001 * sx, FT[1] + t * 0.5);
+  ctx.closePath();
+  ctx.fill();
+  if (open > 0.08) {
+    // lower line: thin, outer half
+    ctx.strokeStyle = INK; ctx.lineCap = 'round'; ctx.lineWidth = (0.001 / h) * Hh;
+    ctx.beginPath(); ctx.moveTo(...P(zf - 0.025, -0.0002));
+    ctx.quadraticCurveTo(...P(zf - 0.015, -0.011 * o), ...P(zf - 0.007, -0.0122 * o));
+    ctx.stroke();
+  }
 }

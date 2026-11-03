@@ -10,10 +10,10 @@ import * as THREE from 'three';
 import { mergeVertices } from 'three/addons/utils/BufferGeometryUtils.js';
 import { inked, toon, flat, outline } from '../toon.js';
 import { ANCHORS, COLORS, FACE, LINE } from '../spec.js';
-import { sdfHead, sdfFace, gradient, rayHit, projectFromCentre, HEAD_SHAPE } from './head/sdf.js';
+import { sdfHead, sdfFace, gradient, rayHit, projectOutermost, HEAD_SHAPE } from './head/sdf.js';
 import {
   makeCanvasTex, drawEyeBall, drawLid, drawBrow, drawMouth, drawNose,
-  EYE_PATCH, BROW_PATCH, MOUTH_PATCH, NOSE_PATCH,
+  EYE_PATCH, BROW_PATCH, MOUTH_PATCH, NOSE_PATCH, drawProfileEye, PROFILE_PATCH,
 } from './head/face.js';
 import { eyeMaterial } from './head/eyeShader.js';
 import { applyFaceShadow } from './head/faceShadow.js';
@@ -26,20 +26,20 @@ const toLocalY = (y) => y - HC[1];
 
 // ------------------------------------------------------------------ skull mesh
 function buildSkullGeometry() {
-  const ico = new THREE.IcosahedronGeometry(1, 48);
+  const ico = new THREE.IcosahedronGeometry(1, 72);
   ico.deleteAttribute('normal');
   ico.deleteAttribute('uv');
   const geo = mergeVertices(ico, 1e-6);
   const pos = geo.attributes.position;
   const nrm = new Float32Array(pos.count * 3);
-  const lineW = new Float32Array(pos.count);
+  const lineW = new Float32Array(pos.count), noseM = new Float32Array(pos.count);
   const faceUV = new Float32Array(pos.count * 2), faceMask = new Float32Array(pos.count);
   const c0 = [0, -0.025, -0.005];
   const proxyC = [0, -0.01, -0.09];
   const v = new THREE.Vector3();
   for (let i = 0; i < pos.count; i++) {
     v.fromBufferAttribute(pos, i).normalize();
-    const p = projectFromCentre(sdfHead, c0, [v.x, v.y, v.z]);
+    const p = projectOutermost(sdfHead, c0, [v.x, v.y, v.z]);
     pos.setXYZ(i, p[0], p[1], p[2]);
     const n = gradient(sdfHead, p[0], p[1], p[2]);
     // Face: blend the true normal toward a smooth proxy (squashed sphere behind the face) so the cel shadow
@@ -52,9 +52,11 @@ function buildSkullGeometry() {
     // Jaw sides and cheeks below the eyes: flatten the downward tilt so they stay lit; the real underside
     // (normal pointing well down) keeps its shadow, giving a clean shadow shape under the jaw only.
     if (p[1] < 0.0) ny *= 1 - 0.75 * s(-0.8, -0.6, n[1]) * s(0.0, -0.04, p[1]);
-    // Ink: no outline around the small nose bump (it drew ticks in the front view)
-    const dn = Math.hypot(p[0] / 0.016, (p[1] + 0.047) / 0.022, (p[2] - 0.1) / 0.03);
-    lineW[i] = 1 - 0.85 * Math.exp(-dn * dn);
+    // Ink: full everywhere; the nose region (aNose) is inked only as the camera turns to the side (uNoseInk),
+    // so the front view has a clean nose and the profile/3-4 view gets the anime nose line.
+    lineW[i] = 1;
+    const dn = Math.hypot(p[0] / 0.02, (p[1] + 0.029) / 0.042, (p[2] - 0.108) / 0.016);
+    noseM[i] = Math.exp(-Math.pow(dn, 8)); // flat-topped: fully off over the whole nose, quick falloff
     // Face-map region (planar front projection) and its mask: front of the face, above the jaw floor.
     faceUV[i * 2] = 0.5 + p[0] / 0.16; faceUV[i * 2 + 1] = (p[1] + 0.13) / 0.21;
     faceMask[i] = s(0.2, 0.45, n[2]) * s(-0.122, -0.105, p[1]) * s(0.09, 0.06, p[1]);
@@ -72,6 +74,7 @@ function buildSkullGeometry() {
   }
   geo.setAttribute('normal', new THREE.BufferAttribute(nrm, 3));
   geo.setAttribute('aLine', new THREE.BufferAttribute(lineW, 1));
+  geo.setAttribute('aNose', new THREE.BufferAttribute(noseM, 1));
   geo.setAttribute('aFaceUV', new THREE.BufferAttribute(faceUV, 2));
   geo.setAttribute('aFaceMask', new THREE.BufferAttribute(faceMask, 1));
   geo.computeBoundingSphere();
@@ -80,13 +83,15 @@ function buildSkullGeometry() {
 
 // Ink shell like toon.js outline(), but the thickness is scaled per vertex by the 'aLine' attribute
 // (lets the face drop ink around the nose while the silhouette keeps the full line).
+const noseInk = { value: 0 }; // 0 front view .. 1 profile, set per frame from the camera yaw
 function variableOutline(geo, thickness) {
   const m = new THREE.MeshBasicMaterial({ color: COLORS.line, side: THREE.BackSide });
   m.onBeforeCompile = (sh) => {
     sh.uniforms.uThick = { value: thickness };
+    sh.uniforms.uNoseInk = noseInk;
     sh.vertexShader = sh.vertexShader
-      .replace('#include <common>', '#include <common>\nuniform float uThick;\nattribute float aLine;')
-      .replace('#include <begin_vertex>', '#include <begin_vertex>\ntransformed += normalize(normal) * uThick * aLine;');
+      .replace('#include <common>', '#include <common>\nuniform float uThick; uniform float uNoseInk;\nattribute float aLine; attribute float aNose;')
+      .replace('#include <begin_vertex>', '#include <begin_vertex>\nfloat wv = aLine * (1.0 - aNose * (1.0 - 0.55 * uNoseInk));\n// where the ink is off, sink the shell inside the head (a zero-width shell z-fights in creases)\ntransformed += normalize(normal) * (uThick * wv - 0.002 * (1.0 - wv));');
   };
   m.customProgramCacheKey = () => 'headOutlineVar' + thickness;
   const shell = new THREE.Mesh(geo, m);
@@ -107,6 +112,31 @@ function conformPatch(cx, cy, w, h, segX = 24, segY = 20, lift = 0.0007) {
     const n = gradient(sdfHead, ...hit);
     pos.setXYZ(i, hit[0] + n[0] * lift, hit[1] + n[1] * lift, hit[2] + n[2] * lift);
   }
+  geo.computeVertexNormals();
+  return geo;
+}
+
+// A grid in the ZY plane at the side of the face, projected along -X (L) or +X (R) onto the head.
+// UV u runs with Z (back -> front). Rays that miss (beyond the front silhouette) are tucked inside the head.
+function sidePatch(sign, cy, segZ = 26, segY = 22, lift = 0.0007) {
+  const { z0, z1, h } = PROFILE_PATCH;
+  const geo = new THREE.PlaneGeometry(z1 - z0, h, segZ, segY);
+  const pos = geo.attributes.position;
+  const miss = new Uint8Array(pos.count);
+  for (let i = 0; i < pos.count; i++) {
+    const z = (z0 + z1) / 2 + pos.getX(i), y = cy + pos.getY(i);
+    const hit = rayHit(sdfHead, [sign * 0.25, y, z], [-sign, 0, 0], 0.5, 0.0015);
+    // miss, or a hit on the nose/far side instead of this side of the face: drop it
+    if (!hit || sign * hit[0] < 0.012) { miss[i] = 1; pos.setXYZ(i, 0, y, 0); continue; }
+    const n = gradient(sdfHead, ...hit);
+    pos.setXYZ(i, hit[0] + n[0] * lift, hit[1] + n[1] * lift, hit[2] + n[2] * lift);
+  }
+  // drop triangles that touch a missed vertex (they would stretch across the head)
+  const idx = geo.index.array, keep = [];
+  for (let t = 0; t < idx.length; t += 3) {
+    if (!miss[idx[t]] && !miss[idx[t + 1]] && !miss[idx[t + 2]]) keep.push(idx[t], idx[t + 1], idx[t + 2]);
+  }
+  geo.setIndex(keep);
   geo.computeVertexNormals();
   return geo;
 }
@@ -162,12 +192,23 @@ function buildEye(side) {
   drawLid(lid.ctx, state);
   const lidMesh = decal('lid' + side, geo, lid.tex, 1);
 
-  g.add(ballMesh, lidMesh);
+  // Profile eye: a separate side-view drawing on a patch projected from the side. Swapped in (anime-style,
+  // no blend) when the camera is more than ~60 deg round to this eye's side; see updateForCamera().
+  const prof = makeCanvasTex(512, 460);
+  drawProfileEye(prof.ctx, state);
+  const profMesh = decal('eye' + side + 'Profile', sidePatch(R ? -1 : 1, y), prof.tex, 1);
+  profMesh.material.side = THREE.DoubleSide;
+  profMesh.visible = false;
+
+  g.add(ballMesh, lidMesh, profMesh);
+  g.userData.front = [ballMesh, lidMesh];
+  g.userData.profile = profMesh;
   // Phase 2 API
   g.userData.set = (o = {}) => {
     Object.assign(state, o);
     drawEyeBall(ball.ctx, state); ball.tex.needsUpdate = true;
     drawLid(lid.ctx, state); lid.tex.needsUpdate = true;
+    drawProfileEye(prof.ctx, state); prof.tex.needsUpdate = true;
   };
   g.userData.lid = lidMesh;
   return g;
@@ -197,10 +238,18 @@ function buildMouth() {
 }
 
 function buildNose() {
+  // Front-view nose = one small soft shadow under the tip. It is a flat card just in front of the tip (not a
+  // decal: a decal stretched over the pointed tip smeared). It fades out by ~38 deg of yaw (updateForCamera),
+  // where the nose line ink takes over.
   const t = makeCanvasTex(128, 160);
   drawNose(t.ctx);
-  const geo = conformPatch(0, toLocalY(FACE.noseY) + 0.004, NOSE_PATCH.w, NOSE_PATCH.h, 12, 14, 0.0007);
-  return decal('nose', geo, t.tex, 0);
+  const card = new THREE.Mesh(new THREE.PlaneGeometry(NOSE_PATCH.w, NOSE_PATCH.h), decalMaterial(t.tex, 3));
+  card.material.depthTest = true;
+  // canvas v ~0.49 is the tip: centre the card so that lands on the tip (y -0.0455), just in front of it
+  card.position.set(0, -0.0455 - (0.5 - 0.49) * NOSE_PATCH.h + (0.5 - 0.5) * 0, 0.1135);
+  card.name = 'nose';
+  card.renderOrder = 13;
+  return card;
 }
 
 // ------------------------------------------------------------------ ears
@@ -275,7 +324,7 @@ export function buildHead() {
   const skullGeo = buildSkullGeometry();
   const skull = new THREE.Mesh(skullGeo, toon(COLORS.skin, { threshold: 0.12 }));
   applyFaceShadow(skull.material, skull);
-  skull.add(variableOutline(skullGeo, LINE.head));
+  if (!(typeof location !== 'undefined' && location.search.includes('noink'))) skull.add(variableOutline(skullGeo, LINE.head)); // ?noink: debug
   skull.name = 'skull';
   local.add(skull);
 
@@ -284,7 +333,31 @@ export function buildHead() {
   const face = new THREE.Group();
   face.name = 'face';
   const parts = { eyeR: buildEye('R'), eyeL: buildEye('L'), browR: buildBrow('R'), browL: buildBrow('L'), mouth: buildMouth() };
-  face.add(parts.eyeR, parts.eyeL, parts.browR, parts.browL, buildNose(), parts.mouth);
+  const nose = buildNose();
+  face.add(parts.eyeR, parts.eyeL, parts.browR, parts.browL, nose, parts.mouth);
+
+  // Camera-angle cheats (anime 3D: the drawing changes with the view). Stateless: a pure function of the
+  // camera position in head space, so seeking a render stays exact.
+  const camLocal = new THREE.Vector3();
+  const sm = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
+  function updateForCamera(cam) {
+    camLocal.copy(cam.position);
+    skull.worldToLocal(camLocal);
+    const yaw = THREE.MathUtils.radToDeg(Math.atan2(camLocal.x, camLocal.z)); // +: camera on the character's left (+X)
+    const ay = Math.abs(yaw);
+    noseInk.value = sm(22, 48, ay);               // nose line appears as the head turns
+    nose.material.opacity = 1 - sm(18, 38, ay);   // front nose shadow fades out
+    for (const [eye, sgn] of [[parts.eyeL, 1], [parts.eyeR, -1]]) {
+      if (!eye.userData.profile) continue;
+      const prof = sgn * yaw > 60;
+      eye.userData.profile.visible = prof;
+      for (const m of eye.userData.front) m.visible = !prof;
+    }
+    head.userData.cameraYaw = yaw;
+  }
+  head.userData.updateForCamera = updateForCamera;
+  const prevBR = skull.onBeforeRender;
+  skull.onBeforeRender = (r, sc, cam, ...rest) => { updateForCamera(cam); prevBR.call(skull, r, sc, cam, ...rest); };
   local.add(face);
   // VRM-named expression/viseme hooks: head.userData.expressions.setExpression('aa', 1)
   const ex = makeExpressionAPI(parts);

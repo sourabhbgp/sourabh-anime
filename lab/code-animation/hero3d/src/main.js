@@ -53,6 +53,17 @@ camera.position.set(...view.pos);
 const controls = new OrbitControls(camera, canvas);
 controls.target.set(...view.target);
 controls.enableDamping = true;
+// Keep the camera across Vite's auto-reloads (each saved file reloads the page). Per tab, per view; never in snaps.
+const camKey = 'hero3d-cam:' + location.search;
+if (!q.has('snap')) {
+  try {
+    const c = JSON.parse(sessionStorage.getItem(camKey) || 'null');
+    if (c) { camera.position.fromArray(c.p); controls.target.fromArray(c.t); }
+  } catch {}
+  const save = () => { try { sessionStorage.setItem(camKey, JSON.stringify({ p: camera.position.toArray(), t: controls.target.toArray() })); } catch {} };
+  controls.addEventListener('end', save);
+  addEventListener('beforeunload', save);
+}
 controls.update();
 
 function fit() {

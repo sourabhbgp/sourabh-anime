@@ -244,3 +244,50 @@ export function strokeGeo(points, radius = 0.0016) {
   const curve = new THREE.CatmullRomCurve3(points.map((p) => new THREE.Vector3(...p)));
   return new THREE.TubeGeometry(curve, Math.max(8, points.length * 6), radius, 5, false);
 }
+
+/** Push vertices along their normals by soft ridges/bumps (cloth folds, knuckles), then re-smooth normals.
+ *  bumps: [{ a:[x,y,z], b?:[x,y,z], w, amp, taper? }]: distance to point a or to segment a-b, gaussian falloff. */
+export function bumpGeo(g, bumps) {
+  g.computeVertexNormals();
+  const p = g.attributes.position, n = g.attributes.normal;
+  const v = new THREE.Vector3(), A = new THREE.Vector3(), B = new THREE.Vector3(), Q = new THREE.Vector3();
+  for (let i = 0; i < p.count; i++) {
+    v.fromBufferAttribute(p, i);
+    let off = 0;
+    for (const k of bumps) {
+      A.set(...k.a);
+      if (k.b) {
+        B.set(...k.b);
+        const ab = B.clone().sub(A);
+        const t = Math.max(0, Math.min(1, v.clone().sub(A).dot(ab) / ab.lengthSq()));
+        Q.copy(A).addScaledVector(ab, t);
+        const taper = k.taper ? Math.sin(Math.PI * Math.min(1, t * 1.15)) ** 0.6 : 1;
+        off += k.amp * taper * Math.exp(-v.distanceToSquared(Q) / (k.w * k.w));
+      } else off += k.amp * Math.exp(-v.distanceToSquared(A) / (k.w * k.w));
+    }
+    if (off) p.setXYZ(i, v.x + n.getX(i) * off, v.y + n.getY(i) * off, v.z + n.getZ(i) * off);
+  }
+  p.needsUpdate = true;
+  g.computeVertexNormals();
+  return g;
+}
+
+/** Ink stroke that tapers to points at both ends (brush look). */
+export function taperStroke(points, radius = 0.002, { tubular = 32, radial = 5 } = {}) {
+  const curve = new THREE.CatmullRomCurve3(points.map((q) => new THREE.Vector3(...q)));
+  const g = new THREE.TubeGeometry(curve, tubular, radius, radial, false);
+  const p = g.attributes.position;
+  const fr = curve.computeFrenetFrames(tubular, false);
+  const c = new THREE.Vector3(), v = new THREE.Vector3();
+  for (let i = 0; i <= tubular; i++) {
+    const t = i / tubular;
+    const s = Math.max(0.12, Math.sin(Math.PI * t) ** 0.7);
+    curve.getPointAt(t, c);
+    for (let j = 0; j <= radial; j++) {
+      const k = i * (radial + 1) + j;
+      v.fromBufferAttribute(p, k).sub(c).multiplyScalar(s).add(c);
+      p.setXYZ(k, v.x, v.y, v.z);
+    }
+  }
+  return g;
+}

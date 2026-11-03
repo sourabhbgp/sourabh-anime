@@ -14,6 +14,17 @@
   clumps so it rides them and breaks at overlaps.
 - `src/parts/hair/spring.js`: spring-bone sway, one joint per clump (tested, see below).
 
+## Round 2 (orchestrator review)
+- 23 broad clumps instead of 35 thin ones: 6 fringe (incl. gold-temple and between-eyes), 8 crown,
+  4 sides, 5 back. Wider (w 0.04 to 0.056), thicker, triangular taper (wPow 1.4) with bold pointed tips.
+- Crown dome: volume offset on top raised to 3 cm; crown clumps lift up and back (two short spikes poke
+  out of the dome) instead of fanning sideways, so the head silhouette is narrower (no wings).
+- Fringe falls down over the forehead (less sideways sweep), four pointed wedges with skin between;
+  front hairline raised to y 1.668 so the gaps show skin, not the cap. Between-eyes strand len 0.175 so
+  its tip lands at eye level (y 1.547) on the deeper hair surface.
+- Uses the new spec hair colours [0x2a2c33, 0x121216]: clump overlaps and the cel shadow now read.
+- Shots: shots/hair2-face, -faceq34, -faceside, -front, -q34, -side, -back.
+
 ## Look decisions
 - Fringe sweeps toward +X (character's left, brown eye side); the part and one clump fall out over the
   gold temple, so the gold eye (picture left) stays fully clear. One thin strand falls between the eyes
@@ -30,7 +41,7 @@
    volume offset, so the hair refits automatically when the head changes. If those three exports are
    renamed, `buildHair` throws and main.js drops the hair. Please bless this import or ask the head agent
    to keep those names stable.
-2. **Hair colour vs ink colour**: `COLORS.hair` lit 0x1c1c1a and `COLORS.line` 0x1a1210 are almost equal,
+2. (Done in round 2 by the orchestrator) **Hair colour vs ink colour**: `COLORS.hair` lit 0x1c1c1a and `COLORS.line` 0x1a1210 are almost equal,
    and the hair shadow 0x0b0b0a is close too, so clump overlaps and the cel shadow barely read inside the
    hair; only the silhouette and the shine carry it. A slightly lighter, cooler lit tone (e.g. 0x2a2c33,
    shadow 0x121216) would let the clump structure show like the reference. Spec owner's call; not changed.
@@ -47,10 +58,9 @@
   clumps into 2 segments (the clump path is available in `clumpGeometry().path`).
 
 ## Weak points
-- Interior reads as a flat black mass (see flag 2).
-- Fringe edge is a fairly blunt bang across the forehead; the reference shows more skin between pointed
-  strands. More gaps would expose the cap edge, so it needs more, narrower fringe clumps.
-- Upper side spikes still fan out a bit flat in the front view.
+- Back view is one big dark mass (it faces away from the key light) with a small crest peak at the top.
+- Hair is a bit compact compared to the reference; the reference has more, longer spikes at the sides.
+- Spring sway is one rigid joint per clump.
 - Shine band turns into a soft grey bar at full-body phone size (fine at face size).
 
 ## Research and reuse (focused pass, 2026-11-04)

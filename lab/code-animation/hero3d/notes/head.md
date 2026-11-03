@@ -75,6 +75,27 @@ phone size. Worth a second pass in Phase 2 if close-ups need resolution independ
   ~0.039 between y 1.40 and 1.46, tell me (or give the neck its own shadow and I remove `chinShadow`). The body neck
   top must stay inside the head (it does: pole at ~1.49).
 
+## Round 2 (profile and nose)
+- Profile structure in `sdf.js`: brow shelf (a displacement band at brow height that fades toward the temples,
+  not an ellipsoid: that stuck out like a beak at 3/4), a pointed anime nose (thin bridge capsule from the eye line
+  to a small tip, plus an underside capsule back to the lip), a jaw angle under the ear (the `ramus` cut: behind
+  z -0.006 the head only reaches down to the ear bottom at the sides), a sharper chin.
+- New export `projectOutermost` (the skull mesh uses it): the old bisection skipped the thin nose bridge and the
+  profile showed a square stub. `projectFromCentre`, `sdfHead`, `gradient` are unchanged for the hair.
+- Icosphere detail 72 (smoother nose and jaw silhouettes; build is slower, about 2 s).
+- Camera-angle cheats in `updateForCamera(camera)` (run from the skull's onBeforeRender, stateless):
+  - nose ink: the nose region (`aNose`) has no ink from the front; it fades in from 22 to 48 deg of yaw at 0.55
+    of the normal width, so the 3/4 view gets one thin anime nose line and the profile gets the nose silhouette.
+    Where the ink is off, the shell is sunk 2 mm inside the head (a zero-width shell z-fought in the creases and
+    drew ticks).
+  - front nose: one small soft shadow card in front of the tip, fading out by 38 deg.
+  - profile eye: past 60 deg of yaw toward an eye, that eye swaps (no blend) from the front drawing to a side-view
+    drawing (`drawProfileEye`: "<" wedge, narrow tall iris at the front, thick upper lash with flick) on a patch
+    projected from the side (`sidePatch`). Blink/open also redraws it.
+  - `head.userData.cameraYaw` exposes the yaw.
+- Debug flag `?noink` hides the skull ink.
+- Not done: yaw-driven jaw/cheek morphs at 3/4 (research 3e). The 3/4 face holds without them.
+
 ## Weak points
 1. Far-side face shadow strip runs straight up the forehead (hidden by hair now; if the fringe opens it shows).
 2. Happy = half-lowered lids (reads sleepy); a proper anime happy needs a curved closed-eye cell. Angry brows weak.
