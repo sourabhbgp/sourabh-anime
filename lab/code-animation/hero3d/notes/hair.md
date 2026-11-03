@@ -14,6 +14,25 @@
   clumps so it rides them and breaks at overlaps.
 - `src/parts/hair/spring.js`: spring-bone sway, one joint per clump (tested, see below).
 
+## Round 3 (match the master)
+- New clump mode "aimed" (`clump.js` `aimedPath`): root on the scalp (az, el), tip at a WORLD point read
+  off the master in the front `match` view (grid: 0.000662 m per master pixel, eyes aligned). The path is
+  a quadratic that arcs outward (`bulge`), `bulgeUp < 0` makes side tips flick up (bursting spikes), and it
+  is pushed back out wherever it would dip under the hair surface. All 30 clumps are aimed now.
+- Master hair measured (world, front view): top about y 1.735+, outer half-width about 0.15 to 0.165 at
+  y 1.58 to 1.66 with spikes bursting out to about 0.17; lower side tufts end about y 1.54 to 1.56 by the
+  ears; fringe sweeps from the top-right DOWN toward the gold side (picture left), covering the gold-side
+  forehead to the brow, one strand just right of the gold iris down to about y 1.54, the between-eyes strand
+  ends about (-0.01, 1.54); the brown-side forehead is open skin below about y 1.645.
+- Hair volume offset raised (dome and side mass), fringe direction reversed to match the master (it now
+  sweeps TOWARD the gold side but its tips stay outside the iris).
+- Shine reduced to a short, subtle crown band (the master has only soft grey sheen).
+- Checking tool: scratchpad `diff.py` masks dark hair in the master and in `hair3-match.png` and prints
+  IoU over the top 380 rows (red = master only, blue = ours only). Round 2: 0.57. Round 3: 0.76.
+- Round 3 weak points: in perspective and side views the side spikes read as stacked flat blades (fins);
+  the back is one dark mass with a long V to the nape; the master has many more, thinner spikes than our
+  30 chunky clumps; the master's left-forehead fringe mass is still only partly covered.
+
 ## Round 2 (orchestrator review)
 - 23 broad clumps instead of 35 thin ones: 6 fringe (incl. gold-temple and between-eyes), 8 crown,
   4 sides, 5 back. Wider (w 0.04 to 0.056), thicker, triangular taper (wPow 1.4) with bold pointed tips.

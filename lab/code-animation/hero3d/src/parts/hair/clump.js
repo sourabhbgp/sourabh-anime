@@ -65,28 +65,9 @@ export function clumpGeometry(shell, s) {
     lift: 0.01, liftPow: 2, root: 0.004, curl: 0, curlEnd: 0, gravity: 0, arch: 0.35, twist: 0, wPow: 0.9,
     belly: 0.3, t: 0.006, ...s,
   };
-  // 1) walk on the shell
-  let p = shell.point(sp.az, sp.el);
-  let d = shell.dir(sp.az, sp.el, sp.flow);
-  const ds = sp.len / (N - 1);
-  const surf = [], nrm = [];
-  for (let i = 0; i < N; i++) {
-    const n = shell.normal(p);
-    surf.push(p.clone());
-    nrm.push(n.clone());
-    const u = i / (N - 1);
-    const bend = (sp.curl + (u > 0.6 ? sp.curlEnd * 2.5 : 0)) * DEG * (ds / 0.1);
-    d.applyAxisAngle(n, bend);
-    if (sp.gravity) d.add(new THREE.Vector3(0, -sp.gravity * ds * 10, 0));
-    d.sub(n.clone().multiplyScalar(d.dot(n))).normalize();
-    p = shell.project(p.clone().add(d.clone().multiplyScalar(ds)));
-  }
-  // 2) lift off the surface toward the tip
-  const path = surf.map((q, i) => {
-    const u = i / (N - 1);
-    const off = sp.root + sp.lift * Math.pow(u, sp.liftPow);
-    return q.clone().add(nrm[i].clone().multiplyScalar(off));
-  });
+  let surf, nrm, path;
+  if (sp.tip) ({ surf, nrm, path } = aimedPath(shell, sp, N));
+  else ({ surf, nrm, path } = walkedPath(shell, sp, N));
   // 3) sweep an arched lens cross-section
   const pos = [];
   const idx = [];
@@ -137,4 +118,63 @@ export function clumpGeometry(shell, s) {
   g.setIndex(idx);
   g.computeVertexNormals();
   return { geometry: g, root, path, frames, spec: sp };
+}
+
+function walkedPath(shell, sp, N) {
+  // 1) walk on the shell
+  let p = shell.point(sp.az, sp.el);
+  let d = shell.dir(sp.az, sp.el, sp.flow);
+  const ds = sp.len / (N - 1);
+  const surf = [], nrm = [];
+  for (let i = 0; i < N; i++) {
+    const n = shell.normal(p);
+    surf.push(p.clone());
+    nrm.push(n.clone());
+    const u = i / (N - 1);
+    const bend = (sp.curl + (u > 0.6 ? sp.curlEnd * 2.5 : 0)) * DEG * (ds / 0.1);
+    d.applyAxisAngle(n, bend);
+    if (sp.gravity) d.add(new THREE.Vector3(0, -sp.gravity * ds * 10, 0));
+    d.sub(n.clone().multiplyScalar(d.dot(n))).normalize();
+    p = shell.project(p.clone().add(d.clone().multiplyScalar(ds)));
+  }
+  // 2) lift off the surface toward the tip
+  const path = surf.map((q, i) => {
+    const u = i / (N - 1);
+    const off = sp.root + sp.lift * Math.pow(u, sp.liftPow);
+    return q.clone().add(nrm[i].clone().multiplyScalar(off));
+  });
+  return { surf, nrm, path };
+}
+
+/**
+ * Round 3 "aimed" clump: root on the scalp at (az, el), tip at a given WORLD point (sp.tip), so the front
+ * silhouette can be matched to the master drawing. The path is a quadratic curve that arcs outward
+ * (sp.bulge, fraction of the span) and is pushed back out wherever it would dip under the hair surface.
+ */
+function aimedPath(shell, sp, N) {
+  const p0 = shell.point(sp.az, sp.el);
+  const n0 = shell.normal(p0);
+  const P0 = p0.clone().add(n0.clone().multiplyScalar(sp.root));
+  const P2 = new THREE.Vector3(...sp.tip);
+  const span = P2.distanceTo(P0);
+  const mid = P0.clone().lerp(P2, 0.5);
+  const out = mid.clone().sub(shell.c).normalize();
+  const C = mid.add(out.multiplyScalar(span * (sp.bulge ?? 0.18)));
+  // bulgeUp < 0 drops the control point so the tip flicks UP (outward-bursting spikes)
+  if (sp.bulgeUp) C.y += span * sp.bulgeUp;
+  const surf = [], nrm = [], path = [];
+  for (let i = 0; i < N; i++) {
+    const u = i / (N - 1);
+    const a = (1 - u) * (1 - u), b = 2 * u * (1 - u), c = u * u;
+    let p = P0.clone().multiplyScalar(a).add(C.clone().multiplyScalar(b)).add(P2.clone().multiplyScalar(c));
+    // keep the path outside the hair surface (thickness of the clump), except the very tip may tuck in
+    const q = shell.project(p);
+    const rq = q.distanceTo(shell.c), rp = p.distanceTo(shell.c);
+    const minOff = sp.root * (1 - 0.7 * u) + sp.t * (1 - u);
+    if (rp < rq + minOff) p = shell.c.clone().add(p.clone().sub(shell.c).normalize().multiplyScalar(rq + minOff));
+    path.push(p);
+    surf.push(q);
+    nrm.push(p.clone().sub(shell.c).normalize());
+  }
+  return { surf, nrm, path };
 }
