@@ -66,3 +66,21 @@ A naive SVG-parts character is that same paper puppet. So the test must prove wh
 - VRoid guidelines: https://vroid.com/en/studio/guidelines
 - three-vrm (MIT): https://libraries.io/npm/@pixiv%2Ftypes-vrmc-vrm-animation-1.0 (pixiv/three-vrm)
 - Earlier: `docs/research/fluidity-tools.md`, `.claude/skills/anime-motion/`
+
+## Pretext and the dotted ad (Sourabh's question, 2026-11-04)
+
+- **Pretext (github.com/chenglou/pretext)** is a TEXT LAYOUT library: it measures how text wraps without asking the
+  browser (no DOM reflow), so text can re-flow every frame at 60 fps. Its viral demos (dragon in a text block, text
+  around moving orbs, fluid smoke drawn in letters, typographic ASCII particles) are text reacting to shapes. It does
+  not draw or animate a character. Use for us: sticker/caption text that flows around a moving character, or an
+  ASCII/letter look. Not the character engine.
+- **Why code animation is fluid (the real reason):** nothing is drawn per frame by hand or by an AI. A frame is
+  numbers (bone angles, positions, morphs) computed instantly, so 60 fps costs nothing. That is true for any SVG,
+  Canvas or Three.js rig, with or without Pretext.
+- **The inboxloop ad (dotted boy):** labelled "AI content". The look is a halftone/dither filter over a 3D or AI-made
+  character. Three.js has this built in (HalftonePass, dither shaders). The filter hides detail; the motion comes
+  from whatever is underneath (3D rig or AI video). For us the filter is just a style, any of our rigs can go through
+  it. Not our brand look (anime), so not a goal.
+- Sources: github.com/chenglou/pretext ; somnai-dreams.github.io/pretext-demos ;
+  venturebeat.com (Pretext launch article) ; denodell.com/blog/youre-looking-at-the-wrong-pretext-demo ;
+  threejs.org/docs/pages/module-HalftoneShader.html ; github.com/niccolofanton/dithering-shader

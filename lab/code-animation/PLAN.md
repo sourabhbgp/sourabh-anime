@@ -29,6 +29,21 @@ soft painted look. Once built, every frame is the same boy, which ChatGPT cannot
 - Render: HyperFrames composition, 1080x1920, seek-driven (never rAF), strip + phone-size checks before he sees it.
 - Three.js only if needed: room depth/camera later, or a 3D toon (VRM) benchmark if the side walk fails in SVG.
 
+## Step 0: the character, split into small problems (each solved and checked alone)
+
+| # | Small problem | Output | Check |
+|---|---|---|---|
+| 0a | Face shape | SVG outline of head, jaw, ears, neck traced from the master face | Overlay on master face, edges within a few px |
+| 0b | Hair | Hair as 6 to 10 separate clumps (so each can sway) | Silhouette matches; gold eye never covered |
+| 0c | Eyes | Gold right eye, brown left eye: white, iris, pupil, two shines, upper lid line, lashes | Side by side at phone size |
+| 0d | Brows, nose, mouth | Separate paths (they will animate) | Same expression as the master |
+| 0e | Colour and shadow | Flat fills from README hexes + one shadow shape per part | Colour pick vs master |
+| 0f | Line art | Outline strokes with even weight | Looks hand-inked, not vector-thin |
+| 0g | Body | Neck, shoulders, ringer tee (navy, mustard collar) | Fit per README |
+| 0h | Rig | Parts grouped in a bone tree with pivot points | Rotating the head does not tear the neck |
+
+Only after 0a to 0h pass does anything move.
+
 ## Ladder (one result at a time on a live page with a STATUS line)
 
 | # | Step | Gate |
