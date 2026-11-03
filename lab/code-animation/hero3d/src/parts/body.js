@@ -64,18 +64,20 @@ const hemFlare = (amt, phase, flare) => (th) => drape(amt, phase)(th) * (1 + fla
 const hemDy = (th) => 0.006 * Math.sin(th * 2 + 0.8) + 0.003 * Math.sin(th * 5 + 0.3);
 
 const TEE_Z = -0.012;
-const NECK_DIP = 0.02; // crew neckline sits lower at the front
-const neckDip = (k) => (th) => -NECK_DIP * k * Math.max(0, Math.sin(th)) ** 2;
+// Round crew neckline matched to the master: sides at y ~1.404, front ~5.6 cm lower (U shape seen from the front).
+const NECK_Y = 1.404, NECK_DIP = 0.063;
+const neckDip = (k) => (th) => -NECK_DIP * k * Math.max(0, Math.sin(th)) ** 1.15;
 function teeStations() {
   const z = TEE_Z;
   return [
-    { y: 1.364, pole: true, z, dy: neckDip(1) },
-    { y: 1.374, rx: 0.086, rz: 0.074, rz2: 0.076, z, dy: neckDip(1) }, // neck opening (under the collar)
-    { y: 1.362, rx: 0.13, rz: 0.092, rz2: 0.096, z, dy: neckDip(0.75) },
-    { y: 1.345, rx: 0.162, rz: 0.102, rz2: 0.105, z, dy: neckDip(0.35) },
-    { y: 1.33, rx: 0.19, rz: 0.11, rz2: 0.112, z, n: 2.3 },
-    { y: 1.305, rx: 0.214, rz: 0.118, rz2: 0.118, z, n: 2.5 },
-    { y: 1.275, rx: 0.218, rz: 0.122, rz2: 0.12, z, n: 2.5 },
+    { y: 1.372, pole: true, z, dy: neckDip(1) },
+    { y: 1.392, rx: 0.1, rz: 0.086, rz2: 0.088, z, dy: neckDip(1) }, // neck opening (under the collar)
+    { y: 1.384, rx: 0.15, rz: 0.097, rz2: 0.1, z, dy: neckDip(1) },
+    { y: 1.373, rx: 0.19, rz: 0.104, rz2: 0.108, z, n: 2.2, dy: neckDip(1) },
+    { y: 1.357, rx: 0.214, rz: 0.11, rz2: 0.114, z, n: 2.3, dy: neckDip(0.85) },
+    { y: 1.33, rx: 0.226, rz: 0.116, rz2: 0.118, z, n: 2.5, dy: neckDip(0.45) },
+    { y: 1.3, rx: 0.226, rz: 0.12, rz2: 0.12, z, n: 2.5, dy: neckDip(0.12) },
+    { y: 1.27, rx: 0.22, rz: 0.122, rz2: 0.12, z, n: 2.5 },
     { y: 1.235, rx: 0.19, rz: 0.125, rz2: 0.12, z, n: 2.45 },
     { y: 1.16, rx: 0.18, rz: 0.122, rz2: 0.116, z, n: 2.4, d: drape(0.01) },
     { y: 1.06, rx: 0.17, rz: 0.118, rz2: 0.114, z, n: 2.4, d: drape(0.016, 0.6) },
@@ -149,17 +151,52 @@ function sleeveSeamGeo() {
 }
 
 function collarGeo() {
-  // Mustard ribbed crew band sitting ON the tee neckline (follows the same front dip).
-  const z = TEE_Z, dy = neckDip(1);
-  const rib = (th) => 1 + 0.009 * Math.cos(th * 44);
+  // Mustard ribbed crew band matched to the master: a sloped band (inner edge high on the neck, outer edge
+  // lower and wider) so it reads as an even ~2 cm band both at the sides and at the front.
+  const z = TEE_Z, dy = neckDip(1), y = NECK_Y;
+  const rib = (th) => 1 + 0.008 * Math.cos(th * 56);
   return loft([
-    { y: 1.399, rx: 0.058, rz: 0.05, z, dy },
-    { y: 1.397, rx: 0.066, rz: 0.058, z, dy, d: rib },
-    { y: 1.386, rx: 0.081, rz: 0.071, z, dy, d: rib },
-    { y: 1.373, rx: 0.094, rz: 0.082, z, dy, d: rib },
-    { y: 1.368, rx: 0.086, rz: 0.075, z, dy },
-    { y: 1.382, rx: 0.06, rz: 0.052, z, dy },
-  ], { seg: 72, closed: true });
+    { y: y + 0.008, rx: 0.084, rz: 0.077, z, dy },
+    { y: y + 0.007, rx: 0.09, rz: 0.083, z, dy, d: rib },
+    { y: y - 0.004, rx: 0.1, rz: 0.093, z, dy, d: rib },
+    { y: y - 0.015, rx: 0.109, rz: 0.1, z, dy, d: rib },
+    { y: y - 0.02, rx: 0.105, rz: 0.096, z, dy },
+    { y: y - 0.006, rx: 0.088, rz: 0.08, z, dy },
+  ], { seg: 96, closed: true });
+}
+
+// Neck + upper chest skin (world coords), matched to the master: thick, flaring into the trapezius and the
+// chest inside the neckline. Width (half, X) at y 1.40..1.46: 0.080 -> 0.056.
+const NECK_ST = [
+  { y: 1.3, pole: true },
+  { y: 1.32, rx: 0.088, rz: 0.066, z: -0.016 },
+  { y: 1.35, rx: 0.092, rz: 0.07, z: -0.014, n: 2.2 },
+  { y: 1.375, rx: 0.09, rz: 0.069, z: -0.012, n: 2.1 },
+  { y: 1.395, rx: 0.08, rz: 0.064, z: -0.01 },
+  { y: 1.41, rx: 0.068, rz: 0.06, z: -0.008 },
+  { y: 1.43, rx: 0.062, rz: 0.057, z: -0.006 },
+  { y: 1.46, rx: 0.056, rz: 0.054, z: -0.004 },
+  { y: 1.49, rx: 0.045, rz: 0.045, z: -0.004 },
+  { y: 1.505, pole: true },
+];
+const neckWorldGeo = () => smoothLoft(NECK_ST, { seg: 40, step: 0.004 });
+const neckCurves = (() => {
+  const st = NECK_ST.filter((r) => !r.pole), ys = st.map((r) => r.y);
+  return { rx: new Curve1D(ys, st.map((r) => r.rx)), rz: new Curve1D(ys, st.map((r) => r.rz)), z: new Curve1D(ys, st.map((r) => r.z)), n: new Curve1D(ys, st.map((r) => r.n ?? 2)) };
+})();
+function neckAt(x, y, off = 0.0015) {
+  const rx = neckCurves.rx.at(y), rz = neckCurves.rz.at(y), n = neckCurves.n.at(y);
+  const t = Math.min(0.999, Math.abs(x) / rx);
+  return [x, y, neckCurves.z.at(y) + rz * (1 - t ** n) ** (1 / n) + off];
+}
+// Clean anime neck lines: the two neck muscles forming a V toward the collar, and short collarbones.
+function neckInk() {
+  const L = [];
+  for (const s of [1, -1]) {
+    L.push(taperStroke([[0.052, 1.432], [0.035, 1.398], [0.014, 1.356]].map(([x, y]) => neckAt(s * x, y)), 0.0016));
+    L.push(taperStroke([[0.072, 1.372], [0.048, 1.366], [0.022, 1.36]].map(([x, y]) => neckAt(s * x, y)), 0.0015));
+  }
+  return L;
 }
 
 function shortsSeatGeo() {
@@ -332,8 +369,8 @@ export function buildBody() {
   const neck = joint('neck', chest, A.neckBase);
   aim(neck, A.neckTop);
   // Neck geometry is authored with +Y up the neck; aim() points -Y at neckTop, so flip it.
-  const ng = neckGeo(); ng.rotateZ(Math.PI); ng.computeVertexNormals();
-  mesh('neckSkin', neck, ng, COLORS.skin, LINE.head);
+  mesh('neckSkin', neck, local(neckWorldGeo(), neck), COLORS.skin, LINE.head);
+  for (const g of neckInk()) { const m = new THREE.Mesh(local(g, neck), INK); m.name = 'neckInk'; neck.add(m); }
   mesh('collar', chest, local(collarGeo(), chest), COLORS.teeTrim, LINE.body * 0.8);
 
   const armL = buildArmL(chest);

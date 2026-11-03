@@ -68,6 +68,22 @@ phalanx has round overlapping ends, so curling later will not open gaps. Mesh na
 - The neck is unchanged (the head agent's chin shadow depends on its width at y 1.40 to 1.46).
 - Round 2 shots: `shots/body2-front.png`, `body2-q34.png`, `body2-side.png`, `body2-back.png`, `body2-bust.png`.
 
+## Round 3: match the master (neck, collar, shoulders)
+Measured on the master at 0.000691 m/px (eye spacing = 2*FACE.eyeX), then rebuilt to those numbers.
+- Neck (`NECK_ST`, world coords, still on the `neck` group): thick anime neck flaring into the trapezius and
+  the upper chest inside the neckline. Half width X / half depth Z (centre z):
+  y 1.40: 0.075 / 0.062 (-0.009); 1.41: 0.068 / 0.060 (-0.008); 1.43: 0.062 / 0.057 (-0.006);
+  1.46: 0.056 / 0.054 (-0.004); 1.49: 0.045 / 0.045. The front surface sits at about z = 0.050 to 0.052 for y 1.41 to 1.46.
+  The head agent's chin-shadow band (cylinder r 0.041) is now inside this neck and must move out to these sizes.
+- Neck ink: two tapered neck-muscle lines forming a V toward the collar, and short collarbone lines just above
+  the front of the band (`neckInk`, placed on the analytic neck surface `neckAt`).
+- Collar: sloped mustard band (inner edge high on the neck, outer edge lower and wider), outer half width
+  0.109, ~2 cm visible at the sides and the front. The round neckline sides sit at y 1.404 and the front is
+  6.3 cm lower (`NECK_DIP`, U shape from the front). The tee top follows the same dip so it never covers the band.
+- Shoulders: the tee top is higher and wider (x 0.214 at y 1.357, 0.226 at 1.33), matching the master's
+  shoulder line within about 1 cm in the match view.
+- Shots: `shots/body3-match.png`, `body3-match_ref_0.5.png`, `body3-bust.png`, `body3-q34.png`, `body3-side.png`.
+
 ## Reused open code and research (Sourabh asked for open building blocks first)
 - REUSED: scottstts/Threejs-Awesome-Graphics-Agent-Skills, MIT (c) 2026 Scott Sun,
   https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills

@@ -141,14 +141,28 @@ function buildEar(side) {
 // A thin shadow-coloured band wrapped on a cylinder just outside the body's neck (r ~0.035), under the jaw.
 // It belongs to the head, so it follows the head (Phase 2: re-check when the head tilts a lot).
 function buildChinShadow() {
-  const segA = 48, segY = 6, r = 0.041, cz = -0.009;
+  // Body neck cross-section (world y -> half-width X, half-depth Z), from the body agent (round 3). The band sits
+  // 1.5 mm outside it, centre z -0.006.
+  const NECK = [[1.40, 0.075, 0.062], [1.41, 0.068, 0.060], [1.43, 0.062, 0.057], [1.46, 0.056, 0.054], [1.49, 0.045, 0.045]];
+  const neckAt = (wy) => {
+    if (wy <= NECK[0][0]) return NECK[0].slice(1);
+    for (let k = 1; k < NECK.length; k++) {
+      if (wy <= NECK[k][0]) {
+        const [y0, x0, z0] = NECK[k - 1], [y1, x1, z1] = NECK[k], t = (wy - y0) / (y1 - y0);
+        return [x0 + (x1 - x0) * t, z0 + (z1 - z0) * t];
+      }
+    }
+    return NECK[NECK.length - 1].slice(1);
+  };
+  const segA = 48, segY = 8, off = 0.0015, cz = -0.006;
   const pos = [], idx = [];
   for (let j = 0; j <= segY; j++) {
     for (let i = 0; i <= segA; i++) {
       const u = i / segA, th = (u - 0.5) * 1.9; // -0.95..0.95 rad: front only, ends before the neck silhouette
-      const yTop = -0.1, yBot = -0.142 + 0.04 * Math.pow(Math.abs(th) / 0.95, 1.6); // tapers into the jaw at the sides
+      const yTop = -0.095, yBot = -0.142 + 0.04 * Math.pow(Math.abs(th) / 0.95, 1.6); // tapers into the jaw at the sides
       const y = yTop + (yBot - yTop) * (j / segY);
-      pos.push(Math.sin(th) * r, y, cz + Math.cos(th) * r);
+      const [hx, hz] = neckAt(y + HC[1]);
+      pos.push(Math.sin(th) * (hx + off), y, cz + Math.cos(th) * (hz + off));
     }
   }
   for (let j = 0; j < segY; j++) for (let i = 0; i < segA; i++) {
