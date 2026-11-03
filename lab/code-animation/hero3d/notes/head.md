@@ -1,0 +1,83 @@
+# Head and face (Phase 1) - head-face agent notes
+
+## Files
+- `src/parts/head.js`: `buildHead()`. Skull mesh, ears, chin shadow, face features, expression API.
+- `src/parts/head/sdf.js`: head shape as an SDF (`HEAD_SHAPE` tunables = the shape sliders). Exports `sdfHead`,
+  `gradient`, `projectFromCentre` are also used by the hair: keep names and signatures.
+- `src/parts/head/face.js`: code-drawn CanvasTextures: eye ball, lid (lash line + blink skin), brow, mouth cells, nose.
+- `src/parts/head/faceShadow.js`: face threshold map + Genshin-style face shadow injected into the skull toon material.
+- `src/parts/head/expressions.js`: VRM-named expression and viseme hooks.
+- `src/parts/head/eyeShader.js`: experimental GLSL eye (AnimuEyes port). Not the default: `?eyes=shader` turns it on.
+
+## Structure (what Phase 2 rotates and drives)
+```
+head (Group, origin = ANCHORS.neckTop: the head pivot)
+  headLocal (Group at ANCHORS.headCenter; children in head-local coords)
+    skull (+ skull:outline), earL, earR, chinShadow
+    face: eyeR {eyeRBall, lidR}, eyeL {eyeLBall, lidL}, browR, browL, nose, mouth
+```
+R = character's right = -X = picture LEFT = gold eye. L = +X = brown eye.
+
+## How it is built
+- **Skull**: an icosphere (detail 48) projected from an inner centre onto the SDF (cranium superellipse with a
+  boxy front, a big-sphere face plane, jaw/chin ellipsoids, jaw side planes, jaw underside plane, a tiny nose bump,
+  a thin upper-neck stub r 0.03 that blends into the nape). One indexed surface, so the ink shell does not crack.
+- **Shading normals** (technique: normal transfer / "normal spherizing" from a proxy, as in Blender Data Transfer,
+  BNPR Abnormal, Fondant; no code copied): face normals blended toward a squashed sphere behind the face; jaw
+  sides lose their downward tilt so only the real underside is in shadow; upper-neck stub under the jaw is turned
+  to shadow.
+- **Face shadow map** (Godot "Anime Style Face Shader", MIT): the face region (vertex mask `aFaceMask`, planar UV
+  `aFaceUV`) ignores normals and uses a code-drawn threshold map. With the current key light only a thin strip on
+  the far cheek is dark; a side light moves the terminator to the nose line; the nose-side shadow appears past ~45
+  deg. Head forward/right are read from the skull's world matrix each frame, so head turns work in Phase 2.
+- **Ink**: own outline shell with per-vertex width (`aLine`): no ink around the nose bump (it drew ticks), no ink
+  on the neck stub (the body neck carries the line). Thickness = LINE.head.
+- **Features**: decal patches (grid projected along -Z onto the SDF, lifted 0.6 to 0.8 mm), transparent
+  CanvasTextures, polygonOffset. Eyes 1024 px canvases (drawn in 512 units). They conform to the face, so nothing
+  floats at 3/4.
+- **Chin shadow**: a shadow-coloured strip on a cylinder r 0.041 just outside the body neck, front only, tapering
+  to zero at the sides.
+
+## Phase 2 API
+- `head.userData.expressions.setExpression(name, weight)`, `.reset()`, `.weights`. Names (VRM 1.0 presets):
+  `neutral aa ih ou ee oh blink blinkLeft blinkRight happy angry sad relaxed surprised lookUp lookDown lookLeft
+  lookRight`. Mouth is binary (strongest viseme wins, else strongest emotion): cells in `MOUTH_CELLS`, drawn by
+  `drawMouth` (the "atlas"). Emotions blend eye openness and brow lift/bend. Test with `?expr=aa` or
+  `?expr=happy,blinkLeft`.
+- Low level: `eyeR.userData.set({ open, gazeX, gazeY })`, `browL.userData.set({ bend })`, `mouth.userData.set({
+  smile, open, width, round })`. Blink = lid redraw (skin fills down from the top; lash follows).
+- Brow height = `browX.position.y` offset (metres).
+
+## Reused open code and sources
+| What | Source | Licence | Used how |
+|---|---|---|---|
+| Face shadow map logic | https://godotshaders.com/shader/anime-style-face-shader/ (evident0, demo github.com/evident0/Face_Toon_Shader) | MIT | Ported to GLSL in `faceShadow.js` |
+| Procedural anime eye SDF shader | https://github.com/Francesco149/AnimuEyes | Unlicense (public domain) | Ported in `eyeShader.js` (experimental, not default); shape idea (two lid ellipses, blink = top ellipse slides to bottom) |
+| Proxy normals | BNPR Abnormal normal sphering (https://bnpr.gitbook.io/bnpr/shaders/toon-shading-nbpr-abnormal-normal-sphering), Blender Data Transfer tip | technique only | Own code |
+| Expression names | VRM 1.0 expressions spec (https://github.com/vrm-c/vrm-specification) | spec | Names only |
+| Same face-map idea | NoiRC256/URPSimpleGenshinShaders | MIT | Reference only |
+
+Model files found (not imported, Sourabh decides): OpenGameArt "Generic Anime Face" by Barely_Banquo, listed CC0
+(https://opengameart.org/content/generic-anime-face; page returned 403 to me, licence not verified). Research doc
+also lists VRoid CC0 sample avatars.
+
+## The AnimuEyes port: why it is not the default
+It renders (crisp, uniforms for open/look, conforming patch), but its lash `border()` falloff was hard to steer
+into our boy's thick upper lash with an outer flick within the time box; I replaced the lash with my own band
+construction and it still read weaker than the canvas eye. The canvas eye matches the master's feel better at
+phone size. Worth a second pass in Phase 2 if close-ups need resolution independence.
+
+## Requests for other agents
+- **Hair**: `HAIR_DEBUG = true` in hair.js draws gold/brown spheres and a red bar over the eyes (these were the
+  "floating iris discs" seen in faceq34). Set it false. The strand between the eyes ends as a black dot on the nose
+  tip in face and faceq34: end it higher (between the brows/eyes) or taper it out.
+- **Body**: under-chin shadow is my strip at r 0.041 around the neck axis (z -0.009). If the neck gets thicker than
+  ~0.039 between y 1.40 and 1.46, tell me (or give the neck its own shadow and I remove `chinShadow`). The body neck
+  top must stay inside the head (it does: pole at ~1.49).
+
+## Weak points
+1. Far-side face shadow strip runs straight up the forehead (hidden by hair now; if the fringe opens it shows).
+2. Happy = half-lowered lids (reads sleepy); a proper anime happy needs a curved closed-eye cell. Angry brows weak.
+3. Ears are simple flattened ellipsoids with an inner shadow disc; fine at phone size, plain up close.
+4. No yaw-driven corrective morphs yet (research 3e); faceq34 holds up without them, profile nose is a small bump.
+5. Chin shadow strip belongs to the head; a big head tilt in Phase 2 can lift it off the neck.

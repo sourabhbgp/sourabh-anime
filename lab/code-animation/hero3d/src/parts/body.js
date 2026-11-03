@@ -1,0 +1,322 @@
+// OWNER: body agent. Neck, slim torso under an oversized navy ringer tee, black knee shorts, bare forearms and
+// shins, relaxed curled hands, white canvas shoes. Joint hierarchy of Groups, each with its origin at its joint.
+// Hierarchy and notes: notes/body.md.
+import * as THREE from 'three';
+import { inked, flat } from '../toon.js';
+import { ANCHORS as A, COLORS, LINE } from '../spec.js';
+import { loft, smoothLoft, blob, mirrorX, strokeGeo, Curve1D } from './body/geo.js';
+import { buildHandL } from './body/hand.js';
+import { buildShoeL } from './body/shoe.js';
+
+const V = (a) => new THREE.Vector3(...a);
+const DOWN = new THREE.Vector3(0, -1, 0);
+const INK = flat(COLORS.line);
+
+// A joint Group placed at a world anchor under parent (parent world matrix must be current).
+function joint(name, parent, world) {
+  const g = new THREE.Group();
+  g.name = name;
+  parent.updateMatrixWorld(true);
+  g.position.copy(parent.worldToLocal(V(world)));
+  parent.add(g);
+  g.updateMatrixWorld(true);
+  return g;
+}
+// Rotate a joint so its local -Y points at a world target (minimal twist): the bone axis.
+function aim(g, target) {
+  g.updateMatrixWorld(true);
+  const from = new THREE.Vector3().setFromMatrixPosition(g.matrixWorld);
+  const dir = V(target).sub(from).normalize();
+  const want = new THREE.Quaternion().setFromUnitVectors(DOWN, dir);
+  const parentQ = new THREE.Quaternion();
+  g.parent.getWorldQuaternion(parentQ);
+  g.quaternion.copy(parentQ.invert().multiply(want));
+  g.updateMatrixWorld(true);
+  return from.distanceTo(V(target));
+}
+// Make a joint world-aligned (feet stand flat).
+function level(g) {
+  const parentQ = new THREE.Quaternion();
+  g.parent.getWorldQuaternion(parentQ);
+  g.quaternion.copy(parentQ.invert());
+  g.updateMatrixWorld(true);
+}
+function mesh(name, parent, geo, colors, thick = LINE.body) {
+  const m = inked(geo, colors, thick);
+  m.name = name;
+  parent.add(m);
+  return m;
+}
+// Geometry given in WORLD coords, re-expressed in a group's local frame (groups here are only translated).
+function local(geo, g) {
+  g.updateMatrixWorld(true);
+  geo.applyMatrix4(new THREE.Matrix4().copy(g.matrixWorld).invert());
+  return geo;
+}
+
+// ---------- torso pieces (world-space profiles) ----------
+
+// Gentle vertical drape folds, stronger toward the hem; front and back only (sides stay clean).
+const drape = (amt, phase = 0) => (th) => 1 + amt * Math.sin(th * 6 + phase) * Math.abs(Math.sin(th)) ** 1.5;
+
+const TEE_Z = -0.012;
+const NECK_DIP = 0.02; // crew neckline sits lower at the front
+const neckDip = (k) => (th) => -NECK_DIP * k * Math.max(0, Math.sin(th)) ** 2;
+function teeStations() {
+  const z = TEE_Z;
+  return [
+    { y: 1.364, pole: true, z, dy: neckDip(1) },
+    { y: 1.374, rx: 0.086, rz: 0.074, rz2: 0.076, z, dy: neckDip(1) }, // neck opening (under the collar)
+    { y: 1.362, rx: 0.13, rz: 0.092, rz2: 0.096, z, dy: neckDip(0.75) },
+    { y: 1.345, rx: 0.162, rz: 0.102, rz2: 0.105, z, dy: neckDip(0.35) },
+    { y: 1.33, rx: 0.19, rz: 0.11, rz2: 0.112, z, n: 2.3 },
+    { y: 1.305, rx: 0.214, rz: 0.118, rz2: 0.118, z, n: 2.5 },
+    { y: 1.275, rx: 0.218, rz: 0.122, rz2: 0.12, z, n: 2.5 },
+    { y: 1.235, rx: 0.192, rz: 0.125, rz2: 0.12, z, n: 2.6 },
+    { y: 1.16, rx: 0.184, rz: 0.124, rz2: 0.118, z, n: 2.7, d: drape(0.012) },
+    { y: 1.06, rx: 0.172, rz: 0.122, rz2: 0.118, z, n: 2.7, d: drape(0.022, 0.6) },
+    { y: 0.96, rx: 0.181, rz: 0.124, rz2: 0.122, z, n: 2.7, d: drape(0.03, 1.1) },
+    { y: 0.875, rx: 0.186, rz: 0.127, rz2: 0.125, z, n: 2.7, d: drape(0.034, 1.4) },
+    { y: 0.866, rx: 0.184, rz: 0.124, rz2: 0.122, z, n: 2.7, d: drape(0.034, 1.4) },
+    { y: 0.862, rx: 0.16, rz: 0.1, rz2: 0.1, z, n: 2.7 },
+    { y: 0.861, pole: true, z },
+  ];
+}
+const teeGeo = () => smoothLoft(teeStations(), { seg: 64 });
+
+// Point on the tee surface (front side=+1, back=-1) at world x, y, pushed out by `off`.
+const teeCurves = (() => {
+  const st = teeStations().filter((r) => !r.pole && r.y > 0.87);
+  const ys = st.map((r) => r.y);
+  const c = (k, f) => new Curve1D(ys, st.map(f));
+  return { rx: c('rx', (r) => r.rx), rz: c('rz', (r) => r.rz), rz2: c('rz2', (r) => r.rz2 ?? r.rz), n: c('n', (r) => r.n ?? 2) };
+})();
+function teeAt(x, y, side = 1, off = 0.003) {
+  const rx = teeCurves.rx.at(y), n = teeCurves.n.at(y);
+  const rz = side > 0 ? teeCurves.rz.at(y) : teeCurves.rz2.at(y);
+  const t = Math.min(0.999, Math.abs(x) / rx);
+  return [x, y, TEE_Z + side * (rz * (1 - t ** n) ** (1 / n) + off)];
+}
+
+// Ink fold lines on the tee: armpit pulls and a few hem folds (drawn, anime style).
+function teeFolds() {
+  const lines = [];
+  for (const s of [1, -1]) {
+    for (const side of [1, -1]) {
+      lines.push(strokeGeo([[0.178, 1.215], [0.15, 1.175], [0.125, 1.15]].map(([x, y]) => teeAt(s * x, y, side, 0.004)), 0.0017));
+      lines.push(strokeGeo([[0.172, 1.18], [0.155, 1.15]].map(([x, y]) => teeAt(s * x, y, side, 0.004)), 0.0014));
+    }
+    lines.push(strokeGeo([[0.06, 0.885], [0.064, 0.93]].map(([x, y]) => teeAt(s * x, y, 1, 0.0035)), 0.0013));
+  }
+  lines.push(strokeGeo([[0.1, 0.885], [0.096, 0.94], [0.093, 0.965]].map(([x, y]) => teeAt(x, y, 1, 0.0035)), 0.0014));
+    return lines;
+}
+
+// Drop-shoulder armhole seam on the sleeve (upper-arm frame): high on the outside, low in the armpit.
+function sleeveSeamGeo() {
+  const pts = [];
+  for (let i = 0; i <= 40; i++) {
+    const th = (i / 40) * Math.PI * 2;
+    const y = -0.085 + 0.05 * Math.cos(th);
+    pts.push([Math.cos(th) * 0.0705, y, Math.sin(th) * 0.068]);
+  }
+  return strokeGeo(pts, 0.0016);
+}
+
+function collarGeo() {
+  // Mustard ribbed crew band sitting ON the tee neckline (follows the same front dip).
+  const z = TEE_Z, dy = neckDip(1);
+  const rib = (th) => 1 + 0.009 * Math.cos(th * 44);
+  return loft([
+    { y: 1.399, rx: 0.058, rz: 0.05, z, dy },
+    { y: 1.397, rx: 0.066, rz: 0.058, z, dy, d: rib },
+    { y: 1.386, rx: 0.081, rz: 0.071, z, dy, d: rib },
+    { y: 1.373, rx: 0.094, rz: 0.082, z, dy, d: rib },
+    { y: 1.368, rx: 0.086, rz: 0.075, z, dy },
+    { y: 1.382, rx: 0.06, rz: 0.052, z, dy },
+  ], { seg: 72, closed: true });
+}
+
+function shortsSeatGeo() {
+  return smoothLoft([
+    { y: 1.0, pole: true },
+    { y: 0.995, rx: 0.13, rz: 0.094, rz2: 0.098, n: 2.5, z: -0.012 },
+    { y: 0.96, rx: 0.15, rz: 0.1, rz2: 0.11, n: 2.6, z: -0.012 },
+    { y: 0.89, rx: 0.158, rz: 0.102, rz2: 0.1, n: 2.6, z: -0.012 },
+    { y: 0.83, rx: 0.152, rz: 0.098, rz2: 0.09, n: 2.5, z: -0.012 },
+    { y: 0.79, rx: 0.11, rz: 0.08, rz2: 0.088, z: -0.012 },
+    { y: 0.775, pole: true, z: -0.012 },
+  ], { seg: 48 });
+}
+
+// ---------- limbs (local frames: origin at joint, bone along -Y; LEFT side, +X lateral, +Z front) ----------
+
+const neckGeo = () => smoothLoft([
+  { y: -0.075, pole: true },
+  { y: -0.06, rx: 0.044, rz: 0.042 },
+  { y: -0.02, rx: 0.037, rz: 0.036 },
+  { y: 0.03, rx: 0.034, rz: 0.035 },
+  { y: 0.075, rx: 0.036, rz: 0.038 },
+  { y: 0.1, rx: 0.03, rz: 0.03 },
+  { y: 0.11, pole: true },
+], { seg: 28 });
+
+const upperArmSkinGeo = (len) => smoothLoft([
+  { y: -0.03, pole: true },
+  { y: -0.06, rx: 0.038, rz: 0.038 },
+  { y: -0.12, rx: 0.036, rz: 0.035 },
+  { y: -len + 0.02, rx: 0.032, rz: 0.031 },
+  { y: -len - 0.012, pole: true },
+], { seg: 24 });
+
+const sleeveGeo = () => smoothLoft([
+  { y: 0.0, pole: true },
+  { y: -0.012, rx: 0.045, rz: 0.048 },
+  { y: -0.04, rx: 0.064, rz: 0.062 },
+  { y: -0.07, rx: 0.068, rz: 0.065 },
+  { y: -0.13, rx: 0.067, rz: 0.064, d: drape(0.03, 0.3) },
+  { y: -0.2, rx: 0.065, rz: 0.062 },
+  { y: -0.205, rx: 0.05, rz: 0.048 },
+  { y: -0.206, pole: true },
+], { seg: 40 });
+
+const cuffGeo = () => {
+  const rib = (th) => 1 + 0.008 * Math.cos(th * 36);
+  return loft([
+    { y: -0.197, rx: 0.065, rz: 0.062, d: rib },
+    { y: -0.209, rx: 0.068, rz: 0.065, d: rib },
+    { y: -0.222, rx: 0.066, rz: 0.063, d: rib },
+    { y: -0.226, rx: 0.056, rz: 0.054 },
+    { y: -0.2, rx: 0.056, rz: 0.054 },
+  ], { seg: 48, closed: true });
+};
+
+const forearmGeo = (len) => smoothLoft([
+  { y: 0.034, pole: true },
+  { y: 0.02, rx: 0.028, rz: 0.028 },
+  { y: 0.0, rx: 0.033, rx2: 0.031, rz: 0.03, rz2: 0.033 },
+  { y: -0.045, rx: 0.036, rx2: 0.03, rz: 0.034, rz2: 0.03 },
+  { y: -0.095, rx: 0.031, rx2: 0.027, rz: 0.03, rz2: 0.027 },
+  { y: -0.155, rx: 0.024, rx2: 0.022, rz: 0.026, rz2: 0.023 },
+  { y: -0.205, rx: 0.018, rx2: 0.017, rz: 0.023, rz2: 0.021 },
+  { y: -len, rx: 0.0165, rx2: 0.016, rz: 0.022, rz2: 0.02 },
+  { y: -len - 0.012, pole: true },
+], { seg: 28 });
+
+const thighSkinGeo = (len) => smoothLoft([
+  { y: 0.04, pole: true },
+  { y: 0.0, rx: 0.07, rz: 0.07 },
+  { y: -len + 0.04, rx: 0.048, rz: 0.048 },
+  { y: -len, pole: true },
+], { seg: 24 });
+
+// Shorts leg: one opening per leg, slight flare, sits on the thigh piece.
+const shortsLegGeo = () => smoothLoft([
+  { y: 0.07, pole: true },
+  { y: 0.05, rx: 0.068, rx2: 0.058, rz: 0.076, rz2: 0.082 },
+  { y: 0.0, rx: 0.084, rx2: 0.074, rz: 0.088, rz2: 0.088 },
+  { y: -0.1, rx: 0.081, rx2: 0.07, rz: 0.083, rz2: 0.082, d: drape(0.02, 0.4) },
+  { y: -0.22, rx: 0.076, rx2: 0.066, rz: 0.077, rz2: 0.078, d: drape(0.025, 0.9) },
+  { y: -0.33, rx: 0.077, rx2: 0.067, rz: 0.078, rz2: 0.078, d: drape(0.03, 1.2) },
+  { y: -0.352, rx: 0.079, rx2: 0.069, rz: 0.08, rz2: 0.08, d: drape(0.03, 1.2) },
+  { y: -0.356, rx: 0.066, rx2: 0.058, rz: 0.066, rz2: 0.066 },
+  { y: -0.357, pole: true },
+], { seg: 48 });
+
+const shinGeo = () => smoothLoft([
+  { y: 0.045, pole: true },
+  { y: 0.03, rx: 0.038, rz: 0.036 },
+  { y: 0.0, rx: 0.045, rx2: 0.044, rz: 0.046, rz2: 0.042 },
+  { y: -0.04, rx: 0.043, rx2: 0.043, rz: 0.04, rz2: 0.046 },
+  { y: -0.1, rx: 0.044, rx2: 0.048, rz: 0.036, rz2: 0.056 },
+  { y: -0.16, rx: 0.041, rx2: 0.044, rz: 0.034, rz2: 0.052 },
+  { y: -0.24, rx: 0.034, rx2: 0.035, rz: 0.03, rz2: 0.037 },
+  { y: -0.32, rx: 0.028, rx2: 0.029, rz: 0.027, rz2: 0.029 },
+  { y: -0.38, rx: 0.027, rx2: 0.028, rz: 0.028, rz2: 0.03 },
+  { y: -0.43, pole: true },
+], { seg: 28 });
+
+// ---------- assembly ----------
+
+function buildArmL(chest) {
+  const shoulder = joint('shoulderL', chest, A.shoulderL);
+  const upper = joint('upperArmL', shoulder, A.shoulderL);
+  const lenU = aim(upper, A.elbowL);
+  mesh('upperArmSkinL', upper, upperArmSkinGeo(lenU), COLORS.skin);
+  mesh('sleeveL', upper, sleeveGeo(), COLORS.tee);
+  mesh('cuffL', upper, cuffGeo(), COLORS.teeTrim, LINE.body * 0.8);
+  const seam = new THREE.Mesh(sleeveSeamGeo(), INK); seam.name = 'sleeveSeamL'; upper.add(seam);
+
+  const fore = joint('forearmL', upper, A.elbowL);
+  const lenF = aim(fore, A.wristL);
+  mesh('elbowCapL', fore, blob(0.03, 0.031, 0.031), COLORS.skin);
+  mesh('forearmSkinL', fore, forearmGeo(lenF), COLORS.skin);
+
+  const hand = buildHandL();
+  hand.position.copy(fore.worldToLocal(V(A.wristL)));
+  fore.add(hand);
+  return shoulder;
+}
+
+function buildLegL(pelvis) {
+  const hip = joint('hipL', pelvis, A.hipL);
+  const thigh = joint('thighL', hip, A.hipL);
+  const lenT = aim(thigh, A.kneeL);
+  mesh('thighSkinL', thigh, thighSkinGeo(lenT), COLORS.skin);
+  mesh('shortsLegL', thigh, shortsLegGeo(), COLORS.shorts);
+
+  const shin = joint('shinL', thigh, A.kneeL);
+  aim(shin, A.ankleL);
+  mesh('kneeCapL', shin, blob(0.044, 0.046, 0.044), COLORS.skin);
+  mesh('shinSkinL', shin, shinGeo(), COLORS.skin);
+
+  const foot = joint('footL', shin, A.ankleL);
+  level(foot);
+  foot.add(buildShoeL());
+  return hip;
+}
+
+// Mirror a LEFT subtree into the RIGHT side: positions x -> -x, rotations mirrored, geometry mirrored.
+function mirrorTree(src) {
+  const geoCache = new Map();
+  const dst = src.clone(true);
+  dst.traverse((o) => {
+    o.name = o.name.replace(/L(?=$|:)/, 'R');
+    o.position.x *= -1;
+    o.quaternion.set(o.quaternion.x, -o.quaternion.y, -o.quaternion.z, o.quaternion.w);
+    if (o.isMesh) {
+      if (!geoCache.has(o.geometry.uuid)) geoCache.set(o.geometry.uuid, mirrorX(o.geometry));
+      o.geometry = geoCache.get(o.geometry.uuid);
+    }
+  });
+  return dst;
+}
+
+export function buildBody() {
+  const root = new THREE.Group();
+  root.name = 'body';
+
+  const pelvis = joint('pelvis', root, A.hip);
+  mesh('shortsSeat', pelvis, local(shortsSeatGeo(), pelvis), COLORS.shorts);
+
+  const spine = joint('spine', pelvis, [0, 1.08, -0.01]);
+  mesh('tee', spine, local(teeGeo(), spine), COLORS.tee);
+  for (const g of teeFolds()) { const m = new THREE.Mesh(local(g, spine), INK); m.name = 'teeFoldInk'; spine.add(m); }
+
+  const chest = joint('chest', spine, [0, 1.25, -0.01]);
+  const neck = joint('neck', chest, A.neckBase);
+  aim(neck, A.neckTop);
+  // Neck geometry is authored with +Y up the neck; aim() points -Y at neckTop, so flip it.
+  const ng = neckGeo(); ng.rotateZ(Math.PI); ng.computeVertexNormals();
+  mesh('neckSkin', neck, ng, COLORS.skin, LINE.head);
+  mesh('collar', chest, local(collarGeo(), chest), COLORS.teeTrim, LINE.body * 0.8);
+
+  const armL = buildArmL(chest);
+  chest.add(mirrorTree(armL));
+
+  const legL = buildLegL(pelvis);
+  pelvis.add(mirrorTree(legL));
+
+  root.updateMatrixWorld(true);
+  return root;
+}

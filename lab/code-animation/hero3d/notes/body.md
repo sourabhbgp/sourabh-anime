@@ -1,0 +1,86 @@
+# Body, clothes, hands, shoes (body agent)
+
+Files: `src/parts/body.js` (buildBody, assembly and hierarchy), `src/parts/body/geo.js` (loft, smoothLoft,
+Curve1D, mirrorX, sweepClosed, blob, strokeGeo), `src/parts/body/hand.js` (left hand), `src/parts/body/shoe.js`
+(left shoe). The right arm and right leg are mirrored copies of the left subtree (`mirrorTree`): positions
+x -> -x, quaternions (x, -y, -z, w), geometry mirrored with winding fixed. No negative scales anywhere.
+
+Best shots: `shots/body-front.png`, `body-q34.png`, `body-side.png`, `body-back.png`, `body-bust.png`.
+
+## What is built
+- Neck (skin, slim, overlaps into the head from neckTop up to ~1.49).
+- Oversized navy ringer tee: one boxy superellipse loft, drop shoulder (body covers the shoulder out to x 0.214,
+  sleeves come out from under it at ~1.27), gentle drape waves stronger toward the hem, hem at 0.862 just over
+  the shorts' waistband, front-dipped crew neckline.
+- Mustard ribbed crew collar (closed band with fine rib ripple) sitting on the neckline, following the dip.
+- Sleeves (on the upper arm piece), mustard ribbed cuffs just above the elbow, open dark sleeve mouth.
+- Drawn ink lines: drop-shoulder armhole seam on each sleeve, armpit pull folds front and back, three short hem
+  folds. Flat ink tubes (`strokeGeo`) placed on the analytic tee surface (`teeAt`).
+- Black knee shorts: seat piece on the pelvis + one leg tube per thigh with its own opening, slight flare, drape.
+- Bare forearms (brachioradialis bulge, flat wrist), knees, shins with a medial calf, ankles into the shoe.
+- Hands: palm, 4 fingers x 3 phalanges, thumb x 3 (fleshy thenar metacarpal), each a separate inked piece,
+  loosely curled (curl grows from index to pinky), palms toward the thighs, thumbs forward.
+- White canvas shoes: upper + boxy sole, ink collar ring, laces, eyelet rows, toe-cap seam.
+
+## Joint hierarchy (Group names; every origin sits on its joint anchor)
+```
+body
+  pelvis (hip 0,0.93,0)            shortsSeat
+    spine (0,1.08,-0.01)           tee, teeFoldInk x9
+      chest (0,1.25,-0.01)         collar
+        neck (neckBase, -Y aimed at neckTop; mesh flipped so it runs up)   neckSkin
+        shoulderL (shoulderL)
+          upperArmL (shoulderL, -Y aimed at elbowL)   upperArmSkinL, sleeveL, cuffL, sleeveSeamL
+            forearmL (elbowL, -Y aimed at wristL)     elbowCapL (hidden round cap), forearmSkinL
+              handL (wristL)                          wristCapL (hidden cap), palmL
+                index1L > index2L > index3L, middle1L > 2 > 3, ring1L > 2 > 3, pinky1L > 2 > 3
+                thumb1L > thumb2L > thumb3L
+        shoulderR ... (mirror, same names with R)
+    hipL (hipL)
+      thighL (hipL, -Y aimed at kneeL)   thighSkinL (hidden), shortsLegL
+        shinL (kneeL, -Y aimed at ankleL)   kneeCapL (hidden round cap), shinSkinL
+          footL (ankleL, world-aligned)     shoeL (shoeUpperL, shoeSoleL, shoeInkL)
+    hipR ... (mirror)
+```
+Limb groups have a rest rotation (local -Y = bone). Each finger segment's origin is at its knuckle and every
+phalanx has round overlapping ends, so curling later will not open gaps. Mesh names end in the side letter.
+
+## Phase 2 notes
+- The tee is ONE mesh on `spine`; for bending it should be skinned to pelvis/spine/chest (and the sleeve roots
+  to the upper arms). The shorts seat is on `pelvis`; leg tubes are rigid on the thighs (fine for walking, a
+  deep hip bend will show the seam at the crotch).
+- Ink fold strokes are separate flat meshes; they will need the same skinning as the tee or to be hidden in
+  big poses. Outline shells push along object-space normals (see toon.js note) so skinning needs the skinned
+  normal there.
+- Forearm twist: the wrist is a rigid piece; for pronation add a twist joint or skin the lower forearm.
+- Finger curl axis is local Z (negative = toward the palm on the left hand; mirrored on the right).
+
+## Reused open code and research (Sourabh asked for open building blocks first)
+- REUSED: scottstts/Threejs-Awesome-Graphics-Agent-Skills, MIT (c) 2026 Scott Sun,
+  https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills
+  (skills/threejs-procedural-geometry/examples/procedural-optimus-humanoid/source/optimus-humanoid-system.js):
+  `pchipSlopes` + `Curve1D` (shape-preserving Hermite station curves, ported nearly verbatim into geo.js),
+  the station-loft method (dense rings resampled from interpolated stations) and the rounded 5-ring cap
+  (cos^0.85). This is what turned the polygonal limb silhouettes into smooth curves. Finger segment length
+  and taper ratios were checked against its `buildFinger` (0.44/0.33/0.23, taper to 0.74).
+- Looked at, not used: boytchev/mannequin.js (procedural articulated figure, but GPL-3.0, outside the allowed
+  licences). img2threejs (MIT, humanoid generator in progress, no usable body code found). No permissive
+  procedural t-shirt or anime-body code exists that I could find; garment papers (Garment3DGen) are research only.
+- Open assets Sourabh could approve (NOT imported, assets are not allowed without his OK):
+  - Quaternius Universal Base Characters, CC0, rigged humanoid (Teen proportions included), glTF/FBX/Blend:
+    https://quaternius.com/packs/universalbasecharacters.html (and CC0 Modular Character Outfits,
+    https://quaternius.com/packs/modularcharacteroutfitsfantasy.html). Hands with fingers not confirmed.
+  - MakeHuman exports (FBX/OBJ/DAE) are CC0 per its licence file (MHX2 debated), e.g.
+    https://github.com/threos/makehuman-macos/blob/master/LICENSE.md (check the current official repo first)
+  These would give a skinned, finger-rigged base; our toon/outline materials would still apply.
+
+- The MIT repo was cloned only into the session scratchpad to read its source; nothing was cloned or committed
+  in this project repo.
+
+## What is weak
+1. Torso is still a fairly rigid box: no chest/back plane change, folds are few and drawn, hem is a straight
+   line. Side view has a small step where the shorts seat meets the leg tubes at the back.
+2. Hands read as hands at 2x but are generic: no knuckle or nail detail, palm a bit flat and wide in q34.
+3. Shoes are simple slip-on shapes; the heel reads as a grey mass from the back (shadow tone on the sole).
+- No shared-file changes needed. A debug hook would help: main.js does not expose the scene on window, so
+  hiding parts for checks meant editing my own file temporarily.
