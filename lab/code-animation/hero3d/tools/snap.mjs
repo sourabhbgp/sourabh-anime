@@ -24,7 +24,7 @@ for (const v of views) {
   await page.waitForFunction('window.__ready === true', { timeout: 15000 });
   await new Promise((r) => setTimeout(r, 400));
   const el = await page.$('#c');
-  const file = path.join(out, `${process.env.SNAP_PREFIX || ''}${v}.png`);
+  const file = path.join(out, `${process.env.SNAP_PREFIX || ''}${v.replace(/[&=]/g, "_")}.png`);
   await el.screenshot({ path: file });
   console.log('wrote', file);
 }

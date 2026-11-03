@@ -6,20 +6,8 @@
 // Phase 2 can add jaw/cheek morph targets under the same names without changing callers.
 // Mouth is binary like anime (strongest viseme wins, held on 2s by the caller); emotions blend.
 
-// Mouth cells (the "atlas"): parameters for drawMouth().
-export const MOUTH_CELLS = {
-  neutral: { smile: 0.55, open: 0, width: 1, round: 0 },
-  aa: { smile: 0.1, open: 0.95, width: 0.8, round: 0.1 },
-  ih: { smile: 0.25, open: 0.32, width: 1.0, round: 0 },
-  ou: { smile: 0, open: 0.45, width: 0.5, round: 1 },
-  ee: { smile: 0.35, open: 0.4, width: 1.05, round: 0 },
-  oh: { smile: 0, open: 0.7, width: 0.62, round: 0.75 },
-  happy: { smile: 1.1, open: 0, width: 1.05, round: 0 },
-  sad: { smile: -0.55, open: 0, width: 0.85, round: 0 },
-  angry: { smile: -0.3, open: 0, width: 0.8, round: 0 },
-  relaxed: { smile: 0.75, open: 0, width: 1, round: 0 },
-  surprised: { smile: 0, open: 0.5, width: 0.5, round: 0.9 },
-};
+import { MOUTH_CELLS } from './mouth.js'; // mouth cells (the "atlas") live with the mouth agent
+export { MOUTH_CELLS };
 const VISEMES = ['aa', 'ih', 'ou', 'ee', 'oh'];
 const EMOTIONS = ['happy', 'angry', 'sad', 'relaxed', 'surprised'];
 // Emotion effects: eye open multiplier, brow lift (m), brow bend (inner up > 0)

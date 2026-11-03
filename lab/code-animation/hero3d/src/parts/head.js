@@ -1,4 +1,6 @@
-// OWNER: head-face agent. Skull, face, ears, upper-neck blend, and the face features (eyes, lids, brows, nose, mouth).
+// OWNER: head (face structure) agent. Assembler: skull, face outline, cheeks, jaw, chin, ears, face shading.
+// The features are separate files with their own owners: head/eyes.js, head/brows.js, head/nose.js, head/mouth.js
+// (shared helpers in head/decal.js). This file only places their groups and runs the per-camera update.
 // Structure (Phase 2 rotates/animates these):
 //   head (Group, origin = ANCHORS.neckTop: the head pivot)
 //     headLocal (Group, origin = ANCHORS.headCenter; everything below is in head-local coords)
@@ -11,18 +13,14 @@ import { mergeVertices } from 'three/addons/utils/BufferGeometryUtils.js';
 import { inked, toon, flat, outline } from '../toon.js';
 import { ANCHORS, COLORS, FACE, LINE } from '../spec.js';
 import { sdfHead, sdfFace, gradient, rayHit, projectOutermost, HEAD_SHAPE } from './head/sdf.js';
-import {
-  makeCanvasTex, drawEyeBall, drawLid, drawBrow, drawMouth, drawNose,
-  EYE_PATCH, BROW_PATCH, MOUTH_PATCH, NOSE_PATCH, drawProfileEye, PROFILE_PATCH,
-} from './head/face.js';
-import { eyeMaterial } from './head/eyeShader.js';
+import { buildEye, updateEyeForCamera } from './head/eyes.js';
+import { buildBrow } from './head/brows.js';
+import { buildMouth } from './head/mouth.js';
+import { buildNose, updateNoseForCamera, noseInkMask } from './head/nose.js';
 import { applyFaceShadow } from './head/faceShadow.js';
 import { makeExpressionAPI } from './head/expressions.js';
 
-const EYE_MODE = (typeof location !== 'undefined' && new URLSearchParams(location.search).get('eyes')) || 'canvas'; // ?eyes=shader: experimental AnimuEyes port
-
 const HC = ANCHORS.headCenter;
-const toLocalY = (y) => y - HC[1];
 
 // ------------------------------------------------------------------ skull mesh
 function buildSkullGeometry() {
@@ -55,8 +53,7 @@ function buildSkullGeometry() {
     // Ink: full everywhere; the nose region (aNose) is inked only as the camera turns to the side (uNoseInk),
     // so the front view has a clean nose and the profile/3-4 view gets the anime nose line.
     lineW[i] = 1;
-    const dn = Math.hypot(p[0] / 0.02, (p[1] + 0.029) / 0.042, (p[2] - 0.108) / 0.016);
-    noseM[i] = Math.exp(-Math.pow(dn, 8)); // flat-topped: fully off over the whole nose, quick falloff
+    noseM[i] = noseInkMask(p); // nose region: nose.js
     // Face-map region (planar front projection) and its mask: front of the face, above the jaw floor.
     faceUV[i * 2] = 0.5 + p[0] / 0.16; faceUV[i * 2 + 1] = (p[1] + 0.13) / 0.21;
     faceMask[i] = s(0.2, 0.45, n[2]) * s(-0.122, -0.105, p[1]) * s(0.09, 0.06, p[1]);
@@ -100,165 +97,14 @@ function variableOutline(geo, thickness) {
   return shell;
 }
 
-// ------------------------------------------------------------------ decal patches
-// A grid in the face's XY plane, projected along -Z onto the head surface and lifted a hair along the normal.
-function conformPatch(cx, cy, w, h, segX = 24, segY = 20, lift = 0.0007) {
-  const geo = new THREE.PlaneGeometry(w, h, segX, segY);
-  const pos = geo.attributes.position;
-  for (let i = 0; i < pos.count; i++) {
-    const x = cx + pos.getX(i), y = cy + pos.getY(i);
-    const hit = rayHit(sdfHead, [x, y, 0.25], [0, 0, -1], 0.5, 0.0015);
-    if (!hit) { pos.setXYZ(i, x, y, 0); continue; }
-    const n = gradient(sdfHead, ...hit);
-    pos.setXYZ(i, hit[0] + n[0] * lift, hit[1] + n[1] * lift, hit[2] + n[2] * lift);
-  }
-  geo.computeVertexNormals();
-  return geo;
-}
-
-// A grid in the ZY plane at the side of the face, projected along -X (L) or +X (R) onto the head.
-// UV u runs with Z (back -> front). Rays that miss (beyond the front silhouette) are tucked inside the head.
-function sidePatch(sign, cy, segZ = 26, segY = 22, lift = 0.0007) {
-  const { z0, z1, h } = PROFILE_PATCH;
-  const geo = new THREE.PlaneGeometry(z1 - z0, h, segZ, segY);
-  const pos = geo.attributes.position;
-  const miss = new Uint8Array(pos.count);
-  for (let i = 0; i < pos.count; i++) {
-    const z = (z0 + z1) / 2 + pos.getX(i), y = cy + pos.getY(i);
-    const hit = rayHit(sdfHead, [sign * 0.25, y, z], [-sign, 0, 0], 0.5, 0.0015);
-    // miss, or a hit on the nose/far side instead of this side of the face: drop it
-    if (!hit || sign * hit[0] < 0.012) { miss[i] = 1; pos.setXYZ(i, 0, y, 0); continue; }
-    const n = gradient(sdfHead, ...hit);
-    pos.setXYZ(i, hit[0] + n[0] * lift, hit[1] + n[1] * lift, hit[2] + n[2] * lift);
-  }
-  // drop triangles that touch a missed vertex (they would stretch across the head)
-  const idx = geo.index.array, keep = [];
-  for (let t = 0; t < idx.length; t += 3) {
-    if (!miss[idx[t]] && !miss[idx[t + 1]] && !miss[idx[t + 2]]) keep.push(idx[t], idx[t + 1], idx[t + 2]);
-  }
-  geo.setIndex(keep);
-  geo.computeVertexNormals();
-  return geo;
-}
-
-function decalMaterial(tex, order) {
-  const m = new THREE.MeshBasicMaterial({
-    map: tex, transparent: true, depthWrite: false,
-    polygonOffset: true, polygonOffsetFactor: -2 - order, polygonOffsetUnits: -2 - order,
-  });
-  return m;
-}
-
-function decal(name, geo, tex, order) {
-  const m = new THREE.Mesh(geo, decalMaterial(tex, order));
-  m.name = name;
-  m.renderOrder = 10 + order;
-  return m;
-}
-
-// ------------------------------------------------------------------ eyes
-function buildEye(side) {
-  const R = side === 'R';
-  const mirror = !R; // eyes are drawn with the outer corner on the canvas left (= picture-left eye)
-  const x = (R ? -1 : 1) * FACE.eyeX;
-  const y = toLocalY(FACE.eyeY);
-  const g = new THREE.Group();
-  g.name = 'eye' + side;
-  const geo = conformPatch(x, y, EYE_PATCH.w, EYE_PATCH.h, 28, 28, 0.0006);
-
-  const iris = R ? COLORS.eyeGold : COLORS.eyeBrown;
-  if (EYE_MODE === 'shader') {
-    const shared = { uOpen: { value: 1 }, uLook: { value: new THREE.Vector2() } };
-    const opts = { iris, white: COLORS.eyeWhite[0], whiteShade: COLORS.eyeWhite[1], line: COLORS.line, flip: R ? 1 : -1, shared };
-    const ballMesh = new THREE.Mesh(geo, eyeMaterial({ ...opts, layer: 0 }));
-    ballMesh.name = 'eye' + side + 'Ball'; ballMesh.renderOrder = 10;
-    const lidMesh = new THREE.Mesh(geo, eyeMaterial({ ...opts, layer: 1 }));
-    lidMesh.name = 'lid' + side; lidMesh.renderOrder = 11;
-    g.add(ballMesh, lidMesh);
-    g.userData.set = ({ open, gazeX, gazeY } = {}) => {
-      if (open !== undefined) shared.uOpen.value = open;
-      if (gazeX !== undefined) shared.uLook.value.x = gazeX * 0.08;
-      if (gazeY !== undefined) shared.uLook.value.y = gazeY * 0.05;
-    };
-    g.userData.lid = lidMesh;
-    return g;
-  }
-  const ball = makeCanvasTex(1024, 1024);
-  const state = { iris, mirror, gazeX: 0, gazeY: 0, open: 1 };
-  drawEyeBall(ball.ctx, state);
-  const ballMesh = decal('eye' + side + 'Ball', geo, ball.tex, 0);
-
-  const lid = makeCanvasTex(1024, 1024);
-  drawLid(lid.ctx, state);
-  const lidMesh = decal('lid' + side, geo, lid.tex, 1);
-
-  // Profile eye: a separate side-view drawing on a patch projected from the side. Swapped in (anime-style,
-  // no blend) when the camera is more than ~60 deg round to this eye's side; see updateForCamera().
-  const prof = makeCanvasTex(512, 460);
-  drawProfileEye(prof.ctx, state);
-  const profMesh = decal('eye' + side + 'Profile', sidePatch(R ? -1 : 1, y), prof.tex, 1);
-  profMesh.material.side = THREE.DoubleSide;
-  profMesh.visible = false;
-
-  g.add(ballMesh, lidMesh, profMesh);
-  g.userData.front = [ballMesh, lidMesh];
-  g.userData.profile = profMesh;
-  // Phase 2 API
-  g.userData.set = (o = {}) => {
-    Object.assign(state, o);
-    drawEyeBall(ball.ctx, state); ball.tex.needsUpdate = true;
-    drawLid(lid.ctx, state); lid.tex.needsUpdate = true;
-    drawProfileEye(prof.ctx, state); prof.tex.needsUpdate = true;
-  };
-  g.userData.lid = lidMesh;
-  return g;
-}
-
-function buildBrow(side) {
-  const R = side === 'R';
-  const x = (R ? -1 : 1) * (FACE.eyeX + 0.001);
-  const y = toLocalY(FACE.browY) - 0.002;
-  const t = makeCanvasTex(256, 128);
-  const st = { mirror: !R, bend: 0 };
-  drawBrow(t.ctx, st);
-  const geo = conformPatch(x, y, BROW_PATCH.w, BROW_PATCH.h, 20, 10, 0.0008);
-  const m = decal('brow' + side, geo, t.tex, 2);
-  m.userData.set = (o = {}) => { Object.assign(st, o); drawBrow(t.ctx, st); t.tex.needsUpdate = true; };
-  return m;
-}
-
-function buildMouth() {
-  const t = makeCanvasTex(256, 128);
-  const st = { smile: 0.55, open: 0, width: 1 };
-  drawMouth(t.ctx, st);
-  const geo = conformPatch(0.002, toLocalY(FACE.mouthY), MOUTH_PATCH.w, MOUTH_PATCH.h, 20, 10, 0.0007);
-  const m = decal('mouth', geo, t.tex, 0);
-  m.userData.set = (o = {}) => { Object.assign(st, o); drawMouth(t.ctx, st); t.tex.needsUpdate = true; };
-  return m;
-}
-
-function buildNose() {
-  // Front-view nose = one small soft shadow under the tip. It is a flat card just in front of the tip (not a
-  // decal: a decal stretched over the pointed tip smeared). It fades out by ~38 deg of yaw (updateForCamera),
-  // where the nose line ink takes over.
-  const t = makeCanvasTex(128, 160);
-  drawNose(t.ctx);
-  const card = new THREE.Mesh(new THREE.PlaneGeometry(NOSE_PATCH.w, NOSE_PATCH.h), decalMaterial(t.tex, 3));
-  card.material.depthTest = true;
-  // canvas v ~0.49 is the tip: centre the card so that lands on the tip (y -0.0455), just in front of it
-  card.position.set(0, -0.0455 - (0.5 - 0.49) * NOSE_PATCH.h + (0.5 - 0.5) * 0, 0.1135);
-  card.name = 'nose';
-  card.renderOrder = 13;
-  return card;
-}
-
 // ------------------------------------------------------------------ ears
 function buildEar(side) {
   const s = side === 'L' ? 1 : -1;
   const g = new THREE.Group();
   g.name = 'ear' + side;
-  g.position.set(s * 0.074, -0.024, -0.014);
-  g.rotation.set(0, s * 0.55, s * -0.12);
+  g.position.set(s * 0.071, -0.033, -0.014); // ear root; master: ears from eye-centre height down to below the nose
+  // the ear sticks out sideways and a little back, its inner face open to the front (master front view)
+  g.rotation.set(0, s * -0.42, s * -0.08); // Sourabh 2026-11-04: ears stuck out too much (was -0.87)
   const geo = new THREE.SphereGeometry(1, 28, 20);
   const p = geo.attributes.position;
   for (let i = 0; i < p.count; i++) {
@@ -266,7 +112,7 @@ function buildEar(side) {
     const top = y > 0 ? 1 : 0;
     z *= top ? 1.15 : 0.8 + 0.2 * (1 + y); // wider at the top, narrow lobe
     x *= 0.35 + 0.1 * top;
-    p.setXYZ(i, x * 0.022 + 0.008, y * 0.027, z * 0.016);
+    p.setXYZ(i, x * 0.024 + 0.006, y * 0.033, z * 0.025 - 0.023); // root at the group origin, ear extends along -z
   }
   const geom = mergeVertices(geo.deleteAttribute('uv'), 1e-6);
   geom.computeVertexNormals();
@@ -275,12 +121,19 @@ function buildEar(side) {
   if (s < 0) ear.scale.x = -1; // mirror (keeps outline outward because scale flips winding on both)
   g.add(ear);
   // inner ear shadow: small flat shape on the outer face
-  const inner = new THREE.Mesh(new THREE.CircleGeometry(1, 24), flat(COLORS.skin[1]));
-  inner.name = 'ear' + side + 'Inner';
-  inner.scale.set(0.009, 0.017, 1);
-  inner.position.set(s * 0.0165, 0.001, 0.002);
-  inner.rotation.y = s * Math.PI / 2;
-  g.add(inner);
+  // inner ear (master): a C-shaped shadow fold following the rim, open toward the face, plus a small dark bowl
+  const shMat = flat(COLORS.skin[1], { side: THREE.DoubleSide });
+  const fold = new THREE.Mesh(new THREE.RingGeometry(0.62, 1, 32, 1, -1.9, 3.8), shMat);
+  fold.name = 'ear' + side + 'Fold';
+  fold.scale.set(0.0155 * s, 0.025, 1); // circle +x points away from the root on both sides
+  fold.position.set(s * 0.0175, 0.001, -0.025);
+  fold.rotation.y = s * Math.PI / 2;
+  const bowl = new THREE.Mesh(new THREE.CircleGeometry(1, 20), shMat);
+  bowl.name = 'ear' + side + 'Inner';
+  bowl.scale.set(0.006 * s, 0.009, 1);
+  bowl.position.set(s * 0.0178, -0.004, -0.019);
+  bowl.rotation.y = s * Math.PI / 2;
+  g.add(fold, bowl);
   return g;
 }
 
@@ -339,20 +192,13 @@ export function buildHead() {
   // Camera-angle cheats (anime 3D: the drawing changes with the view). Stateless: a pure function of the
   // camera position in head space, so seeking a render stays exact.
   const camLocal = new THREE.Vector3();
-  const sm = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
   function updateForCamera(cam) {
     camLocal.copy(cam.position);
     skull.worldToLocal(camLocal);
     const yaw = THREE.MathUtils.radToDeg(Math.atan2(camLocal.x, camLocal.z)); // +: camera on the character's left (+X)
-    const ay = Math.abs(yaw);
-    noseInk.value = sm(22, 48, ay);               // nose line appears as the head turns
-    nose.material.opacity = 1 - sm(18, 38, ay);   // front nose shadow fades out
-    for (const [eye, sgn] of [[parts.eyeL, 1], [parts.eyeR, -1]]) {
-      if (!eye.userData.profile) continue;
-      const prof = sgn * yaw > 60;
-      eye.userData.profile.visible = prof;
-      for (const m of eye.userData.front) m.visible = !prof;
-    }
+    noseInk.value = updateNoseForCamera(nose, yaw); // nose.js
+    updateEyeForCamera(parts.eyeL, yaw);            // eyes.js
+    updateEyeForCamera(parts.eyeR, yaw);
     head.userData.cameraYaw = yaw;
   }
   head.userData.updateForCamera = updateForCamera;

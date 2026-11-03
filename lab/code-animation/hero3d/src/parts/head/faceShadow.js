@@ -23,7 +23,7 @@ export function makeFaceShadowMap(W = 256, H = 128) {
     const v = 1 - j / (H - 1);
     for (let i = 0; i < W; i++) {
       const u = i / (W - 1);
-      let m = 1 - Math.pow(u, 5.5);
+      let m = 1 - Math.pow(u, 9); // round 3: only a thin band along the far face edge (master)
       // terminator bends toward the far side under the eye (lit cheek triangle), back in at the jaw
       m += 0.05 * Math.exp(-((v - 0.48) ** 2) / 0.02) * (u > 0.5 ? 1 : 0);
       // nose-side shadow: just past the nose on the far side, around nose height

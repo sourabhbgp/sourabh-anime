@@ -96,6 +96,27 @@ phone size. Worth a second pass in Phase 2 if close-ups need resolution independ
 - Debug flag `?noink` hides the skull ink.
 - Not done: yaw-driven jaw/cheek morphs at 3/4 (research 3e). The 3/4 face holds without them.
 
+## Round 3 (match the master) and the split
+- Split (pixel-identical render before/after): features moved out of head.js into head/eyes.js, brows.js,
+  nose.js (incl. the nose SDF term and ink mask), mouth.js (incl. MOUTH_CELLS); shared helpers in head/decal.js;
+  head/face.js deleted. This agent now owns face STRUCTURE only: head.js (assembler, skull, ears, chin shadow,
+  per-camera update), sdf.js, faceShadow.js, expressions.js, decal.js.
+- refAlign.js landmarks corrected to the iris centres read from a gridded zoom: gold (247, 282), brown (386, 282)
+  (0.69 mm per master pixel).
+- Structure matched to the master in the `match` view (row-by-row outline compare, script idea: walk out from
+  the face centre through skin to the first ink pixel, master vs ours resized to 623):
+  - cheeks/jaw: jaw ellipsoid rx 0.071, jawLine top [0.087, -0.066] bottom [0.015, -0.127]. Outline now within
+    about 4 px of the master on every clean row (the master is drawn ~3 px right of the eye midline, so one side
+    reads +4 and the other -4).
+  - chin: flatter and wider (chin ellipsoid rx 0.03).
+  - ears: the master's ears stick out to ~122 mm from the centre (ours were ~98). Ear now roots at the head side
+    and extends outward and back, inner face open to the front (group rotation y = -0.87 * side), 66 mm tall,
+    C-shaped shadow fold plus a small inner bowl.
+  - face shadow map: far-cheek band thinned to the face edge (it crossed the gold eye as a stripe).
+- Before the split I also applied measured feature numbers (eyes 48 x 26 mm opening with 27 mm iris, brows
+  30 mm above the eye centre and longer, mouth 69 mm wide and higher, nose wedge plus nostril tick); those now
+  belong to the feature agents.
+
 ## Weak points
 1. Far-side face shadow strip runs straight up the forehead (hidden by hair now; if the fringe opens it shows).
 2. Happy = half-lowered lids (reads sleepy); a proper anime happy needs a curved closed-eye cell. Angry brows weak.

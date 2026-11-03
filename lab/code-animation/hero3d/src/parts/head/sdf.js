@@ -2,19 +2,21 @@
 // Distances are approximate (good enough for bisection and gradient normals).
 // The mesh is a star-shaped projection of an icosphere onto this field (see head.js), so it stays one
 // clean indexed surface with smooth normals (the ink outline shell does not crack).
+// OWNER: head (face structure) agent. The nose's geometry term lives in nose.js (nose agent).
+import { noseSDF, NOSE_SHAPE } from './nose.js';
 
 const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
-function smin(a, b, k) { const h = clamp(0.5 + 0.5 * (b - a) / k, 0, 1); return b + (a - b) * h - k * h * (1 - h); }
-function smax(a, b, k) { return -smin(-a, -b, k); }
+export function smin(a, b, k) { const h = clamp(0.5 + 0.5 * (b - a) / k, 0, 1); return b + (a - b) * h - k * h * (1 - h); }
+export function smax(a, b, k) { return -smin(-a, -b, k); }
 
-function ellipsoid(x, y, z, cx, cy, cz, rx, ry, rz) {
+export function ellipsoid(x, y, z, cx, cy, cz, rx, ry, rz) {
   const px = x - cx, py = y - cy, pz = z - cz;
   const k0 = Math.hypot(px / rx, py / ry, pz / rz);
   const k1 = Math.hypot(px / (rx * rx), py / (ry * ry), pz / (rz * rz));
   return k1 < 1e-9 ? -Math.min(rx, ry, rz) : (k0 * (k0 - 1)) / k1;
 }
 
-function capsule(x, y, z, ax, ay, az, bx, by, bz, r) {
+export function capsule(x, y, z, ax, ay, az, bx, by, bz, r) {
   const pax = x - ax, pay = y - ay, paz = z - az, bax = bx - ax, bay = by - ay, baz = bz - az;
   const h = clamp((pax * bax + pay * bay + paz * baz) / (bax * bax + bay * bay + baz * baz), 0, 1);
   return Math.hypot(pax - bax * h, pay - bay * h, paz - baz * h) - r;
@@ -26,15 +28,12 @@ export const HEAD_SHAPE = {
   cranium: { c: [0, 0.012, -0.012], r: [0.083, 0.104, 0.112], frontPow: 3.0 },
   // gently curved face plane: big sphere far behind the face
   facePlane: { c: [0, -0.03, -0.27], r: 0.373, k: 0.018 },
-  jaw: { c: [0, -0.068, 0.022], r: [0.062, 0.06, 0.064] },
-  chin: { c: [0, -0.109, 0.05], r: [0.022, 0.019, 0.017] },
+  jaw: { c: [0, -0.068, 0.022], r: [0.071, 0.06, 0.064] }, // round 3: wider cheeks (master overlay)
+  chin: { c: [0, -0.11, 0.05], r: [0.03, 0.018, 0.017] }, // master: flatter, wider chin
   // jaw side line in front view: from below the ear to the chin
-  jawLine: { top: [0.082, -0.052], bottom: [0.019, -0.127], k: 0.016 },
+  jawLine: { top: [0.087, -0.066], bottom: [0.015, -0.127], k: 0.014 }, // round 3: matched to the master jaw
   // jaw underside in side view: from chin rising toward the nape
   under: { chin: [0.06, -0.128], slope: 0.74, k: 0.01 },
-  // anime nose: a thin bridge capsule down to a small pointed tip (reads in profile, tiny from the front)
-  nose: { a: [0, -0.004, 0.0995], b: [0, -0.0445, 0.1115], r: 0.0024, tip: [0, -0.0455, 0.1105], tipR: [0.0028, 0.0028, 0.0034],
-    under: [0, -0.0525, 0.1015], underR: 0.0022, k: 0.0045 },
   // brow ridge: a soft shelf above the eyes so the profile has a step at the brow
   brow: { y: 0.03, h: 0.011, amt: 0.0035, w: 0.06 },
   // back of the jaw (ramus) and skull base: behind z = ramusZ the head only reaches down to floorY(x)
@@ -87,10 +86,7 @@ export function sdfHead(x, y, z) {
   const B = S.brow;
   const front = clamp((z - 0.06) / 0.03, 0, 1);
   d -= B.amt * Math.exp(-(((y - B.y) / B.h) ** 2)) * Math.exp(-((x / B.w) ** 4)) * front;
-  const N = S.nose;
-  let dn = smin(capsule(x, y, z, ...N.a, ...N.b, N.r), ellipsoid(x, y, z, ...N.tip, ...N.tipR), 0.003);
-  dn = smin(dn, capsule(x, y, z, ...N.tip, ...N.under, N.underR), 0.003); // underside back to the lip: pointed profile
-  d = smin(d, dn, N.k);
+  d = smin(d, noseSDF(x, y, z), NOSE_SHAPE.k); // nose term: nose.js (nose agent)
   d = smin(d, capsule(x, y, z, ...S.neck.a, ...S.neck.b, S.neck.r), S.neck.k);
   return d;
 }
