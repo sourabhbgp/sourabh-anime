@@ -51,6 +51,9 @@ export const MOUTH_CELLS = {
   oh: { kind: 'oval', rx: 15, ry: 20, teeth: 0.13, tongue: 1 },                                  // tall oval
   // emotions
   happy: { kind: 'open', w: 36, corner: 6, top: -4, depth: 19, sq: 0.1, teeth: 0.24, tongue: 1, lift: 1 },
+  // the big laugh (Phase 2): clearly bigger than aa and happy; laughMid is the mouth between two ha's
+  laugh: { kind: 'open', w: 50, corner: 7, top: -5, depth: 43, sq: 0.24, teeth: 0.14, tongue: 1, lift: 1 },
+  laughMid: { kind: 'open', w: 46, corner: 7, top: -4.5, depth: 34, sq: 0.2, teeth: 0.17, tongue: 1, lift: 1 },
   relaxed: { kind: 'line', w: 47, master: 0.5, bend: 5, lip: 1, t: 1 },
   sad: { kind: 'line', w: 32, master: 0, bend: -8, lip: 0.5, t: 0.9 },
   angry: { kind: 'line', w: 30, master: 0, bend: -3.5, lip: 0.7, t: 1.45, flat: 1 },

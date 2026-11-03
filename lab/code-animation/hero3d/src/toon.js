@@ -84,7 +84,7 @@ export function toon(pair, { threshold = 0.18, side = THREE.FrontSide, soft, sid
           float front = smoothstep(0.8, 0.97, Vh.z); // 1 near the front view, 0 by 3/4
           gl_FragColor.rgb = min(gl_FragColor.rgb, mix(gl_FragColor.rgb, uMid, s));
           // picture-left temple: the face map leaves a light stripe inside the shadow there. Fill to one soft-edged tone.
-          float temple = uIsFace * front * smoothstep(0.066, 0.074, -hp.x) * smoothstep(-0.03, -0.01, hp.y); // stops above the cheek rows
+          float temple = uIsFace * smoothstep(0.955, 0.99, Vh.z) * smoothstep(0.066, 0.074, -hp.x) * smoothstep(-0.03, -0.01, hp.y); // stops above the cheek rows
           gl_FragColor.rgb = min(gl_FragColor.rgb, mix(gl_FragColor.rgb, uShadow, temple));
           // forehead hair shade (face only): one soft band that runs parallel to the hairline (high in the middle,
           // falling toward the temples). No hard edge: a hard one reads as a second hairline in 3/4.

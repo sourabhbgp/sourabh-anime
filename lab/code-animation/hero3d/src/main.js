@@ -6,6 +6,7 @@ import { buildHead } from './parts/head.js';
 import { buildHair } from './parts/hair.js';
 import { buildBody } from './parts/body.js';
 import { matchFrame } from './refAlign.js';
+import { setupAnim } from './anim/player.js';
 
 const q = new URLSearchParams(location.search);
 const isMatch = q.get('view') === 'match'; // round 3: front ortho view framed exactly like the master image
@@ -56,16 +57,18 @@ const VIEWS = {
   faceq34: { pos: [1.05, 1.58, 1.22], target: [0, 1.54, 0] },
   faceside: { pos: [1.6, 1.56, 0], target: [0, 1.54, 0] },
   bust: { pos: [0, 1.45, 2.0], target: [0, 1.35, 0] },
+  anim: { pos: [0, 1.5, 2.0], target: [0, 1.46, 0] }, // head and shoulders: the Phase 2 test clip (src/anim/)
 };
 const view = VIEWS[q.get('view')] || VIEWS.full;
 if (!isMatch) camera.position.set(...view.pos);
 const controls = new OrbitControls(camera, canvas);
 controls.target.set(...(isMatch ? [camera.position.x, camera.position.y, 0] : view.target));
-if (isMatch) controls.enabled = false;
+const isAnim = q.get('view') === 'anim';
+if (isMatch || isAnim) controls.enabled = false; // the clip's camera never moves
 controls.enableDamping = true;
 // Keep the camera across Vite's auto-reloads (each saved file reloads the page). Per tab, per view; never in snaps.
 const camKey = 'hero3d-cam:' + location.search;
-if (!q.has('snap') && !isMatch) {
+if (!q.has('snap') && !isMatch && !isAnim) {
   try {
     const c = JSON.parse(sessionStorage.getItem(camKey) || 'null');
     if (c) { camera.position.fromArray(c.p); controls.target.fromArray(c.t); }
@@ -110,7 +113,9 @@ if (isMatch) {
 
 const spin = q.get('spin') === '1';
 const clock = new THREE.Clock();
+const anim = isAnim ? setupAnim({ hero, scene, camera, renderer, query: q }) : null;
 function frame() {
+  if (anim) { anim.tick(); requestAnimationFrame(frame); return; }
   const t = clock.getElapsedTime();
   if (spin) hero.rotation.y = t * 0.6;
   controls.update();

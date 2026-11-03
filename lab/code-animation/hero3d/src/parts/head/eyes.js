@@ -144,7 +144,7 @@ export function drawEyeBall(ctx, { iris, mirror = false, gazeX = 0, gazeY = 0, f
 }
 
 /** Lid layer: lash line, lower lid line, crease, and skin that covers the eye as open goes to 0 (blink). */
-export function drawLid(ctx, { iris, mirror = false, open = 1, far = 0, near = 0 }) {
+export function drawLid(ctx, { iris, mirror = false, open = 1, far = 0, near = 0, arc = 0 }) {
   ctx.setTransform(1, 0, 0, 1, 0, 0);
   ctx.clearRect(0, 0, ctx.canvas.width, ctx.canvas.height);
   const k = ctx.canvas.width / S; ctx.setTransform(k, 0, 0, k, 0, 0); // drawn in 512 units at any canvas size
@@ -153,6 +153,21 @@ export function drawLid(ctx, { iris, mirror = false, open = 1, far = 0, near = 0
   applyFar(ctx, far);
   const sh = eyeShape(open);
   const { O, I, up, lo, w, h, P } = sh;
+  if (arc > 0.5) { // big laugh: the eye squeezed shut into an upward happy arc (^ ^). Skin over the opening, one crescent.
+    ctx.fillStyle = SKIN; ctx.strokeStyle = SKIN; ctx.lineWidth = w * 0.06;
+    ctx.shadowColor = SKIN; ctx.shadowBlur = 10;
+    pathEye(ctx, sh); ctx.fill(); ctx.stroke();
+    ctx.shadowBlur = 0;
+    const a = P(-0.62, 0.42), b = P(0.58, 0.46);
+    ctx.fillStyle = INK;
+    ctx.beginPath();
+    ctx.moveTo(...a);
+    ctx.bezierCurveTo(...P(-0.38, -0.78), ...P(0.3, -0.8), ...b);   // top edge of the crescent
+    ctx.bezierCurveTo(...P(0.27, -0.42), ...P(-0.3, -0.4), ...a);   // bottom edge: pointed ends, thick middle
+    ctx.closePath(); ctx.fill();
+    ctx.restore();
+    return;
+  }
   if (open < 0.999) {
     // skin above the moving lid, clipped to the eye opening (a bit enlarged)
     ctx.save();
