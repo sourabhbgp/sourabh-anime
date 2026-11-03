@@ -2,7 +2,7 @@
 // shins, relaxed curled hands, white canvas shoes. Joint hierarchy of Groups, each with its origin at its joint.
 // Hierarchy and notes: notes/body.md.
 import * as THREE from 'three';
-import { inked, flat } from '../toon.js';
+import { inked, flat, toon, outline } from '../toon.js';
 import { ANCHORS as A, COLORS, LINE } from '../spec.js';
 import { loft, smoothLoft, blob, mirrorX, strokeGeo, taperStroke, bumpGeo, softPatch, softMaterial, Curve1D } from './body/geo.js';
 import { buildHandL } from './body/hand.js';
@@ -42,6 +42,38 @@ function level(g) {
   g.quaternion.copy(parentQ.invert());
   g.updateMatrixWorld(true);
 }
+// ---------- skinning: the existing joint Groups are the bones
+const sstep = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
+// Writes skinIndex/skinWeight from fn(x, y, z) -> [[bone, weight], ...] (up to 4; x, y, z in the geometry's own coords).
+function addSkin(geo, fn) {
+  const p = geo.attributes.position, si = new Uint16Array(p.count * 4), sw = new Float32Array(p.count * 4);
+  for (let i = 0; i < p.count; i++) {
+    const w = fn(p.getX(i), p.getY(i), p.getZ(i)).filter((e) => e[1] > 1e-4).sort((a, b) => b[1] - a[1]).slice(0, 4);
+    const sum = w.reduce((a, e) => a + e[1], 0);
+    w.forEach((e, k) => { si[i * 4 + k] = e[0]; sw[i * 4 + k] = e[1] / sum; });
+  }
+  geo.setAttribute('skinIndex', new THREE.Uint16BufferAttribute(si, 4));
+  geo.setAttribute('skinWeight', new THREE.Float32BufferAttribute(sw, 4));
+  return geo;
+}
+function skinnedMesh(name, parent, geo, material, skeleton, root) {
+  const m = new THREE.SkinnedMesh(geo, material);
+  m.name = name;
+  m.frustumCulled = false;
+  parent.add(m);
+  root.updateMatrixWorld(true);
+  m.bind(skeleton, m.matrixWorld);
+  return m;
+}
+// Tee weights, world coords. Bones: 0 pelvis, 1 spine, 2 chest, 3 upperArmL, 4 upperArmR.
+// The drop-shoulder overhang goes with the arm, so the sleeve stays inside it when the arm lifts.
+function teeWeights(x, y) {
+  const arm = sstep(0.15, 0.22, Math.abs(x)) * sstep(1.2, 1.31, y);
+  const chest = sstep(1.08, 1.24, y), pelvis = 1 - sstep(0.9, 1.04, y);
+  const rest = 1 - arm;
+  return [[x > 0 ? 3 : 4, arm], [2, rest * chest], [0, rest * pelvis], [1, rest * (1 - chest - pelvis)]];
+}
+
 function mesh(name, parent, geo, colors, thick = LINE.body) {
   const m = inked(geo, colors, thick);
   m.name = name;
@@ -196,18 +228,6 @@ function teeFolds() {
   T([[-0.13, 0.875], [-0.126, 0.91]], -1, 0.0012);
   T([[0.05, 0.875], [0.052, 0.93]], 1, 0.0013, 0.0075);
   return L;
-}
-
-// Drop-shoulder armhole seam on the sleeve (upper-arm frame): high on the outside, low in the armpit.
-function sleeveSeamGeo() {
-  const pts = [];
-  // Only the outer arc over the shoulder (the armpit half showed through as a stray arc in the side view).
-  for (let i = 0; i <= 30; i++) {
-    const th = -1.45 + (i / 30) * 2.9;
-    const y = -0.085 + 0.05 * Math.cos(th);
-    pts.push([Math.cos(th) * 0.0705, y, Math.sin(th) * 0.068]);
-  }
-  return taperStroke(pts, 0.0013);
 }
 
 const COLLAR_X = 0.003, NECK_LINE_X = 0.004; // the master's band and throat V sit slightly right of centre
@@ -368,16 +388,31 @@ const sleeveGeo = () => smoothLoft([
   { y: -0.206, pole: true },
 ], { seg: 40 });
 
-const cuffGeo = () => {
-  const rib = (th) => 1 + 0.008 * Math.cos(th * 36);
-  return loft([
-    { y: -0.197, rx: 0.065, rz: 0.062, d: rib },
-    { y: -0.209, rx: 0.068, rz: 0.065, d: rib },
-    { y: -0.222, rx: 0.066, rz: 0.063, d: rib },
-    { y: -0.226, rx: 0.056, rz: 0.054 },
-    { y: -0.2, rx: 0.056, rz: 0.054 },
-  ], { seg: 48, closed: true });
-};
+const cuffGeo = () => loft([
+  { y: -0.197, rx: 0.065, rz: 0.062 },
+  { y: -0.209, rx: 0.068, rz: 0.065 },
+  { y: -0.222, rx: 0.066, rz: 0.063 },
+  { y: -0.226, rx: 0.056, rz: 0.054 },
+  { y: -0.2, rx: 0.056, rz: 0.054 },
+], { seg: 64, closed: true });
+
+// Clean ribbing: fine darker lines on the band; the band's edge stays a smooth curve.
+function cuffRibGeo() {
+  const n = 44, half = 0.00045, pos = [], idx = [];
+  const prof = [[-0.1985, 0.0655, 0.0625], [-0.209, 0.0684, 0.0654], [-0.2205, 0.0668, 0.0638]];
+  for (let k = 0; k < n; k++) {
+    const th = (k / n) * Math.PI * 2, c = Math.cos(th), sn = Math.sin(th), base = pos.length / 3;
+    for (const [y, rx, rz] of prof) {
+      const px = rx * c, pz = rz * sn;
+      pos.push(px - sn * half, y, pz + c * half, px + sn * half, y, pz - c * half);
+    }
+    for (let r = 0; r < prof.length - 1; r++) { const a = base + r * 2; idx.push(a, a + 1, a + 2, a + 2, a + 1, a + 3); }
+  }
+  const g = new THREE.BufferGeometry();
+  g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+  g.setIndex(idx);
+  return g;
+}
 
 const forearmGeo = (len) => smoothLoft([
   { y: 0.034, pole: true },
@@ -431,9 +466,8 @@ function buildArmL(chest) {
   const upper = joint('upperArmL', shoulder, A.shoulderL);
   const lenU = aim(upper, A.elbowL);
   mesh('upperArmSkinL', upper, upperArmSkinGeo(lenU), COLORS.skin);
-  mesh('sleeveL', upper, sleeveGeo(), COLORS.tee);
   mesh('cuffL', upper, cuffGeo(), COLORS.teeTrim, LINE.body * 0.8);
-  const seam = new THREE.Mesh(sleeveSeamGeo(), flat(COLORS.tee[1])); seam.name = 'sleeveSeamL'; upper.add(seam);
+  const ribs = new THREE.Mesh(cuffRibGeo(), flat(COLORS.teeTrim[1], { side: THREE.DoubleSide })); ribs.name = 'cuffRibsL'; upper.add(ribs);
 
   const fore = joint('forearmL', upper, A.elbowL);
   const lenF = aim(fore, A.wristL);
@@ -488,11 +522,6 @@ export function buildBody() {
   mesh('shortsSeat', pelvis, local(shortsSeatGeo(), pelvis), COLORS.shorts);
 
   const spine = joint('spine', pelvis, [0, 1.08, -0.01]);
-  const teeWorld = teeGeo();
-  mesh('tee', spine, local(teeWorld.clone(), spine), COLORS.tee, LINE.body * 0.72);
-  const softMat = softMaterial();
-  for (const g of teeSoftFolds(teeWorld)) { const m = new THREE.Mesh(local(g, spine), softMat); m.name = 'teeSoftFold'; spine.add(m); }
-  for (const g of teeFolds()) { const m = new THREE.Mesh(local(g, spine), INK); m.name = 'teeFoldInk'; spine.add(m); }
 
   const chest = joint('chest', spine, [0, 1.25, -0.01]);
   const neck = joint('neck', chest, A.neckBase);
@@ -511,10 +540,52 @@ export function buildBody() {
 
   const armL = buildArmL(chest);
   chest.add(mirrorTree(armL));
+  const upperL = armL.getObjectByName('upperArmL');
+  const upperR = chest.getObjectByName('upperArmR');
+  root.updateMatrixWorld(true);
+
+  // Tee: one skinned mesh on pelvis, spine, chest and both upper arms; its ink and folds share the skeleton.
+  const skel = new THREE.Skeleton([pelvis, spine, chest, upperL, upperR]);
+  const teeWorld = teeGeo();
+  const wOf = (x, y) => teeWeights(x, y);
+  const onSpine = (g) => local(addSkin(g, wOf), spine);
+  const softFolds = teeSoftFolds(teeWorld);
+  const tee = skinnedMesh('tee', spine, onSpine(teeWorld.clone()), toon(COLORS.tee, { threshold: -0.25 }), skel, root);
+  outline(tee, LINE.body * 0.72);
+  const softMat = softMaterial();
+  for (const g of softFolds) skinnedMesh('teeSoftFold', spine, onSpine(g), softMat, skel, root);
+  for (const g of teeFolds()) skinnedMesh('teeFoldInk', spine, onSpine(g), INK, skel, root);
+
+  // Sleeves: the root stays with the chest, the rest goes with the arm; no rigid edge at the shoulder.
+  for (const [upper, tag, geo] of [[upperL, 'L', sleeveGeo()], [upperR, 'R', mirrorX(sleeveGeo())]]) {
+    addSkin(geo, (x, y) => { const a = sstep(0.0, -0.035, y); return [[1, a], [0, 1 - a]]; });
+    const sl = skinnedMesh('sleeve' + tag, upper, geo, toon(COLORS.tee, { threshold: -0.25 }), new THREE.Skeleton([chest, upper]), root);
+    outline(sl, LINE.body * 0.72);
+  }
 
   const legL = buildLegL(pelvis);
   pelvis.add(mirrorTree(legL));
 
   root.updateMatrixWorld(true);
+  applyDebugPose(root);
   return root;
+}
+
+// Debug poses: ?pose=armup | wave | across. Rotations go on the shoulder Groups (identity at rest) and the elbows.
+function applyDebugPose(root) {
+  const pose = typeof location === 'undefined' ? null : new URLSearchParams(location.search).get('pose');
+  if (!pose) return;
+  const E = (x, y, z, o = 'XYZ') => new THREE.Quaternion().setFromEuler(new THREE.Euler(x, y, z, o));
+  const mirror = (q) => new THREE.Quaternion(q.x, -q.y, -q.z, q.w);
+  const set = (side, q, elbow) => {
+    root.getObjectByName('shoulder' + side).quaternion.copy(side === 'L' ? q : mirror(q));
+    const f = root.getObjectByName('forearm' + side);
+    f.quaternion.multiply(E(-elbow, 0, 0));
+  };
+  const up = E(0, 0, 1.42), twist = E(0, Math.PI / 2, 0);
+  if (pose === 'armup') { set('L', up, 0.15); set('R', up, 0.15); }
+  if (pose === 'wave') { set('L', E(0, 0, 1.3).multiply(twist), 1.9); }
+  if (pose === 'across') {
+    set('L', E(0, -0.75, 0).multiply(E(-1.35, 0, 0)).multiply(E(0, -Math.PI / 2, 0)), 1.25);
+  }
 }

@@ -1,5 +1,18 @@
 # State
 
+## 2026-11-04: code-built hero lab PAUSED (branch `lab/code-animation`, worktree ~/Desktop/sourabh-anime-code-anim)
+
+- Hero built in code in Three.js, no ChatGPT frames: `lab/code-animation/hero3d/` (`npm run dev`, port 5181; views match, anim,
+  waist). Plan: `lab/code-animation/PLAN.md`. Research: `docs/research/code-animation-threejs.md`, `open-source-anime-character.md`,
+  `anime-face-solution.md`. Agent notes and judge scores: `hero3d/notes/` (latest face scores `judge-r6.md`).
+- First 13.5 s above-shoulder clip (breathing, blinks, turns, talking, laugh): Sourabh "good, proper posture and movement".
+  Render: `node tools/render.mjs` (shots/anim-twos.mp4, anim-smooth.mp4, local only).
+- Order he set: 1) build to the waist to at least 8 (tee and sleeves must bend, hands agent next, judge baseline not finished);
+  2) test hand movement; 3) face to 9+; 4) hair to at least 8, clean Naruto-like clumps (hair stays at round 3 until then).
+- Open: one strand crosses the gold eye at 3/4; smug half-closed lids on some turn frames; three painted shadows do not follow
+  the light (real cast shadows planned); expressions can be traced from hero images into saved presets.
+- Idea if walking or the tee gets hard: model and rig in Blender by script, render in Three.js. Reels stay on the ChatGPT route.
+
 ## 2026-11-01: 50K milestone session CLOSED (on `main`)
 
 - **50K followers** on Instagram (50,093), about 34 days after the first reel; 32.6M views in the last 30 days.

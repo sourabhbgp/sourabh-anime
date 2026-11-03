@@ -159,6 +159,31 @@ Measured on the master at 0.000691 m/px (eye spacing = 2*FACE.eyeX), then rebuil
   and just right of the collar (`rightLift`, one side only: the master is not symmetric).
 - Shots: `shots/body6-match.png`, `body6-match_ref_0.5.png`, `body6-bust.png`, `body6-q34.png`, `body6-side.png`.
 
+## Waist step (paused 2026-11-04, resume here)
+Done:
+- Tee, sleeves and tee fold strokes are real `SkinnedMesh`es; the existing Groups are the bones. Tee skeleton:
+  pelvis, spine, chest, upperArmL, upperArmR (`teeWeights`); sleeve skeleton: chest, upperArm (almost rigid).
+  The drop-shoulder overhang (|x| over 0.15, y over 1.2) follows the arm fully. The tee now lives on spine but
+  follows chest too.
+- toon.js: `outline()` builds a skinned shell (bind the mesh first, then call outline); `outlineVertexOffset`
+  reads the skinned normal under USE_SKINNING.
+- Debug poses in body.js (`applyDebugPose`): `?pose=armup`, `wave`, `across`. They rotate the shoulder Groups and elbows.
+- Dark streak gone (tee and sleeve cel threshold -0.25). Cuffs: smooth edge, fine rib lines (`cuffRibGeo`).
+  Sleeve seam removed (its ends poked out of the wider shoulder).
+Checked: front waist view, armup (bust, front, q34, back), wave (front), across (q34, front). One anim frame
+rendered with `FRAMES=72 node tools/render.mjs smooth`, no errors. `snap.mjs anim` timed out (the clip view is
+checked with render.mjs, not snap).
+Still breaks:
+- armup: a small step on top of the raised shoulder where the tee overhang meets the sleeve.
+- Back view: the cel shadow on the tee back has a wavy edge, seen in `waistback&pose=armup`.
+- Neck groups were not changed, but the rig note in src/anim/rig.js still says the tee is rigid.
+Next:
+1. Snap the full set with SNAP_PREFIX=body7-: waist, waistq34, waistside, waistback and the three poses (only
+   waist is done on the final code; the q34 and back pose shots are in body7t-).
+2. Read notes/judge-w0.md when it lands (not there yet) and fix anything below 8 in the body parts. hand.js belongs
+   to another agent.
+3. Check the neck and collar match numbers are unchanged (r6 scan), since the cel threshold moved on the tee.
+
 ## Reused open code and research (Sourabh asked for open building blocks first)
 - REUSED: scottstts/Threejs-Awesome-Graphics-Agent-Skills, MIT (c) 2026 Scott Sun,
   https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills

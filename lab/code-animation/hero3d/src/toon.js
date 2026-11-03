@@ -138,7 +138,15 @@ float inkScale(vec3 objPos, vec3 objNormal) {
   return dist * (1.0 - uInkLight * lit) * (1.0 + uInkUnder * under);
 }`;
 /** Vertex GLSL: offset expression; use as  transformed += outlineOffset(thicknessExpr);  after #include <begin_vertex>. */
-export const outlineVertexOffset = (thick) => `transformed += normalize(normal) * (${thick}) * inkScale(position, normal);`;
+// The shell is pushed out in bind space, so skinning carries the offset with the bone. The ink weight (light, underside)
+// reads the skinned normal when there is one (objectNormal exists before begin_vertex under USE_SKINNING).
+export const outlineVertexOffset = (thick) => `
+#ifdef USE_SKINNING
+transformed += normalize(normal) * (${thick}) * inkScale(position, objectNormal);
+#else
+transformed += normalize(normal) * (${thick}) * inkScale(position, normal);
+#endif
+`;
 
 const outlineMats = new Map();
 function outlineMat(thickness, color) {
@@ -150,7 +158,7 @@ function outlineMat(thickness, color) {
     sh.uniforms.uThick = { value: thickness };
     sh.vertexShader = sh.vertexShader
       .replace('#include <common>', '#include <common>\nuniform float uThick;' + outlineVertexCommon)
-      .replace('#include <begin_vertex>', '#include <begin_vertex>\n' + outlineVertexOffset('uThick') + ' // phase 2 (skinning): switch to skinned normal');
+      .replace('#include <begin_vertex>', '#include <begin_vertex>\n' + outlineVertexOffset('uThick'));
   };
   m.customProgramCacheKey = () => 'outline4';
   outlineMats.set(key, m);
@@ -162,7 +170,10 @@ function outlineMat(thickness, color) {
  *  opts.color: ink colour; default COLORS.lineSkinOuter on skin toon materials, else COLORS.line. */
 export function outline(mesh, thickness = LINE.body, { color } = {}) {
   const c = color ?? (mesh.material?.userData?.isSkin ? COLORS.lineSkinOuter : COLORS.line);
-  const shell = new THREE.Mesh(mesh.geometry, outlineMat(thickness, new THREE.Color(c).getHex()));
+  const mat = outlineMat(thickness, new THREE.Color(c).getHex());
+  // Skinned meshes: bind the mesh first, then call outline(); the shell shares its skeleton.
+  const shell = mesh.isSkinnedMesh ? new THREE.SkinnedMesh(mesh.geometry, mat) : new THREE.Mesh(mesh.geometry, mat);
+  if (mesh.isSkinnedMesh) { shell.bind(mesh.skeleton, mesh.bindMatrix); shell.frustumCulled = false; }
   shell.name = (mesh.name || 'mesh') + ':outline';
   shell.renderOrder = mesh.renderOrder - 1;
   mesh.add(shell);
