@@ -104,3 +104,30 @@ Shots: `shots/line6-*.png` (match, face, faceq34, faceside).
 - Picture-left temple: the light stripe came from the face map. Filled to one tone from toon.js.
 - Faint nose-bridge line in the side view is NOT from outline(): it disappears with `?noink`, so it is head.js
   `variableOutline` (the shell surfacing around the aNose region).
+
+# Round 7 (judge r6; Sourabh: shadow should follow the light, stop chasing shadow area)
+
+Shots: `shots/line7-match.png`, `shots/line7-faceq34.png`.
+
+- Outer cheek shade deleted, both the narrow and the wide band (the master has none at those rows).
+- Chest shadow shrunk: in the front view the right arm of the neck V now slopes gently to a flat floor above y 985.
+  Luminance at row 985, x 550 to 660: ours 167, master 162 to 169. The vertical edge at x 590 is gone.
+- Temple fill cut back so it stops above the cheek rows (fades out between about y 497 and y 547).
+- The picture-left cheek still has a dark band up to about 10 px in from the outline at rows 580 to 700 (luminance
+  about 109 at 6 px in, 167 at 11 px; master 165 to 171). It is flat skin shadow tone and no toon.js shade covers those
+  rows now, so it should be the cel or face-map shading, which follows the light. Not confirmed by switching it off.
+
+## Which shades are painted and which follow the light (for Phase 2)
+
+Painted, fixed to the head or neck, do NOT follow the light. Replace with real cast shadows:
+1. Forehead hair band (toon.js `hs`, `hairline`): stand-in for the hair's shadow. Also tied to the current fringe shape.
+2. Neck V (toon.js `ns`, `nb`, `neckAt`): stand-in for the head's shadow on the neck. Its front-view arm is also gated
+   by camera (`front`), so it changes during an orbit.
+3. Temple fill (toon.js `temple`): covers a light stripe from the face map, gated by camera (`front`). Assumes the key
+   light comes from picture right. Drop it once the face map no longer leaves the stripe.
+
+Follow the light (keep): cel edge in toon.js (`k`), face map in faceShadow.js, side shade in toon.js (`s`, gated by
+`away`).
+
+Plan: directional light with `renderer.shadowMap`, `castShadow` on hair and head, `receiveShadow` on skull and neck, the
+shadow sample multiplied into `k` in toon.js, then delete items 1 to 3.

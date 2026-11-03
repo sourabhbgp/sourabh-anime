@@ -12,7 +12,7 @@ import * as THREE from 'three';
 import { mergeVertices } from 'three/addons/utils/BufferGeometryUtils.js';
 import { inked, toon, flat, outline, outlineUniforms, outlineVertexCommon } from '../toon.js';
 import { ANCHORS, COLORS, FACE, LINE } from '../spec.js';
-import { sdfHead, sdfFace, gradient, rayHit, projectOutermost, HEAD_SHAPE } from './head/sdf.js';
+import { sdfHead, sdfFace, gradient, rayHit, projectOutermost, HEAD_SHAPE, jawFloorY } from './head/sdf.js';
 import { buildEye, updateEyeForCamera } from './head/eyes.js';
 import { buildBrow } from './head/brows.js';
 import { buildMouth } from './head/mouth.js';
@@ -31,7 +31,7 @@ function buildSkullGeometry() {
   const geo = mergeVertices(ico, 1e-6);
   const pos = geo.attributes.position;
   const nrm = new Float32Array(pos.count * 3), inkN = new Float32Array(pos.count * 3);
-  const lineW = new Float32Array(pos.count), noseM = new Float32Array(pos.count), ramusM = new Float32Array(pos.count);
+  const lineW = new Float32Array(pos.count), noseM = new Float32Array(pos.count), ramusM = new Float32Array(pos.count), noseRidge = new Float32Array(pos.count);
   const faceUV = new Float32Array(pos.count * 2), faceMask = new Float32Array(pos.count);
   const c0 = [0, -0.025, -0.005];
   const proxyC = [0, -0.01, -0.09];
@@ -55,24 +55,25 @@ function buildSkullGeometry() {
     // round 4: on the face side of the jaw (above the jaw floor) the normal never tilts far down, so the jaw
     // reads lit right to the outline; the only shadow under the jaw is the cast V on the neck (master).
     {
-      const U0 = HEAD_SHAPE.under;
-      const above = p[1] - (U0.chin[1] + (U0.chin[0] - p[2]) * U0.slope); // >0 above the jaw floor line
-      const lw = s(-0.004, 0.001, above) * s(-0.04, -0.07, p[1]) * s(-0.2, 0.1, n[2]);
+      // round 7: includes the jaw floor (now tilted, so the side view sees it): one boundary, the ink line itself
+      const lw = s(-0.04, -0.07, p[1]) * s(-0.012, 0.008, p[2]);
       if (lw > 0) { ny = ny + (Math.max(ny, -0.15) - ny) * lw; nz = nz + (Math.max(nz, 0.45) - nz) * lw; }
     }
     // Ink: full everywhere; the nose region (aNose) is inked only as the camera turns to the side (uNoseInk),
     // so the front view has a clean nose and the profile/3-4 view gets the anime nose line.
     lineW[i] = 1;
     noseM[i] = noseInkMask(p); // nose region: nose.js
-    // round 4b: the ear covers the head side here; its ink drew a second line between cheek and ear
-    lineW[i] *= 1 - s(0.062, 0.07, Math.abs(p[0])) * s(0.012, 0.0, Math.abs(p[1] + 0.033) - 0.03) * s(0.035, 0.015, Math.abs(p[2] + 0.004));
+    // the ear covers the head side here: its ink fades as the camera turns (with aRamus); from the front this is
+    // the cheek outline next to the ear and stays solid
+    const earM = s(0.062, 0.07, Math.abs(p[0])) * s(0.012, 0.0, Math.abs(p[1] + 0.033) - 0.03) * s(0.035, 0.015, Math.abs(p[2] + 0.004));
+    // nose ink only on the ridge (its silhouette); elsewhere it drew a faint line along the bridge in profile
+    noseRidge[i] = 1 - s(0.002, 0.0045, Math.abs(p[0]));
     // Face-map region (planar front projection) and its mask: front of the face, above the jaw floor.
     faceUV[i * 2] = 0.5 + p[0] / 0.16; faceUV[i * 2 + 1] = (p[1] + 0.13) / 0.21;
     faceMask[i] = s(0.2, 0.45, n[2]) * s(-0.122, -0.105, p[1]) * s(0.09, 0.06, p[1]);
     // Upper-neck stub below the jaw floor: in the head's shadow (normal turned down), no ink of its own
     // (the body's neck carries the silhouette line).
-    const U = HEAD_SHAPE.under;
-    const below = (U.chin[1] + (U.chin[0] - p[2]) * U.slope) - p[1]; // >0 below the jaw floor line
+    const below = jawFloorY(p[0], p[2]) - p[1]; // >0 below the jaw floor
     const nk = s(0.0, 0.006, below) * s(-0.6, -0.3, -Math.abs(n[1]));
     if (nk > 0) {
       nx *= 1 - nk; nz *= 1 - nk; ny = ny * (1 - nk) - nk;
@@ -84,7 +85,7 @@ function buildSkullGeometry() {
     if (rm > 0) {
       nx += (Math.sign(p[0]) - nx) * rm; ny += (0 - ny) * rm; nz += (0.3 - nz) * rm;
     }
-    ramusM[i] = rm; // its ink fades only as the camera turns (here it is the cheek silhouette in the front view)
+    ramusM[i] = Math.max(rm, earM); // its ink fades only as the camera turns (here it is the cheek silhouette in the front view)
     const l = Math.hypot(nx, ny, nz);
     nrm[i * 3] = nx / l; nrm[i * 3 + 1] = ny / l; nrm[i * 3 + 2] = nz / l;
   }
@@ -93,6 +94,7 @@ function buildSkullGeometry() {
   geo.setAttribute('aInkN', new THREE.BufferAttribute(inkN, 3));
   geo.setAttribute('aNose', new THREE.BufferAttribute(noseM, 1));
   geo.setAttribute('aRamus', new THREE.BufferAttribute(ramusM, 1));
+  geo.setAttribute('aNoseRidge', new THREE.BufferAttribute(noseRidge, 1));
   geo.setAttribute('aFaceUV', new THREE.BufferAttribute(faceUV, 2));
   geo.setAttribute('aFaceMask', new THREE.BufferAttribute(faceMask, 1));
   geo.computeBoundingSphere();
@@ -111,8 +113,8 @@ function variableOutline(geo, thickness) {
     sh.uniforms.uNoseInk = noseInk;
     sh.uniforms.uRamusFade = ramusFade;
     sh.vertexShader = sh.vertexShader
-      .replace('#include <common>', '#include <common>\nuniform float uThick; uniform float uNoseInk; uniform float uRamusFade;\nattribute float aLine; attribute float aNose; attribute float aRamus; attribute vec3 aInkN;' + outlineVertexCommon)
-      .replace('#include <begin_vertex>', '#include <begin_vertex>\nfloat wv = aLine * (1.0 - aNose * (1.0 - 0.55 * uNoseInk)) * (1.0 - aRamus * uRamusFade);\n// where the ink is off, sink the shell inside the head (a zero-width shell z-fights in creases)\ntransformed += normalize(aInkN) * (uThick * wv * inkScale(position, aInkN) - 0.002 * (1.0 - wv));');
+      .replace('#include <common>', '#include <common>\nuniform float uThick; uniform float uNoseInk; uniform float uRamusFade;\nattribute float aLine; attribute float aNose; attribute float aRamus; attribute float aNoseRidge; attribute vec3 aInkN;' + outlineVertexCommon)
+      .replace('#include <begin_vertex>', '#include <begin_vertex>\nfloat wv = aLine * (1.0 - aNose * (1.0 - 0.55 * uNoseInk * aNoseRidge)) * (1.0 - aRamus * uRamusFade);\n// where the ink is off, sink the shell inside the head (a zero-width shell z-fights in creases)\ntransformed += normalize(aInkN) * (uThick * wv * inkScale(position, aInkN) - 0.002 * (1.0 - wv));');
   };
   m.customProgramCacheKey = () => 'headOutlineVar' + thickness;
   const shell = new THREE.Mesh(geo, m);

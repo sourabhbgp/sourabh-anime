@@ -39,7 +39,9 @@ export const HEAD_SHAPE = {
   jawLine: { top: [0.083, -0.068], bottom: [0.0008, -0.1335], topR: [0.0863, -0.0675], bottomR: [0.0072, -0.1335],
     flatY: -0.13, k: 0.005, kCheek: 0.026 },
   // jaw underside in side view: from chin rising toward the nape
-  under: { chin: [0.072, -0.1345], slope: 0.5, k: 0.005 }, // round 6: flatter, so the jaw runs into the chin (no tab)
+  // round 6: flatter, so the jaw runs into the chin (no tab). round 7: `roof` lifts the floor toward the sides: the
+  // jaw edge must stay in FRONT of the body's neck or the neck hides the jaw ink in the front view.
+  under: { chin: [0.072, -0.1345], slope: 0.5, k: 0.005, roof: 0.42, roofX: 0.008 },
   // round 6: lip and chin rhythm in the profile (height y, half-width, metres pushed out), tuned so the dent under the lip is only about 1 mm
   profile: [[-0.066, 0.007, 0.0016], [-0.084, 0.006, 0.0014], [-0.1, 0.008, 0.0024], [-0.116, 0.009, 0.0004]],
   // brow ridge: a soft shelf above the eyes so the profile has a step at the brow
@@ -84,14 +86,21 @@ export function sdfFace(x, y, z) {
   // jaw underside (side view line chin -> nape)
   const { chin, slope } = S.under; // line: y = chin.y + (chin.z - z) * slope
   let uz = -slope, uy = -1; const ul = Math.hypot(uz, uy); uz /= ul; uy /= ul;
-  const du = (z - chin[0]) * uz + (y - chin[1]) * uy;
+  const du = (z - chin[0]) * uz + (y - chin[1] - S.under.roof * Math.max(0, Math.abs(x) - S.under.roofX)) * uy;
   const R = S.ramus;
   const ax = Math.abs(x), tt = clamp((ax - 0.032) / 0.024, 0, 1), sm = tt * tt * (3 - 2 * tt);
-  const floorY = R.floorMid + (R.floorSide - R.floorMid) * sm;
+  const tb = clamp((-0.03 - z) / 0.03, 0, 1);
+  const floorY = R.floorMid + (R.floorSide - R.floorMid) * sm + 0.05 * sm * tb * tb * (3 - 2 * tb); // rises behind the ear
   // two separate cuts: the jaw floor stays crisp (chin point), the ramus corner under the ear is rounded
   d = smax(d, du, S.under.k);
   d = smax(d, Math.min(R.z - z, floorY - y), R.k);
   return d;
+}
+
+/** Height of the jaw floor at (x, z), head-local: below it the head is cut away. */
+export function jawFloorY(x, z) {
+  const U = HEAD_SHAPE.under;
+  return U.chin[1] + (U.chin[0] - z) * U.slope + U.roof * Math.max(0, Math.abs(x) - U.roofX);
 }
 
 export function sdfHead(x, y, z) {

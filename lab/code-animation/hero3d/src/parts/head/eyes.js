@@ -34,7 +34,7 @@ function eyeShape(open = 1) {
   const P = (x, y) => [cx + x * w, cy + y * h];
   const O = P(-0.5, 0.1); // outer corner
   const I = P(0.46, 0.2); // inner corner
-  const up = [P(-0.45, -0.63), P(0.4, -0.62)]; // flat top at about -0.44 h
+  const up = [P(-0.66, -0.6), P(0.4, -0.62)]; // blunt outer end of the white, tucked under the band // flat top at about -0.44 h
   const lo = [P(0.3, 0.6), P(-0.33, 0.6)]; // flat bottom at about +0.49 h (I -> O)
   const closedUp = [P(-0.32, 0.62), P(0.3, 0.63)]; // where the upper lid goes when closed (just above the lower lid)
   const u = up.map((p, i) => [lerp(closedUp[i][0], p[0], open), lerp(closedUp[i][1], p[1], open)]);
@@ -195,33 +195,33 @@ export function drawLid(ctx, { iris, mirror = false, open = 1, far = 0, near = 0
     return (t > 0.8 ? lerp(inner, 0.045, (t - 0.8) / 0.2) : body) * h * (0.6 + 0.4 * open);
   };
   const off = (t) => { const p = at(t), d = tan(t), k = thick(t); return [p[0] + d[1] * k, p[1] - d[0] * k]; };
-  // wing tip, sharp, up and out; folds in as the eye closes (no sliver), and shortens on the near eye in 3/4, where
-  // the patch stretches round the temple
-  const F = [O[0] - w * (0.16 * Math.min(1, open * 1.6) - 0.1 * near), O[1] - h * 0.37 * open];
-  const B = at(0.2); // where the wing leaves the lid
+  // wing (round 7, column-scanned against the master): the band keeps its thickness to the end of the white, then the
+  // corner wedge hangs down beside the white: F = sharp tip up and out, A = wedge bottom, then O. Everything folds onto
+  // the corner as the eye closes, and the wing is shorter on the near eye in 3/4, where the patch stretches.
+  const fold = Math.min(1, open * 1.6);
+  const F = [O[0] - w * (0.14 * fold - 0.03 * near), O[1] - h * 0.37 * open];
+  const A = [lerp(O[0], P(-0.55, -0.06)[0], fold), lerp(O[1], P(-0.55, -0.06)[1], open)];
   ctx.fillStyle = INK;
   ctx.beginPath();
   ctx.moveTo(...F);
-  ctx.lineTo(...B);
-  for (let t = 0.24; t <= 1.0001; t += 0.04) { const p = at(t); ctx.lineTo(p[0], p[1] + h * 0.045 * (1 - t * 0.6)); } // under-edge, overlaps the iris top
-  for (let t = 1; t >= 0.34; t -= 0.04) ctx.lineTo(...off(t));
-  ctx.quadraticCurveTo(lerp(P(-0.46, -0.44)[0], B[0], 1 - open), lerp(P(-0.46, -0.44)[1], B[1], 1 - open), ...F);
+  ctx.lineTo(...A);
+  ctx.lineTo(...O);
+  for (let t = 0.04; t <= 1.0001; t += 0.04) { // under-edge on the lid; overlaps the iris top, not the outer white
+    const p = at(t); ctx.lineTo(p[0], p[1] + h * 0.045 * (1 - t * 0.6) * smooth(0.12, 0.3, t));
+  }
+  for (let t = 1; t >= 0.3; t -= 0.04) ctx.lineTo(...off(t));
+  ctx.quadraticCurveTo(lerp(P(-0.5, -0.47)[0], O[0], 1 - open), lerp(P(-0.5, -0.47)[1], O[1], 1 - open), ...F);
   ctx.closePath();
   ctx.fill();
-  // thin ink line from the wing down the outer side of the white to the corner
-  ctx.strokeStyle = INK; ctx.lineWidth = h * 0.045; ctx.lineCap = 'round';
-  ctx.beginPath(); ctx.moveTo(...O);
-  for (let t = 0.04; t <= 0.2001; t += 0.04) ctx.lineTo(...at(t));
-  ctx.stroke();
-  // inner end: short barbs swept along the lid toward the inner corner, close to the line, uneven (master, both eyes)
+  // inner end: two clean swept strokes leaving the band and running along the lid toward the inner corner (master)
   if (open > 0.5) {
-    for (const [tt, half, len, lift] of [[0.66, 0.05, 0.085, 0.035], [0.77, 0.035, 0.045, 0.03], [0.86, 0.04, 0.07, 0.04]]) {
-      const m = off(tt), d = tan(tt), a0 = off(tt - half), a1 = off(tt + half);
-      const tip = [m[0] + d[0] * len * w + d[1] * lift * h, m[1] + d[1] * len * w - d[0] * lift * h];
+    const nrm = (t, k) => { const q = off(t), d = tan(t); return [q[0] + d[1] * k * h, q[1] - d[0] * k * h]; };
+    for (const [t0, t1, tip, lift] of [[0.6, 0.72, 0.9, 0.075], [0.72, 0.82, 1.0, 0.09]]) {
+      const mid = (t0 + tip) / 2, e = nrm(tip, lift);
       ctx.beginPath();
-      ctx.moveTo(a0[0] - d[1] * h * 0.03, a0[1] + d[0] * h * 0.03); // base sunk into the band
-      ctx.quadraticCurveTo(m[0] + d[1] * lift * h * 0.7, m[1] - d[0] * lift * h * 0.7, ...tip);
-      ctx.quadraticCurveTo(tip[0] - d[0] * w * 0.02, tip[1] - d[1] * w * 0.02 + h * 0.03, a1[0] - d[1] * h * 0.03, a1[1] + d[0] * h * 0.03);
+      ctx.moveTo(...nrm(t0, -0.04));
+      ctx.quadraticCurveTo(...nrm(mid, lift * 1.15), ...e);
+      ctx.quadraticCurveTo(...nrm((t1 + tip) / 2, lift * 0.35), ...nrm(t1, -0.04));
       ctx.closePath(); ctx.fill();
     }
   }

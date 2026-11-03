@@ -2,7 +2,7 @@
 // Built on MeshToonMaterial so skinning and morph targets keep working in later phases.
 // Round 4 (line art + skin agent): per-material ink colour, ink width that stays steady on screen across shots,
 // width variation (thinner toward the light, heavier on undersides), skin gets a slightly soft cel edge, one soft
-// (round 5: forehead shade is a soft band along the hairline, plus outer-cheek shade and the head's shadow on the neck)
+// (round 5: forehead shade is a soft band along the hairline, plus the head's shadow on the neck; painted, see notes/lineart.md)
 // side shade toward the silhouette and a hair shade on the forehead. Old calls (toon(pair), outline(mesh, t),
 // inked(geo, pair, t, opts)) keep working unchanged.
 import * as THREE from 'three';
@@ -76,24 +76,15 @@ export function toon(pair, { threshold = 0.18, side = THREE.FrontSide, soft, sid
           vec3 Nv = normalize(normal), Vv = normalize(vViewPosition);
           float ndl2 = dot(Nv, normalize(uLightDirView));
           vec3 hp = vHeadPos;
-          vec3 Nh = normalize(mat3(uHeadInv) * (vec4(Nv, 0.0) * viewMatrix).xyz); // normal in head space
           float fres = 1.0 - clamp(dot(Nv, Vv), 0.0, 1.0);
           // one soft side shade (limbs, neck): toward the silhouette, only on the side away from the key light
           float away = smoothstep(0.62, 0.05, ndl2);
           float s = uSide * smoothstep(0.45, 0.95, fres) * away;
-          // outer cheeks and temples (face only, both sides, master: about 1 cm wide): needs the surface to point
-          // sideways in HEAD space and to be near the silhouette, so the side view's profile and cheek stay clean.
-          // Fades out on the lower jaw (the master has no shade on the face side of the jaw).
-          float cheek = uIsFace * uSide * smoothstep(0.45, 0.85, fres) * smoothstep(0.3, 0.75, abs(Nh.x)) * smoothstep(-0.085, -0.045, hp.y);
-          // front view only: the wider band the master has (about 25 px). Off in side and 3/4, where it left a smudge.
           vec3 Vh = normalize(mat3(uHeadInv) * (vec4(Vv, 0.0) * viewMatrix).xyz); // to-camera direction in head space
           float front = smoothstep(0.8, 0.97, Vh.z); // 1 near the front view, 0 by 3/4
-          float cheekY = smoothstep(-0.085, -0.045, hp.y);
-          float cheekW = uIsFace * uSide * front * smoothstep(0.2, 0.62, fres) * smoothstep(0.25, 0.7, abs(Nh.x)) * cheekY;
-          s = max(s, max(cheek, 0.8 * cheekW));
           gl_FragColor.rgb = min(gl_FragColor.rgb, mix(gl_FragColor.rgb, uMid, s));
           // picture-left temple: the face map leaves a light stripe inside the shadow there. Fill to one soft-edged tone.
-          float temple = uIsFace * front * smoothstep(0.066, 0.074, -hp.x) * smoothstep(-0.075, -0.04, hp.y);
+          float temple = uIsFace * front * smoothstep(0.066, 0.074, -hp.x) * smoothstep(-0.03, -0.01, hp.y); // stops above the cheek rows
           gl_FragColor.rgb = min(gl_FragColor.rgb, mix(gl_FragColor.rgb, uShadow, temple));
           // forehead hair shade (face only): one soft band that runs parallel to the hairline (high in the middle,
           // falling toward the temples). No hard edge: a hard one reads as a second hairline in 3/4.
@@ -103,10 +94,11 @@ export function toon(pair, { threshold = 0.18, side = THREE.FrontSide, soft, sid
           // shadow the head casts on the neck (neck only): a wide V under the jaw, covering the upper neck, soft
           // lower edge, fading lighter downward. Master: apex about 4 cm under the chin, rising to the neck sides.
           // V measured on the master: apex 8 mm right of centre. Left arm rises to the neck edge; in the front view
-          // the right arm drops to the collar instead (master); 3/4 and side keep the plain V.
+          // the right arm runs gently down to a flat floor above the chest (lit strip between the neck lines, no vertical edge);
+          // 3/4 and side keep the plain V.
           float ax = hp.x - 0.008;
           float nb = -0.171 + 1.02 * abs(ax);
-          if (ax > 0.0) nb = mix(nb, -0.171 - 4.0 * ax, front * smoothstep(0.0, 0.03, hp.z));
+          if (ax > 0.0) nb = mix(nb, max(-0.1945, -0.171 - 0.8 * ax), front * smoothstep(0.0, 0.03, hp.z));
           vec4 nk = neckAt(hp.y); // halfW, halfD, centre x, centre z
           float q = length(vec2((hp.x - nk.z) / nk.x, (hp.z - nk.w) / nk.y));
           float neckR = 1.0 - smoothstep(1.05, 1.3, q);

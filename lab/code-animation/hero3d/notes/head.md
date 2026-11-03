@@ -156,6 +156,13 @@ phone size. Worth a second pass in Phase 2 if close-ups need resolution independ
 - Ears are layers on one plate: base, soft bowl (front), comma (3/4, side), lines. Bowl and comma crossfade from 14 to
   38 deg of yaw.
 
+## Round 7 (last before animation)
+- The jaw ink vanished because the jaw edge sat BEHIND the widened body neck, which hid the ink shell. `under.roof`
+  lifts the jaw floor toward the sides so the edge stays in front of the neck. If the neck widens or moves forward
+  again, or the floor is flattened, re-run a jaw ink scan: the line can vanish the same way.
+- Also done: the floor is lit to the ink line, skull base rises behind the ear, cheek ink next to the ear is solid from
+  the front and fades as the camera turns, nose ink only on the ridge, darker crisp fold in the ear bowl.
+
 ## Weak points
 1. Far-side face shadow strip runs straight up the forehead (hidden by hair now; if the fringe opens it shows).
 2. Happy = half-lowered lids (reads sleepy); a proper anime happy needs a curved closed-eye cell. Angry brows weak.

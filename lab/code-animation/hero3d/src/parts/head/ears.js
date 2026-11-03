@@ -62,6 +62,16 @@ function drawEarBowl(ctx) {
   ctx.bezierCurveTo(...P(0.8, 0.56), ...P(0.6, 0.76), ...P(0.36, 0.8));
   ctx.bezierCurveTo(...P(0.2, 0.82), ...P(0.05, 0.76), ...P(-0.05, 0.7));
   ctx.closePath(); ctx.fill();
+  ctx.filter = 'none';
+  // crisp darker fold inside the bowl, with a clear edge (master)
+  ctx.fillStyle = hex(0x6b3a22);
+  ctx.beginPath();
+  ctx.moveTo(...P(0.02, 0.4));
+  ctx.bezierCurveTo(...P(0.2, 0.3), ...P(0.46, 0.38), ...P(0.46, 0.52));
+  ctx.bezierCurveTo(...P(0.46, 0.64), ...P(0.26, 0.7), ...P(0.02, 0.66));
+  ctx.bezierCurveTo(...P(0.16, 0.6), ...P(0.26, 0.56), ...P(0.24, 0.5));
+  ctx.bezierCurveTo(...P(0.22, 0.45), ...P(0.12, 0.42), ...P(0.02, 0.4));
+  ctx.closePath(); ctx.fill();
   ctx.restore();
 }
 
