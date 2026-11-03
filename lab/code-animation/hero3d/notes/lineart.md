@@ -1,0 +1,69 @@
+# Line art and skin (round 4)
+
+Owner: line art + skin agent. Files: `src/toon.js`, `COLORS` and `LINE` blocks of `src/spec.js`.
+Shots: `shots/line4before-*.png` (before) and `shots/line4-*.png` (after): match, match_ref_0.5, face, faceq34,
+faceside, q34, front.
+
+## What changed
+
+### Colours (spec.js COLORS), sampled from the master with PIL
+- `skin` [0xdb9868, 0x9e5d39] (was [0xd69467, 0xa96540]). Master lit skin #db9868; master shade #a05f3b (neck)
+  to #8f5635 (deepest face shade). The lit tone barely moved: the "orange-peach" read came mostly from the flat
+  shading and heavy black lines, not the hue.
+- new `skinMid` 0xc98657: soft side shade (master cheek sides #cb885b).
+- new `skinHairShade` 0xa0603b: hair shade on the forehead.
+- new `lineSkinOuter` 0x2c160c: ink on skin silhouettes (very dark warm brown; master jaw line #190f0a).
+- new `lineSkin` 0x6a3921: interior skin lines, neck, collarbones, ear folds (master #6a3921).
+- `line` unchanged (0x1a1210, already equals the master's jaw ink). Hair, clothes and eyes stay on it.
+
+### Ink (toon.js outline / inked, spec.js LINE)
+- `LINE` cut to about 60%: body 0.0028, head 0.0019, detail 0.0012.
+- `outline()` shells now: thin toward the key light (`lightThin` 0.4), get more weight where the surface faces
+  down (`underBoost` 0.35: jaw underside, hair underside, hem), and scale gently with the shot
+  (`distExp` 0.3 against `refFrameH` 0.55 m frame height; works for the ortho match camera too).
+- Ink colour per call: `outline(mesh, t, { color })`, `inked(geo, pair, t, { lineColor, ...toonOpts })`.
+  Default: `lineSkinOuter` when the mesh's material is a skin toon, else `line`. Old calls unchanged.
+- Exported for other shells: `outlineUniforms`, `outlineVertexCommon` (GLSL, defines `inkScale(pos, normal)`),
+  `outlineVertexOffset(thickExpr)`.
+- Measured (1080 match frame, dark runs): jaw lines at row 700 were 11/11 px, now 7/6 px; master 4/5 px. The jaw
+  and chin line is head.js's own skull shell (it only got the smaller LINE.head), so the last step to master width
+  is the head agent's (see adapt item 1). Full-body arm lines stay about 3 px and still read at 360 px; back and
+  side views checked, no shade leaks onto the back of the head.
+
+### Skin shading (toon.js toon)
+- Skin cel edge slightly softer (`soft` 0.028 in N.L, others 0.015). Option `soft` on any toon().
+- One soft side shade (`sideShade`, skin default 1): a fresnel gradient toward `skinMid`, only on the side turned
+  away from the key light, so the lit profile and lit cheek stay clean. Darken-only (never lightens a shadow).
+- Hair shade on the forehead (`hairShade`, skin default 1): in head-local space (origin `ANCHORS.headCenter`),
+  above about 6 cm over the head centre on the front of the head, a hard cel band with a slanted zigzag lower edge
+  (pointed tips like side-swept strand ends). Reads as a hair shadow in the gaps of the fringe at phone size.
+  It is a fake: the tips do not follow our actual strands.
+- The `gl_FragColor = vec4(mix(uShadow, uLit, k), diffuseColor.a);` line is kept verbatim on purpose:
+  `parts/head/faceShadow.js` replaces it. My side shade and hair shade run after it, so they work on the face map.
+
+## What part agents must adapt (I did not touch part files)
+1. HEAD (head.js `variableOutline`): the skull shell is a copy of the old outline shader. It only follows
+   `LINE.head` in metres, black `COLORS.line`, no light thinning or underside weight. To match everything else:
+   `Object.assign(sh.uniforms, outlineUniforms)`, add `outlineVertexCommon` after `#include <common>`, multiply the
+   existing `uThick * wv` term by `inkScale(position, normal)` (multiply, do not replace, or the nose-ink falloff
+   breaks), and use `COLORS.lineSkinOuter` for its colour. That is the biggest
+   remaining line-art gain (the jaw and chin line are this shell).
+2. HEAD (faceShadow.js): face cel edge is hard-coded `smoothstep(0.45, 0.55, ...)`; widen to about 0.42..0.58 if
+   the judge still finds the face bands hard. My `soft` only reaches neck, arms, legs, hands.
+3. HEAD/EARS: the skull edge ink still shows as a dark line running between cheek and ear in the front view (face
+   edge through the ear, checked in line4-face at 2x). Fix in head.js/ears.js (drop skull ink where the ear covers
+   it, e.g. aLine 0 there). Ear fold lines: use `COLORS.lineSkin`.
+4. BODY: neck lines and collarbones use `INK = flat(COLORS.line)`; switch them to `COLORS.lineSkin`. Collar edge
+   double lines are body geometry. Optional: pass `{ lineColor }` to `inked()` where a part wants another ink.
+5. Phase 2: call `setHeadMatrix(skull.matrixWorld)` each frame (from head.js or main.js) once the head moves, or
+   the forehead hair shade stays put in world space.
+
+## Real fix for the hair shadow (needs main.js + hair.js + head.js)
+Directional light + `renderer.shadowMap.enabled`, `castShadow` on hair meshes, `receiveShadow` on the skull,
+and a shadow sample multiplied into `k` in toon.js. Then the shadow follows every strand like the master. The
+current band is a stand-in.
+
+## Weak
+- Hair shade is procedural, not cast; in 3/4 it is right but the tips are not aligned with strands.
+- Face silhouette ink is still the head agent's uniform shell (see 1).
+- Self-score: line art 8 now (8.5 to 9 after the head shell adopts the shared ink), skin 8.

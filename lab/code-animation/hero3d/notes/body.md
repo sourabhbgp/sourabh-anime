@@ -84,6 +84,40 @@ Measured on the master at 0.000691 m/px (eye spacing = 2*FACE.eyeX), then rebuil
   shoulder line within about 1 cm in the match view.
 - Shots: `shots/body3-match.png`, `body3-match_ref_0.5.png`, `body3-bust.png`, `body3-q34.png`, `body3-side.png`.
 
+## Round 4 (judge r3: neck 6, collar 7, shoulders 6.5)
+- NECK WIDTH TABLE (current; the head agent's jaw shadow follows it). Half width X / half depth Z (centre z),
+  world metres:
+  | y | half X | half Z | centre z | front surface z |
+  |---|---|---|---|---|
+  | 1.396 | 0.084 | 0.058 | -0.010 | 0.048 |
+  | 1.406 | 0.070 | 0.053 | -0.009 | 0.044 |
+  | 1.418 | 0.058 | 0.050 | -0.008 | 0.042 |
+  | 1.435 | 0.052 | 0.048 | -0.006 | 0.042 |
+  | 1.46 | 0.049 | 0.046 | -0.005 | 0.041 |
+  | 1.49 | 0.041 | 0.040 | -0.005 | 0.035 |
+  About 15% thinner than round 3 above y 1.41, sides curve in under the jaw and flare into the trapezius
+  just above the collar (y 1.40). Values between rows are PCHIP-interpolated (`NECK_ST`).
+- Neck lines: thin (r 0.0011) dark brown 0x7a4026, shorter, converging to a V at the throat; small dark notch
+  shadow (0x9c5a37) where they meet; collarbones thin brown just above the band.
+- Collar: one smooth U (inner and outer edges continuous, back slightly higher), even band. Measured in the
+  1080 match frame against the master: sides 55 to 69 px (master 51 to 58), bottom 1008 to 1058 (master
+  1010 to 1058). Ribbing reduced to a hint, cel shadow off (threshold -0.55), thin outline.
+- Shoulders: the tee's shoulder slope now starts right under the collar's outer edge (no ledge), straight
+  gentle slope to the frame edge; the front of the top rings keeps monotonic heights so no crease line forms.
+  Four soft lighter-navy fold strokes per side near the collar and shoulders (raycast onto the real tee
+  surface), thinner tee silhouette line, and the sleeve seam is now only the outer arc (no stray arc in side view).
+- Shots: `shots/body4-match.png`, `body4-match_ref_0.5.png`, `body4-bust.png`, `body4-q34.png`, `body4-side.png`, `body4-back.png`.
+
+## Round 4b (line art)
+- Neck lines and collarbones use `COLORS.lineSkin`; skin silhouettes get the default skin ink from toon.js
+  (`lineSkinOuter`); tee, shorts, collar and shoes keep near-black `COLORS.line`. No other interior skin lines
+  exist on arms, hands or knees (knuckles are shape only).
+- Collar double edge fixed: the collar's ink shell was showing as a second line just outside the band (the tee
+  surface sat between the band edge and its shell). The tee neck opening now tucks 4 to 5 mm lower under the
+  band, and the collar ink is thin (`LINE.detail * 1.2`): one clean outer line. The back of the band tucks
+  slightly lower so its inner rim does not draw a second line at the top corners.
+- Shots: `shots/body4b-match.png`, `body4b-match_ref_0.5.png`, `body4b-bust.png`, `body4b-q34.png`.
+
 ## Reused open code and research (Sourabh asked for open building blocks first)
 - REUSED: scottstts/Threejs-Awesome-Graphics-Agent-Skills, MIT (c) 2026 Scott Sun,
   https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills

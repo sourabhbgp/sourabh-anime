@@ -29,11 +29,13 @@ export const HEAD_SHAPE = {
   // gently curved face plane: big sphere far behind the face
   facePlane: { c: [0, -0.03, -0.27], r: 0.373, k: 0.018 },
   jaw: { c: [0, -0.068, 0.022], r: [0.071, 0.06, 0.064] }, // round 3: wider cheeks (master overlay)
-  chin: { c: [0, -0.11, 0.05], r: [0.03, 0.018, 0.017] }, // master: flatter, wider chin
+  chin: { c: [0, -0.114, 0.06], r: [0.012, 0.014, 0.017] }, // round 4: small pointed chin, brought forward (profile)
   // jaw side line in front view: from below the ear to the chin
-  jawLine: { top: [0.087, -0.066], bottom: [0.015, -0.127], k: 0.014 }, // round 3: matched to the master jaw
+  // round 4: straight diagonals meeting in a V at the chin (judge: apex (555,788) in the 1080 match frame;
+  // half-width 0.073 at mouth level)
+  jawLine: { top: [0.0863, -0.066], bottom: [0.002, -0.127], k: 0.008 },
   // jaw underside in side view: from chin rising toward the nape
-  under: { chin: [0.06, -0.128], slope: 0.74, k: 0.01 },
+  under: { chin: [0.072, -0.128], slope: 0.74, k: 0.01 },
   // brow ridge: a soft shelf above the eyes so the profile has a step at the brow
   brow: { y: 0.03, h: 0.011, amt: 0.0035, w: 0.06 },
   // back of the jaw (ramus) and skull base: behind z = ramusZ the head only reaches down to floorY(x)

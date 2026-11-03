@@ -117,6 +117,19 @@ phone size. Worth a second pass in Phase 2 if close-ups need resolution independ
   30 mm above the eye centre and longer, mouth 69 mm wide and higher, nose wedge plus nostril tick); those now
   belong to the feature agents.
 
+## Round 4 (judge-r3 fixes)
+- Ears rebuilt in `head/ears.js` (structure-owned): a thin cupped plate per ear with a code-drawn texture (alpha
+  cut-out): helix rim fold line, antihelix Y line, one soft shaded inner area, a darker concha crescent opening
+  forward, ink only on the outer edge (no seam at the root), a plain back plate. Placement and size in `EAR`.
+  Flare is a camera cheat (`updateEarForCamera`): 0.66 rad in the front view (master silhouette), easing to
+  0.34 rad from 25 to 75 deg of yaw, so 3/4 and side views show no paddles; top tilted out 0.2 rad.
+- Chin: pointed V with straight jaw diagonals (jawLine top [0.0863, -0.066], bottom [0.002, -0.127], k 0.008;
+  small chin ellipsoid), matching the judge's apex and the master's mouth-level width; chin point brought
+  forward for the profile (chin ellipsoid z 0.06, jaw floor line from z 0.072).
+- Dark band along the jaw removed: on the face side of the jaw (above the jaw floor) the shading normal is kept
+  from tilting down, so the jaw is lit to the outline.
+- Neck cast shadow is a V under the chin (apex 19 mm below it) on the body's new neck section.
+
 ## Weak points
 1. Far-side face shadow strip runs straight up the forehead (hidden by hair now; if the fringe opens it shows).
 2. Happy = half-lowered lids (reads sleepy); a proper anime happy needs a curved closed-eye cell. Angry brows weak.

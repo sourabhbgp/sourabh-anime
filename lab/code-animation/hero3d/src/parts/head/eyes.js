@@ -4,7 +4,7 @@
 // R = character's right = -X = picture LEFT in the front view (gold eye). L = +X (brown eye).
 import * as THREE from 'three';
 import { COLORS, FACE } from '../../spec.js';
-import { makeCanvasTex, conformPatch, sidePatch, decal, toLocalY, hex, INK, SKIN, SKIN_SH } from './decal.js';
+import { makeCanvasTex, conformPatch, sidePatch, decal, toLocalY, hex, INK, SKIN, SKIN_SH, smooth } from './decal.js';
 import { eyeMaterial } from './eyeShader.js';
 
 // ---------------------------------------------------------------- placement (edit these to move the eyes)
@@ -51,20 +51,35 @@ function pathEye(ctx, sh) {
 
 // Iris palettes sampled from the master: hard dark upper band, bright saturated lower band, light radial streaks.
 const IRIS_LOOK = {
-  gold: { top: '#7a3c02', top2: '#9a5204', low: '#f7c21e', low2: '#fde050', edge: '#e39b0c', streak: 'rgba(255,246,170,0.75)', rim: '#1c0d02' },
-  brown: { top: '#21110b', top2: '#2e1912', low: '#5e3829', low2: '#6f4433', edge: '#45291d', streak: 'rgba(140,96,76,0.75)', rim: '#0d0705' },
+  // round 4 (judge): gold deeper amber-orange on top, saturated gold below (less lemon); brown darker, warmer red-brown
+  gold: { top: '#7c3500', top2: '#a8560a', low: '#eea414', low2: '#f7bd22', edge: '#d98a06', streak: [255, 226, 120], rim: '#1c0d02', r: 0.285 },
+  brown: { top: '#1c0c07', top2: '#2a130c', low: '#55291b', low2: '#653322', edge: '#3e1f14', streak: [138, 82, 60], rim: '#0d0705', r: 0.305 },
 };
 // Highlights in picture space, relative to the iris centre, in iris radii (x right, y down): [dx, dy, r, alpha].
 // Master: gold eye = big spot upper-left of the pupil + small one left of it; brown eye = big spot right above the
 // pupil touching the lash + a faint small one upper-left.
 const HIGHLIGHTS = {
-  gold: [[-0.28, -0.58, 0.25, 1], [-0.66, -0.36, 0.17, 1]],
-  brown: [[0.02, -0.66, 0.28, 1], [-0.6, -0.5, 0.17, 0.3]],
+  gold: [[-0.28, -0.46, 0.25, 1], [-0.66, -0.26, 0.17, 1]],
+  brown: [[0.02, -0.5, 0.27, 1], [-0.6, -0.36, 0.17, 0.3]],
 };
-const IRIS_R = 0.285; // iris radius in eye widths (~27 mm iris)
+// iris radius in eye widths: IRIS_LOOK[look].r (gold ~27 mm, brown 7% bigger as in the master)
 
 /** Eye ball: white, iris, pupil, highlights. gaze in [-1,1] (x: toward picture right, y: up). */
-export function drawEyeBall(ctx, { iris, mirror = false, gazeX = 0, gazeY = 0 }) {
+// Far eye in 3/4 (round 4): anime draws the far eye narrower and nearer the nose so it never vanishes behind the
+// cheek line. far = 0 (front) .. 1 (camera ~40 deg round to the other side). Applied in eye space (unmirrored).
+export const FAR_EYE = { shift: 0.3, squeeze: 0.22 }; // shift toward the nose (eye widths), width squeeze
+function farMap(far) {
+  const pxPerM = S / EYE_PATCH.w, w = 0.048 * pxPerM;
+  const X0 = S / 2 + 0.46 * w; // inner corner stays put, the outer part folds in
+  return { X0, sc: 1 - FAR_EYE.squeeze * far, dx: FAR_EYE.shift * far * w };
+}
+function applyFar(ctx, far) {
+  if (!far) return;
+  const { X0, sc, dx } = farMap(far);
+  ctx.translate(X0 + dx, 0); ctx.scale(sc, 1); ctx.translate(-X0, 0);
+}
+
+export function drawEyeBall(ctx, { iris, mirror = false, gazeX = 0, gazeY = 0, far = 0 }) {
   ctx.setTransform(1, 0, 0, 1, 0, 0);
   ctx.clearRect(0, 0, ctx.canvas.width, ctx.canvas.height);
   const k = ctx.canvas.width / S; ctx.setTransform(k, 0, 0, k, 0, 0); // drawn in 512 units at any canvas size
@@ -72,6 +87,7 @@ export function drawEyeBall(ctx, { iris, mirror = false, gazeX = 0, gazeY = 0 })
   const L = IRIS_LOOK[look];
   ctx.save();
   if (mirror) { ctx.translate(S, 0); ctx.scale(-1, 1); }
+  applyFar(ctx, far);
   const sh = eyeShape(1);
   const { w, h, cx, cy } = sh;
   pathEye(ctx, sh);
@@ -83,20 +99,23 @@ export function drawEyeBall(ctx, { iris, mirror = false, gazeX = 0, gazeY = 0 })
   ctx.beginPath(); ctx.moveTo(...sh.O); ctx.bezierCurveTo(...sh.upOpen[0], ...sh.upOpen[1], ...sh.I); ctx.stroke();
   // iris (gaze offsets are in picture space, so undo the mirror for x)
   const gx = (mirror ? -gazeX : gazeX) * w * 0.14;
-  const R = w * IRIS_R;
-  const ix = cx + gx, iy = cy + h * 0.05 - gazeY * h * 0.12;
+  const R = w * L.r;
+  // iris sits a little high so the upper lash covers its top 10-15% (master), bottom just meets the lower line
+  const ix = cx + gx, iy = cy - h * 0.035 - gazeY * h * 0.12;
   const grd = ctx.createLinearGradient(0, iy - R, 0, iy + R);
   grd.addColorStop(0, L.top); grd.addColorStop(0.5, L.top2);
   grd.addColorStop(0.6, L.low); grd.addColorStop(0.8, L.low2); grd.addColorStop(1, L.edge);
   ctx.fillStyle = grd;
   ctx.beginPath(); ctx.arc(ix, iy, R, 0, Math.PI * 2); ctx.fill();
   // radial streaks in the lower half (thin wedges from the pupil outward)
-  ctx.fillStyle = L.streak;
-  const n = 9;
+  // irregular soft flecks: jittered angle, width, length and strength (fixed pseudo-random, same every redraw)
+  const rnd = (i, k) => { const x = Math.sin(i * 12.9898 + k * 78.233 + (look === 'gold' ? 0 : 4.1)) * 43758.5453; return x - Math.floor(x); };
+  const n = 10;
   for (let i = 0; i < n; i++) {
-    const a = Math.PI * (0.12 + 0.76 * (i / (n - 1))); // canvas y down: 0..PI = lower half
-    const da = 0.1 + 0.05 * ((i * 7) % 3) / 2;
-    const r0 = R * 0.48, r1 = R * (0.8 + 0.06 * ((i * 5) % 3) / 2);
+    const a = Math.PI * (0.06 + 0.88 * ((i + 0.5 * rnd(i, 1)) / n)); // canvas y down: 0..PI = lower half
+    const da = 0.05 + 0.1 * rnd(i, 2);
+    const r0 = R * (0.46 + 0.08 * rnd(i, 3)), r1 = R * (0.66 + 0.22 * rnd(i, 4));
+    ctx.fillStyle = `rgba(${L.streak.join(',')},${(0.25 + 0.4 * rnd(i, 5)).toFixed(2)})`;
     ctx.beginPath();
     ctx.moveTo(ix + Math.cos(a - da * 0.4) * r0, iy + Math.sin(a - da * 0.4) * r0);
     ctx.lineTo(ix + Math.cos(a - da) * r1, iy + Math.sin(a - da) * r1);
@@ -112,7 +131,8 @@ export function drawEyeBall(ctx, { iris, mirror = false, gazeX = 0, gazeY = 0 })
   ctx.beginPath(); ctx.ellipse(ix, iy - R * 0.08, R * 0.41, R * 0.43, 0, 0, Math.PI * 2); ctx.fill();
   // highlights in picture space (still clipped to the eye opening)
   ctx.setTransform(k, 0, 0, k, 0, 0);
-  const hx = mirror ? S - ix : ix;
+  const fm = farMap(far), ixf = far ? fm.X0 + (ix - fm.X0) * fm.sc + fm.dx : ix;
+  const hx = mirror ? S - ixf : ixf;
   for (const [dx, dy, r, al] of HIGHLIGHTS[look]) {
     ctx.fillStyle = al < 1 ? `rgba(255,226,214,${al})` : '#ffffff';
     ctx.beginPath(); ctx.arc(hx + dx * R, iy + dy * R, r * R, 0, Math.PI * 2); ctx.fill();
@@ -121,12 +141,13 @@ export function drawEyeBall(ctx, { iris, mirror = false, gazeX = 0, gazeY = 0 })
 }
 
 /** Lid layer: lash line, lower lid line, crease, and skin that covers the eye as open goes to 0 (blink). */
-export function drawLid(ctx, { mirror = false, open = 1 }) {
+export function drawLid(ctx, { mirror = false, open = 1, far = 0 }) {
   ctx.setTransform(1, 0, 0, 1, 0, 0);
   ctx.clearRect(0, 0, ctx.canvas.width, ctx.canvas.height);
   const k = ctx.canvas.width / S; ctx.setTransform(k, 0, 0, k, 0, 0); // drawn in 512 units at any canvas size
   ctx.save();
   if (mirror) { ctx.translate(S, 0); ctx.scale(-1, 1); }
+  applyFar(ctx, far);
   const sh = eyeShape(open);
   const { O, I, up, lo, w, h, P } = sh;
   if (open < 0.999) {
@@ -146,19 +167,20 @@ export function drawLid(ctx, { mirror = false, open = 1 }) {
     ctx.closePath(); ctx.fill();
     ctx.restore();
   }
-  // lid crease: soft skin-shadow stroke above the lash (master has it; kept light so it never reads as a 2nd brow)
+  // lid crease: one thin dark line close above the lash, outer two thirds only (round 4: the soft brown band read
+  // as a flat bar; master has a thin crease line hugging the lash)
   if (open > 0.7) {
-    ctx.strokeStyle = SKIN_SH; ctx.lineCap = 'round'; ctx.globalAlpha = 0.55 * Math.min(1, (open - 0.7) / 0.25);
-    ctx.lineWidth = h * 0.07;
+    ctx.strokeStyle = '#5a2e1c'; ctx.lineCap = 'round'; ctx.globalAlpha = 0.85 * Math.min(1, (open - 0.7) / 0.25);
+    ctx.lineWidth = h * 0.035;
     ctx.beginPath();
-    ctx.moveTo(...P(-0.42, -0.5));
-    ctx.bezierCurveTo(...P(-0.27, -0.68), ...P(0.12, -0.72), ...P(0.32, -0.64));
+    ctx.moveTo(...P(-0.4, -0.52));
+    ctx.bezierCurveTo(...P(-0.28, -0.66), ...P(0.0, -0.7), ...P(0.2, -0.67));
     ctx.stroke();
     ctx.globalAlpha = 1;
   }
   // upper lash: one filled wedge. Bottom edge follows the lid; thick over the outer third, thin at the inner
   // corner; the outer end sweeps up and out into a pointed flick past the white.
-  const tOut = h * 0.13, tIn = h * 0.055;
+  const tOut = h * 0.16, tIn = h * 0.055; // outer wedge ~20% heavier (round 4)
   const F = [O[0] - w * 0.14, O[1] - h * (0.06 + 0.24 * open)]; // flick tip (up and out)
   ctx.fillStyle = INK;
   ctx.beginPath();
@@ -169,24 +191,27 @@ export function drawLid(ctx, { mirror = false, open = 1 }) {
   ctx.bezierCurveTo(up[1][0], up[1][1] - tIn * 1.5, up[0][0] - w * 0.03, up[0][1] - tOut * 1.1, F[0] + w * 0.01, F[1] - h * 0.01);
   ctx.closePath();
   ctx.fill();
-  // inner-corner point (tear duct): small dark tick
-  ctx.beginPath();
-  ctx.moveTo(I[0] + w * 0.02, I[1] - h * 0.02);
-  ctx.lineTo(I[0] - w * 0.02, I[1] + h * 0.07);
-  ctx.lineTo(I[0] - w * 0.04, I[1] + h * 0.01);
-  ctx.closePath(); ctx.fill();
-  // lower lid: thin dark line the whole way across, skin shadow under it
+  // feathered inner end: 3 short tapered lash strokes rising off the lash near the inner corner (master, both eyes)
+  if (open > 0.5) {
+    const bez = (t, a, b, c, d) => (1 - t) ** 3 * a + 3 * (1 - t) ** 2 * t * b + 3 * (1 - t) * t * t * c + t ** 3 * d;
+    for (const [tt, len, ang] of [[0.68, 0.2, -1.4], [0.78, 0.18, -1.1], [0.87, 0.15, -0.8]]) {
+      // base point on the lash top edge (sampled on the lid curve), stroke goes up and toward the nose
+      const lx = bez(tt, O[0], up[0][0], up[1][0], I[0]), ly = bez(tt, O[1], up[0][1], up[1][1], I[1]);
+      const bx = lx, by = ly - tIn * 0.6;
+      const tx = bx + Math.cos(ang) * len * h * 0.7, ty = by + Math.sin(ang) * len * h;
+      ctx.beginPath();
+      ctx.moveTo(bx - w * 0.026, by + h * 0.03); ctx.quadraticCurveTo(bx - w * 0.01, by - h * 0.04, tx, ty);
+      ctx.quadraticCurveTo(bx + w * 0.008, by - h * 0.01, bx + w * 0.026, by + h * 0.04);
+      ctx.closePath(); ctx.fill();
+    }
+  }
+  // lower lid (round 4): open, not a closed outline. Thin line from the outer corner along the bottom that fades
+  // out before the inner corner (gradient to transparent); no under-eye shadow band.
   ctx.lineCap = 'round';
-  ctx.save();
-  ctx.beginPath(); ctx.rect(0, 0, S, S); // clip to OUTSIDE the eye opening so the shadow never tints the white
-  ctx.moveTo(...O); ctx.bezierCurveTo(...sh.upOpen[0], ...sh.upOpen[1], ...I); ctx.bezierCurveTo(...lo[0], ...lo[1], ...O);
-  ctx.clip('evenodd');
-  ctx.strokeStyle = SKIN_SH; ctx.globalAlpha = 0.35; ctx.lineWidth = h * 0.09;
-  ctx.beginPath(); ctx.moveTo(...P(0.3, 0.6));
-  ctx.bezierCurveTo(lo[0][0], lo[0][1] + h * 0.08, lo[1][0], lo[1][1] + h * 0.08, O[0] + w * 0.1, O[1] + h * 0.14);
-  ctx.stroke(); ctx.globalAlpha = 1;
-  ctx.restore();
-  ctx.strokeStyle = INK; ctx.lineWidth = h * 0.045;
+  const lg = ctx.createLinearGradient(O[0], 0, I[0], 0);
+  lg.addColorStop(0, 'rgba(26,18,16,1)'); lg.addColorStop(0.5, 'rgba(26,18,16,0.9)');
+  lg.addColorStop(0.72, 'rgba(26,18,16,0.35)'); lg.addColorStop(0.85, 'rgba(26,18,16,0)');
+  ctx.strokeStyle = lg; ctx.lineWidth = h * 0.04;
   ctx.beginPath(); ctx.moveTo(I[0] - w * 0.04, I[1] + h * 0.06);
   ctx.bezierCurveTo(lo[0][0], lo[0][1] + h * 0.015, lo[1][0], lo[1][1] + h * 0.015, O[0] + w * 0.03, O[1] + h * 0.04);
   ctx.stroke();
@@ -287,7 +312,7 @@ export function buildEye(side) {
     return g;
   }
   const ball = makeCanvasTex(1024, 1024);
-  const state = { iris, mirror, gazeX: 0, gazeY: 0, open: 1 };
+  const state = { iris, mirror, gazeX: 0, gazeY: 0, open: 1, far: 0 };
   drawEyeBall(ball.ctx, state);
   const ballMesh = decal('eye' + side + 'Ball', geo, ball.tex, 0);
 
@@ -326,4 +351,7 @@ export function updateEyeForCamera(eye, yaw) {
   const prof = sgn * yaw > PROFILE_SWAP_DEG;
   eye.userData.profile.visible = prof;
   for (const m of eye.userData.front) m.visible = !prof;
+  // Far eye in 3/4 (round 4): redraw it narrower and shifted toward the nose (see FAR_EYE) so it reads past the cheek.
+  const far = Math.round(smooth(10, 40, -sgn * yaw) * 20) / 20; // quantized: redraw only when it changes
+  if (eye.userData.far !== far) { eye.userData.far = far; eye.userData.set({ far }); }
 }

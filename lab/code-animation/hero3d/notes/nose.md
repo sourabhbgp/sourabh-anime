@@ -54,3 +54,30 @@ looked like dirt (two tick marks and a spot).
 - The drawing is a front-view cheat; it fades by yaw only. If the head pitches a lot (looking down), consider also
   fading by pitch.
 - `updateNoseForCamera` is stateless (pure function of yaw), so seeking renders stays exact.
+
+## Round 4 (judge r3: nose 8.5, same boy 3/4 6, side 5)
+- **Wedge**: starts ~3 master px lower (y 307) with a thinner point; two tones (SKIN_SH, then NOSE_SH2 0x8c4f31
+  toward the tip, soft diagonal boundary).
+- **Tip hook**: short and bold, near-black (HOOK_INK 0x1c0e08), thick corner, short soft tail (was a long thin
+  line). Edge line down the bridge a little heavier.
+- **Profile**: tip ~3.8 mm further forward (15.1 to 18.8 mm off the face) and sharper (smaller tip ellipsoid,
+  tighter blends). Ink-off region re-centred for the longer nose.
+- **3/4**: the front wedge sits on the side that turns away at +yaw, so the nose almost vanished. New decal
+  `nose:q34`: a 2-tone shadow strip just inside the ridge on the near side, widening to the tip, kept off the tip's
+  underside (a front projection smears there). Fades in 16..32 deg, out 58..72, +yaw only. Nose ink at 3/4 is
+  1.25x the head line (LINE.head was thinned by the line-art agent), exactly the head line in profile.
+- **Decals**: four now (`nose:cover`, `nose:q34`, `nose:front`, `nose:tip`), one ShaderMaterial each that keeps the
+  canvas in sRGB, premultiplied, written raw to the sRGB canvas (no colour round trip): no dark fringe, no bright
+  rim (the round 3 material put a 255-red rim around the highlight). `userData.setFade(f)` sets uFade. This assumes
+  the page renders straight to the canvas (no post pass); if a composer is added, revisit.
+- Patch now offset along +Z (view axis), not the normal, so lines on the steep bridge sides do not slide sideways.
+- Judging tip: Lanczos zooms ring at thin dark lines and looked like gaps in the edge line; check NEAREST crops
+  before "fixing" gaps.
+- Shots: `shots/nose4-cmp.png`, `nose4-cmp6x.png`, `nose4-side-q34-zoom.png`, `nose4-phone-strip.png`, plus
+  `nose4-match`, `nose4-match_ref_0.5`, `nose4-face`, `nose4-faceq34`, `nose4-faceside`, `nose4-q34`.
+
+### Round 4 weak / open
+- Profile: faint thin brown crease lines from the inner eye down the bridge (skull ink in the nose-face crease, now
+  brown after the line-art change). Barely visible at phone size.
+- 3/4: the dark tone under the tip ends in a small horizontal point toward the nostril tick.
+- Front cover is flat lit SKIN; if the skin shading gets a gradient under the nose it may show as a patch.

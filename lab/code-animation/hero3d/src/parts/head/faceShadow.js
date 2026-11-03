@@ -67,7 +67,7 @@ export function applyFaceShadow(mat, mesh) {
         float thr = RdotL > 0.0 ? 1.0 - ang : ang - 1.0;
         float mv = texture2D(uFaceMap, fuv).r;
         float kf = smoothstep(thr - 0.012, thr + 0.012, mv) * step(0.0, FdotL);
-        float kk = smoothstep(0.45, 0.55, mix(k, kf, vFaceMask)); // stays a hard two-tone edge
+        float kk = smoothstep(0.42, 0.58, mix(k, kf, vFaceMask)); // two-tone, edge softened to match the skin (round 4b)
         gl_FragColor = vec4(mix(uShadow, uLit, kk), diffuseColor.a);`);
   };
   mat.customProgramCacheKey = () => 'toonFaceMap';

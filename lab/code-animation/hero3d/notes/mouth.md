@@ -28,6 +28,22 @@ File: `src/parts/head/mouth.js` only. Nothing shared changed.
 - Happy: symmetric open D smile (curved upper lip, round deep bottom, small teeth band, tongue): a warm laugh,
   no smirk. Sad = soft arch, angry = short straight thick line with dropped ends (they were near identical).
 
+## Round 4 (judge r3: mouth 8)
+- Line weight follows the master's measured darkness per column (`masterWeight(u)`): full body (about 2 px),
+  thin but unbroken middle, a thin stretch just inside each end, small bulbous ends, the right end a little
+  heavier with a slightly steeper hook (last knot 49.5, -7.0). Asymmetry kept modest (no smirk).
+- Lip highlight: tiny light dash #efb07f at master x 326..332, y 388 (neutral cell only).
+- Lower lip shadow 5% narrower (half width 15 -> 14.2) with a darker top edge #7e432a.
+- View cheat (mouth mesh `onBeforeRender`, stateless, redraws only when the view changes; head.js untouched):
+  - 3/4: the far half shortens (to 0.7 by 50 deg yaw), so the far end no longer runs into the cheek outline.
+  - Side: the near half stretches (VIEW.side 0..1 over 50..80 deg yaw), so the profile shows a short line back
+    from the lips with the small upturn at its back end, instead of a tick. Per cell: line x1.4; open mouths up to
+    x2.4; ovals reach at least 34 px (aa, happy, oh read as a small open wedge in profile). All capped at 66 of
+    the patch's 72 px half width (more clips). Ellipses are polylines (`ellPath`) so they warp too.
+  - `mouth.userData.yawCheat` exposes { sign, far, near, side }.
+- ou in profile is only a small dark notch at the lips: a real pucker needs lip geometry (face structure).
+- Chin moved forward by the face agent: the mouth still lands under the nose in 3/4 and side (checked).
+
 ## API (Phase 2)
 - `mouth.userData.set(cell)`: a cell with `kind` REPLACES the shape (no stale keys). Old `{ smile, open, width,
   round }` still works (mapped by `legacy()`); neutral-like values give the master line.

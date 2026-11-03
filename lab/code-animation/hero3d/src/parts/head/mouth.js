@@ -3,6 +3,7 @@
 //
 // Units: every shape below is in MASTER PIXELS (master-face-phase2.png, 623 px; 1 px = U metres), measured from
 // the mouth origin O = master (320, 381), the middle of the closed mouth line. x right, y DOWN (canvas style).
+import * as THREE from 'three';
 import { COLORS, FACE } from '../../spec.js';
 import { matchFrame } from '../../refAlign.js';
 import { makeCanvasTex, conformPatch, decal, toLocalY, hex, INK, SKIN_SH } from './decal.js';
@@ -24,12 +25,14 @@ const S = CV_W / 144;
 const C_IN = '#3b1513';                  // interior (darker than COLORS.mouth so it reads at phone size)
 const C_TONGUE = '#a8473d';                // tongue (lighter than COLORS.mouth[0] so it separates from the interior)
 const C_TEETH = '#f7f1ea';
+const LIP_EDGE = '#7e432a';             // lower lip shadow's darker top edge (master about #8f5b3f..#713f27)
+const LIP_HI = '#efb07f';               // lip highlight dash (master about #ecad7d)
 
 // The master's closed half smile: centre line of the ink stroke, measured column by column (dark core).
 // Left end level, low middle, right side rising: the calm half smile. Clean curve, no painterly breaks.
 const MASTER_LINE = [
   [-49, -2.0], [-46, -0.8], [-40, 0.3], [-30, 1.1], [-15, 1.5], [0, 1.3], [10, 0.8],
-  [20, -0.1], [29, -1.0], [38, -2.5], [44, -4.3], [49, -6.4],
+  [20, -0.1], [29, -1.0], [38, -2.5], [44, -4.1], [47, -5.4], [49.5, -7.0],
 ];
 
 // Mouth cells (the "atlas"), keyed by VRM preset name. kind:
@@ -56,7 +59,16 @@ export const MOUTH_CELLS = {
 
 // ---------------------------------------------------------------- drawing helpers
 const cx0 = CV_W / 2, cy0 = CV_H / 2 - PATCH_DROP * S; // canvas position of O
-const X = (x) => cx0 + x * S, Y = (y) => cy0 + y * S;
+// View cheat (anime 3D: the drawing changes with the camera). VIEW.far shortens the half of the mouth that turns
+// away (it ran into the cheek outline at 3/4); VIEW.near stretches the half that faces a profile camera so the side
+// mouth is a short line back from the lips, not a tick. VIEW.sign = which half is near (+1 = +X, the character's left).
+const VIEW = { sign: 1, far: 1, near: 1, side: 0 }; // side 0..1 (profile-ness); near is set per cell in drawMouth
+/** Ellipse as a polyline through X/Y so the view cheat warps it like the other shapes (master px). */
+function ellPath(P, cx, cy, rx, ry, a0 = 0, a1 = Math.PI * 2, n = 48) {
+  for (let i = 0; i <= n; i++) { const a = a0 + ((a1 - a0) * i) / n, x = X(cx + rx * Math.cos(a)), y = Y(cy + ry * Math.sin(a)); i ? P.lineTo(x, y) : P.moveTo(x, y); }
+  return P;
+}
+const X = (x) => cx0 + x * (Math.sign(x) === VIEW.sign ? VIEW.near : VIEW.far) * S, Y = (y) => cy0 + y * S;
 
 function catmull(pts, x) {
   if (x <= pts[0][0]) return pts[0][1];
@@ -69,14 +81,16 @@ function catmull(pts, x) {
   }
   return pts[pts.length - 1][1];
 }
+const SIDE_STRETCH = 0.4; // profile: near half of the mouth drawn this much longer
+const smoothV = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
 const sstep = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
 
 /** A tapered ink stroke along y = f(x), x in [x0, x1] (master px). Thick toward the ends, thinner in the middle,
  *  round caps: the clean anime version of the master's line. */
-function inkStroke(ctx, f, x0, x1, tMid, tEnd) {
-  const n = 64, top = [], bot = [];
+function inkStroke(ctx, f, x0, x1, tMid, tEnd, thFn = null) {
+  const n = 96, top = [], bot = [];
   const mid = (x0 + x1) / 2, half = (x1 - x0) / 2;
-  const th = (x) => {
+  const th = thFn ? (x) => thFn((x - mid) / half) : (x) => {
     const u = Math.abs(x - mid) / half;
     return (tMid + (tEnd - tMid) * sstep(0.25, 0.8, u)) * (1 - 0.35 * sstep(0.9, 1, u));
   };
@@ -95,16 +109,40 @@ function inkStroke(ctx, f, x0, x1, tMid, tEnd) {
 }
 
 /** Lower lip: the master's small soft shadow under the centre (flat top, round bottom). */
-function lowerLip(ctx, y0, k = 1, w = 15) {
+function lowerLip(ctx, y0, k = 1, w = 14.2) {
   if (k <= 0) return;
-  ctx.fillStyle = SKIN_SH;
   ctx.globalAlpha = Math.min(1, k);
+  ctx.fillStyle = SKIN_SH;
   ctx.beginPath();
   ctx.moveTo(X(-w), Y(y0 + 0.6));
   ctx.quadraticCurveTo(X(0), Y(y0 - 0.6), X(w), Y(y0 + 0.6));
   ctx.bezierCurveTo(X(w * 0.75), Y(y0 + 10.5), X(-w * 0.75), Y(y0 + 10.5), X(-w), Y(y0 + 0.6));
   ctx.fill();
+  // darker upper edge (master: the lip shadow's top line is its darkest part), thin, fading at the tips
+  ctx.save(); ctx.clip();
+  ctx.strokeStyle = LIP_EDGE; ctx.lineWidth = 1.6 * S;
+  ctx.beginPath();
+  ctx.moveTo(X(-w * 0.7), Y(y0 + 0.9));
+  ctx.quadraticCurveTo(X(0), Y(y0 - 0.2), X(w * 0.7), Y(y0 + 0.9));
+  ctx.stroke();
+  ctx.restore();
   ctx.globalAlpha = 1;
+}
+
+/** The master's tiny light dash under the line, just right of centre (master x 326..332, y 388). */
+function lipHighlight(ctx) {
+  ctx.strokeStyle = LIP_HI; ctx.lineCap = 'round'; ctx.lineWidth = 1.5 * S;
+  ctx.beginPath(); ctx.moveTo(X(6.5), Y(7.6)); ctx.quadraticCurveTo(X(9), Y(7.1), X(11.5), Y(7.4)); ctx.stroke();
+}
+
+/** Master line weight along u = -1..1 (measured darkness per column): small bulbous ends, a full body, a thin
+ *  stretch just inside each end and a thin (not broken) middle. Right end slightly heavier (its hook). */
+function masterWeight(u) {
+  const g = (c, w) => Math.exp(-(((u - c) / w) ** 2));
+  const body = 2.05 - 0.95 * g(-0.02, 0.13);                     // thin middle
+  const dip = 0.35 * (g(-0.84, 0.05) + g(0.86, 0.05));           // thin just before the ends
+  const bulb = 0.75 * g(-0.95, 0.045) + 0.95 * g(0.95, 0.05);   // bulbous ends (hook on the right)
+  return body - dip + bulb;
 }
 
 /** Fill a mouth path: dark interior, upper teeth band, tongue, then ink rim (strong upper lip, thin rest). */
@@ -140,8 +178,9 @@ function drawLine(ctx, c) {
   const sx = 50 / w; // master curve is ~100 px wide; rescale to this width
   const f = (x) => (1 - master) * arc(x) + master * catmull(MASTER_LINE, x * sx) + (1 - master) * (bend > 0 ? bend * 0.35 : 0);
   const x0 = master > 0.5 ? -49 / sx : -w, x1 = master > 0.5 ? 49 / sx : w;
-  inkStroke(ctx, f, x0, x1, 1.9 * t, 2.7 * t);
+  inkStroke(ctx, f, x0, x1, 1.9 * t, 2.7 * t, master > 0.5 ? masterWeight : null);
   lowerLip(ctx, 17, lip);
+  if (master > 0.5) lipHighlight(ctx);
 }
 
 function drawOpen(ctx, c) {
@@ -166,12 +205,12 @@ function drawOval(ctx, c) {
   const { rx, ry, teeth = 0, tongue = 0 } = c;
   const oy = ry * 0.62; // centre: the top of the O sits just above the closed line
   const P = new Path2D();
-  P.ellipse(X(0), Y(oy), rx * S, ry * S, 0, 0, Math.PI * 2);
+  ellPath(P, 0, oy, rx, ry); P.closePath();
   fillInterior(ctx, P, { topY: oy - ry, botY: oy + ry, w: rx, teeth, tongue });
   // heavier ink on the upper arc
   ctx.strokeStyle = INK; ctx.lineCap = 'round';
   ctx.lineWidth = 2.3 * S;
-  ctx.beginPath(); ctx.ellipse(X(0), Y(oy), rx * S, ry * S, 0, Math.PI * 1.08, Math.PI * 1.92); ctx.stroke();
+  ctx.stroke(ellPath(new Path2D(), 0, oy, rx, ry, Math.PI * 1.08, Math.PI * 1.92));
   lowerLip(ctx, oy + ry + 3.5, 0.5, Math.min(10, rx * 0.8));
 }
 
@@ -180,6 +219,11 @@ export function drawMouth(ctx, cell = MOUTH_CELLS.neutral) {
   ctx.clearRect(0, 0, ctx.canvas.width, ctx.canvas.height);
   ctx.lineCap = 'round'; ctx.lineJoin = 'round';
   const c = cell.kind ? cell : legacy(cell);
+  // profile stretch of the near half: the line by SIDE_STRETCH; open and round mouths (narrow) more, so a profile
+  // shows a small open wedge back from the lips, capped so the shape stays inside the patch (66 of 72 px)
+  const half = c.kind === 'oval' ? c.rx : c.kind === 'open' ? c.w + 2 : 50;
+  const maxNear = c.kind === 'line' || !c.kind ? 1 + SIDE_STRETCH : c.kind === 'oval' ? Math.min(66, Math.max(half * 3.6, 34)) / half : Math.min(2.4, 66 / half);
+  VIEW.near = 1 + (maxNear - 1) * VIEW.side;
   if (c.kind === 'open') drawOpen(ctx, c);
   else if (c.kind === 'oval') drawOval(ctx, c);
   else drawLine(ctx, c);
@@ -203,10 +247,26 @@ export function buildMouth() {
   drawMouth(t.ctx, st);
   const geo = conformPatch(MOUTH_PLACE.x, MOUTH_PLACE.y - PATCH_DROP * U, MOUTH_PATCH.w, MOUTH_PATCH.h, 36, 20, 0.0007);
   const m = decal('mouth', geo, t.tex, 0);
-  m.userData.set = (o = {}) => {
-    st = o.kind ? o : { ...(st.kind ? {} : st), ...o };
-    drawMouth(t.ctx, st); t.tex.needsUpdate = true;
+  const redraw = () => { drawMouth(t.ctx, st); t.tex.needsUpdate = true; };
+  m.userData.set = (o = {}) => { st = o.kind ? o : { ...(st.kind ? {} : st), ...o }; redraw(); };
+  // Per-camera cheat, stateless (a pure function of the camera in head space). Redraws only when the view changes.
+  const cam = new THREE.Vector3();
+  let lastKey = '';
+  m.onBeforeRender = (r, sc, camera) => {
+    cam.setFromMatrixPosition(camera.matrixWorld);
+    m.parent.worldToLocal(cam);
+    const yaw = THREE.MathUtils.radToDeg(Math.atan2(cam.x, cam.z)); // +: camera on the character's left (+X)
+    const ay = Math.abs(yaw);
+    const sign = yaw >= 0 ? 1 : -1;
+    const far = 1 - 0.3 * smoothV(15, 50, ay);
+    const side = smoothV(50, 80, ay);
+    const key = sign + ':' + far.toFixed(3) + ':' + side.toFixed(3);
+    if (key === lastKey) return;
+    lastKey = key;
+    Object.assign(VIEW, { sign, far, side });
+    redraw();
   };
+  m.userData.yawCheat = VIEW;
   m.userData.cells = MOUTH_CELLS;
   return m;
 }

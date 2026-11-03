@@ -3,28 +3,44 @@
 // R = character's right = -X = picture LEFT in the front view (gold eye). L = +X (brown eye).
 import { FACE } from '../../spec.js';
 import { REF } from '../../refAlign.js';
-import { makeCanvasTex, conformPatch, decal, toLocalY, INK } from './decal.js';
+import { makeCanvasTex, conformPatch, decal, toLocalY } from './decal.js';
 
 // Round 3: the brow outline is traced from the master (brand/characters/lead/master-face-phase2.png, 623 px) in
 // MASTER PIXELS relative to that side's iris centre: dx = outward from the face centre, dy = up.
 // One master pixel = M metres (the match view is solved on the eye spacing, see refAlign.js).
+// The master's brows are pure black (#040405 to #080908), darker than the shared line ink.
+const BROW_INK = '#070707';
 const M = (2 * FACE.eyeX) / (REF.eyeBrown[0] - REF.eyeGold[0]);
 
 // Brown-eye brow (picture right), the fully visible one. Thick, low; the bottom edge is a straight line rising
 // outward, the top edge rises to a flat peak at ~2/3 toward the outer end, then a short downward taper to a
-// rounded tip. Inner end is a blunt wedge pointing down-inward.
-const TOP = [[-47, 37], [-41, 41], [-35, 44], [-26, 48], [-16, 50.5], [-5, 54], [4, 56.5], [13, 58], [22, 59],
+// rounded tip. Round 4 (judge): the inner head is BLUNT (a short near-vertical end, INNER_TOP -> INNER_BOT), the
+// body ~20% thicker, only the outer tail tapers and it bends slightly down.
+const INNER_TOP = [-48, 40.5];
+const TOP = [[-44, 42.5], [-39, 44.5], [-35, 45.5], [-26, 48.5], [-16, 50.5], [-5, 54], [4, 56.5], [13, 58], [22, 59],
   [28, 59], [34, 56.2], [39.5, 53.2], [43.5, 50.5]];
 const TIP = [46.5, 48.8];
 const BOT = [[41.5, 48.3], [34, 49], [28, 49.5], [22, 49], [13, 47], [4, 44], [-5, 41], [-16, 38], [-26, 35],
-  [-35, 32], [-41, 30.5]];
-const INNER = [-47.5, 28.5];
+  [-35, 32], [-41, 30]];
+const INNER_BOT = [-47.5, 28.5];
+// centre line of the brow (from the traced top/bottom), for the thickness scale
+const MID = [[-48, 34.5], [-41, 36.5], [-35, 38.8], [-26, 41.8], [-16, 44.3], [-5, 47.5], [4, 50.2], [13, 52.5],
+  [22, 54], [28, 54.3], [34, 52.6], [41.5, 50.8], [46.5, 48.8]];
+const midAt = (dx) => {
+  if (dx <= MID[0][0]) return MID[0][1];
+  for (let i = 1; i < MID.length; i++) {
+    if (dx <= MID[i][0]) { const [x0, y0] = MID[i - 1], [x1, y1] = MID[i]; return y0 + ((dx - x0) / (x1 - x0)) * (y1 - y0); }
+  }
+  return MID[MID.length - 1][1];
+};
+const smooth01 = (x) => { const t = Math.min(1, Math.max(0, x)); return t * t * (3 - 2 * t); };
 
-// Gold-eye brow (picture left): in the master it sits a little lower and flatter and is a touch thinner (and a
-// fringe strand crosses it; the hair agent draws that). Applied as a per-side reshape of the same outline.
+// Gold-eye brow (picture left): the master hides most of it under the fringe. Same shape and arch as the brown
+// one, a touch lower; round 4 (judge): its outer end was ~20 master px too far out, so the outer part is pulled in
+// (outerTrim). thick is the body thickness scale (1 = traced master); tailDrop bends the outer tail down (px).
 const SIDE = {
-  L: { dropIn: 0, dropOut: 0, thick: 1, innerTrim: 0 },
-  R: { dropIn: 3.5, dropOut: 6.5, thick: 0.85, innerTrim: 3 },
+  L: { dropIn: 0, dropOut: 0, thick: 1.2, innerTrim: 0, outerTrim: 0, tailDrop: 2.5 },
+  R: { dropIn: 3, dropOut: 3.5, thick: 1.12, innerTrim: 3, outerTrim: 19, tailDrop: 2.5 },
 };
 
 // Patch: centred over the eye, tall enough for the expression bends.
@@ -35,22 +51,20 @@ export const BROW_PLACE = {
   y: toLocalY(FACE.eyeY) + C_DY * M,
 };
 
-const IN_DX = INNER[0], OUT_DX = TIP[0];
+const IN_DX = INNER_BOT[0], OUT_DX = TIP[0];
 const innerness = (dx) => Math.min(1, Math.max(0, (OUT_DX - dx) / (OUT_DX - IN_DX)));
 
 /** Outline in master px for one side and expression. bend > 0 lifts the inner end (sad), < 0 lowers it (angry). */
 function outline(side, bend, arch = 0, lift = 0) {
   const s = SIDE[side];
-  const mid = (dx) => { // centre line of the brow at dx (for the thickness scale)
-    const t = innerness(dx);
-    return 33 + (53 - 33) * (1 - t);
-  };
   const shape = ([dx, dy]) => {
     const t = innerness(dx);
-    // per-side reshape (thickness about the centre line, drop lerped inner -> outer)
-    const c = mid(dx);
-    let y = c + (dy - c) * s.thick - (s.dropIn * t + s.dropOut * (1 - t));
-    let x = dx + s.innerTrim * t * t;
+    // per-side reshape: thickness about the centre line (full on the body, fading to 1 over the tail so only the
+    // tail tapers), tail bent down, drop lerped inner -> outer, outer end pulled in
+    const c = midAt(dx);
+    const k = 1 + (s.thick - 1) * (1 - smooth01((dx - 30) / 16));
+    let y = c + (dy - c) * k - (s.dropIn * t + s.dropOut * (1 - t)) - s.tailDrop * smooth01((dx - 24) / 22);
+    let x = dx + s.innerTrim * t * t - s.outerTrim * Math.pow(1 - t, 1.5);
     // expression: angry lowers the inner end along a straight slant (a frown) and pulls it a touch inward;
     // sad lifts the inner end above the outer one (the brow tilts the other way) and drops the tail a little;
     // arch (surprise, from the lift) bows the middle up.
@@ -60,9 +74,9 @@ function outline(side, bend, arch = 0, lift = 0) {
     return [x, y];
   };
   return {
-    top: [INNER, ...TOP].map(shape),
+    top: [INNER_TOP, ...TOP].map(shape),
     tip: shape(TIP),
-    bot: [...BOT, INNER].map(shape),
+    bot: [...BOT, INNER_BOT].map(shape),
   };
 }
 
@@ -83,7 +97,7 @@ export function drawBrow(ctx, { side = 'R', mirror = false, bend = 0, arch = 0, 
     }
     ctx.lineTo(...P(pts[pts.length - 1]));
   };
-  ctx.fillStyle = INK;
+  ctx.fillStyle = BROW_INK;
   ctx.beginPath();
   ctx.moveTo(...P(o.top[0]));
   run([...o.top, o.tip]);

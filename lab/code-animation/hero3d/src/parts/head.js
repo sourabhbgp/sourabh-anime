@@ -10,7 +10,7 @@
 // R = character's right = -X = picture LEFT in the front view (gold eye). L = +X (brown eye).
 import * as THREE from 'three';
 import { mergeVertices } from 'three/addons/utils/BufferGeometryUtils.js';
-import { inked, toon, flat, outline } from '../toon.js';
+import { inked, toon, flat, outline, outlineUniforms, outlineVertexCommon } from '../toon.js';
 import { ANCHORS, COLORS, FACE, LINE } from '../spec.js';
 import { sdfHead, sdfFace, gradient, rayHit, projectOutermost, HEAD_SHAPE } from './head/sdf.js';
 import { buildEye, updateEyeForCamera } from './head/eyes.js';
@@ -18,6 +18,7 @@ import { buildBrow } from './head/brows.js';
 import { buildMouth } from './head/mouth.js';
 import { buildNose, updateNoseForCamera, noseInkMask } from './head/nose.js';
 import { applyFaceShadow } from './head/faceShadow.js';
+import { buildEar, updateEarForCamera } from './head/ears.js';
 import { makeExpressionAPI } from './head/expressions.js';
 
 const HC = ANCHORS.headCenter;
@@ -50,10 +51,20 @@ function buildSkullGeometry() {
     // Jaw sides and cheeks below the eyes: flatten the downward tilt so they stay lit; the real underside
     // (normal pointing well down) keeps its shadow, giving a clean shadow shape under the jaw only.
     if (p[1] < 0.0) ny *= 1 - 0.75 * s(-0.8, -0.6, n[1]) * s(0.0, -0.04, p[1]);
+    // round 4: on the face side of the jaw (above the jaw floor) the normal never tilts far down, so the jaw
+    // reads lit right to the outline; the only shadow under the jaw is the cast V on the neck (master).
+    {
+      const U0 = HEAD_SHAPE.under;
+      const above = p[1] - (U0.chin[1] + (U0.chin[0] - p[2]) * U0.slope); // >0 above the jaw floor line
+      const lw = s(0.0015, 0.006, above) * s(-0.04, -0.07, p[1]) * s(-0.2, 0.1, n[2]);
+      if (lw > 0) { ny = ny + (Math.max(ny, -0.15) - ny) * lw; nz = nz + (Math.max(nz, 0.45) - nz) * lw; }
+    }
     // Ink: full everywhere; the nose region (aNose) is inked only as the camera turns to the side (uNoseInk),
     // so the front view has a clean nose and the profile/3-4 view gets the anime nose line.
     lineW[i] = 1;
     noseM[i] = noseInkMask(p); // nose region: nose.js
+    // round 4b: the ear covers the head side here; its ink drew a second line between cheek and ear
+    lineW[i] *= 1 - s(0.062, 0.07, Math.abs(p[0])) * s(0.012, 0.0, Math.abs(p[1] + 0.033) - 0.03) * s(0.035, 0.015, Math.abs(p[2] + 0.004));
     // Face-map region (planar front projection) and its mask: front of the face, above the jaw floor.
     faceUV[i * 2] = 0.5 + p[0] / 0.16; faceUV[i * 2 + 1] = (p[1] + 0.13) / 0.21;
     faceMask[i] = s(0.2, 0.45, n[2]) * s(-0.122, -0.105, p[1]) * s(0.09, 0.06, p[1]);
@@ -82,13 +93,14 @@ function buildSkullGeometry() {
 // (lets the face drop ink around the nose while the silhouette keeps the full line).
 const noseInk = { value: 0 }; // 0 front view .. 1 profile, set per frame from the camera yaw
 function variableOutline(geo, thickness) {
-  const m = new THREE.MeshBasicMaterial({ color: COLORS.line, side: THREE.BackSide });
+  const m = new THREE.MeshBasicMaterial({ color: COLORS.lineSkinOuter, side: THREE.BackSide });
   m.onBeforeCompile = (sh) => {
+    Object.assign(sh.uniforms, outlineUniforms); // shared ink regime (toon.js, line-art agent)
     sh.uniforms.uThick = { value: thickness };
     sh.uniforms.uNoseInk = noseInk;
     sh.vertexShader = sh.vertexShader
-      .replace('#include <common>', '#include <common>\nuniform float uThick; uniform float uNoseInk;\nattribute float aLine; attribute float aNose;')
-      .replace('#include <begin_vertex>', '#include <begin_vertex>\nfloat wv = aLine * (1.0 - aNose * (1.0 - 0.55 * uNoseInk));\n// where the ink is off, sink the shell inside the head (a zero-width shell z-fights in creases)\ntransformed += normalize(normal) * (uThick * wv - 0.002 * (1.0 - wv));');
+      .replace('#include <common>', '#include <common>\nuniform float uThick; uniform float uNoseInk;\nattribute float aLine; attribute float aNose;' + outlineVertexCommon)
+      .replace('#include <begin_vertex>', '#include <begin_vertex>\nfloat wv = aLine * (1.0 - aNose * (1.0 - 0.55 * uNoseInk));\n// where the ink is off, sink the shell inside the head (a zero-width shell z-fights in creases)\ntransformed += normalize(normal) * (uThick * wv * inkScale(position, normal) - 0.002 * (1.0 - wv));');
   };
   m.customProgramCacheKey = () => 'headOutlineVar' + thickness;
   const shell = new THREE.Mesh(geo, m);
@@ -97,71 +109,33 @@ function variableOutline(geo, thickness) {
   return shell;
 }
 
-// ------------------------------------------------------------------ ears
-function buildEar(side) {
-  const s = side === 'L' ? 1 : -1;
-  const g = new THREE.Group();
-  g.name = 'ear' + side;
-  g.position.set(s * 0.071, -0.033, -0.014); // ear root; master: ears from eye-centre height down to below the nose
-  // the ear sticks out sideways and a little back, its inner face open to the front (master front view)
-  g.rotation.set(0, s * -0.42, s * -0.08); // Sourabh 2026-11-04: ears stuck out too much (was -0.87)
-  const geo = new THREE.SphereGeometry(1, 28, 20);
-  const p = geo.attributes.position;
-  for (let i = 0; i < p.count; i++) {
-    let x = p.getX(i), y = p.getY(i), z = p.getZ(i);
-    const top = y > 0 ? 1 : 0;
-    z *= top ? 1.15 : 0.8 + 0.2 * (1 + y); // wider at the top, narrow lobe
-    x *= 0.35 + 0.1 * top;
-    p.setXYZ(i, x * 0.024 + 0.006, y * 0.033, z * 0.025 - 0.023); // root at the group origin, ear extends along -z
-  }
-  const geom = mergeVertices(geo.deleteAttribute('uv'), 1e-6);
-  geom.computeVertexNormals();
-  const ear = inked(geom, COLORS.skin, LINE.head, { threshold: 0.05 });
-  ear.name = 'ear' + side + 'Shell';
-  if (s < 0) ear.scale.x = -1; // mirror (keeps outline outward because scale flips winding on both)
-  g.add(ear);
-  // inner ear shadow: small flat shape on the outer face
-  // inner ear (master): a C-shaped shadow fold following the rim, open toward the face, plus a small dark bowl
-  const shMat = flat(COLORS.skin[1], { side: THREE.DoubleSide });
-  const fold = new THREE.Mesh(new THREE.RingGeometry(0.62, 1, 32, 1, -1.9, 3.8), shMat);
-  fold.name = 'ear' + side + 'Fold';
-  fold.scale.set(0.0155 * s, 0.025, 1); // circle +x points away from the root on both sides
-  fold.position.set(s * 0.0175, 0.001, -0.025);
-  fold.rotation.y = s * Math.PI / 2;
-  const bowl = new THREE.Mesh(new THREE.CircleGeometry(1, 20), shMat);
-  bowl.name = 'ear' + side + 'Inner';
-  bowl.scale.set(0.006 * s, 0.009, 1);
-  bowl.position.set(s * 0.0178, -0.004, -0.019);
-  bowl.rotation.y = s * Math.PI / 2;
-  g.add(fold, bowl);
-  return g;
-}
-
 // ------------------------------------------------------------------ chin shadow on the neck
 // A thin shadow-coloured band wrapped on a cylinder just outside the body's neck (r ~0.035), under the jaw.
 // It belongs to the head, so it follows the head (Phase 2: re-check when the head tilts a lot).
 function buildChinShadow() {
-  // Body neck cross-section (world y -> half-width X, half-depth Z), from the body agent (round 3). The band sits
-  // 1.5 mm outside it, centre z -0.006.
-  const NECK = [[1.40, 0.075, 0.062], [1.41, 0.068, 0.060], [1.43, 0.062, 0.057], [1.46, 0.056, 0.054], [1.49, 0.045, 0.045]];
+  // Body neck cross-section (world y -> half-width X, half-depth Z, centre z), from the body agent (round 4b).
+  // The band sits 1.5 mm outside it.
+  const NECK = [[1.396, 0.084, 0.058, -0.010], [1.406, 0.070, 0.053, -0.009], [1.418, 0.058, 0.050, -0.008],
+    [1.435, 0.052, 0.048, -0.006], [1.46, 0.049, 0.046, -0.005], [1.49, 0.041, 0.040, -0.005]];
   const neckAt = (wy) => {
     if (wy <= NECK[0][0]) return NECK[0].slice(1);
     for (let k = 1; k < NECK.length; k++) {
       if (wy <= NECK[k][0]) {
-        const [y0, x0, z0] = NECK[k - 1], [y1, x1, z1] = NECK[k], t = (wy - y0) / (y1 - y0);
-        return [x0 + (x1 - x0) * t, z0 + (z1 - z0) * t];
+        const [y0, x0, z0, c0] = NECK[k - 1], [y1, x1, z1, c1] = NECK[k], t = (wy - y0) / (y1 - y0);
+        return [x0 + (x1 - x0) * t, z0 + (z1 - z0) * t, c0 + (c1 - c0) * t];
       }
     }
     return NECK[NECK.length - 1].slice(1);
   };
-  const segA = 48, segY = 8, off = 0.0015, cz = -0.006;
+  const segA = 48, segY = 8, off = 0.0015;
   const pos = [], idx = [];
   for (let j = 0; j <= segY; j++) {
     for (let i = 0; i <= segA; i++) {
       const u = i / segA, th = (u - 0.5) * 1.9; // -0.95..0.95 rad: front only, ends before the neck silhouette
-      const yTop = -0.095, yBot = -0.142 + 0.04 * Math.pow(Math.abs(th) / 0.95, 1.6); // tapers into the jaw at the sides
+      // round 4: a V that follows the pointed chin (master), apex ~19 mm below the chin, rising straight to the jaw
+      const yTop = -0.095, yBot = -0.146 + 0.05 * Math.abs(th) / 0.95;
       const y = yTop + (yBot - yTop) * (j / segY);
-      const [hx, hz] = neckAt(y + HC[1]);
+      const [hx, hz, cz] = neckAt(y + HC[1]);
       pos.push(Math.sin(th) * (hx + off), y, cz + Math.cos(th) * (hz + off));
     }
   }
@@ -191,11 +165,12 @@ export function buildHead() {
   const skullGeo = buildSkullGeometry();
   const skull = new THREE.Mesh(skullGeo, toon(COLORS.skin, { threshold: 0.12 }));
   applyFaceShadow(skull.material, skull);
-  if (!(typeof location !== 'undefined' && location.search.includes('noink'))) skull.add(variableOutline(skullGeo, LINE.head)); // ?noink: debug
+  if (!(typeof location !== 'undefined' && location.search.includes('noink'))) skull.add(variableOutline(skullGeo, LINE.head * 0.55)) /* round 4b: jaw 4-5 px in the match frame like the master */; // ?noink: debug
   skull.name = 'skull';
   local.add(skull);
 
-  local.add(buildEar('L'), buildEar('R'), buildChinShadow());
+  const earL = buildEar('L'), earR = buildEar('R');
+  local.add(earL, earR, buildChinShadow());
 
   const face = new THREE.Group();
   face.name = 'face';
@@ -213,6 +188,8 @@ export function buildHead() {
     noseInk.value = updateNoseForCamera(nose, yaw); // nose.js
     updateEyeForCamera(parts.eyeL, yaw);            // eyes.js
     updateEyeForCamera(parts.eyeR, yaw);
+    updateEarForCamera(earL, yaw);                  // ears.js: flare eases back as the view turns
+    updateEarForCamera(earR, yaw);
     head.userData.cameraYaw = yaw;
   }
   head.userData.updateForCamera = updateForCamera;

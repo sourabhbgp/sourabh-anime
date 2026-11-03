@@ -3,34 +3,35 @@
 // and how both change with the camera angle. head.js calls buildNose() and updateNoseForCamera(); sdf.js calls
 // noseSDF(); head.js's skull build calls noseInkMask().
 import * as THREE from 'three';
-import { makeCanvasTex, conformPatch, decal, hex, SKIN, SKIN_SH, smooth } from './decal.js';
-import { smin, ellipsoid, capsule } from './sdf.js';
+import { makeCanvasTex, hex, SKIN, SKIN_SH, smooth } from './decal.js';
+import { smin, ellipsoid, capsule, sdfHead, rayHit } from './sdf.js';
 
 const NO_NOSE = typeof location !== 'undefined' && location.search.includes('nonose'); // debug: ?nonose
 
 // ---------------------------------------------------------------- geometry (head-local metres, +Z = front)
 // Small anime nose: the bridge capsule starts INSIDE the face just under the brows, so it rises out of the face
 // smoothly (no step at the top), runs straight down to a small pointed tip, and a short underside capsule goes
-// back into the face above the lip (pointed profile). Tip stands ~15 mm off the face at y -0.050.
+// back into the face above the lip (pointed profile). Tip stands ~19 mm off the face at y -0.050 (round 4: 3.5 mm
+// further forward and sharper, so the side profile reads).
 export const NOSE_SHAPE = {
-  a: [0, -0.004, 0.0885], b: [0, -0.0495, 0.0994], r: 0.004,
-  tip: [0, -0.0505, 0.1016], tipR: [0.003, 0.0022, 0.0024],
-  under: [0, -0.0575, 0.0905], underR: 0.0018, k: 0.009,
+  a: [0, -0.004, 0.0885], b: [0, -0.0488, 0.1036], r: 0.0034,
+  tip: [0, -0.0503, 0.1062], tipR: [0.0026, 0.0019, 0.0017],
+  under: [0, -0.0578, 0.0912], underR: 0.0016, k: 0.009,
 };
 
 /** Signed distance to the nose alone; sdf.js blends it into the face with smin(d, noseSDF, NOSE_SHAPE.k). */
 export function noseSDF(x, y, z) {
   if (NO_NOSE) return 1;
   const N = NOSE_SHAPE;
-  let dn = smin(capsule(x, y, z, ...N.a, ...N.b, N.r), ellipsoid(x, y, z, ...N.tip, ...N.tipR), 0.004);
-  dn = smin(dn, capsule(x, y, z, ...N.tip, ...N.under, N.underR), 0.0035);
+  let dn = smin(capsule(x, y, z, ...N.a, ...N.b, N.r), ellipsoid(x, y, z, ...N.tip, ...N.tipR), 0.003);
+  dn = smin(dn, capsule(x, y, z, ...N.tip, ...N.under, N.underR), 0.003);
   return dn;
 }
 
 // ---------------------------------------------------------------- ink around the nose
 // Region (head-local) where the skull's ink is OFF in the front view and comes back as the head turns. Centred
 // on the nose itself (bridge top to the underside crease above the lip) so no ink pokes out of the crease.
-export const NOSE_INK_REGION = { c: [0, -0.032, 0.097], r: [0.018, 0.044, 0.014] };
+export const NOSE_INK_REGION = { c: [0, -0.033, 0.0995], r: [0.019, 0.046, 0.0185] };
 /** 0..1 mask per skull vertex position p (flat-topped: fully off over the whole nose, soft falloff). */
 export function noseInkMask(p) {
   const { c, r } = NOSE_INK_REGION;
@@ -51,6 +52,8 @@ const PX_W = 216, PX_H = Math.round((PX_W * NOSE_PATCH.h) / NOSE_PATCH.w);
 const PXS = PX_W / (NOSE_PATCH.w / M_PER_PX); // canvas px per master px
 const NOSE_INK = hex(0x2c170c); // master edge line ~ (68,38,20) with a near-black core
 const NOSE_HI = hex(0xf2c6a0);  // master tip highlight ~ (245,200,163)
+const NOSE_SH2 = hex(0x8c4f31); // second, darker wedge tone toward the tip
+const HOOK_INK = hex(0x1c0e08); // the bold tip hook: near black, like the master
 
 /** Canvas point for a master-image pixel. */
 function cp(px, py) {
@@ -86,29 +89,41 @@ function taper(ctx, pts, wf, color) {
   ctx.fill();
 }
 
-/** Front nose, part 1 (fades first as the head turns): a skin cover over the bump's own cel-shading slivers, the
- *  shadow wedge down the picture-left side of the bridge, the edge line with its hook, the tip highlight. */
-export function drawNoseFront(ctx) {
+/** Lit-skin cover over the nose bump's own cel-shading slivers (front view only, fades first). */
+export function drawNoseCover(ctx) {
   ctx.clearRect(0, 0, PX_W, PX_H);
-  // 1. skin cover (lit skin, soft edge)
   const c = cp(312, 340);
   const g = ctx.createRadialGradient(0, 0, 0, 0, 0, 20 * PXS);
-  g.addColorStop(0, SKIN); g.addColorStop(0.7, SKIN); g.addColorStop(1, 'rgba(214,148,103,0)');
+  g.addColorStop(0, SKIN); g.addColorStop(0.6, SKIN); g.addColorStop(1, 'rgba(214,148,103,0)');
   ctx.save(); ctx.translate(c[0], c[1]); ctx.scale(0.8, 1.2);
   ctx.fillStyle = g; ctx.fillRect(-PX_W, -PX_H, 2 * PX_W, 2 * PX_H); ctx.restore();
-  // 2. shadow wedge: a sliver under the brows, widest at the nostril wing, closing into the hook
-  ctx.fillStyle = SKIN_SH;
+}
+
+/** Front nose: the 2-tone shadow wedge down the picture-left side of the bridge, the edge line with its short bold
+ *  hook, the tip highlight. */
+export function drawNoseFront(ctx) {
+  ctx.clearRect(0, 0, PX_W, PX_H);
+  // 2. shadow wedge (2 tones): a thin point starting below the brow line, widest at the nostril wing, closing into
+  //    the hook; the lower half (toward the tip) is a darker tone.
+  const wedge = () => {
+    ctx.beginPath();
+    ctx.moveTo(...cp(310.8, 307));
+    ctx.quadraticCurveTo(...cp(301.5, 321), ...cp(297.6, 335));
+    ctx.quadraticCurveTo(...cp(297.8, 344), ...cp(305.2, 346.2));
+    ctx.quadraticCurveTo(...cp(306.5, 342.3), ...cp(310.5, 339.6));
+    ctx.quadraticCurveTo(...cp(311.5, 322), ...cp(310.8, 307));
+  };
+  ctx.fillStyle = SKIN_SH; wedge(); ctx.fill();
+  ctx.save(); wedge(); ctx.clip();
+  ctx.fillStyle = NOSE_SH2;
   ctx.beginPath();
-  ctx.moveTo(...cp(310.6, 303));
-  ctx.quadraticCurveTo(...cp(300.5, 319), ...cp(297.6, 334));
-  ctx.quadraticCurveTo(...cp(297.8, 344), ...cp(305.2, 346.2));
-  ctx.quadraticCurveTo(...cp(306.5, 342.3), ...cp(310.5, 339.6));
-  ctx.quadraticCurveTo(...cp(311.5, 320), ...cp(310.6, 303));
-  ctx.fill();
-  // 3. edge line: hairline at the top, firmer down the bridge, then the hook (nostril wing) at the tip
-  taper(ctx, quad([310.9, 309], [311.3, 326], [310.5, 340]), (t) => 0.6 + 1.3 * Math.sqrt(t), NOSE_INK);
-  taper(ctx, quad([310.6, 339.4], [306.5, 342.5], [305.2, 346]), () => 1.9, NOSE_INK);
-  taper(ctx, quad([305.3, 345.5], [308, 349.5], [312.6, 352.6]), (t) => 2.3 - 1.4 * t, NOSE_INK);
+  ctx.moveTo(...cp(312, 327)); ctx.quadraticCurveTo(...cp(302, 333), ...cp(296, 345));
+  ctx.lineTo(...cp(296, 350)); ctx.lineTo(...cp(313, 350)); ctx.closePath(); ctx.fill();
+  ctx.restore();
+  // 3. edge line: hairline at the top, firmer down the bridge, then a short bold hook at the tip with a soft tail
+  taper(ctx, quad([310.9, 313], [311.3, 328], [310.5, 340]), (t) => 0.7 + 1.6 * Math.sqrt(t), NOSE_INK);
+  taper(ctx, quad([310.6, 339.4], [306.8, 342.4], [305.4, 345.6]), (t) => 1.9 + 0.9 * t, HOOK_INK);
+  taper(ctx, quad([305.3, 345.4], [307.2, 348.6], [310.6, 350.8]), (t) => 2.9 - 2.3 * t * t, HOOK_INK);
   // 4. tip highlight
   const h = cp(317.2, 332);
   ctx.fillStyle = NOSE_HI;
@@ -121,31 +136,78 @@ export function drawNoseTip(ctx) {
   taper(ctx, quad([322.3, 348.3], [325.5, 343.6], [330, 347.6]), (t) => 0.5 + 1.9 * Math.sin(Math.PI * t), NOSE_INK);
 }
 
-/** Front-view nose: a group of two decals on the nose surface ('nose:front' and 'nose:tip'). */
+/** 3/4 view from the tick side (+yaw): the far side of the nose (where the front wedge lives) is hidden behind the
+ *  ridge, so the nose would vanish. This draws the nose's side plane as a 2-tone shadow strip just inside the
+ *  ridge on the near side, widening to the tip, plus a shadow under the tip. Clean anime cheat, 3/4 only. */
+export function drawNoseQ34(ctx) {
+  ctx.clearRect(0, 0, PX_W, PX_H);
+  // stays on the front-facing bridge side: below y ~347 the patch lands on the tip's underside, which a front
+  // projection smears into streaks at 3/4
+  const strip = () => {
+    ctx.beginPath();
+    ctx.moveTo(...cp(316.4, 312));
+    ctx.quadraticCurveTo(...cp(318.6, 328), ...cp(321.6, 339.5));
+    ctx.quadraticCurveTo(...cp(322.4, 345), ...cp(317, 346.5));
+    ctx.quadraticCurveTo(...cp(315.6, 332), ...cp(316.4, 312));
+  };
+  ctx.fillStyle = SKIN_SH; strip(); ctx.fill();
+  ctx.save(); strip(); ctx.clip();
+  ctx.fillStyle = NOSE_SH2; // darker toward the tip, boundary a soft diagonal curve
+  ctx.beginPath();
+  ctx.moveTo(...cp(314, 336)); ctx.quadraticCurveTo(...cp(317, 337), ...cp(319.4, 342.5));
+  ctx.lineTo(...cp(319.4, 350)); ctx.lineTo(...cp(314, 350)); ctx.closePath(); ctx.fill();
+  ctx.restore();
+}
+
+/** Front-view nose: decals on the nose surface ('nose:cover', 'nose:front', 'nose:tip', 'nose:q34'). */
 export function buildNose() {
   const g = new THREE.Group();
   g.name = 'nose';
   if (NO_NOSE || (typeof location !== 'undefined' && location.search.includes('nodecal'))) return g; // debug flags
-  const geo = conformPatch(0, NOSE_PATCH.cy, NOSE_PATCH.w, NOSE_PATCH.h, 54, 78, 0.001);
-  const tf = makeCanvasTex(PX_W, PX_H); drawNoseFront(tf.ctx);
-  const tt = makeCanvasTex(PX_W, PX_H); drawNoseTip(tt.ctx);
-  g.add(premult(decal('nose:front', geo, tf.tex, 0)), premult(decal('nose:tip', geo, tt.tex, 1)));
+  const geo = frontPatch(NOSE_PATCH.cy, NOSE_PATCH.w, NOSE_PATCH.h, 60, 88, 0.001);
+  const parts = [['nose:cover', drawNoseCover], ['nose:q34', drawNoseQ34], ['nose:front', drawNoseFront], ['nose:tip', drawNoseTip]];
+  parts.forEach(([name, draw], i) => {
+    const t = makeCanvasTex(PX_W, PX_H); draw(t.ctx);
+    const m = new THREE.Mesh(geo, decalShader(t.tex, i));
+    m.name = name;
+    m.renderOrder = 10 + i;
+    m.userData.setFade = (f) => { m.material.uniforms.uFade.value = f; m.visible = f > 0.001; };
+    g.add(m);
+  });
   return g;
 }
 
-/** Premultiplied-alpha decal: no dark fringe where the drawing fades to transparent (mipmaps of a straight-alpha
- *  canvas mix in the black of empty texels). Fade with setFade(), not material.opacity. */
-function premult(m) {
-  const mat = m.material;
-  mat.map.premultiplyAlpha = true;
-  mat.map.needsUpdate = true;
-  mat.blending = THREE.CustomBlending;
-  mat.blendSrc = THREE.OneFactor;
-  mat.blendDst = THREE.OneMinusSrcAlphaFactor;
-  mat.blendSrcAlpha = THREE.OneFactor;
-  mat.blendDstAlpha = THREE.OneMinusSrcAlphaFactor;
-  m.userData.setFade = (f) => { mat.color.setRGB(f, f, f, THREE.SRGBColorSpace); mat.opacity = f; }; // sRGB: blending happens on sRGB output
-  return m;
+/** Like decal.js conformPatch, but offset along +Z (the view axis) instead of the normal: on the steep bridge sides a
+ *  normal lift slides the drawing sideways in the front view. */
+function frontPatch(cy, w, h, segX, segY, lift) {
+  const geo = new THREE.PlaneGeometry(w, h, segX, segY);
+  const pos = geo.attributes.position;
+  for (let i = 0; i < pos.count; i++) {
+    const x = pos.getX(i), y = cy + pos.getY(i);
+    const hit = rayHit(sdfHead, [x, y, 0.25], [0, 0, -1], 0.5, 0.0005);
+    pos.setXYZ(i, x, y, hit ? hit[2] + lift : 0);
+  }
+  geo.computeVertexNormals();
+  return geo;
+}
+
+/** Decal material that composites exactly like the canvas: the texture stays in sRGB and premultiplied (no
+ *  colour-space round trip), the shader writes it straight to the sRGB canvas with premultiplied blending. Fixes
+ *  both the dark fringe of straight alpha mipmaps and the bright rim of decoding premultiplied sRGB. uFade fades it.
+ *  The page renders straight to the canvas (no post pass), so raw sRGB output is right. */
+function decalShader(tex, order) {
+  tex.colorSpace = THREE.NoColorSpace;
+  tex.premultiplyAlpha = true;
+  tex.needsUpdate = true;
+  return new THREE.ShaderMaterial({
+    uniforms: { map: { value: tex }, uFade: { value: 1 } },
+    vertexShader: 'varying vec2 vUv; void main() { vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+    fragmentShader: 'uniform sampler2D map; uniform float uFade; varying vec2 vUv; void main() { gl_FragColor = texture2D(map, vUv) * uFade; }',
+    transparent: true, depthWrite: false,
+    blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneMinusSrcAlphaFactor,
+    blendSrcAlpha: THREE.OneFactor, blendDstAlpha: THREE.OneMinusSrcAlphaFactor,
+    polygonOffset: true, polygonOffsetFactor: -2 - order, polygonOffsetUnits: -2 - order,
+  });
 }
 
 /** Per frame. yaw in deg (head space; + = camera on the character's left, the nostril-tick side). Fades the decals
@@ -156,9 +218,18 @@ const FORCE_FADE = typeof location !== 'undefined' ? new URLSearchParams(locatio
 export function updateNoseForCamera(nose, yaw) {
   const ay = Math.abs(yaw);
   if (FORCE_FADE !== null) { for (const d of nose.children) d.userData.setFade(parseFloat(FORCE_FADE)); return 0; }
-  for (const d of nose.children) {
-    if (d.name === 'nose:front') d.userData.setFade(1 - smooth(16, 34, ay));
-    else d.userData.setFade(yaw >= 0 ? 1 - smooth(48, 62, ay) : 1 - smooth(12, 26, ay));
-  }
-  return 1.25 * smooth(16, 36, ay) + (1 / 0.55 - 1.25) * smooth(45, 80, ay);
+  const pos = yaw >= 0;
+  const fade = {
+    'nose:cover': 1 - smooth(14, 30, ay),
+    // +yaw: the wedge side turns away, so the front drawing hands over to the q34 strip; -yaw: the wedge faces the
+    // camera, keep it until the profile
+    'nose:front': pos ? 1 - smooth(18, 34, ay) : 1 - smooth(32, 48, ay),
+    'nose:q34': pos ? smooth(16, 32, ay) * (1 - smooth(58, 72, ay)) : 0,
+    'nose:tip': pos ? 1 - smooth(52, 66, ay) : 1 - smooth(12, 26, ay),
+  };
+  for (const d of nose.children) d.userData.setFade(fade[d.name]);
+  // nose ink: none in front; at 3/4 ~1.25x the head line (the nose line carries the 3/4 nose); exactly the head
+  // line in profile so the nose outline matches the face outline
+  const u34 = 1.25 / 0.55, uSide = 1 / 0.55;
+  return u34 * smooth(12, 32, ay) + (uSide - u34) * smooth(55, 80, ay);
 }

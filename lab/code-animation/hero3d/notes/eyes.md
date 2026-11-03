@@ -55,3 +55,21 @@ Files: `src/parts/head/eyes.js` (all canvas drawing, placement, profile swap). `
   `lookLeft`, `lookUp`. At lookUp the highlights tuck partly under the lash (fine, but a gaze-aware highlight
   offset would read cleaner).
 - The front-to-profile swap at 60 deg is not tested between faceq34 and faceside (no snap view there).
+
+# Round 4 (judge-r3: both eyes 7.5, same-boy 3/4 at 6)
+- Removed both flat brown bars: the under-eye skin-shadow band is gone; the soft crease band is now one thin dark
+  line (#5a2e1c, 1 mm) hugging the lash over the outer two thirds.
+- Lower lid open: thin line from the outer corner that fades to transparent before the inner corner (gradient
+  stroke). The tear-duct tick is gone, so the inner corner is open, as in the master.
+- Iris raised (centre -0.035 h) so the lash covers the top 10 to 15%. Highlights moved down to stay visible.
+- Brown iris radius 0.305 w (7% bigger than gold's 0.285). Iris look per eye in `IRIS_LOOK` (incl. radius).
+- Gold deeper amber (#7c3500 top, #eea414/#f7bd22 below); brown darker, warmer. Flecks jittered in angle, width,
+  length and strength (fixed pseudo-random), softer alpha.
+- Outer lash wedge 20% heavier (tOut 0.16 h). Three short tapered lash strokes rise off the lash at the inner upper
+  corner (sampled on the lid curve, hidden below open 0.5).
+- 3/4 far eye: `updateEyeForCamera` sets `far` (0 front .. 1 at 40 deg round to the other side, quantized to 0.05
+  so the canvas only redraws on change). The far eye is drawn squeezed 22% and shifted 0.3 eye widths toward the
+  nose (`FAR_EYE`, `applyFar`), so the whole gold eye sits inside the face in faceq34. A polygon-offset depth pull
+  was tried first and did not help (the eye is cut by the silhouette, not hidden behind geometry).
+- Still blocking the 3/4 gold eye: a hair fringe strand crosses its middle in faceq34 (hair is parked; the brief
+  says hair never covers the gold eye).

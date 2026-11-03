@@ -41,3 +41,11 @@ File: `src/parts/head/brows.js` (only file owned). head.js calls `buildBrow(side
 - Animate the brow by calling `userData.set({ bend, lift, arch })` (each call redraws a 512x360 canvas;
   cheap, but throttle to twos like the mouth). Do NOT animate `position.y` without calling set(): the mesh is
   reset to 0 and the lift lives in the drawing.
+
+## Round 4 (judge-r3: left 8, right 8.5)
+- Colour: brows now `#070707` (the master's brows sample #040405 to #080908), darker than the shared line ink.
+- Both: inner head blunt (short near-vertical end INNER_TOP -> INNER_BOT), body about 20 to 25% thicker than the
+  trace (thickness scaled about a traced centre line, fading to 1 over the tail so only the tail tapers), tail
+  bent down 2.5 px.
+- Gold side (picture left): outer end pulled in 19 master px (about 33 px in the 1080 frame), same arch as the
+  brown brow now (drop only 3 to 3.5 px, thickness 1.12). Expressions, 3/4 and side rechecked (`shots/brows4-*`).
