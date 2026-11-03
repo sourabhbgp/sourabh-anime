@@ -73,3 +73,12 @@ Files: `src/parts/head/eyes.js` (all canvas drawing, placement, profile swap). `
   was tried first and did not help (the eye is cut by the silhouette, not hidden behind geometry).
 - Still blocking the 3/4 gold eye: a hair fringe strand crosses its middle in faceq34 (hair is parked; the brief
   says hair never covers the gold eye).
+
+# Round 5 (judge-r4: gold 8, brown 8.5)
+- Inner-corner lashes: short wedges with a wide base sunk into the lash along the lid curve, uneven sizes.
+- Lower line fades from about 45% to 80% of the eye width. The false dark line left along the gold eye's inner third
+  was probably texture filtering on the white's edge (white into transparent black), not the stroke; a skin-coloured
+  soft fringe under the white removed it.
+- Upper lid flattened over the iris (control points -0.45/-0.63 and 0.4/-0.62), so the lash cuts the iris top with a
+  visibly straight edge. The arch used to follow the iris curve, so it looked fully round even though about 10%
+  was already covered. Highlights moved down again so the lid does not clip them.

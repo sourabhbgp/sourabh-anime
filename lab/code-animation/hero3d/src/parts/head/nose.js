@@ -4,6 +4,7 @@
 // noseSDF(); head.js's skull build calls noseInkMask().
 import * as THREE from 'three';
 import { makeCanvasTex, hex, SKIN, SKIN_SH, smooth } from './decal.js';
+import { COLORS } from '../../spec.js';
 import { smin, ellipsoid, capsule, sdfHead, rayHit } from './sdf.js';
 
 const NO_NOSE = typeof location !== 'undefined' && location.search.includes('nonose'); // debug: ?nonose
@@ -52,13 +53,20 @@ const PX_W = 216, PX_H = Math.round((PX_W * NOSE_PATCH.h) / NOSE_PATCH.w);
 const PXS = PX_W / (NOSE_PATCH.w / M_PER_PX); // canvas px per master px
 const NOSE_INK = hex(0x2c170c); // master edge line ~ (68,38,20) with a near-black core
 const NOSE_HI = hex(0xf2c6a0);  // master tip highlight ~ (245,200,163)
-const NOSE_SH2 = hex(0x8c4f31); // second, darker wedge tone toward the tip
+const NOSE_SH2 = hex(0x8c4f31); // darker wedge tone at the tip end of the ramp
+const BRIDGE_INK = hex(0x472613); // mid bridge: dark brown (top of the line is COLORS.lineSkin), never black on skin
 const HOOK_INK = hex(0x1c0e08); // the bold tip hook: near black, like the master
 
 /** Canvas point for a master-image pixel. */
 function cp(px, py) {
   const { w, h, cy } = NOSE_PATCH;
   return [((MX(px) + w / 2) / w) * PX_W, ((cy + h / 2 - MY(py)) / h) * PX_H];
+}
+/** Canvas linear gradient between two master-px points; stops = [[offset, colour], ...]. */
+function ramp(ctx, p0, p1, stops) {
+  const g = ctx.createLinearGradient(...cp(...p0), ...cp(...p1));
+  for (const [o, c] of stops) g.addColorStop(o, c);
+  return g;
 }
 /** Quadratic bezier through master px points p0, c, p1, sampled n times. */
 function quad(p0, c, p1, n = 18) {
@@ -93,8 +101,8 @@ function taper(ctx, pts, wf, color) {
 export function drawNoseCover(ctx) {
   ctx.clearRect(0, 0, PX_W, PX_H);
   const c = cp(312, 340);
-  const g = ctx.createRadialGradient(0, 0, 0, 0, 0, 20 * PXS);
-  g.addColorStop(0, SKIN); g.addColorStop(0.6, SKIN); g.addColorStop(1, 'rgba(214,148,103,0)');
+  const g = ctx.createRadialGradient(0, 0, 0, 0, 0, 26 * PXS);
+  g.addColorStop(0, SKIN); g.addColorStop(0.85, SKIN); g.addColorStop(1, 'rgba(214,148,103,0)');
   ctx.save(); ctx.translate(c[0], c[1]); ctx.scale(0.8, 1.2);
   ctx.fillStyle = g; ctx.fillRect(-PX_W, -PX_H, 2 * PX_W, 2 * PX_H); ctx.restore();
 }
@@ -103,8 +111,8 @@ export function drawNoseCover(ctx) {
  *  hook, the tip highlight. */
 export function drawNoseFront(ctx) {
   ctx.clearRect(0, 0, PX_W, PX_H);
-  // 2. shadow wedge (2 tones): a thin point starting below the brow line, widest at the nostril wing, closing into
-  //    the hook; the lower half (toward the tip) is a darker tone.
+  // 2. shadow wedge: a thin point starting below the brow line, widest at the nostril wing, closing into the hook;
+  //    one soft ramp from skin shadow to the darker tone at the tip.
   const wedge = () => {
     ctx.beginPath();
     ctx.moveTo(...cp(310.8, 307));
@@ -113,15 +121,10 @@ export function drawNoseFront(ctx) {
     ctx.quadraticCurveTo(...cp(306.5, 342.3), ...cp(310.5, 339.6));
     ctx.quadraticCurveTo(...cp(311.5, 322), ...cp(310.8, 307));
   };
-  ctx.fillStyle = SKIN_SH; wedge(); ctx.fill();
-  ctx.save(); wedge(); ctx.clip();
-  ctx.fillStyle = NOSE_SH2;
-  ctx.beginPath();
-  ctx.moveTo(...cp(312, 327)); ctx.quadraticCurveTo(...cp(302, 333), ...cp(296, 345));
-  ctx.lineTo(...cp(296, 350)); ctx.lineTo(...cp(313, 350)); ctx.closePath(); ctx.fill();
-  ctx.restore();
+  ctx.fillStyle = ramp(ctx, [307, 320], [305, 346], [[0, SKIN_SH], [1, NOSE_SH2]]); wedge(); ctx.fill();
   // 3. edge line: hairline at the top, firmer down the bridge, then a short bold hook at the tip with a soft tail
-  taper(ctx, quad([310.9, 313], [311.3, 328], [310.5, 340]), (t) => 0.7 + 1.6 * Math.sqrt(t), NOSE_INK);
+  const bridgeInk = ramp(ctx, [311, 313], [311, 340], [[0, hex(COLORS.lineSkin)], [0.55, BRIDGE_INK], [1, NOSE_INK]]);
+  taper(ctx, quad([310.9, 313], [311.3, 328], [310.5, 340]), (t) => 0.7 + 1.6 * Math.sqrt(t), bridgeInk);
   taper(ctx, quad([310.6, 339.4], [306.8, 342.4], [305.4, 345.6]), (t) => 1.9 + 0.9 * t, HOOK_INK);
   taper(ctx, quad([305.3, 345.4], [307.2, 348.6], [310.6, 350.8]), (t) => 2.9 - 2.3 * t * t, HOOK_INK);
   // 4. tip highlight
@@ -150,13 +153,7 @@ export function drawNoseQ34(ctx) {
     ctx.quadraticCurveTo(...cp(322.4, 345), ...cp(317, 346.5));
     ctx.quadraticCurveTo(...cp(315.6, 332), ...cp(316.4, 312));
   };
-  ctx.fillStyle = SKIN_SH; strip(); ctx.fill();
-  ctx.save(); strip(); ctx.clip();
-  ctx.fillStyle = NOSE_SH2; // darker toward the tip, boundary a soft diagonal curve
-  ctx.beginPath();
-  ctx.moveTo(...cp(314, 336)); ctx.quadraticCurveTo(...cp(317, 337), ...cp(319.4, 342.5));
-  ctx.lineTo(...cp(319.4, 350)); ctx.lineTo(...cp(314, 350)); ctx.closePath(); ctx.fill();
-  ctx.restore();
+  ctx.fillStyle = ramp(ctx, [317, 322], [318, 346], [[0, SKIN_SH], [1, NOSE_SH2]]); strip(); ctx.fill();
 }
 
 /** Front-view nose: decals on the nose surface ('nose:cover', 'nose:front', 'nose:tip', 'nose:q34'). */
@@ -168,7 +165,10 @@ export function buildNose() {
   const parts = [['nose:cover', drawNoseCover], ['nose:q34', drawNoseQ34], ['nose:front', drawNoseFront], ['nose:tip', drawNoseTip]];
   parts.forEach(([name, draw], i) => {
     const t = makeCanvasTex(PX_W, PX_H); draw(t.ctx);
-    const m = new THREE.Mesh(geo, decalShader(t.tex, i));
+    // Front drawings get a 12 mm depth-only bias: the skull's triangles and the hair cap bulge above the true surface
+    // beside the bridge and cut a thin light seam into the drawing. Depth only, so nothing slides at any yaw, and a
+    // hand in front of the face still hides the nose. The 3/4 strip has none: the ridge must hide its far part.
+    const m = new THREE.Mesh(geo, decalShader(t.tex, i, name === 'nose:q34' ? 0 : 0.012));
     m.name = name;
     m.renderOrder = 10 + i;
     m.userData.setFade = (f) => { m.material.uniforms.uFade.value = f; m.visible = f > 0.001; };
@@ -195,13 +195,20 @@ function frontPatch(cy, w, h, segX, segY, lift) {
  *  colour-space round trip), the shader writes it straight to the sRGB canvas with premultiplied blending. Fixes
  *  both the dark fringe of straight alpha mipmaps and the bright rim of decoding premultiplied sRGB. uFade fades it.
  *  The page renders straight to the canvas (no post pass), so raw sRGB output is right. */
-function decalShader(tex, order) {
+function decalShader(tex, order, bias) {
   tex.colorSpace = THREE.NoColorSpace;
   tex.premultiplyAlpha = true;
   tex.needsUpdate = true;
   return new THREE.ShaderMaterial({
-    uniforms: { map: { value: tex }, uFade: { value: 1 } },
-    vertexShader: 'varying vec2 vUv; void main() { vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+    uniforms: { map: { value: tex }, uFade: { value: 1 }, uBias: { value: bias } },
+    vertexShader: `varying vec2 vUv; uniform float uBias;
+      void main() {
+        vUv = uv;
+        vec4 mv = modelViewMatrix * vec4(position, 1.0);
+        gl_Position = projectionMatrix * mv;
+        vec4 near = projectionMatrix * (mv + vec4(0.0, 0.0, uBias, 0.0)); // same point uBias closer: take its depth only
+        gl_Position.z = near.z / near.w * gl_Position.w;
+      }`,
     fragmentShader: 'uniform sampler2D map; uniform float uFade; varying vec2 vUv; void main() { gl_FragColor = texture2D(map, vUv) * uFade; }',
     transparent: true, depthWrite: false,
     blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneMinusSrcAlphaFactor,

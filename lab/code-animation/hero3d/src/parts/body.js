@@ -4,7 +4,7 @@
 import * as THREE from 'three';
 import { inked, flat } from '../toon.js';
 import { ANCHORS as A, COLORS, LINE } from '../spec.js';
-import { loft, smoothLoft, blob, mirrorX, strokeGeo, taperStroke, bumpGeo, Curve1D } from './body/geo.js';
+import { loft, smoothLoft, blob, mirrorX, strokeGeo, taperStroke, bumpGeo, softPatch, softMaterial, Curve1D } from './body/geo.js';
 import { buildHandL } from './body/hand.js';
 import { buildShoeL } from './body/shoe.js';
 
@@ -12,8 +12,6 @@ const V = (a) => new THREE.Vector3(...a);
 const DOWN = new THREE.Vector3(0, -1, 0);
 const INK = flat(COLORS.line);
 const SKIN_INK = flat(COLORS.lineSkin); // interior skin lines: neck, collarbones (shared line-art colour)
-const SKIN_NOTCH = 0x9c5a37;
-const TEE_SOFT = flat(0x2b3c6b); // lighter navy for soft fold strokes on the tee
 
 // A joint Group placed at a world anchor under parent (parent world matrix must be current).
 function joint(name, parent, world) {
@@ -70,12 +68,15 @@ const TEE_Z = -0.012;
 // Round crew neckline matched to the master: sides at y ~1.404, front ~5.6 cm lower (U shape seen from the front).
 const NECK_Y = 1.404, NECK_DIP = 0.07;
 const neckDip = (k) => (th) => -NECK_DIP * k * Math.max(0, Math.sin(th)) ** 1.15;
+// Top of the tee: tucked under the band at the front, lifted at the sides and back so the shoulder line runs
+// straight into the collar with no bump.
+const sideLift = (k, lift) => (th) => neckDip(k)(th) + lift * (1 - Math.min(1, Math.max(0, Math.sin(th)) / 0.35)) ** 2;
 function teeStations() {
   const z = TEE_Z;
   return [
     { y: 1.366, pole: true, z, dy: neckDip(1) },
-    { y: 1.389, rx: 0.098, rz: 0.088, rz2: 0.089, z, dy: neckDip(1) }, // neck opening (tucked under the collar)
-    { y: 1.384, rx: 0.127, rz: 0.094, rz2: 0.097, z, dy: neckDip(0.97) },
+    { y: 1.389, rx: 0.098, rz: 0.088, rz2: 0.089, z, dy: sideLift(1, 0.013) }, // neck opening (tucked under the collar)
+    { y: 1.384, rx: 0.127, rz: 0.094, rz2: 0.097, z, dy: sideLift(0.97, 0.012) },
     { y: 1.378, rx: 0.172, rz: 0.102, rz2: 0.106, z, n: 2.15, dy: neckDip(1.03) },
     { y: 1.36, rx: 0.204, rz: 0.108, rz2: 0.112, z, n: 2.25, dy: neckDip(0.914) },
     { y: 1.338, rx: 0.222, rz: 0.112, rz2: 0.115, z, n: 2.35, dy: neckDip(0.714) },
@@ -130,25 +131,55 @@ function teeAt(x, y, side = 1, off = 0.003) {
 // Ink fold lines on the tee: armpit pulls and a few hem folds (drawn, anime style).
 // Soft lighter-navy fold strokes near the collar and shoulders (master), snapped onto the real tee surface.
 function teeSoftFolds(teeWorld) {
-  const probe = new THREE.Mesh(teeWorld, new THREE.MeshBasicMaterial({ side: THREE.DoubleSide }));
+  // Raycast probes hold only the upper tee on one side (front or back): full-mesh rays made page load too slow.
+  const probeFor = (side) => {
+    const pos = teeWorld.attributes.position, ix = teeWorld.index.array, keep = [];
+    for (let i = 0; i < ix.length; i += 3) {
+      const v = ix[i];
+      if (pos.getY(v) > 1.17 && pos.getZ(v) * side > -0.02) keep.push(ix[i], ix[i + 1], ix[i + 2]);
+    }
+    const g = new THREE.BufferGeometry();
+    g.setAttribute('position', pos);
+    g.setIndex(keep);
+    return new THREE.Mesh(g, new THREE.MeshBasicMaterial({ side: THREE.DoubleSide }));
+  };
+  const probes = { 1: probeFor(1), '-1': probeFor(-1) };
   const rc = new THREE.Raycaster();
   const onTee = (x, y, side) => {
     rc.set(new THREE.Vector3(x, y, side * 1), new THREE.Vector3(0, 0, -side));
-    const hit = rc.intersectObject(probe)[0];
+    const hit = rc.intersectObject(probes[side])[0];
     if (!hit) return null;
     return hit.point.addScaledVector(new THREE.Vector3(0, 0, side), 0.0016).toArray();
   };
+  // A short curved soft fold: sampled along a curve, painted on the surface, alpha fades across and along it.
   const L = [];
-  const S = (pts, side, r) => {
-    const q = pts.map(([x, y]) => onTee(x, y, side));
-    if (q.every(Boolean)) L.push(taperStroke(q, r));
+  const F = (ctrl, side, w, hex, alpha) => {
+    const curve = new THREE.CatmullRomCurve3(ctrl.map(([x, y]) => new THREE.Vector3(x, y, 0)));
+    const rows = [], n = 16;
+    for (let i = 0; i <= n; i++) {
+      const t = i / n, p = curve.getPoint(t), tg = curve.getTangent(t);
+      const body = Math.sin(Math.PI * t ** 0.8) ** 0.8; // fat near the start, long thin tail
+      const hw = w * Math.max(0.1, body), row = [];
+      for (const [j, a] of [[-1, 0], [-0.4, 0.75], [0, 1], [0.4, 0.75], [1, 0]]) {
+        const q = onTee(p.x - tg.y * hw * j, p.y + tg.x * hw * j, side);
+        if (!q) return;
+        row.push([...q, a * alpha * body]);
+      }
+      rows.push(row);
+    }
+    L.push(softPatch(rows, hex));
   };
-  for (const s of [1, -1]) {
-    S([[s * 0.118, 1.372], [s * 0.15, 1.35], [s * 0.182, 1.322]], 1, 0.0024);
-    S([[s * 0.1, 1.345], [s * 0.125, 1.31], [s * 0.148, 1.282]], 1, 0.002);
-    S([[s * 0.055, 1.3], [s * 0.066, 1.27], [s * 0.074, 1.245]], 1, 0.0017);
-    S([[s * 0.12, 1.372], [s * 0.155, 1.345], [s * 0.18, 1.315]], -1, 0.0022);
-  }
+  const LITE = 0x31447a, DARK = COLORS.tee[1];
+  // Front, picture right (his left): radiate from the collar and the shoulder seam. Deliberately not mirrored.
+  F([[0.116, 1.352], [0.142, 1.342], [0.165, 1.318], [0.176, 1.288]], 1, 0.0062, LITE, 0.9);
+  F([[0.142, 1.292], [0.152, 1.268], [0.15, 1.238]], 1, 0.0052, DARK, 0.85);
+  F([[0.08, 1.292], [0.094, 1.276], [0.098, 1.254]], 1, 0.004, LITE, 0.7);
+  // Front, picture left (his right).
+  F([[-0.112, 1.34], [-0.15, 1.33], [-0.178, 1.3], [-0.19, 1.262]], 1, 0.0066, LITE, 0.9);
+  F([[-0.122, 1.285], [-0.142, 1.255], [-0.146, 1.208]], 1, 0.0056, DARK, 0.85);
+  // Back.
+  F([[0.1, 1.372], [0.14, 1.352], [0.168, 1.316]], -1, 0.0058, LITE, 0.7);
+  F([[-0.11, 1.366], [-0.135, 1.345], [-0.15, 1.3], [-0.152, 1.27]], -1, 0.0052, LITE, 0.6);
   return L;
 }
 
@@ -156,13 +187,12 @@ function teeFolds() {
   // Tapered ink lines riding just beside each big fold ridge (shadow side), anime style.
   const L = [];
   const T = (pts, side, r, off = 0.0085) => L.push(taperStroke(pts.map(([x, y]) => teeAt(x, y, side, off)), r));
-  for (const s of [1, -1]) {
-    T([[s * 0.17, 1.285], [s * 0.125, 1.18], [s * 0.088, 1.09]], 1, 0.0019);
-    T([[s * 0.178, 1.218], [s * 0.15, 1.17], [s * 0.128, 1.14]], 1, 0.0016);
-    T([[s * 0.142, 0.875], [s * 0.136, 0.94], [s * 0.132, 0.99]], 1, 0.0017);
-    T([[s * 0.16, 1.275], [s * 0.11, 1.16], [s * 0.07, 1.06]], -1, 0.0017);
-    T([[s * 0.138, 0.875], [s * 0.13, 0.97]], -1, 0.0015);
-  }
+  T([[0.178, 1.214], [0.163, 1.196], [0.15, 1.168]], 1, 0.0013);
+  T([[-0.18, 1.2], [-0.158, 1.186], [-0.146, 1.15], [-0.142, 1.13]], 1, 0.0014);
+  T([[0.142, 0.875], [0.136, 0.925], [0.128, 0.965]], 1, 0.0015);
+  T([[-0.146, 0.875], [-0.14, 0.905]], 1, 0.0013);
+  T([[0.138, 0.875], [0.128, 0.945]], -1, 0.0013);
+  T([[-0.13, 0.875], [-0.126, 0.91]], -1, 0.0012);
   T([[0.05, 0.875], [0.052, 0.93]], 1, 0.0013, 0.0075);
   return L;
 }
@@ -179,10 +209,44 @@ function sleeveSeamGeo() {
   return taperStroke(pts, 0.0013);
 }
 
+const collarDy = (th) => neckDip(1)(th) + 0.007 * Math.max(0, -Math.sin(th)); // back sits higher: shorter neck in profile
+
+// Thin darker inner edge on the far side of the band, seen beside the neck (master).
+function collarBackEdgeGeo() {
+  const y = NECK_Y, n = 48;
+  const pos = [], idx = [];
+  for (let i = 0; i <= n; i++) {
+    const th = Math.PI + 0.12 + (i / n) * (Math.PI - 0.24);
+    const h = 0.0075 * Math.sin((i / n) * Math.PI) ** 0.5;
+    const top = y + 0.0072 + collarDy(th);
+    for (const [yy, r] of [[top, 0.955], [top - h, 0.965]]) {
+      pos.push(Math.cos(th) * 0.09 * r, yy, TEE_Z + Math.sin(th) * 0.081 * r);
+    }
+  }
+  for (let i = 0; i < n; i++) { const a = i * 2; idx.push(a, a + 1, a + 2, a + 2, a + 1, a + 3); }
+  const g = new THREE.BufferGeometry();
+  g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+  g.setIndex(idx);
+  return g;
+}
+
+// One continuous ink line where the band meets the tee on the front half (the shell alone leaves gaps there:
+// the tee rises over it at the sides and a sliver of navy shows between band and shell lower down).
+function collarEdgeInk() {
+  const pts = [];
+  for (let i = 0; i <= 64; i++) {
+    const th = -0.02 + (i / 64) * (Math.PI + 0.04);
+    const f = Math.min(1, Math.max(0, Math.sin(th)) / 0.35); // 0 at the sides, 1 across the front
+    const up = 0.006 * (1 - f) ** 2;
+    pts.push([Math.cos(th) * 0.1068, NECK_Y - 0.0095 - 0.0052 * f + neckDip(1)(th) + up, TEE_Z + Math.sin(th) * 0.0975]);
+  }
+  return taperStroke(pts, 0.0008, { tubular: 96 });
+}
+
 function collarGeo() {
   // Mustard ribbed crew band matched to the master: a sloped band, one smooth U from the front, even width.
   const z = TEE_Z, y = NECK_Y;
-  const dy = (th) => neckDip(1)(th) - 0.003 * Math.max(0, -Math.sin(th)); // back tucks a little lower (no inner double edge)
+  const dy = collarDy;
   const rib = (th) => 1 + 0.0025 * Math.cos(th * 56); // ribbing kept very subtle: clean edges like the master
   return loft([
     { y: y + 0.007, rx: 0.088, rz: 0.079, z, dy },
@@ -202,12 +266,12 @@ const NECK_ST = [
   { y: 1.32, rx: 0.088, rz: 0.062, z: -0.016 },
   { y: 1.35, rx: 0.092, rz: 0.066, z: -0.014, n: 2.2 },
   { y: 1.378, rx: 0.092, rz: 0.064, z: -0.012, n: 2.1 },
-  { y: 1.396, rx: 0.084, rz: 0.058, z: -0.01 },
-  { y: 1.406, rx: 0.07, rz: 0.053, z: -0.009 },
-  { y: 1.418, rx: 0.058, rz: 0.05, z: -0.008 },
-  { y: 1.435, rx: 0.052, rz: 0.048, z: -0.006 },
-  { y: 1.46, rx: 0.049, rz: 0.046, z: -0.005 },
-  { y: 1.49, rx: 0.041, rz: 0.04, z: -0.005 },
+  { y: 1.396, rx: 0.084, rz: 0.056, z: -0.01 },
+  { y: 1.406, rx: 0.068, rz: 0.05, z: -0.009 },
+  { y: 1.418, rx: 0.053, rz: 0.046, z: -0.008 },
+  { y: 1.435, rx: 0.047, rz: 0.043, z: -0.006 },
+  { y: 1.46, rx: 0.044, rz: 0.041, z: -0.005 },
+  { y: 1.49, rx: 0.037, rz: 0.036, z: -0.005 },
   { y: 1.505, pole: true },
 ];
 const neckWorldGeo = () => smoothLoft(NECK_ST, { seg: 40, step: 0.004 });
@@ -224,22 +288,24 @@ function neckAt(x, y, off = 0.0015) {
 function neckInk() {
   const L = [];
   for (const s of [1, -1]) {
-    L.push(taperStroke([[0.04, 1.418], [0.026, 1.39], [0.008, 1.36]].map(([x, y]) => neckAt(s * x, y, 0.0012)), 0.0011));
+    L.push(taperStroke([[0.036, 1.418], [0.023, 1.39], [0.0065, 1.358]].map(([x, y]) => neckAt(s * x, y, 0.0012)), 0.0011));
     L.push(taperStroke([[0.068, 1.374], [0.046, 1.37], [0.022, 1.365]].map(([x, y]) => neckAt(s * x, y, 0.0012)), 0.001));
   }
   return L;
 }
-// Small dark jugular-notch shadow where the neck lines meet above the collar (a soft rounded triangle).
+// Soft vertical teardrop shadow at the throat, between the lower ends of the neck lines; fades out at its edge.
 function notchGeo() {
-  const pts = [[0, 1.354], [0.0045, 1.36], [0.0025, 1.365], [0, 1.367], [-0.0025, 1.365], [-0.0045, 1.36]];
-  const pos = [...neckAt(0, 1.361, 0.0009)];
-  for (const [x, y] of pts) pos.push(...neckAt(x, y, 0.0009));
-  const idx = [];
-  for (let k = 1; k <= pts.length; k++) idx.push(0, k, (k % pts.length) + 1);
-  const g = new THREE.BufferGeometry();
-  g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
-  g.setIndex(idx);
-  return g;
+  const W = 0.0075, Hh = 0.0115, yc = 1.3625, rows = [];
+  for (let k = 0; k <= 6; k++) {
+    const sc = k / 6, a = 0.8 * (1 - sc * sc), row = [];
+    for (let i = 0; i <= 24; i++) {
+      const ph = (i / 24) * Math.PI * 2;
+      const x = sc * W * Math.sin(ph) * Math.abs(Math.sin(ph / 2));
+      row.push([...neckAt(x, yc + sc * Hh * Math.cos(ph), 0.0009), a]);
+    }
+    rows.push(row);
+  }
+  return softPatch(rows, COLORS.skin[1]);
 }
 
 function shortsSeatGeo() {
@@ -350,7 +416,7 @@ function buildArmL(chest) {
   mesh('upperArmSkinL', upper, upperArmSkinGeo(lenU), COLORS.skin);
   mesh('sleeveL', upper, sleeveGeo(), COLORS.tee);
   mesh('cuffL', upper, cuffGeo(), COLORS.teeTrim, LINE.body * 0.8);
-  const seam = new THREE.Mesh(sleeveSeamGeo(), INK); seam.name = 'sleeveSeamL'; upper.add(seam);
+  const seam = new THREE.Mesh(sleeveSeamGeo(), flat(COLORS.tee[1])); seam.name = 'sleeveSeamL'; upper.add(seam);
 
   const fore = joint('forearmL', upper, A.elbowL);
   const lenF = aim(fore, A.wristL);
@@ -407,7 +473,8 @@ export function buildBody() {
   const spine = joint('spine', pelvis, [0, 1.08, -0.01]);
   const teeWorld = teeGeo();
   mesh('tee', spine, local(teeWorld.clone(), spine), COLORS.tee, LINE.body * 0.72);
-  for (const g of teeSoftFolds(teeWorld)) { const m = new THREE.Mesh(local(g, spine), TEE_SOFT); m.name = 'teeSoftFold'; spine.add(m); }
+  const softMat = softMaterial();
+  for (const g of teeSoftFolds(teeWorld)) { const m = new THREE.Mesh(local(g, spine), softMat); m.name = 'teeSoftFold'; spine.add(m); }
   for (const g of teeFolds()) { const m = new THREE.Mesh(local(g, spine), INK); m.name = 'teeFoldInk'; spine.add(m); }
 
   const chest = joint('chest', spine, [0, 1.25, -0.01]);
@@ -416,9 +483,12 @@ export function buildBody() {
   // Neck geometry is authored with +Y up the neck; aim() points -Y at neckTop, so flip it.
   mesh('neckSkin', neck, local(neckWorldGeo(), neck), COLORS.skin, LINE.head);
   for (const g of neckInk()) { const m = new THREE.Mesh(local(g, neck), SKIN_INK); m.name = 'neckInk'; neck.add(m); }
-  const notch = new THREE.Mesh(local(notchGeo(), neck), flat(SKIN_NOTCH, { side: THREE.DoubleSide })); notch.name = 'neckNotch'; neck.add(notch);
+  const notch = new THREE.Mesh(local(notchGeo(), neck), softMaterial()); notch.name = 'neckNotch'; neck.add(notch);
   const collar = inked(local(collarGeo(), chest), COLORS.teeTrim, LINE.detail * 1.2, { threshold: -0.55 });
   collar.name = 'collar'; chest.add(collar);
+  const backEdge = new THREE.Mesh(local(collarBackEdgeGeo(), chest), flat(COLORS.teeTrim[1], { side: THREE.DoubleSide }));
+  backEdge.name = 'collarBackEdge'; chest.add(backEdge);
+  const edge = new THREE.Mesh(local(collarEdgeInk(), chest), INK); edge.name = 'collarEdgeInk'; chest.add(edge);
 
   const armL = buildArmL(chest);
   chest.add(mirrorTree(armL));

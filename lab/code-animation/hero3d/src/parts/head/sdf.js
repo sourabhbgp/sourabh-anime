@@ -29,18 +29,20 @@ export const HEAD_SHAPE = {
   // gently curved face plane: big sphere far behind the face
   facePlane: { c: [0, -0.03, -0.27], r: 0.373, k: 0.018 },
   jaw: { c: [0, -0.068, 0.022], r: [0.071, 0.06, 0.064] }, // round 3: wider cheeks (master overlay)
-  chin: { c: [0, -0.114, 0.06], r: [0.012, 0.014, 0.017] }, // round 4: small pointed chin, brought forward (profile)
+  chin: { c: [0, -0.12, 0.06], r: [0.018, 0.0145, 0.017] }, // round 5: mass only; the V cut below makes the point
   // jaw side line in front view: from below the ear to the chin
   // round 4: straight diagonals meeting in a V at the chin (judge: apex (555,788) in the 1080 match frame;
   // half-width 0.073 at mouth level)
-  jawLine: { top: [0.0863, -0.066], bottom: [0.002, -0.127], k: 0.008 },
+  // round 5: k is large near the cheek (one smooth curve from cheek into the straight jaw) and small at the chin
+  jawLine: { top: [0.0863, -0.068], bottom: [0.0, -0.1335], k: 0.005, kCheek: 0.026 },
   // jaw underside in side view: from chin rising toward the nape
-  under: { chin: [0.072, -0.128], slope: 0.74, k: 0.01 },
+  under: { chin: [0.072, -0.1345], slope: 0.74, k: 0.005 },
   // brow ridge: a soft shelf above the eyes so the profile has a step at the brow
   brow: { y: 0.03, h: 0.011, amt: 0.0035, w: 0.06 },
   // back of the jaw (ramus) and skull base: behind z = ramusZ the head only reaches down to floorY(x)
   // (low at the centre over the nape, at the ear bottom at the sides), so the profile shows a jaw angle under the ear
-  ramus: { z: -0.006, floorMid: -0.085, floorSide: -0.05, k: 0.008 },
+  // round 5: the side floor sits at the ear-lobe bottom and the corner is rounded (it showed a square notch)
+  ramus: { z: -0.006, floorMid: -0.085, floorSide: -0.066, k: 0.016 },
   neck: { a: [0, -0.06, -0.014], b: [0, -0.115, -0.012], r: 0.03, k: 0.01 },
 };
 
@@ -68,7 +70,7 @@ export function sdfFace(x, y, z) {
   let nx = ty - by, ny = -(tx - bx); // perpendicular, pointing out-down
   const nl = Math.hypot(nx, ny); nx /= nl; ny /= nl;
   const dj = (Math.abs(x) - bx) * nx + (y - by) * ny;
-  d = smax(d, dj, S.jawLine.k);
+  { const t = clamp((y + 0.105) / 0.04, 0, 1); d = smax(d, dj, S.jawLine.k + (S.jawLine.kCheek - S.jawLine.k) * t * t * (3 - 2 * t)); }
   // jaw underside (side view line chin -> nape)
   const { chin, slope } = S.under; // line: y = chin.y + (chin.z - z) * slope
   let uz = -slope, uy = -1; const ul = Math.hypot(uz, uy); uz /= ul; uy /= ul;
@@ -76,8 +78,9 @@ export function sdfFace(x, y, z) {
   const R = S.ramus;
   const ax = Math.abs(x), tt = clamp((ax - 0.032) / 0.024, 0, 1), sm = tt * tt * (3 - 2 * tt);
   const floorY = R.floorMid + (R.floorSide - R.floorMid) * sm;
-  const cut = Math.max(du, Math.min(R.z - z, floorY - y)); // >0 = removed
-  d = smax(d, cut, R.k);
+  // two separate cuts: the jaw floor stays crisp (chin point), the ramus corner under the ear is rounded
+  d = smax(d, du, S.under.k);
+  d = smax(d, Math.min(R.z - z, floorY - y), R.k);
   return d;
 }
 

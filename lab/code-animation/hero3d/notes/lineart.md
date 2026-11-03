@@ -67,3 +67,25 @@ current band is a stand-in.
 - Hair shade is procedural, not cast; in 3/4 it is right but the tips are not aligned with strands.
 - Face silhouette ink is still the head agent's uniform shell (see 1).
 - Self-score: line art 8 now (8.5 to 9 after the head shell adopts the shared ink), skin 8.
+
+# Round 5 (judge r4: skin 7.5, line art 8)
+
+Shots: `shots/line5-*.png` (match, face, faceq34, faceside, front).
+
+- Forehead: zigzag removed. One soft band along our fringe edge (`hairline` in toon.js, measured in the match frame),
+  colour `skinHairShade` 0x8f5635. If the hair is rebuilt, re-measure `hairline` or the band will not hug it.
+- Hue: NOT shifted. Skin-pixel means now equal the master exactly: whole face #d08e60 = #d08e60, lower face
+  #d59264 = #d59264 (hue 24.6). The "orange-peach" read comes from missing shading, not hue, so shading is what changed.
+- Neck: new cast shadow from toon.js on the neck mesh (wide V, soft edge). Neck mean #d39162 -> #c8865a, master #c17d53.
+  head.js `chinShadow` sits inside it and can be deleted if it shows an edge.
+- Cheeks: new outer-cheek shade, face only, gated by head-space normal so the side view stays clean. Narrow (about
+  8 px against the master's 25 px): wider versions left a smudge on the side-view cheek.
+- Face detection: toon.js treats a material as the face when applyFaceShadow has changed its cache key from 'toon5'.
+- Ink: `lightThin` 0.2 (0.4 made the lit jaw vanish), `underBoost` 0.75 with a wider range. Rows 740/770: 6 px, master 3 to 7.
+
+Still needed in part files:
+- faceShadow.js: the picture-left cheek shadow is a hard band (temple L #bb7a4f, master #ce895b), with a light stripe
+  beside it. Soften the edge (`smoothstep(0.45, 0.55, ...)`) and narrow the band (`1 - pow(u, 9)`).
+- head.js: jaw corner is still thin (row 700: 2 px, master 4 to 5). `aLine` or the `LINE.head * 0.55` factor limits it.
+- Still black on skin: eyes.js crease and lower-lid strokes (`INK`), nose.js bridge top (`NOSE_INK` 0x2c170c) and
+  `HOOK_INK`, mouth.js (`INK`, fine: master mouth is near black). ears.js still imports `INK` but no longer uses it.

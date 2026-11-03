@@ -41,8 +41,8 @@ export const FACE = {
 // Two-tone cel colours: [lit, shadow]. Hexes from brand/characters/lead/README.md.
 export const COLORS = {
   skin: [0xdb9868, 0x9e5d39], // round 4: sampled from the master (lit #db9868, neck/face shade #a05f3b..#8f5635)
-  skinMid: 0xc98657, // soft side shade toward the silhouette (master cheek sides #cb885b)
-  skinHairShade: 0xa0603b, // hair shade on the forehead under the fringe
+  skinMid: 0xb67448, // soft side shade toward the silhouette (master cheek edge #ca875a to #ac6b43)
+  skinHairShade: 0x8f5635, // hair shade on the forehead under the fringe (master deepest face shade)
   hair: [0x2a2c33, 0x121216], // lighter cool black so clumps read against the ink lines
   hairShine: 0x4a4f5c,
   eyeGold: 0xeaa81a, // character's RIGHT eye (picture LEFT in the front view)
@@ -64,4 +64,4 @@ export const COLORS = {
 // Round 4: about 60% of round 3. outline() in toon.js also scales with the shot (distExp: 0 = metres, 1 = screen
 // constant, refFrameH = frame height in metres where the value is used as given), thins toward the light and adds
 // weight on undersides. head.js's own skull shell uses LINE.head as plain metres.
-export const LINE = { body: 0.0028, head: 0.0019, detail: 0.0012, refFrameH: 0.55, distExp: 0.3, lightThin: 0.4, underBoost: 0.35 };
+export const LINE = { body: 0.0028, head: 0.0019, detail: 0.0012, refFrameH: 0.55, distExp: 0.3, lightThin: 0.2, underBoost: 0.75 };

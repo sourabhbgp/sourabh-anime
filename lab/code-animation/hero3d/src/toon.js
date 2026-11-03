@@ -2,6 +2,7 @@
 // Built on MeshToonMaterial so skinning and morph targets keep working in later phases.
 // Round 4 (line art + skin agent): per-material ink colour, ink width that stays steady on screen across shots,
 // width variation (thinner toward the light, heavier on undersides), skin gets a slightly soft cel edge, one soft
+// (round 5: forehead shade is a soft band along the hairline, plus outer-cheek shade and the head's shadow on the neck)
 // side shade toward the silhouette and a hair shade on the forehead. Old calls (toon(pair), outline(mesh, t),
 // inked(geo, pair, t, opts)) keep working unchanged.
 import * as THREE from 'three';
@@ -41,8 +42,11 @@ export function toon(pair, { threshold = 0.18, side = THREE.FrontSide, soft, sid
     uSide: { value: sideShade ?? (skin ? 1 : 0) },
     uHairShade: { value: hairShade ?? (skin ? 1 : 0) },
     uHairCol: { value: new THREE.Color(skin ? COLORS.skinHairShade : shadow) },
+    uIsFace: { value: 0 },
   };
   m.onBeforeCompile = (sh) => {
+    // applyFaceShadow() (faceShadow.js) swaps the cache key: that is how we know this material is the face
+    m.userData.uniforms.uIsFace.value = skin && m.customProgramCacheKey() !== 'toon5' ? 1 : 0;
     Object.assign(sh.uniforms, m.userData.uniforms, shared);
     sh.vertexShader = sh.vertexShader
       .replace('#include <common>', '#include <common>\nuniform mat4 uHeadInv;\nvarying vec3 vHeadPos;')
@@ -51,6 +55,7 @@ export function toon(pair, { threshold = 0.18, side = THREE.FrontSide, soft, sid
       .replace('#include <common>', `#include <common>
         uniform vec3 uLit; uniform vec3 uShadow; uniform vec3 uMid; uniform float uThresh; uniform float uSoft;
         uniform float uSide; uniform float uHairShade; uniform vec3 uHairCol; uniform vec3 uLightDirView;
+        uniform float uIsFace; uniform mat4 uHeadInv;
         varying vec3 vHeadPos;`)
       // NOTE: the gl_FragColor line below is matched verbatim by parts/head/faceShadow.js. Do not reword it.
       .replace('#include <opaque_fragment>', `
@@ -60,26 +65,33 @@ export function toon(pair, { threshold = 0.18, side = THREE.FrontSide, soft, sid
         {
           vec3 Nv = normalize(normal), Vv = normalize(vViewPosition);
           float ndl2 = dot(Nv, normalize(uLightDirView));
-          // one soft side shade: toward the silhouette, stronger on the side away from the light
-          float fres = 1.0 - clamp(dot(Nv, Vv), 0.0, 1.0);
-          float away = smoothstep(0.62, 0.05, ndl2); // only on the side turned away from the key light
-          float s = uSide * smoothstep(0.45, 0.95, fres) * away;
-          gl_FragColor.rgb = min(gl_FragColor.rgb, mix(gl_FragColor.rgb, uMid, s));
-          // forehead hair shade (head-local): the upper forehead under the fringe darkens softly, strand-like edge
           vec3 hp = vHeadPos;
-          float onHead = step(length(hp), 0.15) * smoothstep(0.0, 0.03, hp.z);
-          // spiky lower edge like strand tips: a triangle wave with sharp points hanging down, hard cel edge
-          float tx = hp.x * 38.0 + 0.35;
-          float d = fract(tx);
-          float tip = d < 0.72 ? d / 0.72 : (1.0 - d) / 0.28;  // slanted zigzag (side-swept fringe), points hang down
-          tip = pow(tip, 1.6);
-          float edge = 0.062 - 0.022 * tip * (0.65 + 0.35 * sin(floor(tx) * 2.7)) - 0.012 * smoothstep(0.03, 0.07, abs(hp.x));
-          float fw = fwidth(hp.y) * 0.8;
-          float hs = uHairShade * onHead * smoothstep(edge - fw, edge + fw, hp.y);
-          gl_FragColor.rgb = min(gl_FragColor.rgb, mix(gl_FragColor.rgb, uHairCol, hs * 0.85));
+          vec3 Nh = normalize(mat3(uHeadInv) * (vec4(Nv, 0.0) * viewMatrix).xyz); // normal in head space
+          float fres = 1.0 - clamp(dot(Nv, Vv), 0.0, 1.0);
+          // one soft side shade (limbs, neck): toward the silhouette, only on the side away from the key light
+          float away = smoothstep(0.62, 0.05, ndl2);
+          float s = uSide * smoothstep(0.45, 0.95, fres) * away;
+          // outer cheeks and temples (face only, both sides, master: about 1 cm wide): needs the surface to point
+          // sideways in HEAD space and to be near the silhouette, so the side view's profile and cheek stay clean.
+          // Fades out on the lower jaw (the master has no shade on the face side of the jaw).
+          float cheek = uIsFace * uSide * smoothstep(0.45, 0.85, fres) * smoothstep(0.3, 0.75, abs(Nh.x)) * smoothstep(-0.085, -0.045, hp.y);
+          s = max(s, cheek);
+          gl_FragColor.rgb = min(gl_FragColor.rgb, mix(gl_FragColor.rgb, uMid, s));
+          // forehead hair shade (face only): one soft band that runs parallel to the hairline (high in the middle,
+          // falling toward the temples). No hard edge: a hard one reads as a second hairline in 3/4.
+          float hairline = max(0.03, min(0.095, 0.115 - 1.02 * abs(hp.x))); // our fringe edge, measured in the match frame
+          float hs = uHairShade * uIsFace * smoothstep(0.0, 0.03, hp.z) * smoothstep(hairline - 0.016, hairline - 0.002, hp.y);
+          gl_FragColor.rgb = min(gl_FragColor.rgb, mix(gl_FragColor.rgb, uHairCol, hs * 0.8));
+          // shadow the head casts on the neck (neck only): a wide V under the jaw, covering the upper neck, soft
+          // lower edge, fading lighter downward. Master: apex about 4 cm under the chin, rising to the neck sides.
+          float nb = -0.176 + 1.05 * abs(hp.x);
+          float neckR = 1.0 - smoothstep(0.085, 0.1, length(hp.xz));
+          float ns = uSide * (1.0 - uIsFace) * neckR * step(-0.2, hp.y) * smoothstep(nb - 0.01, nb + 0.012, hp.y);
+          float fade = mix(0.72, 1.0, smoothstep(-0.165, -0.13, hp.y));
+          gl_FragColor.rgb = min(gl_FragColor.rgb, mix(gl_FragColor.rgb, uShadow, ns * fade));
         }`);
   };
-  m.customProgramCacheKey = () => 'toon4';
+  m.customProgramCacheKey = () => 'toon5';
   return m;
 }
 
@@ -106,7 +118,7 @@ float inkScale(vec3 objPos, vec3 objNormal) {
   float dist = pow(frameH / uInkRefH, uInkDist);
   vec3 nv = normalize(normalMatrix * objNormal);
   float lit = smoothstep(0.1, 0.85, dot(nv, normalize(uLightDirView)));
-  float under = smoothstep(0.1, 0.8, -nv.y);
+  float under = smoothstep(0.0, 0.5, -nv.y); // reaches the jaw corners, not only the chin underside
   return dist * (1.0 - uInkLight * lit) * (1.0 + uInkUnder * under);
 }`;
 /** Vertex GLSL: offset expression; use as  transformed += outlineOffset(thicknessExpr);  after #include <begin_vertex>. */

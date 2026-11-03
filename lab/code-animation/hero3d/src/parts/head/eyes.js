@@ -34,7 +34,7 @@ function eyeShape(open = 1) {
   const P = (x, y) => [cx + x * w, cy + y * h];
   const O = P(-0.5, 0.1); // outer corner
   const I = P(0.46, 0.2); // inner corner
-  const up = [P(-0.38, -0.67), P(0.3, -0.66)]; // flat top at about -0.44 h
+  const up = [P(-0.45, -0.63), P(0.4, -0.62)]; // flat top at about -0.44 h
   const lo = [P(0.3, 0.6), P(-0.33, 0.6)]; // flat bottom at about +0.49 h (I -> O)
   const closedUp = [P(-0.32, 0.62), P(0.3, 0.63)]; // where the upper lid goes when closed (just above the lower lid)
   const u = up.map((p, i) => [lerp(closedUp[i][0], p[0], open), lerp(closedUp[i][1], p[1], open)]);
@@ -59,8 +59,8 @@ const IRIS_LOOK = {
 // Master: gold eye = big spot upper-left of the pupil + small one left of it; brown eye = big spot right above the
 // pupil touching the lash + a faint small one upper-left.
 const HIGHLIGHTS = {
-  gold: [[-0.28, -0.46, 0.25, 1], [-0.66, -0.26, 0.17, 1]],
-  brown: [[0.02, -0.5, 0.27, 1], [-0.6, -0.36, 0.17, 0.3]],
+  gold: [[-0.28, -0.42, 0.25, 1], [-0.66, -0.22, 0.17, 1]],
+  brown: [[0.02, -0.42, 0.26, 1], [-0.6, -0.3, 0.17, 0.3]],
 };
 // iris radius in eye widths: IRIS_LOOK[look].r (gold ~27 mm, brown 7% bigger as in the master)
 
@@ -90,7 +90,10 @@ export function drawEyeBall(ctx, { iris, mirror = false, gazeX = 0, gazeY = 0, f
   applyFar(ctx, far);
   const sh = eyeShape(1);
   const { w, h, cx, cy } = sh;
+  // skin-coloured soft fringe under the white: where the lower line fades out, texture filtering would otherwise mix
+  // the white edge with transparent black and draw a false dark line along the inner third
   pathEye(ctx, sh);
+  ctx.save(); ctx.shadowColor = SKIN; ctx.shadowBlur = 10; ctx.fillStyle = SKIN; ctx.fill(); ctx.restore();
   ctx.clip();
   // white, with a thin grey shadow band right under the upper lash
   ctx.fillStyle = hex(COLORS.eyeWhite[0]);
@@ -194,14 +197,15 @@ export function drawLid(ctx, { mirror = false, open = 1, far = 0 }) {
   // feathered inner end: 3 short tapered lash strokes rising off the lash near the inner corner (master, both eyes)
   if (open > 0.5) {
     const bez = (t, a, b, c, d) => (1 - t) ** 3 * a + 3 * (1 - t) ** 2 * t * b + 3 * (1 - t) * t * t * c + t ** 3 * d;
-    for (const [tt, len, ang] of [[0.68, 0.2, -1.4], [0.78, 0.18, -1.1], [0.87, 0.15, -0.8]]) {
-      // base point on the lash top edge (sampled on the lid curve), stroke goes up and toward the nose
-      const lx = bez(tt, O[0], up[0][0], up[1][0], I[0]), ly = bez(tt, O[1], up[0][1], up[1][1], I[1]);
-      const bx = lx, by = ly - tIn * 0.6;
-      const tx = bx + Math.cos(ang) * len * h * 0.7, ty = by + Math.sin(ang) * len * h;
+    // short wedges grown out of the lash: wide base sunk inside the lash along the lid curve, tip just past its top edge
+    const at = (t) => [bez(t, O[0], up[0][0], up[1][0], I[0]), bez(t, O[1], up[0][1], up[1][1], I[1])];
+    for (const [tt, half, len, lean] of [[0.72, 0.055, 0.15, 0.03], [0.8, 0.04, 0.125, 0.04], [0.885, 0.04, 0.135, 0.05]]) {
+      const a0 = at(tt - half), a1 = at(tt + half), m = at(tt);
+      const tip = [m[0] + lean * w, m[1] - len * h];
       ctx.beginPath();
-      ctx.moveTo(bx - w * 0.026, by + h * 0.03); ctx.quadraticCurveTo(bx - w * 0.01, by - h * 0.04, tx, ty);
-      ctx.quadraticCurveTo(bx + w * 0.008, by - h * 0.01, bx + w * 0.026, by + h * 0.04);
+      ctx.moveTo(a0[0], a0[1] + h * 0.02);
+      ctx.quadraticCurveTo(m[0] - w * 0.005, m[1] - len * h * 0.6, ...tip);
+      ctx.quadraticCurveTo(m[0] + w * 0.03, m[1] - len * h * 0.35, a1[0], a1[1] + h * 0.02);
       ctx.closePath(); ctx.fill();
     }
   }
@@ -209,8 +213,8 @@ export function drawLid(ctx, { mirror = false, open = 1, far = 0 }) {
   // out before the inner corner (gradient to transparent); no under-eye shadow band.
   ctx.lineCap = 'round';
   const lg = ctx.createLinearGradient(O[0], 0, I[0], 0);
-  lg.addColorStop(0, 'rgba(26,18,16,1)'); lg.addColorStop(0.5, 'rgba(26,18,16,0.9)');
-  lg.addColorStop(0.72, 'rgba(26,18,16,0.35)'); lg.addColorStop(0.85, 'rgba(26,18,16,0)');
+  lg.addColorStop(0, 'rgba(26,18,16,1)'); lg.addColorStop(0.45, 'rgba(26,18,16,0.95)');
+  lg.addColorStop(0.67, 'rgba(26,18,16,0.4)'); lg.addColorStop(0.8, 'rgba(26,18,16,0)');
   ctx.strokeStyle = lg; ctx.lineWidth = h * 0.04;
   ctx.beginPath(); ctx.moveTo(I[0] - w * 0.04, I[1] + h * 0.06);
   ctx.bezierCurveTo(lo[0][0], lo[0][1] + h * 0.015, lo[1][0], lo[1][1] + h * 0.015, O[0] + w * 0.03, O[1] + h * 0.04);

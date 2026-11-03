@@ -30,8 +30,8 @@ function buildSkullGeometry() {
   ico.deleteAttribute('uv');
   const geo = mergeVertices(ico, 1e-6);
   const pos = geo.attributes.position;
-  const nrm = new Float32Array(pos.count * 3);
-  const lineW = new Float32Array(pos.count), noseM = new Float32Array(pos.count);
+  const nrm = new Float32Array(pos.count * 3), inkN = new Float32Array(pos.count * 3);
+  const lineW = new Float32Array(pos.count), noseM = new Float32Array(pos.count), ramusM = new Float32Array(pos.count);
   const faceUV = new Float32Array(pos.count * 2), faceMask = new Float32Array(pos.count);
   const c0 = [0, -0.025, -0.005];
   const proxyC = [0, -0.01, -0.09];
@@ -41,6 +41,7 @@ function buildSkullGeometry() {
     const p = projectOutermost(sdfHead, c0, [v.x, v.y, v.z]);
     pos.setXYZ(i, p[0], p[1], p[2]);
     const n = gradient(sdfHead, p[0], p[1], p[2]);
+    inkN[i * 3] = n[0]; inkN[i * 3 + 1] = n[1]; inkN[i * 3 + 2] = n[2];
     // Face: blend the true normal toward a smooth proxy (squashed sphere behind the face) so the cel shadow
     // is one clean shape instead of blotches from the nose, lips and jaw edges.
     let px = p[0] - proxyC[0], py = (p[1] - proxyC[1]) * 0.35, pz = p[2] - proxyC[2];
@@ -77,12 +78,21 @@ function buildSkullGeometry() {
       nx *= 1 - nk; nz *= 1 - nk; ny = ny * (1 - nk) - nk;
       lineW[i] *= 1 - nk;
     }
+    // round 5: back of the jaw under the ear: lit, and its ink fades out, so the jaw line and the shadow under it
+    // taper toward the ear instead of ending in a square notch (side view)
+    const rm = s(0.045, 0.012, p[2]) * s(-0.04, -0.055, p[1]) * s(0.02, 0.036, Math.abs(p[0]));
+    if (rm > 0) {
+      nx += (Math.sign(p[0]) - nx) * rm; ny += (0 - ny) * rm; nz += (0.3 - nz) * rm;
+    }
+    ramusM[i] = rm; // its ink fades only as the camera turns (here it is the cheek silhouette in the front view)
     const l = Math.hypot(nx, ny, nz);
     nrm[i * 3] = nx / l; nrm[i * 3 + 1] = ny / l; nrm[i * 3 + 2] = nz / l;
   }
   geo.setAttribute('normal', new THREE.BufferAttribute(nrm, 3));
   geo.setAttribute('aLine', new THREE.BufferAttribute(lineW, 1));
+  geo.setAttribute('aInkN', new THREE.BufferAttribute(inkN, 3));
   geo.setAttribute('aNose', new THREE.BufferAttribute(noseM, 1));
+  geo.setAttribute('aRamus', new THREE.BufferAttribute(ramusM, 1));
   geo.setAttribute('aFaceUV', new THREE.BufferAttribute(faceUV, 2));
   geo.setAttribute('aFaceMask', new THREE.BufferAttribute(faceMask, 1));
   geo.computeBoundingSphere();
@@ -92,63 +102,23 @@ function buildSkullGeometry() {
 // Ink shell like toon.js outline(), but the thickness is scaled per vertex by the 'aLine' attribute
 // (lets the face drop ink around the nose while the silhouette keeps the full line).
 const noseInk = { value: 0 }; // 0 front view .. 1 profile, set per frame from the camera yaw
+const ramusFade = { value: 0 }; // 0 front view .. 1 side: fades the jaw ink under the ear
 function variableOutline(geo, thickness) {
   const m = new THREE.MeshBasicMaterial({ color: COLORS.lineSkinOuter, side: THREE.BackSide });
   m.onBeforeCompile = (sh) => {
     Object.assign(sh.uniforms, outlineUniforms); // shared ink regime (toon.js, line-art agent)
     sh.uniforms.uThick = { value: thickness };
     sh.uniforms.uNoseInk = noseInk;
+    sh.uniforms.uRamusFade = ramusFade;
     sh.vertexShader = sh.vertexShader
-      .replace('#include <common>', '#include <common>\nuniform float uThick; uniform float uNoseInk;\nattribute float aLine; attribute float aNose;' + outlineVertexCommon)
-      .replace('#include <begin_vertex>', '#include <begin_vertex>\nfloat wv = aLine * (1.0 - aNose * (1.0 - 0.55 * uNoseInk));\n// where the ink is off, sink the shell inside the head (a zero-width shell z-fights in creases)\ntransformed += normalize(normal) * (uThick * wv * inkScale(position, normal) - 0.002 * (1.0 - wv));');
+      .replace('#include <common>', '#include <common>\nuniform float uThick; uniform float uNoseInk; uniform float uRamusFade;\nattribute float aLine; attribute float aNose; attribute float aRamus; attribute vec3 aInkN;' + outlineVertexCommon)
+      .replace('#include <begin_vertex>', '#include <begin_vertex>\nfloat wv = aLine * (1.0 - aNose * (1.0 - 0.55 * uNoseInk)) * (1.0 - aRamus * uRamusFade);\n// where the ink is off, sink the shell inside the head (a zero-width shell z-fights in creases)\ntransformed += normalize(aInkN) * (uThick * wv * inkScale(position, aInkN) - 0.002 * (1.0 - wv));');
   };
   m.customProgramCacheKey = () => 'headOutlineVar' + thickness;
   const shell = new THREE.Mesh(geo, m);
   shell.name = 'skull:outline';
   shell.renderOrder = -1;
   return shell;
-}
-
-// ------------------------------------------------------------------ chin shadow on the neck
-// A thin shadow-coloured band wrapped on a cylinder just outside the body's neck (r ~0.035), under the jaw.
-// It belongs to the head, so it follows the head (Phase 2: re-check when the head tilts a lot).
-function buildChinShadow() {
-  // Body neck cross-section (world y -> half-width X, half-depth Z, centre z), from the body agent (round 4b).
-  // The band sits 1.5 mm outside it.
-  const NECK = [[1.396, 0.084, 0.058, -0.010], [1.406, 0.070, 0.053, -0.009], [1.418, 0.058, 0.050, -0.008],
-    [1.435, 0.052, 0.048, -0.006], [1.46, 0.049, 0.046, -0.005], [1.49, 0.041, 0.040, -0.005]];
-  const neckAt = (wy) => {
-    if (wy <= NECK[0][0]) return NECK[0].slice(1);
-    for (let k = 1; k < NECK.length; k++) {
-      if (wy <= NECK[k][0]) {
-        const [y0, x0, z0, c0] = NECK[k - 1], [y1, x1, z1, c1] = NECK[k], t = (wy - y0) / (y1 - y0);
-        return [x0 + (x1 - x0) * t, z0 + (z1 - z0) * t, c0 + (c1 - c0) * t];
-      }
-    }
-    return NECK[NECK.length - 1].slice(1);
-  };
-  const segA = 48, segY = 8, off = 0.0015;
-  const pos = [], idx = [];
-  for (let j = 0; j <= segY; j++) {
-    for (let i = 0; i <= segA; i++) {
-      const u = i / segA, th = (u - 0.5) * 1.9; // -0.95..0.95 rad: front only, ends before the neck silhouette
-      // round 4: a V that follows the pointed chin (master), apex ~19 mm below the chin, rising straight to the jaw
-      const yTop = -0.095, yBot = -0.146 + 0.05 * Math.abs(th) / 0.95;
-      const y = yTop + (yBot - yTop) * (j / segY);
-      const [hx, hz, cz] = neckAt(y + HC[1]);
-      pos.push(Math.sin(th) * (hx + off), y, cz + Math.cos(th) * (hz + off));
-    }
-  }
-  for (let j = 0; j < segY; j++) for (let i = 0; i < segA; i++) {
-    const a = j * (segA + 1) + i, b = a + 1, c = a + segA + 1, d = c + 1;
-    idx.push(a, c, b, b, c, d);
-  }
-  const g = new THREE.BufferGeometry();
-  g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
-  g.setIndex(idx);
-  const m = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ color: COLORS.skin[1], polygonOffset: true, polygonOffsetFactor: -1, polygonOffsetUnits: -1 }));
-  m.name = 'chinShadow';
-  return m;
 }
 
 // ------------------------------------------------------------------ build
@@ -170,7 +140,7 @@ export function buildHead() {
   local.add(skull);
 
   const earL = buildEar('L'), earR = buildEar('R');
-  local.add(earL, earR, buildChinShadow());
+  local.add(earL, earR);
 
   const face = new THREE.Group();
   face.name = 'face';
@@ -186,6 +156,7 @@ export function buildHead() {
     skull.worldToLocal(camLocal);
     const yaw = THREE.MathUtils.radToDeg(Math.atan2(camLocal.x, camLocal.z)); // +: camera on the character's left (+X)
     noseInk.value = updateNoseForCamera(nose, yaw); // nose.js
+    ramusFade.value = THREE.MathUtils.smoothstep(Math.abs(yaw), 35, 70);
     updateEyeForCamera(parts.eyeL, yaw);            // eyes.js
     updateEyeForCamera(parts.eyeR, yaw);
     updateEarForCamera(earL, yaw);                  // ears.js: flare eases back as the view turns

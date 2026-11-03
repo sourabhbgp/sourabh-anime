@@ -71,8 +71,8 @@ looked like dirt (two tick marks and a spot).
   rim (the round 3 material put a 255-red rim around the highlight). `userData.setFade(f)` sets uFade. This assumes
   the page renders straight to the canvas (no post pass); if a composer is added, revisit.
 - Patch now offset along +Z (view axis), not the normal, so lines on the steep bridge sides do not slide sideways.
-- Judging tip: Lanczos zooms ring at thin dark lines and looked like gaps in the edge line; check NEAREST crops
-  before "fixing" gaps.
+- CORRECTION (round 5): I called the gap in the edge line a Lanczos zoom artifact. That was wrong: my NEAREST crop
+  was taken while depth test was off. The seam was real; see round 5.
 - Shots: `shots/nose4-cmp.png`, `nose4-cmp6x.png`, `nose4-side-q34-zoom.png`, `nose4-phone-strip.png`, plus
   `nose4-match`, `nose4-match_ref_0.5`, `nose4-face`, `nose4-faceq34`, `nose4-faceside`, `nose4-q34`.
 
@@ -81,3 +81,16 @@ looked like dirt (two tick marks and a spot).
   brown after the line-art change). Barely visible at phone size.
 - 3/4: the dark tone under the tip ends in a small horizontal point toward the nostril tick.
 - Front cover is flat lit SKIN; if the skin shading gets a gradient under the nose it may show as a patch.
+
+## Round 5 (judge r4: nose 8.5)
+- **Seam**: real. The skull's triangles and hair cap sit above the decal beside the bridge line and hid a strip of
+  it (row y 330 read ink 69, light 143, dark 126; now 69, 67, 126). A bigger Z lift (3 mm) did not clear it. Fix:
+  `decalShader` has a depth-only bias (12 mm toward the camera, `uBias`) on cover, front and tip. Depth only, so
+  nothing slides at any yaw and a hand in front of the face still hides the nose. `nose:q34` has bias 0.
+- **Shadow**: one soft linear ramp (SKIN_SH to NOSE_SH2) in the wedge and in the 3/4 strip; no step.
+- **Bridge ink**: gradient COLORS.lineSkin at the top, BRIDGE_INK 0x472613 mid, NOSE_INK at the bottom. Hook stays
+  near black.
+- Skin cover radius 26 master px, so the small shading specks right of the highlight are hidden too.
+- Measure seams on raw pixel rows, not on resampled zooms.
+- Shots: `shots/nose5-cmp6x.png` (master bicubic, ours NEAREST), `nose5-side-q34-zoom.png`, `nose5-match`,
+  `nose5-match_ref_0.5`, `nose5-face`, `nose5-faceq34`, `nose5-faceside`.

@@ -291,3 +291,22 @@ export function taperStroke(points, radius = 0.002, { tubular = 32, radial = 5 }
   }
   return g;
 }
+
+/** Soft-edged painted shape: a grid of points with a per-vertex alpha. rows[i][j] = [x,y,z,alpha].
+ *  Use with softMaterial(); colour is a hex. */
+export function softPatch(rows, hex) {
+  const c = new THREE.Color(hex);
+  const pos = [], col = [], idx = [];
+  const W = rows[0].length;
+  for (const r of rows) for (const [x, y, z, a] of r) { pos.push(x, y, z); col.push(c.r, c.g, c.b, a); }
+  for (let i = 0; i < rows.length - 1; i++) for (let j = 0; j < W - 1; j++) {
+    const a = i * W + j, b = a + 1, d = a + W, e = d + 1;
+    idx.push(a, d, b, b, d, e);
+  }
+  const g = new THREE.BufferGeometry();
+  g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+  g.setAttribute('color', new THREE.Float32BufferAttribute(col, 4));
+  g.setIndex(idx);
+  return g;
+}
+export const softMaterial = () => new THREE.MeshBasicMaterial({ vertexColors: true, transparent: true, depthWrite: false, side: THREE.DoubleSide });

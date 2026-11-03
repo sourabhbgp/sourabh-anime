@@ -85,7 +85,7 @@ Measured on the master at 0.000691 m/px (eye spacing = 2*FACE.eyeX), then rebuil
 - Shots: `shots/body3-match.png`, `body3-match_ref_0.5.png`, `body3-bust.png`, `body3-q34.png`, `body3-side.png`.
 
 ## Round 4 (judge r3: neck 6, collar 7, shoulders 6.5)
-- NECK WIDTH TABLE (current; the head agent's jaw shadow follows it). Half width X / half depth Z (centre z),
+- Neck width table, round 4 (superseded by round 5 below). Half width X / half depth Z (centre z),
   world metres:
   | y | half X | half Z | centre z | front surface z |
   |---|---|---|---|---|
@@ -117,6 +117,29 @@ Measured on the master at 0.000691 m/px (eye spacing = 2*FACE.eyeX), then rebuil
   band, and the collar ink is thin (`LINE.detail * 1.2`): one clean outer line. The back of the band tucks
   slightly lower so its inner rim does not draw a second line at the top corners.
 - Shots: `shots/body4b-match.png`, `body4b-match_ref_0.5.png`, `body4b-bust.png`, `body4b-q34.png`.
+
+## Round 5 (judge r4: neck 7.5, collar 8.5, shoulders 8)
+- NECK WIDTH TABLE (CURRENT; the head agent's jaw shadow follows it). World metres:
+  | y | half X | half Z | centre z | front surface z |
+  |---|---|---|---|---|
+  | 1.396 | 0.084 | 0.056 | -0.010 | 0.046 |
+  | 1.406 | 0.068 | 0.050 | -0.009 | 0.041 |
+  | 1.418 | 0.053 | 0.046 | -0.008 | 0.038 |
+  | 1.435 | 0.047 | 0.043 | -0.006 | 0.037 |
+  | 1.46 | 0.044 | 0.041 | -0.005 | 0.036 |
+  | 1.49 | 0.037 | 0.036 | -0.005 | 0.031 |
+  About 10% thinner than round 4 above y 1.41. Shorter in profile: the back of the collar sits 7 mm higher.
+- Throat: the diamond is now a soft teardrop (`notchGeo`, per-vertex alpha, skin shadow colour), and the neck
+  lines end right beside it.
+- Collar: the tee top lifts at the sides and back (`sideLift`) so the shoulder line runs into the band, and stays
+  tucked at the front. New `collarEdgeInk`: one continuous thin line where the band meets the tee on the front
+  half. New `collarBackEdge`: thin darker inner edge on the far side of the band.
+- Folds: the long straight strokes are gone (lighter and black). Now 2 to 3 short curved soft folds per side,
+  not mirrored, painted on the tee with fading alpha (`teeSoftFolds`, `softPatch`), plus short curved ink ticks
+  at the armpits and hem. The sleeve seam is dark navy, not black.
+- Page load: fold rays run against a probe of the upper tee only (one side at a time).
+- Shots: `shots/body5-match.png`, `body5-match_ref_0.5.png`, `body5-bust.png`, `body5-q34.png`, `body5-side.png`,
+  `body5-faceside.png`, `body5-back.png`.
 
 ## Reused open code and research (Sourabh asked for open building blocks first)
 - REUSED: scottstts/Threejs-Awesome-Graphics-Agent-Skills, MIT (c) 2026 Scott Sun,

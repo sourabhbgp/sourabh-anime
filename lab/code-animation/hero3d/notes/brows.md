@@ -49,3 +49,10 @@ File: `src/parts/head/brows.js` (only file owned). head.js calls `buildBrow(side
   bent down 2.5 px.
 - Gold side (picture left): outer end pulled in 19 master px (about 33 px in the 1080 frame), same arch as the
   brown brow now (drop only 3 to 3.5 px, thickness 1.12). Expressions, 3/4 and side rechecked (`shots/brows4-*`).
+
+## Round 5 (judge-r4: left 6.5, right 7, "stern bars")
+- Round 4's extra thickness and square inner end were a mistake: reverted to the traced thickness (`thick` 1, gold
+  0.92). Kept the near-black colour and the gold-side outer trim. Inner end rounded with a small point at the
+  bottom; tail drop 1.5 px.
+- Measured thickness of the master's right brow is 12 to 13 px of 623 (about 21 to 22 px in the 1080 frame), not
+  the 15 to 18 px judge-r4 quotes. We follow the measurement; the column profile matches within 1 px.

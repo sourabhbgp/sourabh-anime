@@ -14,15 +14,15 @@ const M = (2 * FACE.eyeX) / (REF.eyeBrown[0] - REF.eyeGold[0]);
 
 // Brown-eye brow (picture right), the fully visible one. Thick, low; the bottom edge is a straight line rising
 // outward, the top edge rises to a flat peak at ~2/3 toward the outer end, then a short downward taper to a
-// rounded tip. Round 4 (judge): the inner head is BLUNT (a short near-vertical end, INNER_TOP -> INNER_BOT), the
-// body ~20% thicker, only the outer tail tapers and it bends slightly down.
-const INNER_TOP = [-48, 40.5];
-const TOP = [[-44, 42.5], [-39, 44.5], [-35, 45.5], [-26, 48.5], [-16, 50.5], [-5, 54], [4, 56.5], [13, 58], [22, 59],
+// rounded tip. Round 5: back to the traced round-3 thickness (round 4's +20% read as stern bars); the inner end
+// is rounded with a small point at the bottom, the tail bends slightly down.
+const INNER_TOP = [-47, 37.5];
+const TOP = [[-44.5, 39.5], [-41, 41.2], [-35, 44], [-26, 48], [-16, 50.5], [-5, 54], [4, 56.5], [13, 58], [22, 59],
   [28, 59], [34, 56.2], [39.5, 53.2], [43.5, 50.5]];
 const TIP = [46.5, 48.8];
 const BOT = [[41.5, 48.3], [34, 49], [28, 49.5], [22, 49], [13, 47], [4, 44], [-5, 41], [-16, 38], [-26, 35],
-  [-35, 32], [-41, 30]];
-const INNER_BOT = [-47.5, 28.5];
+  [-35, 32], [-41, 30.5], [-45.5, 29.3]];
+const INNER_BOT = [-48, 28.6]; // small point at the bottom of the inner end, as in the master
 // centre line of the brow (from the traced top/bottom), for the thickness scale
 const MID = [[-48, 34.5], [-41, 36.5], [-35, 38.8], [-26, 41.8], [-16, 44.3], [-5, 47.5], [4, 50.2], [13, 52.5],
   [22, 54], [28, 54.3], [34, 52.6], [41.5, 50.8], [46.5, 48.8]];
@@ -39,8 +39,8 @@ const smooth01 = (x) => { const t = Math.min(1, Math.max(0, x)); return t * t * 
 // one, a touch lower; round 4 (judge): its outer end was ~20 master px too far out, so the outer part is pulled in
 // (outerTrim). thick is the body thickness scale (1 = traced master); tailDrop bends the outer tail down (px).
 const SIDE = {
-  L: { dropIn: 0, dropOut: 0, thick: 1.2, innerTrim: 0, outerTrim: 0, tailDrop: 2.5 },
-  R: { dropIn: 3, dropOut: 3.5, thick: 1.12, innerTrim: 3, outerTrim: 19, tailDrop: 2.5 },
+  L: { dropIn: 0, dropOut: 0, thick: 1, innerTrim: 0, outerTrim: 0, tailDrop: 1.5 },
+  R: { dropIn: 3, dropOut: 3.5, thick: 0.92, innerTrim: 3, outerTrim: 19, tailDrop: 1.5 },
 };
 
 // Patch: centred over the eye, tall enough for the expression bends.

@@ -33,6 +33,8 @@ function earPath(W, H) {
 }
 
 function drawEarFront(ctx) {
+  // Round 5: clean anime ear. Skin fill, ONE thin brown rim line (helix) inside the outer edge, ONE inner fold
+  // line (antihelix), a small crisp comma-shaped bowl at the opening. No soft blobs, no rings.
   const W = ctx.canvas.width, H = ctx.canvas.height;
   const P = (x, y) => [x * W, y * H];
   ctx.clearRect(0, 0, W, H);
@@ -40,40 +42,30 @@ function drawEarFront(ctx) {
   const fill = new Path2D(outline); fill.lineTo(...P(-0.05, 0.8)); fill.lineTo(...P(-0.05, 0.16)); fill.closePath();
   ctx.fillStyle = SKIN; ctx.fill(fill);
   ctx.save(); ctx.clip(fill);
-  // inner ear (master): one soft shaded area inside the rim (no isolated disc), then a darker crescent at the
-  // ear opening near the root, then the rim fold line
+  // comma bowl (concha): small, opening toward the root, tail curling up under the fold
   ctx.fillStyle = SKIN_SH;
   ctx.beginPath();
-  ctx.moveTo(...P(0.1, 0.3));
-  ctx.bezierCurveTo(...P(0.3, 0.14), ...P(0.74, 0.16), ...P(0.76, 0.36));
-  ctx.bezierCurveTo(...P(0.78, 0.56), ...P(0.6, 0.76), ...P(0.36, 0.8));
-  ctx.bezierCurveTo(...P(0.2, 0.82), ...P(0.08, 0.74), ...P(0.06, 0.62));
-  ctx.closePath(); ctx.fill();
-  // concha crescent: darker, opening toward the root (front), not round
-  ctx.fillStyle = hex(0x93512f);
-  ctx.beginPath();
-  ctx.moveTo(...P(0.06, 0.42));
-  ctx.bezierCurveTo(...P(0.2, 0.36), ...P(0.42, 0.44), ...P(0.42, 0.56));
-  ctx.bezierCurveTo(...P(0.42, 0.68), ...P(0.22, 0.72), ...P(0.06, 0.66));
-  ctx.bezierCurveTo(...P(0.18, 0.62), ...P(0.26, 0.58), ...P(0.24, 0.53));
-  ctx.bezierCurveTo(...P(0.22, 0.47), ...P(0.14, 0.45), ...P(0.06, 0.42));
+  ctx.moveTo(...P(0.07, 0.47));
+  ctx.bezierCurveTo(...P(0.16, 0.4), ...P(0.36, 0.42), ...P(0.4, 0.52));
+  ctx.bezierCurveTo(...P(0.44, 0.62), ...P(0.3, 0.7), ...P(0.12, 0.68));
+  ctx.bezierCurveTo(...P(0.22, 0.62), ...P(0.24, 0.55), ...P(0.07, 0.47));
   ctx.closePath(); ctx.fill();
   ctx.restore();
-  // helix fold: thin brown line just inside the rim (the C)
-  ctx.strokeStyle = LINE_SKIN; ctx.lineCap = 'round'; ctx.lineWidth = W * 0.026;
-  ctx.beginPath(); ctx.moveTo(...P(0.22, 0.13));
-  ctx.bezierCurveTo(...P(0.45, 0.05), ...P(0.8, 0.08), ...P(0.86, 0.26));
-  ctx.bezierCurveTo(...P(0.92, 0.42), ...P(0.84, 0.58), ...P(0.72, 0.68));
+  ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+  // rim line (helix): thin, follows the outer edge just inside it, top and back
+  ctx.strokeStyle = LINE_SKIN; ctx.lineWidth = W * 0.022;
+  ctx.beginPath(); ctx.moveTo(...P(0.2, 0.14));
+  ctx.bezierCurveTo(...P(0.42, 0.06), ...P(0.78, 0.08), ...P(0.85, 0.25));
+  ctx.bezierCurveTo(...P(0.91, 0.4), ...P(0.84, 0.58), ...P(0.7, 0.7));
   ctx.stroke();
-  // antihelix fold: one brown line, a Y that starts under the rim and curves down behind the bowl
-  ctx.strokeStyle = LINE_SKIN; ctx.lineCap = 'round'; ctx.lineWidth = W * 0.026;
-  ctx.beginPath(); ctx.moveTo(...P(0.3, 0.24));
-  ctx.bezierCurveTo(...P(0.55, 0.2), ...P(0.68, 0.34), ...P(0.62, 0.55));
-  ctx.quadraticCurveTo(...P(0.56, 0.72), ...P(0.4, 0.8));
+  // one inner fold (antihelix): from under the rim top, curving down behind the bowl
+  ctx.lineWidth = W * 0.02;
+  ctx.beginPath(); ctx.moveTo(...P(0.34, 0.24));
+  ctx.bezierCurveTo(...P(0.58, 0.2), ...P(0.68, 0.36), ...P(0.6, 0.55));
+  ctx.quadraticCurveTo(...P(0.54, 0.7), ...P(0.4, 0.78));
   ctx.stroke();
-  ctx.beginPath(); ctx.moveTo(...P(0.62, 0.36)); ctx.quadraticCurveTo(...P(0.72, 0.3), ...P(0.74, 0.22)); ctx.stroke();
   // outer ink line (not along the root)
-  ctx.strokeStyle = LINE_OUT; ctx.lineWidth = W * 0.04; ctx.lineJoin = 'round';
+  ctx.strokeStyle = LINE_OUT; ctx.lineWidth = W * 0.035;
   ctx.stroke(outline);
 }
 
@@ -83,7 +75,7 @@ function drawEarBack(ctx) {
   const outline = earPath(W, H);
   const fill = new Path2D(outline); fill.lineTo(-0.05 * W, 0.8 * H); fill.lineTo(-0.05 * W, 0.16 * H); fill.closePath();
   ctx.fillStyle = SKIN_SH; ctx.fill(fill);
-  ctx.strokeStyle = LINE_OUT; ctx.lineWidth = W * 0.04; ctx.lineJoin = 'round'; ctx.lineCap = 'round';
+  ctx.strokeStyle = LINE_OUT; ctx.lineWidth = W * 0.035; ctx.lineJoin = 'round'; ctx.lineCap = 'round';
   ctx.stroke(outline);
 }
 
@@ -105,8 +97,8 @@ function plateGeometry() {
 let texFront = null, texBack = null;
 function textures() {
   if (!texFront) {
-    const f = makeCanvasTex(256, 336); drawEarFront(f.ctx); texFront = f.tex;
-    const b = makeCanvasTex(256, 336); drawEarBack(b.ctx); texBack = b.tex;
+    const f = makeCanvasTex(512, 672); drawEarFront(f.ctx); texFront = f.tex;
+    const b = makeCanvasTex(512, 672); drawEarBack(b.ctx); texBack = b.tex;
   }
   return [texFront, texBack];
 }

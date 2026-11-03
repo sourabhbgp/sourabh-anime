@@ -23,7 +23,7 @@ export function makeFaceShadowMap(W = 256, H = 128) {
     const v = 1 - j / (H - 1);
     for (let i = 0; i < W; i++) {
       const u = i / (W - 1);
-      let m = 1 - Math.pow(u, 9); // round 3: only a thin band along the far face edge (master)
+      let m = 1 - Math.pow(u, 14); // round 5b: a narrow side shade along the far face edge (master)
       // terminator bends toward the far side under the eye (lit cheek triangle), back in at the jaw
       m += 0.05 * Math.exp(-((v - 0.48) ** 2) / 0.02) * (u > 0.5 ? 1 : 0);
       // nose-side shadow: just past the nose on the far side, around nose height
@@ -66,8 +66,11 @@ export function applyFaceShadow(mat, mesh) {
         float ang = acos(clamp(RdotL, -1.0, 1.0)) / PI * 2.0;
         float thr = RdotL > 0.0 ? 1.0 - ang : ang - 1.0;
         float mv = texture2D(uFaceMap, fuv).r;
-        float kf = smoothstep(thr - 0.012, thr + 0.012, mv) * step(0.0, FdotL);
+        float kf = smoothstep(thr - 0.07, thr + 0.07, mv) * step(0.0, FdotL); // soft edge
         float kk = smoothstep(0.42, 0.58, mix(k, kf, vFaceMask)); // two-tone, edge softened to match the skin (round 4b)
+        // round 5b: with the key light near the front the face band is only a light side shade (master #ce895b),
+        // not the full shadow tone; a side or back light still gives the full shadow
+        kk = max(kk, 0.75 * vFaceMask * step(0.0, FdotL) * (1.0 - smoothstep(0.5, 0.8, thr)));
         gl_FragColor = vec4(mix(uShadow, uLit, kk), diffuseColor.a);`);
   };
   mat.customProgramCacheKey = () => 'toonFaceMap';

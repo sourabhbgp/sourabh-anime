@@ -130,6 +130,23 @@ phone size. Worth a second pass in Phase 2 if close-ups need resolution independ
   from tilting down, so the jaw is lit to the outline.
 - Neck cast shadow is a V under the chin (apex 19 mm below it) on the body's new neck section.
 
+## Rounds 4b and 5
+- Skull shell uses the shared ink (`inkScale`, `lineSkinOuter`) at LINE.head * 0.55: jaw 4 to 5 px in the match frame.
+- Cheek to jaw: the jaw cut's smoothing varies with height (`kCheek` 0.026 at the cheek, `k` 0.005 at the chin), so
+  one smooth curve runs into a crisp V. The chin point comes from the V cut; the chin ellipsoid is only mass.
+- Jaw floor and ramus are two separate cuts (one shared smoothing rounded the chin).
+- Under the ear: `ramus.floorSide` is at the lobe bottom, the area is kept lit, and its ink fades with yaw
+  (`aRamus`, `uRamusFade`, 35 to 70 deg). It must stay inked from the front: there it is the cheek silhouette.
+- Ears: thin rim line, one fold line, small comma bowl, 512 x 672 canvas. Spread kept on purpose (Sourabh said they
+  stuck out too much), although the judge asks for more.
+
+## Round 5b
+- The skull ink shell now offsets along the TRUE surface normal (`aInkN`), not the edited shading normal; forward-bent
+  shading normals at the jaw had made the line 2 px there. Any new shading-normal cheat no longer affects line width.
+- `chinShadow` deleted: toon.js draws the head's shadow on the neck now (earlier notes on it are history).
+- Face band: map 1 - u^14, soft edge (+-0.07), and with the key light near the front it only reaches 25% toward the
+  shadow tone; a side or back light still gives the full shadow (not tested with a moving light).
+
 ## Weak points
 1. Far-side face shadow strip runs straight up the forehead (hidden by hair now; if the fringe opens it shows).
 2. Happy = half-lowered lids (reads sleepy); a proper anime happy needs a curved closed-eye cell. Angry brows weak.
