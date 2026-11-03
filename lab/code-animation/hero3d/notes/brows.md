@@ -56,3 +56,10 @@ File: `src/parts/head/brows.js` (only file owned). head.js calls `buildBrow(side
   bottom; tail drop 1.5 px.
 - Measured thickness of the master's right brow is 12 to 13 px of 623 (about 21 to 22 px in the 1080 frame), not
   the 15 to 18 px judge-r4 quotes. We follow the measurement; the column profile matches within 1 px.
+
+## Round 6 (judge-r5: left 8.5, right 9)
+- Inner end on both brows is now a slanted point, rescanned from the master at the 1080 frame (right brow x 585 to
+  x 618 within 1 px).
+- Gold side, outer visible part: the thin reading at x 400 came from the compressed tail, and that part also sat
+  about 10 px too high. `outerFat` 0.3 and `outerLow` 6 keep it full and nearly flat up to the strand. x 400 is now
+  top 403, thick 18 (master 402, 20). x 465 to x 475 unchanged.

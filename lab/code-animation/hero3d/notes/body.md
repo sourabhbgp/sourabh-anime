@@ -119,7 +119,7 @@ Measured on the master at 0.000691 m/px (eye spacing = 2*FACE.eyeX), then rebuil
 - Shots: `shots/body4b-match.png`, `body4b-match_ref_0.5.png`, `body4b-bust.png`, `body4b-q34.png`.
 
 ## Round 5 (judge r4: neck 7.5, collar 8.5, shoulders 8)
-- NECK WIDTH TABLE (CURRENT; the head agent's jaw shadow follows it). World metres:
+- Neck width table, round 5 (superseded by round 6 below). World metres:
   | y | half X | half Z | centre z | front surface z |
   |---|---|---|---|---|
   | 1.396 | 0.084 | 0.056 | -0.010 | 0.046 |
@@ -140,6 +140,24 @@ Measured on the master at 0.000691 m/px (eye spacing = 2*FACE.eyeX), then rebuil
 - Page load: fold rays run against a probe of the upper tee only (one side at a time).
 - Shots: `shots/body5-match.png`, `body5-match_ref_0.5.png`, `body5-bust.png`, `body5-q34.png`, `body5-side.png`,
   `body5-faceside.png`, `body5-back.png`.
+
+## Round 6 (judge r5, pixel scans: neck 8, collar 8.5, shoulders 8.5)
+- NECK WIDTH TABLE (CURRENT; the head agent's jaw shadow follows it). Wider from the front only, depth unchanged.
+  The neck also sits slightly right of centre above the collar, like the master. World metres:
+  | y | half X | half Z | centre x | centre z | front surface z |
+  |---|---|---|---|---|---|
+  | 1.396 | 0.090 | 0.056 | 0.0020 | -0.010 | 0.046 |
+  | 1.406 | 0.077 | 0.050 | 0.0035 | -0.009 | 0.041 |
+  | 1.418 | 0.066 | 0.046 | 0.0045 | -0.008 | 0.038 |
+  | 1.435 | 0.059 | 0.043 | 0.0045 | -0.006 | 0.037 |
+  | 1.46 | 0.054 | 0.041 | 0.0030 | -0.005 | 0.036 |
+  | 1.49 | 0.045 | 0.036 | 0.0010 | -0.005 | 0.031 |
+- Neck lines are flat wedges (`neckInk`) that thicken downward; the collarbones bend into them. The neck skin has
+  a low cel threshold so the flare has no shadow smudge. Lines and teardrop sit 4 mm right of centre (`NECK_LINE_X`).
+- Collar thinned from the inner edge, band 3 mm right of centre (`COLLAR_X`), dark edge thinner.
+- Folds are darker than the base, never lighter (`FOLD`), broad and soft. Shoulder line raised at the frame edges
+  and just right of the collar (`rightLift`, one side only: the master is not symmetric).
+- Shots: `shots/body6-match.png`, `body6-match_ref_0.5.png`, `body6-bust.png`, `body6-q34.png`, `body6-side.png`.
 
 ## Reused open code and research (Sourabh asked for open building blocks first)
 - REUSED: scottstts/Threejs-Awesome-Graphics-Agent-Skills, MIT (c) 2026 Scott Sun,

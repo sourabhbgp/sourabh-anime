@@ -56,7 +56,17 @@ export function toon(pair, { threshold = 0.18, side = THREE.FrontSide, soft, sid
         uniform vec3 uLit; uniform vec3 uShadow; uniform vec3 uMid; uniform float uThresh; uniform float uSoft;
         uniform float uSide; uniform float uHairShade; uniform vec3 uHairCol; uniform vec3 uLightDirView;
         uniform float uIsFace; uniform mat4 uHeadInv;
-        varying vec3 vHeadPos;`)
+        varying vec3 vHeadPos;
+        // neck cross-section from the body agent (head-local y): halfW, halfD, centre x, centre z
+        vec4 neckAt(float y) {
+          vec4 r = vec4(0.090, 0.056, 0.002, -0.010);
+          r = mix(r, vec4(0.077, 0.050, 0.0035, -0.009), smoothstep(-0.159, -0.149, y));
+          r = mix(r, vec4(0.066, 0.046, 0.0045, -0.008), smoothstep(-0.149, -0.137, y));
+          r = mix(r, vec4(0.059, 0.043, 0.0045, -0.006), smoothstep(-0.137, -0.120, y));
+          r = mix(r, vec4(0.054, 0.041, 0.003, -0.005), smoothstep(-0.120, -0.095, y));
+          r = mix(r, vec4(0.045, 0.036, 0.001, -0.005), smoothstep(-0.095, -0.065, y));
+          return r;
+        }`)
       // NOTE: the gl_FragColor line below is matched verbatim by parts/head/faceShadow.js. Do not reword it.
       .replace('#include <opaque_fragment>', `
         float ndl = dot(normalize(normal), normalize(uLightDirView));
@@ -75,8 +85,16 @@ export function toon(pair, { threshold = 0.18, side = THREE.FrontSide, soft, sid
           // sideways in HEAD space and to be near the silhouette, so the side view's profile and cheek stay clean.
           // Fades out on the lower jaw (the master has no shade on the face side of the jaw).
           float cheek = uIsFace * uSide * smoothstep(0.45, 0.85, fres) * smoothstep(0.3, 0.75, abs(Nh.x)) * smoothstep(-0.085, -0.045, hp.y);
-          s = max(s, cheek);
+          // front view only: the wider band the master has (about 25 px). Off in side and 3/4, where it left a smudge.
+          vec3 Vh = normalize(mat3(uHeadInv) * (vec4(Vv, 0.0) * viewMatrix).xyz); // to-camera direction in head space
+          float front = smoothstep(0.8, 0.97, Vh.z); // 1 near the front view, 0 by 3/4
+          float cheekY = smoothstep(-0.085, -0.045, hp.y);
+          float cheekW = uIsFace * uSide * front * smoothstep(0.2, 0.62, fres) * smoothstep(0.25, 0.7, abs(Nh.x)) * cheekY;
+          s = max(s, max(cheek, 0.8 * cheekW));
           gl_FragColor.rgb = min(gl_FragColor.rgb, mix(gl_FragColor.rgb, uMid, s));
+          // picture-left temple: the face map leaves a light stripe inside the shadow there. Fill to one soft-edged tone.
+          float temple = uIsFace * front * smoothstep(0.066, 0.074, -hp.x) * smoothstep(-0.075, -0.04, hp.y);
+          gl_FragColor.rgb = min(gl_FragColor.rgb, mix(gl_FragColor.rgb, uShadow, temple));
           // forehead hair shade (face only): one soft band that runs parallel to the hairline (high in the middle,
           // falling toward the temples). No hard edge: a hard one reads as a second hairline in 3/4.
           float hairline = max(0.03, min(0.095, 0.115 - 1.02 * abs(hp.x))); // our fringe edge, measured in the match frame
@@ -84,9 +102,15 @@ export function toon(pair, { threshold = 0.18, side = THREE.FrontSide, soft, sid
           gl_FragColor.rgb = min(gl_FragColor.rgb, mix(gl_FragColor.rgb, uHairCol, hs * 0.8));
           // shadow the head casts on the neck (neck only): a wide V under the jaw, covering the upper neck, soft
           // lower edge, fading lighter downward. Master: apex about 4 cm under the chin, rising to the neck sides.
-          float nb = -0.176 + 1.05 * abs(hp.x);
-          float neckR = 1.0 - smoothstep(0.085, 0.1, length(hp.xz));
-          float ns = uSide * (1.0 - uIsFace) * neckR * step(-0.2, hp.y) * smoothstep(nb - 0.01, nb + 0.012, hp.y);
+          // V measured on the master: apex 8 mm right of centre. Left arm rises to the neck edge; in the front view
+          // the right arm drops to the collar instead (master); 3/4 and side keep the plain V.
+          float ax = hp.x - 0.008;
+          float nb = -0.171 + 1.02 * abs(ax);
+          if (ax > 0.0) nb = mix(nb, -0.171 - 4.0 * ax, front * smoothstep(0.0, 0.03, hp.z));
+          vec4 nk = neckAt(hp.y); // halfW, halfD, centre x, centre z
+          float q = length(vec2((hp.x - nk.z) / nk.x, (hp.z - nk.w) / nk.y));
+          float neckR = 1.0 - smoothstep(1.05, 1.3, q);
+          float ns = uSide * (1.0 - uIsFace) * neckR * step(-0.245, hp.y) * smoothstep(nb - 0.01, nb + 0.012, hp.y);
           float fade = mix(0.72, 1.0, smoothstep(-0.165, -0.13, hp.y));
           gl_FragColor.rgb = min(gl_FragColor.rgb, mix(gl_FragColor.rgb, uShadow, ns * fade));
         }`);

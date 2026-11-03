@@ -57,7 +57,7 @@ function buildSkullGeometry() {
     {
       const U0 = HEAD_SHAPE.under;
       const above = p[1] - (U0.chin[1] + (U0.chin[0] - p[2]) * U0.slope); // >0 above the jaw floor line
-      const lw = s(0.0015, 0.006, above) * s(-0.04, -0.07, p[1]) * s(-0.2, 0.1, n[2]);
+      const lw = s(-0.004, 0.001, above) * s(-0.04, -0.07, p[1]) * s(-0.2, 0.1, n[2]);
       if (lw > 0) { ny = ny + (Math.max(ny, -0.15) - ny) * lw; nz = nz + (Math.max(nz, 0.45) - nz) * lw; }
     }
     // Ink: full everywhere; the nose region (aNose) is inked only as the camera turns to the side (uNoseInk),

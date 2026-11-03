@@ -29,14 +29,19 @@ export const HEAD_SHAPE = {
   // gently curved face plane: big sphere far behind the face
   facePlane: { c: [0, -0.03, -0.27], r: 0.373, k: 0.018 },
   jaw: { c: [0, -0.068, 0.022], r: [0.071, 0.06, 0.064] }, // round 3: wider cheeks (master overlay)
-  chin: { c: [0, -0.12, 0.06], r: [0.018, 0.0145, 0.017] }, // round 5: mass only; the V cut below makes the point
+  chin: { c: [0.004, -0.12, 0.063], r: [0.03, 0.0145, 0.017] }, // mass only; the jaw planes and flat cut shape it
   // jaw side line in front view: from below the ear to the chin
   // round 4: straight diagonals meeting in a V at the chin (judge: apex (555,788) in the 1080 match frame;
   // half-width 0.073 at mouth level)
   // round 5: k is large near the cheek (one smooth curve from cheek into the straight jaw) and small at the chin
-  jawLine: { top: [0.0863, -0.068], bottom: [0.0, -0.1335], k: 0.005, kCheek: 0.026 },
+  // round 6: left and right planes differ: the master's chin sits at x 555 in the match frame, 6 mm right of the
+  // eye midline, so only the lower right jaw moves. flatY = the flat chin bottom (master: ~30 px wide).
+  jawLine: { top: [0.083, -0.068], bottom: [0.0008, -0.1335], topR: [0.0863, -0.0675], bottomR: [0.0072, -0.1335],
+    flatY: -0.13, k: 0.005, kCheek: 0.026 },
   // jaw underside in side view: from chin rising toward the nape
-  under: { chin: [0.072, -0.1345], slope: 0.74, k: 0.005 },
+  under: { chin: [0.072, -0.1345], slope: 0.5, k: 0.005 }, // round 6: flatter, so the jaw runs into the chin (no tab)
+  // round 6: lip and chin rhythm in the profile (height y, half-width, metres pushed out), tuned so the dent under the lip is only about 1 mm
+  profile: [[-0.066, 0.007, 0.0016], [-0.084, 0.006, 0.0014], [-0.1, 0.008, 0.0024], [-0.116, 0.009, 0.0004]],
   // brow ridge: a soft shelf above the eyes so the profile has a step at the brow
   brow: { y: 0.03, h: 0.011, amt: 0.0035, w: 0.06 },
   // back of the jaw (ramus) and skull base: behind z = ramusZ the head only reaches down to floorY(x)
@@ -66,11 +71,16 @@ export function sdfFace(x, y, z) {
   const dp = Math.hypot(x - fp.c[0], y - fp.c[1], z - fp.c[2]) - fp.r;
   d = smax(d, dp, fp.k);
   // jaw sides (mirrored)
-  const [tx, ty] = S.jawLine.top, [bx, by] = S.jawLine.bottom;
-  let nx = ty - by, ny = -(tx - bx); // perpendicular, pointing out-down
-  const nl = Math.hypot(nx, ny); nx /= nl; ny /= nl;
-  const dj = (Math.abs(x) - bx) * nx + (y - by) * ny;
-  { const t = clamp((y + 0.105) / 0.04, 0, 1); d = smax(d, dj, S.jawLine.k + (S.jawLine.kCheek - S.jawLine.k) * t * t * (3 - 2 * t)); }
+  const J = S.jawLine;
+  const plane = (t, b, sx) => { // sx = +1 right side (picture right), -1 left; both half-spaces apply everywhere
+    let nx = t[1] - b[1], ny = -(t[0] - b[0]);
+    const nl = Math.hypot(nx, ny); nx /= nl; ny /= nl;
+    return (sx * x - sx * (sx > 0 ? b[0] : -b[0])) * nx + (y - b[1]) * ny;
+  };
+  const dL = plane(J.top, J.bottom, -1), dR = plane(J.topR, J.bottomR, 1);
+  { const t = clamp((y + 0.105) / 0.04, 0, 1), kj = J.k + (J.kCheek - J.k) * t * t * (3 - 2 * t);
+    d = smax(d, dL, kj); d = smax(d, dR, kj); }
+  d = smax(d, J.flatY - y, 0.004); // flat chin bottom
   // jaw underside (side view line chin -> nape)
   const { chin, slope } = S.under; // line: y = chin.y + (chin.z - z) * slope
   let uz = -slope, uy = -1; const ul = Math.hypot(uz, uy); uz /= ul; uy /= ul;
@@ -91,6 +101,8 @@ export function sdfHead(x, y, z) {
   const B = S.brow;
   const front = clamp((z - 0.06) / 0.03, 0, 1);
   d -= B.amt * Math.exp(-(((y - B.y) / B.h) ** 2)) * Math.exp(-((x / B.w) ** 4)) * front;
+  const pw = Math.exp(-((x / 0.035) ** 2)) * clamp((z - 0.05) / 0.02, 0, 1);
+  if (pw > 0.001) for (const [py, ph, pa] of S.profile) d -= pw * pa * Math.exp(-(((y - py) / ph) ** 2));
   d = smin(d, noseSDF(x, y, z), NOSE_SHAPE.k); // nose term: nose.js (nose agent)
   d = smin(d, capsule(x, y, z, ...S.neck.a, ...S.neck.b, S.neck.r), S.neck.k);
   return d;

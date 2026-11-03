@@ -147,6 +147,15 @@ phone size. Worth a second pass in Phase 2 if close-ups need resolution independ
 - Face band: map 1 - u^14, soft edge (+-0.07), and with the key light near the front it only reaches 25% toward the
   shadow tone; a side or back light still gives the full shadow (not tested with a moving light).
 
+## Round 6
+- The lower jaw is deliberately ASYMMETRIC: separate left/right planes (`jawLine.top/bottom`, `topR/bottomR`), because
+  the master's chin sits at x 555 in the match frame, about 6 mm right of the eye midline. Flat chin bottom `flatY`.
+  First-dark scan against the master: 0 to 3 px at x 440 to 670.
+- Jaw floor slope 0.5 (was 0.74): the jaw runs into the chin, no tab. `HEAD_SHAPE.profile` fills the lower face in
+  profile (upper lip, lower lip, a dent of about 1 mm, chin). A real dent of 2 mm or more reads as a lumpy chin.
+- Ears are layers on one plate: base, soft bowl (front), comma (3/4, side), lines. Bowl and comma crossfade from 14 to
+  38 deg of yaw.
+
 ## Weak points
 1. Far-side face shadow strip runs straight up the forehead (hidden by hair now; if the fringe opens it shows).
 2. Happy = half-lowered lids (reads sleepy); a proper anime happy needs a curved closed-eye cell. Angry brows weak.

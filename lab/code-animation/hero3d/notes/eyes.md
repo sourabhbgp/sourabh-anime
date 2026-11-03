@@ -82,3 +82,12 @@ Files: `src/parts/head/eyes.js` (all canvas drawing, placement, profile swap). `
 - Upper lid flattened over the iris (control points -0.45/-0.63 and 0.4/-0.62), so the lash cuts the iris top with a
   visibly straight edge. The arch used to follow the iris curve, so it looked fully round even though about 10%
   was already covered. Highlights moved down again so the lid does not clip them.
+
+# Round 6 (judge-r5, pixel scans: gold 8.5, brown 8)
+- Upper lash rebuilt as a band offset from the lid curve (`thick(t)`), about 13 px in the 1080 match frame over the
+  outer half, ending in a sharp point; the wing leaves the lid at t = 0.2 and a thin ink line carries on to the corner.
+  Scans, master vs ours: x 700: 12/13, x 715: 13/15, x 730: 13/9, gold x 455: 17/18. (The round 4 "20% thicker" is undone.)
+- Inner lashes: small uneven barbs on the band's top edge, swept along the lid toward the inner corner.
+- Gold lower band brighter (#f8bd14, #fdd42c), close to the master's sampled #fbd32e.
+- Wing tip folds in as the eye closes (it left a hairline sliver when closed) and is 0.1 w shorter on the near eye in
+  3/4 (`near`, same quantized redraw as `far`), where the patch stretches round the temple.

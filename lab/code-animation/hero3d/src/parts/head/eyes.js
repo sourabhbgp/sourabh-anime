@@ -52,7 +52,7 @@ function pathEye(ctx, sh) {
 // Iris palettes sampled from the master: hard dark upper band, bright saturated lower band, light radial streaks.
 const IRIS_LOOK = {
   // round 4 (judge): gold deeper amber-orange on top, saturated gold below (less lemon); brown darker, warmer red-brown
-  gold: { top: '#7c3500', top2: '#a8560a', low: '#eea414', low2: '#f7bd22', edge: '#d98a06', streak: [255, 226, 120], rim: '#1c0d02', r: 0.285 },
+  gold: { top: '#7c3500', top2: '#a8560a', low: '#f8bd14', low2: '#fdd42c', edge: '#e6a00c', streak: [255, 238, 130], rim: '#1c0d02', r: 0.285 },
   brown: { top: '#1c0c07', top2: '#2a130c', low: '#55291b', low2: '#653322', edge: '#3e1f14', streak: [138, 82, 60], rim: '#0d0705', r: 0.305 },
 };
 // Highlights in picture space, relative to the iris centre, in iris radii (x right, y down): [dx, dy, r, alpha].
@@ -144,7 +144,7 @@ export function drawEyeBall(ctx, { iris, mirror = false, gazeX = 0, gazeY = 0, f
 }
 
 /** Lid layer: lash line, lower lid line, crease, and skin that covers the eye as open goes to 0 (blink). */
-export function drawLid(ctx, { mirror = false, open = 1, far = 0 }) {
+export function drawLid(ctx, { iris, mirror = false, open = 1, far = 0, near = 0 }) {
   ctx.setTransform(1, 0, 0, 1, 0, 0);
   ctx.clearRect(0, 0, ctx.canvas.width, ctx.canvas.height);
   const k = ctx.canvas.width / S; ctx.setTransform(k, 0, 0, k, 0, 0); // drawn in 512 units at any canvas size
@@ -181,31 +181,47 @@ export function drawLid(ctx, { mirror = false, open = 1, far = 0 }) {
     ctx.stroke();
     ctx.globalAlpha = 1;
   }
-  // upper lash: one filled wedge. Bottom edge follows the lid; thick over the outer third, thin at the inner
-  // corner; the outer end sweeps up and out into a pointed flick past the white.
-  const tOut = h * 0.16, tIn = h * 0.055; // outer wedge ~20% heavier (round 4)
-  const F = [O[0] - w * 0.14, O[1] - h * (0.06 + 0.24 * open)]; // flick tip (up and out)
+  // upper lash (round 6, pixel-scanned against the master): a band of near-constant thickness offset from the lid
+  // curve (about 12-13 px in the 1080 match frame over the outer half), ending in a sharp point past the white.
+  // The wing leaves the lid before the corner, so the outer corner of the white keeps only a thin line.
+  const bez = (t, a, b, c, d) => (1 - t) ** 3 * a + 3 * (1 - t) ** 2 * t * b + 3 * (1 - t) * t * t * c + t ** 3 * d;
+  const dbz = (t, a, b, c, d) => 3 * (1 - t) ** 2 * (b - a) + 6 * (1 - t) * t * (c - b) + 3 * t * t * (d - c);
+  const at = (t) => [bez(t, O[0], up[0][0], up[1][0], I[0]), bez(t, O[1], up[0][1], up[1][1], I[1])];
+  const tan = (t) => { const x = dbz(t, O[0], up[0][0], up[1][0], I[0]), y = dbz(t, O[1], up[0][1], up[1][1], I[1]), l = Math.hypot(x, y) || 1; return [x / l, y / l]; };
+  const gold = iris === COLORS.eyeGold;
+  const thick = (t) => { // lash thickness above the lid curve, in h
+    const inner = gold ? 0.115 : 0.1; // gold band is a little heavier on the inner side (master)
+    const body = t < 0.5 ? 0.135 : lerp(0.135, inner, Math.min(1, (t - 0.5) / 0.2));
+    return (t > 0.8 ? lerp(inner, 0.045, (t - 0.8) / 0.2) : body) * h * (0.6 + 0.4 * open);
+  };
+  const off = (t) => { const p = at(t), d = tan(t), k = thick(t); return [p[0] + d[1] * k, p[1] - d[0] * k]; };
+  // wing tip, sharp, up and out; folds in as the eye closes (no sliver), and shortens on the near eye in 3/4, where
+  // the patch stretches round the temple
+  const F = [O[0] - w * (0.16 * Math.min(1, open * 1.6) - 0.1 * near), O[1] - h * 0.37 * open];
+  const B = at(0.2); // where the wing leaves the lid
   ctx.fillStyle = INK;
   ctx.beginPath();
   ctx.moveTo(...F);
-  ctx.quadraticCurveTo(O[0] - w * 0.06, O[1] - h * 0.02, O[0] + w * 0.01, O[1] + h * 0.03); // under-edge to the corner
-  ctx.bezierCurveTo(up[0][0], up[0][1] + h * 0.05, up[1][0], up[1][1] + h * 0.04, I[0] + w * 0.005, I[1] + h * 0.02);
-  ctx.lineTo(I[0] + w * 0.03, I[1] - tIn * 0.6);
-  ctx.bezierCurveTo(up[1][0], up[1][1] - tIn * 1.5, up[0][0] - w * 0.03, up[0][1] - tOut * 1.1, F[0] + w * 0.01, F[1] - h * 0.01);
+  ctx.lineTo(...B);
+  for (let t = 0.24; t <= 1.0001; t += 0.04) { const p = at(t); ctx.lineTo(p[0], p[1] + h * 0.045 * (1 - t * 0.6)); } // under-edge, overlaps the iris top
+  for (let t = 1; t >= 0.34; t -= 0.04) ctx.lineTo(...off(t));
+  ctx.quadraticCurveTo(lerp(P(-0.46, -0.44)[0], B[0], 1 - open), lerp(P(-0.46, -0.44)[1], B[1], 1 - open), ...F);
   ctx.closePath();
   ctx.fill();
-  // feathered inner end: 3 short tapered lash strokes rising off the lash near the inner corner (master, both eyes)
+  // thin ink line from the wing down the outer side of the white to the corner
+  ctx.strokeStyle = INK; ctx.lineWidth = h * 0.045; ctx.lineCap = 'round';
+  ctx.beginPath(); ctx.moveTo(...O);
+  for (let t = 0.04; t <= 0.2001; t += 0.04) ctx.lineTo(...at(t));
+  ctx.stroke();
+  // inner end: short barbs swept along the lid toward the inner corner, close to the line, uneven (master, both eyes)
   if (open > 0.5) {
-    const bez = (t, a, b, c, d) => (1 - t) ** 3 * a + 3 * (1 - t) ** 2 * t * b + 3 * (1 - t) * t * t * c + t ** 3 * d;
-    // short wedges grown out of the lash: wide base sunk inside the lash along the lid curve, tip just past its top edge
-    const at = (t) => [bez(t, O[0], up[0][0], up[1][0], I[0]), bez(t, O[1], up[0][1], up[1][1], I[1])];
-    for (const [tt, half, len, lean] of [[0.72, 0.055, 0.15, 0.03], [0.8, 0.04, 0.125, 0.04], [0.885, 0.04, 0.135, 0.05]]) {
-      const a0 = at(tt - half), a1 = at(tt + half), m = at(tt);
-      const tip = [m[0] + lean * w, m[1] - len * h];
+    for (const [tt, half, len, lift] of [[0.66, 0.05, 0.085, 0.035], [0.77, 0.035, 0.045, 0.03], [0.86, 0.04, 0.07, 0.04]]) {
+      const m = off(tt), d = tan(tt), a0 = off(tt - half), a1 = off(tt + half);
+      const tip = [m[0] + d[0] * len * w + d[1] * lift * h, m[1] + d[1] * len * w - d[0] * lift * h];
       ctx.beginPath();
-      ctx.moveTo(a0[0], a0[1] + h * 0.02);
-      ctx.quadraticCurveTo(m[0] - w * 0.005, m[1] - len * h * 0.6, ...tip);
-      ctx.quadraticCurveTo(m[0] + w * 0.03, m[1] - len * h * 0.35, a1[0], a1[1] + h * 0.02);
+      ctx.moveTo(a0[0] - d[1] * h * 0.03, a0[1] + d[0] * h * 0.03); // base sunk into the band
+      ctx.quadraticCurveTo(m[0] + d[1] * lift * h * 0.7, m[1] - d[0] * lift * h * 0.7, ...tip);
+      ctx.quadraticCurveTo(tip[0] - d[0] * w * 0.02, tip[1] - d[1] * w * 0.02 + h * 0.03, a1[0] - d[1] * h * 0.03, a1[1] + d[0] * h * 0.03);
       ctx.closePath(); ctx.fill();
     }
   }
@@ -269,15 +285,14 @@ export function drawProfileEye(ctx, { iris, open = 1, zf = 0.096 }) {
     // closed: skin over the opening (ink lash on top draws the closed line)
     ctx.fillStyle = SKIN; ctx.fill(eyePath);
   }
-  // upper lash: thick wedge along the lid from the front-top back past the corner, ending in a flick up and back
-  const t = 0.0048 * sy;
-  const tip = P(zf - 0.034, 0.0045 * o + 0.0005);
+  // upper lash: same band as the front lash (about 3.5 mm above the lid), tapering to a sharp point up and back
+  const tip = P(zf - 0.033, 0.0032 * o + 0.0008);
   ctx.fillStyle = INK;
   ctx.beginPath();
-  ctx.moveTo(FT[0] + 0.0012 * sx, FT[1] - t * 0.45);
-  ctx.quadraticCurveTo(top0[0], top0[1] - t * 1.15, ...tip);
-  ctx.quadraticCurveTo(C[0] + 0.002 * sx, C[1] - t * 0.1, C[0] + 0.004 * sx, C[1] + t * 0.15);
-  ctx.quadraticCurveTo(top0[0], top0[1] + t * 0.35, FT[0] - 0.0008 * sx, FT[1] + t * 0.35);
+  ctx.moveTo(FT[0] + 0.0012 * sx, FT[1] - 0.003 * sy);
+  ctx.quadraticCurveTo(top0[0], top0[1] - 0.0042 * sy, ...tip);
+  ctx.lineTo(...C);
+  ctx.quadraticCurveTo(top0[0], top0[1] + 0.0005 * sy, FT[0] - 0.0008 * sx, FT[1] + 0.0005 * sy);
   ctx.closePath();
   ctx.fill();
   // lower line: thin, from the corner to the front
@@ -316,7 +331,7 @@ export function buildEye(side) {
     return g;
   }
   const ball = makeCanvasTex(1024, 1024);
-  const state = { iris, mirror, gazeX: 0, gazeY: 0, open: 1, far: 0 };
+  const state = { iris, mirror, gazeX: 0, gazeY: 0, open: 1, far: 0, near: 0 };
   drawEyeBall(ball.ctx, state);
   const ballMesh = decal('eye' + side + 'Ball', geo, ball.tex, 0);
 
@@ -357,5 +372,8 @@ export function updateEyeForCamera(eye, yaw) {
   for (const m of eye.userData.front) m.visible = !prof;
   // Far eye in 3/4 (round 4): redraw it narrower and shifted toward the nose (see FAR_EYE) so it reads past the cheek.
   const far = Math.round(smooth(10, 40, -sgn * yaw) * 20) / 20; // quantized: redraw only when it changes
-  if (eye.userData.far !== far) { eye.userData.far = far; eye.userData.set({ far }); }
+  const near = Math.round(smooth(10, 40, sgn * yaw) * 20) / 20;
+  if (eye.userData.far !== far || eye.userData.near !== near) {
+    eye.userData.far = far; eye.userData.near = near; eye.userData.set({ far, near });
+  }
 }

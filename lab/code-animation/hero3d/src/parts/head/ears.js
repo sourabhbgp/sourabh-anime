@@ -32,17 +32,44 @@ function earPath(W, H) {
   return p; // open at the root (x = 0.04): that edge goes into the head
 }
 
-function drawEarFront(ctx) {
-  // Round 5: clean anime ear. Skin fill, ONE thin brown rim line (helix) inside the outer edge, ONE inner fold
-  // line (antihelix), a small crisp comma-shaped bowl at the opening. No soft blobs, no rings.
+// Round 6: layers on the same plate. Base (skin + ink), then a soft dark bowl (front view) or the comma (3/4, side),
+// then the thin lines on top. The bowl and comma crossfade with the camera in updateEarForCamera().
+function earFill(W, H) {
+  const fill = new Path2D(earPath(W, H));
+  fill.lineTo(-0.05 * W, 0.8 * H); fill.lineTo(-0.05 * W, 0.16 * H); fill.closePath();
+  return fill;
+}
+
+function drawEarBase(ctx) {
+  const W = ctx.canvas.width, H = ctx.canvas.height;
+  ctx.clearRect(0, 0, W, H);
+  ctx.fillStyle = SKIN; ctx.fill(earFill(W, H));
+  ctx.strokeStyle = LINE_OUT; ctx.lineWidth = W * 0.035; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+  ctx.stroke(earPath(W, H));
+}
+
+function drawEarBowl(ctx) {
+  // one dark inner bowl filling the inside of the ear, soft edge (master front view)
   const W = ctx.canvas.width, H = ctx.canvas.height;
   const P = (x, y) => [x * W, y * H];
   ctx.clearRect(0, 0, W, H);
-  const outline = earPath(W, H);
-  const fill = new Path2D(outline); fill.lineTo(...P(-0.05, 0.8)); fill.lineTo(...P(-0.05, 0.16)); fill.closePath();
-  ctx.fillStyle = SKIN; ctx.fill(fill);
-  ctx.save(); ctx.clip(fill);
-  // comma bowl (concha): small, opening toward the root, tail curling up under the fold
+  ctx.save(); ctx.clip(earFill(W, H));
+  ctx.filter = `blur(${Math.round(W * 0.035)}px)`;
+  ctx.fillStyle = hex(0x8f5635);
+  ctx.beginPath();
+  ctx.moveTo(...P(-0.05, 0.26));
+  ctx.bezierCurveTo(...P(0.25, 0.14), ...P(0.72, 0.16), ...P(0.76, 0.36));
+  ctx.bezierCurveTo(...P(0.8, 0.56), ...P(0.6, 0.76), ...P(0.36, 0.8));
+  ctx.bezierCurveTo(...P(0.2, 0.82), ...P(0.05, 0.76), ...P(-0.05, 0.7));
+  ctx.closePath(); ctx.fill();
+  ctx.restore();
+}
+
+function drawEarComma(ctx) {
+  // small crisp comma at the ear opening, tail curling under the fold (3/4 and side)
+  const W = ctx.canvas.width, H = ctx.canvas.height;
+  const P = (x, y) => [x * W, y * H];
+  ctx.clearRect(0, 0, W, H);
   ctx.fillStyle = SKIN_SH;
   ctx.beginPath();
   ctx.moveTo(...P(0.07, 0.47));
@@ -50,7 +77,12 @@ function drawEarFront(ctx) {
   ctx.bezierCurveTo(...P(0.44, 0.62), ...P(0.3, 0.7), ...P(0.12, 0.68));
   ctx.bezierCurveTo(...P(0.22, 0.62), ...P(0.24, 0.55), ...P(0.07, 0.47));
   ctx.closePath(); ctx.fill();
-  ctx.restore();
+}
+
+function drawEarLines(ctx) {
+  const W = ctx.canvas.width, H = ctx.canvas.height;
+  const P = (x, y) => [x * W, y * H];
+  ctx.clearRect(0, 0, W, H);
   ctx.lineCap = 'round'; ctx.lineJoin = 'round';
   // rim line (helix): thin, follows the outer edge just inside it, top and back
   ctx.strokeStyle = LINE_SKIN; ctx.lineWidth = W * 0.022;
@@ -64,9 +96,6 @@ function drawEarFront(ctx) {
   ctx.bezierCurveTo(...P(0.58, 0.2), ...P(0.68, 0.36), ...P(0.6, 0.55));
   ctx.quadraticCurveTo(...P(0.54, 0.7), ...P(0.4, 0.78));
   ctx.stroke();
-  // outer ink line (not along the root)
-  ctx.strokeStyle = LINE_OUT; ctx.lineWidth = W * 0.035;
-  ctx.stroke(outline);
 }
 
 function drawEarBack(ctx) {
@@ -94,13 +123,13 @@ function plateGeometry() {
   return geo;
 }
 
-let texFront = null, texBack = null;
+let TEX = null;
 function textures() {
-  if (!texFront) {
-    const f = makeCanvasTex(512, 672); drawEarFront(f.ctx); texFront = f.tex;
-    const b = makeCanvasTex(512, 672); drawEarBack(b.ctx); texBack = b.tex;
+  if (!TEX) {
+    const make = (fn) => { const t = makeCanvasTex(512, 672); fn(t.ctx); return t.tex; };
+    TEX = { base: make(drawEarBase), bowl: make(drawEarBowl), comma: make(drawEarComma), lines: make(drawEarLines), back: make(drawEarBack) };
   }
-  return [texFront, texBack];
+  return TEX;
 }
 
 /** side 'L' (+X) or 'R' (-X). Group origin = ear root; updateEarForCamera() sets the flare. */
@@ -109,13 +138,20 @@ export function buildEar(side) {
   const g = new THREE.Group();
   g.name = 'ear' + side;
   g.position.set(s * EAR.root[0], EAR.root[1], EAR.root[2]);
-  const [tf, tb] = textures();
+  const T = textures();
   const geo = plateGeometry();
-  const front = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ map: tf, alphaTest: 0.5, side: THREE.FrontSide }));
-  const back = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ map: tb, alphaTest: 0.5, side: THREE.BackSide }));
+  const front = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ map: T.base, alphaTest: 0.5, side: THREE.FrontSide }));
+  const back = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ map: T.back, alphaTest: 0.5, side: THREE.BackSide }));
   front.name = 'ear' + side + 'Front'; back.name = 'ear' + side + 'Back';
+  const layer = (name, map, order) => {
+    const m = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ map, transparent: true, depthWrite: false, side: THREE.FrontSide }));
+    m.name = 'ear' + side + name; m.renderOrder = order;
+    return m;
+  };
+  const bowl = layer('Bowl', T.bowl, 5), comma = layer('Comma', T.comma, 6), lines = layer('Lines', T.lines, 7);
+  g.userData.bowl = bowl; g.userData.comma = comma;
   const plate = new THREE.Group();
-  plate.add(front, back);
+  plate.add(front, back, bowl, comma, lines);
   if (s < 0) plate.scale.x = -1; // mirror for the right ear
   g.add(plate);
   g.userData.side = s;
@@ -128,4 +164,7 @@ export function updateEarForCamera(ear, yaw) {
   const s = ear.userData.side;
   const flare = EAR.flareFront + (EAR.flareSide - EAR.flareFront) * smooth(25, 75, Math.abs(yaw));
   ear.rotation.set(0, -s * flare, -s * EAR.tiltTop, 'YZX');
+  const side = smooth(14, 38, Math.abs(yaw)); // front: soft bowl; 3/4 and side: the comma
+  ear.userData.bowl.material.opacity = 1 - side;
+  ear.userData.comma.material.opacity = side;
 }

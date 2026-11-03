@@ -89,3 +89,18 @@ Still needed in part files:
 - head.js: jaw corner is still thin (row 700: 2 px, master 4 to 5). `aLine` or the `LINE.head * 0.55` factor limits it.
 - Still black on skin: eyes.js crease and lower-lid strokes (`INK`), nose.js bridge top (`NOSE_INK` 0x2c170c) and
   `HOOK_INK`, mouth.js (`INK`, fine: master mouth is near black). ears.js still imports `INK` but no longer uses it.
+
+# Round 6 (judge r5: skin 8, line art 8.5)
+
+Shots: `shots/line6-*.png` (match, face, faceq34, faceside).
+
+- Shadow area: my mask, skin R under 205 in box 300,300,800,960: master 32.3%, ours 23.2% before, about 33% after.
+  (The judge's mask gives other absolute numbers: 29.6 / 17.1.) Most of the master's shadow is on the neck, so most of
+  the gain is there: the V now drops to the collar on picture-right in the front view, like the master.
+- View-gated cheats: `front` (to-camera direction in head space) turns on the wide cheek band, temple fill and deep
+  neck arm near the front view only. They fade out by 3/4, so side and 3/4 keep the clean look; expect them to fade
+  in during a camera orbit.
+- Neck mask follows the body agent's new cross-section (`neckAt` in toon.js). Change it there if the neck changes.
+- Picture-left temple: the light stripe came from the face map. Filled to one tone from toon.js.
+- Faint nose-bridge line in the side view is NOT from outline(): it disappears with `?noink`, so it is head.js
+  `variableOutline` (the shell surfacing around the aNose region).

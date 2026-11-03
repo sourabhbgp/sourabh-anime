@@ -15,14 +15,14 @@ const M = (2 * FACE.eyeX) / (REF.eyeBrown[0] - REF.eyeGold[0]);
 // Brown-eye brow (picture right), the fully visible one. Thick, low; the bottom edge is a straight line rising
 // outward, the top edge rises to a flat peak at ~2/3 toward the outer end, then a short downward taper to a
 // rounded tip. Round 5: back to the traced round-3 thickness (round 4's +20% read as stern bars); the inner end
-// is rounded with a small point at the bottom, the tail bends slightly down.
-const INNER_TOP = [-47, 37.5];
-const TOP = [[-44.5, 39.5], [-41, 41.2], [-35, 44], [-26, 48], [-16, 50.5], [-5, 54], [4, 56.5], [13, 58], [22, 59],
+// tail bends slightly down. Round 6: the inner end is a slanted point, scanned from the master at the 1080 frame.
+const INNER_TOP = [-48.5, 32.5];
+const TOP = [[-45, 36.8], [-43.3, 38.2], [-41.6, 40.3], [-40, 42], [-35, 44], [-26, 48], [-16, 50.5], [-5, 54], [4, 56.5], [13, 58], [22, 59],
   [28, 59], [34, 56.2], [39.5, 53.2], [43.5, 50.5]];
 const TIP = [46.5, 48.8];
 const BOT = [[41.5, 48.3], [34, 49], [28, 49.5], [22, 49], [13, 47], [4, 44], [-5, 41], [-16, 38], [-26, 35],
-  [-35, 32], [-41, 30.5], [-45.5, 29.3]];
-const INNER_BOT = [-48, 28.6]; // small point at the bottom of the inner end, as in the master
+  [-35, 32], [-40, 31], [-43.3, 30], [-45, 30.2]];
+const INNER_BOT = [-48.5, 32];
 // centre line of the brow (from the traced top/bottom), for the thickness scale
 const MID = [[-48, 34.5], [-41, 36.5], [-35, 38.8], [-26, 41.8], [-16, 44.3], [-5, 47.5], [4, 50.2], [13, 52.5],
   [22, 54], [28, 54.3], [34, 52.6], [41.5, 50.8], [46.5, 48.8]];
@@ -39,8 +39,10 @@ const smooth01 = (x) => { const t = Math.min(1, Math.max(0, x)); return t * t * 
 // one, a touch lower; round 4 (judge): its outer end was ~20 master px too far out, so the outer part is pulled in
 // (outerTrim). thick is the body thickness scale (1 = traced master); tailDrop bends the outer tail down (px).
 const SIDE = {
-  L: { dropIn: 0, dropOut: 0, thick: 1, innerTrim: 0, outerTrim: 0, tailDrop: 1.5 },
-  R: { dropIn: 3, dropOut: 3.5, thick: 0.92, innerTrim: 3, outerTrim: 19, tailDrop: 1.5 },
+  L: { dropIn: 0, dropOut: 0, thick: 1, innerTrim: 0, outerTrim: 0, tailDrop: 1.5, outerFat: 0, outerLow: 0 },
+  // outerFat / outerLow (round 6): the master's gold brow stays full thickness and nearly flat right up to the
+  // strand that hides its end, so the outer part is thickened and lowered; the inner half is untouched.
+  R: { dropIn: 3, dropOut: 3.5, thick: 0.92, innerTrim: 3, outerTrim: 19, tailDrop: 1.5, outerFat: 0.3, outerLow: 6 },
 };
 
 // Patch: centred over the eye, tall enough for the expression bends.
@@ -62,8 +64,9 @@ function outline(side, bend, arch = 0, lift = 0) {
     // per-side reshape: thickness about the centre line (full on the body, fading to 1 over the tail so only the
     // tail tapers), tail bent down, drop lerped inner -> outer, outer end pulled in
     const c = midAt(dx);
-    const k = 1 + (s.thick - 1) * (1 - smooth01((dx - 30) / 16));
-    let y = c + (dy - c) * k - (s.dropIn * t + s.dropOut * (1 - t)) - s.tailDrop * smooth01((dx - 24) / 22);
+    const k = (1 + (s.thick - 1) * (1 - smooth01((dx - 30) / 16))) * (1 + s.outerFat * smooth01((dx - 13) / 15));
+    let y = c + (dy - c) * k - (s.dropIn * t + s.dropOut * (1 - t)) - s.tailDrop * smooth01((dx - 24) / 22)
+      - s.outerLow * smooth01(dx / 30);
     let x = dx + s.innerTrim * t * t - s.outerTrim * Math.pow(1 - t, 1.5);
     // expression: angry lowers the inner end along a straight slant (a frown) and pulls it a touch inward;
     // sad lifts the inner end above the outer one (the brow tilts the other way) and drops the tail a little;
