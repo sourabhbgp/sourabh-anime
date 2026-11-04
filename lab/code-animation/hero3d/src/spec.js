@@ -56,6 +56,8 @@ export const COLORS = {
   shorts: [0x1d1d22, 0x111114],
   shoe: [0xf2efe8, 0xc9c4b8], // plain white canvas shoes (our call)
   sole: [0xd8d2c4, 0xa9a294],
+  slipperSole: [0xf1f0f0, 0xbcbec8], // approved chappal (training refs 39-56): white rubber, navy thong strap and thin navy base
+  slipperStrap: [0x1d3268, 0x121f47],
   mouth: [0x7a2f2a, 0x5a1f1c],
   bg: 0xefe2c8,
 };

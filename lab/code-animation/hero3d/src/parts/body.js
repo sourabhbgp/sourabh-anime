@@ -8,6 +8,7 @@ import { loft, smoothLoft, blob, mirrorX, taperStroke, bumpGeo, softPatch, softM
 import { buildHandL } from './body/hand.js';
 import { buildShoeL } from './body/shoe.js';
 import { bakeCloth } from './body/clothBake.js';
+import { buildLowerBody, legPose } from './body/legs.js';
 
 const V = (a) => new THREE.Vector3(...a);
 const DOWN = new THREE.Vector3(0, -1, 0);
@@ -389,29 +390,6 @@ function notchGeo() {
   return softPatch(rows, COLORS.skin[1]);
 }
 
-// Real waistband, seen when the hem lifts.
-const waistbandGeo = () => {
-  const z = -0.012;
-  return loft([
-    { y: 0.992, rx: 0.136, rz: 0.094, rz2: 0.094, n: 2.5, z },
-    { y: 0.988, rx: 0.143, rz: 0.1, rz2: 0.1, n: 2.5, z },
-    { y: 0.957, rx: 0.155, rz: 0.102, rz2: 0.1, n: 2.6, z },
-    { y: 0.952, rx: 0.15, rz: 0.097, rz2: 0.095, n: 2.6, z },
-  ], { seg: 64, closed: true });
-};
-
-function shortsSeatGeo() {
-  return smoothLoft([
-    { y: 1.0, pole: true },
-    { y: 0.995, rx: 0.13, rz: 0.094, rz2: 0.098, n: 2.5, z: -0.012 },
-    { y: 0.96, rx: 0.15, rz: 0.1, rz2: 0.11, n: 2.6, z: -0.012 },
-    { y: 0.89, rx: 0.158, rz: 0.102, rz2: 0.1, n: 2.6, z: -0.012 },
-    { y: 0.83, rx: 0.15, rz: 0.098, rz2: 0.094, n: 2.5, z: -0.012 },
-    { y: 0.78, rx: 0.13, rz: 0.085, rz2: 0.088, n: 2.3, z: -0.012 },
-    { y: 0.755, pole: true, z: -0.012 },
-  ], { seg: 48 });
-}
-
 // ---------- limbs (local frames: origin at joint, bone along -Y; LEFT side, +X lateral, +Z front) ----------
 
 const neckGeo = () => smoothLoft([
@@ -494,39 +472,6 @@ const forearmGeo = (len) => smoothLoft([
   { y: -len - 0.03, pole: true },
 ], { seg: 28 });
 
-const thighSkinGeo = (len) => smoothLoft([
-  { y: 0.04, pole: true },
-  { y: 0.0, rx: 0.07, rz: 0.07 },
-  { y: -len + 0.04, rx: 0.048, rz: 0.048 },
-  { y: -len, pole: true },
-], { seg: 24 });
-
-// Shorts leg: one opening per leg, slight flare, sits on the thigh piece.
-const shortsLegGeo = () => smoothLoft([
-  { y: 0.07, pole: true },
-  { y: 0.05, rx: 0.068, rx2: 0.058, rz: 0.076, rz2: 0.082 },
-  { y: 0.0, rx: 0.084, rx2: 0.074, rz: 0.088, rz2: 0.098 },
-  { y: -0.1, rx: 0.081, rx2: 0.07, rz: 0.083, rz2: 0.092, d: drape(0.02, 0.4) },
-  { y: -0.22, rx: 0.076, rx2: 0.066, rz: 0.077, rz2: 0.082, d: drape(0.025, 0.9) },
-  { y: -0.33, rx: 0.077, rx2: 0.067, rz: 0.078, rz2: 0.078, d: drape(0.03, 1.2) },
-  { y: -0.352, rx: 0.079, rx2: 0.069, rz: 0.08, rz2: 0.08, d: drape(0.03, 1.2) },
-  { y: -0.356, rx: 0.066, rx2: 0.058, rz: 0.066, rz2: 0.066 },
-  { y: -0.357, pole: true },
-], { seg: 48 });
-
-const shinGeo = () => smoothLoft([
-  { y: 0.045, pole: true },
-  { y: 0.03, rx: 0.038, rz: 0.036 },
-  { y: 0.0, rx: 0.045, rx2: 0.044, rz: 0.046, rz2: 0.042 },
-  { y: -0.04, rx: 0.043, rx2: 0.043, rz: 0.04, rz2: 0.046 },
-  { y: -0.1, rx: 0.044, rx2: 0.048, rz: 0.036, rz2: 0.056 },
-  { y: -0.16, rx: 0.041, rx2: 0.044, rz: 0.034, rz2: 0.052 },
-  { y: -0.24, rx: 0.034, rx2: 0.035, rz: 0.03, rz2: 0.037 },
-  { y: -0.32, rx: 0.028, rx2: 0.029, rz: 0.027, rz2: 0.029 },
-  { y: -0.38, rx: 0.027, rx2: 0.028, rz: 0.028, rz2: 0.03 },
-  { y: -0.43, pole: true },
-], { seg: 28 });
-
 // ---------- assembly ----------
 
 function buildArmL(chest) {
@@ -562,15 +507,9 @@ function buildArmL(chest) {
 function buildLegL(pelvis) {
   const hip = joint('hipL', pelvis, A.hipL);
   const thigh = joint('thighL', hip, A.hipL);
-  const lenT = aim(thigh, A.kneeL);
-  mesh('thighSkinL', thigh, thighSkinGeo(lenT), COLORS.skin);
-  const leg = inked(shortsLegGeo(), COLORS.shorts, LINE.body, { threshold: -0.5, lineColor: COLORS.shorts[1] });
-  leg.name = 'shortsLegL'; thigh.add(leg);
-
+  aim(thigh, A.kneeL);
   const shin = joint('shinL', thigh, A.kneeL);
   aim(shin, A.ankleL);
-  mesh('kneeCapL', shin, blob(0.044, 0.046, 0.044), COLORS.skin);
-  mesh('shinSkinL', shin, shinGeo(), COLORS.skin);
 
   const foot = joint('footL', shin, A.ankleL);
   level(foot);
@@ -599,10 +538,6 @@ export function buildBody() {
   root.name = 'body';
 
   const pelvis = joint('pelvis', root, A.hip);
-  const seat = inked(local(shortsSeatGeo(), pelvis), COLORS.shorts, LINE.body, { threshold: -0.5, lineColor: COLORS.shorts[1] });
-  seat.name = 'shortsSeat'; pelvis.add(seat);
-  const band = inked(local(waistbandGeo(), pelvis), COLORS.shorts, LINE.detail, { threshold: -0.2, lineColor: COLORS.shorts[1] });
-  band.name = 'shortsWaistband'; pelvis.add(band);
   const teeLift = joint('teeLift', pelvis, A.hip);
 
   const spine = joint('spine', pelvis, [0, 1.08, -0.01]);
@@ -706,6 +641,7 @@ export function buildBody() {
 
   const legL = buildLegL(pelvis);
   pelvis.add(mirrorTree(legL));
+  buildLowerBody(root, pelvis); // shorts, legs and their helpers: body/legs.js
 
   root.updateMatrixWorld(true);
   applyDebugPose(root);
@@ -717,6 +653,7 @@ export function buildBody() {
 function applyDebugPose(root) {
   const pose = typeof location === 'undefined' ? null : new URLSearchParams(location.search).get('pose');
   if (!pose) return;
+  legPose(root, pose);
   const E = (x, y, z, o = 'XYZ') => new THREE.Quaternion().setFromEuler(new THREE.Euler(x, y, z, o));
   const mirror = (q) => new THREE.Quaternion(q.x, -q.y, -q.z, q.w);
   const set = (side, q, elbow) => {

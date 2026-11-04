@@ -73,6 +73,10 @@ const VIEWS = {
   legsside: { pos: [3.0, 0.62, 0], target: [0, 0.55, 0] },
   legsback: { pos: [0, 0.62, -3.0], target: [0, 0.55, 0] },
   feet: { pos: [0.55, 0.4, 1.25], target: [0, 0.07, 0.03] },
+  feettop: { pos: [0, 2.3, 0.06], target: [0, 0.03, 0.05] }, // feet agent: top, front, side, back close-ups
+  feetfront: { pos: [0, 0.14, 2.0], target: [0, 0.09, 0] },
+  feetside: { pos: [1.5, 0.12, 0.05], target: [0, 0.09, 0.05] },
+  feetback: { pos: [0, 0.16, -2.0], target: [0, 0.09, 0] },
   handL: { pos: [0.235, 0.77, 0.75], target: [0.235, 0.77, 0] }, // hand close-ups; ?handview=palm|back|pinky turns the hand
   handR: { pos: [-0.235, 0.77, 0.75], target: [-0.235, 0.77, 0] },
   anim: { pos: [0, 1.5, 2.0], target: [0, 1.46, 0] }, // head and shoulders: the Phase 2 test clip (src/anim/)
