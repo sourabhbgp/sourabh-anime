@@ -63,3 +63,48 @@ How to upload a big file by Claude in Chrome: the extension's file_upload caps a
 true`, open Create > Upload videos, then in page JS fetch the file, wrap it in a File, find the `input[type=file]`
 (search shadow roots too), set `.files` from a DataTransfer and dispatch `change`. Same for the thumbnail input
 (`accept` image/jpeg,image/png). Type the description after the title's hashtag suggestions close, and check it landed.
+
+## 2026-11-04: Nani vs Mummy part 1 compared; part 2 published
+
+Studio numbers on 2026-11-04 (detail reports run through Nov 3). Full reading of why below; research on hiding weak
+videos is in `docs/research/youtube-hiding-weak-videos.md`.
+
+| | Nani (_Y3Nknv5CTI) | Mummy part 1 (oOBNoHsPHxQ) |
+|---|---|---|
+| Views | 832,770 | 1,332 |
+| Non-subscriber share of views | 99.9% | 12.2% (159 views) |
+| Stayed to watch | 64.3% | 75.5% |
+| Still watching at 0:30 | 74% | 72% |
+| Average viewed, all | 66.2% | 59.4% |
+| Average viewed, non-subscribers | 66.2% | 66.3% |
+| Average viewed, subscribers | 57.0% | 58.3% |
+| Likes per 100 views | 3.2 | 9.6 |
+| Shares per 1,000 views | 3.2 | 6.1 |
+| Subscribers gained | +4.2K | 0 |
+| Views, first two days | 536,622, then 261,122 | 1,105, then 196 |
+
+Reading: the feed never widened Mummy to strangers (1,014 feed views, at least 855 of them subscribers). Retention ties
+once split by audience; the lower all-viewer figure is the subscriber mix. Mummy's stayed, likes and shares are higher
+on a small sample, and its 159 strangers are too few to judge. Studio does not show why it stalled. Candidates, none
+proven: Nani is the exception (other Shorts 804, 997, 1,166, 1,332); length (2:21 vs 2:03, same watch time); Diwali
+timing (Nani went up 8 days before Diwali; it still faded by Nov 3).
+
+Copies check: old part 1 (tUDuV2YWA8k) is deleted, not private. 8 title searches found no copies of Mummy by others
+(a retitled copy would not show). The re-upload is unlikely to be the main cause: the first upload also stalled (804)
+and AC 16 and fridge, never re-uploaded, stalled at the same level. Not ruled out. Do not re-upload Mummy again.
+
+Part 2 published by Sourabh 2026-11-04: https://youtube.com/shorts/retOcpCHRiM (`out/p2-final.mp4`, 2:11, from HF,
+sha256 matches MEDIA.json). Title "Mummy ka birthday bhool gaye, aur ek ghanta bacha ho, toh kya karoge? 🎂 Part 2
+#shorts"; Instagram caption with a part 1 link, full credits (Sad Trio, Heartwarming, Unraveling), Instagram handle;
+cover as JPEG; not for kids, no paid promotion, AI use Yes, 10 tags, Hindi, Film & Animation. Checks: no issues. Parts 1
+and 2 link each other (related video); part 1's description now links part 2. End card shows the Instagram handle
+(burned in; left). Expect about 1K, mostly subscribers: it is an ending for part 1 viewers, not a reach test. Read it
+at about 48 h. The real test is the next new standalone Short, under about 2:05, not already big on Instagram.
+
+Monetization correction: only engaged views on public Shorts in the Shorts feed count, not total views. About 486K
+through Nov 3, not 834K. The help page lists 10M views + 1,000 subscribers; our 3M + 500 subscribers + 3 uploads figure is
+a lower tier seen on the en-GB page. Check Studio > Earn for which applies. YPP terms update from 2027-02-01.
+
+Method: the Studio detail report URL is `/video/<id>/analytics/tab-overview/period-default/explore?entity_type=VIDEO&entity_id=<id>&time_period=4_weeks&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=ENGAGED_VIEWS&t_metrics=AVERAGE_WATCH_PERCENTAGE&dimension=SUBSCRIBED_TO_UPLOADER_STATE&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC`.
+Swap `dimension` for `DAY` or `TRAFFIC_SOURCE_TYPE`; add `t_metrics=RATINGS_LIKES`, `COMMENTS`, `SHARINGS`. Read the table with
+`document.querySelector('yta-explore-table').innerText`. The related video picker lists public videos only.
