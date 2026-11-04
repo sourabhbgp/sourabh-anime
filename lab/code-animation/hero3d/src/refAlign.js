@@ -23,8 +23,9 @@ export function matchFrame() {
   return { cx, cy, half, mPerPx };
 }
 
-// Full-body reference (public/ref/fullbody.png, 768x1344, klein v3-2500 frame). Sole on y=0, hair top on H. Tune the pixels if off.
-export const REF_BODY = { w: 768, h: 1344, soleY: 1300, topY: 35, midX: 395, topWorld: 1.72 };
+// Body reference (public/ref/body-front.png = model-sheet-v3 front view, padded). Scaled so the collar top and shorts hem line up with ours;
+// the sheet head is larger than ours (5.5 vs 7.5 heads), so compare torso, tee and arms, not the head. Tune the pixels if off.
+export const REF_BODY = { w: 660, h: 1170, soleY: 1167, topY: 35, midX: 330, topWorld: 1.72 };
 export function matchBodyFrame() {
   const r = REF_BODY;
   const mPerPx = r.topWorld / (r.soleY - r.topY);
