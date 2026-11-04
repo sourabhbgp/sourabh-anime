@@ -7,11 +7,15 @@ import * as THREE from 'three';
 import { FPS, tracksFromBVH, calibrate, solveSide } from './retarget.mjs';
 import { parseArgs } from './capture.mjs';
 import { TIMELINE } from './timeline.mjs';
+import { lowpass, lowpassQuats } from './filters.mjs';
 
 const D = 180 / Math.PI;
 const HAND_POSES = ['relaxed', 'open', 'fist', 'point', 'thumbsUp', 'grip'];
 const SPINE_K = 0.55, HEAD_K = 0.6; // chest and head follow at reduced strength
 const LIM = { spineYaw: 9, spinePitch: 5, spineRoll: 4, yaw: [-23, 28], pitch: 12, roll: 6 };
+// low-pass cutoffs in Hz: [still, moving] where a joint has both. Zero phase, -6 dB at the cutoff.
+const HZ = { spine: 2, head: 3.5, shoulder: [2.2, 6], forearm: [3, 8], hand: [2.5, 6] };
+const FAST = [1.5, 6]; // degrees per frame: below the first a joint counts as still, above the second as moving
 const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
 const smoother = (u) => { u = clamp(u, 0, 1); return u * u * u * (u * (6 * u - 15) + 10); };
 const median = (a) => [...a].sort((x, y) => x - y)[a.length >> 1];
@@ -29,14 +33,15 @@ function load(id) {
   return c;
 }
 
-/** Sample a clip at a time in seconds (nearest frame: 24 fps source, whole-frame offsets). mirror swaps the arms. */
+/** Sample a clip at a time in seconds, between frames too (rounding to a frame repeats and skips frames, which reads as buzz). mirror swaps the arms. */
 function sample(seg, t) {
   const c = load(seg.clip);
-  const f = clamp(Math.round(t * FPS), 0, c.n - 1);
-  const b = c.body[f], sgn = seg.mirror ? -1 : 1;
+  const x = clamp(t * FPS, 0, c.n - 1), f = Math.floor(x), g = Math.min(c.n - 1, f + 1), u = x - f;
+  const sgn = seg.mirror ? -1 : 1, L = seg.mirror ? 'R' : 'L', R = seg.mirror ? 'L' : 'R';
+  const sp = lerp3(c.body[f].spine, c.body[g].spine, u), hd = lerp3(c.body[f].head, c.body[g].head, u);
   return {
-    L: c[seg.mirror ? 'R' : 'L'][f], R: c[seg.mirror ? 'L' : 'R'][f],
-    spine: [sgn * b.spine[0], b.spine[1], sgn * b.spine[2]], head: [sgn * b.head[0], b.head[1], sgn * b.head[2]],
+    L: blendArm(c[L][f], c[L][g], u), R: blendArm(c[R][f], c[R][g], u),
+    spine: [sgn * sp[0], sp[1], sgn * sp[2]], head: [sgn * hd[0], hd[1], sgn * hd[2]],
   };
 }
 /** The forearm roll that brings the thumb (hand +Z) as near world up as the arm allows: the data has no thumbs-up, only the arm. */
@@ -52,7 +57,7 @@ const lerp3 = (a, b, w) => a.map((v, i) => v + (b[i] - v) * w);
 
 function idleAt(spec, t) { // the idle segment plays there and back, so it never jumps and never runs out
   const { from, to } = spec.idle, len = to - from;
-  const u = t % (2 * len);
+  const u = (t / spec.dur) * 2 * len; // one there-and-back over the whole clip: the loop closes; a few percent slower than captured, idle only
   const s = sample(spec.idle, from + (u < len ? u : 2 * len - u));
   // centred on its own average: the performer was facing a partner, the hero faces the camera
   if (!spec.idle.mean) {
@@ -102,7 +107,38 @@ function build(spec) {
     const y = clamp(sy + head[0] * HEAD_K, ...LIM.yaw), p = clamp(sp + head[1] * HEAD_K, -LIM.pitch, LIM.pitch), r = clamp(sr + head[2] * HEAD_K, -LIM.roll, LIM.roll);
     raw.body.push([sy, sp, sr, y, p, r, shrug].map((v) => +v.toFixed(3)));
   }
-  return { fps: FPS, frames, beats: spec.beats, talk: spec.talk || [-1, -1], mouth: spec.mouth, handPoses: HAND_POSES, credits: spec.credits, raw, anime: animePass(raw) };
+  return { fps: FPS, frames, beats: spec.beats, talk: spec.talk || [-1, -1], mouth: spec.mouth, handPoses: HAND_POSES, credits: spec.credits, raw, anime: animePass(polish(raw)) };
+}
+
+const smoothOf = (x, a, b) => { const u = clamp((x - a) / (b - a), 0, 1); return u * u * (3 - 2 * u); };
+const OPT = { wrap: true }; // the clip loops
+
+/** Heavy filter while a joint is nearly still, light while it travels: kills marker buzz, keeps the snap of a gesture. All zero phase. */
+function adaptiveQuats(Q, loHz, hiHz) {
+  const lo = lowpassQuats(Q, loHz, FPS, OPT), hi = lowpassQuats(Q, hiHz, FPS, OPT);
+  const a = new THREE.Quaternion(), b = new THREE.Quaternion();
+  const speed = hi.map((q, i) => a.fromArray(hi[Math.max(0, i - 1)]).angleTo(b.fromArray(q)) * D);
+  const w = lowpass(speed.map((v) => smoothOf(v, FAST[0], FAST[1])), 3, FPS, OPT).map((v) => clamp(v, 0, 1));
+  return lo.map((q, i) => a.fromArray(q).slerp(b.fromArray(hi[i]), w[i]).toArray());
+}
+function adaptive(x, loHz, hiHz) {
+  const lo = lowpass(x, loHz, FPS, OPT), hi = lowpass(x, hiHz, FPS, OPT);
+  const speed = hi.map((v, i) => Math.abs(v - hi[Math.max(0, i - 1)]) * D);
+  const w = lowpass(speed.map((v) => smoothOf(v, FAST[0], FAST[1])), 3, FPS, OPT).map((v) => clamp(v, 0, 1));
+  return lo.map((v, i) => v + (hi[i] - v) * w[i]);
+}
+
+/** Bake-time polish on the final tables, after every blend, so it also rounds off the joins. Strongest on chest and shoulder (they drive the tee). */
+function polish(raw) {
+  for (const k of ['L', 'R']) {
+    const T = raw[k], Fu = adaptiveQuats(T.map((r) => r.slice(0, 4)), HZ.shoulder[0], HZ.shoulder[1]);
+    const th = adaptive(T.map((r) => r[4]), HZ.forearm[0], HZ.forearm[1]), tw = adaptive(T.map((r) => r[5]), HZ.forearm[0], HZ.forearm[1]);
+    const wr = adaptiveQuats(T.map((r) => r.slice(6, 10)), HZ.hand[0], HZ.hand[1]);
+    raw[k] = T.map((r, i) => [...Fu[i], th[i], tw[i], ...wr[i], ...r.slice(10)].map((v) => +v.toFixed(5)));
+  }
+  const ch = [0, 1, 2, 3, 4, 5].map((c) => lowpass(raw.body.map((b) => b[c]), c < 3 ? HZ.spine : HZ.head, FPS, OPT));
+  raw.body = raw.body.map((b, i) => [...ch.map((c) => c[i]), b[6]].map((v) => +v.toFixed(3)));
+  return raw;
 }
 
 /** Optional key pose version: a pure time remap of the raw tables per limb. Speed minima are the keys; the pose holds there, then

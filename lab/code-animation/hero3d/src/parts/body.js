@@ -7,6 +7,7 @@ import { ANCHORS as A, COLORS, LINE } from '../spec.js';
 import { loft, smoothLoft, blob, mirrorX, taperStroke, bumpGeo, softPatch, softMaterial, Curve1D } from './body/geo.js';
 import { buildHandL } from './body/hand.js';
 import { buildShoeL } from './body/shoe.js';
+import { bakeCloth } from './body/clothBake.js';
 
 const V = (a) => new THREE.Vector3(...a);
 const DOWN = new THREE.Vector3(0, -1, 0);
@@ -533,11 +534,14 @@ function buildArmL(chest) {
   const upper = joint('upperArmL', shoulder, A.shoulderL);
   const lenU = aim(upper, A.elbowL);
   mesh('upperArmSkinL', upper, upperArmSkinGeo(lenU), COLORS.skin);
-  mesh('cuffL', upper, cuffGeo(), COLORS.teeTrim, LINE.body * 0.8);
+  // Cloth at the end of the sleeve rides this bone: it trails the arm a little and settles (see clothBake.js).
+  const lagB = joint('sleeveLagL', shoulder, A.shoulderL);
+  lagB.quaternion.copy(upper.quaternion);
+  mesh('cuffL', lagB, cuffGeo(), COLORS.teeTrim, LINE.body * 0.8);
   const rootFold = new THREE.Mesh(taperStroke([[0.0455, -0.1, 0.0375], [0.0305, -0.125, 0.0485], [0.012, -0.136, 0.0545]], 0.0024), flat(COLORS.tee[1]));
-  rootFold.name = 'sleeveFoldL'; upper.add(rootFold);
-  const ribs = new THREE.Mesh(cuffRibGeo(), flat(COLORS.teeTrim[1], { side: THREE.DoubleSide })); ribs.name = 'cuffRibsL'; upper.add(ribs);
-  const mouth = new THREE.Mesh(cuffMouthGeo(), flat(0x0a0f20, { side: THREE.DoubleSide })); mouth.name = 'sleeveMouthL'; upper.add(mouth);
+  rootFold.name = 'sleeveFoldL'; lagB.add(rootFold);
+  const ribs = new THREE.Mesh(cuffRibGeo(), flat(COLORS.teeTrim[1], { side: THREE.DoubleSide })); ribs.name = 'cuffRibsL'; lagB.add(ribs);
+  const mouth = new THREE.Mesh(cuffMouthGeo(), flat(0x0a0f20, { side: THREE.DoubleSide })); mouth.name = 'sleeveMouthL'; lagB.add(mouth);
 
   const fore = joint('forearmL', upper, A.elbowL);
   const lenF = aim(fore, A.wristL);
@@ -648,39 +652,55 @@ export function buildBody() {
   }
 
   // Sleeves: root on the helper, blending to the arm over 9 cm.
-  for (const [upper, helper, tag, geo] of [[upperL, helperL, 'L', sleeveGeo()], [upperR, helperR, 'R', mirrorX(sleeveGeo())]]) {
+  const lagL = root.getObjectByName('sleeveLagL'), lagR = root.getObjectByName('sleeveLagR');
+  for (const [upper, helper, tag, geo, lagBone] of [[upperL, helperL, 'L', sleeveGeo(), lagL], [upperR, helperR, 'R', mirrorX(sleeveGeo()), lagR]]) {
     const sd = tag === 'L' ? 1 : -1;
     // The outer side (the top of a raised arm) stays almost rigid so its line stays straight; the armpit side blends over 9 cm.
     addSkin(geo, (x, y) => { const lat = Math.min(1, Math.max(0, (sd * x) / 0.05)); const a = sstep(0.0, -0.09 * (1 - 0.75 * lat), y); return [[1, a], [0, 1 - a]]; });
-    const sl = skinnedMesh('sleeve' + tag, upper, geo, toon(COLORS.tee), new THREE.Skeleton([helper, upper]), root);
+    const sl = skinnedMesh('sleeve' + tag, upper, geo, toon(COLORS.tee), new THREE.Skeleton([helper, lagBone]), root);
     outline(sl, LINE.body * 0.72);
   }
 
-  // Runs before the pelvis subtree updates each frame: helpers take half the arm, the shoulder and hem lift with a
-  // raised arm, and the arm-down and arm-up painted shapes swap.
-  const sides = [['L', root.getObjectByName('shoulderL'), upperL, helperL, liftL], ['R', root.getObjectByName('shoulderR'), upperR, helperR, liftR]]
-    .map(([tag, sh, up, helper, lift]) => ({ tag, sh, up, helper, lift, l0: lift.position.clone(), sh0: sh.position.clone(), h0: helper.position.clone(), up0: up.quaternion.clone().invert(),
+  // Runs before the pelvis subtree updates each frame: helpers take half the arm, the shoulder and hem lift with a raised
+  // arm, painted shapes fade. In a clip every value comes from the baked table (clothBake.js); a pose outside it uses the
+  // plain formulas.
+  const sides = [['L', root.getObjectByName('shoulderL'), upperL, helperL, liftL, lagL], ['R', root.getObjectByName('shoulderR'), upperR, helperR, liftR, lagR]]
+    .map(([tag, sh, up, helper, lift, lag]) => ({ tag, sh, up, helper, lift, lag, l0: lift.position.clone(), sh0: sh.position.clone(), h0: helper.position.clone(), up0: up.quaternion.clone().invert(),
       rest: new THREE.Vector3(0, -1, 0).applyQuaternion(up.quaternion) }));
-  const lift0 = teeLift.position.clone(), qa = new THREE.Quaternion(), va = new THREE.Vector3(), Q1 = new THREE.Quaternion();
+  const baked = bakeCloth(sides[0].up0, sides[0].rest);
+  if (typeof window !== 'undefined') window.__clothHits = () => (baked ? baked.frameOf.size + ' unique poses' : 'no table');
+  const lift0 = teeLift.position.clone(), qa = new THREE.Quaternion(), qb = new THREE.Quaternion(), va = new THREE.Vector3(), Q1 = new THREE.Quaternion();
   const pelvisUpdate = pelvis.updateMatrixWorld;
   pelvis.updateMatrixWorld = function (force) {
+    const fr = baked ? baked.find(sides[0].sh.quaternion, sides[1].sh.quaternion) : undefined;
     let top = 0;
     for (const a of sides) {
       qa.copy(a.up.quaternion).multiply(a.up0).premultiply(a.sh.quaternion);
-      a.helper.quaternion.slerpQuaternions(Q1, qa, 0.5);
-      const angle = va.copy(a.rest).applyQuaternion(qa).angleTo(DOWN);
-      const raise = sstep(1.05, 1.75, angle);
+      let raise, lift, down, upF;
+      if (fr !== undefined) {
+        const t = baked.side[a.tag];
+        raise = t.raise[fr]; lift = t.lift[fr]; down = t.down[fr]; upF = t.up[fr];
+        a.helper.quaternion.slerpQuaternions(Q1, qb.copy(t.helperDelta[fr]).multiply(qa), 0.5);
+        // sleeve end: the arm's rotation with the trailing delta, expressed in the shoulder's frame
+        a.lag.quaternion.copy(a.sh.quaternion).invert().multiply(t.sleeveDelta[fr]).multiply(a.sh.quaternion).multiply(a.up.quaternion);
+      } else {
+        const angle = va.copy(a.rest).applyQuaternion(qa).angleTo(DOWN);
+        raise = sstep(1.05, 1.75, angle); lift = sstep(0.9, 1.6, angle);
+        down = 1 - sstep(0.45, 0.75, angle); upF = sstep(0.85, 1.15, angle);
+        a.helper.quaternion.slerpQuaternions(Q1, qa, 0.5);
+        a.lag.quaternion.copy(a.up.quaternion);
+      }
       top = Math.max(top, raise);
       a.sh.position.y = a.sh0.y + 0.024 * raise;
       a.helper.position.y = a.h0.y + 0.024 * raise;
-      a.lift.position.y = a.l0.y + 0.05 * sstep(0.9, 1.6, angle);
-      const down = 1 - sstep(0.45, 0.75, angle), upF = sstep(0.85, 1.15, angle);
+      a.lag.position.copy(a.up.position);
+      a.lift.position.y = a.l0.y + 0.05 * lift;
       downMat[a.tag].opacity = down;
       upMat[a.tag].opacity = upF;
-      for (const m of armDown[a.tag]) m.visible = down > 0;
-      for (const m of armRaised[a.tag]) m.visible = upF > 0;
+      for (const m of armDown[a.tag]) m.visible = down > 0.004;
+      for (const m of armRaised[a.tag]) m.visible = upF > 0.004;
     }
-    teeLift.position.y = lift0.y + 0.024 * top;
+    teeLift.position.y = lift0.y + 0.024 * (fr !== undefined ? baked.top[fr] : top);
     pelvisUpdate.call(this, force);
   };
 
@@ -689,6 +709,7 @@ export function buildBody() {
 
   root.updateMatrixWorld(true);
   applyDebugPose(root);
+  if (typeof window !== 'undefined') window.__heroBody = root; // tools/cloth-scan.mjs reads the rig through this
   return root;
 }
 

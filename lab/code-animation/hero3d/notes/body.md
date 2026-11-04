@@ -215,6 +215,18 @@ Next:
 - `neckWorldGeo` warp and the elbow point reverted. The q34 dark gap beside the neck and the round bent elbow are accepted.
 - Arm-down ink fades out over 0.45 to 0.75 rad, armpit folds fade in over 0.85 to 1.15 rad (`downMat`, `upMat`, per side).
 
+## Cloth in motion (mocap clip, 2026-11-04)
+Tools: `tools/cloth-scan.mjs` (per-frame bones, rig outputs, skinned vertices), `tools/cloth-report.mjs`, `tools/cloth-buzz.py`,
+`tools/cloth-determinism.mjs`. Jitter = point minus its own 5-frame smooth, px of the mocap frame.
+- `src/parts/body/clothBake.js`: fades, lifts and lag are tables per frame, baked at load from the clip. body.js has no clock,
+  so the frame is found by exact match on both shoulder rotations (armRig's Fu * up0Inv). If armRig changes that formula the
+  lookup misses and the plain formulas run: check `window.__clothHits()` and teeLift jitter near 0.
+- Only clips with unique poses bake (mocap). The hands clip has holds (101 unique of 438), so it keeps the plain formulas, and
+  a hook in player.js passing the time would be the clean way to bake it. `?noclothbake` turns the table off.
+- `sleeveLagL/R` (child of the shoulder, same rest as the upper arm) carries the sleeve end, cuff, ribs, mouth and sleeve fold:
+  trails the arm up to 0.06 rad (soft limit) and settles. Helpers trail up to 0.12 rad.
+- Pixel buzz is not a clean measure here: a fast arm sweeping past a pixel counts as out and back. Use the point numbers.
+
 ## Reused open code and research (Sourabh asked for open building blocks first)
 - REUSED: scottstts/Threejs-Awesome-Graphics-Agent-Skills, MIT (c) 2026 Scott Sun,
   https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills
