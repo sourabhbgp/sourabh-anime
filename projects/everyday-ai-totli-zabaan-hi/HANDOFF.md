@@ -1,7 +1,7 @@
 # Reel eight: START HERE (2026-11-05, session closed)
 **Next session: rework Scene 4, storyboard first.** Sourabh watched D4: "still not good". Do not touch the video first. Make a low-resolution 2x2 storyboard of Scene 4 (cheap, rough), get his OK on the shots, and only then draw the full single frames. He gave no specific notes on D4: ask him what fails before designing.
 
-**State:** best draft `render/s1-s5-D4.mp4` (110.20 s, Scenes 1 to 5). Taste `review/taste-D4.md`: Scene 4 8.4, Scene 5 7.3, whole 8.0, trim list inside (scores are not his). He rejected it, so his view wins. QA of D4 was still running at close: check `review/qa-D4-independent.md`.
+**State:** best draft `render/s1-s5-D4.mp4` (110.20 s, Scenes 1 to 5). Taste `review/taste-D4.md`: Scene 4 8.4, Scene 5 7.3, whole 8.0, trim list inside (scores are not his). He rejected it, so his view wins. QA of D4: FAIL, 7 major, all in the first half or the start of the peak (`review/qa-D4-independent.md`): dusk plates do not register, H-glass is a different head (black hair, no grey), rail turn pops, door view soft, tablet hand melts. The one-face rule itself passed: jaw shift 0 on all sampled frames.
 
 **Decided and final (`concepts/scene4-locked.md`):** time pass = light drains on S2-05bF, no clock; tablet already in her hand; no glass tilt, no jug; feet show the struggle; "Ba.. ba.. be.. be..", "Be.. be.. bai.. bai..", "Be...ta." only, "Baitho" first heard on the tape in Scene 6; one face (`N4-PEAK`, D3 at 1:20) to the end, no face changes, jaw exact; no pat; no tear wipe; about 46 s for now, he cuts later.
 **Working assumptions he has not reviewed in the film:** his hand swapping the plug at dusk; camera following the cord; 2 to 3 frame joins on looks.
