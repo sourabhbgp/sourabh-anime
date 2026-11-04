@@ -54,6 +54,16 @@ Fingers up: right back = left, right palm = right, left back = right, left palm 
 - Right hand trap: fills are moved by every pose, and mirrorTree clones the moved state, so the base offset lives in
   `fill.userData.x` (left value) and blendHandPoses flips its sign for R. Reading the live position put the right fills on the bone.
 
+## Round 2 (judge w3: hands 7.5, wrists 7.5)
+- Fist: finger curls now fan (index 1.22 to pinky 1.58 at the knuckle, middle joints 2.0 to 1.8), and the first two bones have a bowed back
+  (`arch`), so the thumb side edge is a curve with stepped fingers, not a stack of cards. `pocketFillL` is now an inked pad that closes
+  the gap beside the folded thumb; it shows only with the thumb folded in (fist, point), not in thumbsUp.
+- thumbsUp: the thumb leans toward the palm side and bends back, so it has length from the thumb side, not a round stub.
+- `thumbWebL` (on `thumb1L`): small inked skin piece that rounds the V between thumb and palm in open; it reads as thumb muscle elsewhere.
+- Wrist ink: palm, wrist cap and thumb base shells start at 2x hand ink at the wrist and fade to hand ink by 3 cm (`handInk`, `WRIST_INK`).
+  Waist frame, picture-left/right run in px: y1670 6/6, y1680 8/7, y1690 6/6, y1700 5/4, y1710 4/4, y1720 3/3. The peak at 1680 is the
+  forearm's own shell at its end cap (body.js), hand side cannot lower it.
+
 ## Debug
 - `?hands=<pose>` poses both hands in any view. `?handview=palm|back|thumb|pinky` turns both forearms.
   Close-ups: `SNAP_PREFIX=hand- node tools/snap.mjs 'handL&hands=fist&handview=palm'`.
@@ -71,11 +81,9 @@ Page errors: only the old 404 that was there before this work.
 0. While a fist closes (amount about 0.5 to 0.9) the thumb and pinky side views show an open gap inside the fingers and a small
    inkless mound at the inner bend (`shots/hand-blend.png`). No pop and no see-through at 0.7 and up, but use these frames in
    motion only: hold a fist at 0 or 1.
-1. Fist seen from the thumb side (this is what the front camera sees with the arm hanging): a boxy block with a straight
-   lower edge, and a small background triangle stays between thumb and palm. Moving the thumb in closes it but sinks the thumb
-   behind the fingers in the palm view, so I kept the palm view. Turn the forearm a little for fist shots.
+1. Fist from the thumb side (what the front camera sees with the arm hanging): rounder after round 2, still a compact block with few
+   finger lines. Turn the forearm a little for fist shots.
 2. Tiny ink ticks at the outer corner of bent joints (holdCup, grip side views). About 5 px at close-up, invisible at waist size.
 3. Small cel shadow flecks at the finger webs and a scalloped shadow along the knuckles on the back of a curled hand (grip is the
    busiest). Close-up only; on a fist it reads as knuckle shading.
 4. holdCup and grip were shaped by eye with no prop; fit them to the real cup or the other hand when those exist.
-5. Open pose: no skin web between thumb and index, a sharp V.

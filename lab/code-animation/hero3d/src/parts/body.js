@@ -66,14 +66,16 @@ function skinnedMesh(name, parent, geo, material, skeleton, root) {
   return m;
 }
 // Tee weights, world coords. Bones: 0 teeLift (pelvis child), 1 spine, 2 chest, 3 shoulderHelperL, 4 shoulderHelperR,
-// 5 upperArmL, 6 upperArmR.
+// 5 upperArmL, 6 upperArmR, 7 shoulderLiftL, 8 shoulderLiftR.
 // The drop-shoulder overhang goes with the helper, which takes half the arm's rotation.
 function teeWeights(x, y) {
   const arm = sstep(0.14, 0.22, Math.abs(x)) * sstep(1.2, 1.31, y);
   const chest = sstep(1.08, 1.24, y), low = 1 - sstep(0.9, 1.04, y);
   const rest = 1 - arm;
   const tip = sstep(0.165, 0.235, Math.abs(x)); // the very end of the overhang runs on into the sleeve
-  return [[x > 0 ? 3 : 4, arm * (1 - tip)], [x > 0 ? 5 : 6, arm * tip], [2, rest * chest], [0, rest * low], [1, rest * (1 - chest - low)]];
+  // Top of the shoulder: only rises (lift bone), on a gradient from the neck, up to the top of the raised sleeve.
+  const top = sstep(0.1, 0.2, Math.abs(x)) * sstep(1.31, 1.345, y), o = 1 - top;
+  return [[x > 0 ? 7 : 8, top], [x > 0 ? 3 : 4, o * arm * (1 - tip)], [x > 0 ? 5 : 6, o * arm * tip], [2, o * rest * chest], [1, o * rest * (1 - chest - low)], [0, o * rest * low]];
 }
 
 function mesh(name, parent, geo, colors, thick = LINE.body) {
@@ -121,7 +123,7 @@ function teeStations() {
     { y: 1.27, rx: 0.22, rz: 0.122, rz2: 0.12, z, n: 2.5 },
     { y: 1.235, rx: 0.19, rz: 0.125, rz2: 0.12, z, n: 2.45 },
     { y: 1.16, rx: 0.178, rz: 0.122, rz2: 0.116, z, n: 2.4, d: drape(0.008) },
-    { y: 1.06, rx: 0.172, rz: 0.119, rz2: 0.115, z, n: 2.4, d: drape(0.012, 0.6) },
+    { y: 1.06, rx: 0.169, rz: 0.119, rz2: 0.115, z, n: 2.4, d: drape(0.012, 0.6) },
     { y: 0.96, rx: 0.174, rz: 0.118, rz2: 0.116, z, n: 2.4, d: hemFlare(0.016, 1.1, 0.004) },
     { y: 0.875, rx: 0.177, rz: 0.118, rz2: 0.117, z, n: 2.4, d: hemFlare(0.018, 1.4, 0.008), dy: hemDy },
     { y: 0.866, rx: 0.177, rz: 0.118, rz2: 0.117, z, n: 2.4, d: hemFlare(0.018, 1.4, 0.008), dy: hemDy },
@@ -163,7 +165,7 @@ function teeGeo() {
 // Front half of the neckline bends around the neck in profile. Only z moves, so the front view is unchanged.
 function collarWarpZ(z) {
   const R = 0.1, t = (z - TEE_Z) / R;
-  return t <= 0 || t >= 1 ? z : TEE_Z + R * t ** 0.72;
+  return t <= 0 || t >= 1 ? z : TEE_Z + R * t ** 0.8;
 }
 
 // Point on the tee surface (front side=+1, back=-1) at world x, y, pushed out by `off`.
@@ -202,12 +204,12 @@ function teeShapes(teeWorld, sleeveWorld) {
     return hit ? hit.point.addScaledVector(new THREE.Vector3(0, 0, 1), off).toArray() : null;
   };
   // Tapered shape along a curve: pointed at both ends, fattest a third of the way along.
-  const shape = (ctrl, w) => {
+  const shape = (ctrl, w, fatStart = false) => {
     const curve = new THREE.CatmullRomCurve3(ctrl.map(([x, y]) => new THREE.Vector3(x, y, 0)));
     const n = 16, pos = [], idx = [];
     for (let i = 0; i <= n; i++) {
       const t = i / n, q = curve.getPoint(t), tg = curve.getTangent(t);
-      const hw = Math.max(0.0002, w * Math.sin(Math.PI * t ** 0.7) ** 0.9);
+      const hw = Math.max(0.0002, fatStart ? w * Math.min(1, t / 0.1) * (1 - t) ** 1.4 : w * Math.sin(Math.PI * t ** 0.7) ** 0.9);
       const a = onTee(q.x - tg.y * hw, q.y + tg.x * hw), b = onTee(q.x + tg.y * hw, q.y - tg.x * hw);
       if (!a || !b) return null;
       pos.push(...a, ...b);
@@ -224,10 +226,10 @@ function teeShapes(teeWorld, sleeveWorld) {
     for (let i = 0; i <= 12; i++) { const q = curve.getPoint(i / 12), h = onTee(q.x, q.y, 0.002); if (h) pts.push(h); }
     return taperStroke(pts, r);
   };
-  const folds = [ // one long diagonal per side, not mirrored, plus a short one
-    shape([[0.172, 1.325], [0.135, 1.25], [0.09, 1.165], [0.05, 1.095]], 0.0105),
-    shape([[-0.15, 1.312], [-0.122, 1.225], [-0.078, 1.135], [-0.052, 1.082]], 0.0095),
-    shape([[0.07, 1.3], [0.086, 1.27], [0.089, 1.238]], 0.005),
+  const folds = [ // fat at a tension point, thin fast, curved; one strong (armpit), small ones at the shoulder
+    shape([[0.176, 1.252], [0.15, 1.206], [0.119, 1.18], [0.092, 1.171]], 0.0105, true),
+    shape([[0.158, 1.33], [0.142, 1.3], [0.122, 1.284]], 0.0052, true),
+    shape([[-0.152, 1.322], [-0.14, 1.285], [-0.116, 1.262]], 0.0058, true),
   ].filter(Boolean);
 
   // Where the sleeve comes out of the torso on the front: the same navy on both sides, so it needs drawing.
@@ -241,17 +243,22 @@ function teeShapes(teeWorld, sleeveWorld) {
     }
     return (lo + hi) / 2;
   };
+  const raw = [];
+  for (let i = 0; i <= 10; i++) { const y = 1.25 - i * 0.0108; raw.push([crossX(y), y]); }
+  // A straight fit: the scan is noisy in x, and the wobble tore the strip into a ring.
+  const n0 = raw.length, my = raw.reduce((a, r) => a + r[1], 0) / n0, mx = raw.reduce((a, r) => a + r[0], 0) / n0;
+  const slope = raw.reduce((a, r) => a + (r[1] - my) * (r[0] - mx), 0) / raw.reduce((a, r) => a + (r[1] - my) ** 2, 0);
   const rows = [];
-  for (let i = 0; i <= 10; i++) { const y = 1.25 - i * 0.0108; rows.push([crossX(y), y]); }
+  for (let i = 0; i <= 20; i++) { const y = 1.25 - i * 0.0054; rows.push([mx + slope * (y - my), y]); }
   const edge = { L: [], R: [] }, pit = { L: [], R: [] }, edgeInk = { L: [], R: [] };
   for (const [tag, sd] of [['L', 1], ['R', -1]]) {
     const ink = rows.map(([x, y]) => onTee(sd * (x - 0.0006), y, 0.0022)).filter(Boolean);
     edgeInk[tag].push(taperStroke(ink, 0.0016));
-    // Hard shadow strip on the torso beside the line, 12 to 18 px wide, pointed at both ends.
+    // One solid tapered shadow on the torso beside the line: widest high up, a point at the cuff.
     const pos = [], idx = [];
     rows.forEach(([x, y], i) => {
-      const w = 0.0105 * Math.sin(Math.PI * Math.min(1, (i + 0.25) / rows.length)) ** 0.6;
-      pos.push(...onTee(sd * (x + 0.001), y), ...onTee(sd * (x - w), y));
+      const t = i / (rows.length - 1), w = 0.0125 * Math.min(1, t / 0.12) * (1 - t) ** 0.8;
+      pos.push(...onTee(sd * (x + 0.004), y, 0.0042), ...onTee(sd * (x - w), y, 0.0042));
     });
     for (let i = 0; i < rows.length - 1; i++) { const a = i * 2; idx.push(a, a + 1, a + 2, a + 2, a + 1, a + 3); }
     const strip = new THREE.BufferGeometry();
@@ -348,7 +355,17 @@ const NECK_ST = [
   { y: 1.49, rx: 0.045, rz: 0.036, z: -0.005, x: 0.001 },
   { y: 1.505, pole: true },
 ];
-const neckWorldGeo = () => smoothLoft(NECK_ST, { seg: 40, step: 0.004 });
+function neckWorldGeo() {
+  const g = smoothLoft(NECK_ST, { seg: 40, step: 0.004 });
+  // The skin beside the neck follows the bent neckline, so no dark gap opens at the band in 3/4. Only z moves.
+  const p = g.attributes.position;
+  for (let i = 0; i < p.count; i++) {
+    const k = sstep(0.055, 0.085, Math.abs(p.getX(i))) * (1 - sstep(1.388, 1.41, p.getY(i)));
+    if (k > 0 && p.getZ(i) > TEE_Z) p.setZ(i, p.getZ(i) + k * (collarWarpZ(p.getZ(i) + 0.012) - p.getZ(i)));
+  }
+  g.computeVertexNormals();
+  return g;
+}
 const neckCurves = (() => {
   const st = NECK_ST.filter((r) => !r.pole), ys = st.map((r) => r.y);
   return { rx: new Curve1D(ys, st.map((r) => r.rx)), rz: new Curve1D(ys, st.map((r) => r.rz)), z: new Curve1D(ys, st.map((r) => r.z)), n: new Curve1D(ys, st.map((r) => r.n ?? 2)) };
@@ -543,12 +560,14 @@ function buildArmL(chest) {
   const lenU = aim(upper, A.elbowL);
   mesh('upperArmSkinL', upper, upperArmSkinGeo(lenU), COLORS.skin);
   mesh('cuffL', upper, cuffGeo(), COLORS.teeTrim, LINE.body * 0.8);
+  const rootFold = new THREE.Mesh(taperStroke([[0.0455, -0.1, 0.0375], [0.0305, -0.125, 0.0485], [0.012, -0.136, 0.0545]], 0.0024), flat(COLORS.tee[1]));
+  rootFold.name = 'sleeveFoldL'; upper.add(rootFold);
   const ribs = new THREE.Mesh(cuffRibGeo(), flat(COLORS.teeTrim[1], { side: THREE.DoubleSide })); ribs.name = 'cuffRibsL'; upper.add(ribs);
   const mouth = new THREE.Mesh(cuffMouthGeo(), flat(0x0a0f20, { side: THREE.DoubleSide })); mouth.name = 'sleeveMouthL'; upper.add(mouth);
 
   const fore = joint('forearmL', upper, A.elbowL);
   const lenF = aim(fore, A.wristL);
-  mesh('elbowCapL', fore, blob(0.03, 0.031, 0.031), COLORS.skin);
+  mesh('elbowCapL', fore, blob(0.027, 0.03, 0.03).translate(0, 0, -0.007), COLORS.skin); // slight point when bent
   mesh('forearmSkinL', fore, forearmGeo(lenF), COLORS.skin);
   // Elbow landmark: one short skin tick on the outer line, just under the cuff.
   const tick = new THREE.Mesh(taperStroke([[0.0312, 0.012, -0.0135], [0.0332, -0.004, -0.0135], [0.0318, -0.021, -0.0115]], 0.0011), SKIN_INK_2S);
@@ -567,7 +586,8 @@ function buildLegL(pelvis) {
   const thigh = joint('thighL', hip, A.hipL);
   const lenT = aim(thigh, A.kneeL);
   mesh('thighSkinL', thigh, thighSkinGeo(lenT), COLORS.skin);
-  mesh('shortsLegL', thigh, shortsLegGeo(), COLORS.shorts);
+  const leg = inked(shortsLegGeo(), COLORS.shorts, LINE.body, { threshold: -0.5, lineColor: COLORS.shorts[1] });
+  leg.name = 'shortsLegL'; thigh.add(leg);
 
   const shin = joint('shinL', thigh, A.kneeL);
   aim(shin, A.ankleL);
@@ -601,14 +621,10 @@ export function buildBody() {
   root.name = 'body';
 
   const pelvis = joint('pelvis', root, A.hip);
-  const seat = inked(local(shortsSeatGeo(), pelvis), COLORS.shorts, LINE.body, { threshold: -0.5 });
+  const seat = inked(local(shortsSeatGeo(), pelvis), COLORS.shorts, LINE.body, { threshold: -0.5, lineColor: COLORS.shorts[1] });
   seat.name = 'shortsSeat'; pelvis.add(seat);
-  const band = inked(local(waistbandGeo(), pelvis), COLORS.shorts, LINE.detail, { threshold: -0.2 });
+  const band = inked(local(waistbandGeo(), pelvis), COLORS.shorts, LINE.detail, { threshold: -0.2, lineColor: COLORS.shorts[1] });
   band.name = 'shortsWaistband'; pelvis.add(band);
-  const crotch = new THREE.BufferGeometry();
-  crotch.setAttribute('position', new THREE.Float32BufferAttribute([-0.009, 0.792, 0.078, 0.009, 0.792, 0.078, 0, 0.768, 0.078], 3));
-  crotch.setIndex([0, 2, 1]);
-  const crotchV = new THREE.Mesh(local(crotch, pelvis), flat(COLORS.shorts[1], { side: THREE.DoubleSide })); crotchV.name = 'shortsCrotchV'; pelvis.add(crotchV);
   const teeLift = joint('teeLift', pelvis, A.hip);
 
   const spine = joint('spine', pelvis, [0, 1.08, -0.01]);
@@ -630,6 +646,8 @@ export function buildBody() {
 
   const helperL = joint('shoulderHelperL', chest, A.shoulderL);
   const helperR = joint('shoulderHelperR', chest, A.shoulderR);
+  const liftL = joint('shoulderLiftL', chest, A.shoulderL);
+  const liftR = joint('shoulderLiftR', chest, A.shoulderR);
   const armL = buildArmL(chest);
   chest.add(mirrorTree(armL));
   const upperL = armL.getObjectByName('upperArmL');
@@ -637,7 +655,7 @@ export function buildBody() {
   root.updateMatrixWorld(true);
 
   // Tee: one skinned mesh; its ink and painted shapes share the skeleton.
-  const skel = new THREE.Skeleton([teeLift, spine, chest, helperL, helperR, upperL, upperR]);
+  const skel = new THREE.Skeleton([teeLift, spine, chest, helperL, helperR, upperL, upperR, liftL, liftR]);
   const teeWorld = teeGeo();
   const onSpine = (g) => local(addSkin(g, teeWeights), spine);
   const shapes = teeShapes(teeWorld, sleeveGeo().applyMatrix4(upperL.matrixWorld));
@@ -655,15 +673,17 @@ export function buildBody() {
 
   // Sleeves: root on the helper, blending to the arm over 9 cm.
   for (const [upper, helper, tag, geo] of [[upperL, helperL, 'L', sleeveGeo()], [upperR, helperR, 'R', mirrorX(sleeveGeo())]]) {
-    addSkin(geo, (x, y) => { const a = sstep(0.0, -0.09, y); return [[1, a], [0, 1 - a]]; });
+    const sd = tag === 'L' ? 1 : -1;
+    // The outer side (the top of a raised arm) stays almost rigid so its line stays straight; the armpit side blends over 9 cm.
+    addSkin(geo, (x, y) => { const lat = Math.min(1, Math.max(0, (sd * x) / 0.05)); const a = sstep(0.0, -0.09 * (1 - 0.75 * lat), y); return [[1, a], [0, 1 - a]]; });
     const sl = skinnedMesh('sleeve' + tag, upper, geo, toon(COLORS.tee), new THREE.Skeleton([helper, upper]), root);
     outline(sl, LINE.body * 0.72);
   }
 
   // Runs before the pelvis subtree updates each frame: helpers take half the arm, the shoulder and hem lift with a
   // raised arm, and the arm-down and arm-up painted shapes swap.
-  const sides = [['L', root.getObjectByName('shoulderL'), upperL, helperL], ['R', root.getObjectByName('shoulderR'), upperR, helperR]]
-    .map(([tag, sh, up, helper]) => ({ tag, sh, up, helper, sh0: sh.position.clone(), h0: helper.position.clone(), up0: up.quaternion.clone().invert(),
+  const sides = [['L', root.getObjectByName('shoulderL'), upperL, helperL, liftL], ['R', root.getObjectByName('shoulderR'), upperR, helperR, liftR]]
+    .map(([tag, sh, up, helper, lift]) => ({ tag, sh, up, helper, lift, l0: lift.position.clone(), sh0: sh.position.clone(), h0: helper.position.clone(), up0: up.quaternion.clone().invert(),
       rest: new THREE.Vector3(0, -1, 0).applyQuaternion(up.quaternion) }));
   const lift0 = teeLift.position.clone(), qa = new THREE.Quaternion(), va = new THREE.Vector3(), Q1 = new THREE.Quaternion();
   const pelvisUpdate = pelvis.updateMatrixWorld;
@@ -677,6 +697,7 @@ export function buildBody() {
       top = Math.max(top, raise);
       a.sh.position.y = a.sh0.y + 0.024 * raise;
       a.helper.position.y = a.h0.y + 0.024 * raise;
+      a.lift.position.y = a.l0.y + 0.05 * sstep(0.9, 1.6, angle);
       for (const m of armDown[a.tag]) m.visible = angle < 0.6;
       for (const m of armRaised[a.tag]) m.visible = angle > 1.0;
     }
@@ -705,6 +726,7 @@ function applyDebugPose(root) {
   };
   const up = E(0, 0, 1.42);
   if (pose === 'armup') { set('L', up, 0.15); set('R', up, 0.15); }
+  if (/^a\d+$/.test(pose)) { const q = E(0, 0, (Number(pose.slice(1)) - 9) * Math.PI / 180); set('L', q, 0.15); set('R', q, 0.15); } // ?pose=a60: arm at 60 degrees
   if (pose === 'wave') set('L', E(0, 0, 0.3).multiply(E(0, 0.5, 0)), 2.3);
   if (pose === 'across') set('L', E(0, -0.3, 0).multiply(E(-0.72, 0, 0)).multiply(E(0, -Math.PI / 2, 0)), 1.5);
 }

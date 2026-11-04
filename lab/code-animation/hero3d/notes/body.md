@@ -201,6 +201,15 @@ Next:
 - Wrist: forearm runs into the palm and `wristCapL/R` is hidden from body.js (hand.js untouched). `elbowTick`.
 - `wave` and `across` re-posed: forearm at chest height, wave hand in the waist frame.
 
+## Waist round w4 (judge w3)
+- Folds: three short curved shapes, fat at a tension point and thin fast (`shape(..., true)`); strong at his left armpit,
+  small at each shoulder. Armpit: one solid tapered strip on a straight fit of `crossX` (the scan noise made the ring).
+- Crotch mark deleted. Shorts inner ink uses the shorts shadow tone, so the hip crease lines vanish.
+- armup: `shoulderLiftL/R` bones (children of chest) rise 5 cm between 0.9 and 1.6 rad of arm angle; the tee top is
+  weighted to them on a gradient (|x| 0.10 to 0.20, y 1.31 to 1.345). Sleeve outer side nearly rigid, armpit side blends 9 cm.
+- `?pose=a30` etc: both arms at that angle. Elbow cap has a slight point. `sleeveFoldL/R`, slight waist line.
+- q34 collar: neckline warp softened (0.8) and neck skin beside the band follows it (z only).
+
 ## Reused open code and research (Sourabh asked for open building blocks first)
 - REUSED: scottstts/Threejs-Awesome-Graphics-Agent-Skills, MIT (c) 2026 Scott Sun,
   https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills

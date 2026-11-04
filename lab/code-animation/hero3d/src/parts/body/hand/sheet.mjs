@@ -1,6 +1,6 @@
 // Contact sheet of every hand pose. One Chrome, one page load per side, many shots through window.__handLab.
 // Usage (from hero3d): node src/parts/body/hand/sheet.mjs [--poses a,b] [--views palm,back,thumb,pinky] [--sides L,R]
-// Writes shots/hand-<pose>-<L|R>-<view>.png and shots/hand-sheet.png (via sheet.py).
+// Writes shots/<SNAP_PREFIX or hand->...-<pose>-<L|R>-<view>.png and <prefix>sheet.png (via sheet.py).
 import puppeteer from 'puppeteer-core';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
@@ -11,6 +11,7 @@ const views = arg('views', ['palm', 'back']);
 const sides = arg('sides', ['L', 'R']);
 const here = path.dirname(new URL(import.meta.url).pathname);
 const out = path.resolve(here, '../../../../shots');
+const prefix = process.env.SNAP_PREFIX || 'hand-';
 
 const browser = await puppeteer.launch({
   executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
@@ -29,8 +30,8 @@ for (const s of sides) {
     const [name, amt] = p.split('@'); // fist@0.5 = half way from relaxed
     await page.evaluate((a, b, c) => window.__handLab(a, b, c), name, v, amt ? +amt : 1);
     await new Promise((r) => setTimeout(r, 180));
-    await el.screenshot({ path: path.join(out, `hand-${p}-${s}-${v}.png`) });
+    await el.screenshot({ path: path.join(out, `${prefix}${p}-${s}-${v}.png`) });
   }
 }
 await browser.close();
-execFileSync('python3', [path.join(here, 'sheet.py'), out, poses.join(','), views.join(','), sides.join(',')], { stdio: 'inherit' });
+execFileSync('python3', [path.join(here, 'sheet.py'), out, poses.join(','), views.join(','), sides.join(','), prefix], { stdio: 'inherit' });
