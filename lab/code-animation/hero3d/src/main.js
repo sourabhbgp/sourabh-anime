@@ -9,6 +9,7 @@ import { matchFrame } from './refAlign.js';
 import { setupAnim } from './anim/player.js';
 import { ANIM_CLIP } from './anim/clip.js';
 import { HANDS_CLIP } from './anim/handsClip.js';
+import { makeMocapClip } from './mocap/mocapClip.js';
 
 const q = new URLSearchParams(location.search);
 const isMatch = q.get('view') === 'match'; // round 3: front ortho view framed exactly like the master image
@@ -67,12 +68,13 @@ const VIEWS = {
   handR: { pos: [-0.235, 0.77, 0.75], target: [-0.235, 0.77, 0] },
   anim: { pos: [0, 1.5, 2.0], target: [0, 1.46, 0] }, // head and shoulders: the Phase 2 test clip (src/anim/)
   hands: { pos: [0, 1.33, 3.4], target: [0, 1.27, 0] }, // waist up, wide enough that no hand leaves the frame
+  mocap: { pos: [0, 1.33, 3.4], target: [0, 1.27, 0] }, // the same frame, ready-made motion capture (src/mocap/)
 };
 const view = VIEWS[q.get('view')] || VIEWS.full;
 if (!isMatch) camera.position.set(...view.pos);
 const controls = new OrbitControls(camera, canvas);
 controls.target.set(...(isMatch ? [camera.position.x, camera.position.y, 0] : view.target));
-const isAnim = q.get('view') === 'anim' || q.get('view') === 'hands';
+const isAnim = ['anim', 'hands', 'mocap'].includes(q.get('view'));
 if (isMatch || isAnim) controls.enabled = false; // the clip's camera never moves
 controls.enableDamping = true;
 // Keep the camera across Vite's auto-reloads (each saved file reloads the page). Per tab, per view; never in snaps.
@@ -122,7 +124,7 @@ if (isMatch) {
 
 const spin = q.get('spin') === '1';
 const clock = new THREE.Clock();
-const anim = isAnim ? setupAnim({ clip: q.get('view') === 'hands' ? HANDS_CLIP : ANIM_CLIP, hero, scene, camera, renderer, query: q }) : null;
+const anim = isAnim ? setupAnim({ clip: q.get('view') === 'mocap' ? makeMocapClip(q) : q.get('view') === 'hands' ? HANDS_CLIP : ANIM_CLIP, hero, scene, camera, renderer, query: q }) : null;
 function frame() {
   if (anim) { anim.tick(); requestAnimationFrame(frame); return; }
   const t = clock.getElapsedTime();
