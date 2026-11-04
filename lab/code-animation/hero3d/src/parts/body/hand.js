@@ -1,97 +1,283 @@
-// Relaxed, loosely curled LEFT hand (character's left). The right hand is a mirror (see body.js).
-// Hand group frame: origin at the wrist, -Y along the forearm, palm faces -X (toward the thigh), thumb toward +Z.
+// LEFT hand (character's left). The right hand is a mirrored copy (mirrorTree in body.js).
+// Hand group frame: origin at the wrist, -Y along the forearm toward the fingers, back of the hand +X, palm -X,
+// thumb side +Z. Every finger bone is a rigid piece whose two ends are round caps centred on its joints, so a bend
+// never opens a gap and the silhouette stays the same at any angle. Poses: hand/poses.js, setHandPose() below.
 import * as THREE from 'three';
-import { inked } from '../../toon.js';
+import { toon, flat, outlineUniforms, outlineVertexCommon, outlineVertexOffset } from '../../toon.js';
 import { COLORS } from '../../spec.js';
-import { loft, smoothLoft, blob, bumpGeo } from './geo.js';
+import { loft, smoothLoft, blob, bumpGeo, taperStroke, Curve1D } from './geo.js';
+import { HAND_POSES, HAND_POSE_NAMES, FINGER_NAMES, poseQuats } from './hand/poses.js';
 
-const LW = 0.0028; // hand ink: between detail and body
+export { HAND_POSES, HAND_POSE_NAMES };
 
-// One finger segment: a soft capsule along -Y with round hidden caps at both ends (bend-safe).
-function phalanx(len, r, tip = false, pad = 1.08, knuckle = 0) {
-  const ry = r * 0.86; // thickness (palm to back) is a little less than width
-  const g = smoothLoft([
-    { y: r * 0.72, pole: true },
-    { y: r * 0.45, rx: ry * 0.78, rz: r * 0.78 },
-    { y: 0, rx: ry, rx2: ry * pad, rz: r },
-    { y: -len * 0.5, rx: ry * 0.94, rx2: ry * pad * 1.02, rz: r * 0.95 },
-    { y: -len, rx: ry * 0.9, rx2: ry * pad * 0.98, rz: r * (tip ? 0.86 : 0.9) },
-    { y: -len - r * (tip ? 0.5 : 0.45), rx: ry * 0.62, rz: r * 0.62 },
-    { y: -len - r * (tip ? 0.82 : 0.72), pole: true },
-  ], { seg: 16 });
-  return knuckle ? bumpGeo(g, [{ a: [ry * 0.95, -r * 0.1, 0], w: r * 0.75, amp: knuckle }]) : g;
+const LW = 0.0017; // hand ink: between detail and body
+const SKIN = { sideShade: 0, threshold: -0.12 }; // plain two-tone cel: the side shade and a high threshold smudge small pieces
+const CREASE = flat(COLORS.lineSkin, { side: THREE.DoubleSide });
+const THICK = 0.86; // finger thickness (palm to back) against its width
+
+// Finger table: knuckle position, bone lengths, half width at the base and at each following joint.
+const FINGERS = {
+  index: { at: [0.003, -0.079, 0.0222], len: [0.04, 0.025, 0.018], r: [0.0077, 0.0068, 0.0059, 0.0047] },
+  middle: { at: [0.003, -0.083, 0.0072], len: [0.044, 0.028, 0.019], r: [0.0079, 0.007, 0.006, 0.0048] },
+  ring: { at: [0.003, -0.08, -0.0078], len: [0.041, 0.026, 0.018], r: [0.0075, 0.0066, 0.0057, 0.0046] },
+  pinky: { at: [0.003, -0.073, -0.0212], len: [0.032, 0.02, 0.015], r: [0.0065, 0.0057, 0.0049, 0.004] },
+};
+
+// Hand ink: the shared shell with almost no underside boost. Full boost thickens each round cap by a different amount,
+// which shows as notches at every finger joint and a heavy black line under a hanging hand.
+const INK = new THREE.MeshBasicMaterial({ color: COLORS.lineSkinOuter, side: THREE.BackSide });
+INK.onBeforeCompile = (sh) => {
+  Object.assign(sh.uniforms, outlineUniforms, { uThick: { value: LW }, uInkUnder: { value: 0.12 } });
+  sh.vertexShader = sh.vertexShader
+    .replace('#include <common>', '#include <common>\nuniform float uThick;' + outlineVertexCommon)
+    .replace('#include <begin_vertex>', '#include <begin_vertex>\n' + outlineVertexOffset('uThick'));
+};
+INK.customProgramCacheKey = () => 'outline4';
+
+function inkedSkin(geo, name) {
+  const m = new THREE.Mesh(geo, toon(COLORS.skin, SKIN));
+  m.name = name;
+  const shell = new THREE.Mesh(geo, INK);
+  shell.name = name + ':outline';
+  shell.renderOrder = -1;
+  m.add(shell);
+  return m;
 }
 
-function seg(name, parent, geo, at, q) {
+// One bone: tapered capsule along -Y. Both caps are half ellipsoids centred on the joints (y = 0 and y = -len),
+// circular in the bend plane (XY), so the next bone's cap turns inside this one without showing a step.
+function phalanx(len, r0, r1, { tip = false, pad = 1.05 } = {}) {
+  const t0 = r0 * THICK, t1 = r1 * THICK, N = 6, rings = [];
+  rings.push({ y: t0, pole: true });
+  for (let i = 1; i < N; i++) {
+    const a = (i / N) * Math.PI / 2, s = Math.sin(a);
+    rings.push({ y: t0 * Math.cos(a), rx: t0 * s, rx2: t0 * s * pad, rz: r0 * s });
+  }
+  for (let i = 0; i <= 6; i++) {
+    const u = i / 6, r = r0 + (r1 - r0) * u, t = r * THICK;
+    rings.push({ y: -len * u, rx: t, rx2: t * pad, rz: r });
+  }
+  const depth = tip ? r1 * 1.45 : t1;
+  for (let i = 1; i < N; i++) {
+    const a = (i / N) * Math.PI / 2, c = Math.cos(a);
+    rings.push({ y: -len - depth * Math.sin(a), rx: t1 * c, rx2: t1 * c * pad, rz: r1 * c });
+  }
+  rings.push({ y: -len - depth, pole: true });
+  return loft(rings, { seg: 20 });
+}
+
+// Short curved line across a bone, on the back (side +1) or the palm side (side -1).
+function crease(parent, name, y, r, side, span = 0.7, rad = 0.00052) {
+  const t = r * THICK * (side < 0 ? 1.05 : 1) + 0.00025;
+  const pts = [];
+  for (let i = 0; i <= 6; i++) {
+    const a = -span + (2 * span * i) / 6;
+    pts.push([side * t * Math.cos(a), y, r * Math.sin(a) * 1.01]);
+  }
+  const m = new THREE.Mesh(taperStroke(pts, rad, { tubular: 14, radial: 4 }), CREASE);
+  m.name = name;
+  parent.add(m);
+}
+
+function seg(name, parent, geo, at) {
   const g = new THREE.Group();
   g.name = name;
   g.position.set(...at);
-  if (q) g.quaternion.copy(q);
   parent.add(g);
-  const m = inked(geo, COLORS.skin, LW);
-  m.name = name + ':mesh';
-  g.add(m);
+  g.add(inkedSkin(geo, name + ':mesh'));
   return g;
 }
 
-const eul = (x, y, z) => new THREE.Quaternion().setFromEuler(new THREE.Euler(x, y, z, 'XYZ'));
+function palmGeo() {
+  const g = smoothLoft([
+    { y: 0.014, pole: true },
+    { y: 0.006, rx: 0.0145, rz: 0.0205, rz2: 0.0195 },
+    { y: -0.008, rx: 0.0132, rx2: 0.0138, rz: 0.0212, rz2: 0.0202 },
+    { y: -0.03, rx: 0.0118, rx2: 0.0136, rz: 0.0252, rz2: 0.0248 },
+    { y: -0.056, rx: 0.0102, rx2: 0.0122, rz: 0.0296, rz2: 0.0284, n: 2.3 },
+    { y: -0.074, rx: 0.0078, rx2: 0.0106, rz: 0.0306, rz2: 0.0288, n: 2.6 },
+    { y: -0.086, rx: 0.0062, rx2: 0.0086, rz: 0.0292, rz2: 0.0274, n: 2.6 },
+    { y: -0.091, pole: true },
+  ], { seg: 36, step: 0.004 });
+  // Knuckle line: an arc, highest at the middle finger, falling toward the pinky.
+  const arc = new Curve1D([-0.031, -0.0215, -0.0078, 0.0073, 0.0225, 0.032], [0.0125, 0.0095, 0.0028, 0, 0.0035, 0.0075]);
+  const p = g.attributes.position;
+  for (let i = 0; i < p.count; i++) {
+    const y = p.getY(i), t = Math.min(1, Math.max(0, (-0.045 - y) / 0.04));
+    p.setY(i, y + arc.at(p.getZ(i)) * t * t * (3 - 2 * t));
+  }
+  g.computeVertexNormals();
+  return bumpGeo(g, [
+    { a: [-0.012, -0.04, -0.021], b: [-0.012, -0.066, -0.021], w: 0.0095, amp: 0.0018 }, // heel of the palm, pinky side
+    { a: [-0.0115, -0.044, 0.002], w: 0.011, amp: -0.0016 }, // hollow of the palm
+    { a: [-0.0105, -0.071, 0.024], b: [-0.0105, -0.066, -0.02], w: 0.0052, amp: 0.0008 }, // pads under the fingers
+  ]);
+}
 
-// Fingers: base on the knuckle line, lengths of the 3 bones, radius, spread (about X), curl per joint (about Z).
-// Curl toward the palm = rotate -Y toward -X = negative Z rotation.
-const FINGERS = [
-  { n: 'index', at: [-0.001, -0.086, 0.0235], len: [0.038, 0.023, 0.019], r: 0.0086, spread: -0.07, curl: [0.22, 0.42, 0.3] },
-  { n: 'middle', at: [-0.001, -0.09, 0.0078], len: [0.042, 0.026, 0.02], r: 0.009, spread: 0.0, curl: [0.3, 0.52, 0.34] },
-  { n: 'ring', at: [-0.001, -0.087, -0.0078], len: [0.039, 0.024, 0.019], r: 0.0085, spread: 0.06, curl: [0.38, 0.58, 0.36] },
-  { n: 'pinky', at: [0.0, -0.08, -0.0225], len: [0.03, 0.019, 0.016], r: 0.0074, spread: 0.13, curl: [0.46, 0.62, 0.38] },
-];
+function thumbBaseGeo() {
+  return smoothLoft([
+    { y: 0.014, pole: true },
+    { y: 0.004, rx: 0.0098, rx2: 0.0122, rz: 0.0118 },
+    { y: -0.016, rx: 0.0096, rx2: 0.0128, rz: 0.0114 },
+    { y: -0.03, rx: 0.0082, rx2: 0.0098, rz: 0.0096 },
+    { y: -0.037, rx: 0.0074, rx2: 0.0076, rz: 0.0084 },
+    { y: -0.0445, pole: true },
+  ], { seg: 22, step: 0.004 });
+}
+
+// Palm surface height at (y, z): weighted nearest vertices on the wanted side.
+function surfaceX(geo, y, z, side) {
+  const p = geo.attributes.position;
+  let best = [];
+  for (let i = 0; i < p.count; i++) {
+    if (p.getX(i) * side <= 0) continue;
+    best.push([(p.getY(i) - y) ** 2 + (p.getZ(i) - z) ** 2, p.getX(i)]);
+  }
+  best = best.sort((a, b) => a[0] - b[0]).slice(0, 4);
+  const w = best.map(([d]) => 1 / (d + 1e-9));
+  return best.reduce((s, b, i) => s + b[1] * w[i], 0) / w.reduce((a, b) => a + b, 0);
+}
+
+function palmLine(hand, geo, name, yz, side, rad) {
+  const pts = yz.map(([y, z]) => [surfaceX(geo, y, z, side) + side * 0.0003, y, z]);
+  const m = new THREE.Mesh(taperStroke(pts, rad, { tubular: 24, radial: 4 }), CREASE);
+  m.name = name;
+  hand.add(m);
+}
 
 export function buildHandL() {
   const hand = new THREE.Group();
   hand.name = 'handL';
 
-  // Wrist cap (hidden round joint) + palm.
-  const wrist = inked(blob(0.0175, 0.02, 0.023), COLORS.skin, LW);
-  wrist.name = 'wristCapL';
-  hand.add(wrist);
+  hand.add(inkedSkin(blob(0.0165, 0.02, 0.0212), 'wristCapL'));
 
-  const palm = inked(bumpGeo(smoothLoft([
-    { y: 0.02, pole: true },
-    { y: 0.012, rx: 0.014, rz: 0.021 },
-    { y: -0.01, rx: 0.0145, rx2: 0.0155, rz: 0.024, rz2: 0.023 },
-    { y: -0.04, rx: 0.0135, rx2: 0.0165, rz: 0.03, rz2: 0.029 },
-    { y: -0.068, rx: 0.0125, rx2: 0.0145, rz: 0.033, rz2: 0.031, n: 2.3 },
-    { y: -0.086, rx: 0.0118, rx2: 0.012, rz: 0.033, rz2: 0.03, n: 2.4, z: 0.001 },
-    { y: -0.094, rx: 0.0085, rx2: 0.0085, rz: 0.026, rz2: 0.024, z: 0.001 },
-    { y: -0.097, pole: true, z: 0.001 },
-  ], { seg: 32 }), [
-    // Knuckles on the back of the hand (+X), one per finger, and the tendon ridge toward the middle knuckle.
-    ...FINGERS.map((f) => ({ a: [0.011, f.at[1] + 0.002, f.at[2]], w: 0.0062, amp: 0.0022 })),
-    { a: [0.013, -0.03, 0.004], b: [0.012, -0.08, 0.007], w: 0.005, amp: 0.0008 },
-  ]), COLORS.skin, LW);
-  palm.name = 'palmL';
-  // Palm cups a little toward the thigh.
-  hand.add(palm);
+  const pg = palmGeo();
+  hand.add(inkedSkin(pg, 'palmL'));
 
-  for (const f of FINGERS) {
-    let parent = seg(`${f.n}1L`, hand, phalanx(f.len[0], f.r), f.at, eul(f.spread, 0, -f.curl[0]));
-    parent = seg(`${f.n}2L`, parent, phalanx(f.len[1], f.r * 0.93, false, 1.08, f.r * 0.14), [0, -f.len[0], 0], eul(0, 0, -f.curl[1]));
-    seg(`${f.n}3L`, parent, phalanx(f.len[2], f.r * 0.86, true), [0, -f.len[1], 0], eul(0, 0, -f.curl[2]));
+  // Palm lines: the thumb crease and one line across. Back of the hand: small marks over the knuckles.
+  palmLine(hand, pg, 'palmCreaseThumbL', [[-0.016, 0.006], [-0.03, -0.002], [-0.045, 0.002], [-0.058, 0.012], [-0.064, 0.024]], -1, 0.0006);
+  palmLine(hand, pg, 'palmCreaseAcrossL', [[-0.05, -0.026], [-0.056, -0.014], [-0.06, -0.002], [-0.061, 0.008]], -1, 0.00052);
+  for (const n of FINGER_NAMES) {
+    const f = FINGERS[n];
+    palmLine(hand, pg, `knuckleTick${n}L`, [[f.at[1] + 0.0098, f.at[2] - 0.0026], [f.at[1] + 0.0108, f.at[2]], [f.at[1] + 0.0098, f.at[2] + 0.0026]], 1, 0.00045);
   }
 
-  // Thumb: fleshy metacarpal (thenar) from the palm-front near the wrist, pointing down-forward,
-  // two phalanges curling back toward the index finger.
-  const dir = new THREE.Vector3(-0.34, -0.88, 0.3).normalize();
-  const qT = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, -1, 0), dir);
-  const met = seg('thumb1L', hand, smoothLoft([
-    { y: 0.012, pole: true },
-    { y: 0.0, rx: 0.012, rx2: 0.015, rz: 0.013 },
-    { y: -0.02, rx: 0.0115, rx2: 0.015, rz: 0.0125 },
-    { y: -0.038, rx: 0.0095, rx2: 0.011, rz: 0.0105 },
-    { y: -0.046, rx: 0.007, rz: 0.008 },
-    { y: -0.05, pole: true },
-  ], { seg: 18 }), [-0.004, -0.018, 0.016], qT);
-  const t2 = seg('thumb2L', met, phalanx(0.028, 0.0098), [0, -0.04, 0], eul(0.36, 0, -0.16));
-  seg('thumb3L', t2, phalanx(0.024, 0.0094, true), [0, -0.028, 0], eul(0.4, 0, -0.1));
+  for (const n of FINGER_NAMES) {
+    const f = FINGERS[n];
+    const a = seg(`${n}1L`, hand, phalanx(f.len[0], f.r[0], f.r[1]), f.at);
+    const b = seg(`${n}2L`, a, phalanx(f.len[1], f.r[1], f.r[2]), [0, -f.len[0], 0]);
+    const c = seg(`${n}3L`, b, phalanx(f.len[2], f.r[2], f.r[3], { tip: true, pad: 1.1 }), [0, -f.len[1], 0]);
+    // Plain skin (no ink) that fills the hole inside a closed finger: rigid slim bones leave one. Shown by blendHandPoses.
+    const k = f.len[0] / 0.044;
+    const fill = new THREE.Mesh(blob(0.0115 * k, 0.0145 * k, f.r[0] * 0.9), toon(COLORS.skin, SKIN));
+    fill.name = `${n}FillL`;
+    fill.position.set(-0.0155 * k, -f.len[0] * 0.55, 0);
+    fill.userData.x = fill.position.x; // left hand value: the live position is moved by every pose
+    fill.visible = false;
+    a.add(fill);
+    crease(a, `${n}Crease1L`, -f.len[0] + 0.0012, f.r[1], -1);
+    crease(b, `${n}Crease2L`, -f.len[1] + 0.0012, f.r[2], -1);
+    crease(b, `${n}Back1L`, 0.0006, f.r[1], 1, 0.55);
+    crease(c, `${n}Back2L`, 0.0004, f.r[2], 1, 0.5);
+  }
 
+  // Plain skin in the pocket of a closed hand: hides the finger ends seen through the gap beside the thumb.
+  const pocket = new THREE.Mesh(blob(0.012, 0.0135, 0.02), toon(COLORS.skin, SKIN));
+  pocket.name = 'pocketFillL';
+  pocket.position.set(-0.02, -0.074, 0.008);
+  pocket.visible = false;
+  hand.add(pocket);
+
+  // Thumb: a fleshy base bone that starts deep in the palm, then two bones. Flex is about local X.
+  const t1 = seg('thumb1L', hand, thumbBaseGeo(), [-0.0045, -0.012, 0.0135]);
+  const t2 = seg('thumb2L', t1, phalanx(0.025, 0.0084, 0.0072), [0, -0.037, 0]);
+  seg('thumb3L', t2, phalanx(0.019, 0.0072, 0.0054, { tip: true, pad: 1.08 }), [0, -0.025, 0]);
+
+  const q = new URLSearchParams(typeof location === 'undefined' ? '' : location.search);
+  setHandPose(hand, HAND_POSES[q.get('hands')] ? q.get('hands') : 'relaxed');
+  // Debug: ?handview=palm|back|pinky|thumb turns both forearms so that side faces a front camera (runs once the tree exists).
+  if (q.has('handview')) queueMicrotask(() => turnForearms(hand, q.get('handview')));
+  if (q.has('handlab')) window.__handLab = (pose, view, amount) => handLab(hand, pose, view, amount);
   return hand;
+}
+
+const rootOf = (o) => { while (o.parent) o = o.parent; return o; };
+const TURN = { palm: Math.PI / 2, back: -Math.PI / 2, pinky: Math.PI, thumb: 0 };
+const rest = new WeakMap();
+function turnForearms(handL, view) {
+  const root = rootOf(handL);
+  for (const [name, sign] of [['forearmL', 1], ['forearmR', -1]]) {
+    const f = root.getObjectByName(name);
+    if (!rest.has(f)) rest.set(f, f.quaternion.clone());
+    f.quaternion.copy(rest.get(f)).multiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 1, 0), sign * TURN[view]));
+  }
+}
+
+// Debug (?handlab=1, used by hand/sheet.mjs): one page load, many shots. Only the forearms and hands stay visible.
+function handLab(handL, pose, view, amount = 1) {
+  const root = rootOf(handL);
+  const keep = (o) => { for (; o; o = o.parent) if (/^forearm[LR]$/.test(o.name)) return true; return false; };
+  root.traverse((o) => { if (o.isMesh && !keep(o)) o.visible = false; });
+  turnForearms(handL, view);
+  setHandPose(handL, pose, amount);
+  setHandPose(root.getObjectByName('handR'), pose, amount);
+}
+
+// ---------- poses ----------
+
+const SEGMENTS = [...FINGER_NAMES.flatMap((f) => [f + '1', f + '2', f + '3']), 'thumb1', 'thumb2', 'thumb3'];
+const segCache = new WeakMap();
+function segments(hand) {
+  if (!segCache.has(hand)) {
+    const side = /R$/.test(hand.name) ? 'R' : 'L';
+    segCache.set(hand, {
+      side,
+      map: Object.fromEntries(SEGMENTS.map((s) => [s, hand.getObjectByName(s + side)])),
+      // [driving bone, fill, joint angle where it starts, where it is full, slide out of the bone?]
+      fills: [...FINGER_NAMES.map((f) => [hand.getObjectByName(f + '2' + side), hand.getObjectByName(f + 'Fill' + side), 1.0, 1.85, true]),
+        [hand.getObjectByName('ring2' + side), hand.getObjectByName('pocketFill' + side), 1.7, 1.88, false]]
+        .map(([bone, fill, lo, hi, slide]) => ({ bone, fill, lo, hi, x: slide ? fill.userData.x * (side === 'R' ? -1 : 1) : null })),
+    });
+  }
+  return segCache.get(hand);
+}
+
+/** Pose one hand. amount 0..1 blends `from` (default the relaxed rest) into `name`. Rotates the finger bones only:
+ *  the wrist (the hand Group itself) stays free for the arm animation. Works on handL and handR. */
+export function setHandPose(hand, name, amount = 1, from = 'relaxed') {
+  blendHandPoses(hand, from === name ? { [name]: 1 } : { [from]: 1 - amount, [name]: amount });
+}
+
+/** Weighted mix of poses, e.g. { fist: 0.3, point: 0.7 }. Weights under 1 in total are topped up with relaxed. */
+export function blendHandPoses(hand, weights) {
+  const { side, map, fills } = segments(hand);
+  const entries = Object.entries(weights).filter(([, w]) => w > 0);
+  const total = entries.reduce((s, [, w]) => s + w, 0);
+  if (total < 1) entries.push(['relaxed', 1 - total]);
+  // A thumb that lies over the fingers moves last, or it passes through them while they close. Its lost weight goes to relaxed.
+  let lost = 0;
+  const thumbEntries = entries.map(([n, w]) => {
+    const late = HAND_POSES[n].thumbLast ? w ** 3 : w;
+    lost += w - late;
+    return [n, late];
+  });
+  if (lost > 0) thumbEntries.push(['relaxed', lost]);
+  const q = new THREE.Quaternion(), acc = new THREE.Quaternion();
+  for (const s of SEGMENTS) {
+    const list = (s.startsWith('thumb') ? thumbEntries : entries).filter(([, w]) => w > 0);
+    acc.copy(poseQuats(list[0][0])[s]);
+    let w = list[0][1];
+    for (let i = 1; i < list.length; i++) {
+      w += list[i][1];
+      acc.slerp(q.copy(poseQuats(list[i][0])[s]), list[i][1] / w); // running weighted mean
+    }
+    if (side === 'R') { acc.y = -acc.y; acc.z = -acc.z; } // same mirror as mirrorTree in body.js
+    map[s].quaternion.copy(acc);
+  }
+  for (const { bone, fill, lo, hi, x } of fills) { // grow as the middle joint closes; finger fills start inside their bone
+    const k = Math.min(1, ((2 * Math.acos(Math.min(1, Math.abs(bone.quaternion.w)))) - lo) / (hi - lo));
+    fill.visible = k > 0;
+    fill.scale.setScalar(Math.max(0.01, k));
+    if (x !== null) fill.position.x = x * Math.max(0, k);
+  }
 }

@@ -61,6 +61,8 @@ const VIEWS = {
   waistq34: { pos: [1.75, 1.35, 2.05], target: [0, 1.28, 0] },
   waistside: { pos: [2.7, 1.3, 0], target: [0, 1.28, 0] },
   waistback: { pos: [0, 1.32, -2.7], target: [0, 1.28, 0] },
+  handL: { pos: [0.235, 0.77, 0.75], target: [0.235, 0.77, 0] }, // hand close-ups; ?handview=palm|back|pinky turns the hand
+  handR: { pos: [-0.235, 0.77, 0.75], target: [-0.235, 0.77, 0] },
   anim: { pos: [0, 1.5, 2.0], target: [0, 1.46, 0] }, // head and shoulders: the Phase 2 test clip (src/anim/)
 };
 const view = VIEWS[q.get('view')] || VIEWS.full;

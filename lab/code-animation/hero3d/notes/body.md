@@ -184,6 +184,23 @@ Next:
    to another agent.
 3. Check the neck and collar match numbers are unchanged (r6 scan), since the cel threshold moved on the tee.
 
+## Waist round w2 (judge w1: overall 6.5, in pose 5)
+- Tee cel: normals come from the plain loft (`teeGeo`: no drape, no ridges), threshold back to the default 0.18.
+- Folds are hard tapered shapes in the shadow tone (`teeShapes`): one long diagonal per side (not mirrored) plus one
+  short. The airbrushed alpha folds are gone from the tee.
+- Sleeve edge: `crossX` finds where the sleeve leaves the torso by raycast; a tapered ink line and a hard strip follow
+  that curve. Shown only with the arm down (`armDown`); armpit folds show with it raised (`armRaised`).
+- Sleeve at most 1.5x the arm by construction (cuff rx 0.055, rz 0.05), cuff sits on it, dark `sleeveMouth` floor.
+- Bones: `shoulderHelperL/R` (children of chest) take half the arm rotation; `teeLift` (child of pelvis) lifts the
+  hem. All are driven each frame by the override of `pelvis.updateMatrixWorld` in buildBody, which also lifts the
+  shoulder 2.4 cm above about 60 degrees and swaps the painted shapes. Tee bones: teeLift, spine, chest, helpers,
+  upper arms (overhang tip). Sleeve bones: helper, upper arm (blend over 9 cm).
+- Animators: drive `shoulderL/R` quaternions (or upperArm); do not set shoulder position.y or helper rotation.
+- Hem nearly straight with square corners; less depth swing. `collarWarpZ` bends the neckline in profile (z only,
+  so the front view scans are unchanged). Real `shortsWaistband`, small `shortsCrotchV`.
+- Wrist: forearm runs into the palm and `wristCapL/R` is hidden from body.js (hand.js untouched). `elbowTick`.
+- `wave` and `across` re-posed: forearm at chest height, wave hand in the waist frame.
+
 ## Reused open code and research (Sourabh asked for open building blocks first)
 - REUSED: scottstts/Threejs-Awesome-Graphics-Agent-Skills, MIT (c) 2026 Scott Sun,
   https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills
