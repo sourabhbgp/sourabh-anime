@@ -70,14 +70,16 @@ function skinnedMesh(name, parent, geo, material, skeleton, root) {
 // Tee weights, world coords. Bones: 0 teeLift (pelvis child), 1 spine, 2 chest, 3 shoulderHelperL, 4 shoulderHelperR,
 // 5 upperArmL, 6 upperArmR, 7 shoulderLiftL, 8 shoulderLiftR.
 // The drop-shoulder overhang goes with the helper, which takes half the arm's rotation.
+// 9 thighL, 10 thighR: the long hem swings with the legs (more at the side of that leg, shared at the centre).
 function teeWeights(x, y) {
-  const arm = sstep(0.14, 0.22, Math.abs(x)) * sstep(1.2, 1.31, y);
+  const arm = sstep(0.15, 0.24, Math.abs(x)) * sstep(1.19, 1.25, y);
   const chest = sstep(1.08, 1.24, y), low = 1 - sstep(0.9, 1.04, y);
   const rest = 1 - arm;
-  const tip = sstep(0.165, 0.235, Math.abs(x)); // the very end of the overhang runs on into the sleeve
+  const tip = sstep(0.185, 0.262, Math.abs(x)); // the very end of the overhang runs on into the sleeve
   // Top of the shoulder: only rises (lift bone), on a gradient from the neck, up to the top of the raised sleeve.
-  const top = sstep(0.1, 0.2, Math.abs(x)) * sstep(1.31, 1.345, y), o = 1 - top;
-  return [[x > 0 ? 7 : 8, top], [x > 0 ? 3 : 4, o * arm * (1 - tip)], [x > 0 ? 5 : 6, o * arm * tip], [2, o * rest * chest], [1, o * rest * (1 - chest - low)], [0, o * rest * low]];
+  const top = sstep(0.1, 0.22, Math.abs(x)) * (1 - sstep(0.215, 0.25, Math.abs(x))) * sstep(1.3, 1.34, y), o = 1 - top;
+  const leg = 0.7 * (1 - sstep(0.8, 1.0, y)), lx = 0.5 + 0.5 * sstep(-0.06, 0.06, x), keep = 1 - leg;
+  return [[x > 0 ? 7 : 8, top], [x > 0 ? 3 : 4, o * arm * (1 - tip)], [x > 0 ? 5 : 6, o * arm * tip], [2, o * rest * chest], [1, o * rest * (1 - chest - low) * keep], [0, o * rest * low * keep], [9, o * rest * leg * lx], [10, o * rest * leg * (1 - lx)]];
 }
 
 function mesh(name, parent, geo, colors, thick = LINE.body) {
@@ -101,9 +103,10 @@ const drape = (amt, phase = 0) => (th) => 1 + amt * Math.sin(th * 6 + phase) * M
 const hemFlare = (amt, phase, flare) => (th) => drape(amt, phase)(th) * (1 + flare * Math.cos(th) ** 2);
 const NO_D = (r) => { const { d, ...rest } = r; return rest; };
 // Hem slightly uneven (lower at the front-left, higher at the back-right).
-const hemDy = (th) => 0.006 * Math.sin(th * 2 + 0.8) + 0.003 * Math.sin(th * 5 + 0.3);
+const hemDy = (th) => 0.005 * Math.sin(th * 2 + 0.8) + 0.003 * Math.sin(th * 5 + 0.3) + 0.007 * Math.cos(th) ** 2 - 0.003; // loose curve: sides ride up a little
 
 const TEE_Z = -0.012;
+const TEE_CEL = -1.1; // always lit, as in the refs: the one shadow tone is the painted folds, so no cel blob sweeps the back as he moves
 // Round crew neckline matched to the master: sides at y ~1.404, front ~5.6 cm lower (U shape seen from the front).
 const NECK_Y = 1.404, NECK_DIP = 0.07;
 const neckDip = (k) => (th) => -NECK_DIP * k * Math.max(0, Math.sin(th)) ** 1.15;
@@ -119,18 +122,23 @@ function teeStations() {
     { y: 1.384, rx: 0.127, rz: 0.094, rz2: 0.097, z, dy: sideLift(0.97, 0.012) },
     { y: 1.378, rx: 0.172, rz: 0.102, rz2: 0.106, z, n: 2.15, dy: neckDip(1.03) },
     { y: 1.366, rx: 0.204, rz: 0.108, rz2: 0.112, z, n: 2.25, dy: neckDip(1.0) },
-    { y: 1.358, rx: 0.222, rz: 0.112, rz2: 0.115, z, n: 2.35, dy: neckDip(1.0) },
-    { y: 1.335, rx: 0.232, rz: 0.116, rz2: 0.118, z, n: 2.5, dy: neckDip(0.757) },
-    { y: 1.305, rx: 0.231, rz: 0.12, rz2: 0.12, z, n: 2.5, dy: neckDip(0.414) }, // front heights stay monotonic (no ledge)
-    { y: 1.27, rx: 0.22, rz: 0.122, rz2: 0.12, z, n: 2.5 },
-    { y: 1.235, rx: 0.19, rz: 0.125, rz2: 0.12, z, n: 2.45 },
-    { y: 1.16, rx: 0.178, rz: 0.122, rz2: 0.116, z, n: 2.4, d: drape(0.008) },
-    { y: 1.06, rx: 0.169, rz: 0.119, rz2: 0.115, z, n: 2.4, d: drape(0.012, 0.6) },
-    { y: 0.96, rx: 0.174, rz: 0.118, rz2: 0.116, z, n: 2.4, d: hemFlare(0.016, 1.1, 0.004) },
-    { y: 0.875, rx: 0.177, rz: 0.118, rz2: 0.117, z, n: 2.4, d: hemFlare(0.018, 1.4, 0.008), dy: hemDy },
-    { y: 0.866, rx: 0.177, rz: 0.118, rz2: 0.117, z, n: 2.4, d: hemFlare(0.018, 1.4, 0.008), dy: hemDy },
-    { y: 0.864, rx: 0.172, rz: 0.112, rz2: 0.111, z, n: 2.4, dy: hemDy },
-    { y: 0.861, pole: true, z },
+    { y: 1.358, rx: 0.222, rz: 0.112, rz2: 0.115, z, n: 2.3, dy: neckDip(1.0) }, // the shoulder line runs on past the master's frame
+    { y: 1.348, rx: 0.237, rz: 0.113, rz2: 0.116, z, n: 2.3, dy: neckDip(0.9) },
+    { y: 1.335, rx: 0.247, rz: 0.113, rz2: 0.116, z, n: 2.3, dy: neckDip(0.757) },
+    { y: 1.315, rx: 0.254, rz: 0.113, rz2: 0.116, z, n: 2.35, dy: neckDip(0.52) }, // front heights stay monotonic (no ledge)
+    { y: 1.29, rx: 0.254, rz: 0.112, rz2: 0.114, z, n: 2.35, dy: neckDip(0.25) },
+    { y: 1.262, rx: 0.24, rz: 0.116, rz2: 0.115, z, n: 2.35 },
+    { y: 1.232, rx: 0.214, rz: 0.119, rz2: 0.117, z, n: 2.35 },
+    { y: 1.2, rx: 0.2, rz: 0.122, rz2: 0.119, z, n: 2.35 },
+    // sides run down the inside of the hanging arm: nothing tapers, the cloth just falls and widens
+    { y: 1.14, rx: 0.192, rz: 0.127, rz2: 0.122, z, n: 2.35, d: drape(0.008) },
+    { y: 1.06, rx: 0.195, rz: 0.134, rz2: 0.126, z, n: 2.35, d: drape(0.014, 0.6) },
+    { y: 0.96, rx: 0.202, rz: 0.142, rz2: 0.131, z, n: 2.35, d: drape(0.018, 0.9) },
+    { y: 0.86, rx: 0.208, rz: 0.148, rz2: 0.136, z, n: 2.35, d: hemFlare(0.022, 1.1, 0.006) },
+    { y: 0.778, rx: 0.212, rz: 0.151, rz2: 0.138, z, n: 2.35, d: hemFlare(0.026, 1.4, 0.01), dy: hemDy },
+    { y: 0.763, rx: 0.212, rz: 0.151, rz2: 0.138, z, n: 2.35, d: hemFlare(0.026, 1.4, 0.01), dy: hemDy },
+    { y: 0.761, rx: 0.207, rz: 0.145, rz2: 0.132, z, n: 2.35, dy: hemDy },
+    { y: 0.758, pole: true, z },
   ];
 }
 // Big anime cloth folds as real ridges (they catch the cel shadow) + chest and shoulder-blade planes.
@@ -138,18 +146,16 @@ function teeRidges() {
   const R = [];
   for (const s of [1, -1]) {
     const F = (x, y, side = 1) => teeAt(s * x, y, side, 0);
-    // front: drape from the drop shoulder toward the chest/belly, armpit pull, hem side folds
-    R.push({ a: F(0.18, 1.3), b: F(0.075, 1.07), w: 0.013, amp: 0.0075, taper: true });
-    R.push({ a: F(0.185, 1.23), b: F(0.12, 1.13), w: 0.011, amp: 0.006, taper: true });
-    R.push({ a: F(0.15, 0.86), b: F(0.135, 1.02), w: 0.014, amp: 0.009, taper: true });
-    R.push({ a: F(0.045, 0.86), b: F(0.05, 0.95), w: 0.012, amp: 0.006, taper: true });
+    // front: drape from the seam toward the belly, hem side folds
+    R.push({ a: F(0.18, 1.3), b: F(0.075, 0.98), w: 0.017, amp: 0.008, taper: true });
+    R.push({ a: F(0.17, 0.772), b: F(0.15, 1.0), w: 0.02, amp: 0.008, taper: true });
+    R.push({ a: F(0.05, 0.772), b: F(0.065, 0.92), w: 0.016, amp: 0.009, taper: true });
     R.push({ a: F(0.075, 1.21), w: 0.05, amp: 0.006 }); // chest plane
     // back: shoulder blades, drape from the shoulder, hem side fold
     R.push({ a: F(0.085, 1.2, -1), w: 0.05, amp: 0.007 });
-    R.push({ a: F(0.17, 1.29, -1), b: F(0.06, 1.04, -1), w: 0.013, amp: 0.0065, taper: true });
-    R.push({ a: F(0.145, 0.86, -1), b: F(0.13, 1.0, -1), w: 0.014, amp: 0.008, taper: true });
+    R.push({ a: F(0.17, 1.29, -1), b: F(0.06, 0.98, -1), w: 0.015, amp: 0.0065, taper: true });
+    R.push({ a: F(0.16, 0.772, -1), b: F(0.14, 0.98, -1), w: 0.017, amp: 0.011, taper: true });
   }
-  R.push({ a: teeAt(0.0, 0.86, 1, 0), b: teeAt(0.005, 0.92, 1, 0), w: 0.012, amp: -0.004, taper: true }); // centre dip
   return R;
 }
 function teeGeo() {
@@ -172,7 +178,7 @@ function collarWarpZ(z) {
 
 // Point on the tee surface (front side=+1, back=-1) at world x, y, pushed out by `off`.
 const teeCurves = (() => {
-  const st = teeStations().filter((r) => !r.pole && r.y > 0.87);
+  const st = teeStations().filter((r) => !r.pole && r.y > 0.762);
   const ys = st.map((r) => r.y);
   const c = (k, f) => new Curve1D(ys, st.map(f));
   return { rx: c('rx', (r) => r.rx), rz: c('rz', (r) => r.rz), rz2: c('rz2', (r) => r.rz2 ?? r.rz), n: c('n', (r) => r.n ?? 2) };
@@ -187,33 +193,39 @@ function teeAt(x, y, side = 1, off = 0.003) {
 // Painted on the real tee surface (raycast): hard tapered fold shapes in the single shadow tone, the ink line and
 // shadow strip that separate sleeve from torso while the arm is down, and armpit folds that appear when it rises.
 function teeShapes(teeWorld, sleeveWorld) {
-  const probeFor = (side) => {
-    const pos = teeWorld.attributes.position, ix = teeWorld.index.array, keep = [];
+  // Probes: the tee cut into height bands, one set per side, so each ray only tests a small piece.
+  const pos = teeWorld.attributes.position, ix = teeWorld.index.array, BAND = 0.07, probes = new Map();
+  const probeFor = (side, band) => {
+    const key = side + ':' + band;
+    if (probes.has(key)) return probes.get(key);
+    const keep = [], lo = band * BAND - 0.02, hi = (band + 1) * BAND + 0.02;
     for (let i = 0; i < ix.length; i += 3) {
-      const v = ix[i];
-      if (pos.getY(v) > 1.04 && pos.getZ(v) * side > -0.02) keep.push(ix[i], ix[i + 1], ix[i + 2]);
+      const v = ix[i], y = pos.getY(v);
+      if (y > lo && y < hi && (side === 0 || pos.getZ(v) * side > -0.03)) keep.push(ix[i], ix[i + 1], ix[i + 2]);
     }
     const g = new THREE.BufferGeometry();
     g.setAttribute('position', pos);
     g.setIndex(keep);
-    return new THREE.Mesh(g, new THREE.MeshBasicMaterial({ side: THREE.DoubleSide }));
+    const m = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ side: THREE.DoubleSide }));
+    probes.set(key, m);
+    return m;
   };
-  const probe = probeFor(1);
   const rc = new THREE.Raycaster();
-  const onTee = (x, y, off = 0.0016) => {
-    rc.set(new THREE.Vector3(x, y, 1), new THREE.Vector3(0, 0, -1));
-    const hit = rc.intersectObject(probe)[0];
-    return hit ? hit.point.addScaledVector(new THREE.Vector3(0, 0, 1), off).toArray() : null;
+  const Zf = new THREE.Vector3(0, 0, 1);
+  const onTee = (x, y, off = 0.0016, side = 1) => {
+    rc.set(new THREE.Vector3(x, y, side), new THREE.Vector3(0, 0, -side));
+    const hit = rc.intersectObject(probeFor(side, Math.floor(y / BAND)))[0];
+    return hit ? hit.point.addScaledVector(Zf, off * side).toArray() : null;
   };
   // Tapered shape along a curve: pointed at both ends, fattest a third of the way along.
-  const shape = (ctrl, w, fatStart = false) => {
+  const shape = (ctrl, w, fatStart = false, side = 1) => {
     const curve = new THREE.CatmullRomCurve3(ctrl.map(([x, y]) => new THREE.Vector3(x, y, 0)));
-    const n = 16, pos = [], idx = [];
+    const n = 28, pos = [], idx = [];
     for (let i = 0; i <= n; i++) {
       const t = i / n, q = curve.getPoint(t), tg = curve.getTangent(t);
       const hw = Math.max(0.0002, fatStart ? w * Math.min(1, t / 0.1) * (1 - t) ** 1.4 : w * Math.sin(Math.PI * t ** 0.7) ** 0.9);
-      const a = onTee(q.x - tg.y * hw, q.y + tg.x * hw), b = onTee(q.x + tg.y * hw, q.y - tg.x * hw);
-      if (!a || !b) return null;
+      const a = onTee(q.x - tg.y * hw, q.y + tg.x * hw, 0.0034, side), b = onTee(q.x + tg.y * hw, q.y - tg.x * hw, 0.0034, side);
+      if (!a || !b) { console.warn('tee shape off the surface', ctrl[0]); return null; }
       pos.push(...a, ...b);
     }
     for (let i = 0; i < n; i++) { const a = i * 2; idx.push(a, a + 1, a + 2, a + 2, a + 1, a + 3); }
@@ -222,52 +234,81 @@ function teeShapes(teeWorld, sleeveWorld) {
     g.setIndex(idx);
     return g;
   };
-  const line = (ctrl, r) => {
+  const line = (ctrl, r, side = 1) => {
     const curve = new THREE.CatmullRomCurve3(ctrl.map(([x, y]) => new THREE.Vector3(x, y, 0)));
     const pts = [];
-    for (let i = 0; i <= 12; i++) { const q = curve.getPoint(i / 12), h = onTee(q.x, q.y, 0.002); if (h) pts.push(h); }
+    for (let i = 0; i <= 16; i++) { const q = curve.getPoint(i / 16), h = onTee(q.x, q.y, 0.002, side); if (h) pts.push(h); }
     return taperStroke(pts, r);
   };
-  const folds = [ // fat at a tension point, thin fast, curved; one strong (armpit), small ones at the shoulder
-    shape([[0.176, 1.252], [0.15, 1.206], [0.119, 1.18], [0.092, 1.171]], 0.0105, true),
-    shape([[0.158, 1.33], [0.142, 1.3], [0.122, 1.284]], 0.0052, true),
-    shape([[-0.152, 1.322], [-0.14, 1.285], [-0.116, 1.262]], 0.0058, true),
+  // Long, tapered, none parallel to the next: cloth falling from the shoulders. Fat at the tension point, thin fast.
+  const folds = [
+    shape([[0.187, 1.222], [0.15, 1.13], [0.095, 1.01], [0.02, 0.9]], 0.0135, true),
+    shape([[-0.183, 1.215], [-0.162, 1.11], [-0.15, 1.0], [-0.13, 0.9]], 0.0095, true),
+    shape([[0.186, 0.78], [0.15, 0.87], [0.125, 0.96]], 0.0085),
+    shape([[-0.07, 0.778], [-0.09, 0.85], [-0.075, 0.93]], 0.0065),
+    shape([[0.04, 0.778], [0.055, 0.82], [0.052, 0.87]], 0.0042),
+    shape([[-0.17, 1.345], [-0.148, 1.3], [-0.115, 1.272]], 0.0058, true),
+    shape([[0.165, 1.345], [0.15, 1.312], [0.128, 1.292]], 0.005, true),
+    // back: long falls from the shoulder blades, one hem fold each side
+    shape([[0.15, 1.27], [0.115, 1.13], [0.085, 0.97]], 0.0095, false, -1),
+    shape([[-0.145, 1.2], [-0.13, 1.07], [-0.095, 0.94], [-0.06, 0.86]], 0.008, false, -1),
+    shape([[0.175, 0.78], [0.14, 0.86], [0.125, 0.93]], 0.0078, false, -1),
+    shape([[-0.15, 0.78], [-0.125, 0.835], [-0.118, 0.895]], 0.0058, false, -1),
   ].filter(Boolean);
+
+  // Drop-shoulder seam: a long C from the top of the shoulder, well down the arm, into the armpit. Its ends stop inside the
+  // silhouette, so nothing pokes out. Same seam on the back.
+  const seam = [];
+  for (const sd of [1, -1]) for (const side of [1, -1]) {
+    seam.push(line([[sd * 0.214, 1.35], [sd * 0.222, 1.315], [sd * 0.216, 1.275], [sd * 0.2, 1.238], [sd * 0.186, 1.214]], 0.0013, side));
+  }
+  // Stitch line just above the hem, all the way round.
+  const stitch = [];
+  {
+    const n = 120, ry = 0.016, pts = [];
+    for (let i = 0; i <= n; i++) {
+      const th = (i / n) * Math.PI * 2, y = 0.764 + ry + hemDy(th);
+      const dir = new THREE.Vector3(Math.cos(th), 0, Math.sin(th));
+      rc.set(new THREE.Vector3(0, y, TEE_Z).addScaledVector(dir, 1), dir.clone().negate());
+      const hit = rc.intersectObject(probeFor(0, Math.floor(y / BAND)))[0];
+      if (hit) pts.push(hit.point.addScaledVector(dir, 0.0012));
+    }
+    const g = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts, true), 240, 0.0007, 4, true);
+    stitch.push(g);
+  }
 
   // Where the sleeve comes out of the torso on the front: the same navy on both sides, so it needs drawing.
   const sleeveProbe = new THREE.Mesh(sleeveWorld, new THREE.MeshBasicMaterial({ side: THREE.DoubleSide }));
-  const zOf = (m, x, y) => { rc.set(new THREE.Vector3(x, y, 1), new THREE.Vector3(0, 0, -1)); const h = rc.intersectObject(m)[0]; return h ? h.point.z : null; };
-  const crossX = (y) => {
-    let lo = 0.13, hi = 0.215;
-    for (let k = 0; k < 7; k++) {
-      const x = (lo + hi) / 2, a = zOf(sleeveProbe, x, y), b = zOf(probe, x, y);
+  const zOf = (m, x, y, side) => { rc.set(new THREE.Vector3(x, y, side), new THREE.Vector3(0, 0, -side)); const h = rc.intersectObject(m)[0]; return h ? h.point.z * side : null; };
+  const crossX = (y, side) => {
+    let lo = 0.13, hi = 0.25;
+    for (let k = 0; k < 8; k++) {
+      const x = (lo + hi) / 2, a = zOf(sleeveProbe, x, y, side), b = zOf(probeFor(side, Math.floor(y / BAND)), x, y, side);
       if (a === null || (b !== null && a < b)) lo = x; else hi = x;
     }
     return (lo + hi) / 2;
   };
-  const rows = [];
-  for (let i = 0; i <= 10; i++) { const y = 1.25 - i * 0.0108; rows.push([crossX(y), y]); }
+  const rowsOf = (side) => { const r = []; for (let i = 0; i <= 10; i++) { const y = 1.222 - i * 0.0082; r.push([crossX(y, side), y]); } return r; };
+  const rows = rowsOf(1), rowsBack = rowsOf(-1);
   const pit = { L: [], R: [] }, edgeInk = { L: [], R: [] };
   for (const [tag, sd] of [['L', 1], ['R', -1]]) {
     const ink = rows.map(([x, y]) => onTee(sd * (x - 0.0006), y, 0.0022)).filter(Boolean);
     edgeInk[tag].push(taperStroke(ink, 0.0016));
-    const f1 = shape([[sd * 0.18, 1.24], [sd * 0.15, 1.2], [sd * 0.112, 1.178]], 0.006);
-    const f2 = shape([[sd * 0.176, 1.2], [sd * 0.15, 1.15], [sd * 0.128, 1.125]], 0.0045);
+    edgeInk[tag].push(taperStroke(rowsBack.map(([x, y]) => onTee(sd * (x - 0.0006), y, 0.0022, -1)).filter(Boolean), 0.0014));
+    const f1 = shape([[sd * 0.185, 1.24], [sd * 0.15, 1.2], [sd * 0.112, 1.178]], 0.006);
+    const f2 = shape([[sd * 0.18, 1.2], [sd * 0.15, 1.15], [sd * 0.128, 1.125]], 0.0045);
     if (f1) pit[tag].push(f1);
     if (f2) pit[tag].push(f2);
   }
-  return { folds, edgeInk, pit };
+  return { folds, edgeInk, pit, seam, stitch };
 }
 
 function teeFolds() {
-  // Short curved ink lines rising out of the hem wave.
+  // Short curved ink lines rising out of the hem: the ends of the big falls.
   const L = [];
   const T = (pts, side, r, off = 0.0065) => L.push(taperStroke(pts.map(([x, y]) => teeAt(x, y, side, off)), r));
-  T([[0.138, 0.874], [0.132, 0.915], [0.116, 0.955]], 1, 0.0014);
-  T([[-0.138, 0.872], [-0.13, 0.9], [-0.117, 0.925]], 1, 0.0012);
-  T([[0.05, 0.872], [0.056, 0.9], [0.07, 0.925]], 1, 0.0012);
-  T([[0.13, 0.874], [0.122, 0.915], [0.108, 0.945]], -1, 0.0012);
-  T([[-0.126, 0.872], [-0.118, 0.9], [-0.106, 0.92]], -1, 0.0011);
+  T([[-0.16, 0.795], [-0.152, 0.83], [-0.138, 0.865]], 1, 0.0011);
+  T([[0.12, 0.785], [0.126, 0.82], [0.12, 0.855]], -1, 0.0011);
   return L;
 }
 
@@ -410,45 +451,55 @@ const upperArmSkinGeo = (len) => smoothLoft([
   { y: -len - 0.012, pole: true },
 ], { seg: 24 });
 
-const sleeveGeo = () => smoothLoft([
+// Sleeve: a loose bell hanging off the drop shoulder, leaning out from the arm, wide open at the cuff. Local frame of the upper arm.
+const CUFF_X = 0.016, CUFF_RX = 0.073, CUFF_RZ = 0.069, CUFF_TOP = -0.178, CUFF_BOT = -0.204, CUFF_TILT = 0.12;
+// Extra cuff tilt on top of the arm's own lean: the outer end rides higher, the armpit side hangs.
+function tiltCuff(g) {
+  const p = g.attributes.position;
+  for (let i = 0; i < p.count; i++) {
+    const y = p.getY(i);
+    p.setY(i, y + CUFF_TILT * (p.getX(i) - CUFF_X) * sstep(-0.07, -0.17, y));
+  }
+  g.computeVertexNormals();
+  return g;
+}
+const sleeveGeo = () => tiltCuff(smoothLoft([
   { y: 0.0, pole: true },
-  { y: -0.012, rx: 0.044, rz: 0.044 },
-  { y: -0.04, rx: 0.06, rz: 0.056 },
-  { y: -0.07, rx: 0.063, rz: 0.058 },
-  { y: -0.13, rx: 0.059, rz: 0.054 },
-  { y: -0.2, rx: 0.055, rz: 0.05 },
-  { y: -0.204, rx: 0.046, rz: 0.042 },
-  { y: -0.205, pole: true },
-], { seg: 40 });
+  { y: -0.012, rx: 0.04, rz: 0.042, x: 0.02 },
+  { y: -0.04, rx: 0.062, rz: 0.06, x: 0.013 },
+  { y: -0.075, rx: 0.067, rz: 0.063, x: 0.013 },
+  { y: -0.13, rx: 0.071, rz: 0.067, x: 0.014 },
+  { y: CUFF_TOP - 0.002, rx: CUFF_RX, rz: CUFF_RZ, x: CUFF_X },
+  { y: CUFF_TOP - 0.006, rx: CUFF_RX - 0.008, rz: CUFF_RZ - 0.008, x: CUFF_X },
+  { y: CUFF_TOP - 0.007, pole: true },
+], { seg: 48 }));
 
 // The band sits on the sleeve: same size at its top edge, rounded corners, only a hair proud.
-const cuffGeo = () => loft([
-  { y: -0.1985, rx: 0.0548, rz: 0.0498 },
-  { y: -0.2015, rx: 0.0562, rz: 0.0512 },
-  { y: -0.2085, rx: 0.0568, rz: 0.0518 },
-  { y: -0.2155, rx: 0.0562, rz: 0.0512 },
-  { y: -0.2195, rx: 0.0535, rz: 0.0488 },
-  { y: -0.2205, rx: 0.0495, rz: 0.0452 },
-  { y: -0.199, rx: 0.048, rz: 0.044 },
-], { seg: 64, closed: true });
+const cuffGeo = () => {
+  const r = (y, d) => ({ y, rx: CUFF_RX + d, rz: CUFF_RZ + d, x: CUFF_X });
+  return tiltCuff(loft([
+    r(CUFF_TOP, -0.0002), r(CUFF_TOP - 0.003, 0.0012), r(CUFF_TOP - 0.013, 0.0018), r(CUFF_BOT + 0.004, 0.0012),
+    r(CUFF_BOT + 0.001, -0.0015), r(CUFF_BOT, -0.0055), r(CUFF_TOP - 0.004, -0.0075),
+  ], { seg: 64, closed: true }));
+};
 
-// Open sleeve mouth: a flat dark floor inside the band; the arm passes through it.
+// Open sleeve mouth: a flat dark floor up inside the band, so the mustard inner wall shows from below; the arm passes through it.
 function cuffMouthGeo() {
   const g = new THREE.CircleGeometry(1, 40);
   g.rotateX(Math.PI / 2);
-  g.scale(0.0505, 1, 0.046);
-  g.translate(0, -0.2195, 0);
-  return g;
+  g.scale(CUFF_RX - 0.006, 1, CUFF_RZ - 0.006);
+  g.translate(CUFF_X, CUFF_TOP - 0.008, 0);
+  return tiltCuff(g);
 }
 
-// Clean ribbing: fine darker lines on the band; the band's edge stays a smooth curve.
+// Ribbing kept subtle until Sourabh decides (approved refs are plain): fine lines just darker than the band; its edge stays smooth.
 function cuffRibGeo() {
-  const n = 40, half = 0.00042, pos = [], idx = [];
-  const prof = [[-0.2015, 0.0566, 0.0516], [-0.2085, 0.0572, 0.0522], [-0.2155, 0.0566, 0.0516]];
+  const n = 44, half = 0.00028, pos = [], idx = [], d = 0.0023;
+  const prof = [CUFF_TOP - 0.004, CUFF_TOP - 0.013, CUFF_BOT + 0.005];
   for (let k = 0; k < n; k++) {
     const th = (k / n) * Math.PI * 2, c = Math.cos(th), sn = Math.sin(th), base = pos.length / 3;
-    for (const [y, rx, rz] of prof) {
-      const px = rx * c, pz = rz * sn;
+    for (const y of prof) {
+      const px = CUFF_X + (CUFF_RX + d) * c, pz = (CUFF_RZ + d) * sn;
       pos.push(px - sn * half, y, pz + c * half, px + sn * half, y, pz - c * half);
     }
     for (let r = 0; r < prof.length - 1; r++) { const a = base + r * 2; idx.push(a, a + 1, a + 2, a + 2, a + 1, a + 3); }
@@ -456,7 +507,7 @@ function cuffRibGeo() {
   const g = new THREE.BufferGeometry();
   g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
   g.setIndex(idx);
-  return g;
+  return tiltCuff(g);
 }
 
 const forearmGeo = (len) => smoothLoft([
@@ -482,10 +533,10 @@ function buildArmL(chest) {
   // Cloth at the end of the sleeve rides this bone: it trails the arm a little and settles (see clothBake.js).
   const lagB = joint('sleeveLagL', shoulder, A.shoulderL);
   lagB.quaternion.copy(upper.quaternion);
-  mesh('cuffL', lagB, cuffGeo(), COLORS.teeTrim, LINE.body * 0.8);
-  const rootFold = new THREE.Mesh(taperStroke([[0.0455, -0.1, 0.0375], [0.0305, -0.125, 0.0485], [0.012, -0.136, 0.0545]], 0.0024), flat(COLORS.tee[1]));
+  mesh('cuffL', lagB, cuffGeo(), COLORS.teeTrim, LINE.body * 0.72);
+  const rootFold = new THREE.Mesh(taperStroke([[0.0675, -0.09, 0.0425], [0.05, -0.118, 0.0575], [0.02, -0.137, 0.0665]], 0.0024), flat(COLORS.tee[1]));
   rootFold.name = 'sleeveFoldL'; lagB.add(rootFold);
-  const ribs = new THREE.Mesh(cuffRibGeo(), flat(COLORS.teeTrim[1], { side: THREE.DoubleSide })); ribs.name = 'cuffRibsL'; lagB.add(ribs);
+  const ribs = new THREE.Mesh(cuffRibGeo(), flat(0xcf9626, { side: THREE.DoubleSide })); ribs.name = 'cuffRibsL'; lagB.add(ribs);
   const mouth = new THREE.Mesh(cuffMouthGeo(), flat(0x0a0f20, { side: THREE.DoubleSide })); mouth.name = 'sleeveMouthL'; lagB.add(mouth);
 
   const fore = joint('forearmL', upper, A.elbowL);
@@ -565,18 +616,23 @@ export function buildBody() {
   chest.add(mirrorTree(armL));
   const upperL = armL.getObjectByName('upperArmL');
   const upperR = chest.getObjectByName('upperArmR');
+  const legL = buildLegL(pelvis);
+  pelvis.add(mirrorTree(legL));
+  buildLowerBody(root, pelvis); // shorts, legs and their helpers: body/legs.js
   root.updateMatrixWorld(true);
 
   // Tee: one skinned mesh; its ink and painted shapes share the skeleton.
-  const skel = new THREE.Skeleton([teeLift, spine, chest, helperL, helperR, upperL, upperR, liftL, liftR]);
+  const skel = new THREE.Skeleton([teeLift, spine, chest, helperL, helperR, upperL, upperR, liftL, liftR, root.getObjectByName('thighL'), root.getObjectByName('thighR')]);
   const teeWorld = teeGeo();
   const onSpine = (g) => local(addSkin(g, teeWeights), spine);
   const shapes = teeShapes(teeWorld, sleeveGeo().applyMatrix4(upperL.matrixWorld));
-  const tee = skinnedMesh('tee', spine, onSpine(teeWorld.clone()), toon(COLORS.tee), skel, root);
+  const tee = skinnedMesh('tee', spine, onSpine(teeWorld.clone()), toon(COLORS.tee, { threshold: TEE_CEL }), skel, root);
   outline(tee, LINE.body * 0.72);
   const SHADE = flat(COLORS.tee[1], { side: THREE.DoubleSide });
   for (const g of shapes.folds) skinnedMesh('teeFold', spine, onSpine(g), SHADE, skel, root);
   for (const g of teeFolds()) skinnedMesh('teeFoldInk', spine, onSpine(g), INK, skel, root);
+    for (const g of shapes.seam) skinnedMesh('teeSeam', spine, onSpine(g), INK, skel, root);
+  for (const g of shapes.stitch) skinnedMesh('teeHemStitch', spine, onSpine(g), SHADE, skel, root);
   // Arm-down ink and arm-up folds fade with the arm angle (never an instant swap). One material per side and group.
   const armDown = { L: [], R: [] }, armRaised = { L: [], R: [] };
   const fadeMat = (hex) => flat(hex, { side: THREE.DoubleSide, transparent: true, depthWrite: false });
@@ -592,7 +648,7 @@ export function buildBody() {
     const sd = tag === 'L' ? 1 : -1;
     // The outer side (the top of a raised arm) stays almost rigid so its line stays straight; the armpit side blends over 9 cm.
     addSkin(geo, (x, y) => { const lat = Math.min(1, Math.max(0, (sd * x) / 0.05)); const a = sstep(0.0, -0.09 * (1 - 0.75 * lat), y); return [[1, a], [0, 1 - a]]; });
-    const sl = skinnedMesh('sleeve' + tag, upper, geo, toon(COLORS.tee), new THREE.Skeleton([helper, lagBone]), root);
+    const sl = skinnedMesh('sleeve' + tag, upper, geo, toon(COLORS.tee, { threshold: TEE_CEL }), new THREE.Skeleton([helper, lagBone]), root);
     outline(sl, LINE.body * 0.72);
   }
 
@@ -629,7 +685,7 @@ export function buildBody() {
       a.sh.position.y = a.sh0.y + 0.024 * raise;
       a.helper.position.y = a.h0.y + 0.024 * raise;
       a.lag.position.copy(a.up.position);
-      a.lift.position.y = a.l0.y + 0.05 * lift;
+      a.lift.position.y = a.l0.y + 0.066 * lift;
       downMat[a.tag].opacity = down;
       upMat[a.tag].opacity = upF;
       for (const m of armDown[a.tag]) m.visible = down > 0.004;
@@ -638,10 +694,6 @@ export function buildBody() {
     teeLift.position.y = lift0.y + 0.024 * (fr !== undefined ? baked.top[fr] : top);
     pelvisUpdate.call(this, force);
   };
-
-  const legL = buildLegL(pelvis);
-  pelvis.add(mirrorTree(legL));
-  buildLowerBody(root, pelvis); // shorts, legs and their helpers: body/legs.js
 
   root.updateMatrixWorld(true);
   applyDebugPose(root);
