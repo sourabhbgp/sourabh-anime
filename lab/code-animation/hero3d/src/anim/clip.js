@@ -5,31 +5,31 @@ export const FPS = 24;
 export const DUR = 13.5; // seconds; every curve ends where it starts, so the loop has no jump
 export const FRAMES = FPS * DUR;
 
-const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
-const smooth = (u) => { u = clamp(u, 0, 1); return u * u * (3 - 2 * u); };
+export const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
+export const smooth = (u) => { u = clamp(u, 0, 1); return u * u * (3 - 2 * u); };
 const ease = (u) => { u = clamp(u, 0, 1); return u * u * u * (u * (6 * u - 15) + 10); }; // slow out, slow in
 const f = (n) => n / FPS;
 
 /** One move: 0 before t0, amount after. Goes a little past the target and settles (over = fraction of amount). */
-function move(t, t0, dur, amount, over = 0.05) {
+export function move(t, t0, dur, amount, over = 0.05) {
   const u = (t - t0) / dur;
   if (u <= 0) return 0;
   const settle = u > 0.72 && u < 1.7 ? Math.sin(Math.PI * smooth((u - 0.72) / 0.98)) : 0;
   return amount * (ease(u) + over * settle);
 }
 /** A there-and-back bump: 0 at t0, peak in the middle, 0 at t0 + dur. */
-function bump(t, t0, dur, amount) {
+export function bump(t, t0, dur, amount) {
   const u = (t - t0) / dur;
   return u <= 0 || u >= 1 ? 0 : amount * Math.sin(Math.PI * u) ** 2;
 }
 /** Quick hit, slower decay (speech beats). */
-function beat(t, t0, rise, fall, amount) {
+export function beat(t, t0, rise, fall, amount) {
   if (t <= t0) return 0;
   const a = t - t0;
   return a < rise ? amount * smooth(a / rise) : amount * (1 - smooth((a - rise) / fall));
 }
 /** Smooth curve through [t, v] keys. */
-function keys(t, ks) {
+export function keys(t, ks) {
   for (let i = 1; i < ks.length; i++) {
     if (t <= ks[i][0]) {
       const [t0, v0] = ks[i - 1], [t1, v1] = ks[i];
@@ -176,3 +176,5 @@ export function poseAt(t, frame) {
 
   return { yaw, pitch, roll, spineYaw, spinePitch, spineRoll, breath, gazeX, gazeY, open, arc, cell, brow, browBend, ha };
 }
+
+export const ANIM_CLIP = { FPS, DUR, FRAMES, poseAt, buttons: [['laugh', LAUGH_T]] };

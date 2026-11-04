@@ -19,7 +19,7 @@ H = int(opts.get('h', 480))
 cols = int(opts.get('cols', len(fr)))
 cells = []
 for f in fr:
-    im = Image.open(f'shots/anim-frames/{mode}/f{f:04d}.png').convert('RGB')
+    im = Image.open(f"shots/{opts.get('clip', 'anim')}-frames/{mode}/f{f:04d}.png").convert('RGB')
     if crop: im = im.crop(crop)
     im = im.resize((round(im.width * H / im.height), H), Image.LANCZOS)
     ImageDraw.Draw(im).text((6, 4), str(f), fill=(200, 0, 0))

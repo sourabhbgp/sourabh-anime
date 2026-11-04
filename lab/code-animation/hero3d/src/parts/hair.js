@@ -22,7 +22,7 @@ const HC = ANCHORS.headCenter;
 // Cap: a star-shaped sphere projected on the hair surface; below the hairline it sinks under the skin.
 function capGeometry(shell) {
   // anim view: finer mesh, or the cap's edge against the skin shows as stairs on the forehead once the head turns
-  const fine = typeof location !== 'undefined' && location.search.includes('view=anim');
+  const fine = typeof location !== 'undefined' && /view=(anim|hands)/.test(location.search);
   const g = fine ? new THREE.SphereGeometry(1, 288, 216) : new THREE.SphereGeometry(1, 128, 96);
   const p = g.attributes.position;
   const v = new THREE.Vector3();

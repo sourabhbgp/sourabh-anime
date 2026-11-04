@@ -2,10 +2,8 @@
 // springs run once at load at a fixed step (two loops: the first only settles them) and each clump's rotation goes in a
 // table. Playback reads the table by time. A clump at rest has no rotation, so the hair's look is untouched.
 import * as THREE from 'three';
-import { FPS, FRAMES, DUR, poseAt } from './clip.js';
 
 const SUB = 4; // simulation steps per 24 fps frame
-const DT = 1 / (FPS * SUB);
 
 // Natural frequency in Hz, damping ratio, largest swing in degrees, gain, per clump family.
 const FAMILY = [
@@ -38,7 +36,8 @@ function limit(j, fam, headC) {
   return out;
 }
 
-export function bakeHair(rig) {
+export function bakeHair(rig, { FPS, FRAMES, DUR, poseAt }) {
+  const DT = 1 / (FPS * SUB);
   const springs = rig.hair.userData.springs;
   const joints = springs.joints;
   const fam = joints.map((j) => FAMILY.find(([re]) => re.test(j.bone.name))[1]);

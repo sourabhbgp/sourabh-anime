@@ -1,11 +1,12 @@
 // Connects the separate parts into one chain and applies a pose. Only used by the anim view; other views stay as built.
 //   spine > chest > neckRoot (at neckBase) > head (at neckTop) > headLocal > hair
 // The neck is skinned here on the CPU: its base stays with the collar, its top turns with the head, so a turn neither
-// tears the neck from the jaw nor pushes its flare through the collar. The tee is rigid: shoulders move on spine only.
+// tears the neck from the jaw nor pushes its flare through the collar.
 import * as THREE from 'three';
 import { ANCHORS } from '../spec.js';
 import { MOUTH_CELLS } from '../parts/head/mouth.js';
 import { setHeadMatrix, setLightDir } from '../toon.js';
+import { buildArmRig } from './armRig.js';
 
 const D = THREE.MathUtils.degToRad;
 const NECK_W = [1.402, 1.46]; // world height: below the first the neck is the collar's, above the second the head's
@@ -116,7 +117,7 @@ function skinNeck(chest, neckRoot, head) {
   };
 }
 
-export function buildRig(hero) {
+export function buildRig(hero, { arms = false } = {}) {
   const by = (n) => hero.getObjectByName(n);
   const spine = by('spine'), chest = by('chest'), head = by('head'), hair = by('hair');
   const local = by('headLocal'), skull = by('skull');
@@ -137,6 +138,7 @@ export function buildRig(hero) {
   hero.updateMatrixWorld(true);
 
   const updateNeck = skinNeck(chest, neckRoot, head);
+  const armRig = arms ? buildArmRig(hero) : null;
   const updateNose = mirrorNoseStrip(head);
   const spine0 = spine.position.clone(), root0 = neckRoot.position.clone();
   const parts = { eyeR: by('eyeR'), eyeL: by('eyeL'), browR: by('browR'), browL: by('browL'), mouth: by('mouth') };
@@ -144,14 +146,15 @@ export function buildRig(hero) {
   // body only: spine, neck, head. Cheap enough for the hair pre-simulation.
   function applyBody(p) {
     const b = p.breath;
-    spine.position.set(spine0.x, spine0.y + 0.0042 * b + 0.0075 * p.ha, spine0.z); // ha: the laugh's shoulder bounce
+    const shrug = p.shrug || 0; // no shoulder-height bone to drive: the torso rises and the head sinks into it
+    spine.position.set(spine0.x, spine0.y + 0.0042 * b + 0.0075 * p.ha + 0.013 * shrug, spine0.z); // ha: the laugh's shoulder bounce
     spine.rotation.set(D(p.spinePitch) - D(0.5) * b, D(p.spineYaw), D(p.spineRoll));
     // the chest fills as he breathes; the scale is undone above the collar so the head never changes size
     const sx = 1 + 0.007 * b, sy = 1 + 0.003 * b, sz = 1 + 0.012 * b;
     spine.scale.set(sx, sy, sz);
     neckRoot.scale.set(1 / sx, 1 / sy, 1 / sz);
     // the head keeps most of its height while the shoulders rise: the neck takes up the rest
-    neckRoot.position.set(root0.x, root0.y - 0.0016 * b / sy, root0.z);
+    neckRoot.position.set(root0.x, root0.y - 0.0016 * b / sy - 0.012 * shrug, root0.z);
     const yawRel = p.yaw - p.spineYaw;
     const pitchRel = p.pitch - p.spinePitch + 0.5 * b, rollRel = p.roll - p.spineRoll;
     neckRoot.rotation.set(D(pitchRel * NECK_BEND), 0, D(rollRel * NECK_BEND));
@@ -174,6 +177,7 @@ export function buildRig(hero) {
   /** Everything except the hair clumps. */
   function apply(p) {
     applyBody(p);
+    if (armRig) armRig.apply(p.arms);
     updateNeck();
     applyFace(p);
   }
@@ -185,5 +189,5 @@ export function buildRig(hero) {
     updateNose(head.userData.cameraYaw);
     keyLightFor(p.yaw, p.pitch, skull);
   }
-  return { hero, head, hair, skull, applyBody, apply, finish };
+  return { hero, head, hair, skull, armRig, applyBody, apply, finish };
 }

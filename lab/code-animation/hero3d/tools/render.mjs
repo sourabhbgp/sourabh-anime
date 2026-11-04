@@ -1,5 +1,5 @@
 // Renders the anim clip frame by frame through window.__seek (never in real time), then encodes with ffmpeg.
-// Usage: node tools/render.mjs [smooth|twos ...]   default both, one after the other in ONE Chrome.
+// Usage: [CLIP=hands] node tools/render.mjs [smooth|twos ...]   default clip anim, both modes, one after the other in ONE Chrome.
 //        FRAMES=120,132,148 node tools/render.mjs smooth   only those frames (PNG, no mp4), for checks
 // Writes shots/anim-frames/<mode>/f0000.png, shots/anim-smooth.mp4, shots/anim-twos.mp4 (1080x1920, 24 fps).
 import puppeteer from 'puppeteer-core';
@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 
+const clipName = process.env.CLIP || 'anim';
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const modes = process.argv.slice(2).length ? process.argv.slice(2) : ['smooth', 'twos'];
 const only = process.env.FRAMES ? process.env.FRAMES.split(',').map(Number) : null;
@@ -24,10 +25,10 @@ page.on('console', (m) => { if (m.type() === 'error' && m.text().trim()) errors.
 page.on('pageerror', (e) => errors.push(String(e)));
 
 for (const mode of modes) {
-  const dir = path.join(root, 'shots/anim-frames', mode);
+  const dir = path.join(root, `shots/${clipName}-frames`, mode);
   if (!only) fs.rmSync(dir, { recursive: true, force: true });
   fs.mkdirSync(dir, { recursive: true });
-  await page.goto(`http://127.0.0.1:5181/?view=anim&snap=1${mode === "twos" ? "&twos=1" : ""}${process.env.ANIM_QUERY || ""}`, { waitUntil: 'networkidle0' });
+  await page.goto(`http://127.0.0.1:5181/?view=${clipName}&snap=1${mode === "twos" ? "&twos=1" : ""}${process.env.ANIM_QUERY || ""}`, { waitUntil: 'networkidle0' });
   await page.waitForFunction('window.__ready === true && !!window.__seek', { timeout: 40000 }).catch((e) => { console.log('NOT READY', errors.join('\n')); throw e; });
   const clip = await page.evaluate('window.__clip');
   console.log(mode, JSON.stringify(clip));
@@ -47,7 +48,7 @@ for (const mode of modes) {
     if (f % 48 === 0) console.log(mode, 'frame', f, `${((Date.now() - started) / 1000).toFixed(0)} s`);
   }
   if (only) continue;
-  const out = path.join(root, `shots/anim-${mode}.mp4`);
+  const out = path.join(root, `shots/${clipName}-${mode}.mp4`);
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(clip.fps), '-start_number', '0', '-i', path.join(dir, 'f%04d.png'),
     '-c:v', 'libx264', '-preset', 'slow', '-crf', '16', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', out]);
   console.log('wrote', out);

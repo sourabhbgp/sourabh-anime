@@ -67,3 +67,32 @@ built. Head is not under the `neck` group: that group's frame is flipped about 1
 - `src/main.js`: anim view, wiring. `src/toon.js`: the temple fill now fades by about 12 degrees of yaw (it showed as a block by
   the ear on turns); front and 3/4 views unchanged. `src/parts/hair.js`: finer cap mesh, anim view only (forehead stairs).
 - `src/parts/head/mouth.js`: `laugh`, `laughMid`. `src/parts/head/eyes.js`: `arc` state.
+
+# Hands clip (view `hands`, 18.25 s, waist up)
+Order: rest, wave, point, thumbs up, hand to chin, talking, shrug. Arms go back to rest between beats. Render with
+`CLIP=hands node tools/render.mjs`. Checks: `tools/anim-check.mjs` (both clips), `tools/lift-scan.mjs` (arm-lift bands),
+`tools/edge-scan.py hands smooth`, `tools/hands-strips.py` (all strips, the before and after raise).
+
+## How arms are driven (second version, after Sourabh's note: first one was soft and floaty)
+- First version moved a wrist target with IK on a long ease: the hand led, the elbow winged out, the wrist bent, fingers flared.
+- Now `armSolve.js` turns each key pose into JOINTS once at load (upper arm frame, elbow flex, forearm twist, wrist), and the clip
+  animates joints: upper arm first, elbow 2 frames later, forearm turn and hand 2.5 frames later, fingers last. Chest moves 2
+  frames before the arm. Reference: successive breaking of joints (shoulder, elbow, wrist, fingers), with little overlap because a
+  strong character shows little wrist break.
+- `fire()` is the timing: quick start, decelerating, firm stop. Raises 0.36 s at the upper arm, about 10 frames in all. Overshoot
+  1.8% of the elbow move only; the shoulder stops dead.
+- Wrist: `f` left out of a pose means straight on from the forearm. Only `point` (about 15 degrees) and `chin` set it.
+- Fingers: to relaxed in the first 3 frames of a move, the pose's fingers only in the last 3. Open poses are blended with relaxed.
+- Elbows low and near the ribs: poles point almost straight down, peak arm-lift is 0.66 rad.
+- Wave: 2 swings from the elbow, 5 frames a leg, forearm and hand as one piece. Accents (tap, bob, talk) are short hits at the elbow.
+- Head stays still except where he looks. No sway with the hands.
+- Shrug: there is no shoulder height bone to drive, so the torso rises and the head sinks a little (`p.shrug` in rig.js).
+
+## Hands clip: weak points
+1. Arm-lift fades: wave and point stay in the 0.45 to 0.75 band edge (peaks 0.47, 0.44), only the chin (0.66) goes well into it, and nothing
+   reaches 0.85 now, so the armpit fold fade is not exercised at all. No pop seen.
+2. Wrist ring: the forearm's end cap ink reads as a heavy ring where it meets the hand (chin, talk). Body or hand side, not fixed here.
+3. Talk: forearms foreshorten toward camera, hands read as blunt shapes at 3x.
+4. Bent elbow is the accepted round end. Point and thumbs hide it, wave shows it.
+5. Mid raise, 1 or 2 frames show the hand edge on with curled fingers.
+6. Shrug has no real shoulder rise: small.

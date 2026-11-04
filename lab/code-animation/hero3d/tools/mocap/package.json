@@ -1,0 +1,7 @@
+{
+  "name": "hero3d-mocap",
+  "private": true,
+  "type": "module",
+  "description": "Own package so the capture dependency stays out of hero3d/package.json.",
+  "dependencies": { "@mediapipe/tasks-vision": "1.1.1" }
+}
