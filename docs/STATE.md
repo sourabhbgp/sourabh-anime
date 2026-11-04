@@ -1,5 +1,9 @@
 # State
 
+## 2026-11-05: reel eight, next session reworks Scene 4 with a storyboard first
+
+- **Read `projects/everyday-ai-totli-zabaan-hi/HANDOFF.md` first.** Branch `reel/08-totli-zabaan`. Best draft `render/s1-s5-D4.mp4`; he said Scene 4 is still not good. Next: low-resolution 2x2 storyboard of Scene 4, his OK, then full frames.
+
 ## 2026-11-04 (night): reel eight, next session starts on Scene 4 (old Scene 3 discarded)
 
 - **Read `projects/everyday-ai-totli-zabaan-hi/HANDOFF.md` first.** Branch `reel/08-totli-zabaan`. Scenes 1 and 2 are not to be touched until he asks.

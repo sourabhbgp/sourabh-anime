@@ -28,3 +28,10 @@ Plan for the redraw (after the reset, Plus account, the Scene 1 chat):
 - Try one 2x2 built locally from four copies of S1-09M (same frame, edit in place). If ChatGPT reframes or breaks the room in ANY cell, fall back to single-image edits of S1-09M, one per state.
 - Before keeping: bed full length and unbroken, tray on its stand at the bed, his feet on the floor in front of the bed edge (not through it), sizes as in 09M, both faces readable.
 - Music (2026-11-04): Sourabh picked "In This Moment" (Scott Buckley, CC BY 4.0) as best so far: C6-M8, section 0:02 to 0:32, entry 15.60 (he liked the entry time). Rejected: M1 to M7 (Pixabay flute, flute+piano, Dhaka, Sad Violin, Tanpura & Sarangi, Lyria L1, L3). Not used in any posted reel (reel four part 2 only auditioned it). Credit line: Music: "In This Moment" by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au
+
+# Notes on D3 (2026-11-05)
+- First half of Scene 4 unclear: glass, bell, socket do not join. See the glass from her angle, she turns her head to the socket, she looks at the door when she calls. Better camera work, research allowed.
+- Peak: the face at 1:20 is the only face. At 1:26 the face was changed and the transition looks odd: do not change it. She completes the word in struggle in that same face; the little smile at the end on that same face too.
+- At 1:22 the talking mouth made the face longer from the bottom: keep the 1:20 face shape.
+- Audio: "Be...ta. Bai...tho." sounds as if she became fine instantly; it must stay a struggle.
+- Peak line: she says only one word, "Beta", in a broken way but understandable. "Baitho" is no longer said in Scene 4 (2026-11-05).

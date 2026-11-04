@@ -1132,3 +1132,21 @@ Scene 3 chat, 3 images, no cap message. Uploads upl/s3-keys/build_trim.py (sheet
 - C-mouths.png -> video-lip/mouths/S3-10a, S3-10b (closed, slight, open, round, ee).
 - S3-04a: background shrunk 8x and rebuilt by Real-ESRGAN, foreground kept (build/fall/fix_04a.py). Old: build/fall/pats/S3-04a-*-old.png.
 - S3-05: no change; socket face differs between S3-05b (empty, three slots) and S3-05-plate-tall (two dots, adapter in).
+
+## Round 38 (2026-11-05): Scene 4 frames (N4-)
+Plan `DIRECTOR-S4.md` section 9. Account qyg7uh8ij (Plus), Chrome deviceId 40d98b5d, own tab. ONE Scene 4 chat: https://chatgpt.com/c/6aeb8917-7798-83ee-a169-04a8ba18bd6b. Prep `build/fall/s4_prep.py` -> `board/chatgpt/s4/up/`. Raws `board/chatgpt/s4-keys/`. Frame list `board/ART-MAP-S4.md`, contact page `board/out/s4-frames.html`.
+
+## Round 37 (2026-11-05): Scene 5 keys (N5-*)
+Chat (Plus, qyg7uh8ij, agents Chrome): https://chatgpt.com/c/6aeb885a-02e8-83e8-bcf1-ac3855975247, one chat for the scene. Raw images board/chatgpt/s5-keys/, processing build/fall/make_s5.py + s5.json, map board/ART-MAP-S5.md, page board/out/s5-frames.html. Frames in board/ekonte are 1024x1536 (not 468 wide: section 7 crop numbers apply directly); build/up is x2, 2048x3072.
+Coordinator, for Sourabh (fewer images): R6 M-look NOT drawn, N4-05 reuses M-glass; sheets B and C merged into one after his voice lines are final; a retry only for what a viewer would notice. M-call's hand now comes from R7.
+16 images, no cap message: 10 frames, 6 retries (K1, K3, K4b, K4c, K6, K10 kept as rejects). One map line per frame with reset crops: board/ART-MAP-S5.md.
+- N5-03a/b: ChatGPT drew him on the K4 door even when given K4c, so K4 is the plate; K5 pasted on it left of the door only; both extended 100 px right locally (make_s5_03.py), canvas 1124x1536.
+- N5-01b: K2 pasted on K1b around the front door only (make_s5_01b.py).
+- N5-07: name overlay drawn as stroke paths (make_s5_name.py), no font; overlay board/ekonte/N5-07-name.png, build/up/N5-07-name.png.
+- Refs added in refs/s5/: tile-crop, door-frame-crop, camcorder, camcorder-lens, cupboard-crop, n04-bag-cupboard, n05-pocket, n02-body-nohead.
+19 images, no cap message, no refusal: R1, R1b, R2, R3, R4, R4b, R5, R7, R8, R9, R10, R11, R11b, R12, R13 to R17. ChatGPT now returns single images at 941x1672. Retries: C-A (face 47% of width, too old), T-dry (stood on the plate), F-rest (feet backwards, from my own layout sketch). Local repairs: M-glass tablet moved to her palm and glass inside dried (s4_fix_r5.py), O-night door zone (s4_shoulder.py), tear (s4_tear.py: faint line replaced; R13d is the dry twin; `build/up/N4-11-tear-reveal.png` is the 25.60 to 26.80 reveal map), red bindi to black.
+Scripts: build/fall/s4_prep, s4_night, s4_frames, s4_fix_r5, s4_medium, s4_shoulder, s4_plate, s4_feet, s4_c, s4_tear, s4_wide, s4_page. Frames N4-* in build/up and board/ekonte; `-raw` files are ungraded. M-call mouths: video-lip/mouths/N4-10-M-call (S3-10a set, graded the same). Sheets A and B+C wait for his ear. Scene 1 and 2 files not changed.
+Round 38b (same chat, 4 images, no retries, 23 in all): coordinator: F frames redrawn from the foot end of the bed with bare feet (R11c, R12b; build/fall/s4_feet.py), old ones in board/chatgpt/s4-keys/rejects. Voice picks taken as they stand: sheet A and merged B+C drawn (s4_mouths.py, sheets board/chatgpt/s4/up/sheet-A, sheet-BC). C-F plate now carries the closed mouth.
+Round 38c (same chat, 1 image, 24 in all): F frames v3, coordinator: her head and shoulders added above the blanket (R11d), top band shared by F-rest and F-push.
+- N5-03b redrawn after QA (see-through in place): K5b in the same chat, him cut by the left edge, about 130 px further left, face still in frame; door plate unchanged. Old files in chatgpt/s5-keys/rejects/. Start crop now 0,0,864,1536. 17 images in the chat.
+Round 39 (2026-11-05): Scene 4 v5, same chat, 6 images (30 in the chat): V1 P-tablet, V2 H-glass, V3 and V3b H-rail, V4 G-view, V5 H-door (F1). No cap message. Smile passed locally, F2 not ordered. Scripts: s4_peak, s4_smile, s4_prep5, s4_ptablet, s4_home, s4_hdoor2, s4_insert, s4_local5. Details in ART-MAP-S4.md. Old sets N4-11-C-F, C-G and the M-call set are retired.

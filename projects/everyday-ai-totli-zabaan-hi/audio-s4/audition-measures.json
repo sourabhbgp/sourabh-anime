@@ -1,0 +1,107 @@
+{
+ "V": {
+  "I": -18.0,
+  "tp_aac": -3.3,
+  "pre_peak": -3.4,
+  "pre_peak_at": 85.27,
+  "cry1_voice": -5.4,
+  "cry2_voice": -1.1,
+  "word_voice": -4.0
+ },
+ "A": {
+  "I": -18.4,
+  "tp_aac": -3.1,
+  "pre_peak": -3.2,
+  "pre_peak_at": 79.21,
+  "cry1_voice": -5.4,
+  "cry2_voice": -1.1,
+  "word_voice": -4.0,
+  "cry1_over_music": 16.4,
+  "cry1_over_rest_phone": 22.6,
+  "cry1_music_peak": -20.4,
+  "cry2_over_music": 20.9,
+  "cry2_over_rest_phone": 28.0,
+  "cry2_music_peak": -18.7,
+  "music_under_word_dBFS": -240.0,
+  "return_level": [
+   -17.5,
+   -18.8,
+   -18.7
+  ],
+  "return_max": -16.9
+ },
+ "B": {
+  "I": -18.2,
+  "tp_aac": -3.3,
+  "pre_peak": -3.2,
+  "pre_peak_at": 77.38,
+  "cry1_voice": -5.4,
+  "cry2_voice": -1.1,
+  "word_voice": -4.0,
+  "cry1_over_music": 16.7,
+  "cry1_over_rest_phone": 22.4,
+  "cry1_music_peak": -20.1,
+  "cry2_over_music": 20.4,
+  "cry2_over_rest_phone": 28.0,
+  "cry2_music_peak": -17.2,
+  "music_under_word_dBFS": -240.0,
+  "return_level": [
+   -22.8,
+   -20.7,
+   -19.8
+  ],
+  "return_max": -19.5
+ },
+ "C": {
+  "I": -18.3,
+  "tp_aac": -3.1,
+  "pre_peak": -3.0,
+  "pre_peak_at": 82.27,
+  "cry1_voice": -5.4,
+  "cry2_voice": -1.1,
+  "word_voice": -4.0,
+  "cry1_over_music": 17.9,
+  "cry1_over_rest_phone": 19.0,
+  "cry1_music_peak": -19.7,
+  "cry2_over_music": 18.6,
+  "cry2_over_rest_phone": 23.2,
+  "cry2_music_peak": -17.2,
+  "music_under_word_dBFS": -240.0,
+  "return_level": [
+   -17.5,
+   -19.7,
+   -22.2
+  ],
+  "return_max": -17.3
+ },
+ "D": {
+  "I": -18.1,
+  "tp_aac": -3.3,
+  "pre_peak": -3.3,
+  "pre_peak_at": 83.05,
+  "cry1_voice": -5.4,
+  "cry2_voice": -1.1,
+  "word_voice": -4.0,
+  "cry1_over_music": 18.2,
+  "cry1_over_rest_phone": 22.1,
+  "cry1_music_peak": -19.4,
+  "cry2_over_music": 22.3,
+  "cry2_over_rest_phone": 28.3,
+  "cry2_music_peak": -19.5,
+  "music_under_word_dBFS": -240.0,
+  "return_level": [
+   -18.1,
+   -19.9,
+   -23.0
+  ],
+  "return_max": -17.4
+ },
+ "_room": {
+  "fan_night": -32.9,
+  "fan_all": -33.0,
+  "night_all": -41.0,
+  "fan_90": -33.6,
+  "night_90": -41.5,
+  "voice_gain_db": 6.39
+ }
+}

@@ -1,3 +1,20 @@
+# Reel eight: START HERE (2026-11-05, session closed)
+**Next session: rework Scene 4, storyboard first.** Sourabh watched D4: "still not good". Do not touch the video first. Make a low-resolution 2x2 storyboard of Scene 4 (cheap, rough), get his OK on the shots, and only then draw the full single frames. He gave no specific notes on D4: ask him what fails before designing.
+
+**State:** best draft `render/s1-s5-D4.mp4` (110.20 s, Scenes 1 to 5). Taste `review/taste-D4.md`: Scene 4 8.4, Scene 5 7.3, whole 8.0, trim list inside (scores are not his). He rejected it, so his view wins. QA of D4 was still running at close: check `review/qa-D4-independent.md`.
+
+**Decided and final (`concepts/scene4-locked.md`):** time pass = light drains on S2-05bF, no clock; tablet already in her hand; no glass tilt, no jug; feet show the struggle; "Ba.. ba.. be.. be..", "Be.. be.. bai.. bai..", "Be...ta." only, "Baitho" first heard on the tape in Scene 6; one face (`N4-PEAK`, D3 at 1:20) to the end, no face changes, jaw exact; no pat; no tear wipe; about 46 s for now, he cuts later.
+**Working assumptions he has not reviewed in the film:** his hand swapping the plug at dusk; camera following the cord; 2 to 3 frame joins on looks.
+**Open from D3/D4:** his head turn at about 1:01 is quick; N4-H-door was dropped (younger, slimmer face); "Be.. be.." is over the shoulder. Scene 5: door hold has no sting (he is past the door when the shot opens), the fall may read funny, shoe fade at the edge.
+**Nobody has confirmed the audio by ear** apart from his note on D3. Peak music "She Moved Mountains", `board/SOUND-S4-S5.md`.
+
+**Files:** plans `board/DIRECTOR-S4.md`, `DIRECTOR-S5.md`, faces `board/reviews/expressions-s4.md`, QA `board/reviews/director-qa/`, research `docs/research/pov-eyeline-storytelling.md`, art maps `board/ART-MAP-S4.md`, `ART-MAP-S5.md`, build `build/make_hf_n45.py`, `build/make_n45_fix.py`, `video-n45/`, mix `audio-s4-s5/mix-film-D4-final.wav`, voices `media/voice/s4/`. Render with `--wav`. Chats (qyg7uh8ij): Scene 4 https://chatgpt.com/c/6aeb8917-7798-83ee-a169-04a8ba18bd6b, Scene 5 https://chatgpt.com/c/6aeb885a-02e8-83e8-bcf1-ac3855975247.
+**Scene 5 art is done (10 frames, he has not rejected it).** Do not touch Scenes 1 and 2.
+
+**Process rules since this session:** I orchestrate only, no agent limit; director plan goes through Opus + Codex QA, then his approval, before audio or images; his questions are a discussion, wait for his yes before changing a running agent; keyframes only where the story needs them.
+
+---
+
 # Reel eight "Bai...tho": handoff (2026-11-04, end of session)
 
 **Next session: start directly on Scene 4, the night scene.** Old Scene 3 is DISCARDED (Sourabh: keep the film near 2 min). Scenes 1 and 2

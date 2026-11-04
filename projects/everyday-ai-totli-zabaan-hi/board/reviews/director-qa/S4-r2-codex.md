@@ -1,0 +1,21 @@
+**GO WITH FIXES. Score: 7.5/10.**
+
+1. **Round 1 upload blocker remains.** #12’s S3-02t4 strip has every pocket filled; #13’s S3-10a base does too. #18 still uploads the connected adapter and cord being replaced. Before upload, mask one strip pocket and the obsolete adapter/cord route, preserving the faceplate. Crop S3-02t4 strictly to the tray, excluding the spill. Replace the contradictory “S3-02t* not used” instruction with this exact crop exception.
+
+2. **O-night does not establish a reachable button.** In S3-22a, the cap is beyond the fingers, away from the thumb. “Thumb where it is” plus a fixed wrist cannot produce the presses. Mask that button position before upload; draw the button supported on the blanket immediately beside the thumb, within its sweep. Fingers retain the tablet against the palm. Approve open, closed, pressed and released poses before generating O-press; carry that placement into every MEDIUM frame.
+
+3. **The tablet still jumps from closed fist to fingertip pinch.** A dissolve establishes neither regripping nor delivery, and C-B to C-C makes the hand disappear inside an “unbroken close.” Add one hand-motion sheet after C-B: tablet retained, fingers open, thumb/index acquire it, hand rises, tablet enters mouth, empty hand withdraws. Use registered patches over C-A within the existing swallow block. The weak arm remains curled.
+
+4. **T-dry has conflicting camera instructions.** Section 3 specifies 60 degrees; the shot table says straight down. Specify a near-vertical view exposing the bottom and interior walls. A large rim alone cannot distinguish water from reflective steel. Gate the graded insert at final phone size, muted: dry bottom, no meniscus, one empty strip pocket. If ambiguous, correct the angle before generating dependent tray continuity.
+
+5. **FEET lacks a usable geometry reference.** A blanket crop cannot establish bed length, leg length or camera position. Add a layout showing hips, knees, heels and mattress end against the fixed set; use the blanket crop only for colour and folds. Keep the good left foot far/picture-right and weak right foot near/picture-left, with movement along the mattress. Lock the FEET camera for both visits so the unchanged position is directly comparable.
+
+6. **The return from feet to face can imply she successfully sat up.** S3-10a’s calling head is more raised than the prescribed pillow-bound M-strain. Pasting that face onto M-look also repeats the prohibited emotional head-patch workflow. Make M-call a full-panel edit of the approved MEDIUM master, preserving head position, scale, pillow contact and closed hand. Check M-strain → F-rest → M-call → C-B before accepting CLOSE likeness.
+
+7. **The socket reveal still carries the discarded cord-following treatment.** Replace N4-06’s tilt with a directly readable plug-and-charger composition after her downward look, retaining its 2.5 seconds. Describe it as the viewer’s explanatory insert; do not claim she visually identifies the floor plug or charger through the bed.
+
+8. **The final wide restores an incompatible expression.** S3-07b visibly has downturned mouth corners and worried brows. “Graded and painted only” does not specify preserving the recovered-word smile. Add a registered local mouth correction and check the C-I → WIDE dissolve at phone size. Budget a full-panel edit if that correction remains visible as a patch.
+
+9. **Audio approval must precede performance-dependent images.** The picks remain unheard, and the peak music is unresolved. Audition the four lines, swallow, breaths and music first; then lock intensity, syllable timings and mouth-sheet requirements. Measurements alone cannot approve the processed second cry or stitched final word.
+
+10. **Twenty requests are not a reliable production budget as written.** Plan **22 before redraws**: the existing 20, one M-call edit and one tablet-transfer sheet; retain separate contingency for failed local work. Build order: audio selection and cleaned references → MEDIUM continuity including M-call → C-A framing/likeness gate → C-E tear gate → C-B and transfer sheet → remaining CLOSE frames → mouth sheets → T-dry gate → O-night reachability gate and O-press → Plate-night → F-rest geometry gate and F-push → local opening/WIDE work → complete phone-size continuity check.

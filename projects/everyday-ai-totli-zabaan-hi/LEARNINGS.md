@@ -11,3 +11,10 @@
 - ChatGPT reframes or squeezes when told to fit an object (bed halved to show the box). Show what is hidden by eyeline: a point-of-view shot worked better.
 - Art agent rejected the best face as the wrong cell: anything the agent discards should be looked at by me.
 - A sleeve-protect mask ate her lip line: inspect mouths at the final zoom level.
+
+## 2026-11-05 session (Scenes 4 and 5)
+- A director QA before generation caught faults that would have cost images: wrong uploads, a free socket beside the charger, a tear on the far cheek.
+- A body part under cloth with no context does not read: the feet under a blanket became pink shapes. Bare feet plus her head in frame read at once. A blanket over the pillow with no head looked like a covered body.
+- His simplification (tablet already in hand, no tilt, no jug) removed more risk than any review did.
+- Crossfading two differently drawn faces doubles them; drawn in-between plates on twos fixed a head turn inside a close, and a dark dip only made a flicker.
+- Steel glass cannot show empty from the side: only a steep view does.

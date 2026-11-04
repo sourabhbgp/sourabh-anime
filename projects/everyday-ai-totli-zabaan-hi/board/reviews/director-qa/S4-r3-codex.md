@@ -1,0 +1,19 @@
+**GO WITH FIXES. 7.5/10.**
+
+1. **The first half is clearer on paper, but still too choppy.** A shared plate and running zoom do not exempt N4-06, 10, 13 and 16 from the micro-shot rule. Remove N4-06; let SHOULDER’s opening tablet hold carry her response to the empty glass. Give its freed 0.6 s equally to N4-10, 13 and 16.
+
+2. **Exact replacement timing, in scene seconds:** N4-07 7.40–10.10; 08 10.10–11.00; 09 11.00–13.20; 10 13.20–14.10; 11 14.10–15.30; 12 15.30–16.20; 13 16.20–17.00; 14 17.00–18.70; 15 18.70–20.50; 16 20.50–21.30. Move press animation and clicks 0.60 s earlier, call audio 0.20 s earlier. Peak and total duration stay unchanged. Feet drawings stay untouched.
+
+3. **The door look remains unproved.** H-glass and H-rail specify meaningful head changes; H-door promises one but implements only moved irises. Test the local H-door first at phone size, muted, before making D-view. If head direction still reads toward us, use the stated single-image head-edit fallback. Hold each settled look at least 0.3 s before its object shot. The cord tilt should read as following her investigation, not a literal view of a socket she cannot see.
+
+4. **The default joins still contradict his recorded preference.** Use 4–6-frame soft joins unless he chooses the proposed 2–3-frame exception. Change N4-04’s “12 frame df (hours)” to a 6-frame setup transition: she has already awakened at night. Keep long dissolves around the dusk interval.
+
+5. **The dusk insert fits her sleeping, but its causal claim is overstated.** The images show a hand with an already withdrawn plug, then a charger; they do not establish whose hand it is. Describe this as the audience seeing the substitution, with ownership inferred. Keep the grey plug and cord identifiable in both insert and later rail-to-floor shot. Complete the planned single-outlet correction before use. Apply H eye patches to the corrected ROOM plate, rather than swapping whole H plates and restoring older glass/pocket errors.
+
+6. **Lock the actual approved face, including its mouth state.** At film 80.50, the current D3 state sequence resolves to `tremble`, not an unresolved “closed or tremble.” Reconstruct PEAK from the full-resolution C-E source, that patch and the existing tear. Use this composite for the smile upload. The plan avoids full-face swaps, but retaining the existing mouth patches without enforcing its above-jaw mask does not guarantee the approved outline.
+
+7. **“Whole face strains” is not literally delivered by fixed brows and a zoom.** Keep the drawing; add one brief eye squeeze using the existing blink patch at the harder attempt, with the mouth tremble and strained breath. Reopen on the breath break. No new expression image or wide-eye variant is needed. For the smile prompt, specify anatomical sides: her left corner, picture-right, lifts slightly more; the weak picture-left corner stays slack.
+
+8. **Five image requests are reasonable, conditionally.** Four main images plus a tiny-parts smile sheet obey the single-image rule. The faulty upload is unmasked `N4-02-M-glass`: it carries the near-shut, non-looking face being corrected. Mask the head region to be replaced while preserving the tablet hand. H-rail’s face masking is appropriate. Use D3’s corrected full-resolution wide for the door crop, not the older lighter-hall thumbnail. H-door and hand-fit fallbacks make five a base count, not a guaranteed total.
+
+9. **The two new voice texts are right; seven automatic takes are unnecessary.** Generate one of each first, then request alternatives only for a specific failure. Try the cry1 local cut first, but confirm exactly “Ba.. ba.. be.. be..” by ear before locking 4.60 s. Reject any cry2 fallback that still says “Beta” prematurely. Judge the final “Beta” for audible struggle and intelligibility on a phone; Whisper and pitch measurements cannot establish either performance quality.

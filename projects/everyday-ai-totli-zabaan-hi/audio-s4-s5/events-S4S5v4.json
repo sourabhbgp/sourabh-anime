@@ -1,0 +1,393 @@
+{
+ "version": "S4S5v4",
+ "frame0": "sample 0 = film 49.90",
+ "events": [
+  {
+   "t": 49.9,
+   "layer": "room",
+   "what": "fan, wash and music run on from C17"
+  },
+  {
+   "t": 49.9,
+   "layer": "music",
+   "what": "In This Moment runs on from C17, gone by 59.00"
+  },
+  {
+   "t": 52.8,
+   "layer": "foley",
+   "what": "dusk insert: the plug pulled",
+   "file": "media/sfx/s2-s3/fx3-plug-out.wav"
+  },
+  {
+   "t": 52.98,
+   "layer": "foley",
+   "what": "the plug on the tile",
+   "file": "media/sfx/s2-s3/fx3-plug-floor.wav"
+  },
+  {
+   "t": 53.3,
+   "layer": "room",
+   "what": "bike leaving"
+  },
+  {
+   "t": 53.5,
+   "layer": "foley",
+   "what": "the charger clicked in; no chirp, quiet after",
+   "file": "media/sfx/s2-s3/fx3-charger-in.wav"
+  },
+  {
+   "t": 53.7,
+   "layer": "room",
+   "what": "night fades in"
+  },
+  {
+   "t": 55.62,
+   "layer": "foley",
+   "what": "head rolls on the pillow to the tray",
+   "file": "media/sfx/s2-s3/fx2-arm-slack.wav"
+  },
+  {
+   "t": 56.75,
+   "layer": "voices",
+   "what": "her breath, low",
+   "file": "media/voice/s4/picks/mummy-s4-smile-breath-3.wav"
+  },
+  {
+   "t": 57.85,
+   "layer": "voices",
+   "what": "one dry breath",
+   "file": "media/voice/s3/picks/mummy-breath-1b-one-K1.wav"
+  },
+  {
+   "t": 59.1,
+   "layer": "foley",
+   "what": "fingers close, tiny cloth",
+   "file": "media/sfx/s2-s3/fx2-arm-slack.wav"
+  },
+  {
+   "t": 59.5,
+   "layer": "foley",
+   "what": "press 1, dry plastic, no bell",
+   "file": "media/sfx/s4-s5/fx4-click-press-1.wav"
+  },
+  {
+   "t": 59.9,
+   "layer": "foley",
+   "what": "release 1",
+   "file": "media/sfx/s4-s5/fx4-click-rel-1.wav"
+  },
+  {
+   "t": 60.25,
+   "layer": "foley",
+   "what": "press 2, harder",
+   "file": "media/sfx/s4-s5/fx4-click-press-2.wav"
+  },
+  {
+   "t": 61.0,
+   "layer": "foley",
+   "what": "release 2",
+   "file": "media/sfx/s4-s5/fx4-click-rel-2.wav"
+  },
+  {
+   "t": 61.62,
+   "layer": "foley",
+   "what": "head turns to the rail, cloth",
+   "file": "media/sfx/s4-s5/fx4-cloth-settle.wav"
+  },
+  {
+   "t": 65.0,
+   "layer": "voices",
+   "what": "strain through the nose; pitched so it is not Scene 2's exact breath",
+   "file": "media/voice/s3/picks/mummy-breath-1-strain-K1.wav"
+  },
+  {
+   "t": 65.1,
+   "layer": "foley",
+   "what": "heel pushes on the sheet",
+   "file": "media/sfx/s4-s5/fx4-heel-sheet.wav"
+  },
+  {
+   "t": 65.85,
+   "layer": "foley",
+   "what": "cloth settles",
+   "file": "media/sfx/s4-s5/fx4-cloth-settle.wav"
+  },
+  {
+   "t": 66.92,
+   "layer": "voices",
+   "what": "one long breath out",
+   "file": "media/voice/s3/picks/mummy-breath-4-lieback-K1.wav"
+  },
+  {
+   "t": 67.86,
+   "layer": "voices",
+   "what": "breath in before the call",
+   "file": "media/voice/s4/picks/mummy-s4-smile-breath-2.wav"
+  },
+  {
+   "t": 67.92,
+   "layer": "foley",
+   "what": "head turns to the door, cloth",
+   "file": "media/sfx/s2-s3/fx2-arm-slack.wav"
+  },
+  {
+   "t": 68.4,
+   "layer": "voices",
+   "what": "call1",
+   "file": "media/voice/s4/picks/mummy-s4-call.wav",
+   "until": 69.34
+  },
+  {
+   "t": 69.64,
+   "layer": "voices",
+   "what": "call2",
+   "file": "media/voice/s4/picks/mummy-s4-call.wav",
+   "until": 70.26
+  },
+  {
+   "t": 72.8,
+   "layer": "voices",
+   "what": "swallow",
+   "file": "media/voice/s4/picks/mummy-s4-swallow-4.wav"
+  },
+  {
+   "t": 73.48,
+   "layer": "voices",
+   "what": "throat click",
+   "file": "media/voice/s4/picks/mummy-s4-swallow-2.wav"
+  },
+  {
+   "t": 73.72,
+   "layer": "voices",
+   "what": "swallow",
+   "file": "media/voice/s4/picks/mummy-s4-swallow-3.wav"
+  },
+  {
+   "t": 74.4,
+   "layer": "music",
+   "what": "She Moved Mountains from 2:38, score back"
+  },
+  {
+   "t": 74.55,
+   "layer": "voices",
+   "what": "small sob",
+   "file": "media/voice/s4/picks/mummy-s4-sob-2.wav"
+  },
+  {
+   "t": 75.15,
+   "layer": "voices",
+   "what": "small sob",
+   "file": "media/voice/s4/picks/mummy-s4-sob-4.wav"
+  },
+  {
+   "t": 75.6,
+   "layer": "voices",
+   "what": "cry1b",
+   "file": "media/voice/s4/picks/mummy-s4-cry1b.wav",
+   "until": 80.25
+  },
+  {
+   "t": 80.12,
+   "layer": "voices",
+   "what": "gathers, breath in",
+   "file": "media/voice/s3/picks/mummy-breath-2-inhale-K1.wav"
+  },
+  {
+   "t": 80.8,
+   "layer": "voices",
+   "what": "cry2b",
+   "file": "media/voice/s4/picks/mummy-s4-cry2b.wav",
+   "until": 83.94
+  },
+  {
+   "t": 84.45,
+   "layer": "voices",
+   "what": "one breath",
+   "file": "media/voice/s4/picks/mummy-s4-sob-5.wav"
+  },
+  {
+   "t": 85.0,
+   "layer": "music",
+   "what": "gone before Be...ta"
+  },
+  {
+   "t": 85.3,
+   "layer": "voices",
+   "what": "beta",
+   "file": "media/voice/s4/picks/mummy-s4-beta.wav",
+   "until": 87.17
+  },
+  {
+   "t": 89.0,
+   "layer": "music",
+   "what": "returns on the smile from 2:54.8, falling"
+  },
+  {
+   "t": 89.55,
+   "layer": "voices",
+   "what": "smile breath",
+   "file": "media/voice/s4/picks/mummy-s4-smile-breath-6.wav"
+  },
+  {
+   "t": 92.2,
+   "layer": "music",
+   "what": "out: the wide is room tone only"
+  },
+  {
+   "t": 95.8,
+   "layer": "room",
+   "what": "room crosses to the hall under the dip"
+  },
+  {
+   "t": 96.4,
+   "layer": "foley",
+   "what": "key, far",
+   "file": "media/sfx/s4-s5/fx5-key.wav"
+  },
+  {
+   "t": 96.7,
+   "layer": "foley",
+   "what": "soft latch",
+   "file": "media/sfx/s4-s5/fx5-latch.wav"
+  },
+  {
+   "t": 96.8,
+   "layer": "foley",
+   "what": "door swing",
+   "file": "media/sfx/s4-s5/fx5-door-swing.wav"
+  },
+  {
+   "t": 96.8,
+   "layer": "club",
+   "what": "tinny club track from his phone, CC0",
+   "file": "media/sfx/s4-s5/club-phone.wav",
+   "until": 100.63
+  },
+  {
+   "t": 97.22,
+   "layer": "foley",
+   "what": "rubber on tile",
+   "file": "media/sfx/s4-s5/fx5-step-a.wav"
+  },
+  {
+   "t": 97.86,
+   "layer": "foley",
+   "what": "rubber on tile",
+   "file": "media/sfx/s4-s5/fx5-step-b.wav"
+  },
+  {
+   "t": 98.5,
+   "layer": "foley",
+   "what": "rubber on tile",
+   "file": "media/sfx/s4-s5/fx5-step-c.wav"
+  },
+  {
+   "t": 99.14,
+   "layer": "foley",
+   "what": "rubber on tile",
+   "file": "media/sfx/s4-s5/fx5-step-d.wav"
+  },
+  {
+   "t": 99.78,
+   "layer": "foley",
+   "what": "rubber on tile",
+   "file": "media/sfx/s4-s5/fx5-step-a.wav"
+  },
+  {
+   "t": 100.42,
+   "layer": "foley",
+   "what": "rubber on tile",
+   "file": "media/sfx/s4-s5/fx5-step-b.wav"
+  },
+  {
+   "t": 101.06,
+   "layer": "foley",
+   "what": "rubber on tile",
+   "file": "media/sfx/s4-s5/fx5-step-c.wav"
+  },
+  {
+   "t": 101.7,
+   "layer": "foley",
+   "what": "rubber on tile",
+   "file": "media/sfx/s4-s5/fx5-step-d.wav"
+  },
+  {
+   "t": 102.34,
+   "layer": "foley",
+   "what": "rubber on tile",
+   "file": "media/sfx/s4-s5/fx5-step-a.wav"
+  },
+  {
+   "t": 102.98,
+   "layer": "foley",
+   "what": "rubber on tile",
+   "file": "media/sfx/s4-s5/fx5-step-b.wav"
+  },
+  {
+   "t": 103.15,
+   "layer": "foley",
+   "what": "tug of cloth, off left",
+   "file": "media/sfx/s4-s5/fx5-tug.wav"
+  },
+  {
+   "t": 103.4,
+   "layer": "foley",
+   "what": "dull short body impact, frame 1 of N5-04",
+   "file": "media/sfx/s4-s5/fx5-thud.wav"
+  },
+  {
+   "t": 103.43,
+   "layer": "foley",
+   "what": "small phone clatter on tile",
+   "file": "media/sfx/s4-s5/fx5-phone-clatter.wav"
+  },
+  {
+   "t": 103.6,
+   "layer": "foley",
+   "what": "old zip gives",
+   "file": "media/sfx/s4-s5/fx5-zip-give.wav"
+  },
+  {
+   "t": 103.9,
+   "layer": "foley",
+   "what": "his breath comes back (Beta take E1)",
+   "file": "media/sfx/hook-v3/vx-beta-exhale.wav"
+  },
+  {
+   "t": 104.4,
+   "layer": "foley",
+   "what": "torch click, lowest point of the dip",
+   "file": "media/sfx/s4-s5/fx5-torch-click.wav"
+  },
+  {
+   "t": 105.65,
+   "layer": "foley",
+   "what": "cloth",
+   "file": "media/sfx/s2-s3/fx3-clothes-out.wav"
+  },
+  {
+   "t": 106.15,
+   "layer": "foley",
+   "what": "plastic in the hand",
+   "file": "media/sfx/s4-s5/fx5-plastic-hand.wav"
+  },
+  {
+   "t": 106.9,
+   "layer": "foley",
+   "what": "plastic in the hand",
+   "file": "media/sfx/s4-s5/fx5-plastic-hand.wav"
+  },
+  {
+   "t": 108.9,
+   "layer": "foley",
+   "what": "rubber on tile",
+   "file": "media/sfx/s4-s5/fx5-step-c.wav"
+  },
+  {
+   "t": 109.54,
+   "layer": "foley",
+   "what": "rubber on tile",
+   "file": "media/sfx/s4-s5/fx5-step-d.wav"
+  }
+ ]
+}
