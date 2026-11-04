@@ -1,17 +1,23 @@
 # State
 
-## 2026-11-04: code-built hero lab PAUSED (branch `lab/code-animation`, worktree ~/Desktop/sourabh-anime-code-anim)
+## 2026-11-04: code-built hero lab, VERSION 1 CLOSED (branch `lab/code-animation`, worktree ~/Desktop/sourabh-anime-code-anim)
 
-- Hero built in code in Three.js, no ChatGPT frames: `lab/code-animation/hero3d/` (`npm run dev`, port 5181; views match, anim,
-  waist). Plan: `lab/code-animation/PLAN.md`. Research: `docs/research/code-animation-threejs.md`, `open-source-anime-character.md`,
-  `anime-face-solution.md`. Agent notes and judge scores: `hero3d/notes/` (latest face scores `judge-r6.md`).
-- First 13.5 s above-shoulder clip (breathing, blinks, turns, talking, laugh): Sourabh "good, proper posture and movement".
-  Render: `node tools/render.mjs` (shots/anim-twos.mp4, anim-smooth.mp4, local only).
-- Order he set: 1) build to the waist to at least 8 (tee and sleeves must bend, hands agent next, judge baseline not finished);
-  2) test hand movement; 3) face to 9+; 4) hair to at least 8, clean Naruto-like clumps (hair stays at round 3 until then).
-- Open: one strand crosses the gold eye at 3/4; smug half-closed lids on some turn frames; three painted shadows do not follow
-  the light (real cast shadows planned); expressions can be traced from hero images into saved presets.
-- Idea if walking or the tee gets hard: model and rig in Blender by script, render in Three.js. Reels stay on the ChatGPT route.
+- Hero fully built in code in Three.js, head to toe, no ChatGPT frames: `lab/code-animation/hero3d/` (`npm run dev`, port 5181).
+  Views: match, waist, legs, feet, anim, hands, mocap, walk. Plan: `lab/code-animation/PLAN.md`. Notes and judge scores: `hero3d/notes/`.
+- Sourabh's verdict: version 1, overall about 5 of 10, "50-50", not satisfied yet; the FACE is much better (hair aside). More iteration
+  should get better results. Next session: other animation.
+- His scores: head clip good; keyed hands 3; real mocap arms 6 to 6.5; walk 5. Judge: face parts mostly 8.5 to 9; waist rubric 8.
+- Motion: CMU data is allowed for natural moves (free for commercial use, credit CMU, do not resell the data). Phone-video mocap is parked
+  (tracking works, cleaning and retarget not built) for specific moves later.
+- References, approved only: `brand/characters/lead/master-face-phase2.png`, Phase 2 set `lab/lead-phase2/dataset/` (head and shoulders),
+  v2 set `lab/open-image/train/lead/data-v2/` (never data-v2-rejected: 37, 38, 43, 46, 47, 58). No new ChatGPT sheets: v1 to v3 read
+  childish and thin. Local model outputs are not references. Target 7, do not over-polish.
+- Open: arms not redone (agent stopped before any edit: thin arms, round bent elbow, no air between tee and arm, dark sleeve hoop in across;
+  see `notes/tee.md` item 4); thighs poke through the tee in sit, squat, kneeup; walk knee lands bent (notes/walk.md); hair at round 3, wanted as
+  clean Naruto-like clumps, one strand crosses the gold eye at 3/4; three painted shadows do not follow the light; expressions can be traced from
+  `brand/characters/lead/expressions/`; matchbody view has no reference now (use match). Legs and feet numbers came from a withdrawn sheet.
+- Idea if cloth or walk stay hard: tee only in Blender as a test, stop gate in `docs/research/blender-skills-review.md` section 4.
+- Reels stay on the ChatGPT route until a trial reel proves the code look.
 
 ## 2026-11-01: 50K milestone session CLOSED (on `main`)
 
