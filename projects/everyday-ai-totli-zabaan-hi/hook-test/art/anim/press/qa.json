@@ -1,0 +1,44 @@
+[
+ {
+  "pair": "K1 S1-05->m1 (sheet D4)",
+  "outline_mean_pct": 7.72,
+  "outline_p90_pct": 22.66,
+  "centroid_shift_pct": 12.74,
+  "max_change_outside_layers": 11.0
+ },
+ {
+  "pair": "m1 (sheet D4)->q1 a quarter",
+  "outline_mean_pct": 3.39,
+  "outline_p90_pct": 6.15,
+  "centroid_shift_pct": 4.7,
+  "max_change_outside_layers": 11.0
+ },
+ {
+  "pair": "q1 a quarter->q1b half",
+  "outline_mean_pct": 4.37,
+  "outline_p90_pct": 13.94,
+  "centroid_shift_pct": 11.3,
+  "max_change_outside_layers": 9.7
+ },
+ {
+  "pair": "q1b half->q2 three quarters",
+  "outline_mean_pct": 5.83,
+  "outline_p90_pct": 23.63,
+  "centroid_shift_pct": 4.47,
+  "max_change_outside_layers": 9.5
+ },
+ {
+  "pair": "q2 three quarters->contact (CLICK)",
+  "outline_mean_pct": 1.1,
+  "outline_p90_pct": 3.79,
+  "centroid_shift_pct": 1.08,
+  "max_change_outside_layers": 7.4
+ },
+ {
+  "pair": "contact (CLICK)->K2 S1-06",
+  "outline_mean_pct": 3.36,
+  "outline_p90_pct": 9.03,
+  "centroid_shift_pct": 2.86,
+  "max_change_outside_layers": 6.6
+ }
+]

@@ -1,6 +1,6 @@
 ---
 name: reel-qa
-description: Use when a reel render (one scene, a joined draft, or the final) is ready for review, before Sourabh sees it: independent technical and frame-by-frame QA of a @sourabh.anime reel (black, frozen or flashing frames, loudness, audio dropouts, every cut, say-see and speaker-on-screen sync, lip flap, SFX on picture, hands, continuity, framing, safe zones, scene joins). Produces a pass/fail report with timecodes and exact fixes. The taste review (would a viewer stop and stay) stays in reel/references/review-prompts.md.
+description: Use when a reel render (one scene, a joined draft, or the final) is ready for review, before Sourabh sees it: independent technical and frame-by-frame QA of a @sourabh.anime reel (black, frozen or flashing frames, loudness, audio dropouts, every cut, say-see sync, lip flap, SFX on picture, hands, continuity, framing, safe zones, scene joins). Produces a pass/fail report with timecodes and exact fixes. The taste review (would a viewer stop and stay) stays in reel/references/review-prompts.md.
 ---
 
 # Reel QA
@@ -54,8 +54,8 @@ The render (`out/*.mp4`), the storyboard (`STORYBOARD*.md`: shots, times, overla
 ## 3. Say-see sync (one row per spoken line)
 
 `time | words (romanized) | on screen | verdict`, where the verdict is one of:
-- MATCH: the speaker is on screen (or the storyboard's deliberate hands-only or voice-over choice), the picture shows
-  what is said.
+- MATCH: the picture fits what is said (the speaker's face need not show: a back view, off screen, hands or the
+  listener are fine, as the storyboard chose).
 - LATE or EARLY: a visual event more than 0.25 s off its word; give the offset.
 - MISMATCH: the wrong person or a contradicting picture.
 Lip flap opens on syllables and closes in pauses; a mouth moving in silence or still under speech fails. A listener

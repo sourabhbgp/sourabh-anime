@@ -1,0 +1,57 @@
+{
+ "panel": "S1-13b.png",
+ "box": [
+  840,
+  690,
+  450
+ ],
+ "mouth": [
+  225.0,
+  270.0
+ ],
+ "fits": [
+  {
+   "mouth": 0,
+   "scale": 1.0,
+   "shift": [
+    0,
+    0
+   ],
+   "err": 0.0
+  },
+  {
+   "mouth": 1,
+   "scale": 0.995,
+   "shift": [
+    -3,
+    -1
+   ],
+   "err": 14.15
+  },
+  {
+   "mouth": 2,
+   "scale": 0.9925,
+   "shift": [
+    -2,
+    0
+   ],
+   "err": 12.43
+  },
+  {
+   "mouth": 3,
+   "scale": 0.995,
+   "shift": [
+    -1,
+    0
+   ],
+   "err": 13.08
+  }
+ ],
+ "names": [
+  "rest",
+  "breath",
+  "tremble",
+  "be"
+ ],
+ "fits_extra": []
+}

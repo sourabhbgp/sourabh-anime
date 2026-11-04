@@ -125,6 +125,37 @@ Source: Graph API v26.0 media insights (avg watch converted from ms; total watch
   reached/engaged. Read: the audience leans female but is mostly 18 to 34 (daughters more than mothers); confirm with
   the app's Audience tab.
 
+### Reading 5: 2026-11-01 evening IST (Graph API, all 8 reels + trial; account 30 days; audience 30 days)
+
+| Reel | Age | Views | Skip % | Avg watch s | Compl. % | Shares/1k | Likes/1k | Reposts/1k |
+|---|---|---|---|---|---|---|---|---|
+| R1 fridge | 34 d | 57,515 | 37.5 | 14.4 | 34 | 5.9 | 27.9 | 0.9 |
+| R2 AC 16 | 33 d | 93,570 | 44.2 | 25.4 | 37 | 12.0 | 32.3 | 1.2 |
+| R3 fridge remake | 32 d | 459,460 | 21.3 | 42.4 | 53 | **65.2** | 50.9 | 1.9 |
+| R4 p1 birthday (sad) | 29 d | 5,247,845 | 27.3 | 59.0 | 42 | 16.2 | 102.0 | 2.6 |
+| R4 p2 birthday | 24 d | 673,715 | **17.9** | 80.0 | **61** | 11.0 | **186.1** | 3.6 |
+| R5 kurta | 19 d | 449,164 | 21.9 | 31.8 | 50 | 16.2 | 84.0 | 1.5 |
+| R6 Agli Diwali (sad, no AI) | 9 d | **26,717,608** | 30.3 | 58.7 | 48 | 24.5 | 114.3 | **7.7** |
+| R7 Nani ghost TRIAL | 49 h | 1,733 | 45.1 | 26.9 | 17 | 6.1 | 30.5 | 0.7 |
+
+Day-window approximations (account per UTC day, post day + next day; no other reel rising): profile visits per 1k
+reach R4 p1 ~42, R5 ~49 (R5 day 2), R6 ~4.5; follows per 1k reach R4 p1 ~2.7, R4 p2 ~2.6, R5 ~2.5, R6 ~1.8. Every
+reel had a spoken "follow karo" ask, so the ask does not explain the gap. R4 p1 and R5 star the son "Sourabh" (the
+creator's name); R6's hero is Nani and its reach was 20x wider and looser.
+
+Audience (30 d): followers 50,236; age 25-34 36 %, 18-24 20 %, 35-44 20 %, 13-17 11 %; F 43 / M 34 / U 22; India 93 %;
+Delhi 17 %. Reached: 18-24 37 %, 25-34 35 %, 35-44 11 %; F 43 / M 28. Followers skew older than the reached audience.
+Unfollows went from ~25/day (to 10-22) to 160-280/day (since 10-24). Observations only, the window is dominated by R6.
+
+Read (2026-11-01, guesses to test):
+- The two reach hits are both an elder hurt by a family that chose its own convenience, ~2 min long, ~59 s average
+  watch, likes/1k above 100. Funny reels top out near 0.46M even with the best shares/1k (R3).
+- The "best" reels by completion and skip (R4 p2, R3, R5) are not the ones Instagram carried. Satisfying is not the
+  same as spreading.
+- Follow-ups serve fans and do not travel: R4 p2 674k (vs p1 5.2M); R7 died (normal post ~4k views in 2 h; trial
+  skip 45 %, 17 % completion; trial = non-followers only, small sample).
+- The AI angle has never shown in comments; R6 had no AI. R4 p1's Ask Maps beat cost nothing and the reel still hit.
+
 ## What we learned so far
 
 Each item: date written. When a later reading changes one, add the new date and what changed.
@@ -164,6 +195,22 @@ Each item: date written. When a later reading changes one, add the new date and 
 10. **[2026-10-05]** **The AI angle did not land.** Zero comments about Ask Maps. The story carried the reel; the AI
    fact was invisible in the comments.
 
+11. **[2026-11-01]** **Relatable emotion is the engine (Sourabh's read, agreed).** R6 went viral because most homes
+   are like that, and emotion is easy to trigger. Not relatable alone: "kuch bhi" and the kurta were relatable but funny
+   and stayed under 0.5M; the two hits add a hurt that costs someone (an elder waiting, a family that chose itself).
+12. **[2026-11-01]** **Account age did not gate reach.** 97 to 99 % of every reel's views are non-followers. R4 p1 hit
+   5.2M at ~309 followers; R7 died at ~45K. The content decides.
+13. **[2026-11-01]** **Baseline, not cap.** A normal good reel now = about 450K to 650K views (R3 459K, R5 449K, R4 p2
+   674K); for a 1-month-old account that is very good (Sourabh). The millions are rare hits on top. Do not chase them
+   reel by reel, but pick ideas that CAN go big (relatable emotional family stories).
+14. **[2026-11-01]** **Judge a reel by what we control:** skip under 25 % (hook), completion over 45 % (story), follows
+   per 1k reach over 2 (growth). Views are mostly Instagram's choice.
+15. **[2026-11-01]** **AI only when natural** (Sourabh): no forced AI beat; zero comments ever mentioned AI and R6 had
+   none. Open: the bio still says "Learn AI through stories".
+16. **[2026-11-01]** **Followers come when the creator's family is the hero.** Profile visits per 1k reach: R4 p1 ~42,
+   R5 ~49 (son "Sourabh" is the hero) vs R6 ~4.5 (Nani is the hero). Every reel had "follow karo", so the ask is
+   not the difference.
+
 ## To test in the next reels
 
 Added 2026-10-01.
@@ -191,6 +238,7 @@ Added 2026-10-01.
 | 2026-10-23 | Reel six "Agli Diwali" posted on Instagram ~4:35 PM IST, normal post (De1Ztc8NJf2, 2:02, cover B), 16 days before Diwali (Sourabh's call, a second Diwali reel planned); API upload failed on Meta's side (transcode), posted by Claude in Chrome on Sourabh's instruction |
 | 2026-10-30 | Reel seven "Nani ghost" (horror-comedy follow-up to reel six, 2:35) posted on Instagram ~4:25 PM IST, normal post (DfHabF9BgC8, cover X: night, light suspense, no horror), via desktop Chrome on Sourabh's instruction |
 | 2026-10-30 | Reel seven deleted by Sourabh ~6:30 PM IST after ~2 h: about 4,000 views, ~100 likes, 0 comments (lowest early numbers so far; insights lost with the delete). Same video, cover and caption re-posted as a TRIAL reel from the phone app that evening; read at 48 to 72 h |
+| 2026-11-01 | Reading 5 (all reels, API) and learnings 11 to 16 with Sourabh: relatable emotion, baseline 450-650K, judge by skip/completion/follows, AI only when natural |
 | 2026-10-31 | Trial DfHvknKOuh_ at 18 h (provisional, non-followers only): 1,631 views, 1,398 reach, skip 45.5 % (worst yet), avg watch 25.8 s = 17 % of 2:35 (leaves just after the ~21 s wordless dream hook, in S2), shares 6.4/1k, 0 comments. Final read due 2026-11-01/02 |
 
 ## 2026-10-02: reel four part 1, hook question (to read on 2026-10-04)

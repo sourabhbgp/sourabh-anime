@@ -1,0 +1,255 @@
+{
+ "version": "v3d",
+ "file": "hook-test/audio-v3/hook-audio-v3-final.wav",
+ "sr": 48000,
+ "dur": 20.1,
+ "frame0": "audio sample 0 = picture frame 0",
+ "beta_first_word": 0.5,
+ "camera": {
+  "sky_to_window": [
+   0.0,
+   1.5
+  ],
+  "glass": [
+   0.9,
+   1.5
+  ]
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "layer": "outside",
+   "what": "evening Bengaluru residential street (birds, light traffic)",
+   "file": "media/sfx/hook-v3/amb-street-base-long.wav"
+  },
+  {
+   "t": 0.0,
+   "layer": "outside",
+   "what": "far main road wash",
+   "file": "media/sfx/hook/amb-mainroad-far.wav"
+  },
+  {
+   "t": 0.0,
+   "layer": "outside",
+   "what": "house crows settling (one caw at 0.23 s, before his first word)",
+   "file": "media/sfx/hook/amb-crows.wav"
+  },
+  {
+   "t": 0.0,
+   "layer": "outside",
+   "what": "one far scooter passing (peak at 0.35 s, before his first word)",
+   "file": "media/sfx/hook/sp-scooter.wav"
+  },
+  {
+   "t": 0.5,
+   "layer": "voices",
+   "what": "BETA: Khana kyun nahi kha rahi ho aap? Dawai bhi khaani hai!",
+   "file": "media/voice/hook-v3/picks/beta-1-khana-B3.wav",
+   "emotion": "annoyed, fast, raised voice (careless, not a scold)",
+   "phrases": [
+    [
+     0.5,
+     1.7
+    ],
+    [
+     1.92,
+     2.88
+    ]
+   ],
+   "until": 2.88
+  },
+  {
+   "t": 0.9,
+   "layer": "voices",
+   "what": "Beta's line 1 opens from through-the-window to close as the camera passes the glass",
+   "until": 1.5
+  },
+  {
+   "t": 0.9,
+   "layer": "outside",
+   "what": "glass: outside lowpass 16000 Hz to 700 Hz and -12 dB (eased), no glass sound, no whoosh",
+   "until": 1.5
+  },
+  {
+   "t": 0.95,
+   "layer": "inside",
+   "what": "ceiling fan, air (tone bed)",
+   "file": "media/sfx/hook-v3/fan-air-long.wav"
+  },
+  {
+   "t": 1.2,
+   "layer": "inside",
+   "what": "fan rattle, barely there",
+   "file": "media/sfx/hook-v3/fan-tick-long.wav"
+  },
+  {
+   "t": 1.5,
+   "layer": "outside",
+   "what": "street continues only as the window wash (700 Hz, bedroom IR), A-33; crows, road, scooter gone by 2.2"
+  },
+  {
+   "t": 3.0,
+   "layer": "foley",
+   "what": "her weak push: steel plate scraped a few cm on the tray",
+   "file": "media/sfx/hook-v3/fx-plate-scrape.wav",
+   "sync": "start"
+  },
+  {
+   "t": 3.36,
+   "layer": "foley",
+   "what": "she pats the bed beside her",
+   "file": "media/sfx/hook-v3/fx-pat-1.wav",
+   "sync": "transient"
+  },
+  {
+   "t": 3.62,
+   "layer": "voices",
+   "what": "MUMMY: Be.. be.. bai.. bai..",
+   "file": "media/voice/hook-v3/picks/mummy-be-bai-N1d.wav",
+   "emotion": "broken, trying to call him and say 'baitho' (sit), not a moan",
+   "phrases": [
+    [
+     3.62,
+     3.75
+    ],
+    [
+     3.97,
+     4.29
+    ],
+    [
+     4.53,
+     4.98
+    ],
+    [
+     5.21,
+     5.57
+    ]
+   ],
+   "until": 5.57
+  },
+  {
+   "t": 5.0,
+   "layer": "foley",
+   "what": "a second weaker pat, between her two bai tries",
+   "file": "media/sfx/hook-v3/fx-pat-2.wav",
+   "sync": "transient"
+  },
+  {
+   "t": 5.88,
+   "layer": "voices",
+   "what": "BETA: Ab kya chahiye aapko? Kya be-be, kya bol rahi ho? Kuch samajh nahi aa raha!",
+   "file": "media/voice/hook-v3/picks/beta-2-ab-kya-B1.wav",
+   "emotion": "more annoyed, impatient, fast",
+   "phrases": [
+    [
+     5.88,
+     7.18
+    ],
+    [
+     7.4,
+     7.99
+    ],
+    [
+     8.17,
+     8.88
+    ],
+    [
+     9.09,
+     10.0
+    ]
+   ],
+   "until": 10.0
+  },
+  {
+   "t": 10.0,
+   "layer": "inside",
+   "what": "before the hit: fan and wash dip 5 dB, back by 10.60",
+   "until": 10.16
+  },
+  {
+   "t": 10.16,
+   "layer": "foley",
+   "what": "THE HIT: he bangs the steel plate down on the plastic tray",
+   "file": "media/sfx/hook-v3/fx-plate-clatter.wav",
+   "sync": "transient"
+  },
+  {
+   "t": 10.165,
+   "layer": "foley",
+   "what": "the plastic tray under the plate (body of the hit)",
+   "file": "media/sfx/hook-v3/fx-tray-thud.wav",
+   "sync": "transient"
+  },
+  {
+   "t": 10.89,
+   "layer": "voices",
+   "what": "BETA (into his earbud): Haan bhai, aa raha hoon! Yahan toh roz ka yahi hai.",
+   "file": "media/voice/hook-v3/picks/beta-3-haan-bhai-B3.wav",
+   "emotion": "quick venting to a friend, turned away from her",
+   "phrases": [
+    [
+     10.89,
+     12.11
+    ],
+    [
+     12.32,
+     13.56
+    ]
+   ],
+   "until": 13.56
+  },
+  {
+   "t": 13.76,
+   "layer": "foley",
+   "what": "he presses the call button into her good hand",
+   "file": "media/sfx/hook-v3/fx-button-palm.wav",
+   "sync": "transient"
+  },
+  {
+   "t": 13.95,
+   "layer": "voices",
+   "what": "BETA: Kuch chahiye toh ye button dabao. Nurse didi aa jayengi.",
+   "file": "media/voice/hook-v3/picks/beta-4-button-B2.wav",
+   "emotion": "dismissive, flat, fast, already leaving",
+   "phrases": [
+    [
+     13.95,
+     15.18
+    ],
+    [
+     15.41,
+     16.25
+    ]
+   ],
+   "until": 16.25
+  },
+  {
+   "t": 16.3,
+   "layer": "foley",
+   "what": "his exit: the door creaks open, no close",
+   "file": "media/sfx/hook-v3/fx-door-creak.wav",
+   "sync": "start"
+  },
+  {
+   "t": 16.7,
+   "layer": "foley",
+   "what": "alone, she pats the empty bed",
+   "file": "media/sfx/hook-v3/fx-pat-1.wav",
+   "sync": "transient"
+  },
+  {
+   "t": 17.12,
+   "layer": "foley",
+   "what": "a slower, softer pat",
+   "file": "media/sfx/hook-v3/fx-pat-3.wav",
+   "sync": "transient"
+  },
+  {
+   "t": 17.55,
+   "layer": "foley",
+   "what": "last pat, almost nothing; then room only",
+   "file": "media/sfx/hook-v3/fx-pat-2.wav",
+   "sync": "transient"
+  }
+ ]
+}

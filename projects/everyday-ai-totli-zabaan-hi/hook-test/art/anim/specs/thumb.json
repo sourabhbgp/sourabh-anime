@@ -1,0 +1,15 @@
+{"part":"thumb","cut":"S1-04","plate":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/anim/work/plateA.png","roi":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/anim/work/excl-thumb.png","mode":"skin","thr":30,
+"chart":"T0 6, T1 2, T2 3, T1 2, T0 3, T1 2, T2 3, T1 2, T0 2, A1 3, F1 2 = 30, then S1-04b-1 starts the pull",
+"drawings":[
+ {"id":"T0 S1-04","src":"key:/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-04.png","frames":6},
+ {"id":"T1","src":"cell:B/all","n":2,"outkey":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-04.png","frames":2},
+ {"id":"T2","src":"cell:B/all","n":3,"outkey":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-04.png","frames":3},
+ {"id":"T1","same_as":1,"frames":2},
+ {"id":"T0","same_as":0,"frames":3},
+ {"id":"T1","same_as":1,"frames":2},
+ {"id":"T2","same_as":2,"frames":3},
+ {"id":"T1","same_as":1,"frames":2},
+ {"id":"T0","same_as":0,"frames":2},
+ {"id":"A1 wrist dips","src":"cell:B/all","n":5,"outkey":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-04.png","frames":3,"ease":"anticipation"},
+ {"id":"F1 flick a third","src":"cell:B/all","n":6,"outkey":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-04b-1.png","frames":2,"ease":"overlap: her hand one step late"}],
+"notes":"Sheet B (chat https://chatgpt.com/c/6ae89532-a344-83ec-8f23-c613342779d5). Cell 7 (two thirds) kept as an alternate F2 in work/B; cells 1 and 8 are the keys (refit anchors)."}

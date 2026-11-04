@@ -1,0 +1,39 @@
+{
+ "part": "beta-exit",
+ "cut": "S1-07",
+ "fps": 30,
+ "plate": "../../final/S1-07.png",
+ "crop_916": [
+  80,
+  0,
+  944,
+  1536
+ ],
+ "static_layers": [],
+ "chart": "h1 2, h2 3, 07b to the end (on his last syllable; replaces the 3-4 frame dissolve review r2 asked for)",
+ "drawings": [
+  {
+   "file": "01.png",
+   "id": "h1 a third",
+   "frames": 2,
+   "ease": "",
+   "source": "cell:E/body#4"
+  },
+  {
+   "file": "02.png",
+   "id": "h2 two thirds",
+   "frames": 3,
+   "ease": "",
+   "source": "cell:E/body#6"
+  },
+  {
+   "file": "03.png",
+   "id": "S1-07b",
+   "frames": null,
+   "ease": "hold to the cut",
+   "source": "key:/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-07b.png"
+  }
+ ],
+ "total_frames": 5,
+ "notes": "Sheet E. Cell 5 (half way) and cell 8 (alternate) kept in work/E."
+}

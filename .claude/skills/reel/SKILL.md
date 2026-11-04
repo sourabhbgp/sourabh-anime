@@ -153,8 +153,8 @@ python3 scripts/eleven_dialogue.py projects/<reel>/script-hi.txt projects/<reel>
   the voice lines, the art list, the real run (`video/assets/data/run.json`), the sound names.
 - Agents are resumable with SendMessage: send review fixes to the same agent. Cross-scene seams
   (a stamp that carries over a cut) must be agreed between the two agents.
-- Every picture is synced to its line; the speaker is on screen when they speak; everything
-  moves; stickers in Latin Hinglish, Baloo 2 800, inside x 60 to 940.
+- Every picture is synced to its line; the speaker's face need not show (a back view, off screen, hands, or the
+  listener are all fine; Sourabh 2026-11-03); everything moves; stickers in Latin Hinglish, Baloo 2 800, inside x 60 to 940.
 - **No panel carries more than about 4 s of lines in a row.** The fridge opening sat on one
   Mummy panel for 13 of 14 s and the reviewer called it not postable; four new panels (tired,
   hands up, writing the note, Beta's shrug) fixed it. Plan panel variety in the storyboard.

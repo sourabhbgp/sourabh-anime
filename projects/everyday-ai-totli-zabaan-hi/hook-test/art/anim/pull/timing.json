@@ -1,0 +1,88 @@
+{
+ "part": "pull",
+ "cut": "S1-04b",
+ "fps": 30,
+ "plate": "../work/plateA.png",
+ "crop_916": [
+  80,
+  0,
+  944,
+  1536
+ ],
+ "static_layers": [],
+ "chart": "K1 2, g2 2, g3 2, K2 3, r1 2, r2 3, g5 2, g6 3, g7 3, K3 11 (pull 22 f on twos easing to threes, 11 f hold)",
+ "drawings": [
+  {
+   "file": "01.png",
+   "id": "K1 S1-04b-1",
+   "frames": 2,
+   "ease": "start of the pull",
+   "source": "key:/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-04b-1.png"
+  },
+  {
+   "file": "02.png",
+   "id": "g2",
+   "frames": 2,
+   "ease": "twos",
+   "source": "cell:C/her#1"
+  },
+  {
+   "file": "03.png",
+   "id": "g3",
+   "frames": 2,
+   "ease": "twos",
+   "source": "cell:C/her#2"
+  },
+  {
+   "file": "04.png",
+   "id": "K2 S1-04b-2",
+   "frames": 3,
+   "ease": "the moment, held longest",
+   "source": "key:/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-04b-2.png"
+  },
+  {
+   "file": "05.png",
+   "id": "r1",
+   "frames": 2,
+   "ease": "twos",
+   "source": "cell:C/her#3"
+  },
+  {
+   "file": "06.png",
+   "id": "r2",
+   "frames": 3,
+   "ease": "threes",
+   "source": "cell:C/her#4"
+  },
+  {
+   "file": "07.png",
+   "id": "g5",
+   "frames": 2,
+   "ease": "twos",
+   "source": "cell:C/her#5"
+  },
+  {
+   "file": "08.png",
+   "id": "g6",
+   "frames": 3,
+   "ease": "slow in",
+   "source": "cell:C/her#6"
+  },
+  {
+   "file": "09.png",
+   "id": "g7",
+   "frames": 3,
+   "ease": "slow in",
+   "source": "cell:C/her#7"
+  },
+  {
+   "file": "10.png",
+   "id": "K3 S1-04b-3",
+   "frames": 11,
+   "ease": "hold, no bounce",
+   "source": "key:/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-04b-3.png"
+  }
+ ],
+ "total_frames": 33,
+ "notes": "Sheet C (chat https://chatgpt.com/c/6ae88d59-3cb8-83ee-800a-a1ba320222cb). Cell 8 (= K3) unused. Camera push 1.00 to 1.04 runs on ones over plate + layer."
+}

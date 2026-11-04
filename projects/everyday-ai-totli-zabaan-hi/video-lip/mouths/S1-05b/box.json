@@ -1,0 +1,95 @@
+{
+ "panel": "S1-05b.png",
+ "box": [
+  168,
+  969,
+  384
+ ],
+ "mouth": [
+  192.0,
+  230.39999999999998
+ ],
+ "fits": [
+  {
+   "mouth": 0,
+   "scale": 1.0025,
+   "shift": [
+    0,
+    0
+   ],
+   "err": 5.99
+  },
+  {
+   "mouth": 1,
+   "scale": 1.0025,
+   "shift": [
+    0,
+    0
+   ],
+   "err": 5.64
+  },
+  {
+   "mouth": 2,
+   "scale": 1.0025,
+   "shift": [
+    0,
+    0
+   ],
+   "err": 5.56
+  },
+  {
+   "mouth": 3,
+   "scale": 1.0025,
+   "shift": [
+    0,
+    0
+   ],
+   "err": 5.63
+  }
+ ],
+ "names": [
+  "closed",
+  "slight",
+  "open",
+  "round",
+  "ee"
+ ],
+ "fits_extra": [
+  {
+   "mouth": 0,
+   "scale": 1.0,
+   "shift": [
+    0,
+    0
+   ],
+   "err": 0.11
+  },
+  {
+   "mouth": 1,
+   "scale": 1.0,
+   "shift": [
+    0,
+    0
+   ],
+   "err": 0.11
+  },
+  {
+   "mouth": 2,
+   "scale": 1.0,
+   "shift": [
+    0,
+    0
+   ],
+   "err": 0.11
+  },
+  {
+   "mouth": 3,
+   "scale": 1.0,
+   "shift": [
+    0,
+    0
+   ],
+   "err": 0.11
+  }
+ ]
+}

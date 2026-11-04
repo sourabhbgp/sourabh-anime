@@ -1,0 +1,39 @@
+{
+ "part": "catch-head",
+ "cut": "S1-03",
+ "fps": 30,
+ "plate": "../../final/S1-03a.png",
+ "crop_916": [
+  30,
+  0,
+  894,
+  1536
+ ],
+ "static_layers": [],
+ "chart": "plate head (S1-03a, smiling at the phone) for the first 15 f (K1 6 + c1 3 + c2 2 + c3 2 + c4 2), then c5 3, c6 3, K2 15",
+ "drawings": [
+  {
+   "file": "01.png",
+   "id": "c5 eyes glance down-back",
+   "frames": 3,
+   "ease": "",
+   "source": "cell:A/body#6"
+  },
+  {
+   "file": "02.png",
+   "id": "c6 head two thirds",
+   "frames": 3,
+   "ease": "",
+   "source": "cell:A/body#7"
+  },
+  {
+   "file": "03.png",
+   "id": "K2 S1-03 head",
+   "frames": 15,
+   "ease": "",
+   "source": "key:/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-03.png"
+  }
+ ],
+ "total_frames": 21,
+ "notes": "Head only from cells 6-7 (eyes lead, head follows). Cells 2-5 keep the plate head (the smile fades only through the hands beat; ChatGPT's redrawn head in those cells would boil). Backpack swing (plan c4/c5) dropped: ChatGPT's backpack drifts in every cell and would boil; body holds."
+}

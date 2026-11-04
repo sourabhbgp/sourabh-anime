@@ -1,0 +1,46 @@
+{
+ "part": "mummy-eyes",
+ "cut": "S1-08",
+ "fps": 30,
+ "plate": "../../final/S1-08a.png",
+ "crop_916": [
+  80,
+  0,
+  944,
+  1536
+ ],
+ "static_layers": [],
+ "chart": "08a 8, e1 3, e2 3, 08 16 (face layer; the finger layer mummy-fingers starts 4 f later)",
+ "drawings": [
+  {
+   "file": "01.png",
+   "id": "S1-08a face",
+   "frames": 8,
+   "ease": "",
+   "source": "key:/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-08a.png"
+  },
+  {
+   "file": "02.png",
+   "id": "e1",
+   "frames": 3,
+   "ease": "",
+   "source": "cell:F/face#2"
+  },
+  {
+   "file": "03.png",
+   "id": "e2",
+   "frames": 3,
+   "ease": "",
+   "source": "cell:F/face#3"
+  },
+  {
+   "file": "04.png",
+   "id": "S1-08 face",
+   "frames": 16,
+   "ease": "",
+   "source": "key:/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-08.png"
+  }
+ ],
+ "total_frames": 30,
+ "notes": "Sheet F (chat https://chatgpt.com/c/6ae894f1-8cb0-83ec-99b1-3b439291effc). Whole head box (the head dips a hair)."
+}

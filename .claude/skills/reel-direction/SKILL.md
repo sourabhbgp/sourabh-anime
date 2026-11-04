@@ -82,7 +82,7 @@ A hard cut to new faces reads as "another story started". PROVEN (Sourabh 2026-1
 - A cut to the room wide, people small, is the awkward silence. GUESS (Ux3mN3dTmQE 08:45)
 - **Feeling needs time:** a ring, a refusal and a reaction in 9 s left nothing to feel (reel six S1 rejected). Show the
   face of the one making the choice; hold it; let the ring last. The hook still lands in 3 s (ring, irritated face).
-- **No dissolve of one face over another:** pose swaps are hard cuts, a change of person a short dark dip, inserts hard cuts.
+- **Pose changes within a shot crossfade 8 to 12 frames under a continuing slow camera move** (Sourabh 2026-11-03: instant swaps "hurt the eyes"); every shot has a slow eased push or pull; a change of person a short dark dip; hard cuts only on strong beats.
 - **Diving through a screen into a scene:** the image and its screen overlay sit in ONE transform wrapper and scale
   together until the frame is all screen (a separately scaled overlay detaches); keyframes frame-exact; opacity steps at
   most 0.15 per frame. Give the builder this mechanism up front (it took three QA rounds).
@@ -103,6 +103,9 @@ Never "standing side by side", never "a table in front of them".
    comparison is meant.
 5. Every cut has a reason (a look, a turn, a punch); every move has a motive and eases out.
 6. The button has an angle not used before in the scene.
+7. **Continuity across every cut:** each frame is the next instant of the last (screen direction of movement, positions, clothes (sleeve length must fit the crop: a half-sleeve never shows in a forearm insert),
+   hands, props, light, physics). Movement keeps its screen direction through a cut, including a dive from outside
+   to inside. PROVEN (Sourabh 2026-11-02, reel eight S1-02 to S1-03: walking right outside, toward camera inside, read as backward)
 
 ## Changelog
 

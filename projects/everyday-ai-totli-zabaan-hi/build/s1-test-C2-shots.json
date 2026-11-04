@@ -1,0 +1,667 @@
+[
+ {
+  "name": "A",
+  "a": 0.0,
+  "a0": 0.0,
+  "b": 3.25,
+  "b1": 3.25,
+  "z0": 1.25,
+  "z1": 1.25,
+  "mend": null,
+  "join": "cut",
+  "look": [
+   0.5,
+   0.5
+  ],
+  "crop": 1.0,
+  "imgs": [
+   {
+    "file": "A-S1-03a.jpg",
+    "panel": "S1-03a",
+    "land": 0,
+    "xf": 0,
+    "mag": 1.29,
+    "mouths": null,
+    "id": "s1test-a-p0"
+   }
+  ],
+  "beat": "line 1 on him (standing, phone, earbud), the camera travels down-left to her in bed (both in frame at the end)",
+  "length": 3.25,
+  "rule": "Sourabh: start on the son speaking, then slowly turn to the mom; one eased travel, 1.25 (least zoom with room)",
+  "cam": {
+   "z": 1.25,
+   "look0": [
+    0.6,
+    0.4
+   ],
+   "look1": [
+    0.4,
+    0.55
+   ],
+   "xy0": [
+    -134.99999999999997,
+    239.99999999999994
+   ],
+   "xy1": [
+    134.99999999999997,
+    -120.00000000000011
+   ],
+   "t0": 0.45,
+   "t1": 2.75
+  }
+ },
+ {
+  "name": "B",
+  "a": 3.25,
+  "a0": 3.25,
+  "b": 6.7,
+  "b1": 6.7,
+  "z0": 1.0,
+  "z1": 1.0,
+  "mend": null,
+  "join": "cut",
+  "look": [
+   0.45,
+   0.55
+  ],
+  "crop": 1.06,
+  "imgs": [
+   {
+    "file": "B-S1-04a.jpg",
+    "panel": "S1-04a",
+    "land": 0,
+    "xf": 0,
+    "mag": 1.12,
+    "mouths": null,
+    "id": "s1test-b-p0"
+   },
+   {
+    "file": "B-S1-04b.jpg",
+    "panel": "S1-04b",
+    "land": 4.2,
+    "xf": 0.0,
+    "mag": 1.12,
+    "mouths": null,
+    "id": "s1test-b-p1"
+   },
+   {
+    "file": "B-S1-04c.jpg",
+    "panel": "S1-04c",
+    "land": 5.1,
+    "xf": 0.0,
+    "mag": 1.12,
+    "mouths": null,
+    "id": "s1test-b-p2"
+   }
+  ],
+  "beat": "the push: her hand on the plate rim (0.95 s), cut ON the scrape (4.20) to the moved plate (0.9 s), cut on the pat (5.10) to her hand on the bed, held under Be.. be..",
+  "length": 3.45,
+  "rule": "Sourabh: the push must read: 04a held, hard cut on the scrape to the moved plate, held, then the pat"
+ },
+ {
+  "name": "C",
+  "a": 6.7,
+  "a0": 6.7,
+  "b": 9.4,
+  "b1": 9.4,
+  "z0": 1.0,
+  "z1": 1.0,
+  "mend": null,
+  "join": "cut",
+  "look": [
+   0.5,
+   0.5
+  ],
+  "crop": 1.0,
+  "imgs": [
+   {
+    "file": "C-S1-05b.jpg",
+    "panel": "S1-05b",
+    "land": 0,
+    "xf": 0,
+    "mag": 1.29,
+    "mouths": [
+     [
+      "closed",
+      "slight",
+      "round",
+      "open",
+      "ee"
+     ],
+     5.52,
+     [
+      "closed",
+      "open",
+      "open",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "open",
+      "open",
+      "open",
+      "slight",
+      "slight",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "slight",
+      "slight",
+      "slight",
+      "slight",
+      "open",
+      "open",
+      "open",
+      "open",
+      "open",
+      "ee",
+      "ee",
+      "ee",
+      "ee",
+      "ee",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "closed",
+      "slight",
+      "slight",
+      "open",
+      "open",
+      "open",
+      "open",
+      "open",
+      "open",
+      "open",
+      "ee",
+      "ee",
+      "ee",
+      "ee",
+      "ee",
+      "closed",
+      "closed",
+      "closed",
+      "closed"
+     ]
+    ],
+    "id": "s1test-c-p0"
+   }
+  ],
+  "beat": "her try at drawn framing, cut on her first bai (6.73); lip flap; pat 2 at 7.60",
+  "length": 2.7,
+  "rule": ""
+ },
+ {
+  "name": "D",
+  "a": 9.4,
+  "a0": 9.4,
+  "b": 13.55,
+  "b1": 13.55,
+  "z0": 1.2,
+  "z1": 1.2,
+  "mend": null,
+  "join": "cut",
+  "look": [
+   0.5,
+   0.5
+  ],
+  "crop": 1.0,
+  "imgs": [
+   {
+    "file": "D-S1-06Rb.jpg",
+    "panel": "S1-06Rb",
+    "land": 0,
+    "xf": 0,
+    "mag": 1.3,
+    "mouths": null,
+    "id": "s1test-d-p0"
+   }
+  ],
+  "beat": "line 2 starts on him (his head, earbud and lit phone, over his shoulder), travels left to her face for the mimicry, holds her through Kuch samajh nahi aa raha",
+  "length": 4.15,
+  "rule": "same grammar; fallback over his shoulder (his face is not drawn in any plate with hers): needs a new drawing",
+  "cam": {
+   "z": 1.2,
+   "look0": [
+    0.6,
+    0.5
+   ],
+   "look1": [
+    0.4,
+    0.45
+   ],
+   "xy0": [
+    -107.99999999999997,
+    -0.0
+   ],
+   "xy1": [
+    107.99999999999997,
+    115.19999999999997
+   ],
+   "t0": 9.549999999999999,
+   "t1": 12.35
+  }
+ },
+ {
+  "name": "F",
+  "a": 13.55,
+  "a0": 13.55,
+  "b": 14.76,
+  "b1": 14.76,
+  "z0": 1.0,
+  "z1": 1.0,
+  "mend": null,
+  "join": "cut",
+  "look": [
+   0.45,
+   0.5
+  ],
+  "crop": 1.06,
+  "imgs": [
+   {
+    "file": "F-S1-07a.jpg",
+    "panel": "S1-07a",
+    "land": 0,
+    "xf": 0,
+    "mag": 1.12,
+    "mouths": null,
+    "id": "s1test-f-p0"
+   }
+  ],
+  "beat": "her reach (rustle 14.23), the knock (14.48)",
+  "length": 1.21,
+  "rule": ""
+ },
+ {
+  "name": "G",
+  "a": 14.76,
+  "a0": 14.76,
+  "b": 15.85,
+  "b1": 15.85,
+  "z0": 1.0,
+  "z1": 1.0,
+  "mend": null,
+  "join": "cut",
+  "look": [
+   0.5,
+   0.5
+  ],
+  "crop": 1.0,
+  "imgs": [
+   {
+    "file": "G-S1-07Fa.jpg",
+    "panel": "S1-07Fa",
+    "land": 0,
+    "xf": 0,
+    "mag": 1.19,
+    "mouths": null,
+    "id": "s1test-g-p0"
+   },
+   {
+    "file": "G-S1-07Fb.jpg",
+    "panel": "S1-07Fb",
+    "land": 15.1,
+    "xf": 0.0,
+    "mag": 1.19,
+    "mouths": null,
+    "id": "s1test-g-p1"
+   }
+  ],
+  "beat": "THE HIT (hard cut 14.76), the bounce cut at 15.10",
+  "length": 1.09,
+  "rule": ""
+ },
+ {
+  "name": "H",
+  "a": 15.85,
+  "a0": 15.85,
+  "b": 18.15,
+  "b1": 18.15,
+  "z0": 1.0,
+  "z1": 1.0,
+  "mend": null,
+  "join": "cut",
+  "look": [
+   0.5,
+   0.5
+  ],
+  "crop": 1.0,
+  "imgs": [
+   {
+    "file": "H-S1-08a.jpg",
+    "panel": "S1-08a",
+    "land": 0,
+    "xf": 0,
+    "mag": 1.3,
+    "mouths": null,
+    "id": "s1test-h-p0"
+   }
+  ],
+  "beat": "her shame at drawn framing, still: room only until his phone line",
+  "length": 2.3,
+  "rule": "her shame long and still at drawn framing"
+ },
+ {
+  "name": "I",
+  "a": 18.15,
+  "a0": 18.15,
+  "b": 20.5,
+  "b1": 20.5,
+  "z0": 1.2,
+  "z1": 1.2,
+  "mend": null,
+  "join": "cut",
+  "look": [
+   0.5,
+   0.5
+  ],
+  "crop": 1.0,
+  "imgs": [
+   {
+    "file": "I-S1-09M.jpg",
+    "panel": "S1-09M",
+    "land": 0,
+    "xf": 0,
+    "mag": 1.29,
+    "mouths": null,
+    "id": "s1test-i-p0"
+   }
+  ],
+  "beat": "line 3 on him (phone call, earbud, button held out), the camera travels down-left to her",
+  "length": 2.35,
+  "rule": "same grammar, the only post-hit two-person plate",
+  "cam": {
+   "z": 1.2,
+   "look0": [
+    0.6,
+    0.4
+   ],
+   "look1": [
+    0.4,
+    0.55
+   ],
+   "xy0": [
+    -107.99999999999997,
+    191.99999999999994
+   ],
+   "xy1": [
+    107.99999999999997,
+    -115.2000000000001
+   ],
+   "t0": 18.3,
+   "t1": 20.349999999999998
+  }
+ },
+ {
+  "name": "I2",
+  "a": 20.5,
+  "a0": 20.5,
+  "b": 21.7,
+  "b1": 21.7,
+  "z0": 1.0,
+  "z1": 1.0,
+  "mend": null,
+  "join": "cut",
+  "look": [
+   0.5,
+   0.5
+  ],
+  "crop": 1.0,
+  "imgs": [
+   {
+    "file": "I2-S1-08b.jpg",
+    "panel": "S1-08b",
+    "land": 0,
+    "xf": 0,
+    "mag": 1.3,
+    "mouths": null,
+    "id": "s1test-i2-p0"
+   }
+  ],
+  "beat": "cut to her on the same side on \"yahi hai\": her glance, 1 s of room after the line",
+  "length": 1.2,
+  "rule": "cut to her on the same side for the reaction (her face in 09M is too small to read)"
+ },
+ {
+  "name": "J",
+  "a": 21.7,
+  "a0": 21.7,
+  "b": 24.85,
+  "b1": 24.85,
+  "z0": 1.2,
+  "z1": 1.2,
+  "mend": null,
+  "join": "cut",
+  "look": [
+   0.5,
+   0.5
+  ],
+  "crop": 1.0,
+  "imgs": [
+   {
+    "file": "J-S1-10c.jpg",
+    "panel": "S1-10c",
+    "land": 0,
+    "xf": 0,
+    "mag": 1.19,
+    "mouths": null,
+    "id": "s1test-j-p0"
+   }
+  ],
+  "beat": "line 4 starts on his arm (top right), tilts down to her fingers round his finger, held through the line",
+  "length": 3.15,
+  "rule": "same grammar in hands (fallback: his face is not in the plate): needs a new drawing",
+  "cam": {
+   "z": 1.2,
+   "look0": [
+    0.6,
+    0.4
+   ],
+   "look1": [
+    0.4,
+    0.58
+   ],
+   "xy0": [
+    -107.99999999999997,
+    191.99999999999994
+   ],
+   "xy1": [
+    107.99999999999997,
+    -184.3199999999999
+   ],
+   "t0": 22.15,
+   "t1": 24.05
+  }
+ },
+ {
+  "name": "J2",
+  "a": 24.85,
+  "a0": 24.85,
+  "b": 26.05,
+  "b1": 26.05,
+  "z0": 1.0,
+  "z1": 1.0,
+  "mend": null,
+  "join": "cut",
+  "look": [
+   0.5,
+   0.5
+  ],
+  "crop": 1.0,
+  "imgs": [
+   {
+    "file": "J2-S1-10e.jpg",
+    "panel": "S1-10e",
+    "land": 0,
+    "xf": 0,
+    "mag": 1.19,
+    "mouths": null,
+    "id": "s1test-j2-p0"
+   }
+  ],
+  "beat": "released in the silence: her empty hand round the button",
+  "length": 1.2,
+  "rule": ""
+ },
+ {
+  "name": "K",
+  "a": 26.05,
+  "a0": 26.05,
+  "b": 28.25,
+  "b1": 28.25,
+  "z0": 1.04,
+  "z1": 1.0,
+  "mend": null,
+  "join": "cut",
+  "look": [
+   0.5,
+   0.5
+  ],
+  "crop": 1.0,
+  "imgs": [
+   {
+    "file": "K-S1-11c.jpg",
+    "panel": "S1-11c",
+    "land": 0,
+    "xf": 0,
+    "mag": 1.3,
+    "mouths": null,
+    "id": "s1test-k-p0"
+   }
+  ],
+  "beat": "he opens the door (creak 26.30) and goes; her back, the button in her hand; slow pull",
+  "length": 2.2,
+  "rule": "extra move 1 of 1: the slow pull as he leaves"
+ },
+ {
+  "name": "M",
+  "a": 28.25,
+  "a0": 28.25,
+  "b": 30.05,
+  "b1": 30.05,
+  "z0": 1.0,
+  "z1": 1.0,
+  "mend": null,
+  "join": "cut",
+  "look": [
+   0.5,
+   0.5
+  ],
+  "crop": 1.0,
+  "imgs": [
+   {
+    "file": "M-S1-13a.jpg",
+    "panel": "S1-13a",
+    "land": 0,
+    "xf": 0,
+    "mag": 2.61,
+    "mouths": null,
+    "id": "s1test-m-p0"
+   }
+  ],
+  "beat": "her look after him (room only), the top shot at drawn framing",
+  "length": 1.8,
+  "rule": ""
+ },
+ {
+  "name": "L",
+  "a": 30.05,
+  "a0": 30.05,
+  "b": 31.85,
+  "b1": 31.85,
+  "z0": 1.0,
+  "z1": 1.0,
+  "mend": null,
+  "join": "cut",
+  "look": [
+   0.45,
+   0.45
+  ],
+  "crop": 1.04,
+  "imgs": [
+   {
+    "file": "L-S1-12b.jpg",
+    "panel": "S1-12b",
+    "land": 0,
+    "xf": 0,
+    "mag": 1.14,
+    "mouths": null,
+    "id": "s1test-l-p0"
+   }
+  ],
+  "beat": "she pats the empty place (30.35, 30.77, 31.20)",
+  "length": 1.8,
+  "rule": ""
+ },
+ {
+  "name": "N",
+  "a": 31.85,
+  "a0": 31.85,
+  "b": 34.85,
+  "b1": 34.85,
+  "z0": 1.0,
+  "z1": 1.0,
+  "mend": null,
+  "join": "cut",
+  "look": [
+   0.5,
+   0.5
+  ],
+  "crop": 1.0,
+  "imgs": [
+   {
+    "file": "N-S1-13b.jpg",
+    "panel": "S1-13b",
+    "land": 0,
+    "xf": 0,
+    "mag": 2.61,
+    "mouths": null,
+    "id": "s1test-n-p0"
+   }
+  ],
+  "beat": "the half smile, 3 s, still, drawn framing; room runs on into Scene 2",
+  "length": 3.0,
+  "rule": "the half smile at drawn framing, still"
+ }
+]

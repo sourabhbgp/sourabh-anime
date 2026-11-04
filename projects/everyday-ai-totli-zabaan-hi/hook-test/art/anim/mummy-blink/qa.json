@@ -1,0 +1,20 @@
+[
+ {
+  "pair": "half->closed S1-09-blink",
+  "outline_mean_pct": 2.04,
+  "outline_p90_pct": 3.52,
+  "centroid_shift_pct": 0.48,
+  "area_change": 0.544,
+  "changed_pct_of_916": 0.74,
+  "max_change_outside_layers": 10.4
+ },
+ {
+  "pair": "closed S1-09-blink->half",
+  "outline_mean_pct": 2.04,
+  "outline_p90_pct": 3.52,
+  "centroid_shift_pct": 0.48,
+  "area_change": 1.191,
+  "changed_pct_of_916": 0.74,
+  "max_change_outside_layers": 10.4
+ }
+]

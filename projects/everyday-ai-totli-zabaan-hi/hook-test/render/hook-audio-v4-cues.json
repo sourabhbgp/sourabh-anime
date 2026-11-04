@@ -1,0 +1,333 @@
+{
+ "version": "v4",
+ "file": "hook-test/render/hook-audio-v4.wav",
+ "sr": 48000,
+ "dur": 13.2,
+ "frame0": "audio sample 0 = picture frame 0 (her voice starts the reel)",
+ "cuts": [
+  [
+   "S1-01",
+   0.0
+  ],
+  [
+   "S1-02",
+   1.5
+  ],
+  [
+   "S1-03",
+   2.8
+  ],
+  [
+   "S1-04",
+   4.0
+  ],
+  [
+   "S1-04b",
+   5.0
+  ],
+  [
+   "S1-05",
+   6.1
+  ],
+  [
+   "S1-06",
+   6.6
+  ],
+  [
+   "S1-07",
+   7.1
+  ],
+  [
+   "S1-08",
+   10.1
+  ],
+  [
+   "S1-09",
+   11.1
+  ]
+ ],
+ "tail": "mix fades 12.9 to 13.2 s; Scene 2 decides the real join",
+ "silent_beats": [
+  [
+   5.85,
+   6.1,
+   "her empty fingers held: nothing new"
+  ],
+  [
+   6.62,
+   6.87,
+   "near silence before the click (fan, tick, wash -4 dB from 6.62)"
+  ],
+  [
+   10.1,
+   11.1,
+   "S1-08 her fingers close on the button: silent, room only"
+  ],
+  [
+   11.1,
+   13.2,
+   "S1-09 half smile: fan only, rising to A-27 by 12.1"
+  ]
+ ],
+ "events": [
+  {
+   "t": 0.0,
+   "layer": "voices",
+   "what": "Mummy call 1 'Be... be?' (W61d, v7), far: inside the house heard from outside, a little more room than call 2",
+   "file": "media/voice/hook/variations-v7/02-W61d.wav",
+   "phrases": [
+    [
+     0.03,
+     0.27
+    ],
+    [
+     0.48,
+     0.91
+    ]
+   ]
+  },
+  {
+   "t": 0.0,
+   "layer": "outside",
+   "what": "street bed: Bengaluru residential evening, birds, light traffic; continues as the window wash",
+   "file": "media/sfx/hook/amb-street-base.wav"
+  },
+  {
+   "t": 0.0,
+   "layer": "outside",
+   "what": "far main road wash",
+   "file": "media/sfx/hook/amb-mainroad-far.wav"
+  },
+  {
+   "t": 0.0,
+   "layer": "outside",
+   "what": "house crows settling on roofs",
+   "file": "media/sfx/hook/amb-crows.wav"
+  },
+  {
+   "t": 0.0,
+   "layer": "outside",
+   "what": "one scooter passing",
+   "file": "media/sfx/hook/sp-scooter.wav"
+  },
+  {
+   "t": 0.85,
+   "layer": "outside",
+   "what": "crow caw (ridden -6 under her be?)"
+  },
+  {
+   "t": 0.97,
+   "layer": "outside",
+   "what": "scooter pass peak (gap after call 1)"
+  },
+  {
+   "t": 1.23,
+   "layer": "outside",
+   "what": "crow caw (gap, ridden -4 under the dog)"
+  },
+  {
+   "t": 1.3,
+   "layer": "outside",
+   "what": "one far dog bark",
+   "file": "media/sfx/hook/sp-dog.wav"
+  },
+  {
+   "t": 1.34,
+   "layer": "outside",
+   "what": "far dog bark (gap between the calls)"
+  },
+  {
+   "t": 1.8,
+   "layer": "voices",
+   "what": "Mummy call 2 'Be.. be.. eh?' (W62c, Sourabh's pick), closer; outside chain crossfades into across-the-room as the glass clears (f66 to 84); the soft first two 'be' lifted +10 dB so they are not lost under the street",
+   "file": "media/voice/hook/variations-v7/01-W62c.wav",
+   "phrases": [
+    [
+     1.83,
+     1.94
+    ],
+    [
+     2.16,
+     2.32
+    ],
+    [
+     2.5,
+     2.75
+    ],
+    [
+     2.97,
+     3.35
+    ]
+   ]
+  },
+  {
+   "t": 2.02,
+   "layer": "outside",
+   "what": "crow caw (gap between her soft be's)"
+  },
+  {
+   "t": 2.3,
+   "layer": "outside",
+   "what": "glass: outside lowpass 16000 Hz to 700 Hz and -12 dB (eased), no glass sound",
+   "until": 2.8
+  },
+  {
+   "t": 2.3,
+   "layer": "inside",
+   "what": "ceiling fan air (tone bed); -32 under his line, -27 from 11.1",
+   "file": "media/sfx/hook/fan-air.wav"
+  },
+  {
+   "t": 2.3,
+   "layer": "inside",
+   "what": "fan pre-laps under the glass move, full by 2.70"
+  },
+  {
+   "t": 2.4,
+   "layer": "voices",
+   "what": "her line 2 starts crossing from outside chain to across-the-room",
+   "until": 2.85
+  },
+  {
+   "t": 2.5,
+   "layer": "inside",
+   "what": "fan rattle/tick (interesting mono), barely there",
+   "file": "media/sfx/hook/fan-tick.wav"
+  },
+  {
+   "t": 2.55,
+   "layer": "voices",
+   "what": "Beta soft chuckle at his phone: first pulse over the tail of her 'be..' and her gap, second over the start of her 'eh?'",
+   "file": "media/voice/hook/03-beta-chuckle.wav",
+   "phrases": [
+    [
+     2.57,
+     3.09
+    ]
+   ]
+  },
+  {
+   "t": 2.8,
+   "layer": "outside",
+   "what": "street continues only as the window wash (700 Hz, bedroom IR); crows, road, scooter, dog gone by 3.3"
+  },
+  {
+   "t": 3.24,
+   "layer": "voices",
+   "what": "her call 2 breaks off as her fingers close on his (grip f97, 3.23; her mouth stays open, held)",
+   "until": 3.3
+  },
+  {
+   "t": 3.24,
+   "layer": "foley",
+   "what": "her fingers close on his (grip closes f96 to f97, 3.20 to 3.23); her call breaks off on it",
+   "file": "media/sfx/hook/fx-catch-cloth.wav",
+   "file_start": 3.2301,
+   "sync": "transient"
+  },
+  {
+   "t": 4.3,
+   "layer": "foley",
+   "what": "her thumb strokes his fingers (1)",
+   "file": "media/sfx/hook/fx-thumb-1.wav",
+   "file_start": 4.2581,
+   "sync": "transient"
+  },
+  {
+   "t": 4.68,
+   "layer": "foley",
+   "what": "her thumb strokes his fingers (2, softer)",
+   "file": "media/sfx/hook/fx-thumb-2.wav",
+   "file_start": 4.6483,
+   "sync": "transient"
+  },
+  {
+   "t": 5.05,
+   "layer": "foley",
+   "what": "skin slide: his fingers slide out of her curl (5.05 to 5.85)",
+   "file": "media/sfx/hook/fx-pull-slide.wav",
+   "file_start": 5.05,
+   "sync": "start"
+  },
+  {
+   "t": 5.2,
+   "layer": "foley",
+   "what": "coiled cord taps the rail (1)",
+   "file": "media/sfx/hook/fx-cord-tap-1.wav",
+   "file_start": 5.1943,
+   "sync": "transient"
+  },
+  {
+   "t": 5.52,
+   "layer": "foley",
+   "what": "coiled cord taps the rail (2, duller)",
+   "file": "media/sfx/hook/fx-cord-tap-2.wav",
+   "file_start": 5.492,
+   "sync": "transient"
+  },
+  {
+   "t": 6.43,
+   "layer": "foley",
+   "what": "call button lifted from its clip (f193, 6.43)",
+   "file": "media/sfx/hook/fx-clip-off.wav",
+   "file_start": 6.3856,
+   "sync": "transient"
+  },
+  {
+   "t": 6.45,
+   "layer": "foley",
+   "what": "cord rattles as the handset leaves the clip (6.45 to 6.60)",
+   "file": "media/sfx/hook/fx-cord-rattle.wav",
+   "file_start": 6.45,
+   "sync": "start"
+  },
+  {
+   "t": 6.62,
+   "layer": "inside",
+   "what": "pre-click dip: fan, tick and wash -4 dB, recover 6.87 to 7.27",
+   "until": 6.85
+  },
+  {
+   "t": 6.87,
+   "layer": "foley",
+   "what": "CLICK: button pressed into her palm (contact drawing f206, 6.87)",
+   "file": "media/sfx/hook/fx-click.wav",
+   "file_start": 6.8298,
+   "sync": "transient"
+  },
+  {
+   "t": 6.875,
+   "layer": "foley",
+   "what": "the button's knock on the metal rail, 5 ms after the click",
+   "file": "media/sfx/hook/fx-click-rail.wav",
+   "file_start": 6.8465,
+   "sync": "transient"
+  },
+  {
+   "t": 7.15,
+   "layer": "voices",
+   "what": "Beta: Haath kyun pakad rahi ho? Bell hai na, bell bajao! (close, dry, A)",
+   "file": "media/voice/hook/04-beta-haath.wav",
+   "phrases": [
+    [
+     7.34,
+     8.31
+    ],
+    [
+     8.58,
+     9.16
+    ],
+    [
+     9.41,
+     9.9
+    ]
+   ]
+  },
+  {
+   "t": 11.1,
+   "layer": "inside",
+   "what": "S1-09: fan rises to A-27 by 12.1; nothing else new",
+   "until": 12.1
+  }
+ ]
+}

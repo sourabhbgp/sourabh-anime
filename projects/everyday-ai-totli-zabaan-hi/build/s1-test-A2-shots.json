@@ -1,0 +1,543 @@
+[
+ {
+  "name": "A",
+  "a": 0.0,
+  "a0": 0.0,
+  "b": 2.6,
+  "b1": 2.6,
+  "z0": 1.0,
+  "z1": 1.04,
+  "mend": null,
+  "join": "cut",
+  "look": [
+   0.45,
+   0.52
+  ],
+  "crop": 1.45,
+  "imgs": [
+   {
+    "file": "A-S1-06Ra.jpg",
+    "panel": "S1-06Ra",
+    "land": 0,
+    "xf": 0,
+    "mag": 0.89,
+    "mouths": null,
+    "id": "s1test-a-p0"
+   }
+  ],
+  "beat": "frame 0: her searching eyes on him, his phone lit in the foreground; line 1 from 0.15",
+  "length": 2.6,
+  "rule": ""
+ },
+ {
+  "name": "B",
+  "a": 2.6,
+  "a0": 2.6,
+  "b": 5.15,
+  "b1": 5.15,
+  "z0": 1.0,
+  "z1": 1.03,
+  "mend": null,
+  "join": "cut",
+  "look": [
+   0.45,
+   0.55
+  ],
+  "crop": 1.06,
+  "imgs": [
+   {
+    "file": "B-S1-04b.jpg",
+    "panel": "S1-04b",
+    "land": 0,
+    "xf": 0,
+    "mag": 1.12,
+    "mouths": null,
+    "id": "s1test-b-p0"
+   },
+   {
+    "file": "B-S1-04c.jpg",
+    "panel": "S1-04c",
+    "land": 3.55,
+    "xf": 0.0,
+    "mag": 1.12,
+    "mouths": null,
+    "id": "s1test-b-p1"
+   }
+  ],
+  "beat": "sit with me: her push (3.10), then her hand pats the bed (3.55) and stays while she says Be.. be..",
+  "length": 2.55,
+  "rule": ""
+ },
+ {
+  "name": "C",
+  "a": 5.15,
+  "a0": 5.15,
+  "b": 7.75,
+  "b1": 7.75,
+  "z0": 1.0,
+  "z1": 1.03,
+  "mend": null,
+  "join": "cut",
+  "look": [
+   0.43,
+   0.5
+  ],
+  "crop": 1.35,
+  "imgs": [
+   {
+    "file": "C-S1-05b.jpg",
+    "panel": "S1-05b",
+    "land": 0,
+    "xf": 0,
+    "mag": 0.96,
+    "mouths": [
+     [
+      "closed",
+      "slight",
+      "round",
+      "open"
+     ],
+     3.97,
+     [
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    "id": "s1test-c-p0"
+   }
+  ],
+  "beat": "her try, closer (eyes, mouth, reaching arm), cut on the first bai (5.19); lip flap; pat 2 at 6.05",
+  "length": 2.6,
+  "rule": ""
+ },
+ {
+  "name": "D0",
+  "a": 7.75,
+  "a0": 7.75,
+  "b": 9.0,
+  "b1": 9.0,
+  "z0": 1.0,
+  "z1": 1.03,
+  "mend": null,
+  "join": "cut",
+  "look": [
+   0.55,
+   0.32
+  ],
+  "crop": 1.35,
+  "imgs": [
+   {
+    "file": "D0-S1-06a.jpg",
+    "panel": "S1-06a",
+    "land": 0,
+    "xf": 0,
+    "mag": 0.96,
+    "mouths": null,
+    "id": "s1test-d0-p0"
+   }
+  ],
+  "beat": "him, the first words only: Ab kya chahiye aapko?",
+  "length": 1.25,
+  "rule": ""
+ },
+ {
+  "name": "D",
+  "a": 9.0,
+  "a0": 9.0,
+  "b": 11.2,
+  "b1": 11.2,
+  "z0": 1.0,
+  "z1": 1.03,
+  "mend": null,
+  "join": "cut",
+  "look": [
+   0.31,
+   0.4
+  ],
+  "crop": 1.6,
+  "imgs": [
+   {
+    "file": "D-S1-05c.jpg",
+    "panel": "S1-05c",
+    "land": 0,
+    "xf": 0,
+    "mag": 0.81,
+    "mouths": null,
+    "id": "s1test-d-p0"
+   }
+  ],
+  "beat": "back to her before the mimicry: Kya be-be, kya bol rahi ho? Kuch samajh nahi aa raha!",
+  "length": 2.2,
+  "rule": ""
+ },
+ {
+  "name": "F",
+  "a": 11.2,
+  "a0": 11.2,
+  "b": 12.41,
+  "b1": 12.41,
+  "z0": 1.0,
+  "z1": 1.04,
+  "mend": null,
+  "join": "cut",
+  "look": [
+   0.45,
+   0.5
+  ],
+  "crop": 1.06,
+  "imgs": [
+   {
+    "file": "F-S1-07a.jpg",
+    "panel": "S1-07a",
+    "land": 0,
+    "xf": 0,
+    "mag": 1.12,
+    "mouths": null,
+    "id": "s1test-f-p0"
+   }
+  ],
+  "beat": "her reach, the knock (12.13)",
+  "length": 1.21,
+  "rule": ""
+ },
+ {
+  "name": "G",
+  "a": 12.41,
+  "a0": 12.41,
+  "b": 13.5,
+  "b1": 13.5,
+  "z0": 1.0,
+  "z1": 1.04,
+  "mend": null,
+  "join": "cut",
+  "look": [
+   0.5,
+   0.5
+  ],
+  "crop": 1.0,
+  "imgs": [
+   {
+    "file": "G-S1-07Fa.jpg",
+    "panel": "S1-07Fa",
+    "land": 0,
+    "xf": 0,
+    "mag": 1.19,
+    "mouths": null,
+    "id": "s1test-g-p0"
+   },
+   {
+    "file": "G-S1-07Fb.jpg",
+    "panel": "S1-07Fb",
+    "land": 12.75,
+    "xf": 0.0,
+    "mag": 1.19,
+    "mouths": null,
+    "id": "s1test-g-p1"
+   }
+  ],
+  "beat": "THE HIT (hard cut), the bounce cut at 12.75",
+  "length": 1.09,
+  "rule": ""
+ },
+ {
+  "name": "H",
+  "a": 13.5,
+  "a0": 13.5,
+  "b": 19.35,
+  "b1": 19.35,
+  "z0": 1.0,
+  "z1": 1.04,
+  "mend": null,
+  "join": "cut",
+  "look": [
+   0.3,
+   0.36
+  ],
+  "crop": 1.7,
+  "imgs": [
+   {
+    "file": "H-S1-08a.jpg",
+    "panel": "S1-08a",
+    "land": 0,
+    "xf": 0,
+    "mag": 0.76,
+    "mouths": null,
+    "id": "s1test-h-p0"
+   }
+  ],
+  "beat": "ONE HOLD: her shame, 1.95 s room, his whole phone call (15.80 to 18.32) on her bowed face, then 1 s room",
+  "length": 5.85,
+  "rule": ""
+ },
+ {
+  "name": "J",
+  "a": 19.35,
+  "a0": 19.35,
+  "b": 22.5,
+  "b1": 22.5,
+  "z0": 1.0,
+  "z1": 1.04,
+  "mend": null,
+  "join": "cut",
+  "look": [
+   0.5,
+   0.5
+  ],
+  "crop": 1.04,
+  "imgs": [
+   {
+    "file": "J-S1-10c.jpg",
+    "panel": "S1-10c",
+    "land": 0,
+    "xf": 0,
+    "mag": 1.14,
+    "mouths": null,
+    "id": "s1test-j-p0"
+   }
+  ],
+  "beat": "her fingers stay round his finger through his whole line (button 19.67, line 19.86 to 22.36)",
+  "length": 3.15,
+  "rule": ""
+ },
+ {
+  "name": "J2",
+  "a": 22.5,
+  "a0": 22.5,
+  "b": 23.7,
+  "b1": 23.7,
+  "z0": 1.0,
+  "z1": 1.02,
+  "mend": null,
+  "join": "cut",
+  "look": [
+   0.48,
+   0.62
+  ],
+  "crop": 1.3,
+  "imgs": [
+   {
+    "file": "J2-S1-10e.jpg",
+    "panel": "S1-10e",
+    "land": 0,
+    "xf": 0,
+    "mag": 0.91,
+    "mouths": null,
+    "id": "s1test-j2-p0"
+   }
+  ],
+  "beat": "released in the silence: her empty hand round the button",
+  "length": 1.2,
+  "rule": ""
+ },
+ {
+  "name": "K",
+  "a": 23.7,
+  "a0": 23.7,
+  "b": 25.9,
+  "b1": 25.9,
+  "z0": 1.04,
+  "z1": 1.0,
+  "mend": null,
+  "join": "cut",
+  "look": [
+   0.5,
+   0.5
+  ],
+  "crop": 1.0,
+  "imgs": [
+   {
+    "file": "K-S1-11c.jpg",
+    "panel": "S1-11c",
+    "land": 0,
+    "xf": 0,
+    "mag": 1.3,
+    "mouths": null,
+    "id": "s1test-k-p0"
+   }
+  ],
+  "beat": "let him leave: he opens the door (creak 23.95) and goes; her back, the button in her hand",
+  "length": 2.2,
+  "rule": ""
+ },
+ {
+  "name": "M",
+  "a": 25.9,
+  "a0": 25.9,
+  "b": 27.7,
+  "b1": 27.7,
+  "z0": 1.0,
+  "z1": 1.03,
+  "mend": null,
+  "join": "cut",
+  "look": [
+   0.3,
+   0.15
+  ],
+  "crop": 2.2,
+  "imgs": [
+   {
+    "file": "M-S1-13a.jpg",
+    "panel": "S1-13a",
+    "land": 0,
+    "xf": 0,
+    "mag": 1.19,
+    "mouths": null,
+    "id": "s1test-m-p0"
+   }
+  ],
+  "beat": "her look after him (room only)",
+  "length": 1.8,
+  "rule": ""
+ },
+ {
+  "name": "L",
+  "a": 27.7,
+  "a0": 27.7,
+  "b": 29.5,
+  "b1": 29.5,
+  "z0": 1.0,
+  "z1": 1.03,
+  "mend": null,
+  "join": "cut",
+  "look": [
+   0.45,
+   0.45
+  ],
+  "crop": 1.04,
+  "imgs": [
+   {
+    "file": "L-S1-12b.jpg",
+    "panel": "S1-12b",
+    "land": 0,
+    "xf": 0,
+    "mag": 1.14,
+    "mouths": null,
+    "id": "s1test-l-p0"
+   }
+  ],
+  "beat": "she pats the empty place (28.00, 28.42, 28.85)",
+  "length": 1.8,
+  "rule": ""
+ },
+ {
+  "name": "N",
+  "a": 29.5,
+  "a0": 29.5,
+  "b": 32.5,
+  "b1": 32.5,
+  "z0": 1.0,
+  "z1": 1.02,
+  "mend": null,
+  "join": "cut",
+  "look": [
+   0.45,
+   0.28
+  ],
+  "crop": 1.55,
+  "imgs": [
+   {
+    "file": "N-S1-13b.jpg",
+    "panel": "S1-13b",
+    "land": 0,
+    "xf": 0,
+    "mag": 1.68,
+    "mouths": null,
+    "id": "s1test-n-p0"
+   }
+  ],
+  "beat": "the half smile, 3 s, still: her face, her hand with the button and the patted place; room runs on",
+  "length": 3.0,
+  "rule": ""
+ }
+]

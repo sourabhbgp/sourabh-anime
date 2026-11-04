@@ -1,0 +1,256 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hook v3 audio</title><style>
+:root{--bg:#fbfaf7;--fg:#1d1d1b;--mut:#6b6a66;--line:#e3e0d8;--acc:#b5532a;--pk:#fbe9df}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a1918;--fg:#ecebe7;--mut:#a3a19b;--line:#34322f;--acc:#e98a5c;--pk:#3a2a22}}
+body{background:var(--bg);color:var(--fg);font:16px/1.5 -apple-system,system-ui,Segoe UI,Roboto,sans-serif;margin:0;padding:16px;max-width:860px;margin:auto}
+h1{font-size:24px;margin:8px 0}h2{font-size:19px;margin:32px 0 8px;border-bottom:1px solid var(--line);padding-bottom:4px}h3{font-size:16px;margin:20px 0 6px}
+.status{background:var(--pk);padding:8px 12px;border-radius:6px;font-weight:600}
+.hero audio{width:100%;margin:8px 0}.row{padding:8px 0;border-bottom:1px solid var(--line)}.row audio{width:100%;max-width:520px;height:36px;margin-top:4px}
+.lab{font-weight:600}.note,.mut{color:var(--mut);font-size:14px}.pick{background:var(--acc);color:#fff;border-radius:4px;padding:1px 6px;font-size:12px}
+.picked{background:var(--pk);padding-left:8px;border-radius:6px}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{color:var(--mut);font-weight:600}.scr p{margin:6px 0}.t{font-variant-numeric:tabular-nums;color:var(--acc);font-weight:600;margin-right:8px}
+.tw{overflow-x:auto}.review{border:2px solid var(--acc);border-radius:8px;padding:4px 14px 10px;margin:20px 0}.review h3{margin-top:12px}.review li{margin:4px 0}</style></head><body>
+<h1>Reel 8 hook, Scene 1 v3: the audio</h1>
+<p class="status">STATUS: ready to listen. Top: v3f, your v3e with the pill box knocked to the floor (final candidate), 23.8 s. Below: v3e, v3d, v3c, v3b, then the builder's first mix. Phone speaker first, then headphones.</p>
+<div class="hero"><div class="lab"><span class="pick">NEW</span> v3f: v3e + pill box knocked to the floor (FINAL candidate)</div><audio controls preload="auto" src="hook-audio-v3f.wav"></audio>
+<div class="note">Times: Beta 0.50 | scrape 3.10, pat 3.55 | Mummy 4.00 (bai 5.18 and 6.44) | Beta 7.85 | her reach 11.88 | hand knocks the pill box 12.13 | box hits the floor 12.41, lids snap, tablets skitter to about 13.85 | friend line 14.40 | button 17.27 | Beta 17.46 | door 20.05 | pats 20.45 to 21.30 | fade 23.49.</div></div>
+<div class="row"><div class="lab">v3e: between c and d (your pick for Beta; still has the plate)</div><audio controls preload="none" src="hook-audio-v3e.wav"></audio></div>
+<div class="row"><div class="lab">v3d: Beta less frustrated</div><audio controls preload="none" src="hook-audio-v3d.wav"></audio></div>
+<div class="row"><div class="lab">v3c: her approved "Be.. be..", slower beats, the plate rings out (Beta as in v3b)</div><audio controls preload="none" src="hook-audio-v3c.wav"></audio></div>
+<div class="row"><div class="lab">v3b (the one you heard)</div><audio controls preload="none" src="hook-audio-v3b.wav"></audio></div>
+<div class="row"><div class="lab">v3, the builder's first mix (its notes call it v3d; not the new v3d above)</div><audio controls preload="none" src="hook-audio-v3-final.wav"></audio>
+<div class="note">The script-with-times and breakdown further down describe v3 timing.</div></div>
+<div class="review"><h3>Review, v3f (2026-11-03)</h3>
+<p><b>Not heard by anyone but you.</b> Calls come from measurements, Whisper and the sound classifier.</p>
+<p><b>The change:</b> no plate. Her trembling hand knocks her weekly pill box off the tray; it falls to the tiled floor, the lids snap open and the tablets scatter. Everything else is v3e: the voices, every onset, Mummy, the hand beat, the door and pats.</p>
+<ol><li><b>11.88</b> her trembling reach: a soft sheet and sleeve rustle, very quiet (it starts just after his line ends).</li>
+<li><b>12.13</b> a small knock of her hand on the plastic.</li>
+<li><b>12.41</b> the box hits the tile: a hollow plastic clack with two small bounces, the lids snapping open with it (the snaps are from a real 7-day pill organizer recording). The one hard sound. No metal, glass or water.</li>
+<li><b>12.44 to 13.85</b> the tablets skitter across the tiles and die away, running a little into the silence.</li>
+<li><b>13.85 to 14.4</b> the same near-silence as v3e, then his friend line.</li></ol>
+<p><b>Checks:</b> -14.7 LUFS (-14.7 after AAC), true peak -2.4 dBTP (-2.2 after AAC), mono -0.03 dB, on the phone every voice 27 to 35 dB over the rest. The hit is as loud as the v3e plate in the mix, but 3 dB softer on a phone speaker (plastic carries less than steel). Whisper hears every Beta word ("raha" at the end of line 2 only blurs in one test window that also holds her rustle). The classifier reads the hit as Crack and Crunch: no clang, glass or water.</p>
+<table><tr><th>Line or event</th><th>Grade (measures)</th><th>Note</th></tr>
+<tr><td>Beta 1 to 4</td><td>Pass</td><td>Unchanged from v3e (take D1).</td></tr>
+<tr><td>Mummy</td><td>Pass, with a risk</td><td>Unchanged.</td></tr>
+<tr><td>Pill box to the floor</td><td>Pass, check by ear</td><td>Plastic clack, lid snaps, tablet skitter. Risk: on a phone it is 3 dB under the plate; tell me if it needs to land harder.</td></tr>
+<tr><td>Her reach</td><td>Pass</td><td>Quiet, no whoosh.</td></tr></table>
+<p><b>Left for your ear:</b> does it sound like a plastic pill box and tablets (not a toy or beads)? Is it loud enough to be the one hard sound? Do the tablets die away right into the silence?</p>
+<p><b>Beta's exhale: skipped</b>, so the stunned silence stays whole (row below; one cue line to add).</p>
+<div class="row"><div class="lab">The new layers alone (foley bus)</div><audio controls preload="none" src="stems-v3f/foley.wav"></audio></div>
+<div class="row"><div class="lab">Beta's exhale (not in v3f)</div><audio controls preload="none" src="../../media/sfx/hook-v3/vx-beta-exhale.wav"></audio></div></div>
+<details><summary>v3e review (kept)</summary>
+<div class="review"><h3>Review, v3e (2026-11-03)</h3>
+<p><b>Not heard by anyone but you.</b> Calls come from measurements and Whisper. Emotion is your gate.</p>
+<p><b>Your ask:</b> Beta between v3c and v3d. All four lines are new, from one request (take D1), so his voice matches across lines. Tags: annoyed and distracted, impatient and a bit fed up (line 2), venting to a friend, flat and offhand. Nothing slowed down; long inner pauses cut to 0.22 s.</p>
+<p><b>Where he sits</b> (pitch, then how raised the voice is, vs v3c): line 1 268 to 229 Hz (2.7 semitones under), 1.6 dB less raised; line 2 288 to 237 Hz (3.4 st), 2.4 dB less raised; line 3 the same pitch as v3c, 1.2 dB less raised; line 4 187 to 170 Hz (1.6 st). v3d was 3.4 to 5.7 st under and about 3 dB less raised. Line 2 is the highest of his four lines and is mixed 0.5 dB over line 1 (v3c 1.0, v3d 0).</p>
+<p><b>The plate:</b> halfway between v3c and v3d (1.75 dB under v3c, 1.75 dB over v3d), same strike and ring.</p>
+<p><b>Times:</b> every line starts where it did in v3c and v3d; line 3 ends 16.92 (before the button at 17.27); the door, pats and fade sit as in v3d.</p>
+<p><b>Checks:</b> -14.8 LUFS (-14.8 after AAC), true peak -2.4 dBTP (-2.2 after AAC), mono -0.03 dB, on the phone every voice 27 to 35 dB over the rest. Whisper hears every Beta word, now including "bebe"; "roz ka" reads "rosakA" in the mix and mono (the z, as in v3b). Mummy unchanged: "bAi, bAi?".</p>
+<table><tr><th>Line</th><th>Emotion (measures)</th><th>Note</th></tr>
+<tr><td>Beta 1 "Khana kyun..."</td><td>Pass</td><td>Annoyed but distracted, quick; halfway on both pitch and push.</td></tr>
+<tr><td>Beta 2 "Ab kya chahiye..."</td><td>Pass, check by ear</td><td>The most edge of his four lines, but only a little over line 1 within this take; pitch sits nearer v3d than v3c.</td></tr>
+<tr><td>Beta 3 "Haan bhai..."</td><td>Pass</td><td>Quick, careless venting; pitch like v3c, a little softer.</td></tr>
+<tr><td>Beta 4 "Kuch chahiye toh..."</td><td>Pass</td><td>Flat and offhand, halfway in pitch.</td></tr>
+<tr><td>Mummy</td><td>Pass, with a risk</td><td>Unchanged (W62c "Be.. be.." plus P2d "bai").</td></tr></table></div>
+</details>
+<details><summary>v3d review (kept)</summary>
+<div class="review"><h3>Review, v3d (2026-11-03)</h3>
+<p><b>Not heard by anyone but you.</b> Every call here comes from measurements and Whisper. Emotion is your gate.</p>
+<p><b>Your note:</b> make the son a little less frustrated. All four Beta lines are new, from one request (take C3), so his voice is the same across lines. Softer tags: mildly irritated and distracted, impatient (line 2 only), casually venting to a friend, flat and offhand. No annoyed, angry or loud tags. Nothing is slowed down; long inner pauses cut to 0.22 s, as before.</p>
+<p><b>Less raised, by the numbers</b> (each line vs v3c): pitch lower by 2.7 to 5.7 semitones (line 1 268 to 220 Hz, line 2 288 to 207, line 3 212 to 181, line 4 187 to 151); the voice is darker (the push you hear as shouting) by 2.9 dB on line 1 and 3.3 dB on line 2, about the same on lines 3 and 4; the raw take is 0.5 to 1.9 dB quieter. In the mix line 2 is no longer lifted 1 dB over the others.</p>
+<p><b>The plate</b> is put down carelessly, not slammed: 3.5 dB lower (its tray thud too), same strike and ring. Still the one hard sound.</p>
+<p><b>Times:</b> every line starts where it did in v3c. Line 4 runs 0.24 s longer, so the door, the three pats and the fade moved 0.24 s later (the hook is now 23.8 s). Line 3 ends at 17.12 (v3c 17.08), before the button at 17.27.</p>
+<p><b>Checks:</b> -14.8 LUFS (-14.8 after AAC), true peak -2.4 dBTP (-2.3 after AAC); mono changes the mix by -0.05 dB; on the phone every voice is 27 to 34 dB over the rest; Whisper hears every Beta word in the mix, mono and phone versions ("be-be" is never transcribed, as before). Mummy unchanged: "bAi, bAi?" in the mix and on the phone.</p>
+<table><tr><th>Line</th><th>Emotion (measures)</th><th>Note</th></tr>
+<tr><td>Beta 1 "Khana kyun..."</td><td>Pass</td><td>Normal level, distracted: lowest push of all his line 1 takes, a little quick (2.4 s).</td></tr>
+<tr><td>Beta 2 "Ab kya chahiye..."</td><td>Pass, check by ear</td><td>The one line with an edge: wider pitch and brighter than line 1, but far below v3c. Risk: it may now sound too mild.</td></tr>
+<tr><td>Beta 3 "Haan bhai..."</td><td>Pass</td><td>Low, casual, careless to the friend.</td></tr>
+<tr><td>Beta 4 "Kuch chahiye toh..."</td><td>Pass</td><td>Flat and low, offhand.</td></tr>
+<tr><td>Mummy</td><td>Pass, with a risk</td><td>Unchanged from v3c (your W62c "Be.. be.." plus P2d "bai").</td></tr></table>
+<p><b>Left for your ear:</b></p><ol>
+<li>Is he now careless rather than angry, without going flat or bored?</li>
+<li>7.9 to 12.0 s: does line 2 still have a little edge?</li>
+<li>12.13 s: does the plate still land as the one hard sound at its lower level?</li></ol></div>
+</details>
+<details><summary>v3c review (kept)</summary>
+<div class="review"><h3>Review, v3c (2026-11-03)</h3>
+<p><b>Still not heard by anyone but you.</b> Every call here comes from measurements, Whisper and the sound classifier. Emotion is your gate.</p>
+<p><b>Your three notes, what changed:</b></p><ol>
+<li><b>Her voice:</b> the start is now your approved W62c "Be.. be.." (the clip itself, untouched). The "bai.. bai.." is a new take made with the same v7 recipe and the "ba-i" spelling (3 requests, 214 credits). I picked try P2d: two clean "bai"s, no squeak at the top (they peak at about 290 and 360 Hz, like W62c's own "eh?" at 367), and its "b" is close to W62c's "be". N1d is gone. All joins fall in silence, so there are no cuts inside a sound. Whisper hears "bAi, bAi?" in the mix, mono and phone versions, and "Bye. Bye." in English. The "Be.. be.." is as soft as in your clip (Whisper barely hears it).</li>
+<li><b>Slower:</b> 1.1 s after his first line, with her push and pat inside it. Her line now takes 3.0 s, not 2.0: be, 0.34 s, be, 0.6 s, bai, 0.6 s, bai, with a weak pat between the two bai. Then 0.85 s before his reply. None of Beta's lines is sped up or cut.</li>
+<li><b>The plate:</b> one strike from the same steel recording, with its own ring and wobble and a small settle (about 1 s), not the bouncing lid. Then 1.1 to 1.3 s of near-silence (the room at about 30 dB under his voice; the fan stays down) before the friend line. The room comes back only under his voice, so nothing swells before he speaks.</li></ol>
+<p><b>Checks:</b> -14.7 LUFS, true peak -2.4 dBTP (-2.3 after AAC); mono changes the mix by only -0.05 dB; on the phone every voice is 27 to 36 dB over the rest; Whisper hears every Beta word in the mix, mono and phone versions, "kuch" included. The hook is now 23.6 s.</p>
+<table><tr><th>Line</th><th>Emotion (measures)</th><th>Note</th></tr>
+<tr><td>Beta 1</td><td>Pass</td><td>Same take as v3b.</td></tr>
+<tr><td>Beta 2</td><td>Pass</td><td>Same as v3b: brighter, higher and faster than line 1 from "Kya be-be" on.</td></tr>
+<tr><td>Beta 3</td><td>Pass</td><td>Now after a real silence, so the switch to his friend reads as cold.</td></tr>
+<tr><td>Beta 4</td><td>Pass</td><td>Flat, dismissive.</td></tr>
+<tr><td>Mummy</td><td>Pass, with a risk</td><td>Your approved start. The bai rise a little at the end (no squeak); it may still sound like "bye?".</td></tr></table>
+<p><b>Left for your ear:</b></p><ol>
+<li>4.0 to 7.0 s: does the new "bai" sound like the same woman as your W62c "Be.. be.."? (The bai are louder than the soft be, as her "eh?" was in W62c.)</li>
+<li>12.13 to 14.4 s: does the plate ring out right, and is the silence long enough for her stunned face?</li>
+<li>Is the new pace right, or too slow anywhere?</li></ol></div>
+</details>
+<details><summary>v3b review (kept)</summary>
+<div class="review"><h3>Review (independent sound reviewer, 2026-11-03)</h3>
+<p><b>Nobody has listened yet, me included.</b> Every call below comes from measures (level, pitch, brightness, speech rate, band levels), Whisper and the AudioSet classifier. Numbers cannot hear contempt or warmth: the emotion grades are what the numbers support, and your ear decides.</p>
+<p><b>Checked:</b> every line's emotion (pitch, level, brightness, rate, phrase by phrase); line 1 against line 2; voice jumps between takes; the plate hit; background levels and ducking; the street-to-room muffle (0 to 1.5 s); gaps and pacing; loudness and true peak, also after AAC; phone simulation, mono fold, Whisper on the mix, mono and phone.</p>
+<p><b>Fixed in v3b:</b></p><ul>
+<li><b>The plate hit:</b> the old file had a second hit as loud as the first, 0.28 s later: a lid dropped and bouncing (the classifier hears "Breaking" 0.34 in the mix). v3b uses only the first strike and a short ring, over the same tray thud: one bang (the classifier no longer names it Breaking; it is short, so judge whether it lands as a bang).</li>
+<li><b>Mummy:</b> the beds were not covering her (24 to 30 dB under her in every band). The real loss was the phone: her voice is very dark, so a phone speaker cut her about 4 dB more than Beta. v3b gives her a presence lift above 1.2 kHz and 1 dB more. On the phone she went from 6.4 to 5.1 dB under line 2, and Whisper now hears "ba ba ba ba bAI bAI?" in the mix (v3 gave only "ba ba ba").</li>
+<li><b>"Kuch" in line 2:</b> its k was 40 dB under the vowel, below the room sound, so Whisper heard "ucha". v3b borrows the k burst (17 ms) from line 4's own "kuch". Whisper now hears "kuch" in the mix, mono and phone.</li>
+<li><b>Line 2:</b> 0.5 dB louder (now 1.4 dB over line 1).</li></ul>
+<p><b>Not changed, on purpose:</b> no pause was touched (none is dead air or a rushed overlap; 20.1 s stays). No regeneration: on the numbers each pick already carries its line better than the other takes (0 credits used). No voice jump: the joins between takes measure inside what one take does on its own.</p>
+<table><tr><th>Line</th><th>Emotion</th><th>Why</th></tr>
+<tr><td>Beta 1 "Khana kyun..."</td><td>Pass</td><td>Raised and fast, but the least shouty of the three takes: careless, not a scold.</td></tr>
+<tr><td>Beta 2 "Ab kya chahiye..."</td><td>Pass</td><td>Worse than line 1: "Kya be-be" and "Kuch samajh" sit 30 to 50 Hz higher, brighter and 20% faster. It opens lower and flat ("Ab kya"), which is why the builder's whole-line pitch showed no rise.</td></tr>
+<tr><td>Beta 3 "Haan bhai..."</td><td>Pass</td><td>Drops to a lower, quick register to the friend: venting, turned away.</td></tr>
+<tr><td>Beta 4 "Kuch chahiye toh..."</td><td>Pass</td><td>Flat, low and fast: dismissive, already leaving.</td></tr>
+<tr><td>Mummy "Be.. be.. bai.. bai.."</td><td>Pass, with a risk</td><td>Voiced, no croak or creak (not a moan); four broken tries with gaps, which reads as a struggle. Risk: the last "bai" rises and may sound like an English "bye?".</td></tr></table>
+<p><b>Left for your ear:</b></p><ol>
+<li>Mummy at 5.21 s: "bai" (trying to say baitho) or "bye?"? This comes from her performance, so the mix cannot fix it. If it reads "bye", the next step is a new take, not EQ.</li>
+<li>Line 1 into line 2 (2.9 to 6.2 s): line 2 is brighter (a different take). Is that heard as getting angrier, or as a different voice?</li>
+<li>The plate at 10.16 s: a hard bang, or too short or light? The v3 clatter is still there below if you prefer it.</li>
+<li>"Kuch" at 9.1 s: does it sound natural (no click)?</li>
+<li>Each Beta line: careless enough without being a scold?</li></ol></div>
+</details>
+<h2>The script, with times</h2><div class="scr"><p><span class="t">0.00</span>Street from above: evening traffic, a crow, a scooter passing far away.</p><p><span class="t">0.50</span>BETA (annoyed, fast): Khana kyun nahi kha rahi ho aap? Dawai bhi khaani hai!  (heard through the window at first, close by 1.5 s)</p><p><span class="t">3.00</span>She pushes the plate away weakly (soft steel scrape), pats the bed beside her.</p><p><span class="t">3.62</span>MUMMY (broken): Be.. be.. bai.. bai..  (a weak pat between the two bai)</p><p><span class="t">5.88</span>BETA (more annoyed): Ab kya chahiye aapko? Kya be-be, kya bol rahi ho? Kuch samajh nahi aa raha!</p><p><span class="t">10.16</span>CLATTER: he bangs the steel plate down on the tray. The one hard sound. (v3b: one strike and a short ring; v3: strike plus two bounces)</p><p><span class="t">10.89</span>BETA (into his earbud, venting): Haan bhai, aa raha hoon! Yahan toh roz ka yahi hai.</p><p><span class="t">13.76</span>He presses the call button into her hand (soft plastic).</p><p><span class="t">13.95</span>BETA (dismissive, flat, leaving): Kuch chahiye toh ye button dabao. Nurse didi aa jayengi.</p><p><span class="t">16.30</span>The door creaks open as he goes. No footsteps, no slam.</p><p><span class="t">16.70</span>Alone, she pats the empty bed: three pats, each softer.</p><p><span class="t">17.8 to 20.1</span>Room only: the fan and a dull street through the glass. Her half smile is held here. Fade at 19.75.</p></div><h2>Breakdown</h2><h3>Timeline</h3><div class="tw"><table><tr><th>Time (s)</th><th>What you hear</th><th>The feeling meant</th></tr><tr><td>0.00 to 0.50</td><td>Street from above, a crow, a far scooter</td><td>A normal Bengaluru evening, before we enter</td></tr><tr><td>0.50 to 1.50</td><td>Beta&#x27;s first line through the glass; the street dulls and drops as the camera passes the window; the fan comes in</td><td>His irritation reaches us before we see him</td></tr><tr><td>1.50 to 2.88</td><td>Beta close and dry, a quiet fan, a dull street outside</td><td>Annoyed, careless, raised voice; not a scold</td></tr><tr><td>3.00 to 3.55</td><td>Soft steel scrape, a fabric pat</td><td>She is too weak to push the plate; she wants him to sit</td></tr><tr><td>3.62 to 5.57</td><td>Mummy: be.. be.. bai.. bai..</td><td>Trying to call him and say sit (baitho); it will not come out</td></tr><tr><td>5.88 to 10.00</td><td>Beta, louder and faster</td><td>More annoyed; he does not try to understand</td></tr><tr><td>10.00 to 10.16</td><td>Room dips, nearly quiet</td><td>The breath before the hit</td></tr><tr><td>10.16 to 10.84</td><td>Steel plate on the plastic tray, short ring (v3b: one strike, room tail out by 10.80)</td><td>His anger, the one hard sound of the hook</td></tr><tr><td>10.89 to 13.56</td><td>Beta to his friend</td><td>Venting about her to someone else, in front of her</td></tr><tr><td>13.76 to 16.25</td><td>Plastic button in her palm, then Beta flat and fast</td><td>A machine instead of him; he is already leaving</td></tr><tr><td>16.30 to 17.8</td><td>Door creak, three soft pats on the bed</td><td>She is still asking him to sit, to nobody</td></tr><tr><td>17.8 to 20.1</td><td>Fan and the far street only</td><td>Silence after him; her small apologetic half smile</td></tr></table></div><h3>The background under Beta's raised voice</h3>
+<p>His voice is the loudest thing in the hook except the plate. Under each of his lines the room steps back: the fan drops about 2 dB and the street through the window about 3 dB, gliding down just before he speaks and back up about a third of a second after. So under him the whole background sits about 30 dB below his voice (about a thirtieth as loud): you feel the room, you never hear it compete. In the short pauses the fan comes back to about 28 dB under him. Just before the plate bang everything dips another 5 dB for a sixth of a second, so the hit lands out of near quiet. In the final hold, with nobody speaking, the fan rises 2 dB and is the loudest thing left.</p>
+<p>The only exception is his first line: it starts while the camera is still outside, so for its first second the street is only about 12 dB under him and he sounds a little distant and dull (heard through the glass). By 1.5 s he is close and the street has gone dull and low.</p><h3>Every sound layer</h3><div class="tw"><table><tr><th>Layer</th><th>Source</th><th>Licence</th><th>Why it is there</th></tr><tr><td>Evening street (birds, light traffic)</td><td>Exterior Residential Area Ambiance Bangalore India, seventhsamurai, freesound.org/s/404900</td><td>CC0</td><td>The opening from the sky: a real Bengaluru residential street. After the window it stays on as a dull wash through the glass.</td></tr><tr><td>Far main road</td><td>Evening traffic at JP Nagar, bkowshik, freesound.org/s/439218</td><td>CC0</td><td>A low far wash under the street from above; gone once we are inside.</td></tr><tr><td>Crows settling</td><td>Crows of Calcutta, Calcuttan (house crows), freesound.org/s/249567</td><td>CC0</td><td>Dusk: crows on roofs. One caw at 0.23 s, before his first word.</td></tr><tr><td>Far scooter</td><td>scooters pass by slow and medium speed, kyles, freesound.org/s/450702</td><td>CC0</td><td>One two-wheeler passing at 0.35 s, before his first word.</td></tr><tr><td>Ceiling fan (air)</td><td>ceiling fan high speed smooth, kyles, freesound.org/s/455671</td><td>CC0</td><td>The room&#x27;s own sound, quiet, with a slow uneven drift so it never sounds like a machine loop.</td></tr><tr><td>Fan rattle</td><td>Ceiling Fan.WAV, omardesigner, freesound.org/s/651321</td><td>CC0</td><td>Barely there; gives the fan a real, slightly old texture.</td></tr><tr><td>Plate scrape (her push)</td><td>steel plate dragging on wooden floor B, MeanRaccoon, freesound.org/s/844755</td><td>CC0</td><td>Her weak push: a short, dulled steel drag.</td></tr><tr><td>Plate clatter (his bang)</td><td>potlid_clatter, noisymichael, freesound.org/s/737401</td><td>CC0</td><td>The one hard sound. v3: the strike, two small bounces and a short ring, cut by 10.84 s. v3b: only the first strike and its short ring (the bounces read as a dropped lid).</td></tr><tr><td>Tray body under the clatter</td><td>Kenney Impact Sounds, impactPlank_medium_002 (pitched down, top cut), kenney.nl/assets/impact-sounds</td><td>CC0</td><td>A dull plastic knock under the steel so it lands on a tray, not on air.</td></tr><tr><td>Call button into her palm</td><td>plastic case pickup handling, kyles, freesound.org/s/454115</td><td>CC0</td><td>A small soft plastic touch, not a click: he does not press it, he hands it over.</td></tr><tr><td>Door creak (his exit)</td><td>Squeaky Wooden Door Open Close, CapsLok, freesound.org/s/181259</td><td>CC0</td><td>He leaves; only the creak, no close, no footsteps.</td></tr><tr><td>Bed pats</td><td>misc fabric pats, hemogobblin, freesound.org/s/660851</td><td>CC0</td><td>Her good hand on the sheet: beside her while she tries to speak, then on the empty bed, each pat softer.</td></tr><tr><td>Voices</td><td>ElevenLabs Text to Dialogue (eleven_v4): Chinku as Beta, Kahani as Mummy</td><td>Starter plan (ours)</td><td>The cast voices; no ElevenLabs sound effects or music anywhere.</td></tr></table></div><h2>v3e: the new Beta takes</h2><p class="mut">Three requests with middle tags. All four picks are from take D1.</p>
+<div class="row picked"><div class="lab"><span class="pick">PICK</span> v3e line 1 (take D1): Khana kyun nahi kha rahi ho aap? Dawai bhi khaani hai!</div><audio controls preload="none" src="picks/beta-1-khana-D1.wav"></audio></div>
+<div class="row picked"><div class="lab"><span class="pick">PICK</span> v3e line 2 (take D1): Ab kya chahiye aapko? Kya be-be, kya bol rahi ho? Kuch samajh nahi aa raha!</div><audio controls preload="none" src="picks/beta-2-ab-kya-D1.wav"></audio></div>
+<div class="row picked"><div class="lab"><span class="pick">PICK</span> v3e line 3 (take D1): Haan bhai, aa raha hoon! Yahan toh roz ka yahi hai.</div><audio controls preload="none" src="picks/beta-3-haan-bhai-D1.wav"></audio></div>
+<div class="row picked"><div class="lab"><span class="pick">PICK</span> v3e line 4 (take D1): Kuch chahiye toh ye button dabao. Nurse didi aa jayengi.</div><audio controls preload="none" src="picks/beta-4-button-D1.wav"></audio></div>
+<h3>Take D1</h3><div class="row"><div class="lab">D1, whole take</div><audio controls preload="none" src="../../media/voice/hook-v3/takes-v3e/D1-1.mp3"></audio></div>
+<div class="row"><div class="lab">D1 line 1</div><audio controls preload="none" src="../../media/voice/hook-v3/takes-v3e/D1-L1.wav"></audio></div>
+<div class="row"><div class="lab">D1 line 2</div><audio controls preload="none" src="../../media/voice/hook-v3/takes-v3e/D1-L2.wav"></audio></div>
+<div class="row"><div class="lab">D1 line 3</div><audio controls preload="none" src="../../media/voice/hook-v3/takes-v3e/D1-L3.wav"></audio></div>
+<div class="row"><div class="lab">D1 line 4</div><audio controls preload="none" src="../../media/voice/hook-v3/takes-v3e/D1-L4.wav"></audio></div>
+<h3>Take D2</h3><div class="row"><div class="lab">D2, whole take</div><audio controls preload="none" src="../../media/voice/hook-v3/takes-v3e/D2-1.mp3"></audio></div>
+<div class="row"><div class="lab">D2 line 1</div><audio controls preload="none" src="../../media/voice/hook-v3/takes-v3e/D2-L1.wav"></audio></div>
+<div class="row"><div class="lab">D2 line 2</div><audio controls preload="none" src="../../media/voice/hook-v3/takes-v3e/D2-L2.wav"></audio><div class="note">4.9 s: too long for the slot before the plate</div></div>
+<div class="row"><div class="lab">D2 line 3</div><audio controls preload="none" src="../../media/voice/hook-v3/takes-v3e/D2-L3.wav"></audio></div>
+<div class="row"><div class="lab">D2 line 4</div><audio controls preload="none" src="../../media/voice/hook-v3/takes-v3e/D2-L4.wav"></audio></div>
+<h3>Take D3</h3><div class="row"><div class="lab">D3, whole take</div><audio controls preload="none" src="../../media/voice/hook-v3/takes-v3e/D3-1.mp3"></audio></div>
+<div class="row"><div class="lab">D3 line 1</div><audio controls preload="none" src="../../media/voice/hook-v3/takes-v3e/D3-L1.wav"></audio><div class="note">Whisper hears "rahe" for "rahi"</div></div>
+<div class="row"><div class="lab">D3 line 2</div><audio controls preload="none" src="../../media/voice/hook-v3/takes-v3e/D3-L2.wav"></audio></div>
+<div class="row"><div class="lab">D3 line 3</div><audio controls preload="none" src="../../media/voice/hook-v3/takes-v3e/D3-L3.wav"></audio><div class="note">Whisper "rahAUM" for "raha hoon"</div></div>
+<div class="row"><div class="lab">D3 line 4</div><audio controls preload="none" src="../../media/voice/hook-v3/takes-v3e/D3-L4.wav"></audio></div>
+<h2>v3d: the new Beta takes</h2><p class="mut">Three requests, each of all four lines, with softer tags. All four picks are from take C3.</p>
+<div class="row picked"><div class="lab"><span class="pick">PICK</span> v3d line 1 (take C3, pauses tightened): Khana kyun nahi kha rahi ho aap? Dawai bhi khaani hai!</div><audio controls preload="none" src="picks/beta-1-khana-C3.wav"></audio></div>
+<div class="row picked"><div class="lab"><span class="pick">PICK</span> v3d line 2 (take C3, pauses tightened): Ab kya chahiye aapko? Kya be-be, kya bol rahi ho? Kuch samajh nahi aa raha!</div><audio controls preload="none" src="picks/beta-2-ab-kya-C3.wav"></audio></div>
+<div class="row picked"><div class="lab"><span class="pick">PICK</span> v3d line 3 (take C3, pauses tightened): Haan bhai, aa raha hoon! Yahan toh roz ka yahi hai.</div><audio controls preload="none" src="picks/beta-3-haan-bhai-C3.wav"></audio></div>
+<div class="row picked"><div class="lab"><span class="pick">PICK</span> v3d line 4 (take C3, pauses tightened): Kuch chahiye toh ye button dabao. Nurse didi aa jayengi.</div><audio controls preload="none" src="picks/beta-4-button-C3.wav"></audio></div>
+<h3>Take C1</h3><div class="row"><div class="lab">C1, whole take</div><audio controls preload="none" src="../../media/voice/hook-v3/takes-v3d/C1-1.mp3"></audio></div>
+<div class="row"><div class="lab">C1 line 1</div><audio controls preload="none" src="../../media/voice/hook-v3/takes-v3d/C1-L1.wav"></audio><div class="note">Whisper hears "rahe" for "rahi"</div></div>
+<div class="row"><div class="lab">C1 line 2</div><audio controls preload="none" src="../../media/voice/hook-v3/takes-v3d/C1-L2.wav"></audio></div>
+<div class="row"><div class="lab">C1 line 3</div><audio controls preload="none" src="../../media/voice/hook-v3/takes-v3d/C1-L3.wav"></audio><div class="note">3.0 s: runs into the button beat</div></div>
+<div class="row"><div class="lab">C1 line 4</div><audio controls preload="none" src="../../media/voice/hook-v3/takes-v3d/C1-L4.wav"></audio></div>
+<h3>Take C2</h3><div class="row"><div class="lab">C2, whole take</div><audio controls preload="none" src="../../media/voice/hook-v3/takes-v3d/C2-1.mp3"></audio></div>
+<div class="row"><div class="lab">C2 line 1</div><audio controls preload="none" src="../../media/voice/hook-v3/takes-v3d/C2-L1.wav"></audio></div>
+<div class="row"><div class="lab">C2 line 2</div><audio controls preload="none" src="../../media/voice/hook-v3/takes-v3d/C2-L2.wav"></audio></div>
+<div class="row"><div class="lab">C2 line 3</div><audio controls preload="none" src="../../media/voice/hook-v3/takes-v3d/C2-L3.wav"></audio><div class="note">3.8 s with a sigh: too long</div></div>
+<div class="row"><div class="lab">C2 line 4</div><audio controls preload="none" src="../../media/voice/hook-v3/takes-v3d/C2-L4.wav"></audio></div>
+<h3>Take C3</h3><div class="row"><div class="lab">C3, whole take</div><audio controls preload="none" src="../../media/voice/hook-v3/takes-v3d/C3-1.mp3"></audio></div>
+<div class="row"><div class="lab">C3 line 1</div><audio controls preload="none" src="../../media/voice/hook-v3/takes-v3d/C3-L1.wav"></audio></div>
+<div class="row"><div class="lab">C3 line 2</div><audio controls preload="none" src="../../media/voice/hook-v3/takes-v3d/C3-L2.wav"></audio><div class="note">4.5 s raw, fits after pause tightening</div></div>
+<div class="row"><div class="lab">C3 line 3</div><audio controls preload="none" src="../../media/voice/hook-v3/takes-v3d/C3-L3.wav"></audio></div>
+<div class="row"><div class="lab">C3 line 4</div><audio controls preload="none" src="../../media/voice/hook-v3/takes-v3d/C3-L4.wav"></audio></div>
+<h2>The voice picks (v3 to v3c)</h2><div class="row picked"><div class="lab"><span class="pick">PICK</span> Beta line 1 (from take B3): Khana kyun nahi kha rahi ho aap? Dawai bhi khaani hai!</div><audio controls preload="none" src="picks/beta-1-khana-B3.wav"></audio></div>
+<div class="row picked"><div class="lab"><span class="pick">PICK</span> Beta line 2 (from take B1): Ab kya chahiye aapko? Kya be-be, kya bol rahi ho? Kuch samajh nahi aa raha!</div><audio controls preload="none" src="picks/beta-2-ab-kya-B1.wav"></audio></div>
+<div class="row picked"><div class="lab"><span class="pick">PICK</span> Beta line 3 (from take B3): Haan bhai, aa raha hoon! Yahan toh roz ka yahi hai.</div><audio controls preload="none" src="picks/beta-3-haan-bhai-B3.wav"></audio></div>
+<div class="row picked"><div class="lab"><span class="pick">PICK</span> Beta line 4 (from take B2): Kuch chahiye toh ye button dabao. Nurse didi aa jayengi.</div><audio controls preload="none" src="picks/beta-4-button-B2.wav"></audio></div>
+<div class="row picked"><div class="lab"><span class="pick">PICK</span> Mummy: Be.. be.. bai.. bai.. (take N1, cut d)</div><audio controls preload="none" src="picks/mummy-be-bai-N1d.wav"></audio></div>
+<h2>All Beta takes</h2><p class="mut">Three takes, each of all four lines. The picks mix lines across takes (same voice, same settings).</p><h3>Take B1</h3><div class="row"><div class="lab">B1, whole take</div><audio controls preload="none" src="../../media/voice/hook-v3/takes/B1-1.mp3"></audio></div>
+<div class="row"><div class="lab">B1 line 1: Khana kyun nahi kha rahi ho aap? Dawai bhi khaani hai!</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/B1-L1.wav"></audio></div>
+<div class="row picked"><div class="lab"><span class="pick">PICK</span> B1 line 2: Ab kya chahiye aapko? Kya be-be, kya bol rahi ho? Kuch samajh nahi aa raha!</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/B1-L2.wav"></audio></div>
+<div class="row"><div class="lab">B1 line 3: Haan bhai, aa raha hoon! Yahan toh roz ka yahi hai.</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/B1-L3.wav"></audio></div>
+<div class="row"><div class="lab">B1 line 4: Kuch chahiye toh ye button dabao. Nurse didi aa jayengi.</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/B1-L4.wav"></audio></div>
+<h3>Take B2</h3><div class="row"><div class="lab">B2, whole take</div><audio controls preload="none" src="../../media/voice/hook-v3/takes/B2-1.mp3"></audio></div>
+<div class="row"><div class="lab">B2 line 1: Khana kyun nahi kha rahi ho aap? Dawai bhi khaani hai!</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/B2-L1.wav"></audio></div>
+<div class="row"><div class="lab">B2 line 2: Ab kya chahiye aapko? Kya be-be, kya bol rahi ho? Kuch samajh nahi aa raha!</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/B2-L2.wav"></audio><div class="note">Rejected: Whisper hears &#x27;samajh mein aa raha&#x27; (the nahi is lost, meaning flips).</div></div>
+<div class="row"><div class="lab">B2 line 3: Haan bhai, aa raha hoon! Yahan toh roz ka yahi hai.</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/B2-L3.wav"></audio></div>
+<div class="row picked"><div class="lab"><span class="pick">PICK</span> B2 line 4: Kuch chahiye toh ye button dabao. Nurse didi aa jayengi.</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/B2-L4.wav"></audio></div>
+<h3>Take B3</h3><div class="row"><div class="lab">B3, whole take</div><audio controls preload="none" src="../../media/voice/hook-v3/takes/B3-1.mp3"></audio></div>
+<div class="row picked"><div class="lab"><span class="pick">PICK</span> B3 line 1: Khana kyun nahi kha rahi ho aap? Dawai bhi khaani hai!</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/B3-L1.wav"></audio></div>
+<div class="row"><div class="lab">B3 line 2: Ab kya chahiye aapko? Kya be-be, kya bol rahi ho? Kuch samajh nahi aa raha!</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/B3-L2.wav"></audio></div>
+<div class="row picked"><div class="lab"><span class="pick">PICK</span> B3 line 3: Haan bhai, aa raha hoon! Yahan toh roz ka yahi hai.</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/B3-L3.wav"></audio></div>
+<div class="row"><div class="lab">B3 line 4: Kuch chahiye toh ye button dabao. Nurse didi aa jayengi.</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/B3-L4.wav"></audio></div>
+<h2>All Mummy takes</h2><p class="mut">Nine requests, each asked for two broken lines; the voice often added extra tries, so each take is cut into its separate tries. Notes are what Whisper heard.</p><h3>The finalists (processed)</h3><div class="row picked"><div class="lab"><span class="pick">PICK</span> N1d, with the squeaky top of its end rise softened</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mproc/N1d-soft.wav"></audio></div>
+<div class="row"><div class="lab">N1b brought down a little: &#x27;be.. bai.. bai&#x27;, the runner-up</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mproc/N1b-low.wav"></audio></div>
+<div class="row"><div class="lab">N1c, top softened</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mproc/N1c-soft.wav"></audio></div>
+<div class="row"><div class="lab">N3c, top softened</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mproc/N3c-soft.wav"></audio></div>
+<div class="row"><div class="lab">N2d, top softened</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mproc/N2d-soft.wav"></audio></div>
+<div class="row"><div class="lab">N1a as cut</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mproc/N1a.wav"></audio></div>
+<div class="row"><div class="lab">N4b as cut (Latin spelling)</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mproc/N4b.wav"></audio></div>
+<h3>Take M1: spelled bai with the Hindi ai sign (reads as a flat &#x27;beh&#x27;)</h3><div class="row"><div class="lab">M1, whole take</div><audio controls preload="none" src="../../media/voice/hook-v3/takes/M1-1.mp3"></audio></div>
+<div class="row"><div class="lab">M1 try a</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mshaped/M1a.wav"></audio><div class="note">ba ba ba ba</div></div>
+<div class="row"><div class="lab">M1 try b</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mshaped/M1b.wav"></audio><div class="note">long, 8 tries</div></div>
+<div class="row"><div class="lab">M1 try c</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mshaped/M1c.wav"></audio><div class="note">be be be? (no bai)</div></div>
+<h3>Take M2: same spelling</h3><div class="row"><div class="lab">M2, whole take</div><audio controls preload="none" src="../../media/voice/hook-v3/takes/M2-1.mp3"></audio></div>
+<div class="row"><div class="lab">M2 try a</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mshaped/M2a.wav"></audio><div class="note">ba ba ba</div></div>
+<div class="row"><div class="lab">M2 try b</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mshaped/M2b.wav"></audio><div class="note">ba ba ba ba</div></div>
+<div class="row"><div class="lab">M2 try c</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mshaped/M2c.wav"></audio><div class="note">too high, shrill</div></div>
+<h3>Take M3: same spelling</h3><div class="row"><div class="lab">M3, whole take</div><audio controls preload="none" src="../../media/voice/hook-v3/takes/M3-1.mp3"></audio></div>
+<div class="row"><div class="lab">M3 try a</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mshaped/M3a.wav"></audio><div class="note">ba ba ba</div></div>
+<div class="row"><div class="lab">M3 try b</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mshaped/M3b.wav"></audio><div class="note">too high</div></div>
+<div class="row"><div class="lab">M3 try c</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mshaped/M3c.wav"></audio><div class="note">ba ba ba ba</div></div>
+<h3>Take M4: same spelling</h3><div class="row"><div class="lab">M4, whole take</div><audio controls preload="none" src="../../media/voice/hook-v3/takes/M4-1.mp3"></audio></div>
+<div class="row"><div class="lab">M4 try a</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mshaped/M4a.wav"></audio><div class="note">ba ba be?</div></div>
+<div class="row"><div class="lab">M4 try b</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mshaped/M4b.wav"></audio><div class="note">one short try</div></div>
+<div class="row"><div class="lab">M4 try c</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mshaped/M4c.wav"></audio><div class="note">be be be, falling end</div></div>
+<h3>Take M5: same spelling</h3><div class="row"><div class="lab">M5, whole take</div><audio controls preload="none" src="../../media/voice/hook-v3/takes/M5-1.mp3"></audio></div>
+<div class="row"><div class="lab">M5 try a</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mshaped/M5a.wav"></audio><div class="note">ba ba Ae ba</div></div>
+<div class="row"><div class="lab">M5 try b</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mshaped/M5b.wav"></audio><div class="note">ba ba ba ba</div></div>
+<h3>Take N1: spelled ba-i (forces the &#x27;bai&#x27; glide): this round made the bai heard</h3><div class="row"><div class="lab">N1, whole take</div><audio controls preload="none" src="../../media/voice/hook-v3/takes/N1-1.mp3"></audio></div>
+<div class="row"><div class="lab">N1 try a</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mshaped/N1a.wav"></audio><div class="note">English hears &#x27;B-bye. Bye.&#x27;</div></div>
+<div class="row"><div class="lab">N1 try b</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mshaped/N1b.wav"></audio><div class="note">be.. bai.. bai (sits a little high)</div></div>
+<div class="row"><div class="lab">N1 try c</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mshaped/N1c.wav"></audio><div class="note">ba.. bai.. bai? (squeaky top)</div></div>
+<div class="row"><div class="lab">N1 try d</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mshaped/N1d.wav"></audio><div class="note">ba ba ba bai bai? (the pick, after softening the top)</div></div>
+<h3>Take N2: spelled bai with a joined i</h3><div class="row"><div class="lab">N2, whole take</div><audio controls preload="none" src="../../media/voice/hook-v3/takes/N2-1.mp3"></audio></div>
+<div class="row"><div class="lab">N2 try a</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mshaped/N2a.wav"></audio><div class="note">ba ba ba</div></div>
+<div class="row"><div class="lab">N2 try b</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mshaped/N2b.wav"></audio><div class="note">ba ba ba</div></div>
+<div class="row"><div class="lab">N2 try c</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mshaped/N2c.wav"></audio><div class="note">one &#x27;bai!&#x27; only</div></div>
+<div class="row"><div class="lab">N2 try d</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mshaped/N2d.wav"></audio><div class="note">B-bye</div></div>
+<h3>Take N3: spelled b-short-a-i</h3><div class="row"><div class="lab">N3, whole take</div><audio controls preload="none" src="../../media/voice/hook-v3/takes/N3-1.mp3"></audio></div>
+<div class="row"><div class="lab">N3 try a</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mshaped/N3a.wav"></audio><div class="note">be be be be be</div></div>
+<div class="row"><div class="lab">N3 try b</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mshaped/N3b.wav"></audio><div class="note">ba ba ba</div></div>
+<div class="row"><div class="lab">N3 try c</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mshaped/N3c.wav"></audio><div class="note">ba ba bai bai? (some fry)</div></div>
+<div class="row"><div class="lab">N3 try d</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mshaped/N3d.wav"></audio><div class="note">a rough edge: moan risk</div></div>
+<h3>Take N4: spelled in Latin letters &#x27;bai&#x27;</h3><div class="row"><div class="lab">N4, whole take</div><audio controls preload="none" src="../../media/voice/hook-v3/takes/N4-1.mp3"></audio></div>
+<div class="row"><div class="lab">N4 try a</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mshaped/N4a.wav"></audio><div class="note">long, 9 tries</div></div>
+<div class="row"><div class="lab">N4 try b</div><audio controls preload="none" src="../../media/voice/hook-v3/cuts/mshaped/N4b.wav"></audio><div class="note">B-bye?</div></div>
+<h2>v3c pieces, alone</h2><div class="row"><div class="lab">v3c Mummy line: W62c "Be.. be.." plus the new "bai.. bai.." (P2d)</div><audio controls preload="none" src="picks/mummy-W62c-be-P2d-bai.wav"></audio></div>
+<div class="row"><div class="lab">Your approved W62c, for comparison</div><audio controls preload="none" src="../../media/voice/hook/variations-v7/01-W62c.wav"></audio></div>
+<div class="row"><div class="lab">The new take P2 in full (the bai came from its last try)</div><audio controls preload="none" src="../../media/voice/hook-v3/takes/P2-1.mp3"></audio></div>
+<div class="row"><div class="lab">v3c plate: one strike, ring and settle (as it sits in the mix)</div><audio controls preload="none" src="stems-v3c/layer-clatter.wav"></audio></div>
+<div class="row"><div class="lab">v3c check: phone-speaker simulation</div><audio controls preload="none" src="check-phone-v3c.wav"></audio></div>
+<div class="row"><div class="lab">v3c check: folded to mono</div><audio controls preload="none" src="check-mono-v3c.wav"></audio></div>
+<h2>v3b changes, alone</h2><div class="row"><div class="lab">v3b plate hit (first strike, as it sits in the mix)</div><audio controls preload="none" src="stems-v3b/layer-clatter.wav"></audio></div>
+<div class="row"><div class="lab">v3b line 2 pick with the k of "kuch" fixed</div><audio controls preload="none" src="picks/beta-2-ab-kya-B1-k.wav"></audio></div>
+<div class="row"><div class="lab">v3b all voices together (as mixed)</div><audio controls preload="none" src="stems-v3b/voices.wav"></audio></div>
+<div class="row"><div class="lab">v3b check: phone-speaker simulation</div><audio controls preload="none" src="check-phone-v3b.wav"></audio></div>
+<div class="row"><div class="lab">v3b check: folded to mono</div><audio controls preload="none" src="check-mono-v3b.wav"></audio></div>
+<h2>Every sound stem of v3 (v3d), as it sits in that mix</h2><div class="row"><div class="lab">Street: from above, through the glass, then the window wash</div><audio controls preload="none" src="stems/outside.wav"></audio></div>
+<div class="row"><div class="lab">Crows</div><audio controls preload="none" src="stems/layer-crows.wav"></audio></div>
+<div class="row"><div class="lab">Far scooter</div><audio controls preload="none" src="stems/layer-scooter.wav"></audio></div>
+<div class="row"><div class="lab">Far main road</div><audio controls preload="none" src="stems/layer-road.wav"></audio></div>
+<div class="row"><div class="lab">Room: ceiling fan air</div><audio controls preload="none" src="stems/layer-fan.wav"></audio></div>
+<div class="row"><div class="lab">Room: fan rattle</div><audio controls preload="none" src="stems/layer-tick.wav"></audio></div>
+<div class="row"><div class="lab">Room: both fan layers together</div><audio controls preload="none" src="stems/inside.wav"></audio></div>
+<div class="row"><div class="lab">Plate scrape (her push)</div><audio controls preload="none" src="stems/layer-scrape.wav"></audio></div>
+<div class="row"><div class="lab">Plate clatter (his bang), v3 version with the bounces</div><audio controls preload="none" src="stems/layer-clatter.wav"></audio></div>
+<div class="row"><div class="lab">Tray body under the clatter</div><audio controls preload="none" src="stems/layer-thud.wav"></audio></div>
+<div class="row"><div class="lab">The raw strike file now used in v3b: only the first strike and a short ring</div><audio controls preload="none" src="../../media/sfx/hook-v3/fx-plate-clatter-strike.wav"></audio></div>
+<div class="row"><div class="lab">Call button into her palm</div><audio controls preload="none" src="stems/layer-button.wav"></audio></div>
+<div class="row"><div class="lab">Door creak</div><audio controls preload="none" src="stems/layer-door.wav"></audio></div>
+<div class="row"><div class="lab">Pat 1 (beside her)</div><audio controls preload="none" src="stems/layer-pat1.wav"></audio></div>
+<div class="row"><div class="lab">Pat 2 (between her bai)</div><audio controls preload="none" src="stems/layer-pat2.wav"></audio></div>
+<div class="row"><div class="lab">Pat 3 (empty bed)</div><audio controls preload="none" src="stems/layer-pat3.wav"></audio></div>
+<div class="row"><div class="lab">Pat 4</div><audio controls preload="none" src="stems/layer-pat4.wav"></audio></div>
+<div class="row"><div class="lab">Pat 5</div><audio controls preload="none" src="stems/layer-pat5.wav"></audio></div>
+<div class="row"><div class="lab">All foley together</div><audio controls preload="none" src="stems/foley.wav"></audio></div>
+<div class="row"><div class="lab">All voices together (as mixed)</div><audio controls preload="none" src="stems/voices.wav"></audio></div>
+<div class="row"><div class="lab">Check: the mix through a phone-speaker simulation</div><audio controls preload="none" src="check-phone.wav"></audio></div>
+<div class="row"><div class="lab">Check: the mix folded to mono</div><audio controls preload="none" src="check-mono.wav"></audio></div>
+<p class="mut">Folder: hook-test/audio-v3/. Details for reviewers in NOTES.md.</p></body></html>

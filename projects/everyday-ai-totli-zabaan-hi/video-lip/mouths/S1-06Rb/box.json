@@ -1,0 +1,57 @@
+{
+ "panel": "S1-06Rb.png",
+ "box": [
+  246,
+  855,
+  360
+ ],
+ "mouth": [
+  180.0,
+  216.0
+ ],
+ "fits": [
+  {
+   "mouth": 0,
+   "scale": 1.0,
+   "shift": [
+    0,
+    0
+   ],
+   "err": 0.0
+  },
+  {
+   "mouth": 1,
+   "scale": 1.005,
+   "shift": [
+    -1,
+    0
+   ],
+   "err": 10.3
+  },
+  {
+   "mouth": 2,
+   "scale": 1.0,
+   "shift": [
+    0,
+    0
+   ],
+   "err": 10.43
+  },
+  {
+   "mouth": 3,
+   "scale": 1.005,
+   "shift": [
+    -1,
+    0
+   ],
+   "err": 10.71
+  }
+ ],
+ "names": [
+  "rest",
+  "breath",
+  "tremble",
+  "be"
+ ],
+ "fits_extra": []
+}

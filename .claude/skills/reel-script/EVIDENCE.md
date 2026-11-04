@@ -92,7 +92,7 @@ Tags: PROVEN = numbers or 2+ corrections; GUESS = one point; OBSOLETE/CONTRADICT
 - Each character one fixed look and voice; voices sound their age; narrator separate and very deep (2026-09-29). PROVEN.
 - **Narrator: calm, plain, context only** (2026-10-02: "narrator is too expressive, he is only giving the context").
   Own take, stability 0.5, no jokey words ("janaab"). PROVEN. Supersedes "warm, amused storyteller".
-- **Speaker on screen for their line**; reactions only in pauses (2026-10-07: "we have to show son, not mom"). PROVEN.
+- RETIRED 2026-11-03 (Sourabh: "it's not mandatory... many anime don't"): ~~Speaker on screen for their line~~. The 2026-10-07 case stays a lesson only: a line over the wrong face can confuse who is talking.
   Contradicts research (Murch, "the listener's face is the shot") and the S7 merged draft.
 - Faces match voice intensity (2026-09-29: furious drawings vs mildly irritated voice). PROVEN.
 

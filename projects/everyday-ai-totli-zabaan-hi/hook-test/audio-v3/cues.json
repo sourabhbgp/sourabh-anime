@@ -1,0 +1,69 @@
+{
+ "version": "v3d",
+ "_note": "Reel 8 hook, Scene 1 v3. Every time is a mix time in seconds from picture frame 0. Voices are placed by their speech ONSET (first 10 ms frame within 30 dB of the line's peak), not file start. Levels are LU relative to A = Beta's close voice level; A is the target loudness of his line 1 close part. Never edit in place: a new mix is a new cue file.",
+ "dur": 20.1,
+ "A_lufs": -13.6,
+ "end_fade": [19.75, 20.1],
+ "ir": {"bedroom": 0.4, "house": 0.6},
+ "camera": {"sky_to_window": [0.0, 1.5], "glass": [0.9, 1.5]},
+ "voices": [
+  {"id": "b1", "file": "media/voice/hook-v3/picks/beta-1-khana-B3.wav", "onset": 0.50, "what": "BETA: Khana kyun nahi kha rahi ho aap? Dawai bhi khaani hai!",
+   "emotion": "annoyed, fast, raised voice (careless, not a scold)", "level": 0, "pan": 0.0,
+   "out": {"hp": 200, "lp": 3000, "room": "house", "wet_under": 9, "level": -4},
+   "in": {"hp": 80, "lp": null, "room": "bedroom", "wet_under": 19},
+   "xfade": [0.90, 1.50], "comp": "acompressor=threshold=-20dB:ratio=2:attack=10:release=120:makeup=1"},
+  {"id": "m1", "file": "media/voice/hook-v3/picks/mummy-be-bai-N1d.wav", "onset": 3.62, "what": "MUMMY: Be.. be.. bai.. bai..",
+   "emotion": "broken, trying to call him and say 'baitho' (sit), not a moan", "level": -3, "pan": -0.10, "hp": 100, "lp": null, "room": "bedroom", "wet_under": 16},
+  {"id": "b2", "file": "media/voice/hook-v3/picks/beta-2-ab-kya-B1.wav", "onset": 5.88, "what": "BETA: Ab kya chahiye aapko? Kya be-be, kya bol rahi ho? Kuch samajh nahi aa raha!",
+   "emotion": "more annoyed, impatient, fast", "level": 0.5, "pan": 0.0, "hp": 80, "lp": null, "room": "bedroom", "wet_under": 19,
+   "comp": "acompressor=threshold=-20dB:ratio=2:attack=10:release=120:makeup=1"},
+  {"id": "b3", "file": "media/voice/hook-v3/picks/beta-3-haan-bhai-B3.wav", "onset": 10.88, "what": "BETA (into his earbud): Haan bhai, aa raha hoon! Yahan toh roz ka yahi hai.",
+   "emotion": "quick venting to a friend, turned away from her", "level": -1.0, "pan": 0.08, "hp": 80, "lp": null, "room": "bedroom", "wet_under": 18,
+   "comp": "acompressor=threshold=-20dB:ratio=2:attack=10:release=120:makeup=1"},
+  {"id": "b4", "file": "media/voice/hook-v3/picks/beta-4-button-B2.wav", "onset": 13.95, "what": "BETA: Kuch chahiye toh ye button dabao. Nurse didi aa jayengi.",
+   "emotion": "dismissive, flat, fast, already leaving", "level": -1.5, "pan": 0.10, "hp": 80, "lp": null, "room": "bedroom", "wet_under": 17,
+   "comp": "acompressor=threshold=-20dB:ratio=2:attack=10:release=120:makeup=1"}
+ ],
+ "outside": {
+  "_note": "street from above, then crossing the glass: one eased lowpass sweep plus a level drop on the whole outside bus, no whoosh",
+  "sweep": {"t0": 0.90, "t1": 1.50, "f0": 16000, "f1": 700, "order": 2, "drop_db": 12},
+  "gone_by": 2.2,
+  "layers": [
+   {"id": "street", "file": "media/sfx/hook-v3/amb-street-base-long.wav", "t": 0.0, "level": -19, "width": 0.7, "fade_in": [0.0, 0.12], "wash": true,
+    "what": "evening Bengaluru residential street (birds, light traffic)"},
+   {"id": "road", "file": "media/sfx/hook/amb-mainroad-far.wav", "t": 0.0, "level": -26, "lp": [350, 4], "pan": 0.3, "fade_in": [0.0, 0.2],
+    "what": "far main road wash"},
+   {"id": "crows", "file": "media/sfx/hook/amb-crows.wav", "t": -0.62, "level": -22, "lp": [5000, 2], "width": 0.8, "measure": "max",
+    "what": "house crows settling (one caw at 0.23 s, before his first word)"},
+   {"id": "scooter", "file": "media/sfx/hook/sp-scooter.wav", "t": -0.62, "level": -19, "lp": [3000, 2], "pan_ramp": [[0.0, -0.4], [1.2, 0.2]], "measure": "max",
+    "what": "one far scooter passing (peak at 0.35 s, before his first word)"}
+  ],
+  "wash": {"level": -33, "level_late": -35, "late_from": [16.2, 17.0], "glide": 0.5, "room": "bedroom", "wet_under": 10, "pan": 0.0},
+  "duck_under_beta": -3
+ },
+ "inside": [
+  {"id": "fan", "file": "media/sfx/hook-v3/fan-air-long.wav", "t": 0.95, "level": -29, "pan": 0.0, "lp": [5000, 2],
+   "fade": [[0.95, -60], [1.60, 0]], "wobble_db": 1.2, "wobble_gap": [2.5, 4.0], "seed": 5, "duck_under_beta": -2, "hold_lift": [[16.6, 0], [17.6, 2]],
+   "what": "ceiling fan, air (tone bed)"},
+  {"id": "tick", "file": "media/sfx/hook-v3/fan-tick-long.wav", "t": 1.20, "level": -40, "pan": 0.1,
+   "fade": [[1.20, -60], [1.80, 0]], "duck_under_beta": -2, "what": "fan rattle, barely there"}
+ ],
+ "dip": [10.00, 10.12, 10.16, 10.60],
+ "foley": {
+  "room": "bedroom", "wet_under": 14, "pan": -0.05,
+  "hits": [
+   {"id": "scrape", "file": "media/sfx/hook-v3/fx-plate-scrape.wav", "t": 3.00, "level": -21, "what": "her weak push: steel plate scraped a few cm on the tray"},
+   {"id": "pat1", "file": "media/sfx/hook-v3/fx-pat-1.wav", "t": 3.36, "level": -24, "align": "onset", "what": "she pats the bed beside her"},
+   {"id": "pat2", "file": "media/sfx/hook-v3/fx-pat-2.wav", "t": 5.00, "level": -28, "align": "onset", "tail_out": [5.08, 5.17], "what": "a second weaker pat, between her two bai tries"},
+   {"id": "clatter", "file": "media/sfx/hook-v3/fx-plate-clatter.wav", "t": 10.16, "level": 2, "align": "onset", "peak_cap_dbfs": -3.0, "room_under": 12, "tail_out": [10.62, 10.84], "what": "THE HIT: he bangs the steel plate down on the plastic tray"},
+   {"id": "thud", "file": "media/sfx/hook-v3/fx-tray-thud.wav", "t": 10.165, "level": -8, "align": "onset", "tail_out": [10.55, 10.84], "what": "the plastic tray under the plate (body of the hit)"},
+   {"id": "button", "file": "media/sfx/hook-v3/fx-button-palm.wav", "t": 13.76, "level": -22, "align": "onset", "what": "he presses the call button into her good hand"},
+   {"id": "door", "file": "media/sfx/hook-v3/fx-door-creak.wav", "t": 16.30, "level": -19, "pan": 0.35, "room_under": 9, "what": "his exit: the door creaks open, no close"},
+   {"id": "pat3", "file": "media/sfx/hook-v3/fx-pat-1.wav", "t": 16.70, "level": -25, "align": "onset", "pitch": 0.97, "what": "alone, she pats the empty bed"},
+   {"id": "pat4", "file": "media/sfx/hook-v3/fx-pat-3.wav", "t": 17.12, "level": -28, "align": "onset", "what": "a slower, softer pat"},
+   {"id": "pat5", "file": "media/sfx/hook-v3/fx-pat-2.wav", "t": 17.55, "level": -31, "align": "onset", "what": "last pat, almost nothing; then room only"}
+  ]
+ },
+ "bus": {"limit_dbfs": -2.4, "oversample": 4, "attack_ms": 1, "release_ms": 150},
+ "whisper_segments": [["beta 1", 0.3, 3.0], ["mummy", 3.5, 5.7], ["beta 2", 5.75, 10.0], ["beta 3", 10.75, 13.8], ["beta 4", 13.85, 16.45]]
+}

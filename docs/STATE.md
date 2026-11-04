@@ -1,5 +1,11 @@
 # State
 
+## 2026-11-04: reel eight "Bai...tho" in progress (branch `reel/08-totli-zabaan`)
+
+- **Read `projects/everyday-ai-totli-zabaan-hi/HANDOFF.md` first.** Next session: Scene 1 only, from Sourabh's
+  storyboard notes; reuse the existing frames (80 to 90% right), master = `board/ekonte/S1-03a.png`, set plan
+  `board/S1-SET-PLAN-v2.html`. Best edit so far `render/s1-s2-C6-M8.mp4` (music "In This Moment").
+
 ## 2026-11-01: 50K milestone session CLOSED (on `main`)
 
 - **50K followers** on Instagram (50,093), about 34 days after the first reel; 32.6M views in the last 30 days.

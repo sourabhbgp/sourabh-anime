@@ -1,0 +1,24 @@
+  g2 top key arm slid dx 1 (rows 317-407)
+  g2 bottom key arm slid dx 17 (rows 1185-1225)
+  g3 top key arm slid dx -17 (rows 326-416)
+  g3 bottom key arm slid dx 8 (rows 1174-1214)
+  r1 top key arm slid dx -54 (rows 277-317)
+  r1 bottom key arm slid dx 3 (rows 1185-1225)
+  r2 top key arm slid dx -66 (rows 285-325)
+  r2 bottom key arm slid dx -26 (rows 1166-1206)
+  g5 top key arm slid dx -61 (rows 274-314)
+  g5 bottom key arm slid dx -15 (rows 1169-1209)
+  g6 top: no cell arm at this edge, key arm not used
+  g6 bottom key arm slid dx 16 (rows 1151-1191)
+  g7 top: no cell arm at this edge, key arm not used
+  g7 bottom key arm slid dx 25 (rows 1153-1193)
+{'pair': 'K1 S1-04b-1->g2', 'outline_mean_pct': 3.04, 'outline_p90_pct': 6.43, 'centroid_shift_pct': 4.0, 'area_change': 0.109, 'changed_pct_of_916': 15.15, 'max_change_outside_layers': 9.0}
+{'pair': 'g2->g3', 'outline_mean_pct': 1.5, 'outline_p90_pct': 4.12, 'centroid_shift_pct': 1.8, 'area_change': 0.095, 'changed_pct_of_916': 10.2, 'max_change_outside_layers': 8.6}
+{'pair': 'g3->K2 S1-04b-2', 'outline_mean_pct': 4.57, 'outline_p90_pct': 9.51, 'centroid_shift_pct': 0.83, 'area_change': 0.219, 'changed_pct_of_916': 15.35, 'max_change_outside_layers': 5.1}
+{'pair': 'K2 S1-04b-2->r1', 'outline_mean_pct': 3.85, 'outline_p90_pct': 7.71, 'centroid_shift_pct': 1.65, 'area_change': 0.13, 'changed_pct_of_916': 15.78, 'max_change_outside_layers': 7.3}
+{'pair': 'r1->r2', 'outline_mean_pct': 1.48, 'outline_p90_pct': 3.02, 'centroid_shift_pct': 3.71, 'area_change': 0.145, 'changed_pct_of_916': 11.25, 'max_change_outside_layers': 7.3}
+{'pair': 'r2->g5', 'outline_mean_pct': 1.11, 'outline_p90_pct': 2.78, 'centroid_shift_pct': 3.48, 'area_change': 0.025, 'changed_pct_of_916': 7.6, 'max_change_outside_layers': 7.6}
+{'pair': 'g5->g6', 'outline_mean_pct': 3.94, 'outline_p90_pct': 13.16, 'centroid_shift_pct': 30.62, 'area_change': 0.416, 'changed_pct_of_916': 10.93, 'max_change_outside_layers': 7.6}
+{'pair': 'g6->g7', 'outline_mean_pct': 2.71, 'outline_p90_pct': 3.66, 'centroid_shift_pct': 3.0, 'area_change': 0.032, 'changed_pct_of_916': 6.63, 'max_change_outside_layers': 7.1}
+{'pair': 'g7->K3 S1-04b-3', 'outline_mean_pct': 2.93, 'outline_p90_pct': 6.36, 'centroid_shift_pct': 2.11, 'area_change': 0.083, 'changed_pct_of_916': 8.63, 'max_change_outside_layers': 7.1}
+frames 33

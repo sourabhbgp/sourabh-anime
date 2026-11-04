@@ -1,0 +1,39 @@
+{
+ "part": "beta-blink",
+ "cut": "S1-07",
+ "fps": 30,
+ "plate": "../../final/S1-07.png",
+ "crop_916": [
+  80,
+  0,
+  944,
+  1536
+ ],
+ "static_layers": [],
+ "chart": "half 2, closed 2, half 2, once, in a pause of his line (eyes patch only; mouths keep running on the lip flap layer)",
+ "drawings": [
+  {
+   "file": "01.png",
+   "id": "eyes half",
+   "frames": 2,
+   "ease": "",
+   "source": "cell:E/body#2"
+  },
+  {
+   "file": "02.png",
+   "id": "eyes closed",
+   "frames": 2,
+   "ease": "",
+   "source": "cell:E/body#3"
+  },
+  {
+   "file": "01.png",
+   "id": "eyes half",
+   "frames": 2,
+   "ease": "",
+   "source": "repeat of drawing 1"
+  }
+ ],
+ "total_frames": 6,
+ "notes": "Sheet E (chat https://chatgpt.com/c/6ae894df-5834-83e8-83b8-51fbb7cf381f). Eye patch only, above the mouth box of mouths/v2."
+}

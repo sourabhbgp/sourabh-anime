@@ -1,0 +1,38 @@
+{
+ "panel": "S1-09q.png",
+ "box": [
+  834,
+  582,
+  105
+ ],
+ "names": [
+  "closed",
+  "open",
+  "round",
+  "slight"
+ ],
+ "log": {
+  "09g": {
+   "inliers": 798,
+   "scale": 0.9989,
+   "shift": [
+    -1.65,
+    0.02
+   ]
+  },
+  "open": {
+   "shift_x3_px": [
+    -7,
+    5
+   ],
+   "ring_err": 24.510000228881836
+  },
+  "round": {
+   "shift_x3_px": [
+    -1,
+    8
+   ],
+   "ring_err": 29.780000686645508
+  }
+ }
+}

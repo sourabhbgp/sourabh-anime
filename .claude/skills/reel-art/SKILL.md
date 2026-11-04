@@ -8,6 +8,8 @@ description: Use when generating, fixing or editing any ChatGPT image for a reel
 Every rule here was paid for with a wasted image or a mistake Sourabh caught (reel four part 2, 2026-10-07: about 75 images
 for one part, most of them fixes). Violating the letter of a rule is violating its spirit.
 
+Faces and expressions: load `reel-expression` (face recipes, ChatGPT face wording, the expression review).
+
 ## Before generating anything: the image plan
 
 Write this table first, in the art brief or ART-MAP, and count:
@@ -19,8 +21,24 @@ Write this table first, in the art brief or ART-MAP, and count:
 - Small parts (a face expression, a mouth set, an eye change, a hand, a prop insert, a fix): **6 to 8 per image**
   (3x2 or 4x2 grid of the same crop), then crop, upscale, paste back feathered.
 - Fixes are always batched into such grids. One edit per image is a waste.
-- Every item with an empty "Depends on" is **submitted at the same time, each in its own tab** (2 to 3 tabs). Only truly
+- **One ChatGPT chat per scene** (Sourabh 2026-11-03). ChatGPT keeps context across images in one conversation, which holds
+  faces, room and style. All panels of one place and scene, and all their redraws, go in ONE chat in story order: seed it
+  with the approved anchors (the empty place, the master frame, the character refs), then each turn refers to or attaches
+  the previous approved panel. A second chat only for another place (an exterior) or another scene. Start a fresh,
+  re-seeded chat only if it drifts or slows (about 15 to 20 images, or faces start changing). Write each chat URL in the
+  board or art notes (CHANGES.md / ART-MAP) so later fixes continue in the same chat, never a new one per image.
+  **Fix rounds batch too** (Sourabh 2026-11-03, after a fix round made 24 single edits): pack 4 fixes per 2x2 (each
+  cell a different panel, its approved frame attached and named per cell); a single edit only for a panel that already
+  failed once in a grid. Best form (2026-11-03, round 18): build the 2x2 locally from the approved crops and upload it
+  as ONE image to edit in place; separate uploads per cell let ChatGPT reframe shots and change eyes.
+  One chat per scene does NOT mean one image per panel: inside that chat still pack 4 different shots per 2x2 grid and
+  6 to 8 faces or parts per sheet; single edits only for a key that keeps the exact framing of an approved master.
+  (2026-11-03: one-panel-per-request hit the ChatGPT Plus image limit after about 25 images; Sourabh: "are you not using 2x2".)
+- Separate chats (different places or scenes) run **at the same time, each in its own tab** (2 to 3 tabs). Only truly
   dependent items wait (a mouth set waits for its base face; nothing else waits).
+- Tabs: keep one plain New Tab open as the anchor of your Chrome tab group for the whole run (closing the group's first
+  tab dissolves the group and you lose control of the rest); close each ChatGPT tab when its images are saved, the
+  anchor last.
 - **Same shot, one thing changes = edits of ONE master frame, never grid panels.** When the camera stays and only a
   small thing changes (a door opening, a curtain, a lightning flash, a shadow, eyes waking, someone in a door gap),
   draw the master once, then ask ChatGPT to EDIT that frame changing only that thing, and paste back only the changed
@@ -41,6 +59,13 @@ Sourabh's method (2026-10-28 head turn; restated 2026-10-29 for a door lever, "u
 
 ## Uploads: never a wrong image
 
+- **Body proportion check on every panel with a person** (Sourabh 2026-11-03: pasted Mummy heads came out 30 to 40%
+  too big and two reviews missed it): adult head about 1/7 of standing height, head narrower than the shoulders
+  (about a third of shoulder width), same head size as the same person in the cuts before and after. Never paste a head
+  without scaling it to the original head; emotional faces get a full-panel redraw, not a head patch.
+- **Fixing a character's look: upload only the true reference** (the brand character sheet), never a panel with the
+  wrong look, and start a fresh chat: a chat that has seen the wrong face keeps drifting back to it. Describe the scene in
+  words; for the drawing style, attach a panel with no face in it (Sourabh 2026-11-03, aged Mummy).
 - **Never upload an image, or a crop of one, that contains the mistake being fixed.** ChatGPT copies it and the mistake
   comes back (the plate held by its lid came back three times).
 - Allowed uploads: character-free backgrounds, character sheets, and crops of panels where the character is CORRECT

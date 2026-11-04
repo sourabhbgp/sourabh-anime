@@ -1,0 +1,358 @@
+{
+ "version": "S1S2C6M8",
+ "file": "audio-s1-test/mix-S1S2C6M8.wav",
+ "sr": 48000,
+ "dur": 45.34,
+ "frame0": "audio sample 0 = picture frame 0",
+ "beta_first_word": 0.15,
+ "camera": {
+  "note": "no dive: the room from frame 0"
+ },
+ "events": [
+  {
+   "t": -0.6,
+   "layer": "outside",
+   "what": "glass: outside lowpass 16000 Hz to 700 Hz and -12 dB (eased), no glass sound, no whoosh",
+   "until": -0.05
+  },
+  {
+   "t": -0.05,
+   "layer": "outside",
+   "what": "street continues only as the window wash (700 Hz, bedroom IR), A-33; crows, road, scooter gone by 0.0"
+  },
+  {
+   "t": 0.0,
+   "layer": "outside",
+   "what": "evening Bengaluru residential street (birds, light traffic)",
+   "file": "media/sfx/s2-s3/amb-street-base-80.wav"
+  },
+  {
+   "t": 0.0,
+   "layer": "inside",
+   "what": "ceiling fan, air (tone bed)",
+   "file": "media/sfx/s2-s3/fan-air-s1s3-long.wav"
+  },
+  {
+   "t": 0.15,
+   "layer": "voices",
+   "what": "BETA: Khana kyun nahi kha rahi ho aap? Dawai bhi khaani hai!",
+   "file": "media/voice/hook-v3/picks/beta-1-khana-D1.wav",
+   "emotion": "annoyed but distracted, eyes on his phone, quick (careless, not a scold)",
+   "phrases": [
+    [
+     0.15,
+     1.32
+    ],
+    [
+     1.54,
+     2.44
+    ]
+   ],
+   "until": 2.44
+  },
+  {
+   "t": 3.4,
+   "layer": "inside",
+   "what": "fan rattle, barely there (v3c: enters at 3.4 so its 19.6 s source lasts to the hold)",
+   "file": "media/sfx/hook-v3/fan-tick-long.wav"
+  },
+  {
+   "t": 4.2,
+   "layer": "foley",
+   "what": "her weak push: the steel plate slides a few cm on the tray (04a to 04b cut on it)",
+   "file": "media/sfx/hook-v3/fx-plate-scrape-c2.wav",
+   "sync": "transient"
+  },
+  {
+   "t": 5.1,
+   "layer": "foley",
+   "what": "she pats the bed beside her",
+   "file": "media/sfx/hook-v3/fx-pat-1.wav",
+   "sync": "transient"
+  },
+  {
+   "t": 5.55,
+   "layer": "voices",
+   "what": "MUMMY: Be.. be.. bai.. bai..",
+   "file": "media/voice/hook-v3/picks/mummy-W62c-be-P2d-bai.wav",
+   "emotion": "broken, trying to call him and say 'baitho' (sit), not a moan",
+   "phrases": [
+    [
+     5.55,
+     5.66
+    ],
+    [
+     6.0,
+     6.16
+    ],
+    [
+     6.74,
+     7.31
+    ],
+    [
+     8.0,
+     8.55
+    ]
+   ],
+   "until": 8.55
+  },
+  {
+   "t": 7.6,
+   "layer": "foley",
+   "what": "a second weaker pat, between her two bai tries",
+   "file": "media/sfx/hook-v3/fx-pat-2.wav",
+   "sync": "transient"
+  },
+  {
+   "t": 9.4,
+   "layer": "voices",
+   "what": "BETA: Ab kya chahiye aapko? Kya be-be, kya bol rahi ho? Kuch samajh nahi aa raha!",
+   "file": "media/voice/hook-v3/picks/beta-2-ab-kya-D1.wav",
+   "emotion": "impatient, a bit fed up: the most edge, not a shout",
+   "phrases": [
+    [
+     9.4,
+     10.65
+    ],
+    [
+     10.87,
+     11.35
+    ],
+    [
+     11.53,
+     12.26
+    ],
+    [
+     12.42,
+     13.37
+    ]
+   ],
+   "until": 13.37
+  },
+  {
+   "t": 14.23,
+   "layer": "foley",
+   "what": "her trembling reach: a soft sheet and sleeve rustle (adina.trx 856380, CC0); starts after line 2 ends (11.82)",
+   "file": "media/sfx/hook-v3/fx-reach-rustle.wav",
+   "sync": "start"
+  },
+  {
+   "t": 14.32,
+   "layer": "inside",
+   "what": "before the hit: fan and wash dip 5 dB, back by 17.75",
+   "until": 16.85
+  },
+  {
+   "t": 14.48,
+   "layer": "foley",
+   "what": "her weak hand knocks the plastic pill organizer off the tray edge: a small hollow knock (Lemato 697091, CC0)",
+   "file": "media/sfx/hook-v3/fx-pillbox-knock.wav",
+   "sync": "transient"
+  },
+  {
+   "t": 14.57,
+   "layer": "foley",
+   "what": "the box tips off the tray edge: tablets rattle inside it (fall in-between 5)",
+   "file": "media/sfx/hook-v3/fx-pillbox-rattle.wav",
+   "sync": "transient"
+  },
+  {
+   "t": 14.96,
+   "layer": "foley",
+   "what": "THE HIT: the 7-day pill box lands on the tiled floor, a hollow plastic clack and two small bounces (Lemato 697092, CC0); A-1.5 (v3e plate A-0.75): the clack is so short that its own stem cap already takes 4 dB off the peak",
+   "file": "media/sfx/hook-v3/fx-pillbox-clack.wav",
+   "sync": "transient"
+  },
+  {
+   "t": 14.97,
+   "layer": "foley",
+   "what": "several flip lids snap open on impact (three snaps from Nado 844671 'Weekly Pill Organizer Sounds', CC0)",
+   "file": "media/sfx/hook-v3/fx-pillbox-lids.wav",
+   "sync": "transient"
+  },
+  {
+   "t": 14.99,
+   "layer": "foley",
+   "what": "the tablets scatter and skitter across the tiles (adafdf 523697, CC0)",
+   "file": "media/sfx/hook-v3/fx-pills-skitter.wav",
+   "sync": "start"
+  },
+  {
+   "t": 15.02,
+   "layer": "foley",
+   "what": "more tablets rattling out and settling (FOSSarts 762395 spill part, CC0)",
+   "file": "media/sfx/hook-v3/fx-pills-spill.wav",
+   "sync": "start"
+  },
+  {
+   "t": 15.6,
+   "layer": "music",
+   "what": "\"In This Moment\" by Scott Buckley (CC BY 4.0), file 0:02 on: the quiet solo-piano opening, building slowly, before its first lift at 0:53 (v2 mix-A used 0:21.5 on, louder)",
+   "file": "media/music/candidates/in-this-moment.mp3",
+   "file_offset": 2.0
+  },
+  {
+   "t": 15.6,
+   "layer": "music",
+   "what": "music enters softly after the floor hit (3 s)"
+  },
+  {
+   "t": 16.95,
+   "layer": "voices",
+   "what": "BETA (into his earbud): Haan bhai, aa raha hoon! Yahan toh roz ka yahi hai.",
+   "file": "media/voice/hook-v3/picks/beta-3-haan-bhai-D1.wav",
+   "emotion": "quick venting to a friend, careless",
+   "phrases": [
+    [
+     16.95,
+     18.16
+    ],
+    [
+     18.38,
+     19.47
+    ]
+   ],
+   "until": 19.47
+  },
+  {
+   "t": 21.62,
+   "layer": "foley",
+   "what": "he presses the call button into her good hand",
+   "file": "media/sfx/hook-v3/fx-button-palm.wav",
+   "sync": "transient"
+  },
+  {
+   "t": 21.81,
+   "layer": "voices",
+   "what": "BETA: Kuch chahiye toh ye button dabao. Nurse didi aa jayengi.",
+   "file": "media/voice/hook-v3/picks/beta-4-button-D1.wav",
+   "emotion": "flat, offhand, already leaving",
+   "phrases": [
+    [
+     21.81,
+     23.16
+    ],
+    [
+     23.38,
+     24.31
+    ]
+   ],
+   "until": 24.31
+  },
+  {
+   "t": 26.5,
+   "layer": "foley",
+   "what": "his exit: the door creaks open, no close",
+   "file": "media/sfx/hook-v3/fx-door-creak.wav",
+   "sync": "start"
+  },
+  {
+   "t": 28.45,
+   "layer": "music",
+   "what": "rises into the empty-bed pats"
+  },
+  {
+   "t": 28.75,
+   "layer": "foley",
+   "what": "alone, she pats the empty bed",
+   "file": "media/sfx/hook-v3/fx-pat-1.wav",
+   "sync": "transient"
+  },
+  {
+   "t": 29.17,
+   "layer": "foley",
+   "what": "a slower, softer pat",
+   "file": "media/sfx/hook-v3/fx-pat-3.wav",
+   "sync": "transient"
+  },
+  {
+   "t": 29.6,
+   "layer": "foley",
+   "what": "last pat, almost nothing; then room only",
+   "file": "media/sfx/hook-v3/fx-pat-2.wav",
+   "sync": "transient"
+  },
+  {
+   "t": 33.35,
+   "layer": "foley",
+   "what": "S2-01b her good hand comes over the mattress edge (sheet, sleeve)",
+   "file": "media/sfx/s2-s3/fx2-hand-over-edge.wav",
+   "sync": "start"
+  },
+  {
+   "t": 34.6,
+   "layer": "music",
+   "what": "rises into her reach"
+  },
+  {
+   "t": 34.65,
+   "layer": "foley",
+   "what": "S2-02 she leans as far as the rail lets her (sheet under her)",
+   "file": "media/sfx/s2-s3/fx2-lean-rustle.wav",
+   "sync": "start"
+  },
+  {
+   "t": 34.8,
+   "layer": "foley",
+   "what": "S2-02 her strained breath through the nose (four short breaths, unvoiced)",
+   "file": "media/voice/s3/picks/mummy-breath-1-strain-K1.wav",
+   "sync": "start"
+  },
+  {
+   "t": 36.1,
+   "layer": "foley",
+   "what": "S2-02b the bed rail creaks once against her shoulder (metal bed frame)",
+   "file": "media/sfx/s2-s3/fx2-rail-creak.wav",
+   "sync": "transient"
+  },
+  {
+   "t": 37.9,
+   "layer": "foley",
+   "what": "S2-03 one breath, smaller, at her limit",
+   "file": "media/voice/s3/picks/mummy-breath-1b-one-K1.wav",
+   "sync": "start"
+  },
+  {
+   "t": 38.45,
+   "layer": "foley",
+   "what": "S2-03 her nail brushes the tile: one tablet ticks a few mm",
+   "file": "media/sfx/s2-s3/fx2-tablet-tick.wav",
+   "sync": "transient"
+  },
+  {
+   "t": 39.2,
+   "layer": "foley",
+   "what": "S2-04 once more: she draws a breath and holds it (silence after)",
+   "file": "media/voice/s3/picks/mummy-breath-2-inhale-K1.wav",
+   "sync": "start"
+  },
+  {
+   "t": 40.65,
+   "layer": "foley",
+   "what": "S2-04b the effort gives out: a small exhale",
+   "file": "media/voice/s3/picks/mummy-breath-3-giveup-K1.wav",
+   "sync": "start"
+  },
+  {
+   "t": 40.7,
+   "layer": "foley",
+   "what": "S2-04b arm slack over the edge (sleeve on the sheet)",
+   "file": "media/sfx/s2-s3/fx2-arm-slack.wav",
+   "sync": "start"
+  },
+  {
+   "t": 41.75,
+   "layer": "foley",
+   "what": "S2-05a the hand comes back up over the edge onto her chest",
+   "file": "media/sfx/s2-s3/fx2-hand-to-chest.wav",
+   "sync": "start"
+  },
+  {
+   "t": 42.45,
+   "layer": "foley",
+   "what": "S2-05b she lies back (pillow, sheet)",
+   "file": "media/sfx/s2-s3/fx2-lie-back.wav",
+   "sync": "start"
+  }
+ ]
+}

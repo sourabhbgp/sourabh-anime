@@ -51,7 +51,7 @@ how to use it. Load `reel-art` first and count the grids before generating.
 1. **Anchor the place once.** Upload the real panels of the place and cast (for a story that continues a posted reel,
    that reel's own art) and ask for a pencil 2x2: the empty place, the place with each character. Save in `refs/`.
 2. **Four cuts per image:** a 2x2 grid of equal 16:9 (film) or 9:16 (reel) panels, one cut per panel. Independent
-   grids run in 2 tabs at once; follow-up grids go in the same chat so the style holds.
+   grids run in 2 tabs at once; follow-up grids go in the same chat so the style holds. **One chat per scene** (Sourabh 2026-11-03): all panels of one place and scene, and their redraws, in one seeded ChatGPT conversation in story order; a new chat only for another place, or when it drifts (about 15 to 20 images). Chat URLs go in CHANGES.md.
 3. **Crop and place:** `scripts/crop_grid.py chatgpt/grid-A.png chatgpt O01 O03 O04 O05` (needs numpy and PIL), copy
    each panel to `frames/<id>.png`, and record the model in `sources.json` (`{"O01": "ChatGPT"}`).
 
@@ -64,10 +64,26 @@ Each cut reads top to bottom: id, chips (shot, length, timecode) and verdict; di
 shows older versions of a cut as small labelled pictures beside it. Verdicts go in `checks.json` (green passes, red
 redraw with the reason). Stop the watcher and close ChatGPT tabs when a round is done: the Mac has 16 GB.
 
+**Chain the frames (Sourabh 2026-11-02):** draw a sequence in order, one panel at a time, and attach the previous
+APPROVED panel to each request: "this is the instant before; draw the next instant: same camera, room, light and
+people; only <the change> moves". For keys in the same framing (an insert, a hold), ask ChatGPT to EDIT the previous
+panel instead of drawing fresh. Never attach a panel that has a mistake. Separate grids drew each panel blind and broke
+the grip, the hands and the room from cut to cut.
+
 **Brief each panel in camera language**, not stage directions: lens and distance, what is cropped, where the face sits,
 depth. Write every hand (which hand, doing what; "exactly two arms each" when two people touch). Looks carry no colour
 words on a greyscale board ("navy" printed a blue shirt). Say "no tears" and "face dry" on any hit, dizzy or sad beat:
 dizzy-after-a-slap drew tears twice. Describe only what is visible ("nobody in the doorway, only her shadow").
+
+**Checks before Sourabh sees frames (Sourabh 2026-11-03: review agents redrew tiny details nobody sees; "needed 10
+images, you will create 50"; he approves the frames himself):**
+1. **Story-logic check of `cuts.json` before drawing** (text only, no images): who each person is, can they be there,
+   would a real home look like this. Undefined people get defined first.
+2. **The drawing agent self-checks for MAJOR, visible issues only** and regenerates only those: a wrong or duplicate
+   person, wrong hand or side, a continuity or physics break a viewer would notice, an obviously wrong head size, an
+   emotion that reads wrong at phone size. No independent frame or expression review agents on art batches unless
+   Sourabh asks.
+3. **I look at the frames once** in order, then the page goes to Sourabh. He approves and names what to redo.
 
 Check each frame for four things only: the right people (each reads as their look: a bandaged or extra person fails),
 on the right sides, doing the action, with the emotion readable. Ignore wrong props, faces and clothes that drift,
@@ -83,7 +99,23 @@ Show Sourabh the sheet only (drawings on an HTML page). **Never make a video, an
 only the named cuts, rebuild, write what changed and why in `CHANGES.md`. When he says it is locked, the board is
 the brief for final voice and art: every final panel is briefed from its board frame.
 
-## Keep it rough
+## E-konte page (detailed board, on trial 2026-11-02)
+
+Inspired by the Japanese e-konte (Sourabh: "they leave only the keyframe animation, everything else is in the
+storyboard"): `konte.json` beside `cuts.json`, several panels per cut (start, each pose or face change, end), camera
+boxes and arrows as an overlay, colour-coded Action / Camera / Dialogue / Sound, time in plain seconds (length and
+start). `python3 .claude/skills/rough-board/scripts/ekonte.py <board>` -> `out/ekonte.html` (click to zoom). Keep
+the simple sheet too until he picks one. Colours and plain seconds are his asks: inspiration, not a copy of the format.
+
+## Reels: the board is the final colour art (Sourabh 2026-11-03)
+
+For @sourabh.anime reels the board is drawn directly as final colour 9:16 frames that the video reuses (one ChatGPT image
+pays once, and continuity locks once). The cheap approval steps come first, in text: the plain shot list, then the
+director plan (angles, face recipes). Before any frame: an approved colour reference sheet per character; per setup a
+clean character-free background master, then the character frames as edits on it, light matched per scene. The
+pencil rules below apply only to quick exploration boards (YouTube films, or when Sourabh asks for a rough).
+
+## Keep it rough (exploration boards only)
 
 | Board frames are | Board frames are not |
 |---|---|

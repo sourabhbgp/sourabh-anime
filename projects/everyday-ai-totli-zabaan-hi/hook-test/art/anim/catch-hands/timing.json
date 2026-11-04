@@ -1,0 +1,74 @@
+{
+ "part": "catch-hands",
+ "cut": "S1-03",
+ "fps": 30,
+ "plate": "../../final/S1-03a.png",
+ "crop_916": [
+  30,
+  0,
+  894,
+  1536
+ ],
+ "static_layers": [],
+ "chart": "K1 6, c1 3, c2 2, c3 2, c4 2, c5 3, c6 3, K2 15 = 36 (camera push ease-out over the first 15 f runs on ones over plate + layers)",
+ "drawings": [
+  {
+   "file": "01.png",
+   "id": "K1 S1-03a hands",
+   "frames": 6,
+   "ease": "",
+   "source": "key:/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-03a.png"
+  },
+  {
+   "file": "02.png",
+   "id": "c1 her hand slides",
+   "frames": 3,
+   "ease": "",
+   "source": "cell:A/body#2"
+  },
+  {
+   "file": "03.png",
+   "id": "c2 fingertips touch",
+   "frames": 2,
+   "ease": "",
+   "source": "cell:A/body#3"
+  },
+  {
+   "file": "04.png",
+   "id": "c3 half curl",
+   "frames": 2,
+   "ease": "",
+   "source": "cell:A/body#4"
+  },
+  {
+   "file": "05.png",
+   "id": "c4 curl closed",
+   "frames": 2,
+   "ease": "",
+   "source": "cell:A/body#5"
+  },
+  {
+   "file": "06.png",
+   "id": "c5",
+   "frames": 3,
+   "ease": "",
+   "source": "cell:A/body#6"
+  },
+  {
+   "file": "07.png",
+   "id": "c6",
+   "frames": 3,
+   "ease": "",
+   "source": "cell:A/body#7"
+  },
+  {
+   "file": "08.png",
+   "id": "K2 S1-03 hands",
+   "frames": 15,
+   "ease": "",
+   "source": "key:/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-03.png"
+  }
+ ],
+ "total_frames": 36,
+ "notes": "Sheet A (chat https://chatgpt.com/c/6ae88f89-c06c-83ee-93fc-b477a881b9d4). Refit: register on his body (anchors cell 1 = S1-03a, cell 8 = S1-03), same transform for hands and head. Hands alpha = skin of the cell or of the plate inside the hands box, so the plate's old hand is always covered."
+}
