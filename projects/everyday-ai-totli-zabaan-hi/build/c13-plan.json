@@ -1,0 +1,179 @@
+{
+ "_note": "Scenes 1 and 2 C13: shot 5 his best faces and one slow 1.25 zoom onto her face (his ask, overrides the half-frame rule). Scene 1 = C9. Scene 1 changes: line 1 on S1-03bL then S1-03b; K2 S1-11d, everything after +1.00 s.",
+ "fall": {
+  "start": 14.2,
+  "hit": 15.6,
+  "holds": [
+   7,
+   6,
+   6,
+   6,
+   10,
+   4,
+   3
+  ],
+  "f": {
+   "contact": 4,
+   "leave": 5
+  },
+  "g": {
+   "contact": 6,
+   "leave": 7
+  }
+ },
+ "pat_B": {
+  "contact": 7,
+  "t": 6.1,
+  "hold": 5
+ },
+ "pat_C": {
+  "contact": 7,
+  "t": 7.8,
+  "hold": 5
+ },
+ "pat_L": {
+  "contact": 7,
+  "in": 32.9,
+  "t": [
+   33.7667,
+   34.7667,
+   35.9667
+  ],
+  "holds": [
+   4,
+   5,
+   6
+  ]
+ },
+ "look": {
+  "floor": 15.6,
+  "bounce": 15.94,
+  "look_in": 18.95,
+  "xf0": 18.35,
+  "xf1": 18.68,
+  "line": 20.6,
+  "travel0": 19.82,
+  "travel1": 20.9,
+  "her": 21.95,
+  "z_push": 1.03,
+  "z_end": 1.07,
+  "pov": 16.95,
+  "z_i": 1.03
+ },
+ "shift": 3.65,
+ "dur": 56.67,
+ "door": 30.15,
+ "grade_end": 37.7,
+ "m_in": 36.5,
+ "turn": {
+  "start": 19.65,
+  "hold": 4
+ },
+ "blinks": {
+  "S1-08a": [
+   23.55
+  ],
+  "S1-13a": [
+   37.9
+  ]
+ },
+ "pat_levels": {
+  "pat3": -22,
+  "pat4": -23,
+  "pat5": -26
+ },
+ "line3_map": ".OOOO....OOOO....OOOO..OO..OOOOrrrr",
+ "s2": {
+  "join": 39.5,
+  "a": {
+   "start": 40.5,
+   "holds": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    5
+   ]
+  },
+  "b_in": 41.5,
+  "tilt": [
+   41.7,
+   43.9
+  ],
+  "c_in": 44.1,
+  "d_in": 45.7,
+  "moment": [
+   [
+    "S2-02aL",
+    47.567,
+    0.667
+   ],
+   [
+    "S2-02aM",
+    49.633,
+    0.667
+   ],
+   [
+    "S2-02aL",
+    51.1,
+    0.667
+   ]
+  ],
+  "f_in": 53.1,
+  "blink": [
+   [
+    "S2-05bG",
+    54.467
+   ],
+   [
+    "S2-05bH",
+    54.967
+   ],
+   [
+    "S2-05bG",
+    55.467
+   ],
+   [
+    "S2-05bF",
+    55.967
+   ]
+  ],
+  "blink_xf": 0.5,
+  "dips": [
+   53.1
+  ],
+  "dip_frames": 10.5,
+  "dip_depth": 0.95,
+  "peak": 51.1,
+  "out": 53.1,
+  "sync": {
+   "s2-hand": 41.2,
+   "s2-lean": 41.55,
+   "s2-br1": 41.7,
+   "s2-rail": 42.7,
+   "s2-br1b": 44.15,
+   "s2-tick": 44.9,
+   "s2-br2": 45.8,
+   "s2-br3": 49.6,
+   "s2-lie": 53.117,
+   "s2-chest": 53.217
+  },
+  "zoom": {
+   "z": 1.25,
+   "look": [
+    0.44,
+    0.4
+   ]
+  }
+ },
+ "k2": {
+  "in": 31.9,
+  "xf": 0.33
+ },
+ "a_xf": [
+  1.25,
+  1.58
+ ],
+ "s1_late": 1.0
+}

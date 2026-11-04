@@ -38,6 +38,14 @@ BOX = {
                ('Mummy', (0.00, 0.47, 0.36, 0.66), (0.03, 0.48, 0.15, 0.57), 'char')],
     'S1-09q': [('Beta', (0.40, 0.12, 0.62, 0.87), (0.55, 0.15, 0.71, 0.27), 'char'),
                ('Mummy', (0.00, 0.47, 0.36, 0.66), (0.03, 0.48, 0.15, 0.57), 'char')],
+    'S1-09W1': [('Beta', (0.37, 0.155, 0.85, 0.61), (0.47, 0.19, 0.63, 0.29), 'char'),
+               ('Mummy', (0.00, 0.48, 0.55, 0.72), (0.05, 0.49, 0.18, 0.58), 'char')],
+    'S1-09h1': [('Beta', (0.42, 0.16, 0.82, 0.87), (0.52, 0.20, 0.70, 0.30), 'char'),
+               ('Mummy', (0.00, 0.48, 0.55, 0.76), (0.04, 0.49, 0.19, 0.60), 'char')],
+    'S1-09c': [('Beta', (0.44, 0.16, 0.82, 0.87), (0.55, 0.20, 0.72, 0.30), 'char'),
+               ('Mummy', (0.00, 0.48, 0.55, 0.76), (0.04, 0.49, 0.19, 0.60), 'char')],
+    'S1-09d': [('Beta', (0.42, 0.16, 0.82, 0.87), (0.46, 0.20, 0.66, 0.30), 'char'),
+               ('Mummy', (0.00, 0.48, 0.55, 0.76), (0.04, 0.49, 0.19, 0.60), 'char')],
     # Scenes 2 and 3 (measured the same way on the gridded ekonte panels)
     'S2-02a': [('Mummy', (0.00, 0.19, 0.55, 0.68), (0.25, 0.23, 0.37, 0.35), 'char')],
     'S2-04a': [('Mummy', (0.00, 0.19, 0.55, 0.68), (0.25, 0.23, 0.37, 0.35), 'char')],
@@ -57,7 +65,7 @@ BOX = {
     'S3-10b': [('Mummy', (0.00, 0.38, 0.85, 0.82), (0.00, 0.40, 0.25, 0.58), 'char')],
     'S3-11c': [('Mummy (back of head, foreground)', (0.00, 0.38, 0.25, 1.00), None, 'ots')],
 }
-INSERT = {'S1-07f1': 'insert: her hand, the box (the drawn fall)', 'S2-01b': 'insert: her hand, the floor', 'S2-03b': 'insert: her fingertips, a tablet', 'S3-02a': 'insert: the spill',
+INSERT = {'S1-09P': 'insert: his point of view, the floor', 'S1-07g1': 'insert: her hand, the box (the drawn fall)', 'S1-04a': 'insert: her hand, his legs', 'S1-12p1': 'insert: her hand', 'S1-07f1': 'insert: her hand, the box (the drawn fall)', 'S2-01b': 'insert: her hand, the floor', 'S2-03b': 'insert: her fingertips, a tablet', 'S3-02a': 'insert: the spill',
           'S3-04a': 'insert: his phone over his shoulder', 'S3-05b': 'insert: his hand, the plug', 'S3-09a': 'insert: the socket',
           'S1-04b': 'insert: her hand, his legs', 'S1-07a': 'insert: her hand, his legs', 'S1-07Fa': 'insert: floor, his shoes',
           'S1-10c': 'insert: hands', 'S1-10e': 'insert: her hand', 'S1-12b': 'insert: her hand'}

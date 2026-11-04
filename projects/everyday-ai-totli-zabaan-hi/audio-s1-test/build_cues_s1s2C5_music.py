@@ -14,9 +14,9 @@ words); rises gently (2 s) into the empty-bed pats and again into Scene 2's reac
 Run: python3 build_cues_s1s2C5_music.py, then mix_s1test.py cues-S1S2C5M1.json (M2, M3).
 """
 import json, os, copy, sys
-V = 'C6' if 'C6' in sys.argv[1:] else 'C5'      # C6: the picture base after the wide look was dropped (-2.65 s from line 3)
+V = 'C9' if 'C9' in sys.argv[1:] else 'C8' if 'C8' in sys.argv[1:] else 'C7' if 'C7' in sys.argv[1:] else 'C6' if 'C6' in sys.argv[1:] else 'C5'      # C6: the picture base after the wide look was dropped (-2.65 s from line 3)
 HERE = os.path.dirname(os.path.abspath(__file__))
-base = json.load(open(os.path.join(HERE, f'cues-S1S2{V}.json')))
+base = json.load(open(os.path.join(HERE, f'cues-S1T{V}.json' if V in ('C7', 'C8', 'C9') else f'cues-S1S2{V}.json')))
 TRACKS = {
     'M1': ('music/tracks/indian-sad-solo-flute.m4a', 2.0, '"sad solo flute music" by PoorArtistt (Pixabay), file 0:02 on'),
     'M2': ('music/tracks/indian-one-last-meeting.m4a', 44.0, '"One Last Meeting (Flute with Piano)" by DKFILMS (Pixabay), file 0:44 on'),
@@ -39,7 +39,12 @@ TRACKS = {
 }
 SOFT = {'M6': (-15.0, -10.0), 'M7': (-15.0, -10.0)}      # (cal_level, duck under Beta) overrides
 ONLY = [a for a in sys.argv[1:] if a.startswith('M')]
-if V == 'C6':
+if V in ('C7', 'C8', 'C9'):
+    # C7, Scene 1 only: bounce + 0.30; rises into the empty-bed pats; the same level as M8 (the same file window 0:21 to 0:25
+    # at A-12, cal_src, since Scene 2's reach is not in this mix); the mix's own 1 s end fade closes it
+    PL = json.load(open(os.path.join(HERE, '..', 'build', f'{V.lower()}-plan.json')))
+    ENTRY = round(PL['look']['bounce'] + 0.30, 2); P0 = round(28.45 + PL['shift'], 2); END = PL['dur']; S2 = END + 1.35; MA = S2 + 6.05; CAL = None
+elif V == 'C6':
     # C6: enters softly on the floor shot after the bounce (his look, room only), before "Haan bhai" (16.95)
     ENTRY = 15.60; P0, S2, MA, END, CAL = 28.45, 34.60, 40.65, 45.34, [34.60, 38.65]
 else:
@@ -52,12 +57,15 @@ for k, (f, off, what) in TRACKS.items():
     if ONLY and k not in ONLY:
         continue
     c = copy.deepcopy(base)
-    c['version'] = f'S1S2{V}{k}'
+    c['version'] = f'S1T{V}{k}' if V in ('C7', 'C8', 'C9') else f'S1S2{V}{k}'
     c['music'] = {'file': f, 'file_offset': off, 't': ENTRY, 'lp': None, 'what': what, 'cal_win': CAL,
                   'cal_level': -12.0, 'width': 0.7, 'duck': {'b': -8.0, 'm': -4.0}, 'duck_in': 0.5, 'duck_out': 1.5,
                   'env': ENV, 'marks': [[ENTRY, 'music enters softly after the floor hit (3 s)'],
                                         [P0, 'rises into the empty-bed pats'], [S2, 'rises into her reach']]}
+    if V in ('C7', 'C8', 'C9'):
+        c['music']['cal_src'] = [19.0, 23.05]      # seconds after file_offset: file 0:21 to 0:25, M8's cal_win
+        c['music'].pop('cal_win')
     if k in SOFT:
         c['music']['cal_level'], c['music']['duck']['b'] = SOFT[k]
-    json.dump(c, open(os.path.join(HERE, f'cues-S1S2{V}{k}.json'), 'w'), indent=1)
+    json.dump(c, open(os.path.join(HERE, f'cues-S1T{V}{k}.json' if V in ('C7', 'C8', 'C9') else f'cues-S1S2{V}{k}.json'), 'w'), indent=1)
     print(k, f, off)

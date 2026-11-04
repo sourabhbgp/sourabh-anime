@@ -1,5 +1,10 @@
 # State
 
+## 2026-11-04 (night): reel eight, next session starts on Scene 4 (old Scene 3 discarded)
+
+- **Read `projects/everyday-ai-totli-zabaan-hi/HANDOFF.md` first.** Branch `reel/08-totli-zabaan`. Scenes 1 and 2 are not to be touched until he asks.
+  Next: the night scene, full pipeline, single-image main frames, a better time-passing idea than the clock.
+
 ## 2026-11-04: reel eight "Bai...tho" in progress (branch `reel/08-totli-zabaan`)
 
 - **Read `projects/everyday-ai-totli-zabaan-hi/HANDOFF.md` first.** Next session: Scene 1 only, from Sourabh's

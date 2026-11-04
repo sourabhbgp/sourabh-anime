@@ -1,3 +1,101 @@
+# C17 (Scenes 1, 2, 3, one render) (2026-11-04): `render/s1-test-C17.mp4` (83.70 s); C16 kept
+
+Scene 3 on the director's 14 shots, 33.80 s (`build/c17-plan.json`, `_s3b()`). S3-20a/b swapped on `states/beta-5-ohho.json`; her call on `states/mummy-s3-call.json` (S3-10a/b sets, stops 0.15 s after his line starts). Tilt on the tall plate ends on the plate's plug, S3-05b cuts in as a new close.
+Music file `media/music/s1s3-c17-in-this-moment.wav`: file 0:02 to 0:38, silence, 0:38 on from 74.00. Rebuild `bash build/s1test_c17.sh`.
+
+# C16 (Scenes 1, 2, 3, one render) (2026-11-04): `render/s1-test-C16.mp4` (69.25 s); C15 kept
+
+Scene 3 from 49.90 (`build/c16-plan.json` s3; shots in `_s3()`; clock hands are SVG per frame). Line 1 head turn S1-03t1..t6 from 1.27 on 2-frame holds, mouths forced closed either side. Moment sharpness: layers with an opacity tween were rastered
+at the start zoom; fixed with 2160 px layout and will-change on those layers (Laplacian 440 to 830 at 46.0). Blink steps, no crossfade. "roz ka" lifted 2.5 dB (take 1.76 to 2.12, `ride` in the mixer).
+Final stage: gain to -13.9, limiter 0.78. -15.2 LUFS, true peak -1.8 dBTP in the MP4. Beat S3-10a to 10b is a hard cut on the hard pat (a crossfade doubled her arm and head).
+
+# C15 (Scenes 1 and 2, one render) (2026-11-04): `render/s1-test-C15.mp4` (49.90 s); C14 kept
+
+Sourabh on C14: Scene 2 starts on the reach (S2-04aF), no floor or arm. Grade stays through shot M and drops on the hard cut at 39.50. Tilt travel halved; moment 5.20 s, last L clear about 1 s; fade through dark 12 frames each way.
+Repainted windows and mouth-repaired L, M in. Rebuild `bash build/s1test_c15.sh`; times `build/c15-plan.json`.
+
+# C14 (Scenes 1 and 2, one render) (2026-11-04): `render/s1-test-C14.mp4` (51.00 s); C13 kept
+
+Sourabh on C13: Scene 2 shorter (11.5 s), her sad face must read. Grade fades back out 39.50 to 41.00. Moment: L, M, L, zoom 1.30 to 1.80, exported at 2160 px across for sharpness.
+Line 1: hard swap at 1.30. K to K2: hard cut, creak before it. Rebuild `bash build/s1test_c14.sh`; times `build/c14-plan.json`.
+
+# C13 (Scenes 1 and 2, one render) (2026-11-04): `render/s1-test-C13.mp4` (56.67 s); C12 kept
+
+Sourabh on C12: line 1 opens on S1-03bL (he looks at her, own mouth set), 10-frame fade to S1-03b at 1.25 to 1.58; soft creak at 30.15 (`fx-door-creak-open.wav`, no thud), new K2 S1-11d
+at 31.90, everything after +1.00 s; shot 5 F, L, M, L with one zoom 1.00 to 1.25, anchor (0.44, 0.40). Rebuild `bash build/s1test_c13.sh`; times `build/c13-plan.json`.
+
+# C12 (Scenes 1 and 2, one render) (2026-11-04): `render/s1-test-C12.mp4` (53.90 s); C11 kept
+
+Sourabh on C11: too many frames killed the emotion. Scene 2 is six shots, long holds: h1, arm, S2-04aF with the tilt, S2-03b, THE MOMENT (02aF, 02aI, 02aK on 20-frame
+crossfades, one push to 1.05), one fade through dark at 50.33 into S2-05bF with one slow blink. Rebuild `bash build/s1test_c12.sh`; times `build/c12-plan.json`.
+
+# C11 (Scenes 1 and 2, one render) (2026-11-04): `render/s1-test-C11.mp4` (54.10 s); C10 kept
+
+Scene 1 = C9. Dark dips (8 frames down, 8 up, 92 %, cut under them) at 44.30, 49.70 and 50.90; the 49.70 one replaces the K to 04bF crossfade, whose midpoint
+showed two faces and two hands. Beat 7 is 3.60 s: F, H, I, J, K. Beat 8 is 1.20 s: 04bF, 04bG. Beat 9 to 10: 05aF, G, H, hard cut on closed eyes to 05bH, G, F.
+Rebuild `bash build/s1test_c11.sh`; times `build/c11-plan.json`. -17.0 LUFS whole file (Scene 1 keeps C9's gain), true peak -2.6 dBTP.
+
+# C10 (Scenes 1 and 2, one render) (2026-11-04): `render/s1-test-C10.mp4` (52.90 s); C9 kept
+
+Scene 1 = C9. Scene 2 = ten beats on the same timeline, existing frames plus the arm set S2-01h. Rebuild `bash build/s1test_c10.sh`; times
+`build/c10-plan.json`; cues `audio-s1-test/build_cues_s1s2C10.py` (Scene 1 cues + C6 Scene 2 foley at the picture events, long fan and street).
+Final gain stays C9's +1.6 dB so Scene 1 is unchanged: -16.8 LUFS whole file, true peak -2.6 dBTP. Music lifted on the peak because the track dips at file 0:32.
+
+# C9 (Scene 1 only, music in) (2026-11-04): `render/s1-test-C9.mp4` (38.50 s); C8 kept
+
+Sourabh on C8: the squeezed bed in 09c/09d is wrong; after the fall his point of view, then a wide with both faces. Rebuild `bash build/s1test_c9.sh`;
+times `build/c9-plan.json`. New: P 16.95 (`S1-09P`, phone screen warmed in the build, push 1.00 to 1.04); I 18.95 (W1 held, W2 from 19.65 on 4 frame holds,
+W8 at 20.45, line 3 at 20.60, one push 1.00 to 1.03, left edge fixed, no travel); H 21.95; everything after +1.00 s from C8. Music stays at 16.24.
+Line 3 mouth by hand per frame (`line3_map`): closed and open, open never over 4 frames, round only on "hoon". Line 1: closed mouth baked into
+the plate. Pats in L -22, -23, -26 (pat3 raised to keep the decay). Pat at 7.80 audible again (it fell after its own tail fade in C8).
+QA: black 0, flash 0, dropout 0, -15.0 LUFS, -2.6 dBTP; Beta 0.46 to 0.47 of the height (pass); S1-05b face 0.26 as before.
+
+# C8 (Scene 1 only, music in) (2026-11-04): `render/s1-test-C8.mp4` (37.50 s); C7 kept
+
+After the C7 reviews (`review/qa-C7-independent.md`, `review/taste-C7.md`). Rebuild `bash build/s1test_c8.sh`; times `build/c8-plan.json`.
+- `snap()` rounds down: drawings play on exact holds (measured). Pats: holds 5 (B, C), 4/5/6 (L, the hand tires with the sound); sounds on p7 at
+  6.10, 7.80, 31.77, 32.77, 33.97. Plate push: 04b 0.90 s, hard cut to p1 at 5.10. Fall holds 7,6,6,6,10,4,3, rattle 15.37.
+- 3 % eased push on the B hold, H, M. Travel in I ends at 1.07. S1-09h1..h8 replace 09c and the crossfade: h1 held 16.95 to 18.45,
+  turn on 4 frame holds, into 09d at 19.40; line 3 and everything after +0.60 s (Sourabh's coordinator call).
+- Line 3 mouth: open only on runs of 4 frames or more, otherwise round; slight goes to closed, so the lips meet on the dips.
+- Line 1 has its own S1-03b mouths. Blinks 08a at 22.55, 13a at 35.90, inside the kb layer. S1-06Rb none.
+- The render lowered the audio about 0.7 dB in one build and the AAC added about 1.6 dB on the clack, so the final stage is gain to -14.3 and a -2.8 dBFS limiter.
+
+# C7 (Scene 1 only, music in) (2026-11-04): `render/s1-test-C7.mp4` (35.30 s); C6 kept
+
+Rebuild: `bash build/s1test_c7.sh` (cues, mix, final level, picture, `hyperframes render --quality high`, QA). Sync plan (contact
+frames, look times): `build/c7-plan.json`, read by the builder and the cues. Mix -> `audio-s1-test/mix-S1TC7M8-final.wav`, which is
+the render's own audio (no remux).
+
+| Shot | In | Len | Picture | Move | Sound |
+|---|---|---|---|---|---|
+| A | 0.00 | 3.25 | S1-03b | line 1 travel, as C6 | line 1 at 0.15 |
+| B | 3.25 | 3.45 | 04a, 04b at 4.20, hard cut to S1-04p1 at 4.70 (a crossfade showed two hands), p1..p8 on twos | still | scrape 4.20, pat 5.10 = p7 |
+| C | 6.70 | 2.70 | 05 clean plate, S1-05p1..p8 from 7.20, her flap on top of them | still | pat 7.60 = p7 |
+| D | 9.40 | 4.15 | S1-06Rb | line 2 travel, as C6 | line 2 at 9.40 |
+| F | 13.55 | 2.05 | S1-07g1..g8: g2 14.20 to g8 15.43, holds 7,6,6,6,6,6,5 frames, 1.4 s | still | rustle 14.23, knock 15.03 = g6, rattle 15.23 = g7 |
+| G | 15.60 | 1.35 | 07Fa, 07Fb at 15.94 | still | THE HIT 15.60 hard cut; music in 16.24 (bounce + 0.30), 3 s fade |
+| I | 16.95 | 3.40 | S1-09c, crossfade 18.35 to 18.68 (10 frames), S1-09d with flap | 1.00 to 1.04 sine, 16.95 to 19.22, then 1.04 to 1.12 power2 to 20.30; left edge fixed, so her face never leaves | line 3 at 19.00, on him; the travel starts 0.22 s after |
+| H | 20.35 | 3.00 | S1-08a | still | "Yahan toh roz ka yahi hai" |
+| J | 23.35 | 4.95 | S1-10c, drawn release 26.45 to 27.85 | tilt as C6, +2.05 | button 23.67, line 4 23.86 |
+| K | 28.30 | 2.00 | S1-11c | pull as C6 | door 28.55 |
+| L | 30.30 | 2.00 | S1-12p1..p8, cycle looped p1 to p7, on twos | still | pats 30.80, 31.22, 31.65 = p7; music rises from 30.50 |
+| M | 32.30 | 3.00 | S1-13a | still | room and music fade 34.30 to 35.30 |
+
+Beyond the brief: L comes in 0.20 s earlier than C6 + 2.05 (K 2.00, was 2.20), so the first pat has its 0.4 s lift inside the shot;
+the 04b hold is 0.50 s (was 0.90) because the lift must fit before the pat at 5.10; S1-05b's comic mark is gone from
+the first frame (the clean pat plate is used for the whole shot); the final limiter is -2.2 dBFS (was -1.9: the AAC gave -1.3 dBTP).
+The end fade uses drawn knots (0, -7, -18, -70 dB over the last 1 s): a plain 0 to -80 dB fade was gone in 0.4 s.
+QA (final render, `hyperframes render --quality high`, audio inside the render, no remux): 35.30 s, 1080x1920, 30 fps; black 0, flash 0;
+dropout scan flags frames 147 to 149 (the pat's quick drawings, hand present in each: false hit); -15.0 LUFS, true peak -2.1 dBTP; every
+word of lines 1 to 4 heard dry, mix, mono, phone; nothing under 1.2 s. Mouth strip of line 3 every frame: `build/qa-s1test-C7/mouth-strip-line3.jpg`,
+closed before the line and after "hoon", no seam. Moves at 5 fps: `build/qa-s1test-C7/moves/`. Size: Beta in shot I is 0.71 to 0.80 of the height
+(FAIL against 0.55: full figure in the approved plate); S1-05b face 0.26, as C6.
+Open: S1-12p redraws the button and cord a little per frame (a small wobble); no tablet strip in S1-07g or S1-09c/d, though it is on
+the tray in 03 to 05, 08a, 12 and 13; 09c's eyes may read as on the phone. Not judged by ear or in real-time play.
+Music file is `media/music/candidates/in-this-moment.mp3`, not in `music/`. Level: calibrated on the same file window as M8 (0:21 to 0:25
+at A-12, `cal_src` in the mixer), since Scene 2's reach is not in this mix.
+
 # C6 (Scenes 1 and 2) and the music variants (2026-11-04): `render/s1-test-C6.mp4` (33.25 s), `render/s1-s2-C6.mp4`
 # (45.34 s), `render/s1-s2-C6-M1.mp4`, `-M2.mp4`, `-M3.mp4`; C5 kept
 

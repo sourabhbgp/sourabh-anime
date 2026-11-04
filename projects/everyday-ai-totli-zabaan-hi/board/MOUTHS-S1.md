@@ -70,7 +70,9 @@ the mouth PNG at (x, y) of the 3x plate (or at box / 3 on board/ekonte scale).
 | S1-06a | closed, slight, open, round | Beta line 2; rescued set (head redrawn by ChatGPT), check.png clean, no doubled nose |
 | S1-06b | closed, slight, open, round | the same 06a mouths placed on 06b's own crop (box 687,480,264) |
 | S1-09b | closed, slight, open, round | Beta line 3 "Haan bhai, aa raha hoon!" |
-| S1-03a, S1-09M, S1-11b | none yet | face crops only (`face.png`, `box.json`); M6 not drawn |
+| S1-03a, S1-09M | closed, slight, open, round | M6 drawn 2026-11-04 (`chatgpt/mouths-s1/M6-03a-09M.png`) |
+| S1-03b | closed, slight, open, round | own set: the S1-03b plate holds the S1-09M face, not the 03a face, so the 03a set lands off the mouth. 09M cells aligned to 03b's crop (box 806,617,153) |
+| S1-11b | none yet | face crop only; not on M6 |
 
 Not done or weak: 13b breath and be lose most of her half smile (tremble keeps a trace): use `rest` or `tremble` on 13b.
 S1-03b should reuse the S1-03a set once it exists.

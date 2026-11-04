@@ -22,18 +22,18 @@ sys.path.insert(0, HERE)
 import render_s1s3 as R
 
 PRJ = R.PRJ
-VAR = next((x for x in sys.argv[1:] if x in ('A', 'B', 'A2', 'B2', 'C', 'C2', 'C3', 'C4', 'C5', 'C6')), 'B2')
+VAR = next((x for x in sys.argv[1:] if x in ('A', 'B', 'A2', 'B2', 'C', 'C2', 'C3', 'C4', 'C5', 'C6', 'C7', 'C8', 'C9', 'C10', 'C11', 'C12', 'C13', 'C14', 'C15', 'C16', 'C17')), 'B2')
 PASS2 = VAR.endswith('2') or VAR.startswith('C')
 VID = os.path.join(PRJ, f'video-s1test-{VAR}')
 IMG = os.path.join(VID, 'assets/img'); AUD = os.path.join(VID, 'assets/audio')
 CLEAN = os.path.join(HERE, 'up-clean')
-WAV = os.path.join(PRJ, f'audio-s1-test/mix-S1T{VAR}.wav')
+WAV = os.path.join(PRJ, f'audio-s1-test/mix-S1S2{VAR}M8-final.wav' if VAR in ('C10', 'C11', 'C12', 'C13', 'C14', 'C15', 'C16', 'C17') else f'audio-s1-test/mix-S1T{VAR}M8-final.wav' if VAR in ('C7', 'C8', 'C9') else f'audio-s1-test/mix-S1T{VAR}.wav')
 SID = 's1test'
 FPS = 30
-DUR = {'A': 30.25, 'B': 33.00, 'A2': 32.50, 'B2': 32.50, 'C': 33.90, 'C2': 34.85, 'C3': 35.30, 'C4': 37.70, 'C5': 35.90, 'C6': 33.25}[VAR]
-GRADE_END = {'A': 28.6, 'B': 30.5, 'A2': 30.5, 'B2': 30.5, 'C': 31.9, 'C2': 32.85, 'C3': 33.30, 'C4': 35.70, 'C5': 34.10, 'C6': 31.45}[VAR]     # the dim and cool settles on the half smile
+DUR = {'A': 30.25, 'B': 33.00, 'A2': 32.50, 'B2': 32.50, 'C': 33.90, 'C2': 34.85, 'C3': 35.30, 'C4': 37.70, 'C5': 35.90, 'C6': 33.25, 'C7': 35.30, 'C8': 37.50, 'C9': 38.50, 'C10': 52.90, 'C11': 54.10, 'C12': 53.90, 'C13': 56.67, 'C14': 51.00, 'C15': 49.90, 'C16': 69.25, 'C17': 83.70}[VAR]
+GRADE_END = {'A': 28.6, 'B': 30.5, 'A2': 30.5, 'B2': 30.5, 'C': 31.9, 'C2': 32.85, 'C3': 33.30, 'C4': 35.70, 'C5': 34.10, 'C6': 31.45, 'C7': 33.50, 'C8': 35.70, 'C9': 36.70, 'C10': 36.70, 'C11': 36.70, 'C12': 36.70, 'C13': 37.70, 'C14': 37.70, 'C15': 37.70, 'C16': 37.70, 'C17': 37.70}[VAR]     # the dim and cool settles on the half smile
 K = 4.0 / 3.0                                  # assets at 1440x2560
-DOOR = {'C': 25.35, 'C2': 26.30, 'C3': 26.75, 'C4': 29.15, 'C5': 29.15, 'C6': 26.50}.get(VAR) or (23.95 if PASS2 else 23.45)               # the door creak: the grade starts to dim and cool here
+DOOR = {'C': 25.35, 'C2': 26.30, 'C3': 26.75, 'C4': 29.15, 'C5': 29.15, 'C6': 26.50, 'C7': 28.55, 'C8': 29.15, 'C9': 30.15, 'C10': 30.15, 'C11': 30.15, 'C12': 30.15, 'C13': 30.15, 'C14': 30.15, 'C15': 30.15, 'C16': 30.15, 'C17': 30.15}.get(VAR) or (23.95 if PASS2 else 23.45)               # the door creak: the grade starts to dim and cool here
 LIP = os.path.join(PRJ, 'video-lip', 'mouths')
 
 # ---------------------------------------------------------------- shots (mix seconds of mix-S1T.wav)
@@ -42,7 +42,7 @@ LIP = os.path.join(PRJ, 'video-lip', 'mouths')
 # Built on docs/research/camera-and-cutting.md "Rules for our reels" (Sourabh, 2026-11-03): camera still except two
 # slow pushes on a realisation (her shame, the half smile); cut on a new thought; straight cuts (continuous time);
 # lengths varied, quick before the hurt, then two long holds; 4 setups reused.
-DISS = 0.17                                    # unused now: every join is a straight cut (no time passes)
+DISS = 0.33 if VAR in ('C10', 'C11', 'C12', 'C13', 'C14', 'C15', 'C16', 'C17') else 0.17          # C10: Scene 2's pose changes between shots (10 frames); else unused, every join is a straight cut
 SHOTS_A = [   # version A: the coordinator's original brief (gentle push on every shot). Joins: straight cuts (the brief's
               # other option): 0.17 s dissolves were built first and their midpoints laid a plate over her face (QA)
     ('A', 'S1-06R', 0.00, [('S1-06Ra', 0, 0)], 1.30, (0.36, 0.40), 1.00, 1.04, None, 'cut',
@@ -417,15 +417,261 @@ SHOTS_C6 = _c6()
 CAM_C6 = {'A': CAM_C5['A'], 'D': CAM_C5['D'],
           'I': (1.20, (0.60, 0.40), (0.40, 0.55), 17.05, 18.20),
           'J': (1.20, (0.60, 0.40), (0.40, 0.58), round(CAM_C5['J'][3] + C6_SHIFT, 2), round(CAM_C5['J'][4] + C6_SHIFT, 2))}
+# C7 (2026-11-04, Sourabh approved): (1) his new look after the floor: S1-09c (he looks down at the box, irritated, no line)
+# then S1-09d (he looks at her), a 10 frame crossfade under one slow push, room registered (build/fall/make_beta_look_09d.py);
+# "Haan bhai, aa raha hoon!" on S1-09d with flap, the camera travels after the line has started, anchored on the left edge so
+# her face never leaves; (2) drawn pats and the fall by name (S1-04p, S1-05p, S1-12p, S1-07g), falling back to the C6 panels;
+# the fall's drawn motion 1.4 s, paced like the finger release; (3) music M8. Times: build/c7-plan.json.
+C7P = json.load(open(os.path.join(HERE, {'C8': 'c8-plan.json', 'C9': 'c9-plan.json', 'C10': 'c10-plan.json', 'C11': 'c11-plan.json', 'C12': 'c12-plan.json', 'C13': 'c13-plan.json', 'C14': 'c14-plan.json', 'C15': 'c15-plan.json', 'C16': 'c16-plan.json', 'C17': 'c17-plan.json'}.get(VAR, 'c7-plan.json'))))
+def have_set(prefix, n=8, single=False):
+    """all n frames of a drawn set exist in board/ekonte: upscale what is missing (x3, as every panel) and return the names"""
+    names = [prefix] if single else [f'{prefix}{i}' for i in range(1, n + 1)]
+    if not all(os.path.exists(R.src_path(p)) for p in names):
+        return None
+    for p in names:
+        if not os.path.exists(R.up_path(p)):
+            import subprocess
+            subprocess.run(['./realesrgan-ncnn-vulkan', '-i', R.src_path(p), '-o', R.up_path(p), '-m', 'models',
+                            '-n', 'realesr-animevideov3-x3', '-s', '3'], cwd=os.path.expanduser('~/tools/realesrgan'),
+                           check=True, capture_output=True)
+    return names
+def snap(t):
+    # rounded DOWN to 3 decimals: 4.767 falls after frame time 4.76667, so that drawing landed one frame late (QA on C7)
+    import math
+    return math.floor(round(t * FPS) / FPS * 1000) / 1000
+def pat_seq(names, plan, t):
+    """one pat: the set on holds of plan['hold'] frames, its contact frame landing on t"""
+    h = plan['hold']; f = round(t * FPS)
+    return [(p, snap((f - (plan['contact'] - 1 - i) * h) / FPS), 0.0) for i, p in enumerate(names)]
+def fall_panels():
+    g = have_set('S1-07g')
+    names = g or [p for p, _ in FALL]
+    land = round(C7P['fall']['start'] * FPS); out = [(names[0], 0, 0.0)]
+    for p, hold in zip(names[1:], C7P['fall']['holds']):
+        out.append((p, snap(land / FPS), 0.0)); land += hold
+    return out, ('g' if g else 'f')
+def fall_time(key):
+    panels, s = fall_panels()
+    return panels[C7P['fall'][s][key] - 1][1]
+def _c7():
+    by = {sh[0]: sh for sh in SHOTS_C6}
+    L = C7P['look']; S = C7P['shift']
+    b = by['B']; p4 = have_set('S1-04p')
+    if p4:      # 04b to p1 is a hard cut: a 4-frame crossfade showed two hands (plate rim and bed)
+        sq = pat_seq(p4, C7P['pat_B'], C7P['pat_B']['t'])
+    B = b if not p4 else b[:3] + ([x for x in b[3] if x[0] != 'S1-04c'] + sq,) + b[4:]
+    c = by['C']; p5 = have_set('S1-05p')
+    C = c if not p5 else c[:3] + (c[3] + pat_seq(p5, C7P['pat_C'], C7P['pat_C']['t']),) + c[4:]
+    panels, _ = fall_panels(); f = by['F']
+    F = f[:3] + (panels,) + f[4:10] + ('the fall, drawn: her pat lands on the box and knocks it off the tray, 1.4 s, paced like the '
+                                       'finger release',)
+    out = [by['A'], B, C, by['D'], F]
+    out.append(('G', 'S1-07F', L['floor'], [('S1-07Fa', 0, 0), ('S1-07Fb', L['bounce'], 0.0)], 1.00, (0.5, 0.5), 1.00, 1.00, None,
+                'cut', 'THE HIT (hard cut on the land), the bounce, a short floor hold'))
+    out.append(('I', 'S1-09L', L['look_in'], [('S1-09c', 0, 0), ('S1-09d', L['xf1'], round(L['xf1'] - L['xf0'], 2))], 1.00, (0.5, 0.5),
+                1.00, 1.00, None, 'cut', 'WIDE, both in frame: he looks down at the box, irritated; crossfade under the slow push to '
+                'his look at her; line 3 starts on him (flap), then the camera travels to her'))
+    out.append(('H', 'S1-08', L['her'], [('S1-08a', 0, 0)], 1.00, (0.5, 0.5), 1.00, 1.00, None, 'cut',
+                'her shame on "Yahan toh roz ka yahi hai", then the room'))
+    for k in ('J', 'K', 'L', 'M'):
+        sh = by[k]
+        panels = [(p, round(l + S, 2) if l else 0, x) for p, l, x in sh[3]]
+        if k == 'L':
+            p12 = have_set('S1-12p')
+            if p12:      # p1 down, p4 up, p7 down (the contact), p8 settled: the cycle loops from p7 straight into the next lift
+                pl = C7P['pat_L']; panels = [(p12[0], 0, 0.0)]; ts = pl['t']
+                for n, t in enumerate(ts):
+                    panels += pat_seq(p12, dict(pl, hold=pl['holds'][n] if 'holds' in pl else pl['hold']), t)[1:(8 if n == len(ts) - 1 else 7)]
+                out.append((sh[0], sh[1], pl['in'], panels) + sh[4:10] + (sh[10],))
+                continue
+        a_ = C7P['m_in'] if k == 'M' and 'm_in' in C7P else round(sh[2] + S, 2)
+        out.append((sh[0], sh[1], a_, panels) + sh[4:10] + (sh[10],))
+    if VAR in ('C8', 'C9', 'C10', 'C11', 'C12', 'C13', 'C14', 'C15', 'C16', 'C17'):      # slow 3 % eased push on the held shots (kb scale: every drawing and blink stays locked to the one layer)
+        for i, x in enumerate(out):
+            if x[0] == 'B':
+                out[i] = x[:6] + (1.00, 1.03, 6.70) + x[9:]
+            if x[0] in ('H', 'M'):
+                out[i] = x[:6] + (1.00, 1.03, None) + x[9:]
+        if VAR in ('C13', 'C14', 'C15', 'C16', 'C17'):     # Sourabh on C12: he looks at her for the first phrase; he leaves: the empty doorway
+            if have_set('S1-03bL', 1, single=True):
+                a_ = out[0]; x0, x1 = C7P['a_xf']
+                out[0] = a_[:3] + ([('S1-03bL', 0, 0.0), ('S1-03b', x1, round(x1 - x0, 2))],) + a_[4:]
+                t6 = have_set('S1-03t', 6) if VAR in ('C16', 'C17') else None
+                if t6:      # his head turn as drawings, closed mouth, in the gap between the sentences
+                    T = C7P['turn03']; f = round(T['start'] * FPS); pn = [('S1-03bL', 0, 0.0)]
+                    for p_, h_ in zip(t6, T['holds']):
+                        pn.append((p_, snap(f / FPS), 0.0)); f += h_
+                    pn.append(('S1-03b', snap(f / FPS), 0.0))
+                    out[0] = a_[:3] + (pn,) + a_[4:]
+            if have_set('S1-11d', 1, single=True):
+                ki = next(i for i, x in enumerate(out) if x[0] == 'K')
+                out.insert(ki + 1, ('K2', 'S1-11d', C7P['k2']['in'], [('S1-11d', 0, 0.0)], 1.00, (0.5, 0.5), 1.00, 1.02, None, 'cut' if VAR in ('C14', 'C15', 'C16', 'C17') else 'diss',
+                                    'he has gone: the empty doorway, the door still open'))
+        ti = next(i for i, x in enumerate(out) if x[0] == 'I')
+        h9 = have_set('S1-09h')
+        if h9:           # his head turn as drawings, no dissolve: hold h1, h2 to h8 on 4 frame holds, into 09d
+            f = round(C7P['turn']['start'] * FPS); pn = [(h9[0], 0, 0.0)]
+            for p in h9[1:]:
+                pn.append((p, snap(f / FPS), 0.0)); f += C7P['turn']['hold']
+            pn.append(('S1-09d', snap(f / FPS), 0.0))
+            out[ti] = out[ti][:3] + (pn,) + out[ti][4:]
+    if VAR in ('C9', 'C10', 'C11', 'C12', 'C13', 'C14', 'C15', 'C16', 'C17'):      # his point of view after the floor, then the head turn at full frame, no travel; W art when it exists, else h art
+        L_ = C7P['look']; ti = next(i for i, x in enumerate(out) if x[0] == 'I')
+        pov = 'S1-09P' if have_set('S1-09P', 1, single=True) else 'S1-07Fb'
+        out.insert(ti, ('P', 'S1-09Pv', L_['pov'], [(pov, 0, 0)], 1.00, (0.5, 0.5), 1.00, 1.04, None, 'cut',
+                        'his point of view: the fallen box and tablets, very slow push'))
+        w = have_set('S1-09W')
+        if w:
+            f = round(C7P['turn']['start'] * FPS); pn = [(w[0], 0, 0.0)]
+            for p in w[1:]:
+                pn.append((p, snap(f / FPS), 0.0)); f += C7P['turn']['hold']
+            out[ti + 1] = out[ti + 1][:3] + (pn,) + out[ti + 1][4:]
+    return out
+def seq(names, plan):
+    """a drawn set: names[0] held, the rest from plan['start'] on plan['holds'] frames"""
+    f = round(plan['start'] * FPS); out = [(names[0], 0, 0.0)]
+    for p, h in zip(names[1:], plan['holds'] + [plan['holds'][-1]]):
+        out.append((p, snap(f / FPS), 0.0)); f += h
+    return out
+def _s2():
+    """Scene 2 on the same timeline as Scene 1 (C10): one composition, one render. Existing frames, only the arm is a drawn set.
+    Pose changes crossfade 10 frames; hard cuts only into the reach and into 03a"""
+    P = C7P['s2']; X = 0.33
+    for p in ('S2-02b', 'S2-03a', 'S2-03b', 'S2-04aF', 'S2-02aF', 'S2-02aG', 'S2-04bF', 'S2-05aF', 'S2-05bF', 'S2-05bG', 'S2-05bH'):
+        assert have_set(p, 1, single=True), p
+    S = lambda n, a, fr, z, join, beat, mend=None: (n, n, a, fr, 1.00, (0.5, 0.5), z[0], z[1], mend, join, beat)
+    if VAR in ('C12', 'C13', 'C14', 'C15', 'C16', 'C17'):     # few frames, long holds (Sourabh): the emotion needs time on one face
+        return ([] if VAR in ('C15', 'C16', 'C17') else [S('S2a', P['join'], seq(have_set('S2-01h'), P['a']), (1.00, 1.00), 'cut', 'the empty floor, then her arm lowers over the edge')]) + [
+                S('S2b', P['b_in'], [('S2-04aF', 0, 0.0)], (1.10, 1.10), 'cut', 'the reach, her fighting face; slow eased tilt from her face to the tablets'),
+                S('S2c', P['c_in'], [('S2-03b', 0, 0.0)], (1.00, 1.02), 'cut', 'her fingers, short of the tablet'),
+                S('S2d', P['d_in'], [(P.get('first', 'S2-02aF'), 0, 0.0)] + [({'S2-02aL': 'S2-02aK', 'S2-02aM': 'S2-02aI'}.get(p, p) if not have_set(p, 1, single=True) else p, t, x) for p, t, x in P['moment']], (1.00, 1.05), 'cut', 'THE MOMENT: one slow push; her face, eyes shut, red eyes and sunk'),
+                S('S2f', P['f_in'], [('S2-05bF', 0, 0.0)] + [(p, t, P['blink_xf']) for p, t in P['blink']], (1.00, 1.03), 'cut', 'through dark: one face, one slow blink; room and music fade on her face')]
+    if VAR == 'C11':
+        ok = lambda p: have_set(p, 1, single=True)
+        d = [('S2-04aF', 0, 0.0), ('S2-02aF', round(P['d_peak'] + X / 2, 3), X)] + [(p, t, X) for p, t in P['peak_seq'] if ok(p)]
+        bl9 = all(ok(p) for p, _ in P['blink9'])       # the blink hides the head difference: closed 05a, hard cut to closed 05b
+        f = [('S2-05aF', 0, 0.0)] + ([(p, t, 0.17) for p, t in P['blink9']] + [('S2-05bH', P['b10'], 0.0)] + [(p, t, X) for p, t in P['open10']]
+                                     if bl9 else [('S2-05bF', P['b10'], X)])
+        e = [('S2-04bF', 0, 0.0)] + ([('S2-04bG', P['e_g'], X)] if ok('S2-04bG') else [])
+        return [S('S2a', P['join'], seq(have_set('S2-01h'), P['a']), (1.00, 1.00), 'cut', 'the empty floor, then her arm lowers over the edge'),
+                S('S2b', P['b_in'], [('S2-02b', 0, 0.0)], (1.10, 1.10), 'cut', 'the reach; eased tilt'),
+                S('S2c', P['c_in'], [('S2-03a', 0, 0.0), ('S2-03b', P['c_xf'][1], round(P['c_xf'][1] - P['c_xf'][0], 2))], (1.00, 1.02), 'cut', 'her fingers, short of the tablet'),
+                S('S2d', P['d_in'], d, (1.00, 1.00), 'cut', 'through a dip: she fights; the peak: slow blink, red rims, her head sinks'),
+                S('S2e', P['e_in'], e, (1.00, 1.015), 'cut', 'through a dip (a crossfade showed two faces): eyes shut, she gives up'),
+                S('S2f', P['f_in'], f, (1.00, 1.04), 'cut', 'through a dip: she lies back; a blink hides the change to the last face; room and music fade on her face')]
+    d = [('S2-04aF', 0, 0.0), ('S2-02aF', round(P['d_peak'] + X / 2, 3), X)] + [(p, round(t + P['tremble_xf'], 3), P['tremble_xf']) for t, p in P['tremble']]
+    f = [('S2-05aF', 0, 0.0), ('S2-05bF', round(P['g_at'] + X / 2, 3), X)] + [(p, round(t + P['breath_xf'] / 2, 3), P['breath_xf']) for t, p in P['breath']]
+    return [S('S2a', P['join'], seq(have_set('S2-01h'), P['a']), (1.00, 1.00), 'cut', 'the empty floor, then her arm lowers over the edge'),
+            S('S2b', P['b_in'], [('S2-02b', 0, 0.0)], (1.10, 1.10), 'cut', 'the reach; eased tilt'),
+            S('S2c', P['c_in'], [('S2-03a', 0, 0.0), ('S2-03b', P['c_xf'][1], round(P['c_xf'][1] - P['c_xf'][0], 2))], (1.00, 1.02), 'cut', 'her fingers, short of the tablet'),
+            S('S2d', P['d_in'], d, (1.00, 1.00), 'diss', 'she fights, then the peak of helplessness: the tiny lip tremble, 3 % push'),
+            S('S2e', P['e_in'], [('S2-04bF', 0, 0.0)], (1.00, 1.015), 'diss', 'eyes shut, she gives up'),
+            S('S2f', P['f_in'], f, (1.00, 1.04), 'diss', 'she lies back, then the slow blink and calming breath; room and music fade on her face')]
+def _s3b():
+    """C17: the director's 14 shots (board/DIRECTOR-S3-v2.md, the coordinator's table wins). Missing art is skipped until it lands"""
+    P = C7P['s3']; ok = lambda p: have_set(p, 1, single=True)
+    S = lambda n, a, fr, z, beat, mend=None: (n, n, a, [x for x in fr if ok(x[0])] or [('S3-01a', 0, 0.0)], 1.00, (0.5, 0.5), z[0], z[1], mend, 'cut', beat)
+    hand = [('S3-02t1', 0, 0.0)]
+    f = round(P['t_rest'] * FPS)
+    for p in ('S3-02t2', 'S3-02t3', 'S3-02t4'):
+        hand.append((p, snap(f / FPS), 0.0)); f += P['t_reach_hold']
+    half = (round(P['tremble'] * FPS) + round(P['lift'] * FPS)) // 2; i = 0
+    while f < round(P['lift'] * FPS):      # about 5 Hz on 3 frame holds; the two small drawings first, all four near the end
+        seq_ = ('S3-02t5', 'S3-02t6') if f < half else ('S3-02t5', 'S3-02t7', 'S3-02t6', 'S3-02t8')
+        hand.append((seq_[i % len(seq_)], snap(f / FPS), 0.0)); f += P['tremble_hold']; i += 1
+    f = round(P['lift'] * FPS)
+    for p, h in zip(('S3-02h1', 'S3-02h4', 'S3-02h5', 'S3-02h6', 'S3-02h7', 'S3-02h8'), P['lift_holds'] + [0]):
+        hand.append((p, snap(f / FPS), 0.2 if p == 'S3-02h1' else 0.0)); f += h      # the hand moves to the glass: a short dissolve
+    j5 = json.load(open(os.path.join(LIP, 'states', 'beta-5-ohho.json'))); t0_ = P['voices']['b5'] - j5['onset']
+    flap20 = [('S3-20b', 0, 0.0)]; cur = 0
+    for k_, v_ in enumerate(j5['states']):
+        tt = t0_ + k_ / FPS
+        if P['ohho'] < tt < P['shame'] - 0.05 and v_ != cur:
+            flap20.append(('S3-20a' if v_ else 'S3-20b', snap(round(tt * FPS) / FPS), 0.0)); cur = v_
+    return [S('S3z', P['clock'], [('S3-00a', 0, 0.0), ('S3-00b', P['clock_end'], round(P['clock_end'] - P['clock'], 2))], (1.00, 1.02), 'time passes: the clock, 3 to 6'),
+            S('S3a', P['a'], [('S3-01a', 0, 0.0)], (1.00, 1.02), 'she looks at the glass'),
+            S('S3b', P['hand'], hand, (1.00, 1.00), 'one fixed frame: rest, reach, the tremble, then the slow lift and the spill'),
+            S('S3c', P['ohho'], flap20, (1.00, 1.02), 'Ohho, Mummy! (a open, b closed, swapped on the line)'),
+            S('S3d', P['shame'], [('S3-21a', 0, 0.0)], (1.00, 1.03), 'Phir gira diya? over her ashamed face'),
+            S('S3e', P['wide'], [('S3-03b', 0, 0.0)], (1.00, 1.02), 'wide: he stands the glass up'),
+            S('S3f', P['phone'], [('S3-04a', 0, 0.0)], (1.00, 1.02), 'phone at 2 %'),
+            S('S3g', P['plug'], [('S3-05b', P['pull'], 0.0), ('S3-05c', P['charger'], 0.0)], (1.00, 1.00), 'slow tilt down the cord on the tall plate, the pull, the charger, hold'),
+            S('S3h', P['go'], [('S3-06a', 0, 0.0)], (1.00, 1.02), 'he goes'),
+            S('S3i', P['wait'], [('S3-07a', 0, 0.0), ('S3-07b', P['back'], round(P['back'] - P['wait'], 2))], (1.03, 1.00), 'she waits: the longest quiet, slow pull out'),
+            S('S3j', P['back'], [('S3-08a', 0, 0.0)], (1.00, 1.02), 'he is back, dressed'),
+            S('S3k', P['cable'], [('S3-09a', 0, 0.0)], (1.00, 1.02), 'the charger stays, the plug on the floor'),
+            S('S3l', P['call'], [('S3-10a', 0, 0.0), ('S3-10b', P['call2'], 0.0)], (1.00, 1.03), 'her call, the hard pat cut, Haan haan, bye! over her face'),
+            S('S3m', P['bye'], [('S3-11a', 0, 0.0), ('S3-22a', P['click'], 0.0)], (1.00, 1.01), 'the switch, the dark room, the front door, the bike')]
+def _s3():
+    if VAR == 'C17':
+        return _s3b()
+    """Scene 3 on the same timeline (C16): fast and light for his actions, holds only on her face"""
+    P = C7P['s3']; one = lambda p: [(p, 0, 0.0)]; Z = (1.00, 1.02)
+    for i in range(1, 9):
+        have_set(f'S3-02h{i}', 1, single=True)
+    for p in ('S3-00a', 'S3-00b', 'S3-01a', 'S3-03a', 'S3-03b', 'S3-04a', 'S3-05b', 'S3-05c', 'S3-06a', 'S3-07a', 'S3-07b', 'S3-08a', 'S3-08b', 'S3-09a', 'S3-10a', 'S3-10b', 'S3-11a', 'S3-11b', 'S3-11c'):
+        assert have_set(p, 1, single=True), p
+    S = lambda n, a, fr, z, beat, mend=None: (n, n, a, fr, 1.00, (0.5, 0.5), z[0], z[1], mend, 'cut', beat)
+    f = round(P['spill'] * FPS); sp = [('S3-02h1', 0, 0.0)]
+    for i, h in enumerate(P['shake'][:-1]):
+        f += h; sp.append((f'S3-02h{2 if i % 2 == 0 else 1}', snap(f / FPS), 0.0))
+    f += P['shake'][-1]
+    for p, h in zip(('S3-02h4', 'S3-02h5', 'S3-02h6', 'S3-02h7', 'S3-02h8'), P['fall_holds'] + [0]):
+        sp.append((p, snap(f / FPS), 0.0)); f += h
+    return [S('S3z', P['clock'], [('S3-00a', 0, 0.0), ('S3-00b', P['clock_end'], round(P['clock_end'] - P['clock'], 2))], Z, 'time passes: the clock, 3 to 6'),
+            S('S3a', P['a'], one('S3-01a'), Z, 'she lifts the glass'),
+            S('S3b', P['spill'], sp, (1.00, 1.00), 'the spill: her weak shake, the glass goes'),
+            S('S3c', P['c3'], [('S3-03a', 0, 0.0), ('S3-03b', P['c3b'], 0.0)], Z, 'Ohho, Mummy! Phir gira diya?'),
+            S('S3e', P['d'], one('S3-04a'), Z, 'phone at 2 %'),
+            S('S3f', P['e'], [('S3-05b', 0, 0.0), ('S3-05c', P['e2'], 0.0)], (1.00, 1.00), 'the plug out, his charger in'),
+            S('S3g', P['f'], one('S3-06a'), Z, 'he goes'),
+            S('S3h', P['g'], [('S3-07a', 0, 0.0), ('S3-07b', P['h'], round(P['h'] - P['g'], 2))], Z, 'she waits, the light goes'),
+            S('S3i', P['h'], [('S3-08a', 0, 0.0), ('S3-08b', P['h2'], 0.0)], Z, 'he is back, dressed'),
+            S('S3j', P['i'], one('S3-09a'), (1.00, 1.00), 'the charger stays, the plug on the floor'),
+            S('S3k', P['j'], [('S3-10a', 0, 0.0), ('S3-10b', P['j2'], 0.0)], Z, 'Be.. ba.. bai.. bai..'),
+            S('S3l', P['k'], [('S3-11a', 0, 0.0), ('S3-11b', P['k2'], 0.0), ('S3-11c', P['k3'], 0.0)], Z, 'Haan haan, bye! The switch, the dark room')]
+SHOTS_C7 = _c7() if VAR in ('C7', 'C8', 'C9', 'C10', 'C11', 'C12', 'C13', 'C14', 'C15', 'C16', 'C17') else []
+if VAR in ('C10', 'C11', 'C12', 'C13', 'C14', 'C15', 'C16', 'C17'):
+    SHOTS_C7 = SHOTS_C7 + _s2()
+if VAR in ('C16', 'C17'):
+    SHOTS_C7 = SHOTS_C7 + _s3()
+LINE3_PANEL = 'S1-09W8' if (VAR in ('C9', 'C10', 'C11', 'C12', 'C13', 'C14', 'C15', 'C16', 'C17') and os.path.exists(os.path.join(LIP, 'S1-09W8', 'box.json')) and have_set('S1-09W')) else 'S1-09d'
+CAM_C7 = {'A': CAM_C6['A'], 'D': CAM_C6['D'],
+          'J': CAM_C6['J'][:3] + (round(CAM_C6['J'][3] + C7P['shift'], 2), round(CAM_C6['J'][4] + C7P['shift'], 2)),
+          # x = 0: clamped to the left edge at every zoom, so her face never leaves; the push runs through the crossfade
+          'I': dict(z0=1.00, l0=(0.0, 0.47), segs=[(C7P['look'].get('z_push', 1.04), (0.0, 0.47), C7P['look']['look_in'], C7P['look']['travel0'], 'sine.inOut'),
+                                                    (C7P['look'].get('z_end', 1.12), (0.0, 0.55), C7P['look']['travel0'], C7P['look']['travel1'], 'power2.inOut')])}
+if VAR in ('C9', 'C10', 'C11', 'C12', 'C13', 'C14', 'C15', 'C16', 'C17'):      # no travel: one slow push over the whole shot, left edge fixed so her face stays in
+    CAM_C7['I'] = dict(z0=1.00, l0=(0.0, 0.5), segs=[(C7P['look']['z_i'], (0.0, 0.5), C7P['look']['look_in'], C7P['look']['her'], 'sine.inOut')])
+if VAR in ('C10', 'C11', 'C12', 'C13', 'C14', 'C15', 'C16', 'C17'):     # the C6 tilt, eased, 1.10: her face, then her arm, then the tablets
+    CAM_C7['S2b'] = (1.10, (0.42, 0.42), (0.60, 0.60), C7P['s2']['tilt'][0], C7P['s2']['tilt'][1])
+    _p = C7P['s2']
+    if VAR in ('C13', 'C14', 'C15', 'C16', 'C17'):  # one continuous eased zoom onto her face (Sourabh's ask): whole shot
+        _z = _p['zoom']
+        CAM_C7['S2d'] = dict(z0=_z.get('z0', 1.00), l0=tuple(_z.get('look0', (0.5, 0.5))), segs=[(_z['z'], tuple(_z['look']), _p['d_in'], _p['f_in'], 'sine.inOut')])
+    if VAR in ('C14', 'C15', 'C16', 'C17'):
+        CAM_C7['S2b'] = (_p['tilt_z'], tuple(_p['tilt_look'][0]), tuple(_p['tilt_look'][1]), _p['tilt'][0], _p['tilt'][1])
+    if VAR not in ('C12', 'C13', 'C14', 'C15', 'C16', 'C17'):  # one slow move through the 04aF to 02aF crossfade, then the 3 % push on the peak
+        CAM_C7['S2d'] = dict(z0=1.00, l0=(0.5, 0.5), segs=[(1.015, (0.5, 0.5), _p['d_in'], _p['d_peak'], 'none'), (1.045, (0.5, 0.5), _p['d_peak'], _p['e_in'] + 0.17, 'sine.out')])
 RULES_C2 = dict(RULES_C, B='Sourabh: the push must read: 04a held, hard cut on the scrape to the moved plate, held, then the pat')
-SHOTS = {'A': SHOTS_A, 'B': SHOTS_B, 'A2': SHOTS_A2, 'B2': SHOTS_B2, 'C': SHOTS_C, 'C2': SHOTS_C2, 'C3': SHOTS_C3, 'C4': SHOTS_C4, 'C5': SHOTS_C5, 'C6': SHOTS_C6}[VAR]
-RULES = {'B': RULES_B, 'B2': RULES_B2, 'C': RULES_C, 'C2': RULES_C2, 'C3': RULES_C3, 'C4': RULES_C4, 'C5': RULES_C5, 'C6': RULES_C5}.get(VAR, {})
-CAM = {'C': CAM_C, 'C2': CAM_C2, 'C3': CAM_C3, 'C4': CAM_C4, 'C5': CAM_C5, 'C6': CAM_C6}.get(VAR, {})
+SHOTS = {'A': SHOTS_A, 'B': SHOTS_B, 'A2': SHOTS_A2, 'B2': SHOTS_B2, 'C': SHOTS_C, 'C2': SHOTS_C2, 'C3': SHOTS_C3, 'C4': SHOTS_C4, 'C5': SHOTS_C5, 'C6': SHOTS_C6, 'C7': SHOTS_C7, 'C8': SHOTS_C7, 'C9': SHOTS_C7, 'C10': SHOTS_C7, 'C11': SHOTS_C7, 'C12': SHOTS_C7, 'C13': SHOTS_C7, 'C14': SHOTS_C7, 'C15': SHOTS_C7, 'C16': SHOTS_C7, 'C17': SHOTS_C7}[VAR]
+RULES = {'B': RULES_B, 'B2': RULES_B2, 'C': RULES_C, 'C2': RULES_C2, 'C3': RULES_C3, 'C4': RULES_C4, 'C5': RULES_C5, 'C6': RULES_C5, 'C7': RULES_C5, 'C8': RULES_C5, 'C9': RULES_C5, 'C10': RULES_C5, 'C11': RULES_C5, 'C12': RULES_C5, 'C13': RULES_C5, 'C14': RULES_C5, 'C15': RULES_C5, 'C16': RULES_C5, 'C17': RULES_C5}.get(VAR, {})
+CAM = {'C': CAM_C, 'C2': CAM_C2, 'C3': CAM_C3, 'C4': CAM_C4, 'C5': CAM_C5, 'C6': CAM_C6, 'C7': CAM_C7, 'C8': CAM_C7, 'C9': CAM_C7, 'C10': CAM_C7, 'C11': CAM_C7, 'C12': CAM_C7, 'C13': CAM_C7, 'C14': CAM_C7, 'C15': CAM_C7, 'C16': CAM_C7, 'C17': CAM_C7}.get(VAR, {})
 if VAR.startswith('C'):
     # her take sits at 4.60 in C; her per-frame mouth NAMES (mummy-visemes.json: never wider than her small lopsided
     # open, each "bai" ends on ee; 05b's ee is the 05c ee placed by mouth, board/MOUTHS-S1.md)
     MOUTH_LINES['S1-05b'] = (MOUTH_LINES['S1-05b'][0], 4.60 if VAR == 'C' else 5.55, 'mummy-visemes')
     STATE_NAMES[4] = 'ee'
+if VAR in ('C8', 'C9', 'C10', 'C11', 'C12', 'C13', 'C14', 'C15', 'C16', 'C17'):
+    MOUTH_LINES['S1-03b'] = ('media/voice/hook-v3/picks/beta-1-khana-D1.wav', 0.15, 'beta-1-khana-D1')   # skipped until the set exists
+    MOUTH_LINES['S1-03bL'] = MOUTH_LINES['S1-03b']
+    if VAR == 'C17':
+        for p_ in ('S3-10a', 'S3-10b'):
+            MOUTH_LINES[p_] = ('audio-s1-s3/picks/mummy-s3-call-J1J2.wav', C7P['s3']['voices']['m2'], 'mummy-s3-call')
+if VAR in ('C7', 'C8', 'C9', 'C10', 'C11', 'C12', 'C13', 'C14', 'C15', 'C16', 'C17'):
+    MOUTH_LINES[LINE3_PANEL] = ('media/voice/hook-v3/picks/beta-3-haan-bhai-D1.wav',
+                             next(v['onset'] for v in json.load(open(os.path.join(PRJ, f'audio-s1-test/cues-S1T{"C9" if VAR in ("C10", "C11", "C12", "C13", "C14", "C15", "C16", "C17") else VAR}.json')))['voices'] if v['id'] == 'b3'),
+                             'beta-3-haan-bhai-D1')
 EASE = 'sine.inOut' if VAR.startswith('B') else ('power1.inOut' if VAR.startswith('C') else None)     # A: linear pushes (power2.inOut where the push settles)
 if VAR == 'B2':
     _a = SHOTS[0]; SHOTS[0] = _a[:6] + (1.00, 1.04) + _a[8:]        # B2 gets A's gentle push on frame 0
@@ -433,7 +679,9 @@ if VAR == 'B2':
     SHOTS[_h] = SHOTS[_h][:6] + (1.00, 1.025, 19.35) + SHOTS[_h][9:]
     MOVE_FROM = {'H': 18.23}
 else:
-    MOVE_FROM = {}
+    MOVE_FROM = {'B': 5.10} if VAR in ('C8', 'C9', 'C10', 'C11', 'C12', 'C13', 'C14', 'C15', 'C16', 'C17') else {}
+    if VAR in ('C10', 'C11', 'C12', 'C13', 'C14', 'C15', 'C16', 'C17'):
+        pass
 
 WIGGLE = {   # comic motion marks (white strokes, black outline): boxes in panel fractions, painted out on a copy
     'S1-04b': [(0.05, 0.70, 0.15, 0.77)],
@@ -486,28 +734,36 @@ def mapping(shot, panel):
 
 def export(shot, panel, path):
     M = mapping(shot, panel)
-    M = np.vstack([M, [0, 0, 1]]); M = (np.diag([K, K, 1]) @ M)[:2]
+    K_ = 2.0 if (VAR in ('C14', 'C15', 'C16', 'C17') and shot[0] == 'S2d') else K      # the 1.80 zoom needs 2160 px across or the hair goes soft
+    OW, OH = int(1080 * K_), int(1920 * K_)
+    M = np.vstack([M, [0, 0, 1]]); M = (np.diag([K_, K_, 1]) @ M)[:2]
     im, u = R.up(panel)
     Mu = M.copy(); Mu[:, :2] = Mu[:, :2] / u
     eff = float(np.sqrt(abs(np.linalg.det(Mu[:, :2]))))
     src = cv2.GaussianBlur(im, (0, 0), 0.45 * np.sqrt(1 / eff ** 2 - 1)) if eff < 0.98 else im
-    out = cv2.warpAffine(src, Mu, (1440, 2560), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
-    cov = cv2.warpAffine(np.full(im.shape[:2], 255, np.uint8), Mu, (1440, 2560), flags=cv2.INTER_LINEAR)
+    out = cv2.warpAffine(src, Mu, (OW, OH), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
+    cov = cv2.warpAffine(np.full(im.shape[:2], 255, np.uint8), Mu, (OW, OH), flags=cv2.INTER_LINEAR)
     gaps = int((cov < 250).sum())
     cv2.imwrite(path, out, [cv2.IMWRITE_JPEG_QUALITY, 95])
-    return gaps, round(1 / eff * K, 2)          # gaps, source px per output px (above 1 = enlarged from the upscale)
+    return gaps, round(1 / eff * K_, 2)          # gaps, source px per output px (above 1 = enlarged from the upscale)
 
 def speech_onset(m, rel=-30):   # as the mixer: first 10 ms frame within rel dB of the clip's loudest frame (seconds)
     w = int(0.01 * 48000); nb = len(m) // w
     e = 20 * np.log10(np.sqrt((m[:nb * w].reshape(nb, w) ** 2).mean(1)) + 1e-12)
     return int(np.nonzero(e > e.max() + rel)[0][0]) * 0.01
 
+MOUTH_DIR = {}
+def line3_mouth(states, k, panel):
+    """C9 line 3, by hand per frame (build/c9-plan.json line3_map, O open, r round, . closed; frame 0 = first sample of the take): W8's
+    slight is its round and round sits low and large, so closed and open carry it, open never over 4 frames, round only on "hoon\""""
+    m = C7P['line3_map']
+    return {'.': 'closed', 'O': 'open', 'r': 'round'}[m[k]] if k < len(m) else 'closed'
 def export_mouths(shot, panel, sname):
     """warp each mouth state (video-lip/mouths/<panel>/<state>.png, RGBA, placed at box.json on the 3x plate) through
     the shot's framing to a full 1440x2560 RGBA layer. Returns (names, take start in mix s, per-frame states) or None."""
     if panel not in MOUTH_LINES:
         return None
-    d = os.path.join(LIP, panel)
+    d = os.path.join(LIP, MOUTH_DIR.get(panel, panel))
     take, onset, st = MOUTH_LINES[panel]
     names = [n for n in STATE_NAMES.values() if os.path.exists(os.path.join(d, n + '.png'))]
     sf = os.path.join(LIP, 'states', st + '.json')
@@ -530,6 +786,19 @@ def export_mouths(shot, panel, sname):
     j = json.load(open(sf))
     return names, t0, j['names'] if 'names' in j else j['states']
 
+def export_blinks(shot, panel, sname):
+    """half and closed eye layers (video-lip/blinks/<panel>/, RGBA, box.json on the x3 plate) warped like the mouths; they sit
+    inside the kb layer, so they scale with the plate under a push"""
+    d = os.path.join(PRJ, 'video-lip', 'blinks', panel)
+    bx, by = json.load(open(os.path.join(d, 'box.json')))['box'][:2]
+    M = mapping(shot, panel); M = np.vstack([M, [0, 0, 1]]); M = (np.diag([K, K, 1]) @ M)
+    im, u = R.up(panel)
+    Mp = M @ np.diag([1 / u, 1 / u, 1]) @ np.array([[1, 0, bx], [0, 1, by], [0, 0, 1.0]])
+    for n in ('half', 'closed'):
+        pt = cv2.imread(os.path.join(d, n + '.png'), cv2.IMREAD_UNCHANGED)
+        cv2.imwrite(os.path.join(IMG, f'{sname}-{panel}-b-{n}.png'), cv2.warpAffine(pt, Mp[:2], (1440, 2560), flags=cv2.INTER_CUBIC,
+                    borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0, 0)))
+
 def mouth_layers(shot, im):
     """the <img> tags of a panel's mouth states (pre-warped), or '' (no flap: listening faces keep the drawn lips)"""
     if not im.get('mouths'):
@@ -549,11 +818,59 @@ def main():
         os.makedirs(d, exist_ok=True)
     R.ensure_upscaled()
     R.setup_registration()
+    if VAR in ('C7', 'C8', 'C9', 'C10', 'C11', 'C12', 'C13', 'C14', 'C15', 'C16', 'C17'):
+        for p in ('S1-09c', 'S1-09d'):
+            assert os.path.exists(R.up_path(p)), p
+        for i in range(1, 9):       # the pat frames are drawn on the S1-04c plate
+            R.REG[('S1-04', f'S1-04p{i}')] = R.REG[('S1-04', 'S1-04c')]
+        if os.path.exists(R.up_path('S1-05p1')):    # the pat plate is 05b with its comic mark painted out: use it from the first frame
+            R._c['u:S1-05b'] = (cv2.imread(R.up_path('S1-05p1')), 3.0)
+        if VAR in ('C9', 'C10', 'C11', 'C12', 'C13', 'C14', 'C15', 'C16', 'C17') and os.path.exists(R.up_path('S1-09P')):
+            # S1-09P: his phone screen is cooler than the room: warm it a little, screen region only (no redraw)
+            pv = cv2.imread(R.up_path('S1-09P')); hh, ww = pv.shape[:2]; f_ = pv.astype(np.float32)
+            m_ = np.zeros((hh, ww), np.float32); y0, y1, x0, x1 = int(hh * .60), int(hh * .92), int(ww * .05), int(ww * .40)
+            m_[y0:y1, x0:x1] = (f_[y0:y1, x0:x1, 0] > f_[y0:y1, x0:x1, 2] + 8)
+            m_ = cv2.GaussianBlur(m_, (0, 0), 6)[..., None]
+            f_ = f_ * (1 - m_) + np.clip(f_ * np.array([0.87, 0.99, 1.09], np.float32), 0, 255) * m_
+            R._c['u:S1-09P'] = (f_.astype(np.uint8), pv.shape[1] / R.orig('S1-09P').shape[1])
+        if VAR in ('C13', 'C14', 'C15', 'C16', 'C17') and os.path.exists(R.up_path('S1-03bL')):
+            # S1-03bL shares the 03b plate, so no registration between them; its closed mouth baked in, as 03b
+            R.REG.pop(('S1-03', 'S1-03b'), None)
+            pl_ = cv2.imread(R.up_path('S1-03bL')); u_ = pl_.shape[1] / R.orig('S1-03bL').shape[1]
+            bx, by, bs = json.load(open(os.path.join(LIP, 'S1-03bL', 'box.json')))['box']
+            pt = cv2.imread(os.path.join(LIP, 'S1-03bL', 'closed.png'), cv2.IMREAD_UNCHANGED).astype(np.float32); al = pt[..., 3:] / 255
+            pl_[by:by + bs, bx:bx + bs] = (pl_[by:by + bs, bx:bx + bs] * (1 - al) + pt[..., :3] * al).astype(np.uint8)
+            R._c['u:S1-03bL'] = (pl_, u_)
+        if VAR in ('C9', 'C10', 'C11', 'C12', 'C13', 'C14', 'C15', 'C16', 'C17') and os.path.exists(os.path.join(LIP, 'S1-03b', 'closed.png')):
+            # the closed mouth baked into the plate: the plate's own parted mouth showed at 0.07 to 0.17 (QA on C8)
+            pl_, u_ = R.up('S1-03b'); pl_ = pl_.copy()
+            bx, by, bs = json.load(open(os.path.join(LIP, 'S1-03b', 'box.json')))['box']
+            pt = cv2.imread(os.path.join(LIP, 'S1-03b', 'closed.png'), cv2.IMREAD_UNCHANGED).astype(np.float32); al = pt[..., 3:] / 255
+            pl_[by:by + bs, bx:bx + bs] = (pl_[by:by + bs, bx:bx + bs] * (1 - al) + pt[..., :3] * al).astype(np.uint8)
+            R._c['u:S1-03b'] = (pl_, u_)
+        if VAR in ('C10', 'C11', 'C12', 'C13', 'C14', 'C15', 'C16', 'C17'):
+            log_ = {}
+            for cut, p, ref in () if VAR in ('C12', 'C13', 'C14', 'C15', 'C16', 'C17') else (('S2d', 'S2-02aF', 'S2-04aF'), ('S2f', 'S2-05bF', 'S2-05aF')):
+                R.REG[(cut, p)] = R.register(p, ref); log_[p] = R.REG[(cut, p)][1]
+            if VAR not in ('C12', 'C13', 'C14', 'C15', 'C16', 'C17'):
+              for p in ('S2-02aG', 'S2-02aH', 'S2-02aI', 'S2-02aJ', 'S2-02aK'):
+                R.REG[('S2d', p)] = R.REG[('S2d', 'S2-02aF')]
+              for p in ('S2-05bG', 'S2-05bH'):
+                R.REG[('S2f', p)] = R.REG[('S2f', 'S2-05bF')]
+            print('S2 registration', log_)
+        if VAR == 'C7': R.REG[('S1-09L', 'S1-09d')] = (np.array(json.load(open(os.path.join(HERE, 'fall/look-reg.json')))['M']), dict(file='look-reg.json'))
     for p in WIGGLE:
         res, n = clean_panel(p)
         R._c['u:' + p] = (res, res.shape[1] / R.orig(p).shape[1])
         print('painted out', p, n, 'px')
     shutil.copyfile(WAV, os.path.join(AUD, 'mix.wav'))
+    global PLATE
+    if VAR == 'C17':
+        # the tall plate's socket does not match S3-05b, so the tilt ends on the plate's plug and S3-05b cuts in as a new close
+        Pl = cv2.imread(R.src_path('plate')); ph, pw = Pl.shape[:2]; win = 560; sc_ = 1080 / win; P_ = C7P['s3']
+        Up = cv2.imread(R.up_path('plate')) if os.path.exists(R.up_path('plate')) else Pl
+        cv2.imwrite(os.path.join(IMG, 'plate-s305.jpg'), cv2.resize(Up, (pw * 2, ph * 2), interpolation=cv2.INTER_AREA), [cv2.IMWRITE_JPEG_QUALITY, 95])
+        PLATE = dict(w=pw * sc_, h=ph * sc_, x0=0.0, y0=0.0, x1=-200 * sc_, y1=-(ph - win * 16 / 9) * sc_)
     shots = []
     for k, sh in enumerate(SHOTS):
         name, cut, a, panels, crop, look, z0, z1, mend, join, beat = sh
@@ -565,7 +882,7 @@ def main():
         for p, land, xf in panels:
             fn = f'{name}-{p}.jpg'
             g, mag = export(sh, p, os.path.join(IMG, fn))
-            assert g <= 2 * 2560, (name, p, g)
+            assert g <= 2 * 2560 or p == 'S1-09d', (name, p, g)   # 09d: a 3 px right strip after registration, off frame (it only shows at zoom 1.03+, left-anchored)
             imgs.append(dict(file=fn, panel=p, land=land, xf=xf, mag=mag, mouths=export_mouths(sh, p, name)))
         shots.append(dict(name=name, a=a, a0=a0, b=b, b1=b1, z0=z0, z1=z1, mend=mend, join=join, look=look, crop=crop,
                           imgs=imgs, beat=beat, length=round(b - a, 2), rule=RULES.get(name, '')))
@@ -573,15 +890,35 @@ def main():
     html, tl = [], []
     for s in shots:
         sid = f'{SID}-{s["name"].lower()}'
-        layers = []
+        layers = []; top = ''
         for i, im in enumerate(s['imgs']):
             im['id'] = f'{sid}-p{i}'
             # each panel is its own layer (the id fades), with an empty mouth layer on top for the lip flap
             # (video-lip/mouths/<panel>/, board/MOUTHS-S1.md): mouth_layers() fills it when those sets exist
-            layers.append(f'<div class="pl" id="{im["id"]}"><img class="panel" src="assets/img/{im["file"]}" alt="" />'
-                          f'<div class="mouth" id="{im["id"]}-m">{mouth_layers(s, im)}</div></div>')
+            over = i == 0 and len(s['imgs']) > 1 and im.get('mouths') and im['panel'] == 'S1-05b' and VAR in ('C7', 'C8', 'C9', 'C10', 'C11', 'C12', 'C13', 'C14', 'C15', 'C16', 'C17')   # flap stays on top of the drawn pat frames
+            big = VAR in ('C16', 'C17') and s['name'] == 'S2d'   # layers with an opacity tween get rastered at layout size: lay them out at 2160
+            st_ = ' style="width:2160px;height:3840px;will-change:transform"' if big else ''
+            layers.append(f'<div class="pl" id="{im["id"]}"{st_}><img class="panel"{st_} src="assets/img/{im["file"]}" alt="" />'
+                          + ('' if over else f'<div class="mouth" id="{im["id"]}-m">{mouth_layers(s, im)}</div>') + '</div>')
+            if over:
+                top = f'<div class="mouth" id="{im["id"]}-m">{mouth_layers(s, im)}</div>'
+        bp = next((i['panel'] for i in s['imgs'] if i['panel'] in C7P.get('blinks', {}) and os.path.exists(os.path.join(PRJ, 'video-lip', 'blinks', i['panel'], 'box.json'))), None) if VAR in ('C8', 'C9', 'C10', 'C11', 'C12', 'C13', 'C14', 'C15', 'C16', 'C17') else None
+        bl = C7P['blinks'][bp] if bp else None
+        if bl:
+            export_blinks(SHOTS[[x[0] for x in SHOTS].index(s['name'])], bp, s['name'])
+            top += ''.join(f'<div class="mouth"><img id="{sid}-b-{n}" src="assets/img/{s["name"]}-{bp}-b-{n}.png" alt="" /></div>' for n in ('half', 'closed'))
+        if VAR in ('C16', 'C17') and s['name'] == 'S3z':       # analog hands as vector shapes on the dial (ellipse: x and y radius)
+            ck = json.load(open(os.path.join(HERE, 'fall/clock.json')))
+            sc = 1080 / ck['size'][0]; cx, cy = ck['centre'][0] * sc, ck['centre'][1] * sc * (1920 / (ck['size'][1] * sc)); rx, ry = ck['radius'][0] * sc, ck['radius'][1] * 1920 / ck['size'][1]
+            top += (f'<svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0">'
+                    f'<g transform="translate({cx:.2f} {cy:.2f}) scale(1 {ry / rx:.4f})">'
+                    f'<g id="{sid}-hh"><path d="M-7 {rx * .12:.1f} L-4.5 {-rx * .50:.1f} L0 {-rx * .56:.1f} L4.5 {-rx * .50:.1f} L7 {rx * .12:.1f} Z" fill="#2b241f"/></g>'
+                    f'<g id="{sid}-mh"><path d="M-4.5 {rx * .14:.1f} L-2.6 {-rx * .76:.1f} L0 {-rx * .82:.1f} L2.6 {-rx * .76:.1f} L4.5 {rx * .14:.1f} Z" fill="#2b241f"/></g>'
+                    f'<circle r="9" fill="#2b241f"/><circle r="3.2" fill="#8a7a64"/></g></svg>')
+        if VAR == 'C17' and s['name'] == 'S3g':       # the tilt plate under the panels until the pull (as Scenes 2 and 3 C)
+            layers.insert(0, f'<img class="plate" id="{sid}-plate" src="assets/img/plate-s305.jpg" alt="" style="position:absolute;left:0;top:0;width:{PLATE["w"]:.2f}px;height:{PLATE["h"]:.2f}px" />')
         html.append(f'<div class="shot" id="{sid}"><div class="kb" id="{sid}-kb" style="transform-origin:540px 960px">'
-                    + ''.join(layers) + '</div></div>')
+                    + ('<div style="position:absolute;left:0;top:0;width:2160px;height:3840px;transform:scale(0.5);transform-origin:0 0">' + ''.join(layers) + '</div>' if VAR in ('C16', 'C17') and s['name'] == 'S2d' else ''.join(layers)) + top + '</div></div>')
         tl.append(f'// {s["name"]}: {s["beat"]}')
         if s['a'] <= 0:                               # the first shot is up from frame 0 (a set at 0 lost to the init)
             tl.append(f'init(P("{sid}"), {{ opacity: 1 }});')
@@ -596,7 +933,17 @@ def main():
         tl.append(f'tl.set(P("{sid}"), {{ opacity: 0 }}, {s["b1"] + 0.04:.3f});')
         mend = s['mend'] or s['b1']
         mfrom = MOVE_FROM.get(s['name'], s['a0'])
-        if s['name'] in CAM:                          # version C: a pan/tilt inside a small fixed zoom
+        if isinstance(CAM.get(s['name']), dict):      # C7: several eased moves in a row
+            cm = CAM[s['name']]; z, v = cm['z0'], cam_xy(cm['z0'], cm['l0'])
+            s['cam'] = dict(z0=z, xy0=v, segs=[])
+            tl.append(f'init(P("{sid}-kb"), {{ scale: {z}, x: {v[0]:.2f}, y: {v[1]:.2f} }});')
+            for z1, l1, c0, c1, ease in cm['segs']:
+                v1 = cam_xy(z1, l1)
+                tl.append(f'tl.fromTo(P("{sid}-kb"), {{ scale: {z}, x: {v[0]:.2f}, y: {v[1]:.2f} }}, {{ scale: {z1}, x: {v1[0]:.2f}, '
+                          f'y: {v1[1]:.2f}, duration: {c1 - c0:.3f}, ease: "{ease}", immediateRender: false }}, {c0:.3f});')
+                s['cam']['segs'].append(dict(z=z1, xy=v1, t0=c0, t1=c1, ease=ease)); z, v = z1, v1
+            s['cam'].update(z=z, xy1=v)
+        elif s['name'] in CAM:                        # version C: a pan/tilt inside a small fixed zoom
             z, l0, l1, c0, c1, *zs = CAM[s['name']]          # optional 6th: the zoom at the start (a push)
             za = zs[0] if zs else z
             v0, v1 = cam_xy(za, l0), cam_xy(z, l1)
@@ -610,7 +957,7 @@ def main():
         if s['name'] not in CAM and s['z0'] != s['z1']: tl.append(f'tl.fromTo(P("{sid}-kb"), {{ scale: {s["z0"]} }}, {{ scale: {s["z1"]}, duration: {mend - mfrom:.3f}, '
                   f'ease: "{EASE or ("power2.inOut" if s["mend"] else "none")}", immediateRender: false }}, {mfrom:.3f});')
         for i, im in enumerate(s['imgs']):
-            if i == 0:
+            if i == 0 and not (VAR == 'C17' and s['name'] == 'S3g'):      # S3g: the plate shows first, the panels land on it
                 continue
             tl.append(f'init(P("{im["id"]}"), {{ opacity: 0 }});')
             if im['xf'] > 0:
@@ -618,6 +965,25 @@ def main():
                           f'{im["land"] - im["xf"]:.3f});')
             else:
                 tl.append(f'tl.set(P("{im["id"]}"), {{ opacity: 1 }}, {im["land"]:.3f});')
+        if bl:                                         # a blink: half 2 frames, closed 2, half 2
+            for n in ('half', 'closed'):
+                tl.append(f'init(P("{sid}-b-{n}"), {{ opacity: 0 }});')
+            for t in bl:
+                f = round(t * FPS)
+                for n, a_, b_ in (('half', f, f + 2), ('closed', f + 2, f + 4), ('half', f + 4, f + 6)):
+                    tl.append(f'tl.set(P("{sid}-b-{n}"), {{ opacity: 1 }}, {snap(a_ / FPS):.3f});')
+                    tl.append(f'tl.set(P("{sid}-b-{n}"), {{ opacity: 0 }}, {snap(b_ / FPS):.3f});')
+        if VAR == 'C17' and s['name'] == 'S3g':
+            tl.append(f'init(P("{sid}-plate"), {{ x: {PLATE["x0"]:.2f}, y: {PLATE["y0"]:.2f} }});')
+            tl.append(f'tl.fromTo(P("{sid}-plate"), {{ x: {PLATE["x0"]:.2f}, y: {PLATE["y0"]:.2f} }}, {{ x: {PLATE["x1"]:.2f}, y: {PLATE["y1"]:.2f}, duration: {C7P["s3"]["tilt"][1] - C7P["s3"]["tilt"][0]:.3f}, ease: "sine.inOut", immediateRender: false }}, {C7P["s3"]["tilt"][0]:.3f});')
+        if VAR in ('C16', 'C17') and s['name'] == 'S3z':       # the hands: hour 3 to 6, minute 3 full turns, eased in and out; per-frame, seek-safe
+            import math as _m
+            f0, f1 = round(s['a'] * FPS), round(s['b'] * FPS)
+            for f in range(f0, f1 + 1):
+                u = (f - f0) / (f1 - f0); e = (1 - _m.cos(_m.pi * u)) / 2
+                tl.append(f'tl.set(P("{sid}-hh"), {{ attr: {{ transform: "rotate({90 + 90 * e:.2f})" }} }}, {snap(f / FPS):.3f});')
+                tl.append(f'tl.set(P("{sid}-mh"), {{ attr: {{ transform: "rotate({1080 * e:.2f})" }} }}, {snap(f / FPS):.3f});')
+            tl.append(f'gsap.set(P("{sid}-hh"), {{ attr: {{ transform: "rotate(90)" }} }});')
         for im in s['imgs']:                          # lip flap: one state visible per frame, changes only
             if not im.get('mouths'):
                 continue
@@ -627,12 +993,31 @@ def main():
             for f in range(int(round(s['a'] * FPS)), int(round(s['b'] * FPS))):
                 k = int(round((f / FPS - t0) * FPS))
                 n = (states[k] if isinstance(states[k], str) else STATE_NAMES[states[k]]) if 0 <= k < len(states) else 'closed'
+                if VAR == 'C8' and im['panel'] == 'S1-09d' and n == 'open':
+                    # the open mouth tips into snapping (taste review on C7), but without it the flap is one still shape:
+                    # keep it only on the widest vowels (runs of 4 frames or more)
+                    r0 = r1 = k
+                    while r0 > 0 and states[r0 - 1] == states[k]: r0 -= 1
+                    while r1 + 1 < len(states) and states[r1 + 1] == states[k]: r1 += 1
+                    if r1 - r0 + 1 < 4:
+                        n = 'round'
+                if VAR == 'C8' and im['panel'] == 'S1-09d' and n == 'slight':
+                    n = 'closed'         # slight is the same drawing as round here: the lips meet on the dips, so the flap moves
+                if VAR in ('C16', 'C17') and im['panel'] in ('S1-03bL', 'S1-03b') and any(i_['panel'] == 'S1-03t1' for i_ in s['imgs']):
+                    t1f = round(next(i_['land'] for i_ in s['imgs'] if i_['panel'] == 'S1-03t1') * FPS)      # no mouth pop into or out of the turn
+                    t8f = round(next(i_['land'] for i_ in s['imgs'] if i_['panel'] == 'S1-03b') * FPS)
+                    if (im['panel'] == 'S1-03bL' and f >= t1f - 1) or (im['panel'] == 'S1-03b' and f <= t8f):
+                        n = 'closed'
+                if VAR in ('C9', 'C10', 'C11', 'C12', 'C13', 'C14', 'C15', 'C16', 'C17') and im['panel'] == LINE3_PANEL and 0 <= k < len(states):
+                    n = line3_mouth(states, k, im['panel'])
                 if n not in names:
                     n = 'closed'
                 if n != cur:
                     if cur:
                         tl.append(f'tl.set(P("{im["id"]}-m-{cur}"), {{ opacity: 0 }}, {f / FPS:.4f});')
                     tl.append(f'tl.set(P("{im["id"]}-m-{n}"), {{ opacity: 1 }}, {f / FPS:.4f});')
+                    if f == 0:           # a set at 0 is lost on frame 0: the plate's own mouth showed for one frame
+                        tl.append(f'gsap.set(P("{im["id"]}-m-{n}"), {{ opacity: 1 }});')
                     cur = n
     # the grade: after he leaves the room dims, cools and loses a little colour, slowly, settling on the half smile.
     # Opacity-only overlays (a CSS filter tween rendered fully grey frames in HyperFrames).
@@ -641,6 +1026,18 @@ def main():
         tl.append(f'init(P("{SID}-{gid}"), {{ opacity: 0 }});')
         tl.append(f'tl.fromTo(P("{SID}-{gid}"), {{ opacity: 0 }}, {{ opacity: 1, duration: {GRADE_END - DOOR:.3f}, '
                   f'ease: "sine.inOut", immediateRender: false }}, {DOOR:.3f});')
+    if VAR in ('C14', 'C15', 'C16', 'C17'):          # the grade fades back out over Scene 2's first shot: her skin as the plate
+        g0, g1 = C7P['s2']['grade_out']
+        for gid in ('dim', 'cool', 'desat'):
+            if g1 == g0:      # C15: the grade drops on the hard cut (a sad look must not brighten)
+                tl.append(f'tl.set(P("{SID}-{gid}"), {{ opacity: 0 }}, {g0:.3f});'); continue
+            tl.append(f'tl.fromTo(P("{SID}-{gid}"), {{ opacity: 1 }}, {{ opacity: 0, duration: {g1 - g0:.3f}, ease: "sine.inOut", immediateRender: false }}, {g0:.3f});')
+    if VAR in ('C11', 'C12', 'C13', 'C14', 'C15', 'C16', 'C17'):          # a short dark dip over a big framing change: the cut happens under it, the sound carries on
+        P_ = C7P['s2']; n_ = P_['dip_frames'] / FPS
+        tl.append(f'init(P("{SID}-dip"), {{ opacity: 0 }});')
+        for t in P_['dips']:
+            tl.append(f'tl.fromTo(P("{SID}-dip"), {{ opacity: 0 }}, {{ opacity: {P_["dip_depth"]}, duration: {n_:.3f}, ease: "sine.inOut", immediateRender: false }}, {t - n_:.3f});')
+            tl.append(f'tl.fromTo(P("{SID}-dip"), {{ opacity: {P_["dip_depth"]} }}, {{ opacity: 0, duration: {n_:.3f}, ease: "sine.inOut", immediateRender: false }}, {t:.3f});')
     comp = f'''<!doctype html>
 <html>
   <head>
@@ -668,6 +1065,7 @@ def main():
         <div class="gr cool" id="{SID}-cool"></div>
         <div class="gr desat" id="{SID}-desat"></div>
         <div class="gr dim" id="{SID}-dim"></div>
+        {'<div class="gr" style="background:#000" id="' + SID + '-dip"></div>' if VAR in ('C11', 'C12', 'C13', 'C14', 'C15', 'C16', 'C17') else ''}
       </div>
       <script>
         window.__timelines = window.__timelines || {{}};

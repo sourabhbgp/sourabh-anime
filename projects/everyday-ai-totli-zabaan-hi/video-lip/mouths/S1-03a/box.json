@@ -4,5 +4,54 @@
   786,
   609,
   180
- ]
+ ],
+ "mouth": [
+  90.0,
+  108.0
+ ],
+ "fits": [
+  {
+   "mouth": 0,
+   "scale": 1.0325,
+   "shift": [
+    7,
+    7
+   ],
+   "err": 9.08
+  },
+  {
+   "mouth": 1,
+   "scale": 1.06,
+   "shift": [
+    7,
+    7
+   ],
+   "err": 8.93
+  },
+  {
+   "mouth": 2,
+   "scale": 1.06,
+   "shift": [
+    7,
+    7
+   ],
+   "err": 8.78
+  },
+  {
+   "mouth": 3,
+   "scale": 1.06,
+   "shift": [
+    7,
+    7
+   ],
+   "err": 8.57
+  }
+ ],
+ "names": [
+  "closed",
+  "slight",
+  "open",
+  "round"
+ ],
+ "fits_extra": []
 }

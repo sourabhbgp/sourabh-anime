@@ -1048,3 +1048,87 @@ Retry on personal chrome m5 (qyg7uh8ij, Plus), extras chat: still capped. ChatGP
 
 ## Round 21 (2026-11-04): Scene 1 master wide (camera A) to board/S1-SET-PLAN.html
 Chat (Plus, fresh): https://chatgpt.com/c/6aeaf860-e64c-83ee-8dea-08203f3dad27. Uploads: set-plan.png, COLOUR-mummy-sheet-v2, COLOUR-beta-sheet-v2, S1-09M (style). Output board/chatgpt/set-s1/S1-MASTER-A.png. Waiting for Sourabh's approval.
+
+## Round 22 (2026-11-04): Scene 1 board brought up to the latest frames (no new images)
+Sourabh: the storyboard placement is fine; use the corrected frames. Panels swapped only; cut order, cut ids and times unchanged.
+- S1-07: old 07a (box fell by itself) out; knock frames S1-07f1, f5, f8 in.
+- S1-08: 08b (sulky side-eye) off the board; 08a stays alone.
+- S1-09: POV 09a/09b out; S1-09c and S1-09d in (= fall-fix/cells/look-c1, look-c2: his irritated look, wide, both in frame). Cut is now the two-shot master. The handset is already in his hand in these (edits of 09M).
+- S1-13: 13b (read as smiling) off the board; 13a stays alone.
+- Not on the board: faces-c1 (her shame face, pill box still on the tray, wrong after the fall). S1-10 keeps its keys (C6 uses the 10r in-betweens, same framing).
+- Still different from C6: board order is 08 then 09; C6 plays his line before her shame. Board times are still v3f. Old files stay in ekonte/.
+
+## Round 23 (2026-11-04): Scene 1 pats and the fall as drawn in-betweens (S1-04p, S1-12p, S1-05p, S1-07g)
+Account "qyg7uh8ij" (Plus), Chrome deviceId 40d98b5d, own tab group, ONE fresh chat: https://chatgpt.com/c/6aeb0704-71ac-83ec-988b-c3be78ad7558. 5 images (4 sets, 1 retry on the fall). Sheets `upl/pats-s1/` (build_sheets.py, build_F2.py), returns `chatgpt/pats-s1/`, scripts `build/fall/make_pats.py` + `pats.json`, `build/fall/make_fall2.py`, proof `build/fall/pats/*.json`, `*-strip.jpg`.
+- P1-pat-04c.png -> S1-04p1..8, P2-pat-12b.png -> S1-12p1..8, P3-pat-05b.png -> S1-05p1..8 (2 x 4 sheet, forearm only, wiggle strokes painted out first: build/fall/pats/S1-05b-clean.png). Order as drawn. Pat lands on frame 7. All 8 frames incl. rest come from the cells: the plate's own arm is about 20% thicker than ChatGPT's redraw, so plate as frame 1 and 8 popped mid-play. Hold p1 in place of the plate (same picture apart from the arm). Pasted: the arm, its shadow and a little sheet around it (pairwise sheet change outside the arm at most 1.6%, mostly the shadow); bed line, handset, tray, floor stay the plate's. S1-05p keeps a faint pink halo on the sheet where the marks were (softening it made a grey patch).
+- F1-fall.png rejected (kept as record): the key's tray runs to the frame border, ChatGPT cut the tray's corner away. F2-fall.png kept: sheet slid 70 key px right (S1-07f1 framing, food plate cut at left), strip right of the tray drawn by ChatGPT. S1-07g1..8 at 1380x2453 (build/up), 460x818 (ekonte). Frame 1 = cell 1 over the key's top; the floor right of his legs above the bed is a local patch.
+- Local fix in g7, g8: ChatGPT still bent the tray's right edge inward, so box and tablets are cut by polygon and moved right (20 and 30 cell px) over a locally made empty tray (real grain from the tray below the box, the cell's own bed wrinkles behind the old box). Hand touches box g6, box tips over the edge g7, off the tray g8.
+
+## Round 24 (2026-11-04): C7 review fixes
+Same chat and account as round 23 (https://chatgpt.com/c/6aeb0704-71ac-83ec-988b-c3be78ad7558), 4 images, no cap message.
+- S1-09h1..8 (his head turn, new): H1-head-turn.png (cell 1 good, but one big step then hardly any turn) kept only as the key for H2-head-turn.png (even turn, reframed by ChatGPT, aligned through H1 cell 1; head grown 1.04 to the plate's size). Sheets upl/pats-s1/sheet-H1, sheet-H2. Only head, neck, collar pasted on S1-09d; h8 = S1-09d itself. Script build/fall/make_head.py. h1 is the new held look (replaces 09c). He wears an earbud in both ears, seen on h1 to h4.
+- S1-04p4: thumb lifted to p3's skin, nail added (build/fall/fix_p4_thumb.py). Run it after any make_pats.py P1.
+- S1-07g7: true tray top line is y 1484 (not 1462); empty tray rebuilt on it, hand traced on the aligned cell so her fingers lie over the box. g8 rebuilt with the same tray.
+- S1-08a: button and cord off the rail holder, empty cradle painted (build/fall/fix_08a_holder.py), build/up and board/ekonte. Old files: build/fall/pats/S1-08a-up-old.png, S1-08a-ekonte-old.png. No up-clean version exists. Face untouched. The holder also shows in the blink crop (rest.png comes from the new plate).
+- M6 (chatgpt/mouths-s1/M6-03a-09M.png): in place, no reframing. video-lip/mouths/S1-03a, S1-09M done. S1-03b got its OWN set in video-lip/mouths/S1-03b (see MOUTHS-S1.md): the S1-03b plate has the 09M face. build/make_hf_s1test.py MOUTH_DIR must drop its S1-03b entry.
+- Blinks: B1-blinks.png (sheet-B1: 08a, 13a), build/fall/make_blinks.py -> video-lip/blinks/S1-08a, S1-13a: half.png, closed.png (RGBA, eyes only), rest.png, box.json, check.png.
+
+## Round 25 (2026-11-04): Sourabh's two frames, S1-09P and S1-09W1..8
+Same chat and account (https://chatgpt.com/c/6aeb0704-71ac-83ec-988b-c3be78ad7558), 1 image, no cap message. No video built. S1-09c/09d and the look cells were not uploaded.
+- S1-09P (his POV down at the floor): chatgpt/pats-s1/A1-pov-floor.png, uploads ekonte/S1-07Fb.png (no up-clean version exists; no marks in it) and S1-09M. build/up 1404x2496 (x4 then scaled), ekonte 468x832. The box stands upright with lids up as in S1-07Fb, not on its side.
+- S1-09W1..8: plate S1-09M; heads S1-09h1..8 through 09d -> 09M (fit on shirt, strap, door) x 0.963 about the neck base, joined at the collar, old head painted out with a fitted wall. 3 tiny drawn tablets at the same place on every frame (x 1150 to 1262, y 1478 to 1508). build/fall/make_w.py, proof build/fall/pats/S1-09W.json: 0 px changed outside the head box and the tablets on all 8. The join passed at full size, so no ChatGPT edit of S1-09M was needed.
+- video-lip/mouths/S1-09W8/: closed, slight, open (aa), round (oo) = the S1-09d set (look-c2/c3/c4) through the same transform; box 753,654,109.
+
+## Round 26 (2026-11-04): S1-09 board updated to his C8 note
+Sourabh on C8: the squeezed bed in S1-09c/09d is wrong; after the fall use the son's point of view, then a wide shot with both faces. Frames S1-09P and S1-09W1..W8 approved by him. S1-09c/09d and S1-09h are off the board.
+
+## Round 26 (2026-11-04): Scene 2 keyframes started, then stopped by Sourabh
+Chat: https://chatgpt.com/c/6aeb23c6-534c-83ec-8f86-deae8924aaef (qyg7uh8ij, Plus), 1 image, no cap message. Sourabh: the existing Scene 2 frames are good enough; only 2 to 3 frames need work. No S2-* frame changed or added.
+Raw only, not assembled: chatgpt/s2-keys/K1-arm-enters.png (S2-01a to 01b). Sheets built, not sent: upl/s2-keys/sheet-K2..K5, sheet-G1 (2x2: 04b brow, 02b struggle, 04c, 04a struggle). Assembler build/fall/make_s2.py + s2.json, untested.
+
+## Round 26b, 27 (2026-11-04): S2-01h and the Scene 2 faces
+Same chat as round 26 (https://chatgpt.com/c/6aeb23c6-534c-83ec-8f86-deae8924aaef). 2 more images, 3 in all in this chat, no cap message. Originals S2-0x untouched.
+- S2-01h1..8 from K1-arm-enters.png (build/fall/make_s2.py, s2.json): h1 = S2-01a, h8 = S2-01b's arm on the S2-01a sheet. 01b's hem is narrower than 01a's, so the plate's sheet stays on all frames and h5 to h8 use a traced arm over it. Box and tablets are the plate's.
+- Faces (build/fall/make_faces.py, faces.json, proof build/fall/s2/faces-proof.json): F1-faces.png from sheet-F1 -> S2-04aF, S2-02aF, S2-02aG, S2-04bF (brow hook thinned; old open lip below the sheet crop painted out). F2-faces.png from sheet-F2 -> S2-05aF, S2-05bF, S2-05bG, S2-05bH. No tears on any cell.
+
+## Round 28 (2026-11-04): S2-04aF and S2-05aF redone
+Same chat as round 26, 1 image, no cap message. sheet-F3 (upl/s2-keys/build_F3.py, top row S2-04a twice, bottom row S2-05a twice) -> chatgpt/s2-keys/F3-faces.png. Kept: top left cell for S2-04aF (the top right try was heavier and read older), bottom right cell for S2-05aF (the stronger try). v1 kept: build/fall/pats/S2-04aF-up-v1.png, S2-04aF-ekonte-v1.png, S2-05aF-up-v1.png, S2-05aF-ekonte-v1.png.
+
+## Round 29 (2026-11-04): beat 7 stretched, S2-02aH to K
+Same chat as round 26, 2 images, no cap message. sheet-F4 (S2-02aF head 4 times) -> chatgpt/s2-keys/F4-faces.png -> S2-02aH, I, J, K on the S2-02aF plate (Sourabh liked this image: expressions kept as drawn; J moved 20 px down so the bindi holds; K about 6 px lower than H).
+sheet-F5 -> chatgpt/s2-keys/F5-faces.png REJECTED, not pasted: ChatGPT replaced both heads with the beat 7 head from the chat history. S2-05aG, S2-05aH, S2-04bG not made.
+
+## Round 30 (2026-11-04): S2-05aG, S2-05aH, S2-04bG
+Fresh chat, no beat 7 faces in it: https://chatgpt.com/c/6aeb3756-22ac-83ee-9a1a-7c47b48f53f6 (qyg7uh8ij), 1 image, no cap message, no retry. sheet-F5 -> chatgpt/s2-keys/F5b-faces.png, every cell in place. Eyes only pasted on the plate (build/fall/make_faces.py F5b): S2-05aG (cell 1), S2-05aH (cell 2, both lids fully closed), S2-04bG (cell 4, the stronger try; cell 3 not used).
+
+## Round 31 (2026-11-04): S2-02aL, M, N from F5-faces.png
+No new image. Sourabh: F5-faces.png, rejected in round 29 for the wrong head, has the best expression (it is the beat 7 head). Top left -> S2-02aL, top right -> S2-02aM, bottom right -> S2-02aN, on the S2-02aF plate (make_faces.py F6): moved so the bindi matches 02aF within 1 px, head area clipped by polygon so rail, coil and sleeve stay the plate's, cell's sleeve never taken. F5b (round 30) stays the source of S2-05aG, H and S2-04bG.
+
+## Round 32 (2026-11-04): S1-11d and S1-03bL
+Fresh chat https://chatgpt.com/c/6aeb4601-0bd8-83e8-8301-76338777c14d (qyg7uh8ij).
+- S1-11d: S1-11c with him removed (chatgpt/s1-fix/S1-11d-raw.png, build/fall/make_11d.py), only his area pasted: x 897 to 1376, y 556 to 1770 on the x3 plate.
+- S1-03bL: S1-03a head and neck on the S1-03b plate (build/fall/make_03bL.py). His head is NOT 2 px apart on the two plates: scaled 1.064 and set on the 03b collar. Mouths: video-lip/mouths/S1-03bL (the S1-03a set through the same transform), box 763,599,192.
+- S1-03bL eye edit: sent in the same chat (upl/pats-s1/S1-03bL-head.png) but it hung at 99% for about 10 minutes, also after a reload; no image received. S1-03bL keeps 03a's own half-lidded eyes. If the image finished later it is in that chat.
+- S1-03bL eyes: the first eye edit never finished (still 99%); resent once in a new chat https://chatgpt.com/c/6aeb48a1-8f2c-83ec-bba4-4949cf36a0a2, chatgpt/s1-fix/S1-03bL-eyes.png. Eyes only pasted (build/fall/make_03bL_eyes.py), x 758 to 933, y 600 to 701. Pre-edit frame: build/fall/pats/S1-03bL-up-v1.png. Mouth set unchanged.
+
+## Round 33 (2026-11-04): clock, spill, daylight window, S2-02aL/M/N mouth repair
+Scene 3 chat: https://chatgpt.com/c/6aeb4bf7-2718-83ee-bd2b-a4eb164261c7 (qyg7uh8ij), 3 images, no cap message.
+- S3-00a from chatgpt/s3-keys/S3-00a-raw.png; S3-00b local (build/fall/make_clock.py). Dial data build/fall/clock.json: centre 707.2, 1552.4, radius 311 x 326 on the x3 plate.
+- S3-02h1..8: H1-spill.png rejected (call button and cord moved, copied from the reference). H2-spill.png kept (reference cropped to hand and glass). Plate S3-02a; band above the tray, glass area and water pasted, food, tablet strip and tray stay the plate's; button and cord one drawing (cell 8) on all frames (build/fall/make_s2.py H). h1 to h8 in cell order.
+- Window: build/fall/repaint_window.py, one sky BGR 212,232,246 and tree BGR 150,178,168, pane polygons x colour. Originals build/fall/pats/window-old/ (S1-10a to e show no window, not touched). Do not rerun it on S2-02aL or M: window-old holds their broken mouths.
+- S2-02aL, M, N mouth: cause was the keep_sleeve mask in make_faces.py taking her dark lip line for sleeve, so the plate's mouth showed through. Fixed (bright blue only); mouth and chin now straight from the raw cell (Lanczos, light sharpen). Smeared versions: build/fall/pats/S2-02a?-up-smeared.png.
+- Window, second pass: S1-05b, build/fall/pats/S1-05b-clean.png, S1-05p1..8 repainted (same sky and tree colours; repaint_window.py now takes frame names). Sweep of the 68 Scene 1 and 2 frames in build/c15-plan.json and s1-test-C15-shots.json: no other blue glass (S1-04, 07F, 07g, 09P, 10, 12p, 13a, S2-03b show no window).
+
+## Round 34 (2026-11-04): S3-02h1..8 grip redone
+Same Scene 3 chat, 2 images, no cap message. Upload sheet-H only, no hand reference. H3-spill.png: grip right, but the call button sat on top of her forearm (rejected). H4-spill.png kept, all 8 cells (its 6 to 8 follow its 5; the old h6 to h8 did not). Grip: thumb on the near side, fingertips at the far right edge. Call button and cord now the S3-02a plate's on all frames, arm over them (make_s2.py H, stable_plate). Old set: build/fall/s2/S3-02h-v1/.
+
+## Round 35 (2026-11-04): S1-03t1..6, his head turn at line 1
+Fresh chat https://chatgpt.com/c/6aeb5663-2934-83ee-ab0b-52183ed9870b (qyg7uh8ij), 2 images, no cap message. T1-head-turn.png (sheet-T): mouths closed but two groups with one jump, kept only for its closed-mouth end keys. T2-head-turn.png (sheet-T2: those keys, head-free cells between) kept: cells 2 to 7 = t1 to t6 on the S1-03b plate (build/fall/make_03t.py), head and neck only, proof build/fall/pats/S1-03t.json.
+
+## Round 36 (2026-11-04): trimmed Scene 3 frames
+Scene 3 chat, 3 images, no cap message. Uploads upl/s3-keys/build_trim.py (sheet-A, B, C; beta-ref for his look).
+- A-panels.png -> S3-20a, S3-20b, S3-21a, S3-22a (build/fall/make_s3a.py). Both 20 cells came back with near-closed mouths: S3-20a's small open mouth is painted locally.
+- B-tremble.png -> S3-02t1..8 (make_s2.py B, then make_t_fix.py): cells came back taller and narrower than the sheet, stretched back; one glass (t4's) on all frames; t5 to t8 = t4 with only the fingers from each cell, palm-registered; button and cord from S3-02a under the arm.
+- C-mouths.png -> video-lip/mouths/S3-10a, S3-10b (closed, slight, open, round, ee).
+- S3-04a: background shrunk 8x and rebuilt by Real-ESRGAN, foreground kept (build/fall/fix_04a.py). Old: build/fall/pats/S3-04a-*-old.png.
+- S3-05: no change; socket face differs between S3-05b (empty, three slots) and S3-05-plate-tall (two dots, adapter in).

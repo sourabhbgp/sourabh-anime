@@ -1,0 +1,10 @@
+{
+ "_note": "Scene 1 C7 sync plan, read by build/make_hf_s1test.py and audio-s1-test/build_cues_s1test.py. Frame numbers are 1-based in the set. Update contact frames here when the art lands, then rerun build/s1test_c7.sh.",
+ "fall": {"start": 14.20, "hit": 15.60, "holds": [7, 6, 6, 6, 6, 6, 5],
+          "f": {"contact": 4, "leave": 5}, "g": {"contact": 6, "leave": 7}},
+ "pat_B": {"contact": 7, "t": 5.10, "hold": 2},
+ "pat_C": {"contact": 7, "t": 7.60, "hold": 2},
+ "pat_L": {"contact": 7, "in": 30.30, "t": [30.80, 31.22, 31.65], "hold": 2},
+ "look": {"floor": 15.60, "bounce": 15.94, "look_in": 16.95, "xf0": 18.35, "xf1": 18.68, "line": 19.00, "travel0": 19.22, "travel1": 20.30, "her": 20.35},
+ "shift": 2.05, "dur": 35.30, "door": 28.55, "grade_end": 33.50
+}

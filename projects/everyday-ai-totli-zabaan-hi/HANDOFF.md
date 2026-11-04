@@ -1,5 +1,57 @@
 # Reel eight "Bai...tho": handoff (2026-11-04, end of session)
 
+**Next session: start directly on Scene 4, the night scene.** Old Scene 3 is DISCARDED (Sourabh: keep the film near 2 min). Scenes 1 and 2
+stay as they are: do not touch them until he asks for fine tuning. Nothing is drawn, voiced or directed for Scene 4 yet.
+
+## Scene 4 brief (his plot, approved)
+Script: `concepts/bridge-s2-s4-v2.md`, then the crying part of Scene 4 in `concepts/merged-v3.md`. Night, medicine time. The glass is
+EMPTY (everyone must notice). She cannot move, the jug is out of reach. She presses the button, nothing, again, nothing. She sees the plug
+out and his charger in the socket; she does not know how. "Be.. be.." to the door, silence. She swallows the tablet dry. Then she cries for the
+first and only time, fights for the word, "Be...ta. Bai...tho.", a tiny surprised smile on a wet face, nobody heard.
+
+His notes for it:
+- Night is dim, low light, as when people sleep, but everything stays visible. Not near black.
+- Time passing: he does NOT like the clock going day to night. Bring a more creative director's idea (best plus two alternatives).
+  The clock frames `S3-00a/b` exist if he changes his mind.
+- Main story frames are SINGLE full images, never 2x2 cells (the son looked off from 2x2). Grids only for hand in-betweens, mouths, blinks.
+- Proper pauses, camera angles, moves. Few frames, long holds on her face; slow changes. Slow zoom onto her face at the peak; faces big and at
+  full colour. Hand actions may have keyframes like the finger release. A tremble is fine, in the fingers, the hand stays put.
+- He said narration and script decisions are fine; go through the whole pipeline, skip nothing: director, expressions, voice, frames, sound,
+  HyperFrames, independent QA, taste review. Describe new frames before drawing unless he says "do everything yourself" (he did for this scene).
+- Keep scene length tight: about 30 s; whole film about 2:15 (Scenes 1 and 2 are 50 s).
+
+## Where things stand
+- **Best cut of Scenes 1 and 2: `render/s1-test-C15.mp4`** (he said OK) plus the later fixes built into C17's first 49.9 s: `render/s1-test-C17.mp4`
+  (daylight windows, head turn at 1.27, sharper zoom, stepped blink, louder mix). C17's Scene 3 is the discarded one: cut the film at 49.90 s.
+  Build: `build/s1test_c17.sh`, `build/make_hf_s1test.py`, times `build/c17-plan.json`. All versions in `render/S1-TEST-NOTES.md`.
+- Scene 2 = reach `S2-04aF`, fingers `S2-03b`, the moment `S2-02aL/M/L` (his best face from `board/chatgpt/s2-keys/F5-faces.png`, zoom 1.30 to 1.80),
+  fade, calm end `S2-05bF`. She does not cry before Scene 4.
+- Music: "In This Moment" (Scott Buckley, CC BY 4.0), credit in `render/SOURABH-NOTES-C.md`. Nobody has heard the mix by ear: "roz ka" and the door creak need his listen.
+- Taste scores: Scene 2 about 8.2, whole about 8.3 (gate 8.5). Last QA on Scenes 1 and 2 passed with minors (`review/qa-C14-independent.md`, `review/qa-C16-independent.md`).
+
+## Parked for his fine tuning of Scenes 1 and 2
+- "Haan haan, bye!" must be heard before Scene 6's "Bye nahi, baitho": my proposal is to add it at the end of Scene 1 (takes exist in `audio-s1-s3/`).
+- If the plug is not shown being pulled, Scene 4's charger in the socket carries it.
+- Scene 6's reveal, Scene 7's plug back in still stand.
+
+## Later scene notes
+`board/DIRECTOR-S2-S8.md` is older: its Scene 3 and time-of-day lines are out of date (Scenes 1 and 2 are afternoon now). `board/DIRECTOR-S3-v2.md` is the discarded scene's plan.
+The Scene 3 art (`S3-00*`, `S3-02t*`, `S3-02h*`, `S3-20*`, `S3-21a`, `S3-22a`, `S3-10` mouths) is kept on disk until the reel closes; `S3-05*`, `S3-09a` may help the socket shot.
+
+## Accounts and tools
+- ChatGPT Plus: "personal chrome m5" (deviceId 40d98b5d-08dd-4109-a29a-d04033bd0850), account qyg7uh8ij, own tab group, close tabs. One chat per scene, record URLs in `board/CHANGES.md`.
+- Agents: flat, max 2 workers. Art agent must never reject an image for being the wrong cell without looking at the face (F5 was the best face).
+
+---
+Older notes follow (superseded where they conflict).
+
+# Reel eight: latest (2026-11-04 evening)
+- Sourabh OK'd **C15** (`render/s1-test-C15.mp4`, Scenes 1 and 2) apart from the window repaint, which is done. C16 adds Scene 3 (`build/s1test_c16.sh` when built).
+- Scene 2 = reach, fingers, the moment (F5 faces `S2-02aL/M`, zoom 1.30 to 1.80), calm end face. Few frames, long holds. Scene 3 opens on the clock (`S3-00a/b`, 3 to 6), spill keyframes `S3-02h1..8`.
+- Time of day: Scenes 1 and 2 afternoon (windows repainted), Scene 3 evening to night. She cries only in a later scene.
+
+# Reel eight "Bai...tho": handoff (2026-11-04, end of session)
+
 Next session: **Scene 1 only.** Sourabh will first go through the storyboard (`board/out/ekonte.html`) and give his
 notes; start Scene 1 work from those notes. **Reuse the existing frames** (80 to 90% are right); fix only the wrong ones.
 Do not redraw from scratch (the ChatGPT image cap costs 12 h).

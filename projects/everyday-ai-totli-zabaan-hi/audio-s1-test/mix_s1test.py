@@ -196,6 +196,7 @@ for v in CUES["voices"]:
     else:
         y = room(vchain(full, v["hp"], v["lp"]), v["pan"], v["room"], v["wet_under"])
         y = at_level(y, v["level"], "int", a, b)
+    if "ride" in v: y = y * db2(env([tuple(k) for k in v["ride"]]))[:, None]   # a small level ride inside a line (dB knots, mix time)
     add_event(a, "voices", v["what"], file=v["file"], emotion=v["emotion"], phrases=ph, until=b)
     vlines[v["id"]] = y; vbus += y
 
@@ -309,8 +310,12 @@ if MU:
         mraw, _ = sf.read(f"{d}/m.wav", dtype="float64", always_2d=True)
     mx = place(width(mraw, MU.get("width", 1.0)), MU["t"])   # M/S width < 1: the piano is recorded wide (mono fold)
     if MU.get("lp"): mx = butter(mx, MU["lp"], "low")
-    cal_a, cal_b = MU["cal_win"]
-    mx = mx * db2(A + MU["cal_level"] - lufs_int(mx, cal_a, cal_b))   # env 0 dB = the music reads A+cal_level over cal_win
+    if "cal_src" in MU:   # calibrate on the file itself (seconds after file_offset) when that window is past the end of this mix
+        src_ = width(mraw, MU.get("width", 1.0))[int(MU["cal_src"][0] * SR):int(MU["cal_src"][1] * SR)]
+        mx = mx * db2(A + MU["cal_level"] - lufs_int(src_))
+    else:
+        cal_a, cal_b = MU["cal_win"]
+        mx = mx * db2(A + MU["cal_level"] - lufs_int(mx, cal_a, cal_b))   # env 0 dB = the music reads A+cal_level over cal_win
     g = env(MU["env"]); g = np.where(g <= -99.0, -400.0, g)   # -100 knots mean true silence (no -60 dB residue)
     duck = np.zeros(N)   # per line: down `depth` from ramp_in before the line's first word to its last, back over `recover`
     for v in CUES["voices"]:
@@ -322,7 +327,7 @@ if MU:
     add_event(MU["t"], "music", MU["what"], file=MU["file"], file_offset=MU["file_offset"])
     for k_ in MU.get("marks", []): add_event(k_[0], "music", k_[1])
 
-endf = db2(env([(CUES["end_fade"][0], 0), (CUES["end_fade"][1], -80)]))[:, None]
+endf = db2(env([tuple(k) for k in CUES["end_knots"]] if "end_knots" in CUES else [(CUES["end_fade"][0], 0), (CUES["end_fade"][1], -80)]))[:, None]   # end_knots: a fade heard over its whole length (0 to -80 dB in 1 s is gone in 0.4 s)
 for bus in (vbus, obus, ibus, fbus, mbus): bus *= endf
 pre = vbus + obus + ibus + fbus + mbus
 for name, bus in [("voices", vbus), ("outside", obus), ("inside", ibus), ("foley", fbus), ("music", mbus), ("pre-limiter", pre)]:

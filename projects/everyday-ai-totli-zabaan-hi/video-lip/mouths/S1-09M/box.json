@@ -4,5 +4,54 @@
   762,
   570,
   180
- ]
+ ],
+ "mouth": [
+  90.0,
+  108.0
+ ],
+ "fits": [
+  {
+   "mouth": 0,
+   "scale": 1.075,
+   "shift": [
+    4,
+    3
+   ],
+   "err": 5.16
+  },
+  {
+   "mouth": 1,
+   "scale": 1.075,
+   "shift": [
+    3,
+    3
+   ],
+   "err": 5.06
+  },
+  {
+   "mouth": 2,
+   "scale": 1.07,
+   "shift": [
+    2,
+    2
+   ],
+   "err": 4.98
+  },
+  {
+   "mouth": 3,
+   "scale": 1.07,
+   "shift": [
+    2,
+    2
+   ],
+   "err": 5.35
+  }
+ ],
+ "names": [
+  "closed",
+  "slight",
+  "open",
+  "round"
+ ],
+ "fits_extra": []
 }

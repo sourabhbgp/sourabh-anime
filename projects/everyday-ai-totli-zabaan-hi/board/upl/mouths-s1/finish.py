@@ -4,7 +4,7 @@ from PIL import Image
 from faces import PROJ
 PY = os.path.join(PROJ, '../../.venv-parler/bin/python'); AM = os.path.join(PROJ, '../../scripts/align_mouths.py')
 CELLS = os.path.join(PROJ, 'board/chatgpt/mouths-s1/cells')
-MOUTH = {p: (0.5, 0.6) for p in ['S1-05a','S1-05b','S1-05c','S1-06Ra','S1-06Rb','S1-08a','S1-08b','S1-13a','S1-13b','S1-03a','S1-06a','S1-06b','S1-09b','S1-09M','S1-11b']}
+MOUTH = {p: (0.5, 0.6) for p in ['S1-05a','S1-05b','S1-05c','S1-06Ra','S1-06Rb','S1-08a','S1-08b','S1-13a','S1-13b','S3-10a','S3-10b','S1-03a','S1-03b','S1-06a','S1-06b','S1-09b','S1-09M','S1-11b']}
 def grid2(files, dst):
     ims = [Image.open(f).convert('RGB') for f in files]; S = ims[0].size[0]; g = 48
     sh = Image.new('RGB', (2 * S + 3 * g, 2 * S + 3 * g), 'white')
