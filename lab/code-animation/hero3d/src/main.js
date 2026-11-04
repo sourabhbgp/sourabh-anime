@@ -5,16 +5,17 @@ import { COLORS, ANCHORS } from './spec.js';
 import { buildHead } from './parts/head.js';
 import { buildHair } from './parts/hair.js';
 import { buildBody } from './parts/body.js';
-import { matchFrame } from './refAlign.js';
+import { matchFrame, matchBodyFrame } from './refAlign.js';
 import { setupAnim } from './anim/player.js';
 import { ANIM_CLIP } from './anim/clip.js';
 import { HANDS_CLIP } from './anim/handsClip.js';
 import { makeMocapClip } from './mocap/mocapClip.js';
 
 const q = new URLSearchParams(location.search);
-const isMatch = q.get('view') === 'match'; // round 3: front ortho view framed exactly like the master image
+const isBodyMatch = q.get('view') === 'matchbody'; // full body framed like the full-body reference
+const isMatch = q.get('view') === 'match' || isBodyMatch; // round 3: front ortho view framed exactly like the master image
 const wide = q.get('wide') === '1' && !q.has('snap') && !isMatch; // inspection mode: canvas fills the window
-const W = 1080, Hpx = isMatch ? 1080 : 1920; // 9:16 reel frame (square for match)
+const W = 1080, Hpx = isBodyMatch ? 1890 : isMatch ? 1080 : 1920; // 9:16 reel frame (square for match)
 const canvas = document.getElementById('c');
 if (wide) document.body.classList.add('wide');
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true });
@@ -24,12 +25,14 @@ renderer.outputColorSpace = THREE.SRGBColorSpace;
 
 const scene = new THREE.Scene();
 scene.background = new THREE.Color(COLORS.bg);
+const frameOf = () => { if (isBodyMatch) return matchBodyFrame(); const f = matchFrame(); return { ...f, halfX: f.half, halfY: f.half }; };
+const refImg = isBodyMatch ? '/ref/fullbody.png' : '/ref/master.png';
 let camera = new THREE.PerspectiveCamera(24, W / Hpx, 0.05, 50);
 if (isMatch) {
-  const f = matchFrame();
-  camera = new THREE.OrthographicCamera(f.cx - f.half, f.cx + f.half, f.cy + f.half, f.cy - f.half, 0.05, 50);
+  const f = frameOf();
+  camera = new THREE.OrthographicCamera(f.cx - f.halfX, f.cx + f.halfX, f.cy + f.halfY, f.cy - f.halfY, 0.05, 50);
   camera.position.set(0, 0, 5);
-  document.body.classList.add('match');
+  document.body.classList.add('match'); if (isBodyMatch) document.body.style.setProperty('--ar', '768 / 1344');
 }
 
 // Ground: soft contact shadow only.
@@ -51,6 +54,7 @@ scene.add(hero);
 // Named views. ?view=front|q34|side|back|face|faceq34|full
 const VIEWS = {
   match: { pos: [0, 0, 5], target: [0, 0, 0] },
+  matchbody: { pos: [0, 0, 5], target: [0, 0, 0] },
   full: { pos: [0, 1.05, 5.2], target: [0, 0.88, 0] },
   front: { pos: [0, 1.05, 5.2], target: [0, 0.88, 0] },
   q34: { pos: [3.4, 1.15, 3.9], target: [0, 0.88, 0] },
@@ -64,6 +68,11 @@ const VIEWS = {
   waistq34: { pos: [1.75, 1.35, 2.05], target: [0, 1.28, 0] },
   waistside: { pos: [2.7, 1.3, 0], target: [0, 1.28, 0] },
   waistback: { pos: [0, 1.32, -2.7], target: [0, 1.28, 0] },
+  legs: { pos: [0, 0.62, 3.0], target: [0, 0.55, 0] },
+  legsq34: { pos: [1.95, 0.68, 2.3], target: [0, 0.55, 0] },
+  legsside: { pos: [3.0, 0.62, 0], target: [0, 0.55, 0] },
+  legsback: { pos: [0, 0.62, -3.0], target: [0, 0.55, 0] },
+  feet: { pos: [0.55, 0.4, 1.25], target: [0, 0.07, 0.03] },
   handL: { pos: [0.235, 0.77, 0.75], target: [0.235, 0.77, 0] }, // hand close-ups; ?handview=palm|back|pinky turns the hand
   handR: { pos: [-0.235, 0.77, 0.75], target: [-0.235, 0.77, 0] },
   anim: { pos: [0, 1.5, 2.0], target: [0, 1.46, 0] }, // head and shoulders: the Phase 2 test clip (src/anim/)
@@ -102,10 +111,10 @@ if (wide) { addEventListener('resize', fit); fit(); }
 // Master overlay (match view): a plane in front of everything; ?ref=0..1 sets its opacity.
 let overlay = null;
 if (isMatch) {
-  const f = matchFrame();
-  const tex = new THREE.TextureLoader().load('/ref/master.png');
+  const f = frameOf();
+  const tex = new THREE.TextureLoader().load(refImg);
   tex.colorSpace = THREE.SRGBColorSpace;
-  overlay = new THREE.Mesh(new THREE.PlaneGeometry(f.half * 2, f.half * 2),
+  overlay = new THREE.Mesh(new THREE.PlaneGeometry(f.halfX * 2, f.halfY * 2),
     new THREE.MeshBasicMaterial({ map: tex, transparent: true, opacity: parseFloat(q.get('ref') || '0'), depthTest: false }));
   overlay.position.set(f.cx, f.cy, 1);
   overlay.renderOrder = 999;
@@ -117,7 +126,7 @@ if (isMatch) {
     document.getElementById('views').after(box);
     box.querySelector('#op').oninput = (e) => { overlay.material.opacity = +e.target.value; };
     const img = document.createElement('img');
-    img.src = '/ref/master.png'; img.id = 'masterimg';
+    img.src = refImg; img.id = 'masterimg';
     canvas.after(img);
   }
 }

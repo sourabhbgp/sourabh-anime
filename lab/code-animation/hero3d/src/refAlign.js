@@ -22,3 +22,11 @@ export function matchFrame() {
   const cy = FACE.eyeY - (REF.size / 2 - midY) * mPerPx;
   return { cx, cy, half, mPerPx };
 }
+
+// Full-body reference (public/ref/fullbody.png, 768x1344, klein v3-2500 frame). Sole on y=0, hair top on H. Tune the pixels if off.
+export const REF_BODY = { w: 768, h: 1344, soleY: 1300, topY: 35, midX: 395, topWorld: 1.72 };
+export function matchBodyFrame() {
+  const r = REF_BODY;
+  const mPerPx = r.topWorld / (r.soleY - r.topY);
+  return { cx: (r.w / 2 - r.midX) * mPerPx, cy: (r.soleY - r.h / 2) * mPerPx, halfX: (r.w / 2) * mPerPx, halfY: (r.h / 2) * mPerPx, mPerPx };
+}
