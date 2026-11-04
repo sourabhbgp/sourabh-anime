@@ -7,6 +7,7 @@
 import * as THREE from 'three';
 import { makeMocapClip } from '../../mocap/mocapClip.js';
 import { HANDS_CLIP } from '../../anim/handsClip.js';
+import { WALK_CYCLE } from '../../walk/walkClip.js';
 
 const DOWN = new THREE.Vector3(0, -1, 0);
 const sstep = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
@@ -53,7 +54,7 @@ export function bakeCloth(up0Inv, rest) {
   if (typeof location === 'undefined') return null;
   const q = new URLSearchParams(location.search), view = q.get('view');
   if (q.has('noclothbake')) return null;
-  const clip = view === 'mocap' ? makeMocapClip(q) : view === 'hands' ? HANDS_CLIP : null;
+  const clip = view === 'mocap' ? makeMocapClip(q) : view === 'hands' ? HANDS_CLIP : view === 'walk' ? WALK_CYCLE : null;
   if (!clip) return null;
   const { FPS, FRAMES, poseAt } = clip;
   const S = { L: [], R: [] }, frameOf = new Map();

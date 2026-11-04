@@ -8,7 +8,7 @@ export function setupAnim({ clip, hero, scene, camera, renderer, query }) {
   const { FPS, DUR, FRAMES, poseAt, buttons } = clip;
   const twos = query.get('twos') === '1';
   const snap = query.has('snap');
-  const rig = buildRig(hero, { arms: !!poseAt(0, 0).arms });
+  const rig = buildRig(hero, { arms: !!poseAt(0, 0).arms, legs: !!poseAt(0, 0).legs });
   const hair = bakeHair(rig, clip);
   if (query.has('cam')) { camera.position.set(...query.get('cam').split(',').map(Number)); camera.lookAt(0, 1.42, 0.1); } // debug: check contact from another side
   camera.updateMatrixWorld();
@@ -21,6 +21,7 @@ export function setupAnim({ clip, hero, scene, camera, renderer, query }) {
     const tt = fr / FPS;
     const pose = poseAt(tt, fr);
     rig.apply(pose);
+    clip.onSeek?.(tt);
     if (!query.has('nosway')) hair.apply(tt); // ?nosway: debug, hair stays at rest
     rig.finish(camera, pose);
     updateToon(camera);
@@ -48,6 +49,7 @@ export function setupAnim({ clip, hero, scene, camera, renderer, query }) {
   if (twos) other.delete('twos'); else other.set('twos', '1');
   ui.innerHTML = `<button id="pp">pause</button>${buttons.map(([n], i) => `<button data-b="${i}">${n}</button>`).join('')}<input id="sc" type="range" min="0" max="${FRAMES - 1}" step="1" value="0"><span id="tc"></span><a href="?${other}">${twos ? 'smooth 24' : 'on twos'}</a>`;
   document.getElementById('views').after(ui);
+  clip.onUi?.(ui);
   const pp = ui.querySelector('#pp'), sc = ui.querySelector('#sc'), tc = ui.querySelector('#tc');
   let playing = true, clock0 = performance.now(), held = 0;
   const label = () => { sc.value = shown; tc.textContent = (shown / FPS).toFixed(2) + ' s'; };

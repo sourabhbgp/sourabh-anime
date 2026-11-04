@@ -7,6 +7,7 @@ import { ANCHORS } from '../spec.js';
 import { MOUTH_CELLS } from '../parts/head/mouth.js';
 import { setHeadMatrix, setLightDir } from '../toon.js';
 import { buildArmRig } from './armRig.js';
+import { buildLegRig } from '../walk/legRig.js';
 
 const D = THREE.MathUtils.degToRad;
 const NECK_W = [1.402, 1.46]; // world height: below the first the neck is the collar's, above the second the head's
@@ -117,7 +118,7 @@ function skinNeck(chest, neckRoot, head) {
   };
 }
 
-export function buildRig(hero, { arms = false } = {}) {
+export function buildRig(hero, { arms = false, legs = false } = {}) {
   const by = (n) => hero.getObjectByName(n);
   const spine = by('spine'), chest = by('chest'), head = by('head'), hair = by('hair');
   const local = by('headLocal'), skull = by('skull');
@@ -139,12 +140,15 @@ export function buildRig(hero, { arms = false } = {}) {
 
   const updateNeck = skinNeck(chest, neckRoot, head);
   const armRig = arms ? buildArmRig(hero) : null;
+  const legRig = legs ? buildLegRig(hero) : null;
+  const pelvis = by('pelvis');
   const updateNose = mirrorNoseStrip(head);
   const spine0 = spine.position.clone(), root0 = neckRoot.position.clone();
   const parts = { eyeR: by('eyeR'), eyeL: by('eyeL'), browR: by('browR'), browL: by('browL'), mouth: by('mouth') };
 
   // body only: spine, neck, head. Cheap enough for the hair pre-simulation.
   function applyBody(p) {
+    if (p.root) { pelvis.position.copy(p.root.pos); pelvis.quaternion.copy(p.root.quat); } // a walk: hips carry the body, head and hair follow
     const b = p.breath;
     const shrug = p.shrug || 0; // no shoulder-height bone to drive: the torso rises and the head sinks into it
     spine.position.set(spine0.x, spine0.y + 0.0042 * b + 0.0075 * p.ha + 0.013 * shrug, spine0.z); // ha: the laugh's shoulder bounce
@@ -178,6 +182,7 @@ export function buildRig(hero, { arms = false } = {}) {
   function apply(p) {
     applyBody(p);
     if (armRig) armRig.apply(p.arms);
+    if (legRig) legRig.apply(p.legs);
     updateNeck();
     applyFace(p);
   }
