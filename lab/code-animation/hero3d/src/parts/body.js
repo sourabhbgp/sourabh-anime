@@ -243,34 +243,18 @@ function teeShapes(teeWorld, sleeveWorld) {
     }
     return (lo + hi) / 2;
   };
-  const raw = [];
-  for (let i = 0; i <= 10; i++) { const y = 1.25 - i * 0.0108; raw.push([crossX(y), y]); }
-  // A straight fit: the scan is noisy in x, and the wobble tore the strip into a ring.
-  const n0 = raw.length, my = raw.reduce((a, r) => a + r[1], 0) / n0, mx = raw.reduce((a, r) => a + r[0], 0) / n0;
-  const slope = raw.reduce((a, r) => a + (r[1] - my) * (r[0] - mx), 0) / raw.reduce((a, r) => a + (r[1] - my) ** 2, 0);
   const rows = [];
-  for (let i = 0; i <= 20; i++) { const y = 1.25 - i * 0.0054; rows.push([mx + slope * (y - my), y]); }
-  const edge = { L: [], R: [] }, pit = { L: [], R: [] }, edgeInk = { L: [], R: [] };
+  for (let i = 0; i <= 10; i++) { const y = 1.25 - i * 0.0108; rows.push([crossX(y), y]); }
+  const pit = { L: [], R: [] }, edgeInk = { L: [], R: [] };
   for (const [tag, sd] of [['L', 1], ['R', -1]]) {
     const ink = rows.map(([x, y]) => onTee(sd * (x - 0.0006), y, 0.0022)).filter(Boolean);
     edgeInk[tag].push(taperStroke(ink, 0.0016));
-    // One solid tapered shadow on the torso beside the line: widest high up, a point at the cuff.
-    const pos = [], idx = [];
-    rows.forEach(([x, y], i) => {
-      const t = i / (rows.length - 1), w = 0.0125 * Math.min(1, t / 0.12) * (1 - t) ** 0.8;
-      pos.push(...onTee(sd * (x + 0.004), y, 0.0042), ...onTee(sd * (x - w), y, 0.0042));
-    });
-    for (let i = 0; i < rows.length - 1; i++) { const a = i * 2; idx.push(a, a + 1, a + 2, a + 2, a + 1, a + 3); }
-    const strip = new THREE.BufferGeometry();
-    strip.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
-    strip.setIndex(idx);
-    edge[tag].push(strip);
     const f1 = shape([[sd * 0.18, 1.24], [sd * 0.15, 1.2], [sd * 0.112, 1.178]], 0.006);
     const f2 = shape([[sd * 0.176, 1.2], [sd * 0.15, 1.15], [sd * 0.128, 1.125]], 0.0045);
     if (f1) pit[tag].push(f1);
     if (f2) pit[tag].push(f2);
   }
-  return { folds, edge, edgeInk, pit };
+  return { folds, edgeInk, pit };
 }
 
 function teeFolds() {
@@ -355,17 +339,7 @@ const NECK_ST = [
   { y: 1.49, rx: 0.045, rz: 0.036, z: -0.005, x: 0.001 },
   { y: 1.505, pole: true },
 ];
-function neckWorldGeo() {
-  const g = smoothLoft(NECK_ST, { seg: 40, step: 0.004 });
-  // The skin beside the neck follows the bent neckline, so no dark gap opens at the band in 3/4. Only z moves.
-  const p = g.attributes.position;
-  for (let i = 0; i < p.count; i++) {
-    const k = sstep(0.055, 0.085, Math.abs(p.getX(i))) * (1 - sstep(1.388, 1.41, p.getY(i)));
-    if (k > 0 && p.getZ(i) > TEE_Z) p.setZ(i, p.getZ(i) + k * (collarWarpZ(p.getZ(i) + 0.012) - p.getZ(i)));
-  }
-  g.computeVertexNormals();
-  return g;
-}
+const neckWorldGeo = () => smoothLoft(NECK_ST, { seg: 40, step: 0.004 });
 const neckCurves = (() => {
   const st = NECK_ST.filter((r) => !r.pole), ys = st.map((r) => r.y);
   return { rx: new Curve1D(ys, st.map((r) => r.rx)), rz: new Curve1D(ys, st.map((r) => r.rz)), z: new Curve1D(ys, st.map((r) => r.z)), n: new Curve1D(ys, st.map((r) => r.n ?? 2)) };
@@ -567,7 +541,7 @@ function buildArmL(chest) {
 
   const fore = joint('forearmL', upper, A.elbowL);
   const lenF = aim(fore, A.wristL);
-  mesh('elbowCapL', fore, blob(0.027, 0.03, 0.03).translate(0, 0, -0.007), COLORS.skin); // slight point when bent
+  mesh('elbowCapL', fore, blob(0.03, 0.031, 0.031), COLORS.skin);
   mesh('forearmSkinL', fore, forearmGeo(lenF), COLORS.skin);
   // Elbow landmark: one short skin tick on the outer line, just under the cuff.
   const tick = new THREE.Mesh(taperStroke([[0.0312, 0.012, -0.0135], [0.0332, -0.004, -0.0135], [0.0318, -0.021, -0.0115]], 0.0011), SKIN_INK_2S);
@@ -664,11 +638,13 @@ export function buildBody() {
   const SHADE = flat(COLORS.tee[1], { side: THREE.DoubleSide });
   for (const g of shapes.folds) skinnedMesh('teeFold', spine, onSpine(g), SHADE, skel, root);
   for (const g of teeFolds()) skinnedMesh('teeFoldInk', spine, onSpine(g), INK, skel, root);
+  // Arm-down ink and arm-up folds fade with the arm angle (never an instant swap). One material per side and group.
   const armDown = { L: [], R: [] }, armRaised = { L: [], R: [] };
+  const fadeMat = (hex) => flat(hex, { side: THREE.DoubleSide, transparent: true, depthWrite: false });
+  const downMat = { L: fadeMat(COLORS.line), R: fadeMat(COLORS.line) }, upMat = { L: fadeMat(COLORS.tee[1]), R: fadeMat(COLORS.tee[1]) };
   for (const t of ['L', 'R']) {
-    for (const g of shapes.edge[t]) armDown[t].push(skinnedMesh('sleeveEdgeShade' + t, spine, onSpine(g), SHADE, skel, root));
-    for (const g of shapes.edgeInk[t]) armDown[t].push(skinnedMesh('sleeveEdgeInk' + t, spine, onSpine(g), INK, skel, root));
-    for (const g of shapes.pit[t]) armRaised[t].push(skinnedMesh('armpitFold' + t, spine, onSpine(g), SHADE, skel, root));
+    for (const g of shapes.edgeInk[t]) armDown[t].push(skinnedMesh('sleeveEdgeInk' + t, spine, onSpine(g), downMat[t], skel, root));
+    for (const g of shapes.pit[t]) armRaised[t].push(skinnedMesh('armpitFold' + t, spine, onSpine(g), upMat[t], skel, root));
   }
 
   // Sleeves: root on the helper, blending to the arm over 9 cm.
@@ -698,8 +674,11 @@ export function buildBody() {
       a.sh.position.y = a.sh0.y + 0.024 * raise;
       a.helper.position.y = a.h0.y + 0.024 * raise;
       a.lift.position.y = a.l0.y + 0.05 * sstep(0.9, 1.6, angle);
-      for (const m of armDown[a.tag]) m.visible = angle < 0.6;
-      for (const m of armRaised[a.tag]) m.visible = angle > 1.0;
+      const down = 1 - sstep(0.45, 0.75, angle), upF = sstep(0.85, 1.15, angle);
+      downMat[a.tag].opacity = down;
+      upMat[a.tag].opacity = upF;
+      for (const m of armDown[a.tag]) m.visible = down > 0;
+      for (const m of armRaised[a.tag]) m.visible = upF > 0;
     }
     teeLift.position.y = lift0.y + 0.024 * top;
     pelvisUpdate.call(this, force);

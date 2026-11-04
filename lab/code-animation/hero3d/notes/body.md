@@ -203,12 +203,17 @@ Next:
 
 ## Waist round w4 (judge w3)
 - Folds: three short curved shapes, fat at a tension point and thin fast (`shape(..., true)`); strong at his left armpit,
-  small at each shoulder. Armpit: one solid tapered strip on a straight fit of `crossX` (the scan noise made the ring).
+  small at each shoulder. Armpit strip: removed in w6.
 - Crotch mark deleted. Shorts inner ink uses the shorts shadow tone, so the hip crease lines vanish.
 - armup: `shoulderLiftL/R` bones (children of chest) rise 5 cm between 0.9 and 1.6 rad of arm angle; the tee top is
   weighted to them on a gradient (|x| 0.10 to 0.20, y 1.31 to 1.345). Sleeve outer side nearly rigid, armpit side blends 9 cm.
-- `?pose=a30` etc: both arms at that angle. Elbow cap has a slight point. `sleeveFoldL/R`, slight waist line.
-- q34 collar: neckline warp softened (0.8) and neck skin beside the band follows it (z only).
+- `?pose=a30` etc: both arms at that angle. `sleeveFoldL/R`, slight waist line.
+- q34 collar: neckline warp softened to 0.8 (the neck skin warp was reverted in w6).
+
+## Waist round w6 (judge w5, reverts)
+- Sleeve edge ink back on the raw `crossX` curve; `sleeveEdgeShade` deleted (ink alone separates the sleeve).
+- `neckWorldGeo` warp and the elbow point reverted. The q34 dark gap beside the neck and the round bent elbow are accepted.
+- Arm-down ink fades out over 0.45 to 0.75 rad, armpit folds fade in over 0.85 to 1.15 rad (`downMat`, `upMat`, per side).
 
 ## Reused open code and research (Sourabh asked for open building blocks first)
 - REUSED: scottstts/Threejs-Awesome-Graphics-Agent-Skills, MIT (c) 2026 Scott Sun,
