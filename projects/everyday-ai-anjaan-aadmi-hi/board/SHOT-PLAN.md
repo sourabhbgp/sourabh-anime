@@ -63,3 +63,13 @@ Shot 6 then opens on Papa with the paper already lowered (17.3 to 19.3, no cross
 
 ## Sourabh 2026-11-05, ending
 New last shot, 22.7 to 27.1: paper lowers, Papa looks straight at the viewer, polite: "Aaye hain toh... follow karke hi jaiyega." Then the paper goes up and the snap ends the reel. Reuses the paper-down drawing, eyes to camera (mouths needed).
+
+## Sourabh 2026-11-05, night and ages (overrides everything above where they differ)
+Story time is NIGHT, about 9 PM: he slept through the whole day. Clock 9:00, sticker "9 PM", "Good morning" stays and gets funnier. Warm lamp light, as in Mummy's birthday reel.
+Mummy = adult early 50s, from birthday part 1. Sourabh = tall 20-year-old, the 50K anime lead, never softened. Audio unchanged: chopping is dinner prep, "din mein kabhi dekha nahi" still works.
+
+## Sourabh 2026-11-05, the son's two faces (his pick, from lab/lead-phase2/dataset)
+Image 36 (tired and bored): doorway and the blank face after Mummy's line. Image 26 (sulky pout, side glance): "Kya Papa...". No other faces for him; the yawn is 36 with the mouth opened.
+
+## Heights (Sourabh 2026-11-05)
+Son 5'8", Papa 5'5", Mummy 5'2". The son is taller than both parents. Mummy's head comes to about his chin or mouth; Papa's to about his eyebrows or nose.
