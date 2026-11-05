@@ -57,3 +57,19 @@ New page, zero followers, so strangers decide reach: lead with the most shared r
   Suite's Edit Post cannot change it (video edit greyed out), and the reel viewer's menu has no option.
 - **AI label: always ON.** Meta requires it for realistic-sounding AI audio (our ElevenLabs voices), and the
   ChatGPT art carries C2PA signals Meta reads anyway. Matches the caption's AI line.
+
+## 2026-11-05: Mummy ka birthday part 1 posted
+
+https://www.facebook.com/reel/1444970207135737/ , 4:34 PM IST. Version C with the spoon hook (`out/final-instagram-c.mp4`,
+2:21, the same file as Instagram and YouTube, pulled from HF into a scratch folder, sha256 matches MEDIA.json). Instagram
+caption from `publish.md` unchanged, music credit last, AI label on, Public, Share to Instagram off. "Safe to publish" passed.
+
+- **Thumbnail left automatic at Sourabh's call:** the feed shows the young Sourabh birthday card frame ("looking better and
+  cute"); the page's Reels tab shows the kitchen frame. Do not upload the poster unless he asks.
+- **Meta mutes the audio in 24 territories** (music claim, Kevin MacLeod tracks likely). India, US, UK, UAE, Pakistan and Nepal
+  are not on the list. Resolve not clicked. Details: Copyright enforcements page, from the notice on the post.
+- **Part 2 is not on Facebook yet;** this caption says "Part 2 jald aa raha hai". Post it soon.
+- **Composer changes:** the caption box is now on the first screen; Next opens settings (AI label, Post). Paste the caption with a
+  synthetic `paste` ClipboardEvent on the focused box. The 9 MB pieces upload still works (14 pieces); hash the joined Blob in
+  page JS before handing it to Facebook. The reel took about a minute to appear in Content Library.
+- Thumbnail path now: Content Library, "...", Edit post, media Edit (not the X, which removes the media); not walked to the end.
