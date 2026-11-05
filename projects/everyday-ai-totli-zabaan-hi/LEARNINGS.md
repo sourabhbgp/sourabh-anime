@@ -26,3 +26,13 @@
 - Corrections in a chat did not fix hands; fresh chats with better facts did.
 - Do not dictate an expression ("eyes wider" read as shock). Describe the moment and let ChatGPT choose among four.
 - "Closer" in a brief became a 1.76x push and broke half-frame: give numbers, and check briefs against the saved rules.
+
+## 2026-11-05 to 06: Scenes 4 fine tune to the end of the film
+- He rates the half built with one chat per scene, single frames, API director, audio first, and per-cut pacing as A; the older half as B.
+- ChatGPT as director was rejected for the ending; an independent API director with the skill and story only reached the best beat (he nearly leaves again) and the same payoff line on its own.
+- Tape plays inside the camcorder, zoomed until only a strip of bezel shows: better than full screen and better than a small screen.
+- The reversal is the film's meaning: she understood his broken word, he could not understand hers. A setup line was not needed.
+- A 2 year old does not speak: a real CC0 baby recording beat any voice. "No pause" means re-take, not trim.
+- Not every cut is slow: fast on action and his world, slow only for time and feeling, out of a still frame. Slow fades between moving poses ghost.
+- Music: audible, 10 to 13 dB under speech level in gaps; never stops after the tape; his party world has no sad music.
+- Check story counts before a trim: the "three presses" note was wrong and cost a beat.

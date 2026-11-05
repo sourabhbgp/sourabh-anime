@@ -1,0 +1,40 @@
+{
+ "s5_rebuild_vs_F2_before_98.9_dBFS": -124.1,
+ "s5_music_after_102_peak_dBFS": -240.0,
+ "s6_music_model_resid_dB": -144.8,
+ "s6_join_21.4_step": 0.00429,
+ "s6_vs_approved_before_21.35_dBFS": -138.5,
+ "s7_cut_span_other_stems_peak_dBFS": -240.0,
+ "s78_vs_old_shifted_after_bridge_dBFS": -115.6,
+ "s78_vs_old_before_bridge_starts_n/a": "bridge present from t 0",
+ "frames": 5253,
+ "seconds": 175.1,
+ "I": -15.3,
+ "TP": -1.2,
+ "s6_start": 106.6,
+ "s78_start": 130.6,
+ "G21": 6.94,
+ "Lbar": -18.38,
+ "cuts": [
+  {
+   "cut": "N5-03 settle on her door",
+   "local_s": 53.533,
+   "len_s": 0.633
+  },
+  {
+   "cut": "dip",
+   "local_s": 48.68,
+   "len_s": 0.4
+  },
+  {
+   "cut": "S11 silence tail",
+   "local_s": 26.133,
+   "len_s": 0.533
+  },
+  {
+   "cut": "S01 night wide",
+   "local_s": 0.8,
+   "len_s": 0.5
+  }
+ ]
+}

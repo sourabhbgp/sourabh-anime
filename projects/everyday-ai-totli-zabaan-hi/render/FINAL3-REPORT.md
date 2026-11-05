@@ -1,0 +1,7 @@
+I wrote `render/film-FINAL3.mp4` and `.wav`: **175.10 s (2:55.1), 5253 frames**, I -15.3 LUFS, true peak -1.2 dBTP (wav) and -1.1 (MP4); FINAL2 and UNCUT2 are untouched. Nobody has listened yet, and the details are appended to `render/FINAL-NOTES.md`.
+
+**Music level in the join window** (film 127.6–133.6, music alone): **-19.2 LUFS**, short-term -19.6 to -18.2; across Scene 7's night -17.6 LUFS, against -16.9 for the F2 dim room (phone band -29.0 vs -29.6 dB). Wounded keeps playing from Scene 6's fade point (128.0) with no jump or loop, then crossfades over 5 s (139.1–144.1) into the existing Scene 7/8 music where it entered; Scene 6 before the fade is bit-identical.
+
+**Plug:** 2.50 s (75 frames) removed: crouch about 1.0 s, a FAST 3 cut at 138.07, plug about 1.03 s with the click on it (138.22/138.40) in sync; the music has no cut, and the audio cut (137.90) is room only and click-free. Bigger change: the click now sits under music; above 2 kHz it is 21 dB clear, but overall the music around it is about 6 dB louder.
+
+**Scene 5:** the sad music fades over 3 s from the top (93.33–96.33), then it is silent to the end; the party sound is E5's at +1.5 dB, and picture and audio match FINAL2 up to 93.3 s.

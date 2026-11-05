@@ -133,3 +133,60 @@ FINAL and UNCUT files are untouched.
   - A frame diff against FINAL and UNCUT shows changes only in the ranges above.
   - Contact sheets of every changed frame and its joins were viewed, plus full-size frames at 1136, 1280 and 860, and at 1164 and 1168 of the window dissolve.
   - Not yet heard or watched in real time.
+
+# film-FINAL3 (2026-11-06, three owner notes)
+FINAL2 and UNCUT2 are untouched.
+- `render/film-FINAL3.mp4` + `.wav`: **175.10 s (2:55.1), 5253 frames**, 1080x1920, 30 fps, H.264 crf 14, AAC 256k. The MP4 decodes with 5253 frames and 175.100 s of audio.
+  - WAV: I -15.3 LUFS, TP -1.2 dBTP. MP4: I -15.3 LUFS, TP -1.1 (4x oversampled on the decoded AAC: -1.06 at 79 s, in S4, which is unchanged). FINAL2 measures the same.
+- Scripts:
+  - `build/final/final_audio3.py`: the audio, with FINAL2's tpdip inside.
+  - `build/final/assemble3.py FINAL3`: assemble2 FINAL2 plus the S7 cut.
+  - `build/f3/qa3.py` writes `qa3.json`; `build/f3/qa-audio.json`; sheets `build/f3/cut-sheet.jpg` and `pre-cut.jpg`.
+- Scene times: S1-2 0 to 45.67 | S4 45.67 to 93.33 | S5 93.33 to 106.60 (F2 cue 99.0 = 93.33) | S6 106.60 to 130.60 | S7-8 130.60 to 175.10.
+
+**1. Wounded runs on from Scene 6 into Scene 7**
+- Scene 6 is unchanged up to its fade start at 21.4 (film 128.00). Before that it is bit-identical to `scene6-mix.wav` (rebuild diff -138 dB).
+- From there the same decode keeps playing: the track is at 31.75 at the fade start and 34.35 at the S6 end. There is no jump and no loop, and the bridge ends at track about 47.9, which no other scene uses. S7 uses 0 to 9.8 and 140.8+; S4 uses 54+.
+- Level: a slow ride (3 s window, 75 % toward a target of -16 LUFS short-term, gain smoothed). It rises gently from the S6 face level (-23) to about -18 by the S7 door.
+- Handover: an equal-power fade-out at S7 new t 8.5 to 13.5 (film 139.10 to 144.10). It starts at the point where the existing S7/8 music enters (old 11.0, now 8.5) and runs under that music's own rise. The S7/8 music is unchanged.
+- The S7 chain gets a 48-sample music pre-roll, so the music has no gap at the S6/S7 sample join. The step there is 0.021, against a natural p99.9 of 0.031.
+- **Music level, film level, music alone:**
+  - Join window 127.6 to 133.6: **-19.2 LUFS**, short-term -19.6 to -18.2.
+  - S7 night 130.6 to 139.1: -17.6 LUFS.
+  - F2 dim room (96.0 to 98.5 in F2): -16.9 LUFS, same measure.
+  - Phone band (500 Hz to 8 kHz) RMS: join -29.0 dB, dim room -29.6 dB.
+  - Short-term per second from 125.6 to 144.6: -25.5, -24.0, -22.8, -22.1, -19.3, -19.0, -18.5, -18.5, -16.5, -15.3, -15.6, -17.2, -19.7, -16.7, -16.0, -15.8, -18.5, -17.7, -17.3, -16.5.
+- The voices and the click are unchanged in the pre-mix. Over the night, the bridge was the only thing added; the limiter is idle there.
+  - The click's peak is -20.8 dBFS. Above 2 kHz it is 21 dB over the music, but full-band the music's 10 ms RMS is about 6 dB above the click.
+
+**2. Plug (S7 frame 3): 75 frames / 2.50 s out**
+- Picture: s78n frames 0 to 223 as before. New frames 224 to 226 (film 138.07 to 138.13) are a FAST 3 from crouch (s78n 224 to 226) to plug (s78n 299 to 301), with make_s78n's weights. From then on, frame n+75.
+  - Crouch now runs about 1.0 s (dip midpoint to the cut).
+  - The plug runs about 1.03 s, to the sits crossfade.
+  - The click (prongs at 138.22, click at 138.40) stays on the plug, shifted exactly 2.50 s with the picture.
+- Audio: S7 old t 7.30 to 9.80 removed (film 137.90), with a 120 ms equal-power crossfade. That span has only room in it; every other stem peaks at -240 dBFS there.
+  - HF at the cut is 0.4 dB over the median, so there is no click.
+  - The music has no cut, because the bridge is laid on the new timeline.
+  - After the bridge, S7-8 equals the old mix shifted by 2.5 s (-116 dB).
+- Frame check against FINAL2:
+  - Bit-identical up to frame 4141 and from about 4800 on (at n+75).
+  - Encoder noise of 42 to 45 dB PSNR in the GOPs around the cut.
+  - Frames 4108 to 4173 viewed on a sheet: the dip into the crouch, the FAST cut, the plug and the crossfade into sits.
+
+**3. Scene 5: the sad music is gone**
+- F2's music stem fades out with a smoothstep from F2 99.0 to 102.0 (film 93.33 to 96.33), starting at the top of Scene 5. From then on it is exactly zero, through the fall to the end of the scene.
+- The club stem is +1.5 dB; otherwise it is E5's party sound.
+- Club over everything else on the phone:
+  - 99.6 to 101: 12.5 dB (F2 9.4).
+  - 101 to 102: 9.7 dB (F2 2.9).
+  - 102 to 103.3: 11.4 dB (F2 4.3).
+- The scene goes back through the same bus limiter and final chain from the stems (F2 itself reproduces to -138 dB). Before F2 98.9 it is F2 sample for sample, so FINAL3 first differs from FINAL2 at 93.36.
+- S5 integrated: -24.7 LUFS (FINAL2 -22.2).
+- Scene 6's Wounded entry (15.25) is unchanged.
+
+**Open**
+- Nobody has listened. For the ear:
+  - the 5 s handover at 139.1 to 144.1;
+  - whether the bridge's 25 % swell (around 134 to 136) is too present under the night;
+  - the click under the music.
+- The bridge's first seconds (track 34) share harmony with the S7 opening (chroma 0.88; a literal repeat in this track scores 0.94). They are about 10 s apart.

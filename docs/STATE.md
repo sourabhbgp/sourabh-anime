@@ -1,5 +1,9 @@
 # State
 
+## 2026-11-06 (night): session closed; next session redoes Scenes 1, 2 and 4 from scratch to A quality
+
+- **Read `projects/everyday-ai-totli-zabaan-hi/HANDOFF.md` first.** Best film `render/film-FINAL3.mp4`, 2:55. Scenes 5 to 8 and narrator are A, do not touch.
+
 ## 2026-11-06: reel eight film finished, `render/film-FINAL2.mp4` (2:57.6); next his notes, cover, caption
 
 - **Read `projects/everyday-ai-totli-zabaan-hi/HANDOFF.md` first.**
