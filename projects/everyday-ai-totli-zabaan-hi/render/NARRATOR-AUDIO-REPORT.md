@@ -1,0 +1,7 @@
+I've built the narrator ending: `audio-s7/scene78n-mix.wav` runs 52.8 s and matches the approved mix sample for sample up to 38.50. It measures -15.0 LUFS and -2.7 dBTP (the same after AAC); nobody has listened to it yet.
+
+- **Take:** I picked N2 of 3 (363 credits): mood "sad", stability 0.5, the sigh between sentences. Whisper heard every word in all three. I shortened two silences inside phrases, after "kahaani" and after "Aur"; no words changed.
+- **Not as planned:** the narrator starts 2.45 s after the wide is fully in (38.88 to 50.11), not 1 s. Before 38.5 the locked audio still has the music at full strength, so he can't be 12 dB over it there. In the mix he sits 14.2 dB over the music.
+- **Picture times:** wide fully in 36.43; wide dissolves to the window 38.5–40.0, so the camera is outside during his first sentence; window to house 43.65–45.15, during the sigh; fade 51.6–52.8.
+- **Music and room:** Wounded's strings carry on with no repeat and slow slightly so the music resolves on a held note in the fade. The fan fades out and very low birds and outside air come in; an automatic check found no dog or traffic.
+- **Files:** `scene78n-timing.json`, `narrator-listen.html` (alternate takes N1 and N3, all links checked) and notes with credits appended to `S7-NOTES.md`. The stopped job left no takes, so there was no "kariye" take to skip. `render/film-H1.mp4` is untouched.

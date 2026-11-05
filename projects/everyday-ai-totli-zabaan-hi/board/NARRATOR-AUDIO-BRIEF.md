@@ -1,0 +1,11 @@
+Make the closing audio of a finished film. Project projects/everyday-ai-totli-zabaan-hi. Read audio-s7/S7-NOTES.md, audio-s7/build_s78.py, audio-s7/scene78-timing.json, brand/voice/README.md, scripts/eleven_dialogue.py as needed. A stopped job may have left files under media/voice/s9/ or audio-s7/: check them, ignore any take saying "kariye". Picture will be built after this. Do not touch render/film-H1.mp4.
+
+Line, locked word for word, key NARRATOR, own take, stability 0.5:
+"Jab hum bol nahi paate the, tab bhi Maa samajh leti thi. Sourabh ki ye kahaani apno tak pahunchaiye. Aur follow kijiye."
+Tone: the owner wants the narrator of the Nani video: sad, dry, close, a small sigh in it, slow and intimate, never a whisper, no laugh. See how that take was done: projects/everyday-ai-diwali-safai-hi (script-hi.txt, script-roman.txt, its sound notes; its narrator was "sad take, dry and close", "take 3, sigh cut"). Use the same mood tag and text style. At most 4 takes, 400 credits, media/voice/s9/. No added pauses inside a phrase; a natural breath between sentences. Pick by Whisper. Dry and close in the mix, not room reverb.
+
+Ending picture, for your timing: after the hands, S8-10c wide in the room, then a slow pull out through her window (S9-window) and back to the whole house from the lane (S9-house), then fade. Narrator runs over the pull out. Plan: wide fully in at the point it is in the approved timing; narrator starts about 1 s later; the camera goes outside during its first sentence; fade to black over the last 1.2 s, about 1.5 s after "kijiye".
+
+Audio: new final mix audio-s7/scene78n-mix.wav, identical to the approved scene78-mix.wav up to the start of the wide's fade. From there the music continues, no ending yet: carry Wounded on, low, voice 12 dB or more over it, no audible loop, resolving on the fade. As the camera leaves the room, room tone thins and soft morning outside air and far birds come up, very low. No dog, no traffic. -15 LUFS scene level, true peak under -2.4.
+
+Deliver the mix, audio-s7/scene78n-timing.json (narrator start and end, total, wide, window and house times), audio-s7/narrator-listen.html (the ending from the hands to the end, plus alternate takes, working links), notes appended to audio-s7/S7-NOTES.md with credits. Then stop. Final reply under 6 lines.

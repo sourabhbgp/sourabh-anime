@@ -1,0 +1,4 @@
+I cut only 1.23 s, not 7 s: the reach and fingers are just 2.6 s, and the rest of Scene 2 is the held face and calm end, which had to stay. `render/s1s2-J1.mp4` is now 48.67 s (was 49.90), and nobody has listened to it yet.
+- **Cut:** old 40.20–41.43 s, the end of the reach shot and the start of the fingers shot, joined by the existing hard cut. A crossfade there would have doubled her arm. The struggle now lasts 1.37 s; the held face (S2-02aL/M/L) and the last frames are unchanged, only re-encoded.
+- **Breath:** 7.0 dB lower, rebuilt from the stems; it now sits 3–7 dB under the music. The music loses one bar with a 1 s equal-power crossfade at 39.5–40.5. Old 45.5–49.90 is copied sample for sample, and the true peak stays at −2.5 dBTP.
+- **To get near 7 s:** the cut would have to go into the held face, which is your call. Details are in `render/J1-NOTES.md`; the audio is `audio-s1-test/mix-S1S2-J1-final.wav` and the build script is `build/s1s2_j1.py`.

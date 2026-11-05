@@ -29,7 +29,7 @@ def view(p):
 def run(cmd):
     if any(b in cmd for b in BLOCK): return "blocked by the harness"
     try:
-        r = subprocess.run(cmd, shell=True, cwd=root, capture_output=True, text=True, timeout=580)
+        r = subprocess.run(cmd, shell=True, cwd=root, capture_output=True, text=True, errors="replace", timeout=580)
         o = (r.stdout + r.stderr) or f"(no output, exit {r.returncode})"
     except subprocess.TimeoutExpired:
         o = "timed out"

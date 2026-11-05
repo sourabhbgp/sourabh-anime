@@ -1,3 +1,8 @@
+# Reel eight: READ THIS FIRST (2026-11-06, film finished, waiting on his watch)
+**Final film `render/film-FINAL2.mp4`, 2:57.6, all cuts, narrator, QA fixes.** Reference `render/film-UNCUT2.mp4`, 3:03.9. Notes `render/FINAL-NOTES.md`, QA `render/QA-FINAL.md`. Narrator: "Jab hum bol nahi paate the, Maa tab bhi samajh leti thi. Apno ko bhejiye, aur Sourabh ko follow kijiye." Ending pulls out through her window to the house. His notes on this film next, then cover, caption with music credits ("In This Moment" Scott Buckley, "Wounded" Kevin MacLeod), the post file, close the reel per CLAUDE.md. Left on purpose: watch and stamp swap hands, tray gone after Scene 4, phone near 0:17 low. API credit expires 2026-11-10; use `scripts/claude_agent.py`.
+
+---
+
 # Reel eight: READ THIS FIRST (2026-11-05 night, paused by Sourabh, he resumes)
 **Picture locked at E5** (`render/s1-s5-E5.mp4`, 112.90 s, Scenes 1 to 5; he said it is fine, only music left). Old room kept in shot 14 (his call: viewers watch the face; `N4-PEAK-room.png` unused).
 **Music picked: F2, "Wounded"** (his call). Best film `render/s1-s5-F2.mp4` = E5 picture + `audio-s4-s5/mix-film-F2-final.wav` (cues v9, full 320 kbps `music/v4/tracks/km-wounded.mp3`). Caption credit in `render/music-F/NOTES.md`. Club level and the 51 to 54 crossfade were ear checks: his note on F2 raised neither.

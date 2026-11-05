@@ -7,3 +7,5 @@ Frames by the timing file: 1 door. 2 her sleeping face, then a slow move or diss
 Rules: every shot has a slow eased push or pull, crossfades 10 to 18 frames, no instant swaps, no shake, characters at most about half the frame by the plate, faces held. No part warps. No text on screen. No black flash at the join: Scene 6 ends on his face fading; pick up from the same dark.
 
 Scene 6: use render/s1-s6-G3.mp4 if it exists and is complete, else render/s1-s6-G2.mp4; wait for no other job. Deliver render/s78-H1.mp4 (alone, with audio) and render/film-H1.mp4 (whole film, picture copied or re-encoded as needed, audio end to end, 176.40 s), short render/H1-NOTES.md. One clean pass, fix only visible faults, then stop. Final reply under 6 lines with weak spots.
+
+Cut plan for the final build (owner 2026-11-06: not every cut is slow): FAST, hard or 2 to 4 frames: crouch to plug in; rise to freeze on his stop; freeze to sinks back; wake to rise; open hand to closing fingers stays 6 frames at most; hands to wide 6 frames. SLOW stays: door to her face, sits to asleep, night to morning, her face to wake, tear face to hands, wide to window to house.

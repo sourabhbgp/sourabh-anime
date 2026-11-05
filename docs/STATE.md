@@ -1,5 +1,9 @@
 # State
 
+## 2026-11-06: reel eight film finished, `render/film-FINAL2.mp4` (2:57.6); next his notes, cover, caption
+
+- **Read `projects/everyday-ai-totli-zabaan-hi/HANDOFF.md` first.**
+
 ## 2026-11-05 (night): reel eight picture locked at E5, waiting on his music pick
 
 - **Read `projects/everyday-ai-totli-zabaan-hi/HANDOFF.md` first.** Pick from `render/music-F/listen.html`, then Scene 6.

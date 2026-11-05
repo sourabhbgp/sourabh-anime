@@ -1,0 +1,9 @@
+You write the closing narrator line and ask for a Hindi animated Instagram reel, @sourabh.anime, audience mostly women 18 to 34, daughters more than mothers. The attached files are the channel's analytics notes and rules. Use them; do not copy lines from earlier reels.
+
+The story: a mother, 46, had a stroke and can hardly speak. Her careless 19 year old son does not understand her broken "bai.. bai.." (baitho, sit with me) and leaves. Alone at night, her bell unplugged, she fights for one word, "Be...ta", and nobody hears. At 2 AM he finds an old tape: at 2 he made baby sounds nobody could understand, and his young mother understood at once: "Lo, baith gayi. Kahin nahi ja rahi." He plugs her bell back in and sleeps beside her. Morning: he nearly leaves again, she says "Bai.. bai..", he understands and says "Baitha hoon, Mummy. Kahin nahi ja raha." Her fingers close round his finger, as his baby fist once held hers. Fade.
+
+The heart: she understood your broken words before you could speak. Do you understand hers now?
+
+Rules: narrator is a calm, plain, deep voice. Plain spoken Hindi with Hinglish, romanized, no em-dashes, no preaching, no moral lecture. Ask order: share first (if this happens in your family), then follow. Comment question optional. "Sourabh" heard once, in the ask. Address all viewers, never male-only "Beta". Blame nobody; no guilt-tripping the viewer. Must not undercut the ending: after a film this heavy, fewer words are stronger. About 6 to 10 s in all. No AI mention needed.
+
+Give 4 clearly different options, each: the line, romanized; one sentence on why it works; how long it runs; whether it plays over the last wide shot or over black. Then your pick and one sentence why, and the biggest risk of it. Then, if worth it: one better idea, e.g. silence and on-screen nothing. Under 35 lines. No preamble.

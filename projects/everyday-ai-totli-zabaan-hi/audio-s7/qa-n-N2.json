@@ -1,0 +1,54 @@
+{
+ "take": "N2",
+ "NARR": -13.6,
+ "NAR_ON": 38.9,
+ "total": 52.8,
+ "identical_before_cut": true,
+ "render_vs_approved_before_cut_dbfs": -113.0,
+ "join_step_dbfs": -125.7,
+ "pre_vs_approved_pre_dbfs": -115.0,
+ "final": {
+  "I": -15.0,
+  "tp": -2.7,
+  "LRA": 7.6
+ },
+ "r_end": 0.824,
+ "after_aac": {
+  "I": -15.0,
+  "tp": -2.7,
+  "LRA": 7.6
+ },
+ "narrator": {
+  "sentence_1": {
+   "voice": -13.1,
+   "music": -27.5,
+   "music_stmax": -27.2,
+   "voice_minus_music": 14.4
+  },
+  "sentence_2_3": {
+   "voice": -13.5,
+   "music": -27.8,
+   "music_stmax": -27.7,
+   "voice_minus_music": 14.3
+  },
+  "whole": {
+   "voice": -13.6,
+   "music": -27.9,
+   "music_stmax": -27.2,
+   "voice_minus_music": 14.2
+  },
+  "momentary_voice_minus_music_min_where_voiced": 6.9
+ },
+ "sigh": {
+  "voice": -24.4,
+  "music": -28.6
+ },
+ "music_momentary_min_dbfs_from_cut": -46.0,
+ "room_LUFS": {
+  "room_before": -41.5,
+  "window": -45.9,
+  "house": -45.0
+ },
+ "tail_last_0p1s_dbfs": -87.3,
+ "mono_corr_tail": 0.96
+}

@@ -1,0 +1,10 @@
+I've built both films and checked them frame by frame as stills. Nobody has listened to either one or watched it in real time yet.
+
+- **Deliverables:** `render/film-FINAL.mp4` + `.wav` is 2:56.1. `render/film-UNCUT.mp4` + `.wav` is 3:03.9. Both are 1080x1920, 30 fps, crf 14, AAC 256k. After the +1.3 dB, FINAL measures -15.2 LUFS and -1.2 dBTP, so no limiter was needed.
+- **e6 check:** one fault, now fixed in both films: frame 960 (S13 into S14) was 82% black. It is now a plain 3-frame dissolve. No other changed join has a black frame or a lingering ghost.
+- **Trims:** the section 4 trims total 3.57 s, not 3.8. S11 lost 0.53 s instead of 0.6, so the cut stays on the music's beat. N5-03 lost 0.63 s instead of 0.8, which removes exactly one of his off-screen footsteps and keeps the rhythm even. The MED only had two button presses, so after removing one, a single press remains. The N5-01 trim can't come out of the hall itself, because that 0.3 s carries the key and latch sounds. Instead, the dark dip before it runs twice as fast.
+- **Scene 6:** in G3 the fist is followed by the young mother's last line, not his face, so SLOW 16 is on the dissolve into his face. Young mother to fist is NORMAL 8 as asked.
+- **Scenes 7–8:** QA faults 2, 3 and 4 are gone. The end is one pull back that never stops, through the wide, the window and the house, with the fade in the last 1.2 s. I lined the window up by the people inside it, which match the wide within about 20–60 px.
+- **Not done:** QA faults 1 (watch and stamp hands) and 6 (phone insert safe zone) are still open, since they weren't asked for. Most worth an ear check are the five audio cuts in Scenes 4–5, the MED one most of all.
+
+`render/FINAL-NOTES.md` has every cut with old and new times, the scene times and lengths of both films, and the scripts are in `build/final/`.
