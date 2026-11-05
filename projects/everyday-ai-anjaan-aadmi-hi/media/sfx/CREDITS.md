@@ -39,3 +39,6 @@ meow, music or siren. Raw 806587 also scored "Fart" 0.51 as second label; the 60
 Tile slipper shuffle 272092 (noise floor -30 dB, no separate steps), "Walking in slippers" 378138 (knocks and thumps),
 slippers dragging 369887 (classified "Zipper"). Vampirella17 "Newspaper Reading" (82427): realistic but its moves are faint (-40 to -60 dB), Sheyvan's are fuller.
 v1 sounds (paper-*.wav from Commons book paper, room-bed.wav) stay for audio-v1.
+
+# Audio v6 music (CC BY 4.0, Kevin MacLeod, incompetech.com; caption credit needed)
+"The Other Side of the Door" (suspense, 0 to 8.06 s) and "Sneaky Adventure" (comic, from 10.55 s). Neither used in an earlier reel.
