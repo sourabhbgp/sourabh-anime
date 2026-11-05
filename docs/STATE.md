@@ -1,5 +1,9 @@
 # State
 
+## 2026-11-05 (afternoon): reel eight Scene 4 rebuilt, draft E1
+
+- **Read `projects/everyday-ai-totli-zabaan-hi/HANDOFF.md` first.** Branch `reel/08-totli-zabaan`. Best draft `render/s1-s5-E3.mp4` (QA pass); he said E1 was better than before, fine tuning left. Next: fold QA, then Scenes 6 to 8; cuts planned after the whole film exists.
+
 ## 2026-11-05: reel eight, next session reworks Scene 4 with a storyboard first
 
 - **Read `projects/everyday-ai-totli-zabaan-hi/HANDOFF.md` first.** Branch `reel/08-totli-zabaan`. Best draft `render/s1-s5-D4.mp4`; he said Scene 4 is still not good. Next: low-resolution 2x2 storyboard of Scene 4, his OK, then full frames.

@@ -18,3 +18,11 @@
 - His simplification (tablet already in hand, no tilt, no jug) removed more risk than any review did.
 - Crossfading two differently drawn faces doubles them; drawn in-between plates on twos fixed a head turn inside a close, and a dark dip only made a flicker.
 - Steel glass cannot show empty from the side: only a steep view does.
+
+## 2026-11-05 afternoon (Scene 4 rebuilt)
+- ChatGPT given the story and no direction found a flow our long plans lost: her face in the same frame as each failure. Facts are not direction: leave out the camera, state every story fact (which arm is dead, what is on the tray).
+- It repeats faces at the emotional peak and has no sense of hold: story flow from ChatGPT, holds and peak from us.
+- Three hands came from the story, not the model: one hand had to do two jobs. One action per hand per beat fixed it.
+- Corrections in a chat did not fix hands; fresh chats with better facts did.
+- Do not dictate an expression ("eyes wider" read as shock). Describe the moment and let ChatGPT choose among four.
+- "Closer" in a brief became a 1.76x push and broke half-frame: give numbers, and check briefs against the saved rules.

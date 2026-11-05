@@ -1,5 +1,13 @@
 # Reel eight Scene 4, the night (locked text, 2026-11-05 session)
 
+**Sourabh, 2026-11-05 evening: the crying goes back to D4's fixed face (`N4-PEAK` set), the one we directed. The new ChatGPT faces (P-*) are rejected: eyes look wrong. Keep the new audio. ChatGPT's direction did not beat ours on the peak.**
+
+**Peak audio locked by Sourabh, 2026-11-05: "Ba.. ba.. be.. be.." is removed. Voice = "Be.. be.. bai.. bai.." (cry2b), 0.7 s breath, then the new "Be...ta" take W8a: `media/voice/s4/word-v2/peak-test-A.wav`, 8.2 s. About 2 s of breaking comes before it with no words.**
+
+**Change 2026-11-05 afternoon (Sourabh): NO phone charger anywhere. No shot before Scene 4 of the plug or a charger, no dusk plug swap, no son charging his phone. She presses the bell, nothing, and sees the bell's plug is out of the socket. That is all: empty socket, plug on the floor. Also approved: the tablet lies loose in a small steel bowl on the tray, she picks it up only for the dry swallow. Where the beats below disagree, this note wins.**
+
+**Sourabh's Version 1 notes, 2026-11-05: her face changes through the first half (eyes widen at the empty glass, confused at the dead button, she understands at the socket), shots a little closer on her. The glass is seen from a true top view. The scene ends much later that night: room far dimmer, lamp at night-bulb level, she is awake, head turned on the pillow, eyes open.**
+
 **Change 2026-11-05 (Sourabh): the word she finally gets out is only "Beta", broken but understandable. "Bai...tho." is not said here. Lines below updated, he said ok.**
 
 Single source for director, voice and art. Built from `bridge-s2-s4-v2.md` (his plot) plus his notes in `HANDOFF.md`, keeping the four

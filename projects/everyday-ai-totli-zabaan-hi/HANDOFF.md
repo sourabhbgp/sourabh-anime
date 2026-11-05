@@ -1,3 +1,21 @@
+# Reel eight: READ THIS FIRST (2026-11-05 evening, session closed to save tokens)
+**Token rule from Sourabh:** plan tokens ran out fast because long agents re-read huge contexts. New session: few, short, fresh agents; Sonnet for mechanical build, sound and Chrome chores; image reviews on the API credit (`scripts/claude_review.py`, memory api-credit-reviews, credit expires 2026-11-10). Do not resume old agents.
+**Best passed draft** `render/s1-s5-E3.mp4` has the ChatGPT crying faces, which he REJECTED. `render/s1-s5-E4.mp4` has D4's face back, QA `review/qa-E4-api.md` failed on size.
+**Next = E5, one short build:** edit `build/make_hf_e1.py` (read `render/E2-NOTES.md`; its lip, framing and mouth edits may be half done, check first). Shot 14 plate = `board/chatgpt/s4-final/N4-PEAK-room.png` (his choice A; room redrawn, face pixels should be unchanged; check `head-mask-room.png` exists and SHOW HIM old and new side by side first). Lips: one clean line on closed, stop and smile mouths, no blended doubles. Push about 1.0 to 1.2, lamp stays in frame. Varied mouths for b, be, ta. Audio `audio-s4-s5/mix-film-E5-final.wav` if it exists (music through all of Scene 4: In This Moment low, crossfade into She Moved Mountains, very low under the word); if missing, redo that from `audio-s4-s5/` E1 scripts. Render temp then `render/s1-s5-E5.mp4`, QA on the credit.
+**Scene 6:** boards and 67 cells in `board/chatgpt/s6-story/` (A, B, C, D = A-1-alt), review running to `review-api.md` on the credit; then build the versions page, with both tape looks (near black and white, faded colour) for him to pick. Fix PROMPT.txt slips (Nani not dead; bai is his own word). His face at the end is ours, not ChatGPT's. Add "Haan haan, bye!" to Scene 1 is my proposal, not yet his yes.
+
+---
+
+# Reel eight: START HERE (2026-11-05 afternoon, Scene 4 rebuilt as E1)
+**Scene 4 was rebuilt by Sourabh's method and he says it is better; fine tuning left.** Best draft `render/s1-s5-E3.mp4` (QA pass, 112.90 s, Scenes 1 to 5; Scene 5 at film 99.00). Plan `board/DIRECTOR-S4-v6.md`, frames `board/chatgpt/s4-final/`, map `board/ART-MAP-S4-v6.md`, build `build/make_hf_e1.py`, `video-e1/`, notes `render/E1-NOTES.md`, mix `audio-s4-s5/mix-film-E1-final.wav`, QA `review/qa-E1-independent.md`, `review/taste-E1.md`.
+**Method:** ChatGPT gets the whole story and facts, no camera direction, three fresh chats draw whole-scene boards (`board/chatgpt/s4-story/`), panels cut and reviewed by a director and a QA agent, he picks the version, masters then edits of masters. Scene 4's chat: https://chatgpt.com/c/6aec4207-f364-83ee-97ed-5cbcdd30c82e
+**Story changes (he approved):** no phone charger anywhere, the plug is simply out; tablet loose in a steel bowl, picked up only for the dry swallow; no dusk; "Ba.. ba.. be.. be.." removed; word = take W8a; ends awake in a dim room, eyes open.
+**Scene 7 plan must lose the charger line.** Plug has no cause on screen now: Scene 7's plugging back carries the guilt.
+**Length:** about 2:55 as planned, 2:40 if Scenes 6 to 8 are tight. He decided: finish the whole film first, then plan cuts together.
+**Mine, not ruled on by him:** feet shot kept, brows move in the peak, one-sided smile.
+
+---
+
 # Reel eight: START HERE (2026-11-05, session closed)
 **Next session: rework Scene 4, storyboard first.** Sourabh watched D4: "still not good". Do not touch the video first. Make a low-resolution 2x2 storyboard of Scene 4 (cheap, rough), get his OK on the shots, and only then draw the full single frames. He gave no specific notes on D4: ask him what fails before designing.
 
