@@ -60,3 +60,6 @@ Suspense first, then the joke: shots 1 to 3 must look truly tense (dark edges, t
 ## Sourabh 2026-11-05, order after Mummy's line
 Mummy finishes (16.2), then we SEE THE SON'S FACE: new shot 5b, 16.2 to 17.3, his sleepy, blank "what did she just say" stare during the pause; the paper dip is heard off screen.
 Shot 6 then opens on Papa with the paper already lowered (17.3 to 19.3, no crossfade needed), and the son replies in shot 7. One more drawing (D8, son's blank stare), D2-to-D6 crossfade in shot 6 is dropped; shot 8 keeps its crossfade.
+
+## Sourabh 2026-11-05, ending
+New last shot, 22.7 to 27.1: paper lowers, Papa looks straight at the viewer, polite: "Aaye hain toh... follow karke hi jaiyega." Then the paper goes up and the snap ends the reel. Reuses the paper-down drawing, eyes to camera (mouths needed).
