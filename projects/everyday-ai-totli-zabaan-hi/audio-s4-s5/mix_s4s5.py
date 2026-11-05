@@ -24,7 +24,10 @@ STEMS = os.path.join(HERE, f"stems-{V}"); os.makedirs(STEMS, exist_ok=True)
 events = []; qa = dict(version=V, note="Measured only. Nobody has heard this mix.", film=[T0, T1])
 
 def rd(path):
-    x, sr = sf.read(os.path.join(PROJ, path), dtype="float64", always_2d=True); assert sr == SR, path; return x
+    x, sr = sf.read(os.path.join(PROJ, path), dtype="float64", always_2d=True)
+    if sr != SR:   # 44.1 kHz takes (word-v2): converted in memory, the file is left alone
+        g_ = np.gcd(SR, sr); x = signal.resample_poly(x, SR // g_, sr // g_, axis=0)[:int(round(len(x) * SR / sr))]
+    return x
 def ff(x, chain):
     with tempfile.TemporaryDirectory() as d:
         sf.write(f"{d}/i.wav", x, SR, subtype="FLOAT")
@@ -63,7 +66,7 @@ def envt(knots, tt):   # dB through knots, raised cosine, flat outside
     y[tt >= k[-1][0]] = k[-1][1]; return y
 def env(knots): return envt(knots, T)
 def db2(g): return 10 ** (np.asarray(g) / 20)
-def dbp(x): return float(20 * np.log10(np.abs(x).max() + 1e-12))
+def dbp(x): return float(20 * np.log10(np.abs(x).max() + 1e-12)) if x.size else -240.0
 def rms(x): return float(20 * np.log10(np.sqrt((x ** 2).mean()) + 1e-12))
 KB1, KA1 = [1.53512485958697, -2.69169618940638, 1.19839281085285], [1, -1.69065929318241, 0.73248077421585]
 KB2, KA2 = [1.0, -2.0, 1.0], [1, -1.99004745483398, 0.99007225036621]
@@ -106,7 +109,8 @@ for L in C["lines"]:
     if L.get("lp"): m = butter(m, L["lp"], "low")
     y = room(place(m, L["start"]), L.get("pan", -0.1), "bedroom", L["wet_under"])
     t0, t1 = L["start"], L["start"] + len(m) / SR
-    y = y * db2(A + L["level"] - F(y, t0, t1)) if "level" in L else y * db2(G + L.get("lift", 0.0))
+    ca, cb = (t0 + L["cal"][0], t0 + L["cal"][1]) if "cal" in L else (t0, t1)
+    y = y * db2(A + L["level"] - F(y, ca, cb)) if "level" in L else y * db2(G + L.get("lift", 0.0))
     vbus += y; vlines[L["id"]] = y; spans[L["id"]] = (t0, t1); ev(t0, "voices", L["id"], file=L["file"], until=round(t1, 2))
 
 fbus = np.zeros((N, 2)); hitlog = []
@@ -125,10 +129,12 @@ for h in C["hits"]:
     if "tail_out" in h: y = y * db2(env([(h["tail_out"][0], 0), (h["tail_out"][1], -90)]))[:, None]
     (vbus if v else fbus)[:] += y; hitlog.append((h, y)); ev(h["t"], "voices" if v else "foley", h["what"], file=h["file"])
 
+LAGT = C.get("lag_t", 76.0)   # the limiter delay is read here: this window must hold voice
 def stem_cap(y, dbfs):   # her stop bursts: tame on the voice stem, never on the bus
     lim = 10 ** (dbfs / 20); ch = f"aresample={SR * 4},alimiter=limit={lim:.4f}:attack=1:release=40:asc=0:level=0,aresample={SR}"
-    pad = np.pad(y, ((0, SR // 10), (0, 0))); post = ff(pad, ch); a = int((76.0 - T0) * SR)
+    pad = np.pad(y, ((0, SR // 10), (0, 0))); post = ff(pad, ch); a = int((LAGT - T0) * SR)
     lag = int(np.argmax(signal.correlate(post[a:a + SR, 0], pad[a:a + SR, 0], "full", "fft")) - (SR - 1))
+    qa["voice_cap_lag_samples"] = lag; qa["voice_cap_worst_dB"] = round(dbp(y) - dbp(post[max(lag, 0):max(lag, 0) + N]), 2)
     return post[max(lag, 0):max(lag, 0) + N]
 vbus = stem_cap(vbus, C["voice_cap_dbfs"])
 
@@ -149,12 +155,15 @@ gd = A + R["fan_target"] - F(fanst, 60.0, 90.0)
 fanst = fanst * db2(env([(T0, 0), (R["fan_glide_to"], gd)]))[:, None]
 out17, _ = sf.read(f"{C17}/outside.wav", start=J, stop=J + N, dtype="float64", always_2d=True); o = np.zeros((N, 2)); o[:len(out17)] = out17
 wash = o * db2(env([(T0, 0), (R["wash_out"], -90)]))[:, None]; wash[T >= R["wash_out"]] = 0
-st = rd("media/sfx/s2-s3/amb-street-base-80.wav"); birds = butter(st[J:J + N], R["birds"]["lp"], "low"); birds = np.pad(birds, ((0, N - len(birds)), (0, 0)))
-gb = env(R["birds"]["fade"]); birds = birds * db2(A + R["birds"]["level"] - F(birds, *R["birds"]["cal"])) * db2(gb)[:, None]; birds[T >= R["birds"]["out"]] = 0
-B_ = R["bike"]; bk = place(butter(rd("media/sfx/s4-s5/sp-bike-leaving.wav")[:, 0], 1500, "low"), B_["t"])
-pb = np.interp(T, [q[0] for q in B_["pan"]], [q[1] for q in B_["pan"]]); bike = pan(bk, pb) + wet(bk, "house") * 0.05
-bike = bike * db2(A + B_["level"] - F(bike, B_["t"] + 0.8, B_["t"] + 3.0)) * db2(env([(B_["out"][0], 0), (B_["out"][1], -90)]))[:, None]; bike[T >= B_["out"][1]] = 0
-ng = place(rd("media/sfx/s4-s5/amb-night-s4s5.wav"), R["night_t"]); ng = butter(butter(ng, 2500, "low"), 200, "high")
+birds = np.zeros((N, 2)); bike = np.zeros((N, 2))
+if "birds" in R:
+    st = rd("media/sfx/s2-s3/amb-street-base-80.wav"); birds = butter(st[J:J + N], R["birds"]["lp"], "low"); birds = np.pad(birds, ((0, N - len(birds)), (0, 0)))
+    gb = env(R["birds"]["fade"]); birds = birds * db2(A + R["birds"]["level"] - F(birds, *R["birds"]["cal"])) * db2(gb)[:, None]; birds[T >= R["birds"]["out"]] = 0
+if "bike" in R:
+  B_ = R["bike"]; bk = place(butter(rd("media/sfx/s4-s5/sp-bike-leaving.wav")[:, 0], 1500, "low"), B_["t"])
+  pb = np.interp(T, [q[0] for q in B_["pan"]], [q[1] for q in B_["pan"]]); bike = pan(bk, pb) + wet(bk, "house") * 0.05
+  bike = bike * db2(A + B_["level"] - F(bike, B_["t"] + 0.8, B_["t"] + 3.0)) * db2(env([(B_["out"][0], 0), (B_["out"][1], -90)]))[:, None]; bike[T >= B_["out"][1]] = 0
+ng = place(rd(R.get("night_file", "media/sfx/s4-s5/amb-night-s4s5.wav")), R["night_t"]); ng = butter(butter(ng, 2500, "low"), 200, "high")
 wn = wet(ng.mean(1), "bedroom"); ng = ng + wn * db2(F(ng, 60, 90) - 12 - F(wn, 60, 90)); ng = ng * db2(A + R["night"] - F(ng, 60, 90))
 ng = ng * db2(env([(R["night_fade"][0], -60), (R["night_fade"][1], 0)]))[:, None]
 # Scene 5: the same bed from the hall, through her open door: darker, in the house IR, equal-power across the dip
@@ -165,8 +174,9 @@ def hallv(x, target, knots=None):
 h0, h1, h2, h3 = H["hold"]; dfan = H["hold_fan"] - H["fan"]; daft = H["after"] - H["fan"]
 fanh = hallv(fanst, H["fan"], [(h0, 0), (h1, dfan), (h2, dfan), (h3, daft)])
 d0, d1, d2, d3 = H["door"]; ngh = hallv(ng, H["night"], [(d0, 0), (d1, H["door_night"] - H["night"]), (d2, H["door_night"] - H["night"]), (d3, 0)])
-rbus = (fanst + ng) * go + (fanh + ngh) * gi + wash + birds + bike
-for t_, w_ in ((T0, "fan, wash and music run on from C17"), (53.3, "bike leaving"), (53.7, "night fades in"), (xa, "room crosses to the hall under the dip")): ev(t_, "room", w_)
+late = db2(env([(R["late"]["glide"][0], 0), (R["late"]["glide"][1], R["late"]["db"])]))[:, None] if "late" in R else 1.0   # much later that night: the bedroom only, the hall keeps its own target
+rbus = (fanst + ng) * late * go + (fanh + ngh) * gi + wash + birds + bike
+for t_, w_ in ((T0, "fan, wash and music run on from C17"), (R["night_fade"][0], "night fades in"), (xa, "room crosses to the hall under the dip")): ev(t_, "room", w_)
 
 # ---------------------------------------------------------------- club, from his phone
 K = C["club"]; cm = place(rd(K["file"])[:, 0], K["t"]); pk = np.interp(T, [q[0] for q in K["pan"]], [q[1] for q in K["pan"]])
@@ -193,7 +203,33 @@ ride[T >= Pk["ret_t"]] = np.minimum(0.0, (A + Pk["ret_ceil"]) - lev[T >= Pk["ret
 kk = int(1.2 * SR); hh = np.hanning(kk); ride = -np.maximum.reduce([np.roll(-ride, s) for s in range(-kk // 2, kk // 2, kk // 8)]); ride = np.convolve(ride, hh / hh.sum(), "same")
 peak = y * db2(np.where(e <= -99, -400, e + ride))[:, None]; peak[(T < Pk["t"]) | ((T >= Pk["split"]) & (T < Pk["ret_t"])) | (T >= Pk["out"])] = 0
 mbus = bed + peak
-ev(T0, "music", "In This Moment runs on from C17, gone by 59.00"); ev(Pk["t"], "music", "She Moved Mountains from 2:38, score back"); ev(Pk["split"], "music", "gone before Be...ta"); ev(Pk["ret_t"], "music", "returns on the smile from 2:54.8, falling"); ev(Pk["out"], "music", "out: the wide is room tone only")
+if "score" in C:   # music through all of Scene 4: one line, slow crossfades, ridden to a drawn level, no stops
+    Sc = C["score"]; raw = tr[p0 + len(seg):p0 + len(seg) + N] * g; sa = np.pad(raw, ((0, N - len(raw)), (0, 0)))
+    i0 = int(Sc["b_track"] * SR); sb = place(tr[i0:i0 + N] * g, Sc["xf1"][0]); sc_ = place(width(decode(Sc["c_file"], Sc["c_track"], T1 - Sc["xf2"][0] + 1), 0.7), Sc["xf2"][0])
+    a0, a1 = Sc["xf1"]; b0, b1 = Sc["xf2"]; sc_ = sc_ * db2(F(sb, b0 - 3, b0) - F(sc_, b1, b1 + 3))
+    u1 = np.clip((T - a0) / (a1 - a0), 0, 1) * np.pi / 2; u2 = np.clip((T - b0) / (b1 - b0), 0, 1) * np.pi / 2
+    y = sa * np.cos(u1)[:, None] + sb * (np.sin(u1) * np.cos(u2))[:, None] + sc_ * np.sin(u2)[:, None]
+    w = int(Sc["win"] * SR); lev = -0.691 + 10 * np.log10(np.convolve(kpow(y), np.ones(w) / w, "same") + 1e-12)
+    gain = np.clip(A + env(Sc["level"]) - lev, -40, 30); step_ = SR // 100; gd_ = gain[::step_]; kk = int(0.6 * 100)    # hold the lowest gain 0.6 s either side so a loud entry is met early, then smooth
+    gd_ = np.minimum.reduce([np.roll(gd_, s_) for s_ in range(-kk, kk + 1, 5)]); hh = np.hanning(120); gd_ = np.convolve(np.pad(gd_, 60, mode="edge"), hh / hh.sum(), "same")[60:-60]
+    gain = np.interp(np.arange(N), np.arange(len(gd_)) * step_, gd_) * np.clip((T - T0) / Sc["ride_in"], 0, 1)      # 0 at the join: C17's level, sample for sample
+    gain = gain + env([(Sc["fade_from"], 0), (Sc["out"], -70)]); mbus = y * db2(gain)[:, None]; mbus[T >= Sc["out"]] = 0
+    Bd = dict(out=T0); Pk = dict(Pk, t=T0, split=Sc["out"], ret_t=Sc["out"], out=Sc["out"])
+    ev(a0, "music", "In This Moment crosses to its own 2:30.9"); ev(b0, "music", "crosses into She Moved Mountains 2:38"); ev(Sc["out"], "music", "last of the fade")
+if "score_f" in C:   # F versions (music-F brief): In This Moment crosses into new tracks, partly ridden to a drawn level, runs to the end of the film
+    Sc = C["score_f"]; raw = tr[p0 + len(seg):p0 + len(seg) + N] * g; y = np.pad(raw, ((0, N - len(raw)), (0, 0))); ref = A + Sc["seg_ref"]; segs = Sc["segments"]
+    for i_, s_ in enumerate(segs):
+        x0, x1 = s_["xf"]; e_ = segs[i_ + 1]["xf"][0] if i_ + 1 < len(segs) else T1
+        x_ = place(width(decode(s_["file"], s_["pos"], T1 - x0 + 1), s_.get("width", 0.7)), x0); x_ = x_ * db2(ref + s_.get("trim", 0) - F(x_, x1, e_))
+        u_ = (np.clip((T - x0) / (x1 - x0), 0, 1) * np.pi / 2)[:, None]; y = y * np.cos(u_) + x_ * np.sin(u_)
+        ev(x0, "music", "crosses into %s from %d:%04.1f" % (os.path.basename(s_["file"]), *divmod(s_["pos"], 60)))
+    w = int(Sc["win"] * SR); lev = -0.691 + 10 * np.log10(np.convolve(kpow(y), np.ones(w) / w, "same") + 1e-12)
+    gain = np.clip(A + env(Sc["level"]) - (ref + Sc["ride"] * (lev - ref)), -40, Sc.get("gmax", 12)); step_ = SR // 100; gd_ = gain[::step_]; kk = int(0.6 * 100)
+    gd_ = np.minimum.reduce([np.roll(gd_, s_) for s_ in range(-kk, kk + 1, 5)]); hh = np.hanning(120); gd_ = np.convolve(np.pad(gd_, 60, mode="edge"), hh / hh.sum(), "same")[60:-60]
+    gain = np.interp(np.arange(N), np.arange(len(gd_)) * step_, gd_) * np.clip((T - T0) / Sc["ride_in"], 0, 1)      # 0 at the join: C17's level, sample for sample
+    gain = gain + env([(Sc["fade_from"], 0), (Sc["out"], Sc.get("fade_db", -70))]); mbus = y * db2(gain)[:, None]; mbus[T >= Sc["out"]] = 0
+    Bd = dict(out=T0); Pk = dict(Pk, t=T0, split=Sc["out"], ret_t=Sc["out"], out=Sc["out"]); C["score"] = dict(out=Sc["out"])
+ev(T0, "music", "In This Moment runs on from C17, gone by %.2f" % Bd["out"]); ev(Pk["t"], "music", "She Moved Mountains from %d:%04.1f, score back" % divmod(Pk["start"], 60)); ev(Pk["split"], "music", "gone before Be...ta"); ev(Pk["ret_t"], "music", "returns on the smile from 2:54.8, falling"); ev(Pk["out"], "music", "out: room tone only from here")
 
 # ---------------------------------------------------------------- stems, bus
 pre = vbus + rbus + fbus + club + mbus
@@ -202,7 +238,7 @@ for n_, b_ in [("voices", vbus), ("room", rbus), ("foley", fbus), ("club", club)
 for h, y in hitlog: sf.write(f"{STEMS}/layer-{h['id']}.wav", y[max(int((h['t'] - T0 - .1) * SR), 0):int((h['t'] - T0 + 3) * SR)].astype(np.float32), SR, subtype="PCM_24")
 Bs = C["bus"]; lim = 10 ** (Bs["limit_dbfs"] / 20)
 ch = f"aresample={SR * Bs['oversample']},alimiter=limit={lim:.4f}:attack={Bs['attack_ms']}:release={Bs['release_ms']}:asc=1:level=0,aresample={SR}"
-pad = np.pad(pre, ((0, SR // 10), (0, 0))); post = ff(pad, ch); a = int((76.0 - T0) * SR)
+pad = np.pad(pre, ((0, SR // 10), (0, 0))); post = ff(pad, ch); a = int((LAGT - T0) * SR)
 lag = int(np.argmax(signal.correlate(post[a:a + SR, 0], pad[a:a + SR, 0], "full", "fft")) - (SR - 1)); mix = post[max(lag, 0):max(lag, 0) + N]
 qa["limiter_lag_samples"] = lag
 final = os.path.join(HERE, f"mix-{V}.wav"); sf.write(final, mix.astype(np.float32), SR, subtype="PCM_24")
@@ -224,13 +260,19 @@ gr = np.where(near, 10 * np.log10((pb ** 2).mean(1) + 1e-20) - 10 * np.log10((mb
 with tempfile.TemporaryDirectory() as d:
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", final, "-c:a", "aac", "-b:a", "192k", f"{d}/a.m4a"], check=True); Ia, tpa, _, _ = ebur(f"{d}/a.m4a")
 qa.update(I=I, LRA=lra, smax=smax, tp=tp, tp_aac=tpa, I_aac=Ia, pre_peak=round(pk, 2), worst_gr=round(float(gr.max()), 2), worst_gr_at=round(T0 + float(np.argmax(gr)) * 0.01, 2))
-for nm, a_, b_ in [("S4", T0, C["s5"]), ("S5", C["s5"], T1), ("peak voice", 75.6, 87.2), ("smile", 89.0, 92.2), ("door hold", C["s5"] + 4.33, C["s5"] + 6.85)]:
+Q = dict(peak_voice=[75.6, 87.2], smile=[89.0, 92.2], after_call=[70.4, 71.2], stop=[87.8, 88.9], wide=[92.3, 95.5], music_return=[89.6, 91.0], return_steps=[89.8, 90.5, 91.2], parts=[]); Q.update(C.get("qa", {}))
+for nm, a_, b_ in [("S4", T0, C["s5"]), ("S5", C["s5"], T1), ("peak voice", *Q["peak_voice"]), ("smile", *Q["smile"]), ("door hold", C["s5"] + 4.33, C["s5"] + 6.85)]:
     qa[f"I {nm}"] = round(F(mix, a_, b_), 1); qa[f"Smax {nm}"] = round(F(mix, a_, b_, lufs_m, win=3.0), 1)
 bg = rbus; qa["lines"] = []
 for k_, (a_, b_) in spans.items():
     lv = F(vlines[k_], a_, b_); qa["lines"].append(dict(id=k_, span=[round(a_, 2), round(b_, 2)], rel_A=round(lv - A, 1), over_bg=round(lv - F(bg, a_, b_), 1), over_music=round(lv - F(mbus, a_, b_), 1)))
-qa["layers"] = {n_: round(F(y_, a_, b_) - A, 1) for n_, y_, a_, b_ in [("room after call", rbus, 70.4, 71.2), ("room at the stop", rbus, 87.8, 88.9), ("room wide", rbus, 92.3, 95.5), ("room hall N5-02", rbus, C["s5"] + 1.9, C["s5"] + 3.3), ("room door hold", rbus, C["s5"] + 4.9, C["s5"] + 6.8), ("room end", rbus, C["s5"] + 9, T1), ("club near", club, C["s5"] + 1.9, C["s5"] + 3.3), ("music return", mbus, 89.6, 91.0), ("music bed 50 to 52", mbus, 50, 52)]}
-qa["music_under_beta_dBFS"] = round(dbp(mbus[(T >= Pk["split"] + .02) & (T < Pk["ret_t"] - .02)]), 1); qa["music_at_clicks_dBFS"] = round(dbp(mbus[(T >= Bd["out"]) & (T < Pk["t"] - .02)]), 1); qa["music_on_wide_dBFS"] = round(dbp(mbus[T >= Pk["out"]]), 1); qa["return_steps_vs_A"] = [round(F(mbus, a_, a_ + 0.7, lufs_m) - A, 1) for a_ in (89.8, 90.5, 91.2)]; qa["club_after_impact_dBFS"] = round(dbp(club[T >= K["stop"]]), 1)
+qa["layers"] = {n_: round(F(y_, a_, b_) - A, 1) for n_, y_, a_, b_ in [("room after call", rbus, *Q["after_call"]), ("room at the stop", rbus, *Q["stop"]), ("room wide", rbus, *Q["wide"]), ("room hall N5-02", rbus, C["s5"] + 1.9, C["s5"] + 3.3), ("room door hold", rbus, C["s5"] + 4.9, C["s5"] + 6.8), ("room end", rbus, C["s5"] + 9, T1), ("club near", club, C["s5"] + 1.9, C["s5"] + 3.3), ("music return", mbus, *Q["music_return"]), ("music bed 50 to 52", mbus, 50, 52)]}
+qa["music_under_beta_dBFS"] = round(dbp(mbus[(T >= Pk["split"] + .02) & (T < Pk["ret_t"] - .02)]), 1); qa["music_at_clicks_dBFS"] = round(dbp(mbus[(T >= Bd["out"]) & (T < Pk["t"] - .02)]), 1); qa["music_on_wide_dBFS"] = round(dbp(mbus[T >= Pk["out"]]), 1); qa["return_steps_vs_A"] = [round(F(mbus, a_, a_ + 0.7, lufs_m) - A, 1) for a_ in Q["return_steps"]]; qa["club_after_impact_dBFS"] = round(dbp(club[T >= K["stop"]]), 1)
+if "score" in C:
+    qa["score_vs_A"] = {n_: round(F(mbus, a_, b_) - A, 1) for n_, (a_, b_) in Q["score_windows"].items()}
+    w_ = int(.5 * SR); m_ = mbus[:int((C["s5"] - T0) * SR)]; lv = [rms(m_[i:i + w_]) for i in range(0, len(m_) - w_, w_)]; qa["score_rms_lowest_S4_dB"] = round(min(lv), 1); qa["score_rms_biggest_0.5s_step_dB"] = round(float(np.abs(np.diff(lv)[8:]).max()), 1)
+    qa["score_after_scene5_door_dBFS"] = round(dbp(mbus[T >= C["score"]["out"]]), 1)
+    qa["foley_over_score"] = {h["id"]: round(lufs_m(y) - F(mbus, h["t"] - .2, h["t"] + .4, lufs_m), 1) for h, y in hitlog if h["id"] in ("f1", "f2", "f3", "f4", "f5", "f6", "b0", "b1", "b2", "b3", "b4a", "b4c", "b5a", "b8")}
 qa["mono"] = {}
 for n_, b_ in [("mix", mix), ("voices", vbus), ("room", rbus), ("foley", fbus), ("music", mbus), ("club", club)]:
     m2 = b_.mean(1, keepdims=True).repeat(2, 1); a_, c_ = span(b_); qa["mono"][n_] = round(lufs_i(m2, a_, c_) - lufs_i(b_, a_, c_), 2)
@@ -239,7 +281,11 @@ PH = "pan=mono|c0=0.5*c0+0.5*c1,highpass=f=500:p=2,lowpass=f=8000:p=2,equalizer=
 phone = ff(mix, PH); mono = mix.mean(1); sf.write(os.path.join(HERE, f"check-phone-{V}.wav"), phone.astype(np.float32), SR, subtype="FLOAT"); sf.write(os.path.join(HERE, f"check-mono-{V}.wav"), mono.astype(np.float32), SR, subtype="FLOAT")
 pv, pr = ff(vbus, PH), ff(pre - vbus, PH); qa["phone_over"] = {k_: round(F(pv, a_, b_) - F(pr, a_, b_), 1) for k_, (a_, b_) in spans.items()}
 qa["phone_foley"] = {h["id"]: round(lufs_m(ff(y, PH)) - A, 1) for h, y in hitlog if h["id"] in ("f2", "f4", "t2", "t3", "t6")}
-pc = ff(club, PH); qa["phone_club_near"] = round(F(pc, 99, 100.4) - A, 1)
+pc = ff(club, PH); qa["phone_club_near"] = round(F(pc, C["s5"] + 2.7, C["s5"] + 4.1) - A, 1)
+qa["parts"] = [dict(id=n_, span=[a_, b_], rel_A=round(F(vbus, a_, b_) - A, 1), over_room=round(F(vbus, a_, b_) - F(rbus, a_, b_), 1), over_music=round(F(vbus, a_, b_) - F(mbus, a_, b_), 1), phone_over=round(F(pv, a_, b_) - F(pr, a_, b_), 1)) for n_, a_, b_ in Q["parts"]]
+for n_, a_, b_ in Q["parts"]:
+    if n_ == "word":
+        m_ = (T >= a_) & (T < b_); qa["word_nothing_but_room"] = dict(music_dBFS=round(dbp(mbus[m_]), 1), foley_dBFS=round(dbp(fbus[m_]), 1), club_dBFS=round(dbp(club[m_]), 1), hits_inside=[h["id"] for h, y in hitlog if np.abs(y[m_]).max() > db2(-90)])
 
 # the join: C17 cut at 49.90 + this mix
 c17, _ = sf.read(C17MIX, dtype="float64", always_2d=True); joined = np.concatenate([c17[:J], mix]); jp = os.path.join(HERE, f"join-check-{V}.wav"); sf.write(jp, joined.astype(np.float32), SR, subtype="PCM_24")

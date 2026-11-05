@@ -6,6 +6,7 @@ All **CC0** (licence read off each Freesound page by `fs.py`; rows in `src/sourc
 |---|---|---|---|
 | `fan-air-s4s5` | Continues `../s2-s3/fan-air-s1s3-long.wav` from film 49.90, then the same file reversed (ceiling fan high speed smooth.flac, kyles) | https://freesound.org/s/455671/ | broadband air |
 | `amb-night-s4s5` | Night time crickets, distant dogs and traffic ambience, SukritSen, 0 to 59.8 s | https://freesound.org/s/482687/ | Cricket, Insect; no Dog in any 3 s window; far horn at 60 s cut off |
+| `audio-s4-s5/amb-night-S4S5v6` | Same recording, 0 to 59.8 s, then 63 to 69.8 s, 1 s crossfade, skips the far horn. Built by `build_cues_s4s5_v6.py` | https://freesound.org/s/482687/ | Cricket, Insect; no Dog 56 to 70 s |
 | `sp-bike-leaving` | Jerry Honda 125 Kickstart & ride off.wav, 3bagbrew, 13.5 to 21.5 s | https://freesound.org/s/574322/ | Clatter 0.36, Vehicle 0.25, Motorcycle 0.14 |
 | `fx4-click-press-1/2`, `fx4-click-rel-1/2` | buttons click pastic.wav, rsellick | https://freesound.org/s/545527/ | weak (0.09 s clicks) |
 | `fx4-heel-sheet`, `fx4-cloth-settle`, `fx5-tug` | Bed sheets and blanket rustling, adina.trx | https://freesound.org/s/856380/ | weak, heel reads Door 0.15: check by ear |

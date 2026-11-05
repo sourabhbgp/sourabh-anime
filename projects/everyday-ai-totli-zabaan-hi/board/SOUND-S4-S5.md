@@ -1,6 +1,6 @@
-# Scenes 4 and 5: sound sheet (2026-11-05, current mix D4, nobody has heard it)
+# Scenes 4 and 5: sound sheet (2026-11-05, current mix E1, nobody has heard it)
 
-**Current state is the D4 section near the end: it overrides every time and cue above it.** The tables above record the earlier plan.
+**Current state is the E1 section at the very end: it overrides every time and cue above it, D4 included.** The tables above record the earlier plan.
 
 **Nobody has heard any of this.** I cannot hear audio: every choice is from measures (LUFS, AST labels, chroma, Whisper). Sourabh's ear decides. Levels are planned, in dB against A = -13.4 LUFS (the Scene 1 and 2 mix reference); short sounds are momentary max.
 Timed to `DIRECTOR-S4.md` v3 (47.2 s, film = 49.90 + t, ends 97.10) and `DIRECTOR-S5.md` rev 3. **Scene 5 film = 97.10 + t, decided:** Scene 4's plan says durations are cut to cut with joins included and that film ends at 97.10, and N5-08 keeps its own dip inside the shot. So the 0.8 s dip is 96.30 to 97.10 and adds nothing. Scene 5 ends at 111.00.
@@ -172,3 +172,35 @@ Fit: every start stays on the plan, and the slack sits as silence: 1.36 s before
 3. Thin-out shape, two rows above; the mix uses mine.
 4. Weak by labels, check by ear: heel on sheet, key, tug.
 5. Picture sync: built to the director times, not to a render. Re-check every hit once Scenes 4 and 5 are rendered.
+
+## E1 (Scene 4 v6, DIRECTOR-S4-v6): overrides everything above
+
+**Nobody has heard this.** `audio-s4-s5/mix-film-E1-final.wav`, film 0 to 112.90, cues v6 (`build_cues_s4s5_v6.py`), `mix-S4S5v6.wav`, `qa-S4S5v6.json`, `qa-film-E1-final.json`. D4 files untouched; `mix_s4s5.py` with the v4 cues still gives D4's mix exactly (difference 0.0). Scenes 1 and 2 are the final mix sample for sample.
+**Scene 4 is 49.90 to 99.00. Scene 5 starts at 99.00 and ends at 112.90**, every Scene 5 cue +2.70, nothing else changed in it.
+
+| t | Film | Cue |
+|---|---|---|
+| 0 to 2.40 | 49.90 to 52.30 | Wash out by 52.30, night insects in by 52.30. Plug, charger, bike and birds removed |
+| 3.10, 8.00 | 53.00, 57.90 | Low breath, one dry breath. Head-turn cloths removed: no head turn in v6 |
+| 10.00, 10.40 | 59.90, 60.30 | Press 1, release. Fingers 0.40 before. **Re-place to the builder's frames:** `build_cues_s4s5_v6.py <press1 t> <press2 t>` then both mix scripts |
+| 12.30, 13.05 | 62.20, 62.95 | Press 2, release |
+| 19.20 | 69.10 | Strain breath, out by 70.95 |
+| 21.90, 22.40 | 71.80, 72.30 | Heel, long breath out; cloth 72.55; breath in 73.06 |
+| 23.70 to 25.56 | 73.60 to 75.46 | "Be.. be..", the whole pick, A-3, close. D4's far second "be" dropped: one frame, her face is on it. be 23.90, be 25.10 |
+| 27.60 | 77.50 | Tiny cloth, hand to the bowl (new, same stem) |
+| 29.90 to 31.39 | 79.80 to 81.29 | Swallows |
+| 32.20, 32.80 | 82.10, 82.70 | Sobs, 33.32 breath in |
+| 32.00 | 81.90 | Music D back, rise to 34.90, thinning 35.20, gone by 37.60 |
+| 34.00 to 42.20 | 83.90 to 92.10 | `peak-test-A.wav`, one gain, not edited. Loud bursts 34.10, 35.10, 35.80, 36.60 to 37.00; word loud at 38.60, 40.50 to 40.90, ta 41.60 to 41.90 |
+| 42.20 to 44.10 | 92.10 to 94.00 | Room only |
+| 44.10 to 47.00 | 94.00 to 96.90 | Music returns at 2:54.8, A-20 at most, smile breath 44.65 |
+| 45.70 to 47.10 | 95.60 to 97.00 | Bedroom room glides -2 dB, holds to the hall crossfade 98.50 to 99.30 |
+
+- **Peak take:** it is 44.1 kHz, converted in memory. Its 0.7 s gap (t 37.14 to 37.84) is digital silence, not a breath, so what he approved was a pause over room, and that is what the mix keeps. For a heard breath, uncomment hit `b7` (sob-5, D4's breath for this slot) and rerun.
+- **Music start moved:** the track now starts at 2:42.4 at the break, not 2:38, so the same bars sit under the cry as in D4. Left at 2:38, the cry would land on the quiet bars, 7 dB lower, barely over the room. The return position is still 2:54.8, only a 0.3 s skip.
+- **Music against shot 15:** the brief wants music gone by t 47 and shot 15 (from 45.70) room only. Kept t 47: the tail is falling through the slow fade, -30 by 46.80.
+- **Night stem:** the old one is 3 s too short. `amb-night-S4S5v6.wav`, same recording, horn at 60 to 63 s skipped, one 1 s crossfade at film 108.8 to 109.8, no loop. Room level steady across it (-52.4, -51.9 dB).
+- **Measures:** Scene 4 -19.0, Scene 5 -27.5, whole -16.6 LUFS; true peak -2.5, -2.3 after AAC. Join proved as before: fan null -100.6 dB, music null -109.0 dB, step 0.0033 against a normal 0.0067.
+- **Voice on top:** call 29.4 dB over room, phone 29.5. Cry 30.1 over room, 18.8 over music, phone 25.0. Word 26.0 over room, phone 22.7, no music, foley or club in it. Whisper reads beTA, beTA, baTA on dry, mono, phone from t 40.20; on the whole word it loops "ba ba", as on the raw take.
+- **Levels:** one gain keeps his balance, so the word is A-6.5 against the cry A-2.3 (4.2 LU, D4's word was A-4). The word peaks stay under the stem cap. The cry's stop bursts are capped by up to 2.3 dB for a few ms, as in D4.
+- **Ear only, all of the above is measures:** whether the word is loud enough after the cry, the empty pause on a picture marked "breath", music against her voice, the -2 dB of shot 15, the crossfade in the night bed, the dissolve into night.

@@ -1,0 +1,12 @@
+You are the sound agent for reel eight, a Hindi emotional family story, last two scenes. Project: projects/everyday-ai-totli-zabaan-hi. The owner approves complete audio before video. Read: board/DIRECTOR-S7-S8.md (the plan and its seconds), audio-s6/S6-NOTES.md and audio-s6/build_s6.py (reuse how it was done), brand/voice/README.md, scripts/eleven_dialogue.py, .claude/skills/sound-mix/SKILL.md. Scene 6 ends at film 136.90, silent-faded. Deliver about 40 s.
+
+Changes to the plan's sound, by the owner: music is wanted: never fully silent in Scene 8. Under "Bai.. bai.." and his line it stays very low but present, and it rises in the gaps; strongest on the hands and the pull out, resolving on the fade. Scene 7 may be sparse, with music entering softly as he sits. Use Wounded (music/v4/tracks/km-wounded.mp3) so the film stays one score, choose the most moving section and do not repeat the section used in Scene 6 in an obvious way; slow crossfades, no loop, no pump. No dog, no bell, no switch click (the plug click only), no footsteps (he is barefoot), no comic sounds. Far morning birds fine.
+
+Voices:
+- Beta, key BETA, one line in frame 9: "Baitha hoon, Mummy. Kahin nahi ja raha." Spoken without a pause inside "Kahin nahi ja raha". Soft, close, voice breaking a little, tender and ashamed; voiced, not a whisper. At most 4 takes, 400 credits in all, media/voice/s7/. The owner dislikes unwanted pauses: no gap inside a phrase.
+- Mummy "Bai.. bai.." in frame 7: broken, pleading. First look for a usable existing take in media/voice/s4/ with this exact sound; if none, MUMMY key, at most 3 takes within the same credit limit. No sad music cliche on it; her breath audible.
+Leave a little breath of Mummy's after his line if a take exists. Keep -15 LUFS, true peak under -2.4, same final chain as Scene 6.
+
+Timing: follow the plan's frame seconds; frames: 1 door 2.5, 2 tilt 4, 3 plug 4.5, 4 sits and sleeps 4.5, dissolve to morning, 5 2.5, 6 4, 7 4, 8 3, 9 5, 10 5.5, fade to black over the last 1 s. Plug click near the end of frame 3.
+
+Deliver audio-s7/scene78-mix.wav, audio-s7/scene78-timing.json (seconds per frame, line start and end, film time from 136.90), render/s7-audio/listen.html with the full scene and alternate takes of his line, S7-NOTES.md short. Do not touch earlier scenes. You cannot hear: use measures and Whisper; say what only an ear can judge. Then stop. Final reply under 8 lines.

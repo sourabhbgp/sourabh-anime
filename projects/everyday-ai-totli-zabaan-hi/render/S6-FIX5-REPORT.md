@@ -1,0 +1,5 @@
+I switched young Mummy's line to take M1 and found no gap over 20 ms at either join, so I made no cut, no crossfade and no new take (0 credits). "Nahi" into "Amma" never drops below -13.3 dB, and "baitho" into "bol" never drops below -16.8 dB; the 39 ms quiet spot inside "baitho" is the "ठ" sound itself, so I left it alone. Whisper hears "बैठो बोल रहा है", which is "bol", not "bola".
+
+The line still starts at 9.30 and now ends at 13.10; every later line is unchanged. A is -15.2 LUFS and B is -15.1 (0.1 quieter than before, from the different take; I didn't change any gain), both with true peak -2.5. Nobody has listened to it yet.
+
+I updated both mixes, both timing jsons, `listen.html`, `S6-NOTES.md` and the take choice in `build_s6.py`. The join-check file on the page wasn't on your list, so I didn't rebuild it: it still plays the old M2 line, and the page says so.

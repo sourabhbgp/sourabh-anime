@@ -1,0 +1,184 @@
+{
+ "version": "S4S5v7",
+ "note": "Measured only. Nobody has heard this mix.",
+ "film": [
+  49.9,
+  112.9
+ ],
+ "voice_cap_lag_samples": 48,
+ "voice_cap_worst_dB": 2.26,
+ "null_fan_dB": -100.6,
+ "null_music_dB": -109.0,
+ "bed_track_pos_at_join": 35.66,
+ "limiter_lag_samples": 48,
+ "reelwide_first_part_max_diff_dB": -240.0,
+ "I": -22.6,
+ "LRA": 21.2,
+ "smax": -16.7,
+ "tp": -3.4,
+ "tp_aac": -3.3,
+ "I_aac": -22.7,
+ "pre_peak": -3.35,
+ "worst_gr": 0.01,
+ "worst_gr_at": 107.1,
+ "I S4": -21.6,
+ "Smax S4": -16.7,
+ "I S5": -30.8,
+ "Smax S5": -29.5,
+ "I peak voice": -17.8,
+ "Smax peak voice": -16.7,
+ "I smile": -36.9,
+ "Smax smile": -37.4,
+ "I door hold": -42.5,
+ "Smax door hold": -30.5,
+ "lines": [
+  {
+   "id": "call",
+   "span": [
+    73.6,
+    75.46
+   ],
+   "rel_A": -3.0,
+   "over_bg": 29.4,
+   "over_music": 29.7
+  },
+  {
+   "id": "peak",
+   "span": [
+    83.9,
+    92.1
+   ],
+   "rel_A": -4.2,
+   "over_bg": 28.3,
+   "over_music": 20.5
+  }
+ ],
+ "layers": {
+  "room after call": -32.9,
+  "room at the stop": -32.1,
+  "room wide": -33.6,
+  "room hall N5-02": -34.3,
+  "room door hold": -31.4,
+  "room end": -35.3,
+  "club near": -17.0,
+  "music return": -30.5,
+  "music bed 50 to 52": -17.6
+ },
+ "music_under_beta_dBFS": -240.0,
+ "music_at_clicks_dBFS": -240.0,
+ "music_on_wide_dBFS": -240.0,
+ "return_steps_vs_A": [
+  -31.0,
+  -27.1,
+  -30.9
+ ],
+ "club_after_impact_dBFS": -240.0,
+ "score_vs_A": {
+  "call": -32.7,
+  "gap": -25.5,
+  "clicks": -28.7,
+  "cry": -22.1,
+  "word": -37.3,
+  "stop": -35.8,
+  "smile": -31.5,
+  "dim": -34.1
+ },
+ "score_rms_lowest_S4_dB": -77.1,
+ "score_rms_biggest_0.5s_step_dB": 22.8,
+ "score_after_scene5_door_dBFS": -240.0,
+ "foley_over_score": {
+  "b0": -8.5,
+  "b1": 6.3,
+  "f1": -7.3,
+  "f2": 8.3,
+  "f3": 2.4,
+  "f4": 12.8,
+  "f5": 4.0,
+  "b2": 16.3,
+  "f6": 5.4,
+  "b3": 19.7,
+  "b4a": 16.9,
+  "b4c": 14.8,
+  "b5a": 15.2,
+  "b8": 17.6
+ },
+ "mono": {
+  "mix": -0.04,
+  "voices": -0.09,
+  "room": -0.12,
+  "foley": 0.01,
+  "music": -0.98,
+  "club": -1.91
+ },
+ "mono_corr": 0.93,
+ "phone_over": {
+  "call": 28.3,
+  "peak": 26.1
+ },
+ "phone_foley": {
+  "f2": -23.3,
+  "f4": -19.3,
+  "t2": -16.2,
+  "t3": -17.0,
+  "t6": -22.6
+ },
+ "phone_club_near": -23.2,
+ "parts": [
+  {
+   "id": "cry",
+   "span": [
+    83.9,
+    87.04
+   ],
+   "rel_A": -2.3,
+   "over_room": 30.1,
+   "over_music": 19.8,
+   "phone_over": 25.5
+  },
+  {
+   "id": "word",
+   "span": [
+    87.74000000000001,
+    92.10000000000001
+   ],
+   "rel_A": -6.5,
+   "over_room": 26.0,
+   "over_music": 30.9,
+   "phone_over": 22.3
+  }
+ ],
+ "word_nothing_but_room": {
+  "music_dBFS": -37.5,
+  "foley_dBFS": -240.0,
+  "club_dBFS": -240.0,
+  "hits_inside": []
+ },
+ "join": {
+  "sample_step": 0.001284,
+  "natural_step_p999": 0.004338,
+  "rms_before_100ms": -34.0,
+  "rms_after_100ms": -32.8,
+  "lufs_1s_before": -29.4,
+  "lufs_1s_after": -30.7,
+  "I_whole": -18.8,
+  "tp_whole": -2.4,
+  "smax_whole": -13.5,
+  "LRA_whole": 22.3,
+  "c17_S1_S2_I": -17.1
+ },
+ "heard_call": [
+  "bekha bekha",
+  "be, be...",
+  "bekha bekha"
+ ],
+ "heard_cry": [
+  "baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha ?",
+  "baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha ?",
+  "bababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababa?"
+ ],
+ "heard_beta": [
+  "beTA...",
+  "baTA.N",
+  "baTA"
+ ]
+}

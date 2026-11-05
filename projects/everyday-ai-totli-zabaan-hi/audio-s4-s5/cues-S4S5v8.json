@@ -1,0 +1,976 @@
+{
+ "version": "S4S5v8",
+ "A_lufs": -13.4,
+ "t0": 49.9,
+ "t1": 112.9,
+ "s5": 99.0,
+ "ir": {
+  "bedroom": 0.4,
+  "house": 0.6
+ },
+ "hits": [
+  {
+   "id": "b0",
+   "t": 53.0,
+   "file": "media/voice/s4/picks/mummy-s4-smile-breath-3.wav",
+   "level": -27,
+   "what": "her breath, low, shot 2",
+   "voice": true
+  },
+  {
+   "id": "b1",
+   "t": 57.9,
+   "file": "media/voice/s3/picks/mummy-breath-1b-one-K1.wav",
+   "level": -20,
+   "what": "one dry breath, shot 4",
+   "voice": true
+  },
+  {
+   "id": "f1",
+   "t": 59.5,
+   "file": "media/sfx/s2-s3/fx2-arm-slack.wav",
+   "level": -36,
+   "what": "fingers close, tiny cloth",
+   "pan": 0.2,
+   "pitch": 1.06
+  },
+  {
+   "id": "f2",
+   "t": 59.9,
+   "file": "media/sfx/s4-s5/fx4-click-press-1.wav",
+   "level": -20,
+   "what": "press 1, dry plastic, no bell",
+   "pan": 0.2,
+   "align": "onset"
+  },
+  {
+   "id": "f3",
+   "t": 60.3,
+   "file": "media/sfx/s4-s5/fx4-click-rel-1.wav",
+   "level": -27,
+   "what": "release 1",
+   "pan": 0.2,
+   "align": "onset"
+  },
+  {
+   "id": "f4",
+   "t": 62.2,
+   "file": "media/sfx/s4-s5/fx4-click-press-2.wav",
+   "level": -16,
+   "what": "press 2, harder",
+   "pan": 0.2,
+   "align": "onset"
+  },
+  {
+   "id": "f5",
+   "t": 62.95,
+   "file": "media/sfx/s4-s5/fx4-click-rel-2.wav",
+   "level": -25,
+   "what": "release 2",
+   "pan": 0.2,
+   "align": "onset"
+  },
+  {
+   "id": "b2",
+   "t": 69.1,
+   "file": "media/voice/s3/picks/mummy-breath-1-strain-K1.wav",
+   "level": -11,
+   "what": "strain through the nose, shot 9; pitched so it is not Scene 2's exact breath",
+   "pitch": 0.9715,
+   "tail_out": [
+    70.7,
+    70.95
+   ],
+   "voice": true
+  },
+  {
+   "id": "f6",
+   "t": 71.8,
+   "file": "media/sfx/s4-s5/fx4-heel-sheet.wav",
+   "level": -24,
+   "what": "heel pushes on the sheet, shot 10",
+   "pan": 0.15
+  },
+  {
+   "id": "b3",
+   "t": 72.3,
+   "file": "media/voice/s3/picks/mummy-breath-4-lieback-K1.wav",
+   "level": -12,
+   "what": "one long breath out",
+   "voice": true
+  },
+  {
+   "id": "f7",
+   "t": 72.55,
+   "file": "media/sfx/s4-s5/fx4-cloth-settle.wav",
+   "level": -30,
+   "what": "cloth settles",
+   "pan": 0.15,
+   "pitch": 0.94
+  },
+  {
+   "id": "b3b",
+   "t": 73.06,
+   "file": "media/voice/s4/picks/mummy-s4-smile-breath-2.wav",
+   "level": -18,
+   "what": "breath in before the call",
+   "voice": true
+  },
+  {
+   "id": "c4",
+   "t": 77.5,
+   "file": "media/sfx/s2-s3/fx2-arm-slack.wav",
+   "level": -36,
+   "what": "far hand goes to the bowl, tiny cloth, shot 12",
+   "pan": 0.2,
+   "pitch": 0.94
+  },
+  {
+   "id": "b4a",
+   "t": 79.8,
+   "file": "media/voice/s4/picks/mummy-s4-swallow-4.wav",
+   "level": -15,
+   "what": "swallow",
+   "voice": true
+  },
+  {
+   "id": "b4b",
+   "t": 80.48,
+   "file": "media/voice/s4/picks/mummy-s4-swallow-2.wav",
+   "level": -19,
+   "what": "throat click",
+   "voice": true
+  },
+  {
+   "id": "b4c",
+   "t": 80.72,
+   "file": "media/voice/s4/picks/mummy-s4-swallow-3.wav",
+   "level": -16,
+   "what": "swallow",
+   "voice": true
+  },
+  {
+   "id": "b5a",
+   "t": 82.1,
+   "file": "media/voice/s4/picks/mummy-s4-sob-2.wav",
+   "level": -12,
+   "what": "small sob",
+   "voice": true
+  },
+  {
+   "id": "b5b",
+   "t": 82.7,
+   "file": "media/voice/s4/picks/mummy-s4-sob-4.wav",
+   "level": -14,
+   "what": "small sob",
+   "voice": true
+  },
+  {
+   "id": "b6",
+   "t": 83.22,
+   "file": "media/voice/s3/picks/mummy-breath-2-inhale-K1.wav",
+   "level": -12,
+   "what": "gathers, breath in",
+   "tail_out": [
+    83.9,
+    83.94000000000001
+   ],
+   "voice": true
+  },
+  {
+   "id": "b8",
+   "t": 94.55,
+   "file": "media/voice/s4/picks/mummy-s4-smile-breath-6.wav",
+   "level": -17,
+   "what": "smile breath",
+   "voice": true
+  },
+  {
+   "id": "h1",
+   "t": 99.1,
+   "file": "media/sfx/s4-s5/fx5-key.wav",
+   "level": -30,
+   "what": "key, far",
+   "pan": -0.1,
+   "lp": 2500,
+   "room": "house",
+   "room_under": 10
+  },
+  {
+   "id": "h2",
+   "t": 99.4,
+   "file": "media/sfx/s4-s5/fx5-latch.wav",
+   "level": -28,
+   "what": "soft latch",
+   "pan": -0.1,
+   "lp": 2500,
+   "room": "house",
+   "room_under": 10
+  },
+  {
+   "id": "h3",
+   "t": 99.5,
+   "file": "media/sfx/s4-s5/fx5-door-swing.wav",
+   "level": -30,
+   "what": "door swing",
+   "pan": -0.1,
+   "room": "house",
+   "room_under": 10
+  },
+  {
+   "id": "s0",
+   "t": 99.92,
+   "file": "media/sfx/s4-s5/fx5-step-a.wav",
+   "level": -34,
+   "what": "rubber on tile",
+   "pan": -0.05,
+   "pitch": 1.0,
+   "align": "onset",
+   "room": "house",
+   "room_under": 10
+  },
+  {
+   "id": "s1",
+   "t": 100.56,
+   "file": "media/sfx/s4-s5/fx5-step-b.wav",
+   "level": -35.5,
+   "what": "rubber on tile",
+   "pan": 0.0,
+   "pitch": 0.944,
+   "align": "onset",
+   "room": "house",
+   "room_under": 10
+  },
+  {
+   "id": "s2",
+   "t": 101.2,
+   "file": "media/sfx/s4-s5/fx5-step-c.wav",
+   "level": -24,
+   "what": "rubber on tile",
+   "pan": 0.15,
+   "pitch": 1.03,
+   "align": "onset",
+   "room": "house",
+   "room_under": 10
+  },
+  {
+   "id": "s3",
+   "t": 101.84,
+   "file": "media/sfx/s4-s5/fx5-step-d.wav",
+   "level": -25.5,
+   "what": "rubber on tile",
+   "pan": 0.05,
+   "pitch": 0.97,
+   "align": "onset",
+   "room": "house",
+   "room_under": 10
+  },
+  {
+   "id": "s4",
+   "t": 102.48,
+   "file": "media/sfx/s4-s5/fx5-step-a.wav",
+   "level": -25,
+   "what": "rubber on tile",
+   "pan": -0.3,
+   "pitch": 1.0,
+   "align": "onset",
+   "room": "house",
+   "room_under": 10
+  },
+  {
+   "id": "s5",
+   "t": 103.12,
+   "file": "media/sfx/s4-s5/fx5-step-b.wav",
+   "level": -28.5,
+   "what": "rubber on tile",
+   "pan": -0.45,
+   "pitch": 0.944,
+   "align": "onset",
+   "room": "house",
+   "room_under": 10
+  },
+  {
+   "id": "s6",
+   "t": 103.76,
+   "file": "media/sfx/s4-s5/fx5-step-c.wav",
+   "level": -28,
+   "what": "rubber on tile",
+   "pan": -0.55,
+   "pitch": 1.03,
+   "align": "onset",
+   "room": "house",
+   "room_under": 10
+  },
+  {
+   "id": "s7",
+   "t": 104.4,
+   "file": "media/sfx/s4-s5/fx5-step-d.wav",
+   "level": -31.5,
+   "what": "rubber on tile",
+   "pan": -0.6,
+   "pitch": 0.97,
+   "align": "onset",
+   "room": "house",
+   "room_under": 10
+  },
+  {
+   "id": "s8",
+   "t": 105.04,
+   "file": "media/sfx/s4-s5/fx5-step-a.wav",
+   "level": -33,
+   "what": "rubber on tile",
+   "pan": -0.65,
+   "pitch": 1.0,
+   "align": "onset",
+   "room": "house",
+   "room_under": 10
+  },
+  {
+   "id": "s9",
+   "t": 105.68,
+   "file": "media/sfx/s4-s5/fx5-step-b.wav",
+   "level": -36.5,
+   "what": "rubber on tile",
+   "pan": -0.7,
+   "pitch": 0.944,
+   "align": "onset",
+   "room": "house",
+   "room_under": 10
+  },
+  {
+   "id": "t1",
+   "t": 105.85,
+   "file": "media/sfx/s4-s5/fx5-tug.wav",
+   "level": -24,
+   "what": "tug of cloth, off left",
+   "pan": -0.5,
+   "room": "house",
+   "room_under": 10
+  },
+  {
+   "id": "t2",
+   "t": 106.1,
+   "file": "media/sfx/s4-s5/fx5-thud.wav",
+   "level": -10,
+   "what": "dull short body impact, frame 1 of N5-04",
+   "pan": -0.1,
+   "align": "onset",
+   "room": "house",
+   "room_under": 12,
+   "phone_check": true,
+   "sat": 0.6,
+   "eq": "equalizer=f=1000:t=q:w=1.2:g=10"
+  },
+  {
+   "id": "t3",
+   "t": 106.13,
+   "file": "media/sfx/s4-s5/fx5-phone-clatter.wav",
+   "level": -14,
+   "what": "small phone clatter on tile",
+   "pan": -0.25,
+   "align": "onset",
+   "room": "house",
+   "room_under": 12,
+   "phone_check": true
+  },
+  {
+   "id": "t4",
+   "t": 106.3,
+   "file": "media/sfx/s4-s5/fx5-zip-give.wav",
+   "level": -23,
+   "what": "old zip gives",
+   "pan": 0.1,
+   "room": "house",
+   "room_under": 10
+  },
+  {
+   "id": "t5",
+   "t": 106.6,
+   "file": "media/sfx/hook-v3/vx-beta-exhale.wav",
+   "level": -18,
+   "what": "his breath comes back (Beta take E1)",
+   "pan": -0.1,
+   "room": "house",
+   "room_under": 10
+  },
+  {
+   "id": "t6",
+   "t": 107.1,
+   "file": "media/sfx/s4-s5/fx5-torch-click.wav",
+   "level": -20,
+   "what": "torch click, lowest point of the dip",
+   "pan": -0.1,
+   "align": "onset",
+   "room": "house",
+   "room_under": 10
+  },
+  {
+   "id": "t8",
+   "t": 108.35,
+   "file": "media/sfx/s2-s3/fx3-clothes-out.wav",
+   "level": -28,
+   "what": "cloth",
+   "pan": 0.0,
+   "room": "house",
+   "room_under": 10
+  },
+  {
+   "id": "t9a",
+   "t": 108.85,
+   "file": "media/sfx/s4-s5/fx5-plastic-hand.wav",
+   "level": -22,
+   "what": "plastic in the hand",
+   "pan": 0.0,
+   "align": "onset",
+   "room": "house",
+   "room_under": 10
+  },
+  {
+   "id": "t9b",
+   "t": 109.6,
+   "file": "media/sfx/s4-s5/fx5-plastic-hand.wav",
+   "level": -25,
+   "what": "plastic in the hand",
+   "pan": 0.0,
+   "pitch": 1.06,
+   "align": "onset",
+   "room": "house",
+   "room_under": 10
+  },
+  {
+   "id": "s10",
+   "t": 111.6,
+   "file": "media/sfx/s4-s5/fx5-step-c.wav",
+   "level": -24,
+   "what": "rubber on tile",
+   "pan": 0.05,
+   "pitch": 1.03,
+   "align": "onset",
+   "room": "house",
+   "room_under": 10
+  },
+  {
+   "id": "s11",
+   "t": 112.24,
+   "file": "media/sfx/s4-s5/fx5-step-d.wav",
+   "level": -25.5,
+   "what": "rubber on tile",
+   "pan": -0.05,
+   "pitch": 0.97,
+   "align": "onset",
+   "room": "house",
+   "room_under": 10
+  }
+ ],
+ "lag_t": 84.5,
+ "lines": [
+  {
+   "id": "call",
+   "file": "media/voice/s4/picks/mummy-s4-call.wav",
+   "start": 73.6,
+   "level": -3.0,
+   "wet_under": 14
+  },
+  {
+   "id": "peak",
+   "file": "media/voice/s4/word-v2/peak-test-A.wav",
+   "start": 83.9,
+   "level": -2.0,
+   "cal": [
+    0.0,
+    3.14
+   ],
+   "wet_under": 16
+  }
+ ],
+ "voice_cap_dbfs": -3.5,
+ "bed": {
+  "file": "media/music/candidates/in-this-moment.mp3",
+  "env": [
+   [
+    49.9,
+    0
+   ],
+   [
+    55.4,
+    -9
+   ],
+   [
+    59.5,
+    -60
+   ],
+   [
+    59.51,
+    -100
+   ]
+  ],
+  "out": 59.5
+ },
+ "peak": {
+  "file": "music/v3/tracks/sb-she-moved-mountains.mp3",
+  "start": 162.4,
+  "t": 81.9,
+  "cry_target": -18.0,
+  "ret_target": -21.0,
+  "ret_ceil": -19.0,
+  "cal_cry": [
+   81.9,
+   85.7
+  ],
+  "cal_ret": [
+   95.0,
+   96.5
+  ],
+  "split": 87.5,
+  "ret_t": 94.0,
+  "ret_skip": 0.30000000000001137,
+  "out": 96.9,
+  "ceil": [
+   [
+    0,
+    -19.0
+   ],
+   [
+    999,
+    -19.0
+   ]
+  ],
+  "ride_from": 82.80000000000001,
+  "env": [
+   [
+    81.89,
+    -100
+   ],
+   [
+    81.9,
+    -60
+   ],
+   [
+    83.4,
+    -5
+   ],
+   [
+    84.80000000000001,
+    0
+   ],
+   [
+    85.1,
+    0
+   ],
+   [
+    86.4,
+    -6
+   ],
+   [
+    87.1,
+    -24
+   ],
+   [
+    87.5,
+    -60
+   ],
+   [
+    87.51,
+    -100
+   ],
+   [
+    93.99,
+    -100
+   ],
+   [
+    94.0,
+    -60
+   ],
+   [
+    95.4,
+    0
+   ],
+   [
+    95.7,
+    0
+   ],
+   [
+    96.69999999999999,
+    -30
+   ],
+   [
+    96.9,
+    -60
+   ],
+   [
+    96.91,
+    -100
+   ]
+  ]
+ },
+ "club": {
+  "file": "media/sfx/s4-s5/club-phone.wav",
+  "t": 99.5,
+  "level": -17,
+  "stop": 103.33,
+  "env": [
+   [
+    99.5,
+    -6
+   ],
+   [
+    99.9,
+    0
+   ]
+  ],
+  "pan": [
+   [
+    100.8,
+    0.1
+   ],
+   [
+    102.4,
+    -0.3
+   ],
+   [
+    103.33,
+    -0.45
+   ]
+  ]
+ },
+ "room": {
+  "fan_target": -33,
+  "fan_glide_to": 59.5,
+  "night": -41,
+  "night_t": 50.0,
+  "night_file": "audio-s4-s5/amb-night-S4S5v6.wav",
+  "night_fade": [
+   50.3,
+   52.3
+  ],
+  "wash_out": 52.3,
+  "late": {
+   "db": -2.0,
+   "glide": [
+    95.6,
+    97.0
+   ]
+  },
+  "hall": {
+   "fan": -36,
+   "night": -39,
+   "xf": [
+    98.5,
+    99.3
+   ],
+   "hold_fan": -32,
+   "hold": [
+    103.0,
+    103.8,
+    105.8,
+    106.1
+   ],
+   "after": -38,
+   "door_night": -36,
+   "door": [
+    99.5,
+    100.0,
+    100.6,
+    101.4
+   ]
+  }
+ },
+ "bus": {
+  "limit_dbfs": -2.4,
+  "oversample": 4,
+  "attack_ms": 1,
+  "release_ms": 150
+ },
+ "qa": {
+  "peak_voice": [
+   83.9,
+   92.10000000000001
+  ],
+  "smile": [
+   94.0,
+   96.9
+  ],
+  "after_call": [
+   75.6,
+   77.1
+  ],
+  "stop": [
+   92.30000000000001,
+   93.9
+  ],
+  "wide": [
+   97.0,
+   98.4
+  ],
+  "music_return": [
+   94.6,
+   96.0
+  ],
+  "return_steps": [
+   94.8,
+   95.5,
+   96.2
+  ],
+  "parts": [
+   [
+    "cry",
+    83.9,
+    87.04
+   ],
+   [
+    "word",
+    87.74000000000001,
+    92.10000000000001
+   ]
+  ],
+  "click_hard": [
+   62.050000000000004,
+   62.650000000000006
+  ],
+  "click_soft": [
+   59.8,
+   60.25
+  ],
+  "word": [
+   91.34,
+   92.04
+  ],
+  "score_windows": {
+   "open": [
+    52.0,
+    58.5
+   ],
+   "clicks": [
+    59.8,
+    63.1
+   ],
+   "gap": [
+    65.0,
+    68.0
+   ],
+   "call": [
+    73.6,
+    75.46
+   ],
+   "empty": [
+    76.0,
+    79.0
+   ],
+   "swallow": [
+    79.8,
+    81.3
+   ],
+   "cry": [
+    83.9,
+    87.04
+   ],
+   "word": [
+    87.74,
+    92.1
+   ],
+   "stop": [
+    92.1,
+    94.0
+   ],
+   "smile": [
+    94.0,
+    95.7
+   ],
+   "dim": [
+    96.0,
+    99.0
+   ],
+   "club": [
+    99.6,
+    103.2
+   ],
+   "hold": [
+    103.9,
+    105.8
+   ],
+   "after_fall": [
+    107.0,
+    110.0
+   ],
+   "end": [
+    110.0,
+    111.5
+   ]
+  }
+ },
+ "whisper": [
+  [
+   "call",
+   73.39999999999999,
+   75.69999999999999
+  ],
+  [
+   "cry",
+   83.7,
+   87.14
+  ],
+  [
+   "beta",
+   90.0,
+   92.30000000000001
+  ]
+ ],
+ "score_f": {
+  "segments": [
+   {
+    "file": "music/tracks/main-echoes.m4a",
+    "pos": 186.0,
+    "xf": [
+     51.0,
+     54.0
+    ]
+   },
+   {
+    "file": "music/tracks/main-echoes.m4a",
+    "pos": 337.0,
+    "xf": [
+     100.0,
+     103.0
+    ]
+   }
+  ],
+  "seg_ref": -15,
+  "ride": 0.75,
+  "win": 3.0,
+  "gmax": 12,
+  "ride_in": 3.0,
+  "level": [
+   [
+    49.9,
+    -16
+   ],
+   [
+    53.5,
+    -12
+   ],
+   [
+    58.5,
+    -11
+   ],
+   [
+    59.5,
+    -14
+   ],
+   [
+    63.2,
+    -14
+   ],
+   [
+    64.2,
+    -11
+   ],
+   [
+    68.6,
+    -11
+   ],
+   [
+    69.2,
+    -12
+   ],
+   [
+    72.8,
+    -12
+   ],
+   [
+    73.4,
+    -12.5
+   ],
+   [
+    75.6,
+    -12.5
+   ],
+   [
+    76.8,
+    -11
+   ],
+   [
+    79.2,
+    -11
+   ],
+   [
+    79.7,
+    -13
+   ],
+   [
+    81.4,
+    -13
+   ],
+   [
+    82.0,
+    -13
+   ],
+   [
+    83.6,
+    -13
+   ],
+   [
+    87.1,
+    -13
+   ],
+   [
+    87.6,
+    -16
+   ],
+   [
+    92.0,
+    -16
+   ],
+   [
+    93.0,
+    -11
+   ],
+   [
+    94.0,
+    -8
+   ],
+   [
+    95.0,
+    -7
+   ],
+   [
+    98.3,
+    -7
+   ],
+   [
+    100.2,
+    -21
+   ],
+   [
+    103.3,
+    -21
+   ],
+   [
+    104.0,
+    -12
+   ],
+   [
+    105.4,
+    -12
+   ],
+   [
+    105.9,
+    -14
+   ],
+   [
+    106.6,
+    -14
+   ],
+   [
+    107.6,
+    -10
+   ],
+   [
+    111.0,
+    -9
+   ]
+  ],
+  "fade_from": 109.9,
+  "fade_db": -30,
+  "out": 112.9
+ }
+}

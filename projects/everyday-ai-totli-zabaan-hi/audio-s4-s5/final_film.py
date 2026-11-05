@@ -39,14 +39,15 @@ def kp(x): return signal.lfilter(KB2, KA2, signal.lfilter(KB1, KA1, x)) ** 2
 def lm(x, a, b):
     y = kp(x[int(a * SR):int(b * SR)]); w = int(.4 * SR); return -0.691 + 10 * np.log10(np.convolve(y, np.ones(w) / w, "valid").max() + 1e-30)
 def li(x, a, b): return -0.691 + 10 * np.log10(kp(x[int(a * SR):int(b * SR)]).mean() + 1e-30)
-qa["phone_abs_LUFS"] = dict(click_hard=round(lm(phone, 60.1, 60.7), 1), click_soft=round(lm(phone, 59.4, 59.85), 1), thud=round(lm(phone, S5 + 7.05, S5 + 7.65), 1), full_click_hard=round(lm(mono, 60.1, 60.7), 1), full_thud=round(lm(mono, S5 + 7.05, S5 + 7.65), 1),
-                          speech_m1_S1=round(li(phone, 5.6, 8.0), 1), beta=round(li(phone, 86.4, 87.1), 1), club_near_window=round(li(phone, S5 + 1.9, S5 + 3.3), 1), hall_after_impact=round(li(phone, S5 + 10.9, S5 + 12.3), 1), door_hold_after_cut=round(li(phone, S5 + 4.9, S5 + 6.8), 1), scene5_end=round(li(phone, S5 + 9, END), 1))
+QC = dict(click_hard=[60.1, 60.7], click_soft=[59.4, 59.85], word=[86.4, 87.1]); QC.update({k: v for k, v in CU.get("qa", {}).items() if k in QC})
+qa["phone_abs_LUFS"] = dict(click_hard=round(lm(phone, *QC["click_hard"]), 1), click_soft=round(lm(phone, *QC["click_soft"]), 1), thud=round(lm(phone, S5 + 7.05, S5 + 7.65), 1), full_click_hard=round(lm(mono, *QC["click_hard"]), 1), full_thud=round(lm(mono, S5 + 7.05, S5 + 7.65), 1),
+                          speech_m1_S1=round(li(phone, 5.6, 8.0), 1), beta=round(li(phone, *QC["word"]), 1), club_near_window=round(li(phone, S5 + 1.9, S5 + 3.3), 1), hall_after_impact=round(li(phone, S5 + 10.9, S5 + 12.3), 1), door_hold_after_cut=round(li(phone, S5 + 4.9, S5 + 6.8), 1), scene5_end=round(li(phone, S5 + 9, END), 1))
 # does the club read? the phone band with and without it, and its 2 Hz pulse
 st = f"{HERE}/stems-{V}"; cl, _ = sf.read(f"{st}/club.wav", dtype="float64", always_2d=True); pr, _ = sf.read(f"{st}/pre-limiter.wav", dtype="float64", always_2d=True)
 gg = 10 ** (G / 20); pc = ff(cl * gg, PH); pn = ff((pr - cl) * gg, PH); o = 49.9   # stem time: 0 = film 49.90
 for nm, a, b in (("near", S5 + 1.9, S5 + 3.3),): qa[f"club_over_rest_phone_{nm}_dB"] = round(li(pc, a - o, b - o) - li(pn, a - o, b - o), 1)
 c_ = signal.correlate(out[int(30 * SR):int(31 * SR), 0], fin[int(30 * SR):int(31 * SR), 0], "full", "fft"); qa["lag_chain_vs_final_samples"] = int(np.argmax(c_)) - (SR - 1)
-c2 = signal.correlate(out[int(76 * SR):int(77 * SR), 0], src[int(76 * SR):int(77 * SR), 0], "full", "fft"); qa["lag_new_part_vs_mix_samples"] = int(np.argmax(c2)) - (SR - 1)
+LT = int(CU.get("lag_t", 76.0) * SR); c2 = signal.correlate(out[LT:LT + SR, 0], src[LT:LT + SR, 0], "full", "fft"); qa["lag_new_part_vs_mix_samples"] = int(np.argmax(c2)) - (SR - 1)
 d_ = np.abs(out[:J] - fin[:J]).max(1); qa["worst_diff_at_s"] = round(float(d_.argmax() / SR), 2); qa["diff_last_second_dB"] = round(float(20 * np.log10(d_[-SR:].max() + 1e-12)), 1)
 x = pc[int((S5 + 1.1 - o) * SR):int((S5 + 4.2 - o) * SR)]; e = np.abs(signal.hilbert(x)); e = signal.resample_poly(e, 1, 480); e = e - e.mean(); ac = np.correlate(e, e, "full")[len(e) - 1:]; ac /= ac[0]; lags = np.arange(len(ac)) / 100
 m = (lags > .4) & (lags < .6); qa["club_pulse_alone"] = dict(lag_s=round(float(lags[m][ac[m].argmax()]), 3), strength=round(float(ac[m].max()), 2))

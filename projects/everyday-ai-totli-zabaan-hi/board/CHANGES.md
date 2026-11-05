@@ -1171,3 +1171,18 @@ Round 43 fixes: S13-lips, P-dry, P-hard, same chat, 3 images (31 in all), no cap
 board/chatgpt/s6-story/: PROMPT.txt, uploads up/, three fresh chats. Prompt includes "Haan haan, bye!" in Scene 1's summary: that line is parked for his fine tuning of Scene 1.
 Round 44 chats (Plus, qyg7uh8ij, agents Chrome): A https://chatgpt.com/c/6aec69dc-29c0-83ee-a0aa-061286ecca72, B https://chatgpt.com/c/6aec6a0e-fc9c-83e8-ab6d-f61f258007e4, C https://chatgpt.com/c/6aec6a0e-ba34-83ee-8429-7a7b6bfcf967.
 Round 44 result: one send per chat, no continue needed, no cap message, no refusal. 4 images in all: chat A returned ChatGPT's two-image "Which image do you like more?" choice (not answered), saved as A-1.png (940x1672, 16 panels) and A-1-alt.png (1024x1536, 12 panels); B-1.png (1024x1536, 20 panels, runs on past the tape to the bell and morning); C-1.png (1199x1312, 20 panels).
+
+## Round 45 (2026-11-06): Scene 6 story frames F1-F8 by ChatGPT, one chat
+Chat (Plus, agents Chrome): https://chatgpt.com/c/6aecd169-ff88-83ee-93f3-96393e6f0e18 . Frames in board/chatgpt/s6-final/ (F1-son, F2-screen, T3-toddler, T4-mummy, T5-sits, T6-fist, T7-lean, F8-face), page board/out/s6-frames.html. 8 images, no redraws. Known: T6 mother's hand has slightly odd finger arrangement; F1 son is about 55% of frame; F8 camcorder sits at the lower third not the very edge.
+
+## Round 46 (2026-11-06): Scenes 7 and 8 (last two) story boards by ChatGPT as director, 2 fresh chats
+Chats (Plus, agents Chrome): A https://chatgpt.com/c/6aecda8c-7dd8-83ee-a9b1-2358d671d143 , B https://chatgpt.com/c/6aecdab1-58d4-83ec-b64e-c37f2ffc5ffd . Same prompt, uploads W-wide, M-medium, I7-socket, F1-son. One send each, no retries. board/chatgpt/s7-story/A-1.png, B-1.png (1024x1536), page board/out/s7-s8-boards.html.
+
+## Round 47 (2026-11-06): Scenes 7 and 8 frames by ChatGPT, partial (image cap)
+Chats (Plus, qyg7uh8ij, agents Chrome): S6 chat https://chatgpt.com/c/6aecd169-ff88-83ee-93f3-96393e6f0e18 (F3-screen-blank.png into s6-final), S7 https://chatgpt.com/c/6aecdebe-b43c-83e8-95a7-9cd90cd06483 (uploads W-wide, M-medium, I7-socket, F1-son), S8 https://chatgpt.com/c/6aecdf07-e3ac-83ee-8031-020e8859e87b (uploads W-wide, M-medium, F1-son). Done: F3, S7-01, S7-02, S7-03a, S8-06, S8-09 (one try each). Cap hit on S8-10a and S7-03b ("try again at 2:34 PM"); prompts sent are in the chats, retry them there. Not drawn: S7-03b, S7-04a/b, S8-05, S8-07a/b, S8-08a/b, S8-10a/b/c, mouths-S8. Page board/out/s7-s8-frames.html.
+
+## 2026-11-06 S7/S8 frames finished (plan upgraded, cap lifted)
+Drawn in the same chats (S7 c/6aecdebe..., S8 c/6aecdf07...): S7-01b-door, S7-03b-plug, S7-04a-sits, S7-04b-asleep (board/chatgpt/s7-final); S8-05-morning, S8-07a-wake, S8-07b-rise, S8-08a-freeze, S8-08b-back, S8-10a-hands, S8-10b-hold, S8-10c-wide, mouths-S8 (board/chatgpt/s8-final). No redraws needed. Uploads: T6-fist (S8-10b), S7-04b (S8-05), face crop of S8-07a (mouths). S7-01b drawn from words only (S7-01 has the tray, not uploaded). Known: S7-03b lamp lit; S8-07a/b tray still on the bed table; S8-10c grip tiny; mouths head angle drifts slightly; mouth sheet has 4 cells (closed, slight, ba, ai), "Bai bai" is ba then ai.
+
+## Round 48 (2026-11-06): S8 redraws, fresh chat
+Chat (Plus, agents Chrome): https://chatgpt.com/c/6aece583-e0dc-83ec-b434-98d3eb3720b2 . Uploads: S8-05-morning, S8-06-face only. One try each: S8-07a2-wake, S8-07b2-rise (no tray, no table), S8-09b-tear (closer face, crooked smile, one tear). Old frames kept; page out/s7-s8-frames.html updated.

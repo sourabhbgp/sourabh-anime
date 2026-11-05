@@ -1,0 +1,13 @@
+Rebuild Scene 6's picture as G2. Project projects/everyday-ai-totli-zabaan-hi. Read build/make_s6.py and render/G1-NOTES.md, copy the script to build/make_s6_g2.py and change it. Audio unchanged: audio-s6/scene6-mix.wav. You have bash and view_image; check your own frames.
+
+Owner's change: the tape must look like it plays INSIDE the camcorder, not full screen. Part of the camcorder must always show at top or bottom. New plate: board/chatgpt/s6-final/F3-screen-blank.png, a close shot of the flip screen held in his hands, blank screen. View it first.
+
+Method (motion design):
+- Find the screen's four corners on F3 (measure, then check an overlay with view_image). Composite the tape into that quad with a perspective warp, clipped to the screen, soft 2 px inner edge, slight inner shadow from the bezel.
+- Tape frames T3, T4, T5, T6, T7 are 9:16 and the screen is wider: crop each to the screen's shape around the action, with a slow pan or push inside the crop (T3: head and reaching hand, legs go. T4: her face and the child's head, T5: both, T6: the hands, T7: her face). All lip flap carries over, in tape space, before the warp. Keep the near black and white tape look, rolling lines and grain, on the screen only.
+- Realism: a faint soft glare sliding slowly across the glass, opacity under 8 %; the screen's light spills on his fingers and the bezel, brightness following the tape's mean luma with some lag, a soft additive glow, no hard edge. The room and hands around stay in night colour, not tape grey. A very slow hand drift of 2 to 4 px over seconds, smooth, on the whole camcorder including the screen as one transform: never a shake.
+- Camera moves on the whole camcorder: start with F3 wide as drawn, a slow push through the toddler and Nani lines, a stronger slow push during "Bye nahi Amma, baitho bol raha hai" (9.3 to 13.1), so her face is large, but the bezel and a part of hand or body stay in frame at all times. Ease back a little for the fist, then out at the end.
+- Shot flow: F1-son 0 to 2, F2-screen 2 to about 2.8 with a push, crossfade into F3 so the screen sits in the same place in both as far as possible; tape starts on the screen at about 3.0 with a small bright power-on flicker. Inside the screen, tape shots change by short crossfades, at the same times as G1. At 18.5 crossfade to F8b-face as in G1.
+- The rest of G1 stays: no text, no shake, soft fades, fade from black.
+
+Deliver render/s6-G2.mp4 and render/s1-s6-G2.mp4 (F2 film plus Scene 6, the way G1 was joined, 136.90 s), add a short G2 section to render/G1-NOTES.md. One clean pass, fix only visible faults, then stop. Final reply under 6 lines with weak spots.

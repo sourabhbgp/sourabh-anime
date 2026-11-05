@@ -1,0 +1,307 @@
+{
+ "scene": "Reel 8, Scenes 7 and 8",
+ "t0_film": 136.9,
+ "total": 39.5,
+ "film_end": 176.4,
+ "frames": [
+  {
+   "frame": "1 door, night",
+   "start": 0.0,
+   "end": 2.5,
+   "sec": 2.5,
+   "film_start": 136.9,
+   "film_end": 139.4
+  },
+  {
+   "frame": "2 tilt to the plug",
+   "start": 2.5,
+   "end": 6.5,
+   "sec": 4.0,
+   "film_start": 139.4,
+   "film_end": 143.4
+  },
+  {
+   "frame": "3 plug in",
+   "start": 6.5,
+   "end": 11.0,
+   "sec": 4.5,
+   "film_start": 143.4,
+   "film_end": 147.9
+  },
+  {
+   "frame": "4 sits, then sleeps",
+   "start": 11.0,
+   "end": 15.5,
+   "sec": 4.5,
+   "film_start": 147.9,
+   "film_end": 152.4
+  },
+  {
+   "frame": "5 morning master",
+   "start": 15.5,
+   "end": 18.0,
+   "sec": 2.5,
+   "film_start": 152.4,
+   "film_end": 154.9
+  },
+  {
+   "frame": "6 her face",
+   "start": 18.0,
+   "end": 22.0,
+   "sec": 4.0,
+   "film_start": 154.9,
+   "film_end": 158.9
+  },
+  {
+   "frame": "7 he wakes, watch, half up; Bai.. bai..",
+   "start": 22.0,
+   "end": 26.0,
+   "sec": 4.0,
+   "film_start": 158.9,
+   "film_end": 162.9
+  },
+  {
+   "frame": "8 he freezes, sinks back",
+   "start": 26.0,
+   "end": 29.0,
+   "sec": 3.0,
+   "film_start": 162.9,
+   "film_end": 165.9
+  },
+  {
+   "frame": "9 his line over her face",
+   "start": 29.0,
+   "end": 34.0,
+   "sec": 5.0,
+   "film_start": 165.9,
+   "film_end": 170.9
+  },
+  {
+   "frame": "10 hands, pull out, fade",
+   "start": 34.0,
+   "end": 39.5,
+   "sec": 5.5,
+   "film_start": 170.9,
+   "film_end": 176.4
+  }
+ ],
+ "dissolve_night_to_morning": [
+  14.75,
+  16.25
+ ],
+ "fade_to_black": [
+  38.5,
+  39.5
+ ],
+ "lines": [
+  {
+   "id": "mummy_bai",
+   "text": "MUMMY: Bai.. bai..",
+   "src": "media/voice/s7/picks/mummy-bai-M2.wav (Scene 4 take M2 as mummy-s4-cry2b, -2 st, from 1.55 s: breath in, a breathy first bai, breath, a voiced bai)",
+   "start": 23.82,
+   "end": 25.36,
+   "film_start": 160.72,
+   "film_end": 162.26
+  },
+  {
+   "id": "beta",
+   "text": "BETA (off screen right, close): Baitha hoon, Mummy. Kahin nahi ja raha.",
+   "src": "media/voice/s7/takes/B3.mp3",
+   "start": 29.4,
+   "end": 32.03,
+   "film_start": 166.3,
+   "film_end": 168.93
+  }
+ ],
+ "foley": [
+  {
+   "id": "her_breath",
+   "t": 32.48,
+   "what": "her small wet breath after his line (almost a laugh)",
+   "src": "media/voice/s4/picks/mummy-s4-smile-breath-4.wav (Scene 4 take K3, unused in the film)"
+  },
+  {
+   "id": "plug_click",
+   "t": 10.12,
+   "what": "plug pushed into the socket: prongs touch, then the click (main click at t 10.30)",
+   "src": "media/sfx/s7/src/fs-631541.wav 0.76+0.56s",
+   "peak_dbfs": -21
+  },
+  {
+   "id": "sit",
+   "t": 11.45,
+   "what": "he sits on the bed's far edge: sheet and mattress settle",
+   "src": "media/sfx/hook/src/fs-856380.ogg 26.30+1.60s",
+   "peak_dbfs": -33
+  },
+  {
+   "id": "wake",
+   "t": 22.1,
+   "what": "he wakes, lifts his head: sheet rustle",
+   "src": "media/sfx/hook/src/fs-856380.ogg 12.20+1.00s",
+   "peak_dbfs": -34
+  },
+  {
+   "id": "rise",
+   "t": 22.75,
+   "what": "he starts to rise: cloth shift (under her first bai)",
+   "src": "media/sfx/hook/src/fs-856380.ogg 29.20+0.90s",
+   "peak_dbfs": -36
+  },
+  {
+   "id": "sink_back",
+   "t": 27.15,
+   "what": "he sinks back onto the spot",
+   "src": "media/sfx/hook/src/fs-856380.ogg 41.60+1.80s",
+   "peak_dbfs": -33
+  },
+  {
+   "id": "hands",
+   "t": 34.15,
+   "what": "her fingers close round his: the faintest sheet touch",
+   "src": "media/sfx/hook/src/fs-856380.ogg 49.05+0.60s",
+   "peak_dbfs": -42
+  }
+ ],
+ "music": {
+  "file": "music/v4/tracks/km-wounded.mp3",
+  "pieces": [
+   {
+    "track_pos": 0.0,
+    "at_t": 11.0,
+    "crossfade": null
+   },
+   {
+    "track_pos": 140.8,
+    "at_t": 18.0,
+    "crossfade": [
+     18.0,
+     20.8
+    ]
+   },
+   {
+    "track_pos": 192.4,
+    "at_t": 36.6,
+    "crossfade": [
+     36.6,
+     39.0
+    ]
+   }
+  ],
+  "landmarks": {
+   "first_piano_phrase_track_3p5_at_t": 14.5,
+   "arrival_on_C_track_157p0_at_t": 34.2,
+   "last_chord_C_major_track_194_at_t": 38.2
+  },
+  "level_db_rel_hands": [
+   [
+    0,
+    -90
+   ],
+   [
+    11.0,
+    -90
+   ],
+   [
+    11.6,
+    -26
+   ],
+   [
+    13.6,
+    -13
+   ],
+   [
+    14.75,
+    -12
+   ],
+   [
+    16.3,
+    -6
+   ],
+   [
+    18.0,
+    -1.5
+   ],
+   [
+    21.6,
+    -0.5
+   ],
+   [
+    22.6,
+    -9
+   ],
+   [
+    23.25,
+    -18.5
+   ],
+   [
+    25.7,
+    -18.5
+   ],
+   [
+    27.3,
+    -4.5
+   ],
+   [
+    28.0,
+    -4.5
+   ],
+   [
+    29.25,
+    -16.5
+   ],
+   [
+    32.1,
+    -16.5
+   ],
+   [
+    33.5,
+    -3
+   ],
+   [
+    34.2,
+    -1.5
+   ],
+   [
+    34.9,
+    0
+   ],
+   [
+    37.4,
+    0
+   ],
+   [
+    38.3,
+    -3
+   ],
+   [
+    39.1,
+    -14
+   ],
+   [
+    39.5,
+    -60
+   ]
+  ],
+  "credit": "\"Wounded\" Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "not_reused": "Scene 6 used track 25.6-34.4; Scenes 4/5 used 54-103 and 181-193.9 (faded). Here 0-9.8, 140.8-162.5, 192.4-195.3"
+ },
+ "take": "B3",
+ "note": "Measured only. Nobody has heard this mix.",
+ "room": {
+  "night": "audio-s4-s5/stems-S4S5v9/room.wav 18-35 s (her room in Scene 4/5: fan + far frogs/insects; AST no Dog/Bark in any 4 s window)",
+  "night_LUFS_source": -42.0,
+  "morning": {
+   "fan": "media/sfx/s4-s5/fan-air-s4s5.wav 30-56 s, low-pass 5 kHz, 2 dB under the night bed",
+   "birds": "CC0 690626 34-53 s + 40-48 s (1.5 s crossfade), band 1.5-6.5 kHz, -52 LUFS: far"
+  },
+  "fade_in": [
+   0,
+   0.45
+  ],
+  "crossfade": [
+   14.75,
+   16.25
+  ]
+ }
+}

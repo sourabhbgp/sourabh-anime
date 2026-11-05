@@ -58,7 +58,7 @@ COLOUR with a date stamp in the corner, inside the camcorder screen frame: young
 him speaking broken baby words.)
 TODDLER (video): Mumma... bai! Bai!
 NANI (behind the camera): Arre, bye bye? Kahan chale?
-YOUNG MUMMY (video): Bye nahi, Amma. Baitho bol raha hai.
+YOUNG MUMMY (video): Bye nahi Amma, baitho bol raha hai.
 (She sits down beside him; his little fist holds her finger.)
 YOUNG MUMMY (video): Lo, baith gayi. Kahin nahi ja rahi.
 (His eyes fill. Silent tears.)

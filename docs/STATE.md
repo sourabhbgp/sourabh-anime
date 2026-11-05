@@ -1,5 +1,9 @@
 # State
 
+## 2026-11-05 (night): reel eight picture locked at E5, waiting on his music pick
+
+- **Read `projects/everyday-ai-totli-zabaan-hi/HANDOFF.md` first.** Pick from `render/music-F/listen.html`, then Scene 6.
+
 ## 2026-11-05 (afternoon): reel eight Scene 4 rebuilt, draft E1
 
 - **Read `projects/everyday-ai-totli-zabaan-hi/HANDOFF.md` first.** Branch `reel/08-totli-zabaan`. Best draft `render/s1-s5-E3.mp4` (QA pass); he said E1 was better than before, fine tuning left. Next: fold QA, then Scenes 6 to 8; cuts planned after the whole film exists.

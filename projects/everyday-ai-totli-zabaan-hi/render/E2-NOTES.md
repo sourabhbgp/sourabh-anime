@@ -40,3 +40,6 @@ Slight second head in the dim at t 32. Hand lowering ghosts for 6 frames. Faint 
 - Lint: second warning is duplicate_media_discovery_risk, the three k-blink-wet layers sharing one file. Rendered correctly.
 - Set jump: from warm pink room, curtain and open door to purple room, bars, striped wall and a lamp further off; also a different hair and pillow. Softened by the dim join, not hidden. Same again into W15-end, where the fade carries it better.
 - Not independently QA'd.
+
+# Draft E5 (make_hf_e5.py, video-e5/)
+`render/s1-s5-E5.mp4`, audio mix-film-E5-final.wav. Shot 14 keeps the old N4-PEAK-dry room (his call: viewers watch the face; N4-PEAK-room not used). Push 1.0 to 1.2, lamp in frame. Clean smile lips, varied mouths half/ta. Not QAd: one QA at the end of the film only.
