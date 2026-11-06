@@ -1,5 +1,10 @@
 # State
 
+## 2026-11-06: reel nine "Anjaan aadmi" (comedy short), paused by Sourabh
+
+- **Read `projects/everyday-ai-anjaan-aadmi-hi/HANDOFF.md` first.** Worktree `~/Desktop/sourabh-anime-reel09`, branch `reel/09-anjaan-aadmi`. Best film `out/draft-6.mp4`.
+  Next: Papa's two new lines (audio first, his ear), redo the reaction shot inside the story, rebuild. Claude API for most work; images by independent Sonnet agents in ChatGPT in Chrome; no Codex for images.
+
 ## 2026-11-01: 50K milestone session CLOSED (on `main`)
 
 - **50K followers** on Instagram (50,093), about 34 days after the first reel; 32.6M views in the last 30 days.
