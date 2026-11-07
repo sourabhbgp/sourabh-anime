@@ -1,5 +1,10 @@
 # State
 
+## 2026-11-07: reel nine closed; session closed by Sourabh
+
+- Reel nine "Anjaan aadmi": Instagram live 2026-11-06 (DfZg3n7Mp2G), YouTube Short public 2026-11-07 (mBB5-90bZno). Media on HF, merged to main.
+- **Next, when he says:** reel eight, branch `reel/08-totli-zabaan`, main folder: read `projects/everyday-ai-totli-zabaan-hi/HANDOFF.md`, redo Scenes 1, 2 and 4. API credit expires 2026-11-10.
+
 ## 2026-11-07: reel nine "Anjaan aadmi" POSTED and closed out (branch `reel/09-anjaan-aadmi`)
 
 - Posted on Instagram 2026-11-06 (DfZg3n7Mp2G); YouTube Short mBB5-90bZno (Private). Final: `out/draft-10.mp4` (audio v19).

@@ -2,7 +2,7 @@
 
 File: `out/draft-10.mp4` (master, 29.6 s). Thumbnail: `cover/cover.png`. Channel @thesourabhanime.
 Same film as Instagram: Papa's ending says follow, no subscribe re-voice (Sourabh asked to upload that video, 2026-11-07).
-Settings: Not made for kids, paid promotion No, AI use No (animated), language Hindi. Saved Private 2026-11-07, https://youtube.com/shorts/mBB5-90bZno; he publishes. Category left on the channel default Film & Animation.
+Settings: Not made for kids, paid promotion No, AI use No (animated), language Hindi. Uploaded 2026-11-07, https://youtube.com/shorts/mBB5-90bZno; made Public by him the same day. Category left on the channel default Film & Animation.
 
 ## Title
 
