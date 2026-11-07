@@ -391,7 +391,7 @@ def ov_follow(t):
         out.append(("tap dot",) + _place(im, x, y) + (dal,))
     return out
 
-OVERLAYS = (ov_z, ov_drop, ov_snap, ov_follow)
+OVERLAYS = ()   # Sourabh 2026-11-06: all overlays removed
 def overlay_items(t):
     return [it for fn in OVERLAYS for it in fn(t)]
 

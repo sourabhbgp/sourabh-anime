@@ -1,7 +1,7 @@
 """A shell agent on the Console credit: a brief in, it works with a bash tool in this repo, a report out.
 
 Usage: .venv-parler/bin/python scripts/claude_agent.py <brief.md> <report.md> [max_usd=20]
-The key is read from .env here only, never exported, so Claude Code's billing is untouched. Every step goes to <report.md>.log. Stops at max_usd.
+The key is read from .env here only, never exported, so Claude Code's billing is untouched. Every step goes to <report.md>.log. At 70% of max_usd the agent is told to finish the deliverable and report; hard stop at max_usd.
 """
 import subprocess, sys
 from pathlib import Path
@@ -28,6 +28,7 @@ def run(cmd):
 client = anthropic.Anthropic(api_key=key)
 msgs = [{"role": "user", "content": [{"type": "text", "text": brief.read_text()}]}]
 cost = 0.0
+warned = False
 while True:
     for m in msgs:                                    # one rolling cache mark, on the newest block
         if isinstance(m["content"], list):
@@ -50,4 +51,7 @@ while True:
     for c in calls:
         log.write(f"\n$ {c.input['command'][:600]}\n"); o = run(c.input["command"]); log.write(o[:1500] + "\n")
         res.append({"type": "tool_result", "tool_use_id": c.id, "content": o})
+    if cost > cap * .7 and not warned:                # never stop mid-task: at 70% of the cap, polish ends and the deliverable comes first
+        warned = True
+        res.append({"type": "text", "text": f"Budget notice: ${cost:.2f} of ${cap} used. Stop polishing now. Produce the required output files first, then write the final report, listing anything left undone."})
     msgs.append({"role": "user", "content": res})

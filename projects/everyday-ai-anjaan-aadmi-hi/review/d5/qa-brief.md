@@ -1,0 +1,11 @@
+You are an independent QA reviewer for draft 5 of a 25.45 s vertical anime short (1080x1920, 30 fps). Story: at night Mummy hears a stranger in the house (shots 1-6), it is the sleepy hero ("Mummy... main hoon", shot 7), Mummy apologises to him as if he were a guest ("Arre! Maaf kijiyega bhaisaab! Din mein kabhi dekha nahi na", shots 8-11), Papa over his newspaper asks how many days he will stay (shot 12), the hero sighs "Kya Papa..." (13), then the paper goes up and Papa looks into the lens (14-17).
+
+Deliberate, do NOT flag: hard cuts; locked camera in the bright half; no stickers, captions or overlays; Mummy and Papa are not in every shot; shot 2 is very dark; shot 5 is a close crop of the hero's feet in flip-flops at the dark doorway with floor light; paper swaps are 2-6 frame wipes along the paper edge (a crop may catch a half-wiped frame at a shot start); in shot 8 Mummy's mouth is open the whole shot (shock, dropped jaw, only open and wide mouths); in shot 13 the hero's mouth never fully closes (sigh face); shot 12 has a 5-frame blink at 15.23-15.37 s; mouths on the small faces (shots 7, 9, 13) are small.
+
+Images:
+- contact-1..5.jpg: every 0.5 s, labelled with time, frame and shot.
+- cuts-shots4-9.jpg: frames either side of the cuts 4/5, 5/6, 6/7, 7/8, 8/9.
+- shot05-full.jpg: one full frame of shot 5.
+- strip-shotNN-<plate>.jpg: the speaking character's face, cropped from the rendered frames about every 0.2 s (every frame in shot 8, and every frame around the blink in shot 12). Labels: time, frame, mouth state used (m0 closed, m1 slightly open, m2 open, m3 wide), "blink" on blink frames.
+
+Report ONLY real problems of these kinds: broken or glitched frames, bad mouths (patch seams, mouth floating off the face, closed mouth on an open-jaw face, double mouths, wrong colour), wrong faces (a face that changes identity or looks off-model between frames), bad crops (a crop that cuts a face badly, shot 5 reading as a blob rather than feet), and bad hands. For each: shot, time/frame, what is wrong, severity (must fix / minor). If a category is clean, say so in one line. Do not suggest story, edit, or art direction changes. End with a verdict line: PASS or FIX NEEDED.

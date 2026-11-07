@@ -1,3 +1,10 @@
+# Reel nine: READ THIS FIRST (2026-11-06 evening)
+**Draft 10 passed final QA** (`out/draft-10.mp4`, 29.6 s; post file `out/draft-10-phone.mp4`; QA `QA-D10-REPORT.md`). Audio v19 approved (n6 "Aur... aapka shubh naam?", e3 ending). Reaction R3-b approved. Cover `cover/cover.png` OK by him ("Maaf kijiye, aap kaun?"), caption `publish.md`. Papa head K6 (K4 realistic face and K5 flat face rejected). Build `video/build_v10.py`.
+**Posted:** live on Instagram 2026-11-06, by him from his phone. YouTube Short uploaded Private 2026-11-07, https://youtube.com/shorts/mBB5-90bZno, he publishes. Tilt smear left as is. **Next:** his OK on the delete list, media.py push and free, learnings into skills, merge to main.
+**WhatsApp link:** chat Myself in the agents Chrome tab; `scripts/wa_watch.sh <n>` is free and reads the tab title (W<n>), an injected page watcher counts messages; my messages start with [Claude]. Page reload loses the watcher. Full API run needs Chrome's "Allow JavaScript from Apple Events", his call.
+
+---
+
 # Reel nine "Anjaan aadmi": READ THIS FIRST (2026-11-06, Sourabh closed the session)
 
 Workspace `/Users/sourabh/Desktop/sourabh-anime-reel09`, branch `reel/09-anjaan-aadmi`. Do NOT work in the main folder: it holds reel eight.
