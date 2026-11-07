@@ -46,6 +46,8 @@ Sourabh's method (2026-10-28 head turn; restated 2026-10-29 for a door lever, "u
 - Allowed uploads: character-free backgrounds, character sheets, and crops of panels where the character is CORRECT
   (state in the plan why the crop is mistake-free: e.g. "chest only, the broken arm is outside the crop").
 - Before each upload, name the file and confirm it has no mistake in it.
+- Edits drift toward realism or toward flat and childish. For a turned head, upload the true film head ALONE, ask to
+  turn it and say "do not simplify" (reel nine K6: first try).
 
 ## Placing a character into a scene
 

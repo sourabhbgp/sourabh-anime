@@ -21,7 +21,9 @@ Improve this file after every reel.
 - No em-dashes. Plain spoken Hindi. Ideas: the **reel-idea** skill. Scripts: the **reel-script** skill.
 - **ElevenLabs is for voices only** (limited credits). Sounds and music come from free sources.
   ChatGPT (his Chrome, his account) makes the art and the AI run.
-- **Posting is always Sourabh's action.** Stage everything, stop at Share.
+- **Posting is always Sourabh's action.** Stage everything, stop at Share. A WhatsApp message is not posting approval.
+- **WhatsApp:** watch with the free title watcher (`scripts/wa_watch.sh`), no timed polling; send files as Document.
+- **API agents:** cap $10, render before polish, notify at 70 % of the cap (a $4 cap stopped one mid-task).
 - **Git: one branch per reel** (`reel/NN-slug`, see CLAUDE.md), one batched commit per session.
 
 ## The path and its gates
@@ -68,8 +70,9 @@ python3 scripts/eleven_dialogue.py projects/<reel>/script-hi.txt projects/<reel>
 - **Gate: a judge agent** reads `heard.txt` (script vs what Whisper heard per beat, romanized) and
   checks every beat starts and ends in silence. Digits and English words scoring low are fine;
   a key word misheard in two takes is real.
-- **Fix single lines, not the take:** regenerate that line 2 to 4 times alone, keep one Whisper
-  confirms, splice it into `take.mp3` at the pause (ffmpeg), re-split. A line that ENDS a request
+- **Fix single lines, not the take:** regenerate that line 2 to 4 times INSIDE its scene (same
+  script around it; lone-line takes lost the tone, reel nine), keep one Whisper confirms, splice
+  only it into the approved audio at the pause (new words go in front of kept audio), re-split. A line that ENDS a request
   gets its last word cut off: add a throwaway guard line from another voice after it and cut
   that off at the pause.
 - Give him the COMPLETE audio (all beats joined) on a local listening page, never a sample.

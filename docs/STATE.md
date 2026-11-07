@@ -1,5 +1,10 @@
 # State
 
+## 2026-11-07: reel nine "Anjaan aadmi" POSTED and closed out (branch `reel/09-anjaan-aadmi`)
+
+- Posted on Instagram 2026-11-06 (DfZg3n7Mp2G); YouTube Short mBB5-90bZno (Private). Final: `out/draft-10.mp4` (audio v19).
+- Media on HF (`MEDIA.json`), freed locally; learnings folded into the reel, reel-script, reel-direction and reel-art skills.
+
 ## 2026-11-06: reel nine "Anjaan aadmi" (comedy short), paused by Sourabh
 
 - **Read `projects/everyday-ai-anjaan-aadmi-hi/HANDOFF.md` first.** Worktree `~/Desktop/sourabh-anime-reel09`, branch `reel/09-anjaan-aadmi`. Best film `out/draft-6.mp4`.

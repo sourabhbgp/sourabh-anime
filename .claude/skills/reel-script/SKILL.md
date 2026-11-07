@@ -116,7 +116,9 @@ words, and retired rules: `EVIDENCE.md` (read on demand).
 ## Ending
 
 - Characters end on the punchline or gesture; a short warm coda after the peak; end high, never on a tear.
-- **The narrator speaks the closing ask, share first** (share is the most valuable), about 4 to 5 s, starting over the
+- **CTA about 5 s, never 10 s of a 30 s film** (reel nine): "Ghar ke din bhar sone wale bhaisaab ko share kijiye"
+  kept the context in 5.5 s.
+- **The narrator speaks the closing ask, share first** (share is the most valuable), starting over the
   story's last laugh (the biggest drop is at the CTA). Order: share, comment, follow, each word with its on-screen pill.
 - **Share ask names who to send it to, in the reel's own word** ("Ghar ke bechare ke saath share karo"; reel 3's
   "ghar ke kuch bhi wale ke saath", our best share rate). It must fit EVERY viewer (the audience is mostly 18 to 34,

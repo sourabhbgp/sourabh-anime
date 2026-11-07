@@ -47,6 +47,9 @@ A hard cut to new faces reads as "another story started". PROVEN (Sourabh 2026-1
   reaction with no extra cut. GUESS (Bob's Burgers, King of the Hill)
 - **Camera on whoever the story is about,** not on each new speaker; cutting per speaker is hectic. A line may play
   over the listener's face (stop the flap, draw the reaction). GUESS (_qMDuDLaY9E 01:00)
+- **Reaction shot:** waist up, head about a fifth of the frame height, room behind, eyes off frame at the speaker; a
+  blink plus silly lips (a duck pout landed best). Not a passport close-up, not tiny, not both people in frame (reads
+  as anger at her). PROVEN (reel nine)
 - **Fill a pause with a small action or a new drawing,** never a frozen talking face. GUESS (5UE3jz_O_EM 04:30)
 - **Things entering or leaving a held frame are funny:** a prop slides in from the edge (an overlay), or the frame
   holds a beat on the empty space. GUESS (3FOzD4Sfgag 05:15)
@@ -74,6 +77,8 @@ A hard cut to new faces reads as "another story started". PROVEN (Sourabh 2026-1
 
 - Establishing 1 to 2 s; singles 2 to 5 s; a two-shot carrying several lines may hold 8 to 13 s only with flap,
   blinks and a slow move. GUESS (xpV8go0iKeE, HplXVtdaThw)
+- A face to camera freezes by 6 s even with flap and blinks: give it drawn poses on the words (palm, head tilt,
+  namaste), hard swaps. PROVEN (reel nine ending)
 - A panel that moves is ordered larger than the frame with its start and end both composed; every move eases out
   over at least 0.5 s. GUESS (ZiXIX-CQerg 01:00, 04:15)
 - One master per place gives the wide and the crops; crops of one drawing cannot break continuity. GUESS (AyDbN1hpFzA 05:15)
