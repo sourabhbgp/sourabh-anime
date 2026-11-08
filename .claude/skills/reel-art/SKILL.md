@@ -10,6 +10,21 @@ for one part, most of them fixes). Violating the letter of a rule is violating i
 
 Faces and expressions: load `reel-expression` (face recipes, ChatGPT face wording, the expression review).
 
+## How to generate: Codex, not Chrome (2026-11-08)
+
+Generate with `scripts/codex_image.py`: Codex's built-in image_gen on Sourabh's ChatGPT plan, no browser, no API key.
+Same ChatGPT image model; each image lands straight at its `out` path. Run `--help` for the job file format.
+
+- Runs exactly as many calls as there are jobs (1 job = 1 call), at most `--max-parallel` at once (default 6; 12
+  worked but used 3.9 GB RAM on the 16 GB Mac). Only jobs whose prompts are final go in a batch. ~50 s per image.
+- References are file paths (`refs`), so anchors and approved frames go in without uploads. One chat per scene becomes:
+  pass the scene's approved anchors and previous frame as refs (parallel). For a small fix to one image, continue its
+  chat with `resume` (session id from `codex-images.jsonl`) and `edit_last: 1`; jobs in one chat run one after another.
+- `aspect`: 9:16 for reels (941x1672), 16:9 for YouTube (1672x941), 1:1. Output is ~1.6 MP whatever the prompt
+  says (no 4K, no quality, seed, mask or model choice); upscale to 1080x1920 or 1920x1080 as before.
+- Every call spends the weekly Codex limit; the log records `used_percent` after each call. Check it before big batches.
+- Chrome + ChatGPT (below) is the fallback only: when Codex is down, the limit is reached, or a chat must be shared.
+
 ## Before generating anything: the image plan
 
 Write this table first, in the art brief or ART-MAP, and count:

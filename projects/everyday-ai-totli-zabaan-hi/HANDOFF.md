@@ -1,3 +1,10 @@
+# Reel eight: READ THIS FIRST (2026-11-08, session closed: image tool built, Scenes 1, 2, 4 not started)
+**Next session: Sourabh first discusses a few things, then the redo of Scenes 1, 2 and 4 starts.** Do not start it before his talk. Everything in the 2026-11-06 night block below still holds (what to redo, constraints, best film `render/film-FINAL3.mp4`).
+**New this session: images come from Codex, not Chrome.** `scripts/codex_image.py` (Codex built-in image_gen on his ChatGPT login, no browser): job list of prompt, refs (file paths), aspect (9:16 = 941x1672, 16:9 = 1672x941), out; runs as many as there are final jobs, at most 6 at once; `resume` + `edit_last` continues one image's chat for small fixes; log `codex-images.jsonl` beside the outputs. Rules: `reel-art` skill, section "How to generate: Codex, not Chrome". No size, quality or model controls, ~1.6 MP, ~50 s per image.
+**Quota:** his plan reads `prolite` (re-login did not change it; he thought Pro: he checks ChatGPT settings). Weekly Codex limit 91% used on 2026-11-08, resets Thu 2026-11-12 00:01 IST. Spend the 9% on the Scene 1, 2, 4 frames only. API credit (about $140) expires 2026-11-10.
+
+---
+
 # Reel eight: READ THIS FIRST (2026-11-06 night, session closed)
 **Next session: redo Scenes 1, 2 and 4 from scratch to A quality** (his call). He rates Scenes 5, 6, 7, 8 and the narrator as A, and everything before as B. Why it is B is not diagnosed yet: start by asking him what feels B, and compare with the A half. Do not touch Scenes 5 to 8 or the narrator.
 **Current best film:** `render/film-FINAL3.mp4`, 2:55.1 (S1-2 45.67 s, S4-5, S6 G3, S7-8 + narrator), I -15.3 LUFS, TP -1.1. Reference `render/film-UNCUT2.mp4`. Notes `render/FINAL-NOTES.md`. Assembly scripts `build/final/`.

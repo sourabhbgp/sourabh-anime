@@ -36,3 +36,10 @@
 - Not every cut is slow: fast on action and his world, slow only for time and feeling, out of a still frame. Slow fades between moving poses ghost.
 - Music: audible, 10 to 13 dB under speech level in gaps; never stops after the tape; his party world has no sad music.
 - Check story counts before a trim: the "three presses" note was wrong and cost a beat.
+
+## 2026-11-08: image generation without the browser
+- Codex CLI's built-in image_gen uses the ChatGPT login and takes reference images as file paths: one command, the file lands on disk, about 50 s.
+- Parallel works: 6 at once took 49 s, 12 at once 70 s with no server limit; the 16 GB Mac's RAM is the ceiling (12 = 3.9 GB). Default 6, run only finalized jobs.
+- The prompt sets the shape but not the size (~1.6 MP fixed, 4K ignored); there is no model, quality or mask control, and edits are not faster.
+- Resuming the same Codex chat edits an image in place (only the asked change), which keeps one chat per scene for fixes.
+- The real limit is the plan's weekly quota, not speed: read used_percent before big batches.

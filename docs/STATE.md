@@ -1,5 +1,9 @@
 # State
 
+## 2026-11-08: session closed; image generation moved to Codex (`scripts/codex_image.py`); Scenes 1, 2, 4 next, after his talk
+
+- **Read `projects/everyday-ai-totli-zabaan-hi/HANDOFF.md` first.** He wants to discuss a few things before the redo starts. Codex weekly limit 91% (plan `prolite`), resets Thu 2026-11-12.
+
 ## 2026-11-06 (night): session closed; next session redoes Scenes 1, 2 and 4 from scratch to A quality
 
 - **Read `projects/everyday-ai-totli-zabaan-hi/HANDOFF.md` first.** Best film `render/film-FINAL3.mp4`, 2:55. Scenes 5 to 8 and narrator are A, do not touch.

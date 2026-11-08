@@ -68,6 +68,8 @@ projects/<campaign>-<slug>/
 - `scripts/split_take.py <project> <take.mp3> <script.txt> <beat-id>...`: take to per-beat wavs and
   `timing.json`: chunked Whisper (Hindi), cuts at the middle of real pauses, edge fades,
   `# HOLD n` / `# LEAD n` silences, pace tempo (fast 1.0, normal 0.95, slow 0.92), 0.15 s lead-in.
+- `scripts/codex_image.py --jobs <jobs.json>` (or `--prompt --ref --out`): generate images via Codex's built-in
+  image_gen (ChatGPT plan, no browser), up to 6 in parallel, log in `codex-images.jsonl` next to the outputs.
 - `scripts/crop_grid.py <grid.png> <out-dir> <names...>`: cut a ChatGPT 2x2 grid into panels.
 - `scripts/upscale_art.sh <png>...`: Real-ESRGAN (cartoon model) 4x, down to 1440 wide (`*-hd.png`).
 - `build_mix.py --music <file>`: music must be exactly the reel's length; SFX come from the reel's
