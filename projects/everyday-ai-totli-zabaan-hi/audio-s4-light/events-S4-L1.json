@@ -1,0 +1,204 @@
+{
+ "version": "S4-L1",
+ "frame0": "sample 0 = Scene 4 frame 0",
+ "events": [
+  {
+   "t": 0.0,
+   "layer": "room",
+   "what": "afternoon: fan, the street dull through the window (fades by 2.6)"
+  },
+  {
+   "t": 0.9,
+   "layer": "room",
+   "what": "night: fan and far crickets (night bed), very low; nothing from the house"
+  },
+  {
+   "t": 3.05,
+   "layer": "voices",
+   "what": "her breath, low, on the master",
+   "file": "media/voice/s4/picks/mummy-s4-smile-breath-3.wav"
+  },
+  {
+   "t": 4.15,
+   "layer": "voices",
+   "what": "one dry breath as she decides to reach",
+   "file": "media/voice/s3/picks/mummy-breath-1b-one-K1.wav"
+  },
+  {
+   "t": 4.45,
+   "layer": "foley",
+   "what": "her left arm lifts off the blanket (sleeve and sheet)",
+   "file": "media/sfx/s2-s3/fx2-arm-slack.wav"
+  },
+  {
+   "t": 5.9,
+   "layer": "foley",
+   "what": "fingertips knock the empty steel glass (tick)",
+   "file": "media/sfx/s2-s3/fx3-glass-rim.wav"
+  },
+  {
+   "t": 6.2,
+   "layer": "foley",
+   "what": "the glass tips and hits the wooden tray: hollow steel clank, rocks",
+   "file": "media/sfx/hook-v3/fx-glass-clang.wav"
+  },
+  {
+   "t": 6.62,
+   "layer": "foley",
+   "what": "it rolls a little and stops, a light touch",
+   "file": "media/sfx/s2-s3/fx3-glass-down.wav"
+  },
+  {
+   "t": 8.25,
+   "layer": "voices",
+   "what": "small breath in as her eyes lift to the jug",
+   "file": "media/voice/s4/picks/mummy-s4-smile-breath-2.wav"
+  },
+  {
+   "t": 11.2,
+   "layer": "foley",
+   "what": "press 1, dry plastic, no bell",
+   "file": "media/sfx/s4-s5/fx4-click-press-1.wav"
+  },
+  {
+   "t": 11.52,
+   "layer": "foley",
+   "what": "release 1",
+   "file": "media/sfx/s4-s5/fx4-click-rel-1.wav"
+  },
+  {
+   "t": 12.6,
+   "layer": "foley",
+   "what": "press 2, hard, knuckle white",
+   "file": "media/sfx/s4-s5/fx4-click-press-2.wav"
+  },
+  {
+   "t": 13.05,
+   "layer": "foley",
+   "what": "thumb lifts: release 2",
+   "file": "media/sfx/s4-s5/fx4-click-rel-2.wav"
+  },
+  {
+   "t": 13.55,
+   "layer": "foley",
+   "what": "her fingers loosen on the blanket",
+   "file": "media/sfx/s2-s3/fx2-arm-slack.wav"
+  },
+  {
+   "t": 14.12,
+   "layer": "foley",
+   "what": "the button tips off her palm, its cord taps the rail",
+   "file": "media/sfx/hook/fx-cord-tap-1.wav"
+  },
+  {
+   "t": 15.85,
+   "layer": "voices",
+   "what": "strain through the nose (pitched: not Scene 2's breath)",
+   "file": "media/voice/s3/picks/mummy-breath-1-strain-K1.wav"
+  },
+  {
+   "t": 15.95,
+   "layer": "foley",
+   "what": "she grips the blanket and pulls",
+   "file": "media/sfx/s4-s5/fx4-heel-sheet.wav"
+  },
+  {
+   "t": 17.45,
+   "layer": "foley",
+   "what": "her left heel pushes on the sheet (her POV)",
+   "file": "media/sfx/s4-s5/fx4-heel-sheet.wav"
+  },
+  {
+   "t": 17.75,
+   "layer": "voices",
+   "what": "one breath out",
+   "file": "media/voice/s3/picks/mummy-breath-4-lieback-K1.wav"
+  },
+  {
+   "t": 17.95,
+   "layer": "foley",
+   "what": "cloth settles, she has not moved",
+   "file": "media/sfx/s4-s5/fx4-cloth-settle.wav"
+  },
+  {
+   "t": 18.28,
+   "layer": "voices",
+   "what": "breath in before the call",
+   "file": "media/voice/s4/picks/mummy-s4-smile-breath-2.wav"
+  },
+  {
+   "t": 18.66,
+   "layer": "voices",
+   "what": "MUMMY (toward the door): \"Be.. be..\" (her POV, close)",
+   "file": "media/voice/s4/picks/mummy-s4-call.wav",
+   "until": 20.52
+  },
+  {
+   "t": 21.0,
+   "layer": "room",
+   "what": "after her call the room thins 2 dB: silence, only the fan and far crickets"
+  },
+  {
+   "t": 22.1,
+   "layer": "music",
+   "what": "\"Wounded\" (Kevin MacLeod, CC BY 4.0) from 0:54.0, enters under the swallow, swells softly under \"Be...ta\", carries into Scene 5",
+   "file": "music/v4/tracks/km-wounded.mp3",
+   "pos": 54.0
+  },
+  {
+   "t": 22.15,
+   "layer": "foley",
+   "what": "her fingers take the tablet from the steel bowl (tick)",
+   "file": "media/sfx/s2-s3/fx2-tablet-tick.wav"
+  },
+  {
+   "t": 22.25,
+   "layer": "foley",
+   "what": "the hand lifts to her lips (sleeve)",
+   "file": "media/sfx/s2-s3/fx2-arm-slack.wav"
+  },
+  {
+   "t": 23.25,
+   "layer": "voices",
+   "what": "dry swallow, throat works",
+   "file": "media/voice/s4/picks/mummy-s4-swallow-4.wav"
+  },
+  {
+   "t": 23.45,
+   "layer": "foley",
+   "what": "her hand drops back to the blanket",
+   "file": "media/sfx/s2-s3/fx2-arm-slack.wav"
+  },
+  {
+   "t": 23.93,
+   "layer": "voices",
+   "what": "throat click",
+   "file": "media/voice/s4/picks/mummy-s4-swallow-2.wav"
+  },
+  {
+   "t": 26.0,
+   "layer": "voices",
+   "what": "small sob (she breaks)",
+   "file": "media/voice/s4/picks/mummy-s4-sob-2.wav"
+  },
+  {
+   "t": 26.47,
+   "layer": "voices",
+   "what": "gathers, breath in",
+   "file": "media/voice/s3/picks/mummy-breath-2-inhale-K1.wav"
+  },
+  {
+   "t": 26.8,
+   "layer": "voices",
+   "what": "MUMMY (crying): \"Be.. be.. bai.. bai..\" 0.7 s, then \"Be...ta\" (peak-test-A, 8.2 s)",
+   "file": "media/voice/s4/word-v2/peak-test-A.wav",
+   "until": 35.0
+  },
+  {
+   "t": 35.45,
+   "layer": "voices",
+   "what": "soft exhausted breath out as her lids close",
+   "file": "media/voice/s3/picks/mummy-breath-4-lieback-K1.wav"
+  }
+ ]
+}

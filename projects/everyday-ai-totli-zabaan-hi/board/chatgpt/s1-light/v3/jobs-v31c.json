@@ -1,0 +1,16 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "walk1-fix",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/build/s1-light/prep/walk/walk1_1.png",
+    "projects/everyday-ai-totli-zabaan-hi/build/s1-light/prep/walk/walk2_2.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v3/walk1-fix.png",
+   "prompt": "Portrait 9:16. Edit image 1 exactly in place: same canvas, camera, crop, scale, light and drawing style; keep the room, door, chair, bedside table, lamp, jug, the woman's head and shoulder and hand with the call button, and the young man's head, hair, t-shirt, backpack and arms identical, same size and position. Change ONLY his legs and feet: redraw them as two clearly separate legs in a natural mid-stride walking away from the camera toward the door: his left leg forward with the white sneaker flat on the floor tiles, his right leg back with the knee slightly bent and the heel of that white sneaker lifting, the sole showing a little, a visible gap of floor between the two legs; dark blue jeans with natural folds; both feet complete on the floor tiles with soft reflections, nothing faded or cut off; his feet the same size as in image 2. Two legs, two feet, no extra limbs."
+  }
+ ]
+}

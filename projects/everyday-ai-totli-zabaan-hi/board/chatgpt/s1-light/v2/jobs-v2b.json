@@ -1,0 +1,17 @@
+{
+ "defaults": {
+  "aspect": "1:1"
+ },
+ "jobs": [
+  {
+   "id": "walk1b",
+   "aspect": "1:1",
+   "refs": [
+    "/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v2/refs/walk1-c1.png",
+    "/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v2/refs/walk-c.png"
+   ],
+   "out": "/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v2/walk1b.png",
+   "prompt": "Square 1:1 frame. Image 1 is the START frame and image 2 is the END frame of one short animated move in the same shot. Draw the 6 in-between drawings in order, in ONE image, as a 3x2 grid of equal tall portrait cells (each cell exactly the shape of images 1 and 2, thin white gutters, no text, no numbers), read left to right, top row first. Every cell is exactly the same crop, framing, room, door, light and drawing style as images 1 and 2; nothing else moves; the room, the door frame, the chair, the TV and the floor stay fixed in every cell. The young man (black wavy hair, dark teal short-sleeved t-shirt, black backpack on his right shoulder, blue jeans, white sneakers, seen from behind) walks straight away from the camera toward the open door, from his position in image 1 to his position in image 2. In each cell he is a little further away than in the cell before: a little smaller and a little higher in the frame, step by step, so his size shrinks steadily from image 1 to image 2 and is never smaller than in image 2. One stride per two cells, alternating legs (back foot lifting with the heel up, then the other), arms swinging slightly, mid-step poses, feet on the floor tiles. The last cell is just before image 2: one short step behind it, left hand starting to reach toward the door handle. Same person, same size proportions, same backpack in every cell."
+  }
+ ]
+}

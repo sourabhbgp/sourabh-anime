@@ -1,0 +1,18 @@
+{
+ "shot": "S1 shot G, plate S-G1.png (941x1672); layers/pNN.png are RGBA, aligned to S-G1, cut with mask.png",
+ "motion_source": "lab/gif-test/B-raw.gif frames 7-16 (two pat cycles), mapped onto S-G1's hand; resting hand = contact pose",
+ "fps": 30,
+ "cycle": [
+  {"role": "lift",    "hold_s": 0.100, "A": "p01", "B": "p06"},
+  {"role": "peak",    "hold_s": 0.167, "A": "p02", "B": "p07"},
+  {"role": "down",    "hold_s": 0.100, "A": "p03", "B": "p08"},
+  {"role": "CONTACT", "hold_s": 0.100, "A": "p04", "B": "p09"},
+  {"role": "settle",  "hold_s": "until the next lift (at least 0.133)", "A": "p05", "B": "p10"}
+ ],
+ "contact_drawing": {"A": "p04", "B": "p09"},
+ "contact_offset": "the CONTACT drawing appears 0.367 s after the lift starts (3+5+3 frames)",
+ "usage": "alternate cycle A and B so the pats do not repeat exactly; held drawings, no crossfades; on the first pat of a shot the lift may be squeezed (2/3/2 frames)",
+ "gif_frame_of_each_layer": {"p01": 7, "p02": 8, "p03": 9, "p04": 10, "p05": 11, "p06": 12, "p07": 13, "p08": 14, "p09": 15, "p10": 16},
+ "fingertip_lift_px_vs_plate": {"p01": 72, "p02": 78, "p03": 43, "p04": 0, "p05": 0, "p06": 75, "p07": 66, "p08": 55, "p09": 0, "p10": 0},
+ "test_render": {"file": "pat-test.mp4", "contacts_s": [0.25, 0.85, 1.52, 2.25], "contact_frames": [7, 25, 45, 67], "order": "A, B, A, B", "frame_list": "work/render-seq.json"}
+}

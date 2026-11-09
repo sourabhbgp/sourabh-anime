@@ -1,0 +1,47 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "GLASS-B",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/GLASS-A.png"
+   ],
+   "prompt": "Edit image 1 in place; keep the camera, framing, room, lamp, jug, curtains, tray, plate, dal, rice, rotis, the tablet bowl with its one tablet, her body, hair, nightdress and her curled right arm exactly the same. Change only: the tall steel glass now lies on its side on the tray where it stood, next to the plate, its open mouth turned toward the camera, the inside dry and dark with only a lamp highlight on the rim, the tray around it completely dry, not one drop of water. Her left hand has stopped in the air just above where the glass stood, fingers half open, one complete hand with five fingers. Her face: eyebrows lifted and pulled together, eyes widened and frozen on the fallen glass, iris fully visible, lips parted a little, no gasp, no open mouth. The RIGHT side of her lower face is weak (picture-left when she faces us): right mouth corner sits a little lower and slack, lips not quite closed at that corner; forehead and both eyebrows move normally, both eyes open the same. Her right arm is curled and still against her chest; only her left hand moves. Eyes dry, no tears, no wet streaks or shine on the cheeks. No phone charger, no phone, no other plug in any socket, no clock, no text.",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/GLASS-B.png"
+  },
+  {
+   "id": "FEET-B",
+   "resume": "01a1bf83-d91d-7ca0-a58a-670f9a7f2a4d",
+   "edit_last": 1,
+   "prompt": "Edit the last image only as follows, keep the camera, framing, room, light and everything else exactly the same. Her left foot (the bump on the LEFT side of the picture, since we look down her own body) pushes: the knee under the blanket rises a little and the blanket creases in tight folds around it; her right foot (the bump on the RIGHT side of the picture) lies flat and still, the blanket smooth over it. The door, the dark corridor, the fan and the light stay exactly the same. No phone charger, no phone, no other plug in any socket, no clock, no text.",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/FEET-B.png"
+  },
+  {
+   "id": "CRY-B",
+   "resume": "01a1bf81-2998-7f41-8f12-ecbef9714535",
+   "edit_last": 1,
+   "prompt": "Edit the last image only as follows, keep the camera, framing, room, light and everything else exactly the same. Keep her face, mouth, eyes, head, hands and everything else identical. Remove the tear from the cheek on the RIGHT side of the picture completely (that eye stays wet and shining but no tear line on that cheek). Keep only the ONE thin tear line on the cheek on the LEFT side of the picture. The RIGHT side of her lower face is weak (picture-left when she faces us): right mouth corner sits a little lower and slack, lips not quite closed at that corner; forehead and both eyebrows move normally, both eyes open the same. Her right arm is curled and still against her chest; only her left hand moves. No phone charger, no phone, no other plug in any socket, no clock, no text.",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/CRY-B.png"
+  },
+  {
+   "id": "BELL-IB",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/tiles/BELL-face-tile.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/BELL-B.png"
+   ],
+   "prompt": "Image 1 is a 2 by 2 sheet of four identical panels of the same woman's face (the start key). Image 2 is the end key: the same woman with eyebrows pulled together, eyes lowered down along the cord, lips pressed. Edit image 1 in place so the four panels become the in-between drawings from the start to the end, in reading order (top left, top right, bottom left, bottom right): 1 eyes still up to the right, eyebrows starting to come together, upper lids a little lower; 2 eyes moving down past straight ahead, eyebrows half together, lips closing; 3 eyes lowered most of the way, looking down to picture right, eyebrows together, lips pressed; 4 eyes fully lowered down to picture right as in image 2, brows pulled together, lips pressed, confused. Only the eyes, eyelids, eyebrows and lips change; the head, hair, earring, face shape, the slightly lower slack mouth corner on picture-left, nightdress, hand and background stay identical in every panel. Eyes dry, no tears, no wet streaks or shine on the cheeks. Keep the four panels exactly the same size and position with the same thin white gutters, same crop, same framing, same light and same drawing style in every panel. No text, no numbers.",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/BELL-IB.png"
+  },
+  {
+   "id": "SW-IB",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/tiles/SW-tile.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/SWALLOW-B.png"
+   ],
+   "prompt": "Image 1 is a 2 by 2 sheet of four identical panels (the start key: a woman puts a tablet to her lips). Image 2 is the end key: the tablet gone, her left hand resting on the blanket, chin lifted, eyes squeezed, swallowing. Edit image 1 in place so the four panels become the in-between drawings from the start to the end, in reading order (top left, top right, bottom left, bottom right): 1 the tablet is pushed between her lips, fingertips at her mouth; 2 her left hand comes away from her mouth, fingers empty, lips closed; 3 the hand lowers halfway down past her chest, chin starting to lift, eyes shut; 4 the hand almost at the blanket, chin lifted, eyes squeezed, throat tight. The camera, room, lamp, jug, pillows, her head position, hair, nightdress and the curled right arm stay identical in every panel; one complete left hand in every panel, five fingers. Eyes dry, no tears, no wet streaks or shine on the cheeks. Keep the four panels exactly the same size and position with the same thin white gutters, same crop, same framing, same light and same drawing style in every panel. No text, no numbers.",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/SW-IB.png"
+  }
+ ]
+}

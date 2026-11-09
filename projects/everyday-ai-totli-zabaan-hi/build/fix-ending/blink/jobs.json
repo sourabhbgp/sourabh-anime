@@ -1,0 +1,7 @@
+{"defaults": {"aspect": "9:16", "refs": ["projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s8-final/S8-09b-tear.png"]},
+ "jobs": [
+  {"id": "blink-half", "out": "projects/everyday-ai-totli-zabaan-hi/build/fix-ending/blink/S8-09b-eyes-half.png",
+   "prompt": "In-place edit of the attached drawing. Reproduce it exactly: same framing, same pixels, same woman, same hair, same pillow, same lighting, same tear drop on her cheek, same small sad smile, same dress. Change ONLY her eyelids: both eyes HALF CLOSED, mid-blink (upper lids lowered to cover about half of each iris, lashes pointing down, relaxed, the same soft sad expression). Do not change her eyebrows, mouth, tear, face shape, head position or anything else. Same art style and colours."},
+  {"id": "blink-closed", "out": "projects/everyday-ai-totli-zabaan-hi/build/fix-ending/blink/S8-09b-eyes-closed.png",
+   "prompt": "In-place edit of the attached drawing. Reproduce it exactly: same framing, same pixels, same woman, same hair, same pillow, same lighting, same tear drop on her cheek, same small sad smile, same dress. Change ONLY her eyelids: both eyes fully CLOSED in a gentle blink (soft closed lid lines with lashes, relaxed, not squeezed). Do not change her eyebrows, mouth, tear, face shape, head position or anything else. Same art style and colours."}
+ ]}

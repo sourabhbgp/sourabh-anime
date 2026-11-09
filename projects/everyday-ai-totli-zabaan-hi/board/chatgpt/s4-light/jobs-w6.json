@@ -1,0 +1,25 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "G-TIP",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/tiles/GTIP-tile.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/tiles/GTIP-end.png"
+   ],
+   "prompt": "Image 1 is a 2 by 2 sheet of four identical panels (start key: a woman's left hand touches an upright tall steel glass on a wooden tray). Image 2 is the end key: the glass lies on its side on the tray, open mouth toward the camera, her hand stopped in the air above. Edit image 1 in place so the four panels become the in-between drawings from start to end, in reading order (top left, top right, bottom left, bottom right): 1 her fingers knock the glass, it tilts about 20 degrees away from her; 2 the glass tilts about 50 degrees, her fingers opening; 3 the glass hits the tray on its side next to the plate; 4 the glass rolls a little toward the camera, its open mouth turning to us, her hand stopped in the air. The tray, plate, dal bowl, tablet bowl with its one tablet, blanket and nightdress stay identical in every panel. No water anywhere, the glass is empty and dry, the tray stays dry. One complete hand with five fingers in every panel. Keep the four panels exactly the same size and position with the same thin white gutters, same crop, same framing, same light and same drawing style in every panel. No text, no numbers.",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/G-TIP.png"
+  },
+  {
+   "id": "GC-IB",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/tiles/GC-face-tile.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/tiles/GC-end.png"
+   ],
+   "prompt": "Image 1 is a 2 by 2 sheet of four identical panels of the same woman's face looking down at a fallen glass (start key). Image 2 is the end key: her head turned a little to picture-right, eyes up to the right toward a water jug. Edit image 1 in place so the four panels become the in-between drawings of that look, in reading order (top left, top right, bottom left, bottom right): 1 eyes start to lift off the glass; 2 eyes looking straight ahead, head beginning to turn; 3 eyes moving up to the right, head turned halfway; 4 almost the end key, eyes up to the right, head turned. Eyebrows stay raised and together, lips slightly parted, the right mouth corner (picture-left) a little lower and slack. No white showing above or below the iris. Eyes dry, no tears, no wet streaks or shine on the cheeks. Keep the four panels exactly the same size and position with the same thin white gutters, same crop, same framing, same light and same drawing style in every panel. No text, no numbers.",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/GC-IB.png"
+  }
+ ]
+}

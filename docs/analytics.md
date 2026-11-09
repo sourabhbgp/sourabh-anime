@@ -254,3 +254,4 @@ Added 2026-10-01.
   kitchen version) and Sourabh rejected all three, so Instagram gets the same calendar opening. The Instagram cut
   (version B) is 7 s shorter: the Ask Maps scene drops the birthday wish (he felt viewers read it as filler). So the
   YouTube vs Instagram numbers compare a 21 s vs 14 s S2, not a hook; still no conclusion from one pair.
+| 2026-11-09 | Reel eight "Bai...tho" short version (2:29.7) posted ~6:20 PM IST as a normal reel via desktop Chrome: DfhYOhANsIk. Cover A2 (her sad face, "Woh bas ek shabd kehna chahti thi..."), narrator CTA share/comment/follow with on-screen text buttons. Facebook/YouTube on hold until the first hours' numbers |

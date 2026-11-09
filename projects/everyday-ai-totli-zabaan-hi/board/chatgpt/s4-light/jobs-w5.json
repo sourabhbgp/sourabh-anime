@@ -1,0 +1,37 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "GLASS-B",
+   "resume": "01a1bf85-8b07-74b1-be43-93aa4602fe7e",
+   "edit_last": 1,
+   "prompt": "Edit the last image only as follows, keep the camera, framing, room, light, the fallen glass, the tray, her hand in the air and everything else exactly the same. Make her reaction SMALLER and quieter: her eyes only a little wider than normal, upper lids just raised, NO white showing above or below the iris, not bulging; eyebrows lifted and pulled together at the inner ends; lips only slightly parted, small, not a gasp. A quiet realisation that the glass was empty, not fear, not shock. The RIGHT side of her lower face is weak (picture-left when she faces us): right mouth corner sits a little lower and slack, lips not quite closed at that corner; forehead and both eyebrows move normally, both eyes open the same. Her right arm is curled and still against her chest; only her left hand moves. Eyes dry, no tears, no wet streaks or shine on the cheeks. No phone charger, no phone, no other plug in any socket, no clock, no text.",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/GLASS-B.png"
+  },
+  {
+   "id": "GLASS-C",
+   "resume": "01a1bf85-8b07-74b1-be43-93aa4602fe7e",
+   "edit_last": 1,
+   "prompt": "Edit the last image only as follows, keep the camera, framing, room, light, the fallen glass, the tray, her hand in the air and everything else exactly the same. Only her eyes and head change: her head turns a little toward the bedside table at picture-right and her eyes leave the fallen glass and go up and to the right to the steel water jug standing beside the lamp, the iris clearly turned toward the jug, no white showing above or below the iris; eyebrows still raised and together, lips slightly parted, a quiet look of need. The RIGHT side of her lower face is weak (picture-left when she faces us): right mouth corner sits a little lower and slack, lips not quite closed at that corner; forehead and both eyebrows move normally, both eyes open the same. Her right arm is curled and still against her chest; only her left hand moves. Eyes dry, no tears, no wet streaks or shine on the cheeks. No phone charger, no phone, no other plug in any socket, no clock, no text.",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/GLASS-C.png"
+  },
+  {
+   "id": "M-CRY1",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/tiles/CRY-face-tile.png"
+   ],
+   "prompt": "Image 1 is a 2 by 2 sheet of four identical panels of a crying woman's face. Edit image 1 in place: ONLY the mouth changes, everything else identical, in reading order (top left, top right, bottom left, bottom right): 1 lips pressed shut, chin pushed up and puckered (for the sound B); 2 mouth a little open for the sound E, upper teeth just showing, corners down; 3 mouth open wider, jaw down, for the sound AI, still small and sad, corners down; 4 mouth half open with the tongue tip just behind the top teeth, for the sound TA. Eyes, eyebrows (raised and together), lids and wet eyes stay exactly as in image 1. Keep the four panels exactly the same size and position with the same thin white gutters, same crop, same head position, same face shape, hair, earring, nightdress, light and background in every panel. In every panel the right mouth corner (picture-left) sits a little lower and slack. Exactly ONE thin tear line on the cheek on the LEFT side of the picture in every panel, no other tears, no new tears. No open-mouth sobbing. No text, no numbers.",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/M-CRY1.png"
+  },
+  {
+   "id": "M-CRY2",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/tiles/CRY-face-tile.png"
+   ],
+   "prompt": "Image 1 is a 2 by 2 sheet of four identical panels of a crying woman's face. Edit image 1 in place, in reading order (top left, top right, bottom left, bottom right): 1 lips softly closed and relaxed, corners down, a true closed resting mouth, eyes as in image 1; 2 lips slightly parted, a small soft gap, eyes as in image 1; 3 lips slightly parted, upper eyelids half lowered, exhausted, eyebrows still a little raised; 4 eyes fully closed with a soft curved lash line, lips slightly parted, eyebrows slack and level, exhausted. Only the mouth, eyelids and eyebrows change as written. Keep the four panels exactly the same size and position with the same thin white gutters, same crop, same head position, same face shape, hair, earring, nightdress, light and background in every panel. In every panel the right mouth corner (picture-left) sits a little lower and slack. Exactly ONE thin tear line on the cheek on the LEFT side of the picture in every panel, no other tears, no new tears. No open-mouth sobbing. No text, no numbers.",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/M-CRY2.png"
+  }
+ ]
+}

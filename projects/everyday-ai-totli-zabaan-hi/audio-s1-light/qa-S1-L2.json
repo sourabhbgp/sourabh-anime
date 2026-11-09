@@ -1,0 +1,132 @@
+{
+ "version": "S1-L2",
+ "I": -14.6,
+ "LRA": 20.4,
+ "smax": -13.1,
+ "tp": -2.4,
+ "tp_aac": -2.3,
+ "I_aac": -14.7,
+ "pre_peak": 0.4182685902028431,
+ "worst_gr": 2.587950591805562,
+ "lines": [
+  {
+   "id": "b1",
+   "span": [
+    0.18,
+    2.47
+   ],
+   "lufs": -15.8,
+   "rel_A": -2.4,
+   "bg": -33.7,
+   "over_bg": 17.9,
+   "over_music": 83.2
+  },
+  {
+   "id": "m1",
+   "span": [
+    4.21,
+    7.21
+   ],
+   "lufs": -15.4,
+   "rel_A": -2.0,
+   "bg": -42.5,
+   "over_bg": 27.1,
+   "over_music": 83.6
+  },
+  {
+   "id": "b2",
+   "span": [
+    7.06,
+    11.03
+   ],
+   "lufs": -12.9,
+   "rel_A": 0.5,
+   "bg": -44.9,
+   "over_bg": 32.0,
+   "over_music": 86.1
+  },
+  {
+   "id": "b4",
+   "span": [
+    12.27,
+    14.77
+   ],
+   "lufs": -14.4,
+   "rel_A": -1.0,
+   "bg": -45.8,
+   "over_bg": 31.4,
+   "over_music": 84.6
+  }
+ ],
+ "layers": {
+  "outside, open street 0.0-0.9 int": -18.5,
+  "outside, before first word 0.0-0.5 int": -18.5,
+  "  road (momentary max) 0.0-1.5 max": -25.0,
+  "window wash 2.5-9.5 int": -85.6,
+  "window wash, final hold 20.4-22.1 int": -85.6,
+  "fan bus, gaps 2.95-3.55 int": -29.0,
+  "fan bus under Beta 2 7.06-11.03 int": -31.5,
+  "fan bus, final hold 20.4-22.1 int": -27.0,
+  "background under Beta 2 7.06-11.03 int": -31.5,
+  "all non-voice, final hold 20.4-22.1 int": -20.7,
+  "MIX S1 light 0.0-23.15 int": -1.2,
+  "  music S1 light 0.0-23.15 int": -20.3,
+  "MIX argument 0.0-14.76 int": -1.0,
+  "  music argument 0.0-14.76 int": -85.6,
+  "MIX alone 19.05-22.15 int": -22.3,
+  "  music alone 19.05-22.15 int": -20.7,
+  "foley pat1 3.86-4.86 max": -24.0,
+  "foley pat2 4.46-5.46 max": -26.5,
+  "foley pat3 5.130000000000001-6.130000000000001 max": -25.5,
+  "foley pat4 5.86-6.86 max": -27.5,
+  "foley br-intake 10.97-11.97 max": -14.1,
+  "foley fl-rustle 11.0-12.0 max": -30.6,
+  "foley fl-creak 11.06-12.06 max": -31.0,
+  "foley button 13.0-14.0 max": -22.0,
+  "foley latch 18.209999999999997-19.209999999999997 max": -34.0,
+  "foley door 18.349999999999998-19.349999999999998 max": -24.0,
+  "foley lone1 19.799999999999997-20.799999999999997 max": -28.0,
+  "foley lone2 20.9-21.9 max": -31.0
+ },
+ "I S1 light": -14.6,
+ "Smax S1 light": -13.1,
+ "I argument": -14.4,
+ "Smax argument": -13.1,
+ "I alone": -35.7,
+ "Smax alone": -35.3,
+ "mono_mix": -0.06,
+ "mono_voices": -0.06,
+ "mono_outside": -0.04,
+ "mono_inside": -0.0,
+ "mono_foley": -0.12,
+ "mono_music": -1.03,
+ "mono_corr": 0.9684316773804267,
+ "phone_over_b1": 26.7,
+ "phone_over_m1": 29.3,
+ "phone_over_b2": 34.6,
+ "phone_over_b4": 26.0,
+ "heard_beta 1": [
+  "khAnA kyoM nahIM khA rahI ho Apa? davAI bhI khAnI hai!",
+  "khAnA kyoM nahIM khA rahI ho Apa davAI bhI khAnI hai",
+  "khAnA kyoM nahIM khA rahI ho Apa davAI bhI khAnI hai",
+  "khAnA kyoM nahIM khA rahI ho Apa dabAI bhI khAnI hai"
+ ],
+ "heard_mummy": [
+  "ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba",
+  "ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ?",
+  "ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ?",
+  "ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ?"
+ ],
+ "heard_beta 2": [
+  "aba kyA chAhie Apako? kyA bebe kyA bola rahI ho? kuCha samajha nahIM A rahA?",
+  "aba kyA chAhie Apako? kyA bebe kyA bola rahI ho? kuCha samajha nahIM A rahA?",
+  "aba kyA chAhie Apako? kyA bebe kyA bola rahI ho? kuCha samajha nahIM A rahA?",
+  "aba kyA chAhie Apako? kyA bebe kyA bola rahI ho? kuCha samajha nahIM A rahA?"
+ ],
+ "heard_beta 4": [
+  "kuCha chAhie to ye baTana dabAo, narsa dIdI A jAeMgI",
+  "kuCha chAhie to ye baTana dabAo, narsa dIdI A jAeMgI.",
+  "kuCha chAhie to ye baTana dabAo, narsa dIdI A jAeMgI.",
+  "kuCha chAhie to yaha baTana dabAo, narsa dIdI A jAeMgI"
+ ]
+}

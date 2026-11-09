@@ -1,0 +1,47 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "CRY2-M-B",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/build/s4-light/new/cry2/CRY2-BASE.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/build/s4-light/new/cry2/CRY2-M-B.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical, pixel for pixel where nothing changes: camera, framing, light, room, hair, head position, angle and size, face outline, eyes, eyebrows, nose, cheeks, nightdress. Change ONLY her mouth (lips, teeth, jaw opening just a little), she is quietly, weakly trying to say a word, small and sad, corners down, the right mouth corner (picture-left) a little lower and slack: lips pressed together firmly for the sound B, chin pushed up a little. Eyes dry. No text."
+  },
+  {
+   "id": "CRY2-M-E",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/build/s4-light/new/cry2/CRY2-BASE.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/build/s4-light/new/cry2/CRY2-M-E.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical, pixel for pixel where nothing changes: camera, framing, light, room, hair, head position, angle and size, face outline, eyes, eyebrows, nose, cheeks, nightdress. Change ONLY her mouth (lips, teeth, jaw opening just a little), she is quietly, weakly trying to say a word, small and sad, corners down, the right mouth corner (picture-left) a little lower and slack: mouth a little open for the sound E, upper teeth just showing. Eyes dry. No text."
+  },
+  {
+   "id": "CRY2-M-AI",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/build/s4-light/new/cry2/CRY2-BASE.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/build/s4-light/new/cry2/CRY2-M-AI.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical, pixel for pixel where nothing changes: camera, framing, light, room, hair, head position, angle and size, face outline, eyes, eyebrows, nose, cheeks, nightdress. Change ONLY her mouth (lips, teeth, jaw opening just a little), she is quietly, weakly trying to say a word, small and sad, corners down, the right mouth corner (picture-left) a little lower and slack: mouth open wider, jaw dropped a little, for the sound AI, still small and sad, not a wail. Eyes dry. No text."
+  },
+  {
+   "id": "CRY2-M-TA",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/build/s4-light/new/cry2/CRY2-BASE.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/build/s4-light/new/cry2/CRY2-M-TA.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical, pixel for pixel where nothing changes: camera, framing, light, room, hair, head position, angle and size, face outline, eyes, eyebrows, nose, cheeks, nightdress. Change ONLY her mouth (lips, teeth, jaw opening just a little), she is quietly, weakly trying to say a word, small and sad, corners down, the right mouth corner (picture-left) a little lower and slack: mouth half open, the tongue tip just behind the upper teeth, for the sound TA. Eyes dry. No text."
+  },
+  {
+   "id": "CRY2-M-PART",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/build/s4-light/new/cry2/CRY2-BASE.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/build/s4-light/new/cry2/CRY2-M-PART.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical, pixel for pixel where nothing changes: camera, framing, light, room, hair, head position, angle and size, face outline, eyes, eyebrows, nose, cheeks, nightdress. Change ONLY her mouth (lips, teeth, jaw opening just a little), she is quietly, weakly trying to say a word, small and sad, corners down, the right mouth corner (picture-left) a little lower and slack: lips slightly parted, a small soft gap, relaxed and exhausted. Eyes dry. No text."
+  }
+ ]
+}

@@ -1,5 +1,9 @@
 # State
 
+## 2026-11-09 (evening): reel eight short version POSTED (DfhYOhANsIk, 2:29.7); Facebook/YouTube on hold
+
+- **Read `projects/everyday-ai-totli-zabaan-hi/HANDOFF.md` first.** Next: read the first hours' numbers (reel-analytics), then Sourabh decides Facebook/YouTube; then close the reel (delete list, media to HF, learnings into skills, merge to main).
+
 ## 2026-11-09 (morning): reel eight session closed; FINAL5 saved (2:46); next = a new ~2:00-2:10 version after his feedback
 
 - **Read `projects/everyday-ai-totli-zabaan-hi/HANDOFF.md` first.** He gives feedback first; analyse FINAL5, tell him what you see, then plan.

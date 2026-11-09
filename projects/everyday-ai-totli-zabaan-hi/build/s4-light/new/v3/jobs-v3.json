@@ -1,0 +1,32 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "LOOKA-BL",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/v2/LOOK-A.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/build/s4-light/new/v3/LOOKA-BL.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical, pixel for pixel where nothing changes: camera, framing, room, lamp, jug, chair, door, tray and every object on it, the fallen glass, her head in exactly the same position, angle and size, hair, ear, nose, mouth, her body, her near arm curled at her chest, her far arm reaching over the tray with its hand stopped in the air. Change ONLY her eye: the eyelid is closed, a soft curved lash line (a blink). Eyes dry, no tears. No text."
+  },
+  {
+   "id": "LOOKA-B",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/v2/LOOK-A.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/build/s4-light/new/v3/LOOKA-B.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical, pixel for pixel where nothing changes: camera, framing, room, lamp, jug, chair, door, tray and every object on it, the fallen glass, her head in exactly the same position, angle and size, hair, ear, nose, mouth, her body, her near arm curled at her chest, her far arm reaching over the tray with its hand stopped in the air. Change ONLY her eye: she has lifted her eyes off the glass and looks level and forward, toward the steel jug on the bedside table beyond the rail; the inner end of her eyebrow raised a little; lips pressed together softly. Eyes dry, no tears. No text."
+  },
+  {
+   "id": "END-WIDE-B",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/END-WIDE.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/PLUG.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/build/s4-light/new/v3/END-WIDE-B.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical, pixel for pixel where nothing changes: camera, framing, room, lamp, jug, chair, door, tray, the glass on its side, the woman asleep, her head, face, hair, body, her curled arm and her open hand lying on the blanket. Change ONLY the call button: it is no longer on the blanket. Its coiled grey cord now runs from the bed head over the far steel side rail and the white button hangs down on the far side of the bed by the cord, as in image 2, partly hidden behind the rail. Where the button and the cord lay on the blanket, show only the pink blanket. No text."
+  }
+ ]
+}

@@ -54,3 +54,16 @@
 - "GIF approach" (named by Sourabh 2026-11-09): ChatGPT Images 2.6 GIF (16 frames) as the motion guide, each frame's moving part redrawn sharp by Codex on our plate and pasted with one fixed mask. Keeps the GIF's natural motion at our quality; ~10 images per move. Lab: lab/gif-test/. Use on request or for complex moves; fold into the anime-motion / reel-art skill at reel close.
 - Scene 4 re-staged short (40.5 s, one room) was rejected on 2026-11-09: 'feeling is not coming, the previous was better'. Same lesson as Scene 1: polish the approved scene, do not restage.
 - OPEN (Sourabh 2026-11-09): small sound echo at 1:19 in render/s1s2s4-old-J2.mp4 (Scene 4 cry); fix at the end.
+
+## 2026-11-09 session (short version, posted)
+- Shorter by cutting whole beats, not trimming: Scene 1 lost the plate push, pill fall, earbud line and all of Scene 2 (43 s to 28 s).
+- Her face: one reference (S8-06) for every shot; size and angle change, the face does not.
+- Coverage: a different camera angle per emotional beat (height tells the story); action scenes mostly medium/wide; one big face only at the peak. 70% on one zoomed angle was rejected.
+- Expression changes: head locked to one base drawing per shot, only eyes/brows/mouth pasted, blinks, about 2 s holds. Whole-head in-betweens popped "like a bulb blinking". A drawn startle (squeeze blink + shoulder jolt) never looked smooth: dropped.
+- A camera move must be visible on a phone: a 4.5% zoom over 12 s read as static. Outpaint the canvas to start wider instead of zooming past the approved closeness (director's call).
+- Walks: one cut per footstep, each a closer different body part (anime grammar); a still frame under footsteps is wrong; a minor exit needs 1 or 2 drawings, not a walk cycle.
+- The ending pull-out: room plate behind window holes on one camera clock (like the opening) instead of dissolves; a blink placed right before the change smooths it.
+- CTA: short, Nani-style share/comment/follow, no name, text buttons (not symbols) on each spoken word.
+- Music: start sad music at the first helpless beat (the struggle), make sure it sits over the room bed, never let two musics overlap at a scene join.
+- QA found what builders missed: wrong (paralysed) arm reaching, button in the wrong hand, a mirrored room, fused legs. Check left/right on every stroke-side shot and every body part.
+- API credit hit a Console spending limit mid-session; Claude Code agents took over.

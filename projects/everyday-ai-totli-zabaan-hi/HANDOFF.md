@@ -1,3 +1,12 @@
+# Reel eight: READ THIS FIRST (2026-11-09 evening, POSTED)
+**Live: https://www.instagram.com/sourabh.anime/reel/DfhYOhANsIk/** (posted ~6:20 PM IST, normal reel). Final film `render/film-NEW4.mp4` (2:29.7); post copy `render/post/reel08-bai-tho.mp4`; cover `render/covers/cover-A2.png`; caption and settings `publish.md`; cut list `render/NEW2-EDL.md` (NEW4 = NEW2 with Scene 4 v5).
+**Pieces:** Scene 1 `render/s1-light/S1L-v3.4.mp4` + audio L6; Scene 4 `render/s4-light/S4L-v5.mp4` + audio L3; Scenes 5 to 8 from FINAL5 with WALK4 (`render/fix-walk/`) and ENDING4 (`render/fix-ending/`: pull-out, blink, new narrator N-v4-2, Share/Comment/Follow buttons). Assembler `build/new2/assemble_new2.py`. QA reports `render/new1-qa/`.
+**Next:** (1) read the first hours' numbers with the reel-analytics skill; (2) Sourabh decides Facebook / YouTube (ON HOLD until then; the Instagram web composer has no Share-to-Facebook option, use the docs/facebook.md method); (3) close the reel: show him the delete list, `scripts/media.py push` + `free`, fold LEARNINGS.md into the skills, merge to main.
+**Parked ideas:** Scene 5 camcorder label hold / door glance (he said maybe later). Accepted as is: tray missing in Scenes 7/8, morning table layout, his trousers/shoes change.
+**Quota:** Codex weekly 98% (resets Thu 2026-11-12). Anthropic API: Console spending limit reached (resets 2026-12-01 unless he raises it).
+
+---
+
 # Reel eight: READ THIS FIRST (2026-11-09 morning, session closed)
 **Saved final of this round: `render/film-FINAL5.mp4` (2:45.97, -15.3 LUFS, TP -1.2).** Cut list `render/FINAL5-EDL.md`; built from FINAL4 (= `render/s1s2s4-old-J5.mp4` 0 to 90.027 + FINAL3 from 93.333). Keep it as a final version.
 **Next session (his plan):** he wants a NEW, shorter version, about 2:00 to 2:10, "completely different". He gives his feedback first: 1) analyse FINAL5 yourself first (watch, taste and QA reports below), 2) tell him what you see, 3) take his full feedback, 4) only then plan the new version. Do not start cutting before his talk.

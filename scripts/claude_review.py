@@ -25,7 +25,7 @@ for f in files:
 content.append({"type": "text", "text": brief.read_text()})
 
 client = anthropic.Anthropic(api_key=key)
-with client.messages.stream(model="claude-opus-5-5", max_tokens=32000, thinking={"type": "adaptive"},
+with client.messages.stream(model="claude-opus-5-5", max_tokens=int(__import__("os").environ.get("MAXTOK", "32000")), thinking={"type": "adaptive"},
                             output_config={"effort": "high"}, messages=[{"role": "user", "content": content}]) as s:
     msg = s.get_final_message()
 if msg.stop_reason == "refusal":

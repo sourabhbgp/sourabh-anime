@@ -1,0 +1,28 @@
+{
+ "defaults": {
+  "aspect": "2:3",
+  "refs": [
+   "projects/everyday-ai-totli-zabaan-hi/board/ekonte/N5-02.png",
+   "projects/everyday-ai-totli-zabaan-hi/board/ekonte/N5-03b.png"
+  ]
+ },
+ "jobs": [
+  {
+   "id": "s5w-A3",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s5-walk/A-feet-v3.png",
+   "prompt": "The first two attached images show his exact trousers and sneakers: skinny tapered dark navy jeans that hug the shin closely, narrow at the ankle, no cuff, no turn-up, plain hem just above the ankle bone; clean white low-top lace-up sneakers. Draw them exactly that slim, never loose or wide. Portrait anime film frame, same drawing style, line work, colours and night lighting as the third attached frame (the same hallway). Camera on the floor a few centimetres above the tiles, looking straight down a dark blue hallway at night at a young man walking toward the camera; we see only his feet and shins, cut off at the knees. His right foot (on the picture-left) lands heel first in the lower middle of the frame, large and near: a clean white low-top lace-up sneaker, toe slightly raised, skinny tapered dark navy jeans hugging the shin, narrow at the ankle, no cuff, ending just above the ankle; his left foot (picture-right) is behind him, its heel lifted, pushing off on the toe. Exactly two feet, two shins, both clearly attached. The floor is large light blue-grey square tiles with thin grout lines, a soft reflection of the sneaker on the polished tiles. Warm orange lamp light from an open door on the picture-left spills in a soft strip across the tiles in front of his feet; the rest of the hallway is cool dark blue and indigo, the far end soft and out of focus with a small dark wooden front door. Floor fills the bottom two thirds, no people other than him, no text, no extra feet.",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/build/fix-walk2/ref-legs-N5-03b.png",
+    "projects/everyday-ai-totli-zabaan-hi/build/fix-walk2/ref-legs-N5-02.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/ekonte/N5-02.png"
+   ]
+  },
+  {
+   "id": "s5w-C2",
+   "resume": "01a1bf7c-921e-7b90-a2a2-7e19b482e9d2",
+   "edit_last": 1,
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s5-walk/C-chest-v2.png",
+   "prompt": "Edit the last image: keep the same young man, the same face, hair, smile, eyes on the phone, the same navy shirt, sunglasses, phone in his left hand, watch, the same light and the same hallway. Change only the framing: the camera is pulled back a little and he is smaller in the frame, mid-thigh up, so he fills only about 40 percent of the frame width, centred, his head in the upper third, with much more of the hallway visible on both sides of him: the warm lit open door frame on the picture-left wall, the dark indigo right wall, ceiling cornice, the small dark wooden front door at the far end above his shoulder, tiled floor visible near the bottom. Same portrait format, no text."
+  }
+ ]
+}

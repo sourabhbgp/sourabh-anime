@@ -1,0 +1,44 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "N-MASTER",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s7-final/S7-01-door.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/s1-light/refs/MUM-FACE-REF-S8-06.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/S-H1.png"
+   ],
+   "prompt": "Edit image 1 in place: keep the camera, framing, room, furniture, ceiling fan, window, curtains, plant, picture frame, lamp, the steel water jug on the bedside table exactly where it is, the plastic chair, the open door and the tray exactly the same. Remove the young man completely: the open doorway shows only a dark, unlit corridor, the corridor ceiling light off, nobody there, the doorway floor in shadow. Earlier the same night: the tall steel glass stands UPRIGHT on the tray next to the plate, and the small steel bowl holds one white tablet. The woman is awake and SITTING propped up against two pillows, upper body upright at about sixty degrees, not lying; her right arm curled still against her chest; her left hand resting on the blanket beside the white call button with the red button on its coiled grey cord. Her face: eyebrows lifted and slack, eyes open with the iris fully visible, looking down toward the tray, mouth slightly open, a lost, unheard look. She stays small, about a third of the frame height. The woman is the same person as in the attached face reference (take only her face, ignore anyone else in that picture): about 45 to 48, round soft face, smooth forehead, only fine lines at the eye corners, realistic eye size, dark circles because she is ill, dark wavy hair loosely tied with grey streaks, small red bindi, small gold stud earrings, blue-lavender nightdress with white flowers and buttons at the neck. She looks ill, not old. The RIGHT side of her lower face is weak (picture-left when she faces us): right mouth corner sits a little lower and slack, lips not quite closed at that corner; forehead and both eyebrows move normally, both eyes open the same. Her right arm is curled and still against her chest; only her left hand moves. Eyes dry, no tears, no wet streaks or shine on the cheeks. No phone charger, no phone, no other plug in any socket, no clock, no text.",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/N-MASTER.png"
+  },
+  {
+   "id": "END-WIDE",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s7-final/S7-01-door.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/s1-light/refs/MUM-FACE-REF-S8-06.png"
+   ],
+   "prompt": "Edit image 1 in place: keep the camera, framing, room, furniture, ceiling fan, window, lamp (lit), the steel water jug on the bedside table exactly where it is, the chair, the open door, the tray with the plate and tablet bowl, and the sleeping woman's body pose exactly the same. Change only these things: 1) Remove the young man completely: the open doorway now shows only a dark, unlit corridor, the corridor ceiling light off, nobody there, the doorway floor in shadow. 2) The tall steel glass on the tray is no longer standing: it lies on its side on the tray next to the steel plate, its open mouth facing the camera, the inside dry and dark, the tray around it completely dry, not a single drop of water. 3) Her left hand lies out on the blanket reaching toward the white call button, the button with its red centre just beyond her fingertips, not touching, its coiled grey cord running back across the blanket. Her face: asleep and exhausted, eyes closed with one curved lash line, brows slack and level, mouth slightly open. The woman is the same person as in the attached face reference (take only her face, ignore anyone else in that picture): about 45 to 48, round soft face, smooth forehead, only fine lines at the eye corners, realistic eye size, dark circles because she is ill, dark wavy hair loosely tied with grey streaks, small red bindi, small gold stud earrings, blue-lavender nightdress with white flowers and buttons at the neck. She looks ill, not old. The RIGHT side of her lower face is weak (picture-left when she faces us): right mouth corner sits a little lower and slack, lips not quite closed at that corner; forehead and both eyebrows move normally, both eyes open the same. Her right arm is curled and still against her chest; only her left hand moves. Eyes dry, no tears, no wet streaks or shine on the cheeks. No phone charger, no phone, no other plug in any socket, no clock, no text.",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/END-WIDE.png"
+  },
+  {
+   "id": "TP-DAY",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/S-M1.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/S-G1.png"
+   ],
+   "prompt": "Same hand-drawn Indian anime illustration style as the attached frames: clean ink outlines, soft cel shading, warm painterly light. Portrait 9:16, single frame, no text, no borders, no captions. A low close shot at tray height from the near side of a hospital bed, normal lens, looking across an over-bed wooden tray toward the window wall. On the tray, big and sharp in the lower half of the frame: an untouched steel thali with white rice, yellow dal in a small steel katori and two rotis, a tall plain steel glass standing upright, a small round steel bowl holding one white tablet, a blister strip of tablets. Behind the tray, softer: the pink blanket, and at the left edge a woman's left hand resting limp on the blanket (only the hand and wrist with a lavender floral sleeve edge, the rest of her out of frame; one complete hand, five fingers); beyond, the window with red-flower curtains in bright afternoon sun and green leaves outside, and on the right the bedside table with a lit brass lamp and a steel water jug. Slanting golden sun bars fall across the tray and the plate. Calm, quiet, nobody else in the room. No phone charger, no phone, no other plug in any socket, no clock, no text.",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/TP-DAY.png"
+  },
+  {
+   "id": "PLUG",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s7-final/S7-01-door.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/S-M1.png"
+   ],
+   "prompt": "Same hand-drawn Indian anime illustration style as the attached frames: clean ink outlines, soft cel shading, warm painterly light. Portrait 9:16, single frame, no text, no borders, no captions. Night, same room as the attached frames. A high-angle shot looking STRAIGHT DOWN past the white metal side rail at the head of the hospital bed, on the side where the wooden bedside table stands, down to the floor. The composition is tall, made for a slow camera tilt from top to bottom: TOP quarter of the image: the edge of the pink blanket and the white metal rail, and a woman's left hand (lavender floral sleeve, one complete hand, five fingers) at the rail with fingers just opening; the white call button with a red centre has just slipped from her fingers and hangs below the rail on its grey coiled cord. MIDDLE: the coiled cord runs straight down beside the rail and the bed leg to the floor, crisp against the shadowed side of the bed. About 70 percent down the image, on the beige floor tiles beside the black bed wheel and the leg of the wooden bedside table, the white two-pin plug at the end of the cord lies loose on its side, a hand's width from a low white Indian wall socket with its switch, just above the floor on the wall beside the table leg: the socket is clearly EMPTY, nothing plugged in. Clear floor tiles below them at the bottom. Warm brass-lamp light falls from above onto the floor, dim night but every object clearly visible. The plug and the empty socket are crisp and readable. Nobody else. No phone charger, no other cables, no other plug, no text.",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/PLUG.png"
+  }
+ ]
+}

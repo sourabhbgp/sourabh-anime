@@ -1,0 +1,15 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "P-empty-lift",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v3/P-empty.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v3/P-empty-lift.png",
+   "prompt": "Portrait 9:16. Edit image 1 exactly in place: same canvas, camera, crop, scale, light and drawing style; keep everything identical (room, bed, blanket, her face, eyes, hair, nightdress, curled right arm, forearm position, the call button cord along the blanket). Change ONLY her left hand: it lifts a few centimetres off the sheet for one weak pat, still loosely holding the small white call button with the red top, palm down, wrist slightly raised, the forearm still resting on the blanket, a soft shadow on the sheet under the hand. Same hand size, same place left and right, five fingers. Eyes dry, no tears."
+  }
+ ]
+}

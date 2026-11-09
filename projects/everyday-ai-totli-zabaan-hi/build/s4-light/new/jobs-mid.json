@@ -1,0 +1,16 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "SWB-MID",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/build/s4-light/new/SWA-2.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/SWALLOW-B.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/build/s4-light/new/SWB-MID.png",
+   "prompt": "Image 1 and image 2 are two frames of one move, same camera, same room, same woman. Draw the ONE frame exactly halfway between them: her head tilted back exactly halfway between image 1 (head down, chin in) and image 2 (head back on the pillow, chin up, throat stretched swallowing), eyes shut tight, lips pressed, the throat starting to work. Everything else identical to both images: camera, framing, room, lamp, jug, window, pillow, blanket, nightdress and its flower pattern, her curled right arm and fist at her chest, her left hand resting on the blanket at the bottom right exactly as in both images. Same hair, same face, same size. Eyes dry, no tears. No text."
+  }
+ ]
+}

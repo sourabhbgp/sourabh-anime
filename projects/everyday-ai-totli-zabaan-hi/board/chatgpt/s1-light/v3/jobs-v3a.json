@@ -1,0 +1,32 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "P1",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/s1-light/refs/MUM-FACE-REF-S8-06.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/S-M1.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v3/P1.png",
+   "prompt": "Portrait 9:16 illustration in exactly the drawing style, soft ink outline, painterly cel shading and warm afternoon colour of images 1 and 2. The same bedroom and the same two people as image 2, seen from a NEW camera position: a medium two-shot. Camera at seated eye height, standing on the young man's side of the bed toward the foot of the bed, looking up the bed diagonally at her, normal lens (about 35 mm), NOT a close-up. Composition: she lies propped on the white pillow in the upper LEFT part of the frame, her head about 30 to 35 percent from the top, her face only about a quarter of the image width (her head, shoulders, chest and the pink blanket over her body all visible, with room around her: the metal bed rail, the window with the cream curtain with large red five-petal flowers behind her at the left, the lamp glow). Her left arm lies along the blanket toward him and her left hand rests palm down, whole hand and wrist visible, on a smooth plain stretch of the pink sheet at the mattress edge, in the MIDDLE of the frame about 55 to 62 percent down, with nothing within a hand's width of it. At the RIGHT, standing beside the bed, nearer the camera and bigger: the young man of image 2 (dark teal short-sleeved t-shirt, black backpack strap on his right shoulder, blue jeans), seen from his chest down to his thighs, his head and shoulders OUT of frame above the top edge, his phone held loosely in his right hand at his waist, screen toward him; he takes no more than the right third of the frame and never covers her hand. Between her hand and his hip: the empty pink sheet, which is the point of the picture. She wears the short-sleeved lavender nightdress with white flowers of image 1; her right arm is curled and still against her chest. Her head rests back on the pillow turned three-quarter toward him (to the right), no tilt, not lifted. Face exactly as image 1 (dark hair with grey streaks, small red bindi, gold studs). She is about 45 to 48, round soft face, smooth forehead, only fine lines, realistic eye size, dark circles. Expression, weak hope: eyes open, looking up and to the right at his face above the frame; upper lids raised so the top of each iris shows, lids NOT heavy; lower lids flat; inner ends of both eyebrows lifted gently, unsure; mouth closed, lips soft, only the left corner of her mouth (picture-right) lifting a tiny amount, no cheek lift, no teeth. A timid fragile hope from a scolded sick mother, not a happy smile. Stroke: the RIGHT side of her lower face is weak (picture-left when she faces us): right mouth corner sits lower and slack, the smile line beside it is flat while the left one shows, lips not quite closed at the right corner; forehead and both eyebrows move normally, both eyes open the same, upper eyelids even; right arm curled and still against her chest. Eyes dry, no tears, no wet streaks or shine on the cheeks; no sweat drops, blush lines or anime marks. Nothing important in the bottom fifth: blanket and bed edge only. No text."
+  },
+  {
+   "id": "D-closed",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/L-D1.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v3/D-closed.png",
+   "prompt": "Portrait 9:16. Edit image 1 exactly in place: same canvas, camera, crop, scale, room, light, bed, hands, nightdress, hair, head position, head outline, eyebrows and mouth. Change ONLY her two upper eyelids: both eyes fully closed in a soft natural blink, the upper lids lowered all the way to the lower lids, lashes resting in a gentle downward curve, no squeeze, no creases. Nothing else changes. Eyes dry, no tears, no wet streaks or shine on the cheeks; no sweat drops, blush lines or anime marks."
+  },
+  {
+   "id": "D-hurt",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/L-D1.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v3/D-hurt.png",
+   "prompt": "Portrait 9:16. Edit image 1 exactly in place: same canvas, camera, crop, scale, room, light, bed, hands, nightdress, hair, head position, head outline and head size. Change ONLY her eyebrows, eyes and mouth to quiet hurt held in: inner ends of both eyebrows pinched up and together (never pulled down); eyes still lowered, looking down at her own hand, upper lids heavy but the iris visible; lips pressed together, both mouth corners turned softly down, the right corner (picture-left) lower and slack as before; no pout. Small and held, not crying. Eyes dry, no tears, no wet streaks or shine on the cheeks; no sweat drops, blush lines or anime marks."
+  }
+ ]
+}

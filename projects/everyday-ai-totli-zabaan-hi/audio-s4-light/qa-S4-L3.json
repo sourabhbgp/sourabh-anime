@@ -1,0 +1,179 @@
+{
+ "version": "S4-L3",
+ "note": "Measured only. Nobody has heard this mix.",
+ "voice_cap_lag_samples": 48,
+ "voice_cap_worst_dB": 2.26,
+ "bus_lag": 48,
+ "final_limiter_worst_gr_dB": 2.29,
+ "final_limiter_worst_at": 29.65,
+ "final_limiter_gr_over_1dB_s": 0.8,
+ "makeup_dB": 3.6,
+ "I": -18.2,
+ "tp": -1.9,
+ "smax": -14.2,
+ "LRA": 21.8,
+ "pre_peak": -3.28,
+ "I_before_makeup": -21.1,
+ "I_aac320": -18.2,
+ "tp_aac320": -1.9,
+ "windows": {
+  "S4 light": {
+   "I": -18.2,
+   "Smax": -14.2,
+   "Mmax": -8.7
+  },
+  "time pass": {
+   "I": -43.1,
+   "Smax": -43.4,
+   "Mmax": -41.2
+  },
+  "glass": {
+   "I": -27.1,
+   "Smax": -32.0,
+   "Mmax": -24.0
+  },
+  "bell": {
+   "I": -29.6,
+   "Smax": -32.2,
+   "Mmax": -25.8
+  },
+  "call": {
+   "I": -12.8,
+   "Smax": -16.9,
+   "Mmax": -10.9
+  },
+  "silence after call": {
+   "I": -39.0,
+   "Smax": -33.6,
+   "Mmax": -38.3
+  },
+  "swallow": {
+   "I": -29.8,
+   "Smax": -30.6,
+   "Mmax": -25.7
+  },
+  "breaking": {
+   "I": -29.5,
+   "Smax": -21.9,
+   "Mmax": -23.2
+  },
+  "cry": {
+   "I": -13.3,
+   "Smax": -14.2,
+   "Mmax": -8.7
+  },
+  "word": {
+   "I": -16.4,
+   "Smax": -16.5,
+   "Mmax": -12.4
+  },
+  "giving up": {
+   "I": -22.2,
+   "Smax": -22.1,
+   "Mmax": -20.1
+  }
+ },
+ "lines": [
+  {
+   "id": "call",
+   "span": [
+    18.66,
+    20.52
+   ],
+   "over_room": 30.8,
+   "over_music": 26.0
+  },
+  {
+   "id": "peak",
+   "span": [
+    26.8,
+    35.0
+   ],
+   "over_room": 31.7,
+   "over_music": 19.8
+  }
+ ],
+ "music_vs_final": {
+  "S4 light": -28.7,
+  "swallow": -35.9,
+  "breaking": -32.9,
+  "cry": -35.6,
+  "word": -33.5,
+  "giving up": -22.5
+ },
+ "music_max_momentary_LUFS": -20.1,
+ "music_before_entry_dBFS": -28.1,
+ "room_LUFS": {
+  "S4 light": -44.3,
+  "time pass": -43.1,
+  "glass": -43.9,
+  "bell": -44.4,
+  "call": -43.6,
+  "silence after call": -45.2,
+  "swallow": -43.2,
+  "breaking": -44.8,
+  "cry": -46.1,
+  "word": -45.4,
+  "giving up": -45.1
+ },
+ "foley_momentary_LUFS": {
+  "b0": -38.8,
+  "b1": -30.8,
+  "reach": -43.8,
+  "tick": -30.8,
+  "clank": -24.8,
+  "roll": -38.8,
+  "b2": -36.8,
+  "press1": -29.8,
+  "rel1": -36.8,
+  "press2": -25.8,
+  "rel2": -34.8,
+  "slack": -45.8,
+  "cord": -42.8,
+  "b3": -21.8,
+  "pull": -34.8,
+  "heel": -33.8,
+  "b4": -23.8,
+  "settle": -39.8,
+  "b5": -28.8,
+  "lift": -46.8,
+  "sw1": -25.8,
+  "drop": -47.8,
+  "sw2": -29.8,
+  "sob1": -29.8,
+  "b6": -23.8,
+  "b7": -25.8
+ },
+ "mono": {
+  "mix": 0.02,
+  "voices": -0.08,
+  "room": -0.08,
+  "foley": -0.1,
+  "music": -1.74
+ },
+ "mono_corr": 0.9,
+ "phone_voice_over_rest": {
+  "call": 25.9,
+  "peak": 25.1
+ },
+ "phone_foley": {
+  "tick": -33.7,
+  "clank": -28.8,
+  "press2": -29.0
+ },
+ "heard_call": [
+  "bekha bekha",
+  "be, be",
+  "be, be"
+ ],
+ "heard_cry": [
+  "bababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababa?",
+  "baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha baha ?",
+  "baba baba baba baba baba baba baba"
+ ],
+ "heard_beta": [
+  "beTA",
+  "beTA...",
+  "beTA"
+ ]
+}

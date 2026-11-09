@@ -1,0 +1,21 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "FEET-A",
+   "resume": "01a1bf90-5490-7c83-9469-1832bce72120",
+   "edit_last": 1,
+   "prompt": "Edit the last image only as follows, keep the camera, room, door, fan, foot rail, light and drawing style exactly the same. Keep the high bent left knee, the creases and the gripping hand exactly. Only fix her arm: she wears a SHORT-sleeved nightdress, so at the lower-left edge only her BARE forearm and wrist enter the frame, warm skin, no long sleeve, no cuff, no purple fabric on the arm. No phone charger, no phone, no other plug in any socket, no clock, no text.",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/FEET-A.png"
+  },
+  {
+   "id": "FEET-B",
+   "resume": "01a1bf90-5490-7c83-9469-1832bce72120",
+   "edit_last": 1,
+   "prompt": "Edit the last image only as follows, keep the camera, room, door, fan, foot rail, light and drawing style exactly the same. A moment later, she has got nowhere: her left knee has dropped back down, now only a low bend under the blanket; her left hand has let go and is out of frame; the pink blanket is half pulled off her LEFT foot (LEFT side of the picture) so her bare left foot and ankle are visible on the sheet near the foot rail, the blanket rumpled beside it; her RIGHT leg (RIGHT side of the picture) still lies completely flat and still in exactly the same place, the blanket smooth over it, the right foot a small still bump at the foot rail. Nobody else. No phone charger, no phone, no other plug in any socket, no clock, no text.",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/FEET-B.png"
+  }
+ ]
+}

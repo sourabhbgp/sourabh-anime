@@ -1,0 +1,31 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "T-lift",
+   "prompt": "Portrait 9:16. Edit image 1 exactly in place: same canvas, top-view camera, crop and scale; keep everything identical (bed, pillows, blanket, tray and food, bedside table, lamp, floor, her hair, head position and size, nightdress, curled right arm, light). Change ONLY her left hand at the right edge of the mattress: it lifts a few centimetres off the sheet for one weak pat, still loosely holding the small white call button with the red top, palm down, wrist slightly raised, the forearm still on the bed, a soft shadow under the hand on the sheet; the coiled cord follows the button. Same hand size and place, five fingers. Her face unchanged. Eyes dry, no tears, no wet streaks or shine on the cheeks.",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v3/T1.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v3/T-lift.png"
+  },
+  {
+   "id": "T-closed",
+   "prompt": "Portrait 9:16. Edit image 1 exactly in place: same canvas, top-view camera, crop and scale; keep everything identical (bed, pillows, blanket, tray and food, bedside table, lamp, floor, her hair, head position and size, nightdress, curled right arm, light). Change ONLY her two upper eyelids: both eyes fully closed in a soft slow blink, upper lids lowered all the way to the lower lids, lashes resting, no squeeze. Eyebrows and mouth unchanged. Eyes dry, no tears, no wet streaks or shine on the cheeks.",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v3/T1.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v3/T-closed.png"
+  },
+  {
+   "id": "T-sad",
+   "prompt": "Portrait 9:16. Edit image 1 exactly in place: same canvas, top-view camera, crop and scale; keep everything identical (bed, pillows, blanket, tray and food, bedside table, lamp, floor, her hair, head position and size, nightdress, curled right arm, light). Change ONLY her mouth and eyebrows a little: the mouth corners turned further down, lips pressed, the right corner (picture-left) lower and slack; inner ends of the eyebrows pinched up a little more. Eyes unchanged, still open looking to the right. Deeper quiet sadness, held in, not crying. Eyes dry, no tears, no wet streaks or shine on the cheeks.",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v3/T1.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v3/T-sad.png"
+  }
+ ]
+}

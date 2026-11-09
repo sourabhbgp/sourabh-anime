@@ -1,0 +1,292 @@
+{
+ "version": "S1-L1",
+ "file": "audio-s1-light/mix-S1-L1.wav",
+ "sr": 48000,
+ "dur": 22.89,
+ "frame0": "audio sample 0 = picture frame 0",
+ "note": "seconds from the first sample; word onsets +-0.02 s",
+ "events": [
+  {
+   "t": 0.0,
+   "what": "crane: street outside (birds, far traffic)"
+  },
+  {
+   "t": 0.18,
+   "what": "b1 start: BETA: Khana kyun nahi kha rahi ho aap? Dawai bhi khaani hai!"
+  },
+  {
+   "t": 1.2,
+   "what": "glass sweep starts (street dulls, his voice opens up): dive 1.2 to 1.8"
+  },
+  {
+   "t": 1.8,
+   "what": "dive lands: full room, b1 fully close; street fades out by 3.3"
+  },
+  {
+   "t": 2.46,
+   "what": "b1 end"
+  },
+  {
+   "t": 3.96,
+   "what": "pat 1 of 4 (her hand on the sheet at his hip)"
+  },
+  {
+   "t": 4.21,
+   "what": "m1 start: MUMMY \"Be.. be.. bai.. bai..\""
+  },
+  {
+   "t": 4.56,
+   "what": "pat 2 of 4 (her hand on the sheet at his hip)"
+  },
+  {
+   "t": 5.23,
+   "what": "pat 3 of 4 (her hand on the sheet at his hip)"
+  },
+  {
+   "t": 5.96,
+   "what": "pat 4 of 4 (her hand on the sheet at his hip)"
+  },
+  {
+   "t": 6.7,
+   "what": "m1 second \"bai\" starts"
+  },
+  {
+   "t": 6.8,
+   "what": "m1 voice starts fading under him (b2 first word)"
+  },
+  {
+   "t": 6.8,
+   "what": "b2 start: BETA: Ab kya chahiye aapko? Kya be-be, kya bol rahi ho? Kuch samajh nahi aa raha!"
+  },
+  {
+   "t": 6.95,
+   "what": "m1 end: her voice gone (cut off mid \"bai\")"
+  },
+  {
+   "t": 9.82,
+   "what": "b2 \"Kuch samajh nahi aa raha!\" starts (Kuch)"
+  },
+  {
+   "t": 9.95,
+   "what": "b2 \"samajh\""
+  },
+  {
+   "t": 10.54,
+   "what": "b2 \"raha!\""
+  },
+  {
+   "t": 10.76,
+   "what": "b2 end"
+  },
+  {
+   "t": 10.81,
+   "what": "flinch: her sharp intake of breath (0.3 s)"
+  },
+  {
+   "t": 10.84,
+   "what": "flinch: sheet rustle (to ~11.14)"
+  },
+  {
+   "t": 10.9,
+   "what": "flinch: tiny bed-frame creak"
+  },
+  {
+   "t": 12.01,
+   "what": "b4 start: BETA: Kuch chahiye toh ye button dabao. Nurse didi aa jayengi."
+  },
+  {
+   "t": 12.68,
+   "what": "b4 \"ye button\""
+  },
+  {
+   "t": 12.84,
+   "what": "button click (his finger presses the button into her palm)"
+  },
+  {
+   "t": 14.5,
+   "what": "b4 end"
+  },
+  {
+   "t": 18.05,
+   "what": "door: soft handle latch"
+  },
+  {
+   "t": 18.19,
+   "what": "door: soft creak as he pulls it wider and goes (to ~18.65)"
+  },
+  {
+   "t": 18.79,
+   "what": "he is gone (empty doorway)"
+  },
+  {
+   "t": 18.79,
+   "what": "music in: \"In This Moment\" starts, fade in 3 s (audible ~19.4, full 21.79)"
+  },
+  {
+   "t": 19.64,
+   "what": "lone pat 1 (fist with the button, dull)"
+  },
+  {
+   "t": 20.74,
+   "what": "lone pat 2 (weaker)"
+  },
+  {
+   "t": 22.09,
+   "what": "end fade starts (standalone only; music carries into Scene 4)"
+  },
+  {
+   "t": 22.89,
+   "what": "end"
+  }
+ ],
+ "words": {
+  "b1": [
+   {
+    "word": "Khana",
+    "t": 0.18
+   },
+   {
+    "word": "kyun",
+    "t": 0.51
+   },
+   {
+    "word": "nahi",
+    "t": 0.73
+   },
+   {
+    "word": "kha rahi ho",
+    "t": 0.81
+   },
+   {
+    "word": "aap?",
+    "t": 1.19
+   },
+   {
+    "word": "Dawai",
+    "t": 1.57
+   },
+   {
+    "word": "bhi",
+    "t": 1.89
+   },
+   {
+    "word": "khaani hai!",
+    "t": 2.01
+   }
+  ],
+  "m1": [
+   {
+    "word": "Be..",
+    "t": 4.21
+   },
+   {
+    "word": "be..",
+    "t": 4.66
+   },
+   {
+    "word": "bai..",
+    "t": 5.39
+   },
+   {
+    "word": "ba- (second bai, cut off)",
+    "t": 6.7
+   }
+  ],
+  "b2": [
+   {
+    "word": "Ab",
+    "t": 6.8
+   },
+   {
+    "word": "kya",
+    "t": 7.03
+   },
+   {
+    "word": "chahiye",
+    "t": 7.29
+   },
+   {
+    "word": "aapko?",
+    "t": 7.56
+   },
+   {
+    "word": "Kya",
+    "t": 8.27
+   },
+   {
+    "word": "be-be,",
+    "t": 8.44
+   },
+   {
+    "word": "kya",
+    "t": 8.92
+   },
+   {
+    "word": "bol",
+    "t": 9.15
+   },
+   {
+    "word": "rahi ho?",
+    "t": 9.3
+   },
+   {
+    "word": "Kuch",
+    "t": 9.82
+   },
+   {
+    "word": "samajh",
+    "t": 9.95
+   },
+   {
+    "word": "nahi",
+    "t": 10.26
+   },
+   {
+    "word": "aa",
+    "t": 10.44
+   },
+   {
+    "word": "raha!",
+    "t": 10.54
+   }
+  ],
+  "b4": [
+   {
+    "word": "Kuch",
+    "t": 12.01
+   },
+   {
+    "word": "chahiye",
+    "t": 12.16
+   },
+   {
+    "word": "toh",
+    "t": 12.48
+   },
+   {
+    "word": "ye",
+    "t": 12.68
+   },
+   {
+    "word": "button",
+    "t": 12.84
+   },
+   {
+    "word": "dabao.",
+    "t": 13.06
+   },
+   {
+    "word": "Nurse",
+    "t": 13.58
+   },
+   {
+    "word": "didi",
+    "t": 13.82
+   },
+   {
+    "word": "aa jayengi.",
+    "t": 14.08
+   }
+  ]
+ }
+}

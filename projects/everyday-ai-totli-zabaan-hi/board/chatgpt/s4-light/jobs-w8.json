@@ -1,0 +1,33 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "JUG",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/JUG.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/N-MASTER.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/BELL-A.png"
+   ],
+   "prompt": "Edit image 1 in place: keep the over-the-shoulder camera, framing, the back of her head and hair at the left, the window, curtain, picture, lamp, bedside table, the steel water jug beside the lamp, the bed rail, the chair, the night light and the drawing style exactly the same. Change only her arm: her RIGHT arm, the paralysed one, is now curled still against her chest exactly as in images 2 and 3 (forearm bent up across her chest, the hand loosely closed near her breastbone), so from this view we see only her shoulder and upper arm in the lavender floral sleeve tucked in at the lower left, close to her body. The pink blanket in front of the jug, between her and the bedside table, is now EMPTY: no arm, no hand lying on it, just the smooth pink blanket and the rail, and beyond them the jug about one metre away, clearly out of her reach. Her left hand is not in frame. No phone charger, no phone, no other plug in any socket, no clock, no text.",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/JUG.png"
+  },
+  {
+   "id": "PLUG",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/PLUG.png"
+   ],
+   "prompt": "Edit image 1 in place: keep the tall high-angle framing for a tilt down the cord, the bed, blanket, white metal rail, the clip on the rail, the bedside table, the lamp, the floor tiles, the bed wheel, the white plug lying on the tiles and the empty low wall socket by the table leg exactly the same. Change only: remove the woman's hand and arm and sleeve completely; the top of the frame shows only the pink blanket and the rail. The white call button with its red centre hangs freely on its grey coiled cord just below the rail, dangling in the air, not resting on anything, and the coiled cord runs from the edge of the bed over the rail, through the button, straight down beside the rail and the bed leg to the plug on the tiles. The socket stays clearly EMPTY. Nobody in frame, no hands. No phone charger, no other cables, no text.",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/PLUG.png"
+  },
+  {
+   "id": "FEET-A",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/FEET-A.png"
+   ],
+   "prompt": "Edit image 1 in place: keep the camera, the point of view from her chest looking down the bed, the foot rail, the room, the fan, the open door with the black corridor at the right, the night lamp light from behind at the left and the drawing style exactly the same. Make her struggle clearly visible at phone size: her LEFT knee (on the LEFT side of the picture, since we look down her own body) is bent and pushed HIGH up under the pink blanket, a tall sharp tent of blanket; the blanket is dragged and bunched toward the camera in deep diagonal creases running from that knee to the lower-left corner, where her left hand (lavender floral sleeve at the wrist, one complete hand, five fingers) enters from the lower-left edge of the frame and grips a fistful of blanket, pulling it. Her RIGHT leg (the RIGHT side of the picture) lies completely flat and dead, the blanket smooth over it, the right foot a small still bump at the foot rail. No people other than her hand, no text. No phone charger, no phone, no other plug in any socket, no clock, no text.",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/FEET-A.png"
+  }
+ ]
+}

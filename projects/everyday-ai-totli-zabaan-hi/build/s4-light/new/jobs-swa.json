@@ -1,0 +1,25 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "SWA-1",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/SWALLOW-A.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/SWALLOW-B.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/build/s4-light/new/SWA-1.png",
+   "prompt": "Edit image 1 in place, keep EVERYTHING identical, pixel for pixel where nothing changes: camera, framing, room, lamp, jug, window, pillow, blanket, light, her head in exactly the same position and angle, her hair, ear, earring, eyebrows, her shut eyes, her face, her nightdress and its flower pattern, her curled right arm and fist at her chest. Change ONLY her left hand and forearm: the tablet is gone from her fingers (it is in her mouth); her lips are now closed and pressed together. Her left hand has come down from her mouth and is halfway down, at the height of her collarbone, fingers loose and relaxed, moving down toward the blanket. Five fingers, one thumb. Eyes dry, no tears. No text."
+  },
+  {
+   "id": "SWA-2",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/SWALLOW-A.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/SWALLOW-B.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/build/s4-light/new/SWA-2.png",
+   "prompt": "Edit image 1 in place, keep EVERYTHING identical, pixel for pixel where nothing changes: camera, framing, room, lamp, jug, window, pillow, blanket, light, her head in exactly the same position and angle, her hair, ear, earring, eyebrows, her shut eyes, her face, her nightdress and its flower pattern, her curled right arm and fist at her chest. Change ONLY her left hand and forearm: the tablet is gone from her fingers (it is in her mouth); her lips are now closed and pressed together. Her left hand has come all the way down and rests limp on the pink blanket at the bottom right of the frame, palm down, fingers loose, placed like the hand on the blanket in image 2. Five fingers, one thumb. Eyes dry, no tears. No text."
+  }
+ ]
+}
