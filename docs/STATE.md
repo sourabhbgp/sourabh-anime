@@ -1,8 +1,9 @@
 # State
 
-## 2026-11-09 (evening): reel eight short version POSTED (DfhYOhANsIk, 2:29.7); Facebook/YouTube on hold
+## 2026-11-09 (night): reel eight CLOSED and merged to main
 
-- **Read `projects/everyday-ai-totli-zabaan-hi/HANDOFF.md` first.** Next: read the first hours' numbers (reel-analytics), then Sourabh decides Facebook/YouTube; then close the reel (delete list, media to HF, learnings into skills, merge to main).
+- Live: Instagram DfhYOhANsIk, YouTube shorts/nP46QtPdP6Y (public), Facebook posted by Sourabh. Next: read the numbers tomorrow (reel-analytics skill), add a reading to docs/analytics.md; then the next reel on a new branch.
+- Closed: 70.6 GB of drafts deleted; the 968-file keep set (4.4 GB) is on HF (`media.py pull projects/everyday-ai-totli-zabaan-hi` brings it back); learnings folded into the skills. Quotas: Codex 98% (resets Thu 2026-11-12); Anthropic API Console spending limit reached (resets 2026-12-01 unless raised).
 
 ## 2026-11-09 (morning): reel eight session closed; FINAL5 saved (2:46); next = a new ~2:00-2:10 version after his feedback
 
