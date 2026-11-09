@@ -1,5 +1,9 @@
 # State
 
+## 2026-11-09 (morning): reel eight session closed; FINAL5 saved (2:46); next = a new ~2:00-2:10 version after his feedback
+
+- **Read `projects/everyday-ai-totli-zabaan-hi/HANDOFF.md` first.** He gives feedback first; analyse FINAL5, tell him what you see, then plan.
+
 ## 2026-11-08: session closed; image generation moved to Codex (`scripts/codex_image.py`); Scenes 1, 2, 4 next, after his talk
 
 - **Read `projects/everyday-ai-totli-zabaan-hi/HANDOFF.md` first.** He wants to discuss a few things before the redo starts. Codex weekly limit 91% (plan `prolite`), resets Thu 2026-11-12.

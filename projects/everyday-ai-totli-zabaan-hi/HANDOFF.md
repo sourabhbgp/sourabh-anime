@@ -1,3 +1,16 @@
+# Reel eight: READ THIS FIRST (2026-11-09 morning, session closed)
+**Saved final of this round: `render/film-FINAL5.mp4` (2:45.97, -15.3 LUFS, TP -1.2).** Cut list `render/FINAL5-EDL.md`; built from FINAL4 (= `render/s1s2s4-old-J5.mp4` 0 to 90.027 + FINAL3 from 93.333). Keep it as a final version.
+**Next session (his plan):** he wants a NEW, shorter version, about 2:00 to 2:10, "completely different". He gives his feedback first: 1) analyse FINAL5 yourself first (watch, taste and QA reports below), 2) tell him what you see, 3) take his full feedback, 4) only then plan the new version. Do not start cutting before his talk.
+**What changed this session (all approved by him):**
+- Scenes 1+2: the OLD Scene 1 redrawn at full quality (old frames were 2x2 cells blown up), his hair black, sadder mother faces, look/earbud beat, lip sync, Scene 2 shortened to 5.6 s (reach, close face, back). Frames `board/chatgpt/s1-polish/`, `s2-polish/`; build `build/s1redo/make_s1p.py` (render P10). Opening: crane down through the canopy into the window as a J-cut (`board/DIRECTOR-OPENING.md`, `render/OPENING-NOTES.md`, `build/s1redo/opening/`). Music Scenes 1+2: In This Moment (version A, swells like FINAL3 2:26).
+- Scene 4: the OLD Scene 4 polished (same frames, faces, order; sharper, no ghost dissolves, in-betweens, no smile at the end). Voice glitch at old 1:22 fixed by spacing her stutter starts ("slower", `media/voice/s4/v3-fix2/`), 1:19 echo fixed. Build `build/s4redo/make_s4old.py`, `make_s4o3.py`; audio `audio-s4-old/` (J3 wav).
+- Rejected this session: a from-scratch Scene 1 (R1/R2) and a re-staged short Scene 4 (S4P2), T1 taste version (cold open etc.). Lesson: polish, do not restage.
+- New method saved: the "GIF approach" (reel-art skill section; `lab/gif-test/`). Use only when he says so.
+**Reviews of FINAL4:** QA PASS (`review/qa-FINAL4.md`); taste 6.5/10 (`review/taste-FINAL4.md`: hook too mild, middle repeats, his return unexplained, his drawing style changes at Scene 5). Scenes 5-8 alone scored 7 (`review/taste-s5-s8-FINAL3.md`); Scenes 1-4 scored 6 (`review/taste-s1s2s4-old-J1.md`).
+**Still open:** cover, caption (credits: In This Moment, Scott Buckley; Wounded, Kevin MacLeod; see `render/music-F/NOTES.md`), post file; LEARNINGS into skills at reel close. Codex weekly limit 94% (resets Thu 2026-11-12). API credit expires 2026-11-10.
+
+---
+
 # Reel eight: READ THIS FIRST (2026-11-08, session closed: image tool built, Scenes 1, 2, 4 not started)
 **Next session: Sourabh first discusses a few things, then the redo of Scenes 1, 2 and 4 starts.** Do not start it before his talk. Everything in the 2026-11-06 night block below still holds (what to redo, constraints, best film `render/film-FINAL3.mp4`).
 **New this session: images come from Codex, not Chrome.** `scripts/codex_image.py` (Codex built-in image_gen on his ChatGPT login, no browser): job list of prompt, refs (file paths), aspect (9:16 = 941x1672, 16:9 = 1672x941), out; runs as many as there are final jobs, at most 6 at once; `resume` + `edit_last` continues one image's chat for small fixes; log `codex-images.jsonl` beside the outputs. Rules: `reel-art` skill, section "How to generate: Codex, not Chrome". No size, quality or model controls, ~1.6 MP, ~50 s per image.

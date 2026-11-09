@@ -1,0 +1,64 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "C2",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-polish/C-travel2.png",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/build/up-s78/I7-socket.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-polish/A.png"
+   ],
+   "prompt": "Redraw image 1 as one TALL vertical picture for a slow tilt down, at night. Close framing on the side of the bed and the wall right beside it, like image 1: no ceiling, no window, no door, no other furniture; exactly ONE bedside table with ONE lamp at picture-right, partly cropped by the frame edge. TOP of the picture: the edge of the rose-pink blanket on top of the bed, with the white rectangular call button (red top) lying on it and a woman's LEFT hand resting beside it, fingers relaxed (only this one hand visible, five fingers, lavender-blue flowered short sleeve at the frame edge). The grey coiled cord leaves the button, goes over the grey metal bed side rail and hangs down beside the bed leg and wheel. BOTTOM: the cord ends in its grey plug lying loose on the tiled floor, and on the wall just above the floor, between the bed and the bedside table, the empty white wall socket with two holes (nothing plugged in), exactly as in image 1. One continuous cable from button to plug. LIGHT AND COLOUR from image 2: cool dim blue-violet night, the lamp the only warm light with a soft warm spill on the table top and the wall near it, the rest blue but readable. Same cel-anime style with ink outlines. No text. Vertical 9:16."
+  },
+  {
+   "id": "A-look-tray",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-polish/A-look-tray.png",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-polish/A.png"
+   ],
+   "prompt": "Edit image 1 in place. Keep the camera, framing, room, light, colours, her body, hair, clothes, blanket, tray and every object exactly identical, same head size and position. Change ONLY: her eyes and head: she looks DOWN at the tray (at the small steel bowl and the glass), eyelids lowered but iris visible, head tipped slightly down, mouth closed, quiet. Keep the stroke: the RIGHT side of her lower face weak (picture-left), right mouth corner lower and slack, eyes even. Her RIGHT arm stays curled and still against her chest; only her LEFT hand moves. Exactly two arms and two hands, five fingers on each hand. Eyes dry, no tears, no wet streaks or shine on the cheeks. No text. Vertical 9:16."
+  },
+  {
+   "id": "A-press1",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-polish/A-press1.png",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-polish/A.png"
+   ],
+   "prompt": "Edit image 1 in place. Keep the camera, framing, room, light, colours, her body, hair, clothes, blanket, tray and every object exactly identical, same head size and position. Change ONLY: her LEFT hand: it now presses the red button on the white call button with the index finger, the other fingers curled under, wrist resting on the blanket; her eyes look down at the button, brows slightly lifted, mouth closed, expectant. Keep the stroke: the RIGHT side of her lower face weak (picture-left), right mouth corner lower and slack, eyes even. Her RIGHT arm stays curled and still against her chest; only her LEFT hand moves. Exactly two arms and two hands, five fingers on each hand. Eyes dry, no tears, no wet streaks or shine on the cheeks. No text. Vertical 9:16."
+  },
+  {
+   "id": "D-closed",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-polish/D-closed.png",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-polish/D-call.png"
+   ],
+   "prompt": "Edit image 1 in place. Keep the camera, framing, room, light, colours, her body, hair, clothes, blanket, tray and every object exactly identical, same head size and position. Change ONLY: her mouth: lips CLOSED, relaxed, together (a true closed mouth, no teeth); everything else the same. Keep the stroke: the RIGHT side of her lower face weak (picture-left), right mouth corner lower and slack, eyes even. Her RIGHT arm stays curled and still against her chest; only her LEFT hand moves. Exactly two arms and two hands, five fingers on each hand. Eyes dry, no tears, no wet streaks or shine on the cheeks. No text. Vertical 9:16."
+  },
+  {
+   "id": "D-open",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-polish/D-open.png",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-polish/D-call.png"
+   ],
+   "prompt": "Edit image 1 in place. Keep the camera, framing, room, light, colours, her body, hair, clothes, blanket, tray and every object exactly identical, same head size and position. Change ONLY: her mouth: open on the sound 'be', lips parted with the jaw dropped a little, a small dark mouth opening, calling softly toward the door, brows up and together; everything else the same. Keep the stroke: the RIGHT side of her lower face weak (picture-left), right mouth corner lower and slack, eyes even. Her RIGHT arm stays curled and still against her chest; only her LEFT hand moves. Exactly two arms and two hands, five fingers on each hand. Eyes dry, no tears, no wet streaks or shine on the cheeks. No text. Vertical 9:16."
+  },
+  {
+   "id": "E-break",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-polish/E-break.png",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-polish/E-peak.png"
+   ],
+   "prompt": "Edit image 1 in place. Keep the camera, framing, room, light, colours, her body, hair, clothes, blanket, tray and every object exactly identical, same head size and position. Change ONLY: her face only: her chin trembles and puckers harder, lips pressed tight with corners pulled down, brows up and pulled together more, eyes looking down and filling with water (a wet shine along the lower lids only, NO tear on the cheek yet). Keep the stroke: the RIGHT side of her lower face weak (picture-left), right mouth corner lower and slack, eyes even. Her RIGHT arm stays curled and still against her chest; only her LEFT hand moves. Exactly two arms and two hands, five fingers on each hand. No tear running on the cheek, no streak. No text. Vertical 9:16."
+  },
+  {
+   "id": "E-cry",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-polish/E-cry.png",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-polish/E-peak.png"
+   ],
+   "prompt": "Edit image 1 in place. Keep the camera, framing, room, light, colours, her body, hair, clothes, blanket, tray and every object exactly identical, same head size and position. Change ONLY: her face only: she cries quietly: eyes squeezed half shut, brows up and together, one tear running down her cheek on the picture-right side, mouth open slightly with corners pulled down, chin quivering. Keep the stroke: the RIGHT side of her lower face weak (picture-left), right mouth corner lower and slack, eyes even. Her RIGHT arm stays curled and still against her chest; only her LEFT hand moves. Exactly two arms and two hands, five fingers on each hand. No text. Vertical 9:16."
+  }
+ ]
+}

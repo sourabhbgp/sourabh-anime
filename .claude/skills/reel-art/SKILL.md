@@ -72,6 +72,20 @@ Sourabh's method (2026-10-28 head turn; restated 2026-10-29 for a door lever, "u
 - The middle frames go by fast: lower quality there does not matter; the start and end keys must be clean. PROVEN (his words)
 - Default for every moving part (a lever press, a door, a head turn, a hand reaching), without being asked.
 
+### The "GIF approach" (Sourabh named it, 2026-11-09)
+When he says "GIF approach", or a move is too complex for the in-betweens above (ask him which approach for complex moves):
+1. In ChatGPT (agents Chrome, own tab group), upload our sharp keyframe and ask Images 2.6 for an animated GIF of only
+   the move, 16 frames, everything else still. The GIF is tiny (about 300 to 440 px) and redraws the room: it is only the
+   MOTION guide, never the picture.
+2. Split the GIF into frames; pick one clean cycle (8 to 12 drawings, drop duplicates); keep its timing.
+3. Per frame, Codex in-place edit of OUR plate: image 1 = our keyframe, image 2 = the GIF frame upscaled, "change ONLY the
+   hand, pose exactly as image 2". Paste only the moving region with ONE fixed feathered mask, so the room never moves.
+4. Play at the GIF's timing on our shot. PROVEN on the bed pat: the GIF's natural lift and finger follow-through at our
+   quality, zero change outside the mask (`lab/gif-test/REPORT.md`, `compare2.mp4`).
+- Cost about 10 images (about 1% of the weekly Codex limit) and 2 minutes per move.
+- Watch: small hand-shape flicker between drawings, the surface under the hand redrawn per frame, the hand landing about
+  40 px off its plate position (pin the position in the prompt; keep the surface from the plate).
+
 ## Uploads: never a wrong image
 
 - **Body proportion check on every panel with a person** (Sourabh 2026-11-03: pasted Mummy heads came out 30 to 40%

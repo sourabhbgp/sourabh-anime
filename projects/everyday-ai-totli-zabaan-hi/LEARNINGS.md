@@ -43,3 +43,14 @@
 - The prompt sets the shape but not the size (~1.6 MP fixed, 4K ignored); there is no model, quality or mask control, and edits are not faster.
 - Resuming the same Codex chat edits an image in place (only the asked change), which keeps one chat per scene for fixes.
 - The real limit is the plan's weekly quota, not speed: read used_percent before big batches.
+
+## 2026-11-08 night: Scene 1 redo to polish
+- He rejected the from-scratch Scene 1 (R1/R2) in favour of the OLD Scene 1 polished: his old shots, faces and finger release were right; the fault was quality (every old frame was a 466x832 2x2 cell blown up 3x) and his hair (reddish curly mop, not the black wavy hair of Scenes 5 to 8).
+- Fix that works: redraw each old frame as a full-size Codex frame from the old one as image 1 ("same moment, same faces, only resolution"), camera pulled back a little where needed, then in-between poses as edits of the new key. Faces stayed; drift between edits 0 to 2 px.
+- New beats he asked for: his look at the fallen pills then a turn to her (down, mid, at her), and a frame of him touching his earbud for "Haan bhai".
+- Mother's face drives the sadness: any hint of hope reads "a little happy" in a sad beat.
+- Music "explosion" at the Scene 4 cry means emotionally open and intimate, never drums, percussion or a full orchestra hit (Pathetique pick rejected). Arc: Scene 1 build, Scene 2 more build, Scene 4 the cry.
+- Codex resume cannot take both refs and edit_last: drop refs on resumed edits, or edit fresh with the frame as image 1.
+- "GIF approach" (named by Sourabh 2026-11-09): ChatGPT Images 2.6 GIF (16 frames) as the motion guide, each frame's moving part redrawn sharp by Codex on our plate and pasted with one fixed mask. Keeps the GIF's natural motion at our quality; ~10 images per move. Lab: lab/gif-test/. Use on request or for complex moves; fold into the anime-motion / reel-art skill at reel close.
+- Scene 4 re-staged short (40.5 s, one room) was rejected on 2026-11-09: 'feeling is not coming, the previous was better'. Same lesson as Scene 1: polish the approved scene, do not restage.
+- OPEN (Sourabh 2026-11-09): small sound echo at 1:19 in render/s1s2s4-old-J2.mp4 (Scene 4 cry); fix at the end.

@@ -1,0 +1,292 @@
+{
+ "audio_seams_note": "Each audio seam sits within 0.3 s of its picture cut (cuts[].used vs cuts[].edl), always the same length, so every time outside the seams maps exactly as the EDL says.",
+ "note": "T1 audio. Measured only; nobody has heard it yet. J2 = audio-s4-old/joined-S1S2S4.wav time (= render/s1s2s4-old-J2.mp4).",
+ "length_s": 85.247,
+ "I_lufs": -16.0,
+ "true_peak_dbtp": -1.19,
+ "gain_db": 0.52,
+ "cold_open": {
+  "t1": [
+   0.0,
+   2.7
+  ],
+  "events_t1": {
+   "fingers": 0.55,
+   "press_click": 0.8,
+   "release": 1.2,
+   "breath": 1.85,
+   "black": [
+    2.5,
+    2.7
+   ]
+  },
+  "note": "T1 0.0 to 2.5 night, 2.5 to 2.7 near silence, J2 0.0 at T1 2.7"
+ },
+ "cuts": [
+  {
+   "id": "a",
+   "edl": [
+    42.8,
+    44.3
+   ],
+   "used": [
+    42.95,
+    44.45
+   ],
+   "shift": 0.15,
+   "chroma_match": 0.599,
+   "wave_corr": 0.155,
+   "level_step_db": 0.5,
+   "xfade_s": 0.6
+  },
+  {
+   "id": "b",
+   "edl": [
+    46.733,
+    48.013
+   ],
+   "used": [
+    47.033,
+    48.313
+   ],
+   "shift": 0.3,
+   "chroma_match": 0.974,
+   "wave_corr": -0.173,
+   "level_step_db": 2.5,
+   "xfade_s": 0.25
+  },
+  {
+   "id": "c",
+   "edl": [
+    57.833,
+    59.133
+   ],
+   "used": [
+    57.593,
+    58.893
+   ],
+   "shift": -0.24,
+   "chroma_match": 0.746,
+   "wave_corr": 0.332,
+   "level_step_db": 0.4,
+   "xfade_s": 0.6
+  },
+  {
+   "id": "d1",
+   "edl": [
+    60.0,
+    60.8
+   ],
+   "used": [
+    59.81,
+    60.61
+   ],
+   "shift": -0.19,
+   "chroma_match": 0.983,
+   "wave_corr": 0.842,
+   "level_step_db": 2.2,
+   "xfade_s": 0.25
+  },
+  {
+   "id": "d2",
+   "edl": [
+    70.4,
+    70.9
+   ],
+   "used": [
+    70.3,
+    70.8
+   ],
+   "shift": -0.1,
+   "chroma_match": 0.965,
+   "wave_corr": 0.1,
+   "level_step_db": 0.1,
+   "xfade_s": 0.25
+  },
+  {
+   "id": "e",
+   "edl": [
+    85.25,
+    87.35
+   ],
+   "used": [
+    85.29,
+    87.39
+   ],
+   "shift": 0.04,
+   "chroma_match": 0.959,
+   "wave_corr": -0.41,
+   "level_step_db": 8.3,
+   "xfade_s": 1.0
+  },
+  {
+   "id": "f",
+   "edl": [
+    89.63,
+    91.23
+   ],
+   "used": [
+    89.33,
+    90.93
+   ],
+   "shift": -0.3,
+   "chroma_match": 0.994,
+   "wave_corr": 0.015,
+   "level_step_db": 1.4,
+   "xfade_s": 0.25
+  }
+ ],
+ "map_pieces": [
+  {
+   "j2": [
+    0.0,
+    42.95
+   ],
+   "t1_minus_j2": 2.7,
+   "t1": [
+    2.7,
+    45.65
+   ]
+  },
+  {
+   "j2": [
+    44.45,
+    47.033
+   ],
+   "t1_minus_j2": 1.2,
+   "t1": [
+    45.65,
+    48.233
+   ]
+  },
+  {
+   "j2": [
+    48.313,
+    57.593
+   ],
+   "t1_minus_j2": -0.08,
+   "t1": [
+    48.233,
+    57.513
+   ]
+  },
+  {
+   "j2": [
+    58.893,
+    59.81
+   ],
+   "t1_minus_j2": -1.38,
+   "t1": [
+    57.513,
+    58.43
+   ]
+  },
+  {
+   "j2": [
+    60.61,
+    70.3
+   ],
+   "t1_minus_j2": -2.18,
+   "t1": [
+    58.43,
+    68.12
+   ]
+  },
+  {
+   "j2": [
+    70.8,
+    85.29
+   ],
+   "t1_minus_j2": -2.68,
+   "t1": [
+    68.12,
+    82.61
+   ]
+  },
+  {
+   "j2": [
+    87.39,
+    89.33
+   ],
+   "t1_minus_j2": -4.78,
+   "t1": [
+    82.61,
+    84.55
+   ]
+  },
+  {
+   "j2": [
+    90.93,
+    91.627
+   ],
+   "t1_minus_j2": -6.38,
+   "t1": [
+    84.55,
+    85.247
+   ]
+  }
+ ],
+ "landmarks": {
+  "scene1 start": {
+   "j2": 0.0,
+   "t1": 2.7
+  },
+  "plug pop": {
+   "j2": 30.9,
+   "t1": 33.6
+  },
+  "scene4 start": {
+   "j2": 42.1,
+   "t1": 44.8
+  },
+  "MED start": {
+   "j2": 45.1,
+   "t1": 46.3
+  },
+  "insertion (cry hold) start": {
+   "j2": 79.2966,
+   "t1": 76.617
+  },
+  "press 1, dry plastic, no bell": {
+   "j2": 52.333,
+   "t1": 52.253
+  },
+  "press 2, harder": {
+   "j2": 54.633,
+   "t1": 54.553
+  },
+  "breath in before the call": {
+   "j2": 65.493,
+   "t1": 63.313
+  },
+  "call": {
+   "j2": 66.033,
+   "t1": 63.853
+  },
+  "swallow": {
+   "j2": 72.617,
+   "t1": 69.937
+  },
+  "new peak (v3-fix2 slower): cry 1": {
+   "j2": 75.935,
+   "t1": 73.255
+  },
+  "new peak (v3-fix2 slower): word \"Be\"": {
+   "j2": 81.515,
+   "t1": 78.835
+  },
+  "new peak (v3-fix2 slower): \"...ta\"": {
+   "j2": 84.485,
+   "t1": 81.805
+  },
+  "new peak (v3-fix2 slower): peak take ends": {
+   "j2": 85.1,
+   "t1": 82.42
+  },
+  "soft exhausted breath out (lieback-K1), replaces the smile b": {
+   "j2": 87.58,
+   "t1": 82.8
+  }
+ },
+ "echo_fix": "J2 79.3 to 80.4 replayed the last 1.13 s of the music and room (the bed insertion), and a residue of the old cry; now the old peak comes out with the exact voices stem and the 1.13 s is a pitch-kept 16 % stretch of the bed under old peak file 1.0 to 8.0 s."
+}
