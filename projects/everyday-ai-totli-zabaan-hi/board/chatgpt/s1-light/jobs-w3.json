@@ -1,0 +1,34 @@
+{
+ "defaults": {
+  "aspect": "3:2"
+ },
+ "jobs": [
+  {
+   "id": "ib-lift",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/ib/ib-lift.png",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/ib/S-G0-face.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/ib/S-G1-face.png"
+   ],
+   "prompt": "Image 1 is the START frame and image 2 is the END frame of one short animated move of the same woman in the same shot. Draw the 6 in-between drawings in order, in ONE image, as a 3x2 grid of equal square cells (thin white gutters, no text, no numbers), read left to right, top row first. Every cell is exactly the same crop, framing, room, light, hair, pillow, nightdress and drawing style as images 1 and 2; nothing else moves. Only her eyes, eyelids, brows, head and mouth change: her eyes slowly lift from looking down at the blanket to looking up at her son beside the bed, the upper lids rise, the brows lift gently, the head rises a little off the pillow, and the tiny timid hope at one mouth corner appears only in the last two cells. Even, gradual steps from image 1 to image 2, eased: small changes at the start and the end, bigger in the middle. Same face and age in every cell. Eyes dry, no tears."
+  },
+  {
+   "id": "ib-fade",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/ib/ib-fade.png",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/ib/S-G1-face.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/ib/S-G3-face.png"
+   ],
+   "prompt": "Image 1 is the START frame and image 2 is the END frame of one short animated move of the same woman in the same shot. Draw the 6 in-between drawings in order, in ONE image, as a 3x2 grid of equal square cells (thin white gutters, no text, no numbers), read left to right, top row first. Every cell is exactly the same crop, framing, room, light, hair, pillow, nightdress and drawing style as images 1 and 2; nothing else moves. Only her mouth and brows change, her gaze stays up on her son: the tiny timid hope at her mouth corner slowly drains away, the mouth corners sink to slightly down, and the inner brows slowly pinch up and together into hurt. Even, gradual steps from image 1 to image 2, eased: small changes at the start and the end, bigger in the middle. Same face and age in every cell. Eyes dry, no tears."
+  },
+  {
+   "id": "ib-open",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/ib/ib-open.png",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/ib/S-H2-face.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/ib/S-H1-face.png"
+   ],
+   "prompt": "Image 1 is the START frame and image 2 is the END frame of one short animated move of the same woman in the same shot. Draw the 6 in-between drawings in order, in ONE image, as a 3x2 grid of equal square cells (thin white gutters, no text, no numbers), read left to right, top row first. Every cell is exactly the same crop, framing, room, light, hair, pillow, nightdress and drawing style as images 1 and 2; nothing else moves. After a hard flinch blink: her tightly shut eyes slowly loosen and open, already looking down, the wince in the brows relaxes into quiet hurt, her chin and shoulders slowly sink back down; the head size and position move gradually from image 1 to image 2. Even, gradual steps from image 1 to image 2, eased: small changes at the start and the end, bigger in the middle. Same face and age in every cell. Eyes dry, no tears."
+  }
+ ]
+}

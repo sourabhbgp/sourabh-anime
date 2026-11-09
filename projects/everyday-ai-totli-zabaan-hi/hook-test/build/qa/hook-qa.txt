@@ -1,0 +1,19 @@
+frames 396 | black [] | white [] | flash []
+identical-to-previous frames: 33
+background S1-04 {'p999_change_outside_layers': 3.0, 'at': 149, 'outside_pct': np.float64(73.3), 'note': ''}
+background S1-04b {'p999_change_outside_layers': 216.0, 'at': 180, 'outside_pct': np.float64(69.2), 'note': 'S1-04b pushes in (camera move), so its number includes the push'}
+background S1-05 {'p999_change_outside_layers': 3.0, 'at': 185, 'outside_pct': np.float64(64.6), 'note': ''}
+background S1-06 {'p999_change_outside_layers': 3.0, 'at': 199, 'outside_pct': np.float64(70.4), 'note': ''}
+background S1-07 {'p999_change_outside_layers': 2.0, 'at': 214, 'outside_pct': np.float64(87.4), 'note': ''}
+background S1-08 {'p999_change_outside_layers': 2.0, 'at': 314, 'outside_pct': np.float64(79.0), 'note': ''}
+background S1-09 {'p999_change_outside_layers': 3.0, 'at': 351, 'outside_pct': np.float64(86.5), 'note': ''}
+S1-01: cut-in diff 0.0, mean 16.02, biggest steps [(43, 22.62), (44, 22.51), (40, 22.28)]
+S1-02: cut-in diff 22.6, mean 19.83, biggest steps [(53, 24.44), (56, 24.12), (57, 24.03)]
+S1-03: cut-in diff 2.5, mean 1.21, biggest steps [(90, 2.91), (105, 2.83), (99, 2.13)]
+S1-04: cut-in diff 44.4, mean 1.70, biggest steps [(136, 6.53), (143, 6.53), (133, 6.52)]
+S1-04b: cut-in diff 7.2, mean 1.80, biggest steps [(152, 7.66), (156, 7.28), (161, 5.7)]
+S1-05: cut-in diff 12.4, mean 2.06, biggest steps [(195, 8.71), (193, 8.45), (191, 3.3)]
+S1-06: cut-in diff 8.4, mean 2.19, biggest steps [(200, 8.53), (202, 6.06), (204, 5.64)]
+S1-07: cut-in diff 42.2, mean 0.06, biggest steps [(295, 1.65), (297, 1.55), (300, 1.43)]
+S1-08: cut-in diff 38.9, mean 0.34, biggest steps [(317, 3.19), (311, 2.49), (314, 2.16)]
+S1-09: cut-in diff 0.0, mean 0.05, biggest steps [(349, 2.51), (342, 0.11), (380, 0.1)]

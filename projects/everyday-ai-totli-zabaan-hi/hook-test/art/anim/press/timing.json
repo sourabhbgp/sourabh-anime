@@ -1,0 +1,52 @@
+{
+ "part": "press",
+ "cut": "S1-06",
+ "fps": 30,
+ "plate": "../work/plateD.png",
+ "crop_916": [
+  80,
+  0,
+  944,
+  1536
+ ],
+ "chart": "plan: K1 2, q1 2, q2 2, K2 4, q3 2, K2 3 = 15. Used: K1 2, m1 2, q1 2, q1b 2, q2 2, contact 2 (CLICK on this drawing), K2 3 = 15",
+ "drawings": [
+  {
+   "file": "01.png",
+   "id": "K1 S1-05",
+   "frames": 2
+  },
+  {
+   "file": "02.png",
+   "id": "m1 (sheet D4)",
+   "frames": 2
+  },
+  {
+   "file": "03.png",
+   "id": "q1 a quarter",
+   "frames": 2
+  },
+  {
+   "file": "04.png",
+   "id": "q1b half",
+   "frames": 2
+  },
+  {
+   "file": "05.png",
+   "id": "q2 three quarters",
+   "frames": 2
+  },
+  {
+   "file": "06.png",
+   "id": "contact (CLICK)",
+   "frames": 2
+  },
+  {
+   "file": "07.png",
+   "id": "K2 S1-06",
+   "frames": 3
+  }
+ ],
+ "total_frames": 15,
+ "notes": "Sheets D3 (https://chatgpt.com/c/6ae89bdc-e85c-83ee-9a3b-035d13f681aa) and D4 (https://chatgpt.com/c/6ae8a049-9590-83ee-aa17-a0b720f9e285, the middle between S1-05 and D3 cell 1; its cell 2 used). Masked S1-05 crop: his hand, handset and cord greyed out, her hand kept. plateD = plateB + her hand from S1-05 (her hand does not move in this cut). q3 (cord swing) dropped."
+}

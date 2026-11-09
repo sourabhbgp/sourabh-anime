@@ -1,0 +1,99 @@
+{
+ "note": "Measured only. Nobody has heard this mix.",
+ "gain_db": 3.6,
+ "chain_vs_final_before_join_dB": -29.1,
+ "S1S2_bit_exact": true,
+ "S1S2_after_write_max_diff_dB": -240.0,
+ "join_step": 0.003286,
+ "join_natural_step_p999": 0.006663,
+ "whole": {
+  "I": -17.7,
+  "tp": -2.5,
+  "smax": -11.6,
+  "LRA": 12.4
+ },
+ "S1S2": {
+  "I": -15.0,
+  "tp": -2.5,
+  "smax": -11.6,
+  "LRA": 16.6
+ },
+ "S4": {
+  "I": -19.4,
+  "tp": -2.5,
+  "smax": -14.3,
+  "LRA": 8.4
+ },
+ "S5": {
+  "I": -23.6,
+  "tp": -2.5,
+  "smax": -21.7,
+  "LRA": 3.9
+ },
+ "after_aac": {
+  "I": -17.7,
+  "tp": -2.3,
+  "smax": -11.6,
+  "LRA": 12.4
+ },
+ "mono_corr": 0.8,
+ "phone_abs_LUFS": {
+  "click_hard": -27.9,
+  "click_soft": -32.1,
+  "thud": -23.8,
+  "full_click_hard": -25.7,
+  "full_thud": -21.6,
+  "speech_m1_S1": -25.2,
+  "beta": -24.7,
+  "club_near_window": -30.8,
+  "hall_after_impact": -38.7,
+  "door_hold_after_cut": -32.1,
+  "scene5_end": -37.3
+ },
+ "club_over_rest_phone_near_dB": 5.1,
+ "lag_chain_vs_final_samples": 0,
+ "lag_new_part_vs_mix_samples": 48,
+ "worst_diff_at_s": 8.33,
+ "diff_last_second_dB": -48.3,
+ "club_pulse_alone": {
+  "lag_s": 0.5,
+  "strength": 0.24
+ },
+ "ast_phone_N5_02": [
+  [
+   "Music",
+   0.41
+  ],
+  [
+   "Musical instrument",
+   0.1
+  ],
+  [
+   "Speech",
+   0.06
+  ],
+  [
+   "Boing",
+   0.05
+  ]
+ ],
+ "club_after_cut_dBFS": -240.0,
+ "ast_phone_no_club": [
+  [
+   "Music",
+   0.36
+  ],
+  [
+   "Frog",
+   0.15
+  ],
+  [
+   "Croak",
+   0.13
+  ],
+  [
+   "Piano",
+   0.05
+  ]
+ ]
+}

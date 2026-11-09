@@ -1,0 +1,26 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "L-M1",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/L-M1.png",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/L-M.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/s1-light/refs/MUM-FACE-REF-S8-06.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s7-final/S7-04a-sits.png"
+   ],
+   "prompt": "Edit image 1 in place: keep everything identical (room, fan, window, lamp, bed, tray with plate, glass and tablet strip, both people's positions, sizes, poses, clothes, backpack, phone, light and camera) and change ONLY the two faces and the curtain pattern. The curtain: large red flowers on cream, as in image 2. The woman: eyes clearly open and lowered, looking down at her own hand on the blanket, upper lids heavy but the iris and a little white of each eye visible, inner ends of the eyebrows lifted slightly, lips pressed together, no smile, head turned a little away from him toward the window; she is awake and ashamed, not sleeping. Her face, age and skin as image 2: about 45 to 48, round soft face, smooth forehead, only fine lines, realistic eye size, dark circles. Eyes dry, no tears. The young man: same face and hair as image 3, eyes looking down and to the left at her face, eyebrows drawn together and slightly lowered, mouth open mid-word in a loud impatient complaint, chin slightly up; annoyed and in a hurry, not sad, no pointing. Do not make him bigger. No text."
+  },
+  {
+   "id": "L-C1",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/L-C1.png",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/L-C.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/L-M.png"
+   ],
+   "prompt": "Edit image 1 in place: keep everything identical (him, his face, pose, phone, clothes, backpack, the woman's head and pillow in the lower left, room, light, camera, crop) and change ONLY this: add the wooden over-bed tray from image 2 standing over the bed at the lower right, cropped by the right edge, with the steel plate (rice, two rotis, small dal bowl), the steel glass and the tablet strip. It sits below his hands and does not cover his hands, phone or face. Keep his single white earbud in his ear. No text."
+  }
+ ]
+}

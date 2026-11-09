@@ -1,0 +1,96 @@
+{
+ "scene": "Reel 8, Scenes 7 and 8 with the narrator ending (scene78n)",
+ "t0_film": 136.9,
+ "total": 47.0,
+ "film_end": 183.9,
+ "identical_to_approved_until": 38.5,
+ "approved_mix": "audio-s7/scene78-mix.wav (39.5 s; frames and lines before 38.5 as scene78-timing.json)",
+ "narrator": {
+  "take": "N-short-1",
+  "src": "media/voice/s9/N-short-1.mp3",
+  "edited": "media/voice/s9/N-short-1-edit.wav",
+  "silence_cuts_take_seconds": [
+   [
+    2.03,
+    2.63
+   ],
+   [
+    4.62,
+    5.06
+   ],
+   [
+    6.29,
+    6.58
+   ]
+  ],
+  "speed_up": 1.08,
+  "pitch": "unchanged (rubberband R3 tempo)",
+  "spoken_s": 6.78,
+  "text": "Jab hum bol nahi paate the, Maa tab bhi samajh leti thi. Apno ko bhejiye, aur Sourabh ko follow kijiye.",
+  "start": 38.9,
+  "end": 45.68,
+  "film_start": 175.8,
+  "film_end": 182.58,
+  "sentence_1": [
+   38.91,
+   42.2
+  ],
+  "sentence_2": [
+   42.59,
+   45.68
+  ]
+ },
+ "picture": {
+  "wide_fully_in": 36.433,
+  "wide_to_window_dissolve": [
+   38.5,
+   39.5
+  ],
+  "window_fully_in_camera_outside": 39.5,
+  "window_to_house_dissolve": [
+   41.5,
+   42.5
+  ],
+  "house_fully_in": 42.5,
+  "fade_to_black": [
+   45.8,
+   47.0
+  ]
+ },
+ "picture_film": {
+  "wide_fully_in": 173.33,
+  "wide_to_window_dissolve": [
+   175.4,
+   176.4
+  ],
+  "window_fully_in_camera_outside": 176.4,
+  "window_to_house_dissolve": [
+   178.4,
+   179.4
+  ],
+  "house_fully_in": 179.4,
+  "fade_to_black": [
+   182.7,
+   183.9
+  ]
+ },
+ "music": {
+  "file": "music/v4/tracks/km-wounded.mp3",
+  "after_cut": "the strings piece (track 140.8 at t 18.0) hands over at 38.5 (0.8 s blend, beat to beat) from track 161.3 to 166.59 (12 beats on) and runs to 174.4; the old last chord (track 192.4 piece) crossfaded back into it 38.5-40.0; linear ritardando by rubberband time map, rate 1.00 at 38.5 to 0.825 at the fade; its held C (track 173.25) at the fade start",
+  "track_at": {
+   "38.5": 166.59,
+   "40.0": 168.063,
+   "42.2": 170.126,
+   "42.59": null,
+   "45.8": 173.25
+  },
+  "level_under_narrator_LUFS": -28.4,
+  "credit": "\"Wounded\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+ },
+ "room": {
+  "fan": "fan thins (low-pass 1.1 kHz) from 38.5 and is gone by the house",
+  "birds_old": "approved far birds out by 40.4",
+  "outside": "CC0 freesound 690626 (North India countryside birds) 19.5-29.3 s + 10.6-16.0 s (1 s crossfade), 180 Hz-8 kHz, -3 dB at 5 kHz, -47 LUFS before the +2.2 dB master, in from 38.8, full by 40.8"
+ },
+ "note": "Measured only. Nobody has heard this mix."
+}

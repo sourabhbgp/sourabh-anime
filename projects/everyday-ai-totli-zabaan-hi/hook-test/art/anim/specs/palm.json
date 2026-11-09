@@ -1,0 +1,12 @@
+{"part":"palm","cut":"S1-05","plate":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/anim/work/plateB.png","roi":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/anim/work/excl-palmB.png","white_roi":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/anim/work/white-palm.png","mode":"skin","thr":30,
+"static_layers":[{"name":"handset-in-clip","path":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/anim/static/handset-in-clip.png","on":["01","02","03","04","05"]}],
+"chart":"p2 2, p3 2, p3b 2, p4 2, p5 2, p6 2, K S1-05 3 = 15",
+"drawings":[
+ {"id":"p2 roll starts","src":"cell:P/her","n":1,"outkey":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-04b-3.png","frames":2},
+ {"id":"p3 on its side","src":"cell:P/her","n":2,"outkey":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-04b-3.png","frames":2},
+ {"id":"p3b two thirds","src":"cell:P/her","n":3,"outkey":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-05.png","frames":2},
+ {"id":"p4 palm up","src":"cell:P/her","n":4,"outkey":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-05.png","frames":2},
+ {"id":"p5 his hand enters","src":"cell:P/her","n":5,"outkey":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-05.png","frames":2},
+ {"id":"p6 handset lifted","src":"cell:P/her","n":7,"outkey":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-05.png","white":true,"frames":2},
+ {"id":"K S1-05","src":"key:/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-05.png","frames":3}],
+"notes":"Sheet P (chat https://chatgpt.com/c/6ae88d88-262c-83e8-b838-0da43ba59c0d). Cell 6 rejected (two handsets: one pinched, one still in the clip). Cell 8 (= key) unused. handset-in-clip is a static layer on 01-05; from the pinch on, the handset is in the drawing."}

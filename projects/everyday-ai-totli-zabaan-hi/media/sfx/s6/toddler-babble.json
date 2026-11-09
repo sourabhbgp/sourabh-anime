@@ -1,0 +1,133 @@
+{
+ "source": "freesound 395198 'Baby babble.mp3' by bvaudio, CC0 (HQ preview)",
+ "versions": {
+  "1": {
+   "file": "toddler-babble-1.wav",
+   "dur": 2.03,
+   "cuts": [
+    {
+     "src": [
+      4.59,
+      4.68
+     ],
+     "at": 0.0,
+     "gain_db": -5,
+     "shift_st": 0,
+     "what": "b' (clipped first try)"
+    },
+    {
+     "src": [
+      0.555,
+      0.73
+     ],
+     "at": 0.38,
+     "gain_db": -2,
+     "shift_st": 0,
+     "what": "ba"
+    },
+    {
+     "src": [
+      29.925,
+      30.33
+     ],
+     "at": 0.98,
+     "gain_db": 0,
+     "shift_st": 0,
+     "what": "bai (a-i glide)"
+    },
+    {
+     "src": [
+      29.925,
+      30.33
+     ],
+     "at": 1.58,
+     "gain_db": 0.5,
+     "shift_st": 1.5,
+     "what": "bai! (again, +1.5 st)"
+    }
+   ]
+  },
+  "2": {
+   "file": "toddler-babble-2.wav",
+   "dur": 2.04,
+   "cuts": [
+    {
+     "src": [
+      4.59,
+      4.68
+     ],
+     "at": 0.0,
+     "gain_db": -5,
+     "shift_st": 0,
+     "what": "b'"
+    },
+    {
+     "src": [
+      29.32,
+      29.48
+     ],
+     "at": 0.4,
+     "gain_db": -2,
+     "shift_st": 0,
+     "what": "ba"
+    },
+    {
+     "src": [
+      29.925,
+      30.33
+     ],
+     "at": 1.0,
+     "gain_db": 0,
+     "shift_st": 0,
+     "what": "bai"
+    },
+    {
+     "src": [
+      32.61,
+      32.96
+     ],
+     "at": 1.64,
+     "gain_db": 0,
+     "shift_st": 0,
+     "what": "baa-vaa! (375 Hz)"
+    }
+   ]
+  },
+  "3": {
+   "file": "toddler-babble-3.wav",
+   "dur": 1.96,
+   "cuts": [
+    {
+     "src": [
+      0.555,
+      0.64
+     ],
+     "at": 0.0,
+     "gain_db": -6,
+     "shift_st": 0,
+     "what": "b'"
+    },
+    {
+     "src": [
+      25.635,
+      25.73
+     ],
+     "at": 0.36,
+     "gain_db": -4,
+     "shift_st": 0,
+     "what": "b' again"
+    },
+    {
+     "src": [
+      29.32,
+      30.33
+     ],
+     "at": 0.9,
+     "gain_db": 0,
+     "shift_st": 0,
+     "what": "ba-ba-ba-bai (one natural run, uncut)"
+    }
+   ]
+  }
+ }
+}

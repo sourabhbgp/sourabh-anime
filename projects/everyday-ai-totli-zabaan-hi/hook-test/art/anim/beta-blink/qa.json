@@ -1,0 +1,20 @@
+[
+ {
+  "pair": "eyes half->eyes closed",
+  "outline_mean_pct": 0.12,
+  "outline_p90_pct": 0.2,
+  "centroid_shift_pct": 0.16,
+  "area_change": 0.011,
+  "changed_pct_of_916": 0.27,
+  "max_change_outside_layers": 5.7
+ },
+ {
+  "pair": "eyes closed->eyes half",
+  "outline_mean_pct": 0.12,
+  "outline_p90_pct": 0.2,
+  "centroid_shift_pct": 0.16,
+  "area_change": 0.011,
+  "changed_pct_of_916": 0.27,
+  "max_change_outside_layers": 5.7
+ }
+]

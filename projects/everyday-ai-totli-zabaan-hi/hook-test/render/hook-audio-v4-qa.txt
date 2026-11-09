@@ -1,0 +1,67 @@
+  click: stem peak +6.1 dBFS limited to -1.0 dBFS on its own stem
+
+=== hook mix v4: /Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/render/hook-audio-v4.wav
+integrated -14.7 LUFS | short-term max -12.4 LUFS | true peak -2.0 dBTP (after AAC 192k: -1.7 dBTP, I -14.7)
+limiter working (>0.5 dB) at: 3.04, 3.05, 3.06, 3.07, 3.08, 3.09, 3.10, 3.11, 3.12, 3.13, 3.14, 6.87, 6.88, 6.89, 7.36, 7.37, 7.38, 7.39, 7.40, 7.41
+pre-limiter peak +1.0 dBFS (ceiling -2.0: +3.0 dB over) | worst limiter gain reduction 3.0 dB at 9.75 s | lookahead trimmed 48 samples
+
+voice lines (LUFS integrated over speech; bed = outside+inside+foley over the same span)
+  01 call 1 Be... be? (far)     -18.4 LUFS = A -7.4 | bed  -31.0 = A-20.0 | voice over bed +12.6 dB
+  01 call 1 second be? alone    -15.7 LUFS = A -4.7 | bed  -30.5 = A-19.5 | voice over bed +14.9 dB
+  02 call 2 Be.. be.. eh? (closer)  -19.6 LUFS = A -8.6 | bed  -32.6 = A-21.6 | voice over bed +13.0 dB
+  02 call 2 soft onset alone    -23.2 LUFS = A-12.2 | bed  -31.5 = A-20.5 | voice over bed  +8.2 dB
+  02 call 2 eh? alone           -13.5 LUFS = A -2.5 | bed  -35.2 = A-24.2 | voice over bed +21.7 dB
+  03 chuckle                    -19.7 LUFS = A -8.7 | bed  -38.3 = A-27.3 | voice over bed +18.6 dB
+  04 Beta line (A)              -11.0 LUFS = A +0.0 | bed  -40.5 = A-29.5 | voice over bed +29.5 dB
+
+layers vs A (check of the calibration)
+  outside street    open (0 to 2.3) int A -17.7 | momentary max A -13.9
+  outside mainroad  open (0 to 2.3) int A -28.0 | momentary max A -27.1
+  outside crows     open (0 to 2.3) int A -32.3 | momentary max A -30.2
+  outside scooter   open (0 to 2.3) int A -22.7 | momentary max A -18.6
+  outside dog       open (0 to 2.3) int A -17.8 | momentary max A -16.0
+  window wash   3.3 to 10.1 A -34.5 | 10.6 to 11.1 A -41.0 | 11.6 to 12.9 A -40.6
+  fan bus       3.0 to 7.0 A -30.2 | under his line A -30.7 | 12.1 to 12.9 A -27.1
+  window pass: phone-band (300 Hz to 8 kHz) bed RMS min -47.7 dBFS at 2.60 s over 2.25 to 3.30 (review target: not below -52)
+  room under his line (all non-voice) A -29.5  (rule: 25 to 35 dB under speech)
+  foley catch      at 3.240 momentary max A -18.0 (target -18)
+  foley thumb1     at 4.300 momentary max A -28.0 (target -28)
+  foley thumb2     at 4.680 momentary max A -30.0 (target -30)
+  foley pull       at 5.050 momentary max A -23.0 (target -23)
+  foley tap1       at 5.200 momentary max A -24.0 (target -24)
+  foley tap2       at 5.520 momentary max A -27.0 (target -27)
+  foley clip       at 6.430 momentary max A -18.0 (target -18)
+  foley rattle     at 6.450 momentary max A -24.0 (target -24)
+  foley click      at 6.870 momentary max A -10.0 (target -8)
+  foley click-rail at 6.875 momentary max A -16.0 (target -16)
+
+specifics on her syllables (momentary max of each specific inside each syllable window, rel A)
+  scooter: c1 be A-33, c1 be? A-25, c2 be (soft) A-29, c2 be (soft) A-33, c2 be.. A-47, c2 eh? A-95
+  dog: c1 be A-290, c1 be? A-290, c2 be (soft) A-44, c2 be (soft) A-62, c2 be.. A-86, c2 eh? A-290
+  crows: c1 be A-55, c1 be? A-43, c2 be (soft) A-35, c2 be (soft) A-41, c2 be.. A-67, c2 eh? A-108
+
+mono fold: L/R correlation 0.95; loudness change on fold per stem (dB):
+  mix      -0.09
+  voices   +0.02
+  outside  -0.18
+  inside   -0.00
+  foley    -1.03
+phone sim (EVIDENCE C chain), each line over the rest:
+  01 call 1 Be... be? (far)    voice  -26.0 | bed  -43.7 | over bed +17.6 dB
+  01 call 1 second be? alone   voice  -24.7 | bed  -43.1 | over bed +18.3 dB
+  02 call 2 Be.. be.. eh? (closer) voice  -21.6 | bed  -44.7 | over bed +23.1 dB
+  02 call 2 soft onset alone   voice  -37.1 | bed  -45.0 | over bed  +7.9 dB
+  02 call 2 eh? alone          voice  -16.9 | bed  -42.5 | over bed +25.5 dB
+  03 chuckle                   voice  -22.4 | bed  -47.9 | over bed +25.5 dB
+  04 Beta line (A)             voice  -15.1 | bed  -48.6 | over bed +33.5 dB
+  phone sim foley catch  momentary max A-23.4
+  phone sim foley pull   momentary max A-24.9
+  phone sim foley click  momentary max A-14.2
+
+words heard (whisper large-v3-turbo, hi, romanized ITRANS): dry voice file | mix | mono | phone
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 2762.59it/s]
+  call 1: ba... ba... | ba... ba... | ba... ba... | bababababa
+  call 2: h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h-h | va, va, ra, ra, | va, va, ra, ra, | ve era
+  line 4: hAtha kyoM pakaDa rahI ho? bela hai nA? bela bajAo! | hAtha kyoM pakaDa rahI ho? bela hai nA? bela bajAo? | hAtha kyoM pakaDa rahI ho? bela hai nA? bela bajAo? | hAtha kyoM paka.Da rahI ho? bela hai nA? bela bajAo!
+
+done

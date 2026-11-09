@@ -1,0 +1,18 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "CRY2-BASE",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s8-final/S8-09b-tear.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/s1-light/refs/MUM-FACE-REF-S8-06.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/CRY-A.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/N-MASTER.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/build/s4-light/new/cry2/CRY2-BASE.png",
+   "prompt": "Image 1 sets the CAMERA ANGLE, framing and drawing style only (ignore its daylight, its smile, its tear and the person at the edge). Image 2 is her face (take only her face). Images 3 and 4 set the room, the night light and her clothes. Same hand-drawn Indian anime illustration style: clean ink outlines, soft cel shading, warm painterly light. Portrait 9:16, single frame, no text, no borders. A close shot exactly like image 1: camera slightly above her and almost in front, her face big and clear in the upper half of the frame, head resting back a little on the white pillow, slightly turned, hair spread on the pillow, shoulders and the top of her nightdress at the bottom. Nobody else in the frame. NIGHT in her room: behind her the steel bed head and the white pillow, on the right edge soft and out of focus the brass lamp lit with its warm glow and a steel jug, beyond it the dark open door, the window dark blue. The lamp is the main light, warm on the right side of her face, the rest dim but clearly visible, not near black. The woman: about 45 to 48, round soft face, smooth forehead, only fine lines at the eye corners, realistic eye size, dark circles because she is ill, dark wavy hair with grey streaks, small red bindi, small gold stud earrings, SHORT-sleeved lavender-blue nightdress with white flowers and buttons at the neck; her right arm curled limp against her chest. She looks ill, not old. Her face: helpless and sad, about to try to speak: inner eyebrows raised and drawn together a little, eyes open looking a little up and past the camera toward the door, lips closed and soft, mouth corners down a little. The right side of her lower face is weak (picture-left): right mouth corner a little lower. Eyes DRY: no tears, no wet shine on the cheeks. Not crying, not smiling, no contorted face. No phone, no clock, no text."
+  }
+ ]
+}

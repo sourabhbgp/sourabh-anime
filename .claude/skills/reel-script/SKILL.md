@@ -129,6 +129,10 @@ words, and retired rules: `EVIDENCE.md` (read on demand).
 - **Sad reel CTA** (reel six, his call): share first, no judging ("Jo ghar se door hain, unke saath..."), a warm memory
   question, short, follow spoken, narrator sad without a sigh. Critics called a spoken "comment karo, follow karo" after a
   silent ending "like a shop"; he kept it: watch the drop in analytics before changing it.
+- **Short CTA, no name** (reel eight, Sourabh 2026-11-09): three short asks each landing alone, generic wording
+  ("Apno ko share kijiye, comment kijiye, aur aisi kahaniyon ke liye follow kijiye") after one warm line; never
+  "Sourabh ko follow kijiye". This overrides the named-share and question-first rules above. On-screen
+  buttons: `reel` skill, reel eight lessons.
 
 ## Do-not-repeat check (before showing him)
 

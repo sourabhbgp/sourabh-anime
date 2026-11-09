@@ -1,0 +1,42 @@
+{
+ "A": {
+  "file": "A-feet-v3.png",
+  "w0": 850,
+  "anchor": [
+   400,
+   1230
+  ],
+  "anchor_out": [
+   397.7,
+   1559.0
+  ],
+  "gamma": 0.9
+ },
+ "B": {
+  "file": "B-hand.png",
+  "w0": 850,
+  "anchor": [
+   512,
+   767.5
+  ],
+  "anchor_out": [
+   540,
+   960
+  ],
+  "gamma": 0.88
+ },
+ "C": {
+  "file": "C-chest-v5.png",
+  "w0": 850,
+  "anchor": [
+   520,
+   520
+  ],
+  "anchor_out": [
+   550.0,
+   645.0
+  ],
+  "gamma": 0.8
+ },
+ "_note": "gamma: lift each drawing so its hallway wall matches N5-02 wall level (walls measured 15-25% darker); applied before the Scene 5 grade"
+}

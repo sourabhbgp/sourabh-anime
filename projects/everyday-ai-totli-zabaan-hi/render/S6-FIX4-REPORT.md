@@ -1,0 +1,6 @@
+I made 4 new takes with no comma, picked **M2**, and rebuilt everything at 286 of the 300 credits. Nobody has listened to it yet; it's checked by measurement and Whisper only.
+
+- **Pick, M2** (romanized "Bye nahi Amma."): no gap at all from "nahi" into "Amma" (energy never drops below -12.5 dB) and it's voiced all the way through. Pitch glides down 364 to 190 Hz without restarting, so no splice was needed. Weak spots: a 0.12 s pause after "Baitho", and less lively than A1.
+- **Alternate, M1** (Devanagari): the liveliest and closest to A1, with no pause after "Baitho". At the join there's a 14 ms voicing flicker and a small pitch step down, but no gap.
+- **Timing and levels:** the line starts at 9.30 and now ends at 13.16 instead of 13.42; all later lines are unchanged. A is -15.1 LUFS and B is -15.0, both at -2.5 dBTP. Baby is still babble-3 +2 st. Whisper on the take, mix and phone check hears "bAI nahIM amA, baiTho, bola rahA hai", with no comma after "nahIM".
+- **Updated:** `scene6-mix.wav`, `scene6-mix-B.wav`, both timing jsons, `listen.html` (M2 pick, M2 +1 st, M1 alternate), `S6-NOTES.md` and `build_s6.py`. Takes are in `media/voice/s6/takes/M1..M4`.

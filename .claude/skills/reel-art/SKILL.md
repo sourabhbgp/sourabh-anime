@@ -8,6 +8,25 @@ description: Use when generating, fixing or editing any ChatGPT image for a reel
 Every rule here was paid for with a wasted image or a mistake Sourabh caught (reel four part 2, 2026-10-07: about 75 images
 for one part, most of them fixes). Violating the letter of a rule is violating its spirit.
 
+Faces and expressions: load `reel-expression` (face recipes, ChatGPT face wording, the expression review).
+
+## How to generate: Codex, not Chrome (2026-11-08)
+
+Generate with `scripts/codex_image.py`: Codex's built-in image_gen on Sourabh's ChatGPT plan, no browser, no API key.
+Same ChatGPT image model; each image lands straight at its `out` path. Run `--help` for the job file format.
+
+- Runs exactly as many calls as there are jobs (1 job = 1 call), at most `--max-parallel` at once (default 6; 12
+  worked but used 3.9 GB RAM on the 16 GB Mac). Only jobs whose prompts are final go in a batch. ~50 s per image.
+- References are file paths (`refs`), so anchors and approved frames go in without uploads. One chat per scene becomes:
+  pass the scene's approved anchors and previous frame as refs (parallel). For a small fix to one image, continue its
+  chat with `resume` (session id from `codex-images.jsonl`) and `edit_last: 1`; jobs in one chat run one after another.
+- `aspect`: 9:16 for reels (941x1672), 16:9 for YouTube (1672x941), 1:1. Output is ~1.6 MP whatever the prompt
+  says (no 4K, no quality, seed, mask or model choice); upscale to 1080x1920 or 1920x1080 as before.
+- Every call spends the weekly Codex limit; the log records `used_percent` after each call. Check it before big batches.
+- **Budget floor (Sourabh 2026-11-09):** generate every frame, in-between and redraw that quality needs until
+  `used_percent` reaches 98; only then ration and ask. Brief art agents "quality first, no retry cap, floor 98".
+- Chrome + ChatGPT (below) is the fallback only: when Codex is down, the limit is reached, or a chat must be shared.
+
 ## Before generating anything: the image plan
 
 Write this table first, in the art brief or ART-MAP, and count:
@@ -15,12 +34,25 @@ Write this table first, in the art brief or ART-MAP, and count:
 | # | Item | Full panel or small part | Depends on (image #) | Uploads (file, and why it is mistake-free) | Packed into image |
 |---|---|---|---|---|---|
 
-- Full scene panels: **4 per image** (2x2 grid of equal 9:16 panels, thin white gutters, no text).
+- Main story frames: **one single full image each** (2x2 cells blown up lowered quality; reel eight 2026-11-04 and
+  11-08). A 2x2 grid of 9:16 panels only for rough boards and secondary panels.
 - Small parts (a face expression, a mouth set, an eye change, a hand, a prop insert, a fix): **6 to 8 per image**
   (3x2 or 4x2 grid of the same crop), then crop, upscale, paste back feathered.
-- Fixes are always batched into such grids. One edit per image is a waste.
-- Every item with an empty "Depends on" is **submitted at the same time, each in its own tab** (2 to 3 tabs). Only truly
+- Small-part fixes are batched into such grids; one small edit per image is a waste.
+- **One ChatGPT chat per scene** (Sourabh 2026-11-03). ChatGPT keeps context across images in one conversation, which holds
+  faces, room and style. All panels of one place and scene, and all their redraws, go in ONE chat in story order: seed it
+  with the approved anchors (the empty place, the master frame, the character refs), then each turn refers to or attaches
+  the previous approved panel. A second chat only for another place (an exterior) or another scene. Start a fresh,
+  re-seeded chat only if it drifts or slows (about 15 to 20 images, or faces start changing). Write each chat URL in the
+  board or art notes (CHANGES.md / ART-MAP) so later fixes continue in the same chat, never a new one per image.
+  **Fix rounds** (reel eight 2026-11-08): fix a main frame by resuming its Codex chat with `edit_last` (only the asked
+  change), or edit fresh with the frame as image 1 (resume cannot take both refs and edit_last); small parts still batch
+  6 to 8 per sheet. (Replaces the 2026-11-03 rule of packing fixes and shots 4 per 2x2: cells lost quality.)
+- Separate chats (different places or scenes) run **at the same time, each in its own tab** (2 to 3 tabs). Only truly
   dependent items wait (a mouth set waits for its base face; nothing else waits).
+- Tabs: keep one plain New Tab open as the anchor of your Chrome tab group for the whole run (closing the group's first
+  tab dissolves the group and you lose control of the rest); close each ChatGPT tab when its images are saved, the
+  anchor last.
 - **Same shot, one thing changes = edits of ONE master frame, never grid panels.** When the camera stays and only a
   small thing changes (a door opening, a curtain, a lightning flash, a shadow, eyes waking, someone in a door gap),
   draw the master once, then ask ChatGPT to EDIT that frame changing only that thing, and paste back only the changed
@@ -38,9 +70,34 @@ Sourabh's method (2026-10-28 head turn; restated 2026-10-29 for a door lever, "u
   and paste only the moving region over the one fixed plate, on twos, eased. PROVEN
 - The middle frames go by fast: lower quality there does not matter; the start and end keys must be clean. PROVEN (his words)
 - Default for every moving part (a lever press, a door, a head turn, a hand reaching), without being asked.
+- **Faces are the exception:** an expression change keeps the head locked and pastes only the eyes, brows and mouth
+  (`reel-expression`, "Changes inside a shot"); whole-head in-betweens popped (reel eight 2026-11-09).
+
+### The "GIF approach" (Sourabh named it, 2026-11-09)
+When he says "GIF approach", or a move is too complex for the in-betweens above (ask him which approach for complex moves):
+1. In ChatGPT (agents Chrome, own tab group), upload our sharp keyframe and ask Images 2.6 for an animated GIF of only
+   the move, 16 frames, everything else still. The GIF is tiny (about 300 to 440 px) and redraws the room: it is only the
+   MOTION guide, never the picture.
+2. Split the GIF into frames; pick one clean cycle (8 to 12 drawings, drop duplicates); keep its timing.
+3. Per frame, Codex in-place edit of OUR plate: image 1 = our keyframe, image 2 = the GIF frame upscaled, "change ONLY the
+   hand, pose exactly as image 2". Paste only the moving region with ONE fixed feathered mask, so the room never moves.
+4. Play at the GIF's timing on our shot. PROVEN on the bed pat: the GIF's natural lift and finger follow-through at our
+   quality, zero change outside the mask (`lab/gif-test/REPORT.md`, `compare2.mp4`).
+- Cost about 10 images (about 1% of the weekly Codex limit) and 2 minutes per move.
+- Watch: small hand-shape flicker between drawings, the surface under the hand redrawn per frame, the hand landing about
+  40 px off its plate position (pin the position in the prompt; keep the surface from the plate).
 
 ## Uploads: never a wrong image
 
+- **Body proportion check on every panel with a person** (Sourabh 2026-11-03: pasted Mummy heads came out 30 to 40%
+  too big and two reviews missed it): adult head about 1/7 of standing height, head narrower than the shoulders
+  (about a third of shoulder width), same head size as the same person in the cuts before and after. Never paste a head
+  without scaling it to the original head; emotional faces get a full-panel redraw, not a head patch.
+- **One face reference per character, attached to every shot of them** (reel eight 2026-11-09: Mummy = S8-06-face.png
+  for the whole short version); only size, angle, light and expression change.
+- **Fixing a character's look: upload only the true reference** (the brand character sheet), never a panel with the
+  wrong look, and start a fresh chat: a chat that has seen the wrong face keeps drifting back to it. Describe the scene in
+  words; for the drawing style, attach a panel with no face in it (Sourabh 2026-11-03, aged Mummy).
 - **Never upload an image, or a crop of one, that contains the mistake being fixed.** ChatGPT copies it and the mistake
   comes back (the plate held by its lid came back three times).
 - Allowed uploads: character-free backgrounds, character sheets, and crops of panels where the character is CORRECT
@@ -68,6 +125,10 @@ small Beta and Sourabh caught it). Write the differences in the prompt.
 For every character in every panel: which hand holds what, how (under, around, pinch), where the other hand is, which
 shoulder each arm comes from, where they look, how far from the other character (e.g. "about 1 m from her doorway").
 Physics must work: a plate is carried with a hand UNDER it, never by its lid knob; no object without a hand; no third hand.
+- **Left and right per shot, from the floor plan and camera position** ("her paralysed RIGHT arm, picture-left in this
+  shot"; "button in her LEFT hand"), re-derived from the approved master wides, never copied from a plan's compass. Reel
+  eight's plan compass was flipped: QA found the paralysed arm reaching, the button in the wrong hand and a mirrored
+  doorway POV (2026-11-09, `render/new1-qa/PICTURE-QA.md`).
 - **Props at real scale and with a reason:** check size against a body part (a phone is about a hand long, never a
   tablet); nothing a real person would not do (no utensils in a travel bag, no bowls set out when nobody is coming).
 - **Expression end states drawn explicitly:** a smile that fades ends with the mouth corners DOWN, not neutral.
@@ -95,7 +156,8 @@ Characters at most about half the frame height, room visible on both sides. Neve
 
 ## Checks before keeping any image (full size, not a contact sheet)
 
-1. Hands and arms: count them; every arm attached to the right shoulder; every hand complete.
+1. Every body part: count hands, arms, legs and feet (fused legs passed a builder in reel eight); every arm attached to
+   the right shoulder; every hand complete; the stroke side and each prop's hand match the brief's left/right.
 2. Physics of every held object.
 3. Continuity against the state list and the shots just before and after.
 4. Seams: diff every patched panel against its pre-edit file (changes only inside the intended box) and scan for

@@ -1,0 +1,95 @@
+{
+ "part": "thumb",
+ "cut": "S1-04",
+ "fps": 30,
+ "plate": "../work/plateA.png",
+ "crop_916": [
+  80,
+  0,
+  944,
+  1536
+ ],
+ "static_layers": [],
+ "chart": "T0 6, T1 2, T2 3, T1 2, T0 3, T1 2, T2 3, T1 2, T0 2, A1 3, F1 2 = 30, then S1-04b-1 starts the pull",
+ "drawings": [
+  {
+   "file": "01.png",
+   "id": "T0 S1-04",
+   "frames": 6,
+   "ease": "",
+   "source": "key:/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-04.png"
+  },
+  {
+   "file": "02.png",
+   "id": "T1",
+   "frames": 2,
+   "ease": "",
+   "source": "cell:B/all#2"
+  },
+  {
+   "file": "03.png",
+   "id": "T2",
+   "frames": 3,
+   "ease": "",
+   "source": "cell:B/all#3"
+  },
+  {
+   "file": "02.png",
+   "id": "T1",
+   "frames": 2,
+   "ease": "",
+   "source": "repeat of drawing 2"
+  },
+  {
+   "file": "01.png",
+   "id": "T0",
+   "frames": 3,
+   "ease": "",
+   "source": "repeat of drawing 1"
+  },
+  {
+   "file": "02.png",
+   "id": "T1",
+   "frames": 2,
+   "ease": "",
+   "source": "repeat of drawing 2"
+  },
+  {
+   "file": "03.png",
+   "id": "T2",
+   "frames": 3,
+   "ease": "",
+   "source": "repeat of drawing 3"
+  },
+  {
+   "file": "02.png",
+   "id": "T1",
+   "frames": 2,
+   "ease": "",
+   "source": "repeat of drawing 2"
+  },
+  {
+   "file": "01.png",
+   "id": "T0",
+   "frames": 2,
+   "ease": "",
+   "source": "repeat of drawing 1"
+  },
+  {
+   "file": "04.png",
+   "id": "A1 wrist dips",
+   "frames": 3,
+   "ease": "anticipation",
+   "source": "cell:B/all#5"
+  },
+  {
+   "file": "05.png",
+   "id": "F1 flick a third",
+   "frames": 2,
+   "ease": "overlap: her hand one step late",
+   "source": "cell:B/all#6"
+  }
+ ],
+ "total_frames": 30,
+ "notes": "Sheet B (chat https://chatgpt.com/c/6ae89532-a344-83ec-8f23-c613342779d5). Cell 7 (two thirds) kept as an alternate F2 in work/B; cells 1 and 8 are the keys (refit anchors)."
+}

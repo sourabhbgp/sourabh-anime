@@ -1,0 +1,79 @@
+{
+ "part": "palm",
+ "cut": "S1-05",
+ "fps": 30,
+ "plate": "../work/plateB.png",
+ "crop_916": [
+  80,
+  0,
+  944,
+  1536
+ ],
+ "static_layers": [
+  {
+   "name": "handset-in-clip",
+   "path": "../static/handset-in-clip.png",
+   "on": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05"
+   ]
+  }
+ ],
+ "chart": "p2 2, p3 2, p3b 2, p4 2, p5 2, p6 2, K S1-05 3 = 15",
+ "drawings": [
+  {
+   "file": "01.png",
+   "id": "p2 roll starts",
+   "frames": 2,
+   "ease": "",
+   "source": "cell:P/her#1"
+  },
+  {
+   "file": "02.png",
+   "id": "p3 on its side",
+   "frames": 2,
+   "ease": "",
+   "source": "cell:P/her#2"
+  },
+  {
+   "file": "03.png",
+   "id": "p3b two thirds",
+   "frames": 2,
+   "ease": "",
+   "source": "cell:P/her#3"
+  },
+  {
+   "file": "04.png",
+   "id": "p4 palm up",
+   "frames": 2,
+   "ease": "",
+   "source": "cell:P/her#4"
+  },
+  {
+   "file": "05.png",
+   "id": "p5 his hand enters",
+   "frames": 2,
+   "ease": "",
+   "source": "cell:P/her#5"
+  },
+  {
+   "file": "06.png",
+   "id": "p6 handset lifted",
+   "frames": 2,
+   "ease": "",
+   "source": "cell:P/her#7"
+  },
+  {
+   "file": "07.png",
+   "id": "K S1-05",
+   "frames": 3,
+   "ease": "",
+   "source": "key:/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-05.png"
+  }
+ ],
+ "total_frames": 15,
+ "notes": "Sheet P (chat https://chatgpt.com/c/6ae88d88-262c-83e8-b838-0da43ba59c0d). Cell 6 rejected (two handsets: one pinched, one still in the clip). Cell 8 (= key) unused. handset-in-clip is a static layer on 01-05; from the pinch on, the handset is in the drawing."
+}

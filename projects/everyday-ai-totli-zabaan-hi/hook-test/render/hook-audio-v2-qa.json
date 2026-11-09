@@ -1,0 +1,62 @@
+{
+ "I": -16.7,
+ "smax": -14.5,
+ "tp": -2.0,
+ "tp_aac": -2.1,
+ "pre_peak": -0.9065521703567967,
+ "worst_gr": 1.0749697172474235,
+ "lines": [
+  {
+   "line": "01 Mummy Be...ta (far)",
+   "lufs": -19.8,
+   "rel_A": -5.8,
+   "bed": -32.4,
+   "bed_rel_A": -18.4,
+   "over_bed": 12.6
+  },
+  {
+   "line": "02 Mummy Be...ta (closer)",
+   "lufs": -18.3,
+   "rel_A": -4.3,
+   "bed": -40.5,
+   "bed_rel_A": -26.5,
+   "over_bed": 22.2
+  },
+  {
+   "line": "03 chuckle",
+   "lufs": -23.1,
+   "rel_A": -9.1,
+   "bed": -40.2,
+   "bed_rel_A": -26.2,
+   "over_bed": 17.0
+  },
+  {
+   "line": "04 Beta line (A)",
+   "lufs": -14.0,
+   "rel_A": -0.0,
+   "bed": -43.5,
+   "bed_rel_A": -29.5,
+   "over_bed": 29.5
+  }
+ ],
+ "mono_corr": 0.9532689220258055,
+ "window_floor_phone_db": -51.0,
+ "heard_line 1": [
+  "beTA",
+  "beTA",
+  "beTA",
+  "beTA"
+ ],
+ "heard_line 2": [
+  "beTA",
+  "beTA",
+  "beTA",
+  "beTA"
+ ],
+ "heard_line 4": [
+  "hAtha kyoM paka.Da rahI ho? bela hai nA? bela bajAo!",
+  "hAtha kyoM pakaDa rahI ho? bela hai nA? bela bajAo?",
+  "hAtha kyoM pakaDa rahI ho? bela hai nA? bela bajAo?",
+  "hAtha kyoM paka.Da rahI ho? bela hai nA? bela bajAo!"
+ ]
+}

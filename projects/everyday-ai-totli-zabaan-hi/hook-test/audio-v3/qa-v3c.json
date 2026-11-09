@@ -1,0 +1,134 @@
+{
+ "version": "v3c",
+ "I": -14.7,
+ "LRA": 7.8,
+ "smax": -13.0,
+ "tp": -2.4,
+ "tp_aac": -2.3,
+ "I_aac": -14.7,
+ "pre_peak": 0.233884871104104,
+ "worst_gr": 2.4609279076210093,
+ "lines": [
+  {
+   "id": "b1",
+   "span": [
+    0.5,
+    2.88
+   ],
+   "lufs": -14.0,
+   "rel_A": -0.4,
+   "bg": -35.4,
+   "over_bg": 21.4
+  },
+  {
+   "id": "m1",
+   "span": [
+    4.0,
+    7.0
+   ],
+   "lufs": -15.6,
+   "rel_A": -2.0,
+   "bg": -41.1,
+   "over_bg": 25.5
+  },
+  {
+   "id": "b2",
+   "span": [
+    7.85,
+    11.97
+   ],
+   "lufs": -12.6,
+   "rel_A": 1.0,
+   "bg": -44.3,
+   "over_bg": 31.7
+  },
+  {
+   "id": "b3",
+   "span": [
+    14.41,
+    17.08
+   ],
+   "lufs": -14.6,
+   "rel_A": -1.0,
+   "bg": -43.9,
+   "over_bg": 29.3
+  },
+  {
+   "id": "b4",
+   "span": [
+    17.46,
+    19.76
+   ],
+   "lufs": -15.1,
+   "rel_A": -1.5,
+   "bg": -43.4,
+   "over_bg": 28.3
+  }
+ ],
+ "layers": {
+  "outside, open street 0.0-0.9 int": -15.9,
+  "outside, before first word 0.0-0.5 int": -15.7,
+  "  road (momentary max) 0.0-1.5 max": -24.7,
+  "  crows (momentary max) 0.0-1.5 max": -22.2,
+  "  scooter (momentary max) 0.0-1.5 max": -19.0,
+  "window wash 2.5-9.5 int": -33.1,
+  "window wash, final hold 21.5-23.2 int": -36.7,
+  "fan bus, gaps 2.95-3.55 int": -28.5,
+  "fan bus under Beta 2 7.85-11.97 int": -31.6,
+  "fan bus, final hold 21.5-23.2 int": -27.1,
+  "background under Beta 2 7.85-11.97 int": -30.7,
+  "all non-voice, final hold 21.5-23.2 int": -26.5,
+  "everything, the hold after the hit 13.1-14.25 int": -31.0,
+  "foley scrape 3.0-4.0 max": -21.0,
+  "foley pat1 3.4499999999999997-4.45 max": -24.0,
+  "foley pat2 5.95-6.95 max": -28.0,
+  "foley clatter 12.030000000000001-13.030000000000001 max": 1.0,
+  "foley thud 12.035-13.035 max": -8.0,
+  "foley button 17.169999999999998-18.169999999999998 max": -22.0,
+  "foley door 19.709999999999997-20.709999999999997 max": -19.0,
+  "foley pat3 20.11-21.11 max": -25.0,
+  "foley pat4 20.529999999999998-21.529999999999998 max": -28.0,
+  "foley pat5 20.959999999999997-21.959999999999997 max": -31.0
+ },
+ "mono_mix": -0.05,
+ "mono_voices": -0.02,
+ "mono_outside": -0.37,
+ "mono_inside": -0.0,
+ "mono_foley": -0.14,
+ "mono_corr": 0.9752019809708327,
+ "phone_over_b1": 27.3,
+ "phone_over_m1": 28.0,
+ "phone_over_b2": 35.9,
+ "phone_over_b3": 33.6,
+ "phone_over_b4": 31.0,
+ "heard_beta 1": [
+  "khAnA kyoM nahIM khA rahI ho Apa davAI bhI khAnI haiM",
+  "khAnA kyoM nahIM khA rahI ho Apa davAI bhI khAnI hai",
+  "khAnA kyoM nahIM khA rahI ho Apa davAI bhI khAnI hai",
+  "khAnA kyoM nahIM khA rahI ho Apa davAI bhI khAnI hai"
+ ],
+ "heard_mummy": [
+  "ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba",
+  "baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba ba?",
+  "baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba ba?",
+  "ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ?"
+ ],
+ "heard_beta 2": [
+  "aba kyA chAhie Apako kyA bebe kyA bola rahI ho kuCha samajha nahIM A rahA",
+  "aba kyA chAhie Apako kyA bebe kyA bola rahI ho kuCha samajha nahIM A rahA",
+  "aba kyA chAhie Apako kyA bebe kyA bola rahI ho kuCha samajha nahIM A rahA",
+  "aba kyA chAhie Apako, kyA bebe kyA bola rahI ho, kuCha samajha nahIM A rahA"
+ ],
+ "heard_beta 3": [
+  "hA.N bhAI A rahA hU.N yahAM to roja kA yahI hai",
+  "hA.N bhAI A rahAoM yahAM to rosa kA yahI hai",
+  "hA.N bhAI A rahAoM yahAM to rosa kA yahI hai",
+  "hA.N bhAI A rahA hU.N yahAM to roja kA yahI hai"
+ ],
+ "heard_beta 4": [
+  "kuCha chAhie to ye baTana dabAo, narsa dIdI A jAeMgI",
+  "kuCha chAhie to yaha baTana dabAo, narsa dIdI A jAeMgI",
+  "kuCha chAhie to yaha baTana dabAo, narsa dIdI A jAeMgI",
+  "kuCha chAhie to ye baTana dabAo, narsa dIdI A jAeMgI"
+ ]
+}

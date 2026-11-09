@@ -1,0 +1,76 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "press5-mid",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/build/s4redo/cx/in-med-open.png",
+    "projects/everyday-ai-totli-zabaan-hi/build/s4redo/cx/in-med-press5.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/build/s4redo/cx/out-press5-mid.png",
+   "prompt": "Image 1 is a frame from our hand-drawn anime film. Edit image 1 IN PLACE: keep the framing, camera, every object, the blanket folds, colours, light and line style exactly as in image 1, pixel for pixel, and change ONLY what is described. Change ONLY her hand on the blanket. Draw the in-between pose exactly halfway between image 1 (hand resting flat on the blanket beside the white call button) and image 2 (her fingers pressing the red button): the hand lifted slightly off the blanket and moved halfway toward the button, fingers starting to curl down, fingertips just above the near edge of the button, not touching it yet. The white call button and its coiled cord stay exactly where they are in image 1, same size. Five fingers, every finger attached, thumb on the same side as in image 1. Same arm from the same shoulder, same sleeve, same skin colour. No new objects, no text, no tears."
+  },
+  {
+   "id": "press6-mid",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/build/s4redo/cx/in-med-open6.png",
+    "projects/everyday-ai-totli-zabaan-hi/build/s4redo/cx/in-med-press6.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/build/s4redo/cx/out-press6-mid.png",
+   "prompt": "Image 1 is a frame from our hand-drawn anime film. Edit image 1 IN PLACE: keep the framing, camera, every object, the blanket folds, colours, light and line style exactly as in image 1, pixel for pixel, and change ONLY what is described. Change ONLY her hand on the blanket. Draw the in-between pose exactly halfway between image 1 (hand resting flat on the blanket beside the white call button) and image 2 (her fingers pressing the red button hard): the hand lifted slightly and moved halfway toward the button, fingers curling down, fingertips just above the button, not touching it yet. The white call button and its coiled cord stay exactly where they are in image 1, same size. Five fingers, every finger attached, thumb on the same side as in image 1. Same arm from the same shoulder, same sleeve, same skin colour. No new objects, no text, no tears."
+  },
+  {
+   "id": "fist-mid",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/build/s4redo/cx/in-med-open8.png",
+    "projects/everyday-ai-totli-zabaan-hi/build/s4redo/cx/in-med-fist.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/build/s4redo/cx/out-fist-mid.png",
+   "prompt": "Image 1 is a frame from our hand-drawn anime film. Edit image 1 IN PLACE: keep the framing, camera, every object, the blanket folds, colours, light and line style exactly as in image 1, pixel for pixel, and change ONLY what is described. Change ONLY her hand on the blanket. Draw the in-between pose halfway between image 1 (hand resting open and flat) and image 2 (hand clenched in a fist gripping the blanket): fingers half curled, fingertips digging into the blanket, knuckles starting to rise, the blanket just starting to bunch under the fingertips. The hand stays in the same place on the blanket. The call button and cord stay exactly where they are in image 1. Five fingers, every finger attached, thumb on the same side as in image 1. Same arm from the same shoulder, same sleeve, same skin colour. No new objects, no text, no tears."
+  },
+  {
+   "id": "pick-a",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/build/s4redo/cx/in-pick.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/build/s4redo/cx/out-pick-a.png",
+   "prompt": "Image 1 is a frame from our hand-drawn anime film. Edit image 1 IN PLACE: keep the framing, camera, every object, the blanket folds, colours, light and line style exactly as in image 1, pixel for pixel, and change ONLY what is described. Change ONLY her hand and forearm. Draw the moment just BEFORE image 1: her hand is higher and further back toward the upper left, about one hand length above the steel bowl, fingers open and relaxed, reaching down toward the tablet. The small white tablet lies alone in the bottom of the bowl, not held. The bowl, plate, glass, strip and table stay exactly as they are. Five fingers, every finger attached, thumb on the same side as in image 1. Same arm from the same shoulder, same sleeve, same skin colour. No new objects, no text, no tears."
+  },
+  {
+   "id": "pick-b",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/build/s4redo/cx/in-pick.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/build/s4redo/cx/out-pick-b.png",
+   "prompt": "Image 1 is a frame from our hand-drawn anime film. Edit image 1 IN PLACE: keep the framing, camera, every object, the blanket folds, colours, light and line style exactly as in image 1, pixel for pixel, and change ONLY what is described. Change ONLY her hand and forearm and the tablet. Draw the moment just AFTER image 1: her hand has lifted the small white tablet out of the bowl and is about one hand length above the bowl rim, moving up toward the upper left, the tablet pinched between thumb and index finger. The bowl is now empty. The bowl, plate, glass, strip and table stay exactly as they are. Five fingers, every finger attached, thumb on the same side as in image 1. Same arm from the same shoulder, same sleeve, same skin colour. No new objects, no text, no tears."
+  },
+  {
+   "id": "lips-1",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/build/s4redo/cx/in-s13-lips.png",
+    "projects/everyday-ai-totli-zabaan-hi/build/s4redo/cx/in-s13-down.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/build/s4redo/cx/out-lips-1.png",
+   "prompt": "Image 1 is a frame from our hand-drawn anime film. Edit image 1 IN PLACE: keep the framing, camera, every object, the blanket folds, colours, light and line style exactly as in image 1, pixel for pixel, and change ONLY what is described. Change ONLY her raised hand and forearm (the hand at her lips) and her lips. The tablet is now inside her mouth and her lips are closed, relaxed. Her eyes stay closed, face otherwise identical. The hand has come away from her lips and is a third of the way down toward where image 2 shows the arm resting on the blanket: hand at the height of her collar, a little away from her face, fingers loosely curled and empty, forearm angled down. Her other hand on her chest, the pillow, lamp, bed and blanket stay exactly as in image 1. Five fingers, every finger attached, thumb on the same side as in image 1. Same arm from the same shoulder, same sleeve, same skin colour. No new objects, no text, no tears."
+  },
+  {
+   "id": "lips-2",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/build/s4redo/cx/in-s13-lips.png",
+    "projects/everyday-ai-totli-zabaan-hi/build/s4redo/cx/in-s13-down.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/build/s4redo/cx/out-lips-2.png",
+   "prompt": "Image 1 is a frame from our hand-drawn anime film. Edit image 1 IN PLACE: keep the framing, camera, every object, the blanket folds, colours, light and line style exactly as in image 1, pixel for pixel, and change ONLY what is described. Change ONLY her raised hand and forearm (the hand at her lips) and her lips. The tablet is now inside her mouth and her lips are closed, relaxed. Her eyes stay closed, face otherwise identical. The hand is two thirds of the way down toward where image 2 shows the arm resting on the blanket: the forearm lowering past her chest toward the blanket, hand open and relaxed, empty, a little above the blanket where it will rest in image 2. Her other hand on her chest, the pillow, lamp, bed and blanket stay exactly as in image 1. Five fingers, every finger attached, thumb on the same side as in image 1. Same arm from the same shoulder, same sleeve, same skin colour. No new objects, no text, no tears."
+  },
+  {
+   "id": "peak-stop",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/build/s4redo/cx/in-peak.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/build/s4redo/cx/out-peak-stop.png",
+   "prompt": "Image 1 is a frame from our hand-drawn anime film. Edit image 1 IN PLACE: keep the framing, camera, every object, the blanket folds, colours, light and line style exactly as in image 1, pixel for pixel, and change ONLY what is described. Change ONLY her face expression: her crying has just stopped and she is still and exhausted. Brows relaxed and low, inner ends only slightly raised, no frown lines. Upper eyelids heavy, half lowered, iris still clearly visible, gaze unfocused and down past us. Eyes still wet and a little red at the rims; keep the one existing tear line on her cheek exactly as it is, no new tears. Mouth closed, lips together and relaxed, corners level or very slightly down, no smile at all, no trembling, no open lips. Head, hair, bindi, earring, ears, jaw, neck, pillow and nightie stay exactly the same, same size and position. She is about 45 to 48: round soft face, only fine lines, realistic eye size, no extra wrinkles."
+  }
+ ]
+}

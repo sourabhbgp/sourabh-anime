@@ -1,0 +1,53 @@
+  click: stem peak +3.1 dBFS limited to -1.0 dBFS on its own stem
+=== hook mix v3: /Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/render/hook-audio-v3.wav
+integrated -16.7 LUFS | short-term max -14.5 LUFS | true peak -2.0 dBTP (after AAC 192k: -2.1 dBTP, I -16.7)
+limiter working (>0.5 dB) at: 6.80, 9.75
+pre-limiter peak -0.9 dBFS (ceiling -2.0: +1.1 dB over) | worst limiter gain reduction 1.1 dB at 6.80 s | lookahead trimmed 48 samples
+voice lines (LUFS integrated over speech; bed = outside+inside+foley over the same span)
+  01 Mummy Bhee...hta (far)     -19.6 LUFS = A -5.6 | bed  -31.9 = A-17.9 | voice over bed +12.2 dB
+  01 breathy hta alone          -20.7 LUFS = A -6.7 | bed  -31.1 = A-17.1 | voice over bed +10.4 dB
+  02 Mummy Bhe...ta (closer)    -17.8 LUFS = A -3.8 | bed  -38.2 = A-24.2 | voice over bed +20.4 dB
+  03 chuckle                    -23.1 LUFS = A -9.1 | bed  -40.4 = A-26.4 | voice over bed +17.2 dB
+  04 Beta line (A)              -14.0 LUFS = A -0.0 | bed  -43.5 = A-29.5 | voice over bed +29.5 dB
+layers vs A (check of the calibration)
+  outside street    open (0 to 2.3) int A -19.3 | momentary max A -16.6
+  outside mainroad  open (0 to 2.3) int A -28.0 | momentary max A -27.1
+  outside crows     open (0 to 2.3) int A -35.9 | momentary max A -33.1
+  outside scooter   open (0 to 2.3) int A -25.0 | momentary max A -20.9
+  window wash   3.3 to 10.1 A -34.5 | 10.6 to 11.1 A -41.0 | 11.6 to 12.9 A -40.6
+  fan bus       3.0 to 7.0 A -30.2 | under his line A -30.7 | 12.1 to 12.9 A -27.1
+  window pass: phone-band (300 Hz to 8 kHz) bed RMS min -50.5 dBFS at 2.60 s over 2.25 to 3.30 (review target: not below -52)
+  room under his line (all non-voice) A -29.5  (rule: 25 to 35 dB under speech)
+  foley catch      at 3.950 momentary max A -18.0 (target -18)
+  foley thumb1     at 4.300 momentary max A -28.0 (target -28)
+  foley thumb2     at 4.680 momentary max A -30.0 (target -30)
+  foley pull       at 5.050 momentary max A -23.0 (target -23)
+  foley tap1       at 5.200 momentary max A -24.0 (target -24)
+  foley tap2       at 5.520 momentary max A -27.0 (target -27)
+  foley clip       at 6.250 momentary max A -18.0 (target -18)
+  foley rattle     at 6.280 momentary max A -24.0 (target -24)
+  foley click      at 6.800 momentary max A  -9.7 (target -8)
+  foley click-rail at 6.805 momentary max A -16.0 (target -16)
+specifics on her syllables (momentary max of each specific inside each syllable window, rel A)
+  scooter: 01 bhee A-21, 01 hta A-34, 02 bhe A-34
+  crows: 01 bhee A-35, 01 hta A-40, 02 bhe A-44
+mono fold: L/R correlation 0.94; loudness change on fold per stem (dB):
+  mix      -0.11
+  voices   -0.11
+  outside  -0.06
+  inside   -0.00
+  foley    -0.20
+phone sim (EVIDENCE C chain), each line over the rest:
+  01 Mummy Bhee...hta (far)    voice  -24.5 | bed  -45.5 | over bed +21.0 dB
+  01 breathy hta alone         voice  -26.1 | bed  -46.6 | over bed +20.5 dB
+  02 Mummy Bhe...ta (closer)   voice  -25.1 | bed  -48.5 | over bed +23.4 dB
+  03 chuckle                   voice  -34.2 | bed  -51.0 | over bed +16.7 dB
+  04 Beta line (A)             voice  -17.8 | bed  -51.6 | over bed +33.8 dB
+  phone sim foley catch  momentary max A-23.4
+  phone sim foley pull   momentary max A-24.9
+  phone sim foley click  momentary max A-13.2
+words heard (whisper large-v3-turbo, hi, romanized ITRANS): dry voice file | mix | mono | phone
+  line 1: rial | berTA | berTA | bera nA
+  line 2: bahuTa do | beba da Haz... | beba da Haz... | be.N? dua
+  line 4: hAtha kyoM paka.Da rahI ho? bela hai nA? bela bajAo! | hAtha kyoM pakaDa rahI ho? bela hai nA? bela bajAo? | hAtha kyoM pakaDa rahI ho? bela hai nA? bela bajAo? | hAtha kyoM paka.Da rahI ho? bela hai nA? bela bajAo!
+done

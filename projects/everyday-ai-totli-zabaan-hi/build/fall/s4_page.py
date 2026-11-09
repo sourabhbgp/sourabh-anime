@@ -1,0 +1,10 @@
+"""board/out/s4-frames.html: plain contact page of every Scene 4 frame in order. Run with the STATUS text as argument."""
+import os, sys, html
+HERE = os.path.dirname(os.path.abspath(__file__)); PRJ = os.path.dirname(os.path.dirname(HERE)); EK = os.path.join(PRJ, 'board/ekonte')
+F = [('N4-01-day', 'N4-01 day'), ('N4-01-closed-day', 'N4-01 eyes shut'), ('N4-02-adapter', 'N4-02 adapter in'), ('N4-02-out', 'N4-02 hand, plug out'), ('N4-02-charger', 'N4-02 charger in'), ('N4-01-closed-night', 'N4-03 night, shut'), ('N4-01-night', 'N4-03 night, open'),
+     ('N4-H-glass', 'N4-04 H-glass'), ('N4-G-view', 'N4-05 G-view'), ('N4-02-M-glass', 'N4-06 M-glass'), ('N4-04-O-night', 'N4-07 O-night'), ('N4-04-O-press1', 'N4-07 press 1'), ('N4-04-O-press2', 'N4-07 press 2'), ('N4-H-start', 'N4-08 H-start'), ('N4-H-rail', 'N4-08, 10 H-rail'),
+     ('N4-06-Plate-night', 'N4-09 Plate-night'), ('N4-07-F-rest', 'N4-11, 13 F-rest'), ('N4-07-F-push', 'N4-11 F-push'), ('N4-08-M-strain', 'N4-12 M-strain'), ('N4-H-door', 'N4-14 H-door'), ('N4-15-door', 'N4-15 her door'),
+     ('N4-PEAK-tablet', 'N4-16 PEAK-dry + hand'), ('N4-PEAK-dry', 'N4-16 PEAK-dry'), ('N4-PEAK', 'N4-16 PEAK'), ('N4-PEAK-smile', 'N4-16 smile'), ('N4-12-wide', 'N4-17 wide')]
+s = sys.argv[1] if len(sys.argv) > 1 else ''
+c = ''.join(f'<figure><img src="../ekonte/{n}.png" loading="lazy"><figcaption>{html.escape(t)}</figcaption></figure>' if os.path.exists(os.path.join(EK, n + '.png')) else f'<figure class="p"><div></div><figcaption>{html.escape(t)} (not yet)</figcaption></figure>' for n, t in F)
+open(os.path.join(PRJ, 'board/out/s4-frames.html'), 'w').write(f'''<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="30"><title>Scene 4 frames</title><style>body{{font:15px system-ui;margin:16px;background:#222;color:#eee}}p{{font-size:18px;font-weight:600}}main{{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}}figure{{margin:0}}img{{width:100%;display:block}}.p div{{aspect-ratio:9/16;background:#333}}figcaption{{padding:4px 0}}</style><p>STATUS: {html.escape(s)}</p><main>{c}</main>''')

@@ -1,0 +1,15 @@
+  q1 half way top key arm slid dx 12 (rows 10-50)
+  q1 half way bottom key arm slid dx -126 (rows 1158-1198)
+  q1b three quarters top key arm slid dx -15 (rows 10-50)
+  q1b three quarters bottom key arm slid dx 320 (rows 1079-1169)
+  q2 contact (CLICK) top key arm slid dx 4 (rows 10-50)
+  q2 contact (CLICK) bottom key arm slid dx 281 (rows 1085-1175)
+  q3 cord past rest top key arm slid dx -4 (rows 10-50)
+  q3 cord past rest bottom key arm slid dx 378 (rows 1122-1212)
+{'pair': 'K1 S1-05->q1 half way', 'outline_mean_pct': 4.62, 'outline_p90_pct': 11.06, 'centroid_shift_pct': 9.48, 'area_change': 0.143, 'changed_pct_of_916': 24.11, 'max_change_outside_layers': 7.0}
+{'pair': 'q1 half way->q1b three quarters', 'outline_mean_pct': 2.33, 'outline_p90_pct': 6.56, 'centroid_shift_pct': 2.05, 'area_change': 0.01, 'changed_pct_of_916': 17.36, 'max_change_outside_layers': 7.5}
+{'pair': 'q1b three quarters->q2 contact (CLICK)', 'outline_mean_pct': 1.15, 'outline_p90_pct': 3.33, 'centroid_shift_pct': 1.61, 'area_change': 0.09, 'changed_pct_of_916': 16.08, 'max_change_outside_layers': 11.0}
+{'pair': 'q2 contact (CLICK)->K2 S1-06', 'outline_mean_pct': 8.54, 'outline_p90_pct': 23.54, 'centroid_shift_pct': 13.13, 'area_change': 0.003, 'changed_pct_of_916': 21.87, 'max_change_outside_layers': 7.9}
+{'pair': 'K2 S1-06->q3 cord past rest', 'outline_mean_pct': 8.7, 'outline_p90_pct': 25.88, 'centroid_shift_pct': 12.45, 'area_change': 0.031, 'changed_pct_of_916': 20.83, 'max_change_outside_layers': 9.5}
+{'pair': 'q3 cord past rest->K2 S1-06 settle', 'outline_mean_pct': 8.7, 'outline_p90_pct': 25.88, 'centroid_shift_pct': 12.45, 'area_change': 0.03, 'changed_pct_of_916': 20.83, 'max_change_outside_layers': 9.5}
+frames 15

@@ -1,0 +1,258 @@
+{
+ "scene1": "render/s1-light/S1L-v3.4.mp4",
+ "scene1_wav": "audio-s1-light/mix-S1-L6.wav",
+ "scene4": "render/s4-light/S4L-v4.mp4",
+ "scene4_wav": "audio-s4-light/mix-S4-L3.wav",
+ "frames": {
+  "S1": 852,
+  "S4": 1152,
+  "S5_end": 2486,
+  "total": 4490
+ },
+ "seconds": {
+  "S1": 28.4,
+  "S4": 38.4,
+  "S5_end": 82.86666666666666,
+  "total": 149.66666666666666
+ },
+ "s5_wounded_removal": {
+  "window_film_s": [
+   86.2,
+   89.1
+  ],
+  "track_offset_s": 15.858,
+  "frac": -1.0,
+  "corr": 0.452,
+  "old_side_offset_s": 12.8347,
+  "old_side_corr": 0.998,
+  "pre_roll_s": 0.1,
+  "per_0p4s": [
+   {
+    "t": 86.2,
+    "mix": -30.4,
+    "wounded_fit": -31.2,
+    "after": -39.7
+   },
+   {
+    "t": 86.6,
+    "mix": -28.8,
+    "wounded_fit": -33.7,
+    "after": -30.5
+   },
+   {
+    "t": 87.0,
+    "mix": -26.3,
+    "wounded_fit": -34.8,
+    "after": -27.0
+   },
+   {
+    "t": 87.4,
+    "mix": -26.2,
+    "wounded_fit": -37.7,
+    "after": -26.6
+   },
+   {
+    "t": 87.8,
+    "mix": -26.9,
+    "wounded_fit": -43.2,
+    "after": -27.0
+   },
+   {
+    "t": 88.2,
+    "mix": -26.8,
+    "wounded_fit": -51.7,
+    "after": -26.8
+   },
+   {
+    "t": 88.6,
+    "mix": -27.1,
+    "wounded_fit": -54.9,
+    "after": -27.1
+   }
+  ]
+ },
+ "s1_tail": {
+  "fit_window_s": [
+   25.6,
+   27.55
+  ],
+  "track_pos_at_S1_end_s": 15.58,
+  "corr": 0.95,
+  "frac": -0.15,
+  "window_mix_dB": -30.9,
+  "residual_dB": -42.3,
+  "tail_s": 3.2,
+  "music_level_dB_at_27p6": -28.7,
+  "ride_min_dB": -1.4,
+  "music_level_dB_S4_t0_0p5": -26.9
+ },
+ "s4_wav_vs_mp4_audio_corr": 0.9963,
+ "s4_music_out": {
+  "stem": "audio-s4-light/stems-S4-L3/music.wav",
+  "lag_samples": 0,
+  "gain": [
+   [
+    1.5129,
+    -0.0046
+   ],
+   [
+    0.0123,
+    1.5176
+   ]
+  ],
+  "fit_residual_dB": -26.5,
+  "fit_window_dB": -23.0,
+  "fade_S4_t": [
+   36.1,
+   37.9
+  ],
+  "wounded_track_pos_at_fade_end_s": 69.8,
+  "wounded_corr": 0.991,
+  "music_dB_per_0p25s_last_3s": [
+   -26.1,
+   -25.7,
+   -24.2,
+   -24.5,
+   -24.0,
+   -26.2,
+   -25.1,
+   -30.0,
+   -33.8,
+   -42.9,
+   -200.0,
+   -200.0
+  ],
+  "mix_dB_per_0p25s_last_3s": [
+   -24.3,
+   -24.8,
+   -24.2,
+   -24.5,
+   -24.0,
+   -26.2,
+   -25.0,
+   -30.0,
+   -33.6,
+   -41.9,
+   -47.0,
+   -48.6
+  ]
+ },
+ "s1_gain_dB": 0.6,
+ "s5_gain_dB": -1.0,
+ "s4_bus": {
+  "gain_dB": 1.5,
+  "pre_peak_dBFS": -0.4,
+  "limiter_ceiling_dB": -1.5,
+  "limiter_lag_samples": 48,
+  "max_gain_reduction_dB": 1.19,
+  "seconds_over_1dB_gr": 0.32,
+  "worst_at_S4_t": 29.48
+ },
+ "peaks_dBFS": {
+  "S1": -1.79,
+  "S4": -1.5,
+  "S5": -2.28
+ },
+ "exact": {
+  "S1_before_27p6_is_S1_times_gain": true,
+  "S5_after_fade_and_removal_is_combined_minus_1dB": true
+ },
+ "loudness_wav": {
+  "I": -15.5,
+  "S1": -15.1,
+  "S4": -17.3,
+  "S5_end": -15.3
+ },
+ "joins": {
+  "S1-S4": {
+   "film_s": 28.4,
+   "click_ratio": 0.849,
+   "rms_dB_per_0p25s_from_minus2s": [
+    -30.3,
+    -30.1,
+    -31.9,
+    -31.4,
+    -35.0,
+    -26.8,
+    -27.6,
+    -28.8,
+    -26.8,
+    -25.8,
+    -29.2,
+    -27.7,
+    -32.4,
+    -34.7,
+    -35.5,
+    -39.0,
+    -42.4,
+    -44.3,
+    -44.7,
+    -44.2
+   ]
+  },
+  "S4-S5": {
+   "film_s": 66.8,
+   "click_ratio": 0.142,
+   "rms_dB_per_0p25s_from_minus2s": [
+    -22.5,
+    -24.7,
+    -23.5,
+    -28.5,
+    -32.1,
+    -40.4,
+    -45.5,
+    -44.6,
+    -40.5,
+    -34.3,
+    -29.9,
+    -28.1,
+    -27.7,
+    -27.4,
+    -28.3,
+    -27.8,
+    -27.3,
+    -28.3,
+    -27.8,
+    -28.0
+   ]
+  },
+  "S1 end fade start 27.6": {
+   "film_s": 27.6,
+   "click_ratio": 1.065
+  },
+  "S1 tail end": {
+   "film_s": 31.6,
+   "click_ratio": 1.531
+  },
+  "S4 room fade start": {
+   "film_s": 66.65,
+   "click_ratio": 0.201
+  },
+  "S5 sound start (pre-roll)": {
+   "film_s": 66.7,
+   "click_ratio": 0.201
+  },
+  "S5 Wounded removal end": {
+   "film_s": 69.6,
+   "click_ratio": 0.789
+  },
+  "S4 music fade start": {
+   "film_s": 64.5,
+   "click_ratio": 0.08
+  },
+  "S4 music gone": {
+   "film_s": 66.3,
+   "click_ratio": 0.347
+  },
+  "walk audio window": {
+   "film_s": 77.22,
+   "click_ratio": 0.53
+  },
+  "walk4 to ending4 picture switch": {
+   "film_s": 132.767,
+   "click_ratio": 0.045
+  }
+ },
+ "out": "render/film-NEW3.mp4",
+ "out_frames": 4490
+}

@@ -1,0 +1,10 @@
+Reel eight Scene 6 audio exists: projects/everyday-ai-totli-zabaan-hi/audio-s6/ (build_s6.py, S6-NOTES.md, scene6-mix.wav, scene6-timing.json, render/s6-audio/listen.html). Read S6-NOTES.md and build_s6.py only as far as needed.
+
+The owner's note: a 2 year old can hardly speak, so the toddler line "Mumma... bai! Bai!" is replaced by JUST BABY SOUNDS, but the baby is TRYING TO SPEAK SOMETHING. No "Mumma", no clear word. Not random happy babble: a small, determined attempt, stopping and trying again, reaching for a word he cannot quite make, "b.. ba.. bai.. bai", happy and insistent, never crying. This mirrors the film's heart: his paralysed mother later fights for a word the same way ("Be.. be.. bai.. bai.."), and she understood him when nobody else could. The rhythm of attempts matters more than any syllable. Nani's next line "Arre, bye bye?" must still make sense as her mishearing it. It must sound like a real baby of about 2, small, not a child actor.
+
+Do this, best source first:
+1. A real recording of a baby or toddler babbling, CC0 or public domain only (Wikimedia Commons, or a Freesound item you can fetch without login; Commons API works from curl). Prefer one with a "ba ba" or "bai" like syllable. Note source and licence in media/sfx/s6/SOURCES.md.
+2. If none fits, ElevenLabs voice takes with key BOY, text only baby syllables, at most 4 takes, 1000 credits at most, then raise the pitch 3 to 5 semitones and shorten syllables. Save in media/voice/s6/ as toddler-babble-*.
+Pass it through the same tape speaker chain as the other tape voices. Length about 2 to 2.5 s in the same slot (starts 3.0), keep every other line where it is unless the gap sounds wrong.
+
+Also lower the whole scene mix about 2 dB so it sits near -15 LUFS like Scenes 1 and 2, true peak under -2.4. Update scene6-mix.wav, scene6-mix-B.wav (B: only young Mummy +1 semitone now), scene6-timing.json, listen.html (add up to 2 alternate babbles to hear), S6-NOTES.md. Do not touch Scenes 1 to 5 files. Stop after that. Final reply under 8 lines, say what source was used.

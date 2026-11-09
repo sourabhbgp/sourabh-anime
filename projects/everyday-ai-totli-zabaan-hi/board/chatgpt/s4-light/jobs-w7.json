@@ -1,0 +1,16 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "GC-IB",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/tiles/GC-face-tile.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/tiles/GC-end.png"
+   ],
+   "prompt": "Image 1 is a 2 by 2 sheet of four identical panels of the same woman's face looking down at a fallen glass (start key). Image 2 is the end key: her head turned a little to picture-right, eyes up to the right toward a water jug. Edit image 1 in place so the four panels become the in-between drawings of that look, in reading order (top left, top right, bottom left, bottom right). Her eyes NEVER look at the camera: the gaze travels from down, to down and to the picture-right, to level picture-right, to up and to the picture-right. 1 eyes still low, just starting to slide to picture-right, head unchanged; 2 eyes low and to picture-right, head turning slightly; 3 eyes level and to picture-right, head turned a little more; 4 eyes up and to picture-right as in image 2, head turned as in image 2. Eyelids normal, no white showing above or below the iris, not wide or startled. Eyebrows stay raised and together, lips slightly parted, the right mouth corner (picture-left) a little lower and slack. Eyes dry, no tears, no wet streaks or shine on the cheeks. Keep the four panels exactly the same size and position with the same thin white gutters, the SAME crop scale and framing as image 1 (same head size and position, same hair, same nightdress, same background), same light and drawing style. No text, no numbers.",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s4-light/GC-IB.png"
+  }
+ ]
+}

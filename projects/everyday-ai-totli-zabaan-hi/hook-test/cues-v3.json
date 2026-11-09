@@ -1,0 +1,71 @@
+{
+  "_about": "Hook S1 mix v1 placements (from SOUND-PLAN.md plus its Decisions). Never edit in place: a new mix is a new cue file. v2 = v1 plus the 5 fixes of reviews/sound-r1.md. v3 = v2 with Mummy re-voiced (struggling stroke speech, voice NOTES v2), refitted. Levels in dB relative to A (Beta's line 04, integrated over its speech span). Beds: integrated level while playing. Hits: momentary (400 ms) max. Times in seconds from frame 0.",
+  "version": "v3",
+  "dur": 13.2,
+  "end_fade": [12.9, 13.2],
+  "A_lufs": -14.0,
+  "A_span": [7.30, 9.94],
+  "cuts": [["S1-01", 0.0], ["S1-02", 1.5], ["S1-03", 2.8], ["S1-04", 4.0], ["S1-04b", 5.0], ["S1-05", 6.1], ["S1-06", 6.6], ["S1-07", 7.1], ["S1-08", 10.1], ["S1-09", 11.1]],
+  "syllables": [["01 bhee", 0.0, 1.49], ["01 hta", 1.61, 2.19], ["02 bhe", 2.22, 3.10], ["02 frag", 3.37, 3.46], ["02 ta", 3.64, 3.95]],
+  "qa_lines": [["01 Mummy Bhee...hta (far)", "v01", 0.0, 2.19], ["01 breathy hta alone", "v01", 1.61, 2.19], ["02 Mummy Bhe...ta (closer)", "v02", 2.22, 3.95], ["03 chuckle", "v03", 3.11, 3.69], ["04 Beta line (A)", "v04", 7.30, 9.94]],
+  "whisper_segments": [["line 1", 0.0, 2.21], ["line 2", 2.21, 4.0], ["line 4", 7.1, 10.1]],
+  "ir": {"house": 0.6, "bedroom": 0.4, "openair": 1.1},
+  "voices": [
+    {"id": "v01", "file": "media/voice/hook/01-mummy-beta1-v2.wav", "t": 0.00, "level": -6, "hp": 250, "lp": 3000, "room": "house", "wet_under": 6, "pan": 0.0,
+     "what": "Mummy line 1 Be...ta, far, inside the house heard from outside (Decision 9 said A-7; A-6 to reach about -16 LUFS)"},
+    {"id": "v02", "file": "media/voice/hook/02-mummy-beta2-v2.wav", "t": 2.22, "cut_at": [3.93, 3.97], "cut_what": "her call 2 breaks off as her hand finds his (catch 3.95)",
+     "out": {"level": -6, "hp": 250, "lp": 2500, "room": "house", "wet_under": 6},
+     "in": {"level": -4, "hp": 120, "lp": null, "room": "bedroom", "wet_under": 12},
+     "xfade": [2.40, 2.85], "pan": 0.0,
+     "what": "Mummy line 2 Be...ta, closer; outside chain crossfades into across-the-room as we pass the glass"},
+    {"id": "v03", "file": "media/voice/hook/03-beta-chuckle.wav", "t": 3.11, "level": -8, "hp": 120, "lp": null, "room": "bedroom", "wet_under": 12, "pan": 0.15,
+     "what": "Beta soft chuckle at his phone, in her break and over the start of her ta"},
+    {"id": "v04", "file": "media/voice/hook/04-beta-haath.wav", "t": 7.15, "level": 0, "hp": 80, "lp": null, "room": "bedroom", "wet_under": 19, "pan": 0.0,
+     "comp": "acompressor=threshold=-24dB:ratio=2:attack=8:release=120:knee=4",
+     "what": "Beta: Haath kyun pakad rahi ho? Bell hai na, bell bajao! (close, dry, A)"}
+  ],
+  "outside": {
+    "sweep": {"t0": 2.30, "t1": 2.80, "f0": 16000, "f1": 700, "order": 4, "drop_db": 12},
+    "wash": {"room": "bedroom", "wet_under": 10, "wet_in": [2.30, 2.80], "pan": 0.05,
+             "levels": [[3.30, -34], [10.10, -37], [11.10, -38]], "glide": 0.5},
+    "layers": [
+      {"id": "street", "file": "media/sfx/hook/amb-street-base.wav", "t": 0.0, "level": -22, "pan": 0.0, "hp": [60, 2], "fade_in": [0.0, 0.25],
+       "ride_words": {"under": 0, "gaps": 3, "ramp": 0.08}, "ramp_db": [[0.0, 0], [1.5, 2]], "wash": true,
+       "what": "street bed: Bengaluru residential evening, birds, light traffic; continues as the window wash"},
+      {"id": "mainroad", "file": "media/sfx/hook/amb-mainroad-far.wav", "t": 0.0, "level": -28, "pan": 0.30, "lp": [350, 4], "fade_in": [0.0, 0.25],
+       "what": "far main road wash"},
+      {"id": "crows", "file": "media/sfx/hook/amb-crows.wav", "t": 0.0, "level": -24, "measure": "max", "lp": [5000, 2], "width": 0.8, "fade_in": [0.0, 0.25],
+       "duck_syll": -6, "ramp_db": [[0.0, 0], [1.5, -3]], "extra_duck": [[1.55, 2.25, -6]],
+       "events": [[0.85, "crow caw (ridden -6 under her bhee)"], [1.23, "crow caw (ridden -6 under her bhee)"], [2.02, "crow caw (ridden under her hta)"]],
+       "what": "house crows settling on roofs"},
+      {"id": "scooter", "file": "media/sfx/hook/sp-scooter.wav", "t": 0.0, "level": -18, "measure": "max", "lp": [3000, 2], "duck_syll": -4, "extra_duck": [[1.55, 2.25, -6]], "pan_ramp": [[0.4, -0.4], [1.6, 0.2]],
+       "events": [[0.97, "scooter pass peak (under her voiced bhee, ridden -4; -10 under her breathy hta)"]], "what": "one scooter passing"}
+    ]
+  },
+  "inside": [
+    {"id": "fan-air", "file": "media/sfx/hook/fan-air.wav", "t": 2.30, "level": -30, "lp": [5000, 2], "pan": 0.0,
+     "env": [[2.30, -60], [2.70, 0], [6.55, 0], [6.78, -4], [6.80, -4], [7.20, 0], [7.22, 0], [7.32, -2], [9.94, -2], [10.40, 0], [11.10, 0], [12.10, 3]],
+     "wobble_db": 1.5, "wobble_gap": [2.5, 4.0], "seed": 8, "fallback_db": 0,
+     "what": "ceiling fan air (tone bed); -32 under his line, -27 from 11.1"},
+    {"id": "fan-tick", "file": "media/sfx/hook/fan-tick.wav", "t": 2.50, "level": -40, "hp": 400, "pan": 0.10, "chain": "equalizer=f=3127:t=q:w=6:g=-18,equalizer=f=5780:t=q:w=4:g=-12",
+     "env": [[2.50, -60], [2.80, 0], [6.55, 0], [6.78, -4], [6.80, -4], [7.20, 0]],
+     "what": "fan rattle/tick (interesting mono), barely there"}
+  ],
+  "foley": {"room": "bedroom", "wet_under": 14, "pan": 0.05, "align": "onset",
+    "hits": [
+      {"id": "catch", "file": "media/sfx/hook/fx-catch-cloth.wav", "t": 3.95, "level": -18, "hp": [120, 4], "what": "her fingers find his (cloth/skin on the catch, camera stop 4.0)"},
+      {"id": "thumb1", "file": "media/sfx/hook/fx-thumb-1.wav", "t": 4.30, "level": -28, "what": "her thumb strokes his fingers (1)"},
+      {"id": "thumb2", "file": "media/sfx/hook/fx-thumb-2.wav", "t": 4.68, "level": -30, "what": "her thumb strokes his fingers (2, softer)"},
+      {"id": "pull", "file": "media/sfx/hook/fx-pull-slide.wav", "t": 5.05, "level": -23, "lp": [5000, 2], "trim": 0.80, "fade_out": 0.15, "align": "start", "what": "skin slide: his fingers slide out of her curl (5.05 to 5.85)"},
+      {"id": "tap1", "file": "media/sfx/hook/fx-cord-tap-1.wav", "t": 5.20, "level": -24, "what": "coiled cord taps the rail (1)"},
+      {"id": "tap2", "file": "media/sfx/hook/fx-cord-tap-2.wav", "t": 5.52, "level": -27, "what": "coiled cord taps the rail (2, duller)"},
+      {"id": "clip", "file": "media/sfx/hook/fx-clip-off.wav", "t": 6.25, "level": -18, "what": "call button lifted from its clip"},
+      {"id": "rattle", "file": "media/sfx/hook/fx-cord-rattle.wav", "t": 6.28, "level": -24, "align": "start", "trim": 0.32, "fade_out": 0.10, "what": "cord rattles (6.28 to 6.60, fades from 6.50)"},
+      {"id": "click", "file": "media/sfx/hook/fx-click.wav", "t": 6.80, "level": -8, "room_under": 16, "peak_cap_dbfs": -1, "what": "CLICK: button pressed into her palm (plastic)"},
+      {"id": "click-rail", "file": "media/sfx/hook/fx-click-rail.wav", "t": 6.805, "level": -16, "room_under": 16, "what": "the button's knock on the metal rail, 5 ms after the click"}
+    ]
+  },
+  "silent_beats": [[5.85, 6.10, "her empty fingers held: nothing new"], [6.60, 6.80, "near silence before the click (fan, tick, wash -4 dB from 6.55)"],
+                   [10.10, 11.10, "S1-08 her fingers close on the button: silent, room only"], [11.10, 13.20, "S1-09 half smile: fan only, rising to A-27 by 12.1"]],
+  "bus": {"limit_dbfs": -2.0, "attack_ms": 1, "release_ms": 150, "oversample": 4}
+}

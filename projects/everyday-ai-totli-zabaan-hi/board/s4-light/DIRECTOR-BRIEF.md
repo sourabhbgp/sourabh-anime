@@ -1,0 +1,29 @@
+You are the director of Scene 4 of a short Hindi animated film for Instagram Reels (vertical 9:16). The attached SKILL files (reel-direction, reel-expression) are your skills: follow them. The film is being re-cut shorter (about 2:00 to 2:10 total), so this scene must be clear and tight: every beat readable at phone size, nothing described twice.
+
+THE FILM: A mother, about 46, had a stroke: right side paralysed, she can hardly speak. Her 19 year old son looks after her carelessly. Scene 1 (afternoon, just rebuilt, frames attached S-M1, S-G1, S-H1): he scolds her about not eating; she pats the bed and tries "Be.. be.. bai.. bai.." (baitho, sit with me); he cuts her off ("Kuch samajh nahi aa raha!"), puts the call button in her hand and leaves. Scene 4 (YOURS): that night, alone. Scene 5: at 2 AM he comes home from a party and finds an old tape (Scene 6): as a toddler he said "bai!" and his young mother understood at once he meant baitho. Scene 7: he goes to her room, finds her ASLEEP with her hand out toward the bell (S7-01-door.png, S7-02-her.png), sees the plug on the floor, plugs it in, sits by her and sleeps holding her hand. Scene 8: morning, she wakes, he stays.
+
+SCENE 4, the creator's beats (keep all, in this order, add nothing big):
+1. A PROPER time pass from the afternoon of Scene 1 to night. He does NOT like a clock going day to night. Earlier the light draining on her frame was used. Propose your best time pass (plus one alternative) that reads instantly on a phone and is buildable from drawn stills.
+2. Night. She is now SITTING propped up in bed (no longer lying), drawn with the same face as Scene 1 (MUM-FACE-REF-S8-06.png and the Scene 1 frames). Because this scene must show several actions, her face can be smaller in frame than in Scene 1 (your call per shot).
+3. She sees her medicine (the tablet in a small steel bowl on the over-bed tray); she must take it; it needs water. The steel glass is EMPTY. The creator suggests making the glass FALL (she reaches for it, it tips and falls, empty, a hollow clang, no water) so the viewer's attention goes to the glass. Your call: use it if it makes "there is no water" read faster and stronger, otherwise propose better. (Earlier the empty glass was shown from a top view; the creator felt the scene repeated one note.)
+4. She presses the call bell (the button on its coiled cord, the one he put in her hand). Nothing. Again. Nothing.
+5. She sees the bell's plug is OUT of the wall socket, lying on the floor. (No phone charger anywhere.) She does not know how.
+6. The struggle: she tries to move, lifting her leg / pulling the blanket, the good foot pushes, the other lies dead; it is not possible. The creator liked this beat in the old version (see the sheet around 60 to 66 s).
+7. She calls toward the dark door for help: "Be.. be.." (the same broken word as in Scene 1). Silence.
+8. She swallows the tablet dry, eyes shut, throat working.
+9. The cry: helpless, not a breakdown. A few tears come while she fights for the word: "Be.. be.. bai.. bai.." then, broken, "Be...ta." NOT sobbing like a baby, no heavy streams of tears, no contorted siege face like before (the old cry, sheet about 75 to 86 s, is REJECTED for that reason). Quiet, held, helpless.
+10. She closes her eyes and falls asleep, her good hand out toward the bell on the blanket, so the scene ends exactly in the pose and room state he finds in Scene 7 (match S7-02-her.png: lying back asleep, hand out, plug on the floor, lamp on, night).
+
+FACTS: Her room as in Scene 1 (bed head at the left wall under the window, over-bed tray with the untouched dinner plate, steel glass, steel bowl with the tablet, bedside table with lamp, call button on a coiled cord, low wall socket by the bedside table, door on the back wall at right). She wears the blue/lavender flower nightdress, grey streaks in her hair, bindi, gold studs; looks ill, not old. Right arm and leg do not move; she uses her left hand. Night: dim, lamp light, but everything visible, not near black.
+
+RULES: drawn still frames only (single 9:16 frames, made with ChatGPT image), slow camera moves, crossfades, in-between drawings (6 per move, in one grid) for eye and expression changes and hand actions; no video models; never warp part of a still. Vary the camera angle per beat with a motive (the creator loved how Scene 1's camera height told the story), one side of the line, soft transitions, no shot under about 1 s, one fixed set (only the camera moves; props stay where they are). Characters at most about half the frame except emotional closes (face about 40 to 45 percent of width, room visible). Tears allowed only from the cry on, and only a few. Her voice lines exist already (her stutters and the "Be...ta" take); you may place them.
+TARGET LENGTH: about 28 to 32 s for the whole scene. Count the images: as few new drawings as the story needs (budget about 15 to 20 images including edits and in-between grids).
+
+DELIVER, plainly and short:
+1. The time pass: best plus one alternative, one line each why.
+2. Your call on the falling glass, two lines why.
+3. Shot list: #, start to end s, setup/angle (height, side, lens feel), what we see, her face, camera move, transition to the next, NEW image / EDIT of which / in-between grid / REUSE.
+4. For every new image or edit: the exact ChatGPT prompt (one paragraph, full description, portrait 9:16) and refs to attach in order (choose from: MUM-FACE-REF-S8-06, S-M1, S-G1, S-H1, S7-02-her, S7-01-door, and your own new frames by name). For in-between grids: start and end image and what changes.
+5. Sound in a few lines: the clang, the bell clicks, silence, her lines, music ("Wounded" by Kevin MacLeod is the film's sad track; music under the cry is a soft swell, never loud).
+6. Three lines: why this will hurt and stay clear.
+No preamble.

@@ -1,19 +1,13 @@
 # State
 
+## 2026-11-09 (night): reel eight CLOSED and merged to main
+
+- Live: Instagram DfhYOhANsIk, YouTube shorts/nP46QtPdP6Y (public), Facebook posted by Sourabh. Next: read the numbers tomorrow (reel-analytics skill), add a reading to docs/analytics.md; then the next reel on a new branch.
+- Closed: 70.6 GB of drafts deleted; the 968-file keep set (4.4 GB) is on HF (`media.py pull projects/everyday-ai-totli-zabaan-hi` brings it back); learnings folded into the skills. Quotas: Codex 98% (resets Thu 2026-11-12); Anthropic API Console spending limit reached (resets 2026-12-01 unless raised).
+
 ## 2026-11-07: reel nine closed; session closed by Sourabh
 
 - Reel nine "Anjaan aadmi": Instagram live 2026-11-06 (DfZg3n7Mp2G), YouTube Short public 2026-11-07 (mBB5-90bZno). Media on HF, merged to main.
-- **Next, when he says:** reel eight, branch `reel/08-totli-zabaan`, main folder: read `projects/everyday-ai-totli-zabaan-hi/HANDOFF.md`, redo Scenes 1, 2 and 4. API credit expires 2026-11-10.
-
-## 2026-11-07: reel nine "Anjaan aadmi" POSTED and closed out (branch `reel/09-anjaan-aadmi`)
-
-- Posted on Instagram 2026-11-06 (DfZg3n7Mp2G); YouTube Short mBB5-90bZno (Private). Final: `out/draft-10.mp4` (audio v19).
-- Media on HF (`MEDIA.json`), freed locally; learnings folded into the reel, reel-script, reel-direction and reel-art skills.
-
-## 2026-11-06: reel nine "Anjaan aadmi" (comedy short), paused by Sourabh
-
-- **Read `projects/everyday-ai-anjaan-aadmi-hi/HANDOFF.md` first.** Worktree `~/Desktop/sourabh-anime-reel09`, branch `reel/09-anjaan-aadmi`. Best film `out/draft-6.mp4`.
-  Next: Papa's two new lines (audio first, his ear), redo the reaction shot inside the story, rebuild. Claude API for most work; images by independent Sonnet agents in ChatGPT in Chrome; no Codex for images.
 
 ## 2026-11-01: 50K milestone session CLOSED (on `main`)
 

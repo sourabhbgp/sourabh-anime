@@ -1,0 +1,252 @@
+{
+ "version": "S1TB",
+ "file": "audio-s1-test/mix-S1TB.wav",
+ "sr": 48000,
+ "dur": 33.0,
+ "frame0": "audio sample 0 = picture frame 0",
+ "beta_first_word": 0.5,
+ "camera": {
+  "note": "no dive: the room from frame 0"
+ },
+ "events": [
+  {
+   "t": -0.6,
+   "layer": "outside",
+   "what": "glass: outside lowpass 16000 Hz to 700 Hz and -12 dB (eased), no glass sound, no whoosh",
+   "until": -0.05
+  },
+  {
+   "t": -0.05,
+   "layer": "outside",
+   "what": "street continues only as the window wash (700 Hz, bedroom IR), A-33; crows, road, scooter gone by 0.0"
+  },
+  {
+   "t": 0.0,
+   "layer": "outside",
+   "what": "evening Bengaluru residential street (birds, light traffic)",
+   "file": "media/sfx/s2-s3/amb-street-base-58.wav"
+  },
+  {
+   "t": 0.0,
+   "layer": "inside",
+   "what": "ceiling fan, air (tone bed)",
+   "file": "media/sfx/s2-s3/fan-air-s1s3.wav"
+  },
+  {
+   "t": 0.5,
+   "layer": "voices",
+   "what": "BETA: Khana kyun nahi kha rahi ho aap? Dawai bhi khaani hai!",
+   "file": "media/voice/hook-v3/picks/beta-1-khana-D1.wav",
+   "emotion": "annoyed but distracted, eyes on his phone, quick (careless, not a scold)",
+   "phrases": [
+    [
+     0.5,
+     1.67
+    ],
+    [
+     1.89,
+     2.79
+    ]
+   ],
+   "until": 2.79
+  },
+  {
+   "t": 3.1,
+   "layer": "foley",
+   "what": "her weak push: steel plate scraped a few cm on the tray",
+   "file": "media/sfx/hook-v3/fx-plate-scrape.wav",
+   "sync": "start"
+  },
+  {
+   "t": 3.4,
+   "layer": "inside",
+   "what": "fan rattle, barely there (v3c: enters at 3.4 so its 19.6 s source lasts to the hold)",
+   "file": "media/sfx/hook-v3/fan-tick-long.wav"
+  },
+  {
+   "t": 3.55,
+   "layer": "foley",
+   "what": "she pats the bed beside her",
+   "file": "media/sfx/hook-v3/fx-pat-1.wav",
+   "sync": "transient"
+  },
+  {
+   "t": 4.0,
+   "layer": "voices",
+   "what": "MUMMY: Be.. be.. bai.. bai..",
+   "file": "media/voice/hook-v3/picks/mummy-W62c-be-P2d-bai.wav",
+   "emotion": "broken, trying to call him and say 'baitho' (sit), not a moan",
+   "phrases": [
+    [
+     4.0,
+     4.11
+    ],
+    [
+     4.45,
+     4.61
+    ],
+    [
+     5.19,
+     5.76
+    ],
+    [
+     6.45,
+     7.0
+    ]
+   ],
+   "until": 7.0
+  },
+  {
+   "t": 6.05,
+   "layer": "foley",
+   "what": "a second weaker pat, between her two bai tries",
+   "file": "media/sfx/hook-v3/fx-pat-2.wav",
+   "sync": "transient"
+  },
+  {
+   "t": 7.85,
+   "layer": "voices",
+   "what": "BETA: Ab kya chahiye aapko? Kya be-be, kya bol rahi ho? Kuch samajh nahi aa raha!",
+   "file": "media/voice/hook-v3/picks/beta-2-ab-kya-D1.wav",
+   "emotion": "impatient, a bit fed up: the most edge, not a shout",
+   "phrases": [
+    [
+     7.85,
+     9.1
+    ],
+    [
+     9.32,
+     9.8
+    ],
+    [
+     9.98,
+     10.71
+    ],
+    [
+     10.87,
+     11.82
+    ]
+   ],
+   "until": 11.82
+  },
+  {
+   "t": 11.88,
+   "layer": "foley",
+   "what": "her trembling reach: a soft sheet and sleeve rustle (adina.trx 856380, CC0); starts after line 2 ends (11.82)",
+   "file": "media/sfx/hook-v3/fx-reach-rustle.wav",
+   "sync": "start"
+  },
+  {
+   "t": 11.97,
+   "layer": "inside",
+   "what": "before the hit: fan and wash dip 5 dB, back by 17.60",
+   "until": 16.7
+  },
+  {
+   "t": 12.13,
+   "layer": "foley",
+   "what": "her weak hand knocks the plastic pill organizer off the tray edge: a small hollow knock (Lemato 697091, CC0)",
+   "file": "media/sfx/hook-v3/fx-pillbox-knock.wav",
+   "sync": "transient"
+  },
+  {
+   "t": 12.41,
+   "layer": "foley",
+   "what": "THE HIT: the 7-day pill box lands on the tiled floor, a hollow plastic clack and two small bounces (Lemato 697092, CC0); A-1.5 (v3e plate A-0.75): the clack is so short that its own stem cap already takes 4 dB off the peak",
+   "file": "media/sfx/hook-v3/fx-pillbox-clack.wav",
+   "sync": "transient"
+  },
+  {
+   "t": 12.42,
+   "layer": "foley",
+   "what": "several flip lids snap open on impact (three snaps from Nado 844671 'Weekly Pill Organizer Sounds', CC0)",
+   "file": "media/sfx/hook-v3/fx-pillbox-lids.wav",
+   "sync": "transient"
+  },
+  {
+   "t": 12.44,
+   "layer": "foley",
+   "what": "the tablets scatter and skitter across the tiles (adafdf 523697, CC0)",
+   "file": "media/sfx/hook-v3/fx-pills-skitter.wav",
+   "sync": "start"
+  },
+  {
+   "t": 12.47,
+   "layer": "foley",
+   "what": "more tablets rattling out and settling (FOSSarts 762395 spill part, CC0)",
+   "file": "media/sfx/hook-v3/fx-pills-spill.wav",
+   "sync": "start"
+  },
+  {
+   "t": 16.8,
+   "layer": "voices",
+   "what": "BETA (into his earbud): Haan bhai, aa raha hoon! Yahan toh roz ka yahi hai.",
+   "file": "media/voice/hook-v3/picks/beta-3-haan-bhai-D1.wav",
+   "emotion": "quick venting to a friend, careless",
+   "phrases": [
+    [
+     16.8,
+     18.01
+    ],
+    [
+     18.23,
+     19.32
+    ]
+   ],
+   "until": 19.32
+  },
+  {
+   "t": 19.67,
+   "layer": "foley",
+   "what": "he presses the call button into her good hand",
+   "file": "media/sfx/hook-v3/fx-button-palm.wav",
+   "sync": "transient"
+  },
+  {
+   "t": 19.86,
+   "layer": "voices",
+   "what": "BETA: Kuch chahiye toh ye button dabao. Nurse didi aa jayengi.",
+   "file": "media/voice/hook-v3/picks/beta-4-button-D1.wav",
+   "emotion": "flat, offhand, already leaving",
+   "phrases": [
+    [
+     19.86,
+     21.21
+    ],
+    [
+     21.43,
+     22.36
+    ]
+   ],
+   "until": 22.36
+  },
+  {
+   "t": 23.45,
+   "layer": "foley",
+   "what": "his exit: the door creaks open, no close",
+   "file": "media/sfx/hook-v3/fx-door-creak.wav",
+   "sync": "start"
+  },
+  {
+   "t": 24.95,
+   "layer": "foley",
+   "what": "alone, she pats the empty bed",
+   "file": "media/sfx/hook-v3/fx-pat-1.wav",
+   "sync": "transient"
+  },
+  {
+   "t": 25.37,
+   "layer": "foley",
+   "what": "a slower, softer pat",
+   "file": "media/sfx/hook-v3/fx-pat-3.wav",
+   "sync": "transient"
+  },
+  {
+   "t": 25.8,
+   "layer": "foley",
+   "what": "last pat, almost nothing; then room only",
+   "file": "media/sfx/hook-v3/fx-pat-2.wav",
+   "sync": "transient"
+  }
+ ]
+}

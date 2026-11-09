@@ -1,0 +1,189 @@
+{
+ "scene": "Reel 8, Scene 6",
+ "t0_film": 112.9,
+ "total": 24.0,
+ "variant": "A",
+ "lines": [
+  {
+   "id": "toddler",
+   "take": "babble-3",
+   "start": 3.0,
+   "end": 4.96,
+   "film_start": 115.9,
+   "film_end": 117.86,
+   "gain_db": -2.5,
+   "text": "TODDLER (tape): no words, baby sounds trying for one: b'.. b'.. ba-ba-ba-bai"
+  },
+  {
+   "id": "nani",
+   "take": "N2",
+   "start": 5.76,
+   "end": 8.93,
+   "film_start": 118.66,
+   "film_end": 121.83,
+   "gain_db": 2.9,
+   "text": "NANI (tape, behind the camera): Arre, bye bye? Kahan chale?"
+  },
+  {
+   "id": "mummy1",
+   "take": "M1",
+   "start": 9.3,
+   "end": 13.1,
+   "film_start": 122.2,
+   "film_end": 126.0,
+   "gain_db": 4.7,
+   "text": "YOUNG MUMMY (tape): Bye nahi Amma. Baitho bol raha hai."
+  },
+  {
+   "id": "mummy2a",
+   "take": "A2",
+   "start": 14.3,
+   "end": 15.52,
+   "film_start": 127.2,
+   "film_end": 128.42,
+   "gain_db": 12.0,
+   "text": "YOUNG MUMMY (tape): Lo, baith gayi."
+  },
+  {
+   "id": "mummy2b",
+   "take": "A2",
+   "start": 17.1,
+   "end": 18.18,
+   "film_start": 130.0,
+   "film_end": 131.08,
+   "gain_db": 8.3,
+   "text": "YOUNG MUMMY (tape): ...Kahin nahi ja rahi."
+  }
+ ],
+ "foley": [
+  {
+   "id": "pat1",
+   "t": 3.2,
+   "what": "toddler's palm pats the charpai, inside the tape",
+   "src": "media/sfx/hook-v3/fx-pat-1.wav"
+  },
+  {
+   "id": "pat2",
+   "t": 3.74,
+   "what": "toddler's palm pats the charpai, inside the tape",
+   "src": "media/sfx/hook-v3/fx-pat-2.wav"
+  },
+  {
+   "id": "sit",
+   "t": 13.8,
+   "what": "she sits beside him: cloth settles, inside the tape",
+   "src": "media/sfx/s4-s5/fx4-cloth-settle.wav"
+  },
+  {
+   "id": "flip",
+   "t": 0.55,
+   "what": "camcorder flip screen swung open, hinge detents and a small snap",
+   "src": "freesound 676889 98.15+1.10s"
+  },
+  {
+   "id": "play",
+   "t": 1.7,
+   "what": "play button click",
+   "src": "freesound 676889 87.44+0.20s"
+  },
+  {
+   "id": "motor",
+   "t": 1.8,
+   "what": "tape mechanism engages and runs (steady), to the end, lower after the tape fades",
+   "src": "freesound 676889 29.75-47.4 s, then 46.0 back to 32.0 (reversed), 1.5 s crossfade"
+  }
+ ],
+ "music": {
+  "file": "music/v4/tracks/km-wounded.mp3",
+  "track_pos_at_t": [
+   15.25,
+   25.6
+  ],
+  "first_note_t": 15.8,
+  "first_note_note": "measured on the music stem (its attack at track pos ~26.15)",
+  "under_last_line_rel_face_db": -6.5,
+  "rise": [
+   18.3,
+   20.2
+  ],
+  "fade": [
+   21.4,
+   24.0
+  ],
+  "credit": "\"Wounded\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+ },
+ "note": "Measured only. Nobody has heard this mix.",
+ "toddler_syllable_onsets": [
+  3.02,
+  3.38,
+  4.12,
+  4.54
+ ],
+ "toddler_tries": [
+  {
+   "t": 3.0,
+   "what": "b'"
+  },
+  {
+   "t": 3.36,
+   "what": "b' again"
+  },
+  {
+   "t": 3.9,
+   "what": "ba-ba-ba-bai (one natural run, uncut)"
+  }
+ ],
+ "toddler_source": "freesound 395198 'Baby babble.mp3' by bvaudio, CC0 (HQ preview)",
+ "toddler_processing": {
+  "take": "babble-3",
+  "pitch_st": 2.0,
+  "formants": "not preserved (rubberband R3 --fine, no -F): a smaller child",
+  "attacks": "softened (baby_cute.soften: onsets ramp in over about 15 to 30 ms, steady parts untouched)",
+  "eq": "baby only, before the tape chain: 3.2 kHz -5 dB, high shelf 5 kHz -3 dB, 420 Hz +1.5 dB",
+  "syllables": "not recut"
+ },
+ "mummy1_take": {
+  "take": "M1",
+  "alt": "M2",
+  "text": "Bye nahi Amma. Baitho bol raha hai.",
+  "request": "media/voice/s6/req/mummy1-nocomma-deva.txt (Devanagari, no comma)",
+  "junction": "nahi->Amma: no gap (min -13.3 dB re peak, 5 ms RMS; 0 ms below -30 dB), voiced through with one 14 ms periodicity flicker, small f0 step 330 -> 190 Hz, no restart",
+  "junction_baitho_bol": "baitho->bol (cut 2.87 s, scene 12.17): no gap (min -16.8 dB re peak, 0 ms below -20 dB); the 39 ms silence at cut 2.68 s is the retroflex closure inside 'baiTho' (Whisper split test), kept",
+  "whisper": "बाई नहीं अम्मा, बैठो बोल रहा है (बोल = bol, not बोला)",
+  "splice": null,
+  "note": "owner note 2026-11-05 (5): no pause between nahi and Amma, none after baitho; M2 had a 0.12 s pause after Baitho, so M1. Line start stays 9.30, all later lines stay"
+ },
+ "tape_makeup_db": 7.72,
+ "room": {
+  "src": "audio-s4-s5/stems-S4S5v9/room.wav stem 56.2-63.0 s (film 106.1-112.9), first piece reversed so the join at film 112.90 runs on",
+  "pieces": 6,
+  "xfade_s": 1.4,
+  "resample": [
+   1,
+   1.013,
+   0.988,
+   1.006,
+   0.995,
+   1.009
+  ],
+  "wobble_db": 0.8
+ },
+ "beats": {
+  "tape_comes_up": [
+   1.95,
+   2.75
+  ],
+  "fist_on_finger_hold": [
+   15.52,
+   17.1
+  ],
+  "tape_drops_far": [
+   18.55,
+   20.3
+  ],
+  "silent_face": [
+   18.18,
+   24.0
+  ]
+ }
+}

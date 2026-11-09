@@ -1,0 +1,228 @@
+{
+ "title": "Reel 8 'Bai...tho': Scene 1 hook (e-konte)",
+ "fps": 30,
+ "cuts": [
+  {
+   "id": "S1-01",
+   "secs": 1.5,
+   "panels": [
+    {
+     "img": "frames/S1-01.png",
+     "note": "start full, ends on our house",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      24,
+      16,
+      46,
+      46
+     ],
+     "arrows": [
+      [
+       50,
+       60,
+       47,
+       42
+      ]
+     ]
+    }
+   ],
+   "action": "Ordinary evening in the layout. Nobody visible near our house.",
+   "camera": "Moving on frame 0: DESCEND and push toward our house, speeding up (ease-in). 3 depth layers: sky, far roofs, near roofs move at different speeds.",
+   "dialogue": [
+    "MUMMY (off screen, far inside the house, slurred, weak): Be...ta..."
+   ],
+   "sound": "Her voice is the first sound. Under it: a scooter passing, a dog. No music."
+  },
+  {
+   "id": "S1-02",
+   "secs": 1.3,
+   "panels": [
+    {
+     "img": "frames/S1-02.png",
+     "note": "push into the dim window",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      24,
+      24,
+      52,
+      52
+     ],
+     "arrows": [
+      [
+       50,
+       80,
+       50,
+       52
+      ]
+     ]
+    }
+   ],
+   "action": "Through the glass, small: her forearm low, only her hand lifting a little toward him; him one step past her head, level with the middle of the bed (still within her reach), walking left-to-right AWAY from us toward the door at the back right, smiling at his phone.",
+   "camera": "Same speed as S1-01, no felt cut. PUSH IN until the window fills the screen; dive through the glass (the room plate is nested inside the window).",
+   "dialogue": [
+    "MUMMY (off screen, closer): Be...ta..."
+   ],
+   "sound": "Street fades at the glass. Her room's fan comes up."
+  },
+  {
+   "id": "S1-03",
+   "secs": 1.2,
+   "panels": [
+    {
+     "img": "ekonte/S1-03a.png",
+     "note": "he walks away toward the door, smiling at his phone; her hand lifts",
+     "arrows": [
+      [
+       45,
+       70,
+       75,
+       55
+      ]
+     ]
+    },
+    {
+     "img": "frames/S1-03.png",
+     "note": "her fingers curl around two of his at the rail; he stops and glances back"
+    }
+   ],
+   "action": "Her weak fingers curl loosely around two of his fingers at the rail; he is pulled to a stop mid-step and glances back. THE GRIP (fixed for S1-03 to S1-06): he walks past along the bed rail; his right hand hangs relaxed at his side at rail-top height. Her weak left hand rests on the rail; it slides a few centimetres and her thin fingers curl loosely around his index and middle fingers, the way a small child holds a finger. No wrist grab, no lifted arm, no handshake. Her thumb lies on the back of his fingers.",
+   "camera": "Lands from the dive: decelerates over 0.5 s and STOPS (ease-out) as her hand catches his. The only stop of the move.",
+   "dialogue": [],
+   "sound": "Fan tick. His soft chuckle at the phone over her broken 'Be...ta'. The street faint outside."
+  },
+  {
+   "id": "S1-04",
+   "secs": 1.0,
+   "panels": [
+    {
+     "img": "frames/S1-04.png",
+     "note": "the grip: her fingers around his index and middle fingers, thumb on top"
+    }
+   ],
+   "action": "Close: the same grip: her thin fingers loosely around his index and middle fingers at the rail; her thumb strokes the back of his fingers twice. THE GRIP (fixed for S1-03 to S1-06): he walks past along the bed rail; his right hand hangs relaxed at his side at rail-top height. Her weak left hand rests on the rail; it slides a few centimetres and her thin fingers curl loosely around his index and middle fingers, the way a small child holds a finger. No wrist grab, no lifted arm, no handshake. Her thumb lies on the back of his fingers.",
+   "camera": "Insert, fixed. Hands animated (keys + in-betweens) on one fixed background.",
+   "dialogue": [],
+   "sound": ""
+  },
+  {
+   "id": "S1-04b",
+   "secs": 1.1,
+   "panels": [
+    {
+     "img": "ekonte/S1-04b-1.png",
+     "note": "key 1: his wrist flicks up-right; her fingers still around his two"
+    },
+    {
+     "img": "ekonte/S1-04b-2.png",
+     "note": "key 2: his fingers slide out; only fingertips touch",
+     "arrows": [
+      [
+       45,
+       55,
+       70,
+       30
+      ]
+     ]
+    },
+    {
+     "img": "ekonte/S1-04b-3.png",
+     "note": "key 3: his hand gone; her fingers curved around nothing (held 0.3 s)"
+    }
+   ],
+   "action": "One quick careless shake of his hand, eyes still on the phone; his two fingers slide out of her loose curl at once (she is too weak to hold); her fingers stay curved around nothing, held 0.3 s. THE GRIP (fixed for S1-03 to S1-06): he walks past along the bed rail; his right hand hangs relaxed at his side at rail-top height. Her weak left hand rests on the rail; it slides a few centimetres and her thin fingers curl loosely around his index and middle fingers, the way a small child holds a finger. No wrist grab, no lifted arm, no handshake. Her thumb lies on the back of his fingers.",
+   "camera": "Extreme close at rail level, low, side-on. SLIGHT SLOW MOTION on the pull (about 65 % speed, not more): the shake and the fingers sliding out take about 0.8 s, then a 0.3 s hold on her empty curved fingers. Very slow push toward her hand. Animated with keys + in-betweens (about 11 drawings, on twos). Same framing reused, mirrored, for the 2008 toddler-fist shot.",
+   "dialogue": [],
+   "sound": "The fan. Skin sliding on skin, the faint tap of the coiled cord on the rail. No music."
+  },
+  {
+   "id": "S1-05",
+   "secs": 0.5,
+   "panels": [
+    {
+     "img": "frames/S1-05.png",
+     "note": "his hand takes the button out of its clip; her palm open on the rail"
+    }
+   ],
+   "action": "His free right hand reaches to the rail and takes the call button out of its clip. Her hand lies open on the rail where his fingers were.",
+   "camera": "Same insert framing, fixed.",
+   "dialogue": [],
+   "sound": "Coiled cord rattles."
+  },
+  {
+   "id": "S1-06",
+   "secs": 0.5,
+   "panels": [
+    {
+     "img": "frames/S1-06.png",
+     "note": "button pressed into her open palm"
+    }
+   ],
+   "action": "His right hand presses the call button into her open palm on the rail.",
+   "camera": "Same insert framing, fixed.",
+   "dialogue": [],
+   "sound": "CLICK: dry plastic on metal, close."
+  },
+  {
+   "id": "S1-07",
+   "secs": 3.0,
+   "panels": [
+    {
+     "img": "ekonte/S1-07a.png",
+     "note": "glances down at her, careless, voice raised"
+    },
+    {
+     "img": "ekonte/S1-07b.png",
+     "note": "eyes already back on the phone, a dismissive flick of the hand toward the button"
+    }
+   ],
+   "action": "BETA is not scolding: he talks without empathy, careless and impatient, voice raised, half his attention still on the phone. Brows slightly knitted, flat mouth, a small dismissive shrug of his free hand toward the button; no pointing, no jabbing, no shouting face. He barely looks at her.",
+   "camera": "Medium-wide from her eye line, slightly low. Fixed. Lip flap, 4 mouths, blinks.",
+   "dialogue": [
+    "BETA (impatient, careless, loud, not angry): Haath kyun pakad rahi ho? Bell hai na, bell bajao!"
+   ],
+   "sound": ""
+  },
+  {
+   "id": "S1-08",
+   "secs": 1.0,
+   "panels": [
+    {
+     "img": "ekonte/S1-08a.png",
+     "note": "she looks up at him"
+    },
+    {
+     "img": "frames/S1-08.png",
+     "note": "eyes drop; fingers close on the button"
+    }
+   ],
+   "action": "MUMMY looks up at him; then her eyes drop; her open fingers close limply around the call button. Deeply sad: eyes heavy and wet-looking but dry (no tears), brows lifted in the middle, the corner of her mouth trembling; she looks small and hurt.",
+   "camera": "Medium-wide, slightly high angle. Fixed.",
+   "dialogue": [],
+   "sound": "Room only."
+  },
+  {
+   "id": "S1-09",
+   "secs": 2.1,
+   "panels": [
+    {
+     "img": "frames/S1-09.png",
+     "note": "lopsided apologetic half smile, held; one blink"
+    }
+   ],
+   "action": "A small lopsided apologetic half smile (only the left side lifts). Eyes dry, a slight sheen. One blink. Held. Deeply sad: eyes heavy and wet-looking but dry (no tears), brows lifted in the middle, the corner of her mouth trembling; she looks small and hurt.",
+   "camera": "Same frame, held. Then Scene 2.",
+   "dialogue": [],
+   "sound": "Near silence: the fan, 2 s."
+  }
+ ]
+}

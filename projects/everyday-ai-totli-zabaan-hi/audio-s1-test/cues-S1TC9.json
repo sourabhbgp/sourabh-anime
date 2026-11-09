@@ -1,0 +1,468 @@
+{
+ "version": "S1TC9",
+ "_note": "Scene 1 emotion test (picture planned by her reactions). Built by build_cues_s1test.py from cues-A.json; never edit by hand.",
+ "dur": 38.5,
+ "A_lufs": -13.4,
+ "end_fade": [
+  37.5,
+  38.5
+ ],
+ "ir": {
+  "bedroom": 0.4,
+  "house": 0.6
+ },
+ "camera": {
+  "note": "no dive: the room from frame 0"
+ },
+ "voices": [
+  {
+   "id": "b1",
+   "file": "media/voice/hook-v3/picks/beta-1-khana-D1.wav",
+   "onset": 0.15,
+   "what": "BETA: Khana kyun nahi kha rahi ho aap? Dawai bhi khaani hai!",
+   "emotion": "annoyed but distracted, eyes on his phone, quick (careless, not a scold)",
+   "level": 0.0,
+   "pan": 0.0,
+   "comp": "acompressor=threshold=-20dB:ratio=2:attack=10:release=120:makeup=1",
+   "hp": 80,
+   "lp": null,
+   "room": "bedroom",
+   "wet_under": 19
+  },
+  {
+   "id": "m1",
+   "file": "media/voice/hook-v3/picks/mummy-W62c-be-P2d-bai.wav",
+   "onset": 5.55,
+   "what": "MUMMY: Be.. be.. bai.. bai..",
+   "emotion": "broken, trying to call him and say 'baitho' (sit), not a moan",
+   "level": -2.0,
+   "pan": -0.1,
+   "hp": 100,
+   "lp": null,
+   "room": "bedroom",
+   "wet_under": 16,
+   "eq": "treble=g=2:f=1200:t=s:w=0.7",
+   "fix": "v3c: 'Be.. be..' = the first 0.56 s of the approved media/voice/hook/variations-v7/01-W62c.wav (gap between the two be widened 0.12 s); 'bai.. bai..' = take P2 try d (media/voice/hook-v3/req/mummy-P2.txt, its second line), +1 dB; gaps 0.50 and 0.60 s; built by media/voice/hook-v3/build_mummy_v3c.py (args 0.12 0.50 0.60 1.0). Shelf softened to +2 dB to stay near the approved timbre."
+  },
+  {
+   "id": "b2",
+   "file": "media/voice/hook-v3/picks/beta-2-ab-kya-D1.wav",
+   "onset": 9.4,
+   "what": "BETA: Ab kya chahiye aapko? Kya be-be, kya bol rahi ho? Kuch samajh nahi aa raha!",
+   "emotion": "impatient, a bit fed up: the most edge, not a shout",
+   "level": 0.5,
+   "pan": 0.0,
+   "hp": 80,
+   "lp": null,
+   "room": "bedroom",
+   "wet_under": 19,
+   "comp": "acompressor=threshold=-20dB:ratio=2:attack=10:release=120:makeup=1",
+   "fix": "v3e: take D1 line 2, its own kuch; level A+0.5 (halfway between v3c +1.0 and v3d 0.0)"
+  },
+  {
+   "id": "b3",
+   "file": "media/voice/hook-v3/picks/beta-3-haan-bhai-D1.wav",
+   "onset": 20.6,
+   "what": "BETA (into his earbud): Haan bhai, aa raha hoon! Yahan toh roz ka yahi hai.",
+   "emotion": "quick venting to a friend, careless",
+   "level": -0.5,
+   "pan": 0.08,
+   "hp": 80,
+   "lp": null,
+   "room": "bedroom",
+   "wet_under": 18,
+   "comp": "acompressor=threshold=-20dB:ratio=2:attack=10:release=120:makeup=1"
+  },
+  {
+   "id": "b4",
+   "file": "media/voice/hook-v3/picks/beta-4-button-D1.wav",
+   "onset": 25.46,
+   "what": "BETA: Kuch chahiye toh ye button dabao. Nurse didi aa jayengi.",
+   "emotion": "flat, offhand, already leaving",
+   "level": -1.0,
+   "pan": 0.1,
+   "hp": 80,
+   "lp": null,
+   "room": "bedroom",
+   "wet_under": 17,
+   "comp": "acompressor=threshold=-20dB:ratio=2:attack=10:release=120:makeup=1"
+  }
+ ],
+ "outside": {
+  "_note": "street from above, then crossing the glass: one eased lowpass sweep plus a level drop on the whole outside bus, no whoosh",
+  "sweep": {
+   "t0": -0.6,
+   "t1": -0.05,
+   "f0": 16000,
+   "f1": 700,
+   "order": 2,
+   "drop_db": 12
+  },
+  "gone_by": 0.0,
+  "layers": [
+   {
+    "id": "street",
+    "file": "media/sfx/s2-s3/amb-street-base-58.wav",
+    "t": 0.0,
+    "level": -19,
+    "width": 0.7,
+    "fade_in": [
+     0.0,
+     0.12
+    ],
+    "wash": true,
+    "what": "evening Bengaluru residential street (birds, light traffic)"
+   }
+  ],
+  "wash": {
+   "level": -33,
+   "level_late": -35,
+   "late_from": [
+    27.94,
+    32.69
+   ],
+   "glide": 0.05,
+   "room": "bedroom",
+   "wet_under": 10,
+   "pan": 0.0
+  },
+  "duck_under_beta": -3
+ },
+ "inside": [
+  {
+   "id": "fan",
+   "file": "media/sfx/s2-s3/fan-air-s1s3.wav",
+   "t": 0.0,
+   "level": -29,
+   "pan": 0.0,
+   "lp": [
+    5000,
+    2
+   ],
+   "fade": [
+    [
+     0.0,
+     -60
+    ],
+    [
+     0.1,
+     0
+    ]
+   ],
+   "wobble_db": 1.2,
+   "wobble_gap": [
+    2.5,
+    4.0
+   ],
+   "seed": 5,
+   "duck_under_beta": -2,
+   "hold_lift": [
+    [
+     32.29,
+     0
+    ],
+    [
+     33.29,
+     2
+    ]
+   ],
+   "what": "ceiling fan, air (tone bed)"
+  },
+  {
+   "id": "tick",
+   "file": "media/sfx/hook-v3/fan-tick-long.wav",
+   "t": 3.4,
+   "level": -40,
+   "pan": 0.1,
+   "fade": [
+    [
+     3.4,
+     -60
+    ],
+    [
+     4.2,
+     0
+    ],
+    [
+     20.6,
+     0
+    ],
+    [
+     22.8,
+     -60
+    ]
+   ],
+   "duck_under_beta": -2,
+   "what": "fan rattle, barely there (v3c: enters at 3.4 so its 19.6 s source lasts to the hold)"
+  }
+ ],
+ "dip": [
+  14.87,
+  14.99,
+  20.5,
+  21.4
+ ],
+ "foley": {
+  "room": "bedroom",
+  "wet_under": 14,
+  "pan": -0.05,
+  "hits": [
+   {
+    "id": "scrape",
+    "file": "media/sfx/hook-v3/fx-plate-scrape-c2.wav",
+    "t": 4.2,
+    "level": -18,
+    "what": "her weak push: the steel plate slides a few cm on the tray (04a to 04b cut on it)",
+    "align": "onset"
+   },
+   {
+    "id": "pat1",
+    "file": "media/sfx/hook-v3/fx-pat-1.wav",
+    "t": 6.1,
+    "level": -24,
+    "align": "onset",
+    "what": "she pats the bed beside her"
+   },
+   {
+    "id": "pat2",
+    "file": "media/sfx/hook-v3/fx-pat-2.wav",
+    "t": 7.8,
+    "level": -28,
+    "align": "onset",
+    "tail_out": [
+     7.95,
+     8.07
+    ],
+    "what": "a second weaker pat, between her two bai tries"
+   },
+   {
+    "id": "reach",
+    "file": "media/sfx/hook-v3/fx-reach-rustle.wav",
+    "t": 14.23,
+    "level": -30,
+    "pan": -0.08,
+    "what": "her trembling reach: a soft sheet and sleeve rustle (adina.trx 856380, CC0); starts after line 2 ends (11.82)"
+   },
+   {
+    "id": "knock",
+    "file": "media/sfx/hook-v3/fx-pillbox-knock.wav",
+    "t": 15.033,
+    "level": -14,
+    "align": "onset",
+    "pan": -0.06,
+    "what": "her weak hand knocks the plastic pill organizer off the tray edge: a small hollow knock (Lemato 697091, CC0)"
+   },
+   {
+    "id": "rattle",
+    "file": "media/sfx/hook-v3/fx-pillbox-rattle.wav",
+    "t": 15.367,
+    "level": -27,
+    "align": "onset",
+    "pan": -0.06,
+    "what": "the box tips off the tray edge: tablets rattle inside it (fall in-between 5)"
+   },
+   {
+    "id": "clack",
+    "file": "media/sfx/hook-v3/fx-pillbox-clack.wav",
+    "t": 15.6,
+    "level": -1.5,
+    "align": "onset",
+    "peak_cap_dbfs": -3.0,
+    "room_under": 12,
+    "pan": -0.12,
+    "tail_out": [
+     16.19,
+     16.49
+    ],
+    "what": "THE HIT: the 7-day pill box lands on the tiled floor, a hollow plastic clack and two small bounces (Lemato 697092, CC0); A-1.5 (v3e plate A-0.75): the clack is so short that its own stem cap already takes 4 dB off the peak"
+   },
+   {
+    "id": "lids",
+    "file": "media/sfx/hook-v3/fx-pillbox-lids.wav",
+    "t": 15.61,
+    "level": -9,
+    "align": "onset",
+    "pan": -0.12,
+    "what": "several flip lids snap open on impact (three snaps from Nado 844671 'Weekly Pill Organizer Sounds', CC0)"
+   },
+   {
+    "id": "skitter",
+    "file": "media/sfx/hook-v3/fx-pills-skitter.wav",
+    "t": 15.63,
+    "level": -9,
+    "pan": -0.15,
+    "tail_out": [
+     16.59,
+     17.04
+    ],
+    "what": "the tablets scatter and skitter across the tiles (adafdf 523697, CC0)"
+   },
+   {
+    "id": "spill",
+    "file": "media/sfx/hook-v3/fx-pills-spill.wav",
+    "t": 15.66,
+    "level": -13,
+    "pan": -0.05,
+    "tail_out": [
+     16.59,
+     17.04
+    ],
+    "what": "more tablets rattling out and settling (FOSSarts 762395 spill part, CC0)"
+   },
+   {
+    "id": "button",
+    "file": "media/sfx/hook-v3/fx-button-palm.wav",
+    "t": 25.27,
+    "level": -22,
+    "align": "onset",
+    "what": "he presses the call button into her good hand"
+   },
+   {
+    "id": "door",
+    "file": "media/sfx/hook-v3/fx-door-creak.wav",
+    "t": 30.15,
+    "level": -19,
+    "pan": 0.35,
+    "room_under": 9,
+    "what": "his exit: the door creaks open, no close"
+   },
+   {
+    "id": "pat3",
+    "file": "media/sfx/hook-v3/fx-pat-1.wav",
+    "t": 32.767,
+    "level": -22,
+    "align": "onset",
+    "pitch": 0.97,
+    "what": "alone, she pats the empty bed"
+   },
+   {
+    "id": "pat4",
+    "file": "media/sfx/hook-v3/fx-pat-3.wav",
+    "t": 33.767,
+    "level": -23,
+    "align": "onset",
+    "what": "a slower, softer pat"
+   },
+   {
+    "id": "pat5",
+    "file": "media/sfx/hook-v3/fx-pat-2.wav",
+    "t": 34.967,
+    "level": -26,
+    "align": "onset",
+    "what": "last pat, almost nothing; then room only"
+   }
+  ]
+ },
+ "bus": {
+  "limit_dbfs": -2.4,
+  "oversample": 4,
+  "attack_ms": 1,
+  "release_ms": 150
+ },
+ "whisper_segments": [
+  [
+   "beta 1",
+   0.0,
+   4.1
+  ],
+  [
+   "mummy",
+   5.45,
+   8.85
+  ],
+  [
+   "beta 2",
+   9.25,
+   14.4
+  ],
+  [
+   "beta 3",
+   20.45,
+   25.3
+  ],
+  [
+   "beta 4",
+   25.36,
+   28.19
+  ]
+ ],
+ "_dip_note": "v3c: the room dips 5 dB just before the hit and stays down through the ring and the stunned hold (near-silence); it comes back only under his friend line (14.30 to 15.20), so no swell before he speaks",
+ "hold_after_hit": [
+  16.29,
+  20.45
+ ],
+ "_level_note": "v3e: as v3d (A -13.4, b3 -0.5, b4 -1.0) with b2 A+0.5",
+ "qa_windows": [
+  [
+   "S1 test",
+   0.0,
+   38.5
+  ],
+  [
+   "silence after the hit",
+   16.59,
+   20.59
+  ],
+  [
+   "after the door",
+   30.15,
+   38.5
+  ]
+ ],
+ "gaps": [
+  [
+   2.6,
+   0.6
+  ],
+  [
+   3.0,
+   0.5
+  ],
+  [
+   3.3,
+   0.45
+  ],
+  [
+   11.84,
+   0.8
+  ],
+  [
+   12.3,
+   0.84
+  ],
+  [
+   14.2,
+   3.01
+  ],
+  [
+   17.0,
+   1.8
+  ],
+  [
+   20.0,
+   2.1
+  ],
+  [
+   20.3,
+   1.85
+  ]
+ ],
+ "end_knots": [
+  [
+   37.5,
+   0
+  ],
+  [
+   38.0,
+   -7
+  ],
+  [
+   38.3,
+   -18
+  ],
+  [
+   38.5,
+   -70
+  ]
+ ]
+}

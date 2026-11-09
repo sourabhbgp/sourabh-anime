@@ -1,0 +1,9 @@
+**FAIL:** 1 major and 3 minor faults. I changed and rebuilt nothing. The report is in `render/QA-FINAL.md`, and the sheets and cut strips are in `render/qa-FINAL/` (13 MB).
+
+**Passed:** I found no black, frozen or flashing frames and no audio gaps. There are no clicks at 49.90, 112.90 or 136.90. Those are UNCUT times, so I also checked the matching FINAL joins (45.67, 105.10, 129.10) and every trim join. The whole film is −15.3 LUFS with a true peak of −1.0 dBTP. Speech peaks are the same in every scene, so no scene jumps louder. Lip flap is in sync, he is barefoot with no goggles from Scene 7, and there is no text. The narrator is clear, about 14 dB over the music, and the pull-out to the house is clean apart from fault 4.
+
+**Faults:**
+1. **Major, 155.07–158.10 (he freezes, then sinks back):** the bed in front is empty, with her pillow at the left edge and nobody on it. He is also on the far side of the bed, while the shots before and after put him on the near side. **Fix:** repaint the two drawings (S8-08a, S8-08b) with her head on that pillow and him on the camera side, or redraw both poses on the 151.8 shot's drawing (A2).
+2. **Minor, 37.87–42.9:** her hand reaching the floor and the pill box sit in the bottom 20 %. **Fix:** move that shot about 250 px up.
+3. **Minor, tray, from 129.1:** the over-bed table with the untouched thali, there at night in Scene 4, is gone in Scene 7 later the same night. **Fix:** paint it in, rolled to the foot end, in the Scene 7 and 8 wide shots.
+4. **Minor, 167.8–168.4:** in the dissolve from the wide to the window, his legs and feet show through the wall below the window. **Fix:** fade the wide out outside the window in the first 0.3 s.

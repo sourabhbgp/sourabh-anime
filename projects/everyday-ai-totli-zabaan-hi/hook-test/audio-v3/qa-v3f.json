@@ -1,0 +1,138 @@
+{
+ "version": "v3f",
+ "I": -14.7,
+ "LRA": 7.4,
+ "smax": -13.5,
+ "tp": -2.4,
+ "tp_aac": -2.2,
+ "I_aac": -14.7,
+ "pre_peak": 0.38519620067103694,
+ "worst_gr": 2.548513359434864,
+ "lines": [
+  {
+   "id": "b1",
+   "span": [
+    0.5,
+    2.79
+   ],
+   "lufs": -13.9,
+   "rel_A": -0.5,
+   "bg": -35.0,
+   "over_bg": 21.1
+  },
+  {
+   "id": "m1",
+   "span": [
+    4.0,
+    7.0
+   ],
+   "lufs": -15.4,
+   "rel_A": -2.0,
+   "bg": -40.9,
+   "over_bg": 25.5
+  },
+  {
+   "id": "b2",
+   "span": [
+    7.85,
+    11.82
+   ],
+   "lufs": -12.9,
+   "rel_A": 0.5,
+   "bg": -44.1,
+   "over_bg": 31.2
+  },
+  {
+   "id": "b3",
+   "span": [
+    14.4,
+    16.92
+   ],
+   "lufs": -13.9,
+   "rel_A": -0.5,
+   "bg": -43.7,
+   "over_bg": 29.8
+  },
+  {
+   "id": "b4",
+   "span": [
+    17.46,
+    19.96
+   ],
+   "lufs": -14.4,
+   "rel_A": -1.0,
+   "bg": -43.3,
+   "over_bg": 28.9
+  }
+ ],
+ "layers": {
+  "outside, open street 0.0-0.9 int": -15.9,
+  "outside, before first word 0.0-0.5 int": -15.7,
+  "  road (momentary max) 0.0-1.5 max": -24.7,
+  "  crows (momentary max) 0.0-1.5 max": -22.2,
+  "  scooter (momentary max) 0.0-1.5 max": -19.0,
+  "window wash 2.5-9.5 int": -33.1,
+  "window wash, final hold 21.74-23.44 int": -36.5,
+  "fan bus, gaps 2.95-3.55 int": -28.4,
+  "fan bus under Beta 2 7.85-11.82 int": -31.6,
+  "fan bus, final hold 21.74-23.44 int": -27.0,
+  "background under Beta 2 7.85-11.82 int": -30.7,
+  "all non-voice, final hold 21.74-23.44 int": -26.5,
+  "everything, the hold after the hit 13.1-14.25 int": -26.8,
+  "foley scrape 3.0-4.0 max": -21.0,
+  "foley pat1 3.4499999999999997-4.45 max": -24.0,
+  "foley pat2 5.95-6.95 max": -28.0,
+  "foley reach 11.780000000000001-12.780000000000001 max": -30.0,
+  "foley knock 12.030000000000001-13.030000000000001 max": -14.0,
+  "foley clack 12.31-13.31 max": -1.7,
+  "foley lids 12.32-13.32 max": -9.0,
+  "foley skitter 12.34-13.34 max": -9.0,
+  "foley spill 12.370000000000001-13.370000000000001 max": -13.0,
+  "foley button 17.169999999999998-18.169999999999998 max": -22.0,
+  "foley door 19.95-20.95 max": -19.0,
+  "foley pat3 20.349999999999998-21.349999999999998 max": -25.0,
+  "foley pat4 20.77-21.77 max": -28.0,
+  "foley pat5 21.2-22.2 max": -31.0
+ },
+ "mono_mix": -0.03,
+ "mono_voices": -0.05,
+ "mono_outside": -0.37,
+ "mono_inside": -0.0,
+ "mono_foley": -0.42,
+ "mono_corr": 0.972977807356459,
+ "phone_over_b1": 26.8,
+ "phone_over_m1": 28.0,
+ "phone_over_b2": 34.5,
+ "phone_over_b3": 33.9,
+ "phone_over_b4": 31.4,
+ "heard_beta 1": [
+  "khAnA kyoM nahIM khA rahI ho Apa davAI bhI khAnI hai",
+  "khAnA kyoM nahIM khA rahI ho Apa davAI bhI khAnI hai",
+  "khAnA kyoM nahIM khA rahI ho Apa davAI bhI khAnI hai",
+  "khAnA kyoM nahIM khA rahI ho Apa davAI bhI khAnI hai"
+ ],
+ "heard_mummy": [
+  "ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba",
+  "baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba ba?",
+  "baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba ba?",
+  "ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ?"
+ ],
+ "heard_beta 2": [
+  "aba kyA chAhie Apako, kyA bebe kyA bola rahI ho, kuCha samajha nahIM A rahA|",
+  "aba kyA chAhie Apako, kyA bebe kyA bola rahI ho, kuCha samajha nahIM ArA",
+  "aba kyA chAhie Apako, kyA bebe kyA bola rahI ho, kuCha samajha nahIM ArA",
+  "aba kyA chAhie Apako? kyA bebe kyA bola rahI ho? kuCha samajha nahIM A rahA?"
+ ],
+ "heard_beta 3": [
+  "hA.N bhAI A rahA hU.N yahAM to roja kA yahI hai",
+  "hA.N bhAI A rahA hU.N yahAM to rosakA yahI hai",
+  "hA.N bhAI A rahA hU.N yahAM to rosakA yahI hai",
+  "hA.N bhAI A rahA hU.N yahAM to roja kA yahI hai"
+ ],
+ "heard_beta 4": [
+  "kuCha chAhie to ye baTana dabAo, narsa dIdI A jAeMgI",
+  "kuCha chAhie to yaha baTana dabAo, narsa dIdI A jAeMgI",
+  "kuCha chAhie to yaha baTana dabAo, narsa dIdI A jAeMgI",
+  "kuCha chAhie to yaha baTana dabAo, narsa dIdI A jAeMgI."
+ ]
+}

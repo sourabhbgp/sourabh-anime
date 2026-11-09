@@ -1,0 +1,7 @@
+One final QA of a finished Hindi animated reel, before the owner posts it. Film: projects/everyday-ai-totli-zabaan-hi/render/film-H1.mp4 (2:56, 1080x1920). Follow .claude/skills/reel-qa/SKILL.md, the technical and frame checks only. Do not change or rebuild anything. You have bash (ffmpeg, ffprobe) and view_image: extract contact sheets to a temp folder under the project's render/qa-H1/, keep them small, look at every cut and every join. Scenes: 1 and 2 to 49.90, Scene 4 to 99.00, Scene 5 to 112.90, Scene 6 (tape) to 136.90, Scenes 7 and 8 to 176.40.
+
+Check: black, frozen or flashing frames; audio dropouts, clicks at 49.90, 112.90, 136.90; loudness whole and per scene, true peak; any scene jumping louder; lip flap on talking cuts; continuity across cuts (who is where, costume: from Scene 7 he is barefoot, no goggles; tray state; hands); broken hands at full size in key shots; ghosting in crossfades; safe zones (nothing important in the bottom 20 %, no text); frames that look wrong on a phone.
+
+Owner's decisions, do not flag: one old room in shot 14 of Scene 4; tape as near black and white inside the camcorder, side bars at 3.0 to 3.8 s of Scene 6; one tear at the end; lengths and pacing; the plug is unexplained in Scene 4.
+
+Report in render/QA-H1.md: pass or fail, then only real faults, with film timecode, severity (major or minor), and the exact fix. Short, at most 25 lines. Final reply: the same, under 12 lines.

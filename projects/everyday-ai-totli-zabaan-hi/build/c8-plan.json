@@ -1,0 +1,78 @@
+{
+ "_note": "Scene 1 C8 sync plan (read by the builder and the cues). Holds are frames.",
+ "fall": {
+  "start": 14.2,
+  "hit": 15.6,
+  "holds": [
+   7,
+   6,
+   6,
+   6,
+   10,
+   4,
+   3
+  ],
+  "f": {
+   "contact": 4,
+   "leave": 5
+  },
+  "g": {
+   "contact": 6,
+   "leave": 7
+  }
+ },
+ "pat_B": {
+  "contact": 7,
+  "t": 6.1,
+  "hold": 5
+ },
+ "pat_C": {
+  "contact": 7,
+  "t": 7.8,
+  "hold": 5
+ },
+ "pat_L": {
+  "contact": 7,
+  "in": 30.9,
+  "t": [
+   31.7667,
+   32.7667,
+   33.9667
+  ],
+  "holds": [
+   4,
+   5,
+   6
+  ]
+ },
+ "look": {
+  "floor": 15.6,
+  "bounce": 15.94,
+  "look_in": 16.95,
+  "xf0": 18.35,
+  "xf1": 18.68,
+  "line": 19.6,
+  "travel0": 19.82,
+  "travel1": 20.9,
+  "her": 20.95,
+  "z_push": 1.03,
+  "z_end": 1.07
+ },
+ "shift": 2.65,
+ "dur": 37.5,
+ "door": 29.15,
+ "grade_end": 35.7,
+ "m_in": 34.5,
+ "turn": {
+  "start": 18.45,
+  "hold": 4
+ },
+ "blinks": {
+  "S1-08a": [
+   22.55
+  ],
+  "S1-13a": [
+   35.9
+  ]
+ }
+}

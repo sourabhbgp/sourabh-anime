@@ -1,0 +1,57 @@
+{
+ "panel": "S1-03b.png",
+ "box": [
+  806,
+  617,
+  153
+ ],
+ "mouth": [
+  76.5,
+  91.8
+ ],
+ "fits": [
+  {
+   "mouth": 0,
+   "scale": 1.01,
+   "shift": [
+    2,
+    1
+   ],
+   "err": 5.9
+  },
+  {
+   "mouth": 1,
+   "scale": 1.01,
+   "shift": [
+    1,
+    1
+   ],
+   "err": 6.28
+  },
+  {
+   "mouth": 2,
+   "scale": 1.01,
+   "shift": [
+    1,
+    1
+   ],
+   "err": 6.07
+  },
+  {
+   "mouth": 3,
+   "scale": 1.01,
+   "shift": [
+    1,
+    1
+   ],
+   "err": 5.99
+  }
+ ],
+ "names": [
+  "closed",
+  "slight",
+  "open",
+  "round"
+ ],
+ "fits_extra": []
+}

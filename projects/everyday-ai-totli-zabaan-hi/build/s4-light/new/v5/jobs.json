@@ -1,0 +1,15 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "CRY2-WIDE",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/build/s4-light/new/v5/CRY2-PAD.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/build/s4-light/new/v5/CRY2-WIDE.png",
+   "prompt": "Image 1 is a finished illustration placed in the centre of a flat grey border. OUTPAINT: fill the grey border by extending the same scene outward, so it becomes one seamless, wider view of the same moment, as if the camera had pulled back. Keep the centre picture exactly as it is: do not redraw, move, resize or restyle anything in it; continue every line, colour and texture across the edge with no seam. In the new border area: above, more of the cream wall and the dark blue window with red-flower curtains and the steel bed head; on the right, more of the warm lit brass lamp, the steel jug on the wooden bedside table and the dark open doorway beyond; on the left, more white pillow and her dark wavy grey-streaked hair spread on it, the steel bed rail; below, more of her lavender-blue nightdress with white flowers, her curled right arm at her chest and the pink blanket over her lap. Same hand-drawn Indian anime illustration style, soft cel shading, warm lamp light at night, dim but clearly visible. No other people, no text, no border, no frame."
+  }
+ ]
+}

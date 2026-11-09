@@ -1,0 +1,366 @@
+[
+ {
+  "n": "N4-01",
+  "a": 0.0,
+  "b": 2.4,
+  "a0": 0.0,
+  "b1": 2.533,
+  "e": 1.0,
+  "join_frames": 0,
+  "beat": "where we left her; the light goes down; her eyes close at 1.4",
+  "panels": [
+   "N4-01-day",
+   "eyes"
+  ],
+  "peak": 1.015
+ },
+ {
+  "n": "N4-02",
+  "a": 2.4,
+  "b": 4.4,
+  "a0": 2.267,
+  "b1": 4.533,
+  "e": 1.0,
+  "join_frames": 8,
+  "beat": "dusk: the plug out, the charger in",
+  "panels": [
+   "N4-02-adapter",
+   "N4-02-out",
+   "N4-02-charger"
+  ],
+  "peak": 1.03
+ },
+ {
+  "n": "N4-03",
+  "a": 4.4,
+  "b": 5.7,
+  "a0": 4.267,
+  "b1": 5.8,
+  "e": 1.0,
+  "join_frames": 8,
+  "beat": "night; her eyes open at 4.90",
+  "panels": [
+   "N4-01-night",
+   "eyes"
+  ],
+  "peak": 1.015
+ },
+ {
+  "n": "N4-04",
+  "a": 5.7,
+  "b": 6.7,
+  "a0": 5.6,
+  "b1": 6.75,
+  "e": 1.0,
+  "join_frames": 6,
+  "beat": "HOME: head rolled down, eyes on the glass",
+  "panels": [
+   "N4-H-glass"
+  ],
+  "peak": 1.006
+ },
+ {
+  "n": "N4-05",
+  "a": 6.7,
+  "b": 7.9,
+  "a0": 6.65,
+  "b1": 7.95,
+  "e": 1.0,
+  "join_frames": 3,
+  "beat": "her view: the steel glass, dry",
+  "panels": [
+   "N4-G-view"
+  ],
+  "peak": 1.03
+ },
+ {
+  "n": "N4-06",
+  "a": 7.9,
+  "b": 8.8,
+  "a0": 7.85,
+  "b1": 8.9,
+  "e": 1.0,
+  "join_frames": 3,
+  "beat": "HOME: her lids sink",
+  "panels": [
+   "N4-02-M-glass"
+  ],
+  "peak": 1.005
+ },
+ {
+  "n": "N4-07",
+  "a": 8.8,
+  "b": 11.5,
+  "a0": 8.7,
+  "b1": 11.6,
+  "e": 1.0,
+  "join_frames": 6,
+  "beat": "fist; press 9.60, release 10.00, harder 10.35, release 11.10",
+  "panels": [
+   "N4-04-O-night",
+   "N4-04-O-press1",
+   "N4-04-O-press2"
+  ],
+  "peak": 1.04
+ },
+ {
+  "n": "N4-08",
+  "a": 11.5,
+  "b": 12.4,
+  "a0": 11.4,
+  "b1": 12.45,
+  "e": 1.0,
+  "join_frames": 6,
+  "beat": "HOME: her head turns to the rail",
+  "panels": [
+   "N4-H-start",
+   "N4-H-rail"
+  ],
+  "peak": 1.005
+ },
+ {
+  "n": "N4-09",
+  "a": 12.4,
+  "b": 14.0,
+  "a0": 12.35,
+  "b1": 14.05,
+  "e": 1.293,
+  "join_frames": 3,
+  "beat": "down the cord to the plug and the charger",
+  "panels": [
+   "N4-06-Plate-night"
+  ],
+  "peak": 1.017
+ },
+ {
+  "n": "N4-10",
+  "a": 14.0,
+  "b": 14.9,
+  "a0": 13.95,
+  "b1": 15.0,
+  "e": 1.0,
+  "join_frames": 3,
+  "beat": "HOME: still turned, one blink",
+  "panels": [
+   "N4-H-rail"
+  ],
+  "peak": 1.005
+ },
+ {
+  "n": "N4-11",
+  "a": 14.9,
+  "b": 16.1,
+  "a0": 14.8,
+  "b1": 16.2,
+  "e": 1.0,
+  "join_frames": 6,
+  "beat": "feet: good foot pushes",
+  "panels": [
+   "N4-07-F-rest",
+   "N4-07-F-push"
+  ],
+  "peak": 1.03
+ },
+ {
+  "n": "N4-12",
+  "a": 16.1,
+  "b": 17.0,
+  "a0": 16.0,
+  "b1": 17.1,
+  "e": 1.0,
+  "join_frames": 6,
+  "beat": "HOME: her face strains",
+  "panels": [
+   "N4-08-M-strain"
+  ],
+  "peak": 1.005
+ },
+ {
+  "n": "N4-13",
+  "a": 17.0,
+  "b": 17.8,
+  "a0": 16.9,
+  "b1": 17.9,
+  "e": 1.0,
+  "join_frames": 6,
+  "beat": "feet: not moved",
+  "panels": [
+   "N4-07-F-rest"
+  ],
+  "peak": 1.03
+ },
+ {
+  "n": "N4-14",
+  "a": 17.8,
+  "b": 19.5,
+  "a0": 17.7,
+  "b1": 19.55,
+  "e": 1.0,
+  "join_frames": 6,
+  "beat": "coordinator: not H-door (face). Over her shoulder, the back of her head toward the door: Be.. 18.50 to 19.44; push toward the door. Fist plate, the same frame as O-night: her hand has been a fist since the press",
+  "panels": [
+   "N4-04-O-press1"
+  ],
+  "peak": 1.08
+ },
+ {
+  "n": "N4-15",
+  "a": 19.5,
+  "b": 21.3,
+  "a0": 19.45,
+  "b1": 21.4,
+  "e": 1.0,
+  "join_frames": 3,
+  "beat": "the empty door; second be.. 19.74 to 20.36, then room tone",
+  "panels": [
+   "N4-15-door"
+  ],
+  "peak": 1.03
+ },
+ {
+  "n": "N4-16",
+  "a": 21.3,
+  "b": 42.3,
+  "a0": 21.2,
+  "b1": 42.4,
+  "e": 1.75,
+  "join_frames": 6,
+  "beat": "one face, one drawing, the push",
+  "panels": [
+   "N4-PEAK-tablet",
+   "N4-PEAK-dry",
+   "peakmouth",
+   "tear",
+   "peakfx"
+  ],
+  "peak": 1.655
+ },
+ {
+  "n": "N4-17",
+  "a": 42.3,
+  "b": 46.4,
+  "a0": 42.2,
+  "b1": 46.4,
+  "e": 1.0,
+  "join_frames": 6,
+  "beat": "small in her lamp light; nobody heard; room tone only",
+  "panels": [
+   "N4-12-wide"
+  ],
+  "peak": 0.952
+ },
+ {
+  "n": "N5-01",
+  "a": 46.4,
+  "b": 48.2,
+  "a0": 46.4,
+  "b1": 48.267,
+  "e": 1.0,
+  "join_frames": 0,
+  "beat": "dark hall, pool, bag corner; the front door opens",
+  "panels": [
+   "N5-01a",
+   "N5-01b"
+  ],
+  "peak": 1.06
+ },
+ {
+  "n": "N5-02",
+  "a": 48.2,
+  "b": 49.8,
+  "a0": 48.133,
+  "b1": 49.867,
+  "e": 1.0,
+  "join_frames": 4,
+  "beat": "mid-step toward us, on his phone, about to step into her light",
+  "panels": [
+   "N5-02"
+  ],
+  "peak": 1.066
+ },
+ {
+  "n": "N5-03",
+  "a": 49.8,
+  "b": 53.5,
+  "a0": 49.733,
+  "b1": 53.5,
+  "e": 1.0,
+  "join_frames": 4,
+  "beat": "the camera lets him go and settles on her door; hard cut on the impact",
+  "panels": [
+   "N5-03b",
+   "N5-03a"
+  ],
+  "peak": 1.05
+ },
+ {
+  "n": "N5-04",
+  "a": 53.5,
+  "b": 54.5,
+  "a0": 53.5,
+  "b1": 54.6,
+  "e": 1.0,
+  "join_frames": 0,
+  "beat": "THE FALL (the one hard cut)",
+  "panels": [
+   "N5-04"
+  ],
+  "peak": 1.02
+ },
+ {
+  "n": "N5-05",
+  "a": 54.5,
+  "b": 55.6,
+  "a0": 54.4,
+  "b1": 55.7,
+  "e": 1.0,
+  "join_frames": 6,
+  "beat": "he sits, the torch beam swings to the bag",
+  "panels": [
+   "beam"
+  ],
+  "peak": 1.029
+ },
+ {
+  "n": "N5-06",
+  "a": 55.6,
+  "b": 56.9,
+  "a0": 55.5,
+  "b1": 57.0,
+  "e": 1.0,
+  "join_frames": 6,
+  "beat": "the stamped hand takes the lens end",
+  "panels": [
+   "N5-06"
+  ],
+  "peak": 1.06
+ },
+ {
+  "n": "N5-07",
+  "a": 56.9,
+  "b": 58.8,
+  "a0": 56.8,
+  "b1": 58.933,
+  "e": 1.0,
+  "join_frames": 6,
+  "beat": "the camcorder: Sourabh, 2 saal; settled for the last 0.6 s",
+  "panels": [
+   "n45-N5-07-named"
+  ],
+  "peak": 1.04
+ },
+ {
+  "n": "N5-08",
+  "a": 58.8,
+  "b": 60.3,
+  "a0": 58.667,
+  "b1": 60.3,
+  "e": 1.0,
+  "join_frames": 8,
+  "beat": "same framing as N5-02: no smile, his own door",
+  "panels": [
+   "N5-08"
+  ],
+  "peak": 1.066
+ }
+]

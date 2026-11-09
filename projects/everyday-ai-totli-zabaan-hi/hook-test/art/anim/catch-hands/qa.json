@@ -1,0 +1,65 @@
+[
+ {
+  "pair": "K1 S1-03a hands->c1 her hand slides",
+  "outline_mean_pct": 0.0,
+  "outline_p90_pct": 0.0,
+  "centroid_shift_pct": 107.51,
+  "area_change": 58105.0,
+  "changed_pct_of_916": 3.3,
+  "max_change_outside_layers": 5.8
+ },
+ {
+  "pair": "c1 her hand slides->c2 fingertips touch",
+  "outline_mean_pct": 0.08,
+  "outline_p90_pct": 0.29,
+  "centroid_shift_pct": 0.13,
+  "area_change": 0.003,
+  "changed_pct_of_916": 1.54,
+  "max_change_outside_layers": 5.3
+ },
+ {
+  "pair": "c2 fingertips touch->c3 half curl",
+  "outline_mean_pct": 0.11,
+  "outline_p90_pct": 0.49,
+  "centroid_shift_pct": 0.29,
+  "area_change": 0.001,
+  "changed_pct_of_916": 1.62,
+  "max_change_outside_layers": 6.1
+ },
+ {
+  "pair": "c3 half curl->c4 curl closed",
+  "outline_mean_pct": 0.55,
+  "outline_p90_pct": 1.33,
+  "centroid_shift_pct": 1.16,
+  "area_change": 0.056,
+  "changed_pct_of_916": 2.51,
+  "max_change_outside_layers": 7.6
+ },
+ {
+  "pair": "c4 curl closed->c5",
+  "outline_mean_pct": 0.1,
+  "outline_p90_pct": 0.39,
+  "centroid_shift_pct": 0.41,
+  "area_change": 0.013,
+  "changed_pct_of_916": 1.15,
+  "max_change_outside_layers": 6.1
+ },
+ {
+  "pair": "c5->c6",
+  "outline_mean_pct": 0.05,
+  "outline_p90_pct": 0.1,
+  "centroid_shift_pct": 0.14,
+  "area_change": 0.001,
+  "changed_pct_of_916": 0.87,
+  "max_change_outside_layers": 6.7
+ },
+ {
+  "pair": "c6->K2 S1-03 hands",
+  "outline_mean_pct": 2.01,
+  "outline_p90_pct": 4.38,
+  "centroid_shift_pct": 1.42,
+  "area_change": 0.354,
+  "changed_pct_of_916": 3.07,
+  "max_change_outside_layers": 3.0
+ }
+]

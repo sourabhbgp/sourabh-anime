@@ -1,0 +1,14 @@
+{
+ "part": "mummy-fingers", "cut": "S1-08", "fps": 30,
+ "plate": "../../final/S1-08a.png",
+ "crop_916": [80, 0, 944, 1536],
+ "chart": "open 12, f1 3, f2 4, 08 11 = 30 (fingers start 4 f after the eyes: overlapping action)",
+ "drawings": [
+  {"file": "01.png", "id": "open (S1-08a hand, cord fixed)", "frames": 12, "ease": "hold"},
+  {"file": "02.png", "id": "f1 a third closed", "frames": 3, "ease": "threes"},
+  {"file": "03.png", "id": "f2 two thirds", "frames": 4, "ease": "slow in, fours: she is weak"},
+  {"file": "04.png", "id": "S1-08 hand (cord fixed)", "frames": 11, "ease": "hold"}
+ ],
+ "total_frames": 30,
+ "notes": "Sheet G (chat https://chatgpt.com/c/6ae88feb-af7c-83ee-9ecf-086307c6201e). Layer box x 580-1024, y 880-1330; feathered union of the finger changes. The same image fixed the cord in the keys."
+}

@@ -1,0 +1,104 @@
+{
+ "note": "Measured only. Nobody has heard this mix.",
+ "gain_db": 3.6,
+ "chain_vs_final_before_join_dB": -29.1,
+ "S1S2_bit_exact": true,
+ "S1S2_after_write_max_diff_dB": -240.0,
+ "join_step": 0.003286,
+ "join_natural_step_p999": 0.006663,
+ "whole": {
+  "I": -16.3,
+  "tp": -2.5,
+  "smax": -11.6,
+  "LRA": 19.9
+ },
+ "S1S2": {
+  "I": -15.0,
+  "tp": -2.5,
+  "smax": -11.6,
+  "LRA": 16.6
+ },
+ "S4": {
+  "I": -17.3,
+  "tp": -2.5,
+  "smax": -13.1,
+  "LRA": 19.1
+ },
+ "S5": {
+  "I": -27.1,
+  "tp": -2.5,
+  "smax": -25.9,
+  "LRA": 11.6
+ },
+ "after_aac": {
+  "I": -16.3,
+  "tp": -2.3,
+  "smax": -11.6,
+  "LRA": 19.9
+ },
+ "mono_corr": 0.91,
+ "phone_abs_LUFS": {
+  "click_hard": -30.7,
+  "click_soft": -32.9,
+  "thud": -23.8,
+  "full_click_hard": -30.5,
+  "full_thud": -21.6,
+  "speech_m1_S1": -25.2,
+  "word": -24.7,
+  "club_near_window": -31.6,
+  "hall_after_impact": -50.5,
+  "door_hold_after_cut": -46.9,
+  "scene5_end": -41.9
+ },
+ "club_over_rest_phone_near_dB": 10.6,
+ "lag_chain_vs_final_samples": 0,
+ "lag_new_part_vs_mix_samples": 48,
+ "worst_diff_at_s": 8.33,
+ "diff_last_second_dB": -48.3,
+ "club_pulse_alone": {
+  "lag_s": 0.5,
+  "strength": 0.24
+ },
+ "ast_phone_N5_02": [
+  [
+   "Music",
+   0.44
+  ],
+  [
+   "Speech",
+   0.27
+  ],
+  [
+   "Electronic music",
+   0.08
+  ],
+  [
+   "Sound effect",
+   0.07
+  ]
+ ],
+ "club_after_cut_dBFS": -240.0,
+ "ast_phone_no_club": [
+  [
+   "Chop",
+   0.15
+  ],
+  [
+   "Fireworks",
+   0.07
+  ],
+  [
+   "Whack, thwack",
+   0.03
+  ],
+  [
+   "Hammer",
+   0.03
+  ]
+ ],
+ "diff_vs_D1_dB": {
+  "S1S2": -240.0,
+  "S4_to_smile": -56.4,
+  "word": -138.5
+ }
+}

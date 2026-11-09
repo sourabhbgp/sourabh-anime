@@ -1,0 +1,176 @@
+{
+ "version": "S4S5v10",
+ "note": "Measured only. Nobody has heard this mix.",
+ "film": [
+  49.9,
+  112.9
+ ],
+ "voice_cap_lag_samples": 48,
+ "voice_cap_worst_dB": 2.26,
+ "null_fan_dB": -100.6,
+ "null_music_dB": -109.0,
+ "bed_track_pos_at_join": 35.66,
+ "limiter_lag_samples": 48,
+ "reelwide_first_part_max_diff_dB": -240.0,
+ "I": -23.0,
+ "LRA": 10.4,
+ "smax": -16.3,
+ "tp": -2.4,
+ "tp_aac": -2.6,
+ "I_aac": -23.1,
+ "pre_peak": -2.28,
+ "worst_gr": 0.15,
+ "worst_gr_at": 86.7,
+ "I S4": -22.5,
+ "Smax S4": -16.3,
+ "I S5": -25.9,
+ "Smax S5": -23.3,
+ "I peak voice": -18.1,
+ "Smax peak voice": -16.3,
+ "I smile": -19.9,
+ "Smax smile": -20.1,
+ "I door hold": -27.3,
+ "Smax door hold": -25.7,
+ "lines": [
+  {
+   "id": "call",
+   "span": [
+    73.6,
+    75.46
+   ],
+   "rel_A": -3.0,
+   "over_bg": 29.4,
+   "over_music": 9.8
+  },
+  {
+   "id": "peak",
+   "span": [
+    83.9,
+    92.1
+   ],
+   "rel_A": -4.2,
+   "over_bg": 28.3,
+   "over_music": 11.4
+  }
+ ],
+ "layers": {
+  "room after call": -32.9,
+  "room at the stop": -32.1,
+  "room wide": -33.6,
+  "room hall N5-02": -34.3,
+  "room door hold": -31.4,
+  "room end": -35.3,
+  "club near": -17.0,
+  "music return": -5.6,
+  "music bed 50 to 52": -15.3
+ },
+ "music_under_beta_dBFS": -240.0,
+ "music_at_clicks_dBFS": -240.0,
+ "music_on_wide_dBFS": -240.0,
+ "return_steps_vs_A": [
+  -5.5,
+  -5.3,
+  -7.4
+ ],
+ "club_after_impact_dBFS": -240.0,
+ "score_vs_A": {
+  "open": -14.0,
+  "clicks": -15.6,
+  "gap": -13.4,
+  "call": -12.8,
+  "empty": -11.9,
+  "swallow": -13.7,
+  "cry": -13.5,
+  "word": -17.7,
+  "stop": -10.9,
+  "smile": -6.3,
+  "dim": -9.8,
+  "club": -21.3,
+  "hold": -13.0,
+  "after_fall": -10.6,
+  "end": -11.8
+ },
+ "score_rms_lowest_S4_dB": -42.4,
+ "score_rms_biggest_0.5s_step_dB": 14.6,
+ "score_after_scene5_door_dBFS": -240.0,
+ "foley_over_score": {
+  "b0": -12.8,
+  "b1": -5.1,
+  "f1": -13.1,
+  "f2": -1.1,
+  "f3": -10.1,
+  "f4": -1.5,
+  "f5": -11.9,
+  "b2": -2.4,
+  "f6": -12.5,
+  "b3": 0.2,
+  "b4a": -1.9,
+  "b4c": -2.4,
+  "b5a": 2.2,
+  "b8": -10.9
+ },
+ "mono": {
+  "mix": -0.52,
+  "voices": -0.09,
+  "room": -0.12,
+  "foley": 0.01,
+  "music": -0.94,
+  "club": -1.91
+ },
+ "mono_corr": 0.76,
+ "phone_over": {
+  "call": 9.8,
+  "peak": 14.4
+ },
+ "phone_foley": {
+  "f2": -23.3,
+  "f4": -19.3,
+  "t2": -16.2,
+  "t3": -17.0,
+  "t6": -22.6
+ },
+ "phone_club_near": -23.2,
+ "parts": [
+  {
+   "id": "cry",
+   "span": [
+    83.9,
+    87.04
+   ],
+   "rel_A": -2.3,
+   "over_room": 30.1,
+   "over_music": 11.1,
+   "phone_over": 14.7
+  },
+  {
+   "id": "word",
+   "span": [
+    87.74000000000001,
+    92.10000000000001
+   ],
+   "rel_A": -6.5,
+   "over_room": 26.0,
+   "over_music": 11.2,
+   "phone_over": 9.0
+  }
+ ],
+ "word_nothing_but_room": {
+  "music_dBFS": -19.0,
+  "foley_dBFS": -240.0,
+  "club_dBFS": -240.0,
+  "hits_inside": []
+ },
+ "join": {
+  "sample_step": 0.001284,
+  "natural_step_p999": 0.004338,
+  "rms_before_100ms": -34.0,
+  "rms_after_100ms": -32.8,
+  "lufs_1s_before": -29.4,
+  "lufs_1s_after": -28.7,
+  "I_whole": -20.1,
+  "tp_whole": -2.4,
+  "smax_whole": -13.5,
+  "LRA_whole": 14.2,
+  "c17_S1_S2_I": -17.1
+ }
+}

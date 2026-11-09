@@ -1,0 +1,59 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S-M2",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/S-M2.png",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/S-M1.png"
+   ],
+   "prompt": "Portrait 9:16. Edit image 1 in place: keep everything identical (room, both people, her face, his eyes, brows, head, pose, phone, light, camera, size) and change ONLY the young man's mouth: closed, lips pressed in a tight impatient line. Eyes dry, no tears."
+  },
+  {
+   "id": "S-C2",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/S-C2.png",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/S-C1.png"
+   ],
+   "prompt": "Portrait 9:16. Edit image 1 in place: keep everything identical (his brows, eyes on the phone, head, pose, tray, the woman's head, room, light, camera) and change ONLY his mouth: closed, lips together in a flat, bored line. No tears."
+  },
+  {
+   "id": "S-G2",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/S-G2.png",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/S-G1.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/s1-light/refs/MUM-FACE-REF-S8-06.png"
+   ],
+   "prompt": "Portrait 9:16. Edit image 1 in place: keep everything identical (eyes, brows, head, hand, jeans edge, blanket, room, light, camera, crop, head size) and change ONLY her mouth: slightly open on a soft \"ai\" sound, lips parted about a pencil's width, corners not pulled up any further, at most a sliver of teeth, the right corner still lower and slack as in image 2. Still timid hope, not a beaming smile. Eyes dry, no tears."
+  },
+  {
+   "id": "S-H2",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/S-H2.png",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/S-H1.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/s1-light/refs/MUM-FACE-REF-S8-06.png"
+   ],
+   "prompt": "Portrait 9:16. Edit image 1 in place: keep everything identical (room, light, pillow, headrail, curtain, lamp, nightdress, hair, camera, crop, head size) and change ONLY her face, neck and shoulders. She flinches at a sudden loud voice: eyes shut tight in a quick hard blink, lashes pressed together, small creases at the outer eye corners; eyebrows pulled slightly down and together; lips pressed closed; chin tucked down and pulled back into the pillow so her neck shortens; head ducked a little; both shoulders hitched up toward her ears and drawn in; her curled right arm pressed tighter to her chest. A small reflex flinch: not a jump, not fear, not shock, not crying, mouth closed. Face and age as image 2 (about 45 to 48, realistic eye size, right mouth corner slightly weak). Eyes dry, no tears, no wet streaks or shine."
+  },
+  {
+   "id": "S-G0",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/S-G0.png",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/S-G1.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/s1-light/refs/MUM-FACE-REF-S8-06.png"
+   ],
+   "prompt": "Portrait 9:16. Edit image 1 in place: keep everything identical (room, light, blanket, her left hand on the blanket exactly where it is, the jeans edge at the right, nightdress, hair, camera, crop, head size and position) and change ONLY her face: her eyes lowered, looking down at the blanket near her own hand, upper lids heavy but the iris visible, inner ends of the eyebrows slightly lifted, lips closed, no smile, the right mouth corner a little lower and slack as before; ashamed, she cannot meet his eyes. Face and age as image 2. Eyes dry, no tears."
+  },
+  {
+   "id": "S-G3",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/S-G3.png",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/S-G1.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/s1-light/refs/MUM-FACE-REF-S8-06.png"
+   ],
+   "prompt": "Portrait 9:16. Edit image 1 in place: keep everything identical (room, light, blanket, her left hand on the blanket exactly where it is, the jeans edge at the right, nightdress, hair, camera, crop, head size and position) and change ONLY her face: her eyes still looking up and to the right at him, but the small hope has drained away: the tiny lift at the corner of her mouth is gone and both mouth corners now turn slightly DOWN, lips closed, the inner ends of the eyebrows pinch up and together, the eyes a little more open and hurt, as if she has just understood he will not listen. Not shock, not crying. Face and age as image 2. Eyes dry, no tears."
+  }
+ ]
+}

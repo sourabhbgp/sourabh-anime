@@ -1,0 +1,264 @@
+{
+ "version": "S1S3C3",
+ "I": -16.0,
+ "LRA": 23.9,
+ "smax": -13.5,
+ "tp": -2.4,
+ "tp_aac": -2.1,
+ "I_aac": -16.0,
+ "pre_peak": 0.5051876747617893,
+ "worst_gr": 2.658277967619185,
+ "lines": [
+  {
+   "id": "b1",
+   "span": [
+    0.15,
+    2.44
+   ],
+   "lufs": -13.4,
+   "rel_A": -0.0,
+   "bg": -42.6,
+   "over_bg": 29.2,
+   "over_music": 85.6
+  },
+  {
+   "id": "m1",
+   "span": [
+    5.55,
+    8.55
+   ],
+   "lufs": -15.4,
+   "rel_A": -2.0,
+   "bg": -41.8,
+   "over_bg": 26.4,
+   "over_music": 83.6
+  },
+  {
+   "id": "b2",
+   "span": [
+    9.4,
+    13.37
+   ],
+   "lufs": -12.9,
+   "rel_A": 0.5,
+   "bg": -44.1,
+   "over_bg": 31.2,
+   "over_music": 86.1
+  },
+  {
+   "id": "b3",
+   "span": [
+    18.6,
+    21.12
+   ],
+   "lufs": -13.9,
+   "rel_A": -0.5,
+   "bg": -44.0,
+   "over_bg": 30.1,
+   "over_music": 85.1
+  },
+  {
+   "id": "b4",
+   "span": [
+    22.66,
+    25.16
+   ],
+   "lufs": -14.4,
+   "rel_A": -1.0,
+   "bg": -43.1,
+   "over_bg": 28.7,
+   "over_music": 84.6
+  },
+  {
+   "id": "b5",
+   "span": [
+    50.1,
+    52.33
+   ],
+   "lufs": -14.9,
+   "rel_A": -1.5,
+   "bg": -42.6,
+   "over_bg": 27.7,
+   "over_music": 84.1
+  },
+  {
+   "id": "m2",
+   "span": [
+    65.9,
+    69.01
+   ],
+   "lufs": -16.4,
+   "rel_A": -3.0,
+   "bg": -41.2,
+   "over_bg": 24.8,
+   "over_music": 82.6
+  },
+  {
+   "id": "b7",
+   "span": [
+    68.88,
+    69.75
+   ],
+   "lufs": -16.4,
+   "rel_A": -3.0,
+   "bg": -41.7,
+   "over_bg": 25.3,
+   "over_music": 82.6
+  }
+ ],
+ "layers": {
+  "outside, open street 0.0-0.9 int": -34.8,
+  "outside, before first word 0.0-0.5 int": -34.4,
+  "  s3-night (momentary max) 0.0-1.5 max": -287.3,
+  "  s3-dog (momentary max) 0.0-1.5 max": -287.3,
+  "  s3-bike (momentary max) 0.0-1.5 max": -287.3,
+  "window wash 2.5-9.5 int": -32.6,
+  "window wash, final hold 73.28-74.98 int": -28.9,
+  "fan bus, gaps 2.95-3.55 int": -29.1,
+  "fan bus under Beta 2 9.4-13.37 int": -31.9,
+  "fan bus, final hold 73.28-74.98 int": -27.4,
+  "background under Beta 2 9.4-13.37 int": -30.7,
+  "all non-voice, final hold 73.28-74.98 int": -25.1,
+  "everything, the hold after the hit 15.65-18.45 int": -29.7,
+  "MIX S1 0.0-35.3 int": -1.3,
+  "MIX S2 35.3-47.39 int": -12.2,
+  "MIX S3 47.39-75.06 int": -4.5,
+  "MIX silence after the hit 15.95-18.59 int": -32.6,
+  "MIX S2 breath 36.65-45.65 int": -11.1,
+  "MIX time cut 60.75-62.85 int": -26.6,
+  "MIX dark room after the switch 71.55999999999999-75.06 int": -25.1,
+  "MIX S1 to S3 0.0-75.06 int": -2.6,
+  "foley scrape 4.1000000000000005-5.1000000000000005 max": -18.0,
+  "foley pat1 5.0-6.0 max": -24.0,
+  "foley pat2 7.5-8.5 max": -28.0,
+  "foley reach 14.13-15.13 max": -30.0,
+  "foley knock 14.38-15.38 max": -14.0,
+  "foley rattle 14.47-15.47 max": -27.0,
+  "foley clack 14.860000000000001-15.860000000000001 max": -1.7,
+  "foley lids 14.870000000000001-15.870000000000001 max": -9.0,
+  "foley skitter 14.89-15.89 max": -9.0,
+  "foley spill 14.92-15.92 max": -13.0,
+  "foley button 22.369999999999997-23.369999999999997 max": -22.0,
+  "foley door 26.65-27.65 max": -19.0,
+  "foley pat3 30.7-31.7 max": -25.0,
+  "foley pat4 31.119999999999997-32.12 max": -28.0,
+  "foley pat5 31.549999999999997-32.55 max": -31.0,
+  "foley s2-hand 35.3-36.3 max": -27.0,
+  "foley s2-lean 36.6-37.6 max": -27.5,
+  "foley s2-br1 36.75-37.75 max": -6.4,
+  "foley s2-rail 38.05-39.05 max": -21.0,
+  "foley s2-br1b 39.85-40.85 max": -12.1,
+  "foley s2-tick 40.4-41.4 max": -23.0,
+  "foley s2-br2 41.15-42.15 max": -9.8,
+  "foley s2-br3 42.6-43.6 max": -7.8,
+  "foley s2-slack 42.65-43.65 max": -29.0,
+  "foley s2-chest 43.699999999999996-44.699999999999996 max": -27.0,
+  "foley s2-lie 44.4-45.4 max": -26.2,
+  "foley s3-lift 47.55-48.55 max": -20.0,
+  "foley s3-tip 48.55-49.55 max": -17.0,
+  "foley s3-splash 48.67-49.67 max": -14.0,
+  "foley s3-spill 48.75-49.75 max": -13.0,
+  "foley s3-rim 49.03-50.03 max": -13.0,
+  "foley s3-door 49.8-50.8 max": -21.0,
+  "foley s3-in 49.879999999999995-50.879999999999995 max": -31.0,
+  "foley s3-dab1 53.199999999999996-54.199999999999996 max": -26.0,
+  "foley s3-dab2 54.3-55.3 max": -27.0,
+  "foley s3-glass 54.449999999999996-55.449999999999996 max": -20.0,
+  "foley s3-chirp1 54.65-55.65 max": -22.0,
+  "foley s3-chirp2 55.12-56.12 max": -21.0,
+  "foley s3-plug 56.8-57.8 max": -21.0,
+  "foley s3-plugfl 57.059999999999995-58.059999999999995 max": -23.0,
+  "foley s3-charger 58.03-59.03 max": -22.0,
+  "foley s3-charging 58.25-59.25 max": -24.0,
+  "foley s3-out 59.949999999999996-60.949999999999996 max": -29.0,
+  "foley s3-night 60.15-61.15 max": -98.9,
+  "foley s3-dog 61.9-62.9 max": -31.0,
+  "foley s3-deo 62.4-63.4 max": -24.0,
+  "foley s3-in2 62.9-63.9 max": -31.0,
+  "foley s3-cable 64.10000000000001-65.10000000000001 max": -23.0,
+  "foley s3-tap 65.05000000000001-66.05000000000001 max": -25.0,
+  "foley s3-pat 65.65-66.65 max": -27.0,
+  "foley s3-pat2 66.87-67.87 max": -25.0,
+  "foley s3-switch 71.36-72.36 max": -17.0,
+  "foley s3-front 72.06-73.06 max": -27.0,
+  "foley s3-bike 72.61-73.61 max": -32.3
+ },
+ "I S1": -14.7,
+ "Smax S1": -13.4,
+ "I S2": -25.6,
+ "Smax S2": -24.1,
+ "I S3": -17.9,
+ "Smax S3": -16.4,
+ "I silence after the hit": -46.0,
+ "Smax silence after the hit": -23.4,
+ "I S2 breath": -24.5,
+ "Smax S2 breath": -24.1,
+ "I time cut": -40.0,
+ "Smax time cut": -39.5,
+ "I dark room after the switch": -38.5,
+ "Smax dark room after the switch": -38.4,
+ "I S1 to S3": -16.0,
+ "Smax S1 to S3": -13.4,
+ "mono_mix": -0.08,
+ "mono_voices": -0.07,
+ "mono_outside": -0.18,
+ "mono_inside": -0.0,
+ "mono_foley": -0.09,
+ "mono_corr": 0.965838813767686,
+ "phone_over_b1": 33.5,
+ "phone_over_m1": 29.0,
+ "phone_over_b2": 34.7,
+ "phone_over_b3": 33.7,
+ "phone_over_b4": 32.4,
+ "phone_over_b5": 30.0,
+ "phone_over_m2": 26.3,
+ "phone_over_b7": 29.3,
+ "heard_beta 1": [
+  "khAnA kyoM nahIM khA rahI ho Apa davAI bhI khAnI hai|",
+  "khAnA kyoM nahIM khA rahI ho Apa davAI bhI khAnI hai",
+  "khAnA kyoM nahIM khA rahI ho Apa davAI bhI khAnI hai",
+  "khAnA kyoM nahIM khA rahI ho Apa davAI bhI khAnI hai"
+ ],
+ "heard_mummy": [
+  "ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba",
+  "baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba ba?",
+  "baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba ba?",
+  "ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ?"
+ ],
+ "heard_beta 2": [
+  "aba kyA chAhie Apako, kyA bebe kyA bola rahI ho, kuCha samajha nahIM A rahA|",
+  "aba kyA chAhie Apako kyA bebe kyA bola rahI ho kuCha samajha nahIM A rahA",
+  "aba kyA chAhie Apako kyA bebe kyA bola rahI ho kuCha samajha nahIM A rahA",
+  "aba kyA chAhie Apako? kyA bebe kyA bola rahI ho? kuCha samajha nahIM A rahA?"
+ ],
+ "heard_beta 3": [
+  "hA.N bhAI A rahA hU.N yahAM to roja kA yahI hai",
+  "hA.N bhAI A rahA hU.N yahAM to roja kA yahI hai",
+  "hA.N bhAI A rahA hU.N yahAM to roja kA yahI hai",
+  "hA.N bhAI A rahA hU.N yahAM to roja kA yahI hai"
+ ],
+ "heard_beta 4": [
+  "kuCha chAhie to ye baTana dabAo, narsa dIdI A jAeMgI",
+  "kuCha chAhie to ye baTana dabAo, narsa dIdI A jAeMgI",
+  "kuCha chAhie to ye baTana dabAo, narsa dIdI A jAeMgI",
+  "kuCha chAhie to ye baTana dabAo, narsa dIdI A jAeMgI."
+ ],
+ "heard_beta 5 ohho phir": [
+  "oho mammI phira girA diyA",
+  "oho mammI phira girA diyA",
+  "oho mammI phira girA diyA",
+  "oho mammI phira girA diyA"
+ ],
+ "heard_mummy s3 call": [
+  "baba baba bAi",
+  "ba ba ba ba ba ba ba ba ba",
+  "ba ba ba ba ba ba ba ba ba",
+  "ba ba ba ba ba ba ba ba ba ba"
+ ],
+ "heard_beta 7 haan haan bye": [
+  "hA.N bhAI",
+  "hA.N hA.N bAI",
+  "hA.N hA.N bAI",
+  "hA.N hA.N bAI"
+ ]
+}

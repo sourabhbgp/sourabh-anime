@@ -66,6 +66,7 @@ evidence: `docs/research/sound-learning/notes-ambience.md`, `notes-mixing-phone.
 ## Cuts between places
 
 - Change the sound on the picture cut. GUESS (-t0KxVOyAX0 00:34)
+- The bed may mask music: where music should be heard, check it against the bed (`sound-mix`, reel eight). PROVEN
 - Never a flat cut: a hard cut gets a 2-frame crossfade centred on the cut. GUESS (GHlnEhnvXQc 53:41)
 - Different rooms (different recordings): equal-power crossfade 0.3 to 1.2 s; the same file continuing: equal gain on A/B tracks, each scene its own level. GUESS (GHlnEhnvXQc 57:41, 58:14)
 - Pre-lap the next place 0.5 to 1.5 s (J cut); a sound heard before its cut says urgency. GUESS (eyH-a964kAs 02:46)

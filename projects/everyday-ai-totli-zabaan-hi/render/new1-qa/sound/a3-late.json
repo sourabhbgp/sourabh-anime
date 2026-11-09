@@ -1,0 +1,140 @@
+{
+ "S6": {
+  "film_offset": 77.9969,
+  "gain_dB": -22.54,
+  "resid_dB": -0.0
+ },
+ "S6_lines": [
+  {
+   "id": "toddler",
+   "film": [
+    81.0,
+    82.96
+   ],
+   "voices": -15.4,
+   "tape": -15.4,
+   "music": -200.7,
+   "voice_over_music": 185.3,
+   "mix": -12.8
+  },
+  {
+   "id": "nani",
+   "film": [
+    83.76,
+    86.93
+   ],
+   "voices": -14.7,
+   "tape": -14.7,
+   "music": -200.7,
+   "voice_over_music": 186.0,
+   "mix": -12.2
+  },
+  {
+   "id": "mummy1",
+   "film": [
+    87.3,
+    91.1
+   ],
+   "voices": -15.2,
+   "tape": -15.2,
+   "music": -200.7,
+   "voice_over_music": 185.5,
+   "mix": -12.7
+  },
+  {
+   "id": "mummy2a",
+   "film": [
+    92.3,
+    93.52
+   ],
+   "voices": -16.0,
+   "tape": -16.0,
+   "music": -131.0,
+   "voice_over_music": 115.0,
+   "mix": -13.6
+  },
+  {
+   "id": "mummy2b",
+   "film": [
+    95.1,
+    96.18
+   ],
+   "voices": -15.5,
+   "tape": -15.4,
+   "music": -32.5,
+   "voice_over_music": 17.1,
+   "mix": -12.9
+  }
+ ],
+ "S78": {
+  "film_offset": 99.4755,
+  "gain_dB": 3.87,
+  "resid_dB": -32.4
+ },
+ "narrator_voiced_frames_over_music": {
+  "n": 40,
+  "min": 3.7,
+  "p10": 7.3,
+  "median": 13.6
+ },
+ "S78_lines": [
+  {
+   "id": "mummy_bai",
+   "film": [
+    123.3,
+    124.84
+   ],
+   "voice": -17.1,
+   "music": -33.1,
+   "over": 16.0,
+   "mix": -13.1
+  },
+  {
+   "id": "beta",
+   "film": [
+    128.88,
+    131.51
+   ],
+   "voice": -16.9,
+   "music": -34.1,
+   "over": 17.3,
+   "mix": -12.9
+  },
+  {
+   "id": "narrator s1",
+   "film": [
+    138.39,
+    141.91
+   ],
+   "voice": -17.0,
+   "music": -30.1,
+   "over": 13.1,
+   "room": -47.0,
+   "mix": -12.9
+  },
+  {
+   "id": "narrator s2",
+   "film": [
+    142.3,
+    147.29
+   ],
+   "voice": -16.7,
+   "music": -30.8,
+   "over": 14.1,
+   "room": -46.9,
+   "mix": -12.7
+  },
+  {
+   "id": "narrator all",
+   "film": [
+    138.38,
+    147.29
+   ],
+   "voice": -17.1,
+   "music": -30.5,
+   "over": 13.5,
+   "room": -46.9,
+   "mix": -13.0
+  }
+ ]
+}

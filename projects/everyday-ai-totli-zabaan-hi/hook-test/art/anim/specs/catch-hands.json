@@ -1,0 +1,13 @@
+{"part":"catch-hands","cut":"S1-03","plate":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-03a.png","roi":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/anim/work/roi-catch-hands2.png","mode":"skinunion","thr":30,
+"crop_916":[30,0,894,1536],"strip_box":[280,800,660,1130],
+"chart":"K1 6, c1 3, c2 2, c3 2, c4 2, c5 3, c6 3, K2 15 = 36 (camera push ease-out over the first 15 f runs on ones over plate + layers)",
+"drawings":[
+ {"id":"K1 S1-03a hands","src":"key:/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-03a.png","frames":6},
+ {"id":"c1 her hand slides","src":"cell:A/body","n":2,"frames":3},
+ {"id":"c2 fingertips touch","src":"cell:A/body","n":3,"frames":2},
+ {"id":"c3 half curl","src":"cell:A/body","n":4,"frames":2},
+ {"id":"c4 curl closed","src":"cell:A/body","n":5,"frames":2},
+ {"id":"c5","src":"cell:A/body","n":6,"frames":3},
+ {"id":"c6","src":"cell:A/body","n":7,"frames":3},
+ {"id":"K2 S1-03 hands","src":"key:/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-03.png","frames":15}],
+"notes":"Sheet A (chat https://chatgpt.com/c/6ae88f89-c06c-83ee-93fc-b477a881b9d4). Refit: register on his body (anchors cell 1 = S1-03a, cell 8 = S1-03), same transform for hands and head. Hands alpha = skin of the cell or of the plate inside the hands box, so the plate's old hand is always covered."}

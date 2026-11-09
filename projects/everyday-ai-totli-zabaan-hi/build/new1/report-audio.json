@@ -1,0 +1,204 @@
+{
+ "scene4": "render/s4-light/S4L-v2.mp4",
+ "frames": {
+  "S1": 852,
+  "S4": 1152,
+  "S5_end": 2486,
+  "total": 4490
+ },
+ "seconds": {
+  "S1": 28.4,
+  "S4": 38.4,
+  "S5_end": 82.86666666666666,
+  "total": 149.66666666666666
+ },
+ "s5_wounded_removal": {
+  "window_film_s": [
+   86.3,
+   89.1
+  ],
+  "track_offset_s": 15.858,
+  "frac": -1.0,
+  "corr": 0.452,
+  "per_0p4s": [
+   {
+    "t": 86.3,
+    "mix": -32.1,
+    "wounded_fit": -33.9,
+    "after": -36.9
+   },
+   {
+    "t": 86.7,
+    "mix": -27.8,
+    "wounded_fit": -33.1,
+    "after": -29.3
+   },
+   {
+    "t": 87.1,
+    "mix": -26.2,
+    "wounded_fit": -35.2,
+    "after": -26.7
+   },
+   {
+    "t": 87.5,
+    "mix": -26.4,
+    "wounded_fit": -39.5,
+    "after": -26.6
+   },
+   {
+    "t": 87.9,
+    "mix": -26.9,
+    "wounded_fit": -44.6,
+    "after": -27.0
+   },
+   {
+    "t": 88.3,
+    "mix": -26.7,
+    "wounded_fit": -53.4,
+    "after": -26.7
+   },
+   {
+    "t": 88.7,
+    "mix": -27.0,
+    "wounded_fit": -53.1,
+    "after": -27.0
+   }
+  ]
+ },
+ "s1_tail": {
+  "fit_window_s": [
+   25.6,
+   27.55
+  ],
+  "track_pos_at_S1_end_s": 15.58,
+  "corr": 0.948,
+  "frac": -0.15,
+  "window_mix_dB": -31.1,
+  "residual_dB": -42.3,
+  "tail_s": 3.2,
+  "music_level_dB_at_27p6": -28.9,
+  "ride_min_dB": -1.4,
+  "music_level_dB_S4_t0_0p5": -26.2
+ },
+ "s4_wav_vs_mp4_audio_corr": 0.9999,
+ "s4_wounded": {
+  "track_pos_at_S4_end_s": 70.3,
+  "corr": 0.993,
+  "frac": 0.5,
+  "fit_window_dB": -26.2,
+  "fit_residual_dB": -46.5,
+  "music_at_end_dB": -28.2,
+  "continuation_first_0p2s_dB": -26.3,
+  "ride_min_dB": -1.6,
+  "fade_s": 3.0,
+  "seam_step_vs_local": 0.866
+ },
+ "s4_bus": {
+  "gain_dB": 1.5,
+  "pre_peak_dBFS": -0.4,
+  "limiter_ceiling_dB": -1.5,
+  "limiter_lag_samples": 48,
+  "max_gain_reduction_dB": 1.19,
+  "seconds_over_1dB_gr": 0.35,
+  "worst_at_S4_t": 29.48
+ },
+ "peaks_dBFS": {
+  "S1": -2.39,
+  "S4": -1.5,
+  "S5": -1.28
+ },
+ "exact": {
+  "S1_before_27p6": true,
+  "S5_after_fade_and_removal": true
+ },
+ "loudness_wav": {
+  "I": -14.9,
+  "S1": -15.6,
+  "S4": -17.4,
+  "S5_end": -14.3
+ },
+ "joins": {
+  "S1-S4": {
+   "film_s": 28.4,
+   "click_ratio": 0.911,
+   "rms_dB_per_0p25s_from_minus2s": [
+    -31.1,
+    -30.9,
+    -32.7,
+    -32.2,
+    -35.7,
+    -27.6,
+    -28.1,
+    -29.1,
+    -26.8,
+    -25.5,
+    -28.8,
+    -27.2,
+    -31.7,
+    -34.0,
+    -34.6,
+    -38.2,
+    -41.8,
+    -44.0,
+    -44.5,
+    -44.2
+   ]
+  },
+  "S4-S5": {
+   "film_s": 66.8,
+   "click_ratio": 0.175,
+   "rms_dB_per_0p25s_from_minus2s": [
+    -21.9,
+    -23.0,
+    -20.4,
+    -22.8,
+    -22.7,
+    -24.0,
+    -24.8,
+    -26.5,
+    -24.8,
+    -26.9,
+    -21.7,
+    -21.2,
+    -22.3,
+    -23.5,
+    -25.9,
+    -25.3,
+    -25.7,
+    -27.0,
+    -26.7,
+    -27.0
+   ]
+  },
+  "S1 end fade start 27.6": {
+   "film_s": 27.6,
+   "click_ratio": 1.063
+  },
+  "S1 tail end": {
+   "film_s": 31.6,
+   "click_ratio": 1.531
+  },
+  "S4 room fade start": {
+   "film_s": 66.4,
+   "click_ratio": 0.392
+  },
+  "S5 Wounded removal end": {
+   "film_s": 69.6,
+   "click_ratio": 0.785
+  },
+  "S4 Wounded continuation end": {
+   "film_s": 69.9,
+   "click_ratio": 0.848
+  },
+  "walk audio window": {
+   "film_s": 77.22,
+   "click_ratio": 0.53
+  },
+  "walk4 to ending4 picture switch": {
+   "film_s": 132.767,
+   "click_ratio": 0.045
+  }
+ },
+ "out": "render/film-NEW1.mp4",
+ "out_frames": 4490
+}

@@ -1,0 +1,70 @@
+{
+ "variant": "A",
+ "pre_peak_dbfs": -2.7,
+ "A_ref": -13.4,
+ "line_target": -14.9,
+ "final": {
+  "I": -15.2,
+  "tp": -2.5,
+  "smax": -12.9,
+  "LRA": 12.5
+ },
+ "after_aac": {
+  "I": -15.2,
+  "tp": -2.5,
+  "smax": -12.9,
+  "LRA": 12.5
+ },
+ "lines": [
+  {
+   "id": "toddler",
+   "voice_LUFS": -14.1,
+   "music_LUFS_same_span": null,
+   "room_fx_LUFS": -48.2
+  },
+  {
+   "id": "nani",
+   "voice_LUFS": -13.6,
+   "music_LUFS_same_span": null,
+   "room_fx_LUFS": -48.7
+  },
+  {
+   "id": "mummy1",
+   "voice_LUFS": -13.7,
+   "music_LUFS_same_span": null,
+   "room_fx_LUFS": -48.4
+  },
+  {
+   "id": "mummy2a",
+   "voice_LUFS": -14.7,
+   "music_LUFS_same_span": null,
+   "room_fx_LUFS": -48.2
+  },
+  {
+   "id": "mummy2b",
+   "voice_LUFS": -14.2,
+   "music_LUFS_same_span": -32.4,
+   "room_fx_LUFS": -48.5
+  }
+ ],
+ "voice_line_median_final": -14.1,
+ "music": {
+  "hold_15p6_17p1": -25.7,
+  "under_last_line": -31.5,
+  "face_19_22": -24.5,
+  "face_18p4_24": -24.4
+ },
+ "music_under_voice_db": {
+  "hold_15p6_17p1": 11.6,
+  "under_last_line": 17.4,
+  "face_19_22": 10.4,
+  "face_18p4_24": 10.3
+ },
+ "music_before_15": -240.0,
+ "room_bed_LUFS_0_2": -46.5,
+ "room_bed_LUFS_face": -48.0,
+ "s5_room_stem_LUFS_last_2s_x3.6": -44.9,
+ "room_bed_LUFS_first_0p8s": -45.2,
+ "join_step_room": 0.000987,
+ "mono_corr": 0.92
+}

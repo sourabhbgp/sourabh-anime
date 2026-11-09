@@ -1,0 +1,95 @@
+{
+ "panel": "N4-10-M-call.png",
+ "box": [
+  45,
+  1050,
+  420
+ ],
+ "mouth": [
+  200.0,
+  290.0
+ ],
+ "fits": [
+  {
+   "mouth": 0,
+   "scale": 1.015,
+   "shift": [
+    0,
+    1
+   ],
+   "err": 9.8
+  },
+  {
+   "mouth": 1,
+   "scale": 1.01,
+   "shift": [
+    0,
+    1
+   ],
+   "err": 9.2
+  },
+  {
+   "mouth": 2,
+   "scale": 1.015,
+   "shift": [
+    0,
+    1
+   ],
+   "err": 9.29
+  },
+  {
+   "mouth": 3,
+   "scale": 1.015,
+   "shift": [
+    1,
+    2
+   ],
+   "err": 9.68
+  }
+ ],
+ "names": [
+  "closed",
+  "slight",
+  "open",
+  "round",
+  "ee"
+ ],
+ "fits_extra": [
+  {
+   "mouth": 0,
+   "scale": 1.0075,
+   "shift": [
+    -1,
+    1
+   ],
+   "err": 11.04
+  },
+  {
+   "mouth": 1,
+   "scale": 1.0075,
+   "shift": [
+    -1,
+    1
+   ],
+   "err": 11.04
+  },
+  {
+   "mouth": 2,
+   "scale": 1.0075,
+   "shift": [
+    -1,
+    1
+   ],
+   "err": 11.04
+  },
+  {
+   "mouth": 3,
+   "scale": 1.0075,
+   "shift": [
+    -1,
+    1
+   ],
+   "err": 11.04
+  }
+ ]
+}

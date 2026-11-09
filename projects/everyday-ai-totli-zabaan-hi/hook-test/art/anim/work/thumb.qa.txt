@@ -1,0 +1,19 @@
+  T1 top key arm slid dx 21 (rows 134-174)
+  T1 bottom key arm slid dx 5 (rows 1098-1138)
+  T2 top key arm slid dx 21 (rows 139-179)
+  T2 bottom key arm slid dx 6 (rows 1102-1142)
+  A1 wrist dips top key arm slid dx 30 (rows 146-186)
+  A1 wrist dips bottom key arm slid dx 8 (rows 1108-1148)
+  F1 flick a third top key arm slid dx 12 (rows 152-192)
+  F1 flick a third bottom key arm slid dx 46 (rows 1111-1151)
+{'pair': 'T0 S1-04->T1', 'outline_mean_pct': 1.78, 'outline_p90_pct': 3.87, 'centroid_shift_pct': 0.72, 'area_change': 0.065, 'changed_pct_of_916': 12.35, 'max_change_outside_layers': 7.0}
+{'pair': 'T1->T2', 'outline_mean_pct': 0.4, 'outline_p90_pct': 1.02, 'centroid_shift_pct': 0.44, 'area_change': 0.022, 'changed_pct_of_916': 6.3, 'max_change_outside_layers': 7.8}
+{'pair': 'T2->T1', 'outline_mean_pct': 0.4, 'outline_p90_pct': 1.02, 'centroid_shift_pct': 0.44, 'area_change': 0.021, 'changed_pct_of_916': 6.3, 'max_change_outside_layers': 7.8}
+{'pair': 'T1->T0', 'outline_mean_pct': 1.78, 'outline_p90_pct': 3.87, 'centroid_shift_pct': 0.72, 'area_change': 0.061, 'changed_pct_of_916': 12.35, 'max_change_outside_layers': 7.0}
+{'pair': 'T0->T1', 'outline_mean_pct': 1.78, 'outline_p90_pct': 3.87, 'centroid_shift_pct': 0.72, 'area_change': 0.065, 'changed_pct_of_916': 12.35, 'max_change_outside_layers': 7.0}
+{'pair': 'T1->T2', 'outline_mean_pct': 0.4, 'outline_p90_pct': 1.02, 'centroid_shift_pct': 0.44, 'area_change': 0.022, 'changed_pct_of_916': 6.3, 'max_change_outside_layers': 7.8}
+{'pair': 'T2->T1', 'outline_mean_pct': 0.4, 'outline_p90_pct': 1.02, 'centroid_shift_pct': 0.44, 'area_change': 0.021, 'changed_pct_of_916': 6.3, 'max_change_outside_layers': 7.8}
+{'pair': 'T1->T0', 'outline_mean_pct': 1.78, 'outline_p90_pct': 3.87, 'centroid_shift_pct': 0.72, 'area_change': 0.061, 'changed_pct_of_916': 12.35, 'max_change_outside_layers': 7.0}
+{'pair': 'T0->A1 wrist dips', 'outline_mean_pct': 1.73, 'outline_p90_pct': 3.24, 'centroid_shift_pct': 0.44, 'area_change': 0.066, 'changed_pct_of_916': 12.04, 'max_change_outside_layers': 6.2}
+{'pair': 'A1 wrist dips->F1 flick a third', 'outline_mean_pct': 1.15, 'outline_p90_pct': 2.69, 'centroid_shift_pct': 1.41, 'area_change': 0.039, 'changed_pct_of_916': 10.0, 'max_change_outside_layers': 6.6}
+frames 30

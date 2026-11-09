@@ -1,0 +1,31 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "H-flinch",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/S-H1.png"
+   ],
+   "prompt": "Portrait 9:16. Edit image 1 exactly in place: same canvas, camera, crop and scale; keep everything identical (room, pillow, headrail, curtain, lamp, nightdress, shoulders, arms, hands, hair, head position, head tilt, head outline, head size, ears, bindi, nose, light). Change ONLY her eyes, eyebrows and lips: she flinches at a sudden loud voice with a quick hard blink: both eyes shut tight, lashes pressed together, small creases at the outer eye corners; eyebrows pulled slightly down and together; lips pressed closed. The head, neck and shoulders do NOT move. A small reflex, not fear, not crying. Eyes dry, no tears, no wet streaks or shine on the cheeks; no anime marks.",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v3/H-flinch.png"
+  },
+  {
+   "id": "H-closed",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/S-H1.png"
+   ],
+   "prompt": "Portrait 9:16. Edit image 1 exactly in place: same canvas, camera, crop and scale; keep everything identical (room, pillow, headrail, curtain, lamp, nightdress, shoulders, arms, hands, hair, head position, head tilt, head outline, head size, ears, bindi, nose, light). Change ONLY her two upper eyelids: both eyes fully closed in a soft natural blink, upper lids lowered all the way to the lower lids, lashes resting in a gentle curve, no squeeze, no creases. Eyebrows and mouth unchanged. Eyes dry, no tears, no wet streaks or shine on the cheeks; no anime marks.",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v3/H-closed.png"
+  },
+  {
+   "id": "K-clean",
+   "refs": [
+    "lab/gif-test/K-12p1.png"
+   ],
+   "prompt": "Portrait 9:16. Edit image 1 exactly in place: same canvas, camera, crop, scale, light and drawing style; keep the bed, the pink blanket, the arm and hand, the call button and its cord, the over-bed tray with the plate, rice, rotis, dal, glass and tablet strip, the bed rail and the floor tiles identical. Change ONLY the floor above the bed: remove the colourful pill organizer and every white tablet scattered on the floor; the floor tiles, grout lines and soft reflections simply continue there, clean and empty. Nothing is added.",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v3/K-clean.png"
+  }
+ ]
+}

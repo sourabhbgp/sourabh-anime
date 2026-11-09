@@ -1,0 +1,16 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "P-empty",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v3/P1.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-polish/K-11d.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v3/P-empty.png",
+   "prompt": "Portrait 9:16. Edit image 1 exactly in place: same canvas, camera, crop, scale, light and drawing style. Keep the woman EXACTLY as she is: her head, face, expression, eyes, hair, pillow, nightdress, curled right arm, blanket, her left arm and its position, and keep the window, curtain, plant, picture, lamp, bedside table, call-button holder and bed rail identical. Change ONLY two things: (1) the young man is gone: remove him completely (body, t-shirt, backpack, jeans, phone, chin); where he stood, draw the empty room behind him as it would be: the warm pink wall with soft afternoon light, the side of the wooden bedside table, the bed edge and pink blanket continuing to the right edge, and the floor; no person, no shadow of a person, nothing new added. (2) Her left hand, in the same place on the sheet, now holds the small white call button with a red top (as in image 2): fingers loosely curled round it, palm down, the coiled grey cord running from the button back along the blanket toward the bed head. Same hand size. Eyes dry, no tears, no wet streaks or shine on the cheeks; no anime marks."
+  }
+ ]
+}

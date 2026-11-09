@@ -1,0 +1,6 @@
+I made both changes. I measured the results but haven't listened to them, so they still need your ear.
+
+1. **"Bye nahi, Amma":** the silence after "nahi" in take A1 was 150 ms; it's now 74 ms. I cut it inside the silence with a 10 ms crossfade: no click, and the room tone runs on underneath. The line still starts at 9.30, and everything from "Amma" on moves 75 ms earlier (it now ends at 13.42). All later lines stay where they were. Whisper hears the whole line correctly.
+2. **Baby:** babble-3 replaces babble-1 at the same 3.00 to 4.96 slot, through the tape chain, with no syllables recut. The pick is +2 semitones without formant preservation (median pitch 279 → 321 Hz), with softer attacks and the harsh 2.5 to 4.5 kHz band about 7 dB lower, for the baby only. The alternate is +3 semitones (338 Hz). The crying detector scores both 0.00, and Whisper hears "ba", not "papa". The two pats moved into babble-3's own gaps (3.20 and 3.74).
+3. **Level:** A is -15.1 LUFS (it was about -15.0 before; I didn't change the overall gain) and B is -15.0. True peak is -2.5 dBTP for both.
+4. **Files updated:** `scene6-mix.wav`, `scene6-mix-B.wav`, the timing json, `listen.html` (pick and the +3 alternate) and `S6-NOTES.md`. The new helper `baby_cute.py` holds the baby processing; Scenes 1 to 5 weren't touched.

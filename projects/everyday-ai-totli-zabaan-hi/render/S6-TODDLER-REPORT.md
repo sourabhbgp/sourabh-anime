@@ -1,0 +1,7 @@
+I rebuilt Scene 6 with a real toddler recording in place of the "Mumma... bai! Bai!" line. Nobody has listened to it yet; everything below is measured.
+
+- **Source:** freesound 395198, "Baby babble.mp3" by bvaudio, CC0 (logged in `media/sfx/s6/SOURCES.md`). It's one small child with clean "ba" sounds, no crying and no adult voice. I only cut, spaced and levelled his own syllables; the one change is that the last "bai" is a repeat of the third, raised 1.5 semitones. No ElevenLabs, 0 credits.
+- **The line:** "b'.. ba.. bai.. bai!" with tries at 3.00, 3.38, 3.98 and 4.58 s (ends 4.97). He stops, tries again, then makes two quick tries. The two charpai pats now fall in the gaps just before each "bai". Every other line is where it was.
+- **Risk:** Whisper hears no word in the toddler part of the full mix. But when the clip is split into short pieces, it once heard "papa": through the camcorder speaker a baby's "b" can sound like "p". Please listen for that first.
+- **Level:** the scene is now -15.0 LUFS with true peak -2.5 dBTP, also after AAC (B: -14.9 LUFS, -2.5 dBTP). The room sound starts 2.7 dB up and eases down over 2.4 s, so the cut from Scene 5 stays even (-48.0 vs -48.2 dB); I rebuilt `join-check-F2-S6.wav` to check it.
+- **Updated:** `scene6-mix.wav`, `scene6-mix-B.wav` (now only young Mummy +1 semitone), the timing JSONs, `listen.html` (pick plus 2 other babble versions to compare) and `S6-NOTES.md`. Scenes 1 to 5 were only read.

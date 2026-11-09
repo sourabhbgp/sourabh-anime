@@ -1,0 +1,23 @@
+{
+ "jobs": [
+  {
+   "id": "open-window",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s8-final/S9-window.png",
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-polish/K-03t1.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-polish/K-open-window.png",
+   "prompt": "Redraw image 1 with the same camera, framing, wall, window frame, tree branch, plant pot and drawing style. Change the time to late afternoon: warm golden sunlight, soft leaf shadows on the pink wall. Through the window we now see the room and the moment of image 2, as seen from outside through the glass: the mother lying in the hospital bed with her head at picture-left, the son standing beside the bed looking at the phone in his hand, the bedside lamp on, the tray with the plate; same clothes and colours as image 2 (he wears a dark teal t-shirt, black wavy hair; she wears a light blue flowered nightdress). Curtains as in image 1. No text."
+  },
+  {
+   "id": "open-house",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s8-final/S9-house.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-polish/K-open-house.png",
+   "prompt": "Edit image 1 in place: same camera, framing, house, trees, gate, road and drawing style. Change ONLY the time of day to late afternoon: warm golden low sunlight, longer soft shadows, a warmer sky; inside the front window the lamp glows and we see small figures: a woman lying in bed and a young man standing beside the bed (not sitting). No text."
+  }
+ ]
+}

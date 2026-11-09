@@ -1,0 +1,45 @@
+{
+ "take": "B4",
+ "G": 2.2,
+ "pre_peak_dbfs": -5.2,
+ "pre_peak_t": 30.12,
+ "final": {
+  "I": -14.9,
+  "tp": -3.0,
+  "smax": -11.5,
+  "LRA": 8.1
+ },
+ "after_aac": {
+  "I": -14.9,
+  "tp": -3.1,
+  "smax": -11.5,
+  "LRA": 8.1
+ },
+ "lines": {
+  "mummy_bai": {
+   "voice": -14.2,
+   "music_same_span": -31.2,
+   "music_stmax_span": -31.1
+  },
+  "beta": {
+   "voice": -13.5,
+   "music_same_span": -32.2,
+   "music_stmax_span": -31.8
+  }
+ },
+ "music_stmax": {
+  "s7_sits_11_15": -32.6,
+  "morning_15_22": -13.3,
+  "f8_gap_26_29": -20.1,
+  "after_line_32_34": -21.3,
+  "hands_pullout_34_38": -11.6,
+  "fade_38_39p5": -23.0
+ },
+ "music_min_dbfs_scene8_rms100ms": -40.6,
+ "room_LUFS": {
+  "night": -39.8,
+  "morning": -41.2
+ },
+ "mono_corr": 0.42,
+ "tail_last_0p2s_dbfs": -37.0
+}

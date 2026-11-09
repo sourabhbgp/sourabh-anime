@@ -1,0 +1,102 @@
+{
+ "frames": 694,
+ "ffprobe": [
+  "stream|codec_name=h264|width=1080|height=1920|r_frame_rate=30/1|bit_rate=8419471",
+  "stream|codec_name=aac|sample_rate=48000|channels=2|r_frame_rate=0/0|bit_rate=286775",
+  "format|duration=23.150000"
+ ],
+ "frame_diff_top": [
+  [
+   326,
+   42.68,
+   true
+  ],
+  [
+   41,
+   31.2,
+   false
+  ],
+  [
+   39,
+   29.59,
+   false
+  ],
+  [
+   42,
+   29.59,
+   false
+  ],
+  [
+   40,
+   29.59,
+   false
+  ],
+  [
+   38,
+   28.42,
+   false
+  ],
+  [
+   37,
+   27.24,
+   false
+  ],
+  [
+   43,
+   26.41,
+   false
+  ],
+  [
+   36,
+   25.82,
+   false
+  ],
+  [
+   219,
+   24.5,
+   true
+  ],
+  [
+   34,
+   24.13,
+   false
+  ],
+  [
+   35,
+   24.13,
+   false
+  ],
+  [
+   32,
+   23.53,
+   false
+  ],
+  [
+   33,
+   23.37,
+   false
+  ],
+  [
+   31,
+   23.14,
+   false
+  ]
+ ],
+ "flash_frames": [],
+ "flicker_scan": "694 frames, 0 flash frames",
+ "room_steady_G4": {
+  "max": 1.95,
+  "median": 0.99,
+  "at": 179
+ },
+ "room_steady_G6": {
+  "max": 0.84,
+  "median": 0.6,
+  "at": 297
+ },
+ "room_steady_H": {
+  "max": 1.38,
+  "median": 0.755,
+  "at": 356
+ }
+}

@@ -1,0 +1,356 @@
+{
+ "note": "New Scene 4 local time u (film = 42.1 + u). Measured; nobody has heard this yet.",
+ "mapping": [
+  {
+   "u": [
+    0.0,
+    0.7333
+   ],
+   "final3": null,
+   "what": "new pre-roll (22 frames): Scene 2's last wide starts dissolving to night; with the old S01 wide it makes a 3.0 s time-pass to MED"
+  },
+  {
+   "u": [
+    0.7333,
+    37.1966
+   ],
+   "final3_minus_u": 44.9367,
+   "what": "old FINAL3 45.67 to 82.1333: FINAL3 = u + 44.9367"
+  },
+  {
+   "u": [
+    37.1966,
+    38.3299
+   ],
+   "final3": null,
+   "what": "INSERTED 1.1333 s (34 frames) at old FINAL3 82.1333: hold her face here; audio = the bed replayed"
+  },
+  {
+   "u": [
+    38.3299,
+    49.5267
+   ],
+   "final3_minus_u": 43.8033,
+   "what": "old FINAL3 82.1333 to 93.33: FINAL3 = u + 43.8033"
+  }
+ ],
+ "time_pass": {
+  "u": [
+   0.0,
+   3.0
+  ],
+  "film": [
+   42.1,
+   45.1
+  ],
+  "old_med_start_final3": 47.937,
+  "old_med_start_u": 3.0003
+ },
+ "insertion": {
+  "final3": 82.1333,
+  "u": 37.1966,
+  "film": 79.2966,
+  "length_s": 1.1333,
+  "frames": 34,
+  "where": "inside the 0.7 s dead silence between her last cry and the first stutter of the old peak (old peak file 3.50 s)"
+ },
+ "old_peak_start_final3": 78.6333,
+ "scene4_end": {
+  "u": 49.5267,
+  "film": 91.6267,
+  "final3": 93.33
+ },
+ "events": [
+  {
+   "u": 0.0,
+   "film": 42.1,
+   "layer": "music",
+   "what": "In This Moment runs on from P5-A (track 0:43.2), low; room fades in over the pre-roll"
+  },
+  {
+   "u": 0.733,
+   "film": 42.833,
+   "final3": 45.67,
+   "layer": "room",
+   "what": "fan, wash and music run on from C17"
+  },
+  {
+   "u": 0.733,
+   "film": 42.833,
+   "final3": 45.67,
+   "layer": "music",
+   "what": "In This Moment runs on from C17, gone by 49.90"
+  },
+  {
+   "u": 0.733,
+   "film": 42.833,
+   "final3": 45.67,
+   "layer": "music",
+   "what": "She Moved Mountains from 2:42.4, score back"
+  },
+  {
+   "u": 1.133,
+   "film": 43.233,
+   "final3": 46.07,
+   "layer": "room",
+   "what": "night fades in"
+  },
+  {
+   "u": 1.333,
+   "film": 43.433,
+   "final3": 46.27,
+   "layer": "music",
+   "what": "crosses into km-wounded.mp3 from 0:54.0"
+  },
+  {
+   "u": 3.333,
+   "film": 45.433,
+   "final3": 48.27,
+   "layer": "voices",
+   "what": "her breath, low, shot 2"
+  },
+  {
+   "u": 8.233,
+   "film": 50.333,
+   "final3": 53.17,
+   "layer": "voices",
+   "what": "one dry breath, shot 4"
+  },
+  {
+   "u": 9.833,
+   "film": 51.933,
+   "final3": 54.77,
+   "layer": "foley",
+   "what": "fingers close, tiny cloth"
+  },
+  {
+   "u": 10.233,
+   "film": 52.333,
+   "final3": 55.17,
+   "layer": "foley",
+   "what": "press 1, dry plastic, no bell"
+  },
+  {
+   "u": 10.633,
+   "film": 52.733,
+   "final3": 55.57,
+   "layer": "foley",
+   "what": "release 1"
+  },
+  {
+   "u": 12.533,
+   "film": 54.633,
+   "final3": 57.47,
+   "layer": "foley",
+   "what": "press 2, harder"
+  },
+  {
+   "u": 13.283,
+   "film": 55.383,
+   "final3": 58.22,
+   "layer": "foley",
+   "what": "release 2"
+  },
+  {
+   "u": 19.433,
+   "film": 61.533,
+   "final3": 64.37,
+   "layer": "voices",
+   "what": "strain through the nose, shot 9; pitched so it is not Scene 2's exact breath"
+  },
+  {
+   "u": 22.133,
+   "film": 64.233,
+   "final3": 67.07,
+   "layer": "foley",
+   "what": "heel pushes on the sheet, shot 10"
+  },
+  {
+   "u": 22.633,
+   "film": 64.733,
+   "final3": 67.57,
+   "layer": "voices",
+   "what": "one long breath out"
+  },
+  {
+   "u": 22.883,
+   "film": 64.983,
+   "final3": 67.82,
+   "layer": "foley",
+   "what": "cloth settles"
+  },
+  {
+   "u": 23.393,
+   "film": 65.493,
+   "final3": 68.33,
+   "layer": "voices",
+   "what": "breath in before the call"
+  },
+  {
+   "u": 23.933,
+   "film": 66.033,
+   "final3": 68.87,
+   "layer": "voices",
+   "what": "call"
+  },
+  {
+   "u": 27.297,
+   "film": 69.397,
+   "final3": 72.233,
+   "layer": "foley",
+   "what": "far hand goes to the bowl, tiny cloth, shot 12"
+  },
+  {
+   "u": 29.597,
+   "film": 71.697,
+   "final3": 74.533,
+   "layer": "voices",
+   "what": "swallow"
+  },
+  {
+   "u": 30.277,
+   "film": 72.377,
+   "final3": 75.213,
+   "layer": "voices",
+   "what": "throat click"
+  },
+  {
+   "u": 30.517,
+   "film": 72.617,
+   "final3": 75.453,
+   "layer": "voices",
+   "what": "swallow"
+  },
+  {
+   "u": 31.897,
+   "film": 73.997,
+   "final3": 76.833,
+   "layer": "voices",
+   "what": "small sob"
+  },
+  {
+   "u": 32.497,
+   "film": 74.597,
+   "final3": 77.433,
+   "layer": "voices",
+   "what": "small sob"
+  },
+  {
+   "u": 33.017,
+   "film": 75.117,
+   "final3": 77.953,
+   "layer": "voices",
+   "what": "gathers, breath in"
+  },
+  {
+   "u": 33.697,
+   "film": 75.797,
+   "final3": 78.633,
+   "layer": "voices",
+   "what": "peak"
+  },
+  {
+   "u": 33.835,
+   "film": 75.935,
+   "layer": "voice",
+   "what": "new peak (v3-fix2 slower): cry 1"
+  },
+  {
+   "u": 34.735,
+   "film": 76.835,
+   "layer": "voice",
+   "what": "new peak (v3-fix2 slower): cry 2"
+  },
+  {
+   "u": 35.485,
+   "film": 77.585,
+   "layer": "voice",
+   "what": "new peak (v3-fix2 slower): cry 3"
+  },
+  {
+   "u": 36.285,
+   "film": 78.385,
+   "layer": "voice",
+   "what": "new peak (v3-fix2 slower): cry 4"
+  },
+  {
+   "u": 37.185,
+   "film": 79.285,
+   "layer": "voice",
+   "what": "new peak (v3-fix2 slower): breath sob-2 (insertion is inside this gap)"
+  },
+  {
+   "u": 37.625,
+   "film": 79.725,
+   "layer": "voice",
+   "what": "new peak (v3-fix2 slower): stutter start 1"
+  },
+  {
+   "u": 38.2,
+   "film": 80.3,
+   "layer": "voice",
+   "what": "new peak (v3-fix2 slower): stutter start 2"
+  },
+  {
+   "u": 38.77,
+   "film": 80.87,
+   "layer": "voice",
+   "what": "new peak (v3-fix2 slower): stutter start 3"
+  },
+  {
+   "u": 39.415,
+   "film": 81.515,
+   "layer": "voice",
+   "what": "new peak (v3-fix2 slower): word \"Be\""
+  },
+  {
+   "u": 42.385,
+   "film": 84.485,
+   "layer": "voice",
+   "what": "new peak (v3-fix2 slower): \"...ta\""
+  },
+  {
+   "u": 43.0,
+   "film": 85.1,
+   "layer": "voice",
+   "what": "new peak (v3-fix2 slower): peak take ends"
+  },
+  {
+   "u": 45.48,
+   "film": 87.58,
+   "final3": 89.283,
+   "layer": "voices",
+   "what": "REMOVED in this version: smile breath"
+  },
+  {
+   "u": 45.48,
+   "film": 87.58,
+   "layer": "voice",
+   "what": "soft exhausted breath out (lieback-K1), replaces the smile breath"
+  },
+  {
+   "u": 49.43,
+   "film": 91.53,
+   "final3": 93.233,
+   "layer": "room",
+   "what": "room crosses to the hall under the dip"
+  }
+ ],
+ "qa": {
+  "rebuilt_old_vs_FINAL3_76_79_dB": -32.6,
+  "rebuilt_old_vs_FINAL3_79_87_dB": -30.9,
+  "rebuilt_old_vs_FINAL3_87_92_dB": -35.9,
+  "itm_fit_residual_dB_0_1s": -60.3,
+  "p5_lag_samples": 96,
+  "scene4_len_s": 49.5267,
+  "I_lufs": -18.5,
+  "final3_s4_I": -18.1,
+  "true_peak_dbtp": -1.19,
+  "joined_I": -16.7,
+  "joined_len_s": 91.627,
+  "join_max_step": 0.0024,
+  "join_p999": 0.007,
+  "unchanged_check_dB": -240.0,
+  "tail_unchanged_dB": -240.0
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "_note": "Scenes 1 and 2 C14: Scene 2 halved, grade lifted across Scene 2's first shot, big slow zoom on her face.",
+ "fall": {
+  "start": 14.2,
+  "hit": 15.6,
+  "holds": [
+   7,
+   6,
+   6,
+   6,
+   10,
+   4,
+   3
+  ],
+  "f": {
+   "contact": 4,
+   "leave": 5
+  },
+  "g": {
+   "contact": 6,
+   "leave": 7
+  }
+ },
+ "pat_B": {
+  "contact": 7,
+  "t": 6.1,
+  "hold": 5
+ },
+ "pat_C": {
+  "contact": 7,
+  "t": 7.8,
+  "hold": 5
+ },
+ "pat_L": {
+  "contact": 7,
+  "in": 32.9,
+  "t": [
+   33.7667,
+   34.7667,
+   35.9667
+  ],
+  "holds": [
+   4,
+   5,
+   6
+  ]
+ },
+ "look": {
+  "floor": 15.6,
+  "bounce": 15.94,
+  "look_in": 18.95,
+  "xf0": 18.35,
+  "xf1": 18.68,
+  "line": 20.6,
+  "travel0": 19.82,
+  "travel1": 20.9,
+  "her": 21.95,
+  "z_push": 1.03,
+  "z_end": 1.07,
+  "pov": 16.95,
+  "z_i": 1.03
+ },
+ "shift": 3.65,
+ "dur": 51.0,
+ "door": 30.15,
+ "grade_end": 37.7,
+ "m_in": 36.5,
+ "turn": {
+  "start": 19.65,
+  "hold": 4
+ },
+ "blinks": {
+  "S1-08a": [
+   23.55
+  ],
+  "S1-13a": [
+   37.9
+  ]
+ },
+ "pat_levels": {
+  "pat3": -22,
+  "pat4": -23,
+  "pat5": -26
+ },
+ "line3_map": ".OOOO....OOOO....OOOO..OO..OOOOrrrr",
+ "s2": {
+  "join": 39.5,
+  "a": {
+   "start": 40.0,
+   "holds": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    5
+   ]
+  },
+  "b_in": 41.0,
+  "tilt": [
+   41.1,
+   42.5
+  ],
+  "tilt_z": 1.05,
+  "tilt_look": [
+   [
+    0.46,
+    0.46
+   ],
+   [
+    0.54,
+    0.54
+   ]
+  ],
+  "c_in": 42.6,
+  "d_in": 43.6,
+  "first": "S2-02aL",
+  "moment": [
+   [
+    "S2-02aM",
+    46.267,
+    0.667
+   ],
+   [
+    "S2-02aL",
+    47.433,
+    0.667
+   ]
+  ],
+  "f_in": 48.4,
+  "blink": [
+   [
+    "S2-05bG",
+    49.35
+   ],
+   [
+    "S2-05bH",
+    49.7
+   ],
+   [
+    "S2-05bG",
+    50.05
+   ],
+   [
+    "S2-05bF",
+    50.4
+   ]
+  ],
+  "blink_xf": 0.33,
+  "dips": [
+   48.4
+  ],
+  "dip_frames": 6,
+  "dip_depth": 0.95,
+  "peak": 47.433,
+  "out": 48.4,
+  "zoom": {
+   "z0": 1.3,
+   "look0": [
+    0.44,
+    0.4
+   ],
+   "z": 1.8,
+   "look": [
+    0.44,
+    0.376
+   ]
+  },
+  "grade_out": [
+   39.5,
+   41.0
+  ],
+  "end_fade": 0.8,
+  "door_t": 31.45,
+  "sync": {
+   "s2-hand": 40.7,
+   "s2-lean": 41.05,
+   "s2-br1": 41.15,
+   "s2-rail": 41.9,
+   "s2-br1b": 42.65,
+   "s2-tick": 43.1,
+   "s2-br2": 43.65,
+   "s2-br3": 45.9,
+   "s2-lie": 48.42,
+   "s2-chest": 48.52
+  }
+ },
+ "k2": {
+  "in": 31.9,
+  "xf": 0
+ },
+ "a_xf": [
+  1.3,
+  1.3
+ ],
+ "s1_late": 1.0
+}

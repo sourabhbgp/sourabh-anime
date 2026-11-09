@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>T1 Audio</title>
+<style>:root{--bg:#f6f3ee;--card:#fff;--ink:#1f1b16;--mute:#6b6257;--acc:#8a4b2a}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#16130f;--card:#211d18;--ink:#eee7dc;--mute:#a69b8d;--acc:#e0a07a}}
+:root[data-theme="dark"]{--bg:#16130f;--card:#211d18;--ink:#eee7dc;--mute:#a69b8d;--acc:#e0a07a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,sans-serif}
+main{max-width:760px;margin:0 auto;padding:20px 16px 40px}.status{border:2px solid var(--acc);border-radius:10px;padding:8px 12px;font-weight:600;background:var(--card)}
+.card{background:var(--card);border-radius:12px;padding:12px;margin:14px 0}audio{width:100%}.m{color:var(--mute);font-size:.92rem}li{margin:2px 0}</style></head><body><main>
+<h1>Scenes 1, 2, 4: J2 vs T1</h1>
+<p class="status">STATUS: T1 audio ready (85.25 s). Measured, not yet heard by anyone.</p>
+<div class="card"><h3>J2 (approved, 91.6 s)</h3><audio controls preload="none" src="J2-audio.m4a"></audio></div>
+<div class="card"><h3>T1 (85.25 s)</h3><audio controls preload="none" src="T1-audio.m4a"></audio>
+<ul class="m"><li>0 to 2.7: cold open at night: her press on the dead button, release, nothing, one small breath, then near silence into the day</li>
+<li>33.6: a small plug pop as his sneaker pulls the cord out</li>
+<li>Scene 4 is 6.3 s shorter at the silences in the edit list; the music is crossfaded at its best-matching point near each cut</li>
+<li>The small echo after her cry (J2 1:19) is gone: the music under the cry is now slowed slightly instead of repeating 1.1 s</li></ul></div>
+<p class="m">Map and seams: T1-timing.json. Builds: build_s4_echofix.py, build_t1.py.</p>
+</main></body></html>

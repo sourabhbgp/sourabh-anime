@@ -1,0 +1,659 @@
+{
+ "_about": "Hook S1 mix placements (from SOUND-PLAN.md plus its Decisions). Never edit in place: a new mix is a new cue file. v2 = v1 plus the 5 fixes of reviews/sound-r1.md. v3 = v2 with Mummy re-voiced (struggling stroke speech), v3b = call 2 outside lowpass 3 kHz. v4 = v3b with Mummy's v7 calls (Sourabh's pick: card 1 W62c 'Be.. be.. eh?' as call 2, the same recipe's W61d 'Be... be?' as call 1), foley moved to the hook-v1 frames (catch f97 3.24, clip-off f193 6.43, click f206 6.87), the dog back in the new gap, the hook lifted to -14 to -15 LUFS. Levels in dB relative to A (Beta's line 04, integrated over its speech span). Beds: integrated level while playing. Hits: momentary (400 ms) max. Times in seconds from frame 0.",
+ "version": "v4",
+ "dur": 13.2,
+ "end_fade": [
+  12.9,
+  13.2
+ ],
+ "A_lufs": -11.0,
+ "A_span": [
+  7.3,
+  9.94
+ ],
+ "cuts": [
+  [
+   "S1-01",
+   0.0
+  ],
+  [
+   "S1-02",
+   1.5
+  ],
+  [
+   "S1-03",
+   2.8
+  ],
+  [
+   "S1-04",
+   4.0
+  ],
+  [
+   "S1-04b",
+   5.0
+  ],
+  [
+   "S1-05",
+   6.1
+  ],
+  [
+   "S1-06",
+   6.6
+  ],
+  [
+   "S1-07",
+   7.1
+  ],
+  [
+   "S1-08",
+   10.1
+  ],
+  [
+   "S1-09",
+   11.1
+  ]
+ ],
+ "syllables": [
+  [
+   "c1 be",
+   0.03,
+   0.27
+  ],
+  [
+   "c1 be?",
+   0.48,
+   0.91
+  ],
+  [
+   "c2 be (soft)",
+   1.83,
+   1.94
+  ],
+  [
+   "c2 be (soft)",
+   2.16,
+   2.3
+  ],
+  [
+   "c2 be..",
+   2.5,
+   2.75
+  ],
+  [
+   "c2 eh?",
+   2.97,
+   3.24
+  ]
+ ],
+ "qa_lines": [
+  [
+   "01 call 1 Be... be? (far)",
+   "v01",
+   0.0,
+   0.92
+  ],
+  [
+   "01 call 1 second be? alone",
+   "v01",
+   0.48,
+   0.92
+  ],
+  [
+   "02 call 2 Be.. be.. eh? (closer)",
+   "v02",
+   1.8,
+   3.26
+  ],
+  [
+   "02 call 2 soft onset alone",
+   "v02",
+   1.8,
+   2.32
+  ],
+  [
+   "02 call 2 eh? alone",
+   "v02",
+   2.92,
+   3.26
+  ],
+  [
+   "03 chuckle",
+   "v03",
+   2.56,
+   3.11
+  ],
+  [
+   "04 Beta line (A)",
+   "v04",
+   7.3,
+   9.94
+  ]
+ ],
+ "whisper_segments": [
+  [
+   "call 1",
+   0.0,
+   1.1
+  ],
+  [
+   "call 2",
+   1.75,
+   3.35
+  ],
+  [
+   "line 4",
+   7.1,
+   10.1
+  ]
+ ],
+ "ir": {
+  "house": 0.6,
+  "bedroom": 0.4,
+  "openair": 1.1
+ },
+ "voices": [
+  {
+   "id": "v01",
+   "file": "media/voice/hook/variations-v7/02-W61d.wav",
+   "t": 0.0,
+   "level": -7,
+   "hp": 250,
+   "lp": 3000,
+   "room": "house",
+   "wet_under": 5,
+   "pan": 0.0,
+   "what": "Mummy call 1 'Be... be?' (W61d, v7), far: inside the house heard from outside, a little more room than call 2"
+  },
+  {
+   "id": "v02",
+   "file": "media/voice/hook/variations-v7/01-W62c.wav",
+   "t": 1.8,
+   "cut_at": [
+    3.24,
+    3.3
+   ],
+   "cut_what": "her call 2 breaks off as her fingers close on his (grip f97, 3.23; her mouth stays open, held)",
+   "out": {
+    "level": -4,
+    "hp": 250,
+    "lp": 3000,
+    "room": "house",
+    "wet_under": 6
+   },
+   "in": {
+    "level": -5,
+    "hp": 120,
+    "lp": null,
+    "room": "bedroom",
+    "wet_under": 12
+   },
+   "xfade": [
+    2.4,
+    2.85
+   ],
+   "pan": 0.0,
+   "what": "Mummy call 2 'Be.. be.. eh?' (W62c, Sourabh's pick), closer; outside chain crossfades into across-the-room as the glass clears (f66 to 84); the soft first two 'be' lifted +10 dB so they are not lost under the street",
+   "ride": [
+    [
+     1.78,
+     10
+    ],
+    [
+     2.34,
+     10
+    ],
+    [
+     2.44,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "v03",
+   "file": "media/voice/hook/03-beta-chuckle.wav",
+   "t": 2.55,
+   "level": -8,
+   "hp": 120,
+   "lp": null,
+   "room": "bedroom",
+   "wet_under": 12,
+   "pan": 0.15,
+   "what": "Beta soft chuckle at his phone: first pulse over the tail of her 'be..' and her gap, second over the start of her 'eh?'"
+  },
+  {
+   "id": "v04",
+   "file": "media/voice/hook/04-beta-haath.wav",
+   "t": 7.15,
+   "level": 0,
+   "hp": 80,
+   "lp": null,
+   "room": "bedroom",
+   "wet_under": 19,
+   "pan": 0.0,
+   "comp": "acompressor=threshold=-26dB:ratio=3:attack=5:release=120:knee=4",
+   "what": "Beta: Haath kyun pakad rahi ho? Bell hai na, bell bajao! (close, dry, A)"
+  }
+ ],
+ "outside": {
+  "sweep": {
+   "t0": 2.3,
+   "t1": 2.8,
+   "f0": 16000,
+   "f1": 700,
+   "order": 4,
+   "drop_db": 12
+  },
+  "wash": {
+   "room": "bedroom",
+   "wet_under": 10,
+   "wet_in": [
+    2.3,
+    2.8
+   ],
+   "pan": 0.05,
+   "levels": [
+    [
+     3.3,
+     -34
+    ],
+    [
+     10.1,
+     -37
+    ],
+    [
+     11.1,
+     -38
+    ]
+   ],
+   "glide": 0.5
+  },
+  "layers": [
+   {
+    "id": "street",
+    "file": "media/sfx/hook/amb-street-base.wav",
+    "t": 0.0,
+    "level": -21,
+    "pan": 0.0,
+    "hp": [
+     60,
+     2
+    ],
+    "fade_in": [
+     0.0,
+     0.25
+    ],
+    "ride_words": {
+     "under": 0,
+     "gaps": 3,
+     "ramp": 0.08
+    },
+    "ramp_db": [
+     [
+      0.0,
+      0
+     ],
+     [
+      1.5,
+      2
+     ]
+    ],
+    "wash": true,
+    "what": "street bed: Bengaluru residential evening, birds, light traffic; continues as the window wash",
+    "extra_duck": [
+     [
+      1.86,
+      2.3,
+      -4
+     ]
+    ]
+   },
+   {
+    "id": "mainroad",
+    "file": "media/sfx/hook/amb-mainroad-far.wav",
+    "t": 0.0,
+    "level": -28,
+    "pan": 0.3,
+    "lp": [
+     350,
+     4
+    ],
+    "fade_in": [
+     0.0,
+     0.25
+    ],
+    "what": "far main road wash"
+   },
+   {
+    "id": "crows",
+    "file": "media/sfx/hook/amb-crows.wav",
+    "t": 0.0,
+    "level": -24,
+    "measure": "max",
+    "lp": [
+     5000,
+     2
+    ],
+    "width": 0.8,
+    "fade_in": [
+     0.0,
+     0.25
+    ],
+    "duck_syll": -6,
+    "ramp_db": [
+     [
+      0.0,
+      0
+     ],
+     [
+      1.5,
+      -3
+     ]
+    ],
+    "extra_duck": [
+     [
+      1.3,
+      1.6,
+      -4
+     ]
+    ],
+    "events": [
+     [
+      0.85,
+      "crow caw (ridden -6 under her be?)"
+     ],
+     [
+      1.23,
+      "crow caw (gap, ridden -4 under the dog)"
+     ],
+     [
+      2.02,
+      "crow caw (gap between her soft be's)"
+     ]
+    ],
+    "what": "house crows settling on roofs"
+   },
+   {
+    "id": "scooter",
+    "file": "media/sfx/hook/sp-scooter.wav",
+    "t": 0.0,
+    "level": -18,
+    "measure": "max",
+    "lp": [
+     3000,
+     2
+    ],
+    "duck_syll": -4,
+    "pan_ramp": [
+     [
+      0.4,
+      -0.4
+     ],
+     [
+      1.6,
+      0.2
+     ]
+    ],
+    "events": [
+     [
+      0.97,
+      "scooter pass peak (gap after call 1)"
+     ]
+    ],
+    "what": "one scooter passing"
+   },
+   {
+    "id": "dog",
+    "file": "media/sfx/hook/sp-dog.wav",
+    "t": 1.3,
+    "level": -16,
+    "measure": "max",
+    "lp": [
+     2500,
+     2
+    ],
+    "pan": -0.35,
+    "room": "openair",
+    "wet_under": 6,
+    "events": [
+     [
+      1.34,
+      "far dog bark (gap between the calls)"
+     ]
+    ],
+    "what": "one far dog bark"
+   }
+  ]
+ },
+ "inside": [
+  {
+   "id": "fan-air",
+   "file": "media/sfx/hook/fan-air.wav",
+   "t": 2.3,
+   "level": -30,
+   "lp": [
+    5000,
+    2
+   ],
+   "pan": 0.0,
+   "env": [
+    [
+     2.3,
+     -60
+    ],
+    [
+     2.7,
+     0
+    ],
+    [
+     6.62,
+     0
+    ],
+    [
+     6.85,
+     -4
+    ],
+    [
+     6.87,
+     -4
+    ],
+    [
+     7.22,
+     0
+    ],
+    [
+     7.32,
+     -2
+    ],
+    [
+     9.94,
+     -2
+    ],
+    [
+     10.4,
+     0
+    ],
+    [
+     11.1,
+     0
+    ],
+    [
+     12.1,
+     3
+    ]
+   ],
+   "wobble_db": 1.5,
+   "wobble_gap": [
+    2.5,
+    4.0
+   ],
+   "seed": 8,
+   "fallback_db": 0,
+   "what": "ceiling fan air (tone bed); -32 under his line, -27 from 11.1"
+  },
+  {
+   "id": "fan-tick",
+   "file": "media/sfx/hook/fan-tick.wav",
+   "t": 2.5,
+   "level": -40,
+   "hp": 400,
+   "pan": 0.1,
+   "chain": "equalizer=f=3127:t=q:w=6:g=-18,equalizer=f=5780:t=q:w=4:g=-12",
+   "env": [
+    [
+     2.5,
+     -60
+    ],
+    [
+     2.8,
+     0
+    ],
+    [
+     6.62,
+     0
+    ],
+    [
+     6.85,
+     -4
+    ],
+    [
+     6.87,
+     -4
+    ],
+    [
+     7.27,
+     0
+    ]
+   ],
+   "what": "fan rattle/tick (interesting mono), barely there"
+  }
+ ],
+ "foley": {
+  "room": "bedroom",
+  "wet_under": 14,
+  "pan": 0.05,
+  "align": "onset",
+  "hits": [
+   {
+    "id": "catch",
+    "file": "media/sfx/hook/fx-catch-cloth.wav",
+    "t": 3.24,
+    "level": -18,
+    "hp": [
+     120,
+     4
+    ],
+    "what": "her fingers close on his (grip closes f96 to f97, 3.20 to 3.23); her call breaks off on it"
+   },
+   {
+    "id": "thumb1",
+    "file": "media/sfx/hook/fx-thumb-1.wav",
+    "t": 4.3,
+    "level": -28,
+    "what": "her thumb strokes his fingers (1)"
+   },
+   {
+    "id": "thumb2",
+    "file": "media/sfx/hook/fx-thumb-2.wav",
+    "t": 4.68,
+    "level": -30,
+    "what": "her thumb strokes his fingers (2, softer)"
+   },
+   {
+    "id": "pull",
+    "file": "media/sfx/hook/fx-pull-slide.wav",
+    "t": 5.05,
+    "level": -23,
+    "lp": [
+     5000,
+     2
+    ],
+    "trim": 0.8,
+    "fade_out": 0.15,
+    "align": "start",
+    "what": "skin slide: his fingers slide out of her curl (5.05 to 5.85)"
+   },
+   {
+    "id": "tap1",
+    "file": "media/sfx/hook/fx-cord-tap-1.wav",
+    "t": 5.2,
+    "level": -24,
+    "what": "coiled cord taps the rail (1)"
+   },
+   {
+    "id": "tap2",
+    "file": "media/sfx/hook/fx-cord-tap-2.wav",
+    "t": 5.52,
+    "level": -27,
+    "what": "coiled cord taps the rail (2, duller)"
+   },
+   {
+    "id": "clip",
+    "file": "media/sfx/hook/fx-clip-off.wav",
+    "t": 6.43,
+    "level": -18,
+    "what": "call button lifted from its clip (f193, 6.43)"
+   },
+   {
+    "id": "rattle",
+    "file": "media/sfx/hook/fx-cord-rattle.wav",
+    "t": 6.45,
+    "level": -24,
+    "align": "start",
+    "trim": 0.15,
+    "fade_out": 0.07,
+    "what": "cord rattles as the handset leaves the clip (6.45 to 6.60)"
+   },
+   {
+    "id": "click",
+    "file": "media/sfx/hook/fx-click.wav",
+    "t": 6.87,
+    "level": -8,
+    "room_under": 16,
+    "peak_cap_dbfs": -1,
+    "what": "CLICK: button pressed into her palm (contact drawing f206, 6.87)"
+   },
+   {
+    "id": "click-rail",
+    "file": "media/sfx/hook/fx-click-rail.wav",
+    "t": 6.875,
+    "level": -16,
+    "room_under": 16,
+    "what": "the button's knock on the metal rail, 5 ms after the click"
+   }
+  ]
+ },
+ "silent_beats": [
+  [
+   5.85,
+   6.1,
+   "her empty fingers held: nothing new"
+  ],
+  [
+   6.62,
+   6.87,
+   "near silence before the click (fan, tick, wash -4 dB from 6.62)"
+  ],
+  [
+   10.1,
+   11.1,
+   "S1-08 her fingers close on the button: silent, room only"
+  ],
+  [
+   11.1,
+   13.2,
+   "S1-09 half smile: fan only, rising to A-27 by 12.1"
+  ]
+ ],
+ "bus": {
+  "limit_dbfs": -2.0,
+  "attack_ms": 1,
+  "release_ms": 150,
+  "oversample": 4
+ },
+ "dip": [
+  6.62,
+  6.85,
+  6.87,
+  7.27
+ ]
+}

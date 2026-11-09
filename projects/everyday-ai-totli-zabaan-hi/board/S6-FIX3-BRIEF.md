@@ -1,0 +1,7 @@
+Reel eight Scene 6 audio: projects/everyday-ai-totli-zabaan-hi/audio-s6/ (build_s6.py, S6-NOTES.md, scene6-timing.json, render/s6-audio/listen.html). Read only as needed. Two owner notes, change nothing else:
+
+1. Young Mummy's line "Bye nahi, Amma. Baitho bol raha hai": there is a pause between "Bye nahi" and "Amma". Remove it: find the silence inside the chosen take and tighten it to about 60 to 90 ms with short crossfades, so "Bye nahi, Amma" flows in one breath. No clicks, keep the room tone continuous. If this frees time, let the following material stay at its place only if the gap still feels natural, otherwise move the rest of that line earlier and keep all later lines where they are.
+
+2. The owner picked babble-3 (two clipped starts, then the child's own uncut run "ba-ba-ba-bai"): use it in the scene in place of babble-1, through the tape chain, keeping its uncut run and its timing feel. He also wants the baby CUTER: raise it slightly and make it smaller (try 1.5 to 3 semitones without formant preservation), softer attacks, less harsh band in the tape chain for the baby only. Stay a real 2 year old trying to speak, never crying, the b must not read as "papa". Do not recut the syllables. Provide the pick and one alternate pitch.
+
+Keep -15 LUFS, true peak under -2.4. Update scene6-mix.wav, scene6-mix-B.wav, timing json, listen.html (the pick plus one alternate cuter baby), S6-NOTES.md. Do not touch Scenes 1 to 5. Then stop. Final reply under 6 lines.

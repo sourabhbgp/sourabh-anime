@@ -1,0 +1,138 @@
+{
+ "version": "S1S2C12M8",
+ "I": -17.9,
+ "LRA": 15.5,
+ "smax": -13.5,
+ "tp": -2.4,
+ "tp_aac": -2.3,
+ "I_aac": -17.9,
+ "pre_peak": 0.5051876747617547,
+ "worst_gr": 2.658277967619153,
+ "lines": [
+  {
+   "id": "b1",
+   "span": [
+    0.15,
+    2.44
+   ],
+   "lufs": -13.4,
+   "rel_A": -0.0,
+   "bg": -42.6,
+   "over_bg": 29.2,
+   "over_music": 85.6
+  },
+  {
+   "id": "m1",
+   "span": [
+    5.55,
+    8.55
+   ],
+   "lufs": -15.4,
+   "rel_A": -2.0,
+   "bg": -41.8,
+   "over_bg": 26.4,
+   "over_music": 83.6
+  },
+  {
+   "id": "b2",
+   "span": [
+    9.4,
+    13.37
+   ],
+   "lufs": -12.9,
+   "rel_A": 0.5,
+   "bg": -44.1,
+   "over_bg": 31.2,
+   "over_music": 86.1
+  },
+  {
+   "id": "b3",
+   "span": [
+    20.6,
+    23.12
+   ],
+   "lufs": -13.9,
+   "rel_A": -0.5,
+   "bg": -43.8,
+   "over_bg": 29.9,
+   "over_music": 32.6
+  },
+  {
+   "id": "b4",
+   "span": [
+    25.46,
+    27.96
+   ],
+   "lufs": -14.4,
+   "rel_A": -1.0,
+   "bg": -43.6,
+   "over_bg": 29.2,
+   "over_music": 31.8
+  }
+ ],
+ "layers": {
+  "outside, open street 0.0-0.9 int": -34.8,
+  "outside, before first word 0.0-0.5 int": -34.4,
+  "window wash 2.5-9.5 int": -32.6,
+  "window wash, final hold 51.15-52.85 int": -37.6,
+  "fan bus, gaps 2.95-3.55 int": -29.1,
+  "fan bus under Beta 2 9.4-13.37 int": -31.9,
+  "fan bus, final hold 51.15-52.85 int": -27.4,
+  "background under Beta 2 9.4-13.37 int": -30.7,
+  "all non-voice, final hold 51.15-52.85 int": -12.0,
+  "everything, the hold after the hit 16.29-20.45 int": -25.7,
+  "MIX S1 0.0-38.5 int": -2.5,
+  "  music S1 0.0-38.5 int": -17.0,
+  "MIX S2 38.5-53.9 int": -10.9,
+  "  music S2 38.5-53.9 int": -12.8,
+  "MIX peak hold 47.4-50.333 int": -9.4,
+  "  music peak hold 47.4-50.333 int": -10.5,
+  "MIX S1 to S2 0.0-53.9 int": -4.5,
+  "  music S1 to S2 0.0-53.9 int": -14.0,
+  "foley scrape 4.1000000000000005-5.1000000000000005 max": -18.0,
+  "foley pat1 6.0-7.0 max": -24.0,
+  "foley pat2 7.7-8.7 max": -28.0,
+  "foley reach 14.13-15.13 max": -30.0,
+  "foley knock 14.933-15.933 max": -14.0,
+  "foley rattle 15.267000000000001-16.267 max": -27.0,
+  "foley clack 15.5-16.5 max": -1.7,
+  "foley lids 15.51-16.509999999999998 max": -9.0,
+  "foley skitter 15.530000000000001-16.53 max": -9.0,
+  "foley spill 15.56-16.56 max": -13.0,
+  "foley button 25.169999999999998-26.169999999999998 max": -22.0,
+  "foley door 30.049999999999997-31.049999999999997 max": -19.0,
+  "foley pat3 32.667-33.667 max": -22.0,
+  "foley pat4 33.667-34.667 max": -23.0,
+  "foley pat5 34.867-35.867 max": -26.0,
+  "foley s2-hand 40.1-41.1 max": -27.0,
+  "foley s2-lean 40.449999999999996-41.449999999999996 max": -27.5,
+  "foley s2-br1 40.6-41.6 max": -6.4,
+  "foley s2-rail 41.6-42.6 max": -21.0,
+  "foley s2-br1b 43.05-44.05 max": -12.1,
+  "foley s2-tick 43.8-44.8 max": -23.0,
+  "foley s2-br2 44.699999999999996-45.699999999999996 max": -9.8,
+  "foley s2-br3 47.4-48.4 max": -7.8,
+  "foley s2-lie 50.25-51.25 max": -26.2,
+  "foley s2-chest 50.35-51.35 max": -27.0
+ },
+ "I S1": -15.9,
+ "Smax S1": -13.4,
+ "I S2": -24.3,
+ "Smax S2": -21.8,
+ "I peak hold": -22.8,
+ "Smax peak hold": -23.0,
+ "I S1 to S2": -17.9,
+ "Smax S1 to S2": -13.4,
+ "mono_mix": 0.33,
+ "mono_voices": -0.05,
+ "mono_outside": -0.14,
+ "mono_inside": -0.0,
+ "mono_foley": -0.15,
+ "mono_music": -1.31,
+ "mono_corr": 0.9206037103238711,
+ "phone_over_b1": 33.5,
+ "phone_over_m1": 29.0,
+ "phone_over_b2": 34.7,
+ "phone_over_b3": 32.9,
+ "phone_over_b4": 32.3
+}

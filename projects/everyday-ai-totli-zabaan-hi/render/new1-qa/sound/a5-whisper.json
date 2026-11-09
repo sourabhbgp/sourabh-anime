@@ -1,0 +1,268 @@
+[
+ {
+  "seg": "S1 b1",
+  "film": [
+   0.0,
+   3.0
+  ],
+  "runs": [
+   {
+    "model": "whisper-large-v3-turbo",
+    "deva": "खाना क्यों नहीं खा रही हो आप दवाई भी खानी है",
+    "hk": "khAnA kyoM nahIM khA rahI ho Apa davAI bhI khAnI hai"
+   },
+   {
+    "model": "whisper-large-v3-mlx",
+    "deva": "खाना क्यों नहीं खा रही हो आप? दवाई भी खानी है!",
+    "hk": "khAnA kyoM nahIM khA rahI ho Apa? davAI bhI khAnI hai!"
+   }
+  ]
+ },
+ {
+  "seg": "S1 m1",
+  "film": [
+   5.7,
+   9.0
+  ],
+  "runs": [
+   {
+    "model": "whisper-large-v3-turbo",
+    "deva": "बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब बब ब�",
+    "hk": "baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba baba ba�"
+   },
+   {
+    "model": "whisper-large-v3-mlx",
+    "deva": "बाई बाई",
+    "hk": "bAI bAI"
+   }
+  ]
+ },
+ {
+  "seg": "S1 b2",
+  "film": [
+   8.7,
+   13.2
+  ],
+  "runs": [
+   {
+    "model": "whisper-large-v3-turbo",
+    "deva": "अब क्या चाहिए आपको? क्या बेबे, क्या बोल रही हो? कुछ समझ नहीं आरा?",
+    "hk": "aba kyA cAhie Apako? kyA bebe, kyA bola rahI ho? kucha samajha nahIM ArA?"
+   },
+   {
+    "model": "whisper-large-v3-mlx",
+    "deva": "अब क्या चाहिए आपको? क्या बेबे क्या बोल रही हो? कुछ समझ नहीं आ रहा",
+    "hk": "aba kyA cAhie Apako? kyA bebe kyA bola rahI ho? kucha samajha nahIM A rahA"
+   }
+  ]
+ },
+ {
+  "seg": "S1 b4",
+  "film": [
+   15.0,
+   18.2
+  ],
+  "runs": [
+   {
+    "model": "whisper-large-v3-turbo",
+    "deva": "कुछ चाहिए तो ये बटन दबाओ, नर्स दीदी आ जाएंगी.",
+    "hk": "kucha cAhie to ye baTana dabAo, narsa dIdI A jAeMgI."
+   },
+   {
+    "model": "whisper-large-v3-mlx",
+    "deva": "कुछ चाहिए तो ये बटन दबाओ, नर्स दीदी आ जाएंगी",
+    "hk": "kucha cAhie to ye baTana dabAo, narsa dIdI A jAeMgI"
+   }
+  ]
+ },
+ {
+  "seg": "S4 call",
+  "film": [
+   46.6,
+   49.6
+  ],
+  "runs": [
+   {
+    "model": "whisper-large-v3-turbo",
+    "deva": "बे, बे",
+    "hk": "be, be"
+   },
+   {
+    "model": "whisper-large-v3-mlx",
+    "deva": "बे... बे...",
+    "hk": "be... be..."
+   }
+  ]
+ },
+ {
+  "seg": "S4 peak",
+  "film": [
+   54.6,
+   64.0
+  ],
+  "runs": [
+   {
+    "model": "whisper-large-v3-turbo",
+    "deva": "बबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबब�",
+    "hk": "bababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababa�"
+   },
+   {
+    "model": "whisper-large-v3-mlx",
+    "deva": "बेटा",
+    "hk": "beTA"
+   }
+  ]
+ },
+ {
+  "seg": "S6 toddler",
+  "film": [
+   80.8,
+   83.2
+  ],
+  "runs": [
+   {
+    "model": "whisper-large-v3-turbo",
+    "deva": "बबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबबब�",
+    "hk": "bababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababa�"
+   },
+   {
+    "model": "whisper-large-v3-mlx",
+    "deva": "पापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापापा�",
+    "hk": "pApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApApA�"
+   }
+  ]
+ },
+ {
+  "seg": "S6 nani",
+  "film": [
+   83.5,
+   87.2
+  ],
+  "runs": [
+   {
+    "model": "whisper-large-v3-turbo",
+    "deva": "अरे बाई बाई कहां चले",
+    "hk": "are bAI bAI kahAM cale"
+   },
+   {
+    "model": "whisper-large-v3-mlx",
+    "deva": "अरे बाई बाई कहा चले",
+    "hk": "are bAI bAI kahA cale"
+   }
+  ]
+ },
+ {
+  "seg": "S6 mummy1",
+  "film": [
+   87.1,
+   91.4
+  ],
+  "runs": [
+   {
+    "model": "whisper-large-v3-turbo",
+    "deva": "बाई नहीं अम्मा, बैठो बोल रहा है",
+    "hk": "bAI nahIM ammA, baiTho bola rahA hai"
+   },
+   {
+    "model": "whisper-large-v3-mlx",
+    "deva": "बाई नहीं अम्मा, बैठो बोल रहा है",
+    "hk": "bAI nahIM ammA, baiTho bola rahA hai"
+   }
+  ]
+ },
+ {
+  "seg": "S6 mummy2a",
+  "film": [
+   92.1,
+   93.8
+  ],
+  "runs": [
+   {
+    "model": "whisper-large-v3-turbo",
+    "deva": "लो, बैठ गई",
+    "hk": "lo, baiTha gaI"
+   },
+   {
+    "model": "whisper-large-v3-mlx",
+    "deva": "लो बैट गई",
+    "hk": "lo baiTa gaI"
+   }
+  ]
+ },
+ {
+  "seg": "S6 mummy2b",
+  "film": [
+   94.9,
+   96.5
+  ],
+  "runs": [
+   {
+    "model": "whisper-large-v3-turbo",
+    "deva": "कहीं नहीं जा रही",
+    "hk": "kahIM nahIM jA rahI"
+   },
+   {
+    "model": "whisper-large-v3-mlx",
+    "deva": "कहीं नहीं जा रही",
+    "hk": "kahIM nahIM jA rahI"
+   }
+  ]
+ },
+ {
+  "seg": "S7 bai",
+  "film": [
+   123.1,
+   125.1
+  ],
+  "runs": [
+   {
+    "model": "whisper-large-v3-turbo",
+    "deva": "बाइ बाइ",
+    "hk": "bAi bAi"
+   },
+   {
+    "model": "whisper-large-v3-mlx",
+    "deva": "बाई, बाई",
+    "hk": "bAI, bAI"
+   }
+  ]
+ },
+ {
+  "seg": "S7 beta",
+  "film": [
+   128.7,
+   131.8
+  ],
+  "runs": [
+   {
+    "model": "whisper-large-v3-turbo",
+    "deva": "बैठा हूँ ममी, कहीं नहीं जा रहा",
+    "hk": "baiThA hU~ mamI, kahIM nahIM jA rahA"
+   },
+   {
+    "model": "whisper-large-v3-mlx",
+    "deva": "बैठा हूँ ममी कही नहीं जा रहा",
+    "hk": "baiThA hU~ mamI kahI nahIM jA rahA"
+   }
+  ]
+ },
+ {
+  "seg": "narrator",
+  "film": [
+   138.2,
+   147.6
+  ],
+  "runs": [
+   {
+    "model": "whisper-large-v3-turbo",
+    "deva": "जब हम बोल नहीं पाते थे, मात तब भी समझ लेती थी। अपनों को शेर कीजिए, कमेंट कीजिए और ऐसी कहानियों के लिए फॉलो कीजिए।",
+    "hk": "jaba hama bola nahIM pAte the, mAta taba bhI samajha letI thI| apanoM ko zera kIjie, kameMTa kIjie aura aisI kahAniyoM ke lie phaॉlo kIjie|"
+   },
+   {
+    "model": "whisper-large-v3-mlx",
+    "deva": "जब हम बोल नहीं पाते थे, मा तब भी समझ लेती थी। अपनों को शेयर कीजिए, कमेंट कीजिए और ऐसी कहानियों के लिए फॉलो कीजिए।",
+    "hk": "jaba hama bola nahIM pAte the, mA taba bhI samajha letI thI| apanoM ko zeyara kIjie, kameMTa kIjie aura aisI kahAniyoM ke lie phaॉlo kIjie|"
+   }
+  ]
+ }
+]

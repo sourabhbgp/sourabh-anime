@@ -1,0 +1,23 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "H-shrug",
+   "prompt": "Portrait 9:16. Edit image 1 exactly in place: same canvas, camera, crop and scale. Keep her head, hair, face outline, ears, earrings, bindi, nose and mouth exactly where they are. Change ONLY her shoulders, neck, upper chest and eyelids: a sudden startle at a loud voice: both shoulders hitched sharply up toward her ears and drawn in toward each other, the neck looking shorter between them, the collar of the lavender flowered nightdress lifted with the shoulders and still continuous, her curled right arm pressed tighter to her chest; both eyes squeezed shut in a hard blink, lashes pressed together. A small quick reflex, not fear, not crying. Eyes dry, no tears. Nothing else changes: same head position, head size, hair, face, pillow, headrail, curtain, lamp, light, camera and crop.",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/S-H1.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v3/H-shrug.png"
+  },
+  {
+   "id": "H-shrug-half",
+   "prompt": "Portrait 9:16. Edit image 1 exactly in place: same canvas, camera, crop and scale. Keep her head, hair, face outline, ears, earrings, bindi, nose and mouth exactly where they are. Change ONLY her shoulders, neck and upper chest: the shoulders halfway between relaxed and hitched up, slightly raised and drawn in (about half of a startle shrug), the neck a little shorter, the collar of the lavender flowered nightdress continuous; eyes as in image 1. Eyes dry, no tears. Nothing else changes: same head position, head size, hair, face, pillow, headrail, curtain, lamp, light, camera and crop.",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/S-H1.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v3/H-shrug-half.png"
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        [id="s1test-root"] { position: absolute; inset: 0; background: #000; }
+        .stage { position: absolute; inset: 0; overflow: hidden; }
+        .shot, .kb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .shot { overflow: hidden; }
+        .pl, .mouth { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .mouth img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; opacity: 0; }
+        .kb img.panel { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+        .gr { position: absolute; inset: 0; pointer-events: none; }
+        .dim { background: rgba(0, 0, 0, 0.14); }
+        .cool { background: rgba(40, 70, 130, 0.14); mix-blend-mode: multiply; }
+        .desat { background: rgba(128, 128, 128, 0.22); mix-blend-mode: saturation; }
+      </style>
+      <div id="s1test-root" data-composition-id="s1test" data-width="1080" data-height="1920">
+        <div class="stage">
+<div class="shot" id="s1test-a"><div class="kb" id="s1test-a-kb" style="transform-origin:540px 960px"><div class="pl" id="s1test-a-p0"><img class="panel" src="assets/img/A-S1-06Ra.jpg" alt="" /><div class="mouth" id="s1test-a-p0-m"></div></div></div></div>
+<div class="shot" id="s1test-b"><div class="kb" id="s1test-b-kb" style="transform-origin:540px 960px"><div class="pl" id="s1test-b-p0"><img class="panel" src="assets/img/B-S1-04b.jpg" alt="" /><div class="mouth" id="s1test-b-p0-m"></div></div><div class="pl" id="s1test-b-p1"><img class="panel" src="assets/img/B-S1-04c.jpg" alt="" /><div class="mouth" id="s1test-b-p1-m"></div></div></div></div>
+<div class="shot" id="s1test-c"><div class="kb" id="s1test-c-kb" style="transform-origin:540px 960px"><div class="pl" id="s1test-c-p0"><img class="panel" src="assets/img/C-S1-05b.jpg" alt="" /><div class="mouth" id="s1test-c-p0-m"><img id="s1test-c-p0-m-closed" src="assets/img/C-S1-05b-m-closed.png" alt="" /><img id="s1test-c-p0-m-slight" src="assets/img/C-S1-05b-m-slight.png" alt="" /><img id="s1test-c-p0-m-round" src="assets/img/C-S1-05b-m-round.png" alt="" /><img id="s1test-c-p0-m-open" src="assets/img/C-S1-05b-m-open.png" alt="" /></div></div></div></div>
+<div class="shot" id="s1test-d0"><div class="kb" id="s1test-d0-kb" style="transform-origin:540px 960px"><div class="pl" id="s1test-d0-p0"><img class="panel" src="assets/img/D0-S1-06a.jpg" alt="" /><div class="mouth" id="s1test-d0-p0-m"></div></div></div></div>
+<div class="shot" id="s1test-d"><div class="kb" id="s1test-d-kb" style="transform-origin:540px 960px"><div class="pl" id="s1test-d-p0"><img class="panel" src="assets/img/D-S1-05c.jpg" alt="" /><div class="mouth" id="s1test-d-p0-m"></div></div></div></div>
+<div class="shot" id="s1test-f"><div class="kb" id="s1test-f-kb" style="transform-origin:540px 960px"><div class="pl" id="s1test-f-p0"><img class="panel" src="assets/img/F-S1-07a.jpg" alt="" /><div class="mouth" id="s1test-f-p0-m"></div></div></div></div>
+<div class="shot" id="s1test-g"><div class="kb" id="s1test-g-kb" style="transform-origin:540px 960px"><div class="pl" id="s1test-g-p0"><img class="panel" src="assets/img/G-S1-07Fa.jpg" alt="" /><div class="mouth" id="s1test-g-p0-m"></div></div><div class="pl" id="s1test-g-p1"><img class="panel" src="assets/img/G-S1-07Fb.jpg" alt="" /><div class="mouth" id="s1test-g-p1-m"></div></div></div></div>
+<div class="shot" id="s1test-h"><div class="kb" id="s1test-h-kb" style="transform-origin:540px 960px"><div class="pl" id="s1test-h-p0"><img class="panel" src="assets/img/H-S1-08a.jpg" alt="" /><div class="mouth" id="s1test-h-p0-m"></div></div></div></div>
+<div class="shot" id="s1test-j"><div class="kb" id="s1test-j-kb" style="transform-origin:540px 960px"><div class="pl" id="s1test-j-p0"><img class="panel" src="assets/img/J-S1-10c.jpg" alt="" /><div class="mouth" id="s1test-j-p0-m"></div></div></div></div>
+<div class="shot" id="s1test-j2"><div class="kb" id="s1test-j2-kb" style="transform-origin:540px 960px"><div class="pl" id="s1test-j2-p0"><img class="panel" src="assets/img/J2-S1-10e.jpg" alt="" /><div class="mouth" id="s1test-j2-p0-m"></div></div></div></div>
+<div class="shot" id="s1test-k"><div class="kb" id="s1test-k-kb" style="transform-origin:540px 960px"><div class="pl" id="s1test-k-p0"><img class="panel" src="assets/img/K-S1-11c.jpg" alt="" /><div class="mouth" id="s1test-k-p0-m"></div></div></div></div>
+<div class="shot" id="s1test-m"><div class="kb" id="s1test-m-kb" style="transform-origin:540px 960px"><div class="pl" id="s1test-m-p0"><img class="panel" src="assets/img/M-S1-13a.jpg" alt="" /><div class="mouth" id="s1test-m-p0-m"></div></div></div></div>
+<div class="shot" id="s1test-l"><div class="kb" id="s1test-l-kb" style="transform-origin:540px 960px"><div class="pl" id="s1test-l-p0"><img class="panel" src="assets/img/L-S1-12b.jpg" alt="" /><div class="mouth" id="s1test-l-p0-m"></div></div></div></div>
+<div class="shot" id="s1test-n"><div class="kb" id="s1test-n-kb" style="transform-origin:540px 960px"><div class="pl" id="s1test-n-p0"><img class="panel" src="assets/img/N-S1-13b.jpg" alt="" /><div class="mouth" id="s1test-n-p0-m"></div></div></div></div>
+        </div>
+        <div class="gr cool" id="s1test-cool"></div>
+        <div class="gr desat" id="s1test-desat"></div>
+        <div class="gr dim" id="s1test-dim"></div>
+      </div>
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const P = (id) => document.querySelector('[id="' + id + '"]');
+          const tl = gsap.timeline({ paused: true });
+          const init = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+          // A: frame 0: her searching eyes on him, his phone lit in the foreground; line 1 from 0.15
+          init(P("s1test-a"), { opacity: 1 });
+          tl.set(P("s1test-a"), { opacity: 0 }, 2.640);
+          init(P("s1test-a-kb"), { scale: 1.0 });
+          tl.fromTo(P("s1test-a-kb"), { scale: 1.0 }, { scale: 1.04, duration: 2.600, ease: "none", immediateRender: false }, 0.000);
+          // B: sit with me: her push (3.10), then her hand pats the bed (3.55) and stays while she says Be.. be..
+          init(P("s1test-b"), { opacity: 0 });
+          tl.set(P("s1test-b"), { opacity: 1 }, 2.600);
+          tl.set(P("s1test-b"), { opacity: 0 }, 5.190);
+          init(P("s1test-b-kb"), { scale: 1.0 });
+          tl.fromTo(P("s1test-b-kb"), { scale: 1.0 }, { scale: 1.03, duration: 2.550, ease: "none", immediateRender: false }, 2.600);
+          init(P("s1test-b-p1"), { opacity: 0 });
+          tl.set(P("s1test-b-p1"), { opacity: 1 }, 3.550);
+          // C: her try, closer (eyes, mouth, reaching arm), cut on the first bai (5.19); lip flap; pat 2 at 6.05
+          init(P("s1test-c"), { opacity: 0 });
+          tl.set(P("s1test-c"), { opacity: 1 }, 5.150);
+          tl.set(P("s1test-c"), { opacity: 0 }, 7.790);
+          init(P("s1test-c-kb"), { scale: 1.0 });
+          tl.fromTo(P("s1test-c-kb"), { scale: 1.0 }, { scale: 1.03, duration: 2.600, ease: "none", immediateRender: false }, 5.150);
+          init(P("s1test-c-p0-m-closed"), { opacity: 0 });
+          init(P("s1test-c-p0-m-slight"), { opacity: 0 });
+          init(P("s1test-c-p0-m-round"), { opacity: 0 });
+          init(P("s1test-c-p0-m-open"), { opacity: 0 });
+          tl.set(P("s1test-c-p0-m-closed"), { opacity: 1 }, 5.1333);
+          tl.set(P("s1test-c-p0-m-closed"), { opacity: 0 }, 5.2000);
+          tl.set(P("s1test-c-p0-m-slight"), { opacity: 1 }, 5.2000);
+          tl.set(P("s1test-c-p0-m-slight"), { opacity: 0 }, 5.3333);
+          tl.set(P("s1test-c-p0-m-round"), { opacity: 1 }, 5.3333);
+          tl.set(P("s1test-c-p0-m-round"), { opacity: 0 }, 5.4000);
+          tl.set(P("s1test-c-p0-m-open"), { opacity: 1 }, 5.4000);
+          tl.set(P("s1test-c-p0-m-open"), { opacity: 0 }, 5.6000);
+          tl.set(P("s1test-c-p0-m-slight"), { opacity: 1 }, 5.6000);
+          tl.set(P("s1test-c-p0-m-slight"), { opacity: 0 }, 5.6667);
+          tl.set(P("s1test-c-p0-m-closed"), { opacity: 1 }, 5.6667);
+          tl.set(P("s1test-c-p0-m-closed"), { opacity: 0 }, 6.4667);
+          tl.set(P("s1test-c-p0-m-slight"), { opacity: 1 }, 6.4667);
+          tl.set(P("s1test-c-p0-m-slight"), { opacity: 0 }, 6.5333);
+          tl.set(P("s1test-c-p0-m-round"), { opacity: 1 }, 6.5333);
+          tl.set(P("s1test-c-p0-m-round"), { opacity: 0 }, 6.6000);
+          tl.set(P("s1test-c-p0-m-open"), { opacity: 1 }, 6.6000);
+          tl.set(P("s1test-c-p0-m-open"), { opacity: 0 }, 6.8000);
+          tl.set(P("s1test-c-p0-m-slight"), { opacity: 1 }, 6.8000);
+          tl.set(P("s1test-c-p0-m-slight"), { opacity: 0 }, 6.9333);
+          tl.set(P("s1test-c-p0-m-closed"), { opacity: 1 }, 6.9333);
+          // D0: him, the first words only: Ab kya chahiye aapko?
+          init(P("s1test-d0"), { opacity: 0 });
+          tl.set(P("s1test-d0"), { opacity: 1 }, 7.750);
+          tl.set(P("s1test-d0"), { opacity: 0 }, 9.040);
+          init(P("s1test-d0-kb"), { scale: 1.0 });
+          tl.fromTo(P("s1test-d0-kb"), { scale: 1.0 }, { scale: 1.03, duration: 1.250, ease: "none", immediateRender: false }, 7.750);
+          // D: back to her before the mimicry: Kya be-be, kya bol rahi ho? Kuch samajh nahi aa raha!
+          init(P("s1test-d"), { opacity: 0 });
+          tl.set(P("s1test-d"), { opacity: 1 }, 9.000);
+          tl.set(P("s1test-d"), { opacity: 0 }, 11.240);
+          init(P("s1test-d-kb"), { scale: 1.0 });
+          tl.fromTo(P("s1test-d-kb"), { scale: 1.0 }, { scale: 1.03, duration: 2.200, ease: "none", immediateRender: false }, 9.000);
+          // F: her reach, the knock (12.13)
+          init(P("s1test-f"), { opacity: 0 });
+          tl.set(P("s1test-f"), { opacity: 1 }, 11.200);
+          tl.set(P("s1test-f"), { opacity: 0 }, 12.450);
+          init(P("s1test-f-kb"), { scale: 1.0 });
+          tl.fromTo(P("s1test-f-kb"), { scale: 1.0 }, { scale: 1.04, duration: 1.210, ease: "none", immediateRender: false }, 11.200);
+          // G: THE HIT (hard cut), the bounce cut at 12.75
+          init(P("s1test-g"), { opacity: 0 });
+          tl.set(P("s1test-g"), { opacity: 1 }, 12.410);
+          tl.set(P("s1test-g"), { opacity: 0 }, 13.540);
+          init(P("s1test-g-kb"), { scale: 1.0 });
+          tl.fromTo(P("s1test-g-kb"), { scale: 1.0 }, { scale: 1.04, duration: 1.090, ease: "none", immediateRender: false }, 12.410);
+          init(P("s1test-g-p1"), { opacity: 0 });
+          tl.set(P("s1test-g-p1"), { opacity: 1 }, 12.750);
+          // H: ONE HOLD: her shame, 1.95 s room, his whole phone call (15.80 to 18.32) on her bowed face, then 1 s room
+          init(P("s1test-h"), { opacity: 0 });
+          tl.set(P("s1test-h"), { opacity: 1 }, 13.500);
+          tl.set(P("s1test-h"), { opacity: 0 }, 19.390);
+          init(P("s1test-h-kb"), { scale: 1.0 });
+          tl.fromTo(P("s1test-h-kb"), { scale: 1.0 }, { scale: 1.04, duration: 5.850, ease: "none", immediateRender: false }, 13.500);
+          // J: her fingers stay round his finger through his whole line (button 19.67, line 19.86 to 22.36)
+          init(P("s1test-j"), { opacity: 0 });
+          tl.set(P("s1test-j"), { opacity: 1 }, 19.350);
+          tl.set(P("s1test-j"), { opacity: 0 }, 22.540);
+          init(P("s1test-j-kb"), { scale: 1.0 });
+          tl.fromTo(P("s1test-j-kb"), { scale: 1.0 }, { scale: 1.04, duration: 3.150, ease: "none", immediateRender: false }, 19.350);
+          // J2: released in the silence: her empty hand round the button
+          init(P("s1test-j2"), { opacity: 0 });
+          tl.set(P("s1test-j2"), { opacity: 1 }, 22.500);
+          tl.set(P("s1test-j2"), { opacity: 0 }, 23.740);
+          init(P("s1test-j2-kb"), { scale: 1.0 });
+          tl.fromTo(P("s1test-j2-kb"), { scale: 1.0 }, { scale: 1.02, duration: 1.200, ease: "none", immediateRender: false }, 22.500);
+          // K: let him leave: he opens the door (creak 23.95) and goes; her back, the button in her hand
+          init(P("s1test-k"), { opacity: 0 });
+          tl.set(P("s1test-k"), { opacity: 1 }, 23.700);
+          tl.set(P("s1test-k"), { opacity: 0 }, 25.940);
+          init(P("s1test-k-kb"), { scale: 1.04 });
+          tl.fromTo(P("s1test-k-kb"), { scale: 1.04 }, { scale: 1.0, duration: 2.200, ease: "none", immediateRender: false }, 23.700);
+          // M: her look after him (room only)
+          init(P("s1test-m"), { opacity: 0 });
+          tl.set(P("s1test-m"), { opacity: 1 }, 25.900);
+          tl.set(P("s1test-m"), { opacity: 0 }, 27.740);
+          init(P("s1test-m-kb"), { scale: 1.0 });
+          tl.fromTo(P("s1test-m-kb"), { scale: 1.0 }, { scale: 1.03, duration: 1.800, ease: "none", immediateRender: false }, 25.900);
+          // L: she pats the empty place (28.00, 28.42, 28.85)
+          init(P("s1test-l"), { opacity: 0 });
+          tl.set(P("s1test-l"), { opacity: 1 }, 27.700);
+          tl.set(P("s1test-l"), { opacity: 0 }, 29.540);
+          init(P("s1test-l-kb"), { scale: 1.0 });
+          tl.fromTo(P("s1test-l-kb"), { scale: 1.0 }, { scale: 1.03, duration: 1.800, ease: "none", immediateRender: false }, 27.700);
+          // N: the half smile, 3 s, still: her face, her hand with the button and the patted place; room runs on
+          init(P("s1test-n"), { opacity: 0 });
+          tl.set(P("s1test-n"), { opacity: 1 }, 29.500);
+          tl.set(P("s1test-n"), { opacity: 0 }, 32.540);
+          init(P("s1test-n-kb"), { scale: 1.0 });
+          tl.fromTo(P("s1test-n-kb"), { scale: 1.0 }, { scale: 1.02, duration: 3.000, ease: "none", immediateRender: false }, 29.500);
+          // grade: dim, cool and desaturate after the door
+          init(P("s1test-dim"), { opacity: 0 });
+          tl.fromTo(P("s1test-dim"), { opacity: 0 }, { opacity: 1, duration: 6.550, ease: "sine.inOut", immediateRender: false }, 23.950);
+          init(P("s1test-cool"), { opacity: 0 });
+          tl.fromTo(P("s1test-cool"), { opacity: 0 }, { opacity: 1, duration: 6.550, ease: "sine.inOut", immediateRender: false }, 23.950);
+          init(P("s1test-desat"), { opacity: 0 });
+          tl.fromTo(P("s1test-desat"), { opacity: 0 }, { opacity: 1, duration: 6.550, ease: "sine.inOut", immediateRender: false }, 23.950);
+          tl.set({}, {}, 32.500);
+          window.__timelines["s1test"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

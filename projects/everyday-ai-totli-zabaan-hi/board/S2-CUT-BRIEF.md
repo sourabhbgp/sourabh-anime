@@ -1,0 +1,11 @@
+Edit Scene 2 of a Hindi animated reel on the owner's note. Project projects/everyday-ai-totli-zabaan-hi. You have bash and view_image. Do not change render/film-H1.mp4 or Scenes 4 to 8 files. A separate job is working in audio-s7/: leave it alone.
+
+Owner's note: when she stretches her hand to pick the medicine, it is too long: the struggle can be shown in a few frames. And the breathing sound in that scene is too loud.
+
+Where: film about 39.5 to 47.5 s (render/s1-s6-G3.mp4; check with frames): high shot, then she stretches off the bed toward the fallen pill box on the floor, then her held face, then the calm end. Sources: first 49.90 s = render/s1-test-C17.mp4 picture, audio audio-s1-test/mix-S1S2C17M8-final.wav; cues audio-s1-test/cues-S1S2C17M8.json, build audio-s1-test/build_cues_s1s2C17.py, build/s1test_c17.sh, build/c17-plan.json, render/S1-TEST-NOTES.md, HANDOFF.md. Keep "the moment": her best held face (S2-02aL/M/L) stays, it is the owner's favourite; reduce the stretching, the repeated reach and fingers around it. Target: remove about 7 s, so the reach is about 3 to 4 s in all. Do not cut anything else, and no line of dialogue.
+
+Picture: cut inside the reach, joined with a soft 8 to 12 frame crossfade under movement, or re-time the existing shots if the build makes that simple. No double-limbed ghost, pick poses that overlap well. The last seconds into 49.90 stay frame for frame, so the join to Scene 4 stays exact.
+
+Audio: find her breathing in the cues and bring it down clearly (about 6 to 8 dB, more if it still leads) in that scene only. Rebuild the mix if the stems allow, else mask the breath events. Remove the same seconds from the audio as from the picture, with a musical crossfade inside In This Moment (equal power, about 1 s, pick the point where the phrase matches, no audible jump). The end of Scene 2 must stay sample exact so the join at 49.90 holds; only its position moves. Levels otherwise unchanged. Keep the true peak where it is.
+
+Deliver render/s1s2-J1.mp4 (Scenes 1 and 2 only, new length, with audio), audio-s1-test/mix-S1S2-J1-final.wav, short render/J1-NOTES.md: what was cut (old timecodes), new length, breath change in dB. Then stop. Final reply under 5 lines.

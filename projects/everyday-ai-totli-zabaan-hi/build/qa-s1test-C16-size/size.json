@@ -1,0 +1,892 @@
+[
+ {
+  "shot": "A",
+  "panel": "S1-03bL",
+  "frame": "first",
+  "zoom": 1.25,
+  "ents": [
+   {
+    "who": "insert",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "A",
+  "panel": "S1-03bL",
+  "frame": "last",
+  "zoom": 1.25,
+  "ents": [
+   {
+    "who": "insert",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "B",
+  "panel": "S1-04a",
+  "frame": "first",
+  "zoom": 1.0,
+  "ents": [
+   {
+    "who": "insert: her hand, his legs",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "B",
+  "panel": "S1-04a",
+  "frame": "last",
+  "zoom": 1.03,
+  "ents": [
+   {
+    "who": "insert: her hand, his legs",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "C",
+  "panel": "S1-05b",
+  "frame": "first",
+  "zoom": 1.0,
+  "ents": [
+   {
+    "who": "Mummy",
+    "height": 0.43,
+    "face_w": 0.26,
+    "kind": "char",
+    "verdict": "FAIL"
+   }
+  ]
+ },
+ {
+  "shot": "C",
+  "panel": "S1-05b",
+  "frame": "last",
+  "zoom": 1.0,
+  "ents": [
+   {
+    "who": "Mummy",
+    "height": 0.43,
+    "face_w": 0.26,
+    "kind": "char",
+    "verdict": "FAIL"
+   }
+  ]
+ },
+ {
+  "shot": "D",
+  "panel": "S1-06Rb",
+  "frame": "first",
+  "zoom": 1.2,
+  "ents": [
+   {
+    "who": "Mummy",
+    "height": 0.53,
+    "face_w": 0.16,
+    "kind": "char",
+    "verdict": "pass"
+   },
+   {
+    "who": "Beta (back, foreground)",
+    "height": 1.0,
+    "face_w": null,
+    "kind": "ots",
+    "verdict": "pass"
+   }
+  ]
+ },
+ {
+  "shot": "D",
+  "panel": "S1-06Rb",
+  "frame": "last",
+  "zoom": 1.2,
+  "ents": [
+   {
+    "who": "Mummy",
+    "height": 0.53,
+    "face_w": 0.23,
+    "kind": "char",
+    "verdict": "pass"
+   },
+   {
+    "who": "Beta (back, foreground)",
+    "height": 1.0,
+    "face_w": null,
+    "kind": "ots",
+    "verdict": "pass"
+   }
+  ]
+ },
+ {
+  "shot": "F",
+  "panel": "S1-07g1",
+  "frame": "first",
+  "zoom": 1.0,
+  "ents": [
+   {
+    "who": "insert: her hand, the box (the drawn fall)",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "F",
+  "panel": "S1-07g1",
+  "frame": "last",
+  "zoom": 1.0,
+  "ents": [
+   {
+    "who": "insert: her hand, the box (the drawn fall)",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "G",
+  "panel": "S1-07Fa",
+  "frame": "first",
+  "zoom": 1.0,
+  "ents": [
+   {
+    "who": "insert: floor, his shoes",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "G",
+  "panel": "S1-07Fa",
+  "frame": "last",
+  "zoom": 1.0,
+  "ents": [
+   {
+    "who": "insert: floor, his shoes",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "P",
+  "panel": "S1-09P",
+  "frame": "first",
+  "zoom": 1.0,
+  "ents": [
+   {
+    "who": "insert: his point of view, the floor",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "P",
+  "panel": "S1-09P",
+  "frame": "last",
+  "zoom": 1.04,
+  "ents": [
+   {
+    "who": "insert: his point of view, the floor",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "I",
+  "panel": "S1-09W1",
+  "frame": "first",
+  "zoom": 1.0,
+  "ents": [
+   {
+    "who": "Beta",
+    "height": 0.46,
+    "face_w": 0.16,
+    "kind": "char",
+    "verdict": "pass"
+   },
+   {
+    "who": "Mummy",
+    "height": 0.24,
+    "face_w": 0.13,
+    "kind": "char",
+    "verdict": "pass"
+   }
+  ]
+ },
+ {
+  "shot": "I",
+  "panel": "S1-09W1",
+  "frame": "last",
+  "zoom": 1.03,
+  "ents": [
+   {
+    "who": "Beta",
+    "height": 0.47,
+    "face_w": 0.16,
+    "kind": "char",
+    "verdict": "pass"
+   },
+   {
+    "who": "Mummy",
+    "height": 0.25,
+    "face_w": 0.13,
+    "kind": "char",
+    "verdict": "pass"
+   }
+  ]
+ },
+ {
+  "shot": "H",
+  "panel": "S1-08a",
+  "frame": "first",
+  "zoom": 1.0,
+  "ents": [
+   {
+    "who": "Mummy",
+    "height": 0.38,
+    "face_w": 0.2,
+    "kind": "char",
+    "verdict": "pass"
+   }
+  ]
+ },
+ {
+  "shot": "H",
+  "panel": "S1-08a",
+  "frame": "last",
+  "zoom": 1.03,
+  "ents": [
+   {
+    "who": "Mummy",
+    "height": 0.39,
+    "face_w": 0.21,
+    "kind": "char",
+    "verdict": "pass"
+   }
+  ]
+ },
+ {
+  "shot": "J",
+  "panel": "S1-10c",
+  "frame": "first",
+  "zoom": 1.2,
+  "ents": [
+   {
+    "who": "insert: hands",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "J",
+  "panel": "S1-10c",
+  "frame": "last",
+  "zoom": 1.2,
+  "ents": [
+   {
+    "who": "insert: hands",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "K",
+  "panel": "S1-11c",
+  "frame": "first",
+  "zoom": 1.04,
+  "ents": [
+   {
+    "who": "Beta",
+    "height": 0.4,
+    "face_w": null,
+    "kind": "char",
+    "verdict": "pass"
+   },
+   {
+    "who": "Mummy (back of head, foreground)",
+    "height": 0.62,
+    "face_w": null,
+    "kind": "ots",
+    "verdict": "pass"
+   }
+  ]
+ },
+ {
+  "shot": "K",
+  "panel": "S1-11c",
+  "frame": "last",
+  "zoom": 1.0,
+  "ents": [
+   {
+    "who": "Beta",
+    "height": 0.38,
+    "face_w": null,
+    "kind": "char",
+    "verdict": "pass"
+   },
+   {
+    "who": "Mummy (back of head, foreground)",
+    "height": 0.62,
+    "face_w": null,
+    "kind": "ots",
+    "verdict": "pass"
+   }
+  ]
+ },
+ {
+  "shot": "K2",
+  "panel": "S1-11d",
+  "frame": "first",
+  "zoom": 1.0,
+  "ents": [
+   {
+    "who": "insert",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "K2",
+  "panel": "S1-11d",
+  "frame": "last",
+  "zoom": 1.02,
+  "ents": [
+   {
+    "who": "insert",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "L",
+  "panel": "S1-12p1",
+  "frame": "first",
+  "zoom": 1.0,
+  "ents": [
+   {
+    "who": "insert: her hand",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "L",
+  "panel": "S1-12p1",
+  "frame": "last",
+  "zoom": 1.0,
+  "ents": [
+   {
+    "who": "insert: her hand",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "M",
+  "panel": "S1-13a",
+  "frame": "first",
+  "zoom": 1.0,
+  "ents": [
+   {
+    "who": "Mummy",
+    "height": 0.41,
+    "face_w": 0.14,
+    "kind": "char",
+    "verdict": "pass"
+   }
+  ]
+ },
+ {
+  "shot": "M",
+  "panel": "S1-13a",
+  "frame": "last",
+  "zoom": 1.03,
+  "ents": [
+   {
+    "who": "Mummy",
+    "height": 0.42,
+    "face_w": 0.14,
+    "kind": "char",
+    "verdict": "pass"
+   }
+  ]
+ },
+ {
+  "shot": "S2b",
+  "panel": "S2-04aF",
+  "frame": "first",
+  "zoom": 1.05,
+  "ents": [
+   {
+    "who": "insert",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "S2b",
+  "panel": "S2-04aF",
+  "frame": "last",
+  "zoom": 1.05,
+  "ents": [
+   {
+    "who": "insert",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "S2c",
+  "panel": "S2-03b",
+  "frame": "first",
+  "zoom": 1.0,
+  "ents": [
+   {
+    "who": "insert: her fingertips, a tablet",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "S2c",
+  "panel": "S2-03b",
+  "frame": "last",
+  "zoom": 1.02,
+  "ents": [
+   {
+    "who": "insert: her fingertips, a tablet",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "S2d",
+  "panel": "S2-02aL",
+  "frame": "first",
+  "zoom": 1.3,
+  "ents": [
+   {
+    "who": "insert",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "S2d",
+  "panel": "S2-02aL",
+  "frame": "last",
+  "zoom": 1.8,
+  "ents": [
+   {
+    "who": "insert",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "S2f",
+  "panel": "S2-05bF",
+  "frame": "first",
+  "zoom": 1.0,
+  "ents": [
+   {
+    "who": "insert",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "S2f",
+  "panel": "S2-05bF",
+  "frame": "last",
+  "zoom": 1.03,
+  "ents": [
+   {
+    "who": "insert",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "S3z",
+  "panel": "S3-00a",
+  "frame": "first",
+  "zoom": 1.0,
+  "ents": [
+   {
+    "who": "insert",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "S3z",
+  "panel": "S3-00a",
+  "frame": "last",
+  "zoom": 1.02,
+  "ents": [
+   {
+    "who": "insert",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "S3a",
+  "panel": "S3-01a",
+  "frame": "first",
+  "zoom": 1.0,
+  "ents": [
+   {
+    "who": "insert",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "S3a",
+  "panel": "S3-01a",
+  "frame": "last",
+  "zoom": 1.02,
+  "ents": [
+   {
+    "who": "insert",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "S3b",
+  "panel": "S3-02h1",
+  "frame": "first",
+  "zoom": 1.0,
+  "ents": [
+   {
+    "who": "insert",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "S3b",
+  "panel": "S3-02h1",
+  "frame": "last",
+  "zoom": 1.0,
+  "ents": [
+   {
+    "who": "insert",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "S3c",
+  "panel": "S3-03a",
+  "frame": "first",
+  "zoom": 1.0,
+  "ents": [
+   {
+    "who": "Beta",
+    "height": 0.4,
+    "face_w": 0.1,
+    "kind": "char",
+    "verdict": "pass"
+   },
+   {
+    "who": "Mummy",
+    "height": 0.27,
+    "face_w": 0.12,
+    "kind": "char",
+    "verdict": "pass"
+   }
+  ]
+ },
+ {
+  "shot": "S3c",
+  "panel": "S3-03a",
+  "frame": "last",
+  "zoom": 1.02,
+  "ents": [
+   {
+    "who": "Beta",
+    "height": 0.41,
+    "face_w": 0.1,
+    "kind": "char",
+    "verdict": "pass"
+   },
+   {
+    "who": "Mummy",
+    "height": 0.28,
+    "face_w": 0.12,
+    "kind": "char",
+    "verdict": "pass"
+   }
+  ]
+ },
+ {
+  "shot": "S3e",
+  "panel": "S3-04a",
+  "frame": "first",
+  "zoom": 1.0,
+  "ents": [
+   {
+    "who": "insert: his phone over his shoulder",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "S3e",
+  "panel": "S3-04a",
+  "frame": "last",
+  "zoom": 1.02,
+  "ents": [
+   {
+    "who": "insert: his phone over his shoulder",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "S3f",
+  "panel": "S3-05b",
+  "frame": "first",
+  "zoom": 1.0,
+  "ents": [
+   {
+    "who": "insert: his hand, the plug",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "S3f",
+  "panel": "S3-05b",
+  "frame": "last",
+  "zoom": 1.0,
+  "ents": [
+   {
+    "who": "insert: his hand, the plug",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "S3g",
+  "panel": "S3-06a",
+  "frame": "first",
+  "zoom": 1.0,
+  "ents": [
+   {
+    "who": "insert",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "S3g",
+  "panel": "S3-06a",
+  "frame": "last",
+  "zoom": 1.02,
+  "ents": [
+   {
+    "who": "insert",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "S3h",
+  "panel": "S3-07a",
+  "frame": "first",
+  "zoom": 1.0,
+  "ents": [
+   {
+    "who": "Mummy",
+    "height": 0.27,
+    "face_w": 0.12,
+    "kind": "char",
+    "verdict": "pass"
+   }
+  ]
+ },
+ {
+  "shot": "S3h",
+  "panel": "S3-07a",
+  "frame": "last",
+  "zoom": 1.02,
+  "ents": [
+   {
+    "who": "Mummy",
+    "height": 0.28,
+    "face_w": 0.12,
+    "kind": "char",
+    "verdict": "pass"
+   }
+  ]
+ },
+ {
+  "shot": "S3i",
+  "panel": "S3-08a",
+  "frame": "first",
+  "zoom": 1.0,
+  "ents": [
+   {
+    "who": "Beta",
+    "height": 0.4,
+    "face_w": 0.1,
+    "kind": "char",
+    "verdict": "pass"
+   },
+   {
+    "who": "Mummy",
+    "height": 0.27,
+    "face_w": 0.12,
+    "kind": "char",
+    "verdict": "pass"
+   }
+  ]
+ },
+ {
+  "shot": "S3i",
+  "panel": "S3-08a",
+  "frame": "last",
+  "zoom": 1.02,
+  "ents": [
+   {
+    "who": "Beta",
+    "height": 0.41,
+    "face_w": 0.1,
+    "kind": "char",
+    "verdict": "pass"
+   },
+   {
+    "who": "Mummy",
+    "height": 0.28,
+    "face_w": 0.12,
+    "kind": "char",
+    "verdict": "pass"
+   }
+  ]
+ },
+ {
+  "shot": "S3j",
+  "panel": "S3-09a",
+  "frame": "first",
+  "zoom": 1.0,
+  "ents": [
+   {
+    "who": "insert: the socket",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "S3j",
+  "panel": "S3-09a",
+  "frame": "last",
+  "zoom": 1.0,
+  "ents": [
+   {
+    "who": "insert: the socket",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "S3k",
+  "panel": "S3-10a",
+  "frame": "first",
+  "zoom": 1.0,
+  "ents": [
+   {
+    "who": "Mummy",
+    "height": 0.44,
+    "face_w": 0.25,
+    "kind": "char",
+    "verdict": "pass"
+   }
+  ]
+ },
+ {
+  "shot": "S3k",
+  "panel": "S3-10a",
+  "frame": "last",
+  "zoom": 1.02,
+  "ents": [
+   {
+    "who": "Mummy",
+    "height": 0.45,
+    "face_w": 0.25,
+    "kind": "char",
+    "verdict": "pass"
+   }
+  ]
+ },
+ {
+  "shot": "S3l",
+  "panel": "S3-11a",
+  "frame": "first",
+  "zoom": 1.0,
+  "ents": [
+   {
+    "who": "insert",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ },
+ {
+  "shot": "S3l",
+  "panel": "S3-11a",
+  "frame": "last",
+  "zoom": 1.02,
+  "ents": [
+   {
+    "who": "insert",
+    "kind": "insert",
+    "verdict": "n/a (insert)"
+   }
+  ]
+ }
+]

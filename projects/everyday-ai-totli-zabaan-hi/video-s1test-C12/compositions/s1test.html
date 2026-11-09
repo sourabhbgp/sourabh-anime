@@ -1,0 +1,430 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        [id="s1test-root"] { position: absolute; inset: 0; background: #000; }
+        .stage { position: absolute; inset: 0; overflow: hidden; }
+        .shot, .kb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .shot { overflow: hidden; }
+        .pl, .mouth { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .mouth img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; opacity: 0; }
+        .kb img.panel { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+        .gr { position: absolute; inset: 0; pointer-events: none; }
+        .dim { background: rgba(0, 0, 0, 0.14); }
+        .cool { background: rgba(40, 70, 130, 0.14); mix-blend-mode: multiply; }
+        .desat { background: rgba(128, 128, 128, 0.22); mix-blend-mode: saturation; }
+      </style>
+      <div id="s1test-root" data-composition-id="s1test" data-width="1080" data-height="1920">
+        <div class="stage">
+<div class="shot" id="s1test-a"><div class="kb" id="s1test-a-kb" style="transform-origin:540px 960px"><div class="pl" id="s1test-a-p0"><img class="panel" src="assets/img/A-S1-03b.jpg" alt="" /><div class="mouth" id="s1test-a-p0-m"><img id="s1test-a-p0-m-closed" src="assets/img/A-S1-03b-m-closed.png" alt="" /><img id="s1test-a-p0-m-slight" src="assets/img/A-S1-03b-m-slight.png" alt="" /><img id="s1test-a-p0-m-round" src="assets/img/A-S1-03b-m-round.png" alt="" /><img id="s1test-a-p0-m-open" src="assets/img/A-S1-03b-m-open.png" alt="" /></div></div></div></div>
+<div class="shot" id="s1test-b"><div class="kb" id="s1test-b-kb" style="transform-origin:540px 960px"><div class="pl" id="s1test-b-p0"><img class="panel" src="assets/img/B-S1-04a.jpg" alt="" /><div class="mouth" id="s1test-b-p0-m"></div></div><div class="pl" id="s1test-b-p1"><img class="panel" src="assets/img/B-S1-04b.jpg" alt="" /><div class="mouth" id="s1test-b-p1-m"></div></div><div class="pl" id="s1test-b-p2"><img class="panel" src="assets/img/B-S1-04p1.jpg" alt="" /><div class="mouth" id="s1test-b-p2-m"></div></div><div class="pl" id="s1test-b-p3"><img class="panel" src="assets/img/B-S1-04p2.jpg" alt="" /><div class="mouth" id="s1test-b-p3-m"></div></div><div class="pl" id="s1test-b-p4"><img class="panel" src="assets/img/B-S1-04p3.jpg" alt="" /><div class="mouth" id="s1test-b-p4-m"></div></div><div class="pl" id="s1test-b-p5"><img class="panel" src="assets/img/B-S1-04p4.jpg" alt="" /><div class="mouth" id="s1test-b-p5-m"></div></div><div class="pl" id="s1test-b-p6"><img class="panel" src="assets/img/B-S1-04p5.jpg" alt="" /><div class="mouth" id="s1test-b-p6-m"></div></div><div class="pl" id="s1test-b-p7"><img class="panel" src="assets/img/B-S1-04p6.jpg" alt="" /><div class="mouth" id="s1test-b-p7-m"></div></div><div class="pl" id="s1test-b-p8"><img class="panel" src="assets/img/B-S1-04p7.jpg" alt="" /><div class="mouth" id="s1test-b-p8-m"></div></div><div class="pl" id="s1test-b-p9"><img class="panel" src="assets/img/B-S1-04p8.jpg" alt="" /><div class="mouth" id="s1test-b-p9-m"></div></div></div></div>
+<div class="shot" id="s1test-c"><div class="kb" id="s1test-c-kb" style="transform-origin:540px 960px"><div class="pl" id="s1test-c-p0"><img class="panel" src="assets/img/C-S1-05b.jpg" alt="" /></div><div class="pl" id="s1test-c-p1"><img class="panel" src="assets/img/C-S1-05p1.jpg" alt="" /><div class="mouth" id="s1test-c-p1-m"></div></div><div class="pl" id="s1test-c-p2"><img class="panel" src="assets/img/C-S1-05p2.jpg" alt="" /><div class="mouth" id="s1test-c-p2-m"></div></div><div class="pl" id="s1test-c-p3"><img class="panel" src="assets/img/C-S1-05p3.jpg" alt="" /><div class="mouth" id="s1test-c-p3-m"></div></div><div class="pl" id="s1test-c-p4"><img class="panel" src="assets/img/C-S1-05p4.jpg" alt="" /><div class="mouth" id="s1test-c-p4-m"></div></div><div class="pl" id="s1test-c-p5"><img class="panel" src="assets/img/C-S1-05p5.jpg" alt="" /><div class="mouth" id="s1test-c-p5-m"></div></div><div class="pl" id="s1test-c-p6"><img class="panel" src="assets/img/C-S1-05p6.jpg" alt="" /><div class="mouth" id="s1test-c-p6-m"></div></div><div class="pl" id="s1test-c-p7"><img class="panel" src="assets/img/C-S1-05p7.jpg" alt="" /><div class="mouth" id="s1test-c-p7-m"></div></div><div class="pl" id="s1test-c-p8"><img class="panel" src="assets/img/C-S1-05p8.jpg" alt="" /><div class="mouth" id="s1test-c-p8-m"></div></div><div class="mouth" id="s1test-c-p0-m"><img id="s1test-c-p0-m-closed" src="assets/img/C-S1-05b-m-closed.png" alt="" /><img id="s1test-c-p0-m-slight" src="assets/img/C-S1-05b-m-slight.png" alt="" /><img id="s1test-c-p0-m-round" src="assets/img/C-S1-05b-m-round.png" alt="" /><img id="s1test-c-p0-m-open" src="assets/img/C-S1-05b-m-open.png" alt="" /><img id="s1test-c-p0-m-ee" src="assets/img/C-S1-05b-m-ee.png" alt="" /></div></div></div>
+<div class="shot" id="s1test-d"><div class="kb" id="s1test-d-kb" style="transform-origin:540px 960px"><div class="pl" id="s1test-d-p0"><img class="panel" src="assets/img/D-S1-06Rb.jpg" alt="" /><div class="mouth" id="s1test-d-p0-m"></div></div></div></div>
+<div class="shot" id="s1test-f"><div class="kb" id="s1test-f-kb" style="transform-origin:540px 960px"><div class="pl" id="s1test-f-p0"><img class="panel" src="assets/img/F-S1-07g1.jpg" alt="" /><div class="mouth" id="s1test-f-p0-m"></div></div><div class="pl" id="s1test-f-p1"><img class="panel" src="assets/img/F-S1-07g2.jpg" alt="" /><div class="mouth" id="s1test-f-p1-m"></div></div><div class="pl" id="s1test-f-p2"><img class="panel" src="assets/img/F-S1-07g3.jpg" alt="" /><div class="mouth" id="s1test-f-p2-m"></div></div><div class="pl" id="s1test-f-p3"><img class="panel" src="assets/img/F-S1-07g4.jpg" alt="" /><div class="mouth" id="s1test-f-p3-m"></div></div><div class="pl" id="s1test-f-p4"><img class="panel" src="assets/img/F-S1-07g5.jpg" alt="" /><div class="mouth" id="s1test-f-p4-m"></div></div><div class="pl" id="s1test-f-p5"><img class="panel" src="assets/img/F-S1-07g6.jpg" alt="" /><div class="mouth" id="s1test-f-p5-m"></div></div><div class="pl" id="s1test-f-p6"><img class="panel" src="assets/img/F-S1-07g7.jpg" alt="" /><div class="mouth" id="s1test-f-p6-m"></div></div><div class="pl" id="s1test-f-p7"><img class="panel" src="assets/img/F-S1-07g8.jpg" alt="" /><div class="mouth" id="s1test-f-p7-m"></div></div></div></div>
+<div class="shot" id="s1test-g"><div class="kb" id="s1test-g-kb" style="transform-origin:540px 960px"><div class="pl" id="s1test-g-p0"><img class="panel" src="assets/img/G-S1-07Fa.jpg" alt="" /><div class="mouth" id="s1test-g-p0-m"></div></div><div class="pl" id="s1test-g-p1"><img class="panel" src="assets/img/G-S1-07Fb.jpg" alt="" /><div class="mouth" id="s1test-g-p1-m"></div></div></div></div>
+<div class="shot" id="s1test-p"><div class="kb" id="s1test-p-kb" style="transform-origin:540px 960px"><div class="pl" id="s1test-p-p0"><img class="panel" src="assets/img/P-S1-09P.jpg" alt="" /><div class="mouth" id="s1test-p-p0-m"></div></div></div></div>
+<div class="shot" id="s1test-i"><div class="kb" id="s1test-i-kb" style="transform-origin:540px 960px"><div class="pl" id="s1test-i-p0"><img class="panel" src="assets/img/I-S1-09W1.jpg" alt="" /><div class="mouth" id="s1test-i-p0-m"></div></div><div class="pl" id="s1test-i-p1"><img class="panel" src="assets/img/I-S1-09W2.jpg" alt="" /><div class="mouth" id="s1test-i-p1-m"></div></div><div class="pl" id="s1test-i-p2"><img class="panel" src="assets/img/I-S1-09W3.jpg" alt="" /><div class="mouth" id="s1test-i-p2-m"></div></div><div class="pl" id="s1test-i-p3"><img class="panel" src="assets/img/I-S1-09W4.jpg" alt="" /><div class="mouth" id="s1test-i-p3-m"></div></div><div class="pl" id="s1test-i-p4"><img class="panel" src="assets/img/I-S1-09W5.jpg" alt="" /><div class="mouth" id="s1test-i-p4-m"></div></div><div class="pl" id="s1test-i-p5"><img class="panel" src="assets/img/I-S1-09W6.jpg" alt="" /><div class="mouth" id="s1test-i-p5-m"></div></div><div class="pl" id="s1test-i-p6"><img class="panel" src="assets/img/I-S1-09W7.jpg" alt="" /><div class="mouth" id="s1test-i-p6-m"></div></div><div class="pl" id="s1test-i-p7"><img class="panel" src="assets/img/I-S1-09W8.jpg" alt="" /><div class="mouth" id="s1test-i-p7-m"><img id="s1test-i-p7-m-closed" src="assets/img/I-S1-09W8-m-closed.png" alt="" /><img id="s1test-i-p7-m-slight" src="assets/img/I-S1-09W8-m-slight.png" alt="" /><img id="s1test-i-p7-m-round" src="assets/img/I-S1-09W8-m-round.png" alt="" /><img id="s1test-i-p7-m-open" src="assets/img/I-S1-09W8-m-open.png" alt="" /></div></div></div></div>
+<div class="shot" id="s1test-h"><div class="kb" id="s1test-h-kb" style="transform-origin:540px 960px"><div class="pl" id="s1test-h-p0"><img class="panel" src="assets/img/H-S1-08a.jpg" alt="" /><div class="mouth" id="s1test-h-p0-m"></div></div><div class="mouth"><img id="s1test-h-b-half" src="assets/img/H-S1-08a-b-half.png" alt="" /></div><div class="mouth"><img id="s1test-h-b-closed" src="assets/img/H-S1-08a-b-closed.png" alt="" /></div></div></div>
+<div class="shot" id="s1test-j"><div class="kb" id="s1test-j-kb" style="transform-origin:540px 960px"><div class="pl" id="s1test-j-p0"><img class="panel" src="assets/img/J-S1-10c.jpg" alt="" /><div class="mouth" id="s1test-j-p0-m"></div></div><div class="pl" id="s1test-j-p1"><img class="panel" src="assets/img/J-S1-10r2.jpg" alt="" /><div class="mouth" id="s1test-j-p1-m"></div></div><div class="pl" id="s1test-j-p2"><img class="panel" src="assets/img/J-S1-10r3.jpg" alt="" /><div class="mouth" id="s1test-j-p2-m"></div></div><div class="pl" id="s1test-j-p3"><img class="panel" src="assets/img/J-S1-10r4.jpg" alt="" /><div class="mouth" id="s1test-j-p3-m"></div></div><div class="pl" id="s1test-j-p4"><img class="panel" src="assets/img/J-S1-10r5.jpg" alt="" /><div class="mouth" id="s1test-j-p4-m"></div></div><div class="pl" id="s1test-j-p5"><img class="panel" src="assets/img/J-S1-10r6.jpg" alt="" /><div class="mouth" id="s1test-j-p5-m"></div></div><div class="pl" id="s1test-j-p6"><img class="panel" src="assets/img/J-S1-10r7.jpg" alt="" /><div class="mouth" id="s1test-j-p6-m"></div></div><div class="pl" id="s1test-j-p7"><img class="panel" src="assets/img/J-S1-10r8.jpg" alt="" /><div class="mouth" id="s1test-j-p7-m"></div></div></div></div>
+<div class="shot" id="s1test-k"><div class="kb" id="s1test-k-kb" style="transform-origin:540px 960px"><div class="pl" id="s1test-k-p0"><img class="panel" src="assets/img/K-S1-11c.jpg" alt="" /><div class="mouth" id="s1test-k-p0-m"></div></div></div></div>
+<div class="shot" id="s1test-l"><div class="kb" id="s1test-l-kb" style="transform-origin:540px 960px"><div class="pl" id="s1test-l-p0"><img class="panel" src="assets/img/L-S1-12p1.jpg" alt="" /><div class="mouth" id="s1test-l-p0-m"></div></div><div class="pl" id="s1test-l-p1"><img class="panel" src="assets/img/L-S1-12p2.jpg" alt="" /><div class="mouth" id="s1test-l-p1-m"></div></div><div class="pl" id="s1test-l-p2"><img class="panel" src="assets/img/L-S1-12p3.jpg" alt="" /><div class="mouth" id="s1test-l-p2-m"></div></div><div class="pl" id="s1test-l-p3"><img class="panel" src="assets/img/L-S1-12p4.jpg" alt="" /><div class="mouth" id="s1test-l-p3-m"></div></div><div class="pl" id="s1test-l-p4"><img class="panel" src="assets/img/L-S1-12p5.jpg" alt="" /><div class="mouth" id="s1test-l-p4-m"></div></div><div class="pl" id="s1test-l-p5"><img class="panel" src="assets/img/L-S1-12p6.jpg" alt="" /><div class="mouth" id="s1test-l-p5-m"></div></div><div class="pl" id="s1test-l-p6"><img class="panel" src="assets/img/L-S1-12p7.jpg" alt="" /><div class="mouth" id="s1test-l-p6-m"></div></div><div class="pl" id="s1test-l-p7"><img class="panel" src="assets/img/L-S1-12p2.jpg" alt="" /><div class="mouth" id="s1test-l-p7-m"></div></div><div class="pl" id="s1test-l-p8"><img class="panel" src="assets/img/L-S1-12p3.jpg" alt="" /><div class="mouth" id="s1test-l-p8-m"></div></div><div class="pl" id="s1test-l-p9"><img class="panel" src="assets/img/L-S1-12p4.jpg" alt="" /><div class="mouth" id="s1test-l-p9-m"></div></div><div class="pl" id="s1test-l-p10"><img class="panel" src="assets/img/L-S1-12p5.jpg" alt="" /><div class="mouth" id="s1test-l-p10-m"></div></div><div class="pl" id="s1test-l-p11"><img class="panel" src="assets/img/L-S1-12p6.jpg" alt="" /><div class="mouth" id="s1test-l-p11-m"></div></div><div class="pl" id="s1test-l-p12"><img class="panel" src="assets/img/L-S1-12p7.jpg" alt="" /><div class="mouth" id="s1test-l-p12-m"></div></div><div class="pl" id="s1test-l-p13"><img class="panel" src="assets/img/L-S1-12p2.jpg" alt="" /><div class="mouth" id="s1test-l-p13-m"></div></div><div class="pl" id="s1test-l-p14"><img class="panel" src="assets/img/L-S1-12p3.jpg" alt="" /><div class="mouth" id="s1test-l-p14-m"></div></div><div class="pl" id="s1test-l-p15"><img class="panel" src="assets/img/L-S1-12p4.jpg" alt="" /><div class="mouth" id="s1test-l-p15-m"></div></div><div class="pl" id="s1test-l-p16"><img class="panel" src="assets/img/L-S1-12p5.jpg" alt="" /><div class="mouth" id="s1test-l-p16-m"></div></div><div class="pl" id="s1test-l-p17"><img class="panel" src="assets/img/L-S1-12p6.jpg" alt="" /><div class="mouth" id="s1test-l-p17-m"></div></div><div class="pl" id="s1test-l-p18"><img class="panel" src="assets/img/L-S1-12p7.jpg" alt="" /><div class="mouth" id="s1test-l-p18-m"></div></div><div class="pl" id="s1test-l-p19"><img class="panel" src="assets/img/L-S1-12p8.jpg" alt="" /><div class="mouth" id="s1test-l-p19-m"></div></div></div></div>
+<div class="shot" id="s1test-m"><div class="kb" id="s1test-m-kb" style="transform-origin:540px 960px"><div class="pl" id="s1test-m-p0"><img class="panel" src="assets/img/M-S1-13a.jpg" alt="" /><div class="mouth" id="s1test-m-p0-m"></div></div><div class="mouth"><img id="s1test-m-b-half" src="assets/img/M-S1-13a-b-half.png" alt="" /></div><div class="mouth"><img id="s1test-m-b-closed" src="assets/img/M-S1-13a-b-closed.png" alt="" /></div></div></div>
+<div class="shot" id="s1test-s2a"><div class="kb" id="s1test-s2a-kb" style="transform-origin:540px 960px"><div class="pl" id="s1test-s2a-p0"><img class="panel" src="assets/img/S2a-S2-01h1.jpg" alt="" /><div class="mouth" id="s1test-s2a-p0-m"></div></div><div class="pl" id="s1test-s2a-p1"><img class="panel" src="assets/img/S2a-S2-01h2.jpg" alt="" /><div class="mouth" id="s1test-s2a-p1-m"></div></div><div class="pl" id="s1test-s2a-p2"><img class="panel" src="assets/img/S2a-S2-01h3.jpg" alt="" /><div class="mouth" id="s1test-s2a-p2-m"></div></div><div class="pl" id="s1test-s2a-p3"><img class="panel" src="assets/img/S2a-S2-01h4.jpg" alt="" /><div class="mouth" id="s1test-s2a-p3-m"></div></div><div class="pl" id="s1test-s2a-p4"><img class="panel" src="assets/img/S2a-S2-01h5.jpg" alt="" /><div class="mouth" id="s1test-s2a-p4-m"></div></div><div class="pl" id="s1test-s2a-p5"><img class="panel" src="assets/img/S2a-S2-01h6.jpg" alt="" /><div class="mouth" id="s1test-s2a-p5-m"></div></div><div class="pl" id="s1test-s2a-p6"><img class="panel" src="assets/img/S2a-S2-01h7.jpg" alt="" /><div class="mouth" id="s1test-s2a-p6-m"></div></div><div class="pl" id="s1test-s2a-p7"><img class="panel" src="assets/img/S2a-S2-01h8.jpg" alt="" /><div class="mouth" id="s1test-s2a-p7-m"></div></div></div></div>
+<div class="shot" id="s1test-s2b"><div class="kb" id="s1test-s2b-kb" style="transform-origin:540px 960px"><div class="pl" id="s1test-s2b-p0"><img class="panel" src="assets/img/S2b-S2-04aF.jpg" alt="" /><div class="mouth" id="s1test-s2b-p0-m"></div></div></div></div>
+<div class="shot" id="s1test-s2c"><div class="kb" id="s1test-s2c-kb" style="transform-origin:540px 960px"><div class="pl" id="s1test-s2c-p0"><img class="panel" src="assets/img/S2c-S2-03b.jpg" alt="" /><div class="mouth" id="s1test-s2c-p0-m"></div></div></div></div>
+<div class="shot" id="s1test-s2d"><div class="kb" id="s1test-s2d-kb" style="transform-origin:540px 960px"><div class="pl" id="s1test-s2d-p0"><img class="panel" src="assets/img/S2d-S2-02aF.jpg" alt="" /><div class="mouth" id="s1test-s2d-p0-m"></div></div><div class="pl" id="s1test-s2d-p1"><img class="panel" src="assets/img/S2d-S2-02aI.jpg" alt="" /><div class="mouth" id="s1test-s2d-p1-m"></div></div><div class="pl" id="s1test-s2d-p2"><img class="panel" src="assets/img/S2d-S2-02aK.jpg" alt="" /><div class="mouth" id="s1test-s2d-p2-m"></div></div></div></div>
+<div class="shot" id="s1test-s2f"><div class="kb" id="s1test-s2f-kb" style="transform-origin:540px 960px"><div class="pl" id="s1test-s2f-p0"><img class="panel" src="assets/img/S2f-S2-05bF.jpg" alt="" /><div class="mouth" id="s1test-s2f-p0-m"></div></div><div class="pl" id="s1test-s2f-p1"><img class="panel" src="assets/img/S2f-S2-05bG.jpg" alt="" /><div class="mouth" id="s1test-s2f-p1-m"></div></div><div class="pl" id="s1test-s2f-p2"><img class="panel" src="assets/img/S2f-S2-05bH.jpg" alt="" /><div class="mouth" id="s1test-s2f-p2-m"></div></div><div class="pl" id="s1test-s2f-p3"><img class="panel" src="assets/img/S2f-S2-05bG.jpg" alt="" /><div class="mouth" id="s1test-s2f-p3-m"></div></div><div class="pl" id="s1test-s2f-p4"><img class="panel" src="assets/img/S2f-S2-05bF.jpg" alt="" /><div class="mouth" id="s1test-s2f-p4-m"></div></div></div></div>
+        </div>
+        <div class="gr cool" id="s1test-cool"></div>
+        <div class="gr desat" id="s1test-desat"></div>
+        <div class="gr dim" id="s1test-dim"></div>
+        <div class="gr" style="background:#000" id="s1test-dip"></div>
+      </div>
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const P = (id) => document.querySelector('[id="' + id + '"]');
+          const tl = gsap.timeline({ paused: true });
+          const init = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+          // A: line 1 on him (phone, earbud), the travel down-left to her; S1-03b (her worried "o", not 03a's hopeful smile)
+          init(P("s1test-a"), { opacity: 1 });
+          tl.set(P("s1test-a"), { opacity: 0 }, 3.290);
+          init(P("s1test-a-kb"), { scale: 1.25, x: -135.00, y: 240.00 });
+          tl.fromTo(P("s1test-a-kb"), { scale: 1.25, x: -135.00, y: 240.00 }, { scale: 1.25, x: 135.00, y: -120.00, duration: 2.300, ease: "power2.inOut", immediateRender: false }, 0.450);
+          init(P("s1test-a-p0-m-closed"), { opacity: 0 });
+          init(P("s1test-a-p0-m-slight"), { opacity: 0 });
+          init(P("s1test-a-p0-m-round"), { opacity: 0 });
+          init(P("s1test-a-p0-m-open"), { opacity: 0 });
+          tl.set(P("s1test-a-p0-m-closed"), { opacity: 1 }, 0.0000);
+          gsap.set(P("s1test-a-p0-m-closed"), { opacity: 1 });
+          tl.set(P("s1test-a-p0-m-closed"), { opacity: 0 }, 0.1667);
+          tl.set(P("s1test-a-p0-m-slight"), { opacity: 1 }, 0.1667);
+          tl.set(P("s1test-a-p0-m-slight"), { opacity: 0 }, 0.3000);
+          tl.set(P("s1test-a-p0-m-round"), { opacity: 1 }, 0.3000);
+          tl.set(P("s1test-a-p0-m-round"), { opacity: 0 }, 0.4333);
+          tl.set(P("s1test-a-p0-m-slight"), { opacity: 1 }, 0.4333);
+          tl.set(P("s1test-a-p0-m-slight"), { opacity: 0 }, 0.5667);
+          tl.set(P("s1test-a-p0-m-open"), { opacity: 1 }, 0.5667);
+          tl.set(P("s1test-a-p0-m-open"), { opacity: 0 }, 0.7000);
+          tl.set(P("s1test-a-p0-m-slight"), { opacity: 1 }, 0.7000);
+          tl.set(P("s1test-a-p0-m-slight"), { opacity: 0 }, 0.8333);
+          tl.set(P("s1test-a-p0-m-round"), { opacity: 1 }, 0.8333);
+          tl.set(P("s1test-a-p0-m-round"), { opacity: 0 }, 0.9667);
+          tl.set(P("s1test-a-p0-m-open"), { opacity: 1 }, 0.9667);
+          tl.set(P("s1test-a-p0-m-open"), { opacity: 0 }, 1.0333);
+          tl.set(P("s1test-a-p0-m-round"), { opacity: 1 }, 1.0333);
+          tl.set(P("s1test-a-p0-m-round"), { opacity: 0 }, 1.1000);
+          tl.set(P("s1test-a-p0-m-slight"), { opacity: 1 }, 1.1000);
+          tl.set(P("s1test-a-p0-m-slight"), { opacity: 0 }, 1.1667);
+          tl.set(P("s1test-a-p0-m-open"), { opacity: 1 }, 1.1667);
+          tl.set(P("s1test-a-p0-m-open"), { opacity: 0 }, 1.3000);
+          tl.set(P("s1test-a-p0-m-closed"), { opacity: 1 }, 1.3000);
+          tl.set(P("s1test-a-p0-m-closed"), { opacity: 0 }, 1.5000);
+          tl.set(P("s1test-a-p0-m-slight"), { opacity: 1 }, 1.5000);
+          tl.set(P("s1test-a-p0-m-slight"), { opacity: 0 }, 1.6333);
+          tl.set(P("s1test-a-p0-m-open"), { opacity: 1 }, 1.6333);
+          tl.set(P("s1test-a-p0-m-open"), { opacity: 0 }, 1.7000);
+          tl.set(P("s1test-a-p0-m-round"), { opacity: 1 }, 1.7000);
+          tl.set(P("s1test-a-p0-m-round"), { opacity: 0 }, 1.7667);
+          tl.set(P("s1test-a-p0-m-open"), { opacity: 1 }, 1.7667);
+          tl.set(P("s1test-a-p0-m-open"), { opacity: 0 }, 1.8333);
+          tl.set(P("s1test-a-p0-m-slight"), { opacity: 1 }, 1.8333);
+          tl.set(P("s1test-a-p0-m-slight"), { opacity: 0 }, 1.9000);
+          tl.set(P("s1test-a-p0-m-open"), { opacity: 1 }, 1.9000);
+          tl.set(P("s1test-a-p0-m-open"), { opacity: 0 }, 1.9667);
+          tl.set(P("s1test-a-p0-m-slight"), { opacity: 1 }, 1.9667);
+          tl.set(P("s1test-a-p0-m-slight"), { opacity: 0 }, 2.0333);
+          tl.set(P("s1test-a-p0-m-round"), { opacity: 1 }, 2.0333);
+          tl.set(P("s1test-a-p0-m-round"), { opacity: 0 }, 2.1667);
+          tl.set(P("s1test-a-p0-m-open"), { opacity: 1 }, 2.1667);
+          tl.set(P("s1test-a-p0-m-open"), { opacity: 0 }, 2.3000);
+          tl.set(P("s1test-a-p0-m-slight"), { opacity: 1 }, 2.3000);
+          tl.set(P("s1test-a-p0-m-slight"), { opacity: 0 }, 2.3667);
+          tl.set(P("s1test-a-p0-m-round"), { opacity: 1 }, 2.3667);
+          tl.set(P("s1test-a-p0-m-round"), { opacity: 0 }, 2.4333);
+          tl.set(P("s1test-a-p0-m-closed"), { opacity: 1 }, 2.4333);
+          // B: the push: her hand on the plate rim (0.95 s), cut ON the scrape (4.20) to the moved plate (0.9 s), cut on the pat (5.10) to her hand on the bed, held under Be.. be..
+          init(P("s1test-b"), { opacity: 0 });
+          tl.set(P("s1test-b"), { opacity: 1 }, 3.250);
+          tl.set(P("s1test-b"), { opacity: 0 }, 6.740);
+          init(P("s1test-b-kb"), { scale: 1.0 });
+          tl.fromTo(P("s1test-b-kb"), { scale: 1.0 }, { scale: 1.03, duration: 1.600, ease: "power1.inOut", immediateRender: false }, 5.100);
+          init(P("s1test-b-p1"), { opacity: 0 });
+          tl.set(P("s1test-b-p1"), { opacity: 1 }, 4.200);
+          init(P("s1test-b-p2"), { opacity: 0 });
+          tl.set(P("s1test-b-p2"), { opacity: 1 }, 5.100);
+          init(P("s1test-b-p3"), { opacity: 0 });
+          tl.set(P("s1test-b-p3"), { opacity: 1 }, 5.266);
+          init(P("s1test-b-p4"), { opacity: 0 });
+          tl.set(P("s1test-b-p4"), { opacity: 1 }, 5.433);
+          init(P("s1test-b-p5"), { opacity: 0 });
+          tl.set(P("s1test-b-p5"), { opacity: 1 }, 5.600);
+          init(P("s1test-b-p6"), { opacity: 0 });
+          tl.set(P("s1test-b-p6"), { opacity: 1 }, 5.766);
+          init(P("s1test-b-p7"), { opacity: 0 });
+          tl.set(P("s1test-b-p7"), { opacity: 1 }, 5.933);
+          init(P("s1test-b-p8"), { opacity: 0 });
+          tl.set(P("s1test-b-p8"), { opacity: 1 }, 6.100);
+          init(P("s1test-b-p9"), { opacity: 0 });
+          tl.set(P("s1test-b-p9"), { opacity: 1 }, 6.266);
+          // C: her try at drawn framing, cut on her first bai (6.73); lip flap; pat 2 at 7.60
+          init(P("s1test-c"), { opacity: 0 });
+          tl.set(P("s1test-c"), { opacity: 1 }, 6.700);
+          tl.set(P("s1test-c"), { opacity: 0 }, 9.440);
+          init(P("s1test-c-kb"), { scale: 1.0 });
+          init(P("s1test-c-p1"), { opacity: 0 });
+          tl.set(P("s1test-c-p1"), { opacity: 1 }, 6.800);
+          init(P("s1test-c-p2"), { opacity: 0 });
+          tl.set(P("s1test-c-p2"), { opacity: 1 }, 6.966);
+          init(P("s1test-c-p3"), { opacity: 0 });
+          tl.set(P("s1test-c-p3"), { opacity: 1 }, 7.133);
+          init(P("s1test-c-p4"), { opacity: 0 });
+          tl.set(P("s1test-c-p4"), { opacity: 1 }, 7.300);
+          init(P("s1test-c-p5"), { opacity: 0 });
+          tl.set(P("s1test-c-p5"), { opacity: 1 }, 7.466);
+          init(P("s1test-c-p6"), { opacity: 0 });
+          tl.set(P("s1test-c-p6"), { opacity: 1 }, 7.633);
+          init(P("s1test-c-p7"), { opacity: 0 });
+          tl.set(P("s1test-c-p7"), { opacity: 1 }, 7.800);
+          init(P("s1test-c-p8"), { opacity: 0 });
+          tl.set(P("s1test-c-p8"), { opacity: 1 }, 7.966);
+          init(P("s1test-c-p0-m-closed"), { opacity: 0 });
+          init(P("s1test-c-p0-m-slight"), { opacity: 0 });
+          init(P("s1test-c-p0-m-round"), { opacity: 0 });
+          init(P("s1test-c-p0-m-open"), { opacity: 0 });
+          init(P("s1test-c-p0-m-ee"), { opacity: 0 });
+          tl.set(P("s1test-c-p0-m-closed"), { opacity: 1 }, 6.7000);
+          tl.set(P("s1test-c-p0-m-closed"), { opacity: 0 }, 6.7667);
+          tl.set(P("s1test-c-p0-m-slight"), { opacity: 1 }, 6.7667);
+          tl.set(P("s1test-c-p0-m-slight"), { opacity: 0 }, 6.9000);
+          tl.set(P("s1test-c-p0-m-open"), { opacity: 1 }, 6.9000);
+          tl.set(P("s1test-c-p0-m-open"), { opacity: 0 }, 7.0667);
+          tl.set(P("s1test-c-p0-m-ee"), { opacity: 1 }, 7.0667);
+          tl.set(P("s1test-c-p0-m-ee"), { opacity: 0 }, 7.2333);
+          tl.set(P("s1test-c-p0-m-closed"), { opacity: 1 }, 7.2333);
+          tl.set(P("s1test-c-p0-m-closed"), { opacity: 0 }, 8.0333);
+          tl.set(P("s1test-c-p0-m-slight"), { opacity: 1 }, 8.0333);
+          tl.set(P("s1test-c-p0-m-slight"), { opacity: 0 }, 8.1000);
+          tl.set(P("s1test-c-p0-m-open"), { opacity: 1 }, 8.1000);
+          tl.set(P("s1test-c-p0-m-open"), { opacity: 0 }, 8.3333);
+          tl.set(P("s1test-c-p0-m-ee"), { opacity: 1 }, 8.3333);
+          tl.set(P("s1test-c-p0-m-ee"), { opacity: 0 }, 8.5000);
+          tl.set(P("s1test-c-p0-m-closed"), { opacity: 1 }, 8.5000);
+          // D: line 2 starts on him (his head, earbud and lit phone, over his shoulder), travels left to her face for the mimicry, holds her through Kuch samajh nahi aa raha
+          init(P("s1test-d"), { opacity: 0 });
+          tl.set(P("s1test-d"), { opacity: 1 }, 9.400);
+          tl.set(P("s1test-d"), { opacity: 0 }, 13.590);
+          init(P("s1test-d-kb"), { scale: 1.2, x: -108.00, y: -0.00 });
+          tl.fromTo(P("s1test-d-kb"), { scale: 1.2, x: -108.00, y: -0.00 }, { scale: 1.2, x: 108.00, y: 115.20, duration: 2.800, ease: "power2.inOut", immediateRender: false }, 9.550);
+          // F: the fall, drawn: her pat lands on the box and knocks it off the tray, 1.4 s, paced like the finger release
+          init(P("s1test-f"), { opacity: 0 });
+          tl.set(P("s1test-f"), { opacity: 1 }, 13.550);
+          tl.set(P("s1test-f"), { opacity: 0 }, 15.640);
+          init(P("s1test-f-kb"), { scale: 1.0 });
+          init(P("s1test-f-p1"), { opacity: 0 });
+          tl.set(P("s1test-f-p1"), { opacity: 1 }, 14.200);
+          init(P("s1test-f-p2"), { opacity: 0 });
+          tl.set(P("s1test-f-p2"), { opacity: 1 }, 14.433);
+          init(P("s1test-f-p3"), { opacity: 0 });
+          tl.set(P("s1test-f-p3"), { opacity: 1 }, 14.633);
+          init(P("s1test-f-p4"), { opacity: 0 });
+          tl.set(P("s1test-f-p4"), { opacity: 1 }, 14.833);
+          init(P("s1test-f-p5"), { opacity: 0 });
+          tl.set(P("s1test-f-p5"), { opacity: 1 }, 15.033);
+          init(P("s1test-f-p6"), { opacity: 0 });
+          tl.set(P("s1test-f-p6"), { opacity: 1 }, 15.366);
+          init(P("s1test-f-p7"), { opacity: 0 });
+          tl.set(P("s1test-f-p7"), { opacity: 1 }, 15.500);
+          // G: THE HIT (hard cut on the land), the bounce, a short floor hold
+          init(P("s1test-g"), { opacity: 0 });
+          tl.set(P("s1test-g"), { opacity: 1 }, 15.600);
+          tl.set(P("s1test-g"), { opacity: 0 }, 16.990);
+          init(P("s1test-g-kb"), { scale: 1.0 });
+          init(P("s1test-g-p1"), { opacity: 0 });
+          tl.set(P("s1test-g-p1"), { opacity: 1 }, 15.940);
+          // P: his point of view: the fallen box and tablets, very slow push
+          init(P("s1test-p"), { opacity: 0 });
+          tl.set(P("s1test-p"), { opacity: 1 }, 16.950);
+          tl.set(P("s1test-p"), { opacity: 0 }, 18.990);
+          init(P("s1test-p-kb"), { scale: 1.0 });
+          tl.fromTo(P("s1test-p-kb"), { scale: 1.0 }, { scale: 1.04, duration: 2.000, ease: "power1.inOut", immediateRender: false }, 16.950);
+          // I: WIDE, both in frame: he looks down at the box, irritated; crossfade under the slow push to his look at her; line 3 starts on him (flap), then the camera travels to her
+          init(P("s1test-i"), { opacity: 0 });
+          tl.set(P("s1test-i"), { opacity: 1 }, 18.950);
+          tl.set(P("s1test-i"), { opacity: 0 }, 21.990);
+          init(P("s1test-i-kb"), { scale: 1.0, x: 0.00, y: -0.00 });
+          tl.fromTo(P("s1test-i-kb"), { scale: 1.0, x: 0.00, y: -0.00 }, { scale: 1.03, x: 16.20, y: -0.00, duration: 3.000, ease: "sine.inOut", immediateRender: false }, 18.950);
+          init(P("s1test-i-p1"), { opacity: 0 });
+          tl.set(P("s1test-i-p1"), { opacity: 1 }, 19.666);
+          init(P("s1test-i-p2"), { opacity: 0 });
+          tl.set(P("s1test-i-p2"), { opacity: 1 }, 19.800);
+          init(P("s1test-i-p3"), { opacity: 0 });
+          tl.set(P("s1test-i-p3"), { opacity: 1 }, 19.933);
+          init(P("s1test-i-p4"), { opacity: 0 });
+          tl.set(P("s1test-i-p4"), { opacity: 1 }, 20.066);
+          init(P("s1test-i-p5"), { opacity: 0 });
+          tl.set(P("s1test-i-p5"), { opacity: 1 }, 20.200);
+          init(P("s1test-i-p6"), { opacity: 0 });
+          tl.set(P("s1test-i-p6"), { opacity: 1 }, 20.333);
+          init(P("s1test-i-p7"), { opacity: 0 });
+          tl.set(P("s1test-i-p7"), { opacity: 1 }, 20.466);
+          init(P("s1test-i-p7-m-closed"), { opacity: 0 });
+          init(P("s1test-i-p7-m-slight"), { opacity: 0 });
+          init(P("s1test-i-p7-m-round"), { opacity: 0 });
+          init(P("s1test-i-p7-m-open"), { opacity: 0 });
+          tl.set(P("s1test-i-p7-m-closed"), { opacity: 1 }, 18.9333);
+          tl.set(P("s1test-i-p7-m-closed"), { opacity: 0 }, 20.6000);
+          tl.set(P("s1test-i-p7-m-open"), { opacity: 1 }, 20.6000);
+          tl.set(P("s1test-i-p7-m-open"), { opacity: 0 }, 20.7333);
+          tl.set(P("s1test-i-p7-m-closed"), { opacity: 1 }, 20.7333);
+          tl.set(P("s1test-i-p7-m-closed"), { opacity: 0 }, 20.8667);
+          tl.set(P("s1test-i-p7-m-open"), { opacity: 1 }, 20.8667);
+          tl.set(P("s1test-i-p7-m-open"), { opacity: 0 }, 21.0000);
+          tl.set(P("s1test-i-p7-m-closed"), { opacity: 1 }, 21.0000);
+          tl.set(P("s1test-i-p7-m-closed"), { opacity: 0 }, 21.1333);
+          tl.set(P("s1test-i-p7-m-open"), { opacity: 1 }, 21.1333);
+          tl.set(P("s1test-i-p7-m-open"), { opacity: 0 }, 21.2667);
+          tl.set(P("s1test-i-p7-m-closed"), { opacity: 1 }, 21.2667);
+          tl.set(P("s1test-i-p7-m-closed"), { opacity: 0 }, 21.3333);
+          tl.set(P("s1test-i-p7-m-open"), { opacity: 1 }, 21.3333);
+          tl.set(P("s1test-i-p7-m-open"), { opacity: 0 }, 21.4000);
+          tl.set(P("s1test-i-p7-m-closed"), { opacity: 1 }, 21.4000);
+          tl.set(P("s1test-i-p7-m-closed"), { opacity: 0 }, 21.4667);
+          tl.set(P("s1test-i-p7-m-open"), { opacity: 1 }, 21.4667);
+          tl.set(P("s1test-i-p7-m-open"), { opacity: 0 }, 21.6000);
+          tl.set(P("s1test-i-p7-m-round"), { opacity: 1 }, 21.6000);
+          tl.set(P("s1test-i-p7-m-round"), { opacity: 0 }, 21.7333);
+          tl.set(P("s1test-i-p7-m-closed"), { opacity: 1 }, 21.7333);
+          // H: her shame on "Yahan toh roz ka yahi hai", then the room
+          init(P("s1test-h"), { opacity: 0 });
+          tl.set(P("s1test-h"), { opacity: 1 }, 21.950);
+          tl.set(P("s1test-h"), { opacity: 0 }, 24.990);
+          init(P("s1test-h-kb"), { scale: 1.0 });
+          tl.fromTo(P("s1test-h-kb"), { scale: 1.0 }, { scale: 1.03, duration: 3.000, ease: "power1.inOut", immediateRender: false }, 21.950);
+          init(P("s1test-h-b-half"), { opacity: 0 });
+          init(P("s1test-h-b-closed"), { opacity: 0 });
+          tl.set(P("s1test-h-b-half"), { opacity: 1 }, 23.533);
+          tl.set(P("s1test-h-b-half"), { opacity: 0 }, 23.600);
+          tl.set(P("s1test-h-b-closed"), { opacity: 1 }, 23.600);
+          tl.set(P("s1test-h-b-closed"), { opacity: 0 }, 23.666);
+          tl.set(P("s1test-h-b-half"), { opacity: 1 }, 23.666);
+          tl.set(P("s1test-h-b-half"), { opacity: 0 }, 23.733);
+          // J: her fingers round his finger through his whole line (button 21.62), then he slides it out in the silence (drawn release 24.40 to 25.80); her fingers stay curled on the air above the button
+          init(P("s1test-j"), { opacity: 0 });
+          tl.set(P("s1test-j"), { opacity: 1 }, 24.950);
+          tl.set(P("s1test-j"), { opacity: 0 }, 29.940);
+          init(P("s1test-j-kb"), { scale: 1.2, x: -108.00, y: 192.00 });
+          tl.fromTo(P("s1test-j-kb"), { scale: 1.2, x: -108.00, y: 192.00 }, { scale: 1.2, x: 108.00, y: -184.32, duration: 1.900, ease: "power2.inOut", immediateRender: false }, 25.400);
+          init(P("s1test-j-p1"), { opacity: 0 });
+          tl.set(P("s1test-j-p1"), { opacity: 1 }, 28.050);
+          init(P("s1test-j-p2"), { opacity: 0 });
+          tl.set(P("s1test-j-p2"), { opacity: 1 }, 28.320);
+          init(P("s1test-j-p3"), { opacity: 0 });
+          tl.set(P("s1test-j-p3"), { opacity: 1 }, 28.550);
+          init(P("s1test-j-p4"), { opacity: 0 });
+          tl.set(P("s1test-j-p4"), { opacity: 1 }, 28.750);
+          init(P("s1test-j-p5"), { opacity: 0 });
+          tl.set(P("s1test-j-p5"), { opacity: 1 }, 28.950);
+          init(P("s1test-j-p6"), { opacity: 0 });
+          tl.set(P("s1test-j-p6"), { opacity: 1 }, 29.180);
+          init(P("s1test-j-p7"), { opacity: 0 });
+          tl.set(P("s1test-j-p7"), { opacity: 1 }, 29.450);
+          // K: he opens the door (creak 29.15) and goes; her back, the button in her hand; slow pull
+          init(P("s1test-k"), { opacity: 0 });
+          tl.set(P("s1test-k"), { opacity: 1 }, 29.900);
+          tl.set(P("s1test-k"), { opacity: 0 }, 31.940);
+          init(P("s1test-k-kb"), { scale: 1.04 });
+          tl.fromTo(P("s1test-k-kb"), { scale: 1.04 }, { scale: 1.0, duration: 2.000, ease: "power1.inOut", immediateRender: false }, 29.900);
+          // L: she pats the empty place (28.75, 29.17, 29.60)
+          init(P("s1test-l"), { opacity: 0 });
+          tl.set(P("s1test-l"), { opacity: 1 }, 31.900);
+          tl.set(P("s1test-l"), { opacity: 0 }, 35.540);
+          init(P("s1test-l-kb"), { scale: 1.0 });
+          init(P("s1test-l-p1"), { opacity: 0 });
+          tl.set(P("s1test-l-p1"), { opacity: 1 }, 32.100);
+          init(P("s1test-l-p2"), { opacity: 0 });
+          tl.set(P("s1test-l-p2"), { opacity: 1 }, 32.233);
+          init(P("s1test-l-p3"), { opacity: 0 });
+          tl.set(P("s1test-l-p3"), { opacity: 1 }, 32.366);
+          init(P("s1test-l-p4"), { opacity: 0 });
+          tl.set(P("s1test-l-p4"), { opacity: 1 }, 32.500);
+          init(P("s1test-l-p5"), { opacity: 0 });
+          tl.set(P("s1test-l-p5"), { opacity: 1 }, 32.633);
+          init(P("s1test-l-p6"), { opacity: 0 });
+          tl.set(P("s1test-l-p6"), { opacity: 1 }, 32.766);
+          init(P("s1test-l-p7"), { opacity: 0 });
+          tl.set(P("s1test-l-p7"), { opacity: 1 }, 32.933);
+          init(P("s1test-l-p8"), { opacity: 0 });
+          tl.set(P("s1test-l-p8"), { opacity: 1 }, 33.100);
+          init(P("s1test-l-p9"), { opacity: 0 });
+          tl.set(P("s1test-l-p9"), { opacity: 1 }, 33.266);
+          init(P("s1test-l-p10"), { opacity: 0 });
+          tl.set(P("s1test-l-p10"), { opacity: 1 }, 33.433);
+          init(P("s1test-l-p11"), { opacity: 0 });
+          tl.set(P("s1test-l-p11"), { opacity: 1 }, 33.600);
+          init(P("s1test-l-p12"), { opacity: 0 });
+          tl.set(P("s1test-l-p12"), { opacity: 1 }, 33.766);
+          init(P("s1test-l-p13"), { opacity: 0 });
+          tl.set(P("s1test-l-p13"), { opacity: 1 }, 33.966);
+          init(P("s1test-l-p14"), { opacity: 0 });
+          tl.set(P("s1test-l-p14"), { opacity: 1 }, 34.166);
+          init(P("s1test-l-p15"), { opacity: 0 });
+          tl.set(P("s1test-l-p15"), { opacity: 1 }, 34.366);
+          init(P("s1test-l-p16"), { opacity: 0 });
+          tl.set(P("s1test-l-p16"), { opacity: 1 }, 34.566);
+          init(P("s1test-l-p17"), { opacity: 0 });
+          tl.set(P("s1test-l-p17"), { opacity: 1 }, 34.766);
+          init(P("s1test-l-p18"), { opacity: 0 });
+          tl.set(P("s1test-l-p18"), { opacity: 1 }, 34.966);
+          init(P("s1test-l-p19"), { opacity: 0 });
+          tl.set(P("s1test-l-p19"), { opacity: 1 }, 35.166);
+          // M: her sad look after him, held to the end of the scene (3 s); room runs on into Scene 2
+          init(P("s1test-m"), { opacity: 0 });
+          tl.set(P("s1test-m"), { opacity: 1 }, 35.500);
+          tl.set(P("s1test-m"), { opacity: 0 }, 38.540);
+          init(P("s1test-m-kb"), { scale: 1.0 });
+          tl.fromTo(P("s1test-m-kb"), { scale: 1.0 }, { scale: 1.03, duration: 3.000, ease: "power1.inOut", immediateRender: false }, 35.500);
+          init(P("s1test-m-b-half"), { opacity: 0 });
+          init(P("s1test-m-b-closed"), { opacity: 0 });
+          tl.set(P("s1test-m-b-half"), { opacity: 1 }, 36.900);
+          tl.set(P("s1test-m-b-half"), { opacity: 0 }, 36.966);
+          tl.set(P("s1test-m-b-closed"), { opacity: 1 }, 36.966);
+          tl.set(P("s1test-m-b-closed"), { opacity: 0 }, 37.033);
+          tl.set(P("s1test-m-b-half"), { opacity: 1 }, 37.033);
+          tl.set(P("s1test-m-b-half"), { opacity: 0 }, 37.100);
+          // S2a: the empty floor, then her arm lowers over the edge
+          init(P("s1test-s2a"), { opacity: 0 });
+          tl.set(P("s1test-s2a"), { opacity: 1 }, 38.500);
+          tl.set(P("s1test-s2a"), { opacity: 0 }, 40.540);
+          init(P("s1test-s2a-kb"), { scale: 1.0 });
+          init(P("s1test-s2a-p1"), { opacity: 0 });
+          tl.set(P("s1test-s2a-p1"), { opacity: 1 }, 39.500);
+          init(P("s1test-s2a-p2"), { opacity: 0 });
+          tl.set(P("s1test-s2a-p2"), { opacity: 1 }, 39.633);
+          init(P("s1test-s2a-p3"), { opacity: 0 });
+          tl.set(P("s1test-s2a-p3"), { opacity: 1 }, 39.766);
+          init(P("s1test-s2a-p4"), { opacity: 0 });
+          tl.set(P("s1test-s2a-p4"), { opacity: 1 }, 39.900);
+          init(P("s1test-s2a-p5"), { opacity: 0 });
+          tl.set(P("s1test-s2a-p5"), { opacity: 1 }, 40.033);
+          init(P("s1test-s2a-p6"), { opacity: 0 });
+          tl.set(P("s1test-s2a-p6"), { opacity: 1 }, 40.200);
+          init(P("s1test-s2a-p7"), { opacity: 0 });
+          tl.set(P("s1test-s2a-p7"), { opacity: 1 }, 40.366);
+          // S2b: the reach, her fighting face; slow eased tilt from her face to the tablets
+          init(P("s1test-s2b"), { opacity: 0 });
+          tl.set(P("s1test-s2b"), { opacity: 1 }, 40.500);
+          tl.set(P("s1test-s2b"), { opacity: 0 }, 43.140);
+          init(P("s1test-s2b-kb"), { scale: 1.1, x: 54.00, y: 96.00 });
+          tl.fromTo(P("s1test-s2b-kb"), { scale: 1.1, x: 54.00, y: 96.00 }, { scale: 1.1, x: -54.00, y: -96.00, duration: 2.200, ease: "power2.inOut", immediateRender: false }, 40.700);
+          // S2c: her fingers, short of the tablet
+          init(P("s1test-s2c"), { opacity: 0 });
+          tl.set(P("s1test-s2c"), { opacity: 1 }, 43.100);
+          tl.set(P("s1test-s2c"), { opacity: 0 }, 44.740);
+          init(P("s1test-s2c-kb"), { scale: 1.0 });
+          tl.fromTo(P("s1test-s2c-kb"), { scale: 1.0 }, { scale: 1.02, duration: 1.600, ease: "power1.inOut", immediateRender: false }, 43.100);
+          // S2d: THE MOMENT: one slow push; her face, eyes shut, red eyes and sunk
+          init(P("s1test-s2d"), { opacity: 0 });
+          tl.set(P("s1test-s2d"), { opacity: 1 }, 44.700);
+          tl.set(P("s1test-s2d"), { opacity: 0 }, 50.373);
+          init(P("s1test-s2d-kb"), { scale: 1.0 });
+          tl.fromTo(P("s1test-s2d-kb"), { scale: 1.0 }, { scale: 1.05, duration: 5.633, ease: "power1.inOut", immediateRender: false }, 44.700);
+          init(P("s1test-s2d-p1"), { opacity: 0 });
+          tl.to(P("s1test-s2d-p1"), { opacity: 1, duration: 0.667, ease: "sine.inOut" }, 46.000);
+          init(P("s1test-s2d-p2"), { opacity: 0 });
+          tl.to(P("s1test-s2d-p2"), { opacity: 1, duration: 0.667, ease: "sine.inOut" }, 47.466);
+          // S2f: through dark: one face, one slow blink; room and music fade on her face
+          init(P("s1test-s2f"), { opacity: 0 });
+          tl.set(P("s1test-s2f"), { opacity: 1 }, 50.333);
+          tl.set(P("s1test-s2f"), { opacity: 0 }, 53.940);
+          init(P("s1test-s2f-kb"), { scale: 1.0 });
+          tl.fromTo(P("s1test-s2f-kb"), { scale: 1.0 }, { scale: 1.03, duration: 3.567, ease: "power1.inOut", immediateRender: false }, 50.333);
+          init(P("s1test-s2f-p1"), { opacity: 0 });
+          tl.to(P("s1test-s2f-p1"), { opacity: 1, duration: 0.500, ease: "sine.inOut" }, 51.200);
+          init(P("s1test-s2f-p2"), { opacity: 0 });
+          tl.to(P("s1test-s2f-p2"), { opacity: 1, duration: 0.500, ease: "sine.inOut" }, 51.700);
+          init(P("s1test-s2f-p3"), { opacity: 0 });
+          tl.to(P("s1test-s2f-p3"), { opacity: 1, duration: 0.500, ease: "sine.inOut" }, 52.200);
+          init(P("s1test-s2f-p4"), { opacity: 0 });
+          tl.to(P("s1test-s2f-p4"), { opacity: 1, duration: 0.500, ease: "sine.inOut" }, 52.700);
+          // grade: dim, cool and desaturate after the door
+          init(P("s1test-dim"), { opacity: 0 });
+          tl.fromTo(P("s1test-dim"), { opacity: 0 }, { opacity: 1, duration: 6.550, ease: "sine.inOut", immediateRender: false }, 30.150);
+          init(P("s1test-cool"), { opacity: 0 });
+          tl.fromTo(P("s1test-cool"), { opacity: 0 }, { opacity: 1, duration: 6.550, ease: "sine.inOut", immediateRender: false }, 30.150);
+          init(P("s1test-desat"), { opacity: 0 });
+          tl.fromTo(P("s1test-desat"), { opacity: 0 }, { opacity: 1, duration: 6.550, ease: "sine.inOut", immediateRender: false }, 30.150);
+          init(P("s1test-dip"), { opacity: 0 });
+          tl.fromTo(P("s1test-dip"), { opacity: 0 }, { opacity: 0.95, duration: 0.350, ease: "sine.inOut", immediateRender: false }, 49.983);
+          tl.fromTo(P("s1test-dip"), { opacity: 0.95 }, { opacity: 0, duration: 0.350, ease: "sine.inOut", immediateRender: false }, 50.333);
+          tl.set({}, {}, 53.900);
+          window.__timelines["s1test"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

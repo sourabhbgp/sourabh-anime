@@ -1,0 +1,43 @@
+{
+ "lag_samples": 423.25,
+ "gain_db": 3.874,
+ "fit_residual_db": -38.2,
+ "old_tail_rebuilt_vs_FINAL5_db": {
+  "before": -91.6,
+  "narrator": -93.4,
+  "fade": -92.3
+ },
+ "join_scene": [
+  37.6,
+  38.1
+ ],
+ "join_film": [
+  156.567,
+  157.067
+ ],
+ "join_new_vs_FINAL5_max_dbfs": -91.8,
+ "identical_to_FINAL5_before_s": 156.567,
+ "bit_identical_before_join": true,
+ "length_s": 169.1667,
+ "frames": 5075,
+ "tail_true_peak_dbtp": -1.28,
+ "limiter_used": false,
+ "wav": {
+  "I": -15.2,
+  "TP": -1.3,
+  "LRA": 9.9
+ },
+ "FINAL5_wav": {
+  "I": -15.3,
+  "TP": -1.3,
+  "LRA": 10.1
+ },
+ "narrator_film": [
+  157.875,
+  166.785
+ ],
+ "fade_film": [
+  167.967,
+  169.167
+ ]
+}

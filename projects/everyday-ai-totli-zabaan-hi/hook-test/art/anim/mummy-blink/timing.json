@@ -1,0 +1,39 @@
+{
+ "part": "mummy-blink",
+ "cut": "S1-09",
+ "fps": 30,
+ "plate": "../../final/S1-09.png",
+ "crop_916": [
+  80,
+  0,
+  944,
+  1536
+ ],
+ "static_layers": [],
+ "chart": "(after 09 24) half 2, closed 3, half 2, then 09 16",
+ "drawings": [
+  {
+   "file": "01.png",
+   "id": "half",
+   "frames": 2,
+   "ease": "",
+   "source": "cell:F/face#8"
+  },
+  {
+   "file": "02.png",
+   "id": "closed S1-09-blink",
+   "frames": 3,
+   "ease": "",
+   "source": "key:/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-09-blink.png"
+  },
+  {
+   "file": "01.png",
+   "id": "half",
+   "frames": 2,
+   "ease": "",
+   "source": "repeat of drawing 1"
+  }
+ ],
+ "total_frames": 7,
+ "notes": "Sheet F cell 8, eye box only."
+}

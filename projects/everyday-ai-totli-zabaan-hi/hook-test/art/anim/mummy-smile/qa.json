@@ -1,0 +1,29 @@
+[
+ {
+  "pair": "S1-08 face->s1",
+  "outline_mean_pct": 0.0,
+  "outline_p90_pct": 0.0,
+  "centroid_shift_pct": 64.96,
+  "area_change": 171688.0,
+  "changed_pct_of_916": 6.67,
+  "max_change_outside_layers": 11.8
+ },
+ {
+  "pair": "s1->s2",
+  "outline_mean_pct": 0.18,
+  "outline_p90_pct": 0.2,
+  "centroid_shift_pct": 0.12,
+  "area_change": 0.005,
+  "changed_pct_of_916": 4.78,
+  "max_change_outside_layers": 9.8
+ },
+ {
+  "pair": "s2->S1-09",
+  "outline_mean_pct": 1.24,
+  "outline_p90_pct": 2.81,
+  "centroid_shift_pct": 0.84,
+  "area_change": 0.114,
+  "changed_pct_of_916": 7.5,
+  "max_change_outside_layers": 10.0
+ }
+]

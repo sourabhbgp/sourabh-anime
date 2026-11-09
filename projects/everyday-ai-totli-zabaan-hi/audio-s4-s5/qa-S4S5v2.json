@@ -1,0 +1,122 @@
+{
+ "version": "S4S5v2",
+ "note": "Measured only. Nobody has heard this mix.",
+ "film": [
+  49.9,
+  111.0
+ ],
+ "null_fan_dB": -100.6,
+ "null_music_dB": -109.0,
+ "bed_track_pos_at_join": 35.66,
+ "limiter_lag_samples": 48,
+ "reelwide_first_part_max_diff_dB": -240.0,
+ "I": -20.1,
+ "LRA": 22.0,
+ "smax": -15.2,
+ "tp": -3.3,
+ "tp_aac": -3.3,
+ "I_aac": -20.2,
+ "pre_peak": -3.28,
+ "worst_gr": 0.01,
+ "worst_gr_at": 79.25,
+ "I S4": -19.8,
+ "Smax S4": -15.2,
+ "I S5": -35.6,
+ "Smax S5": -32.6,
+ "I peak voice": -16.9,
+ "Smax peak voice": -15.2,
+ "I smile": -32.6,
+ "Smax smile": -32.9,
+ "I door hold": -40.0,
+ "Smax door hold": -32.8,
+ "lines": [
+  {
+   "id": "call",
+   "span": [
+    68.2,
+    70.06
+   ],
+   "rel_A": -3.0,
+   "over_bg": 28.8,
+   "over_music": 82.6
+  },
+  {
+   "id": "cry1",
+   "span": [
+    75.8,
+    81.35
+   ],
+   "rel_A": -5.0,
+   "over_bg": 28.1,
+   "over_music": 18.7
+  },
+  {
+   "id": "cry2",
+   "span": [
+    81.95,
+    85.71
+   ],
+   "rel_A": -0.5,
+   "over_bg": 31.5,
+   "over_music": 22.9
+  },
+  {
+   "id": "word",
+   "span": [
+    86.51,
+    90.1
+   ],
+   "rel_A": -3.8,
+   "over_bg": 28.6,
+   "over_music": 81.8
+  }
+ ],
+ "layers": {
+  "room silence after call": -31.2,
+  "room at the stop": -32.4,
+  "room hall N5-02": -40.3,
+  "room door hold": -37.7,
+  "club near": -22.6,
+  "music smile": -20.2,
+  "music bed 50 to 52": -16.8
+ },
+ "music_under_word_dBFS": -240.0,
+ "music_at_clicks_dBFS": -240.0,
+ "club_after_impact_dBFS": -240.0,
+ "mono": {
+  "mix": 0.11,
+  "voices": -0.09,
+  "room": -0.05,
+  "foley": 0.03,
+  "music": -1.27,
+  "club": -2.0
+ },
+ "mono_corr": 0.95,
+ "phone_over": {
+  "call": 28.9,
+  "cry1": 22.1,
+  "cry2": 28.2,
+  "word": 26.0
+ },
+ "phone_foley": {
+  "f2": -23.3,
+  "f4": -19.3,
+  "t2": -18.2,
+  "t3": -23.0,
+  "t6": -28.6
+ },
+ "phone_club_near": -27.8,
+ "join": {
+  "sample_step": 0.001284,
+  "natural_step_p999": 0.004338,
+  "rms_before_100ms": -34.0,
+  "rms_after_100ms": -32.8,
+  "lufs_1s_before": -29.4,
+  "lufs_1s_after": -30.0,
+  "I_whole": -18.2,
+  "tp_whole": -2.4,
+  "smax_whole": -13.5,
+  "LRA_whole": 21.3,
+  "c17_S1_S2_I": -17.1
+ }
+}

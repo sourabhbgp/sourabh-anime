@@ -1,0 +1,7 @@
+Last fixes on a finished reel. Project projects/everyday-ai-totli-zabaan-hi. Read render/FINAL-NOTES.md, render/QA-FINAL.md, build/final/ (edl.py, assemble.py, final_audio.py), build/make_s78n.py as needed. Keep the Mac light. Keep render/film-FINAL.mp4 and film-UNCUT.mp4 files as they are; write new files render/film-FINAL2.mp4 (+ .wav) and render/film-UNCUT2.mp4.
+
+1. Restore the second call button press: remove the MED trim ("MED button press 1", old 59.57 to 61.07, 1.50 s) from FINAL2, picture and audio, so both presses play. All other trims stay.
+2. QA fault 1: replace S8-08a-freeze and S8-08b-back with board/chatgpt/s8-final/S8-08a2-freeze.png and S8-08b2-back.png, in the same times, same FAST joins, a slow eased push toward his face in that shot, keeping her in frame. They match S8-07b2-rise's room and camera side. Both films.
+3. QA fault 4: the wide to window dissolve: no legs or bed may show through the outside wall. Fade the wide out outside the window opening in the first 0.3 s, keep the dissolve inside the window. Both films.
+4. QA fault 2, only if the plate has room: her reach shot, film 37.87 to 42.9, reframe up so the hand and box end above y 1500; if it needs more picture than exists, leave it and say so.
+Do not change anything else. Re-render only what changed, then rejoin. Whole film stays at the same level, true peak under -1.0. Check every changed frame with view_image and the joins around them. Update render/FINAL-NOTES.md briefly. Final reply under 6 lines with exact lengths.

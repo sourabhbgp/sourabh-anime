@@ -1,0 +1,56 @@
+[
+ {
+  "pair": "p2 roll starts->p3 on its side",
+  "outline_mean_pct": 1.15,
+  "outline_p90_pct": 3.2,
+  "centroid_shift_pct": 1.3,
+  "area_change": 0.039,
+  "changed_pct_of_916": 8.59,
+  "max_change_outside_layers": 9.2
+ },
+ {
+  "pair": "p3 on its side->p3b two thirds",
+  "outline_mean_pct": 2.09,
+  "outline_p90_pct": 5.13,
+  "centroid_shift_pct": 4.57,
+  "area_change": 0.141,
+  "changed_pct_of_916": 9.81,
+  "max_change_outside_layers": 9.7
+ },
+ {
+  "pair": "p3b two thirds->p4 palm up",
+  "outline_mean_pct": 0.74,
+  "outline_p90_pct": 1.76,
+  "centroid_shift_pct": 1.15,
+  "area_change": 0.045,
+  "changed_pct_of_916": 6.99,
+  "max_change_outside_layers": 10.0
+ },
+ {
+  "pair": "p4 palm up->p5 his hand enters",
+  "outline_mean_pct": 6.28,
+  "outline_p90_pct": 27.87,
+  "centroid_shift_pct": 20.39,
+  "area_change": 0.414,
+  "changed_pct_of_916": 6.43,
+  "max_change_outside_layers": 10.0
+ },
+ {
+  "pair": "p5 his hand enters->p6 handset lifted",
+  "outline_mean_pct": 1.6,
+  "outline_p90_pct": 4.69,
+  "centroid_shift_pct": 3.54,
+  "area_change": 0.079,
+  "changed_pct_of_916": 13.92,
+  "max_change_outside_layers": 612.0
+ },
+ {
+  "pair": "p6 handset lifted->K S1-05",
+  "outline_mean_pct": 2.81,
+  "outline_p90_pct": 6.29,
+  "centroid_shift_pct": 3.13,
+  "area_change": 0.119,
+  "changed_pct_of_916": 20.06,
+  "max_change_outside_layers": 5.7
+ }
+]

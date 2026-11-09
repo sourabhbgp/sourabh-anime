@@ -1,0 +1,83 @@
+{
+ "scene": "Reel 8, Scenes 7 and 8 with the narrator ending (scene78n)",
+ "t0_film": 136.9,
+ "total": 52.3,
+ "film_end": 189.2,
+ "identical_to_approved_until": 38.5,
+ "approved_mix": "audio-s7/scene78-mix.wav (39.5 s; frames and lines before 38.5 as scene78-timing.json)",
+ "narrator": {
+  "take": "N3",
+  "src": "media/voice/s9/takes/N3.mp3",
+  "silence_cuts_take_seconds": [],
+  "text": "Jab hum bol nahi paate the, tab bhi Maa samajh leti thi. Sourabh ki ye kahaani apno tak pahunchaiye. Aur follow kijiye.",
+  "start": 38.9,
+  "end": 49.6,
+  "film_start": 175.8,
+  "film_end": 186.5,
+  "sentence_1": [
+   38.9,
+   43.01
+  ],
+  "sigh": [
+   43.77,
+   44.76
+  ],
+  "sentence_2_and_3": [
+   44.9,
+   49.6
+  ]
+ },
+ "picture": {
+  "wide_fully_in": 36.433,
+  "wide_to_window_dissolve": [
+   38.5,
+   40.0
+  ],
+  "window_fully_in_camera_outside": 40.0,
+  "window_to_house_dissolve": [
+   43.26,
+   44.76
+  ],
+  "house_fully_in": 44.76,
+  "fade_to_black": [
+   51.1,
+   52.3
+  ]
+ },
+ "picture_film": {
+  "wide_fully_in": 173.33,
+  "wide_to_window_dissolve": [
+   175.4,
+   176.9
+  ],
+  "window_fully_in_camera_outside": 176.9,
+  "window_to_house_dissolve": [
+   180.16,
+   181.66
+  ],
+  "house_fully_in": 181.66,
+  "fade_to_black": [
+   188.0,
+   189.2
+  ]
+ },
+ "music": {
+  "file": "music/v4/tracks/km-wounded.mp3",
+  "after_cut": "the strings piece (track 140.8 at t 18.0) carried on from track 161.3 at t 38.5 into unused 161.8-174.4; the old last chord (track 192.4 piece) crossfaded back into it 38.5-40.0; linear ritardando by rubberband time map, rate 1.00 at 38.5 to 0.897 at the fade; its held C (track 173.25) at the fade start",
+  "track_at": {
+   "38.5": 161.3,
+   "40.0": 162.791,
+   "43.01": null,
+   "44.9": 167.532,
+   "51.1": 173.25
+  },
+  "level_under_narrator_LUFS": -27.6,
+  "credit": "\"Wounded\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+ },
+ "room": {
+  "fan": "fan thins (low-pass 1.1 kHz) from 38.5 and is gone by the house",
+  "birds_old": "approved far birds out by 40.4",
+  "outside": "CC0 freesound 690626 (North India countryside birds) 19.5-29.3 s + 10.6-16.0 s (1 s crossfade), 180 Hz-8 kHz, -3 dB at 5 kHz, -47 LUFS before the +2.2 dB master, in from 38.6, full by 41.5"
+ },
+ "note": "Measured only. Nobody has heard this mix."
+}

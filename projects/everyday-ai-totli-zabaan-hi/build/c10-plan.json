@@ -1,0 +1,165 @@
+{
+ "_note": "Scenes 1 and 2 C10, one film. Scene 1 = C9 unchanged. Holds are frames. Sound times in s2.sync are provisional until the contact frames arrive.",
+ "fall": {
+  "start": 14.2,
+  "hit": 15.6,
+  "holds": [
+   7,
+   6,
+   6,
+   6,
+   10,
+   4,
+   3
+  ],
+  "f": {
+   "contact": 4,
+   "leave": 5
+  },
+  "g": {
+   "contact": 6,
+   "leave": 7
+  }
+ },
+ "pat_B": {
+  "contact": 7,
+  "t": 6.1,
+  "hold": 5
+ },
+ "pat_C": {
+  "contact": 7,
+  "t": 7.8,
+  "hold": 5
+ },
+ "pat_L": {
+  "contact": 7,
+  "in": 31.9,
+  "t": [
+   32.7667,
+   33.7667,
+   34.9667
+  ],
+  "holds": [
+   4,
+   5,
+   6
+  ]
+ },
+ "look": {
+  "floor": 15.6,
+  "bounce": 15.94,
+  "look_in": 18.95,
+  "xf0": 18.35,
+  "xf1": 18.68,
+  "line": 20.6,
+  "travel0": 19.82,
+  "travel1": 20.9,
+  "her": 21.95,
+  "z_push": 1.03,
+  "z_end": 1.07,
+  "pov": 16.95,
+  "z_i": 1.03
+ },
+ "shift": 3.65,
+ "dur": 52.9,
+ "door": 30.15,
+ "grade_end": 36.7,
+ "m_in": 35.5,
+ "turn": {
+  "start": 19.65,
+  "hold": 4
+ },
+ "blinks": {
+  "S1-08a": [
+   23.55
+  ],
+  "S1-13a": [
+   36.9
+  ]
+ },
+ "pat_levels": {
+  "pat3": -22,
+  "pat4": -23,
+  "pat5": -26
+ },
+ "line3_map": ".OOOO....OOOO....OOOO..OO..OOOOrrrr",
+ "s2": {
+  "join": 38.5,
+  "a": {
+   "start": 39.5,
+   "holds": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    5
+   ]
+  },
+  "b_in": 40.5,
+  "tilt": [
+   40.7,
+   42.7
+  ],
+  "c_in": 42.9,
+  "c_xf": [
+   43.44,
+   43.77
+  ],
+  "d_in": 44.3,
+  "d_peak": 46.1,
+  "d_xf": 0.33,
+  "tremble": [
+   [
+    47.0,
+    "S2-02aG"
+   ],
+   [
+    47.65,
+    "S2-02aF"
+   ],
+   [
+    48.15,
+    "S2-02aG"
+   ]
+  ],
+  "tremble_xf": 0.3,
+  "e_in": 48.7,
+  "f_in": 49.7,
+  "g_at": 50.7,
+  "breath": [
+   [
+    51.3,
+    "S2-05bG"
+   ],
+   [
+    51.7,
+    "S2-05bH"
+   ],
+   [
+    52.1,
+    "S2-05bG"
+   ],
+   [
+    52.5,
+    "S2-05bF"
+   ]
+  ],
+  "breath_xf": 0.33,
+  "peak": 46.1,
+  "out": 48.7,
+  "sync": {
+   "s2-hand": 40.2,
+   "s2-lean": 40.55,
+   "s2-br1": 40.7,
+   "s2-rail": 41.7,
+   "s2-br1b": 42.95,
+   "s2-tick": 43.6,
+   "s2-br2": 44.4,
+   "s2-br3": 48.72,
+   "s2-slack": 48.7,
+   "s2-chest": 49.7,
+   "s2-lie": 50.7
+  }
+ }
+}

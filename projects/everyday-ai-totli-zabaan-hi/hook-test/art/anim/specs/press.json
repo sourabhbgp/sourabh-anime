@@ -1,0 +1,11 @@
+{"part":"press","cut":"S1-06","plate":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/anim/work/plateB.png","roi":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/anim/work/excl-press.png","white_roi":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/anim/work/white-press.png","mode":"skin","thr":30,
+"chart":"plan: K1 2, q1 2, q2 2, K2 4, q3 2, K2 3 = 15. Used: K1 2, q1 2, q1b 2, q2 2, K2 3, q3 2, K2 2 = 15 (one extra drawing on the travel)",
+"drawings":[
+ {"id":"K1 S1-05","src":"key:/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-05.png","frames":2},
+ {"id":"q1 half way","src":"cell:D/set","n":2,"outkey":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-05.png","white":true,"frames":2},
+ {"id":"q1b three quarters","src":"cell:D/set","n":3,"outkey":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-06.png","white":true,"frames":2},
+ {"id":"q2 contact (CLICK)","src":"cell:D/set","n":4,"outkey":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-06.png","white":true,"frames":2},
+ {"id":"K2 S1-06","src":"key:/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-06.png","frames":3},
+ {"id":"q3 cord past rest","src":"cell:D/set","n":6,"outkey":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-06.png","white":true,"frames":2},
+ {"id":"K2 S1-06 settle","src":"key:/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-06.png","frames":2}],
+"notes":"Sheet D option 2 (chat https://chatgpt.com/c/6ae88d9a-89b8-83ee-86d7-2877784a32d3); option 1 rejected (his fingers on the orange button = he rings the bell, review r1 fix 3). Option 2 draws the hands about 12 % bigger; refit on the handset size and position (anchors cells 5 and 8 = S1-06)."}

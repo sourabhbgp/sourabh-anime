@@ -1,0 +1,14 @@
+{"part":"pull","cut":"S1-04b","plate":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/anim/work/plateA.png","roi":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/anim/work/roi-pull.png","mode":"skin","thr":30,
+"chart":"K1 2, g2 2, g3 2, K2 3, r1 2, r2 3, g5 2, g6 3, g7 3, K3 11 (pull 22 f on twos easing to threes, 11 f hold)",
+"drawings":[
+ {"id":"K1 S1-04b-1","src":"key:/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-04b-1.png","frames":2,"ease":"start of the pull"},
+ {"id":"g2","src":"cell:C/her","n":1,"outkey":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-04b-1.png","frames":2,"ease":"twos"},
+ {"id":"g3","src":"cell:C/her","n":2,"outkey":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-04b-1.png","frames":2,"ease":"twos"},
+ {"id":"K2 S1-04b-2","src":"key:/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-04b-2.png","frames":3,"ease":"the moment, held longest"},
+ {"id":"r1","src":"cell:C/her","n":3,"outkey":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-04b-2.png","frames":2,"ease":"twos"},
+ {"id":"r2","src":"cell:C/her","n":4,"outkey":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-04b-2.png","frames":3,"ease":"threes"},
+ {"id":"g5","src":"cell:C/her","n":5,"outkey":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-04b-2.png","frames":2,"ease":"twos"},
+ {"id":"g6","src":"cell:C/her","n":6,"outkey":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-04b-3.png","frames":3,"ease":"slow in"},
+ {"id":"g7","src":"cell:C/her","n":7,"outkey":"/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-04b-3.png","frames":3,"ease":"slow in"},
+ {"id":"K3 S1-04b-3","src":"key:/Users/sourabh/Desktop/sourabh-anime/projects/everyday-ai-totli-zabaan-hi/hook-test/art/final/S1-04b-3.png","frames":11,"ease":"hold, no bounce"}],
+"notes":"Sheet C (chat https://chatgpt.com/c/6ae88d59-3cb8-83ee-800a-a1ba320222cb). Cell 8 (= K3) unused. Camera push 1.00 to 1.04 runs on ones over plate + layer."}

@@ -1,0 +1,134 @@
+{
+ "length_s": 165.9735,
+ "gain_db": -0.08,
+ "I_lufs": -15.3,
+ "true_peak_dbtp": -1.28,
+ "cuts": [
+  {
+   "id": "C1a",
+   "what": "cry: the pause before the first cry",
+   "frames": [
+    2264,
+    2276
+   ],
+   "film4": [
+    75.4667,
+    75.8667
+   ],
+   "seam": [
+    75.4717,
+    75.8717
+   ],
+   "shift": 0.005,
+   "chroma": 0.984,
+   "wave_corr": 0.187,
+   "level_step_db": 0.3,
+   "xfade_s": 0.1
+  },
+  {
+   "id": "C1b",
+   "what": "cry: the second cry \"be..\" with its gaps",
+   "frames": [
+    2295,
+    2318
+   ],
+   "film4": [
+    76.5,
+    77.2667
+   ],
+   "seam": [
+    76.53,
+    77.2967
+   ],
+   "shift": 0.03,
+   "chroma": 0.953,
+   "wave_corr": 0.133,
+   "level_step_db": 1.6,
+   "xfade_s": 0.1
+  },
+  {
+   "id": "C2",
+   "what": "cry: the quiet after the take, before her wet blink into the stopped face",
+   "frames": [
+    2556,
+    2607
+   ],
+   "film4": [
+    85.2,
+    86.9
+   ],
+   "seam": [
+    85.29,
+    86.99
+   ],
+   "shift": 0.09,
+   "chroma": 0.91,
+   "wave_corr": 0.383,
+   "level_step_db": 3.1,
+   "xfade_s": 0.6
+  },
+  {
+   "id": "C3",
+   "what": "Scene 4 end wide and its second dip: one dip from her stopped face into the hallway",
+   "frames": [
+    2674,
+    2704
+   ],
+   "film4": [
+    89.1333,
+    90.1333
+   ],
+   "seam": [
+    88.9133,
+    89.9133
+   ],
+   "shift": -0.22,
+   "chroma": 0.972,
+   "wave_corr": 0.076,
+   "level_step_db": 3.6,
+   "xfade_s": 0.6
+  },
+  {
+   "id": "C4",
+   "what": "Scene 5: the empty doorway hold (two off-screen steps out)",
+   "frames": [
+    2843,
+    2884
+   ],
+   "film4": [
+    94.7667,
+    96.1333
+   ],
+   "seam": [
+    94.7667,
+    96.1333
+   ],
+   "shift": 0.0,
+   "chroma": 0.994,
+   "wave_corr": 0.09,
+   "level_step_db": 0.3,
+   "xfade_s": 0.12
+  },
+  {
+   "id": "C5",
+   "what": "Scene 5: him lying face down after the trip (the impact cuts to black, the torch click lights N5-05)",
+   "frames": [
+    2903,
+    2920
+   ],
+   "film4": [
+    96.7667,
+    97.3333
+   ],
+   "seam": [
+    96.7667,
+    97.3333
+   ],
+   "shift": 0.0,
+   "chroma": 0.992,
+   "wave_corr": 0.056,
+   "level_step_db": 3.1,
+   "xfade_s": 0.12
+  }
+ ]
+}

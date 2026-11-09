@@ -1,0 +1,78 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        [id="s2c5-root"] { position: absolute; inset: 0; background: #000; }
+        .stage { position: absolute; inset: 0; overflow: hidden; }
+        .shot, .kb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .shot { overflow: hidden; }
+        .pl { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        .kb img.panel { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+        .kb img.plate { position: absolute; left: 0; top: 0; display: block; }
+        .gr { position: absolute; inset: 0; pointer-events: none; }
+        .dim { background: rgba(0, 0, 0, 0.14); }
+        .cool { background: rgba(40, 70, 130, 0.14); mix-blend-mode: multiply; }
+        .desat { background: rgba(128, 128, 128, 0.22); mix-blend-mode: saturation; }
+      </style>
+      <div id="s2c5-root" data-composition-id="s2c5" data-width="1080" data-height="1920">
+        <div class="stage">
+<div class="shot" id="s2c5-s2a"><div class="kb" id="s2c5-s2a-kb" style="transform-origin:540px 960px"><div class="pl" id="s2c5-s2a-p0"><img class="panel" src="assets/img/S2a-S2-01b.jpg" alt="" /></div></div></div>
+<div class="shot" id="s2c5-s2b"><div class="kb" id="s2c5-s2b-kb" style="transform-origin:540px 960px"><div class="pl" id="s2c5-s2b-p0"><img class="panel" src="assets/img/S2b-S2-02a.jpg" alt="" /></div></div></div>
+<div class="shot" id="s2c5-s2c"><div class="kb" id="s2c5-s2c-kb" style="transform-origin:540px 960px"><div class="pl" id="s2c5-s2c-p0"><img class="panel" src="assets/img/S2c-S2-03b.jpg" alt="" /></div></div></div>
+<div class="shot" id="s2c5-s2d"><div class="kb" id="s2c5-s2d-kb" style="transform-origin:540px 960px"><div class="pl" id="s2c5-s2d-p0"><img class="panel" src="assets/img/S2d-S2-04a.jpg" alt="" /></div></div></div>
+<div class="shot" id="s2c5-s2e"><div class="kb" id="s2c5-s2e-kb" style="transform-origin:540px 960px"><div class="pl" id="s2c5-s2e-p0"><img class="panel" src="assets/img/S2e-S2-04b.jpg" alt="" /></div></div></div>
+<div class="shot" id="s2c5-s2f"><div class="kb" id="s2c5-s2f-kb" style="transform-origin:540px 960px"><div class="pl" id="s2c5-s2f-p0"><img class="panel" src="assets/img/S2f-S2-05b.jpg" alt="" /></div></div></div>
+        </div>
+        <!-- Scene 1 C's after-the-door grade: full through Scene 2 (seamless join), off from Scene 3 -->
+        <div class="gr cool" id="s2c5-cool"></div>
+        <div class="gr desat" id="s2c5-desat"></div>
+        <div class="gr dim" id="s2c5-dim"></div>
+      </div>
+      <script>
+        window.__timelines = window.__timelines || {};
+        (function () {
+          const P = (id) => document.querySelector('[id="' + id + '"]');
+          const tl = gsap.timeline({ paused: true });
+          const init = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+          // S2a: her hand comes over the mattress edge toward the tablets (34.00)
+          init(P("s2c5-s2a"), { opacity: 1 });
+          tl.set(P("s2c5-s2a"), { opacity: 0 }, 1.390);
+          init(P("s2c5-s2a-kb"), { scale: 1 });
+          // S2b: the reach: she leans as far as the rail lets her (strain 35.45, rail 36.75); the camera tilts from her face down her arm to the tablets out of reach
+          init(P("s2c5-s2b"), { opacity: 0 });
+          tl.set(P("s2c5-s2b"), { opacity: 1 }, 1.350);
+          tl.set(P("s2c5-s2b"), { opacity: 0 }, 4.540);
+          init(P("s2c5-s2b-kb"), { scale: 1.1, x: 54.00, y: 96.00 });
+          tl.fromTo(P("s2c5-s2b-kb"), { scale: 1.1, x: 54.00, y: 96.00 }, { scale: 1.1, x: -54.00, y: -96.00, duration: 2.650, ease: "power2.inOut", immediateRender: false }, 1.550);
+          // S2c: a few cm short: her fingertips and the tablet (one breath 38.55, nail tick 39.10)
+          init(P("s2c5-s2c"), { opacity: 0 });
+          tl.set(P("s2c5-s2c"), { opacity: 1 }, 4.500);
+          tl.set(P("s2c5-s2c"), { opacity: 0 }, 5.940);
+          init(P("s2c5-s2c-kb"), { scale: 1 });
+          // S2d: once more: she draws a breath and holds it (39.85)
+          init(P("s2c5-s2d"), { opacity: 0 });
+          tl.set(P("s2c5-s2d"), { opacity: 1 }, 5.900);
+          tl.set(P("s2c5-s2d"), { opacity: 0 }, 7.440);
+          init(P("s2c5-s2d-kb"), { scale: 1 });
+          // S2e: the effort gives out (41.30), cut on the exhale
+          init(P("s2c5-s2e"), { opacity: 0 });
+          tl.set(P("s2c5-s2e"), { opacity: 1 }, 7.400);
+          tl.set(P("s2c5-s2e"), { opacity: 0 }, 8.690);
+          init(P("s2c5-s2e-kb"), { scale: 1 });
+          // S2f: she lies back, hand on her chest (lie 43.10): the ma, 3.4 s, room only
+          init(P("s2c5-s2f"), { opacity: 0 });
+          tl.set(P("s2c5-s2f"), { opacity: 1 }, 8.650);
+          tl.set(P("s2c5-s2f"), { opacity: 0 }, 12.130);
+          init(P("s2c5-s2f-kb"), { scale: 1 });
+          init(P("s2c5-dim"), { opacity: 1 }); tl.set(P("s2c5-dim"), { opacity: 0 }, 13.090); init(P("s2c5-cool"), { opacity: 1 }); tl.set(P("s2c5-cool"), { opacity: 0 }, 13.090); init(P("s2c5-desat"), { opacity: 1 }); tl.set(P("s2c5-desat"), { opacity: 0 }, 13.090);
+          tl.set({}, {}, 12.090);
+          window.__timelines["s2c5"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

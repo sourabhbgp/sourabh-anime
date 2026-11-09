@@ -1,0 +1,55 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "P-down",
+   "prompt": "Portrait 9:16. Edit image 1 exactly in place: same canvas, camera, crop and scale; keep everything identical (room, window, curtain, lamp, bed, pillow, blanket, the young man, his phone, her nightdress, both arms and hands, her hair, head position, head outline, head size, ear, earring, bindi, nose, light). Change ONLY her eyes, eyelids, eyebrows and mouth: eyes lowered, looking down at her own left hand on the blanket, upper lids heavy but the iris and a little white still visible; inner ends of the eyebrows lifted slightly; lips pressed together, no smile, mouth corners level, the right corner (picture-left) still lower and slack. Ashamed, awake, not sleeping. Head does NOT move. Eyes dry, no tears, no wet streaks or shine on the cheeks; no anime marks.",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v3/P1.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v3/P-down.png"
+  },
+  {
+   "id": "P-closed",
+   "prompt": "Portrait 9:16. Edit image 1 exactly in place: same canvas, camera, crop and scale; keep everything identical (room, window, curtain, lamp, bed, pillow, blanket, the young man, his phone, her nightdress, both arms and hands, her hair, head position, head outline, head size, ear, earring, bindi, nose, light). Change ONLY her two upper eyelids: both eyes fully closed in a soft natural blink, upper lids lowered all the way to the lower lids, lashes resting in a gentle curve, no squeeze, no creases. Eyebrows and mouth unchanged. Eyes dry, no tears, no wet streaks or shine on the cheeks; no anime marks.",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v3/P1.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v3/P-closed.png"
+  },
+  {
+   "id": "P-mid",
+   "prompt": "Portrait 9:16. Edit image 1 exactly in place: same canvas, camera, crop and scale; keep everything identical (room, window, curtain, lamp, bed, pillow, blanket, the young man, his phone, her nightdress, both arms and hands, her hair, head position, head outline, head size, ear, earring, bindi, nose, light). Change ONLY her eyes: the irises look a little lower than in image 1, straight across to the right at the young man's phone and hands at his waist (halfway between looking at her own hand and looking up at his face); upper lids raised as in image 1, top of each iris visible. Eyebrows and mouth unchanged. Eyes dry, no tears, no wet streaks or shine on the cheeks; no anime marks.",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v3/P1.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v3/P-mid.png"
+  },
+  {
+   "id": "P-ai",
+   "prompt": "Portrait 9:16. Edit image 1 exactly in place: same canvas, camera, crop and scale; keep everything identical (room, window, curtain, lamp, bed, pillow, blanket, the young man, his phone, her nightdress, both arms and hands, her hair, head position, head outline, head size, ear, earring, bindi, nose, light). Change ONLY her mouth: slightly open on a soft 'ai' sound, lips parted about a pencil's width, corners not pulled up any further, at most a sliver of upper teeth, the right corner (picture-left) still lower and slack. Eyes and eyebrows unchanged. Still timid hope, not a smile. Eyes dry, no tears, no wet streaks or shine on the cheeks; no anime marks.",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v3/P1.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v3/P-ai.png"
+  },
+  {
+   "id": "P-drain",
+   "prompt": "Portrait 9:16. Edit image 1 exactly in place: same canvas, camera, crop and scale; keep everything identical (room, window, curtain, lamp, bed, pillow, blanket, the young man, his phone, her nightdress, both arms and hands, her hair, head position, head outline, head size, ear, earring, bindi, nose, light). Change ONLY her eyebrows and mouth (eyes keep looking at him exactly as in image 1): the hope drains away: inner ends of both eyebrows pinched up and together, never pulled down; the tiny smile is gone: lips pressed, both mouth corners turned softly down, the right corner (picture-left) lower and slack. Quiet hurt beginning, held in. Eyes dry, no tears, no wet streaks or shine on the cheeks; no anime marks.",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v3/P1.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v3/P-drain.png"
+  },
+  {
+   "id": "P-lift",
+   "prompt": "Portrait 9:16. Edit image 1 exactly in place: same canvas, camera, crop and scale; keep everything identical (room, window, curtain, lamp, bed, pillow, blanket, the young man, his phone, her nightdress, her right arm, her hair, head position, head outline, head size, ear, earring, bindi, nose, light). Change ONLY her left hand and wrist on the blanket: the hand lifts a few centimetres off the sheet for a weak pat, palm down, fingers relaxed and slightly drooping, wrist slightly raised, the forearm still resting on the blanket, a soft shadow under the hand on the sheet. Same hand size, same position left and right, same five fingers. Her face unchanged. Eyes dry, no tears, no wet streaks or shine on the cheeks; no anime marks.",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v3/P1.png"
+   ],
+   "out": "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s1-light/v3/P-lift.png"
+  }
+ ]
+}
