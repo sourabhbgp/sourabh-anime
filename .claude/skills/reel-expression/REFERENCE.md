@@ -102,6 +102,25 @@ must stay small and closed, the sad brows strong.
   size only three things survive: the brow angle, the dark of the eyes (open or shut) and the mouth line. Everything in
   the recipe table is chosen to change one of those three.
 
+## 7. Expression changes inside a shot (reel eight short version, 2026-11-09)
+
+What failed: Scene 1 v2 (Sourabh 5/10) swapped whole-head in-between drawings for each expression change; the head,
+hair and outline shifted a few px each swap and her head jumped "like a bulb blinking on and off in different positions".
+The pat hand and a 10-drawing walk-out also drew the eye away, and the faces had no time.
+
+What passed (v3, "this time frame is much better"):
+1. One base drawing per shot for head, hair, body and hands. It never changes inside the shot.
+2. Expression drawings (6 in one 3x2 grid of the same crop: eyes lifting, smile draining, eyes opening after a blink)
+   are made from that base, then only the eyes, brows and mouth region of each is cut out, registered on the facial
+   features, and pasted on the base with a soft feathered mask.
+3. Changes are 6 to 10 frame dissolves between feature pastes, played slowly; natural blinks on every held face.
+4. About 2 s of hold after each change so the feeling lands.
+5. A startle from a raised voice (squeeze blink plus shoulder jolt) never looked smooth from drawn frames; v3.2 dropped
+   it: she just lowers her eyes into hurt.
+
+The cry (Scene 4, the one allowed tear beat): tears well slowly and one small tear runs per eye; never squeezed eyes,
+never a sobbing mouth (plan: `projects/everyday-ai-totli-zabaan-hi/board/s4-light/DIRECTOR-CRY-MOVE-2.md`).
+
 ## Sources
 
 1. Vehikl, Drawing anime male eyes: https://npm.vehikl.com/blog/drawing-anime-male-eyes-a-detailed-guide-1764796810

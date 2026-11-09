@@ -41,6 +41,14 @@ Raw evidence: `docs/research/sound-learning/notes-mixing-phone.md`.
 - Pick tracks by ear with him on a listening page, previews over the real voice. PROVEN (reel four)
 - **Sad reels: one continuous bed, louder in the gaps** (reel six: a spotted in-and-out score felt off). At the climax
   release the tension layer and let the melody ring one note out over the silence; a hard music cut there felt odd.
+- **Sad music starts at the first helpless beat** (the struggle), not later, then builds scene by scene to the cry.
+  A climax "explosion" means emotionally open and intimate, never drums, percussion or an orchestra hit. In gaps it sat
+  10 to 13 dB under speech level and stayed audible. PROVEN (reel eight, 2026-11-05 to 11-09)
+- **Music must sit over the room bed where it should be heard:** measure the music stem against the bed stem in the
+  300 Hz to 4 kHz band, not the full mix. Reel eight's Scene 1 music sat 0 to 10 dB under the fan bed for 10 s and
+  entered for the viewer 10 s late (`projects/everyday-ai-totli-zabaan-hi/render/new1-qa/SOUND-QA.md` issue 1). PROVEN
+- **Never two musics overlapping at a scene join:** the same track may run through a dip; a new track waits until the
+  old one has faded out in the dip, then a beat of room tone, then the next. PROVEN (Sourabh, reel eight 2026-11-09)
 
 ## Bus and loudness
 

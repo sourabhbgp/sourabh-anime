@@ -23,7 +23,8 @@ The render (`out/*.mp4`), the storyboard (`STORYBOARD*.md`: shots, times, overla
   suspect frame (a missing panel or overlay for 1 to 3 frames; fast drift can false-hit). Every frame, never samples.
 - `ebur128`: about -14 LUFS integrated, true peak at most -1 dBTP. `silencedetect=n=-45dB:d=1.0`: silence only where
   designed (no digital silence in a pause: the bed stays under it).
-- `python3 scripts/check_framing.py <project>` passes; `.claude/skills/reel/scripts/safe_zone_sheet.sh` sheet clean.
+- `python3 scripts/check_framing.py <project>` passes (check it scans the current build: in reel eight it still read old
+  HyperFrames HTML and missed the python-built scenes); `.claude/skills/reel/scripts/safe_zone_sheet.sh` sheet clean.
 - A joined render: play it in QuickTime end to end (a stream-copy join once froze the picture and every frame-grab
   check missed it).
 
@@ -38,18 +39,26 @@ The render (`out/*.mp4`), the storyboard (`STORYBOARD*.md`: shots, times, overla
   insert, ears, eyes. Contact sheets are too small for this. EVERY shot, not only the changed ones, and the grip
   physics of each held object (a door lever inside the curled fingers, never passing through the hand): Sourabh caught
   a broken lever grip in reel seven that three QA passes missed (2026-10-29). Dark shots: lift gamma before judging.
+  Legs and feet too (fused legs, reel eight).
+- **Left and right (stroke side, which hand holds what):** derive each person's left and right from the master wides
+  and the camera position, never from the plan's compass, then check every shot. Reel eight's builders shipped the
+  paralysed arm reaching, the call button changing hands and a mirrored doorway POV; this QA caught all three
+  (`projects/everyday-ai-totli-zabaan-hi/render/new1-qa/PICTURE-QA.md`).
 - **One mouth style per shot:** within a shot the mouth must always come from the same source (the mouth sheet);
   a reaction drawing swapping in its own drawn mouth (a frown, a teeth grimace) between sheet mouths reads as
   "wrong frames" (Sourabh, reel seven S6). Flag any switch of mouth style, and any open mouth in silence, as a fail.
 - **Background stability:** consecutive frames of each shot; anything in the room that wobbles while a part moves is a
   part-warp: fail.
 - **Continuity across every cut:** who holds what, who is where, prop state (parcel, bucket, phone lit or dark, lid,
-  lamp), light and time of day, costume. One break blocks the scene.
+  lamp), light and time of day, costume. One break blocks the scene. Also across scenes: keep a prop list for the
+  whole film; a prop nobody moves on screen (the tray, the call button) must still be where it was left.
 - **Framing:** characters at most about half the frame, background visible; nothing that matters under Instagram's UI
-  (top 230, bottom 420, right 140 between y 900 and 1500, 60 px sides); frame 0 carries the preview content.
+  (top 230, bottom 420, right 140 between y 900 and 1500, 60 px sides): text AND the point of the shot (the plug, the
+  button in a hand, a prop insert); frame 0 carries the preview content.
 - **Text and overlays:** spelled right, Latin only, readable on a phone, on screen at least 1.2 s, not over a face.
 - **Faces and transitions at 2x** (reel six: agent QA missed pasted faces and face-over-face dissolves he saw): crop
-  every 3rd frame of every face at 2x; step through every transition frame by frame.
+  every 3rd frame of every face at 2x; step through every transition frame by frame. A dissolve between two different
+  drawings of one face (two noses, four eyes for a few frames) is major: hard cut on the hold or same-plate change.
 
 ## 3. Say-see sync (one row per spoken line)
 
@@ -69,6 +78,8 @@ panel carries more than about 4 s of lines.
 - Voices always clear; music (where allowed) ducked under speech and rising in gaps, no abrupt cuts except designed
   hard stops; no music in the hook or under a sad beat's comedy; no clicks, cut-off words, doubled words or bad splices.
 - A new place sounds like a new place at the cut.
+- Where music should be heard, measure its stem over the room bed (300 Hz to 4 kHz); never two different tracks
+  overlapping at a join (`sound-mix`).
 
 ## 5. Scene joins (a scene after the first, or a joined draft)
 

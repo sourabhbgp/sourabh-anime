@@ -5,8 +5,8 @@ description: Use when planning shots, camera angles, camera moves or staging for
 
 # Directing a reel (shots, camera, staging)
 
-Our pictures are still 9:16 panels from ChatGPT with lip flap; we cut between them and allow one camera move per
-scene over its own larger image. Every rule below must be buildable that way. Characters at most about half the frame
+Our pictures are still 9:16 panels from ChatGPT with lip flap; we cut between them and every shot gets a slow,
+visible move over its own larger image. Every rule below must be buildable that way. Characters at most about half the frame
 (`reel-art`). Evidence and history: `EVIDENCE.md`. Research notes (read on demand):
 `docs/research/direction-learning/notes-*.md` (geography, comedy dialogue, stills and vertical) and
 `docs/research/filmmaking-shorts.md`.
@@ -83,9 +83,28 @@ A hard cut to new faces reads as "another story started". PROVEN (Sourabh 2026-1
 - **Feeling needs time:** a ring, a refusal and a reaction in 9 s left nothing to feel (reel six S1 rejected). Show the
   face of the one making the choice; hold it; let the ring last. The hook still lands in 3 s (ring, irritated face).
 - **Pose changes within a shot crossfade 8 to 12 frames under a continuing slow camera move** (Sourabh 2026-11-03: instant swaps "hurt the eyes"); every shot has a slow eased push or pull; a change of person a short dark dip; hard cuts only on strong beats.
+  Crossfade only on the same plate (or registered feature pastes, `reel-expression`): two different drawings of a face
+  never dissolve into each other; hard cut on the hold instead (reel eight QA, two doubled-face dissolves, both major).
 - **Diving through a screen into a scene:** the image and its screen overlay sit in ONE transform wrapper and scale
   together until the frame is all screen (a separately scaled overlay detaches); keyframes frame-exact; opacity steps at
   most 0.15 per frame. Give the builder this mechanism up front (it took three QA rounds).
+
+## Coverage, moves and walks (reel eight, 2026-11-09)
+
+Worked plans in `projects/everyday-ai-totli-zabaan-hi/board/` (P8 below).
+- **One motivated angle per emotional beat,** all on one side of the line; height tells the story (high on her shame,
+  mattress level as she reaches, low on him from her pillow). Four same-angle closes looked static. PROVEN ("much better")
+- **Action scenes mostly medium or wide** so body and action read; one big face only at the peak; no camera position
+  more than twice per scene. PROVEN (Scene 4: "70% on one angle, mom very zoomed, her motion does not show")
+- **A move must be visible on a phone:** 1.045x over 12 s read static; 1.40x over 10 s (about 3.4%/s, log-space
+  smoothstep, still only on the key word) read as one breath. If the approved framing is already the closest allowed,
+  outpaint the canvas and start wider; never zoom past it. PROVEN (P8 `s4-light/DIRECTOR-CRY-MOVE-2.md`)
+- **Anime walk = one cut per footstep,** each a nearer, different body part (feet, swinging hand, chest up), cut 2 to 4
+  frames before the footfall with a small settle on it, even rhythm; never a still frame under footsteps. A minor exit
+  (him leaving) needs 1 or 2 drawings, no walk cycle. PROVEN (P8 `fixes/WALK-DIRECTOR.md`)
+- **Room to outside (or in):** the room plate behind a window hole cut in the exterior plate, on one camera clock, like
+  the opening crane; never dissolves between two drawings of the room. A blink just before a scene change hides the
+  switch. PROVEN (ending pull-out, P8 `fixes/ENDING-BRIEF.md`, `DIRECTOR-OPENING.md`)
 
 ## Wording a panel for ChatGPT
 
@@ -100,7 +119,7 @@ Never "standing side by side", never "a table in front of them".
 2. No new character arrives by a hard cut to their face; each is planted, noticed or revealed by the move.
 3. Sides never flip; eyelines point at who they talk to.
 4. No foreground strip; foregrounds differ shot to shot; no two consecutive panels with the same framing unless a
-   comparison is meant.
+   comparison is meant; no camera position more than twice per scene.
 5. Every cut has a reason (a look, a turn, a punch); every move has a motive and eases out.
 6. The button has an angle not used before in the scene.
 7. **Continuity across every cut:** each frame is the next instant of the last (screen direction of movement, positions, clothes (sleeve length must fit the crop: a half-sleeve never shows in a forearm insert),
@@ -109,6 +128,8 @@ Never "standing side by side", never "a table in front of them".
 
 ## Changelog
 
+- 2026-11-09: reel eight short version: angle per beat, medium/wide action, visible moves, footstep walk, window-hole
+  pull-out; "one move per scene" replaced by a move on every shot.
 - 2026-10-13: first use (reel five S2 to S6), accepted; screen-overlay rule added.
 - 2026-10-13: created from three caption + frame research passes (37 sources, 10 real scenes cut by cut) and
   Sourabh's notes on reel five draft 1 (garland counter, the other family by hard cut).

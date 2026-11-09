@@ -24,9 +24,21 @@ Write one row per face panel, keyed by cut id, in the board's face plan (e.g. `b
 - Check the arc first: neighbouring cuts that need different feelings get different recipes (no copy-paste face).
 - Attach the approved master face that is closest (e.g. `refs/MUMMY-ILL-MASTER-faces.png` cell 1 to 8), never a panel
   with the old or wrong face (`reel-art` uploads rule).
-- Pack faces 6 to 8 per sheet (`reel-art`), but every emotional beat ends as a full panel, not a head patch.
+- Pack faces 6 to 8 per sheet (`reel-art`), but every new emotional beat is a full panel, not a head patch; a change
+  inside a held shot is a feature paste on the locked base (below).
+- One face reference for every shot of a character, e.g. reel eight Mummy = `board/chatgpt/s8-final/S8-06-face.png`;
+  only size, angle, light and expression change PROVEN (2026-11-09: the older Scene 1 face looked "very odd").
 - Append the guards to every prompt: **no-tears** ("eyes dry, no tears, no wet streaks or shine on the cheeks"; the only
   exception is the one Sourabh names, e.g. reel eight Scene 4), the **age line** and, for a stroke, the **stroke line**.
+
+## Changes inside a shot (reel eight, 2026-11-09; detail in `REFERENCE.md` section 7)
+
+- **Head locked, features only:** head, hair and body stay one base drawing per shot; only the eyes, brows and mouth
+  region is pasted (registered, 6 to 10 frame dissolves), plus natural blinks and about 2 s holds per feeling. Whole-head
+  in-between swaps popped "like a bulb blinking" (Scene 1 v2, 5/10). PROVEN
+- **No drawn startles:** a squeeze blink plus shoulder jolt never looked smooth; she lowers her eyes into hurt instead.
+  Do not propose a startle unless he asks. PROVEN (Scene 1 v3.2)
+- **A hopeful smile on a sick mother stays tiny:** any more reads "a little happy" in a sad beat. PROVEN
 
 ## Emotion recipe table
 
@@ -40,7 +52,7 @@ Brows = inner ends unless said. "Lids" = upper lid. PROVEN = caught or approved 
 | Ashamed | up a little | down, lids heavy | lips pressed, no smile | down, turned aside | shoulders in, hand to chest or hidden | sad only: add gaze aversion + head down PROVEN (S1-08a) |
 | Lost, unheard | lifted, slack | unfocused, past him | slightly open, slack | resting on pillow | arm limp | sleepy: eyes OPEN, iris fully visible PROVEN (master 2) |
 | Exhausted, defeated | low, slack | half shut, dull | open, exhale | sunk back | everything limp | asleep: one eye line visible |
-| Quiet crying (only if allowed) | up, together | squeezed, one tear | corners down, chin quiver | down | hand near face | wailing: mouth closed or small |
+| Quiet crying (only if allowed) | up, together | open, slowly welling, one small tear per eye | corners down, chin quiver | down | hand near face | sobbing: no squeezed eyes, mouth closed or small PROVEN (reel eight S4 cry) |
 | Apologetic half smile | inner ends UP | lowered, not on him | lips pressed, ONE corner up a little | down, to good side | small, still | contempt (unilateral AU14): all three of brows up, lips pressed, eyes down PROVEN |
 | Real small smile | relaxed | lower lid pushed up, eye crinkle (AU6) | both corners up, soft | level | open | polite: needs the eye crinkle |
 | Hope (weak) | up, softly | open, eyes up to him, lids NOT heavy | closed, one corner lifting | lifted off pillow | hand starting to reach | tired: lids high, iris top visible PROVEN (S1-05c) |
@@ -129,6 +141,7 @@ then the packed fix sheets, then a verdict: READY or NOT READY (any FAIL).
 | One-sided smile read as contempt | S1-09 / S1-13b | all three apology cues |
 | Tears where none allowed | S1-03a, S1-08a r3 | no-tears guard in every prompt |
 | Close face unreadable at phone size | S1-13b r3 | phone-size step before grading |
-| Pasted heads 30 to 40% too big | round 11 patches | measure against the neighbour cut |
+| Pasted heads 30 to 40% too big | round 11 patches | never whole heads: features only on a locked base |
+| Head jumping between in-betweens | short S1 v2 | head locked, features only, blinks, 2 s holds |
 | Same expression across different beats | face sheets reused | arc step |
 | Painted face next to cel anime | COLOUR-mummy-sheet v1 | style check vs the other sheet |

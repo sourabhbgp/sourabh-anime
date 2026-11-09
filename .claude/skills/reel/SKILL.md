@@ -200,7 +200,7 @@ The title must read as natural Hindi on its own: no half-phrases.
   (#AIjugaad is the fixed brand tag). Never retell the video. No share/tag/comment asks.
 - The CC BY music credit is the caption's LAST line (researched 2026-09-30, see step 12).
 
-### 12. Post (API first: `insta-upload` skill; Chrome is the fallback)
+### 12. Post (API `insta-upload` skill, or desktop Chrome as in 12b: both proven)
 - **Always the designed cover** via `--cover-url` (tmpfiles JPEG), never a video frame; open `cover.png` for Sourabh to
   SEE before his go (reel five, 2026-10-13: he asked four times and was shown only a description). If the plan changes
   (trial failed, re-post), redo the whole checklist: cover, caption, settings.
@@ -210,14 +210,16 @@ The title must read as natural Hindi on its own: no half-phrases.
   projects/<reel> --yes` deletes render frames, join-tmp and draft MP4/WAVs (~45 GB over five reels). It keeps
   the final MP4s (Instagram re-compresses, so its download is not a master), art, voices, music and tracked code.
 
-#### 12b. Post in Chrome (fallback, @sourabh.anime)
-- Posting can go through the official API with the `insta-upload` skill; Chrome (below) remains the fallback.
+#### 12b. Post in desktop Chrome (@sourabh.anime)
+- Reel eight went out this way (2026-11-09, chrome-devtools, 171 MB MP4; settings in
+  `projects/everyday-ai-totli-zabaan-hi/publish.md`). The web composer has no Share-to-Facebook option: Facebook goes
+  separately (`docs/facebook.md`).
 - instagram.com in his Chrome is logged in; several accounts are signed in, so check the top-right
   name is sourabh.anime (switch from the account switcher, no password). Create, Post.
 - **Upload with chrome-devtools** (`take_snapshot`, then `upload_file` on "Select From Computer"):
   no size limit (a 117 MB MP4 went in, 2026-09-30), so no drag needed. Same for the cover.
-- The caption box autocompletes hashtags: a click away from an open suggestion list swapped
-  #AIjugaad for #jugaadu. Type the caption ending in a space, then check it in the snapshot.
+- **Caption by a synthetic paste event** (keeps line breaks, no hashtag autocomplete; typing once swapped #AIjugaad
+  for #jugaadu), then check it in the snapshot.
 - **After he taps Share, do not touch that tab** until Instagram says "Your reel has been shared"
   and the reel is on the profile. Navigating the tab away mid-upload lost the first share of the
   fridge remake (2026-09-30); it had to be staged again.
@@ -233,8 +235,8 @@ The title must read as natural Hindi on its own: no half-phrases.
 ### 13. YouTube Shorts (@thesourabhanime, rules in `docs/research/youtube-shorts.md`)
 - **Only after Sourabh approves the Instagram final MP4** (his rule, 2026-09-30: building both at
   once means redoing both if anything is wrong). No YouTube voice line, scene or render before that.
-- Same MP4 except the ending: the narrator says "subscribe karo" and the sticker reads
-  "Subscribe karo". Re-voice only the last line then; reel two re-voiced only
+- Same MP4; a "subscribe karo" ending is his call per reel (reel eight went up unchanged,
+  `projects/everyday-ai-totli-zabaan-hi/publish-youtube.md`). If wanted, re-voice only the last line; reel two re-voiced only
   its last line (`projects/everyday-ai-ac-16-hi/youtube/`, a context line before it and a guard
   line after it, 3 takes, keep one Whisper hears exactly, pad to the old beat length).
 - Render the variant in a copy of the reel (scratchpad), never over `final.mp4`; output
@@ -246,14 +248,14 @@ The title must read as natural Hindi on its own: no half-phrases.
   save as Unlisted (if Studio leaves it a draft while checks run, Edit draft and save Unlisted again after
   "Checks complete"), an independent agent verifies the logged-out page against publish-youtube.md, then he makes it
   Public. Upload, title (the caption's first line), description
-  (caveat, question, AI line, full MacLeod credit, hashtags), Not made for kids, paid promotion
-  No, AI use No (animated), language Hindi, category Education (Sourabh). Upload
+  (caveat, question, AI line, full music credit, hashtags), Not made for kids, paid promotion
+  No, altered or synthetic content No (fully animated; AI line in the description), language Hindi, category
+  Education (Sourabh), comments On. Upload
   `cover/cover.png` as the thumbnail BEFORE handing over (channel is phone-verified since
   2026-09-29); if an upload is ever refused, stop and tell him before he publishes. Stop at
-  Publish. After he publishes, do the rest yourself: post and pin the comment question (reel four, 2026-10-02:
-  worked via devtools: insertText into `ytd-commentbox #contenteditable-root`, the thread's action menu, Pin, then the
-  dialog's Pin; check "Pinned by @thesourabhanime"; reel three's click had not taken; his YouTube flow notes are
-  still to come, so do not redesign this step before he gives them).
+  Publish. After he publishes, check it logged out yourself (public, playable, no claims). No pinned comment on a
+  story reel unless he asks (then: insertText into `ytd-commentbox #contenteditable-root`, the thread's menu, Pin,
+  the dialog's Pin; check "Pinned by @thesourabhanime").
 
 ## Settings that matter
 
@@ -312,3 +314,14 @@ The title must read as natural Hindi on its own: no half-phrases.
   call?"), not the ghost; the caption stays spoiler-free too (no horror emoji or tag).
 - **Delivery:** the master render is 1.3 GB (grain); post a two-pass 6 Mbps copy (~120 MB). Chrome posting: the caption
   goes in with a synthetic paste event (keeps line breaks, no hashtag autocomplete), crop Original, cover from file.
+
+## Reel eight lessons (2026-11-09, "Bai...tho" short version, posted DfhYOhANsIk, YouTube nP46QtPdP6Y)
+
+- **CTA:** short, Nani style: three asks each landing on its own, generic ("Apno ko share kijiye, comment kijiye, aur
+  aisi kahaniyon ke liye follow kijiye"), never his name. On screen, our own Latin text button
+  pills (white Share and Comment, pink Follow) stack in the upper third, each popping on its spoken word; not symbols
+  (ENDING4 replaced the icon version).
+- **Shorter = cut whole beats, never trim inside them** (Scene 1 43 s to 28 s); polish an approved scene, never
+  restage it (both from-scratch redos were rejected: "the previous was better").
+- Skills updated from this reel: `reel-direction` (coverage, visible moves, walks), `reel-expression` (head locked,
+  features only), `reel-art` (left/right per shot, face reference, Codex floor), `sound-mix`, `reel-qa`.
