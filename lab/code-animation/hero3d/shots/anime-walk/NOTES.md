@@ -565,3 +565,20 @@ The one page error in `shot-snap` is `favicon.ico` 404, there before this job.
 6. Tee: the two kept fold shapes read as hard diagonal streaks; 07 has a soft side band and thin fold lines.
 7. Not done: no MP4, nobody has watched the strip and band at speed (the strip is a fresnel term, so it can crawl on
    small parts like fingers).
+
+## Job 11 result: the final MP4 (2026-11-11)
+
+`shots/animewalk-final.mp4` (gitignored; copy for Sourabh: `sourabh-anime/lab/hero-anime-walk-final.mp4`). Nothing in the look,
+walk, hair or plate was changed.
+
+- Render: `CLIP=animewalk OUT=animewalk-final node tools/render.mjs smooth` (about 15 s). `render.mjs` now: 1920x1080 viewport
+  for this clip, loads `?shot=anime-walk&snap=1`, checks the canvas size, seeks a hair inside each frame (as `shot-snap` does),
+  refuses `twos` for this clip, `OUT=` names the file, and encodes sRGB to BT.709 limited range with tags (before, the
+  matrix was left to ffmpeg's default, which shifts colours on HD players). Other clips still render 1080x1920.
+- File: H.264 High, yuv420p, bt709, 1920x1080, 24 fps, 72 frames, 3.000 s (the shot's own length, one pass, not looped), 2.9 MB.
+- Checks: frames 0, 18, 36, 54, 71 of the render PNGs are pixel-identical to `shot-snap` stills of the live page
+  (`work/j11-live-f*.png`); the same frames decoded from the MP4 are 39.3 to 40.4 dB PSNR against live, mean colour within 0.5 of 255,
+  looked at full size side by side. All 72 frames: mean luma 183.6 to 185.0 (no black, no flash); frame differences alternate
+  0.3 (held drawing, grain only) and 6.7 to 8.3 (new drawing), so 36 drawings on twos with the camera on the drawings, none frozen.
+  `node tools/walk-phase.mjs` PASS. Only page error: the old `favicon.ico` 404.
+- Not done: nobody has watched it at speed yet. The clip does not loop cleanly (he travels), by design.
