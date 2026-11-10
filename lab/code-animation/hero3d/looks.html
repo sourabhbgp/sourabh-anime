@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="refresh" content="10"><title>Lead: anime look targets</title>
+<style>
+body{margin:0;background:#14151a;color:#e8e6df;font:16px/1.5 -apple-system,system-ui,sans-serif}
+header{padding:18px 24px;position:sticky;top:0;background:#14151aee;border-bottom:1px solid #2c2e38}
+h1{margin:0 0 6px;font-size:20px} .status{color:#eaa81a;font-weight:600} .note{color:#9a9aa5;font-size:14px}
+main{max-width:1500px;margin:0 auto;padding:16px 24px 60px}
+section{margin:0 0 40px} img{width:100%;display:block;border-radius:8px;background:#000}
+h1.sec{font-size:26px;margin:28px 0 14px;padding-top:14px;border-top:1px solid #2c2e38} h2{margin:12px 0 2px;font-size:22px} p{margin:0;color:#c9c7c0} .knobs{color:#8f93a3;font-size:14px;margin-top:4px}
+</style></head><body>
+<header><h1>Lead: anime look targets (ChatGPT image), newest first</h1>
+<div class="status">STATUS: DONE. 8 rendering styles + 4 outfits are below. Known gap: at this figure size both eyes read amber; the gold/brown difference needs a closer shot. Outfit C has a small haze beside the pouch.</div>
+<div class="note">Look targets for the code-built 3D lead, not film frames. Same face, outfit, pose and village in every image; only the rendering style changes. 8 of 8 done. Page reloads every 10 s.</div></header>
+<main>
+<h1 class="sec">Outfits (all in the clean TV cel style)</h1>
+<section><a href="/looks/01-clean-tv.png"><img src="/looks/01-clean-tv.png" alt="A. Current: ringer tee + shorts (control)"></a><h2>A. Current: ringer tee + shorts (control)</h2><p>The locked home outfit. Same image as style 01, reused as the control.</p></section>
+<section><a href="/looks/outfit-B-isekai-mix.png"><img src="/looks/outfit-B-isekai-mix.png" alt="B. Isekai mix"></a><h2>B. Isekai mix</h2><p>His navy ringer tee under a short open travel cloak (charcoal, mustard lining), olive cargo trousers, brown boots.</p></section>
+<section><a href="/looks/outfit-C-adventurer.png"><img src="/looks/outfit-C-adventurer.png" alt="C. Full fantasy adventurer"></a><h2>C. Full fantasy adventurer</h2><p>Navy tunic with mustard trim, leather belt and pouch, light leather shoulder guard and bracers, tall boots.</p></section>
+<section><a href="/looks/outfit-D-dark-coat.png"><img src="/looks/outfit-D-dark-coat.png" alt="D. Dark cool lead"></a><h2>D. Dark cool lead</h2><p>Long black open coat with a thin mustard lining, fitted navy shirt, black trousers, black boots.</p></section>
+<h1 class="sec">Rendering styles (same outfit)</h1>
+<section><a href="/looks/08-graphic-flat.png"><img src="/looks/08-graphic-flat.png" alt="08. Graphic flat poster"></a><h2>08. Graphic flat poster</h2><p>No gradients, bold simple shapes, thick silhouette line only, one graphic shadow shape, limited palette.</p><p class="knobs">For code: silhouette-only outline, 1 hard shadow, no rim or highlight, palette limited to 5 hues, flat-shape plate.</p></section>
+<section><a href="/looks/07-coloured-line-tinted-shadow.png"><img src="/looks/07-coloured-line-tinted-shadow.png" alt="07. Coloured lines, tinted shadows"></a><h2>07. Coloured lines, tinted shadows</h2><p>Outlines take a darker tone of the colour they border, two hard shadow bands tinted violet, warm peach lights.</p><p class="knobs">For code: outline colour = base colour darkened per material; 2 shadow bands; shadow tint violet, light tint peach; angular hair highlight.</p></section>
+<section><a href="/looks/06-game-cel-3d.png"><img src="/looks/06-game-cel-3d.png" alt="06. Cel-shaded 3D game anime"></a><h2>06. Cel-shaded 3D game anime</h2><p>Smooth 3D forms, two-step toon shading with a sharp stepped edge, thin silhouette line, rim light, glossy hair band.</p><p class="knobs">For code: this IS a toon shader: 2-step ramp, inverted-hull outline, rim light, hair highlight band, face shadow flattened.</p></section>
+<section><a href="/looks/05-90s-cel.png"><img src="/looks/05-90s-cel.png" alt="05. 90s cel on film"></a><h2>05. 90s cel on film</h2><p>Slightly thicker wobbly ink, flat cel paint, muted earthy colour, film grain and soft halation.</p><p class="knobs">For code: 01&#x27;s shading plus a post pass: muted grade, grain, halation, slight softness, line wobble.</p></section>
+<section><a href="/looks/04-pastel-light-novel.png"><img src="/looks/04-pastel-light-novel.png" alt="04. Pastel light-novel"></a><h2>04. Pastel light-novel</h2><p>Very thin coloured lines, airy low-contrast pastels, lavender watercolour shadows, glossy eyes.</p><p class="knobs">For code: thin coloured outline, low-contrast shadow tinted lavender, lifted blacks, soft light wrap, pastel plate.</p></section>
+<section><a href="/looks/03-shonen-contrast.png"><img src="/looks/03-shonen-contrast.png" alt="03. High-contrast shonen"></a><h2>03. High-contrast shonen</h2><p>Bold varying black lines, big hard dark shadows, golden rim light from the low sun, saturated colour. Note: the rim light came out as yellow stripes on sleeve and shorts, and a far castle was added; ignore both.</p><p class="knobs">For code: thick variable outline, 1 very dark shadow tone covering more area, strong rim light term, higher saturation grade.</p></section>
+<section><a href="/looks/02-soft-painted-film.png"><img src="/looks/02-soft-painted-film.png" alt="02. Soft painted feature film"></a><h2>02. Soft painted feature film</h2><p>Thin warm brown lines, soft gradients inside the shadows, warm bounce light, rich gouache background.</p><p class="knobs">For code: brown outline, thin; soft shadow edge (smoothstep), warm fill light, bloom; needs a richly painted plate.</p></section>
+<section><a href="/looks/01-clean-tv.png"><img src="/looks/01-clean-tv.png" alt="01. Clean modern TV cel"></a><h2>01. Clean modern TV cel</h2><p>Crisp even dark lines, flat colour, one hard shadow tone, simple hair highlight. The standard weekly TV anime frame.</p><p class="knobs">For code: black outline, even weight; 2 tones (light + 1 shadow), hard edge; flat painted plate.</p></section>
+<section><img src="/looks/00-current-render.png" alt="current render"><h2>00. Current 3D render (for comparison)</h2><p>What the code-built lead looks like today in this shot.</p></section>
+</main></body></html>
