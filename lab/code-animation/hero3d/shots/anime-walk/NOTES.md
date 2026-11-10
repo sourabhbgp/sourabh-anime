@@ -181,3 +181,8 @@ twos, 6 drawings per step" stands as the fast end; 16 to 24 frames per step is t
   shadows): not touched, `SHOT.light` also lights the hero, so it belongs to the finish job. When fixing, match the
   plate: shadows fall to picture right and toward the camera, cool violet, soft edged.
 - The hero looks flatter and harder edged than the plate (no warm light on him yet): finish job.
+- Checked after the first commit: f036 also has his feet on the asphalt, beside the kolam, not on it. Horizon: judged
+  from the wall top and wall base both sitting on the guide lines. The right gate is narrow (about 0.7 m, a single
+  leaf, narrower than its pillars); the left gate is a normal double gate. The cast-shadow streak is the same code
+  as before, but on the darker shaded asphalt it no longer reads at all, and there is no visible contact patch under
+  either foot: both for the finish job. At `fovEnd` the frame uses about 1780 px of plate height, a 7% upsample.
