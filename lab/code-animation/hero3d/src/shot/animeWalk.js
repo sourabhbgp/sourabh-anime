@@ -43,7 +43,7 @@ function newWalk(timing) {
     for (const key of [k.down, k.pass]) {
       const ku = (((key - k.strike) % M) + M) % M / span;
       let best = 1; for (let j = 1; j < n; j++) if (Math.abs(u[j] - ku) < Math.abs(u[best] - ku)) best = j;
-      if (Math.abs(u[best] - ku) < 0.6 / n) u[best] = ku;
+      if (Math.abs(u[best] - ku) < 0.3 / n) u[best] = ku; // only when it is close: uneven gaps between drawings read as a hitch
     }
     u.sort((a, b) => a - b);
     for (const x of u) samples.push(base + Math.round(x * span));
@@ -117,9 +117,11 @@ export function setupAnimeWalk({ hero, scene, camera, renderer, query }) {
     const g = label.getContext('2d'); g.fillStyle = 'rgba(0,0,0,0.55)'; g.fillRect(0, 0, 1024, 128);
     g.fillStyle = '#ffd24a'; g.font = 'bold 56px system-ui, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('PLACEHOLDER: mirrored plate edge', 512, 64);
     const labelTex = new THREE.CanvasTexture(label); labelTex.colorSpace = THREE.SRGBColorSpace;
-    for (const sx of [-1, 1]) {
+    for (const sx of [-1, 0, 1]) for (const sy of [-1, 0, 1]) {
+      if (!sx && !sy) continue;
       const m = new THREE.Mesh(new THREE.PlaneGeometry(plateW, plateH), new THREE.MeshBasicMaterial({ map: plateTex, color: 0x8f8f9c, depthTest: false, depthWrite: false, side: THREE.DoubleSide }));
-      m.scale.x = -1; m.position.x = sx * plateW; plateGroup.add(m);
+      m.scale.set(sx ? -1 : 1, sy ? -1 : 1, 1); m.position.set(sx * plateW, sy * plateH, 0); plateGroup.add(m);
+      if (!sx || sy) continue;
       const l = new THREE.Mesh(new THREE.PlaneGeometry(plateW * 0.5, plateW * 0.0625), new THREE.MeshBasicMaterial({ map: labelTex, transparent: true, depthTest: false, depthWrite: false }));
       l.position.set(sx * plateW * 0.8, plateH * 0.3, 0.1); l.renderOrder = 2; plateGroup.add(l);
     }

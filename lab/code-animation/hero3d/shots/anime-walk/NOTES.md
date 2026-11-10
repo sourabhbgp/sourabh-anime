@@ -186,3 +186,96 @@ twos, 6 drawings per step" stands as the fast end; 16 to 24 frames per step is t
   leaf, narrower than its pillars); the left gate is a normal double gate. The cast-shadow streak is the same code
   as before, but on the darker shaded asphalt it no longer reads at all, and there is no visible contact patch under
   either foot: both for the finish job. At `fovEnd` the frame uses about 1780 px of plate height, a 7% upsample.
+
+## Job 3 result: the walk on the hero, and the compare page (2026-11-11)
+
+Two changes of brief arrived mid-job, both done: **the close-up cut is gone** (the shot is the walk only, 72 frames, 3 s;
+`closeup` numbers, the cut code and `public/shot/closeup.png` are deleted) and **the shot is landscape 16:9, 1920x1080**
+(YouTube long-form film). Sections above that say 108 frames, 1080x1920, close-up or `&raw=1` are out of date.
+
+Live: `http://127.0.0.1:5181/?shot=anime-walk` (links: threes, twos, threes slow, twos fast, plain ground, no finish).
+Compare: `http://127.0.0.1:5181/?shot=anime-walk-compare` (redirects to `/compare.html`).
+Contact strip of every drawing of the shot: `shots/anime-walk/work/j3-final-body.png` (zooms: `j3-final-feet.png`,
+`j3-final-hands.png`; twos: `j3-final-twos-*.png`; plain ground: `j3-threes-*.png`, `j3-twos-*.png`; old walk: `j3-old-*.png`).
+
+### What was done
+
+- **Rebake:** `node tools/mocap/walk-bake-anime.mjs` writes `src/walk/walkAnime.json` from `refs/100style_Proud_FW.bvh`,
+  frames 663 to 738 (one cycle, 1.25 s, stride 1.39 m, 1.11 m/s). Adapted material, CC BY 4.0: any published video needs
+  `Walk motion adapted from The 100STYLE Dataset, Ian Mason (CC BY 4.0)`. The credit is also inside the JSON.
+- **Full strength:** no gains and no low-pass on pelvis, spine, head or arms. Stride is not cut. Head is not cancelled
+  against the pelvis any more, so it bobs (4.1 cm, 2.4% of his height) and sways (3.3 cm). One exception, the one Job 1
+  flagged: elbow bend past 40 degrees keeps 45% of the rest (left elbow peak 81 to 58 degrees), because the performer's
+  marching forearm lay level across the belly. Constants `ELBOW_KNEE`, `ELBOW_KEEP`.
+- **Bug found in the old bake's method:** it centred the feet under the hips by the mean of all foot positions. Feet swing
+  forward fast and travel back slowly, so that mean is not under the hips: the foot landed 7 cm too far ahead and the
+  pelvis had to drop 3 cm, bending every knee. The new bake keeps feet and pelvis in the capture's own common frame.
+- **Straight contact knee:** pelvis height is the capture's plus a small solved shift: one base per stance side (as high
+  as the leg allows through mid stance; the performer dipped 2 cm deeper on right steps, which read as a limp) and a rise
+  of up to 1.1 cm at each strike, so the front leg is at 0.9992 of its length on the first planted sample. A rear foot
+  that cannot reach lifts its heel more; a swing foot is pulled in.
+- **Drawings, not frames:** the table has 120 samples a cycle. `SHOT.timings` in `shotSpec.js` says how many drawings
+  each step gets and how long each is held; `animeWalk.js` turns that into a list of samples. The contact is always a
+  drawing; the nearest drawing snaps to the down and passing poses when it is close. Pose AND his place in the world come
+  from the drawing's sample, so the planted foot stays on its spot for any choice. Camera on ones, at his average pace.
+- **Acting numbers** (`shotSpec.js`): chest up (`lean` -2.5, was 1.5 forward), head level, hands a loose fist
+  (`hand: { fist: 0.6 }`, was limp relaxed).
+- **Compare page** `compare.html`: each panel is the real shot page in a frame (same camera, plate, finish), all driven by
+  one clock: play, pause, step, scrub. Panels: our hero new walk, Unity-chan with her own walk (`?actor=unitychan`,
+  `src/shot/refActor.js`, flat unlit textures, moved at her own measured pace 0.68 m/s so her feet do not slide), our
+  hero old walk (`?old=1`). Notice on the page: study only, `© Unity Technologies Japan/UCL`. Links: timing, plain
+  ground, her on ones, old walk off.
+- **Tools:** `node tools/shot-strip.mjs <name> ["&timing=twos"]` (contact strips of every drawing),
+  `node tools/shot-feet.mjs ["&timing=twos"]` (planted feet and contact knee on the real rig),
+  `tools/shot-snap.mjs` now 1920x1080.
+- **`&raw=1` never worked:** Vite answers 403 to any page URL with `raw` in the query. The flag is now `&nofinish=1`.
+
+### Twos or threes: threes (default), not yet judged at speed
+
+| Name | Hold | Drawings a step | Cycle | Pace |
+|---|---|---|---|---|
+| **threes** (default) | 3 | 5 | 30 frames, the performed tempo | 1.11 m/s |
+| twos | 2 | 7 and 8 | 30 frames | 1.11 m/s |
+| threes slow (`threes6`) | 3 | 6 | 36 frames | 0.93 m/s |
+| twos fast (`twos6`) | 2 | 6 | 24 frames | 1.39 m/s |
+
+Picked threes from the strips: five drawings a step are five different, readable poses (contact with toe up, down,
+rising, passing, reach), which is the reference's grammar (308866 is on threes). On twos the neighbours are near copies
+and it reads as slowed 3D. **This pick was made from still strips, not from watching it play:** nobody has judged it at
+speed. Open both links and decide by eye. The reference is also much slower (24 frames a step, ours 15).
+
+### Measured (`tools/shot-feet.mjs`, real rig, all 72 frames, every timing)
+
+- Foot slide of the weight-carrying point (heel, then ball) over every stance run: **0.006 cm in the world, 0.01 px on
+  screen** against its ground spot with the camera turning. Lowest pivot 0.00 cm (never under the floor).
+- Front knee on the contact drawing: **5.1 degrees, both legs**, every step (was 18 to 21).
+- Knee at the down pose 15 (left) and 28 (right) degrees, at passing 7.5 and 10. Stance 60 to 62% of the cycle.
+
+### Landscape: the plate this shot now needs
+
+Camera: `fov` is vertical, 13.4 to 12.4 degrees, 15 m away, 35 degrees off his path; he is 45% of frame height at the
+start and 57% at the end. Over the shot the frame reaches, from the plate's centre line (camera looking at
+`(0, 1.0, 0)`): 14.6 degrees left, 14.3 right, 7.1 down, 6.5 up, at up to 87 px per degree.
+
+**Paint the new plate at horizontal fov 32 degrees, vertical fov 16 degrees (2:1), at least 2880 x 1440 px**
+(for example 1440 x 720 generated, then 2x Real-ESRGAN), same camera place and aim. Then set `plateAspect: 2`,
+`plateFov: 16` and delete the padding block in `animeWalk.js`. Guide: `__shot.plateGuide(1440, 16, 2)` with
+`&layout=1` (`tools/shot-guide.mjs` still calls it with the old square defaults).
+Until then the square portrait plate (13.8 degrees) sits in the middle and is padded on all sides with a mirrored,
+darkened copy, labelled `PLACEHOLDER: mirrored plate edge` in the picture. No new plate was generated.
+
+### What still looks off
+
+1. **Left arm (camera side):** at the end of its forward swing the hand still crosses in front of the belly for two
+   drawings (frames 9 to 14). Softer than captured, but it is the least "strong lead" pose in the cycle.
+2. **Right arm:** on its forward swing the elbow stands away from the body (frames 21 to 29). It is the performer's
+   proud carriage; on our slim hero it can read as puffed up.
+3. **Left contact** (frames 15, 45): from this camera both legs line up, so the stride looks narrow there while the
+   right contact looks wide. Geometry of the 3/4 view, not the motion; a camera a little more side-on would even it.
+4. Right step dips more than the left (knee 28 against 15 degrees at the down pose): the performer's own asymmetry,
+   reduced but not removed.
+5. One cycle repeated: every left step is the same drawing set. The clip has more cycles to bake from if it shows.
+6. Hem and hair overlap still read the hips one drawing late, unchanged in strength; never tuned for threes.
+   Sleeves follow the arm rigidly (no cloth table). The cast shadow is still the thin streak (finish job).
+7. Not done: `tools/render.mjs` was not run for this shot (no MP4), and it likely still assumes 1080x1920.
+8. `public/shot/plate-fantasy.jpg` is an untracked file from another job; left alone.
