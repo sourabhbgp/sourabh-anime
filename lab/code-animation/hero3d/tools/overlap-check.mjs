@@ -57,7 +57,7 @@ function reversals(x, dead) {
 
 const { walk, rows } = data, nD = walk.samples.length, hold = walk.hold;
 const bad = [];
-console.log(`walk "${walk.name}": ${nD} drawings a cycle held ${hold}; he is ${data.pxPerM.toFixed(0)} px per metre at the end of the shot\n`);
+console.log(`walk "${walk.name}": ${nD} drawings a cycle held ${hold}; he is ${data.pxPerM.toFixed(0)} px per metre at the start of the shot (his smallest)\n`);
 
 // ---- held drawings are held, frames do not depend on history
 const flat = (r) => [...Object.values(r.tip).flat(), ...r.tee, ...Object.values(r.n).flatMap((m) => m.slice(0, 11))];
@@ -86,7 +86,7 @@ for (const nm of Object.keys(c[0].tip)) {
   const md = [0, 1, 2].map((a) => mean(dirs.map((d) => d[a]))), dev = dirs.map((d) => sub(d, md)), spread = [0, 1, 2].map((a) => p2p(dev.map((d) => d[a]))), main = spread.indexOf(Math.max(...spread));
   const turns = reversals(dev.map((d) => d[main]), spread[main] * 0.08);
   const up = corr(dev.map((d) => d[1]), late); // head rose (late) -> the tip must be left low: negative
-  const tiny = steps.filter((s) => s > 0.01 && s < 0.44).length; // keys are made at 0.5 px of his mean size
+  const tiny = steps.filter((s) => s > 0.01 && s < 0.44).length; // keys are made at 0.5 px of his mean size (300 px per metre): 0.45 px at his smallest. Measured on the head, not on screen
   if (process.argv.includes('--steps')) console.log(nm.padEnd(20), steps.map((x) => x.toFixed(4)).join(' '));
   (fam[g] = fam[g] || []).push({ nm, sw, travel, step: Math.max(...steps), tiny, turns, up, upShare: spread[1] / (spread[main] || 1), L });
 }

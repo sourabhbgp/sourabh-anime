@@ -467,7 +467,9 @@ drawings before each drawing is read, and the answers go in a table. Playback co
 - No clamp any more. Each hair family's biggest clump is set to two thirds of the rulebook's upper limit and the others
   follow by their shape (`spread`), so nothing reaches a limit on twos or threes.
 - The bob is the main driver of every clump; side and fore-aft head moves add 0.45 of their size.
-- **Half-pixel rule:** a clump change smaller than 0.5 px on screen is not drawn; the clump holds its last key. So short
+- **Half-pixel rule:** a clump change smaller than about half a pixel is not drawn; the clump holds its last key. The
+  size is taken at his mean size (300 px per metre), so it is 0.45 px at the start of the shot and 0.55 at the end, and it
+  is measured on the head: the 3/4 view can foreshorten a step further on screen. So short
   side and top clumps are 2 or 3 position keys a step, not a continuous wobble.
 - Sleeves and shorts needed one line each in `src/parts/body.js` and `src/parts/body/legs.js`: they read an optional
   `userData.trail` that only this shot sets. Lab views are unchanged.
@@ -484,12 +486,15 @@ drawings before each drawing is read, and the answers go in a table. Playback co
 9 degrees off the shoulder bone at rest, so a 4.5 degree lag read 1.0). Logged in `RULEBOOK.md`. Limits unchanged.
 `tools/shot-strip.mjs` now also writes `-hair` and `-hem` strips.
 
+Looked at, full size: plain body, hair and hem strips on twos, the hem strip on threes, and the drawings where the cuff
+and shorts lags peak (`j8-peaks-zoom.png`, `j8-threes-zoomA/B.png`): no thigh through the shorts, cuffs stay round the arm.
+
 ### What still looks off
 
 1. **Hair is close to still at this framing.** He is 270 to 330 px per metre, so the rulebook's degrees are 1 to 3 px of
    tip travel (back clumps 3, fringe 2, short side clumps 1). It reads as a slight breathing of the outline, not as
    swinging hair. Bigger needs the rulebook limits raised, or a closer shot: Sourabh's call.
-2. Short side and top clumps move as two keys a step (a 0.7 to 0.9 px pop). At speed this may read as a tick; if so,
+2. Short side and top clumps move as two keys a step (a 0.7 to 0.9 px pop), and not all on the same drawing. No number here can see whether that reads as boil. At speed this may read as a tick; if so,
    hold them fully still (`FAMILY` max 0) rather than make them smaller.
 3. The hem moves as one piece (one bone): lift, shift, turn. No ripple along the hem, and the front hem is not pushed
    by the thigh beyond the skinning that was already there. The rulebook's "shorts hem swings a little past the knee at
