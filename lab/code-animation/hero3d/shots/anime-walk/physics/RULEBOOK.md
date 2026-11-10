@@ -80,6 +80,9 @@ eye, so the bob reads as the whole figure moving. Cloth mesh buzz is not visible
     fail either way (0.55).
   - **S1** changed from a bone angle to the lag column of the walk table, with new limits, once it was clear the slipper
     lag is a mesh bend and no bone carries it. All walks went from fail to pass. How the mesh shows it is S3, not measured.
+  - **K3** (job 8) now reads the sleeve bone against the upper arm, as the rule is worded, not against the shoulder bone.
+    The sleeve bone sits about 9 degrees off the shoulder bone at rest, so a 4.5 degree lag read 1.0 there (a small angle
+    added to a fixed one almost at right angles). A welded sleeve reads 0.0 either way. Limits unchanged.
   - **V6** was information only; after reading job 3b's result it became a rule with a limit of 1 px a frame (a held
     drawing should be held on screen; 1 px is about what the eye resolves at 1080p). The camera-on-ones walks fail it.
 

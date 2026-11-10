@@ -349,8 +349,8 @@ function judge(name, dense, ship) {
     const lg = bestLag(pv, sy, 3);
     add('K2', 'tee hem', 'hem is late: drawings behind the hip move', pf(lg.lag >= 1 && lg.lag <= 2 && Math.abs(lg.c) > 0.5), `${lg.lag} (correlation ${fx(lg.c, 2)})`, '1 to 2');
   } else add('K1', 'tee hem', 'hem lags the hips', 'NOT MEASURED', 'no teeLift bone', '');
-  const sl = ['L', 'R'].map((k) => (s[0].n['sleeveLag' + k] ? p2p(s.map((r) => relRot(r.n['sleeveLag' + k], r.n['shoulder' + k]))) : NaN));
-  add('K3', 'tee sleeves', 'sleeve lags the arm: sleeve bone against the shoulder, degrees peak to peak (L, R)', Number.isFinite(sl[0]) ? pf(sl.every((v) => inR(v, L.sleeveDeg))) : 'NOT MEASURED', sl.map((v) => fx(v)).join(', '), L.sleeveDeg.join(' to '));
+  const sl = ['L', 'R'].map((k) => (s[0].n['sleeveLag' + k] ? p2p(s.map((r) => relRot(r.n['sleeveLag' + k], r.n['upperArm' + k]))) : NaN));
+  add('K3', 'tee sleeves', 'sleeve lags the arm: sleeve bone against the upper arm, degrees peak to peak (L, R)', Number.isFinite(sl[0]) ? pf(sl.every((v) => inR(v, L.sleeveDeg))) : 'NOT MEASURED', sl.map((v) => fx(v)).join(', '), L.sleeveDeg.join(' to '));
   const so = ['L', 'R'].map((k) => (s[0].n['shortsLeg' + k] ? p2p(s.map((r) => relRot(r.n['shortsLeg' + k], r.n['thigh' + k]))) : NaN));
   add('K4', 'shorts hem', 'shorts leg against the thigh, degrees peak to peak (L, R). Bone only: the cloth mesh is not read', 'INFO', so.map((v) => fx(v)).join(', '), 'rulebook: hem trails the thigh a little');
   add('K5', 'tee body, folds', 'cloth surface buzz and fold flicker', 'NOT MEASURED', 'needs pixels, not bones (see tools/cloth-buzz.py)', '');

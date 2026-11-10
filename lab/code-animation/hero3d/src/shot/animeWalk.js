@@ -79,7 +79,6 @@ export function setupAnimeWalk({ hero, scene, camera, renderer, query }) {
   hero.rotation.y = 0;
   let shown = -1, loaded = 0, need = 1;
   const rig = buildRig(hero, { arms: true, legs: true });
-  const hairKeys = makeHairKeys(rig);
 
   // ---- style match to the painted plate (shot level only: the lab views keep the hero as built)
   styleToPlate(hero);
@@ -110,6 +109,8 @@ export function setupAnimeWalk({ hero, scene, camera, renderer, query }) {
     return { D, sample: a, z: startZ + (a - walk.samples[0]) * ds };
   }
   const drawingNo = (D) => { const cyc = Math.floor(D / nD), d = D - cyc * nD; return cyc * walk.M + walk.samples[d]; };
+  // overlap (hair, hem, sleeves, shorts): keyed per drawing from the cycle's own poses. His size on screen sets what is too small to draw.
+  const hairKeys = makeHairKeys(rig, { n: nD, poseAt: (d) => walk.pose(drawingNo(d)), pxPerM: S.h / (2 * Math.tan(S.fov * D2R / 2) * Math.hypot(camSide, S.camZ)) });
 
   // ---- plate: a plane far behind everything, square on the camera's rest direction. Pure rotation and zoom, so it is exact.
   const bgScene = new THREE.Scene();
@@ -198,7 +199,7 @@ export function setupAnimeWalk({ hero, scene, camera, renderer, query }) {
     for (const b of S.blinkAt) { const k = Math.floor((f - b) / 2); if (k >= 0 && k < 3) pose.open = [0.3, 0, 0.45][k]; } // closing, closed, opening
     hero.position.set(0, 0, dr.z);
     rig.apply(pose);
-    hairKeys.apply(pose.root.pos, walk.pose(drawingNo(dr.D - 1)).root.pos, walk.pose(drawingNo(dr.D - 2)).root.pos);
+    hairKeys.apply(dr.D);
     if (other) other.seek(f, query.get('ones') === '1' ? 1 : walk.hold, startZ);
     setCamera((camHeld ? f - (f % walk.hold) : f) / FPS);
     rig.finish(camera, pose);

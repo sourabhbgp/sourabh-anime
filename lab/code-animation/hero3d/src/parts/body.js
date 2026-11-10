@@ -680,6 +680,8 @@ export function buildBody() {
         down = 1 - sstep(0.45, 0.75, angle); upF = sstep(0.85, 1.15, angle);
         a.helper.quaternion.slerpQuaternions(Q1, qa, 0.5);
         a.lag.quaternion.copy(a.up.quaternion);
+        // a shot may key the sleeve end itself (src/shot/hairKeys.js): a rotation in the chest's frame, on top of the arm's
+        if (a.lag.userData.trail) a.lag.quaternion.premultiply(qb.copy(a.sh.quaternion).invert().multiply(a.lag.userData.trail).multiply(a.sh.quaternion));
       }
       top = Math.max(top, raise);
       a.sh.position.y = a.sh0.y + 0.024 * raise;

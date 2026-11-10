@@ -573,6 +573,7 @@ export function buildLowerBody(root, pelvis) {
       const up = sstep(0.2, 1.2, fwd);
       // A lifted tube hangs: it trails the thigh by a few degrees and its bottom wall droops, its top wall rests on the thigh.
       s.leg.quaternion.premultiply(hang.copy(I).slerp(dq.clone().invert(), 0.05 * sstep(0.3, 1.3, fwd)));
+      if (s.leg.userData.trail) s.leg.quaternion.premultiply(s.leg.userData.trail); // a shot may key the tube trailing the thigh (src/shot/hairKeys.js), pelvis frame
       // The hem rides up the thigh as it lifts (cloth pulled over the bent hip, training 51 and 53).
       s.leg.position.copy(s.leg0);
       s.leg.position.y -= 0.006 * up;

@@ -440,3 +440,59 @@ A rebake of the same capture (CMU 35_02, frames 200 to 339), same calm gains and
 2. L1 passes at 9.4 against a limit of 10: thin margin if the stride or timing changes.
 3. Nobody has watched it at speed. No MP4 (`tools/render.mjs` not run).
 4. Wrist travel 16% of height (real about 20 to 35): bigger than before, still on the calm side.
+
+## Job 8 result: overlap on the cleaned walk: hair, tee hem, sleeves, shorts (2026-11-11)
+
+The walk is untouched: nothing in `src/walk/`, the bake, timing, arms or legs changed. Checked: every walk bone, knee, sole
+and screen position of the physics export (dense and shipped, 38,016 bone values) is identical to the export made before this job.
+
+Live: `?shot=anime-walk`. Strips of one cycle in `shots/anime-walk/work/` (gitignored): `j8-plain-hair.png` (4x),
+`j8-plain-hem.png` (3x: hem, cuffs, shorts), `j8-hem-zoom.png`, `j8-plain-body.png`.
+
+### What it does (`src/shot/hairKeys.js`, rewritten; sizes in `OVERLAP` and `FAMILY` at its top)
+
+Still keyed, no simulation, no state. At load every drawing of the cycle is posed once, the body's move between the two
+drawings before each drawing is read, and the answers go in a table. Playback copies the table: same drawings as the body.
+
+| Part | How it answers | Size on twos | Was |
+|---|---|---|---|
+| Fringe | nods one drawing late, slides along the face, never into it | 2.1 to 2.4 degrees | 1.1 to 1.9 |
+| Top | one drawing late | 3.2 to 3.7 | 6.6 to 8.4 |
+| Side | one drawing late, a quarter of it two late | 3.9 to 5.2 | 3.3 to 16.1 |
+| Back | the latest (up to half of it two drawings late), the biggest | 3.8 to 5.3 | 2.2 to 7.5 |
+| Tee hem | lift behind the hips' rise; trails the sway; new: trails the hips' turn | 1.6 cm lift, 1.0 cm side, 1.1 degrees turn | 2.4 cm, 1.6 cm, none |
+| Sleeve ends | new: cuff hangs back toward where the arm was (0.4 of its last move, 0.25 of the one before) | up to 4.5 degrees behind the arm, near 0 at the ends of the swing | welded, 0.0 |
+| Shorts legs | new: tube trails the thigh on the forward swing only, sits on it in stance | up to 1.9 degrees | 0.2 to 0.3 |
+
+- No clamp any more. Each hair family's biggest clump is set to two thirds of the rulebook's upper limit and the others
+  follow by their shape (`spread`), so nothing reaches a limit on twos or threes.
+- The bob is the main driver of every clump; side and fore-aft head moves add 0.45 of their size.
+- **Half-pixel rule:** a clump change smaller than 0.5 px on screen is not drawn; the clump holds its last key. So short
+  side and top clumps are 2 or 3 position keys a step, not a continuous wobble.
+- Sleeves and shorts needed one line each in `src/parts/body.js` and `src/parts/body/legs.js`: they read an optional
+  `userData.trail` that only this shot sets. Lab views are unchanged.
+
+### Checks
+
+| Command | Result |
+|---|---|
+| `node shots/anime-walk/physics/measure.mjs` | **clean (the shot): 59 pass, 0 fail.** clean on threes: 59 / 0. Camera on ones: 58 / 1 (V6, the old camera, by design). old original: 51 / 8 (its own gait rows, plus K3: its arms swing so little that the cuff lag is 1.6 to 2.2 degrees) |
+| `node tools/overlap-check.mjs` (new; also `"&timing=threes"`) | PASS on twos and threes: every offset is behind the body's late move (hair -0.75 or better, hem -1.00, sleeves -0.98, shorts -0.95), hair turns 4 times a cycle (two beats, no extra wobble), no step under half a pixel, a held drawing moves 0 inside its hold, frames asked in reverse order are identical |
+| `node tools/walk-phase.mjs` | PASS, every step contralateral |
+
+`measure.mjs` change: **K3 now reads the sleeve bone against the upper arm**, not the shoulder bone (the sleeve bone sits
+9 degrees off the shoulder bone at rest, so a 4.5 degree lag read 1.0). Logged in `RULEBOOK.md`. Limits unchanged.
+`tools/shot-strip.mjs` now also writes `-hair` and `-hem` strips.
+
+### What still looks off
+
+1. **Hair is close to still at this framing.** He is 270 to 330 px per metre, so the rulebook's degrees are 1 to 3 px of
+   tip travel (back clumps 3, fringe 2, short side clumps 1). It reads as a slight breathing of the outline, not as
+   swinging hair. Bigger needs the rulebook limits raised, or a closer shot: Sourabh's call.
+2. Short side and top clumps move as two keys a step (a 0.7 to 0.9 px pop). At speed this may read as a tick; if so,
+   hold them fully still (`FAMILY` max 0) rather than make them smaller.
+3. The hem moves as one piece (one bone): lift, shift, turn. No ripple along the hem, and the front hem is not pushed
+   by the thigh beyond the skinning that was already there. The rulebook's "shorts hem swings a little past the knee at
+   the end of the forward swing" is not done: the tube only trails.
+4. K1 (1.6 cm) is the bone's number. The lower tee is partly weighted to the thighs, so the drawn hem moves less.
+5. Cloth surface buzz (K5) was not scanned. Nobody has watched it at speed; no MP4.

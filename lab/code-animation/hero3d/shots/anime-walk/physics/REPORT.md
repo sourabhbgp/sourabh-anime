@@ -1,13 +1,13 @@
 # Walk physics report
 
-Made by `shots/anime-walk/physics/measure.mjs` on 2026-11-10 19:50 UTC. Rules and limits: `RULEBOOK.md`.
-Code state: commit 97f58f0 plus the working tree as served by Vite. Walk data (sha1, first 10): walkClean.json 4fc29d776f, walk.json c724422c2a, walkClean.json 4fc29d776f.
+Made by `shots/anime-walk/physics/measure.mjs` on 2026-11-10 20:06 UTC. Rules and limits: `RULEBOOK.md`.
+Code state: commit 390cd60 plus the working tree as served by Vite. Walk data (sha1, first 10): walkClean.json 4fc29d776f, walk.json c724422c2a, walkClean.json 4fc29d776f.
 
 ## clean (CMU 35_02 rebaked, on twos, camera on the drawings: what ?shot=anime-walk plays)
 
 Page: `?shot=anime-walk`. Page says walk "clean", 14 drawings a cycle held 2, camera on the drawings. Dense read: 60 samples a cycle, 1.16 s as performed. Height 1.72 m, leg 0.821 m, his left is +x; L strike at sample 27, R at 57.
 
-**56 pass, 3 fail, 2 not measured, 4 info.**
+**59 pass, 0 fail, 2 not measured, 4 info.**
 
 | Id | Part | Rule | Result | Measured | Limit |
 |---|---|---|---|---|---|
@@ -62,16 +62,16 @@ Page: `?shot=anime-walk`. Page says walk "clean", 14 drawings a cycle held 2, ca
 | T3 | timing | even spacing: biggest / smallest forward gap between drawings | PASS | 1.13 (8.5 to 9.6 cm) | <= 1.6 |
 | V5 | whole body | held drawing stays on its ground spot while the camera moves on ones: slip inside a hold, px | PASS | 0.00 | <= 0.5 |
 | V6 | whole body | a held drawing is held on screen (camera on the drawings): move of the figure in the frame inside a hold, px a frame; and the saw it makes, px peak to peak | PASS | 0.0 px a frame; saw 9.2 (RMS 2.02) | <= 1 px a frame |
-| R-fringe | hair fringe | clump swing against the head, peak to peak, degrees (smallest to biggest of 9) | PASS | 1.1 to 1.9 | 0.5 to 4 |
-| R-top | hair top | clump swing against the head, peak to peak, degrees (smallest to biggest of 5) | **FAIL** | 6.6 to 8.4 | 1 to 6 |
-| R-side | hair side | clump swing against the head, peak to peak, degrees (smallest to biggest of 10) | **FAIL** | 3.3 to 16.1 | 1.5 to 8 |
-| R-back | hair back | clump swing against the head, peak to peak, degrees (smallest to biggest of 6) | PASS | 2.2 to 7.5 | 1.5 to 8 |
-| R5 | hair | fringe moves less than side and back clumps (mean degrees) | PASS | fringe 1.4, side and back 8.4 | fringe < side and back |
-| R6 | hair | hair answers the head late: drawings behind the head bob (mean over moving clumps) | PASS | 1.0 | 1 to 2 |
-| K1 | tee hem | hem lags the hips: lift of the hem bone, cm peak to peak (approximate: bone scale times hem distance) | PASS | 2.4 (scale 0.909 to 1.059, side shift 1.6 cm) | 0.5 to 3 |
+| R-fringe | hair fringe | clump swing against the head, peak to peak, degrees (smallest to biggest of 9) | PASS | 2.1 to 2.4 | 0.5 to 4 |
+| R-top | hair top | clump swing against the head, peak to peak, degrees (smallest to biggest of 5) | PASS | 3.2 to 3.7 | 1 to 6 |
+| R-side | hair side | clump swing against the head, peak to peak, degrees (smallest to biggest of 10) | PASS | 3.9 to 5.2 | 1.5 to 8 |
+| R-back | hair back | clump swing against the head, peak to peak, degrees (smallest to biggest of 6) | PASS | 3.8 to 5.3 | 1.5 to 8 |
+| R5 | hair | fringe moves less than side and back clumps (mean degrees) | PASS | fringe 2.3, side and back 4.4 | fringe < side and back |
+| R6 | hair | hair answers the head late: drawings behind the head bob (mean over moving clumps) | PASS | 1.1 | 1 to 2 |
+| K1 | tee hem | hem lags the hips: lift of the hem bone, cm peak to peak (approximate: bone scale times hem distance) | PASS | 1.6 (scale 0.939 to 1.039, side shift 1.0 cm) | 0.5 to 3 |
 | K2 | tee hem | hem is late: drawings behind the hip move | PASS | 1 (correlation -1.00) | 1 to 2 |
-| K3 | tee sleeves | sleeve lags the arm: sleeve bone against the shoulder, degrees peak to peak (L, R) | **FAIL** | 0.0, 0.0 | 2 to 12 |
-| K4 | shorts hem | shorts leg against the thigh, degrees peak to peak (L, R). Bone only: the cloth mesh is not read | INFO | 0.2, 0.3 | rulebook: hem trails the thigh a little |
+| K3 | tee sleeves | sleeve lags the arm: sleeve bone against the upper arm, degrees peak to peak (L, R) | PASS | 4.4, 4.3 | 2 to 12 |
+| K4 | shorts hem | shorts leg against the thigh, degrees peak to peak (L, R). Bone only: the cloth mesh is not read | INFO | 2.4, 2.5 | rulebook: hem trails the thigh a little |
 | K5 | tee body, folds | cloth surface buzz and fold flicker | NOT MEASURED | needs pixels, not bones (see tools/cloth-buzz.py) |  |
 | S1 | flip-flops | sole hangs off the heel after push off, is back on the foot at the strike and when flat: lag asked for by the walk table, 0 to 1: widest / at strike / flat (L; R) | PASS | 1.00 / 0.00 / 0.01; 1.00 / 0.00 / 0.01 | widest >= 0.5, others <= 0.15 |
 | S2 | flip-flops | widest gap, % of cycle after toe off (L, R) | INFO | 2, 2 | rulebook: at or just after toe off, shut by mid swing |
@@ -81,7 +81,7 @@ Page: `?shot=anime-walk`. Page says walk "clean", 14 drawings a cycle held 2, ca
 
 Page: `?shot=anime-walk&timing=threes`. Page says walk "clean-threes", 10 drawings a cycle held 3, camera on the drawings. Dense read: 60 samples a cycle, 1.16 s as performed. Height 1.72 m, leg 0.821 m, his left is +x; L strike at sample 27, R at 57.
 
-**54 pass, 5 fail, 2 not measured, 4 info.**
+**59 pass, 0 fail, 2 not measured, 4 info.**
 
 | Id | Part | Rule | Result | Measured | Limit |
 |---|---|---|---|---|---|
@@ -136,16 +136,16 @@ Page: `?shot=anime-walk&timing=threes`. Page says walk "clean-threes", 10 drawin
 | T3 | timing | even spacing: biggest / smallest forward gap between drawings | PASS | 1.18 (11.7 to 13.9 cm) | <= 1.6 |
 | V5 | whole body | held drawing stays on its ground spot while the camera moves on ones: slip inside a hold, px | PASS | 0.00 | <= 0.5 |
 | V6 | whole body | a held drawing is held on screen (camera on the drawings): move of the figure in the frame inside a hold, px a frame; and the saw it makes, px peak to peak | PASS | 0.0 px a frame; saw 11.8 (RMS 2.72) | <= 1 px a frame |
-| R-fringe | hair fringe | clump swing against the head, peak to peak, degrees (smallest to biggest of 9) | PASS | 1.4 to 2.6 | 0.5 to 4 |
-| R-top | hair top | clump swing against the head, peak to peak, degrees (smallest to biggest of 5) | **FAIL** | 8.9 to 11.2 | 1 to 6 |
-| R-side | hair side | clump swing against the head, peak to peak, degrees (smallest to biggest of 10) | **FAIL** | 4.5 to 18.3 | 1.5 to 8 |
-| R-back | hair back | clump swing against the head, peak to peak, degrees (smallest to biggest of 6) | **FAIL** | 3.0 to 10.0 | 1.5 to 8 |
-| R5 | hair | fringe moves less than side and back clumps (mean degrees) | PASS | fringe 1.8, side and back 10.4 | fringe < side and back |
-| R6 | hair | hair answers the head late: drawings behind the head bob (mean over moving clumps) | PASS | 1.0 | 1 to 2 |
-| K1 | tee hem | hem lags the hips: lift of the hem bone, cm peak to peak (approximate: bone scale times hem distance) | **FAIL** | 3.2 (scale 0.877 to 1.077, side shift 2.1 cm) | 0.5 to 3 |
+| R-fringe | hair fringe | clump swing against the head, peak to peak, degrees (smallest to biggest of 9) | PASS | 2.2 to 2.6 | 0.5 to 4 |
+| R-top | hair top | clump swing against the head, peak to peak, degrees (smallest to biggest of 5) | PASS | 3.6 to 4.0 | 1 to 6 |
+| R-side | hair side | clump swing against the head, peak to peak, degrees (smallest to biggest of 10) | PASS | 4.2 to 5.2 | 1.5 to 8 |
+| R-back | hair back | clump swing against the head, peak to peak, degrees (smallest to biggest of 6) | PASS | 3.8 to 5.3 | 1.5 to 8 |
+| R5 | hair | fringe moves less than side and back clumps (mean degrees) | PASS | fringe 2.4, side and back 4.7 | fringe < side and back |
+| R6 | hair | hair answers the head late: drawings behind the head bob (mean over moving clumps) | PASS | 1.2 | 1 to 2 |
+| K1 | tee hem | hem lags the hips: lift of the hem bone, cm peak to peak (approximate: bone scale times hem distance) | PASS | 1.6 (scale 0.938 to 1.038, side shift 1.0 cm) | 0.5 to 3 |
 | K2 | tee hem | hem is late: drawings behind the hip move | PASS | 1 (correlation -1.00) | 1 to 2 |
-| K3 | tee sleeves | sleeve lags the arm: sleeve bone against the shoulder, degrees peak to peak (L, R) | **FAIL** | 0.0, 0.0 | 2 to 12 |
-| K4 | shorts hem | shorts leg against the thigh, degrees peak to peak (L, R). Bone only: the cloth mesh is not read | INFO | 0.2, 0.2 | rulebook: hem trails the thigh a little |
+| K3 | tee sleeves | sleeve lags the arm: sleeve bone against the upper arm, degrees peak to peak (L, R) | PASS | 5.5, 5.3 | 2 to 12 |
+| K4 | shorts hem | shorts leg against the thigh, degrees peak to peak (L, R). Bone only: the cloth mesh is not read | INFO | 3.1, 3.3 | rulebook: hem trails the thigh a little |
 | K5 | tee body, folds | cloth surface buzz and fold flicker | NOT MEASURED | needs pixels, not bones (see tools/cloth-buzz.py) |  |
 | S1 | flip-flops | sole hangs off the heel after push off, is back on the foot at the strike and when flat: lag asked for by the walk table, 0 to 1: widest / at strike / flat (L; R) | PASS | 1.00 / 0.00 / 0.01; 1.00 / 0.00 / 0.01 | widest >= 0.5, others <= 0.15 |
 | S2 | flip-flops | widest gap, % of cycle after toe off (L, R) | INFO | 2, 2 | rulebook: at or just after toe off, shut by mid swing |
@@ -155,7 +155,7 @@ Page: `?shot=anime-walk&timing=threes`. Page says walk "clean-threes", 10 drawin
 
 Page: `?shot=anime-walk&cam=ones`. Page says walk "clean", 14 drawings a cycle held 2, camera on ones. Dense read: 60 samples a cycle, 1.16 s as performed. Height 1.72 m, leg 0.821 m, his left is +x; L strike at sample 27, R at 57.
 
-**55 pass, 4 fail, 2 not measured, 4 info.**
+**58 pass, 1 fail, 2 not measured, 4 info.**
 
 | Id | Part | Rule | Result | Measured | Limit |
 |---|---|---|---|---|---|
@@ -210,16 +210,16 @@ Page: `?shot=anime-walk&cam=ones`. Page says walk "clean", 14 drawings a cycle h
 | T3 | timing | even spacing: biggest / smallest forward gap between drawings | PASS | 1.13 (8.5 to 9.6 cm) | <= 1.6 |
 | V5 | whole body | held drawing stays on its ground spot while the camera moves on ones: slip inside a hold, px | PASS | 0.03 | <= 0.5 |
 | V6 | whole body | a held drawing is held on screen (camera on ones): move of the figure in the frame inside a hold, px a frame; and the saw it makes, px peak to peak | **FAIL** | 8.7 px a frame; saw 25.3 (RMS 8.95) | <= 1 px a frame |
-| R-fringe | hair fringe | clump swing against the head, peak to peak, degrees (smallest to biggest of 9) | PASS | 1.1 to 1.9 | 0.5 to 4 |
-| R-top | hair top | clump swing against the head, peak to peak, degrees (smallest to biggest of 5) | **FAIL** | 6.6 to 8.4 | 1 to 6 |
-| R-side | hair side | clump swing against the head, peak to peak, degrees (smallest to biggest of 10) | **FAIL** | 3.3 to 16.1 | 1.5 to 8 |
-| R-back | hair back | clump swing against the head, peak to peak, degrees (smallest to biggest of 6) | PASS | 2.2 to 7.5 | 1.5 to 8 |
-| R5 | hair | fringe moves less than side and back clumps (mean degrees) | PASS | fringe 1.4, side and back 8.4 | fringe < side and back |
-| R6 | hair | hair answers the head late: drawings behind the head bob (mean over moving clumps) | PASS | 1.0 | 1 to 2 |
-| K1 | tee hem | hem lags the hips: lift of the hem bone, cm peak to peak (approximate: bone scale times hem distance) | PASS | 2.4 (scale 0.909 to 1.059, side shift 1.6 cm) | 0.5 to 3 |
+| R-fringe | hair fringe | clump swing against the head, peak to peak, degrees (smallest to biggest of 9) | PASS | 2.1 to 2.4 | 0.5 to 4 |
+| R-top | hair top | clump swing against the head, peak to peak, degrees (smallest to biggest of 5) | PASS | 3.2 to 3.7 | 1 to 6 |
+| R-side | hair side | clump swing against the head, peak to peak, degrees (smallest to biggest of 10) | PASS | 3.9 to 5.2 | 1.5 to 8 |
+| R-back | hair back | clump swing against the head, peak to peak, degrees (smallest to biggest of 6) | PASS | 3.8 to 5.3 | 1.5 to 8 |
+| R5 | hair | fringe moves less than side and back clumps (mean degrees) | PASS | fringe 2.3, side and back 4.4 | fringe < side and back |
+| R6 | hair | hair answers the head late: drawings behind the head bob (mean over moving clumps) | PASS | 1.1 | 1 to 2 |
+| K1 | tee hem | hem lags the hips: lift of the hem bone, cm peak to peak (approximate: bone scale times hem distance) | PASS | 1.6 (scale 0.939 to 1.039, side shift 1.0 cm) | 0.5 to 3 |
 | K2 | tee hem | hem is late: drawings behind the hip move | PASS | 1 (correlation -1.00) | 1 to 2 |
-| K3 | tee sleeves | sleeve lags the arm: sleeve bone against the shoulder, degrees peak to peak (L, R) | **FAIL** | 0.0, 0.0 | 2 to 12 |
-| K4 | shorts hem | shorts leg against the thigh, degrees peak to peak (L, R). Bone only: the cloth mesh is not read | INFO | 0.2, 0.3 | rulebook: hem trails the thigh a little |
+| K3 | tee sleeves | sleeve lags the arm: sleeve bone against the upper arm, degrees peak to peak (L, R) | PASS | 4.4, 4.3 | 2 to 12 |
+| K4 | shorts hem | shorts leg against the thigh, degrees peak to peak (L, R). Bone only: the cloth mesh is not read | INFO | 2.4, 2.5 | rulebook: hem trails the thigh a little |
 | K5 | tee body, folds | cloth surface buzz and fold flicker | NOT MEASURED | needs pixels, not bones (see tools/cloth-buzz.py) |  |
 | S1 | flip-flops | sole hangs off the heel after push off, is back on the foot at the strike and when flat: lag asked for by the walk table, 0 to 1: widest / at strike / flat (L; R) | PASS | 1.00 / 0.00 / 0.01; 1.00 / 0.00 / 0.01 | widest >= 0.5, others <= 0.15 |
 | S2 | flip-flops | widest gap, % of cycle after toe off (L, R) | INFO | 2, 2 | rulebook: at or just after toe off, shut by mid swing |
@@ -229,7 +229,7 @@ Page: `?shot=anime-walk&cam=ones`. Page says walk "clean", 14 drawings a cycle h
 
 Page: `?shot=anime-walk&old=1&cam=ones`. Page says walk "old", 14 drawings a cycle held 2, camera on ones. Dense read: 28 samples a cycle, 1.17 s as performed. Height 1.72 m, leg 0.821 m, his left is +x; L strike at sample 27, R at 13.
 
-**46 pass, 13 fail, 2 not measured, 4 info.**
+**51 pass, 8 fail, 2 not measured, 4 info.**
 
 | Id | Part | Rule | Result | Measured | Limit |
 |---|---|---|---|---|---|
@@ -284,16 +284,16 @@ Page: `?shot=anime-walk&old=1&cam=ones`. Page says walk "old", 14 drawings a cyc
 | T3 | timing | even spacing: biggest / smallest forward gap between drawings | PASS | 1.00 (8.5 to 8.5 cm) | <= 1.6 |
 | V5 | whole body | held drawing stays on its ground spot while the camera moves on ones: slip inside a hold, px | PASS | 0.02 | <= 0.5 |
 | V6 | whole body | a held drawing is held on screen (camera on ones): move of the figure in the frame inside a hold, px a frame; and the saw it makes, px peak to peak | **FAIL** | 7.8 px a frame; saw 26.1 (RMS 8.29) | <= 1 px a frame |
-| R-fringe | hair fringe | clump swing against the head, peak to peak, degrees (smallest to biggest of 9) | **FAIL** | 3.0 to 5.4 | 0.5 to 4 |
-| R-top | hair top | clump swing against the head, peak to peak, degrees (smallest to biggest of 5) | **FAIL** | 17.1 to 18.3 | 1 to 6 |
-| R-side | hair side | clump swing against the head, peak to peak, degrees (smallest to biggest of 10) | **FAIL** | 9.3 to 18.4 | 1.5 to 8 |
-| R-back | hair back | clump swing against the head, peak to peak, degrees (smallest to biggest of 6) | **FAIL** | 6.2 to 18.1 | 1.5 to 8 |
-| R5 | hair | fringe moves less than side and back clumps (mean degrees) | PASS | fringe 3.9, side and back 14.7 | fringe < side and back |
-| R6 | hair | hair answers the head late: drawings behind the head bob (mean over moving clumps) | PASS | 1.0 | 1 to 2 |
-| K1 | tee hem | hem lags the hips: lift of the hem bone, cm peak to peak (approximate: bone scale times hem distance) | **FAIL** | 4.8 (scale 0.840 to 1.160, side shift 1.3 cm) | 0.5 to 3 |
-| K2 | tee hem | hem is late: drawings behind the hip move | PASS | 1 (correlation -0.99) | 1 to 2 |
-| K3 | tee sleeves | sleeve lags the arm: sleeve bone against the shoulder, degrees peak to peak (L, R) | **FAIL** | 0.0, 0.0 | 2 to 12 |
-| K4 | shorts hem | shorts leg against the thigh, degrees peak to peak (L, R). Bone only: the cloth mesh is not read | INFO | 0.3, 0.4 | rulebook: hem trails the thigh a little |
+| R-fringe | hair fringe | clump swing against the head, peak to peak, degrees (smallest to biggest of 9) | PASS | 2.3 to 2.6 | 0.5 to 4 |
+| R-top | hair top | clump swing against the head, peak to peak, degrees (smallest to biggest of 5) | PASS | 3.0 to 4.0 | 1 to 6 |
+| R-side | hair side | clump swing against the head, peak to peak, degrees (smallest to biggest of 10) | PASS | 2.9 to 5.2 | 1.5 to 8 |
+| R-back | hair back | clump swing against the head, peak to peak, degrees (smallest to biggest of 6) | PASS | 3.0 to 4.9 | 1.5 to 8 |
+| R5 | hair | fringe moves less than side and back clumps (mean degrees) | PASS | fringe 2.4, side and back 4.2 | fringe < side and back |
+| R6 | hair | hair answers the head late: drawings behind the head bob (mean over moving clumps) | PASS | 1.2 | 1 to 2 |
+| K1 | tee hem | hem lags the hips: lift of the hem bone, cm peak to peak (approximate: bone scale times hem distance) | PASS | 1.6 (scale 0.954 to 1.061, side shift 1.0 cm) | 0.5 to 3 |
+| K2 | tee hem | hem is late: drawings behind the hip move | PASS | 1 (correlation -1.00) | 1 to 2 |
+| K3 | tee sleeves | sleeve lags the arm: sleeve bone against the upper arm, degrees peak to peak (L, R) | **FAIL** | 2.2, 1.6 | 2 to 12 |
+| K4 | shorts hem | shorts leg against the thigh, degrees peak to peak (L, R). Bone only: the cloth mesh is not read | INFO | 1.9, 2.1 | rulebook: hem trails the thigh a little |
 | K5 | tee body, folds | cloth surface buzz and fold flicker | NOT MEASURED | needs pixels, not bones (see tools/cloth-buzz.py) |  |
 | S1 | flip-flops | sole hangs off the heel after push off, is back on the foot at the strike and when flat: lag asked for by the walk table, 0 to 1: widest / at strike / flat (L; R) | PASS | 1.00 / 0.00 / 0.04; 1.00 / 0.00 / 0.03 | widest >= 0.5, others <= 0.15 |
 | S2 | flip-flops | widest gap, % of cycle after toe off (L, R) | INFO | 4, 4 | rulebook: at or just after toe off, shut by mid swing |
@@ -303,7 +303,7 @@ Page: `?shot=anime-walk&old=1&cam=ones`. Page says walk "old", 14 drawings a cyc
 
 | Walk | Pass | Fail | Not measured | Failed rules |
 |---|---|---|---|---|
-| clean | 56 | 3 | 2 | R-top R-side K3 |
-| cleanthrees | 54 | 5 | 2 | R-top R-side R-back K1 K3 |
-| cleanones | 55 | 4 | 2 | V6 R-top R-side K3 |
-| old | 46 | 13 | 2 | P5 A3 L1 L7 V4 T2 V6 R-fringe R-top R-side R-back K1 K3 |
+| clean | 59 | 0 | 2 | none |
+| cleanthrees | 59 | 0 | 2 | none |
+| cleanones | 58 | 1 | 2 | V6 |
+| old | 51 | 8 | 2 | P5 A3 L1 L7 V4 T2 V6 K3 |

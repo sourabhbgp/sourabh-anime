@@ -1,6 +1,6 @@
 // Contact strips of the anime-walk shot: every drawing (not every frame), cropped around him.
 //   node tools/shot-strip.mjs <name> ["&timing=twos&plain=1&nofinish=1"] [firstDrawing] [count]
-// Writes shots/anime-walk/work/<name>-body.png (whole figure), -feet.png and -hands.png (2x zoom). Labels: frame, sample.
+// Writes shots/anime-walk/work/<name>-body.png (whole figure), -feet.png and -hands.png (2x zoom), -hair.png (4x), -hem.png (3x). Labels: frame, sample.
 import puppeteer from 'puppeteer-core';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -17,7 +17,8 @@ await page.waitForFunction('window.__ready === true && !!window.__seek', { timeo
 const sheets = await page.evaluate(async (first, count) => {
   const sh = window.__shot, hold = sh.walk.hold, frames = window.__clip.frames, src = document.getElementById('c');
   const D = []; for (let d = first; d < Math.min(first + count, Math.ceil(frames / hold)); d++) D.push(d);
-  const kinds = { body: { w: 420, h: 640, cy: 0.9, s: 0.75 }, feet: { w: 300, h: 150, cy: 0.07, s: 2 }, hands: { w: 330, h: 200, cy: 0.86, s: 2 } };
+  const kinds = { body: { w: 420, h: 640, cy: 0.9, s: 0.75 }, feet: { w: 300, h: 150, cy: 0.07, s: 2 }, hands: { w: 330, h: 200, cy: 0.86, s: 2 },
+    hair: { w: 130, h: 120, cy: 1.63, s: 4 }, hem: { w: 250, h: 190, cy: 0.9, s: 3 } }; // overlap: hair clumps; tee hem, cuffs and shorts hem
   const per = 12, rows = Math.ceil(D.length / per), res = {};
   const cv = {};
   for (const [k, c] of Object.entries(kinds)) { const e = document.createElement('canvas'); e.width = Math.min(per, D.length) * c.w * c.s; e.height = rows * (c.h * c.s + 22); const g = e.getContext('2d'); g.fillStyle = '#222'; g.fillRect(0, 0, e.width, e.height); cv[k] = { e, g, c }; }
