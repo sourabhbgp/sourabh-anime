@@ -221,7 +221,6 @@ const dyAt = (i) => DY.baseL * wBase(i) + DY.baseR * (1 - wBase(i)) + DY.L * bum
 const worstIn = (k, test) => { let w = 0, at = 0; for (let i = 0; i < M; i++) if (test(k, i)) { const r = need(k, i, dyAt(i)); if (r > w) { w = r; at = i; } } return { w, at }; };
 const solve = (key, test, limit, ks) => { let a = -0.4, c = 0.4; for (let it = 0; it < 40; it++) { DY[key] = (a + c) / 2; if (Math.max(...ks.map((k) => test(k).w)) > limit) c = DY[key]; else a = DY[key]; } DY[key] = a; };
 solve('baseL', (kk) => { DY.baseR = DY.baseL; return worstIn(kk, midSt); }, RLIM, ['L', 'R']); DY.baseR = DY.baseL; // one base for both sides
-// // per side: the performer dips 2 cm deeper on right steps, which read as a limp
 for (const k of ['L', 'R']) solve(k, (kk) => worstIn(kk, early), RMAX, [k]);
 const straight = { L: worstIn('L', early).at, R: worstIn('R', early).at }; // the first planted sample of each foot
 const dyArr = Array.from({ length: M }, (_, i) => dyAt(i));
