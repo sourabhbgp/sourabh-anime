@@ -27,42 +27,40 @@
   <div id="bar">
     <button id="pp">pause</button><button id="st">step</button>
     <input id="sc" type="range" min="0" max="71" step="1" value="0"><span id="tc"></span>
-    <span>Proud timing:</span><span id="timings"></span>
-    <span>|</span><a id="plain"></a><a id="cam"></a><a id="ones"></a><a id="old"></a><a href="/?shot=anime-walk">shot</a>
+    <span>cleaned walk on:</span><span id="timings"></span>
+    <span>|</span><a id="plain"></a><a id="cam"></a><a id="ones"></a><a href="/?shot=anime-walk">shot</a>
   </div>
   <div id="grid"></div>
   <div id="notice">
     <b>Study only, private page.</b> Benchmark character and her walk: Unity-chan, <b>&copy; Unity Technologies Japan/UCL</b> (Unity-Chan License Terms 2.00).
     She is never used in a published render and her walk is never put on our hero. Shown with flat unlit textures, not her own shader.<br>
-    The Proud walk is adapted from The 100STYLE Dataset, Ian Mason (CC BY 4.0). The old walk is CMU 35_02 (mocap.cs.cmu.edu).<br>
+    Both walks of our hero are CMU 35_02 (CMU Graphics Lab Motion Capture Database, mocap.cs.cmu.edu).<br>
     Checks: <code>node tools/walk-phase.mjs</code> (arms opposite the legs on every step), <code>node tools/walk-calm.mjs</code> (calm head, chest, shoulders; judder).
   </div>
 </div>
 <script>
   // One clock for every panel: each panel is the real shot page (same camera, plate, finish), driven frame by frame from here.
   const q = new URLSearchParams(location.search);
-  const timing = q.get('timing') || 'threes', plain = q.get('plain') === '1', ones = q.get('ones') === '1', old = q.get('old') !== '0', camOnes = q.get('cam') === 'ones';
+  const timing = q.get('timing') || 'twos', plain = q.get('plain') === '1', ones = q.get('ones') === '1', old = q.get('old') !== '0', camOnes = q.get('cam') === 'ones';
   const link = (over) => { const n = new URLSearchParams(q); for (const [k, v] of Object.entries(over)) v === null ? n.delete(k) : n.set(k, v); return '?' + n; };
   const extra = `&embed=1&timing=${timing}` + (plain ? '&plain=1&nofinish=1' : '');
-  const cam = camOnes ? '' : '&cam=held', camNote = camOnes ? 'camera on ones' : 'camera moves with the drawings (no judder)';
+  const cam = camOnes ? '&cam=ones' : '', camNote = camOnes ? 'camera on ones' : 'camera moves with the drawings (no judder)';
   const panels = [
-    { title: 'Old walk cleaned', note: `CMU 35_02 on twos, same posture and hands as before, strike jolt smoothed, ${camNote}`, src: '/?shot=anime-walk&walk=clean' + extra + cam },
-    { title: 'Proud walk fixed', note: `100STYLE Proud, ${timing}, arms now opposite the legs, calmer chest and head, ${camNote}`, src: '/?shot=anime-walk' + extra + cam },
-    { title: 'Unity-chan, her own walk', note: `benchmark, study only. © Unity Technologies Japan/UCL. ${ones ? 'On ones (as authored)' : 'Held like ours'}`, src: '/?shot=anime-walk&actor=unitychan' + extra + (ones ? '&ones=1' : '') },
+    { title: 'Old walk cleaned', note: `the same capture (CMU 35_02): straight knee at the heel strike, fuller arm swing, even steps, ${timing === 'threes' ? 'threes' : 'twos'}, ${camNote}`, src: '/?shot=anime-walk' + extra + cam },
+    { title: 'Old walk, original', note: 'CMU 35_02 on twos, camera on ones: the held figure slides in the frame (the vibration), bent knee at the strike, small arms', src: '/?shot=anime-walk&old=1&cam=ones' + extra },
+    { title: 'Unity-chan, her own walk', note: `benchmark, study only. © Unity Technologies Japan/UCL. ${ones ? 'On ones (as authored)' : 'Held like ours'}`, src: '/?shot=anime-walk&actor=unitychan' + extra + cam + (ones ? '&ones=1' : '') },
   ];
-  if (old) panels.push({ title: 'Old walk as it was', note: 'CMU 35_02 on twos, camera on ones: the figure steps back and forth in the frame (the vibration)', src: '/?shot=anime-walk&old=1' + extra });
   const grid = document.getElementById('grid'), frames = [];
   for (const p of panels) {
     const f = document.createElement('figure');
     f.innerHTML = `<iframe src="${p.src}" title="${p.title}"></iframe><figcaption><b>${p.title}</b> <small>${p.note}</small></figcaption>`;
     grid.append(f); frames.push(f.querySelector('iframe'));
   }
-  document.getElementById('timings').innerHTML = [['threes', 'threes'], ['twos', 'twos'], ['threes6', 'threes slow'], ['twos6', 'twos fast']].map(([n, l]) => `<a class="${n === timing ? 'on' : ''}" href="${link({ timing: n })}">${l}</a>`).join(' ');
+  document.getElementById('timings').innerHTML = [['twos', 'twos'], ['threes', 'threes']].map(([n, l]) => `<a class="${n === timing ? 'on' : ''}" href="${link({ timing: n })}">${l}</a>`).join(' ');
   const set = (id, on, label, over) => { const a = document.getElementById(id); a.textContent = label; a.href = link(over); if (on) a.className = 'on'; };
   set('plain', plain, 'plain ground', { plain: plain ? null : '1' });
   set('cam', camOnes, 'camera on ones', { cam: camOnes ? null : 'ones' });
   set('ones', ones, 'her on ones', { ones: ones ? null : '1' });
-  set('old', old, 'old walk as it was', { old: old ? '0' : null });
 
   const FPS = 24, FRAMES = 72;
   const pp = document.getElementById('pp'), sc = document.getElementById('sc'), tc = document.getElementById('tc');

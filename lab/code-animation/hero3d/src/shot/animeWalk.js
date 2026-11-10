@@ -1,15 +1,14 @@
 // The anime-walk shot (?shot=anime-walk): the hero walks down a lane in 3/4 view, finished as TV anime. Landscape 16:9, walk only.
-// - Drawings, not frames: the baked cycle (tools/mocap/walk-bake-anime.mjs) has M samples; SHOT.timings picks which samples are
+// - The walk is the old walk cleaned (CMU 35_02, tools/mocap/walk-bake-clean.mjs -> src/walk/walkClean.json).
+// - Drawings, not frames: the baked cycle has M samples; SHOT.timings picks which samples are
 //   drawn and how long each is held (twos, threes). Pose AND his place in the world come from the drawing's sample, so a held
 //   drawing stays locked to the ground and the planted foot stays on its spot whatever samples are picked.
-// - Camera (pan, push) on ones. It never translates, so the painted plate, a plane far away, moves exactly as the world does.
-// - ?old=1 plays the walk this replaced (CMU 35_02, src/walk/walk.json) the old way, for the compare page.
-// - ?walk=clean plays that old walk cleaned (src/walk/walkClean.json, tools/mocap/walk-clean.mjs), on twos.
-// - ?cam=held moves the camera on the drawings instead of on ones: the whole picture holds with him, so he does not step
-//   back and forth against the frame (the "vibration": tools/walk-calm.mjs measures it). ?dense=1 draws every sample (measuring).
+// - Camera (pan, push): it never translates, so the painted plate, a plane far away, moves exactly as the world does.
+// - ?old=1 plays the old walk as it was (the same capture, src/walk/walk.json, every second frame), for the compare page.
+// - The camera moves on the drawings, not on ones: the whole picture holds with him, so a held drawing does not slide in the
+//   frame (the "vibration": tools/walk-calm.mjs, rulebook V6). ?cam=ones puts the old camera back. ?dense=1 draws every sample (measuring).
 // - ?actor=unitychan puts the benchmark character on the same path, camera and plate (study only, see refs/LICENCES.md).
 import * as THREE from 'three';
-import newData from '../walk/walkAnime.json';
 import oldData from '../walk/walk.json';
 import cleanData from '../walk/walkClean.json';
 import { buildRig } from '../anim/rig.js';
@@ -36,8 +35,10 @@ function poseFrom(data, i, hand, act) {
 }
 
 /** The walk as a list of drawings over one cycle: samples (rising, may run past M), frames each is held, metres per sample. */
+const OLD_ACT = { lean: 1.5, headYaw: 0, headPitch: -2 }, OLD_HAND = { relaxed: 1 }; // the old walk's own posture and hands, kept on the cleaned walk
 function newWalk(timing) {
-  const d = newData, M = d.M, T = S.timings[timing] || S.timings[S.timing];
+  if (!S.timings[timing]) timing = S.timing;
+  const d = cleanData, M = d.M, T = S.timings[timing];
   const steps = [d.keys.R, d.keys.L]; // the cycle is drawn from the right heel strike
   const samples = [];
   let base = steps[0].strike;
@@ -48,17 +49,17 @@ function newWalk(timing) {
     for (const key of [k.down, k.pass]) {
       const ku = (((key - k.strike) % M) + M) % M / span;
       let best = 1; for (let j = 1; j < n; j++) if (Math.abs(u[j] - ku) < Math.abs(u[best] - ku)) best = j;
-      if (Math.abs(u[best] - ku) < 0.3 / n) u[best] = ku; // only when it is close: uneven gaps between drawings read as a hitch
+      if (Math.abs(u[best] - ku) < 0.12 / n) u[best] = ku; // only when it is very close: uneven gaps between drawings read as a hitch (rulebook T3)
     }
     u.sort((a, b) => a - b);
     for (const x of u) samples.push(base + Math.round(x * span));
     base += span;
   });
-  return { name: timing, M, stride: d.stride, samples, hold: T.hold, pose: (i) => poseFrom(d, ((i % M) + M) % M, S.hand, S), data: d, legs: d.legs };
+  return { name: timing === S.timing ? 'clean' : 'clean-' + timing, M, T: d.T, stride: d.stride, samples, hold: T.hold, pose: (i) => poseFrom(d, ((i % M) + M) % M, OLD_HAND, OLD_ACT), data: d, legs: d.legs };
 }
-function oldWalk(d = oldData, name = 'old', hand = { relaxed: 1 }, act = { lean: 1.5, headYaw: 0, headPitch: -2 }) { // as it was: every second frame of the 28 frame CMU cycle, relaxed hands, the old lean
+function oldWalk(d = oldData, name = 'old', hand = OLD_HAND, act = OLD_ACT) { // as it was: every second frame of the 28 frame CMU cycle, relaxed hands, the old lean
   const M = d.N;
-  return { name, M, stride: d.v * M / d.fps, samples: Array.from({ length: M / 2 }, (_, j) => j * 2), hold: 2, pose: (i) => poseFrom(d, ((i % M) + M) % M, hand, act), data: d, legs: d.legs };
+  return { name, M, T: M / d.fps, stride: d.v * M / d.fps, samples: Array.from({ length: M / 2 }, (_, j) => j * 2), hold: 2, pose: (i) => poseFrom(d, ((i % M) + M) % M, hand, act), data: d, legs: d.legs };
 }
 
 export function setupAnimeWalk({ hero, scene, camera, renderer, query }) {
@@ -68,9 +69,9 @@ export function setupAnimeWalk({ hero, scene, camera, renderer, query }) {
   const shadowView = query.get('shadowview') === '1'; // the shadow matte: red = cast shadow, green = foot contact
   const plain = query.get('plain') === '1'; // flat grey ground instead of the plate: for reading the motion
   const actorName = query.get('actor');
-  const walk = query.get('old') === '1' ? oldWalk() : query.get('walk') === 'clean' ? oldWalk(cleanData, 'clean') : newWalk(query.get('timing') || S.timing);
+  const walk = query.get('old') === '1' ? oldWalk() : newWalk(query.get('timing') || S.timing);
   if (query.get('dense') === '1') { const st = walk.M > 72 ? 2 : 1; walk.samples = Array.from({ length: walk.M / st }, (_, j) => walk.samples[0] + j * st); walk.hold = 1; }
-  const camHeld = query.get('cam') === 'held';
+  const camHeld = query.get('cam') !== 'ones'; // default: the camera moves on the drawings, so a held drawing is held in the frame
   const nD = walk.samples.length, cycleFrames = nD * walk.hold, ds = walk.stride / walk.M, vAvg = walk.stride / (cycleFrames / FPS);
   camera.aspect = S.w / S.h;
   scene.background = null;
@@ -227,7 +228,7 @@ export function setupAnimeWalk({ hero, scene, camera, renderer, query }) {
   window.__clip = { fps: FPS, dur: DUR, frames: FRAMES, walkFrames: FRAMES };
   window.__shot = {
     S, hero, camPos: camPos.toArray(), camAz: camAz / D2R, camSide, toPlate: (x, y, z) => toPlate(new THREE.Vector3(x, y, z)),
-    camMode: camHeld ? 'the drawings' : 'ones', data: walk.data, walk: { name: walk.name, samples: walk.samples, hold: walk.hold, M: walk.M, stride: walk.stride, cycleFrames, v: vAvg },
+    camMode: camHeld ? 'the drawings' : 'ones', data: walk.data, walk: { name: walk.name, T: walk.T, samples: walk.samples, hold: walk.hold, M: walk.M, stride: walk.stride, cycleFrames, v: vAvg },
     drawingAt,
     /** screen position (px, 1920x1080) and world position of the ball and heel points on the sole of foot k: the planted-feet check */
     sole(k) {
@@ -302,9 +303,9 @@ export function setupAnimeWalk({ hero, scene, camera, renderer, query }) {
   const ui = document.createElement('div');
   ui.id = 'animui';
   const cur = walk.name;
-  const tl = (n, label) => `<a class="${cur === n ? 'on' : ''}" href="?shot=anime-walk&timing=${n}">${label}</a>`;
+  const tl = (n, label) => `<a class="${cur === (n === S.timing ? 'clean' : 'clean-' + n) ? 'on' : ''}" href="?shot=anime-walk&timing=${n}">${label}</a>`;
   ui.innerHTML = `<button id="pp">pause</button><button id="st">step</button><input id="sc" type="range" min="0" max="${FRAMES - 1}" step="1" value="0"><span id="tc"></span>`
-    + tl('threes', 'threes') + tl('twos', 'twos') + tl('threes6', 'threes slow') + tl('twos6', 'twos fast')
+    + tl('twos', 'twos') + tl('threes', 'threes') + `<a href="?shot=anime-walk&cam=ones">camera on ones</a>`
     + `<a href="?shot=anime-walk&plain=1&nofinish=1">plain</a><a href="?shot=anime-walk&nofinish=1">no finish</a><a href="/compare.html">compare</a>`;
   document.getElementById('views').after(ui);
   const pp = ui.querySelector('#pp'), sc = ui.querySelector('#sc'), tc = ui.querySelector('#tc');

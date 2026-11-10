@@ -4,13 +4,32 @@ Rule: we copy motion and timing only, never another character's look.
 
 | Item | In this folder | Use |
 |---|---|---|
-| 100STYLE `Proud_FW.bvh` | `100style_Proud_FW.bvh` (unmodified) | **Final render OK**, with a credit (below) |
-| 100STYLE `Dataset_List.csv`, `Frame_Cuts.csv` | yes (unmodified) | Same licence; style text and clean frame ranges |
+| **CMU 35_02** (the walk in use, old and cleaned) | no (`data/cmu/35_02.bvh`, gitignored: the data is never handed out) | **Final render OK**, no credit required (section 0) |
+| 100STYLE `Proud_FW.bvh` and its CSV files | **deleted 2026-11-11** | Dropped by Sourabh; no 100STYLE data is used, so no 100STYLE credit is needed |
 | Unity-chan model and walk | no (stays in `public/refwalk/unitychan/`, gitignored) | **Study only**: private compare page |
 | TV anime clips (sakugabooru) | no (URLs only) | **Study only**: timing, never copied into a render |
 | CMU 91_33, 91_23, 104_44 | no (`data/refmotion/`, gitignored) | Not picked. Licence would allow a render |
 
-## 1. The motion pick: 100STYLE, Proud, forward walk
+## 0. The walk in use: CMU 35_02 (since 2026-11-11)
+
+- Sourabh dropped the 100STYLE Proud walk on 2026-11-11 and kept the old walk. Both walks on the pages (`src/walk/walk.json`,
+  the old walk as it was, and `src/walk/walkClean.json`, the old walk cleaned, `tools/mocap/walk-bake-clean.mjs`) are baked
+  from clip 35_02 of the CMU Graphics Lab Motion Capture Database, in the BVH conversion by Bruce Hahne
+  (`tools/mocap/fetch-cmu.mjs`, mirror github.com/sfd158/cmu-mocap). Full note: `notes/mocap.md`, "Sources and licences".
+- Licence, CMU's home page (http://mocap.cs.cmu.edu/, read 2026-11-04 and again 2026-11-10):
+  > This dataset of motions is free for all uses.
+
+  > This data is free for use in research projects. You may include this data in commercially-sold products, but you may
+  > not resell this data directly, even in converted form. If you publish results obtained using this data, we would
+  > appreciate it if you would send the citation to your published paper to jkh+mocap@cs.cmu.edu, and also would add this
+  > text to your acknowledgments section: The data used in this project was obtained from mocap.cs.cmu.edu. The database
+  > was created with funding from NSF EIA-0196217.
+- **What it asks of us.** Rendered videos are fine, also monetised. No credit is required; the acknowledgement line is a
+  courtesy for published papers (optional in a video description: `Motion data from mocap.cs.cmu.edu`). The motion data
+  itself is never sold or handed out, even converted: the BVH stays out of git (`data/` is gitignored). The baked tables
+  in `src/walk/` are converted data inside this private repo; do not publish them as a pack.
+
+## 1. Dropped: 100STYLE, Proud, forward walk (kept as a record; the files are deleted, no credit is owed)
 
 - Source: Ian Mason, Sebastian Starke, Taku Komura, "Real-Time Style Modelling of Human Locomotion via Feature-Wise
   Transformations and Local Motion Phases" (2022). Dataset page: https://www.ianxmason.com/100style/ .

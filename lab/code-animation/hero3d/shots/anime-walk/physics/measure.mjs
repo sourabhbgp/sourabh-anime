@@ -2,7 +2,7 @@
 // PASS, FAIL, INFO or NOT MEASURED, with the number. Read-only: it loads the live page headless and reads bone matrices.
 //
 //   node shots/anime-walk/physics/measure.mjs                 export + judge the three walks (needs Vite on 5181, already running)
-//   node shots/anime-walk/physics/measure.mjs proud old       only these (names: proud, old, clean, or name=&query, e.g. twos=&timing=twos)
+//   node shots/anime-walk/physics/measure.mjs clean old       only these (names: clean, cleanthrees, cleanones, old, or name=&query, e.g. twos=&timing=twos)
 //   node shots/anime-walk/physics/measure.mjs --from data     judge only, from the JSON already in physics/data/
 //
 // Each walk is read twice: DENSE (&dense=1, every sample of the cycle, no holds) for the gait rules, and SHIPPED (the timing the
@@ -20,8 +20,8 @@ import { fileURLToPath } from 'node:url';
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '../../..');
 const DATA = path.join(HERE, 'data');
-const WALKS = { proud: '', proudheld: '&cam=held', old: '&old=1', clean: '&walk=clean', cleanheld: '&walk=clean&cam=held' };
-const LABEL = { proud: 'Proud (100STYLE, on threes, camera on ones: what ?shot=anime-walk plays)', proudheld: 'Proud, camera on the drawings (?cam=held, the compare page)', old: 'old (CMU 35_02, on twos, camera on ones: the walk Sourabh saw vibrate)', clean: 'clean (job 3b: CMU 35_02 cleaned), camera on ones', cleanheld: 'clean, camera on the drawings (?cam=held, the compare page)' };
+const WALKS = { clean: '', cleanthrees: '&timing=threes', cleanones: '&cam=ones', old: '&old=1&cam=ones' }; // the Proud walk was dropped (2026-11-11)
+const LABEL = { clean: 'clean (CMU 35_02 rebaked, on twos, camera on the drawings: what ?shot=anime-walk plays)', cleanthrees: 'clean on threes', cleanones: 'clean, camera on ones (the old camera)', old: 'old (CMU 35_02 as it was, on twos, camera on ones: the walk Sourabh saw vibrate)' };
 const NODES = ['pelvis', 'chest', 'neck', 'head', 'shoulderL', 'shoulderR', 'upperArmL', 'upperArmR', 'forearmL', 'forearmR', 'handL', 'handR',
   'thighL', 'thighR', 'shinL', 'shinR', 'footL', 'footR', 'footRollL', 'footRollR', 'slipperL', 'slipperR', 'sleeveLagL', 'sleeveLagR', 'shortsLegL', 'shortsLegR', 'teeLift'];
 
@@ -162,7 +162,7 @@ function judge(name, dense, ship) {
   const n = c.length, P = (nm) => c.map((r) => r.n[nm]), col = (nm, i) => c.map((r) => r.n[nm][i]);
   const legLen = len(sub(c[0].n.thighL, c[0].n.shinL)) + len(sub(c[0].n.shinL, c[0].n.footL));
   const H = dense.H || 1.72, cm = 100, pct = (m) => (m / H) * 100;
-  const T = dense.walk.name.startsWith('old') || dense.walk.name.startsWith('clean') ? dense.walk.M / 24 : 1.25; // seconds per cycle as performed
+  const T = dense.walk.T || dense.walk.M / 24; // seconds per cycle as performed (the page gives it)
   const side = Math.sign(mean(col('footL', 0)) - mean(col('footR', 0))) || 1; // +1: his left is +x
   const pctOf = (i) => (((i % n) + n) % n / n) * 100;
   // heel strikes: first stance sample after swing
@@ -396,7 +396,7 @@ const say = (t = '') => { console.log(t); lines.push(t); };
 say('# Walk physics report');
 say();
 say(`Made by \`shots/anime-walk/physics/measure.mjs\` on ${new Date().toISOString().slice(0, 16).replace('T', ' ')} UTC. Rules and limits: \`RULEBOOK.md\`.`);
-say(`Code state: commit ${git('git rev-parse --short HEAD')} plus the working tree as served by Vite. Walk data (sha1, first 10): walkAnime.json ${sha('src/walk/walkAnime.json')}${git('git status --porcelain src/walk/walkAnime.json') ? ' (uncommitted edits by job 3b)' : ''}, walk.json ${sha('src/walk/walk.json')}, walkClean.json ${sha('src/walk/walkClean.json')}.`);
+say(`Code state: commit ${git('git rev-parse --short HEAD')} plus the working tree as served by Vite. Walk data (sha1, first 10): walkClean.json ${sha('src/walk/walkClean.json')}${git('git status --porcelain src/walk/walkClean.json') ? ' (uncommitted edits by job 3b)' : ''}, walk.json ${sha('src/walk/walk.json')}, walkClean.json ${sha('src/walk/walkClean.json')}.`);
 say();
 const summary = [];
 for (const [name, set] of Object.entries(sets)) {

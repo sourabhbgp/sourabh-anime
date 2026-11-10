@@ -1,6 +1,6 @@
 // Calm-body check of the anime-walk shot, on the real rig in Chrome (needs Vite on 5181): how much each body part moves per
 // cycle, and how much of that is shake. A walk moves the legs and swings the arms; head, chest and shoulders stay quiet.
-//   node tools/walk-calm.mjs ["&walk=clean" ...]      default: every walk on the compare page
+//   node tools/walk-calm.mjs ["&timing=threes" ...]      default: the cleaned walk (twos, threes, every sample) and the old walk as it was
 // DATA (per drawing, in his own travelling frame, so the walk forward is taken out):
 //   range  = how far the part travels over one cycle: side / up / forward, cm (rotation: yaw / pitch / roll, degrees)
 //   shake  = RMS of what is left after the part's own smooth path (its first 3 harmonics of the cycle) is taken out, cm or degrees.
@@ -9,15 +9,15 @@
 // PLAYBACK (per frame, on screen at 1920x1080): the hip centre against the camera. A held drawing under a camera that moves on
 //   ones makes the whole figure step back and forth in the frame: judder = RMS of his frame-to-frame screen move about its own
 //   6 frame average, px, and the size of the saw (peak to peak).
-// &dense=1 draws every sample of the table on ones: the data itself, without the choice of drawings. '&old=1' is the old walk as it
-// was shown (camera on ones), kept as the before number.
+// &dense=1 draws every sample of the table on ones: the data itself, without the choice of drawings. '&old=1&cam=ones' is the old
+// walk as it was shown (camera on ones), kept as the before number.
 // Exits 1 if head, chest or shoulders shake more than the limits below, a hand shakes more than 3% of its travel, or a held-camera walk judders.
 import puppeteer from 'puppeteer-core';
 const LIMIT = { cm: 0.25, deg: 0.6 }; // shake allowed on head, chest, shoulders (position cm, rotation degrees)
 const JUDDER = 4; // px RMS allowed with the camera on the drawings (what is left is the walk's own stepping)
 const HAND = 0.03; // hands: shake allowed as a share of their own travel (a swing is not a pure sine, so some is shape)
 const QUIET = ['head', 'chest', 'shoulderL', 'shoulderR', 'headRot', 'chestRot'];
-const list = process.argv.length > 2 ? process.argv.slice(2) : ['&walk=clean&cam=held', '&timing=threes&cam=held', '&timing=twos&cam=held', '&walk=clean&dense=1', '&timing=threes&dense=1', '&old=1'];
+const list = process.argv.length > 2 ? process.argv.slice(2) : ['', '&timing=threes', '&dense=1', '&old=1&cam=ones'];
 const browser = await puppeteer.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: 'new', protocolTimeout: 600000, args: ['--use-angle=metal', '--enable-webgl', '--ignore-gpu-blocklist'] });
 const page = await browser.newPage();
 await page.setViewport({ width: 1920, height: 1080 });
@@ -48,7 +48,7 @@ for (const extra of list) {
     return { rows, walk: sh.walk };
   });
   const { rows, walk } = R, nD = walk.samples.length;
-  const want = /walk=clean/.test(extra) ? 'clean' : /old=1/.test(extra) ? 'old' : null;
+  const want = /old=1/.test(extra) ? 'old' : 'clean';
   if (want && !walk.name.startsWith(want)) { console.log(`FAIL: asked for ${extra}, page played "${walk.name}"`); bad++; continue; }
   // one whole cycle of drawings, on the time grid they are shown on (even holds)
   const draws = rows.filter((r, i) => i === 0 || r.D !== rows[i - 1].D).slice(0, nD);

@@ -5,12 +5,10 @@ export const SHOT = {
   walkFrames: 72,
   // timing: which samples of the baked cycle become drawings, and how many frames each drawing is held.
   // perStep = drawings in the step that starts on the right heel strike, then the left one. ?timing=<name> overrides.
-  timing: 'threes',
+  timing: 'twos',
   timings: {
-    twos: { hold: 2, perStep: [7, 8] },      // 30 frame cycle, the captured tempo (1.25 s)
-    threes: { hold: 3, perStep: [5, 5] },    // 30 frame cycle, 5 drawings a step
-    twos6: { hold: 2, perStep: [6, 6] },     // 24 frame cycle, 1.25 times faster than performed
-    threes6: { hold: 3, perStep: [6, 6] },   // 36 frame cycle, a slower stroll
+    twos: { hold: 2, perStep: [7, 7] },      // 28 frame cycle, the captured tempo (1.16 s), as the old walk was shown
+    threes: { hold: 3, perStep: [5, 5] },    // 30 frame cycle, 5 drawings a step, a touch slower
   },
   startShare: 0.5,     // share of the walk that happens before he reaches the world origin
   // camera: fixed place, 3/4 to his path. It only turns and zooms, on ones. It is DERIVED from the plate (animeWalk.js):

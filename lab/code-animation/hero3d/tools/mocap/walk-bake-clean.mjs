@@ -1,14 +1,16 @@
 #!/usr/bin/env node
-// The anime-walk rebake: one captured gait cycle of 100STYLE Proud_FW (CC BY 4.0, "The 100STYLE Dataset, Ian Mason") on the hero,
-// at full strength -> src/walk/walkAnime.json (adapted material: keep the credit).
-//   node tools/mocap/walk-bake-anime.mjs [firstFrame=636] [lastFrame=840] [cycleIndex=0]
-// Differs from walk-bake.mjs (the old calm CMU walk):
-// - No gains and no low-pass on pelvis, spine, head or arms: the capture as performed. Head is not cancelled, so it bobs and turns.
+// The old walk cleaned: one captured gait cycle of CMU 35_02 (mocap.cs.cmu.edu) on the hero -> src/walk/walkClean.json.
+//   node tools/mocap/walk-bake-clean.mjs [firstFrame] [lastFrame] [cycleIndex=1]
+// Same capture and the same calm character as walk-bake.mjs (src/walk/walk.json, the old walk, kept for the lab views and the
+// compare page), with what the walk physics rulebook asks for (shots/anime-walk/physics/RULEBOOK.md):
+// - Straight front knee at the heel strike: feet and pelvis keep the capture's common frame (walk-bake.mjs centred the feet by
+//   their mean, which put the landing foot too far ahead and bent every knee about 20 degrees), and the pelvis height is solved
+//   so the front leg is at RMAX of its length on the first planted sample. A rear foot that cannot reach lifts its heel more.
+// - A fuller arm swing from the shoulder (SHOULDER_SWING), arms opposite the legs as captured.
 // - M samples per cycle instead of 24 fps frames: the shot picks which samples become drawings (keys) and how long each is held.
 //   Travel is per sample (stride / M), so any choice of drawings keeps the planted foot on its ground spot.
-// - Pelvis height is the capture's, shifted once so the straightest loaded leg sits at RMAX of full length: the front knee is
-//   nearly straight at the heel strike. A rear foot that cannot reach lifts its heel more; a swing foot is pulled in.
-// - Stance feet are still solved from a fixed ground spot (heel pivot, flat, ball pivot), as in walk-bake.mjs.
+// - Stance feet are solved from a fixed ground spot (heel pivot, flat, ball pivot), as in walk-bake.mjs.
+// Checks after every bake: tools/walk-phase.mjs, tools/walk-calm.mjs, tools/shot-feet.mjs, shots/anime-walk/physics/measure.mjs.
 import fs from 'node:fs';
 import * as THREE from 'three';
 import { readBVH, fk } from './bvh.mjs';
@@ -18,8 +20,15 @@ import { ANCHORS } from '../../src/spec.js';
 import { footAnkleHeight, TURN_OUT } from '../../src/parts/body/foot.js';
 import { BALL, GROUND } from '../../src/parts/body/foot/shape.js';
 
-const FILE = 'shots/anime-walk/refs/100style_Proud_FW.bvh';
-const A0 = +(process.argv[2] || 636), A1 = +(process.argv[3] || 840), CYC = +(process.argv[4] || 0);
+const FILE = 'data/cmu/35_02.bvh';
+// joint names of the CMU skeleton (BVH conversion by Bruce Hahne): T pose, y up, facing +z, his left is +x
+const N_ = { hip: 'UpLeg', knee: 'Leg', ankle: 'Foot', toe: 'ToeBase', shoulder: 'Arm', elbow: 'ForeArm', wrist: 'Hand', finger: 'HandIndex1', thumb: 'FingerBase', chest: 'Spine1' };
+// The calm character of the old walk (same gains as walk-bake.mjs, sway a little up for the rulebook's 1.5% of height):
+// share of the capture kept, and the low-pass (Hz) that takes marker noise off pelvis, spine and head. Legs and arms are not gained.
+const K = { sway: 0.6, pelvisYaw: 0.75, pelvisRoll: 0.6, pelvisPitch: 0.5, spine: 0.8, spinePitch: 0.4, head: 0.35 };
+const LP = { turn: 3, pitch: 2.5, height: 5 };
+const KZ = +(process.env.KZ ?? 0.93);             // stride against the capture: the old walk used 0.85; 0.93 gives the bob its 2 cm and still lands on a straight leg
+const FOOT_X = 0.075;        // ankles this far from the centre line (as the old walk: the approved look walks almost on one line)
 const M = 120;               // samples per cycle
 const V = (a) => new THREE.Vector3(...a);
 const LEG = V(ANCHORS.hipL).distanceTo(V(ANCHORS.kneeL)) + V(ANCHORS.kneeL).distanceTo(V(ANCHORS.ankleL));
@@ -32,44 +41,42 @@ const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
 const sstep = (u) => { u = clamp(u, 0, 1); return u * u * (3 - 2 * u); };
 const mean = (a) => a.reduce((s, v) => s + v, 0) / a.length;
 const R2D = 180 / Math.PI;
-// A calm upper body (Sourabh, 2026-11-11): the legs carry the walk and the arms swing; head, chest and shoulders stay quiet.
-// The performer rocks his chest 8.5 degrees fore and aft every step and sways the head 6.4 cm. These gains turn down only that:
-// fore-aft pitch of the pelvis, the world tilt (pitch and roll) of chest and head, side sway. Hip yaw, the chest's counter-turn, bob and legs are as captured.
-// tools/walk-calm.mjs measures the result per body part.
-const CALM = { pelPitch: 0.4, chest: 0.4, head: 0.5, sway: 0.7 };
 
 // ---- source at full rate, only the stretch needed
 const b = readBVH(FILE);
 const J = (n) => b.byName[n];
-const PAD = 40;
-const lo = A0 - PAD, hi = Math.min(b.n - 1, A1 + PAD);
+const A0 = +(process.argv[2] || 0), A1 = +(process.argv[3] || b.n - 1), CYC = +(process.argv[4] || 1);
+const PAD = Math.round(0.67 / b.dt);
+const lo = Math.max(0, A0 - PAD), hi = Math.min(b.n - 1, A1 + PAD);
 const raw = [];
 for (let f = lo; f <= hi; f++) {
   const { P, Q } = fk(b, f);
-  const side = (pre) => ({ a: P[J(pre + 'Ankle')], t: P[J(pre + 'Toe')], S: P[J(pre + 'Shoulder')], E: P[J(pre + 'Elbow')], W: P[J(pre + 'Wrist')], qw: Q[J(pre + 'Wrist')].clone() });
-  raw[f] = { hipL: P[J('LeftHip')], hipR: P[J('RightHip')], kneeL: P[J('LeftKnee')], L: side('Left'), R: side('Right'), qh: Q[J('Hips')].clone(), qc: Q[J('Chest4')].clone(), qd: Q[J('Head')].clone() };
+  const side = (pre) => ({ a: P[J(pre + N_.ankle)], t: P[J(pre + N_.toe)], S: P[J(pre + N_.shoulder)], E: P[J(pre + N_.elbow)], W: P[J(pre + N_.wrist)],
+    fin: P[J(pre + N_.finger)].clone().sub(P[J(pre + N_.wrist)]), thumb: new THREE.Vector3(0, 0, 1).applyQuaternion(Q[J(pre + N_.thumb)]) }); // thumb side from the hand's rotation (T pose: palm down, thumb forward)
+  raw[f] = { hipL: P[J('Left' + N_.hip)], hipR: P[J('Right' + N_.hip)], kneeL: P[J('Left' + N_.knee)], L: side('Left'), R: side('Right'), qh: Q[J('Hips')].clone(), qc: Q[J(N_.chest)].clone(), qd: Q[J('Head')].clone() };
 }
-const legLen = raw[A0].hipL.distanceTo(raw[A0].kneeL) + raw[A0].kneeL.distanceTo(raw[A0].L.a);
-const S = LEG / legLen;
+const legLen = raw[lo].hipL.distanceTo(raw[lo].kneeL) + raw[lo].kneeL.distanceTo(raw[lo].L.a);
+const S = LEG / legLen, SZ = S * KZ; // SZ: every distance along the walk
 const mid = (r) => r.hipL.clone().add(r.hipR).multiplyScalar(0.5);
 
 // left heel strikes in the stretch: the ankle's forward speed falling through 30% of walking speed
 function strikesFor(head, vSrc) {
   const z = (f) => raw[f].L.a.clone().applyQuaternion(head).z;
-  const spd = (f) => (z(Math.min(hi, f + 3)) - z(Math.max(lo, f - 3))) / (6 * b.dt);
+  const w = Math.max(1, Math.round(0.05 / b.dt));
+  const spd = (f) => (z(Math.min(hi, f + w)) - z(Math.max(lo, f - w))) / (2 * w * b.dt);
   const out = [];
-  for (let f = lo + 4; f < hi - 4; f++) if (spd(f) < 0.3 * vSrc && spd(f - 1) >= 0.3 * vSrc && (!out.length || f - out[out.length - 1] > 30)) out.push(f);
+  for (let f = lo + w + 1; f < hi - w - 1; f++) if (spd(f) < 0.3 * vSrc && spd(f - 1) >= 0.3 * vSrc && (!out.length || f - out[out.length - 1] > 0.5 / b.dt)) out.push(f);
   return out;
 }
 const headingOf = (f0, f1) => { const d = mid(raw[f1]).sub(mid(raw[f0])); d.y = 0; const len = d.length(); d.normalize(); return { head: new THREE.Quaternion().setFromUnitVectors(d, new THREE.Vector3(0, 0, 1)), vSrc: len / ((f1 - f0) * b.dt) }; };
-let { head, vSrc } = headingOf(A0, A1);
+let { head, vSrc } = headingOf(Math.round(A0 + (A1 - A0) * 0.15), Math.round(A0 + (A1 - A0) * 0.85));
 const strikes = strikesFor(head, vSrc);
-const f0 = strikes[CYC], f1 = strikes[CYC + 1];
+const f0 = strikes[strikes.length >= 3 ? CYC : 0], f1 = strikes[strikes.length >= 3 ? CYC + 1 : 1];
 if (!f1) throw new Error('no full cycle: strikes ' + strikes);
 ({ head, vSrc } = headingOf(f0, f1)); // heading and speed of this very cycle
 const T = (f1 - f0) * b.dt;
-const stride = S * vSrc * T, ds = stride / M, SR = M / T; // metres per cycle, per sample; samples per second of performance
-console.log(`Proud_FW frames ${f0} to ${f1} (strikes ${strikes}): scale ${S.toFixed(5)}, cycle ${T.toFixed(3)} s, stride ${stride.toFixed(3)} m, captured speed ${(stride / T).toFixed(2)} m/s`);
+const stride = SZ * vSrc * T, ds = stride / M, SR = M / T; // metres per cycle, per sample; samples per second of performance
+console.log(`CMU 35_02 frames ${f0} to ${f1} (strikes ${strikes}): scale ${S.toFixed(5)}, cycle ${T.toFixed(3)} s, stride ${stride.toFixed(3)} m, captured speed ${(stride / T).toFixed(2)} m/s`);
 
 /** Series over the cycle, sample i of M. Periodic: the linear drift is removed and the last CF samples crossfade onto the samples before the cycle. */
 const CF = Math.round(M * 0.2);
@@ -87,30 +94,49 @@ const eul = (q) => new THREE.Euler().setFromQuaternion(q, 'YXZ');
 const hq = (q) => head.clone().multiply(q);
 const demean = (a) => { const m = mean(a); return a.map((x) => x - m); };
 
+// No limp (rulebook L5 to L7): the performer's left and right steps differ (height by a centimetre, 62 against 58 samples, one arm
+// bigger). Every series is made even: each side becomes the mean of itself and the other side's mirror half a cycle away. The walk
+// keeps its shape and loses only the difference between its two steps. EVEN.one(series, sign) for the trunk (sign -1 for what
+// mirrors: side shift, yaw, roll), EVEN.pair(left, right, sign) for limbs.
+const HALF = M / 2;
+const EVEN = {
+  one: (a, sign = 1) => a.map((x, i) => (x + sign * a[(i + HALF) % M]) / 2),
+  pair: (l, r, sign = 1) => [l.map((x, i) => (x + sign * r[(i + HALF) % M]) / 2), r.map((x, i) => (x + sign * l[(i + HALF) % M]) / 2)],
+};
 // ---- pelvis, spine, head: the capture, about its own mean
 const pelZraw = cyc((f) => P3(mid(raw[f])).z - line(f)), pelZm = mean(pelZraw);
-const pelZ = pelZraw.map((z) => S * (z - pelZm));
+const lpw = (a, hz) => lowpass(a, hz, SR, { wrap: true });
+const pelZ = EVEN.one(lpw(pelZraw.map((z) => SZ * (z - pelZm)), LP.turn));
 const pelXraw = cyc((f) => P3(mid(raw[f])).x), pelXm = mean(pelXraw);
-const pelX = pelXraw.map((x) => S * (x - pelXm) * CALM.sway);
-const pelY = cyc((f) => mid(raw[f]).y).map((y) => S * y);
+const pelX = EVEN.one(lpw(pelXraw.map((x) => S * (x - pelXm) * K.sway), LP.turn), -1);
+const pelY = EVEN.one(lpw(cyc((f) => mid(raw[f]).y).map((y) => S * y), LP.height));
 const pel = ['y', 'x', 'z'].map((c) => demean(cyc((f) => eul(hq(raw[f].qh))[c])));
 const sp = ['y', 'x', 'z'].map((c) => demean(cyc((f) => eul(raw[f].qh.clone().invert().multiply(raw[f].qc))[c])));
 const hd = ['y', 'x', 'z'].map((c) => demean(cyc((f) => eul(raw[f].qh.clone().invert().multiply(raw[f].qd))[c])));
-{ // calm upper body: gains on the WORLD tilt of chest and head (pelvis + own), so a hip drop is taken up by the spine, not passed to the head
-  const pP = pel[1].slice(), pR = pel[2];
-  pel[1] = pP.map((x) => x * CALM.pelPitch);
-  sp[1] = sp[1].map((x, i) => CALM.chest * (pP[i] + x) - pel[1][i]);
-  sp[2] = sp[2].map((x, i) => CALM.chest * (pR[i] + x) - pR[i]);
-  hd[1] = hd[1].map((x, i) => CALM.head * (pP[i] + x) - pel[1][i]);
-  hd[2] = hd[2].map((x, i) => CALM.head * (pR[i] + x) - pR[i]);
+{ // the old walk's calm trunk: marker noise low-passed, a share of each turn kept. The head is held steady in the WORLD: it keeps
+  // K.head of its own world motion, whatever the pelvis does (the rig's head angles are in the pelvis frame, so the pelvis is taken out).
+  const P0 = pel.map((a, c) => lpw(a, c === 1 ? LP.pitch : LP.turn)), H0 = hd.map((a) => lpw(a, LP.turn));
+  const g = [K.pelvisYaw, K.pelvisPitch, K.pelvisRoll], gs = [K.spine, K.spinePitch, K.spine];
+  for (const c of [0, 1, 2]) {
+    pel[c] = P0[c].map((x) => x * g[c]);
+    sp[c] = lpw(sp[c], c === 1 ? LP.pitch : LP.turn).map((x) => x * gs[c]);
+    hd[c] = H0[c].map((x, i) => K.head * (P0[c][i] + x) - pel[c][i]);
+    const sg = c === 1 ? 1 : -1; // yaw and roll mirror, pitch does not
+    pel[c] = EVEN.one(pel[c], sg); sp[c] = EVEN.one(sp[c], sg); hd[c] = EVEN.one(hd[c], sg);
+  }
 }
 
 // ---- feet: pitch, stance windows
-const foot = {};
+const foot = {}, ser = {};
 for (const k of ['L', 'R']) {
-  const za = cyc((f) => P3(raw[f][k].a).z - line(f)), zt = cyc((f) => P3(raw[f][k].t).z - line(f)), ya = cyc((f) => raw[f][k].a.y);
-  const xa = cyc((f) => P3(raw[f][k].a).x).map((x) => S * (x - pelXm));
-  const pitch = cyc((f) => { const d = P3(raw[f][k].t).sub(P3(raw[f][k].a)); return Math.atan2(-d.y, d.z); });
+  const xraw = cyc((f) => P3(raw[f][k].a).x).map((x) => S * (x - pelXm));
+  ser[k] = { za: cyc((f) => P3(raw[f][k].a).z - line(f)), zt: cyc((f) => P3(raw[f][k].t).z - line(f)), ya: cyc((f) => raw[f][k].a.y),
+    xa: xraw.map((x) => x - mean(xraw)), pitch: cyc((f) => { const d = P3(raw[f][k].t).sub(P3(raw[f][k].a)); return Math.atan2(-d.y, d.z); }) };
+}
+for (const n of ['za', 'zt', 'ya', 'xa', 'pitch']) [ser.L[n], ser.R[n]] = EVEN.pair(ser.L[n], ser.R[n], n === 'xa' ? -1 : 1);
+for (const k of ['L', 'R']) {
+  const { za, zt, ya, pitch } = ser[k], sideX = k === 'L' ? FOOT_X : -FOOT_X;
+  const xa = ser[k].xa.map((x) => x + sideX); // the capture's side path, about our own stance width
   const vf = vSrc * T / M; // body travel per sample, source units
   const W = Math.round(M / 30);
   const rel = (z, i) => ((z[(i + W) % M] - z[(i + M - W) % M]) / (2 * W) + vf) / vf;
@@ -118,6 +144,7 @@ for (const k of ['L', 'R']) {
   let best = -1, len = 0;
   for (let i = 0; i < M; i++) if (grounded[i] && !grounded[(i + M - 1) % M]) { let l = 0; while (l < M && grounded[(i + l) % M]) l++; if (l > len) { len = l; best = i; } }
   if (best > M / 2 && k === 'L') best -= M; // the left stance starts at the cycle start
+  if (k === 'R' && foot.L) { best = foot.L.s + HALF; len = foot.L.e - foot.L.s + 1; } // even: the right stance is the left one, half a cycle on
   foot[k] = { za, zt, ya, xa, pitch, s: best, e: best + len - 1 };
 }
 const W_ = (i) => ((i % M) + M) % M;
@@ -145,8 +172,8 @@ const stanceAt = (r, n, F, i) => { // foot pose and ankle offset from the pivot 
 for (const k of ['L', 'R']) {
   const F = foot[k], n = F.e - F.s + 1;
   const hz = [], hx = [];
-  for (let i = F.s + Math.round(n * 0.3); i <= F.s + Math.round(n * 0.55); i++) { hz.push(S * F.za[W_(i)] + ds * i); hx.push(F.xa[W_(i)]); }
-  F.zf = mean(hz); F.xf = mean(hx); F.n = n;
+  for (let i = F.s + Math.round(n * 0.3); i <= F.s + Math.round(n * 0.55); i++) { hz.push(SZ * F.za[W_(i)] + ds * i); hx.push(F.xa[W_(i)]); }
+  F.zf = mean(hz); F.xf = k === 'L' ? FOOT_X : -FOOT_X; F.n = n; void hx;
   F.place = (i, r) => { const u = stanceAt(r, n, F, i); return { g: F.zf + u.along * fwd[k][1], x: F.xf + u.along * fwd[k][0], y: u.y, roll: u.r, toe: u.toe, lag: u.lag, st: r < 0 ? 1 : r > 0 ? 3 : 2, i }; };
   const out = new Array(M);
   for (let i = F.s; i <= F.e; i++) out[W_(i)] = F.place(i, F.roll[W_(i)]);
@@ -156,7 +183,7 @@ function swing(k) { // the capture's ankle path, its end errors spread across th
   const F = foot[k], n = F.n, out = F.out;
   const a = out[W_(F.e)], c = out[W_(F.s)];
   const nS = M - n + 1;
-  const capG = (i) => S * F.za[W_(i)] + ds * i, capY = (i) => S * F.ya[W_(i)], capX = (i) => F.xa[W_(i)];
+  const capG = (i) => SZ * F.za[W_(i)] + ds * i, capY = (i) => S * F.ya[W_(i)], capX = (i) => F.xa[W_(i)];
   const d0 = [a.g - capG(F.e), a.y - capY(F.e), a.x - capX(F.e)], d1 = [c.g + stride - capG(F.s + M), c.y - capY(F.s + M), c.x - capX(F.s + M)];
   for (let j = 1; j < nS; j++) {
     const i = F.e + j, u = j / nS, w = sstep(u);
@@ -172,7 +199,7 @@ swing('L'); swing('R');
 // ---- pelvis: capture, then one height shift so the straightest loaded leg is at RMAX
 const hipLocal = { L: V(ANCHORS.hipL).sub(V(ANCHORS.hip)), R: V(ANCHORS.hipR).sub(V(ANCHORS.hip)) };
 const pq = Array.from({ length: M }, (_, i) => new THREE.Quaternion().setFromEuler(new THREE.Euler(pel[1][i], pel[0][i], pel[2][i], 'YXZ')));
-const zShift = S * pelZm; // feet and pelvis keep the capture's common frame: the foot lands as far ahead of the hips as it did
+const zShift = SZ * pelZm; // feet and pelvis keep the capture's common frame: the foot lands as far ahead of the hips as it did
 const hz = (o) => o.g - ds * o.i - zShift;
 const need = (k, i, dy, o = foot[k].out[i]) => { // leg length asked for, as a share of the full leg
   const h = hipLocal[k].clone().applyQuaternion(pq[i]);
@@ -186,15 +213,17 @@ const stanceJ = (k, i) => W_(i - foot[k].s); // samples since this foot was plan
 const early = (k, i) => stanceJ(k, i) < foot[k].n * 0.3;
 const midSt = (k, i) => { const j = stanceJ(k, i), n = foot[k].n; return j >= n * 0.3 && j <= n * 0.5; };
 const BW = Math.round(M * 0.14); // half width of the rise, samples
-const bump = (k, i) => { let j = W_(i - foot[k].s - 1); if (j > M / 2) j -= M; const u = Math.abs(j) / BW; return u >= 1 ? 0 : Math.cos(u * Math.PI / 2) ** 2; };
+const BUMP_LEAD = +(process.env.BL ?? 2); // samples before the plant that the rise peaks: the leg is already straight as the foot comes down (rulebook L1 reads the knee a few samples before the plant)
+const bump = (k, i) => { let j = W_(i - foot[k].s + BUMP_LEAD); if (j > M / 2) j -= M; const u = Math.abs(j) / BW; return u >= 1 ? 0 : Math.cos(u * Math.PI / 2) ** 2; };
 const DY = { baseL: 0, baseR: 0, L: 0, R: 0 };
 const cL = foot.L.s + foot.L.n * 0.4, wBase = (i) => 0.5 + 0.5 * Math.cos(((i - cL) / M) * 2 * Math.PI); // 1 in the middle of the left stance
 const dyAt = (i) => DY.baseL * wBase(i) + DY.baseR * (1 - wBase(i)) + DY.L * bump('L', i) + DY.R * bump('R', i);
 const worstIn = (k, test) => { let w = 0, at = 0; for (let i = 0; i < M; i++) if (test(k, i)) { const r = need(k, i, dyAt(i)); if (r > w) { w = r; at = i; } } return { w, at }; };
 const solve = (key, test, limit, ks) => { let a = -0.4, c = 0.4; for (let it = 0; it < 40; it++) { DY[key] = (a + c) / 2; if (Math.max(...ks.map((k) => test(k).w)) > limit) c = DY[key]; else a = DY[key]; } DY[key] = a; };
-for (let round = 0; round < 6; round++) for (const k of ['L', 'R']) solve('base' + k, (kk) => worstIn(kk, midSt), RLIM, [k]); // per side: the performer dips 2 cm deeper on right steps, which read as a limp
+solve('baseL', (kk) => { DY.baseR = DY.baseL; return worstIn(kk, midSt); }, RLIM, ['L', 'R']); DY.baseR = DY.baseL; // one base for both sides
+// // per side: the performer dips 2 cm deeper on right steps, which read as a limp
 for (const k of ['L', 'R']) solve(k, (kk) => worstIn(kk, early), RMAX, [k]);
-const straight = { L: worstIn('L', early).at, R: worstIn('R', early).at };
+const straight = { L: worstIn('L', early).at, R: worstIn('R', early).at }; // the first planted sample of each foot
 const dyArr = Array.from({ length: M }, (_, i) => dyAt(i));
 // rear foot on its ball that cannot reach: more heel lift. Then the swing is laid again from the new toe-off, and pulled in where needed.
 let lifted = 0, pulled = 0;
@@ -257,7 +286,7 @@ for (let i = -AP; i < M + AP; i++) {
     const one = (f) => {
       const r = raw[f], m = r[k], inv = r.qc.clone().invert();
       const flip = (v) => { v.applyQuaternion(inv); if (k === 'R') v.x = -v.x; return v.normalize(); };
-      return [flip(m.E.clone().sub(m.S)), flip(m.W.clone().sub(m.E)), flip(new THREE.Vector3(k === 'L' ? 1 : -1, 0, 0).applyQuaternion(m.qw)), flip(new THREE.Vector3(0, 0, 1).applyQuaternion(m.qw))];
+      return [flip(m.E.clone().sub(m.S)), flip(m.W.clone().sub(m.E)), flip(m.fin.clone()), flip(m.thumb.clone())];
     };
     const p = one(fa), q = one(fa + 1);
     const [dU, dF, f, a] = p.map((v, j) => v.lerp(q[j], u).normalize());
@@ -267,24 +296,15 @@ for (let i = -AP; i < M + AP; i++) {
 }
 const SH = V(ANCHORS.shoulderL), EL = V(ANCHORS.elbowL), WR = V(ANCHORS.wristL);
 const REST_DU = EL.clone().sub(SH).normalize(), REST_DF = WR.clone().sub(EL).normalize();
-// The one place the capture is turned down (Job 1 flagged it): the performer's "marching" forearm lifts to level across the belly
-// at the end of the forward swing. Elbow bend past ELBOW_KNEE keeps only ELBOW_KEEP of the rest; the swing itself is untouched.
-const ELBOW_KNEE = 25 / R2D, ELBOW_KEEP = 0.3;
-// The performer's arms are NOT contralateral: the whole arm (upper arm, forearm, elbow bend alike) runs about 21 of 75 frames
-// (0.28 cycle) late against the legs, in every straight stretch of the clip, so at each heel strike the hand on the SAME side
-// as the front foot is the forward one (foot-hand correlation +0.2; a normal walk, e.g. CMU 35_02, is -0.99). Measured by
-// tools/walk-phase.mjs on the BVH itself. The arm table is therefore played ARM_SHIFT samples early, as one piece (both arms keep
-// their own relation), which puts the opposite hand forward at the strike. Value picked by sweeping it on the real rig for the
-// most negative foot-hand correlation; tools/walk-phase.mjs fails if any step is same-side again.
-const ARM_SHIFT = +(process.env.ARM_SHIFT ?? 32);
-const EW = 8 / R2D; // the corner is rounded over about this much, so the forearm does not change speed in one sample
-const elbow = (t) => ELBOW_KEEP * t + (1 - ELBOW_KEEP) * -EW * Math.log(Math.exp(-t / EW) + Math.exp(-ELBOW_KNEE / EW));
-// A pendulum from the shoulder (Sourabh, 2026-11-11): the performer holds the upper arm nearly still (elbow travels 9 cm) and pumps
-// the forearm (elbow bend to 81 degrees), which reads as marching. The upper arm's fore-aft swing is widened and the elbow
-// bend turned down further (ELBOW_KNEE, ELBOW_KEEP), so the hand's travel comes from the shoulder.
-const SHOULDER_SWING = 1.8;
+// A fuller, confident swing from the shoulder: the capture's upper arm swings 14 to 16 degrees (timid on a strong lead, and with
+// small hands the trunk's bob reads as the moving thing: rulebook A3, V4). Only the fore-aft part is widened; timing is the capture's.
+// The forearm follows the upper arm a little late and bends a little more at the front of the swing than at the back (rulebook A6, A7:
+// the hand drags and arrives last). The capture's left arm did the reverse (29 degrees in front, 34 behind).
+const FRONT_BEND = 7 / R2D, HAND_LAG = Math.round(M * 0.06);
+const SHOULDER_SWING = +(process.env.SWING ?? 1.9);
+const swingZ = { L: [], R: [] }; let shapeSide = 'L';
 function shape(u) {
-  { const z = REST_DU.z + (u.z - REST_DU.z) * SHOULDER_SWING, r = Math.sqrt((1 - z * z) / (u.x * u.x + u.y * u.y)); u.set(u.x * r, u.y * r, z); }
+  { const z = REST_DU.z + (u.z - REST_DU.z) * SHOULDER_SWING, r = Math.sqrt((1 - z * z) / (u.x * u.x + u.y * u.y)); u.set(u.x * r, u.y * r, z); swingZ[shapeSide].push(clamp((z - REST_DU.z) / 0.25, -1, 1)); }
 }
 const arms = {};
 for (const k of ['L', 'R']) {
@@ -294,22 +314,28 @@ for (const k of ['L', 'R']) {
   m.normalize(); mf.normalize();
   const C = new THREE.Quaternion().setFromUnitVectors(m, REST_DU);
   const g0 = mf.clone().applyQuaternion(C), g1 = g0.clone(); g1.x = REST_DF.x; g1.normalize();
-  const res = solveSide(track, k, { C, Cf: new THREE.Quaternion().setFromUnitVectors(g0, g1), win: AP, shape, rate: SR / 24 }); // rate: the solver's smoothing widths are in 24 fps frames, this track has SR samples a second (Job 3 left them 4 times too narrow: the elbow axis popped where the arm is straight)
+  shapeSide = k;
+  const res = solveSide(track, k, { C, Cf: new THREE.Quaternion().setFromUnitVectors(g0, g1), win: AP, shape, rate: SR / 24 }); // rate: the solver's smoothing widths are in 24 fps frames, this track has SR samples a second
   arms[k] = Array.from({ length: M }, (_, i) => {
     const w = sstep((i - (M - CF)) / CF), A = res[AP + i], B = w > 0 ? res[AP + i - M] : A;
-    return [...A.Fu.clone().slerp(B.Fu, w).toArray(), elbow(A.theta + (B.theta - A.theta) * w), A.twist + (B.twist - A.twist) * w, ...A.wrist.clone().slerp(B.wrist, w).toArray()];
+    const lead = (j) => FRONT_BEND * swingZ[k][clamp(j - HAND_LAG, 0, swingZ[k].length - 1)];
+    return [...A.Fu.clone().slerp(B.Fu, w).toArray(), A.theta + lead(AP + i) + (B.theta + lead(AP + i - M) - A.theta - lead(AP + i)) * w, A.twist + (B.twist - A.twist) * w, ...A.wrist.clone().slerp(B.wrist, w).toArray()];
   });
-  { const src = arms[k]; arms[k] = src.map((_, i) => src[W_(i + ARM_SHIFT)]); } // see ARM_SHIFT
-  const th = arms[k].map((r) => r[4] * R2D);
-  console.log(k, 'elbow bend', Math.min(...th).toFixed(0), 'to', Math.max(...th).toFixed(0), 'degrees');
 }
 
+{ // even arms: each row becomes the mean of itself and the other arm half a cycle away (both tables are in left-arm space)
+  const q = (r, o) => new THREE.Quaternion(r[o], r[o + 1], r[o + 2], r[o + 3]);
+  const mix = (a, b) => [...q(a, 0).slerp(q(b, 0), 0.5).toArray(), (a[4] + b[4]) / 2, (a[5] + b[5]) / 2, ...q(a, 6).slerp(q(b, 6), 0.5).toArray()];
+  const L = arms.L, R = arms.R;
+  arms.L = L.map((r, i) => mix(r, R[(i + HALF) % M])); arms.R = R.map((r, i) => mix(r, L[(i + HALF) % M]));
+  for (const k of ['L', 'R']) { const th = arms[k].map((r) => r[4] * R2D); console.log(k, 'elbow bend', Math.min(...th).toFixed(0), 'to', Math.max(...th).toFixed(0), 'degrees'); }
+}
 const r5 = (rows) => rows.map((r) => r.map((x) => +x.toFixed(5)));
 const out = {
-  source: `100STYLE Proud_FW.bvh frames ${f0} to ${f1}`,
-  credit: 'Walk motion adapted from The 100STYLE Dataset, Ian Mason (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Retargeted to our rig, stance feet solved.',
+  source: `CMU 35_02 frames ${f0} to ${f1}, cleaned (tools/mocap/walk-bake-clean.mjs)`,
+  credit: 'CMU Graphics Lab Motion Capture Database, mocap.cs.cmu.edu (NSF EIA-0196217), not for resale even converted; BVH conversion by Bruce Hahne',
   M, T: +T.toFixed(4), stride: +stride.toFixed(5), keys,
   pelvis: r5(pelvis), body: body.map((r) => r.map((x) => +x.toFixed(3))), arms: { L: r5(arms.L), R: r5(arms.R) }, legs: { L: r5(legs.L), R: r5(legs.R) },
 };
-fs.writeFileSync(process.env.OUT || "src/walk/walkAnime.json", JSON.stringify(out));
-console.log('wrote src/walk/walkAnime.json', (fs.statSync('src/walk/walkAnime.json').size / 1024).toFixed(0), 'KB');
+fs.writeFileSync('src/walk/walkClean.json', JSON.stringify(out));
+console.log('wrote src/walk/walkClean.json', (fs.statSync('src/walk/walkClean.json').size / 1024).toFixed(0), 'KB');

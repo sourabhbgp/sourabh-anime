@@ -1,6 +1,6 @@
 // Arm-leg phase check of the anime-walk shot. A walk is contralateral: left foot forward = RIGHT hand forward.
 //   node tools/walk-phase.mjs            every walk on the real rig in Chrome (needs Vite on 5181), plus the source captures (report only)
-//   node tools/walk-phase.mjs "&timing=twos" | "&walk=old" ...   one walk only
+//   node tools/walk-phase.mjs "&timing=threes" | "&old=1" ...   one walk only ("" is the shot's default, the cleaned walk)
 // Measures, on every drawing of the shot, the forward position (along his walk, relative to the hip centre) of both ankles and
 // both wrists. Reports, per step, which wrist leads at the heel strike and the share of drawings where the arm on the leading
 // leg's side is the forward one. Exits 1 if any step of any walk is same-side.
@@ -62,7 +62,6 @@ export function sourceRows(file, f0, f1, names) {
   }
   return rows;
 }
-const N100 = { hipL: 'LeftHip', hipR: 'RightHip', kneeL: 'LeftKnee', ankleL: 'LeftAnkle', ankleR: 'RightAnkle', wristL: 'LeftWrist', wristR: 'RightWrist' };
 const CMU = [150, 900]; // a straight run of the clip (120 fps)
 const NCMU = { hipL: 'LeftUpLeg', hipR: 'RightUpLeg', kneeL: 'LeftLeg', ankleL: 'LeftFoot', ankleR: 'RightFoot', wristL: 'LeftHand', wristR: 'RightHand' };
 
@@ -82,19 +81,19 @@ async function heroRows(page, extra) {
 if (import.meta.url === `file://${process.argv[1]}`) {
   let bad = 0;
   const only = process.argv[2];
-  if (!only) {
+  // History: the dropped 100STYLE Proud capture scored +0.22 here (same-side arms in the capture itself); CMU 35_02 scores -0.99.
+  if (only === undefined) {
     console.log('--- source captures (FK of the BVH, no rig)');
-    phase(sourceRows('shots/anime-walk/refs/100style_Proud_FW.bvh', 636, 840, N100), '100STYLE Proud_FW frames 636 to 840', { report: true });
     try { phase(sourceRows('data/cmu/35_02.bvh', CMU[0], CMU[1], NCMU), 'CMU 35_02', { report: true }); } catch (e) { console.log('CMU 35_02 source not checked:', e.message.split('\n')[0]); }
   }
   console.log('--- hero as rendered (real rig, every drawing of the shot)');
   const browser = await puppeteer.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: 'new', protocolTimeout: 600000, args: ['--use-angle=metal', '--enable-webgl', '--ignore-gpu-blocklist'] });
   const page = await browser.newPage();
   await page.setViewport({ width: 1920, height: 1080 });
-  const list = only ? [only] : ['&timing=threes', '&timing=twos', '&timing=threes6', '&timing=twos6', '&walk=clean', '&old=1'];
+  const list = only !== undefined ? [only] : ['', '&timing=threes', '&old=1'];
   for (const extra of list) {
     const { name, rows } = await heroRows(page, extra);
-    const want = /walk=clean/.test(extra) ? 'clean' : /old=1/.test(extra) ? 'old' : (extra.match(/timing=(\w+)/) || [])[1];
+    const want = /old=1/.test(extra) ? 'old' : /timing=threes/.test(extra) ? 'clean-threes' : 'clean';
     if (want && name !== want) { console.log(`FAIL: asked for ${extra}, the page played "${name}"`); bad++; continue; }
     bad += phase(rows, `hero ${extra} (walk "${name}")`).bad;
   }
