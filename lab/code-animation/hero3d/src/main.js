@@ -11,8 +11,10 @@ import { ANIM_CLIP } from './anim/clip.js';
 import { HANDS_CLIP } from './anim/handsClip.js';
 import { makeMocapClip } from './mocap/mocapClip.js';
 import { makeWalkClip } from './walk/walkClip.js';
+import { setupAnimeWalk } from './shot/animeWalk.js';
 
 const q = new URLSearchParams(location.search);
+if ((q.get('shot') || '').startsWith('anime-walk')) { q.set('view', 'animewalk'); if (q.get('shot') === 'anime-walk-compare') q.set('compare', '1'); } // the anime-walk shot: src/shot/
 const isBodyMatch = q.get('view') === 'matchbody'; // full body framed like the full-body reference
 const isMatch = q.get('view') === 'match' || isBodyMatch; // round 3: front ortho view framed exactly like the master image
 const wide = q.get('wide') === '1' && !q.has('snap') && !isMatch; // inspection mode: canvas fills the window
@@ -84,12 +86,14 @@ const VIEWS = {
   hands: { pos: [0, 1.33, 3.4], target: [0, 1.27, 0] }, // waist up, wide enough that no hand leaves the frame
   mocap: { pos: [0, 1.33, 3.4], target: [0, 1.27, 0] }, // the same frame, ready-made motion capture (src/mocap/)
   walk: { pos: [3.7, 1.15, 4.3], target: [0, 0.9, 0] }, // src/walk/, ?angle=side|q34|front
+  animewalk: { pos: [3.7, 1.15, 4.3], target: [0, 0.9, 0] }, // src/shot/: the finished anime walk, also ?shot=anime-walk
 };
 const view = VIEWS[q.get('view')] || VIEWS.full;
 if (!isMatch) camera.position.set(...view.pos);
 const controls = new OrbitControls(camera, canvas);
 controls.target.set(...(isMatch ? [camera.position.x, camera.position.y, 0] : view.target));
-const isAnim = ['anim', 'hands', 'mocap', 'walk'].includes(q.get('view'));
+const isShot = q.get('view') === 'animewalk';
+const isAnim = ['anim', 'hands', 'mocap', 'walk', 'animewalk'].includes(q.get('view'));
 if (isMatch || isAnim) controls.enabled = false; // the clip's camera never moves
 controls.enableDamping = true;
 // Keep the camera across Vite's auto-reloads (each saved file reloads the page). Per tab, per view; never in snaps.
@@ -139,7 +143,7 @@ if (isMatch) {
 
 const spin = q.get('spin') === '1';
 const clock = new THREE.Clock();
-const anim = isAnim ? setupAnim({ clip: q.get('view') === 'walk' ? makeWalkClip(q, { scene, camera, renderer, shadow }) : q.get('view') === 'mocap' ? makeMocapClip(q) : q.get('view') === 'hands' ? HANDS_CLIP : ANIM_CLIP, hero, scene, camera, renderer, query: q }) : null;
+const anim = isShot ? setupAnimeWalk({ hero, scene, camera, renderer, query: q }) : isAnim ? setupAnim({ clip: q.get('view') === 'walk' ? makeWalkClip(q, { scene, camera, renderer, shadow }) : q.get('view') === 'mocap' ? makeMocapClip(q) : q.get('view') === 'hands' ? HANDS_CLIP : ANIM_CLIP, hero, scene, camera, renderer, query: q }) : null;
 function frame() {
   if (anim) { anim.tick(); requestAnimationFrame(frame); return; }
   const t = clock.getElapsedTime();
@@ -150,7 +154,7 @@ function frame() {
   requestAnimationFrame(frame);
 }
 frame();
-if (overlay) { const t = overlay.material.map; const done = () => { window.__ready = true; }; t.image && t.image.complete ? done() : (t.onUpdate = done, setTimeout(done, 1500)); } else window.__ready = true;
+if (overlay) { const t = overlay.material.map; const done = () => { window.__ready = true; }; t.image && t.image.complete ? done() : (t.onUpdate = done, setTimeout(done, 1500)); } else if (!isShot) window.__ready = true;
 
 // Live STATUS line (public/status.txt), refreshed every 2 s.
 const st = document.getElementById('status');
