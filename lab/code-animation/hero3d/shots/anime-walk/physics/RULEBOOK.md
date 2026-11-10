@@ -16,36 +16,53 @@ Check a walk against it: `node shots/anime-walk/physics/measure.mjs` (Vite on 51
 2. **Everything works in opposites.** Left leg forward means right arm forward. The hip of the leading leg is forward,
    and the shoulder on that side is back: shoulders turn against the hips, and stay level while the hips drop. (A1, A2, C2, C3, C4)
 3. **A quiet part moves on a smooth wave or not at all.** Up and down has 4 direction changes a cycle, sideways has 2.
-   More changes, or anything left above about 3.5 Hz bigger than half a pixel, is the "whole body vibrates" fault. (V1, V2, V3)
+   More changes, or anything left above about 3.5 Hz bigger than half a pixel, is shake. And a held drawing is held in
+   the frame: if the camera moves while the drawing is held, the whole body vibrates. (V1, V2, V3, V6)
 4. **The contact is clean.** Heel first with the toes up, front knee nearly straight (0 to 10 degrees), then the knee
    gives (10 to 25 degrees, the down pose) and the planted foot never slides. (L1, L2, F1, F2, F5, T2)
 5. **Loose things follow late and small.** Hair clumps, tee hem and sleeves answer the body one drawing late, tips more
    than roots, fringe least (it frames the face). A few degrees, a centimetre or two. Never rigid, never slammed
    against a limit every step. (R-fringe to R6, K1 to K3)
 
-### How the current walks score (2026-11-11, numbers in `REPORT.md`)
+### How the current walks score (2026-11-11, every number in `REPORT.md`)
 
-| Walk | Pass | Fail | Rule 1 trunk quiet | Rule 2 opposites | Rule 3 smooth | Rule 4 contact | Rule 5 overlap |
+65 rows a walk: 59 judged pass or fail, 2 not measurable from bones, 4 information only.
+
+| Walk as played | Pass | Fail | Rule 1 trunk quiet | Rule 2 opposites | Rule 3 smooth, no vibration | Rule 4 contact | Rule 5 overlap |
 |---|---|---|---|---|---|---|---|
-| **Proud** (100STYLE, on threes, the shot's walk, as of commit 84210a8) | 44 | 14 | pass, except side sway just short (1.3%, limit 1.5) and the swing hip does not drop | **FAIL: shoulders turn WITH the hips** (phase 14 degrees, should be 60 to 180) | **FAIL: shoulder turn changes direction 6 times a cycle** | pass at the strike (5 degrees); R knee then gives too much (32) | **FAIL** |
-| **old** (CMU 35_02, on twos) | 46 | 12 | **FAIL: arms too small** (13 to 16 degrees, wrist travel 10% of height), so the head moves over half as much as the hands. Sway just short (1.45%) | pass (phase 169) | pass | **FAIL: bent knee at the strike** (18 and 22 degrees) | **FAIL** |
-| **clean** (job 3b, work in progress) | 46 | 12 | same as old | pass (171) | pass, residue down from 0.12 to 0.08 cm | **FAIL** (20 and 22) | **FAIL** |
+| **Proud**, threes, camera on ones (`?shot=anime-walk` today) | 43 | 16 | Mixed: sway just short (1.3%, limit 1.5), swing hip does not drop, head travel against the hands 0.41 (limit 0.4: on the line, it was 0.39 one bake earlier) | **FAIL: shoulders turn WITH the hips** (phase 14 degrees, limit 60 to 180). Arms pass (-1.00) since job 3b | **FAIL: the held figure moves 8.9 px a frame in the frame** (saw 37 px); shoulder turn changes direction 6 times a cycle | Pass at the strike (5 degrees). R knee then gives too much (32) | **FAIL** |
+| **Proud**, camera on the drawings (`&cam=held`) | 44 | 15 | same | same | Held figure: pass (0.0 px, saw 12 px). Shoulder wobble stays | same | **FAIL** |
+| **old** (CMU 35_02), twos, camera on ones | 46 | 13 | **FAIL: arms too small** (13 to 16 degrees, wrist travel 10% of height): the head moves 0.55 as much as the hands. Sway just short (1.45%) | Pass (phase 169, arms -0.99) | **FAIL: held figure moves 7.8 px a frame** (saw 26 px). Bone paths pass | **FAIL: bent knee at the strike** (18 and 22 degrees) | **FAIL** |
+| **clean** (job 3b), twos, camera on ones | 46 | 13 | same as old | Pass (171) | **FAIL** the same way (7.8 px); bone residue down from 0.12 to 0.08 cm | **FAIL** (20 and 22) | **FAIL** |
+| **clean**, camera on the drawings (`&cam=held`) | 47 | 12 | same as old | Pass | Pass (0.0 px, saw 9 px) | **FAIL** (20 and 22) | **FAIL** |
 
-Rule 5 fails the same way on all three, because the overlap is one shared piece of code (`src/shot/hairKeys.js`):
+The Proud numbers are from job 3b's working tree while it was still being edited (`walkAnime.json` hash in `REPORT.md`);
+rerun after its next commit.
+
+Rule 5 fails the same way on every walk, because the overlap is one shared piece of code (`src/shot/hairKeys.js`):
 top, side and back clumps swing up to 18 degrees and the hem lifts 4.8 cm, both sitting on their clamp (0.16), and the
 sleeve lag bones do not move at all (0.0 degrees).
 
-**What this says about the vibration Sourabh saw on the old walk.** The old walk's bone paths are smooth: residue 0.12 cm
-(under half a pixel), every direction count right. So the shake is not in the trunk's path, and this check says so
-plainly instead of bending a limit until old fails. The measured suspects are (a) hair and hem flipping to their limit
-on every bob, (b) the old walk's weak arms: with hands travelling only 25% of his height and the trunk 13%, nothing
-leads the eye and the bob reads as the whole figure moving, (c) the held figure stepping 26 px against the frame under
-a camera on ones (V6, reported, no limit), and (d) cloth mesh buzz, which bones cannot show (K5, not measured).
+**The vibration Sourabh saw on the old walk.** This check agrees with job 3b's finding (`../NOTES.md`, "The vibration:
+it is playback, not the walk data"). The old walk's bone paths are smooth: residue 0.12 cm (under half a pixel), every
+direction count right, so V1 to V3 pass. What fails is V6: the drawing is held for 2 frames while the camera pans every
+frame, so the whole held figure slides 7.8 px a frame in the frame and jumps back on each new drawing. Every part of the
+body does it together, which is exactly "the full body vibrates". With the camera moved on the drawings it is 0.0 px.
+Two smaller things add to it and stay after that fix: hair and hem flipping to their limit on every bob (rule 5), and
+the old walk's weak arms: with the hands travelling only 25% of his height against the trunk's 13%, nothing leads the
+eye, so the bob reads as the whole figure moving. Cloth mesh buzz is not visible to this check (K5).
 
-**What to fix first, in order:** Proud's shoulders (C2, C3: measured cause: the chest does counter-turn, 7 degrees against the pelvis, but the pelvis
-turns 10, so in the world the shoulders still go 6 degrees with the hips. Turn the chest back about 1.8 times as far, or
-cut the pelvis turn to about 6), hair and hem amounts (cut to a third and stay off the clamp), sleeve lag (wire
-it), Proud's uneven arms (L swing 36 degrees, R 23) and R knee dip (32 degrees).
+**What to fix first, in order:**
+1. Make `cam=held` the shot's default (main's or Sourabh's call, job 3b left it off): V6.
+2. Hair and hem amounts: cut to about a third and stay off the clamp; wire the sleeve lag: rule 5.
+3. Proud's shoulders (C2, C3). Measured cause: the chest already turns against the pelvis (phase 169 degrees between
+   them), but only 7 degrees against the pelvis's 10, so in the world the shoulders still go 6 degrees with the hips.
+   It is a size problem, not a timing one: tried on the measured curves, playing the chest turn earlier (as job 3b did
+   for the arms) makes it worse (phase 9 to 34), while making the chest's counter-turn 2 to 2.5 times bigger with no
+   shift gives phase 111 to 143 and a shoulder turn of 6.5 to 8.6 degrees, inside C1 and C2. Do not shrink the pelvis
+   turn instead: that leaves almost no shoulder turn.
+4. Proud's uneven arms (L swing 35 degrees, R 22: A4, A7) and R knee dip (32 degrees: L2).
+5. If the old or clean walk is the pick: straight knee at the strike (L1, T2) and bigger arms (A3, V4).
 
 ## How to read the tables
 
@@ -55,10 +72,16 @@ it), Proud's uneven arms (L swing 36 degrees, R 23) and R knee dip (32 degrees).
   limit `measure.mjs` uses. Where the two differ the reason is in "Anime style".
 - Amounts are peak to peak over a cycle unless said. % is of his height (1.72 m: 1% = 1.7 cm).
 - Ids (P1, C2...) are the rows of `REPORT.md`.
-- Limits were written from the sources before any walk was measured. Three bugs in the check were fixed after the
-  first run (foot slide across the cycle wrap, toe-out on a walk with no "flat" label, the direction counter). One limit
-  was re-derived, V4 from 0.25 to 0.4, because the first figure was a guess and the sourced numbers give 0.2 to 0.36;
-  nothing changed from fail to pass because of it.
+- Limits were written from the sources before the first run. Changes made after seeing results, in full:
+  - Three bugs in the check itself: foot slide across the cycle wrap, toe-out on a walk with no "flat" label, the
+    direction counter (it returned 0 for everything).
+  - **V4** limit re-derived from 0.25 to 0.4: the first figure was a guess; the sourced numbers give 0.2 to 0.36. This
+    moved Proud from fail to a marginal pass (0.39) on one bake; on the next bake it reads 0.41 and fails. Old and clean
+    fail either way (0.55).
+  - **S1** changed from a bone angle to the lag column of the walk table, with new limits, once it was clear the slipper
+    lag is a mesh bend and no bone carries it. All walks went from fail to pass. How the mesh shows it is S3, not measured.
+  - **V6** was information only; after reading job 3b's result it became a rule with a limit of 1 px a frame (a held
+    drawing should be held on screen; 1 px is about what the eye resolves at 1080p). The camera-on-ones walks fail it.
 
 ## Body
 
@@ -185,9 +208,11 @@ Sound, later: the slap is one soft tick in early swing, not on the heel strike. 
 - **Overlap is keyed, one drawing late.** On threes one drawing is 1/8 s, already a long lag: one drawing for hem and
   short clumps, two for the longest back clumps, never more. Amounts shrink as holds get longer, because each change is
   seen as a jump.
-- **Hold versus camera.** The figure is held for 2 or 3 frames while the camera moves every frame. He must stay on his
-  ground spot during the hold (V5: 0.03 px). The step of the figure against the frame (V6: 26 to 37 px) is the normal
-  look of drawings on threes; judge it by eye at speed.
+- **Hold versus camera.** A held drawing must be held in the frame too. If the camera moves on ones while he is held 2
+  or 3 frames, the whole figure slides in the frame every frame and jumps on each new drawing (V6: 8 to 9 px a frame, a
+  26 to 37 px saw): that reads as the full body vibrating. Move the camera on the drawings (`cam=held`): 0 px, and the
+  feet still stay on their ground spot (V5). The background then steps on twos or threes with him, which is normal for a
+  follow shot. The 9 to 12 px saw that remains is the walk's own stepping from drawing to drawing.
 - **Symmetry.** Real people are uneven; a lead character's cycle is repeated many times, so every unevenness becomes a
   tic. Even out left and right (A4, L6, L7).
 
@@ -196,7 +221,7 @@ Sound, later: the slap is one soft tick in early swing, not on the heel strike. 
 - Read-only. It loads `?shot=anime-walk` headless (plain ground, no finish), seeks every frame, and reads bone world
   matrices through `window.__shot.hero`, plus `__shot.sole`, `.stance`, `.knee`, `.drawingAt`. It edits nothing.
 - Two reads a walk: dense (`&dense=1`, every sample) for the gait rules, shipped timing for drawings, hair and cloth.
-- `node shots/anime-walk/physics/measure.mjs [proud] [old] [clean] [name=&query]`; `--from data` judges saved JSON again.
+- `node shots/anime-walk/physics/measure.mjs [proud] [proudheld] [old] [clean] [cleanheld] [name=&query]`; `--from data` judges saved JSON again.
   Per-frame JSON goes to `physics/data/` (about 0.75 MB a walk, not committed: rerun to rebuild).
 - Signs come from the data (which side is his left, which foot strikes), and height and leg length from the rig.
 - Shake limits differ from `tools/walk-calm.mjs` on purpose (independent check): here the residue above the 4th harmonic

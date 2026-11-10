@@ -7,7 +7,9 @@
 //
 // Each walk is read twice: DENSE (&dense=1, every sample of the cycle, no holds) for the gait rules, and SHIPPED (the timing the
 // shot plays, on threes or twos) for the drawing rules: overlap of hair and cloth, contact drawing, spacing.
-// Every limit below was set from the sources in RULEBOOK.md before any walk was measured. Do not tune a limit to make a walk pass.
+// Limits come from the sources in RULEBOOK.md and were written before the first run, with three changes made after it, all listed
+// in RULEBOOK.md ("How to read the tables"): V4 re-derived, S1 re-based on the walk table, V6 turned from info into a rule.
+// Do not tune a limit to make a walk pass or fail.
 // Own maths on purpose: it does not import tools/walk-calm.mjs or tools/walk-phase.mjs (another job edits those).
 import fs from 'node:fs';
 import path from 'node:path';
@@ -18,8 +20,8 @@ import { fileURLToPath } from 'node:url';
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '../../..');
 const DATA = path.join(HERE, 'data');
-const WALKS = { proud: '', old: '&old=1', clean: '&walk=clean' };
-const LABEL = { proud: 'Proud (100STYLE, shipped timing)', old: 'old (CMU 35_02)', clean: 'clean (job 3b work in progress, CMU 35_02 cleaned)' };
+const WALKS = { proud: '', proudheld: '&cam=held', old: '&old=1', clean: '&walk=clean', cleanheld: '&walk=clean&cam=held' };
+const LABEL = { proud: 'Proud (100STYLE, on threes, camera on ones: what ?shot=anime-walk plays)', proudheld: 'Proud, camera on the drawings (?cam=held, the compare page)', old: 'old (CMU 35_02, on twos, camera on ones: the walk Sourabh saw vibrate)', clean: 'clean (job 3b: CMU 35_02 cleaned), camera on ones', cleanheld: 'clean, camera on the drawings (?cam=held, the compare page)' };
 const NODES = ['pelvis', 'chest', 'neck', 'head', 'shoulderL', 'shoulderR', 'upperArmL', 'upperArmR', 'forearmL', 'forearmR', 'handL', 'handR',
   'thighL', 'thighR', 'shinL', 'shinR', 'footL', 'footR', 'footRollL', 'footRollR', 'slipperL', 'slipperR', 'sleeveLagL', 'sleeveLagR', 'shortsLegL', 'shortsLegR', 'teeLift'];
 
@@ -53,6 +55,7 @@ const L = {
   rev: { bob: 4, sway: 2, rot: 4 }, // direction changes allowed per cycle: a bob has 2 ups and 2 downs, a sway 1 left and 1 right
   quietShare: 0.4, // head travel per cycle against hand travel. Real: head path about 4 x bob + 2 x sway = 25 cm, hand path 2 x (20 to 35% of height) = 70 to 120 cm, so 0.2 to 0.36
   spacing: 1.6, // biggest against smallest forward gap between drawings
+  holdDriftPx: 1, // a held drawing is held on screen: move of the figure in the frame between two frames of one hold, px
   hair: { fringe: [0.5, 4], top: [1, 6], side: [1.5, 8], back: [1.5, 8] }, // clump swing against the head, peak to peak, degrees
   hairLag: [1, 2], // drawings late
   hemCm: [0.5, 3], sleeveDeg: [2, 12], slipperOpen: 0.5, slipperClosed: 0.15, // slipper: lag value of the walk table, 0 = on the foot, 1 = hanging
@@ -91,7 +94,7 @@ async function exportWalk(page, query) {
       r.gpx = sh.ground(0, z0).map(r5); // his ground spot on screen
       rows.push(r);
     }
-    return { walk: sh.walk, H: sh.S && sh.S.H, rows };
+    return { walk: sh.walk, H: sh.S && sh.S.H, camMode: sh.camMode || 'ones', rows };
   }, NODES);
 }
 
@@ -314,8 +317,9 @@ function judge(name, dense, ship) {
   const rowsS = ship.rows, rel = rowsS.map((r) => r.px[0] - r.gpx[0]);
   let slip = 0; for (let i = 1; i < rowsS.length; i++) if (rowsS[i].D === rowsS[i - 1].D) slip = Math.max(slip, Math.abs(rel[i] - rel[i - 1]));
   add('V5', 'whole body', 'held drawing stays on its ground spot while the camera moves on ones: slip inside a hold, px', pf(slip <= 0.5), fx(slip, 2), '<= 0.5');
+  let drift = 0; for (let i = 1; i < rowsS.length; i++) if (rowsS[i].D === rowsS[i - 1].D) drift = Math.max(drift, Math.hypot(rowsS[i].px[0] - rowsS[i - 1].px[0], rowsS[i].px[1] - rowsS[i - 1].px[1]));
   const dx = rowsS.slice(1).map((r, i) => r.px[0] - rowsS[i].px[0]), dev = dx.map((v, i) => { const a = Math.max(0, i - 3), w = dx.slice(a, Math.min(dx.length, a + 6)); return v - mean(w); });
-  add('V6', 'whole body', 'figure against the frame edge: step of the held figure under the moving camera, px peak to peak', 'INFO', `${fx(p2p(dev))} (RMS ${fx(rms(dev), 2)})`, 'no source limit; judge by eye at speed');
+  add('V6', 'whole body', `a held drawing is held on screen (camera on ${ship.camMode || 'ones'}): move of the figure in the frame inside a hold, px a frame; and the saw it makes, px peak to peak`, pf(drift <= L.holdDriftPx), `${fx(drift)} px a frame; saw ${fx(p2p(dev))} (RMS ${fx(rms(dev), 2)})`, `<= ${L.holdDriftPx} px a frame`);
 
   // ---- hair (shipped timing: the overlap is keyed per drawing)
   const headS = s.map((r) => r.n.head), hyS = headS.map((h) => h[1]), vel = hyS.map((v, i) => v - hyS[(i + m - 1) % m]);
@@ -401,7 +405,7 @@ for (const [name, set] of Object.entries(sets)) {
   summary.push({ name, pass: cnt('PASS'), fail: cnt('FAIL'), nm: cnt('NOT MEASURED'), fails: out.filter((r) => r.verdict === 'FAIL').map((r) => r.id) });
   say(`## ${LABEL[name] || name}`);
   say();
-  say(`Page: \`?shot=anime-walk${set.query}\`. Page says walk "${set.ship.walk.name}", ${set.ship.walk.samples.length} drawings a cycle held ${set.ship.walk.hold}. Dense read: ${info.n} samples a cycle, ${fx(info.T, 2)} s as performed. Height ${info.H} m, leg ${fx(info.legLen, 3)} m, his left is ${info.side > 0 ? '+x' : '-x'}; L strike at sample ${info.strike && info.strike.L}, R at ${info.strike && info.strike.R}.`);
+  say(`Page: \`?shot=anime-walk${set.query}\`. Page says walk "${set.ship.walk.name}", ${set.ship.walk.samples.length} drawings a cycle held ${set.ship.walk.hold}, camera on ${set.ship.camMode || 'ones'}. Dense read: ${info.n} samples a cycle, ${fx(info.T, 2)} s as performed. Height ${info.H} m, leg ${fx(info.legLen, 3)} m, his left is ${info.side > 0 ? '+x' : '-x'}; L strike at sample ${info.strike && info.strike.L}, R at ${info.strike && info.strike.R}.`);
   say();
   say(`**${cnt('PASS')} pass, ${cnt('FAIL')} fail, ${cnt('NOT MEASURED')} not measured, ${cnt('INFO')} info.**`);
   say();
