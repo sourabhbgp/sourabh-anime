@@ -13,22 +13,40 @@ export const SHOT = {
     threes6: { hold: 3, perStep: [6, 6] },   // 36 frame cycle, a slower stroll
   },
   startShare: 0.5,     // share of the walk that happens before he reaches the world origin
-  // camera: fixed place, long lens, 3/4 to his path. It only turns and zooms. fov is vertical: he fills about half the frame height.
-  camDist: 15, camAz: 35, camH: 1.2,
-  fov: 13.4, fovEnd: 12.4,
-  lookH: 0.9, lookHEnd: 0.95,
-  lead: 0.45, leadEnd: -0.1, // the look-at point runs ahead of him at the start, he catches it up
-  // plate: painted from the layout guide (?shot=anime-walk&layout=1). PLACEHOLDER for landscape: the square portrait plate,
-  // its sides padded with a mirrored, darkened copy. The plate the landscape shot needs is in NOTES.md (Job 3).
-  plate: '/shot/plate.jpg', plateAspect: 1, plateFov: 13.8, plateLookH: 1.0, plateLookZ: 0,
-  wallX: 3.2,
-  // light: from picture left, high, a little in front of him (world; he walks along +z, camera on his +x side)
-  light: [-0.42, 0.74, 0.52],
+  // camera: fixed place, 3/4 to his path. It only turns and zooms, on ones. It is DERIVED from the plate (animeWalk.js):
+  // the path's two edges meet on the horizon at plate x = pathVP, so that is the vanishing point of his walk line; the
+  // angle between the plate's axis and his path is atan((pathVP - plateW / 2) / plateFocal), and the slope of the path's
+  // centre line on the plate fixes side distance = camH * cos(angle) / pathSlope. Free numbers: plateFocal, camH, camZ.
+  camH: 1.4, camZ: 9.2,   // eye height; how far down his line (+z, ahead of him) the camera stands
+  fov: 17.3, fovEnd: 16.7, // vertical. 17.3 shows the plate 1:1 (1080 of its rows); he is 44% of the frame at the start, 53% at the end
+  lookH: 1.02, lookHEnd: 1.0,
+  lead: 0.5, leadEnd: -0.15, // the look-at point runs ahead of him at the start, he catches it up
+  // plate: painted fantasy village (Job 4), 2:1. Numbers in plate pixels, y from the top (JOB4.md).
+  plate: '/shot/plate-fantasy.jpg', plateRev: 5, plateW: 4096, plateH: 2048,
+  plateFocal: 3547,   // px: the full plate read as 60 degrees wide (a judgement, the plate was not drawn from a 3D guide)
+  plateHorizon: 1122, // the plate is shifted, not pitched, so this row sits at eye height
+  pathVP: 5960,       // where the path's far and near edges meet (on the horizon row)
+  pathSlope: 0.126,   // centre line of the path: px down per px left of pathVP
+  wallX: 3.2,         // layout guide only
+  // light. The plate's sun is upper left and a little BEHIND the scene. Two directions (world; he walks along +z):
+  // castShear: his cast shadow, laid in as a compositor does: a point H px above the ground line lands H * [x, y] px to the
+  //   right and down. Measured off the plate's own well and tree shadows (they fall right, a little toward the camera).
+  // light: the cel key. A cheat, as in TV anime: the same sun brought round to his front-left so the face stays lit.
+  castShear: [0.66, 0.2],
+  light: [-0.2, 0.62, 0.76],
   // acting: chest up, head level, hands closed loosely (a strong lead, never slumped)
   lean: -2.5, headYaw: 0, headPitch: 1.5, gazeX: 0, brow: -0.0006, browBend: 0, blinkAt: [40],
   hand: { fist: 0.6 },
-  // finish
-  shadowCol: [0.62, 0.60, 0.74], shadowAmt: 0.85,
-  rimCol: [1.0, 0.93, 0.78], rimAmt: 0.55, rimDir: [-2.2, -1.6],
-  charTint: [1.0, 0.985, 0.96], diffusion: 0.22, grain: 0.035, vignette: 0.18,
+  // finish. Colours are display values. Everything here was sampled from the plate (NOTES.md, Job 5).
+  shadowCol: [0.50, 0.50, 0.82], shadowAmt: 0.8,   // cast shadow: the plate's violet, mixed in (grass 200,210,127 -> 141,147,177)
+  contactAmt: 0.55,                                  // the tight dark under each planted foot
+  shadowBlur: 1.2,
+  rimCol: [1.0, 0.94, 0.80], rimAmt: 0.5, rimDir: [-2.0, -1.4],
+  charTint: [1.0, 0.975, 0.93],                      // warm evening key on the lit tones
+  charLift: [0.60, 0.58, 0.80], charLiftAmt: 0.28,   // the plate has no near-black (darkest about 85,85,110): his darks lift toward its violet air
+  ink: 0.62,                                         // line weight against the lab default (1 = as built)
+  celShade: [0.80, 0.72, 0.92],                      // shadow tone = lit tone times this (the plate's violet shade), blended with the built shadow
+  celShadeMix: 0.8,
+  teeCel: 0.3,                                      // the tee gets a form shadow on the side away from the key (as built it is always lit, with painted folds)
+  diffusion: 0.16, grain: 0.02, vignette: 0.12,
 };

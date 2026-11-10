@@ -279,3 +279,64 @@ darkened copy, labelled `PLACEHOLDER: mirrored plate edge` in the picture. No ne
    Sleeves follow the arm rigidly (no cloth table). The cast shadow is still the thin streak (finish job).
 7. Not done: `tools/render.mjs` was not run for this shot (no MP4), and it likely still assumes 1080x1920.
 8. `public/shot/plate-fantasy.jpg` is an untracked file from another job; left alone.
+
+## Job 5 result: fantasy plate wired in, hero matched to it (2026-11-11)
+
+Live: `?shot=anime-walk` (new link-free flag `&shadowview=1` shows the shadow matte: red cast, green contact).
+Pictures in `shots/anime-walk/work/` (gitignored): `j5-before-after.png` (frame 36, old on top), `j5-d-f000/036/069.png`,
+`j5-d-side.png` (him beside the red cottage, full size), `j5-d-zoom.png` (2x), `j5-strip.png` (12 drawings),
+`j5-before-crop.png` (old hero, 2x).
+
+### Plate and camera
+
+- `plate-fantasy.jpg` replaces the square plate; the mirrored padding and its label are deleted.
+- **The camera is derived from the plate, not eyeballed.** The path's far and near edges (JOB4 numbers) meet at plate
+  x 5960, y 1123: on the horizon, so the path is a true straight ground strip and that point is the vanishing point of
+  his walk line. With the plate read as 60 degrees wide (focal 3547 px): plate axis 47.8 degrees off his path, camera
+  7.46 m to his side (eye height 1.4 m times cos / centre-line slope 0.126), 9.2 m down his line. The plate is shifted
+  (horizon row 1122 at eye height), never pitched. All in `shotSpec.js`; free numbers are `plateFocal`, `camH`, `camZ`.
+- Lens 17.3 to 16.7 degrees vertical: the plate is shown about 1:1. He is 44% of the frame height at the start, 53% at
+  the end (he comes toward the camera), camera pans with him on ones.
+- **Check** `node tools/shot-path.mjs`: 57 planted sole points on 24 drawings, 0 off the path, nearest 165 plate px from
+  an edge. Frame reaches plate x 1355 to 3881, y 653 to 1826: inside the plate, the sun glow (x under 200) never shows.
+- **Scale, honest:** he is 476 to 575 plate px tall, a cottage door is about 140 px. That fits him standing about 4 times
+  nearer than the cottages. The plate's own cottages disagree with its path (their feet sit 28 px under the horizon,
+  which would need an eye height near 0.4 m), so doors cannot be matched exactly; feet on the path and half the frame won.
+
+### Style match (all at shot level, `styleToPlate()` in `animeWalk.js`; the lab views keep the hero as built)
+
+Measured on the plate: darkest values about (85, 85, 110), no near-black; lines mid brown or violet (105, 85, 85);
+shadow on grass (200, 210, 127) to (141, 147, 177), a violet mix, not a multiply.
+
+- **Lines removed:** tee fold ink, hem stitch, cuff ribs, sleeve fold, elbow tick, armpit folds, 7 of the 11 painted tee
+  folds (kept: the long fall from each shoulder, front and back), calf, tendon and Achilles lines on the legs (kept: knee
+  arc, ankle bones), all thin ink on the shorts (stitch, pockets, fly, seams; the fold shapes stay as the shadow tone).
+- **Ink:** 0.62 of the lab weight, colour follows the fill: navy on the tee, brown on skin, blue-grey on hair, never
+  black. Face ink is untouched (master face locked).
+- **Tones:** two per part. Shadow tone = lit tone times the plate's violet shade (0.80, 0.72, 0.92), 80% mixed in. The tee
+  now takes a form shadow on the side away from the key (it was always lit with painted folds).
+- **Light:** two directions, on purpose. The plate's sun is upper left and a little behind; used as the cel key it would
+  put his face in shadow. Cel key = the same sun cheated to his front-left (`light`). Cast shadow follows the plate.
+- **Grade:** warm tint on his lit tones, his darks lifted 28% toward the plate's violet air, warm rim on the sun side;
+  diffusion, grain and vignette lowered and shared by both layers.
+
+### Shadows
+
+- **Old detached streak, cause found:** the flattening matrix had a zero y row, so it could not be inverted; skinned
+  meshes (tee, arms, legs) collapsed and only the head and hair cast a shadow, far from the feet.
+- A true ground projection from 1.4 m eye height is a hairline, while the plate paints shadows with body. So the cast
+  shadow is now laid in as a compositor does (`post.js`): his own silhouette sheared right and down from the ground line
+  through both feet (`castShear`), in the plate's violet. A lifted foot's shadow leaves the foot, a planted one touches.
+- Contact patch under each planted foot, own strength (`contactAmt`).
+
+### What still does not match (score 6.5 / 10)
+
+1. Value and saturation: his navy, black shorts and hair are still the darkest, most saturated things in the frame. More
+   lift would start to change the locked outfit colours; that is Sourabh's call.
+2. Edge quality: the plate is a soft 2.3x upscale with pale brown lines round every shape; he is crisp vector-clean.
+   Diffusion hides some of it. A plate drawn at full size, or a slight soften on him, would close it.
+3. Hair is one flat dark shape (no second tone or shine read at this size); the plate gives every mass two tones.
+4. Small ticks left on knee, ankle and neck; fine at this size, a key animator might drop the neck lines too.
+5. Shadow is a sheared silhouette, not geometry: right for this flat path, wrong if he ever passes a wall or step.
+6. Not done: no MP4 (`tools/render.mjs` not run), hair and hem keys untouched (next job), `?layout=1` guide still draws
+   the old Bengaluru wall.

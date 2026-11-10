@@ -9,7 +9,8 @@ import * as THREE from 'three';
 import newData from '../walk/walkAnime.json';
 import oldData from '../walk/walk.json';
 import { buildRig } from '../anim/rig.js';
-import { updateToon, setLightDir } from '../toon.js';
+import { updateToon, setLightDir, outlineUniforms } from '../toon.js';
+import { COLORS, LINE } from '../spec.js';
 import { SHOT as S } from './shotSpec.js';
 import { makePost } from './post.js';
 import { makeHairKeys } from './hairKeys.js';
@@ -60,6 +61,7 @@ export function setupAnimeWalk({ hero, scene, camera, renderer, query }) {
   const snap = query.has('snap') || query.has('embed');
   const layout = query.get('layout') === '1'; // grey guide for painting the plate
   const noPost = query.get('nofinish') === '1';
+  const shadowView = query.get('shadowview') === '1'; // the shadow matte: red = cast shadow, green = foot contact
   const plain = query.get('plain') === '1'; // flat grey ground instead of the plate: for reading the motion
   const actorName = query.get('actor');
   const walk = query.get('old') === '1' ? oldWalk() : newWalk(query.get('timing') || S.timing);
@@ -72,14 +74,14 @@ export function setupAnimeWalk({ hero, scene, camera, renderer, query }) {
   const rig = buildRig(hero, { arms: true, legs: true });
   const hairKeys = makeHairKeys(rig);
 
-  // ---- flat finish: no soft side gradients on limbs, one hard cel edge
-  hero.traverse((o) => {
-    const u = o.material?.userData?.uniforms;
-    if (u) { if (!u.uIsFace?.value) u.uSoft.value = 0.006; u.uSide.value = 0; }
-  });
+  // ---- style match to the painted plate (shot level only: the lab views keep the hero as built)
+  styleToPlate(hero);
 
   // ---- world: he walks along +z through the origin. The camera stands far back on a long lens, 3/4 to his path.
-  const camPos = new THREE.Vector3(S.camDist * Math.sin(S.camAz * D2R), S.camH, S.camDist * Math.cos(S.camAz * D2R));
+  // Derived from the plate (shotSpec.js): the plate's axis is camAz off his path, the camera stands camSide to his +x side.
+  const camAz = Math.atan((S.pathVP - S.plateW / 2) / S.plateFocal), camSide = S.camH * Math.cos(camAz) / S.pathSlope;
+  const camPos = new THREE.Vector3(camSide, S.camH, S.camZ);
+  const axis = new THREE.Vector3(-Math.sin(camAz), 0, -Math.cos(camAz)), axisR = new THREE.Vector3(Math.cos(camAz), 0, -Math.sin(camAz));
   camera.position.copy(camPos);
   camera.near = 1; camera.far = 200;
   let pace = vAvg, startZ = -pace * DUR * S.startShare; // the benchmark character sets her own pace when she loads
@@ -107,30 +109,16 @@ export function setupAnimeWalk({ hero, scene, camera, renderer, query }) {
   const plateTex = new THREE.TextureLoader().load(S.plate + '?' + (S.plateRev || 0), () => { ready(); }, undefined, () => { ready(); });
   plateTex.colorSpace = THREE.SRGBColorSpace;
   plateTex.anisotropy = renderer.capabilities.getMaxAnisotropy();
-  const PD = 100;
-  const plateH = 2 * PD * Math.tan((S.plateFov * D2R) / 2), plateW = plateH * S.plateAspect;
+  const PD = 100, ppu = PD / S.plateFocal; // metres on the plate plane per plate pixel
   const plateGroup = new THREE.Group();
-  const plate = new THREE.Mesh(new THREE.PlaneGeometry(plateW, plateH), new THREE.MeshBasicMaterial({ map: plateTex, depthTest: false, depthWrite: false }));
+  const plate = new THREE.Mesh(new THREE.PlaneGeometry(S.plateW * ppu, S.plateH * ppu), new THREE.MeshBasicMaterial({ map: plateTex, depthTest: false, depthWrite: false }));
   plateGroup.add(plate);
-  { // PLACEHOLDER padding for landscape: the plate mirrored to each side, darkened and labelled, until a 16:9 plate is painted
-    const label = document.createElement('canvas'); label.width = 1024; label.height = 128;
-    const g = label.getContext('2d'); g.fillStyle = 'rgba(0,0,0,0.55)'; g.fillRect(0, 0, 1024, 128);
-    g.fillStyle = '#ffd24a'; g.font = 'bold 56px system-ui, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('PLACEHOLDER: mirrored plate edge', 512, 64);
-    const labelTex = new THREE.CanvasTexture(label); labelTex.colorSpace = THREE.SRGBColorSpace;
-    for (const sx of [-1, 0, 1]) for (const sy of [-1, 0, 1]) {
-      if (!sx && !sy) continue;
-      const m = new THREE.Mesh(new THREE.PlaneGeometry(plateW, plateH), new THREE.MeshBasicMaterial({ map: plateTex, color: 0x8f8f9c, depthTest: false, depthWrite: false, side: THREE.DoubleSide }));
-      m.scale.set(sx ? -1 : 1, sy ? -1 : 1, 1); m.position.set(sx * plateW, sy * plateH, 0); plateGroup.add(m);
-      if (!sx || sy) continue;
-      const l = new THREE.Mesh(new THREE.PlaneGeometry(plateW * 0.5, plateW * 0.0625), new THREE.MeshBasicMaterial({ map: labelTex, transparent: true, depthTest: false, depthWrite: false }));
-      l.position.set(sx * plateW * 0.8, plateH * 0.3, 0.1); l.renderOrder = 2; plateGroup.add(l);
-    }
-  }
-  {
-    const aim = new THREE.Vector3(0, S.plateLookH, S.plateLookZ).sub(camPos).normalize();
-    plateGroup.position.copy(camPos).addScaledVector(aim, PD);
-    plateGroup.lookAt(camPos);
-  }
+  // vertical, square on the axis, shifted so the painted horizon row is at eye height (a shift, never a pitch)
+  plateGroup.position.copy(camPos).addScaledVector(axis, PD); plateGroup.position.y += (S.plateHorizon - S.plateH / 2) * ppu;
+  plateGroup.lookAt(plateGroup.position.clone().sub(axis));
+  plateGroup.updateMatrixWorld(true);
+  /** a world point as the plate sees it: plate pixels, y from the top */
+  const toPlate = (w) => { const d = w.clone().sub(camPos), z = d.dot(axis); return [S.plateW / 2 + S.plateFocal * d.dot(axisR) / z, S.plateHorizon - S.plateFocal * d.y / z]; };
   bgScene.add(plateGroup);
 
   // layout guide (?layout=1) or a plain ground (?plain=1)
@@ -150,10 +138,8 @@ export function setupAnimeWalk({ hero, scene, camera, renderer, query }) {
     }
   }
 
-  // ---- shadows: his flattened silhouette on the ground along the light, plus a tight contact patch under each foot
-  const shadowMat = new THREE.MeshBasicMaterial({ color: 0xffffff });
-  const L = new THREE.Vector3(...S.light).normalize();
-  const proj = new THREE.Matrix4().set(1, -L.x / L.y, 0, 0, 0, 0, 0, 0.004, 0, -L.z / L.y, 1, 0, 0, 0, 0, 1);
+  // ---- shadows: a cast shadow that falls as the plate's do, plus a tight contact patch under each foot
+  // The cast shadow (red channel) is made in post.js from his own silhouette; the contact patches (green) are drawn here.
   const contactScene = new THREE.Scene();
   const blob = () => {
     const c = document.createElement('canvas'); c.width = c.height = 128; const g = c.getContext('2d');
@@ -164,12 +150,24 @@ export function setupAnimeWalk({ hero, scene, camera, renderer, query }) {
   const blobTex = blob();
   const contacts = { L: null, R: null };
   for (const k of ['L', 'R']) {
-    const m = new THREE.Mesh(new THREE.PlaneGeometry(0.19, 0.36), new THREE.MeshBasicMaterial({ map: blobTex, transparent: true, depthTest: false, blending: THREE.AdditiveBlending }));
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(0.34, 0.5), new THREE.MeshBasicMaterial({ map: blobTex, color: 0x00ff00, transparent: true, depthTest: false, blending: THREE.AdditiveBlending }));
     m.rotation.x = -Math.PI / 2; contactScene.add(m); contacts[k] = m;
   }
   const footRoll = { L: hero.getObjectByName('footRollL'), R: hero.getObjectByName('footRollR') };
   const _v = new THREE.Vector3();
 
+  /** the ground line his shadow hangs from, through the ground point under each foot: [a, b] of y = a + b * x, px from the top */
+  const _g = new THREE.Vector3();
+  function groundLine() {
+    const P = ['L', 'R'].map((k) => {
+      if (other) { const p = other.foot(k); _g.set(p.x, 0, p.z); } else { _g.set(0, -0.08, 0.02).applyMatrix4(footRoll[k].matrixWorld); _g.y = 0; }
+      _g.project(camera);
+      return [(_g.x * 0.5 + 0.5) * S.w, (1 - (_g.y * 0.5 + 0.5)) * S.h];
+    });
+    const dx = P[1][0] - P[0][0], dy = P[1][1] - P[0][1];
+    const b = dy * dx / (dx * dx + 900); // eases to a level line as the feet pass each other
+    return [(P[0][1] + P[1][1]) / 2 + 3 - b * (P[0][0] + P[1][0]) / 2, b];
+  }
   const post = makePost(renderer, S);
   if (typeof window !== 'undefined') window.__post = post;
 
@@ -206,25 +204,14 @@ export function setupAnimeWalk({ hero, scene, camera, renderer, query }) {
       footRoll[k].updateWorldMatrix(true, false);
       _v.set(0, -0.08, 0.02).applyMatrix4(footRoll[k].matrixWorld);
       const lift = Math.max(0, _v.y - 0.004);
-      m.position.set(_v.x, 0.001, _v.z);
+      m.position.set(_v.x + axisR.x * 0.04, 0.001, _v.z + axisR.z * 0.04);
       m.material.opacity = Math.max(0, 1 - lift / 0.07);
     }
     post.render({
-      bgScene, bgCamera: camera, frame: f, raw: noPost || layout,
+      bgScene, bgCamera: camera, frame: f, raw: noPost || layout || shadowView, debug: shadowView ? 1 : 0,
       drawChar: () => { renderer.render(scene, camera); },
-      drawShadow: () => {
-        const a = actor();
-        a.updateMatrix();
-        a.matrixAutoUpdate = false;
-        const keep = a.matrix.clone();
-        a.matrix.premultiply(proj); a.matrixWorld.copy(a.matrix);
-        for (const c of a.children) c.updateMatrixWorld(true);
-        scene.overrideMaterial = shadowMat;
-        renderer.render(scene, camera);
-        scene.overrideMaterial = null;
-        a.matrix.copy(keep); a.matrixAutoUpdate = true; a.updateMatrixWorld(true);
-        renderer.autoClear = false; renderer.render(contactScene, camera); renderer.autoClear = true;
-      },
+      drawContacts: () => { renderer.autoClear = false; renderer.render(contactScene, camera); renderer.autoClear = true; },
+      anchor: groundLine(),
       hideChar: layout,
     });
     return f;
@@ -233,13 +220,14 @@ export function setupAnimeWalk({ hero, scene, camera, renderer, query }) {
   window.__seek = seek;
   window.__clip = { fps: FPS, dur: DUR, frames: FRAMES, walkFrames: FRAMES };
   window.__shot = {
-    S, data: walk.data, walk: { name: walk.name, samples: walk.samples, hold: walk.hold, M: walk.M, stride: walk.stride, cycleFrames, v: vAvg },
+    S, hero, camPos: camPos.toArray(), camAz: camAz / D2R, camSide, toPlate: (x, y, z) => toPlate(new THREE.Vector3(x, y, z)),
+    data: walk.data, walk: { name: walk.name, samples: walk.samples, hold: walk.hold, M: walk.M, stride: walk.stride, cycleFrames, v: vAvg },
     drawingAt,
     /** screen position (px, 1920x1080) and world position of the ball and heel points on the sole of foot k: the planted-feet check */
     sole(k) {
       footRoll[k].updateWorldMatrix(true, false);
       const out = {};
-      for (const [n, z] of [['ball', 0.122], ['heel', -0.08]]) { const w = new THREE.Vector3(0, -0.08, z).applyMatrix4(footRoll[k].matrixWorld); out[n] = { world: w.toArray(), px: toPx(w.clone().project(camera)) }; }
+      for (const [n, z] of [['ball', 0.122], ['heel', -0.08]]) { const w = new THREE.Vector3(0, -0.08, z).applyMatrix4(footRoll[k].matrixWorld); out[n] = { world: w.toArray(), px: toPx(w.clone().project(camera)), plate: toPlate(w) }; }
       return out;
     },
     /** where a ground point lands on screen now (the plate's side of the same check) */
@@ -251,33 +239,44 @@ export function setupAnimeWalk({ hero, scene, camera, renderer, query }) {
       const h = P('thigh'), n = P('shin'), a = P('foot');
       return 180 - h.sub(n).angleTo(a.sub(n)) / D2R;
     },
+    /** forward position (metres along his walk, from the hip centre) of both ankles and both wrists: the arm-leg phase check (tools/walk-phase.mjs) */
+    limbs() {
+      hero.updateMatrixWorld(true);
+      const z = (n) => new THREE.Vector3().setFromMatrixPosition(hero.getObjectByName(n).matrixWorld).z;
+      const c = (z('thighL') + z('thighR')) / 2;
+      return { footL: z('footL') - c, footR: z('footR') - c, handL: z('handL') - c, handR: z('handR') - c };
+    },
+    /** body parts in his own travelling frame (world minus his place on the path), metres: the calm-body check (tools/walk-calm.mjs) */
+    parts() {
+      hero.updateMatrixWorld(true);
+      const out = {};
+      for (const n of ['pelvis', 'chest', 'head', 'shoulderL', 'shoulderR', 'handL', 'handR', 'footL', 'footR']) { const v = new THREE.Vector3().setFromMatrixPosition(hero.getObjectByName(n).matrixWorld); out[n] = [v.x, v.y, v.z - hero.position.z]; }
+      const e = new THREE.Euler();
+      for (const n of ['pelvis', 'chest', 'head']) { e.setFromQuaternion(hero.getObjectByName(n).getWorldQuaternion(new THREE.Quaternion()), 'YXZ'); out[n + 'Rot'] = [e.y / D2R, e.x / D2R, e.z / D2R]; }
+      return out;
+    },
     /** any world point on screen */
     point(x, y, z) { return toPx(new THREE.Vector3(x, y, z).project(camera)); },
     /** stance state of foot k in the drawing shown at frame f: 0 swing, 1 heel pivot, 2 flat, 3 ball pivot */
     stance(k, f) { return walk.legs[k][((drawingAt(f).sample % walk.M) + walk.M) % walk.M][6]; },
-    /** the plate a landscape shot needs: angles the frame reaches over the whole shot, measured from the plate's centre line */
+    /** the part of the plate the frame reaches over the whole shot, in plate pixels (must stay inside 0..plateW, 0..plateH) */
     plateNeed() {
       const c = new THREE.PerspectiveCamera(S.fov, S.w / S.h, 1, 200); c.position.copy(camPos);
-      const inv = plateGroup.matrixWorld.clone().invert();
-      let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9, ppd = 0;
+      let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9;
       for (let f = 0; f < FRAMES; f++) {
         setCamera(f / FPS, c);
-        ppd = Math.max(ppd, S.h / c.fov);
         for (const [sx, sy] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) {
-          const d = new THREE.Vector3(sx, sy, 0.5).unproject(c).sub(camPos).normalize();
-          const p = camPos.clone().addScaledVector(d, 1).applyMatrix4(inv); // direction in plate space: plate faces +z toward the camera
-          const q = p.sub(new THREE.Vector3(0, 0, PD)); // from the camera, in plate axes
-          const ax = Math.atan2(q.x, -q.z) / D2R, ay = Math.atan2(q.y, -q.z) / D2R;
-          x0 = Math.min(x0, ax); x1 = Math.max(x1, ax); y0 = Math.min(y0, ay); y1 = Math.max(y1, ay);
+          const [x, y] = toPlate(new THREE.Vector3(sx, sy, 0.5).unproject(c));
+          x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y);
         }
       }
       setCamera(shown / FPS);
-      return { left: x0, right: x1, down: y0, up: y1, pxPerDegAtTightest: ppd };
+      return { x0, x1, y0, y1 };
     },
     /** the layout guide as the plate sees it: a PNG data URL. Needs ?layout=1. fovV and aspect default to the current plate. */
-    plateGuide(px = 1254, fovV = S.plateFov, aspect = S.plateAspect, yaw = 0, pitch = 0) {
+    plateGuide(px = 1024, fovV = 2 * Math.atan(S.plateH / 2 / S.plateFocal) / D2R, aspect = S.plateW / S.plateH, yaw = 0, pitch = 0) {
       const c = new THREE.PerspectiveCamera(fovV, aspect, 1, 200);
-      c.position.copy(camPos); c.lookAt(0, S.plateLookH, S.plateLookZ); c.rotateY(yaw * D2R); c.rotateX(pitch * D2R); c.updateMatrixWorld(true);
+      c.position.copy(camPos); c.lookAt(camPos.clone().add(axis)); c.rotateY(yaw * D2R); c.rotateX(pitch * D2R); c.updateMatrixWorld(true);
       renderer.setRenderTarget(null); renderer.setSize(px * aspect, px, false);
       renderer.render(bgScene, c);
       const url = renderer.domElement.toDataURL('image/png');
@@ -318,4 +317,85 @@ export function setupAnimeWalk({ hero, scene, camera, renderer, query }) {
       if (fr !== shown) { seek(held); label(); }
     },
   };
+}
+
+
+// ---------------------------------------------------------------- style match
+// The plate is soft, flat colour with thin pale lines and no near-black. The hero as built has more drawing in him than that:
+// painted cloth folds, muscle and tendon lines, near-black ink. Here he is brought to the plate, never the other way:
+// two flat tones a part, only the lines a TV key would draw, thinner ink that follows the fill. Face and outfit are untouched.
+const HIDE = /^(teeFoldInk|teeHemStitch|cuffRibs[LR]|sleeveFold[LR]|elbowTick[LR]|armpitFold[LR])$/;
+const KEEP_FOLDS = new Set([0, 1, 7, 8]); // of the tee's 11 painted fold shapes: the two long falls from the shoulders, front and back
+function styleToPlate(hero) {
+  const hex = (c) => new THREE.Color(c);
+  const shade = new THREE.Color(...S.celShade);
+  // ink per fill: dark navy on the tee, dark brown on skin, blue-grey on hair, never black
+  const INK = { skin: hex(0x7a4630), tee: hex(0x121a3c), trim: hex(0x7a5412), hair: hex(0x15161f), shorts: hex(0x0d0d14), sole: hex(0x6f6a78), strap: hex(0x101a40) };
+  const near = (c, h) => { const d = hex(h); return Math.abs(c.r - d.r) + Math.abs(c.g - d.g) + Math.abs(c.b - d.b) < 0.02; };
+  const fillOf = (c) => near(c, COLORS.skin[0]) ? 'skin' : near(c, COLORS.tee[0]) ? 'tee' : near(c, COLORS.teeTrim[0]) ? 'trim' : near(c, COLORS.hair[0]) ? 'hair'
+    : near(c, COLORS.shorts[0]) ? 'shorts' : near(c, COLORS.slipperSole[0]) ? 'sole' : near(c, COLORS.slipperStrap[0]) ? 'strap' : null;
+  const inFace = (o) => { for (; o; o = o.parent) if (o.name === 'face') return true; return false; };
+  const clones = new Map();
+  let fold = 0;
+  const report = { hidden: 0, shells: {}, flat: 0 };
+  hero.traverse((o) => {
+    if (!o.isMesh) return;
+    if (HIDE.test(o.name)) { o.visible = false; report.hidden++; return; }
+    if (o.name === 'teeFold') { if (!KEEP_FOLDS.has(fold++)) { o.visible = false; report.hidden++; } return; }
+    const u = o.material?.userData?.uniforms;
+    if (u) { // cel fill: one hard edge, no soft side gradient, shadow tone pulled toward the plate's violet shade
+      if (!u.uIsFace?.value) u.uSoft.value = 0.006;
+      u.uSide.value = 0;
+      if (fillOf(u.uLit.value) === 'tee') u.uThresh.value = S.teeCel;
+      const target = u.uLit.value.clone().multiply(shade);
+      u.uShadow.value.lerp(target, S.celShadeMix);
+      u.uMid.value.copy(u.uShadow.value);
+      u.uHairCol.value.lerp(target, S.celShadeMix * 0.6);
+      return;
+    }
+    const m = o.material;
+    if (!m?.isMeshBasicMaterial || inFace(o)) return;
+    if (/:outline$/.test(o.name)) { // ink shell: colour from the fill it wraps
+      const pu = o.parent?.material?.userData?.uniforms;
+      const kind = pu ? fillOf(pu.uLit.value) : /skull|hand|finger|thumb|palm|toe|foot|ear|neck/i.test(o.name) ? 'skin' : near(m.color, COLORS.lineSkinOuter) ? 'skin' : /strap|slipper|sole/i.test(o.name) ? 'strap' : 'hair';
+      const ink = INK[kind] || INK.hair;
+      const key = m.uuid + ':' + kind;
+      if (!clones.has(key)) { const c = m.clone(); c.onBeforeCompile = m.onBeforeCompile; c.customProgramCacheKey = m.customProgramCacheKey; c.color.copy(ink); clones.set(key, c); }
+      o.material = clones.get(key);
+      report.shells[kind] = (report.shells[kind] || 0) + 1;
+      return;
+    }
+    // flat ink strokes on the body (seams, collar edge, neck, knuckles): same rule
+    if (near(m.color, COLORS.line) && /^(tee|collar|sleeve)/.test(o.name)) { o.material = flatInk(m, INK.tee, clones); report.flat++; }
+    else if (near(m.color, COLORS.lineSkinOuter)) { o.material = flatInk(m, INK.skin, clones); report.flat++; }
+  });
+  // painted legs and shorts (legs.js: R and B channels are lines, G is the shadow shape)
+  hero.traverse((o) => {
+    const P = o.material?.userData?.paint;
+    if (!P || P.styled) return;
+    P.styled = true;
+    const c = P.uPaint.value.image, g = c.getContext('2d');
+    g.save(); g.globalCompositeOperation = 'multiply';
+    if (near(o.material.userData.uniforms.uLit.value, COLORS.skin[0])) {
+      // legs: keep the knee arc and the ankle bones, drop the calf, tendon and Achilles lines (y 0.14 to 0.44 m)
+      const row = (y) => (1 - (y - 0.03) / 0.77) * c.height;
+      g.fillStyle = '#00ffff'; g.fillRect(0, row(0.44), c.width, row(0.14) - row(0.44));
+      P.uColR.value.copy(INK.skin); P.uColB.value.copy(INK.skin);
+    } else {
+      // shorts: fold shapes stay as the one shadow tone, the thin ink (stitch, pockets, fly, seams) goes
+      g.fillStyle = '#ffff00'; g.fillRect(0, 0, c.width, c.height);
+      const sh = o.material.userData.uniforms.uShadow.value;
+      P.uColR.value.copy(sh); P.uColG.value.copy(sh);
+    }
+    g.restore();
+    P.uPaint.value.needsUpdate = true;
+  });
+  // thinner ink everywhere: the shared regime scales with (frame height / refH) ^ distExp
+  outlineUniforms.uInkRefH.value = LINE.refFrameH * Math.pow(1 / S.ink, 1 / LINE.distExp);
+  if (typeof window !== 'undefined') window.__style = report;
+}
+function flatInk(m, ink, clones) {
+  const key = m.uuid + ':' + ink.getHexString();
+  if (!clones.has(key)) { const c = m.clone(); c.onBeforeCompile = m.onBeforeCompile; c.customProgramCacheKey = m.customProgramCacheKey; c.color.copy(ink); clones.set(key, c); }
+  return clones.get(key);
 }

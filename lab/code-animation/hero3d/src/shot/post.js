@@ -31,17 +31,21 @@ export function makePost(renderer, S) {
     tBg: { value: bg.texture }, tChar: { value: chr.texture }, tShadow: { value: shB.texture },
     uShadowCol: { value: new THREE.Vector3() }, uShadowAmt: { value: 0 }, uRimCol: { value: new THREE.Vector3() }, uRimAmt: { value: 0 },
     uRimDir: { value: new THREE.Vector2() }, uCharTint: { value: new THREE.Vector3() }, uChar: { value: 1 }, uBgSoft: { value: 0 },
+    uDebug: { value: 0 }, uContactAmt: { value: 0 }, uLift: { value: new THREE.Vector3() }, uLiftAmt: { value: 0 },
   };
   const compMat = mat(`${SRGB}
-    uniform sampler2D tBg, tChar, tShadow; uniform vec3 uShadowCol, uRimCol, uCharTint; uniform float uShadowAmt, uRimAmt, uChar; uniform vec2 uRimDir;
+    uniform sampler2D tBg, tChar, tShadow; uniform vec3 uShadowCol, uRimCol, uCharTint, uLift; uniform float uShadowAmt, uRimAmt, uChar, uContactAmt, uLiftAmt, uDebug; uniform vec2 uRimDir;
     varying vec2 vUv;
     void main(){
       vec3 b = toS(texture2D(tBg, vUv).rgb);
       vec4 c = texture2D(tChar, vUv);
       float a = clamp(c.a, 0.0, 1.0) * uChar;
-      float s = clamp(texture2D(tShadow, vUv).r, 0.0, 1.0) * uShadowAmt * uChar;
-      b = mix(b, b * uShadowCol, s);
+      // shadow: red = his cast shadow, mixed toward the plate's own violet shadow colour; green = the contact under a planted foot
+      vec2 sg = clamp(texture2D(tShadow, vUv).rg, 0.0, 1.0) * uChar;
+      b = mix(b, mix(uShadowCol, b * uShadowCol, 0.5), sg.r * uShadowAmt);
+      b = mix(b, b * uShadowCol * 0.8, sg.g * uContactAmt);
       vec3 col = toS(c.rgb / max(c.a, 1e-4)) * uCharTint;
+      col = mix(col, 1.0 - (1.0 - col) * (1.0 - uLift), uLiftAmt); // no near-black on the plate: his darks lift into its air
       // rim: the cel's edge on the light side, a thin hard band of the plate's light
       vec2 px = vec2(1.0 / ${W}.0, 1.0 / ${H}.0);
       float out1 = 1.0 - clamp(texture2D(tChar, vUv + uRimDir * px).a, 0.0, 1.0);
@@ -49,7 +53,25 @@ export function makePost(renderer, S) {
       float rim = smoothstep(0.35, 0.65, max(out1, out2)) * uRimAmt;
       col = mix(col, uRimCol, rim);
       gl_FragColor = vec4(mix(b, col, a), 1.0);
+      if (uDebug > 0.5) gl_FragColor = vec4(mix(vec3(sg, 0.0), vec3(1.0), a * 0.5), 1.0); // ?shadowview=1: the shadow matte
     }`, U);
+
+  // Cast shadow, the way a TV compositor lays it in: his own silhouette laid over on the ground. A point H px above the
+  // ground line lands H * shear px away (right and down, as the plate's painted shadows fall). Clean at any eye height:
+  // a true ground projection seen from 1.4 m is a hairline.
+  const shearMat = mat(`uniform sampler2D tChar; uniform vec2 uShear; uniform vec2 uAnchor; varying vec2 vUv; // uAnchor: ground line y = a + b * x (px, y up)
+    void main(){
+      vec2 p = vUv * vec2(${W}.0, ${H}.0); // px, y up
+      float acc = 0.0;
+      for (int i = 0; i < 6; i++) {
+        float py = p.y + (float(i) - 2.5) / 6.0 * 2.0;
+        float h = (uAnchor.x + uAnchor.y * p.x - py) / (uShear.y + uAnchor.y * uShear.x); // height above the ground line, px
+        float sx = p.x - h * uShear.x;
+        vec2 src = vec2(sx, uAnchor.x + uAnchor.y * sx + h);
+        acc += h > 0.0 ? clamp(texture2D(tChar, src / vec2(${W}.0, ${H}.0)).a, 0.0, 1.0) : 0.0;
+      }
+      gl_FragColor = vec4(acc / 6.0, 0.0, 0.0, 1.0);
+    }`, { tChar: { value: chr.texture }, uShear: { value: new THREE.Vector2() }, uAnchor: { value: new THREE.Vector2() } });
 
   const F = { t: { value: comp.texture }, tB: { value: blB.texture }, uDiff: { value: 0 }, uGrain: { value: 0 }, uVig: { value: 0 }, uSeed: { value: 0 }, uRaw: { value: 0 } };
   const finalMat = mat(`uniform sampler2D t, tB; uniform float uDiff, uGrain, uVig, uSeed, uRaw; varying vec2 vUv;
@@ -73,20 +95,24 @@ export function makePost(renderer, S) {
   const copy = mat(`${SRGB} uniform sampler2D t; varying vec2 vUv; void main(){ gl_FragColor = vec4(toS(texture2D(t, vUv).rgb), 1.0); }`, { t: { value: bg.texture } });
 
   const clear = new THREE.Color(0, 0, 0);
-  function render({ bgScene, bgCamera, frame, drawChar, drawShadow, raw = false, hideChar = false }) {
+  function render({ bgScene, bgCamera, frame, drawChar, drawContacts, anchor = [0, 0], raw = false, hideChar = false, debug = 0 }) {
+    U.uDebug.value = debug;
     const old = renderer.getClearAlpha();
     renderer.setClearColor(clear, 0);
     renderer.setRenderTarget(bg); renderer.clear(); renderer.render(bgScene, bgCamera);
     const hasChar = !hideChar;
     if (hasChar) {
-      renderer.setRenderTarget(sh); renderer.clear(); drawShadow();
-      doBlur(sh, shA, shB, 1.0, W / 2, H / 2);
       renderer.setRenderTarget(chr); renderer.clear(); drawChar();
+      shearMat.uniforms.uShear.value.set(...S.castShear); shearMat.uniforms.uAnchor.value.set(H - anchor[0], -anchor[1]); // anchor: y = a + b * x in px from the top
+      pass(shearMat, sh);
+      renderer.setRenderTarget(sh); drawContacts();
+      doBlur(sh, shA, shB, S.shadowBlur ?? 1.0, W / 2, H / 2);
     }
     U.uChar.value = hasChar ? 1 : 0;
     U.uShadowCol.value.set(...S.shadowCol); U.uShadowAmt.value = S.shadowAmt;
     U.uRimCol.value.set(...S.rimCol); U.uRimAmt.value = raw ? 0 : S.rimAmt; U.uRimDir.value.set(...S.rimDir);
     U.uCharTint.value.set(...(raw ? [1, 1, 1] : S.charTint));
+    U.uContactAmt.value = S.contactAmt ?? 0; U.uLift.value.set(...(S.charLift || [0, 0, 0])); U.uLiftAmt.value = raw ? 0 : (S.charLiftAmt ?? 0);
     pass(compMat, comp);
     doBlur(comp, blA, blB, 2.0, W / 4, H / 4);
     doBlur(blB, blA, blB, 2.0, W / 4, H / 4);
