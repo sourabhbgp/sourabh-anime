@@ -32,6 +32,11 @@ const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
 const sstep = (u) => { u = clamp(u, 0, 1); return u * u * (3 - 2 * u); };
 const mean = (a) => a.reduce((s, v) => s + v, 0) / a.length;
 const R2D = 180 / Math.PI;
+// A calm upper body (Sourabh, 2026-11-11): the legs carry the walk and the arms swing; head, chest and shoulders stay quiet.
+// The performer rocks his chest 8.5 degrees fore and aft every step and sways the head 6.4 cm. These gains turn down only that:
+// fore-aft pitch of the pelvis, the world tilt (pitch and roll) of chest and head, side sway. Hip yaw, the chest's counter-turn, bob and legs are as captured.
+// tools/walk-calm.mjs measures the result per body part.
+const CALM = { pelPitch: 0.4, chest: 0.4, head: 0.5, sway: 0.7 };
 
 // ---- source at full rate, only the stretch needed
 const b = readBVH(FILE);
@@ -86,11 +91,19 @@ const demean = (a) => { const m = mean(a); return a.map((x) => x - m); };
 const pelZraw = cyc((f) => P3(mid(raw[f])).z - line(f)), pelZm = mean(pelZraw);
 const pelZ = pelZraw.map((z) => S * (z - pelZm));
 const pelXraw = cyc((f) => P3(mid(raw[f])).x), pelXm = mean(pelXraw);
-const pelX = pelXraw.map((x) => S * (x - pelXm));
+const pelX = pelXraw.map((x) => S * (x - pelXm) * CALM.sway);
 const pelY = cyc((f) => mid(raw[f]).y).map((y) => S * y);
 const pel = ['y', 'x', 'z'].map((c) => demean(cyc((f) => eul(hq(raw[f].qh))[c])));
 const sp = ['y', 'x', 'z'].map((c) => demean(cyc((f) => eul(raw[f].qh.clone().invert().multiply(raw[f].qc))[c])));
 const hd = ['y', 'x', 'z'].map((c) => demean(cyc((f) => eul(raw[f].qh.clone().invert().multiply(raw[f].qd))[c])));
+{ // calm upper body: gains on the WORLD tilt of chest and head (pelvis + own), so a hip drop is taken up by the spine, not passed to the head
+  const pP = pel[1].slice(), pR = pel[2];
+  pel[1] = pP.map((x) => x * CALM.pelPitch);
+  sp[1] = sp[1].map((x, i) => CALM.chest * (pP[i] + x) - pel[1][i]);
+  sp[2] = sp[2].map((x, i) => CALM.chest * (pR[i] + x) - pR[i]);
+  hd[1] = hd[1].map((x, i) => CALM.head * (pP[i] + x) - pel[1][i]);
+  hd[2] = hd[2].map((x, i) => CALM.head * (pR[i] + x) - pR[i]);
+}
 
 // ---- feet: pitch, stance windows
 const foot = {};
@@ -256,8 +269,32 @@ const SH = V(ANCHORS.shoulderL), EL = V(ANCHORS.elbowL), WR = V(ANCHORS.wristL);
 const REST_DU = EL.clone().sub(SH).normalize(), REST_DF = WR.clone().sub(EL).normalize();
 // The one place the capture is turned down (Job 1 flagged it): the performer's "marching" forearm lifts to level across the belly
 // at the end of the forward swing. Elbow bend past ELBOW_KNEE keeps only ELBOW_KEEP of the rest; the swing itself is untouched.
-const ELBOW_KNEE = 40 / R2D, ELBOW_KEEP = 0.45;
+const ELBOW_KNEE = 25 / R2D, ELBOW_KEEP = 0.3;
+// The performer's arms are NOT contralateral: the whole arm (upper arm, forearm, elbow bend alike) runs about 21 of 75 frames
+// (0.28 cycle) late against the legs, in every straight stretch of the clip, so at each heel strike the hand on the SAME side
+// as the front foot is the forward one (foot-hand correlation +0.2; a normal walk, e.g. CMU 35_02, is -0.99). Measured by
+// tools/walk-phase.mjs on the BVH itself. The arm table is therefore played ARM_SHIFT samples early, as one piece (both arms keep
+// their own relation), which puts the opposite hand forward at the strike. Value picked by sweeping it on the real rig for the
+// most negative foot-hand correlation; tools/walk-phase.mjs fails if any step is same-side again.
+const ARM_SHIFT = +(process.env.ARM_SHIFT ?? 32);
 const elbow = (t) => (t > ELBOW_KNEE ? ELBOW_KNEE + (t - ELBOW_KNEE) * ELBOW_KEEP : t);
+// Two poses of the performer that read badly on a slim hero (Job 3 notes): the hand swings in across the belly at the end of
+// its forward swing, and the elbow stands out from the body. Both are sideways parts of the arm; the swing fore and aft is
+// kept. Own-arm space: +x is away from the body for either arm.
+const LU_ = SH.distanceTo(EL), LF_ = EL.distanceTo(WR);
+const ELBOW_OUT = { from: EL.x + 0.015, keep: 0.3 }; // elbow further out than this keeps 30% of the rest
+const HAND_IN = { from: WR.x - 0.035, keep: 0.25 };   // wrist further in than this keeps 25% of the rest
+// A pendulum from the shoulder (Sourabh, 2026-11-11): the performer holds the upper arm nearly still (elbow travels 9 cm) and pumps
+// the forearm (elbow bend to 81 degrees), which reads as marching. The upper arm's fore-aft swing is widened and the elbow
+// bend turned down further (ELBOW_KNEE, ELBOW_KEEP), so the hand's travel comes from the shoulder.
+const SHOULDER_SWING = 1.8;
+function shape(u, f) {
+  { const z = REST_DU.z + (u.z - REST_DU.z) * SHOULDER_SWING, r = Math.sqrt((1 - z * z) / (u.x * u.x + u.y * u.y)); u.set(u.x * r, u.y * r, z); }
+  const ex = SH.x + u.x * LU_;
+  if (ex > ELBOW_OUT.from) { u.x = (ELBOW_OUT.from + (ex - ELBOW_OUT.from) * ELBOW_OUT.keep - SH.x) / LU_; const r = Math.sqrt((1 - u.x * u.x) / (u.y * u.y + u.z * u.z)); u.y *= r; u.z *= r; }
+  const e = SH.x + u.x * LU_, wx = e + f.x * LF_;
+  if (wx < HAND_IN.from) { f.x = (HAND_IN.from + (wx - HAND_IN.from) * HAND_IN.keep - e) / LF_; const r = Math.sqrt((1 - f.x * f.x) / (f.y * f.y + f.z * f.z)); f.y *= r; f.z *= r; }
+}
 const arms = {};
 for (const k of ['L', 'R']) {
   // "arms down" = the mean upper arm over this cycle: the swing stays centred on our rest arm, at its full captured size
@@ -266,11 +303,12 @@ for (const k of ['L', 'R']) {
   m.normalize(); mf.normalize();
   const C = new THREE.Quaternion().setFromUnitVectors(m, REST_DU);
   const g0 = mf.clone().applyQuaternion(C), g1 = g0.clone(); g1.x = REST_DF.x; g1.normalize();
-  const res = solveSide(track, k, { C, Cf: new THREE.Quaternion().setFromUnitVectors(g0, g1), win: AP });
+  const res = solveSide(track, k, { C, Cf: new THREE.Quaternion().setFromUnitVectors(g0, g1), win: AP, shape });
   arms[k] = Array.from({ length: M }, (_, i) => {
     const w = sstep((i - (M - CF)) / CF), A = res[AP + i], B = w > 0 ? res[AP + i - M] : A;
     return [...A.Fu.clone().slerp(B.Fu, w).toArray(), elbow(A.theta + (B.theta - A.theta) * w), A.twist + (B.twist - A.twist) * w, ...A.wrist.clone().slerp(B.wrist, w).toArray()];
   });
+  { const src = arms[k]; arms[k] = src.map((_, i) => src[W_(i + ARM_SHIFT)]); } // see ARM_SHIFT
   const th = arms[k].map((r) => r[4] * R2D);
   console.log(k, 'elbow bend', Math.min(...th).toFixed(0), 'to', Math.max(...th).toFixed(0), 'degrees');
 }

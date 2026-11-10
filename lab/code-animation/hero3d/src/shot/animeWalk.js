@@ -56,9 +56,9 @@ function newWalk(timing) {
   });
   return { name: timing, M, stride: d.stride, samples, hold: T.hold, pose: (i) => poseFrom(d, ((i % M) + M) % M, S.hand, S), data: d, legs: d.legs };
 }
-function oldWalk(d = oldData, name = 'old') { // as it was: every second frame of the 28 frame CMU cycle, relaxed hands, the old lean
+function oldWalk(d = oldData, name = 'old', hand = { relaxed: 1 }, act = { lean: 1.5, headYaw: 0, headPitch: -2 }) { // as it was: every second frame of the 28 frame CMU cycle, relaxed hands, the old lean
   const M = d.N;
-  return { name, M, stride: d.v * M / d.fps, samples: Array.from({ length: M / 2 }, (_, j) => j * 2), hold: 2, pose: (i) => poseFrom(d, ((i % M) + M) % M, { relaxed: 1 }, { lean: 1.5, headYaw: 0, headPitch: -2 }), data: d, legs: d.legs };
+  return { name, M, stride: d.v * M / d.fps, samples: Array.from({ length: M / 2 }, (_, j) => j * 2), hold: 2, pose: (i) => poseFrom(d, ((i % M) + M) % M, hand, act), data: d, legs: d.legs };
 }
 
 export function setupAnimeWalk({ hero, scene, camera, renderer, query }) {
@@ -68,7 +68,7 @@ export function setupAnimeWalk({ hero, scene, camera, renderer, query }) {
   const shadowView = query.get('shadowview') === '1'; // the shadow matte: red = cast shadow, green = foot contact
   const plain = query.get('plain') === '1'; // flat grey ground instead of the plate: for reading the motion
   const actorName = query.get('actor');
-  const walk = query.get('old') === '1' ? oldWalk() : query.get('walk') === 'clean' ? oldWalk(cleanData, 'clean') : newWalk(query.get('timing') || S.timing);
+  const walk = query.get('old') === '1' ? oldWalk() : query.get('walk') === 'clean' ? oldWalk(cleanData, 'clean', S.hand, { lean: -1, headYaw: 0, headPitch: 0 }) : newWalk(query.get('timing') || S.timing);
   if (query.get('dense') === '1') { const st = walk.M > 72 ? 2 : 1; walk.samples = Array.from({ length: walk.M / st }, (_, j) => walk.samples[0] + j * st); walk.hold = 1; }
   const camHeld = query.get('cam') === 'held';
   const nD = walk.samples.length, cycleFrames = nD * walk.hold, ds = walk.stride / walk.M, vAvg = walk.stride / (cycleFrames / FPS);

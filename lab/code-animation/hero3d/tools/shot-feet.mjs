@@ -66,7 +66,7 @@ const px = await page.evaluate((rows) => {
   return worst;
 }, rows);
 worstPx = px;
-for (const k of ['L', 'R']) {
+for (const k of keys ? ['L', 'R'] : []) { // the old walk tables carry no key samples
   const o = k === 'L' ? 'R' : 'L'; void o;
   const hits = rows.filter((r, i) => r.s === keys[k].strike && (i === 0 || rows[i - 1].s !== r.s));
   console.log(`  ${k} knee at the strike drawing (sample ${keys[k].strike}): ${hits.map((r) => `f${r.f} ${r[k].knee.toFixed(1)}`).join(', ') || 'strike sample is not a drawing'} degrees`);

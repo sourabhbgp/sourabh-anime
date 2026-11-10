@@ -343,3 +343,96 @@ shadow on grass (200, 210, 127) to (141, 147, 177), a violet mix, not a multiply
 5. Shadow is a sheared silhouette, not geometry: right for this flat path, wrong if he ever passes a wall or step.
 6. Not done: no MP4 (`tools/render.mjs` not run), hair and hem keys untouched (next job), `?layout=1` guide still draws
    the old Bengaluru wall.
+
+## Job 3b result: same-side arms, the vibration, two walks to pick from (2026-11-11)
+
+Compare page `http://127.0.0.1:5181/compare.html`: **Old walk cleaned** against **Proud walk fixed**, plus Unity-chan and the
+old walk as it was. New link `camera on ones` puts the old camera back. Strips of every drawing in `shots/anime-walk/work/`:
+`j3b-proud-body.png`, `j3b-clean-body.png` (plain ground; `-feet`, `-hands` zooms; `j3b-*-final-*` with plate and finish),
+page picture `j3b-compare-page.png`.
+
+### 1. Same-side arms: Sourabh was right, and the cause was the capture, not a code bug
+
+Measured on every step (`node tools/walk-phase.mjs`: forward position of both ankles and both wrists from the hip centre):
+
+| | foot-hand correlation (-1 opposite, +1 same side) | at the heel strike |
+|---|---|---|
+| 100STYLE Proud, the BVH itself (frames 636 to 840) | **+0.22** | the SAME-side hand is forward by 7 to 13 cm, on all 5 whole steps |
+| Hero, Job 3 bake (all four timings) | +0.16 to +0.21 | same-side hand forward by 11 to 15 cm, every step |
+| CMU 35_02, the BVH, and the old walk on the hero | -0.99 | opposite hand forward by 14 to 19 cm |
+| Hero now, Proud fixed (all four timings) | **-1.00** | opposite hand forward by 27 to 29 cm, 0 same-side drawings |
+
+- The performer's whole arm (upper arm, forearm and elbow bend alike) runs about 21 of 75 frames (0.28 cycle) late against
+  his legs, in both straight stretches of the clip. It is a quarter cycle, not a swap, which is why it "comes and goes":
+  about half the drawings of each step were same-side. No L/R mapping, mirror or offset was wrong in `bvh.mjs`,
+  `retarget.mjs` or the bake: the hero copied the capture faithfully. "Match the source" was the wrong target.
+- **Fix** (`tools/mocap/walk-bake-anime.mjs`, `ARM_SHIFT = 32` of 120 samples): the arm table is played early as one
+  piece. The value was swept on the real rig (0: +0.17, 26: -0.94, 30 and 34: -0.99, 38: -0.94, 42: -0.84).
+  This is a deliberate departure from the capture.
+- **Why Job 3 missed it:** its checks measured feet and knees only (slide, contact knee, stance share) and the arms were
+  judged by eye on a 3/4 strip, where a quarter-cycle error looks plausible on half the drawings. Job 1 picked the clip from
+  stick strips and numbers for stride, bob and knee; nobody measured arm against leg. Job 1 even quoted the dataset's
+  "arms move as if marching" and read it as elbow bend only.
+- **Permanent check:** `node tools/walk-phase.mjs` (needs Vite on 5181). Exits 1 if any whole step of any walk shown
+  (four Proud timings, clean, old) has the same-side hand forward at the strike or on more than a quarter of its
+  drawings, or if the page plays a different walk than asked. The captures are printed for reference, not gated.
+  Run it after every bake and before any walk is shown.
+
+### 2. The vibration: it is playback, not the walk data
+
+`node tools/walk-calm.mjs` measures, per body part, how far it travels in a cycle and how much of that is shake (what is
+left after the part's own smooth path, its first 3 harmonics), and how the figure moves against the frame.
+
+| | figure against the frame, px RMS (saw, peak to peak) | head shake | chest shake |
+|---|---|---|---|
+| Old walk as it was (twos, camera on ones) | **8.3 (26 px)** | 0.35 cm | 0.35 cm |
+| Old walk cleaned (twos, camera on the drawings) | **1.9 (9 px)** | 0.09 cm | 0.10 cm |
+| Proud, Job 3 (threes, camera on ones) | 12.8 (38 px) | 0.26 cm | 0.19 cm |
+| Proud fixed (threes, camera on the drawings) | 3.1 (12 px) | 0.19 cm | 0.21 cm |
+
+- **Cause:** the drawing is held 2 (or 3) frames while the camera pans on ones, so the whole figure slips back in the
+  frame on every held frame and jumps forward on every new drawing: a 26 px saw at 12 Hz. On the lab's walk view the
+  ground moved on twos with him, which is why the same walk looked calm there. The table itself is clean (already
+  low-passed at 3 to 5 Hz; nothing above the 5th harmonic over 0.06 cm or 0.07 degrees), so filtering it would only have
+  cost character. No IK popping, no foot-lock fight (slide 0.004 cm).
+- **Fix:** `?cam=held` moves the camera on the drawings, so the whole picture holds with him. What is left (1.9 px) is
+  the walk's own stepping. The background now moves on twos or threes too; that is the trade, and normal for a follow pan.
+  **`?cam=held` is NOT the shot's default yet** (`?shot=anime-walk` alone still pans on ones): the compare page uses it
+  for both new panels. Sourabh or main decides; to make it the default flip `camHeld` in `animeWalk.js`.
+- **Old walk cleaned** (`node tools/mocap/walk-clean.mjs` -> `src/walk/walkClean.json`, `?walk=clean`; `walk.json` and
+  the lab views are untouched): (a) the hip drop at each heel strike (4.7 cm inside 4 frames, which the head and
+  shoulders rode) keeps only its smooth bob, lowered 0.5 cm so no leg reaches further; (b) 20 stance frames where the
+  foot roll rang 0.8 degrees around flat are truly flat; (c) acting: chest up (`lean` -1, was 1.5 forward), head level,
+  loose fist, as the shot asks. Motion, timing (28 frame cycle, 14 drawings on twos) and arms are the capture's.
+  Twos only: a threes version needs the 28 frame table resampled, not done.
+- Not looked at (next job, walk physics): hair and hem keys, sleeves. If any shake remains on the cleaned walk it is there.
+
+### 3. Calm body, per part (travel over one cycle, every sample of the table)
+
+| Part | Old cleaned: side / up / forward | Proud fixed: side / up / forward | Proud Job 3 |
+|---|---|---|---|
+| Head, cm | 2.4 / 4.6 / 2.6 | 4.2 / 4.2 / 4.3 | 6.4 / 4.3 / 4.0 |
+| Chest, cm | 1.6 / 4.6 / 3.1 | 3.8 / 4.1 / 4.8 | 5.4 / 4.2 / 3.6 |
+| Hands, cm (left, right forward swing) | 17.7, 17.4 | 36.3, 27.2 | 33.2, 27.4 |
+| Feet, cm forward | 59.0, 60.1 | 71.1, 68.1 | same |
+| Head turn, degrees: yaw / pitch / roll | 1.8 / 1.1 / 1.3 | 3.1 / 1.7 / 1.4 | 3.4 / 3.4 / 2.7 |
+| Chest, degrees | 7.2 / 1.6 / 2.7 | 6.3 / 3.4 / 2.0 | 6.2 / 8.5 / 4.9 |
+| Hips, degrees | 4.8 / 1.3 / 6.5 | 10.2 / 2.5 / 4.0 | 10.2 / 6.2 / 4.0 |
+
+Proud changes in the bake (`CALM`, `SHOULDER_SWING`, `ELBOW_KNEE`, `ELBOW_KEEP`): fore-aft rocking of hips and chest and
+the tilt passed up to the head are turned down (chest pitch 8.5 to 3.4 degrees), side sway to 70%; the arm swings more
+from the shoulder (upper arm fore-aft times 1.8) and pumps less at the elbow (peak bend 58 to 40 degrees).
+Still true: the old walk is the calmer one everywhere above the hips, and its left and right hands swing evenly;
+Proud's left hand travels a third further than its right.
+
+### 4. The two weak points from Job 3
+
+Measured in chest space: the left hand never crosses the body (wrist stays 20 cm or more out from the centre line, torso
+half width 21.5) and the right elbow sits 21 to 23 cm out, at rest width. Both were the 3/4 view: a forearm lifted in
+front of the hip draws over the belly, an arm swung back draws away from the body. A sideways limit (`shape()` in the
+bake) is in place but hardly bites. What helped is the lower elbow bend: the forearm no longer lies level.
+
+### Checks after the change
+
+Planted feet (`tools/shot-feet.mjs`): Proud 0.006 cm, clean 0.004 cm, 0.01 px on screen. Contact knee Proud 5.1 degrees
+both legs. `walk-phase` PASS, `walk-calm` PASS. `shot-feet.mjs` no longer crashes on the old tables.

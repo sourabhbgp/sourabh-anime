@@ -128,12 +128,13 @@ function collide(dU, dF) {
 }
 
 /** Bone tracks of one side -> per-frame joint values. */
-export function solveSide(track, side, { C, Cf, win }) {
+export function solveSide(track, side, { C, Cf, win, shape }) { // shape(u, f): optional, reshapes the calibrated bone directions in place before the collision pass
   const n = track.length;
   const dU = [], dF = [];
   for (const fr of track) {
     const raw = { u: fr[side].dU.clone().applyQuaternion(C), f: fr[side].dF.clone().applyQuaternion(C) };
     raw.f.applyQuaternion(ID.clone().slerp(Cf, 1 - smoothstep(raw.u.angleTo(raw.f), 45 * D, 95 * D)));
+    if (shape) shape(raw.u, raw.f);
     const c = collide(raw.u, raw.f);
     dU.push(c.dU); dF.push(c.dF);
   }
