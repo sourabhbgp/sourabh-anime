@@ -1,7 +1,7 @@
 # Walk physics report
 
-Made by `shots/anime-walk/physics/measure.mjs` on 2026-11-10 19:44 UTC. Rules and limits: `RULEBOOK.md`.
-Code state: commit 8049065 plus the working tree as served by Vite. Walk data (sha1, first 10): walkClean.json 4fc29d776f (uncommitted edits by job 3b), walk.json c724422c2a, walkClean.json 4fc29d776f.
+Made by `shots/anime-walk/physics/measure.mjs` on 2026-11-10 19:50 UTC. Rules and limits: `RULEBOOK.md`.
+Code state: commit 97f58f0 plus the working tree as served by Vite. Walk data (sha1, first 10): walkClean.json 4fc29d776f, walk.json c724422c2a, walkClean.json 4fc29d776f.
 
 ## clean (CMU 35_02 rebaked, on twos, camera on the drawings: what ?shot=anime-walk plays)
 
