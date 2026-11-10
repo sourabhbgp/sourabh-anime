@@ -582,3 +582,10 @@ walk, hair or plate was changed.
   0.3 (held drawing, grain only) and 6.7 to 8.3 (new drawing), so 36 drawings on twos with the camera on the drawings, none frozen.
   `node tools/walk-phase.mjs` PASS. Only page error: the old `favicon.ico` 404.
 - Not done: nobody has watched it at speed yet. The clip does not loop cleanly (he travels), by design.
+
+## Sourabh's verdict (2026-11-11)
+
+Final MP4 (animewalk-final.mp4): walking 8.5/10. Character still needs work: clothes, hair. Open questions he raised:
+interaction with objects (foot catching a stone, vaulting a fallen tree with one hand on it) and walk variations (happy,
+sad, slow). Decision: film moves to the Cloud River mix (ChatGPT frames + AniSora on Modal + HyperFrames); this 3D hero is
+parked as a helper (walk cycles, pose and angle guides) and a possible game character later.
