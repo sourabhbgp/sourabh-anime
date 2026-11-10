@@ -1,6 +1,6 @@
 // Stills of the anime-walk shot from the running dev server.
 //   node tools/shot-snap.mjs <outPrefix> <frame,frame,...> [extra query, e.g. "&raw=1"]
-// Writes shots/anime-walk/work/<outPrefix>-f<frame>.png (1080x1920).
+// Writes shots/anime-walk/work/<outPrefix>-f<frame>.png (1920x1080).
 import puppeteer from 'puppeteer-core';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -9,7 +9,7 @@ const out = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../sh
 fs.mkdirSync(out, { recursive: true });
 const browser = await puppeteer.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: 'new', protocolTimeout: 600000, args: ['--use-angle=metal', '--enable-webgl', '--ignore-gpu-blocklist'] });
 const page = await browser.newPage();
-await page.setViewport({ width: 1080, height: 1920 });
+await page.setViewport({ width: 1920, height: 1080 });
 const errors = [];
 page.on('console', (m) => { if (m.type() === 'error' && m.text().trim()) errors.push(m.text()); });
 page.on('pageerror', (e) => errors.push(String(e)));

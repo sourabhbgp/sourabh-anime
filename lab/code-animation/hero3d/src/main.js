@@ -14,11 +14,14 @@ import { makeWalkClip } from './walk/walkClip.js';
 import { setupAnimeWalk } from './shot/animeWalk.js';
 
 const q = new URLSearchParams(location.search);
-if ((q.get('shot') || '').startsWith('anime-walk')) { q.set('view', 'animewalk'); if (q.get('shot') === 'anime-walk-compare') q.set('compare', '1'); } // the anime-walk shot: src/shot/
+if ((q.get('shot') || '').startsWith('anime-walk')) q.set('view', 'animewalk'); // the anime-walk shot: src/shot/ (the compare page is compare.html)
+const isShotView = q.get('view') === 'animewalk';
+if (isShotView) document.body.classList.add('shot'); // landscape 16:9
+if (q.has('embed')) document.body.classList.add('embed');
 const isBodyMatch = q.get('view') === 'matchbody'; // full body framed like the full-body reference
 const isMatch = q.get('view') === 'match' || isBodyMatch; // round 3: front ortho view framed exactly like the master image
 const wide = q.get('wide') === '1' && !q.has('snap') && !isMatch; // inspection mode: canvas fills the window
-const W = 1080, Hpx = isBodyMatch ? 1914 : isMatch ? 1080 : 1920; // 9:16 reel frame (square for match)
+const W = isShotView ? 1920 : 1080, Hpx = isShotView ? 1080 : isBodyMatch ? 1914 : isMatch ? 1080 : 1920; // 9:16 reel frame (square for match, 16:9 for the film shot)
 const canvas = document.getElementById('c');
 if (wide) document.body.classList.add('wide');
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true });
@@ -162,11 +165,11 @@ async function poll() {
   try { st.textContent = (await (await fetch('/status.txt?' + Date.now())).text()).trim(); } catch {}
   setTimeout(poll, 2000);
 }
-if (!q.has('snap')) poll(); else st.remove();
+if (!q.has('snap') && !q.has('embed')) poll(); else st.remove();
 
 // View buttons
 const nav = document.getElementById('views');
-if (q.has('snap')) nav.remove();
+if (q.has('snap') || q.has('embed')) nav.remove();
 else for (const k of Object.keys(VIEWS)) {
   const a = document.createElement('a');
   a.href = '?view=' + k + (spin ? '&spin=1' : '') + (wide ? '&wide=1' : '');

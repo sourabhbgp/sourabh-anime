@@ -17,9 +17,8 @@ export function makeHairKeys(rig) {
   const teeLift = rig.hero.getObjectByName('teeLift');
   const q = new THREE.Quaternion();
   return {
-    /** fd: the drawing's frame (even). poseOf(i): cycle pose at shot frame i. */
-    apply(fd, poseOf) {
-      const a = poseOf(fd - 2).root.pos, b = poseOf(fd - 4).root.pos, c = poseOf(fd).root.pos;
+    /** c: pelvis position of this drawing, a: of the drawing before it, b: of the one before that. */
+    apply(c, a, b) {
       const vy = a.y - b.y; // one drawing late
       for (const j of joints) {
         const ang = clamp((-vy / j.len) * 0.9 * j.k, -0.16, 0.16);

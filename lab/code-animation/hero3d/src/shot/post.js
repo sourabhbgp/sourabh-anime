@@ -2,11 +2,11 @@
 // compositor would, on linear float targets.
 import * as THREE from 'three';
 
-const W = 1080, H = 1920;
 const VERT = 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }';
 const SRGB = `vec3 toS(vec3 c){ c = max(c, 0.0); return mix(c * 12.92, 1.055 * pow(c, vec3(1.0 / 2.4)) - 0.055, step(0.0031308, c)); }`;
 
 export function makePost(renderer, S) {
+  const W = S.w, H = S.h;
   const rt = (w, h, o = {}) => new THREE.WebGLRenderTarget(w, h, { type: THREE.HalfFloatType, depthBuffer: false, ...o });
   const bg = rt(W, H), chr = rt(W, H, { depthBuffer: true, samples: 4 }), sh = rt(W / 2, H / 2, { depthBuffer: false, samples: 4 });
   const shA = rt(W / 2, H / 2), shB = rt(W / 2, H / 2), comp = rt(W, H), blA = rt(W / 4, H / 4), blB = rt(W / 4, H / 4);
@@ -73,11 +73,11 @@ export function makePost(renderer, S) {
   const copy = mat(`${SRGB} uniform sampler2D t; varying vec2 vUv; void main(){ gl_FragColor = vec4(toS(texture2D(t, vUv).rgb), 1.0); }`, { t: { value: bg.texture } });
 
   const clear = new THREE.Color(0, 0, 0);
-  function render({ bgScene, bgCamera, frame, drawChar, drawShadow, closeup = false, raw = false, hideChar = false }) {
+  function render({ bgScene, bgCamera, frame, drawChar, drawShadow, raw = false, hideChar = false }) {
     const old = renderer.getClearAlpha();
     renderer.setClearColor(clear, 0);
     renderer.setRenderTarget(bg); renderer.clear(); renderer.render(bgScene, bgCamera);
-    const hasChar = !closeup && !hideChar;
+    const hasChar = !hideChar;
     if (hasChar) {
       renderer.setRenderTarget(sh); renderer.clear(); drawShadow();
       doBlur(sh, shA, shB, 1.0, W / 2, H / 2);
