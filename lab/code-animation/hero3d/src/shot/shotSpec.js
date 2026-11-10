@@ -44,7 +44,9 @@ export const SHOT = {
   rimCol: [1.0, 0.94, 0.80], rimAmt: 0.5, rimDir: [-2.0, -1.4],
   charTint: [1.0, 0.975, 0.93],                      // warm evening key on the lit tones
   charLift: [0.60, 0.58, 0.80], charLiftAmt: 0.28,   // the plate has no near-black (darkest about 85,85,110): his darks lift toward its violet air
-  ink: 0.62,                                         // line weight against the lab default (1 = as built)
+  ink: 1.0,                                          // line weight against the lab default (about 1.5 px here; the plate's lines are about 2 px)
+  inkTone: 0.8,                                      // ink = the fill's shadow tone times this (plate: line is the fill at about 0.74)
+  charSoft: 0.8,                                     // px: his edges softened to the plate's (a 2.3x upscale, edges about 2 px wide)
   celShade: [0.80, 0.72, 0.92],                      // shadow tone = lit tone times this (the plate's violet shade), blended with the built shadow
   celShadeMix: 0.8,
   teeCel: 0.3,                                      // the tee gets a form shadow on the side away from the key (as built it is always lit, with painted folds)

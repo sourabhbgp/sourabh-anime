@@ -31,14 +31,15 @@ export function makePost(renderer, S) {
     tBg: { value: bg.texture }, tChar: { value: chr.texture }, tShadow: { value: shB.texture },
     uShadowCol: { value: new THREE.Vector3() }, uShadowAmt: { value: 0 }, uRimCol: { value: new THREE.Vector3() }, uRimAmt: { value: 0 },
     uRimDir: { value: new THREE.Vector2() }, uCharTint: { value: new THREE.Vector3() }, uChar: { value: 1 }, uBgSoft: { value: 0 },
-    uDebug: { value: 0 }, uContactAmt: { value: 0 }, uLift: { value: new THREE.Vector3() }, uLiftAmt: { value: 0 },
+    uDebug: { value: 0 }, uSoft: { value: 0 }, uContactAmt: { value: 0 }, uLift: { value: new THREE.Vector3() }, uLiftAmt: { value: 0 },
   };
   const compMat = mat(`${SRGB}
-    uniform sampler2D tBg, tChar, tShadow; uniform vec3 uShadowCol, uRimCol, uCharTint, uLift; uniform float uShadowAmt, uRimAmt, uChar, uContactAmt, uLiftAmt, uDebug; uniform vec2 uRimDir;
+    uniform sampler2D tBg, tChar, tShadow; uniform vec3 uShadowCol, uRimCol, uCharTint, uLift; uniform float uShadowAmt, uRimAmt, uChar, uContactAmt, uLiftAmt, uDebug, uSoft; uniform vec2 uRimDir;
     varying vec2 vUv;
     void main(){
       vec3 b = toS(texture2D(tBg, vUv).rgb);
-      vec4 c = texture2D(tChar, vUv);
+      vec2 so = vec2(1.0 / ${W}.0, 1.0 / ${H}.0) * uSoft; // his layer softened a touch, to the plate's edge width
+      vec4 c = texture2D(tChar, vUv) * 0.36 + (texture2D(tChar, vUv + so) + texture2D(tChar, vUv - so) + texture2D(tChar, vUv + so * vec2(1.0, -1.0)) + texture2D(tChar, vUv + so * vec2(-1.0, 1.0))) * 0.16;
       float a = clamp(c.a, 0.0, 1.0) * uChar;
       // shadow: red = his cast shadow, mixed toward the plate's own violet shadow colour; green = the contact under a planted foot
       vec2 sg = clamp(texture2D(tShadow, vUv).rg, 0.0, 1.0) * uChar;
@@ -112,7 +113,7 @@ export function makePost(renderer, S) {
     U.uShadowCol.value.set(...S.shadowCol); U.uShadowAmt.value = S.shadowAmt;
     U.uRimCol.value.set(...S.rimCol); U.uRimAmt.value = raw ? 0 : S.rimAmt; U.uRimDir.value.set(...S.rimDir);
     U.uCharTint.value.set(...(raw ? [1, 1, 1] : S.charTint));
-    U.uContactAmt.value = S.contactAmt ?? 0; U.uLift.value.set(...(S.charLift || [0, 0, 0])); U.uLiftAmt.value = raw ? 0 : (S.charLiftAmt ?? 0);
+    U.uSoft.value = raw ? 0 : (S.charSoft ?? 0); U.uContactAmt.value = S.contactAmt ?? 0; U.uLift.value.set(...(S.charLift || [0, 0, 0])); U.uLiftAmt.value = raw ? 0 : (S.charLiftAmt ?? 0);
     pass(compMat, comp);
     doBlur(comp, blA, blB, 2.0, W / 4, H / 4);
     doBlur(blB, blA, blB, 2.0, W / 4, H / 4);

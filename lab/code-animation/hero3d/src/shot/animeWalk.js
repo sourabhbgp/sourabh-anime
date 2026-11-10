@@ -4,10 +4,14 @@
 //   drawing stays locked to the ground and the planted foot stays on its spot whatever samples are picked.
 // - Camera (pan, push) on ones. It never translates, so the painted plate, a plane far away, moves exactly as the world does.
 // - ?old=1 plays the walk this replaced (CMU 35_02, src/walk/walk.json) the old way, for the compare page.
+// - ?walk=clean plays that old walk cleaned (src/walk/walkClean.json, tools/mocap/walk-clean.mjs), on twos.
+// - ?cam=held moves the camera on the drawings instead of on ones: the whole picture holds with him, so he does not step
+//   back and forth against the frame (the "vibration": tools/walk-calm.mjs measures it). ?dense=1 draws every sample (measuring).
 // - ?actor=unitychan puts the benchmark character on the same path, camera and plate (study only, see refs/LICENCES.md).
 import * as THREE from 'three';
 import newData from '../walk/walkAnime.json';
 import oldData from '../walk/walk.json';
+import cleanData from '../walk/walkClean.json';
 import { buildRig } from '../anim/rig.js';
 import { updateToon, setLightDir, outlineUniforms } from '../toon.js';
 import { COLORS, LINE } from '../spec.js';
@@ -52,9 +56,9 @@ function newWalk(timing) {
   });
   return { name: timing, M, stride: d.stride, samples, hold: T.hold, pose: (i) => poseFrom(d, ((i % M) + M) % M, S.hand, S), data: d, legs: d.legs };
 }
-function oldWalk() { // as it was: every second frame of the 28 frame CMU cycle, relaxed hands, the old lean
-  const d = oldData, M = d.N;
-  return { name: 'old', M, stride: d.v * M / d.fps, samples: Array.from({ length: M / 2 }, (_, j) => j * 2), hold: 2, pose: (i) => poseFrom(d, ((i % M) + M) % M, { relaxed: 1 }, { lean: 1.5, headYaw: 0, headPitch: -2 }), data: d, legs: d.legs };
+function oldWalk(d = oldData, name = 'old') { // as it was: every second frame of the 28 frame CMU cycle, relaxed hands, the old lean
+  const M = d.N;
+  return { name, M, stride: d.v * M / d.fps, samples: Array.from({ length: M / 2 }, (_, j) => j * 2), hold: 2, pose: (i) => poseFrom(d, ((i % M) + M) % M, { relaxed: 1 }, { lean: 1.5, headYaw: 0, headPitch: -2 }), data: d, legs: d.legs };
 }
 
 export function setupAnimeWalk({ hero, scene, camera, renderer, query }) {
@@ -64,7 +68,9 @@ export function setupAnimeWalk({ hero, scene, camera, renderer, query }) {
   const shadowView = query.get('shadowview') === '1'; // the shadow matte: red = cast shadow, green = foot contact
   const plain = query.get('plain') === '1'; // flat grey ground instead of the plate: for reading the motion
   const actorName = query.get('actor');
-  const walk = query.get('old') === '1' ? oldWalk() : newWalk(query.get('timing') || S.timing);
+  const walk = query.get('old') === '1' ? oldWalk() : query.get('walk') === 'clean' ? oldWalk(cleanData, 'clean') : newWalk(query.get('timing') || S.timing);
+  if (query.get('dense') === '1') { const st = walk.M > 72 ? 2 : 1; walk.samples = Array.from({ length: walk.M / st }, (_, j) => walk.samples[0] + j * st); walk.hold = 1; }
+  const camHeld = query.get('cam') === 'held';
   const nD = walk.samples.length, cycleFrames = nD * walk.hold, ds = walk.stride / walk.M, vAvg = walk.stride / (cycleFrames / FPS);
   camera.aspect = S.w / S.h;
   scene.background = null;
@@ -193,7 +199,7 @@ export function setupAnimeWalk({ hero, scene, camera, renderer, query }) {
     rig.apply(pose);
     hairKeys.apply(pose.root.pos, walk.pose(drawingNo(dr.D - 1)).root.pos, walk.pose(drawingNo(dr.D - 2)).root.pos);
     if (other) other.seek(f, query.get('ones') === '1' ? 1 : walk.hold, startZ);
-    setCamera(f / FPS);
+    setCamera((camHeld ? f - (f % walk.hold) : f) / FPS);
     rig.finish(camera, pose);
     setLightDir(...S.light);
     updateToon(camera);
@@ -221,7 +227,7 @@ export function setupAnimeWalk({ hero, scene, camera, renderer, query }) {
   window.__clip = { fps: FPS, dur: DUR, frames: FRAMES, walkFrames: FRAMES };
   window.__shot = {
     S, hero, camPos: camPos.toArray(), camAz: camAz / D2R, camSide, toPlate: (x, y, z) => toPlate(new THREE.Vector3(x, y, z)),
-    data: walk.data, walk: { name: walk.name, samples: walk.samples, hold: walk.hold, M: walk.M, stride: walk.stride, cycleFrames, v: vAvg },
+    camMode: camHeld ? 'the drawings' : 'ones', data: walk.data, walk: { name: walk.name, samples: walk.samples, hold: walk.hold, M: walk.M, stride: walk.stride, cycleFrames, v: vAvg },
     drawingAt,
     /** screen position (px, 1920x1080) and world position of the ball and heel points on the sole of foot k: the planted-feet check */
     sole(k) {
@@ -329,26 +335,34 @@ const KEEP_FOLDS = new Set([0, 1, 7, 8]); // of the tee's 11 painted fold shapes
 function styleToPlate(hero) {
   const hex = (c) => new THREE.Color(c);
   const shade = new THREE.Color(...S.celShade);
-  // ink per fill: dark navy on the tee, dark brown on skin, blue-grey on hair, never black
-  const INK = { skin: hex(0x7a4630), tee: hex(0x121a3c), trim: hex(0x7a5412), hair: hex(0x15161f), shorts: hex(0x0d0d14), sole: hex(0x6f6a78), strap: hex(0x101a40) };
+  // ink per fill, as the plate draws its own lines (measured: about 2 px, the fill's colour at about 0.74, never black):
+  // the part's shadow tone, a step darker. Navy on the tee, brown on skin, blue-grey on hair.
+  const inkOf = (lit, k = S.inkTone) => hex(lit).multiply(shade).multiplyScalar(k);
+  const INK = { skin: inkOf(COLORS.skin[0]), tee: inkOf(COLORS.tee[0], 0.7), trim: inkOf(COLORS.teeTrim[0]), hair: hex(0x15161f), shorts: hex(0x0d0d14), sole: inkOf(COLORS.slipperSole[0]), strap: inkOf(COLORS.slipperStrap[0], 0.7) };
+  let teeShadow = null;
   const near = (c, h) => { const d = hex(h); return Math.abs(c.r - d.r) + Math.abs(c.g - d.g) + Math.abs(c.b - d.b) < 0.02; };
   const fillOf = (c) => near(c, COLORS.skin[0]) ? 'skin' : near(c, COLORS.tee[0]) ? 'tee' : near(c, COLORS.teeTrim[0]) ? 'trim' : near(c, COLORS.hair[0]) ? 'hair'
     : near(c, COLORS.shorts[0]) ? 'shorts' : near(c, COLORS.slipperSole[0]) ? 'sole' : near(c, COLORS.slipperStrap[0]) ? 'strap' : null;
   const inFace = (o) => { for (; o; o = o.parent) if (o.name === 'face') return true; return false; };
   const clones = new Map();
   let fold = 0;
+  const folds = [], done = new Set();
   const report = { hidden: 0, shells: {}, flat: 0 };
   hero.traverse((o) => {
     if (!o.isMesh) return;
     if (HIDE.test(o.name)) { o.visible = false; report.hidden++; return; }
-    if (o.name === 'teeFold') { if (!KEEP_FOLDS.has(fold++)) { o.visible = false; report.hidden++; } return; }
+    if (o.name === 'teeFold') { if (!KEEP_FOLDS.has(fold++)) { o.visible = false; report.hidden++; } else folds.push(o); return; }
     const u = o.material?.userData?.uniforms;
     if (u) { // cel fill: one hard edge, no soft side gradient, shadow tone pulled toward the plate's violet shade
+      if (done.has(o.material)) return; // a material shared by several meshes is styled once
+      done.add(o.material);
       if (!u.uIsFace?.value) u.uSoft.value = 0.006;
       u.uSide.value = 0;
-      if (fillOf(u.uLit.value) === 'tee') u.uThresh.value = S.teeCel;
+      const kind = fillOf(u.uLit.value);
+      if (kind === 'tee') u.uThresh.value = S.teeCel;
       const target = u.uLit.value.clone().multiply(shade);
-      u.uShadow.value.lerp(target, S.celShadeMix);
+      u.uShadow.value.lerp(target, kind === 'hair' ? S.celShadeMix * 0.3 : S.celShadeMix); // hair keeps most of its built dark tone, or it reads as one flat shape
+      if (kind === 'tee') teeShadow = u.uShadow.value;
       u.uMid.value.copy(u.uShadow.value);
       u.uHairCol.value.lerp(target, S.celShadeMix * 0.6);
       return;
@@ -369,6 +383,8 @@ function styleToPlate(hero) {
     if (near(m.color, COLORS.line) && /^(tee|collar|sleeve)/.test(o.name)) { o.material = flatInk(m, INK.tee, clones); report.flat++; }
     else if (near(m.color, COLORS.lineSkinOuter)) { o.material = flatInk(m, INK.skin, clones); report.flat++; }
   });
+  // the kept tee folds are the tee's one shadow tone
+  if (teeShadow && folds.length) { const m = folds[0].material.clone(); m.color.copy(teeShadow); for (const o of folds) o.material = m; }
   // painted legs and shorts (legs.js: R and B channels are lines, G is the shadow shape)
   hero.traverse((o) => {
     const P = o.material?.userData?.paint;
@@ -380,7 +396,7 @@ function styleToPlate(hero) {
       // legs: keep the knee arc and the ankle bones, drop the calf, tendon and Achilles lines (y 0.14 to 0.44 m)
       const row = (y) => (1 - (y - 0.03) / 0.77) * c.height;
       g.fillStyle = '#00ffff'; g.fillRect(0, row(0.44), c.width, row(0.14) - row(0.44));
-      P.uColR.value.copy(INK.skin); P.uColB.value.copy(INK.skin);
+      P.uColR.value.copy(INK.skin); P.uColB.value.copy(INK.skin); P.uColG.value.copy(o.material.userData.uniforms.uShadow.value);
     } else {
       // shorts: fold shapes stay as the one shadow tone, the thin ink (stitch, pockets, fly, seams) goes
       g.fillStyle = '#ffff00'; g.fillRect(0, 0, c.width, c.height);

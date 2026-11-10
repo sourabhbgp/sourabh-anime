@@ -283,9 +283,10 @@ darkened copy, labelled `PLACEHOLDER: mirrored plate edge` in the picture. No ne
 ## Job 5 result: fantasy plate wired in, hero matched to it (2026-11-11)
 
 Live: `?shot=anime-walk` (new link-free flag `&shadowview=1` shows the shadow matte: red cast, green contact).
-Pictures in `shots/anime-walk/work/` (gitignored): `j5-before-after.png` (frame 36, old on top), `j5-d-f000/036/069.png`,
-`j5-d-side.png` (him beside the red cottage, full size), `j5-d-zoom.png` (2x), `j5-strip.png` (12 drawings),
-`j5-before-crop.png` (old hero, 2x).
+Pictures in `shots/anime-walk/work/` (gitignored): `j5-before-after.png` (frame 36, old on top), `j5-before-f000/036/069.png`, `j5-after-f000/036/069.png`,
+`j5-side-by-cottage.png` (him beside the red cottage, full size), `j5-after-zoom.png` (2x), `j5-before-crop.png` (old
+hero, 2x), `j5-after-unitychan-f036.png`. The after frames were shot on the working-tree walk of the job running in
+parallel (`walkAnime.json` was dirty and is not in this commit).
 
 ### Plate and camera
 
@@ -311,8 +312,11 @@ shadow on grass (200, 210, 127) to (141, 147, 177), a violet mix, not a multiply
 - **Lines removed:** tee fold ink, hem stitch, cuff ribs, sleeve fold, elbow tick, armpit folds, 7 of the 11 painted tee
   folds (kept: the long fall from each shoulder, front and back), calf, tendon and Achilles lines on the legs (kept: knee
   arc, ankle bones), all thin ink on the shorts (stitch, pockets, fly, seams; the fold shapes stay as the shadow tone).
-- **Ink:** 0.62 of the lab weight, colour follows the fill: navy on the tee, brown on skin, blue-grey on hair, never
-  black. Face ink is untouched (master face locked).
+- **Ink:** measured on the plate: lines about 2 px wide, the fill's own colour at about 0.74. So his ink keeps the lab
+  weight (about 1.5 px here; a first try at 0.62 was thinner AND darker than the plate, the wrong way) and its colour is
+  the part's shadow tone times 0.8: pale brown on skin, navy on the tee, blue-grey on hair, never black. Face ink is
+  untouched (master face locked).
+- **Edges:** his layer is softened 0.8 px in the comp (`charSoft`), to the plate's edge width.
 - **Tones:** two per part. Shadow tone = lit tone times the plate's violet shade (0.80, 0.72, 0.92), 80% mixed in. The tee
   now takes a form shadow on the side away from the key (it was always lit with painted folds).
 - **Light:** two directions, on purpose. The plate's sun is upper left and a little behind; used as the cel key it would
@@ -329,13 +333,12 @@ shadow on grass (200, 210, 127) to (141, 147, 177), a violet mix, not a multiply
   through both feet (`castShear`), in the plate's violet. A lifted foot's shadow leaves the foot, a planted one touches.
 - Contact patch under each planted foot, own strength (`contactAmt`).
 
-### What still does not match (score 6.5 / 10)
+### What still does not match (score 7 / 10)
 
 1. Value and saturation: his navy, black shorts and hair are still the darkest, most saturated things in the frame. More
    lift would start to change the locked outfit colours; that is Sourabh's call.
-2. Edge quality: the plate is a soft 2.3x upscale with pale brown lines round every shape; he is crisp vector-clean.
-   Diffusion hides some of it. A plate drawn at full size, or a slight soften on him, would close it.
-3. Hair is one flat dark shape (no second tone or shine read at this size); the plate gives every mass two tones.
+2. Line character: the plate's lines wobble like a brush; his are even machine lines. Close in width and colour now, not in hand.
+3. Hair is close to one flat dark shape (its two tones are near each other); the plate gives every mass two clear tones.
 4. Small ticks left on knee, ankle and neck; fine at this size, a key animator might drop the neck lines too.
 5. Shadow is a sheared silhouette, not geometry: right for this flat path, wrong if he ever passes a wall or step.
 6. Not done: no MP4 (`tools/render.mjs` not run), hair and hem keys untouched (next job), `?layout=1` guide still draws
