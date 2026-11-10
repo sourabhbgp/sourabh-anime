@@ -159,3 +159,25 @@ What this means for the rebake: confidence in TV anime reads as slow and level, 
 cycle gives 6 drawings per step on twos, faster than clip 1; keep the hip bob near or under its captured 6% of leg
 length (about 3% of height), keep some side sway, and hold the planted foot. The working rule "12 frames per step on
 twos, 6 drawings per step" stands as the fast end; 16 to 24 frames per step is the calm end.
+
+## Job 2 result: the painted plate (2026-11-10)
+
+- **Plate:** `public/shot/plate.jpg`, 2508 px square, JPG quality 92. Source `shots/anime-walk/work/plate-b.png`
+  (1254 px, Codex image tool, guide as layout reference; jobs and prompt in `work/plate-jobs.json`, log in
+  `work/codex-images.jsonl`). `plate-a.png` is the other try: also usable, harder light, pillars further from the guide.
+  Only two tries were made: the weekly Codex limit read 98% used after them.
+- **Upscale:** `scripts/upscale_art.sh` was not used as is, because it always resizes to 1440 px wide (1.15x here).
+  Same Real-ESRGAN binary and model (`realesr-animevideov3`, 4x), then down to 2508 px (2x).
+- **Picture:** Bengaluru lane, cream, yellow, terracotta and green compound walls, two gates, kolam at the left gate,
+  gulmohar, coconut palm, bougainvillea, cable pole, tiled porch. No text, people or vehicles. Light from upper left,
+  painted shadows fall right and down.
+- **Lines up** (blend with the guide: `work/plate-b-blend.png`; live frames `work/plateb-f000.png`, `-f036`, `-f070`):
+  wall top and both gate pillars sit on the guide; the road edge matches on the right and is about 20 px high on the
+  left (of 1254, about 7 cm at wall depth); his feet stand on the asphalt in all three frames; the gates are about
+  1.85 m, so the gate top is just over his head. No plate edge shows at either end of the camera turn.
+  `shotSpec.js` plate numbers were left unchanged.
+- **Does not line up / open:** the houses above the wall are a little tall for the lens (balcony reads near), fine at
+  phone size. The hero's cast shadow is still wrong (barely visible, not a shape under the feet like the plate's tree
+  shadows): not touched, `SHOT.light` also lights the hero, so it belongs to the finish job. When fixing, match the
+  plate: shadows fall to picture right and toward the camera, cool violet, soft edged.
+- The hero looks flatter and harder edged than the plate (no warm light on him yet): finish job.
