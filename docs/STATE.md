@@ -1,5 +1,12 @@
 # State
 
+## 2026-11-11: anime walk test CLOSED, 3D hero PARKED (branch `lab/hero-anime-walk`, worktree ~/Desktop/sourabh-anime-code-anim)
+
+- Walk scored 8.5/10 by Sourabh (final MP4 `lab/code-animation/hero3d/shots/animewalk-final.mp4`); character look still needs work.
+- Film method decided: Cloud River mix (ChatGPT frames + AniSora on Modal + HyperFrames). The 3D hero is a helper only.
+- Full learnings and the parked list: `docs/research/animation/session-2026-11-11-hero-walk.md`. Shot log: `hero3d/shots/anime-walk/NOTES.md`.
+- Live page: `cd lab/code-animation/hero3d && npm run dev` (port 5181): `?shot=anime-walk`, `compare.html`, `looks.html`.
+
 ## 2026-11-04: code-built hero lab, VERSION 1 CLOSED (branch `lab/code-animation`, worktree ~/Desktop/sourabh-anime-code-anim)
 
 - Hero fully built in code in Three.js, head to toe, no ChatGPT frames: `lab/code-animation/hero3d/` (`npm run dev`, port 5181).
