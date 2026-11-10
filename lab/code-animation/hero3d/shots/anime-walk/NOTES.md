@@ -501,3 +501,67 @@ and shorts lags peak (`j8-peaks-zoom.png`, `j8-threes-zoomA/B.png`): no thigh th
    the end of the forward swing" is not done: the tube only trails.
 4. K1 (1.6 cm) is the bone's number. The lower tee is partly weighted to the thighs, so the drawn hem moves less.
 5. Cloth surface buzz (K5) was not scanned. Nobody has watched it at speed; no MP4.
+
+## Job 10 result: the look is 07, coloured lines with tinted shadows (2026-11-11)
+
+Target: `public/looks/07-coloured-line-tinted-shadow.png`. Live side by side: `?shot=anime-walk&lookref=07` (any of 00 to 08).
+Pictures in `shots/anime-walk/work/` (gitignored): `j10-f008/036/060.png`, `j10-before-f036/060.png`, crops ours left and 07
+right at the same figure height `j10-vs07-face/tee/hands/legs/figure.png` (`python3 tools/look-crops.py j10 60`),
+`j10-shadows.png`, `j10-lookref-page.png`.
+
+### Where things live
+
+- `src/shot/look.js`: `styleLook()` (was `styleToPlate()` in `animeWalk.js`) and the `lookref` view. Shot level only.
+- `shotSpec.js` `look`: per fill a lit tone, a shadow tone, an ink, optional strip or band. All measured on 07 by row scans.
+- `toon.js`: two additions, both off by default so the lab views are unchanged: `uHi` (thin light strip just inside the
+  line on the key side) and `uBand` (hair highlight band in head space, toothed lower edge). Cache key and the
+  `gl_FragColor` line untouched.
+- `post.js`: split-tone key tint (lights only), `charSat`, the plate's own `plateSat` and `plateGamma`, the cast shadow.
+
+### What 07 measures, and what the hero does now (frame 60, display values)
+
+| | 07 | ours |
+|---|---|---|
+| skin lit / shadow / strip / ink | fda568 / c8705d / fcd098 / 571b04 | faa660 / d46f56 / fde59f / 4d1908 |
+| tee lit / shadow / ink | 344279 / 2c3074 / 222e69 | 2e3e84 / 252873 / 262f56 |
+| hair lit / shadow / band | 3e3841 / 2c2a36 / 5b585b | 413d4b / 25212d / 625d6f |
+| shorts lit / shadow / ink | 443840 / 2e2538 / 2c1c21 | 453a44 / 2d2538 / 221820 |
+| cast shadow on the path | 6860b0 | 6358b3 |
+| path / grass / sky | e8bbb5 / d1cf60 / 73a0ee | e7c7bb / cdd95c / 8bb9eb |
+
+- **The brief said lift the darks. The image says the opposite, and the image won.** After Job 5's lift his hair and shorts
+  were 4a495c and 4e4c5e: lighter and greyer than 07's (36333e, 443840). The milky comp lift is off (`charLiftAmt` 0); the
+  darks are deep violet-charcoal set per fill. He is not black anywhere, but he is still the darkest thing in frame, as in 07.
+- **Lines:** about 2 px (`ink` 1.6), thinner toward the key, heavier underneath. Dark red-brown on skin, navy on the tee,
+  violet-black on hair and shorts, blue on the slippers. Before, the skin line was so pale it did not read at all.
+- **Tones:** two per fill, the shadow shifted toward violet (skin: lit times 0.82, 0.70, 0.90 in display values; Job 5
+  multiplied in linear, which washed it out). Skin has a third tone: a thin peach strip on the key side, in the cel. The
+  comp rim is off: it painted over the key-side line.
+- **Hair:** two tones and one toothed highlight band. The built shine band (`hair/shine.js`) sits on the crown, out of
+  this camera's sight, so it is hidden here and the band is drawn in the cel.
+- **Skin colour is not pushed:** the locked skin stays as built; the warmth is the key tint. Face art and eyes untouched,
+  gold right eye and brown left eye kept (07 lost them; not copied).
+- **Shorts were never styled before:** `legs.js` paints them from its own pair (2f2f35), which the old classifier read as hair.
+- **Plate:** saturation 1.32, gamma 1.12, diffusion 0.16 to 0.05, less grain and vignette. 07's village is a different,
+  pinker painting; ours is only brought part of the way.
+- **Cast shadow:** shorter (`castShear` 0.52, 0.16), harder (`shadowBlur` 0.5), 07's violet, and thickened across its fall
+  (`castFat`: 0 at the feet so they stay attached, up to 20 px at the head). With the legs together it was a thin streak.
+  07's is hard-edged, so "soft" in the brief was not followed.
+
+### Checks
+
+`node tools/walk-phase.mjs` PASS. `node tools/shot-path.mjs`: 55 sole points, 0 off the path. Framing numbers unchanged.
+The one page error in `shot-snap` is `favicon.ico` 404, there before this job.
+
+### What still does not match (score 7 / 10 against 07)
+
+1. Line character: 07's lines are drawn, with taper and breaks, and it has interior drawing (shorts folds, collar bones,
+   knuckles, hair strands). Ours are even hull lines with a little weight change, and almost no interior line on the tee.
+2. Hair: 07 is a strand drawing with many small lights. Ours is clumps, two tones and one band.
+3. Face: 07's face has heavier brows and lids and a soft cheek shadow. Ours keeps the master face lines (thin at this
+   size) and the face map's hard shadow patch by the temple, which now reads rosy.
+4. Plate: paler and cooler than 07's; no peach haze from the sun side.
+5. Cast shadow is a thickened silhouette, not his figure laid on the ground: no separate arm or head shape.
+6. Tee: the two kept fold shapes read as hard diagonal streaks; 07 has a soft side band and thin fold lines.
+7. Not done: no MP4, nobody has watched the strip and band at speed (the strip is a fresnel term, so it can crawl on
+   small parts like fingers).

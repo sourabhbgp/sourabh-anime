@@ -32,12 +32,14 @@ export function makePost(renderer, S) {
     uShadowCol: { value: new THREE.Vector3() }, uShadowAmt: { value: 0 }, uRimCol: { value: new THREE.Vector3() }, uRimAmt: { value: 0 },
     uRimDir: { value: new THREE.Vector2() }, uCharTint: { value: new THREE.Vector3() }, uChar: { value: 1 }, uBgSoft: { value: 0 },
     uDebug: { value: 0 }, uSoft: { value: 0 }, uContactAmt: { value: 0 }, uLift: { value: new THREE.Vector3() }, uLiftAmt: { value: 0 },
+    uCharSat: { value: 1 }, uPlateSat: { value: 1 }, uPlateGam: { value: 1 },
   };
   const compMat = mat(`${SRGB}
-    uniform sampler2D tBg, tChar, tShadow; uniform vec3 uShadowCol, uRimCol, uCharTint, uLift; uniform float uShadowAmt, uRimAmt, uChar, uContactAmt, uLiftAmt, uDebug, uSoft; uniform vec2 uRimDir;
+    uniform sampler2D tBg, tChar, tShadow; uniform vec3 uShadowCol, uRimCol, uCharTint, uLift; uniform float uShadowAmt, uRimAmt, uChar, uContactAmt, uLiftAmt, uDebug, uSoft, uCharSat, uPlateSat, uPlateGam; uniform vec2 uRimDir;
     varying vec2 vUv;
     void main(){
       vec3 b = toS(texture2D(tBg, vUv).rgb);
+      b = pow(mix(vec3(dot(b, vec3(0.3, 0.59, 0.11))), b, uPlateSat), vec3(uPlateGam)); // the plate's own grade (richer, a little deeper)
       vec2 so = vec2(1.0 / ${W}.0, 1.0 / ${H}.0) * uSoft; // his layer softened a touch, to the plate's edge width
       vec4 c = texture2D(tChar, vUv) * 0.36 + (texture2D(tChar, vUv + so) + texture2D(tChar, vUv - so) + texture2D(tChar, vUv + so * vec2(1.0, -1.0)) + texture2D(tChar, vUv + so * vec2(-1.0, 1.0))) * 0.16;
       float a = clamp(c.a, 0.0, 1.0) * uChar;
@@ -45,7 +47,10 @@ export function makePost(renderer, S) {
       vec2 sg = clamp(texture2D(tShadow, vUv).rg, 0.0, 1.0) * uChar;
       b = mix(b, mix(uShadowCol, b * uShadowCol, 0.5), sg.r * uShadowAmt);
       b = mix(b, b * uShadowCol * 0.8, sg.g * uContactAmt);
-      vec3 col = toS(c.rgb / max(c.a, 1e-4)) * uCharTint;
+      vec3 col = toS(c.rgb / max(c.a, 1e-4));
+      float cl = dot(col, vec3(0.3, 0.59, 0.11));
+      col *= mix(vec3(1.0), uCharTint, smoothstep(0.18, 0.55, cl)); // split tone: the key warms his lights, his darks keep their violet
+      col = clamp(mix(vec3(dot(col, vec3(0.3, 0.59, 0.11))), col, uCharSat), 0.0, 1.0);
       col = mix(col, 1.0 - (1.0 - col) * (1.0 - uLift), uLiftAmt); // no near-black on the plate: his darks lift into its air
       // rim: the cel's edge on the light side, a thin hard band of the plate's light
       vec2 px = vec2(1.0 / ${W}.0, 1.0 / ${H}.0);
@@ -60,19 +65,26 @@ export function makePost(renderer, S) {
   // Cast shadow, the way a TV compositor lays it in: his own silhouette laid over on the ground. A point H px above the
   // ground line lands H * shear px away (right and down, as the plate's painted shadows fall). Clean at any eye height:
   // a true ground projection seen from 1.4 m is a hairline.
-  const shearMat = mat(`uniform sampler2D tChar; uniform vec2 uShear; uniform vec2 uAnchor; varying vec2 vUv; // uAnchor: ground line y = a + b * x (px, y up)
+  const shearMat = mat(`uniform sampler2D tChar; uniform vec2 uShear; uniform vec2 uAnchor; uniform float uFat; varying vec2 vUv; // uAnchor: ground line y = a + b * x (px, y up)
     void main(){
       vec2 p = vUv * vec2(${W}.0, ${H}.0); // px, y up
+      // uFat: the laid-over shape is thickened across its fall, more the higher the point (0 at the feet, so they stay attached):
+      // a true shadow seen from eye height is a hairline, the look paints it with body.
+      float h0 = max(0.0, (uAnchor.x + uAnchor.y * p.x - p.y) / (uShear.y + uAnchor.y * uShear.x));
+      float d = clamp(uFat * h0, 1.0, 20.0);
       float acc = 0.0;
-      for (int i = 0; i < 6; i++) {
-        float py = p.y + (float(i) - 2.5) / 6.0 * 2.0;
-        float h = (uAnchor.x + uAnchor.y * p.x - py) / (uShear.y + uAnchor.y * uShear.x); // height above the ground line, px
-        float sx = p.x - h * uShear.x;
+      for (int i = 0; i < 28; i++) {
+        // 28 points on a disc (golden-angle spiral), flattened across the fall: rounded ends, no comb
+        float r = sqrt((float(i) + 0.5) / 28.0), a = float(i) * 2.39996;
+        vec2 q = p + vec2(cos(a) * 0.7, sin(a)) * r * d;
+        float h = (uAnchor.x + uAnchor.y * q.x - q.y) / (uShear.y + uAnchor.y * uShear.x); // height above the ground line, px
+        float sx = q.x - h * uShear.x;
         vec2 src = vec2(sx, uAnchor.x + uAnchor.y * sx + h);
         acc += h > 0.0 ? clamp(texture2D(tChar, src / vec2(${W}.0, ${H}.0)).a, 0.0, 1.0) : 0.0;
       }
-      gl_FragColor = vec4(acc / 6.0, 0.0, 0.0, 1.0);
-    }`, { tChar: { value: chr.texture }, uShear: { value: new THREE.Vector2() }, uAnchor: { value: new THREE.Vector2() } });
+      acc /= 28.0;
+      gl_FragColor = vec4(mix(acc, smoothstep(0.06, 0.3, acc), smoothstep(1.0, 4.0, d)), 0.0, 0.0, 1.0);
+    }`, { tChar: { value: chr.texture }, uShear: { value: new THREE.Vector2() }, uAnchor: { value: new THREE.Vector2() }, uFat: { value: 0 } });
 
   const F = { t: { value: comp.texture }, tB: { value: blB.texture }, uDiff: { value: 0 }, uGrain: { value: 0 }, uVig: { value: 0 }, uSeed: { value: 0 }, uRaw: { value: 0 } };
   const finalMat = mat(`uniform sampler2D t, tB; uniform float uDiff, uGrain, uVig, uSeed, uRaw; varying vec2 vUv;
@@ -104,7 +116,7 @@ export function makePost(renderer, S) {
     const hasChar = !hideChar;
     if (hasChar) {
       renderer.setRenderTarget(chr); renderer.clear(); drawChar();
-      shearMat.uniforms.uShear.value.set(...S.castShear); shearMat.uniforms.uAnchor.value.set(H - anchor[0], -anchor[1]); // anchor: y = a + b * x in px from the top
+      shearMat.uniforms.uShear.value.set(...S.castShear); shearMat.uniforms.uFat.value = S.castFat ?? 0; shearMat.uniforms.uAnchor.value.set(H - anchor[0], -anchor[1]); // anchor: y = a + b * x in px from the top
       pass(shearMat, sh);
       renderer.setRenderTarget(sh); drawContacts();
       doBlur(sh, shA, shB, S.shadowBlur ?? 1.0, W / 2, H / 2);
@@ -114,6 +126,7 @@ export function makePost(renderer, S) {
     U.uRimCol.value.set(...S.rimCol); U.uRimAmt.value = raw ? 0 : S.rimAmt; U.uRimDir.value.set(...S.rimDir);
     U.uCharTint.value.set(...(raw ? [1, 1, 1] : S.charTint));
     U.uSoft.value = raw ? 0 : (S.charSoft ?? 0); U.uContactAmt.value = S.contactAmt ?? 0; U.uLift.value.set(...(S.charLift || [0, 0, 0])); U.uLiftAmt.value = raw ? 0 : (S.charLiftAmt ?? 0);
+    U.uCharSat.value = raw ? 1 : (S.charSat ?? 1); U.uPlateSat.value = raw ? 1 : (S.plateSat ?? 1); U.uPlateGam.value = raw ? 1 : (S.plateGamma ?? 1);
     pass(compMat, comp);
     doBlur(comp, blA, blB, 2.0, W / 4, H / 4);
     doBlur(blB, blA, blB, 2.0, W / 4, H / 4);

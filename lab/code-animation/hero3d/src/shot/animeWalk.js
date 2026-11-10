@@ -17,6 +17,7 @@ import { COLORS, LINE } from '../spec.js';
 import { SHOT as S } from './shotSpec.js';
 import { makePost } from './post.js';
 import { makeHairKeys } from './hairKeys.js';
+import { styleLook, mountLookRef } from './look.js';
 
 const FPS = 24;
 const FRAMES = S.walkFrames, DUR = FRAMES / FPS;
@@ -81,7 +82,8 @@ export function setupAnimeWalk({ hero, scene, camera, renderer, query }) {
   const rig = buildRig(hero, { arms: true, legs: true });
 
   // ---- style match to the painted plate (shot level only: the lab views keep the hero as built)
-  styleToPlate(hero);
+  styleLook(hero);
+  if (query.get('lookref')) mountLookRef(query.get('lookref'));
 
   // ---- world: he walks along +z through the origin. The camera stands far back on a long lens, 3/4 to his path.
   // Derived from the plate (shotSpec.js): the plate's axis is camAz off his path, the camera stands camSide to his +x side.
@@ -325,95 +327,4 @@ export function setupAnimeWalk({ hero, scene, camera, renderer, query }) {
       if (fr !== shown) { seek(held); label(); }
     },
   };
-}
-
-
-// ---------------------------------------------------------------- style match
-// The plate is soft, flat colour with thin pale lines and no near-black. The hero as built has more drawing in him than that:
-// painted cloth folds, muscle and tendon lines, near-black ink. Here he is brought to the plate, never the other way:
-// two flat tones a part, only the lines a TV key would draw, thinner ink that follows the fill. Face and outfit are untouched.
-const HIDE = /^(teeFoldInk|teeHemStitch|cuffRibs[LR]|sleeveFold[LR]|elbowTick[LR]|armpitFold[LR])$/;
-const KEEP_FOLDS = new Set([0, 1, 7, 8]); // of the tee's 11 painted fold shapes: the two long falls from the shoulders, front and back
-function styleToPlate(hero) {
-  const hex = (c) => new THREE.Color(c);
-  const shade = new THREE.Color(...S.celShade);
-  // ink per fill, as the plate draws its own lines (measured: about 2 px, the fill's colour at about 0.74, never black):
-  // the part's shadow tone, a step darker. Navy on the tee, brown on skin, blue-grey on hair.
-  const inkOf = (lit, k = S.inkTone) => hex(lit).multiply(shade).multiplyScalar(k);
-  const INK = { skin: inkOf(COLORS.skin[0]), tee: inkOf(COLORS.tee[0], 0.7), trim: inkOf(COLORS.teeTrim[0]), hair: hex(0x15161f), shorts: hex(0x0d0d14), sole: inkOf(COLORS.slipperSole[0]), strap: inkOf(COLORS.slipperStrap[0], 0.7) };
-  let teeShadow = null;
-  const near = (c, h) => { const d = hex(h); return Math.abs(c.r - d.r) + Math.abs(c.g - d.g) + Math.abs(c.b - d.b) < 0.02; };
-  const fillOf = (c) => near(c, COLORS.skin[0]) ? 'skin' : near(c, COLORS.tee[0]) ? 'tee' : near(c, COLORS.teeTrim[0]) ? 'trim' : near(c, COLORS.hair[0]) ? 'hair'
-    : near(c, COLORS.shorts[0]) ? 'shorts' : near(c, COLORS.slipperSole[0]) ? 'sole' : near(c, COLORS.slipperStrap[0]) ? 'strap' : null;
-  const inFace = (o) => { for (; o; o = o.parent) if (o.name === 'face') return true; return false; };
-  const clones = new Map();
-  let fold = 0;
-  const folds = [], done = new Set();
-  const report = { hidden: 0, shells: {}, flat: 0 };
-  hero.traverse((o) => {
-    if (!o.isMesh) return;
-    if (HIDE.test(o.name)) { o.visible = false; report.hidden++; return; }
-    if (o.name === 'teeFold') { if (!KEEP_FOLDS.has(fold++)) { o.visible = false; report.hidden++; } else folds.push(o); return; }
-    const u = o.material?.userData?.uniforms;
-    if (u) { // cel fill: one hard edge, no soft side gradient, shadow tone pulled toward the plate's violet shade
-      if (done.has(o.material)) return; // a material shared by several meshes is styled once
-      done.add(o.material);
-      if (!u.uIsFace?.value) u.uSoft.value = 0.006;
-      u.uSide.value = 0;
-      const kind = fillOf(u.uLit.value);
-      if (kind === 'tee') u.uThresh.value = S.teeCel;
-      const target = u.uLit.value.clone().multiply(shade);
-      u.uShadow.value.lerp(target, kind === 'hair' ? S.celShadeMix * 0.3 : S.celShadeMix); // hair keeps most of its built dark tone, or it reads as one flat shape
-      if (kind === 'tee') teeShadow = u.uShadow.value;
-      u.uMid.value.copy(u.uShadow.value);
-      u.uHairCol.value.lerp(target, S.celShadeMix * 0.6);
-      return;
-    }
-    const m = o.material;
-    if (!m?.isMeshBasicMaterial || inFace(o)) return;
-    if (/:outline$/.test(o.name)) { // ink shell: colour from the fill it wraps
-      const pu = o.parent?.material?.userData?.uniforms;
-      const kind = pu ? fillOf(pu.uLit.value) : /skull|hand|finger|thumb|palm|toe|foot|ear|neck/i.test(o.name) ? 'skin' : near(m.color, COLORS.lineSkinOuter) ? 'skin' : /strap|slipper|sole/i.test(o.name) ? 'strap' : 'hair';
-      const ink = INK[kind] || INK.hair;
-      const key = m.uuid + ':' + kind;
-      if (!clones.has(key)) { const c = m.clone(); c.onBeforeCompile = m.onBeforeCompile; c.customProgramCacheKey = m.customProgramCacheKey; c.color.copy(ink); clones.set(key, c); }
-      o.material = clones.get(key);
-      report.shells[kind] = (report.shells[kind] || 0) + 1;
-      return;
-    }
-    // flat ink strokes on the body (seams, collar edge, neck, knuckles): same rule
-    if (near(m.color, COLORS.line) && /^(tee|collar|sleeve)/.test(o.name)) { o.material = flatInk(m, INK.tee, clones); report.flat++; }
-    else if (near(m.color, COLORS.lineSkinOuter)) { o.material = flatInk(m, INK.skin, clones); report.flat++; }
-  });
-  // the kept tee folds are the tee's one shadow tone
-  if (teeShadow && folds.length) { const m = folds[0].material.clone(); m.color.copy(teeShadow); for (const o of folds) o.material = m; }
-  // painted legs and shorts (legs.js: R and B channels are lines, G is the shadow shape)
-  hero.traverse((o) => {
-    const P = o.material?.userData?.paint;
-    if (!P || P.styled) return;
-    P.styled = true;
-    const c = P.uPaint.value.image, g = c.getContext('2d');
-    g.save(); g.globalCompositeOperation = 'multiply';
-    if (near(o.material.userData.uniforms.uLit.value, COLORS.skin[0])) {
-      // legs: keep the knee arc and the ankle bones, drop the calf, tendon and Achilles lines (y 0.14 to 0.44 m)
-      const row = (y) => (1 - (y - 0.03) / 0.77) * c.height;
-      g.fillStyle = '#00ffff'; g.fillRect(0, row(0.44), c.width, row(0.14) - row(0.44));
-      P.uColR.value.copy(INK.skin); P.uColB.value.copy(INK.skin); P.uColG.value.copy(o.material.userData.uniforms.uShadow.value);
-    } else {
-      // shorts: fold shapes stay as the one shadow tone, the thin ink (stitch, pockets, fly, seams) goes
-      g.fillStyle = '#ffff00'; g.fillRect(0, 0, c.width, c.height);
-      const sh = o.material.userData.uniforms.uShadow.value;
-      P.uColR.value.copy(sh); P.uColG.value.copy(sh);
-    }
-    g.restore();
-    P.uPaint.value.needsUpdate = true;
-  });
-  // thinner ink everywhere: the shared regime scales with (frame height / refH) ^ distExp
-  outlineUniforms.uInkRefH.value = LINE.refFrameH * Math.pow(1 / S.ink, 1 / LINE.distExp);
-  if (typeof window !== 'undefined') window.__style = report;
-}
-function flatInk(m, ink, clones) {
-  const key = m.uuid + ':' + ink.getHexString();
-  if (!clones.has(key)) { const c = m.clone(); c.onBeforeCompile = m.onBeforeCompile; c.customProgramCacheKey = m.customProgramCacheKey; c.color.copy(ink); clones.set(key, c); }
-  return clones.get(key);
 }

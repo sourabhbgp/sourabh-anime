@@ -43,6 +43,8 @@ export function toon(pair, { threshold = 0.18, side = THREE.FrontSide, soft, sid
     uHairShade: { value: hairShade ?? (skin ? 1 : 0) },
     uHairCol: { value: new THREE.Color(skin ? COLORS.skinHairShade : shadow) },
     uIsFace: { value: 0 },
+    uHi: { value: 0 }, uHiCol: { value: new THREE.Color(0xffffff) }, uHiEdge: { value: 0.5 }, // light strip on the lit-side edge (off unless a shot turns it on)
+    uBand: { value: new THREE.Vector4(0, 0.6, 0.12, 9) }, uBandCol: { value: new THREE.Color(0xffffff) }, // hair highlight band: amount (0 = off), elevation and width (rad, head space), teeth
   };
   m.onBeforeCompile = (sh) => {
     // applyFaceShadow() (faceShadow.js) swaps the cache key: that is how we know this material is the face
@@ -55,7 +57,7 @@ export function toon(pair, { threshold = 0.18, side = THREE.FrontSide, soft, sid
       .replace('#include <common>', `#include <common>
         uniform vec3 uLit; uniform vec3 uShadow; uniform vec3 uMid; uniform float uThresh; uniform float uSoft;
         uniform float uSide; uniform float uHairShade; uniform vec3 uHairCol; uniform vec3 uLightDirView;
-        uniform float uIsFace; uniform mat4 uHeadInv;
+        uniform float uIsFace; uniform mat4 uHeadInv; uniform float uHi; uniform vec3 uHiCol; uniform float uHiEdge; uniform vec4 uBand; uniform vec3 uBandCol;
         varying vec3 vHeadPos;
         // neck cross-section from the body agent (head-local y): halfW, halfD, centre x, centre z
         vec4 neckAt(float y) {
@@ -105,6 +107,20 @@ export function toon(pair, { threshold = 0.18, side = THREE.FrontSide, soft, sid
           float ns = uSide * (1.0 - uIsFace) * neckR * step(-0.245, hp.y) * smoothstep(nb - 0.01, nb + 0.012, hp.y);
           float fade = mix(0.72, 1.0, smoothstep(-0.165, -0.13, hp.y));
           gl_FragColor.rgb = min(gl_FragColor.rgb, mix(gl_FragColor.rgb, uShadow, ns * fade));
+          // third tone (look 07): a thin light strip just inside the line on the side that faces the key. Never on the face.
+          float hi = uHi * (1.0 - uIsFace) * smoothstep(uHiEdge - 0.03, uHiEdge + 0.03, fres) * smoothstep(0.2, 0.32, ndl2) * (1.0 - ns);
+          gl_FragColor.rgb = mix(gl_FragColor.rgb, uHiCol, hi);
+          // hair highlight band (look 07): one band round the head, smooth upper edge, toothed lower edge, on the lit tone only.
+          // In head space, so it stays put like a light while the clumps sway under it.
+          if (uBand.x > 0.0) {
+            vec3 hd = normalize(hp - vec3(0.0, 0.02, 0.0));
+            float el = asin(clamp(hd.y, -1.0, 1.0)), az = atan(hd.x, hd.z);
+            float ph = fract(az * uBand.w / 6.2832);
+            float tooth = pow(1.0 - abs(ph - 0.5) * 2.0, 1.5) * uBand.z * 1.6 * (0.6 + 0.4 * sin(az * 5.0));
+            float lo = uBand.y - uBand.z * 0.5 - tooth, up = uBand.y + uBand.z * 0.5;
+            float bnd = smoothstep(lo - 0.012, lo + 0.012, el) * (1.0 - smoothstep(up - 0.012, up + 0.012, el));
+            gl_FragColor.rgb = mix(gl_FragColor.rgb, uBandCol, uBand.x * bnd * smoothstep(0.25, 0.4, ndl2));
+          }
         }`);
   };
   m.customProgramCacheKey = () => 'toon5';
