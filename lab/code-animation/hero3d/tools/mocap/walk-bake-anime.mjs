@@ -277,23 +277,14 @@ const ELBOW_KNEE = 25 / R2D, ELBOW_KEEP = 0.3;
 // their own relation), which puts the opposite hand forward at the strike. Value picked by sweeping it on the real rig for the
 // most negative foot-hand correlation; tools/walk-phase.mjs fails if any step is same-side again.
 const ARM_SHIFT = +(process.env.ARM_SHIFT ?? 32);
-const elbow = (t) => (t > ELBOW_KNEE ? ELBOW_KNEE + (t - ELBOW_KNEE) * ELBOW_KEEP : t);
-// Two poses of the performer that read badly on a slim hero (Job 3 notes): the hand swings in across the belly at the end of
-// its forward swing, and the elbow stands out from the body. Both are sideways parts of the arm; the swing fore and aft is
-// kept. Own-arm space: +x is away from the body for either arm.
-const LU_ = SH.distanceTo(EL), LF_ = EL.distanceTo(WR);
-const ELBOW_OUT = { from: EL.x + 0.015, keep: 0.3 }; // elbow further out than this keeps 30% of the rest
-const HAND_IN = { from: WR.x - 0.035, keep: 0.25 };   // wrist further in than this keeps 25% of the rest
+const EW = 8 / R2D; // the corner is rounded over about this much, so the forearm does not change speed in one sample
+const elbow = (t) => ELBOW_KEEP * t + (1 - ELBOW_KEEP) * -EW * Math.log(Math.exp(-t / EW) + Math.exp(-ELBOW_KNEE / EW));
 // A pendulum from the shoulder (Sourabh, 2026-11-11): the performer holds the upper arm nearly still (elbow travels 9 cm) and pumps
 // the forearm (elbow bend to 81 degrees), which reads as marching. The upper arm's fore-aft swing is widened and the elbow
 // bend turned down further (ELBOW_KNEE, ELBOW_KEEP), so the hand's travel comes from the shoulder.
 const SHOULDER_SWING = 1.8;
-function shape(u, f) {
+function shape(u) {
   { const z = REST_DU.z + (u.z - REST_DU.z) * SHOULDER_SWING, r = Math.sqrt((1 - z * z) / (u.x * u.x + u.y * u.y)); u.set(u.x * r, u.y * r, z); }
-  const ex = SH.x + u.x * LU_;
-  if (ex > ELBOW_OUT.from) { u.x = (ELBOW_OUT.from + (ex - ELBOW_OUT.from) * ELBOW_OUT.keep - SH.x) / LU_; const r = Math.sqrt((1 - u.x * u.x) / (u.y * u.y + u.z * u.z)); u.y *= r; u.z *= r; }
-  const e = SH.x + u.x * LU_, wx = e + f.x * LF_;
-  if (wx < HAND_IN.from) { f.x = (HAND_IN.from + (wx - HAND_IN.from) * HAND_IN.keep - e) / LF_; const r = Math.sqrt((1 - f.x * f.x) / (f.y * f.y + f.z * f.z)); f.y *= r; f.z *= r; }
 }
 const arms = {};
 for (const k of ['L', 'R']) {
@@ -303,7 +294,7 @@ for (const k of ['L', 'R']) {
   m.normalize(); mf.normalize();
   const C = new THREE.Quaternion().setFromUnitVectors(m, REST_DU);
   const g0 = mf.clone().applyQuaternion(C), g1 = g0.clone(); g1.x = REST_DF.x; g1.normalize();
-  const res = solveSide(track, k, { C, Cf: new THREE.Quaternion().setFromUnitVectors(g0, g1), win: AP, shape });
+  const res = solveSide(track, k, { C, Cf: new THREE.Quaternion().setFromUnitVectors(g0, g1), win: AP, shape, rate: SR / 24 }); // rate: the solver's smoothing widths are in 24 fps frames, this track has SR samples a second (Job 3 left them 4 times too narrow: the elbow axis popped where the arm is straight)
   arms[k] = Array.from({ length: M }, (_, i) => {
     const w = sstep((i - (M - CF)) / CF), A = res[AP + i], B = w > 0 ? res[AP + i - M] : A;
     return [...A.Fu.clone().slerp(B.Fu, w).toArray(), elbow(A.theta + (B.theta - A.theta) * w), A.twist + (B.twist - A.twist) * w, ...A.wrist.clone().slerp(B.wrist, w).toArray()];

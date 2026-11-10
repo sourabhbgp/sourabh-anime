@@ -11,10 +11,11 @@
 //   6 frame average, px, and the size of the saw (peak to peak).
 // &dense=1 draws every sample of the table on ones: the data itself, without the choice of drawings. '&old=1' is the old walk as it
 // was shown (camera on ones), kept as the before number.
-// Exits 1 if head, chest or shoulders shake more than the limits below, or a held-camera walk judders.
+// Exits 1 if head, chest or shoulders shake more than the limits below, a hand shakes more than 3% of its travel, or a held-camera walk judders.
 import puppeteer from 'puppeteer-core';
 const LIMIT = { cm: 0.25, deg: 0.6 }; // shake allowed on head, chest, shoulders (position cm, rotation degrees)
 const JUDDER = 4; // px RMS allowed with the camera on the drawings (what is left is the walk's own stepping)
+const HAND = 0.03; // hands: shake allowed as a share of their own travel (a swing is not a pure sine, so some is shape)
 const QUIET = ['head', 'chest', 'shoulderL', 'shoulderR', 'headRot', 'chestRot'];
 const list = process.argv.length > 2 ? process.argv.slice(2) : ['&walk=clean&cam=held', '&timing=threes&cam=held', '&timing=twos&cam=held', '&walk=clean&dense=1', '&timing=threes&dense=1', '&old=1'];
 const browser = await puppeteer.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: 'new', protocolTimeout: 600000, args: ['--use-angle=metal', '--enable-webgl', '--ignore-gpu-blocklist'] });
@@ -59,9 +60,10 @@ for (const extra of list) {
     const range = ax.map((x) => Math.max(...x) - Math.min(...x));
     const res = ax.map((x) => resid(x)), mag = res[0].map((_, i) => Math.hypot(res[0][i], res[1][i], res[2][i]));
     const shake = rms(mag), kink = Math.max(...mag), lim = rot ? LIMIT.deg : LIMIT.cm;
-    const fail = walk.name !== 'old' && QUIET.includes(n) && shake > lim; // the old walk as it was is the before number, not gated
+    const hand = n.startsWith('hand'), travel = Math.max(...range);
+    const fail = walk.name !== 'old' && ((QUIET.includes(n) && shake > lim) || (hand && shake > HAND * travel)); // the old walk as it was is the before number, not gated
     if (fail) bad++;
-    console.log(`  ${n.padEnd(10)} ${range.map((v) => v.toFixed(1).padStart(6)).join(' ')}   ${shake.toFixed(2).padStart(6)} ${kink.toFixed(2).padStart(6)}${fail ? '   FAIL: over ' + lim : ''}`);
+    console.log(`  ${n.padEnd(10)} ${range.map((v) => v.toFixed(1).padStart(6)).join(' ')}   ${shake.toFixed(2).padStart(6)} ${kink.toFixed(2).padStart(6)}${hand ? '   ' + (100 * shake / travel).toFixed(1) + '% of travel' : ''}${fail ? '   FAIL: over ' + (hand ? 100 * HAND + '% of travel' : lim) : ''}`);
   }
   const dx = rows.slice(1).map((r, i) => Math.hypot(r.px[0] - rows[i].px[0], 0) * Math.sign(r.px[0] - rows[i].px[0]));
   const dev = dx.map((v, i) => { const a = Math.max(0, i - 3), b = Math.min(dx.length, a + 6), w = dx.slice(a, b); return v - w.reduce((s, q) => s + q, 0) / w.length; });

@@ -68,7 +68,7 @@ export function setupAnimeWalk({ hero, scene, camera, renderer, query }) {
   const shadowView = query.get('shadowview') === '1'; // the shadow matte: red = cast shadow, green = foot contact
   const plain = query.get('plain') === '1'; // flat grey ground instead of the plate: for reading the motion
   const actorName = query.get('actor');
-  const walk = query.get('old') === '1' ? oldWalk() : query.get('walk') === 'clean' ? oldWalk(cleanData, 'clean', S.hand, { lean: -1, headYaw: 0, headPitch: 0 }) : newWalk(query.get('timing') || S.timing);
+  const walk = query.get('old') === '1' ? oldWalk() : query.get('walk') === 'clean' ? oldWalk(cleanData, 'clean') : newWalk(query.get('timing') || S.timing);
   if (query.get('dense') === '1') { const st = walk.M > 72 ? 2 : 1; walk.samples = Array.from({ length: walk.M / st }, (_, j) => walk.samples[0] + j * st); walk.hold = 1; }
   const camHeld = query.get('cam') === 'held';
   const nD = walk.samples.length, cycleFrames = nD * walk.hold, ds = walk.stride / walk.M, vAvg = walk.stride / (cycleFrames / FPS);

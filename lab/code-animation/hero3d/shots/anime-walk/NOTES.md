@@ -378,7 +378,7 @@ Measured on every step (`node tools/walk-phase.mjs`: forward position of both an
   drawings, or if the page plays a different walk than asked. The captures are printed for reference, not gated.
   Run it after every bake and before any walk is shown.
 
-### 2. The vibration: it is playback, not the walk data
+### 2. The vibration: most likely playback, not the walk data (inferred from numbers, not yet confirmed by his eye)
 
 `node tools/walk-calm.mjs` measures, per body part, how far it travels in a cycle and how much of that is shake (what is
 left after the part's own smooth path, its first 3 harmonics), and how the figure moves against the frame.
@@ -390,11 +390,13 @@ left after the part's own smooth path, its first 3 harmonics), and how the figur
 | Proud, Job 3 (threes, camera on ones) | 12.8 (38 px) | 0.26 cm | 0.19 cm |
 | Proud fixed (threes, camera on the drawings) | 3.1 (12 px) | 0.19 cm | 0.21 cm |
 
-- **Cause:** the drawing is held 2 (or 3) frames while the camera pans on ones, so the whole figure slips back in the
+- **Most likely cause:** the drawing is held 2 (or 3) frames while the camera pans on ones, so the whole figure slips back in the
   frame on every held frame and jumps forward on every new drawing: a 26 px saw at 12 Hz. On the lab's walk view the
   ground moved on twos with him, which is why the same walk looked calm there. The table itself is clean (already
   low-passed at 3 to 5 Hz; nothing above the 5th harmonic over 0.06 cm or 0.07 degrees), so filtering it would only have
   cost character. No IK popping, no foot-lock fight (slide 0.004 cm).
+  Caveat: Proud on threes has the larger saw (38 px, but at 8 Hz) and he named the old walk (26 px at 12 Hz, every
+  other frame). Hair and hem keys were not measured. If the cleaned panel still vibrates for him, look there next.
 - **Fix:** `?cam=held` moves the camera on the drawings, so the whole picture holds with him. What is left (1.9 px) is
   the walk's own stepping. The background now moves on twos or threes too; that is the trade, and normal for a follow pan.
   **`?cam=held` is NOT the shot's default yet** (`?shot=anime-walk` alone still pans on ones): the compare page uses it
@@ -402,8 +404,9 @@ left after the part's own smooth path, its first 3 harmonics), and how the figur
 - **Old walk cleaned** (`node tools/mocap/walk-clean.mjs` -> `src/walk/walkClean.json`, `?walk=clean`; `walk.json` and
   the lab views are untouched): (a) the hip drop at each heel strike (4.7 cm inside 4 frames, which the head and
   shoulders rode) keeps only its smooth bob, lowered 0.5 cm so no leg reaches further; (b) 20 stance frames where the
-  foot roll rang 0.8 degrees around flat are truly flat; (c) acting: chest up (`lean` -1, was 1.5 forward), head level,
-  loose fist, as the shot asks. Motion, timing (28 frame cycle, 14 drawings on twos) and arms are the capture's.
+  foot roll rang 0.8 degrees around flat are truly flat. Posture and hands are the old walk's own (lean 1.5 forward,
+  relaxed hands), so his pick is about motion only; the shot's chest-up, loose-fist acting is one argument away in
+  `animeWalk.js` (`oldWalk(cleanData, 'clean', S.hand, {...})`). Timing (28 frame cycle, 14 drawings on twos) and arms are the capture's.
   Twos only: a threes version needs the 28 frame table resampled, not done.
 - Not looked at (next job, walk physics): hair and hem keys, sleeves. If any shake remains on the cleaned walk it is there.
 
@@ -411,9 +414,9 @@ left after the part's own smooth path, its first 3 harmonics), and how the figur
 
 | Part | Old cleaned: side / up / forward | Proud fixed: side / up / forward | Proud Job 3 |
 |---|---|---|---|
-| Head, cm | 2.4 / 4.6 / 2.6 | 4.2 / 4.2 / 4.3 | 6.4 / 4.3 / 4.0 |
-| Chest, cm | 1.6 / 4.6 / 3.1 | 3.8 / 4.1 / 4.8 | 5.4 / 4.2 / 3.6 |
-| Hands, cm (left, right forward swing) | 17.7, 17.4 | 36.3, 27.2 | 33.2, 27.4 |
+| Head, cm | 2.5 / 4.6 / 2.6 | 4.2 / 4.2 / 4.3 | 6.4 / 4.3 / 4.0 |
+| Chest, cm | 1.7 / 4.6 / 3.1 | 3.8 / 4.1 / 4.8 | 5.4 / 4.2 / 3.6 |
+| Hands, cm (left, right forward swing) | 17.7, 17.4 | 35.4, 26.9 | 33.2, 27.4 |
 | Feet, cm forward | 59.0, 60.1 | 71.1, 68.1 | same |
 | Head turn, degrees: yaw / pitch / roll | 1.8 / 1.1 / 1.3 | 3.1 / 1.7 / 1.4 | 3.4 / 3.4 / 2.7 |
 | Chest, degrees | 7.2 / 1.6 / 2.7 | 6.3 / 3.4 / 2.0 | 6.2 / 8.5 / 4.9 |
@@ -421,7 +424,11 @@ left after the part's own smooth path, its first 3 harmonics), and how the figur
 
 Proud changes in the bake (`CALM`, `SHOULDER_SWING`, `ELBOW_KNEE`, `ELBOW_KEEP`): fore-aft rocking of hips and chest and
 the tilt passed up to the head are turned down (chest pitch 8.5 to 3.4 degrees), side sway to 70%; the arm swings more
-from the shoulder (upper arm fore-aft times 1.8) and pumps less at the elbow (peak bend 58 to 40 degrees).
+from the shoulder (upper arm fore-aft times 1.8) and pumps less at the elbow (peak bend 58 to 40 degrees, corner rounded).
+**A Job 3 bug fixed on the way:** the arm solver's smoothing widths are in 24 fps frames but the Proud track has 96
+samples a second, so they were 4 times too narrow and the elbow axis popped where the arm is straight (16 degrees in one
+sample on the left arm, now 1.3). `solveSide` takes `rate`. Hands: shake 0.75 and 0.53 cm, 2% of their travel, no
+single-sample spike (the old walk's hands: 0.11 cm, 0.6%); gated at 3% in `walk-calm.mjs`.
 Still true: the old walk is the calmer one everywhere above the hips, and its left and right hands swing evenly;
 Proud's left hand travels a third further than its right.
 
@@ -429,8 +436,9 @@ Proud's left hand travels a third further than its right.
 
 Measured in chest space: the left hand never crosses the body (wrist stays 20 cm or more out from the centre line, torso
 half width 21.5) and the right elbow sits 21 to 23 cm out, at rest width. Both were the 3/4 view: a forearm lifted in
-front of the hip draws over the belly, an arm swung back draws away from the body. A sideways limit (`shape()` in the
-bake) is in place but hardly bites. What helped is the lower elbow bend: the forearm no longer lies level.
+front of the hip draws over the belly, an arm swung back draws away from the body. So they are NOT fixed as
+poses; a sideways limit was tried, hardly bit and was removed. What helped a little is the lower elbow bend: the forearm
+no longer lies level. A camera more side-on, or the old walk's quieter arms, is the real answer.
 
 ### Checks after the change
 

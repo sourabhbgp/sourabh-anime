@@ -128,7 +128,7 @@ function collide(dU, dF) {
 }
 
 /** Bone tracks of one side -> per-frame joint values. */
-export function solveSide(track, side, { C, Cf, win, shape }) { // shape(u, f): optional, reshapes the calibrated bone directions in place before the collision pass
+export function solveSide(track, side, { C, Cf, win, shape, rate = 1 }) { // rate: track samples per 24 fps frame (the smoothing widths below are in 24 fps frames) // shape(u, f): optional, reshapes the calibrated bone directions in place before the collision pass
   const n = track.length;
   const dU = [], dF = [];
   for (const fr of track) {
@@ -139,7 +139,7 @@ export function solveSide(track, side, { C, Cf, win, shape }) { // shape(u, f): 
     dU.push(c.dU); dF.push(c.dF);
   }
   // the collision push is per frame; smooth its kinks (zero phase, under 2 frames sigma: timing stays the performer's)
-  const sm = (arr) => { const ws = new Array(n).fill(1); const ch = ['x', 'y', 'z'].map((a) => wsmooth(arr.map((v) => v[a]), ws, 1)); return arr.map((v, i) => new THREE.Vector3(ch[0][i], ch[1][i], ch[2][i]).normalize()); };
+  const sm = (arr) => { const ws = new Array(n).fill(1); const ch = ['x', 'y', 'z'].map((a) => wsmooth(arr.map((v) => v[a]), ws, 1 * rate)); return arr.map((v, i) => new THREE.Vector3(ch[0][i], ch[1][i], ch[2][i]).normalize()); };
   const U = sm(dU), F = sm(dF);
 
   // swivel: signed angle of the real elbow about the shoulder-wrist line, from the fixed field. Trusted only with a bent arm.
@@ -154,7 +154,7 @@ export function solveSide(track, side, { C, Cf, win, shape }) { // shape(u, f): 
     wt.push(smoothstep(U[i].angleTo(F[i]), 8 * D, 30 * D));
   }
   for (let i = 1; i < n; i++) { while (phi[i] - phi[i - 1] > Math.PI) phi[i] -= 2 * Math.PI; while (phi[i] - phi[i - 1] < -Math.PI) phi[i] += 2 * Math.PI; }
-  const phiS = wsmooth(phi, wt, 2);
+  const phiS = wsmooth(phi, wt, 2 * rate);
 
   let prevTw = 0;
   const res = [];
@@ -174,7 +174,7 @@ export function solveSide(track, side, { C, Cf, win, shape }) { // shape(u, f): 
   }
   // twist: clamp, then smooth; wrist: reduce and limit
   const ones = new Array(n).fill(1);
-  const tw = wsmooth(res.map((r) => Math.max(-TWIST_MAX, Math.min(TWIST_MAX, r.twist))), ones, 1.5);
+  const tw = wsmooth(res.map((r) => Math.max(-TWIST_MAX, Math.min(TWIST_MAX, r.twist))), ones, 1.5 * rate);
   // Wrist: CMU's finger direction has a large fixed offset from the forearm at rest (48 degrees on a hanging arm), so it is read in the
   // forearm's frame and that rest offset is taken off, like the arm calibration. What is left is the real flex, then reduced and limited.
   const id = new THREE.Quaternion(), HAND_Y = new THREE.Vector3(0, -1, 0), XAX = new THREE.Vector3(1, 0, 0), YAX = new THREE.Vector3(0, 1, 0);
@@ -184,9 +184,9 @@ export function solveSide(track, side, { C, Cf, win, shape }) { // shape(u, f): 
     return track[i][side].f.clone().applyQuaternion(C).applyQuaternion(Ff.invert());
   });
   const rest = new THREE.Vector3();
-  for (let i = win; i < Math.min(n, win + FPS); i++) rest.add(local[i]);
+  for (let i = win; i < Math.min(n, win + FPS * rate); i++) rest.add(local[i]);
   const toLine = new THREE.Quaternion().setFromUnitVectors(rest.normalize(), HAND_Y);
-  const ch = ['x', 'y', 'z'].map((a) => wsmooth(local.map((v) => v[a]), ones, 1.5));
+  const ch = ['x', 'y', 'z'].map((a) => wsmooth(local.map((v) => v[a]), ones, 1.5 * rate));
   res.forEach((r, i) => {
     const v = new THREE.Vector3(ch[0][i], ch[1][i], ch[2][i]).normalize().applyQuaternion(toLine);
     const q = new THREE.Quaternion().setFromUnitVectors(HAND_Y, v);
