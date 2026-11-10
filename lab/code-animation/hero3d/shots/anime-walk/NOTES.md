@@ -98,3 +98,64 @@ read, so treat her model and her walk data as study only: do not put either in a
 
 **TV anime timing clip:** none verified (video cannot be watched from here). Tag page: sakugabooru.com/post?tags=walk_cycle.
 Working rule until someone watches one: 12 frames per step on twos, 6 drawings per step, through contact, down, passing, up.
+
+## Job 1 result: the reference walk (2026-11-10)
+
+Files and licence text: `shots/anime-walk/refs/` (`LICENCES.md` first). No hero code was touched and nothing rendered.
+
+**Motion for the final render: 100STYLE `Proud_FW.bvh`** (`refs/100style_Proud_FW.bvh`, unmodified, hash matched to
+the Zenodo zip). CC BY 4.0: commercial video is fine, and any published video using it needs the credit line
+`Walk motion adapted from The 100STYLE Dataset, Ian Mason (CC BY 4.0)`.
+
+Why, from stick strips of one cycle in side and 3/4 view (`refs/pick-strip.png`) and numbers in leg lengths:
+
+| Clip | Cycle | Stride | Hip bob | Knee bend at heel strike | Read |
+|---|---|---|---|---|---|
+| **100STYLE Proud** | 1.25 s | 1.62 | 6.3% | 1 to 12 degrees, mostly 4 | Tall, chest up (lean 0.5 degrees), long stride, straight front leg, arms swing 34 to 43% |
+| 100STYLE Strutting | 1.35 s | 1.20 | 3.1% | 8 to 13 | Leans back 6 degrees, locked elbows, feet turned out 22 degrees, wide stance: reads comic |
+| CMU 91_33 MachoWalk | 1.73 s | 1.36 | 11.1% | 29 to 40 | A stomping caricature, knees always bent, elbows out: rejected |
+| CMU 91_23 CoolWalk | 1.40 s | 1.47 | 5.5% | 19 to 24 | Slouchy, bent contact knee |
+| CMU 104_44 AttitudeWalk | 1.33 s | 1.49 | 5.5% | 10 to 15 | Plain, small arms (17 to 20%) |
+| CMU 35_02 (current) | 1.13 s | 1.62 | 4.6% | 7 to 30 | Neutral |
+
+- Proud fixes the fault this file names in "Walk rebake": the bent contact knee. Its front leg is straight at the
+  strike in every stretch measured. The dataset's own text for the style: "Straight back arms move as if marching to
+  a lesser degree".
+- Watch in Job 2: the left forearm lifts to near level at the end of its forward swing (the "marching" part). If that
+  reads stiff on the hero, lower the elbow bend on the forward swing; keep the legs and torso as captured.
+- Straight stretches to bake from (60 fps, whole clip 109 s, forward walk is frames 497 to 6181 per
+  `refs/100style_Frame_Cuts.csv`): **10.6 to 13.8 s** (frames 636 to 828, two full cycles, sideways drift 5% of a leg)
+  and 88.1 to 91.3 s (frames 5286 to 5478, slower, stride 1.30). The performer circles a room, so take one cycle and
+  remove the heading, as for the CMU clips.
+- Retime: 1.25 s is 30 frames at 24 fps. For a 24 frame cycle on twos speed it up by 1.25, or keep 30 frames
+  (15 per step, heel strikes cannot both land on even frames). Recommended: 24.
+- Joint names differ from CMU: `Hips`, `Chest`..`Chest4`, `Neck`, `Head`, `LeftHip`/`Knee`/`Ankle`/`Toe`,
+  `LeftCollar`/`Shoulder`/`Elbow`/`Wrist` (and Right). Y up, T-pose. `refs/refsurvey.mjs` has a working map and reads
+  it with `tools/mocap/bvh.mjs`: `node shots/anime-walk/refs/refsurvey.mjs "$PWD" out.json <file.bvh>`, then
+  `python3 shots/anime-walk/refs/strip.py out.json strip.png` (needs Pillow).
+- Correction to the table above: MachoWalk measured 1.73 s per cycle in its straightest stretch (6.1 to 9.3 s), not
+  1.03 s. Not chased further because the clip is rejected on looks. The 100STYLE clips are 109 s and 149 s long, not
+  "about 3 cycles".
+
+**Benchmark character for the side by side: Unity-chan** (already in `public/refwalk/unitychan/`). The full terms are
+now read: the private compare page is allowed, with the sign `© Unity Technologies Japan/UCL` on the page. Study only:
+her look never goes in a published render, and her walk data is not a motion source (it would fall under the Asset
+Store EULA, unread). Use her to judge finish (line, cel shade, hair and cloth follow-through), not gait: her walk is a
+light girl's walk. For gait attitude use the first TV clip below.
+
+**TV anime timing (frames looked at, clips not kept):**
+
+1. https://www.sakugabooru.com/post/show/308866 : Yomi no Tsugai episode 12. A strong man in a tee, hand in pocket,
+   walks toward camera in 3/4 on a fixed camera: the closest match to our shot. Measured: **on threes** for the whole
+   walk (36 drawings in 108 frames, every hold exactly 3 frames). **About 8 drawings per step**, so about 24 frames
+   (1 s) per step: a slow stroll. Head bob about 2% of body height top to bottom (approximate: read from a rough
+   silhouette). The weight shift is sideways instead: the head sways about 6% of body height across one cycle, and the
+   front foot is held planted for 3 to 4 drawings. Shoulders stay level, arms barely swing.
+2. https://www.sakugabooru.com/post/show/313440 : JoJo Vento Aureo opening 2 (Tetsuya Takeuchi), the gang walking away
+   at foot level. Measured: **drawings on twos, camera move on ones**, the same grammar as our shot. Steps not counted
+   (legs overlap). Long strides, heel shown to camera on every push off.
+
+What this means for the rebake: confidence in TV anime reads as slow and level, not bouncy. Proud at a 24 frame
+cycle gives 6 drawings per step on twos, faster than clip 1; keep the hip bob near or under its captured 6% of leg
+length (about 3% of height), keep some side sway, and hold the planted foot. The working rule "12 frames per step on
+twos, 6 drawings per step" stands as the fast end; 16 to 24 frames per step is the calm end.
