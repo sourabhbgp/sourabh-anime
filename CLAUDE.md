@@ -84,4 +84,5 @@ brand) is not this brand.
 | `brand/characters/README.md` | Papa, Mummy, Beta and the home: sheets and the art chat |
 | `docs/ideas.md` | Picking the next reel or campaign |
 | `docs/analytics.md` | Reel numbers and what they teach; read when picking or writing a reel, add a reading after each check |
+| `~/Desktop/sourabh-community/` | Audience work (comment/DM replies, fans, analytics dashboard): a separate project, work there |
 | `~/Desktop/ai-filmmaker/` | Sourabh's filmmaking learning (separate project): course, his notes, references. Check it when a reel needs a craft idea (cuts, shots, holds) |
