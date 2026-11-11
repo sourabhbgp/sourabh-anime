@@ -1,5 +1,9 @@
 # State
 
+## Deadline: save account history before 2026-12-20
+
+- Meta deletes account daily data after 90 days; ours from 2026-09-28 goes from about 2026-12-27. Snapshot it to our own store before then. Reasons-to-build list (dashboard on hold until it has more): top of `docs/research/social-analytics-apis-and-saas-2026-11.md`.
+
 ## 2026-11-09 (night): reel eight CLOSED and merged to main
 
 - Live: Instagram DfhYOhANsIk, YouTube shorts/nP46QtPdP6Y (public), Facebook posted by Sourabh. Next: read the numbers tomorrow (reel-analytics skill), add a reading to docs/analytics.md; then the next reel on a new branch.
