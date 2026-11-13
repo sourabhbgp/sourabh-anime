@@ -1,0 +1,56 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "S03-K4b",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/cuts/G1/TOP-PRE.png",
+    "projects/film-01-do-thaliyan/prod/cuts/G1/TOP-SEAT.png",
+    "projects/film-01-do-thaliyan/prod/look/AMMA-colour-sheet.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-A-face.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/cuts/S1-03/K4.png",
+   "prompt": "Landscape 16:9 widescreen frame. In-place edit of picture 1 (a cement verandah floor seen STRAIGHT DOWN from overhead at night: two woven mats, a brass lota and a full steel plate on the left mat, a full steel plate at the left end of the right mat). STRICT: keep the SAME drawing, camera and framing. Both mats keep EXACTLY their size, shape and borders as in picture 1: do not enlarge, lengthen or move either mat; the bare cement floor below the mats stays bare cement. Both plates with their food exactly as in picture 1, the lota and the light stay exactly as they are. ADD ONLY the old woman of picture 2 (the same woman drawn the same way from straight above: same hair with the low bun, same saree, same bangles, same body size as in picture 2), in a NEW pose: she is KNEELING and leaning forward, having just set the LEFT plate down. Position: she kneels at the FRONT (picture-bottom) border of the right mat, to the right of her own plate and lower in the picture than it: her RIGHT knee and shin (the upper ones in the picture) are on the mat, her LEFT knee and shin (the lower ones) rest on the bare cement floor just below the mat's bottom border; her lower legs and the soles of her bare feet lie behind her toward picture right, under the saree. Her body leans forward toward picture LEFT, back stretched, head down. Both arms are stretched out long toward picture left, to the plate on the LEFT mat, passing BELOW (on the picture-bottom side of) the plate on the right mat without touching or covering it. The fingertips of both hands rest on the RIGHT rim of the left plate: her RIGHT hand (the upper one in the picture) on its right rim, her LEFT hand (the lower one) on its lower right rim; thumbs on top of the rim, fingers just under it. The plate on the right mat stays fully visible and untouched; the lota is untouched. True top view: we see the top and back of her head (grey-black hair streaked white, low bun), her narrow shoulders and upper back in the dark maroon blouse with the off-white flowered pallu across her back and over her LEFT shoulder (the shoulder toward picture bottom), both bare forearms, her hips and folded legs under the saree with its wide red flower border. Never her face. Her whole figure is inside the frame. Flat TV-anime cel drawing like picture 4 (crisp ink outlines, flat colours, one shadow tone), lit warm by the bulb from the upper right, a soft shadow under her. Exactly two arms, two hands, five fingers each. No steam, no text."
+  },
+  {
+   "id": "P4-K2b",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/masters/P2-N.png",
+    "projects/film-01-do-thaliyan/prod/cuts/S1-04/K1.png",
+    "projects/film-01-do-thaliyan/prod/look/AMMA-colour-sheet.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-A-face.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/cuts/S1-04/K2.png",
+   "prompt": "Landscape 16:9 widescreen frame. In-place edit of picture 1 (a night set master). Keep the SAME drawing, camera and framing: the steel plate and its food stay EXACTLY as in picture 1 (rotis at the far left, dal bowl at the near left, rice on the right), and the mat, the brass lota, the wall, the post and the night background stay exactly as they are. The brass lota must stay completely visible and untouched, exactly as in picture 1: no arm or hand passes in front of it. ADD ONLY the old woman's two forearms and hands of picture 2, at the SAME places as in picture 2: entering from the lower RIGHT corner, her RIGHT hand (the upper one) gripping the plate's far right rim just in front of the lota without touching the lota, her LEFT hand (the lower one) gripping the plate's near right rim; each hand with the thumb on top of the rim and four fingers under the edge. She has just finished turning the plate to this position and her fingers rest. Bare forearms, thin old wrists, warm brown skin, two thin dark green glass bangles on each wrist; flat TV-anime cel drawing with crisp ink outlines exactly as in picture 2; lit warm by the bulb from the upper right, a soft shadow of the hands on the mat. Exactly two hands, five fingers each. No face, no body, no saree in frame, no steam, no text."
+  },
+  {
+   "id": "P4-A",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/cuts/S1-04/K1.png",
+    "projects/film-01-do-thaliyan/prod/masters/P2-N.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/cuts/S1-04/A.png",
+   "prompt": "Landscape 16:9 widescreen frame. In-place edit of picture 1: one animation in-between frame of the old woman TURNING the steel plate anticlockwise (seen from above) with her fingers on its rim. Keep the SAME drawing, camera and framing: the plate stays in exactly the same place and size; the mat, the brass lota, the wall, the post, the night background and both forearms with their bangles stay exactly as they are. Her two hands stay at the same two places on the right side of the rim as in picture 1 (thumbs on the rim, the rim sliding under her fingers), fingers pressed a little differently as they push. CHANGE ONLY THE FOOD LAYOUT inside the plate, because the plate has turned: it is ONE QUARTER of the way from picture 1 toward the final layout of picture 2. The rice heap is at the near side of the plate, a little to the RIGHT of the middle; the two rotis are at the far side, a little right of the middle; the dal bowl is at the LEFT, a little toward the far side. Same food and amounts as in picture 1 (white rice heap, two folded rotis, one small steel bowl of yellow dal), only carried round with the plate. Exactly two hands. No face, no body, no steam, no text."
+  },
+  {
+   "id": "P4-B",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/cuts/S1-04/K1.png",
+    "projects/film-01-do-thaliyan/prod/masters/P2-N.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/cuts/S1-04/B.png",
+   "prompt": "Landscape 16:9 widescreen frame. In-place edit of picture 1: one animation in-between frame of the old woman TURNING the steel plate anticlockwise (seen from above) with her fingers on its rim. Keep the SAME drawing, camera and framing: the plate stays in exactly the same place and size; the mat, the brass lota, the wall, the post, the night background and both forearms with their bangles stay exactly as they are. Her two hands stay at the same two places on the right side of the rim as in picture 1 (thumbs on the rim, the rim sliding under her fingers), fingers pressed a little differently as they push. CHANGE ONLY THE FOOD LAYOUT inside the plate, because the plate has turned: it is HALFWAY from picture 1 toward the final layout of picture 2. The rice heap is at the NEAR RIGHT of the plate; the two rotis are at the FAR MIDDLE (the far rim, centred); the dal bowl is at the LEFT MIDDLE. Same food and amounts as in picture 1 (white rice heap, two folded rotis, one small steel bowl of yellow dal), only carried round with the plate. Exactly two hands. No face, no body, no steam, no text."
+  },
+  {
+   "id": "P4-C",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/cuts/S1-04/K1.png",
+    "projects/film-01-do-thaliyan/prod/masters/P2-N.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/cuts/S1-04/C.png",
+   "prompt": "Landscape 16:9 widescreen frame. In-place edit of picture 1: one animation in-between frame of the old woman TURNING the steel plate anticlockwise (seen from above) with her fingers on its rim. Keep the SAME drawing, camera and framing: the plate stays in exactly the same place and size; the mat, the brass lota, the wall, the post, the night background and both forearms with their bangles stay exactly as they are. Her two hands stay at the same two places on the right side of the rim as in picture 1 (thumbs on the rim, the rim sliding under her fingers), fingers pressed a little differently as they push. CHANGE ONLY THE FOOD LAYOUT inside the plate, because the plate has turned: it is THREE QUARTERS of the way from picture 1 toward the final layout of picture 2. The rice heap is on the RIGHT side of the plate, a little toward the near side; the two rotis are at the far side, a little LEFT of the middle; the dal bowl is at the LEFT, a little toward the near side. Same food and amounts as in picture 1 (white rice heap, two folded rotis, one small steel bowl of yellow dal), only carried round with the plate. Exactly two hands. No face, no body, no steam, no text."
+  }
+ ]
+}

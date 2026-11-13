@@ -1,0 +1,25 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "TOP-PRE",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/cuts/G1/TOP-PL.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/cuts/G1/TOP-PRE.png",
+   "prompt": "Landscape 16:9 widescreen frame. In-place edit of picture 1 (a floor seen straight down: two woven mats, a brass lota, two full steel plates). Keep the SAME drawing, camera and framing; every pixel stays identical except the FOOD inside the steel plate on the LEFT mat (the plate below the brass lota). Change ONLY that: the same plate in exactly the same place and size, but its food is TURNED a quarter turn clockwise: now the white rice heap is in the RIGHT half of that plate, the folded roti is at the TOP LEFT and the small steel bowl of yellow dal is at the BOTTOM LEFT. Same food, same amounts, same rim, same shadow. The other plate (on the right mat), the lota, both mats, the floor and the light do not change at all. No steam, no people, no hands, no text."
+  },
+  {
+   "id": "TOP-SEAT",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/cuts/G1/TOP-PL.png",
+    "projects/film-01-do-thaliyan/prod/look/AMMA-colour-sheet.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-A-face.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/cuts/G1/TOP-SEAT.png",
+   "prompt": "Landscape 16:9 widescreen frame. In-place edit of picture 1 (a cement verandah floor seen STRAIGHT DOWN from overhead at night: two woven mats, a brass lota and a full steel plate on the left mat, a full steel plate at the left end of the right mat; picture top = foot of the house wall). Keep the SAME drawing, camera and framing: the floor, both mats, both plates with their food, the lota and the light stay exactly as they are. ADD ONLY the old woman of picture 2, seen from STRAIGHT ABOVE (a true top view: we see the top of her head, her shoulders and her lap, never her face). She sits cross-legged on the RIGHT mat, on its right half, facing picture LEFT toward the plates: her folded knees point to the left and end a hand's width to the right of her own plate (the plate on the right mat), without touching it; her hips are near the right end of the mat. Her back is straight, head bowed a little forward. Both hands rest together in her lap, on the saree. From above: the top of her head with grey-black hair streaked white, a centre parting and a low bun at the back (toward picture right); narrow old shoulders; dark maroon blouse sleeves; the off-white cotton saree with small sparse red flowers covering her lap and folded legs, its ONE wide red flower border; the pallu over her LEFT shoulder (her left shoulder is toward picture BOTTOM) hanging down her back; two thin dark green glass bangles on each wrist. Her whole figure is inside the frame and entirely on the right mat; she is small: about as wide (shoulder to shoulder) as the plate is wide times two, and from knees to back she covers a little less than half of the mat's length. Flat TV-anime cel drawing like picture 3 (crisp ink outlines, flat colours, one shadow tone), lit warm by the bulb from the upper right, with a soft shadow on the mat. Exactly two arms, two hands. No face visible, no steam, no text."
+  }
+ ]
+}

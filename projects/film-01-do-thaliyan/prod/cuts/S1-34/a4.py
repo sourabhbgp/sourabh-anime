@@ -1,0 +1,16 @@
+"""a4: in-between sheet for the quarter-stride drawings (switch of method after 2 fails on the planted foot place).
+3 columns x 4 rows of the legs crop: [key A][EMPTY = legs-erased base][key B]; the middle cell = halfway A to B."""
+import json, sys, numpy as np
+from PIL import Image
+T = '/tmp/s1lib/s34/'; C = 'prod/cuts/S1-34/'; R = 'projects/film-01-do-thaliyan/prod/cuts/S1-34/'
+BOX = (520, 470, 1120, 941); CW, CH, G = 600, 471, 12
+ROWS = [(1, 3), (3, 4), (5, 7), (7, 8)]           # new 2, new 4, new 6, new 8
+def cell(p):
+    im = Image.open(p).convert('RGBA').resize((1670, 941), Image.LANCZOS); bg = Image.new('RGB', im.size, (236, 236, 236)); bg.paste(im, mask=im.split()[3]); return bg.crop(BOX)
+if __name__ == '__main__':
+    empty = cell(C + 'd1-nolegs.png'); S = Image.new('RGB', (3 * CW + 4 * G, 4 * CH + 5 * G), 'white')
+    for r, (a, b) in enumerate(ROWS):
+        for c, im in enumerate((cell(T + 'cyc-%d.png' % a), empty, cell(T + 'cyc-%d.png' % b))): S.paste(im, (G + c * (CW + G), G + r * (CH + G)))
+    S.save(C + 'inb-template.png'); print(S.size)
+    json.dump({"jobs": [{"id": "s34-inb", "aspect": "1:1", "out": R + "inb-raw.png", "refs": [R + "inb-template.png", "projects/film-01-do-thaliyan/prod/look/MILKMAN-colour-sheet.png"],
+      "prompt": "Image 1 is an animation IN-BETWEEN sheet for a 2D anime film: a grid of 3 columns and 4 rows, all cells show the same locked close view of a man's legs (cream dhoti, bare brown shins, dark chappals) walking toward picture left beside his black bicycle, on a flat light grey background. In every row the LEFT cell and the RIGHT cell are two finished key drawings of his walk, and the MIDDLE cell is unfinished: it shows the same view with the legs missing. Return the SAME sheet, same size and layout, with the LEFT and RIGHT cells of every row left EXACTLY as they are, and in each MIDDLE cell draw the missing legs as the IN-BETWEEN drawing exactly HALFWAY in time between the left cell and the right cell of the same row. Halfway means every part is halfway: the foot that is planted on the ground in both key drawings is flat on the ground exactly HALFWAY between its place in the left cell and its place in the right cell (measure it against the bicycle: it has slid back half of that distance, it is NOT where the left cell has it and NOT where the right cell has it); the other leg, which is swinging, is halfway along its path between the two key drawings, with knee and foot halfway; the dhoti folds are halfway. Also draw in the middle cells the bicycle parts that pass behind the legs (seat tube, down tube, chain stays, pedal crank, the arc of the rear wheel, NO spokes) exactly as they are in the neighbouring cells. Everything else in the middle cells (the grey kurta edge at the top, the milk can, the wheels, the carrier) stays exactly as it already is, same place, same size. Exactly two legs and two feet per cell, each leg joined under the dhoti, a natural slow tired human walk, feet never sunk below the ground the other cells show. Same flat anime cel colours and clean ink line as the key drawings, same light grey background, no shadows, no text, no numbers. The man is the milkman of image 2 (character sheet)."}]}, open(C + 'jobs-7-inb.json', 'w'), indent=1)

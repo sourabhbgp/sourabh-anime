@@ -1,0 +1,14 @@
+{
+ "jobs": [
+  {
+   "id": "DOOR-M",
+   "aspect": "16:9",
+   "out": "projects/film-01-do-thaliyan/prod/masters/fix-r1/DOOR-M.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/masters/DOOR-N.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-B-morning.png"
+   ],
+   "prompt": "In-place edit of the FIRST attached picture (a night set master): keep the SAME drawing, camera, framing, set and every object exactly in place, same pixel positions; change ONLY the light to early morning in the paint style of the SECOND attached picture (pale low sun, cool shadows warming, dew, soft painted depth haze; the bulb by the door still on but weak; no mist bands) and the STATE below. No people, hands or animals, no steam, moths or dust, no text. STATE: The door is CLOSED, low sun on its wood. The wooden post at the left stays. On the LEFT mat (his mat): one steel plate, EMPTY, clean and wiped, lying at the RIGHT end of that mat. The brass lota has been moved: it now stands EMPTY IN FRONT of the plate, on the front strip of the mat between the plate and the camera. Where the lota stands in the first picture (on the mat behind the plate place, by the wall) there is now no lota, only a faint wet ring on the weave. Exactly ONE lota, ONE plate. The RIGHT mat (her mat) is bare. Steel plate, brass lota."
+  }
+ ]
+}

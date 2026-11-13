@@ -1,0 +1,59 @@
+{
+ "defaults": {
+  "aspect": "2:3"
+ },
+ "jobs": [
+  {
+   "id": "r6-D1",
+   "prompt": "Edit image 1 in place: this is our shut wooden door. Keep its camera, framing, frame, sill, wood, planks, crossbar, brass ring and light exactly. Change ONLY this: the leaf, hinged on the PICTURE-RIGHT jamb, swings INWARD into the room (away from the camera) and is now about 5 percent open, so a narrow dark warm-brown gap shows at the LEFT jamb and the leaf's free edge with the ring has moved that little to the right; the leaf's bottom stays on the sill. Image 2 is a rough motion guide for the pose; image 3 shows the same doorway open with the old woman at her true size; image 4 is her colour sheet. Only the four fingertips of her RIGHT hand curl round the inner free edge of the leaf at the height of the brass ring; she is hidden behind the door; nothing else of her. No hand on the door frame, nothing else changes. Flat anime cel style, sharp as image 1, same image size and framing as image 1.",
+   "out": "projects/film-01-do-thaliyan/prod/cuts/S1-29-B/r6/D1-edit.png",
+   "refs": [
+    "/tmp/s1lib/s29b/r6/img3-closed.png",
+    "/tmp/s1lib/s29b/r6/img2-G02.png",
+    "/tmp/s1lib/s29b/r6/img1-open.png",
+    "projects/film-01-do-thaliyan/prod/look/AMMA-colour-sheet.png"
+   ]
+  },
+  {
+   "id": "r6-D2",
+   "prompt": "Edit image 1 in place: this is our shut wooden door. Keep its camera, framing, frame, sill, wood, planks, crossbar, brass ring and light exactly. Change ONLY this: the leaf, hinged on the PICTURE-RIGHT jamb, swings INWARD into the room (away from the camera) and is now about 12 percent open, so a narrow dark warm-brown gap shows at the LEFT jamb and the leaf's free edge with the ring has moved that little to the right; the leaf's bottom stays on the sill. Image 2 is a rough motion guide for the pose; image 3 shows the same doorway open with the old woman at her true size; image 4 is her colour sheet. In the gap: a narrow sliver of her: grey hair, one eye and cheek, maroon sleeve, and her RIGHT hand gripping the leaf's free edge at the height of the ring; the rest of her is behind the wood. If her face shows it is the same size and height as in image 3. No hand on the door frame, nothing else changes. Flat anime cel style, sharp as image 1, same image size and framing as image 1.",
+   "out": "projects/film-01-do-thaliyan/prod/cuts/S1-29-B/r6/D2-edit.png",
+   "refs": [
+    "/tmp/s1lib/s29b/r6/img3-closed.png",
+    "/tmp/s1lib/s29b/r6/img2-G03.png",
+    "/tmp/s1lib/s29b/r6/img1-open.png",
+    "projects/film-01-do-thaliyan/prod/look/AMMA-colour-sheet.png"
+   ]
+  },
+  {
+   "id": "r6-D3",
+   "prompt": "Edit image 1 in place. Keep image 1's camera, framing, door frame, sill, warm dark room, the wooden leaf and its angle (about 22 percent open, hinged on the picture-right jamb, swinging inward), and the old woman EXACTLY: her size, her head height, face, grey bun, red bindi, maroon blouse, the saree print and border, where she stands, her feet on the sill. Change ONLY her arms and hands, and lean her upper body a little, as image 2 (a rough motion guide: copy the pose, never its drawing). Pose: Her RIGHT arm (picture-left), elbow bent and down at her side, the hand gripping the leaf's free edge at chest height, drawing it back; she leans back a little with the weight. The arm is one piece from her own right shoulder, all of it inside the gap. Exactly one head, two arms, two hands, every arm joined to her own shoulder; the other arm (her left) hangs at her side, hidden behind the leaf where the leaf covers it. Her hand holds the leaf's free edge from the room side; no hand on the door frame. The leaf stays as in image 1. Image 3 is her colour sheet. Flat anime cel style, sharp as image 1, same image size and framing.",
+   "out": "projects/film-01-do-thaliyan/prod/cuts/S1-29-B/r6/D3-edit.png",
+   "refs": [
+    "/tmp/s1lib/s29b/r6/pre-D3.png",
+    "/tmp/s1lib/s29b/r6/img2-G04.png",
+    "projects/film-01-do-thaliyan/prod/look/AMMA-colour-sheet.png"
+   ]
+  },
+  {
+   "id": "r6-D4",
+   "prompt": "Edit image 1 in place. Keep image 1's camera, framing, door frame, sill, warm dark room, the wooden leaf and its angle (about 32 percent open, hinged on the picture-right jamb, swinging inward), and the old woman EXACTLY: her size, her head height, face, grey bun, red bindi, maroon blouse, the saree print and border, where she stands, her feet on the sill. Change ONLY her arms and hands, and lean her upper body a little, as image 2 (a rough motion guide: copy the pose, never its drawing). Pose: Her RIGHT arm (picture-left) bent, hand gripping the free edge at chest height, pulling with a small effort, shoulders a little hunched. Exactly one head, two arms, two hands, every arm joined to her own shoulder; the other arm (her left) hangs at her side, hidden behind the leaf where the leaf covers it. Her hand holds the leaf's free edge from the room side; no hand on the door frame. The leaf stays as in image 1. Image 3 is her colour sheet. Flat anime cel style, sharp as image 1, same image size and framing.",
+   "out": "projects/film-01-do-thaliyan/prod/cuts/S1-29-B/r6/D4-edit.png",
+   "refs": [
+    "/tmp/s1lib/s29b/r6/pre-D4.png",
+    "/tmp/s1lib/s29b/r6/img2-G05.png",
+    "projects/film-01-do-thaliyan/prod/look/AMMA-colour-sheet.png"
+   ]
+  },
+  {
+   "id": "r6-D5",
+   "prompt": "Edit image 1 in place. Keep image 1's camera, framing, door frame, sill, warm dark room, the wooden leaf and its angle (about 42 percent open, hinged on the picture-right jamb, swinging inward), and the old woman EXACTLY: her size, her head height, face, grey bun, red bindi, maroon blouse, the saree print and border, where she stands, her feet on the sill. Change ONLY her arms and hands, and lean her upper body a little, as image 2 (a rough motion guide: copy the pose, never its drawing). Pose: Her RIGHT forearm comes across the front of her chest, the hand gripping the leaf's free edge, the arm one piece from her right shoulder; the leaf covers her picture-right side. Exactly one head, two arms, two hands, every arm joined to her own shoulder; the other arm (her left) hangs at her side, hidden behind the leaf where the leaf covers it. Her hand holds the leaf's free edge from the room side; no hand on the door frame. The leaf stays as in image 1. Image 3 is her colour sheet. Flat anime cel style, sharp as image 1, same image size and framing.",
+   "out": "projects/film-01-do-thaliyan/prod/cuts/S1-29-B/r6/D5-edit.png",
+   "refs": [
+    "/tmp/s1lib/s29b/r6/pre-D5.png",
+    "/tmp/s1lib/s29b/r6/img2-G06.png",
+    "projects/film-01-do-thaliyan/prod/look/AMMA-colour-sheet.png"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+PASS format               1920x1080, 24 fps, 48 frames decoded (header says 48)
+PASS length               48 frames = 2.000 s, plan 48
+PASS black                black frames: none
+PASS flash                one-frame luma spikes: none (largest luma step in the cut 0.1)
+PASS duplicate            step ratio min 0.93 at f1 (picture moves)
+PASS dropped              step ratio max 1.04 at f2
+PASS planned swaps        planned 6, 18, 30, 42; seen in the whole picture (400 px up) 6, 18, 30, 42; figure swaps, changed px near the figure / floor for its size: f6 4211/102; f18 4289/103; f30 4384/104; f42 4365/105
+PASS matte                woman:up holes 20 straight 28 cut 0; woman:down holes 32 straight 16 cut 0
+PASS registration         shift of the held line art at swaps beyond the camera move, px at 960 wide, and confidence (limit 1.0 px at r 0.30 up): f6 1.1 px r0.19; f18 1.3 px r0.19; f30 1.1 px r0.18; f42 0.8 px r0.20 (swaps marked free: 0, 6, 18, 30, 42)
+PASS one base             swaps where the two drawings share no line art (r under 0.30), so the new one is not an edit of the base: none (swaps marked free: 0, 6, 18, 30, 42)
+PASS centroid             gross backstop, judged where r is under 0.30: figure centroid jump / figure diagonal (limit 0.12): f6 0.078; f18 0.080; f30 0.077; f42 0.078
+PASS scale                gross backstop, judged where r is under 0.30: figure area ratio (limit 1.35): f6 0.88; f18 1.14; f30 0.88; f42 1.14
+PASS tone step            median colour step of the held figure at swaps (limit 4.0): no held figure
+PASS held slide           a figure layer carried as a whole by over 1.5 px (at 960 wide) in one frame with its drawing held; a step is a part edit, not a slide: none
+PASS print                every swap of any layer with the character on screen before and after: shift and confidence of its held line art (limit 1.0 px, r 0.30 up): no swap with a figure
+PASS plate outside mattes px unlike the plate away from every layer, kit zone, travelling multiply layers measured under (limit 150): f0 0; f6 0; f18 0; f30 0; f42 0
+S1-28.mp4: PASS

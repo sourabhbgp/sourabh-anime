@@ -1,0 +1,17 @@
+PASS format               1920x1080, 24 fps, 72 frames decoded (header says 72)
+PASS length               72 frames = 3.000 s, plan 72
+PASS black                black frames: none
+PASS flash                one-frame luma spikes: none (largest luma step in the cut 0.4)
+PASS duplicate            step ratio min 0.52 at f71 (picture moves)
+PASS dropped              step ratio max 1.02 at f59
+PASS planned swaps        planned 1-54, 58; seen in the whole picture (400 px up) 1-48, 52, 58; figure swaps, changed px near the figure / floor for its size: f3 6250/283; f6 8700/282; f9 7966/289; f12 6698/289; f15 7373/284; f18 8240/281; f21 6995/292; f24 5142/292; f27 6100/283; f30 8585/282; f33 7938/289; f36 6510/289; f40 7030/284; f44 8333/281; f48 6499/292; f52 3974/293; f58 400/292
+FAIL matte                milkman:d1 holes 429 straight 28 cut 0; milkman:d2 holes 227 straight 41 cut 0; milkman:d3 holes 215 straight 28 cut 0; milkman:d4 holes 258 straight 28 cut 0; milkman:d5 holes 228 straight 28 cut 0; milkman:d6 holes 118 straight 28 cut 0; milkman:d7 holes 330 straight 28 cut 0; milkman:d8 holes 283 straight 28 cut 0; milkman:dlook holes 163 straight 28 cut 0 | frames 0-71
+PASS registration         shift of the held line art at swaps beyond the camera move, px at 960 wide, and confidence (limit 1.0 px at r 0.30 up): f3 0.2 px r0.55; f6 0.2 px r0.51; f9 0.5 px r0.63; f12 0.7 px r0.45; f15 0.5 px r0.58; f18 0.3 px r0.50; f21 0.7 px r0.63; f24 0.1 px r0.50; f27 0.2 px r0.55; f30 0.2 px r0.51; f33 0.5 px r0.64; f36 0.7 px r0.45; f40 0.5 px r0.58; f44 0.3 px r0.49; f48 0.7 px r0.63; f52 0.3 px r0.44; f58 0.1 px r0.86 (swaps marked free: 0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 40, 44, 48, 52, 58)
+PASS one base             swaps where the two drawings share no line art (r under 0.30), so the new one is not an edit of the base: none (swaps marked free: 0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 40, 44, 48, 52, 58)
+PASS centroid             gross backstop, judged where r is under 0.30: figure centroid jump / figure diagonal (limit 0.12): f3 0.003; f6 0.013; f9 0.005; f12 0.004; f15 0.005; f18 0.017; f21 0.010; f24 0.004; f27 0.003; f30 0.013; f33 0.005; f36 0.004; f40 0.005; f44 0.017; f48 0.010; f52 0.004; f58 0.001
+PASS scale                gross backstop, judged where r is under 0.30: figure area ratio (limit 1.35): f3 0.99; f6 1.01; f9 1.02; f12 0.98; f15 0.99; f18 0.99; f21 1.05; f24 0.97; f27 0.99; f30 1.01; f33 1.03; f36 0.98; f40 0.99; f44 0.99; f48 1.05; f52 0.97; f58 1.01
+PASS tone step            median colour step of the held figure at swaps (limit 4.0): f3 0.0; f6 0.0; f9 0.0; f12 0.0; f15 0.0; f18 0.0; f21 0.0; f24 0.0; f27 0.0; f30 0.0; f33 0.0; f36 0.0; f40 0.0; f44 0.0; f48 0.0; f52 0.0; f58 1.0
+PASS held slide           a figure layer carried as a whole by over 1.5 px (at 960 wide) in one frame with its drawing held; a step is a part edit, not a slide: none
+PASS print                every swap of any layer with the character on screen before and after: shift and confidence of its held line art (limit 1.0 px, r 0.30 up): no swap with a figure
+PASS plate outside mattes px unlike the plate away from every layer, kit zone, travelling multiply layers measured under (limit 150): f0 0; f3 0; f6 0; f9 0; f12 0; f15 0; f18 0; f21 0; f24 0; f27 0; f30 0; f33 0; f36 0; f40 0; f44 0; f48 0; f52 0; f58 0; f71 0
+S1-34.mp4: FAIL

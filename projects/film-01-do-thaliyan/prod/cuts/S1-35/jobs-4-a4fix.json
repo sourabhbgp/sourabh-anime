@@ -1,0 +1,15 @@
+{
+ "jobs": [
+  {
+   "id": "s35-a4fix",
+   "aspect": "3:2",
+   "transparent": true,
+   "out": "projects/film-01-do-thaliyan/prod/cuts/S1-35/a4fix-raw.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/cuts/S1-35/a4-mark.png",
+    "projects/film-01-do-thaliyan/prod/look/MILKMAN-colour-sheet.png"
+   ],
+   "prompt": "Landscape 3:2, fully TRANSPARENT background. IN-PLACE EDIT of image 1 (2D anime drawing of a man's lower legs walking to picture LEFT, pure side view, cream dhoti, bare brown shins, dark chappals). Change ONLY his BACK leg, the leg at picture RIGHT whose foot is FLAT on the ground: move that foot FORWARD (toward picture left) so that its HEEL sits exactly on the small RED TRIANGLE, the foot still flat on the same ground line, the sole level; that shin now slants back less (a shorter, tired step), still joined under the dhoti at the same place. EVERYTHING ELSE stays exactly identical, pixel for pixel, in the same place and size: the dhoti and all its folds, the FRONT leg reaching forward at picture left with its heel just above the ground, its chappal, the top edge. Same flat anime cel style, same ink lines and colours as image 1 and image 2. Remove the red triangle. Transparent everywhere else; no ground, no shadow, no text."
+  }
+ ]
+}

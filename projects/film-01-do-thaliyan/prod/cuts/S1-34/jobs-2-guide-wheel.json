@@ -1,0 +1,25 @@
+{
+ "jobs": [
+  {
+   "id": "s34-guide",
+   "aspect": "1:1",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/cuts/S1-34/guide-template.png",
+    "projects/film-01-do-thaliyan/prod/cuts/S1-34/guide-key.png",
+    "projects/film-01-do-thaliyan/prod/look/MILKMAN-colour-sheet.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/cuts/S1-34/guide-raw.png",
+   "prompt": "Make an animation sprite sheet: ONE square image, a 4 x 4 grid of 16 equal frames read left to right, top to bottom, thin white gutters, no numbers, no text. Image 1 is the template: the same grid with the same key drawing in every cell; image 2 is that key drawing bigger; image 3 is the character sheet of the man (the milkman, about 50, thin, tired). Keep every cell framed EXACTLY as in image 1: same locked camera, same background, the man, his head, his body, his arms and the whole bicycle in exactly the same place and same drawing in all 16 cells. It is a WALK CYCLE IN PLACE (like on a treadmill): ONLY his two legs, his feet and the folds of the cream dhoti between his legs change from frame to frame. The 16 frames are ONE full slow walk cycle (two steps) of a tired man pushing a bicycle, an unhurried short stride, evenly spaced, and frame 16 leads smoothly back into frame 1. He walks toward the picture left and a little toward the camera (three-quarter view), so a foot that is forward is at picture LEFT and a little LOWER in the picture, a foot that is back is at picture RIGHT and a little HIGHER. Frame 1 = exactly the key drawing: his LEFT leg (the leg nearest the camera) is forward, heel just touching the ground, his RIGHT leg (far leg, partly behind the near leg) is back with the toes on the ground. Frames 2 to 8: the near foot is flat on the ground and slides steadily back toward picture right under his body, in equal small amounts per frame, while the far leg lifts, bends at the knee, swings forward past the near leg (legs cross at frame 5) and reaches forward to picture left. Frame 9: the opposite contact pose: the FAR leg is forward at picture left, heel just touching the ground, the NEAR leg is back at picture right, toes on the ground. Frames 10 to 16: the far foot is flat on the ground and slides steadily back toward picture right in equal amounts, while the near leg lifts, bends, swings forward past it (legs cross at frame 13) and reaches forward, arriving just before the heel touch of frame 1. The planted foot always stays flat on the ground line, the hips stay at the same height (no bounce), knees soft, a natural human walk: exactly two legs and two feet in every frame, each leg joined to his hips under the dhoti, dark chappals on both feet. His legs stay IN FRONT of the bicycle frame and rear wheel. The wheels stay without spokes as in the key drawing. Same flat anime cel style and colours as image 2."
+  },
+  {
+   "id": "s34-wheel",
+   "aspect": "1:1",
+   "transparent": true,
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/look/MILKMAN-colour-sheet.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/cuts/S1-34/wheel-raw.png",
+   "prompt": "ONE bicycle wheel alone, on a fully transparent background. It is the wheel of the old black roadster bicycle in image 1, drawn in the same flat anime cel style with clean ink outlines. Seen PERFECTLY side on: a perfect circle, centred in the square picture, its outer tyre edge filling about 90 percent of the picture width. Parts: black rubber tyre (a ring), a thin steel rim just inside it, a small steel hub exactly in the centre, and about 28 thin steel spokes running from the hub to the rim, crossed in pairs as on a real bicycle wheel, evenly spaced all round; one small valve stem on the rim. Between the spokes it is transparent (empty). NO mudguard, no fork, no frame, no axle nuts sticking out, no ground, no shadow, no motion blur, no text. Soft even light, no strong highlight on one side (the wheel will be rotated)."
+  }
+ ]
+}

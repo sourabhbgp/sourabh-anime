@@ -1,0 +1,15 @@
+{
+ "jobs": [
+  {
+   "id": "s35-inb",
+   "aspect": "3:2",
+   "transparent": true,
+   "out": "projects/film-01-do-thaliyan/prod/cuts/S1-35/inb-raw.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/cuts/S1-35/inb-mark.png",
+    "projects/film-01-do-thaliyan/prod/look/MILKMAN-colour-sheet.png"
+   ],
+   "prompt": "Landscape 3:2, fully TRANSPARENT background. IN-PLACE EDIT of image 1: a sheet of 4 cells (2 x 2) of the same man's lower legs walking to picture LEFT in pure side view (cream dhoti, bare brown shins, dark chappals), one walk step in order: cell 1 contact, cell 2 down, cell 3 passing, cell 4 reach. Keep cells 1, 2 and 3 exactly as they are. Change ONLY the drawing in CELL 4 (bottom right) into the IN-BETWEEN pose exactly HALFWAY between cell 3 and the current cell 4: the planted leg (foot flat on the ground) is halfway between its cell 3 and cell 4 positions, slanting back a little, with the HEEL of that flat foot exactly on the small RED TRIANGLE; the swinging leg is halfway between cell 3 (knee bent, foot lifted under the hips) and cell 4 (reaching forward): its knee is opening, its foot forward of the planted shin and a little off the ground, toes pointing to picture left. In cell 4 the dhoti stays the same size, in the same place, with the same top edge as in cells 1 to 4 (only the folds between the legs follow the legs); exactly two legs and two feet, each joined under the dhoti. Same flat anime cel style, same thin ink lines, same colours and same size as the other cells. Remove the red triangle. Transparent background, nothing crossing between cells; no ground, no shadow, no text."
+  }
+ ]
+}

@@ -68,5 +68,11 @@
     "name": "Gaia - Customer Service Agent",
     "why": "the recorded network message 'The number you are calling is switched off' (reel seven S2, 2026-10-29). Neutral Indian English female, not a cast voice (ids and names checked; Riya Rao skipped as the ASKMAPS talent). Picked by measure over Aisiri (Professional Support Agent) and Vidya (News Anchor) on the same line: flattest pitch (8.6 st p10-p90 vs 10.4 and 13.0, ~229 Hz), Whisper heard every word. Mixed through a phone band (300 to 3400 Hz).",
     "record": "Own take, language_code en, STABILITY=0.5 (1.0 came out MORE inflected, 18.8 st). Candidates: projects/everyday-ai-nani-ghost-hi/media/voice/s2/operator-cast/."
+  },
+  "VILLAGER": {
+    "voice_id": "NhwTI3t2DXME1ogDNGJX",
+    "name": "Hemant M - Bhojpuri Sales & Telecalling",
+    "why": "the passing milkman, a village man about 50, one line in film one 'Do Thaliyan' S1-13 (2026-11-12). Hindi library voice, middle-aged, Bhojpuri accent tag, described as 'the tone of a local'; not a cast voice (ids and names checked). Picked by measure on the real line (eleven_v4, [tired], stability 0.0), not yet judged by ear: ~113 Hz median (NARRATOR ~97, PAPA ~139), 5.7 st p10-p90, full low end (80 to 180 Hz band level with 180 to 1000 Hz), clean floor (-60 dB), Whisper heard every word, line 3.7 to 4.1 s, pitch falls at the end. Rejected: Ravi (Bihari; thin, the fundamental sat 17 to 28 dB down and drifted between takes, so pyin read an octave high), Ravikant (Bhojpuri; ~139 Hz = Papa's pitch, 16.6 st range), Mahesh (husky, ~111 Hz, flattest at 4.4 st, but a Nepali-Hindi voice, dull top end and Whisper lost 'Amma'). Risk to check by ear: his library use is sales calls, so listen for a persuasive edge.",
+    "record": "Own short take at STABILITY=0.0 with [tired]; a guard line from another voice after his last line (cut off). Takes and notes: projects/film-01-do-thaliyan/media/voice/s1-villager/."
   }
 }

@@ -1,0 +1,28 @@
+{
+ "jobs": [
+  {
+   "id": "FF-base-r2",
+   "aspect": "16:9",
+   "out": "projects/film-01-do-thaliyan/prod/pilots/s1-38-40/FF-base-r2.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/pilots/s1-38-40/FF-headonly.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-A-face.png",
+    "projects/film-01-do-thaliyan/prod/look/AMMA-colour-sheet.png"
+   ],
+   "prompt": "Final film frame, Japanese 2D TV anime, 16:9. Image 1 is this frame almost finished: the soft out-of-focus background (plaster wall in morning sun at the left, door jamb, dim room) and the finished HEAD of AMMA, an old Bihar village woman of about 70: her face, her hair, her bun and her loose strands are final. Her neck and shoulders are MISSING (the bottom of her head just fades out). Complete the drawing: draw ONLY her neck, throat, shoulders and clothes, joined naturally to the head. Keep everything that is already in image 1 EXACTLY as it is, pixel for pixel: the whole face and its smile, every hair strand, the bun, the ear, the bindi, the background, the framing and the head size. Do not redraw, move, resize or restyle the head. What to add, in the flat cel style of image 2 (clean even dark ink outlines, flat cel colours with one hard shadow tone) and exactly the clothes of her colour model sheet, image 3: a thin old neck with soft neck cords and the hollow of the throat, a thin black thread round the neck; her shoulders across the bottom of the frame, seen from the front and a little from above. CLOTHES, as on the model sheet's front views: a DARK MAROON short-sleeved blouse; an off-white cotton saree with a small red floral print and a red floral border, its pallu drawn up across her chest from the lower picture-LEFT to her LEFT shoulder, which is at picture RIGHT (the viewer's right side), and falling behind that shoulder. So: at picture RIGHT her shoulder is covered by the off-white floral saree pallu with its red border; at picture LEFT her other shoulder (her right shoulder) shows the bare dark maroon blouse sleeve, with NO saree over it. The saree is NOT on the picture-left shoulder. Light: soft pale early-morning sun from picture LEFT, so the maroon blouse shoulder at picture left is lit and the picture-right side falls into one flat shadow tone, the same light as on the face. The low bun stays in front of and above the picture-left shoulder as in image 1. No hands in frame. No bulb, no steam, no dust, no leaf shadows, no text or watermark."
+  },
+  {
+   "id": "sheet4",
+   "aspect": "1:1",
+   "out": "projects/film-01-do-thaliyan/prod/pilots/s1-38-40/sheet4.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/pilots/s1-38-40/crop-face.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-A-face.png",
+    "projects/film-01-do-thaliyan/prod/look/AMMA-colour-sheet.png",
+    "projects/film-01-do-thaliyan/prod/pilots/s1-38-40/cells/low.png",
+    "projects/film-01-do-thaliyan/prod/pilots/s1-38-40/cells/pressed.png"
+   ],
+   "prompt": "ANIMATION PATCH SHEET for a Japanese 2D TV anime film. Image 1 is a close crop of one finished film frame: the face of AMMA, an old Bihar village woman of about 70 (image 3 is her approved colour model sheet, image 2 shows the flat cel drawing style, image 4 is the same crop at the START of this move and image 5 is the same crop at the END of it). Make ONE square image: a 2x2 grid of four cells separated by thin pure white gutters, with a thin white margin around. EVERY cell is the EXACT same crop as image 1, traced like animation frames on a pegbar: the same head at the same size and the same position in its cell, the same head outline, hairline, every hair strand, ear, nose, bindi, forehead lines, freckles and age spots, the same flat cel colours, the same ink line weight, the same morning light from picture left and the same background. The head never turns, tilts, moves or changes size. ONLY the eyes, eyelids, brows, cheeks and mouth change, as written per cell, in reading order (top-left, top-right, bottom-left, bottom-right). The start (image 4): eyes lowered, looking down and to picture left under low heavy lids; cheeks dropped; closed mouth with corners slightly down, lips relaxed. The end (image 5): the same eyes; the lips pressed hard together into one thin tight line, corners down, the chin pushed up and bunched, a short curved crease under the lower lip. The four cells are the in-between drawings of the lips pressing, evenly spaced from image 4 to image 5. In ALL four cells the eyes, lids and brows are exactly as in image 4 and image 5 (lowered, lower half of each iris visible, not closed), and the cheeks and the folds beside the mouth stay as in image 4. CELL 1 (a quarter of the way): exactly image 4, but the lips have just begun to press: the lip line a little thinner and straighter, the chin just starting to rise. CELL 2 (halfway): the lips half pressed, clearly thinner than image 4 and not yet as tight as image 5; the mouth corners halfway between image 4 and image 5; the chin halfway pushed up, the crease under the lower lip half formed, drawn as ONE single clean line (never two creases). CELL 3 (three quarters): almost image 5: lips nearly a thin tight line, chin nearly fully bunched, the crease under the lip almost fully curved. CELL 4 (the end): exactly image 5. In every cell: eyes dry, no tears, no wet streaks or shine on the cheeks; no sweat drops, no blush marks; never a smooth sweet grandmother, keep her age lines; no teeth showing. No text, letters, numbers or labels anywhere."
+  }
+ ]
+}

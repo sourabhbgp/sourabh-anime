@@ -1,0 +1,64 @@
+{
+ "jobs": [
+  {
+   "id": "v3-ARRIVE-r1",
+   "aspect": "1:1",
+   "refs": [
+    "projects/film-01-do-thaliyan/board/frames-ek/S1-37-P1.png"
+   ],
+   "prompt": "Japanese 2D anime storyboard, greyscale only: clean line art, flat grey tones, simple cel shading; rough is fine. No text, letters, numbers, labels, arrows or speech bubbles anywhere. BODY RULES: every hand is joined by its forearm and upper arm to a body; that body is either in the picture or hidden behind something solid (the picture edge, the post, the door frame). No hand or arm ever floats in the air or comes out of darkness alone. A head turns at most a quarter turn (to profile) over the shoulder, and the shoulders turn with it; to show more of the face the whole body turns. Every plate, cup or object rests on something or is held. THE MILKMAN: a village man of about 50, thin, short greying hair, grey stubble, tired eyes, a plain long kurta, a checked gamchha over one shoulder, rubber chappals. He walks an old bicycle with a steel milk can hanging from the handlebar. Ordinary and tired, a little pity, never a sneer. LIGHT: early morning, pale soft sun and thin mist. The bulb is still on, pale and weak. Calm, ordinary. CAMERA (one fixed camera for the whole image): across the lane from her house, 1.2 m high, looking up the lane toward the fields. The dirt lane comes out of the mist from deep picture RIGHT; a crop edge and one palmyra palm far behind. At the picture LEFT edge, near us: the corner of her verandah step and wall, with no mat and no plate in view. STATE for S1-34 (morning), draw exactly this: Amma: NOT in the picture.  NOT in the picture, do not draw: her plate, his plate, his lota, steam, door. In the picture: milkman, bicycle, milk can, lane, corner of her verandah step. Enters from: the milkman, from the right. LAYOUT: exactly 2 panels in ONE square image: two equal wide landscape panels stacked one above the other, panel 1 on top and panel 2 below. Pure white gutters between and around them, a thin dark outline round each panel, nothing pure white inside a panel. Keep everything that matters inside the middle 85% of each panel's width. All panels are ONE fixed camera and the same few seconds: the background is drawn the same in every panel and only what the action names changes. A thing that is put down stays exactly there in every later panel. Nothing appears, moves or vanishes unless the action says so. THE ACTION, one continuous piece of film: The milkman comes up the lane from the fields, walking beside his bicycle, on his own business. First he is small in the mist at the picture right, walking LEFT along the lane, eyes on the road. Then he is nearer and further left, mid step, full figure: his eyes have gone to the picture LEFT, to the corner of her verandah at the edge of the picture. His step slows; it does not stop. Exactly 2 panels. Panel 1 ends: The MILKMAN small in the mist on the right, walking his bicycle LEFT along the lane, milk can on the handlebar, eyes on the road. Panel 2 ends: Nearer and further left, mid step, full figure: his eyes have gone LEFT to the verandah corner at the picture edge. Amma, the door, the mats and the plate are not in the picture: only the corner of her step and wall at the left edge. From the attached panel take ONLY the man, his clothes and his bicycle, none of its background. This camera looks the other way, toward the fields: behind him are only the crop edge, one palmyra palm and mist. No neem, no bamboo, no straw stack, no padlocked house, no pole: those are on the other side of her house and are not in this picture. ATTACHED: (1) wave 1 panel S1-37-P1: the milkman: same man, same face, hair and clothes.",
+   "out": "projects/film-01-do-thaliyan/board/chatgpt/v3-ARRIVE-r1.png",
+   "camera": "ARRIVE",
+   "time": [
+    "morning"
+   ],
+   "panels": [
+    "S1-34-P1",
+    "S1-34-P2"
+   ],
+   "ref_notes": [
+    {
+     "file": "projects/film-01-do-thaliyan/board/frames-ek/S1-37-P1.png",
+     "what": "wave 1 panel S1-37-P1: the milkman's face and clothes (his reference); misty lane behind, no plate, mat or door in it",
+     "use": "the milkman: same man, same face, hair and clothes."
+    }
+   ]
+  },
+  {
+   "id": "v3-SIDE-Mb-r1",
+   "aspect": "1:1",
+   "refs": [
+    "projects/film-01-do-thaliyan/board/frames-ek/S1-42-P2.png",
+    "projects/film-01-do-thaliyan/board/set/morning-lane.png",
+    "projects/film-01-do-thaliyan/board/chatgpt/amma-face-clean.png"
+   ],
+   "prompt": "Japanese 2D anime storyboard, greyscale only: clean line art, flat grey tones, simple cel shading; rough is fine. No text, letters, numbers, labels, arrows or speech bubbles anywhere. BODY RULES: every hand is joined by its forearm and upper arm to a body; that body is either in the picture or hidden behind something solid (the picture edge, the post, the door frame). No hand or arm ever floats in the air or comes out of darkness alone. A head turns at most a quarter turn (to profile) over the shoulder, and the shoulders turn with it; to show more of the face the whole body turns. Every plate, cup or object rests on something or is held. AMMA is the old woman on the attached face sheet (use it for her face, hair and saree; it is the only picture of her): about 70, a Bihar village widow, thin, long weathered face, hollow cheeks, deep-set realistic-size eyes, grey-black hair streaked white in a loose low bun with loose strands, small round bindi, light cotton saree with a printed border, a few glass bangles. Never a smooth sweet grandmother. Resting face: inner brow ends slightly raised, mouth corners slightly down. Eyes always dry: no tears, no wet shine. THE PLACE (fixed): the last house on a village lane in flat north India, no other house beside it. A small plaster house with a low corrugated TIN roof and a plain front wall with one old wooden door and no window. Along the front runs a narrow raised cement verandah, one step above the dirt lane. Along the wall, in this order: the door, one step of bare floor, HER woven mat, a hand's gap, HIS woven mat, then one wooden post at the corner, then an open gap with no house in it (a neem tree, a bamboo clump, a round straw stack, and about 30 m away a small shut house with a padlock). A bare bulb hangs on the wall just above the door top, on the mat side. Nothing else stands on the verandah: no stool, no pot, no cloth, no fence, and nothing is ever on the ground in front of the step. LEVELS: the room floor is at the SAME height as the verandah floor; across the doorway lies a low wooden sill about a hand high. The doorway's bottom edge is level with the mats. A person in the doorway stands on the sill or on the verandah floor, never lower: when the doorway's bottom is in the picture, her feet are seen on it. THE DOOR: one wooden leaf hinged on the side away from the mats, opening INWARD into the room. When it is open the leaf is inside and out of sight and the doorway is a plain opening with dim warm room light. When it is ajar or closing, the gap is at the mat side of the doorway. The leaf never swings out over the verandah. PLATES AND MATS: the two mats lie end to end in one row along the wall and never move. Each mat holds one steel thali (rice, roti, dal) at the end nearest the other mat, so the two plates sit close together in the middle of the row. Her seat is the door end of her mat. His seat is the post end of his mat and is EMPTY always: nobody ever sits there. His small steel lota (water cup) stands on his mat beside his plate. A plate is only ever in her hands or on its mat: never on bare floor, on the step or on the ground. LIGHT: early morning, pale soft sun and thin mist. The bulb is still on, pale and weak. Calm, ordinary. CAMERA (one fixed camera for the whole image): floor height, three quarter side view from the front edge of the verandah, with headroom. RIGHT third: the open doorway's frame at the right edge, the house wall, HER mat on the floor. LEFT third: HIS mat and the wooden post. Behind and between: open air past the verandah, the neem, the gap. Along the floor from right to left: her seat (door end of her mat), her plate place, his plate place, his empty seat, the post. STATE for S1-42 (morning), draw exactly this: Amma: in doorway. His plate: on his mat, empty, clean, set straight. His lota: on his mat, empty, moved to the lane side of the plate. Steam: none. Door: open. NOT in the picture, do not draw: her plate. In the picture: Amma in her doorway, both mats (hers bare), his empty plate, lota, post, then the whole house, lane and gap. Enters from: none. LAYOUT: exactly 2 panels in ONE square image: two equal wide landscape panels stacked one above the other, panel 1 on top and panel 2 below. Pure white gutters between and around them, a thin dark outline round each panel, nothing pure white inside a panel. Keep everything that matters inside the middle 85% of each panel's width. All panels are ONE fixed camera and the same few seconds: the background is drawn the same in every panel and only what the action names changes. A thing that is put down stays exactly there in every later panel. Nothing appears, moves or vanishes unless the action says so. THE ACTION, one continuous piece of film: The end of one straight pull back from the key frame's camera, in morning light. The first attached panel is the same camera a moment before, from closer. Now the camera is at the full wide: the house on the right third, AMMA standing in her open doorway, small, about 15% of the picture height, head a little bowed, shoulders dropped, empty hands, not moving. On the verandah floor: HER mat bare, HIS mat with his EMPTY clean plate and the empty lota, his seat empty, the post. The lane runs left and OUT of the picture through the gap. Going left from her post, in this order and getting further away: her neem, the empty plot with the bamboo and the straw stack, then the padlocked house, a pole, and only beyond that, tiny in the mist at the far left: roof corners of lived-in houses cut by the picture edge, a thread of cooking smoke, a woman at a hand pump with her back turned, and on the lane the milkman tiny with his bicycle, going away. Both panels are the same picture; in the second one bird crosses the empty pale sky above the gap. The village wakes far away and nobody looks at her. Exactly 2 panels. Panel 1 ends: FULL WIDE: house on the right third, Amma about 15% of the picture height in her doorway, his empty plate and lota on his mat. The lane runs left and OUT of the picture through the gap: neem, bamboo, straw stack, padlocked house, pole, then far and tiny: roof corners, smoke, the woman at the hand pump with her back turned, the milkman going away. Panel 2 ends: The same FULL WIDE, unchanged, with one bird crossing the empty pale sky above the gap. The woman at the hand pump and the roof corners of lived-in houses are FAR, beyond the padlocked house, tiny, smaller than the milkman. Nothing but the empty plot, the straw stack and the bamboo lies between her neem and the padlocked house; no house and no person stands near her neem or in the foreground. No single road drawn as a line to a village, no village cluster, no spire, no hills. The sky above the gap stays empty. ATTACHED: (1) wave 2 panel S1-42-P2 (passed the post-check), the same camera a moment before, closer: the same camera a moment before, from closer: keep its house, verandah, mats, plate, lota and Amma exactly, now seen from further back. (2) set master, morning, her view down the lane to the gap: the gap in the morning: use it for what lies left of the post. (3) Amma's face sheet (the face master on plain grey): her face, hair and saree.",
+   "out": "projects/film-01-do-thaliyan/board/chatgpt/v3-SIDE-Mb-r1.png",
+   "camera": "SIDE",
+   "time": [
+    "morning"
+   ],
+   "panels": [
+    "S1-42-P3",
+    "S1-42-P4"
+   ],
+   "ref_notes": [
+    {
+     "file": "projects/film-01-do-thaliyan/board/frames-ek/S1-42-P2.png",
+     "what": "wave 2 panel S1-42-P2 (passed the post-check), the same camera a moment before, closer: Amma in her open doorway, her mat bare, his empty plate and lota on his mat, the post",
+     "use": "the same camera a moment before, from closer: keep its house, verandah, mats, plate, lota and Amma exactly, now seen from further back."
+    },
+    {
+     "file": "projects/film-01-do-thaliyan/board/set/morning-lane.png",
+     "what": "set master, morning, her view down the lane to the gap: no people, empty mat corner",
+     "use": "the gap in the morning: use it for what lies left of the post."
+    },
+    {
+     "file": "projects/film-01-do-thaliyan/board/chatgpt/amma-face-clean.png",
+     "what": "Amma's face sheet (the face master on plain grey): four heads, hair and saree; no background, no plate, mat or door in it",
+     "use": "her face, hair and saree."
+    }
+   ]
+  }
+ ]
+}

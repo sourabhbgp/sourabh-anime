@@ -1,0 +1,15 @@
+{
+ "jobs": [
+  {
+   "id": "MW3-hemH",
+   "aspect": "16:9",
+   "out": "projects/film-01-do-thaliyan/prod/pilots/s1-42/MW3-hemH-raw.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/pilots/s1-42/MW2-amma-raw.png",
+    "projects/film-01-do-thaliyan/prod/pilots/s1-42/MW3-hemA-raw.png",
+    "projects/film-01-do-thaliyan/prod/look/AMMA-colour-sheet.png"
+   ],
+   "prompt": "Animation in-between. Image 1 is the START drawing: the woman's saree hem hangs straight. Image 2 is the END drawing: a light breeze has swung the bottom hem toward picture-right. Draw the drawing EXACTLY HALFWAY: edit image 1 and change ONLY the bottom hem of her saree (knees to ankles) to half of image 2's swing, one very soft fold starting. The hanging pallu end beside her arm does NOT move and no cloth touches the door frame. Everything else stays pixel-identical to image 1: head, face, hair, blouse, arms, hands, bangles, upper saree, pallu, both bare feet, door frame, room, wall, house, mats, ground, sky, framing. Same flat cel style, same printed flowers, exactly the same hem border print as image 1 (round maroon flowers between two thin maroon lines). No other change, no text."
+  }
+ ]
+}

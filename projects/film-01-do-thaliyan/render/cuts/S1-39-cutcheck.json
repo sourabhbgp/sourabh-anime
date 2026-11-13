@@ -1,0 +1,196 @@
+{
+ "cut": "S1-39.mp4",
+ "result": "FAIL",
+ "spec": "video/s1-prod/s1-39/spec.json",
+ "rows": [
+  {
+   "check": "format",
+   "result": "PASS",
+   "detail": "1920x1080, 24 fps, 72 frames decoded (header says 72)",
+   "frames": []
+  },
+  {
+   "check": "length",
+   "result": "PASS",
+   "detail": "72 frames = 3.000 s, plan 72",
+   "frames": []
+  },
+  {
+   "check": "black",
+   "result": "PASS",
+   "detail": "black frames: none",
+   "frames": []
+  },
+  {
+   "check": "flash",
+   "result": "PASS",
+   "detail": "one-frame luma spikes: none (largest luma step in the cut 0.1)",
+   "frames": []
+  },
+  {
+   "check": "duplicate",
+   "result": "PASS",
+   "detail": "step ratio min 0.99 at f62 (picture moves)",
+   "frames": []
+  },
+  {
+   "check": "dropped",
+   "result": "PASS",
+   "detail": "step ratio max 1.01 at f59",
+   "frames": []
+  },
+  {
+   "check": "planned swaps",
+   "result": "FAIL",
+   "detail": "planned 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48, 51, 54, 57, 60, 63, 66, 69; seen in the whole picture (400 px up) none; figure swaps, changed px near the figure / floor for its size: f3 32/40; f6 31/40; f9 64/40; f12 78/40; f15 29/40; f18 28/40; f21 0/40; f24 70/40; f27 38/40; f30 57/40; f33 17/40; f36 12/40; f39 29/40; f42 30/40; f45 13/40; f48 5/40; f51 0/40; f54 18/40; f57 0/40; f60 0/40; f63 8/40; f66 0/40; f69 8/40",
+   "frames": [
+    3,
+    6,
+    15,
+    18,
+    21,
+    27,
+    33,
+    36,
+    39,
+    42,
+    45,
+    48,
+    51,
+    54,
+    57,
+    60,
+    63,
+    66,
+    69
+   ]
+  },
+  {
+   "check": "matte",
+   "result": "FAIL",
+   "detail": "milkman:c3 holes 140 straight 24 cut 0; milkman:c1 holes 249 straight 21 cut 0; milkman:c4 holes 140 straight 22 cut 0; milkman:c5 holes 164 straight 14 cut 0; milkman:c6 holes 105 straight 16 cut 0; milkman:c7 holes 156 straight 15 cut 0; milkman:r1 holes 473 straight 26 cut 0; milkman:r2 holes 494 straight 22 cut 0; milkman:r3 holes 635 straight 13 cut 0; milkman:r4 holes 611 straight 24 cut 0",
+   "frames": [
+    0,
+    1,
+    2,
+    30,
+    31,
+    32,
+    60,
+    61,
+    62,
+    3,
+    4,
+    5,
+    33,
+    34,
+    35,
+    63,
+    64,
+    65,
+    6,
+    7,
+    8,
+    36,
+    37,
+    38,
+    66,
+    67,
+    68,
+    9,
+    10,
+    11,
+    39,
+    40,
+    41,
+    69,
+    70,
+    71,
+    12,
+    13,
+    14,
+    42,
+    43,
+    44,
+    15,
+    16,
+    17,
+    45,
+    46,
+    47,
+    18,
+    19,
+    20,
+    48,
+    49,
+    50,
+    21,
+    22,
+    23,
+    51,
+    52,
+    53,
+    24,
+    25,
+    26,
+    54,
+    55,
+    56,
+    27,
+    28,
+    29,
+    57,
+    58,
+    59
+   ]
+  },
+  {
+   "check": "registration",
+   "result": "PASS",
+   "detail": "shift of the held line art at swaps beyond the camera move, px at 960 wide, and confidence (limit 1.0 px at r 0.30 up): f3 0.2 px r0.98; f6 0.2 px r0.87; f9 0.4 px r0.93; f12 0.4 px r0.83; f15 0.1 px r0.88; f18 0.1 px r0.85; f21 0.4 px r0.84; f24 0.2 px r0.79; f27 0.2 px r0.94; f30 0.2 px r0.83; f33 0.1 px r0.97; f36 0.3 px r0.89; f39 0.2 px r0.93; f42 0.2 px r0.92; f45 0.0 px r0.95; f48 0.3 px r0.90; f51 0.6 px r0.88; f54 0.0 px r0.82; f57 0.2 px r1.00; f60 0.1 px r0.93; f63 0.1 px r0.98; f66 0.2 px r0.97; f69 0.1 px r0.95 (swaps marked free: 0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48, 51, 54, 57, 60, 63, 66, 69)",
+   "frames": []
+  },
+  {
+   "check": "one base",
+   "result": "PASS",
+   "detail": "swaps where the two drawings share no line art (r under 0.30), so the new one is not an edit of the base: none (swaps marked free: 0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48, 51, 54, 57, 60, 63, 66, 69)",
+   "frames": []
+  },
+  {
+   "check": "centroid",
+   "result": "PASS",
+   "detail": "gross backstop, judged where r is under 0.30: figure centroid jump / figure diagonal (limit 0.12): f3 0.005; f6 0.004; f9 0.005; f12 0.008; f15 0.005; f18 0.015; f21 0.003; f24 0.004; f27 0.006; f30 0.010; f33 0.004; f36 0.002; f39 0.004; f42 0.007; f45 0.002; f48 0.015; f51 0.003; f54 0.004; f57 0.007; f60 0.011; f63 0.003; f66 0.003; f69 0.005",
+   "frames": []
+  },
+  {
+   "check": "scale",
+   "result": "PASS",
+   "detail": "gross backstop, judged where r is under 0.30: figure area ratio (limit 1.35): f3 0.99; f6 0.98; f9 0.99; f12 0.98; f15 0.99; f18 1.06; f21 0.99; f24 1.00; f27 0.98; f30 0.95; f33 1.00; f36 0.99; f39 0.98; f42 0.98; f45 1.00; f48 1.06; f51 0.99; f54 1.00; f57 0.98; f60 0.95; f63 1.00; f66 0.99; f69 0.98",
+   "frames": []
+  },
+  {
+   "check": "tone step",
+   "result": "PASS",
+   "detail": "median colour step of the held figure at swaps (limit 4.0): f3 0.0; f6 1.0; f9 1.0; f12 0.0; f15 1.0; f18 1.0; f21 1.0; f24 1.0; f27 0.0; f30 1.0; f33 1.0; f36 0.0; f39 1.0; f42 0.0; f45 0.0; f48 0.0; f51 1.0; f54 0.0; f57 0.0; f60 1.0; f63 1.0; f66 0.0; f69 1.0",
+   "frames": []
+  },
+  {
+   "check": "held slide",
+   "result": "PASS",
+   "detail": "a figure layer carried as a whole by over 1.5 px (at 960 wide) in one frame with its drawing held; a step is a part edit, not a slide: none",
+   "frames": []
+  },
+  {
+   "check": "print",
+   "result": "PASS",
+   "detail": "every swap of any layer with the character on screen before and after: shift and confidence of its held line art (limit 1.0 px, r 0.30 up): no swap with a figure",
+   "frames": []
+  },
+  {
+   "check": "plate outside mattes",
+   "result": "PASS",
+   "detail": "px unlike the plate away from every layer, kit zone, travelling multiply layers measured under (limit 150): f0 0; f3 0; f6 0; f9 0; f12 0; f15 0; f18 0; f21 0; f24 0; f27 0; f30 0; f33 0; f36 0; f39 0; f42 0; f45 0; f48 0; f51 0; f54 0; f57 0; f60 0; f63 0; f66 0; f69 0; f71 0",
+   "frames": []
+  }
+ ]
+}

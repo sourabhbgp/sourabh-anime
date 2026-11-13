@@ -1,0 +1,17 @@
+PASS format               1920x1080, 24 fps, 48 frames decoded (header says 48)
+PASS length               48 frames = 2.000 s, plan 48
+PASS black                black frames: none
+PASS flash                one-frame luma spikes: none (largest luma step in the cut 2.5)
+PASS duplicate            step ratio min 0.88 at f38 (picture moves)
+PASS dropped              step ratio max 1.20 at f36
+PASS planned swaps        planned 3, 6, 9, 13, 16, 20, 23, 26, 29, 33, 36, 40, 43, 46; seen in the whole picture (400 px up) 1-47; figure swaps, changed px near the figure / floor for its size: f3 0/40; f6 0/40; f9 0/40; f13 1620/40; f16 4979/58; f20 9991/90; f23 9135/157; f26 42168/400; f29 67724/400; f33 74622/400; f36 98853/400; f40 111291/400; f43 71215/400; f46 75296/400
+FAIL matte                legs:A2 holes 0 straight 64 cut 0; legs:A3 holes 0 straight 92 cut 0; legs:P holes 0 straight 114 cut 0; legs:I holes 0 straight 53 cut 0; legs:A4 holes 0 straight 64 cut 0; legs:A1 holes 0 straight 36 cut 0 | frames 6-8, 26-28, 46-47
+PASS registration         shift of the held line art at swaps beyond the camera move, px at 960 wide, and confidence (limit 1.0 px at r 0.30 up): f16 70.4 px r-0.17; f20 132.0 px r0.13; f23 84.3 px r0.30; f26 91.2 px r0.24; f29 62.0 px r0.04; f33 31.8 px r0.33; f36 66.7 px r0.06; f40 180.5 px r0.03; f43 74.5 px r0.19; f46 89.8 px r0.26 (swaps marked free: 0, 3, 6, 9, 13, 16, 20, 23, 26, 29, 33, 36, 40, 43, 46)
+PASS one base             swaps where the two drawings share no line art (r under 0.30), so the new one is not an edit of the base: none (swaps marked free: 0, 3, 6, 9, 13, 16, 20, 23, 26, 29, 33, 36, 40, 43, 46)
+FAIL centroid             gross backstop, judged where r is under 0.30: figure centroid jump / figure diagonal (limit 0.12): f16 0.398; f20 0.361; f23 0.332; f26 0.082; f29 0.160; f33 0.102; f36 0.071; f40 0.126; f43 0.103; f46 0.164 | frames 16, 20, 29, 40, 46
+FAIL scale                gross backstop, judged where r is under 0.30: figure area ratio (limit 1.35): f16 3.37; f20 1.64; f23 1.84; f26 4.22; f29 1.56; f33 1.15; f36 1.09; f40 1.01; f43 0.82; f46 1.01 | frames 16, 20, 26, 29
+PASS tone step            median colour step of the held figure at swaps (limit 4.0): f23 1.0; f26 1.0; f29 1.0; f33 2.0; f36 0.0; f40 1.0; f43 0.0; f46 3.0
+PASS held slide           a figure layer carried as a whole by over 1.5 px (at 960 wide) in one frame with its drawing held; a step is a part edit, not a slide: none
+PASS print                every swap of any layer with the character on screen before and after: shift and confidence of its held line art (limit 1.0 px, r 0.30 up): no swap with a figure
+PASS plate outside mattes px unlike the plate away from every layer, kit zone, travelling multiply layers measured under (limit 150): f0 0; f3 0; f6 0; f9 0; f13 0; f16 0; f20 0; f23 0; f24 0; f26 0; f29 0; f33 0; f36 0; f40 0; f43 0; f46 0; f47 0
+S1-35.mp4: FAIL

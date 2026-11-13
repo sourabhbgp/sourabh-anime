@@ -1,0 +1,46 @@
+{
+  "load_s": 110.6,
+  "container_s": 540.4,
+  "attention": "flash_attn",
+  "gpu_name": "NVIDIA H100 80GB HBM3",
+  "fps": 16,
+  "peak_vram_gb": 39.8,
+  "clip_meta": [
+    {
+      "name": "v1-track",
+      "seed": 3401,
+      "gen_s": 156.2,
+      "out_shape": [
+        3,
+        73,
+        464,
+        832
+      ]
+    },
+    {
+      "name": "v2-tired",
+      "seed": 3402,
+      "gen_s": 137.1,
+      "out_shape": [
+        3,
+        73,
+        464,
+        832
+      ]
+    },
+    {
+      "name": "v3-track-calm",
+      "seed": 3403,
+      "gen_s": 136.5,
+      "out_shape": [
+        3,
+        73,
+        464,
+        832
+      ]
+    }
+  ],
+  "wall_s": 555.8,
+  "est_usd_gpu": 0.593,
+  "est_usd_mem": 0.115
+}

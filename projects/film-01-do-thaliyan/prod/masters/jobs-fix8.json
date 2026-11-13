@@ -1,0 +1,13 @@
+{
+ "jobs": [
+  {
+   "id": "POV-N-mat2",
+   "aspect": "16:9",
+   "out": "projects/film-01-do-thaliyan/prod/masters/fix-r2/POV-N-mat2.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/masters/old-r2/POV-N.png"
+   ],
+   "prompt": "In-place edit of the FIRST attached picture (a set master: a background painting for a 2D anime film). Keep the SAME drawing, camera, framing, light, colours, brush texture and every object exactly in place. Change ONLY what is named below; everything else stays identical. No people, hands or animals, no steam, moths, mist bands or dust, no text. CHANGE ONLY: the bound far edge of the woven mat in the lower right corner. Move that far edge a SMALL step away from the camera, by about half the height of the brass lota and no more, so that the edge passes just BEHIND the base of the lota: the lota then stands on the woven mat, weave visible on both sides of its base. The wooden post stays on BARE CEMENT: between the mat's far edge and the foot of the post there is still a clear strip of bare cement floor, the mat never reaches or touches the post. The lota, the plate with its food, the post and the wall do not move or change."
+  }
+ ]
+}

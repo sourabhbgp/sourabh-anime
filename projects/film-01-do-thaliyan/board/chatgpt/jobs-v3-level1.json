@@ -1,0 +1,127 @@
+{
+ "jobs": [
+  {
+   "id": "v3-DOOR-N-lv1",
+   "aspect": "2:3",
+   "refs": [
+    "projects/film-01-do-thaliyan/board/set/night-wide.png",
+    "projects/film-01-do-thaliyan/board/chatgpt/amma-face-clean.png"
+   ],
+   "prompt": "Japanese 2D anime storyboard, greyscale only: clean line art, flat grey tones, simple cel shading; rough is fine. No text, letters, numbers, labels, arrows or speech bubbles anywhere. BODY RULES: every hand is joined by its forearm and upper arm to a body; that body is either in the picture or hidden behind something solid (the picture edge, the post, the door frame). No hand or arm ever floats in the air or comes out of darkness alone. A head turns at most a quarter turn (to profile) over the shoulder, and the shoulders turn with it; to show more of the face the whole body turns. Every plate, cup or object rests on something or is held. AMMA is the old woman on the attached face sheet (use it for her face, hair and saree; it is the only picture of her): about 70, a Bihar village widow, thin, long weathered face, hollow cheeks, deep-set realistic-size eyes, grey-black hair streaked white in a loose low bun with loose strands, small round bindi, light cotton saree with a printed border, a few glass bangles. Never a smooth sweet grandmother. Resting face: inner brow ends slightly raised, mouth corners slightly down. Eyes always dry: no tears, no wet shine. THE PLACE (fixed): the last house on a village lane in flat north India, no other house beside it. A small plaster house with a low corrugated TIN roof and a plain front wall with one old wooden door and no window. Along the front runs a narrow raised cement verandah, one step above the dirt lane. Along the wall, in this order: the door, one step of bare floor, HER woven mat, a hand's gap, HIS woven mat, then one wooden post at the corner, then an open gap with no house in it (a neem tree, a bamboo clump, a round straw stack, and about 30 m away a small shut house with a padlock). A bare bulb hangs on the wall just above the door top, on the mat side. Nothing else stands on the verandah: no stool, no pot, no cloth, no fence, and nothing is ever on the ground in front of the step. LEVELS: the room floor is at the SAME height as the verandah floor; across the doorway lies a low wooden sill about a hand high. The doorway's bottom edge is level with the mats. A person in the doorway stands on the sill or on the verandah floor, never lower: when the doorway's bottom is in the picture, her feet are seen on it. THE DOOR: one wooden leaf hinged on the side away from the mats, opening INWARD into the room. When it is open the leaf is inside and out of sight and the doorway is a plain opening with dim warm room light. When it is ajar or closing, the gap is at the mat side of the doorway. The leaf never swings out over the verandah. PLATES AND MATS: the two mats lie end to end in one row along the wall and never move. Each mat holds one steel thali (rice, roti, dal) at the end nearest the other mat, so the two plates sit close together in the middle of the row. Her seat is the door end of her mat. His seat is the post end of his mat and is EMPTY always: nobody ever sits there. His small steel lota (water cup) stands on his mat beside his plate. A plate is only ever in her hands or on its mat: never on bare floor, on the step or on the ground. LIGHT: about 2 AM. Her bare bulb makes one soft warm pool on the verandah; everything else is dark. One small cold street light far down the lane. No moon, no other lit window. Quiet and gentle, never horror. CAMERA (one fixed camera for the whole image): close on the door from outside, from the lane side facing the house, chest height, long lens. The door fills the right two thirds of the picture, the bulb is on the wall at the top left of the door, the tin roof edge runs along the top. In the bottom left corner the verandah floor shows, and on it the door end of HER woven mat: the mats are right there, one step to the picture left of the door. The bottom of the picture shows the verandah floor below the whole doorway: the sill, the doorway's bottom edge and the feet of anyone in the doorway are in the picture, level with the mat. An ajar door has its gap at the picture-LEFT edge of the doorway. STATE for S1-01 (night 1), draw exactly this: Amma: indoors, then in doorway. Her plate: in her hands, full. His plate: in her hands, full. Steam: full. Door: closed, then ajar, then open. NOT in the picture, do not draw: his lota. In the picture: door, bulb, Amma, both plates in her hands, door end of her empty mat. Enters from: Amma, through the door. LAYOUT: exactly 3 panels in ONE tall portrait image: three equal wide landscape panels stacked top to bottom, panel 1 on top, panel 3 at the bottom. Pure white gutters between and around them, a thin dark outline round each panel, nothing pure white inside a panel. Keep everything that matters inside the middle 85% of each panel's width. All panels are ONE fixed camera and the same few seconds: the background is drawn the same in every panel and only what the action names changes. A thing that is put down stays exactly there in every later panel. Nothing appears, moves or vanishes unless the action says so. THE ACTION, one continuous piece of film: The closed door at night, seen from outside. Then it opens inward a hand's width, the gap at its picture-left edge, and in the gap show the rim of a steel thali and her fingers. Then the door is fully open (the leaf inside, out of sight) and AMMA stands on the threshold facing out, one full steaming steel thali held level on each palm, head a little bowed, face half in shadow, her body already turning toward picture left, where the two EMPTY mats lie on the floor at her feet. She stays on the threshold: she does not walk out toward the camera. The door end of her empty mat is in the bottom left corner in all three panels: no plate is on any mat yet. Exactly 3 panels. Panel 1 ends: Door CLOSED. A warm line of light under it, one moth at the bulb. Nobody. The door end of her EMPTY mat on the floor, bottom left. Panel 2 ends: Door AJAR a hand's width, the gap at its picture-left edge: a wedge of warm light, and in the gap the rim of a full steel thali and her fingers. Mat still empty. Panel 3 ends: Door OPEN: AMMA on the threshold, a full steaming thali level on EACH palm, head a little bowed, turning toward the empty mats at her feet on the picture left. ATTACHED: (1) set master, night, front wide: this place EMPTY: use it for the house, the floor, the mats, the post and the land, then add only what this prompt names. (2) Amma's face sheet (the face master on plain grey): her face, hair and saree.",
+   "out": "projects/film-01-do-thaliyan/board/chatgpt/v3-DOOR-N-lv1.png",
+   "camera": "DOOR",
+   "time": [
+    "night 1"
+   ],
+   "panels": [
+    "S1-01-P1",
+    "S1-01-P2",
+    "S1-01-P3"
+   ],
+   "ref_notes": [
+    {
+     "file": "projects/film-01-do-thaliyan/board/set/night-wide.png",
+     "what": "set master, night, front wide: empty verandah, door open, two empty mats, no people, no plates, no lota",
+     "use": "this place EMPTY: use it for the house, the floor, the mats, the post and the land, then add only what this prompt names."
+    },
+    {
+     "file": "projects/film-01-do-thaliyan/board/chatgpt/amma-face-clean.png",
+     "what": "Amma's face sheet (the face master on plain grey): four heads, hair and saree; no background, no plate, mat or door in it",
+     "use": "her face, hair and saree."
+    }
+   ]
+  },
+  {
+   "id": "v3-DOOR-M-lv1",
+   "aspect": "16:9",
+   "refs": [
+    "projects/film-01-do-thaliyan/board/set/morning-wide.png",
+    "projects/film-01-do-thaliyan/board/chatgpt/amma-face-clean.png",
+    "projects/film-01-do-thaliyan/board/frames-ek/S1-27-P1.png"
+   ],
+   "prompt": "Japanese 2D anime storyboard, greyscale only: clean line art, flat grey tones, simple cel shading; rough is fine. No text, letters, numbers, labels, arrows or speech bubbles anywhere. BODY RULES: every hand is joined by its forearm and upper arm to a body; that body is either in the picture or hidden behind something solid (the picture edge, the post, the door frame). No hand or arm ever floats in the air or comes out of darkness alone. A head turns at most a quarter turn (to profile) over the shoulder, and the shoulders turn with it; to show more of the face the whole body turns. Every plate, cup or object rests on something or is held. AMMA is the old woman on the attached face sheet (use it for her face, hair and saree; it is the only picture of her): about 70, a Bihar village widow, thin, long weathered face, hollow cheeks, deep-set realistic-size eyes, grey-black hair streaked white in a loose low bun with loose strands, small round bindi, light cotton saree with a printed border, a few glass bangles. Never a smooth sweet grandmother. Resting face: inner brow ends slightly raised, mouth corners slightly down. Eyes always dry: no tears, no wet shine. THE PLACE (fixed): the last house on a village lane in flat north India, no other house beside it. A small plaster house with a low corrugated TIN roof and a plain front wall with one old wooden door and no window. Along the front runs a narrow raised cement verandah, one step above the dirt lane. Along the wall, in this order: the door, one step of bare floor, HER woven mat, a hand's gap, HIS woven mat, then one wooden post at the corner, then an open gap with no house in it (a neem tree, a bamboo clump, a round straw stack, and about 30 m away a small shut house with a padlock). A bare bulb hangs on the wall just above the door top, on the mat side. Nothing else stands on the verandah: no stool, no pot, no cloth, no fence, and nothing is ever on the ground in front of the step. LEVELS: the room floor is at the SAME height as the verandah floor; across the doorway lies a low wooden sill about a hand high. The doorway's bottom edge is level with the mats. A person in the doorway stands on the sill or on the verandah floor, never lower: when the doorway's bottom is in the picture, her feet are seen on it. THE DOOR: one wooden leaf hinged on the side away from the mats, opening INWARD into the room. When it is open the leaf is inside and out of sight and the doorway is a plain opening with dim warm room light. When it is ajar or closing, the gap is at the mat side of the doorway. The leaf never swings out over the verandah. PLATES AND MATS: the two mats lie end to end in one row along the wall and never move. Each mat holds one steel thali (rice, roti, dal) at the end nearest the other mat, so the two plates sit close together in the middle of the row. Her seat is the door end of her mat. His seat is the post end of his mat and is EMPTY always: nobody ever sits there. His small steel lota (water cup) stands on his mat beside his plate. A plate is only ever in her hands or on its mat: never on bare floor, on the step or on the ground. LIGHT: early morning, pale soft sun and thin mist. The bulb is still on, pale and weak. Calm, ordinary. CAMERA (one fixed camera for the whole image): close on the door from outside, from the lane side facing the house, chest height, long lens. The door fills the right two thirds of the picture, the bulb is on the wall at the top left of the door, the tin roof edge runs along the top. In the bottom left corner the verandah floor shows, and on it the door end of HER woven mat: the mats are right there, one step to the picture left of the door. The bottom of the picture shows the verandah floor below the whole doorway: the sill, the doorway's bottom edge and the feet of anyone in the doorway are in the picture, level with the mat. An ajar door has its gap at the picture-LEFT edge of the doorway. STATE for S1-29 (morning), draw exactly this: Amma: indoors, then in doorway. Door: closed, then ajar, then open. NOT in the picture, do not draw: her plate, his plate, his lota, steam. In the picture: door, pale bulb, Amma, door end of her bare mat. Enters from: Amma, through the door. LAYOUT: exactly 4 panels in ONE 16:9 image: a 2 by 2 grid of four equal 16:9 landscape panels, read left to right, top row first (panel 1 top left, panel 2 top right, panel 3 bottom left, panel 4 bottom right). Pure white gutters between and around them, a thin dark outline round each panel, nothing pure white inside a panel. All panels are ONE fixed camera and the same few seconds: the background is drawn the same in every panel and only what the action names changes. A thing that is put down stays exactly there in every later panel. Nothing appears, moves or vanishes unless the action says so. THE ACTION, one continuous piece of film: The same door as the first shot of the night, now in morning light. It is closed, sun on the wood, the bulb still on and pale. It opens inward a hand's width, the gap at its picture-left edge, her hand on its edge. Then it is fully open (the leaf inside, out of sight) and AMMA stands in the doorway, hair a little loose from sleep, squinting out at the morning, not looking down yet. She steps to the edge of the threshold and STOPS, one hand on the door frame, her head starting to tip down toward picture left. Her hands are empty: she carries no plate. The door end of her mat in the bottom left corner is bare in all four panels. Exactly 4 panels. Panel 1 ends: MORNING. Door CLOSED, sun on the wood, the bulb pale. Nobody. Her mat end bare, bottom left. Panel 2 ends: Door AJAR a hand's width, the gap at its picture-left edge: her hand on the door's edge. Panel 3 ends: Door OPEN: AMMA in the doorway, hair a little loose, squinting out at the morning, not looking down. Empty hands. Panel 4 ends: She has stepped to the threshold edge and STOPPED, one hand on the door frame, head starting to tip down toward picture left. No plate in the picture at all. ATTACHED: (1) set master, morning, front wide: this place EMPTY: use it for the house, the floor, the mats, the post and the land, then add only what this prompt names. (2) Amma's face sheet (the face master on plain grey): her face, hair and saree. (3) style sample, wave 1 panel S1-27-P1: a sample of the drawing style of this board.",
+   "out": "projects/film-01-do-thaliyan/board/chatgpt/v3-DOOR-M-lv1.png",
+   "camera": "DOOR",
+   "time": [
+    "morning"
+   ],
+   "panels": [
+    "S1-29-P1",
+    "S1-29-P2",
+    "S1-29-P3",
+    "S1-29-P4"
+   ],
+   "ref_notes": [
+    {
+     "file": "projects/film-01-do-thaliyan/board/set/morning-wide.png",
+     "what": "set master, morning, front wide: empty verandah, door open, two empty mats, no people, no plates, no lota",
+     "use": "this place EMPTY: use it for the house, the floor, the mats, the post and the land, then add only what this prompt names."
+    },
+    {
+     "file": "projects/film-01-do-thaliyan/board/chatgpt/amma-face-clean.png",
+     "what": "Amma's face sheet (the face master on plain grey): four heads, hair and saree; no background, no plate, mat or door in it",
+     "use": "her face, hair and saree."
+    },
+    {
+     "file": "projects/film-01-do-thaliyan/board/frames-ek/S1-27-P1.png",
+     "what": "style sample, wave 1 panel S1-27-P1: the rooster on the straw stack; no plate, mat, door or person in it",
+     "use": "a sample of the drawing style of this board."
+    }
+   ]
+  },
+  {
+   "id": "v3-OTS-lv1",
+   "aspect": "1:1",
+   "refs": [
+    "projects/film-01-do-thaliyan/board/set/morning-wide.png",
+    "projects/film-01-do-thaliyan/board/chatgpt/amma-face-clean.png",
+    "projects/film-01-do-thaliyan/board/frames-ek/S1-37-P1.png"
+   ],
+   "prompt": "Japanese 2D anime storyboard, greyscale only: clean line art, flat grey tones, simple cel shading; rough is fine. No text, letters, numbers, labels, arrows or speech bubbles anywhere. BODY RULES: every hand is joined by its forearm and upper arm to a body; that body is either in the picture or hidden behind something solid (the picture edge, the post, the door frame). No hand or arm ever floats in the air or comes out of darkness alone. A head turns at most a quarter turn (to profile) over the shoulder, and the shoulders turn with it; to show more of the face the whole body turns. Every plate, cup or object rests on something or is held. AMMA is the old woman on the attached face sheet (use it for her face, hair and saree; it is the only picture of her): about 70, a Bihar village widow, thin, long weathered face, hollow cheeks, deep-set realistic-size eyes, grey-black hair streaked white in a loose low bun with loose strands, small round bindi, light cotton saree with a printed border, a few glass bangles. Never a smooth sweet grandmother. Resting face: inner brow ends slightly raised, mouth corners slightly down. Eyes always dry: no tears, no wet shine. THE MILKMAN: a village man of about 50, thin, short greying hair, grey stubble, tired eyes, a plain long kurta, a checked gamchha over one shoulder, rubber chappals. He walks an old bicycle with a steel milk can hanging from the handlebar. Ordinary and tired, a little pity, never a sneer. THE PLACE (fixed): the last house on a village lane in flat north India, no other house beside it. A small plaster house with a low corrugated TIN roof and a plain front wall with one old wooden door and no window. Along the front runs a narrow raised cement verandah, one step above the dirt lane. Along the wall, in this order: the door, one step of bare floor, HER woven mat, a hand's gap, HIS woven mat, then one wooden post at the corner, then an open gap with no house in it (a neem tree, a bamboo clump, a round straw stack, and about 30 m away a small shut house with a padlock). A bare bulb hangs on the wall just above the door top, on the mat side. Nothing else stands on the verandah: no stool, no pot, no cloth, no fence, and nothing is ever on the ground in front of the step. LEVELS: the room floor is at the SAME height as the verandah floor; across the doorway lies a low wooden sill about a hand high. The doorway's bottom edge is level with the mats. A person in the doorway stands on the sill or on the verandah floor, never lower: when the doorway's bottom is in the picture, her feet are seen on it. THE DOOR: one wooden leaf hinged on the side away from the mats, opening INWARD into the room. When it is open the leaf is inside and out of sight and the doorway is a plain opening with dim warm room light. When it is ajar or closing, the gap is at the mat side of the doorway. The leaf never swings out over the verandah. PLATES AND MATS: the two mats lie end to end in one row along the wall and never move. Each mat holds one steel thali (rice, roti, dal) at the end nearest the other mat, so the two plates sit close together in the middle of the row. Her seat is the door end of her mat. His seat is the post end of his mat and is EMPTY always: nobody ever sits there. His small steel lota (water cup) stands on his mat beside his plate. A plate is only ever in her hands or on its mat: never on bare floor, on the step or on the ground. LIGHT: early morning, pale soft sun and thin mist. The bulb is still on, pale and weak. Calm, ordinary. CAMERA (one fixed camera for the whole image): in the lane to the left of the house, behind the milkman, over his shoulder, looking back at the front of the house. LEFT third, near and soft: his shoulder, ear and gamchha. RIGHT third, small: the open doorway. Between them, left to right: the post, HIS mat, HER mat on the verandah floor. STATE for S1-36 (morning), draw exactly this: Amma: in doorway. His plate: on his mat, empty, clean, set straight. His lota: on his mat, empty, moved to the lane side of the plate. Steam: none. Door: open. NOT in the picture, do not draw: her plate. In the picture: milkman's back, Amma in her doorway, both mats (hers bare), his empty plate, lota, post, a far walker. Enters from: none. LAYOUT: exactly 2 panels in ONE square image: two equal wide landscape panels stacked one above the other, panel 1 on top and panel 2 below. Pure white gutters between and around them, a thin dark outline round each panel, nothing pure white inside a panel. Keep everything that matters inside the middle 85% of each panel's width. All panels are ONE fixed camera and the same few seconds: the background is drawn the same in every panel and only what the action names changes. A thing that is put down stays exactly there in every later panel. Nothing appears, moves or vanishes unless the action says so. THE ACTION, one continuous piece of film: He has passed her door and looks back. On the left third, near and soft, his back: shoulder, ear, gamchha, the milk can on the handlebar. On the right third, small, AMMA stands in her open doorway, a hand on the door frame, hair a little loose, empty hands, smiling down at the floor. Between them on the verandah floor: the post, HIS mat with his EMPTY clean plate and the empty lota, HER mat bare. Far behind, a person walking to the fields with their back to us. Then his head turns back to the picture right, in profile, and Amma's head has come up to him, the small smile still on. The plate does not move. Exactly 2 panels. Panel 1 ends: His BACK on the left third. AMMA small in her open doorway on the right third, smiling down at the floor. Between them: his EMPTY plate and lota on his mat, her mat bare. Panel 2 ends: His head TURNED back to the right, profile. Amma's head has come UP to him, the smile still on. The empty plate as before. ATTACHED: (1) set master, morning, front wide: this place EMPTY: use it for the house, the floor, the mats, the post and the land, then add only what this prompt names. (2) Amma's face sheet (the face master on plain grey): her face, hair and saree. (3) wave 1 panel S1-37-P1: the milkman: same man, same face, hair and clothes.",
+   "out": "projects/film-01-do-thaliyan/board/chatgpt/v3-OTS-lv1.png",
+   "camera": "OTS",
+   "time": [
+    "morning"
+   ],
+   "panels": [
+    "S1-36-P1",
+    "S1-36-P2"
+   ],
+   "ref_notes": [
+    {
+     "file": "projects/film-01-do-thaliyan/board/set/morning-wide.png",
+     "what": "set master, morning, front wide: empty verandah, door open, two empty mats, no people, no plates, no lota",
+     "use": "this place EMPTY: use it for the house, the floor, the mats, the post and the land, then add only what this prompt names."
+    },
+    {
+     "file": "projects/film-01-do-thaliyan/board/chatgpt/amma-face-clean.png",
+     "what": "Amma's face sheet (the face master on plain grey): four heads, hair and saree; no background, no plate, mat or door in it",
+     "use": "her face, hair and saree."
+    },
+    {
+     "file": "projects/film-01-do-thaliyan/board/frames-ek/S1-37-P1.png",
+     "what": "wave 1 panel S1-37-P1: the milkman's face and clothes (his reference); misty lane behind, no plate, mat or door in it",
+     "use": "the milkman: same man, same face, hair and clothes."
+    }
+   ]
+  },
+  {
+   "id": "S1-42-P1-lv1",
+   "aspect": "16:9",
+   "refs": [
+    "projects/film-01-do-thaliyan/board/frames-ek/S1-42-P1.png"
+   ],
+   "prompt": "Edit the attached picture only. Keep the camera, house, roof, post, mats, plate, lota, neem, bamboo, mist, light, Amma's face, saree and pose and the style (Japanese 2D anime storyboard, greyscale) the same. Fix one thing: the floor levels. The room floor is at the same height as the verandah floor; across the doorway lies a low wooden sill about a hand high, sitting ON the verandah floor. The doorway's bottom edge must be level with the verandah floor and the mats, never lower. Amma stands on the sill with both bare feet seen on it. No text.",
+   "out": "projects/film-01-do-thaliyan/board/chatgpt/v3-S1-42-P1-lv1.png"
+  },
+  {
+   "id": "S1-42-P2-lv1",
+   "aspect": "16:9",
+   "refs": [
+    "projects/film-01-do-thaliyan/board/frames-ek/S1-42-P2.png"
+   ],
+   "prompt": "Edit the attached picture only. Keep the camera, house, roof, post, mats, plate, lota, neem, bamboo, mist, light, Amma's face, saree and pose and the style (Japanese 2D anime storyboard, greyscale) the same. Fix one thing: the floor levels. The room floor is at the same height as the verandah floor; across the doorway lies a low wooden sill about a hand high, sitting ON the verandah floor. The doorway's bottom edge must be level with the verandah floor and the mats, never lower. Amma stands on the sill with both bare feet seen on it. No text.",
+   "out": "projects/film-01-do-thaliyan/board/chatgpt/v3-S1-42-P2-lv1.png"
+  }
+ ]
+}

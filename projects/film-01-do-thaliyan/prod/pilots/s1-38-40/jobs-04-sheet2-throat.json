@@ -1,0 +1,26 @@
+{
+ "jobs": [
+  {
+   "id": "sheet2",
+   "aspect": "1:1",
+   "out": "projects/film-01-do-thaliyan/prod/pilots/s1-38-40/sheet2.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/pilots/s1-38-40/crop-face.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-A-face.png",
+    "projects/film-01-do-thaliyan/prod/look/AMMA-colour-sheet.png",
+    "projects/film-01-do-thaliyan/prod/pilots/s1-38-40/cells/stiff.png"
+   ],
+   "prompt": "ANIMATION PATCH SHEET for a Japanese 2D TV anime film. Image 1 is a close crop of one finished film frame: the face of AMMA, an old Bihar village woman of about 70 (image 3 is her approved colour model sheet, image 2 shows the flat cel drawing style, image 4 is the same crop one moment later and is the STARTING state of this sheet). Make ONE square image: a 2x2 grid of four cells separated by thin pure white gutters, with a thin white margin around. EVERY cell is the EXACT same crop as image 1, traced like animation frames on a pegbar: the same head at the same size and the same position in its cell, the same head outline, hairline, every hair strand, ear, nose, bindi, forehead lines, freckles and age spots, the same flat cel colours, the same ink line weight, the same morning light from picture left and the same background. The head never turns, tilts, moves or changes size. ONLY the eyes, eyelids, brows, cheeks and mouth change, as written per cell, in reading order (top-left, top-right, bottom-left, bottom-right). The starting state (image 4): a stiff held smile, mouth corners still up but lips pressed thin, cheeks not lifted, brows level, eyes open and turned to picture left, dull. From there the smile goes away, step by step. In ALL four cells the eyes stay OPEN and turned to picture left exactly as in image 4, upper lids as in image 4, irises fully visible. CELL 1 (mouth sinking, in-between): exactly image 4, but both mouth corners have come halfway down, between the stiff smile and a level line; lips closed. CELL 2 (mouth LEVEL): both mouth corners have sunk to level: the closed mouth is one flat straight line, no smile at all, lips relaxed and closed; cheeks flat; brows level; eyes still to picture left. CELL 3 (cheeks starting to drop, in-between): mouth closed, corners a hair below level; the cheeks starting to sag, the folds running from the nose down beside the mouth a little deeper and longer; the inner ends of both brows starting to pull up and toward each other. CELL 4 (cheeks DROPPED): the cheeks have dropped, the face longer and heavier; the folds beside the mouth clearly deeper; the closed mouth's corners turned slightly DOWN; the inner ends of both brows pulled UP and together with one small crease between them (the outer brow ends stay where they are, the brows never lower into a frown); eyes still open, turned to picture left, hurt and unbelieving. Not anger, not reproach. In every cell: eyes dry, no tears, no wet streaks or shine on the cheeks; no sweat drops, no blush marks; never a smooth sweet grandmother, keep her age lines; no teeth showing. No text, letters, numbers or labels anywhere."
+  },
+  {
+   "id": "throat",
+   "aspect": "1:1",
+   "out": "projects/film-01-do-thaliyan/prod/pilots/s1-38-40/sheet-throat.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/pilots/s1-38-40/crop-throat.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-A-face.png"
+   ],
+   "prompt": "ANIMATION PATCH SHEET for a Japanese 2D TV anime film, flat cel style with clean ink lines as in image 2. Image 1 is a close crop of one finished film frame: the underside of an old woman's chin at the top, her thin neck and throat in the middle with the neck cords and a shadow under the chin, and the edge of a floral saree at the bottom left. Make ONE square image: a 2x2 grid of four cells separated by thin pure white gutters, with a thin white margin around. EVERY cell is the EXACT same crop as image 1, traced like animation frames on a pegbar: the chin, the jaw line, the outline of the neck, the saree and its flowers, the black thread and the colours are identical in every cell, same size, same position, same line weight. ONLY the middle of the throat changes: she swallows once, a dry hard swallow. In reading order: CELL 1: exactly image 1, nothing changed. CELL 2: the swallow begins: the small lump of the throat (larynx) at the centre of the neck, drawn as a short curved ink line with a small flat shadow under it, sits a little HIGHER than in image 1, and the two neck cords beside it are drawn a little tighter. CELL 3: the top of the swallow: the lump of the throat is at its highest, clearly higher than in cell 2 (about a tenth of the neck's visible height above its place in image 1), the neck cords at their tightest, the small hollow at the base of the throat a little deeper. CELL 4: coming back down: the lump is halfway back between cell 3 and cell 1, the cords relaxing. Nothing else moves. No text, letters, numbers or labels anywhere."
+  }
+ ]
+}

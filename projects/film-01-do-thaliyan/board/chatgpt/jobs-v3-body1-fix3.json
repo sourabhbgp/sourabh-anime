@@ -1,0 +1,24 @@
+{
+ "jobs": [
+  {
+   "id": "S1-03-P1-fix3",
+   "aspect": "16:9",
+   "refs": [
+    "projects/film-01-do-thaliyan/board/frames-ek/S1-03-P3.png",
+    "projects/film-01-do-thaliyan/board/frames-ek/S1-03-P1.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/board/chatgpt/v3-S1-03-P1-fix3.png",
+   "prompt": "Edit the FIRST attached picture (panel 3 of the same shot, same locked overhead camera). Keep EXACTLY the same: the camera, the two mats, the lota, Amma's body size and position, her bun, shoulders, back, knees and saree, the light and the style (Japanese 2D anime storyboard, greyscale). She must be the same size and in the same place as in that picture. Change ONLY her two arms and the plates. She has exactly two hands, one plate in each, both arms joined to her shoulders. HIS mat (left) holds only the lota: no plate on it. HER mat (right) is EMPTY. One hand lowers plate 1, full and steaming, a hand's height above HER mat, at the exact spot where plate 1 sits in the first picture. Her other hand holds plate 2, full and steaming, low over the bare floor just below her knee, near the bottom edge. The second attached picture shows these plate states only; ignore its body size. No text."
+  },
+  {
+   "id": "S1-03-P2-fix3",
+   "aspect": "16:9",
+   "refs": [
+    "projects/film-01-do-thaliyan/board/frames-ek/S1-03-P3.png",
+    "projects/film-01-do-thaliyan/board/frames-ek/S1-03-P2.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/board/chatgpt/v3-S1-03-P2-fix3.png",
+   "prompt": "Edit the FIRST attached picture (panel 3 of the same shot, same locked overhead camera). Keep EXACTLY the same: the camera, the two mats, the lota, Amma's body size and position, her bun, shoulders, back, knees and saree, the light and the style (Japanese 2D anime storyboard, greyscale). She must be the same size and in the same place as in that picture. Change ONLY her two arms and the plates. She has exactly two hands, one plate in each, both arms joined to her shoulders. HIS mat (left) holds only the lota: no plate on it. Plate 1 sits on HER mat exactly where it is in the first picture, steaming; her hand has just let go and lifts a little above it. Her other hand holds plate 2, full and steaming, low over the bare floor just below her knee, near the bottom edge. The second attached picture shows these plate states only; ignore its body size. No text."
+  }
+ ]
+}

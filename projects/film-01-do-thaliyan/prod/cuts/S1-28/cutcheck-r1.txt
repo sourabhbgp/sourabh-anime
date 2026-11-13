@@ -1,0 +1,17 @@
+PASS format               1920x1080, 24 fps, 48 frames decoded (header says 48)
+PASS length               48 frames = 2.000 s, plan 48
+PASS black                black frames: none
+PASS flash                one-frame luma spikes: none (largest luma step in the cut 0.1)
+PASS duplicate            step ratio min 0.92 at f1 (picture moves)
+PASS dropped              step ratio max 1.08 at f2
+PASS planned swaps        planned 2, 4, 6, 8, 14, 18, 22, 26, 28, 30, 32, 38, 42, 46; seen in the whole picture (400 px up) 2, 4, 6, 8, 14, 18, 22, 26, 28, 30, 32, 38, 42, 46; figure swaps, changed px near the figure / floor for its size: f2 2518/105; f4 2340/101; f6 2103/92; f8 1449/90; f14 2764/96; f18 2326/101; f22 3448/107; f26 2631/108; f28 2336/103; f30 2162/94; f32 1453/92; f38 2820/98; f42 2356/103; f46 3220/110
+PASS matte                woman:key holes 1 straight 59 cut 0; woman:d02 holes 0 straight 56 cut 0; woman:d03 holes 1 straight 56 cut 0; woman:d04 holes 1 straight 56 cut 0; woman:d06 holes 0 straight 50 cut 0; woman:d07 holes 2 straight 57 cut 0; woman:d08 holes 0 straight 57 cut 0
+PASS registration         shift of the held line art at swaps beyond the camera move, px at 960 wide, and confidence (limit 1.0 px at r 0.30 up): f2 0.6 px r0.55; f4 0.4 px r0.60; f6 0.5 px r0.52; f8 0.2 px r0.57; f14 0.4 px r0.44; f18 0.5 px r0.53; f22 0.1 px r0.51; f26 0.7 px r0.52; f28 0.4 px r0.62; f30 0.5 px r0.51; f32 0.2 px r0.56; f38 0.5 px r0.45; f42 0.5 px r0.53; f46 0.1 px r0.51 (swaps marked free: 0, 2, 4, 6, 8, 14, 18, 22, 26, 28, 30, 32, 38, 42, 46)
+PASS one base             swaps where the two drawings share no line art (r under 0.30), so the new one is not an edit of the base: none (swaps marked free: 0, 2, 4, 6, 8, 14, 18, 22, 26, 28, 30, 32, 38, 42, 46)
+PASS centroid             gross backstop, judged where r is under 0.30: figure centroid jump / figure diagonal (limit 0.12): f2 0.024; f4 0.035; f6 0.022; f8 0.008; f14 0.022; f18 0.023; f22 0.039; f26 0.024; f28 0.035; f30 0.021; f32 0.007; f38 0.022; f42 0.022; f46 0.038
+PASS scale                gross backstop, judged where r is under 0.30: figure area ratio (limit 1.35): f2 0.96; f4 0.91; f6 0.97; f8 1.01; f14 1.06; f18 1.04; f22 1.06; f26 0.96; f28 0.91; f30 0.97; f32 1.01; f38 1.06; f42 1.05; f46 1.06
+PASS tone step            median colour step of the held figure at swaps (limit 4.0): f2 2.0; f4 3.0; f6 2.0; f8 1.0; f18 1.0; f22 2.0; f26 2.0; f28 3.0; f30 1.0; f32 0.0; f42 1.0; f46 2.0
+PASS held slide           a figure layer carried as a whole by over 1.5 px (at 960 wide) in one frame with its drawing held; a step is a part edit, not a slide: none
+PASS print                every swap of any layer with the character on screen before and after: shift and confidence of its held line art (limit 1.0 px, r 0.30 up): no swap with a figure
+PASS plate outside mattes px unlike the plate away from every layer, kit zone, travelling multiply layers measured under (limit 150): f0 0; f2 0; f4 0; f6 0; f8 0; f14 0; f18 0; f22 0; f26 0; f28 0; f30 0; f32 0; f38 0; f42 0; f46 0
+S1-28.mp4: PASS

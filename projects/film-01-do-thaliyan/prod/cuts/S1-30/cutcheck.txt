@@ -1,0 +1,17 @@
+PASS format               1920x1080, 24 fps, 67 frames decoded (header says 67)
+PASS length               67 frames = 2.792 s, plan 67
+PASS black                black frames: none
+PASS flash                one-frame luma spikes: none (largest luma step in the cut 0.1)
+PASS duplicate            step ratio min 0.99 at f27 (picture moves)
+PASS dropped              step ratio max 1.01 at f19
+PASS planned swaps        planned 19-20, 22-23, 39; seen in the whole picture (400 px up) 19-20, 22-23, 39; figure swaps, changed px near the figure / floor for its size: none
+PASS matte                char:base holes 0 straight 56 cut 0
+PASS registration         shift of the held line art at swaps beyond the camera move, px at 960 wide, and confidence (limit 1.0 px at r 0.30 up): no swap
+PASS one base             swaps where the two drawings share no line art (r under 0.30), so the new one is not an edit of the base: none
+PASS centroid             gross backstop, judged where r is under 0.30: figure centroid jump / figure diagonal (limit 0.12): no swap
+PASS scale                gross backstop, judged where r is under 0.30: figure area ratio (limit 1.35): no swap
+PASS tone step            median colour step of the held figure at swaps (limit 4.0): no held figure
+PASS held slide           a figure layer carried as a whole by over 1.5 px (at 960 wide) in one frame with its drawing held; a step is a part edit, not a slide: none
+PASS print                every swap of any layer with the character on screen before and after: shift and confidence of its held line art (limit 1.0 px, r 0.30 up): f19 0.0 px r0.99; f20 0.0 px r0.99; f22 0.0 px r0.99; f23 0.0 px r0.99; f39 0.0 px r0.99
+PASS plate outside mattes px unlike the plate away from every layer, kit zone, travelling multiply layers measured under (limit 150): f0 0; f33 0; f66 0
+S1-30.mp4: PASS

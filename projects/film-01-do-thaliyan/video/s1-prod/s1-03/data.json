@@ -1,0 +1,224 @@
+{
+ "fps": 24,
+ "dur": 4.0,
+ "iw": 3344,
+ "ih": 1882,
+ "plate": "assets/plate.jpg",
+ "cam": {
+  "z": [
+   1.035,
+   1.035
+  ],
+  "rot": [
+   -1.0,
+   1.0
+  ],
+  "cx": [
+   0.5,
+   0.5
+  ],
+  "cy": [
+   0.5,
+   0.5
+  ]
+ },
+ "tracks": [
+  {
+   "name": "plateA",
+   "box": [
+    1640,
+    470,
+    520,
+    520
+   ],
+   "imgs": {
+    "pa": "assets/pa.png"
+   },
+   "sched": [
+    [
+     0,
+     null
+    ],
+    [
+     20,
+     "pa"
+    ]
+   ]
+  },
+  {
+   "name": "plateB",
+   "box": [
+    1096,
+    740,
+    520,
+    520
+   ],
+   "imgs": {
+    "pb": "assets/pb.png"
+   },
+   "sched": [
+    [
+     0,
+     null
+    ],
+    [
+     69,
+     "pb"
+    ]
+   ]
+  },
+  {
+   "name": "amma",
+   "box": [
+    1200,
+    440,
+    1920,
+    960
+   ],
+   "imgs": {
+    "K1": {
+     "src": "assets/amma-K1.png",
+     "sh": "assets/sh-K1.png"
+    },
+    "a1": {
+     "src": "assets/amma-a1.png",
+     "sh": "assets/sh-a1.png"
+    },
+    "a2": {
+     "src": "assets/amma-a2.png",
+     "sh": "assets/sh-a2.png"
+    },
+    "c": {
+     "src": "assets/amma-c.png",
+     "sh": "assets/sh-c.png"
+    },
+    "K2": {
+     "src": "assets/amma-K2.png",
+     "sh": "assets/sh-K2.png"
+    },
+    "d1": {
+     "src": "assets/amma-d1.png",
+     "sh": "assets/sh-d1.png"
+    },
+    "d2": {
+     "src": "assets/amma-d2.png",
+     "sh": "assets/sh-d2.png"
+    },
+    "K3": {
+     "src": "assets/amma-K3.png",
+     "sh": "assets/sh-K3.png"
+    },
+    "e1": {
+     "src": "assets/amma-e1.png",
+     "sh": "assets/sh-e1.png"
+    },
+    "K4": {
+     "src": "assets/amma-K4.png",
+     "sh": "assets/sh-K4.png"
+    }
+   },
+   "sched": [
+    [
+     0,
+     "K1"
+    ],
+    [
+     8,
+     "a1"
+    ],
+    [
+     14,
+     "a2"
+    ],
+    [
+     20,
+     "c"
+    ],
+    [
+     30,
+     "K2"
+    ],
+    [
+     42,
+     "d1"
+    ],
+    [
+     49,
+     "d2"
+    ],
+    [
+     55,
+     "K3"
+    ],
+    [
+     62,
+     "e1"
+    ],
+    [
+     69,
+     "K4"
+    ]
+   ]
+  }
+ ],
+ "steam": [
+  {
+   "x": 1890,
+   "y": 770,
+   "ph": 0.0,
+   "w": 230,
+   "h": 250,
+   "keys": [
+    [
+     0,
+     0
+    ],
+    [
+     0.8333333333333334,
+     0
+    ],
+    [
+     1.3333333333333335,
+     0.5
+    ]
+   ]
+  },
+  {
+   "x": 1350,
+   "y": 1040,
+   "ph": 1.9,
+   "w": 230,
+   "h": 250,
+   "keys": [
+    [
+     0,
+     0
+    ],
+    [
+     2.875,
+     0
+    ],
+    [
+     3.375,
+     0.5
+    ]
+   ]
+  }
+ ],
+ "glow": [
+  2750,
+  380,
+  950,
+  0.045
+ ],
+ "mshadow": [
+  300,
+  500,
+  1100,
+  820,
+  0.15,
+  0.7,
+  0.12
+ ],
+ "s0": 0.5738575982996812
+}

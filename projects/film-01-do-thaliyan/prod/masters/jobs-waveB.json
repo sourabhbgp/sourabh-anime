@@ -1,0 +1,54 @@
+{
+ "jobs": [
+  {
+   "id": "DOOR-M",
+   "aspect": "16:9",
+   "out": "projects/film-01-do-thaliyan/prod/masters/DOOR-M.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/masters/DOOR-N.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-B-morning.png"
+   ],
+   "prompt": "In-place edit of the FIRST attached picture (a night set master): keep the SAME drawing, camera, framing, set and every object exactly in place; change ONLY the light to early morning in the style of the second attached picture (pale low sun through thin mist, cool shadows warming, dew; the bulb by the door still on but weak) and the STATE below. No people, hands or animals, no painted steam, moths, mist or dust, no text. STATE: Door CLOSED, sun on the wood. Steel plate, brass lota."
+  },
+  {
+   "id": "TOP-M",
+   "aspect": "16:9",
+   "out": "projects/film-01-do-thaliyan/prod/masters/TOP-M.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/masters/TOP-N.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-B-morning.png"
+   ],
+   "prompt": "In-place edit of the FIRST attached picture (a night set master): keep the SAME drawing, camera, framing, set and every object exactly in place; change ONLY the light to early morning in the style of the second attached picture (pale low sun through thin mist, cool shadows warming, dew; the bulb by the door still on but weak) and the STATE below. No people, hands or animals, no painted steam, moths, mist or dust, no text. STATE: His steel plate EMPTY, clean and wiped, straight on his mat at its plate place; the brass lota EMPTY, moved to the lane side of the plate (the front edge side), a wet ring on the mat where it stood at night (wall side). Her mat bare. Steel plate, brass lota."
+  },
+  {
+   "id": "P2-M",
+   "aspect": "16:9",
+   "out": "projects/film-01-do-thaliyan/prod/masters/P2-M.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/masters/P2-N.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-B-morning.png"
+   ],
+   "prompt": "In-place edit of the FIRST attached picture (a night set master): keep the SAME drawing, camera, framing, set and every object exactly in place; change ONLY the light to early morning in the style of the second attached picture (pale low sun through thin mist, cool shadows warming, dew; the bulb by the door still on but weak) and the STATE below. No people, hands or animals, no painted steam, moths, mist or dust, no text. STATE: His plate EMPTY and clean; the brass lota moved to the lane side of the plate with a faint wet ring where it stood; thin mist beyond the post. Steel plate, brass lota."
+  },
+  {
+   "id": "POV-M",
+   "aspect": "16:9",
+   "out": "projects/film-01-do-thaliyan/prod/masters/POV-M.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/masters/POV-N.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-B-morning.png"
+   ],
+   "prompt": "In-place edit of the FIRST attached picture (a night set master): keep the SAME drawing, camera, framing, set and every object exactly in place; change ONLY the light to early morning in the style of the second attached picture (pale low sun through thin mist, cool shadows warming, dew; the bulb by the door still on but weak) and the STATE below. No people, hands or animals, no painted steam, moths, mist or dust, no text. STATE: The plate in the corner EMPTY and clean; the lane in pale morning mist. Steel plate, brass lota."
+  },
+  {
+   "id": "HAND-M",
+   "aspect": "16:9",
+   "out": "projects/film-01-do-thaliyan/prod/masters/HAND-M.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/masters/HAND-N.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-B-morning.png"
+   ],
+   "prompt": "In-place edit of the FIRST attached picture (a night set master): keep the SAME drawing, camera, framing, set and every object exactly in place; change ONLY the light to early morning in the style of the second attached picture (pale low sun through thin mist, cool shadows warming, dew; the bulb by the door still on but weak) and the STATE below. No people, hands or animals, no painted steam, moths, mist or dust, no text. STATE: The plate EMPTY and clean, the brass lota now in front of it (lane side), a wet ring on the mat, one water drop on the lota's lip. Steel plate, brass lota."
+  }
+ ]
+}

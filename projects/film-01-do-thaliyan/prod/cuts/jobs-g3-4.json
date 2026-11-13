@@ -1,0 +1,24 @@
+{
+ "jobs": [
+  {
+   "id": "FN-listen2",
+   "aspect": "16:9",
+   "out": "projects/film-01-do-thaliyan/prod/cuts/S1-10/eyes-listen2.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/cuts/S1-10/crop-eyes-hope.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-A-face.png"
+   ],
+   "prompt": "ANIMATION FRAME for a Japanese 2D TV anime film, flat cel style with clean ink lines as in image 2. Image 1 is a very close crop of one finished film frame: the two eyes and brows of an old woman at night, looking sideways to picture LEFT, the inner ends of her brows raised, a red bindi between the brows. Redraw image 1 EXACTLY, traced like the next animation frame on a pegbar: the same crop, everything at the same size and position: both brows, the bindi, the nose bridge, every wrinkle and crease above and under the eyes, the freckles, the hair strands, the same flat colours and ink line weight, and above all the SAME EYES: the same eye openings with the same outline, the same width and height, the same lash lines, the same eye corners, the same iris size. ONLY ONE THING CHANGES: in each eye the brown iris with its pupil has slid a little further toward the picture-LEFT corner of the eye (she strains to see further down the lane), so a little more white shows at the picture-right side of each iris. The upper and lower lids do not move. Nothing else changes. Eyes dry: no tears, no wet shine. One small highlight in each eye, as in image 1. No text."
+  },
+  {
+   "id": "FN-lidhalf2",
+   "aspect": "16:9",
+   "out": "projects/film-01-do-thaliyan/prod/cuts/S1-10/eyes-lidhalf2.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/cuts/S1-10/crop-eyes-hope.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-A-face.png"
+   ],
+   "prompt": "ANIMATION FRAME for a Japanese 2D TV anime film, flat cel style with clean ink lines as in image 2. Image 1 is a very close crop of one finished film frame: the two eyes and brows of an old woman at night, looking sideways to picture LEFT, the inner ends of her brows raised, a red bindi between the brows. Redraw image 1 EXACTLY, traced like the next animation frame on a pegbar: the same crop, everything at the same size and position: both brows, the bindi, the nose bridge, every wrinkle and crease above and under the eyes, the freckles, the hair strands, the same flat colours and ink line weight, and above all the SAME EYES: the same eye openings with the same outline, the same width and height, the same lash lines, the same eye corners, the same iris size. ONLY TWO THINGS CHANGE: (1) in each eye the brown iris with its pupil has slid a little further toward the picture-LEFT corner of the eye; (2) both UPPER eyelids have come HALF way down, so each upper lash line now crosses the middle of its iris and the top half of each iris is hidden under the lid, with the smooth lid skin showing above the lash line. The lower lids, the eye corners and the width of each eye do not change. The brows stay as they are. Nothing else changes. Eyes dry: no tears, no wet shine. One small highlight in each eye, as in image 1. No text."
+  }
+ ]
+}

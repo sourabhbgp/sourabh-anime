@@ -1,0 +1,50 @@
+{
+ "jobs": [
+  {
+   "id": "DOOR-N-mat",
+   "aspect": "16:9",
+   "out": "projects/film-01-do-thaliyan/prod/masters/fix-r1/DOOR-N-mat.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/masters/fix-r1/DOOR-N-base.png"
+   ],
+   "prompt": "In-place edit of the FIRST attached picture (a set master: a background painting for a 2D anime film). Keep the SAME drawing, camera, framing, light, colours, brush texture and every object exactly in place. Change ONLY what is named below; everything else stays identical. No people, hands or animals, no steam, moths, mist bands or dust, no text. CHANGE ONLY: the LEFT woven mat. It is too long: the wooden post stands on its left end. Shorten this mat from the left so that its left end, with its bound border, lies just to the RIGHT of the post. The post then stands on bare cement floor at the front left corner of the verandah, with bare cement all around its foot and no mat under or left of it. The mat's right end, the brass lota on it and the right mat do not move. No plate anywhere."
+  },
+  {
+   "id": "OTS-lota",
+   "aspect": "16:9",
+   "out": "projects/film-01-do-thaliyan/prod/masters/fix-r1/OTS-lota.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/masters/fix-r1/OTS.png"
+   ],
+   "prompt": "In-place edit of the FIRST attached picture (a set master: a background painting for a 2D anime film). Keep the SAME drawing, camera, framing, light, colours, brush texture and every object exactly in place. Change ONLY what is named below; everything else stays identical. No people, hands or animals, no steam, moths, mist bands or dust, no text. CHANGE ONLY: the brass lota in front of the steel plate. Its base now stands on the cement in front of the mat. Move it a little away from the camera so its WHOLE base stands on the woven mat, on the mat's front strip just in front of the plate, still overlapping the plate's near rim. Bare cement in front of the mat. Same lota, same size. Nothing else moves."
+  },
+  {
+   "id": "POV-M-ring",
+   "aspect": "16:9",
+   "out": "projects/film-01-do-thaliyan/prod/masters/fix-r1/POV-M-ring.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/masters/fix-r1/POV-M.png"
+   ],
+   "prompt": "In-place edit of the FIRST attached picture (a set master: a background painting for a 2D anime film). Keep the SAME drawing, camera, framing, light, colours, brush texture and every object exactly in place. Change ONLY what is named below; everything else stays identical. No people, hands or animals, no steam, moths, mist bands or dust, no text. CHANGE ONLY: the bare cement floor beyond the mat in the lower right, between the plate and the wall, where a faint brown ring is drawn on the cement. Remove that ring: plain clean cement there. The plate, the lota on the mat to the left of the plate, the mat and the post do not change."
+  },
+  {
+   "id": "HAND-M",
+   "aspect": "16:9",
+   "out": "projects/film-01-do-thaliyan/prod/masters/fix-r1/HAND-M.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/masters/old-r1/HAND-M.png"
+   ],
+   "prompt": "In-place edit of the FIRST attached picture (a set master: a background painting for a 2D anime film). Keep the SAME drawing, camera, framing, light, colours, brush texture and every object exactly in place. Change ONLY what is named below; everything else stays identical. No people, hands or animals, no steam, moths, mist bands or dust, no text. CHANGE ONLY: three small things. (1) On the bare cement floor behind the mat there is a brown ring: remove it, plain cement there. (2) The brass lota is EMPTY: inside it is dark and dry, no water surface; keep the one water drop on its lip. (3) Add one faint wet ring on the WOVEN MAT directly behind the steel plate, on the mat's back strip at about three quarters across the picture, where a pot stood at night: a thin dark damp circle on the weave, its near half hidden by the plate's far rim. The ring is on the mat, never on cement. The lota and plate do not move."
+  },
+  {
+   "id": "TOP-M",
+   "aspect": "16:9",
+   "out": "projects/film-01-do-thaliyan/prod/masters/fix-r1/TOP-M.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/masters/TOP-N.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-B-morning.png"
+   ],
+   "prompt": "In-place edit of the FIRST attached picture (a night set master): keep the SAME drawing, camera, framing, set and every object exactly in place, same pixel positions; change ONLY the light to early morning in the paint style of the SECOND attached picture (pale low sun, cool shadows warming, dew, soft painted depth haze; the bulb by the door still on but weak; no mist bands) and the STATE below. No people, hands or animals, no steam, moths or dust, no text. STATE: On the LEFT mat (his mat): one steel plate, EMPTY, clean and wiped, lying at the RIGHT end of that mat, centred between the mat's top and bottom edges. The brass lota has been moved: it now stands EMPTY at the BOTTOM side of the plate (the front edge side), on the mat, near the mat's bottom right corner. Where the lota stands in the first picture (the mat's top right corner, above the plate) there is now no lota, only a faint wet ring on the weave. Exactly ONE lota. The RIGHT mat (her mat) is bare. Everything seen straight from above. Steel plate, brass lota."
+  }
+ ]
+}

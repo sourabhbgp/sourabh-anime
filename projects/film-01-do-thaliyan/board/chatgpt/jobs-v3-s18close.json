@@ -1,0 +1,14 @@
+{
+ "jobs": [
+  {
+   "id": "S1-18-P3-close",
+   "aspect": "16:9",
+   "refs": [
+    "projects/film-01-do-thaliyan/board/chatgpt/amma-face-clean.png",
+    "projects/film-01-do-thaliyan/board/frames-ek/S1-18-P3.png"
+   ],
+   "prompt": "Japanese 2D anime storyboard, greyscale only: clean line art, flat grey tones, simple cel shading; rough is fine. No text, letters, numbers, labels, arrows or speech bubbles anywhere. BODY RULES: every hand is joined by its forearm and upper arm to a body; that body is either in the picture or hidden behind something solid (the picture edge, the post, the door frame). No hand or arm ever floats in the air or comes out of darkness alone. A head turns at most a quarter turn (to profile) over the shoulder, and the shoulders turn with it; to show more of the face the whole body turns. Every plate, cup or object rests on something or is held. AMMA is the old woman on the attached face sheet (use it for her face, hair and saree; it is the only picture of her): about 70, a Bihar village widow, thin, long weathered face, hollow cheeks, deep-set realistic-size eyes, grey-black hair streaked white in a loose low bun with loose strands, small round bindi, light cotton saree with a printed border, a few glass bangles. Never a smooth sweet grandmother. Resting face: inner brow ends slightly raised, mouth corners slightly down. Eyes always dry: no tears, no wet shine. LIGHT: about 2 AM. Her bare bulb makes one soft warm pool on the verandah; everything else is dark. One small cold street light far down the lane. No moon, no other lit window. Quiet and gentle, never horror. CAMERA: a close shot cut in from the attached wide panel, same moment, same side: chest height, a little low, looking at her as she stands on her door sill at night, her whole body now turned round toward picture left. Her face is three quarter toward picture left, about 40% of the picture width, lit warm from the bulb above and to the left; behind her the dim warm room through the doorway and one edge of the wooden door frame. The rim of her own full cold plate shows at the bottom edge in her hand. No floor in the picture. FACE: the long look back at his plate (outside the picture, down and to picture left): eyes down and to picture left, inner brows up, lips pressed, chin a little low, loneliness. Dry eyes, no tears, no wet shine. Exactly 1 panel, 16:9. ATTACHED: (1) face sheet: her face, hair and saree. (2) the wide panel a moment before: same saree, light and place, now seen close. No text.",
+   "out": "projects/film-01-do-thaliyan/board/chatgpt/v3-S1-18-P3-close.png"
+  }
+ ]
+}

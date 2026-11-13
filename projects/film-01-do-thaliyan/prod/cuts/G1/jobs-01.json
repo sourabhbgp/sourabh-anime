@@ -1,0 +1,34 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "TOP-PL",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/masters/TOP-N.png",
+    "projects/film-01-do-thaliyan/prod/masters/P2-N.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/cuts/G1/TOP-PL.png",
+   "prompt": "Landscape 16:9 widescreen frame. In-place edit of picture 1 (a night set master: a cement verandah floor seen STRAIGHT DOWN from overhead, two woven mats, a brass lota standing on the left mat near its top right corner; picture top = foot of the house wall, picture bottom = front edge of the verandah). Keep the SAME drawing, camera and framing: the floor, cracks, both mats, the brass lota and the warm bulb light stay exactly as they are, pixel for pixel. ADD ONLY two full steel dinner plates (thalis) seen straight down, each a perfect circle, each about HALF as wide as a mat is tall (small plates: clearly less than a quarter of a mat's length). PLATE B on the LEFT mat: at the RIGHT end of the left mat, directly BELOW the brass lota (between the lota and the mat's bottom border), close to the mat's right border, fully on the mat. PLATE A on the RIGHT mat: at the LEFT end of the right mat, in the UPPER half of that mat (near its top border and its left border), fully on the mat. The left two thirds of the left mat and the right two thirds of the right mat stay bare. Each plate is the plate of picture 2 seen from straight above: a round steel thali with a low raised rim, holding a heap of white rice, one small round steel bowl of yellow dal, and two round rotis folded in half with brown spots. Food layout inside PLATE B: rice heap in the top half, the rotis at the bottom left, the dal bowl at the bottom right. Food layout inside PLATE A: rice heap at the top left, the dal bowl at the bottom left, the rotis on the right half. Same painted cinematic style as the picture, lit by the same warm bulb light from the upper right, each plate with a soft contact shadow on its mat. No steam, no people, no hands, no extra objects, no text."
+  },
+  {
+   "id": "P2-COLD",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/masters/P2-N.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/cuts/S1-15/P2-COLD.png",
+   "prompt": "Landscape 16:9 widescreen frame. In-place edit of picture 1. Keep the SAME drawing, camera and framing; every pixel stays identical except the FOOD on the steel plate. Change ONLY the food: hours have passed and it has gone COLD, untouched. The dal in the small bowl has a dull matte skin on top, a little darker, slightly wrinkled, no shine and no wet highlight. The two rotis have dried: paler, stiff, their edges curled up a little. The rice heap is dull and dry, a little sunken, no gloss. Same plate, same position, same arrangement, same amounts: nothing eaten, nothing moved. The plate rim, the brass lota, the mat, wall, post and night background stay exactly the same. No steam, no people, no hands, no text."
+  },
+  {
+   "id": "P4-K1",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/masters/P2-N.png",
+    "projects/film-01-do-thaliyan/prod/look/AMMA-colour-sheet.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-A-face.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/cuts/S1-04/K1.png",
+   "prompt": "Landscape 16:9 widescreen frame. In-place edit of picture 1 (a night set master). Keep the SAME drawing, camera and framing: the mat, the brass lota, the wall, the wooden post and the night background stay exactly as they are. TWO CHANGES ONLY. CHANGE 1, the plate: it is the same steel plate in the same place, but TURNED a quarter turn: now the white rice heap is on the NEAR side of the plate (toward the camera), the two folded rotis are at the FAR RIGHT of the plate and the small steel bowl of yellow dal is at the FAR LEFT. CHANGE 2, add the two forearms and hands of the old woman of picture 2 (see her hands and bangles at the bottom right of picture 2), entering from the lower RIGHT corner of the frame: she kneels outside the frame, behind and to the right of the camera, and has just set this plate down. Both hands hold the plate by its rim: her RIGHT hand (the one nearer the wall, higher in the picture) grips the plate's far right rim, just in front of the lota without touching the lota; her LEFT hand (lower in the picture) grips the plate's near right rim. Each hand: thumb on top of the rim, four fingers under the edge of the plate. Bare forearms from below the elbow, the elbows are outside the frame at the right edge; thin old wrists, warm brown skin, two thin dark green glass bangles on each wrist. The arms are drawn in flat TV-anime cel style like picture 3 (crisp ink outlines, flat colours, one shadow tone), lit warm by the bulb from the upper right, with a soft shadow of the hands on the mat. Exactly two hands, five fingers each, both joined to forearms that leave the frame at the right edge. No face, no body, no saree in frame, no steam, no text."
+  }
+ ]
+}

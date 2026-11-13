@@ -1,0 +1,409 @@
+{
+ "cut": "S1-26",
+ "frames": 84,
+ "iw": 3344,
+ "ih": 1882,
+ "cam": [
+  {
+   "f": 0,
+   "z": 1.0,
+   "cx": 0.5,
+   "cy": 0.5
+  },
+  {
+   "f": 84,
+   "z": 1.08,
+   "cx": 0.5,
+   "cy": 0.5
+  }
+ ],
+ "layers": [
+  {
+   "id": "plate",
+   "src": "plate.png"
+  },
+  {
+   "id": "mist0",
+   "src": "mist0.png",
+   "op": [
+    [
+     0,
+     0.9
+    ],
+    [
+     84,
+     0.45,
+     "smooth"
+    ]
+   ]
+  },
+  {
+   "id": "mist1",
+   "src": "mist1.png",
+   "op": [
+    [
+     0,
+     0.35
+    ],
+    [
+     84,
+     0.85,
+     "smooth"
+    ]
+   ]
+  },
+  {
+   "id": "grain",
+   "src": "grain.png",
+   "box": [
+    2460,
+    1670
+   ],
+   "op": [
+    [
+     61,
+     1
+    ],
+    [
+     62,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "shadow",
+   "states": {
+    "stand": "shadow-stand.png",
+    "pdown": "shadow-pdown.png",
+    "hop": "shadow-hop.png",
+    "crouch": "shadow-crouch.png",
+    "alert": "shadow-alert.png",
+    "flare": "shadow-flare.png"
+   },
+   "sched": [
+    [
+     0,
+     null
+    ],
+    [
+     40,
+     "flare"
+    ],
+    [
+     42,
+     "stand"
+    ],
+    [
+     44,
+     "pdown"
+    ],
+    [
+     46,
+     "stand"
+    ],
+    [
+     48,
+     "pdown"
+    ],
+    [
+     51,
+     "stand"
+    ],
+    [
+     53,
+     "alert"
+    ],
+    [
+     56,
+     "hop"
+    ],
+    [
+     58,
+     "pdown"
+    ],
+    [
+     60,
+     "stand"
+    ],
+    [
+     62,
+     "pdown"
+    ],
+    [
+     64,
+     "stand"
+    ],
+    [
+     65,
+     "crouch"
+    ],
+    [
+     67,
+     null
+    ]
+   ],
+   "box": [
+    2492,
+    1296,
+    556,
+    484
+   ],
+   "blend": "multiply",
+   "slide": [
+    [
+     0,
+     -100,
+     -30
+    ]
+   ]
+  },
+  {
+   "id": "bird",
+   "states": {
+    "stand": "bird-stand.png",
+    "pdown": "bird-pdown.png",
+    "hop": "bird-hop.png",
+    "crouch": "bird-crouch.png",
+    "alert": "bird-alert.png"
+   },
+   "sched": [
+    [
+     0,
+     null
+    ],
+    [
+     42,
+     "stand"
+    ],
+    [
+     44,
+     "pdown"
+    ],
+    [
+     46,
+     "stand"
+    ],
+    [
+     48,
+     "pdown"
+    ],
+    [
+     51,
+     "stand"
+    ],
+    [
+     53,
+     "alert"
+    ],
+    [
+     56,
+     "hop"
+    ],
+    [
+     58,
+     "pdown"
+    ],
+    [
+     60,
+     "stand"
+    ],
+    [
+     62,
+     "pdown"
+    ],
+    [
+     64,
+     "stand"
+    ],
+    [
+     65,
+     "crouch"
+    ],
+    [
+     67,
+     null
+    ]
+   ],
+   "box": [
+    2504,
+    1316,
+    496,
+    436
+   ],
+   "figure": true,
+   "free": true,
+   "slide": [
+    [
+     0,
+     -100,
+     -30
+    ]
+   ]
+  },
+  {
+   "id": "fly",
+   "states": {
+    "inA": "fly-inA.png",
+    "inB": "fly-inB.png",
+    "flare": "fly-flare.png",
+    "outA": "fly-outA.png",
+    "outB": "fly-outB.png"
+   },
+   "sched": [
+    [
+     0,
+     null
+    ],
+    [
+     36,
+     "inA"
+    ],
+    [
+     37,
+     "inA"
+    ],
+    [
+     38,
+     "inB"
+    ],
+    [
+     39,
+     "inB"
+    ],
+    [
+     40,
+     "flare"
+    ],
+    [
+     41,
+     "flare"
+    ],
+    [
+     42,
+     null
+    ],
+    [
+     67,
+     "outA"
+    ],
+    [
+     68,
+     "outA"
+    ],
+    [
+     69,
+     "outB"
+    ],
+    [
+     70,
+     "outB"
+    ],
+    [
+     71,
+     null
+    ]
+   ],
+   "box": [
+    2440,
+    1120,
+    572,
+    596
+   ],
+   "figure": true,
+   "free": true,
+   "slide": [
+    [
+     0,
+     -2502.6,
+     -680.1
+    ],
+    [
+     36,
+     -2502.6,
+     -680.1
+    ],
+    [
+     37,
+     -1942.6,
+     -560.1
+    ],
+    [
+     38,
+     -1413.7,
+     -580.2
+    ],
+    [
+     39,
+     -823.7,
+     -360.2
+    ],
+    [
+     40,
+     -100.0,
+     -50.0
+    ],
+    [
+     41,
+     -100.0,
+     -40.0
+    ],
+    [
+     66,
+     -241.0,
+     -266.4
+    ],
+    [
+     67,
+     -241.0,
+     -266.4
+    ],
+    [
+     68,
+     -821.0,
+     -446.4
+    ],
+    [
+     69,
+     -1352.4,
+     -627.2
+    ],
+    [
+     70,
+     -2082.4,
+     -827.2
+    ]
+   ]
+  },
+  {
+   "id": "warm",
+   "src": "warm.png",
+   "box": [
+    0,
+    0,
+    3344,
+    1882
+   ],
+   "blend": "multiply",
+   "op": [
+    [
+     0,
+     0
+    ],
+    [
+     84,
+     1
+    ]
+   ]
+  }
+ ],
+ "kit": {
+  "dust": [
+   700,
+   250,
+   2300,
+   1250,
+   8,
+   0.45
+  ]
+ }
+}

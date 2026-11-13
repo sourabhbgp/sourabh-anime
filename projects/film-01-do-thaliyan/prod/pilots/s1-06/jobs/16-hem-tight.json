@@ -1,0 +1,22 @@
+{
+ "jobs": [
+  {
+   "id": "HEM2-mid",
+   "aspect": "1:1",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/pilots/s1-06/work/crop-hemtip.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/pilots/s1-06/work/hem2-mid.png",
+   "prompt": "Edit picture 1 in place. Picture 1 is a very close crop of a 2D anime frame: the end of a saree (an off-white cloth strip with a wide red flower border band) hanging down at the right of a seated woman's folded legs and resting on a woven mat, a plaster wall and its shadow behind, the rolled edge of the mat at the bottom. Change ONLY the last part of the hanging cloth strip: its bottom end where it meets the mat. Every other pixel stays identical: framing, the folded legs at the left, the upper part of the strip, the wall, the shadow, the mat and its rolled edge, colours, light. The cloth keeps its width, its print and its red flower border band. THE CHANGE: the bottom corner of the cloth end has lifted a little off the mat, about a finger's width, with one soft new fold just above it. A very small, natural movement of light cotton in a faint night breeze. Same flat TV-anime cel drawing with clean ink lines. No text."
+  },
+  {
+   "id": "HEM2-out",
+   "aspect": "1:1",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/pilots/s1-06/work/crop-hemtip.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/pilots/s1-06/work/hem2-out.png",
+   "prompt": "Edit picture 1 in place. Picture 1 is a very close crop of a 2D anime frame: the end of a saree (an off-white cloth strip with a wide red flower border band) hanging down at the right of a seated woman's folded legs and resting on a woven mat, a plaster wall and its shadow behind, the rolled edge of the mat at the bottom. Change ONLY the last part of the hanging cloth strip: its bottom end where it meets the mat. Every other pixel stays identical: framing, the folded legs at the left, the upper part of the strip, the wall, the shadow, the mat and its rolled edge, colours, light. The cloth keeps its width, its print and its red flower border band. THE CHANGE: the bottom end of the cloth has swung a small way toward picture RIGHT, about two fingers' width, its corner lifted a little off the mat and curled, one soft fold above it. A very small, natural movement of light cotton in a faint night breeze. Same flat TV-anime cel drawing with clean ink lines. No text."
+  }
+ ]
+}

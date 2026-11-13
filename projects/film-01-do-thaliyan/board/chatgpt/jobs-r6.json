@@ -1,0 +1,25 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "gridG-amma",
+   "resume": "01a1cfb5-1ad2-75d1-95cc-9d51c1db4c6e",
+   "refs": [
+    "projects/film-01-do-thaliyan/board/chatgpt/amma-face-master.png"
+   ],
+   "prompt": "Same JAPANESE 2D ANIME storyboard style as before (clean anime line art, flat greyscale tones, cel shading, greyscale only, no text, no labels). Her house stands apart at the village edge: behind her close-ups there is only her own wall, the neem and open field, NO other house. THE OLD WOMAN in EVERY panel, even when she is small, seen from above or from behind, must be the woman of the face master sheet you drew (attached): about 70, Bihar village widow, long thin weathered face, deep-set realistic eyes, grey-black hair streaked with white in a LOOSE messy low bun with loose strands (NOT a neat white bun), small bindi, cotton saree with a printed floral border, thin, shoulders a little rounded. NOT a sweet smooth cute grandmother. Loneliness in her face at rest: inner brows slightly raised, mouth corners slightly down. Eyes dry, no tears. One image = a 3x2 grid of six equal WIDE 16:9 landscape panels, 3 across, 2 down, white gutters, read left to right. Panel 1 (night): straight overhead top shot of the verandah floor: on the left an empty worn mat with a full steel thali and a small lota, on the right a second mat; her two thin old hands with bangles and the edge of her saree and her grey-black messy hair seen from above entering from the right, setting the right plate down; oval pool of bulb light just reaching the left plate. Panel 2 (night): camera on the floor, side-on: she sits cross-legged on her mat on the RIGHT third, facing LEFT, in profile, about 55% of frame height, OLD and thin as in the master (profile panel), shoulders rounded, hands loosely holding each other in her lap, head tilted a little toward the empty mat on the LEFT third where a full plate and the lota wait; eyes soft and fixed on the empty mat, inner brows up, lips slightly pressed. Behind the empty place: the post and black darkness. Steam from the plates. Panel 3 (morning): over-the-shoulder from the path: on the LEFT third, dark and soft in the foreground, the shoulder, ear and half-turned profile of a village man about 50 in a kurta with a gamchha, wheeling a bicycle with a milk can; on the RIGHT third, she stands in her doorway, hand on the door frame, a small sad smile; the empty plate and two mats on the verandah; the village far behind across the field. Panel 4 (morning): tight close-up almost front-on in her doorway, face centre-right about half the frame width, looking LEFT: the small smile still on her lips but stiff, inner brows starting to rise, the light going out of her eyes. Behind her: dark doorway and her own wall only. Panel 5 (morning): the SAME tight close-up: the smile gone, inner brow ends pushed up and together, eyes lowered to the floor and fixed, lips pressed together, chin pushed up, shoulders dropped. Dark doorway and her own wall behind, no other house. Dry eyes. Panel 6 (morning): camera on the floor side-on: two empty mats, one empty plate, the lota, the wooden post; she stands in the doorway at the RIGHT edge looking down at the plate, head bowed, shoulders dropped; through the gap on the left: the path and the village across the misty field.",
+   "out": "projects/film-01-do-thaliyan/board/chatgpt/gridG-amma.png"
+  },
+  {
+   "id": "S1-15b-amma",
+   "resume": "01a1cfb5-1ad2-75d1-95cc-9d51c1db4c6e",
+   "refs": [
+    "projects/film-01-do-thaliyan/board/chatgpt/amma-face-master.png"
+   ],
+   "prompt": "Same JAPANESE 2D ANIME storyboard style as before (clean anime line art, flat greyscale tones, cel shading, greyscale only, no text, no labels). Her house stands apart at the village edge: behind her close-ups there is only her own wall, the neem and open field, NO other house. THE OLD WOMAN in EVERY panel, even when she is small, seen from above or from behind, must be the woman of the face master sheet you drew (attached): about 70, Bihar village widow, long thin weathered face, deep-set realistic eyes, grey-black hair streaked with white in a LOOSE messy low bun with loose strands (NOT a neat white bun), small bindi, cotton saree with a printed floral border, thin, shoulders a little rounded. NOT a sweet smooth cute grandmother. Loneliness in her face at rest: inner brows slightly raised, mouth corners slightly down. Eyes dry, no tears. One single WIDE 16:9 panel, not a grid. Morning, high aerial wide: her lone house small on the RIGHT third with the neem, she is a tiny figure standing in the doorway, head bowed (her grey-black hair and patterned saree just readable); the path runs LEFT across the misty field to the village; large pale empty sky in the upper left.",
+   "out": "projects/film-01-do-thaliyan/board/chatgpt/S1-15b-amma.png"
+  }
+ ]
+}

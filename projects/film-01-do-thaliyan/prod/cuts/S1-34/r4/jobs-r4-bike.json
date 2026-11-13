@@ -1,0 +1,14 @@
+{
+ "jobs": [
+  {
+   "id": "s34r4-bike",
+   "aspect": "16:9",
+   "transparent": true,
+   "out": "projects/film-01-do-thaliyan/prod/cuts/S1-34/r4/bike-raw.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/cuts/S1-34/r3/base.png"
+   ],
+   "prompt": "Landscape 16:9, fully TRANSPARENT background. IN-PLACE EDIT of image 1 (a 2D anime drawing of a milkman with his bicycle, transparent background). REMOVE ONLY his two bare shins and his two feet with the dark chappals, everything below the hem of his cream dhoti, and draw the parts of the bicycle that were behind them, continuing the existing lines exactly: the REAR wheel tyre and rim as ONE smooth unbroken ring (same dark tyre and same pale rim colour, same thickness all round, exactly on the existing ring of image 1), the chain, the chainstay, the chainwheel, the crank and the pedal. Also mend the small break in the rear tyre at its lower right so the ring is perfectly continuous there. The wheels stay EMPTY inside (no spokes, transparent inside the rims). EVERYTHING ELSE stays exactly identical, pixel for pixel, in the same place and size: his head, kurta, gamchha, arms, both hands on the handlebar, the dhoti, the whole bicycle frame, both milk cans, the front wheel. Same flat anime cel style, same ink line and colours. Transparent everywhere else; no ground, no shadow, no text."
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "jobs": [
+  {
+   "id": "POV-N-mat",
+   "aspect": "16:9",
+   "out": "projects/film-01-do-thaliyan/prod/masters/fix-r2/POV-N-mat.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/masters/old-r2/POV-N.png"
+   ],
+   "prompt": "In-place edit of the FIRST attached picture (a set master: a background painting for a 2D anime film). Keep the SAME drawing, camera, framing, light, colours, brush texture and every object exactly in place. Change ONLY what is named below; everything else stays identical. No people, hands or animals, no steam, moths, mist bands or dust, no text. CHANGE ONLY: the far end of the woven mat in the lower right corner. The mat is too short there: its bound far edge lies in front of the brass lota, so the lota stands on bare cement. Extend the woven mat away from the camera, toward the post, so that its bound far edge lies BEYOND the lota: the lota then stands ON the woven mat, with mat weave visible under and around its base, and the mat's binding passes behind it. The lota, the plate with its food, the post and the wall do not move or change."
+  },
+  {
+   "id": "DOOR-M-lota",
+   "aspect": "16:9",
+   "out": "projects/film-01-do-thaliyan/prod/masters/fix-r2/DOOR-M-lota.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/masters/fix-r2/DOOR-M.png"
+   ],
+   "prompt": "In-place edit of the FIRST attached picture (a set master: a background painting for a 2D anime film). Keep the SAME drawing, camera, framing, light, colours, brush texture and every object exactly in place. Change ONLY what is named below; everything else stays identical. No people, hands or animals, no steam, moths, mist bands or dust, no text. CHANGE ONLY: the brass lota on the left mat. It stands to the left of the steel plate. Move it to the right so it stands directly IN FRONT of the plate: between the plate and the camera, overlapping the middle of the plate's near rim, its whole base on the woven mat inside the mat's front binding, never on the cement. Where it stood, bare mat. Same lota, same size, empty. The plate, both mats and the post do not move."
+  }
+ ]
+}

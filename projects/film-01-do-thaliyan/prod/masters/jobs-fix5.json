@@ -1,0 +1,24 @@
+{
+ "jobs": [
+  {
+   "id": "DOOR-N",
+   "aspect": "16:9",
+   "out": "projects/film-01-do-thaliyan/prod/masters/fix-r2/DOOR-N.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/masters/WIDE-N.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-B-night.png",
+    "projects/film-01-do-thaliyan/prod/masters/fix-r1/ref-door.png"
+   ],
+   "prompt": "SET MASTER for a Japanese 2D anime film, full colour, 16:9, a painted cinematic background in exactly the paint style and palette of the FIRST attached picture (the approved wide view of this same house at night: deep blue-green night, soft depth haze, the bare bulb by the door the only warm light). Draw the SAME house, verandah, mats, post and gap as the first picture, from the same side (the lane, facing the front wall), chest height, a little closer, so the front of the verandah fills the picture. NO people, NO hands, NO animals, NO steam, moths, mist or dust. No text. From picture LEFT to RIGHT: a narrow strip of dark night with the neem leaves, the far small padlocked hut, straw stack and cold street light; then ONE round wooden post standing on BARE CEMENT at the front left corner of the verandah, holding the roof corner; then a small strip of bare cement; then HIS woven straw mat; a hand's gap; HER woven straw mat; one step of bare cement floor; then the door at the right, with the bare bulb on its short pipe just left of the door top. The low corrugated tin roof edge runs along the top; the plaster wall, peeled at its foot, is behind the mats; the one cement step and the dirt lane are at the bottom. THE TWO MATS ARE THE SAME SIZE AND FULL LENGTH, exactly as in the first picture, end to end in one row along the foot of the wall; the post never stands on a mat. STATE (different from the first picture): the door is CLOSED: one old wooden leaf of weathered grey-green vertical planks with ONE horizontal mid-rail and a round iron ring handle, as in the THIRD attached picture; a hair of warm light under it. There is NO plate and no food anywhere. HER mat (the one nearest the door) is completely bare. On HIS mat (the one nearest the post) stands only one small BRASS lota full of water: at the RIGHT end of his mat (the end nearest her mat), on the wall side, its whole base on the mat. Nothing else on the verandah. The SECOND attached picture is only a second sample of the paint style: draw none of its objects."
+  },
+  {
+   "id": "POV-N",
+   "aspect": "16:9",
+   "out": "projects/film-01-do-thaliyan/prod/masters/fix-r2/POV-N.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/masters/POV-N.png"
+   ],
+   "prompt": "In-place edit of the FIRST attached picture (a set master: a background painting for a 2D anime film). Keep the SAME drawing, camera, framing, light, colours, brush texture and every object exactly in place. Change ONLY what is named below; everything else stays identical. No people, hands or animals, no steam, moths, mist bands or dust, no text. CHANGE ONLY: the brass lota in the lower right, behind the steel plate. It stands on the bare cement just past the far edge of the woven mat. Pull it a little toward the camera so it stands ON the woven mat, at the mat's far corner behind the plate, on the wall side: the bottom of the lota is hidden behind the plate's far rim, and the mat's bound far edge passes BEHIND the lota, not in front of it. No part of the lota is on cement. Same lota, same size, still full of water. The plate with its food, the mat and the post do not move."
+  }
+ ]
+}

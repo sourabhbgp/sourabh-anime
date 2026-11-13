@@ -1,0 +1,15 @@
+{
+ "jobs": [
+  {
+   "id": "MW-hemH",
+   "aspect": "16:9",
+   "out": "projects/film-01-do-thaliyan/prod/pilots/s1-42/MW-hemH-raw.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/pilots/s1-42/MW-amma-raw.png",
+    "projects/film-01-do-thaliyan/prod/pilots/s1-42/MW-hemA-raw.png",
+    "projects/film-01-do-thaliyan/prod/look/AMMA-colour-sheet.png"
+   ],
+   "prompt": "Animation in-between. Image 1 is the START drawing: the woman's saree hem hangs straight. Image 2 is the END drawing: a light breeze from picture-left has swung the hem and the hanging pallu end toward picture-right. Draw the drawing EXACTLY HALFWAY between them: edit image 1 and change ONLY the bottom hem of her saree (knees to ankles) and the loose hanging pallu end behind her arm on the picture-right side, so that they are at half of image 2's swing: the hem's lower edge shifted to the right by half as much as in image 2, one very soft fold starting, the pallu end drifted half as far from her body. Everything else stays pixel-identical to image 1: her head, face, hair, shoulders, blouse, both arms and hands, bangles, the upper saree and its diagonal border, both bare feet in the same place on the sill, the door frame, the room, the wall, the house, mats, ground, sky, the framing. Same flat cel drawing style and colours, same printed flowers and maroon floral hem border (she is the woman of image 3). No other change, no new objects, no text."
+  }
+ ]
+}

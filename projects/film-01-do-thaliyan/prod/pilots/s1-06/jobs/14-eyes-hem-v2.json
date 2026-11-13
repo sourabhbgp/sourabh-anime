@@ -1,0 +1,43 @@
+{
+ "jobs": [
+  {
+   "id": "EYE-look-v2",
+   "prompt": "Edit picture 1 in place (a close crop of a 2D anime frame: an old woman's head, three quarter profile facing picture left, eyes lowered). Change ONLY her two EYES and a very little the eyebrows; every other pixel stays identical: head position, size and angle, every hair strand, ear, bindi, nose, mouth, wrinkles, neck, clothes, wall, light, colours, framing. The head does not move, turn or tilt. THE CHANGE: she has LIFTED her eyes. The upper eyelids are raised, the eyes open; both brown irises with dark pupils are fully visible and turned toward picture LEFT and slightly down, as if she looks across the floor at an empty place a few metres away to the left. A little white of the eye shows to the right of each iris. The inner ends of the eyebrows rise a touch (longing). Realistic eye size, not bigger than before. Eyes dry: no tears, no wet shine, no white marks on the cheek. Same flat TV-anime cel drawing with crisp even ink outlines (picture 2 shows the style of her open eyes). No text.",
+   "out": "projects/film-01-do-thaliyan/prod/pilots/s1-06/work/eye-look.png",
+   "aspect": "1:1",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/pilots/s1-06/work/crop-head.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-A-face.png"
+   ]
+  },
+  {
+   "id": "EYE-half-v2",
+   "prompt": "Edit picture 1 in place (a close crop of a 2D anime frame: an old woman's head, three quarter profile facing picture left, eyes lowered). Change ONLY her two EYES; every other pixel stays identical: head position, size and angle, every hair strand, ear, bindi, eyebrows, nose, mouth, wrinkles, neck, clothes, wall, light, colours, framing. The head does not move, turn or tilt. THE CHANGE: a blink, HALF closed: she is looking toward picture LEFT and slightly down (across the floor at a place a few metres away), and the upper eyelids have come halfway down: each brown iris is half covered by the upper lid, only its lower half showing, turned to the left. Realistic eye size. Eyes dry: no tears, no wet shine, no white marks on the cheek. Same flat TV-anime cel drawing with crisp even ink outlines (picture 2 shows the eye style). No text.",
+   "out": "projects/film-01-do-thaliyan/prod/pilots/s1-06/work/eye-half.png",
+   "aspect": "1:1",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/pilots/s1-06/work/crop-head.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-A-face.png"
+   ]
+  },
+  {
+   "id": "EYE-shut-v2",
+   "prompt": "Edit picture 1 in place (a close crop of a 2D anime frame: an old woman's head, three quarter profile facing picture left, eyes lowered). Change ONLY her two EYES; every other pixel stays identical: head position, size and angle, every hair strand, ear, bindi, eyebrows, nose, mouth, wrinkles, neck, clothes, wall, light, colours, framing. The head does not move, turn or tilt. THE CHANGE: a blink, eyes fully CLOSED: both upper lids are shut, each eye is one soft dark lash line curving gently downward, no iris visible; the skin of the closed lid above the line is plain skin colour. Relaxed, not squeezed. Eyes dry: no tears, no wet shine, no white marks on the cheek. Same flat TV-anime cel drawing with crisp even ink outlines (picture 2 shows the style). No text.",
+   "out": "projects/film-01-do-thaliyan/prod/pilots/s1-06/work/eye-shut.png",
+   "aspect": "1:1",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/pilots/s1-06/work/crop-head.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-A-face.png"
+   ]
+  },
+  {
+   "id": "SHEET-hem-v2",
+   "aspect": "1:1",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/pilots/s1-06/work/crop-hem.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/pilots/s1-06/work/sheet-hem.png",
+   "prompt": "Animation loop sheet. Picture 1 is a crop of a 2D anime shot: the lap and back of an old woman sitting on a mat by a wall, her saree end (pallu) hanging from her shoulder down her back to the mat at the right. Make a 2x2 grid of four equal square panels separated by thin pure white gutters. EVERY panel is an exact copy of picture 1: same framing, crop, size, her hands, arms, bangles, lap, the mat, the wall, the door frame, light and colours, nothing moves. ONLY the hanging end of the pallu at the right (the long strip of cloth with the wide red flower border band that falls from her shoulder down her back to the mat) changes a very little, as cloth stirring in a faint night breeze: Panel 1 (top left): identical to picture 1. Panel 2 (top right): the lower third of the hanging cloth and its bottom hem swing a small way out to the RIGHT, the border fold curving gently. Panel 3 (bottom left): the hem a little further right and its bottom corner lifted slightly off the mat, one soft new fold in the cloth. Panel 4 (bottom right): the cloth falling back, halfway between panel 3 and panel 1. Small natural movement, the cloth keeps its width, its small sparse flowers and its wide red flower border band exactly. Same flat TV-anime cel drawing with crisp ink outlines. No text, no numbers. The movement is SMALL: the hem never moves more than a finger's width."
+  }
+ ]
+}

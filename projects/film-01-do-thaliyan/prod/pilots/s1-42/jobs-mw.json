@@ -1,0 +1,14 @@
+{
+ "jobs": [
+  {
+   "id": "END-M-mw",
+   "aspect": "16:9",
+   "out": "projects/film-01-do-thaliyan/prod/pilots/s1-42/END-M-mw-raw.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/pilots/s1-42/crops/mw-src.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-B-morning.png"
+   ],
+   "prompt": "Image 1 is a soft crop of a painted anime background, enlarged. REDRAW image 1 as a finished, sharp, richly detailed painting of the SAME picture: identical composition and framing, every object in exactly the same place, at exactly the same size, with the same shapes, same colours, same dawn light and the same leaf-shadow pattern on the wall. Do not move, add, remove or resize anything except the one change below; do not change the camera. Only make it finer: crisp painted edges, real detail in the corrugated tin roof and its rust, the round roof beams, the cracked and peeling plaster, the wooden post, the cement verandah, the weave of the two straw mats, the dim warm room inside the open doorway, the bamboo leaves at the left edge, grass tufts and the dirt ground, the soft hazy tree line. Same hand-painted cinematic anime background style as image 2 (style and detail level only; do NOT copy image 2's composition, people or bird). THE ONE CHANGE: the brass lota and the steel plate on the left mat are drawn too big. Paint them at real size, about 60% of the size they have in image 1: an empty clean steel thali about 30 cm wide (the door is 2 m tall), lying flat on the right end of the left mat, and a small golden BRASS lota about 15 cm tall standing on the mat just left of the plate, a little nearer the camera. The mat is whole under and around them. Keep: the bare right mat, the weak lit bulb on its wire, the open dark doorway with NOBODY in it, the clean dawn sky. STRICT: no people, no animals, no birds, no smoke, no steam, no mist bands, no text, no border."
+  }
+ ]
+}

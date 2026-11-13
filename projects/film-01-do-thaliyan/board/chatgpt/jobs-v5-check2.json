@@ -1,0 +1,14 @@
+{
+ "jobs": [
+  {
+   "id": "S1-01-P2-ck4",
+   "aspect": "16:9",
+   "refs": [
+    "projects/film-01-do-thaliyan/board/frames-ek/S1-01-P1.png",
+    "projects/film-01-do-thaliyan/board/frames-ek/S1-01-P2.png"
+   ],
+   "prompt": "Edit the FIRST attached picture only. Keep its framing, house size, door size, wall, roof, post, mats, lota, step, lane, light and style exactly, pixel for pixel where possible. Change only the door: it is now AJAR a hand's width, the wooden leaf swung INWARD, the narrow gap at the picture-LEFT edge of the doorway, and in that gap Amma's hand holds a full steaming steel thali, a sliver of her printed saree behind it, warm room light in the gap, exactly as the door looks in the second attached picture. No moth needed. No text.",
+   "out": "projects/film-01-do-thaliyan/board/chatgpt/v3-S1-01-P2-ck4.png"
+  }
+ ]
+}

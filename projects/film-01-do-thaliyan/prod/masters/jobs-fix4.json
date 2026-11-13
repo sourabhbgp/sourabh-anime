@@ -1,0 +1,13 @@
+{
+ "jobs": [
+  {
+   "id": "DOOR-M-ring",
+   "aspect": "16:9",
+   "out": "projects/film-01-do-thaliyan/prod/masters/fix-r1/DOOR-M-ring.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/masters/fix-r1/DOOR-M.png"
+   ],
+   "prompt": "In-place edit of the FIRST attached picture (a set master: a background painting for a 2D anime film). Keep the SAME drawing, camera, framing, light, colours, brush texture and every object exactly in place. Change ONLY what is named below; everything else stays identical. No people, hands or animals, no steam, moths, mist bands or dust, no text. CHANGE ONLY: the small things on the LEFT woven mat. The empty steel plate lies at the right end of that mat, in the MIDDLE of the mat's depth (not touching its back edge). Behind the plate, on the mat near its back edge by the wall, there is one faint wet ring on the weave: a thin dark damp circle the size of the lota's base, clearly visible, on the mat and not on the cement. The brass lota stands in FRONT of the plate on the mat's front strip, its whole base on the mat. One plate, one lota, one ring. The mat itself, the post and everything else do not change."
+  }
+ ]
+}

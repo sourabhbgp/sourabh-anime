@@ -1,0 +1,8 @@
+{"defaults": {"aspect": "3:2"},
+ "jobs": [{"id": "s39-right", "transparent": true,
+  "out": "projects/film-01-do-thaliyan/prod/cuts/S1-39/right-raw.png",
+  "refs": ["projects/film-01-do-thaliyan/prod/cuts/S1-39/right-template.png",
+           "projects/film-01-do-thaliyan/prod/cuts/S1-39/right-guide.png",
+           "projects/film-01-do-thaliyan/prod/look/MILKMAN-colour-sheet.png",
+           "projects/film-01-do-thaliyan/prod/cuts/S1-39/key-raw.png"],
+  "prompt": "Edit image 1, a 2x2 sheet of 4 cells (left to right, then the second row), each holding the SAME drawing of the milkman seen from behind walking his bicycle away (image 4 is the same man large: copy its exact line and colours). Keep every cell's figure at EXACTLY the same size and place as in image 1: head, torso, arms, gamchha on his LEFT shoulder (picture left), the can and the whole bicycle stay pixel-still. Redraw ONLY the legs, feet and dhoti hem of each cell so they match the legs in the SAME cell of image 2 exactly (image 2 shows only the legs to copy, in the same place in the cell): cell 1 his RIGHT foot (picture right) behind with the heel lifted and the black chappal sole showing, his left foot planted; cell 2 the right foot lifting off behind, sole showing; cell 3 the right foot lifted a little higher behind, swinging; cell 4 the right foot lifted and coming forward past the left calf, sole showing, left foot planted. Both legs joined under the dhoti, both feet in chappals in every cell. Short slow steps. Output on a fully transparent background: no grey, no cell lines, no ground, no shadow."}]}

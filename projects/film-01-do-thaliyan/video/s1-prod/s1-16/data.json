@@ -1,0 +1,118 @@
+{
+ "fps": 24,
+ "dur": 2.5,
+ "iw": 3344,
+ "ih": 1882,
+ "plate": "assets/plate.jpg",
+ "cam": {
+  "z": [
+   1.1132000000000002,
+   1.012
+  ],
+  "cx": [
+   0.5,
+   0.5
+  ],
+  "cy": [
+   0.48,
+   0.5
+  ]
+ },
+ "tracks": [
+  {
+   "name": "plateA",
+   "box": [
+    1640,
+    470,
+    520,
+    520
+   ],
+   "imgs": {
+    "pa": "assets/pa.png"
+   },
+   "sched": [
+    [
+     0,
+     "pa"
+    ],
+    [
+     42,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "amma",
+   "box": [
+    1200,
+    440,
+    1920,
+    960
+   ],
+   "imgs": {
+    "base": {
+     "src": "assets/amma-base.png",
+     "sh": "assets/sh-base.png"
+    },
+    "w3": {
+     "src": "assets/amma-w3.png",
+     "sh": "assets/sh-w3.png"
+    },
+    "h1": {
+     "src": "assets/amma-h1.png",
+     "sh": "assets/sh-h1.png"
+    },
+    "g3": {
+     "src": "assets/amma-g3.png",
+     "sh": "assets/sh-g3.png"
+    },
+    "g4": {
+     "src": "assets/amma-g4.png",
+     "sh": "assets/sh-g4.png"
+    },
+    "g5": {
+     "src": "assets/amma-g5.png",
+     "sh": "assets/sh-g5.png"
+    }
+   },
+   "sched": [
+    [
+     0,
+     "base"
+    ],
+    [
+     24,
+     "w3"
+    ],
+    [
+     28,
+     "h1"
+    ],
+    [
+     34,
+     "g3"
+    ],
+    [
+     42,
+     "g4"
+    ],
+    [
+     48,
+     "g5"
+    ]
+   ],
+   "breath": {
+    "from": 0.0,
+    "period": 4.2,
+    "amp": 1.0
+   }
+  }
+ ],
+ "glow": [
+  2750,
+  380,
+  950,
+  0.04
+ ],
+ "s0": 0.5738575982996812
+}

@@ -1,0 +1,94 @@
+{
+ "cut": "S1-29-twostep.mp4",
+ "result": "FAIL",
+ "spec": "video/s1-prod/s1-29-two/spec.json",
+ "rows": [
+  {
+   "check": "format",
+   "result": "PASS",
+   "detail": "1920x1080, 24 fps, 84 frames decoded (header says 84)",
+   "frames": []
+  },
+  {
+   "check": "length",
+   "result": "PASS",
+   "detail": "84 frames = 3.500 s, plan 84",
+   "frames": []
+  },
+  {
+   "check": "black",
+   "result": "PASS",
+   "detail": "black frames: none",
+   "frames": []
+  },
+  {
+   "check": "flash",
+   "result": "PASS",
+   "detail": "one-frame luma spikes: none (largest luma step in the cut 1.0)",
+   "frames": []
+  },
+  {
+   "check": "duplicate",
+   "result": "PASS",
+   "detail": "step ratio min 0.99 at f65 (picture moves)",
+   "frames": []
+  },
+  {
+   "check": "dropped",
+   "result": "PASS",
+   "detail": "step ratio max 1.01 at f28",
+   "frames": []
+  },
+  {
+   "check": "planned swaps",
+   "result": "FAIL",
+   "detail": "planned 15, 17, 19, 22, 25, 28, 31, 74, 80; seen 15, 17, 19, 22, 25, 28, 31, 56, 60, 64",
+   "frames": [
+    74,
+    80
+   ]
+  },
+  {
+   "check": "matte",
+   "result": "PASS",
+   "detail": "amma:base holes 0 straight 33 cut 0; amma:t1 holes 0 straight 33 cut 0; amma:t2 holes 0 straight 33 cut 0",
+   "frames": []
+  },
+  {
+   "check": "registration",
+   "result": "PASS",
+   "detail": "shift of the held line art at swaps beyond the camera move, px at 960 wide, and confidence (limit 1.0 px at r 0.30 up): f74 0.1 px r0.84; f80 0.1 px r0.91",
+   "frames": []
+  },
+  {
+   "check": "one base",
+   "result": "PASS",
+   "detail": "swaps where the two drawings share no line art (r under 0.30), so the new one is not an edit of the base: none",
+   "frames": []
+  },
+  {
+   "check": "centroid",
+   "result": "PASS",
+   "detail": "gross backstop, judged where r is under 0.30: figure centroid jump / figure diagonal (limit 0.12): f74 0.002; f80 0.000",
+   "frames": []
+  },
+  {
+   "check": "scale",
+   "result": "PASS",
+   "detail": "gross backstop, judged where r is under 0.30: figure area ratio (limit 1.35): f74 1.01; f80 1.00",
+   "frames": []
+  },
+  {
+   "check": "tone step",
+   "result": "PASS",
+   "detail": "median colour step of the held figure at swaps (limit 4.0): f74 0.0; f80 0.0",
+   "frames": []
+  },
+  {
+   "check": "plate outside mattes",
+   "result": "PASS",
+   "detail": "px unlike the plate away from every layer, kit zone (limit 150): f0 0; f31 0; f74 0; f80 0",
+   "frames": []
+  }
+ ]
+}

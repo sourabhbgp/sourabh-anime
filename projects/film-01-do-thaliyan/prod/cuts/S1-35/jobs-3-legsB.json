@@ -1,0 +1,18 @@
+{
+ "jobs": [
+  {
+   "id": "s35-legsB",
+   "aspect": "3:2",
+   "transparent": true,
+   "out": "projects/film-01-do-thaliyan/prod/cuts/S1-35/legsB-raw.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/cuts/S1-35/legs-template.png",
+    "projects/film-01-do-thaliyan/prod/cuts/S1-35/poseref-B.png",
+    "projects/film-01-do-thaliyan/prod/look/MILKMAN-colour-sheet.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-A-face.png",
+    "projects/film-01-do-thaliyan/prod/cuts/S1-35/legsA-raw.png"
+   ],
+   "prompt": "Image 1 is a TEMPLATE: 4 cells in a 2 x 2 grid (read left to right, top to bottom), each with a grey ground line, a short blue mark at the top centre (the middle of his hips) and a small RED TRIANGLE on the ground line. Draw, in each of the 4 cells, ONLY the lower legs of the milkman of image 3 walking to picture LEFT, seen EXACTLY FROM THE SIDE (pure profile, camera at knee height): from the middle of his thighs (cut by the TOP EDGE of the cell) down to his feet standing on the ground line: the lower part of his cream dhoti with its soft folds ending just below the knees, his two bare thin brown shins and ankles, and his worn dark brown rubber chappals (flip-flops) with a thong between the toes, exactly as on image 3. He is about 50, thin, tired: an unhurried short step. In EVERY cell the top of his legs is in the SAME place: the middle of the thighs at the blue mark, same width, same size, same dhoti (only the folds between the legs follow the legs). Exactly two legs and two feet in every cell, each leg joined at the top under the dhoti. The HEEL of the foot that is FLAT on the ground (the planted foot) sits exactly on the red triangle; the planted foot is flat on the ground line, the sole level. Image 2 shows the poses in order (an older three-quarter drawing of the same legs): use it for the pose only, and redraw them in pure side view with the spacing set by the red triangles. Same flat 2D anime cel style as image 4 and image 3: clean dark ink outlines, flat colours with one soft shade tone, no rim light. Soft even light. Fully TRANSPARENT background: remove the template lines, the blue marks, the red triangles and the cell borders; keep the 4 cells' layout and size exactly, nothing crossing from one cell into another. No bicycle, no ground, no shadow, no text, no numbers. Image 5 is the previous step of the same legs: copy the dhoti, shins and chappals exactly from it (same drawing, same size, same colours). The four cells are the NEXT STEP, in which his FAR leg (behind, partly hidden by the near leg) is the planted leg and his NEAR leg (nearest the camera, drawn in front) swings forward. Cell 1, CONTACT: the far leg is forward at picture left, its heel just touching the ground on the red triangle with the toes lifted a little; the near leg is back at picture right, its heel lifted and only its toes on the ground. Cell 2, DOWN: the far foot is flat on the ground (heel on the red triangle), its knee a little bent taking the weight; the near foot has just lifted, toes leaving the ground, the near knee bending. Cell 3, PASSING: the far leg is straight and vertical with its foot flat on the ground (heel on the red triangle), partly hidden; the near leg passes IN FRONT of it, knee bent, its foot lifted a little off the ground under the hips. Cell 4, REACH: the far foot is still flat (heel on the red triangle), the far leg slanting back behind; the near leg reaches forward to picture left, nearly straight, its heel just above the ground about to touch."
+  }
+ ]
+}

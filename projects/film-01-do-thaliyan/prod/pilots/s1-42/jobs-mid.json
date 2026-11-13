@@ -1,0 +1,14 @@
+{
+ "jobs": [
+  {
+   "id": "END-M-mid",
+   "aspect": "16:9",
+   "out": "projects/film-01-do-thaliyan/prod/pilots/s1-42/END-M-mid-raw.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/pilots/s1-42/crops/mid-src.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-B-morning.png"
+   ],
+   "prompt": "Image 1 is a small soft crop of a painted anime background, enlarged. REDRAW image 1 as a finished, sharp, richly detailed painting of the SAME picture: identical composition and framing, every object in exactly the same place, at exactly the same size, with the same shapes, same colours, same dawn light and the same shadows. Do not move, add, remove or resize anything; do not change the camera. Only make it finer: crisp painted edges, real detail in the corrugated tin roof, the cracked and peeling plaster, the wooden post and roof beams, the straw mats' weave, the bamboo leaves and canes, the straw stack, grass tufts and the dirt ground, the soft hazy tree line. Same hand-painted cinematic anime background style as image 2 (style and detail level only; do NOT copy image 2's composition, people or bird). Keep: the small golden BRASS lota and the empty steel plate on the left mat, the bare right mat, the weak lit bulb, the open dark doorway with nobody in it, the clean empty dawn sky. STRICT: no people, no animals, no birds, no smoke, no steam, no mist bands, no text, no border."
+  }
+ ]
+}

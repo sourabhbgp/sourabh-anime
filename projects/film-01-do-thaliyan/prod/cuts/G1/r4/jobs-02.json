@@ -1,0 +1,27 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "r4-e1",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/cuts/G1/r4/in-e1.png",
+    "projects/film-01-do-thaliyan/prod/look/AMMA-colour-sheet.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-A-face.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/cuts/G1/r4/e1.png",
+   "prompt": "Landscape 16:9 widescreen frame. In-place edit of picture 1 (a floor seen straight down from overhead at night: two woven mats, a brass lota, steel plates of food, and an old woman seen from straight above, kneeling on the right mat and leaning forward with both arms reaching toward picture left). Keep the SAME drawing, camera and framing. Change ONLY her two FOREARMS and HANDS (from the elbows to the fingertips). Every other pixel stays identical: her head and hair, her back, the pallu and its red flower border, the saree and every flower of its print, both dark maroon sleeves and upper arms exactly where they are, her legs and feet, both mats, the lota, the floor, the light, and EVERY PLATE: no plate is moved, turned, resized or redrawn. She has exactly two arms; each forearm continues its own upper arm and sleeve with no gap. NEW FOREARMS AND HANDS: both hands HOLD the plate that is nearest her hands on the left (the plate with the roti at its top left and the rice on its right, overlapping the right border of the left mat): elbows a little bent, her RIGHT hand (the upper one) grips its right rim, her LEFT hand (the lower one) grips its lower right rim; thumb on top of the rim, four fingers under the plate's edge. The hands are on the RIM, not on the food: draw the rice and the food of that plate whole where her hands used to be. The plate is a finger above the mat, about to touch down. Her arms do not touch the other plate on the right mat. Arms at their natural length. Warm brown skin, thin old wrists, two thin dark green glass bangles on each wrist; same flat TV-anime cel drawing with crisp ink outlines; a soft shadow of each arm on what lies under it. Exactly two arms and two hands, five fingers each. No face, no steam, no text."
+  },
+  {
+   "id": "r4-w1",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/cuts/G1/r4/in-w1.png",
+    "projects/film-01-do-thaliyan/prod/look/AMMA-colour-sheet.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-A-face.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/cuts/G1/r4/w1.png",
+   "prompt": "Landscape 16:9 widescreen frame. In-place edit of picture 1 (a floor seen straight down from overhead at night: two woven mats, a brass lota, steel plates of food, and an old woman seen from straight above, kneeling on the right mat and leaning forward with both arms reaching toward picture left). Keep the SAME drawing, camera and framing. Change ONLY her two FOREARMS and HANDS (from the elbows to the fingertips). Every other pixel stays identical: her head and hair, her back, the pallu and its red flower border, the saree and every flower of its print, both dark maroon sleeves and upper arms exactly where they are, her legs and feet, both mats, the lota, the floor, the light, and EVERY PLATE: no plate is moved, turned, resized or redrawn. She has exactly two arms; each forearm continues its own upper arm and sleeve with no gap. NEW FOREARMS AND HANDS: she has just LET GO of the plate on the left mat and is drawing her hands back: elbows a little bent, both hands open, palms down, fingers relaxed, in the air over the bare floor between the two mats, a hand's width to the right of that plate's rim, touching nothing. Draw that plate's rim whole where her fingers used to be. Arms at their natural length. Warm brown skin, thin old wrists, two thin dark green glass bangles on each wrist; same flat TV-anime cel drawing with crisp ink outlines; a soft shadow of each arm on what lies under it. Exactly two arms and two hands, five fingers each. No face, no steam, no text."
+  }
+ ]
+}

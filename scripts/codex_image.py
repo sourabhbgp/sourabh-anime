@@ -169,6 +169,9 @@ def run_codex(job, args, effort):
 
 def do_job(job, effort, force, retries):
     out = resolve(job["out"])
+    if out.exists() and not force:  # skip BEFORE generating: an image made then thrown away is a wasted image
+        log(f"[{job['id']}] skip: {out} exists (use --force)")
+        return {"id": job["id"], "ok": False, "error": f"{out} exists (use --force)", "skipped": True}
     args = build_args(job)
     for attempt in range(retries + 1):
         log(f"[{job['id']}] start{' (retry)' if attempt else ''}")
@@ -182,9 +185,6 @@ def do_job(job, effort, force, retries):
     if not src:
         return {"id": job["id"], "ok": False, "error": err, "session": session}
     out.parent.mkdir(parents=True, exist_ok=True)
-    if out.exists() and not force:
-        return {"id": job["id"], "ok": False, "error": f"{out} exists (use --force)", "session": session,
-                "source": str(src)}
     shutil.copy2(src, out)
     w, h = image_size(out)
     rl = rate_limit(session) or {}

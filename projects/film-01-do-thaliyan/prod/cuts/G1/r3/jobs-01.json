@@ -1,0 +1,17 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "TOP-LEAN",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/cuts/G1/r3/in-base.png",
+    "projects/film-01-do-thaliyan/prod/look/AMMA-colour-sheet.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-A-face.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/cuts/G1/r3/TOP-LEAN.png",
+   "prompt": "Landscape 16:9 widescreen frame. In-place edit of picture 1 (a floor seen straight down from overhead at night: two empty woven mats, a brass lota, and an old woman seen from straight above, kneeling on her heels on the right mat, facing picture left, hands on her thighs). Keep the SAME drawing, camera and framing: both mats, the lota, the floor and the light stay exactly as they are, and her KNEES, folded lower legs and bare FEET stay exactly where they are, pixel for pixel. Change ONLY her upper body: she now LEANS FAR FORWARD toward picture left, reaching forward from the hips: her head, shoulders and back have moved toward picture LEFT by about one head-length, so that seen from above her head is now directly above her knees (its front edge level with the front of her knees, NOT beyond them), her shoulders are above the middle of her thighs, and more of her back and the saree over her hips and heels shows behind her head. Her two hands stay flat on her thighs just behind her knees, arms bent. It is the SAME woman and the SAME clothes: same grey-black hair streaked white with the low bun, same dark maroon blouse sleeves, the SAME off-white saree with the same small red flowers, the SAME ONE wide red flower border on the pallu across her back and over her LEFT shoulder (the lower shoulder in the picture), same green glass bangles, same size. True top view, never her face. Same flat TV-anime cel drawing with crisp ink outlines, warm bulb light from the upper right, a soft shadow under her on the mat. She stays entirely on the right mat. Exactly two arms, two hands. No plates, no steam, no text."
+  }
+ ]
+}

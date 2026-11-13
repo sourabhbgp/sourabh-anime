@@ -1,0 +1,17 @@
+PASS format               1920x1080, 24 fps, 72 frames decoded (header says 72)
+PASS length               72 frames = 3.000 s, plan 72
+PASS black                black frames: none
+PASS flash                one-frame luma spikes: none (largest luma step in the cut 0.2)
+PASS duplicate            step ratio min 0.53 at f71 (picture moves)
+PASS dropped              step ratio max 1.02 at f59
+PASS planned swaps        planned 1-54, 58; seen in the whole picture (400 px up) 1-49, 58; figure swaps, changed px near the figure / floor for its size: f58 727/296
+FAIL matte                milkman:d1 holes 444 straight 29 cut 0; milkman:dlook holes 174 straight 28 cut 0 | frames 0-71
+PASS registration         shift of the held line art at swaps beyond the camera move, px at 960 wide, and confidence (limit 1.0 px at r 0.30 up): f58 0.1 px r0.82 (swaps marked free: 0, 58)
+PASS one base             swaps where the two drawings share no line art (r under 0.30), so the new one is not an edit of the base: none (swaps marked free: 0, 58)
+PASS centroid             gross backstop, judged where r is under 0.30: figure centroid jump / figure diagonal (limit 0.12): f58 0.004
+PASS scale                gross backstop, judged where r is under 0.30: figure area ratio (limit 1.35): f58 1.03
+PASS tone step            median colour step of the held figure at swaps (limit 4.0): f58 0.0
+PASS held slide           a figure layer carried as a whole by over 1.5 px (at 960 wide) in one frame with its drawing held; a step is a part edit, not a slide: none
+PASS print                every swap of any layer with the character on screen before and after: shift and confidence of its held line art (limit 1.0 px, r 0.30 up): no swap with a figure
+PASS plate outside mattes px unlike the plate away from every layer, kit zone, travelling multiply layers measured under (limit 150): f0 0; f36 0; f58 0; f71 0
+S1-34.mp4: FAIL

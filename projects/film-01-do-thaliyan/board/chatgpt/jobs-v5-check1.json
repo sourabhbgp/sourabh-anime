@@ -1,0 +1,64 @@
+{
+ "jobs": [
+  {
+   "id": "S1-01-P2-ck3",
+   "aspect": "16:9",
+   "refs": [
+    "projects/film-01-do-thaliyan/board/frames-ek/S1-01-P2.png",
+    "projects/film-01-do-thaliyan/board/frames-ek/S1-01-P1.png"
+   ],
+   "prompt": "Edit the FIRST attached picture only. Keep everything else exactly the same: camera, mats, plates, food, lota, light, steam, Amma's hair, size, pose and saree, and the style (Japanese 2D anime storyboard, greyscale). Fix: move HIS small steel lota so it stands at the POST end of his mat, at the wall side, in exactly the same spot as in the second attached picture. Nothing else changes. No text.",
+   "out": "projects/film-01-do-thaliyan/board/chatgpt/v3-S1-01-P2-ck3.png"
+  },
+  {
+   "id": "S1-03-P3-ck3",
+   "aspect": "16:9",
+   "refs": [
+    "projects/film-01-do-thaliyan/board/frames-ek/S1-03-P3.png",
+    "projects/film-01-do-thaliyan/board/chatgpt/amma-face-clean.png"
+   ],
+   "prompt": "Edit the FIRST attached picture only. Keep everything else exactly the same: camera, mats, plates, food, lota, light, steam, Amma's hair, size, pose and saree, and the style (Japanese 2D anime storyboard, greyscale). Fix: her blouse is DARK, as on the second attached face sheet: both short sleeves on her upper arms are dark grey, not pale. Nothing else changes. No text.",
+   "out": "projects/film-01-do-thaliyan/board/chatgpt/v3-S1-03-P3-ck3.png"
+  },
+  {
+   "id": "S1-03-P4-ck3",
+   "aspect": "16:9",
+   "refs": [
+    "projects/film-01-do-thaliyan/board/frames-ek/S1-03-P4.png",
+    "projects/film-01-do-thaliyan/board/chatgpt/amma-face-clean.png"
+   ],
+   "prompt": "Edit the FIRST attached picture only. Keep everything else exactly the same: camera, mats, plates, food, lota, light, steam, Amma's hair, size, pose and saree, and the style (Japanese 2D anime storyboard, greyscale). Fix: her blouse is DARK, as on the second attached face sheet: both short sleeves dark grey. And HIS plate (the one in her hands on the left mat) is set at the RIGHT end of the left mat, the end nearest her mat, close to her own plate, not beside the lota. Nothing else changes. No text.",
+   "out": "projects/film-01-do-thaliyan/board/chatgpt/v3-S1-03-P4-ck3.png"
+  },
+  {
+   "id": "S1-09-P1-ck3",
+   "aspect": "16:9",
+   "refs": [
+    "projects/film-01-do-thaliyan/board/frames-ek/S1-09-P1.png",
+    "projects/film-01-do-thaliyan/board/chatgpt/amma-face-clean.png"
+   ],
+   "prompt": "Edit the FIRST attached picture only. Keep everything else exactly the same: camera, mats, plates, food, lota, light, steam, Amma's hair, size, pose and saree, and the style (Japanese 2D anime storyboard, greyscale). Fix: the border of her saree across her lap is the FLORAL printed border from the second attached face sheet (small flowers in a band), not plain stripes. Nothing else changes. No text.",
+   "out": "projects/film-01-do-thaliyan/board/chatgpt/v3-S1-09-P1-ck3.png"
+  },
+  {
+   "id": "S1-09-P2-ck3",
+   "aspect": "16:9",
+   "refs": [
+    "projects/film-01-do-thaliyan/board/frames-ek/S1-09-P2.png",
+    "projects/film-01-do-thaliyan/board/chatgpt/amma-face-clean.png"
+   ],
+   "prompt": "Edit the FIRST attached picture only. Keep everything else exactly the same: camera, mats, plates, food, lota, light, steam, Amma's hair, size, pose and saree, and the style (Japanese 2D anime storyboard, greyscale). Fix: the border of her saree across her lap is the FLORAL printed border from the second attached face sheet (small flowers in a band), not plain stripes. Nothing else changes. No text.",
+   "out": "projects/film-01-do-thaliyan/board/chatgpt/v3-S1-09-P2-ck3.png"
+  },
+  {
+   "id": "S1-09-P3-ck3",
+   "aspect": "16:9",
+   "refs": [
+    "projects/film-01-do-thaliyan/board/frames-ek/S1-09-P3.png",
+    "projects/film-01-do-thaliyan/board/chatgpt/amma-face-clean.png"
+   ],
+   "prompt": "Edit the FIRST attached picture only. Keep everything else exactly the same: camera, mats, plates, food, lota, light, steam, Amma's hair, size, pose and saree, and the style (Japanese 2D anime storyboard, greyscale). Fix: the border of her saree across her lap and along the edge she pinches is the FLORAL printed border from the second attached face sheet (small flowers in a band), not plain stripes. Nothing else changes. No text.",
+   "out": "projects/film-01-do-thaliyan/board/chatgpt/v3-S1-09-P3-ck3.png"
+  }
+ ]
+}

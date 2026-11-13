@@ -1,0 +1,22 @@
+{
+ "jobs": [
+  {
+   "id": "S1-03-P1-fix",
+   "aspect": "16:9",
+   "refs": [
+    "projects/film-01-do-thaliyan/board/frames-ek/S1-03-P1.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/board/chatgpt/v3-S1-03-P1-fix.png",
+   "prompt": "Edit the attached picture only. Keep everything else exactly the same: camera, mats, lota, plates, food, light, steam, her bun, shoulder, knees, saree and the style (Japanese 2D anime storyboard, greyscale). She has only TWO hands. Both her hands hold the plate she is lowering onto the right mat. Remove the third hand at the bottom right under the second plate: that plate now rests flat on her knees at the right edge, held by nothing, its rim on her lap. No text."
+  },
+  {
+   "id": "S1-03-P2-fix",
+   "aspect": "16:9",
+   "refs": [
+    "projects/film-01-do-thaliyan/board/frames-ek/S1-03-P2.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/board/chatgpt/v3-S1-03-P2-fix.png",
+   "prompt": "Edit the attached picture only. Keep everything else exactly the same: camera, mats, lota, plates, food, light, steam, her bun, shoulder, knees, saree and the style (Japanese 2D anime storyboard, greyscale). She has only TWO hands. She has just let go of the plate on the right mat: one hand lifts away from it (the upper hand), the other hand (the lower one, near the mat) is now reaching toward the second plate. Remove the third hand at the bottom right under the second plate: that plate rests flat on her knees at the right edge, its rim on her lap. No text."
+  }
+ ]
+}

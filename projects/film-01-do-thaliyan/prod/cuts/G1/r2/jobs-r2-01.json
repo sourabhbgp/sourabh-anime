@@ -1,0 +1,18 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "TOP-KNEEL",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/masters/TOP-N.png",
+    "projects/film-01-do-thaliyan/prod/cuts/G1/TOP-SEAT.png",
+    "projects/film-01-do-thaliyan/prod/look/AMMA-colour-sheet.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-A-face.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/cuts/G1/r2/TOP-KNEEL.png",
+   "prompt": "Landscape 16:9 widescreen frame. In-place edit of picture 1 (a cement verandah floor seen STRAIGHT DOWN from overhead at night: two EMPTY woven mats, a brass lota on the left mat; picture top = foot of the house wall). STRICT: keep the SAME drawing, camera and framing; both mats keep EXACTLY their size, shape and borders; the floor, the lota and the light stay exactly as they are. ADD ONLY the old woman of picture 2 (the same woman drawn the same way from straight above, a true top view, never her face: same grey-black hair streaked white with the low bun, same dark maroon blouse, same off-white cotton saree with small sparse red flowers and ONE wide red flower border, the pallu across her back and over her LEFT shoulder, two thin dark green glass bangles on each wrist, same body size as in picture 2). NEW POSE: she KNEELS on the RIGHT mat, sitting back on her heels with her knees together, facing picture LEFT. She is entirely ON the right mat and centred between its top and bottom borders: her knees point to picture left and end a little left of the middle of the mat, so the LEFT THIRD of the right mat in front of her knees stays completely bare; her folded lower legs and bare soles are behind her toward picture right, her toes near the right end of the mat, still on the mat. Her body is bent well forward over her thighs, as a woman serving food on the floor, head bowed forward: seen from above, her head is in front of her hips, above her thighs, and her shoulders are ahead of her hips. Both arms hang close to her sides and both hands rest flat on her thighs just behind her knees, fingers pointing to picture left, a little apart. She is narrow: knees together, her whole figure from picture top to picture bottom is about half of the mat's height. Flat TV-anime cel drawing like picture 4 (crisp ink outlines, flat colours, one shadow tone), lit warm by the bulb from the upper right, a soft shadow under her on the mat. Exactly two arms, two hands, five fingers each. No plates, no steam, no text."
+  }
+ ]
+}

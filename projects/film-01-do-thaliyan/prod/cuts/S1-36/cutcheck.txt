@@ -1,0 +1,17 @@
+PASS format               1920x1080, 24 fps, 60 frames decoded (header says 60)
+PASS length               60 frames = 2.500 s, plan 60
+PASS black                black frames: none
+PASS flash                one-frame luma spikes: none (largest luma step in the cut 0.3)
+PASS duplicate            step ratio min 0.99 at f18 (picture moves)
+PASS dropped              step ratio max 1.01 at f15
+PASS planned swaps        planned 24, 27, 30, 32-33; seen in the whole picture (400 px up) 24, 27, 30, 32-33; figure swaps, changed px near the figure / floor for its size: f24 1786/400; f27 3295/400; f30 4428/400; f32 1305/400; f33 3454/400
+PASS matte                amma:s1 holes 1 straight 18 cut 0; amma:s2 holes 3 straight 18 cut 0; milk:back holes 0 straight 72 cut 0; milk:ib1 holes 0 straight 72 cut 0; milk:ib2 holes 0 straight 72 cut 0; milk:ib3 holes 0 straight 72 cut 0; milk:prof holes 0 straight 72 cut 0
+PASS registration         shift of the held line art at swaps beyond the camera move, px at 960 wide, and confidence (limit 1.0 px at r 0.30 up): f24 0.3 px r0.81; f27 0.3 px r0.79; f30 0.2 px r0.74; f32 0.2 px r0.75; f33 0.2 px r0.73
+PASS one base             swaps where the two drawings share no line art (r under 0.30), so the new one is not an edit of the base: none
+PASS centroid             gross backstop, judged where r is under 0.30: figure centroid jump / figure diagonal (limit 0.12): f24 0.001; f27 0.000; f30 0.001; f32 0.002; f33 0.006
+PASS scale                gross backstop, judged where r is under 0.30: figure area ratio (limit 1.35): f24 1.00; f27 1.00; f30 1.01; f32 1.00; f33 1.02
+PASS tone step            median colour step of the held figure at swaps (limit 4.0): f24 0.0; f27 0.0; f30 0.0; f32 0.0; f33 0.0
+PASS held slide           a figure layer carried as a whole by over 1.5 px (at 960 wide) in one frame with its drawing held; a step is a part edit, not a slide: none
+PASS print                every swap of any layer with the character on screen before and after: shift and confidence of its held line art (limit 1.0 px, r 0.30 up): f24 0.1 px r0.99; f27 0.1 px r0.99; f30 0.0 px r0.99; f32 0.0 px r0.73; f33 0.1 px r1.00; f24 0.2 px r0.60; f27 0.2 px r0.58; f30 0.2 px r0.49; f32 0.1 px r1.00; f33 0.1 px r0.45
+PASS plate outside mattes px unlike the plate away from every layer, kit zone, travelling multiply layers measured under (limit 150): f0 39; f24 42; f27 51; f30 63; f32 53; f33 63
+S1-36.mp4: PASS

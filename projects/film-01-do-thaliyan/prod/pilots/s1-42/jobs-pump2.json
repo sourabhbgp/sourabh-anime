@@ -1,0 +1,13 @@
+{
+ "jobs": [
+  {
+   "id": "pump-down",
+   "aspect": "16:9",
+   "out": "projects/film-01-do-thaliyan/prod/pilots/s1-42/pump-down-raw.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/pilots/s1-42/pump-up-raw.png"
+   ],
+   "prompt": "Edit image 1. Change ONLY the woman's two arms and the pump's long iron handle: the handle is now pushed DOWN LOW (bottom of the stroke), its free end at her hip height, pivoting on the same pin at the top of the pump body; both her hands still grip the end of the handle, arms stretched down with it, her back bent a little further forward over it. Everything else stays pixel-identical: the pump body, spout, bucket, cement pad, her saree, covered head, legs and feet in the same place, the house, the wire, the trees, the lane, the framing. She still has exactly two arms and two hands, joined to her shoulders. No water splash, no other change, no text."
+  }
+ ]
+}

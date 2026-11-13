@@ -1,0 +1,13 @@
+{
+ "jobs": [
+  {
+   "id": "MW-fix",
+   "aspect": "16:9",
+   "out": "projects/film-01-do-thaliyan/prod/pilots/s1-42/MW-fix-raw.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/pilots/s1-42/END-M-mw-raw.png"
+   ],
+   "prompt": "Edit image 1 (a painted anime background: a small village house at dawn, no people). Make exactly these three changes and nothing else; every other pixel stays identical (roof, wall, leaf shadows, bulb, post, cement verandah, ground, plants, sky, framing, painting style). CHANGE 1, the two straw mats on the verandah floor: slide BOTH mats to picture-left, toward the wooden post, by about one step (roughly half the width of the doorway), keeping them end to end in one row along the wall, same size, same weave, same perspective. After the move there is a clear stretch of BARE cement floor between the door frame and the right end of the right mat, about half a doorway wide, and the left end of the left mat lies close to the foot of the post. The right mat stays completely bare. CHANGE 2, on the LEFT mat: the empty clean steel plate lies flat at the RIGHT end of the left mat (the end nearest the other mat). The small golden BRASS lota is no longer beside the plate: it stands on the mat directly IN FRONT of the plate, on the side nearest the camera (the front edge of the verandah), touching distance from the plate rim. Behind the plate, on the wall side of it, where the lota stood during the night, paint a small dark WET RING on the mat: a thin damp circle the size of the lota's base, nothing standing on it. Plate and lota keep the small real size they have in image 1. CHANGE 3, the open doorway: inside the opening there is NO door leaf and no wooden planks at all. The interior is a plain opening into a dim room: plain dark warm plaster wall inside on the left and at the back, a faint warm glow low at the back, bare floor. No door, no latch, no furniture. The wooden door frame itself stays as it is. STRICT: no people, no animals, no birds, no smoke, no steam, no mist, no text."
+  }
+ ]
+}

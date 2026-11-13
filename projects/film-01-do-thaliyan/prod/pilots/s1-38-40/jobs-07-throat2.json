@@ -1,0 +1,14 @@
+{
+ "jobs": [
+  {
+   "id": "throat-r2",
+   "aspect": "1:1",
+   "out": "projects/film-01-do-thaliyan/prod/pilots/s1-38-40/sheet-throat.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/pilots/s1-38-40/crop-throat.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-A-face.png"
+   ],
+   "prompt": "ANIMATION PATCH SHEET for a Japanese 2D TV anime film, flat cel style with clean ink lines as in image 2. Image 1 is a close crop of one finished film frame: the underside of an old woman's chin at the top, her thin neck and throat in the middle with the neck cords, a shadow under the chin and the small hollow at the base of the throat, a thin black thread round the neck, a dark maroon blouse edge at the lower left and the edge of an off-white floral saree at the lower right. Make ONE square image: a 2x2 grid of four cells separated by thin pure white gutters, with a thin white margin around. EVERY cell is the EXACT same crop as image 1, traced like animation frames on a pegbar: the chin, the jaw line, the outline of the neck, the black thread, the blouse, the saree and its flowers and all colours are identical in every cell, same size, same position, same line weight. ONLY the middle of the throat changes: she swallows once, a dry hard swallow. The lump of the throat (larynx) is drawn as ONE short curved ink line with a small flat shadow under it, at the centre of the neck about halfway between the chin and the hollow at the base of the throat. In reading order: CELL 1 (rest): the lump at its resting place, halfway down the neck. CELL 2: the swallow begins: the lump sits a little HIGHER than in cell 1, the two neck cords beside it a little tighter. CELL 3: the top of the swallow: the lump at its highest, clearly higher than in cell 2 (about a tenth of the neck's visible height above its place in cell 1), the neck cords at their tightest. CELL 4: coming back down: the lump halfway back between cell 3 and cell 1. Only one lump line per cell. Nothing else moves. No text, letters, numbers or labels anywhere."
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "defaults": {
+  "aspect": "16:9",
+  "refs": [
+   "projects/film-01-do-thaliyan/prod/pilots/s1-06/KEY-B.png",
+   "projects/film-01-do-thaliyan/prod/look/AMMA-colour-sheet.png"
+  ]
+ },
+ "jobs": [
+  {
+   "id": "KEY-A-v2",
+   "prompt": "Edit picture 1 in place: one moment of a small everyday action. Change ONLY the old woman's RIGHT arm and hand (her far arm) and the saree pallu on her near shoulder; every other pixel stays identical: her bowed head, face and hair, her LEFT arm and LEFT hand resting in her lap exactly as in picture 1, her legs and the saree over them, the pallu hanging down her back, her shadow on the wall, the wall, mats, plates, lota, doorway, bulb, colours, camera and framing. THE CHANGE: the pallu has slipped off her LEFT shoulder (the shoulder nearer the camera) and lies low around her left upper arm, showing the dark maroon blouse sleeve and shoulder; she is pulling it back up. Her RIGHT arm comes from her far shoulder, crosses in front of her chest, elbow bent and pointing toward picture left, and her RIGHT hand grips the red border edge of the pallu at her left upper arm, thumb in front and four fingers behind the cloth, lifting it toward the shoulder; the cloth is pulled taut between her hand and her back, with soft folds. The pallu is the SAME CLOTH as in picture 1: the same off-white cotton with the same small sparse red flowers and the same ONE wide red flower border band along its edge; do not change the print, the border or the colours. Exactly two arms and two hands, each joined to its shoulder, two thin green glass bangles on each wrist. Same flat TV-anime cel drawing, crisp ink outlines, same colours. Eyes dry. No steam, no moths, no text.",
+   "out": "projects/film-01-do-thaliyan/prod/pilots/s1-06/KEY-A.png"
+  },
+  {
+   "id": "IB-1-v2",
+   "prompt": "Edit picture 1 in place: one animation in-between frame. Change ONLY the old woman's RIGHT arm and hand (her far arm); every other pixel stays identical: her bowed head, face and hair, her LEFT arm and LEFT hand resting in her lap exactly as in picture 1, her legs and the saree over them, the pallu hanging down her back, her shadow on the wall, the wall, mats, plates, lota, doorway, bulb, colours, camera and framing. THE CHANGE: her RIGHT arm comes from her far shoulder, crosses in front of her chest, elbow bent and pointing toward picture left at chest height, and her RIGHT hand lies on TOP of her near (left) shoulder, holding the red border edge of the pallu there, as if she has just pulled the cloth up onto the shoulder. The pallu covers the near shoulder exactly as in picture 1. The pallu is the SAME CLOTH as in picture 1: the same off-white cotton with the same small sparse red flowers and the same ONE wide red flower border band along its edge; do not change the print, the border or the colours. Exactly two arms and two hands, each joined to its shoulder, two thin green glass bangles on each wrist. Same flat TV-anime cel drawing, crisp ink outlines, same colours. Eyes dry. No steam, no moths, no text.",
+   "out": "projects/film-01-do-thaliyan/prod/pilots/s1-06/IB-1.png"
+  },
+  {
+   "id": "IB-2-v2",
+   "prompt": "Edit picture 1 in place: one animation in-between frame. Change ONLY the old woman's RIGHT arm and hand (her far arm); every other pixel stays identical: her bowed head, face and hair, her LEFT arm and LEFT hand resting in her lap exactly as in picture 1, her legs and the saree over them, the pallu hanging down her back, her shadow on the wall, the wall, mats, plates, lota, doorway, bulb, colours, camera and framing. THE CHANGE: her right hand has just LET GO of the pallu on her near shoulder: the right arm comes from her far shoulder across the front of her chest, elbow bent and pointing to picture left at chest height, and the open right hand is in the air a little in front of her near collarbone, fingers relaxed, palm toward her body, no longer touching the cloth. The right hand is NOT in her lap in this frame. The pallu is unchanged. Exactly two arms and two hands, each joined to its shoulder, two thin green glass bangles on each wrist. Same flat TV-anime cel drawing, crisp ink outlines, same colours. Eyes dry. No steam, no moths, no text.",
+   "out": "projects/film-01-do-thaliyan/prod/pilots/s1-06/IB-2.png"
+  },
+  {
+   "id": "IB-3-v2",
+   "prompt": "Edit picture 1 in place: one animation in-between frame. Change ONLY the old woman's RIGHT arm and hand (her far arm); every other pixel stays identical: her bowed head, face and hair, her LEFT arm and LEFT hand resting in her lap exactly as in picture 1, her legs and the saree over them, the pallu hanging down her back, her shadow on the wall, the wall, mats, plates, lota, doorway, bulb, colours, camera and framing. THE CHANGE: her right hand is coming DOWN from her shoulder toward her lap and is HALFWAY: the right forearm lies across the front of her stomach, elbow bent and pointing to picture left, the relaxed right hand in the air at the height of her lower ribs, fingers loose and pointing down a little. The right hand is NOT yet in her lap. The pallu is unchanged. Exactly two arms and two hands, each joined to its shoulder, two thin green glass bangles on each wrist. Same flat TV-anime cel drawing, crisp ink outlines, same colours. Eyes dry. No steam, no moths, no text.",
+   "out": "projects/film-01-do-thaliyan/prod/pilots/s1-06/IB-3.png"
+  },
+  {
+   "id": "IB-4-v2",
+   "prompt": "Edit picture 1 in place: one animation in-between frame. Change ONLY the old woman's RIGHT arm and hand (her far arm); every other pixel stays identical: her bowed head, face and hair, her LEFT arm and LEFT hand resting in her lap exactly as in picture 1, her legs and the saree over them, the pallu hanging down her back, her shadow on the wall, the wall, mats, plates, lota, doorway, bulb, colours, camera and framing. THE CHANGE: her right hand has almost reached her lap: the right arm hangs down from her far shoulder in front of her stomach, elbow only a little bent, and the right hand hovers a hand's width ABOVE her left hand, fingers loose, about to settle on it; a small gap of saree cloth shows between the two hands. The pallu is unchanged. Exactly two arms and two hands, each joined to its shoulder, two thin green glass bangles on each wrist. Same flat TV-anime cel drawing, crisp ink outlines, same colours. Eyes dry. No steam, no moths, no text.",
+   "out": "projects/film-01-do-thaliyan/prod/pilots/s1-06/IB-4.png"
+  },
+  {
+   "id": "HEAD-1-v2",
+   "prompt": "Edit picture 1 in place: one animation in-between frame of a head lifting. Change ONLY the old woman's HEAD and NECK; every other pixel stays identical: her body, the pallu and its border, arms, hands in her lap, legs, the wall, mats, plates, lota, doorway, bulb, colours, camera and framing; only the head part of her shadow on the wall follows the head. THE CHANGE: she has begun to lift her bowed head: the head is raised ONE THIRD of the way toward upright, chin a little higher than in picture 1, still in left profile. Eyes lowered, upper lids low, the brown irises just visible, looking down at her plate. Same head size, same hair exactly (grey-black streaked white, low bun, loose strands), same red bindi, same face as before, same flat TV-anime cel drawing with crisp ink outlines. Mouth closed, corners slightly down. Eyes dry: no tears, no wet shine, no white marks on the cheek. No steam, no moths, no text.",
+   "out": "projects/film-01-do-thaliyan/prod/pilots/s1-06/HEAD-1.png"
+  },
+  {
+   "id": "HEAD-2-v2",
+   "prompt": "Edit picture 1 in place: one animation in-between frame of a head lifting. Change ONLY the old woman's HEAD and NECK; every other pixel stays identical: her body, the pallu and its border, arms, hands in her lap, legs, the wall, mats, plates, lota, doorway, bulb, colours, camera and framing; only the head part of her shadow on the wall follows the head. THE CHANGE: her bowed head is lifted TWO THIRDS of the way toward upright: chin clearly higher than in picture 1 but still a little lowered, the face turned a very little toward us (left profile going to three quarter profile). Eyes lowered, upper lids low, the brown irises visible, looking down at her plate. Same head size, same hair exactly (grey-black streaked white, low bun, loose strands), same red bindi, same face as before, same flat TV-anime cel drawing with crisp ink outlines. Mouth closed, corners slightly down. Eyes dry: no tears, no wet shine, no white marks on the cheek. No steam, no moths, no text.",
+   "out": "projects/film-01-do-thaliyan/prod/pilots/s1-06/HEAD-2.png"
+  },
+  {
+   "id": "KEY-S-v2",
+   "prompt": "Edit picture 1 in place. Change ONLY the old woman's HEAD and NECK; every other pixel stays identical: her body, the pallu and its border, arms, hands in her lap, legs, the wall, mats, plates, lota, doorway, bulb, colours, camera and framing; only the head part of her shadow on the wall follows the head. THE CHANGE: she has LIFTED her head. Her head is now upright, chin level, neck straight, in left profile turned a little toward us (three quarter profile facing picture LEFT), as if she has raised her face to look along the mats. The crown is about one fifth of a head higher than in picture 1. FACE: quiet loneliness, inner ends of the eyebrows slightly raised. Her EYES are still lowered: upper lids low, the brown irises visible under them, looking down at her own plate on the mat in front of her knees. Warm bulb light on her hair, forehead and cheekbone. Same head size, same hair exactly (grey-black streaked white, low bun, loose strands), same red bindi, same face as before, same flat TV-anime cel drawing with crisp ink outlines. Mouth closed, corners slightly down. Eyes dry: no tears, no wet shine, no white marks on the cheek. No steam, no moths, no text.",
+   "out": "projects/film-01-do-thaliyan/prod/pilots/s1-06/KEY-S.png"
+  }
+ ]
+}

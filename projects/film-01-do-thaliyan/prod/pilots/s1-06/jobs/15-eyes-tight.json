@@ -1,0 +1,31 @@
+{
+ "jobs": [
+  {
+   "id": "EYE2-look",
+   "aspect": "1:1",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/pilots/s1-06/work/crop-eyes.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/pilots/s1-06/work/eye2-look.png",
+   "prompt": "Edit picture 1 in place. Picture 1 is a very close crop of a 2D anime frame: part of an old woman's face in left profile (forehead with a red bindi, eyebrow, her eye with a low upper lid, nose bridge, cheek with small freckles, grey hair strands). Change ONLY the EYE (the upper eyelid, the iris and the lashes; where the lashes of her far eye show at the left edge of the nose bridge, those too). Every other pixel stays identical: framing, size, the eyebrow, bindi, forehead lines, nose, cheek, freckles, every hair strand, skin colours and shading. Nothing moves or turns; do not show more of the face. THE CHANGE: she has LIFTED her eye: the upper eyelid is raised and the eye is open; the brown iris with its dark pupil is fully visible, turned toward picture LEFT and slightly down (she looks across the floor at a place a few metres ahead of her); a little white of the eye shows behind the iris. Realistic eye size, the eye stays in exactly the same place and is no wider than before. Eye dry: no tears, no wet shine, no white marks. Same flat TV-anime cel drawing with clean ink lines. No text."
+  },
+  {
+   "id": "EYE2-half",
+   "aspect": "1:1",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/pilots/s1-06/work/crop-eyes.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/pilots/s1-06/work/eye2-half.png",
+   "prompt": "Edit picture 1 in place. Picture 1 is a very close crop of a 2D anime frame: part of an old woman's face in left profile (forehead with a red bindi, eyebrow, her eye with a low upper lid, nose bridge, cheek with small freckles, grey hair strands). Change ONLY the EYE (the upper eyelid, the iris and the lashes; where the lashes of her far eye show at the left edge of the nose bridge, those too). Every other pixel stays identical: framing, size, the eyebrow, bindi, forehead lines, nose, cheek, freckles, every hair strand, skin colours and shading. Nothing moves or turns; do not show more of the face. THE CHANGE: a blink, half closed: the eye looks toward picture LEFT, and the upper eyelid is halfway down, covering the top half of the brown iris; only the lower half of the iris shows. Realistic eye size, the eye stays in exactly the same place and is no wider than before. Eye dry: no tears, no wet shine, no white marks. Same flat TV-anime cel drawing with clean ink lines. No text."
+  },
+  {
+   "id": "EYE2-shut",
+   "aspect": "1:1",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/pilots/s1-06/work/crop-eyes.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/pilots/s1-06/work/eye2-shut.png",
+   "prompt": "Edit picture 1 in place. Picture 1 is a very close crop of a 2D anime frame: part of an old woman's face in left profile (forehead with a red bindi, eyebrow, her eye with a low upper lid, nose bridge, cheek with small freckles, grey hair strands). Change ONLY the EYE (the upper eyelid, the iris and the lashes; where the lashes of her far eye show at the left edge of the nose bridge, those too). Every other pixel stays identical: framing, size, the eyebrow, bindi, forehead lines, nose, cheek, freckles, every hair strand, skin colours and shading. Nothing moves or turns; do not show more of the face. THE CHANGE: a blink, the eye fully CLOSED: the upper lid shut, the eye is one soft dark lash line curving gently downward, no iris visible, plain skin on the lid above it. Relaxed, not squeezed. Realistic eye size, the eye stays in exactly the same place and is no wider than before. Eye dry: no tears, no wet shine, no white marks. Same flat TV-anime cel drawing with clean ink lines. No text."
+  }
+ ]
+}

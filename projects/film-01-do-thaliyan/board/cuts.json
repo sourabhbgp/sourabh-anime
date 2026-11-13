@@ -1,0 +1,208 @@
+{
+ "title": "Do Thaliyan",
+ "aspect": "16:9",
+ "characters": {
+  "AMMA": "Bihar village widow about 70, long thin weathered face, deep-set realistic eyes, grey-black hair streaked white in a loose low bun with loose strands, small bindi, cotton saree with a floral border",
+  "VILLAGER": "Indian village man about 50, kurta and gamchha, bicycle with a milk can"
+ },
+ "places": {
+  "VERANDAH NIGHT": "Amma's house, the last on the lane after a gap (bamboo, straw stack, a locked house); 2 AM, every house dark, her warm bulb, a far cold street light",
+  "VERANDAH MORNING": "same, misty morning, the village waking beyond the gap"
+ },
+ "names": {
+  "AMMA": "Amma",
+  "VILLAGER": "Villager"
+ },
+ "references": [
+  {
+   "path": "chatgpt/anchor-lane.png",
+   "note": "Place (round 7): last house on the lane after a gap; bamboo, straw stack, a locked neighbour house, village roofs beyond; tin roof; morning, night, high three-quarter, her view"
+  },
+  {
+   "path": "chatgpt/amma-face-master.png",
+   "note": "Amma face master (round 5): rest, waiting, weak hope, holding back hurt; from her approved portrait"
+  }
+ ],
+ "cuts": [
+  {
+   "id": "S1-01",
+   "scene": "Scene 1: Do Thaliyan",
+   "secs": 7,
+   "place": "VERANDAH NIGHT",
+   "shot": "close detail, tilt down",
+   "picture": "Bulb with moths; tilt down to the door opening a hand's width",
+   "line": "",
+   "sound": "crickets on black first, latch, creak"
+  },
+  {
+   "id": "S1-02",
+   "scene": "Scene 1: Do Thaliyan",
+   "secs": 7,
+   "place": "VERANDAH NIGHT",
+   "shot": "medium close, low angle, push in",
+   "picture": "AMMA in the doorway with two thalis big in the foreground; eyes on the plates, then lifting left to his place",
+   "line": "",
+   "sound": "bangles, steel"
+  },
+  {
+   "id": "S1-03",
+   "scene": "Scene 1: Do Thaliyan",
+   "secs": 5,
+   "place": "VERANDAH NIGHT",
+   "shot": "overhead top shot",
+   "picture": "Her hands set the two plates; she turns his plate to face his empty mat",
+   "line": "",
+   "sound": "steel on cement twice, second softer"
+  },
+  {
+   "id": "S1-03b",
+   "scene": "Scene 1: Do Thaliyan",
+   "secs": 4,
+   "place": "VERANDAH NIGHT",
+   "shot": "overhead top shot, hold",
+   "picture": "Hands gone: two plates in the warm oval, his at the edge of the light",
+   "line": "",
+   "sound": ""
+  },
+  {
+   "id": "S1-04",
+   "scene": "Scene 1: Do Thaliyan",
+   "secs": 11,
+   "place": "VERANDAH NIGHT",
+   "shot": "medium wide, floor level, side on (KEY FRAME)",
+   "picture": "AMMA seated on the right third facing left at his empty place; steam from both plates",
+   "line": "",
+   "sound": "crickets thin, far night bird"
+  },
+  {
+   "id": "S1-05",
+   "scene": "Scene 1: Do Thaliyan",
+   "secs": 10,
+   "place": "VERANDAH NIGHT",
+   "shot": "close up, three quarter, push in",
+   "picture": "A dog barks far left; her eyes go to the lane, she listens. Nothing",
+   "line": "",
+   "sound": "dog at 3 s, then quieter"
+  },
+  {
+   "id": "S1-06",
+   "scene": "Scene 1: Do Thaliyan",
+   "secs": 6,
+   "place": "VERANDAH NIGHT",
+   "shot": "wide, her point of view, one point",
+   "picture": "The dark lane under the neem; his plate in the last light bottom right",
+   "line": "",
+   "sound": "leaves"
+  },
+  {
+   "id": "S1-07",
+   "scene": "Scene 1: Do Thaliyan",
+   "secs": 7,
+   "place": "VERANDAH NIGHT",
+   "shot": "insert, low three quarter",
+   "picture": "His full plate; steam thins and stops (time passes)",
+   "line": "",
+   "sound": "one low held note enters"
+  },
+  {
+   "id": "S1-08",
+   "scene": "Scene 1: Do Thaliyan",
+   "secs": 10,
+   "place": "VERANDAH NIGHT",
+   "shot": "wide, low, frame within a frame",
+   "picture": "AMMA a silhouette in the lit doorway, looking back at his plate; the door closes to a line of light",
+   "line": "",
+   "sound": "door, latch"
+  },
+  {
+   "id": "S1-09",
+   "scene": "Scene 1: Do Thaliyan",
+   "secs": 8,
+   "place": "VERANDAH NIGHT",
+   "shot": "high three-quarter (neighbour's roof height)",
+   "picture": "Her small pool of warm light, one plate, two mats; the dark lane full of ordinary shapes: straw stack, the locked house, pole, the far street light",
+   "line": "",
+   "sound": "crickets carry on, no sting"
+  },
+  {
+   "id": "S1-10",
+   "scene": "Scene 1: Do Thaliyan",
+   "secs": 7,
+   "place": "VERANDAH NIGHT",
+   "shot": "close, floor level",
+   "picture": "A working man's hand and sleeve edge reach from the dark, pause, touch the plate rim. CUT TO BLACK on the touch",
+   "line": "",
+   "sound": "cloth, one near cricket, note ends on the touch"
+  },
+  {
+   "id": "S1-11",
+   "scene": "Scene 1: Do Thaliyan",
+   "secs": 7,
+   "place": "VERANDAH MORNING",
+   "shot": "close, floor level (same frame as S1-10)",
+   "picture": "After 3 s of black: the plate empty, wiped clean, set straight; her feet reach the threshold behind",
+   "line": "",
+   "sound": "plate turned on cement in black; rooster, birds, same door creak"
+  },
+  {
+   "id": "S1-12",
+   "scene": "Scene 1: Do Thaliyan",
+   "secs": 9,
+   "place": "VERANDAH MORNING",
+   "shot": "close up, low angle",
+   "picture": "AMMA sees the empty plate; a small private smile",
+   "line": "",
+   "sound": "birds, no music"
+  },
+  {
+   "id": "S1-13",
+   "scene": "Scene 1: Do Thaliyan",
+   "secs": 7,
+   "place": "VERANDAH MORNING",
+   "shot": "medium wide, over the villager's shoulder",
+   "picture": "VILLAGER passing with a bicycle and milk can turns his head, says the line, keeps going",
+   "line": "VILLAGER: Bees saal ho gaye, Amma. Mare hue laut ke nahi aate.",
+   "sound": "bicycle tick"
+  },
+  {
+   "id": "S1-14",
+   "scene": "Scene 1: Do Thaliyan",
+   "secs": 5,
+   "place": "VERANDAH MORNING",
+   "shot": "tightest close up",
+   "picture": "Smile still there, eyes left on him",
+   "line": "",
+   "sound": ""
+  },
+  {
+   "id": "S1-14b",
+   "scene": "Scene 1: Do Thaliyan",
+   "secs": 6,
+   "place": "VERANDAH MORNING",
+   "shot": "tightest close up, same frame",
+   "picture": "The smile goes; eyes lower to the plate, lips press. Dry eyes",
+   "line": "",
+   "sound": "bicycle fades left; night note returns"
+  },
+  {
+   "id": "S1-15",
+   "scene": "Scene 1: Do Thaliyan",
+   "secs": 5,
+   "place": "VERANDAH MORNING",
+   "shot": "medium wide, floor level (rhyme of S1-04)",
+   "picture": "Two empty mats, one empty plate; AMMA standing in the door at the right edge",
+   "line": "",
+   "sound": "theme opens"
+  },
+  {
+   "id": "S1-15b",
+   "scene": "Scene 1: Do Thaliyan",
+   "secs": 7,
+   "place": "VERANDAH MORNING",
+   "shot": "pull back to wide",
+   "picture": "She is small in the doorway; misty lane and sky. TITLE: DO THALIYAN in the sky",
+   "line": "",
+   "sound": "theme, birds"
+  }
+ ]
+}

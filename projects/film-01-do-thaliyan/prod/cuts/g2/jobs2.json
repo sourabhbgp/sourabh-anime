@@ -1,0 +1,124 @@
+{
+ "jobs": [
+  {
+   "id": "EYE02-look",
+   "aspect": "1:1",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/cuts/S1-02/crop-eyes.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/cuts/S1-02/eye-look.png",
+   "prompt": "Edit picture 1 in place. Picture 1 is a very close crop of a 2D anime frame: the upper face of an old woman seen from the front, head bowed (forehead lines, a red bindi, two eyebrows, both eyes with lowered upper lids looking down, the nose bridge, cheeks with small freckles, grey hair strands at the left). Change ONLY the two EYES (upper eyelids, irises, lashes). Every other pixel stays identical: framing, size, both eyebrows, the bindi, forehead lines, nose, cheeks, freckles, wrinkles at the eye corners, every hair strand, skin colours and shading. Nothing moves or turns; do not show more of the face. THE CHANGE: she has LIFTED her eyes from what she carries and looks away to picture LEFT: both upper eyelids are raised so the eyes are open (a tired old woman's eyes, not wide); both brown irises with dark pupils are fully visible and sit at the picture-LEFT side of each eye, looking toward picture left and a little down, at a place on the floor a few metres to her right; a little white shows at the picture-right of each iris. Realistic eye size; each eye stays in exactly the same place and is no wider than before. Eyes dry: no tears, no wet shine, no white marks. Same flat TV-anime cel drawing with clean ink lines. No text."
+  },
+  {
+   "id": "SINK02-S1",
+   "aspect": "16:9",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/cuts/S1-02/B02.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-A-face.png",
+    "projects/film-01-do-thaliyan/prod/look/AMMA-colour-sheet.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/cuts/S1-02/sink-S1.png",
+   "prompt": "Edit picture 1 in place: one animation frame a moment later. Picture 1: an old woman (the woman of image 3, her model sheet; drawn in the cel style of image 2) stands in a doorway at night carrying two plates of food, seen from a low camera. Keep the background of picture 1 EXACTLY: the wall, the bulb, the door frame, the dark doorway, same framing, nothing moves. Redraw ONLY the woman, the SAME person in the SAME clothes: same face, same grey-black hair with its loose strands, same maroon blouse, the same off-white saree with the same small red flowers and the same ONE wide red flower border band over her LEFT shoulder (picture right), same green bangles, same plates. THE ACTION: she is sinking down toward the floor to set the plates down on the mats, which lie on the floor to the lower LEFT of the picture, in front of her. THIS FRAME: She has just begun to lower herself: knees starting to bend (below the picture), body leaning forward a little. The top of her hair is now about ONE EIGHTH of the way down from the top edge of the picture (a little lower than in image 1); her head tips further down. Her arms lower the two plates a little: the plates are now half cut by the bottom edge of the picture, only their far halves and the food showing. Her eyes look DOWN to the lower left at the floor where the plates will go; lids lowered, irises just visible; brows level, mouth closed. The space where her head was is the plain dark doorway again. Exactly two arms and two hands, each joined to its shoulder. Eyes dry: no tears, no wet streaks, no white or pale marks on the cheeks. Same flat TV-anime cel drawing with clean ink outlines, same colours and light. No steam, no moths, no text."
+  },
+  {
+   "id": "SINK02-S2",
+   "aspect": "16:9",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/cuts/S1-02/B02.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-A-face.png",
+    "projects/film-01-do-thaliyan/prod/look/AMMA-colour-sheet.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/cuts/S1-02/sink-S2.png",
+   "prompt": "Edit picture 1 in place: one animation frame a moment later. Picture 1: an old woman (the woman of image 3, her model sheet; drawn in the cel style of image 2) stands in a doorway at night carrying two plates of food, seen from a low camera. Keep the background of picture 1 EXACTLY: the wall, the bulb, the door frame, the dark doorway, same framing, nothing moves. Redraw ONLY the woman, the SAME person in the SAME clothes: same face, same grey-black hair with its loose strands, same maroon blouse, the same off-white saree with the same small red flowers and the same ONE wide red flower border band over her LEFT shoulder (picture right), same green bangles, same plates. THE ACTION: she is sinking down toward the floor to set the plates down on the mats, which lie on the floor to the lower LEFT of the picture, in front of her. THIS FRAME: She is going down: knees bent (below the picture), her back bending forward toward us. The top of her hair is now about ONE QUARTER of the way down from the top edge of the picture; her head and shoulders are a little LARGER than in image 1 (she leans toward the camera) and a little further to picture LEFT. Her arms reach down and forward: both forearms run down out of the bottom edge; the plates are below the picture, only the tops of the rice mounds, or nothing of the plates, showing at the bottom edge. Her eyes look DOWN to the lower left at the floor where the plates will go; lids lowered, irises just visible; brows level, mouth closed. The space where her head was is the plain dark doorway again. Exactly two arms and two hands, each joined to its shoulder. Eyes dry: no tears, no wet streaks, no white or pale marks on the cheeks. Same flat TV-anime cel drawing with clean ink outlines, same colours and light. No steam, no moths, no text."
+  },
+  {
+   "id": "SINK02-S3",
+   "aspect": "16:9",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/cuts/S1-02/B02.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-A-face.png",
+    "projects/film-01-do-thaliyan/prod/look/AMMA-colour-sheet.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/cuts/S1-02/sink-S3.png",
+   "prompt": "Edit picture 1 in place: one animation frame a moment later. Picture 1: an old woman (the woman of image 3, her model sheet; drawn in the cel style of image 2) stands in a doorway at night carrying two plates of food, seen from a low camera. Keep the background of picture 1 EXACTLY: the wall, the bulb, the door frame, the dark doorway, same framing, nothing moves. Redraw ONLY the woman, the SAME person in the SAME clothes: same face, same grey-black hair with its loose strands, same maroon blouse, the same off-white saree with the same small red flowers and the same ONE wide red flower border band over her LEFT shoulder (picture right), same green bangles, same plates. THE ACTION: she is sinking down toward the floor to set the plates down on the mats, which lie on the floor to the lower LEFT of the picture, in front of her. THIS FRAME: She is halfway down into a squat, bending well forward toward us. The top of her hair is now about THREE EIGHTHS of the way down from the top edge of the picture; her head and shoulders are clearly LARGER than in image 1 and further to picture LEFT; we look more onto the top of her bowed head, her hair parting and bun showing, her face tilted down. Her shoulders are near the bottom edge; her arms go straight down out of the picture; no plates in the picture. Her eyes look DOWN to the lower left at the floor where the plates will go; lids lowered, irises just visible; brows level, mouth closed. The space where her head was is the plain dark doorway again. Exactly two arms and two hands, each joined to its shoulder. Eyes dry: no tears, no wet streaks, no white or pale marks on the cheeks. Same flat TV-anime cel drawing with clean ink outlines, same colours and light. No steam, no moths, no text."
+  },
+  {
+   "id": "SINK02-S4",
+   "aspect": "16:9",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/cuts/S1-02/B02.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-A-face.png",
+    "projects/film-01-do-thaliyan/prod/look/AMMA-colour-sheet.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/cuts/S1-02/sink-S4.png",
+   "prompt": "Edit picture 1 in place: one animation frame a moment later. Picture 1: an old woman (the woman of image 3, her model sheet; drawn in the cel style of image 2) stands in a doorway at night carrying two plates of food, seen from a low camera. Keep the background of picture 1 EXACTLY: the wall, the bulb, the door frame, the dark doorway, same framing, nothing moves. Redraw ONLY the woman, the SAME person in the SAME clothes: same face, same grey-black hair with its loose strands, same maroon blouse, the same off-white saree with the same small red flowers and the same ONE wide red flower border band over her LEFT shoulder (picture right), same green bangles, same plates. THE ACTION: she is sinking down toward the floor to set the plates down on the mats, which lie on the floor to the lower LEFT of the picture, in front of her. THIS FRAME: She is almost squatting, bent forward low toward us. The top of her hair is now about HALF way down the picture; only her bowed head, the top of her back and her shoulders are in the picture, large and near the bottom edge, further to picture LEFT than in image 1; we see the top of her head, the grey hair parting and the bun behind, her forehead, lowered brows and nose from above. Arms and plates are below the picture. Her eyes look DOWN to the lower left at the floor where the plates will go; lids lowered, irises just visible; brows level, mouth closed. The space where her head was is the plain dark doorway again. Exactly two arms and two hands, each joined to its shoulder. Eyes dry: no tears, no wet streaks, no white or pale marks on the cheeks. Same flat TV-anime cel drawing with clean ink outlines, same colours and light. No steam, no moths, no text."
+  },
+  {
+   "id": "P18a-turn",
+   "aspect": "16:9",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/cuts/S1-18a/P18a.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-A-face.png",
+    "projects/film-01-do-thaliyan/prod/look/AMMA-colour-sheet.png",
+    "projects/film-01-do-thaliyan/board/frames-ek/S1-18-P2.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/cuts/S1-18a/P18a-turn.png",
+   "prompt": "Edit picture 1 in place: the same shot a second later. Picture 1: an old woman (the woman of image 3, her model sheet; cel style of image 2) stands in an open doorway at night with her back to us, a plate of food on her left hand at the picture left. Change ONLY her HEAD, NECK and SHOULDERS; every other pixel stays identical: the wall, bulb, door frame, room, floor, mat, her hips, legs, feet, the hanging saree below her waist, her left forearm, left hand and the plate with its food (the plate stays level, in exactly the same place). THE CHANGE (as in the greyscale storyboard panel, image 4: use it ONLY for the pose of head and shoulders): she has turned her head and shoulders a QUARTER TURN to her own LEFT, toward picture LEFT, to look back. Her head is now in LEFT PROFILE: we see the side of her face facing picture left (forehead with the red bindi's edge, brow, one eye, nose, closed mouth, chin, her ear), the bun now at the picture-RIGHT side of her head. Her shoulders have turned with it about a quarter: the picture-left shoulder has swung back toward us and the picture-right shoulder away, so we see a little of her left side, the maroon blouse sleeve and her upper left arm, the saree pallu still over her left shoulder with the same red flower border band. Her head is the same size and at the same height as in picture 1. FACE: head tilted down, eyes lowered, looking DOWN to the lower LEFT at something on the floor outside (beyond the left edge), upper lid lowered with the brown iris visible; the inner end of the brow raised a little; mouth closed, corners down. A quiet look back, no drama. Exactly two arms and two hands, each joined to its shoulder. Eyes dry: no tears, no wet streaks, no white or pale marks on the cheeks. Same flat TV-anime cel drawing with clean ink outlines, same colours and light. No steam, no moths, no text."
+  },
+  {
+   "id": "LEAF01-L1",
+   "aspect": "16:9",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/cuts/S1-01/K01.png",
+    "projects/film-01-do-thaliyan/prod/cuts/g2/plates/ref-door-closed.png",
+    "projects/film-01-do-thaliyan/prod/look/AMMA-colour-sheet.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/cuts/S1-01/leaf-L1.png",
+   "prompt": "Edit picture 1 in place: one animation frame of a door swinging open. Picture 1: the front of a village house at night; in the open doorway at the right an old woman (the woman of image 3) stands still holding two plates. Keep EVERYTHING of picture 1 exactly: wall, bulb, mats, brass pot, floor, the door frame, the dim room, the woman, her pose, her clothes and the plates, same framing. ADD ONLY ONE THING: the old wooden DOOR LEAF, partly open. Image 2 shows this same door closed: weathered grey-green vertical planks, one horizontal rail across the middle, an iron ring handle at the picture-left end of the rail. The door is hinged on the picture-RIGHT side of the frame and swings INWARD, into the room. In this frame it is open about 20 degrees: its outside face is seen at an angle and covers the picture-RIGHT 94 percent of the doorway width, from the right side of the frame to the door's free vertical edge. Because the free edge is deeper inside the room than the hinge edge, the door's top edge slopes slightly DOWN toward the free edge and its bottom edge slopes slightly UP toward the free edge, and the planks look narrower toward the free edge. The door is IN FRONT of the woman and hides whatever part of her and of the plates is behind it. The door has only just started to open: a narrow dark gap, about one sixteenth of the doorway width, shows at the picture-LEFT edge of the doorway between the frame and the door's free edge; through it only a thin strip of the dim room. The woman is almost completely hidden behind the door. The door's face is lit warm by the bulb from the upper left, a little dimmer than the frame; the wedge of warm light on the cement floor in front of the sill lies only in front of the open gap. The door does not come out over the verandah floor. No new person, no hands on the door, no steam, no moths, no text."
+  },
+  {
+   "id": "LEAF01-L2",
+   "aspect": "16:9",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/cuts/S1-01/K01.png",
+    "projects/film-01-do-thaliyan/prod/cuts/g2/plates/ref-door-closed.png",
+    "projects/film-01-do-thaliyan/prod/look/AMMA-colour-sheet.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/cuts/S1-01/leaf-L2.png",
+   "prompt": "Edit picture 1 in place: one animation frame of a door swinging open. Picture 1: the front of a village house at night; in the open doorway at the right an old woman (the woman of image 3) stands still holding two plates. Keep EVERYTHING of picture 1 exactly: wall, bulb, mats, brass pot, floor, the door frame, the dim room, the woman, her pose, her clothes and the plates, same framing. ADD ONLY ONE THING: the old wooden DOOR LEAF, partly open. Image 2 shows this same door closed: weathered grey-green vertical planks, one horizontal rail across the middle, an iron ring handle at the picture-left end of the rail. The door is hinged on the picture-RIGHT side of the frame and swings INWARD, into the room. In this frame it is open about 40 degrees: its outside face is seen at an angle and covers the picture-RIGHT 78 percent of the doorway width, from the right side of the frame to the door's free vertical edge. Because the free edge is deeper inside the room than the hinge edge, the door's top edge slopes slightly DOWN toward the free edge and its bottom edge slopes slightly UP toward the free edge, and the planks look narrower toward the free edge. The door is IN FRONT of the woman and hides whatever part of her and of the plates is behind it. Through the open gap at the picture left (about one fifth of the doorway width) we see the dim room and the picture-left edge of the woman: the picture-left plate on her hand and her arm; the rest of her is hidden behind the door. The door's face is lit warm by the bulb from the upper left, a little dimmer than the frame; the wedge of warm light on the cement floor in front of the sill lies only in front of the open gap. The door does not come out over the verandah floor. No new person, no hands on the door, no steam, no moths, no text."
+  },
+  {
+   "id": "LEAF01-L3",
+   "aspect": "16:9",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/cuts/S1-01/K01.png",
+    "projects/film-01-do-thaliyan/prod/cuts/g2/plates/ref-door-closed.png",
+    "projects/film-01-do-thaliyan/prod/look/AMMA-colour-sheet.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/cuts/S1-01/leaf-L3.png",
+   "prompt": "Edit picture 1 in place: one animation frame of a door swinging open. Picture 1: the front of a village house at night; in the open doorway at the right an old woman (the woman of image 3) stands still holding two plates. Keep EVERYTHING of picture 1 exactly: wall, bulb, mats, brass pot, floor, the door frame, the dim room, the woman, her pose, her clothes and the plates, same framing. ADD ONLY ONE THING: the old wooden DOOR LEAF, partly open. Image 2 shows this same door closed: weathered grey-green vertical planks, one horizontal rail across the middle, an iron ring handle at the picture-left end of the rail. The door is hinged on the picture-RIGHT side of the frame and swings INWARD, into the room. In this frame it is open about 56 degrees: its outside face is seen at an angle and covers the picture-RIGHT 57 percent of the doorway width, from the right side of the frame to the door's free vertical edge. Because the free edge is deeper inside the room than the hinge edge, the door's top edge slopes slightly DOWN toward the free edge and its bottom edge slopes slightly UP toward the free edge, and the planks look narrower toward the free edge. The door is IN FRONT of the woman and hides whatever part of her and of the plates is behind it. Through the open gap at the picture left (a bit under half of the doorway width) we see the picture-left plate, her arm and about half of her body and head; the rest of her is hidden behind the door. The door's face is lit warm by the bulb from the upper left, a little dimmer than the frame; the wedge of warm light on the cement floor in front of the sill lies only in front of the open gap. The door does not come out over the verandah floor. No new person, no hands on the door, no steam, no moths, no text."
+  },
+  {
+   "id": "LEAF01-L4",
+   "aspect": "16:9",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/cuts/S1-01/K01.png",
+    "projects/film-01-do-thaliyan/prod/cuts/g2/plates/ref-door-closed.png",
+    "projects/film-01-do-thaliyan/prod/look/AMMA-colour-sheet.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/cuts/S1-01/leaf-L4.png",
+   "prompt": "Edit picture 1 in place: one animation frame of a door swinging open. Picture 1: the front of a village house at night; in the open doorway at the right an old woman (the woman of image 3) stands still holding two plates. Keep EVERYTHING of picture 1 exactly: wall, bulb, mats, brass pot, floor, the door frame, the dim room, the woman, her pose, her clothes and the plates, same framing. ADD ONLY ONE THING: the old wooden DOOR LEAF, partly open. Image 2 shows this same door closed: weathered grey-green vertical planks, one horizontal rail across the middle, an iron ring handle at the picture-left end of the rail. The door is hinged on the picture-RIGHT side of the frame and swings INWARD, into the room. In this frame it is open about 68 degrees: its outside face is seen at an angle and covers the picture-RIGHT 38 percent of the doorway width, from the right side of the frame to the door's free vertical edge. Because the free edge is deeper inside the room than the hinge edge, the door's top edge slopes slightly DOWN toward the free edge and its bottom edge slopes slightly UP toward the free edge, and the planks look narrower toward the free edge. The door is IN FRONT of the woman and hides whatever part of her and of the plates is behind it. The open part (the picture-left three fifths of the doorway) shows the woman's head and most of her body and the picture-left plate; the door hides her picture-right arm and the picture-right plate. The door's face is lit warm by the bulb from the upper left, a little dimmer than the frame; the wedge of warm light on the cement floor in front of the sill lies only in front of the open gap. The door does not come out over the verandah floor. No new person, no hands on the door, no steam, no moths, no text."
+  },
+  {
+   "id": "LEAF01-L5",
+   "aspect": "16:9",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/cuts/S1-01/K01.png",
+    "projects/film-01-do-thaliyan/prod/cuts/g2/plates/ref-door-closed.png",
+    "projects/film-01-do-thaliyan/prod/look/AMMA-colour-sheet.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/prod/cuts/S1-01/leaf-L5.png",
+   "prompt": "Edit picture 1 in place: one animation frame of a door swinging open. Picture 1: the front of a village house at night; in the open doorway at the right an old woman (the woman of image 3) stands still holding two plates. Keep EVERYTHING of picture 1 exactly: wall, bulb, mats, brass pot, floor, the door frame, the dim room, the woman, her pose, her clothes and the plates, same framing. ADD ONLY ONE THING: the old wooden DOOR LEAF, partly open. Image 2 shows this same door closed: weathered grey-green vertical planks, one horizontal rail across the middle, an iron ring handle at the picture-left end of the rail. The door is hinged on the picture-RIGHT side of the frame and swings INWARD, into the room. In this frame it is open about 78 degrees: its outside face is seen at an angle and covers the picture-RIGHT 20 percent of the doorway width, from the right side of the frame to the door's free vertical edge. Because the free edge is deeper inside the room than the hinge edge, the door's top edge slopes slightly DOWN toward the free edge and its bottom edge slopes slightly UP toward the free edge, and the planks look narrower toward the free edge. The door is IN FRONT of the woman and hides whatever part of her and of the plates is behind it. The door is almost fully open: only a narrow, strongly foreshortened strip of the door's outside face remains at the picture-RIGHT side of the doorway, covering about one fifth of the doorway width; it hides only the outer part of the picture-right plate. The door's face is lit warm by the bulb from the upper left, a little dimmer than the frame; the wedge of warm light on the cement floor in front of the sill lies only in front of the open gap. The door does not come out over the verandah floor. No new person, no hands on the door, no steam, no moths, no text."
+  }
+ ]
+}

@@ -105,8 +105,8 @@ figure{margin:0;width:380px;max-width:100%}figcaption{font-size:14px;color:var(-
 #lb button{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.15);color:#fff;border:none;font-size:30px;width:52px;height:72px;border-radius:8px;cursor:pointer}
 #lb .pv{left:12px}#lb .nx{right:12px}#lb .x{top:12px;right:12px;transform:none;width:48px;height:48px;font-size:26px}
 .bar{position:sticky;top:0;z-index:20;background:var(--bg);padding:10px 0;margin:0 0 12px;border-bottom:1px solid var(--rule)}
-.tl{display:flex;gap:3px;height:38px}.tl a{display:flex;flex-direction:column;justify-content:center;min-width:0;overflow:hidden;background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:0 6px;color:var(--fg);text-decoration:none;font-size:12px;line-height:1.2;white-space:nowrap}
-.tl a:hover{border-color:var(--acc)}.tl a b{font-size:12px}.tl a span{color:var(--mut);font-size:11px}.tl a.talk{border-bottom:3px solid var(--dlg)}
+.tl{display:flex;gap:4px;height:48px;overflow-x:auto;scrollbar-width:thin}.tl a{display:flex;flex-direction:column;justify-content:center;align-items:center;min-width:64px;flex-shrink:0;overflow:hidden;background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:0 6px;color:var(--fg);text-decoration:none;font-size:12px;line-height:1.2;white-space:nowrap}
+.tl a:hover{border-color:var(--acc)}.tl a b{font-size:13px}.tl a span{color:var(--mut);font-size:11px}.tl a.talk{border-bottom:3px solid var(--dlg)}
 .stabs{display:flex;gap:6px;flex-wrap:wrap}.stab{flex:1 1 140px;text-align:left;background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:6px 10px;cursor:pointer;color:var(--fg);font:inherit}.stab b{display:block;font-size:14px}.stab span{font-size:12px;color:var(--mut)}.stab.on{border-color:var(--acc);box-shadow:inset 0 -3px 0 var(--acc)}
 .scene h2{font-size:20px;margin:6px 0 8px}.scene .tl{position:sticky;top:var(--barh,150px);z-index:15;background:var(--bg);padding:6px 0;margin-bottom:10px}
 .top{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:0 0 8px}.top h1{margin:0}
@@ -155,6 +155,30 @@ def scene_key(c):
     return int(m.group(1)) if m else 0
 
 
+def md_html(md):
+    """Tiny markdown: # headings, - bullets (with wrapped lines), paragraphs, **bold**."""
+    out, para, items = [], [], []
+    b = lambda x: re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", E(x))
+    def flush():
+        if para: out.append(f"<p>{b(' '.join(para))}</p>"); para.clear()
+        if items: out.append("<ul>" + "".join(f"<li>{b(i)}</li>" for i in items) + "</ul>"); items.clear()
+    for line in md.splitlines():
+        st = line.strip()
+        if not st: flush(); continue
+        if st.startswith("#"):
+            flush(); lvl = min(len(st) - len(st.lstrip("#")), 3) + 1
+            out.append(f"<h{lvl}>{b(st.lstrip('#').strip())}</h{lvl}>")
+        elif st.startswith("- "):
+            if para: flush()
+            items.append(st[2:])
+        elif items and line.startswith("  "):
+            items[-1] += " " + st
+        else:
+            para.append(st)
+    flush()
+    return '<div class="storytxt">' + "".join(out) + "</div>"
+
+
 def build(board):
     k = json.loads((board / "konte.json").read_text())
     names = k.get("scene_names", {})
@@ -182,13 +206,17 @@ def build(board):
                          f'{sec("act", "Action", c.get("action", ""))}{sec("cam", "Camera", c.get("camera", ""))}'
                          f'{sec("snd", "Sound", c.get("sound", ""))}</div></article>')
             talk = "talk" if c.get("dialogue") else ""
-            tl.append(f'<a class="{talk}" href="#{E(aid)}" style="flex:{max(c["secs"], 0.6):.2f} 1 0" title="{E(c["id"])}: {c["secs"]:.1f} s">'
+            tl.append(f'<a class="{talk}" href="#{E(aid)}" style="flex:0 0 {max(c["secs"] * 22, 64):.0f}px" title="{E(c["id"])}: {c["secs"]:.1f} s">'
                       f'<b>{E(c["id"])}</b><span>{c["secs"]:.1f} s</span></a>')
             t += c["secs"]
         dur = t - start
         tabs.append(f'<button class="stab" data-s="{n}"><b>{E(name)}</b><span>{len(cuts)} cuts · {dur:.1f} s · from {start:.1f} s</span></button>')
         secs_html.append(f'<section class="scene" data-s="{n}"><h2>{E(name)}</h2><nav class="tl">{"".join(tl)}</nav>'
                          f'<div class="sheet">{"".join(cards)}</div></section>')
+    if k.get("story"):  # a Story tab: a short markdown file, path relative to the board folder (Sourabh 2026-11-12)
+        md = (board / k["story"]).read_text()
+        tabs.insert(0, '<button class="stab" data-s="story"><b>Story</b><span>the whole story in short</span></button>')
+        secs_html.insert(0, f'<section class="scene story" data-s="story">{md_html(md)}</section>')
     legend = ('<div class="legend"><span><span class="key" style="background:var(--dlg)"></span>Dialogue</span>'
               '<span><span class="key" style="background:var(--act)"></span>Action</span>'
               '<span><span class="key" style="background:var(--mov)"></span>Camera</span>'
@@ -201,10 +229,10 @@ function pick(n){T.forEach(b=>b.classList.toggle('on',b.dataset.s==n));S.forEach
 try{localStorage.setItem('ek-scene',n)}catch(e){};window.scrollTo(0,0)}
 T.forEach(b=>b.onclick=()=>pick(b.dataset.s));
 let h=location.hash.match(/c-S(\\d+)/),st=null;try{st=localStorage.getItem('ek-scene')}catch(e){}
-pick(h?h[1]:(st&&T.some(b=>b.dataset.s==st)?st:T[0].dataset.s));
+pick(h?h[1]:(st&&T.some(b=>b.dataset.s==st)?st:(T.find(b=>b.dataset.s!='story')||T[0]).dataset.s));
 </script>"""
     page = (f'<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-            f'<title>{E(k["title"])}</title><style>{CSS}</style><main>'
+            f'<title>{E(k["title"])}</title><style>{CSS}.storytxt{{max-width:760px;margin:24px auto;font-size:17px;line-height:1.6}}.storytxt li{{margin:6px 0}}</style><main>'
             f'<div class="bar"><div class="top"><h1>{E(k["title"])}</h1><span class="sum">{len(k["cuts"])} cuts · {t:.1f} s</span></div>'
             f'{legend}<div class="stabs">{"".join(tabs)}</div></div>'
             f'{HELP}{"".join(secs_html)}</main>' + tabjs + LB)

@@ -1,0 +1,20 @@
+"""G3 wave 3: drawn in-betweens (two keys attached, the model draws the frame between them on the same plate)."""
+import json
+P='projects/film-01-do-thaliyan/'; LA=P+'prod/look/LOOK-A-face.png'; C=P+'prod/cuts/'
+def ib(what, frac, extra=''):
+    return ("ANIMATION IN-BETWEEN for a Japanese 2D TV anime film (flat cel figure as in the style of image 3, on a painted night background). Images 1 and 2 are two key frames of the same shot with the same camera: the painted background is identical in both. "+what+" Draw the in-between frame, traced on the pegbar: the whole background stays identical in every pixel, and everything that is the same in images 1 and 2 stays exactly the same, at the same place and size, same colours, same ink line, same light. The moving part is drawn "+frac+" of the way from its pose in image 1 to its pose in image 2, as one clean solid drawing (no ghost, no blur, no double outline, no speed lines)."+extra+" No painted steam, breath, mist or dust. No text.")
+DOG="Between them only the DOG's head, neck and shoulders move; its body, hind legs, tail and front legs stay still. "
+HND="Between them only the man's HAND and forearm move (one right hand, five fingers, the back of the hand toward us, the thumb on the side nearest us); the steel plate, the food, the brass pot, the mat and the post do not change. "
+G=" A gentle, tired, careful hand: no claw, no tension."
+d=C+'S1-12/DOG-%s.png'; h=C+'S1-23-24/HAND-%s.png'
+jobs=[
+ {"id":"DOG-B1","out":d%'B1',"refs":[d%'K0',d%'B2',LA],"prompt":ib(DOG+"In image 1 the dog looks away down the lane with its mouth closed; in image 2 it barks with its neck stretched up and its head in profile.","HALF"," In this in-between the head has turned half way toward profile and risen half way, the neck half stretched, the mouth just starting to open, both ears still up.")},
+ {"id":"DOG-S1","out":d%'S1',"refs":[d%'K0',d%'S3',LA],"prompt":ib(DOG+"In image 1 the dog's head is up, looking away down the lane; in image 2 the head lies on its front legs.","ONE THIRD"," In this in-between the head is still high but has started to sink and to turn its muzzle toward the picture left, the neck bending forward, ears still up.")},
+ {"id":"DOG-S2","out":d%'S2',"refs":[d%'K0',d%'S3',LA],"prompt":ib(DOG+"In image 1 the dog's head is up, looking away down the lane; in image 2 the head lies on its front legs.","TWO THIRDS"," In this in-between the head is low, the chin a hand above the front legs and not yet touching them, the muzzle pointing to picture left, the ears starting to fold back, the eye open.")},
+ {"id":"HAND-IBA","out":h%'IBA',"refs":[h%'K2',h%'DIP',LA],"prompt":ib(HND+"In image 1 the open hand is in the air just above the mat, short of the plate; in image 2 it has come down so the fingertips rest on the mat beside the plate rim.","HALF",G)},
+ {"id":"HAND-IBB","out":h%'IBB',"refs":[h%'DIP',h%'K3',LA],"prompt":ib(HND+"In image 1 the fingertips rest on the mat beside the plate rim; in image 2 the tips of the index and middle fingers rest on top of the plate rim.","HALF",G)},
+ {"id":"HAND-IBC","out":h%'IBC',"refs":[h%'K3',h%'K4',LA],"prompt":ib(HND+"In image 1 two fingertips rest on the plate rim; in image 2 the thumb and the first two fingers pinch and lift the near edge of the top roti. The edge of the top roti moves only with the fingers.","ONE THIRD",G+" In this in-between the fingers have left the rim and are reaching over it toward the roti edge, the wrist starting to rise, the thumb starting to come under; the roti is still flat and untouched.")},
+ {"id":"HAND-IBD","out":h%'IBD',"refs":[h%'K3',h%'K4',LA],"prompt":ib(HND+"In image 1 two fingertips rest on the plate rim; in image 2 the thumb and the first two fingers pinch and lift the near edge of the top roti. The edge of the top roti moves only with the fingers.","TWO THIRDS",G+" In this in-between the fingertips are on the near edge of the top roti and the thumb touches it from below, the wrist raised most of the way; the roti edge is just starting to lift.")},
+]
+for j in jobs: j["aspect"]="16:9"
+json.dump({"jobs":jobs},open('prod/cuts/jobs-g3-3.json','w'),indent=1); print(len(jobs))

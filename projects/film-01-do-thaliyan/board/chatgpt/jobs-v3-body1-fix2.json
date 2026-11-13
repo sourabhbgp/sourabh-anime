@@ -1,0 +1,22 @@
+{
+ "jobs": [
+  {
+   "id": "S1-03-P1-fix2",
+   "aspect": "16:9",
+   "refs": [
+    "projects/film-01-do-thaliyan/board/frames-ek/S1-03-P1.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/board/chatgpt/v3-S1-03-P1-fix2.png",
+   "prompt": "Edit the attached picture. Keep the camera, mats, lota, the first plate, light, steam, her bun, shoulder, saree and the style (Japanese 2D anime storyboard, greyscale) the same. She has exactly TWO hands, one plate in each. Remove the second plate from her body: nothing rests on her shoulder, chest or lap. Her UPPER arm alone lowers the first plate onto the right mat, one hand under its rim. Her LOWER arm comes out of her body at the right edge and holds the second full steaming plate level, low over the bare floor just below her knee near the bottom right, fully seen, a hand under it. No text."
+  },
+  {
+   "id": "S1-03-P2-fix2",
+   "aspect": "16:9",
+   "refs": [
+    "projects/film-01-do-thaliyan/board/frames-ek/S1-03-P2.png"
+   ],
+   "out": "projects/film-01-do-thaliyan/board/chatgpt/v3-S1-03-P2-fix2.png",
+   "prompt": "Edit the attached picture. Keep the camera, mats, lota, the first plate, light, steam, her bun, shoulder, saree and the style (Japanese 2D anime storyboard, greyscale) the same. She has exactly TWO hands, one plate in each. Remove the second plate from her body: nothing rests on her shoulder, chest or lap. The first plate now sits on the right mat where it is. Her UPPER hand has just let go of it and lifts a little above it. Her LOWER arm comes out of her body at the right edge and holds the second full steaming plate level, low over the bare floor just below her knee near the bottom right, fully seen, a hand under it. No text."
+  }
+ ]
+}

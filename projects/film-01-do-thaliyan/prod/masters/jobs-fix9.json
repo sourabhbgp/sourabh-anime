@@ -1,0 +1,14 @@
+{
+ "jobs": [
+  {
+   "id": "POV-M",
+   "aspect": "16:9",
+   "out": "projects/film-01-do-thaliyan/prod/masters/fix-r2/POV-M.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/masters/POV-N.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-B-morning.png"
+   ],
+   "prompt": "In-place edit of the FIRST attached picture (a night set master): keep the SAME drawing, camera, framing, set and every object exactly in place, same pixel positions; change ONLY the light to early morning in the paint style of the SECOND attached picture (pale low sun, cool shadows warming, dew, soft painted depth haze; the bulb by the door still on but weak; no mist bands) and the STATE below. No people, hands or animals, no steam, moths or dust, no text. STATE: The lane and the gap in pale early morning, soft painted depth haze. The woven mat in the lower right corner keeps exactly its shape and its bound edges; the post stays on bare cement. The steel plate stays exactly where it is but is now EMPTY, clean and wiped: no food, no bowl. The brass lota has been moved: it now stands EMPTY on the woven mat to the picture LEFT of the plate (the lane side), touching the plate's left rim, its whole base on the mat. Where the lota stands in the first picture (on the mat behind the plate, by the wall) there is no lota any more, only bare woven mat. Exactly ONE lota and ONE plate. Steel plate, brass lota."
+  }
+ ]
+}

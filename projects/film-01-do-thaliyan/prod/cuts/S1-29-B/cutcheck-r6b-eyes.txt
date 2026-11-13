@@ -1,0 +1,17 @@
+PASS format               1920x1080, 24 fps, 84 frames decoded (header says 84)
+PASS length               84 frames = 3.500 s, plan 84
+PASS black                black frames: none
+PASS flash                one-frame luma spikes: none (largest luma step in the cut 0.9)
+PASS duplicate            step ratio min 0.98 at f1 (picture moves)
+PASS dropped              step ratio max 1.02 at f39
+PASS planned swaps        planned 3, 7, 11, 15, 18, 22, 26, 30, 34, 36, 39, 41, 45, 47, 56, 60, 64, 74, 80; seen in the whole picture (400 px up) 3, 7, 11, 15, 18, 22, 26, 30, 34, 36, 39, 41, 45, 47, 56, 60, 64, 68, 74, 80; figure swaps, changed px near the figure / floor for its size: f47 2994/164; f56 1030/169; f60 2407/175; f64 3700/178; f74 667/182; f80 540/184
+PASS matte                amma:base holes 0 straight 29 cut 0; amma:sA holes 0 straight 34 cut 0; amma:sB holes 0 straight 34 cut 0; amma:t1e holes 0 straight 18 cut 0; amma:t2e holes 0 straight 18 cut 0
+PASS registration         shift of the held line art at swaps beyond the camera move, px at 960 wide, and confidence (limit 1.0 px at r 0.30 up): f56 0.0 px r0.90; f60 0.7 px r0.86; f64 0.6 px r0.80; f74 0.2 px r0.78; f80 0.1 px r0.89
+PASS one base             swaps where the two drawings share no line art (r under 0.30), so the new one is not an edit of the base: none
+PASS centroid             gross backstop, judged where r is under 0.30: figure centroid jump / figure diagonal (limit 0.12): f56 0.007; f60 0.002; f64 0.002; f74 0.003; f80 0.001
+PASS scale                gross backstop, judged where r is under 0.30: figure area ratio (limit 1.35): f56 1.02; f60 1.03; f64 1.02; f74 1.01; f80 1.00
+PASS tone step            median colour step of the held figure at swaps (limit 4.0): f56 1.0; f60 0.0; f64 1.0; f74 0.0; f80 0.0
+PASS held slide           a figure layer carried as a whole by over 1.5 px (at 960 wide) in one frame with its drawing held; a step is a part edit, not a slide: none
+FAIL print                every swap of any layer with the character on screen before and after: shift and confidence of its held line art (limit 1.0 px, r 0.30 up): f22 13.3 px r0.25; f26 8.9 px r0.35; f30 0.8 px r0.40; f34 3.5 px r0.76; f36 11.9 px r0.18; f39 0.9 px r0.52; f41 3.4 px r0.78; f45 4.8 px r0.72; f47 0.5 px r0.73; f56 0.0 px r0.90; f60 0.7 px r0.86; f64 0.6 px r0.80; f74 0.2 px r0.78; f80 0.1 px r0.89; amma looked for outside its layer (share found, there from 0.60): f2 0.18, f3 0.21, f6 0.21, f7 0.32, f10 0.32, f11 0.43, f14 0.43, f15 0.53, f17 0.53, f18 0.63, f21 0.63, f22 0.80, f25 0.80, f26 0.79, f29 0.79, f30 0.86, f33 0.86, f34 0.85, f35 0.85, f36 0.87, f38 0.87, f39 0.95, f40 0.95, f41 0.95, f44 0.95, f45 0.95, f46 0.95. New prints at f22, 26, 34, 36, 41, 45: 7 prints in 27 frames | frames 22, 26, 34, 36, 41, 45
+PASS plate outside mattes px unlike the plate away from every layer, kit zone, travelling multiply layers measured under (limit 150): f0 0; f42 0; f47 0; f56 0; f60 0; f64 0; f74 0; f80 0; f83 0
+S1-29.mp4: FAIL

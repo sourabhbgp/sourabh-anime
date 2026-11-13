@@ -1,0 +1,371 @@
+{
+ "frames": 1764,
+ "plan_frames": 1764,
+ "cuts": [
+  {
+   "cut": "S1-01",
+   "plan_s": 0.0,
+   "plan_f": 0,
+   "measured_f": 0,
+   "measured_s": 0.0,
+   "match_diff": 0.1,
+   "kind": "hard"
+  },
+  {
+   "cut": "S1-02",
+   "plan_s": 3.0,
+   "plan_f": 72,
+   "measured_f": 72,
+   "measured_s": 3.0,
+   "match_diff": 0.06,
+   "kind": "hard"
+  },
+  {
+   "cut": "S1-03",
+   "plan_s": 6.5,
+   "plan_f": 156,
+   "measured_f": 156,
+   "measured_s": 6.5,
+   "match_diff": 0.06,
+   "kind": "hard"
+  },
+  {
+   "cut": "S1-04",
+   "plan_s": 10.5,
+   "plan_f": 252,
+   "measured_f": 252,
+   "measured_s": 10.5,
+   "match_diff": 0.07,
+   "kind": "hard"
+  },
+  {
+   "cut": "S1-05",
+   "plan_s": 14.0,
+   "plan_f": 336,
+   "measured_f": 336,
+   "measured_s": 14.0,
+   "match_diff": 0.07,
+   "kind": "hard"
+  },
+  {
+   "cut": "S1-06",
+   "plan_s": 16.5,
+   "plan_f": 396,
+   "measured_f": 396,
+   "measured_s": 16.5,
+   "match_diff": 0.07,
+   "kind": "hard"
+  },
+  {
+   "cut": "S1-08",
+   "plan_s": 21.0,
+   "plan_f": 504,
+   "measured_f": 504,
+   "measured_s": 21.0,
+   "match_diff": 0.05,
+   "kind": "hard"
+  },
+  {
+   "cut": "S1-09",
+   "plan_s": 23.0,
+   "plan_f": 552,
+   "measured_f": 552,
+   "measured_s": 23.0,
+   "match_diff": 0.07,
+   "kind": "hard"
+  },
+  {
+   "cut": "S1-10",
+   "plan_s": 25.6,
+   "plan_f": 614,
+   "measured_f": 614,
+   "measured_s": 25.583,
+   "match_diff": 0.05,
+   "kind": "hard"
+  },
+  {
+   "cut": "S1-11",
+   "plan_s": 31.1,
+   "plan_f": 746,
+   "measured_f": 746,
+   "measured_s": 31.083,
+   "match_diff": 0.06,
+   "kind": "hard"
+  },
+  {
+   "cut": "S1-12",
+   "plan_s": 33.6,
+   "plan_f": 806,
+   "measured_f": 806,
+   "measured_s": 33.583,
+   "match_diff": 0.05,
+   "kind": "hard"
+  },
+  {
+   "cut": "S1-13",
+   "plan_s": 36.6,
+   "plan_f": 878,
+   "measured_f": 878,
+   "measured_s": 36.583,
+   "match_diff": 0.05,
+   "kind": "hard"
+  },
+  {
+   "cut": "S1-14",
+   "plan_s": 40.6,
+   "plan_f": 974,
+   "measured_f": 974,
+   "measured_s": 40.583,
+   "match_diff": 0.24,
+   "kind": "dissolve 12 f"
+  },
+  {
+   "cut": "S1-15",
+   "plan_s": 43.1,
+   "plan_f": 1034,
+   "measured_f": 1034,
+   "measured_s": 43.083,
+   "match_diff": 0.11,
+   "kind": "dissolve 12 f"
+  },
+  {
+   "cut": "S1-16",
+   "plan_s": 45.6,
+   "plan_f": 1094,
+   "measured_f": 1094,
+   "measured_s": 45.583,
+   "match_diff": 0.06,
+   "kind": "hard"
+  },
+  {
+   "cut": "S1-17",
+   "plan_s": 48.1,
+   "plan_f": 1154,
+   "measured_f": 1154,
+   "measured_s": 48.083,
+   "match_diff": 0.07,
+   "kind": "hard"
+  },
+  {
+   "cut": "S1-18a",
+   "plan_s": 52.6,
+   "plan_f": 1262,
+   "measured_f": 1262,
+   "measured_s": 52.583,
+   "match_diff": 0.07,
+   "kind": "hard"
+  },
+  {
+   "cut": "S1-18b",
+   "plan_s": 54.6,
+   "plan_f": 1310,
+   "measured_f": 1310,
+   "measured_s": 54.583,
+   "match_diff": 0.04,
+   "kind": "hard"
+  },
+  {
+   "cut": "S1-19",
+   "plan_s": 56.2,
+   "plan_f": 1348,
+   "measured_f": 1348,
+   "measured_s": 56.167,
+   "match_diff": 0.07,
+   "kind": "hard"
+  },
+  {
+   "cut": "S1-20",
+   "plan_s": 59.4,
+   "plan_f": 1425,
+   "measured_f": 1425,
+   "measured_s": 59.375,
+   "match_diff": 0.06,
+   "kind": "hard"
+  },
+  {
+   "cut": "S1-21",
+   "plan_s": 60.9,
+   "plan_f": 1461,
+   "measured_f": 1461,
+   "measured_s": 60.875,
+   "match_diff": 0.25,
+   "kind": "dissolve 12 f"
+  },
+  {
+   "cut": "S1-22",
+   "plan_s": 63.9,
+   "plan_f": 1533,
+   "measured_f": 1533,
+   "measured_s": 63.875,
+   "match_diff": 0.07,
+   "kind": "hard"
+  },
+  {
+   "cut": "S1-23-24",
+   "plan_s": 65.9,
+   "plan_f": 1581,
+   "measured_f": 1581,
+   "measured_s": 65.875,
+   "match_diff": 0.08,
+   "kind": "hard"
+  }
+ ],
+ "problems": [],
+ "notes": [
+  "S1-13: last frame held 12 f under the dissolve into S1-14",
+  "S1-14: last frame held 12 f under the dissolve into S1-15",
+  "S1-20: last frame held 12 f under the dissolve into S1-21",
+  "S1-23-24: fade to black is baked in the clip (last frame luma 16)",
+  "S1-23-24: clip 110 f, plan 111 f (last frame held, 1 f)"
+ ],
+ "black_from_f": 1690,
+ "frozen": [],
+ "luma_steps": [
+  {
+   "cut": "S1-02",
+   "before": 74.8,
+   "after": 94.9,
+   "step": 20.2
+  },
+  {
+   "cut": "S1-03",
+   "before": 74.1,
+   "after": 70.3,
+   "step": -3.8
+  },
+  {
+   "cut": "S1-04",
+   "before": 70.7,
+   "after": 72.7,
+   "step": 2.0
+  },
+  {
+   "cut": "S1-05",
+   "before": 76.0,
+   "after": 70.4,
+   "step": -5.6
+  },
+  {
+   "cut": "S1-06",
+   "before": 74.7,
+   "after": 79.1,
+   "step": 4.4
+  },
+  {
+   "cut": "S1-08",
+   "before": 81.7,
+   "after": 67.9,
+   "step": -13.8
+  },
+  {
+   "cut": "S1-09",
+   "before": 71.8,
+   "after": 111.5,
+   "step": 39.8
+  },
+  {
+   "cut": "S1-10",
+   "before": 117.8,
+   "after": 57.0,
+   "step": -60.8
+  },
+  {
+   "cut": "S1-11",
+   "before": 61.3,
+   "after": 45.3,
+   "step": -16.1
+  },
+  {
+   "cut": "S1-12",
+   "before": 46.5,
+   "after": 38.6,
+   "step": -7.9
+  },
+  {
+   "cut": "S1-13",
+   "before": 39.5,
+   "after": 61.1,
+   "step": 21.7
+  },
+  {
+   "cut": "S1-14",
+   "before": 63.0,
+   "after": 81.7,
+   "step": 18.7
+  },
+  {
+   "cut": "S1-15",
+   "before": 79.2,
+   "after": 73.1,
+   "step": -6.1
+  },
+  {
+   "cut": "S1-16",
+   "before": 71.6,
+   "after": 73.0,
+   "step": 1.4
+  },
+  {
+   "cut": "S1-17",
+   "before": 68.7,
+   "after": 62.0,
+   "step": -6.7
+  },
+  {
+   "cut": "S1-18a",
+   "before": 68.7,
+   "after": 70.2,
+   "step": 1.6
+  },
+  {
+   "cut": "S1-18b",
+   "before": 71.2,
+   "after": 96.5,
+   "step": 25.4
+  },
+  {
+   "cut": "S1-19",
+   "before": 97.1,
+   "after": 64.6,
+   "step": -32.5
+  },
+  {
+   "cut": "S1-20",
+   "before": 66.6,
+   "after": 60.7,
+   "step": -5.9
+  },
+  {
+   "cut": "S1-21",
+   "before": 61.1,
+   "after": 47.7,
+   "step": -13.5
+  },
+  {
+   "cut": "S1-22",
+   "before": 44.3,
+   "after": 71.7,
+   "step": 27.4
+  },
+  {
+   "cut": "S1-23-24",
+   "before": 71.4,
+   "after": 70.3,
+   "step": -1.1
+  }
+ ],
+ "unplanned_jumps": [
+  {
+   "f": 144,
+   "s": 6.0,
+   "luma_step": -3.0,
+   "diff": 5.6
+  },
+  {
+   "f": 1679,
+   "s": 69.96,
+   "luma_step": -6.5,
+   "diff": 6.5
+  }
+ ]
+}

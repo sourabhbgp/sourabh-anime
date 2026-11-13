@@ -1,0 +1,25 @@
+{
+ "jobs": [
+  {
+   "id": "sheet1",
+   "aspect": "1:1",
+   "out": "projects/film-01-do-thaliyan/prod/pilots/s1-38-40/sheet1.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/pilots/s1-38-40/crop-face.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-A-face.png",
+    "projects/film-01-do-thaliyan/prod/look/AMMA-colour-sheet.png"
+   ],
+   "prompt": "ANIMATION PATCH SHEET for a Japanese 2D TV anime film. Image 1 is a close crop of one finished film frame: the face of AMMA, an old Bihar village woman of about 70 (image 3 is her approved colour model sheet, image 2 shows the flat cel drawing style). Make ONE square image: a 2x2 grid of four cells separated by thin pure white gutters, with a thin white margin around. EVERY cell is the EXACT same crop as image 1, traced like animation frames on a pegbar: the same head at the same size and the same position in its cell, the same head outline, hairline, every hair strand, ear, nose, bindi, forehead lines, freckles and age spots, the same flat cel colours, the same ink line weight, the same morning light from picture left and the same background. The head never turns, tilts, moves or changes size. ONLY the eyes, eyelids, brows, cheeks and mouth change, as written per cell, in reading order (top-left, top-right, bottom-left, bottom-right). In image 1 she has a small closed living smile, eyes open and turned to picture left, lower lids pushed up, inner brows slightly raised. CELL 1 (blink, half): exactly image 1, but both upper eyelids have come halfway down, covering the top half of each iris; the eyes still point to picture left; brows a hair higher; the smile unchanged. CELL 2 (blink, shut): exactly image 1, but both eyes fully closed in a natural blink: each eye is one soft downward-curved lash line, the upper lid skin smooth over the eye; brows a hair higher; the smile unchanged. CELL 3 (the smile starting to stiffen, in-between): eyes open again, turned to picture left as in image 1; the cheeks have lost half of their lift, the lower lids half relaxed with softer crinkles at the outer corners; inner brow ends half way back down; mouth corners still up at the same height but the lips starting to press thinner. CELL 4 (the smile gone STIFF): mouth corners STILL UP at the same height as image 1, but the lips pressed thin and tight, a smile that is held and no longer alive; cheeks not lifted any more; lower lids flat and relaxed, no push up, outer-corner crinkles faint; upper lids a hair lower than image 1; brows level and slack, inner ends no longer raised; eyes still turned to picture left but dull, the highlight in each eye tiny. In every cell: eyes dry, no tears, no wet streaks or shine on the cheeks; no sweat drops, no blush marks; never a smooth sweet grandmother, keep her age lines; no teeth showing. No text, letters, numbers or labels anywhere."
+  },
+  {
+   "id": "hair",
+   "aspect": "1:1",
+   "out": "projects/film-01-do-thaliyan/prod/pilots/s1-38-40/sheet-hair.png",
+   "refs": [
+    "projects/film-01-do-thaliyan/prod/pilots/s1-38-40/crop-hairR.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-A-face.png"
+   ],
+   "prompt": "ANIMATION PATCH SHEET for a Japanese 2D TV anime film, flat cel style with clean ink lines as in image 2. Image 1 is a close crop of one finished film frame: the edge of an old woman's cheek and ear at the left, and a few long loose thin grey hair strands hanging free over a dark soft brown background at the right. Make ONE square image: a 2x2 grid of four cells separated by thin pure white gutters, with a thin white margin around. EVERY cell is the EXACT same crop as image 1, traced like animation frames on a pegbar: the cheek, the ear, the face lines, the hair close to the head and the background are identical in every cell, same size, same position, same colours, same line weight. ONLY the two or three longest loose strands that hang free over the dark background (the outermost ones at the right) move, as if a very gentle breath of morning air comes from picture left; each strand stays attached at its root, keeps its length and thickness, and only its free lower half drifts. In reading order: CELL 1: exactly image 1, nothing moved. CELL 2: the free lower halves of those loose strands have drifted a little toward picture right (about a tenth of the strand's length at the tips), in a soft curve. CELL 3: drifted a little further toward picture right than cell 2, the tips lifting slightly, a soft C curve. CELL 4: on the way back, between cell 1 and cell 2, the tips trailing behind a little. No new strands, no strand removed. No text, letters, numbers or labels anywhere."
+  }
+ ]
+}
