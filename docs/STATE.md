@@ -1,5 +1,16 @@
 # State
 
+## 2026-11-14: next reel picked (heartbreak and healing), session closed by Sourabh
+
+- Next reel: **Sourabh heals from a heartbreak** (opens on a girl leaving him, heals with family/friend care, ends warm).
+  Sourabh will set the story direction himself; he did not like my pick (Papa and the daily chai). Drafts:
+  `docs/research/love-story-options-2026-11-14/` (3 rounds x 3 writers: love story, knife opening, healing).
+  Parked in `docs/ideas.md`: "Pahunch Gaya" (rebuild as Mummy-Beta). Start the reel on a new branch from main.
+- Analytics: Reading 6 in `docs/analytics.md` (Facebook now the best follower channel; YouTube flat except Nani).
+- Rules changed today: no-tears rule removed everywhere (skills + memory); the lead is a versatile actor in any role.
+- Writers run as three herdr panes (Fable 5.2, Opus 5.5, Codex gpt-6-astra; Codex "5.5" is not on his ChatGPT plan).
+  Codex shows a SessionStart hook-trust prompt on start: closed without trusting.
+
 ## Deadline: save account history before 2026-12-20
 
 - Meta deletes account daily data after 90 days; ours from 2026-09-28 goes from about 2026-12-27. Snapshot it to our own store before then. Reasons-to-build list (dashboard on hold until it has more): now in the separate project `~/Desktop/sourabh-community/` (its docs/research).

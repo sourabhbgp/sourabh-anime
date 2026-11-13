@@ -143,7 +143,7 @@ Keep a running state list for the scene and put the relevant lines in every prom
   2026-10-08)
 - light (night blue, warm lamp spill only after the door opens; a switched-off monitor is DARK)
 - room tidiness after a search, which side of the door a hand is on, distances between people
-- clean-shaven faces stay clean-shaven; face expressions match the line's emotion; no tears
+- clean-shaven faces stay clean-shaven; face expressions match the line's emotion; tears only where the shot plan has them
 
 ## Framing
 

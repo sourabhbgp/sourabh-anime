@@ -289,7 +289,7 @@ The title must read as natural Hindi on its own: no half-phrases.
 - **Emotional reels need two modes.** LIGHT (quick cuts, soft stickers) and SAD (shots 2 to 4 s, one or two long holds,
   no stickers, pops, bouncy easing or comic sounds, cooler grade, real quiet sounds only). Research:
   `docs/research/sad-emotion-visuals.md`, `sad-emotion-sound.md`, `emotional-shorts-pacing.md`; post-mortem in the
-  reel's `POSTMORTEM.md`. No tears: sadness in the face only. The voice track needs real pauses for the holds.
+  reel's `POSTMORTEM.md`. Tears are allowed where the emotion calls for them (Sourabh, 2026-11-14). The voice track needs real pauses for the holds.
 - **Music and room sound:** the **reel-sound** router and its sub-skills (one reel-wide mix, crossfades, ducking, no looped tone).
 - **Never warp part of a still** (hand waves, sways, bobs shake the room); swap drawn poses or use whole-panel moves.
   Gestures only on the speaker's own line; continuity of props and outfits across scenes.

@@ -6,6 +6,20 @@ only link here. Unresearched unless marked.
 Goal now (Sourabh, 2026-09-29): **followers first**, so funny plus a little informative. Purely
 informative series wait until the account has a real audience.
 
+## Parked (2026-11-14)
+
+- **Pahunch Gaya** (Sourabh: "the only good one", but it is really a son and mother story; parked for later).
+  Every night she asks "pahunch ke message karna"; his replies shrink to "Haan", then nothing; "Roz raat report
+  bhi doon?"; later HE waits awake at 2 AM for her one-word "Haan". Rebuild it as Mummy and Beta when used (the
+  nightly "pahunch gaye?" call), keep the role reversal and the mirrored last word. Full beat sheet (Fable 5.2, as a
+  love story): `docs/research/love-story-options-2026-11-14/fable-5.2.md` option 1. Runner-up from the same round:
+  "Kam Cheeni" (opus-5.5.md option 1). Brief and all 9 stories in that folder.
+- **Heartbreak and healing** (Sourabh, 2026-11-14, to think after the knife story): opens on a very sad moment, a
+  girl leaves Sourabh; then he heals slowly with time and the care of family and friends. Ends warm. To solve: "slowly
+  with time" is a montage, so one concrete thing (an object, a habit, one person's small daily act) must carry the
+  healing inside 2 min. CHOSEN as the next reel (2026-11-14); Sourabh will set the direction himself (he did not like
+  my merged Papa-chai pick). 9 writer drafts: `docs/research/love-story-options-2026-11-14/healing/`.
+
 ## Now: funny + informative
 
 - **Ghar ki bahas, AI ka faisla** (proposed format): the family argues over a household belief,

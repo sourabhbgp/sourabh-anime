@@ -72,8 +72,8 @@ the grip, the hands and the room from cut to cut.
 
 **Brief each panel in camera language**, not stage directions: lens and distance, what is cropped, where the face sits,
 depth. Write every hand (which hand, doing what; "exactly two arms each" when two people touch). Looks carry no colour
-words on a greyscale board ("navy" printed a blue shirt). Say "no tears" and "face dry" on any hit, dizzy or sad beat:
-dizzy-after-a-slap drew tears twice. Describe only what is visible ("nobody in the doorway, only her shadow").
+words on a greyscale board ("navy" printed a blue shirt). Say per beat whether there are tears ("tears" or "eyes dry"): unstated, the model
+chooses (dizzy-after-a-slap drew tears twice). Describe only what is visible ("nobody in the doorway, only her shadow").
 
 **Checks before Sourabh sees frames (Sourabh 2026-11-03: review agents redrew tiny details nobody sees; "needed 10
 images, you will create 50"; he approves the frames himself):**

@@ -63,7 +63,7 @@ Tags: PROVEN = numbers or 2+ corrections; GUESS = one point; OBSOLETE/CONTRADICT
   it; inline cue inside the line, not at the end. PROVEN.
 - **Emotional face-to-face lines: hesitant, choked, voiced; never whispered** unless the story needs quiet (2026-10-06).
   PROVEN rule.
-- **No tears drawn; sadness in face only** (2026-10-02). Write "eyes shining, lips pressed", never "eyes wet" (art
+- RETIRED 2026-11-14 (Sourabh: tears allowed, reel eight used them). Was: **No tears drawn; sadness in face only** (2026-10-02). Write "eyes shining, lips pressed", never "eyes wet" (art
   model draws tears). PROVEN.
 - **Nobody says how they feel; narrator never explains it.** (research + POSTMORTEM). Hurt lines are about something
   smaller ("Khaana kha liya, beta?" was the best-rated line across critics). GUESS on reach, PROVEN as his taste.

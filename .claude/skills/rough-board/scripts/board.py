@@ -19,7 +19,7 @@ from pathlib import Path
 
 STYLE = ("Greyscale pencil storyboard frame, anime style, cinematic, loose grey pencil lines with flat grey shading. ")
 TAIL = (" One single picture, not a comic page. Greyscale only, no color, no text, no letters, no speech bubbles, "
-        "no panel border. Eyes completely dry, no tears.")
+        "no panel border.")
 SIZES = {"16:9": (1024, 576), "9:16": (576, 1024)}
 MODELS = {
     "klein": ["mflux-generate-flux2", "--model", "mflux-community/flux2-klein-4b-mflux-q8", "--base-model",

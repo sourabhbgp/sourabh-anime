@@ -28,8 +28,8 @@ Write one row per face panel, keyed by cut id, in the board's face plan (e.g. `b
   inside a held shot is a feature paste on the locked base (below).
 - One face reference for every shot of a character, e.g. reel eight Mummy = `board/chatgpt/s8-final/S8-06-face.png`;
   only size, angle, light and expression change PROVEN (2026-11-09: the older Scene 1 face looked "very odd").
-- Append the guards to every prompt: **no-tears** ("eyes dry, no tears, no wet streaks or shine on the cheeks"; the only
-  exception is the one Sourabh names, e.g. reel eight Scene 4), the **age line** and, for a stroke, the **stroke line**.
+- Append the guards to every prompt: **tears line** as the face plan says: either the tears wanted (rows below) or "eyes dry, no tears,
+  no wet streaks or shine on the cheeks" (unstated, ChatGPT adds tears to sad faces on its own), the **age line** and, for a stroke, the **stroke line**.
 
 ## Changes inside a shot (reel eight, 2026-11-09; detail in `REFERENCE.md` section 7)
 
@@ -52,7 +52,7 @@ Brows = inner ends unless said. "Lids" = upper lid. PROVEN = caught or approved 
 | Ashamed | up a little | down, lids heavy | lips pressed, no smile | down, turned aside | shoulders in, hand to chest or hidden | sad only: add gaze aversion + head down PROVEN (S1-08a) |
 | Lost, unheard | lifted, slack | unfocused, past him | slightly open, slack | resting on pillow | arm limp | sleepy: eyes OPEN, iris fully visible PROVEN (master 2) |
 | Exhausted, defeated | low, slack | half shut, dull | open, exhale | sunk back | everything limp | asleep: one eye line visible |
-| Quiet crying (only if allowed) | up, together | open, slowly welling, one small tear per eye | corners down, chin quiver | down | hand near face | sobbing: no squeezed eyes, mouth closed or small PROVEN (reel eight S4 cry) |
+| Quiet crying | up, together | open, slowly welling, one small tear per eye | corners down, chin quiver | down | hand near face | sobbing: no squeezed eyes, mouth closed or small PROVEN (reel eight S4 cry) |
 | Apologetic half smile | inner ends UP | lowered, not on him | lips pressed, ONE corner up a little | down, to good side | small, still | contempt (unilateral AU14): all three of brows up, lips pressed, eyes down PROVEN |
 | Real small smile | relaxed | lower lid pushed up, eye crinkle (AU6) | both corners up, soft | level | open | polite: needs the eye crinkle |
 | Hope (weak) | up, softly | open, eyes up to him, lids NOT heavy | closed, one corner lifting | lifted off pillow | hand starting to reach | tired: lids high, iris top visible PROVEN (S1-05c) |
@@ -60,7 +60,7 @@ Brows = inner ends unless said. "Lids" = upper lid. PROVEN = caught or approved 
 | Mildly irritated | slightly together | narrowed | pressed, one corner tight, sigh | tilted back | hand on hip | scolding: no point, no teeth |
 | Impatient | level or one up | glance at door or phone | short exhale, pressed | turned away | weight on door-side foot, tapping | angry: brows not lowered hard |
 | Guilt, realisation | up, together, rising | widening, frozen on the object | lips part, then press | stops mid-turn | hand stops, drops | fear or surprise: keep it small, no gasp |
-| Silent tears (only if allowed) | up | open, still, one wet line | closed, steady | still | still | sobbing: no squeeze, no mouth open |
+| Silent tears | up | open, still, one wet line | closed, steady | still | still | sobbing: no squeeze, no mouth open |
 | Sleeping peacefully | smooth, level | closed, lash line curved down | closed, soft | resting | loose | dead or ill: soft colour, a slight smile line |
 | Surprised joy | up, both ends | wide, bright, lower lid up | open smile, teeth ok | lifts | hands up or to mouth | fear: the smile and cheek lift must show |
 
@@ -109,9 +109,9 @@ You did not draw it. For every face, in order:
    `python3 .claude/skills/reel-expression/scripts/face_check.py phone <out.png> <panels...>`. A face SHEET is tested
    per cell, at the size the face will have in its frame, never as a whole sheet. Name the feeling you see BEFORE
    re-reading the intent. Half-lowered lids read as closed at this size; a one-corner smile reads as a smirk; a faint
-   droop vanishes. Allowed tears: only on the cuts Sourabh named (reel eight: Scene 4); anywhere else, FAIL.
+   droop vanishes. Tears must match the face plan: tears where it has none (or none where it has them) FAIL.
 4. **Grade:** PASS (reads as intended at phone size), WEAK (reads at full size only, or reads as a neighbour emotion),
-   FAIL (reads as another feeling, wrong age, tears, wrong stroke, wrong style).
+   FAIL (reads as another feeling, wrong age, tears not in the plan, wrong stroke, wrong style).
 5. **Same person, same size:** compare with the approved master and with the same character in the cuts before and
    after. Measure in pixels: crown-to-chin and eye-to-chin within 10% of the neighbour cut; head about a third of shoulder
    width; a pasted head that turned more frontal or gained hair volume reads bigger even at the same height (WEAK).
@@ -139,7 +139,7 @@ then the packed fix sheets, then a verdict: READY or NOT READY (any FAIL).
 | "Hopeful" read as tired | S1-05c r6 | hope: lids high, one corner lifting |
 | Careless son read as cheerful or angry | S1-11b r4/r5, S1-07 r3 | careless row: iris visible, flat mouth, brows level |
 | One-sided smile read as contempt | S1-09 / S1-13b | all three apology cues |
-| Tears where none allowed | S1-03a, S1-08a r3 | no-tears guard in every prompt |
+| Tears where the plan had none | S1-03a, S1-08a r3 | tears line in every prompt |
 | Close face unreadable at phone size | S1-13b r3 | phone-size step before grading |
 | Pasted heads 30 to 40% too big | round 11 patches | never whole heads: features only on a locked base |
 | Head jumping between in-betweens | short S1 v2 | head locked, features only, blinks, 2 s holds |

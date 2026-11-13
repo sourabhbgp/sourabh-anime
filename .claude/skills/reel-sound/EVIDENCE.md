@@ -127,7 +127,7 @@ Sources: `/Users/sourabh/Desktop/whystorio/.claude/skills/sound-artist/SKILL.md`
   2026-10-07, hard stops allowed at story turns only.
 - OBSOLETE: "never any room bed" (memory no-hum-beds, 2026-10-02): narrowed 2026-10-07 to no loop and no steady tone;
   a varied room sound is on trial.
-- OBSOLETE: "no sound on a tear" (draft): there are no tears anymore (no-tears rule); read as no sound on an emotional
+- OBSOLETE: "no sound on a tear" (draft): (the no-tears rule was retired 2026-11-14); read as no sound on an emotional
   face hold.
 - `build_mix.py` `prepare_music`: a music file within 1 s of the reel's length plays once as it is (no trim, no
   loop); anything else is silence-trimmed and looped with 3 s qsin crossfades. So build the music as ONE file of the

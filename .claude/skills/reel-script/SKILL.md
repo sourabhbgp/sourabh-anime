@@ -100,7 +100,7 @@ words, and retired rules: `EVIDENCE.md` (read on demand).
   a real Eleven v3 mood (`TAG` map in `scripts/eleven_dialogue.py`); inline cues (`[sighs]`, `[laughs softly]`) inside
   the line, not at the end.
 - **Narrator: calm, plain, gives context only** (not "amused" or jokey). Emotional face-to-face lines are hesitant and
-  voiced, never whispered unless the story needs quiet. No tears anywhere; write "eyes shining, lips pressed".
+  voiced, never whispered unless the story needs quiet. Tears are allowed where the emotion calls for them (Sourabh, 2026-11-14); write in the script where they come.
 - **A laugh needs words to laugh through:** "haha" syllables sound mechanical; write a short laughed line ("[laughing]
   Chup kar!") and offset the partner's chuckle by 0.2 to 0.4 s. PROVEN (reel five S5, 2026-10-13)
 - **Light reel:** comic timing, stickers, pops allowed. **Sad beats:** no stickers, pops or comic music; few frames,

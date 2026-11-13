@@ -156,6 +156,28 @@ Read (2026-11-01, guesses to test):
   skip 45 %, 17 % completion; trial = non-followers only, small sample).
 - The AI angle has never shown in comments; R6 had no AI. R4 p1's Ask Maps beat cost nothing and the reel still hit.
 
+### Reading 6: 2026-11-14 (Instagram API + Facebook and YouTube; R8 at ~4.5 days, R9 at ~7.5 days)
+
+| Reel | IG views | Skip % | Avg watch s | Compl. % | Shares/1k | Likes/1k | FB plays | FB follows | YT views |
+|---|---|---|---|---|---|---|---|---|---|
+| R3 fridge remake | 616,404 | 20.6 | 42.5 | 53 | 67.6 | 46.8 | | | |
+| R6 Agli Diwali | 28,303,238 | 30.4 | 58.5 | 48 | 24.1 | 114.7 | 91K (posted 11-01) | 128 | 834K |
+| R4 p1 birthday | 5,888,245 | 27.1 | 58.9 | 42 | 15.9 | 102.9 | 92K (posted 11-05) | 271 | 1.6K |
+| R8 Totli zabaan | 3,137,771 | 27.2 | 57.8 | 39 | 14.5 | 64.2 | 2.80M (same day) | 9,631 | 1.7K |
+| R9 Anjaan aadmi | 38,367 | 36.1 | 13.8 | 47 | 3.1 | 28.7 | 35K | 56 | 4.1K |
+
+Facebook from the sourabh-community DB (post insights, taken 2026-11-13); YouTube public counts (yt-dlp).
+- Facebook page 739 to 10,530 followers in 4 days from R8 (IG gained ~3,700 in the same window). FB counts follows per
+  post, IG only per day, so "about 3x" is rough. Late reposts (R6, R4 p1 weeks after IG) got ~90K; R8 same day 2.8M:
+  guess, post FB the same day (one case).
+- YouTube: 4,300 subs, flat since Nani. Nani 834K (799K in its first 48 h), every other Short under 5K, R8 included.
+  Sourabh's guess: Nani rode Diwali timing; my read: feed-driven (95.8 % Shorts feed), timing a boost at most;
+  R8 went Unlisted then Public 30 min later (possible weak first push). Untested.
+- R9 (30 s comedy) was the weakest reel since R1/R2 on shares; one reel, with a wordless 3 s open.
+- R8 likes/1k (64) well below R4 p1/R6 (103/115): first possible sign of tiredness with the sad-mother lane. One reel.
+- R3 grew 34 % since 11-01 (long tail of a shared funny reel).
+- R4 p2's best-ever skip/completion is mostly part-1 viewers (Sourabh): sequel numbers do not measure a format.
+
 ## What we learned so far
 
 Each item: date written. When a later reading changes one, add the new date and what changed.
@@ -240,6 +262,7 @@ Added 2026-10-01.
 | 2026-10-30 | Reel seven deleted by Sourabh ~6:30 PM IST after ~2 h: about 4,000 views, ~100 likes, 0 comments (lowest early numbers so far; insights lost with the delete). Same video, cover and caption re-posted as a TRIAL reel from the phone app that evening; read at 48 to 72 h |
 | 2026-11-01 | Reading 5 (all reels, API) and learnings 11 to 16 with Sourabh: relatable emotion, baseline 450-650K, judge by skip/completion/follows, AI only when natural |
 | 2026-10-31 | Trial DfHvknKOuh_ at 18 h (provisional, non-followers only): 1,631 views, 1,398 reach, skip 45.5 % (worst yet), avg watch 25.8 s = 17 % of 2:35 (leaves just after the ~21 s wordless dream hook, in S2), shares 6.4/1k, 0 comments. Final read due 2026-11-01/02 |
+| 2026-11-14 | Reading 6 (IG + FB + YT): Facebook 739 to 10.5K followers from R8; YouTube flat except Nani |
 | 2026-11-07 | Reel nine "Anjaan aadmi" (DfZg3n7Mp2G, posted 2026-11-06) at 15 h: 22,593 views, skip 29.5 %, avg watch 15.2 s |
 
 ## 2026-10-02: reel four part 1, hook question (to read on 2026-10-04)
