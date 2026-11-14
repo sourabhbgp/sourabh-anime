@@ -1,0 +1,24 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "K2-mid",
+   "out": "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v6/K2-mid.png",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/K2a-stove.png"
+   ],
+   "prompt": "Edit image 1, the instant after her son shouted at her. This is the next frame of an animation, so it must line up pixel for pixel with image 1 everywhere except the eyes, eyebrows and mouth. Keep EVERYTHING identical: camera, framing, the kitchen, the light, the steam, every hair strand, the bun, the ear, the bindi and sindoor, the head position, size, tilt and angle (the head does NOT lower, tilt or turn), the outline of her face, cheeks, jaw and chin, the neck and the saree. Change ONLY her eyes, eyebrows and mouth: the smile has gone, her lips are closing and only barely parted (a thin gap, no teeth), mouth corners level, not turned up; eyebrows neutral and relaxed, not raised; eyes still looking the same way as in image 1 (toward the right), upper lids a touch lower, eye highlights small and dull, the brightness gone from her eyes. No startle, no wide eyes. She is a mother of about 38 to 40. Eyes dry, no tears, no wet shine, no blush, no jewellery, no flowers, no text."
+  },
+  {
+   "id": "K2-hurt",
+   "out": "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v6/K2-hurt.png",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/K2a-stove.png",
+    "projects/film-02-mummy-birthday/chars/expr-cells/4-holding-back-hurt.png"
+   ],
+   "prompt": "Edit image 1, a moment after her son shouted at her harshly. This is the next frame of an animation, so it must line up pixel for pixel with image 1 everywhere except the eyes, eyebrows and mouth. Keep EVERYTHING identical: camera, framing, the kitchen, the light, the steam, every hair strand, the bun, the ear, the bindi and sindoor, the head position, size, tilt and angle (the head does NOT lower, tilt or turn), the outline of her face, cheeks, jaw and chin, the neck and the saree. Change ONLY her eyes, eyebrows and mouth to quiet held-back hurt (as the expression of image 2, but keep the face and head of image 1): lips gently pressed together, mouth corners turned down, the inner ends of the eyebrows lifted and drawn together, upper lids lowered so her eyes look DOWN (the eyes move, the head does not). She is a mother of about 38 to 40. Eyes dry, no tears, no wet shine, no blush, no jewellery, no flowers, no text."
+  }
+ ]
+}

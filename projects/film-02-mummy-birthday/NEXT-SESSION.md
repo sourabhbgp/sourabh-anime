@@ -1,3 +1,12 @@
+# DROPPED 2026-11-15 by Sourabh after hook v6 ("Drop it. I think you will not able to create it.")
+
+Hook v6 (`render/hook-v6.mp4`): keyframes + motion design, GIF approach for the slip and fall. Continuity check
+`render/CHECK-hook-v6.md`: 6 FAIL (ladle fall path floats, mask ghost by the fingers, ladle/puddle state and light jump
+at the feet-to-wide cut, ladle depth, cheek blush). He dropped it without notes. Files kept for the record:
+`director/HOOK-v6-CUTS.md`, `director/HOOK-v6-BRIEFS.md`, `video/cuts/hook-v6/build_hook6.py`. Do not resume unless he asks.
+
+---
+
 # Film 02: RESUME HERE. Update 2026-11-14 night (hook session, closed by Sourabh unhappy)
 
 **Sourabh: next session he says "resume": work on the HOOK first (this block). The older notes below hold for S1 to S8.**

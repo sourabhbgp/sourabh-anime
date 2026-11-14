@@ -1,5 +1,7 @@
 # State
 
+## 2026-11-15: Film 02 hook DROPPED by Sourabh after v6 (see projects/film-02-mummy-birthday/NEXT-SESSION.md top)
+
 ## 2026-11-14 (late night): Film 02 hook rebuilt, CLOSED unhappy. RESUME: `projects/film-02-mummy-birthday/NEXT-SESSION.md` (top block)
 
 - Hook v5 `render/hook-v5.mp4`: QA 6.8/10; Sourabh rejected (AniSora quality, many issues). Approved: the after-clang

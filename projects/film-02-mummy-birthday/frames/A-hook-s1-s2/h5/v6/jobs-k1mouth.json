@@ -1,0 +1,31 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "K1-mA",
+   "out": "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v6/K1-mA.png",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/K1b.png"
+   ],
+   "prompt": "Edit image 1. This is the next frame of an animation of her talking, so it must line up pixel for pixel with image 1 everywhere except her mouth. Keep EVERYTHING identical: camera, framing, the kitchen, the light, the steam, her whole body, arm, ladle and saree, her head position, size, tilt and angle, every hair strand, the bun, the bindi and sindoor, her eyes and eyebrows (the same happy calling look), the outline of her face, cheeks, jaw and chin. Change ONLY her mouth, keeping the same warm calling smile: mouth wide open as she calls out the sound 'aa', jaw dropped a little more, the upper teeth showing, tongue low, corners still lifted in a smile. She is a mother of about 38 to 40. No tears, no blush, no text."
+  },
+  {
+   "id": "K1-mE",
+   "out": "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v6/K1-mE.png",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/K1b.png"
+   ],
+   "prompt": "Edit image 1. This is the next frame of an animation of her talking, so it must line up pixel for pixel with image 1 everywhere except her mouth. Keep EVERYTHING identical: camera, framing, the kitchen, the light, the steam, her whole body, arm, ladle and saree, her head position, size, tilt and angle, every hair strand, the bun, the bindi and sindoor, her eyes and eyebrows (the same happy calling look), the outline of her face, cheeks, jaw and chin. Change ONLY her mouth, keeping the same warm calling smile: mouth half open as she says the sound 'e', lips stretched a little wider sideways, the upper teeth just showing, a smaller opening than image 1, corners lifted in a smile. She is a mother of about 38 to 40. No tears, no blush, no text."
+  },
+  {
+   "id": "K1-mM",
+   "out": "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v6/K1-mM.png",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/K1b.png"
+   ],
+   "prompt": "Edit image 1. This is the next frame of an animation of her talking, so it must line up pixel for pixel with image 1 everywhere except her mouth. Keep EVERYTHING identical: camera, framing, the kitchen, the light, the steam, her whole body, arm, ladle and saree, her head position, size, tilt and angle, every hair strand, the bun, the bindi and sindoor, her eyes and eyebrows (the same happy calling look), the outline of her face, cheeks, jaw and chin. Change ONLY her mouth, keeping the same warm calling smile: lips nearly closed, pressed softly together as for the sound 'm' or 'b', no teeth, the corners still lifted in a gentle smile. She is a mother of about 38 to 40. No tears, no blush, no text."
+  }
+ ]
+}

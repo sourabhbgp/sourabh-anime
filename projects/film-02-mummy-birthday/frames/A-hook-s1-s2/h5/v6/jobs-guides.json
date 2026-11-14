@@ -1,0 +1,27 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "GUIDE-release",
+   "out": "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v6/GUIDE-release.png",
+   "refs": [
+    "/private/tmp/claude-501/-Users-sourabh-Desktop-sourabh-anime/f008f74b-1228-41ec-8c62-63a585bd1047/scratchpad/slip/rel-base.png",
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-evening-d.png"
+   ],
+   "prompt": "Draw a 4x4 sprite sheet: 16 frames of one short slow-motion animation, read left to right, top to bottom. EVERY frame uses exactly the same camera, framing and scale as image 1 (the locked shot): same saree pleats and maroon border, the wooden cabinets, the stove, the light. Only the moving things change between frames. Thin white gutters between the 16 frames, no numbers, no text, no arrows. Same anime drawing style and colours as image 1. The woman's RIGHT hand hangs at her side holding the steel ladle as in image 1. Frames 1 to 4: her grip slowly loosens, the fingers uncurl a little at a time. Frames 5 to 8: the fingers open and the ladle handle slides down out between them. Frames 9 to 12: the ladle slips straight down away from the open hand, nearly vertical, bowl down, milk drops falling from the bowl. Frames 13 to 15: the ladle falls out through the bottom edge of the frame, a last milk drop. Frame 16: her empty hand, open and relaxed at her side, no ladle. The hand, wrist and arm stay in the same place at her side the whole time: only the fingers move. Adult woman's hand, four fingers and a thumb, no ring, no bangle. Image 2 is the outfit and colour sheet of the same woman: keep her skin tone and saree colours. Plain white milk."
+  },
+  {
+   "id": "GUIDE-fall",
+   "out": "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v6/GUIDE-fall.png",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/F5-clean.png",
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v6/F6-settled.png",
+    "/private/tmp/claude-501/-Users-sourabh-Desktop-sourabh-anime/f008f74b-1228-41ec-8c62-63a585bd1047/scratchpad/slip/ladle-ref.png",
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-evening-d.png"
+   ],
+   "prompt": "Draw a 4x4 sprite sheet: 16 frames of one short slow-motion animation, read left to right, top to bottom. EVERY frame uses exactly the same camera, framing and scale as image 1 (the locked shot): same bare feet and saree hem (they never move), the floor tiles and reflections, the cabinets and skirting, the light. Only the moving things change between frames. Thin white gutters between the 16 frames, no numbers, no text, no arrows. Same anime drawing style and colours as image 1. A steel ladle (look as image 3: long flat steel handle with a hole at its end, deep round bowl) drops to the floor beside her near RIGHT foot. Frames 1 and 2: the ladle enters from the top edge of the frame, above and to the right of her toes, bowl down with milk in it. Frames 3 to 6: it falls, faster each frame, turning about half a turn, milk drops in the air. Frame 7: CONTACT, the bowl strikes the tile at the exact spot where it rests in image 2, a small crown splash of plain white milk. Frames 8 and 9: one small bounce, the bowl a little above the tile, milk splashing out. Frames 10 to 12: it lands again and rocks, milk spreading on the tile. Frames 13 to 16: at rest exactly as image 2: bowl up, the handle lying flat pointing back left toward her toes, the small milk puddle. Her feet and the hem never move. Image 4 is the outfit and colour sheet of the same woman: keep her colours."
+  }
+ ]
+}
