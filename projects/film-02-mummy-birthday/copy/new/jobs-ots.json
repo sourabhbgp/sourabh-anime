@@ -1,0 +1,31 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "ots-n1",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/w/s4i-ots.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/new/fix/s4i-ots-n1.png",
+   "prompt": "Edit image 1. Keep EVERYTHING identical: camera, framing, the room, the light, her bun with jasmine, jhumka, pink saree shoulder in the foreground, and her son at the window on the right laughing on his phone call. Change ONLY her hands and phone: she has LOWERED her phone out of frame (no phone and no hands visible in the picture any more), so the lower-left foreground is just her saree shoulder and back. Fill the area where the phone was with the room behind (sofa, coffee table) exactly as it would be. She is simply watching him from behind. No text anywhere."
+  },
+  {
+   "id": "ots-n2",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/w/s4i-ots.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/new/fix/s4i-ots-n2.png",
+   "prompt": "Edit image 1. Keep EVERYTHING identical: camera, framing, the room, the light, her bun with jasmine, jhumka, pink saree shoulder in the foreground, and her son at the window on the right laughing on his phone call. Change ONLY her hands and phone: she has LOWERED her phone out of frame (no phone and no hands visible in the picture any more), so the lower-left foreground is just her saree shoulder and back. Fill the area where the phone was with the room behind (sofa, coffee table) exactly as it would be. She is simply watching him from behind. No text anywhere."
+  },
+  {
+   "id": "ots-n3",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/w/s4i-ots.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/new/fix/s4i-ots-n3.png",
+   "prompt": "Edit image 1. Keep EVERYTHING identical: camera, framing, the room, the light, her bun with jasmine, jhumka, pink saree shoulder in the foreground, and her son at the window on the right laughing on his phone call. Change ONLY her hands and phone: she has LOWERED her phone out of frame (no phone and no hands visible in the picture any more), so the lower-left foreground is just her saree shoulder and back. Fill the area where the phone was with the room behind (sofa, coffee table) exactly as it would be. She is simply watching him from behind. No text anywhere."
+  }
+ ]
+}

@@ -14,3 +14,8 @@ Not checked frame by frame: s4, s6, s8 (no talking mouth overlays).
 
 ## Watch
 - s3h-wave and s1a-beta sets are older than their art (kept per FINAL-NOTES); they sit correctly in the renders.
+
+## s5k-call seamless 8-shape set (Sonnet, 2026-11-15, after "lip not joined well, ghosting")
+- Sprites `new/mouths/s5k-call/v2/m0..m7.png` (m0 transparent = the art's own closed mouth; 1 parted, 2 small, 3 medium, 4 mid-wide, 5 wide aa, 6 oo, 7 ee), from 2 grids `v2/gridA/B.png`; built by `tools/mouth_v2.py` (similarity registration on the non-mouth face, ONE shared polygon footprint kept 7 px inside the face contour, low-frequency skin colour fill, feathered alpha). Hard swaps only, no crossfade (the same footprint means no second mouth).
+- States from her voice (`tools/lip_states.py`: loudness rank + LPC vowel class, steps <= 2, hold >= 2 frames, closed in gaps >= 4 frames, leads sound by 1 frame) in `new/derived/lips2/states.json`; `new/derived/lips2/patch.py` applies to hook-c (her-voice.wav) and b-s5 shots a, c (copy-audio.wav at 67.933 s). Re-run it after any `to_wide` of those two scenes (it is idempotent), then render b-s5, rebuild b-frame0-comp, render hook-c.
+- Checked every frame 0-79 and 117-156 of b-s5 and 0-79 plus the rewind of hook-c at 3x on the mouth: no seam, ghost, double lip or colour patch. hook-c last frame vs b-s5 frame 0: signed mean diff <= 0.3. Not joined.

@@ -1,0 +1,15 @@
+{
+ "defaults": {"aspect": "1:1", "refs": ["projects/film-02-mummy-birthday/copy/new/mouths/s5k-call/face-1024.png"]},
+ "jobs": [
+  {
+   "id": "m2-s5k-call-A",
+   "out": "projects/film-02-mummy-birthday/copy/new/mouths/s5k-call/v2/gridA.png",
+   "prompt": "The reference image is a close crop of one face from our anime film. Draw a 2x2 grid of FOUR square panels separated by thin white gutters. Every panel is EXACTLY the reference crop: same head position, same size, same hair, eyes, eyebrows, nose, skin colour, lighting, line weight, painting style and background, aligned panel to panel and to the reference. ONLY the mouth changes, and the mouth stays inside the same small area under the nose. Top-left: mouth closed, exactly as in the reference (a closed-lip smile). Top-right: lips slightly parted, a thin dark gap between the lips, no teeth shown. Bottom-left: a SMALL open mouth as in quiet speech, lips apart by a small amount, a sliver of upper teeth. Bottom-right: a MEDIUM open mouth as in normal speech saying 'e' / 'a', clearly open but not wide, upper teeth visible, a little tongue. Keep the mood: a warm, gentle, happy smile (a mother cooking, glancing back toward the doorway at her son). The mouth corners stay lifted in a smile. Same lip colour and same line style in all four. No text, no numbers, no extra marks."
+  },
+  {
+   "id": "m2-s5k-call-B",
+   "out": "projects/film-02-mummy-birthday/copy/new/mouths/s5k-call/v2/gridB.png",
+   "prompt": "The reference image is a close crop of one face from our anime film. Draw a 2x2 grid of FOUR square panels separated by thin white gutters. Every panel is EXACTLY the reference crop: same head position, same size, same hair, eyes, eyebrows, nose, skin colour, lighting, line weight, painting style and background, aligned panel to panel and to the reference. ONLY the mouth changes, and the mouth stays inside the same small area under the nose. Top-left: mouth WIDE open saying 'aa', jaw dropped, upper teeth and tongue visible. Top-right: a small ROUND 'oo' mouth, lips pushed forward into a small rounded circle, as saying 'oo' or 'o', no teeth. Bottom-left: a wide stretched 'ee' mouth, lips pulled wide sideways into a broad smile, both rows of teeth showing as a thin strip, mouth only slightly open vertically. Bottom-right: an open mouth in between medium and wide, as saying 'aa' with a small smile, upper teeth and a little tongue. Keep the mood: a warm, gentle, happy smile (a mother cooking, glancing back toward the doorway at her son). Same lip colour and same line style in all four. No text, no numbers, no extra marks."
+  }
+ ]
+}

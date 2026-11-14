@@ -75,14 +75,18 @@ def s4(html):
            '</div></div>\n\n')
     i, j = block(html, '<div class="shot" id="s4-fs">', "<!-- 2.")
     html = html[:i] + new + html[j:]
-    # shot 3 (approved over-the-shoulder art): same UI on a true 4-corner fit, new front cut
-    o = D["s4ots"]
-    i = html.index('<div class="wol" data-wol="otskb.o1"'); j = html.index('<img class="panel"', i)
-    html = (html[:i] + ui_box(o, lock4(None) + '<div class="phoff" id="s4-off"></div>') + "\n  " + html[j:])
-    html = html.replace("assets/new/derived/s4i-ots-front.png", o["front"])
+    # shot 3 (s4i-ots redrawn WITHOUT a phone: shot 1 already shows it): no lock-screen UI, no screen quad, no front layer,
+    # no box layer, no screen-off. Cut from the wrapper through the box layer, keep the panel and the cool wash.
+    i = html.index('<div class="wol" data-wol="otskb.o1"') if 'data-wol="otskb.o1"' in html else html.index('<div class="phui"', html.index('id="s4-ots"'))
+    j = html.index('</div><div id="s4-cool"', i)
+    html = html[:i] + html[j:]
+    html = re.sub(r'\n\s*<img class="panel" src="[^"]*s4i-ots-(front|box)\.png"[^>]*/>', "", html)
+    html = re.sub(r'  set0\(P\("off"\)[^\n]*\n', "", html)
     html = set_cfg(html, "s4-fskb", d["origin"])
     # the posted lift (y -58 -> +34 old px) at the placement scale opened a 40 px black band at the bottom: damp it
-    html = set_cfg(html, "s4-otskb", [0, 0.55], key="xy")
+    # push origin aimed at him at the window (right third, chest height), the lift damped so no band opens
+    html = set_cfg(html, "s4-otskb", [0, 0.40], key="xy")
+    html = set_cfg(html, "s4-otskb", [1480, 380])
     return html
 
 # ------------------------------------------------------------------------------------------------ s6
