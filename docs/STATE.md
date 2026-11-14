@@ -1,5 +1,7 @@
 # State
 
+## 2026-11-15: NEXT = Film 02 as a frame-by-frame copy of the posted reel, only the boy replaced by the lead (NEXT-SESSION.md top)
+
 ## 2026-11-15: Film 02 hook DROPPED by Sourabh after v6 (see projects/film-02-mummy-birthday/NEXT-SESSION.md top)
 
 ## 2026-11-14 (late night): Film 02 hook rebuilt, CLOSED unhappy. RESUME: `projects/film-02-mummy-birthday/NEXT-SESSION.md` (top block)

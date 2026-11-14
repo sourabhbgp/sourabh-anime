@@ -1,3 +1,21 @@
+# NEXT SESSION (Sourabh, 2026-11-15): COPY THE POSTED REEL FRAME BY FRAME, only the boy changes
+
+His instruction: take the posted Instagram reel (reel four part 1, `projects/everyday-ai-mummy-birthday-hi/out/
+final-instagram-c.mp4`, 2:20.8, 1080x1920) and copy it EXACTLY, frame to frame, same timing, every place the same.
+Mummy stays exactly the same (same frames). The ONLY change: the boy (Beta) is replaced by the lead (yellow-eyed lead,
+average build, locked outfit). Output is the YouTube long-form version, same timing.
+
+Open points to raise with him at the start (my defaults in brackets):
+1. 9:16 to 16:9: the frames cannot stay "exactly the same" in 16:9. [Extend each frame left and right with the same set
+   (outpaint), the original picture untouched in the middle; never crop Mummy.] Alternative: keep 9:16 and post as is.
+2. Audio: [the posted audio unchanged, including Beta's voice]. If the lead should get his own voice, say so.
+3. Length: 2:20 is short for long-form; he said same timing, so no padding.
+4. Each frame with the boy = one edit replacing only him (same pose, hands, place, size); register and paste only his
+   region so Mummy and the room never change. Media: `.venv-voice/bin/python scripts/media.py pull
+   projects/everyday-ai-mummy-birthday-hi` if the art is not local.
+
+---
+
 # DROPPED 2026-11-15 by Sourabh after hook v6 ("Drop it. I think you will not able to create it.")
 
 Hook v6 (`render/hook-v6.mp4`): keyframes + motion design, GIF approach for the slip and fall. Continuity check
