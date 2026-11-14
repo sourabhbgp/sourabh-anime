@@ -9,7 +9,9 @@ Our pictures are still 9:16 panels from ChatGPT with lip flap; we cut between th
 visible move over its own larger image. Every rule below must be buildable that way. Characters at most about half the frame
 (`reel-art`). Evidence and history: `EVIDENCE.md`. Research notes (read on demand):
 `docs/research/direction-learning/notes-*.md` (geography, comedy dialogue, stills and vertical) and
-`docs/research/filmmaking-shorts.md`.
+`docs/research/filmmaking-shorts.md`. Composition and camera moves from Sourabh's reference reels (three layers of
+depth, one warm source in a cool field, one idea per frame, camera set per scene, parallax only with a real foreground):
+`docs/research/composition-from-reference-reels.md`.
 
 ## Before any panel: the scene plan
 
