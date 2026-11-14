@@ -8,3 +8,5 @@
 3. 0:00-0:02 (hook, s5k-call, her call to him): lip sync should be smoother: more in-between mouth shapes (e.g. 6 to 8
    instead of 4) with soft 2-frame crossfades on the same plate, mouth shape following the syllables, no snapping.
    (Sourabh clarified: the lip is not joined well, ghosting: the mouth patch shows / double mouth. Fix the join first.)
+4. 0:33-0:34: music still audible (the struggle's own theme): remove all music in the struggle (from 0:32).
+5. ~1:03: phone click sound still plays though the phone was removed from S4 shot 3: remove it.
