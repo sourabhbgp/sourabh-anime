@@ -2,6 +2,22 @@
 
 **Sourabh: next session he says "resume": work on the HOOK first (this block). The older notes below hold for S1 to S8.**
 
+## AGREED PLAN for the hook (Sourabh, 2026-11-14): keyframes + motion design, watchable in about 30 minutes
+
+Why the last session failed (discussed with him): over-built every shot into full animation, no locked plan before
+drawing (hand flips, mirrored room, 4 face redraws), image edits redraw the whole picture so code compositing ghosted,
+slow serial review loops, AniSora lowered quality, and no early warning that the target was out of reach.
+
+1. **10 min:** use the six beats he liked (`frames/A-hook-s1-s2/h5/HOOK-frames-full-1.png`) in their corrected v4
+   versions: K1b (arch wide calling, right hand), K2a-stove (face close, smile) + hurt state, K3 (hand), F5 (feet,
+   ladle falling), K5-final (main frame). Hand and camera facts are locked in STAGE-SHEET "Kitchen: floor plan".
+2. **20 min, in parallel (herdr panes):** one builder makes the MOTION-DESIGN cut on the locked audio (slow push/pull
+   per shot, soft cuts except the shout and the clang, steam and light alive, rewind, real whip to the clock, calendar);
+   one drawer makes the slip-and-fall in-between sheet (the ladle leaving her hand, contact and splash on the clang in
+   the feet shot); one makes the face change as 2 to 3 held drawings (hard swaps, no alpha mix). Only these two
+   moments get drawn frames; everything else is camera and light. No video models.
+3. **One continuity check, then Sourabh watches.** Fixes only after his notes.
+
 ## Where the hook stands
 - Latest hook render: `render/hook-v5.mp4` (13.9 s, 334 f). QA 6.8/10 (`director/QA-hook-v5.md`), v4 was 6.0
   (`director/QA-hook-v4.md`, checker `director/CHECK-hook-v4-render.md`). **Sourabh: "not right... quality is the
