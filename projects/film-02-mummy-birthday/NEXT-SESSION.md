@@ -1,18 +1,26 @@
-# NEXT SESSION (Sourabh, 2026-11-15): COPY THE POSTED REEL FRAME BY FRAME, only the boy changes
+# NEXT SESSION (Sourabh, 2026-11-15, final version): the POSTED reel, copied, with three changes
 
-His instruction: take the posted Instagram reel (reel four part 1, `projects/everyday-ai-mummy-birthday-hi/out/
-final-instagram-c.mp4`, 2:20.8, 1080x1920) and copy it EXACTLY, frame to frame, same timing, every place the same.
-Mummy stays exactly the same (same frames). The ONLY change: the boy (Beta) is replaced by the lead (yellow-eyed lead,
-average build, locked outfit). Output is the YouTube long-form version, same timing.
+Base: the posted Instagram reel, reel four part 1 (`projects/everyday-ai-mummy-birthday-hi/out/final-instagram-c.mp4`,
+2:20.8, 1080x1920). Copy it frame to frame: same animation, same timing, same places, same everything, EXCEPT:
 
-Open points to raise with him at the start (my defaults in brackets):
-1. 9:16 to 16:9: the frames cannot stay "exactly the same" in 16:9. [Extend each frame left and right with the same set
-   (outpaint), the original picture untouched in the middle; never crop Mummy.] Alternative: keep 9:16 and post as is.
-2. Audio: [the posted audio unchanged, including Beta's voice]. If the lead should get his own voice, say so.
-3. Length: 2:20 is short for long-form; he said same timing, so no padding.
-4. Each frame with the boy = one edit replacing only him (same pose, hands, place, size); register and paste only his
-   region so Mummy and the room never change. Media: `.venv-voice/bin/python scripts/media.py pull
-   projects/everyday-ai-mummy-birthday-hi` if the art is not local.
+1. **Son replaced** by the lead (yellow-eyed lead, average build, locked outfit), same pose, place and size.
+2. **Mummy replaced** by the film 02 Mummy (the detailed Mummy used in `projects/film-02-mummy-birthday/`), same pose,
+   place and size.
+3. **The AI scene** (Beta asking AI) is replaced by the film 02 struggle: Mummy going out alone, the road, the temple
+   trip (`render/rough-v2.mp4` cuts S2-06 to S2-10, about 40.75 to 54.75 s, art in `frames/A-hook-s1-s2/`, audio in
+   `audio/film-audio-v5.wav`).
+4. **Made for YouTube** (16:9).
+
+Open points to settle with him at the start (my defaults in brackets):
+- 9:16 to 16:9: [widen each frame left and right with the same set, the original picture in the middle; never crop a
+  character]. The film 02 struggle frames are already 16:9.
+- Audio: [posted audio unchanged around the new scene; the struggle scene keeps its film 02 audio; join with the
+  music smooth]. If the lead's lines need a new voice, he says.
+- Timing changes only where the AI scene is swapped (the struggle is about 14 s; the AI scene's length to be measured).
+- Method: each frame with a character = an edit replacing only that character, registered, pasted through his/her
+  region only, so the room and the animation stay the posted ones. Simple moves (mouths, blinks) stay held drawings;
+  complex moves use the GIF approach. Media: `.venv-voice/bin/python scripts/media.py pull
+  projects/everyday-ai-mummy-birthday-hi` if the posted art is not local.
 
 ---
 
