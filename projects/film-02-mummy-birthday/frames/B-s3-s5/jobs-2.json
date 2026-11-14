@@ -1,0 +1,199 @@
+{
+ "jobs": [
+  {
+   "id": "S5-01",
+   "prompt": "Image 1 is the kitchen master: draw exactly that camera view. Early evening: the tube light on and orange sunset light through the window. Mummy stands at the two-burner stove, her back three-quarter to us, small in frame (about 35 percent of frame height). Pose exactly: her RIGHT hand holds a long steel ladle in a steel pot of plain simmering white milk (only milk, nothing else in it), stirring; her LEFT hand rests flat on the counter edge to the left of the stove. She has exactly TWO arms, each from its own shoulder; no arm hangs at her side; count: two hands only. Steam rising. Same woman, sage saree with maroon border, maroon blouse, green glass bangles and low bun as the hook frame (image 4). Mummy: face as the face reference, build exactly as the Mummy sheet, not slimmer, not heavier. Painted cinematic anime background in exactly the look of image 1, characters flat cel-shaded. No text, letters or logos.",
+   "refs": [
+    "projects/film-02-mummy-birthday/set/KITCHEN-M.png",
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-evening-c.png",
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-E.png",
+    "/Users/sourabh/Desktop/sourabh-anime/projects/film-02-mummy-birthday/frames/A-hook-s1-s2/H1.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/B-s3-s5/S5-01.png",
+   "aspect": "16:9"
+  },
+  {
+   "id": "S5-10",
+   "prompt": "Image 1 is the kitchen master. Camera in the corner by the sink window at 1.4 m, looking diagonally back across the kitchen; the arch at frame left behind her. Mummy stands at the stove, head and shoulders large, her face about 40 percent of the frame width, her head turned over her right shoulder so her face and BOTH irises point to screen LEFT at the empty dark arch on the left side of the frame (she does not look right or at the camera). Completely still: holding back hurt, inner brows up and together, lips pressed, chin pushed up a little, eyes fixed and dry. Warm orange evening window light on her face, steam rising softly at the lower frame edge. Mummy: Indian mother about 35, a clear adult, face exactly as the Mummy face reference, body build exactly as the Mummy sheet, not slimmer, not heavier; sage green everyday cotton saree with a maroon border (exactly as the evening saree sheet), hair in a low bun, no gajra, glass bangles, mangalsutra. Painted cinematic anime background in exactly the look of image 1 (same room, same furniture, same painting style, only the camera moves), characters flat cel-shaded with clean lines like a TV anime. No text, letters, numbers or logos anywhere. Eyes dry, no tears. Eyes dry, no tears, no wet streaks or shine on the cheeks. Same woman, saree, maroon blouse, green glass bangles, pot and stove as the hook frame (second last image); face expression as the holding-back-hurt reference (last image).",
+   "refs": [
+    "projects/film-02-mummy-birthday/set/KITCHEN-M.png",
+    "projects/film-02-mummy-birthday/chars/mummy-face-D2.png",
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-evening-c.png",
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-E.png",
+    "/Users/sourabh/Desktop/sourabh-anime/projects/film-02-mummy-birthday/frames/A-hook-s1-s2/H1.png",
+    "/Users/sourabh/Desktop/sourabh-anime/projects/film-02-mummy-birthday/chars/expr-cells/4-holding-back-hurt.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/B-s3-s5/S5-10.png",
+   "aspect": "16:9"
+  },
+  {
+   "id": "S5-16",
+   "prompt": "Image 1 is the son's room master. Camera in the desk and window corner behind the son's RIGHT shoulder at 1.3 m, looking diagonally back across the room to the open bedroom door. At frame right, near and soft: his back three-quarter in the gaming chair, over-ear headphones fully on, navy ringer tee, facing his monitor, not turning. Centre left, in the open doorway, Mummy stands head to toe, about half the frame height, warm hall light behind her, her right hand resting on the door frame, her left hand holding the end of her pallu at her waist. She looks screen right at him, tender and tired, NOT smiling: inner brow ends raised a little and soft, upper lids lowered and heavy, eyes on him, mouth relaxed with the corners level to slightly down, lips just parted mid-word, a tired sadness; eyes dry, no tears, no wet streaks or shine on the cheeks. Face expression as the tender-tired reference (last image) but with NO smile. Maroon blouse, green glass bangles as in the hook frame. Evening: dusk window, blue monitor glow in the room. Mummy: Indian mother about 35, a clear adult, face exactly as the Mummy face reference, body build exactly as the Mummy sheet, not slimmer, not heavier; sage green everyday cotton saree with a maroon border (exactly as the evening saree sheet), hair in a low bun, no gajra, glass bangles, mangalsutra. The son (19 to 20, average build, not muscular, not skinny): face and hair exactly as the lead sheet, navy ringer t-shirt with mustard collar and mustard sleeve cuffs, black shorts, barefoot; his RIGHT eye honey gold, his left eye dark brown. Painted cinematic anime background in exactly the look of image 1 (same room, same furniture, same painting style, only the camera moves), characters flat cel-shaded with clean lines like a TV anime. No text, letters, numbers or logos anywhere. Eyes dry, no tears.",
+   "refs": [
+    "projects/film-02-mummy-birthday/set/HISROOM-M.png",
+    "projects/film-02-mummy-birthday/chars/mummy-face-D2.png",
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-evening-c.png",
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-E.png",
+    "projects/film-02-mummy-birthday/chars/lead-sheet-C.png",
+    "/Users/sourabh/Desktop/sourabh-anime/projects/film-02-mummy-birthday/chars/expr-cells/6-tender-tired.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/B-s3-s5/S5-16.png",
+   "aspect": "16:9"
+  },
+  {
+   "id": "S5-14",
+   "aspect": "16:9",
+   "out": "projects/film-02-mummy-birthday/frames/B-s3-s5/S5-14.png",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/B-s3-s5/S5-14-orig.png"
+   ],
+   "prompt": "Image 1 is our frame. Change ONLY one thing: remove the black headphones lying on the desk at the lower right corner; that part of the desk and mouse mat is empty (he is wearing his headphones, out of frame). Her hands, the covered plate, his arm and everything else stay exactly identical. No text, letters or logos. Painted cinematic anime background, characters flat cel-shaded."
+  },
+  {
+   "id": "S3-04",
+   "aspect": "16:9",
+   "out": "projects/film-02-mummy-birthday/frames/B-s3-s5/S3-04.png",
+   "refs": [
+    "projects/film-02-mummy-birthday/set/HALL-M.png",
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-E.png"
+   ],
+   "prompt": "Top-down view straight down onto the wooden dining table top from image 1 (same wood, warm late-morning sunlight with soft window-bar shadows). Mummy's two hands enter from the bottom of frame holding a plain white cardboard mithai box with its lid ON, tied with a thin red string, closed, nothing inside visible, about 10 cm above the table, palms under its sides; exactly two plain GOLD bangles on each wrist, no glass or coloured bangles; the edge of her rani-pink saree with gold border at the frame edge. Only hands, wrists and the closed box; no face, no sweets anywhere. No text, letters or logos. Eyes dry, no tears, no wet streaks or shine on the cheeks. Painted cinematic anime background exactly in the look of image 1, characters flat cel-shaded."
+  },
+  {
+   "id": "S4-02",
+   "aspect": "16:9",
+   "out": "projects/film-02-mummy-birthday/frames/B-s3-s5/S4-02.png",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/B-s3-s5/S4-04.png",
+    "projects/film-02-mummy-birthday/chars/mummy-face-D2.png",
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-E.png",
+    "projects/film-02-mummy-birthday/chars/lead-sheet-C.png"
+   ],
+   "prompt": "Image 1 is our close frame of this shot: same hall, same light, same woman. Draw the medium version from slightly further back: camera south-east of the dining table at seated height looking north-west. Mummy sits on the dining chair at frame right, seen from the waist up, three-quarter to camera, holding her phone in both hands at chest height reading it; the phone screen faces her and lights her face softly. On the table in front of her: a plain white cardboard mithai box with its lid ON, tied with a thin red string, closed, nothing inside visible. Her face: a real small smile reading birthday wishes: both mouth corners up softly, lips closed, lower lids pushed up with a gentle eye crinkle, brows relaxed. Far behind across the hall at the window at frame left, the son small with his back to her, phone at his ear. Face exactly as image 2, build exactly as image 3; rani-pink silk saree with gold border, jasmine gajra in her bun, gold jhumkas, exactly two plain GOLD bangles on each wrist, no glass or coloured bangles, mangalsutra. Son as image 4: navy ringer tee, black shorts. No text, letters or logos. Eyes dry, no tears, no wet streaks or shine on the cheeks. Painted cinematic anime background exactly in the look of image 1, characters flat cel-shaded."
+  },
+  {
+   "id": "S4-05",
+   "aspect": "16:9",
+   "out": "projects/film-02-mummy-birthday/frames/B-s3-s5/S4-05.png",
+   "refs": [
+    "projects/film-02-mummy-birthday/set/HALL-M.png"
+   ],
+   "prompt": "Image 1 is the hall master. Insert at table height on the wooden dining table: a plain white cardboard mithai box with its lid ON, tied with a thin red string, closed, nothing inside visible (no pattern, no printing), and beside it her white jasmine gajra lying on the table, a little wilted and limp, a few petals browning. Late morning light, soft window light across the wood, dust in the light, the hall soft and blurred in the background. No people. No text, letters or logos. Eyes dry, no tears, no wet streaks or shine on the cheeks. Painted cinematic anime background exactly in the look of image 1, characters flat cel-shaded."
+  },
+  {
+   "id": "S3-05-fix",
+   "aspect": "16:9",
+   "out": "projects/film-02-mummy-birthday/frames/B-s3-s5/S3-05-fix.png",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/B-s3-s5/S3-05.png"
+   ],
+   "prompt": "Image 1 is our frame. Change ONLY two things: the box on the table becomes a plain white cardboard mithai box with its lid ON, tied with a thin red string, closed, nothing inside visible; her bangles become exactly two plain GOLD bangles on each wrist, no glass or coloured bangles. Her face, hair, pose, the room, the light and everything else stay exactly identical. No text, letters or logos. Eyes dry, no tears, no wet streaks or shine on the cheeks. Painted cinematic anime background exactly in the look of image 1, characters flat cel-shaded."
+  },
+  {
+   "id": "S4-04-fix",
+   "aspect": "16:9",
+   "out": "projects/film-02-mummy-birthday/frames/B-s3-s5/S4-04-fix.png",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/B-s3-s5/S4-04.png"
+   ],
+   "prompt": "Image 1 is our frame. Change ONLY her bangles: exactly two plain GOLD bangles on each wrist, no glass or coloured bangles. Her face, hair, phone, pose, the room and the light stay exactly identical. No text, letters or logos. Eyes dry, no tears, no wet streaks or shine on the cheeks. Painted cinematic anime background exactly in the look of image 1, characters flat cel-shaded."
+  },
+  {
+   "id": "S5-12",
+   "aspect": "16:9",
+   "out": "projects/film-02-mummy-birthday/frames/B-s3-s5/S5-12.png",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/B-s3-s5/S5-12-orig.png"
+   ],
+   "prompt": "Image 1 is our frame. Change ONLY her face in profile: NO smile. Eyes open, lowered to the pot, lids heavy and tired, mouth closed with the corners turned down, a quiet sad tiredness. Everything else exactly identical. No text, letters or logos. Eyes dry, no tears, no wet streaks or shine on the cheeks. Painted cinematic anime background exactly in the look of image 1, characters flat cel-shaded."
+  },
+  {
+   "id": "S3-01-b",
+   "prompt": "Image 1 is our frame. Edit it: the front door is now OPEN and bright daylight floods in through it across the floor; Mummy steps in through the doorway, head to toe, about half the frame height, looking screen right toward her son, happy. Mummy face exactly as image 2, build exactly as image 3: rani-pink silk saree with gold border, jasmine gajra in her bun, gold jhumkas, exactly two GOLD bangles on each wrist (no glass or coloured bangles); a plain white cardboard mithai box with its lid ON, tied with a thin red string, closed, nothing inside visible, held in BOTH hands palms under; small cloth shop bag on her left wrist. Keep everything else in image 1 exactly identical: same camera, framing, room, light, people, colours and drawing style. No text, letters or logos. Eyes dry, no tears, no wet streaks or shine on the cheeks.",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/B-s3-s5/S3-01.png",
+    "projects/film-02-mummy-birthday/chars/mummy-face-D2.png",
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-E.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/B-s3-s5/S3-01-b.png",
+   "aspect": "16:9"
+  },
+  {
+   "id": "S5-11-b",
+   "prompt": "Image 1 is our frame. Edit ONLY the hand: his fingers now grip the mouse and press the left button, the hand shifted a little forward, moving on with the game. Keep everything else in image 1 exactly identical: same camera, framing, room, light, people, colours and drawing style. No text, letters or logos. Eyes dry, no tears, no wet streaks or shine on the cheeks.",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/B-s3-s5/S5-11.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/B-s3-s5/S5-11-b.png",
+   "aspect": "16:9"
+  },
+  {
+   "id": "S5-13-b",
+   "prompt": "Image 1 is our frame (the dome resting down on the plate). Draw the moment just before: her hands hold the domed steel cover about 6 cm ABOVE the plate, lowering it; the dome still hides the food completely from this top-down angle, only a dark shadow gap and the shiny plate rim show, no food visible. Keep everything else in image 1 exactly identical: same camera, framing, room, light, people, colours and drawing style. No text, letters or logos. Eyes dry, no tears, no wet streaks or shine on the cheeks.",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/B-s3-s5/S5-13.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/B-s3-s5/S5-13-b.png",
+   "aspect": "16:9"
+  },
+  {
+   "id": "S5-14-b",
+   "prompt": "Image 1 is our frame. Edit: the covered steel plate (plate with domed steel cover) sits on the desk by his left elbow, exactly where it is in image 1, and her hands are gone from the frame. His arm unchanged. Keep everything else in image 1 exactly identical: same camera, framing, room, light, people, colours and drawing style. No text, letters or logos. Eyes dry, no tears, no wet streaks or shine on the cheeks. Also remove the headphones lying on the desk at the lower right: the desk there is empty (he is wearing his headphones).",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/B-s3-s5/S5-14-orig.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/B-s3-s5/S5-14-b.png",
+   "aspect": "16:9"
+  },
+  {
+   "id": "S5-15",
+   "prompt": "Image 1 is our frame. Edit: add a steel plate with a domed steel cover on the desk just left of the keyboard, beside his left forearm and elbow, between his body and the monitor stand, untouched, catching a little blue monitor light. The monitor screen stays a plain blank glow. Keep everything else in image 1 exactly identical: same camera, framing, room, light, people, colours and drawing style. No text, letters or logos. Eyes dry, no tears, no wet streaks or shine on the cheeks.",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/B-s3-s5/S5-03.png",
+    "projects/film-02-mummy-birthday/frames/B-s3-s5/S5-14-orig.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/B-s3-s5/S5-15.png",
+   "aspect": "16:9"
+  },
+  {
+   "id": "S3-02-mouths",
+   "prompt": "Image 1 is our frame. Draw a 3x2 grid of six identical crops of ONLY Mummy's head from image 1 (same size, angle, light, hair, eyes, expression and drawing style; head locked, do not simplify), changing ONLY the mouth: 1 lips truly closed and relaxed (not a wider smile), 2 slightly open, 3 open, 4 wide open, 5 rounded 'oo', 6 wide 'ee'. Thin white gutters between cells. No text, numbers or labels. Eyes dry, no tears, no wet streaks or shine on the cheeks.",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/B-s3-s5/S3-02.png",
+    "projects/film-02-mummy-birthday/chars/mummy-face-D2.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/B-s3-s5/S3-02-mouths.png",
+   "aspect": "3:2"
+  },
+  {
+   "id": "S3-03-mouths",
+   "prompt": "Image 1 is our frame. Draw a 3x2 grid of six identical crops of ONLY the son's head from image 1 (same size, angle, light, hair, eyes, expression and drawing style; head locked, do not simplify), changing ONLY the mouth: 1 lips truly closed and relaxed (not a wider smile), 2 slightly open, 3 open, 4 wide open, 5 rounded 'oo', 6 wide 'ee'. Thin white gutters between cells. No text, numbers or labels. Eyes dry, no tears, no wet streaks or shine on the cheeks.",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/B-s3-s5/S3-03.png",
+    "projects/film-02-mummy-birthday/chars/lead-sheet-C.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/B-s3-s5/S3-03-mouths.png",
+   "aspect": "3:2"
+  },
+  {
+   "id": "S5-04-mouths",
+   "prompt": "Image 1 is our frame. Draw a 3x2 grid of six identical crops of ONLY the son's head from image 1 (same size, angle, light, hair, eyes, expression and drawing style; head locked, do not simplify), changing ONLY the mouth: 1 lips truly closed and relaxed (not a wider smile), 2 slightly open, 3 open, 4 wide open, 5 rounded 'oo', 6 wide 'ee'. Thin white gutters between cells. No text, numbers or labels. Eyes dry, no tears, no wet streaks or shine on the cheeks.",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/B-s3-s5/S5-04.png",
+    "projects/film-02-mummy-birthday/chars/lead-sheet-C.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/B-s3-s5/S5-04-mouths.png",
+   "aspect": "3:2"
+  },
+  {
+   "id": "S5-05-b",
+   "prompt": "Image 1 is our frame. Edit ONLY her eyes, brows and mouth (head locked, same size and angle): she has finished taking in his shout and settled into held-back hurt: inner brows up and together, lips pressed, mouth corners down, chin pushed up a little, eyes dry and fixed on the arch. Face exactly as image 2. Keep everything else in image 1 exactly identical: same camera, framing, room, light, people, colours and drawing style. No text, letters or logos. Eyes dry, no tears, no wet streaks or shine on the cheeks.",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/H1.png",
+    "projects/film-02-mummy-birthday/chars/mummy-face-D2.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/B-s3-s5/S5-05-b.png",
+   "aspect": "16:9"
+  }
+ ]
+}

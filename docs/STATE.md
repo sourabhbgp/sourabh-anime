@@ -1,5 +1,17 @@
 # State
 
+## 2026-11-14 (night): Film 02 PAUSED after rough-v2 review. RESUME: `projects/film-02-mummy-birthday/NEXT-SESSION.md`
+
+- Branch `film/02-mummy-birthday`. rough-v2 (3:10) scored 6/10 by QA; Sourabh's notes + QA + continuity lists are all in
+  NEXT-SESSION.md. Say "resume film 02". Do Thaliyan stays parked.
+
+## 2026-11-14 (later): Film 02 "Mummy ka Birthday" STARTED (branch `film/02-mummy-birthday`)
+
+- YouTube long-form (16:9) retelling of reel four part 1, same story, cinematic direction. Plan and decisions:
+  `projects/film-02-mummy-birthday/README.md`. Do Thaliyan PARKED until its script is final.
+- Mummy = same Mummy, detail improved (no second Mummy); son = the yellow-eyed lead; no length cap.
+- Next: step 1, characters (Mummy detail pass, lead as son).
+
 ## 2026-11-14: next reel picked (heartbreak and healing), session closed by Sourabh
 
 - Next reel: **Sourabh heals from a heartbreak** (opens on a girl leaving him, heals with family/friend care, ends warm).

@@ -1,0 +1,24 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "mummy-turn",
+   "refs": [
+    "projects/film-02-mummy-birthday/chars/mummy-face-D2.png",
+    "projects/film-02-mummy-birthday/chars/lead-sheet-A.png"
+   ],
+   "prompt": "Character model sheet for a cinematic 2D Indian anime film, 16:9, plain warm light grey background, no text, no labels, no letters anywhere. She is EXACTLY the woman in image 1: same face, same drawing style and detail (adult almond eyes with dark brown irises, defined lash line, soft brows, soft blush, fine ink lines, flat cel colours with one soft shadow tone, warm and lifelike, never a round-eyed cartoon). Indian mother about 35 to 40, a clear adult, never childlike, never old; short (about 5 feet 2 inches), soft plump build, round soft face with full cheeks, warm medium-brown skin, small round red bindi, red sindoor in the parting, black hair in a neat low bun with a jasmine gajra, a few loose strands at the temples, no grey hair, gold jhumka earrings, black-bead mangalsutra, two gold bangles on each wrist. Rani-pink Banarasi silk saree with a broad gold zari border and small gold buttis, pleats at the front, pallu over her LEFT shoulder falling down her back, matching rani-pink blouse with gold border on the elbow-length sleeves, simple flat sandals. Use image 2 ONLY for the sheet layout (do not copy the young man). Layout: top row, four head-and-shoulder views at large size: front, three-quarter, side profile, back of the head showing the bun and gajra. Bottom row, four full-body standing views head to toe, same height and same scale: front, three-quarter, side profile, back; arms relaxed, hands loosely together in front at the waist in the front view, real five-finger hands. Adult proportions: head about one seventh of her standing height. Calm warm face with a soft closed-mouth smile, eyes dry. Same person in every view.",
+   "out": "projects/film-02-mummy-birthday/chars/mummy-sheet-E.png"
+  },
+  {
+   "id": "mummy-expr",
+   "refs": [
+    "projects/film-02-mummy-birthday/chars/mummy-face-D2.png"
+   ],
+   "prompt": "Expression sheet for a cinematic 2D Indian anime film, 16:9, a clean 3x2 grid of six equal head-and-shoulder panels of the SAME woman, same three-quarter angle, same size, plain warm light grey background in every panel, thin white gutters, no text, no labels, no letters anywhere. She is EXACTLY the woman in image 1: same face, same drawing style and detail (adult almond eyes with dark brown irises, defined lash line, soft brows, soft blush, fine ink lines, flat cel colours with one soft shadow tone, warm and lifelike, never a round-eyed cartoon). Indian mother about 35 to 40, a clear adult, never childlike, never old; short (about 5 feet 2 inches), soft plump build, round soft face with full cheeks, warm medium-brown skin, small round red bindi, red sindoor in the parting, black hair in a neat low bun with a jasmine gajra, a few loose strands at the temples, no grey hair, gold jhumka earrings, black-bead mangalsutra, two gold bangles on each wrist. Rani-pink Banarasi silk saree with a broad gold zari border and small gold buttis, pleats at the front, pallu over her LEFT shoulder falling down her back, matching rani-pink blouse with gold border on the elbow-length sleeves, simple flat sandals. Panel 1 (top left): delighted and a little shy, showing off her new saree: eyebrows raised, eyes bright with the lower lids lifted, open happy smile, head tilted. Panel 2 (top middle): hopeful, about to ask her son something: eyebrows softly raised, eyes looking up at him with lids high, mouth closed with one corner just lifting. Panel 3 (top right): a little let down: smile gone, lips pressed together, mouth corners turned DOWN, one eyebrow slightly raised, eyes lowering. Panel 4 (bottom left): holding back hurt: inner eyebrows raised and drawn together, lips pressed tight, chin pushed up, eyes dry and fixed on one point, no tears. Panel 5 (bottom middle): quiet crying alone: inner eyebrows up and together, eyes open and welling, exactly ONE small tear on one cheek, mouth closed with the corners down, no sobbing, eyes not squeezed. Panel 6 (bottom right): tender and tired: soft eyebrows, lids a little lowered, a small kind closed-mouth smile with sad eyes, eyes dry. No sweat drops, no blush lines, no anime symbols.",
+   "out": "projects/film-02-mummy-birthday/chars/mummy-expr-E.png"
+  }
+ ]
+}

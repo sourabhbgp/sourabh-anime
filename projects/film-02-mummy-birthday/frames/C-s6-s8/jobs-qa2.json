@@ -1,0 +1,42 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "S8-03-v3",
+   "refs": [
+    "projects/film-02-mummy-birthday/chars/lead-sheet-C.png",
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S8-02.png",
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/refs2/S8-03-body-no-face.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S8-03-v3.png",
+   "prompt": "Image 1 is the young man's character sheet (his face, messy black hair, one GOLD eye on HIS RIGHT side and one brown eye, navy short-sleeve t-shirt with yellow bands). Image 2 is the dark hall at night seen from his bedroom doorway: the sofa, the warm lamp, the dining table with a white box, and HER bedroom door, the warm wooden door near the middle of the hall. Image 3 is a crop of our approved shot of him (neck down): over-ear headphones around his NECK, navy tee, standing in his doorway, his room's blue light behind him at the right. Draw a medium close shot, 16:9: him at the RIGHT of the frame, head and shoulders, standing in his doorway with the door frame beside him and his blue-lit room behind him at the right edge; the dark hall of image 2 fills the left and middle of the frame behind him, slightly soft, with her door visible at the left of centre in the warm lamp light. His head is turned toward screen LEFT and his EYES look screen LEFT, LEVEL, straight across the hall at HER DOOR (not down at the floor, not at the camera). His face is GUILT with a quiet resolve forming, sad and soft, NOT angry: the INNER ENDS of both eyebrows are RAISED UP and drawn a little together (brows lifted, forehead slightly creased upward), never pulled down, no frown, no scowl; eyes open, steady and a little sad on the door; lips closed and softly pressed; dry eyes; no smile. A faint warm touch of the hall lamp on his face from the left, blue room light on his right side. Same detailed anime film style as the references (painted, detailed, not flat, not childish), 16:9 landscape."
+  },
+  {
+   "id": "S7-03-v2-tap",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-03-v2.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-03-v2-tap.png",
+   "prompt": "Image 1 is our approved frame. Edit image 1 in place: keep EVERYTHING identical (camera, desk, cover, tumbler, phone, keyboard, light, his bare forearm and hand position). Change ONLY his index finger: it comes down the last few millimetres so the fingertip now TOUCHES the phone screen, tapping it at the same spot it was hovering over (the lower middle of the screen). The finger's shadow meets the fingertip. The screen stays a plain empty flat pale glow, no text, no icons. Same drawing quality as image 1."
+  },
+  {
+   "id": "S7-11-v2-lift",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-11-v2.png",
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/refs2/S7-11-thali-no-sleeve.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-11-v2-lift.png",
+   "prompt": "Image 1 is our approved frame (top-down: his bare left hand on the knob of a domed steel cover on a steel thali plate). Image 2 shows exactly what is under that cover (our approved food: two rotis folded, a katori of dal, a katori of aloo-matar sabzi, a katori of kheer with cashews, EXACTLY TWO pieces of kaju katli with silver foil, on the steel thali; cold food, no steam). Edit image 1 in place: keep the camera, framing, desk, keyboard, mouse, lamp, plant, tumbler, phone and light identical. Change ONLY this: his same bare left hand has lifted the domed cover by its knob and holds it raised and tilted up toward the upper left, so the whole thali underneath is now uncovered and seen from above, laid out like image 2 (same food, same katoris, exactly two kaju katli). The plate stays in the same place and size. Bare forearm, no sleeve, no cuff. Correct hand anatomy. Same drawing quality as image 1."
+  },
+  {
+   "id": "S6-05-v2-end",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S6-04-v2.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S6-05-v2-end.png",
+   "prompt": "Image 1 is our approved frame. Edit image 1 in place: keep EVERYTHING identical: same camera, same framing, the phone in exactly the same place and size, the same four fingers behind the phone, the same palm, wrist, sleeve, pillow, window and room, the same night light, pixel for pixel. Change ONLY her thumb: it leaves the left edge of the phone and its soft pad comes to rest gently and tenderly on the screen, at about ONE THIRD of the way down from the top of the screen and slightly LEFT of the screen's centre, as if softly touching a small face there; thumb relaxed and slightly bent, not pressing, covering only a small part of the screen (less than a sixth of it). The rest of the screen stays a completely empty flat even pale white glow, no text, no icons, no picture. The thumb stays attached to the same hand, correct anatomy, five fingers, no jewellery. Same drawing quality as image 1."
+  }
+ ]
+}

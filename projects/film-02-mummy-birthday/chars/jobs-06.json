@@ -1,0 +1,25 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "evening-b",
+   "refs": [
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-evening.png",
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-E.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/chars/mummy-sheet-evening-b.png",
+   "prompt": "Edit image 1, a character model sheet. Keep EVERYTHING identical (layout, face, hair, clothes, colours, line style, background, poses). Change ONLY her body build to match the woman in image 2 exactly: a soft, plump, rounded mother's build (fuller arms, fuller waist and hips, rounder shoulders, a little fuller face and chin), same short height (about 5 feet 2 inches). Not thin, not slim."
+  },
+  {
+   "id": "night-b",
+   "refs": [
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-night.png",
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-E.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/chars/mummy-sheet-night-b.png",
+   "prompt": "Edit image 1, a character model sheet. Keep EVERYTHING identical (layout, face, hair, clothes, colours, line style, background, poses). Change ONLY her body build to match the woman in image 2 exactly: a soft, plump, rounded mother's build (fuller arms, fuller waist and hips, rounder shoulders, a little fuller face and chin), same short height (about 5 feet 2 inches). Not thin, not slim."
+  }
+ ]
+}

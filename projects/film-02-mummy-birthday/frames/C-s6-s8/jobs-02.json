@@ -1,0 +1,84 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "S6-01-b",
+   "prompt": "Edit image 1: the room light has just been switched OFF. Same camera, same Mummy pose at the switch (her back to us, right hand on the switch). The room is now dark night: cold blue moonlight through the window falls on the bed, the warm white light is gone, a thin warm orange line of hall light glows under the door at the right. Mummy is now a dark blue silhouette-like figure with soft moonlight edges. Keep everything else in the image identical: same camera, framing, room, light, character, outfit, colours and style. No text, letters or logos.",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S6-01.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S6-01-b.png"
+  },
+  {
+   "id": "S6-05-b",
+   "prompt": "Edit image 1: change ONLY the thumb: the thumb now rests gently flat on the lower middle of the screen, touching it, soft and still. Screen stays plain glowing with nothing on it. Keep everything else in the image identical: same camera, framing, room, light, character, outfit, colours and style. No text, letters or logos.",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S6-05.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S6-05-b.png"
+  },
+  {
+   "id": "S7-03-b",
+   "prompt": "Edit image 1: change ONLY the hand: the index fingertip now touches the phone screen, tapping it. Screen stays plain glowing with nothing on it. Keep everything else in the image identical: same camera, framing, room, light, character, outfit, colours and style. No text, letters or logos.",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-03.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-03-b.png"
+  },
+  {
+   "id": "S7-04",
+   "prompt": "Edit image 1: change ONLY his eyes, brows and mouth: the grin stops: mouth closed in a flat line, lips slightly parted at most, eyes still and fixed, no longer focused on the game, brows level and slightly raised, a blank listening face. Head, headphones and light unchanged. Eyes dry, no tears, no wet streaks or shine on the cheeks, no smile. Keep everything else in the image identical: same camera, framing, room, light, character, outfit, colours and style. No text, letters or logos.",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-02.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-04.png"
+  },
+  {
+   "id": "S7-11-b",
+   "prompt": "Edit image 1: the hand has lifted the steel bowl cover up and slightly to the side (still held by its rim in the same hand, higher in the frame, partly cut by the frame edge), revealing on the steel plate ONLY: a small steel bowl of creamy white kheer with a few cashews and saffron strands, and beside it exactly TWO pale beige diamond-shaped kaju katli (cashew sweets) with silver foil on top. Nothing else on the plate: no laddoo, no other sweets. Same top-down camera and light. Keep everything else in the image identical: same camera, framing, room, light, character, outfit, colours and style. No text, letters or logos.",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-11.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-11-b.png"
+  },
+  {
+   "id": "S7-05-v2",
+   "prompt": "Edit image 1: change ONLY the cover on the plate at the front left: replace the domed cloche with an upturned plain shiny steel bowl sitting upside down on the round steel plate, exactly like the cover in image 2. Keep everything else identical: same camera, framing, son, pose, headphones, room, light and style. No text, letters or logos.",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-05.png",
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-01.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-05-v2.png"
+  },
+  {
+   "id": "S7-13",
+   "prompt": "Same bedroom as image 1, night: camera high in the window corner, looking down at the son sitting in the black gaming chair with red trim; behind him the chair back, the bed edge with the navy sheet and the wooden door. No monitor in frame. Medium shot, head to waist. Both his hands are halfway up, rising toward his head, elbows bending forward, fingers open. Head slightly bowed, eyes looking down, frozen guilt, lips pressed. He is the young man of image 2 and image 3 (same face and hair), navy ringer t-shirt with mustard collar and cuffs, black shorts, average build, his RIGHT eye honey gold (picture-left when he faces us) and LEFT eye dark brown. Black over-ear headphones around his neck. Eyes dry, no tears, no wet streaks or shine on the cheeks, no smile. Cold blue monitor light on his face and hands, the room dark blue. Style: painted cinematic anime background like image 1, flat cel-shaded character with clean line art. No text, letters or logos.",
+   "refs": [
+    "projects/film-02-mummy-birthday/set/HISROOM-M.png",
+    "projects/film-02-mummy-birthday/chars/lead-sheet-C.png",
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-02.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-13.png"
+  },
+  {
+   "id": "S8-03",
+   "prompt": "Same night hall as image 1 (the dark hall, the one warm floor lamp by the sofa). Camera inside the hall about 2 m from the son's doorway on the right wall, looking at him. Medium close: he stands in his open doorway at frame right, head and shoulders, face about 30 percent of frame width, his own room behind him glowing cold blue. His face turned to screen LEFT, eyes looking off to screen left toward her door across the hall, a faint warm amber touch of lamp light on the left side of his face. Expression: guilty, quiet resolve forming: brows slightly pinched, eyes steady, lips closed. He is the young man of image 2 and image 3 (same face and hair), navy ringer t-shirt with mustard collar and cuffs, black shorts, average build, his RIGHT eye honey gold (picture-left when he faces us) and LEFT eye dark brown. Black over-ear headphones around his neck. Eyes dry, no tears, no wet streaks or shine on the cheeks, no smile. Style: painted cinematic anime background like image 1, flat cel-shaded character with clean line art. No text, letters or logos.",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S8-02.png",
+    "projects/film-02-mummy-birthday/chars/lead-sheet-C.png",
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-02.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S8-03.png"
+  },
+  {
+   "id": "S8-01",
+   "prompt": "Same night hall as image 1. EXTREME CLOSE-UP insert: the round wall clock with a wooden rim fills about 70 percent of the frame height, centred, seen straight on; a little of the dark blue wall around it, soft warm amber lamp light falling on it from the left, deep shadow on the right. Plain white dial with tick marks only, NO hands and NO numbers (hands will be added later). Style: painted cinematic anime like image 1. No text, letters or logos.",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S8-02.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S8-01.png"
+  }
+ ]
+}

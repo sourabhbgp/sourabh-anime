@@ -1,0 +1,39 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "S7-03-b",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-03-fx.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-03-b-fx.png",
+   "prompt": "Edit image 1: change ONLY the hand: the index fingertip now touches the phone screen, tapping it. Screen stays plain glowing with nothing on it. Keep everything else identical: same camera, framing, room, light, character, outfit, props and style. No text, letters or logos."
+  },
+  {
+   "id": "S7-05-b",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-05-fx.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-05-b.png",
+   "prompt": "Edit image 1: change ONLY his hands and the headphones: he has slid the headphones halfway down, the band at the back of his head and the cups at his jaw below the ears, both his hands (one per side, each from its own shoulder) still holding the cups. Same frozen face. Eyes dry, no tears, no wet streaks or shine on the cheeks, no smile. Keep everything else identical: same camera, framing, room, light, character, outfit, props and style. No text, letters or logos."
+  },
+  {
+   "id": "S7-05-c",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-05-fx.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-05-c.png",
+   "prompt": "Edit image 1: change ONLY his hands and the headphones: the headphones now rest around his neck, cups on his collarbones, and both hands lower to rest on his thighs. Exactly two arms and two hands. Same frozen face. Eyes dry, no tears, no wet streaks or shine on the cheeks, no smile. Keep everything else identical: same camera, framing, room, light, character, outfit, props and style. No text, letters or logos."
+  },
+  {
+   "id": "S7-11-b",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-11-fx.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-11-b-fx.png",
+   "prompt": "Edit image 1 (top-down): his left hand has lifted the domed steel cover up by its knob and slightly to the side (higher in the frame, partly cut by the frame edge), revealing the steel dinner thali, cold, no steam: two folded rotis, a small steel katori of yellow dal, a small steel katori of sabzi, a small steel katori of creamy white kheer with a few cashews, and beside it exactly TWO pale beige diamond-shaped kaju katli with silver foil. No other sweets. The water tumbler stays beside the thali. Keep everything else identical: same camera, framing, room, light, character, outfit, props and style. No text, letters or logos."
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "defaults": {
+  "aspect": "1:1"
+ },
+ "jobs": [
+  {
+   "id": "face-D1",
+   "refs": [
+    "projects/film-02-mummy-birthday/chars/refs/r8-T4-mummy-detail.png"
+   ],
+   "prompt": "Head-and-shoulders character portrait for a cinematic 2D Indian anime film, front three-quarter view, plain warm light grey background, no text. Draw her exactly in the drawing style and detail of image 1 (adult almond-shaped eyes with dark brown irises, defined upper lash line, soft natural brows, gentle nose and lips, soft blush, fine ink lines, flat cel colours with one soft shadow tone, warm and lifelike, not a round-eyed cartoon). She is an Indian mother about 35 to 40 years old, a clear adult (never childlike, never old): soft plump build, round soft face with full cheeks and a soft rounded chin, small rounded nose, warm medium-brown skin, small round red bindi, black hair parted in the middle and pulled into a neat low bun with a jasmine gajra around the bun (a few white jasmine flowers visible behind her ear), a few loose strands at the temples, no grey hair, gold jhumka earrings, thin gold chain. Rani-pink Banarasi silk saree with a broad gold zari border and small gold buttis, pallu over her LEFT shoulder, matching rani-pink blouse with gold border on the sleeves. Calm warm face, soft closed-mouth smile, eyes dry, looking slightly off camera. Large and detailed enough for a 1920x1080 close-up.",
+   "out": "projects/film-02-mummy-birthday/chars/mummy-face-D1.png"
+  },
+  {
+   "id": "face-D2",
+   "refs": [
+    "projects/film-02-mummy-birthday/chars/refs/r8-T4-mummy-detail.png",
+    "projects/film-02-mummy-birthday/chars/refs/old-mummy-door.png"
+   ],
+   "prompt": "Head-and-shoulders character portrait for a cinematic 2D Indian anime film, front three-quarter view, plain warm light grey background, no text. Draw her exactly in the drawing style and detail of image 1 (adult almond-shaped eyes with dark brown irises, defined upper lash line, soft natural brows, gentle nose and lips, soft blush, fine ink lines, flat cel colours with one soft shadow tone, warm and lifelike, not a round-eyed cartoon). She is an Indian mother about 35 to 40 years old, a clear adult (never childlike, never old): soft plump build, round soft face with full cheeks and a soft rounded chin, small rounded nose, warm medium-brown skin, small round red bindi, black hair parted in the middle and pulled into a neat low bun with a jasmine gajra around the bun (a few white jasmine flowers visible behind her ear), a few loose strands at the temples, no grey hair, gold jhumka earrings, thin gold chain. Rani-pink Banarasi silk saree with a broad gold zari border and small gold buttis, pallu over her LEFT shoulder, matching rani-pink blouse with gold border on the sleeves. Calm warm face, soft closed-mouth smile, eyes dry, looking slightly off camera. Large and detailed enough for a 1920x1080 close-up. Image 2 shows who she is (her round face, plump build, bun and gajra): keep that identity, but draw her ONLY in image 1's style and detail, never image 2's cartoon style.",
+   "out": "projects/film-02-mummy-birthday/chars/mummy-face-D2.png"
+  }
+ ]
+}

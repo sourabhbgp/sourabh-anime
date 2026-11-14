@@ -1,0 +1,25 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "evening-c",
+   "refs": [
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-evening-b.png",
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-E.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/chars/mummy-sheet-evening-c.png",
+   "prompt": "Edit image 1, a character model sheet. Keep EVERYTHING identical (layout, face, hair, clothes, colours, line style, background, poses). Change ONLY her body build: she is a little too heavy now. Make her body match the woman in image 2 EXACTLY (same shoulder width, arm thickness, waist and hips as image 2's full-body views): softly rounded, a little plump, not heavy, not slim. Her face also a touch less full, like image 2's face. Same short height."
+  },
+  {
+   "id": "night-c",
+   "refs": [
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-night-b.png",
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-E.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/chars/mummy-sheet-night-c.png",
+   "prompt": "Edit image 1, a character model sheet. Keep EVERYTHING identical (layout, face, hair, clothes, colours, line style, background, poses). Change ONLY her body build: she is a little too heavy now. Make her body match the woman in image 2 EXACTLY (same shoulder width, arm thickness, waist and hips as image 2's full-body views): softly rounded, a little plump, not heavy, not slim. Her face also a touch less full, like image 2's face. Same short height."
+  }
+ ]
+}

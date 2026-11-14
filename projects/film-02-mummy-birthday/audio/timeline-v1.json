@@ -1,0 +1,1096 @@
+{
+ "film": "Film 02 Mummy ka Birthday, part 1",
+ "audio": "film-audio-v1.wav",
+ "fps": 24,
+ "total": 219.67,
+ "picture_end": 217.67,
+ "tail_after_picture": 2.0,
+ "scenes": {
+  "HOOK": 0.0,
+  "S1": 13.9,
+  "S2": 34.95,
+  "S3": 48.45,
+  "S4": 67.45,
+  "S5": 89.45,
+  "S6": 132.74,
+  "S7": 164.24,
+  "S8": 200.67
+ },
+ "cuts": [
+  {
+   "id": "H1",
+   "start": 0.0,
+   "length": 2.752,
+   "start_frame": 0,
+   "frames": 66,
+   "plan_length": 2.9,
+   "change": "the posted hook.wav runs 0.148 s ahead of its timeline.json (cross-correlated on voice, clang and rewind); every hook cut moves 0.148 s earlier so picture meets sound"
+  },
+  {
+   "id": "H2",
+   "start": 2.752,
+   "length": 1.5,
+   "start_frame": 66,
+   "frames": 36
+  },
+  {
+   "id": "H3a",
+   "start": 4.252,
+   "length": 1.96,
+   "start_frame": 102,
+   "frames": 47
+  },
+  {
+   "id": "H3b",
+   "start": 6.212,
+   "length": 0.94,
+   "start_frame": 149,
+   "frames": 23
+  },
+  {
+   "id": "H3c",
+   "start": 7.152,
+   "length": 1.26,
+   "start_frame": 172,
+   "frames": 30
+  },
+  {
+   "id": "H4",
+   "start": 8.412,
+   "length": 1.04,
+   "start_frame": 202,
+   "frames": 25
+  },
+  {
+   "id": "H5",
+   "start": 9.452,
+   "length": 1.46,
+   "start_frame": 227,
+   "frames": 35
+  },
+  {
+   "id": "H6",
+   "start": 10.912,
+   "length": 2.0,
+   "start_frame": 262,
+   "frames": 48
+  },
+  {
+   "id": "H7",
+   "start": 12.912,
+   "length": 0.988,
+   "start_frame": 310,
+   "frames": 24,
+   "plan_length": 0.84,
+   "change": "takes the 0.148 s back so S1-01 still starts at 13.90 (the hook cut point of the posted join)"
+  },
+  {
+   "id": "S1-01",
+   "start": 13.9,
+   "length": 2.6,
+   "start_frame": 334,
+   "frames": 62
+  },
+  {
+   "id": "S1-02",
+   "start": 16.5,
+   "length": 3.05,
+   "start_frame": 396,
+   "frames": 73,
+   "plan_length": 2.7,
+   "change": "+0.35: room after the narrator's last word before her line; the narrator take ends at 19.23 and her line starts 19.75 on S1-03"
+  },
+  {
+   "id": "S1-03",
+   "start": 19.55,
+   "length": 3.7,
+   "start_frame": 469,
+   "frames": 89,
+   "plan_length": 3.2,
+   "change": "+0.50: her line is 2.80 s and starts 0.2 s into the shot; his 'Haan haan' starts 0.2 s after her last word, still on her settle"
+  },
+  {
+   "id": "S1-04",
+   "start": 23.25,
+   "length": 1.5,
+   "start_frame": 558,
+   "frames": 36
+  },
+  {
+   "id": "S1-05",
+   "start": 24.75,
+   "length": 3.0,
+   "start_frame": 594,
+   "frames": 72
+  },
+  {
+   "id": "S1-06",
+   "start": 27.75,
+   "length": 1.9,
+   "start_frame": 666,
+   "frames": 46
+  },
+  {
+   "id": "S1-07",
+   "start": 29.65,
+   "length": 1.8,
+   "start_frame": 712,
+   "frames": 43
+  },
+  {
+   "id": "S1-08",
+   "start": 31.45,
+   "length": 3.5,
+   "start_frame": 755,
+   "frames": 84
+  },
+  {
+   "id": "S2-01",
+   "start": 34.95,
+   "length": 3.0,
+   "start_frame": 839,
+   "frames": 72,
+   "plan_length": 3.0,
+   "change": "unchanged length; every S2 to S8 time is later than the plan by the S1 additions"
+  },
+  {
+   "id": "S2-02",
+   "start": 37.95,
+   "length": 2.5,
+   "start_frame": 911,
+   "frames": 60
+  },
+  {
+   "id": "S2-03",
+   "start": 40.45,
+   "length": 2.5,
+   "start_frame": 971,
+   "frames": 60
+  },
+  {
+   "id": "S2-04",
+   "start": 42.95,
+   "length": 2.5,
+   "start_frame": 1031,
+   "frames": 60
+  },
+  {
+   "id": "S2-05",
+   "start": 45.45,
+   "length": 3.0,
+   "start_frame": 1091,
+   "frames": 72
+  },
+  {
+   "id": "S3-01",
+   "start": 48.45,
+   "length": 3.0,
+   "start_frame": 1163,
+   "frames": 72
+  },
+  {
+   "id": "S3-02",
+   "start": 51.45,
+   "length": 6.0,
+   "start_frame": 1235,
+   "frames": 144
+  },
+  {
+   "id": "S3-03",
+   "start": 57.45,
+   "length": 3.0,
+   "start_frame": 1379,
+   "frames": 72
+  },
+  {
+   "id": "S3-04",
+   "start": 60.45,
+   "length": 1.5,
+   "start_frame": 1451,
+   "frames": 36
+  },
+  {
+   "id": "S3-05",
+   "start": 61.95,
+   "length": 5.5,
+   "start_frame": 1487,
+   "frames": 132
+  },
+  {
+   "id": "S4-01",
+   "start": 67.45,
+   "length": 4.0,
+   "start_frame": 1619,
+   "frames": 96
+  },
+  {
+   "id": "S4-02",
+   "start": 71.45,
+   "length": 3.5,
+   "start_frame": 1715,
+   "frames": 84
+  },
+  {
+   "id": "S4-03",
+   "start": 74.95,
+   "length": 4.0,
+   "start_frame": 1799,
+   "frames": 96
+  },
+  {
+   "id": "S4-04",
+   "start": 78.95,
+   "length": 4.5,
+   "start_frame": 1895,
+   "frames": 108
+  },
+  {
+   "id": "S4-05",
+   "start": 83.45,
+   "length": 6.0,
+   "start_frame": 2003,
+   "frames": 144
+  },
+  {
+   "id": "S5-01",
+   "start": 89.45,
+   "length": 3.0,
+   "start_frame": 2147,
+   "frames": 72
+  },
+  {
+   "id": "S5-02",
+   "start": 92.45,
+   "length": 2.78,
+   "start_frame": 2219,
+   "frames": 67,
+   "plan_length": 2.4,
+   "change": "+0.38: the take runs continuous from 'Beta!' to the split before 'halwa' (2.98 s); her 'Beta!' starts 0.2 s before this cut, over her back in S5-01"
+  },
+  {
+   "id": "S5-03",
+   "start": 95.23,
+   "length": 2.27,
+   "start_frame": 2286,
+   "frames": 54,
+   "plan_length": 2.7,
+   "change": "-0.43: his shout comes 0.05 s after her 'Aaj toh...' as posted (he cuts her off), and starts 0.15 s before his face"
+  },
+  {
+   "id": "S5-04",
+   "start": 97.5,
+   "length": 1.0,
+   "start_frame": 2340,
+   "frames": 24,
+   "plan_length": 1.5,
+   "change": "-0.50: the cut back to her face lands right after 'Mummy!' (the take runs on unbroken: no pause added)"
+  },
+  {
+   "id": "S5-05",
+   "start": 98.5,
+   "length": 4.5,
+   "start_frame": 2364,
+   "frames": 108
+  },
+  {
+   "id": "S5-06",
+   "start": 103.0,
+   "length": 1.5,
+   "start_frame": 2472,
+   "frames": 36
+  },
+  {
+   "id": "S5-07",
+   "start": 104.5,
+   "length": 0.94,
+   "start_frame": 2508,
+   "frames": 23
+  },
+  {
+   "id": "S5-08",
+   "start": 105.44,
+   "length": 1.26,
+   "start_frame": 2531,
+   "frames": 30
+  },
+  {
+   "id": "S5-09",
+   "start": 106.7,
+   "length": 1.04,
+   "start_frame": 2561,
+   "frames": 25
+  },
+  {
+   "id": "S5-10",
+   "start": 107.74,
+   "length": 3.5,
+   "start_frame": 2586,
+   "frames": 84
+  },
+  {
+   "id": "S5-11",
+   "start": 111.24,
+   "length": 2.0,
+   "start_frame": 2670,
+   "frames": 48
+  },
+  {
+   "id": "S5-12",
+   "start": 113.24,
+   "length": 5.0,
+   "start_frame": 2718,
+   "frames": 120
+  },
+  {
+   "id": "S5-13",
+   "start": 118.24,
+   "length": 3.0,
+   "start_frame": 2838,
+   "frames": 72
+  },
+  {
+   "id": "S5-14",
+   "start": 121.24,
+   "length": 3.0,
+   "start_frame": 2910,
+   "frames": 72
+  },
+  {
+   "id": "S5-15",
+   "start": 124.24,
+   "length": 2.5,
+   "start_frame": 2982,
+   "frames": 60
+  },
+  {
+   "id": "S5-16",
+   "start": 126.74,
+   "length": 6.0,
+   "start_frame": 3042,
+   "frames": 144
+  },
+  {
+   "id": "S6-01",
+   "start": 132.74,
+   "length": 2.5,
+   "start_frame": 3186,
+   "frames": 60
+  },
+  {
+   "id": "S6-02",
+   "start": 135.24,
+   "length": 3.0,
+   "start_frame": 3246,
+   "frames": 72
+  },
+  {
+   "id": "S6-03",
+   "start": 138.24,
+   "length": 4.0,
+   "start_frame": 3318,
+   "frames": 96
+  },
+  {
+   "id": "S6-04",
+   "start": 142.24,
+   "length": 4.0,
+   "start_frame": 3414,
+   "frames": 96
+  },
+  {
+   "id": "S6-05",
+   "start": 146.24,
+   "length": 5.0,
+   "start_frame": 3510,
+   "frames": 120
+  },
+  {
+   "id": "S6-06",
+   "start": 151.24,
+   "length": 6.0,
+   "start_frame": 3630,
+   "frames": 144
+  },
+  {
+   "id": "S6-07",
+   "start": 157.24,
+   "length": 7.0,
+   "start_frame": 3774,
+   "frames": 168
+  },
+  {
+   "id": "S7-01",
+   "start": 164.24,
+   "length": 2.0,
+   "start_frame": 3942,
+   "frames": 48
+  },
+  {
+   "id": "S7-02",
+   "start": 166.24,
+   "length": 1.5,
+   "start_frame": 3990,
+   "frames": 36
+  },
+  {
+   "id": "S7-03",
+   "start": 167.74,
+   "length": 2.83,
+   "start_frame": 4026,
+   "frames": 68,
+   "plan_length": 2.4,
+   "change": "+0.43: Neha's 'Bhaiya! ... wish kiya na?' is 2.28 s with no gap; the cut lands in her real pause before 'Kya gift diya?'"
+  },
+  {
+   "id": "S7-04",
+   "start": 170.57,
+   "length": 3.0,
+   "start_frame": 4094,
+   "frames": 72
+  },
+  {
+   "id": "S7-05",
+   "start": 173.57,
+   "length": 3.0,
+   "start_frame": 4166,
+   "frames": 72
+  },
+  {
+   "id": "S7-06",
+   "start": 176.57,
+   "length": 2.1,
+   "start_frame": 4238,
+   "frames": 50
+  },
+  {
+   "id": "S7-07",
+   "start": 178.67,
+   "length": 2.5,
+   "start_frame": 4288,
+   "frames": 60
+  },
+  {
+   "id": "S7-08",
+   "start": 181.17,
+   "length": 2.0,
+   "start_frame": 4348,
+   "frames": 48
+  },
+  {
+   "id": "S7-09",
+   "start": 183.17,
+   "length": 2.0,
+   "start_frame": 4396,
+   "frames": 48
+  },
+  {
+   "id": "S7-10",
+   "start": 185.17,
+   "length": 3.0,
+   "start_frame": 4444,
+   "frames": 72
+  },
+  {
+   "id": "S7-11",
+   "start": 188.17,
+   "length": 4.5,
+   "start_frame": 4516,
+   "frames": 108
+  },
+  {
+   "id": "S7-12",
+   "start": 192.67,
+   "length": 4.0,
+   "start_frame": 4624,
+   "frames": 96
+  },
+  {
+   "id": "S7-13",
+   "start": 196.67,
+   "length": 4.0,
+   "start_frame": 4720,
+   "frames": 96
+  },
+  {
+   "id": "S8-01",
+   "start": 200.67,
+   "length": 3.5,
+   "start_frame": 4816,
+   "frames": 84,
+   "plan_length": 4.0,
+   "change": "-0.50: so 'bas ek ghanta bacha hai' lands on S8-03 with the narrator take unchanged"
+  },
+  {
+   "id": "S8-02",
+   "start": 204.17,
+   "length": 3.5,
+   "start_frame": 4900,
+   "frames": 84,
+   "plan_length": 4.0,
+   "change": "-0.50: same reason"
+  },
+  {
+   "id": "S8-03",
+   "start": 207.67,
+   "length": 6.0,
+   "start_frame": 4984,
+   "frames": 144
+  },
+  {
+   "id": "S8-04",
+   "start": 213.67,
+   "length": 4.0,
+   "start_frame": 5128,
+   "frames": 96
+  }
+ ],
+ "lines": [
+  {
+   "id": "L01",
+   "who": "NARRATOR",
+   "text": "Aaj Sourabh ki Mummy ka birthday hai... aur Sourabh ko yaad hi nahi.",
+   "in": 13.9,
+   "out": 19.226,
+   "starts_on": "S1-01",
+   "perspective": "narrator",
+   "source": "voice-full-b.wav 0.00-5.33"
+  },
+  {
+   "id": "L02",
+   "who": "MUMMY",
+   "text": "Beta! Dekho na... kaisi lag rahi hoon?",
+   "in": 19.752,
+   "out": 22.547,
+   "starts_on": "S1-03",
+   "perspective": "hall",
+   "source": "voice-full-b.wav 6.83-9.63"
+  },
+  {
+   "id": "L03",
+   "who": "BETA",
+   "text": "Haan haan... theek lag rahi ho.",
+   "in": 22.753,
+   "out": 24.501,
+   "starts_on": "S1-03",
+   "perspective": "hall-far",
+   "source": "voice-full-b.wav 10.23-11.99"
+  },
+  {
+   "id": "L04a",
+   "who": "MUMMY",
+   "text": "Beta,",
+   "in": 28.853,
+   "out": 29.447,
+   "starts_on": "S1-06",
+   "perspective": "hall",
+   "source": "voice-full-b.wav 14.59-15.25"
+  },
+  {
+   "id": "L04b",
+   "who": "MUMMY",
+   "text": "mujhe mandir tak le... (muffled, from inside his earbud)",
+   "in": 29.684,
+   "out": 30.927,
+   "starts_on": "S1-07",
+   "perspective": "earbud",
+   "source": "voice-full-b.wav 15.25-16.67"
+  },
+  {
+   "id": "L05",
+   "who": "MUMMY",
+   "text": "Lo beta, mandir ka prasad. Tumhari pasand ki kaju katli bhi laayi hoon.",
+   "in": 51.751,
+   "out": 57.045,
+   "starts_on": "S3-02",
+   "perspective": "hall",
+   "source": "voice-full-b.wav 33.41-38.71"
+  },
+  {
+   "id": "L06",
+   "who": "BETA",
+   "text": "Mummy, baad mein! Rakh do wahin.",
+   "in": 57.653,
+   "out": 59.507,
+   "starts_on": "S3-03",
+   "perspective": "hall",
+   "source": "voice-full-b.wav 39.01-40.88"
+  },
+  {
+   "id": "L07a",
+   "who": "MUMMY",
+   "text": "Beta! Aaj kheer banaun ya gajar ka",
+   "in": 92.25,
+   "out": 95.218,
+   "starts_on": "S5-01",
+   "perspective": "kitchen",
+   "source": "voice-full-b.wav 54.28-57.26"
+  },
+  {
+   "id": "L07b",
+   "who": "MUMMY",
+   "text": "halwa? Aaj toh... (far, through his door)",
+   "in": 95.241,
+   "out": 97.297,
+   "starts_on": "S5-03",
+   "perspective": "far-door",
+   "source": "voice-full-b.wav 57.26-59.33"
+  },
+  {
+   "id": "L08a",
+   "who": "BETA",
+   "text": "Kya hai yaar Mummy!",
+   "in": 97.352,
+   "out": 98.366,
+   "starts_on": "S5-03",
+   "perspective": "his-room",
+   "source": "voice-full-b.wav 59.38-60.53"
+  },
+  {
+   "id": "L08b",
+   "who": "BETA",
+   "text": "Subah se dimaag kha rahi ho! Jo banana hai bana lo, abhi game chal raha hai! (through the doorway, her side)",
+   "in": 98.653,
+   "out": 102.423,
+   "starts_on": "S5-05",
+   "perspective": "doorway-hook",
+   "source": "voice-full-b.wav 60.53-64.46"
+  },
+  {
+   "id": "L09",
+   "who": "MUMMY",
+   "text": "Khaana rakh diya hai, beta... jab time mile, kha lena.",
+   "in": 127.601,
+   "out": 131.477,
+   "starts_on": "S5-16",
+   "perspective": "his-room-door",
+   "source": "voice-full-b.wav 70.46-74.34"
+  },
+  {
+   "id": "L10a",
+   "who": "NEHA",
+   "text": "Bhaiya! Mummy ko birthday wish kiya na? (phone speaker)",
+   "in": 168.151,
+   "out": 170.375,
+   "starts_on": "S7-03",
+   "perspective": "phone",
+   "source": "voice-full-b.wav 90.14-92.56"
+  },
+  {
+   "id": "L10b",
+   "who": "NEHA",
+   "text": "Kya gift diya? (phone speaker)",
+   "in": 170.728,
+   "out": 171.454,
+   "starts_on": "S7-04",
+   "perspective": "phone",
+   "source": "voice-full-b.wav 92.56-93.45"
+  },
+  {
+   "id": "L11",
+   "who": "MUMMY",
+   "text": "kaisi lag rahi hoon? (echo)",
+   "in": 176.853,
+   "out": 178.132,
+   "starts_on": "S7-06",
+   "perspective": "echo",
+   "source": "voice-full-b.wav 94.35-96.09"
+  },
+  {
+   "id": "L12",
+   "who": "MUMMY",
+   "text": "kaju katli bhi laayi hoon (echo)",
+   "in": 178.85,
+   "out": 180.862,
+   "starts_on": "S7-07",
+   "perspective": "echo",
+   "source": "voice-full-b.wav 96.44-98.54"
+  },
+  {
+   "id": "L13",
+   "who": "BETA",
+   "text": "dimaag kha rahi ho! (echo, louder)",
+   "in": 181.293,
+   "out": 182.764,
+   "starts_on": "S7-08",
+   "perspective": "echo",
+   "source": "voice-full-b.wav 98.88-100.70"
+  },
+  {
+   "id": "L14",
+   "who": "NARRATOR",
+   "text": "Gyarah baj chuke hain... dukaanein bhi band ho gayi hain. Aur Mummy ka birthday khatam hone mein bas ek ghanta bacha hai.",
+   "in": 201.524,
+   "out": 209.374,
+   "starts_on": "S8-01",
+   "perspective": "narrator",
+   "source": "voice-full-b.wav 106.20-114.06"
+  }
+ ],
+ "hook_events": {
+  "her call": 0.005,
+  "his shout": 2.512,
+  "slow-motion fall (swell starts)": 6.212,
+  "clang": 8.412,
+  "rewind": 10.912,
+  "clock ticks": 12.912,
+  "hook audio ends, S1 starts": 13.9
+ },
+ "sound_events": [
+  {
+   "t": 16.7,
+   "what": "faint game from his earbuds (S1-02)"
+  },
+  {
+   "t": 17.7,
+   "what": "her bangles behind her door, heard before seen"
+  },
+  {
+   "t": 18.2,
+   "what": "her door latch, the door opens"
+  },
+  {
+   "t": 20.8,
+   "what": "silk on the twirl (under her line, seen)"
+  },
+  {
+   "t": 21.0,
+   "what": "bangles on the twirl"
+  },
+  {
+   "t": 23.35,
+   "what": "game from his earbuds (S1-04)"
+  },
+  {
+   "t": 28.05,
+   "what": "purse lifted off the chair"
+  },
+  {
+   "t": 28.2,
+   "what": "a bangle on the purse strap"
+  },
+  {
+   "t": 29.65,
+   "what": "S1-07 inside his ear: the game fills the mix"
+  },
+  {
+   "t": 30.0,
+   "what": "game hit, in his ear"
+  },
+  {
+   "t": 30.75,
+   "what": "game hit, in his ear"
+  },
+  {
+   "t": 36.85,
+   "what": "silk as she settles at the door (far)"
+  },
+  {
+   "t": 35.25,
+   "what": "a far pressure cooker whistle from a neighbour's kitchen (Do Thaliyan's vetted recording), on the wide pan"
+  },
+  {
+   "t": 40.75,
+   "what": "his game, tiny and far"
+  },
+  {
+   "t": 43.95,
+   "what": "the front door closes softly"
+  },
+  {
+   "t": 46.55,
+   "what": "ONE temple bell ring, its tail carries over the cut into S3"
+  },
+  {
+   "t": 49.35,
+   "what": "front door latch as she comes in"
+  },
+  {
+   "t": 50.05,
+   "what": "her step in, sari and the shop bag"
+  },
+  {
+   "t": 61.2,
+   "what": "the mithai box set on the dining table: dry, no music hit"
+  },
+  {
+   "t": 62.35,
+   "what": "the hall clock"
+  },
+  {
+   "t": 63.35,
+   "what": "the hall clock"
+  },
+  {
+   "t": 64.35,
+   "what": "the hall clock"
+  },
+  {
+   "t": 65.35,
+   "what": "the hall clock"
+  },
+  {
+   "t": 66.35,
+   "what": "the hall clock"
+  },
+  {
+   "t": 71.75,
+   "what": "the hall clock"
+  },
+  {
+   "t": 72.75,
+   "what": "the hall clock"
+  },
+  {
+   "t": 73.75,
+   "what": "the hall clock"
+  },
+  {
+   "t": 78.15,
+   "what": "phone side button: screen off"
+  },
+  {
+   "t": 90.65,
+   "what": "steel ladle on the pot rim"
+  },
+  {
+   "t": 95.73,
+   "what": "gunfire, close (his room), in her pause after 'halwa?'"
+  },
+  {
+   "t": 95.95,
+   "what": "gunfire, in her pause"
+  },
+  {
+   "t": 97.21,
+   "what": "gunfire as her voice ends"
+  },
+  {
+   "t": 95.68,
+   "what": "mouse and keys"
+  },
+  {
+   "t": 97.85,
+   "what": "gunfire under his shout, lower"
+  },
+  {
+   "t": 104.5,
+   "what": "the hook's slow-motion swell (exact part, hook gain)"
+  },
+  {
+   "t": 106.7,
+   "what": "the hook's clang, bounces and ring (exact part, hook gain)"
+  },
+  {
+   "t": 111.84,
+   "what": "one game beep pulls him back"
+  },
+  {
+   "t": 112.24,
+   "what": "his hand moves on: mouse click"
+  },
+  {
+   "t": 114.64,
+   "what": "steel, she cooks alone"
+  },
+  {
+   "t": 116.54,
+   "what": "a spoon touch on steel"
+  },
+  {
+   "t": 119.84,
+   "what": "the domed steel cover comes down on the plate"
+  },
+  {
+   "t": 122.24,
+   "what": "the covered plate set on his desk"
+  },
+  {
+   "t": 122.29,
+   "what": "steel on the desk, tiny ring"
+  },
+  {
+   "t": 121.64,
+   "what": "gunfire low through his headphones"
+  },
+  {
+   "t": 123.04,
+   "what": "gunfire low through his headphones"
+  },
+  {
+   "t": 124.74,
+   "what": "her bangles moving away to the door"
+  },
+  {
+   "t": 133.94,
+   "what": "her light switch: off"
+  },
+  {
+   "t": 135.84,
+   "what": "a far dog, two barks"
+  },
+  {
+   "t": 136.24,
+   "what": "a far scooter passes (fades under S6-03)"
+  },
+  {
+   "t": 164.29,
+   "what": "gunfire at the hard cut"
+  },
+  {
+   "t": 164.54,
+   "what": "gunfire"
+  },
+  {
+   "t": 164.79,
+   "what": "gunfire"
+  },
+  {
+   "t": 165.34,
+   "what": "gunfire"
+  },
+  {
+   "t": 165.59,
+   "what": "hit marker: he is winning"
+  },
+  {
+   "t": 165.84,
+   "what": "gunfire"
+  },
+  {
+   "t": 166.54,
+   "what": "gunfire"
+  },
+  {
+   "t": 166.84,
+   "what": "mouse clicks"
+  },
+  {
+   "t": 167.2,
+   "what": "the phone buzzes on the desk"
+  },
+  {
+   "t": 167.94,
+   "what": "his finger taps the voice note"
+  },
+  {
+   "t": 174.37,
+   "what": "headphones slide off"
+  },
+  {
+   "t": 174.42,
+   "what": "cloth at his neck"
+  },
+  {
+   "t": 175.12,
+   "what": "hit, muffled at his neck"
+  },
+  {
+   "t": 175.52,
+   "what": "'eliminated', unnoticed"
+  },
+  {
+   "t": 183.37,
+   "what": "the clang alone with its ring (the hook's part, 2 dB down: memory)"
+  },
+  {
+   "t": 188.97,
+   "what": "the steel cover lifted off the plate"
+  },
+  {
+   "t": 189.01,
+   "what": "a soft steel clink as it lifts"
+  },
+  {
+   "t": 200.92,
+   "what": "clock tick (S8-01)"
+  },
+  {
+   "t": 201.92,
+   "what": "clock tick (S8-01)"
+  },
+  {
+   "t": 202.92,
+   "what": "clock tick (S8-01)"
+  },
+  {
+   "t": 203.92,
+   "what": "clock tick (S8-01)"
+  },
+  {
+   "t": 204.42,
+   "what": "clock, far"
+  },
+  {
+   "t": 205.42,
+   "what": "clock, far"
+  },
+  {
+   "t": 206.42,
+   "what": "clock, far"
+  },
+  {
+   "t": 213.92,
+   "what": "the clock in the night wide"
+  },
+  {
+   "t": 214.92,
+   "what": "the clock in the night wide"
+  },
+  {
+   "t": 215.92,
+   "what": "the clock in the night wide"
+  },
+  {
+   "t": 216.92,
+   "what": "the clock in the night wide"
+  }
+ ],
+ "music": [
+  {
+   "id": "light",
+   "track": "light.wav",
+   "in": 13.9,
+   "out": 61.8,
+   "fade_in": 0.3,
+   "fade_out": 2.8,
+   "note": "Mummy's theme: Danse Morialta from its start, under the narrator, the door beat and the bell"
+  },
+  {
+   "id": "sad-a",
+   "track": "sad-a.wav",
+   "in": 59.0,
+   "out": 143.64,
+   "fade_in": 2.8,
+   "fade_out": 2.8,
+   "note": "the sad bed: Heartbreaking, from 'Rakh do wahin'"
+  },
+  {
+   "id": "leit",
+   "track": "leit.wav",
+   "in": 140.84,
+   "out": 174.97,
+   "fade_in": 2.8,
+   "fade_out": 2.8,
+   "note": "her theme returns inside the bed, slowed, single notes"
+  },
+  {
+   "id": "sad-b",
+   "track": "sad-b.wav",
+   "in": 172.17,
+   "out": 202.07,
+   "fade_in": 2.8,
+   "fade_out": 2.8,
+   "note": "the bed comes up as the headphones come off: Memory Lane"
+  },
+  {
+   "id": "leit8",
+   "track": "leit8.wav",
+   "in": 199.27,
+   "out": 219.67,
+   "fade_in": 2.8,
+   "fade_out": 3.0,
+   "note": "the first phrase of her theme under the S8 narrator, tailing out"
+  }
+ ],
+ "note": "Times in seconds from the film start; start_frame and frames are on the 24 fps grid (round(start * 24), differences of rounded starts, so frames always add up). 'in'/'out' of a line = audible speech. Hook times are the real posted audio (0.148 s earlier than the posted timeline.json)."
+}

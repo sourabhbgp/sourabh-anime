@@ -1,0 +1,39 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "S7-12-b",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-12-g.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-12-b2.png",
+   "prompt": "Edit image 1: change ONLY his mouth and throat: a hard swallow: lips pressed tight, the throat tightened with a small visible bump, the same guilty brows and eyes fixed down. Eyes dry, no tears, no smile, no blush. Keep everything else identical: same camera, framing, room, light, character, outfit and style. No text, letters or logos."
+  },
+  {
+   "id": "S7-13-b",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-13-g.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-13-b2.png",
+   "prompt": "Edit image 1: change ONLY his arms and hands: both hands now rest on top of his head, fingers in his hair (right hand on the right side, left hand on the left side, each arm from its own shoulder, exactly two arms and two hands), elbows forward, head bowed a little more, the same guilty face. Headphones stay around his neck. Eyes dry, no tears, no smile, no blush. Keep everything else identical: same camera, framing, room, light, character, outfit and style. No text, letters or logos."
+  },
+  {
+   "id": "S8-03-b",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S8-03-g.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S8-03-b.png",
+   "prompt": "Edit image 1: change ONLY his eyes: a slow blink, both eyelids closed. Keep everything else identical: same camera, framing, room, light, character, outfit and style. No text, letters or logos."
+  },
+  {
+   "id": "S7-10",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-05-c.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-10.png",
+   "prompt": "Edit image 1: change ONLY his eyes, brows and head: his eyes drop down to the covered steel thali on the desk corner, head tilted slightly down, inner brows up and together (guilt, dose 2, not angry). Eyes dry, no tears, no smile, no blush. Keep everything else identical: same camera, framing, room, light, character, outfit and style. No text, letters or logos."
+  }
+ ]
+}

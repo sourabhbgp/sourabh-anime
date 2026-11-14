@@ -1,0 +1,15 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "S6-03-b",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S6-03.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S6-03-b.png",
+   "prompt": "Edit image 1: change ONLY her eyes, brows and mouth: the small hope drains away, nothing new on the phone: inner brows up and drawn together, eyelids heavier, eyes lowering, mouth closed with the corners pulled DOWN. Eyes dry, no tears, no wet streaks or shine on the cheeks, no smile. Keep everything else in the image identical: same camera, framing, room, light, character, outfit, colours and style. No text, letters or logos."
+  }
+ ]
+}

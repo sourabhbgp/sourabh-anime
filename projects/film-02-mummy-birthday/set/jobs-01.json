@@ -1,0 +1,43 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "HALL-M",
+   "refs": [
+    "brand/characters/home-location-sheet.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-B-morning.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/set/HALL-M.png",
+   "prompt": "Background plate for a cinematic 2D Indian anime film, 16:9, painted cinematic background style like image 2 (soft painted light, gentle depth haze, rich but calm colour, crisp clean architecture lines), meant to sit behind flat cel-shaded characters. Use image 2 ONLY for the painting style: no people, no village, no hut. ABSOLUTELY NO people or animals. No text, letters, numbers or logos anywhere (calendar grid blank, clock face plain marks only, screens blank or abstract). Eye-level camera about 1.4 m high, camera looking into the corner of the room, floor visible in the bottom quarter, room deep enough for two standing people at about half the frame height. A middle-class Bengaluru home, the same home as image 1 (olive sofa, warm wood furniture, white floor tiles, pale cream walls): THE HALL, early morning about 7:30, warm golden sunlight through a window with printed curtains on the back wall LEFT of the sofa, long soft light patches on the floor. Camera stands near the south wall looking north. Back (north) wall: olive green three-seat sofa in the centre with red and mustard cushions, white split AC and a round wall clock above it, one framed painting, a floor lamp; at the RIGHT end of the back wall a closed wooden bedroom door (hers). LEFT (west) wall: a wooden front door further back, a plain wall calendar hanging just right of the door, a low shoe rack under it, a small rangoli on the floor inside the door, a TV unit nearer the camera. RIGHT (east) wall: an open arched doorway at the back into a kitchen (we glimpse counter and steel utensils), and a closed wooden bedroom door nearer the camera (his). Low wooden coffee table with a patterned rug in front of the sofa; a small four-seat wooden dining table near the kitchen arch, empty top. Ceiling fan. Plants. Outside the window a coconut palm and a gulmohar tree."
+  },
+  {
+   "id": "KITCHEN-M",
+   "refs": [
+    "brand/characters/home-location-sheet.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-B-morning.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/set/KITCHEN-M.png",
+   "prompt": "Background plate for a cinematic 2D Indian anime film, 16:9, painted cinematic background style like image 2 (soft painted light, gentle depth haze, rich but calm colour, crisp clean architecture lines), meant to sit behind flat cel-shaded characters. Use image 2 ONLY for the painting style: no people, no village, no hut. ABSOLUTELY NO people or animals. No text, letters, numbers or logos anywhere (calendar grid blank, clock face plain marks only, screens blank or abstract). Eye-level camera about 1.4 m high, camera looking into the corner of the room, floor visible in the bottom quarter, room deep enough for two standing people at about half the frame height. A middle-class Bengaluru home, the same home as image 1 (olive sofa, warm wood furniture, white floor tiles, pale cream walls): THE KITCHEN, early evening: a white tube light on, warm orange dusk light through the window. Camera stands just inside the arched doorway from the hall, looking in at the corner. An L-shaped granite counter: a two-burner gas stove on the back wall with a steel pot (kheer) on the front burner and a long steel ladle resting beside it, a steel utensil rack and spice jars above; the sink under a window on the right wall, a coconut palm outside. White wall tiles, a plain small calendar on the wall, a fridge at the left edge, enough clear floor in front of the stove for a woman to stand."
+  },
+  {
+   "id": "HISROOM-M",
+   "refs": [
+    "brand/characters/home-location-sheet.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-B-night.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/set/HISROOM-M.png",
+   "prompt": "Background plate for a cinematic 2D Indian anime film, 16:9, painted cinematic background style like image 2 (soft painted light, gentle depth haze, rich but calm colour, crisp clean architecture lines), meant to sit behind flat cel-shaded characters. Use image 2 ONLY for the painting style: no people, no village, no hut. ABSOLUTELY NO people or animals. No text, letters, numbers or logos anywhere (calendar grid blank, clock face plain marks only, screens blank or abstract). Eye-level camera about 1.4 m high, camera looking into the corner of the room, floor visible in the bottom quarter, room deep enough for two standing people at about half the frame height. A middle-class Bengaluru home, the same home as image 1 (olive sofa, warm wood furniture, white floor tiles, pale cream walls): A 19-year-old college boy's BEDROOM, evening: dusk-blue light through the window and the cool glow of a big gaming monitor. Camera near the door, looking into the corner. Against the right wall under the window: a gaming desk with a large monitor (abstract colourful game glow, no readable UI), an RGB keyboard, a mouse, over-ear headphones on a stand, an energy drink can; a black gaming chair facing the desk with its BACK toward the camera and the door. A single bed with a crumpled navy sheet on the left wall, a hoodie thrown on it, own-design abstract posters (no real logos or text), a shelf with a few books and a small football. Slightly messy, lived-in."
+  },
+  {
+   "id": "HERROOM-M",
+   "refs": [
+    "brand/characters/home-location-sheet.png",
+    "projects/film-01-do-thaliyan/prod/look/LOOK-B-night.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/set/HERROOM-M.png",
+   "prompt": "Background plate for a cinematic 2D Indian anime film, 16:9, painted cinematic background style like image 2 (soft painted light, gentle depth haze, rich but calm colour, crisp clean architecture lines), meant to sit behind flat cel-shaded characters. Use image 2 ONLY for the painting style: no people, no village, no hut. ABSOLUTELY NO people or animals. No text, letters, numbers or logos anywhere (calendar grid blank, clock face plain marks only, screens blank or abstract). Eye-level camera about 1.4 m high, camera looking into the corner of the room, floor visible in the bottom quarter, room deep enough for two standing people at about half the frame height. A middle-class Bengaluru home, the same home as image 1 (olive sofa, warm wood furniture, white floor tiles, pale cream walls): A mother's BEDROOM at NIGHT, lights off: deep calm blue darkness, soft moonlight through the window, and one thin warm strip of light from the hall spilling under the closed door at the right. Camera near the door, looking into the corner. A double bed with a floral cotton bedsheet in pink and blue and two pillows, a wooden bedside table with an unlit lamp and a phone lying face down, a tall old wooden wardrobe, a dressing table with a round mirror and a small steel box, a folded rani-pink silk saree on a chair. Quiet, tidy, a little lonely."
+  }
+ ]
+}

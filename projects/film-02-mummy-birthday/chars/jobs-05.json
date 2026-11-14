@@ -1,0 +1,25 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "mummy-evening",
+   "refs": [
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-E.png",
+    "projects/film-02-mummy-birthday/chars/mummy-face-D2.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/chars/mummy-sheet-evening.png",
+   "prompt": "Character model sheet for a cinematic 2D Indian anime film, 16:9, plain warm light grey background, no text, no labels, no letters. She is EXACTLY the woman in image 1 and image 2: same face (image 2), same drawing style, line weight and detail, same body (short, about 5 feet 2 inches, soft plump build), about 35 to 40, a clear adult. Layout: top row, three head-and-shoulder views at large size (front, three-quarter, side profile); bottom row, four full-body standing views head to toe at the same scale (front, three-quarter, side profile, back), arms relaxed, real five-finger hands. Calm, slightly tired neutral face, eyes dry. Same person in every view. Her EVERYDAY EVENING look at home: a plain soft cotton saree in SAGE GREEN with a thin MAROON border, simply draped, pallu over her LEFT shoulder and tucked at the waist for cooking, a plain maroon blouse with elbow-length sleeves; hair in the same neat low bun but NO gajra and no flowers; small gold stud earrings instead of jhumkas; the black-bead mangalsutra; small red bindi and sindoor; one thin gold bangle and one green glass bangle on each wrist; barefoot."
+  },
+  {
+   "id": "mummy-night",
+   "refs": [
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-E.png",
+    "projects/film-02-mummy-birthday/chars/mummy-face-D2.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/chars/mummy-sheet-night.png",
+   "prompt": "Character model sheet for a cinematic 2D Indian anime film, 16:9, plain warm light grey background, no text, no labels, no letters. She is EXACTLY the woman in image 1 and image 2: same face (image 2), same drawing style, line weight and detail, same body (short, about 5 feet 2 inches, soft plump build), about 35 to 40, a clear adult. Layout: top row, three head-and-shoulder views at large size (front, three-quarter, side profile); bottom row, four full-body standing views head to toe at the same scale (front, three-quarter, side profile, back), arms relaxed, real five-finger hands. Calm, slightly tired neutral face, eyes dry. Same person in every view. Her NIGHT look, ready for bed: a soft LAVENDER cotton nightie (long, loose, short sleeves, a small pale floral print), her hair let down from the bun into a SINGLE LOOSE BRAID over her right shoulder with a few loose strands at the face, no flowers, small gold studs, the black-bead mangalsutra, small red bindi, one thin gold bangle on each wrist, barefoot. Draw the back view showing the braid."
+  }
+ ]
+}

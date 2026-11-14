@@ -1,0 +1,27 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "S3-01-new",
+   "refs": [
+    "projects/film-02-mummy-birthday/chars/pose/bg-W1-doorshut.png",
+    "projects/film-02-mummy-birthday/chars/pose/call-ear.png",
+    "projects/film-02-mummy-birthday/chars/lead-sheet-C.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/B-s3-s5/S3-01-new.png",
+   "prompt": "16:9 frame for a cinematic 2D Indian anime film: painted background, flat cel-shaded characters, late-morning sunlight. Image 1 is the LEFT part of the living room exactly as it must look (TV unit, front door, calendar, shoe rack, plants, coffee table, sunlight on the floor): keep it unchanged and complete the room to the RIGHT: a large window with orange-print curtains, a coconut palm and a gulmohar outside, the corner of an olive green sofa with mustard and red cushions at bottom right. Place the young man of image 3 (face, hair, eyes, average build, navy ringer tee with mustard collar and cuffs, black shorts, barefoot) standing near the window at frame RIGHT, large in frame (from mid-thigh up, about 60 % of frame height), in EXACTLY the pose of image 2: back three-quarter to us, looking toward the window, laughing on a phone call, one hand holding the phone to his ear with the arm clearly visible and joined to his shoulder, the other hand in his shorts pocket, both feet flat, balanced. Exactly two arms. No text. The front door is SHUT."
+  },
+  {
+   "id": "S3-01-b-new",
+   "refs": [
+    "projects/film-02-mummy-birthday/chars/pose/bg-W1-dooropen.png",
+    "projects/film-02-mummy-birthday/chars/pose/call-ear.png",
+    "projects/film-02-mummy-birthday/chars/lead-sheet-C.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/B-s3-s5/S3-01-b-new.png",
+   "prompt": "16:9 frame for a cinematic 2D Indian anime film: painted background, flat cel-shaded characters, late-morning sunlight. Image 1 is the LEFT part of the living room exactly as it must look (TV unit, front door, calendar, shoe rack, plants, coffee table, sunlight on the floor): keep it unchanged and complete the room to the RIGHT: a large window with orange-print curtains, a coconut palm and a gulmohar outside, the corner of an olive green sofa with mustard and red cushions at bottom right. Place the young man of image 3 (face, hair, eyes, average build, navy ringer tee with mustard collar and cuffs, black shorts, barefoot) standing near the window at frame RIGHT, large in frame (from mid-thigh up, about 60 % of frame height), in EXACTLY the pose of image 2: back three-quarter to us, looking toward the window, laughing on a phone call, one hand holding the phone to his ear with the arm clearly visible and joined to his shoulder, the other hand in his shorts pocket, both feet flat, balanced. Exactly two arms. No text. The front door is OPEN and his mother stands just inside it exactly as in image 1 (keep her unchanged: pink silk saree, gajra, closed white box with red string, maroon handbag, barefoot), small in the middle distance. He does not look at her."
+  }
+ ]
+}

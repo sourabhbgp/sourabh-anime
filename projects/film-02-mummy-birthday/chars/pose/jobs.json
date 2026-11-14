@@ -1,0 +1,20 @@
+{
+ "defaults": {
+  "aspect": "16:9",
+  "refs": [
+   "projects/film-02-mummy-birthday/chars/lead-sheet-C.png"
+  ]
+ },
+ "jobs": [
+  {
+   "id": "pose-ear",
+   "out": "projects/film-02-mummy-birthday/chars/pose/call-ear.png",
+   "prompt": "Full-body pose reference of ONE young man, 16:9, plain warm light grey background, no text. He is exactly the young man in image 1 (same face, messy black hair, honey-gold RIGHT eye on the picture-left side and dark brown left eye, average build, navy ringer t-shirt with mustard collar and cuffs, black shorts, barefoot). Same drawing style as image 1. Seen from a three-quarter BACK angle (we see his back and the side of his face as he looks slightly to picture-left), standing relaxed, weight on his back foot, both feet flat on the floor, balanced and natural, head level, laughing with his mouth open, eyes almost closed with laughter. He is on a phone call: his RIGHT hand holds a black phone against his RIGHT ear, the ear nearest to us; his right arm is bent with the ELBOW pointing DOWN and close to his ribs, the upper arm hanging from his right shoulder along his side and the forearm going up to the ear; the whole right arm is clearly visible from shoulder to hand, the hand wraps the phone with the thumb in front and four fingers behind. His LEFT hand is in his left shorts pocket. Exactly two arms, each joined to its own shoulder. Anatomically correct."
+  },
+  {
+   "id": "pose-buds",
+   "out": "projects/film-02-mummy-birthday/chars/pose/call-buds.png",
+   "prompt": "Full-body pose reference of ONE young man, 16:9, plain warm light grey background, no text. He is exactly the young man in image 1 (same face, messy black hair, honey-gold RIGHT eye on the picture-left side and dark brown left eye, average build, navy ringer t-shirt with mustard collar and cuffs, black shorts, barefoot). Same drawing style as image 1. Seen from a three-quarter BACK angle (we see his back and the side of his face as he looks slightly to picture-left), standing relaxed, weight on his back foot, both feet flat on the floor, balanced and natural, head level, laughing with his mouth open, eyes almost closed with laughter. He is on a call through white wireless EARBUDS (one visible in his right ear); his RIGHT hand holds his black phone loosely at waist height in front of his body, screen facing him; his LEFT hand is in his left shorts pocket. Both arms relaxed and hanging naturally from their shoulders, elbows bent slightly. Exactly two arms, each joined to its own shoulder. Anatomically correct."
+  }
+ ]
+}

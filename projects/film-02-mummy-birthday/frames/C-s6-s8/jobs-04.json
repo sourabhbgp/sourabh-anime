@@ -1,0 +1,15 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "S7-10",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-05-c.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-10.png",
+   "prompt": "Edit image 1: change ONLY his eyes and head: his eyes drop down to the covered steel plate on the desk corner at his elbow, head tilted slightly down toward it, face still and frozen. Eyes dry, no tears, no wet streaks or shine on the cheeks, no smile. Keep everything else identical: same camera, framing, room, light, headphones at his neck, hands, outfit and style. No text, letters or logos."
+  }
+ ]
+}

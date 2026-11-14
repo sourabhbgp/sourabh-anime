@@ -1,0 +1,40 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "S3-05",
+   "refs": [
+    "projects/film-02-mummy-birthday/chars/pose/ref-S3-05-her.png",
+    "projects/film-02-mummy-birthday/chars/pose/call-ear.png",
+    "projects/film-02-mummy-birthday/chars/lead-sheet-C.png",
+    "projects/film-02-mummy-birthday/set/HALL-M.png",
+    "projects/film-02-mummy-birthday/chars/mummy-face-D2.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/B-s3-s5/S3-05.png",
+   "prompt": "16:9 frame for a cinematic 2D Indian anime film: painted background, flat cel-shaded characters, late-morning sunlight. Camera at the dining table looking across the hall (the hall of image 4: olive sofa, window with orange-print curtains, coffee table, rug, ceiling fan, AC, clock). The mother of image 1 (keep her exactly: face, pink silk saree, gajra, jhumkas, gold bangles, her hands on the closed white box with red string on the table, her soft hurt face looking down at the box, eyes dry) sits close at frame RIGHT, large. The young man of image 3 (face, hair, eyes, average build, navy ringer tee with mustard collar and cuffs, black shorts, barefoot) stands far away at the hall window, small, back three-quarter to us, in EXACTLY the pose of image 2: one hand holding the phone to his ear with the arm clearly joined to his shoulder, the other hand in his pocket, both feet flat, balanced, laughing on the call. Exactly two arms. He is at the window on the LEFT side of the frame, small in the distance. No text."
+  },
+  {
+   "id": "S4-03",
+   "refs": [
+    "projects/film-02-mummy-birthday/chars/pose/ref-S4-03-her.png",
+    "projects/film-02-mummy-birthday/chars/pose/call-ear.png",
+    "projects/film-02-mummy-birthday/chars/lead-sheet-C.png",
+    "projects/film-02-mummy-birthday/set/HALL-M.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/B-s3-s5/S4-03.png",
+   "prompt": "16:9 frame for a cinematic 2D Indian anime film: painted background, flat cel-shaded characters, late-morning sunlight. Over the mother's shoulder from behind her at the dining table: her back of head with the jasmine gajra, gold jhumka and pink silk saree shoulder soft and large at frame RIGHT (exactly as image 1), her hand holding her phone (maroon cover) low near the table edge with its screen a plain light grey rectangle. Across the hall (the hall of image 4) The young man of image 3 (face, hair, eyes, average build, navy ringer tee with mustard collar and cuffs, black shorts, barefoot) stands far away at the hall window, small, back three-quarter to us, in EXACTLY the pose of image 2: one hand holding the phone to his ear with the arm clearly joined to his shoulder, the other hand in his pocket, both feet flat, balanced, laughing on the call. Exactly two arms. He is at the window at frame LEFT, small in the distance, his back to her. No text."
+  },
+  {
+   "id": "S3-03",
+   "refs": [
+    "projects/film-02-mummy-birthday/chars/lead-sheet-C.png",
+    "projects/film-02-mummy-birthday/chars/pose/call-ear.png",
+    "projects/film-02-mummy-birthday/set/HALL-M.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/B-s3-s5/S3-03-new.png",
+   "prompt": "16:9 frame for a cinematic 2D Indian anime film: painted background, flat cel-shaded characters, late-morning sunlight. A medium shot (waist up) of the young man of image 1 (face, messy black hair, honey-gold RIGHT eye on the picture-left side and dark brown left eye, average build, navy ringer tee with mustard collar and cuffs) standing by the hall window (image 3's hall: window with orange-print curtains, palm outside), turned three-quarter toward the camera. He is on a phone call: his RIGHT hand holds the phone to his right ear with the elbow down and the arm clearly joined to his shoulder (as image 2); his LEFT hand is raised to chest height, palm out, in a careless 'later, not now' gesture toward the camera side (where his mother stands, out of frame). His eyes look AWAY toward the window, not at the camera; brows slightly together, mouth open mid-word, careless and busy. Exactly two arms, each from its own shoulder, five fingers on each hand. Her shoulder in pink silk soft and out of focus at the far left edge. No text."
+  }
+ ]
+}

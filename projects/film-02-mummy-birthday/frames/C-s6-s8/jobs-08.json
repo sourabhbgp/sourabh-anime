@@ -1,0 +1,39 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "S7-02-g",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-02.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-02-g.png",
+   "prompt": "Edit image 1: pull the expression back to dose 2: change ONLY his mouth and brows: a SMALL closed-mouth grin at the game (one corner up, no teeth showing), brows relaxed and focused, eyes bright on the screen. Not a big toothy grin. Keep the head, hair, headphones, body, hands, room, light, camera and framing exactly identical. No text, letters or logos."
+  },
+  {
+   "id": "S7-12-g",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-12.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-12-g.png",
+   "prompt": "Edit image 1: change ONLY his brows, eyes and mouth to GUILT: inner ends of both brows pushed UP and drawn together (worried, sorry, NOT angry, no brow lowered), eyes fixed down on the food below the frame, lids a little heavy, mouth pressed closed. Eyes dry, no tears, no wet streaks or shine on the cheeks, no smile, no blush. Keep the head, hair, headphones, body, hands, room, light, camera and framing exactly identical (same pixel positions); change only the eyes, brows and mouth. No text, letters or logos."
+  },
+  {
+   "id": "S7-13-g",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-13.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-13-g.png",
+   "prompt": "Edit image 1: change ONLY his brows, eyes and mouth to heavy GUILT: inner ends of both brows pushed UP and drawn together (sorry and heavy, NOT angry, no frown), eyes open looking down at the desk, lips pressed. Eyes dry, no tears, no wet streaks or shine on the cheeks, no smile, no blush. Keep the head, hair, headphones, body, hands, room, light, camera and framing exactly identical (same pixel positions); change only the eyes, brows and mouth. No text, letters or logos."
+  },
+  {
+   "id": "S8-03-g",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S8-03-fx.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S8-03-g.png",
+   "prompt": "Edit image 1: change ONLY his brows, eyes and mouth to GUILT with resolve forming: inner ends of both brows UP and slightly together (he knows he hurt her, NOT angry, no frown, no lowered brow), eyes looking off to screen left at her door, lips pressed. Eyes dry, no tears, no wet streaks or shine on the cheeks, no smile, no blush. Keep the head, hair, headphones, body, hands, room, light, camera and framing exactly identical (same pixel positions); change only the eyes, brows and mouth. No text, letters or logos."
+  }
+ ]
+}

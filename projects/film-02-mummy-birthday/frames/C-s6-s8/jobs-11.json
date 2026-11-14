@@ -1,0 +1,57 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "S7-02-g",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-02.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-02-g.png",
+   "prompt": "Edit image 1: change ONLY his mouth and brows: a SMALL closed-mouth grin at the game (lips closed, one corner slightly up, no teeth showing), brows relaxed and focused, eyes bright on the screen. Not a big grin. His RIGHT eye stays honey gold (picture-left) and his LEFT eye dark brown. Keep everything else identical: same camera, framing, pixel positions, room, light, pose, hands, props, outfit and style. No text, letters or logos."
+  },
+  {
+   "id": "S7-05-eye",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-05.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-05-eye.png",
+   "prompt": "Edit image 1: change ONLY the colour of his visible eye (the near eye, facing the camera in this side view): it must be DARK BROWN, not gold or yellow. This is his left eye; his gold right eye is on the far side and hidden. Keep everything else identical: same camera, framing, pixel positions, room, light, pose, hands, props, outfit and style. No text, letters or logos."
+  },
+  {
+   "id": "S7-05-b-eye",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-05-b.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-05-b-eye.png",
+   "prompt": "Edit image 1: change ONLY the colour of his visible eye (the near eye, facing the camera in this side view): it must be DARK BROWN, not gold or yellow. This is his left eye; his gold right eye is on the far side and hidden. Keep everything else identical: same camera, framing, pixel positions, room, light, pose, hands, props, outfit and style. No text, letters or logos."
+  },
+  {
+   "id": "S7-05-c-eye",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-05-c.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-05-c-eye.png",
+   "prompt": "Edit image 1: change ONLY the colour of his visible eye (the near eye, facing the camera in this side view): it must be DARK BROWN, not gold or yellow. This is his left eye; his gold right eye is on the far side and hidden. Keep everything else identical: same camera, framing, pixel positions, room, light, pose, hands, props, outfit and style. No text, letters or logos."
+  },
+  {
+   "id": "S7-10-eye",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-10.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S7-10-eye.png",
+   "prompt": "Edit image 1: change ONLY the colour of his visible eye (the near eye, facing the camera in this side view): it must be DARK BROWN, not gold or yellow. This is his left eye; his gold right eye is on the far side and hidden. Keep everything else identical: same camera, framing, pixel positions, room, light, pose, hands, props, outfit and style. No text, letters or logos."
+  },
+  {
+   "id": "S8-04-v2",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/S1-01.png",
+    "projects/film-02-mummy-birthday/chars/lead-sheet-C.png",
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S8-03.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S8-04-v2.png",
+   "prompt": "Image 1 is the hall in the morning. Draw the SAME hall from EXACTLY the same camera position, lens and framing as image 1 (every wall, door, window, sofa, table and fixture at the same place and size), but now late at night: all lights off except the one floor lamp at the far left by the window, which glows warm amber; the rest of the hall dark blue moonlit night, the window dark blue. Her door on the back wall catches faint warm lamp light. Remove any person from the sofa: the sofa is EMPTY, one cushion still dented where he lay. On the dining table, in the dark: a closed plain white mithai box tied with a thin red string, and beside it a wilted jasmine gajra browning at the edges. At the RIGHT edge of the frame, near and cut by the frame edge: the son (as image 2 and image 3: black messy hair, navy ringer t-shirt with mustard collar and cuffs, black shorts, average build) stands BAREFOOT in his open doorway on the right wall, lit from behind by the cold blue light of his room, black over-ear headphones around his neck, his body turned and his eyes looking LEFT across the hall at her door, a quiet guilty face; his right arm hangs at his side, his left hand rests on the door frame (exactly two arms). Eyes dry, no smile. Style: painted cinematic anime background exactly like image 1, flat cel-shaded character. No text, letters or logos."
+  }
+ ]
+}

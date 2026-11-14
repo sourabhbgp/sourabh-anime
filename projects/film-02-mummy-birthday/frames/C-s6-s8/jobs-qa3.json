@@ -1,0 +1,24 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "S6-05-ib2-sheet",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/ib2/start.png",
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/ib2/end.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/ib2/sheet.png",
+   "prompt": "Image 1 is the START frame and image 2 is the END frame of one small, gentle hand movement, both the exact same crop of the same shot: a woman's hand holding a maroon phone in bed at night. Draw ONE image that is a grid of 4 columns and 2 rows, 8 equal panels, edge to edge, no gaps, no borders, no numbers, no text. Every panel is the SAME crop, framing and scale as images 1 and 2. Read order left to right, top row then bottom row. Panel 1 = image 1 exactly. Panel 8 = image 2 exactly. Panels 2 to 7 are the in-between drawings in order: her thumb slowly lifts off the left edge of the phone, moves onto the screen and its soft pad comes down tenderly to rest exactly where it is in image 2; ease out: bigger steps at the start, very small steps at the end as it settles softly. The thumb always stays attached to the same hand, same size and shape. EVERYTHING else identical in all 8 panels: the phone in exactly the same place and angle, the four fingers behind it, the palm, wrist, sleeve, pillow and room unchanged, the screen a plain empty flat pale white glow with no text or picture. No jewellery. Same detailed anime film style and night light as the references."
+  },
+  {
+   "id": "S8-03-v3-blink",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/C-s6-s8/S8-03-v3.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/frames/C-s6-s8/S8-03-v3-blink.png",
+   "prompt": "Image 1 is our approved frame. Edit image 1 in place: keep EVERYTHING identical (camera, framing, hall, door, his head position and angle, hair, brows, mouth, headphones, t-shirt, light), pixel for pixel. Change ONLY his eyes: both eyelids are fully CLOSED in a slow blink (upper lids down, lashes resting on the lower lids), the face otherwise unchanged, brows still softly raised at the inner ends. Same drawing quality as image 1."
+  }
+ ]
+}
