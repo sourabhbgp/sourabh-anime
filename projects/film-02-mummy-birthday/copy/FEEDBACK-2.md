@@ -10,3 +10,5 @@
    (Sourabh clarified: the lip is not joined well, ghosting: the mouth patch shows / double mouth. Fix the join first.)
 4. 0:33-0:34: music still audible (the struggle's own theme): remove all music in the struggle (from 0:32).
 5. ~1:03: phone click sound still plays though the phone was removed from S4 shot 3: remove it.
+6. S6 phone shot (her thumb on the screen, class-2 photo): make the son's photo FULLY visible (face and card not
+   covered by her thumb) and a slow, small zoom into the screen.

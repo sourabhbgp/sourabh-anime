@@ -6,6 +6,7 @@ import json, os, re, sys
 H = os.path.dirname(os.path.abspath(__file__)); COPY = os.path.abspath(os.path.join(H, "../../.."))
 D = json.load(open(os.path.join(H, "data.json")))
 MARK = "<!-- PHONES patched -->"
+S_START, S_END = 1.0, 1.3   # s6 gentle push: screen bbox is ~48% of frame height at 1.0, ~62% at 1.3
 
 CSS = """
 /* PHONES: drawn close plates, UI warped onto the blank screen (4-corner quad), fingers in front (front layer) */
@@ -25,9 +26,11 @@ CSS = """
 .pcard4 .ptx4 { position: absolute; left: 18px; right: 18px; top: 66px; font-weight: 600; font-size: 38px; line-height: 40px; }
 .ph6 { position: absolute; inset: 0; overflow: hidden; background: linear-gradient(180deg, #D9B285 0%, #DDB488 100%); }
 .ph6 img { position: absolute; display: block; }
-.ph6 .ptint { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(30,20,40,.30) 0%, rgba(30,20,40,0) 24%); }
-.ph6 .plk { position: absolute; left: 50%; top: 30px; width: 20px; height: 26px; margin-left: -10px; }
-.ph6 .ptime { position: absolute; left: 0; right: 0; top: 58px; text-align: center; font-weight: 600; font-size: 84px; line-height: 1; color: #FFFFFF; text-shadow: 0 3px 14px rgba(40,20,40,.45); }
+.ph6 .ptint { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(30,20,40,.18) 0%, rgba(30,20,40,0) 22%); }
+.ph6 .plk { position: absolute; left: 50%; top: 24px; width: 16px; height: 21px; margin-left: -8px; }
+.ph6 .ptime { position: absolute; left: 0; right: 0; top: 46px; text-align: center; font-weight: 600; font-size: 62px; line-height: 1; color: #FFFFFF; text-shadow: 0 2px 4px rgba(30,15,30,.55), 0 4px 16px rgba(30,15,30,.55); }
+/* the photo is the full lock-screen wallpaper (cover-fit: screen is 300 x 640, photo 0.56 wide-to-tall) */
+.ph6 .pwall { position: absolute; inset: 0; width: 300px; height: 640px; object-fit: cover; object-position: 50% 50%; }
 .phoff { position: absolute; inset: 0; background: linear-gradient(160deg, #15141B 0%, #0D0C12 55%, #121118 100%); }
 """
 LOCK = ('<svg class="plk" viewBox="0 0 40 52"><rect x="4" y="22" width="32" height="26" rx="6" fill="#fff"/>'
@@ -47,9 +50,14 @@ def lock4(ids):
     return f'<div class="ph4">{LOCK}<div class="ptime">12:10</div>{cards}</div>'
 
 def lock6():
-    p = D["s6"]["photo"]
-    return (f'<div class="ph6"><img src="assets/new/w/s6-photo.png" alt="" style="left:{p["left"]}px;top:{p["top"]}px;'
-            f'width:{p["width"]}px;height:{p["height"]}px" /><div class="ptint"></div>{LOCK}<div class="ptime">10:45</div></div>')
+    return ('<div class="ph6"><img class="pwall" src="assets/new/w/s6-photo.png" alt="" /><div class="ptint"></div>'
+            f'{LOCK}<div class="ptime">10:45</div></div>')
+
+def ui2frame(d, x, y):
+    """screen (ui) point -> frame px through the matrix3d of the screen quad"""
+    m = [float(v) for v in re.search(r"matrix3d\(([^)]*)\)", d["m"]).group(1).split(",")]
+    w = m[3] * x + m[7] * y + m[15]
+    return [round((m[0] * x + m[4] * y + m[12]) / w, 1), round((m[1] * x + m[5] * y + m[13]) / w, 1)]
 
 def block(html, start, end_marker):
     i = html.index(start); j = html.index(end_marker, i); return i, j
@@ -92,33 +100,32 @@ def s4(html):
 # ------------------------------------------------------------------------------------------------ s6
 def s6(html):
     d = D["s6"]
-    gx, gy = d["origin"][0], d["origin"][1] + 60
-    fs = ('<div class="shot" id="s6-fs" style="opacity:0"><div class="kb" id="s6-fskb">\n'
-          f'  <img class="panel" src="{d["plate4"]}" alt="" />\n'
-          f'  {ui_box(d, lock6(), ";filter:brightness(.9)")}\n'
-          f'  <img class="panel" src="{d["front4"]}" alt="" />\n'
-          '</div></div>\n\n')
-    th = ('<div class="shot" id="s6-th" style="opacity:0"><div class="kb" id="s6-thkb">\n'
-          f'  <img class="panel" src="{d["plate4"]}" alt="" />\n'
-          f'  {ui_box(d, lock6() + "<div class=" + chr(34) + "phoff" + chr(34) + " id=" + chr(34) + "s6-thoff" + chr(34) + " style=" + chr(34) + "opacity:0" + chr(34) + "></div>", ";filter:brightness(.9)")}\n'
-          f'  <img class="panel" src="{d["front4"]}" alt="" />\n'
-          f'  <img class="panel" id="s6-thumbl" src="{d["thumb"]}" alt="" style="opacity:0" />\n'
-          f'  <div id="s6-thglow" style="position:absolute;inset:0;mix-blend-mode:soft-light;background:radial-gradient(ellipse 260px 300px at {gx + 60}px {gy + 120}px, rgba(255,190,120,.6) 0%, rgba(255,190,120,0) 100%)"></div>\n'
-          '  <div id="s6-thdim" style="position:absolute;inset:0;background:rgba(4,6,16,.62);opacity:0"></div>\n'
-          '</div></div>\n\n')
+    one = ('<div class="shot" id="%s" style="opacity:0"><div class="kb" id="%s">\n'
+           f'  <img class="panel" src="{d["plate4"]}" alt="" />\n'
+           '  %s\n'
+           f'  <img class="panel" src="{d["front4"]}" alt="" />\n'
+           '</div></div>\n\n')
+    fs = one % ("s6-fs", "s6-fskb", ui_box(d, lock6(), ";filter:brightness(.9)"))
+    off = '<div class="phoff" id="s6-thoff" style="opacity:0"></div>'
+    th = one % ("s6-th", "s6-thkb", ui_box(d, lock6() + off, ";filter:brightness(.9)"))
+    # the posted screen-off still dims the whole shot at T.off (thdim); thglow stays as an inert element the timeline drives
+    th = th.replace("</div></div>\n\n", '  <div id="s6-thglow" style="position:absolute;inset:0;opacity:0"></div>\n'
+                    '  <div id="s6-thdim" style="position:absolute;inset:0;background:rgba(4,6,16,.62);opacity:0"></div>\n</div></div>\n\n')
     i, j = block(html, '<div class="shot" id="s6-fs"', "<!-- 4.")
     html = html[:i] + fs + html[j:]
     i, j = block(html, '<div class="shot" id="s6-th"', "<!-- 5.")
     html = html[:i] + th + html[j:]
-    html = set_cfg(html, "s6-fskb", d["origin"]); html = set_cfg(html, "s6-thkb", d["origin"])
-    # one plate, one camera: the push runs on through the cut (fs 1.00 -> 1.04 easing in, th 1.04 -> 1.08 easing out);
-    # the thumb arrives on his cheek in 4 frames at the old cut (9.35)
-    js = """  // PHONES: shots 4 and 5 share one plate; continuous push through the cut, the thumb fades onto his cheek
-  { const tc = T.th - T.dis / 2;
-    tl.fromTo(P("fskb"), { scale: 1.0 }, { scale: 1.04, duration: tc - T.fs, ease: "sine.in" }, T.fs);
-    tl.fromTo(P("thkb"), { scale: 1.04 }, { scale: 1.08, duration: T.dk - tc, ease: "sine.out" }, tc);
-    set0(P("thumbl"), { opacity: 0 }); tl.to(P("thumbl"), { opacity: 1, duration: 0.13, ease: "sine.inOut" }, tc); }
+    # ONE push on ONE plate: both shots are the same picture, one wrapper scale (sine.inOut) from 6.4 to 12.0. Origin chosen so the
+    # screen centre C glides to the frame centre F as the scale reaches S_END: O = (S*C - F) / (S - 1)
+    C = [sum(q[0] for q in d["corners4"]) / 4, sum(q[1] for q in d["corners4"]) / 4]
+    fo = [max(0, round((S_END * C[0] - 960) / (S_END - 1), 1)), max(0, round((S_END * C[1] - 540) / (S_END - 1), 1))]  # clamped >= 0 so the plate edge never shows
+    html = set_cfg(html, "s6-fskb", fo); html = set_cfg(html, "s6-thkb", fo)
+    for pat in (r'  tl\.to\(P\("fskb"\)[^\n]*\n', r'  tl\.to\(P\("thkb"\)[^\n]*\n'):
+        html = re.sub(pat, "", html)
+    js = """  // PHONES: shots 4 and 5 are one plate (phone-s6): ONE push (sine.inOut) from the phone-screen shot's start to the dark cut
+  tl.fromTo([P("fskb"), P("thkb")], { scale: %S0% }, { scale: %S1%, duration: T.dk - T.fs, ease: "sine.inOut" }, T.fs);
 """
+    js = js.replace("%S0%", str(S_START)).replace("%S1%", str(S_END))
     return add_js(html, js)
 
 # ------------------------------------------------------------------------------------------------ b-s7

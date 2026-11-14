@@ -54,3 +54,5 @@
 - s4 ots: already a true 4-corner matrix3d fit (phones build/patch); quad vs glass checked (screen outside quad 219 px, rest = rounded corners under the front layer). Rebuilt (to_wide + phones patch) and re-rendered.
 - s7b-guilt2 redrawn: monitor runs off the right edge, so MON_G in `new/derived/b4/build.py` = (1490,264) (1710,221) (1710,509) (1490,482) (far corners extrapolated from the visible top/bottom slopes); hkb origin [1300,410]. s8 does not use guilt2 (end card plate), so s8 not re-rendered.
 - Rebuilt in order: build.py, to_wide s1 s3 b-s7 s8 (s4), s3fix, b4 patch, endcard, phones (b-s7, s4), motion (s1 s3 b-s7). Rendered s1 s3 s4 b-s7; 0 decode errors. Run `zsh tools/join_final.sh` when the audio is final.
+
+- 2026-11-15 03:03: new/derived/phones build.py crashes on the s4 fit (S4 shot 3 has no phone any more): skip s4 in build.py before the next full phones rebuild; S4 and S7 phone patches were not rebuilt after that.

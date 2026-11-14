@@ -38,16 +38,18 @@ img.panel { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; 
               radial-gradient(circle at 30% 86%, #F0C68E 0%, rgba(240,198,142,0) 50%), radial-gradient(circle at 78% 92%, #D99BB8 0%, rgba(217,155,184,0) 45%), #CDB8D3; }
 .ph4 .plk { position: absolute; left: 50%; top: 34px; width: 22px; height: 29px; margin-left: -11px; }
 .ph4 .ptime { position: absolute; left: 0; right: 0; top: 64px; text-align: center; font-weight: 600; font-size: 100px; line-height: 1; color: #FFFFFF; text-shadow: 0 3px 12px rgba(80,40,70,.25); }
-.pcard4 { position: absolute; left: 14px; width: 342px; height: 152px; border-radius: 30px; background: rgba(255,255,255,.93); box-shadow: 0 6px 18px rgba(70,40,70,.18); color: #2B2340; }
+.pcard4 { position: absolute; left: 22px; width: 326px; height: 152px; border-radius: 30px; background: rgba(255,255,255,.93); box-shadow: 0 6px 18px rgba(70,40,70,.18); color: #2B2340; }
 .pcard4 .pav4 { position: absolute; left: 16px; top: 16px; width: 44px; height: 44px; border-radius: 50%; color: #fff; font-weight: 800; font-size: 26px; line-height: 50px; text-align: center; }
 .pcard4 .pnm4 { position: absolute; left: 72px; top: 15px; font-weight: 800; font-size: 30px; line-height: 48px; }
-.pcard4 .pab4 { position: absolute; right: 20px; top: 26px; font-weight: 600; font-size: 22px; line-height: 1; color: #8C8398; }
-.pcard4 .ptx4 { position: absolute; left: 18px; right: 12px; top: 66px; font-weight: 600; font-size: 38px; line-height: 40px; }
+.pcard4 .pab4 { position: absolute; right: 18px; top: 26px; font-weight: 600; font-size: 22px; line-height: 1; color: #8C8398; }
+.pcard4 .ptx4 { position: absolute; left: 18px; right: 18px; top: 66px; font-weight: 600; font-size: 38px; line-height: 40px; }
 .ph6 { position: absolute; inset: 0; overflow: hidden; background: linear-gradient(180deg, #D9B285 0%, #DDB488 100%); }
 .ph6 img { position: absolute; display: block; }
-.ph6 .ptint { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(30,20,40,.30) 0%, rgba(30,20,40,0) 24%); }
-.ph6 .plk { position: absolute; left: 50%; top: 30px; width: 20px; height: 26px; margin-left: -10px; }
-.ph6 .ptime { position: absolute; left: 0; right: 0; top: 58px; text-align: center; font-weight: 600; font-size: 84px; line-height: 1; color: #FFFFFF; text-shadow: 0 3px 14px rgba(40,20,40,.45); }
+.ph6 .ptint { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(30,20,40,.18) 0%, rgba(30,20,40,0) 22%); }
+.ph6 .plk { position: absolute; left: 50%; top: 24px; width: 16px; height: 21px; margin-left: -8px; }
+.ph6 .ptime { position: absolute; left: 0; right: 0; top: 46px; text-align: center; font-weight: 600; font-size: 62px; line-height: 1; color: #FFFFFF; text-shadow: 0 2px 4px rgba(30,15,30,.55), 0 4px 16px rgba(30,15,30,.55); }
+/* the photo is the full lock-screen wallpaper (cover-fit: screen is 300 x 640, photo 0.56 wide-to-tall) */
+.ph6 .pwall { position: absolute; inset: 0; width: 300px; height: 640px; object-fit: cover; object-position: 50% 50%; }
 .phoff { position: absolute; inset: 0; background: linear-gradient(160deg, #15141B 0%, #0D0C12 55%, #121118 100%); }
 </style>
 <div id="s6-root" data-composition-id="s6" data-width="1920" data-height="1080">
@@ -74,18 +76,17 @@ img.panel { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; 
 
 <!-- 3. full frame: her lock screen, seen for the first time: little Sourabh, class 2, his crayon card -->
 <div class="shot" id="s6-fs" style="opacity:0"><div class="kb" id="s6-fskb">
-  <img class="panel" src="assets/new/derived/phones/s6-nothumb.png" alt="" />
-  <div class="phui" style="width:300px;height:640px;transform:matrix3d(0.729501012,0.0571332946,0,-6.76975368e-05,-0.146724087,0.735161009,0,-3.33579877e-05,0,0,1,0,562.179224,225.462249,0,1);filter:brightness(.9)"><div class="ph6"><img src="assets/new/w/s6-photo.png" alt="" style="left:-1.5px;top:172.0px;width:440px;height:784.9px" /><div class="ptint"></div><svg class="plk" viewBox="0 0 40 52"><rect x="4" y="22" width="32" height="26" rx="6" fill="#fff"/><path d="M11 22 V15 A9 9 0 0 1 29 15 V22" stroke="#fff" stroke-width="5" fill="none"/></svg><div class="ptime">10:45</div></div><div class="phsheen"></div></div>
-  <img class="panel" src="assets/new/derived/phones/s6-nothumb-front.png" alt="" />
+  <img class="panel" src="assets/new/w/phone-s6.png" alt="" />
+  <div class="phui" style="width:300px;height:640px;transform:matrix3d(0.728835789,0.0585737195,0,-6.63694635e-05,-0.147092102,0.734129229,0,-3.43091688e-05,0,0,1,0,562.264869,224.815883,0,1);filter:brightness(.9)"><div class="ph6"><img class="pwall" src="assets/new/w/s6-photo.png" alt="" /><div class="ptint"></div><svg class="plk" viewBox="0 0 40 52"><rect x="4" y="22" width="32" height="26" rx="6" fill="#fff"/><path d="M11 22 V15 A9 9 0 0 1 29 15 V22" stroke="#fff" stroke-width="5" fill="none"/></svg><div class="ptime">10:45</div></div><div class="phsheen"></div></div>
+  <img class="panel" src="assets/new/derived/phones/s6-front.png" alt="" />
 </div></div>
 
 <!-- 4. her thumb on the screen, on his face; screen off -->
 <div class="shot" id="s6-th" style="opacity:0"><div class="kb" id="s6-thkb">
-  <img class="panel" src="assets/new/derived/phones/s6-nothumb.png" alt="" />
-  <div class="phui" style="width:300px;height:640px;transform:matrix3d(0.729501012,0.0571332946,0,-6.76975368e-05,-0.146724087,0.735161009,0,-3.33579877e-05,0,0,1,0,562.179224,225.462249,0,1);filter:brightness(.9)"><div class="ph6"><img src="assets/new/w/s6-photo.png" alt="" style="left:-1.5px;top:172.0px;width:440px;height:784.9px" /><div class="ptint"></div><svg class="plk" viewBox="0 0 40 52"><rect x="4" y="22" width="32" height="26" rx="6" fill="#fff"/><path d="M11 22 V15 A9 9 0 0 1 29 15 V22" stroke="#fff" stroke-width="5" fill="none"/></svg><div class="ptime">10:45</div></div><div class="phoff" id="s6-thoff" style="opacity:0"></div><div class="phsheen"></div></div>
-  <img class="panel" src="assets/new/derived/phones/s6-nothumb-front.png" alt="" />
-  <img class="panel" id="s6-thumbl" src="assets/new/derived/phones/s6-thumb-layer.png" alt="" style="opacity:0" />
-  <div id="s6-thglow" style="position:absolute;inset:0;mix-blend-mode:soft-light;background:radial-gradient(ellipse 260px 300px at 688.1px 673.2px, rgba(255,190,120,.6) 0%, rgba(255,190,120,0) 100%)"></div>
+  <img class="panel" src="assets/new/w/phone-s6.png" alt="" />
+  <div class="phui" style="width:300px;height:640px;transform:matrix3d(0.728835789,0.0585737195,0,-6.63694635e-05,-0.147092102,0.734129229,0,-3.43091688e-05,0,0,1,0,562.264869,224.815883,0,1);filter:brightness(.9)"><div class="ph6"><img class="pwall" src="assets/new/w/s6-photo.png" alt="" /><div class="ptint"></div><svg class="plk" viewBox="0 0 40 52"><rect x="4" y="22" width="32" height="26" rx="6" fill="#fff"/><path d="M11 22 V15 A9 9 0 0 1 29 15 V22" stroke="#fff" stroke-width="5" fill="none"/></svg><div class="ptime">10:45</div></div><div class="phoff" id="s6-thoff" style="opacity:0"></div><div class="phsheen"></div></div>
+  <img class="panel" src="assets/new/derived/phones/s6-front.png" alt="" />
+  <div id="s6-thglow" style="position:absolute;inset:0;opacity:0"></div>
   <div id="s6-thdim" style="position:absolute;inset:0;background:rgba(4,6,16,.62);opacity:0"></div>
 </div></div>
 
@@ -174,11 +175,9 @@ window.__wideGsap = window.__wideGsap || function (g, C) {
 
   // ---- 3. the photo, full frame: a slow push toward his face ----
   gsap.set(P("fskb"), { transformOrigin: "540px 640px" }); set0(P("fskb"), { scale: 1.0 });
-  tl.to(P("fskb"), { scale: 1.05, duration: T.th - T.fs, ease: "sine.inOut" }, T.fs);
 
   // ---- 4. thumb on his face, a slow push; then the screen goes off and the hand loses its light ----
   gsap.set(P("thkb"), { transformOrigin: "540px 740px" }); set0(P("thkb"), { scale: 1.03 });
-  tl.to(P("thkb"), { scale: 1.07, duration: T.dk - (T.th - T.dis), ease: "sine.inOut" }, T.th - T.dis);
   set0(P("thoff"), { opacity: 0 }); tl.to(P("thoff"), { opacity: 1, duration: 0.12, ease: "none" }, T.off);
   set0(P("thglow"), { opacity: 1 }); tl.to(P("thglow"), { opacity: 0, duration: 0.12, ease: "none" }, T.off);
   set0(P("thdim"), { opacity: 0 }); tl.to(P("thdim"), { opacity: 1, duration: 0.25, ease: "sine.out" }, T.off);
@@ -187,13 +186,10 @@ window.__wideGsap = window.__wideGsap || function (g, C) {
   gsap.set(P("dkkb"), { transformOrigin: "200px 980px" }); set0(P("dkkb"), { scale: 1.03 });
   tl.to(P("dkkb"), { scale: 1.08, duration: DUR - T.dk, ease: "sine.inOut" }, T.dk);
 
-  // PHONES: shots 4 and 5 share one plate; continuous push through the cut, the thumb fades onto his cheek
-  { const tc = T.th - T.dis / 2;
-    tl.fromTo(P("fskb"), { scale: 1.0 }, { scale: 1.04, duration: tc - T.fs, ease: "sine.in" }, T.fs);
-    tl.fromTo(P("thkb"), { scale: 1.04 }, { scale: 1.08, duration: T.dk - tc, ease: "sine.out" }, tc);
-    set0(P("thumbl"), { opacity: 0 }); tl.to(P("thumbl"), { opacity: 1, duration: 0.13, ease: "sine.inOut" }, tc); }
+  // PHONES: shots 4 and 5 are one plate (phone-s6): ONE push (sine.inOut) from the phone-screen shot's start to the dark cut
+  tl.fromTo([P("fskb"), P("thkb")], { scale: 1.0 }, { scale: 1.3, duration: T.dk - T.fs, ease: "sine.inOut" }, T.fs);
   tl.set({}, {}, DUR);
   window.__timelines[SID] = tl;
-})(window.__wideGsap(window.gsap, {"s6-swkb":{"p":[1.2425,1.2425,476.6,-283.8],"origin":[1391,510],"xy":null},"s6-swdark":{"p":[1.2425,1.2425,476.6,-283.8],"origin":null,"xy":null},"s6-swblue":{"p":[1.2425,1.2425,476.6,-283.8],"origin":null,"xy":null},"s6-swlamp":{"p":[1.2,1.2,357,-331],"origin":null,"xy":null},"s6-swmoon":{"p":[1.2425,1.2425,476.6,-283.8],"origin":null,"xy":null},"s6-d0kb":{"p":[1.34,1.34,1118.7,-780.8],"origin":[1378,522],"xy":null},"s6-bedkb":{"p":[1.34,1.34,1118.7,-780.8],"origin":[1376,516],"xy":null},"s6-beddark":{"p":[1.34,1.34,1118.7,-780.8],"origin":null,"xy":null},"s6-bglow":{"p":[1.34,1.34,1118.7,-780.8],"origin":null,"xy":null},"s6-fskb":{"p":[0.5625,0.5625,656.25,0.0],"origin":[628.1,493.2],"xy":null},"s6-thkb":{"p":[0.7387,0.7387,206.7,22.6],"origin":[628.1,493.2],"xy":null},"s6-thglow":{"p":[0.7387,0.7387,206.7,22.6],"origin":null,"xy":null},"s6-thdim":{"p":[0.7387,0.7387,206.7,22.6],"origin":null,"xy":null},"s6-dkkb":{"p":[1.34,1.34,1118.7,-780.8],"origin":[1378,522],"xy":null}}));
+})(window.__wideGsap(window.gsap, {"s6-swkb":{"p":[1.2425,1.2425,476.6,-283.8],"origin":[1391,510],"xy":null},"s6-swdark":{"p":[1.2425,1.2425,476.6,-283.8],"origin":null,"xy":null},"s6-swblue":{"p":[1.2425,1.2425,476.6,-283.8],"origin":null,"xy":null},"s6-swlamp":{"p":[1.2,1.2,357,-331],"origin":null,"xy":null},"s6-swmoon":{"p":[1.2425,1.2425,476.6,-283.8],"origin":null,"xy":null},"s6-d0kb":{"p":[1.34,1.34,1118.7,-780.8],"origin":[1378,522],"xy":null},"s6-bedkb":{"p":[1.34,1.34,1118.7,-780.8],"origin":[1376,516],"xy":null},"s6-beddark":{"p":[1.34,1.34,1118.7,-780.8],"origin":null,"xy":null},"s6-bglow":{"p":[1.34,1.34,1118.7,-780.8],"origin":null,"xy":null},"s6-fskb":{"p":[0.5625,0.5625,656.25,0.0],"origin":[0,286.2],"xy":null},"s6-thkb":{"p":[0.7387,0.7387,206.7,22.6],"origin":[0,286.2],"xy":null},"s6-thglow":{"p":[0.7387,0.7387,206.7,22.6],"origin":null,"xy":null},"s6-thdim":{"p":[0.7387,0.7387,206.7,22.6],"origin":null,"xy":null},"s6-dkkb":{"p":[1.34,1.34,1118.7,-780.8],"origin":[1378,522],"xy":null}}));
 </script>
 </template></body></html>
