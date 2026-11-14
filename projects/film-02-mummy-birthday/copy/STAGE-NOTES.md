@@ -33,6 +33,7 @@ tools/render.sh <sid>                                              # one render 
 - s3: `python3 new/derived/s3fix/patch.py` (fix2: cutaway s3h-busy and the return shot removed; s3h-give runs 0 to 5.40
   as one take, push 1.00 to 1.07, her lip flap over both lines from the full posted states).
 - s4, s6, b-s7: `python3 new/derived/phones/patch.py <sid>` (b-s7 after b4's `patch.py`).
+- After motion (hook-c only): `python3 new/derived/rewind/patch.py` (rewind icon centred, 300 px, dark disc).
 - LAST, after all of the above: `python3 new/derived/motion/patch.py hook-c b-s5 s1 s3 b-s7` (motion touches: kheer steam,
   dust motes in the sun shafts, monitor flicker while the game runs; overlays only, re-runnable, config `CFG` in the file;
   `viz.py` draws it on the art, `snap.mjs <sid> <t>` screenshots a seek, `sheets.py` makes the 1 s render sheets).
