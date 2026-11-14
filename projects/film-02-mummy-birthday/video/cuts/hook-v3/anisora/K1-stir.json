@@ -1,0 +1,35 @@
+{
+  "model": "IndexTeam/Index-anisora V3.2 (Wan2.2 i2v-A14B base)",
+  "repo_commit": "6cdce3a17548d7ff0f2e05978469f134da25e68e",
+  "image": "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/K1b.png",
+  "last": null,
+  "prompt": "A mother in a sage green cotton saree stands at the kitchen stove at night, gently stirring the pot of milk with the steel ladle in her right hand while she calls out happily toward the doorway, talking with a warm smile, small natural head movement, her body stays in place. Slow camera push in. Flat 2D anime cel style, clean outlines, the kitchen does not change. aesthetic score: 6.0. motion score: 3.0. There is no text in the video.",
+  "width": 832,
+  "height": 480,
+  "frames": 49,
+  "fps": 16,
+  "steps": 8,
+  "shift": 5.0,
+  "guide": 1.0,
+  "seed": 101,
+  "gpu": "H100",
+  "wall_s_whole_call": 201.8,
+  "clips_in_call": 1,
+  "gpu_s": 181.2,
+  "est_cost_usd": 0.237,
+  "positions": [
+    0.0
+  ],
+  "gen_s": 94.0,
+  "out_shape": [
+    3,
+    49,
+    464,
+    832
+  ],
+  "load_s": 87.2,
+  "container_s": 181.2,
+  "attention": "flash_attn",
+  "gpu_name": "NVIDIA H100 80GB HBM3",
+  "peak_vram_gb": 35.6
+}

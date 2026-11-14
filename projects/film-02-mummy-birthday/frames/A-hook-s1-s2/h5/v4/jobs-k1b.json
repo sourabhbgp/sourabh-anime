@@ -1,0 +1,17 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "K1b",
+   "out": "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/K1b.png",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/ARCH-clean-a.png",
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/ref-seq2-P1.png",
+    "projects/film-02-mummy-birthday/chars/expr-cells/1-delighted.png"
+   ],
+   "prompt": "Draw the mother into image 1 (keep image 1 EXACTLY: same camera, framing, kitchen, light, every object in place; the dark arch edges as the soft foreground frame). Her pose and place as in the small storyboard panel image 2; her face from image 3 (copy only the face; IGNORE the jasmine flowers and earrings of image 3: NO flowers or gajra in her hair, nothing in her hair, no earrings). Same anime film style: flat cel character with clean ink outlines on a painted background, warm amber night light, deep blue night window. The mother is exactly the approved face of the face reference (relaxed slightly heavy lids, full round cheeks, soft jaw, a grown-up mother of about 40), sage green cotton saree with maroon border, pallu over her LEFT shoulder, plain maroon blouse, low loose bun with a few strands, barefoot, NO jewellery, small bindi and sindoor, no blush, eyes dry, no text anywhere. PLACE: she stands with her back to the left counter, BETWEEN the camera and the stove: the gas stove with the steaming pot is on the counter just behind her right shoulder, a little further from the camera than she is, so her right hand reaches BACK to it; she stands one small step out from the counter, on the floor at the left half of the frame, whole figure from bare feet to head, about half the frame height. POSE: she has turned her body toward us (toward the doorway) to call her son: body about three-quarters toward the camera, head turned only a little more; her RIGHT arm (on the LEFT of the frame) reaches back to the pot, her right hand holding the long steel ladle in the plain white milk; her left hand relaxed at her side. FACE: warm open smile, mouth open mid-word calling out, eyes looking just past the camera to the right."
+  }
+ ]
+}

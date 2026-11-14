@@ -46,15 +46,31 @@ One ground floor. Hall, kitchen, his room and her room share one tile level: no 
 corridor. Interior doorways have no raised sill; anyone in a doorway stands on the room floor. Only the front door
 has a low step down outside. Feet on the floor they stand on, never sunk.
 
-## Kitchen (KITCHEN-N view: from the arch, looking in)
+## Kitchen: floor plan (LOCKED 2026-11-14 from the approved main frame K5-main; replaces the old "view from the arch")
 
-- **Left:** the fridge by the arch, a plant on top.
-- **Back wall (facing the arch):** wall clock and a small calendar at left, the L counter with the two-burner gas stove
-  (the pot on the LEFT burner), an open shelf of steel tins and jars above, a dish rack right of it, the tube light
-  top centre. Wooden cabinets, dark granite top, white tiles.
-- **Right wall:** the sink under a barred window (dark blue at night), soap dispenser, a potted plant on the sill.
-- She stands at the stove facing the back wall. Calling the arch she turns her head over her RIGHT shoulder, so she
-  **looks screen LEFT** in every kitchen shot. He is never in the kitchen.
+Compass (top-down). The kitchen is a rectangle:
+- **N wall (back wall in SIDE):** at its WEST end the fridge (plant on top), the wall clock and the small calendar
+  above it, then a short counter (plant, cutting board), then the counter with the two-burner gas stove (the pot on
+  the LEFT burner), open shelf of steel tins and jars above, dish rack, tube light. Wooden cabinets, granite, tiles.
+- **E wall:** the counter turns the NE corner; the sink under the barred window (deep blue at night).
+- **W wall:** the ARCH to the hall, near the NW corner beside the fridge. Through it: our hall in the dark (the edge of
+  the dining table and a chair), never a corridor, a door or a picture.
+- **S side:** open floor (where the SIDE camera stands).
+
+Her spot (the whole hook): on the floor in front of the N counter, just WEST of the stove, the pot within reach of her
+RIGHT hand. The ladle is always in her RIGHT hand. The son is through the arch (WEST of her).
+
+| Camera | Where, looking | What is where on screen |
+|---|---|---|
+| SIDE (= K5-main) | S open floor, waist height, looking N | arch + fridge at frame left, she centre-left, stove ahead of her at frame right, window far right. She faces EAST = frame right (her RIGHT side toward the camera) |
+| ARCH | in the arch on the W wall, chest height, looking E | the N counter with stove, pot and shelves runs along frame LEFT, the E wall window straight ahead behind her, open floor at frame right; the dark arch edges as a soft foreground frame |
+| HIP | S side, close, at her hip | her right hand and the saree pleats; cabinets behind |
+| FEET | S side, knee height | her bare feet and hem, tiles, cabinet base |
+
+Poses: **calling** = she has turned to her LEFT toward the arch (body about 60 to 90 degrees, head a little more),
+so her face points at the ARCH camera (three-quarter), her RIGHT arm reaching back to the ladle in the pot (frame
+LEFT in ARCH). From SIDE that pose shows her left profile looking frame left with the right arm behind her (avoid).
+**After the shout** she turns back to face EAST (as K5-main). Never mirror an image to fix a side.
 
 ## His room (HISROOM-M view: from just inside the door)
 

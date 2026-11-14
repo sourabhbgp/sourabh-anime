@@ -1,0 +1,51 @@
+{
+ "defaults": {},
+ "jobs": [
+  {
+   "id": "SH-face2b",
+   "aspect": "3:2",
+   "out": "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/mo/SH-face2b.png",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/mo/crop-face2.png"
+   ],
+   "prompt": "One image: a 3 by 2 grid of six square frames, read left to right, top to bottom, animation drawings of one face. Same anime film style as image 1 (flat cel, clean ink outlines, warm amber night light). Every frame is the SAME crop of the SAME film frame: the head, hair, ears, neck, face outline, bindi, size and position are LOCKED and identical in every frame; no tilt, no turn. Only the eyes, eyelids, eyebrows and mouth change. Thin white gutters, no numbers, no text. No jewellery, no flowers, no blush, eyes dry, no tears. 1 = image 1 but her eyes look LEVEL, just to the right of the camera lens (as if at someone standing right behind the camera), not up, not far to the side: warm open smile mid-word, calling out. 2 = a harsh shout interrupts: the smile freezes, mouth still open, same gaze. 3 = mouth still a little open, the smile slackening, the eyes losing their brightness, same gaze. 4 = mouth half closed, smile almost gone, the inner ends of the brows starting to lift, same gaze. 5 = mouth closed, corners level, inner brows lifted a little, eyes still on the same point. 6 = lips gently pressed, mouth corners starting to turn down, inner brows lifted and drawn together, the eyes starting to lower."
+  },
+  {
+   "id": "SH-face2c",
+   "aspect": "3:2",
+   "out": "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/mo/SH-face2c.png",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/mo/crop-face2.png"
+   ],
+   "prompt": "One image: a 3 by 2 grid of six square frames, read left to right, top to bottom, animation drawings of one face continuing a sequence. Same anime film style as image 1 (flat cel, clean ink outlines, warm amber night light). Every frame is the SAME crop of the SAME film frame: the head, hair, ears, neck, face outline, bindi, size and position are LOCKED and identical in every frame; no tilt, no turn. Only the eyes, eyelids, eyebrows and mouth change. Thin white gutters, no numbers, no text. No jewellery, no flowers, no blush, eyes dry, no tears. The expression in all six: quiet held-back hurt: lips pressed, mouth corners turned down, the inner ends of the brows lifted and drawn together. 1 = eyes half lowered. 2 = eyes lowered further. 3 = upper lids lowered, the eyes looking DOWN at the floor. 4 = as 3 with the lids half closed (start of a slow blink). 5 = as 3 with the eyes fully closed. 6 = as 3 again (eyes open, looking down)."
+  },
+  {
+   "id": "SH-mouth1b",
+   "aspect": "1:1",
+   "out": "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/mo/SH-mouth1b.png",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/mo/crop-mouth1.png"
+   ],
+   "prompt": "One image: a 3 by 3 grid of nine square frames of the SAME face crop for lip sync, read left to right, top to bottom. Same anime film style as image 1 (flat cel, clean ink outlines, warm amber night light). Every frame is the SAME crop of the SAME film frame: the head, hair, ears, neck, face outline, bindi, size and position are LOCKED and identical in every frame; no tilt, no turn. Only the eyes, eyelids, eyebrows and mouth change. Thin white gutters, no numbers, no text. No jewellery, no flowers, no blush, eyes dry, no tears. In ALL nine her eyes look LEVEL, just to the right of the camera lens (as if at someone standing right behind the camera), not up, not far to the side. 1 = open happy smile calling. 2 = mouth closed in a warm smile. 3 = small open mouth, 'e'. 4 = wide open mouth, 'aa'. 5 = rounded mouth, 'oo'. 6 = lips together, 'm'. 7 = half-open smile. 8 = as 2 with both eyes closed (blink). 9 = as 2 with the eyes half closed."
+  },
+  {
+   "id": "K2a-stove",
+   "aspect": "16:9",
+   "out": "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/K2a-stove.png",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/K2a.png",
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/ARCH-clean-a.png"
+   ],
+   "prompt": "Edit image 1. Keep EVERYTHING identical (the woman, her face, hair, saree, the shelves, the window, the light, the framing). Change ONLY the counter at the lower left: replace the two lidded steel canisters there with the end of the two-burner gas stove of image 2 with the steaming steel pot of milk on its burner, softly out of focus like the rest of the background, a wisp of steam rising. No text."
+  },
+  {
+   "id": "F5-puddle",
+   "aspect": "16:9",
+   "out": "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/F5-puddle.png",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/F5-clean.png"
+   ],
+   "prompt": "Edit image 1. Keep EVERYTHING identical (camera, her bare feet, the saree hem, the cabinets, the floor tiles, the light). Add ONLY a small splash of spilled plain white milk on the floor tiles in front of and a little to the right of her front foot, about the size of a hand, with a few round droplets around it and a soft highlight; no ladle, nothing else. No text."
+  }
+ ]
+}

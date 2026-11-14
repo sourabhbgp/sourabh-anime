@@ -1,0 +1,26 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "K2-arch",
+   "out": "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/K2-arch.png",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/ref-cell1-mirror.png",
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/H5-A-arch.png",
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/K1-call-e.png"
+   ],
+   "prompt": "Landscape 16:9 anime film still, flat cel style with clean ink outlines on a painted background. Keep EXACTLY the face of image 1 (the approved face: eye shape with relaxed slightly heavy lids, nose, full round cheeks, soft jaw, a grown-up mother of about 40), with a warm smile, mouth open a little mid-word calling out, no blush, no dots on the cheeks. No jewellery, sage green cotton saree with maroon border, plain maroon blouse, low loose bun with a few strands, small red bindi and sindoor. Eyes dry, no text. PLACE: the same warm amber night kitchen. Image 2 shows this kitchen seen from the arched doorway (the camera position for this shot): stove with the steel pot on the back counter, open shelves, plate rack, the deep blue night window at the right. Image 3 shows the moment: she stands at the LEFT end of the stove, one small step from the counter, her right hand on the ladle in the pot, her body turned toward the arched doorway calling her son. NEW CAMERA: we now stand just inside the arched doorway (her son's direction), at her chest height, MEDIUM CLOSE-UP of her (head, shoulders, upper chest), her face three-quarter toward us. She stands on the SAME spot as image 3: right beside the stove, the steaming steel pot on the lit burner right next to her right hand, within arm's reach (the pot and her right hand with the ladle are visible at the lower right of the frame). Behind her: the tiled wall, shelves with steel tins, the deep blue night window softly out of focus. Her body and shoulders face us (toward the doorway), her head turned only slightly more, natural, no neck twist; her eyes look just past the camera to the left, toward the hall where her son is, never into the lens. A soft dark doorframe edge in the near foreground at the left edge, out of focus. Warm amber light on her face from the tube light, no cold white."
+  },
+  {
+   "id": "K2-same",
+   "out": "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/K2-same.png",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/ref-K1e-crop.png",
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/ref-cell1-mirror.png"
+   ],
+   "prompt": "Edit image 1, a crop of our film frame. Redraw it at full detail and sharpness as a clean 16:9 medium shot: keep EVERYTHING in the same place and the same size: her position, her body angle, her right arm reaching to the ladle in the steaming pot, the pot, the stove, the shelves, the fridge, the arch, the light. Only improve the drawing of her face so it is exactly the approved face of image 2 (same eye shape with relaxed slightly heavy lids, full round cheeks, soft jaw, a grown-up mother of about 40), warm smile, mouth open a little mid-word, eyes looking toward the arch at frame left. No jewellery, no blush, no dots, eyes dry, no text."
+  }
+ ]
+}

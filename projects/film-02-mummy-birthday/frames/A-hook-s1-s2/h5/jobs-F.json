@@ -1,0 +1,32 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "F2",
+   "out": "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/F2.png",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/ref-seq-P2.png",
+    "projects/film-02-mummy-birthday/chars/expr-cells/1-delighted.png"
+   ],
+   "prompt": "Redraw image 1 (a small storyboard panel of our film) as a clean, sharp, full-detail 16:9 film frame: keep the camera, framing, composition, her position, pose and the room EXACTLY as image 1. Same anime film style: flat cel characters with clean ink outlines on a painted background, warm amber night light, deep blue night window. No jewellery, sage green cotton saree with maroon border, plain maroon blouse, barefoot, eyes dry, no blush, no text. Her face is EXACTLY the approved face of image 2 (relaxed slightly heavy lids, full round cheeks, soft jaw, a grown-up mother of about 40), warm smile, mouth open a little mid-word calling out, eyes looking just past the camera toward the right, never into the lens. Correct these details: the saree pallu goes over her LEFT shoulder, which is the RIGHT side of the frame in this shot (she faces us); her RIGHT hand (on the LEFT of the frame) holds the long steel ladle in the steaming pot of plain white milk on the lit burner at frame left. Low loose bun with a few strands, small red bindi and sindoor."
+  },
+  {
+   "id": "F4",
+   "out": "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/F4.png",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/ref-seq-P4.png"
+   ],
+   "prompt": "Redraw image 1 (a small storyboard panel of our film) as a clean, sharp, full-detail 16:9 film frame: keep the camera, framing, composition, her position, pose and the room EXACTLY as image 1. Same anime film style: flat cel characters with clean ink outlines on a painted background, warm amber night light, deep blue night window. No jewellery, sage green cotton saree with maroon border, plain maroon blouse, barefoot, eyes dry, no blush, no text. Close-up of her RIGHT hand hanging at her side at hip height against the sage saree pleats, the long steel ladle hanging loosely between her thumb and two fingers, its bowl holding a little plain white milk, one drop falling. A correct, complete right hand (thumb toward the camera side as in image 1), five fingers."
+  },
+  {
+   "id": "F5",
+   "out": "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/F5.png",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/ref-seq-P5.png"
+   ],
+   "prompt": "Redraw image 1 (a small storyboard panel of our film) as a clean, sharp, full-detail 16:9 film frame: keep the camera, framing, composition, her position, pose and the room EXACTLY as image 1. Same anime film style: flat cel characters with clean ink outlines on a painted background, warm amber night light, deep blue night window. No jewellery, sage green cotton saree with maroon border, plain maroon blouse, barefoot, eyes dry, no blush, no text. Low camera at knee height: her bare feet and the maroon saree hem at the left on the shiny tiles, the long steel ladle in the air falling, a few milk drops in the air, just before it hits the floor beside her right foot. Two correct feet, five toes each."
+  }
+ ]
+}

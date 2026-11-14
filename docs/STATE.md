@@ -1,5 +1,11 @@
 # State
 
+## 2026-11-14 (late night): Film 02 hook rebuilt, CLOSED unhappy. RESUME: `projects/film-02-mummy-birthday/NEXT-SESSION.md` (top block)
+
+- Hook v5 `render/hook-v5.mp4`: QA 6.8/10; Sourabh rejected (AniSora quality, many issues). Approved: the after-clang
+  main frame and the "sequence sheet first" method. Kitchen floor plan locked. Fix list in NEXT-SESSION.
+- Composition research from the Do Thaliyan reference reels now on main: `docs/research/composition-from-reference-reels.md`.
+
 ## 2026-11-14 (night): Film 02 PAUSED after rough-v2 review. RESUME: `projects/film-02-mummy-birthday/NEXT-SESSION.md`
 
 - Branch `film/02-mummy-birthday`. rough-v2 (3:10) scored 6/10 by QA; Sourabh's notes + QA + continuity lists are all in

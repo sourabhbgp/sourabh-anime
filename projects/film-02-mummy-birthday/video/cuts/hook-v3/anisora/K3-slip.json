@@ -1,0 +1,35 @@
+{
+  "model": "IndexTeam/Index-anisora V3.2 (Wan2.2 i2v-A14B base)",
+  "repo_commit": "6cdce3a17548d7ff0f2e05978469f134da25e68e",
+  "image": "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/K3.png",
+  "last": null,
+  "prompt": "Close-up of a woman's right hand hanging at her side holding a long steel ladle loosely between her fingers. Slow motion: her fingers slowly loosen and open, the ladle slides out of her fingers and falls straight down out of the frame, a drop of milk falls. Only the hand and the ladle move, the saree and the kitchen stay still. Flat 2D anime cel style, clean outlines. aesthetic score: 6.0. motion score: 3.0. There is no text in the video.",
+  "width": 832,
+  "height": 480,
+  "frames": 41,
+  "fps": 16,
+  "steps": 8,
+  "shift": 5.0,
+  "guide": 1.0,
+  "seed": 202,
+  "gpu": "H100",
+  "wall_s_whole_call": 170.7,
+  "clips_in_call": 1,
+  "gpu_s": 158.7,
+  "est_cost_usd": 0.208,
+  "positions": [
+    0.0
+  ],
+  "gen_s": 80.3,
+  "out_shape": [
+    3,
+    41,
+    464,
+    832
+  ],
+  "load_s": 78.3,
+  "container_s": 158.7,
+  "attention": "flash_attn",
+  "gpu_name": "NVIDIA H100 80GB HBM3",
+  "peak_vram_gb": 34.3
+}

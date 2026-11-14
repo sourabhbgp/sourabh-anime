@@ -1,3 +1,39 @@
+# Film 02: RESUME HERE. Update 2026-11-14 night (hook session, closed by Sourabh unhappy)
+
+**Sourabh: next session he says "resume": work on the HOOK first (this block). The older notes below hold for S1 to S8.**
+
+## Where the hook stands
+- Latest hook render: `render/hook-v5.mp4` (13.9 s, 334 f). QA 6.8/10 (`director/QA-hook-v5.md`), v4 was 6.0
+  (`director/QA-hook-v4.md`, checker `director/CHECK-hook-v4-render.md`). **Sourabh: "not right... quality is the
+  problem with the video model... many issues."** K1 to K3 in v5 are AniSora clips (soft, drift): he rejected that
+  route. The drawn version (`ANI=0` in `video/cuts/hook-v3/build_hook.py`) is the base to improve.
+- Approved by him tonight: the main frame after the clang (side view, `frames/A-hook-s1-s2/h5/v4/K5-final.png`, fixed
+  arch + hair) and the method "sequence sheet first" (one 6-panel image of the scene, then full-size redraw per panel,
+  then in-between sheets per move). The face-drain sheet (`h5/v4/mo/SH-face2b.png`, `SH-face2c.png`) is strong.
+- Locked kitchen floor plan + cameras: `STAGE-SHEET.md` "Kitchen: floor plan". Ladle always in her RIGHT hand. Calling
+  shots from the ARCH camera. Plan `director/HOOK-PLAN-v3.md`, ledger `director/HOOK-LEDGER-v4.md`.
+- Plates (all in `frames/A-hook-s1-s2/h5/v4/`): K1b (arch wide calling), K2a / K2a-stove (face close), K3 (hand), F5 +
+  F5-clean + F5-puddle (feet), K5-final + K5-noladle + SIDE-clean, ARCH-clean-a, CLOCK-close, CAL-morning; motion
+  sheets in `mo/`. Build: `video/cuts/hook-v3/build_hook.py` (`ANI=0` drawn only).
+
+## Open fix list (QA v5 + checker), in order
+1. Show the ladle leaving her hand (drawn slip sheet, swaps on ones, no dissolves); contact and splash in the FEET shot
+   on the clang (8.41), then cut to the wide with the same puddle.
+2. K1: drawn stir with in-betweens on twos, eyes level just right of the lens, the K1 mouth set from `mo/SH-mouth1b.png`.
+3. K2: use the drawn face sheets b and c as hard swaps (no alpha mix), bindi from the plate, stove fixed behind her.
+4. Rewind to clock: real whip (directional blur out, cut, blur in), no cross blend.
+5. Calendar overlay: heart beside 19, "Mummy" in the 19 cell, readable at phone size.
+6. One face model: bring K5's face and hair toward the K2 face, or the close-ups toward K5 (ask him which).
+7. Audio: the "swell 6.21" in the plan is not in `audio/film-audio-v5.wav` (check with him).
+
+## Rules learned tonight (also in memory)
+- Time-box: a short scene gets a watchable result in about 30 minutes; lock floor plan, hands and cameras first.
+- Never mirror an image to fix a side; fixes in a FRESH session with a better prompt describing the motion.
+- Run the continuity checker on every sequence sheet and every render (`continuity-check` skill).
+- Video models (AniSora) lower the quality: not for final picture.
+
+---
+
 # Film 02 "Mummy ka Birthday": RESUME HERE (written 2026-11-14, end of session)
 
 Sourabh says "resume film 02" -> read this file top to bottom, then `README.md`, then start at "First steps".

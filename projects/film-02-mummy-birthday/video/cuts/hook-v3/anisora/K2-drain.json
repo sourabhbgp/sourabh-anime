@@ -1,0 +1,36 @@
+{
+  "model": "IndexTeam/Index-anisora V3.2 (Wan2.2 i2v-A14B base)",
+  "repo_commit": "6cdce3a17548d7ff0f2e05978469f134da25e68e",
+  "image": "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/K2a-stove.png",
+  "last": "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/K2-hurt-end2.png",
+  "prompt": "Medium close-up of a mother in the kitchen at night. Her warm open smile while calling out freezes, then slowly drains away into quiet held-back hurt: her mouth closes, the corners turn down, her brows lift a little, her eyes lower to the floor. Her head stays still. Eyes dry, no tears. Flat 2D anime cel style, clean outlines, the background does not change. aesthetic score: 6.0. motion score: 3.0. There is no text in the video.",
+  "width": 832,
+  "height": 480,
+  "frames": 41,
+  "fps": 16,
+  "steps": 8,
+  "shift": 5.0,
+  "guide": 1.0,
+  "seed": 404,
+  "gpu": "H100",
+  "wall_s_whole_call": 161.0,
+  "clips_in_call": 1,
+  "gpu_s": 151.7,
+  "est_cost_usd": 0.199,
+  "positions": [
+    0.0,
+    1.0
+  ],
+  "gen_s": 82.1,
+  "out_shape": [
+    3,
+    41,
+    464,
+    832
+  ],
+  "load_s": 69.4,
+  "container_s": 151.7,
+  "attention": "flash_attn",
+  "gpu_name": "NVIDIA H100 80GB HBM3",
+  "peak_vram_gb": 34.3
+}

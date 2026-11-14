@@ -1,0 +1,16 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "EXT-2to3",
+   "out": "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/EXT-2to3.png",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/F2.png",
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/F3.png"
+   ],
+   "prompt": "One image: an animation IN-BETWEEN SEQUENCE SHEET, a 3 by 3 grid of nine 16:9 film frames separated by thin white gutters, read left to right, top to bottom, no numbers or text. ONE locked camera: every frame has exactly the same framing, kitchen, light, steam, and her same position as image 1; only her face and her right arm and hand change, a little in each frame, smooth like animation drawings. FRAME 1 = image 1 exactly (she calls out to her son, warm open smile, mouth open mid-word, eyes looking past the camera, her right hand on the ladle in the pot). FRAME 9 = image 2 exactly (after his harsh shout: smile gone, lips pressed, corners down, inner brows lifted a little, eyes lowered to the floor, her right hand holding the ladle lifted just above the pot). FRAMES 2 to 8, the change in small even steps: 2 = the shout hits: her face stops mid-word, mouth still open, smile still on but frozen, eyes still on the doorway; 3 = the smile slackens, mouth still a little open; 4 = the mouth slowly closes, the smile almost gone, eyes still open on the doorway, a tiny lift of the inner brows; 5 = mouth closed, corners level, the brows lift a little more, her eyes start to lower; 6 = lips gently press, corners begin to turn down, eyes half lowered, her head starts to tilt down a little, her hand begins to lift the ladle; 7 = eyes lowered further, head tilting down, the ladle rising out of the milk; 8 = almost frame 9. Same woman in every frame (a grown-up mother of about 40, the face of the images), same saree with the pallu over her left shoulder, the ladle always in her RIGHT hand at the left of the frame. No tears, eyes dry, no blush, no text."
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "defaults": {},
+ "jobs": [
+  {
+   "id": "SH-stir",
+   "aspect": "16:9",
+   "out": "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/mo/SH-stir.png",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/mo/crop-stir.png"
+   ],
+   "prompt": "One image: an animation IN-BETWEEN SHEET, a 3 by 3 grid of nine 16:9 frames, read left to right, top to bottom. Same anime film style as image 1 (flat cel, clean ink outlines, warm amber night light). Every frame is the SAME crop of the SAME film frame with the SAME camera: the background, the objects, and every part of the woman that is not named as changing stay pixel-identical in every frame. Thin white gutters between frames, no numbers, no text. No jewellery, no flowers in the hair, no blush, eyes dry. FRAME 1 = image 1 exactly: her RIGHT hand holds the long steel ladle in the steaming pot of plain white milk on the gas stove. ONLY her right hand, forearm and the ladle change (and the milk surface swirling a little); her upper arm, shoulder, body and saree stay fixed. FRAMES 1 to 6 = one slow smooth STIR loop: the ladle handle moves in a small circle around the inside of the pot (frame 2 the handle tips a little right, 3 back, 4 left, 5 toward us, 6 almost back to frame 1), the wrist turning gently. FRAME 7 = the stir stops (as frame 1). FRAME 8 = her hand lifts the ladle up, the bowl just coming out of the milk, dripping. FRAME 9 = the ladle held up a little above the pot rim, a drip of milk falling from its bowl."
+  },
+  {
+   "id": "SH-mouth1",
+   "aspect": "1:1",
+   "out": "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/mo/SH-mouth1.png",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/mo/crop-mouth1.png"
+   ],
+   "prompt": "One image: a 3 by 3 grid of nine square frames of the SAME face crop, read left to right, top to bottom, for lip sync. Same anime film style as image 1 (flat cel, clean ink outlines, warm amber night light). Every frame is the SAME crop of the SAME film frame with the SAME camera: the background, the objects, and every part of the woman that is not named as changing stay pixel-identical in every frame. Thin white gutters between frames, no numbers, no text. No jewellery, no flowers in the hair, no blush, eyes dry. The head, hair, ears, face outline and position are LOCKED and identical in all nine; only the mouth (and in frames 8 and 9 the eyelids) change. FRAME 1 = image 1 exactly (open happy smile, calling). 2 = mouth closed in a warm smile. 3 = small open mouth, saying 'e'. 4 = wide open mouth, saying 'aa'. 5 = rounded mouth, saying 'oo'. 6 = lips together, saying 'm'. 7 = half-open smile. 8 = as frame 2 with both eyes closed (blink). 9 = as frame 2 with eyes half closed."
+  },
+  {
+   "id": "SH-face2",
+   "aspect": "3:2",
+   "out": "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/mo/SH-face2.png",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/mo/crop-face2.png"
+   ],
+   "prompt": "One image: a 3 by 2 grid of six square frames of the SAME face close-up, read left to right, top to bottom. Same anime film style as image 1 (flat cel, clean ink outlines, warm amber night light). Every frame is the SAME crop of the SAME film frame with the SAME camera: the background, the objects, and every part of the woman that is not named as changing stay pixel-identical in every frame. Thin white gutters between frames, no numbers, no text. No jewellery, no flowers in the hair, no blush, eyes dry. The head, hair, ears, neck, face outline, size and position are LOCKED and identical in all six: no tilt, no turn. Only the eyes, eyelids, eyebrows and mouth change, gradually. FRAME 1 = image 1 exactly (warm smile mid-word, calling, eyes looking past the camera). 2 = a harsh shout from her son interrupts: the smile freezes, lips still parted, the happiness starting to leave the eyes. 3 = the smile drains: mouth slowly closing, corners level, the inner ends of the eyebrows lifting a little, eyes still open. 4 = lips closed and gently pressed, mouth corners turning down, inner brows lifted and drawn together, eyes starting to lower. 5 = quiet held-back hurt: lips pressed, corners down, inner brows up, upper lids lowered, eyes looking DOWN. 6 = as frame 5 with the eyes closed in a slow blink."
+  },
+  {
+   "id": "SH-releaseA",
+   "aspect": "16:9",
+   "out": "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/mo/SH-releaseA.png",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/mo/crop-release.png"
+   ],
+   "prompt": "One image: a 2 by 2 grid of four 16:9 frames, read left to right, top to bottom, animation in-betweens in SLOW MOTION. Same anime film style as image 1 (flat cel, clean ink outlines, warm amber night light). Every frame is the SAME crop of the SAME film frame with the SAME camera: the background, the objects, and every part of the woman that is not named as changing stay pixel-identical in every frame. Thin white gutters between frames, no numbers, no text. No jewellery, no flowers in the hair, no blush, eyes dry. Only her RIGHT hand and the ladle change; the saree, the pleats, the counter and cabinets stay identical. FRAME 1 = image 1 exactly (the ladle hanging loosely between her thumb and two fingers). 2 = her fingers relax a little more, the handle starts to slide down between them. 3 = the handle slides further down, only the very top of the handle is held between her fingertips. 4 = her fingers open, the ladle is just leaving her hand, beginning to fall straight down (the bowl lower, near the bottom edge of the frame), a drop of milk in the air."
+  }
+ ]
+}

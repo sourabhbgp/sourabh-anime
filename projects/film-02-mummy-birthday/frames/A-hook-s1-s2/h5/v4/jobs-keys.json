@@ -1,0 +1,36 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "K1",
+   "out": "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/K1.png",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/ARCH-clean-a.png",
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/ref-seq2-P1.png",
+    "projects/film-02-mummy-birthday/chars/expr-cells/1-delighted.png"
+   ],
+   "prompt": "Draw the mother into image 1 (keep image 1 EXACTLY: same camera, framing, kitchen, light, every object in place; the dark arch edges as the soft foreground frame). Her pose and place as in the small storyboard panel image 2; her face from image 3. Same anime film style: flat cel character with clean ink outlines on a painted background, warm amber night light, deep blue night window. The mother is exactly the approved face of the face reference (relaxed slightly heavy lids, full round cheeks, soft jaw, a grown-up mother of about 40), sage green cotton saree with maroon border, pallu over her LEFT shoulder, plain maroon blouse, low loose bun with a few strands, barefoot, NO jewellery, small bindi and sindoor, no blush, eyes dry, no text anywhere. PLACE: she stands at the counter on the left, just NEARER the camera than the stove (the stove and the steaming pot are a little behind her on her right), one small step out from the counter, whole figure from bare feet to head, about half the frame height. POSE: she has turned her body toward us (toward the doorway) to call her son: body about three-quarters toward the camera, head turned only a little more; her RIGHT arm (on the LEFT of the frame) reaches back to the pot, her right hand holding the long steel ladle in the plain white milk; her left hand relaxed at her side. FACE: warm open smile, mouth open mid-word calling out, eyes looking just past the camera to the right."
+  },
+  {
+   "id": "K2a",
+   "out": "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/K2a.png",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/ref-seq2-P2.png",
+    "projects/film-02-mummy-birthday/chars/expr-cells/1-delighted.png",
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/ARCH-clean-a.png"
+   ],
+   "prompt": "Redraw image 1 (a small storyboard panel) as a clean, sharp, full-detail 16:9 film frame, the same camera and composition: a MEDIUM CLOSE-UP from the kitchen doorway, her head and shoulders (no hands, no pot in frame), her face three-quarter toward us, the head a little right of centre. Behind her softly out of focus: the shelves of steel tins on the left, the deep blue night window on the right, the kitchen of image 3. Same anime film style: flat cel character with clean ink outlines on a painted background, warm amber night light, deep blue night window. The mother is exactly the approved face of the face reference (relaxed slightly heavy lids, full round cheeks, soft jaw, a grown-up mother of about 40), sage green cotton saree with maroon border, pallu over her LEFT shoulder, plain maroon blouse, low loose bun with a few strands, barefoot, NO jewellery, small bindi and sindoor, no blush, eyes dry, no text anywhere. FACE exactly as image 2: warm open smile mid-word, eyes looking just past the camera to the right. Smooth skin, no marks or ticks on the cheeks."
+  },
+  {
+   "id": "K3",
+   "out": "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/K3.png",
+   "refs": [
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/ref-seq2-P4.png",
+    "projects/film-02-mummy-birthday/frames/A-hook-s1-s2/h5/v4/SIDE-clean.png"
+   ],
+   "prompt": "Redraw image 1 (a small storyboard panel) as a clean, sharp, full-detail 16:9 film frame, same camera and composition: side view close-up at her hip height in the kitchen of image 2 (the counter, cabinets, the stove with the steaming pot on the left burner behind). She faces frame right, her right side toward us. Same anime film style: flat cel character with clean ink outlines on a painted background, warm amber night light, deep blue night window. The mother is exactly the approved face of the face reference (relaxed slightly heavy lids, full round cheeks, soft jaw, a grown-up mother of about 40), sage green cotton saree with maroon border, pallu over her LEFT shoulder, plain maroon blouse, low loose bun with a few strands, barefoot, NO jewellery, small bindi and sindoor, no blush, eyes dry, no text anywhere. HER RIGHT HAND hangs down at her side at hip height in front of the sage saree pleats, holding the long steel ladle LOOSELY: the handle pinched lightly between her thumb and her index and middle fingers only, the ring and little fingers open and relaxed, NOT a fist, the ladle hanging down almost vertical, about to slip, its bowl holding a little plain white milk, one milk drop falling. A correct, complete right hand with five fingers."
+  }
+ ]
+}
