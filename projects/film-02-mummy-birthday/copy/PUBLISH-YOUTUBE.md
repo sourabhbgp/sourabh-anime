@@ -8,12 +8,12 @@ End screen NOT added: Studio requires at least one video or playlist element and
 Channel: @thesourabhanime (Brand Account "Sourabh Kumar", switch at youtube.com/channel_switcher first).
 Video: `render/film02-copy-final.mp4` (1920x1080, 2:20). Thumbnail: `thumb/T4c-2.jpg` (1280x720, his choice 2026-11-15).
 
-## Title (Sourabh 2026-11-15: film-style name, different from the Shorts)
+## Title (Sourabh 2026-11-15: film-style name, different from the Shorts; final: Mummy ka Birthday)
 ```
-Mom's Birthday
+Mummy ka Birthday
 ```
 Description replaced in Studio by a detailed story version with chapters (0:00 Raat ki rasoi ... 2:00 Ab kya?),
-same asks and music credits, hashtags #MomsBirthday #MaaKiKahani #HindiStory. The block below is the first version.
+same asks and music credits, hashtags #MummyKaBirthday #MaaKiKahani #HindiStory. The block below is the first version.
 
 ## Description
 ```
