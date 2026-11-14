@@ -1,5 +1,17 @@
 # State
 
+## 2026-11-15 (early morning): Film 02 "Mummy ka Birthday" DONE and on YouTube (private, scheduled by Sourabh)
+
+- Final: `projects/film-02-mummy-birthday/copy/render/film02-copy-final.mp4` (16:9, 2:20): the posted reel 4 part 1
+  copied with the lead + film 02 Mummy, temple struggle instead of Ask Maps, all of Sourabh's fixes (two rounds:
+  `copy/FEEDBACK-2.md`, `copy/new/FIXES.md`, `copy/render/FINAL-NOTES.md`). Every frame approved by him.
+- YouTube: https://youtu.be/ne0gbmORk-Y , title "Mummy ka Birthday", detailed description with chapters, thumbnail
+  `copy/thumb/T4c-2.jpg`; Sourabh scheduled it (tomorrow 7 am; Claude suggested ~6 pm IST). Details:
+  `copy/PUBLISH-YOUTUBE.md`. Shorts part 1 + 2 stay public.
+- NEXT (after it is public): set the film as Related video on both Mummy Shorts; add an end screen (needs a public
+  video/playlist element); dispute the MacLeod Content ID claim (CC BY); push copy/ media to HF (`media.py push`) and
+  free it; merge `film/02-mummy-birthday` into main; thumbnail Test & Compare later (T4c-2 vs V1 vs V5).
+
 ## 2026-11-15 (night): Film 02 COPY built. RESUME: `projects/film-02-mummy-birthday/copy/` (README in `copy/STAGE-NOTES.md`, `render/FINAL-NOTES.md`)
 
 - `copy/render/film02-copy-final.mp4` (1920x1080, 2:20.5): the posted reel 4 part 1 copied shot for shot at 16:9, both

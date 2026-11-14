@@ -1,3 +1,12 @@
+# 2026-11-15 early morning: FILM DONE, uploaded to YouTube (private, scheduled by Sourabh)
+
+https://youtu.be/ne0gbmORk-Y "Mummy ka Birthday". Final file `copy/render/film02-copy-final.mp4`. Next steps are in
+`docs/STATE.md` (top). Rebuild order for any change: `copy/STAGE-NOTES.md` (patch steps: phones, motion, rewind,
+lips2; note in FINAL-NOTES that phones build.py crashes on s4 now that S4 shot 3 has no phone). Live approval page:
+`python3 copy/live/live.py` -> localhost:8765.
+
+---
+
 # 2026-11-15 night: the COPY is built (supersedes the block below)
 
 Final: `copy/render/film02-copy-final.mp4`. Every frame approved by Sourabh. Next: his notes on the final; then the
