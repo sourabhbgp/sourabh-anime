@@ -1,0 +1,311 @@
+{
+ "scene": "s4",
+ "panels": [
+  {
+   "old": "assets/img/v8/s4i-ots.png",
+   "src": "assets/new/w/s4i-ots.png",
+   "place": [
+    1.3539,
+    1.3539,
+    62.5,
+    -621.6
+   ],
+   "measured": true
+  },
+  {
+   "old": "assets/img/v8/s4i-look.png",
+   "src": "assets/new/w/s4i-look.png",
+   "place": [
+    1.1815,
+    1.1815,
+    -138.3,
+    -575.2
+   ],
+   "measured": true
+  },
+  {
+   "old": "assets/img/v8/s4i-look-box.png",
+   "src": "assets/new/derived/s4i-look-box.png",
+   "place": [
+    1.1815,
+    1.1815,
+    -138.3,
+    -575.2
+   ],
+   "measured": true
+  },
+  {
+   "old": "assets/img/v8/s4i-ots-front.png",
+   "src": "assets/new/derived/s4i-ots-front.png",
+   "place": [
+    1.3539,
+    1.3539,
+    62.5,
+    -621.6
+   ],
+   "measured": true
+  },
+  {
+   "old": "assets/img/v8/s4i-ots-box.png",
+   "src": "assets/new/derived/s4i-ots-box.png",
+   "place": [
+    1.3539,
+    1.3539,
+    62.5,
+    -621.6
+   ],
+   "measured": true
+  },
+  {
+   "old": "assets/img/v8/s4i-pillow.png",
+   "src": "assets/new/w/s4i-pillow.png",
+   "place": [
+    0.7224,
+    0.7224,
+    1066.8,
+    -120.9
+   ],
+   "measured": true
+  }
+ ],
+ "kb": [
+  {
+   "key": "fskb",
+   "panel": null,
+   "place": [
+    0.5625,
+    0.5625,
+    656.25,
+    0.0
+   ],
+   "origin": [
+    960,
+    427.5
+   ],
+   "xy": null
+  },
+  {
+   "key": "lookkb",
+   "panel": "assets/img/v8/s4i-look.png",
+   "place": [
+    1.1815,
+    1.1815,
+    -138.3,
+    -575.2
+   ],
+   "origin": [
+    519,
+    301
+   ],
+   "xy": null
+  },
+  {
+   "key": "otskb",
+   "panel": "assets/img/v8/s4i-ots.png",
+   "place": [
+    1.3539,
+    1.3539,
+    62.5,
+    -621.6
+   ],
+   "origin": [
+    960,
+    540
+   ],
+   "xy": null
+  },
+  {
+   "key": "pilkb",
+   "panel": "assets/img/v8/s4i-pillow.png",
+   "place": [
+    0.7224,
+    0.7224,
+    1066.8,
+    -120.9
+   ],
+   "origin": [
+    1500,
+    700
+   ],
+   "xy": null
+  }
+ ],
+ "overlays": [
+  {
+   "key": "fskb.o0",
+   "what": "div .fs-ph",
+   "default_place": [
+    0.5625,
+    0.5625,
+    656.25,
+    0.0
+   ],
+   "place": [
+    0.5625,
+    0.5625,
+    656.25,
+    0
+   ],
+   "measured": true
+  },
+  {
+   "key": "fskb.o1",
+   "what": "svg",
+   "default_place": [
+    0.5625,
+    0.5625,
+    656.25,
+    0.0
+   ],
+   "place": [
+    0.5625,
+    0.5625,
+    656.25,
+    0
+   ],
+   "measured": true
+  },
+  {
+   "key": "otskb.o1",
+   "what": "div .scr.ui",
+   "default_place": [
+    1.3539,
+    1.3539,
+    62.5,
+    -621.6
+   ],
+   "place": [
+    0.727,
+    0.708,
+    220.5,
+    -141.6
+   ],
+   "measured": true
+  },
+  {
+   "key": "m0",
+   "what": "div #m0 .mote",
+   "default_place": [
+    0.7224,
+    0.7224,
+    1066.8,
+    -120.9
+   ],
+   "place": [
+    0.9,
+    0.9,
+    620,
+    5
+   ],
+   "measured": true
+  },
+  {
+   "key": "m1",
+   "what": "div #m1 .mote",
+   "default_place": [
+    0.7224,
+    0.7224,
+    1066.8,
+    -120.9
+   ],
+   "place": [
+    0.9,
+    0.9,
+    620,
+    5
+   ],
+   "measured": true
+  },
+  {
+   "key": "m2",
+   "what": "div #m2 .mote",
+   "default_place": [
+    0.7224,
+    0.7224,
+    1066.8,
+    -120.9
+   ],
+   "place": [
+    0.9,
+    0.9,
+    620,
+    5
+   ],
+   "measured": true
+  },
+  {
+   "key": "m3",
+   "what": "div #m3 .mote",
+   "default_place": [
+    0.7224,
+    0.7224,
+    1066.8,
+    -120.9
+   ],
+   "place": [
+    0.9,
+    0.9,
+    620,
+    5
+   ],
+   "measured": true
+  },
+  {
+   "key": "m4",
+   "what": "div #m4 .mote",
+   "default_place": [
+    0.7224,
+    0.7224,
+    1066.8,
+    -120.9
+   ],
+   "place": [
+    0.9,
+    0.9,
+    620,
+    5
+   ],
+   "measured": true
+  }
+ ],
+ "fills": [
+  {
+   "key": "lglow",
+   "what": "div #lglow (gradient placed in px)",
+   "place": [
+    1.1815,
+    1.1815,
+    -138.3,
+    -575.2
+   ],
+   "measured": true
+  },
+  {
+   "key": "sun",
+   "what": "div #sun (gradient placed in px)",
+   "place": [
+    0.8,
+    0.8,
+    -538,
+    -64
+   ],
+   "measured": true
+  },
+  {
+   "key": "vig",
+   "what": "div #vig (gradient placed in px)",
+   "place": [
+    0.7224,
+    0.7224,
+    1066.8,
+    -120.9
+   ],
+   "measured": true
+  }
+ ],
+ "assets": [],
+ "notes": [
+  "div #dusk: angled linear gradient (205deg) now spans a wide frame: check the look"
+ ],
+ "duration": 12.0
+}

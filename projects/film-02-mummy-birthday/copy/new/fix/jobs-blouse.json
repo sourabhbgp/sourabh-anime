@@ -1,0 +1,24 @@
+{
+ "jobs": [
+  {
+   "id": "hk-still-blouse",
+   "refs": [
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-evening-d.png",
+    "projects/film-02-mummy-birthday/copy/new/w/hk-still.png"
+   ],
+   "aspect": "16:9",
+   "out": "projects/film-02-mummy-birthday/copy/new/fix/hk-still-blouse.png",
+   "prompt": "Image 2 is a frame of our 2D anime film. Edit image 2 and change ONLY her blouse: it must be the DEEP MAROON blouse of the woman in image 1 (her character sheet): solid deep maroon (dark red-brown) blouse with short sleeves ending just above the elbow, the back of the blouse maroon. Her saree and pallu stay the same sage green with the thin maroon border exactly as in image 2. Keep EVERYTHING else in image 2 pixel-identical: her pose, hair bun, arms, bangles, hands, the kitchen, light, camera and framing. Same cel-shaded style. No text. One single 16:9 image."
+  },
+  {
+   "id": "s5k-spoon-blouse",
+   "refs": [
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-evening-d.png",
+    "projects/film-02-mummy-birthday/copy/new/w/s5k-spoon.png"
+   ],
+   "aspect": "16:9",
+   "out": "projects/film-02-mummy-birthday/copy/new/fix/s5k-spoon-blouse.png",
+   "prompt": "Image 2 is a frame of our 2D anime film. Edit image 2 and change ONLY her blouse: it must be the DEEP MAROON blouse of the woman in image 1 (her character sheet): solid deep maroon (dark red-brown) blouse with short sleeves ending just above the elbow, the back of the blouse maroon. Her saree and pallu stay the same sage green with the thin maroon border exactly as in image 2. Keep EVERYTHING else in image 2 pixel-identical: her pose, hair bun, arms, bangles, hands, the kitchen, light, camera and framing. Same cel-shaded style. No text. One single 16:9 image."
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "jobs": [
+  {
+   "id": "s1a-twirl-mouth",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/fix/s1a-twirl-cell-out.png",
+    "projects/film-02-mummy-birthday/chars/expr-cells/1-delighted.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/film-02-mummy-birthday/copy/new/fix/s1a-twirl-mouth-out.png",
+   "prompt": "Image 1 is a close crop of a mother's face from our 2D anime film; image 2 is her approved expression reference. Keep image 1 EXACTLY (face, head angle, eyes and where they look, brows, hair, jewellery, skin, light, background). Change ONLY her mouth: an EVEN, open-hearted smile with the lips closed: BOTH mouth corners lifted equally (the far corner on the picture-LEFT side lifts as high as the near one), the smile a little wider and rounder, cheeks gently lifted on both sides. NOT a smirk, not one-sided, not coy. One square image."
+  },
+  {
+   "id": "s1b-ask-mouth",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/fix/s1b-ask-cell-out.png",
+    "projects/film-02-mummy-birthday/chars/expr-cells/2-hopeful.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/film-02-mummy-birthday/copy/new/fix/s1b-ask-mouth-out.png",
+   "prompt": "Image 1 is a close crop of a mother's face from our 2D anime film; image 2 is her approved expression reference. Keep image 1 EXACTLY (face, head angle, eyes and where they look, brows, hair, jewellery, skin, light, background). Change ONLY her mouth: an EVEN, open-hearted smile with the lips closed: BOTH mouth corners lifted equally (the far corner on the picture-LEFT side lifts as high as the near one), the smile a little wider and rounder, cheeks gently lifted on both sides. NOT a smirk, not one-sided, not coy. One square image."
+  }
+ ]
+}

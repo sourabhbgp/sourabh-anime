@@ -1,0 +1,8 @@
+# b-s5 (b2) DRAFT render: render/b-s5-wide.mp4 (21.1 s)
+Built by `panel-map.d/b2.json` + `tools/b2_post.py` (run after `to_wide.py`; numbers from `b2work/b2_build.py`, anchors in `b2work/anchors.py`).
+- Screens (ots, angry, hand, door laptop): the baked matrix3d quads are replaced by `b2_post.py` (homography from the new blue-screen corners; overlay place maps the hd box onto the full 16:9 frame); masks = detected blue screen blobs (`new/derived/s5r-*-scr.png`). Angry screen is cut by the frame edge: quad extended 2.2x, mask clips. Door laptop is half behind his head: corners estimated by hand.
+- Origins aimed at: her face (call), screen centre (ots), his eye (angry), her torso (spoon), mouse hand, plate, her face at the door.
+- Mouths: s5r-angry DONE (new/mouths/s5r-angry, mouth-only feathered patch, checked at 200%). s5k-call and s5r-door: DONE on the redrawn faces (00:09 art; mouth-only patches, checked at 200%). Earlier note: they were PLACEHOLDERS (transparent) because Sourabh rejected both faces ("more happy" / "expression"); redo `b2work/mouths.py prep/cut` when the art lands, then set `A['call_mouth_place']`/`A['door_mouth_place']` and re-measure `anchors.py`.
+- s5k-spoon redrawn (00:09:42): origin re-measured (her torso). Re-measure all three if redrawn again; none of the three are APPROVED yet, so this is a DRAFT.
+- Unchanged: `s5-game.png` (our own game art, no people). No phone UI in these shots.
+- Frame 0 of this render feeds hook-c `b-frame0-comp` (re-extract after the s5k-call redraw: `ffmpeg -i render/b-s5-wide.mp4 -frames:v 1`, then the colour fit in the session log: per-channel gain ~1.0, offset +4.1/+1.0/+2.7).

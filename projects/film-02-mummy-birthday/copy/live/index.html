@@ -1,0 +1,59 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Film 02 copy: live</title>
+<style>
+body{margin:0;background:#151515;color:#eee;font:15px system-ui,sans-serif}
+header{position:sticky;top:0;background:#151515ee;padding:12px 18px;border-bottom:1px solid #333;z-index:2}
+h1{font-size:18px;margin:0 0 4px} #st{color:#ffd166} #cnt{color:#9ad}
+.row{display:flex;gap:14px;align-items:flex-start;padding:14px 18px;border-bottom:1px solid #2a2a2a}
+.note{margin-top:8px;font-weight:400;font-size:13px;white-space:pre-wrap;padding:6px;border-radius:4px}.face{background:#4a3a10;color:#ffe08a}.his{margin-top:8px;padding:6px;border-radius:4px;font-weight:600;font-size:13px}.btns{margin-top:6px}.btns button{font-size:14px;padding:6px 10px;margin:2px 4px 2px 0;cursor:pointer;border-radius:4px;border:0}.btns textarea{display:block;width:240px;height:44px;margin-top:4px;background:#222;color:#eee;border:1px solid #444}
+.pass{background:#0b3d2e;color:#9fe8c4}.fail{background:#4a1515;color:#ffb3b3}
+#flt{margin-top:8px}#flt button{background:#2a2a2a;color:#ddd;border:1px solid #444;border-radius:4px;padding:5px 10px;margin-right:6px;cursor:pointer}#flt button.on{background:#ffd166;color:#111;border-color:#ffd166}#flt label{color:#aaa;margin-left:10px}
+.id{width:260px;font-weight:600} .id small{display:block;color:#888;font-weight:400}
+.old img{height:300px;border:1px solid #333} .new img{height:300px;border:1px solid #333;cursor:zoom-in}
+.wait{height:300px;width:533px;display:flex;align-items:center;justify-content:center;border:1px dashed #555;color:#888}
+.new.fresh img{outline:3px solid #06d6a0}
+#zoom{position:fixed;inset:0;background:#000d;display:none;align-items:center;justify-content:center;z-index:9}
+#zoom img{max-width:96vw;max-height:96vh}
+video{height:300px}
+</style></head><body>
+<header><h1>Film 02 copy: posted reel (left) vs new 16:9 frame (right), newest first. Your ✓/✗ is final; checker notes below it.</h1>
+<div id="st"></div><div id="cnt"></div>
+<div id="flt">Show: <button data-f="need" class="on">Needs your approval</button><button data-f="all">All</button><button data-f="approved">Approved</button><button data-f="rejected">Rejected</button><button data-f="fixing">Being fixed</button><label><input type="checkbox" id="showr"> show renders</label></div></header>
+<div id="renders"></div><div id="list"></div>
+<div id="zoom" onclick="this.style.display='none'"><img></div>
+<script>
+const seen={};let F='need';try{F=localStorage.getItem('flt')||'need'}catch(e){}
+function st(j){const cur=j.note.startsWith('PASS')&&j.note_t>=j.t;const hisCur=j.his&&j.his_t>=j.t;if(hisCur&&j.his.startsWith('APPROVED'))return 'approved';if(hisCur&&j.his.startsWith('REJECTED'))return 'rejected';if(cur&&j.done)return 'need';return 'fixing';}let lastR='',lastJ='';
+async function tick(){
+  let d; try{d=await (await fetch('/status.json',{cache:'no-store'})).json()}catch(e){return}
+  document.getElementById('st').textContent=d.status||'';
+  const done=d.jobs.filter(j=>j.done).length;
+  document.getElementById('cnt').textContent=`${done} of ${d.jobs.length} frames drawn`;
+  const now=Date.now()/1000;
+  const allj=[...d.jobs].sort((a,b)=>(b.t-a.t));const cnt={need:0,approved:0,rejected:0,fixing:0};allj.forEach(j=>cnt[st(j)]++);const jobs=allj.filter(j=>F==='all'||st(j)===F);document.querySelectorAll('#flt button').forEach(b=>{const n=b.dataset.f;b.className=n===F?'on':'';b.textContent=({need:'Needs your approval',all:'All',approved:'Approved',rejected:'Rejected',fixing:'Being fixed'})[n]+(n==='all'?' ('+allj.length+')':' ('+cnt[n]+')')});
+  const kj=F+JSON.stringify(jobs.map(j=>[j.id,j.t,j.note,j.his,Math.floor((now-j.t)/120)]));if(kj!==lastJ){lastJ=kj;
+  const L=document.getElementById('list'); L.innerHTML='';
+  for(const j of jobs){
+    const r=document.createElement('div'); r.className='row';
+    const fresh=j.done&&now-j.t<120;
+    r.innerHTML=`<div class="id">${j.id}<small>${j.done?new Date(j.t*1000).toLocaleTimeString():'drawing...'}</small><div class="his ${j.his.startsWith('APPROVED')?'pass':(j.his?'fail':'')}">${(!(j.note.startsWith('PASS')&&j.note_t>=j.t)&&!j.his)?'<span style="color:#888;font-weight:400">Waiting for checker PASS</span>':''}${j.his?('You: '+j.his.split('\n')[0].replace(/</g,'&lt;')+(j.t>j.his_t?' (on an OLDER version: redrawn since, look again)':'')):'Your call:'}</div>
+      ${(j.done&&j.note.startsWith('PASS')&&j.note_t>=j.t)?`<div class="btns"><button onclick="vote('${j.id}','APPROVED')">✓ Approve</button> <button onclick="vote('${j.id}','REJECTED')">✗ Reject</button><textarea id="n-${j.id}" placeholder="note (what is wrong)"></textarea></div>`:''}
+      ${j.note?`<div class="note ${j.note.startsWith('PASS')?'pass':(j.note.startsWith('FACE?')?'face':'fail')}">${j.note.replace(/</g,'&lt;')}</div>`:''}</div>
+      <div class="old"><img src="${j.old}"></div>
+      <div class="new ${fresh?'fresh':''}">${j.done?`<img src="${j.new}?t=${j.t}">`:'<div class="wait">drawing...</div>'}</div>`;
+    L.appendChild(r);
+  }
+  }
+  const SR=document.getElementById('showr').checked;const kr=SR+JSON.stringify(d.renders);if(kr!==lastR){lastR=kr;
+  const R=document.getElementById('renders'); R.innerHTML='';
+  for(const v of (SR?[...d.renders].sort((a,b)=>b.t-a.t):[])){
+    const r=document.createElement('div'); r.className='row';
+    r.innerHTML=`<div class="id">${v.name}<small>${v.name.includes('final')?'render':'DRAFT render: made before your fixes, may contain rejected frames. Do not review faces here.'}</small></div>`+(v.name.endsWith('.mp4')?`<video controls src="${v.src}?t=${v.t}"></video>`:`<div class="new"><img src="${v.src}?t=${v.t}"></div>`);
+    R.appendChild(r);
+  }
+  }
+  document.querySelectorAll('.new img').forEach(i=>i.onclick=()=>{const z=document.getElementById('zoom');z.querySelector('img').src=i.src;z.style.display='flex'});
+}
+async function vote(id,v){const n=document.getElementById('n-'+id).value;await fetch('/verdict',{method:'POST',body:JSON.stringify({id,verdict:v,note:n})});lastJ='';tick();}
+document.querySelectorAll('#flt button').forEach(b=>b.onclick=()=>{F=b.dataset.f;try{localStorage.setItem('flt',F)}catch(e){};lastJ='';tick()});document.getElementById('showr').onchange=()=>{lastR='';tick()};
+tick(); setInterval(()=>{if(!document.activeElement||document.activeElement.tagName!=='TEXTAREA')tick()},6000);
+</script></body></html>

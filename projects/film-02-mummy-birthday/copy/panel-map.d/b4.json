@@ -1,0 +1,370 @@
+{
+ "panels": {
+  "assets/img/v8/s7a-game-b.png": {
+   "src": "assets/new/w/s7a-game-b.png",
+   "place": [
+    1.0,
+    1.0,
+    340,
+    -492
+   ],
+   "measured": true,
+   "note": "b4: matched on the desk phone; every overlay/origin of the panel is explicit, this place is only a record"
+  },
+  "assets/img/v8/s7a-phone.png": {
+   "src": "assets/new/w/s7a-phone.png",
+   "place": [
+    1.0,
+    1.0,
+    -249,
+    -565
+   ],
+   "measured": true,
+   "note": "b4: matched on the phone screen centre"
+  },
+  "assets/img/v8/s7a-freeze.png": {
+   "src": "assets/new/w/s7a-freeze.png",
+   "place": [
+    1.0,
+    1.0,
+    340,
+    -492
+   ],
+   "measured": true,
+   "note": "finisher: redrawn closer 00:10 (APPROVED 00:17); monitor quad MON_F re-measured in build.py, origin/glows re-aimed; desk phone DESKPH_F"
+  },
+  "assets/img/v8/s7b-cover-closed.png": {
+   "src": "assets/new/w/s7b-cover-closed.png",
+   "place": [
+    0.676,
+    0.676,
+    1056,
+    46
+   ],
+   "measured": true,
+   "note": "b4: dome centre"
+  },
+  "assets/img/v8/s7b-cover-lifted.png": {
+   "src": "assets/new/w/s7b-cover-lifted.png",
+   "place": [
+    0.676,
+    0.676,
+    1056,
+    46
+   ],
+   "measured": true,
+   "note": "b4: dome centre (same as closed)"
+  },
+  "assets/img/v8/s7b-guilt2.png": {
+   "src": "assets/new/w/s7b-guilt2.png",
+   "place": [
+    0.8,
+    0.8,
+    760,
+    -150
+   ],
+   "measured": true,
+   "note": "b4: head and monitor; overlays explicit"
+  },
+  "assets/img/v8/s8a-clock.png": {
+   "src": "assets/new/w/s8a-clock.png",
+   "place": [
+    0.58,
+    0.58,
+    1223,
+    -50
+   ],
+   "measured": true,
+   "note": "b4: dial centre and ring"
+  },
+  "assets/img/v8/s8a-door.png": {
+   "src": "assets/new/w/s8a-door.png",
+   "place": [
+    1.0,
+    1.0,
+    600,
+    -257
+   ],
+   "measured": true,
+   "note": "b4: strip of light under her door"
+  }
+ },
+ "src": {
+  "assets/img/v8/s7a-game-scr.png": "assets/new/derived/b4/s7a-game-scr.png",
+  "assets/img/v8/s7a-freeze-scr.png": "assets/new/derived/b4/s7a-freeze-scr.png",
+  "assets/img/v8/s7a-phone-scr.png": "assets/new/derived/b4/s7a-phone-scr.png",
+  "assets/img/v8/s7b-guilt2-scr.png": "assets/new/derived/b4/s7b-guilt2-scr.png"
+ },
+ "scenes": {
+  "b-s7": {
+   "kb": {
+    "akb": {
+     "origin": [
+      1150,
+      570
+     ],
+     "xy": [
+      1,
+      1
+     ]
+    },
+    "bkb": {
+     "origin": [
+      571,
+      683
+     ],
+     "xy": [
+      1,
+      1
+     ]
+    },
+    "ckb": {
+     "origin": [
+      1579,
+      413
+     ],
+     "xy": [
+      1,
+      1
+     ]
+    },
+    "gkb": {
+     "origin": [
+      1300,
+      610
+     ],
+     "xy": [
+      1,
+      1
+     ]
+    },
+    "ikb": {
+     "origin": [
+      1300,
+      610
+     ],
+     "xy": [
+      1,
+      1
+     ]
+    },
+    "hkb": {
+     "origin": [
+      1350,
+      380
+     ],
+     "xy": [
+      1,
+      1
+     ]
+    },
+    "dkb": {
+     "origin": [
+      1401,
+      235
+     ]
+    },
+    "ekb": {
+     "origin": [
+      614,
+      362
+     ]
+    }
+   },
+   "overlays": {
+    "akb.o1": {
+     "place": [
+      1.7778,
+      1.7778,
+      0,
+      0
+     ]
+    },
+    "bkb.o1": {
+     "place": [
+      1.7778,
+      1.7778,
+      0,
+      0
+     ]
+    },
+    "ckb.o1": {
+     "place": [
+      1.7778,
+      1.7778,
+      0,
+      0
+     ]
+    },
+    "hkb.o1": {
+     "place": [
+      1.7778,
+      1.7778,
+      0,
+      0
+     ]
+    },
+    "dm": {
+     "place": [
+      0.6124,
+      0.6124,
+      1061.1,
+      -7.6
+     ]
+    },
+    "em": {
+     "place": [
+      0.7887,
+      0.7887,
+      357.0,
+      -254.4
+     ]
+    }
+   },
+   "fills": {
+    "agl": {
+     "place": [
+      0.75,
+      0.75,
+      453,
+      -169
+     ]
+    },
+    "bgl": {
+     "place": [
+      0.7,
+      0.7,
+      221,
+      -124
+     ]
+    },
+    "cgl": {
+     "place": [
+      1.1,
+      1.1,
+      534,
+      -429
+     ]
+    },
+    "cred": {
+     "place": [
+      1.1,
+      1.1,
+      534,
+      -429
+     ]
+    },
+    "div .sglow": {
+     "place": [
+      0.75,
+      0.75,
+      964,
+      -152
+     ]
+    }
+   }
+  },
+  "s8": {
+   "kb": {
+    "ckkb": {
+     "origin": [
+      1571,
+      309
+     ],
+     "xy": [
+      1,
+      1
+     ]
+    },
+    "drkb": {
+     "origin": [
+      1410,
+      490
+     ],
+     "xy": [
+      1,
+      1
+     ]
+    },
+    "gukb": {
+     "origin": [
+      1350,
+      380
+     ],
+     "xy": [
+      0.6,
+      0.6
+     ]
+    }
+   },
+   "overlays": {
+    "ckkb.o1": {
+     "place": [
+      0.571,
+      0.595,
+      1228,
+      -58.7
+     ]
+    },
+    "gukb.o1": {
+     "place": [
+      1.7778,
+      1.7778,
+      0,
+      0
+     ]
+    },
+    "q": {
+     "place": [
+      1.15,
+      1.15,
+      54,
+      -431
+     ]
+    },
+    "cm": {
+     "place": [
+      1.15,
+      1.15,
+      54,
+      -431
+     ]
+    },
+    "sh": {
+     "place": [
+      1.15,
+      1.15,
+      54,
+      -431
+     ]
+    },
+    "p2": {
+     "place": [
+      1.15,
+      1.15,
+      54,
+      -431
+     ]
+    },
+    "fw": {
+     "place": [
+      1.15,
+      1.15,
+      54,
+      -431
+     ]
+    }
+   },
+   "fills": {
+    "drglow": {
+     "place": [
+      1,
+      1,
+      600,
+      -257
+     ]
+    }
+   }
+  }
+ }
+}

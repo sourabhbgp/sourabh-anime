@@ -1,0 +1,389 @@
+{
+ "panels": {
+  "assets/img/v8/s1a-calendar.png": {
+   "src": "assets/new/w/s1a-calendar.png",
+   "place": [
+    0.6652,
+    0.6652,
+    1071.4,
+    -99.1
+   ],
+   "measured": true,
+   "note": "calendar corners"
+  },
+  "assets/img/v8/s1a-wide.png": {
+   "src": "assets/new/w/s1a-wide.png",
+   "place": [
+    0.883,
+    0.883,
+    33.9,
+    -258.4
+   ],
+   "measured": true,
+   "note": "boy head + feet"
+  },
+  "assets/img/v8/s1a-twirl.png": {
+   "src": "assets/new/w/s1a-twirl.png",
+   "place": [
+    0.597,
+    0.597,
+    1085.4,
+    -45.8
+   ],
+   "measured": true,
+   "note": "her two eyes"
+  },
+  "assets/img/v8/s1a-beta.png": {
+   "src": "assets/new/w/s1a-beta.png",
+   "place": [
+    0.6456,
+    0.6456,
+    280.7,
+    -96.1
+   ],
+   "measured": true,
+   "note": "his two eyes"
+  },
+  "assets/img/v8/s1b-odd.png": {
+   "src": "assets/new/w/s1b-odd.png",
+   "place": [
+    0.903,
+    0.903,
+    819.0,
+    -146.6
+   ],
+   "measured": true,
+   "note": "same framing as ask (her eyes)"
+  },
+  "assets/img/v8/s1b-ask.png": {
+   "src": "assets/new/w/s1b-ask.png",
+   "place": [
+    0.903,
+    0.903,
+    819.0,
+    -146.6
+   ],
+   "measured": true,
+   "note": "her two eyes"
+  },
+  "assets/img/v8/s1b-falter.png": {
+   "src": "assets/new/w/s1b-falter.png",
+   "place": [
+    0.903,
+    0.903,
+    819.0,
+    -146.6
+   ],
+   "measured": true,
+   "note": "same framing as ask"
+  },
+  "assets/img/v8/s1b-two.png": {
+   "src": "assets/new/w/s1b-two.png",
+   "place": [
+    0.93,
+    0.93,
+    493,
+    -322
+   ],
+   "measured": true,
+   "note": "Mummy head top + feet; boy side placed by overlay"
+  },
+  "assets/img/v8/s3h-give.png": {
+   "src": "assets/new/w/s3h-give.png",
+   "place": [
+    1.0193,
+    1.0193,
+    224.4,
+    -481.4
+   ],
+   "measured": true,
+   "note": "her two eyes (redrawn 00:07)"
+  },
+  "assets/img/v8/s3h-busy.png": {
+   "src": "assets/new/w/s3h-busy.png",
+   "place": [
+    0.9062,
+    0.9062,
+    692.6,
+    -402.4
+   ],
+   "measured": true,
+   "note": "boy head + feet"
+  },
+  "assets/img/v8/s3h-wave.png": {
+   "src": "assets/new/w/s3h-wave.png",
+   "place": [
+    0.8464,
+    0.8464,
+    719.9,
+    -378.1
+   ],
+   "measured": true,
+   "note": "his two eyes"
+  },
+  "assets/img/v8/s3h-hands.png": {
+   "src": "assets/new/w/s3h-hands.png",
+   "place": [
+    1.3657,
+    1.3657,
+    -167.5,
+    -732.0
+   ],
+   "measured": true,
+   "note": "box + mug"
+  },
+  "assets/img/v8/s3h-hurt.png": {
+   "src": "assets/new/w/s3h-hurt.png",
+   "place": [
+    1.1,
+    1.1,
+    27,
+    -358
+   ],
+   "measured": true,
+   "note": "Mummy head top, height ratio"
+  }
+ },
+ "src": {
+  "assets/img/mouths/s1a-twirl/mouth0.png": "assets/new/mouths/s1a-twirl/mouth0.png",
+  "assets/img/mouths/s1a-twirl/mouth1.png": "assets/new/mouths/s1a-twirl/mouth1.png",
+  "assets/img/mouths/s1a-twirl/mouth2.png": "assets/new/mouths/s1a-twirl/mouth2.png",
+  "assets/img/mouths/s1a-twirl/mouth3.png": "assets/new/mouths/s1a-twirl/mouth3.png",
+  "assets/img/mouths/s1a-beta/mouth0.png": "assets/new/mouths/s1a-beta/mouth0.png",
+  "assets/img/mouths/s1a-beta/mouth1.png": "assets/new/mouths/s1a-beta/mouth1.png",
+  "assets/img/mouths/s1a-beta/mouth2.png": "assets/new/mouths/s1a-beta/mouth2.png",
+  "assets/img/mouths/s1a-beta/mouth3.png": "assets/new/mouths/s1a-beta/mouth3.png",
+  "assets/img/mouths/s1b-ask/mouth0.png": "assets/new/mouths/s1b-ask/mouth0.png",
+  "assets/img/mouths/s1b-ask/mouth1.png": "assets/new/mouths/s1b-ask/mouth1.png",
+  "assets/img/mouths/s1b-ask/mouth2.png": "assets/new/mouths/s1b-ask/mouth2.png",
+  "assets/img/mouths/s1b-ask/mouth3.png": "assets/new/mouths/s1b-ask/mouth3.png",
+  "assets/img/mouths/s3h-give/mouth0.png": "assets/new/mouths/s3h-give/mouth0.png",
+  "assets/img/mouths/s3h-give/mouth1.png": "assets/new/mouths/s3h-give/mouth1.png",
+  "assets/img/mouths/s3h-give/mouth2.png": "assets/new/mouths/s3h-give/mouth2.png",
+  "assets/img/mouths/s3h-give/mouth3.png": "assets/new/mouths/s3h-give/mouth3.png",
+  "assets/img/mouths/s3h-wave/mouth0.png": "assets/new/mouths/s3h-wave/mouth0.png",
+  "assets/img/mouths/s3h-wave/mouth1.png": "assets/new/mouths/s3h-wave/mouth1.png",
+  "assets/img/mouths/s3h-wave/mouth2.png": "assets/new/mouths/s3h-wave/mouth2.png",
+  "assets/img/mouths/s3h-wave/mouth3.png": "assets/new/mouths/s3h-wave/mouth3.png"
+ },
+ "scenes": {
+  "s1": {
+   "kb": {
+    "akb": {
+     "origin": [
+      1517,
+      531
+     ]
+    },
+    "bkb": {
+     "origin": [
+      413,
+      562
+     ]
+    },
+    "ckb": {
+     "origin": [
+      1395,
+      215
+     ]
+    },
+    "dkb": {
+     "origin": [
+      489,
+      470
+     ]
+    },
+    "rkb": {
+     "origin": [
+      1395,
+      215
+     ]
+    },
+    "ekb": {
+     "origin": [
+      1390,
+      330
+     ]
+    },
+    "fkb": {
+     "origin": [
+      1390,
+      330
+     ]
+    },
+    "hkb": {
+     "origin": [
+      1390,
+      330
+     ]
+    },
+    "gkb": {
+     "origin": [
+      301,
+      570
+     ],
+     "xy": [
+      0.9,
+      0
+     ]
+    }
+   },
+   "overlays": {
+    "twm": {
+     "place": [
+      0.6124,
+      0.6124,
+      1061.1,
+      -7.6
+     ]
+    },
+    "rm": {
+     "place": [
+      0.6124,
+      0.6124,
+      1061.1,
+      -7.6
+     ]
+    },
+    "bem": {
+     "place": [
+      0.5658,
+      0.5658,
+      321.3,
+      13.8
+     ]
+    },
+    "asm": {
+     "place": [
+      0.689,
+      0.689,
+      953.1,
+      2.2
+     ]
+    },
+    "heart": {
+     "place": [
+      0.6652,
+      0.6652,
+      1071.4,
+      -99.1
+     ]
+    },
+    "mummy": {
+     "place": [
+      0.6652,
+      0.6652,
+      1071.4,
+      -99.1
+     ]
+    },
+    "glow": {
+     "place": [
+      0.883,
+      0.883,
+      33.9,
+      -258.4
+     ]
+    },
+    "wbud": {
+     "place": [
+      0.883,
+      0.883,
+      33.9,
+      -258.4
+     ]
+    },
+    "bbud": {
+     "place": [
+      0.57,
+      0.57,
+      282,
+      -8
+     ]
+    },
+    "ebud": {
+     "place": [
+      0.8,
+      0.8,
+      168,
+      -168
+     ]
+    },
+    "pulse": {
+     "place": [
+      0.8,
+      0.8,
+      168,
+      -168
+     ]
+    }
+   }
+  },
+  "s3": {
+   "kb": {
+    "akb": {
+     "origin": [
+      632,
+      385
+     ]
+    },
+    "bkb": {
+     "origin": [
+      1440,
+      230
+     ]
+    },
+    "ckb": {
+     "origin": [
+      632,
+      436
+     ]
+    },
+    "dkb": {
+     "origin": [
+      1446,
+      245
+     ]
+    },
+    "ekb": {
+     "origin": [
+      640,
+      690
+     ]
+    },
+    "fkb": {
+     "origin": [
+      472,
+      330
+     ]
+    }
+   },
+   "overlays": {
+    "g1m": {
+     "place": [
+      0.7887,
+      0.7887,
+      357.0,
+      -260.2
+     ]
+    },
+    "g2m": {
+     "place": [
+      0.7887,
+      0.7887,
+      357.0,
+      -260.2
+     ]
+    },
+    "w2m": {
+     "place": [
+      0.7919,
+      0.7919,
+      810.9,
+      -298.8
+     ]
+    }
+   }
+  }
+ }
+}

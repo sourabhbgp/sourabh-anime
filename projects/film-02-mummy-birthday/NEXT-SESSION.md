@@ -1,3 +1,12 @@
+# 2026-11-15 night: the COPY is built (supersedes the block below)
+
+Final: `copy/render/film02-copy-final.mp4`. Every frame approved by Sourabh. Next: his notes on the final; then the
+YouTube thumbnail + title, push media to HF, merge. Notes: `copy/render/FINAL-NOTES.md` (open items: hk-floor tile line,
+struggle is the rough-v2 clip as planned), how the 16:9 stage works: `copy/STAGE-NOTES.md`, phone shots:
+`copy/new/PHONE-SHOTS.md`, every art fix: `copy/new/FIXES.md`.
+
+---
+
 # NEXT SESSION (Sourabh, 2026-11-15, final version): the POSTED reel, copied, with three changes
 
 Base: the posted Instagram reel, reel four part 1 (`projects/everyday-ai-mummy-birthday-hi/out/final-instagram-c.mp4`,

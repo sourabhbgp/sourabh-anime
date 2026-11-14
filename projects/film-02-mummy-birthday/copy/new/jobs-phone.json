@@ -1,0 +1,35 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "phone-s4",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/w/s4i-ots.png",
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-E.png",
+    "projects/film-02-mummy-birthday/chars/lead-sheet-C.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/new/w/phone-s4.png",
+   "prompt": "Image 1 is an approved 16:9 frame of our animated film: over the mother's shoulder in the sunlit hall, she reads birthday wishes on her phone while her son stands at the window on the right, laughing on his own phone call. Draw the NEXT shot of the same moment, ONE 16:9 frame, one step CLOSER on the same side of the line: a close insert of her phone in her hands. CAMERA: just behind and above her LEFT shoulder at chest height, looking slightly down at the phone. THE PHONE: a modern black smartphone held upright in BOTH her hands at chest height, on the LEFT third of the frame, turned three-quarter so we see its face at a slight angle and tilted about 12 degrees clockwise; the phone is BIG: its screen is about 55 percent of the frame height. Her LEFT hand cradles it from below and behind, four fingertips curling round the phone's left edge; her RIGHT hand holds the right edge, the right thumb resting on the frame at the lower right corner, NOT on the screen. Fingers only touch the edges; the screen face is fully visible. Gold bangles on both wrists, the rani-pink Banarasi pallu with its broad gold border falling past her left forearm at the bottom left; a soft dark edge of her bun with white jasmine at the top left corner as foreground. BEHIND, on the RIGHT third, out of focus with soft depth of field: the hall and the bright curtained window, the young man from image 1 (navy t-shirt with mustard collar, black shorts, spiky black hair) small and soft, standing at the window holding his phone to his face, turned away from her. Warm late-morning sunlight from the window. THE SCREEN: completely BLANK, one plain flat pale lavender colour (#CDB8D3), evenly lit, clean rounded corners, a small black notch at the top centre, no reflections, no glare, no wallpaper, no icons, no text. STYLE: the clean cel-shaded 2D anime style of image 1 (same line weight, colours and light). No text, letters, numbers or icons anywhere."
+  },
+  {
+   "id": "phone-s6",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/w/s6a-thumb.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/new/w/phone-s6.png",
+   "prompt": "Edit image 1. Keep EVERYTHING identical: same camera, same phone at the same place, size and tilt, same hand, wrist, bangles, nightie sleeve, bed, pillow, lamp, side table, night light. Change ONLY her thumb: it no longer touches the screen; it rests on the phone's RIGHT side edge (the black frame), bent, the thumb pad against the edge, near the middle height of the phone. The whole screen is now visible: completely BLANK, one plain flat pale blue-white colour exactly as in image 1, clean, no reflection, no text, no icons. The same four fingers stay behind the phone as in image 1. No other change. STYLE: the clean cel-shaded 2D anime style of image 1 (same line weight, colours and light). No text, letters, numbers or icons anywhere."
+  },
+  {
+   "id": "phone-s7",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/w/s7a-phone.png",
+    "projects/film-02-mummy-birthday/copy/new/w/s7a-game-b.png",
+    "projects/film-02-mummy-birthday/chars/lead-sheet-C.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/new/w/phone-s7.png",
+   "prompt": "Image 1 is an approved 16:9 frame of our animated film: at night his phone lies on his wooden desk lit by a warm table lamp, the steel dome next to it, and his hand reaches to it. Image 2 is the same room wider. Draw ONE 16:9 frame of the same moment, much CLOSER: a close insert of the phone on the desk. CAMERA: low, just above the desk edge, looking across the desktop at the phone at a shallow angle. THE PHONE: a modern black smartphone lying flat on the warm wooden desk, on the LEFT third of the frame, rotated so its long side runs diagonally up to the right, seen three-quarter from its lower right corner; it is BIG: the screen spans about 45 percent of the frame height. His RIGHT hand comes in from the RIGHT edge (navy t-shirt sleeve with a mustard cuff at the frame edge, bare forearm), the INDEX fingertip just touching the lower part of the screen, the other fingers curled loosely above the desk; average young man's hand, natural skin, no rings. BEHIND, soft with depth of field: the polished steel dome on the left, the warm lamp glow and the pen holder on the right, the dark blue night room. One warm source (the lamp) in a cool dark room. THE SCREEN: completely BLANK, one plain flat dark slate-blue colour (#2E3550), evenly lit, clean rounded corners, a small punch-hole camera dot at the top, no reflections, no glare, no icons, no text. STYLE: the clean cel-shaded 2D anime style of image 1 (same line weight, colours and light). No text, letters, numbers or icons anywhere."
+  }
+ ]
+}

@@ -1,0 +1,242 @@
+{
+ "scene": "s8",
+ "panels": [
+  {
+   "old": "assets/img/v8/s8a-clock.png",
+   "src": "assets/new/w/s8a-clock.png",
+   "place": [
+    0.58,
+    0.58,
+    1223,
+    -50
+   ],
+   "measured": true
+  },
+  {
+   "old": "assets/img/v8/s8a-door.png",
+   "src": "assets/new/w/s8a-door.png",
+   "place": [
+    1.0,
+    1.0,
+    600,
+    -257
+   ],
+   "measured": true
+  },
+  {
+   "old": "assets/img/v8/s7b-guilt2.png",
+   "src": "assets/new/w/s7b-guilt2.png",
+   "place": [
+    0.8,
+    0.8,
+    760,
+    -150
+   ],
+   "measured": true
+  }
+ ],
+ "kb": [
+  {
+   "key": "ckkb",
+   "panel": "assets/img/v8/s8a-clock.png",
+   "place": [
+    0.58,
+    0.58,
+    1223,
+    -50
+   ],
+   "origin": [
+    1571,
+    309
+   ],
+   "xy": [
+    1,
+    1
+   ]
+  },
+  {
+   "key": "drkb",
+   "panel": "assets/img/v8/s8a-door.png",
+   "place": [
+    1.0,
+    1.0,
+    600,
+    -257
+   ],
+   "origin": [
+    1410,
+    490
+   ],
+   "xy": [
+    1,
+    1
+   ]
+  },
+  {
+   "key": "gukb",
+   "panel": "assets/img/v8/s7b-guilt2.png",
+   "place": [
+    0.8,
+    0.8,
+    760,
+    -150
+   ],
+   "origin": [
+    1350,
+    380
+   ],
+   "xy": [
+    0.6,
+    0.6
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "key": "ckkb.o1",
+   "what": "div .hdsp",
+   "default_place": [
+    0.58,
+    0.58,
+    1223,
+    -50
+   ],
+   "place": [
+    0.571,
+    0.595,
+    1228,
+    -58.7
+   ],
+   "measured": true
+  },
+  {
+   "key": "gukb.o1",
+   "what": "div .hdsp",
+   "default_place": [
+    0.8,
+    0.8,
+    760,
+    -150
+   ],
+   "place": [
+    1.7778,
+    1.7778,
+    0,
+    0
+   ],
+   "measured": true
+  },
+  {
+   "key": "q",
+   "what": "div #q .card.q",
+   "default_place": [
+    0.58,
+    0.58,
+    1223,
+    -50
+   ],
+   "place": [
+    1.15,
+    1.15,
+    54,
+    -431
+   ],
+   "measured": true
+  },
+  {
+   "key": "cm",
+   "what": "div #cm .card.cm",
+   "default_place": [
+    0.58,
+    0.58,
+    1223,
+    -50
+   ],
+   "place": [
+    1.15,
+    1.15,
+    54,
+    -431
+   ],
+   "measured": true
+  },
+  {
+   "key": "sh",
+   "what": "div #sh .card.sh",
+   "default_place": [
+    0.58,
+    0.58,
+    1223,
+    -50
+   ],
+   "place": [
+    1.15,
+    1.15,
+    54,
+    -431
+   ],
+   "measured": true
+  },
+  {
+   "key": "p2",
+   "what": "div #p2 .card.p2",
+   "default_place": [
+    0.58,
+    0.58,
+    1223,
+    -50
+   ],
+   "place": [
+    1.15,
+    1.15,
+    54,
+    -431
+   ],
+   "measured": true
+  },
+  {
+   "key": "fw",
+   "what": "div #fw .card.fw",
+   "default_place": [
+    0.58,
+    0.58,
+    1223,
+    -50
+   ],
+   "place": [
+    1.15,
+    1.15,
+    54,
+    -431
+   ],
+   "measured": true
+  }
+ ],
+ "fills": [
+  {
+   "key": "drglow",
+   "what": "div #drglow (gradient placed in px)",
+   "place": [
+    1,
+    1,
+    600,
+    -257
+   ],
+   "measured": true
+  }
+ ],
+ "assets": [
+  {
+   "old": "assets/img/v8/s5-game.png",
+   "kind": "image",
+   "new": null
+  },
+  {
+   "old": "assets/img/v8/s7b-guilt2-scr.png",
+   "kind": "mask",
+   "new": "assets/new/derived/b4/s7b-guilt2-scr.png"
+  }
+ ],
+ "notes": [],
+ "duration": 20.665
+}

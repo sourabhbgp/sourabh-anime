@@ -1,0 +1,17 @@
+{
+ "defaults": {"aspect": "16:9"},
+ "jobs": [
+  {"id": "s1b-two",
+   "refs": ["projects/film-02-mummy-birthday/copy/video/assets/img/v8/s1b-two.png",
+            "projects/film-02-mummy-birthday/chars/lead-sheet-C.png",
+            "projects/film-02-mummy-birthday/chars/mummy-sheet-E.png"],
+   "out": "projects/film-02-mummy-birthday/copy/new/pilot/s1b-two.png",
+   "prompt": "Image 1 is one vertical frame of our animated film. Redraw it as ONE WIDE 16:9 frame of the same moment.\n\nLAYOUT: the whole picture of image 1 sits in the CENTRE of the wide frame at the SAME HEIGHT (its top edge = the frame's top, its bottom edge = the frame's bottom). Everything from image 1 keeps its exact place, size, pose, camera angle, perspective and light. Then continue the SAME room naturally to the left and to the right (same walls, floor tiles, light and style), adding only plain believable home details; no new people, no text.\n\nCHARACTERS: replace the boy with the young man in image 2 (his face, spiky black hair, eyes, skin, build, navy t-shirt with mustard collar and cuffs, black shorts), in the boy's EXACT pose, place, size and action (lying on the sofa, phone in both hands, white wireless earbud in his ear). Replace the woman with the woman in image 3 (her face, hair, bun with jasmine, jhumkas, rani-pink saree with gold border, gold bangles), in the woman's EXACT pose, place, size, action and expression (looking down at her phone, a little let down, brown bag on her shoulder). Both keep image 1's expressions.\n\nSTYLE: the clean cel-shaded 2D anime style of images 2 and 3, warm morning light as in image 1. No text, letters or numbers anywhere; phone screens blank."},
+  {"id": "s1a-twirl",
+   "refs": ["projects/film-02-mummy-birthday/copy/video/assets/img/v8/s1a-twirl.png",
+            "projects/film-02-mummy-birthday/chars/mummy-sheet-E.png",
+            "projects/film-02-mummy-birthday/chars/mummy-face-D2.png"],
+   "out": "projects/film-02-mummy-birthday/copy/new/pilot/s1a-twirl.png",
+   "prompt": "Image 1 is one vertical frame of our animated film. Redraw it as ONE WIDE 16:9 frame of the same moment.\n\nLAYOUT: the whole picture of image 1 sits in the CENTRE of the wide frame at the SAME HEIGHT (its top edge = the frame's top, its bottom edge = the frame's bottom). Everything from image 1 keeps its exact place, size, pose, camera angle, perspective and light. Then continue the SAME room naturally to the left and to the right (same walls, floor, light and style), adding only plain believable home details; no new people, no text.\n\nCHARACTER: replace the woman with the woman in images 2 and 3 (her face from image 3, hair, bun with jasmine, jhumkas, rani-pink saree with gold border, gold bangles), in the woman's EXACT pose, place, size, head turn, eyeline and action from image 1 (both hands lifting the pallu, showing off her saree). Mouth CLOSED, a warm proud smile, eyes open on her son. A mother of about 38 to 40, never girlish.\n\nSTYLE: the clean cel-shaded 2D anime style of images 2 and 3, warm morning light as in image 1. No text, letters or numbers anywhere."}
+ ]
+}

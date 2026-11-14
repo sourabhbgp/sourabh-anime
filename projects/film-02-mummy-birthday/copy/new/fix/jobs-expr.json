@@ -1,0 +1,22 @@
+{
+ "jobs": [
+  {
+   "id": "s1b-falter-expr",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/fix/s1b-falter-face-in.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/film-02-mummy-birthday/copy/new/fix/s1b-falter-face-out.png",
+   "prompt": "Image 1 is a close crop of a mother's face from our 2D anime film. Redraw image 1 EXACTLY the same: same face, head angle and size, hair, bindi, sindoor, earrings, jasmine, skin, line style and light, every feature in the SAME position in the square, and her eyes still looking to the picture-LEFT (irises in the left corners). Change ONLY her expression as follows: her smile is only just starting to fade: lips closed, mouth corners still turned slightly UP (a small soft smile that is losing strength), brows soft and relaxed with the inner ends lifted just a little, eyes still open on him. Gentle and soft, not worried, not hurt yet. A mother of about 38 to 40, not girlish. Eyes dry, no tears, no blush. Do not simplify, keep the sharp clean ink lines. One square image."
+  },
+  {
+   "id": "s1b-odd-expr",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/fix/s1b-odd-face-in.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/film-02-mummy-birthday/copy/new/fix/s1b-odd-face-out.png",
+   "prompt": "Image 1 is a close crop of a mother's face from our 2D anime film. Redraw image 1 EXACTLY the same: same face, head angle and size, hair, bindi, sindoor, earrings, jasmine, skin, line style and light, every feature in the SAME position in the square, and her eyes still looking to the picture-LEFT (irises in the left corners). Change ONLY her expression as follows: one step further than a fading smile, a little let down: lips pressed together, mouth corners turned DOWN slightly, ONE eyebrow (her left brow, on the picture-right) raised a little higher than the other in a puzzled let-down way, gaze dropping a touch lower (irises still in the picture-left corners, slightly lower). Small and held, not crying. A mother of about 38 to 40, not girlish. Eyes dry, no tears, no blush. Do not simplify, keep the sharp clean ink lines. One square image."
+  }
+ ]
+}

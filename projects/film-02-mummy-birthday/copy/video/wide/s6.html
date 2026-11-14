@@ -1,0 +1,199 @@
+<!doctype html>
+<html><head><meta charset="UTF-8" /></head><body>
+<template><!-- PHONES patched -->
+<style>
+@font-face { font-family: "Baloo 2"; font-weight: 800; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); }
+@font-face { font-family: "Baloo 2"; font-weight: 600; src: url("assets/fonts/baloo2-latin-600.woff2") format("woff2"); }
+[id="s6-root"] { position: absolute; inset: 0; overflow: hidden; }
+.stage { position: absolute; inset: 0; overflow: hidden; background: #05060C; }
+.shot { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden; }
+.kb { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+img.panel { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; object-fit: cover; display: block; }
+.ui { font-family: "Baloo 2", sans-serif; }
+/* our own lock screen at night: the class 2 photo is the wallpaper, a padlock, the time, NO notifications */
+.lock { position: absolute; left: 0; top: 0; overflow: hidden; background: linear-gradient(180deg, #D9B285 0%, #DDB488 100%); }
+.lock img.wp { position: absolute; display: block; }
+.lock .tint { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(30,20,40,.30) 0%, rgba(30,20,40,0) 22%); }
+.lock .lk { position: absolute; left: 50%; top: 66px; width: 36px; height: 48px; margin-left: -18px; }
+.lock .tm { position: absolute; left: 0; right: 0; top: 118px; text-align: center; font-weight: 600; font-size: 150px; line-height: 1; color: #FFFFFF; text-shadow: 0 4px 22px rgba(40,20,40,.45); }
+.off { position: absolute; left: 0; top: 0; width: 100%; height: 100%; background: linear-gradient(160deg, #15141B 0%, #0D0C12 55%, #121118 100%); }
+.off i { position: absolute; left: -200px; top: 0; width: 460px; height: 1900px; background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.05), rgba(255,255,255,0)); transform: rotate(18deg); }
+/* full-frame phone (the S4 geometry) */
+.fs-bg { position: absolute; left: -40px; top: -40px; width: 2000px; height: 1160px; object-fit: cover; filter: blur(24px) brightness(.55) saturate(.9); }
+.fs-ph { position: absolute; left: 92px; top: 150px; width: 896px; height: 1720px; border-radius: 86px; background: #16141B; box-shadow: 0 30px 80px rgba(0,0,0,.6), 0 0 160px rgba(255,200,140,.18); }
+.fs-scr { position: absolute; left: 20px; top: 20px; width: 856px; height: 1680px; border-radius: 68px; overflow: hidden; }
+.fs-notch { position: absolute; left: 50%; top: 22px; width: 150px; height: 34px; margin-left: -75px; border-radius: 17px; background: #16141B; }
+/* the lock screen warped onto the blank phone screen of s6a-thumb (oversized; the front layer keeps her thumb in front) */
+.scr { position: absolute; left: 0; top: 0; width: 800px; height: 1680px; transform-origin: 0 0;
+  transform: matrix3d(0.38633546,0.04389754,0,-0.0000150394,-0.07400590,0.38600467,0,-0.0000147366,0,0,1,0,484.152,274.627,0,1); }
+.vig { position: absolute; inset: 0; background: radial-gradient(ellipse 1351.1111px 646.875px at 50% 52%, rgba(6,8,20,0) 58%, rgba(6,8,20,.42) 100%); }
+
+/* PHONES: drawn close plates, UI warped onto the blank screen (4-corner quad), fingers in front (front layer) */
+.phui { position: absolute; left: 0; top: 0; transform-origin: 0 0; overflow: hidden; font-family: "Baloo 2", sans-serif; }
+.phsheen { position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(118deg, rgba(255,255,255,0) 28%, rgba(255,255,255,.11) 38%, rgba(255,255,255,0) 50%),
+              linear-gradient(180deg, rgba(255,255,255,.07) 0%, rgba(255,255,255,0) 26%); }
+.ph4 { position: absolute; inset: 0;
+  background: radial-gradient(circle at 22% 18%, #F4B6A6 0%, rgba(244,182,166,0) 46%), radial-gradient(circle at 82% 42%, #B8A5DD 0%, rgba(184,165,221,0) 52%),
+              radial-gradient(circle at 30% 86%, #F0C68E 0%, rgba(240,198,142,0) 50%), radial-gradient(circle at 78% 92%, #D99BB8 0%, rgba(217,155,184,0) 45%), #CDB8D3; }
+.ph4 .plk { position: absolute; left: 50%; top: 34px; width: 22px; height: 29px; margin-left: -11px; }
+.ph4 .ptime { position: absolute; left: 0; right: 0; top: 64px; text-align: center; font-weight: 600; font-size: 100px; line-height: 1; color: #FFFFFF; text-shadow: 0 3px 12px rgba(80,40,70,.25); }
+.pcard4 { position: absolute; left: 14px; width: 342px; height: 152px; border-radius: 30px; background: rgba(255,255,255,.93); box-shadow: 0 6px 18px rgba(70,40,70,.18); color: #2B2340; }
+.pcard4 .pav4 { position: absolute; left: 16px; top: 16px; width: 44px; height: 44px; border-radius: 50%; color: #fff; font-weight: 800; font-size: 26px; line-height: 50px; text-align: center; }
+.pcard4 .pnm4 { position: absolute; left: 72px; top: 15px; font-weight: 800; font-size: 30px; line-height: 48px; }
+.pcard4 .pab4 { position: absolute; right: 20px; top: 26px; font-weight: 600; font-size: 22px; line-height: 1; color: #8C8398; }
+.pcard4 .ptx4 { position: absolute; left: 18px; right: 12px; top: 66px; font-weight: 600; font-size: 38px; line-height: 40px; }
+.ph6 { position: absolute; inset: 0; overflow: hidden; background: linear-gradient(180deg, #D9B285 0%, #DDB488 100%); }
+.ph6 img { position: absolute; display: block; }
+.ph6 .ptint { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(30,20,40,.30) 0%, rgba(30,20,40,0) 24%); }
+.ph6 .plk { position: absolute; left: 50%; top: 30px; width: 20px; height: 26px; margin-left: -10px; }
+.ph6 .ptime { position: absolute; left: 0; right: 0; top: 58px; text-align: center; font-weight: 600; font-size: 84px; line-height: 1; color: #FFFFFF; text-shadow: 0 3px 14px rgba(40,20,40,.45); }
+.phoff { position: absolute; inset: 0; background: linear-gradient(160deg, #15141B 0%, #0D0C12 55%, #121118 100%); }
+</style>
+<div id="s6-root" data-composition-id="s6" data-width="1920" data-height="1080">
+<div class="stage">
+
+<!-- 1. her room, the lamp on, she at the switch by the door; click: dark, then the moonlight -->
+<div class="shot" id="s6-sw"><div class="kb" id="s6-swkb">
+  <img class="panel" src="assets/new/w/s6a-switch.png" alt="" />
+  <img class="panel" id="s6-swdark" src="assets/new/w/s6a-switch.png" alt="" style="filter:brightness(.46) saturate(.6) contrast(1.04)" />
+  <div id="s6-swblue" style="position:absolute;inset:0;mix-blend-mode:multiply;background:linear-gradient(200deg, rgba(165,180,235,1) 0%, rgba(105,118,185,1) 100%)"></div>
+  <div id="s6-swlamp" style="position:absolute;inset:0;mix-blend-mode:multiply;background:radial-gradient(ellipse 144px 180px at 699px 497px, rgba(70,70,95,1) 0%, rgba(255,255,255,1) 100%)"></div>
+  <div id="s6-swmoon" style="position:absolute;inset:0;mix-blend-mode:screen;background:linear-gradient(242deg, rgba(92,118,196,.30) 0%, rgba(78,100,178,.16) 30%, rgba(64,84,160,.06) 58%, rgba(64,84,160,0) 82%), radial-gradient(ellipse 1615.25px 2112.25px at 1942.75px 250.475px, rgba(96,122,200,.16) 0%, rgba(96,122,200,0) 100%)"></div>
+</div></div>
+
+<!-- 1b. (LONG only) she lies in the dark, the phone face down by her hand -->
+<div class="shot" id="s6-d0" style="opacity:0"><div class="kb" id="s6-d0kb"><img class="panel" src="assets/new/w/s6a-dark.png" alt="" /></div></div>
+
+<!-- 2. she wakes her phone: its light comes up on her face -->
+<div class="shot" id="s6-bed" style="opacity:0"><div class="kb" id="s6-bedkb">
+  <img class="panel" src="assets/new/w/s6a-bed-sad.png" alt="" />
+  <img class="panel" id="s6-beddark" src="assets/new/w/s6a-bed-sad.png" alt="" style="filter:brightness(.42) saturate(.7);-webkit-mask-image:radial-gradient(ellipse 442.2px 402px at 1346.5px 559.2px, #000 55%, rgba(0,0,0,0) 100%);mask-image:radial-gradient(ellipse 442.2px 402px at 1346.5px 559.2px, #000 55%, rgba(0,0,0,0) 100%)" />
+  <div id="s6-bglow" style="position:absolute;inset:0;mix-blend-mode:screen;background:radial-gradient(ellipse 536px 495.8px at 1386.7px 505.6px, rgba(255,176,102,.26) 0%, rgba(255,160,90,.12) 40%, rgba(255,150,80,.04) 72%, rgba(255,150,80,0) 100%), radial-gradient(ellipse 308.2px 308.2px at 1272.8px 639.6px, rgba(255,190,125,.22) 0%, rgba(255,175,110,0) 100%)"></div>
+</div></div>
+
+<!-- 3. full frame: her lock screen, seen for the first time: little Sourabh, class 2, his crayon card -->
+<div class="shot" id="s6-fs" style="opacity:0"><div class="kb" id="s6-fskb">
+  <img class="panel" src="assets/new/derived/phones/s6-nothumb.png" alt="" />
+  <div class="phui" style="width:300px;height:640px;transform:matrix3d(0.729501012,0.0571332946,0,-6.76975368e-05,-0.146724087,0.735161009,0,-3.33579877e-05,0,0,1,0,562.179224,225.462249,0,1);filter:brightness(.9)"><div class="ph6"><img src="assets/new/w/s6-photo.png" alt="" style="left:-1.5px;top:172.0px;width:440px;height:784.9px" /><div class="ptint"></div><svg class="plk" viewBox="0 0 40 52"><rect x="4" y="22" width="32" height="26" rx="6" fill="#fff"/><path d="M11 22 V15 A9 9 0 0 1 29 15 V22" stroke="#fff" stroke-width="5" fill="none"/></svg><div class="ptime">10:45</div></div><div class="phsheen"></div></div>
+  <img class="panel" src="assets/new/derived/phones/s6-nothumb-front.png" alt="" />
+</div></div>
+
+<!-- 4. her thumb on the screen, on his face; screen off -->
+<div class="shot" id="s6-th" style="opacity:0"><div class="kb" id="s6-thkb">
+  <img class="panel" src="assets/new/derived/phones/s6-nothumb.png" alt="" />
+  <div class="phui" style="width:300px;height:640px;transform:matrix3d(0.729501012,0.0571332946,0,-6.76975368e-05,-0.146724087,0.735161009,0,-3.33579877e-05,0,0,1,0,562.179224,225.462249,0,1);filter:brightness(.9)"><div class="ph6"><img src="assets/new/w/s6-photo.png" alt="" style="left:-1.5px;top:172.0px;width:440px;height:784.9px" /><div class="ptint"></div><svg class="plk" viewBox="0 0 40 52"><rect x="4" y="22" width="32" height="26" rx="6" fill="#fff"/><path d="M11 22 V15 A9 9 0 0 1 29 15 V22" stroke="#fff" stroke-width="5" fill="none"/></svg><div class="ptime">10:45</div></div><div class="phoff" id="s6-thoff" style="opacity:0"></div><div class="phsheen"></div></div>
+  <img class="panel" src="assets/new/derived/phones/s6-nothumb-front.png" alt="" />
+  <img class="panel" id="s6-thumbl" src="assets/new/derived/phones/s6-thumb-layer.png" alt="" style="opacity:0" />
+  <div id="s6-thglow" style="position:absolute;inset:0;mix-blend-mode:soft-light;background:radial-gradient(ellipse 260px 300px at 688.1px 673.2px, rgba(255,190,120,.6) 0%, rgba(255,190,120,0) 100%)"></div>
+  <div id="s6-thdim" style="position:absolute;inset:0;background:rgba(4,6,16,.62);opacity:0"></div>
+</div></div>
+
+<!-- 5. dark: the phone face down, moonlight, a thin line of hall light under the door (no tear: Sourabh 2026-10-02) -->
+<div class="shot" id="s6-dk" style="opacity:0"><div class="kb" id="s6-dkkb">
+  <img class="panel" src="assets/new/w/s6a-dark.png" alt="" />
+</div></div>
+
+<div class="vig"></div>
+</div></div>
+<script>
+window.__timelines = window.__timelines || {};
+window.__wideGsap = window.__wideGsap || function (g, C) {
+  // 16:9 stage shim (copy/tools/to_wide.py): on frame elements, map transformOrigin px and scale x/y drifts.
+  const L = (window.__wideLog = window.__wideLog || []);
+  const cf = (e) => e && e.id && C[e.id];
+  const fix = (e, v) => {
+    const c = cf(e); if (!c || !v || typeof v !== "object" || Array.isArray(v)) return v;
+    const o = Object.assign({}, v);
+    if (typeof o.transformOrigin === "string") {
+      const m = o.transformOrigin.match(/^\s*(-?[\d.]+)px\s+(-?[\d.]+)px\s*$/);
+      if (m) { const a = +m[1], b = +m[2]; const n = c.origin || [c.p[0] * a + c.p[2], c.p[1] * b + c.p[3]];
+        o.transformOrigin = n[0] + "px " + n[1] + "px"; L.push({ id: e.id, k: "origin", old: [a, b], now: n, set: !!c.origin }); }
+      else L.push({ id: e.id, k: "origin%", old: o.transformOrigin });
+    }
+    ["x", "y"].forEach((k, i) => { if (typeof o[k] === "number" && o[k] !== 0) { const f = c.xy ? c.xy[i] : c.p[i];
+      L.push({ id: e.id, k: k, old: o[k], now: o[k] * f, set: !!c.xy }); o[k] = o[k] * f; } });
+    return o;
+  };
+  const run = (fn, t, vs) => {
+    const arr = Array.isArray(t) ? t : [t];
+    if (arr.length > 1 && arr.some(cf)) { let r; arr.forEach((e) => { r = fn(e, vs.map((v) => fix(e, v))); }); return r; }
+    return fn(t, vs.map((v) => fix(arr[0], v)));
+  };
+  const W = Object.create(g);
+  W.set = (t, v) => run((e, [w]) => g.set(e, w), t, [v]);
+  W.timeline = (...a) => {
+    const tl = g.timeline(...a);
+    const to = tl.to.bind(tl), set = tl.set.bind(tl), from = tl.from.bind(tl), ft = tl.fromTo.bind(tl);
+    tl.to = (t, v, p) => run((e, [w]) => to(e, w, p), t, [v]);
+    tl.set = (t, v, p) => run((e, [w]) => set(e, w, p), t, [v]);
+    tl.from = (t, v, p) => run((e, [w]) => from(e, w, p), t, [v]);
+    tl.fromTo = (t, a1, b1, p) => run((e, [w1, w2]) => ft(e, w1, w2, p), t, [a1, b1]);
+    return tl;
+  };
+  return W;
+};
+(function (gsap) {
+  // All shot times live here. LONG = false: the 8.0 s window the reel has now (reel 82.06 to 90.06).
+  // LONG = true: the paced 14.0 s version asked for in the report (adds the dark opening on the bed, longer holds).
+  const LONG = true;
+  const T = LONG
+    ? { dur: 14.0, click: 0.9, d0: [2.4, 4.2], bed: 4.2, wake: 4.5, fs: 6.4, th: 9.6, dis: 0.5, off: 11.5, dk: 12.0 }
+    : { dur: 8.0, click: 0.6, d0: null, bed: 1.5, wake: 1.7, fs: 2.9, th: 5.0, dis: 0.4, off: 6.1, dk: 6.45 };
+  const SID = "s6", DUR = T.dur;
+  const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+  const tl = gsap.timeline({ paused: true });
+  const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+  const cut = (from, to, t) => { tl.set(P(from), { opacity: 0 }, t); tl.set(P(to), { opacity: 1 }, t); };
+
+  // Panel pushes start at 1.03, not 1.00: s6a-dark, s6a-bed, s6a-switch and s6a-thumb carry a 3 to 5 px white gutter
+  // line on one or two edges from the grid crop, which shows at scale 1.00.
+  // ---- shots: hard cuts, hard cut from the full-frame photo to the thumb shot ----
+  ["sw", "d0", "bed", "fs", "th", "dk"].forEach((n) => set0(P(n), { opacity: n === "sw" ? 1 : 0 }));
+  if (T.d0) { cut("sw", "d0", T.d0[0]); cut("d0", "bed", T.d0[1]); } else cut("sw", "bed", T.bed);
+  cut("bed", "fs", T.fs);
+  cut("fs", "th", T.th - T.dis / 2); // hard cut at the old dissolve midpoint (9.35)
+  cut("th", "dk", T.dk);
+
+  // ---- 1. switch: a slow push on her at the door; click, the lamp goes out, the moonlight comes up ----
+  const swEnd = T.d0 ? T.d0[0] : T.bed;
+  gsap.set(P("swkb"), { transformOrigin: "742px 700px" }); set0(P("swkb"), { scale: 1.03 });
+  tl.to(P("swkb"), { scale: 1.065, duration: swEnd, ease: "sine.inOut" }, 0);
+  ["swdark", "swblue", "swlamp"].forEach((n) => { set0(P(n), { opacity: 0 }); tl.to(P(n), { opacity: 1, duration: 0.08, ease: "none" }, T.click); });
+  set0(P("swmoon"), { opacity: 0 }); tl.to(P("swmoon"), { opacity: 1, duration: 0.8, ease: "sine.inOut" }, T.click + 0.2);
+
+  // ---- 1b. (LONG) in the dark, slow push on her ----
+  if (T.d0) { gsap.set(P("d0kb"), { transformOrigin: "200px 980px" }); set0(P("d0kb"), { scale: 1.03 });
+    tl.to(P("d0kb"), { scale: 1.06, duration: T.d0[1] - T.d0[0], ease: "sine.inOut" }, T.d0[0]); }
+
+  // ---- 2. bed: she wakes the phone, its warm light comes up on her face ----
+  gsap.set(P("bedkb"), { transformOrigin: "200px 980px" }); set0(P("bedkb"), { scale: 1.03 });
+  tl.to(P("bedkb"), { scale: 1.07, duration: T.fs - T.bed, ease: "sine.inOut" }, T.bed);
+  set0(P("beddark"), { opacity: 1 }); tl.to(P("beddark"), { opacity: 0, duration: 0.3, ease: "sine.out" }, T.wake);
+  set0(P("bglow"), { opacity: 0 }); tl.to(P("bglow"), { opacity: 1, duration: 0.5, ease: "sine.out" }, T.wake);
+
+  // ---- 3. the photo, full frame: a slow push toward his face ----
+  gsap.set(P("fskb"), { transformOrigin: "540px 640px" }); set0(P("fskb"), { scale: 1.0 });
+  tl.to(P("fskb"), { scale: 1.05, duration: T.th - T.fs, ease: "sine.inOut" }, T.fs);
+
+  // ---- 4. thumb on his face, a slow push; then the screen goes off and the hand loses its light ----
+  gsap.set(P("thkb"), { transformOrigin: "540px 740px" }); set0(P("thkb"), { scale: 1.03 });
+  tl.to(P("thkb"), { scale: 1.07, duration: T.dk - (T.th - T.dis), ease: "sine.inOut" }, T.th - T.dis);
+  set0(P("thoff"), { opacity: 0 }); tl.to(P("thoff"), { opacity: 1, duration: 0.12, ease: "none" }, T.off);
+  set0(P("thglow"), { opacity: 1 }); tl.to(P("thglow"), { opacity: 0, duration: 0.12, ease: "none" }, T.off);
+  set0(P("thdim"), { opacity: 0 }); tl.to(P("thdim"), { opacity: 1, duration: 0.25, ease: "sine.out" }, T.off);
+
+  // ---- 5. dark: slow push on her, no sound (no tear) ----
+  gsap.set(P("dkkb"), { transformOrigin: "200px 980px" }); set0(P("dkkb"), { scale: 1.03 });
+  tl.to(P("dkkb"), { scale: 1.08, duration: DUR - T.dk, ease: "sine.inOut" }, T.dk);
+
+  // PHONES: shots 4 and 5 share one plate; continuous push through the cut, the thumb fades onto his cheek
+  { const tc = T.th - T.dis / 2;
+    tl.fromTo(P("fskb"), { scale: 1.0 }, { scale: 1.04, duration: tc - T.fs, ease: "sine.in" }, T.fs);
+    tl.fromTo(P("thkb"), { scale: 1.04 }, { scale: 1.08, duration: T.dk - tc, ease: "sine.out" }, tc);
+    set0(P("thumbl"), { opacity: 0 }); tl.to(P("thumbl"), { opacity: 1, duration: 0.13, ease: "sine.inOut" }, tc); }
+  tl.set({}, {}, DUR);
+  window.__timelines[SID] = tl;
+})(window.__wideGsap(window.gsap, {"s6-swkb":{"p":[1.2425,1.2425,476.6,-283.8],"origin":[1391,510],"xy":null},"s6-swdark":{"p":[1.2425,1.2425,476.6,-283.8],"origin":null,"xy":null},"s6-swblue":{"p":[1.2425,1.2425,476.6,-283.8],"origin":null,"xy":null},"s6-swlamp":{"p":[1.2,1.2,357,-331],"origin":null,"xy":null},"s6-swmoon":{"p":[1.2425,1.2425,476.6,-283.8],"origin":null,"xy":null},"s6-d0kb":{"p":[1.34,1.34,1118.7,-780.8],"origin":[1376,516],"xy":null},"s6-bedkb":{"p":[1.34,1.34,1118.7,-780.8],"origin":[1376,516],"xy":null},"s6-beddark":{"p":[1.34,1.34,1118.7,-780.8],"origin":null,"xy":null},"s6-bglow":{"p":[1.34,1.34,1118.7,-780.8],"origin":null,"xy":null},"s6-fskb":{"p":[0.5625,0.5625,656.25,0.0],"origin":[628.1,493.2],"xy":null},"s6-thkb":{"p":[0.7387,0.7387,206.7,22.6],"origin":[628.1,493.2],"xy":null},"s6-thglow":{"p":[0.7387,0.7387,206.7,22.6],"origin":null,"xy":null},"s6-thdim":{"p":[0.7387,0.7387,206.7,22.6],"origin":null,"xy":null},"s6-dkkb":{"p":[1.34,1.34,1118.7,-780.8],"origin":[1376,516],"xy":null}}));
+</script>
+</template></body></html>

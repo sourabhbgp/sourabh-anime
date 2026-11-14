@@ -1,0 +1,799 @@
+{
+ "_doc": "see STAGE-NOTES.md",
+ "frame": [
+  1920,
+  1080
+ ],
+ "default_place": [
+  0.5625,
+  0.5625,
+  656.25,
+  0.0
+ ],
+ "panels": {
+  "assets/img/v9c/s5k-call.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v9c/s5k-hurt.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v9c/hk-grip.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v9c/hk-open.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v9c/hk-open-hand.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v9c/hk-floor-empty.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v9c/hk-spill.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v9c/hk-floor.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v9c/hk-still.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v9c/b-frame0-comp.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s1a-calendar.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s1a-wide.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s1a-twirl.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s1a-beta.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s1b-odd.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s1b-ask.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s1b-falter.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s1b-two.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s3h-give.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s3h-busy.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s3h-wave.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s3h-hands.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s3h-hurt.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s4i-look.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s4i-ots.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s4i-look-box.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s4i-ots-front.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s4i-ots-box.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s4i-pillow.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s5k-call.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s5r-ots-b.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s5r-angry-b.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s5k-spoon.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s5r-hand.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s5k-cover.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s5r-door.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s6a-switch.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s6a-dark.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s6a-bed-sad.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s6a-thumb.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s6a-thumb-front.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s7a-game-b.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s7a-phone.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s7a-freeze.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s7b-cover-closed.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s7b-cover-lifted.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s7b-guilt2.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s8a-clock.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  },
+  "assets/img/v8/s8a-door.png": {
+   "src": null,
+   "place": null,
+   "measured": false
+  }
+ },
+ "src": {},
+ "scenes": {
+  "hook-c": {
+   "kb": {
+    "akb": {
+     "origin": null,
+     "xy": null
+    },
+    "bkb": {
+     "origin": null,
+     "xy": null
+    },
+    "ckb": {
+     "origin": null,
+     "xy": null
+    },
+    "dkb": {
+     "origin": null,
+     "xy": null
+    },
+    "ej": {
+     "origin": null,
+     "xy": null
+    },
+    "ekb": {
+     "origin": null,
+     "xy": null
+    },
+    "fkb": {
+     "origin": null,
+     "xy": null
+    }
+   },
+   "overlays": {
+    "scanbox": {
+     "place": [
+      1.7777777777777777,
+      0.5625,
+      0,
+      0
+     ],
+     "note": "stretch: scan lines cover the whole 16:9 frame"
+    },
+    "am": {
+     "place": null
+    },
+    "csteam": {
+     "place": null
+    },
+    "dsteam": {
+     "place": null
+    },
+    "dg2": {
+     "place": null
+    },
+    "dg1": {
+     "place": null
+    },
+    "dsp": {
+     "place": null
+    },
+    "shadow": {
+     "place": null
+    },
+    "eg2": {
+     "place": null
+    },
+    "eg1": {
+     "place": null
+    },
+    "esp": {
+     "place": null
+    },
+    "mark": {
+     "place": null
+    }
+   },
+   "fills": {}
+  },
+  "s1": {
+   "kb": {
+    "akb": {
+     "origin": null,
+     "xy": null
+    },
+    "bkb": {
+     "origin": null,
+     "xy": null
+    },
+    "ctw": {
+     "origin": null,
+     "xy": null
+    },
+    "ckb": {
+     "origin": null,
+     "xy": null
+    },
+    "dkb": {
+     "origin": null,
+     "xy": null
+    },
+    "rkb": {
+     "origin": null,
+     "xy": null
+    },
+    "ekb": {
+     "origin": null,
+     "xy": null
+    },
+    "fkb": {
+     "origin": null,
+     "xy": null
+    },
+    "hkb": {
+     "origin": null,
+     "xy": null
+    },
+    "gkb": {
+     "origin": null,
+     "xy": null
+    }
+   },
+   "overlays": {
+    "heart": {
+     "place": null
+    },
+    "mummy": {
+     "place": null
+    },
+    "glow": {
+     "place": null
+    },
+    "wbud": {
+     "place": null
+    },
+    "twm": {
+     "place": null
+    },
+    "bem": {
+     "place": null
+    },
+    "bbud": {
+     "place": null
+    },
+    "rm": {
+     "place": null
+    },
+    "asm": {
+     "place": null
+    },
+    "ebud": {
+     "place": null
+    },
+    "pulse": {
+     "place": null
+    }
+   },
+   "fills": {}
+  },
+  "s3": {
+   "kb": {
+    "akb": {
+     "origin": null,
+     "xy": null
+    },
+    "bkb": {
+     "origin": null,
+     "xy": null
+    },
+    "ckb": {
+     "origin": null,
+     "xy": null
+    },
+    "dkb": {
+     "origin": null,
+     "xy": null
+    },
+    "ekb": {
+     "origin": null,
+     "xy": null
+    },
+    "fkb": {
+     "origin": null,
+     "xy": null
+    }
+   },
+   "overlays": {
+    "g1m": {
+     "place": null
+    },
+    "g2m": {
+     "place": null
+    },
+    "w2m": {
+     "place": null
+    }
+   },
+   "fills": {}
+  },
+  "s4": {
+   "kb": {
+    "fskb": {
+     "origin": null,
+     "xy": null
+    },
+    "lookkb": {
+     "origin": null,
+     "xy": null
+    },
+    "otskb": {
+     "origin": null,
+     "xy": null
+    },
+    "pilkb": {
+     "origin": null,
+     "xy": null
+    }
+   },
+   "overlays": {
+    "fskb.o0": {
+     "place": null
+    },
+    "fskb.o1": {
+     "place": null
+    },
+    "otskb.o1": {
+     "place": null
+    },
+    "m0": {
+     "place": null
+    },
+    "m1": {
+     "place": null
+    },
+    "m2": {
+     "place": null
+    },
+    "m3": {
+     "place": null
+    },
+    "m4": {
+     "place": null
+    }
+   },
+   "fills": {
+    "lglow": {
+     "place": null
+    },
+    "sun": {
+     "place": null
+    },
+    "vig": {
+     "place": null
+    }
+   }
+  },
+  "b-s5": {
+   "kb": {
+    "akb": {
+     "origin": null,
+     "xy": null
+    },
+    "bkb": {
+     "origin": null,
+     "xy": null
+    },
+    "ckb": {
+     "origin": null,
+     "xy": null
+    },
+    "dkb": {
+     "origin": null,
+     "xy": null
+    },
+    "ekb": {
+     "origin": null,
+     "xy": null
+    },
+    "fkb": {
+     "origin": null,
+     "xy": null
+    },
+    "gkb": {
+     "origin": null,
+     "xy": null
+    },
+    "hkb": {
+     "origin": null,
+     "xy": null
+    },
+    "jkb": {
+     "origin": null,
+     "xy": null
+    },
+    "kkb": {
+     "origin": null,
+     "xy": null
+    }
+   },
+   "overlays": {
+    "am": {
+     "place": null
+    },
+    "bkb.o1": {
+     "place": null
+    },
+    "cm": {
+     "place": null
+    },
+    "dkb.o1": {
+     "place": null
+    },
+    "dm": {
+     "place": null
+    },
+    "ekb.o1": {
+     "place": null
+    },
+    "fkb.o1": {
+     "place": null
+    },
+    "fm": {
+     "place": null
+    },
+    "hkb.o1": {
+     "place": null
+    },
+    "kkb.o1": {
+     "place": null
+    },
+    "km": {
+     "place": null
+    }
+   },
+   "fills": {
+    "bgl": {
+     "place": null
+    },
+    "dgl": {
+     "place": null
+    },
+    "egl": {
+     "place": null
+    },
+    "fgl": {
+     "place": null
+    },
+    "hgl": {
+     "place": null
+    },
+    "kgl": {
+     "place": null
+    }
+   }
+  },
+  "s6": {
+   "kb": {
+    "swkb": {
+     "origin": null,
+     "xy": null
+    },
+    "d0kb": {
+     "origin": null,
+     "xy": null
+    },
+    "bedkb": {
+     "origin": null,
+     "xy": null
+    },
+    "fskb": {
+     "origin": null,
+     "xy": null
+    },
+    "thkb": {
+     "origin": null,
+     "xy": null
+    },
+    "dkkb": {
+     "origin": null,
+     "xy": null
+    }
+   },
+   "overlays": {
+    "fskb.o0": {
+     "place": null
+    },
+    "fskb.o1": {
+     "place": null
+    },
+    "fsoff": {
+     "place": null
+    },
+    "thkb.o1": {
+     "place": null
+    }
+   },
+   "fills": {
+    "swlamp": {
+     "place": null
+    },
+    "swmoon": {
+     "place": null
+    },
+    "bglow": {
+     "place": null
+    },
+    "thglow": {
+     "place": null
+    }
+   }
+  },
+  "b-s7": {
+   "kb": {
+    "akb": {
+     "origin": null,
+     "xy": null
+    },
+    "bkb": {
+     "origin": null,
+     "xy": null
+    },
+    "ckb": {
+     "origin": null,
+     "xy": null
+    },
+    "dkb": {
+     "origin": null,
+     "xy": null
+    },
+    "ekb": {
+     "origin": null,
+     "xy": null
+    },
+    "fkb": {
+     "origin": null,
+     "xy": null
+    },
+    "gkb": {
+     "origin": null,
+     "xy": null
+    },
+    "ikb": {
+     "origin": null,
+     "xy": null
+    },
+    "hkb": {
+     "origin": null,
+     "xy": null
+    }
+   },
+   "overlays": {
+    "akb.o1": {
+     "place": null
+    },
+    "bkb.o1": {
+     "place": null
+    },
+    "ckb.o1": {
+     "place": null
+    },
+    "dm": {
+     "place": null
+    },
+    "em": {
+     "place": null
+    },
+    "fkb.o1": {
+     "place": null
+    },
+    "fm": {
+     "place": null
+    },
+    "hkb.o1": {
+     "place": null
+    }
+   },
+   "fills": {
+    "agl": {
+     "place": null
+    },
+    "bgl": {
+     "place": null
+    },
+    "cgl": {
+     "place": null
+    },
+    "cred": {
+     "place": null
+    },
+    "div .sglow": {
+     "place": null
+    }
+   }
+  },
+  "s8": {
+   "kb": {
+    "ckkb": {
+     "origin": null,
+     "xy": null
+    },
+    "drkb": {
+     "origin": null,
+     "xy": null
+    },
+    "gukb": {
+     "origin": null,
+     "xy": null
+    }
+   },
+   "overlays": {
+    "ckkb.o1": {
+     "place": null
+    },
+    "gukb.o1": {
+     "place": null
+    },
+    "q": {
+     "place": null
+    },
+    "cm": {
+     "place": null
+    },
+    "sh": {
+     "place": null
+    },
+    "p2": {
+     "place": null
+    },
+    "fw": {
+     "place": null
+    }
+   },
+   "fills": {
+    "drglow": {
+     "place": null
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,366 @@
+{
+ "panels": {
+  "assets/img/v8/s4i-look.png": {
+   "src": "assets/new/w/s4i-look.png",
+   "place": [
+    1.1815,
+    1.1815,
+    -138.3,
+    -575.2
+   ],
+   "measured": true,
+   "note": "eyes-mid + phone"
+  },
+  "assets/img/v8/s4i-look-box.png": {
+   "src": "assets/new/derived/s4i-look-box.png",
+   "place": [
+    1.1815,
+    1.1815,
+    -138.3,
+    -575.2
+   ],
+   "measured": true,
+   "note": "empty layer: no separate box in the new look art"
+  },
+  "assets/img/v8/s4i-ots.png": {
+   "src": "assets/new/w/s4i-ots.png",
+   "place": [
+    1.3539,
+    1.3539,
+    62.5,
+    -621.6
+   ],
+   "measured": true,
+   "note": "her phone centre + his head"
+  },
+  "assets/img/v8/s4i-ots-front.png": {
+   "src": "assets/new/derived/s4i-ots-front.png",
+   "place": [
+    1.3539,
+    1.3539,
+    62.5,
+    -621.6
+   ],
+   "measured": true,
+   "note": "new ots art, phone screen cut out"
+  },
+  "assets/img/v8/s4i-ots-box.png": {
+   "src": "assets/new/derived/s4i-ots-box.png",
+   "place": [
+    1.3539,
+    1.3539,
+    62.5,
+    -621.6
+   ],
+   "measured": true,
+   "note": "empty layer"
+  },
+  "assets/img/v8/s4i-pillow.png": {
+   "src": "assets/new/w/s4i-pillow.png",
+   "place": [
+    0.7224,
+    0.7224,
+    1066.8,
+    -120.9
+   ],
+   "measured": true,
+   "note": "box centre + gajra"
+  },
+  "assets/img/v8/s6a-switch.png": {
+   "src": "assets/new/w/s6a-switch.png",
+   "place": [
+    1.2425,
+    1.2425,
+    476.6,
+    -283.8
+   ],
+   "measured": true,
+   "note": "head top + feet"
+  },
+  "assets/img/v8/s6a-dark.png": {
+   "src": "assets/new/w/s6a-dark.png",
+   "place": [
+    1.34,
+    1.34,
+    1118.7,
+    -780.8
+   ],
+   "measured": true,
+   "note": "same camera as bed-sad"
+  },
+  "assets/img/v8/s6a-bed-sad.png": {
+   "src": "assets/new/w/s6a-bed-sad.png",
+   "place": [
+    1.34,
+    1.34,
+    1118.7,
+    -780.8
+   ],
+   "measured": true,
+   "note": "eyes-mid + phone"
+  },
+  "assets/img/v8/s6a-thumb.png": {
+   "src": "assets/new/w/s6a-thumb.png",
+   "place": [
+    0.7387,
+    0.7387,
+    206.7,
+    22.6
+   ],
+   "measured": true,
+   "note": "phone top + bottom"
+  },
+  "assets/img/v8/s6a-thumb-front.png": {
+   "src": "assets/new/derived/s6a-thumb-front.png",
+   "place": [
+    0.7387,
+    0.7387,
+    206.7,
+    22.6
+   ],
+   "measured": true,
+   "note": "new thumb art, blank screen cut out, thumb stays"
+  }
+ },
+ "src": {
+  "assets/img/v8/s6-photo.png": "assets/new/w/s6-photo.png"
+ },
+ "scenes": {
+  "s4": {
+   "kb": {
+    "fskb": {
+     "origin": [
+      960,
+      427.5
+     ]
+    },
+    "lookkb": {
+     "origin": [
+      519,
+      301
+     ]
+    },
+    "otskb": {
+     "origin": [
+      960,
+      540
+     ]
+    },
+    "pilkb": {
+     "origin": [
+      1500,
+      700
+     ]
+    }
+   },
+   "overlays": {
+    "fskb.o0": {
+     "place": [
+      0.5625,
+      0.5625,
+      656.25,
+      0
+     ]
+    },
+    "fskb.o1": {
+     "place": [
+      0.5625,
+      0.5625,
+      656.25,
+      0
+     ]
+    },
+    "otskb.o1": {
+     "place": [
+      0.727,
+      0.708,
+      220.5,
+      -141.6
+     ]
+    },
+    "m0": {
+     "place": [
+      0.9,
+      0.9,
+      620,
+      5
+     ]
+    },
+    "m1": {
+     "place": [
+      0.9,
+      0.9,
+      620,
+      5
+     ]
+    },
+    "m2": {
+     "place": [
+      0.9,
+      0.9,
+      620,
+      5
+     ]
+    },
+    "m3": {
+     "place": [
+      0.9,
+      0.9,
+      620,
+      5
+     ]
+    },
+    "m4": {
+     "place": [
+      0.9,
+      0.9,
+      620,
+      5
+     ]
+    }
+   },
+   "fills": {
+    "lglow": {
+     "place": [
+      1.1815,
+      1.1815,
+      -138.3,
+      -575.2
+     ]
+    },
+    "sun": {
+     "place": [
+      0.8,
+      0.8,
+      -538,
+      -64
+     ]
+    },
+    "vig": {
+     "place": [
+      0.7224,
+      0.7224,
+      1066.8,
+      -120.9
+     ]
+    }
+   }
+  },
+  "s6": {
+   "kb": {
+    "swkb": {
+     "origin": [
+      1391,
+      510
+     ]
+    },
+    "d0kb": {
+     "origin": [
+      1376,
+      516
+     ]
+    },
+    "bedkb": {
+     "origin": [
+      1376,
+      516
+     ]
+    },
+    "fskb": {
+     "origin": [
+      960,
+      360
+     ]
+    },
+    "thkb": {
+     "origin": [
+      612,
+      555
+     ]
+    },
+    "dkkb": {
+     "origin": [
+      1376,
+      516
+     ]
+    }
+   },
+   "overlays": {
+    "fskb.o0": {
+     "place": [
+      0.5625,
+      0.5625,
+      656.25,
+      0
+     ]
+    },
+    "fskb.o1": {
+     "place": [
+      0.5625,
+      0.5625,
+      656.25,
+      0
+     ]
+    },
+    "fsoff": {
+     "place": [
+      0.5625,
+      0.5625,
+      656.25,
+      0
+     ]
+    },
+    "thkb.o1": {
+     "place": [
+      0.774,
+      0.7497,
+      183.4,
+      12.1
+     ]
+    }
+   },
+   "fills": {
+    "swlamp": {
+     "place": [
+      1.2,
+      1.2,
+      357,
+      -331
+     ]
+    },
+    "swmoon": {
+     "place": [
+      1.2425,
+      1.2425,
+      476.6,
+      -283.8
+     ]
+    },
+    "beddark": {
+     "place": [
+      1.34,
+      1.34,
+      1118.7,
+      -780.8
+     ]
+    },
+    "bglow": {
+     "place": [
+      1.34,
+      1.34,
+      1118.7,
+      -780.8
+     ]
+    },
+    "thglow": {
+     "place": [
+      0.7387,
+      0.7387,
+      206.7,
+      22.6
+     ]
+    }
+   }
+  }
+ }
+}

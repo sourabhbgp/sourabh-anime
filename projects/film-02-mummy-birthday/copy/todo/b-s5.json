@@ -1,0 +1,580 @@
+{
+ "scene": "b-s5",
+ "panels": [
+  {
+   "old": "assets/img/v8/s5k-call.png",
+   "src": "assets/new/w/s5k-call.png",
+   "place": [
+    0.9202,
+    0.9202,
+    11.9,
+    -262.3
+   ],
+   "measured": true
+  },
+  {
+   "old": "assets/img/v8/s5r-ots-b.png",
+   "src": "assets/new/w/s5r-ots-b.png",
+   "place": [
+    0.7,
+    0.7,
+    854.0,
+    -115.3
+   ],
+   "measured": true
+  },
+  {
+   "old": "assets/img/v8/s5r-angry-b.png",
+   "src": "assets/new/w/s5r-angry-b.png",
+   "place": [
+    0.8,
+    0.8,
+    815.9,
+    -234.6
+   ],
+   "measured": true
+  },
+  {
+   "old": "assets/img/v8/s5k-spoon.png",
+   "src": "assets/new/w/s5k-spoon.png",
+   "place": [
+    0.75,
+    0.75,
+    865.3,
+    -75.9
+   ],
+   "measured": true
+  },
+  {
+   "old": "assets/img/v8/s5r-hand.png",
+   "src": "assets/new/w/s5r-hand.png",
+   "place": [
+    0.9,
+    0.9,
+    495.4,
+    -366.2
+   ],
+   "measured": true
+  },
+  {
+   "old": "assets/img/v8/s5k-cover.png",
+   "src": "assets/new/w/s5k-cover.png",
+   "place": [
+    0.8,
+    0.8,
+    1021.9,
+    -205.2
+   ],
+   "measured": true
+  },
+  {
+   "old": "assets/img/v8/s5r-door.png",
+   "src": "assets/new/w/s5r-door.png",
+   "place": [
+    0.75,
+    0.75,
+    116.6,
+    -89.1
+   ],
+   "measured": true
+  }
+ ],
+ "kb": [
+  {
+   "key": "akb",
+   "panel": "assets/img/v8/s5k-call.png",
+   "place": [
+    0.9202,
+    0.9202,
+    11.9,
+    -262.3
+   ],
+   "origin": [
+    551.2,
+    378.9
+   ],
+   "xy": null
+  },
+  {
+   "key": "bkb",
+   "panel": "assets/img/v8/s5r-ots-b.png",
+   "place": [
+    0.7,
+    0.7,
+    854.0,
+    -115.3
+   ],
+   "origin": [
+    1386.0,
+    570.7
+   ],
+   "xy": null
+  },
+  {
+   "key": "ckb",
+   "panel": "assets/img/v8/s5k-call.png",
+   "place": [
+    0.9202,
+    0.9202,
+    11.9,
+    -262.3
+   ],
+   "origin": [
+    551.2,
+    378.9
+   ],
+   "xy": null
+  },
+  {
+   "key": "dkb",
+   "panel": "assets/img/v8/s5r-angry-b.png",
+   "place": [
+    0.8,
+    0.8,
+    815.9,
+    -234.6
+   ],
+   "origin": [
+    1423.9,
+    405.4
+   ],
+   "xy": null
+  },
+  {
+   "key": "ekb",
+   "panel": "assets/img/v8/s5r-ots-b.png",
+   "place": [
+    0.7,
+    0.7,
+    854.0,
+    -115.3
+   ],
+   "origin": [
+    1386.0,
+    570.7
+   ],
+   "xy": null
+  },
+  {
+   "key": "fkb",
+   "panel": "assets/img/v8/s5r-angry-b.png",
+   "place": [
+    0.8,
+    0.8,
+    815.9,
+    -234.6
+   ],
+   "origin": [
+    1423.9,
+    405.4
+   ],
+   "xy": null
+  },
+  {
+   "key": "gkb",
+   "panel": "assets/img/v8/s5k-spoon.png",
+   "place": [
+    0.75,
+    0.75,
+    865.3,
+    -75.9
+   ],
+   "origin": [
+    1225.3,
+    674.1
+   ],
+   "xy": null
+  },
+  {
+   "key": "hkb",
+   "panel": "assets/img/v8/s5r-hand.png",
+   "place": [
+    0.9,
+    0.9,
+    495.4,
+    -366.2
+   ],
+   "origin": [
+    1071.4,
+    803.8
+   ],
+   "xy": null
+  },
+  {
+   "key": "jkb",
+   "panel": "assets/img/v8/s5k-cover.png",
+   "place": [
+    0.8,
+    0.8,
+    1021.9,
+    -205.2
+   ],
+   "origin": [
+    1469.9,
+    834.8
+   ],
+   "xy": null
+  },
+  {
+   "key": "kkb",
+   "panel": "assets/img/v8/s5r-door.png",
+   "place": [
+    0.75,
+    0.75,
+    116.6,
+    -89.1
+   ],
+   "origin": [
+    476.6,
+    300.9
+   ],
+   "xy": null
+  }
+ ],
+ "overlays": [
+  {
+   "key": "am",
+   "what": "mouth set am0-3 on s5k-call.png",
+   "default_place": [
+    0.9202,
+    0.9202,
+    11.9,
+    -262.3
+   ],
+   "place": [
+    0.623,
+    0.623,
+    179.4,
+    -36.4
+   ],
+   "measured": true
+  },
+  {
+   "key": "bkb.o1",
+   "what": "div .hdsp",
+   "default_place": [
+    0.7,
+    0.7,
+    854.0,
+    -115.3
+   ],
+   "place": [
+    1.77222,
+    0.5625,
+    2.995,
+    -0.0
+   ],
+   "measured": true
+  },
+  {
+   "key": "cm",
+   "what": "mouth set cm0-3 on s5k-call.png",
+   "default_place": [
+    0.9202,
+    0.9202,
+    11.9,
+    -262.3
+   ],
+   "place": [
+    0.623,
+    0.623,
+    179.4,
+    -36.4
+   ],
+   "measured": true
+  },
+  {
+   "key": "dkb.o1",
+   "what": "div .hdsp",
+   "default_place": [
+    0.8,
+    0.8,
+    815.9,
+    -234.6
+   ],
+   "place": [
+    1.77222,
+    0.5625,
+    2.995,
+    -0.0
+   ],
+   "measured": true
+  },
+  {
+   "key": "dm",
+   "what": "mouth set dm0-3 on s5r-angry-b.png",
+   "default_place": [
+    0.8,
+    0.8,
+    815.9,
+    -234.6
+   ],
+   "place": [
+    0.4489,
+    0.4489,
+    1100.8,
+    80.7
+   ],
+   "measured": true
+  },
+  {
+   "key": "ekb.o1",
+   "what": "div .hdsp",
+   "default_place": [
+    0.7,
+    0.7,
+    854.0,
+    -115.3
+   ],
+   "place": [
+    1.77222,
+    0.5625,
+    2.995,
+    -0.0
+   ],
+   "measured": true
+  },
+  {
+   "key": "fkb.o1",
+   "what": "div .hdsp",
+   "default_place": [
+    0.8,
+    0.8,
+    815.9,
+    -234.6
+   ],
+   "place": [
+    1.77222,
+    0.5625,
+    2.995,
+    -0.0
+   ],
+   "measured": true
+  },
+  {
+   "key": "fm",
+   "what": "mouth set fm0-3 on s5r-angry-b.png",
+   "default_place": [
+    0.8,
+    0.8,
+    815.9,
+    -234.6
+   ],
+   "place": [
+    0.4489,
+    0.4489,
+    1100.8,
+    80.7
+   ],
+   "measured": true
+  },
+  {
+   "key": "hkb.o1",
+   "what": "div .hdsp",
+   "default_place": [
+    0.9,
+    0.9,
+    495.4,
+    -366.2
+   ],
+   "place": [
+    1.77569,
+    0.5625,
+    1.119,
+    -0.0
+   ],
+   "measured": true
+  },
+  {
+   "key": "kkb.o1",
+   "what": "div .hdsp",
+   "default_place": [
+    0.75,
+    0.75,
+    116.6,
+    -89.1
+   ],
+   "place": [
+    1.77778,
+    0.55363,
+    -0.0,
+    8.515
+   ],
+   "measured": true
+  },
+  {
+   "key": "km",
+   "what": "mouth set km0-3 on s5r-door.png",
+   "default_place": [
+    0.75,
+    0.75,
+    116.6,
+    -89.1
+   ],
+   "place": [
+    0.464,
+    0.464,
+    257.8,
+    88.1
+   ],
+   "measured": true
+  }
+ ],
+ "fills": [
+  {
+   "key": "bgl",
+   "what": "div #bgl .sglow (gradient placed in px)",
+   "place": [
+    1.0,
+    1.0,
+    1006.0,
+    -429.3
+   ],
+   "measured": true
+  },
+  {
+   "key": "dgl",
+   "what": "div #dgl .sglow (gradient placed in px)",
+   "place": [
+    0.8,
+    0.8,
+    944.6,
+    -257.4
+   ],
+   "measured": true
+  },
+  {
+   "key": "egl",
+   "what": "div #egl .sglow (gradient placed in px)",
+   "place": [
+    1.0,
+    1.0,
+    1006.0,
+    -429.3
+   ],
+   "measured": true
+  },
+  {
+   "key": "fgl",
+   "what": "div #fgl .sglow (gradient placed in px)",
+   "place": [
+    0.8,
+    0.8,
+    944.6,
+    -257.4
+   ],
+   "measured": true
+  },
+  {
+   "key": "hgl",
+   "what": "div #hgl .sglow (gradient placed in px)",
+   "place": [
+    1.3,
+    1.3,
+    695.3,
+    -1345.5
+   ],
+   "measured": true
+  },
+  {
+   "key": "kgl",
+   "what": "div #kgl .sglow (gradient placed in px)",
+   "place": [
+    0.5,
+    0.5,
+    1078.4,
+    113.1
+   ],
+   "measured": true
+  }
+ ],
+ "assets": [
+  {
+   "old": "assets/img/mouths/s5k-call/mouth0.png",
+   "kind": "mouth",
+   "new": "assets/new/mouths/s5k-call/mouth0.png"
+  },
+  {
+   "old": "assets/img/mouths/s5k-call/mouth1.png",
+   "kind": "mouth",
+   "new": "assets/new/mouths/s5k-call/mouth1.png"
+  },
+  {
+   "old": "assets/img/mouths/s5k-call/mouth2.png",
+   "kind": "mouth",
+   "new": "assets/new/mouths/s5k-call/mouth2.png"
+  },
+  {
+   "old": "assets/img/mouths/s5k-call/mouth3.png",
+   "kind": "mouth",
+   "new": "assets/new/mouths/s5k-call/mouth3.png"
+  },
+  {
+   "old": "assets/img/mouths/s5r-angry/mouth0.png",
+   "kind": "mouth",
+   "new": "assets/new/mouths/s5r-angry/mouth0.png"
+  },
+  {
+   "old": "assets/img/mouths/s5r-angry/mouth1.png",
+   "kind": "mouth",
+   "new": "assets/new/mouths/s5r-angry/mouth1.png"
+  },
+  {
+   "old": "assets/img/mouths/s5r-angry/mouth2.png",
+   "kind": "mouth",
+   "new": "assets/new/mouths/s5r-angry/mouth2.png"
+  },
+  {
+   "old": "assets/img/mouths/s5r-angry/mouth3.png",
+   "kind": "mouth",
+   "new": "assets/new/mouths/s5r-angry/mouth3.png"
+  },
+  {
+   "old": "assets/img/mouths/s5r-door/mouth0.png",
+   "kind": "mouth",
+   "new": "assets/new/mouths/s5r-door/mouth0.png"
+  },
+  {
+   "old": "assets/img/mouths/s5r-door/mouth1.png",
+   "kind": "mouth",
+   "new": "assets/new/mouths/s5r-door/mouth1.png"
+  },
+  {
+   "old": "assets/img/mouths/s5r-door/mouth2.png",
+   "kind": "mouth",
+   "new": "assets/new/mouths/s5r-door/mouth2.png"
+  },
+  {
+   "old": "assets/img/mouths/s5r-door/mouth3.png",
+   "kind": "mouth",
+   "new": "assets/new/mouths/s5r-door/mouth3.png"
+  },
+  {
+   "old": "assets/img/v8/s5-game.png",
+   "kind": "image",
+   "new": null
+  },
+  {
+   "old": "assets/img/v8/s5r-angry-scr.png",
+   "kind": "mask",
+   "new": "assets/new/derived/s5r-angry-scr.png"
+  },
+  {
+   "old": "assets/img/v8/s5r-door-scr.png",
+   "kind": "mask",
+   "new": "assets/new/derived/s5r-door-scr.png"
+  },
+  {
+   "old": "assets/img/v8/s5r-hand-scr.png",
+   "kind": "mask",
+   "new": "assets/new/derived/s5r-hand-scr.png"
+  },
+  {
+   "old": "assets/img/v8/s5r-ots-scr.png",
+   "kind": "mask",
+   "new": "assets/new/derived/s5r-ots-scr.png"
+  }
+ ],
+ "notes": [],
+ "duration": 21.06
+}

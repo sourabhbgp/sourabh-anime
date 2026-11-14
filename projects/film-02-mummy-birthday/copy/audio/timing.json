@@ -1,0 +1,139 @@
+{
+ "fps": 30,
+ "offset_frames_after_swap": -7,
+ "offset_seconds_after_swap": -0.2333,
+ "posted_S2_frames": [
+  992,
+  1419
+ ],
+ "posted_total_frames": 4223,
+ "new_total_frames": 4216,
+ "struggle_source": {
+  "file": "render/rough-v2.mp4",
+  "in_s": 40.75,
+  "out_s": 54.75,
+  "fps24_frames": 336,
+  "note": "S2-06..S2-10, scene S3-01 begins at 54.75"
+ },
+ "scenes": {
+  "HOOK": {
+   "start_frame": 0,
+   "end_frame": 417,
+   "frames": 417,
+   "start_s": 0.0,
+   "end_s": 13.9
+  },
+  "S1": {
+   "start_frame": 417,
+   "end_frame": 992,
+   "frames": 575,
+   "start_s": 13.9,
+   "end_s": 33.0667
+  },
+  "STRUGGLE": {
+   "start_frame": 992,
+   "end_frame": 1412,
+   "frames": 420,
+   "start_s": 33.0667,
+   "end_s": 47.0667
+  },
+  "S3": {
+   "start_frame": 1412,
+   "end_frame": 1678,
+   "frames": 266,
+   "start_s": 47.0667,
+   "end_s": 55.9333
+  },
+  "S4": {
+   "start_frame": 1678,
+   "end_frame": 2038,
+   "frames": 360,
+   "start_s": 55.9333,
+   "end_s": 67.9333
+  },
+  "S5": {
+   "start_frame": 2038,
+   "end_frame": 2670,
+   "frames": 632,
+   "start_s": 67.9333,
+   "end_s": 89.0
+  },
+  "S6": {
+   "start_frame": 2670,
+   "end_frame": 3090,
+   "frames": 420,
+   "start_s": 89.0,
+   "end_s": 103.0
+  },
+  "S7": {
+   "start_frame": 3090,
+   "end_frame": 3596,
+   "frames": 506,
+   "start_s": 103.0,
+   "end_s": 119.8667
+  },
+  "S8": {
+   "start_frame": 3596,
+   "end_frame": 4216,
+   "frames": 620,
+   "start_s": 119.8667,
+   "end_s": 140.5333
+  }
+ },
+ "posted_scenes": {
+  "HOOK": {
+   "start_frame": 0,
+   "end_frame": 417,
+   "start_s": 0.0,
+   "end_s": 13.9
+  },
+  "S1": {
+   "start_frame": 417,
+   "end_frame": 992,
+   "start_s": 13.9,
+   "end_s": 33.0667
+  },
+  "S2": {
+   "start_frame": 992,
+   "end_frame": 1419,
+   "start_s": 33.0667,
+   "end_s": 47.3
+  },
+  "S3": {
+   "start_frame": 1419,
+   "end_frame": 1685,
+   "start_s": 47.3,
+   "end_s": 56.1667
+  },
+  "S4": {
+   "start_frame": 1685,
+   "end_frame": 2045,
+   "start_s": 56.1667,
+   "end_s": 68.1667
+  },
+  "S5": {
+   "start_frame": 2045,
+   "end_frame": 2677,
+   "start_s": 68.1667,
+   "end_s": 89.2333
+  },
+  "S6": {
+   "start_frame": 2677,
+   "end_frame": 3097,
+   "start_s": 89.2333,
+   "end_s": 103.2333
+  },
+  "S7": {
+   "start_frame": 3097,
+   "end_frame": 3603,
+   "start_s": 103.2333,
+   "end_s": 120.1
+  },
+  "S8": {
+   "start_frame": 3603,
+   "end_frame": 4223,
+   "start_s": 120.1,
+   "end_s": 140.7667
+  }
+ }
+}

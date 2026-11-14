@@ -1,0 +1,149 @@
+<!doctype html>
+<html><head><meta charset="UTF-8" /></head><body>
+<template>
+<style>
+@font-face { font-family: "Baloo 2"; font-weight: 800; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); }
+@font-face { font-family: "Baloo 2"; font-weight: 600; src: url("assets/fonts/baloo2-latin-600.woff2") format("woff2"); }
+[id="s8-root"] { position: absolute; inset: 0; }
+.stage { position: absolute; inset: 0; overflow: hidden; background: #05060C; }
+.shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+.kb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+img.panel { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; }
+/* overlays laid out in the panel's own hd pixels, then scaled to the cover crop */
+.hdsp { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.gwrap { position: absolute; inset: 0; -webkit-mask-size: 100% 100%; mask-size: 100% 100%; }
+.gscr { position: absolute; left: 0; top: 0; width: 1600px; height: 1200px; transform-origin: 0 0; overflow: hidden; background: #1A2232; }
+.gscr img { position: absolute; left: 0; top: 0; width: 2133px; height: 1200px; display: block; filter: brightness(.42) saturate(.65) blur(2px); }
+.vig { position: absolute; inset: 0; background: radial-gradient(ellipse 760px 1150px at 50% 52%, rgba(6,8,20,0) 58%, rgba(6,8,20,.42) 100%); }
+/* the end card sits on his shot (full review, 2026-10-02: the blurred dark card was static for about 15 s): a soft dark band
+   behind the text only (y about 420 to 1320, strongest 540 to 1200), the room stays visible above and below it */
+.grad { position: absolute; inset: 0; background:
+  linear-gradient(180deg, rgba(5,6,14,0) 410px, rgba(5,6,14,.50) 540px, rgba(5,6,14,.56) 860px, rgba(5,6,14,.50) 1200px, rgba(5,6,14,0) 1330px); }
+/* the end card: Hinglish only, calm, inside the safe zone (x 60 to 960, y 230 to 1280), column centred at x 510 */
+.card { position: absolute; left: 60px; width: 900px; text-align: center; font-family: "Baloo 2", sans-serif; color: #FFF3E4;
+  text-shadow: 0 2px 18px rgba(0,0,0,.55), 0 1px 3px rgba(0,0,0,.5); }
+.q { top: 540px; font-weight: 800; font-size: 80px; line-height: 1.12; }
+.cm { top: 790px; font-weight: 800; font-size: 60px; line-height: 1; color: #F7D6A0; }
+.cm svg { display: inline-block; width: 58px; height: 52px; vertical-align: -6px; margin-right: 18px; }
+.sh { top: 902px; font-weight: 600; font-size: 52px; line-height: 1; color: #F7D6A0; }
+.sh svg { display: inline-block; width: 50px; height: 44px; vertical-align: -6px; margin-right: 16px; }
+.p2 { top: 1012px; font-weight: 600; font-size: 50px; line-height: 1; color: rgba(255,243,228,.82); }
+.fw { top: 1110px; }
+.fw span { display: inline-block; padding: 14px 52px 8px; border: 3px solid rgba(255,243,228,.82); border-radius: 60px;
+  background: rgba(255,243,228,.08); font-weight: 800; font-size: 54px; line-height: 1.1; letter-spacing: 1px; }
+</style>
+<div id="s8-root" data-composition-id="s8" data-width="1080" data-height="1920">
+<div class="stage">
+
+<!-- 1. the wall clock in the dark hall: OUR hands read 11:05, the second hand ticks once a second -->
+<div class="shot" id="s8-ck"><div class="kb" id="s8-ckkb">
+  <img class="panel" src="assets/img/v8/s8a-clock.png" alt="" />
+  <!-- s8a-clock is 1440x2592: width fit, scale .75, 12 px cropped top and bottom. Dial centre (801, 840) hd, radius about 306 x 316 -->
+  <div class="hdsp" style="width:1440px;height:2592px;transform:translate(0px,-12px) scale(0.75)">
+    <svg viewBox="0 0 1440 2592" style="position:absolute;left:0;top:0;width:1440px;height:2592px;overflow:visible">
+      <defs>
+        <filter id="s8-hsh" x="-30%" y="-30%" width="160%" height="160%">
+          <feGaussianBlur in="SourceGraphic" stdDeviation="0.9" result="b"/>
+          <feDropShadow in="b" dx="7" dy="10" stdDeviation="7" flood-color="#05060E" flood-opacity=".45"/>
+        </filter>
+      </defs>
+      <g transform="translate(801 840) scale(1 1.033)">
+        <!-- hour ticks and numerals, muted ink on the dim face -->
+        <g id="s8-marks" stroke="#22233A" stroke-linecap="round" opacity=".78" filter="url(#s8-hsh)"><line x1="0.0" y1="-262.0" x2="0.0" y2="-294.0" stroke-width="9"/><line x1="29.3" y1="-278.5" x2="30.7" y2="-292.4" stroke-width="3.5"/><line x1="58.2" y1="-273.9" x2="61.1" y2="-287.6" stroke-width="3.5"/><line x1="86.5" y1="-266.3" x2="90.9" y2="-279.6" stroke-width="3.5"/><line x1="113.9" y1="-255.8" x2="119.6" y2="-268.6" stroke-width="3.5"/><line x1="131.0" y1="-226.9" x2="147.0" y2="-254.6" stroke-width="9"/><line x1="164.6" y1="-226.5" x2="172.8" y2="-237.9" stroke-width="3.5"/><line x1="187.4" y1="-208.1" x2="196.7" y2="-218.5" stroke-width="3.5"/><line x1="208.1" y1="-187.4" x2="218.5" y2="-196.7" stroke-width="3.5"/><line x1="226.5" y1="-164.6" x2="237.9" y2="-172.8" stroke-width="3.5"/><line x1="226.9" y1="-131.0" x2="254.6" y2="-147.0" stroke-width="9"/><line x1="255.8" y1="-113.9" x2="268.6" y2="-119.6" stroke-width="3.5"/><line x1="266.3" y1="-86.5" x2="279.6" y2="-90.9" stroke-width="3.5"/><line x1="273.9" y1="-58.2" x2="287.6" y2="-61.1" stroke-width="3.5"/><line x1="278.5" y1="-29.3" x2="292.4" y2="-30.7" stroke-width="3.5"/><line x1="262.0" y1="-0.0" x2="294.0" y2="-0.0" stroke-width="9"/><line x1="278.5" y1="29.3" x2="292.4" y2="30.7" stroke-width="3.5"/><line x1="273.9" y1="58.2" x2="287.6" y2="61.1" stroke-width="3.5"/><line x1="266.3" y1="86.5" x2="279.6" y2="90.9" stroke-width="3.5"/><line x1="255.8" y1="113.9" x2="268.6" y2="119.6" stroke-width="3.5"/><line x1="226.9" y1="131.0" x2="254.6" y2="147.0" stroke-width="9"/><line x1="226.5" y1="164.6" x2="237.9" y2="172.8" stroke-width="3.5"/><line x1="208.1" y1="187.4" x2="218.5" y2="196.7" stroke-width="3.5"/><line x1="187.4" y1="208.1" x2="196.7" y2="218.5" stroke-width="3.5"/><line x1="164.6" y1="226.5" x2="172.8" y2="237.9" stroke-width="3.5"/><line x1="131.0" y1="226.9" x2="147.0" y2="254.6" stroke-width="9"/><line x1="113.9" y1="255.8" x2="119.6" y2="268.6" stroke-width="3.5"/><line x1="86.5" y1="266.3" x2="90.9" y2="279.6" stroke-width="3.5"/><line x1="58.2" y1="273.9" x2="61.1" y2="287.6" stroke-width="3.5"/><line x1="29.3" y1="278.5" x2="30.7" y2="292.4" stroke-width="3.5"/><line x1="0.0" y1="262.0" x2="0.0" y2="294.0" stroke-width="9"/><line x1="-29.3" y1="278.5" x2="-30.7" y2="292.4" stroke-width="3.5"/><line x1="-58.2" y1="273.9" x2="-61.1" y2="287.6" stroke-width="3.5"/><line x1="-86.5" y1="266.3" x2="-90.9" y2="279.6" stroke-width="3.5"/><line x1="-113.9" y1="255.8" x2="-119.6" y2="268.6" stroke-width="3.5"/><line x1="-131.0" y1="226.9" x2="-147.0" y2="254.6" stroke-width="9"/><line x1="-164.6" y1="226.5" x2="-172.8" y2="237.9" stroke-width="3.5"/><line x1="-187.4" y1="208.1" x2="-196.7" y2="218.5" stroke-width="3.5"/><line x1="-208.1" y1="187.4" x2="-218.5" y2="196.7" stroke-width="3.5"/><line x1="-226.5" y1="164.6" x2="-237.9" y2="172.8" stroke-width="3.5"/><line x1="-226.9" y1="131.0" x2="-254.6" y2="147.0" stroke-width="9"/><line x1="-255.8" y1="113.9" x2="-268.6" y2="119.6" stroke-width="3.5"/><line x1="-266.3" y1="86.5" x2="-279.6" y2="90.9" stroke-width="3.5"/><line x1="-273.9" y1="58.2" x2="-287.6" y2="61.1" stroke-width="3.5"/><line x1="-278.5" y1="29.3" x2="-292.4" y2="30.7" stroke-width="3.5"/><line x1="-262.0" y1="0.0" x2="-294.0" y2="0.0" stroke-width="9"/><line x1="-278.5" y1="-29.3" x2="-292.4" y2="-30.7" stroke-width="3.5"/><line x1="-273.9" y1="-58.2" x2="-287.6" y2="-61.1" stroke-width="3.5"/><line x1="-266.3" y1="-86.5" x2="-279.6" y2="-90.9" stroke-width="3.5"/><line x1="-255.8" y1="-113.9" x2="-268.6" y2="-119.6" stroke-width="3.5"/><line x1="-226.9" y1="-131.0" x2="-254.6" y2="-147.0" stroke-width="9"/><line x1="-226.5" y1="-164.6" x2="-237.9" y2="-172.8" stroke-width="3.5"/><line x1="-208.1" y1="-187.4" x2="-218.5" y2="-196.7" stroke-width="3.5"/><line x1="-187.4" y1="-208.1" x2="-196.7" y2="-218.5" stroke-width="3.5"/><line x1="-164.6" y1="-226.5" x2="-172.8" y2="-237.9" stroke-width="3.5"/><line x1="-131.0" y1="-226.9" x2="-147.0" y2="-254.6" stroke-width="9"/><line x1="-113.9" y1="-255.8" x2="-119.6" y2="-268.6" stroke-width="3.5"/><line x1="-86.5" y1="-266.3" x2="-90.9" y2="-279.6" stroke-width="3.5"/><line x1="-58.2" y1="-273.9" x2="-61.1" y2="-287.6" stroke-width="3.5"/><line x1="-29.3" y1="-278.5" x2="-30.7" y2="-292.4" stroke-width="3.5"/></g>
+        <g style="font-family:'Baloo 2',sans-serif" font-weight="800" font-size="62" fill="#22233A" text-anchor="middle" opacity=".72" id="s8-nums"><text x="106.0" y="-162.6">1</text><text x="183.6" y="-85.0">2</text><text x="212.0" y="21.0">3</text><text x="183.6" y="127.0">4</text><text x="106.0" y="204.6">5</text><text x="0.0" y="233.0">6</text><text x="-106.0" y="204.6">7</text><text x="-183.6" y="127.0">8</text><text x="-212.0" y="21.0">9</text><text x="-183.6" y="-85.0">10</text><text x="-106.0" y="-162.6">11</text><text x="-0.0" y="-191.0">12</text></g>
+      </g>
+      <g filter="url(#s8-hsh)">
+        <!-- hour hand: 11:05 = 332.5 degrees; minute hand: 30 degrees -->
+        <g transform="translate(801 840) rotate(332.5)"><path d="M -13 30 L -9 -150 L 0 -168 L 9 -150 L 13 30 Z" fill="#1A1A2A"/></g>
+        <g transform="translate(801 840) rotate(30)"><path d="M -9 34 L -6 -232 L 0 -246 L 6 -232 L 9 34 Z" fill="#1A1A2A"/></g>
+        <g id="s8-sec"><rect x="798" y="590" width="6" height="300" rx="3" fill="#9E3B3B"/></g>
+        <circle cx="801" cy="840" r="17" fill="#1A1A2A"/><circle cx="801" cy="840" r="7" fill="#9E3B3B"/>
+      </g>
+    </svg>
+  </div>
+</div></div>
+
+<!-- 2. from his doorway: the dark hall, her shut door, a warm line of light under it -->
+<div class="shot" id="s8-dr" style="opacity:0"><div class="kb" id="s8-drkb">
+  <img class="panel" src="assets/img/v8/s8a-door.png" alt="" />
+  <!-- the line of light breathes a little (our own glow over the art, screen blend) -->
+  <div id="s8-drglow" style="position:absolute;inset:0;mix-blend-mode:screen;background:radial-gradient(ellipse 150px 26px at 810px 992px, rgba(255,170,80,.55) 0%, rgba(255,150,60,.18) 55%, rgba(255,150,60,0) 100%), radial-gradient(ellipse 200px 60px at 815px 1010px, rgba(255,160,70,.18) 0%, rgba(255,160,70,0) 100%)"></div>
+</div></div>
+
+<!-- 3. him, head bowed, hands in his hair; the end card is laid over this shot (still moving), darker only in the last 2.5 s -->
+<div class="shot" id="s8-gu" style="opacity:0"><div class="kb" id="s8-gukb">
+  <img class="panel" src="assets/img/v8/s7b-guilt2.png" alt="" />
+  <!-- s7b-guilt2 is 1440x2598: width fit, scale .75, 14.25 px cropped top and bottom. The game left on, dim and still -->
+  <div class="hdsp" style="width:1440px;height:2598px;transform:translate(0px,-14.25px) scale(0.75)"><div class="gwrap" style="-webkit-mask-image:url(assets/img/v8/s7b-guilt2-scr.png);mask-image:url(assets/img/v8/s7b-guilt2-scr.png)">
+    <div class="gscr" style="transform:matrix3d(0.052653786,-0.12979268,0,-0.00013059444,-0.016046682,0.27083516,0,-9.1174333e-06,0,0,1,0,1308,850,0,1)">
+      <img src="assets/img/v8/s5-game.png" alt="" style="left:-200px" />
+    </div>
+  </div></div>
+  <div id="s8-gudark" style="position:absolute;inset:-80px;background:rgb(8,10,22)"></div>
+</div></div>
+
+<div class="vig"></div>
+<div class="grad" id="s8-grad"></div>
+
+<!-- end card text (outside the pushes: it stays still and level) -->
+<div class="card q" id="s8-q">Aap Sourabh hote<br />toh kya karte?</div>
+<div class="card cm" id="s8-cm"><svg viewBox="0 0 58 52"><path d="M8 4 H50 A6 6 0 0 1 56 10 V32 A6 6 0 0 1 50 38 H24 L12 48 V38 H8 A6 6 0 0 1 2 32 V10 A6 6 0 0 1 8 4 Z" fill="none" stroke="#F7D6A0" stroke-width="4" stroke-linejoin="round"/></svg>Comment karo</div>
+<div class="card sh" id="s8-sh"><svg viewBox="0 0 50 44"><path d="M4 22 L46 4 L36 40 L24 28 L18 38 L16 26 Z" fill="none" stroke="#F7D6A0" stroke-width="3.5" stroke-linejoin="round"/></svg>Us bhai ya behen ko bhejo</div>
+<div class="card p2" id="s8-p2">Part 2 jald aa raha hai</div>
+<div class="card fw" id="s8-fw"><span>Follow</span></div>
+
+</div></div>
+<script>
+window.__timelines = window.__timelines || {};
+(function () {
+  // Scene time = reel time - 111.42. Narrator (silencedetect + whisper on the slice):
+  // "Gyarah baj chuke hain..." 0.00 to 1.52, "dukaanein bhi band ho gayi hain." 1.84 to 3.39,
+  // "Aur Mummy ka birthday khatam hone mein" 3.96 to 6.1, "bas ek ghanta bacha hai." 6.16 to 7.86, hold to 8.86;
+  // "Aap Sourabh hote, toh kya karte?" 8.86 to 11.14, "Comment mein batao." 11.32 to 12.38, share line 12.76 to 17.32,
+  // "aur part 2 ke liye" 17.5 to 18.7, "follow karo." 18.9 to 19.62, hold to 20.665.
+  const SID = "s8", DUR = 20.665;
+  const T = { dr: 3.70, gu: 6.10, card: 8.05, dark: DUR - 2.5, q: 8.55, cm: 11.00, sh: 14.45, p2: 17.15, fw: 18.45, ticks: [0.4, 1.4, 2.4, 3.4] };
+  const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+  const tl = gsap.timeline({ paused: true });
+  const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+  const cut = (from, to, t) => { tl.set(P(from), { opacity: 0 }, t); tl.set(P(to), { opacity: 1 }, t); };
+
+  // ---- shots: hard cuts. Every panel push starts at 1.03 (white gutter slivers: clock right, door left, guilt2 left) ----
+  ["ck", "dr", "gu"].forEach((n) => set0(P(n), { opacity: n === "ck" ? 1 : 0 }));
+  cut("ck", "dr", T.dr);
+  cut("dr", "gu", T.gu);
+
+  // 1. clock: slow push on the dial (centre in the frame: 601, 618); second hand from :20, one 6 degree step a second
+  gsap.set(P("ckkb"), { transformOrigin: "601px 618px" }); set0(P("ckkb"), { scale: 1.03 });
+  tl.to(P("ckkb"), { scale: 1.075, duration: T.dr, ease: "sine.inOut" }, 0);
+  set0(P("sec"), { rotation: 120, svgOrigin: "801 840" });
+  T.ticks.forEach((t, i) => tl.to(P("sec"), { rotation: 120 + 6 * (i + 1), duration: 0.07, ease: "power2.out", svgOrigin: "801 840" }, t));
+
+  // 2. her door: a slow push toward it; the line of light under it breathes once
+  gsap.set(P("drkb"), { transformOrigin: "802px 800px" }); set0(P("drkb"), { scale: 1.03 });
+  tl.to(P("drkb"), { scale: 1.08, duration: T.gu - T.dr, ease: "sine.inOut" }, T.dr);
+  set0(P("drglow"), { opacity: 0.55 });
+  tl.to(P("drglow"), { opacity: 1, duration: 1.3, ease: "sine.inOut" }, T.dr + 0.2);
+  tl.to(P("drglow"), { opacity: 0.7, duration: 1.0, ease: "sine.inOut" }, T.dr + 1.5);
+
+  // 3. him: one slow, even push from the cut to the last frame (linear, so it keeps moving under the whole card)
+  gsap.set(P("gukb"), { transformOrigin: "700px 520px" }); set0(P("gukb"), { scale: 1.03 });
+  tl.to(P("gukb"), { scale: 1.10, duration: DUR - T.gu, ease: "none" }, T.gu);
+  // slow drift under the card (about 26 px left, 14 px up over the card), on top of the push
+  set0(P("gukb"), { x: 0, y: 0 });
+  tl.to(P("gukb"), { x: -26, y: -14, duration: DUR - T.card, ease: "sine.inOut" }, T.card);
+  // the card: a soft dark band behind the text only (no blur); the whole frame darkens only in the last 2.5 s (T.dark)
+  set0(P("grad"), { opacity: 0 }); tl.to(P("grad"), { opacity: 1, duration: 0.8, ease: "sine.inOut" }, T.card);
+  set0(P("gudark"), { opacity: 0 }); tl.to(P("gudark"), { opacity: 0.6, duration: 1.6, ease: "sine.inOut" }, T.dark);
+
+  // ---- end card: soft fades with a small rise, just before the narrator says each part; nothing after 19.2 ----
+  [["q", T.q], ["cm", T.cm], ["sh", T.sh], ["p2", T.p2], ["fw", T.fw]].forEach(([n, t]) => {
+    set0(P(n), { opacity: 0, y: 12 });
+    tl.to(P(n), { opacity: 1, y: 0, duration: 0.75, ease: "sine.out" }, t);
+  });
+
+  tl.set({}, {}, DUR);
+  window.__timelines[SID] = tl;
+})();
+</script>
+</template></body></html>

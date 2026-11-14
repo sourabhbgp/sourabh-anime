@@ -1,5 +1,14 @@
 # State
 
+## 2026-11-15 (night): Film 02 COPY built. RESUME: `projects/film-02-mummy-birthday/copy/` (README in `copy/STAGE-NOTES.md`, `render/FINAL-NOTES.md`)
+
+- `copy/render/film02-copy-final.mp4` (1920x1080, 2:20.5): the posted reel 4 part 1 copied shot for shot at 16:9, both
+  characters swapped (lead, film 02 Mummy), Ask Maps replaced by the rough-v2 temple struggle, phone shots recomposed
+  for 16:9. All 45 frames approved by Sourabh on the live page (`python3 copy/live/live.py` -> localhost:8765). Waiting
+  for his watch of the final. Heavy media is local only (push to HF when he signs off).
+- Method that worked: one image job per posted frame (composition notes per frame), Sonnet checker gate, his
+  approve/reject per frame, faces fixed by pasting approved expr-cells, mechanical 16:9 stage converter (`copy/tools/`).
+
 ## 2026-11-15: NEXT = Film 02 as a frame-by-frame copy of the posted reel, only the boy replaced by the lead (NEXT-SESSION.md top)
 
 ## 2026-11-15: Film 02 hook DROPPED by Sourabh after v6 (see projects/film-02-mummy-birthday/NEXT-SESSION.md top)

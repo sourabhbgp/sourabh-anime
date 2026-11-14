@@ -1,0 +1,18 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "s5k-call-v3",
+   "refs": [
+    "projects/film-02-mummy-birthday/chars/mummy-face-D2.png",
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-evening-d.png",
+    "projects/film-02-mummy-birthday/copy/video/assets/img/v9c/s5k-call.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/new/fix/s5k-call-v3.png",
+   "prompt": "HER FACE (most important): she must be EXACTLY the woman in image 1 (face close-up) and image 2 (her sheet): an oval adult face with soft full cheeks, almond-shaped dark-brown eyes with visible upper lids and lashes, thin arched brows, a small defined nose, natural lips, loose wavy hair strands framing her face, centre parting with red sindoor, red bindi, black-bead mangalsutra. The woman in the LAST image is an OLD design that must NOT appear: no round baby face, no huge round eyes, no chibi proportions. Keep only her pose, place, action and feeling from the last image. If he is in the frame: the young man of the lead sheet (spiky black hair, NOT curly; navy t-shirt with mustard collar and cuffs; BLACK SHORTS, never grey track pants; barefoot).\n\nThe LAST image is one vertical frame of our animated film (a 9:16 phone reel). We are remaking the film for a WIDE 16:9 screen. Draw ONE 16:9 frame of the SAME moment: same place and room, same people, same action, pose, expression and eyelines, same light and time of day, same shot size family (a wide stays wide, a medium stays medium, a close insert stays close). But COMPOSE IT FOR 16:9 like a film frame, as the composition note says: rule of thirds (the subject on a third line, not centred, looking into the open space), depth in three layers (at most one soft, dark foreground item at a side edge, never over a face or hands; the subject; a lit background), camera looking into the corner of the room, floor visible, faces in the upper third. Characters about half the frame height or less in wides and mediums. No new people, no text.\n\nCHARACTERS: Any woman in the last image (even only her hands, arm or saree) becomes the mother in the woman's sheet and face reference: her face, hair, build and outfit (plain sage-green cotton saree with a thin maroon border, maroon blouse, a few bangles, small studs, neat low bun, no flowers); a mother of about 38 to 40, never girlish. Each in the last image's EXACT pose, place, size and action.\n\nTHIS FRAME: MEDIUM-WIDE in the kitchen from the far corner: she stands at the stove on the RIGHT third, turning toward the kitchen doorway on the frame LEFT (open space between her and the doorway), calling her son, hopeful smile, mouth CLOSED. Dusk window behind her.\n\nKeep the last image's head turns, eyelines (who looks at whom, which direction) and expressions EXACTLY. STYLE: the clean cel-shaded 2D anime style of the character sheets, evening: dusk sky in the windows, warm indoor lamps. No text, letters or numbers anywhere; phone and computer screens blank and plain.\n\nEYELINE (most important, it was wrong last time): she is NOT looking at the pot. Her head and shoulders TURN toward the kitchen doorway on the picture-LEFT: her face in three-quarter view turned to the LEFT, nose pointing to picture-left, both pupils in the picture-LEFT corners of her eyes, eyes OPEN and level, looking at the doorway at the height of a person's face (not down). She calls out to her son: hopeful small smile, lips CLOSED, inner brows lifted softly. One hand may still rest on the ladle in the pot. Eyes dry, no tears, no blush.",
+   "aspect": "16:9"
+  }
+ ]
+}

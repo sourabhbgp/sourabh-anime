@@ -1,0 +1,499 @@
+{
+ "scene": "s1",
+ "panels": [
+  {
+   "old": "assets/img/v8/s1a-calendar.png",
+   "src": "assets/new/w/s1a-calendar.png",
+   "place": [
+    0.6652,
+    0.6652,
+    1071.4,
+    -99.1
+   ],
+   "measured": true
+  },
+  {
+   "old": "assets/img/v8/s1a-wide.png",
+   "src": "assets/new/w/s1a-wide.png",
+   "place": [
+    0.883,
+    0.883,
+    33.9,
+    -258.4
+   ],
+   "measured": true
+  },
+  {
+   "old": "assets/img/v8/s1a-twirl.png",
+   "src": "assets/new/w/s1a-twirl.png",
+   "place": [
+    0.597,
+    0.597,
+    1085.4,
+    -45.8
+   ],
+   "measured": true
+  },
+  {
+   "old": "assets/img/v8/s1a-beta.png",
+   "src": "assets/new/w/s1a-beta.png",
+   "place": [
+    0.6456,
+    0.6456,
+    280.7,
+    -96.1
+   ],
+   "measured": true
+  },
+  {
+   "old": "assets/img/v8/s1b-odd.png",
+   "src": "assets/new/w/s1b-odd.png",
+   "place": [
+    0.903,
+    0.903,
+    819.0,
+    -146.6
+   ],
+   "measured": true
+  },
+  {
+   "old": "assets/img/v8/s1b-ask.png",
+   "src": "assets/new/w/s1b-ask.png",
+   "place": [
+    0.903,
+    0.903,
+    819.0,
+    -146.6
+   ],
+   "measured": true
+  },
+  {
+   "old": "assets/img/v8/s1b-falter.png",
+   "src": "assets/new/w/s1b-falter.png",
+   "place": [
+    0.903,
+    0.903,
+    819.0,
+    -146.6
+   ],
+   "measured": true
+  },
+  {
+   "old": "assets/img/v8/s1b-two.png",
+   "src": "assets/new/w/s1b-two.png",
+   "place": [
+    0.93,
+    0.93,
+    493,
+    -322
+   ],
+   "measured": true
+  }
+ ],
+ "kb": [
+  {
+   "key": "akb",
+   "panel": "assets/img/v8/s1a-calendar.png",
+   "place": [
+    0.6652,
+    0.6652,
+    1071.4,
+    -99.1
+   ],
+   "origin": [
+    1517,
+    531
+   ],
+   "xy": null
+  },
+  {
+   "key": "bkb",
+   "panel": "assets/img/v8/s1a-wide.png",
+   "place": [
+    0.883,
+    0.883,
+    33.9,
+    -258.4
+   ],
+   "origin": [
+    413,
+    562
+   ],
+   "xy": null
+  },
+  {
+   "key": "ctw",
+   "panel": "assets/img/v8/s1a-twirl.png",
+   "place": [
+    0.597,
+    0.597,
+    1085.4,
+    -45.8
+   ],
+   "origin": null,
+   "xy": null
+  },
+  {
+   "key": "ckb",
+   "panel": "assets/img/v8/s1a-twirl.png",
+   "place": [
+    0.597,
+    0.597,
+    1085.4,
+    -45.8
+   ],
+   "origin": [
+    1395,
+    215
+   ],
+   "xy": null
+  },
+  {
+   "key": "dkb",
+   "panel": "assets/img/v8/s1a-beta.png",
+   "place": [
+    0.6456,
+    0.6456,
+    280.7,
+    -96.1
+   ],
+   "origin": [
+    489,
+    470
+   ],
+   "xy": null
+  },
+  {
+   "key": "rkb",
+   "panel": "assets/img/v8/s1a-twirl.png",
+   "place": [
+    0.597,
+    0.597,
+    1085.4,
+    -45.8
+   ],
+   "origin": [
+    1395,
+    215
+   ],
+   "xy": null
+  },
+  {
+   "key": "ekb",
+   "panel": "assets/img/v8/s1b-odd.png",
+   "place": [
+    0.903,
+    0.903,
+    819.0,
+    -146.6
+   ],
+   "origin": [
+    1390,
+    330
+   ],
+   "xy": null
+  },
+  {
+   "key": "fkb",
+   "panel": "assets/img/v8/s1b-ask.png",
+   "place": [
+    0.903,
+    0.903,
+    819.0,
+    -146.6
+   ],
+   "origin": [
+    1390,
+    330
+   ],
+   "xy": null
+  },
+  {
+   "key": "hkb",
+   "panel": "assets/img/v8/s1b-falter.png",
+   "place": [
+    0.903,
+    0.903,
+    819.0,
+    -146.6
+   ],
+   "origin": [
+    1390,
+    330
+   ],
+   "xy": null
+  },
+  {
+   "key": "gkb",
+   "panel": "assets/img/v8/s1b-two.png",
+   "place": [
+    0.93,
+    0.93,
+    493,
+    -322
+   ],
+   "origin": [
+    301,
+    570
+   ],
+   "xy": [
+    0.9,
+    0
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "key": "heart",
+   "what": "svg #heart",
+   "default_place": [
+    0.6652,
+    0.6652,
+    1071.4,
+    -99.1
+   ],
+   "place": [
+    0.6652,
+    0.6652,
+    1071.4,
+    -99.1
+   ],
+   "measured": true
+  },
+  {
+   "key": "mummy",
+   "what": "div #mummy .ink",
+   "default_place": [
+    0.6652,
+    0.6652,
+    1071.4,
+    -99.1
+   ],
+   "place": [
+    0.6652,
+    0.6652,
+    1071.4,
+    -99.1
+   ],
+   "measured": true
+  },
+  {
+   "key": "glow",
+   "what": "div #glow",
+   "default_place": [
+    0.883,
+    0.883,
+    33.9,
+    -258.4
+   ],
+   "place": [
+    0.883,
+    0.883,
+    33.9,
+    -258.4
+   ],
+   "measured": true
+  },
+  {
+   "key": "wbud",
+   "what": "svg #wbud",
+   "default_place": [
+    0.883,
+    0.883,
+    33.9,
+    -258.4
+   ],
+   "place": [
+    0.883,
+    0.883,
+    33.9,
+    -258.4
+   ],
+   "measured": true
+  },
+  {
+   "key": "twm",
+   "what": "mouth set twm0-3 on s1a-twirl.png",
+   "default_place": [
+    0.597,
+    0.597,
+    1085.4,
+    -45.8
+   ],
+   "place": [
+    0.6124,
+    0.6124,
+    1061.1,
+    -7.6
+   ],
+   "measured": true
+  },
+  {
+   "key": "bem",
+   "what": "mouth set bem0-3 on s1a-beta.png",
+   "default_place": [
+    0.6456,
+    0.6456,
+    280.7,
+    -96.1
+   ],
+   "place": [
+    0.5658,
+    0.5658,
+    321.3,
+    13.8
+   ],
+   "measured": true
+  },
+  {
+   "key": "bbud",
+   "what": "svg #bbud",
+   "default_place": [
+    0.6456,
+    0.6456,
+    280.7,
+    -96.1
+   ],
+   "place": [
+    0.57,
+    0.57,
+    282,
+    -8
+   ],
+   "measured": true
+  },
+  {
+   "key": "rm",
+   "what": "mouth set rm0-0 on s1a-twirl.png",
+   "default_place": [
+    0.597,
+    0.597,
+    1085.4,
+    -45.8
+   ],
+   "place": [
+    0.6124,
+    0.6124,
+    1061.1,
+    -7.6
+   ],
+   "measured": true
+  },
+  {
+   "key": "asm",
+   "what": "mouth set asm0-3 on s1b-ask.png",
+   "default_place": [
+    0.903,
+    0.903,
+    819.0,
+    -146.6
+   ],
+   "place": [
+    0.689,
+    0.689,
+    953.1,
+    2.2
+   ],
+   "measured": true
+  },
+  {
+   "key": "ebud",
+   "what": "svg #ebud",
+   "default_place": [
+    0.93,
+    0.93,
+    493,
+    -322
+   ],
+   "place": [
+    0.8,
+    0.8,
+    168,
+    -168
+   ],
+   "measured": true
+  },
+  {
+   "key": "pulse",
+   "what": "svg #pulse",
+   "default_place": [
+    0.93,
+    0.93,
+    493,
+    -322
+   ],
+   "place": [
+    0.8,
+    0.8,
+    168,
+    -168
+   ],
+   "measured": true
+  }
+ ],
+ "fills": [],
+ "assets": [
+  {
+   "old": "assets/img/mouths/s1a-beta/mouth0.png",
+   "kind": "mouth",
+   "new": "assets/new/mouths/s1a-beta/mouth0.png"
+  },
+  {
+   "old": "assets/img/mouths/s1a-beta/mouth1.png",
+   "kind": "mouth",
+   "new": "assets/new/mouths/s1a-beta/mouth1.png"
+  },
+  {
+   "old": "assets/img/mouths/s1a-beta/mouth2.png",
+   "kind": "mouth",
+   "new": "assets/new/mouths/s1a-beta/mouth2.png"
+  },
+  {
+   "old": "assets/img/mouths/s1a-beta/mouth3.png",
+   "kind": "mouth",
+   "new": "assets/new/mouths/s1a-beta/mouth3.png"
+  },
+  {
+   "old": "assets/img/mouths/s1a-twirl/mouth0.png",
+   "kind": "mouth",
+   "new": "assets/new/mouths/s1a-twirl/mouth0.png"
+  },
+  {
+   "old": "assets/img/mouths/s1a-twirl/mouth1.png",
+   "kind": "mouth",
+   "new": "assets/new/mouths/s1a-twirl/mouth1.png"
+  },
+  {
+   "old": "assets/img/mouths/s1a-twirl/mouth2.png",
+   "kind": "mouth",
+   "new": "assets/new/mouths/s1a-twirl/mouth2.png"
+  },
+  {
+   "old": "assets/img/mouths/s1a-twirl/mouth3.png",
+   "kind": "mouth",
+   "new": "assets/new/mouths/s1a-twirl/mouth3.png"
+  },
+  {
+   "old": "assets/img/mouths/s1b-ask/mouth0.png",
+   "kind": "mouth",
+   "new": "assets/new/mouths/s1b-ask/mouth0.png"
+  },
+  {
+   "old": "assets/img/mouths/s1b-ask/mouth1.png",
+   "kind": "mouth",
+   "new": "assets/new/mouths/s1b-ask/mouth1.png"
+  },
+  {
+   "old": "assets/img/mouths/s1b-ask/mouth2.png",
+   "kind": "mouth",
+   "new": "assets/new/mouths/s1b-ask/mouth2.png"
+  },
+  {
+   "old": "assets/img/mouths/s1b-ask/mouth3.png",
+   "kind": "mouth",
+   "new": "assets/new/mouths/s1b-ask/mouth3.png"
+  }
+ ],
+ "notes": [],
+ "duration": 19.17
+}

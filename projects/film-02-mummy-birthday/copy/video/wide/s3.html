@@ -1,0 +1,119 @@
+<!doctype html>
+<html><head><meta charset="UTF-8" /></head><body>
+<template>
+<style>
+[id="s3-root"] { position: absolute; inset: 0; overflow: hidden; }
+.stage { position: absolute; inset: 0; overflow: hidden; background: #2A1810; }
+.shot { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden; }
+.kb { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+.kb img.panel { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; object-fit: cover; display: block; }
+.mouth { position: absolute; display: block; }
+.shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,10,4,.22) 0%, rgba(20,10,4,0) 14%, rgba(20,10,4,0) 78%, rgba(20,10,4,.26) 100%); }
+</style>
+<div id="s3-root" data-composition-id="s3" data-width="1920" data-height="1080">
+<div class="stage">
+<!-- 1 and 3: she offers the box at the open front door (talking). Overlay: panel 1440x2567, face box 270 880 330 -> left 202.5 top 657.4 size 247.5 -->
+<div class="shot" id="s3-a"><div class="kb" id="s3-akb"><img class="panel" src="assets/new/w/s3h-give.png" alt="" />
+  <div class="wol" data-wol="g1m" style="position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;transform:matrix(0.7887,0,0,0.7887,357,-260.2);pointer-events:none"><img class="mouth" id="s3-g1m0" src="assets/new/mouths/s3h-give/mouth0.png" style="left:202.5px;top:657.4px;width:247.5px;height:247.5px;opacity:1" alt="" /><img class="mouth" id="s3-g1m1" src="assets/new/mouths/s3h-give/mouth1.png" style="left:202.5px;top:657.4px;width:247.5px;height:247.5px;opacity:0" alt="" /><img class="mouth" id="s3-g1m2" src="assets/new/mouths/s3h-give/mouth2.png" style="left:202.5px;top:657.4px;width:247.5px;height:247.5px;opacity:0" alt="" /><img class="mouth" id="s3-g1m3" src="assets/new/mouths/s3h-give/mouth3.png" style="left:202.5px;top:657.4px;width:247.5px;height:247.5px;opacity:0" alt="" /></div></div></div>
+<!-- 2: he at the window on the call, hand DOWN, busy, laughing at the phone, not listening (silent; s3h-busy has a closed smile, so no mouth overlay). The raised hand belongs only to his own line (shot 4) -->
+<div class="shot" id="s3-b" style="opacity:0"><div class="kb" id="s3-bkb"><img class="panel" src="assets/new/w/s3h-busy.png" alt="" /></div></div>
+<div class="shot" id="s3-c" style="opacity:0"><div class="kb" id="s3-ckb"><img class="panel" src="assets/new/w/s3h-give.png" alt="" />
+  <div class="wol" data-wol="g2m" style="position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;transform:matrix(0.7887,0,0,0.7887,357,-260.2);pointer-events:none"><img class="mouth" id="s3-g2m0" src="assets/new/mouths/s3h-give/mouth0.png" style="left:202.5px;top:657.4px;width:247.5px;height:247.5px;opacity:1" alt="" /><img class="mouth" id="s3-g2m1" src="assets/new/mouths/s3h-give/mouth1.png" style="left:202.5px;top:657.4px;width:247.5px;height:247.5px;opacity:0" alt="" /><img class="mouth" id="s3-g2m2" src="assets/new/mouths/s3h-give/mouth2.png" style="left:202.5px;top:657.4px;width:247.5px;height:247.5px;opacity:0" alt="" /><img class="mouth" id="s3-g2m3" src="assets/new/mouths/s3h-give/mouth3.png" style="left:202.5px;top:657.4px;width:247.5px;height:247.5px;opacity:0" alt="" /></div></div></div>
+<!-- 4: he waves her off, talking. Overlay: face box 945 845 290 -> left 708.8 top 631.1 size 217.5. His raised hand stays still (no cut-out motion) -->
+<div class="shot" id="s3-d" style="opacity:0"><div class="kb" id="s3-dkb"><img class="panel" src="assets/new/w/s3h-wave.png" alt="" />
+  <div class="wol" data-wol="w2m" style="position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;transform:matrix(0.7919,0,0,0.7919,810.9,-298.8);pointer-events:none"><img class="mouth" id="s3-w2m0" src="assets/new/mouths/s3h-wave/mouth0.png" style="left:708.8px;top:631.1px;width:217.5px;height:217.5px;opacity:1" alt="" /><img class="mouth" id="s3-w2m1" src="assets/new/mouths/s3h-wave/mouth1.png" style="left:708.8px;top:631.1px;width:217.5px;height:217.5px;opacity:0" alt="" /><img class="mouth" id="s3-w2m2" src="assets/new/mouths/s3h-wave/mouth2.png" style="left:708.8px;top:631.1px;width:217.5px;height:217.5px;opacity:0" alt="" /><img class="mouth" id="s3-w2m3" src="assets/new/mouths/s3h-wave/mouth3.png" style="left:708.8px;top:631.1px;width:217.5px;height:217.5px;opacity:0" alt="" /></div></div></div>
+<!-- 5: insert, her hands set the box down on the coffee table (a small whole-panel camera settle lands with the tap) -->
+<div class="shot" id="s3-e" style="opacity:0"><div class="kb" id="s3-ekb"><img class="panel" src="assets/new/w/s3h-hands.png" alt="" />
+  </div></div>
+<!-- 6: her hurt by the table, he at the window behind, still laughing on the call -->
+<div class="shot" id="s3-f" style="opacity:0"><div class="kb" id="s3-fkb"><img class="panel" src="assets/new/w/s3h-hurt.png" alt="" />
+  <div id="s3-cool" style="position:absolute;inset:0;background:#2E4A6B;mix-blend-mode:multiply;opacity:0"></div></div></div>
+<div class="shade"></div>
+</div></div>
+<script>
+window.__timelines = window.__timelines || {};
+window.__wideGsap = window.__wideGsap || function (g, C) {
+  // 16:9 stage shim (copy/tools/to_wide.py): on frame elements, map transformOrigin px and scale x/y drifts.
+  const L = (window.__wideLog = window.__wideLog || []);
+  const cf = (e) => e && e.id && C[e.id];
+  const fix = (e, v) => {
+    const c = cf(e); if (!c || !v || typeof v !== "object" || Array.isArray(v)) return v;
+    const o = Object.assign({}, v);
+    if (typeof o.transformOrigin === "string") {
+      const m = o.transformOrigin.match(/^\s*(-?[\d.]+)px\s+(-?[\d.]+)px\s*$/);
+      if (m) { const a = +m[1], b = +m[2]; const n = c.origin || [c.p[0] * a + c.p[2], c.p[1] * b + c.p[3]];
+        o.transformOrigin = n[0] + "px " + n[1] + "px"; L.push({ id: e.id, k: "origin", old: [a, b], now: n, set: !!c.origin }); }
+      else L.push({ id: e.id, k: "origin%", old: o.transformOrigin });
+    }
+    ["x", "y"].forEach((k, i) => { if (typeof o[k] === "number" && o[k] !== 0) { const f = c.xy ? c.xy[i] : c.p[i];
+      L.push({ id: e.id, k: k, old: o[k], now: o[k] * f, set: !!c.xy }); o[k] = o[k] * f; } });
+    return o;
+  };
+  const run = (fn, t, vs) => {
+    const arr = Array.isArray(t) ? t : [t];
+    if (arr.length > 1 && arr.some(cf)) { let r; arr.forEach((e) => { r = fn(e, vs.map((v) => fix(e, v))); }); return r; }
+    return fn(t, vs.map((v) => fix(arr[0], v)));
+  };
+  const W = Object.create(g);
+  W.set = (t, v) => run((e, [w]) => g.set(e, w), t, [v]);
+  W.timeline = (...a) => {
+    const tl = g.timeline(...a);
+    const to = tl.to.bind(tl), set = tl.set.bind(tl), from = tl.from.bind(tl), ft = tl.fromTo.bind(tl);
+    tl.to = (t, v, p) => run((e, [w]) => to(e, w, p), t, [v]);
+    tl.set = (t, v, p) => run((e, [w]) => set(e, w, p), t, [v]);
+    tl.from = (t, v, p) => run((e, [w]) => from(e, w, p), t, [v]);
+    tl.fromTo = (t, a1, b1, p) => run((e, [w1, w2]) => ft(e, w1, w2, p), t, [a1, b1]);
+    return tl;
+  };
+  return W;
+};
+(function (gsap) {
+  const SID = "s3", DUR = 8.87;
+  const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+  const tl = gsap.timeline({ paused: true });
+  const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+  function lipflap(tl, ids, states, t0) {
+    const el = ids.map((i) => document.querySelector('[id="' + i + '"]'));
+    el.forEach((e, k) => gsap.set(e, { opacity: k === 0 ? 1 : 0 }));
+    let prev = 0;
+    states.forEach((s, f) => { if (s === prev) return; el.forEach((e, k) => tl.set(e, { opacity: k === s ? 1 : 0 }, t0 + f / 30)); prev = s; });
+    el.forEach((e, k) => tl.set(e, { opacity: k === 0 ? 1 : 0 }, t0 + states.length / 30));
+  }
+  const mids = (tag) => [0, 1, 2, 3].map((k) => SID + "-" + tag + "m" + k);
+  // mouth states per 30 fps frame, sliced from video-v8/s3/states.json at each talking shot's start and end
+  const ST = {"g1":[3,3,3,1,1,3,3,1,1,2,2,2,2,0,0,3,3,2,2,2,2,0,0,0,0,0,0,0,0,3,3,3,3,3,3,3,3,1,1,3,3,2,2,0,0,3,3,0,0,0,0,3,3,1,1,0,0,3,3,3,3,2,2,1,1,0,0,0,0,0,0,0,0,0],"g2":[1,1,2,2,3,3,2,2,3,3,1,1,1,1,2,2,3,3,2,2,3,3,1,1,3,3,3,3,3,3,2,2,1,1,2,2,2,2,1,1,1,1,0,0,0],"w2":[0,0,0,0,0,0,0,3,3,2,2,1,1,3,3,3,3,1,1,0,0,0,0,1,1,3,3,3,3,1,1,1,1,2,2,2,2,1,1]};
+  // voice (scene time): Mummy "Lo beta, mandir ka prasad." 0.0 to 2.2, "Tumhari pasand ki kaju katli bhi laayi hoon." 2.65 to 5.3;
+  // Beta "Mummy," 5.63 to 6.0, "baad mein!" 6.17 to 6.7, "Rakh do wahin." 6.93 to 7.47; then the 1.4 s hold to 8.87
+  const shots = [["a", 0], ["b", 2.45], ["c", 3.9], ["d", 5.4], ["e", 6.70], ["f", 7.5]];
+  shots.forEach(([s, t], i) => { set0(P(s), { opacity: i === 0 ? 1 : 0 }); if (i > 0) { tl.set(P(shots[i - 1][0]), { opacity: 0 }, t); tl.set(P(s), { opacity: 1 }, t); } });
+  // 1 (0 to 2.45) she has just come in at the front door, box held out: push on her with a small pan the way she walks
+  gsap.set(P("akb"), { transformOrigin: "400px 850px" }); set0(P("akb"), { scale: 1.0, x: 0 });
+  tl.to(P("akb"), { scale: 1.04, x: -12, duration: 2.45, ease: "sine.out" }, 0);
+  lipflap(tl, mids("g1"), ST.g1, 0);
+  // 2 (2.45 to 3.9) cutaway: him at the window on the call, hand down, busy laughing at the phone, not hearing her (her line runs on as voice-over).
+  // s3h-busy: his face is at about (820, 670); the push is centred on his face and drifts left
+  gsap.set(P("bkb"), { transformOrigin: "820px 700px" }); set0(P("bkb"), { scale: 1.0, x: 0 });
+  tl.to(P("bkb"), { scale: 1.035, x: -8, duration: 1.45, ease: "none" }, 2.45);
+  // 3 (3.9 to 5.4) back on her, a little closer on her and the box, hopeful: "...kaju katli bhi laayi hoon."
+  gsap.set(P("ckb"), { transformOrigin: "400px 900px" }); set0(P("ckb"), { scale: 1.04, x: -12 });
+  tl.to(P("ckb"), { scale: 1.07, x: -16, duration: 1.5, ease: "sine.inOut" }, 3.9);
+  lipflap(tl, mids("g2"), ST.g2, 3.9);
+  // 4 (5.4 to 6.70, cut when "baad mein!" ends) him again, now on s3h-wave (hand up for his own line); "Mummy, baad mein!" with his hand raised (held still: no cut-out motion, the lip flap and the push carry it)
+  gsap.set(P("dkb"), { transformOrigin: "840px 760px" }); set0(P("dkb"), { scale: 1.035, x: -8 });
+  tl.to(P("dkb"), { scale: 1.065, x: -16, duration: 1.45, ease: "none" }, 5.4);
+  lipflap(tl, mids("w2"), ST.w2, 5.4);
+  // 5 (6.70 to 7.5, 0.8 s: starts right when "baad mein!" ends, 6.70) insert: "Rakh do wahin." (his voice-over from 6.93) Her hands set the box down; it lands at 7.30 (box tap foley, reel 47.43)
+  // whole-panel camera settle: starts 6 px high at 1.02 (20 px headroom above the 1000 px origin), lands at 7.30 with the tap, then eases on
+  gsap.set(P("ekb"), { transformOrigin: "560px 1000px" }); set0(P("ekb"), { scale: 1.02, y: -6 });
+  tl.to(P("ekb"), { scale: 1.03, y: 0, duration: 0.6, ease: "sine.out" }, 6.70);
+  tl.to(P("ekb"), { scale: 1.035, duration: 0.2, ease: "none" }, 7.30);
+  // 6 (7.5 to 8.87) the hold: her hurt face, eyes down, him behind laughing on; a slow push and a faint cool wash as the light cue hands over to the sad cue
+  gsap.set(P("fkb"), { transformOrigin: "430px 640px" }); set0(P("fkb"), { scale: 1.0 });
+  tl.to(P("fkb"), { scale: 1.025, duration: 1.37, ease: "sine.out" }, 7.5);
+  set0(P("cool"), { opacity: 0 });
+  tl.to(P("cool"), { opacity: 0.12, duration: 1.37, ease: "sine.inOut" }, 7.5);
+  tl.set({}, {}, DUR);
+  window.__timelines[SID] = tl;
+})(window.__wideGsap(window.gsap, {"s3-akb":{"p":[1.0193,1.0193,224.4,-481.4],"origin":[632,385],"xy":null},"s3-bkb":{"p":[0.9062,0.9062,692.6,-402.4],"origin":[1440,230],"xy":null},"s3-ckb":{"p":[1.0193,1.0193,224.4,-481.4],"origin":[632,436],"xy":null},"s3-dkb":{"p":[0.8464,0.8464,719.9,-378.1],"origin":[1446,245],"xy":null},"s3-ekb":{"p":[1.3657,1.3657,-167.5,-732.0],"origin":[640,690],"xy":null},"s3-fkb":{"p":[1.1,1.1,27,-358],"origin":[472,330],"xy":null},"s3-cool":{"p":[1.1,1.1,27,-358],"origin":null,"xy":null}}));
+</script>
+</template></body></html>

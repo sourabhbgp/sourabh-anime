@@ -1,0 +1,514 @@
+{
+ "panels": {
+  "assets/img/v9c/s5k-call.png": {
+   "src": "assets/new/w/s5k-call.png",
+   "place": null,
+   "measured": true
+  },
+  "assets/img/v9c/s5k-hurt.png": {
+   "src": "assets/new/w/s5k-hurt.png",
+   "place": null,
+   "measured": true
+  },
+  "assets/img/v9c/hk-grip.png": {
+   "src": "assets/new/w/hk-grip.png",
+   "place": [
+    0.5878,
+    0.5878,
+    969.5,
+    -18.1
+   ],
+   "measured": true
+  },
+  "assets/img/v9c/hk-open.png": {
+   "src": "assets/new/w/hk-open.png",
+   "place": [
+    0.5878,
+    0.5878,
+    969.5,
+    -18.1
+   ],
+   "measured": true
+  },
+  "assets/img/v9c/hk-open-hand.png": {
+   "src": "assets/new/derived/hk-open-hand.png",
+   "place": [
+    0.5878,
+    0.5878,
+    969.5,
+    -18.1
+   ],
+   "measured": true
+  },
+  "assets/img/v9c/hk-floor-empty.png": {
+   "src": "assets/new/w/hk-floor-empty.png",
+   "place": [
+    1.0082,
+    1.0082,
+    741.5,
+    -423.6
+   ],
+   "measured": true
+  },
+  "assets/img/v9c/hk-floor.png": {
+   "src": "assets/new/w/hk-floor.png",
+   "place": [
+    1.0082,
+    1.0082,
+    741.5,
+    -423.6
+   ],
+   "measured": true
+  },
+  "assets/img/v9c/hk-spill.png": {
+   "src": "assets/new/derived/hk-spill.png",
+   "place": [
+    1.0082,
+    1.0082,
+    689.6,
+    -380.7
+   ],
+   "measured": true
+  },
+  "assets/img/v9c/hk-still.png": {
+   "src": "assets/new/w/hk-still.png",
+   "place": null,
+   "measured": true
+  },
+  "assets/img/v8/s5k-call.png": {
+   "src": "assets/new/w/s5k-call.png",
+   "place": [
+    0.9202,
+    0.9202,
+    11.9,
+    -262.3
+   ],
+   "measured": true
+  },
+  "assets/img/v8/s5k-spoon.png": {
+   "src": "assets/new/w/s5k-spoon.png",
+   "place": [
+    0.75,
+    0.75,
+    865.3,
+    -75.9
+   ],
+   "measured": true
+  },
+  "assets/img/v8/s5k-cover.png": {
+   "src": "assets/new/w/s5k-cover.png",
+   "place": [
+    0.8,
+    0.8,
+    1021.9,
+    -205.2
+   ],
+   "measured": true
+  },
+  "assets/img/v8/s5r-hand.png": {
+   "src": "assets/new/w/s5r-hand.png",
+   "place": [
+    0.9,
+    0.9,
+    495.4,
+    -366.2
+   ],
+   "measured": true
+  },
+  "assets/img/v8/s5r-ots-b.png": {
+   "src": "assets/new/w/s5r-ots-b.png",
+   "place": [
+    0.7,
+    0.7,
+    854.0,
+    -115.3
+   ],
+   "measured": true
+  },
+  "assets/img/v8/s5r-angry-b.png": {
+   "src": "assets/new/w/s5r-angry-b.png",
+   "place": [
+    0.8,
+    0.8,
+    815.9,
+    -234.6
+   ],
+   "measured": true
+  },
+  "assets/img/v8/s5r-door.png": {
+   "src": "assets/new/w/s5r-door.png",
+   "place": [
+    0.75,
+    0.75,
+    116.6,
+    -89.1
+   ],
+   "measured": true
+  }
+ },
+ "src": {
+  "assets/img/v9c/hk-spoon.png": "assets/new/derived/hk-spoon.png",
+  "assets/img/v9c/b-frame0-comp.png": "assets/new/derived/b-frame0-comp.png",
+  "assets/img/v9c/b-frame0.png": "assets/new/derived/b-frame0-comp.png",
+  "assets/img/v8/s5r-ots-scr.png": "assets/new/derived/s5r-ots-scr.png",
+  "assets/img/v8/s5r-angry-scr.png": "assets/new/derived/s5r-angry-scr.png",
+  "assets/img/v8/s5r-hand-scr.png": "assets/new/derived/s5r-hand-scr.png",
+  "assets/img/v8/s5r-door-scr.png": "assets/new/derived/s5r-door-scr.png",
+  "assets/img/mouths/s5k-call/mouth0.png": "assets/new/mouths/s5k-call/mouth0.png",
+  "assets/img/mouths/s5k-call/mouth1.png": "assets/new/mouths/s5k-call/mouth1.png",
+  "assets/img/mouths/s5k-call/mouth2.png": "assets/new/mouths/s5k-call/mouth2.png",
+  "assets/img/mouths/s5k-call/mouth3.png": "assets/new/mouths/s5k-call/mouth3.png",
+  "assets/img/mouths/s5r-angry/mouth0.png": "assets/new/mouths/s5r-angry/mouth0.png",
+  "assets/img/mouths/s5r-angry/mouth1.png": "assets/new/mouths/s5r-angry/mouth1.png",
+  "assets/img/mouths/s5r-angry/mouth2.png": "assets/new/mouths/s5r-angry/mouth2.png",
+  "assets/img/mouths/s5r-angry/mouth3.png": "assets/new/mouths/s5r-angry/mouth3.png",
+  "assets/img/mouths/s5r-door/mouth0.png": "assets/new/mouths/s5r-door/mouth0.png",
+  "assets/img/mouths/s5r-door/mouth1.png": "assets/new/mouths/s5r-door/mouth1.png",
+  "assets/img/mouths/s5r-door/mouth2.png": "assets/new/mouths/s5r-door/mouth2.png",
+  "assets/img/mouths/s5r-door/mouth3.png": "assets/new/mouths/s5r-door/mouth3.png"
+ },
+ "scenes": {
+  "hook-c": {
+   "kb": {
+    "akb": {
+     "origin": [
+      578.8,
+      368.6
+     ]
+    },
+    "bkb": {
+     "origin": [
+      578.8,
+      368.6
+     ]
+    },
+    "ckb": {
+     "origin": [
+      1298.4,
+      466.1
+     ]
+    },
+    "dkb": {
+     "origin": [
+      1298.4,
+      466.1
+     ]
+    },
+    "ekb": {
+     "origin": [
+      1169.1,
+      673.4
+     ]
+    },
+    "fkb": {
+     "origin": [
+      1423.9,
+      505.3
+     ]
+    }
+   },
+   "overlays": {
+    "csteam": {
+     "place": [
+      0.5878,
+      0.5878,
+      895.5,
+      -67.1
+     ]
+    },
+    "dsteam": {
+     "place": [
+      0.5878,
+      0.5878,
+      895.5,
+      -67.1
+     ]
+    },
+    "shadow": {
+     "place": [
+      1.0,
+      1.0,
+      668.9,
+      -450.7
+     ]
+    },
+    "scanbox": {
+     "place": [
+      1.77778,
+      0.5625,
+      0,
+      0
+     ]
+    },
+    "mark": {
+     "place": [
+      0.5625,
+      0.5625,
+      20.6,
+      -87.4
+     ]
+    },
+    "dsp": {
+     "place": [
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    "dg1": {
+     "place": [
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    "dg2": {
+     "place": [
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    "esp": {
+     "place": [
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    "eg1": {
+     "place": [
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    "eg2": {
+     "place": [
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    "am": {
+     "place": [
+      0.623,
+      0.623,
+      179.4,
+      -36.4
+     ]
+    }
+   }
+  },
+  "b-s5": {
+   "kb": {
+    "akb": {
+     "origin": [
+      551.2,
+      378.9
+     ]
+    },
+    "ckb": {
+     "origin": [
+      551.2,
+      378.9
+     ]
+    },
+    "bkb": {
+     "origin": [
+      1386.0,
+      570.7
+     ]
+    },
+    "ekb": {
+     "origin": [
+      1386.0,
+      570.7
+     ]
+    },
+    "dkb": {
+     "origin": [
+      1423.9,
+      405.4
+     ]
+    },
+    "fkb": {
+     "origin": [
+      1423.9,
+      405.4
+     ]
+    },
+    "gkb": {
+     "origin": [
+      1225.3,
+      674.1
+     ]
+    },
+    "hkb": {
+     "origin": [
+      1071.4,
+      803.8
+     ]
+    },
+    "jkb": {
+     "origin": [
+      1469.9,
+      834.8
+     ]
+    },
+    "kkb": {
+     "origin": [
+      476.6,
+      300.9
+     ]
+    }
+   },
+   "overlays": {
+    "bkb.o1": {
+     "place": [
+      1.77222,
+      0.5625,
+      2.995,
+      -0.0
+     ]
+    },
+    "ekb.o1": {
+     "place": [
+      1.77222,
+      0.5625,
+      2.995,
+      -0.0
+     ]
+    },
+    "dkb.o1": {
+     "place": [
+      1.77222,
+      0.5625,
+      2.995,
+      -0.0
+     ]
+    },
+    "fkb.o1": {
+     "place": [
+      1.77222,
+      0.5625,
+      2.995,
+      -0.0
+     ]
+    },
+    "hkb.o1": {
+     "place": [
+      1.77569,
+      0.5625,
+      1.119,
+      -0.0
+     ]
+    },
+    "kkb.o1": {
+     "place": [
+      1.77778,
+      0.55363,
+      -0.0,
+      8.515
+     ]
+    },
+    "am": {
+     "place": [
+      0.623,
+      0.623,
+      179.4,
+      -36.4
+     ]
+    },
+    "cm": {
+     "place": [
+      0.623,
+      0.623,
+      179.4,
+      -36.4
+     ]
+    },
+    "dm": {
+     "place": [
+      0.4489,
+      0.4489,
+      1100.8,
+      80.7
+     ]
+    },
+    "fm": {
+     "place": [
+      0.4489,
+      0.4489,
+      1100.8,
+      80.7
+     ]
+    },
+    "km": {
+     "place": [
+      0.464,
+      0.464,
+      257.8,
+      88.1
+     ]
+    }
+   },
+   "fills": {
+    "bgl": {
+     "place": [
+      1.0,
+      1.0,
+      1006.0,
+      -429.3
+     ]
+    },
+    "egl": {
+     "place": [
+      1.0,
+      1.0,
+      1006.0,
+      -429.3
+     ]
+    },
+    "dgl": {
+     "place": [
+      0.8,
+      0.8,
+      944.6,
+      -257.4
+     ]
+    },
+    "fgl": {
+     "place": [
+      0.8,
+      0.8,
+      944.6,
+      -257.4
+     ]
+    },
+    "hgl": {
+     "place": [
+      1.3,
+      1.3,
+      695.3,
+      -1345.5
+     ]
+    },
+    "kgl": {
+     "place": [
+      0.5,
+      0.5,
+      1078.4,
+      113.1
+     ]
+    }
+   }
+  }
+ }
+}

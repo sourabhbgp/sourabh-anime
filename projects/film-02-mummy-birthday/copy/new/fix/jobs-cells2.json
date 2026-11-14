@@ -1,0 +1,24 @@
+{
+ "jobs": [
+  {
+   "id": "s1a-twirl-cell",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/fix/s1a-twirl-face-in.png",
+    "projects/film-02-mummy-birthday/chars/expr-cells/1-delighted.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/film-02-mummy-birthday/copy/new/fix/s1a-twirl-cell-out.png",
+   "prompt": "Image 1 is a close crop of a mother's face from our 2D anime film. Image 2 is her approved expression reference. Keep image 1 EXACTLY (same face, head angle and size, hair, jewellery, clothes, skin, light, background, every position). Change ONLY her eyebrows, eyes and mouth to give the SAME expression as image 2: delighted and proud, showing off her new saree to her son: bright happy smile with lips closed and both corners up evenly, cheeks lifted, eyes wide open and shining, both irises in the picture-LEFT corners of her eyes and a little down, looking at her son's feet at the left edge of the picture. Rules: her eyes stay OPEN with the irises clearly visible (no squinting or closed-crescent eyes), no smirk, no one-sided smile, no coy head tilt, the head angle and position stay exactly as image 1; mouth CLOSED (lips together). A mother of about 38 to 40. Eyes dry, no tears. Keep the sharp clean ink lines of image 1. One square image."
+  },
+  {
+   "id": "s1b-ask-cell",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/fix/s1b-ask-face-in.png",
+    "projects/film-02-mummy-birthday/chars/expr-cells/2-hopeful.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/film-02-mummy-birthday/copy/new/fix/s1b-ask-cell-out.png",
+   "prompt": "Image 1 is a close crop of a mother's face from our 2D anime film. Image 2 is her approved expression reference. Keep image 1 EXACTLY (same face, head angle and size, hair, jewellery, clothes, skin, light, background, every position). Change ONLY her eyebrows, eyes and mouth to give the SAME expression as image 2: hopeful, about to ask her son something: soft hopeful closed-mouth smile with both corners up evenly, brows softly lifted, eyes open, both irises in the picture-LEFT corners and a little down, looking at her son at the left edge of the picture. Rules: her eyes stay OPEN with the irises clearly visible (no squinting or closed-crescent eyes), no smirk, no one-sided smile, no coy head tilt, the head angle and position stay exactly as image 1; mouth CLOSED (lips together). A mother of about 38 to 40. Eyes dry, no tears. Keep the sharp clean ink lines of image 1. One square image."
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+# Audio swap notes
+
+1. **Cuts (30 fps, exact):** posted S2 (Ask Maps) = frames 992 to 1419 (33.067 to 47.300 s, 427 frames; S1 575 and S3 start 1002 from join-b.sh rounding, +417 hook). Checked on frames 991|992 and 1418|1419. Struggle = rough-v2 40.75 to 54.75 s (S2-06 to S2-10, 14.0 s = 420 frames). New film is 7 frames (0.233 s) shorter: every scene after the swap shifts by -7 frames (see timing.json). New length 140.524 s.
+2. **Seam 1 (33.067):** posted goes quiet (about -28 dB bed) just before the Birla line, so the equal-power (qsin) crossfade is 0.4 s ending exactly at 33.067; the struggle's 0.4 s lead-in (film 40.35 to 40.75, music tail only) fades in under it.
+3. **Seam 2 (47.300):** posted is quiet about 0.7 s before "Lo beta"; the struggle's last 0.4 s (film 54.35 to 54.75, about -35 dB, quiet) fades out into posted 46.90 to 47.30. Crossfades are time-neutral: the picture cut and the seam land together.
+4. **Loudness:** struggle measured -18.6 LUFS in the film mix against -14.1 (posted before) and -14.4 (posted after). Gain +5.2 dB plus a soft limiter (limit 0.84) gives -14.3 LUFS, peak -1.2 dBFS (posted peaks -1.8). Posted audio is otherwise untouched.
+5. **Odd:** the struggle has a huge dynamic range (LRA 14 LU: long near-silence, then horn/bell hits), so the +5.2 dB lifts its quiet lane ambience (-35 dB region becomes about -30). The limiter only catches the auto horn peaks.
+6. **Preview:** `copy/render/preview-timing.mp4` has the posted reel centred over a blurred copy, struggle full frame, new audio. Audio is 140.524 s (4215.7 frames), so the encode holds 4215 frames; timing.json counts 4216 picture frames.

@@ -1,0 +1,14 @@
+{
+ "jobs": [
+  {
+   "id": "s5k-call-headpose",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/w/s5k-call.png",
+    "projects/film-02-mummy-birthday/chars/expr-cells/mirrored/2-hopeful.png"
+   ],
+   "aspect": "16:9",
+   "out": "projects/film-02-mummy-birthday/copy/new/fix/s5k-call-headpose.png",
+   "prompt": "Image 1 is a frame of our 2D anime film: a mother at the stove in her kitchen at dusk. Image 2 is a reference for her HEAD POSE only. Keep EVERYTHING in image 1 identical: camera, framing, kitchen, light, her body, shoulders, saree, blouse, arms, hands, ladle, pot, steam, her size and position. Change ONLY her head pose: she turns her head back over her LEFT shoulder toward the kitchen doorway on the picture-LEFT, as in image 2 (face in three-quarter view facing picture-left, nose pointing to the picture-left), CHIN LEVEL (not tilted up, not looking up), eyes level and looking to the picture-left toward the doorway at the height of a person's face. Her face, hair, low bun with no flowers, sindoor, bindi and stud earrings stay hers as in image 1 (ignore the flowers, earrings and saree of image 2: image 2 is only for the head turn). Neutral relaxed face with lips closed. Same style. No text anywhere. One single 16:9 image."
+  }
+ ]
+}

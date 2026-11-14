@@ -1,0 +1,250 @@
+{
+ "scene": "s3",
+ "panels": [
+  {
+   "old": "assets/img/v8/s3h-give.png",
+   "src": "assets/new/w/s3h-give.png",
+   "place": [
+    1.0193,
+    1.0193,
+    224.4,
+    -481.4
+   ],
+   "measured": true
+  },
+  {
+   "old": "assets/img/v8/s3h-busy.png",
+   "src": "assets/new/w/s3h-busy.png",
+   "place": [
+    0.9062,
+    0.9062,
+    692.6,
+    -402.4
+   ],
+   "measured": true
+  },
+  {
+   "old": "assets/img/v8/s3h-wave.png",
+   "src": "assets/new/w/s3h-wave.png",
+   "place": [
+    0.8464,
+    0.8464,
+    719.9,
+    -378.1
+   ],
+   "measured": true
+  },
+  {
+   "old": "assets/img/v8/s3h-hands.png",
+   "src": "assets/new/w/s3h-hands.png",
+   "place": [
+    1.3657,
+    1.3657,
+    -167.5,
+    -732.0
+   ],
+   "measured": true
+  },
+  {
+   "old": "assets/img/v8/s3h-hurt.png",
+   "src": "assets/new/w/s3h-hurt.png",
+   "place": [
+    1.1,
+    1.1,
+    27,
+    -358
+   ],
+   "measured": true
+  }
+ ],
+ "kb": [
+  {
+   "key": "akb",
+   "panel": "assets/img/v8/s3h-give.png",
+   "place": [
+    1.0193,
+    1.0193,
+    224.4,
+    -481.4
+   ],
+   "origin": [
+    632,
+    385
+   ],
+   "xy": null
+  },
+  {
+   "key": "bkb",
+   "panel": "assets/img/v8/s3h-busy.png",
+   "place": [
+    0.9062,
+    0.9062,
+    692.6,
+    -402.4
+   ],
+   "origin": [
+    1440,
+    230
+   ],
+   "xy": null
+  },
+  {
+   "key": "ckb",
+   "panel": "assets/img/v8/s3h-give.png",
+   "place": [
+    1.0193,
+    1.0193,
+    224.4,
+    -481.4
+   ],
+   "origin": [
+    632,
+    436
+   ],
+   "xy": null
+  },
+  {
+   "key": "dkb",
+   "panel": "assets/img/v8/s3h-wave.png",
+   "place": [
+    0.8464,
+    0.8464,
+    719.9,
+    -378.1
+   ],
+   "origin": [
+    1446,
+    245
+   ],
+   "xy": null
+  },
+  {
+   "key": "ekb",
+   "panel": "assets/img/v8/s3h-hands.png",
+   "place": [
+    1.3657,
+    1.3657,
+    -167.5,
+    -732.0
+   ],
+   "origin": [
+    640,
+    690
+   ],
+   "xy": null
+  },
+  {
+   "key": "fkb",
+   "panel": "assets/img/v8/s3h-hurt.png",
+   "place": [
+    1.1,
+    1.1,
+    27,
+    -358
+   ],
+   "origin": [
+    472,
+    330
+   ],
+   "xy": null
+  }
+ ],
+ "overlays": [
+  {
+   "key": "g1m",
+   "what": "mouth set g1m0-3 on s3h-give.png",
+   "default_place": [
+    1.0193,
+    1.0193,
+    224.4,
+    -481.4
+   ],
+   "place": [
+    0.7887,
+    0.7887,
+    357.0,
+    -260.2
+   ],
+   "measured": true
+  },
+  {
+   "key": "g2m",
+   "what": "mouth set g2m0-3 on s3h-give.png",
+   "default_place": [
+    1.0193,
+    1.0193,
+    224.4,
+    -481.4
+   ],
+   "place": [
+    0.7887,
+    0.7887,
+    357.0,
+    -260.2
+   ],
+   "measured": true
+  },
+  {
+   "key": "w2m",
+   "what": "mouth set w2m0-3 on s3h-wave.png",
+   "default_place": [
+    0.8464,
+    0.8464,
+    719.9,
+    -378.1
+   ],
+   "place": [
+    0.7919,
+    0.7919,
+    810.9,
+    -298.8
+   ],
+   "measured": true
+  }
+ ],
+ "fills": [],
+ "assets": [
+  {
+   "old": "assets/img/mouths/s3h-give/mouth0.png",
+   "kind": "mouth",
+   "new": "assets/new/mouths/s3h-give/mouth0.png"
+  },
+  {
+   "old": "assets/img/mouths/s3h-give/mouth1.png",
+   "kind": "mouth",
+   "new": "assets/new/mouths/s3h-give/mouth1.png"
+  },
+  {
+   "old": "assets/img/mouths/s3h-give/mouth2.png",
+   "kind": "mouth",
+   "new": "assets/new/mouths/s3h-give/mouth2.png"
+  },
+  {
+   "old": "assets/img/mouths/s3h-give/mouth3.png",
+   "kind": "mouth",
+   "new": "assets/new/mouths/s3h-give/mouth3.png"
+  },
+  {
+   "old": "assets/img/mouths/s3h-wave/mouth0.png",
+   "kind": "mouth",
+   "new": "assets/new/mouths/s3h-wave/mouth0.png"
+  },
+  {
+   "old": "assets/img/mouths/s3h-wave/mouth1.png",
+   "kind": "mouth",
+   "new": "assets/new/mouths/s3h-wave/mouth1.png"
+  },
+  {
+   "old": "assets/img/mouths/s3h-wave/mouth2.png",
+   "kind": "mouth",
+   "new": "assets/new/mouths/s3h-wave/mouth2.png"
+  },
+  {
+   "old": "assets/img/mouths/s3h-wave/mouth3.png",
+   "kind": "mouth",
+   "new": "assets/new/mouths/s3h-wave/mouth3.png"
+  }
+ ],
+ "notes": [],
+ "duration": 8.87
+}

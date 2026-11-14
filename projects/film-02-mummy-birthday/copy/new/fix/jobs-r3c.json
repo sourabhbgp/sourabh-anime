@@ -1,0 +1,22 @@
+{
+ "jobs": [
+  {
+   "id": "s5k-call-eyes",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/fix/s5k-call-face-mid.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/film-02-mummy-birthday/copy/new/fix/s5k-call-face-out.png",
+   "prompt": "Image 1 is a close crop of a mother's face from our 2D anime film. Keep image 1 EXACTLY, pixel for pixel: face, head angle, hair, mouth and smile, brows, eyelids, lashes, skin, light, background, crop. Change ONLY the irises and pupils inside her two eyes: slide both irises with their pupils and highlights to the far LEFT side of each eye (the picture-left corner), so the eye white shows on the RIGHT side of each iris; she looks to the left edge of the picture, level. Both eyes the same direction. Nothing else changes. One square image."
+  },
+  {
+   "id": "s5r-door-eyes",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/fix/s5r-door-face-mid.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/film-02-mummy-birthday/copy/new/fix/s5r-door-face-out.png",
+   "prompt": "Image 1 is a close crop of a mother's face from our 2D anime film. Keep image 1 EXACTLY, pixel for pixel: face, head angle, hair, mouth and smile, brows, eyelids, lashes, skin, light, background, crop. Change ONLY the irises and pupils inside her two eyes: open her eyes a little more (upper lids slightly higher, still soft and tired) and slide both irises with their pupils to the RIGHT side of each eye (the picture-right corner), level, so the eye white shows on the LEFT side of each iris; she looks to the right edge of the picture, at her son. Both eyes the same direction. The small soft closed smile stays exactly. One square image."
+  }
+ ]
+}

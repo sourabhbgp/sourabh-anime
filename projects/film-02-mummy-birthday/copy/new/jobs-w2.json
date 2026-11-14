@@ -1,0 +1,108 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "s1b-falter",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/w/s1b-ask.png",
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-E.png",
+    "projects/film-02-mummy-birthday/chars/mummy-face-D2.png",
+    "projects/film-02-mummy-birthday/chars/lead-sheet-C.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/new/w/s1b-falter.png",
+   "prompt": "Keep EVERYTHING identical to image 1 (room, framing, body, clothes, light). Change ONLY her face: her smile fading, lips closed, eyes still on him, a little hurt (not crying). Same 16:9 frame, same scale. Same style. No text anywhere."
+  },
+  {
+   "id": "s1b-odd",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/w/s1b-ask.png",
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-E.png",
+    "projects/film-02-mummy-birthday/chars/mummy-face-D2.png",
+    "projects/film-02-mummy-birthday/chars/lead-sheet-C.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/new/w/s1b-odd.png",
+   "prompt": "Keep EVERYTHING identical to image 1. Change ONLY her face: smile gone, lips pressed, mouth corners down, one eyebrow up, a little let down, eyes still LEFT and DOWN on him. Same 16:9 frame, same scale. Same style. No text anywhere."
+  },
+  {
+   "id": "s3h-busy",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/w/s3h-wave.png",
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-E.png",
+    "projects/film-02-mummy-birthday/chars/mummy-face-D2.png",
+    "projects/film-02-mummy-birthday/chars/lead-sheet-C.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/new/w/s3h-busy.png",
+   "prompt": "Keep EVERYTHING identical to image 1 except him: his waving hand comes down, eyes on his phone, a closed careless grin. Same 16:9 frame, same scale. Same style. No text anywhere."
+  },
+  {
+   "id": "s5k-hurt",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/w/s5k-call.png",
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-evening-d.png",
+    "projects/film-02-mummy-birthday/chars/mummy-face-D2.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/new/w/s5k-hurt.png",
+   "prompt": "Keep EVERYTHING identical to image 1. Change ONLY her face: the smile drained, hurt, eyes lowered, lips closed. No blush, no tears. Same 16:9 frame, same scale. Same style. No text anywhere."
+  },
+  {
+   "id": "s5k-spoon",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/w/hk-still.png",
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-evening-d.png",
+    "projects/film-02-mummy-birthday/chars/mummy-face-D2.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/new/w/s5k-spoon.png",
+   "prompt": "Keep EVERYTHING identical to image 1 (camera, doorframe, kitchen, light) except her: she stands at the stove with her back to us, head up, stirring the pot with a steel ladle in her right hand. Same 16:9 frame, same scale. Same style. No text anywhere."
+  },
+  {
+   "id": "hk-open",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/w/hk-grip.png",
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-evening-d.png",
+    "projects/film-02-mummy-birthday/chars/mummy-face-D2.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/new/w/hk-open.png",
+   "prompt": "Keep EVERYTHING identical to image 1 except: her hand has opened and let go; the ladle is gone from her hand (fingers spread, just released). Same 16:9 frame, same scale. Same style. No text anywhere."
+  },
+  {
+   "id": "hk-floor-empty",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/w/hk-floor.png",
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-evening-d.png",
+    "projects/film-02-mummy-birthday/chars/mummy-face-D2.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/new/w/hk-floor-empty.png",
+   "prompt": "Keep EVERYTHING identical to image 1 except: remove the ladle and the spilled kheer; clean tiles. Same 16:9 frame, same scale. Same style. No text anywhere."
+  },
+  {
+   "id": "s6a-dark",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/w/s6a-bed-sad.png",
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-night-d.png",
+    "projects/film-02-mummy-birthday/chars/mummy-face-D2.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/new/w/s6a-dark.png",
+   "prompt": "Keep EVERYTHING identical to image 1 except: the phone is off and lowered, her eyes closed, the room darker. Same 16:9 frame, same scale. Same style. No text anywhere."
+  },
+  {
+   "id": "s7a-freeze",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/w/s7a-game-b.png",
+    "projects/film-02-mummy-birthday/chars/lead-sheet-C.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/new/w/s7a-freeze.png",
+   "prompt": "Keep EVERYTHING identical to image 1 (camera, room, desk, light) except him: eyes wide, frozen, both hands sliding the headphones down to his neck, sitting up. Same 16:9 frame, same scale. Same style. No text anywhere."
+  },
+  {
+   "id": "s7b-cover-lifted",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/w/s7b-cover-closed.png",
+    "projects/film-02-mummy-birthday/chars/lead-sheet-C.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/new/w/s7b-cover-lifted.png",
+   "prompt": "Keep EVERYTHING identical to image 1 except: his hands lift the dome up and back, revealing a bowl of kheer and two kaju katli on the thali. Same 16:9 frame, same scale. Same style. No text anywhere."
+  }
+ ]
+}

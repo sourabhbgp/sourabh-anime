@@ -1,0 +1,13 @@
+{
+ "jobs": [
+  {
+   "id": "s7a-freeze-brows",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/fix/s7a-freeze-face-in.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/film-02-mummy-birthday/copy/new/fix/s7a-freeze-face-out.png",
+   "prompt": "Image 1 is a close crop of a young man's face from our 2D anime film (spiky black hair, yellow LEFT eye, brown RIGHT eye). Keep image 1 EXACTLY: face, head angle, hair, eyes, irises, mouth, hands, headphones, light, line style, every position. Change ONLY his eyebrows: both eyebrows RAISED high and arched, the inner ends lifted UP (not pulled down or together), so the face reads frozen SHOCK, not anger. Eyes stay wide, mouth stays slightly open. One square image."
+  }
+ ]
+}

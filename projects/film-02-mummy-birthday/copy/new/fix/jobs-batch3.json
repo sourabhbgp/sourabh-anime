@@ -1,0 +1,34 @@
+{
+ "jobs": [
+  {
+   "id": "hk-still-blouse",
+   "refs": [
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-evening-d.png",
+    "projects/film-02-mummy-birthday/copy/new/w/hk-still.png"
+   ],
+   "aspect": "16:9",
+   "out": "projects/film-02-mummy-birthday/copy/new/fix/hk-still-blouse.png",
+   "prompt": "Image 2 is a frame of our 2D anime film. Edit image 2 and change ONLY her blouse: it must be the DEEP MAROON blouse of the woman in image 1 (her character sheet): solid deep maroon (dark red-brown) blouse with short sleeves ending just above the elbow, the back of the blouse maroon. Her saree and pallu stay the same sage green with the thin maroon border exactly as in image 2. Keep EVERYTHING else in image 2 pixel-identical: her pose, hair bun, arms, bangles, hands, the kitchen, light, camera and framing. Same cel-shaded style. No text. One single 16:9 image."
+  },
+  {
+   "id": "s5k-spoon-blouse",
+   "refs": [
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-evening-d.png",
+    "projects/film-02-mummy-birthday/copy/new/w/s5k-spoon.png"
+   ],
+   "aspect": "16:9",
+   "out": "projects/film-02-mummy-birthday/copy/new/fix/s5k-spoon-blouse.png",
+   "prompt": "Image 2 is a frame of our 2D anime film. Edit image 2 and change ONLY her blouse: it must be the DEEP MAROON blouse of the woman in image 1 (her character sheet): solid deep maroon (dark red-brown) blouse with short sleeves ending just above the elbow, the back of the blouse maroon. Her saree and pallu stay the same sage green with the thin maroon border exactly as in image 2. Keep EVERYTHING else in image 2 pixel-identical: her pose, hair bun, arms, bangles, hands, the kitchen, light, camera and framing. Same cel-shaded style. No text. One single 16:9 image."
+  },
+  {
+   "id": "s7a-freeze-v2",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/w/s7a-game-b.png",
+    "projects/film-02-mummy-birthday/chars/lead-sheet-C.png"
+   ],
+   "aspect": "16:9",
+   "out": "projects/film-02-mummy-birthday/copy/new/fix/s7a-freeze-v2.png",
+   "prompt": "Image 1 is a frame of our 2D anime film. Keep EVERYTHING identical to image 1 (camera, room, desk, covered steel plate, monitor, light, chair) except his pose and face: he has just heard something and FROZE: sitting up straight on the chair, both hands sliding the black over-ear headphones down off his ears to his neck, eyes wide and still, looking toward the open bedroom door behind him on the picture-LEFT (head turned a little to the left), mouth closed, no smile. He is still exactly the young man of image 2 (the character sheet): HIM (exactly the young man in image 1, the character sheet): about 19, average build (not muscular, not skinny), warm brown skin, SPIKY black hair in sharp separate pointed tufts sticking out (NOT curly, NOT wavy, NOT soft), yellow LEFT eye and brown RIGHT eye, navy blue t-shirt with a mustard-yellow round collar and mustard sleeve cuffs, plain BLACK knee-length SHORTS (no track pants, no trousers, no grey), bare legs from the knee down, BAREFOOT (no slippers). Same 16:9 frame, same scale and position on the chair. Same style. No text anywhere; screen blank and plain."
+  }
+ ]
+}

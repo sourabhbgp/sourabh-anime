@@ -1,0 +1,188 @@
+<!doctype html>
+<html><head><meta charset="UTF-8" /></head><body>
+<template><!-- PHONES patched -->
+<style>
+@font-face { font-family: "Baloo 2"; font-weight: 800; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); }
+@font-face { font-family: "Baloo 2"; font-weight: 600; src: url("assets/fonts/baloo2-latin-600.woff2") format("woff2"); }
+[id="s4-root"] { position: absolute; inset: 0; overflow: hidden; }
+.stage { position: absolute; inset: 0; overflow: hidden; background: #1E140E; }
+.shot { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden; }
+.kb { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+.kb img.panel, img.panel { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; object-fit: cover; display: block; }
+.shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,10,4,.22) 0%, rgba(20,10,4,0) 14%, rgba(20,10,4,0) 78%, rgba(20,10,4,.26) 100%); }
+.ui { font-family: "Baloo 2", sans-serif; color: #2B2340; }
+/* our own lock screen (856 x 1680): plain soft wallpaper, time, notification cards */
+.lock { position: absolute; left: 0; top: 0; width: 856px; height: 1680px; overflow: hidden;
+  background: radial-gradient(circle at 22% 18%, #F4B6A6 0%, rgba(244,182,166,0) 46%), radial-gradient(circle at 82% 42%, #B8A5DD 0%, rgba(184,165,221,0) 52%),
+              radial-gradient(circle at 30% 86%, #F0C68E 0%, rgba(240,198,142,0) 50%), radial-gradient(circle at 78% 92%, #D99BB8 0%, rgba(217,155,184,0) 45%), #CDB8D3; }
+.lock .lk { position: absolute; left: 50%; top: 70px; width: 40px; height: 52px; margin-left: -20px; }
+.lock .tm { position: absolute; left: 0; right: 0; top: 128px; text-align: center; font-weight: 600; font-size: 176px; line-height: 1; color: #FFFFFF; text-shadow: 0 4px 18px rgba(80,40,70,.25); }
+.card { position: absolute; left: 40px; width: 776px; height: 190px; border-radius: 42px; background: rgba(255,255,255,.90); box-shadow: 0 10px 30px rgba(70,40,70,.18); }
+.card .av { position: absolute; left: 28px; top: 30px; width: 92px; height: 92px; border-radius: 50%; color: #fff; font-weight: 800; font-size: 50px; line-height: 104px; text-align: center; }
+.card .nm { position: absolute; left: 144px; top: 24px; font-weight: 800; font-size: 40px; line-height: 1.1; color: #2B2340; }
+.card .ab { position: absolute; right: 32px; top: 30px; font-weight: 600; font-size: 32px; line-height: 1.1; color: #8C8398; }
+.card .tx { position: absolute; left: 144px; top: 86px; font-weight: 600; font-size: 46px; line-height: 1.15; color: #2B2340; white-space: nowrap; }
+.off { position: absolute; left: 0; top: 0; width: 856px; height: 1680px; background: linear-gradient(160deg, #1B1A22 0%, #121118 55%, #18171F 100%); }
+.off i { position: absolute; left: -200px; top: 0; width: 520px; height: 1900px; background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.06), rgba(255,255,255,0)); transform: rotate(18deg); }
+/* full-frame phone */
+.fs-bg { position: absolute; left: -40px; top: -40px; width: 2000px; height: 1160px; object-fit: cover; filter: blur(22px) brightness(.72) saturate(1.05); }
+.fs-ph { position: absolute; left: 92px; top: 150px; width: 896px; height: 1720px; border-radius: 86px; background: #1F1B24; box-shadow: 0 30px 70px rgba(20,8,2,.55); }
+.fs-scr { position: absolute; left: 20px; top: 20px; width: 856px; height: 1680px; border-radius: 68px; overflow: hidden; }
+.fs-notch { position: absolute; left: 50%; top: 22px; width: 150px; height: 34px; margin-left: -75px; border-radius: 17px; background: #1F1B24; }
+/* the same lock screen warped onto the phone in the over-the-shoulder art (oversized; the front layer masks it) */
+.scr { position: absolute; left: 0; top: 0; width: 856px; height: 1680px; overflow: hidden; transform-origin: 0 0;
+  transform: matrix3d(0.21976399,-0.06147464,0,-0.00009613,-0.11904092,0.18478173,0,-0.00007156,0,0,1,0,585.844,990.844,0,1); }
+.mote { position: absolute; width: 9px; height: 9px; border-radius: 50%; background: rgba(255,226,180,.85); box-shadow: 0 0 10px 4px rgba(255,210,150,.45); }
+
+/* PHONES: drawn close plates, UI warped onto the blank screen (4-corner quad), fingers in front (front layer) */
+.phui { position: absolute; left: 0; top: 0; transform-origin: 0 0; overflow: hidden; font-family: "Baloo 2", sans-serif; }
+.phsheen { position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(118deg, rgba(255,255,255,0) 28%, rgba(255,255,255,.11) 38%, rgba(255,255,255,0) 50%),
+              linear-gradient(180deg, rgba(255,255,255,.07) 0%, rgba(255,255,255,0) 26%); }
+.ph4 { position: absolute; inset: 0;
+  background: radial-gradient(circle at 22% 18%, #F4B6A6 0%, rgba(244,182,166,0) 46%), radial-gradient(circle at 82% 42%, #B8A5DD 0%, rgba(184,165,221,0) 52%),
+              radial-gradient(circle at 30% 86%, #F0C68E 0%, rgba(240,198,142,0) 50%), radial-gradient(circle at 78% 92%, #D99BB8 0%, rgba(217,155,184,0) 45%), #CDB8D3; }
+.ph4 .plk { position: absolute; left: 50%; top: 34px; width: 22px; height: 29px; margin-left: -11px; }
+.ph4 .ptime { position: absolute; left: 0; right: 0; top: 64px; text-align: center; font-weight: 600; font-size: 100px; line-height: 1; color: #FFFFFF; text-shadow: 0 3px 12px rgba(80,40,70,.25); }
+.pcard4 { position: absolute; left: 14px; width: 342px; height: 152px; border-radius: 30px; background: rgba(255,255,255,.93); box-shadow: 0 6px 18px rgba(70,40,70,.18); color: #2B2340; }
+.pcard4 .pav4 { position: absolute; left: 16px; top: 16px; width: 44px; height: 44px; border-radius: 50%; color: #fff; font-weight: 800; font-size: 26px; line-height: 50px; text-align: center; }
+.pcard4 .pnm4 { position: absolute; left: 72px; top: 15px; font-weight: 800; font-size: 30px; line-height: 48px; }
+.pcard4 .pab4 { position: absolute; right: 20px; top: 26px; font-weight: 600; font-size: 22px; line-height: 1; color: #8C8398; }
+.pcard4 .ptx4 { position: absolute; left: 18px; right: 12px; top: 66px; font-weight: 600; font-size: 38px; line-height: 40px; }
+.ph6 { position: absolute; inset: 0; overflow: hidden; background: linear-gradient(180deg, #D9B285 0%, #DDB488 100%); }
+.ph6 img { position: absolute; display: block; }
+.ph6 .ptint { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(30,20,40,.30) 0%, rgba(30,20,40,0) 24%); }
+.ph6 .plk { position: absolute; left: 50%; top: 30px; width: 20px; height: 26px; margin-left: -10px; }
+.ph6 .ptime { position: absolute; left: 0; right: 0; top: 58px; text-align: center; font-weight: 600; font-size: 84px; line-height: 1; color: #FFFFFF; text-shadow: 0 3px 14px rgba(40,20,40,.45); }
+.phoff { position: absolute; inset: 0; background: linear-gradient(160deg, #15141B 0%, #0D0C12 55%, #121118 100%); }
+</style>
+<div id="s4-root" data-composition-id="s4" data-width="1920" data-height="1080">
+<div class="stage">
+
+<!-- 1. full-frame: her phone, the wishes arrive one by one -->
+<div class="shot" id="s4-fs"><div class="kb" id="s4-fskb">
+  <img class="panel" src="assets/new/w/phone-s4.png" alt="" />
+  <div class="phui" style="width:370px;height:760px;transform:matrix3d(0.816818597,0.123742342,0,-7.65976195e-05,-0.23324966,0.865369522,0,-1.93972379e-05,0,0,1,0,596.85583,154.063867,0,1)"><div class="ph4"><svg class="plk" viewBox="0 0 40 52"><rect x="4" y="22" width="32" height="26" rx="6" fill="#fff"/><path d="M11 22 V15 A9 9 0 0 1 29 15 V22" stroke="#fff" stroke-width="5" fill="none"/></svg><div class="ptime">12:10</div><div class="pcard4" id="s4-fc0" style="top:200px"><div class="pav4" style="background:#0E8C8C">N</div><div class="pnm4">Neha</div><div class="pab4">abhi</div><div class="ptx4">Happy birthday Mummy!</div></div><div class="pcard4" id="s4-fc1" style="top:366px"><div class="pav4" style="background:#E2457A">M</div><div class="pnm4">Mausi</div><div class="pab4">abhi</div><div class="ptx4">Janamdin mubarak ho didi</div></div><div class="pcard4" id="s4-fc2" style="top:532px"><div class="pav4" style="background:#F28C28">P</div><div class="pnm4">Padosan</div><div class="pab4">abhi</div><div class="ptx4">Happy birthday bhabhi ji</div></div></div><div class="phsheen"></div></div>
+  <img class="panel" src="assets/new/derived/phones/phone-s4-front.png" alt="" />
+</div></div>
+
+<!-- 2. (long version only) she smiles down at the wishes -->
+<div class="shot" id="s4-look" style="opacity:0"><div class="kb" id="s4-lookkb"><img class="panel" src="assets/new/w/s4i-look.png" alt="" /><img class="panel" src="assets/new/derived/s4i-look-box.png" alt="" />
+  <div id="s4-lglow" style="position:absolute;inset:0;mix-blend-mode:screen;opacity:0;background:radial-gradient(ellipse 389.895px 354.45px at 529.2475px 464.52px, rgba(255,205,130,.85) 0%, rgba(255,190,110,.35) 45%, rgba(255,180,100,0) 100%), radial-gradient(ellipse 236.3px 271.745px at 549.333px 299.11px, rgba(255,200,140,.4) 0%, rgba(255,190,120,0) 100%)"></div></div></div>
+
+<!-- 3. over her shoulder: the wishes on her phone, she looks up at him, back to her, laughing on his call; click, screen off -->
+<div class="shot" id="s4-ots" style="opacity:0"><div class="kb" id="s4-otskb">
+  <img class="panel" src="assets/new/w/s4i-ots.png" alt="" />
+  <div class="phui" style="width:370px;height:760px;transform:matrix3d(0.510684448,0.135446383,0,0.000107159902,-0.204302145,0.387621137,0,-9.7827542e-05,0,0,1,0,665.839041,569.303138,0,1)"><div class="ph4"><svg class="plk" viewBox="0 0 40 52"><rect x="4" y="22" width="32" height="26" rx="6" fill="#fff"/><path d="M11 22 V15 A9 9 0 0 1 29 15 V22" stroke="#fff" stroke-width="5" fill="none"/></svg><div class="ptime">12:10</div><div class="pcard4" style="top:200px"><div class="pav4" style="background:#0E8C8C">N</div><div class="pnm4">Neha</div><div class="pab4">abhi</div><div class="ptx4">Happy birthday Mummy!</div></div><div class="pcard4" style="top:366px"><div class="pav4" style="background:#E2457A">M</div><div class="pnm4">Mausi</div><div class="pab4">abhi</div><div class="ptx4">Janamdin mubarak ho didi</div></div><div class="pcard4" style="top:532px"><div class="pav4" style="background:#F28C28">P</div><div class="pnm4">Padosan</div><div class="pab4">abhi</div><div class="ptx4">Happy birthday bhabhi ji</div></div></div><div class="phoff" id="s4-off"></div><div class="phsheen"></div></div>
+  <img class="panel" src="assets/new/derived/phones/s4i-ots-front.png" alt="" />
+  <img class="panel" src="assets/new/derived/s4i-ots-box.png" alt="" />
+</div><div id="s4-cool" style="position:absolute;inset:0;background:rgba(40,48,80,.14)"></div></div>
+
+<!-- 4. pillow: the table, the box unopened, the gajra wilting; afternoon turns to evening -->
+<div class="shot" id="s4-pil" style="opacity:0"><div class="kb" id="s4-pilkb">
+  <img class="panel" src="assets/new/w/s4i-pillow.png" alt="" />
+  <img class="panel" id="s4-pdim" src="assets/new/w/s4i-pillow.png" alt="" style="filter:saturate(.72) brightness(.82) contrast(1.04)" />
+  <div class="wol" data-wol="m0" style="position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;transform:matrix(0.9,0,0,0.9,620,5);pointer-events:none"><div class="mote" id="s4-m0" style="left:700px;top:380px"></div></div><div class="wol" data-wol="m1" style="position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;transform:matrix(0.9,0,0,0.9,620,5);pointer-events:none"><div class="mote" id="s4-m1" style="left:820px;top:250px;width:7px;height:7px"></div></div>
+  <div class="wol" data-wol="m2" style="position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;transform:matrix(0.9,0,0,0.9,620,5);pointer-events:none"><div class="mote" id="s4-m2" style="left:905px;top:520px"></div></div><div class="wol" data-wol="m3" style="position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;transform:matrix(0.9,0,0,0.9,620,5);pointer-events:none"><div class="mote" id="s4-m3" style="left:760px;top:640px;width:6px;height:6px"></div></div>
+  <div class="wol" data-wol="m4" style="position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;transform:matrix(0.9,0,0,0.9,620,5);pointer-events:none"><div class="mote" id="s4-m4" style="left:985px;top:330px;width:7px;height:7px"></div></div>
+</div>
+  <div id="s4-dusk" style="position:absolute;inset:0;mix-blend-mode:multiply;background:linear-gradient(205deg, rgba(255,255,255,0) 0%, rgba(150,150,200,.25) 35%, rgba(52,60,128,.62) 100%)"></div>
+  <div id="s4-sun" style="position:absolute;inset:0;mix-blend-mode:overlay;background:radial-gradient(circle 608px at 230px 120px, rgba(255,128,30,.75) 0%, rgba(255,128,30,0) 72%)"></div>
+  <div id="s4-vig" style="position:absolute;inset:0;background:radial-gradient(ellipse 1351.1111px 646.875px at 50% 56%, rgba(12,10,26,0) 55%, rgba(12,10,26,.5) 100%)"></div>
+</div>
+
+<div class="shade"></div>
+</div></div>
+<script>
+window.__timelines = window.__timelines || {};
+window.__wideGsap = window.__wideGsap || function (g, C) {
+  // 16:9 stage shim (copy/tools/to_wide.py): on frame elements, map transformOrigin px and scale x/y drifts.
+  const L = (window.__wideLog = window.__wideLog || []);
+  const cf = (e) => e && e.id && C[e.id];
+  const fix = (e, v) => {
+    const c = cf(e); if (!c || !v || typeof v !== "object" || Array.isArray(v)) return v;
+    const o = Object.assign({}, v);
+    if (typeof o.transformOrigin === "string") {
+      const m = o.transformOrigin.match(/^\s*(-?[\d.]+)px\s+(-?[\d.]+)px\s*$/);
+      if (m) { const a = +m[1], b = +m[2]; const n = c.origin || [c.p[0] * a + c.p[2], c.p[1] * b + c.p[3]];
+        o.transformOrigin = n[0] + "px " + n[1] + "px"; L.push({ id: e.id, k: "origin", old: [a, b], now: n, set: !!c.origin }); }
+      else L.push({ id: e.id, k: "origin%", old: o.transformOrigin });
+    }
+    ["x", "y"].forEach((k, i) => { if (typeof o[k] === "number" && o[k] !== 0) { const f = c.xy ? c.xy[i] : c.p[i];
+      L.push({ id: e.id, k: k, old: o[k], now: o[k] * f, set: !!c.xy }); o[k] = o[k] * f; } });
+    return o;
+  };
+  const run = (fn, t, vs) => {
+    const arr = Array.isArray(t) ? t : [t];
+    if (arr.length > 1 && arr.some(cf)) { let r; arr.forEach((e) => { r = fn(e, vs.map((v) => fix(e, v))); }); return r; }
+    return fn(t, vs.map((v) => fix(arr[0], v)));
+  };
+  const W = Object.create(g);
+  W.set = (t, v) => run((e, [w]) => g.set(e, w), t, [v]);
+  W.timeline = (...a) => {
+    const tl = g.timeline(...a);
+    const to = tl.to.bind(tl), set = tl.set.bind(tl), from = tl.from.bind(tl), ft = tl.fromTo.bind(tl);
+    tl.to = (t, v, p) => run((e, [w]) => to(e, w, p), t, [v]);
+    tl.set = (t, v, p) => run((e, [w]) => set(e, w, p), t, [v]);
+    tl.from = (t, v, p) => run((e, [w]) => from(e, w, p), t, [v]);
+    tl.fromTo = (t, a1, b1, p) => run((e, [w1, w2]) => ft(e, w1, w2, p), t, [a1, b1]);
+    return tl;
+  };
+  return W;
+};
+(function (gsap) {
+  // All shot times live here. LONG = true (in use, 2026-10-02): the paced 12.0 s version, reel 49.0 to 61.0. LONG = false is the old 6.0 s cut (drops the "she smiles reading" panel).
+  const LONG = true;
+  const T = LONG
+    ? { dur: 12.0, cards: [0.3, 1.4, 2.5], look: [3.0, 5.0], ots: 5.0, click: 6.9, pil: 7.4, grade: [7.9, 9.4] }
+    : { dur: 6.0, cards: [0.25, 0.95, 1.65], look: null, ots: 2.4, click: 3.85, pil: 4.1, grade: [4.4, 5.9] };
+  const SID = "s4", DUR = T.dur, DIS = 0.5;
+  const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+  const tl = gsap.timeline({ paused: true });
+  const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+
+  // ---- cuts: hard cut fs -> (look) -> ots; soft dissolve ots -> pillow ----
+  set0(P("fs"), { opacity: 1 }); set0(P("look"), { opacity: 0 }); set0(P("ots"), { opacity: 0 }); set0(P("pil"), { opacity: 0 });
+  const fsEnd = T.look ? T.look[0] : T.ots;
+  if (T.look) { tl.set(P("fs"), { opacity: 0 }, T.look[0]); tl.set(P("look"), { opacity: 1 }, T.look[0]); tl.set(P("look"), { opacity: 0 }, T.look[1]); }
+  tl.set(P("fs"), { opacity: 0 }, T.ots); tl.set(P("ots"), { opacity: 1 }, T.ots);
+  tl.to(P("pil"), { opacity: 1, duration: DIS, ease: "sine.inOut" }, T.pil);
+  tl.set(P("ots"), { opacity: 0 }, T.pil + DIS);
+
+  // ---- 1. full-frame phone: slow push, the wishes slide in softly (no bounce) ----
+  gsap.set(P("fskb"), { transformOrigin: "540px 760px" }); set0(P("fskb"), { scale: 1.0, y: 0 });
+  tl.to(P("fskb"), { scale: 1.03, y: -10, duration: fsEnd, ease: "sine.inOut" }, 0);
+  T.cards.forEach((t, i) => { set0(P("fc" + i), { opacity: 0, y: 36 }); tl.to(P("fc" + i), { opacity: 1, y: 0, duration: 0.5, ease: "sine.out" }, t); });
+
+  // ---- 2. (long) she smiles at the phone: slow push on her ----
+  set0(P("lookkb"), { scale: 1.0 });
+  if (T.look) { gsap.set(P("lookkb"), { transformOrigin: "580px 715px" }); tl.to(P("lookkb"), { scale: 1.10, duration: T.look[1] - T.look[0], ease: "sine.inOut" }, T.look[0]);
+    set0(P("lglow"), { opacity: 0 }); tl.to(P("lglow"), { opacity: 0.7, duration: 0.7, ease: "sine.inOut" }, T.look[0] + 0.1); }
+
+  // ---- 3. over the shoulder: the frame lifts slowly from her phone to him (her look up), click, screen off ----
+  const otsLen = T.pil + DIS - T.ots;
+  gsap.set(P("otskb"), { transformOrigin: "540px 960px" }); set0(P("otskb"), { scale: 1.07, y: -58 });
+  tl.to(P("otskb"), { scale: 1.04, y: 34, duration: otsLen, ease: "sine.inOut" }, T.ots);
+  // (no head bob on his laugh: a moving cut-out of the still shook the room; the slow lift carries the shot)
+  // the hurt: a faint cool wash comes in as she looks up
+  set0(P("cool"), { opacity: 0 }); tl.to(P("cool"), { opacity: 1, duration: 1.0, ease: "sine.inOut" }, T.click - 0.7);
+  set0(P("off"), { opacity: 0 }); tl.to(P("off"), { opacity: 1, duration: 0.12, ease: "none" }, T.click);
+
+  // ---- 4. pillow: slow push on the box and the gajra; the light goes from afternoon to evening ----
+  gsap.set(P("pilkb"), { transformOrigin: "644px 1150px" }); set0(P("pilkb"), { scale: 1.0 });
+  tl.to(P("pilkb"), { scale: 1.035, duration: DUR - T.pil, ease: "sine.inOut" }, T.pil);
+  const gl = T.grade[1] - T.grade[0];
+  ["pdim", "dusk", "vig"].forEach((n) => { set0(P(n), { opacity: 0 }); tl.to(P(n), { opacity: 1, duration: gl, ease: "sine.inOut" }, T.grade[0]); });
+  set0(P("sun"), { opacity: 0.15 }); tl.to(P("sun"), { opacity: 1, duration: gl, ease: "sine.inOut" }, T.grade[0]);
+  // dust motes drifting in the window light (the one small movement in the hold)
+  [[0, -46, -14], [1, -38, 10], [2, -52, -8], [3, -30, 12], [4, -44, -16]].forEach(([i, dy, dx]) => {
+    set0(P("m" + i), { opacity: 0, x: 0, y: 0 });
+    tl.to(P("m" + i), { opacity: 0.8, duration: 0.8, ease: "sine.inOut" }, T.pil + 0.2 + i * 0.15);
+    tl.to(P("m" + i), { x: dx, y: dy, duration: DUR - T.pil, ease: "none" }, T.pil);
+  });
+
+  tl.set({}, {}, DUR);
+  window.__timelines[SID] = tl;
+})(window.__wideGsap(window.gsap, {"s4-fskb":{"p":[0.5625,0.5625,656.25,0.0],"origin":[675.6,439.6],"xy":null},"s4-lookkb":{"p":[1.1815,1.1815,-138.3,-575.2],"origin":[519,301],"xy":null},"s4-lglow":{"p":[1.1815,1.1815,-138.3,-575.2],"origin":null,"xy":null},"s4-otskb":{"p":[1.3539,1.3539,62.5,-621.6],"origin":[960,540],"xy":[0,0.55]},"s4-cool":{"p":[1.3539,1.3539,62.5,-621.6],"origin":null,"xy":null},"s4-pilkb":{"p":[0.7224,0.7224,1066.8,-120.9],"origin":[1500,700],"xy":null},"s4-pdim":{"p":[0.7224,0.7224,1066.8,-120.9],"origin":null,"xy":null},"s4-dusk":{"p":[0.7224,0.7224,1066.8,-120.9],"origin":null,"xy":null},"s4-sun":{"p":[0.8,0.8,-538,-64],"origin":null,"xy":null},"s4-vig":{"p":[0.7224,0.7224,1066.8,-120.9],"origin":null,"xy":null}}));
+</script>
+</template></body></html>
