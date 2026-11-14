@@ -1,0 +1,31 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "T4c-1",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/thumb/raw/T4b-1.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/thumb/raw/T4c-1.png",
+   "prompt": "Edit image 1. Keep EVERYTHING identical: his face, regret expression, eyes, hand gripping his hair, headphones, navy ringer tee, his size and place, and the background. REMOVE the wooden desk/table in the foreground completely: instead his body simply continues down to the bottom edge of the frame (his chest and torso in the navy tee with mustard cuffs, his other arm relaxed), as a clean chest-up portrait with nothing in front of him. No text anywhere."
+  },
+  {
+   "id": "T4c-2",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/thumb/raw/T4b-2.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/thumb/raw/T4c-2.png",
+   "prompt": "Edit image 1. Keep EVERYTHING identical: his face, regret expression, eyes, hand gripping his hair, headphones, navy ringer tee, his size and place, and the background. REMOVE the wooden desk/table in the foreground completely: instead his body simply continues down to the bottom edge of the frame (his chest and torso in the navy tee with mustard cuffs, his other arm relaxed), as a clean chest-up portrait with nothing in front of him. No text anywhere."
+  },
+  {
+   "id": "T4c-3",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/thumb/raw/T4b-3.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/thumb/raw/T4c-3.png",
+   "prompt": "Edit image 1. Keep EVERYTHING identical: his face, regret expression, eyes, hand gripping his hair, headphones, navy ringer tee, his size and place, and the background. REMOVE the wooden desk/table in the foreground completely: instead his body simply continues down to the bottom edge of the frame (his chest and torso in the navy tee with mustard cuffs, his other arm relaxed), as a clean chest-up portrait with nothing in front of him. No text anywhere."
+  }
+ ]
+}

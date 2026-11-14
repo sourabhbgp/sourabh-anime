@@ -1,0 +1,34 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "T4b-1",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/thumb/raw/T4.png",
+    "projects/film-02-mummy-birthday/chars/lead-sheet-C.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/thumb/raw/T4b-1.png",
+   "prompt": "Edit image 1. Keep HIM exactly identical: same face, same regret expression, same eyes (yellow left, brown right), same hand gripping his spiky hair, same headphones round his neck, same navy ringer tee, same size and place in the frame. REMOVE the thali, the kheer bowl and the kaju katli sweets completely: the desk in front of him is clear (just warm wood catching the lamp light). New background: his dark bedroom at night, a tall window behind him with deep blue moonlight and soft city bokeh lights, a warm desk lamp glow on one side, gentle rim light on his hair, strong cinematic depth (background soft and out of focus). Keep the empty space at the upper left for title text. Clean cel-shaded 2D anime style. No text anywhere."
+  },
+  {
+   "id": "T4b-2",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/thumb/raw/T4.png",
+    "projects/film-02-mummy-birthday/chars/lead-sheet-C.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/thumb/raw/T4b-2.png",
+   "prompt": "Edit image 1. Keep HIM exactly identical: same face, same regret expression, same eyes (yellow left, brown right), same hand gripping his spiky hair, same headphones round his neck, same navy ringer tee, same size and place in the frame. REMOVE the thali, the kheer bowl and the kaju katli sweets completely: the desk in front of him is clear (just warm wood catching the lamp light). New background: a dark night room in deep blue and teal, soft out-of-focus warm bokeh lights behind him, a faint window frame, light rain streaks on the glass, a warm orange lamp light on his face, high contrast, cinematic film still. Keep the empty space at the upper left for title text. Clean cel-shaded 2D anime style. No text anywhere."
+  },
+  {
+   "id": "T4b-3",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/thumb/raw/T4.png",
+    "projects/film-02-mummy-birthday/chars/lead-sheet-C.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/thumb/raw/T4b-3.png",
+   "prompt": "Edit image 1. Keep HIM exactly identical: same face, same regret expression, same eyes (yellow left, brown right), same hand gripping his spiky hair, same headphones round his neck, same navy ringer tee, same size and place in the frame. REMOVE the thali, the kheer bowl and the kaju katli sweets completely: the desk in front of him is clear (just warm wood catching the lamp light). New background: night, his room softly out of focus, a big moonlit window behind him with blue light pouring in, the monitor's cold glow at the edge, warm lamp light on his face; clean, uncluttered, dramatic contrast between warm face and cool background. Keep the empty space at the upper left for title text. Clean cel-shaded 2D anime style. No text anywhere."
+  }
+ ]
+}

@@ -38,3 +38,10 @@ Diwali Nani ka ek hi sawaal 🪔 #shorts", description = the Instagram caption +
 thumbnail = cover B (`cover/cover-yt.jpg`), not made for kids, no paid promotion, AI use = Yes (label, same as the
 Instagram AI label), 10 tags, language Hindi, category Film & Animation, no related video, no subtitles. Checks: no
 issues. Visibility set to Public; stopped at the Publish button for him.
+
+## 2026-11-15: film 02 (first long-form) uploaded as a private draft
+
+"Maa Ka Birthday Tha... Aur Bete Ko Yaad Bhi Nahi Raha 💔", https://youtu.be/ne0gbmORk-Y , uploaded by Claude with the
+Chrome DevTools MCP (Sourabh's ask; Claude in Chrome's upload tool caps files at 10 MB). Thumbnail T4c-2, description +
+music credit, not for kids, no paid promotion, AI use Yes, 10 tags, Hindi, Film & Animation, saved PRIVATE. No end
+screen yet (needs a public video or playlist element). Sourabh publishes. Details: `projects/film-02-mummy-birthday/copy/PUBLISH-YOUTUBE.md`.
