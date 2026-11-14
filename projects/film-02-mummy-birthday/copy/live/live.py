@@ -6,7 +6,7 @@ COPY = "projects/film-02-mummy-birthday/copy"
 def status():
     jobs = []
     seen=set()
-    for f in ("jobs-phone.json", "jobs-m2.json", "jobs-m1.json", "jobs-w1.json", "jobs-w2.json"):
+    for f in ("jobs-thumb.json", "jobs-endcard.json", "jobs-phone.json", "jobs-m2.json", "jobs-m1.json", "jobs-w1.json", "jobs-w2.json"):
         p = os.path.join(ROOT, COPY, "new", f)
         if os.path.exists(p):
             for j in json.load(open(p))["jobs"]:
@@ -14,6 +14,7 @@ def status():
                 seen.add(j["id"])
                 out = os.path.join(ROOT, j["out"])
                 old = next(("/" + COPY + "/video/assets/img/" + d + "/" + j["id"] + ".png" for d in ("v9c", "v8") if os.path.exists(os.path.join(ROOT, COPY, "video/assets/img", d, j["id"] + ".png"))), None)
+                if j["id"].startswith("thumb-"): old = "/" + j["refs"][0]
                 if old is None and os.path.exists(os.path.join(ROOT, COPY, "orig/frames", j["id"] + ".png")): old = "/" + COPY + "/orig/frames/" + j["id"] + ".png"
                 if old is None: old = "/" + ([r for r in j["refs"] if "/copy/video/" in r] or j["refs"])[-1]
                 jobs.append({"id": j["id"], "old": old, "new": "/" + j["out"],

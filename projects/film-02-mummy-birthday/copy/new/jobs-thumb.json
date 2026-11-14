@@ -1,0 +1,103 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "thumb-T1",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/w/s5k-hurt.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/thumb/T1.png",
+   "prompt": "YouTube thumbnail T1. Picture: Kitchen at night, Mummy's hurt face close just after his shout. Words: \"Kya hai yaar, Mummy!\". Title idea: Maa Ka Birthday Tha... Aur Bete Ne Chilla Diya."
+  },
+  {
+   "id": "thumb-T2",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/w/s1b-odd.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/thumb/T2.png",
+   "prompt": "YouTube thumbnail T2. Picture: Morning, Mummy dressed up in the pink Banarasi, smile gone, son blurred on the sofa with his phone. Words: \"Beta, dekho na...\". Title idea: Mummy Taiyaar Hokar Aayi, Bete Ne Dekha Tak Nahi."
+  },
+  {
+   "id": "thumb-T3",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/w/s6a-bed-sad.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/thumb/T3.png",
+   "prompt": "YouTube thumbnail T3. Picture: Night, her face on the pillow lit only by her phone, waiting. Words: \"Bas ek wish...\". Title idea: Raat 11 Baje Tak Maa Intezaar Karti Rahi."
+  },
+  {
+   "id": "thumb-T4",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/w/endcard-regret.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/thumb/T4.png",
+   "prompt": "YouTube thumbnail T4. Picture: The son at night, hand in his hair, staring at the kheer and kaju katli she left him. Words: \"Maine kya kar diya?\". Title idea: Jab Bete Ko Yaad Aaya, Bahut Der Ho Chuki Thi."
+  },
+  {
+   "id": "thumb-T5",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/w/s6-photo.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/thumb/T5.png",
+   "prompt": "YouTube thumbnail T5. Picture: Split: little him beaming with his crayon birthday card (warm) and him today in headphones (cold). Words: \"Bachpan / Aaj\". Title idea: Bachpan Mein Card Banata Tha, Aaj Birthday Hi Bhool Gaya."
+  },
+  {
+   "id": "thumb-T6",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/w/s5r-door.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/thumb/T6.png",
+   "prompt": "YouTube thumbnail T6. Picture: His room at night, she sets down the covered plate, he is a dark shape in headphones. Words: \"Khaana rakh diya, beta\". Title idea: Bete Ne Chillaya, Phir Bhi Maa Ne Khaana Rakh Diya."
+  },
+  {
+   "id": "thumb-V1",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/thumb/T4.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/thumb/V1.png",
+   "prompt": "YouTube thumbnail V1 (round 2, T4 base + T1). Picture: Split frame: Mummy's hurt face in the warm kitchen | his regret (T4) in the cold night, the kheer bowl on the seam. Words: \"Kya hai yaar, Mummy!\"."
+  },
+  {
+   "id": "thumb-V2",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/thumb/T4.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/thumb/V2.png",
+   "prompt": "YouTube thumbnail V2 (round 2, T4 base + T1). Picture: T4 in front, Mummy's hurt face behind him as a dim warm memory he cannot stop seeing. Words: \"Maine kya kar diya?\"."
+  },
+  {
+   "id": "thumb-V3",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/thumb/T4.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/thumb/V3.png",
+   "prompt": "YouTube thumbnail V3 (round 2, T4 base + T1). Picture: T4 with the steel dome lid big in front: Mummy's hurt face reflected in the steel he is staring at. Words: \"Sorry, Mummy...\"."
+  },
+  {
+   "id": "thumb-V4",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/thumb/T4.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/thumb/V4.png",
+   "prompt": "YouTube thumbnail V4 (round 2, T4 base + T1). Picture: T4 big in front; behind him Mummy stands small in his lit doorway, head bowed, holding her pallu. Words: \"Kya hai yaar, Mummy!\"."
+  },
+  {
+   "id": "thumb-V5",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/thumb/T4.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/thumb/V5.png",
+   "prompt": "YouTube thumbnail V5 (round 2, T4 base + T1). Picture: Two close faces in one dark frame: Mummy turned away and silent on the left, his regret (T4) on the right, the kheer between. Words: \"Mummy chup ho gayi...\"."
+  },
+  {
+   "id": "thumb-V6",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/thumb/T4.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/thumb/V6.png",
+   "prompt": "YouTube thumbnail V6 (round 2, T4 base + T1). Picture: T4's picture untouched, with Mummy's hurt eyes (cut from T1) as an anime cut-in panel above the words. Words: \"Maine kya kar diya?\"."
+  }
+ ]
+}

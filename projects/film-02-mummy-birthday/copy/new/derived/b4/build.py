@@ -43,7 +43,7 @@ def mask(art, quad, out, hdw, hdh, s, tx, ty, kind):
 
 MON = [(1016, 333), (1186, 302), (1175, 527), (1010, 494)]       # s7a-game-b and s7a-freeze (same room, same monitor)
 MON_F = [(1387, 214), (1628, 155), (1600, 552), (1371, 498)]    # s7a-freeze (redrawn closer 00:10, quad re-measured by finisher)
-MON_G = [(1470, 281), (1629, 254), (1619, 473), (1461, 445)]      # s7b-guilt2
+MON_G = [(1490, 264), (1710, 221), (1710, 509), (1490, 482)]      # s7b-guilt2 (redrawn closer 02:09; monitor runs off the right edge, far corners extrapolated)
 PHONE = [(350, 514), (496, 477), (644, 671), (491, 708)]          # s7a-phone
 DESKPH = [(958, 647), (1020, 643), (1064, 668), (998, 675)]       # lit phone on the desk (s7a-game-b)
 DESKPH_F = [(934, 780), (1020, 771), (1108, 822), (1010, 833)]   # lit phone on the desk (s7a-freeze, redrawn)

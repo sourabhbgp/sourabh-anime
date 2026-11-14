@@ -1,0 +1,34 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "s1a-beta-e1",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/w/s1a-beta.png",
+    "projects/film-02-mummy-birthday/chars/lead-sheet-C.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/new/fix/s1a-beta-e1.png",
+   "prompt": "Edit image 1. Keep EVERYTHING identical: the room, sofa, cushions, lamp, light, framing, his body, pose, hands, phone, clothes, hair and the white earbud. Change ONLY his face expression: his eyes look DOWN at the phone screen in his hands (pupils low, toward the phone), lids half-lowered, bored and careless, brows relaxed and flat, mouth CLOSED in a flat uninterested line (no smile, no grin). He is ignoring his mother while answering her without looking up. Same face, same yellow left eye and brown right eye, same anime style as image 2. No text."
+  },
+  {
+   "id": "s1a-beta-e2",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/w/s1a-beta.png",
+    "projects/film-02-mummy-birthday/chars/lead-sheet-C.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/new/fix/s1a-beta-e2.png",
+   "prompt": "Edit image 1. Keep EVERYTHING identical: the room, sofa, cushions, lamp, light, framing, his body, pose, hands, phone, clothes, hair and the white earbud. Change ONLY his face expression: his eyes look DOWN at the phone screen in his hands (pupils low, toward the phone), lids half-lowered, bored and careless, brows relaxed and flat, mouth CLOSED in a flat uninterested line (no smile, no grin). He is ignoring his mother while answering her without looking up. Same face, same yellow left eye and brown right eye, same anime style as image 2. No text."
+  },
+  {
+   "id": "s1a-beta-e3",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/w/s1a-beta.png",
+    "projects/film-02-mummy-birthday/chars/lead-sheet-C.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/new/fix/s1a-beta-e3.png",
+   "prompt": "Edit image 1. Keep EVERYTHING identical: the room, sofa, cushions, lamp, light, framing, his body, pose, hands, phone, clothes, hair and the white earbud. Change ONLY his face expression: his eyes look DOWN at the phone screen in his hands (pupils low, toward the phone), lids half-lowered, bored and careless, brows relaxed and flat, mouth CLOSED in a flat uninterested line (no smile, no grin). He is ignoring his mother while answering her without looking up. Same face, same yellow left eye and brown right eye, same anime style as image 2. No text."
+  }
+ ]
+}

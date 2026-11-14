@@ -18,11 +18,11 @@ CSS = """
               radial-gradient(circle at 30% 86%, #F0C68E 0%, rgba(240,198,142,0) 50%), radial-gradient(circle at 78% 92%, #D99BB8 0%, rgba(217,155,184,0) 45%), #CDB8D3; }
 .ph4 .plk { position: absolute; left: 50%; top: 34px; width: 22px; height: 29px; margin-left: -11px; }
 .ph4 .ptime { position: absolute; left: 0; right: 0; top: 64px; text-align: center; font-weight: 600; font-size: 100px; line-height: 1; color: #FFFFFF; text-shadow: 0 3px 12px rgba(80,40,70,.25); }
-.pcard4 { position: absolute; left: 14px; width: 342px; height: 152px; border-radius: 30px; background: rgba(255,255,255,.93); box-shadow: 0 6px 18px rgba(70,40,70,.18); color: #2B2340; }
+.pcard4 { position: absolute; left: 22px; width: 326px; height: 152px; border-radius: 30px; background: rgba(255,255,255,.93); box-shadow: 0 6px 18px rgba(70,40,70,.18); color: #2B2340; }
 .pcard4 .pav4 { position: absolute; left: 16px; top: 16px; width: 44px; height: 44px; border-radius: 50%; color: #fff; font-weight: 800; font-size: 26px; line-height: 50px; text-align: center; }
 .pcard4 .pnm4 { position: absolute; left: 72px; top: 15px; font-weight: 800; font-size: 30px; line-height: 48px; }
-.pcard4 .pab4 { position: absolute; right: 20px; top: 26px; font-weight: 600; font-size: 22px; line-height: 1; color: #8C8398; }
-.pcard4 .ptx4 { position: absolute; left: 18px; right: 12px; top: 66px; font-weight: 600; font-size: 38px; line-height: 40px; }
+.pcard4 .pab4 { position: absolute; right: 18px; top: 26px; font-weight: 600; font-size: 22px; line-height: 1; color: #8C8398; }
+.pcard4 .ptx4 { position: absolute; left: 18px; right: 18px; top: 66px; font-weight: 600; font-size: 38px; line-height: 40px; }
 .ph6 { position: absolute; inset: 0; overflow: hidden; background: linear-gradient(180deg, #D9B285 0%, #DDB488 100%); }
 .ph6 img { position: absolute; display: block; }
 .ph6 .ptint { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(30,20,40,.30) 0%, rgba(30,20,40,0) 24%); }

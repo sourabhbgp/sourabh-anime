@@ -1,0 +1,7 @@
+{"defaults":{"aspect":"16:9"},"jobs":[
+{"id":"s3h-busy","refs":["projects/film-02-mummy-birthday/copy/new/w/s3h-busy.png","projects/film-02-mummy-birthday/copy/new/w/s3h-give.png"],
+ "out":"projects/film-02-mummy-birthday/copy/new/fix/s3h-busy-box-a.png",
+ "prompt":"Edit image 1. Keep EVERYTHING identical (room, light, framing, both people, their faces, poses, clothes, his phone and earbud). Change ONLY the sweets box in her hands: it is the SAME closed plain white cardboard sweets box with its lid on, exactly as she holds it in image 2 (no open box, no visible sweets, no orange laddoos). Her hands hold it the same way as now, two hands, fingers natural. No text anywhere."},
+{"id":"s3h-wave","refs":["projects/film-02-mummy-birthday/copy/new/w/s3h-wave.png","projects/film-02-mummy-birthday/copy/new/w/s3h-give.png"],
+ "out":"projects/film-02-mummy-birthday/copy/new/fix/s3h-wave-box-a.png",
+ "prompt":"Edit image 1. Keep EVERYTHING identical (room, light, framing, both people, faces, poses, clothes). Change ONLY the sweets box in her hands: the SAME closed plain white cardboard sweets box with its lid on, as in image 2 (no open box, no visible sweets). Hands natural. No text anywhere."}]}

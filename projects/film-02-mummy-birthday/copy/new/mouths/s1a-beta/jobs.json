@@ -1,0 +1,16 @@
+{
+ "defaults": {
+  "aspect": "1:1"
+ },
+ "jobs": [
+  {
+   "id": "m-s1a-beta",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/mouths/s1a-beta/face-1024.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/new/mouths/s1a-beta/grid.png",
+   "aspect": "1:1",
+   "prompt": "The reference image is a close crop of one face from our anime film. Draw a 2x2 grid of FOUR square panels separated by thin white gutters. Every panel is EXACTLY the reference crop: same head position, same size, same hair, eyes, eyebrows, nose, skin colour, lighting, line weight, painting style and background, aligned panel to panel. ONLY the mouth changes. Top-left: mouth closed, exactly as in the reference. Top-right: lips slightly parted, a small gap. Bottom-left: mouth open as when speaking, lips apart, a little teeth. Bottom-right: mouth wide open saying 'aa'. Keep the mood: bored, flat, half-asleep; he is looking DOWN at his phone, not at anyone, lying on a sofa and talking without interest (Haan haan, theek lag rahi ho). The eyes stay looking down exactly as in the reference. No smile at all: the lips stay flat and tired. The open mouths are SMALL, barely parted, lazy and mumbling, never wide, never a grin, no big teeth. Same lip colour and same line style in all four. No text, no numbers, no extra marks."
+  }
+ ]
+}

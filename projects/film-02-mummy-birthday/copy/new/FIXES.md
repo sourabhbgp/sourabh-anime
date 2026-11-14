@@ -73,3 +73,6 @@ Wiring: `python3 new/derived/phones/patch.py <sid>` rewrites those shots in `vid
 - 00:41 s5k-call, s5k-hurt redrawn in a mirrored kitchen: faces/hands/eyeline OK, FACE? only for room continuity vs the other kitchen frames.
 - 00:43 s5k-call, s5k-hurt: PASS (reverse angle ruled OK by Claude; flag a mirror only when the same camera side shows swapped furniture).
 - 00:51 s5k-call PASS. s5k-hurt FAIL: redrawn face reads startled (wide eyes, open mouth); needs lowered gaze, closed mouth.
+
+## Lip sync (Sonnet, 2026-11-15)
+Changed only `panel-map.d/b4.json` (b-s7 overlays `fm`, `em` places) and rebuilt/rendered b-s7. No S3/S6 panels or mouth files touched. See `render/LIPSYNC-NOTES.md`.

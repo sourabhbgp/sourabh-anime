@@ -1,6 +1,6 @@
 <!doctype html>
 <html><head><meta charset="UTF-8" /></head><body>
-<template>
+<template><!-- MOTION patched -->
 <style>
 @font-face { font-family: "Baloo 2"; font-weight: 800; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); }
 [id="s1-root"] { position: absolute; inset: 0; overflow: hidden; }
@@ -11,22 +11,27 @@
 .mouth { position: absolute; display: block; }
 .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,10,4,.22) 0%, rgba(20,10,4,0) 14%, rgba(20,10,4,0) 78%, rgba(20,10,4,.26) 100%); }
 .ink { position: absolute; font-family: "Baloo 2", sans-serif; font-weight: 800; color: #D7263D; font-size: 40px; transform: rotate(-6deg); white-space: nowrap; }
+/* MOTION css */
+.mo { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; pointer-events: none; }
+.mo > div { position: absolute; left: 0; top: 0; pointer-events: none; mix-blend-mode: screen; opacity: 0; }
+.mfl { position: absolute; inset: 0; pointer-events: none; mix-blend-mode: screen; opacity: 0; }
+/* /MOTION css */
 </style>
 <div id="s1-root" data-composition-id="s1" data-width="1920" data-height="1080">
 <div class="stage">
-<div class="shot" id="s1-a"><div class="kb" id="s1-akb"><img class="panel" src="assets/new/w/s1a-calendar.png" alt="" />
+<div class="shot" id="s1-a"><div class="kb" id="s1-akb"><img class="panel" src="assets/new/w/s1a-calendar.png" alt="" /><!--mo--><div class="mo" id="s1-amo"></div><!--/mo-->
   <div class="wol" data-wol="heart" style="position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;transform:matrix(0.6652,0,0,0.6652,1071.4,-99.1);pointer-events:none"><svg id="s1-heart" viewBox="0 0 100 100" style="position:absolute;left:600px;top:878px;width:140px;height:140px;overflow:visible"><path id="s1-hp" d="M50 86 C20 64 6 48 10 30 C14 14 36 10 50 30 C64 10 86 14 90 30 C94 48 80 64 50 86 Z" fill="none" stroke="#D7263D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
   <div class="wol" data-wol="mummy" style="position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;transform:matrix(0.6652,0,0,0.6652,1071.4,-99.1);pointer-events:none"><div class="ink" id="s1-mummy" style="left:615px;top:1000px">Mummy</div></div>
 </div></div>
-<div class="shot" id="s1-b" style="opacity:0"><div class="kb" id="s1-bkb"><img class="panel" src="assets/new/w/s1a-wide.png" alt="" />
+<div class="shot" id="s1-b" style="opacity:0"><div class="kb" id="s1-bkb"><img class="panel" src="assets/new/w/s1a-wide.png" alt="" /><!--mo--><div class="mo" id="s1-bmo"></div><!--/mo-->
   <div class="wol" data-wol="glow" style="position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;transform:matrix(0.883,0,0,0.883,33.9,-258.4);pointer-events:none"><div id="s1-glow" style="position:absolute;left:250px;top:780px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle at 50% 50%, rgba(200,230,255,.85) 0%, rgba(170,210,255,.45) 30%, rgba(150,190,255,0) 70%);mix-blend-mode:screen;opacity:0"></div></div>
   <div class="wol" data-wol="wbud" style="position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;transform:matrix(0.883,0,0,0.883,33.9,-258.4);pointer-events:none"><svg id="s1-wbud" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible;pointer-events:none"><defs><radialGradient id="s1-wg" cx="0.38" cy="0.32" r="0.75"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.6" stop-color="#EEEEEE"/><stop offset="1" stop-color="#B9B9B9"/></radialGradient></defs><g transform="translate(306 1021) rotate(-35) scale(0.42)"><rect x="-3.8" y="2" width="7.6" height="30" rx="3.8" fill="url(#s1-wg)" stroke="#2B1A12" stroke-width="1.4" vector-effect="non-scaling-stroke"/><ellipse cx="0" cy="0" rx="10" ry="9" fill="url(#s1-wg)" stroke="#2B1A12" stroke-width="1.4" vector-effect="non-scaling-stroke"/><ellipse cx="-3" cy="-3" rx="3.2" ry="2.2" fill="#FFFFFF" opacity="0.9"/></g></svg></div>
 </div></div>
 <div class="shot" id="s1-c" style="opacity:0"><div class="kb" id="s1-ctw"><div class="kb" id="s1-ckb"><img class="panel" src="assets/new/w/s1a-twirl.png" alt="" />
   <div class="wol" data-wol="twm" style="position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;transform:matrix(0.6124,0,0,0.6124,1061.1,-7.6);pointer-events:none"><img class="mouth" id="s1-twm0" src="assets/new/mouths/s1a-twirl/mouth0.png" style="left:405.0px;top:246.8px;width:300.0px;height:300.0px;opacity:1" alt="" /><img class="mouth" id="s1-twm1" src="assets/new/mouths/s1a-twirl/mouth1.png" style="left:405.0px;top:246.8px;width:300.0px;height:300.0px;opacity:0" alt="" /><img class="mouth" id="s1-twm2" src="assets/new/mouths/s1a-twirl/mouth2.png" style="left:405.0px;top:246.8px;width:300.0px;height:300.0px;opacity:0" alt="" /><img class="mouth" id="s1-twm3" src="assets/new/mouths/s1a-twirl/mouth3.png" style="left:405.0px;top:246.8px;width:300.0px;height:300.0px;opacity:0" alt="" /></div></div></div></div>
-<div class="shot" id="s1-d" style="opacity:0"><div class="kb" id="s1-dkb"><img class="panel" src="assets/new/w/s1a-beta.png" alt="" />
-  <div class="wol" data-wol="bem" style="position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;transform:matrix(0.5658,0,0,0.5658,321.3,13.8);pointer-events:none"><img class="mouth" id="s1-bem0" src="assets/new/mouths/s1a-beta/mouth0.png" style="left:142.5px;top:675.8px;width:345.0px;height:345.0px;opacity:1" alt="" /><img class="mouth" id="s1-bem1" src="assets/new/mouths/s1a-beta/mouth1.png" style="left:142.5px;top:675.8px;width:345.0px;height:345.0px;opacity:0" alt="" /><img class="mouth" id="s1-bem2" src="assets/new/mouths/s1a-beta/mouth2.png" style="left:142.5px;top:675.8px;width:345.0px;height:345.0px;opacity:0" alt="" /><img class="mouth" id="s1-bem3" src="assets/new/mouths/s1a-beta/mouth3.png" style="left:142.5px;top:675.8px;width:345.0px;height:345.0px;opacity:0" alt="" /></div>
-  <div class="wol" data-wol="bbud" style="position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;transform:matrix(0.57,0,0,0.57,282,-8);pointer-events:none"><svg id="s1-bbud" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible;pointer-events:none"><defs><radialGradient id="s1-bg" cx="0.38" cy="0.32" r="0.75"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.6" stop-color="#EEEEEE"/><stop offset="1" stop-color="#B9B9B9"/></radialGradient></defs><g transform="translate(198 924) rotate(-24) scale(1.0)"><rect x="-3.8" y="2" width="7.6" height="30" rx="3.8" fill="url(#s1-bg)" stroke="#2B1A12" stroke-width="2" vector-effect="non-scaling-stroke"/><ellipse cx="0" cy="0" rx="10" ry="9" fill="url(#s1-bg)" stroke="#2B1A12" stroke-width="2" vector-effect="non-scaling-stroke"/><ellipse cx="-3" cy="-3" rx="3.2" ry="2.2" fill="#FFFFFF" opacity="0.9"/></g></svg></div></div></div>
+<div class="shot" id="s1-d" style="opacity:0"><div class="kb" id="s1-dkb"><img class="panel" src="assets/new/w/s1a-beta.png" alt="" /><!--mo--><div class="mo" id="s1-dmo"></div><!--/mo-->
+  <div class="wol" data-wol="bem" style="position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;transform:matrix(0.5658,0,0,0.5658,321.3,36.8);pointer-events:none"><img class="mouth" id="s1-bem0" src="assets/new/mouths/s1a-beta/mouth0.png" style="left:142.5px;top:675.8px;width:345.0px;height:345.0px;opacity:1" alt="" /><img class="mouth" id="s1-bem1" src="assets/new/mouths/s1a-beta/mouth1.png" style="left:142.5px;top:675.8px;width:345.0px;height:345.0px;opacity:0" alt="" /><img class="mouth" id="s1-bem2" src="assets/new/mouths/s1a-beta/mouth2.png" style="left:142.5px;top:675.8px;width:345.0px;height:345.0px;opacity:0" alt="" /><img class="mouth" id="s1-bem3" src="assets/new/mouths/s1a-beta/mouth3.png" style="left:142.5px;top:675.8px;width:345.0px;height:345.0px;opacity:0" alt="" /></div>
+  <div class="wol" data-wol="bbud" style="position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;transform:matrix(0.0001,0,0,0.0001,0,0);pointer-events:none"><svg id="s1-bbud" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible;pointer-events:none"><defs><radialGradient id="s1-bg" cx="0.38" cy="0.32" r="0.75"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.6" stop-color="#EEEEEE"/><stop offset="1" stop-color="#B9B9B9"/></radialGradient></defs><g transform="translate(198 924) rotate(-24) scale(1.0)"><rect x="-3.8" y="2" width="7.6" height="30" rx="3.8" fill="url(#s1-bg)" stroke="#2B1A12" stroke-width="2" vector-effect="non-scaling-stroke"/><ellipse cx="0" cy="0" rx="10" ry="9" fill="url(#s1-bg)" stroke="#2B1A12" stroke-width="2" vector-effect="non-scaling-stroke"/><ellipse cx="-3" cy="-3" rx="3.2" ry="2.2" fill="#FFFFFF" opacity="0.9"/></g></svg></div></div></div>
 <div class="shot" id="s1-r" style="opacity:0"><div class="kb" id="s1-rkb"><img class="panel" src="assets/new/w/s1a-twirl.png" alt="" />
   <div class="wol" data-wol="rm" style="position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;transform:matrix(0.6124,0,0,0.6124,1061.1,-7.6);pointer-events:none"><img class="mouth" id="s1-rm0" src="assets/new/mouths/s1a-twirl/mouth0.png" style="left:405.0px;top:246.8px;width:300.0px;height:300.0px;opacity:1" alt="" /></div></div></div>
 <div class="shot" id="s1-e" style="opacity:0"><div class="kb" id="s1-ekb"><img class="panel" src="assets/new/w/s1b-odd.png" alt="" /></div></div>
@@ -145,8 +150,93 @@ window.__wideGsap = window.__wideGsap || function (g, C) {
   set0(P("eglow"), { opacity: 0.25 });
   tl.to(P("eglow"), { opacity: 0.55, duration: 0.35, ease: "sine.inOut" }, 17.5);
   tl.to(P("eglow"), { opacity: 0.3, duration: 0.5, ease: "sine.inOut" }, 18.4);
+  // MOTION js (new/derived/motion/patch.py): steam, dust motes, monitor flicker on a seeded sub-timeline
+  (function () {
+    const G = window.gsap, MO = G.timeline({ paused: true }), OFF = 6.0, CFG = {"motes":[{"shot":"a","seed":71,"a":[470,170],"b":[1120,900],"w":360,"n":26,"ex":[[1480,380,230]],"t":null},{"shot":"b","seed":72,"a":[1700,300],"b":[1300,800],"w":330,"n":18,"ex":[[1190,300,120]],"t":null},{"shot":"d","seed":73,"a":[1830,170],"b":[1330,880],"w":330,"n":24,"ex":[[380,360,230]],"t":null}]};
+    const END = OFF + DUR + 1;
+    const rng = (a) => () => { a |= 0; a = (a + 0x6D2B79F5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+    const rr = (R, a, b) => a + R() * (b - a);
+    const mk = (box, css) => { const e = document.createElement("div"); e.style.cssText = css; box.appendChild(e); return e; };
+    const ft = (e, a, b, t, d, ease) => MO.fromTo(e, a, Object.assign({ duration: d, ease: ease || "none", immediateRender: false }, b), t);
+    const win = (c) => c.t ? [OFF + c.t[0], OFF + c.t[1]] : [0, END];
+    // ---- steam: overlapping soft wisps rising off the rim, each cycle new random values (no visible repeat)
+    (CFG.steam || []).forEach((c) => {
+      const box = P(c.shot + "mo"), R = rng(c.seed), [sw, sh] = c.size, [w0, w1] = win(c);
+      const GR = "radial-gradient(ellipse 50% 50% at 50% 56%, rgba(255,250,242,.95) 0%, rgba(255,246,232,.5) 40%, rgba(255,244,228,0) 100%)";
+      if (c.haze) {
+        const [hx, hy, hw, hh, ho] = c.haze;
+        const e = mk(box, `left:${hx - hw / 2}px;top:${hy - hh / 2}px;width:${hw}px;height:${hh}px;border-radius:50%;background:${GR};filter:blur(${Math.max(4, hh * 0.25)}px)`);
+        MO.set(e, { opacity: ho * 0.7 }, 0);
+        let t = 0, cur = ho * 0.7;
+        while (t < END) { const d = rr(R, 1.4, 2.6), nx = ho * rr(R, 0.55, 1.0); ft(e, { opacity: cur }, { opacity: nx }, t, d, "sine.inOut"); cur = nx; t += d; }
+      }
+      for (let k = 0; k < c.n; k++) {
+        const e = mk(box, `left:${-sw / 2}px;top:${-sh / 2}px;width:${sw}px;height:${sh}px;border-radius:50%;background:${GR};filter:blur(${c.blur}px)`);
+        MO.set(e, { opacity: 0 }, 0);
+        let t = w0 + (k / c.n) * c.life[1] + R() * 0.4;
+        while (t < w1) {
+          const life = rr(R, c.life[0], c.life[1]), x0 = rr(R, c.x[0], c.x[1]), y0 = c.y + (R() - 0.5) * c.yj;
+          const rise = rr(R, c.rise[0], c.rise[1]), dr = rr(R, c.drift[0], c.drift[1]);
+          const amp = c.curl * rr(R, 0.5, 1.4) * (R() < 0.5 ? 1 : -1), pk = rr(R, c.op[0], c.op[1]), rot = (R() - 0.5) * 2 * c.rot;
+          // path: up with a slow S-curl that widens as it rises, drifting sideways
+          const xs = [x0, x0 + dr * 0.25 + amp, x0 + dr * 0.6 - amp * 1.4, x0 + dr];
+          const d3 = life / 3;
+          for (let i = 0; i < 3; i++) ft(e, { x: xs[i] }, { x: xs[i + 1] }, t + i * d3, d3, "sine.inOut");
+          ft(e, { y: y0 }, { y: y0 - rise }, t, life, "power1.out");
+          ft(e, { scaleX: 0.5, scaleY: 0.7, rotation: 0 }, { scaleX: 1.55, scaleY: 1.3, rotation: rot }, t, life, "sine.out");
+          ft(e, { opacity: 0 }, { opacity: pk }, t, life * 0.3, "sine.out");
+          ft(e, { opacity: pk }, { opacity: 0 }, t + life * 0.3, life * 0.7, "sine.in");
+          t += life * rr(R, 0.92, 1.12);
+        }
+      }
+    });
+    // ---- dust motes: tiny warm specks inside the sun shaft (centre line a->b, width w), wandering and glinting
+    (CFG.motes || []).forEach((c) => {
+      const box = P(c.shot + "mo"), R = rng(c.seed), [ax, ay] = c.a, [bx, by] = c.b;
+      const L = Math.hypot(bx - ax, by - ay), nx = -(by - ay) / L, ny = (bx - ax) / L;
+      let made = 0, tries = 0;
+      while (made < c.n && tries < 4000) {
+        tries++;
+        const u = R(), v = R() - 0.5, x = ax + (bx - ax) * u + nx * v * c.w, y = ay + (by - ay) * u + ny * v * c.w;
+        if (c.ex.some(([ex, ey, er]) => Math.hypot(x - ex, y - ey) < er)) continue;
+        const wgt = Math.min(1, (0.5 - Math.abs(v)) * 3.5, u * 5, (1 - u) * 5);
+        if (wgt < 0.25) continue;
+        made++;
+        const big = R() < 0.2, s = big ? rr(R, 9, 13) : rr(R, 4, 6.5);
+        const e = mk(box, `left:${x - s / 2}px;top:${y - s / 2}px;width:${s}px;height:${s}px;border-radius:50%;` +
+          `mix-blend-mode:normal;background:radial-gradient(circle, rgba(255,253,243,1) 0%, rgba(255,248,226,.9) 32%, rgba(255,240,205,0) 70%);` + (big ? "filter:blur(2px)" : ""));
+        const pk = rr(R, 0.3, 0.4) * wgt * (big ? 0.75 : 1);
+        // wander around home: legs of 3 to 6 s to random points within ~34 px, with a slight downward settle
+        let t = 0, px = 0, py = 0;
+        MO.set(e, { x: 0, y: 0, opacity: pk * 0.6 }, 0);
+        while (t < END) { const d = rr(R, 3, 6), qx = rr(R, -34, 34), qy = rr(R, -24, 30);
+          ft(e, { x: px, y: py }, { x: qx, y: qy }, t, d, "sine.inOut"); px = qx; py = qy; t += d; }
+        // glint: opacity drifts between dim and peak, sometimes a brief catch of the light
+        t = 0; let cur = pk * 0.6;
+        while (t < END) { const d = rr(R, 0.7, 2.4), nv = R() < 0.15 ? Math.min(0.42, pk * 1.3) : pk * rr(R, 0.45, 1.0);
+          ft(e, { opacity: cur }, { opacity: nv }, t, d, "sine.inOut"); cur = nv; t += d; }
+      }
+    });
+    // ---- monitor flicker: the screen glow on him and the wall wobbles a few percent, irregular, while the game runs
+    (CFG.flicker || []).forEach((c) => {
+      const e = P(c.shot + "mfl"), R = rng(c.seed);
+      MO.set(e, { opacity: 0 }, 0);
+      let t = OFF + c.t0, cur = (c.lo + c.hi) / 2;
+      MO.set(e, { opacity: cur }, t);
+      const t1 = OFF + c.t1 + (c.fade ? 0 : 0.1);
+      while (t < t1) { const d = rr(R, 0.05, 0.22), nv = R() < 0.12 ? c.hi * 1.25 : rr(R, c.lo, c.hi);
+        ft(e, { opacity: cur }, { opacity: nv }, t, d * rr(R, 0.4, 0.8), "none"); cur = nv; t += d; }
+      if (c.fade) ft(e, { opacity: cur }, { opacity: 0 }, OFF + c.t1, c.fade, "sine.inOut");
+    });
+    // ---- drive MO from the scene timeline (piecewise: scene [t0, t1] plays MO from m0 to m1)
+    (CFG.timemap || [[0, DUR, OFF, OFF + DUR]]).forEach(([t0, t1, m0, m1]) =>
+      tl.fromTo(MO, { time: m0 }, { time: m1, duration: t1 - t0, ease: "none", immediateRender: false, overwrite: false }, t0));
+    MO.time(OFF);
+  })();
+  // /MOTION js
   tl.set({}, {}, DUR);
   window.__timelines[SID] = tl;
-})(window.__wideGsap(window.gsap, {"s1-akb":{"p":[0.6652,0.6652,1071.4,-99.1],"origin":[1517,531],"xy":null},"s1-bkb":{"p":[0.883,0.883,33.9,-258.4],"origin":[413,562],"xy":null},"s1-ctw":{"p":[0.597,0.597,1085.4,-45.8],"origin":null,"xy":null},"s1-ckb":{"p":[0.597,0.597,1085.4,-45.8],"origin":[1395,215],"xy":null},"s1-dkb":{"p":[0.6456,0.6456,280.7,-96.1],"origin":[489,470],"xy":null},"s1-rkb":{"p":[0.597,0.597,1085.4,-45.8],"origin":[1395,215],"xy":null},"s1-ekb":{"p":[0.903,0.903,819.0,-146.6],"origin":[1390,330],"xy":null},"s1-fkb":{"p":[0.903,0.903,819.0,-146.6],"origin":[1390,330],"xy":null},"s1-hkb":{"p":[0.903,0.903,819.0,-146.6],"origin":[1390,330],"xy":null},"s1-gkb":{"p":[0.93,0.93,493,-322],"origin":[301,570],"xy":[0.9,0]}}));
+})(window.__wideGsap(window.gsap, {"s1-akb":{"p":[0.6652,0.6652,1071.4,-99.1],"origin":[1517,531],"xy":null},"s1-bkb":{"p":[0.883,0.883,33.9,-258.4],"origin":[413,562],"xy":null},"s1-ctw":{"p":[0.597,0.597,1085.4,-45.8],"origin":null,"xy":null},"s1-ckb":{"p":[0.597,0.597,1085.4,-45.8],"origin":[1395,215],"xy":null},"s1-dkb":{"p":[0.6456,0.6456,280.7,-96.1],"origin":[495,482],"xy":null},"s1-rkb":{"p":[0.597,0.597,1085.4,-45.8],"origin":[1395,215],"xy":null},"s1-ekb":{"p":[0.903,0.903,819.0,-146.6],"origin":[1390,330],"xy":null},"s1-fkb":{"p":[0.903,0.903,819.0,-146.6],"origin":[1390,330],"xy":null},"s1-hkb":{"p":[0.903,0.903,819.0,-146.6],"origin":[1390,330],"xy":null},"s1-gkb":{"p":[0.93,0.93,493,-322],"origin":[301,570],"xy":[0.9,0]}}));
 </script>
 </template></body></html>

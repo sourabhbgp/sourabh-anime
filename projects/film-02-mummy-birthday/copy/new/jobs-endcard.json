@@ -1,0 +1,16 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "endcard-regret",
+   "refs": [
+    "projects/film-02-mummy-birthday/copy/new/w/s7b-guilt2.png",
+    "projects/film-02-mummy-birthday/chars/lead-sheet-C.png"
+   ],
+   "out": "projects/film-02-mummy-birthday/copy/new/w/endcard-regret.png",
+   "prompt": "Image 1 is an approved frame of our animated film (16:9): his night bedroom. Draw ONE new 16:9 frame in the SAME room a few seconds later, same warm table lamp, same wooden desk, same steel thali with the uncovered bowl of kheer and two white kaju katli pieces, the monitor behind him dim with a still, dark game scene, the blue night window far behind.\n\nCHARACTER: the young man in the lead sheet (image 2), exactly: his face, spiky black hair, yellow LEFT eye and brown RIGHT eye, skin, average build, navy ringer t-shirt with mustard collar and cuffs, black headphones resting round his neck. Not muscular, not skinny.\n\nSHOT: MEDIUM CLOSE-UP, chest up. His head and shoulders on the RIGHT THIRD of the frame; his FACE is LARGE, about one quarter of the frame width, in the upper half, lit warm and golden by the lamp, every feature clear. Camera at his eye level, his face nearly frontal (a light three-quarter), head bowed only a little so the whole face stays visible. The thali with the bowl of kheer and the two kaju katli sits in the LOWER RIGHT FOREGROUND, close to camera, slightly soft. The LEFT TWO-THIRDS of the frame: the dark blue room, soft and out of focus, calm and low contrast, nothing busy, no person (empty space for a title).\n\nHIS FACE (regret): both inner eyebrow ends lifted HIGH and pinched together, outer ends lower, forehead slightly creased in the middle; the look of a son full of regret, quiet and ashamed. Eyes OPEN with irises clearly visible, looking DOWN at the kheer. Lips pressed together, mouth corners turned slightly DOWN, no smile, not pouting. His right hand rubs the back of his neck, elbow raised, five fingers. Shoulders a little low, but he still looks like a strong young man. Eyes dry, no tears, no wet streaks or shine on the cheeks. NOT angry, NOT annoyed, NOT thinking, NOT tired: no lowered or knitted-down brows, no frown. No sweat drops, no blush lines, no comedy marks.\n\nSTYLE: the clean cel-shaded 2D anime style of image 1 and the sheet, dark blue night with one warm lamp glow. No text, letters or numbers anywhere."
+  }
+ ]
+}

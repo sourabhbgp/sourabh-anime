@@ -1,6 +1,6 @@
 <!doctype html>
 <html><head><meta charset="UTF-8" /></head><body>
-<template>
+<template><!-- MOTION patched -->
 <style>
 @font-face { font-family: "Baloo 2"; font-weight: 800; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); }
 [id="b-s5-root"] { position: absolute; inset: 0; overflow: hidden; }
@@ -44,12 +44,17 @@
 .cool { position: absolute; inset: 0; background: #2E4A6B; mix-blend-mode: multiply; opacity: 0; }
 .dim { position: absolute; inset: 0; background: rgb(12,22,44); opacity: 0; }
 .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,10,4,.22) 0%, rgba(20,10,4,0) 14%, rgba(20,10,4,0) 78%, rgba(20,10,4,.26) 100%); }
+/* MOTION css */
+.mo { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; pointer-events: none; }
+.mo > div { position: absolute; left: 0; top: 0; pointer-events: none; mix-blend-mode: screen; opacity: 0; }
+.mfl { position: absolute; inset: 0; pointer-events: none; mix-blend-mode: screen; opacity: 0; }
+/* /MOTION css */
 </style>
 <div id="b-s5-root" data-composition-id="b-s5" data-width="1920" data-height="1080">
 <div class="stage">
 <!-- a: s5k-call 0.00 to 2.40 -->
 <div class="shot" id="b-s5-a" style="opacity:1"><div class="kb" id="b-s5-akb">
-  <img class="panel" src="assets/new/w/s5k-call.png" alt="" />
+  <img class="panel" src="assets/new/w/s5k-call.png" alt="" /><!--mo--><div class="mo" id="b-s5-amo"></div><!--/mo-->
   <div class="wol" data-wol="am" style="position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;transform:matrix(0.623,0,0,0.623,179.4,-36.4);pointer-events:none"><img class="mouth" id="b-s5-am0" src="assets/new/mouths/s5k-call/mouth0.png" style="left:517.5px;top:585.7px;width:202.7px;height:202.7px;opacity:1" alt="" />
   <img class="mouth" id="b-s5-am1" src="assets/new/mouths/s5k-call/mouth1.png" style="left:517.5px;top:585.7px;width:202.7px;height:202.7px;opacity:0" alt="" />
   <img class="mouth" id="b-s5-am2" src="assets/new/mouths/s5k-call/mouth2.png" style="left:517.5px;top:585.7px;width:202.7px;height:202.7px;opacity:0" alt="" />
@@ -72,12 +77,12 @@
       </div>
     </div>
   </div></div></div>
-  <div class="sglow" id="b-s5-bgl" style="background:radial-gradient(ellipse 460px 620px at 1386px 570.7px, rgba(150,200,255,.5) 0%, rgba(150,200,255,0) 100%)"></div>
+  <div class="sglow" id="b-s5-bgl" style="background:radial-gradient(ellipse 460px 620px at 1386px 570.7px, rgba(150,200,255,.5) 0%, rgba(150,200,255,0) 100%)"></div><!--mo--><div class="mfl" id="b-s5-bmfl" style="background:radial-gradient(ellipse 830px 1100px at 1386px 570.7px, rgba(170,205,255,.5) 0%, rgba(170,205,255,0) 100%)"></div><!--/mo-->
   <div class="cool" id="b-s5-bcool"></div><div class="dim" id="b-s5-bdim"></div>
 </div></div>
 <!-- c: s5k-call 3.90 to 5.05 -->
 <div class="shot" id="b-s5-c" style="opacity:0"><div class="kb" id="b-s5-ckb">
-  <img class="panel" src="assets/new/w/s5k-call.png" alt="" />
+  <img class="panel" src="assets/new/w/s5k-call.png" alt="" /><!--mo--><div class="mo" id="b-s5-cmo"></div><!--/mo-->
   <div class="wol" data-wol="cm" style="position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;transform:matrix(0.623,0,0,0.623,179.4,-36.4);pointer-events:none"><img class="mouth" id="b-s5-cm0" src="assets/new/mouths/s5k-call/mouth0.png" style="left:517.5px;top:585.7px;width:202.7px;height:202.7px;opacity:1" alt="" />
   <img class="mouth" id="b-s5-cm1" src="assets/new/mouths/s5k-call/mouth1.png" style="left:517.5px;top:585.7px;width:202.7px;height:202.7px;opacity:0" alt="" />
   <img class="mouth" id="b-s5-cm2" src="assets/new/mouths/s5k-call/mouth2.png" style="left:517.5px;top:585.7px;width:202.7px;height:202.7px;opacity:0" alt="" />
@@ -100,7 +105,7 @@
       </div>
     </div>
   </div></div></div>
-  <div class="sglow" id="b-s5-dgl" style="background:radial-gradient(ellipse 368px 496px at 1808.6px 430.6px, rgba(150,200,255,.5) 0%, rgba(150,200,255,0) 100%)"></div>
+  <div class="sglow" id="b-s5-dgl" style="background:radial-gradient(ellipse 368px 496px at 1808.6px 430.6px, rgba(150,200,255,.5) 0%, rgba(150,200,255,0) 100%)"></div><!--mo--><div class="mfl" id="b-s5-dmfl" style="background:radial-gradient(ellipse 660px 890px at 1808.6px 430.6px, rgba(170,205,255,.5) 0%, rgba(170,205,255,0) 100%)"></div><!--/mo-->
   <div class="wol" data-wol="dm" style="position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;transform:matrix(0.4489,0,0,0.4489,1100.8,80.7);pointer-events:none"><img class="mouth" id="b-s5-dm0" src="assets/new/mouths/s5r-angry/mouth0.png" style="left:630.3px;top:677.1px;width:255.8px;height:255.8px;opacity:1" alt="" />
   <img class="mouth" id="b-s5-dm1" src="assets/new/mouths/s5r-angry/mouth1.png" style="left:630.3px;top:677.1px;width:255.8px;height:255.8px;opacity:0" alt="" />
   <img class="mouth" id="b-s5-dm2" src="assets/new/mouths/s5r-angry/mouth2.png" style="left:630.3px;top:677.1px;width:255.8px;height:255.8px;opacity:0" alt="" />
@@ -123,7 +128,7 @@
       </div>
     </div>
   </div></div></div>
-  <div class="sglow" id="b-s5-egl" style="background:radial-gradient(ellipse 460px 620px at 1386px 570.7px, rgba(150,200,255,.5) 0%, rgba(150,200,255,0) 100%)"></div>
+  <div class="sglow" id="b-s5-egl" style="background:radial-gradient(ellipse 460px 620px at 1386px 570.7px, rgba(150,200,255,.5) 0%, rgba(150,200,255,0) 100%)"></div><!--mo--><div class="mfl" id="b-s5-emfl" style="background:radial-gradient(ellipse 830px 1100px at 1386px 570.7px, rgba(170,205,255,.5) 0%, rgba(170,205,255,0) 100%)"></div><!--/mo-->
   <div class="cool" id="b-s5-ecool"></div><div class="dim" id="b-s5-edim"></div>
 </div></div>
 <!-- f: s5r-angry 8.95 to 10.25 -->
@@ -142,7 +147,7 @@
       </div>
     </div>
   </div></div></div>
-  <div class="sglow" id="b-s5-fgl" style="background:radial-gradient(ellipse 368px 496px at 1808.6px 430.6px, rgba(150,200,255,.5) 0%, rgba(150,200,255,0) 100%)"></div>
+  <div class="sglow" id="b-s5-fgl" style="background:radial-gradient(ellipse 368px 496px at 1808.6px 430.6px, rgba(150,200,255,.5) 0%, rgba(150,200,255,0) 100%)"></div><!--mo--><div class="mfl" id="b-s5-fmfl" style="background:radial-gradient(ellipse 660px 890px at 1808.6px 430.6px, rgba(170,205,255,.5) 0%, rgba(170,205,255,0) 100%)"></div><!--/mo-->
   <div class="wol" data-wol="fm" style="position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;transform:matrix(0.4489,0,0,0.4489,1100.8,80.7);pointer-events:none"><img class="mouth" id="b-s5-fm0" src="assets/new/mouths/s5r-angry/mouth0.png" style="left:630.3px;top:677.1px;width:255.8px;height:255.8px;opacity:1" alt="" />
   <img class="mouth" id="b-s5-fm1" src="assets/new/mouths/s5r-angry/mouth1.png" style="left:630.3px;top:677.1px;width:255.8px;height:255.8px;opacity:0" alt="" />
   <img class="mouth" id="b-s5-fm2" src="assets/new/mouths/s5r-angry/mouth2.png" style="left:630.3px;top:677.1px;width:255.8px;height:255.8px;opacity:0" alt="" />
@@ -151,7 +156,7 @@
 </div></div>
 <!-- g: s5k-spoon 10.25 to 13.00 -->
 <div class="shot" id="b-s5-g" style="opacity:0"><div class="kb" id="b-s5-gkb">
-  <img class="panel" src="assets/new/w/s5k-spoon.png" alt="" />
+  <img class="panel" src="assets/new/w/s5k-spoon.png" alt="" /><!--mo--><div class="mo" id="b-s5-gmo"></div><!--/mo-->
   <div class="cool" id="b-s5-gcool"></div><div class="dim" id="b-s5-gdim"></div>
 </div></div>
 <!-- h: s5r-hand 13.00 to 14.50 -->
@@ -170,12 +175,12 @@
       </div>
     </div>
   </div></div></div>
-  <div class="sglow" id="b-s5-hgl" style="background:radial-gradient(ellipse 598px 806px at 1527.3px 344.5px, rgba(150,200,255,.5) 0%, rgba(150,200,255,0) 100%)"></div>
+  <div class="sglow" id="b-s5-hgl" style="background:radial-gradient(ellipse 598px 806px at 1527.3px 344.5px, rgba(150,200,255,.5) 0%, rgba(150,200,255,0) 100%)"></div><!--mo--><div class="mfl" id="b-s5-hmfl" style="background:radial-gradient(ellipse 900px 1150px at 1527.3px 344.5px, rgba(170,205,255,.5) 0%, rgba(170,205,255,0) 100%)"></div><!--/mo-->
   <div class="cool" id="b-s5-hcool"></div><div class="dim" id="b-s5-hdim"></div>
 </div></div>
 <!-- j: s5k-cover 14.50 to 15.95 -->
 <div class="shot" id="b-s5-j" style="opacity:0"><div class="kb" id="b-s5-jkb">
-  <img class="panel" src="assets/new/w/s5k-cover.png" alt="" />
+  <img class="panel" src="assets/new/w/s5k-cover.png" alt="" /><!--mo--><div class="mo" id="b-s5-jmo"></div><!--/mo-->
   <div class="cool" id="b-s5-jcool"></div><div class="dim" id="b-s5-jdim"></div>
 </div></div>
 <!-- k: s5r-door 15.95 to 21.06 -->
@@ -194,7 +199,7 @@
       </div>
     </div>
   </div></div></div>
-  <div class="sglow" id="b-s5-kgl" style="background:radial-gradient(ellipse 230px 310px at 1458.4px 643.1px, rgba(150,200,255,.5) 0%, rgba(150,200,255,0) 100%)"></div>
+  <div class="sglow" id="b-s5-kgl" style="background:radial-gradient(ellipse 230px 310px at 1458.4px 643.1px, rgba(150,200,255,.5) 0%, rgba(150,200,255,0) 100%)"></div><!--mo--><div class="mfl" id="b-s5-kmfl" style="background:radial-gradient(ellipse 420px 560px at 1458.4px 643.1px, rgba(170,205,255,.5) 0%, rgba(170,205,255,0) 100%)"></div><!--/mo-->
   <div class="wol" data-wol="km" style="position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;transform:matrix(0.464,0,0,0.464,257.8,88.1);pointer-events:none"><img class="mouth" id="b-s5-km0" src="assets/new/mouths/s5r-door/mouth0.png" style="left:360.0px;top:359.6px;width:247.5px;height:247.5px;opacity:1" alt="" />
   <img class="mouth" id="b-s5-km1" src="assets/new/mouths/s5r-door/mouth1.png" style="left:360.0px;top:359.6px;width:247.5px;height:247.5px;opacity:0" alt="" />
   <img class="mouth" id="b-s5-km2" src="assets/new/mouths/s5r-door/mouth2.png" style="left:360.0px;top:359.6px;width:247.5px;height:247.5px;opacity:0" alt="" />
@@ -295,6 +300,91 @@ window.__wideGsap = window.__wideGsap || function (g, C) {
     set0(P(s + "cool"), { opacity: coolV }); set0(P(s + "dim"), { opacity: dimV });
     if (s === "g") { tl.to(P(s + "cool"), { opacity: 0.30, duration: 2.5, ease: "sine.inOut" }, t0); tl.to(P(s + "dim"), { opacity: 0.16, duration: 2.5, ease: "sine.inOut" }, t0); }
   });
+  // MOTION js (new/derived/motion/patch.py): steam, dust motes, monitor flicker on a seeded sub-timeline
+  (function () {
+    const G = window.gsap, MO = G.timeline({ paused: true }), OFF = 6.0, CFG = {"steam":[{"shot":"a","seed":11,"x":[118,176],"y":768,"n":9,"size":[40,104],"rise":[150,215],"drift":[-34,-6],"curl":9,"op":[0.14,0.3],"life":[2.6,3.9],"blur":5.6,"rot":10,"yj":8,"haze":[150,760,120,44,0.1],"t":null},{"shot":"c","seed":11,"x":[118,176],"y":768,"n":9,"size":[40,104],"rise":[150,215],"drift":[-34,-6],"curl":9,"op":[0.14,0.3],"life":[2.6,3.9],"blur":5.6,"rot":10,"yj":8,"haze":[150,760,120,44,0.1],"t":null},{"shot":"g","seed":41,"x":[1468,1506],"y":606,"n":8,"size":[32,84],"rise":[120,165],"drift":[6,30],"curl":7,"op":[0.14,0.3],"life":[2.6,3.9],"blur":4.5,"rot":10,"yj":8,"haze":[1460,604,100,26,0.08],"t":null},{"shot":"j","seed":51,"x":[1350,1480],"y":806,"n":8,"size":[76,46],"rise":[22,40],"drift":[-46,36],"curl":8,"op":[0.24,0.35],"life":[2.4,3.4],"blur":10.6,"rot":6,"yj":4,"haze":[1415,800,180,30,0.14],"t":null}],"flicker":[{"shot":"b","seed":61,"grad":"radial-gradient(ellipse 830px 1100px at 1386px 570.7px, rgba(170,205,255,.5) 0%, rgba(170,205,255,0) 100%)","t0":2.4,"t1":3.9,"fade":null,"lo":0.04,"hi":0.15},{"shot":"d","seed":62,"grad":"radial-gradient(ellipse 660px 890px at 1808.6px 430.6px, rgba(170,205,255,.5) 0%, rgba(170,205,255,0) 100%)","t0":5.05,"t1":7.8,"fade":null,"lo":0.04,"hi":0.15},{"shot":"e","seed":63,"grad":"radial-gradient(ellipse 830px 1100px at 1386px 570.7px, rgba(170,205,255,.5) 0%, rgba(170,205,255,0) 100%)","t0":7.8,"t1":8.95,"fade":null,"lo":0.04,"hi":0.15},{"shot":"f","seed":64,"grad":"radial-gradient(ellipse 660px 890px at 1808.6px 430.6px, rgba(170,205,255,.5) 0%, rgba(170,205,255,0) 100%)","t0":8.95,"t1":10.25,"fade":null,"lo":0.04,"hi":0.15},{"shot":"h","seed":65,"grad":"radial-gradient(ellipse 900px 1150px at 1527.3px 344.5px, rgba(170,205,255,.5) 0%, rgba(170,205,255,0) 100%)","t0":13.0,"t1":14.5,"fade":null,"lo":0.04,"hi":0.15},{"shot":"k","seed":66,"grad":"radial-gradient(ellipse 420px 560px at 1458.4px 643.1px, rgba(170,205,255,.5) 0%, rgba(170,205,255,0) 100%)","t0":15.95,"t1":21.06,"fade":null,"lo":0.06,"hi":0.22}]};
+    const END = OFF + DUR + 1;
+    const rng = (a) => () => { a |= 0; a = (a + 0x6D2B79F5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+    const rr = (R, a, b) => a + R() * (b - a);
+    const mk = (box, css) => { const e = document.createElement("div"); e.style.cssText = css; box.appendChild(e); return e; };
+    const ft = (e, a, b, t, d, ease) => MO.fromTo(e, a, Object.assign({ duration: d, ease: ease || "none", immediateRender: false }, b), t);
+    const win = (c) => c.t ? [OFF + c.t[0], OFF + c.t[1]] : [0, END];
+    // ---- steam: overlapping soft wisps rising off the rim, each cycle new random values (no visible repeat)
+    (CFG.steam || []).forEach((c) => {
+      const box = P(c.shot + "mo"), R = rng(c.seed), [sw, sh] = c.size, [w0, w1] = win(c);
+      const GR = "radial-gradient(ellipse 50% 50% at 50% 56%, rgba(255,250,242,.95) 0%, rgba(255,246,232,.5) 40%, rgba(255,244,228,0) 100%)";
+      if (c.haze) {
+        const [hx, hy, hw, hh, ho] = c.haze;
+        const e = mk(box, `left:${hx - hw / 2}px;top:${hy - hh / 2}px;width:${hw}px;height:${hh}px;border-radius:50%;background:${GR};filter:blur(${Math.max(4, hh * 0.25)}px)`);
+        MO.set(e, { opacity: ho * 0.7 }, 0);
+        let t = 0, cur = ho * 0.7;
+        while (t < END) { const d = rr(R, 1.4, 2.6), nx = ho * rr(R, 0.55, 1.0); ft(e, { opacity: cur }, { opacity: nx }, t, d, "sine.inOut"); cur = nx; t += d; }
+      }
+      for (let k = 0; k < c.n; k++) {
+        const e = mk(box, `left:${-sw / 2}px;top:${-sh / 2}px;width:${sw}px;height:${sh}px;border-radius:50%;background:${GR};filter:blur(${c.blur}px)`);
+        MO.set(e, { opacity: 0 }, 0);
+        let t = w0 + (k / c.n) * c.life[1] + R() * 0.4;
+        while (t < w1) {
+          const life = rr(R, c.life[0], c.life[1]), x0 = rr(R, c.x[0], c.x[1]), y0 = c.y + (R() - 0.5) * c.yj;
+          const rise = rr(R, c.rise[0], c.rise[1]), dr = rr(R, c.drift[0], c.drift[1]);
+          const amp = c.curl * rr(R, 0.5, 1.4) * (R() < 0.5 ? 1 : -1), pk = rr(R, c.op[0], c.op[1]), rot = (R() - 0.5) * 2 * c.rot;
+          // path: up with a slow S-curl that widens as it rises, drifting sideways
+          const xs = [x0, x0 + dr * 0.25 + amp, x0 + dr * 0.6 - amp * 1.4, x0 + dr];
+          const d3 = life / 3;
+          for (let i = 0; i < 3; i++) ft(e, { x: xs[i] }, { x: xs[i + 1] }, t + i * d3, d3, "sine.inOut");
+          ft(e, { y: y0 }, { y: y0 - rise }, t, life, "power1.out");
+          ft(e, { scaleX: 0.5, scaleY: 0.7, rotation: 0 }, { scaleX: 1.55, scaleY: 1.3, rotation: rot }, t, life, "sine.out");
+          ft(e, { opacity: 0 }, { opacity: pk }, t, life * 0.3, "sine.out");
+          ft(e, { opacity: pk }, { opacity: 0 }, t + life * 0.3, life * 0.7, "sine.in");
+          t += life * rr(R, 0.92, 1.12);
+        }
+      }
+    });
+    // ---- dust motes: tiny warm specks inside the sun shaft (centre line a->b, width w), wandering and glinting
+    (CFG.motes || []).forEach((c) => {
+      const box = P(c.shot + "mo"), R = rng(c.seed), [ax, ay] = c.a, [bx, by] = c.b;
+      const L = Math.hypot(bx - ax, by - ay), nx = -(by - ay) / L, ny = (bx - ax) / L;
+      let made = 0, tries = 0;
+      while (made < c.n && tries < 4000) {
+        tries++;
+        const u = R(), v = R() - 0.5, x = ax + (bx - ax) * u + nx * v * c.w, y = ay + (by - ay) * u + ny * v * c.w;
+        if (c.ex.some(([ex, ey, er]) => Math.hypot(x - ex, y - ey) < er)) continue;
+        const wgt = Math.min(1, (0.5 - Math.abs(v)) * 3.5, u * 5, (1 - u) * 5);
+        if (wgt < 0.25) continue;
+        made++;
+        const big = R() < 0.2, s = big ? rr(R, 9, 13) : rr(R, 4, 6.5);
+        const e = mk(box, `left:${x - s / 2}px;top:${y - s / 2}px;width:${s}px;height:${s}px;border-radius:50%;` +
+          `mix-blend-mode:normal;background:radial-gradient(circle, rgba(255,253,243,1) 0%, rgba(255,248,226,.9) 32%, rgba(255,240,205,0) 70%);` + (big ? "filter:blur(2px)" : ""));
+        const pk = rr(R, 0.3, 0.4) * wgt * (big ? 0.75 : 1);
+        // wander around home: legs of 3 to 6 s to random points within ~34 px, with a slight downward settle
+        let t = 0, px = 0, py = 0;
+        MO.set(e, { x: 0, y: 0, opacity: pk * 0.6 }, 0);
+        while (t < END) { const d = rr(R, 3, 6), qx = rr(R, -34, 34), qy = rr(R, -24, 30);
+          ft(e, { x: px, y: py }, { x: qx, y: qy }, t, d, "sine.inOut"); px = qx; py = qy; t += d; }
+        // glint: opacity drifts between dim and peak, sometimes a brief catch of the light
+        t = 0; let cur = pk * 0.6;
+        while (t < END) { const d = rr(R, 0.7, 2.4), nv = R() < 0.15 ? Math.min(0.42, pk * 1.3) : pk * rr(R, 0.45, 1.0);
+          ft(e, { opacity: cur }, { opacity: nv }, t, d, "sine.inOut"); cur = nv; t += d; }
+      }
+    });
+    // ---- monitor flicker: the screen glow on him and the wall wobbles a few percent, irregular, while the game runs
+    (CFG.flicker || []).forEach((c) => {
+      const e = P(c.shot + "mfl"), R = rng(c.seed);
+      MO.set(e, { opacity: 0 }, 0);
+      let t = OFF + c.t0, cur = (c.lo + c.hi) / 2;
+      MO.set(e, { opacity: cur }, t);
+      const t1 = OFF + c.t1 + (c.fade ? 0 : 0.1);
+      while (t < t1) { const d = rr(R, 0.05, 0.22), nv = R() < 0.12 ? c.hi * 1.25 : rr(R, c.lo, c.hi);
+        ft(e, { opacity: cur }, { opacity: nv }, t, d * rr(R, 0.4, 0.8), "none"); cur = nv; t += d; }
+      if (c.fade) ft(e, { opacity: cur }, { opacity: 0 }, OFF + c.t1, c.fade, "sine.inOut");
+    });
+    // ---- drive MO from the scene timeline (piecewise: scene [t0, t1] plays MO from m0 to m1)
+    (CFG.timemap || [[0, DUR, OFF, OFF + DUR]]).forEach(([t0, t1, m0, m1]) =>
+      tl.fromTo(MO, { time: m0 }, { time: m1, duration: t1 - t0, ease: "none", immediateRender: false, overwrite: false }, t0));
+    MO.time(OFF);
+  })();
+  // /MOTION js
   tl.set({}, {}, DUR);
   window.__timelines[SID] = tl;
 })(window.__wideGsap(window.gsap, {"b-s5-akb":{"p":[0.9202,0.9202,11.9,-262.3],"origin":[551.2,378.9],"xy":null},"b-s5-acool":{"p":[0.9202,0.9202,11.9,-262.3],"origin":null,"xy":null},"b-s5-adim":{"p":[0.9202,0.9202,11.9,-262.3],"origin":null,"xy":null},"b-s5-bkb":{"p":[0.7,0.7,854.0,-115.3],"origin":[1386.0,570.7],"xy":null},"b-s5-bgl":{"p":[1.0,1.0,1006.0,-429.3],"origin":null,"xy":null},"b-s5-bcool":{"p":[0.7,0.7,854.0,-115.3],"origin":null,"xy":null},"b-s5-bdim":{"p":[0.7,0.7,854.0,-115.3],"origin":null,"xy":null},"b-s5-ckb":{"p":[0.9202,0.9202,11.9,-262.3],"origin":[551.2,378.9],"xy":null},"b-s5-ccool":{"p":[0.9202,0.9202,11.9,-262.3],"origin":null,"xy":null},"b-s5-cdim":{"p":[0.9202,0.9202,11.9,-262.3],"origin":null,"xy":null},"b-s5-dkb":{"p":[0.8,0.8,815.9,-234.6],"origin":[1423.9,405.4],"xy":null},"b-s5-dgl":{"p":[0.8,0.8,944.6,-257.4],"origin":null,"xy":null},"b-s5-dcool":{"p":[0.8,0.8,815.9,-234.6],"origin":null,"xy":null},"b-s5-ddim":{"p":[0.8,0.8,815.9,-234.6],"origin":null,"xy":null},"b-s5-ekb":{"p":[0.7,0.7,854.0,-115.3],"origin":[1386.0,570.7],"xy":null},"b-s5-egl":{"p":[1.0,1.0,1006.0,-429.3],"origin":null,"xy":null},"b-s5-ecool":{"p":[0.7,0.7,854.0,-115.3],"origin":null,"xy":null},"b-s5-edim":{"p":[0.7,0.7,854.0,-115.3],"origin":null,"xy":null},"b-s5-fkb":{"p":[0.8,0.8,815.9,-234.6],"origin":[1423.9,405.4],"xy":null},"b-s5-fgl":{"p":[0.8,0.8,944.6,-257.4],"origin":null,"xy":null},"b-s5-fcool":{"p":[0.8,0.8,815.9,-234.6],"origin":null,"xy":null},"b-s5-fdim":{"p":[0.8,0.8,815.9,-234.6],"origin":null,"xy":null},"b-s5-gkb":{"p":[0.75,0.75,865.3,-75.9],"origin":[1225.3,674.1],"xy":null},"b-s5-gcool":{"p":[0.75,0.75,865.3,-75.9],"origin":null,"xy":null},"b-s5-gdim":{"p":[0.75,0.75,865.3,-75.9],"origin":null,"xy":null},"b-s5-hkb":{"p":[0.9,0.9,495.4,-366.2],"origin":[1071.4,803.8],"xy":null},"b-s5-hgl":{"p":[1.3,1.3,695.3,-1345.5],"origin":null,"xy":null},"b-s5-hcool":{"p":[0.9,0.9,495.4,-366.2],"origin":null,"xy":null},"b-s5-hdim":{"p":[0.9,0.9,495.4,-366.2],"origin":null,"xy":null},"b-s5-jkb":{"p":[0.8,0.8,1021.9,-205.2],"origin":[1469.9,834.8],"xy":null},"b-s5-jcool":{"p":[0.8,0.8,1021.9,-205.2],"origin":null,"xy":null},"b-s5-jdim":{"p":[0.8,0.8,1021.9,-205.2],"origin":null,"xy":null},"b-s5-kkb":{"p":[0.75,0.75,116.6,-89.1],"origin":[476.6,300.9],"xy":null},"b-s5-kgl":{"p":[0.5,0.5,1078.4,113.1],"origin":null,"xy":null},"b-s5-kcool":{"p":[0.75,0.75,116.6,-89.1],"origin":null,"xy":null},"b-s5-kdim":{"p":[0.75,0.75,116.6,-89.1],"origin":null,"xy":null}}));
