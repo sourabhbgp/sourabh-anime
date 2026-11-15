@@ -1,5 +1,17 @@
 # State
 
+## 2026-11-16 (early morning): Reel 10 "Thoda Waqt" STARTED; Scene 1 storyboard APPROVED (branch `reel/10-thoda-waqt`)
+
+- Project `projects/thoda-waqt-hi/` (script.md = Sourabh's final script, 7 scenes, about 2:25, 9:16). Studio board
+  `projects/thoda-waqt-hi/board` (Step 1 refs + Scene 1, 39 frames, all approved); options board `lead-options` (his
+  picks only). Studio got: Characters and places step with the gate (mandatory), the project drawer, one project in view.
+- Lead locked: `brand/characters/lead/` = phase 2 only (master-face.png, faces/, body.png = LV-M8 build, oversized
+  tee); phase 1 archived on HF. Look: reel 8 style (rich illustrated anime), the house = reel 8's home in natural colours.
+- Method that worked: director plan (konte), section sequence images per script block, full-size frames, his rejects in
+  Studio; close-ups of a held pose = crops of the master; light and set locked in DETAILS.md.
+- NEXT: Scene 2 (next morning with Mummy): Step 1 refs (Mummy early morning, his bedroom, match frame from S1-08c),
+  director plan, sequences, frames. Audio after all storyboards (his order). Tear drop and rain = motion design later.
+
 ## 2026-11-15 (night): Studio built (branch `tool/studio`): the live storyboard page, step 1 of the visual pipeline
 
 - `studio/` (React + Node, http://127.0.0.1:4747, `npm --prefix studio start`): boards fill live as agents write
