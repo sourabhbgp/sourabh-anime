@@ -25,6 +25,14 @@ already gone before she walks away. It changes at "Ab mann badal gaya": from hop
   hair strands and skirt hem drift right, umbrella tips a little left into it, leaves lean right; his wet hair and tee
   are heavy and barely move. The rain layer in the video slants the same way.
 
+- HIS SPOT IS LOCKED (Sourabh 2026-11-16: "the boy's position keeps changing, sometimes close to the gate, sometimes
+  far"): he stands ONE STEP (about 60 cm) in front of the open gate, centred on the gate opening, on the wet road just
+  past the kerb line. The open gate leaf is directly behind him, its arch top level with his head; the left gate pillar
+  is behind his right shoulder (picture left of him), the porch lamp is above and behind him over the gate. He never
+  moves from this spot until the half step toward her (S1-03fb: one half step, about 30 cm, toward her, then he stays
+  there) and he kneels on that same spot. Every frame that shows the gate must show it at this distance: gate bars
+  right behind him, never metres away, never beside him. In his close and medium shots (camera on her side looking at the house) the gate bars and left pillar fill the background right behind his head, soft focus, porch lamp above; never the lane or a far-off gate (S1-03c v1 had the gate far down the lane).
+
 ## Floor plan (from above)
 
 ```
