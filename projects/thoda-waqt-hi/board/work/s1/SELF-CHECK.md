@@ -44,3 +44,50 @@ S1-07b, S1-08dc, S1-04sa, S1-04sb, S1-04sc (drawn now); S1-05pb, S1-05pc (wait w
 
 S0-across and S0-downlane were not used after Sourabh removed them (S1-03ha was drawn with S0-across before that note,
 but its background matches the opposite side of S0-street, so it was kept).
+
+## Last 8 frames redone as one set (LIGHT AND SET LOCK, Sourabh 2026-11-16)
+Master S1-08b drawn first (S0-gate set, lamp above the door behind him, warm rim on his back, cool front, gate one
+step behind). Then S1-07a, S1-07i1, S1-08da as new cameras on the same set (S1-08b + S0-gate attached, the lamp's place
+stated per camera), S1-07t as an edit of S1-05ta with S1-08b attached, and S1-07b, S1-08db, S1-08dc as edits of their
+base. Checked side by side: one lamp above the door (upper left whenever the camera faces the house), the same house
+and arched gate right behind him in all 8, warm rim from behind, cool front; S1-08da to S1-08dc: drop at the chin, in
+the air, on the hand; eyes hidden throughout.
+
+## S1-08da/db/dc redo (Sourabh: "he looks like a child, and you changed the frame")
+S1-08da redrawn from its SEQ2-P5 cell (planned CLOSE framing: bowed chin and fringe at the top, hand on the thigh at the
+bottom, drop between), with body.png + S0-lead-wet for adult proportions (about 21, 8 heads, long forearms, adult
+hands) and S1-08b as the same-person and light reference; S1-08db/dc are edits of it. Knees a hand-width apart (Sourabh)
+added to the kneeling frames S1-08b and S1-07t as one-change edits. Lesson: a fix changes only what was asked; the
+composition comes from the planned cell.
+
+## S1-08da/db/dc legs (Sourabh: "the legs did not come well")
+S1-08da: edit changing only the legs (both thighs side by side, knees a hand-width apart, two shorts openings, left hand
+on the far thigh). S1-08db/dc: edits of the new S1-08da for the drop; the edit opened his eyes again and pressed the
+knees together, so the head band (above the chin) and the knees band were pasted from S1-08da (frames aligned, shift 0),
+keeping each frame's own drop and hand.
+
+## S1-08g (new cut from version 1: hands insert)
+S1-08ga: drawn with v1 SEQ1-P5 cell 6 as composition, S1-08dc as same person/legs/light, body.png, S0-gate: both hands
+flat on the thighs, tear bead on the right hand (picture left, camera facing him), five fingers each, gate soft behind,
+warm rim from behind. S1-08gb: edit of S1-08ga (v1 cell 7 for the grip): fingers grip the shorts, bead kept. Its knees
+came a little closer than in S1-08ga; pasting the knees band from S1-08ga ghosted the knee (the gripped shorts hem
+sits lower), so the plain edit was kept.
+
+## Part 5 follows the version 1 breakdown (SEQ1-P5)
+New: S1-08a (v1 cell 5: medium close kneeling, head bowed, hands on thighs, eyes hidden, gate right behind) and
+S1-08i2 (v1 cell 8: a drop breaks the porch lamp's reflection in the puddle beside his knee), both with S1-08b as the
+same person/light and the locked set. The other part 5 frames already used their v1 cameras (cells 1-4, 6, 7, 9) and
+were left as they are. Order checked side by side against SEQ1-P5: S1-07a, 07b, 07i1, 07t, 08a, 08da-dc, 08ga, 08gb,
+08i2, 08b.
+
+## Last frame and match frame (measured on a 10% grid, 941x1672)
+- S1-08b v6: full-size redraw with a layout guide (head oval, hands), then reframed 1.14x to hit the head box exactly.
+  Head crown ~19.5%, hidden chin ~41% (head ~21.5% of height), centre ~45.5% x / 30% y; hands ~77% (note: about 70%);
+  gate bars behind, lamp upper left, eyes hidden, knees apart.
+- S1-08c (match frame): a direct full-size draw came out too close (head ~37%), so the exact 1.35x push of S1-08b's raw
+  draw was cropped and redrawn sharp by a Codex edit (aligned to the crop, shift 0). Head crown ~15%, chin ~44% (head
+  ~29% of height), skull ~41% of width (~50% with loose hair spikes), centre ~44% x / 29.5% y.
+  Off the DETAILS numbers: shoulder line ~33% (asked 52-55%) and the gripping hands enter at the bottom (asked out of
+  frame), because in this pose the bowed head hangs in front of his chest. Scene 2's first frame should copy the head
+  box above; its shoulders can follow this frame, or this frame can be redrawn with the head lower relative to the
+  shoulders if the shoulder numbers must hold.

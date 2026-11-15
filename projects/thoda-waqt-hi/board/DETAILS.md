@@ -140,3 +140,16 @@ The match frame is the END of the S1-08r push (the end box on S1-08b, 1.35x of t
   Hands are out of frame (below).
 - **Light:** warm rim on the top of the hair and the left shoulder (from upper left), cool blue fill elsewhere. Scene 2
   swaps this for cool morning light; the head position, size and angle stay.
+
+## LIGHT AND SET LOCK (Sourabh 2026-11-16, last 8 frames: "light position is not constant; it must look like the same
+person, same place, only the camera and his position changing")
+- ONE warm light: the porch lamp on the wall ABOVE THE FRONT DOOR, behind the gate, as in S0-gate. Nothing else is a
+  warm lamp (no lamp on a gate pillar, no extra wall lamps). The lit window is to the RIGHT of the door.
+- He kneels one step in front of the gate, facing the lane, back to the house. So the lamp is BEHIND him and a little
+  to his right-hand side (picture left when the camera faces the house): a warm rim on the back of his head, shoulders
+  and the edges of his arms; his front and face are lit cool blue from the open lane. Wet ground in front of him shows
+  the lamp's warm streak reflection running from the gate toward the camera.
+- Camera facing the house: lamp upper left above the door, gate right behind him. Camera at his side or front: the
+  gate bars and pillar fill the background close behind him (one step), soft focus, the lamp glow above them; never a
+  house far away down the lane.
+- Same house drawing in every frame (copy S0-gate: door left with lamp above, window right, arched gate in front).
