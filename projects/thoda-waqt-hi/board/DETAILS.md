@@ -17,8 +17,13 @@ already gone before she walks away. It changes at "Ab mann badal gaya": from hop
   runs off to the RIGHT (bending gently, uneven neighbours, a leaning pole with cables, a covered scooter, far
   streetlights). No big pothole near the house.
 - Him: `brand/characters/lead/` + approved `S0-lead`, `S0-lead-wet` (build = body.png). Her: approved `S0-girl-back`
-  (denim jacket, floral midi skirt, wavy shoulder-length hair, NAVY umbrella). Style: reel 8 (rich illustrated anime);
+  (denim jacket, floral midi skirt, wavy shoulder-length hair, NAVY umbrella with the shaft in her RIGHT hand, brown
+  ankle boots). The older wardrobe notes below (kurti, black umbrella, left hand) are replaced by this. Style: reel 8 (rich illustrated anime);
   the lead sheets are the approved look of him.
+
+- WIND (2026-11-16): a light steady wind from picture LEFT to picture RIGHT (house side toward the lane exit): her
+  hair strands and skirt hem drift right, umbrella tips a little left into it, leaves lean right; his wet hair and tee
+  are heavy and barely move. The rain layer in the video slants the same way.
 
 ## Floor plan (from above)
 
@@ -46,8 +51,8 @@ already gone before she walks away. It changes at "Ab mann badal gaya": from hop
 - **The boy** stands in that warm pool, about one step outside his gate, facing the lane. **The girl** stands on the
   lane about 1.5 m in front of him, a little to his right, under her umbrella, in the cool blue just at the edge of the
   pool (the canopy rim catches a little warm light).
-- **The camera** is always on the lane side, behind and a little beside her LEFT shoulder. It never crosses to the
-  gate side.
+- **The camera** is always on the lane side, behind and a little beside her LEFT shoulder. It crosses to the gate
+  side once only: S1-05r, over his shoulder as she walks away (she walks away from camera, so no face).
 
 ## The line and screen sides (never flip)
 
@@ -91,14 +96,31 @@ already gone before she walks away. It changes at "Ab mann badal gaya": from hop
 ## Framing rules for this scene
 
 - Characters at most about half the frame in wides; faces in the upper third; nothing important in the bottom 20%.
-- One foreground at most, different per shot: her shoulder and canopy (S1-01, S1-02), the canopy rim blur (S1-03),
-  none (S1-04), a dark wet electric pole at the right edge (S1-05), none after.
-- Camera heights: eye level (S1-01 to S1-05), a little above his eyes (S1-06), low about 1 m (S1-07), his kneeling
-  shoulder height looking slightly down (S1-08).
+- Camera set (revision 2026-11-16; each position used at most twice; inserts are their own small pictures):
+
+| Code | Size, angle, height | Cuts |
+|---|---|---|
+| C1 | medium wide two-shot, LOW (lens at her waist, tilted up), behind her left shoulder | S1-01 |
+| C2 | MCU on him over her shoulder, eye level | S1-02 |
+| C3 | CU on him, eye level, face on the left third about 45% wide | S1-03, S1-03c |
+| C4 | CU on him, tighter (55%), slightly HIGH | S1-04 |
+| C5 | ECU his eyes only, eye level | S1-04e |
+| C6 | WIDE, eye level, drawn on S0-gate | S1-05 |
+| C7 | REVERSE over HIS left shoulder from the gate side, down the lane | S1-05r |
+| C8 | MEDIUM waist up, slightly HIGH, from where she stood | S1-06 |
+| C9 | WIDE, LOW (about 40 cm), him left, empty lane right | S1-07 |
+| C10 | HIGH WIDE (about 4 m up, looking down 40 degrees) | S1-07h |
+| C11 | MCU kneeling, his shoulder height, front right, slightly down | S1-08, S1-08r |
+| Inserts | her hand on the shaft (S1-01i1), his dripping hand (S1-03i1), her canopy rim from low (S1-03i2), her boot in the puddle (S1-05i1), his knee in the puddle (S1-07i1), his hands grip (S1-08i1), a drop in the puddle (S1-08i2) | |
+
+- One foreground at most, different per shot and only a real object (parallax allowed only then): her shoulder and
+  canopy (S1-01), her canopy rim (S1-02), the wet pole (S1-05), his shoulder (S1-05r). None elsewhere.
+- Light: warm porch lamp shared while she is there (S1-01 to S1-05); colder blue around him from S1-05r on (the lamp
+  only a rim and a road streak).
 
 ## The LAST frame (end of S1-08): Scene 2 copies this
 
-The match frame is the END of the S1-08 push (the end box on S1-08a, 1.35x).
+The match frame is the END of the S1-08r push (the end box on S1-08b, 1.35x of the S1-08a/S1-08b drawing).
 
 - **Head position:** centre of the head (middle of the skull, crown to the hidden face) at **45% across from the left,
   30% down from the top** of the 9:16 frame.
