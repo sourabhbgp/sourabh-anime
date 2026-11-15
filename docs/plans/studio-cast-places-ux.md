@@ -306,3 +306,20 @@ scenes creation." Replace the single "Storyboard" group in the drawer with numbe
   steps when they exist, same pattern, never as empty placeholders now.
 - On the Board, the section title reads "Step 1: Characters and places" and the first scene line "Step 2: Scenes"
   is not needed (scene titles stay as they are); the gated "Waits for" line stays as in section 5.
+
+## 12. Amendment (Sourabh, 2026-11-16): the drawer's hierarchy
+
+"Section and sub section is not clearly defined." Built from `docs/plans/studio-drawer-hierarchy-brief.md`:
+
+- **Heading** ("Boards"): 11 px uppercase, letter-spaced, muted, 12 px above it, not clickable.
+- **One row style** for boards, steps and scenes; a long name takes two lines, then an ellipsis (full name in `title`).
+- **Nesting**: with two or more boards, the open board's steps hang under its row; scenes hang under the "Scenes" row
+  (with or without refs, "Scenes" has step number 2 only when step 1 exists). Each level sits on a 1 px
+  `--sidebar-border` guide line under the parent's mark column (24 px from the drawer edge, then 16 px further).
+- **Parent rows** (boards, "Scenes") end in a chevron; clicking the open board or "Scenes" collapses or opens its
+  rows (remembered in `localStorage` `studio.nav.closed`); clicking another board opens it.
+- **Active**: the open board = `--sidebar-accent` fill and a 2 px `--primary` bar on the left; the focused section =
+  half that fill. A collapsed "Scenes" takes the section fill when the focused frame is in one of its scenes.
+- **Names**: a board titled "<Project>: <rest>" shows "<Rest>". The project of two or more boards is named by the
+  title they share ("Thoda Waqt" for "Thoda Waqt" and "Thoda Waqt: character options"), else by the folder.
+- Shots: `docs/plans/cast-places/shots/drawer-1440-{refs,norefs}-{dark,light}.png`; checks in `test-refs.mjs`.

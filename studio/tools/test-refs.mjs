@@ -87,6 +87,7 @@ async function setNav(open) {
   if (now !== open) await key('\\', 500);
 }
 async function shot(name) {
+  await page.mouse.move(700, 800); // the status line: no hover left on a drawer row
   await sleep(500);
   await page.screenshot({ path: path.join(SHOTS, `${name}.png`) });
 }
@@ -294,19 +295,88 @@ try {
   // ---------- one project: two boards of one project, then another project ----------
   const sib = path.join(root, 'board-b');
   fs.mkdirSync(path.join(sib, 'frames'), { recursive: true });
-  fs.writeFileSync(path.join(sib, 'konte.json'), JSON.stringify({ title: 'Second board', aspect: '9:16', cuts: [{ id: 'S1-01', secs: 1, panels: [{ img: 'frames/S1-01.png' }] }] }));
-  await api('POST', '/api/boards', { path: sib });
+  const sibCuts = [['S1-01', 'Lead build options'], ['S2-01', 'Girl options'], ['S3-01', 'Gate options']].map(([cid, scene]) => ({ id: cid, scene, secs: 1, panels: [{ img: `frames/${cid}.png` }] }));
+  fs.writeFileSync(path.join(sib, 'konte.json'), JSON.stringify({ title: 'Fixture: characters and places: character options', aspect: '9:16', cuts: sibCuts }));
+  const { id: idSib } = await api('POST', '/api/boards', { path: sib });
   await api('POST', '/api/boards/current', { id });
   const two = await api('GET', '/api/boards');
-  check('two boards under one folder: one project named by the folder, both listed', two.boards.length === 2 && two.project.name === path.basename(root), JSON.stringify(two.project));
+  check('two boards under one folder: one project, named by the title the boards share, both listed', two.boards.length === 2 && two.project.name === 'Fixture: characters and places', JSON.stringify(two.project));
   await until(async () => (await page.locator('[data-nav-board]').count()) === 2, 8000);
   check('the drawer shows a "Boards" group with both', (await page.locator('[data-nav-board]').count()) === 2);
+
+  // ---------- the drawer's hierarchy (docs/plans/studio-drawer-hierarchy-brief.md) ----------
+  const look = () =>
+    page.evaluate(() => {
+      const q = (s) => document.querySelector(s);
+      const h = q('[data-nav-heading]');
+      const hs = h && getComputedStyle(h);
+      const cur = q('[data-nav-current="1"]');
+      const bar = cur && getComputedStyle(cur, '::before');
+      const group = q('[data-nav-children="board"]');
+      const scenes = q('[data-nav-children="scenes"]');
+      const xOf = (s) => Math.round(q(s)?.getBoundingClientRect().left ?? -1);
+      return {
+        heading: h ? { text: h.innerText, size: hs.fontSize, upper: hs.textTransform, button: h.closest('button') != null } : null,
+        boards: [...document.querySelectorAll('[data-nav-board]')].map((e) => [e.getAttribute('data-nav-current'), e.innerText.split('\n')[0]]),
+        curFill: cur && getComputedStyle(cur).backgroundColor,
+        bar: bar ? [bar.width, bar.backgroundColor] : null,
+        guide: group ? [getComputedStyle(group).borderLeftWidth, xOf('[data-nav-children="board"]')] : null,
+        stepsInBoard: !!group?.querySelector('[data-nav-step="scenes"]'),
+        scenesGuide: scenes ? [getComputedStyle(scenes).borderLeftWidth, xOf('[data-nav-children="scenes"]')] : null,
+        sceneRows: scenes ? [...scenes.querySelectorAll('[data-nav-section]')].map((e) => e.innerText.split('\n')[0]) : [],
+        chevrons: document.querySelectorAll('[data-nav-chevron]').length,
+        sectionFill: q('[data-nav-section="refs"]') && getComputedStyle(q('[data-nav-section="refs"]')).backgroundColor,
+        stepNo: q('[data-nav-step="scenes"]')?.innerText.trim().split(/\s+/)[0],
+        scroll: document.querySelector('[data-nav] nav').scrollWidth > document.querySelector('[data-nav] nav').clientWidth,
+      };
+    });
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await key('Home', 400);
+  let L = await look();
+  check('drawer heading "Boards": 11 px uppercase, not a button', L.heading?.text.toUpperCase() === 'BOARDS' && L.heading.size === '11px' && L.heading.upper === 'uppercase' && !L.heading.button, JSON.stringify(L.heading));
+  check('board rows: the open board first, the other shows "Character options" (project prefix dropped, capitalised)', JSON.stringify(L.boards) === JSON.stringify([['1', 'Fixture: characters and places'], ['0', 'Character options']]), JSON.stringify(L.boards));
+  check('the open board row: accent fill and a 2 px bar on the left', !!L.curFill && L.curFill !== 'rgba(0, 0, 0, 0)' && L.bar?.[0] === '2px', JSON.stringify([L.curFill, L.bar]));
+  check('the steps sit under the open board on a 1 px guide line; scenes under "Scenes" on a second guide line further in', L.stepsInBoard && L.guide?.[0] === '1px' && L.scenesGuide?.[0] === '1px' && L.scenesGuide[1] > L.guide[1] && L.sceneRows.join(',') === 'Scene 1: The gate,Scene 2: The walk home', JSON.stringify([L.guide, L.scenesGuide, L.sceneRows]));
+  check('the focused section row (step 1) is lighter than the open board row; no sideways scroll', !!L.sectionFill && L.sectionFill !== L.curFill && !L.scroll, JSON.stringify([L.sectionFill, L.curFill]));
+  check('parent rows carry a chevron: two boards and "Scenes"', L.chevrons === 3, String(L.chevrons));
+  await shot('drawer-1440-refs-dark');
+  await page.locator('[data-nav-step="scenes"]').click();
+  await sleep(300);
+  check('"Scenes" collapses its scenes and opens them again', (await page.locator('[data-nav-children="scenes"]').count()) === 0 && (await page.locator('[data-nav-step="scenes"]').getAttribute('aria-expanded')) === 'false');
+  await page.locator('[data-nav-step="scenes"]').click();
+  await sleep(300);
+  check('"Scenes" open again (remembered per viewer)', (await page.locator('[data-nav-children="scenes"]').count()) === 1 && !(await page.evaluate(() => localStorage.getItem('studio.nav.closed'))).includes('scenes:'));
+  await page.locator(`[data-nav-board="${id}"]`).click();
+  await sleep(300);
+  check('the open board row collapses its steps', (await page.locator('[data-nav-children="board"]').count()) === 0);
+  await page.locator(`[data-nav-board="${id}"]`).click();
+  await sleep(300);
+  const lightOn = async () => {
+    // "Light look" is one toggle row in the menu
+    await page.locator('[data-menu]').click();
+    await page.getByRole('menuitem', { name: 'Light look' }).click();
+    await sleep(400);
+    await key('Escape', 200);
+  };
+  await lightOn();
+  await shot('drawer-1440-refs-light');
+  // the board with no refs: its scenes still sit under a "Scenes" parent row, with no step number
+  await page.locator(`[data-nav-board="${idSib}"]`).click();
+  await until(async () => (await page.locator(`[data-nav-board="${idSib}"]`).getAttribute('data-nav-current')) === '1', 8000);
+  await sleep(600);
+  L = await look();
+  check('board without refs: "Scenes" (no step number) under the board, its three scenes nested on a guide line', L.stepsInBoard && L.stepNo === 'Scenes' && L.sceneRows.join(',') === 'Lead build options,Girl options,Gate options' && L.scenesGuide?.[0] === '1px' && JSON.stringify(L.boards) === JSON.stringify([['0', 'Fixture: characters and places'], ['1', 'Character options']]), JSON.stringify([L.stepNo, L.sceneRows, L.boards]));
+  await shot('drawer-1440-norefs-light');
+  await lightOn();
+  await shot('drawer-1440-norefs-dark');
+  await page.locator(`[data-nav-board="${id}"]`).click();
+  await until(async () => (await page.locator(`[data-nav-board="${id}"]`).getAttribute('data-nav-current')) === '1', 8000);
   const other = copyBoard('loop', { tag: 'refs-other' });
   const open = await cli('open', other.dir, '--port', String(PORT));
   check('cli open prints the URL', open.code === 0 && open.out.trim() === `http://127.0.0.1:${PORT}/`, open.out.trim() || open.err);
   const followed = await until(async () => (await page.locator('[data-nav-project]').innerText()) === 'Fixture: agent loop (loop, 10 slots)', 9000);
   const nav3 = await page.locator('[data-nav]').innerText();
-  check('the page follows to the new project and shows nothing of the old one', !!followed && !nav3.includes('characters and places') && !nav3.includes('Second board') && (await page.locator('[data-board-switcher], [data-elsewhere], [data-show-test]').count()) === 0, nav3.split('\n')[0]);
+  check('the page follows to the new project and shows nothing of the old one', !!followed && !nav3.includes('characters and places') && !nav3.includes('Character options') && (await page.locator('[data-board-switcher], [data-elsewhere], [data-show-test]').count()) === 0, nav3.split('\n')[0]);
   const dead = await cli('open', other.dir, '--port', '4799');
   check('cli open with no Studio: "Studio is not running", exit 1', dead.code === 1 && /Studio is not running/.test(dead.err), dead.err.trim());
   check('no page errors', errors.length === 0, errors.join(' | '));
