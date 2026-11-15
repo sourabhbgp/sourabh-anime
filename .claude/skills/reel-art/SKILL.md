@@ -27,6 +27,14 @@ Same ChatGPT image model; each image lands straight at its `out` path. Run `--he
   `used_percent` reaches 98; only then ration and ask. Brief art agents "quality first, no retry cap, floor 98".
 - Chrome + ChatGPT (below) is the fallback only: when Codex is down, the limit is reached, or a chat must be shared.
 
+## Step 0: characters and places, approved before any scene frame
+
+Sourabh, 2026-11-15: "finalize the character, finalize the environment, then only we move." Per scene, first draw
+the refs it uses: a character sheet per character in that scene's costume and state (front, three-quarter, back, plus
+the face or pose the scene needs most) and a character-free master per place (night or day as the scene). They go
+into Studio's "Characters and places" section (studio skill) and he approves them; only then the scene's frames.
+Every frame attaches the approved refs, never a frame drawn before them.
+
 ## Before generating anything: the image plan
 
 Write this table first, in the art brief or ART-MAP, and count:

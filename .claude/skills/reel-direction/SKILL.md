@@ -16,6 +16,9 @@ depth, one warm source in a cool field, one idea per frame, camera set per scene
 ## Before any panel: the scene plan
 
 Write this per scene at the top of the storyboard:
+0. **Characters and places it uses** (each character in this scene's costume and state, each place): they become the
+   scene's refs, drawn and approved by Sourabh before any frame (reel and reel-art skills, Step 0). PROVEN (Sourabh
+   2026-11-15)
 1. **What the scene is about in one line,** and when it changes ("together in body, apart in opinion; she wins").
    Shots follow this, not who is talking. GUESS (mn2Dcy-NDTw 04:00)
 2. **Floor plan and the line:** where each person stands, who is screen left and right, which way each faces. Sides

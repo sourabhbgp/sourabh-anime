@@ -9,3 +9,7 @@ One line each: date, project, what he said (his words where possible), what it w
 | Date | Project | Feedback | Idea for the fix |
 |---|---|---|---|
 | 2026-11-15 | (build) | Overview map (`M`) not built; build only if he scrolls to find rejects on a real board | spec in docs/plans/studio-ux.md section 7 |
+| 2026-11-15 | thoda-waqt-hi | "Before scenes we have to finalize the character and the environment... this is missing from the pipeline"; wide character sheets squeezed into 9:16 tiles ("the character should be in a bigger, better frame") | Building now: docs/plans/studio-cast-places-brief.md |
+| 2026-11-15 | thoda-waqt-hi | "When I'm working on one project, why am I seeing the other board, other sample boards? Remove all that." | Building now (part C); hot fix: boards.json trimmed to the one project |
+| 2026-11-16 | thoda-waqt-hi | "Add a navigation drawer on the left side, closable, similar to the Sourabh community project... navigation between scenes, drafts, sound... later we will use this to run all the pipeline"; both themes | Building now (brief part E) |
+| 2026-11-16 | thoda-waqt-hi | "What is this add board and previous project shown here?" (Add board dialog offered the reel 8 board) | Building now (brief part F): no Add board or switcher in his page |
