@@ -91,3 +91,31 @@ were left as they are. Order checked side by side against SEQ1-P5: S1-07a, 07b, 
   frame), because in this pose the bowed head hangs in front of his chest. Scene 2's first frame should copy the head
   box above; its shoulders can follow this frame, or this frame can be redrawn with the head lower relative to the
   shoulders if the shoulder numbers must hold.
+
+## Feet pair redrawn (Sourabh: the meaning did not read)
+S1-01f: side view at ground level, low horizon, legs leaving the top edge (first try had legs ending in mid-air and an
+eye-level background: redone once). His flip-flops on the left point at her; her boots on the right turned sideways,
+toes down the lane (picture right); a step of wet road between; skirt only a hem at the top; lamp warm from the left.
+S1-03fb: edit of it, only his front foot half a step forward with a splash; her side pasted from S1-01f (boots identical).
+
+## S1-01f cut = umbrella-hand insert from version 1 (Sourabh)
+S1-01ia: from SEQ1-P1 cell 2: her right hand on the dark shaft, relaxed, dry denim cuff, navy canopy with drips above,
+porch lamp, door and gate soft behind. S1-01ib: edit of it (cell 3 as reference): fingers tighten, a drip runs off;
+background unchanged (mean diff 3.2). The profile-feet S1-01f stays as the first panel of the S1-03f cut; S1-03fb is
+still its edit.
+
+## S1-03ha/hb her hands (second fail, pose changed) and S1-04en (sleepy to hurt)
+- S1-03ha: redrawn from the frame with her upper body greyed out (the two-right-hands mistake not attached): framed
+  collar-down, half facing him; only the umbrella SHAFT enters from the top on picture left of her body; her LEFT hand
+  in her pocket on picture right; no second hand. S1-03hb: edit changing only his hand (relaxed, reaching).
+- S1-04en: two edits of S1-04ea kept lowering the lids (still read heavy); switched method: the raised, pulled-together
+  brows and forehead crease from the edit, with S1-04ea's open eyes pasted in (aligned at 3,9 px, highlights dimmed 7%).
+  No tear.
+
+## Kneel rebuilt from master S1-08a (Sourabh's plan) + S1-03ha pose (his correction)
+- S1-08a: edit, hands open and flat on the thighs (master). S1-08da: open right hand, every drop removed (tear done in
+  motion design). S1-08ga: open hands matched to the master, bead kept. S1-08gb: edit, tight grip (cloth bunched in fists).
+- S1-08b / S1-08c: the master edited to the tight grip, then cropped 1.5x and 2.0x to the head numbers (head ~21% and
+  ~28% of height at about 45%/30%) and redrawn sharp. S1-08c now has the hands out of frame.
+- S1-03ha: standing still, three-quarters away toward the lane, right hand on the shaft on the near side, left hand
+  hidden; a cheek sliver showed past her hair, so reframed 1.12x to cut her at the collar. S1-03hb: edit, only his hand.

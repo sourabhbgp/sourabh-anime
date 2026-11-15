@@ -1,0 +1,38 @@
+{
+ "board": "projects/thoda-waqt-hi/board",
+ "jobs": [
+  {
+   "id": "S1-03ha",
+   "out": "projects/thoda-waqt-hi/board/frames/S1-03ha.png",
+   "refs": [
+    "/private/tmp/claude-501/-Users-sourabh-Desktop-sourabh-anime/2dc90af6-e9bf-4d52-9551-a08723961edb/scratchpad/03ha_masked2.png",
+    "projects/thoda-waqt-hi/board/frames/S0-girl-back.png",
+    "projects/thoda-waqt-hi/board/frames/S1-01ib.png"
+   ],
+   "prompt": "Image 1 is the frame to redraw: keep his arm and hand on the left, the background (the OPPOSITE side of the lane: leaning pole with transformer, empty plot, brick house), the road and the light exactly; the flat GREY area is where SHE must be drawn; Image 2 is her approved sheet from behind; Image 3 is her right hand on the dark umbrella shaft and the denim cuff. ONE tall vertical 9:16 film frame, full quality. Nothing important in the bottom 20 percent. No text, no captions, no signs, no symbols. Five fingers on every visible hand. STYLE: rich illustrated anime like the approved place and sheets: fine black ink outlines, soft painted shading, detailed but clean, characters drawn exactly like their sheets and lit by the scene light. WIND: a light wind blows from picture LEFT (the house side) toward picture RIGHT (down the lane) in every outdoor panel: her wavy hair has a few strands lifted toward the right, her skirt hem swings a little to the right, her umbrella canopy tips a little to the left into the wind, tree leaves lean right, a few wet leaves skate right on the road. His soaked hair and tee are heavy: only the loose fringe tips move a little. Light, never a storm: no flapping clothes, no inside-out umbrella. THE FRAME, S1-03ha: the same frame as image 1 (camera low at his right hip, behind him, looking at her; his RIGHT hand hanging big and sharp at the left, water dripping off the fingertips). In the grey area draw HER exactly in this pose: she STANDS STILL (not walking), both brown ankle boots planted side by side on the wet road, toes pointing to picture RIGHT down the lane; her body turned three-quarters AWAY from the camera toward the lane, so we see her BACK and her RIGHT side; the TOP EDGE of the frame cuts her at the collar, so her head is above the frame: no face, no chin, no cheek, only a few wavy hair tips on her collar. HER HANDS: her RIGHT hand holds the dark umbrella shaft, clearly visible on the NEAR side of her body (toward us), the denim cuff at her wrist, the shaft rising to the top edge where the NAVY canopy rim runs across with drips. Her LEFT arm and her left hand (in her left pocket) are HIDDEN behind her body: not visible at all. Exactly ONE hand of hers in the picture. Light blue denim jacket, cream floral midi skirt with the hem swinging a little to the right in the wind, dry. A thin line of drops falls from the canopy rim between his hand and her.",
+   "note": "Her pose per Sourabh: standing still, three-quarters away toward the lane, right hand on the shaft on the near side, pocket hand hidden, collar-down."
+  },
+  {
+   "id": "S1-08b",
+   "out": "projects/thoda-waqt-hi/board/frames/S1-08b.png",
+   "aspect": "9:16",
+   "refs": [
+    "/private/tmp/claude-501/-Users-sourabh-Desktop-sourabh-anime/2dc90af6-e9bf-4d52-9551-a08723961edb/scratchpad/crop-08b.png",
+    "projects/thoda-waqt-hi/board/frames/S1-08da.png"
+   ],
+   "note": "Same pose as master S1-08a with the tight grip, reframed to the match numbers and redrawn sharp.",
+   "prompt": "Image 1 is a slightly soft enlargement of the final film frame. Redraw image 1 EXACTLY at full sharpness and full detail: identical composition, the head in exactly the same place and size, the same bowed angle and hair shapes, the same shoulders, tee, collar, the same tightly gripping fists in the bunched wet shorts, the same gate bars, house, porch lamp glow, wet road, light and colours. Change NOTHING in the layout; only make every line crisp and every texture clean, in the same rich illustrated anime style. Image 2 shows the detail level of his hair, skin and soaked tee in this light. His eyes stay completely hidden under the wet fringe. No falling rain lines, no text. Same 9:16 frame."
+  },
+  {
+   "id": "S1-08c",
+   "out": "projects/thoda-waqt-hi/board/frames/S1-08c.png",
+   "aspect": "9:16",
+   "refs": [
+    "/private/tmp/claude-501/-Users-sourabh-Desktop-sourabh-anime/2dc90af6-e9bf-4d52-9551-a08723961edb/scratchpad/crop-08c.png",
+    "projects/thoda-waqt-hi/board/frames/S1-08da.png"
+   ],
+   "note": "Same pose as master S1-08a with the tight grip, reframed to the match numbers and redrawn sharp.",
+   "prompt": "Image 1 is a slightly soft enlargement of the final film frame. Redraw image 1 EXACTLY at full sharpness and full detail: identical composition, the head in exactly the same place and size, the same bowed angle and hair shapes, the same shoulders, tee, collar, the same tightly gripping fists in the bunched wet shorts, the same gate bars, house, porch lamp glow, wet road, light and colours. Change NOTHING in the layout; only make every line crisp and every texture clean, in the same rich illustrated anime style. Image 2 shows the detail level of his hair, skin and soaked tee in this light. His eyes stay completely hidden under the wet fringe. No falling rain lines, no text. Same 9:16 frame."
+  }
+ ]
+}

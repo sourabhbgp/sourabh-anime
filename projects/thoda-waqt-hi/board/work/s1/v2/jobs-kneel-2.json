@@ -1,0 +1,34 @@
+{
+ "board": "projects/thoda-waqt-hi/board",
+ "jobs": [
+  {
+   "id": "S1-08da",
+   "out": "projects/thoda-waqt-hi/board/frames/S1-08da.png",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S1-08da.png",
+    "projects/thoda-waqt-hi/board/frames/S1-08a.png"
+   ],
+   "prompt": "Image 1 is the frame to EDIT; Image 2 is the MASTER position of this kneel (same person, pose, open hands, shorts, knees, light and set). Edit image 1. Keep EVERYTHING identical: the same framing, camera, place, light, his body, hair, clothes and his exact spot in front of his gate; change ONLY what is described here. Keep this exact close framing (his bowed chin and fringe at the top, his hand on his thigh at the bottom). Change only: his pose, hands, shorts and knees match image 2 (the master): his RIGHT hand lies OPEN and FLAT on his thigh, back of the hand up, fingers relaxed toward the knee; REMOVE every drop at his chin and in the air between chin and hand (no falling drop at all; the tear is added later); the back of the hand is matte and dry-looking. Eyes hidden under the fringe. TEARS: the first and only tear is the single warm drop described in this frame; nothing else from his eyes. His RIGHT eye gold on picture LEFT, brown on the right. Brows never lowered or angry. Her face never visible. No falling rain lines. No text. Same 9:16 frame.",
+   "note": "Matched to the new master S1-08a (open hands)."
+  },
+  {
+   "id": "S1-08ga",
+   "out": "projects/thoda-waqt-hi/board/frames/S1-08ga.png",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S1-08ga.png",
+    "projects/thoda-waqt-hi/board/frames/S1-08a.png"
+   ],
+   "prompt": "Image 1 is the frame to EDIT; Image 2 is the MASTER position of this kneel (same person, pose, open hands, shorts, knees, light and set). Edit image 1. Keep EVERYTHING identical: the same framing, camera, place, light, his body, hair, clothes and his exact spot in front of his gate; change ONLY what is described here. Keep this exact close framing of both hands on his thighs. Match image 2 (the master): both hands OPEN and FLAT on the thighs, backs up, fingers relaxed toward the knees, five fingers each, the same shorts, knees about a hand-width apart, the same light. Keep the one small warm bead on the back of his right hand. TEARS: NONE in any panel of this image. His skin is wet from RAIN only (small round drops and thin wet sheen); no drop on a lower lid, no line of water running from an eye, nothing that could read as a tear. His RIGHT eye gold on picture LEFT, brown on the right. Brows never lowered or angry. Her face never visible. No falling rain lines. No text. Same 9:16 frame.",
+   "note": "Matched to the new master S1-08a (open hands)."
+  },
+  {
+   "id": "grip-base",
+   "out": "/private/tmp/claude-501/-Users-sourabh-Desktop-sourabh-anime/2dc90af6-e9bf-4d52-9551-a08723961edb/scratchpad/S1-08a-grip.png",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S1-08a.png"
+   ],
+   "prompt": "Image 1 is the frame to EDIT. Edit image 1. Keep EVERYTHING identical: the same framing, camera, place, light, his body, hair, clothes and his exact spot in front of his gate; change ONLY what is described here. ONLY his hands change: his fingers close and GRIP the wet shorts TIGHTLY: knuckles hard and pale, the soaked black cloth bunched and twisted in his fists. Everything else exactly the same: pose, head bowed, fringe over the eyes, knees, flip-flops, light, gate, house. TEARS: NONE in any panel of this image. His skin is wet from RAIN only (small round drops and thin wet sheen); no drop on a lower lid, no line of water running from an eye, nothing that could read as a tear. His RIGHT eye gold on picture LEFT, brown on the right. Brows never lowered or angry. Her face never visible. No falling rain lines. No text. Same 9:16 frame.",
+   "note": "Scene 1 v2 full size: edit of S1-08a."
+  }
+ ]
+}
