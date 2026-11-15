@@ -1,30 +1,31 @@
-import { useLayoutEffect, useRef, useState } from 'react';
+import { useLayoutEffect, useState } from 'react';
 import { Kbd } from '@/components/ui/kbd';
 import { Button } from '@/components/ui/button';
 
 const BOX_W = 380;
+const BOX_H = 300;
+const STATUS = 32;
 
 /**
- * The reject reason box, opened next to the frame (or at the bottom of the detail view). Enter saves,
- * Shift+Enter is a new line, Esc cancels. In the empty box, 1 to 9 pick one of the last reasons used.
+ * The reject box (studio-ux.md 6): under the focused picture, left edges aligned, over the page (nothing moves);
+ * above it if there is no room below; else 8 px above the status line. With a selection: centred above the bar.
+ * Enter rejects, Shift+Enter is a new line, Esc cancels; while empty, 1 to 9 reject with a recent reason.
  */
-export function ReasonBox({ frames, anchorId, inDetail, reasons, onCancel, onReject }) {
+export function ReasonBox({ frames, anchorId, selection, reasons, onCancel, onReject }) {
   const [text, setText] = useState('');
   const [pos, setPos] = useState(null);
-  const ref = useRef(null);
 
   useLayoutEffect(() => {
-    if (inDetail) return setPos({ position: 'fixed', left: `calc(50% - ${BOX_W / 2}px)`, bottom: 80 });
+    const centred = { position: 'fixed', left: `calc(50% - ${BOX_W / 2}px)`, bottom: STATUS + 8 };
+    if (selection) return setPos(centred);
     const el = anchorId && document.querySelector(`[data-box="${CSS.escape(anchorId)}"]`);
-    if (!el) return setPos({ position: 'fixed', left: `calc(50% - ${BOX_W / 2}px)`, top: '35%' });
+    if (!el) return setPos(centred);
     const r = el.getBoundingClientRect();
-    const right = r.right + 12 + BOX_W < window.innerWidth;
-    setPos({
-      position: 'absolute',
-      left: (right ? r.right + 12 : Math.max(12, r.left + r.width / 2 - BOX_W / 2)) + window.scrollX,
-      top: (right ? r.top + 8 : r.bottom - 160) + window.scrollY,
-    });
-  }, [anchorId, inDetail]);
+    const left = Math.max(8, Math.min(r.left, window.innerWidth - BOX_W - 8));
+    if (window.innerHeight - STATUS - r.bottom >= BOX_H) setPos({ position: 'fixed', left, top: r.bottom + 6 });
+    else if (r.top - 40 >= BOX_H) setPos({ position: 'fixed', left, bottom: window.innerHeight - r.top + 6 });
+    else setPos({ position: 'fixed', left, bottom: STATUS + 8 });
+  }, [anchorId, selection]);
 
   const save = (reason) => reason.trim() && onReject(reason.trim());
   const onKey = (e) => {
@@ -43,18 +44,10 @@ export function ReasonBox({ frames, anchorId, inDetail, reasons, onCancel, onRej
 
   if (!pos) return null;
   return (
-    <div
-      ref={ref}
-      role="dialog"
-      aria-label="Reject reason"
-      data-reason-box
-      className="z-50 grid gap-2 rounded-lg border bg-popover p-3 text-popover-foreground shadow-xl"
-      style={{ ...pos, width: BOX_W }}
-      onKeyDown={onKey}
-    >
-      <div className="flex items-baseline gap-2 text-sm">
-        <span className="font-semibold">Reject {frames.length === 1 ? frames[0] : `${frames.length} frames`}</span>
-        {frames.length > 1 && <span className="truncate text-xs text-muted-foreground">{frames.join(', ')}</span>}
+    <div role="dialog" aria-label="Reject reason" data-reason-box className="z-50 grid max-h-[300px] gap-2 rounded-lg border bg-card p-3 shadow-2xl" style={{ ...pos, width: BOX_W }} onKeyDown={onKey}>
+      <div className="flex min-w-0 items-baseline gap-2 text-[13px]">
+        <span className="shrink-0 font-semibold">Reject {frames.length === 1 ? frames[0] : `${frames.length} frames`}</span>
+        {frames.length > 1 && <span className="truncate text-[12px] text-muted-foreground">{frames.join(', ')}</span>}
       </div>
       <textarea
         autoFocus
@@ -62,13 +55,13 @@ export function ReasonBox({ frames, anchorId, inDetail, reasons, onCancel, onRej
         value={text}
         onChange={(e) => setText(e.target.value)}
         placeholder="What is wrong? The fixer reads it as written."
-        className="w-full resize-none rounded-md border bg-background px-2.5 py-2 text-sm outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50"
+        className="w-full resize-none rounded border bg-background px-2.5 py-2 text-[13px] outline-none focus-visible:ring-2 focus-visible:ring-ring/50"
       />
       {!text && reasons.length > 0 && (
-        <ol className="m-0 grid list-none gap-0.5 p-0 text-[13px]">
+        <ol className="m-0 grid list-none gap-0.5 overflow-hidden p-0 text-[13px]">
           {reasons.map((r, i) => (
             <li key={r}>
-              <button className="flex w-full items-center gap-2 rounded px-1.5 py-1 text-left hover:bg-chip" onClick={() => save(r)}>
+              <button className="flex w-full items-center gap-2 rounded px-1.5 py-0.5 text-left hover:bg-chip" onClick={() => save(r)}>
                 <Kbd>{i + 1}</Kbd>
                 <span className="truncate">{r}</span>
               </button>
@@ -76,13 +69,9 @@ export function ReasonBox({ frames, anchorId, inDetail, reasons, onCancel, onRej
           ))}
         </ol>
       )}
-      <div className="flex items-center justify-end gap-2 text-xs text-muted-foreground">
-        <span className="mr-auto">Shift Enter: new line</span>
-        <Button size="xs" variant="ghost" onClick={onCancel}>
-          Cancel <Kbd>Esc</Kbd>
-        </Button>
+      <div className="flex justify-end">
         <Button size="xs" variant="destructive" disabled={!text.trim()} onClick={() => save(text)}>
-          Reject <Kbd className="border-0 bg-white/20 text-white">Enter</Kbd>
+          Reject
         </Button>
       </div>
     </div>

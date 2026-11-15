@@ -13,16 +13,12 @@
    "unplaced": 0
   },
   "cls": 0,
-  "boxDeltaPx": 0,
-  "scroll": [
-   17280,
-   18208
-  ]
+  "boxDeltaPx": 0
  },
  "pass": {
   "frames": 50,
-  "avgMs": 42,
-  "maxMs": 604,
+  "avgMs": 23,
+  "maxMs": 674,
   "counts": {
    "todo": 50,
    "needs_approval": 0,
@@ -32,48 +28,59 @@
    "drawn": 50,
    "unsent": 5,
    "unplaced": 0
-  },
-  "reasons": [
-   "eyes look right; must look left at him",
-   "eyes look right; must look left at him",
-   "eyes look right; must look left at him",
-   "eyes look right; must look left at him",
-   "eyes look right; must look left at him"
-  ]
+  }
  },
  "keys": {
   "start": true,
   "j": true,
   "right": true,
   "k": true,
+  "left": true,
+  "down": true,
   "up": true,
   "end": true,
   "home": true,
   "x": true,
-  "space": true,
   "c": true,
-  "esc": true,
+  "escClears": true,
   "shiftJ": true,
+  "filterClearsSelection": true,
   "cmdA": true,
+  "space": true,
+  "spaceEsc": true,
   "n": true,
   "enter": true,
-  "detailJ": true,
-  "detailA": true,
+  "reviewJ": true,
+  "reviewA": true,
   "u": true,
-  "detailEsc": true,
+  "reviewDown": true,
+  "reviewEsc": true,
+  "shiftA": true,
   "cmdZ": true,
+  "fastA": true,
+  "heldA": true,
   "f2": true,
   "f1": true,
   "help": true,
+  "t": true,
+  "tOff": true,
+  "o": true,
+  "g": true,
   "rejectSelection": true,
   "s": true,
   "v": true,
+  "reviewCaption": true,
   "escBox": true,
   "dot": true
  },
  "results": [
   {
    "name": "shift-click selects a range of 30",
+   "ok": true,
+   "detail": "30 selected"
+  },
+  {
+   "name": "the status line becomes the selection bar",
    "ok": true,
    "detail": "30 selected"
   },
@@ -98,7 +105,7 @@
    "detail": "CLS 0, max 0.00 px"
   },
   {
-   "name": "focus moved to the next frame that needs approval",
+   "name": "focus moved to the next frame to review",
    "ok": true,
    "detail": "S2-03a"
   },
@@ -108,7 +115,12 @@
    "detail": ""
   },
   {
-   "name": "Needs my approval opens with 50 frames, focus on the first",
+   "name": "the message slot names it with U undo",
+   "ok": true,
+   "detail": "Approved 30 frames"
+  },
+  {
+   "name": "the page opens on To review with 50 frames, focus on the first",
    "ok": true,
    "detail": "50, focus S1-01a"
   },
@@ -120,7 +132,7 @@
   {
    "name": "each key moves on to the next frame well under 1 s",
    "ok": true,
-   "detail": "average 42 ms, max 604 ms from key to next frame focused"
+   "detail": "average 23 ms, max 674 ms from key to next frame focused"
   },
   {
    "name": "a repeated reason is two keys (R, 1)",
@@ -131,6 +143,11 @@
    "name": "filter rows do not move while judging",
    "ok": true,
    "detail": "max 0.00 px"
+  },
+  {
+   "name": "the end of the list says what is left",
+   "ok": true,
+   "detail": "Nothing left to review. 5 rejects wait: S sends them. S2-10b saved"
   },
   {
    "name": "key start",
@@ -149,6 +166,16 @@
   },
   {
    "name": "key k",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key left",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key down",
    "ok": true,
    "detail": ""
   },
@@ -173,17 +200,12 @@
    "detail": ""
   },
   {
-   "name": "key space",
-   "ok": true,
-   "detail": ""
-  },
-  {
    "name": "key c",
    "ok": true,
    "detail": ""
   },
   {
-   "name": "key esc",
+   "name": "key escClears",
    "ok": true,
    "detail": ""
   },
@@ -193,7 +215,22 @@
    "detail": ""
   },
   {
+   "name": "key filterClearsSelection",
+   "ok": true,
+   "detail": ""
+  },
+  {
    "name": "key cmdA",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key space",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key spaceEsc",
    "ok": true,
    "detail": ""
   },
@@ -208,12 +245,12 @@
    "detail": ""
   },
   {
-   "name": "key detailJ",
+   "name": "key reviewJ",
    "ok": true,
    "detail": ""
   },
   {
-   "name": "key detailA",
+   "name": "key reviewA",
    "ok": true,
    "detail": ""
   },
@@ -223,12 +260,32 @@
    "detail": ""
   },
   {
-   "name": "key detailEsc",
+   "name": "key reviewDown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key reviewEsc",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key shiftA",
    "ok": true,
    "detail": ""
   },
   {
    "name": "key cmdZ",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key fastA",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key heldA",
    "ok": true,
    "detail": ""
   },
@@ -248,6 +305,26 @@
    "detail": ""
   },
   {
+   "name": "key t",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key tOff",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key o",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key g",
+   "ok": true,
+   "detail": ""
+  },
+  {
    "name": "key rejectSelection",
    "ok": true,
    "detail": ""
@@ -259,6 +336,11 @@
   },
   {
    "name": "key v",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key reviewCaption",
    "ok": true,
    "detail": ""
   },

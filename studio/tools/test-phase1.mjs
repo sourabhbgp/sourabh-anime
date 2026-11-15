@@ -145,7 +145,8 @@ try {
   await p2;
   const m3 = await waitShown(page, ids2, 1, 20000);
   const caught = Math.max(...Object.values(m3)) - tUp;
-  const live = await page.evaluate(() => document.body.innerText.includes('Live'));
+  await sleep(500);
+  const live = await page.evaluate(() => !document.querySelector('header').innerText.includes('Reconnecting'));
   out.restart = { killedAfterMs: 900, downMs: tUp - tKill, caughtUpMs: Math.round(caught), shown: Object.keys(m3).length };
   check('kill and restart mid-burst: the page catches up by itself', Object.keys(m3).length === 20 && live, `${Object.keys(m3).length} of 20, all shown ${Math.round(caught)} ms after restart`);
   await page.evaluate(() => window.scrollTo(0, 0));
@@ -161,6 +162,13 @@ try {
   const s2 = await startServer(t.root);
   try {
     const { id } = await api('POST', '/api/boards', { path: t.dir });
+    // let the startup ingest finish, so "To review" opens on the whole board
+    for (let last = -1, same = 0; same < 4; ) {
+      const n = Object.values((await api('GET', `/api/boards/${id}`)).frames).filter((f) => f.v).length;
+      same = n === last ? same + 1 : 0;
+      last = n;
+      await sleep(300);
+    }
     await page.goto(`${BASE}/?debug=1`);
     await page.waitForFunction(() => document.querySelectorAll('[data-box]').length >= 135, null, { timeout: 15000 });
     const t0 = Date.now();

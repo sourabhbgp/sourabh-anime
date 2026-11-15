@@ -20,7 +20,9 @@ export function deriveFrame(id, { versions = [], verdicts = [], slotted, cuts, r
   if (!last) return { ...base, status: 'todo' };
 
   const cur = verdictOf(last.v);
-  const prev = versions.length > 1 ? verdictOf(versions[versions.length - 2].v) : null;
+  // The most recent EARLIER version that has a verdict (v2 and v3 may both land after the reject of v1).
+  const prevVersion = [...versions].reverse().slice(1).find((x) => verdictOf(x.v));
+  const prev = prevVersion ? verdictOf(prevVersion.v) : null;
   const out = { ...base, status: cur ? cur.verdict : 'needs_approval' };
   if (cur?.verdict === 'rejected') {
     out.reason = cur.reason || '';
@@ -28,10 +30,9 @@ export function deriveFrame(id, { versions = [], verdicts = [], slotted, cuts, r
     out.sent = round ? { round: round.n, at: round.t } : null;
     out.rejectedSeq = cur.seq;
   }
-  if (prev?.verdict === 'rejected') out.redrawn = { v: versions[versions.length - 2].v, reason: prev.reason || '' };
+  if (prev?.verdict === 'rejected') out.redrawn = { v: prevVersion.v, reason: prev.reason || '' };
   // An approved picture that changed anyway: the approved version is kept and shown beside the new one.
-  const approvedBefore = [...versions].reverse().slice(1).find((x) => verdictOf(x.v)?.verdict === 'approved');
-  if (!cur && approvedBefore && prev?.verdict !== 'rejected') out.changed = { v: approvedBefore.v };
+  if (!cur && prev?.verdict === 'approved') out.changed = { v: prevVersion.v };
   return out;
 }
 

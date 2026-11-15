@@ -90,6 +90,7 @@ export function loadKonte(file) {
       dialogue: asList(c.dialogue),
       sound: asText(c.sound),
       motion: asText(c.motion),
+      ledger: c.ledger && typeof c.ledger === 'object' ? c.ledger : null,
       panels,
     });
   }

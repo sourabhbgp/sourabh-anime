@@ -42,6 +42,7 @@ export class Board extends EventEmitter {
     this.tries = new Map();
     this.busy = new Map();
     this.konteError = null;
+    this.stats = { retries: 0, badDecode: 0, gaveUp: 0 }; // shown in /api/health
   }
 
   start() {
@@ -331,9 +332,12 @@ export class Board extends EventEmitter {
   }
 
   retry(id, why) {
+    this.stats.retries++;
+    if (!/changing|changed/.test(why)) this.stats.badDecode++;
     const n = (this.tries.get(id) || 0) + 1;
     this.tries.set(id, n);
     if (n > MAX_TRIES) {
+      this.stats.gaveUp++;
       console.warn(`[studio] ${this.id} ${id}: not readable after ${n} tries (${why}); waiting for the next change`);
       return;
     }

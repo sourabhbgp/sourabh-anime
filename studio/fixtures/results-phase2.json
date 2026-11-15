@@ -9,7 +9,7 @@
   "unsent": 0,
   "unplaced": 0
  },
- "events": 109,
+ "events": 112,
  "results": [
   {
    "name": "5 rejects saved from the page with their reasons",
@@ -29,7 +29,7 @@
   {
    "name": "a redraw takes the frame off rejects.json",
    "ok": true,
-   "detail": "100 ms after the page state"
+   "detail": "102 ms after the page state"
   },
   {
    "name": "Needs my approval shows exactly the 5 redrawn frames",
@@ -37,7 +37,7 @@
    "detail": "S1-02a,S1-06a,S1-10a,S2-04a,S2-08a"
   },
   {
-   "name": "each shows REDRAWN and its old reason",
+   "name": "each shows as redrawn (v2 on the strip) with its old reason",
    "ok": true,
    "detail": ""
   },
@@ -47,9 +47,9 @@
    "detail": "{\"todo\":50,\"needs_approval\":5,\"approved\":45,\"rejected\":0,\"total\":100,\"drawn\":50,\"unsent\":0,\"unplaced\":0}"
   },
   {
-   "name": "filter chips show the same counts",
+   "name": "the top bar shows the active filter and its count",
    "ok": true,
-   "detail": "Needs my approval 5|Approved 45|Rejected 0|All 100"
+   "detail": "To review 5"
   },
   {
    "name": "history kept: v001 and v002 of each redrawn frame",
@@ -75,6 +75,11 @@
    "name": "a frame changed after approval needs approval again, flagged, approved version kept",
    "ok": true,
    "detail": ""
+  },
+  {
+   "name": "two redraws after a reject: still marked redrawn with the v1 reason",
+   "ok": true,
+   "detail": "{\"v\":1,\"reason\":\"twice redrawn test\"}"
   },
   {
    "name": "U undoes the last verdict (back to approved)",

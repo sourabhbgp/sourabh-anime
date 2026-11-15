@@ -36,6 +36,7 @@ export async function makePicture(id, v = 1, [w, h] = [720, 1280], { noise = tru
  *   atomic: BOARD/frames/.<id>.tmp.png then rename (the contract)
  *   cp:     plain copy over the file (truncate + write, as `cp` does)
  *   chunks: open, then write in 64 KB pieces with small pauses (PIL-style slow save)
+ *   stall:  half the file, a 400 ms stop, then the rest (Studio must read the half file, refuse it, retry)
  */
 export async function writeFrame(framesDir, id, buf, mode = 'atomic') {
   const file = path.join(framesDir, `${id}.png`);
@@ -54,6 +55,14 @@ export async function writeFrame(framesDir, id, buf, mode = 'atomic') {
       fs.writeSync(fd, buf, i, Math.min(65536, buf.length - i));
       await sleep(15);
     }
+    fs.closeSync(fd);
+  } else if (mode === 'stall') {
+    // A writer that stops half way for 400 ms (longer than Studio's 120 ms settle), then finishes in place.
+    const fd = fs.openSync(file, 'w');
+    const half = Math.floor(buf.length / 2);
+    fs.writeSync(fd, buf, 0, half);
+    await sleep(400);
+    fs.writeSync(fd, buf, half, buf.length - half);
     fs.closeSync(fd);
   } else throw new Error(`unknown mode ${mode}`);
   return Date.now();

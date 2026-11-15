@@ -1,0 +1,109 @@
+{
+ "results": [
+  {
+   "name": "Lock is off in the menu while frames are open, with the reason",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "send-at-once switch turns on",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "with the switch on, a reject goes to agents at once",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "and the message says it was sent",
+   "ok": true,
+   "detail": "Rejected S1-01a, sent in round 1"
+  },
+  {
+   "name": "send-at-once switch turns off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "R inside Review rejects the focused frame and moves on",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "N inside Review goes to the next frame to review",
+   "ok": true,
+   "detail": "S1-01c -> S1-02a"
+  },
+  {
+   "name": "konte.json edited while open: the new cut appears and the message says so",
+   "ok": true,
+   "detail": "Sheet changed: 1 cut added"
+  },
+  {
+   "name": "a half-saved konte.json keeps the last good sheet, with one amber line",
+   "ok": true,
+   "detail": "1 warning, 41 cuts"
+  },
+  {
+   "name": "agents that reported in the last 2 minutes show as \"2 drawing\"",
+   "ok": true,
+   "detail": "2 drawing"
+  },
+  {
+   "name": "a click lists each agent and what it is doing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "an agent quiet for 10 minutes drops out",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "when every frame is drawn and approved the top bar offers Lock storyboard",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Lock: the top bar says Storyboard locked, the server agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "To review empty: one centred line",
+   "ok": true,
+   "detail": "All 101 approved"
+  },
+  {
+   "name": "server down: Reconnecting shows, and A answers \"Not saved: Studio is not running\"",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "server back: Reconnecting goes away by itself",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Add board lists boards that are not added yet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "the board switcher changes board",
+   "ok": true,
+   "detail": "YouTube intro: opening 'Public demand' -> made-up"
+  },
+  {
+   "name": "? opens the key sheet (Move, Judge, Select, See more)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Light look switches the theme and is remembered",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

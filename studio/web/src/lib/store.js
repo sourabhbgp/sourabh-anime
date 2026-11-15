@@ -10,10 +10,12 @@ const frameSubs = new Map();
 const selSubs = new Map();
 const focusSubs = new Map();
 const globalSubs = new Set();
+const focusAll = new Set();
 let selected = new Set();
 let focused = null;
 let anchor = null;
-let global = { counts: {}, locked: false, canLock: false, seq: 0, live: 'connecting', agents: [], tick: 0 };
+let global = { counts: {}, locked: false, canLock: false, seq: 0, live: 'connecting', agents: [], tick: 0, msg: null, flipped: null, marks: false };
+const versionListeners = new Set();
 
 function sub(map, id, fn) {
   if (!map.has(id)) map.set(id, new Set());
@@ -40,6 +42,7 @@ export function patchFrames(obj, replaceAll = false) {
     if (old && JSON.stringify(old) === JSON.stringify(s)) continue;
     frames.set(id, s);
     changed.push(id);
+    if (old?.v && s.v > old.v) for (const fn of versionListeners) fn(id, s.v); // a redraw, not a first picture
   }
   for (const id of changed) ping(frameSubs, id);
   if (changed.length) setGlobal({ tick: global.tick + 1 });
@@ -79,6 +82,19 @@ export function parseCutState(s) {
   return Object.fromEntries((s ? s.split(',') : []).map((x) => x.split(':')).map(([k, v]) => [k, Number(v)]));
 }
 
+/** Called when a frame gets a newer version (a redraw landed). */
+export function onNewVersion(fn) {
+  versionListeners.add(fn);
+  return () => versionListeners.delete(fn);
+}
+
+// ---------- the message slot (status line, right) ----------
+
+/** One message at a time; each new one replaces the last. tone: normal, muted, amber, red, green. */
+export function say(text, tone = 'normal', undo = false) {
+  setGlobal({ msg: { text, tone, undo, at: Date.now() } });
+}
+
 // ---------- page-wide numbers ----------
 
 export function setGlobal(patch) {
@@ -93,6 +109,17 @@ export function useGlobal() {
       return () => globalSubs.delete(cb);
     },
     () => global,
+  );
+}
+
+/** One value picked out of the page-wide state: re-renders only when that value changes (keep it primitive). */
+export function useG(pick) {
+  return useSyncExternalStore(
+    (cb) => {
+      globalSubs.add(cb);
+      return () => globalSubs.delete(cb);
+    },
+    () => pick(global),
   );
 }
 
@@ -131,7 +158,19 @@ export function setFocused(id) {
   if (DEBUG) window.__studio.focused = id;
   ping(focusSubs, before);
   ping(focusSubs, id);
+  for (const fn of focusAll) fn();
 }
+/** The focused frame id (for the few places that follow focus: status line, Review, text sheet). */
+export function useFocusId() {
+  return useSyncExternalStore(
+    (cb) => {
+      focusAll.add(cb);
+      return () => focusAll.delete(cb);
+    },
+    () => focused,
+  );
+}
+
 export function useFocused(id) {
   return useSyncExternalStore(
     (cb) => sub(focusSubs, id, cb),

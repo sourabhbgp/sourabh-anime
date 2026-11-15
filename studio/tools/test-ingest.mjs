@@ -21,7 +21,7 @@ async function waitFor(fn, ms = 8000) {
   return true;
 }
 
-for (const mode of ['atomic', 'cp', 'chunks']) {
+for (const mode of ['atomic', 'cp', 'chunks', 'stall']) {
   console.log(`\n== mode ${mode}`);
   const { root, dir, pool } = copyBoard('synth', { tag: `ingest-${mode}` });
   const srv = await startServer(root);
@@ -74,6 +74,10 @@ for (const mode of ['atomic', 'cp', 'chunks']) {
     th.status === 200 && th.headers.get('content-type') === 'image/webp' && tb.subarray(8, 12).toString() === 'WEBP' && full.status === 200 && full.headers.get('content-type') === 'image/png' && /immutable/.test(th.headers.get('cache-control')),
     `${th.status} ${th.headers.get('content-type')}, ${full.status} ${full.headers.get('content-type')}`,
   );
+  const health = await api('GET', '/api/health');
+  const st = health.ingest[id];
+  console.log(`      ${mode}: ingest retries ${st.retries}, half files refused ${st.badDecode}, gave up ${st.gaveUp}`);
+  if (mode === 'stall') check('stall: the half-written file was read, refused and retried (never shown)', st.badDecode > 0 && st.gaveUp === 0, `${st.badDecode} refused`);
   stop();
   await srv.stop();
   fs.rmSync(root, { recursive: true, force: true });

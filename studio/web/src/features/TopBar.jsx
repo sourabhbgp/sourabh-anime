@@ -1,97 +1,193 @@
 import { useEffect, useState } from 'react';
-import { ChevronDown, Plus } from 'lucide-react';
+import { Check, ChevronDown, Ellipsis, LayoutGrid, Plus } from 'lucide-react';
 import { cn } from '@/lib/utils';
-import { useGlobal } from '@/lib/store.js';
+import { allFrames, useGlobal } from '@/lib/store.js';
+import { Button } from '@/components/ui/button';
+import { Kbd } from '@/components/ui/kbd';
+import { Switch } from '@/components/ui/switch';
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuLabel, DropdownMenuSeparator, DropdownMenuTrigger } from '@/components/ui/dropdown-menu';
+import { COUNT_KEY, FILTERS, matches } from './states.js';
 
-const STEPS = ['Storyboard', 'Sound', 'Animation', 'Final cut'];
+const AGENT_FRESH_MS = 120000;
 
-/** Board switcher, the step rail and the NOW line. */
-export function TopBar({ boards, current, title, onSwitch, onAdd }) {
+/** One 40 px row: board, filter, then only what is relevant right now, then the menu (studio-ux.md 2). */
+export function TopBar(p) {
   const g = useGlobal();
+  const c = g.counts || {};
+  const f = FILTERS.find((x) => x.key === p.filter) || FILTERS[3];
   return (
-    <div className="border-b bg-background">
-      <div className="flex h-14 items-center gap-6 px-4 lg:px-6">
+    <header className="sticky top-0 z-30 flex h-10 items-center gap-3 border-b bg-card px-4">
+      <DropdownMenu>
+        <DropdownMenuTrigger className="flex max-w-[320px] min-w-0 items-center gap-1.5 rounded px-1.5 py-1 text-[14px] font-semibold hover:bg-chip" data-board-switcher>
+          <span className="truncate">{p.title || 'No board yet'}</span>
+          <ChevronDown className="size-3.5 shrink-0 text-muted-foreground" />
+        </DropdownMenuTrigger>
+        <DropdownMenuContent align="start" className="w-[380px]">
+          <DropdownMenuLabel>Boards in Studio</DropdownMenuLabel>
+          {p.boards.map((b) => (
+            <DropdownMenuItem key={b.id} onSelect={() => p.onSwitch(b.id)} className="flex-col items-start gap-0">
+              <span className="flex w-full items-center gap-2 truncate font-medium">
+                {b.title || b.id} {b.id === p.current && <Check className="ml-auto size-3.5" />}
+              </span>
+              <span className="w-full truncate text-xs text-muted-foreground">
+                {b.rel}, {b.counts.approved} of {b.counts.total} approved
+              </span>
+            </DropdownMenuItem>
+          ))}
+          {!p.boards.length && <div className="px-2 py-1.5 text-sm text-muted-foreground">None added yet</div>}
+          <DropdownMenuSeparator />
+          <DropdownMenuItem onSelect={p.onAdd}>
+            <Plus /> Add board
+          </DropdownMenuItem>
+        </DropdownMenuContent>
+      </DropdownMenu>
+
+      {p.hasBoard && (
         <DropdownMenu>
-          <DropdownMenuTrigger className="flex max-w-[340px] min-w-0 items-center gap-2 rounded-md px-2 py-1.5 text-left font-semibold hover:bg-chip">
-            <span className="truncate">{title || (current ? current : 'No board yet')}</span>
-            <ChevronDown className="size-4 shrink-0 text-muted-foreground" />
+          <DropdownMenuTrigger className="flex items-center gap-1.5 rounded px-2 py-1 text-[13px] hover:bg-chip" data-filter-control={p.filter}>
+            {f.label} <span className="font-semibold tabular" data-filter-count>{c[COUNT_KEY[f.key]] ?? 0}</span>
+            <ChevronDown className="size-3.5 text-muted-foreground" />
           </DropdownMenuTrigger>
-          <DropdownMenuContent align="start" className="w-[380px]">
-            <DropdownMenuLabel>Boards in Studio</DropdownMenuLabel>
-            {boards.map((b) => (
-              <DropdownMenuItem key={b.id} onSelect={() => onSwitch(b.id)} className={cn('flex-col items-start gap-0', b.id === current && 'bg-chip')}>
-                <span className="w-full truncate font-medium">{b.title || b.id}</span>
-                <span className="w-full truncate text-xs text-muted-foreground">
-                  {b.rel} · {b.counts.approved} of {b.counts.total} approved
-                </span>
+          <DropdownMenuContent align="start" className="w-[240px]">
+            <DropdownMenuLabel className="font-normal text-muted-foreground">
+              {c.drawn ?? 0} of {c.total ?? 0} drawn
+            </DropdownMenuLabel>
+            {FILTERS.map((x, i) => (
+              <DropdownMenuItem key={x.key} onSelect={() => p.onFilter(x.key)} data-filter-item={x.key}>
+                <span className="w-4">{x.key === p.filter && <Check className="size-3.5" />}</span>
+                {x.label}
+                <span className="tabular text-muted-foreground">{c[COUNT_KEY[x.key]] ?? 0}</span>
+                <Kbd className="ml-auto">{i + 1}</Kbd>
               </DropdownMenuItem>
             ))}
-            {!boards.length && <div className="px-2 py-1.5 text-sm text-muted-foreground">None added yet</div>}
-            <DropdownMenuSeparator />
-            <DropdownMenuItem onSelect={onAdd}>
-              <Plus /> Add board
-            </DropdownMenuItem>
           </DropdownMenuContent>
         </DropdownMenu>
+      )}
 
-        <ol className="m-0 hidden list-none items-center gap-2 p-0 text-sm md:flex">
-          {STEPS.map((s, i) => (
-            <li key={s} className="flex items-center gap-2">
-              {i > 0 && <span className="h-px w-6 bg-border" />}
-              <span className={cn('grid size-5 place-items-center rounded-full text-[11px] font-semibold', i === 0 ? (g.locked ? 'bg-success text-white' : 'bg-primary text-primary-foreground') : 'bg-chip text-muted-foreground')}>
-                {i + 1}
+      <div className="flex-1" />
+
+      {p.hasBoard && g.live !== 'live' && <span className="text-[13px] text-warning">Reconnecting</span>}
+      {p.hasBoard && <Drawing agents={g.agents} />}
+      {p.hasBoard && <NewPill filter={p.filter} snap={p.snap} onRefresh={p.onRefresh} />}
+      {p.hasBoard && c.unsent > 0 && (
+        <Button size="sm" className="h-7" onClick={p.onSend} data-send>
+          Send {c.unsent} {c.unsent === 1 ? 'reject' : 'rejects'}
+        </Button>
+      )}
+      {p.hasBoard && !c.unsent && g.canLock && !g.locked && (
+        <Button size="sm" className="h-7" onClick={p.onLock}>
+          Lock storyboard
+        </Button>
+      )}
+      {p.hasBoard && g.locked && <span className="text-[13px] text-success">Storyboard locked</span>}
+
+      {p.hasBoard && <SizeControl cols={p.cols} pref={p.colsPref} onCols={p.onCols} />}
+      {p.hasBoard && (
+        <DropdownMenu>
+          <DropdownMenuTrigger className="grid size-7 place-items-center rounded hover:bg-chip" aria-label="Menu" data-menu>
+            <Ellipsis className="size-4" />
+          </DropdownMenuTrigger>
+          <DropdownMenuContent align="end" className="w-[280px]">
+            {p.story && <Row label="Story" onSelect={p.onStory} />}
+            <Row label="Go to cut" k="G" onSelect={p.onGoTo} />
+            <Row label="Cut text" k="T" on={p.sheet} onSelect={p.onSheet} />
+            <Row label="Camera marks" k="O" on={g.marks} onSelect={p.onMarks} />
+            <DropdownMenuSeparator />
+            <DropdownMenuItem onSelect={(e) => (e.preventDefault(), p.onAutoSend(!p.autoSend))}>
+              Send each reject at once
+              <Switch className="ml-auto" checked={p.autoSend} aria-label="Send each reject at once" />
+            </DropdownMenuItem>
+            <DropdownMenuItem disabled={!g.canLock || g.locked} onSelect={p.onLock}>
+              <span className="flex flex-col">
+                Lock storyboard
+                {!g.canLock && !g.locked && <span className="text-xs text-muted-foreground">Every frame must be drawn and approved first</span>}
               </span>
-              <span className={i === 0 ? 'font-medium' : 'text-muted-foreground'}>{s}</span>
-              <span className="text-xs text-muted-foreground">{i === 0 ? (g.locked ? 'locked' : 'active') : 'later'}</span>
-            </li>
-          ))}
-        </ol>
-        <div className="ml-auto flex items-center gap-2 text-xs text-muted-foreground">
-          <span className={cn('size-2 rounded-full', g.live === 'live' ? 'bg-success' : 'bg-warning')} />
-          {g.live === 'live' ? 'Live' : current ? 'Reconnecting' : 'Idle'}
-        </div>
-      </div>
-      <NowLine agents={g.agents} />
-    </div>
+            </DropdownMenuItem>
+            <DropdownMenuSeparator />
+            <Row label="Light look" on={p.light} onSelect={p.onLight} />
+            <Row label="Keys" k="?" onSelect={p.onKeys} />
+          </DropdownMenuContent>
+        </DropdownMenu>
+      )}
+    </header>
   );
 }
 
-function ago(at, now) {
-  const s = Math.max(0, Math.round((now - Date.parse(at)) / 1000));
-  if (!Number.isFinite(s)) return '';
-  if (s < 60) return `${s} s ago`;
-  return `${Math.round(s / 60)} min ago`;
+/** Picture size on the Board: how many columns (fewer = bigger pictures), or Auto. */
+function SizeControl({ cols, pref, onCols }) {
+  return (
+    <DropdownMenu>
+      <DropdownMenuTrigger className="grid size-7 place-items-center rounded text-muted-foreground hover:bg-chip hover:text-foreground" aria-label="Picture size" title="Picture size" data-size-control={pref}>
+        <LayoutGrid className="size-4" />
+      </DropdownMenuTrigger>
+      <DropdownMenuContent align="end" className="w-[220px]">
+        <DropdownMenuLabel className="font-normal text-muted-foreground">Columns on the board</DropdownMenuLabel>
+        {[2, 3, 4, 5, 6, 'auto'].map((v) => (
+          <DropdownMenuItem key={v} onSelect={() => onCols(v)} data-size-item={v}>
+            <span className="w-4">{String(v) === String(pref) && <Check className="size-3.5" />}</span>
+            {v === 'auto' ? `Auto (${pref === 'auto' ? cols : 'fits the window'})` : v}
+          </DropdownMenuItem>
+        ))}
+        <DropdownMenuSeparator />
+        <div className="flex items-center gap-2 px-2 py-1.5 text-[12px] text-muted-foreground">
+          <Kbd>=</Kbd> bigger <Kbd>-</Kbd> smaller
+        </div>
+      </DropdownMenuContent>
+    </DropdownMenu>
+  );
 }
 
-/** What each agent says it is doing (BOARD/studio/agents/*.json). One line, fixed height. */
-function NowLine({ agents = [] }) {
+function Row({ label, k, on, onSelect }) {
+  return (
+    <DropdownMenuItem onSelect={onSelect}>
+      <span className="w-4">{on && <Check className="size-3.5" />}</span>
+      {label}
+      {k && <Kbd className="ml-auto">{k}</Kbd>}
+    </DropdownMenuItem>
+  );
+}
+
+/** "2 drawing" while an agent reported in the last 2 minutes; a click lists them. */
+function Drawing({ agents = [] }) {
   const [now, setNow] = useState(Date.now());
   useEffect(() => {
     const t = setInterval(() => setNow(Date.now()), 10000);
     return () => clearInterval(t);
   }, []);
+  const live = agents.filter((a) => a.at && now - Date.parse(a.at) < AGENT_FRESH_MS);
+  if (!live.length) return null;
+  const ago = (at) => {
+    const s = Math.max(0, Math.round((now - Date.parse(at)) / 1000));
+    return s < 60 ? `${s} s ago` : `${Math.round(s / 60)} min ago`;
+  };
   return (
-    <div className="flex h-8 items-center gap-3 overflow-hidden border-t bg-muted/40 px-4 text-[13px] whitespace-nowrap lg:px-6">
-      <span className="text-[11px] font-semibold tracking-wider text-muted-foreground">NOW</span>
-      {!agents.length && <span className="text-muted-foreground">No agent has reported yet</span>}
-      {agents.map((a, i) => {
-        const quiet = a.at && now - Date.parse(a.at) > 120000;
-        return (
-          <span key={a.agent} className="flex items-center gap-1.5">
-            {i > 0 && <span className="mr-1.5 h-3 w-px bg-border" />}
-            <span className={cn('size-1.5 rounded-full', quiet ? 'bg-muted-foreground/40' : 'bg-success')} />
-            <span className="font-medium">{a.agent}:</span>
-            {quiet ? (
-              <span className="text-muted-foreground">quiet for {Math.round((now - Date.parse(a.at)) / 60000)} min</span>
-            ) : (
-              <span>
-                {a.doing} <span className="text-muted-foreground">({ago(a.at, now)})</span>
-              </span>
-            )}
-          </span>
-        );
-      })}
-    </div>
+    <DropdownMenu>
+      <DropdownMenuTrigger className="flex items-center gap-1.5 rounded px-2 py-1 text-[13px] text-muted-foreground hover:bg-chip" data-drawing>
+        <span className="size-1.5 rounded-full bg-success" />
+        {live.length} drawing
+      </DropdownMenuTrigger>
+      <DropdownMenuContent align="end" className="w-[360px]">
+        {live.map((a) => (
+          <div key={a.agent} className="px-2 py-1.5 text-[13px]">
+            <span className="font-medium">{a.agent}</span> <span className="text-muted-foreground">{a.doing}</span>{' '}
+            <span className="text-muted-foreground">({ago(a.at)})</span>
+          </div>
+        ))}
+      </DropdownMenuContent>
+    </DropdownMenu>
+  );
+}
+
+/** Frames that now match the filter but arrived after it was opened: "5 new", `.` takes them in. */
+function NewPill({ filter, snap, onRefresh }) {
+  useGlobal();
+  if (filter === 'all' || !snap) return null;
+  let n = 0;
+  for (const s of allFrames().values()) if (!snap.has(s.id) && matches(filter, s)) n++;
+  if (!n) return null;
+  return (
+    <button onClick={onRefresh} className={cn('h-6 rounded-full bg-primary/20 px-2.5 text-[12px] font-medium text-primary')} data-new-pill>
+      {n} new
+    </button>
   );
 }

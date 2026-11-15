@@ -19,7 +19,9 @@ const board = (req, res) => {
 };
 const fail = (res, e, code = 400) => res.status(code).json({ error: e.message || String(e) });
 
-app.get('/api/health', (req, res) => res.json({ ok: true, rss: process.memoryUsage().rss, up: process.uptime() }));
+app.get('/api/health', (req, res) =>
+  res.json({ ok: true, rss: process.memoryUsage().rss, up: process.uptime(), ingest: Object.fromEntries([...registry.boards].map(([id, b]) => [id, b.stats])) }),
+);
 
 app.get('/api/boards', (req, res) => res.json({ boards: registry.list(), current: registry.state.current, candidates: registry.candidates() }));
 

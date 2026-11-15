@@ -40,7 +40,7 @@ const { page } = b;
 page.on('pageerror', (e) => console.log('PAGE ERROR', e.message));
 try {
   await page.goto(`${BASE}/?debug=1`);
-  await page.waitForFunction(() => document.querySelectorAll('[data-box]').length === 100);
+  await page.waitForFunction(() => document.querySelectorAll('[data-cut-row]').length > 0);
   await sleep(800);
 
   // 45 approved in one call (bulk keys are phase 3), 5 rejected in the page with a reason each.
@@ -84,17 +84,17 @@ try {
   await sleep(600);
   const view = await page.evaluate(() => ({
     rows: document.querySelectorAll('[data-cut-row]').length,
-    needs: [...document.querySelectorAll('figure[data-status="needs_approval"]')].filter((f) => !f.className.includes('opacity-35')).map((f) => ({ id: f.dataset.frame, text: f.innerText })),
+    needs: [...document.querySelectorAll('figure[data-status="needs_approval"][data-dim="0"]')].map((f) => ({ id: f.dataset.frame, look: f.dataset.look, text: f.innerText })),
   }));
   const ids = view.needs.map((x) => x.id).sort();
   check('Needs my approval shows exactly the 5 redrawn frames', JSON.stringify(ids) === JSON.stringify([...bad].sort()), ids.join(','));
-  check('each shows REDRAWN and its old reason', view.needs.every((x) => x.text.includes('REDRAWN') && x.text.includes(`was: "wrong pose in ${x.id}"`)));
+  check('each shows as redrawn (v2 on the strip) with its old reason', view.needs.every((x) => x.look === 'redrawn' && x.text.includes('v2') && x.text.includes(`was: wrong pose in ${x.id}`)));
   await page.screenshot({ path: path.join(SHOTS, 'phase2-filter-needs.png') });
   const c = s.counts;
   out.counts = c;
   check('counts add up to the total', c.todo + c.needs_approval + c.approved + c.rejected === c.total && c.total === 100 && c.approved === 45 && c.needs_approval === 5 && c.todo === 50, JSON.stringify(c));
-  const chips = await page.evaluate(() => [...document.querySelectorAll('button[title^="Key"]')].map((b) => b.innerText.replace(/\s+/g, ' ')));
-  check('filter chips show the same counts', chips.join('|') === 'Needs my approval 5|Approved 45|Rejected 0|All 100', chips.join('|'));
+  const top = await page.evaluate(() => document.querySelector('[data-filter-control]').innerText.replace(/\s+/g, ' ').trim());
+  check('the top bar shows the active filter and its count', top === 'To review 5', top);
   const files = bad.every((f) => fs.existsSync(path.join(dir, `studio/versions/${f}/v001.png`)) && fs.existsSync(path.join(dir, `studio/versions/${f}/v002.png`)));
   check('history kept: v001 and v002 of each redrawn frame', files);
 
@@ -110,10 +110,10 @@ try {
   const afterS = await state();
   check('restart: the same state', JSON.stringify(afterS.frames) === before && JSON.stringify(afterS.counts) === JSON.stringify(c));
   await page.reload();
-  await page.waitForFunction(() => document.querySelectorAll('[data-box]').length === 100);
+  await page.waitForFunction(() => document.querySelectorAll('[data-cut-row]').length > 0);
   await page.keyboard.press('1');
   await sleep(600);
-  const again = await page.evaluate(() => [...document.querySelectorAll('figure[data-status="needs_approval"]')].filter((f) => !f.className.includes('opacity-35')).map((f) => f.dataset.frame).sort());
+  const again = await page.evaluate(() => [...document.querySelectorAll('figure[data-status="needs_approval"][data-dim="0"]')].map((f) => f.dataset.frame).sort());
   check('restart: the page shows the same 5', JSON.stringify(again) === JSON.stringify([...bad].sort()));
 
   // Approved, then the file changes anyway: amber, the approved version kept.
@@ -123,6 +123,17 @@ try {
     return x.frames[good[0]].v === 2 && x.frames[good[0]];
   });
   check('a frame changed after approval needs approval again, flagged, approved version kept', ch.status === 'needs_approval' && ch.changed?.v === 1);
+
+  // Rejected v1, then v2 AND v3 land without a verdict: still redrawn, still the v1 reason.
+  await api('POST', `${B}/verdicts`, { verdict: 'rejected', reason: 'twice redrawn test', items: [{ frame: good[2], v: 1 }] });
+  await redraw({ board: dir, ids: [good[2]], mode: 'atomic' });
+  await until(async () => (await state()).frames[good[2]].v === 2);
+  await redraw({ board: dir, ids: [good[2]], mode: 'atomic' });
+  const tw = await until(async () => {
+    const x = (await state()).frames[good[2]];
+    return x.v === 3 && x;
+  });
+  check('two redraws after a reject: still marked redrawn with the v1 reason', tw.redrawn?.v === 1 && tw.redrawn.reason === 'twice redrawn test', JSON.stringify(tw.redrawn));
 
   // Undo = the latest verdict on a version wins.
   await page.keyboard.press('4');
@@ -137,7 +148,7 @@ try {
   check('U undoes the last verdict (back to approved)', !!un);
   const ev = readEvents(dir);
   out.events = ev.length;
-  check('every verdict is a line in events.jsonl', ev.filter((e) => e.type === 'verdict').length === 45 + 5 + 2 && ev.some((e) => e.type === 'round'));
+  check('every verdict is a line in events.jsonl', ev.filter((e) => e.type === 'verdict').length === 45 + 5 + 1 + 2 && ev.some((e) => e.type === 'round'));
 } finally {
   await b.close();
   await srv.stop();

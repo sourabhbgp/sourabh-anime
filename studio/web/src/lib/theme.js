@@ -1,12 +1,11 @@
-// Light or dark follows the system (index.html applies it before first paint). ?theme=dark forces it.
-const media = typeof window !== 'undefined' ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+// Dark (the screening room) is the default; the light look is a menu choice kept in this browser.
+export const isLight = () => !document.documentElement.classList.contains('dark');
 
-export function resolvedTheme() {
-  return document.documentElement.classList.contains('dark') ? 'dark' : 'light';
+export function setLight(light) {
+  document.documentElement.classList.toggle('dark', !light);
+  try {
+    localStorage.setItem('studio.look', light ? 'light' : 'dark');
+  } catch {
+    /* private window: the choice lasts this page only */
+  }
 }
-
-media?.addEventListener('change', () => {
-  if (new URLSearchParams(location.search).get('theme')) return;
-  document.documentElement.classList.toggle('dark', media.matches);
-  window.dispatchEvent(new Event('themechange'));
-});
