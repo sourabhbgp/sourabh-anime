@@ -40,7 +40,14 @@ Studio boards (studio/CONTRACT.md): --board BOARD (or "board" in the job file, t
     {"by": "codex_image", "note": <job "note">, "source": "Codex image_gen"}), and BOARD/studio/agents/codex_image.json
     says what is being drawn
   - a frame listed in BOARD/studio/rejects.json may be overwritten without --force (that is the redraw)
+  - the gate (characters and places first): a job whose slot belongs to a scene whose refs are not all approved
+    (BOARD/studio/status.json "gates") does not start; the log says "gated: N jobs not started (S1 waits for: ...)"
+    and the exit code is 4. Ref slots are never gated. A reject redraw in a closed scene is gated too. If konte.json
+    has refs but status.json has no gates, every scene job is refused (start Studio once). --force ignores the gate.
   python3 scripts/codex_image.py --board projects/x/board --jobs projects/x/board/jobs-fix.json
+
+Exit codes: 0 all done; 3 held (checked first); 1 a job failed or was refused (exists without --force); 4 jobs were
+refused by the gate and nothing failed.
 
 --fake (tests only): no Codex call, no quota; each job writes a generated placeholder picture with its id on it
 (after CODEX_IMAGE_FAKE_SECS seconds, default 0.5).
@@ -50,6 +57,7 @@ import concurrent.futures as cf
 import glob
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -70,6 +78,7 @@ ASPECTS = {
 }
 TIMEOUT_S = 600
 EXIT_HELD = 3
+EXIT_GATED = 4
 FAKE_SIZES = {"9:16": (360, 640), "16:9": (640, 360), "1:1": (480, 480), "2:3": (400, 600), "3:2": (600, 400),
               "none": (360, 640)}
 print_lock = threading.Lock()
@@ -111,6 +120,43 @@ class Board:
         self.sdir = self.dir / "studio"
         self.frames = self.dir / "frames"
         self.lock = threading.Lock()
+        self.konte = json.loads((self.dir / "konte.json").read_text(encoding="utf-8"))
+        # frame id -> the cut it is first named in (refs cuts first: a picture shared by a ref and a scene is the ref)
+        cuts = sorted(self.konte.get("cuts", []), key=lambda c: 0 if c.get("refs") is True else 1)
+        self.slots, self.refs = {}, set()
+        for c in cuts:
+            for p in c.get("panels", []):
+                img = p.get("img")
+                if isinstance(img, str) and img.endswith(".png"):
+                    fid = Path(img).stem
+                    self.slots.setdefault(fid, (c, (self.dir / img).resolve()))
+                    if c.get("refs") is True:
+                        self.refs.add(fid)
+
+    def gate(self, out):
+        """None when the job may start; else (scene, why) for a slot in a scene whose refs are not all approved.
+        Fails closed: konte.json has refs but status.json has no gates -> ('?', 'start Studio once ...')."""
+        fid = Path(out).stem
+        slot = self.slots.get(fid)
+        if not self.refs or not slot or slot[1] != Path(out).resolve() or fid in self.refs:
+            return None
+        try:
+            st = json.loads((self.sdir / "status.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            st = {}
+        gates = st.get("gates")
+        scene = (st.get("frames") or {}).get(fid, {}).get("scene")
+        if not scene:  # a cut Studio has not read yet: the scene key from the cut id (S1-03 -> S1), else its name
+            cut = slot[0]
+            m = re.match(r"^(S\d+)", str(cut.get("id", "")), re.I)
+            scene = m.group(1).upper() if m else cut.get("scene")
+        if not isinstance(gates, dict) or scene not in gates:
+            return ("?", "start Studio once: konte.json has refs but studio/status.json has no gates for it")
+        g = gates[scene]
+        if g.get("open"):
+            return None
+        names = [((st.get("refs") or {}).get(r) or {}).get("name") or r for r in g.get("waits", [])]
+        return (scene, f"{scene} waits for: {', '.join(names)}")
 
     def hold(self):
         """(held, note). No file or an unreadable one = not held."""
@@ -301,6 +347,11 @@ def do_job(job, effort, force, retries, board=None, fake=False, progress=None):
         held, note = board.hold()
         if held:  # Hold: no new job starts; the caller lists the jobs not started
             return {"id": job["id"], "ok": False, "held": True, "error": f"held: {note}" if note else "held"}
+        gated = board.gate(out)  # after Hold: the gate (characters and places approved first)
+        if gated and not force:
+            return {"id": job["id"], "ok": False, "gated": True, "why": gated[1], "error": f"gated: {gated[1]}"}
+        if gated:
+            log(f"[{job['id']}] gate ignored (--force): {gated[1]}")
         redraw = board.is_reject(out)
         if progress:
             board.status(f"drawing {board.slot(out) or job['id']} ({progress()})")
@@ -427,6 +478,8 @@ def main():
                              if r else "exists: needs --force" if out.exists() and not a.force else
                              "exists: --force overwrites" if out.exists() else "empty slot")
                     print(f"  slot: {fid} (frames/{fid}.png + note frames/{fid}.json), {state}")
+                g = board.gate(out)
+                print("  gate: " + ("open" if not g else f"CLOSED ({g[1]})" + (": --force ignores it" if a.force else ": would not start, exit 4")))
             print(instruction(build_args(j)))
         return
 
@@ -453,18 +506,24 @@ def main():
             results += res
     ok = [r for r in results if r.get("ok")]
     held = [r for r in results if r.get("held")]
-    bad = [r for r in results if not r.get("ok") and not r.get("held")]
+    gated = [r for r in results if r.get("gated")]
+    bad = [r for r in results if not r.get("ok") and not r.get("held") and not r.get("gated")]
     quota = next((r.get("used_percent") for r in reversed(ok) if r.get("used_percent") is not None), None)
     log(f"\n{len(ok)}/{len(results)} done in {round(time.time() - t0)}s; weekly Codex limit used: {quota}%")
     for r in bad:
         log(f"FAILED [{r['id']}]: {r.get('error')}")
     if board:
         board.status(f"held: {len(held)} {'job' if len(held) == 1 else 'jobs'} not started" if held else f"finished {len(ok)} of {len(jobs)}"
-                     + (f", {len(bad)} failed" if bad else ""))
+                     + (f", {len(bad)} failed" if bad else "") + (f", gated: {len(gated)} not started" if gated else ""))
+    by_why = {}
+    for r in gated:
+        by_why.setdefault(r["why"], []).append(r["id"])
+    for why, ids in by_why.items():
+        log(f"gated: {len(ids)} {'job' if len(ids) == 1 else 'jobs'} not started ({why}): {' '.join(ids)}")
     if held:
         log(f"held: {len(held)} {'job' if len(held) == 1 else 'jobs'} not started: {' '.join(r['id'] for r in held)}")
         sys.exit(EXIT_HELD)
-    sys.exit(1 if bad else 0)
+    sys.exit(1 if bad else EXIT_GATED if gated else 0)
 
 
 if __name__ == "__main__":

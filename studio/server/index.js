@@ -23,12 +23,9 @@ app.get('/api/health', (req, res) =>
   res.json({ ok: true, rss: process.memoryUsage().rss, up: process.uptime(), ingest: Object.fromEntries([...registry.boards].map(([id, b]) => [id, b.stats])) }),
 );
 
-app.get('/api/boards', (req, res) => {
-  const boards = registry.list();
-  // Studio opens on the real board with the most recent activity (else the last one opened).
-  const recent = boards.filter((b) => !b.test && b.lastActivity).sort((a, b) => b.lastActivity - a.lastActivity)[0];
-  res.json({ boards, current: registry.state.current, recent: recent?.id || null, candidates: registry.candidates() });
-});
+// One project in view: the project of the open board and its boards only. The orchestrator opens a project with
+// POST /api/boards {path} (or `node studio/cli.mjs open BOARD`); the page follows `current`.
+app.get('/api/boards', (req, res) => res.json(registry.current()));
 
 app.post('/api/boards', (req, res) => {
   try {
