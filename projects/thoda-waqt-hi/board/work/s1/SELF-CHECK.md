@@ -119,3 +119,10 @@ still its edit.
   ~28% of height at about 45%/30%) and redrawn sharp. S1-08c now has the hands out of frame.
 - S1-03ha: standing still, three-quarters away toward the lane, right hand on the shaft on the near side, left hand
   hidden; a cheek sliver showed past her hair, so reframed 1.12x to cut her at the collar. S1-03hb: edit, only his hand.
+
+## S1-08da / S1-08ga / S1-08gb as crops of the master S1-08a
+Earlier close-ups used another camera (side, house on the right, big thighs, short arms). Now: S1-08da = crop of
+S1-08a (x174 y700, 473x840: chin to knees), S1-08ga = crop (x222 y858, 390x693: forearms, hands, knees), each redrawn
+sharp with the master attached (bead added on the right hand in ga); S1-08gb = edit of the new ga, only a tight grip
+(top and knees unchanged, mean diff about 4). Side by side with S1-08a: same axis, wall and road on the same side,
+same knees, shorts length and adult forearms; flip-flop tip visible at lower left in da.
