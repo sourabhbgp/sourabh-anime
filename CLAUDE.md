@@ -15,8 +15,8 @@ brand) is not this brand.
 
 ## How Sourabh works (carried over)
 
-- **Decide it yourself.** Make routine calls, state the assumption, and use the advisor or an
-  independent critic agent (given this repo's rules as the rubric) instead of asking him. Ask
+- **Decide it yourself.** Make routine calls, state the assumption, and use the advisor (orchestrator
+  session only; worker agents never call it and are started without it) or an independent critic agent (given this repo's rules as the rubric) instead of asking him. Ask
   only for side effects: spending money, downloading big things, posting, logging in.
 - **Push back, never just agree.** His ideas and calls get the same honest critique as ours: say
   what is weak, what is risky and what you would do instead, even when he sounds sure. Agreeing
@@ -71,6 +71,7 @@ brand) is not this brand.
 | `.claude/skills/reel-idea/SKILL.md` | Picking or judging the next reel idea |
 | `.claude/skills/reel-script/SKILL.md` | Writing or critiquing any script (load it first) |
 | `.claude/skills/reel-direction/SKILL.md` | Planning shots, camera angles, moves and staging (the storyboard) |
+| `.claude/skills/studio/SKILL.md` | Storyboard frames on the live Studio page (localhost:4747): set up, art briefs, his approve/reject rounds |
 | `.claude/skills/rough-board/SKILL.md` | Seeing a story before it is built: the storyboard (ChatGPT cut sheet on an HTML page) |
 | `.claude/skills/reel-art/SKILL.md` | Any ChatGPT image or art-agent brief (load it first) |
 | `.claude/skills/reel-expression/SKILL.md` | Any face or emotional pose: face recipes and wording before drawing, the expression review of every batch |

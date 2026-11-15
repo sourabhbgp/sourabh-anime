@@ -452,11 +452,14 @@ export function App() {
   const setHold = useCallback(
     async (on, note = '') => {
       setHolding(false);
+      const before = getGlobal().hold;
+      setGlobal({ hold: { ...(before || {}), hold: on, note } }); // at once, so an H right after acts on the new state
       try {
         const r = await api.hold(current, on, note);
         setGlobal({ hold: r.hold });
         say(on ? 'Drawing held. Running pictures finish, no new one starts. H releases' : 'Drawing released', on ? 'amber' : 'normal');
       } catch (e) {
+        setGlobal({ hold: before });
         say(e.message, 'red');
       }
     },

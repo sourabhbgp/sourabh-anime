@@ -5,6 +5,10 @@ description: Use when a story or script needs to be seen before it is built: dra
 
 # Rough board (see the story before building it)
 
+**Showing frames to Sourabh: use Studio** (`.claude/skills/studio/SKILL.md`, localhost:4747): konte.json panels with
+`"img": "frames/<id>.png"`, drawers write into those slots, he approves and rejects there. The `sheet.py`/`ekonte.py`
+pages below are the old way.
+
 **Goal:** the whole story as rough grey pictures on one HTML page, so Sourabh can read it, change it and read again, cheaply,
 before any final voice, art or scene work. A board frame is a thinking tool, never final art. It must look unfinished.
 

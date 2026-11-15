@@ -1,5 +1,14 @@
 # State
 
+## 2026-11-15 (night): Studio built (branch `tool/studio`): the live storyboard page, step 1 of the visual pipeline
+
+- `studio/` (React + Node, http://127.0.0.1:4747, `npm --prefix studio start`): boards fill live as agents write
+  `frames/<id>.png`; he approves or rejects (with reasons) per frame, per cut or in bulk, by keyboard; rejects go to
+  agents as rounds on Send; Hold stops drawing; every version kept. How to use it: the `studio` skill. Plans and the
+  UX spec: `docs/plans/studio-*.md`; test results: `studio/BUILD-REPORT.md`.
+- `scripts/codex_image.py --board` draws straight into slots and obeys Hold. Not built: the overview map (`M`).
+- Next: use it on the next project's storyboard (first real run); fold what he finds into the skill.
+
 ## 2026-11-15 (evening): Film 02 CLOSED, merged to main. Next: something new (Sourabh picks)
 
 - Film 02 public on YouTube since 07:00 IST. At 13.6 h: 5 views, 20 impressions. YouTube deep check (Reading 7 in

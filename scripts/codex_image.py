@@ -304,6 +304,8 @@ def do_job(job, effort, force, retries, board=None, fake=False, progress=None):
         redraw = board.is_reject(out)
         if progress:
             board.status(f"drawing {board.slot(out) or job['id']} ({progress()})")
+    if out.exists() and not force and not redraw:  # check before the call: a filled slot costs no quota
+        return {"id": job["id"], "ok": False, "error": f"{out} exists (use --force)"}
     for attempt in range(retries + 1):
         log(f"[{job['id']}] start{' (retry)' if attempt else ''}")
         try:
