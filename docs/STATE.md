@@ -7,7 +7,8 @@
   agents as rounds on Send; Hold stops drawing; every version kept. How to use it: the `studio` skill. Plans and the
   UX spec: `docs/plans/studio-*.md`; test results: `studio/BUILD-REPORT.md`.
 - `scripts/codex_image.py --board` draws straight into slots and obeys Hold. Not built: the overview map (`M`).
-- Next: use it on the next project's storyboard (first real run); fold what he finds into the skill.
+- Merged into main 2026-11-15. NEXT SESSION: Sourabh starts a new project and uses Studio for its storyboard (studio
+  skill). Every note he makes on Studio goes into `studio/FEEDBACK.md`; improvements come later, separately.
 
 ## 2026-11-15 (evening): Film 02 CLOSED, merged to main. Next: something new (Sourabh picks)
 

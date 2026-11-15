@@ -74,6 +74,12 @@ He presses Lock storyboard. Then `node studio/cli.mjs prune <BOARD>` lists old v
 the list (reel-close delete rule), `--yes` deletes; `events.jsonl` (the verdict history) is committed, the final
 `frames/` go to HF with `media.py push`.
 
+## Feedback on Studio itself
+
+Studio is not final. Any note he makes about the page, the keys or the flow while working on a project: add one line
+to `studio/FEEDBACK.md` at once (date, project, his words, fix idea) and carry on. Do not change Studio mid-project
+unless it blocks the work; the log is fixed later on its own branch.
+
 ## Problems
 
 - A picture does not show: was Studio running? A restart re-reads every frame by hash. Check `curl
