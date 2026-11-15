@@ -64,6 +64,16 @@ for (const mode of ['atomic', 'cp', 'chunks']) {
   check(`${mode}: every stored version decodes and matches its hash`, bad === 0, `${bad} bad`);
   const withNote = ev.filter((e) => e.v === 2 && e.note === 'eyes only, pasted back' && e.by === 'fixer').length;
   check(`${mode}: sidecar note read with the redraw and deleted`, withNote === 5 && !fs.readdirSync(path.join(dir, 'frames')).some((f) => f.endsWith('.json')), `${withNote} of 5`);
+  // The page's picture URLs: the thumbnail is WebP (from the dot folder .cache), the full version PNG.
+  const f0 = recs[0].frame;
+  const th = await fetch(`http://127.0.0.1:${process.env.STUDIO_TEST_PORT || 4757}/media/${id}/${f0}/v001.webp`);
+  const full = await fetch(`http://127.0.0.1:${process.env.STUDIO_TEST_PORT || 4757}/media/${id}/${f0}/v001.png`);
+  const tb = Buffer.from(await th.arrayBuffer());
+  check(
+    `${mode}: thumbnail URL returns image/webp, full URL image/png, cached forever`,
+    th.status === 200 && th.headers.get('content-type') === 'image/webp' && tb.subarray(8, 12).toString() === 'WEBP' && full.status === 200 && full.headers.get('content-type') === 'image/png' && /immutable/.test(th.headers.get('cache-control')),
+    `${th.status} ${th.headers.get('content-type')}, ${full.status} ${full.headers.get('content-type')}`,
+  );
   stop();
   await srv.stop();
   fs.rmSync(root, { recursive: true, force: true });

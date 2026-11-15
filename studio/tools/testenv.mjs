@@ -48,7 +48,7 @@ export async function api(method, url, body) {
 
 /** Start (or restart) the test server. state/cache live next to the board copy. */
 export async function startServer(root, { quiet = true } = {}) {
-  const env = { ...process.env, STUDIO_PORT: String(PORT), STUDIO_STATE: path.join(root, 'state'), STUDIO_CACHE: path.join(root, 'cache') };
+  const env = { ...process.env, STUDIO_PORT: String(PORT), STUDIO_STATE: path.join(root, 'state'), STUDIO_CACHE: path.join(root, '.cache') }; // a dot folder, like studio/.cache
   const child = spawn(process.execPath, [path.join(STUDIO, 'server/index.js')], { env, stdio: ['ignore', 'pipe', 'pipe'] });
   const log = [];
   child.stdout.on('data', (d) => (log.push(String(d)), quiet || process.stdout.write(d)));

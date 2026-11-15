@@ -103,7 +103,7 @@ app.get('/media/:id/:frame/:file', async (req, res) => {
     const p = await b.mediaPath(req.params.frame, req.params.file);
     if (!p) return res.status(404).end();
     res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
-    res.sendFile(p);
+    res.sendFile(p, { dotfiles: 'allow' });
   } catch (e) {
     fail(res, e, 500);
   }
