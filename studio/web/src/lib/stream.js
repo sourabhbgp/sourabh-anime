@@ -1,6 +1,6 @@
 // Live updates over SSE. The page remembers the last event number; on any reconnect (also after the
 // server restarts) it says where it was and the server sends every frame that changed since.
-import { patchFrames, setGlobal, getGlobal } from './store.js';
+import { patchFrames, setGates, setGlobal, getGlobal } from './store.js';
 
 export function openStream(boardId, { since, konteRev, onReload }) {
   let es = null;
@@ -25,6 +25,7 @@ export function openStream(boardId, { since, konteRev, onReload }) {
       const m = JSON.parse(e.data);
       lastSeq = Math.max(lastSeq, m.seq);
       patchFrames(m.frames);
+      if (m.gates) setGates(m.gates);
       setGlobal({ counts: m.counts, locked: m.locked, canLock: m.canLock, seq: lastSeq });
     });
     es.addEventListener('agents', (e) => setGlobal({ agents: JSON.parse(e.data) }));

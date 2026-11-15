@@ -3,14 +3,17 @@
 // writes under BOARD/studio/: no Studio server is needed, and nothing here needs studio/node_modules.
 //
 //   node studio/cli.mjs wait BOARD [--timeout S] [--since ROUND]
-//       Blocks until a round of rejects is sent, Hold changes, every slot is approved, or the timeout.
-//       Prints ONE line of JSON and exits 0:
+//       Blocks until a round of rejects is sent, Hold changes, a gated scene opens, every slot is approved, or the
+//       timeout. Prints ONE line of JSON and exits 0:
 //         {"event":"round","round":3,"frames":["S1-03b","S1-07"],"rejects":"BOARD/studio/rejects.json"}
-//         {"event":"hold","hold":true,"note":"..."}      {"event":"all_approved"}      {"event":"timeout"}
-//       What it already reported is kept in BOARD/studio/.wait-state (last round, hold, all approved), so a wait
-//       started AFTER an event still sees it, and the next wait never repeats it. --since ROUND overrides the round.
+//         {"event":"hold","hold":true,"note":"..."}      {"event":"refs_approved","scenes":["S1"]}
+//         {"event":"all_approved"}      {"event":"timeout"}
+//       What it already reported is kept in BOARD/studio/.wait-state (last round, hold, open scenes, all approved),
+//       so a wait started AFTER an event still sees it, and the next wait never repeats it. --since ROUND overrides
+//       the round. Order: hold, round, refs_approved, all_approved.
 //   node studio/cli.mjs rejects BOARD          the fixer's work list, readable (frame, version, reason, old file)
-//   node studio/cli.mjs status BOARD           one line of counts
+//   node studio/cli.mjs status BOARD           one line of counts (and the refs and gated scenes)
+//   node studio/cli.mjs open BOARD [--port 4747]   show this board's project in the running Studio
 //   node studio/cli.mjs hold BOARD "note"      hold drawing (the same hold.json the Hold button writes)
 //   node studio/cli.mjs release BOARD
 //   node studio/cli.mjs agent BOARD <name> "<doing>"     BOARD/studio/agents/<name>.json
@@ -79,6 +82,11 @@ const readHold = (sdir) => {
 const readRejects = (sdir) => readJson(path.join(sdir, 'rejects.json'), { rejects: [] })?.rejects || [];
 const readStatus = (sdir) => readJson(path.join(sdir, 'status.json'), null);
 const allApproved = (st) => !!st && st.counts?.total > 0 && st.counts.approved === st.counts.total;
+/** Scenes that have refs gating them (status.json "gates" with a non-empty "by") and are open now. */
+const openGated = (st) =>
+  Object.entries(st?.gates || {})
+    .filter(([, g]) => g.open && g.by?.length)
+    .map(([k]) => k);
 
 // ---------- wait ----------
 
@@ -94,7 +102,15 @@ function nextEvent(b, state) {
     const line = { event: 'round', round, frames: fresh.map((r) => r.frame), rejects: `${b.arg}/studio/rejects.json` };
     return { line, state: { ...state, round } };
   }
-  const all = allApproved(readStatus(b.sdir));
+  const st = readStatus(b.sdir);
+  const openNow = openGated(st);
+  const was = state.open || [];
+  // A scene that closed again leaves the list, so its next opening reports.
+  const kept = was.filter((k) => openNow.includes(k));
+  const opened = openNow.filter((k) => !was.includes(k));
+  if (opened.length) return { line: { event: 'refs_approved', scenes: opened }, state: { ...state, open: [...kept, ...opened] } };
+  if (kept.length !== was.length) state.open = kept; // saved by the caller
+  const all = allApproved(st);
   if (all && !state.all) return { line: { event: 'all_approved' }, state: { ...state, all: true } };
   if (!all && state.all) state.all = false; // something reopened: the next "all approved" counts again
   return null;
@@ -108,7 +124,7 @@ async function wait(args) {
   const stateFile = path.join(b.sdir, '.wait-state');
   const saved = readJson(stateFile, null);
   // First wait on a board: Hold counts as "not held", round 0, not all approved, so anything already true reports.
-  const state = { round: 0, hold: false, note: '', all: false, ...(saved || {}) };
+  const state = { round: 0, hold: false, note: '', all: false, open: [], ...(saved || {}) };
   if (since != null) state.round = Number(since) || 0;
 
   const finish = (line, next) => {
@@ -117,8 +133,11 @@ async function wait(args) {
     process.exit(0);
   };
   const check = () => {
+    const before = JSON.stringify(state.open);
     const e = nextEvent(b, state);
-    if (e) finish(e.line, e.state);
+    if (e) return finish(e.line, e.state);
+    // a gated scene closed again: remember it now, so its next opening reports even after a timeout
+    if (JSON.stringify(state.open) !== before) writeAtomic(stateFile, JSON.stringify({ ...state, at: isoLocal() }) + '\n');
   };
 
   // Watch first, then look: an event that lands between the two is still seen.
@@ -162,7 +181,16 @@ function status(args) {
   const parts = [`${c.total} slots`, `${c.todo} to draw`, `${c.needs_approval} to review`, `${c.approved} approved`, `${c.rejected} rejected (${waiting} sent, ${c.unsent || 0} not sent)`];
   if (h.hold) parts.push(`HELD${h.note ? `: ${h.note}` : ''}`);
   if (st.locked) parts.push('locked');
-  console.log(`${b.arg}: ${parts.join(', ')}`);
+  let line = `${b.arg}: ${parts.join(', ')}`;
+  const refs = Object.entries(st.refs || {});
+  if (refs.length) {
+    const ok = refs.filter(([, r]) => r.status === 'approved').length;
+    const gated = Object.entries(st.gates || {})
+      .filter(([, g]) => !g.open)
+      .map(([k, g]) => `${k} (waits for ${g.waits.map((id) => st.refs[id]?.name || id).join(', ')})`);
+    line += `; refs ${ok} of ${refs.length} approved; ${gated.length ? `gated: ${gated.join(', ')}` : 'no scene gated'}`;
+  }
+  console.log(line);
 }
 
 function hold(args, on) {
@@ -225,10 +253,26 @@ function prune(args) {
   console.log('Done.');
 }
 
+/** Show this board's project in the running Studio (POST /api/boards): the page follows to it. */
+async function open(args) {
+  const port = Number(flag(args, 'port', process.env.STUDIO_PORT || 4747));
+  const b = boardOf(args[0]);
+  let r;
+  try {
+    r = await fetch(`http://127.0.0.1:${port}/api/boards`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ path: b.dir }) });
+  } catch {
+    die('Studio is not running', 1);
+  }
+  const data = await r.json().catch(() => ({}));
+  if (!r.ok) die(data.error || `Studio said ${r.status}`, 1);
+  console.log(`http://127.0.0.1:${port}/`);
+}
+
 // ---------- main ----------
 
 const [cmd, ...rest] = process.argv.slice(2);
-const HELP = fs.readFileSync(new URL(import.meta.url), 'utf8').split('\n').slice(1, 22).map((l) => l.replace(/^\/\/ ?/, '')).join('\n');
+const srcLines = fs.readFileSync(new URL(import.meta.url), 'utf8').split('\n').slice(1);
+const HELP = srcLines.slice(0, srcLines.findIndex((l) => !l.startsWith('//'))).map((l) => l.replace(/^\/\/ ?/, '')).join('\n');
 switch (cmd) {
   case 'wait':
     await wait(rest);
@@ -247,6 +291,9 @@ switch (cmd) {
     break;
   case 'agent':
     agent(rest);
+    break;
+  case 'open':
+    await open(rest);
     break;
   case 'prune':
     prune(rest);

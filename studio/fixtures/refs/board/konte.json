@@ -1,0 +1,132 @@
+{
+ "title": "Fixture: characters and places",
+ "aspect": "9:16",
+ "cuts": [
+  {
+   "id": "S0-REF",
+   "refs": true,
+   "secs": 0,
+   "panels": [
+    {
+     "img": "frames/S0-lead-wet.png",
+     "name": "Him, soaked",
+     "kind": "character",
+     "aspect": "16:9",
+     "note": "The lead in the rain: wet hair, ringer tee soaked, a close-up and two standing views."
+    },
+    {
+     "img": "frames/S0-girl-back.png",
+     "name": "The girl, from behind",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S1"
+     ],
+     "note": "Seen only from behind: hair, dupatta, bag."
+    },
+    {
+     "img": "frames/S0-gate.png",
+     "name": "The gate, night",
+     "kind": "place",
+     "aspect": "9:16",
+     "scenes": [
+      "S1"
+     ],
+     "note": "Her building gate at night, one street lamp, wet road."
+    }
+   ]
+  },
+  {
+   "id": "S1-01",
+   "scene": "Scene 1: The gate",
+   "secs": 2,
+   "shot": "medium",
+   "panels": [
+    {
+     "img": "frames/S1-01a.png",
+     "note": "picture 1 of S1-01"
+    },
+    {
+     "img": "frames/S1-01b.png",
+     "note": "picture 2 of S1-01"
+    }
+   ],
+   "action": "Made-up action for S1-01.",
+   "camera": "Fixed.",
+   "dialogue": [],
+   "sound": ""
+  },
+  {
+   "id": "S1-02",
+   "scene": "Scene 1: The gate",
+   "secs": 2,
+   "shot": "medium",
+   "panels": [
+    {
+     "img": "frames/S1-02.png",
+     "note": "picture 1 of S1-02"
+    }
+   ],
+   "action": "Made-up action for S1-02.",
+   "camera": "Fixed.",
+   "dialogue": [],
+   "sound": ""
+  },
+  {
+   "id": "S1-03",
+   "scene": "Scene 1: The gate",
+   "secs": 2,
+   "shot": "medium",
+   "panels": [
+    {
+     "img": "frames/S1-03a.png",
+     "note": "picture 1 of S1-03"
+    },
+    {
+     "img": "frames/S1-03b.png",
+     "note": "picture 2 of S1-03"
+    }
+   ],
+   "action": "Made-up action for S1-03.",
+   "camera": "Fixed.",
+   "dialogue": [],
+   "sound": ""
+  },
+  {
+   "id": "S2-01",
+   "scene": "Scene 2: The walk home",
+   "secs": 2,
+   "shot": "medium",
+   "panels": [
+    {
+     "img": "frames/S2-01.png",
+     "note": "picture 1 of S2-01"
+    }
+   ],
+   "action": "Made-up action for S2-01.",
+   "camera": "Fixed.",
+   "dialogue": [],
+   "sound": ""
+  },
+  {
+   "id": "S2-02",
+   "scene": "Scene 2: The walk home",
+   "secs": 2,
+   "shot": "medium",
+   "panels": [
+    {
+     "img": "frames/S2-02a.png",
+     "note": "picture 1 of S2-02"
+    },
+    {
+     "img": "frames/S2-02b.png",
+     "note": "picture 2 of S2-02"
+    }
+   ],
+   "action": "Made-up action for S2-02.",
+   "camera": "Fixed.",
+   "dialogue": [],
+   "sound": ""
+  }
+ ]
+}

@@ -35,7 +35,10 @@ Improve this file after every reel.
 3 script     reel-script skill (writers, blind critics, merge)                    gate: SOURABH APPROVES the text
 4 voice      eleven_dialogue.py -> split_take.py -> timing.json                  gate: judge agent + edges quiet
              complete audio on a listening page                                   gate: SOURABH APPROVES the audio
-5 storyboard director agent + critic (shots, silent beats, sound, safe zones)   gate: critic 8/10
+5 storyboard director agent + critic (shots, silent beats, sound, safe zones,    gate: critic 8/10
+             each scene's characters and places)
+5a refs      characters (scene costume and state) + places, in Studio            gate: SOURABH APPROVES every ref
+             "Characters and places": MANDATORY, no scene frame before it       (Studio + codex_image.py enforce)
 6 art        sheets -> 2x2 grids -> crop -> upscale_art.sh                        gate: contact sheet checked
              talking panels -> one mouth grid each -> align_mouths.py            gate: check.png clean
 7 sound      reel-sound skill (sound sheet, free SFX, CC BY music, one reel-wide mix)
@@ -83,6 +86,10 @@ python3 scripts/eleven_dialogue.py projects/<reel>/script-hi.txt projects/<reel>
   fridge remake). Mark the new lines NEW on the listening page.
 
 ### 5. Storyboard
+- **Characters and places first (Sourabh, 2026-11-15, hard gate).** Before any scene frame: every character (in the
+  costume and state the scene needs: soaked, sick, night clothes) and every place (a character-free master) that the
+  scene uses is drawn as a ref and approved by him in Studio's "Characters and places" section. The director lists
+  each scene's characters and places; a scene's frames are drawn only after all of its refs are approved.
 - **REQUIRED:** the director agent and the critic load the `reel-direction` skill first (scene plan, new characters,
   comedy staging, 9:16 composition, panel wording, storyboard check).
 - **Camera with a reason (Sourabh, 2026-10-12, reel five experiment):** an angle changes only when the story's point of

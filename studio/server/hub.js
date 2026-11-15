@@ -45,7 +45,7 @@ export class Hub {
   framesMsg(b, ids) {
     const frames = {};
     for (const id of ids) if (b.states.has(id)) frames[id] = b.states.get(id);
-    return { seq: b.seq, frames, counts: b.counts(), locked: b.locked(), canLock: b.canLock() };
+    return { seq: b.seq, frames, counts: b.counts(), locked: b.locked(), canLock: b.canLock(), gates: b.gates() };
   }
 
   send(boardId, event, data, id) {

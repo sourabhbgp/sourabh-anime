@@ -116,3 +116,74 @@ The orchestrator runs `wait` in the background and is woken by its one line: a r
    Exit 3 = held: stop. Exit 1 = read the FAILED lines.
 4. `node studio/cli.mjs rejects BOARD` again: a frame leaves the list once Studio (running) has read its new picture.
 5. `node studio/cli.mjs agent BOARD <your-name> "done: fixed S1-03b S1-07"`. Never touch a frame not in the list.
+
+
+## Update 2026-11-16: characters and places, the gate (docs/plans/studio-cast-places-ux.md)
+
+Every character and place a scene uses is approved before that scene's frames are drawn (Sourabh, mandatory).
+
+### konte.json: the refs cut
+
+Refs stay a normal cut in `cuts`, so slots, verdicts, Send, `rejects.json`, versions and frame ids work unchanged.
+
+```json
+{"id": "S0-REF", "refs": true, "secs": 0, "panels": [
+  {"img": "frames/S0-lead-wet.png",  "name": "Him, soaked",           "kind": "character", "aspect": "16:9", "note": "..."},
+  {"img": "frames/S0-girl-back.png", "name": "The girl, from behind", "kind": "character", "aspect": "16:9", "scenes": ["S1"], "note": "..."},
+  {"img": "frames/S0-gate.png",      "name": "The gate, night",       "kind": "place",     "aspect": "9:16", "scenes": ["S1"], "note": "..."}
+]}
+```
+
+| Field | Where | Meaning | Missing |
+|---|---|---|---|
+| `refs` | cut | `true` = its panels are refs. Several such cuts are merged in file order and shown first | an ordinary cut |
+| `name` | panel | the label, and the word used in every "Waits for" line | the frame id |
+| `kind` | panel | `character` or `place` (the group on the page) | `character` (another word: a konte warning) |
+| `scenes` | panel | the scenes it gates: a key (the cut id prefix `S1`, any case) or a scene's exact name | every scene (an empty list too) |
+| `aspect` | panel | the shape of the empty box only; a drawn picture shows in its real pixel shape | 16:9 for a character, the board aspect for a place |
+
+A frame id used by a ref and by a scene panel is the ref. A ref without `img` gates nothing (a konte warning).
+
+### The gate
+
+A scene is **open** when every ref that gates it has status `approved` on its current version. Not drawn, to review,
+rejected or changed after approval all mean closed, so a gate can close again (a ref redrawn or its approval undone).
+A board with no refs has no gates. Studio works the gates out; `status.json` carries them:
+
+```
+"frames": {"S1-01": {"status": "todo", "version": 0, "scene": "S1"}, "S0-gate": {..., "scene": "refs"}},
+"refs":   {"S0-lead-wet": {"name": "Him, soaked", "kind": "character", "scenes": null, "status": "approved"}, ...},
+"gates":  {"S1": {"open": false, "waits": ["S0-girl-back", "S0-gate"], "by": ["S0-lead-wet", "S0-girl-back", "S0-gate"]},
+           "S2": {"open": true, "waits": [], "by": ["S0-lead-wet"]}}
+```
+
+`waits` = the refs not approved yet; `by` = every ref that gates the scene. The gate stops drawing, never judging:
+a gated scene that has pictures can still be approved or rejected.
+
+### Drawers and the tools
+
+- **Never draw a frame of a closed scene.** Refs are never gated: draw them first.
+- `scripts/codex_image.py --board`: a job whose slot belongs to a closed scene does not start. The log ends with
+  `gated: 5 jobs not started (S1 waits for: Him, soaked, The gate, night): S1-01a S1-01b ...` (one line per scene),
+  the others run, and the **exit code is 4** when jobs were refused for the gate and nothing failed. Order: Hold is
+  checked first (exit 3), then a failure (exit 1), then the gate (exit 4). A reject redraw in a closed scene is
+  gated too. `--force` ignores the gate (and says so per job); use it only when the brief says so. `--dry-run` prints
+  `gate: open` or `gate: CLOSED (...)` per job. If konte.json has refs but `status.json` has no gates (Studio never
+  read the board), every scene job is refused with exit 4 and `start Studio once`.
+- `node studio/cli.mjs wait BOARD` prints `{"event":"refs_approved","scenes":["S1"]}` when one or more gated scenes
+  open (one line for all that opened). `.wait-state` keeps `open: [...]`; a scene that closes again leaves it, so its
+  next opening reports again. The first wait on a board reports gated scenes already open. Order when several are
+  true: hold, round, refs_approved, all_approved.
+- `node studio/cli.mjs status BOARD` adds `refs 2 of 3 approved; gated: S1 (waits for The gate, night)`.
+
+### One project in view
+
+Studio shows only the project of the open board (its parent folder, `projects/<project>/`) and that project's boards.
+The page has no board switcher and no "Add board". The orchestrator opens a project:
+
+```
+node studio/cli.mjs open BOARD [--port 4747]    prints http://127.0.0.1:4747/ ; "Studio is not running" = exit 1
+```
+
+(the same as `POST /api/boards {"path": BOARD}`). `GET /api/boards` returns `{project: {key, name, folder}, current,
+boards}` with only that project's boards.

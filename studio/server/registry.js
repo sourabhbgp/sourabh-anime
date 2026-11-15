@@ -1,4 +1,5 @@
-// Which boards are added to Studio, which one is open, and per-board switches. Local state, not in git.
+// Which boards are added to Studio, which one is open (its project is the only one shown), and per-board
+// switches. Local state, not in git.
 import fs from 'node:fs';
 import path from 'node:path';
 import { REPO, STATE_DIR, boardIdOf } from './paths.js';
@@ -75,39 +76,26 @@ export class Registry {
     return this.settings(id);
   }
 
-  /** Every projects/<p>/<b>/konte.json (and fixture boards) not added yet. */
-  candidates() {
-    const out = [];
-    const added = new Set([...this.boards.values()].map((b) => b.rel));
-    // Only real boards (projects/<p>/<b>/konte.json); test boards are added by their path (tests, the API).
-    for (const [root, depth] of [[path.join(REPO, 'projects'), 2]]) {
-      let projects = [];
-      try {
-        projects = fs.readdirSync(root, { withFileTypes: true }).filter((d) => d.isDirectory());
-      } catch {
-        continue;
-      }
-      for (const p of projects) {
-        let subs = [];
-        try {
-          subs = fs.readdirSync(path.join(root, p.name), { withFileTypes: true }).filter((d) => d.isDirectory());
-        } catch {
-          continue;
-        }
-        for (const s of subs) {
-          const dir = path.join(root, p.name, s.name);
-          if (depth === 2 && fs.existsSync(path.join(dir, 'konte.json'))) {
-            const rel = path.relative(REPO, dir);
-            if (!added.has(rel)) out.push(rel);
-          }
-        }
-      }
-    }
-    return out.sort();
+  /**
+   * The project a board belongs to: its parent folder. projects/<project>/<board>/ gives <project>; any other
+   * folder (a fixture, a test copy) gives the name of its parent folder. Studio shows one project at a time.
+   */
+  projectOf(b) {
+    const parent = path.dirname(b.dir);
+    return { key: parent, folder: path.basename(parent) };
+  }
+
+  /** The project of the open board and its boards only (GET /api/boards). */
+  current() {
+    const cur = this.boards.get(this.state.current);
+    if (!cur) return { project: null, current: null, boards: [] };
+    const p = this.projectOf(cur);
+    const boards = this.list().filter((x) => this.projectOf(this.boards.get(x.id)).key === p.key);
+    const name = boards.length === 1 ? boards[0].title || p.folder : p.folder;
+    return { project: { key: p.key, name, folder: p.folder }, current: cur.id, boards };
   }
 
   list() {
-    // A test board: a fixture in studio/fixtures/ or a copy outside the repo. The switcher hides them by default.
     const now = Date.now();
     return [...this.boards.values()].map((b) => {
       const lastEvent = b.events.length ? Date.parse(b.events[b.events.length - 1].t) : 0;
@@ -119,7 +107,6 @@ export class Registry {
         counts: b.counts(),
         locked: b.locked(),
         held: b.hold.hold,
-        test: b.rel.startsWith('studio/fixtures/') || path.isAbsolute(b.rel),
         lastActivity: Math.max(lastEvent, lastAgent) || null,
         drawingNow: b.agents.some((a) => now - (Date.parse(a.at) || 0) < 120000),
         versions: b.events.reduce((n, e) => n + (e.type === 'version' ? 1 : 0), 0),

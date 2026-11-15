@@ -194,6 +194,7 @@ docs/research/stroke-speech-refs/*.m4a
 
 # Studio (studio/README.md): build, packages, thumbnails, local state, fixture pictures
 studio/node_modules/
+studio/node_modules
 studio/dist/
 studio/.cache/
 studio/.state/
@@ -208,9 +209,15 @@ projects/*/*/studio/rejects.json
 projects/*/*/studio/hold.json
 projects/*/*/studio/agents/
 projects/*/*/studio/versions/
+projects/*/*/studio/.wait-state
 studio/fixtures/results-*.json
 # Studio agent-loop fixtures (phase 4): only konte.json is tracked; jobs, logs and notes agents write are not
 studio/fixtures/loop/board/*
 !studio/fixtures/loop/board/konte.json
 studio/fixtures/fixer/board/*
 !studio/fixtures/fixer/board/konte.json
+studio/fixtures/refs/board/*
+!studio/fixtures/refs/board/konte.json
+# Characters and places: the real ref pictures and the build screenshots are media (local only)
+docs/plans/cast-places/*.png
+docs/plans/cast-places/shots/

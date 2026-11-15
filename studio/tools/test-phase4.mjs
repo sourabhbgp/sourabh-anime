@@ -224,7 +224,11 @@ try {
   check('agents popover: Hold drawing opens the box, typing goes to it, Enter holds', focusedInput && (await until(() => readJ('studio/hold.json').note === 'from the popover', 3000)));
   await page.keyboard.press('h');
   check('H again releases', await until(() => readJ('studio/hold.json').hold === false, 3000));
-  // Esc cancels the box without holding.
+  // Esc cancels the box without holding. (Wait for the page to show the release first: a late "held" stream message
+  // could otherwise make this H a release instead of opening the box.)
+  await until(async () => !(await page.$('[data-held]')), 3000);
+  await sleep(600); // a late stream message corrects itself within ~100 ms
+  await until(async () => !(await page.$('[data-held]')), 3000);
   await page.keyboard.press('h');
   await page.waitForSelector('[data-hold-box] input');
   await sleep(150);

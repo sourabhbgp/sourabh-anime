@@ -1,47 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
-import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from '@/components/ui/dialog';
+import { Dialog, DialogContent, DialogHeader, DialogTitle } from '@/components/ui/dialog';
 import { Kbd } from '@/components/ui/kbd';
-import { api } from '@/lib/api.js';
-
-/** Every projects/<p>/<b>/konte.json not added yet. */
-export function AddBoardDialog({ open, onClose, onAdded }) {
-  const [list, setList] = useState(null);
-  const [err, setErr] = useState('');
-  useEffect(() => {
-    if (!open) return;
-    setList(null);
-    api.boards().then((r) => setList(r.candidates), (e) => setErr(e.message));
-  }, [open]);
-  return (
-    <Dialog open={open} onOpenChange={(o) => !o && onClose()}>
-      <DialogContent className="rounded-lg sm:max-w-xl">
-        <DialogHeader>
-          <DialogTitle className="text-base">Add a board</DialogTitle>
-          <DialogDescription>Folders with a konte.json that Studio does not watch yet.</DialogDescription>
-        </DialogHeader>
-        <div className="grid max-h-[50vh] gap-1 overflow-auto">
-          {err && <p className="text-sm text-danger">{err}</p>}
-          {list === null && !err && <p className="text-sm text-muted-foreground">Looking</p>}
-          {list?.length === 0 && <p className="text-sm text-muted-foreground">No other board found.</p>}
-          {list?.map((p) => (
-            <button
-              key={p}
-              className="rounded px-3 py-2 text-left text-sm hover:bg-chip"
-              onClick={() =>
-                api.addBoard(p).then(
-                  (r) => onAdded(r.id),
-                  (e) => setErr(e.message),
-                )
-              }
-            >
-              {p}
-            </button>
-          ))}
-        </div>
-      </DialogContent>
-    </Dialog>
-  );
-}
 
 // The only list of keys (docs/plans/studio-ux.md 8).
 const KEYS = [
@@ -88,6 +47,7 @@ const KEYS = [
       ['=  or +,  -', 'Bigger, smaller pictures on the Board (1 to 8 columns)'],
       ['1  2  3  4', 'To review, Approved, Rejected, All'],
       ['.', 'Take in frames that arrived since'],
+      ['\\  or Cmd \\', 'Show or hide the project drawer'],
       ['?', 'This sheet'],
     ],
   ],
@@ -135,14 +95,20 @@ export function GoToDialog({ open, cuts, onClose, onGo }) {
   const items = useMemo(() => {
     const t = q.trim().toLowerCase();
     if (!t) {
+      // "Characters and places" first (refs come first in the cuts), then each scene
       const out = [];
-      for (const c of cuts) if (!out.length || out[out.length - 1].label !== c.scene) out.push({ id: c.id, label: c.scene, sub: `from ${c.id}` });
+      for (const c of cuts) if (!out.length || out[out.length - 1].label !== (c.refs ? 'Characters and places' : c.scene)) out.push({ id: c.id, label: c.refs ? 'Characters and places' : c.scene, sub: c.refs ? `${c.panels.length} refs` : `from ${c.id}` });
       return out.slice(0, 8);
     }
-    return cuts
-      .filter((c) => c.id.toLowerCase().includes(t) || c.id.toLowerCase().replace(/^s\d+-0*/, '') === t.replace(/^0+/, ''))
-      .slice(0, 8)
-      .map((c) => ({ id: c.id, label: c.id, sub: c.action.slice(0, 70) }));
+    const refs = cuts
+      .filter((c) => c.refs)
+      .flatMap((c) => c.panels.filter((p) => p.frame && (p.name || '').toLowerCase().includes(t)).map((p) => ({ id: c.id, frame: p.frame, label: p.name, sub: p.kind === 'place' ? 'Place' : 'Character' })));
+    return [
+      ...refs,
+      ...cuts
+        .filter((c) => !c.refs && (c.id.toLowerCase().includes(t) || c.id.toLowerCase().replace(/^s\d+-0*/, '') === t.replace(/^0+/, '')))
+        .map((c) => ({ id: c.id, label: c.id, sub: c.action.slice(0, 70) })),
+    ].slice(0, 8);
   }, [q, cuts]);
   return (
     <Dialog open={open} onOpenChange={(o) => !o && onClose()}>
@@ -155,14 +121,14 @@ export function GoToDialog({ open, cuts, onClose, onGo }) {
           onKeyDown={(e) => {
             if (e.key === 'ArrowDown') (e.preventDefault(), setI((x) => Math.min(items.length - 1, x + 1)));
             else if (e.key === 'ArrowUp') (e.preventDefault(), setI((x) => Math.max(0, x - 1)));
-            else if (e.key === 'Enter' && items[i]) (e.preventDefault(), onGo(items[i].id));
+            else if (e.key === 'Enter' && items[i]) (e.preventDefault(), onGo(items[i].id, items[i].frame));
           }}
-          placeholder="Cut, for example 12 or S1-12"
+          placeholder="Cut or name, for example 12, S1-12 or the gate"
           className="h-9 w-full rounded border bg-background px-3 text-sm outline-none"
         />
         <div className="grid">
           {items.map((it, n) => (
-            <button key={it.id + it.label} onClick={() => onGo(it.id)} className={`flex gap-3 rounded px-2 py-1.5 text-left text-[13px] ${n === i ? 'bg-chip' : ''}`}>
+            <button key={it.id + it.label} onClick={() => onGo(it.id, it.frame)} className={`flex gap-3 rounded px-2 py-1.5 text-left text-[13px] ${n === i ? 'bg-chip' : ''}`}>
               <span className="font-medium">{it.label}</span>
               <span className="truncate text-muted-foreground">{it.sub}</span>
             </button>

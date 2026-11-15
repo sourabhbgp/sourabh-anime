@@ -11,8 +11,9 @@ npm --prefix studio start                      # http://127.0.0.1:4747
 ```
 
 `start` builds the page if there is no build (or the page source is newer), then ONE Node process serves the
-page, the API, the live event stream and the pictures on 127.0.0.1 only. Add a board from the board menu
-("Add board" lists every `projects/*/*/konte.json` and the fixture boards).
+page, the API, the live event stream and the pictures on 127.0.0.1 only. The orchestrator opens a project:
+`node studio/cli.mjs open projects/<project>/board` (or `POST /api/boards {"path": ...}`). Studio then shows that
+project only (the board's parent folder and its boards); the page has no switcher and no "Add board".
 
 - `npm --prefix studio run dev`: Vite on 4748 (proxies to 4747), only while the page itself is being changed.
 - `npm --prefix studio run check`: fails on an em-dash anywhere in Studio, or an emoji or exclamation mark in
@@ -53,6 +54,16 @@ agent writes BOARD/frames/S1-03b.png (tmp + rename, or in place)
     the focused frame; the next and previous cut's full pictures are preloaded. Space looks closer, V flips old and
     new in place, T opens the cut text sheet.
   - **Status line** (`features/StatusLine.jsx`): where he is, one message slot (no toasts), the selection bar.
+  - **Project drawer** (`features/Nav.jsx`, 240 px, left, `\` or Cmd+\, remembered in `studio.nav`): the project name,
+    then the pipeline as numbered steps: 1 Characters and places (count to review, "Approve before scenes" until all
+    are approved), 2 Scenes (locked until step 1 is done; each scene with its count, a lock while gated). A "Boards"
+    group appears when the project has two or more boards. Later steps (Sound, Animation, Final cut) go in as numbered
+    steps when they exist.
+  - **Characters and places** (docs/plans/studio-cast-places-ux.md): a konte cut with `"refs": true` is drawn first as
+    "Step 1: Characters and places", Characters then Places, each ref LARGE in its own real shape (every ref the same
+    picture area: `refSize` in `Board.jsx`), full PNG. Review on a ref shows that ref alone. **The gate**: the server
+    works out per scene whether every ref that gates it is approved (`gates` in the snapshot, every `frames` message
+    and `status.json`); a closed scene with nothing drawn collapses to one "Waits for" line. Details: `CONTRACT.md`.
 - **Verdicts** name the version seen: a redraw that lands first makes the server refuse ("redrawn since, look
   again"). The latest verdict on a version wins, which is how undo works (`cleared` puts it back to needs
   approval). Rejects are saved at once and go to agents as a round when Send is pressed (or at once with the
@@ -65,9 +76,10 @@ agent writes BOARD/frames/S1-03b.png (tmp + rename, or in place)
 ## The agent loop (phase 4): `cli.mjs` and `codex_image.py --board`
 
 ```
-node studio/cli.mjs wait BOARD [--timeout S] [--since ROUND]   one JSON line: round | hold | all_approved | timeout
+node studio/cli.mjs wait BOARD [--timeout S] [--since ROUND]   one JSON line: round | hold | refs_approved | all_approved | timeout
 node studio/cli.mjs rejects BOARD          the fixer's work list, readable
-node studio/cli.mjs status BOARD           one line of counts
+node studio/cli.mjs status BOARD           one line of counts (refs and gated scenes too)
+node studio/cli.mjs open BOARD [--port P]  show this board's project in the running Studio
 node studio/cli.mjs hold BOARD "note"   /   release BOARD
 node studio/cli.mjs agent BOARD <name> "<doing>"
 node studio/cli.mjs prune BOARD [--yes]    reel close: old versions, derived files, thumbnails (locked boards)
@@ -76,7 +88,8 @@ python3 scripts/codex_image.py --board BOARD --jobs jobs.json [--fake]
 
 `cli.mjs` reads and writes plain files under `BOARD/studio/` (no server needed, no npm packages). `wait` uses
 fs.watch on that folder and remembers what it reported in `BOARD/studio/.wait-state`, so it also works when started
-after the event. `codex_image.py --board` checks Hold before each job (exit 3 when held), writes by tmp + rename,
+after the event. `codex_image.py --board` checks Hold before each job (exit 3 when held), then the gate (a closed
+scene's jobs do not start, exit 4), writes by tmp + rename,
 writes the note and its agent status, and may overwrite a frame in `rejects.json` without `--force`. The whole loop
 with commands is in `CONTRACT.md` (update "the agent loop"); a fixer agent needs only that file.
 
@@ -89,14 +102,17 @@ package; set `PLAYWRIGHT_DIR` to use another copy). `STUDIO_HEADLESS=1` runs hea
 
 ```
 node studio/tools/make-fixtures.mjs        # synth, totli (reel 8 konte), intro (cuts-to-konte), dothaliyan, big
+node studio/tools/make-fixtures.mjs refs   # the refs board: the 3 real refs in docs/plans/cast-places/ (local media)
 npm --prefix studio run build
 node studio/tools/test-ingest.mjs          # 3 write modes, no browser
 node studio/tools/test-phase1.mjs          # burst, layout shift, redraw, kill/restart, reel 8, RAM
 node studio/tools/test-phase2.mjs          # verdicts, rounds, filters, restart, stale
 node studio/tools/test-phase3.mjs          # bulk, keyboard pass, every key
 node studio/tools/test-review-fit.mjs      # every fixture cut fits Review at 1440 x 813, Down visits every cut
-node studio/tools/test-clickthrough.mjs    # sheet edits, agents, switcher, Lock, size control, server down
+node studio/tools/test-clickthrough.mjs    # sheet edits, agents, one project + drawer Boards group, Lock, size control, server down
 node studio/tools/test-phase4.mjs         # agent loop: codex_image --fake --board, wait, fixer, Hold (page + cli), prune
+node studio/tools/test-refs.mjs           # characters and places: sizes, gate, drawer, Review on a ref, wait, exit 4, one project
+                                          # (make-fixtures refs first; screenshots in docs/plans/cast-places/shots/)
 node studio/tools/agent-check.mjs          # a real agent: sets up fixtures/fixer, then start one in a herdr pane (below)
 node studio/tools/test-big.mjs             # 1000 slots: pictures in the page, memory, scroll, burst (make-fixtures big first)
 node studio/tools/rss.mjs do-thaliyan      # server memory with a board

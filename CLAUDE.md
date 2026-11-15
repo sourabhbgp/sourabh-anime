@@ -36,6 +36,8 @@ brand) is not this brand.
   may be written for the story (Sourabh, 2026-10-06); a real run in `media/runs/` is the sanity check.
 - **Nothing private on screen:** no real person's name, number, address, money or health data.
 - **No third-party websites or apps filmed** without consent. Rebuild UI as our own animation.
+- **Characters and places approved first (mandatory, Sourabh 2026-11-16).** No keyframe or scene frame is generated
+  until every character and environment that scene uses is approved by him in Studio's "Characters and places".
 - **No em-dashes** anywhere: script, caption, on-screen text.
 - **Plain spoken Hindi** (and Hinglish stickers) a non-technical viewer follows.
 - Free and open-source tools only. Exceptions (Sourabh's call): the voices are ElevenLabs (Starter

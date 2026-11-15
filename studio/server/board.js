@@ -6,7 +6,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { EventEmitter } from 'node:events';
 import chokidar from 'chokidar';
-import { loadKonte } from './konte.js';
+import { gatesOf, loadKonte } from './konte.js';
 import { decodeAndThumb, limiter, writeAtomic } from './media.js';
 import { deriveFrame, countsOf } from './derive.js';
 import { CACHE_DIR, FRAME_ID } from './paths.js';
@@ -173,6 +173,18 @@ export class Board extends EventEmitter {
     return countsOf(this.states.values());
   }
 
+  /** The scene gates: {S1: {open, waits, by}}; {} when the board has no refs. */
+  gates() {
+    return gatesOf(this.konte, (id) => this.states.get(id)?.status);
+  }
+
+  /** frame id -> the key of its section: "refs" or the scene key (a picture shared by a ref and a scene is the ref). */
+  sceneOfFrames() {
+    const m = new Map();
+    for (const c of this.konte.cuts) for (const p of c.panels) if (p.frame && !m.has(p.frame)) m.set(p.frame, c.sceneKey);
+    return m;
+  }
+
   locked() {
     return this.lockSeq > 0 && this.lockSeq > this.lastChangeSeq;
   }
@@ -205,6 +217,7 @@ export class Board extends EventEmitter {
       story: !!this.konte.story,
       cuts: this.konte.cuts,
       frames: Object.fromEntries(this.states),
+      gates: this.gates(),
       counts: this.counts(),
       locked: this.locked(),
       canLock: this.canLock(),
@@ -233,8 +246,15 @@ export class Board extends EventEmitter {
     clearTimeout(this.statusTimer);
     this.statusTimer = setTimeout(() => {
       const frames = {};
-      for (const [id, s] of this.states) if (s.slotted) frames[id] = { status: s.status, version: s.v };
-      writeAtomic(path.join(this.sdir, 'status.json'), JSON.stringify({ updated: now(), frames, counts: this.counts(), locked: this.locked() }, null, 1) + '\n');
+      const sceneOf = this.sceneOfFrames();
+      for (const [id, s] of this.states) if (s.slotted) frames[id] = { status: s.status, version: s.v, scene: sceneOf.get(id) || null };
+      // Characters and places, and the gates they make (studio-cast-places-ux.md 5): read by cli.mjs and codex_image.py.
+      const refs = {};
+      for (const p of this.konte.cuts.find((c) => c.refs)?.panels || []) {
+        if (p.frame && !refs[p.frame]) refs[p.frame] = { name: p.name, kind: p.kind, scenes: p.scenes, status: this.states.get(p.frame)?.status || 'todo' };
+      }
+      const body = { updated: now(), frames, counts: this.counts(), locked: this.locked(), refs, gates: this.gates() };
+      writeAtomic(path.join(this.sdir, 'status.json'), JSON.stringify(body, null, 1) + '\n');
       this.writeRejects();
     }, 150);
   }

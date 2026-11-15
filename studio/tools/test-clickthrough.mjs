@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Click-through of the paths the phase tests do not cover:
 // konte.json edited while open (a cut added, then a half-saved file), "N drawing" from studio/agents/*.json,
-// the board switcher and Add board, the send-at-once switch, Lock (off until all approved, then on),
+// one project in view (drawer Boards group, the page follows a new project), the send-at-once switch, Lock (off until all approved, then on),
 // R and N inside Review, the stream down (verdict keys refuse), the key sheet, the menu, light look.
 //   STUDIO_TMP=<scratch> node studio/tools/test-clickthrough.mjs
 import fs from 'node:fs';
@@ -183,47 +183,29 @@ try {
   await page.locator('[data-size-item="auto"]').click();
   await sleep(400);
 
-  // The board switcher and Add board
-  await page.locator('[data-board-switcher]').click();
-  await page.getByRole('menuitem', { name: 'Add board' }).click();
-  await sleep(500);
-  // the copy lives outside the repo, so the list shows repo boards; add the copy by its path through the API
-  // the same way the dialog does, then switch with the menu
-  const listed = await page.getByRole('dialog').innerText();
-  check('Add board lists only projects/ boards', listed.includes('projects/') && !listed.includes('studio/fixtures'), listed.split('\n').slice(2).join(', '));
-  await key('Escape', 300);
-  const { id: id2 } = await api('POST', '/api/boards', { path: t2.dir });
-  await until(async () => (await api('GET', `/api/boards/${id2}`)).counts.drawn === 47, 20000); // its startup ingest
-  await sleep(1000);
-  await page.reload();
-  await page.waitForSelector('[data-cut-row]');
-  await sleep(500);
-  const title2 = await page.locator('[data-board-switcher]').innerText();
-  // test boards (copies outside the repo here) are hidden until "Show test boards" is on
-  await page.locator('[data-board-switcher]').click();
-  await sleep(300);
-  const hidden = (await page.locator('[data-board-item]').count()) === 0;
-  await closeMenu();
-  await page.locator('[data-menu]').click();
-  await page.locator('[data-show-test]').click();
-  await sleep(400);
-  await closeMenu();
-  await page.locator('[data-board-switcher]').click();
-  await sleep(300);
-  const items = await page.locator('[data-board-item]').allInnerTexts();
-  check('test boards are hidden in the switcher until "Show test boards" is on, then listed with one line each', hidden && items.length === 2 && items.every((x) => /frames?, (\d+ to review|locked)/.test(x)), items.map((x) => x.replace(/\n/g, ' | ')).join(' / '));
-  await closeMenu();
-  await page.locator('[data-board-switcher]').click();
-  await page.getByRole('menuitem', { name: /Fixture: made-up board/ }).click();
-  const switched = await until(async () => (await page.locator('[data-board-switcher]').innerText()).includes('Fixture: made-up board'));
-  check('the board switcher changes board', title2.includes('YouTube intro') && !!switched, `${title2} -> made-up`);
-  // Another board gets new frames: a quiet "Title: N new" link in the top bar switches to it.
-  await burst({ board: t2.dir, n: 3, secs: 0.3, mode: 'atomic' });
-  const link = await until(async () => (await page.locator('[data-elsewhere]').count()) && (await page.locator('[data-elsewhere]').innerText()), 15000);
-  check('another board gets frames: the top bar shows "Title: N new"', /YouTube intro.*: 3 new$/.test(link || ''), link);
-  await page.locator('[data-elsewhere]').click();
-  const went = await until(async () => (await page.locator('[data-board-switcher]').innerText()).includes('YouTube intro'));
-  check('the link switches to that board and goes away', !!went && (await page.locator('[data-elsewhere]').count()) === 0);
+  // One project in view (studio-cast-places-ux.md 8): no switcher, no Add board, no test switch, no "N new" hint.
+  // Two boards under one folder are one project (the drawer's "Boards" group); a board under another folder is
+  // another project, and the page follows to it when the orchestrator opens it.
+  check('the page has no board switcher, Add board, "Show test boards" or "N new" link', (await page.locator('[data-board-switcher], [data-elsewhere], [data-show-test]').count()) === 0 && !(await page.getByText('Add board').count()));
+  if (!(await page.locator('[data-nav]').count())) await key('\\', 400);
+  check('one board: no "Boards" group in the drawer', (await page.locator('[data-nav-board]').count()) === 0);
+  const sib = path.join(t.root, 'intro');
+  fs.cpSync(t2.dir, sib, { recursive: true });
+  const { id: idSib } = await api('POST', '/api/boards', { path: sib });
+  await until(async () => (await api('GET', `/api/boards/${idSib}`)).counts.drawn === 47, 20000);
+  await api('POST', '/api/boards/current', { id }); // back to the made-up board, as if the orchestrator kept it
+  const grp = await until(async () => (await page.locator('[data-nav-board]').count()) === 2, 8000);
+  const names = await page.locator('[data-nav-board]').allInnerTexts();
+  check('a second board under the same folder: the drawer lists both under "Boards", project named by the folder', !!grp && names.some((x) => x.includes('YouTube intro')) && names.some((x) => x.includes('Fixture: made-up board')) && (await page.locator('[data-nav-project]').innerText()) === path.basename(t.root), names.map((x) => x.replace(/\n/g, ' ')).join(' / '));
+  await page.locator(`[data-nav-board="${idSib}"]`).click();
+  const switched = await until(async () => (await page.locator('main').getAttribute('data-cuts-total')) !== '41', 8000);
+  check('a click on a board in the group opens it', !!switched && (await api('GET', '/api/boards')).current === idSib);
+  await page.locator(`[data-nav-board="${id}"]`).click();
+  await until(async () => (await page.locator('main').getAttribute('data-cuts-total')) === '41', 8000);
+  const { id: id2 } = await api('POST', '/api/boards', { path: t2.dir }); // another folder = another project
+  await until(async () => (await api('GET', `/api/boards/${id2}`)).counts.drawn === 47, 20000);
+  const followed = await until(async () => /YouTube intro/.test(await page.locator('[data-nav-project]').innerText()), 9000);
+  check('a board of another project opened by the orchestrator: the page follows, the old project is gone', !!followed && (await page.locator('[data-nav-board]').count()) === 0 && (await api('GET', '/api/boards')).boards.length === 1, await page.locator('[data-nav-project]').innerText());
   await until(async () => !(await page.locator('[role=menu]').count()), 2000);
   await sleep(400);
 

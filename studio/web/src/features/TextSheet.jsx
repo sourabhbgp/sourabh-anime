@@ -1,4 +1,5 @@
 import { useFocusId, useFrame, useG } from '@/lib/store.js';
+import { usedIn } from './Board.jsx';
 
 const time = (t) => (t ? new Date(t).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) : '');
 const fmt = (n) => (Math.round(n * 100) / 100).toFixed(1);
@@ -9,6 +10,7 @@ export function TextSheet({ cut }) {
   const s = useFrame(id);
   const marks = useG((g) => g.marks);
   if (!cut) return null;
+  if (cut.refs) return <RefSheet panel={cut.panels.find((p) => p.frame === id) || cut.panels[0]} s={s} id={id} />;
   // Do Thaliyan repeats Motion inside Camera after the word MOTION: keep it once.
   let camera = cut.camera;
   if (cut.motion && camera.includes('MOTION:')) camera = camera.slice(0, camera.indexOf('MOTION:')).trim();
@@ -54,6 +56,35 @@ export function TextSheet({ cut }) {
         </details>
       )}
     </aside>
+  );
+}
+
+/** T on a ref: Name, Kind, Used in, the note in full, Versions. */
+function RefSheet({ panel, s, id }) {
+  return (
+    <aside data-text-sheet className="fixed top-10 right-0 bottom-8 z-20 w-[320px] overflow-y-auto border-l bg-card px-4 py-3 text-[13px] leading-5">
+      <h3 className="m-0 mb-3 text-[15px] font-semibold">{panel?.name || id}</h3>
+      <Field label="Kind">{panel?.kind === 'place' ? 'Place' : 'Character'}</Field>
+      <Field label="Used in">{usedIn(panel || {})}</Field>
+      {panel?.note && <Field label="Note">{panel.note}</Field>}
+      <Versions s={s} id={id} />
+    </aside>
+  );
+}
+
+function Versions({ s, id }) {
+  if (!s?.versions?.length) return null;
+  return (
+    <Field label={`Versions of ${id}`}>
+      {[...s.versions].reverse().map((x) => (
+        <div key={x.v} className="flex gap-3 tabular">
+          <span className="w-7">v{x.v}</span>
+          <span className="w-12 text-muted-foreground">{time(x.t)}</span>
+          <span className="min-w-0 flex-1 truncate text-muted-foreground">{x.by || 'agent'}</span>
+          <span className={x.verdict === 'rejected' ? 'text-danger' : x.verdict === 'approved' ? 'text-success' : ''}>{x.verdict || (x.v === s.v ? 'now' : '')}</span>
+        </div>
+      ))}
+    </Field>
   );
 }
 
