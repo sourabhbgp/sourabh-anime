@@ -7,6 +7,19 @@ Drawers check every frame against this file. Cut list: `konte.json`. Plain shot 
 She ends it in one cold sentence; he has no answer. Dry under her umbrella against soaked in the lamp light: she is
 already gone before she walks away. It changes at "Ab mann badal gaya": from hoping to empty.
 
+## PLACE UPDATE 2026-11-16 (approved refs win over anything below)
+
+- The place is reel 8's home in NATURAL colours: `frames/S0-gate.png` (gate view, camera side) and the master
+  `frames/S0-street.png` (the whole lane). Draw every frame from these two; never invent a different house.
+- The warm light is the PORCH LAMP over the front door behind the gate (and the lit window), not a globe on a pillar.
+  It throws the warm pool and the streak reflections on the wet road in front of the gate.
+- The gate is the small black ARCHED iron gate in the off-white compound wall, on the LEFT of the picture. The lane
+  runs off to the RIGHT (bending gently, uneven neighbours, a leaning pole with cables, a covered scooter, far
+  streetlights). No big pothole near the house.
+- Him: `brand/characters/lead/` + approved `S0-lead`, `S0-lead-wet` (build = body.png). Her: approved `S0-girl-back`
+  (denim jacket, floral midi skirt, wavy shoulder-length hair, NAVY umbrella). Style: reel 8 (rich illustrated anime);
+  the lead sheets are the approved look of him.
+
 ## Floor plan (from above)
 
 ```

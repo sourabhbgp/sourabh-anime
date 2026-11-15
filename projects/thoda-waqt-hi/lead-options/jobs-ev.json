@@ -1,0 +1,48 @@
+{
+ "defaults": {
+  "aspect": "9:16",
+  "board": "projects/thoda-waqt-hi/lead-options",
+  "refs": [
+   "projects/thoda-waqt-hi/board/frames/S0-gate.png",
+   "projects/thoda-waqt-hi/refs/style-reel8/STYLE-mother-lamp.png"
+  ]
+ },
+ "jobs": [
+  {
+   "id": "EV-E1",
+   "prompt": "Vertical 9:16 anime background, NO people, no text. Night after heavy rain in a Bengaluru residential lane. Place: an old single-storey Bengaluru house with a sloping red Mangalore-tile roof, a small verandah with a pillar, red-oxide steps, a low cream compound wall and a small black iron gate. The gate is on the LEFT side of the picture with ONE warm glowing lamp on the gate pillar, the only warm light; the lane runs from the front of the picture off into the blue dark on the RIGHT. Everything is wet: the road shines with puddles and long reflections of the lamp, drips on the gate, wet leaves on the ground. Do NOT draw falling rain streaks. Deep blue night with soft haze. Leave the lower half of the picture as open wet road (people will stand there later). Style: exactly the animation style of image 1 and image 2 (rich illustrated anime background: ink outlines, soft painted shading, warm lamp light against cool night), matching our anime characters, never photo-realistic.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/EV-E1.png",
+   "note": "Gate: old Bengaluru house, tiled roof"
+  },
+  {
+   "id": "EV-E2",
+   "prompt": "Vertical 9:16 anime background, NO people, no text. Night after heavy rain in a Bengaluru residential lane. Place: a modern two-storey house with a balcony and glass railing, a grey sliding metal gate, stone-clad pillars, a neat wall. The gate is on the LEFT side of the picture with ONE warm glowing lamp on the gate pillar, the only warm light; the lane runs from the front of the picture off into the blue dark on the RIGHT. Everything is wet: the road shines with puddles and long reflections of the lamp, drips on the gate, wet leaves on the ground. Do NOT draw falling rain streaks. Deep blue night with soft haze. Leave the lower half of the picture as open wet road (people will stand there later). Style: exactly the animation style of image 1 and image 2 (rich illustrated anime background: ink outlines, soft painted shading, warm lamp light against cool night), matching our anime characters, never photo-realistic.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/EV-E2.png",
+   "note": "Gate: modern two-storey, sliding gate"
+  },
+  {
+   "id": "EV-E3",
+   "prompt": "Vertical 9:16 anime background, NO people, no text. Night after heavy rain in a Bengaluru residential lane. Place: a narrow residential lane with small houses on both sides, his house and gate on the left, tangled cables overhead, a scooter under a cover parked by a wall. The gate is on the LEFT side of the picture with ONE warm glowing lamp on the gate pillar, the only warm light; the lane runs from the front of the picture off into the blue dark on the RIGHT. Everything is wet: the road shines with puddles and long reflections of the lamp, drips on the gate, wet leaves on the ground. Do NOT draw falling rain streaks. Deep blue night with soft haze. Leave the lower half of the picture as open wet road (people will stand there later). Style: exactly the animation style of image 1 and image 2 (rich illustrated anime background: ink outlines, soft painted shading, warm lamp light against cool night), matching our anime characters, never photo-realistic.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/EV-E3.png",
+   "note": "Gate: narrow lane, houses both sides"
+  },
+  {
+   "id": "EV-E4",
+   "prompt": "Vertical 9:16 anime background, NO people, no text. Night after heavy rain in a Bengaluru residential lane. Place: a whitewashed house with pink bougainvillea spilling over the gate arch, a mossy wall, a small iron gate. The gate is on the LEFT side of the picture with ONE warm glowing lamp on the gate pillar, the only warm light; the lane runs from the front of the picture off into the blue dark on the RIGHT. Everything is wet: the road shines with puddles and long reflections of the lamp, drips on the gate, wet leaves on the ground. Do NOT draw falling rain streaks. Deep blue night with soft haze. Leave the lower half of the picture as open wet road (people will stand there later). Style: exactly the animation style of image 1 and image 2 (rich illustrated anime background: ink outlines, soft painted shading, warm lamp light against cool night), matching our anime characters, never photo-realistic.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/EV-E4.png",
+   "note": "Gate: bougainvillea over the gate"
+  },
+  {
+   "id": "EV-E5",
+   "prompt": "Vertical 9:16 anime background, NO people, no text. Night after heavy rain in a Bengaluru residential lane. Place: a corner house at a T-junction under a huge rain tree, a pale yellow wall, an iron gate, a tall streetlight at the far corner. The gate is on the LEFT side of the picture with ONE warm glowing lamp on the gate pillar, the only warm light; the lane runs from the front of the picture off into the blue dark on the RIGHT. Everything is wet: the road shines with puddles and long reflections of the lamp, drips on the gate, wet leaves on the ground. Do NOT draw falling rain streaks. Deep blue night with soft haze. Leave the lower half of the picture as open wet road (people will stand there later). Style: exactly the animation style of image 1 and image 2 (rich illustrated anime background: ink outlines, soft painted shading, warm lamp light against cool night), matching our anime characters, never photo-realistic.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/EV-E5.png",
+   "note": "Gate: corner house under a rain tree"
+  },
+  {
+   "id": "EV-E6",
+   "prompt": "Vertical 9:16 anime background, NO people, no text. Night after heavy rain in a Bengaluru residential lane. Place: a small three-storey family building with a wide iron gate, a watchman stool by the pillar, potted plants along the wall. The gate is on the LEFT side of the picture with ONE warm glowing lamp on the gate pillar, the only warm light; the lane runs from the front of the picture off into the blue dark on the RIGHT. Everything is wet: the road shines with puddles and long reflections of the lamp, drips on the gate, wet leaves on the ground. Do NOT draw falling rain streaks. Deep blue night with soft haze. Leave the lower half of the picture as open wet road (people will stand there later). Style: exactly the animation style of image 1 and image 2 (rich illustrated anime background: ink outlines, soft painted shading, warm lamp light against cool night), matching our anime characters, never photo-realistic.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/EV-E6.png",
+   "note": "Gate: apartment-style building gate"
+  }
+ ]
+}

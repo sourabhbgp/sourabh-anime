@@ -1,0 +1,48 @@
+{
+ "defaults": {
+  "aspect": "9:16",
+  "board": "projects/thoda-waqt-hi/lead-options"
+ },
+ "jobs": [
+  {
+   "id": "LV-H1",
+   "prompt": "Edit image 1. Keep EVERYTHING the same: the same young man, same face (as in image 2: gold eye on the LEFT of the picture, brown on the right), same messy black hair, same calm half smile, same pose standing front-on with arms hanging, same oversized navy ringer tee with mustard collar and cuffs, same loose black shorts, white flip-flops, same plain light background, same framing and size, same clean anime ink and flat cel style. Only change his body: make him about 4 kg heavier and healthier: slightly fuller arms, legs and face, a little more body under the tee; still slim, no visible muscles. The tee stays oversized and loose. He still reads about 20 years old. Make the drawing a little cleaner and more polished. No text.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/LV-H1.png",
+   "note": "From LV-S4: about 4 kg heavier, healthier",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/LV-S4.png",
+    "brand/characters/lead/master-face.png"
+   ]
+  },
+  {
+   "id": "LV-H2",
+   "prompt": "Edit image 1. Keep EVERYTHING the same: the same young man, same face (as in image 2: gold eye on the LEFT of the picture, brown on the right), same messy black hair, same calm half smile, same pose standing front-on with arms hanging, same oversized navy ringer tee with mustard collar and cuffs, same loose black shorts, white flip-flops, same plain light background, same framing and size, same clean anime ink and flat cel style. Only change his body: make him about 5 kg heavier: healthy slim build with a LITTLE muscle tone, slightly fuller forearms and calves, shoulders a touch broader and rounder; no visible muscle lines, no veins. The tee stays oversized and loose. He still reads about 20 years old. Make the drawing a little cleaner and more polished. No text.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/LV-H2.png",
+   "note": "From LV-S4: about 5 kg heavier, light tone",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/LV-S4.png",
+    "brand/characters/lead/master-face.png"
+   ]
+  },
+  {
+   "id": "LV-H3",
+   "prompt": "Edit image 1. Keep EVERYTHING the same: the same young man, same face (as in image 2: gold eye on the LEFT of the picture, brown on the right), same messy black hair, same calm half smile, same pose standing front-on with arms hanging, same oversized navy ringer tee with mustard collar and cuffs, same loose black shorts, white flip-flops, same plain light background, same framing and size, same clean anime ink and flat cel style. Only change his body: make him about 6 kg heavier: a lightly athletic young man, a little muscle in the arms and shoulders that shapes the sleeves slightly, fuller calves, chest filling the tee a little more; still not a gym body, no abs, no veins. The tee stays oversized and loose. He still reads about 20 years old. Make the drawing a little cleaner and more polished. No text.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/LV-H3.png",
+   "note": "From LV-S4: about 6 kg heavier, lightly athletic",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/LV-S4.png",
+    "brand/characters/lead/master-face.png"
+   ]
+  },
+  {
+   "id": "LV-H4",
+   "prompt": "Edit image 1. Keep EVERYTHING the same: the same young man, same face (as in image 2: gold eye on the LEFT of the picture, brown on the right), same messy black hair, same calm half smile, same pose standing front-on with arms hanging, same oversized navy ringer tee with mustard collar and cuffs, same loose black shorts, white flip-flops, same plain light background, same framing and size, same clean anime ink and flat cel style. Only change his body: make him about 5 kg heavier: healthy build, shoulders noticeably broader so the oversized tee hangs from them squarely, arms slightly fuller with a little tone; no visible muscle lines, no veins. The tee stays oversized and loose. He still reads about 20 years old. Make the drawing a little cleaner and more polished. No text.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/LV-H4.png",
+   "note": "From LV-S4: about 5 kg heavier, broader shoulders",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/LV-S4.png",
+    "brand/characters/lead/master-face.png"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "defaults": {
+  "aspect": "9:16",
+  "board": "projects/thoda-waqt-hi/lead-options",
+  "refs": [
+   "projects/thoda-waqt-hi/lead-options/frames/HV-N2n.png"
+  ]
+ },
+ "jobs": [
+  {
+   "id": "PV-V1",
+   "prompt": "The SAME place as image 1 (the single-storey house of image 1 at night after heavy rain, NATURAL faded off-white walls with rain stains and a little moss, not pink: off-white compound wall and pillars, small black iron gate, warm porch/gate lamp, potted plants, trees, wet lane with puddles and lamp reflections, deep blue night with haze). Keep every design detail identical; only the camera changes. No people, no text, no falling rain streaks. Same animation style as image 1 (rich illustrated anime, ink outlines, soft painted shading). Vertical 9:16. Camera on the lane about 3 m from the gate, eye level, a little to the right: the gate, the lamp pillar and the wall fill the upper two thirds behind where he will stand; the lamp glow and its pool of warm light on the wet road; lane edge at the right.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/PV-V1.png",
+   "note": "Place view: medium, eye level, OTS background"
+  },
+  {
+   "id": "PV-V2",
+   "prompt": "The SAME place as image 1 (the single-storey house of image 1 at night after heavy rain, NATURAL faded off-white walls with rain stains and a little moss, not pink: off-white compound wall and pillars, small black iron gate, warm porch/gate lamp, potted plants, trees, wet lane with puddles and lamp reflections, deep blue night with haze). Keep every design detail identical; only the camera changes. No people, no text, no falling rain streaks. Same animation style as image 1 (rich illustrated anime, ink outlines, soft painted shading). Vertical 9:16. Camera close and at eye level, looking at the gate: the black gate bars, the lamp-lit pink pillar and wall soft behind (slightly blurred depth), the warm lamp glow upper left. A background for face close-ups.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/PV-V2.png",
+   "note": "Place view: close, eye level, behind his face"
+  },
+  {
+   "id": "PV-V3",
+   "prompt": "The SAME place as image 1 (the single-storey house of image 1 at night after heavy rain, NATURAL faded off-white walls with rain stains and a little moss, not pink: off-white compound wall and pillars, small black iron gate, warm porch/gate lamp, potted plants, trees, wet lane with puddles and lamp reflections, deep blue night with haze). Keep every design detail identical; only the camera changes. No people, no text, no falling rain streaks. Same animation style as image 1 (rich illustrated anime, ink outlines, soft painted shading). Vertical 9:16. Camera LOW near the wet road, looking along the lane: the gate and lamp pillar on the LEFT, the empty wet lane stretching off to the RIGHT into the blue dark with a far cool streetlight, big puddles and reflections in the foreground.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/PV-V3.png",
+   "note": "Place view: low, ground level, empty lane right"
+  },
+  {
+   "id": "PV-V4",
+   "prompt": "The SAME place as image 1 (the single-storey house of image 1 at night after heavy rain, NATURAL faded off-white walls with rain stains and a little moss, not pink: off-white compound wall and pillars, small black iron gate, warm porch/gate lamp, potted plants, trees, wet lane with puddles and lamp reflections, deep blue night with haze). Keep every design detail identical; only the camera changes. No people, no text, no falling rain streaks. Same animation style as image 1 (rich illustrated anime, ink outlines, soft painted shading). Vertical 9:16. Camera slightly ABOVE eye level looking down a little: the wet road in front of the gate in the warm lamp pool, puddles with ripples rings, wet leaves, the base of the gate and pillar at the top of the picture.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/PV-V4.png",
+   "note": "Place view: slightly high, the wet road in the lamp pool"
+  },
+  {
+   "id": "PV-V5",
+   "prompt": "The SAME place as image 1 (the single-storey house of image 1 at night after heavy rain, NATURAL faded off-white walls with rain stains and a little moss, not pink: off-white compound wall and pillars, small black iron gate, warm porch/gate lamp, potted plants, trees, wet lane with puddles and lamp reflections, deep blue night with haze). Keep every design detail identical; only the camera changes. No people, no text, no falling rain streaks. Same animation style as image 1 (rich illustrated anime, ink outlines, soft painted shading). Vertical 9:16. Camera standing by the gate looking down the lane to the RIGHT: the lane runs straight away into the blue haze, compound walls and trees on both sides, a cool streetlight far away, the edge of our gate pillar and lamp glow at the far left edge.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/PV-V5.png",
+   "note": "Place view: her exit: down the lane"
+  },
+  {
+   "id": "PV-V6",
+   "prompt": "The SAME place as image 1 (the single-storey house of image 1 at night after heavy rain, NATURAL faded off-white walls with rain stains and a little moss, not pink: off-white compound wall and pillars, small black iron gate, warm porch/gate lamp, potted plants, trees, wet lane with puddles and lamp reflections, deep blue night with haze). Keep every design detail identical; only the camera changes. No people, no text, no falling rain streaks. Same animation style as image 1 (rich illustrated anime, ink outlines, soft painted shading). Vertical 9:16. Very close, low: the bottom of the open gate leaf and the pillar base, a shallow puddle on the ground catching the warm lamp light and the blue night, a few wet leaves. A background for the kneeling close-up.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/PV-V6.png",
+   "note": "Place view: very close: gate base and puddle"
+  }
+ ]
+}

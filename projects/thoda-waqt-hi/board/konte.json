@@ -8,6 +8,13 @@
    "secs": 0,
    "panels": [
     {
+     "img": "frames/S0-lead.png",
+     "name": "Him (the lead, phase 2)",
+     "kind": "character",
+     "aspect": "16:9",
+     "note": "Base sheet of the lead from the phase 2 master (master-face-phase2.png + face set): front, three-quarter, back full body, plus a head-and-shoulders close. Navy ringer tee, black shorts, white flip-flops, dry. Average build with the phase 2 broader neck and shoulders. Every later frame of him uses this."
+    },
+    {
      "img": "frames/S0-lead-wet.png",
      "note": "Soaked lead sheet, flat anime cel like lead-sheet-C, grey sheet background: front full figure, 3/4 full figure (turned toward picture RIGHT, as in lead-sheet-C), back full figure, and a bowed-head close (head down about 50 degrees, wet fringe hanging over BOTH eyes, drips at the hair tips and chin). Navy ringer tee soaked near black, clinging at shoulders and chest, mustard collar and cuffs darkened; black shorts soaked; white flip-flops, wet feet. Hair his own, rain-flattened and heavy, fringe in wet strands on the forehead. Gold eye = his right eye = picture LEFT. Average build. No birthmark.",
      "name": "Him, soaked",
@@ -30,13 +37,23 @@
     },
     {
      "img": "frames/S0-gate.png",
-     "note": "Character-free night master of the whole scene, painted like LOOK-B-night: tall 9:16, drawn at the S1-05 wide plus margin so every later frame is a crop or an edit. Eye level from the lane's far edge. Narrow wet tarmac lane across the bottom half running left to right, puddles and sheen, the lane leading off to the RIGHT into blue dark (one tiny cool far streetlight, hazy). His house LEFT of centre behind a cream plastered compound wall (rain streaks), a black iron swing gate, left leaf open inward. The ONE warm light: a round frosted globe lamp on the LEFT gate pillar, haze around it, a warm pool on the road in front of the gate and its streak reflection. House above dark (no lit windows), overhead cables, a dark rain tree and a coconut palm. No text, no house number, no name plate.",
+     "note": "The gate view (approved HV-N2n): reel 8's home in natural faded off-white, small black arched gate on the left, porch lamp over the door as the warm light, wet lane running off to the right. Camera side for Scene 1.",
      "name": "His gate, night",
      "kind": "place",
      "aspect": "9:16",
      "scenes": [
       "S1"
      ]
+    },
+    {
+     "img": "frames/S0-street.png",
+     "name": "The lane, master",
+     "kind": "place",
+     "aspect": "16:9",
+     "scenes": [
+      "S1"
+     ],
+     "note": "MASTER of the whole place (approved MV-M6): the lane bending away, our house part way along on the left, natural uneven neighbours, leaning pole, scooter, streetlights. Every camera angle in Scene 1 is drawn from this set."
     }
    ],
    "action": "Reference sheets for the drawers. Not in the film.",

@@ -9,11 +9,15 @@ and a one-line `note` per job). Aspect 9:16 unless a panel note says otherwise. 
 - `projects/thoda-waqt-hi/board/konte.json` (the cuts, panels and notes), `DETAILS.md` (floor plan, real-life details,
   the last frame's head position), `S1-PLAN.md`, and `projects/thoda-waqt-hi/script.md` Scene 1.
 
+## Approved refs (Step 1, all approved by Sourabh)
+S0-lead, S0-lead-wet (him), S0-girl-back (her), S0-gate (gate view), S0-street (master of the place). Read the
+PLACE UPDATE block at the top of DETAILS.md first: it overrides older place notes (lamp, gate, colours).
+
 ## Rules for every prompt
-- Characters flat anime cel like `projects/thoda-waqt-hi/refs/lead-sheet-C.png` (clean ink, flat colour, one shadow
-  tone); backgrounds painted like `projects/film-01-do-thaliyan/prod/look/LOOK-B-night.png` (blue night, soft haze, one
-  warm light pool from the gate lamp). Attach both style refs.
-- The boy = the lead: locked face from lead-sheet-C and `brand/characters/lead/master-face.png`; gold eye = his right
+- ONE style for characters and backgrounds (Sourabh 2026-11-16): clean anime ink, flat cel colour, one or two shade
+  tones, simplified backgrounds like TV anime, never painterly or realistic. Style refs: the APPROVED Step 1 refs in
+  this board (S0-lead, S0-lead-wet, S0-girl-back, S0-gate). Blue night, one warm pool from the gate lamp.
+- The boy = the lead: locked face and build: `brand/characters/lead/` only (master-face.png, faces/, body.png; read its README); gold eye = his right
   eye = on the LEFT of the picture; brown eye on the right. Average build, no muscle definition. Navy ringer tee with
   mustard collar and cuffs, black shorts, white flip-flops, all soaked dark. NO birthmark on his hand.
 - The girl: face never visible, not even a cheek or profile. Back or over-shoulder only.
@@ -23,9 +27,8 @@ and a one-line `note` per job). Aspect 9:16 unless a panel note says otherwise. 
 - No text, no captions, no stickers, no symbols on him (no sweat drops, no shock lines).
 
 ## Order
-1. Batch 1 = the three refs of cut `S0-REF` only (`S0-lead-wet`, `S0-girl-back`, `S0-gate`). Then STOP and report;
-   Sourabh approves them in Studio before any frame is drawn. The orchestrator tells you when.
-2. Batch 2 (only after that go-ahead): one sequence sheet first (all of Scene 1's key moments as panels in one image,
+1. Step 1 is DONE (all refs approved).
+2. Scene 1 frames: one sequence sheet first (all of Scene 1's key moments as panels in one image,
    the approved refs attached) saved OUTSIDE the board (`projects/thoda-waqt-hi/board/work/`), to lock continuity;
    then each panel full size as its own job, with the approved refs + its sequence-sheet cell crop attached. Wide
    frames are edits on the approved `S0-gate` master. Feature-only changes (mouth open, gaze drop) are edits of the

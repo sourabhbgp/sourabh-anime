@@ -1,0 +1,30 @@
+{
+ "defaults": {
+  "aspect": "16:9",
+  "board": "projects/thoda-waqt-hi/lead-options",
+  "refs": [
+   "projects/thoda-waqt-hi/lead-options/frames/HV-N2n.png",
+   "projects/thoda-waqt-hi/lead-options/frames/PV-V5.png"
+  ]
+ },
+ "jobs": [
+  {
+   "id": "MV-M1",
+   "prompt": "The SAME house as image 1 (single-storey house, natural faded off-white walls with rain stains and a little moss, flat roof with small vents, wooden door and wooden-frame window lit warm from inside, porch lamp, off-white compound wall and pillars, small black arched iron gate, potted plants, flowering tree, rain trees), at night after heavy rain: deep blue night, wet lane with puddles and long warm reflections, wet leaves. Keep every design detail identical. No people, no text, no falling rain streaks. Same animation style as image 1 (rich illustrated anime, ink outlines, soft painted shading). 16:9 wide MASTER SET, eye level from across the lane: the whole front of the house and its compound wall centred with the gate, the neighbouring walls and trees on both sides, and the wet lane running across the whole width of the picture, off to the LEFT and off to the RIGHT into the blue dark with a far cool streetlight on the right. Everything a camera in this lane could see.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/MV-M1.png",
+   "note": "Master set: wide panorama, eye level"
+  },
+  {
+   "id": "MV-M2",
+   "prompt": "The SAME house as image 1 (single-storey house, natural faded off-white walls with rain stains and a little moss, flat roof with small vents, wooden door and wooden-frame window lit warm from inside, porch lamp, off-white compound wall and pillars, small black arched iron gate, potted plants, flowering tree, rain trees), at night after heavy rain: deep blue night, wet lane with puddles and long warm reflections, wet leaves. Keep every design detail identical. No people, no text, no falling rain streaks. Same animation style as image 1 (rich illustrated anime, ink outlines, soft painted shading). 16:9 MASTER SET seen from high up at a three-quarter angle (like a drone at roof height): the house, its small front yard, the compound wall and gate, the lane in front running left to right, the neighbouring houses and trees, so the whole layout of the place is clear.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/MV-M2.png",
+   "note": "Master set: high three-quarter overview"
+  },
+  {
+   "id": "MV-M3",
+   "prompt": "The SAME house as image 1 (single-storey house, natural faded off-white walls with rain stains and a little moss, flat roof with small vents, wooden door and wooden-frame window lit warm from inside, porch lamp, off-white compound wall and pillars, small black arched iron gate, potted plants, flowering tree, rain trees), at night after heavy rain: deep blue night, wet lane with puddles and long warm reflections, wet leaves. Keep every design detail identical. No people, no text, no falling rain streaks. Same animation style as image 1 (rich illustrated anime, ink outlines, soft painted shading). 16:9 wide MASTER SET from across the lane, camera a little above head height: the whole house front, wall and gate centred, the lane across the full width going off left and right, neighbours and trees at both sides, the porch lamp pool on the road in front of the gate.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/MV-M3.png",
+   "note": "Master set: wide panorama, slightly high"
+  }
+ ]
+}

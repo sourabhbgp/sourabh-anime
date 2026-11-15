@@ -1,0 +1,35 @@
+{
+ "defaults": {
+  "aspect": "16:9",
+  "board": "projects/thoda-waqt-hi/lead-options"
+ },
+ "jobs": [
+  {
+   "id": "MV-M4",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/MV-M4.png",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/MV-M4.png"
+   ],
+   "note": "Big pothole removed, clutter toned down (his note)",
+   "prompt": "Edit image 1. Keep everything the same: the same houses, our house, the gate, the trees, the poles, the lane, the camera, the night, the wet reflections and the style. Only two changes: (1) REMOVE the big pothole puddle in the lane near our house; the road there is plain wet tarmac with ordinary small puddles and reflections, nothing that pulls the eye. (2) Tone the mess down a little: keep the neighbourhood natural and uneven, but fewer broken kerb stones and loose rubble, so nothing in the street competes with our house and gate. No people, no text, no rain streaks."
+  },
+  {
+   "id": "MV-M5",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/MV-M5.png",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/MV-M5.png"
+   ],
+   "note": "Big pothole removed, clutter toned down (his note)",
+   "prompt": "Edit image 1. Keep everything the same: the same houses, our house, the gate, the trees, the poles, the lane, the camera, the night, the wet reflections and the style. Only two changes: (1) REMOVE the big pothole puddle in the lane near our house; the road there is plain wet tarmac with ordinary small puddles and reflections, nothing that pulls the eye. (2) Tone the mess down a little: keep the neighbourhood natural and uneven, but fewer broken kerb stones and loose rubble, so nothing in the street competes with our house and gate. No people, no text, no rain streaks."
+  },
+  {
+   "id": "MV-M6",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/MV-M6.png",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/MV-M6.png"
+   ],
+   "note": "Big pothole removed, clutter toned down (his note)",
+   "prompt": "Edit image 1. Keep everything the same: the same houses, our house, the gate, the trees, the poles, the lane, the camera, the night, the wet reflections and the style. Only two changes: (1) REMOVE the big pothole puddle in the lane near our house; the road there is plain wet tarmac with ordinary small puddles and reflections, nothing that pulls the eye. (2) Tone the mess down a little: keep the neighbourhood natural and uneven, but fewer broken kerb stones and loose rubble, so nothing in the street competes with our house and gate. No people, no text, no rain streaks."
+  }
+ ]
+}

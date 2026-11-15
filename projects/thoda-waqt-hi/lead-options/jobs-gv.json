@@ -1,0 +1,53 @@
+{
+ "defaults": {
+  "board": "projects/thoda-waqt-hi/lead-options",
+  "refs": [
+   "projects/thoda-waqt-hi/refs/style-reel8/STYLE-mother-room.png",
+   "projects/thoda-waqt-hi/refs/style-reel8/STYLE-mother-lamp.png"
+  ]
+ },
+ "jobs": [
+  {
+   "id": "GV-G1",
+   "prompt": "Character reference sheet, 16:9, plain light neutral background, no text. ONE young Indian woman, clearly an adult about 21, slim, average height, wearing a knee-length dusty-rose cotton kurti over dark blue jeans, a brown sling bag, flat sandals, long straight black hair loose to mid-back, a plain black umbrella, holding the umbrella open over her head and shoulder. Show her in three views at the same scale: full body from directly BEHIND, full body back three-quarter (turned away, only the back of her head and the edge of her hair, NO face, NO cheek, NO profile), and a large close of her from behind at shoulder height with the umbrella. Her face is NEVER visible in any view. She is dry. Style: exactly the animation style of image 1 and image 2 (rich illustrated anime, ink outlines, soft painted shading, warm natural colours), but only their style, not their people.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/GV-G1.png",
+   "note": "Girl: kurti, jeans, black umbrella",
+   "aspect": "16:9"
+  },
+  {
+   "id": "GV-G2",
+   "prompt": "Character reference sheet, 16:9, plain light neutral background, no text. ONE young Indian woman, clearly an adult about 21, slim, average height, wearing a beige knee-length raincoat over jeans, white sneakers, black hair in a high ponytail, a transparent bubble umbrella, holding the umbrella open over her head and shoulder. Show her in three views at the same scale: full body from directly BEHIND, full body back three-quarter (turned away, only the back of her head and the edge of her hair, NO face, NO cheek, NO profile), and a large close of her from behind at shoulder height with the umbrella. Her face is NEVER visible in any view. She is dry. Style: exactly the animation style of image 1 and image 2 (rich illustrated anime, ink outlines, soft painted shading, warm natural colours), but only their style, not their people.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/GV-G2.png",
+   "note": "Girl: raincoat, clear umbrella",
+   "aspect": "16:9"
+  },
+  {
+   "id": "GV-G3",
+   "prompt": "Character reference sheet, 16:9, plain light neutral background, no text. ONE young Indian woman, clearly an adult about 21, slim, average height, wearing a mustard-and-teal salwar kameez with a dupatta over one shoulder, kolhapuri flats, one long thick black braid down her back, a dark green umbrella, holding the umbrella open over her head and shoulder. Show her in three views at the same scale: full body from directly BEHIND, full body back three-quarter (turned away, only the back of her head and the edge of her hair, NO face, NO cheek, NO profile), and a large close of her from behind at shoulder height with the umbrella. Her face is NEVER visible in any view. She is dry. Style: exactly the animation style of image 1 and image 2 (rich illustrated anime, ink outlines, soft painted shading, warm natural colours), but only their style, not their people.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/GV-G3.png",
+   "note": "Girl: salwar, dupatta, long braid",
+   "aspect": "16:9"
+  },
+  {
+   "id": "GV-G4",
+   "prompt": "Character reference sheet, 16:9, plain light neutral background, no text. ONE young Indian woman, clearly an adult about 21, slim, average height, wearing a light denim jacket over a long floral midi skirt, ankle boots, wavy shoulder-length black hair, a navy umbrella, holding the umbrella open over her head and shoulder. Show her in three views at the same scale: full body from directly BEHIND, full body back three-quarter (turned away, only the back of her head and the edge of her hair, NO face, NO cheek, NO profile), and a large close of her from behind at shoulder height with the umbrella. Her face is NEVER visible in any view. She is dry. Style: exactly the animation style of image 1 and image 2 (rich illustrated anime, ink outlines, soft painted shading, warm natural colours), but only their style, not their people.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/GV-G4.png",
+   "note": "Girl: denim jacket, midi skirt",
+   "aspect": "16:9"
+  },
+  {
+   "id": "GV-G5",
+   "prompt": "Character reference sheet, 16:9, plain light neutral background, no text. ONE young Indian woman, clearly an adult about 21, slim, average height, wearing a cream shirt tucked into black trousers, a large tan tote bag, black loafers, black hair in a low neat bun, a black umbrella, holding the umbrella open over her head and shoulder. Show her in three views at the same scale: full body from directly BEHIND, full body back three-quarter (turned away, only the back of her head and the edge of her hair, NO face, NO cheek, NO profile), and a large close of her from behind at shoulder height with the umbrella. Her face is NEVER visible in any view. She is dry. Style: exactly the animation style of image 1 and image 2 (rich illustrated anime, ink outlines, soft painted shading, warm natural colours), but only their style, not their people.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/GV-G5.png",
+   "note": "Girl: office wear, tote",
+   "aspect": "16:9"
+  },
+  {
+   "id": "GV-G6",
+   "prompt": "Character reference sheet, 16:9, plain light neutral background, no text. ONE young Indian woman, clearly an adult about 21, slim, average height, wearing an oversized grey hoodie, black leggings, white sneakers, black hair twisted up in a claw clip with loose strands, a maroon umbrella, holding the umbrella open over her head and shoulder. Show her in three views at the same scale: full body from directly BEHIND, full body back three-quarter (turned away, only the back of her head and the edge of her hair, NO face, NO cheek, NO profile), and a large close of her from behind at shoulder height with the umbrella. Her face is NEVER visible in any view. She is dry. Style: exactly the animation style of image 1 and image 2 (rich illustrated anime, ink outlines, soft painted shading, warm natural colours), but only their style, not their people.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/GV-G6.png",
+   "note": "Girl: hoodie, hair clip",
+   "aspect": "16:9"
+  }
+ ]
+}

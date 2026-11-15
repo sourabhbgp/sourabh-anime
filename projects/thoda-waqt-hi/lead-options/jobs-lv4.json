@@ -1,0 +1,41 @@
+{
+ "defaults": {
+  "aspect": "9:16",
+  "board": "projects/thoda-waqt-hi/lead-options"
+ },
+ "jobs": [
+  {
+   "id": "LV-B1",
+   "prompt": "Single full-body anime character FRONT view, standing front-on, arms hanging naturally, centred, head to toe in frame, plain light warm-grey background, no text. Draw it in the same layout, framing and clean anime ink and flat cel style as image 1. BODY: use EXACTLY the body build of image 2: the same shoulder width, chest, arm and leg thickness and proportions. Take ONLY the body from image 2, NOT its face and NOT its tight t-shirt. FACE: exactly the face of image 3 (phase 2 master: messy spiky jet-black hair with one strand between the eyes, his RIGHT eye honey gold on the LEFT of the picture, left eye dark brown on the right, warm brown skin), calm small half smile, about 20 years old. CLOTHES exactly as image 1: OVERSIZED loose navy ringer tee with mustard-yellow collar and sleeve cuffs, drop shoulders, wide sleeves just above the elbow, hanging loose with soft folds; loose black knee-length shorts; white flip-flops. No visible muscle lines, no veins.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/LV-B1.png",
+   "note": "Body: first sheet build, exactly",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/LV-H2.png",
+    "projects/thoda-waqt-hi/lead-options/work-build-ref-v001-body.png",
+    "brand/characters/lead/master-face.png"
+   ]
+  },
+  {
+   "id": "LV-B2",
+   "prompt": "Single full-body anime character FRONT view, standing front-on, arms hanging naturally, centred, head to toe in frame, plain light warm-grey background, no text. Draw it in the same layout, framing and clean anime ink and flat cel style as image 1. BODY: use the body build of image 2 but a touch leaner (about 2 kg less): same shoulder width, arms and legs very slightly slimmer. Take ONLY the body from image 2, NOT its face and NOT its tight t-shirt. FACE: exactly the face of image 3 (phase 2 master: messy spiky jet-black hair with one strand between the eyes, his RIGHT eye honey gold on the LEFT of the picture, left eye dark brown on the right, warm brown skin), calm small half smile, about 20 years old. CLOTHES exactly as image 1: OVERSIZED loose navy ringer tee with mustard-yellow collar and sleeve cuffs, drop shoulders, wide sleeves just above the elbow, hanging loose with soft folds; loose black knee-length shorts; white flip-flops. No visible muscle lines, no veins.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/LV-B2.png",
+   "note": "Body: first sheet build, a touch leaner",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/LV-H2.png",
+    "projects/thoda-waqt-hi/lead-options/work-build-ref-v001-body.png",
+    "brand/characters/lead/master-face.png"
+   ]
+  },
+  {
+   "id": "LV-B3",
+   "prompt": "Single full-body anime character FRONT view, standing front-on, arms hanging naturally, centred, head to toe in frame, plain light warm-grey background, no text. Draw it in the same layout, framing and clean anime ink and flat cel style as image 1. BODY: use the body build of image 2 (same shoulders, chest, arm and leg thickness), on a slightly taller frame of 8 head-lengths. Take ONLY the body from image 2, NOT its face and NOT its tight t-shirt. FACE: exactly the face of image 3 (phase 2 master: messy spiky jet-black hair with one strand between the eyes, his RIGHT eye honey gold on the LEFT of the picture, left eye dark brown on the right, warm brown skin), calm small half smile, about 20 years old. CLOTHES exactly as image 1: OVERSIZED loose navy ringer tee with mustard-yellow collar and sleeve cuffs, drop shoulders, wide sleeves just above the elbow, hanging loose with soft folds; loose black knee-length shorts; white flip-flops. No visible muscle lines, no veins.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/LV-B3.png",
+   "note": "Body: first sheet build, 8 heads tall",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/LV-H2.png",
+    "projects/thoda-waqt-hi/lead-options/work-build-ref-v001-body.png",
+    "brand/characters/lead/master-face.png"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "defaults": {
+  "aspect": "9:16",
+  "board": "projects/thoda-waqt-hi/lead-options",
+  "refs": [
+   "projects/thoda-waqt-hi/refs/reel8-home/S9-house.png",
+   "projects/thoda-waqt-hi/refs/reel8-home/S9-window.png"
+  ]
+ },
+ "jobs": [
+  {
+   "id": "HV-N1",
+   "prompt": "Vertical 9:16 anime background. This is the SAME house as image 1: the same pink single-storey house, same flat roof with the small vents, the same wooden-frame window, the same pink compound wall and pink pillars, the same small black iron gate, the same potted plants, trees and the lane in front. Keep its design exactly. Change the time: NIGHT after heavy rain. Deep blue night with soft haze; a warm porch light / gate lamp glows by the gate as the main warm light; the window glows softly warm from inside but the room is empty (no people). Everything is wet: the lane shines with puddles and long reflections of the lamp, wet leaves, drips from the gate and the sunshade. Do NOT draw falling rain streaks. No people, no text. Same animation style as image 1 (rich illustrated anime, ink outlines, soft painted shading). Same camera position and framing as image 1.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/HV-N1.png",
+   "note": "Reel 8 home: same view as reel 8, at night"
+  },
+  {
+   "id": "HV-N2",
+   "prompt": "Vertical 9:16 anime background. This is the SAME house as image 1: the same pink single-storey house, same flat roof with the small vents, the same wooden-frame window, the same pink compound wall and pink pillars, the same small black iron gate, the same potted plants, trees and the lane in front. Keep its design exactly. Change the time: NIGHT after heavy rain. Deep blue night with soft haze; a warm porch light / gate lamp glows by the gate as the main warm light; the window glows softly warm from inside but the room is empty (no people). Everything is wet: the lane shines with puddles and long reflections of the lamp, wet leaves, drips from the gate and the sunshade. Do NOT draw falling rain streaks. No people, no text. Same animation style as image 1 (rich illustrated anime, ink outlines, soft painted shading). Camera closer, standing in the lane: the gate and gate pillar with the lamp on the LEFT third of the picture, the house behind the wall, the wet lane running off to the RIGHT into the blue dark. The lower half of the picture is open wet lane where two people will stand.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/HV-N2.png",
+   "note": "Reel 8 home: closer on the gate, lane to the right"
+  },
+  {
+   "id": "HV-N3",
+   "prompt": "Vertical 9:16 anime background. This is the SAME house as image 1: the same pink single-storey house, same flat roof with the small vents, the same wooden-frame window, the same pink compound wall and pink pillars, the same small black iron gate, the same potted plants, trees and the lane in front. Keep its design exactly. Change the time: NIGHT after heavy rain. Deep blue night with soft haze; a warm porch light / gate lamp glows by the gate as the main warm light; the window glows softly warm from inside but the room is empty (no people). Everything is wet: the lane shines with puddles and long reflections of the lamp, wet leaves, drips from the gate and the sunshade. Do NOT draw falling rain streaks. No people, no text. Same animation style as image 1 (rich illustrated anime, ink outlines, soft painted shading). Camera low, at eye level of a person standing in the lane a few steps from the gate: the gate and lamp on the LEFT, the lane curving away to the RIGHT under the trees, the lit window visible above the wall. Lower half open wet lane.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/HV-N3.png",
+   "note": "Reel 8 home: low street-level, gate and lane"
+  }
+ ]
+}

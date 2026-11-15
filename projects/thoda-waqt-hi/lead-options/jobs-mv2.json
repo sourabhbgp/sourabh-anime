@@ -1,0 +1,29 @@
+{
+ "defaults": {
+  "aspect": "16:9",
+  "board": "projects/thoda-waqt-hi/lead-options",
+  "refs": [
+   "projects/thoda-waqt-hi/lead-options/frames/HV-N2n.png"
+  ]
+ },
+ "jobs": [
+  {
+   "id": "MV-M4",
+   "prompt": "Our house is the SAME as image 1 (single-storey, faded off-white walls with rain stains and moss, flat roof with small vents, wooden door, wooden-frame window lit warm, porch lamp, compound wall, small black arched iron gate, potted plants) at night after heavy rain, deep blue night with haze, wet everything, warm reflections. No people, no text, no falling rain streaks. Same animation style as image 1 (rich illustrated anime, ink outlines, soft painted shading). Make the WHOLE neighbourhood NATURAL and IMPERFECT like a real Bengaluru residential lane, NOT symmetrical, NOT evenly spaced: our house is OFF-CENTRE; the neighbours are all different (a taller two-storey house with a staircase on the outside and a water tank on the roof, an older house with a tiled roof, a half-built house with exposed brick, an empty plot with weeds), uneven gaps between them, walls of different heights, colours and ages; the lane is uneven: patched tarmac, a pothole puddle, a broken kerb, a sandy edge, a gentle bend; a tilted electric pole with a tangle of cables and a transformer, a parked scooter under a cover, a plastic chair, a dustbin, trees of different sizes leaning differently; streetlights at irregular places, one flickering dim. 16:9 wide master from across the lane at eye level, the camera a little to one side so the lane runs away at an angle, our house and gate on the LEFT half of the picture.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/MV-M4.png",
+   "note": "Master set: natural, wide eye level"
+  },
+  {
+   "id": "MV-M5",
+   "prompt": "Our house is the SAME as image 1 (single-storey, faded off-white walls with rain stains and moss, flat roof with small vents, wooden door, wooden-frame window lit warm, porch lamp, compound wall, small black arched iron gate, potted plants) at night after heavy rain, deep blue night with haze, wet everything, warm reflections. No people, no text, no falling rain streaks. Same animation style as image 1 (rich illustrated anime, ink outlines, soft painted shading). Make the WHOLE neighbourhood NATURAL and IMPERFECT like a real Bengaluru residential lane, NOT symmetrical, NOT evenly spaced: our house is OFF-CENTRE; the neighbours are all different (a taller two-storey house with a staircase on the outside and a water tank on the roof, an older house with a tiled roof, a half-built house with exposed brick, an empty plot with weeds), uneven gaps between them, walls of different heights, colours and ages; the lane is uneven: patched tarmac, a pothole puddle, a broken kerb, a sandy edge, a gentle bend; a tilted electric pole with a tangle of cables and a transformer, a parked scooter under a cover, a plastic chair, a dustbin, trees of different sizes leaning differently; streetlights at irregular places, one flickering dim. 16:9 master seen from high up at a three-quarter angle (roof height): our house, its yard and gate, the lane bending past, the irregular neighbours on both sides, so the whole layout is clear.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/MV-M5.png",
+   "note": "Master set: natural, high overview"
+  },
+  {
+   "id": "MV-M6",
+   "prompt": "Our house is the SAME as image 1 (single-storey, faded off-white walls with rain stains and moss, flat roof with small vents, wooden door, wooden-frame window lit warm, porch lamp, compound wall, small black arched iron gate, potted plants) at night after heavy rain, deep blue night with haze, wet everything, warm reflections. No people, no text, no falling rain streaks. Same animation style as image 1 (rich illustrated anime, ink outlines, soft painted shading). Make the WHOLE neighbourhood NATURAL and IMPERFECT like a real Bengaluru residential lane, NOT symmetrical, NOT evenly spaced: our house is OFF-CENTRE; the neighbours are all different (a taller two-storey house with a staircase on the outside and a water tank on the roof, an older house with a tiled roof, a half-built house with exposed brick, an empty plot with weeds), uneven gaps between them, walls of different heights, colours and ages; the lane is uneven: patched tarmac, a pothole puddle, a broken kerb, a sandy edge, a gentle bend; a tilted electric pole with a tangle of cables and a transformer, a parked scooter under a cover, a plastic chair, a dustbin, trees of different sizes leaning differently; streetlights at irregular places, one flickering dim. 16:9 wide master standing in the lane some distance away, looking along it: the lane bends gently, our house with the lit window and porch lamp is on the LEFT side part way down, neighbours of different heights crowd both sides.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/MV-M6.png",
+   "note": "Master set: natural, lane view toward the house"
+  }
+ ]
+}
