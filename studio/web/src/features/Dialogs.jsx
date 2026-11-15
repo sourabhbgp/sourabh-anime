@@ -1,53 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from '@/components/ui/dialog';
 import { Button } from '@/components/ui/button';
-import { Textarea } from '@/components/ui/textarea';
-import { Kbd } from '@/components/ui/kbd';
 import { api } from '@/lib/api.js';
-
-/** One reason for one or many frames. The fixer reads it as written. */
-export function RejectDialog({ frames, onCancel, onReject }) {
-  const [reason, setReason] = useState('');
-  useEffect(() => setReason(''), [frames]);
-  const open = !!frames?.length;
-  const submit = () => reason.trim() && onReject(reason.trim());
-  return (
-    <Dialog open={open} onOpenChange={(o) => !o && onCancel()}>
-      <DialogContent showCloseButton={false} className="sm:max-w-lg" onKeyDown={(e) => e.stopPropagation()}>
-        <DialogHeader>
-          <DialogTitle>
-            Reject {frames?.length} {frames?.length === 1 ? 'frame' : 'frames'}
-          </DialogTitle>
-          <DialogDescription className="truncate">{frames?.join(', ')}</DialogDescription>
-        </DialogHeader>
-        <label className="grid gap-2 text-sm">
-          What is wrong? (the fixer reads this as written)
-          <Textarea
-            autoFocus
-            value={reason}
-            onChange={(e) => setReason(e.target.value)}
-            onKeyDown={(e) => {
-              if (e.key === 'Enter' && !e.shiftKey) {
-                e.preventDefault();
-                submit();
-              }
-            }}
-            placeholder="her eyes look right; must look left at him"
-            rows={3}
-          />
-        </label>
-        <DialogFooter>
-          <Button variant="outline" onClick={onCancel}>
-            Cancel <Kbd>Esc</Kbd>
-          </Button>
-          <Button variant="destructive" disabled={!reason.trim()} onClick={submit}>
-            Reject <Kbd className="border-0 bg-white/20 text-white">Enter</Kbd>
-          </Button>
-        </DialogFooter>
-      </DialogContent>
-    </Dialog>
-  );
-}
 
 /** Every projects/<p>/<b>/konte.json not added yet. */
 export function AddBoardDialog({ open, onClose, onAdded }) {
@@ -89,20 +43,26 @@ export function AddBoardDialog({ open, onClose, onAdded }) {
   );
 }
 
+// docs/plans/studio-keys.md
 const KEYS = [
-  ['J  K  or arrows', 'Move'],
-  ['X', 'Select'],
-  ['Shift + click, Shift + arrows', 'Select a range'],
+  ['J or Down, Right', 'Next frame'],
+  ['K or Up, Left', 'Previous frame'],
+  ['N', 'Next frame that needs approval'],
+  ['Home  End', 'First, last frame'],
+  ['A', 'Approve, then go to the next that needs approval'],
+  ['R', 'Reject: type the reason, Enter. 1 to 9 pick a recent reason'],
+  ['U or Cmd Z', 'Undo the last verdict'],
+  ['X or Space', 'Select the focused frame'],
+  ['C', 'Select every panel of the focused cut'],
+  ['Shift J  K, Shift arrows', 'Extend the selection'],
+  ['Shift click', 'Select a range'],
   ['Cmd A', 'Select all in view'],
-  ['A', 'Approve'],
-  ['R', 'Reject (type the reason, Enter)'],
-  ['Enter or Space', 'Open the detail view'],
+  ['Esc', 'Clear the selection, close'],
+  ['Enter', 'Open the detail view'],
   ['V', 'Flip old and new (detail view)'],
   ['1  2  3  4', 'Needs my approval, Approved, Rejected, All'],
-  ['.', 'Refresh the filter'],
-  ['U', 'Undo the last verdict'],
+  ['.', 'Take in frames that arrived since'],
   ['S', 'Send rejects to agents'],
-  ['Esc', 'Clear the selection, close'],
   ['?', 'This list'],
 ];
 
@@ -121,6 +81,20 @@ export function HelpDialog({ open, onClose }) {
             </div>
           ))}
         </dl>
+      </DialogContent>
+    </Dialog>
+  );
+}
+
+/** The story konte.json points at, as plain text. */
+export function StoryDialog({ text, onClose }) {
+  return (
+    <Dialog open={text != null} onOpenChange={(o) => !o && onClose()}>
+      <DialogContent className="sm:max-w-2xl">
+        <DialogHeader>
+          <DialogTitle>Story</DialogTitle>
+        </DialogHeader>
+        <div className="max-h-[70vh] overflow-auto text-sm leading-relaxed whitespace-pre-wrap">{text}</div>
       </DialogContent>
     </Dialog>
   );

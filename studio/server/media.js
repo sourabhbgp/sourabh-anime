@@ -7,39 +7,38 @@ sharp.cache(false);
 sharp.concurrency(1);
 
 const THUMB_WIDTH = 840;
-let running = 0;
-const queue = [];
-
-function slot() {
-  if (running < 2) {
-    running++;
-    return Promise.resolve();
-  }
-  return new Promise((resolve) => queue.push(resolve));
+/** At most `n` at a time. */
+export function limiter(n) {
+  let running = 0;
+  const queue = [];
+  return async (fn) => {
+    if (running >= n) await new Promise((resolve) => queue.push(resolve));
+    else running++;
+    try {
+      return await fn();
+    } finally {
+      const next = queue.shift();
+      if (next) next();
+      else running--;
+    }
+  };
 }
-function release() {
-  const next = queue.shift();
-  if (next) next();
-  else running--;
-}
+const decodeSlot = limiter(2);
 
 /**
  * Fully decodes a PNG buffer and makes the board thumbnail. Throws on a broken or half-written file,
  * which is what tells the ingest to wait and try again.
  */
-export async function decodeAndThumb(buf) {
-  await slot();
-  try {
-    const img = sharp(buf, { failOn: 'truncated' });
+export function decodeAndThumb(buf) {
+  return decodeSlot(async () => {
+    const img = sharp(buf, { failOn: 'truncated', sequentialRead: true });
     const meta = await img.metadata();
     const { data } = await img
       .resize({ width: Math.min(THUMB_WIDTH, meta.width || THUMB_WIDTH), withoutEnlargement: true })
       .webp({ quality: 82 })
       .toBuffer({ resolveWithObject: true });
     return { thumb: data, w: meta.width, h: meta.height };
-  } finally {
-    release();
-  }
+  });
 }
 
 /** Write a file so a reader never sees half of it: tmp then rename. */

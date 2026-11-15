@@ -46,6 +46,11 @@ app.get('/api/boards/:id', (req, res) => {
   if (b) res.json({ ...b.snapshot(), rel: b.rel, settings: registry.settings(b.id) });
 });
 
+app.get('/api/boards/:id/story', (req, res) => {
+  const b = board(req, res);
+  if (b) res.json({ text: b.storyText() });
+});
+
 app.get('/api/boards/:id/stream', (req, res) => {
   const b = board(req, res);
   if (b) hub.connect(b, req, res);

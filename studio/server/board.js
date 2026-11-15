@@ -7,13 +7,16 @@ import crypto from 'node:crypto';
 import { EventEmitter } from 'node:events';
 import chokidar from 'chokidar';
 import { loadKonte } from './konte.js';
-import { decodeAndThumb, writeAtomic } from './media.js';
+import { decodeAndThumb, limiter, writeAtomic } from './media.js';
 import { deriveFrame, countsOf } from './derive.js';
 import { CACHE_DIR, FRAME_ID } from './paths.js';
 
 const SETTLE_MS = 120; // a file must stop changing this long before it is read
 const RETRY_MS = 150;
 const MAX_TRIES = 40; // about 6 s of retries for a slow writer, then wait for the next file event
+// Whole ingests (read + decode + copy), all boards together: one at a time, so a startup scan of 100
+// frames never holds 100 file buffers at once.
+const ingestSlot = limiter(1);
 const pad = (v) => `v${String(v).padStart(3, '0')}`;
 const now = () => new Date().toISOString();
 
@@ -23,7 +26,7 @@ export class Board extends EventEmitter {
     this.id = id;
     this.dir = dir;
     this.sdir = path.join(dir, 'studio');
-    this.framesDir = path.join(dir, 'frames');
+    this.framesDir = path.join(dir, 'frames'); // the contract's folder; konte.json may name others too
     this.cacheDir = path.join(CACHE_DIR, id);
     this.eventsFile = path.join(this.sdir, 'events.jsonl');
     this.seq = 0;
@@ -43,7 +46,6 @@ export class Board extends EventEmitter {
 
   start() {
     fs.mkdirSync(path.join(this.sdir, 'agents'), { recursive: true });
-    fs.mkdirSync(this.framesDir, { recursive: true });
     this.loadKonte();
     this.loadEvents();
     this.recomputeAll();
@@ -51,7 +53,8 @@ export class Board extends EventEmitter {
     this.writeStatus();
     // Work done while Studio was down: every frame on disk is compared by hash with its last version.
     for (const f of this.listFrameFiles()) this.schedule(f, 0);
-    this.watcher = chokidar.watch([this.framesDir, path.join(this.dir, 'konte.json'), path.join(this.sdir, 'agents')], {
+    this.watched = new Set(this.watchDirs());
+    this.watcher = chokidar.watch([...this.watched, path.join(this.dir, 'konte.json'), path.join(this.sdir, 'agents')], {
       ignoreInitial: true,
       depth: 0,
       ignored: (p) => path.basename(p).startsWith('.'),
@@ -78,6 +81,7 @@ export class Board extends EventEmitter {
         const isNow = new Set(k.cuts.map((c) => c.id));
         const added = k.cuts.filter((c) => !was.has(c.id)).map((c) => c.id);
         const removed = before.cuts.filter((c) => !isNow.has(c.id)).map((c) => c.id);
+        this.updateWatch();
         this.recomputeAll(true);
         this.writeStatus();
         this.emit('konte', { rev: k.rev, added, removed });
@@ -85,7 +89,7 @@ export class Board extends EventEmitter {
     } catch (e) {
       // A half-saved konte.json: keep the last good one, try again on the next change.
       this.konteError = e.message;
-      if (!this.konte) this.konte = { title: '', aspect: [9, 16], cuts: [], slots: new Map(), rev: 'none' };
+      if (!this.konte) this.konte = { title: '', aspect: [9, 16], cuts: [], slots: new Map(), files: new Map(), dirs: [], warnings: [], rev: 'none' };
     }
   }
 
@@ -174,14 +178,27 @@ export class Board extends EventEmitter {
     return c.total > 0 && c.todo === 0 && c.needs_approval === 0 && c.rejected === 0;
   }
 
+  /** The last 9 different reject reasons on this board, newest first (keys 1 to 9 in the reason box). */
+  reasons() {
+    const out = [];
+    for (let i = this.events.length - 1; i >= 0 && out.length < 9; i--) {
+      const e = this.events[i];
+      if (e.type === 'verdict' && e.verdict === 'rejected' && e.reason && !out.includes(e.reason)) out.push(e.reason);
+    }
+    return out;
+  }
+
   snapshot() {
     return {
+      reasons: this.reasons(),
       id: this.id,
       title: this.konte.title,
       aspect: this.konte.aspect,
       note: this.konte.note,
       konteRev: this.konte.rev,
       konteError: this.konteError,
+      warnings: this.konte.warnings,
+      story: !!this.konte.story,
       cuts: this.konte.cuts,
       frames: Object.fromEntries(this.states),
       counts: this.counts(),
@@ -223,7 +240,7 @@ export class Board extends EventEmitter {
       if (s.status !== 'rejected' || !s.sent) continue;
       rejects.push({
         frame: id,
-        file: `frames/${id}.png`,
+        file: this.konte.files.get(id) || `frames/${id}.png`,
         version: s.v,
         round: s.sent.round,
         sent_at: s.sent.at,
@@ -240,12 +257,44 @@ export class Board extends EventEmitter {
 
   // ---------- watching and ingest ----------
 
-  listFrameFiles() {
-    try {
-      return fs.readdirSync(this.framesDir).filter((f) => f.endsWith('.png') && !f.startsWith('.') && FRAME_ID.test(f.slice(0, -4))).map((f) => f.slice(0, -4));
-    } catch {
-      return [];
+  /** The folders that hold pictures: frames/ plus every folder a panel's img names. */
+  watchDirs() {
+    const dirs = new Set(this.konte.dirs.map((d) => path.join(this.dir, d)));
+    if (fs.existsSync(this.framesDir)) dirs.add(this.framesDir);
+    for (const d of dirs) fs.mkdirSync(d, { recursive: true }); // named by konte.json: drawers write there
+    return [...dirs];
+  }
+
+  updateWatch() {
+    if (!this.watcher) return;
+    const want = new Set(this.watchDirs());
+    for (const d of want) if (!this.watched.has(d)) this.watcher.add(d);
+    for (const d of this.watched) if (!want.has(d)) this.watcher.unwatch(d);
+    this.watched = want;
+    for (const f of this.listFrameFiles()) this.schedule(f, 0);
+  }
+
+  /** Where a frame's picture is: its slot path, or (unplaced) the first watched folder that has it. */
+  fileOf(id) {
+    const rel = this.konte.files.get(id);
+    if (rel) return path.join(this.dir, rel);
+    for (const d of this.watchDirs()) {
+      const f = path.join(d, `${id}.png`);
+      if (fs.existsSync(f)) return f;
     }
+    return path.join(this.framesDir, `${id}.png`);
+  }
+
+  listFrameFiles() {
+    const ids = new Set();
+    for (const d of this.watchDirs()) {
+      try {
+        for (const f of fs.readdirSync(d)) if (f.endsWith('.png') && !f.startsWith('.') && FRAME_ID.test(f.slice(0, -4))) ids.add(f.slice(0, -4));
+      } catch {
+        /* folder not made yet */
+      }
+    }
+    return [...ids];
   }
 
   onFs(ev, p) {
@@ -261,9 +310,10 @@ export class Board extends EventEmitter {
       this.agentTimer = setTimeout(() => this.readAgents(), 100);
       return;
     }
-    if (dir !== this.framesDir || !base.endsWith('.png') || base.startsWith('.')) return;
+    if (!this.watched.has(dir) || !base.endsWith('.png') || base.startsWith('.')) return;
     const id = base.slice(0, -4);
     if (!FRAME_ID.test(id)) return;
+    if (path.join(this.dir, this.konte.files.get(id) || '') !== p && this.konte.files.has(id)) return; // same name, other folder
     if (ev === 'unlink') return; // a removed file never removes history or flashes "to draw"
     this.tries.set(id, 0);
     this.schedule(id, SETTLE_MS);
@@ -298,7 +348,7 @@ export class Board extends EventEmitter {
     }
     this.busy.set(id, true);
     try {
-      await this.ingestOnce(id);
+      await ingestSlot(() => this.ingestOnce(id));
     } finally {
       const again = this.busy.get(id) === 'again';
       this.busy.delete(id);
@@ -307,7 +357,7 @@ export class Board extends EventEmitter {
   }
 
   async ingestOnce(id) {
-    const file = path.join(this.framesDir, `${id}.png`);
+    const file = this.fileOf(id);
     let st1, buf, st2;
     try {
       st1 = fs.statSync(file);
@@ -337,7 +387,7 @@ export class Board extends EventEmitter {
     const v = list.length ? list[list.length - 1].v + 1 : 1;
     writeAtomic(path.join(this.sdir, 'versions', id, `${pad(v)}.png`), buf);
     writeAtomic(path.join(this.cacheDir, id, `${pad(v)}.webp`), thumb);
-    const meta = this.readSidecar(id);
+    const meta = this.readSidecar(file);
     this.append([{ type: 'version', frame: id, v, sha, by: meta.by || '', note: meta.note || '', source: meta.source || undefined, w, h, size: buf.length }]);
     this.tries.delete(id);
     this.recompute(id);
@@ -345,8 +395,8 @@ export class Board extends EventEmitter {
     this.emit('frames', [id]);
   }
 
-  readSidecar(id) {
-    const f = path.join(this.framesDir, `${id}.json`);
+  readSidecar(png) {
+    const f = png.slice(0, -4) + '.json';
     try {
       const m = JSON.parse(fs.readFileSync(f, 'utf8'));
       fs.unlinkSync(f); // so a later redraw never carries an old note
@@ -428,6 +478,18 @@ export class Board extends EventEmitter {
     this.append([{ type: 'lock', by: 'sourabh' }]);
     this.writeStatus();
     this.emit('frames', []);
+  }
+
+  /** The story file konte.json points at (text only, inside the repo). */
+  storyText() {
+    if (!this.konte.story) return null;
+    const f = path.resolve(this.dir, this.konte.story);
+    if (!/\.(md|txt)$/.test(f) || !f.startsWith(path.resolve(this.dir, '..', '..'))) return null;
+    try {
+      return fs.readFileSync(f, 'utf8');
+    } catch {
+      return null;
+    }
   }
 
   /** Paths for /media: thumbnail (webp) or the full version (png). Makes a missing thumbnail again. */

@@ -1,10 +1,11 @@
 #!/usr/bin/env node
 // Builds the three fixture boards in studio/fixtures/ (pictures are git-ignored). Never writes into projects/.
 //   synth/board          made up: 40 cuts, 100 slots, frames/ empty; a picture pool in synth/pool/
-//   totli/board          reel 8's real konte.json (72 cuts, 135 slots, 133 files) with placeholder pictures
+//   totli/board          reel 8's real konte.json (72 cuts, 135 slots, 133 files), unchanged, placeholder pictures
+//   do-thaliyan/board    Do Thaliyan scene 1 (42 cuts, 105 panels): konte.json from its branch + a copy of frames-ek/
 //   intro-opening/board  a COPY of projects/youtube-01-intro/board-opening (cuts.json + top-level frames),
 //                        converted with cuts-to-konte.mjs
-//   node studio/tools/make-fixtures.mjs [synth|totli|intro]...
+//   node studio/tools/make-fixtures.mjs [synth|totli|intro|dothaliyan]...
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
@@ -14,7 +15,7 @@ import { makePicture } from './lib.mjs';
 const STUDIO = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const REPO = path.resolve(STUDIO, '..');
 const FX = path.join(STUDIO, 'fixtures');
-const want = process.argv.slice(2).length ? process.argv.slice(2) : ['synth', 'totli', 'intro'];
+const want = process.argv.slice(2).length ? process.argv.slice(2) : ['synth', 'totli', 'intro', 'dothaliyan'];
 const fresh = (d) => {
   fs.rmSync(d, { recursive: true, force: true });
   fs.mkdirSync(d, { recursive: true });
@@ -62,21 +63,33 @@ if (want.includes('synth')) {
 if (want.includes('totli')) {
   const board = path.join(FX, 'totli', 'board');
   fresh(path.join(FX, 'totli'));
+  fs.mkdirSync(board, { recursive: true });
+  // Reel 8's real konte.json, unchanged: most pictures are named ekonte/<id>.png, two frames/<id>.png.
   const k = JSON.parse(fs.readFileSync(path.join(REPO, 'projects/everyday-ai-totli-zabaan-hi/board/konte.json'), 'utf8'));
-  // Reel 8 names most pictures ekonte/<id>.png (an older folder). In this COPY they become frames/<id>.png,
-  // the contract's slot; first check no id sits under both folders.
-  const byBase = new Map();
-  for (const c of k.cuts) for (const p of c.panels) {
-    const [dirName, base] = p.img.split('/');
-    if (byBase.has(base) && byBase.get(base) !== dirName) throw new Error(`${base} is under both ${byBase.get(base)}/ and ${dirName}/`);
-    byBase.set(base, dirName);
-    p.img = `frames/${base}`;
-  }
-  fs.mkdirSync(path.join(board, 'frames'), { recursive: true });
   fs.writeFileSync(path.join(board, 'konte.json'), JSON.stringify(k, null, 1) + '\n');
-  const ids = [...byBase.keys()].map((b) => b.slice(0, -4));
-  await pool(ids, path.join(board, 'frames'), [720, 1280], { noise: false });
-  console.log(`totli: ${k.cuts.length} cuts, ${k.cuts.reduce((n, c) => n + c.panels.length, 0)} slots, ${ids.length} placeholder files`);
+  const files = [...new Set(k.cuts.flatMap((c) => c.panels.map((p) => p.img)))];
+  for (const f of files) fs.mkdirSync(path.join(board, path.dirname(f)), { recursive: true });
+  for (let i = 0; i < files.length; i += 8) {
+    await Promise.all(files.slice(i, i + 8).map(async (f) => fs.writeFileSync(path.join(board, f), await makePicture(path.basename(f, '.png'), 1, [720, 1280], { noise: false }))));
+  }
+  console.log(`totli: ${k.cuts.length} cuts, ${k.cuts.reduce((n, c) => n + c.panels.length, 0)} slots, ${files.length} placeholder files`);
+}
+
+if (want.includes('dothaliyan')) {
+  // Do Thaliyan scene 1 (the e-konte look reference): konte.json from its branch, frames-ek/ copied from the
+  // local project folder, the short story beside it. Nothing is written in projects/.
+  const root = path.join(FX, 'do-thaliyan');
+  const board = path.join(root, 'board');
+  fresh(root);
+  fs.mkdirSync(path.join(board, 'frames-ek'), { recursive: true });
+  const show = (p) => execFileSync('git', ['-C', REPO, 'show', `film/01-do-thaliyan:projects/film-01-do-thaliyan/${p}`]);
+  fs.writeFileSync(path.join(board, 'konte.json'), show('board/konte.json'));
+  fs.mkdirSync(path.join(root, 'story'), { recursive: true });
+  fs.writeFileSync(path.join(root, 'story', 'STORY-SHORT.md'), show('story/STORY-SHORT.md'));
+  const src = path.join(REPO, 'projects/film-01-do-thaliyan/board/frames-ek');
+  let n = 0;
+  for (const f of fs.readdirSync(src)) if (f.endsWith('.png') && !f.startsWith('.')) (fs.copyFileSync(path.join(src, f), path.join(board, 'frames-ek', f)), n++);
+  console.log(`dothaliyan: konte.json + ${n} frames-ek pictures + story`);
 }
 
 if (want.includes('intro')) {

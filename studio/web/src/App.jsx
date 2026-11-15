@@ -25,11 +25,31 @@ import { Toolbar } from '@/features/Toolbar.jsx';
 import { CutRow } from '@/features/CutRow.jsx';
 import { BoardCtx, FILTERS, matches } from '@/features/FrameCard.jsx';
 import { SelectionBar, Unplaced } from '@/features/Bars.jsx';
-import { AddBoardDialog, HelpDialog, RejectDialog } from '@/features/Dialogs.jsx';
+import { AddBoardDialog, HelpDialog, StoryDialog } from '@/features/Dialogs.jsx';
+import { ReasonBox } from '@/features/ReasonBox.jsx';
 import { DetailView } from '@/features/DetailView.jsx';
 
 const PICTURE_WIDTH = 420;
+const BOTTOM_BAR = 56;
 const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
+const hasPicture = (id) => !!getFrame(id)?.v;
+
+/** Scroll so the focused frame's whole cut row is in view (or the frame itself, for a very tall row). */
+function reveal(id, smooth = true) {
+  const box = id && document.querySelector(`[data-box="${CSS.escape(id)}"]`);
+  if (!box) return;
+  const row = box.closest('article') || box;
+  const top = (document.getElementById('sticky')?.getBoundingClientRect().bottom || 0) + 8;
+  const bottom = window.innerHeight - BOTTOM_BAR - 8;
+  const r = row.getBoundingClientRect();
+  const b = box.getBoundingClientRect();
+  let dy = 0;
+  if (r.height <= bottom - top) {
+    if (r.top < top) dy = r.top - top;
+    else if (r.bottom > bottom) dy = r.bottom - bottom;
+  } else if (b.top < top || b.bottom + 90 > bottom) dy = b.top - top;
+  if (dy) window.scrollTo({ top: window.scrollY + dy, behavior: smooth ? 'smooth' : 'auto' });
+}
 
 export function App() {
   const [boards, setBoards] = useState([]);
@@ -38,10 +58,14 @@ export function App() {
   const [filter, setFilter] = useState('all');
   const [snap, setSnap] = useState(null); // frames in the filtered view, fixed when it was opened
   const [detail, setDetail] = useState(null);
-  const [rejecting, setRejecting] = useState(null);
+  const [rejecting, setRejecting] = useState(null); // {frames, anchor}
+  const [reasons, setReasons] = useState([]);
   const [help, setHelp] = useState(false);
   const [adding, setAdding] = useState(false);
   const [loaded, setLoaded] = useState(false);
+  const [flip, setFlip] = useState(false);
+  const [activeScene, setActiveScene] = useState(null);
+  const [story, setStory] = useState(null);
   const stream = useRef(null);
   const undo = useRef([]);
 
@@ -54,6 +78,7 @@ export function App() {
     if (why !== 'konte' && why !== 'resync') resetBoardState();
     patchFrames(b.frames, true);
     setGlobal({ counts: b.counts, locked: b.locked, canLock: b.canLock, seq: b.seq, agents: b.agents });
+    setReasons(b.reasons || []);
     const { frames, ...meta } = b;
     setBoard(meta);
     return b;
@@ -106,15 +131,75 @@ export function App() {
   }, [rows, snap]);
   const scenes = useMemo(() => {
     const out = [];
-    for (const c of rows) if (!out.length || out[out.length - 1].name !== c.scene) out.push({ name: c.scene, first: c.id });
+    for (const c of rows) {
+      if (!out.length || out[out.length - 1].name !== c.scene) out.push({ name: c.scene, first: c.id, cuts: [] });
+      out[out.length - 1].cuts.push(c);
+    }
     return out;
   }, [rows]);
+  const sceneOfFrame = useMemo(() => {
+    const m = new Map();
+    for (const c of rows) for (const p of c.panels) if (p.frame && !m.has(p.frame)) m.set(p.frame, c);
+    return m;
+  }, [rows]);
+
+  // One frame always has focus.
+  useEffect(() => {
+    if (order.length && !order.includes(getFocused())) {
+      setFocused(order[0]);
+      setAnchor(order[0]);
+    }
+  }, [order]);
 
   const openFilter = useCallback((key) => {
     setFilter(key);
     setSnap(key === 'all' ? null : new Set([...allFrames().values()].filter((s) => matches(key, s)).map((s) => s.id)));
     window.scrollTo(0, 0);
   }, []);
+
+  // ---------- focus ----------
+
+  const focus = useCallback(
+    (id, { smooth = true } = {}) => {
+      if (!id) return;
+      setFocused(id);
+      const cut = sceneOfFrame.get(id);
+      if (cut) setActiveScene(cut.scene);
+      requestAnimationFrame(() => reveal(id, smooth));
+    },
+    [sceneOfFrame],
+  );
+
+  /** Next frame in view that still needs approval (wraps around); `skip` = frames just judged. */
+  const nextNeeding = useCallback(
+    (from, skip = []) => {
+      const at = order.indexOf(from);
+      for (let i = 1; i <= order.length; i++) {
+        const id = order[(at + i) % order.length];
+        if (!skip.includes(id) && getFrame(id)?.status === 'needs_approval') return id;
+      }
+      return null;
+    },
+    [order],
+  );
+
+  const move = useCallback(
+    (to, extend = false) => {
+      if (!order.length || !to) return;
+      if (extend) {
+        const a = getAnchor() ?? getFocused() ?? to;
+        setAnchor(a);
+        const [i, j] = [order.indexOf(a), order.indexOf(to)].sort((x, y) => x - y);
+        setSelected(order.slice(i, j + 1).filter(hasPicture));
+      } else setAnchor(to);
+      focus(to);
+    },
+    [order, focus],
+  );
+  const step = (d) => {
+    const at = order.indexOf(getFocused());
+    return order[Math.max(0, Math.min(order.length - 1, at < 0 ? 0 : at + d))];
+  };
 
   // ---------- verdicts ----------
 
@@ -124,23 +209,7 @@ export function App() {
     return getFocused() ? [getFocused()] : [];
   };
 
-  const moveFocus = useCallback(
-    (d, extend = false) => {
-      if (!order.length) return;
-      const at = order.indexOf(getFocused());
-      const next = order[Math.max(0, Math.min(order.length - 1, at < 0 ? 0 : at + d))];
-      if (extend) {
-        const a = getAnchor() ?? getFocused() ?? next;
-        setAnchor(a);
-        const [i, j] = [order.indexOf(a), order.indexOf(next)].sort((x, y) => x - y);
-        setSelected(order.slice(i, j + 1).filter((id) => getFrame(id)?.v));
-      } else setAnchor(next);
-      setFocused(next);
-      document.querySelector(`[data-box="${CSS.escape(next)}"]`)?.scrollIntoView({ block: 'nearest' });
-    },
-    [order],
-  );
-
+  const undoLast = useRef(null);
   const judge = useCallback(
     async (ids, verdict, reason, { record = true } = {}) => {
       const states = ids.map(getFrame).filter((s) => s?.v);
@@ -151,9 +220,17 @@ export function App() {
         const sel = new Set(getSelected());
         for (const f of r.applied) sel.delete(f);
         setSelected(sel);
-        if (r.stale.length) toast.warning(`${r.stale.map((x) => x.frame).join(', ')}: redrawn since, look again`);
-        if (record && r.applied.length) undo.current.push(before.filter((b) => r.applied.includes(b.frame)));
-        if (r.round) toast(`Sent ${plural(r.round.frames.length, 'reject', 'rejects')} in round ${r.round.n}`);
+        if (r.stale.length) toast.warning(`${r.stale.map((x) => x.frame).join(', ')}: redrawn since, look again`, { id: 'stale' });
+        if (record && r.applied.length) {
+          undo.current.push(before.filter((b) => r.applied.includes(b.frame)));
+          const what = r.applied.length === 1 ? r.applied[0] : plural(r.applied.length, 'frame', 'frames');
+          const extra = r.round ? `, sent in round ${r.round.n}` : '';
+          toast(`${verdict === 'approved' ? 'Approved' : 'Rejected'} ${what}${extra}`, {
+            id: 'verdict',
+            action: { label: 'Undo (U)', onClick: () => undoLast.current() },
+          });
+        }
+        if (verdict === 'rejected' && reason) setReasons((rs) => [reason, ...rs.filter((x) => x !== reason)].slice(0, 9));
         return r;
       } catch (e) {
         toast.error(e.message);
@@ -163,17 +240,39 @@ export function App() {
     [current],
   );
 
-  const approve = useCallback(
-    async (ids, { advance } = {}) => {
-      const r = await judge(ids, 'approved');
-      if (r?.applied.length && advance) advance();
+  /** After a verdict, focus moves to the next frame that needs approval. */
+  const advanceAfter = useCallback(
+    (applied) => {
+      const from = getFocused();
+      const next = nextNeeding(from, applied) || from;
+      if (detail) setDetail(next);
+      setAnchor(next);
+      focus(next);
     },
-    [judge],
+    [nextNeeding, detail, focus],
   );
 
-  const undoLast = useCallback(async () => {
+  const approve = useCallback(
+    async (ids) => {
+      const r = await judge(ids, 'approved');
+      if (r?.applied.length) advanceAfter(r.applied);
+    },
+    [judge, advanceAfter],
+  );
+
+  const reject = useCallback(
+    async (reason) => {
+      const ids = rejecting.frames;
+      setRejecting(null);
+      const r = await judge(ids, 'rejected', reason);
+      if (r?.applied.length) advanceAfter(r.applied);
+    },
+    [judge, rejecting, advanceAfter],
+  );
+
+  undoLast.current = async () => {
     const last = undo.current.pop();
-    if (!last) return toast('Nothing to undo');
+    if (!last) return toast('Nothing to undo', { id: 'verdict' });
     const groups = {};
     for (const b of last) {
       const key = b.status === 'approved' ? 'approved' : b.status === 'rejected' ? `rejected:${b.reason}` : 'cleared';
@@ -183,8 +282,11 @@ export function App() {
       const [verdict, ...rest] = key.split(':');
       await judge(frames, verdict, rest.join(':'), { record: false });
     }
-    toast(`Undone: ${last.map((b) => b.frame).join(', ')}`);
-  }, [judge]);
+    if (detail) setDetail(last[0].frame);
+    setAnchor(last[0].frame);
+    focus(last[0].frame);
+    toast(`Undone: ${last.map((b) => b.frame).join(', ')}`, { id: 'verdict' });
+  };
 
   const send = useCallback(async () => {
     try {
@@ -195,13 +297,18 @@ export function App() {
     }
   }, [current]);
 
-  // ---------- clicks and keys ----------
+  const startReject = () => {
+    const t = targets().filter(hasPicture);
+    if (t.length) setRejecting({ frames: t, anchor: getFocused() });
+  };
+
+  // ---------- clicks ----------
 
   const rangeTo = (id) => {
     const a = getAnchor() ?? getFocused() ?? id;
     const [i, j] = [order.indexOf(a), order.indexOf(id)].sort((x, y) => x - y);
     if (i < 0) return toggleSelected(id);
-    setSelected(new Set([...getSelected(), ...order.slice(i, j + 1).filter((f) => getFrame(f)?.v)]));
+    setSelected(new Set([...getSelected(), ...order.slice(i, j + 1).filter(hasPicture)]));
     setFocused(id);
   };
   const actionsRef = useRef({});
@@ -218,7 +325,10 @@ export function App() {
       else toggleSelected(id);
       setFocused(id);
     },
-    open: (id) => setDetail(id),
+    open: (id) => {
+      setFocused(id);
+      setDetail(id);
+    },
   };
   const ctx = useMemo(
     () => ({
@@ -230,34 +340,65 @@ export function App() {
     [current, board?.aspect],
   );
 
+  // ---------- keys (docs/plans/studio-keys.md) ----------
+
   const keysRef = useRef();
   keysRef.current = (e) => {
-    if (detail || rejecting || help || adding) return;
+    if (rejecting || help || adding || story || !board) return; // the reason box and dialogs own their keys
     const tag = e.target?.tagName;
-    if (tag === 'INPUT' && e.target.type !== 'checkbox') return;
-    if (tag === 'TEXTAREA' || document.querySelector('[role=dialog][data-state=open], [role=menu]')) return;
+    if ((tag === 'INPUT' && e.target.type !== 'checkbox') || tag === 'TEXTAREA') return;
+    if (document.querySelector('[role=menu]')) return;
     const k = e.key;
     const meta = e.metaKey || e.ctrlKey;
-    if (meta && (k === 'a' || k === 'A')) {
-      setSelected(order.filter((id) => getFrame(id)?.v));
-    } else if (meta || e.altKey) {
-      return;
-    } else if (k === '?') setHelp(true);
-    else if (k === 'Escape') setSelected([]);
+    const lower = k.length === 1 ? k.toLowerCase() : k;
+    const f = getFocused();
+
+    if (meta && lower === 'z') undoLast.current();
+    else if (meta && lower === 'a' && !detail) setSelected(order.filter(hasPicture));
+    else if (meta || e.altKey) return;
+    else if (lower === 'j' || k === 'ArrowDown' || k === 'ArrowRight') {
+      if (detail) {
+        const n = step(1);
+        setDetail(n);
+        move(n);
+      } else move(step(1), e.shiftKey);
+    } else if (lower === 'k' || k === 'ArrowUp' || k === 'ArrowLeft') {
+      if (detail) {
+        const n = step(-1);
+        setDetail(n);
+        move(n);
+      } else move(step(-1), e.shiftKey);
+    } else if (lower === 'n') {
+      const n = nextNeeding(f);
+      if (!n) toast('Nothing else needs approval', { id: 'next' });
+      else {
+        if (detail) setDetail(n);
+        move(n);
+      }
+    } else if (k === 'Home' && !detail) move(order[0], e.shiftKey);
+    else if (k === 'End' && !detail) move(order[order.length - 1], e.shiftKey);
+    else if (lower === 'a') approve(detail ? [detail] : targets());
+    else if (lower === 'r') {
+      if (detail) hasPicture(detail) && setRejecting({ frames: [detail], anchor: detail, inDetail: true });
+      else startReject();
+    } else if (lower === 'u') undoLast.current();
+    else if (lower === 'v' && detail) setFlip((x) => !x);
+    else if (k === 'Escape') {
+      if (detail) {
+        setDetail(null);
+        requestAnimationFrame(() => reveal(f, false));
+      } else setSelected([]);
+    } else if (detail) return;
+    else if (lower === 'x' || k === ' ') f && hasPicture(f) && toggleSelected(f);
+    else if (lower === 'c') {
+      const cut = sceneOfFrame.get(f);
+      if (cut) setSelected(new Set([...getSelected(), ...cut.panels.map((p) => p.frame).filter((id) => id && hasPicture(id))]));
+    }
+    else if (k === 'Enter') f && setDetail(f);
     else if (['1', '2', '3', '4'].includes(k)) openFilter(FILTERS[Number(k) - 1].key);
     else if (k === '.') openFilter(filter);
-    else if (k === 'j' || k === 'J' || k === 'ArrowRight' || k === 'ArrowDown') moveFocus(1, e.shiftKey);
-    else if (k === 'k' || k === 'K' || k === 'ArrowLeft' || k === 'ArrowUp') moveFocus(-1, e.shiftKey);
-    else if (k === 'x' || k === 'X') getFocused() && toggleSelected(getFocused());
-    else if (k === 'a' || k === 'A') {
-      const single = !getSelected().size;
-      approve(targets(), { advance: single ? () => moveFocus(1) : null });
-    } else if (k === 'r' || k === 'R') {
-      const t = targets().filter((id) => getFrame(id)?.v);
-      if (t.length) setRejecting(t);
-    } else if (k === 'Enter' || k === ' ') getFocused() && setDetail(getFocused());
-    else if (k === 'u' || k === 'U') undoLast();
-    else if (k === 's' || k === 'S') send();
+    else if (lower === 's') send();
+    else if (k === '?') setHelp(true);
     else return;
     e.preventDefault();
   };
@@ -266,35 +407,7 @@ export function App() {
     window.addEventListener('keydown', on);
     return () => window.removeEventListener('keydown', on);
   }, []);
-
-  // ---------- detail view ----------
-
-  const detailMove = useCallback(
-    (d) => {
-      const at = order.indexOf(detail);
-      const next = order[at + d];
-      if (next) {
-        setDetail(next);
-        setFocused(next);
-      }
-    },
-    [order, detail],
-  );
-  const closeDetail = useCallback(() => {
-    const id = detail;
-    setDetail(null);
-    if (id) requestAnimationFrame(() => document.querySelector(`[data-box="${CSS.escape(id)}"]`)?.scrollIntoView({ block: 'nearest' }));
-  }, [detail]);
-  const detailApprove = useCallback((id) => approve([id], { advance: () => detailMove(1) }), [approve, detailMove]);
-  const detailReject = useCallback((id) => setRejecting([id]), []);
-
-  const doReject = async (reason) => {
-    const ids = rejecting;
-    setRejecting(null);
-    const r = await judge(ids, 'rejected', reason);
-    if (r?.applied.length && detail && ids.length === 1 && ids[0] === detail) detailMove(1);
-    else if (r?.applied.length && ids.length === 1 && !getSelected().size) moveFocus(1);
-  };
+  useEffect(() => setFlip(false), [detail]);
 
   // ---------- page ----------
 
@@ -302,21 +415,26 @@ export function App() {
   return (
     <BoardCtx.Provider value={ctx}>
       <div className="min-h-screen pb-16">
-        <div className="sticky top-0 z-30">
-          <TopBar
-            boards={boards}
-            current={current}
-            title={board?.title}
-            onSwitch={(id) => api.setCurrent(id).then(() => open(id))}
-            onAdd={() => setAdding(true)}
-          />
+        <div id="sticky" className="sticky top-0 z-30">
+          <TopBar boards={boards} current={current} title={board?.title} onSwitch={(id) => api.setCurrent(id).then(() => open(id))} onAdd={() => setAdding(true)} />
           {board && (
             <Toolbar
               filter={filter}
               onFilter={openFilter}
               newPill={<NewPill filter={filter} snap={snap} onRefresh={() => openFilter(filter)} />}
               scenes={scenes}
-              onScene={(id) => document.getElementById(`cut-${id}`)?.scrollIntoView({ block: 'start' })}
+              activeScene={activeScene}
+              onScene={(sc) => {
+                setActiveScene(sc.name);
+                document.getElementById(`cut-${sc.first}`)?.scrollIntoView({ block: 'start', behavior: 'smooth' });
+              }}
+              onCut={(id) => {
+                const first = cuts.find((c) => c.id === id)?.panels.find((p) => p.frame)?.frame;
+                if (first) move(first);
+                else document.getElementById(`cut-${id}`)?.scrollIntoView({ block: 'start', behavior: 'smooth' });
+              }}
+              story={!!board.story}
+              onStory={() => api.story(current).then((r) => setStory(r.text || 'The story file could not be read.'))}
               autoSend={!!board.settings?.autoSend}
               onAutoSend={(on) =>
                 api.settings(current, { autoSend: on }).then(
@@ -353,7 +471,7 @@ export function App() {
         {board && <Unplaced />}
       </div>
 
-      {board && <SelectionBar onApprove={() => approve(targets())} onReject={() => setRejecting(targets().filter((id) => getFrame(id)?.v))} onAll={() => setSelected(order.filter((id) => getFrame(id)?.v))} />}
+      {board && <SelectionBar onApprove={() => approve(targets())} onReject={startReject} onAll={() => setSelected(order.filter(hasPicture))} />}
       {detail && board && (
         <DetailView
           boardId={current}
@@ -361,15 +479,23 @@ export function App() {
           aspect={board.aspect}
           cuts={cuts}
           order={order}
+          flip={flip}
           filterLabel={filterLabel}
-          onClose={closeDetail}
-          onMove={detailMove}
-          onApprove={detailApprove}
-          onReject={detailReject}
+          onClose={() => setDetail(null)}
+          onMove={(d) => {
+            const n = order[order.indexOf(detail) + d];
+            if (n) {
+              setDetail(n);
+              move(n);
+            }
+          }}
+          onApprove={(id) => approve([id])}
+          onReject={(id) => setRejecting({ frames: [id], anchor: id, inDetail: true })}
         />
       )}
-      <RejectDialog frames={rejecting} onCancel={() => setRejecting(null)} onReject={doReject} />
+      {rejecting && <ReasonBox frames={rejecting.frames} anchorId={rejecting.anchor} inDetail={!!rejecting.inDetail} reasons={reasons} onCancel={() => setRejecting(null)} onReject={reject} />}
       <HelpDialog open={help} onClose={() => setHelp(false)} />
+      <StoryDialog text={story} onClose={() => setStory(null)} />
       <AddBoardDialog
         open={adding}
         onClose={() => setAdding(false)}
@@ -379,7 +505,7 @@ export function App() {
           open(id);
         }}
       />
-      <Toaster position="bottom-right" />
+      <Toaster position="top-right" offset={{ top: 220 }} />
     </BoardCtx.Provider>
   );
 }

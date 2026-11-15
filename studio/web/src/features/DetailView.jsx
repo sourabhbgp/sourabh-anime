@@ -1,4 +1,3 @@
-import { useEffect, useState } from 'react';
 import { ChevronLeft, ChevronRight, X } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useFrame } from '@/lib/store.js';
@@ -11,28 +10,8 @@ import { statusLine } from './FrameCard.jsx';
 const time = (t) => (t ? new Date(t).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) : '');
 
 /** One frame at a time: old and new side by side, the reasons, the history and the cut text. */
-export function DetailView({ boardId, id, aspect, cuts, order, filterLabel, onClose, onMove, onApprove, onReject }) {
+export function DetailView({ boardId, id, aspect, cuts, order, flip, filterLabel, onClose, onMove, onApprove, onReject }) {
   const s = useFrame(id);
-  const [flip, setFlip] = useState(false);
-  useEffect(() => setFlip(false), [id, s?.v]);
-
-  useEffect(() => {
-    const onKey = (e) => {
-      if (e.metaKey || e.ctrlKey || e.altKey || document.querySelector('[role=dialog][data-state=open]')) return;
-      const k = e.key;
-      if (k === 'Escape') onClose();
-      else if (k === 'ArrowRight' || k === 'j' || k === 'J') onMove(1);
-      else if (k === 'ArrowLeft' || k === 'k' || k === 'K') onMove(-1);
-      else if (k === 'a' || k === 'A') onApprove(id);
-      else if (k === 'r' || k === 'R') onReject(id);
-      else if (k === 'v' || k === 'V') setFlip((f) => !f);
-      else return;
-      e.preventDefault();
-      e.stopPropagation();
-    };
-    window.addEventListener('keydown', onKey, true);
-    return () => window.removeEventListener('keydown', onKey, true);
-  }, [id, onClose, onMove, onApprove, onReject]);
 
   if (!s) return null;
   const oldV = s.redrawn?.v || s.changed?.v || (s.v > 1 ? s.v - 1 : null);

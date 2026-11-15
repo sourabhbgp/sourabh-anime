@@ -17,6 +17,7 @@ export const api = {
   addBoard: (path) => call('POST', '/api/boards', { path }),
   setCurrent: (id) => call('POST', '/api/boards/current', { id }),
   board: (id) => call('GET', b(id)),
+  story: (id) => call('GET', `${b(id)}/story`),
   verdict: (id, body) => call('POST', `${b(id)}/verdicts`, body),
   send: (id) => call('POST', `${b(id)}/send`),
   lock: (id) => call('POST', `${b(id)}/lock`),

@@ -56,6 +56,29 @@ export function useFrame(id) {
   );
 }
 
+/** A cut's review state as one short string ("approved:2,needs_approval:1,todo:1"); re-renders only on its frames. */
+export function useCutState(ids) {
+  return useSyncExternalStore(
+    (cb) => {
+      const offs = ids.map((id) => sub(frameSubs, id, cb));
+      return () => offs.forEach((f) => f());
+    },
+    () => {
+      const c = {};
+      for (const id of ids) {
+        const st = frames.get(id)?.status || 'todo';
+        c[st] = (c[st] || 0) + 1;
+      }
+      return Object.entries(c)
+        .map(([k, v]) => `${k}:${v}`)
+        .join(',');
+    },
+  );
+}
+export function parseCutState(s) {
+  return Object.fromEntries((s ? s.split(',') : []).map((x) => x.split(':')).map(([k, v]) => [k, Number(v)]));
+}
+
 // ---------- page-wide numbers ----------
 
 export function setGlobal(patch) {

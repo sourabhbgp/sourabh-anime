@@ -11,6 +11,8 @@ if (!dir) {
   process.exit(1);
 }
 const src = JSON.parse(fs.readFileSync(path.join(dir, 'cuts.json'), 'utf8'));
+// Some fields are objects in cuts.json ({note, layers}); the sheet keeps their note.
+const text = (v) => (v && typeof v === 'object' ? v.note || '' : v || '');
 let t = 0;
 const cuts = (src.cuts || []).map((c) => {
   const secs = Number(c.secs) || 0;
@@ -20,11 +22,11 @@ const cuts = (src.cuts || []).map((c) => {
     t: Math.round(t * 100) / 100,
     secs,
     shot: [c.shot, c.place].filter(Boolean).join(', '),
-    panels: [{ img: `frames/${c.id}.png`, note: c.edit || '' }],
-    action: c.picture || '',
-    camera: c.motion || '',
+    panels: [{ img: `frames/${c.id}.png`, note: text(c.edit) }],
+    action: text(c.picture),
+    camera: text(c.motion),
     dialogue: c.line ? [c.line] : [],
-    sound: c.sound || '',
+    sound: text(c.sound),
   };
   t += secs;
   return cut;

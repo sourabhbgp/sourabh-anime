@@ -294,16 +294,7 @@
     }
    ],
    "action": "FROZEN WORLD (desaturated, he alone in colour): his bedroom, eye level, wide: OLDBOY frozen mid-shout at the desk on the right; SOURABH in the middle of the room looks at him, one hand rubbing the back of his head, embarrassed smile. He wears black shorts and white flip-flops (locked outfit).",
-   "camera": {
-    "note": "Still paused: the dark yellow tint, the pause icon and the stopped bar stay over the whole cut while he talks.",
-    "layers": [
-     {
-      "type": "pause",
-      "at": 38,
-      "views": "4.7M views"
-     }
-    ]
-   },
+   "camera": "Still paused: the dark yellow tint, the pause icon and the stopped bar stay over the whole cut while he talks.",
    "dialogue": [
     "SOURABH [embarrassed]: Haan... yeh main hi hoon. Chehra naya hai, banda wahi."
    ],
@@ -322,16 +313,7 @@
     }
    ],
    "action": "Medium shot at eye level: SOURABH on the left, wincing, eyebrows pulled together, looking straight at the camera while his arm points sideways at OLDBOY frozen on the right in the office chair with his mouth wide open",
-   "camera": {
-    "note": "Still paused (tint, icon, stopped bar).",
-    "layers": [
-     {
-      "type": "pause",
-      "at": 38,
-      "views": "4.7M views"
-     }
-    ]
-   },
+   "camera": "Still paused (tint, icon, stopped bar).",
    "dialogue": [
     "SOURABH [wincing]: Mummy ka birthday tha. Bhool gaya. Aur upar se... yeh."
    ],
@@ -350,106 +332,7 @@
     }
    ],
    "action": "SOURABH buried to the chin in a heap of paper cards in the middle of the room, eyes squeezed half shut, mouth pressed tight; OLDBOY frozen mid-shout at the desk behind him (time is paused)",
-   "camera": {
-    "note": "Comment cards slam in from all sides with a small overshoot, 2 then 6 then 20, piling up from the bottom until only his face shows (2.5 s).",
-    "layers": [
-     {
-      "type": "cards",
-      "texts": [
-       "Main Sourabh nahi hu",
-       "We are not Saurabh and we wouldn't want to be",
-       "Main Sourabh nahi hu 🙏",
-       "Bhagwan ka shukriya ki main Sourabh nahi hu",
-       "Thank god main Sourabh nahi hu"
-      ],
-      "count": 18,
-      "seed": 5,
-      "area": [
-       0,
-       45,
-       100,
-       100
-      ]
-     },
-     {
-      "type": "pause",
-      "at": 38,
-      "views": "4.7M views",
-      "icon": false
-     }
-    ],
-    "states": [
-     {
-      "t": "0.3 s",
-      "layers": [
-       {
-        "type": "cards",
-        "texts": [
-         "Main Sourabh nahi hu",
-         "We are not Saurabh and we wouldn't want to be",
-         "Main Sourabh nahi hu 🙏",
-         "Bhagwan ka shukriya ki main Sourabh nahi hu",
-         "Thank god main Sourabh nahi hu"
-        ],
-        "count": 2,
-        "seed": 5,
-        "area": [
-         0,
-         45,
-         100,
-         100
-        ]
-       }
-      ]
-     },
-     {
-      "t": "1.2 s",
-      "layers": [
-       {
-        "type": "cards",
-        "texts": [
-         "Main Sourabh nahi hu",
-         "We are not Saurabh and we wouldn't want to be",
-         "Main Sourabh nahi hu 🙏",
-         "Bhagwan ka shukriya ki main Sourabh nahi hu",
-         "Thank god main Sourabh nahi hu"
-        ],
-        "count": 8,
-        "seed": 5,
-        "area": [
-         0,
-         45,
-         100,
-         100
-        ]
-       }
-      ]
-     },
-     {
-      "t": "2.5 s",
-      "layers": [
-       {
-        "type": "cards",
-        "texts": [
-         "Main Sourabh nahi hu",
-         "We are not Saurabh and we wouldn't want to be",
-         "Main Sourabh nahi hu 🙏",
-         "Bhagwan ka shukriya ki main Sourabh nahi hu",
-         "Thank god main Sourabh nahi hu"
-        ],
-        "count": 18,
-        "seed": 5,
-        "area": [
-         0,
-         45,
-         100,
-         100
-        ]
-       }
-      ]
-     }
-    ]
-   },
+   "camera": "Comment cards slam in from all sides with a small overshoot, 2 then 6 then 20, piling up from the bottom until only his face shows (2.5 s).",
    "dialogue": [
     "SOURABH [muffled]: Haan haan, samajh gaya. Koi Sourabh nahi banna chahta."
    ],
@@ -468,138 +351,7 @@
     }
    ],
    "action": "SOURABH pushes his head and shoulders out of the card heap and looks up at the numbers floating beside him, eyes widening; OLDBOY still frozen mid-shout at the desk behind",
-   "camera": {
-    "note": "Still paused. The paused player's view count rolls 1M, 2M, 4.7M. Then a glass panel in the same style as the pause icon slides in from the left, where he is looking: followers climb to 46K, and below it his other videos' views tick up one after another, the Nani reel last and biggest (23.8M). Total lands on 3 crore in 1 month. All numbers live from the API on the day of the render.",
-    "layers": [
-     {
-      "type": "pause",
-      "at": 38,
-      "views": "4.7M views",
-      "icon": false
-     },
-     {
-      "type": "stats",
-      "head": [
-       "Followers",
-       "46K"
-      ],
-      "rows": [
-       [
-        "Agli Diwali",
-        "23.8M"
-       ],
-       [
-        "Mummy ka birthday",
-        "4.7M"
-       ],
-       [
-        "Mummy ka birthday 2",
-        "0.6M"
-       ],
-       [
-        "Kurta",
-        "0.4M"
-       ],
-       [
-        "Fridge",
-        "0.4M"
-       ],
-       [
-        "1 month, total",
-        "30.1M"
-       ]
-      ],
-      "side": "left"
-     }
-    ],
-    "states": [
-     {
-      "t": "0.5 s player",
-      "layers": [
-       {
-        "type": "pause",
-        "at": 38,
-        "views": "2M views",
-        "icon": false
-       }
-      ]
-     },
-     {
-      "t": "1.5 s followers",
-      "layers": [
-       {
-        "type": "pause",
-        "at": 38,
-        "views": "4.7M views",
-        "icon": false
-       },
-       {
-        "type": "stats",
-        "head": [
-         "Followers",
-         "31K"
-        ],
-        "rows": [
-         [
-          "Mummy ka birthday",
-          "4.7M"
-         ],
-         [
-          "Mummy ka birthday 2",
-          "0.6M"
-         ]
-        ],
-        "side": "left"
-       }
-      ]
-     },
-     {
-      "t": "3.0 s landed",
-      "layers": [
-       {
-        "type": "pause",
-        "at": 38,
-        "views": "4.7M views",
-        "icon": false
-       },
-       {
-        "type": "stats",
-        "head": [
-         "Followers",
-         "46K"
-        ],
-        "rows": [
-         [
-          "Agli Diwali",
-          "23.8M"
-         ],
-         [
-          "Mummy ka birthday",
-          "4.7M"
-         ],
-         [
-          "Mummy ka birthday 2",
-          "0.6M"
-         ],
-         [
-          "Kurta",
-          "0.4M"
-         ],
-         [
-          "Fridge",
-          "0.4M"
-         ],
-         [
-          "1 month, total",
-          "30.1M"
-         ]
-        ],
-        "side": "left"
-       }
-      ]
-     }
-    ]
-   },
+   "camera": "Still paused. The paused player's view count rolls 1M, 2M, 4.7M. Then a glass panel in the same style as the pause icon slides in from the left, where he is looking: followers climb to 46K, and below it his other videos' views tick up one after another, the Nani reel last and biggest (23.8M). Total lands on 3 crore in 1 month. All numbers live from the API on the day of the render.",
    "dialogue": [],
    "sound": "paper rustle as he pushes out, then soft ticks speeding up with the numbers, one bright chime when they land"
   },
@@ -616,50 +368,7 @@
     }
    ],
    "action": "SOURABH still in the card heap up to his chest, looking straight at the camera with a slow mischievous smile, one eyebrow raised, chin slightly down; OLDBOY frozen at the desk, soft behind",
-   "camera": {
-    "note": "The stats panel stays, dimmed; the smile grows over 1 s before the line; pause beat before 'viral'.",
-    "layers": [
-     {
-      "type": "pause",
-      "at": 38,
-      "views": "4.7M views",
-      "icon": false
-     },
-     {
-      "type": "stats",
-      "head": [
-       "Followers",
-       "46K"
-      ],
-      "rows": [
-       [
-        "Agli Diwali",
-        "23.8M"
-       ],
-       [
-        "Mummy ka birthday",
-        "4.7M"
-       ],
-       [
-        "Mummy ka birthday 2",
-        "0.6M"
-       ],
-       [
-        "Kurta",
-        "0.4M"
-       ],
-       [
-        "Fridge",
-        "0.4M"
-       ],
-       [
-        "1 month, total",
-        "30.1M"
-       ]
-      ]
-     }
-    ]
-   },
+   "camera": "The stats panel stays, dimmed; the smile grows over 1 s before the line; pause beat before 'viral'.",
    "dialogue": [
     "SOURABH [mischievous, sly]: Ab toh... viral ho jaunga."
    ],
@@ -678,17 +387,7 @@
     }
    ],
    "action": "SOURABH in the card heap raises his right hand and swipes one finger sideways through the air; the falling cards snap into one neat tall stack beside his hand, the flood tidied; OLDBOY frozen mid-shout at the desk behind",
-   "camera": {
-    "note": "Smug, he swipes to tidy the mess: the stats panel slides away and the falling cards snap into a neat stack (0.5 s). One stray card still flutters loose above it.",
-    "layers": [
-     {
-      "type": "pause",
-      "at": 38,
-      "icon": false,
-      "views": "4.7M views"
-     }
-    ]
-   },
+   "camera": "Smug, he swipes to tidy the mess: the stats panel slides away and the falling cards snap into a neat stack (0.5 s). One stray card still flutters loose above it.",
    "dialogue": [],
    "sound": "a soft whoosh on the swipe, then a fast run of paper ticks as the cards snap into the stack"
   },
@@ -705,17 +404,7 @@
     }
    ],
    "action": "One stray card flies off the stack and lands flat on SOURABH's face, covering it, his arms stopped mid-air in surprise; OLDBOY frozen behind",
-   "camera": {
-    "note": "A random stray card flies off the stack and slaps onto his face (4 frames). Hold 0.5 s: the puncture.",
-    "layers": [
-     {
-      "type": "pause",
-      "at": 38,
-      "icon": false,
-      "views": "4.7M views"
-     }
-    ]
-   },
+   "camera": "A random stray card flies off the stack and slaps onto his face (4 frames). Hold 0.5 s: the puncture.",
    "dialogue": [],
    "sound": "a flat paper slap, then half a second of silence"
   },
@@ -732,31 +421,7 @@
     }
    ],
    "action": "SOURABH peels the card off his face and reads it, his smug smile dropping into a flat, unimpressed face, eyebrows rising; OLDBOY frozen behind",
-   "camera": {
-    "note": "Insert the card face to camera for 1 s so we can read it: just one random comment, with its real like count.",
-    "layers": [
-     {
-      "type": "pause",
-      "at": 38,
-      "icon": false,
-      "views": "4.7M views"
-     },
-     {
-      "type": "cards",
-      "texts": [
-       "Main to pehle Saurabh ko 2 rapte maarti"
-      ],
-      "count": 1,
-      "seed": 2,
-      "area": [
-       10,
-       30,
-       45,
-       48
-      ]
-     }
-    ]
-   },
+   "camera": "Insert the card face to camera for 1 s so we can read it: just one random comment, with its real like count.",
    "dialogue": [],
    "sound": "a paper peel; the room tone stays dead"
   },
@@ -773,17 +438,7 @@
     }
    ],
    "action": "SOURABH, holding the card, slowly turns his head to look over his shoulder at OLDBOY frozen at the desk, an idea forming, a tiny sly smile at one corner of his mouth",
-   "camera": {
-    "note": "Still paused. Hold on the sly smile; the pause lifts on the cut to S1-08.",
-    "layers": [
-     {
-      "type": "pause",
-      "at": 38,
-      "icon": false,
-      "views": "4.7M views"
-     }
-    ]
-   },
+   "camera": "Still paused. Hold on the sly smile; the pause lifts on the cut to S1-08.",
    "dialogue": [],
    "sound": "silence, one slow creak of his turn"
   },
@@ -800,25 +455,7 @@
     }
    ],
    "action": "The pause lifts: SOURABH stands up out of the heap holding the card and turns to OLDBOY, who blinks back to life at the desk, hand back on the mouse, eyes on the monitor",
-   "camera": {
-    "note": "The pause lifts: tint, icon and bar fade out, the game audio snaps back, the old one unfreezes. He holds the card up beside the old one (0.6 s).",
-    "layers": [
-     {
-      "type": "cards",
-      "texts": [
-       "Main to pehle Saurabh ko 2 rapte maarti"
-      ],
-      "count": 1,
-      "seed": 2,
-      "area": [
-       35,
-       4,
-       65,
-       22
-      ]
-     }
-    ]
-   },
+   "camera": "The pause lifts: tint, icon and bar fade out, the game audio snaps back, the old one unfreezes. He holds the card up beside the old one (0.6 s).",
    "dialogue": [
     "OLDBOY [still in the game]: Kya? Mera match chal raha hai."
    ],
@@ -856,25 +493,7 @@
     }
    ],
    "action": "Medium shot: SOURABH on the left rolling up his t-shirt sleeve, jaw set, determined eyes on OLDBOY in the office chair on the right, who leans back away from him",
-   "camera": {
-    "note": "A reply card drops in under the first one (0.3 s). Then a speed-blur smear over both of them, the slap roll on sound only, stopping dead. (Slap counter removed: no sticker info.)",
-    "layers": [
-     {
-      "type": "cards",
-      "texts": [
-       "2 kam hai, 1000 chaante"
-      ],
-      "count": 1,
-      "seed": 4,
-      "area": [
-       35,
-       4,
-       65,
-       22
-      ]
-     }
-    ]
-   },
+   "camera": "A reply card drops in under the first one (0.3 s). Then a speed-blur smear over both of them, the slap roll on sound only, stopping dead. (Slap counter removed: no sticker info.)",
    "dialogue": [],
    "sound": "slap roll, faster and faster, stops dead on 1000"
   },
@@ -910,25 +529,7 @@
     }
    ],
    "action": "SOURABH stands beside the small wooden bedside table in the foreground, one hand on his chin, eyes down on the table, one eyebrow rising, a sly idea forming; OLDBOY dizzy in the office chair on the right",
-   "camera": {
-    "note": "A third card thuds in (0.2 s). He looks at the card, the side table, then us: three eye moves, 0.6 s each.",
-    "layers": [
-     {
-      "type": "cards",
-      "texts": [
-       "table phek ke maaro"
-      ],
-      "count": 1,
-      "seed": 9,
-      "area": [
-       35,
-       4,
-       65,
-       22
-      ]
-     }
-    ]
-   },
+   "camera": "A third card thuds in (0.2 s). He looks at the card, the side table, then us: three eye moves, 0.6 s each.",
    "dialogue": [],
    "sound": "card thud, then silence, 0.8 s hold"
   },
@@ -1078,25 +679,7 @@
     }
    ],
    "action": "Medium close-up: SOURABH alone, grinning, reaching one hand toward the camera, his near hand large and slightly cut by the frame edge, the room behind him smaller and softer",
-   "camera": {
-    "note": "He pulls the top comment card toward the lens: it grows from his hand to fill the frame (0.8 s), the cut goes into the comment section.",
-    "layers": [
-     {
-      "type": "cards",
-      "texts": [
-       "Main Sourabh nahi hu"
-      ],
-      "count": 1,
-      "seed": 1,
-      "area": [
-       40,
-       40,
-       70,
-       60
-      ]
-     }
-    ]
-   },
+   "camera": "He pulls the top comment card toward the lens: it grows from his hand to fill the frame (0.8 s), the cut goes into the comment section.",
    "dialogue": [
     "SOURABH [grin]: Chalo, ab tumhari baari."
    ],
@@ -1115,9 +698,7 @@
     }
    ],
    "action": "SOURABH's reaching hand fills the frame, fingers spread, about to grab the camera, his grin soft behind it",
-   "camera": {
-    "note": "The hand closes over the lens (4 frames) and the cut goes straight into the comment section."
-   },
+   "camera": "The hand closes over the lens (4 frames) and the cut goes straight into the comment section.",
    "dialogue": [],
    "sound": "a grab, paper rustle, straight into the comment section"
   },

@@ -53,3 +53,11 @@ ORCHESTRATOR
 - Old boards that keep pictures in other folders (`ekonte/`, `frames-ek/`) are not supported: none is local now. A
   new board follows the slot rule above.
 
+
+## Update 2026-11-15: picture folders (docs/plans/studio-ekonte-layout.md)
+
+New boards use `frames/` as above. An older board keeps its folder: any `img` path inside the board is a slot
+(`frames/`, `ekonte/`, `frames-ek/`), the frame id is the file name without `.png`, and Studio watches exactly the
+folders `konte.json` names (plus `frames/` if it exists). Write a picture into the folder its `img` names, by the same
+tmp + rename rule (`<folder>/.<frameId>.tmp.png`), with the optional `<frameId>.json` note in that same folder.
+A frame id must be unique across folders; a second panel naming the same id in another folder is shown as "no slot".

@@ -14,27 +14,40 @@ export function SelectionBar({ onApprove, onReject, onAll }) {
         <>
           <span className="w-24 text-sm font-semibold tabular">{n} selected</span>
           <Button size="sm" onClick={onApprove}>
-            Approve <Kbd className="border-0 bg-primary-foreground/20 text-primary-foreground">A</Kbd>
+            Approve all <Kbd className="border-0 bg-primary-foreground/20 text-primary-foreground">A</Kbd>
           </Button>
           <Button size="sm" variant="outline" onClick={onReject}>
             Reject with one reason <Kbd>R</Kbd>
           </Button>
+          <span className="text-sm text-muted-foreground">
+            Clear <Kbd>Esc</Kbd>
+          </span>
         </>
-      ) : (
-        <span className="text-sm text-muted-foreground">Click a picture, or move with J and K. A approves, R rejects, Enter opens it.</span>
-      )}
-      <div className="ml-auto flex items-center gap-2 text-sm">
-        <Button size="sm" variant="ghost" onClick={onAll}>
+      ) : null}
+      <div className="ml-auto flex items-center gap-4 text-[13px] text-muted-foreground">
+        <Key k="A">approve</Key>
+        <Key k="R">reject</Key>
+        <Key k="J K">move</Key>
+        <Key k="N">next to review</Key>
+        <Key k="X">select</Key>
+        <Key k="C">whole cut</Key>
+        <Key k="Enter">open</Key>
+        <Key k="U">undo</Key>
+        <Button size="sm" variant="ghost" onClick={onAll} className="hidden xl:inline-flex">
           Select all in view <Kbd>Cmd A</Kbd>
         </Button>
-        <span className="text-muted-foreground">
-          Clear <Kbd>Esc</Kbd>
-        </span>
-        <span className="text-muted-foreground">
-          Keys <Kbd>?</Kbd>
-        </span>
+        <Key k="?">all keys</Key>
       </div>
     </div>
+  );
+}
+
+function Key({ k, children }) {
+  return (
+    <span className="flex items-center gap-1 whitespace-nowrap">
+      <Kbd>{k}</Kbd>
+      {children}
+    </span>
   );
 }
 
@@ -47,7 +60,7 @@ export const Unplaced = memo(function Unplaced() {
     <section className="px-4 py-6 lg:px-6">
       <h2 className="m-0 text-sm font-semibold">Unplaced</h2>
       <p className="mt-1 mb-4 text-sm text-muted-foreground">In frames/ but not named by any panel in konte.json. Not counted.</p>
-      <div className="flex flex-wrap gap-4">
+      <div className="grid gap-4 [grid-template-columns:repeat(auto-fill,minmax(300px,1fr))]">
         {list.map((s) => (
           <FrameCard key={s.id} frame={s.id} panel={{ n: '', note: 'not in the sheet' }} cutId="" filter="all" inSnap />
         ))}

@@ -1,5 +1,5 @@
 import { createContext, memo, useContext } from 'react';
-import { Check } from 'lucide-react';
+import { Check, Maximize2 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { DEBUG, useFocused, useFrame, useSelected } from '@/lib/store.js';
 import { thumbUrl } from '@/lib/api.js';
@@ -39,15 +39,15 @@ export const FrameCard = memo(function FrameCard({ frame, panel, cutId, filter, 
   const focused = useFocused(frame);
   if (DEBUG && frame) window.__studio.renders[frame] = (window.__studio.renders[frame] || 0) + 1;
 
-  const width = ctx.width;
   const aspect = `${ctx.aspect[0]} / ${ctx.aspect[1]}`;
   if (!frame) {
     return (
-      <figure className="m-0 shrink-0" style={{ width }}>
+      <figure className="m-0 min-w-0">
         <div className="grid place-items-center rounded-md border-2 border-dashed text-sm text-muted-foreground" style={{ aspectRatio: aspect }}>
           No slot
         </div>
-        <Caption top={<span className="font-medium text-muted-foreground">Panel {panel.n}</span>} line2="No picture named in konte.json" note={panel.note} />
+        <Note n={panel.n} note={panel.note} />
+        <Status top={<span className="text-muted-foreground">No picture named in konte.json</span>} />
       </figure>
     );
   }
@@ -60,13 +60,7 @@ export const FrameCard = memo(function FrameCard({ frame, panel, cutId, filter, 
     st === 'rejected' ? `"${s.reason}"` : s?.redrawn && st === 'needs_approval' ? `was: "${s.redrawn.reason}"` : s?.changed ? `Approved v${s.changed.v} is kept` : '';
 
   return (
-    <figure
-      className={cn('m-0 shrink-0 transition-opacity', dimmed && 'opacity-35')}
-      style={{ width }}
-      data-frame={frame}
-      data-cut={cutId}
-      data-status={st}
-    >
+    <figure className={cn('m-0 min-w-0 transition-opacity', dimmed && 'opacity-35')} data-frame={frame} data-cut={cutId} data-status={st}>
       <div
         role="button"
         tabIndex={-1}
@@ -74,10 +68,10 @@ export const FrameCard = memo(function FrameCard({ frame, panel, cutId, filter, 
         onClick={(e) => ctx.actions.click(frame, e)}
         onDoubleClick={() => ctx.actions.open(frame)}
         className={cn(
-          'relative overflow-hidden rounded-md',
+          'group relative scroll-mt-[200px] overflow-hidden rounded-md',
           st === 'todo' ? 'border-2 border-dashed bg-transparent' : 'bg-mat',
-          focused && 'ring-2 ring-primary ring-offset-2 ring-offset-background',
-          selected && !focused && 'ring-2 ring-primary/60',
+          focused && 'outline-3 outline-offset-2 outline-primary',
+          selected && 'ring-4 ring-primary/50 ring-inset',
         )}
         style={{ aspectRatio: aspect }}
         data-box={frame}
@@ -94,8 +88,19 @@ export const FrameCard = memo(function FrameCard({ frame, panel, cutId, filter, 
           </span>
         )}
         {s?.changed && <span className="absolute inset-x-0 top-0 h-1 bg-warning" />}
+        {s?.v ? (
+          <button
+            type="button"
+            onClick={(e) => (e.stopPropagation(), ctx.actions.open(frame))}
+            className="absolute right-2 bottom-2 flex items-center gap-1 rounded-md bg-black/70 px-2 py-1 text-xs font-medium text-white opacity-80 hover:opacity-100"
+            aria-label={`Open ${frame}`}
+          >
+            <Maximize2 className="size-3" /> Open
+          </button>
+        ) : null}
       </div>
-      <Caption
+      <Note n={panel.n} note={panel.note} />
+      <Status
         top={
           <>
             <input
@@ -108,13 +113,14 @@ export const FrameCard = memo(function FrameCard({ frame, panel, cutId, filter, 
               className="size-3.5 accent-[var(--primary)]"
             />
             <span className="font-semibold">{frame}</span>
-            {s?.v ? <span className="text-muted-foreground tabular">v{s.v}</span> : null}
+            <span className="w-8 shrink-0 text-muted-foreground tabular">{s?.v ? `v${s.v}` : ''}</span>
+            <span className="flex min-w-0 items-center gap-1.5 truncate">
+              <span className={cn('size-2 shrink-0 rounded-full', s?.changed ? 'bg-warning' : STATUS[st].dot)} />
+              <span className="truncate">{statusLine(s)}</span>
+            </span>
             {tag && <span className={cn('rounded px-1.5 text-[10px] font-semibold tracking-wide', s.changed ? 'bg-warning-soft text-warning' : 'bg-accent text-accent-foreground')}>{tag}</span>}
           </>
         }
-        dot={s?.changed ? 'bg-warning' : STATUS[st].dot}
-        line2={statusLine(s)}
-        note={`${panel.n} ${panel.note}`.trim()}
         reason={reasonLine}
         reasonTone={st === 'rejected' ? 'text-danger' : 'text-muted-foreground'}
       />
@@ -122,21 +128,24 @@ export const FrameCard = memo(function FrameCard({ frame, panel, cutId, filter, 
   );
 });
 
-/** Four fixed lines: a card never changes height when its status changes (zero layout shift). */
-function Caption({ top, dot, line2, note, reason = '', reasonTone = '' }) {
+/** The panel's number and its note from konte.json (fixed text: it never changes height later). */
+function Note({ n, note }) {
   return (
-    <figcaption className="mt-2 grid h-[84px] grid-rows-4 text-[13px] leading-[21px]">
+    <div className="mt-2 flex gap-2 text-[13px] leading-[19px] text-muted-foreground">
+      <span className="grid size-5 shrink-0 place-items-center rounded-full bg-foreground text-[11px] font-semibold text-background">{n}</span>
+      <span className="min-w-0">{note}</span>
+    </div>
+  );
+}
+
+/** Two fixed lines: a card never changes height when its status changes (zero layout shift). */
+function Status({ top, reason = '', reasonTone = '' }) {
+  return (
+    <div className="mt-1 grid h-[42px] grid-rows-2 text-[13px] leading-[21px]">
       <div className="flex min-w-0 items-center gap-2 truncate">{top}</div>
-      <div className="flex min-w-0 items-center gap-2 truncate">
-        {dot && <span className={cn('size-2 shrink-0 rounded-full', dot)} />}
-        <span className="truncate">{line2}</span>
-      </div>
-      <div className="truncate text-muted-foreground" title={note}>
-        {note}
-      </div>
       <div className={cn('truncate', reasonTone)} title={reason}>
         {reason}
       </div>
-    </figcaption>
+    </div>
   );
 }
