@@ -29,6 +29,40 @@ Write this per scene at the top of the storyboard:
 4. **The one move and its motive:** a look, a voice from elsewhere, a reveal. No move without a motive. PROVEN
    (Sourabh 2026-10-12 "camera with a reason")
 
+## Lessons from a pro key animator (Aiden Guo, `docs/research/aiden-guo-ai-anime-2026-11-16.md`)
+
+- Place everyone first (floor plan, one early two-shot), then put cameras; a run of close-ups with no relation loses
+  the viewer; every cut needs a subject. GUESS (2YsMcM2tZTs 02:14)
+- Not 99% faces: poses, hands and inserts carry emotion; hiding the eyes can pull harder. GUESS (08:53) Sourabh asked
+  for inserts the same day (Thoda Waqt S1). PROVEN
+- Stunned = slow motion and muffled sound, then a fast cut as sound snaps back; anticipation shot before a payoff;
+  colour shift marks the turn (warm before, blue after). GUESS (06:57, 10:14, 10:50)
+
+## Camera and body lessons from Thoda Waqt Scene 1 (Sourabh scored v1 7.5-8; v2 approved, 2026-11-16)
+
+Worked plan: `projects/thoda-waqt-hi/board/S1-PLAN-v2.md` (what changed from v1 and why) and `konte-S1-v2.json`.
+- **Pictures that answer each other:** reuse one camera twice with ONE thing changed (feet: his step, her boots still;
+  behind his hand: it reaches, later it falls as she goes; high frame: umbrella leaves, later he kneels alone; far wide:
+  two at the gate, later him alone). Better than more tricks. PROVEN
+- **No fixed camera:** each section mixes wide, medium, close, ECU and INSERTS of small details (hands, feet, umbrella
+  handle, drips, puddle reflections); half the beats carried by hands and bodies, not faces. PROVEN (his note "camera
+  is fixed... close up, the hand, small small parts")
+- **A far wide that shows the surroundings** (the neighbourhood, the warm lamp as the brightest spot) opens and returns
+  once. PROVEN ("we do not have any wide camera from a little far")
+- **Body language for a hidden face:** her coldness = umbrella only over herself, body turned to the lane, one shrug,
+  leaves before his silence ends, never looks back; 2 or 3 quiet cues, not a villain. His = open empty hands, ONE half
+  step and one lifted hand. PROVEN
+- **The key line gets the plainest, steadiest close-up,** used once. Angles need a story reason; dropped: dutch tilt,
+  through-the-gate-bars (flips sides), silhouette (loses him). PROVEN
+- **A reverse shot needs its own background** (the other side of the street from the master map), never the house
+  behind the other person. PROVEN (S1-03h flipped twice)
+- **The last frame of a scene is designed for the next scene's match cut** (head position, size, angle in numbers),
+  drawn full size as its own frame. PROVEN
+- Sources: `docs/research/aiden-guo-ai-anime-2026-11-16.md` (place everyone first, not 99% faces, stunned slow-mo then
+  snap, anticipation, colour turn), `docs/research/inbetween-thirds-2026-11-16.md` (in-between spacing: halves vs
+  thirds), `docs/research/composition-from-reference-reels.md` (Do Thaliyan: depth layers, one warm source).
+
+## New people in the same place
 ## New people in the same place
 
 A hard cut to new faces reads as "another story started". PROVEN (Sourabh 2026-10-13, reel five S4). Instead:

@@ -61,3 +61,11 @@ Scene 2 the same way.
   "Ab mann badal gaya", knee splash, the drop on his hand. Then
 - ANIMATION: rain layers, the tear drop over S1-08da, push-ins per konte `motion`, in-betweens only where he names
   (knees giving, hand lift, hand fall) with timing charts.
+
+## Cinematography and the two YouTube lessons (where they live)
+
+- Aiden Guo (key animator, AI anime): `docs/research/aiden-guo-ai-anime-2026-11-16.md`; applied in S1 v2 (spatial
+  clarity first, inserts and poses over faces, the muffled stunned beat then a snap back, colder blue after she leaves).
+- In-betweening "thirds": `docs/research/inbetween-thirds-2026-11-16.md`; used in the animation step (timing chart per
+  move: knees giving, hand lift, hand fall).
+- Camera and body lessons of this scene: `reel-direction` skill, section "Camera and body lessons from Thoda Waqt".
