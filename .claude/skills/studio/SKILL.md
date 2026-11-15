@@ -20,7 +20,10 @@ Art agents draw straight into the board's slots. Studio shows and records. Soura
    BEFORE a batch: a frame overwritten twice while it is down loses the middle version.
 2. The board = the folder with `konte.json` (`projects/<project>/board/`). The director's cut sheet must give every
    panel `"img": "frames/<frameId>.png"` (`S1-03`, or `S1-03a`, `S1-03b` for several pictures in one cut). Ids are
-   never renamed once drawing starts: his verdicts point at them.
+   never renamed once drawing starts: his verdicts point at them. A board that has only a rough-board `cuts.json`
+   (one picture per cut): `node studio/tools/cuts-to-konte.mjs projects/<project>/board` writes its `konte.json`
+   (adds that one file, touches nothing else). Several pictures per cut: the director writes konte.json panels
+   directly (format at the top of `.claude/skills/rough-board/scripts/ekonte.py`).
 3. Add it: `curl -s -X POST -H 'Content-Type: application/json' -d '{"path":"projects/<project>/board"}'
    http://127.0.0.1:4747/api/boards` (or "Add board" in the page). Tell him the link and the board name.
 

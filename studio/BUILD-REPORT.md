@@ -155,3 +155,15 @@ Screenshots: `fixtures/shots/phase4-redrawn.png`, `phase4-hold-box.png`, `phase4
   the brief says the orchestrator writes the studio skill.
 - Hold changes restarted nothing on 4747/4748; the build in `dist/` was refreshed (the page on 4747 picks up the Hold
   UI on reload; its server reloads itself under `node --watch`).
+
+## Orchestrator checks after phase 4 (2026-11-15)
+
+- **Hold race fixed** (`web/src/App.jsx`): `test-phase4` failed 6 of 47 on a rerun: an `H` pressed right after holding
+  saw the old state (the server had not answered yet) and opened the box again instead of releasing. The page now
+  sets the hold state at once (rolled back if the server refuses). After: 47/47 twice; clickthrough 27/27; phase 3 56/56.
+- **Flake seen once:** "writes went through .<id>.tmp.png" counted 9 of 10 tmp names in a 0.8 s fake burst (the
+  watcher can miss a tmp name that lives a few ms); the two reruns passed. The check is about observation, not the write.
+- **`codex_image.py`** now refuses a filled slot BEFORE the Codex call (no quota spent): checked, 0 s. One real image
+  (not `--fake`) made after the phase 4 changes: 1254x1254 PNG and its jsonl line written, 30 s.
+- **Wait loop in the orchestrator's harness:** a background `cli.mjs wait` stayed blocked through two rejects and woke
+  with exactly those 2 frames when Send was pressed; `cli.mjs rejects` printed the work list.

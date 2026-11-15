@@ -93,6 +93,8 @@ python3 scripts/eleven_dialogue.py projects/<reel>/script-hi.txt projects/<reel>
   beats (establishing heat, a "trapped" look left and right, a frozen reaction); the ART LIST in
   grids of four; the SOUND LIST. Then a critic applies fixes (buildable from still panels?).
 - Silent beats become `# HOLD` / `# LEAD` lines and a re-split: no re-recording.
+- **Showing the board frames to Sourabh: Studio** (load the `studio` skill): konte.json slots, drawers write into
+  them, he approves and rejects live on localhost:4747, his rounds reach the art agent through the wait loop.
 
 ### 6. Art (ChatGPT image, the art chat in `brand/characters/README.md`)
 - **REQUIRED:** every art agent loads the `reel-art` skill (`.claude/skills/reel-art/SKILL.md`) before its first image, and every art brief says so.
