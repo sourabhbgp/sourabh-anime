@@ -16,6 +16,17 @@ function readState() {
   }
 }
 
+/**
+ * The project's name: one board gives its title; two or more give the title they share ("Thoda Waqt" for boards
+ * "Thoda Waqt" and "Thoda Waqt: character options"), else the folder name.
+ */
+export function projectName(boards, folder) {
+  if (boards.length === 1) return boards[0].title || folder;
+  const titles = boards.map((b) => b.title || '');
+  const base = titles.filter(Boolean).sort((a, b) => a.length - b.length)[0];
+  return base && titles.every((t) => t === base || t.startsWith(`${base}: `)) ? base : folder;
+}
+
 export class Registry {
   constructor() {
     this.state = readState();
@@ -91,8 +102,7 @@ export class Registry {
     if (!cur) return { project: null, current: null, boards: [] };
     const p = this.projectOf(cur);
     const boards = this.list().filter((x) => this.projectOf(this.boards.get(x.id)).key === p.key);
-    const name = boards.length === 1 ? boards[0].title || p.folder : p.folder;
-    return { project: { key: p.key, name, folder: p.folder }, current: cur.id, boards };
+    return { project: { key: p.key, name: projectName(boards, p.folder), folder: p.folder }, current: cur.id, boards };
   }
 
   list() {
