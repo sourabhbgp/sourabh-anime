@@ -428,11 +428,6 @@ export function App() {
                 setActiveScene(sc.name);
                 document.getElementById(`cut-${sc.first}`)?.scrollIntoView({ block: 'start', behavior: 'smooth' });
               }}
-              onCut={(id) => {
-                const first = cuts.find((c) => c.id === id)?.panels.find((p) => p.frame)?.frame;
-                if (first) move(first);
-                else document.getElementById(`cut-${id}`)?.scrollIntoView({ block: 'start', behavior: 'smooth' });
-              }}
               story={!!board.story}
               onStory={() => api.story(current).then((r) => setStory(r.text || 'The story file could not be read.'))}
               autoSend={!!board.settings?.autoSend}
@@ -505,7 +500,7 @@ export function App() {
           open(id);
         }}
       />
-      <Toaster position="top-right" offset={{ top: 220 }} />
+      <Toaster position="bottom-left" offset={{ bottom: 72, left: 24 }} />
     </BoardCtx.Provider>
   );
 }

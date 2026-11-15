@@ -102,6 +102,7 @@ export const getSelected = () => selected;
 export function setSelected(next) {
   const before = selected;
   selected = new Set(next);
+  if (DEBUG) window.__studio.selected = [...selected];
   for (const id of before) if (!selected.has(id)) ping(selSubs, id);
   for (const id of selected) if (!before.has(id)) ping(selSubs, id);
   setGlobal({ selCount: selected.size });
@@ -127,6 +128,7 @@ export function setFocused(id) {
   if (id === focused) return;
   const before = focused;
   focused = id;
+  if (DEBUG) window.__studio.focused = id;
   ping(focusSubs, before);
   ping(focusSubs, id);
 }

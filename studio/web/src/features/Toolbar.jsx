@@ -1,17 +1,15 @@
-import { memo, useMemo } from 'react';
 import { BookOpen, Lock, Send } from 'lucide-react';
 import { cn } from '@/lib/utils';
-import { parseCutState, useCutState, useGlobal } from '@/lib/store.js';
+import { useGlobal } from '@/lib/store.js';
 import { Button } from '@/components/ui/button';
 import { Switch } from '@/components/ui/switch';
 import { Kbd } from '@/components/ui/kbd';
 import { FILTERS } from './FrameCard.jsx';
-import { cutSummary } from './CutRow.jsx';
 
 const COUNT_KEY = { needs: 'needs_approval', approved: 'approved', rejected: 'rejected', all: 'total' };
 
-/** Filters with counts, Send, Lock; then the scenes with a strip of cut chips. Fixed height: nothing below moves. */
-export function Toolbar({ filter, onFilter, newPill, scenes, activeScene, onScene, onCut, story, onStory, autoSend, onAutoSend, onSend, onLock }) {
+/** Filters with counts, Send, Lock; then the scenes. Fixed height: nothing below moves. */
+export function Toolbar({ filter, onFilter, newPill, scenes, activeScene, onScene, story, onStory, autoSend, onAutoSend, onSend, onLock }) {
   const g = useGlobal();
   const c = g.counts || {};
   const active = scenes.find((s) => s.name === activeScene) || scenes[0];
@@ -71,30 +69,11 @@ export function Toolbar({ filter, onFilter, newPill, scenes, activeScene, onScen
             {s.name}
           </button>
         ))}
-        <span className="mx-2 h-5 w-px shrink-0 bg-border" />
-        <div className="flex min-w-0 flex-1 gap-1 overflow-x-auto py-1">
-          {active?.cuts.map((cut) => (
-            <CutChip key={cut.id} cut={cut} onClick={() => onCut(cut.id)} />
-          ))}
-        </div>
-        <span className="ml-3 hidden shrink-0 text-xs text-muted-foreground 2xl:inline">
+        <span className="flex-1" />
+        <span className="ml-3 hidden shrink-0 text-xs text-muted-foreground xl:inline">
           <span className="text-[#e5484d]">red box</span> start frame, <span className="text-[#2f80ed]">blue box</span> end frame, arrow = movement
         </span>
       </div>
     </div>
   );
 }
-
-const CHIP = { ok: 'border-b-success', danger: 'border-b-danger', info: 'border-b-primary', none: 'border-b-transparent' };
-
-/** One cut in the strip: id and seconds, underlined by its review state. Click to jump. */
-const CutChip = memo(function CutChip({ cut, onClick }) {
-  const ids = useMemo(() => [...new Set(cut.panels.map((p) => p.frame).filter(Boolean))], [cut]);
-  const s = cutSummary(parseCutState(useCutState(ids)), ids.length);
-  return (
-    <button onClick={onClick} title={`${cut.id}: ${s.text}`} className={cn('flex shrink-0 flex-col items-center rounded-md border border-b-[3px] bg-card px-2 py-0.5 leading-tight hover:bg-chip', CHIP[s.tone])}>
-      <span className="text-xs font-semibold">{cut.id}</span>
-      <span className="text-[10px] text-muted-foreground tabular">{cut.secs.toFixed(1)} s</span>
-    </button>
-  );
-});

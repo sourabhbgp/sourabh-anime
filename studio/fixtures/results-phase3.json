@@ -1,0 +1,276 @@
+{
+ "bulk": {
+  "posts": 1,
+  "lines": 30,
+  "counts": {
+   "todo": 50,
+   "needs_approval": 20,
+   "approved": 30,
+   "rejected": 0,
+   "total": 100,
+   "drawn": 50,
+   "unsent": 0,
+   "unplaced": 0
+  },
+  "cls": 0,
+  "boxDeltaPx": 0,
+  "scroll": [
+   17280,
+   18208
+  ]
+ },
+ "pass": {
+  "frames": 50,
+  "avgMs": 42,
+  "maxMs": 604,
+  "counts": {
+   "todo": 50,
+   "needs_approval": 0,
+   "approved": 45,
+   "rejected": 5,
+   "total": 100,
+   "drawn": 50,
+   "unsent": 5,
+   "unplaced": 0
+  },
+  "reasons": [
+   "eyes look right; must look left at him",
+   "eyes look right; must look left at him",
+   "eyes look right; must look left at him",
+   "eyes look right; must look left at him",
+   "eyes look right; must look left at him"
+  ]
+ },
+ "keys": {
+  "start": true,
+  "j": true,
+  "right": true,
+  "k": true,
+  "up": true,
+  "end": true,
+  "home": true,
+  "x": true,
+  "space": true,
+  "c": true,
+  "esc": true,
+  "shiftJ": true,
+  "cmdA": true,
+  "n": true,
+  "enter": true,
+  "detailJ": true,
+  "detailA": true,
+  "u": true,
+  "detailEsc": true,
+  "cmdZ": true,
+  "f2": true,
+  "f1": true,
+  "help": true,
+  "rejectSelection": true,
+  "s": true,
+  "v": true,
+  "escBox": true,
+  "dot": true
+ },
+ "results": [
+  {
+   "name": "shift-click selects a range of 30",
+   "ok": true,
+   "detail": "30 selected"
+  },
+  {
+   "name": "A on 30 selected: one request",
+   "ok": true,
+   "detail": "1 POST /verdicts"
+  },
+  {
+   "name": "30 history lines in events.jsonl",
+   "ok": true,
+   "detail": "30"
+  },
+  {
+   "name": "counts right after bulk approve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "nothing jumps: CLS 0 and no box moved",
+   "ok": true,
+   "detail": "CLS 0, max 0.00 px"
+  },
+  {
+   "name": "focus moved to the next frame that needs approval",
+   "ok": true,
+   "detail": "S2-03a"
+  },
+  {
+   "name": "selection cleared after the verdict",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Needs my approval opens with 50 frames, focus on the first",
+   "ok": true,
+   "detail": "50, focus S1-01a"
+  },
+  {
+   "name": "keyboard pass over 50 frames: 45 approved, 5 rejected, none left",
+   "ok": true,
+   "detail": "{\"todo\":50,\"needs_approval\":0,\"approved\":45,\"rejected\":5,\"total\":100,\"drawn\":50,\"unsent\":5,\"unplaced\":0}"
+  },
+  {
+   "name": "each key moves on to the next frame well under 1 s",
+   "ok": true,
+   "detail": "average 42 ms, max 604 ms from key to next frame focused"
+  },
+  {
+   "name": "a repeated reason is two keys (R, 1)",
+   "ok": true,
+   "detail": "typed, R 1, R 1, R 1, R 1"
+  },
+  {
+   "name": "filter rows do not move while judging",
+   "ok": true,
+   "detail": "max 0.00 px"
+  },
+  {
+   "name": "key start",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key j",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key right",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key k",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key up",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key end",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key home",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key x",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key space",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key c",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key esc",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key shiftJ",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key cmdA",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key n",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key enter",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key detailJ",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key detailA",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key u",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key detailEsc",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key cmdZ",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key f2",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key f1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key help",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key rejectSelection",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key s",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key v",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key escBox",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "key dot",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}
