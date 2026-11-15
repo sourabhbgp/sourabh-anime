@@ -56,12 +56,17 @@ export function TopBar(p) {
       <div className="flex-1" />
 
       {p.hasBoard && g.live !== 'live' && <span className="text-[13px] text-warning">Reconnecting</span>}
+      {p.hasBoard && g.hold?.hold && (
+        <button className="rounded px-2 py-1 text-[13px] font-medium text-warning hover:bg-chip" onClick={p.onHold} title={g.hold.note ? `${g.hold.note}. Click or H releases` : 'Click or H releases'} data-held>
+          Drawing held
+        </button>
+      )}
       {p.elsewhere && (
         <button className="max-w-[260px] truncate text-[13px] text-muted-foreground underline-offset-2 hover:text-foreground hover:underline" onClick={() => p.onSwitch(p.elsewhere.id)} data-elsewhere title="Switch to that board">
           {p.elsewhere.title}: {p.elsewhere.n} new
         </button>
       )}
-      {p.hasBoard && <Drawing agents={g.agents} />}
+      {p.hasBoard && <Drawing agents={g.agents} held={!!g.hold?.hold} onHold={p.onHold} />}
       {p.hasBoard && <NewPill filter={p.filter} snap={p.snap} onRefresh={p.onRefresh} />}
       {p.hasBoard && c.unsent > 0 && (
         <Button size="sm" className="h-7" onClick={p.onSend} data-send>
@@ -91,6 +96,7 @@ export function TopBar(p) {
               Send each reject at once
               <Switch className="ml-auto" checked={p.autoSend} aria-label="Send each reject at once" />
             </DropdownMenuItem>
+            <Row label={g.hold?.hold ? 'Release drawing' : 'Hold drawing'} k="H" on={g.hold?.hold} onSelect={p.onHold} data-menu-hold />
             <DropdownMenuItem disabled={!g.canLock || g.locked} onSelect={p.onLock}>
               <span className="flex flex-col">
                 Lock storyboard
@@ -192,9 +198,9 @@ function boardLine(b) {
   return `${folder}, ${n} ${n === 1 ? 'frame' : 'frames'}${b.locked ? ', locked' : `, ${b.counts.needs_approval} to review`}`;
 }
 
-function Row({ label, k, on, onSelect }) {
+function Row({ label, k, on, onSelect, ...rest }) {
   return (
-    <DropdownMenuItem onSelect={onSelect}>
+    <DropdownMenuItem onSelect={onSelect} {...rest}>
       <span className="w-4">{on && <Check className="size-3.5" />}</span>
       {label}
       {k && <Kbd className="ml-auto">{k}</Kbd>}
@@ -203,7 +209,7 @@ function Row({ label, k, on, onSelect }) {
 }
 
 /** "2 drawing" while an agent reported in the last 2 minutes; a click lists them. */
-function Drawing({ agents = [] }) {
+function Drawing({ agents = [], held, onHold }) {
   const [now, setNow] = useState(Date.now());
   useEffect(() => {
     const t = setInterval(() => setNow(Date.now()), 10000);
@@ -228,6 +234,11 @@ function Drawing({ agents = [] }) {
             <span className="text-muted-foreground">({ago(a.at)})</span>
           </div>
         ))}
+        <DropdownMenuSeparator />
+        <DropdownMenuItem onSelect={onHold} data-agents-hold>
+          {held ? 'Release drawing' : 'Hold drawing'}
+          <Kbd className="ml-auto">H</Kbd>
+        </DropdownMenuItem>
       </DropdownMenuContent>
     </DropdownMenu>
   );

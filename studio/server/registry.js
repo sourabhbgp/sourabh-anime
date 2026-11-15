@@ -118,6 +118,7 @@ export class Registry {
         title: b.konte.title,
         counts: b.counts(),
         locked: b.locked(),
+        held: b.hold.hold,
         test: b.rel.startsWith('studio/fixtures/') || path.isAbsolute(b.rel),
         lastActivity: Math.max(lastEvent, lastAgent) || null,
         drawingNow: b.agents.some((a) => now - (Date.parse(a.at) || 0) < 120000),

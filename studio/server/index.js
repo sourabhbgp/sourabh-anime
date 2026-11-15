@@ -80,6 +80,12 @@ app.post('/api/boards/:id/send', (req, res) => {
   if (b) res.json({ round: b.sendRound(), counts: b.counts() });
 });
 
+// Hold drawing: {hold: true, note} or {hold: false}. Writes BOARD/studio/hold.json, which drawers read.
+app.post('/api/boards/:id/hold', (req, res) => {
+  const b = board(req, res);
+  if (b) res.json({ hold: b.setHold(req.body?.hold === true, req.body?.note) });
+});
+
 app.post('/api/boards/:id/lock', (req, res) => {
   const b = board(req, res);
   if (!b) return;

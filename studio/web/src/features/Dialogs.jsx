@@ -63,6 +63,7 @@ const KEYS = [
       ['R', 'Reject: type the reason, Enter. 1 to 9 pick a recent reason'],
       ['U or Cmd Z', 'Undo the last verdict'],
       ['S', 'Send rejects to agents'],
+      ['H', 'Hold drawing (type why, Enter); again releases'],
     ],
   ],
   [

@@ -57,8 +57,28 @@ agent writes BOARD/frames/S1-03b.png (tmp + rename, or in place)
   again"). The latest verdict on a version wins, which is how undo works (`cleared` puts it back to needs
   approval). Rejects are saved at once and go to agents as a round when Send is pressed (or at once with the
   switch); a round writes `rejects.json`.
-- **Not built yet** (phase 4 and 5): Hold, `cli.mjs wait`, `prune`, `codex_image.py` reading Hold. The Lock
-  button exists (on only when every frame is drawn and approved).
+- **Hold** (`H`, a one-line note, Enter): writes `BOARD/studio/hold.json` and one `hold` line in the history; the top
+  bar shows `Drawing held` (amber, click or `H` releases); also in the menu and the agents popover. Studio watches
+  hold.json, so `cli.mjs hold` from a terminal shows up in the page the same way.
+- **Lock** exists (on only when every frame is drawn and approved). Phase 5 (the step rail) is not built.
+
+## The agent loop (phase 4): `cli.mjs` and `codex_image.py --board`
+
+```
+node studio/cli.mjs wait BOARD [--timeout S] [--since ROUND]   one JSON line: round | hold | all_approved | timeout
+node studio/cli.mjs rejects BOARD          the fixer's work list, readable
+node studio/cli.mjs status BOARD           one line of counts
+node studio/cli.mjs hold BOARD "note"   /   release BOARD
+node studio/cli.mjs agent BOARD <name> "<doing>"
+node studio/cli.mjs prune BOARD [--yes]    reel close: old versions, derived files, thumbnails (locked boards)
+python3 scripts/codex_image.py --board BOARD --jobs jobs.json [--fake]
+```
+
+`cli.mjs` reads and writes plain files under `BOARD/studio/` (no server needed, no npm packages). `wait` uses
+fs.watch on that folder and remembers what it reported in `BOARD/studio/.wait-state`, so it also works when started
+after the event. `codex_image.py --board` checks Hold before each job (exit 3 when held), writes by tmp + rename,
+writes the note and its agent status, and may overwrite a frame in `rejects.json` without `--force`. The whole loop
+with commands is in `CONTRACT.md` (update "the agent loop"); a fixer agent needs only that file.
 
 ## Tests
 
@@ -76,10 +96,18 @@ node studio/tools/test-phase2.mjs          # verdicts, rounds, filters, restart,
 node studio/tools/test-phase3.mjs          # bulk, keyboard pass, every key
 node studio/tools/test-review-fit.mjs      # every fixture cut fits Review at 1440 x 813, Down visits every cut
 node studio/tools/test-clickthrough.mjs    # sheet edits, agents, switcher, Lock, size control, server down
+node studio/tools/test-phase4.mjs         # agent loop: codex_image --fake --board, wait, fixer, Hold (page + cli), prune
+node studio/tools/agent-check.mjs          # a real agent: sets up fixtures/fixer, then start one in a herdr pane (below)
 node studio/tools/test-big.mjs             # 1000 slots: pictures in the page, memory, scroll, burst (make-fixtures big first)
 node studio/tools/rss.mjs do-thaliyan      # server memory with a board
 node studio/tools/look.mjs do-thaliyan --cuts S1-01,S1-02   # screenshots in fixtures/shots/
 ```
+
+`agent-check.mjs` rebuilds `fixtures/fixer/board`, draws it with `codex_image.py --fake`, rejects and sends 2, prints
+READY and waits (up to `--minutes`, default 20) while you start ONE agent in a herdr pane
+(`herdr agent start t-fixer --kind claude --pane <id> -- --model sonnet --settings '{"advisorModel":""}'`) and prompt
+it only "follow studio/CONTRACT.md; fix the rejects of board studio/fixtures/fixer/board with codex_image.py --fake".
+Then it checks the result. `make-fixtures.mjs loop fixer` builds the two 10-slot boards (only when named).
 
 `burst.mjs` and `redraw.mjs` also run alone against any board COPY: `--mode atomic|cp|chunks|stall`.
 Careful: `make-fixtures.mjs <name>` deletes and rebuilds that fixture folder, including any `board/studio/` history a

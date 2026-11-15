@@ -61,3 +61,58 @@ New boards use `frames/` as above. An older board keeps its folder: any `img` pa
 folders `konte.json` names (plus `frames/` if it exists). Write a picture into the folder its `img` names, by the same
 tmp + rename rule (`<folder>/.<frameId>.tmp.png`), with the optional `<frameId>.json` note in that same folder.
 A frame id must be unique across folders; a second panel naming the same id in another folder is shown as "no slot".
+
+
+## Update 2026-11-15: the agent loop (phase 4)
+
+All of this works with or without a Studio server running: it is plain files under `BOARD/studio/`.
+
+### `node studio/cli.mjs`
+
+```
+wait BOARD [--timeout S] [--since ROUND]   Blocks (fs.watch on BOARD/studio/, no polling). Prints ONE line, exits 0:
+    {"event":"round","round":3,"frames":["S1-03b","S1-07"],"rejects":"BOARD/studio/rejects.json"}
+    {"event":"hold","hold":true,"note":"wrong saree colour"}        (also {"event":"hold","hold":false,...})
+    {"event":"all_approved"}          {"event":"timeout"}
+  What it reported is kept in BOARD/studio/.wait-state, so a wait started after the event still returns it,
+  and the next wait does not repeat it. --since ROUND reports rejects of rounds after ROUND (0 = all waiting).
+  Order when several are true: hold, then round, then all_approved.
+rejects BOARD                  The work list, readable: frame, version, round, reason, the file to redraw, the old version.
+                               Starts with "Drawing is HELD" while held.
+status BOARD                   One line: slots, to draw, to review, approved, rejected (sent, not sent), HELD, locked.
+hold BOARD "note"              Hold drawing. Writes BOARD/studio/hold.json, the same file the Hold button writes.
+release BOARD                  Release it.
+agent BOARD <name> "<doing>"   Writes BOARD/studio/agents/<name>.json (use this, never hand-written JSON).
+prune BOARD [--yes] [--force]  Lists old versions, derived files, thumbnails, leftover tmp files; --yes deletes them
+                               (a locked board only, unless --force). Keeps every picture folder and events.jsonl.
+```
+
+The orchestrator runs `wait` in the background and is woken by its one line: a round means brief the fixer
+(`rejects BOARD` gives the text), a hold means tell the drawers to stop, all_approved means the step can be locked.
+
+### `scripts/codex_image.py --board BOARD`
+
+- `--board BOARD` (or `"board"` in the job file, top level or in `defaults`) makes the job runner a Studio drawer:
+  - **Hold:** before starting EACH job it reads `BOARD/studio/hold.json`. While held no new job starts (running ones
+    finish), the log ends with `held: N jobs not started: <ids>`, and the **exit code is 3**.
+  - **Writes:** every output is written as `.<name>.tmp.png` in the same folder, then renamed (with or without
+    `--board`). For an `out` in `BOARD/frames/`, the note `frames/<id>.json`
+    (`{"by":"codex_image","note":<job "note">,"source":"Codex image_gen"}`) is written before the png.
+  - **Status:** `BOARD/studio/agents/codex_image.json` says what it is drawing, then `finished N of M` or `held: ...`.
+  - **Overwrite:** an existing file still needs `--force`, EXCEPT a frame listed in `rejects.json` (that is the redraw).
+- `--dry-run` shows the hold check and, per job, its slot and whether it is empty, a reject, or needs `--force`.
+- `--fake` is for tests only: no Codex call, no quota; a placeholder picture with the job id is drawn instead.
+- Exit codes: 0 all done, 1 a job failed (or was refused: exists without `--force`), 3 held.
+
+### Fixing rejects (what a fixer agent does)
+
+1. `node studio/cli.mjs rejects BOARD`. Nothing listed: stop. "Drawing is HELD": stop and say so.
+2. `node studio/cli.mjs agent BOARD <your-name> "fixing S1-03b S1-07"`.
+3. One job per reject: `id` = the frame id, `out` = the redraw path it printed, `prompt` = the picture as it should be
+   (fix exactly what the reason says; keep everything else), `note` = one line on what changed. Refs as your brief
+   says (the old version is one useful ref). Put the jobs in a file OUTSIDE the picture folders, for example
+   `BOARD/jobs-fix-r3.json` with `"board": "BOARD"` at the top, and run
+   `python3 scripts/codex_image.py --jobs BOARD/jobs-fix-r3.json` (no `--force`: rejects may be overwritten).
+   Exit 3 = held: stop. Exit 1 = read the FAILED lines.
+4. `node studio/cli.mjs rejects BOARD` again: a frame leaves the list once Studio (running) has read its new picture.
+5. `node studio/cli.mjs agent BOARD <your-name> "done: fixed S1-03b S1-07"`. Never touch a frame not in the list.

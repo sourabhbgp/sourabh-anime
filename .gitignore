@@ -209,3 +209,8 @@ projects/*/*/studio/hold.json
 projects/*/*/studio/agents/
 projects/*/*/studio/versions/
 studio/fixtures/results-*.json
+# Studio agent-loop fixtures (phase 4): only konte.json is tracked; jobs, logs and notes agents write are not
+studio/fixtures/loop/board/*
+!studio/fixtures/loop/board/konte.json
+studio/fixtures/fixer/board/*
+!studio/fixtures/fixer/board/konte.json

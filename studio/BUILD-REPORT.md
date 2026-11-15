@@ -102,3 +102,56 @@ The live server on 4747 belongs to the orchestrator's pane (node --watch plus Vi
 did not start my own there) and its `dist/` is current. It has the intro-opening, big and synth fixture boards added;
 `make-fixtures.mjs` would wipe their `board/studio/` history, so it was not re-run on those after they were added.
 No test server, test Chrome or scratch board copy is left.
+
+## Phase 4: the agent loop (docs/plans/studio-phase4-brief.md)
+
+### Built
+
+- **`node studio/cli.mjs`** (plain file reads and writes, no server, no npm packages): `wait` (fs.watch on
+  `BOARD/studio/`, one JSON line: `round` with its frames and the rejects path, `hold` with its note, `all_approved`,
+  `timeout`; what it reported is kept in `BOARD/studio/.wait-state`, so a wait started after the event still returns it
+  and the next one never repeats it; `--since ROUND` overrides; order when several are true: hold, round,
+  all_approved), `rejects` (readable work list, says HELD first when held), `status` (one line), `hold` / `release`
+  (the same `hold.json` the page writes), `agent` (`studio/agents/<name>.json` with local time), `prune` (lists;
+  `--yes` deletes only on a locked board unless `--force`; keeps every picture folder and `events.jsonl`).
+- **Server:** `hold.json` is read at start and watched; the page's Hold (`POST /api/boards/:id/hold`) and a CLI write
+  both become ONE `hold` line in `events.jsonl` (by `sourabh` or `cli`) and one SSE `hold` message; the hello message
+  and the board snapshot carry the hold, so a reconnecting page is right.
+- **Page:** `H` opens a one-line note box (Enter holds, Esc cancels; `H` again releases); `Drawing held` (amber) in the
+  top bar's relevant zone, its note in the tooltip, click releases; menu row `Hold drawing H` / `Release drawing H`;
+  `Hold drawing` at the bottom of the agents popover; the message slot says `Drawing held. Running pictures finish, no
+  new one starts. H releases`; `H` in the key sheet.
+- **`scripts/codex_image.py`:** `--board BOARD` (or `"board"` in the job file, top level or in defaults): Hold read
+  before each job (no new job, running ones finish, `held: N jobs not started: <ids>`, exit 3); every output written as
+  `.<name>.tmp.png` then renamed (also without `--board`); for an `out` in `BOARD/frames/` the note
+  `frames/<id>.json` before the png and `studio/agents/codex_image.json` (`drawing S1-03b (3 of 10)`, then `finished`
+  or `held`); a frame in `rejects.json` may be overwritten without `--force`; `--dry-run` prints the hold check and
+  each job's slot (empty, reject, needs `--force`); `--fake` (tests: a placeholder picture with the id, no Codex call,
+  `CODEX_IMAGE_FAKE_SECS`, default 0.5). Everything else unchanged.
+- **Fixtures:** `make-fixtures.mjs loop fixer` (10 slots, 6 cuts each; only when named). `.gitignore`: only their
+  konte.json is tracked.
+- **Docs:** `CONTRACT.md` update section (cli commands, `--board`, exit codes, a 5-step fixer recipe); README.
+
+### Tests (all on fixture copies or `studio/fixtures/fixer`, port 4757, background Chrome per the ui-testing skill)
+
+| Test | Result | Measured |
+|---|---|---|
+| `test-phase4.mjs` | 47 / 47 | dry-run shows the hold check and all 10 slots, writes nothing. `codex_image.py --fake --board` draws all 10 in 0.8 s (exit 0): 10 `.<id>.tmp.png` names seen then renamed, 0 half reads in Studio (retries 0, badDecode 0), each version `by codex_image`, its note, `source Codex image_gen`; notes deleted on ingest; agent file `finished 10 of 10`. `wait` blocks through approvals and unsent rejects, wakes 210 ms after Send with exactly the 2 frames (round 1); a wait started after (`--since 0`) returns in 39 ms; the next wait times out (no repeat). `rejects` and `status` text right. An approved frame without `--force`: exit 1, still v1. The fake fixer's 2 jobs overwrite the rejects without `--force`; Studio: v2, to review, redrawn with the old reason; rejects.json empty; the page's To review shows exactly the 2 with `was: <reason>`. Hold: H + note + Enter writes hold.json and wakes `wait` with the note; `Drawing held` amber; a job run while held starts nothing, exit 3; click releases (wait wakes, hold false); `cli hold` shows in the page with its note; menu row `Release drawing H`; agents popover Hold opens the box with focus in it; H releases; Esc holds nothing; 6 hold changes = 6 history lines (page and cli). Approving the 2 in the page: `wait` says `all_approved`, once. `prune --yes` refused while not locked; after Lock it lists 12 version files, status, rejects, agents, thumbnails, then leaves `studio/events.jsonl` only, frames untouched. **Hold during a 10-job run** (2 at once, 1.5 s each, `cli hold` when the 2nd job starts): exit 3, 2 started, 2 finished, 2 pictures, 8 not started and listed, agent status `held: 8 jobs not started`, Studio shows the hold and exactly 2 pictures |
+| `agent-check.mjs` (a real agent) | 7 / 7 | One Sonnet agent in a herdr pane, advisor off (`--settings '{"advisorModel":""}'`), prompted only "follow studio/CONTRACT.md; fix the rejects of board studio/fixtures/fixer/board with codex_image.py --fake". It fixed both rejects in 0.47 min: both v2 and redrawn with the old reasons, no other frame touched, rejects.json empty, notes `eyes now look out of the window` / `steel glass moved to her right hand`, its own status `done: fixed S1-01b S1-04b`, used the old versions as refs, jobs file in the board folder (outside frames/), nothing written outside the fixture board. Pane closed after |
+| Earlier suites, rerun on this build | all pass | ingest 29/29, phase 1 16/16, phase 2 16/16, phase 3 56/56, review-fit 6/6, clickthrough 27/27. `npm run check` clean. test-big not rerun (no change on that path) |
+
+Screenshots: `fixtures/shots/phase4-redrawn.png`, `phase4-hold-box.png`, `phase4-held.png`, `phase4-agents-hold.png`.
+
+### Decisions and notes
+
+- `wait` reads `rejects.json` (not only the round line in `events.jsonl`), so it never wakes before the work list it
+  points at is written. A round whose rejects were all redrawn before anyone waited is not reported (nothing to do).
+- On a first wait (no `.wait-state`) a board that is held now reports `hold` at once; not held reports nothing.
+- `all_approved` fires on the change to all approved, once; a frame that reopens arms it again.
+- `prune --yes` needs a locked board (or `--force`): pruning an open board would delete the versions the page shows.
+- `codex_image.py` still checks "exists, use --force" AFTER the Codex call, as before (kept as is per the brief; it
+  costs quota when a job targets a filled slot by mistake; checking before the call would be a small later change).
+- The plan's phase 4 row also names "rough-board skill points at the contract; live.py pages retired": not done here,
+  the brief says the orchestrator writes the studio skill.
+- Hold changes restarted nothing on 4747/4748; the build in `dist/` was refreshed (the page on 4747 picks up the Hold
+  UI on reload; its server reloads itself under `node --watch`).

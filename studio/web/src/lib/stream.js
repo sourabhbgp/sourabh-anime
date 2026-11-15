@@ -15,7 +15,7 @@ export function openStream(boardId, { since, konteRev, onReload }) {
     es.addEventListener('open', () => setGlobal({ live: 'live' }));
     es.addEventListener('hello', (e) => {
       const h = JSON.parse(e.data);
-      setGlobal({ live: 'live', agents: h.agents });
+      setGlobal({ live: 'live', agents: h.agents, ...(h.hold ? { hold: h.hold } : {}) });
       if (h.konteRev !== rev) {
         rev = h.konteRev;
         onReload('konte');
@@ -28,6 +28,7 @@ export function openStream(boardId, { since, konteRev, onReload }) {
       setGlobal({ counts: m.counts, locked: m.locked, canLock: m.canLock, seq: lastSeq });
     });
     es.addEventListener('agents', (e) => setGlobal({ agents: JSON.parse(e.data) }));
+    es.addEventListener('hold', (e) => setGlobal({ hold: JSON.parse(e.data) }));
     es.addEventListener('konte', (e) => {
       const k = JSON.parse(e.data);
       rev = k.rev;

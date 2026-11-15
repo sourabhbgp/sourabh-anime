@@ -5,7 +5,8 @@
 //   do-thaliyan/board    Do Thaliyan scene 1 (42 cuts, 105 panels): konte.json from its branch + a copy of frames-ek/
 //   intro-opening/board  a COPY of projects/youtube-01-intro/board-opening (cuts.json + top-level frames),
 //                        converted with cuts-to-konte.mjs
-//   node studio/tools/make-fixtures.mjs [synth|totli|intro|dothaliyan]...
+//   loop/board, fixer/board   10 slots each (6 cuts), frames/ empty: the agent loop (phase 4); only when named
+//   node studio/tools/make-fixtures.mjs [synth|totli|intro|dothaliyan|big|loop|fixer]...
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
@@ -58,6 +59,32 @@ if (want.includes('synth')) {
   const ids = cuts.flatMap((c) => c.panels.map((p) => p.img.slice(7, -4)));
   await pool(ids, path.join(FX, 'synth', 'pool'), [720, 1280]);
   console.log(`synth: ${cuts.length} cuts, ${ids.length} slots, pool ready`);
+}
+
+// The agent loop (phase 4): 10 slots, drawn by `codex_image.py --fake`. loop/ for test-phase4, fixer/ for the
+// real-agent check (an agent in a herdr pane fixes its rejects).
+for (const name of ['loop', 'fixer']) {
+  if (!want.includes(name)) continue;
+  const board = path.join(FX, name, 'board');
+  fresh(path.join(FX, name));
+  fs.mkdirSync(path.join(board, 'frames'), { recursive: true });
+  const shape = [2, 1, 2, 2, 1, 2]; // 6 cuts, 10 slots
+  const cuts = shape.map((n, i) => {
+    const id = `S1-${String(i + 1).padStart(2, '0')}`;
+    return {
+      id,
+      scene: 'Scene 1',
+      secs: 2,
+      shot: ['wide', 'medium', 'close'][i % 3],
+      panels: Array.from({ length: n }, (_, k) => ({ img: `frames/${id}${n > 1 ? 'ab'[k] : ''}.png`, note: `picture ${k + 1} of ${id}` })),
+      action: `Made-up action for ${id}: Mummy at the kitchen window, evening light.`,
+      camera: 'Fixed.',
+      dialogue: [],
+      sound: 'Room tone.',
+    };
+  });
+  fs.writeFileSync(path.join(board, 'konte.json'), JSON.stringify({ title: `Fixture: agent loop (${name}, 10 slots)`, aspect: '9:16', cuts }, null, 1) + '\n');
+  console.log(`${name}: ${cuts.length} cuts, 10 slots`);
 }
 
 if (want.includes('big')) {

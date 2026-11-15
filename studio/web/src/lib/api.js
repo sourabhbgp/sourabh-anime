@@ -21,6 +21,7 @@ export const api = {
   verdict: (id, body) => call('POST', `${b(id)}/verdicts`, body),
   send: (id) => call('POST', `${b(id)}/send`),
   lock: (id) => call('POST', `${b(id)}/lock`),
+  hold: (id, hold, note = '') => call('POST', `${b(id)}/hold`, { hold, note }),
   settings: (id, patch) => call('POST', `${b(id)}/settings`, patch),
 };
 

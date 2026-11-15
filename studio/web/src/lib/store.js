@@ -14,7 +14,7 @@ const focusAll = new Set();
 let selected = new Set();
 let focused = null;
 let anchor = null;
-let global = { counts: {}, locked: false, canLock: false, seq: 0, live: 'connecting', agents: [], tick: 0, msg: null, flipped: null, marks: false };
+let global = { counts: {}, locked: false, canLock: false, seq: 0, live: 'connecting', agents: [], hold: { hold: false, note: '' }, tick: 0, msg: null, flipped: null, marks: false };
 const versionListeners = new Set();
 
 function sub(map, id, fn) {

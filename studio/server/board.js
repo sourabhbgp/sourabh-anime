@@ -29,6 +29,8 @@ export class Board extends EventEmitter {
     this.framesDir = path.join(dir, 'frames'); // the contract's folder; konte.json may name others too
     this.cacheDir = path.join(CACHE_DIR, id);
     this.eventsFile = path.join(this.sdir, 'events.jsonl');
+    this.holdFile = path.join(this.sdir, 'hold.json');
+    this.hold = { hold: false, note: '', at: null }; // hold.json: Studio's Hold button or `cli.mjs hold` write it
     this.seq = 0;
     this.events = []; // the whole history in memory (a few thousand lines at most)
     this.versions = new Map(); // frame -> [{v, sha, t, by, note, w, h}]
@@ -51,11 +53,12 @@ export class Board extends EventEmitter {
     this.loadEvents();
     this.recomputeAll();
     this.readAgents();
+    this.hold = this.readHold();
     this.writeStatus();
     // Work done while Studio was down: every frame on disk is compared by hash with its last version.
     for (const f of this.listFrameFiles()) this.schedule(f, 0);
     this.watched = new Set(this.watchDirs());
-    this.watcher = chokidar.watch([...this.watched, path.join(this.dir, 'konte.json'), path.join(this.sdir, 'agents')], {
+    this.watcher = chokidar.watch([...this.watched, path.join(this.dir, 'konte.json'), path.join(this.sdir, 'agents'), this.holdFile], {
       ignoreInitial: true,
       depth: 0,
       ignored: (p) => path.basename(p).startsWith('.'),
@@ -207,6 +210,7 @@ export class Board extends EventEmitter {
       canLock: this.canLock(),
       seq: this.seq,
       agents: this.agents,
+      hold: this.hold,
     };
   }
 
@@ -304,6 +308,11 @@ export class Board extends EventEmitter {
     if (p === path.join(this.dir, 'konte.json')) {
       clearTimeout(this.konteTimer);
       this.konteTimer = setTimeout(() => this.loadKonte(), 200);
+      return;
+    }
+    if (p === this.holdFile) {
+      clearTimeout(this.holdTimer);
+      this.holdTimer = setTimeout(() => this.onHoldFile(), 50);
       return;
     }
     if (dir === path.join(this.sdir, 'agents')) {
@@ -475,6 +484,47 @@ export class Board extends EventEmitter {
     this.writeStatus();
     if (emit) this.emit('frames', frames);
     return { n, frames };
+  }
+
+  // ---------- hold ----------
+
+  readHold() {
+    try {
+      const h = JSON.parse(fs.readFileSync(this.holdFile, 'utf8'));
+      return { hold: h.hold === true, note: String(h.note || ''), at: h.at || null };
+    } catch {
+      return { hold: false, note: '', at: null }; // no file (never held) or unreadable: not held
+    }
+  }
+
+  /** The page's Hold button: write hold.json (what drawers read), one line in the history, tell the pages. */
+  setHold(hold, note = '', by = 'sourabh') {
+    const h = { hold: !!hold, note: hold ? String(note || '').trim() : '', at: now() };
+    writeAtomic(this.holdFile, JSON.stringify({ ...h, by }) + '\n');
+    this.noteHold(h, by);
+    return this.hold;
+  }
+
+  /** hold.json changed on disk (`cli.mjs hold`, or our own write coming back): record it once. */
+  onHoldFile() {
+    const h = this.readHold();
+    let by = 'cli';
+    try {
+      by = JSON.parse(fs.readFileSync(this.holdFile, 'utf8')).by || 'cli';
+    } catch {
+      /* gone */
+    }
+    this.noteHold(h, by);
+  }
+
+  noteHold(h, by) {
+    if (h.hold === this.hold.hold && h.note === this.hold.note) {
+      this.hold = h;
+      return;
+    }
+    this.hold = h;
+    this.append([{ type: 'hold', hold: h.hold, note: h.note || undefined, by }]);
+    this.emit('hold', h);
   }
 
   lock() {

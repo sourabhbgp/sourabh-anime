@@ -30,7 +30,20 @@ What the built-in tool can and cannot do (tested 2026-11-08):
   - every call uses the weekly Codex limit of the ChatGPT plan; each log line records used_percent after the call
 
 Every finished job is appended to codex-images.jsonl next to its output (prompt, refs, session id, seconds, quota).
-An existing output is never overwritten unless --force.
+An existing output is never overwritten unless --force. Every output is written atomically (.<name>.tmp.png in the
+same folder, then renamed), so a watcher never reads half a picture.
+
+Studio boards (studio/CONTRACT.md): --board BOARD (or "board" in the job file, top level or in defaults)
+  - before starting EACH job, reads BOARD/studio/hold.json; while held, no new job starts (running ones finish),
+    the log says "held: N jobs not started" with their ids, and the exit code is 3
+  - a job whose out is BOARD/frames/<id>.png also gets the note BOARD/frames/<id>.json (written before the png:
+    {"by": "codex_image", "note": <job "note">, "source": "Codex image_gen"}), and BOARD/studio/agents/codex_image.json
+    says what is being drawn
+  - a frame listed in BOARD/studio/rejects.json may be overwritten without --force (that is the redraw)
+  python3 scripts/codex_image.py --board projects/x/board --jobs projects/x/board/jobs-fix.json
+
+--fake (tests only): no Codex call, no quota; each job writes a generated placeholder picture with its id on it
+(after CODEX_IMAGE_FAKE_SECS seconds, default 0.5).
 """
 import argparse
 import concurrent.futures as cf
@@ -56,6 +69,9 @@ ASPECTS = {
     "none": "",
 }
 TIMEOUT_S = 600
+EXIT_HELD = 3
+FAKE_SIZES = {"9:16": (360, 640), "16:9": (640, 360), "1:1": (480, 480), "2:3": (400, 600), "3:2": (600, 400),
+              "none": (360, 640)}
 print_lock = threading.Lock()
 
 
@@ -67,6 +83,73 @@ def log(msg):
 def resolve(p):
     p = Path(os.path.expanduser(p))
     return p if p.is_absolute() else (REPO / p)
+
+
+def now_local():
+    return time.strftime("%Y-%m-%dT%H:%M:%S") + time.strftime("%z")[:3] + ":" + time.strftime("%z")[3:]
+
+
+def write_atomic(path, data):
+    """Write to .<name>.tmp<ext> in the same folder, then rename: a reader never sees half a file."""
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.parent / f".{path.stem}.tmp{path.suffix}"
+    if isinstance(data, Path):
+        shutil.copy2(data, tmp)
+    else:
+        tmp.write_bytes(data if isinstance(data, bytes) else data.encode("utf-8"))
+    os.replace(tmp, path)
+
+
+class Board:
+    """A Studio board (studio/CONTRACT.md): hold.json, rejects.json, frames/ notes, our agents/ status file."""
+
+    def __init__(self, path):
+        self.dir = resolve(path).resolve()
+        if not (self.dir / "konte.json").is_file():
+            sys.exit(f"--board: no konte.json in {path}")
+        self.sdir = self.dir / "studio"
+        self.frames = self.dir / "frames"
+        self.lock = threading.Lock()
+
+    def hold(self):
+        """(held, note). No file or an unreadable one = not held."""
+        try:
+            h = json.loads((self.sdir / "hold.json").read_text(encoding="utf-8"))
+            return h.get("hold") is True, str(h.get("note") or "")
+        except (OSError, ValueError):
+            return False, ""
+
+    def rejects(self):
+        """frame id -> reject entry (only rejects that were sent)."""
+        try:
+            data = json.loads((self.sdir / "rejects.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            return {}
+        return {r["frame"]: r for r in data.get("rejects", []) if r.get("frame")}
+
+    def slot(self, out):
+        """The frame id when out is BOARD/frames/<id>.png, else None."""
+        out = Path(out).resolve()
+        return out.stem if out.parent == self.frames and out.suffix == ".png" else None
+
+    def is_reject(self, out, rejects=None):
+        fid = self.slot(out)
+        if not fid:
+            return None
+        r = (self.rejects() if rejects is None else rejects).get(fid)
+        return r if r and (self.dir / r.get("file", f"frames/{fid}.png")).resolve() == Path(out).resolve() else None
+
+    def note(self, out, job):
+        fid = self.slot(out)
+        if fid:
+            note = {"by": "codex_image", "note": job.get("note", ""), "source": "Codex image_gen"}
+            write_atomic(self.frames / f"{fid}.json", json.dumps(note, ensure_ascii=False) + "\n")
+
+    def status(self, doing):
+        with self.lock:
+            write_atomic(self.sdir / "agents" / "codex_image.json",
+                         json.dumps({"agent": "codex_image", "doing": doing, "at": now_local()}) + "\n")
 
 
 def build_args(job):
@@ -130,6 +213,49 @@ def find_key(obj, key):
     return None
 
 
+def fake_png(job):
+    """A placeholder picture with the job id on it (tests: no Codex call). Each one differs (time in the pixels)."""
+    import random
+    import zlib
+    w, h = FAKE_SIZES.get(job.get("aspect", "9:16"), (360, 640))
+    seed = sum(ord(c) * 31 ** i for i, c in enumerate(job["id"])) + int(time.time() * 1000)
+    rnd = random.Random(seed)
+    base = (rnd.randrange(40, 160), rnd.randrange(40, 160), rnd.randrange(40, 160))
+    try:
+        from PIL import Image, ImageDraw, ImageFont
+        img = Image.new("RGB", (w, h), base)
+        d = ImageDraw.Draw(img)
+        d.ellipse([w * 0.45, h * 0.15, w * 0.95, h * 0.15 + w * 0.5], fill=tuple(min(255, c + 70) for c in base))
+        try:
+            font = ImageFont.truetype("/System/Library/Fonts/Helvetica.ttc", max(18, w // 7))
+            small = ImageFont.truetype("/System/Library/Fonts/Helvetica.ttc", max(12, w // 16))
+        except OSError:
+            font = small = ImageFont.load_default()
+        d.text((w / 2, h / 2), job["id"], fill="white", anchor="mm", font=font)
+        d.text((w / 2, h / 2 + w // 6), "fake " + time.strftime("%H:%M:%S"), fill="white", anchor="mm", font=small)
+        for _ in range(400):  # a little noise, so two fakes of one id are never the same file
+            x, y = rnd.randrange(w), rnd.randrange(h)
+            d.point((x, y), fill=(rnd.randrange(256), rnd.randrange(256), rnd.randrange(256)))
+        import io
+        buf = io.BytesIO()
+        img.save(buf, "PNG")
+        return buf.getvalue()
+    except ImportError:  # plain PNG by hand: a flat colour with noise rows
+        raw = b"".join(b"\x00" + bytes(min(255, c + rnd.randrange(12)) for _ in range(w) for c in base) for _ in range(h))
+        chunk = lambda t, d: (len(d).to_bytes(4, "big") + t + d + zlib.crc32(t + d).to_bytes(4, "big"))
+        ihdr = w.to_bytes(4, "big") + h.to_bytes(4, "big") + bytes([8, 2, 0, 0, 0])
+        return b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", ihdr) + chunk(b"IDAT", zlib.compress(raw, 6)) + chunk(b"IEND", b"")
+
+
+def run_fake(job):
+    t0 = time.time()
+    time.sleep(float(os.environ.get("CODEX_IMAGE_FAKE_SECS", "0.5")))
+    src = WORK_DIR.parent / "fake" / f"{job['id']}-{int(time.time() * 1000)}.png"
+    src.parent.mkdir(parents=True, exist_ok=True)
+    src.write_bytes(fake_png(job))
+    return src, "fake", round(time.time() - t0, 1), ""
+
+
 def run_codex(job, args, effort):
     cmd = ["codex", "exec"]
     if job.get("resume"):
@@ -167,13 +293,21 @@ def run_codex(job, args, effort):
     return src, session, round(time.time() - t0), error
 
 
-def do_job(job, effort, force, retries):
+def do_job(job, effort, force, retries, board=None, fake=False, progress=None):
     out = resolve(job["out"])
     args = build_args(job)
+    redraw = None
+    if board:
+        held, note = board.hold()
+        if held:  # Hold: no new job starts; the caller lists the jobs not started
+            return {"id": job["id"], "ok": False, "held": True, "error": f"held: {note}" if note else "held"}
+        redraw = board.is_reject(out)
+        if progress:
+            board.status(f"drawing {board.slot(out) or job['id']} ({progress()})")
     for attempt in range(retries + 1):
         log(f"[{job['id']}] start{' (retry)' if attempt else ''}")
         try:
-            src, session, secs, err = run_codex(job, args, effort)
+            src, session, secs, err = run_fake(job) if fake else run_codex(job, args, effort)
         except subprocess.TimeoutExpired:
             src, session, secs, err = None, job.get("resume"), TIMEOUT_S, "timeout"
         if src:
@@ -182,20 +316,27 @@ def do_job(job, effort, force, retries):
     if not src:
         return {"id": job["id"], "ok": False, "error": err, "session": session}
     out.parent.mkdir(parents=True, exist_ok=True)
-    if out.exists() and not force:
+    if out.exists() and not force and not redraw:
         return {"id": job["id"], "ok": False, "error": f"{out} exists (use --force)", "session": session,
                 "source": str(src)}
-    shutil.copy2(src, out)
+    if board:
+        board.note(out, job)  # the note goes BEFORE the picture: Studio reads it with the png
+    write_atomic(out, Path(src))
     w, h = image_size(out)
-    rl = rate_limit(session) or {}
+    rl = {} if fake else (rate_limit(session) or {})
     rec = {"time": time.strftime("%Y-%m-%dT%H:%M:%S"), "id": job["id"], "ok": True,
            "out": str(out.relative_to(REPO)) if out.is_relative_to(REPO) else str(out),
            "size": f"{w}x{h}", "seconds": secs, "session": session, "source": str(src),
            "prompt": args["prompt"], "refs": args.get("referenced_image_paths", []),
            "resume": job.get("resume"), "edit_last": job.get("edit_last"), **rl}
+    if fake:
+        rec["fake"] = True
+    if redraw:
+        rec["redraw_of"] = {"version": redraw.get("version"), "round": redraw.get("round"), "reason": redraw.get("reason")}
     with print_lock, open(out.parent / "codex-images.jsonl", "a", encoding="utf-8") as f:
         f.write(json.dumps(rec, ensure_ascii=False) + "\n")
-    log(f"[{job['id']}] done {secs}s {w}x{h} -> {rec['out']} (session {session}, quota {rl.get('used_percent')}%)")
+    log(f"[{job['id']}] done {secs}s {w}x{h} -> {rec['out']}{' (redraw of a reject)' if redraw else ''} "
+        f"(session {session}, quota {rl.get('used_percent')}%)")
     return rec
 
 
@@ -213,6 +354,7 @@ def load_jobs(a):
         spec = json.load(open(resolve(a.jobs), encoding="utf-8"))
         defaults = spec.get("defaults", {})
         jobs = [{**defaults, **j} for j in spec["jobs"]]
+        a.board = a.board or spec.get("board") or defaults.get("board")
     else:
         if not (a.prompt and a.out):
             sys.exit("give --jobs FILE, or --prompt and --out")
@@ -250,9 +392,12 @@ def main():
     ap.add_argument("--retries", type=int, default=1)
     ap.add_argument("--force", action="store_true", help="overwrite existing outputs")
     ap.add_argument("--dry-run", action="store_true", help="show what would run, call nothing")
+    ap.add_argument("--board", help="Studio board folder: read Hold before each job, notes, redraws (studio/CONTRACT.md)")
+    ap.add_argument("--fake", action="store_true", help="tests only: write a placeholder picture, never call Codex")
     a = ap.parse_args()
 
     jobs = load_jobs(a)
+    board = Board(a.board) if a.board else None
     # jobs continuing the same chat run in order in one lane; every other job is its own lane
     lanes = {}
     for j in jobs:
@@ -260,31 +405,63 @@ def main():
     workers = max(1, min(a.max_parallel, len(lanes)))
 
     if a.dry_run:
-        print(f"{len(jobs)} job(s), {len(lanes)} lane(s), {workers} at once")
+        print(f"{len(jobs)} job(s), {len(lanes)} lane(s), {workers} at once{' (fake: no Codex call)' if a.fake else ''}")
+        if board:
+            held, note = board.hold()
+            print(f"board {board.dir}")
+            print(f"hold check before each job: {board.sdir / 'hold.json'} -> "
+                  f"{'HELD (' + note + '): no job would start, exit 3' if held else 'not held'}")
+            rejects = board.rejects()
         for j in jobs:
-            print(f"\n[{j['id']}] -> {resolve(j['out'])}{'  (resume ' + j['resume'] + ')' if j.get('resume') else ''}")
+            out = resolve(j["out"])
+            print(f"\n[{j['id']}] -> {out}{'  (resume ' + j['resume'] + ')' if j.get('resume') else ''}")
+            if board:
+                fid = board.slot(out)
+                r = board.is_reject(out, rejects)
+                if not fid:
+                    print("  slot: none (out is not in BOARD/frames/): no note, no agent status")
+                else:
+                    state = ("in rejects.json (round %s, v%s): redraw allowed without --force" % (r.get("round"), r.get("version"))
+                             if r else "exists: needs --force" if out.exists() and not a.force else
+                             "exists: --force overwrites" if out.exists() else "empty slot")
+                    print(f"  slot: {fid} (frames/{fid}.png + note frames/{fid}.json), {state}")
             print(instruction(build_args(j)))
         return
 
-    if not shutil.which("codex"):
+    if not a.fake and not shutil.which("codex"):
         sys.exit("codex CLI not found on PATH")
     WORK_DIR.mkdir(parents=True, exist_ok=True)
     log(f"{len(jobs)} job(s), {workers} at once")
     t0 = time.time()
 
+    started = [0]
+    count_lock = threading.Lock()
+
+    def progress():
+        with count_lock:
+            started[0] += 1
+            return f"{started[0]} of {len(jobs)}"
+
     def run_lane(lane):
-        return [do_job(j, a.effort, a.force, a.retries) for j in lane]
+        return [do_job(j, a.effort, a.force, a.retries, board, a.fake, progress) for j in lane]
 
     results = []
     with cf.ThreadPoolExecutor(max_workers=workers) as ex:
         for res in ex.map(run_lane, lanes.values()):
             results += res
     ok = [r for r in results if r.get("ok")]
-    bad = [r for r in results if not r.get("ok")]
+    held = [r for r in results if r.get("held")]
+    bad = [r for r in results if not r.get("ok") and not r.get("held")]
     quota = next((r.get("used_percent") for r in reversed(ok) if r.get("used_percent") is not None), None)
     log(f"\n{len(ok)}/{len(results)} done in {round(time.time() - t0)}s; weekly Codex limit used: {quota}%")
     for r in bad:
         log(f"FAILED [{r['id']}]: {r.get('error')}")
+    if board:
+        board.status(f"held: {len(held)} {'job' if len(held) == 1 else 'jobs'} not started" if held else f"finished {len(ok)} of {len(jobs)}"
+                     + (f", {len(bad)} failed" if bad else ""))
+    if held:
+        log(f"held: {len(held)} {'job' if len(held) == 1 else 'jobs'} not started: {' '.join(r['id'] for r in held)}")
+        sys.exit(EXIT_HELD)
     sys.exit(1 if bad else 0)
 
 

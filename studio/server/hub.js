@@ -13,6 +13,7 @@ export class Hub {
       b.on('frames', (ids) => this.queue(b, 'frames', ids));
       b.on('konte', (k) => this.queue(b, 'konte', k));
       b.on('agents', (a) => this.queue(b, 'agents', a));
+      b.on('hold', (h) => this.queue(b, 'hold', h));
     });
     setInterval(() => {
       for (const set of this.clients.values()) for (const res of set) res.write(': ping\n\n');
@@ -23,7 +24,7 @@ export class Hub {
     if (!this.clients.get(b.id)?.size) return;
     let p = this.pending.get(b.id);
     if (!p) {
-      p = { frames: new Set(), konte: null, agents: null };
+      p = { frames: new Set(), konte: null, agents: null, hold: null };
       this.pending.set(b.id, p);
       setTimeout(() => this.flush(b), FLUSH_MS);
     }
@@ -37,6 +38,7 @@ export class Hub {
     if (!p) return;
     if (p.konte) this.send(b.id, 'konte', p.konte);
     if (p.agents) this.send(b.id, 'agents', p.agents);
+    if (p.hold) this.send(b.id, 'hold', p.hold);
     this.send(b.id, 'frames', this.framesMsg(b, p.frames), b.seq);
   }
 
@@ -57,7 +59,7 @@ export class Hub {
     res.write('retry: 1000\n\n');
     const sinceRaw = req.headers['last-event-id'] ?? req.query.since;
     const since = sinceRaw == null || sinceRaw === '' ? null : Number(sinceRaw);
-    res.write(`event: hello\ndata: ${JSON.stringify({ seq: b.seq, konteRev: b.konte.rev, agents: b.agents })}\n\n`);
+    res.write(`event: hello\ndata: ${JSON.stringify({ seq: b.seq, konteRev: b.konte.rev, agents: b.agents, hold: b.hold })}\n\n`);
     if (since != null && Number.isFinite(since)) {
       if (since > b.seq) {
         res.write(`id: ${b.seq}\nevent: resync\ndata: {}\n\n`); // the history the page knew is gone

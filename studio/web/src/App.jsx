@@ -29,6 +29,7 @@ import { TextSheet } from '@/features/TextSheet.jsx';
 import { BoardCtx } from '@/features/Slot.jsx';
 import { AddBoardDialog, GoToDialog, KeysDialog, StoryDialog } from '@/features/Dialogs.jsx';
 import { ReasonBox } from '@/features/ReasonBox.jsx';
+import { HoldBox } from '@/features/HoldBox.jsx';
 import { FILTERS, framesOfCut, matches } from '@/features/states.js';
 
 const TOP = 40;
@@ -81,6 +82,7 @@ export function App() {
   cutIdRef.current = cutId;
   const [end, setEnd] = useState(null);
   const [rejecting, setRejecting] = useState(null);
+  const [holding, setHolding] = useState(false);
   const [reasons, setReasons] = useState([]);
   const [keysOpen, setKeysOpen] = useState(false);
   const [adding, setAdding] = useState(false);
@@ -129,7 +131,7 @@ export function App() {
     const b = await api.board(id);
     if (why !== 'konte' && why !== 'resync') resetBoardState();
     patchFrames(b.frames, true);
-    setGlobal({ counts: b.counts, locked: b.locked, canLock: b.canLock, seq: b.seq, agents: b.agents });
+    setGlobal({ counts: b.counts, locked: b.locked, canLock: b.canLock, seq: b.seq, agents: b.agents, hold: b.hold || { hold: false, note: '' } });
     setReasons(b.reasons || []);
     const { frames, ...meta } = b;
     setBoard(meta);
@@ -446,6 +448,26 @@ export function App() {
     }
   }, [current]);
 
+  /** Hold drawing: agents and the job runner read hold.json before each picture. H holds (with a note) or releases. */
+  const setHold = useCallback(
+    async (on, note = '') => {
+      setHolding(false);
+      try {
+        const r = await api.hold(current, on, note);
+        setGlobal({ hold: r.hold });
+        say(on ? 'Drawing held. Running pictures finish, no new one starts. H releases' : 'Drawing released', on ? 'amber' : 'normal');
+      } catch (e) {
+        say(e.message, 'red');
+      }
+    },
+    [current],
+  );
+  const toggleHold = () => {
+    if (getGlobal().live !== 'live') return say('Not saved: Studio is not running', 'red');
+    if (getGlobal().hold?.hold) setHold(false);
+    else setHolding(true);
+  };
+
   const lock = useCallback(() => api.lock(current).then(() => say('Storyboard locked', 'green'), (e) => say(e.message, 'red')), [current]);
 
   const startReject = () => {
@@ -545,7 +567,7 @@ export function App() {
 
   const keysRef = useRef();
   keysRef.current = (e) => {
-    if (rejecting || keysOpen || adding || goto || story != null || !board) return; // open boxes own their keys
+    if (rejecting || holding || keysOpen || adding || goto || story != null || !board) return; // open boxes own their keys
     const tag = e.target?.tagName;
     if (tag === 'INPUT' || tag === 'TEXTAREA' || document.querySelector('[role=menu], [role=dialog]')) return;
     // A button that kept focus after a click (Send, a menu trigger) never swallows Enter or Space.
@@ -555,7 +577,7 @@ export function App() {
     const lower = k.length === 1 ? k.toLowerCase() : k;
     const f = getFocused();
     // A held key never repeats a verdict, a send or a view change.
-    if (e.repeat && ['a', 'r', 'u', 's', ' ', 'Enter', 'v', 'Escape'].includes(lower)) return e.preventDefault();
+    if (e.repeat && ['a', 'r', 'u', 's', 'h', ' ', 'Enter', 'v', 'Escape'].includes(lower)) return e.preventDefault();
 
     if (meta && lower === 'z') undoLast.current();
     else if (meta && lower === 'a') setSelected(order.filter((id) => hasPicture(id) && (!snap || snap.has(id))));
@@ -602,6 +624,7 @@ export function App() {
     } else if (['1', '2', '3', '4'].includes(k)) openFilter(FILTERS[Number(k) - 1].key);
     else if (k === '.') openFilter(filter, { keepScroll: true });
     else if (lower === 's') send();
+    else if (lower === 'h') toggleHold();
     else if (lower === 't') toggleSheet();
     else if (lower === 'o') toggleMarks();
     else if (lower === 'g') setGoto(true);
@@ -642,6 +665,7 @@ export function App() {
           onRefresh={() => openFilter(filter, { keepScroll: true })}
           onSend={send}
           onLock={lock}
+          onHold={toggleHold}
           story={!!board?.story}
           onStory={() => api.story(current).then((r) => setStory(r.text || 'The story file could not be read.'))}
           onGoTo={() => setGoto(true)}
@@ -692,6 +716,7 @@ export function App() {
       {board && sheet && <TextSheet cut={keptCut || cutOf.get(focusId) || reviewCut} />}
       {board && closer && <LookCloser id={focusId} />}
       {board && <StatusLine cutOf={cutOf} onApprove={() => approve(targets())} onReject={startReject} onClear={() => setSelected([])} onKeys={() => setKeysOpen(true)} />}
+      {holding && <HoldBox onCancel={() => setHolding(false)} onHold={(note) => setHold(true, note)} />}
       {rejecting && <ReasonBox frames={rejecting.frames} anchorId={rejecting.anchor} selection={rejecting.selection} reasons={reasons} onCancel={() => setRejecting(null)} onReject={reject} />}
       <KeysDialog open={keysOpen} onClose={() => setKeysOpen(false)} />
       <GoToDialog
