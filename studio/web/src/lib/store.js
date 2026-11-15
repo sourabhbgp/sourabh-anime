@@ -1,0 +1,122 @@
+// The open board's frames live outside React. Each picture card listens to its own frame id only,
+// so one event re-renders one card. Selection and focus work the same way.
+import { useSyncExternalStore } from 'react';
+
+export const DEBUG = new URLSearchParams(location.search).has('debug');
+if (DEBUG) window.__studio = { renders: {}, shown: [], swaps: 0 };
+
+const frames = new Map();
+const frameSubs = new Map();
+const selSubs = new Map();
+const focusSubs = new Map();
+const globalSubs = new Set();
+let selected = new Set();
+let focused = null;
+let anchor = null;
+let global = { counts: {}, locked: false, canLock: false, seq: 0, live: 'connecting', agents: [], tick: 0 };
+
+function sub(map, id, fn) {
+  if (!map.has(id)) map.set(id, new Set());
+  map.get(id).add(fn);
+  return () => map.get(id)?.delete(fn);
+}
+function ping(map, id) {
+  for (const fn of map.get(id) || []) fn();
+}
+
+// ---------- frames ----------
+
+/** Patch frames in. A frame whose content did not change keeps its object and re-renders nothing. */
+export function patchFrames(obj, replaceAll = false) {
+  const changed = [];
+  if (replaceAll) {
+    for (const id of [...frames.keys()]) if (!(id in obj)) {
+      frames.delete(id);
+      changed.push(id);
+    }
+  }
+  for (const [id, s] of Object.entries(obj)) {
+    const old = frames.get(id);
+    if (old && JSON.stringify(old) === JSON.stringify(s)) continue;
+    frames.set(id, s);
+    changed.push(id);
+  }
+  for (const id of changed) ping(frameSubs, id);
+  if (changed.length) setGlobal({ tick: global.tick + 1 });
+  return changed;
+}
+
+export const getFrame = (id) => frames.get(id);
+export const allFrames = () => frames;
+
+export function useFrame(id) {
+  return useSyncExternalStore(
+    (cb) => sub(frameSubs, id, cb),
+    () => frames.get(id),
+  );
+}
+
+// ---------- page-wide numbers ----------
+
+export function setGlobal(patch) {
+  global = { ...global, ...patch };
+  for (const fn of globalSubs) fn();
+}
+export const getGlobal = () => global;
+export function useGlobal() {
+  return useSyncExternalStore(
+    (cb) => {
+      globalSubs.add(cb);
+      return () => globalSubs.delete(cb);
+    },
+    () => global,
+  );
+}
+
+// ---------- selection and focus ----------
+
+export const getSelected = () => selected;
+export function setSelected(next) {
+  const before = selected;
+  selected = new Set(next);
+  for (const id of before) if (!selected.has(id)) ping(selSubs, id);
+  for (const id of selected) if (!before.has(id)) ping(selSubs, id);
+  setGlobal({ selCount: selected.size });
+}
+export function toggleSelected(id) {
+  const next = new Set(selected);
+  if (next.has(id)) next.delete(id);
+  else next.add(id);
+  anchor = id;
+  setSelected(next);
+}
+export function useSelected(id) {
+  return useSyncExternalStore(
+    (cb) => sub(selSubs, id, cb),
+    () => selected.has(id),
+  );
+}
+
+export const getFocused = () => focused;
+export const getAnchor = () => anchor;
+export const setAnchor = (id) => (anchor = id);
+export function setFocused(id) {
+  if (id === focused) return;
+  const before = focused;
+  focused = id;
+  ping(focusSubs, before);
+  ping(focusSubs, id);
+}
+export function useFocused(id) {
+  return useSyncExternalStore(
+    (cb) => sub(focusSubs, id, cb),
+    () => focused === id,
+  );
+}
+
+export function resetBoardState() {
+  setSelected([]);
+  setFocused(null);
+  anchor = null;
+  patchFrames({}, true);
+}

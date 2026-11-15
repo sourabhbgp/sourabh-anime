@@ -1,0 +1,1094 @@
+{
+  "title": "YouTube intro: opening 'Public demand'",
+  "aspect": "16:9",
+  "model": "klein",
+  "edit": "Same room, same pencil style and light as the image. The curly-haired boy is the boy from the image, in the same drawing style. New shot: ",
+  "characters": {
+    "OLDBOY": "teenage Indian boy with curly messy black hair, dark t-shirt, black over-ear headphones half on, drawn in the simple rounded cartoon style of the reference",
+    "SOURABH": {
+      "look": "19-year-old young man, messy jet-black anime hair, dark oversized ringer t-shirt with a light crew collar and sleeve cuffs, anime style",
+      "lora": {
+        "path": "/Users/sourabh/Desktop/sourabh-anime/lab/open-image/train/lead/klein-v1-out/klein-v1/leadboy_klein-v1/leadboy_klein-v1.safetensors",
+        "scale": 1.0,
+        "trigger": "leadboy"
+      }
+    },
+    "MUMMY": "Indian mother, about 45, hair in a low bun, saree"
+  },
+  "places": {
+    "ROOM": "his bedroom in the evening: window and bed with a small wooden bedside table on the left, an open door to a lit hall in the back wall, a wooden desk on the right with one PC monitor, a desk lamp, two abstract posters, a patterned rug, a black office chair"
+  },
+  "cuts": [
+    {
+      "id": "S1-00",
+      "scene": "Scene 1: Opening",
+      "secs": 2.75,
+      "place": "KITCHEN",
+      "shot": "wide",
+      "picture": "Part 1 hook, unchanged: MUMMY small at the stove at the end of the hallway, happy and excited, body turned to the hallway, calling out with a big smile. Slow push in.",
+      "line": "MUMMY [hopeful, excited]: Beta! Aaj kheer banaun ya gajar ka...",
+      "sound": "stir clinks; her line cut off by his shout"
+    },
+    {
+      "id": "S1-01a",
+      "scene": "Scene 1: Opening",
+      "secs": 1.5,
+      "place": "KITCHEN",
+      "shot": "wide",
+      "picture": "Same wide, same push: the shout lands, her shoulders jump, the smile freezes and drops, eyes widen then lower. The turn of the scene.",
+      "line": "OLDBOY [off screen, irritated, loud]: Kya hai yaar Mummy! Subah se dimaag kha rahi ho!",
+      "sound": "his shout from his room, off screen (part 1's choice)"
+    },
+    {
+      "id": "S1-01c",
+      "scene": "Scene 1: Opening",
+      "secs": 1.0,
+      "place": "KITCHEN",
+      "shot": "close",
+      "picture": "Her ONE right arm (shoulder top-left): her hand grips the steel spoon in the kheer. Steam rising.",
+      "line": "",
+      "sound": "faint simmer, the room goes quiet"
+    },
+    {
+      "id": "S1-01d",
+      "scene": "Scene 1: Opening",
+      "secs": 0.5,
+      "place": "KITCHEN",
+      "shot": "close",
+      "picture": "Same camera: her fingers loosen, the spoon tilts toward the rim, her hand still low near the pot.",
+      "line": "",
+      "sound": "a low slow-motion swell starts"
+    },
+    {
+      "id": "S1-01e",
+      "scene": "Scene 1: Opening",
+      "secs": 0.5,
+      "place": "KITCHEN",
+      "shot": "close",
+      "picture": "Same camera: her fingers open, the spoon tips over the front rim, drops of kheer lift off.",
+      "line": "",
+      "sound": "swell rising"
+    },
+    {
+      "id": "S1-01f",
+      "scene": "Scene 1: Opening",
+      "secs": 0.6,
+      "place": "KITCHEN",
+      "shot": "close",
+      "picture": "Same camera: the spoon has just left her fingers, mid-fall, just past the front rim of the pot, drops flying, her open hand low near the pot.",
+      "line": "",
+      "sound": "swell rising"
+    },
+    {
+      "id": "S1-02",
+      "scene": "Scene 1: Opening",
+      "secs": 1.0,
+      "place": "KITCHEN",
+      "shot": "POV from inside the screen, fish-eye",
+      "picture": "MYSTERY TAP: POV from inside the screen, a fingertip comes straight at the lens and touches the glass; a ripple runs across the screen. His face is hidden. Behind it the spoon is frozen just past the rim. The kitchen drains of colour as time stops; the dark yellow pause tint drops over the frame.",
+      "line": "SOURABH [calm, off screen]: Pause.",
+      "sound": "the swell cuts dead on the tap; one soft glass tap; then silence"
+    },
+    {
+      "id": "S1-02b",
+      "scene": "Scene 1: Opening",
+      "secs": 1.5,
+      "place": "KITCHEN",
+      "shot": "macro, shallow focus",
+      "picture": "FROZEN WORLD: everything frozen is desaturated and slightly cool; SOURABH alone is in full colour with a cool white rim light. Macro: the steel spoon hangs frozen just past the pot rim (same place as S1-01f), drops of kheer suspended around it, steam standing still. Slow camera drift only.",
+      "line": "",
+      "sound": "silence, a very low tone"
+    },
+    {
+      "id": "S1-02c",
+      "scene": "Scene 1: Opening",
+      "secs": 1.2,
+      "place": "KITCHEN",
+      "shot": "worm's-eye, floor level",
+      "picture": "FROZEN WORLD: everything frozen is desaturated and slightly cool; SOURABH alone is in full colour with a cool white rim light. Worm's-eye at floor level in the kitchen doorway: one foot in a white flip-flop steps onto the tiles; behind it the hallway glows with the soft pause light (no sunset).",
+      "line": "",
+      "sound": "one footstep, close and clean"
+    },
+    {
+      "id": "S1-02d",
+      "scene": "Scene 1: Opening",
+      "secs": 1.5,
+      "place": "KITCHEN",
+      "shot": "low angle past the frozen spoon",
+      "picture": "FROZEN WORLD: everything frozen is desaturated and slightly cool; SOURABH alone is in full colour with a cool white rim light. Low angle past the frozen spoon (fridge on the right, as seen from the stove): the frozen spoon big and soft in the foreground; SOURABH small, standing in the doorway, backlit by the pause glow, cool rim light, face in shadow.",
+      "line": "",
+      "sound": "second footstep"
+    },
+    {
+      "id": "S1-02e",
+      "scene": "Scene 1: Opening",
+      "secs": 1.8,
+      "place": "KITCHEN",
+      "shot": "hip-height tracking shot",
+      "picture": "FROZEN WORLD: everything frozen is desaturated and slightly cool; SOURABH alone is in full colour with a cool white rim light. He walks left to right past the frozen MUMMY, framed from the hip: hands in his pockets, his face out of frame (no face before S1-02h). MUMMY frozen: eyes down on the pot, hand open, the spoon hanging just past the rim.",
+      "line": "",
+      "sound": "his footsteps, nothing else moves"
+    },
+    {
+      "id": "S1-02f",
+      "scene": "Scene 1: Opening",
+      "secs": 2.2,
+      "place": "KITCHEN",
+      "shot": "over his shoulder",
+      "picture": "FROZEN WORLD: everything frozen is desaturated and slightly cool; SOURABH alone is in full colour with a cool white rim light. Over his shoulder onto MUMMY's frozen face: her hurt look caught mid-moment, eyes down on the pot, no tears. His shoulder and hair soft in the foreground. The beat where he sees what his old self did.",
+      "line": "",
+      "sound": "silence"
+    },
+    {
+      "id": "S1-02g",
+      "scene": "Scene 1: Opening",
+      "secs": 1.0,
+      "place": "KITCHEN",
+      "shot": "extreme close-up",
+      "picture": "Extreme close-up of his right eye (golden, on the left of the picture): a glint of light, and MUMMY's small frozen figure reflected in the iris.",
+      "line": "",
+      "sound": "a soft shimmer"
+    },
+    {
+      "id": "S1-02h",
+      "scene": "Scene 1: Opening",
+      "secs": 2.0,
+      "place": "KITCHEN",
+      "shot": "low three-quarter close-up, slow push in",
+      "picture": "Low three-quarter close-up, slow push in: his face in full colour against the desaturated kitchen, cool rim light, calm confident half smile, a few strands of hair lifting, he turns to look straight at us. Right eye gold (on the left of the picture), left eye brown.",
+      "line": "",
+      "sound": "silence, then the next line"
+    },
+    {
+      "id": "S1-02i",
+      "scene": "Scene 1: Opening",
+      "secs": 1.5,
+      "place": "HALLWAY",
+      "shot": "floor level",
+      "picture": "FROZEN WORLD: everything frozen is desaturated and slightly cool; SOURABH alone is in full colour with a cool white rim light. He walks away right to left down the hallway toward his half-open bedroom door; cold monitor light spills out of it. He glances back over his shoulder toward the kitchen (the look back at her).",
+      "line": "",
+      "sound": "his footsteps in the frozen silence"
+    },
+    {
+      "id": "S1-02j",
+      "scene": "Scene 1: Opening",
+      "secs": 2.0,
+      "place": "ROOM",
+      "shot": "low, from behind the desk",
+      "picture": "FROZEN WORLD: everything frozen is desaturated and slightly cool; SOURABH alone is in full colour with a cool white rim light. Low angle from behind the desk: OLDBOY frozen mid-shout big in the foreground (curly hair, headphones, twisted round in the chair); SOURABH stands small in the doorway behind, an echo of S1-02d but in cold monitor light.",
+      "line": "",
+      "sound": "silence; the frozen game on the monitor"
+    },
+    {
+      "id": "S1-03",
+      "scene": "Scene 1: Opening",
+      "secs": 3,
+      "place": "ROOM",
+      "shot": "medium wide",
+      "anchor": [
+        "refs/room-old-space.png"
+      ],
+      "picture": "FROZEN WORLD (desaturated, he alone in colour): his bedroom, eye level, wide: OLDBOY frozen mid-shout at the desk on the right; SOURABH in the middle of the room looks at him, one hand rubbing the back of his head, embarrassed smile. He wears black shorts and white flip-flops (locked outfit).",
+      "line": "SOURABH [embarrassed]: Haan... yeh main hi hoon. Chehra naya hai, banda wahi.",
+      "sound": "footsteps",
+      "seed": 94449,
+      "motion": {
+        "note": "Still paused: the dark yellow tint, the pause icon and the stopped bar stay over the whole cut while he talks.",
+        "layers": [
+          {
+            "type": "pause",
+            "at": 38,
+            "views": "4.7M views"
+          }
+        ]
+      }
+    },
+    {
+      "id": "S1-04",
+      "scene": "Scene 1: Opening",
+      "secs": 3,
+      "place": "ROOM",
+      "shot": "medium",
+      "anchor": [
+        "refs/room-old-space.png"
+      ],
+      "picture": "Medium shot at eye level: SOURABH on the left, wincing, eyebrows pulled together, looking straight at the camera while his arm points sideways at OLDBOY frozen on the right in the office chair with his mouth wide open",
+      "line": "SOURABH [wincing]: Mummy ka birthday tha. Bhool gaya. Aur upar se... yeh.",
+      "sound": "tiny tink",
+      "seed": 50560,
+      "motion": {
+        "note": "Still paused (tint, icon, stopped bar).",
+        "layers": [
+          {
+            "type": "pause",
+            "at": 38,
+            "views": "4.7M views"
+          }
+        ]
+      }
+    },
+    {
+      "id": "S1-05",
+      "scene": "Scene 1: Opening",
+      "secs": 2.5,
+      "place": "ROOM",
+      "shot": "medium close-up",
+      "anchor": [
+        "refs/room-empty.png"
+      ],
+      "picture": "SOURABH buried to the chin in a heap of paper cards in the middle of the room, eyes squeezed half shut, mouth pressed tight; OLDBOY frozen mid-shout at the desk behind him (time is paused)",
+      "line": "SOURABH [muffled]: Haan haan, samajh gaya. Koi Sourabh nahi banna chahta.",
+      "sound": "paper thuds, faster and faster",
+      "edit": "Same room, same pencil style and light as the image. New shot: ",
+      "motion": {
+        "note": "Comment cards slam in from all sides with a small overshoot, 2 then 6 then 20, piling up from the bottom until only his face shows (2.5 s).",
+        "layers": [
+          {
+            "type": "cards",
+            "texts": [
+              "Main Sourabh nahi hu",
+              "We are not Saurabh and we wouldn't want to be",
+              "Main Sourabh nahi hu 🙏",
+              "Bhagwan ka shukriya ki main Sourabh nahi hu",
+              "Thank god main Sourabh nahi hu"
+            ],
+            "count": 18,
+            "seed": 5,
+            "area": [
+              0,
+              45,
+              100,
+              100
+            ]
+          },
+          {
+            "type": "pause",
+            "at": 38,
+            "views": "4.7M views",
+            "icon": false
+          }
+        ],
+        "states": [
+          {
+            "t": "0.3 s",
+            "layers": [
+              {
+                "type": "cards",
+                "texts": [
+                  "Main Sourabh nahi hu",
+                  "We are not Saurabh and we wouldn't want to be",
+                  "Main Sourabh nahi hu 🙏",
+                  "Bhagwan ka shukriya ki main Sourabh nahi hu",
+                  "Thank god main Sourabh nahi hu"
+                ],
+                "count": 2,
+                "seed": 5,
+                "area": [
+                  0,
+                  45,
+                  100,
+                  100
+                ]
+              }
+            ]
+          },
+          {
+            "t": "1.2 s",
+            "layers": [
+              {
+                "type": "cards",
+                "texts": [
+                  "Main Sourabh nahi hu",
+                  "We are not Saurabh and we wouldn't want to be",
+                  "Main Sourabh nahi hu 🙏",
+                  "Bhagwan ka shukriya ki main Sourabh nahi hu",
+                  "Thank god main Sourabh nahi hu"
+                ],
+                "count": 8,
+                "seed": 5,
+                "area": [
+                  0,
+                  45,
+                  100,
+                  100
+                ]
+              }
+            ]
+          },
+          {
+            "t": "2.5 s",
+            "layers": [
+              {
+                "type": "cards",
+                "texts": [
+                  "Main Sourabh nahi hu",
+                  "We are not Saurabh and we wouldn't want to be",
+                  "Main Sourabh nahi hu 🙏",
+                  "Bhagwan ka shukriya ki main Sourabh nahi hu",
+                  "Thank god main Sourabh nahi hu"
+                ],
+                "count": 18,
+                "seed": 5,
+                "area": [
+                  0,
+                  45,
+                  100,
+                  100
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "seed": 43514
+    },
+    {
+      "id": "S1-06",
+      "scene": "Scene 1: Opening",
+      "secs": 3.5,
+      "place": "ROOM",
+      "shot": "medium",
+      "anchor": [
+        "refs/room-empty.png"
+      ],
+      "picture": "SOURABH pushes his head and shoulders out of the card heap and looks up at the numbers floating beside him, eyes widening; OLDBOY still frozen mid-shout at the desk behind",
+      "line": "",
+      "sound": "paper rustle as he pushes out, then soft ticks speeding up with the numbers, one bright chime when they land",
+      "edit": "Same room, same pencil style and light as the image. New shot: ",
+      "motion": {
+        "note": "Still paused. The paused player's view count rolls 1M, 2M, 4.7M. Then a glass panel in the same style as the pause icon slides in from the left, where he is looking: followers climb to 46K, and below it his other videos' views tick up one after another, the Nani reel last and biggest (23.8M). Total lands on 3 crore in 1 month. All numbers live from the API on the day of the render.",
+        "layers": [
+          {
+            "type": "pause",
+            "at": 38,
+            "views": "4.7M views",
+            "icon": false
+          },
+          {
+            "type": "stats",
+            "head": [
+              "Followers",
+              "46K"
+            ],
+            "rows": [
+              [
+                "Agli Diwali",
+                "23.8M"
+              ],
+              [
+                "Mummy ka birthday",
+                "4.7M"
+              ],
+              [
+                "Mummy ka birthday 2",
+                "0.6M"
+              ],
+              [
+                "Kurta",
+                "0.4M"
+              ],
+              [
+                "Fridge",
+                "0.4M"
+              ],
+              [
+                "1 month, total",
+                "30.1M"
+              ]
+            ],
+            "side": "left"
+          }
+        ],
+        "states": [
+          {
+            "t": "0.5 s player",
+            "layers": [
+              {
+                "type": "pause",
+                "at": 38,
+                "views": "2M views",
+                "icon": false
+              }
+            ]
+          },
+          {
+            "t": "1.5 s followers",
+            "layers": [
+              {
+                "type": "pause",
+                "at": 38,
+                "views": "4.7M views",
+                "icon": false
+              },
+              {
+                "type": "stats",
+                "head": [
+                  "Followers",
+                  "31K"
+                ],
+                "rows": [
+                  [
+                    "Mummy ka birthday",
+                    "4.7M"
+                  ],
+                  [
+                    "Mummy ka birthday 2",
+                    "0.6M"
+                  ]
+                ],
+                "side": "left"
+              }
+            ]
+          },
+          {
+            "t": "3.0 s landed",
+            "layers": [
+              {
+                "type": "pause",
+                "at": 38,
+                "views": "4.7M views",
+                "icon": false
+              },
+              {
+                "type": "stats",
+                "head": [
+                  "Followers",
+                  "46K"
+                ],
+                "rows": [
+                  [
+                    "Agli Diwali",
+                    "23.8M"
+                  ],
+                  [
+                    "Mummy ka birthday",
+                    "4.7M"
+                  ],
+                  [
+                    "Mummy ka birthday 2",
+                    "0.6M"
+                  ],
+                  [
+                    "Kurta",
+                    "0.4M"
+                  ],
+                  [
+                    "Fridge",
+                    "0.4M"
+                  ],
+                  [
+                    "1 month, total",
+                    "30.1M"
+                  ]
+                ],
+                "side": "left"
+              }
+            ]
+          }
+        ]
+      },
+      "seed": 96014
+    },
+    {
+      "id": "S1-07",
+      "scene": "Scene 1: Opening",
+      "secs": 2.8,
+      "place": "ROOM",
+      "shot": "medium close-up",
+      "anchor": [
+        "refs/room-empty.png"
+      ],
+      "picture": "SOURABH still in the card heap up to his chest, looking straight at the camera with a slow mischievous smile, one eyebrow raised, chin slightly down; OLDBOY frozen at the desk, soft behind",
+      "line": "SOURABH [mischievous, sly]: Ab toh... viral ho jaunga.",
+      "sound": "the last tick settles, a small sly sting under the line",
+      "edit": "Same room, same pencil style and light as the image. New shot: ",
+      "seed": 40868,
+      "motion": {
+        "note": "The stats panel stays, dimmed; the smile grows over 1 s before the line; pause beat before 'viral'.",
+        "layers": [
+          {
+            "type": "pause",
+            "at": 38,
+            "views": "4.7M views",
+            "icon": false
+          },
+          {
+            "type": "stats",
+            "head": [
+              "Followers",
+              "46K"
+            ],
+            "rows": [
+              [
+                "Agli Diwali",
+                "23.8M"
+              ],
+              [
+                "Mummy ka birthday",
+                "4.7M"
+              ],
+              [
+                "Mummy ka birthday 2",
+                "0.6M"
+              ],
+              [
+                "Kurta",
+                "0.4M"
+              ],
+              [
+                "Fridge",
+                "0.4M"
+              ],
+              [
+                "1 month, total",
+                "30.1M"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "S1-07b",
+      "scene": "Scene 1: Opening",
+      "secs": 1.2,
+      "place": "ROOM",
+      "shot": "medium",
+      "picture": "SOURABH in the card heap raises his right hand and swipes one finger sideways through the air; the falling cards snap into one neat tall stack beside his hand, the flood tidied; OLDBOY frozen mid-shout at the desk behind",
+      "line": "",
+      "sound": "a soft whoosh on the swipe, then a fast run of paper ticks as the cards snap into the stack",
+      "motion": {
+        "note": "Smug, he swipes to tidy the mess: the stats panel slides away and the falling cards snap into a neat stack (0.5 s). One stray card still flutters loose above it.",
+        "layers": [
+          {
+            "type": "pause",
+            "at": 38,
+            "icon": false,
+            "views": "4.7M views"
+          }
+        ]
+      }
+    },
+    {
+      "id": "S1-07c",
+      "scene": "Scene 1: Opening",
+      "secs": 0.9,
+      "place": "ROOM",
+      "shot": "medium close-up",
+      "picture": "One stray card flies off the stack and lands flat on SOURABH's face, covering it, his arms stopped mid-air in surprise; OLDBOY frozen behind",
+      "line": "",
+      "sound": "a flat paper slap, then half a second of silence",
+      "motion": {
+        "note": "A random stray card flies off the stack and slaps onto his face (4 frames). Hold 0.5 s: the puncture.",
+        "layers": [
+          {
+            "type": "pause",
+            "at": 38,
+            "icon": false,
+            "views": "4.7M views"
+          }
+        ]
+      }
+    },
+    {
+      "id": "S1-07d",
+      "scene": "Scene 1: Opening",
+      "secs": 1.8,
+      "place": "ROOM",
+      "shot": "medium close-up",
+      "picture": "SOURABH peels the card off his face and reads it, his smug smile dropping into a flat, unimpressed face, eyebrows rising; OLDBOY frozen behind",
+      "line": "",
+      "sound": "a paper peel; the room tone stays dead",
+      "motion": {
+        "note": "Insert the card face to camera for 1 s so we can read it: just one random comment, with its real like count.",
+        "layers": [
+          {
+            "type": "pause",
+            "at": 38,
+            "icon": false,
+            "views": "4.7M views"
+          },
+          {
+            "type": "cards",
+            "texts": [
+              "Main to pehle Saurabh ko 2 rapte maarti"
+            ],
+            "count": 1,
+            "seed": 2,
+            "area": [
+              10,
+              30,
+              45,
+              48
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "S1-07e",
+      "scene": "Scene 1: Opening",
+      "secs": 1.5,
+      "place": "ROOM",
+      "shot": "medium",
+      "picture": "SOURABH, holding the card, slowly turns his head to look over his shoulder at OLDBOY frozen at the desk, an idea forming, a tiny sly smile at one corner of his mouth",
+      "line": "",
+      "sound": "silence, one slow creak of his turn",
+      "motion": {
+        "note": "Still paused. Hold on the sly smile; the pause lifts on the cut to S1-08.",
+        "layers": [
+          {
+            "type": "pause",
+            "at": 38,
+            "icon": false,
+            "views": "4.7M views"
+          }
+        ]
+      }
+    },
+    {
+      "id": "S1-08",
+      "scene": "Scene 1: Opening",
+      "secs": 3,
+      "place": "ROOM",
+      "shot": "medium wide",
+      "anchor": [
+        "refs/room-old-space.png"
+      ],
+      "picture": "The pause lifts: SOURABH stands up out of the heap holding the card and turns to OLDBOY, who blinks back to life at the desk, hand back on the mouse, eyes on the monitor",
+      "line": "OLDBOY [still in the game]: Kya? Mera match chal raha hai.",
+      "sound": "whoosh, colour pops back; the pause lifts: far off in the kitchen the spoon finally lands, CLANG",
+      "motion": {
+        "note": "The pause lifts: tint, icon and bar fade out, the game audio snaps back, the old one unfreezes. He holds the card up beside the old one (0.6 s).",
+        "layers": [
+          {
+            "type": "cards",
+            "texts": [
+              "Main to pehle Saurabh ko 2 rapte maarti"
+            ],
+            "count": 1,
+            "seed": 2,
+            "area": [
+              35,
+              4,
+              65,
+              22
+            ]
+          }
+        ]
+      },
+      "seed": 82942
+    },
+    {
+      "id": "S1-09",
+      "scene": "Scene 1: Opening",
+      "secs": 2,
+      "place": "ROOM",
+      "shot": "medium",
+      "anchor": [
+        "refs/key-S1-09.png"
+      ],
+      "picture": "Medium two-shot, close: SOURABH on the left, face very formal and straight, gives two small polite pats on the cheek of OLDBOY sitting in the office chair on the right, who looks up at him confused",
+      "line": "SOURABH [like reading a notice]: Public demand hai.",
+      "sound": "pat pat",
+      "edit": "Same room, same two people, same poses and staging, same pencil style as the image. Keep this shot: ",
+      "seed": 24751
+    },
+    {
+      "id": "S1-10",
+      "scene": "Scene 1: Opening",
+      "secs": 3,
+      "place": "ROOM",
+      "shot": "medium",
+      "anchor": [
+        "refs/room-old-space.png"
+      ],
+      "picture": "Medium shot: SOURABH on the left rolling up his t-shirt sleeve, jaw set, determined eyes on OLDBOY in the office chair on the right, who leans back away from him",
+      "line": "",
+      "sound": "slap roll, faster and faster, stops dead on 1000",
+      "motion": {
+        "note": "A reply card drops in under the first one (0.3 s). Then a speed-blur smear over both of them, the slap roll on sound only, stopping dead. (Slap counter removed: no sticker info.)",
+        "layers": [
+          {
+            "type": "cards",
+            "texts": [
+              "2 kam hai, 1000 chaante"
+            ],
+            "count": 1,
+            "seed": 4,
+            "area": [
+              35,
+              4,
+              65,
+              22
+            ]
+          }
+        ]
+      },
+      "seed": 57286
+    },
+    {
+      "id": "S1-11",
+      "scene": "Scene 1: Opening",
+      "secs": 2,
+      "place": "ROOM",
+      "shot": "medium close-up",
+      "anchor": [
+        "refs/key-S1-12.png"
+      ],
+      "picture": "Medium close-up of OLDBOY alone, slumped sideways in the office chair, spiral dizzy eyes, mouth hanging open, little cartoon stars around his head; his face dry",
+      "line": "OLDBOY [dizzy]: Kisne... likha... yeh?",
+      "sound": "cartoon tweets",
+      "edit": "Same room, same pencil style and light as the image. The curly-haired boy is the boy from the image. New shot: ",
+      "seed": 95284
+    },
+    {
+      "id": "S1-12",
+      "scene": "Scene 1: Opening",
+      "secs": 2.8,
+      "place": "ROOM",
+      "shot": "medium",
+      "anchor": [
+        "refs/key-S1-12.png"
+      ],
+      "picture": "SOURABH stands beside the small wooden bedside table in the foreground, one hand on his chin, eyes down on the table, one eyebrow rising, a sly idea forming; OLDBOY dizzy in the office chair on the right",
+      "line": "",
+      "sound": "card thud, then silence, 0.8 s hold",
+      "motion": {
+        "note": "A third card thuds in (0.2 s). He looks at the card, the side table, then us: three eye moves, 0.6 s each.",
+        "layers": [
+          {
+            "type": "cards",
+            "texts": [
+              "table phek ke maaro"
+            ],
+            "count": 1,
+            "seed": 9,
+            "area": [
+              35,
+              4,
+              65,
+              22
+            ]
+          }
+        ]
+      },
+      "edit": "Same room, same two people, same poses and staging, same pencil style as the image. Keep this shot: ",
+      "seed": 95018
+    },
+    {
+      "id": "S1-13",
+      "scene": "Scene 1: Opening",
+      "secs": 2,
+      "place": "ROOM",
+      "shot": "wide",
+      "anchor": [
+        "refs/key-S1-13.png"
+      ],
+      "picture": "Low angle wide shot: SOURABH in the middle lifting the small wooden bedside table high above his head with both arms shaking; OLDBOY on his knees on the floor on the right, both hands raised in front of him, eyes wide, panicking",
+      "line": "OLDBOY [panicking]: Bhai ruko! Main tum hi toh hoon!",
+      "sound": "wood creak, grunt",
+      "edit": "Same room, same two people, same poses and staging, same pencil style as the image. Keep this shot: ",
+      "seed": 19041
+    },
+    {
+      "id": "S1-14",
+      "scene": "Scene 1: Opening",
+      "secs": 2.6,
+      "place": "ROOM",
+      "shot": "wide",
+      "anchor": [
+        "refs/key-S1-14.png"
+      ],
+      "picture": "SOURABH frozen with the small wooden bedside table above his head, OLDBOY frozen on his knees with palms up; both heads turned to the open door in the back wall, where only a dark silhouette and its long shadow fall across the floor",
+      "line": "MUMMY [off, calm, ordinary]: Beta, table nayi hai.",
+      "sound": "0.6 s hold, both frozen",
+      "edit": "Same room, same two people, same poses and staging, same pencil style as the image. Keep this shot: ",
+      "seed": 2148
+    },
+    {
+      "id": "S1-15",
+      "scene": "Scene 1: Opening",
+      "secs": 2,
+      "place": "ROOM",
+      "shot": "medium",
+      "anchor": [
+        "refs/room-old-space.png"
+      ],
+      "picture": "Medium shot: SOURABH bending to set the small wooden bedside table down on the floor very gently with both hands, eyes lowered, obedient; OLDBOY on the floor on the right watching",
+      "line": "SOURABH [instantly obedient]: Ji Mummy.",
+      "sound": "soft set-down",
+      "seed": 37633
+    },
+    {
+      "id": "S1-16",
+      "scene": "Scene 1: Opening",
+      "secs": 2,
+      "place": "ROOM",
+      "shot": "medium",
+      "anchor": [
+        "refs/room-empty.png"
+      ],
+      "picture": "Medium shot at eye level: SOURABH alone sitting on the edge of the small wooden bedside table, forearms on his knees, looking at the camera, face plain and honest, no smile",
+      "line": "SOURABH [honest]: Galti thi. Maanta hoon.",
+      "sound": "room tone",
+      "edit": "Same room, same pencil style and light as the image. New shot: ",
+      "seed": 78293
+    },
+    {
+      "id": "S1-17",
+      "scene": "Scene 1: Opening",
+      "secs": 3,
+      "place": "ROOM",
+      "shot": "medium close-up",
+      "anchor": [
+        "refs/room-empty.png"
+      ],
+      "picture": "Medium close-up: SOURABH alone sitting on the side table, a small real smile, eyes soft, looking at the camera, the monitor glowing softly behind him",
+      "line": "SOURABH [warm]: Aur itni saari gaaliyon ke liye... thank you. Sach mein.",
+      "sound": "",
+      "edit": "Same room, same pencil style and light as the image. New shot: ",
+      "seed": 22251
+    },
+    {
+      "id": "S1-18",
+      "scene": "Scene 1: Opening",
+      "secs": 3,
+      "place": "ROOM",
+      "shot": "medium",
+      "anchor": [
+        "refs/room-old-space.png"
+      ],
+      "picture": "Medium two-shot: SOURABH and OLDBOY both kneeling side by side on the rug, SOURABH on the left with his right arm around OLDBOY's shoulders, leaning toward the camera with a sly half smile, one eyebrow up; OLDBOY on the right, dizzy, slumped against him",
+      "line": "SOURABH [conspiratorial]: Aur haan. Aage se jis bhi story mein kisi ko daant padni ho...",
+      "sound": "",
+      "seed": 14315
+    },
+    {
+      "id": "S1-19",
+      "scene": "Scene 1: Opening",
+      "secs": 2,
+      "place": "ROOM",
+      "shot": "medium",
+      "anchor": [
+        "refs/room-old-space.png"
+      ],
+      "picture": "Medium shot: SOURABH on the left pushing OLDBOY forward toward the camera with both hands on his shoulders and laughing out loud, head back; OLDBOY in front on the right with a flat defeated face",
+      "line": "SOURABH [laughing]: ...yeh hai na! OLDBOY [defeated]: Phir se?",
+      "sound": "",
+      "seed": 95663
+    },
+    {
+      "id": "S1-20",
+      "scene": "Scene 1: Opening",
+      "secs": 2.5,
+      "place": "ROOM",
+      "shot": "medium close-up",
+      "anchor": [
+        "refs/room-empty.png"
+      ],
+      "picture": "Medium close-up: SOURABH alone, grinning, reaching one hand toward the camera, his near hand large and slightly cut by the frame edge, the room behind him smaller and softer",
+      "line": "SOURABH [grin]: Chalo, ab tumhari baari.",
+      "sound": "paper rustle, into the comments",
+      "edit": "Same room, same pencil style and light as the image. New shot: ",
+      "motion": {
+        "note": "He pulls the top comment card toward the lens: it grows from his hand to fill the frame (0.8 s), the cut goes into the comment section.",
+        "layers": [
+          {
+            "type": "cards",
+            "texts": [
+              "Main Sourabh nahi hu"
+            ],
+            "count": 1,
+            "seed": 1,
+            "area": [
+              40,
+              40,
+              70,
+              60
+            ]
+          }
+        ]
+      },
+      "seed": 19808
+    },
+    {
+      "id": "S1-20b",
+      "scene": "Scene 1: Opening",
+      "secs": 0.8,
+      "place": "ROOM",
+      "shot": "extreme close-up",
+      "picture": "SOURABH's reaching hand fills the frame, fingers spread, about to grab the camera, his grin soft behind it",
+      "line": "",
+      "sound": "a grab, paper rustle, straight into the comment section",
+      "motion": {
+        "note": "The hand closes over the lens (4 frames) and the cut goes straight into the comment section."
+      }
+    },
+    {
+      "id": "S2-01",
+      "scene": "Scene 2: The roast",
+      "secs": 6.0,
+      "place": "ROOM",
+      "shot": "",
+      "picture": "MEDIUM. SOURABH straightens his tee, big presenter smile to camera. OLDBOY behind, scrolling, not looking up.",
+      "line": "SOURABH [proud, presenter voice]: Namaste! Main hoon Sourabh. Nineteen saal ka. Ekdum disciplined. Alarm ki pehli ring pe uth jaata hoon.",
+      "sound": "Room tone, game loop low."
+    },
+    {
+      "id": "S2-02",
+      "scene": "Scene 2: The roast",
+      "secs": 2.0,
+      "place": "ROOM",
+      "shot": "",
+      "picture": "OLDBOY, a small smirk, plays an alarm sound on his phone (a prank). In the same instant both boys flop one hand toward the sound, eyes half shut, heads tilted the same way.",
+      "line": "OLDBOY + SOURABH [together, sleepy mumble]: Bas paanch minute...",
+      "sound": "Loud alarm tone, cut dead by OLD's thumb after the line."
+    },
+    {
+      "id": "S2-03",
+      "scene": "Scene 2: The roast",
+      "secs": 1.0,
+      "place": "ROOM",
+      "shot": "",
+      "picture": "SOURABH's eyes snap open. He looks at his own floppy hand, then at camera, and hides it behind his back.",
+      "line": "",
+      "sound": "# HOLD 0.8 s"
+    },
+    {
+      "id": "S2-04",
+      "scene": "Scene 2: The roast",
+      "secs": 2.0,
+      "place": "ROOM",
+      "shot": "",
+      "picture": "SOURABH turns side on, flexes one arm.",
+      "line": "SOURABH [showing off, quick]: Aur fitness? Daily gym.",
+      "sound": ""
+    },
+    {
+      "id": "S2-05",
+      "scene": "Scene 2: The roast",
+      "secs": 2.0,
+      "place": "ROOM",
+      "shot": "",
+      "picture": "OLDBOY pulls a gym bag out from under the clothes pile and holds it up: brand new, the shop tag still swinging on the zip. He flicks the tag so it spins.",
+      "line": "OLDBOY [flat, not looking up]: Three months ki fees bhari thi.",
+      "sound": "The tag ticking against the zip."
+    },
+    {
+      "id": "S2-06",
+      "scene": "Scene 2: The roast",
+      "secs": 1.5,
+      "place": "ROOM",
+      "shot": "",
+      "picture": "SOURABH lunges back and claps a hand over OLDBOY's mouth. OLDBOY licks the palm. SOURABH yanks it away.",
+      "line": "SOURABH [disgusted]: Chhee!",
+      "sound": "Palm slap, a wet lick."
+    },
+    {
+      "id": "S2-06b",
+      "scene": "Scene 2: The roast",
+      "secs": 2.5,
+      "place": "ROOM",
+      "shot": "",
+      "picture": "SOURABH wipes his palm on his tee. OLDBOY, delighted, clear as a bell.",
+      "line": "OLDBOY [delighted, fast]: Gaye hum ek din!",
+      "sound": ""
+    },
+    {
+      "id": "S2-07",
+      "scene": "Scene 2: The roast",
+      "secs": 3.0,
+      "place": "ROOM",
+      "shot": "",
+      "picture": "SOURABH back at camera, wiping his palm on his tee, calm and wise, open palm.",
+      "line": "SOURABH [very sure]: Aur phone? Main phone chalata hoon. Phone mujhe nahi chalata.",
+      "sound": ""
+    },
+    {
+      "id": "S2-08",
+      "scene": "Scene 2: The roast",
+      "secs": 3.0,
+      "place": "ROOM",
+      "shot": "",
+      "picture": "A notification ding. WIDE: SOURABH's hand shoots into his pocket and OLDBOY's hand shoots to his phone, same speed, same angle; both heads snap down. SOURABH freezes mid-grab, then slowly, without looking at camera, pulls the phone out anyway and reads it.",
+      "line": "",
+      "sound": "Ding; two pocket rustles landing together; # HOLD 1 s"
+    },
+    {
+      "id": "S2-09",
+      "scene": "Scene 2: The roast",
+      "secs": 2.0,
+      "place": "ROOM",
+      "shot": "",
+      "picture": "OLDBOY, gleeful, waves his phone. SOURABH sighs, turns to camera and taps the viewer's screen with one finger (the power from the opening) mid-word. Ripple on the glass. OLDBOY's mouth keeps going: no sound.",
+      "line": "OLDBOY [gleeful, fast]: Screen time dekhoge? Kal ka nine ghan...",
+      "sound": "Glass tap on \"ghan\"; OLD's voice and the game loop drop out."
+    },
+    {
+      "id": "S2-10",
+      "scene": "Scene 2: The roast",
+      "secs": 3.0,
+      "place": "ROOM",
+      "shot": "",
+      "picture": "SOURABH, relieved and smug, to camera; OLDBOY, still mouthing silently and flapping his arms, gets up and comes to stand at SOURABH's shoulder.",
+      "line": "SOURABH [smug, calm]: Toh. Jaise main keh raha tha. Mature. Focused.",
+      "sound": "Near silence, only NEW."
+    },
+    {
+      "id": "S2-11",
+      "scene": "Scene 2: The roast",
+      "secs": 2.0,
+      "place": "ROOM",
+      "shot": "",
+      "picture": "SOURABH lifts his finger for emphasis. OLDBOY calmly takes SOURABH's wrist and taps the screen with SOURABH's own finger. SOURABH stares at his own hand.",
+      "line": "",
+      "sound": "Glass tap; room tone and game loop snap back. # HOLD 0.6 s"
+    },
+    {
+      "id": "S2-12",
+      "scene": "Scene 2: The roast",
+      "secs": 5.0,
+      "place": "ROOM",
+      "shot": "",
+      "picture": "OLDBOY leans past SOURABH toward the camera, half whisper, savouring it. SOURABH frozen, smile stuck.",
+      "line": "OLDBOY [gleeful, low, confiding]: Aur ye intro? Kal raat hum two baje tak shishe ke saamne practice kar rahe the. Forty-two baar.",
+      "sound": ""
+    },
+    {
+      "id": "S2-13",
+      "scene": "Scene 2: The roast",
+      "secs": 1.0,
+      "place": "ROOM",
+      "shot": "",
+      "picture": "SOURABH's smile cracks at one corner.",
+      "line": "",
+      "sound": "# HOLD 1 s The game loop alone."
+    },
+    {
+      "id": "S2-14",
+      "scene": "Scene 2: The roast",
+      "secs": 4.0,
+      "place": "ROOM",
+      "shot": "",
+      "picture": "OLDBOY turns to SOURABH and starts the line on the poke: squints, pokes SOURABH's cheek, then touches his own, puzzled. Not a joke now: he means it.",
+      "line": "OLDBOY [genuinely curious, slow]: Ek minute. Hum ek hi hain na? Toh ye chehra... kiska hai?",
+      "sound": "The game loop stops (a small game-over chime)."
+    },
+    {
+      "id": "S2-15",
+      "scene": "Scene 2: The roast",
+      "secs": 2.5,
+      "place": "ROOM",
+      "shot": "",
+      "picture": "SOURABH's hands fly up and cover his own face by reflex. Slow push in; he peeks at us through two fingers.",
+      "line": "",
+      "sound": "Silence, one soft low note. # HOLD 1.5 s Cut to scene 3."
+    }
+  ],
+  "names": {
+    "OLDBOY": "Old Sourabh",
+    "SOURABH": "Sourabh",
+    "MUMMY": "Mummy"
+  }
+}

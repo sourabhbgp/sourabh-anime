@@ -1,0 +1,204 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import '@fontsource-variable/geist';
+
+@custom-variant dark (&:is(.dark *));
+
+/* Hover styles never apply to a control that is off, so a disabled button can keep pointer events
+   (for the not-allowed cursor) without lighting up under the mouse. */
+@custom-variant hover {
+  @media (hover: hover) {
+    &:hover:not(:disabled):not([aria-disabled='true']) {
+      @slot;
+    }
+  }
+}
+
+/* Copied from sourabh-community web/src/index.css (docs/plans/redesign-studio-style.md 2.3): white page, ink text, one indigo accent spent on
+   data, links and the one main button. Green, amber and red for status only. Flat cards with alpha
+   borders. Chosen states are ink (--chip-active), resting controls --chip. */
+:root {
+  --radius: 0.75rem;
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.21 0.006 285.885);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.21 0.006 285.885);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.21 0.006 285.885);
+  --primary: oklch(0.511 0.262 276.966);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.967 0.001 286.375);
+  --secondary-foreground: oklch(0.21 0.006 285.885);
+  --muted: oklch(0.967 0.001 286.375);
+  --muted-foreground: oklch(0.508 0.016 285.938);
+  --accent: oklch(0.962 0.018 272.314);
+  --accent-foreground: oklch(0.359 0.144 278.697);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0 0 0 / 10%);
+  --input: oklch(0 0 0 / 12%);
+  --chip: oklch(0 0 0 / 5%);
+  --chip-active: var(--foreground);
+  --chip-active-foreground: var(--background);
+  --track: oklch(0 0 0 / 8%);
+  --ring: oklch(0.585 0.233 277.117);
+  --success: oklch(0.596 0.145 163.225);
+  --success-soft: oklch(0.95 0.052 163.051);
+  --warning: oklch(0.555 0.163 48.998);
+  --warning-soft: oklch(0.962 0.059 95.617);
+  --danger: oklch(0.577 0.245 27.325);
+  --danger-soft: oklch(0.936 0.032 17.717);
+  --chart-1: oklch(0.511 0.262 276.966);
+  --chart-2: oklch(0.785 0.115 274.713);
+  --chart-3: oklch(0.87 0.065 274.039);
+  --mat: oklch(0.2 0.004 285);
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.37 0.013 285.805);
+  --sidebar-primary: oklch(0.511 0.262 276.966);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: var(--chip);
+  --sidebar-accent-foreground: var(--foreground);
+  --sidebar-border: var(--border);
+  --sidebar-ring: oklch(0.585 0.233 277.117);
+}
+
+.dark {
+  --background: oklch(0.141 0.005 285.823);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.165 0.006 285.8);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.21 0.006 285.885);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.673 0.182 276.935);
+  --primary-foreground: oklch(0.141 0.005 285.823);
+  --secondary: oklch(0.274 0.006 286.033);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.244 0.006 285.97);
+  --muted-foreground: oklch(0.705 0.015 286.067);
+  --accent: oklch(0.283 0.07 277);
+  --accent-foreground: oklch(0.87 0.065 274.039);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 13%);
+  --chip: oklch(1 0 0 / 10%);
+  --chip-active: var(--foreground);
+  --chip-active-foreground: var(--background);
+  --track: oklch(1 0 0 / 12%);
+  --ring: oklch(0.673 0.182 276.935);
+  --success: oklch(0.765 0.177 163.223);
+  --success-soft: oklch(0.3 0.06 163);
+  --warning: oklch(0.828 0.189 84.429);
+  --warning-soft: oklch(0.3 0.06 75);
+  --danger: oklch(0.704 0.191 22.216);
+  --danger-soft: oklch(0.3 0.08 22);
+  --chart-1: oklch(0.673 0.182 276.935);
+  --chart-2: oklch(0.55 0.15 277);
+  --chart-3: oklch(0.359 0.1 278);
+  --mat: oklch(0.1 0.004 285);
+  --sidebar: oklch(0.163 0.005 285.8);
+  --sidebar-foreground: oklch(0.85 0.006 286);
+  --sidebar-primary: oklch(0.673 0.182 276.935);
+  --sidebar-primary-foreground: oklch(0.141 0.005 285.823);
+  --sidebar-accent: var(--chip);
+  --sidebar-accent-foreground: var(--foreground);
+  --sidebar-border: var(--border);
+  --sidebar-ring: oklch(0.673 0.182 276.935);
+}
+
+@theme inline {
+  --font-sans: 'Geist Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, monospace;
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-mat: var(--mat);
+  --color-chip: var(--chip);
+  --color-chip-active: var(--chip-active);
+  --color-chip-active-foreground: var(--chip-active-foreground);
+  --color-track: var(--track);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: 'cv11', 'ss01';
+  }
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+  /* One cursor rule for the whole app: a hand on everything that can be pressed, "not allowed" on
+     everything switched off. No per-element cursor classes; only a plain element with a click handler
+     (a table row, a card) still needs `cursor-pointer`. */
+  :where(
+    button,
+    [role='button'],
+    [role='tab'],
+    [role='checkbox'],
+    [role='switch'],
+    [role='menuitem'],
+    [role='menuitemcheckbox'],
+    [role='option'],
+    [role='radio'],
+    summary,
+    select,
+    label[for],
+    input[type='checkbox'],
+    input[type='radio'],
+    input[type='range'],
+    input[type='file'],
+    input[type='color']
+  ) {
+    cursor: pointer;
+  }
+  /* After the hand and with the same weight, so "off" always wins, also on a button with aria-disabled. */
+  :where(:disabled, [aria-disabled='true']) {
+    cursor: not-allowed;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

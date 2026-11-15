@@ -191,3 +191,20 @@ scripts/node_modules
 projects/everyday-ai-totli-zabaan-hi/hook-test/build/dive-frames/
 docs/research/stroke-speech-refs/*.m4a
 *.m4a
+
+# Studio (studio/README.md): build, packages, thumbnails, local state, fixture pictures
+studio/node_modules/
+studio/dist/
+studio/.cache/
+studio/.state/
+studio/.phase1
+studio/.done
+studio/fixtures/**/*.png
+studio/fixtures/*/*/studio/
+studio/fixtures/*/pool/
+# Studio files per board: only events.jsonl goes to git (studio/CONTRACT.md)
+projects/*/*/studio/status.json
+projects/*/*/studio/rejects.json
+projects/*/*/studio/hold.json
+projects/*/*/studio/agents/
+projects/*/*/studio/versions/
