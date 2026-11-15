@@ -88,6 +88,10 @@ export function App() {
   const [story, setStory] = useState(null);
   const [sheet, setSheet] = useState(read('studio.sheet') === '1');
   const [light, setLightState] = useState(isLight());
+  const [showTest, setShowTest] = useState(read('studio.showTest') === '1');
+  useEffect(() => {
+    showTestRef.current = showTest;
+  }, [showTest]);
   const [loaded, setLoaded] = useState(false);
   const stream = useRef(null);
   const undo = useRef([]);
@@ -98,7 +102,28 @@ export function App() {
 
   // ---------- loading ----------
 
-  const refreshBoards = useCallback(() => api.boards().then((r) => (setBoards(r.boards), r)), []);
+  // Board summaries (switcher order, "Reel X: 5 new"), refreshed every 5 s while the page is visible.
+  const seen = useRef({}); // board -> versions already seen (the open board is always seen)
+  const currentRef = useRef(null);
+  const showTestRef = useRef(false);
+  const [elsewhere, setElsewhere] = useState(null);
+  const refreshBoards = useCallback(
+    () =>
+      api.boards().then((r) => {
+        for (const b of r.boards) if (seen.current[b.id] == null || b.id === currentRef.current) seen.current[b.id] = b.versions;
+        const other = r.boards
+          .filter((b) => b.id !== currentRef.current && (!b.test || showTestRef.current) && b.versions > seen.current[b.id])
+          .sort((a, b) => (b.lastActivity || 0) - (a.lastActivity || 0))[0];
+        setElsewhere(other ? { id: other.id, title: other.title || other.id, n: other.versions - seen.current[other.id] } : null);
+        setBoards(r.boards);
+        return r;
+      }),
+    [],
+  );
+  useEffect(() => {
+    const t = setInterval(() => document.visibilityState === 'visible' && refreshBoards().catch(() => {}), 5000);
+    return () => clearInterval(t);
+  }, [refreshBoards]);
 
   const loadBoard = useCallback(async (id, why) => {
     const b = await api.board(id);
@@ -123,6 +148,8 @@ export function App() {
     async (id) => {
       stream.current?.close();
       setCurrent(id);
+      currentRef.current = id;
+      setElsewhere((e) => (e?.id === id ? null : e));
       setView('board');
       setCloser(false);
       setEnd(null);
@@ -154,7 +181,10 @@ export function App() {
   useEffect(() => {
     refreshBoards().then((r) => {
       setLoaded(true);
-      open(r.current);
+      // Open on the board with the most recent activity (else the last one opened).
+      const id = r.recent || r.current;
+      if (id && id !== r.current) api.setCurrent(id).catch(() => {});
+      open(id);
     });
     return () => stream.current?.close();
   }, [refreshBoards, open]);
@@ -604,7 +634,7 @@ export function App() {
           current={current}
           title={board?.title}
           hasBoard={!!board}
-          onSwitch={(id) => api.setCurrent(id).then(() => open(id))}
+          onSwitch={(id) => api.setCurrent(id).then(() => (open(id), refreshBoards()))}
           onAdd={() => setAdding(true)}
           filter={filter}
           onFilter={(k) => openFilter(k)}
@@ -634,6 +664,14 @@ export function App() {
           cols={cols}
           colsPref={colsPref}
           onCols={setCols}
+          showTest={showTest}
+          onRefreshBoards={refreshBoards}
+          elsewhere={elsewhere}
+          onShowTest={(on) => {
+            store('studio.showTest', on ? '1' : '0');
+            setShowTest(on);
+            refreshBoards();
+          }}
         />
         {board?.konteError && <p className="m-0 px-6 py-1.5 text-[13px] text-warning">konte.json could not be read ({board.konteError}). Showing the last good version.</p>}
 

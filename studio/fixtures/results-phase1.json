@@ -1,13 +1,13 @@
 {
- "when": "2026-11-15T17:04:42.903Z",
+ "when": "2026-11-15T17:15:21.410Z",
  "browser": {
   "mode": "background window",
   "fps": 121,
   "visibility": "visible"
  },
  "burst": {
-  "maxMs": 346.699951171875,
-  "medianMs": 328.5,
+  "maxMs": 346.39990234375,
+  "medianMs": 328.89990234375,
   "cls": 0,
   "boxDeltaPx": 0,
   "boxes": 67,
@@ -27,24 +27,24 @@
  "redraw": {
   "atomic": {
    "blank": 0,
-   "samples": 1220,
-   "maxMs": 324.300048828125
+   "samples": 1160,
+   "maxMs": 322.199951171875
   },
   "cp": {
    "blank": 0,
-   "samples": 2170,
-   "maxMs": 323.300048828125
+   "samples": 1145,
+   "maxMs": 321.89990234375
   },
   "chunks": {
    "blank": 0,
-   "samples": 6795,
-   "maxMs": 302.89990234375
+   "samples": 4510,
+   "maxMs": 315.89990234375
   }
  },
  "restart": {
   "killedAfterMs": 900,
-  "downMs": 1687,
-  "caughtUpMs": 1235,
+  "downMs": 1723,
+  "caughtUpMs": 1131,
   "shown": 20
  },
  "totli": {
@@ -63,7 +63,7 @@
    "unsent": 0,
    "unplaced": 0
   },
-  "rssMB": 102
+  "rssMB": 101
  },
  "results": [
   {
@@ -79,7 +79,7 @@
   {
    "name": "burst: each visible under 2 s after its write finished",
    "ok": true,
-   "detail": "max 347 ms, median 329 ms"
+   "detail": "max 346 ms, median 329 ms"
   },
   {
    "name": "burst: zero layout shift (CLS)",
@@ -119,22 +119,22 @@
   {
    "name": "redraw 5 (atomic): every new version shown, no blank frame",
    "ok": true,
-   "detail": "0 blank of 1220 samples, max 324 ms"
+   "detail": "0 blank of 1160 samples, max 322 ms"
   },
   {
    "name": "redraw 5 (cp): every new version shown, no blank frame",
    "ok": true,
-   "detail": "0 blank of 2170 samples, max 323 ms"
+   "detail": "0 blank of 1145 samples, max 322 ms"
   },
   {
    "name": "redraw 5 (chunks): every new version shown, no blank frame",
    "ok": true,
-   "detail": "0 blank of 6795 samples, max 303 ms"
+   "detail": "0 blank of 4510 samples, max 316 ms"
   },
   {
    "name": "kill and restart mid-burst: the page catches up by itself",
    "ok": true,
-   "detail": "20 of 20, all in the page 1235 ms after restart"
+   "detail": "20 of 20, all in the page 1131 ms after restart"
   },
   {
    "name": "reel 8's real konte.json: 72 cuts, 133 slots (2 pictures shared by two cuts), every picture loads when scrolled to",
@@ -144,7 +144,7 @@
   {
    "name": "server RAM under 150 MB with 135 slots (133 files)",
    "ok": true,
-   "detail": "102 MB"
+   "detail": "101 MB"
   }
  ]
 }

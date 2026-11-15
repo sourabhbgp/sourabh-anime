@@ -40,9 +40,19 @@ agent writes BOARD/frames/S1-03b.png (tmp + rename, or in place)
   board is a slot, frame id = file name), `hub.js` (SSE: a page that reconnects sends its last event number and
   gets every frame changed since), `registry.js` (boards added, settings), `media.js` (decode, thumbnails;
   one ingest at a time, sharp cache off, keeps RSS under 150 MB with real 1920x1080 frames), `index.js` (routes).
-- **Page** (`web/src/`): React 19, Tailwind v4 and shadcn pieces copied from sourabh-community (tokens in
-  `index.css`). `lib/store.js` keeps frames outside React; each card listens to its own frame id, so one event
-  re-renders one card. `lib/stream.js` is the SSE client. `App.jsx` has the keys (`docs/plans/studio-keys.md`).
+- **Page** (`web/src/`), built to `docs/plans/studio-ux.md`: React 19, Tailwind v4 and shadcn pieces copied from
+  sourabh-community, dark screening-room tokens in `index.css` (light look in the menu). `lib/store.js` keeps frames,
+  focus and selection outside React; each picture slot listens to its own frame id, so one event re-renders one slot.
+  `lib/stream.js` is the SSE client. `App.jsx` holds the views and every key (studio-ux.md section 8).
+  - **Board** (`features/Board.jsx`): a contact sheet. Its geometry is computed (row flow like CSS grid, heights from
+    the aspect and the column count), so only the rows in view plus two screens are rendered, each at its exact place;
+    `lib/lazy.js` fetches a thumbnail only when its box is within a screen of the view. Picture size: `=` or `+`
+    bigger, `-` smaller (1 to 8 columns, or Auto), per board, also in the grid popover. `?novirtual=1` renders
+    every row (for comparison only).
+  - **Review** (`features/Review.jsx`): one cut fills the window by the spec's fit rule, full PNGs, a caption about
+    the focused frame; the next and previous cut's full pictures are preloaded. Space looks closer, V flips old and
+    new in place, T opens the cut text sheet.
+  - **Status line** (`features/StatusLine.jsx`): where he is, one message slot (no toasts), the selection bar.
 - **Verdicts** name the version seen: a redraw that lands first makes the server refuse ("redrawn since, look
   again"). The latest verdict on a version wins, which is how undo works (`cleared` puts it back to needs
   approval). Rejects are saved at once and go to agents as a round when Send is pressed (or at once with the
@@ -58,15 +68,20 @@ Chrome that never takes focus (the ui-testing skill) and Playwright from `~/Desk
 package; set `PLAYWRIGHT_DIR` to use another copy). `STUDIO_HEADLESS=1` runs headless instead.
 
 ```
-node studio/tools/make-fixtures.mjs        # synth, totli (reel 8 konte), intro (cuts-to-konte), dothaliyan
+node studio/tools/make-fixtures.mjs        # synth, totli (reel 8 konte), intro (cuts-to-konte), dothaliyan, big
 npm --prefix studio run build
 node studio/tools/test-ingest.mjs          # 3 write modes, no browser
 node studio/tools/test-phase1.mjs          # burst, layout shift, redraw, kill/restart, reel 8, RAM
 node studio/tools/test-phase2.mjs          # verdicts, rounds, filters, restart, stale
 node studio/tools/test-phase3.mjs          # bulk, keyboard pass, every key
+node studio/tools/test-review-fit.mjs      # every fixture cut fits Review at 1440 x 813, Down visits every cut
+node studio/tools/test-clickthrough.mjs    # sheet edits, agents, switcher, Lock, size control, server down
+node studio/tools/test-big.mjs             # 1000 slots: pictures in the page, memory, scroll, burst (make-fixtures big first)
 node studio/tools/rss.mjs do-thaliyan      # server memory with a board
 node studio/tools/look.mjs do-thaliyan --cuts S1-01,S1-02   # screenshots in fixtures/shots/
 ```
 
-`burst.mjs` and `redraw.mjs` also run alone against any board COPY: `--mode atomic|cp|chunks`.
+`burst.mjs` and `redraw.mjs` also run alone against any board COPY: `--mode atomic|cp|chunks|stall`.
+Careful: `make-fixtures.mjs <name>` deletes and rebuilds that fixture folder, including any `board/studio/` history a
+running Studio on 4747 keeps there (the intro fixture is in use on 4747 now).
 `cuts-to-konte.mjs <folder>` turns an older `cuts.json` into a `konte.json` (run it on a copy).

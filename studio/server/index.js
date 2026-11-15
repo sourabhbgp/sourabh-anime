@@ -23,7 +23,12 @@ app.get('/api/health', (req, res) =>
   res.json({ ok: true, rss: process.memoryUsage().rss, up: process.uptime(), ingest: Object.fromEntries([...registry.boards].map(([id, b]) => [id, b.stats])) }),
 );
 
-app.get('/api/boards', (req, res) => res.json({ boards: registry.list(), current: registry.state.current, candidates: registry.candidates() }));
+app.get('/api/boards', (req, res) => {
+  const boards = registry.list();
+  // Studio opens on the real board with the most recent activity (else the last one opened).
+  const recent = boards.filter((b) => !b.test && b.lastActivity).sort((a, b) => b.lastActivity - a.lastActivity)[0];
+  res.json({ boards, current: registry.state.current, recent: recent?.id || null, candidates: registry.candidates() });
+});
 
 app.post('/api/boards', (req, res) => {
   try {

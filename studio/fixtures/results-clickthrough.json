@@ -101,14 +101,29 @@
    "detail": "[[\"studio.cols.x-studio-test-click--board\",\"3\"]]"
   },
   {
-   "name": "Add board lists boards that are not added yet",
+   "name": "Add board lists only projects/ boards",
    "ok": true,
-   "detail": ""
+   "detail": "Folders with a konte.json that Studio does not watch yet., , projects/everyday-ai-totli-zabaan-hi/board, Close"
+  },
+  {
+   "name": "test boards are hidden in the switcher until \"Show test boards\" is on, then listed with one line each",
+   "ok": true,
+   "detail": "YouTube intro: opening 'Public demand' | test: studio-test-click-intro/board, 55 frames, 39 to review / Fixture: made-up board (40 cuts, 100 slots) | drawing now, | test: studio-test-click/board, 101 frames, locked"
   },
   {
    "name": "the board switcher changes board",
    "ok": true,
    "detail": "YouTube intro: opening 'Public demand' -> made-up"
+  },
+  {
+   "name": "another board gets frames: the top bar shows \"Title: N new\"",
+   "ok": true,
+   "detail": "YouTube intro: opening 'Public demand': 3 new"
+  },
+  {
+   "name": "the link switches to that board and goes away",
+   "ok": true,
+   "detail": ""
   },
   {
    "name": "? opens the key sheet (Move, Judge, Select, See more)",

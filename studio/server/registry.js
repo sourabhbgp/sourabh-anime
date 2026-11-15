@@ -1,7 +1,7 @@
 // Which boards are added to Studio, which one is open, and per-board switches. Local state, not in git.
 import fs from 'node:fs';
 import path from 'node:path';
-import { REPO, STATE_DIR, STUDIO, boardIdOf } from './paths.js';
+import { REPO, STATE_DIR, boardIdOf } from './paths.js';
 import { writeAtomic } from './media.js';
 import { Board } from './board.js';
 
@@ -79,10 +79,8 @@ export class Registry {
   candidates() {
     const out = [];
     const added = new Set([...this.boards.values()].map((b) => b.rel));
-    for (const [root, depth] of [
-      [path.join(REPO, 'projects'), 2],
-      [path.join(STUDIO, 'fixtures'), 2],
-    ]) {
+    // Only real boards (projects/<p>/<b>/konte.json); test boards are added by their path (tests, the API).
+    for (const [root, depth] of [[path.join(REPO, 'projects'), 2]]) {
       let projects = [];
       try {
         projects = fs.readdirSync(root, { withFileTypes: true }).filter((d) => d.isDirectory());
@@ -109,6 +107,22 @@ export class Registry {
   }
 
   list() {
-    return [...this.boards.values()].map((b) => ({ id: b.id, rel: b.rel, title: b.konte.title, counts: b.counts(), locked: b.locked() }));
+    // A test board: a fixture in studio/fixtures/ or a copy outside the repo. The switcher hides them by default.
+    const now = Date.now();
+    return [...this.boards.values()].map((b) => {
+      const lastEvent = b.events.length ? Date.parse(b.events[b.events.length - 1].t) : 0;
+      const lastAgent = Math.max(0, ...b.agents.map((a) => Date.parse(a.at) || 0));
+      return {
+        id: b.id,
+        rel: b.rel,
+        title: b.konte.title,
+        counts: b.counts(),
+        locked: b.locked(),
+        test: b.rel.startsWith('studio/fixtures/') || path.isAbsolute(b.rel),
+        lastActivity: Math.max(lastEvent, lastAgent) || null,
+        drawingNow: b.agents.some((a) => now - (Date.parse(a.at) || 0) < 120000),
+        versions: b.events.reduce((n, e) => n + (e.type === 'version' ? 1 : 0), 0),
+      };
+    });
   }
 }

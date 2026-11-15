@@ -190,17 +190,40 @@ try {
   // the copy lives outside the repo, so the list shows repo boards; add the copy by its path through the API
   // the same way the dialog does, then switch with the menu
   const listed = await page.getByRole('dialog').innerText();
-  check('Add board lists boards that are not added yet', listed.includes('konte.json') || listed.includes('projects/'));
+  check('Add board lists only projects/ boards', listed.includes('projects/') && !listed.includes('studio/fixtures'), listed.split('\n').slice(2).join(', '));
   await key('Escape', 300);
-  await api('POST', '/api/boards', { path: t2.dir });
+  const { id: id2 } = await api('POST', '/api/boards', { path: t2.dir });
+  await until(async () => (await api('GET', `/api/boards/${id2}`)).counts.drawn === 47, 20000); // its startup ingest
+  await sleep(1000);
   await page.reload();
   await page.waitForSelector('[data-cut-row]');
   await sleep(500);
   const title2 = await page.locator('[data-board-switcher]').innerText();
+  // test boards (copies outside the repo here) are hidden until "Show test boards" is on
+  await page.locator('[data-board-switcher]').click();
+  await sleep(300);
+  const hidden = (await page.locator('[data-board-item]').count()) === 0;
+  await closeMenu();
+  await page.locator('[data-menu]').click();
+  await page.locator('[data-show-test]').click();
+  await sleep(400);
+  await closeMenu();
+  await page.locator('[data-board-switcher]').click();
+  await sleep(300);
+  const items = await page.locator('[data-board-item]').allInnerTexts();
+  check('test boards are hidden in the switcher until "Show test boards" is on, then listed with one line each', hidden && items.length === 2 && items.every((x) => /frames?, (\d+ to review|locked)/.test(x)), items.map((x) => x.replace(/\n/g, ' | ')).join(' / '));
+  await closeMenu();
   await page.locator('[data-board-switcher]').click();
   await page.getByRole('menuitem', { name: /Fixture: made-up board/ }).click();
   const switched = await until(async () => (await page.locator('[data-board-switcher]').innerText()).includes('Fixture: made-up board'));
   check('the board switcher changes board', title2.includes('YouTube intro') && !!switched, `${title2} -> made-up`);
+  // Another board gets new frames: a quiet "Title: N new" link in the top bar switches to it.
+  await burst({ board: t2.dir, n: 3, secs: 0.3, mode: 'atomic' });
+  const link = await until(async () => (await page.locator('[data-elsewhere]').count()) && (await page.locator('[data-elsewhere]').innerText()), 15000);
+  check('another board gets frames: the top bar shows "Title: N new"', /YouTube intro.*: 3 new$/.test(link || ''), link);
+  await page.locator('[data-elsewhere]').click();
+  const went = await until(async () => (await page.locator('[data-board-switcher]').innerText()).includes('YouTube intro'));
+  check('the link switches to that board and goes away', !!went && (await page.locator('[data-elsewhere]').count()) === 0);
   await until(async () => !(await page.locator('[role=menu]').count()), 2000);
   await sleep(400);
 
