@@ -44,7 +44,7 @@ async function closeMenu() {
 }
 try {
   await page.goto(`${BASE}/?debug=1`);
-  await page.waitForFunction(() => document.querySelectorAll('[data-cut-row]').length === 40);
+  await page.waitForFunction(() => document.querySelector('main')?.dataset.cutsTotal === '40');
   await sleep(500);
 
   // Lock: off while frames are open, in the menu with the reason
@@ -97,7 +97,7 @@ try {
   k.cuts.push({ id: 'S4-11', scene: 'Scene 4', secs: 2, shot: 'wide', panels: [{ img: 'frames/S4-11a.png', note: 'added while open' }], action: 'A new cut.', camera: '', dialogue: [], sound: '' });
   fs.writeFileSync(kf, JSON.stringify(k));
   await key('4', 300);
-  const added = await until(async () => (await page.locator('[data-cut-row="S4-11"]').count()) === 1);
+  const added = await until(async () => (await page.locator('main').getAttribute('data-cuts-total')) === '41');
   check('konte.json edited while open: the new cut appears and the message says so', !!added && /Sheet changed: 1 cut added/.test((await msg(page)) || ''), await msg(page));
   // a half-saved konte.json keeps the last good sheet and says so
   fs.writeFileSync(kf, '{"cuts": [ {"id": "S1-0');
@@ -107,7 +107,7 @@ try {
   await sleep(500);
   await key('4', 400);
   const warn = await page.locator('text=konte.json could not be read').count();
-  const rowsNow = await page.locator('[data-cut-row]').count();
+  const rowsNow = Number(await page.locator('main').getAttribute('data-cuts-total'));
   check('a half-saved konte.json keeps the last good sheet, with one amber line', warn === 1 && rowsNow === 41, `${warn} warning, ${rowsNow} cuts`);
   fs.writeFileSync(kf, JSON.stringify(k));
   await sleep(800);
@@ -151,6 +151,37 @@ try {
   srv = await startServer(t.root);
   await until(async () => !(await page.locator('header').innerText()).includes('Reconnecting'), 10000);
   check('server back: Reconnecting goes away by itself', !(await page.locator('header').innerText()).includes('Reconnecting'));
+
+  // Picture size on the Board: = bigger (fewer columns), - smaller; remembered per board; focus kept in view
+  await key('4', 300);
+  await key('End', 900);
+  const colsOf = () => page.evaluate(() => {
+    const xs = new Set([...document.querySelectorAll('main[data-view="board"] [data-box]')].map((b) => Math.round(b.getBoundingClientRect().width)));
+    return Math.round(Math.max(...xs));
+  });
+  const w0 = await colsOf();
+  await key('=', 600);
+  await key('=', 600);
+  const w1 = await colsOf();
+  const f = (await g(page)).f;
+  const inView = await page.evaluate((id) => {
+    const r = document.querySelector(`[data-box="${id}"]`)?.getBoundingClientRect();
+    return !!r && r.top >= 40 && r.bottom <= innerHeight - 32;
+  }, f);
+  check('= makes the pictures bigger and keeps the focused frame in view', w1 > w0 && inView, `${w0} px -> ${w1} px wide, focus ${f} in view: ${inView}`);
+  await key('-', 600);
+  const w2 = await colsOf();
+  check('- makes them smaller again', w2 < w1, `${w1} -> ${w2} px`);
+  await page.locator('[data-size-control]').click();
+  await sleep(300);
+  await page.locator('[data-size-item="3"]').click();
+  await sleep(600);
+  const pref = await page.evaluate(() => Object.entries(localStorage).filter(([k]) => k.startsWith('studio.cols.')));
+  check('the grid popover sets 3 columns, remembered for this board', pref.length === 1 && pref[0][1] === '3', JSON.stringify(pref));
+  await page.screenshot({ path: path.join(SHOTS, 'click-size-3.png') });
+  await page.locator('[data-size-control]').click();
+  await page.locator('[data-size-item="auto"]').click();
+  await sleep(400);
 
   // The board switcher and Add board
   await page.locator('[data-board-switcher]').click();

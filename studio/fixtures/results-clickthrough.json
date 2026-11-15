@@ -86,6 +86,21 @@
    "detail": ""
   },
   {
+   "name": "= makes the pictures bigger and keeps the focused frame in view",
+   "ok": true,
+   "detail": "169 px -> 227 px wide, focus S4-11a in view: true"
+  },
+  {
+   "name": "- makes them smaller again",
+   "ok": true,
+   "detail": "227 -> 194 px"
+  },
+  {
+   "name": "the grid popover sets 3 columns, remembered for this board",
+   "ok": true,
+   "detail": "[[\"studio.cols.x-studio-test-click--board\",\"3\"]]"
+  },
+  {
    "name": "Add board lists boards that are not added yet",
    "ok": true,
    "detail": ""

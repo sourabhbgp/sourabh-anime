@@ -122,3 +122,27 @@ export function check(name, ok, detail = '') {
   console.log(`${ok ? 'PASS' : 'FAIL'}  ${name}${detail ? `  (${detail})` : ''}`);
   return ok;
 }
+
+/** Slot boxes and cut blocks in page coordinates, keyed by id (rendered ones only: the board is virtualized). */
+export const boxes = (page) =>
+  page.evaluate(() => {
+    const m = {};
+    for (const el of document.querySelectorAll('[data-box], [data-cut-row]')) {
+      const r = el.getBoundingClientRect();
+      const k = el.dataset.box ? `${el.dataset.box}@${el.closest('[data-cut-row]')?.dataset.cutRow || ''}` : `row:${el.dataset.cutRow}`;
+      m[k] = [r.left, r.top + window.scrollY, r.width, r.height];
+    }
+    return m;
+  });
+/** The largest move of any box present in both snapshots, and how many were compared. */
+export function moved(a, b) {
+  const keys = Object.keys(a).filter((k) => k in b);
+  return { px: Math.max(0, ...keys.map((k) => Math.max(...a[k].map((v, i) => Math.abs(v - b[k][i]))))), n: keys.length };
+}
+/** Frame ids in board order (from the server, not the DOM). */
+export async function boardOrder(B, status = null) {
+  const s = await api('GET', B);
+  const out = [];
+  for (const c of s.cuts) for (const p of c.panels) if (p.frame && !out.includes(p.frame) && (!status || s.frames[p.frame]?.status === status)) out.push(p.frame);
+  return out;
+}

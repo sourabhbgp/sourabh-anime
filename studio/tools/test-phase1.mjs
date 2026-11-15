@@ -8,7 +8,7 @@
 // 4. reel 8's real konte.json (unchanged, ekonte/ paths): every cut and slot renders; server RSS
 import fs from 'node:fs';
 import path from 'node:path';
-import { api, BASE, check, copyBoard, needBuild, results, startServer, STUDIO } from './testenv.mjs';
+import { api, BASE, boardOrder, boxes, check, copyBoard, moved, needBuild, results, startServer, STUDIO } from './testenv.mjs';
 import { openBrowser, frameRate } from './browser.mjs';
 import { burst } from './burst.mjs';
 import { redraw } from './redraw.mjs';
@@ -19,16 +19,6 @@ const SHOTS = path.join(STUDIO, 'fixtures/shots');
 fs.mkdirSync(SHOTS, { recursive: true });
 const out = { when: new Date().toISOString() };
 
-const boxes = (page) =>
-  page.evaluate(() => {
-    const m = {};
-    for (const el of document.querySelectorAll('[data-box], [data-cut-row]')) {
-      const r = el.getBoundingClientRect();
-      m[(el.dataset.box || 'row:' + el.dataset.cutRow) + ':' + Object.keys(m).length] = [r.left, r.top + window.scrollY, r.width, r.height];
-    }
-    return m;
-  });
-const maxDelta = (a, b) => Math.max(0, ...Object.keys(a).map((k) => (b[k] ? Math.max(...a[k].map((v, i) => Math.abs(v - b[k][i]))) : 9999)));
 const shownFor = (page, ids, v) =>
   page.evaluate(
     ([ids, v]) => {
@@ -55,14 +45,18 @@ const { page } = b;
 page.on('pageerror', (e) => console.log('PAGE ERROR', e.message));
 try {
   await page.goto(`${BASE}/?debug=1`);
-  await page.waitForFunction(() => document.querySelectorAll('[data-box]').length === 100, null, { timeout: 15000 });
+  await page.waitForFunction(() => document.querySelector('main[data-view="board"]'), null, { timeout: 15000 });
+  await sleep(500);
   const fr = await frameRate(page);
   out.browser = { mode: b.mode, ...fr };
   console.log(`browser: ${b.mode}, ${fr.fps} frames/s, ${fr.visibility}`);
-  check('phase 1: board renders 40 cuts and 100 slots', (await page.locator('[data-cut-row]').count()) === 40);
+  const tot = await page.evaluate(() => ({ cuts: document.querySelector('main').dataset.cutsTotal, slots: document.querySelector('main').dataset.slotsTotal, inDom: document.querySelectorAll('[data-box]').length }));
+  check('phase 1: board lays out 40 cuts and 100 slots (rows in view rendered)', tot.cuts === '40' && tot.slots === '100', `${tot.inDom} slots in the page now`);
+  const B = `/api/boards/${(await api('GET', '/api/boards')).current}`;
+  const slots = await boardOrder(B);
 
-  // ---- 1. burst 20 in 2 s
-  await page.evaluate(() => window.scrollTo(0, 2400));
+  // ---- 1. burst 20 in 2 s, in view
+  await page.evaluate(() => window.scrollTo(0, 0));
   await sleep(600);
   const y0 = await page.evaluate(() => window.scrollY);
   const before = await boxes(page);
@@ -83,7 +77,9 @@ try {
     window.__studio.renders = {};
     window.__studio.shown = [];
   });
-  const recs = await burst({ board: dir, n: 20, secs: 2, mode: 'atomic', pool });
+  let media = [];
+  page.on('request', (r) => r.url().includes('/media/') && media.push(r.url()));
+  const recs = await burst({ board: dir, ids: slots.slice(0, 20), secs: 2, mode: 'atomic', pool });
   const ids = recs.map((r) => r.frame);
   const shown = await waitShown(page, ids, 1);
   const lat = recs.map((r) => (shown[r.frame] ?? Infinity) - r.done).sort((a, b) => a - b);
@@ -94,14 +90,41 @@ try {
   if (shifts.length) console.log('shifted:', [...new Set(shifts)].slice(0, 12).join('\n  '));
   const y1 = await page.evaluate(() => window.scrollY);
   const rendered = Object.keys(await page.evaluate(() => window.__studio.renders));
-  out.burst = { maxMs: lat.at(-1), medianMs: lat[10], cls, boxDeltaPx: maxDelta(before, after), scroll: [y0, y1], rendered: rendered.length };
+  const mv = moved(before, after);
+  out.burst = { maxMs: lat.at(-1), medianMs: lat[10], cls, boxDeltaPx: mv.px, boxes: mv.n, scroll: [y0, y1], rendered: rendered.length };
   check('burst 20 in 2 s: every frame visible', Object.keys(shown).length === 20, `${Object.keys(shown).length} of 20`);
   check('burst: each visible under 2 s after its write finished', lat.at(-1) < 2000, `max ${Math.round(lat.at(-1))} ms, median ${Math.round(lat[10])} ms`);
   check('burst: zero layout shift (CLS)', cls === 0, `CLS ${cls}`);
-  check('burst: no slot box or cut row moved', maxDelta(before, after) < 0.5, `max ${maxDelta(before, after).toFixed(2)} px over ${Object.keys(before).length} boxes`);
+  check('burst: no slot box or cut row moved', mv.px < 0.5 && mv.n > 20, `max ${mv.px.toFixed(2)} px over ${mv.n} boxes`);
   check('burst: scroll position unchanged', y0 === y1, `${y0} -> ${y1}`);
-  check('burst: only the 20 changed cards re-rendered', rendered.length === 20 && rendered.every((f) => ids.includes(f)), `${rendered.length} cards rendered`);
+  check('burst: only the changed cards re-rendered', rendered.length === 20 && rendered.every((f) => ids.includes(f)), `${rendered.length} cards rendered`);
   await page.screenshot({ path: path.join(SHOTS, 'phase1-board-after-burst.png') });
+
+  // ---- 1b. a burst far below the view: data only, no picture fetched, nothing moves
+  const far = slots.slice(-20);
+  media = [];
+  const beforeFar = await boxes(page);
+  await page.evaluate(() => (window.__cls = 0));
+  await burst({ board: dir, ids: far, secs: 1, mode: 'atomic', pool });
+  const inStore = await (async () => {
+    for (let i = 0; i < 100; i++) {
+      const n = await page.evaluate((far) => far.filter((id) => window.__studio.frame(id)?.v === 1).length, far);
+      if (n === 20) return n;
+      await sleep(100);
+    }
+    return 0;
+  })();
+  await sleep(500);
+  const fetched = media.filter((u) => far.some((id) => u.includes(`/${id}/`))).length;
+  const mvFar = moved(beforeFar, await boxes(page));
+  out.farBurst = { inStore, fetched, cls: await page.evaluate(() => window.__cls), scroll: await page.evaluate(() => window.scrollY), moved: mvFar.px };
+  check('burst far below the view: the page data has all 20, no picture fetched', inStore === 20 && fetched === 0, `${inStore} in the page data, ${fetched} pictures fetched`);
+  check('burst far below the view: CLS 0, nothing moved, scroll unchanged', out.farBurst.cls === 0 && mvFar.px < 0.5 && out.farBurst.scroll === 0);
+  await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+  const late = await waitShown(page, far, 1, 8000);
+  check('scrolled down: they load then (fetched and faded in when near)', Object.keys(late).length >= 15, `${Object.keys(late).length} of 20 shown (the rest are in the last rows below the fold)`);
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await sleep(400);
 
   // ---- 2. redraw 5 in each write mode: no blank frame
   out.redraw = {};
@@ -135,7 +158,7 @@ try {
   // ---- 3. kill and restart mid-burst
   await page.evaluate(() => (window.__studio.shown = []));
   const ids2 = [];
-  const p2 = burst({ board: dir, n: 20, secs: 2, mode: 'atomic', pool, onDone: (r) => ids2.push(r.frame) });
+  const p2 = burst({ board: dir, ids: slots.slice(20, 40), secs: 2, mode: 'atomic', pool, onDone: (r) => ids2.push(r.frame) });
   await sleep(900);
   await srv.kill();
   const tKill = Date.now();
@@ -143,12 +166,18 @@ try {
   srv = await startServer(root);
   const tUp = Date.now();
   await p2;
-  const m3 = await waitShown(page, ids2, 1, 20000);
+  // caught up = the page's data has every frame (pictures off screen are fetched only when near)
+  let m3 = {};
+  for (let i = 0; i < 200; i++) {
+    m3 = await page.evaluate((ids) => Object.fromEntries(ids.filter((id) => window.__studio.frame(id)?.v >= 1).map((id) => [id, Date.now()])), ids2);
+    if (Object.keys(m3).length === 20) break;
+    await sleep(100);
+  }
   const caught = Math.max(...Object.values(m3)) - tUp;
   await sleep(500);
   const live = await page.evaluate(() => !document.querySelector('header').innerText.includes('Reconnecting'));
   out.restart = { killedAfterMs: 900, downMs: tUp - tKill, caughtUpMs: Math.round(caught), shown: Object.keys(m3).length };
-  check('kill and restart mid-burst: the page catches up by itself', Object.keys(m3).length === 20 && live, `${Object.keys(m3).length} of 20, all shown ${Math.round(caught)} ms after restart`);
+  check('kill and restart mid-burst: the page catches up by itself', Object.keys(m3).length === 20 && live, `${Object.keys(m3).length} of 20, all in the page ${Math.round(caught)} ms after restart`);
   await page.evaluate(() => window.scrollTo(0, 0));
   await sleep(300);
   await page.screenshot({ path: path.join(SHOTS, 'phase1-board.png') });
@@ -170,23 +199,25 @@ try {
       await sleep(300);
     }
     await page.goto(`${BASE}/?debug=1`);
-    await page.waitForFunction(() => document.querySelectorAll('[data-box]').length >= 135, null, { timeout: 15000 });
-    const t0 = Date.now();
-    let n = {};
-    for (;;) {
-      n = await page.evaluate(() => ({
-        rows: document.querySelectorAll('[data-cut-row]').length,
-        slots: document.querySelectorAll('[data-cut-row] [data-box]').length,
-        loaded: [...document.querySelectorAll('[data-cut-row] [data-box]')].filter((b) => [...b.querySelectorAll('img')].some((i) => i.complete && i.naturalWidth)).length,
-      }));
-      if (n.loaded === 135 || Date.now() - t0 > 30000) break;
-      await sleep(300);
+    await page.waitForFunction(() => document.querySelector('main[data-view="board"]'), null, { timeout: 15000 });
+    await sleep(500);
+    // scroll the whole board a screen at a time; every picture must load when it comes near
+    const total = await page.evaluate(() => ({ cuts: document.querySelector('main').dataset.cutsTotal, slots: document.querySelector('main').dataset.slotsTotal }));
+    let maxImgs = 0;
+    for (let y = 0; y < 30000; y += 700) {
+      await page.evaluate((y) => window.scrollTo(0, y), y);
+      await sleep(250);
+      maxImgs = Math.max(maxImgs, await page.evaluate(() => document.querySelectorAll('main img').length));
+      if (await page.evaluate(() => window.scrollY + innerHeight >= document.body.scrollHeight - 2)) break;
     }
+    await sleep(800);
+    const shownIds = await page.evaluate(() => new Set(window.__studio.shown.map((x) => x.frame)).size);
+    const n = { rows: Number(total.cuts), slots: Number(total.slots), loaded: shownIds, maxImgs };
     const board = await api('GET', `/api/boards/${id}`);
     await sleep(3000);
     const rss = s2.rss();
     out.totli = { ...n, frames: Object.keys(board.frames).length, counts: board.counts, rssMB: Math.round(rss / 1e6) };
-    check("reel 8's real konte.json: all 72 cuts and 135 slots render with pictures", n.rows === 72 && n.slots === 135 && n.loaded === 135, `${n.rows} cuts, ${n.slots} slots, ${n.loaded} with a picture`);
+    check("reel 8's real konte.json: 72 cuts, 133 slots (2 pictures shared by two cuts), every picture loads when scrolled to", n.rows === 72 && n.slots === 133 && n.loaded === 133, `${n.rows} cuts, ${n.slots} frames laid out, ${n.loaded} shown while scrolling, at most ${n.maxImgs} pictures in the page`);
     check('server RAM under 150 MB with 135 slots (133 files)', rss < 150e6, `${Math.round(rss / 1e6)} MB`);
     await page.screenshot({ path: path.join(SHOTS, 'phase1-totli.png') });
   } finally {

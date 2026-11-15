@@ -60,6 +60,28 @@ if (want.includes('synth')) {
   console.log(`synth: ${cuts.length} cuts, ${ids.length} slots, pool ready`);
 }
 
+if (want.includes('big')) {
+  // A big made-up board for the scale test: 400 cuts, 1 to 4 pictures each, 1000 slots, 9:16.
+  const board = path.join(FX, 'big', 'board');
+  fresh(path.join(FX, 'big'));
+  fs.mkdirSync(path.join(board, 'frames'), { recursive: true });
+  const cuts = [];
+  let t = 0;
+  let slots = 0;
+  for (let i = 0; slots < 1000; i++) {
+    const sc = Math.floor(i / 40) + 1;
+    const id = `S${sc}-${String((i % 40) + 1).padStart(2, '0')}`;
+    const n = Math.min([1, 2, 3, 4, 2, 3][i % 6], 1000 - slots);
+    slots += n;
+    cuts.push({ id, scene: `Scene ${sc}`, t, secs: 2, shot: 'medium', panels: Array.from({ length: n }, (_, k) => ({ img: `frames/${id}${'abcd'[k]}.png`, note: `picture ${k + 1} of ${id}` })), action: `Made-up action for ${id}.`, camera: 'Fixed.', dialogue: i % 3 ? [] : [`MUMMY: line ${id}`], sound: '' });
+    t += 2;
+  }
+  fs.writeFileSync(path.join(board, 'konte.json'), JSON.stringify({ title: 'Fixture: big board (400 cuts, 1000 slots)', aspect: '9:16', cuts }, null, 1) + '\n');
+  const ids = cuts.flatMap((c) => c.panels.map((p) => p.img.slice(7, -4)));
+  await pool(ids, path.join(FX, 'big', 'pool'), [720, 1280], { noise: false });
+  console.log(`big: ${cuts.length} cuts, ${ids.length} slots, pool ready`);
+}
+
 if (want.includes('totli')) {
   const board = path.join(FX, 'totli', 'board');
   fresh(path.join(FX, 'totli'));

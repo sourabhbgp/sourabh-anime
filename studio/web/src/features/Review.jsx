@@ -1,6 +1,6 @@
-import { useContext, useEffect, useState } from 'react';
+import { useContext, useEffect, useRef, useState } from 'react';
 import { cn } from '@/lib/utils';
-import { useFocusId, useFrame, useG } from '@/lib/store.js';
+import { DEBUG, getFrame, useFocusId, useFrame, useG } from '@/lib/store.js';
 import { fullUrl, thumbUrl } from '@/lib/api.js';
 import { Button } from '@/components/ui/button';
 import { BoardCtx, Slot } from './Slot.jsx';
@@ -48,9 +48,10 @@ export function stageBox(win, sheet) {
 }
 
 /** One cut fills the window, pictures as big as fit, nothing scrolls. Replaces the board area only. */
-export function Review({ cut, sheet, end, onEndAction }) {
+export function Review({ cut, rows, sheet, end, onEndAction }) {
   const ctx = useContext(BoardCtx);
   const win = useWindow();
+  usePreloadNeighbours(cut, rows, ctx.boardId);
   const { W, H } = stageBox(win, sheet);
   const n = cut?.panels.length || 0;
   const { cols, w } = fit(n, ctx.aspect, W, H);
@@ -91,6 +92,29 @@ export function Review({ cut, sheet, end, onEndAction }) {
       <Caption cut={cut} />
     </main>
   );
+}
+
+/** Fetch and decode the full pictures of the cut before and after this one (and nothing else). */
+function usePreloadNeighbours(cut, rows, boardId) {
+  const kept = useRef([]);
+  useEffect(() => {
+    if (!cut || !rows) return;
+    const i = rows.findIndex((c) => c.id === cut.id);
+    const urls = [];
+    for (const c of [rows[i - 1], rows[i + 1]]) {
+      for (const p of c?.panels || []) {
+        const s = p.frame && getFrame(p.frame);
+        if (s?.v) urls.push(fullUrl(boardId, p.frame, s.v));
+      }
+    }
+    kept.current = urls.map((u) => {
+      const im = new Image();
+      im.src = u;
+      im.decode().catch(() => {});
+      return im;
+    });
+    if (DEBUG) window.__studio.preloaded = urls;
+  }, [cut, rows, boardId]);
 }
 
 /** Three fixed lines about the focused frame: why it came back first, then the panel note. */

@@ -4,6 +4,7 @@ import { cn } from '@/lib/utils';
 import { DEBUG, useFocused, useFrame, useG, useSelected } from '@/lib/store.js';
 import { fullUrl, thumbUrl } from '@/lib/api.js';
 import { Overlay, Picture } from './Picture.jsx';
+import { whenNear } from '@/lib/lazy.js';
 import { look, matches } from './states.js';
 
 // Stable for the life of a board: never changes on a frame event, so slots do not re-render from it.
@@ -14,7 +15,7 @@ export const BoardCtx = createContext(null);
  * One picture slot: the picture in its reserved box, then a fixed-height line under it (strip and words).
  * mode "board": thumbnail, 24 px under it. mode "review": full PNG, number, 20 px under it.
  */
-export const Slot = memo(function Slot({ frame, panel, cutId, filter = 'all', inSnap = true, mode = 'board', number = null, width = null }) {
+export const Slot = memo(function Slot({ frame, panel, cutId, filter = 'all', inSnap = true, mode = 'board', number = null, width = null, height = null }) {
   const ctx = useContext(BoardCtx);
   const s = useFrame(frame);
   const selected = useSelected(frame);
@@ -26,6 +27,10 @@ export const Slot = memo(function Slot({ frame, panel, cutId, filter = 'all', in
   const [failed, setFailed] = useState(false);
   const [fresh, setFresh] = useState(false);
   const lastV = useRef(s?.v || 0);
+  // Lazy: the board thumbnail is fetched only when the box comes within about a screen of the view.
+  const boxRef = useRef(null);
+  const [near, setNear] = useState(mode === 'review');
+  useEffect(() => (near ? undefined : whenNear(boxRef.current, () => setNear(true))), [near]);
   if (DEBUG && frame) window.__studio.renders[frame] = (window.__studio.renders[frame] || 0) + 1;
 
   // Arrival: a 1 px indigo outline for 1.5 s when a picture lands (first or redraw).
@@ -42,7 +47,7 @@ export const Slot = memo(function Slot({ frame, panel, cutId, filter = 'all', in
   const dimmed = (filter !== 'all' && (!inSnap || !matches(filter, s))) || lk.dim;
   const oldV = flipped ? s?.redrawn?.v || s?.changed?.v || (s?.v > 1 ? s.v - 1 : null) : null;
   const showV = oldV || s?.v;
-  const src = !frame || !s?.v ? null : mode === 'review' ? fullUrl(ctx.boardId, frame, showV) : thumbUrl(ctx.boardId, frame, showV);
+  const src = !frame || !s?.v || !near ? null : mode === 'review' ? fullUrl(ctx.boardId, frame, showV) : thumbUrl(ctx.boardId, frame, showV);
   const lineH = mode === 'review' ? 20 : 24;
 
   return (
@@ -58,6 +63,7 @@ export const Slot = memo(function Slot({ frame, panel, cutId, filter = 'all', in
       data-selected={selected ? '1' : '0'}
     >
       <div
+        ref={boxRef}
         role={frame ? 'button' : undefined}
         tabIndex={-1}
         aria-label={frame || 'no picture named'}

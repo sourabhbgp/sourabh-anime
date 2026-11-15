@@ -50,20 +50,20 @@ const read = (k) => {
   }
 };
 
+// The Board's geometry (set by Board): where any frame is, rendered or not.
+const boardApi = { current: null };
+
 /** Board: scroll only when the focused cut is not fully visible, and then just enough to show the whole cut. */
 function reveal(id, behavior = 'smooth') {
-  const box = id && document.querySelector(`main[data-view="board"] [data-box="${CSS.escape(id)}"]`);
-  if (!box) return;
-  const row = box.closest('[data-cut-row]') || box;
-  const top = TOP + 8;
-  const bottom = window.innerHeight - STATUS - 8;
-  const r = row.getBoundingClientRect();
+  const r = id && boardApi.current?.boxOf(id);
+  if (!r || !document.querySelector('main[data-view="board"]')) return;
+  const top = window.scrollY + TOP + 8;
+  const bottom = window.scrollY + window.innerHeight - STATUS - 8;
   let dy = 0;
-  if (r.height > bottom - top) {
-    const b = box.getBoundingClientRect();
-    if (b.top < top || b.bottom > bottom) dy = b.top - top;
-  } else if (r.top < top) dy = r.top - top;
-  else if (r.bottom > bottom) dy = r.bottom - bottom;
+  if (r.cutBottom - r.cutTop > bottom - top) {
+    if (r.top < top || r.top + r.height > bottom) dy = r.top - top;
+  } else if (r.cutTop < top) dy = r.cutTop - top;
+  else if (r.cutBottom > bottom) dy = r.cutBottom - bottom;
   if (dy) window.scrollTo({ top: window.scrollY + dy, behavior });
 }
 
@@ -479,21 +479,18 @@ export function App() {
     [current, board?.aspect],
   );
 
-  /** Board: the picture below or above, nearest by its centre in the next row. */
+  /** Board: the picture below or above, nearest by its centre in the next row (from the layout, so off-screen rows count). */
   const vertical = (dir) => {
-    const f = getFocused();
-    const q = (id) => document.querySelector(`main[data-view="board"] [data-box="${CSS.escape(id)}"]`);
-    const el = f && q(f);
-    if (!el) return null;
-    const r = el.getBoundingClientRect();
+    const r = boardApi.current?.boxOf(getFocused());
+    if (!r) return null;
     const cx = r.left + r.width / 2;
     let best = null;
     let rowTop = null;
     for (const id of order) {
-      const b = q(id)?.getBoundingClientRect();
+      const b = boardApi.current.boxOf(id);
       if (!b) continue;
-      if (dir > 0 ? b.top <= r.bottom : b.bottom >= r.top) continue;
-      const t = dir > 0 ? b.top : -b.bottom;
+      if (dir > 0 ? b.top <= r.top + r.height : b.top + b.height >= r.top) continue;
+      const t = dir > 0 ? b.top : -(b.top + b.height);
       const d = Math.abs(b.left + b.width / 2 - cx);
       if (rowTop == null || t < rowTop - 2) {
         rowTop = t;
@@ -650,8 +647,8 @@ export function App() {
           </div>
         )}
 
-        {board && view === 'board' && (emptyList ? <EmptyLine text={emptyText} /> : <Board rows={rows} cols={cols} filter={filter} snap={snap} />)}
-        {board && view === 'review' && <Review cut={reviewCut} sheet={sheet} end={end || (emptyList ? { text: emptyText } : null)} onEndAction={lock} />}
+        {board && view === 'board' && (emptyList ? <EmptyLine text={emptyText} /> : <Board rows={rows} cols={cols} aspect={board.aspect} filter={filter} snap={snap} apiRef={boardApi} />)}
+        {board && view === 'review' && <Review cut={reviewCut} rows={rows} sheet={sheet} end={end || (emptyList ? { text: emptyText } : null)} onEndAction={lock} />}
       </div>
 
       {board && sheet && <TextSheet cut={keptCut || cutOf.get(focusId) || reviewCut} />}

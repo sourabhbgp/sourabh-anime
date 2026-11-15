@@ -8,7 +8,7 @@
 // C. Every other key, and the fast-key cases: two A presses 10 ms apart judge two frames; a held A judges one.
 import fs from 'node:fs';
 import path from 'node:path';
-import { api, BASE, check, copyBoard, needBuild, readEvents, results, startServer, STUDIO } from './testenv.mjs';
+import { api, BASE, boardOrder, boxes, check, copyBoard, moved, needBuild, readEvents, results, startServer, STUDIO } from './testenv.mjs';
 import { openBrowser } from './browser.mjs';
 import { burst } from './burst.mjs';
 import { redraw } from './redraw.mjs';
@@ -26,16 +26,7 @@ async function until(fn, ms = 6000) {
     await sleep(20);
   }
 }
-const boxes = (page) =>
-  page.evaluate(() => {
-    const m = {};
-    for (const el of document.querySelectorAll('[data-box], [data-cut-row]')) {
-      const r = el.getBoundingClientRect();
-      m[(el.dataset.box || 'row:' + el.dataset.cutRow) + ':' + Object.keys(m).length] = [r.left, r.top + window.scrollY, r.width, r.height];
-    }
-    return m;
-  });
-const maxDelta = (a, b) => Math.max(0, ...Object.keys(a).map((k) => (b[k] ? Math.max(...a[k].map((v, i) => Math.abs(v - b[k][i]))) : 9999)));
+const maxDelta = (a, b) => moved(a, b).px;
 
 async function setup(tag, n = 50) {
   const { root, dir, pool } = copyBoard('synth', { tag });
@@ -62,7 +53,7 @@ page.on('request', (r) => r.method() === 'POST' && r.url().includes('/verdicts')
   const t = await setup('phase3a');
   try {
     await openPage(page);
-    const order = await page.evaluate(() => [...document.querySelectorAll('figure[data-status="needs_approval"]')].map((f) => f.dataset.frame));
+    const order = await boardOrder(t.B, 'needs_approval');
     await page.locator(`[data-box="${order[0]}"]`).click();
     await page.locator(`[data-box="${order[29]}"]`).click({ modifiers: ['Shift'] });
     const sel = (await g(page)).sel;
@@ -105,13 +96,15 @@ page.on('request', (r) => r.method() === 'POST' && r.url().includes('/verdicts')
   const t = await setup('phase3b');
   try {
     await openPage(page);
-    const order = await page.evaluate(() => [...document.querySelectorAll('figure[data-status="needs_approval"][data-dim="0"]')].map((f) => f.dataset.frame));
+    const order = await boardOrder(t.B, 'needs_approval');
     check('the page opens on To review with 50 frames, focus on the first', order.length === 50 && (await g(page)).f === order[0], `${order.length}, focus ${(await g(page)).f}`);
     const rows0 = await boxes(page);
     const times = [];
     const reasonKeys = [];
     const rejectAt = new Set([4, 14, 24, 34, 44]);
+    let shotMs = 0;
     for (let i = 0; i < 50; i++) {
+      shotMs = 0;
       const cur = (await g(page)).f;
       const t0 = Date.now();
       if (rejectAt.has(i)) {
@@ -122,13 +115,17 @@ page.on('request', (r) => r.method() === 'POST' && r.url().includes('/verdicts')
           await page.keyboard.press('Enter');
           reasonKeys.push('typed');
         } else {
-          if (i === 14) await page.screenshot({ path: path.join(SHOTS, 'phase3-reason-box.png') });
+          if (i === 14) {
+            const s0 = Date.now();
+            await page.screenshot({ path: path.join(SHOTS, 'phase3-reason-box.png') });
+            shotMs = Date.now() - s0; // not part of the key's time
+          }
           await page.keyboard.press('1'); // the last reason: R then 1, two keys
           reasonKeys.push('R 1');
         }
       } else await page.keyboard.press('a');
       const moved = await until(async () => (await g(page)).f !== cur || i === 49, 4000);
-      times.push(Date.now() - t0);
+      times.push(Date.now() - t0 - shotMs);
       if (!moved) break;
       await sleep(120);
     }
@@ -138,10 +135,12 @@ page.on('request', (r) => r.method() === 'POST' && r.url().includes('/verdicts')
     });
     const rows1 = await boxes(page);
     const rej = Object.values(s.frames || {}).filter((f) => f.status === 'rejected');
-    const avg = times.reduce((a, c) => a + c, 0) / times.length;
-    out.pass = { frames: times.length, avgMs: Math.round(avg), maxMs: Math.max(...times), counts: s.counts };
+    // step 4 includes typing a 38-character reason; it is reported on its own
+    const keyTimes = times.filter((_, i) => i !== 4);
+    const avg = keyTimes.reduce((a, c) => a + c, 0) / keyTimes.length;
+    out.pass = { frames: times.length, avgMs: Math.round(avg), maxMs: Math.max(...keyTimes), typedRejectMs: times[4], counts: s.counts, all: times };
     check('keyboard pass over 50 frames: 45 approved, 5 rejected, none left', s && s.counts.needs_approval === 0, JSON.stringify(s?.counts));
-    check('each key moves on to the next frame well under 1 s', Math.max(...times) < 1000, `average ${Math.round(avg)} ms, max ${Math.max(...times)} ms from key to next frame focused`);
+    check('each key moves on to the next frame well under 1 s', Math.max(...keyTimes) < 1000, `average ${Math.round(avg)} ms, max ${Math.max(...keyTimes)} ms from key to next frame focused (the typed reason took ${times[4]} ms with its typing)`);
     check('a repeated reason is two keys (R, 1)', rej.length === 5 && rej.every((r) => r.reason === 'eyes look right; must look left at him'), reasonKeys.join(', '));
     check('filter rows do not move while judging', maxDelta(rows0, rows1) < 0.5, `max ${maxDelta(rows0, rows1).toFixed(2)} px`);
     const msg = await page.locator('[data-message]').getAttribute('data-message');
@@ -159,8 +158,8 @@ page.on('request', (r) => r.method() === 'POST' && r.url().includes('/verdicts')
     await openPage(page);
     const key = async (k, wait = 150) => (await page.keyboard.press(k), await sleep(wait));
     await key('4', 400); // All
-    const all = await page.evaluate(() => [...new Set([...document.querySelectorAll('figure[data-frame]')].map((f) => f.dataset.frame))].filter(Boolean));
-    const drawn = await page.evaluate(() => [...document.querySelectorAll('figure[data-status="needs_approval"]')].map((f) => f.dataset.frame));
+    const all = await boardOrder(t.B);
+    const drawn = await boardOrder(t.B, 'needs_approval');
     const r = {};
     r.start = (await g(page)).f === all[0];
     await key('j');
@@ -206,10 +205,9 @@ page.on('request', (r) => r.method() === 'POST' && r.url().includes('/verdicts')
     r.space = await page.locator('[data-look-closer]').isVisible();
     await key('Escape', 300);
     r.spaceEsc = !(await page.locator('[data-look-closer]').count());
-    // N from a frame that is not drawn
-    await page.evaluate((id) => document.querySelector(`[data-box="${id}"]`).click(), all[60]);
-    await sleep(100);
-    await key('n', 600);
+    // N from a frame that is not drawn (the last one: End), wrapping to the first to review
+    await key('End', 800);
+    await key('n', 800);
     r.n = drawn.includes((await g(page)).f);
     // Enter: Review; J inside; A inside; U; Esc
     await key('Home', 400);

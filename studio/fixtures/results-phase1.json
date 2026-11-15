@@ -1,48 +1,57 @@
 {
- "when": "2026-11-15T16:45:24.862Z",
+ "when": "2026-11-15T17:04:42.903Z",
  "browser": {
   "mode": "background window",
   "fps": 121,
   "visibility": "visible"
  },
  "burst": {
-  "maxMs": 340.199951171875,
-  "medianMs": 333.39990234375,
+  "maxMs": 346.699951171875,
+  "medianMs": 328.5,
   "cls": 0,
   "boxDeltaPx": 0,
+  "boxes": 67,
   "scroll": [
-   2400,
-   2400
+   0,
+   0
   ],
   "rendered": 20
+ },
+ "farBurst": {
+  "inStore": 20,
+  "fetched": 0,
+  "cls": 0,
+  "scroll": 0,
+  "moved": 0
  },
  "redraw": {
   "atomic": {
    "blank": 0,
-   "samples": 1260,
-   "maxMs": 325.699951171875
+   "samples": 1220,
+   "maxMs": 324.300048828125
   },
   "cp": {
    "blank": 0,
-   "samples": 1970,
-   "maxMs": 363.89990234375
+   "samples": 2170,
+   "maxMs": 323.300048828125
   },
   "chunks": {
    "blank": 0,
-   "samples": 6720,
-   "maxMs": 335.099853515625
+   "samples": 6795,
+   "maxMs": 302.89990234375
   }
  },
  "restart": {
   "killedAfterMs": 900,
-  "downMs": 1678,
-  "caughtUpMs": 1191,
+  "downMs": 1687,
+  "caughtUpMs": 1235,
   "shown": 20
  },
  "totli": {
   "rows": 72,
-  "slots": 135,
-  "loaded": 135,
+  "slots": 133,
+  "loaded": 133,
+  "maxImgs": 60,
   "frames": 133,
   "counts": {
    "todo": 0,
@@ -54,13 +63,13 @@
    "unsent": 0,
    "unplaced": 0
   },
-  "rssMB": 98
+  "rssMB": 102
  },
  "results": [
   {
-   "name": "phase 1: board renders 40 cuts and 100 slots",
+   "name": "phase 1: board lays out 40 cuts and 100 slots (rows in view rendered)",
    "ok": true,
-   "detail": ""
+   "detail": "48 slots in the page now"
   },
   {
    "name": "burst 20 in 2 s: every frame visible",
@@ -70,7 +79,7 @@
   {
    "name": "burst: each visible under 2 s after its write finished",
    "ok": true,
-   "detail": "max 340 ms, median 333 ms"
+   "detail": "max 347 ms, median 329 ms"
   },
   {
    "name": "burst: zero layout shift (CLS)",
@@ -80,47 +89,62 @@
   {
    "name": "burst: no slot box or cut row moved",
    "ok": true,
-   "detail": "max 0.00 px over 140 boxes"
+   "detail": "max 0.00 px over 67 boxes"
   },
   {
    "name": "burst: scroll position unchanged",
    "ok": true,
-   "detail": "2400 -> 2400"
+   "detail": "0 -> 0"
   },
   {
-   "name": "burst: only the 20 changed cards re-rendered",
+   "name": "burst: only the changed cards re-rendered",
    "ok": true,
    "detail": "20 cards rendered"
   },
   {
+   "name": "burst far below the view: the page data has all 20, no picture fetched",
+   "ok": true,
+   "detail": "20 in the page data, 0 pictures fetched"
+  },
+  {
+   "name": "burst far below the view: CLS 0, nothing moved, scroll unchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "scrolled down: they load then (fetched and faded in when near)",
+   "ok": true,
+   "detail": "20 of 20 shown (the rest are in the last rows below the fold)"
+  },
+  {
    "name": "redraw 5 (atomic): every new version shown, no blank frame",
    "ok": true,
-   "detail": "0 blank of 1260 samples, max 326 ms"
+   "detail": "0 blank of 1220 samples, max 324 ms"
   },
   {
    "name": "redraw 5 (cp): every new version shown, no blank frame",
    "ok": true,
-   "detail": "0 blank of 1970 samples, max 364 ms"
+   "detail": "0 blank of 2170 samples, max 323 ms"
   },
   {
    "name": "redraw 5 (chunks): every new version shown, no blank frame",
    "ok": true,
-   "detail": "0 blank of 6720 samples, max 335 ms"
+   "detail": "0 blank of 6795 samples, max 303 ms"
   },
   {
    "name": "kill and restart mid-burst: the page catches up by itself",
    "ok": true,
-   "detail": "20 of 20, all shown 1191 ms after restart"
+   "detail": "20 of 20, all in the page 1235 ms after restart"
   },
   {
-   "name": "reel 8's real konte.json: all 72 cuts and 135 slots render with pictures",
+   "name": "reel 8's real konte.json: 72 cuts, 133 slots (2 pictures shared by two cuts), every picture loads when scrolled to",
    "ok": true,
-   "detail": "72 cuts, 135 slots, 135 with a picture"
+   "detail": "72 cuts, 133 frames laid out, 133 shown while scrolling, at most 60 pictures in the page"
   },
   {
    "name": "server RAM under 150 MB with 135 slots (133 files)",
    "ok": true,
-   "detail": "98 MB"
+   "detail": "102 MB"
   }
  ]
 }

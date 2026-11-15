@@ -45,6 +45,16 @@ async function walk(name, { sheet = false } = {}, boardId) {
     await page.keyboard.press('t');
     await sleep(300);
   }
+  // Review preloads the full pictures of the next and previous cut only
+  if (!sheet && name.startsWith('Do Thaliyan')) {
+    const snapB = await api('GET', `/api/boards/${boardId}`);
+    const first = snapB.cuts.find((c) => c.panels.some((p) => p.frame));
+    const next = snapB.cuts[snapB.cuts.indexOf(first) + 1];
+    const pre = await page.evaluate(() => window.__studio.preloaded || []);
+    const ids = pre.map((u) => decodeURIComponent(u.split('/')[3]));
+    const want = [...new Set(next.panels.map((p) => p.frame).filter(Boolean))];
+    check('Review preloads the full pictures of the next cut (and the previous) only', ids.length === want.length && ids.every((x) => want.includes(x)) && pre.every((u) => u.endsWith('.png')), `${ids.join(', ')}`);
+  }
   const seen = [];
   const bad = [];
   let sizes = {};

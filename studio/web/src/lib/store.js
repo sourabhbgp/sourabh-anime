@@ -3,7 +3,7 @@
 import { useSyncExternalStore } from 'react';
 
 export const DEBUG = new URLSearchParams(location.search).has('debug');
-if (DEBUG) window.__studio = { renders: {}, shown: [], swaps: 0 };
+if (DEBUG) window.__studio = { renders: {}, shown: [], swaps: 0, frame: (id) => frames.get(id) };
 
 const frames = new Map();
 const frameSubs = new Map();
