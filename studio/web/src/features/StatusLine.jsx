@@ -11,10 +11,10 @@ const TONE = { normal: 'text-foreground', muted: 'text-muted-foreground', amber:
  * The 32 px line at the bottom: where he is (left), what he just did (right), "? keys". While anything is
  * selected it becomes the selection bar, same place, same height.
  */
-export function StatusLine({ cutOf, onApprove, onReject, onClear, onKeys }) {
+export function StatusLine({ cutOf, onApprove, onReject, onClear, onKeys, navW = 0 }) {
   const sel = useG((g) => g.selCount || 0);
   return (
-    <footer className={cn('fixed inset-x-0 bottom-0 z-30 flex h-8 items-center gap-4 border-t px-4 text-[13px]', sel ? 'bg-primary/14' : 'bg-card')} data-status-line>
+    <footer style={{ left: navW }} className={cn('fixed right-0 bottom-0 z-30 flex h-8 items-center gap-4 border-t px-4 text-[13px]', sel ? 'bg-primary/14' : 'bg-card')} data-status-line>
       {sel ? (
         <>
           <span className="font-semibold tabular" data-selected-count>
@@ -52,6 +52,21 @@ function Where({ cutOf }) {
   const cut = id ? cutOf.get(id) : null;
   if (!id || !cut) return <span />;
   const n = cut.panels.findIndex((p) => p.frame === id) + 1;
+  if (cut.refs) {
+    // a ref: its name replaces the cut id and "1 of 3"
+    return (
+      <span className="flex min-w-0 items-center gap-3 truncate tabular" data-where={id}>
+        <span className="font-semibold">{cut.panels[n - 1]?.name || id}</span>
+        <span>
+          {id}
+          {s?.v > 1 ? ` v${s.v}` : ''}
+        </span>
+        <span className="text-muted-foreground" data-where-state>
+          {words(s)}
+        </span>
+      </span>
+    );
+  }
   return (
     <span className="flex min-w-0 items-center gap-3 truncate tabular" data-where={id}>
       <span className="font-semibold">{cut.id}</span>

@@ -6,6 +6,7 @@ import { Button } from '@/components/ui/button';
 import { BoardCtx, Slot } from './Slot.jsx';
 import { Picture } from './Picture.jsx';
 import { cutWords, oldVersionOf } from './states.js';
+import { usedIn } from './Board.jsx';
 
 const TOP = 40;
 const CUT_LINE = 36;
@@ -43,18 +44,23 @@ export function fit(n, aspect, W, H) {
   return best;
 }
 
-export function stageBox(win, sheet) {
-  return { W: win.w - 2 * PAD - (sheet ? SHEET : 0), H: win.h - TOP - CUT_LINE - CAPTION - STATUS - 2 * PAD };
+export function stageBox(win, sheet, navW = 0) {
+  return { W: win.w - navW - 2 * PAD - (sheet ? SHEET : 0), H: win.h - TOP - CUT_LINE - CAPTION - STATUS - 2 * PAD };
 }
 
 /** One cut fills the window, pictures as big as fit, nothing scrolls. Replaces the board area only. */
-export function Review({ cut, rows, sheet, end, onEndAction }) {
+export function Review({ cut: shownCut, rows, sheet, end, onEndAction, navW = 0, shapeOf }) {
   const ctx = useContext(BoardCtx);
   const win = useWindow();
-  usePreloadNeighbours(cut, rows, ctx.boardId);
-  const { W, H } = stageBox(win, sheet);
+  const focusId = useFocusId();
+  // A ref is its own decision: Review shows the focused ref alone, in its own shape.
+  const refPanel = shownCut?.refs ? shownCut.panels.find((p) => p.frame === focusId) || shownCut.panels[0] : null;
+  const cut = refPanel ? { ...shownCut, panels: [refPanel] } : shownCut;
+  const aspect = refPanel && shapeOf ? shapeOf(refPanel) : ctx.aspect;
+  usePreloadNeighbours(shownCut, rows, ctx.boardId, refPanel?.frame);
+  const { W, H } = stageBox(win, sheet, navW);
   const n = cut?.panels.length || 0;
-  const { cols, w } = fit(n, ctx.aspect, W, H);
+  const { cols, w } = fit(n, aspect, W, H);
   if (end) {
     return (
       <main data-view="review" data-end="1" className="grid place-items-center" style={{ height: win.h - TOP - STATUS, paddingRight: sheet ? SHEET : 0 }}>
@@ -73,38 +79,57 @@ export function Review({ cut, rows, sheet, end, onEndAction }) {
   const { said, action } = cutWords(cut);
   return (
     <main data-view="review" data-review-cut={cut.id} className="flex flex-col" style={{ height: win.h - TOP - STATUS, paddingRight: sheet ? SHEET : 0 }}>
-      <div className="flex h-9 shrink-0 items-baseline gap-3 overflow-hidden px-4 pt-2 whitespace-nowrap">
-        <span key={cut.id} className="flash-id text-[18px] font-semibold tabular">
-          {cut.id}
-        </span>
-        <span className="truncate text-[14px] text-muted-foreground">
-          {said && <span className="text-foreground">{said} </span>}
-          {action}
-        </span>
-      </div>
-      <div key={cut.id} className="cross-fade flex min-h-0 flex-1 items-center justify-center p-4" data-stage>
+      {refPanel ? (
+        <div className="flex h-9 shrink-0 items-baseline gap-3 overflow-hidden px-4 pt-2 whitespace-nowrap" data-review-ref={refPanel.frame || ''}>
+          <span key={refPanel.frame} className="flash-id text-[18px] font-semibold">
+            {refPanel.name || refPanel.frame}
+          </span>
+          <span className="truncate text-[14px] text-muted-foreground">{`${refPanel.kind === 'place' ? 'Place' : 'Character'}, ${usedIn(refPanel)}`}</span>
+        </div>
+      ) : (
+        <div className="flex h-9 shrink-0 items-baseline gap-3 overflow-hidden px-4 pt-2 whitespace-nowrap">
+          <span key={cut.id} className="flash-id text-[18px] font-semibold tabular">
+            {cut.id}
+          </span>
+          <span className="truncate text-[14px] text-muted-foreground">
+            {said && <span className="text-foreground">{said} </span>}
+            {action}
+          </span>
+        </div>
+      )}
+      <div key={refPanel ? refPanel.frame : cut.id} className="cross-fade flex min-h-0 flex-1 items-center justify-center p-4" data-stage>
         <div className="grid justify-center" style={{ gridTemplateColumns: `repeat(${cols}, ${w}px)`, gap: GAP }}>
           {cut.panels.map((p) => (
-            <Slot key={p.n} frame={p.frame} panel={p} cutId={cut.id} mode="review" number={n > 1 ? p.n : null} width={w} />
+            <Slot key={p.n} frame={p.frame} panel={p} cutId={cut.id} mode="review" number={n > 1 ? p.n : null} width={w} aspect={refPanel ? aspect : null} refSlot={!!refPanel} />
           ))}
         </div>
       </div>
-      <Caption cut={cut} />
+      <Caption cut={cut} aspect={aspect} />
     </main>
   );
 }
 
 /** Fetch and decode the full pictures of the cut before and after this one (and nothing else). */
-function usePreloadNeighbours(cut, rows, boardId) {
+function usePreloadNeighbours(cut, rows, boardId, refFrame) {
   const kept = useRef([]);
   useEffect(() => {
     if (!cut || !rows) return;
     const i = rows.findIndex((c) => c.id === cut.id);
     const urls = [];
-    for (const c of [rows[i - 1], rows[i + 1]]) {
-      for (const p of c?.panels || []) {
-        const s = p.frame && getFrame(p.frame);
-        if (s?.v) urls.push(fullUrl(boardId, p.frame, s.v));
+    const add = (p) => {
+      const s = p?.frame && getFrame(p.frame);
+      if (s?.v) urls.push(fullUrl(boardId, p.frame, s.v));
+    };
+    if (cut.refs) {
+      // each ref is its own stop: the next and previous ref (or the cut after the last ref)
+      const k = cut.panels.findIndex((p) => p.frame === refFrame);
+      add(cut.panels[k - 1]);
+      if (k + 1 < cut.panels.length) add(cut.panels[k + 1]);
+      else for (const p of rows[i + 1]?.panels || []) add(p);
+    } else {
+      for (const c of [rows[i - 1], rows[i + 1]]) {
+        if (c?.refs) add(c.panels.at(-1));
+        else for (const p of c?.panels || []) add(p);
       }
     }
     kept.current = urls.map((u) => {
@@ -114,11 +139,11 @@ function usePreloadNeighbours(cut, rows, boardId) {
       return im;
     });
     if (DEBUG) window.__studio.preloaded = urls;
-  }, [cut, rows, boardId]);
+  }, [cut, rows, boardId, refFrame]);
 }
 
 /** Three fixed lines about the focused frame: why it came back first, then the panel note. */
-function Caption({ cut }) {
+function Caption({ cut, aspect }) {
   const ctx = useContext(BoardCtx);
   const id = useFocusId();
   const s = useFrame(id);
@@ -136,7 +161,7 @@ function Caption({ cut }) {
     thumb = s.changed.v;
   }
   if (panel?.note) lines.push(<span className="text-muted-foreground">{panel.note}</span>);
-  const ar = ctx.aspect[0] / ctx.aspect[1];
+  const ar = (aspect || ctx.aspect)[0] / (aspect || ctx.aspect)[1];
   return (
     <div className="flex h-16 shrink-0 gap-3 px-4 text-[13px] leading-5" data-caption>
       {thumb && (

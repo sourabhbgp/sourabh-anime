@@ -15,7 +15,7 @@ export const BoardCtx = createContext(null);
  * One picture slot: the picture in its reserved box, then a fixed-height line under it (strip and words).
  * mode "board": thumbnail, 24 px under it. mode "review": full PNG, number, 20 px under it.
  */
-export const Slot = memo(function Slot({ frame, panel, cutId, filter = 'all', inSnap = true, mode = 'board', number = null, width = null, height = null }) {
+export const Slot = memo(function Slot({ frame, panel, cutId, filter = 'all', inSnap = true, mode = 'board', number = null, width = null, height = null, aspect = null, full = false, refSlot = false }) {
   const ctx = useContext(BoardCtx);
   const s = useFrame(frame);
   const selected = useSelected(frame);
@@ -42,12 +42,14 @@ export const Slot = memo(function Slot({ frame, panel, cutId, filter = 'all', in
     return () => clearTimeout(t);
   }, [s?.v]);
 
-  const aspect = `${ctx.aspect[0]} / ${ctx.aspect[1]}`;
+  // A ref has its own shape (aspect prop); a scene slot has the board's.
+  const ar = aspect || ctx.aspect;
+  const ratio = `${ar[0]} / ${ar[1]}`;
   const lk = look(s);
   const dimmed = (filter !== 'all' && (!inSnap || !matches(filter, s))) || lk.dim;
   const oldV = flipped ? s?.redrawn?.v || s?.changed?.v || (s?.v > 1 ? s.v - 1 : null) : null;
   const showV = oldV || s?.v;
-  const src = !frame || !s?.v || !near ? null : mode === 'review' ? fullUrl(ctx.boardId, frame, showV) : thumbUrl(ctx.boardId, frame, showV);
+  const src = !frame || !s?.v || !near ? null : mode === 'review' || full ? fullUrl(ctx.boardId, frame, showV) : thumbUrl(ctx.boardId, frame, showV);
   const lineH = mode === 'review' ? 20 : 24;
 
   return (
@@ -78,11 +80,11 @@ export const Slot = memo(function Slot({ frame, panel, cutId, filter = 'all', in
           flipped && 'outline-2 outline-offset-3 outline-danger',
           fresh && !focused && !flipped && 'outline-1 outline-offset-1 outline-primary',
         )}
-        style={{ aspectRatio: aspect }}
+        style={{ aspectRatio: ratio }}
       >
         {src && <Picture src={src} frame={frame} v={showV} onFail={setFailed} />}
         {src && <span className="pointer-events-none absolute inset-0 rounded-[4px] shadow-[inset_0_0_0_1px_rgb(255_255_255/0.08)]" />}
-        {marks && <Overlay panel={panel} />}
+        {marks && !refSlot && <Overlay panel={panel} />}
         {flipped && <span className="absolute top-1.5 left-1.5 rounded bg-danger px-1.5 py-0.5 text-[11px] font-medium text-white">v{oldV}, old</span>}
         {selected && (
           <>
@@ -92,7 +94,7 @@ export const Slot = memo(function Slot({ frame, panel, cutId, filter = 'all', in
             </span>
           </>
         )}
-        {frame && s?.v && !selected && !flipped && (
+        {frame && !!s?.v && !selected && !flipped && (
           <span
             role="checkbox"
             aria-checked="false"

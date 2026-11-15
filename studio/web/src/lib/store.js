@@ -14,7 +14,7 @@ const focusAll = new Set();
 let selected = new Set();
 let focused = null;
 let anchor = null;
-let global = { counts: {}, locked: false, canLock: false, seq: 0, live: 'connecting', agents: [], hold: { hold: false, note: '' }, tick: 0, msg: null, flipped: null, marks: false };
+let global = { gates: {}, gatesKey: '{}', counts: {}, locked: false, canLock: false, seq: 0, live: 'connecting', agents: [], hold: { hold: false, note: '' }, tick: 0, msg: null, flipped: null, marks: false };
 const versionListeners = new Set();
 
 function sub(map, id, fn) {
@@ -102,6 +102,12 @@ export function setGlobal(patch) {
   for (const fn of globalSubs) fn();
 }
 export const getGlobal = () => global;
+
+/** The scene gates from the server ({S1: {open, waits, by}}). Set only when they changed (rows depend on them). */
+export function setGates(gates) {
+  const key = JSON.stringify(gates || {});
+  if (key !== global.gatesKey) setGlobal({ gates: gates || {}, gatesKey: key });
+}
 export function useGlobal() {
   return useSyncExternalStore(
     (cb) => {

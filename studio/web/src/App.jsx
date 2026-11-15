@@ -13,6 +13,7 @@ import {
   onNewVersion,
   patchFrames,
   resetBoardState,
+  setGates,
   say,
   setAnchor,
   setFocused,
@@ -20,6 +21,7 @@ import {
   setSelected,
   toggleSelected,
   useFocusId,
+  useG,
 } from '@/lib/store.js';
 import { TopBar } from '@/features/TopBar.jsx';
 import { StatusLine } from '@/features/StatusLine.jsx';
@@ -27,10 +29,30 @@ import { Board, useColumns } from '@/features/Board.jsx';
 import { LookCloser, Review } from '@/features/Review.jsx';
 import { TextSheet } from '@/features/TextSheet.jsx';
 import { BoardCtx } from '@/features/Slot.jsx';
-import { AddBoardDialog, GoToDialog, KeysDialog, StoryDialog } from '@/features/Dialogs.jsx';
+import { GoToDialog, KeysDialog, StoryDialog } from '@/features/Dialogs.jsx';
+import { NAV_W, Nav, sectionsOf, waitsText } from '@/features/Nav.jsx';
 import { ReasonBox } from '@/features/ReasonBox.jsx';
 import { HoldBox } from '@/features/HoldBox.jsx';
-import { FILTERS, framesOfCut, matches } from '@/features/states.js';
+import { FILTERS, framesOfCut, matches, words } from '@/features/states.js';
+import { Lock } from 'lucide-react';
+
+/** The shape a ref's box takes: its picture's real shape, else its declared aspect, else 16:9 (character) or the board's (place). */
+function refShape(p, boardAspect) {
+  const s = p.frame && getFrame(p.frame);
+  if (s?.w && s?.h) return [s.w, s.h];
+  if (p.aspect) return p.aspect;
+  return p.kind === 'place' ? boardAspect : [16, 9];
+}
+
+/** Scenes closed by the gate with nothing drawn in them: they collapse to their waiting line. Sorted keys, joined. */
+function collapsedOf(gates, cuts) {
+  const closed = Object.entries(gates || {}).filter(([, g]) => !g.open).map(([k]) => k);
+  if (!closed.length) return '';
+  return closed
+    .filter((k) => cuts.every((c) => c.refs || c.sceneKey !== k || c.panels.every((p) => !p.frame || !getFrame(p.frame)?.v)))
+    .sort()
+    .join(',');
+}
 
 const TOP = 40;
 const STATUS = 32;
@@ -69,7 +91,8 @@ function reveal(id, behavior = 'smooth') {
 }
 
 export function App() {
-  const [boards, setBoards] = useState([]);
+  const [boards, setBoards] = useState([]); // the boards of the open project only
+  const [project, setProject] = useState(null);
   const [current, setCurrent] = useState(null);
   const [board, setBoard] = useState(null);
   const [filter, setFilter] = useState('all');
@@ -85,15 +108,16 @@ export function App() {
   const [holding, setHolding] = useState(false);
   const [reasons, setReasons] = useState([]);
   const [keysOpen, setKeysOpen] = useState(false);
-  const [adding, setAdding] = useState(false);
   const [goto, setGoto] = useState(false);
   const [story, setStory] = useState(null);
   const [sheet, setSheet] = useState(read('studio.sheet') === '1');
   const [light, setLightState] = useState(isLight());
-  const [showTest, setShowTest] = useState(read('studio.showTest') === '1');
-  useEffect(() => {
-    showTestRef.current = showTest;
-  }, [showTest]);
+  // The project drawer: remembered; on the first run open when the window is 1280 px or wider.
+  const [nav, setNav] = useState(() => {
+    const v = read('studio.nav');
+    return v == null ? window.innerWidth >= 1280 : v === '1';
+  });
+  const navW = nav ? NAV_W : 0;
   const [loaded, setLoaded] = useState(false);
   const stream = useRef(null);
   const undo = useRef([]);
@@ -104,24 +128,25 @@ export function App() {
 
   // ---------- loading ----------
 
-  // Board summaries (switcher order, "Reel X: 5 new"), refreshed every 5 s while the page is visible.
-  const seen = useRef({}); // board -> versions already seen (the open board is always seen)
+  // The open project's boards (the drawer's "Boards" group), refreshed every 5 s while the page is visible.
+  // Studio shows one project: the orchestrator opens it (`cli.mjs open`); when the project changes, the page follows.
   const currentRef = useRef(null);
-  const showTestRef = useRef(false);
-  const [elsewhere, setElsewhere] = useState(null);
+  const projectRef = useRef(undefined);
   const refreshBoards = useCallback(
     () =>
       api.boards().then((r) => {
-        for (const b of r.boards) if (seen.current[b.id] == null || b.id === currentRef.current) seen.current[b.id] = b.versions;
-        const other = r.boards
-          .filter((b) => b.id !== currentRef.current && (!b.test || showTestRef.current) && b.versions > seen.current[b.id])
-          .sort((a, b) => (b.lastActivity || 0) - (a.lastActivity || 0))[0];
-        setElsewhere(other ? { id: other.id, title: other.title || other.id, n: other.versions - seen.current[other.id] } : null);
-        setBoards(r.boards);
+        setBoards(r.boards || []);
+        setProject(r.project || null);
+        const key = r.project?.key || null;
+        if (projectRef.current !== undefined && key !== projectRef.current) {
+          projectRef.current = key;
+          openRef.current?.(r.current);
+        } else projectRef.current = key;
         return r;
       }),
     [],
   );
+  const openRef = useRef(null);
   useEffect(() => {
     const t = setInterval(() => document.visibilityState === 'visible' && refreshBoards().catch(() => {}), 5000);
     return () => clearInterval(t);
@@ -132,6 +157,7 @@ export function App() {
     if (why !== 'konte' && why !== 'resync') resetBoardState();
     patchFrames(b.frames, true);
     setGlobal({ counts: b.counts, locked: b.locked, canLock: b.canLock, seq: b.seq, agents: b.agents, hold: b.hold || { hold: false, note: '' } });
+    setGates(b.gates || {});
     setReasons(b.reasons || []);
     const { frames, ...meta } = b;
     setBoard(meta);
@@ -151,7 +177,6 @@ export function App() {
       stream.current?.close();
       setCurrent(id);
       currentRef.current = id;
-      setElsewhere((e) => (e?.id === id ? null : e));
       setView('board');
       setCloser(false);
       setEnd(null);
@@ -180,13 +205,11 @@ export function App() {
     [loadBoard, openFilter],
   );
 
+  openRef.current = open;
   useEffect(() => {
     refreshBoards().then((r) => {
       setLoaded(true);
-      // Open on the board with the most recent activity (else the last one opened).
-      const id = r.recent || r.current;
-      if (id && id !== r.current) api.setCurrent(id).catch(() => {});
-      open(id);
+      open(r.current); // the board the orchestrator opened last
     });
     return () => stream.current?.close();
   }, [refreshBoards, open]);
@@ -206,7 +229,37 @@ export function App() {
   // ---------- what is in view ----------
 
   const cuts = useMemo(() => board?.cuts || [], [board]);
-  const rows = useMemo(() => (filter === 'all' || !snap ? cuts : cuts.filter((c) => c.panels.some((p) => snap.has(p.frame)))), [cuts, filter, snap]);
+  // The gate (studio-cast-places-ux.md 5): a scene closed by its refs with nothing drawn collapses to one line.
+  const gatesKey = useG((g) => g.gatesKey);
+  const gates = useMemo(() => JSON.parse(gatesKey || '{}'), [gatesKey]);
+  const collapsedKey = useG(() => collapsedOf(gates, cuts));
+  const rows = useMemo(() => {
+    const listed = filter === 'all' || !snap ? cuts : cuts.filter((c) => c.panels.some((p) => snap.has(p.frame)));
+    if (!collapsedKey) return listed;
+    const coll = new Set(collapsedKey.split(','));
+    const keep = new Set(listed);
+    const out = [];
+    const placed = new Set();
+    for (const c of cuts) {
+      if (!c.refs && coll.has(c.sceneKey)) {
+        if (!placed.has(c.sceneKey) && (filter === 'all' || filter === 'needs')) out.push({ id: `gate-${c.sceneKey}`, gate: true, scene: c.scene, sceneKey: c.sceneKey, panels: [] });
+        placed.add(c.sceneKey);
+      } else if (keep.has(c)) out.push(c);
+    }
+    return out;
+  }, [cuts, filter, snap, collapsedKey]);
+  // Refs: each in its own real shape; the key changes when a picture lands in another shape (its row reflows once).
+  const refPanels = useMemo(() => cuts.filter((c) => c.refs).flatMap((c) => c.panels), [cuts]);
+  const boardAspect = board?.aspect || [16, 9];
+  const shapesKey = useG(() => refPanels.map((p) => refShape(p, boardAspect).join('x')).join(','));
+  const shapeOf = useCallback((p) => refShape(p, boardAspect), [boardAspect]);
+  // Sections: Characters and places, then each scene (the drawer, the gate lines).
+  const sections = useMemo(() => sectionsOf(cuts), [cuts]);
+  const sectionOf = useMemo(() => {
+    const m = new Map();
+    for (const sc of sections) for (const id of sc.frames) m.set(id, sc.key);
+    return m;
+  }, [sections]);
   // J, K and the arrows walk every picture of the listed cuts, dimmed ones included; a shared picture once.
   const order = useMemo(() => [...new Set(rows.flatMap(framesOfCut))], [rows]);
   // N and the moves after a verdict look at the live board, in board order.
@@ -216,7 +269,7 @@ export function App() {
     for (const c of cuts) for (const p of c.panels) if (p.frame && !m.has(p.frame)) m.set(p.frame, c);
     return m;
   }, [cuts]);
-  const autoCols = useColumns(board?.aspect || [16, 9]);
+  const autoCols = useColumns(board?.aspect || [16, 9], navW);
   // Picture size on the Board: a column count 1 to 8, or Auto (the spec rule); remembered per board.
   const [colsPref, setColsPref] = useState('auto');
   useEffect(() => setColsPref(current ? read(`studio.cols.${current}`) || 'auto' : 'auto'), [current]);
@@ -238,6 +291,21 @@ export function App() {
       setAnchor(order[0]);
     }
   }, [order]);
+
+  // A scene opens (its refs all approved) or closes again: one line in the message slot.
+  const lastGates = useRef(null);
+  useEffect(() => {
+    const before = lastGates.current;
+    lastGates.current = { board: current, gates };
+    if (!before || before.board !== current) return;
+    for (const [k, g] of Object.entries(gates)) {
+      const was = before.gates[k];
+      if (!was) continue;
+      const name = sections.find((x) => x.key === k)?.name || k;
+      if (!was.open && g.open) say(`${name} is open for drawing`, 'green');
+      else if (was.open && !g.open) say(`${name} waits again: ${waitsText(g, sections)}`, 'amber');
+    }
+  }, [gates, current, sections]);
 
   // ---------- focus ----------
 
@@ -296,6 +364,41 @@ export function App() {
     },
     [order, filter, openFilter, focus],
   );
+
+  /** Drawer click (and Go to cut on a scene): its first frame to review, else its first frame. A collapsed gated
+   * scene has no frame: the Board scrolls to its line; Review says what it waits for. */
+  const goSection = useCallback(
+    (key) => {
+      const sec = sections.find((x) => x.key === key);
+      if (!sec) return;
+      const gate = gates[key];
+      const coll = collapsedKey ? collapsedKey.split(',') : [];
+      if (coll.includes(key)) {
+        if (view === 'review') return say(`${sec.name} waits for: ${waitsText(gate, sections)}`, 'amber');
+        if (filter !== 'all' && filter !== 'needs') openFilter('all', { keepScroll: true });
+        requestAnimationFrame(() => {
+          const top = boardApi.current?.sceneTop(key);
+          if (top != null) window.scrollTo({ top: Math.max(0, top - TOP - 8), behavior: 'smooth' });
+        });
+        return;
+      }
+      const to = sec.frames.find((id) => getFrame(id)?.status === 'needs_approval') || sec.frames[0];
+      if (!to) return;
+      if (!order.includes(to) && filter !== 'all') {
+        openFilter('all', { keepScroll: true });
+        requestAnimationFrame(() => focus(to));
+      } else focus(to);
+    },
+    [sections, gates, collapsedKey, view, filter, openFilter, order, focus],
+  );
+
+  const toggleNav = useCallback(() => {
+    setNav((x) => {
+      store('studio.nav', x ? '0' : '1');
+      return !x;
+    });
+    requestAnimationFrame(() => requestAnimationFrame(() => reveal(getFocused(), 'auto')));
+  }, []);
 
   /** Nothing left to review: say what is left, in the message slot (Board) or the stage (Review). */
   const endState = useCallback((counts) => {
@@ -402,6 +505,7 @@ export function App() {
   const approveCut = () => {
     const cut = cutOf.get(getFocused());
     if (!cut) return;
+    if (cut.refs) return approve([getFocused()]); // one ref: approving all refs is C then A, on purpose
     const all = framesOfCut(cut);
     const ids = all.filter((id) => getFrame(id)?.status === 'needs_approval' && !pending.current.has(id));
     if (!ids.length) return say(`Nothing in ${cut.id} needs review`, 'muted');
@@ -557,10 +661,17 @@ export function App() {
   /** Review: the next or previous cut (its first frame to review, else its first frame). */
   const cutStep = (dir) => {
     const shown = cutsRef.current.find((c) => c.id === cutIdRef.current && c.panels.some((p) => p.frame === getFocused()));
-    const at = rows.findIndex((c) => c.id === (shown?.id || cutOf.get(getFocused())?.id));
+    const cur = shown || cutOf.get(getFocused());
+    if (cur?.refs) {
+      // each ref is its own stop: Up and Down act like K and J
+      const to = step(dir);
+      return to && to !== getFocused() ? { frame: to, cut: cutOf.get(to)?.id } : null;
+    }
+    const at = rows.findIndex((c) => c.id === cur?.id);
     for (let i = at + dir; i >= 0 && i < rows.length; i += dir) {
       const fr = framesOfCut(rows[i]);
       if (!fr.length) continue;
+      if (rows[i].refs) return { frame: dir < 0 ? fr[fr.length - 1] : fr[0], cut: rows[i].id };
       return { frame: fr.find((id) => getFrame(id)?.status === 'needs_approval') || fr[0], cut: rows[i].id };
     }
     return null;
@@ -570,7 +681,15 @@ export function App() {
 
   const keysRef = useRef();
   keysRef.current = (e) => {
-    if (rejecting || holding || keysOpen || adding || goto || story != null || !board) return; // open boxes own their keys
+    if (rejecting || holding || keysOpen || goto || story != null) return; // open boxes own their keys
+    if (e.key === '\\' && !e.altKey && !e.shiftKey) {
+      // the project drawer, before the early return on meta keys (Cmd+\\ too)
+      const tg = e.target?.tagName;
+      if (tg === 'INPUT' || tg === 'TEXTAREA' || document.querySelector('[role=menu], [role=dialog]')) return;
+      e.preventDefault();
+      return toggleNav();
+    }
+    if (!board) return;
     const tag = e.target?.tagName;
     if (tag === 'INPUT' || tag === 'TEXTAREA' || document.querySelector('[role=menu], [role=dialog]')) return;
     // A button that kept focus after a click (Send, a menu trigger) never swallows Enter or Space.
@@ -629,7 +748,10 @@ export function App() {
     else if (lower === 's') send();
     else if (lower === 'h') toggleHold();
     else if (lower === 't') toggleSheet();
-    else if (lower === 'o') toggleMarks();
+    else if (lower === 'o') {
+      toggleMarks();
+      if (cutOf.get(f)?.refs) say('Camera marks are never drawn on characters and places', 'muted');
+    }
     else if (lower === 'g') setGoto(true);
     else if (k === '-' || k === '_') setCols(Math.min(8, cols + 1));
     else if (k === '=' || k === '+') setCols(Math.max(1, cols - 1));
@@ -649,19 +771,29 @@ export function App() {
   const focusId = useFocusId(); // Review, the text sheet and look closer follow focus
   const keptCut = cuts.find((c) => c.id === cutId && c.panels.some((p) => p.frame === focusId));
   const reviewCut = view === 'review' ? keptCut || cutOf.get(focusId) || rows[0] : null;
-  const emptyList = board && filter !== 'all' && !rows.length;
+  const emptyList = board && filter !== 'all' && !rows.some((c) => !c.gate);
   const emptyText = emptyList ? (filter === 'needs' ? endState().text : FILTERS.find((x) => x.key === filter).empty) : null;
 
   return (
     <BoardCtx.Provider value={ctx}>
-      <div className="min-h-screen pb-8">
-        <TopBar
+      {nav && (
+        <Nav
+          project={project}
           boards={boards}
           current={current}
-          title={board?.title}
+          onBoard={(id) => id !== current && api.setCurrent(id).then(() => (open(id), refreshBoards()))}
+          sections={sections}
+          gates={gates}
+          sectionOf={sectionOf}
+          onGo={goSection}
+        />
+      )}
+      <div className="min-h-screen pb-8" style={{ paddingLeft: navW }}>
+        <TopBar
+          nav={nav}
+          onNav={toggleNav}
+          projectName={project?.name}
           hasBoard={!!board}
-          onSwitch={(id) => api.setCurrent(id).then(() => (open(id), refreshBoards()))}
-          onAdd={() => setAdding(true)}
           filter={filter}
           onFilter={(k) => openFilter(k)}
           snap={snap}
@@ -691,34 +823,23 @@ export function App() {
           cols={cols}
           colsPref={colsPref}
           onCols={setCols}
-          showTest={showTest}
-          onRefreshBoards={refreshBoards}
-          elsewhere={elsewhere}
-          onShowTest={(on) => {
-            store('studio.showTest', on ? '1' : '0');
-            setShowTest(on);
-            refreshBoards();
-          }}
         />
         {board?.konteError && <p className="m-0 px-6 py-1.5 text-[13px] text-warning">konte.json could not be read ({board.konteError}). Showing the last good version.</p>}
 
         {loaded && !current && (
-          <div className="mx-auto mt-32 max-w-md text-center">
-            <h1 className="text-lg font-semibold">No board in Studio yet</h1>
-            <p className="mt-1 text-sm text-muted-foreground">A board is a folder with a konte.json</p>
-            <Button className="mt-5" onClick={() => setAdding(true)}>
-              Add board
-            </Button>
+          <div className="mx-auto mt-32 max-w-md text-center" data-no-project>
+            <h1 className="text-lg font-semibold">No project open</h1>
+            <p className="mt-1 text-sm text-muted-foreground">The orchestrator opens one: node studio/cli.mjs open projects/&lt;project&gt;/board</p>
           </div>
         )}
 
-        {board && view === 'board' && (emptyList ? <EmptyLine text={emptyText} /> : <Board rows={rows} cols={cols} aspect={board.aspect} filter={filter} snap={snap} apiRef={boardApi} />)}
-        {board && view === 'review' && <Review cut={reviewCut} rows={rows} sheet={sheet} end={end || (emptyList ? { text: emptyText } : null)} onEndAction={lock} />}
+        {board && view === 'board' && (emptyList ? <EmptyLine text={emptyText} /> : <Board rows={rows} cols={cols} aspect={board.aspect} filter={filter} snap={snap} apiRef={boardApi} gates={gates} shapeOf={shapeOf} shapesKey={shapesKey} waitLine={(k) => <WaitLine gate={gates[k]} sections={sections} onRef={(id) => goLive(id)} />} />)}
+        {board && view === 'review' && <Review cut={reviewCut} rows={rows} sheet={sheet} navW={navW} shapeOf={shapeOf} end={end || (emptyList ? { text: emptyText } : null)} onEndAction={lock} />}
       </div>
 
       {board && sheet && <TextSheet cut={keptCut || cutOf.get(focusId) || reviewCut} />}
       {board && closer && <LookCloser id={focusId} />}
-      {board && <StatusLine cutOf={cutOf} onApprove={() => approve(targets())} onReject={startReject} onClear={() => setSelected([])} onKeys={() => setKeysOpen(true)} />}
+      {board && <StatusLine navW={navW} cutOf={cutOf} onApprove={() => approve(targets())} onReject={startReject} onClear={() => setSelected([])} onKeys={() => setKeysOpen(true)} />}
       {holding && <HoldBox onCancel={() => setHolding(false)} onHold={(note) => setHold(true, note)} />}
       {rejecting && <ReasonBox frames={rejecting.frames} anchorId={rejecting.anchor} selection={rejecting.selection} reasons={reasons} onCancel={() => setRejecting(null)} onReject={reject} />}
       <KeysDialog open={keysOpen} onClose={() => setKeysOpen(false)} />
@@ -726,24 +847,42 @@ export function App() {
         open={goto}
         cuts={cuts}
         onClose={() => setGoto(false)}
-        onGo={(id) => {
+        onGo={(id, frame) => {
           setGoto(false);
           const c = cuts.find((x) => x.id === id);
+          if (frame) return goLive(frame);
+          if (c && !c.refs && (collapsedKey || '').split(',').includes(c.sceneKey)) return goSection(c.sceneKey);
           const first = c && framesOfCut(c)[0];
           if (first) goLive(first);
         }}
       />
       <StoryDialog text={story} onClose={() => setStory(null)} />
-      <AddBoardDialog
-        open={adding}
-        onClose={() => setAdding(false)}
-        onAdded={(id) => {
-          setAdding(false);
-          refreshBoards();
-          open(id);
-        }}
-      />
     </BoardCtx.Provider>
+  );
+}
+
+/** "[lock] Waits for: The girl, from behind (to review); The gate, night (not drawn yet)". Each name focuses its ref. */
+function WaitLine({ gate, sections, onRef }) {
+  useG((g) => g.tick); // the words in brackets follow the refs' states
+  const refs = sections.find((x) => x.key === 'refs');
+  const frames = allFrames();
+  if (!gate) return null;
+  return (
+    <div className="flex h-5 min-w-0 items-center gap-1.5 overflow-hidden text-[13px] whitespace-nowrap text-muted-foreground" data-waits>
+      <Lock className="size-3.5 shrink-0" />
+      <span className="shrink-0">Waits for:</span>
+      <span className="truncate">
+        {gate.waits.map((id, i) => (
+          <span key={id}>
+            {i > 0 && '; '}
+            <button className="text-foreground underline-offset-2 hover:underline" onClick={() => onRef(id)} data-wait-ref={id}>
+              {refs?.names.get(id) || id}
+            </button>{' '}
+            ({words(frames.get(id)) || 'not drawn yet'})
+          </span>
+        ))}
+      </span>
+    </div>
   );
 }
 
