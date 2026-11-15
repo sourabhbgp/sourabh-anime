@@ -34,6 +34,17 @@ the refs it uses: a character sheet per character in that scene's costume and st
 the face or pose the scene needs most) and a character-free master per place (night or day as the scene). They go
 into Studio's "Characters and places" section (studio skill) and he approves them; only then the scene's frames.
 Every frame attaches the approved refs, never a frame drawn before them.
+**One style for characters and places** (Sourabh 2026-11-16): a place master is drawn in the same anime style as the
+characters (clean outlines, flat cel colour, one or two shade tones, simplified detail), never painterly or
+photo-real; attach an approved character image as the style ref. A realistic gate behind flat cel people was rejected.
+
+## Scene build method (Thoda Waqt Scene 1, approved 2026-11-16; full notes `projects/thoda-waqt-hi/LEARNINGS.md`)
+
+Step 1 refs approved (options boards to pick) -> director konte + DETAILS (spots and light LOCKED against landmarks)
+-> face plan -> one sequence image per script section (own chat, at most 4 to 5 panels; split freely) -> his OK ->
+full-size frames from each cell + refs (pairs as edits) -> drawer self-check -> his rejects. Close-ups of a held pose =
+crops of the master redrawn sharp. A place view for every camera direction, drawn with the master as the map. Rain,
+tear drops and splashes are motion design, never drawn.
 
 ## Before generating anything: the image plan
 
