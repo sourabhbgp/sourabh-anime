@@ -178,6 +178,27 @@ Facebook from the sourabh-community DB (post insights, taken 2026-11-13); YouTub
 - R3 grew 34 % since 11-01 (long tail of a shared funny reel).
 - R4 p2's best-ever skip/completion is mostly part-1 viewers (Sourabh): sequel numbers do not measure a format.
 
+### Reading 7: 2026-11-15 ~20:40 IST (YouTube Studio; film 02 at 13.6 h, published 07:00 IST)
+
+Question (Sourabh): has YouTube stopped pushing the channel after Nani? Studio, all "since published":
+
+| Video | Views | Shorts feed share | Stayed to watch | Avg % viewed | Still at 0:30 |
+|---|---|---|---|---|---|
+| Nani Short (10-31 13:59) | 834K | ~96 % | 64.3 % | 66 % | 73.7 % |
+| R8 Short (11-09 19:23) | 1.7K | 92.7 % | 79.9 % | 61 % | 72.0 % |
+| R9 Short (11-07 07:40) | 4.1K | | 68.2 % | 88 % | |
+| Film 02 long-form | 5 | 20 thumbnail impressions, CTR 10 % (2 clicks), avg 0:42, 0 push notifications | | | |
+
+- No penalty found: film public, Notices empty, Claims "no claims, no impact to reach", not made for kids (set by
+  us), "notify subscribers" ticked, all three feature tiers enabled, no YPP rejection.
+- R8 held viewers as well as Nani (better stay, same 0:30 hold) but got ~2K feed impressions and was never widened.
+  Studio does not show why. Retention on a small first batch is not proof the batch was "good" by YouTube's measure.
+- Audience: 100 % new viewers, 0 % casual/regular, 0.6 % of watch time from subscribers, "subscribers with
+  notifications: not enough data". The 4.3K subs are drive-by subs from one Short; there is no audience to seed
+  long-form (inference). 21.5 % of watch time on TV (Nani).
+- Film 02 retells the story whose two Shorts here got 1.6K and 299.
+- Instagram success has not transferred to YouTube once (R4 p1 5.9M IG vs 1.6K YT; R8 3.1M vs 1.7K).
+
 ## What we learned so far
 
 Each item: date written. When a later reading changes one, add the new date and what changed.

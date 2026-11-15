@@ -1,5 +1,16 @@
 # State
 
+## 2026-11-15 (evening): Film 02 CLOSED, merged to main. Next: something new (Sourabh picks)
+
+- Film 02 public on YouTube since 07:00 IST. At 13.6 h: 5 views, 20 impressions. YouTube deep check (Reading 7 in
+  `docs/analytics.md`): no penalty, no claim (the MacLeod claim never came), channel has no returning audience; every
+  Short since Nani got a small test and was not widened, though reel 8 held viewers as well as Nani.
+- Media: 3.3 GB of drafts deleted (his yes); keep set on HF, `media.py pull projects/film-02-mummy-birthday` brings it back.
+- Open YouTube items (not done): film as Related video on Nani + both Mummy Shorts; end screen; thumbnail Test &
+  Compare (T4c-2 vs V1 vs V5, kept). Re-read the film at 7 and 14 days.
+- Learnings of film 02 are in memory (film02-*, sequence-sheet-first, time-box-short-scenes) and `copy/STAGE-NOTES.md`;
+  not yet folded into the skills.
+
 ## 2026-11-15 (early morning): Film 02 "Mummy ka Birthday" DONE and on YouTube (private, scheduled by Sourabh)
 
 - Final: `projects/film-02-mummy-birthday/copy/render/film02-copy-final.mp4` (16:9, 2:20): the posted reel 4 part 1
