@@ -1,0 +1,16 @@
+{
+ "board": "projects/thoda-waqt-hi/board",
+ "defaults": {"aspect": "9:16"},
+ "jobs": [
+  {
+   "id": "S2-14b",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-14b.png",
+   "note": "redo: EDIT of S2-14a: only her RIGHT hand, risen from her lap toward his left shoulder, in the air between them",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S2-14a.png",
+    "projects/thoda-waqt-hi/board/frames/S0-mother.png"
+   ],
+   "prompt": "Portrait 9:16 vertical film frame (keep it a tall 9:16 portrait), no borders, no text. EDIT image 1. Keep image 1 exactly: the same camera and framing, the room (window, curtain, shelf, pin board, bed, blanket), the light, the young man exactly as he is (pose, hands, face, hair, clothes), and the mother's face, head, braid, body and saree exactly as they are (image 2 is her sheet, only to keep her the same woman). Change ONLY HER RIGHT HAND AND FOREARM (the hand nearer to him, on the picture-LEFT side of her body): it has left her lap and is RISING toward his LEFT shoulder (the shoulder nearer to her, on the picture-right side of him): her right forearm lifts from her lap, elbow bent, the hand raised in the air in the gap between them at about the height of his chest, palm turned down and toward him, fingers relaxed and slightly curved, not yet touching him. Two thin gold bangles slide on that wrist. Her LEFT hand stays in her lap on the end of her pallu. Five fingers on each hand. Nothing else changes. Style exactly as image 1. No text, no numbers, no letters anywhere."
+  }
+ ]
+}

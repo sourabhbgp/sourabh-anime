@@ -126,12 +126,43 @@ A hard cut to new faces reads as "another story started". PROVEN (Sourabh 2026-1
 - A cut to the room wide, people small, is the awkward silence. GUESS (Ux3mN3dTmQE 08:45)
 - **Feeling needs time:** a ring, a refusal and a reaction in 9 s left nothing to feel (reel six S1 rejected). Show the
   face of the one making the choice; hold it; let the ring last. The hook still lands in 3 s (ring, irritated face).
-- **Pose changes within a shot crossfade 8 to 12 frames under a continuing slow camera move** (Sourabh 2026-11-03: instant swaps "hurt the eyes"); every shot has a slow eased push or pull; a change of person a short dark dip; hard cuts only on strong beats.
+- **Pose changes within a shot crossfade 6 to 10 frames under the continuing camera move,** never within 0.5 s of
+  a join; a longer crossfade is a longer ghost (Sourabh 2026-11-06; S1 at 14 to 18 frames). Crossfade only on the
+  same plate or registered features; two drawings of a face never dissolve into each other unless eyes sit on eyes
+  at the same size. Real in-betweens replace the crossfade in the motion step. Joins between shots: see "Joins".
   Crossfade only on the same plate (or registered feature pastes, `reel-expression`): two different drawings of a face
   never dissolve into each other; hard cut on the hold instead (reel eight QA, two doubled-face dissolves, both major).
 - **Diving through a screen into a scene:** the image and its screen overlay sit in ONE transform wrapper and scale
   together until the frame is all screen (a separately scaled overlay detaches); keyframes frame-exact; opacity steps at
   most 0.15 per frame. Give the builder this mechanism up front (it took three QA rounds).
+
+## Joins: plan the scene smooth before a frame is drawn (research `smooth-shot-changes-2026-11-16.md`)
+
+A join is smooth when something carries on across it: the subject's place and size, a movement, the weather, the
+sound. A longer dissolve carries nothing; it shows two pictures at once for longer.
+
+- **Count the changes first.** Joins plus pose swaps: at most one per 2.5 s on average in an emotional scene. If the
+  count is over, merge or drop beats; softness will not fix it. PROVEN (Thoda Waqt S1: 24 changes in 35 s "pains
+  the eye"; the 50K film, 11 in 45 s, "perfect")
+- **Every shot is fully in for at least 1 s,** and no shot under 2 s carries a pose swap. Mid-blend time (joins and
+  swaps together) stays under 20% of the scene. GUESS (50K film 7%; S1 at 49% was one endless morph)
+- **Pick the join by what it means,** and write it in the plan next to every cut:
+  - same moment, new angle: soft cut, 6 to 8 frames;
+  - time, state, or "his eyes, then what he sees": dissolve 0.5 to 1 s, only with 1.5 s clean on both sides;
+  - an impact (fall, splash, door): hard or 4 to 6 frames, fully in on the sound;
+  - dip to black: scene end or time jump only.
+- **Same person on both sides:** either a clear change (size 1.5 times or more, or 30 degrees) with a soft cut, or
+  an exact match (place within 10% of frame width, size within 15%) so it reads as one camera coming closer. A long
+  dissolve between a small him and a big him shows two of him. GUESS on the numbers; the rule is from reel eight QA
+- **Eye trace:** the new subject starts where the eye was (jump at most 25% of frame width), and a sound or a look
+  points to it. Board it: mark the subject's spot on both panels of every cut.
+- **Something moves right after every join** (blink, drip, hair, hem, a hand finishing its move): movement after
+  the cut hides the cut, movement before it does not (Smith 2017). Best: the action starts in one shot and ends
+  in the next (cut on action, about 3 frames of overlap).
+- **One weather layer** (rain, dust, snow) runs on one clock over the whole scene, above the joins. GUESS
+- **Sound bridges every join:** the bed never breaks; the new picture's own sound starts 2 to 4 frames early.
+- **Camera:** the same speed and direction on both sides of a join, no stop and start; ease only at the scene's
+  start and end. Push 2 to 3.5% a second; under 1.5% reads static; one deliberate move up to 6%.
 
 ## Coverage, moves and walks (reel eight, 2026-11-09)
 
@@ -170,6 +201,10 @@ Never "standing side by side", never "a table in front of them".
    hands, props, light, physics). Movement keeps its screen direction through a cut, including a dive from outside
    to inside. PROVEN (Sourabh 2026-11-02, reel eight S1-02 to S1-03: walking right outside, toward camera inside, read as backward)
 
+8. **Join audit:** changes per second, each shot's clean time, a join type written for every cut, the subject's
+   spot marked on both sides, and the movement or sound that carries each join. A scene that fails the count goes
+   back to the plan, not to the builder.
+
 ## Changelog
 
 - 2026-11-09: reel eight short version: angle per beat, medium/wide action, visible moves, footstep walk, window-hole
@@ -177,3 +212,4 @@ Never "standing side by side", never "a table in front of them".
 - 2026-10-13: first use (reel five S2 to S6), accepted; screen-overlay rule added.
 - 2026-10-13: created from three caption + frame research passes (37 sources, 10 real scenes cut by cut) and
   Sourabh's notes on reel five draft 1 (garland counter, the other family by hard cut).
+- 2026-11-16: "Joins" section, shorter pose swaps and the join audit, from the smooth-cuts research (Thoda Waqt S1: version A rebuilt to it and approved by Sourabh).

@@ -31,16 +31,19 @@ KEEP_LEAVES = {
     "S1-00w": [1, 2, 3],        # the far tree up the lane, the far houses' plants; not the overhanging canopy (0)
     "S1-01": [1, 2, 3],         # the house creeper and gate pot behind him, the plants over the far wall; not 0
     "S1-03c": [1], "S1-03d": [1],   # the far trees down the lane at the right edge; not the eave leaves (0)
-    "S1-03ha": [0, 1],          # the trees and gardens far down the lane behind her
+    "S1-03ha": [],              # see CUSTOM_LEAVES: the bushes right behind the fence are large in frame
     "S1-05ta": [1, 2],          # the far trees (top right), the wall plants seen from high; not the near canopy (0)
-    "S1-05pb": [1, 2, 3], "S1-05pc": [1, 2, 3],   # the lane beyond his arm; not the canopy at the top (0)
-    "S1-06a": [1], "S1-06b": [1],   # the far lane behind him (right); not the eave leaves or the bush by the gate
+    "S1-05pb": [1, 2], "S1-05pc": [1, 2],   # the far houses and trees down the lane; not the top canopy (0) or the
+                                            # plants on the near wall at the right (3)
+    # S1-06a/b: none (the leaves at the top right hang by the roof, large in a medium close-up)
     "S1-07a": [1, 2, 3, 4], "S1-07b": [1, 2, 3, 4], "S1-07c": [1, 2, 3, 4],   # the wide: all but the canopy (0)
     "S1-07t": [1, 2, 3],        # the top view: the yard and wall plants far below; not the canopy near the lens (0)
 }
+CUSTOM_LEAVES = {"S1-03ha": [(480, 150, 941, 360, 1.0)]}   # only the far trees above the fence behind her
 for _n in list(S.V1):
     _full = S.V1[_n].get("leaves") or []
-    S.V1[_n] = dict(S.V1[_n], leaves=[_full[i] for i in KEEP_LEAVES.get(_n, []) if i < len(_full)])
+    S.V1[_n] = dict(S.V1[_n], leaves=CUSTOM_LEAVES.get(_n) or [_full[i] for i in KEEP_LEAVES.get(_n, [])
+                                                              if i < len(_full)])
 for _n in list(S.V1_PILOT_LEAVES):
     S.V1_PILOT_LEAVES[_n] = [S.V1_PILOT_LEAVES[_n][i] for i in KEEP_LEAVES.get(_n, [])]
 S2.HIS_HAIR.clear()                      # his hair: no wind layer

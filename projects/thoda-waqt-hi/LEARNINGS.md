@@ -74,3 +74,48 @@ Scene 2 the same way.
 
 - The stunned rain muffle after "Ab mann badal gaya" (about 2.5 s): Sourabh heard it as a dropout on audio alone.
   Kept as built; he judges it over the picture in the animation step (keep, soften or remove).
+
+# Session 2026-11-16 (day and night): Scene 1 audio and animation step 1, Scene 2 start
+
+Resume file: `HANDOFF-2026-11-16.md`. Everything below is also in memory or a skill.
+
+## Audio (Scene 1, FINAL: `audio/S1/FINAL.md`)
+- Lead voice = Chinku (BETA); girl = new cast GIRL (Srishti J). He is STRONG: soft, low, steady, pain held in; no
+  crack, no tremble, no begging; crying only at the very end, small, and audible (it was raised after "I can't hear it").
+- Rain at half, even (no ducks, no shrug patter, no muffle: "it disturbs the flow"). Pauses cut short: the scene is the
+  hook (36.7 s then trimmed to 34.7 s).
+- Music: research `docs/research/breakup-rain-scene-music-2026-11-16.md`; his references are references, not
+  templates; music has no borders (any country). Gemini Lyria rejected ("none of it is good"). Final = Varun Sunil's
+  Snehithane reprise (Shazam-identified; NOT licensed, not in Instagram's library: open item before posting).
+- Edits for Mac MCP works (`metapilot-native`); optional LAST step only for Instagram-library songs.
+- Listening/watch pages need HTTP Range to seek: `scripts/serve_listen.py`.
+
+## Picture, step 1 (timing): what made it smooth
+- First cut (23 shots, hard cuts, 0.3 s shots) "pained the eye". Fix: fewer shots (15), no shot under 1.5 s, the
+  research's join rules (`docs/research/smooth-shot-changes-2026-11-16.md`, now in `reel-direction` "Joins"): soft
+  cuts 0.3 s for same-moment angle changes, dissolves only with meaning, camera moving through joins, eye-trace,
+  sRGB mixing, pose swaps 8 frames away from joins. Long dissolves everywhere and linear-light mixing were WRONG.
+- Approved frames he likes are kept; smoothing = fewest added frames (the fall: ONE frame S1-07c + a cut on the action
+  on the splash). Re-staging a liked sequence (12-frame GIF fall) was rejected.
+- Never a static picture, also at scene ends and ring-outs. Stillness of the body in shock (no startled jolts).
+- Final face: his own reference (`refs/quiet-cry-master.png`) applied to the ORIGINAL frame, expression only; one
+  picture for the whole final shot with a slow push.
+
+## Motion design
+- Rain: 3 depths, one clock, light; liked. Wind via a pinned wave deformation works ONLY on distant foliage; on close
+  hair/cloth/leaves it reads as "a wave" (rejected). Close movement = drawn frames later.
+
+## Scene 2: how the frames went wrong and how it was fixed
+- He changed the staging himself (variation C: he sits on the door-side bed edge facing the door; Mother opens the
+  door halfway; he lifts his head a little, eyes filled, no tear; she sits beside him). Mother = film 02 Mummy aged
+  40 to 45, never cries. A/B variants discarded.
+- The lead drifted for hours (muscular, then skinny, then too broad, symmetric passport poses, head too big, crying
+  "like a baby"). What fixed it: ONE approved master picture (`refs/lead-s2-master.png`), fresh chats (resumed chats
+  carry the error), edits of one master per camera, a written camera map (`board/S2-CAMERAS.md`) so the door only
+  appears where the camera could see it, natural crops (never squeeze a body), batches of 1 to 2 frames with his OK.
+- Studio: show only what needs him (hide discarded/old pictures from konte; add slots per batch); approve on his word
+  via the API when he says it in chat.
+
+## Orchestration
+- Close every agent the moment it reports. Do not let a drawer run a whole set before he sees one or two.
+- Keep me (the orchestrator) as a relay with briefs on disk; my context filled by night: pause with a handoff.
