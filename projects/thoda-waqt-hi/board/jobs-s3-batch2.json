@@ -1,0 +1,43 @@
+{
+ "defaults": {
+  "board": "projects/thoda-waqt-hi/board"
+ },
+ "jobs": [
+  {
+   "id": "S3-02b",
+   "aspect": "9:16",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S3-02a.png"
+   ],
+   "prompt": "Portrait 9:16 vertical film frame, no borders, no text. EDIT image 1. Keep image 1 exactly, every pixel of the room, the light, the desk, the plate and its food, the books, headphones, bottle, glass and lamp, and HIM standing at the window with his back to us. Change ONLY this: Mother's two hands, forearms, bangles and her saree and sleeve at the right edge are GONE: the desk top, the floor, the rug and the room continue naturally where they were. The steel thali rests on the desk with a little soft steam rising. Nothing else changes.",
+   "out": "projects/thoda-waqt-hi/board/frames/S3-02b.png",
+   "note": "edit of S3-02a: her hands gone, plate steaming"
+  },
+  {
+   "id": "S3-03",
+   "aspect": "9:16",
+   "refs": [
+    "projects/thoda-waqt-hi/board/work/s3cells/H1V2-5.png",
+    "projects/thoda-waqt-hi/lead-options/work/s3seq/bedroom-11pm.png",
+    "projects/thoda-waqt-hi/board/frames/S0-lead-days.png",
+    "projects/thoda-waqt-hi/refs/lead-s2-master.png",
+    "brand/characters/lead/body.png"
+   ],
+   "prompt": "Portrait 9:16 vertical film frame, no borders, no text. Image 1 is the approved storyboard cell to follow for the composition, staging and camera (redraw it at full quality, taller 9:16). Image 2 = the room at 11 pm (lamp on, door shut; ignore the checked shirt on its chair: the chair is EMPTY). Image 3 = his outfit sheet (first figure = HOME look). Image 4 = his face and hair. Image 5 = his build. Draw from lead-options/frames/S3SEQ-H1-V2.png bottom row cell 1 (work/s3cells/H1V2-5.png) as the layout; the room at about 11 pm as S0-bedroom-night TOP half (desk lamp ON far behind, warm and small; the rest of the room in soft dark; window black-blue; door shut; ceiling light off). HIM sitting on the FLOOR tiles, his back against the side of the bed (the blue sheet and the rumpled blanket behind his shoulder at picture right), knees up, bare feet flat on the floor, the phone held in both hands at chest height, screen toward HIM (we see its dark navy back), its cool white glow on his face from below. Face: heartbroken but held: inner brow ends up and together, eyes open and fixed on the screen, lower lids glossy, lips pressed; no tear on the cheek. Behind him at picture left in depth: the desk with the warm lamp, the EMPTY chair, the shelf. Clothes: HOME look (S0-lead-days figure 1): faded charcoal ringer tee with mustard collar and cuffs, plain dark grey track pants, barefoot. HIM: refs/lead-s2-master.png face + brand/characters/lead/body.png build: about 20, adult, average build, head the right size for the body; spiky black hair DRY; gold eye = his RIGHT eye = picture LEFT when he faces us; never mirrored. Strong, holding it in: no hunched child pose, no smirk. NO checked shirt anywhere (the desk chair is empty). No text, letters or numbers anywhere. Style: Scenes 1 and 2 (rich illustrated anime, ink outline, natural colours), one style for people and places. 9:16.",
+   "out": "projects/thoda-waqt-hi/board/frames/S3-03.png",
+   "note": "3B floor against the bed, phone glow (H1-V2 cell 5)"
+  },
+  {
+   "id": "S3-04",
+   "aspect": "9:16",
+   "refs": [
+    "projects/thoda-waqt-hi/board/work/s3cells/H1V2-6.png",
+    "projects/thoda-waqt-hi/board/frames/S0-props-s3.png",
+    "projects/thoda-waqt-hi/board/frames/S0-lead-days.png"
+   ],
+   "prompt": "Portrait 9:16 vertical film frame, no borders, no text. Image 1 is the approved storyboard cell to follow for the composition and camera (redraw it at full quality, taller 9:16). Image 2 = the props sheet: copy the phone and its stopped voice-message screen (the RIGHT-hand phone of the pair) exactly. Image 3 = his outfit sheet (dark grey track pants, warm brown skin). Draw from lead-options/frames/S3SEQ-H1-V2.png bottom row cell 2 (work/s3cells/H1V2-6.png) as the layout. Close insert from his eye line: the phone (matte black, dark navy case) held upright in his two hands (warm brown skin, five fingers each), his RIGHT thumb on the round button; the screen exactly OUR design from S0-props-s3: dark charcoal, a blank round grey circle near the top, one dusty-rose voice bubble with a round PLAY button (triangle) and about 30 thin waveform bars, the first 40 percent bright, the progress dot at about 40 percent; the status bar blank. Behind the phone, soft: his knees in dark grey track pants and the dark floor; the cool screen glow on his thumb, a faint warm lamp tone from the left. NO text, no name, no number, no time, no logo. Style: Scenes 1 and 2 (rich illustrated anime, ink outline, natural colours), one style for people and places. 9:16.",
+   "out": "projects/thoda-waqt-hi/board/frames/S3-04.png",
+   "note": "3B screen insert, thumb stops it (H1-V2 cell 6)"
+  }
+ ]
+}

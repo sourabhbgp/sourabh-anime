@@ -1,0 +1,59 @@
+{
+ "defaults": {
+  "board": "projects/thoda-waqt-hi/lead-options"
+ },
+ "jobs": [
+  {
+   "id": "S3-JKT-1",
+   "aspect": "16:9",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/S3-OUT-3.png",
+    "projects/thoda-waqt-hi/refs/lead-s2-master.png",
+    "brand/characters/lead/body.png",
+    "projects/thoda-waqt-hi/board/frames/S0-lead.png"
+   ],
+   "prompt": "Image 1 is his outfit sheet: start from its SECOND figure (the OUT look: the NAVY oversized ringer tee with MUSTARD-yellow collar band and mustard sleeve cuffs, black shorts, white flip-flops) and copy exactly his face, hair, build, height, head size, skin and the drawing style (clean anime ink outline, flat cel colour, one or two shade tones, natural colours). Image 2 is his FACE (copy it: messy spiky jet-black hair, fringe over the forehead, his RIGHT eye honey gold on the LEFT of the picture when he faces us, left eye dark brown; never mirrored). Image 3 is his BUILD (about 20, clear adult, 173 cm, about 8 heads, average build, shoulders a bit broad, never muscular). Image 4 shows his three-quarter view. Draw ONE 16:9 character sheet on a plain light warm-grey background, no text, no labels, no numbers, no letters anywhere. THREE figures of him, the same size, in the OUT look PLUS a going-out jacket worn OPEN over the navy ringer tee, so the tee's MUSTARD collar band stays clearly visible at the neck and the navy tee shows down the open front: (1) FRONT full figure standing, natural pose, weight on one leg, arms loose; (2) THREE-QUARTER full figure standing, turned toward picture right as in image 4; (3) SEATED on the edge of a plain low wooden bench, three-quarter toward picture left, forearms resting on his thighs, hands loose between the knees, feet in the flip-flops flat on the ground. Face in all three: calm, a little tired, mouth closed, brows level, eyes open and dry; shoulders open, not hunched. A light jacket for a Bengaluru evening, ordinary and a little worn, not fashion, no logos, no print. THE JACKET: a lightweight NAVY zip track jacket (a shade different from the tee so the layers read), with thin MUSTARD piping running down both zip edges and around both cuffs, a stand-up collar, zip open, sleeves full length pushed a little up the forearm. Every hand has five fingers. No logos, no brand marks, no text, letters or numbers anywhere. Nothing photo-real.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/S3-JKT-1.png",
+   "note": "jacket option over the OUT look (S3-OUT-3)"
+  },
+  {
+   "id": "S3-JKT-2",
+   "aspect": "16:9",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/S3-OUT-3.png",
+    "projects/thoda-waqt-hi/refs/lead-s2-master.png",
+    "brand/characters/lead/body.png",
+    "projects/thoda-waqt-hi/board/frames/S0-lead.png"
+   ],
+   "prompt": "Image 1 is his outfit sheet: start from its SECOND figure (the OUT look: the NAVY oversized ringer tee with MUSTARD-yellow collar band and mustard sleeve cuffs, black shorts, white flip-flops) and copy exactly his face, hair, build, height, head size, skin and the drawing style (clean anime ink outline, flat cel colour, one or two shade tones, natural colours). Image 2 is his FACE (copy it: messy spiky jet-black hair, fringe over the forehead, his RIGHT eye honey gold on the LEFT of the picture when he faces us, left eye dark brown; never mirrored). Image 3 is his BUILD (about 20, clear adult, 173 cm, about 8 heads, average build, shoulders a bit broad, never muscular). Image 4 shows his three-quarter view. Draw ONE 16:9 character sheet on a plain light warm-grey background, no text, no labels, no numbers, no letters anywhere. THREE figures of him, the same size, in the OUT look PLUS a going-out jacket worn OPEN over the navy ringer tee, so the tee's MUSTARD collar band stays clearly visible at the neck and the navy tee shows down the open front: (1) FRONT full figure standing, natural pose, weight on one leg, arms loose; (2) THREE-QUARTER full figure standing, turned toward picture right as in image 4; (3) SEATED on the edge of a plain low wooden bench, three-quarter toward picture left, forearms resting on his thighs, hands loose between the knees, feet in the flip-flops flat on the ground. Face in all three: calm, a little tired, mouth closed, brows level, eyes open and dry; shoulders open, not hunched. A light jacket for a Bengaluru evening, ordinary and a little worn, not fashion, no logos, no print. THE JACKET: a CHARCOAL-grey cotton BOMBER jacket with a MUSTARD ribbed knit collar, MUSTARD ribbed cuffs and a MUSTARD ribbed hem band, zip open, full-length sleeves. Every hand has five fingers. No logos, no brand marks, no text, letters or numbers anywhere. Nothing photo-real.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/S3-JKT-2.png",
+   "note": "jacket option over the OUT look (S3-OUT-3)"
+  },
+  {
+   "id": "S3-JKT-3",
+   "aspect": "16:9",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/S3-OUT-3.png",
+    "projects/thoda-waqt-hi/refs/lead-s2-master.png",
+    "brand/characters/lead/body.png",
+    "projects/thoda-waqt-hi/board/frames/S0-lead.png"
+   ],
+   "prompt": "Image 1 is his outfit sheet: start from its SECOND figure (the OUT look: the NAVY oversized ringer tee with MUSTARD-yellow collar band and mustard sleeve cuffs, black shorts, white flip-flops) and copy exactly his face, hair, build, height, head size, skin and the drawing style (clean anime ink outline, flat cel colour, one or two shade tones, natural colours). Image 2 is his FACE (copy it: messy spiky jet-black hair, fringe over the forehead, his RIGHT eye honey gold on the LEFT of the picture when he faces us, left eye dark brown; never mirrored). Image 3 is his BUILD (about 20, clear adult, 173 cm, about 8 heads, average build, shoulders a bit broad, never muscular). Image 4 shows his three-quarter view. Draw ONE 16:9 character sheet on a plain light warm-grey background, no text, no labels, no numbers, no letters anywhere. THREE figures of him, the same size, in the OUT look PLUS a going-out jacket worn OPEN over the navy ringer tee, so the tee's MUSTARD collar band stays clearly visible at the neck and the navy tee shows down the open front: (1) FRONT full figure standing, natural pose, weight on one leg, arms loose; (2) THREE-QUARTER full figure standing, turned toward picture right as in image 4; (3) SEATED on the edge of a plain low wooden bench, three-quarter toward picture left, forearms resting on his thighs, hands loose between the knees, feet in the flip-flops flat on the ground. Face in all three: calm, a little tired, mouth closed, brows level, eyes open and dry; shoulders open, not hunched. A light jacket for a Bengaluru evening, ordinary and a little worn, not fashion, no logos, no print. THE JACKET: a washed mid-blue DENIM jacket, buttons open, sleeves rolled up ONCE so a MUSTARD inner cuff lining shows on both wrists, a thin MUSTARD stitch line on both chest pocket flaps. Every hand has five fingers. No logos, no brand marks, no text, letters or numbers anywhere. Nothing photo-real.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/S3-JKT-3.png",
+   "note": "jacket option over the OUT look (S3-OUT-3)"
+  },
+  {
+   "id": "S3-JKT-4",
+   "aspect": "16:9",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/S3-OUT-3.png",
+    "projects/thoda-waqt-hi/refs/lead-s2-master.png",
+    "brand/characters/lead/body.png",
+    "projects/thoda-waqt-hi/board/frames/S0-lead.png"
+   ],
+   "prompt": "Image 1 is his outfit sheet: start from its SECOND figure (the OUT look: the NAVY oversized ringer tee with MUSTARD-yellow collar band and mustard sleeve cuffs, black shorts, white flip-flops) and copy exactly his face, hair, build, height, head size, skin and the drawing style (clean anime ink outline, flat cel colour, one or two shade tones, natural colours). Image 2 is his FACE (copy it: messy spiky jet-black hair, fringe over the forehead, his RIGHT eye honey gold on the LEFT of the picture when he faces us, left eye dark brown; never mirrored). Image 3 is his BUILD (about 20, clear adult, 173 cm, about 8 heads, average build, shoulders a bit broad, never muscular). Image 4 shows his three-quarter view. Draw ONE 16:9 character sheet on a plain light warm-grey background, no text, no labels, no numbers, no letters anywhere. THREE figures of him, the same size, in the OUT look PLUS a going-out jacket worn OPEN over the navy ringer tee, so the tee's MUSTARD collar band stays clearly visible at the neck and the navy tee shows down the open front: (1) FRONT full figure standing, natural pose, weight on one leg, arms loose; (2) THREE-QUARTER full figure standing, turned toward picture right as in image 4; (3) SEATED on the edge of a plain low wooden bench, three-quarter toward picture left, forearms resting on his thighs, hands loose between the knees, feet in the flip-flops flat on the ground. Face in all three: calm, a little tired, mouth closed, brows level, eyes open and dry; shoulders open, not hunched. A light jacket for a Bengaluru evening, ordinary and a little worn, not fashion, no logos, no print. THE JACKET: a dark NAVY zip HOODIE with the hood DOWN behind his neck, two MUSTARD drawcords hanging from the hood at the chest, a thin MUSTARD ribbed edge on both cuffs, zip open. Every hand has five fingers. No logos, no brand marks, no text, letters or numbers anywhere. Nothing photo-real.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/S3-JKT-4.png",
+   "note": "jacket option over the OUT look (S3-OUT-3)"
+  }
+ ]
+}

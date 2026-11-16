@@ -1,0 +1,179 @@
+{
+ "scene": "Thoda Waqt S3",
+ "total": 45.6,
+ "sample_rate": 48000,
+ "master_gain_db": 11.42,
+ "music": "none (no-music master)",
+ "clock": "seconds from the S3-01 start = the centre of the 0.7 s dissolve from S2-16c (v2: 45.6 s, 3B option A)",
+ "lines": [
+  {
+   "id": "01-mummy",
+   "speaker": "MUMMY",
+   "text": "Thoda kha le beta.",
+   "file": "voice/01-mummy.wav",
+   "voice_on": 1.0,
+   "end": 2.39
+  },
+  {
+   "id": "02-him",
+   "speaker": "BETA",
+   "text": "Haan maa, rakh do.",
+   "file": "voice/02-him.wav",
+   "voice_on": 3.35,
+   "end": 4.656
+  },
+  {
+   "id": "03-girl-msg",
+   "speaker": "GIRL",
+   "text": "(old voice message) a laugh... Sun na... main aaj na, soch rahi th-",
+   "file": "voice/03-girl-msg.wav",
+   "voice_on": 9.182,
+   "end": 12.4,
+   "note": "playing from the phone; stopped mid-word by his thumb at end"
+  },
+  {
+   "id": "04-frienda",
+   "speaker": "FRIEND_A",
+   "text": "Tu aaya kar, baat karne ka mann nahi hai toh mat kar.",
+   "file": "voice/04-frienda.wav",
+   "voice_on": 23.15,
+   "end": 26.329
+  }
+ ],
+ "beats": {
+  "long_breath": 16.3,
+  "held_breath": 37.35,
+  "catch": 40.15,
+  "msg_stop": 12.4,
+  "crickets_lift": [
+   12.9,
+   14.4
+  ],
+  "far_dog": 17.0,
+  "far_two_wheeler": [
+   18.0,
+   19.2
+  ],
+  "plate": 5.78,
+  "her_steps_away": [
+   6.55,
+   7.05,
+   7.55
+  ],
+  "tap": 12.4,
+  "phone_on_tiles": 15.85,
+  "head_back": 16.2,
+  "scooter_3C": 20.049999999999997,
+  "glass_slide": 22.9,
+  "fingers_close": 27.6,
+  "scooter_3F": 43.0,
+  "blanket": 39.85,
+  "friends_3C": 19.9,
+  "laugh_burst_3D": 31.47,
+  "friends_3F": 42.0,
+  "her_line": 1.0,
+  "his_line": 3.35,
+  "msg_playing": [
+   9.182,
+   12.4
+  ],
+  "msg_stop_tap": 12.4,
+  "a_line": [
+   23.15,
+   26.329
+  ],
+  "his_look_up_pause": [
+   26.329,
+   27.6
+  ],
+  "cooker_whistle_far": 0.05,
+  "rain_starts": 34.1,
+  "rain_stops": 41.6,
+  "scene_end": 45.6
+ },
+ "dissolves": {
+  "S2_to_3A": [
+   -0.35,
+   0.35
+  ],
+  "3A_to_3B": [
+   7.65,
+   8.35
+  ],
+  "3B_to_3C": [
+   19.25,
+   19.95
+  ],
+  "3D_in": [
+   28.75,
+   29.45
+  ],
+  "3D_to_3E": [
+   33.75,
+   34.45
+  ],
+  "3E_to_3F": [
+   41.25,
+   41.95
+  ]
+ },
+ "cuts": [
+  {
+   "id": "S3-01",
+   "start": 0.0
+  },
+  {
+   "id": "S3-01b",
+   "start": 3.0
+  },
+  {
+   "id": "S3-02",
+   "start": 5.5
+  },
+  {
+   "id": "S3-03",
+   "start": 8.0
+  },
+  {
+   "id": "S3-03c",
+   "start": 10.0
+  },
+  {
+   "id": "S3-04",
+   "start": 14.0
+  },
+  {
+   "id": "S3-05",
+   "start": 15.8
+  },
+  {
+   "id": "S3-06",
+   "start": 19.6
+  },
+  {
+   "id": "S3-07",
+   "start": 22.6
+  },
+  {
+   "id": "S3-08",
+   "start": 29.1
+  },
+  {
+   "id": "S3-09",
+   "start": 34.1
+  },
+  {
+   "id": "S3-10",
+   "start": 36.6
+  },
+  {
+   "id": "S3-11",
+   "start": 39.6
+  },
+  {
+   "id": "S3-12",
+   "start": 41.6
+  }
+ ],
+ "note": "Picture follows this. v2 (Sourabh 2026-11-17): 3B is option A (board/S3B-OPTIONS.md): S3-03 8.0, S3-03c 10.0, S3-04 14.0, S3-05 15.8, her message stopped inside 'thi' at 12.4; every time after 3B is 5.6 s later (scene 45.6 s). No memory line in 3E. 3F is dry."
+}

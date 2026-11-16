@@ -1,0 +1,18 @@
+{
+ "defaults": {
+  "board": "projects/thoda-waqt-hi/lead-options"
+ },
+ "jobs": [
+  {
+   "id": "S3SEQ-H1a",
+   "aspect": "16:9",
+   "prompt": "EDIT image 1 (a four-panel storyboard). Image 2 is the film frame whose camera and layout panels 1 and 2 follow (him at picture LEFT on the bed edge, Mother at right; in our panels Mother is gone). Keep panels 3 and 4 exactly. Redraw ONLY PANELS 1 and 2 (they stay the same drawing as each other, only his eyes, brows and mouth differ as before): pull the camera back a little and move him to the LEFT HALF of each panel, seated on the bed edge, his left shoulder and arm cut by the panel's left edge, so the RIGHT HALF of the panel is the EMPTY rumpled blue sheet where Mother used to sit, with a soft dent in it and a warm sun patch on it, nobody there. Keep his face, HOME clothes, pose (hands loose on his thighs), the window, curtain, shelf and afternoon sun. Panel 1: eyes down to the floor ahead, flat. Panel 2: eyes lifted a little toward picture right, inner brows a touch up, lips just parted. No text, keep the thin dark gutters.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/S3SEQ-H1a.png",
+   "note": "v2: panels 1-2 him at left, empty place at right",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/S3SEQ-H1a.png",
+    "projects/thoda-waqt-hi/board/frames/S2-16c.png"
+   ]
+  }
+ ]
+}

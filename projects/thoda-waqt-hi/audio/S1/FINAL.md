@@ -15,3 +15,19 @@ posting, one of:
 2. Instagram-only version in Edits with the licensed "Snehithane x Chupke Se Violin (Instrumental)" by Adharsh Arjun
    (closest licensed version; test project "Thoda Waqt S1 music test").
 3. A free track from `music-cands/` (master and YouTube).
+
+## 2026-11-17 voice direction (`space_s1.py`, AUDIO-BRIEF-S1-SPACE.md; awaiting his OK)
+
+His note: "the girl sounds like she speaks from the back; her voice should come from her, far away, from her direction."
+- **Out:** `S1-FINAL-space.wav` (+ `.mp3`), `S1-FINAL-space-nomusic.wav`, stems in `stems-S1-FINAL-space/`; video
+  `anim/S1/S1-motion-v7-space.mp4` (+ 30 fps), top of `anim/S1/watch.html`. The approved `S1-FINAL-snehithane.wav` is untouched.
+- **Only the five lines moved** (rebuilt from the takes with mix_s1's chain; old placement rebuilt to -44 dB residual
+  first). Rain, fx, music, timing, cry, master gain 11.42 and limiter are the approved final's, sample for sample
+  (difference 0 after 15 s).
+- **Placement by shot:** line 1 (wide, she is tiny, left of centre) far: -7 dB, high-pass 200, low-pass 5.5 k, a short
+  outdoor reflection 9 dB under, pan -0.32 (L/R -4 dB); line 2 close right (+0.30 over her shoulder with a -3.5 dB top
+  shelf, gliding to +0.45 as the cut lands on his face); his line close -0.15; lines 4-5 off screen right +0.45. Was:
+  every line close, 0.18 to 0.30 right, with the slap panned to the other side (the "from the back" feel).
+- **Gates:** clicks 0, dropouts 0; mono fold-down loss 0.2 to 0.9 dB (per line 0.1 to 0.6); phone-band voice over rain
+  12.6 dB on the far line (was 16.9), 15.7 to 20.7 on the rest. Integrated -17.8 LUFS (was -17.0: the far line),
+  peak -1.9 dBFS. The cry was left centred (not a line; approved).

@@ -15,3 +15,7 @@
   insert alternate (S1-slideshow-vA-knee.mp4) rejected. This locks Step 1 (timing and shots). Open: S1-08c2 (heavier
   end face) not yet judged; the end-face edit goes in the motion step if he approves it.
 - 2026-11-16: the heavier end face (S1-08c2 to c6) dropped by Sourabh: "silent is the best". The end stays S1-08c.
+- 2026-11-17: **Scene 1 FINAL = `anim/S1/S1-motion-v10.mp4`** (Sourabh approved; scene cut at 36.42 s): lip sync on one
+  plate, blink cut at 6.35, light water settle in shot 9, hair/skirt via AniSora (shots 2, 5), hands hold 1.75 s, one
+  mouth open-close + one slow tear, voices placed by direction (`audio/S1/S1-FINAL-space.wav`), slow push toward his
+  hair into the MATCH CUT (approved) onto S2-10. Music for Instagram goes on last in Edits.

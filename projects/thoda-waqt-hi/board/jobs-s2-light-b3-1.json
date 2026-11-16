@@ -1,0 +1,28 @@
+{
+ "board": "projects/thoda-waqt-hi/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S2-13a",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-13a.png",
+   "refs": [
+    "projects/thoda-waqt-hi/board/work/S2-13a-pre-light.png",
+    "projects/thoda-waqt-hi/board/frames/S2-11a.png"
+   ],
+   "note": "Light EDIT of approved S2-13a: soft pale morning sun from the window behind the camera on her and the door wall; corridor dim with warm glow",
+   "prompt": "Portrait 9:16 vertical film frame (keep it a tall 9:16 portrait), no borders, no text. EDIT image 1. Keep image 1 exactly: the same camera and framing, the door, its frame, its lever and how far it is open, the corridor behind her, and the mother exactly as she is (place, pose, both hands, face and expression, hair, braid, saree, bangles). Image 2 is the same room and the same morning seen wide (only for the light and colour). Change ONLY THE LIGHT: it is now about 6 to 7 am with SOFT, PALE, LOW EARLY-MORNING SUN coming into the room through the window BEHIND the camera on the left: a gentle pale slanted patch of sunlight with faint window-grille shadows on the wall and door frame beside her, soft pale light on her face and the front of her saree from picture left, her face soft and clearly lit; the room side a little warmer and brighter than image 1, as in image 2. The corridor behind her stays dimmer, with the faint warm kitchen light far down it. Gentle, not bright, not golden, no lamp in the room. Nothing else changes. Style exactly as image 1. No text, no numbers, no letters anywhere."
+  },
+  {
+   "id": "S2-14a",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-14a.png",
+   "refs": [
+    "projects/thoda-waqt-hi/board/work/S2-14a-pre-light.png",
+    "projects/thoda-waqt-hi/board/frames/S2-11a.png"
+   ],
+   "note": "Light/wetness EDIT of approved S2-14a: sun from the window behind them, rim light, patches on the bed; damp patches",
+   "prompt": "Portrait 9:16 vertical film frame (keep it a tall 9:16 portrait), no borders, no text. EDIT image 1. Keep image 1 exactly: the same camera and framing, the room and every object in the same place, both people exactly as they are: their places, poses, both of his hands and both of hers exactly where and how they are, their faces and expressions (his gold eye on picture LEFT, brown on picture right; his eyes full of standing water, no tear on his cheek; she dry-eyed), hair shapes, her saree, braid and bangles. Change ONLY THE LIGHT AND HOW WET HE LOOKS, in the same morning light as image 2 (the same room and morning seen wide; there the window is on the left, here it is BEHIND them): 1) THE WINDOW BEHIND THEM: the rain almost over, only a light drizzle, a few drops on the glass, wet glossy leaves outside, the sky beyond pale and clearing. SOFT, PALE, LOW EARLY-MORNING SUN comes through that window from BEHIND them: a gentle pale rim of light along the tops and edges of both their heads of hair and along their shoulders, the curtain softly glowing where the sun passes through it, soft slanted patches of sunlight with faint window-grille shadows on the bed sheet behind and beside them and a soft patch on the floor; their faces stay in soft, even, slightly warmer front light, never dark, never silhouetted; gentle, not bright, not golden, no lamp. 2) HIM STILL DAMP from the night's rain (not soaked): his navy tee with CLEARLY darker wet patches on both shoulders, the upper back and both sleeves, the mustard collar and cuffs a shade darker, the cloth creased where it dried on him, matte, no gloss, no drops; black shorts damp and matte; hair in heavy damp MATTE clumps, the fringe heavy over his eyes, no drips, no wet shine; skin dry. A slightly darker damp patch on the bed sheet right where he sits. Nothing else changes. Style exactly as image 1. No text, no numbers, no letters anywhere."
+  }
+ ]
+}

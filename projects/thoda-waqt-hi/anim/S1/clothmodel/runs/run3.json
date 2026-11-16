@@ -1,0 +1,24 @@
+{
+ "width": 720,
+ "height": 1280,
+ "frames": 33,
+ "steps": 8,
+ "shift": 5.0,
+ "guide": 1.0,
+ "clips": [
+  {
+   "name": "r3a-S1-01-hair",
+   "image": "in/S1-01-hair-720.png",
+   "last": "in/S1-01-hair-720.png",
+   "seed": 4096,
+   "prompt": "2D anime, rainy night. Close view from behind of a young woman with long dark wavy hair, wet from the rain, standing still under an umbrella. A light gust of wind passes: the loose strands at the side and the tips of her wet hair sway gently and slowly, then settle back. The wet hair is heavy, the motion is slow and weighted. Locked static camera. Her head, her shoulders, her jacket, her skirt and the umbrella stay perfectly still. aesthetic score: 6.0. motion score: 2.0. There is no text in the video."
+  },
+  {
+   "name": "r3b-S1-01-hair",
+   "image": "in/S1-01-hair-720.png",
+   "last": "in/S1-01-hair-720.png",
+   "seed": 4096,
+   "prompt": "2D anime, rainy night. Close view from behind of a young woman with long dark wavy hair, wet from the rain, standing still under an umbrella. A light gust of wind passes: the loose strands at the side and the tips of her wet hair sway gently and slowly, then settle back. The wet hair is heavy, the motion is slow and weighted. Locked static camera. Her head, her shoulders, her jacket, her skirt and the umbrella stay perfectly still. aesthetic score: 6.0. motion score: 3.0. There is no text in the video."
+  }
+ ]
+}

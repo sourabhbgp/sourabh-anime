@@ -1,0 +1,17 @@
+{
+ "board": "projects/thoda-waqt-hi/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S2-13a1-raw",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S2-13a.png",
+    "projects/thoda-waqt-hi/board/frames/S2-13b.png"
+   ],
+   "prompt": "Image 1 is the start frame: a mother standing in the doorway of her son's room, her LEFT hand (picture left) resting flat on the door frame, the wooden door leaf on picture right, hinged on the RIGHT side of the door frame. Image 2 is the end frame of the same shot: the door has swung fully open (only a thin edge of the leaf at the right edge), and her right side is visible: her right arm hanging relaxed at her side with a gold bangle, the saree pallu over her shoulder. Edit image 1 into an IN-BETWEEN frame of the door swinging open on its right-side hinges, away from her: the door leaf is about two thirds of the way open: its free (left) edge has moved right to about 84 percent of the frame width (it was at 70 percent in image 1), the leaf is narrower in perspective (its top and bottom edges angle toward the hinge side), the panels and the metal lever handle are on the leaf and move with it, squeezed by the perspective. More of the mother is revealed where the leaf used to be: her right shoulder, the pink saree with its maroon border and pallu, and her right arm hanging relaxed with the gold bangle, exactly as in image 2, and more of the warm corridor behind her. EVERYTHING ELSE stays EXACTLY as image 1: the same camera and crop, the same door frame on the left, her face, expression, hair, braid, her left hand on the frame, the wall light, the corridor and colours, the same drawing style. Only the door leaf and what it uncovers change.",
+   "out": "projects/thoda-waqt-hi/board/work/S2-13a1-raw.png"
+  }
+ ]
+}

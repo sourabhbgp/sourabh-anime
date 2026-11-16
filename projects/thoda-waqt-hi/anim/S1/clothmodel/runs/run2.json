@@ -1,0 +1,36 @@
+{
+ "width": 720,
+ "height": 1280,
+ "frames": 33,
+ "steps": 8,
+ "shift": 5.0,
+ "guide": 1.0,
+ "clips": [
+  {
+   "name": "r2a-S1-01",
+   "image": "in/S1-01-720.png",
+   "seed": 4096,
+   "prompt": "2D anime, rainy night street. A young woman seen from behind stands completely still under an umbrella. Her long hair and her floral skirt are soaked with rain, heavy and hanging straight down. A faint breath of air: only the tips of her wet hair and the hem of her drenched skirt shift a little, slowly, and settle back. Very small, slow, weighted motion. The skirt does not billow or lift. Locked static camera. Her body, her legs, her arm, the umbrella, the man and the street stay perfectly still. aesthetic score: 6.0. motion score: 1.5. There is no text in the video."
+  },
+  {
+   "name": "r2b-S1-01",
+   "image": "in/S1-01-720.png",
+   "last": "in/S1-01-720.png",
+   "seed": 4096,
+   "prompt": "2D anime, rainy night street. A young woman seen from behind stands completely still under an umbrella. Her long hair and her floral skirt are soaked with rain, heavy and hanging straight down. A faint breath of air: only the tips of her wet hair and the hem of her drenched skirt shift a little, slowly, and settle back. Very small, slow, weighted motion. The skirt does not billow or lift. Locked static camera. Her body, her legs, her arm, the umbrella, the man and the street stay perfectly still. aesthetic score: 6.0. motion score: 1.5. There is no text in the video."
+  },
+  {
+   "name": "r2a-S1-03ha",
+   "image": "in/S1-03ha-720.png",
+   "seed": 4096,
+   "prompt": "2D anime, rainy night street. A woman in a denim jacket and a long floral skirt stands completely still, seen from behind. The skirt is soaked with rain, heavy and hanging straight down. A faint breath of air: only the hem of the drenched skirt shifts a little, slowly, and settles back. Very small, slow, weighted motion. The skirt does not billow or lift. Locked static camera. Her body, her legs and boots, the fence and the street stay perfectly still. aesthetic score: 6.0. motion score: 1.5. There is no text in the video."
+  },
+  {
+   "name": "r2b-S1-03ha",
+   "image": "in/S1-03ha-720.png",
+   "last": "in/S1-03ha-720.png",
+   "seed": 4096,
+   "prompt": "2D anime, rainy night street. A woman in a denim jacket and a long floral skirt stands completely still, seen from behind. The skirt is soaked with rain, heavy and hanging straight down. A faint breath of air: only the hem of the drenched skirt shifts a little, slowly, and settles back. Very small, slow, weighted motion. The skirt does not billow or lift. Locked static camera. Her body, her legs and boots, the fence and the street stay perfectly still. aesthetic score: 6.0. motion score: 1.5. There is no text in the video."
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "board": "projects/thoda-waqt-hi/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S2-16-plate",
+   "refs": [
+    "projects/thoda-waqt-hi/board/work/norain/S2-16a-nr.png"
+   ],
+   "prompt": "Edit image 1. Remove BOTH people completely (the young man and the woman) and everything they hold. Show what is behind them: the same window with the same grille bars, the same wet glistening trees and leaves outside continuing naturally behind where their heads were, the same pale clearing sky, the same wall below the window, the bed and pillows. Keep the camera, crop, window frame and grille positions, curtain, shelf, plant, books, pin board and light EXACTLY as image 1. No rain, no streaks.",
+   "out": "projects/thoda-waqt-hi/board/work/norain/S2-16-plate.png"
+  }
+ ]
+}

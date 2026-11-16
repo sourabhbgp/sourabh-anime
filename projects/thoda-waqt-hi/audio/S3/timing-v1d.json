@@ -1,0 +1,166 @@
+{
+ "scene": "Thoda Waqt S3",
+ "total": 40.0,
+ "sample_rate": 48000,
+ "master_gain_db": 11.42,
+ "music": "none (no-music master)",
+ "clock": "seconds from the S3-01 start = the centre of the 0.7 s dissolve from S2-16c (konte-S3-full.json, 40.0 s)",
+ "lines": [
+  {
+   "id": "01-mummy",
+   "speaker": "MUMMY",
+   "text": "Thoda kha le beta.",
+   "file": "voice/01-mummy.wav",
+   "voice_on": 1.0,
+   "end": 2.39
+  },
+  {
+   "id": "02-him",
+   "speaker": "BETA",
+   "text": "Haan maa, rakh do.",
+   "file": "voice/02-him.wav",
+   "voice_on": 3.35,
+   "end": 4.656
+  },
+  {
+   "id": "03-girl-msg",
+   "speaker": "GIRL",
+   "text": "(old voice message) a laugh... Sun... na, mai-",
+   "file": "voice/03-girl-msg.wav",
+   "voice_on": 8.562,
+   "end": 10.9,
+   "note": "playing from the phone; stopped mid-word by his thumb at end"
+  },
+  {
+   "id": "04-frienda",
+   "speaker": "FRIEND_A",
+   "text": "Tu aaya kar, baat karne ka mann nahi hai toh mat kar.",
+   "file": "voice/04-frienda.wav",
+   "voice_on": 17.55,
+   "end": 20.729
+  }
+ ],
+ "beats": {
+  "long_breath": 12.75,
+  "held_breath": 31.75,
+  "catch": 34.55,
+  "plate": 5.78,
+  "her_steps_away": [
+   6.55,
+   7.05,
+   7.55
+  ],
+  "tap": 10.9,
+  "phone_on_tiles": 12.3,
+  "head_back": 12.7,
+  "scooter_3C": 14.45,
+  "glass_slide": 17.3,
+  "fingers_close": 22.0,
+  "scooter_3F": 37.4,
+  "blanket": 34.25,
+  "friends_3C": 14.3,
+  "laugh_burst_3D": 25.87,
+  "friends_3F": 36.4,
+  "her_line": 1.0,
+  "his_line": 3.35,
+  "msg_playing": [
+   8.562,
+   10.9
+  ],
+  "msg_stop_tap": 10.9,
+  "a_line": [
+   17.55,
+   20.729
+  ],
+  "his_look_up_pause": [
+   20.729,
+   22.0
+  ],
+  "cooker_whistle_far": 0.05,
+  "far_dog": 7.8,
+  "rain_starts": 28.5,
+  "rain_stops": 36.0,
+  "scene_end": 40.0
+ },
+ "dissolves": {
+  "S2_to_3A": [
+   -0.35,
+   0.35
+  ],
+  "3A_to_3B": [
+   7.65,
+   8.35
+  ],
+  "3B_to_3C": [
+   13.65,
+   14.35
+  ],
+  "3D_in": [
+   23.15,
+   23.85
+  ],
+  "3D_to_3E": [
+   28.15,
+   28.85
+  ],
+  "3E_to_3F": [
+   35.65,
+   36.35
+  ]
+ },
+ "cuts": [
+  {
+   "id": "S3-01",
+   "start": 0.0
+  },
+  {
+   "id": "S3-01b",
+   "start": 3.0
+  },
+  {
+   "id": "S3-02",
+   "start": 5.5
+  },
+  {
+   "id": "S3-03",
+   "start": 8.0
+  },
+  {
+   "id": "S3-04",
+   "start": 10.5
+  },
+  {
+   "id": "S3-05",
+   "start": 12.0
+  },
+  {
+   "id": "S3-06",
+   "start": 14.0
+  },
+  {
+   "id": "S3-07",
+   "start": 17.0
+  },
+  {
+   "id": "S3-08",
+   "start": 23.5
+  },
+  {
+   "id": "S3-09",
+   "start": 28.5
+  },
+  {
+   "id": "S3-10",
+   "start": 31.0
+  },
+  {
+   "id": "S3-11",
+   "start": 34.0
+  },
+  {
+   "id": "S3-12",
+   "start": 36.0
+  }
+ ],
+ "note": "Picture follows this. Shot times are the konte's, unchanged. 3F is dry. No memory line in 3E (Sourabh 2026-11-17): the rain on the window and his face carry it."
+}

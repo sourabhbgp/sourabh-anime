@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thoda Waqt S2 audio</title>
+<style>
+  :root { --bg:#0f1418; --card:#182027; --ink:#e8edf1; --dim:#93a1ad; --her:#f0b37e; --him:#8fc7ff; --beat:#f2c46b; --line:#2a3540; --cut:#6f8496; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui, -apple-system, Segoe UI, sans-serif; }
+  main { max-width:860px; margin:0 auto; padding:24px 16px 64px; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .sub { color:var(--dim); margin:0 0 18px; font-size:14px; }
+  .tabs { display:flex; gap:8px; flex-wrap:wrap; margin:6px 0 4px; }
+  .tabs button { background:var(--card); color:var(--ink); border:1px solid var(--line); border-radius:999px; padding:6px 14px; font:inherit; font-size:14px; cursor:pointer; }
+  .tabs button.on { background:#2b4152; border-color:#4b6a80; }
+  audio { width:100%; margin:8px 0 6px; }
+  .bar { position:relative; height:58px; background:var(--card); border-radius:8px; cursor:pointer; overflow:hidden; }
+  .bar .seg { position:absolute; top:6px; height:14px; border-radius:4px; background:var(--her); opacity:.9; }
+  .bar .mk { position:absolute; top:24px; width:2px; height:14px; background:var(--beat); }
+  .bar .ct { position:absolute; top:40px; width:1px; height:18px; background:var(--cut); }
+  .bar .ctl { position:absolute; top:41px; font-size:10px; color:var(--dim); padding-left:3px; white-space:nowrap; }
+  .bar .ph { position:absolute; top:0; bottom:0; width:2px; background:#fff; }
+  .clock { color:var(--dim); font-variant-numeric:tabular-nums; font-size:14px; margin-top:4px; }
+  h2 { font-size:16px; margin:28px 0 8px; color:var(--dim); font-weight:600; }
+  table { width:100%; border-collapse:collapse; font-size:15px; }
+  td { padding:7px 6px; border-bottom:1px solid var(--line); vertical-align:top; }
+  td.t { width:70px; color:var(--dim); font-variant-numeric:tabular-nums; cursor:pointer; }
+  tr.on td { background:#22303b; }
+  .who { font-weight:700; font-size:12px; letter-spacing:.04em; margin-right:6px; }
+  .MUMMY { color:var(--her); } .HIM { color:var(--him); } .beat { color:var(--beat); } .cutl { color:var(--cut); }
+  .note { color:var(--dim); font-size:14px; }
+  .alt { background:var(--card); border-radius:8px; padding:10px 12px; margin:8px 0; }
+  .alt b { display:block; font-size:15px; margin-bottom:2px; }
+  .alt audio { margin:4px 0 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Thoda Waqt, Scene 2: complete audio</h1>
+  <p class="sub">Next morning, about 6 to 7 am. Hard match cut: Scene 1's night rain stops on the cut; the room's morning
+    starts (thin drizzle and drips through the window on the left, one far crow). Only Scene 1's music ring-out carries
+    across. Two music versions, the rest is identical. Picture follows this timing.</p>
+
+  <div class="tabs" id="tabs">
+    <button data-src="S2-FINAL-R2-nomusic.mp3" class="on">R2: Scene 1 music ends within 1 s of the cut, then no music</button>
+    <button data-src="S1S2-join-R2-nomusic.mp3" data-off="8">Join R2 (Scene 1's last 8 s)</button>
+    <button data-src="S2-FINAL-A.mp3">A: ring-out only, then no music (approved)</button>
+    <button data-src="S2-FINAL-B.mp3">B: the same track continues softly</button>
+    <button data-src="S1S2-join-A.mp3" data-off="8">Join A (Scene 1's last 8 s)</button>
+    <button data-src="S1S2-join-B.mp3" data-off="8">Join B (Scene 1's last 8 s)</button>
+  </div>
+  <audio id="a" controls preload="auto" src="S2-FINAL-R2-nomusic.mp3"></audio>
+  <div class="bar" id="bar"><div class="ph" id="ph"></div></div>
+  <div class="clock" id="clock">0.00 s</div>
+  <p class="note" id="joinnote" hidden>Join: Scene 1 runs to 8.00 s on this player, then the cut. Times in the table are Scene 2 times (add 8 s here).</p>
+
+  <h2>What happens when (click a time to jump)</h2>
+  <table id="tbl"></table>
+
+  <h2>Round 2 (your notes 2026-11-17)</h2>
+  <p class="note">R2: Scene 1's music now ends at the cut: it fades out smoothly over 1 s after the cut, then the
+    morning has no music at all, only drizzle, drips and the room. Voices, room and foley are version A, unchanged.</p>
+  <p class="note">Same song, a different part: not possible from what we have. The Snehithane audio we have is only
+    28.7 s (the clip from your reference reel), and Scene 1 already plays all of it: the quiet opening under her
+    leaving, then the main part through the tear. The 41.7 s file was Scene 1's own mix (rain, his cry), not a longer
+    track. The full track is needed for a new part.</p>
+
+  <h2>Version B, the music</h2>
+  <p class="note">After the ring-out (silent from 5 s), the same track comes back from its quiet opening as she comes in
+    (about 15 s), very low; its own small swell lands on his head going to her shoulder (24.5 s); its own fall and drop-out
+    fall on the settled hold, which ends on drizzle and drips only. The track is only 28.7 s long and Scene 1 used all
+    of it, so B re-uses its opening (heard in Scene 1 under her last lines). Licence still open, as in Scene 1.</p>
+
+  <h2>Mother's takes (D is used)</h2>
+  <div class="alt"><b>D: tenderly, worried, quiet (used)</b><span class="note">fully voiced, not a whisper; every word clear; in her pitch range</span><audio controls preload="none" src="takes/mummy-D.wav"></audio></div>
+  <div class="alt"><b>A: softly, a little worried</b><span class="note">a sigh after the line</span><audio controls preload="none" src="takes/mummy-A.wav"></audio></div>
+  <div class="alt"><b>B: gently, concerned</b><span class="note">higher, more anxious than gentle</span><audio controls preload="none" src="takes/mummy-B.wav"></audio></div>
+  <div class="alt"><b>C: softly, a little worried (more creative)</b><span class="note">the breathiest, closest to a whisper</span><audio controls preload="none" src="takes/mummy-C.wav"></audio></div>
+</main>
+<script>
+const a = document.getElementById('a'), bar = document.getElementById('bar'), ph = document.getElementById('ph');
+const clock = document.getElementById('clock'), tbl = document.getElementById('tbl'), jn = document.getElementById('joinnote');
+let off = 0, T = null, rows = [];
+const LABEL = {
+  far_crow: 'one far crow: it is morning', steps_stop_outside: 'her bare steps and bangles outside the shut door stop',
+  latch: 'the latch', door_half_hinge: 'the door opens half way (hinge)', no_answer: 'no answer: drizzle and drips only',
+  his_turn: 'cloth: he turns his head to her (cut to S2-12)', his_breath_held: 'his breath in through the nose, held',
+  her_face: 'her face (cut to S2-13)', door_full_open: 'she pushes the door fully open (hinge, one bangle)',
+  her_first_step_in: 'her bare steps in', she_sits: 'she sits: the bed creaks', silence: 'two seconds of nothing',
+  hand_lifts: 'her hand lifts: one bangle', fingers_let_go: 'his fingers let go (silent)',
+  s2_15_breath: 'his breath held (S2-15)', swallow: 'one swallow', head_to_shoulder: 'cloth: his head goes to her shoulder',
+  catch_1: 'a small muffled catch into her shoulder', catch_2: 'a second, smaller', her_breath: 'her one slow breath',
+  settled_hold: 'the settled hold: drizzle and drips only',
+};
+function sec(v) { return Array.isArray(v) ? v[0] : v; }
+fetch('timing.json').then(r => r.json()).then(t => {
+  T = t;
+  const items = [];
+  t.lines.forEach(l => items.push({ at: l.voice_on, html: `<span class="who MUMMY">MAA</span>${l.text}` }));
+  Object.entries(LABEL).forEach(([k, txt]) => { if (k in t.beats) items.push({ at: sec(t.beats[k]), html: `<span class="beat">${txt}</span>` }); });
+  t.cuts.forEach(c => items.push({ at: c.start, html: `<span class="cutl">cut ${c.id}</span>` }));
+  items.sort((x, y) => x.at - y.at);
+  items.forEach(it => {
+    const tr = document.createElement('tr');
+    tr.innerHTML = `<td class="t">${it.at.toFixed(2)}</td><td>${it.html}</td>`;
+    tr.dataset.at = it.at;
+    tr.querySelector('.t').onclick = () => { a.currentTime = it.at + off - 0.3; a.play(); };
+    tbl.appendChild(tr); rows.push(tr);
+  });
+  draw();
+});
+function draw() {
+  if (!T) return;
+  bar.querySelectorAll('.seg,.mk,.ct,.ctl').forEach(e => e.remove());
+  const len = T.total + off, x = s => ((s + off) / len * 100) + '%';
+  T.lines.forEach(l => { const d = document.createElement('div'); d.className = 'seg'; d.style.left = x(l.voice_on); d.style.width = ((l.end - l.voice_on) / len * 100) + '%'; bar.appendChild(d); });
+  Object.keys(LABEL).forEach(k => { if (k in T.beats) { const d = document.createElement('div'); d.className = 'mk'; d.style.left = x(sec(T.beats[k])); bar.appendChild(d); } });
+  T.cuts.forEach(c => { const d = document.createElement('div'); d.className = 'ct'; d.style.left = x(c.start); bar.appendChild(d);
+    const l = document.createElement('div'); l.className = 'ctl'; l.style.left = x(c.start); l.textContent = c.id; bar.appendChild(l); });
+  if (off) { const d = document.createElement('div'); d.className = 'ct'; d.style.left = '0'; d.style.background = '#fff'; }
+}
+bar.onclick = e => { const r = bar.getBoundingClientRect(); a.currentTime = (e.clientX - r.left) / r.width * ((T ? T.total : 30) + off); };
+a.ontimeupdate = () => {
+  const len = (T ? T.total : 30) + off;
+  ph.style.left = (a.currentTime / len * 100) + '%';
+  const s = a.currentTime - off;
+  clock.textContent = (off ? `player ${a.currentTime.toFixed(2)} s, scene 2 ` : '') + `${s.toFixed(2)} s`;
+  let cur = null; rows.forEach(r => { if (+r.dataset.at <= s) cur = r; r.classList.remove('on'); }); if (cur) cur.classList.add('on');
+};
+document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('#tabs button').forEach(x => x.classList.remove('on')); b.classList.add('on');
+  const t = a.currentTime - off; off = +(b.dataset.off || 0); jn.hidden = !off;
+  a.src = b.dataset.src; a.currentTime = Math.max(0, off ? 0 : t); draw();
+});
+</script>
+</body>
+</html>

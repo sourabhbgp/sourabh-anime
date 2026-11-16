@@ -1,0 +1,65 @@
+{
+ "plate": "S1-03ha",
+ "layers": [
+  {
+   "clip": "r2b-S1-03ha.mp4",
+   "pick": "every2",
+   "drawings_per_s": 8.0,
+   "drawings_shown": 16,
+   "colour_gain": [
+    0.973,
+    0.98,
+    0.98
+   ],
+   "colour_offset": [
+    4.9,
+    6.3,
+    8.4
+   ],
+   "unsharp_k": 0.0,
+   "frame0_vs_plate_mean_abs": 5.45,
+   "print_sharpness_plate": 22.4,
+   "print_sharpness_model_min_max": [
+    22.4,
+    23.3
+   ],
+   "changed_px_peak": 130991,
+   "seam_mean_abs_max": 4.8,
+   "motion_cut_by_mask_px": 2107,
+   "step_mean_abs": [
+    5.0,
+    5.1,
+    11.1,
+    11.7,
+    12.2,
+    11.5,
+    12.6,
+    10.9,
+    11.3,
+    12.3,
+    13.6,
+    12.5,
+    13.0,
+    11.3,
+    7.6
+   ],
+   "boil_highpass": [
+    3.8,
+    4.3,
+    8.9,
+    8.8,
+    8.9,
+    8.2,
+    9.3,
+    8.2,
+    8.6,
+    8.9,
+    9.3,
+    8.9,
+    9.5,
+    8.7,
+    6.2
+   ]
+  }
+ ]
+}

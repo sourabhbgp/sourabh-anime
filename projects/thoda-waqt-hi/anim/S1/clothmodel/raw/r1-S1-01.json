@@ -1,0 +1,28 @@
+{
+ "model": "IndexTeam/Index-anisora V3.2 (Wan2.2 i2v-A14B base)",
+ "name": "r1-S1-01",
+ "image": "in/S1-01-720.png",
+ "seed": 4096,
+ "prompt": "2D anime, rainy night street. A young woman seen from behind stands still under an umbrella. A light gust of wind: her long wet dark wavy hair sways gently and settles, the hem of her wet floral skirt sways slowly. The wet hair and wet fabric are heavy, the motion is small, slow and weighted, no fluttering. Locked static camera. Her body, her arm, the umbrella, the man and the street stay perfectly still. aesthetic score: 6.0. motion score: 3.0. There is no text in the video.",
+ "width": 720,
+ "height": 1280,
+ "steps": 8,
+ "shift": 5.0,
+ "guide": 1.0,
+ "fps": 16,
+ "gpu": "H100",
+ "gen_s": 162.0,
+ "shape": [
+  41,
+  1280,
+  720
+ ],
+ "load_s": 75.1,
+ "container_s": 380.8,
+ "attention": "flash_attn",
+ "gpu_name": "NVIDIA H100 80GB HBM3",
+ "peak_vram_gb": 44.7,
+ "run_cost_usd": 0.499,
+ "clips_in_run": 2,
+ "wall_s": 397.8
+}

@@ -1,0 +1,26 @@
+{
+ "board": "projects/thoda-waqt-hi/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S2-11b-nohand",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S2-11b.png"
+   ],
+   "prompt": "Edit image 1. Remove ONLY the mother's hand that grips the edge of the open door leaf near the door handle (the hand on the left edge of the door leaf, at handle height). Where that hand was, draw the plain wooden door edge and the door face continuing cleanly, with the metal handle and its back plate intact and unchanged. Her other hand resting on the door frame stays exactly. Her body, saree, face, hair, pose, the door, the corridor light and the whole room stay EXACTLY as image 1: same crop, same everything else.",
+   "out": "projects/thoda-waqt-hi/board/work/norain/S2-11b-nohand.png",
+   "note": "mom's door-edge hand removed (Sourabh 2026-11-17)"
+  },
+  {
+   "id": "S2-11c-nohand",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S2-11c.png"
+   ],
+   "prompt": "Edit image 1. Remove ONLY the mother's hand that grips the edge of the open door leaf near the door handle (the hand on the left edge of the door leaf, at handle height). Where that hand was, draw the plain wooden door edge and the door face continuing cleanly, with the metal handle and its back plate intact and unchanged. Her other hand resting on the door frame stays exactly. Her body, saree, face, hair, pose, the door, the corridor light and the whole room stay EXACTLY as image 1: same crop, same everything else.",
+   "out": "projects/thoda-waqt-hi/board/work/norain/S2-11c-nohand.png",
+   "note": "mom's door-edge hand removed (Sourabh 2026-11-17)"
+  }
+ ]
+}

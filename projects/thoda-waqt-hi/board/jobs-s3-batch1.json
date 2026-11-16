@@ -1,0 +1,35 @@
+{
+ "defaults": {
+  "board": "projects/thoda-waqt-hi/board"
+ },
+ "jobs": [
+  {
+   "id": "S3-01",
+   "aspect": "9:16",
+   "refs": [
+    "projects/thoda-waqt-hi/board/work/s3cells/H1V3-1.png",
+    "projects/thoda-waqt-hi/board/frames/S0-bedroom-afternoon.png",
+    "projects/thoda-waqt-hi/board/frames/S0-lead-days.png",
+    "projects/thoda-waqt-hi/refs/lead-s2-master.png",
+    "brand/characters/lead/body.png"
+   ],
+   "prompt": "Portrait 9:16 vertical film frame, no borders, no text. Image 1 is the approved storyboard cell to follow for the composition, staging and camera (redraw it at full quality, taller 9:16). Image 2 = the room at 3 pm (every object and the light; ignore the checked shirt on its chair: the chair is EMPTY). Image 3 = his outfit sheet (first figure = HOME look). Image 4 = his face and hair. Image 5 = his build. Draw from lead-options/frames/S3SEQ-H1-V3.png top row cell 1 (work/s3cells/H1V3-1.png) as the layout, the room exactly as S0-bedroom-afternoon (attach it: every object in its place). About 3 pm, dry, warm low golden sun coming IN through the window grille, long sun patches with grille shadows on the floor, bed and wall, dust in the beam. HIM standing at the window on the window wall, his back half turned to the room (three-quarter back view: we see the back of his head, his right ear, a sliver of cheek; no eyes), his RIGHT hand resting on the iron grille at shoulder height, the left arm loose at his side, weight on his left leg, head a little down, looking out at the sunlit leaves; a warm sun rim on his hair and shoulder. In the room: the bed slept in (sheet rumpled, blanket pushed against the wall), the desk with the lamp OFF, laptop, headphones, a steel bottle and a used glass, the chair EMPTY; ceiling fan and tube light off. Clothes: HOME look (S0-lead-days figure 1): faded charcoal ringer tee with mustard collar and cuffs, plain dark grey track pants, barefoot. HIM: refs/lead-s2-master.png face + brand/characters/lead/body.png build: about 20, adult, average build, head the right size for the body; spiky black hair DRY; gold eye = his RIGHT eye = picture LEFT when he faces us; never mirrored. Strong, holding it in: no hunched child pose, no smirk. NO checked shirt anywhere (the desk chair is empty). No text, letters or numbers anywhere. Style: Scenes 1 and 2 (rich illustrated anime, ink outline, natural colours), one style for people and places. 9:16.",
+   "out": "projects/thoda-waqt-hi/board/frames/S3-01.png",
+   "note": "3A window wide, from H1-V3 cell 1"
+  },
+  {
+   "id": "S3-02a",
+   "aspect": "9:16",
+   "refs": [
+    "projects/thoda-waqt-hi/board/work/s3cells/H1V3-3.png",
+    "projects/thoda-waqt-hi/board/frames/S0-bedroom-afternoon.png",
+    "projects/thoda-waqt-hi/board/frames/S0-props-s3.png",
+    "projects/thoda-waqt-hi/board/frames/S0-mother.png",
+    "projects/thoda-waqt-hi/board/frames/S0-lead-days.png"
+   ],
+   "prompt": "Portrait 9:16 vertical film frame, no borders, no text. Image 1 is the approved storyboard cell to follow for the composition, staging and camera (redraw it at full quality, taller 9:16). Image 2 = the room at 3 pm (every object and the light; ignore the checked shirt on its chair: the chair is EMPTY). Image 3 = the props (the steel thali). Image 4 = Mother (ONLY her hands, bangles, sleeve and saree edge appear). Image 5 = his outfit sheet (first figure = HOME look). Draw from lead-options/frames/S3SEQ-H1-V3.png top row cell 3 (work/s3cells/H1V3-3.png) as the layout, the room as S0-bedroom-afternoon. Camera low behind the desk at desk height: the near desk top across the lower third with the black desk lamp (OFF) at the left edge, a pen cup, the steel water bottle and a used glass. At the centre-right of the desk: Mother's two hands setting down a plain steel thali (rice, yellow dal in a small steel katori, green beans palya, two folded rotis, three cucumber slices, as S0-props-s3), soft steam rising. Her hands and forearms come in from the RIGHT edge: dusty-rose saree edge with the maroon border and the maroon blouse sleeve at the elbow (S0-mother), TWO thin gold bangles on each wrist, five fingers each, holding the plate's rim from the sides and under; her body is cut by the frame edge: NO face, nothing above her shoulder. In the background, small and sharp enough to read: HIM standing at the sunlit window, his back to us, right hand on the grille, as S3-01; the rumpled bed beside him. Warm 3 pm sun from the window, grille shadows. Clothes: HOME look (S0-lead-days figure 1): faded charcoal ringer tee with mustard collar and cuffs, plain dark grey track pants, barefoot. HIM: refs/lead-s2-master.png face + brand/characters/lead/body.png build: about 20, adult, average build, head the right size for the body; spiky black hair DRY; gold eye = his RIGHT eye = picture LEFT when he faces us; never mirrored. Strong, holding it in: no hunched child pose, no smirk. NO checked shirt anywhere (the desk chair is empty). No text, letters or numbers anywhere. Style: Scenes 1 and 2 (rich illustrated anime, ink outline, natural colours), one style for people and places. 9:16.",
+   "out": "projects/thoda-waqt-hi/board/frames/S3-02a.png",
+   "note": "3A plate on the desk, from H1-V3 cell 3"
+  }
+ ]
+}

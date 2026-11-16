@@ -1,0 +1,51 @@
+{
+ "defaults": {
+  "board": "projects/thoda-waqt-hi/lead-options"
+ },
+ "jobs": [
+  {
+   "id": "S3-OUT-1",
+   "aspect": "16:9",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/work/S0-lead-days-v1.png",
+    "projects/thoda-waqt-hi/board/frames/S0-lead.png"
+   ],
+   "prompt": "EDIT image 1. Keep image 1 exactly: the same five figures in the same places, the same faces (gold eye on the LEFT of the picture in every front view, never mirrored), the same hair, poses, hands, feet, heights and head sizes, the same grey background, box, shadows and drawing style. Change ONLY the clothes. Image 2 shows his navy oversized ringer tee: its loose cut and its MUSTARD-YELLOW collar band and sleeve cuffs are his identity. In EVERY figure the tee's mustard collar band stays clearly visible at the neck, also under an open overshirt or jacket. FIGURE 1 (left, HOME): a faded CHARCOAL-grey tee in exactly the ringer cut of image 2 with a MUSTARD collar band and MUSTARD sleeve cuffs; dark grey cotton track pants with one thin MUSTARD stripe down the outer side of each leg; barefoot. FIGURE 2 (OUT): the navy ringer tee as image 2, black shorts, white flip-flops. FIGURE 3 (SMILE DAY): the navy ringer tee (its mustard collar band visible at the neck) under an OPEN button-front overshirt in a NAVY-and-MUSTARD check (navy and mustard squares, no cream), sleeves rolled to the elbow; black shorts; white flip-flops. FIGURE 4 (3F): the charcoal ringer tee of figure 1 (mustard collar band visible at the neck) under the same open navy-and-mustard check overshirt, sleeves rolled; the track pants with the thin mustard side stripe; white flip-flops. FIGURE 5 (seated): the HOME look of figure 1, barefoot. No print, no logos, no text, letters or numbers anywhere.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/S3-OUT-1.png",
+   "note": "edit of S0-lead-days v1, clothes only"
+  },
+  {
+   "id": "S3-OUT-2",
+   "aspect": "16:9",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/work/S0-lead-days-v1.png",
+    "projects/thoda-waqt-hi/board/frames/S0-lead.png"
+   ],
+   "prompt": "EDIT image 1. Keep image 1 exactly: the same five figures in the same places, the same faces (gold eye on the LEFT of the picture in every front view, never mirrored), the same hair, poses, hands, feet, heights and head sizes, the same grey background, box, shadows and drawing style. Change ONLY the clothes. Image 2 shows his navy oversized ringer tee: its loose cut and its MUSTARD-YELLOW collar band and sleeve cuffs are his identity. In EVERY figure the tee's mustard collar band stays clearly visible at the neck, also under an open overshirt or jacket. All five figures wear the SAME navy ringer tee of image 2 (mustard collar and cuffs), no overshirt. FIGURE 1 (HOME): navy ringer tee, dark grey cotton track pants with one thin MUSTARD stripe down the outer side of each leg, barefoot. FIGURE 2 (OUT): navy ringer tee, black shorts, white flip-flops. FIGURE 3 (SMILE DAY): the same as figure 2: navy ringer tee, black shorts, white flip-flops. FIGURE 4 (3F): navy ringer tee, the dark grey track pants with the thin mustard side stripe, white flip-flops. FIGURE 5 (seated): the HOME look of figure 1, barefoot. No print, no logos, no text, letters or numbers anywhere.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/S3-OUT-2.png",
+   "note": "edit of S0-lead-days v1, clothes only"
+  },
+  {
+   "id": "S3-OUT-3",
+   "aspect": "16:9",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/work/S0-lead-days-v1.png",
+    "projects/thoda-waqt-hi/board/frames/S0-lead.png"
+   ],
+   "prompt": "EDIT image 1. Keep image 1 exactly: the same five figures in the same places, the same faces (gold eye on the LEFT of the picture in every front view, never mirrored), the same hair, poses, hands, feet, heights and head sizes, the same grey background, box, shadows and drawing style. Change ONLY the clothes. Image 2 shows his navy oversized ringer tee: its loose cut and its MUSTARD-YELLOW collar band and sleeve cuffs are his identity. In EVERY figure the tee's mustard collar band stays clearly visible at the neck, also under an open overshirt or jacket. Two ringer tees with the same mustard collar band and mustard cuffs, no overshirt and no jacket on anyone. FIGURE 1 (HOME): a faded CHARCOAL-grey tee in exactly the ringer cut of image 2 with MUSTARD collar and cuffs; plain dark grey cotton track pants; barefoot. FIGURE 2 (OUT): the NAVY ringer tee as image 2, black shorts, white flip-flops. FIGURE 3 (SMILE DAY): the navy ringer tee, black shorts, white flip-flops. FIGURE 4 (3F): the charcoal ringer tee of figure 1, the plain dark grey track pants, white flip-flops. FIGURE 5 (seated): the HOME look of figure 1, barefoot. No print, no logos, no text, letters or numbers anywhere.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/S3-OUT-3.png",
+   "note": "edit of S0-lead-days v1, clothes only"
+  },
+  {
+   "id": "S3-OUT-4",
+   "aspect": "16:9",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/work/S0-lead-days-v1.png",
+    "projects/thoda-waqt-hi/board/frames/S0-lead.png"
+   ],
+   "prompt": "EDIT image 1. Keep image 1 exactly: the same five figures in the same places, the same faces (gold eye on the LEFT of the picture in every front view, never mirrored), the same hair, poses, hands, feet, heights and head sizes, the same grey background, box, shadows and drawing style. Change ONLY the clothes. Image 2 shows his navy oversized ringer tee: its loose cut and its MUSTARD-YELLOW collar band and sleeve cuffs are his identity. In EVERY figure the tee's mustard collar band stays clearly visible at the neck, also under an open overshirt or jacket. FIGURE 1 (HOME): a faded CHARCOAL-grey tee in exactly the ringer cut of image 2 with MUSTARD collar and cuffs; dark grey cotton track pants with one thin MUSTARD stripe down the outer side of each leg; barefoot. FIGURE 2 (OUT): the navy ringer tee as image 2, black shorts, white flip-flops. FIGURE 3 (SMILE DAY): the navy ringer tee (mustard collar band visible at the neck) under an OPEN lightweight NAVY zip track jacket with thin MUSTARD piping along the zip edges and the cuffs, sleeves pushed a little up the forearm; black shorts; white flip-flops. FIGURE 4 (3F): the charcoal ringer tee of figure 1 (mustard collar visible) under the same open navy zip track jacket with mustard piping; the track pants with the thin mustard side stripe; white flip-flops. FIGURE 5 (seated): the HOME look of figure 1, barefoot. No print, no logos, no text, letters or numbers anywhere.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/S3-OUT-4.png",
+   "note": "edit of S0-lead-days v1, clothes only"
+  }
+ ]
+}

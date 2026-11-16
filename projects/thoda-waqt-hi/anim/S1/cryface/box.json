@@ -1,0 +1,76 @@
+{
+ "plate": "S1-08c4q.png",
+ "box": [
+  200,
+  560,
+  320
+ ],
+ "ellipse": [
+  166.0,
+  192.0,
+  47.0,
+  33.0
+ ],
+ "fits": [
+  {
+   "state": 0,
+   "name": "press",
+   "scale": 1.0,
+   "shift": [
+    0,
+    3
+   ],
+   "err": 7.96
+  },
+  {
+   "state": 1,
+   "name": "quiver_a",
+   "scale": 1.0,
+   "shift": [
+    0,
+    3
+   ],
+   "err": 7.78
+  },
+  {
+   "state": 2,
+   "name": "quiver_b",
+   "scale": 1.0,
+   "shift": [
+    0,
+    3
+   ],
+   "err": 7.36
+  },
+  {
+   "state": 3,
+   "name": "quiver_c",
+   "scale": 1.0,
+   "shift": [
+    0,
+    4
+   ],
+   "err": 7.64
+  },
+  {
+   "state": 4,
+   "name": "catch",
+   "scale": 1.0,
+   "shift": [
+    0,
+    4
+   ],
+   "err": 7.54
+  },
+  {
+   "state": 5,
+   "name": "exhale",
+   "scale": 1.0,
+   "shift": [
+    0,
+    4
+   ],
+   "err": 7.32
+  }
+ ]
+}

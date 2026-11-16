@@ -1,0 +1,35 @@
+{
+ "board": "projects/thoda-waqt-hi/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S2-11a-nr",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S2-11a.png"
+   ],
+   "prompt": "Edit image 1. Change ONLY what is seen outside, through the window glass: the rain has stopped. Remove all falling rain, rain streaks, rain sheets, misty grey downpour haze and blurred rain lines. Outside: the same trees and leaves in the same places, now wet and glistening with small bright highlights; a pale, clearing early-morning sky (soft pale blue with a few thin light clouds, no grey drizzle); soft gentle early sun, low and warm, coming from the same direction and with the same warmth as the light already falling in the room. At most a few small still water drops resting on the glass, no running streaks. Everything else in the picture stays EXACTLY as image 1, pixel for pixel where possible: same crop and framing, same people, same faces and expressions, same hair, same hands and poses, same clothes, same room, furniture, curtains, window frame and grille bars, same light and shadows on people and room, same drawing style. Do not redraw or restyle anything inside the room.",
+   "out": "projects/thoda-waqt-hi/board/work/norain/S2-11a-nr.png",
+   "note": "no rain outside the window (Sourabh 2026-11-17)"
+  },
+  {
+   "id": "S2-12b-nr",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S2-12b.png"
+   ],
+   "prompt": "Edit image 1. Change ONLY what is seen outside, through the window glass: the rain has stopped. Remove all falling rain, rain streaks, rain sheets, misty grey downpour haze and blurred rain lines. Outside: the same trees and leaves in the same places, now wet and glistening with small bright highlights; a pale, clearing early-morning sky (soft pale blue with a few thin light clouds, no grey drizzle); soft gentle early sun, low and warm, coming from the same direction and with the same warmth as the light already falling in the room. At most a few small still water drops resting on the glass, no running streaks. Everything else in the picture stays EXACTLY as image 1, pixel for pixel where possible: same crop and framing, same people, same faces and expressions, same hair, same hands and poses, same clothes, same room, furniture, curtains, window frame and grille bars, same light and shadows on people and room, same drawing style. Do not redraw or restyle anything inside the room. His face, eyes and tear lines stay exactly.",
+   "out": "projects/thoda-waqt-hi/board/work/norain/S2-12b-nr.png",
+   "note": "no rain outside the window (Sourabh 2026-11-17)"
+  },
+  {
+   "id": "S2-14a-nr",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S2-14a.png"
+   ],
+   "prompt": "Edit image 1. Change ONLY what is seen outside, through the window glass: the rain has stopped. Remove all falling rain, rain streaks, rain sheets, misty grey downpour haze and blurred rain lines. Outside: the same trees and leaves in the same places, now wet and glistening with small bright highlights; a pale, clearing early-morning sky (soft pale blue with a few thin light clouds, no grey drizzle); soft gentle early sun, low and warm, coming from the same direction and with the same warmth as the light already falling in the room. At most a few small still water drops resting on the glass, no running streaks. Everything else in the picture stays EXACTLY as image 1, pixel for pixel where possible: same crop and framing, same people, same faces and expressions, same hair, same hands and poses, same clothes, same room, furniture, curtains, window frame and grille bars, same light and shadows on people and room, same drawing style. Do not redraw or restyle anything inside the room.",
+   "out": "projects/thoda-waqt-hi/board/work/norain/S2-14a-nr.png",
+   "note": "no rain outside the window (Sourabh 2026-11-17)"
+  }
+ ]
+}

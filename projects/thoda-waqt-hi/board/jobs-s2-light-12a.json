@@ -1,0 +1,18 @@
+{
+ "board": "projects/thoda-waqt-hi/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S2-12a",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-12a.png",
+   "note": "Light pass: the same eye box (406,380,735,965) of the new S2-12b, redrawn sharp; eye detail as approved S2-12a",
+   "refs": [
+    "projects/thoda-waqt-hi/board/work/S2-12a-crop-from-12b-light.png",
+    "projects/thoda-waqt-hi/board/work/S2-12a-pre-light.png"
+   ],
+   "prompt": "Portrait 9:16 vertical film frame (keep it a tall 9:16 portrait), one picture, no borders, no text. Image 1 is a blown-up crop of the eyes of this young man from the new morning frame: it is SOFT because it was enlarged. REDRAW image 1 at full sharpness and full detail, keeping EXACTLY its framing and everything in it in the same place and the same size: the damp black fringe filling the top of the frame and falling in strands across the forehead and between and over the eyes, both eyes side by side across the frame, the GOLD eye on picture LEFT and the dark BROWN eye on picture right, the brows, the nose down to its tip at the bottom, and image 1's light (soft, pale early-morning sun from behind him: a faint pale rim on the hair strands; his face in soft, even, slightly warm light). Image 2 is the approved sharp version of this same close-up from before the light change: draw the eyes, lids, lashes, brows and hair strands with exactly its level of detail and finish, and its tears that do not fall: a thick bright glistening line of water standing along each lower lid, the eyes wet and glossy with a small extra highlight low in each iris, the lower-lid rims a little red. Nothing below the lashes is wet: no tear, no drop, no wet streak on the skin. The hair is damp and MATTE, in heavy clumps, no drips. Take the framing and the light from image 1, the detail and the eyes from image 2. No text, no numbers, no letters anywhere."
+  }
+ ]
+}

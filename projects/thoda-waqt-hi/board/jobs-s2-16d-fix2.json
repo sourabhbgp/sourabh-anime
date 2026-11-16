@@ -1,0 +1,18 @@
+{
+ "board": "projects/thoda-waqt-hi/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S2-16d",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-16d.png",
+   "note": "Fix 2 (method switch): base = try 1 (settled pose); arms fixed: her LEFT forearm joined to the hand on his hair, his LEFT hand on her pallu",
+   "refs": [
+    "projects/thoda-waqt-hi/board/work/S2-16d-try1-thirdhand.png",
+    "projects/thoda-waqt-hi/board/frames/S2-16c.png"
+   ],
+   "prompt": "Portrait 9:16 vertical film frame (keep it a tall 9:16 portrait), no borders, no text. EDIT image 1. Keep image 1 exactly: the camera, framing, room, window and morning light; HIS head resting on her right shoulder with his face hidden in it; his body leaning into her; his damp tee; HER face exactly as it is (eyes open, clear and dry, looking past his head, her cheek near the top of his hair); her saree and braid; her RIGHT arm round his back with her right hand on his far shoulder. Fix ONLY THE ARMS IN THE MIDDLE, which are wrong in image 1 (a hand on his hair has no arm, and the hand in her lap is the wrong person's). Draw them like image 2 (the moment just before, where they are right): 1) HER LEFT HAND rests on the back of his damp hair, palm down, fingers softly curved, and it is clearly joined to HER LEFT ARM: her left forearm comes up from her own left side across in front of her chest to his head, the two thin gold bangles at that wrist, her left upper arm and elbow visible at her side. 2) The hand in her lap is now HIS LEFT HAND: his left arm comes down from his own left shoulder (the shoulder against her) and his hand lies lightly on the end of her pallu in her lap, relaxed, not gripping, a man's hand with NO bangles. His right hand loose on his own thigh. Exactly two hands for each person, every hand joined to its own arm, five fingers each, thumbs on the natural side. Mother never cries: eyes dry. No tear anywhere. Nothing else changes. Style exactly as image 1. No text, no numbers, no letters anywhere."
+  }
+ ]
+}

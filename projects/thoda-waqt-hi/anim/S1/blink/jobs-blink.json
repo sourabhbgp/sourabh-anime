@@ -1,0 +1,39 @@
+{
+ "defaults": {
+  "aspect": "1:1"
+ },
+ "jobs": [
+  {
+   "id": "S1-02a-half",
+   "refs": [
+    "projects/thoda-waqt-hi/anim/S1/blink/S1-02a-face-1024.png"
+   ],
+   "out": "projects/thoda-waqt-hi/anim/S1/blink/raw/S1-02a-half.png",
+   "prompt": "Edit this exact picture. Keep EVERYTHING identical, pixel for pixel: the same framing and size, the same head position and angle, the same wet black hair and every hair strand (including the strands that cross in front of the eyes), the eyebrows, the nose, the mouth, every water drop and drip, the skin colour, the warm evening light, the background, same anime cel style, do not simplify, do not move or resize anything. ONLY the upper eyelids of BOTH eyes change: he is in the middle of a natural blink. Both eyes HALF closed: the upper lids lowered about halfway, covering the top half of each iris; the lower half of each iris still shows with the SAME colours as the original (the eye on the picture-left is golden yellow, the eye on the picture-right is brown), the wet black upper lashes on the lowered lid edge, a soft lid crease above. Calm natural blink, not sleepy, not squinting, brows unchanged. No tears added, no new drops. No text, no labels."
+  },
+  {
+   "id": "S1-02a-closed",
+   "refs": [
+    "projects/thoda-waqt-hi/anim/S1/blink/S1-02a-face-1024.png"
+   ],
+   "out": "projects/thoda-waqt-hi/anim/S1/blink/raw/S1-02a-closed.png",
+   "prompt": "Edit this exact picture. Keep EVERYTHING identical, pixel for pixel: the same framing and size, the same head position and angle, the same wet black hair and every hair strand (including the strands that cross in front of the eyes), the eyebrows, the nose, the mouth, every water drop and drip, the skin colour, the warm evening light, the background, same anime cel style, do not simplify, do not move or resize anything. ONLY the upper eyelids of BOTH eyes change: he is in the middle of a natural blink. Both eyes fully CLOSED: the upper lids come all the way down, a clean dark lash line curving gently downward where the eye was, the wet black lashes along it, a soft lid crease above, smooth skin-coloured lids with the same warm light; no iris and no eye white visible. The closed lash lines sit exactly at the height of the bottom of the open eyes (the lower lid line), same width as the eyes. Calm natural blink, not squeezed, no wrinkles, brows unchanged. No tears added, no new drops. No text, no labels."
+  },
+  {
+   "id": "S1-03c-half",
+   "refs": [
+    "projects/thoda-waqt-hi/anim/S1/blink/S1-03c-face-1024.png"
+   ],
+   "out": "projects/thoda-waqt-hi/anim/S1/blink/raw/S1-03c-half.png",
+   "prompt": "Edit this exact picture. Keep EVERYTHING identical, pixel for pixel: the same framing and size, the same head position and angle, the same wet black hair and every hair strand (including the strands that cross in front of the eyes), the eyebrows, the nose, the mouth, every water drop and drip, the skin colour, the warm evening light, the background, same anime cel style, do not simplify, do not move or resize anything. ONLY the upper eyelids of BOTH eyes change: he is in the middle of a natural blink. Both eyes HALF closed: the upper lids lowered about halfway, covering the top half of each iris; the lower half of each iris still shows with the SAME colours as the original (the eye on the picture-left is golden yellow, the eye on the picture-right is brown), the wet black upper lashes on the lowered lid edge, a soft lid crease above. Calm natural blink, not sleepy, not squinting, brows unchanged. No tears added, no new drops. No text, no labels."
+  },
+  {
+   "id": "S1-03c-closed",
+   "refs": [
+    "projects/thoda-waqt-hi/anim/S1/blink/S1-03c-face-1024.png"
+   ],
+   "out": "projects/thoda-waqt-hi/anim/S1/blink/raw/S1-03c-closed.png",
+   "prompt": "Edit this exact picture. Keep EVERYTHING identical, pixel for pixel: the same framing and size, the same head position and angle, the same wet black hair and every hair strand (including the strands that cross in front of the eyes), the eyebrows, the nose, the mouth, every water drop and drip, the skin colour, the warm evening light, the background, same anime cel style, do not simplify, do not move or resize anything. ONLY the upper eyelids of BOTH eyes change: he is in the middle of a natural blink. Both eyes fully CLOSED: the upper lids come all the way down, a clean dark lash line curving gently downward where the eye was, the wet black lashes along it, a soft lid crease above, smooth skin-coloured lids with the same warm light; no iris and no eye white visible. The closed lash lines sit exactly at the height of the bottom of the open eyes (the lower lid line), same width as the eyes. Calm natural blink, not squeezed, no wrinkles, brows unchanged. No tears added, no new drops. No text, no labels."
+  }
+ ]
+}

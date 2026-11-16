@@ -1,0 +1,600 @@
+{
+ "scene": "Thoda Waqt S2",
+ "step": "1 (slideshow)",
+ "fps": 24,
+ "scene_end": 30.763,
+ "mixing": "plain sRGB",
+ "audio": "audio/S2/S2-FINAL-v10.wav",
+ "joins": [
+  {
+   "centre": 3.55,
+   "length": 0.25,
+   "start": 3.425,
+   "end": 3.675,
+   "kind": "soft",
+   "why": "same moment, further back and behind him; 11a fully in at 3.675, before her steps stop outside the shut door (3.70)"
+  },
+  {
+   "centre": 8.363,
+   "length": 0.25,
+   "start": 8.238,
+   "end": 8.488,
+   "kind": "cut on action",
+   "why": "his turn 8.36: the cut lands on his eyes"
+  },
+  {
+   "centre": 12.9,
+   "length": 0.333,
+   "start": 12.733,
+   "end": 13.067,
+   "kind": "soft",
+   "why": "his look, then who he looks at; her face fully in at 13.07 (her_face 12.96)"
+  },
+  {
+   "centre": 15.06,
+   "length": 0.333,
+   "start": 14.893,
+   "end": 15.227,
+   "kind": "soft",
+   "why": "the door is fully open; back to HIM as her steps come (first step 14.76, the cut 14.89 to 15.23): he hears her coming. 0.5 s clear of the door swap (ends 14.39)"
+  },
+  {
+   "centre": 16.7,
+   "length": 0.333,
+   "start": 16.533,
+   "end": 16.867,
+   "kind": "soft",
+   "why": "she sits: 14a fully in on she_sits 16.87 (the bed creak)"
+  },
+  {
+   "centre": 20.17,
+   "length": 0.333,
+   "start": 20.003,
+   "end": 20.337,
+   "kind": "soft",
+   "why": "v10: a cut to a CLOSER camera (about 1.36 times bigger, framed on the pair, not registered): her rising hand (14b) lands on his shoulder in 16a across the cut (fingers_let_go 20.26); 16a fully in at 20.34"
+  }
+ ],
+ "metrics": {
+  "changes": 17,
+  "joins": 6,
+  "swaps": 11,
+  "seconds_per_change": 1.81,
+  "mid_blend_share": 0.06,
+  "clean_under_1s": [
+   [
+    7.79,
+    8.24
+   ],
+   [
+    14.12,
+    14.25
+   ],
+   [
+    14.25,
+    14.33
+   ],
+   [
+    14.33,
+    14.89
+   ],
+   [
+    19.25,
+    19.37
+   ],
+   [
+    19.37,
+    20.0
+   ],
+   [
+    24.46,
+    24.79
+   ],
+   [
+    24.79,
+    24.87
+   ],
+   [
+    24.87,
+    24.96
+   ]
+  ],
+  "shortest_clean": 0.08,
+  "motion": [
+   {
+    "shot": 1,
+    "zoom": [
+     1.407,
+     1.1
+    ],
+    "log_zoom_pct_s": -6.7,
+    "drift_pct_s": 2.5
+   },
+   {
+    "shot": 2,
+    "zoom": [
+     1.1,
+     1.0
+    ],
+    "log_zoom_pct_s": -1.9,
+    "drift_pct_s": 1.3
+   },
+   {
+    "shot": 3,
+    "zoom": [
+     3.002,
+     2.3
+    ],
+    "log_zoom_pct_s": -5.5,
+    "drift_pct_s": 0.5
+   },
+   {
+    "shot": 4,
+    "zoom": [
+     1.06,
+     1.14
+    ],
+    "log_zoom_pct_s": 2.9,
+    "drift_pct_s": 1.4
+   },
+   {
+    "shot": 5,
+    "zoom": [
+     1.25,
+     1.3
+    ],
+    "log_zoom_pct_s": 2.0,
+    "drift_pct_s": 1.5
+   },
+   {
+    "shot": 6,
+    "zoom": [
+     1.06,
+     1.14
+    ],
+    "log_zoom_pct_s": 1.9,
+    "drift_pct_s": 0.0
+   },
+   {
+    "shot": 7,
+    "zoom": [
+     1.18,
+     1.3
+    ],
+    "log_zoom_pct_s": 0.9,
+    "drift_pct_s": 0.4
+   }
+  ],
+  "eye_trace": [
+   {
+    "join": 3.55,
+    "kind": "soft",
+    "out": [
+     44.1,
+     31.8
+    ],
+    "into": [
+     39.0,
+     39.7
+    ],
+    "jump": 9.4
+   },
+   {
+    "join": 8.363,
+    "kind": "cut on action",
+    "out": [
+     35.6,
+     44.9
+    ],
+    "into": [
+     50.0,
+     49.9
+    ],
+    "jump": 15.3
+   },
+   {
+    "join": 12.9,
+    "kind": "soft",
+    "out": [
+     50.1,
+     45.2
+    ],
+    "into": [
+     45.6,
+     20.2
+    ],
+    "jump": 25.3
+   },
+   {
+    "join": 15.06,
+    "kind": "soft",
+    "out": [
+     46.0,
+     21.6
+    ],
+    "into": [
+     61.9,
+     38.0
+    ],
+    "jump": 22.9
+   },
+   {
+    "join": 16.7,
+    "kind": "soft",
+    "out": [
+     62.3,
+     40.9
+    ],
+    "into": [
+     52.8,
+     21.7
+    ],
+    "jump": 21.4
+   },
+   {
+    "join": 20.17,
+    "kind": "soft",
+    "out": [
+     53.1,
+     19.7
+    ],
+    "into": [
+     50.0,
+     30.1
+    ],
+    "jump": 10.9
+   }
+  ]
+ },
+ "shots": [
+  {
+   "shot": 1,
+   "plates": [
+    "S2-10"
+   ],
+   "start": 0.0,
+   "end": 3.55,
+   "length": 3.55,
+   "visible": [
+    0.0,
+    3.675
+   ],
+   "frames": [
+    0,
+    88
+   ],
+   "cam": {
+    "start": [
+     9.54,
+     5.36,
+     71.06,
+     71.06
+    ],
+    "end": [
+     4.55,
+     3.18,
+     90.91,
+     90.91
+    ],
+    "profile": "lin"
+   },
+   "swaps": [],
+   "note": "HARD match cut on his hair from Scene 1 v10 (its 36.42): S2-10 (sharp x2 plate) at the same framing (zoom 1.407, registered). Scene 1's slow push (5.5% a second) turns round in 0.5 s into a gentle zoom out to the room (about 8% a second), easing to about 4% a second at the soft cut. Her steps from 2.4."
+  },
+  {
+   "shot": 2,
+   "plates": [
+    "S2-11a",
+    "S2-11b",
+    "S2-11c"
+   ],
+   "start": 3.55,
+   "end": 8.363,
+   "length": 4.813,
+   "visible": [
+    3.425,
+    8.488
+   ],
+   "frames": [
+    82,
+    204
+   ],
+   "cam": {
+    "start": [
+     0.0,
+     9.09,
+     90.91,
+     90.91
+    ],
+    "end": [
+     0.0,
+     0.0,
+     100.0,
+     100.0
+    ],
+    "profile": "lin"
+   },
+   "swaps": [
+    {
+     "frm": "S2-11a",
+     "to": "S2-11b",
+     "start": 4.999,
+     "end": 4.999,
+     "frames": 0.01
+    },
+    {
+     "frm": "S2-11b",
+     "to": "S2-11c",
+     "start": 7.791,
+     "end": 7.791,
+     "frames": 0.01
+    }
+   ],
+   "note": "Wide from behind him, the shut door ahead. Her steps stop 3.70; latch 4.40; a to b (the door half open, Mother in the gap) 4.66 to 5.08 (10 fr) inside the hinge 4.52 to 5.30. Her line 5.70 to 7.51 on b. No answer. v10: the door half-opens as ONE hard swap 11a > 11b on the creak 5.00; her lip flap 5.79 to 7.50; his head lifts as ONE hard step 11b > 11c at 7.79 (the turn cloth on it), held to the cut on the action."
+  },
+  {
+   "shot": 3,
+   "plates": [
+    "S2-12ab"
+   ],
+   "start": 8.363,
+   "end": 12.9,
+   "length": 4.537,
+   "visible": [
+    8.238,
+    13.067
+   ],
+   "frames": [
+    198,
+    314
+   ],
+   "cam": {
+    "start": [
+     43.84,
+     23.54,
+     33.32,
+     33.32
+    ],
+    "end": [
+     38.76,
+     20.63,
+     43.48,
+     43.48
+    ],
+    "profile": "lin"
+   },
+   "swaps": [],
+   "note": "Cut on action into his eyes (S2-12a, sharp, inside S2-12b), eyes full, nothing falls. v2: one steady, calm zoom out 3.00 to 2.30 in S2-12b's frame (5.5% a second): eyes, then brows and nose; the face comes in shot 5. The held breath 10.36 mid-move. No blink."
+  },
+  {
+   "shot": 4,
+   "plates": [
+    "S2-13a",
+    "S2-13a1",
+    "S2-13a2",
+    "S2-13b"
+   ],
+   "start": 12.9,
+   "end": 15.06,
+   "length": 2.16,
+   "visible": [
+    12.733,
+    15.227
+   ],
+   "frames": [
+    306,
+    365
+   ],
+   "cam": {
+    "start": [
+     0.0,
+     0.0,
+     94.34,
+     94.34
+    ],
+    "end": [
+     2.65,
+     0.0,
+     87.72,
+     87.72
+    ],
+    "profile": "lin"
+   },
+   "swaps": [
+    {
+     "frm": "S2-13a",
+     "to": "S2-13a1",
+     "start": 14.124,
+     "end": 14.124,
+     "frames": 0.01
+    },
+    {
+     "frm": "S2-13a1",
+     "to": "S2-13a2",
+     "start": 14.249,
+     "end": 14.249,
+     "frames": 0.01
+    },
+    {
+     "frm": "S2-13a2",
+     "to": "S2-13b",
+     "start": 14.332,
+     "end": 14.333,
+     "frames": 0.01
+    }
+   ],
+   "note": "Mother in the half-open door meets his eyes; she does not ask again. The door opens fully as HARD swaps (no dissolve), v10 with ONE face (13b's) for the whole shot: 13a > a1 at 14.125 (3 fr) > a2 at 14.25 (2 fr) > 13b at 14.333, on the hinge (14.12 to 14.37) and the bangle (14.10). Soft cut back to him on her steps."
+  },
+  {
+   "shot": 5,
+   "plates": [
+    "S2-12ab"
+   ],
+   "start": 15.06,
+   "end": 16.7,
+   "length": 1.64,
+   "visible": [
+    14.893,
+    16.867
+   ],
+   "frames": [
+    357,
+    405
+   ],
+   "cam": {
+    "start": [
+     11.0,
+     10.0,
+     80.0,
+     80.0
+    ],
+    "end": [
+     12.54,
+     8.54,
+     76.92,
+     76.92
+    ],
+    "profile": "lin"
+   },
+   "swaps": [],
+   "note": "v2: back to HIS face (S2-12b) as her steps come (14.76, 15.31, 15.84, 16.34): he hears her coming. Slow push 1.25 to 1.30. One picture, no change."
+  },
+  {
+   "shot": 6,
+   "plates": [
+    "S2-14a",
+    "S2-14ab-hand-1",
+    "S2-14b"
+   ],
+   "start": 16.7,
+   "end": 20.17,
+   "length": 3.47,
+   "visible": [
+    16.533,
+    20.337
+   ],
+   "frames": [
+    397,
+    488
+   ],
+   "cam": {
+    "start": [
+     0.0,
+     2.83,
+     94.34,
+     94.34
+    ],
+    "end": [
+     3.14,
+     6.14,
+     87.72,
+     87.72
+    ],
+    "profile": "lin"
+   },
+   "swaps": [
+    {
+     "frm": "S2-14a",
+     "to": "S2-14ab-hand-1",
+     "start": 19.249,
+     "end": 19.249,
+     "frames": 0.01
+    },
+    {
+     "frm": "S2-14ab-hand-1",
+     "to": "S2-14b",
+     "start": 19.374,
+     "end": 19.374,
+     "frames": 0.01
+    }
+   ],
+   "note": "Front two-shot, she has just sat beside him (soft cut, fully in on the bed creak 16.87). Silence to 19.26. a to b Her hand rises through ONE drawn in-between (r40, 19.25, 3 fr), 14b from 19.375 (hard swaps). v10: no 14c; the soft cut at 20.17 goes to the closer camera on S2-16a, where her hand lands on his shoulder."
+  },
+  {
+   "shot": 7,
+   "plates": [
+    "S2-16a",
+    "S2-16b",
+    "S2-16bc-lean-1",
+    "S2-16bc-lean-2",
+    "S2-16c"
+   ],
+   "start": 20.17,
+   "end": 30.763,
+   "length": 10.593,
+   "visible": [
+    20.003,
+    30.763
+   ],
+   "frames": [
+    480,
+    738
+   ],
+   "cam": {
+    "start": [
+     7.63,
+     0.0,
+     84.75,
+     84.75
+    ],
+    "end": [
+     11.54,
+     0.0,
+     76.92,
+     76.92
+    ],
+    "profile": "lin"
+   },
+   "swaps": [
+    {
+     "frm": "S2-16a",
+     "to": "S2-16b",
+     "start": 24.457,
+     "end": 24.458,
+     "frames": 0.01
+    },
+    {
+     "frm": "S2-16b",
+     "to": "S2-16bc-lean-1",
+     "start": 24.791,
+     "end": 24.791,
+     "frames": 0.01
+    },
+    {
+     "frm": "S2-16bc-lean-1",
+     "to": "S2-16bc-lean-2",
+     "start": 24.874,
+     "end": 24.874,
+     "frames": 0.01
+    },
+    {
+     "frm": "S2-16bc-lean-2",
+     "to": "S2-16c",
+     "start": 24.957,
+     "end": 24.958,
+     "frames": 0.01
+    }
+   ],
+   "note": "The same two-shot a little closer (registered on the two heads). a to b (he gives way, temple on her shoulder) v10: a clean cut on the action 16a > 16b at 24.458 on head_to_shoulder; then l50 24.792, l85 24.875, 16c from 24.958 (hard swaps on twos), before his first catch 25.11. His shoulders cry on the two catches and breathe after them (the video-model drawings, sobs/). c holds under the catches 25.11, 25.91 and her breath 26.66 to the end 30.76 with one slow push that never stops (Scene 3 dissolves from S2-16c)."
+  }
+ ],
+ "plates_dropped": [
+  {
+   "id": "S2-15a",
+   "why": "her hand on his shoulder, he holds it (Sourabh: dropped; 14c holds through the swallow)"
+  },
+  {
+   "id": "S2-15b",
+   "why": "eyes fuller, jaw tighter (dropped)"
+  },
+  {
+   "id": "S2-16d",
+   "why": "settled, her cheek on his hair (dropped; the end is 16c)"
+  },
+  {
+   "id": "S2-16e",
+   "why": "her eyes closed (dropped)"
+  }
+ ],
+ "note": "Times are join centres. Boxes are percent of each plate's 9:16 area (S2-12ab = S2-12b's frame). Built by build_slideshow_v1.py."
+}

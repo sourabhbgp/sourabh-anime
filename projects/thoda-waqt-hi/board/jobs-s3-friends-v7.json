@@ -1,0 +1,20 @@
+{
+ "defaults": {
+  "board": "projects/thoda-waqt-hi/board"
+ },
+ "jobs": [
+  {
+   "id": "S0-friends",
+   "aspect": "16:9",
+   "refs": [
+    "projects/thoda-waqt-hi/board/work/friends/A-anime-2.png",
+    "projects/thoda-waqt-hi/board/work/friends/B-anime-2.png",
+    "projects/thoda-waqt-hi/board/frames/S0-lead.png",
+    "brand/characters/lead/master-face.png"
+   ],
+   "prompt": "Image 1 is FRIEND A's face, image 2 is FRIEND B's face, image 3 is the LEAD's character sheet. All three must look like ONE anime, drawn exactly in the lead's style: large anime eyes with a simple iris, white highlights and a clean dark lash line, clean even ink outlines, FLAT cel colour with ONE shadow tone, a simplified nose and simple line mouth, smooth skin with no texture, hair in stylised clumps. Keep each friend's face exactly as in images 1 and 2 (face shape, hair, brows, eyes), both clean-shaven with NO moustache and no beard (B only a faint small shadow on the chin). Draw ONE 16:9 character sheet on a plain light warm-grey background, no text, no labels, no names, no numbers, no letters anywhere. LAYOUT left to right, all full figures head to toe on one ground line, natural relaxed standing poses with weight on one leg: FRIEND A outfit 1, FRIEND A outfit 2, the LEAD exactly as the first figure of image 3 (navy ringer tee with mustard collar and cuffs, black shorts, white flip-flops, his gold eye on the LEFT of the picture, his spiky black hair), FRIEND B outfit 1, FRIEND B outfit 2; on the far right, stacked, a large head-and-shoulders three-quarter close of FRIEND A (top) and of FRIEND B (bottom), calm warm faces, mouths closed, a small easy smile. A thin plain horizontal line runs behind all figures at the top of the LEAD's hair. HEIGHTS and BUILDS (all about 19 to 20, the same anime body proportions as the lead, about 8 heads): the lead 173 cm, average build; FRIEND A 168 cm, a little SHORTER (head top clearly below the line), stocky and broad with a full round face, solid, not fat; FRIEND B about 177 cm, a little TALLER (head top a little above the line), slim-medium build. FRIEND A wears: outfit 1 a plain brick-red crew-neck tee, blue jeans, black slide sandals; outfit 2 a dark olive half-sleeve cotton shirt buttoned up, the same jeans and slides; a dark brown wooden bead bracelet wrapped three times on his LEFT wrist in both. FRIEND B wears: outfit 1 a plain light lime-green cotton kurta-style shirt with a short band collar and a short button placket, hip length, untucked, sleeves rolled to the forearm, blue jeans, white sneakers; outfit 2 a pale blue half-sleeve shirt open over a plain white tee, khaki chinos, the same white sneakers; a thin red-orange thread tied on his RIGHT wrist in both. Every hand has five fingers. No logos, no prints with letters. Nothing realistic: no skin texture, no rendered painterly shading.",
+   "out": "projects/thoda-waqt-hi/board/frames/S0-friends.png",
+   "note": "v7: both friends in the lead's anime style from anime portraits (work/friends/A-anime-2, B-anime-2), no moustaches"
+  }
+ ]
+}

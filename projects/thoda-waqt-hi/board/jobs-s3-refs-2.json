@@ -1,0 +1,39 @@
+{
+ "defaults": {"board": "projects/thoda-waqt-hi/board"},
+ "jobs": [
+  {
+   "id": "S0-friends",
+   "aspect": "16:9",
+   "resume": "01a1e59e-33f6-74f3-8800-da958a1462df",
+   "edit_last": 1,
+   "prompt": "EDIT the last image. Keep everything identical: the same five full figures, faces, hair, clothes, poses, the two closes on the right, the background and style. Change ONLY the heights so they match the brief: the LEAD in the middle (navy ringer tee) stays exactly as he is, and the thin horizontal line moves down to touch the very top of HIS hair. FRIEND A (both left figures, brick-red tee and olive shirt) becomes a little SHORTER than the lead: scale both A figures down evenly so the top of A's head sits clearly BELOW the line, about half a head-height lower than the lead's hair top, feet on the same ground line, keeping him stocky and broad. FRIEND B (both right figures, glasses) stays clearly TALLER than the lead, his head well above the line. No text, letters or numbers anywhere.",
+   "out": "projects/thoda-waqt-hi/board/frames/S0-friends.png",
+   "note": "v2: Friend A now shorter than him, line at his head"
+  },
+  {
+   "id": "S0-stall",
+   "aspect": "16:9",
+   "resume": "01a1e59e-33f6-7243-b796-3876a49a1076",
+   "edit_last": 1,
+   "prompt": "EDIT the last image. Keep every pixel identical except one thing: on the side panel of the parked scooter at the left there is a small silver badge with letters on it; remove it so the side panel is plain smooth grey paint with no badge, no letters and no marks. Change nothing else at all.",
+   "out": "projects/thoda-waqt-hi/board/frames/S0-stall.png",
+   "note": "v2: badge with letters removed from the scooter"
+  },
+  {
+   "id": "s3-bedroom-night-top",
+   "aspect": "16:9",
+   "refs": ["projects/thoda-waqt-hi/board/frames/S0-bedroom-afternoon.png"],
+   "prompt": "EDIT image 1. Keep image 1 exactly: the same room, the same camera and framing, every object in its place (shelves, books, plant, pinboard, pictures, bag on the hook, fan, tube light, wardrobe, desk, laptop, headphones, steel bottle, glass, chair with the checked shirt on it, rug), the rumpled bed with the pushed-back blanket exactly as it is, the same drawing style. Change ONLY the time and the light, and the door. TIME: about 11 pm, dry. The window glass is black-blue night, no sun, no rain drops; only the faint dark shapes of leaves outside. The black desk lamp at the left is switched ON: a warm yellow pool of light on the desk, the laptop, the books, the headphones and the floor near the desk, warm light catching the chair and the near edge of the bed; the rest of the room in soft blue-grey dark, shapes still readable. The DOOR is now SHUT: the same wooden door closed flush in its frame, so the corridor is not visible. Ceiling fan off, tube light off. No people. No text, letters or numbers anywhere.",
+   "out": "projects/thoda-waqt-hi/board/work/s3-refs/bedroom-night-top.png",
+   "note": "3B: 11 pm, desk lamp on, door shut"
+  },
+  {
+   "id": "s3-bedroom-night-bottom",
+   "aspect": "16:9",
+   "refs": ["projects/thoda-waqt-hi/board/frames/S0-bedroom-afternoon.png"],
+   "prompt": "EDIT image 1. Keep image 1 exactly: the same room, the same camera and framing, every object in its place (shelves, books, plant, pinboard, pictures, bag on the hook, fan, tube light, wardrobe, desk, desk lamp, laptop, headphones, steel bottle, glass, chair, rug), the rumpled bed with the pushed-back blanket, the same drawing style. Change ONLY these: TIME about 1 am, rain starting. The room is DARK BLUE; every lamp is OFF (the desk lamp off, tube light off, fan off), no warm light anywhere. Small rain drops on the window glass, and a cool blue-white streetlight from outside comes in through the window, laying a pale cool shape of the window grille across the bed and the wall. The DOOR is SHUT: the same wooden door closed flush in its frame, the corridor not visible. The navy-and-cream checked flannel shirt is no longer on the chair: it lies crumpled on the bed near the middle. A black phone lies FACE DOWN on the sheet near the pillow. The chair stays where it is, now empty. No people. No text, letters or numbers anywhere.",
+   "out": "projects/thoda-waqt-hi/board/work/s3-refs/bedroom-night-bottom.png",
+   "note": "3E: 1 am, lamp off, rain, streetlight, shirt and phone on bed"
+  }
+ ]
+}

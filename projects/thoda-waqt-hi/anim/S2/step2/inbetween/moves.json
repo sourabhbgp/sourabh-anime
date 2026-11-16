@@ -1,0 +1,346 @@
+{
+ "S2-16bc-lean": {
+  "a": "S2-16b",
+  "b": "S2-16c",
+  "swaps": [
+   {
+    "frame": 595,
+    "time": 24.7917,
+    "image": "frames/S2-16bc-lean-1.png",
+    "parts": [
+     {
+      "id": "S2-16bc-l50",
+      "t": 0.55,
+      "scale": 1.0,
+      "shift": [
+       0,
+       0
+      ],
+      "fit_err": 3.38,
+      "region": [
+       0,
+       350,
+       940,
+       1671
+      ],
+      "area_pct": 72.76
+     }
+    ]
+   },
+   {
+    "frame": 597,
+    "time": 24.875,
+    "image": "frames/S2-16bc-lean-2.png",
+    "parts": [
+     {
+      "id": "S2-16bc-l85",
+      "t": 0.85,
+      "scale": 1.0,
+      "shift": [
+       0,
+       0
+      ],
+      "fit_err": 4.22,
+      "region": [
+       0,
+       350,
+       940,
+       1671
+      ],
+      "area_pct": 73.01
+     }
+    ]
+   }
+  ],
+  "b_from": 599,
+  "b_time": 24.9583,
+  "note": "his head onto her shoulder, her hand to his head: 0.55, 0.85 (slow-in), on twos; 16c from 24.958, before catch_1 25.11 (16c's hold is the video-model agent's)"
+ },
+ "S2-11bc-head": {
+  "a": "S2-11b",
+  "b": "S2-11c",
+  "swaps": [
+   {
+    "frame": 183,
+    "time": 7.625,
+    "image": "frames/S2-11bc-head-1.png",
+    "parts": [
+     {
+      "id": "S2-11bc-h17",
+      "t": 0.167,
+      "scale": 1.0,
+      "shift": [
+       0,
+       0
+      ],
+      "fit_err": 8.39,
+      "region": [
+       302,
+       632,
+       522,
+       927
+      ],
+      "area_pct": 2.27
+     }
+    ]
+   },
+   {
+    "frame": 185,
+    "time": 7.7083,
+    "image": "frames/S2-11bc-head-2.png",
+    "parts": [
+     {
+      "id": "S2-11bc-h50",
+      "t": 0.5,
+      "scale": 1.0,
+      "shift": [
+       0,
+       0
+      ],
+      "fit_err": 4.93,
+      "region": [
+       302,
+       667,
+       521,
+       906
+      ],
+      "area_pct": 2.04
+     }
+    ]
+   },
+   {
+    "frame": 187,
+    "time": 7.7917,
+    "image": "frames/S2-11bc-head-3.png",
+    "parts": [
+     {
+      "id": "S2-11bc-h83",
+      "t": 0.833,
+      "scale": 1.0,
+      "shift": [
+       0,
+       0
+      ],
+      "fit_err": 7.84,
+      "region": [
+       302,
+       632,
+       522,
+       927
+      ],
+      "area_pct": 2.32
+     }
+    ]
+   }
+  ],
+  "b_from": 189,
+  "b_time": 7.875,
+  "note": "his head lifts: thirds both ends (ease out of the hang, ease into 11c), on twos; 11c from 7.875, held to the cut on his turn"
+ },
+ "S2-14bc-touch": {
+  "a": "S2-14b",
+  "b": "S2-14c",
+  "swaps": [
+   {
+    "frame": 482,
+    "time": 20.0833,
+    "image": "frames/S2-14bc-touch-1.png",
+    "parts": [
+     {
+      "id": "S2-14bc-p40",
+      "t": 0.4,
+      "scale": 1.0,
+      "shift": [
+       0,
+       0
+      ],
+      "fit_err": 3.19,
+      "region": [
+       410,
+       527,
+       719,
+       889
+      ],
+      "area_pct": 3.07
+     },
+     {
+      "id": "S2-14bc-f50",
+      "t": 0.5,
+      "scale": 1.0,
+      "shift": [
+       0,
+       0
+      ],
+      "fit_err": 3.45,
+      "region": [
+       150,
+       850,
+       649,
+       1192
+      ],
+      "area_pct": 5.07
+     }
+    ]
+   },
+   {
+    "frame": 484,
+    "time": 20.1667,
+    "image": "frames/S2-14bc-touch-2.png",
+    "parts": [
+     {
+      "id": "S2-14bc-p50",
+      "t": 0.8,
+      "scale": 1.0,
+      "shift": [
+       0,
+       0
+      ],
+      "fit_err": 3.02,
+      "region": [
+       410,
+       527,
+       719,
+       889
+      ],
+      "area_pct": 3.35
+     },
+     {
+      "id": "S2-14bc-f83",
+      "t": 0.833,
+      "scale": 1.0,
+      "shift": [
+       0,
+       0
+      ],
+      "fit_err": 5.01,
+      "region": [
+       150,
+       850,
+       649,
+       1269
+      ],
+      "area_pct": 6.04
+     }
+    ]
+   }
+  ],
+  "b_from": 486,
+  "b_time": 20.25,
+  "note": "her hand settles on his shoulder while his fingers let go (fingers_let_go 20.26): about halfway, then most of the way (slow-in), on twos; 14c from 20.25"
+ },
+ "S2-16ab-lean": {
+  "a": "S2-16a",
+  "b": "S2-16b",
+  "swaps": [
+   {
+    "frame": 583,
+    "time": 24.2917,
+    "image": "frames/S2-16ab-lean-1.png",
+    "parts": [
+     {
+      "id": "S2-16ab-l40",
+      "t": 0.4,
+      "scale": 1.0,
+      "shift": [
+       0,
+       0
+      ],
+      "fit_err": 4.17,
+      "region": [
+       0,
+       350,
+       940,
+       1671
+      ],
+      "area_pct": 74.43
+     }
+    ]
+   },
+   {
+    "frame": 585,
+    "time": 24.375,
+    "image": "frames/S2-16ab-lean-2.png",
+    "parts": [
+     {
+      "id": "S2-16ab-l50",
+      "t": 0.75,
+      "scale": 1.0,
+      "shift": [
+       0,
+       0
+      ],
+      "fit_err": 4.1,
+      "region": [
+       0,
+       350,
+       940,
+       1671
+      ],
+      "area_pct": 74.25
+     }
+    ]
+   }
+  ],
+  "b_from": 587,
+  "b_time": 24.4583,
+  "note": "he gives way, her arm goes round him: 0.4, 0.75, on twos; 16b from 24.458 (head_to_shoulder 24.463)"
+ },
+ "S2-14ab-hand": {
+  "a": "S2-14a",
+  "b": "S2-14b",
+  "swaps": [
+   {
+    "frame": 462,
+    "time": 19.25,
+    "image": "frames/S2-14ab-hand-1.png",
+    "parts": [
+     {
+      "id": "S2-14ab-r40",
+      "t": 0.35,
+      "scale": 1.0,
+      "shift": [
+       0,
+       0
+      ],
+      "fit_err": 3.53,
+      "region": [
+       402,
+       522,
+       757,
+       1177
+      ],
+      "area_pct": 6.03
+     }
+    ]
+   },
+   {
+    "frame": 464,
+    "time": 19.3333,
+    "image": "frames/S2-14ab-hand-2.png",
+    "parts": [
+     {
+      "id": "S2-14ab-r50",
+      "t": 0.8,
+      "scale": 1.0,
+      "shift": [
+       0,
+       0
+      ],
+      "fit_err": 3.42,
+      "region": [
+       402,
+       522,
+       757,
+       1177
+      ],
+      "area_pct": 5.84
+     }
+    ]
+   }
+  ],
+  "b_from": 466,
+  "b_time": 19.4167,
+  "note": "her right hand leaves her lap and rises beside his shoulder (hand_lifts 19.26): 0.35 (r40, hand at his sleeve), 0.8 (r50, at his shoulder), slowing into 14b, on twos; 14b from 19.417. r12 (drawn, unused) sat back at her chest and made the hand zigzag sideways"
+ },
+ "_": "24 fps scene frames. For each move: key a until the first swap, each in-between from its frame for 2 frames (on twos), key b from b_from. Hard swaps, no dissolves."
+}

@@ -1,0 +1,38 @@
+{
+ "board": "projects/thoda-waqt-hi/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S2-11b",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-11b.png",
+   "note": "Light/wetness EDIT of approved S2-11b, light and damp patches as approved S2-11a",
+   "refs": [
+    "projects/thoda-waqt-hi/board/work/S2-11b-pre-light.png",
+    "projects/thoda-waqt-hi/board/frames/S2-11a.png"
+   ],
+   "prompt": "Portrait 9:16 vertical film frame (keep it a tall 9:16 portrait), no borders, no text. EDIT image 1. Keep image 1 exactly: the same camera and framing, every piece of furniture and object in the same place (bed, pillow, folded blanket, window, curtains, ceiling fan, two framed prints, hooks with the dark bag, rug, desk with laptop, headphones and books), the door exactly as open as in image 1 with the faint warm corridor light in the gap, the mother exactly as she is (place, pose, hands, face, hair, saree), and the young man's pose, head, hands and feet exactly as they are. Change ONLY THE LIGHT AND HOW WET HE LOOKS, copying both EXACTLY from image 2 (the approved first frame of this same shot, a moment earlier): 1) the window: the rain almost over, only a light drizzle, a few drops on the glass, wet glossy leaves outside, the sky beyond pale and clearing; SOFT, PALE, LOW EARLY-MORNING SUN through the window on the LEFT exactly as in image 2: the soft-edged slanted patches of pale sunlight with the window-grille shadow across the bed sheet, the soft patch on the floor near the bed and the soft patch on the wall to the right of the window, the pale sun rim on the top of his hair and his picture-left shoulder; the room a little warmer and brighter than image 1, still soft early morning, no lamp on. 2) HIM STILL DAMP exactly as image 2: the clearly darker wet patches on both shoulders, across the upper back and on the sleeves in the SAME places as image 2, collar and cuffs a shade darker, the tee wrinkled where it dried, matte, no gloss, no drops; shorts damp and matte; hair in heavy damp matte clumps; skin dry. Nothing else changes. Style exactly as image 1. No text, no numbers, no letters anywhere."
+  },
+  {
+   "id": "S2-11c",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-11c.png",
+   "note": "Light/wetness EDIT of approved S2-11c, light and damp patches as approved S2-11a",
+   "refs": [
+    "projects/thoda-waqt-hi/board/work/S2-11c-pre-light.png",
+    "projects/thoda-waqt-hi/board/frames/S2-11a.png"
+   ],
+   "prompt": "Portrait 9:16 vertical film frame (keep it a tall 9:16 portrait), no borders, no text. EDIT image 1. Keep image 1 exactly: the same camera and framing, every piece of furniture and object in the same place (bed, pillow, folded blanket, window, curtains, ceiling fan, two framed prints, hooks with the dark bag, rug, desk with laptop, headphones and books), the door exactly as open as in image 1 with the faint warm corridor light in the gap, the mother exactly as she is (place, pose, hands, face, hair, saree), and the young man's pose, his head lifted a little exactly as in image 1, hands and feet exactly as they are. Change ONLY THE LIGHT AND HOW WET HE LOOKS, copying both EXACTLY from image 2 (the approved first frame of this same shot, a moment earlier): 1) the window: the rain almost over, only a light drizzle, a few drops on the glass, wet glossy leaves outside, the sky beyond pale and clearing; SOFT, PALE, LOW EARLY-MORNING SUN through the window on the LEFT exactly as in image 2: the soft-edged slanted patches of pale sunlight with the window-grille shadow across the bed sheet, the soft patch on the floor near the bed and the soft patch on the wall to the right of the window, the pale sun rim on the top of his hair and his picture-left shoulder; the room a little warmer and brighter than image 1, still soft early morning, no lamp on. 2) HIM STILL DAMP exactly as image 2: the clearly darker wet patches on both shoulders, across the upper back and on the sleeves in the SAME places as image 2, collar and cuffs a shade darker, the tee wrinkled where it dried, matte, no gloss, no drops; shorts damp and matte; hair in heavy damp matte clumps; skin dry. Nothing else changes. Style exactly as image 1. No text, no numbers, no letters anywhere."
+  },
+  {
+   "id": "S2-12b",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-12b.png",
+   "note": "Light/wetness EDIT of approved S2-12b: drizzle almost over, soft pale sun through the window behind him (rim on hair and shoulders), damp patches kept",
+   "refs": [
+    "projects/thoda-waqt-hi/board/work/S2-12b-pre-light.png",
+    "projects/thoda-waqt-hi/board/frames/S2-11a.png"
+   ],
+   "prompt": "Portrait 9:16 vertical film frame (keep it a tall 9:16 portrait), no borders, no text. EDIT image 1. Keep image 1 exactly: the same camera and framing; his face exactly as it is (every feature, the gold eye on picture LEFT and the brown eye on picture right, the eyes full of standing water with the bright water line on the lower lids, the red rims, the brows, the closed mouth, cheeks dry with no tear), his head position and size, every strand of his hair and fringe, his shoulders, the window, the curtain, the bed and the folded blanket behind him. Change ONLY THE LIGHT AND HOW WET HE LOOKS, to match image 2 (the same room and the same morning, seen wide; there the window is on the left, here the window is BEHIND him): 1) the window behind him: the rain almost over, only a light drizzle, a few drops on the glass, wet glossy leaves outside, the sky beyond pale and clearing. SOFT, PALE, LOW EARLY-MORNING SUN comes through that window from BEHIND him: a gentle pale rim of light along the top and edges of his hair and along the tops of both shoulders, the curtain softly glowing where the sun passes through it, a soft slanted patch of sunlight with faint grille shadows on the bed sheet behind him; his face stays in soft, even, slightly warmer front light, never dark, never silhouetted; gentle, not bright, not golden, no lamp. 2) HIM STILL DAMP: his navy tee with clearly darker wet patches on both shoulders and the sleeves (where image 1 already has them, a little clearer), the mustard collar a shade darker, creased where it dried, matte, no gloss, no drops; hair in heavy damp MATTE clumps, no drips, no wet shine; skin dry. Nothing else changes. Style exactly as image 1. No text, no numbers, no letters anywhere."
+  }
+ ]
+}

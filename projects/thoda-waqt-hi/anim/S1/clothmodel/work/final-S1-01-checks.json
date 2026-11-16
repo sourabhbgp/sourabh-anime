@@ -1,0 +1,145 @@
+{
+ "plate": "S1-01",
+ "layers": [
+  {
+   "clip": "r2b-S1-01.mp4",
+   "pick": "drop4",
+   "drawings_per_s": 12.0,
+   "drawings_shown": 25,
+   "colour_gain": [
+    0.99,
+    1.006,
+    1.006
+   ],
+   "colour_offset": [
+    1.2,
+    3.9,
+    6.1
+   ],
+   "unsharp_k": 0.16,
+   "frame0_vs_plate_mean_abs": 5.73,
+   "print_sharpness_plate": 24.0,
+   "print_sharpness_model_min_max": [
+    23.8,
+    26.0
+   ],
+   "changed_px_peak": 100938,
+   "seam_mean_abs_max": 3.7,
+   "motion_cut_by_mask_px": 184,
+   "step_mean_abs": [
+    4.5,
+    4.0,
+    4.1,
+    7.4,
+    8.9,
+    10.9,
+    12.9,
+    11.9,
+    13.1,
+    13.6,
+    9.2,
+    9.5,
+    9.6,
+    8.2,
+    8.1,
+    10.9,
+    9.8,
+    12.1,
+    14.9,
+    14.5,
+    14.6,
+    14.8,
+    12.9,
+    11.7
+   ],
+   "boil_highpass": [
+    3.7,
+    3.4,
+    3.4,
+    6.2,
+    7.4,
+    8.8,
+    10.2,
+    9.5,
+    10.5,
+    10.8,
+    7.6,
+    7.6,
+    7.6,
+    6.4,
+    6.3,
+    8.8,
+    8.0,
+    10.0,
+    11.9,
+    11.5,
+    11.5,
+    11.0,
+    9.5,
+    9.0
+   ]
+  },
+  {
+   "clip": "r3b-S1-01-hair.mp4",
+   "pick": "every2",
+   "drawings_per_s": 8.0,
+   "drawings_shown": 17,
+   "colour_gain": [
+    0.979,
+    1.01,
+    1.041
+   ],
+   "colour_offset": [
+    1.2,
+    2.4,
+    2.2
+   ],
+   "unsharp_k": 0.07,
+   "frame0_vs_plate_mean_abs": 2.89,
+   "print_sharpness_plate": 20.6,
+   "print_sharpness_model_min_max": [
+    20.3,
+    21.4
+   ],
+   "changed_px_peak": 17212,
+   "seam_mean_abs_max": 4.6,
+   "motion_cut_by_mask_px": 146,
+   "step_mean_abs": [
+    1.8,
+    0.9,
+    1.0,
+    0.6,
+    2.8,
+    4.3,
+    5.3,
+    6.5,
+    8.1,
+    8.6,
+    7.5,
+    4.3,
+    7.2,
+    9.0,
+    9.1,
+    6.7
+   ],
+   "boil_highpass": [
+    1.4,
+    0.6,
+    0.8,
+    0.5,
+    2.5,
+    4.0,
+    4.9,
+    6.0,
+    7.5,
+    7.9,
+    6.9,
+    3.9,
+    6.6,
+    8.2,
+    8.1,
+    6.3
+   ]
+  }
+ ]
+}

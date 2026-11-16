@@ -1,0 +1,223 @@
+{
+ "fits": {
+  "S2-12a-him-half": {
+   "err": 3.03,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S2-12a-him-closed": {
+   "err": 3.52,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S2-12a-him-outside_mask_p95": 9.5,
+  "S2-13a-mom-half": {
+   "err": 3.11,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S2-13a-mom-closed": {
+   "err": 2.92,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S2-13a-mom-outside_mask_p95": 13.9,
+  "S2-14a-him-half": {
+   "err": 3.7,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S2-14a-him-closed": {
+   "err": 4.09,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S2-14a-him-outside_mask_p95": 12.0,
+  "S2-14a-mom-half": {
+   "err": 4.49,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S2-14a-mom-closed": {
+   "err": 3.88,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S2-14a-mom-outside_mask_p95": 15.9,
+  "S2-16a-him-half": {
+   "err": 3.18,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S2-16a-him-closed": {
+   "err": 3.07,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S2-16a-him-outside_mask_p95": 11.4,
+  "S2-16a-mom-half": {
+   "err": 2.63,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S2-16a-mom-closed": {
+   "err": 3.49,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S2-16a-mom-outside_mask_p95": 15.4,
+  "S2-16c-mom-half": {
+   "err": 2.71,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S2-16c-mom-closed": {
+   "err": 2.33,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S2-16c-mom-outside_mask_p95": 11.0
+ },
+ "eyes": {
+  "S2-12a|him": [
+   [
+    53,
+    379,
+    310,
+    549
+   ],
+   [
+    685,
+    309,
+    911,
+    507
+   ]
+  ],
+  "S2-13a|mom": [
+   [
+    54,
+    114,
+    106,
+    156
+   ],
+   [
+    144,
+    97,
+    215,
+    137
+   ]
+  ],
+  "S2-14a|him": [
+   [
+    40,
+    90,
+    81,
+    113
+   ],
+   [
+    117,
+    90,
+    160,
+    109
+   ]
+  ],
+  "S2-14a|mom": [
+   [
+    61,
+    59,
+    83,
+    84
+   ],
+   [
+    105,
+    71,
+    147,
+    102
+   ]
+  ],
+  "S2-16a|him": [
+   [
+    26,
+    79,
+    80,
+    107
+   ],
+   [
+    122,
+    80,
+    174,
+    103
+   ]
+  ],
+  "S2-16a|mom": [
+   [
+    49,
+    52,
+    74,
+    85
+   ],
+   [
+    104,
+    74,
+    158,
+    107
+   ]
+  ],
+  "S2-16c|mom": [
+   [
+    59,
+    72,
+    85,
+    106
+   ],
+   [
+    118,
+    94,
+    167,
+    127
+   ]
+  ]
+ }
+}

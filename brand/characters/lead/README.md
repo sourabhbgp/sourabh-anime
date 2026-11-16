@@ -7,7 +7,7 @@ approved 2026-10-27, page https://claude.ai/artifact/VADiCDKgrR8s6dQRhD7WdX). Wh
 |---|---|
 | `master-face.png` | THE face (phase 2 master, approved unchanged). Attach it to every image of him |
 | `faces/01..39.png` | the approved face set: 01 front, 02 neutral, 03 and 06 three-quarter, 04 looking up, 05 head bowed, 07 and 08 profiles, 09 back, 10 to 12 angles, 13 to 20 happy and shock, 21 to 28 surprise and anger, 29 quiet sad, 30 heartbroken, 31 disappointed, 32 lonely, 33 to 36 scared, embarrassed, thinking, tired, 37 and 38 talking, 39 determined |
-| `body-v3.png` | full-body build and outfit reference (klein-v3 step 2500 test) |
+| `body.png` | THE build and outfit, approved by Sourabh 2026-11-16 (LV-M8): attach it to every full-body image of him |
 | `birthmark-*.png` | the keyhole mark design: PARKED, never drawn on new art |
 | `lora/klein-v3/` | his LoRA (local model), trained on `faces/` |
 
@@ -15,8 +15,11 @@ approved 2026-10-27, page https://claude.ai/artifact/VADiCDKgrR8s6dQRhD7WdX). Wh
 - Eyes: gold `#EAA81A` = his RIGHT eye = on the LEFT of the picture; brown `#663928` on the right. Both visible.
 - Skin warm brown `#D69467`, shadow `#A96540`. Hair jet black, messy spiky anime hair, fringe with one strand
   between the eyes (never across the gold eye). Face reads 19 to 20: wider jaw than phase 1, not a pointed V chin.
-- Body: average build, no muscle definition or veins. SHOULDERS A LITTLE BROADER than `body-v3.png` (Sourabh
-  2026-11-16: "his shoulders are a little thin"): a normal young man's shoulder width, the tee sitting square on them.
+- Body = `body.png` (approved 2026-11-16 after four rounds of options in Studio, board `projects/thoda-waqt-hi/lead-options`):
+  8 head-lengths tall (adult, not childlike), average build with shoulders a little broad and clearly visible under
+  the tee, no muscle definition. The tee is OVERSIZED: drop shoulders, wide sleeves just above the elbow, hanging
+  straight and loose to the hips; knee-length loose black shorts. Rejected on the way: tight tee on a heavy body,
+  huge tee on a 7-head (childlike) body.
 - Outfit (locked 2026-10-18): navy oversized ringer tee, mustard collar and cuffs, sleeves just above the elbow, hem at
   the hips; black shorts just above the knee; white flip-flops. A story may change it (soaked, night clothes).
 - Never: a symbol, vein mark, sweat drops or shock lines on him; fangs; glow.

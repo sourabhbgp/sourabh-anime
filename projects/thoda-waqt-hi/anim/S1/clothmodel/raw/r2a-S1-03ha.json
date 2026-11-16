@@ -1,0 +1,28 @@
+{
+ "model": "IndexTeam/Index-anisora V3.2 (Wan2.2 i2v-A14B base)",
+ "name": "r2a-S1-03ha",
+ "image": "in/S1-03ha-720.png",
+ "seed": 4096,
+ "prompt": "2D anime, rainy night street. A woman in a denim jacket and a long floral skirt stands completely still, seen from behind. The skirt is soaked with rain, heavy and hanging straight down. A faint breath of air: only the hem of the drenched skirt shifts a little, slowly, and settles back. Very small, slow, weighted motion. The skirt does not billow or lift. Locked static camera. Her body, her legs and boots, the fence and the street stay perfectly still. aesthetic score: 6.0. motion score: 1.5. There is no text in the video.",
+ "width": 720,
+ "height": 1280,
+ "steps": 8,
+ "shift": 5.0,
+ "guide": 1.0,
+ "fps": 16,
+ "gpu": "H100",
+ "gen_s": 122.1,
+ "shape": [
+  33,
+  1280,
+  720
+ ],
+ "load_s": 74.0,
+ "container_s": 572.1,
+ "attention": "flash_attn",
+ "gpu_name": "NVIDIA H100 80GB HBM3",
+ "peak_vram_gb": 41.5,
+ "run_cost_usd": 0.75,
+ "clips_in_run": 4,
+ "wall_s": 589.9
+}

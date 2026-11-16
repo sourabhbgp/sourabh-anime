@@ -1,0 +1,21 @@
+{
+ "defaults": {
+  "board": "projects/thoda-waqt-hi/lead-options"
+ },
+ "jobs": [
+  {
+   "id": "S3SEQ-H1a",
+   "aspect": "16:9",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S2-16c.png",
+    "projects/thoda-waqt-hi/board/frames/S0-bedroom-afternoon.png",
+    "projects/thoda-waqt-hi/board/frames/S0-lead-days.png",
+    "projects/thoda-waqt-hi/refs/lead-s2-master.png",
+    "projects/thoda-waqt-hi/board/frames/S0-props-s3.png"
+   ],
+   "prompt": "Landscape 16:9 storyboard image: FOUR tall vertical film panels side by side, left to right in story order, each a vertical crop of a 9:16 film frame. Image 1 = the last frame of the previous scene (the CAMERA, framing and his spot on the bed for panels 1 and 2; Mother's saree, blouse sleeve and gold bangles in it are the ones for panel 3). Image 2 = the same bedroom, now days later at about 3 pm (the light and the lived-in state). Image 3 = his outfit sheet (first figure = HOME look). Image 4 = his face. Image 5 = the props sheet (the steel thali). HIM in every panel: face exactly as the face reference (messy spiky jet-black hair, DRY, fringe over the forehead, his RIGHT eye honey GOLD on the LEFT of the picture when he faces us, left eye dark brown; never mirrored), about 20, adult, average build, shoulders a bit broad, head the right size for the body; HOME look exactly as the first figure of the outfit sheet: a faded CHARCOAL oversized ringer tee with MUSTARD collar band and MUSTARD sleeve cuffs, plain dark grey cotton track pants, barefoot. Strong, holding it in: no hunched child pose, no smirk, no fidgeting. PANEL 1 (S3-01a): Afternoon, days later. EXACTLY the camera and framing of image 1 (front, level at chest height, mid-thigh up): him ALONE at picture LEFT on the bed's edge, his hips and knees on the same spot as in image 1, sitting upright but a little slumped, weight on his left hip, both hands loose on his thighs, eyes down on the floor ahead (lids a little lowered, iris fully visible), brows level, mouth closed flat, eyes dry. Picture RIGHT: the EMPTY rumpled sheet where Mother sat; Mother not in the picture. Directly behind his head: the window with its grille, warm low golden afternoon sun coming through it, the tied leaf-print curtain at the left of the window, the shelf with the trailing plant and the pin board at the left edge; warm sun patches on the rumpled blue sheet. PANEL 2 (S3-01b): the SAME drawing as panel 1, head, hair, body and room locked; only his eyes, brows and mouth change: his eyes lift a little toward picture RIGHT (toward someone standing beside the camera, not up to a face), inner brow ends a touch up, lips just parted on a soft word. No smile. Eyes dry. PANEL 3 (S3-02a): top view from high above the empty place on the bed beside him, looking DOWN about 55 degrees, only the blue sheet with its small white pattern visible, no walls: at the centre Mother's two hands lowering a plain steel thali onto the rumpled sheet (rice, yellow dal in a small steel katori, green beans palya, two folded rotis, three cucumber slices, as image 5); her hands come from the top RIGHT with the maroon blouse sleeve at the elbow and the dusty-rose saree edge with its maroon border, TWO thin gold bangles on each wrist, five fingers each, holding the plate's rim from below and the sides. At picture LEFT his left knee (dark grey track pants) and his left hand loose on it; at the top left his head and charcoal-shouldered tee from above, face three-quarter from above, eyes lowered to the plate (iris visible), mouth closed. A warm sun patch across the sheet. PANEL 4 (S3-02b): the SAME drawing as panel 3; her hands and sleeves are gone (the sheet continues where they were); the plate rests on the sheet with a little soft steam rising; his eyes on the plate, flat, lids lowered, iris visible. Nothing else changes. Style exactly as the Scene 2 frame reference: rich illustrated anime, clean ink outline, natural colours, cel shading, one style for people and room, nothing photo-real. No text, letters, numbers or panel labels anywhere. Panels touch edge to edge with a thin dark gutter, no white borders.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/S3SEQ-H1a.png",
+   "note": "3A food: S3-01a, 01b, 02a, 02b"
+  }
+ ]
+}

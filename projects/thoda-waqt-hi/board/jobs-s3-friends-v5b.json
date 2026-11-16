@@ -1,0 +1,7 @@
+{"defaults": {"board": "projects/thoda-waqt-hi/board"},
+ "jobs": [{
+  "id": "S0-friends", "aspect": "16:9", "resume": "01a1e5b8-8417-7f71-a55e-f0d4e66a1db2", "edit_last": 1, "refs": [],
+  "prompt": "EDIT the last image. Keep everything identical (layout, line, the lead, Friend B in all three places, all outfits, poses, heights, bracelets, style) except FRIEND A (both left figures and his close at the top right): he reads about 26 here and must read 19 to 20 while staying clearly the SAME man (same face shape, eyes, brows, nose, lips, quiff hair): smoother young skin, the stubble shorter and lighter (a light shadow along the jaw and chin and a thin moustache), slightly less heavy under the jaw and in the neck, and the body stocky and broad but a little less heavy (solid, not chubby). No text, letters or numbers anywhere.",
+  "out": "projects/thoda-waqt-hi/board/frames/S0-friends.png",
+  "note": "v5: both friends from their photos via likeness portraits; Friend A younger"
+ }]}

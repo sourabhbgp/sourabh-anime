@@ -1,0 +1,18 @@
+{
+ "board": "projects/thoda-waqt-hi/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S2-13a2-raw",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S2-13a.png",
+    "projects/thoda-waqt-hi/board/work/S2-13a1-raw.png",
+    "projects/thoda-waqt-hi/board/frames/S2-13b.png"
+   ],
+   "prompt": "Image 1 is the start frame (door leaf partly closed), image 2 is a middle frame (door two thirds open), image 3 is the end frame (door fully open, only a thin edge at the right). Edit image 1 into the NEXT in-between after image 2: the door leaf, hinged on the RIGHT side of the door frame, is almost fully open: only a narrow strip of the leaf remains at the right side, its free edge at about 92 percent of the frame width, very foreshortened, the lever handle still on it at the same height, almost edge-on. The mother is fully revealed exactly as in images 2 and 3: her right arm hanging relaxed at her side with the gold bangle, the saree pallu and maroon border, the warm corridor behind her. Everything else stays EXACTLY as image 1: same camera and crop, the door frame on the left, her face, expression, hair, braid, her left hand on the frame, light, colours, drawing style.",
+   "out": "projects/thoda-waqt-hi/board/work/S2-13a2-raw.png"
+  }
+ ]
+}

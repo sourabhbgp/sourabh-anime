@@ -1,0 +1,29 @@
+{
+ "model": "IndexTeam/Index-anisora V3.2 (Wan2.2 i2v-A14B base)",
+ "name": "r3b-S1-01-hair",
+ "image": "in/S1-01-hair-720.png",
+ "last": "in/S1-01-hair-720.png",
+ "seed": 4096,
+ "prompt": "2D anime, rainy night. Close view from behind of a young woman with long dark wavy hair, wet from the rain, standing still under an umbrella. A light gust of wind passes: the loose strands at the side and the tips of her wet hair sway gently and slowly, then settle back. The wet hair is heavy, the motion is slow and weighted. Locked static camera. Her head, her shoulders, her jacket, her skirt and the umbrella stay perfectly still. aesthetic score: 6.0. motion score: 3.0. There is no text in the video.",
+ "width": 720,
+ "height": 1280,
+ "steps": 8,
+ "shift": 5.0,
+ "guide": 1.0,
+ "fps": 16,
+ "gpu": "H100",
+ "gen_s": 118.4,
+ "shape": [
+  33,
+  1280,
+  720
+ ],
+ "load_s": 71.6,
+ "container_s": 320.5,
+ "attention": "flash_attn",
+ "gpu_name": "NVIDIA H200",
+ "peak_vram_gb": 41.5,
+ "run_cost_usd": 0.42,
+ "clips_in_run": 2,
+ "wall_s": 335.3
+}

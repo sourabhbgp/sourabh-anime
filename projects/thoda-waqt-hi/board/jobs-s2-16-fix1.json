@@ -1,0 +1,28 @@
+{
+ "board": "projects/thoda-waqt-hi/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S2-16b",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-16b.png",
+   "note": "Fix 1: tear line removed, brown eye on picture right, her left hand clearly rising toward his head (off her braid)",
+   "refs": [
+    "projects/thoda-waqt-hi/board/work/S2-16b-try1.png",
+    "projects/thoda-waqt-hi/board/frames/S2-16a.png"
+   ],
+   "prompt": "Portrait 9:16 vertical film frame (keep it a tall 9:16 portrait), no borders, no text. EDIT image 1. Keep image 1 exactly: the camera, framing, room and light, both bodies and poses, his head tipped toward her, her right arm round behind his back with her right hand on his far shoulder, his hands on his thighs, his damp tee, her face, saree and braid. Change ONLY THREE THINGS. 1) HIS CHEEKS: remove the thin wet line running down his cheek below his gold eye: his cheeks completely DRY, no tear, no streak, no shine; the water stays only standing along his lower lids. 2) HIS EYE COLOURS exactly as image 2: the GOLD eye is his RIGHT eye on picture LEFT, and the eye on picture RIGHT is a dark warm BROWN, not gold, not amber. 3) HER LEFT HAND: it is no longer near her braid or her own chest: it has risen in the air in the small gap in front of her, at about the height of his ear, reaching toward the side of his head, palm turned toward his hair, fingers relaxed and slightly curved, not touching him yet; her left forearm comes up from her left side in front of her body, the bangles at her wrist. Her braid hangs free. Mother never cries: her eyes DRY. Every hand joined to its own arm, five fingers each, thumbs on the natural side; exactly two hands per person. Nothing else changes. Style exactly as image 1. No text, no numbers, no letters anywhere."
+  },
+  {
+   "id": "S2-16d",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-16d.png",
+   "note": "Fix 1: rebuilt from 16c so her LEFT arm (on his hair) is joined; his face fully hidden; his left hand on her pallu; her eyes open, dry, looking past",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S2-16c.png",
+    "projects/thoda-waqt-hi/board/work/Q4C-4-pose.png"
+   ],
+   "prompt": "Portrait 9:16 vertical film frame (keep it a tall 9:16 portrait), no borders, no text. EDIT image 1. Keep image 1 exactly: the camera, framing, room, window, curtain and morning light, both people's sizes and places, his damp tee, her saree, braid and bangles, her face, and HER ARMS: her LEFT hand on the back of his damp hair with her left forearm coming up in front of her body from her own left shoulder exactly as in image 1, and her RIGHT arm round his back with her right hand's fingers on his FAR shoulder exactly as in image 1. Image 2 is the storyboard cell of this moment, ONLY for the settled pose (ignore its background, light and faces). Change ONLY the settling: HIS head now rests fully on her RIGHT shoulder, his face completely hidden in it, turned into her shoulder: we see only his damp hair, his ear and the line of his jaw, NOT his eyes, NOT his nose, NOT his mouth; his body leans into her, his shoulders soft and dropped. HIS LEFT hand (nearer to her) lies lightly on the end of her pallu in her lap, relaxed, not gripping; his right hand loose on his own thigh. SHE sits straight, her cheek lightly touching the top of his hair, her eyes OPEN, clear and DRY, looking past his head into the room, inner brows a little up, lips softly closed: calm and strong for him. Mother never cries: her eyes DRY. Every hand joined to its own arm, five fingers each, thumbs on the natural side; exactly two hands per person. Nothing else changes. Style exactly as image 1. No text, no numbers, no letters anywhere."
+  }
+ ]
+}

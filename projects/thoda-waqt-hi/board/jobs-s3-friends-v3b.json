@@ -1,0 +1,8 @@
+{"defaults": {"board": "projects/thoda-waqt-hi/board"},
+ "jobs": [{
+  "id": "S0-friends", "aspect": "16:9", "resume": "01a1e5af-e36b-7bc0-b5d4-78ef582cdb75", "edit_last": 1,
+  "refs": [],
+  "prompt": "EDIT the last image. Keep everything identical (layout, every figure, every outfit, Friend B, the line, the style, Friend A's hair, stubble and bracelet) except two fixes. FIX 1, the LEAD in the middle (navy ringer tee): his eyes must be TWO DIFFERENT colours as in image 3 of the first message: the eye on the LEFT of the picture (his right eye) honey GOLD-yellow, the eye on the right of the picture dark brown. FIX 2, FRIEND A's FACE (both left full figures and especially his close at the top right): closer to the man in the photo: a FULLER, ROUNDER face with broad soft cheeks and a wide soft jaw (not angular, not slim, no sharp chin), slightly heavier upper eyelids over calm dark-brown eyes that are a little SMALLER and less anime-big, a broad nose, full lips; keep his age about 19 to 20, light stubble and thin moustache, warm medium-brown skin, the pompadour quiff with faded sides. Stocky build unchanged. No text, letters or numbers anywhere.",
+  "out": "projects/thoda-waqt-hi/board/frames/S0-friends.png",
+  "note": "v3: Friend A from the photo, younger, fuller face; lead's gold eye kept; Friend B unchanged"
+ }]}

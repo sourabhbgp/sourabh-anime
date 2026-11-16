@@ -1,0 +1,29 @@
+{
+ "gain": 1.0,
+ "jump_cost": 0.3,
+ "parts": [
+  {
+   "name": "catches",
+   "t0": 25.0,
+   "t1": 26.9167,
+   "clip": "raw/r1c-one-ms3.mp4",
+   "beats": [
+    {
+     "until": 25.9167,
+     "frames": "fall"
+    },
+    {
+     "until": 26.9167,
+     "frames": "all"
+    }
+   ]
+  },
+  {
+   "name": "breath",
+   "t0": 26.9167,
+   "t1": 30.763,
+   "clip": "raw/r1d-breath.mp4",
+   "frames": "all"
+  }
+ ]
+}

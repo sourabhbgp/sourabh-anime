@@ -1,5 +1,19 @@
 # State
 
+## 2026-11-17 (early morning): Thoda Waqt: Scenes 1 and 2 DONE, Scene 3 in step 2 (branch `reel/10-thoda-waqt`)
+
+- Scene 1 FINAL = `anim/S1/S1-motion-v10.mp4` (lip sync, blink cut, hair/skirt via AniSora, living cry, voice direction,
+  hair-zoom MATCH CUT into Scene 2). Scene 2 FINAL = `anim/S2/S2-slideshow-v11.mp4` (no rain, constant window, door
+  swing, Mom lip flap, AniSora shoulders, 3 blinks only). Work pages: http://127.0.0.1:8771/ (S1, S2, S3, music).
+- Scene 3: 17 frames + new S3-03c approved; audio approved; step 1 locked at v3 (option A voice-message beat, Simple Duet
+  music); step 2 running (faces: lip flap/blinks at changes/tear; layers: light, steam, screen, rain) -> v4.
+- Music plan: masters have NO licensed music. Instagram: S1 = Snehithane violin, S2 = "Kadhal Rojave x Roja Jaaneman
+  Violin" (both in Edits at the final pass); from S3 on: Kevin MacLeod "Simple Duet" (CC BY, our file, both platforms).
+  Playable list: anim/music/. Edits projects saved ("Thoda Waqt S2 music v2" etc.).
+- OPEN before posting: both friends' consent (drawn from real photos); Instagram accepting two licensed songs in one reel.
+- NEXT: Scene 3 v4 review, QA; then Scenes 4 to 7 (same pipeline: director > refs > sequences with variations > frames
+  in batches > audio > step 1 slideshow > step 2), then the Edits music pass and the YouTube version.
+
 ## 2026-11-16 (night): Thoda Waqt paused; READ `projects/thoda-waqt-hi/HANDOFF-2026-11-16.md` first
 
 - Scene 1: audio final, version A final, final frame S1-08c4q, motion v3 (rain, distant-only wind) to review.

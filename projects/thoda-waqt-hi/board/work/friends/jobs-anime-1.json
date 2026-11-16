@@ -1,0 +1,26 @@
+{
+ "jobs": [
+  {
+   "id": "friendA-anime-1",
+   "aspect": "1:1",
+   "refs": [
+    "brand/characters/lead/master-face.png",
+    "projects/thoda-waqt-hi/refs/lead-s2-master.png",
+    "projects/thoda-waqt-hi/board/work/friends/A-portrait-2.png"
+   ],
+   "prompt": "Image 1 is the STYLE to copy exactly: our lead's anime face (and image 2 the same lead): large anime eyes with a simple iris, one or two white highlights and a clean dark lash line, clean even ink outlines, FLAT cel colour with ONE shadow tone, a simplified nose (a small shadow shape) and a simple line mouth, smooth skin with no texture or pores, hair drawn in stylised clumps with sharp tips. Image 3 is a friend of his, drawn too realistically: redraw THAT friend as an anime character in exactly the style of image 1, the same quality and the same eye size and drawing simplicity as the lead, as if he came from the same anime. Keep only what makes him recognisable: a FULLER, ROUND face with broad soft cheeks and a soft wide jaw (rounder and wider than the lead's pointed chin); dark brown hair swept up and back into a high QUIFF with short FADED sides (drawn as clean clumps, the faded sides a flat lighter tone); straight thick dark brows; dark brown eyes, calm, slightly heavy upper lids; light stubble along the jaw and chin drawn as a soft flat shadow tone, and a thin moustache; warm medium-brown skin. He is about 19 to 20. Head and shoulders, nearly frontal, plain light warm-grey background, calm face, mouth closed, a small easy smile, eyes dry. A plain round-neck grey tee. Do NOT copy the lead's hair, eye colours or face; NOT realistic, no skin texture, no rendered shading. No text, letters or numbers.",
+   "out": "projects/thoda-waqt-hi/board/work/friends/A-anime-1.png"
+  },
+  {
+   "id": "friendB-anime-1",
+   "aspect": "1:1",
+   "refs": [
+    "brand/characters/lead/master-face.png",
+    "projects/thoda-waqt-hi/refs/lead-s2-master.png",
+    "projects/thoda-waqt-hi/board/work/friends/B-portrait-3.png"
+   ],
+   "prompt": "Image 1 is the STYLE to copy exactly: our lead's anime face (and image 2 the same lead): large anime eyes with a simple iris, one or two white highlights and a clean dark lash line, clean even ink outlines, FLAT cel colour with ONE shadow tone, a simplified nose (a small shadow shape) and a simple line mouth, smooth skin with no texture or pores, hair drawn in stylised clumps with sharp tips. Image 3 is a friend of his, drawn too realistically: redraw THAT friend as an anime character in exactly the style of image 1, the same quality and the same eye size and drawing simplicity as the lead, as if he came from the same anime. Keep only what makes him recognisable: a NARROWER oval face with a soft chin (narrower than friend A, a little longer than the lead's); short dark black hair SWEPT BACK and a little to one side, lying close with a slight lift at the front, short sides (clean clumps); straight thick dark brows set low; dark brown eyes, calm, a little hooded; a neat dark MOUSTACHE and a small patch of stubble on the chin (flat shadow tone); warm brown skin; ears a little prominent. He is about 19 to 20. Head and shoulders, nearly frontal, plain light warm-grey background, calm face, mouth closed, a small easy smile, eyes dry. A plain round-neck grey tee. Do NOT copy the lead's hair, eye colours or face; NOT realistic, no skin texture, no rendered shading. No text, letters or numbers.",
+   "out": "projects/thoda-waqt-hi/board/work/friends/B-anime-1.png"
+  }
+ ]
+}

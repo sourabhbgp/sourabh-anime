@@ -1,0 +1,17 @@
+{
+ "board": "projects/thoda-waqt-hi/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S2-16e",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-16e.png",
+   "note": "EDIT of S2-16d: only her eyes closed gently; no tear",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S2-16d.png"
+   ],
+   "prompt": "Portrait 9:16 vertical film frame (keep it a tall 9:16 portrait), no borders, no text. EDIT image 1. Keep image 1 exactly: everything, every pixel of the room, the light, both bodies, all four hands, his hidden face, her hair, her head position, her brows, nose, mouth and saree. Change ONLY HER EYES: both gently CLOSED, the upper lids lowered fully, a soft curved lash line curving downward on each eye, relaxed, peaceful and sad; her inner brows stay a little up as in image 1; lips softly closed. Her eyes and cheeks DRY: no tear, no wet line, no shine. Nothing else changes. Style exactly as image 1. No text, no numbers, no letters anywhere."
+  }
+ ]
+}

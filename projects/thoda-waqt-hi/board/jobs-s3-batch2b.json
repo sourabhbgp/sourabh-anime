@@ -1,0 +1,32 @@
+{
+ "defaults": {
+  "board": "projects/thoda-waqt-hi/board"
+ },
+ "jobs": [
+  {
+   "id": "S3-01b",
+   "aspect": "9:16",
+   "refs": [
+    "projects/thoda-waqt-hi/board/work/s3cells/H1V3-2.png",
+    "projects/thoda-waqt-hi/board/frames/S3-01.png",
+    "projects/thoda-waqt-hi/board/frames/S0-lead-days.png",
+    "projects/thoda-waqt-hi/refs/lead-s2-master.png",
+    "brand/characters/lead/body.png"
+   ],
+   "prompt": "Portrait 9:16 vertical film frame, no borders, no text. Image 1 is the approved storyboard cell to follow for the composition and camera (redraw it at full quality, taller 9:16). Image 2 = the wide shot just before it (S3-01): the same moment, the same window, curtain, light and clothes; his LEFT hand is on the grille. Image 3 = his outfit sheet (first figure = HOME look). Image 4 = his face and hair. Image 5 = his build. Draw from lead-options/frames/S3SEQ-H1-V3.png top row cell 2 (work/s3cells/H1V3-2.png) as the layout, matching S3-01 (attach it) for the light, the window, the curtain and his clothes and hand. Close profile: HIM at the window, his face in profile facing picture LEFT into the window, we see the RIGHT side of his face with his GOLD right eye, eyes looking out at the sunlit leaves (not at the camera), lips just parted on a quiet word, brows level with inner ends a touch up, face flat and sad; his LEFT hand resting on the iron grille as in S3-01 (seen beyond his face at picture left, five fingers); the leaf-print curtain at picture right behind him; warm low 3 pm sun on his face, hair and shoulder, grille shadow lines. Clothes: HOME look (faded charcoal ringer tee with mustard collar and cuffs). Eyes dry, no tears. HIM: refs/lead-s2-master.png face + brand/characters/lead/body.png build: about 20, adult, average build, head the right size for the body; spiky black hair DRY; gold eye = his RIGHT eye; never mirrored. Strong, holding it in. No text. Style: Scenes 1 and 2 (rich illustrated anime, ink outline, natural colours). 9:16.",
+   "out": "projects/thoda-waqt-hi/board/frames/S3-01b.png",
+   "note": "3A close profile at the window (H1-V3 cell 2)"
+  },
+  {
+   "id": "S3-05",
+   "aspect": "9:16",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S3-03.png",
+    "projects/thoda-waqt-hi/board/work/s3cells/H1V2-7.png"
+   ],
+   "prompt": "Portrait 9:16 vertical film frame, no borders, no text. Image 2 is the storyboard cell for this moment (layout only). EDIT image 1 (S3-03; keep it exactly: room, light, camera and his legs unchanged; layout as lead-options/frames/S3SEQ-H1-V2.png bottom row cell 3, work/s3cells/H1V2-7.png): the phone now lies FACE DOWN on the floor tiles beside his right bare foot (its navy back up, no glow); his arms rest loose on his knees, hands hanging; his head tipped back against the mattress edge, face up a little, eyes open on the dark ceiling, inner brows up, lips pressed; the only light on his face now the faint warm lamp from behind at picture left and the cool window dark. Eyes glossy, no tear on the cheek. Clothes: HOME look (S0-lead-days figure 1): faded charcoal ringer tee with mustard collar and cuffs, plain dark grey track pants, barefoot. NO checked shirt anywhere (the desk chair is empty). No text, letters or numbers anywhere.",
+   "out": "projects/thoda-waqt-hi/board/frames/S3-05.png",
+   "note": "edit of S3-03: phone on the floor, head back"
+  }
+ ]
+}

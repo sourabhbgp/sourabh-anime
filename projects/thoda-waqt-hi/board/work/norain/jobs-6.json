@@ -1,0 +1,16 @@
+{
+ "board": "projects/thoda-waqt-hi/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S2-12-plate",
+   "refs": [
+    "projects/thoda-waqt-hi/board/work/norain/S2-12b-nr.png"
+   ],
+   "prompt": "Edit image 1. Remove the young man completely. Show what is behind him: the same window with the same grille bars and frame, the same wet glistening leaves and trees outside continuing naturally where his head and body were, the same pale clearing sky, the window sill, the bed and pillows below. Keep the camera, crop, window frame and grille positions, curtain and light EXACTLY as image 1. No rain, no streaks, no drops.",
+   "out": "projects/thoda-waqt-hi/board/work/norain/S2-12-plate.png"
+  }
+ ]
+}

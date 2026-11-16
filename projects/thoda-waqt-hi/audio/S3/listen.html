@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thoda Waqt S3 audio</title>
+<style>
+  :root { --bg:#0f1418; --card:#182027; --ink:#e8edf1; --dim:#93a1ad; --her:#f0b37e; --him:#8fc7ff; --girl:#e99ad0; --fr:#9fe0a8; --beat:#f2c46b; --line:#2a3540; --cut:#6f8496; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui, -apple-system, Segoe UI, sans-serif; }
+  main { max-width:860px; margin:0 auto; padding:24px 16px 64px; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .sub { color:var(--dim); margin:0 0 18px; font-size:14px; }
+  .tabs { display:flex; gap:8px; flex-wrap:wrap; margin:6px 0 4px; }
+  .tabs button { background:var(--card); color:var(--ink); border:1px solid var(--line); border-radius:999px; padding:6px 14px; font:inherit; font-size:14px; cursor:pointer; }
+  .tabs button.on { background:#2b4152; border-color:#4b6a80; }
+  audio { width:100%; margin:8px 0 6px; }
+  .bar { position:relative; height:58px; background:var(--card); border-radius:8px; cursor:pointer; overflow:hidden; }
+  .bar .seg { position:absolute; top:6px; height:14px; border-radius:4px; opacity:.9; }
+  .bar .mk { position:absolute; top:24px; width:2px; height:14px; background:var(--beat); }
+  .bar .ct { position:absolute; top:40px; width:1px; height:18px; background:var(--cut); }
+  .bar .ctl { position:absolute; top:41px; font-size:9px; color:var(--dim); padding-left:2px; white-space:nowrap; }
+  .bar .ph { position:absolute; top:0; bottom:0; width:2px; background:#fff; }
+  .clock { color:var(--dim); font-variant-numeric:tabular-nums; font-size:14px; margin-top:4px; }
+  h2 { font-size:16px; margin:28px 0 8px; color:var(--dim); font-weight:600; }
+  table { width:100%; border-collapse:collapse; font-size:15px; }
+  td { padding:7px 6px; border-bottom:1px solid var(--line); vertical-align:top; }
+  td.t { width:70px; color:var(--dim); font-variant-numeric:tabular-nums; cursor:pointer; }
+  tr.on td { background:#22303b; }
+  .who { font-weight:700; font-size:12px; letter-spacing:.04em; margin-right:6px; }
+  .MUMMY { color:var(--her); } .BETA { color:var(--him); } .GIRL { color:var(--girl); } .FRIEND_A { color:var(--fr); }
+  .beat { color:var(--beat); } .cutl { color:var(--cut); }
+  .note { color:var(--dim); font-size:14px; }
+  .alt { background:var(--card); border-radius:8px; padding:10px 12px; margin:8px 0; }
+  .alt b { display:block; font-size:15px; margin-bottom:2px; }
+  .alt audio { margin:4px 0 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Thoda Waqt, Scene 3: complete audio (no music)</h1>
+  <p class="sub">Passing days, 40.0 s, on the board's shot times. Afternoon room, the night voice message, the first tea,
+    the morning smile, the crying night with the rain starting, the dry dusk at the stall. No music (it goes on last in
+    Edits). Every voice sits where its speaker is on screen. Picture follows this timing.</p>
+
+  <div class="tabs" id="tabs">
+    <button data-src="S3-FINAL.mp3" class="on">Scene 3</button>
+    <button data-src="S2S3-join.mp3" data-off="5.85">Join: Scene 2's last 6 s into Scene 3</button>
+  </div>
+  <audio id="a" controls preload="auto" src="S3-FINAL.mp3"></audio>
+  <div class="bar" id="bar"><div class="ph" id="ph"></div></div>
+  <div class="clock" id="clock">0.00 s</div>
+  <p class="note" id="joinnote" hidden>Join: Scene 2 plays to about 5.85 s on this player, then Scene 3 through the
+    dissolve. Times in the table are Scene 3 times.</p>
+
+  <h2>What happens when (click a time to jump)</h2>
+  <table id="tbl"></table>
+
+  <h2>Choices made (say if you want any changed)</h2>
+  <p class="note"><b>3F is dry</b> (your note today): a normal dusk street, a scooter, the kettle, far traffic, birds
+    settling, the friends' murmur. No wet tyres, no drips. The rain is only on the crying night and stops under the
+    dissolve into 3F. (The S3-12 frame note in the board still says "after a drizzle, wet road": the picture needs the same change.)</p>
+  <p class="note"><b>The voice message:</b> her old happy voice, a short laugh, a breath, "Sun... na, mai-" and his
+    thumb stops it inside the word. Through the phone's small speaker.</p>
+  <p class="note"><b>The memory under the rain:</b> her Scene 1 take "Ab mann badal gaya", very low, far, dark, with a
+    long tail, while the first drops start. Say if you want rain only.</p>
+  <p class="note"><b>The rain starting</b> is a real recording of a shower beginning, heard from a bedroom with the window
+    open (the same recording Scene 2's drizzle came from), so it is the same room.</p>
+  <p class="note"><b>The friends</b> are a background take only: far and dark so the words are not clear (checked:
+    Whisper picks out 1 to 3 real words). Friend A's one line is close, from his shoulder on the right.</p>
+
+  <h2>Friend A's voice (new cast, picked by measure)</h2>
+  <p class="note">Raju is used: about 3 semitones lower than Chinku on the same line, young, warm. Backups below, same line.</p>
+  <div class="alt"><b>Raju (used)</b><span class="note">172 Hz</span><audio controls preload="none" src="friend-cast/A/raju.mp3"></audio></div>
+  <div class="alt"><b>Laksh</b><span class="note">180 Hz, soft young actor</span><audio controls preload="none" src="friend-cast/A/laksh.mp3"></audio></div>
+  <div class="alt"><b>Amit Gupta</b><span class="note">182 Hz, warm</span><audio controls preload="none" src="friend-cast/A/amit.mp3"></audio></div>
+  <div class="alt"><b>Manav</b><span class="note">170 Hz, husky, reads older</span><audio controls preload="none" src="friend-cast/A/manav.mp3"></audio></div>
+  <div class="alt"><b>Chinku (him, for comparison)</b><span class="note">205 Hz on this line</span><audio controls preload="none" src="friend-cast/A/chinku.mp3"></audio></div>
+  <h2>Friend B's voice (background only)</h2>
+  <div class="alt"><b>Bunty, Funny Best Friend (used)</b><span class="note">250 Hz, lively</span><audio controls preload="none" src="friend-cast/B/bunty.mp3"></audio></div>
+  <div class="alt"><b>Sanchit K</b><span class="note">258 Hz</span><audio controls preload="none" src="friend-cast/B/sanchit.mp3"></audio></div>
+
+  <h2>The takes (used one first)</h2>
+  <div class="alt"><b>Mother + him, take 2 (used)</b><span class="note">her soft line, his flat "Haan maa, rakh do" (118 Hz, like his Scene 1 line)</span><audio controls preload="none" src="takes/food-2.mp3"></audio></div>
+  <div class="alt"><b>Mother + him, take 1</b><span class="note">his line half breath</span><audio controls preload="none" src="takes/food-1.mp3"></audio></div>
+  <div class="alt"><b>Mother + him, take 3</b><span class="note">his words get lost</span><audio controls preload="none" src="takes/food-3.mp3"></audio></div>
+  <div class="alt"><b>Friend A, take 2 (used)</b><span class="note">a small pause after "Tu aaya kar"</span><audio controls preload="none" src="takes/frienda-2.mp3"></audio></div>
+  <div class="alt"><b>Friend A, take 1</b><audio controls preload="none" src="takes/frienda-1.mp3"></audio></div>
+  <div class="alt"><b>Friend A, take 3</b><audio controls preload="none" src="takes/frienda-3.mp3"></audio></div>
+  <div class="alt"><b>Voice message, take 1 (used, cut inside "main")</b><audio controls preload="none" src="takes/msg-1.mp3"></audio></div>
+  <div class="alt"><b>Voice message, take 2</b><audio controls preload="none" src="takes/msg-2.mp3"></audio></div>
+  <div class="alt"><b>Voice message, take 3</b><audio controls preload="none" src="takes/msg-3.mp3"></audio></div>
+</main>
+<script>
+const a = document.getElementById('a'), bar = document.getElementById('bar'), ph = document.getElementById('ph');
+const clock = document.getElementById('clock'), tbl = document.getElementById('tbl'), jn = document.getElementById('joinnote');
+let off = 0, T = null, rows = [];
+const WHO = { MUMMY: 'MAA', BETA: 'HIM', GIRL: 'HER', FRIEND_A: 'FRIEND A' };
+const LABEL = {
+  cooker_whistle_far: 'afternoon, days later: a far pressure cooker, birds at the window',
+  plate: 'her hands set the steel plate on the desk, bangles', her_steps_away: 'her bare steps going away',
+  far_dog: 'night: a far dog, near silence', msg_stop_tap: 'his thumb stops it, mid-word; silence',
+  phone_on_tiles: 'the phone onto the floor tiles', long_breath: 'his long breath out, head back',
+  scooter_3C: 'the tea stall street: crows, a scooter passes, the kettle; the friends talking across the road',
+  glass_slide: 'A slides the glass along the plank', his_look_up_pause: 'he looks up at A: nothing said',
+  fingers_close: 'his fingers close round the glass', laugh_burst_3D: 'morning: B tells something, A laughs (his small smile)',
+  rain_starts: 'that night: the rain starts on his window', held_breath: 'one held breath',
+  blanket: 'his hand tightens on the blanket', catch: 'one small catch of breath',
+  rain_stops: 'the rain stops under the dissolve: a dry dusk at the stall, birds settling, the friends',
+  scooter_3F: 'a scooter passes on the road',
+};
+function sec(v) { return Array.isArray(v) ? v[0] : v; }
+fetch('timing.json').then(r => r.json()).then(t => {
+  T = t;
+  const items = [];
+  t.lines.forEach(l => items.push({ at: l.voice_on, html: `<span class="who ${l.speaker}">${WHO[l.speaker]}</span>${l.text}` }));
+  Object.entries(LABEL).forEach(([k, txt]) => { if (k in t.beats) items.push({ at: sec(t.beats[k]), html: `<span class="beat">${txt}</span>` }); });
+  t.cuts.forEach(c => items.push({ at: c.start, html: `<span class="cutl">cut ${c.id}</span>` }));
+  items.sort((x, y) => x.at - y.at);
+  items.forEach(it => {
+    const tr = document.createElement('tr');
+    tr.innerHTML = `<td class="t">${it.at.toFixed(2)}</td><td>${it.html}</td>`;
+    tr.dataset.at = it.at;
+    tr.querySelector('.t').onclick = () => { a.currentTime = Math.max(0, it.at + off - 0.3); a.play(); };
+    tbl.appendChild(tr); rows.push(tr);
+  });
+  draw();
+});
+const COL = { MUMMY: 'var(--her)', BETA: 'var(--him)', GIRL: 'var(--girl)', FRIEND_A: 'var(--fr)' };
+function draw() {
+  if (!T) return;
+  bar.querySelectorAll('.seg,.mk,.ct,.ctl').forEach(e => e.remove());
+  const len = T.total + off, x = s => ((s + off) / len * 100) + '%';
+  T.lines.forEach(l => { const d = document.createElement('div'); d.className = 'seg'; d.style.background = COL[l.speaker]; d.style.left = x(l.voice_on); d.style.width = ((l.end - l.voice_on) / len * 100) + '%'; bar.appendChild(d); });
+  Object.keys(LABEL).forEach(k => { if (k in T.beats) { const d = document.createElement('div'); d.className = 'mk'; d.style.left = x(sec(T.beats[k])); bar.appendChild(d); } });
+  T.cuts.forEach(c => { const d = document.createElement('div'); d.className = 'ct'; d.style.left = x(c.start); bar.appendChild(d);
+    const l = document.createElement('div'); l.className = 'ctl'; l.style.left = x(c.start); l.textContent = c.id.replace('S3-', ''); bar.appendChild(l); });
+}
+bar.onclick = e => { const r = bar.getBoundingClientRect(); a.currentTime = (e.clientX - r.left) / r.width * ((T ? T.total : 40) + off); };
+a.ontimeupdate = () => {
+  const len = (T ? T.total : 40) + off;
+  ph.style.left = (a.currentTime / len * 100) + '%';
+  const s = a.currentTime - off;
+  clock.textContent = (off ? `player ${a.currentTime.toFixed(2)} s, scene 3 ` : '') + `${s.toFixed(2)} s`;
+  let cur = null; rows.forEach(r => { if (+r.dataset.at <= s) cur = r; r.classList.remove('on'); }); if (cur) cur.classList.add('on');
+};
+document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('#tabs button').forEach(x => x.classList.remove('on')); b.classList.add('on');
+  const t = a.currentTime - off; off = +(b.dataset.off || 0); jn.hidden = !off;
+  a.src = b.dataset.src; a.currentTime = Math.max(0, off ? 0 : t); draw();
+});
+</script>
+</body>
+</html>

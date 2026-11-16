@@ -250,7 +250,12 @@ sliver of the open door far right.
 
 ## Light (locked)
 
-- About 6 in the morning, light rain all night and still falling. Overcast: cool, soft, grey-blue daylight, no
+- **CHANGED by Sourabh 2026-11-16 (wins over the line below it):** the breakup was at 2 to 3 am; he sat on the bed
+  the rest of the night; now it is about 6 to 7 am. The rain has STOPPED (Sourabh 2026-11-17: no rain in Scene 2, picture or sound): drops left on the glass,
+  wet leaves outside. SOFT EARLY SUN comes through the window: pale, low, gentle (not bright midday sun, not golden
+  sunset), falling in a few soft patches on the bed, the floor and the wall; the sky outside pale and clearing. The
+  room is lit by this window light. He is still damp (see Wardrobe): it must SHOW.
+- (old, replaced) About 6 in the morning, light rain all night and still falling. Overcast: cool, soft, grey-blue daylight, no
   hard patches, soft shadows.
 - ONE source: the window on the west wall = from picture LEFT in every camera. It rims the top of his hair and
   his shoulder on picture left (where the warm lamp rim was in Scene 1) and lights her face when she sits.
@@ -305,6 +310,11 @@ sliver of the open door far right.
 
 ## The LAST frame of Scene 2 (end of the S2-05 push; Scene 3 dissolves from it)
 
+- **CHANGED by Sourabh 2026-11-16 (wins over the text below):** the last frame is `frames/S2-16c.png` (his head on her
+  shoulder, her hand on his head). S2-16d and S2-16e are dropped. He cries quietly there; his shoulders move a little
+  (keyframes added in the motion step). Scene 3 starts from this frame.
+
+
 S2-05e inside the end box (9.3, 6.7, 81.3, 81.3): chest-up two-shot, his head on her right shoulder at about the
 centre left, her head above it right of centre, eyes closed, cheek on his hair, her left hand on the back of his
 head (the stroke ends near the nape), her right hand on his far shoulder, his right hand on her left upper arm. Cool light from the left. Scene 3A
@@ -312,3 +322,96 @@ head (the stroke ends near the nape), her right hand on his far shoulder, his ri
 
 **Wind, updated 2026-11-16 (motion design):** the light breeze blows to picture LEFT in every shot (matches the approved
 S1-01 drawing, her hair and skirt drawn blown left); earlier "left to right" lines are replaced by this.
+
+
+# Scene 3: details (passing days, uneven healing; bedroom and tea stall)
+
+Added 2026-11-16 by the Scene 3 director. Plan: `S3-PLAN.md`. Cameras and floor plans: `S3-CAMERAS.md` (bedroom =
+Scene 2's room and map; the tea stall is new). Cut sheet: `konte-S3-full.json`. Sequences: `S3-SECTIONS.md`. Refs
+that gate Scene 3: `S0-lead-days`, `S0-friends`, `S0-stall`, `S0-stall-view`, `S0-bedroom-afternoon`,
+`S0-bedroom-night`, `S0-props-s3` (plus the approved `S0-lead`, `S0-mother`, `S0-bedroom`).
+
+## What the scene is about
+
+He keeps coming back: Mother keeps bringing food, the friends keep a seat, he keeps showing up. It lifts at the
+first small smile (3D) and drops the same night (3E). It ends with him simply there, beside them.
+
+## The first frame (the join from Scene 2)
+
+- Scene 2's last frame is `frames/S2-16c.png`. S3-01a is drawn from the SAME camera and framing (lay S2-16c over it
+  at 50%): his hips, thighs and knees on the same spot of the bed edge at picture left; the place she sat in is
+  empty; his head upright-slumped instead of on her shoulder. A 0.7 s dissolve carries it (time passes).
+
+## Light per beat (each locked for its beat; nothing in between)
+
+| Beat | Time | Source and direction | Notes |
+|---|---|---|---|
+| 3A bedroom | about 3 pm, dry, days later | warm low sun through the WEST window (behind him in the front camera; from the top right in S3-02's top view) | sun patches on the sheet and floor, dust in the beam; his face in soft warm open shade, never dark |
+| 3B bedroom | about 11 pm | the desk lamp (warm, behind him at picture left in camera E) + the cool white phone glow on his face from below | window black-blue; door shut; no corridor light |
+| 3C stall | about 5 pm | warm low sun from picture LEFT (camera W), long shadows to the right across the footpath | steam backlit gold; the bulb off |
+| 3D stall | about 8 am | cool fresh soft light from picture RIGHT (the other side), pale sky | thick steam; bulb off; the road dry |
+| 3E bedroom | about 1 am, rain starting | lamp OFF; a cool blue streetlight through the rainy west window from picture LEFT | water shadows on the wall and on him are motion design, not drawn; drops on the glass may be drawn |
+| 3F stall | about 7 pm, after a drizzle | deep blue dusk sky; the stall's one bare warm bulb under the tarp lights the bench | the road wet with reflections of the bulb; the tree dripping (motion) |
+
+## Wardrobe per beat
+
+**Him** (face = `refs/lead-s2-master.png` + the phase 2 face set; build = `brand/characters/lead/body.png`: about 20,
+adult, 173 cm, average build, shoulders a bit broad, 8 heads; gold eye = his RIGHT eye = picture LEFT when he faces
+us; never mirrored; hair his own spiky black, now DRY, unkempt, fringe over the forehead):
+
+| Look | Pieces | Beats | Why |
+|---|---|---|---|
+| HOME | faded CHARCOAL ringer tee (the same oversized cut, MUSTARD collar and cuffs), plain dark grey cotton track pants, barefoot | 3A, 3B | he stays in; the same ringer in his home colour |
+| OUT | the NAVY oversized ringer tee with mustard collar and cuffs (dry, clean), black shorts, white flip-flops | 3C, 3D (smile day), 3E (indoors at night: barefoot) | his own clothes to go out; 3E is the same day as 3D |
+| LOW DAY | the charcoal HOME ringer tee, the dark grey track pants, white flip-flops | 3F | he came as he was; he still came |
+
+No overshirt in Scene 3 (Sourabh picked outfit option 3, 2026-11-17): the checked shirt is not worn and is not on the bed in 3E.
+
+Hair: dry from 3A on; a little more combed at the stall than at home; in 3E pushed back by his hands, the fringe
+falling forward again when he bows.
+
+**Mother** (S3-02 only, hands): `S0-mother` unchanged: dusty rose saree with the maroon border, maroon blouse
+sleeve at the elbow, TWO thin gold bangles on each wrist. Both hands hold the plate.
+
+**Friend A** (the one who speaks; `S0-friends`): about 21, a clear adult, a little shorter than him (168 cm) and
+broader (stocky, not fat), round face, darker brown skin, short neat crop with a low fade, a thin moustache and
+light stubble, calm kind eyes, a steel kada on his right wrist. Outfit 1 (3C, 3F): plain brick-red crew tee, blue
+jeans, black slip-on sandals. Outfit 2 (3D): dark olive half-sleeve cotton shirt buttoned, the same jeans.
+
+**Friend B** (the talker; `S0-friends`): about 21, taller and leaner than him (180 cm), wheatish skin, medium curly
+hair, thin black rectangular glasses, clean shaven, quick expressive hands, a black analog wristwatch. Outfit 1 (3C,
+3F): pale blue half-sleeve shirt open over a white tee, khaki chinos rolled at the ankle, white sneakers. Outfit 2
+(3D): grey hoodie (no print), black track pants, the same sneakers.
+
+**Owner** (part of `S0-stall`, always small): about 50, lean, grey stubble, faded sky-blue half-sleeve shirt, dark
+checked lungi folded at the knee, a small towel on his shoulder.
+
+## Props
+
+- **The plate (3A):** a steel thali: rice, yellow dal in a small steel katori, a dry vegetable (beans palya), two
+  folded rotis, three cucumber slices; steam (motion). Set on the sheet on his LEFT (her Scene 2 spot).
+- **His phone (3B, 3E):** matte black with a dark navy case. The screen is OUR design (`S0-props-s3`): dark charcoal
+  background, a blank round grey avatar circle (no face, no initials), one rounded dusty-rose voice bubble with a
+  round play/pause button and about 30 waveform bars; the played bars bright, a small progress dot. Playing: pause
+  icon, dot at about 30%. Stopped midway: play icon, dot at about 40%. NO text, no name, no number, no time, no
+  app logo, the status bar blank.
+- **The tea glasses (stall):** small clear glass tumblers, milky tea, on a steel tray and in hands. The one A slides
+  is his own untouched glass, pushed across the plank.
+
+## Framing rules for this scene
+
+- Characters at most about half the frame except S3-09 (the cry close) and S3-04 (the screen insert).
+- Faces in the upper third; nothing important in the bottom 20%.
+- One foreground at most, dark and soft, at a side edge: A's shoulder (S3-06), his own shoulder and fringe
+  (S3-04). Never a strip across the bottom.
+- Each camera at most twice: W twice on purpose (3C and 3F, then Scene 5).
+- Joins: six dissolves (all time passes) and four soft cuts; pose swaps on visible eyes happen inside a blink.
+  Audit in `S3-PLAN.md`.
+
+## The LAST frame of Scene 3
+
+`frames/S3-10.png` at the end of its pull back (scale 1.00, the full `S0-stall-view` framing at dusk, bulb on).
+Scene 4 (window time-lapse) starts from it; its director picks the join.
+
+- **Wardrobe rule (Sourabh 2026-11-17, option 3 picked):** the mustard collar and cuffs are his identity: two ringer tees with the same mustard collar/cuffs. HOME = faded charcoal ringer + plain dark grey track pants, barefoot; OUT and SMILE DAY (3C, 3D, 3E) = navy ringer + black shorts (+ flip-flops outdoors); 3F = charcoal ringer + track pants + flip-flops. No overshirt; the checked shirt is gone from 3D and 3E.
+- **Going out (Sourabh 2026-11-17):** at the tea stall (3C, 3D, 3F, Scene 5) he wears the washed denim jacket, open, sleeves rolled once to show MUSTARD inner cuffs, over the navy ringer tee, black shorts, white flip-flops (`frames/S0-lead-jacket.png`). At home: the charcoal ringer tee with mustard collar/cuffs and track pants (`S0-lead-days`, option 3).

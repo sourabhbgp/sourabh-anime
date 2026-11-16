@@ -1,0 +1,30 @@
+{
+ "model": "IndexTeam/Index-anisora V3.2 (Wan2.2 i2v-A14B base)",
+ "name": "r1b-two49",
+ "image": "in/S2-16c-model.png",
+ "last": "in/S2-16c-model.png",
+ "seed": 4096,
+ "frames": 49,
+ "prompt": "2D anime, a quiet bedroom in soft morning light. A young man in a navy t-shirt sits on a bed and leans his head on his mother's shoulder, his face hidden against her. She holds him: one hand rests on his head, her other arm is around his back with her hand on his far shoulder. He is crying silently into his mother's shoulder, holding it in. His shoulders and upper back hitch up sharply twice, two caught breaths one after the other, and tremble; the creases of his t-shirt pull with them. Then he breathes slowly: his back rises and sinks gently. A small, tight, held-in movement, not big sobbing. Her hands rest on him and ride with him. The mother's face does not change and she does not move. No wind: hair, curtain, saree and leaves stay perfectly still. Locked static camera. aesthetic score: 6.0. motion score: 2.0. There is no text in the video.",
+ "width": 928,
+ "height": 992,
+ "steps": 8,
+ "shift": 5.0,
+ "guide": 1.0,
+ "fps": 16,
+ "gpu": "H100",
+ "gen_s": 211.9,
+ "shape": [
+  49,
+  976,
+  928
+ ],
+ "load_s": 68.4,
+ "container_s": 749.0,
+ "attention": "flash_attn",
+ "gpu_name": "NVIDIA H100 80GB HBM3",
+ "peak_vram_gb": 47.4,
+ "run_cost_usd": 0.982,
+ "clips_in_run": 4,
+ "wall_s": 767.0
+}

@@ -73,5 +73,15 @@
     "name": "Gaia - Customer Service Agent",
     "why": "the recorded network message 'The number you are calling is switched off' (reel seven S2, 2026-10-29). Neutral Indian English female, not a cast voice (ids and names checked; Riya Rao skipped as the ASKMAPS talent). Picked by measure over Aisiri (Professional Support Agent) and Vidya (News Anchor) on the same line: flattest pitch (8.6 st p10-p90 vs 10.4 and 13.0, ~229 Hz), Whisper heard every word. Mixed through a phone band (300 to 3400 Hz).",
     "record": "Own take, language_code en, STABILITY=0.5 (1.0 came out MORE inflected, 18.8 st). Candidates: projects/everyday-ai-nani-ghost-hi/media/voice/s2/operator-cast/."
+  },
+  "FRIEND_A": {
+    "voice_id": "HH8sIQq8WOcER3Nu118i",
+    "name": "Raju - Warm, Friendly and Sympathetic",
+    "why": "Friend A at the tea stall, about 19 to 20, Bengaluru Hindi (Thoda Waqt Scene 3, 2026-11-17). Picked by measure (not yet by Sourabh's ear) from 7 young Hindi male library voices on his real line ('Tu aaya kar, baat karne ka mann nahi hai toh mat kar', eleven_v4, stability 0.0): ~172 Hz vs Chinku ~205 Hz on the same line (3 semitones lower: clearly not the lead), F1 568 / F3 3075 (the youngest tract of the lower voices), MFCC timbre distance to Chinku 9.1 (Manu 7.4 the nearest), expressive (11 st spread), Whisper heard every word. Tried: Suraj 213 Hz and Manu 211 (Chinku's pitch), Abhii 186 and Amit Gupta 182 and Laksh 180 (under 2.3 st from Chinku; Laksh the backup), Manav 170 (husky, lowest formants: reads older). Candidates: projects/thoda-waqt-hi/audio/S3/friend-cast/A/."
+  },
+  "FRIEND_B": {
+    "voice_id": "7b9mYhmnp0y2qSH1FnBL",
+    "name": "Bunty - Funny Best Friend",
+    "why": "Friend B, the talker (Thoda Waqt Scene 3, 2026-11-17): lighter and lively, background murmur and laughs only. Picked by measure from 3: ~250 Hz on his story line (lighter than A ~172 and Chinku ~205), lively 'best friend' delivery, Whisper heard the words. Tried: Sanchit K 258 Hz (similar, more of a comic creator), Raunak M 205 Hz (Chinku's pitch). Candidates: projects/thoda-waqt-hi/audio/S3/friend-cast/B/."
   }
 }

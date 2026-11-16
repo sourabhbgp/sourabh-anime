@@ -1,0 +1,443 @@
+"""Thoda Waqt S2, animation Step 1 (the slideshow) v3: v2 with Round 3, the match cut fixed (Sourabh 2026-11-17).
+
+Round 3 (ANIM-BRIEF-S2.md): a graphic match cut keeps the subject's place, size and pose AND the camera's motion.
+- Registration: S2-10's first box (5.73, 5.46, 86.14) puts its head outline on Scene 1 v6's last frame (34.67): hair
+  sides within about 0.5% of the frame, fringe about 1%, crown about 2% (S2-10's hair is drawn taller). Collar and
+  shoulders sit about 4 to 5% lower in S2-10 (its neck is drawn longer): no camera box can fix that, only an art edit.
+  Fit by landmarks (work/r3/landmarks.jpg), checked on an edge overlay (work/r3/ov_head-edges.png).
+- Motion: Scene 1 ends on a creep IN of 0.0075 zoom a second at zoom 1.0189 (0.74% a second), its box clamped to the
+  plate's top-left corner, so the picture grows away from the screen's top-left. Shot 1 continues exactly that: the
+  same corner anchor, the same rate, to 1.2 s; then the speed eases through zero (cosine, 1.2 to 2.4 s) into the pull
+  back, about 5% a second, to zoom 1.07 at the soft cut. No still frames, no hard reversal.
+- Audio: S2-FINAL-R2-nomusic.wav (Scene 1's music fades over 1 s after the cut, then no music).
+
+v2 changes: (1) the zoom out from his eyes is calm: one steady move 3.00 to 2.30 in S2-12b's frame (5.5% a second,
+was 18%); the face comes in the second S2-12b shot. (2) Her steps no longer play over her standing still: after the
+door opens fully, a soft cut back to HIS face (S2-12b, slow push: he hears her coming) through her steps, then a soft
+cut to S2-14a on she_sits (16.86); the v1 dissolve is gone. The head lift S2-11c stays (the peak moment, never
+dropped): 13 changes, one per 2.37 s, a little over the 2.5 s guide by the orchestrator's call. (3) Audio: --audio (default the music
+proposal S2-FINAL-M1.wav; M2/M3 copies are the same video with the audio swapped).
+
+v1 notes below still hold.
+
+Scope (Sourabh 2026-11-16, ANIM-BRIEF-S2.md "CHANGED"): the same as Scene 1's version A slideshow. No lip sync, no
+in-betweens, no motion design (no rain, shadows or layers). Built on build_slideshow_vA.py's method:
+- plain sRGB mixing; soft cuts of 6 to 8 frames for same-moment angle changes; one dissolve with meaning (16.3: she
+  crosses the room); pose swaps on locked drawings (edits of one plate), never within 0.5 s of a join, except the
+  head lift that runs into the cut on action (as Scene 1's fall);
+- every camera moves through its joins (no stop and start); pushes about 2 to 3.5% a second; the deliberate moves are
+  the opening pull back (1.20 to 1.00) and the zoom out from his eyes (S2-12a/12b);
+- times come from audio/S2/timing.json BEATS (its "cuts" list is from before the frame changes).
+
+S2-12a is a sharp redrawn crop of S2-12b: registered by normalised cross-correlation (work/reg.py, score 0.989) at
+the box (43.04, 22.73, 34.98) of S2-12b. Shot 3 uses one tall canvas: S2-12b scaled 2.86 times with S2-12a pasted at
+its native size on that box (feathered edge), so the zoom out runs from the sharp eyes to the face with no swap.
+
+Writes timing-shots-v3.json and S2-slideshow-v3.mp4 (1080x1920, 24 fps, H.264 + AAC, --audio, default R2-nomusic).
+Run (.venv-parler):  python build_slideshow_v3.py [--json-only] [--fps 30] [--still T] [--strip T0 T1 DIR]
+"""
+import json, math, subprocess, sys
+from pathlib import Path
+import numpy as np
+from PIL import Image, ImageFilter
+
+HERE = Path(__file__).resolve().parent
+PROJ = HERE.parents[1]
+FRAMES = PROJ / "board" / "frames"
+AUDIO = None  # set after arg() below
+
+
+def arg(name, default):
+    return sys.argv[sys.argv.index(name) + 1] if name in sys.argv else default
+
+
+W, H = 1080, 1920
+RFPS = int(arg("--fps", 24))
+AUDIO = PROJ / "audio/S2" / arg("--audio", "S2-FINAL-R2-nomusic.wav")
+FR = 1 / 24                      # timing unit: joins and swaps are written in 24 fps frames
+OUT = HERE / arg("--out", "S2-slideshow-v3.mp4" if RFPS == 24 else f"S2-slideshow-v3-{RFPS}fps.mp4")
+tj = json.load(open(PROJ / "audio/S2/timing.json"))
+BEAT = tj["beats"]
+SCENE_END = tj["total"]          # 30.763
+FULL = [0.0, 0.0, 100.0, 100.0]
+
+
+def zoom(box):
+    return 100.0 / box[2]
+
+
+def at_zoom(z, cx, cy):
+    """Box at zoom z centred on (cx, cy) percent, clamped inside the plate."""
+    w = 100.0 / z
+    return [min(max(cx - w / 2, 0.0), 100 - w), min(max(cy - w / 2, 0.0), 100 - w), w, w]
+
+
+def aim(p, z, target):
+    """Box at zoom z that puts plate point p on screen point target (percent), clamped."""
+    w = 100.0 / z
+    return [min(max(p[0] - target[0] * w / 100, 0.0), 100 - w), min(max(p[1] - target[1] * w / 100, 0.0), 100 - w),
+            w, w]
+
+
+def centre(box):
+    return box[0] + box[2] / 2, box[1] + box[3] / 2
+
+
+def screen(p, box):
+    return (p[0] - box[0]) / box[2] * 100, (p[1] - box[1]) / box[3] * 100
+
+
+# ---- joins: (centre, length s, kind, why)
+JOINS = [
+    (3.55, 6 * FR, "soft", "same moment, further back and behind him; 11a fully in at 3.675, before her steps stop "
+                           "outside the shut door (3.70)"),
+    (BEAT["his_turn"], 6 * FR, "cut on action", "his turn 8.36: the cut lands on his eyes"),
+    (12.90, 8 * FR, "soft", "his look, then who he looks at; her face fully in at 13.07 (her_face 12.96)"),
+    (15.06, 8 * FR, "soft", "the door is fully open; back to HIM as her steps come (first step 14.76, the cut "
+                            "14.89 to 15.23): he hears her coming. 0.5 s clear of the door swap (ends 14.39)"),
+    (16.70, 8 * FR, "soft", "she sits: 14a fully in on she_sits 16.87 (the bed creak)"),
+    (22.92, 6 * FR, "registered", "the same front two-shot a little closer: registered on the heads (work/reg.py: 16a "
+                                  "= 14c's box at scale 0.78; his head matches at x 8.1, hers at 14.5 because she sits "
+                                  "closer in 16a; the box splits it, about 4% each), so it reads as the push going "
+                                  "on; after the swallow 22.71"),
+]
+T = [0.0] + [c for c, *_ in JOINS] + [SCENE_END]
+XDS = {round(c, 3): x for c, x, *_ in JOINS}
+
+
+def xd(t):
+    return XDS.get(round(t, 3), 0.0)
+
+
+def vis(start, end, first=False, last=False):
+    return (start if first else start - xd(start) / 2), (end if last else end + xd(end) / 2)
+
+
+# ---- shot 3's canvas: S2-12b with S2-12a pasted at native size (registered box, percent of S2-12b)
+BOX_12A = (43.036, 22.727, 34.981)
+CANVAS_SCALE = 1 / (BOX_12A[2] / 100)  # 2.859
+
+_cache = {}
+
+
+def _inner(im):
+    pw, ph = im.size
+    if pw / ph > 9 / 16:
+        bh, bw = ph, ph * 9 / 16
+    else:
+        bw, bh = pw, pw * 16 / 9
+    return (pw - bw) / 2, (ph - bh) / 2, bw, bh
+
+
+def _canvas_12():
+    b = Image.open(FRAMES / "S2-12b.png").convert("RGB")
+    a = Image.open(FRAMES / "S2-12a.png").convert("RGB")
+    ox, oy, bw, bh = _inner(b)
+    S = CANVAS_SCALE
+    big = b.resize((round(b.size[0] * S), round(b.size[1] * S)), Image.LANCZOS)
+    x0 = round((ox + bw * BOX_12A[0] / 100) * S)
+    y0 = round((oy + bh * BOX_12A[1] / 100) * S)
+    w = round(bw * BOX_12A[2] / 100 * S)
+    h = round(w * a.size[1] / a.size[0])
+    a2 = a.resize((w, h), Image.LANCZOS)
+    m = Image.new("L", (w, h), 0)
+    f = 48  # feather (canvas px)
+    m.paste(255, (f, f, w - f, h - f))
+    m = m.filter(ImageFilter.GaussianBlur(f / 2.5))
+    big.paste(a2, (x0, y0), m)
+    return big
+
+
+def plate(name):
+    if name not in _cache:
+        im = _canvas_12() if name == "S2-12ab" else Image.open(FRAMES / f"{name}.png").convert("RGB")
+        _cache[name] = (im, *_inner(im))
+    return _cache[name]
+
+
+def render_plate(name, box):
+    im, ox, oy, bw, bh = plate(name)
+    x, y, w, h = box
+    x0, y0 = ox + bw * x / 100, oy + bh * y / 100
+    return np.asarray(im.resize((W, H), Image.LANCZOS, box=(x0, y0, x0 + bw * w / 100, y0 + bh * h / 100)),
+                      np.float32)
+
+
+# ---- camera profiles (u over the shot's visible span 0..1)
+def hermite(x, s0, s1):
+    """0 to 1 with start slope s0 and end slope s1 (in units of the average speed)."""
+    return (-2 * x ** 3 + 3 * x ** 2) + s0 * (x ** 3 - 2 * x ** 2 + x) + s1 * (x ** 3 - x ** 2)
+
+
+def profile(kind, x):
+    x = min(1.0, max(0.0, x))
+    if kind == "lin":
+        return x
+    if kind == "open":      # still 0.4 s, then the pull back from rest, arriving at about 3% a second at the join
+        x0 = HOLD0 / OPEN_SPAN
+        return 0.0 if x < x0 else hermite((x - x0) / (1 - x0), 0.0, 0.55)
+    if kind == "reveal":    # the zoom out from his eyes: slow out of the eyes, steady, slowing to the cut (never 0)
+        return 0.6 * (0.5 - 0.5 * math.cos(math.pi * x)) + 0.4 * x
+    raise ValueError(kind)
+
+
+def cam_box(cam, kind, u):
+    """Log-zoom interpolation of the box width, linear position: one steady-feeling move."""
+    f, e = cam
+    uu = profile(kind, u)
+    w = f[2] * (e[2] / f[2]) ** uu
+    x = f[0] + (e[0] - f[0]) * uu
+    y = f[1] + (e[1] - f[1]) * uu
+    return [x, y, w, w]
+
+
+SHOTS = []
+
+
+def shot(n, plates, cam, kind="lin", fades=(), subj=None, note=""):
+    SHOTS.append(dict(n=n, plates=plates, cam=cam, kind=kind, fades=list(fades), start=T[n - 1], end=T[n],
+                      subj=subj, note=note))
+
+
+HOLD0 = 0.4
+OPEN_SPAN = vis(T[0], T[1], True)[1] - 0.0  # shot 1's visible span
+
+# Subject points (plate %), measured on the frames (work/grid.jpg)
+HEAD10 = (44.5, 32.0)        # S2-10 his head (DETAILS: whole plate)
+HEAD11 = (35.5, 45.0)        # S2-11a/c his head (from behind)
+EYES12 = (60.5, 40.2)        # eyes midpoint in S2-12b percent (= centre of S2-12a)
+FACE12 = (51.0, 40.0)        # S2-12b his face
+FACE13 = (43.0, 19.0)        # S2-13a/b her face
+HEADS16 = (50.0, 25.5)       # S2-16a midpoint of the two heads
+HEADS14 = (11.0 + 0.5 * 77.5, 3.6 + 0.255 * 77.5)  # the same screen point in S2-14c through the registered box
+
+# 1 S2-10: the match frame (box 7, 7, 83.3) still 0.4 s, then the pull back to the full plate
+# 1 S2-10: the match. Box registered on Scene 1's last frame; Scene 1's creep carried across, then eased into the pull back
+M_BOX = [5.73, 5.46, 86.14, 86.14]
+M_IN = 0.0075 / 1.0189            # Scene 1's creep at the cut, as log-zoom per second (0.74%/s)
+M_T1, M_T2 = 1.2, 2.4             # creep in to M_T1, ease through zero to M_T2
+M_ZEND = 1.07                     # zoom at the end of shot 1's visible span (in S2-10's own frame)
+_T = vis(T[0], T[1], True)[1]
+_L = math.log(M_ZEND / (100 / M_BOX[2]))
+_D = M_T2 - M_T1
+M_OUT = (_L - M_IN * (M_T1 + _D / 2)) / (_D / 2 + _T - M_T2)   # the pull back speed (negative)
+
+
+def match_logzoom(t):
+    """log(zoom / zoom0) at time t: +M_IN to M_T1, cosine ease to M_OUT by M_T2, then M_OUT."""
+    if t <= M_T1:
+        return M_IN * t
+    if t <= M_T2:
+        u = (t - M_T1) / _D
+        return M_IN * M_T1 + M_IN * (t - M_T1) + (M_OUT - M_IN) * _D / 2 * (u - math.sin(math.pi * u) / math.pi)
+    return M_IN * (M_T1 + _D / 2) + M_OUT * (_D / 2 + t - M_T2)
+
+
+def match_box(t):
+    w = M_BOX[2] / math.exp(match_logzoom(t))
+    return [M_BOX[0], M_BOX[1], w, w]          # the top-left corner stays: the same motion field as Scene 1's creep
+
+
+shot(1, ["S2-10"], (M_BOX, match_box(_T)), kind="lin", subj=(HEAD10, HEAD10),
+     note="HARD match cut from Scene 1 v6 (34.67): S2-10 registered on his head outline. Scene 1's creep in (0.74% a "
+          "second, the same corner anchor) carries on to 1.2 s, eases through zero by 2.4 s and becomes the slow pull "
+          "back (about 5% a second) to the soft cut. Her steps from 2.4.")
+# 2 S2-11a -> b (door half open) -> c (head lifts); pull back 1.10 to 1.00, continuing shot 1's direction
+s2_from = aim(HEAD11, 1.10, (44.0, 33.0))
+shot(2, ["S2-11a", "S2-11b", "S2-11c"], (s2_from, FULL),
+     fades=[(0, 1, 4.66, 10), (1, 2, 7.80, 2)], subj=(HEAD11, HEAD11),
+     note="Wide from behind him, the shut door ahead. Her steps stop 3.70; latch 4.40; a to b (the door half open, "
+          "Mother in the gap) 4.66 to 5.08 (10 fr) inside the hinge 4.52 to 5.30. Her line 5.70 to 7.51 on b. No "
+          "answer. b to c (HIS HEAD LIFTS, the peak Sourabh named) 7.80 to 7.88 (2 fr: a longer blend shows two heads); c is held 0.36 s, then the cut on the action into his eyes.")
+# 3 S2-12a (inside 12b) zoom out to S2-12b: from the eyes (1.05 on 12a = 3.00 on 12b) to the face at 1.25
+s3_from = at_zoom(CANVAS_SCALE * 1.05, *EYES12)
+s3_to = aim(EYES12, 2.30, (50.0, 45.0))  # out from the eyes, eyes drifting up to 45% (eye trace to her face at 12.9)
+shot(3, ["S2-12ab"], (s3_from, s3_to), kind="lin", subj=(EYES12, EYES12),
+     note="Cut on action into his eyes (S2-12a, sharp, inside S2-12b), eyes full, nothing falls. v2: one steady, calm "
+          "zoom out 3.00 to 2.30 in S2-12b's frame (5.5% a second): eyes, then brows and nose; the face comes in "
+          "shot 5. The held breath 10.36 mid-move. No blink.")
+# 4 S2-13a -> b (door fully open); push 1.06 to 1.14 toward her face
+shot(4, ["S2-13a", "S2-13b"], (aim(FACE13, 1.06, (46.0, 22.0)), aim(FACE13, 1.14, (46.0, 26.0))),
+     fades=[(0, 1, 14.06, 8)], subj=(FACE13, FACE13),
+     note="Mother in the half-open door meets his eyes; she does not ask again. a to b (door fully open) 14.06 to "
+          "14.39 (8 fr) on the hinge 14.26, in before the bangle 14.48. Soft cut back to him on her first steps.")
+# 5 (v2) S2-12b again: his face while her steps come; slow push 1.25 to 1.30
+shot(5, ["S2-12ab"], ([11.0, 10.0, 80.0, 80.0], at_zoom(1.30, 51.0, 47.0)), subj=(EYES12, EYES12),
+     note="v2: back to HIS face (S2-12b) as her steps come (14.76, 15.31, 15.84, 16.34): he hears her coming. Slow "
+          "push 1.25 to 1.30. One picture, no change.")
+# 5 S2-14a -> b (hand rises) -> c (hand on his shoulder, fingers let go); push 1.06 to 1.29, landing on 16a's framing
+s5_to = [11.0, 3.6, 77.5, 77.5]  # = S2-16a's full frame in S2-14c (registered on the heads, see JOINS)
+shot(6, ["S2-14a", "S2-14b", "S2-14c"], (at_zoom(1.06, 47.0, 50.0), s5_to),
+     fades=[(0, 1, BEAT["hand_lifts"], 4), (1, 2, BEAT["fingers_let_go"] + 0.04 - 4 * FR, 4)],
+     subj=(HEADS14, HEADS14),
+     note="Front two-shot, she has just sat beside him (soft cut, fully in on the bed creak 16.87). Silence to 19.26. a to b "
+          "(her hand rises) 19.26 to 19.43 (4 fr); b to c (hand on his shoulder, his fingers let go) 20.13 to 20.30 "
+          "(4 fr), done on 20.26. Body-move swaps are short (4 fr): longer ones showed ghost hands. c holds through the swallow 22.71. The push heads for S2-16a's framing.")
+# 6 S2-16a -> b (temple to her shoulder) -> c (END, her hand on his head); push 1.00 to 1.16 to the end
+shot(7, ["S2-16a", "S2-16b", "S2-16c"], (FULL, at_zoom(1.16, 45.0, 38.0)),
+     fades=[(0, 1, BEAT["head_to_shoulder"] - 6 * FR, 6), (1, 2, 24.83, 4)], subj=(HEADS16, (45.0, 30.0)),
+     note="The same two-shot a little closer (registered on the two heads). a to b (he gives way, temple on her "
+          "shoulder) 24.21 to 24.46 (6 fr), on head_to_shoulder; b to c (head on her shoulder, her hand on his head) "
+          "24.83 to 25.00 (4 fr), before his first catch 25.11. c holds under the catches 25.11, 25.91 and her breath 26.66 to "
+          "the end 30.76 with one slow push that never stops (Scene 3 dissolves from S2-16c).")
+
+PLATES_DROPPED = [("S2-15a", "her hand on his shoulder, he holds it (Sourabh: dropped; 14c holds through the swallow)"),
+                  ("S2-15b", "eyes fuller, jaw tighter (dropped)"),
+                  ("S2-16d", "settled, her cheek on his hair (dropped; the end is 16c)"),
+                  ("S2-16e", "her eyes closed (dropped)")]
+
+SWAPS = [(s["n"], st, st + fr * FR) for s in SHOTS for _, _, st, fr in s["fades"]]
+EXEMPT = {(2, 7.8)}  # the head lift runs into the cut on action (as Scene 1's fall): exempt from the 0.5 s rule
+for n, a, b in SWAPS:
+    if (n, round(a, 2)) in EXEMPT:
+        continue
+    for c, x, *_ in JOINS:
+        ja, jb = c - x / 2, c + x / 2
+        assert b <= ja - 0.5 + 1e-3 or a >= jb + 0.5 - 1e-3, f"shot {n} swap {a:.2f}-{b:.2f} too near join {c}"
+for s in SHOTS:  # every box inside its plate
+    for bx in s["cam"]:
+        assert -1e-6 <= bx[0] <= 100 - bx[2] + 1e-6 and -1e-6 <= bx[1] <= 100 - bx[3] + 1e-6, (s["n"], bx)
+
+
+def ease_io(x):
+    x = min(1.0, max(0.0, x))
+    return 0.5 - 0.5 * math.cos(math.pi * x)
+
+
+def box_at(s, t):
+    if s["n"] == 1:
+        return match_box(t)
+    a, b = vis(s["start"], s["end"], s["n"] == 1, s["n"] == len(SHOTS))
+    return cam_box(s["cam"], s["kind"], (t - a) / (b - a))
+
+
+def weights(s, t):
+    w = [1.0] + [0.0] * (len(s["plates"]) - 1)
+    for i, j, st, fr in s["fades"]:
+        k = ease_io((t - st) / (fr * FR))
+        if k > 0:
+            w = [x * (1 - k) for x in w]
+            w[j] += k
+    return w
+
+
+def render_shot(s, t):
+    box = box_at(s, t)
+    img = None
+    for name, k in zip(s["plates"], weights(s, t)):
+        if k <= 1e-4:
+            continue
+        a = render_plate(name, box) * k
+        img = a if img is None else img + a
+    return img
+
+
+def frame(t):
+    t = min(t, SCENE_END - 1e-6)
+    out = None
+    for i, s in enumerate(SHOTS):
+        a, b = vis(s["start"], s["end"], i == 0, i == len(SHOTS) - 1)
+        if not (a <= t < b):
+            continue
+        k = 1.0
+        xa, xb = xd(s["start"]), xd(s["end"])
+        if i > 0 and t < s["start"] + xa / 2:
+            k = ease_io((t - a) / xa)
+        if i < len(SHOTS) - 1 and t > s["end"] - xb / 2:
+            k = min(k, 1 - ease_io((t - (s["end"] - xb / 2)) / xb))
+        if k <= 1e-4:
+            continue
+        im = render_shot(s, t) * k
+        out = im if out is None else out + im
+    return np.clip(out + 0.5, 0, 255).astype(np.uint8)
+
+
+# ---- numbers (research Part 2 checklist)
+def metrics():
+    blends = sorted([(c - x / 2, c + x / 2) for c, x, *_ in JOINS] + [(a, b) for _, a, b in SWAPS])
+    merged = []
+    for a, b in blends:
+        if merged and a <= merged[-1][1]:
+            merged[-1][1] = max(merged[-1][1], b)
+        else:
+            merged.append([a, b])
+    mid = sum(b - a for a, b in merged)
+    edges = [0.0] + [x for ab in merged for x in ab] + [SCENE_END]
+    clean = [(edges[i], edges[i + 1]) for i in range(0, len(edges), 2)]
+    motion, trace = [], []
+    for s in SHOTS:
+        a, b = vis(s["start"], s["end"], s["n"] == 1, s["n"] == len(SHOTS))
+        f, e = s["cam"]
+        span = b - a
+        motion.append(dict(shot=s["n"], zoom=[round(zoom(f), 3), round(zoom(e), 3)],
+                           log_zoom_pct_s=round(math.log(zoom(e) / zoom(f)) / span * 100, 1),
+                           drift_pct_s=round(math.dist(centre(f), centre(e)) / span, 1)))
+    for k in range(len(SHOTS) - 1):
+        so, si = SHOTS[k], SHOTS[k + 1]
+        c = JOINS[k][0]
+        eo = screen(so["subj"][1], box_at(so, c))
+        ei = screen(si["subj"][0], box_at(si, c))
+        trace.append(dict(join=c, kind=JOINS[k][2], out=[round(v, 1) for v in eo], into=[round(v, 1) for v in ei],
+                          jump=round(math.dist(eo, ei), 1)))
+    n = len(JOINS) + len(SWAPS)
+    return dict(changes=n, joins=len(JOINS), swaps=len(SWAPS), seconds_per_change=round(SCENE_END / n, 2),
+                mid_blend_share=round(mid / SCENE_END, 3),
+                clean_under_1s=[[round(a, 2), round(b, 2)] for a, b in clean if b - a < 1.0],
+                shortest_clean=round(min(b - a for a, b in clean), 2), motion=motion, eye_trace=trace)
+
+
+def write_json():
+    rows = []
+    for s in SHOTS:
+        a, b = vis(s["start"], s["end"], s["n"] == 1, s["n"] == len(SHOTS))
+        rows.append(dict(shot=s["n"], plates=s["plates"], start=round(s["start"], 3), end=round(s["end"], 3),
+                         length=round(s["end"] - s["start"], 3), visible=[round(a, 3), round(b, 3)],
+                         frames=[round(a * 24), round(b * 24)],
+                         cam=dict(start=[round(v, 2) for v in s["cam"][0]], end=[round(v, 2) for v in s["cam"][1]],
+                                  profile=s["kind"]),
+                         swaps=[dict(frm=s["plates"][i], to=s["plates"][j], start=round(st, 3),
+                                     end=round(st + fr * FR, 3), frames=fr) for i, j, st, fr in s["fades"]],
+                         note=s["note"]))
+    json.dump(dict(scene="Thoda Waqt S2", step="1 (slideshow)", fps=24, scene_end=SCENE_END, mixing="plain sRGB",
+                   audio=str(AUDIO.relative_to(PROJ)),
+                   joins=[dict(centre=round(c, 3), length=round(x, 3), start=round(c - x / 2, 3),
+                               end=round(c + x / 2, 3), kind=k, why=why) for c, x, k, why in JOINS],
+                   metrics=metrics(), shots=rows,
+                   plates_dropped=[dict(id=a, why=b) for a, b in PLATES_DROPPED],
+                   note="Times are join centres. Boxes are percent of each plate's 9:16 area (S2-12ab = S2-12b's "
+                        "frame). Built by build_slideshow_v1.py."),
+              open(HERE / "timing-shots-v3.json", "w"), indent=1)
+
+
+def main():
+    write_json()
+    m = metrics()
+    print(json.dumps({k: v for k, v in m.items()}, indent=None))
+    if "--json-only" in sys.argv:
+        return
+    if "--still" in sys.argv:
+        t = float(arg("--still", 0))
+        Image.fromarray(frame(t)).save(HERE / "work" / f"still_{t:.2f}.png")
+        return
+    if "--strip" in sys.argv:
+        i = sys.argv.index("--strip")
+        t0, t1, d = float(sys.argv[i + 1]), float(sys.argv[i + 2]), Path(sys.argv[i + 3])
+        d.mkdir(parents=True, exist_ok=True)
+        for n in range(round(t0 * RFPS), round(t1 * RFPS)):
+            Image.fromarray(frame(n / RFPS)).save(d / f"f{n:04d}.png")
+        return
+    nframes = round(SCENE_END * RFPS)
+    enc = subprocess.Popen(
+        ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(RFPS),
+         "-i", "-", "-i", str(AUDIO), "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "slow",
+         "-crf", "16", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart",
+         str(OUT)], stdin=subprocess.PIPE)
+    for n in range(nframes):
+        enc.stdin.write(frame(n / RFPS).tobytes())
+    enc.stdin.close()
+    enc.wait()
+    print("frames", nframes, "->", OUT)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,18 @@
+{
+ "board": "projects/thoda-waqt-hi/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S2-15a",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-15a.png",
+   "note": "Reject fix, try 2: her right arm re-posed: elbow bent ~90 deg in the gap between them, forearm diagonal, wrist straight, palm down on his shoulder",
+   "refs": [
+    "projects/thoda-waqt-hi/board/work/S2-15a-handfix1.png",
+    "projects/thoda-waqt-hi/board/work/S2-14c-hand-crop.png"
+   ],
+   "prompt": "Portrait 9:16 vertical film frame (keep it a tall 9:16 portrait), no borders, no text. EDIT image 1. Keep image 1 exactly: the camera and framing, the room, window, rain, curtain and light, the young man completely unchanged (face, hair, expression, tee, arms, hands), and the mother's face, head, hair, braid, saree, body and her LEFT hand in her lap exactly as they are. Change ONLY HER RIGHT ARM AND HAND, which now looks twisted: the forearm drops almost straight down and the wrist bends sharply. Redraw it in a natural, relaxed pose like image 2 (the same two people a moment earlier): her right UPPER ARM goes from her right shoulder down and slightly toward him, close beside her body; her ELBOW is bent at about 90 degrees and sits in the gap between the two of them, at about the height of his chest; her FOREARM rises from the elbow DIAGONALLY up and toward picture left, in one straight line, to his left shoulder; the WRIST is STRAIGHT, in line with the forearm, not bent back, not twisted; the HAND lies flat on top of his left shoulder, PALM DOWN, we see the back of her hand; the four fingers together and softly curved over the top of his shoulder, pointing toward his neck, fingertips near his collar; the THUMB relaxed, lying along the front of his shoulder just below the index finger, pointing toward his neck too; two thin gold bangles resting at her wrist. Her whole arm is clearly joined to her own right shoulder and her blouse sleeve. Exactly five fingers. Nothing else changes. Style exactly as image 1. No text, no numbers, no letters anywhere."
+  }
+ ]
+}

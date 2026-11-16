@@ -1,0 +1,26 @@
+{
+ "jobs": [
+  {
+   "id": "friendA-portrait-1",
+   "aspect": "1:1",
+   "refs": [
+    "projects/thoda-waqt-hi/refs/friend-a-photo-ref.png",
+    "projects/thoda-waqt-hi/board/work/friends/A-photo-face.png",
+    "projects/thoda-waqt-hi/refs/lead-s2-master.png"
+   ],
+   "prompt": "Images 1 and 2 are photos of ONE real young man (image 2 is a close crop of his face). Image 3 shows only the DRAWING STYLE to use (clean anime ink outline, flat cel colour, soft shade tones); do NOT copy image 3's face, hair or eyes. Draw an anime portrait of THIS man from images 1 and 2: head and shoulders, front three-quarter, on a plain light warm-grey background. LIKENESS FIRST: keep his exact face shape, eye shape and spacing, eyelids, brows, nose, lips, ears, hairline and hair, and his skin tone, so a friend would recognise him at once. His features: a full, broad, round-oval face with wide soft cheeks and a broad rounded jaw; a high forehead; dark brown-black hair swept UP and BACK into a tall pompadour quiff with short faded sides; straight fairly thick dark brows, slightly lowered; almond eyes, a little narrow, with heavy upper lids, dark brown; a broad nose with a rounded tip; full lips; ears set close; warm medium-brown skin. Facial hair younger: a short, light, even stubble beard along the jaw and chin (much shorter than the photo) and a moustache that joins it. Only change: make him look about 19 to 20 (smoother skin, slightly softer jaw) and keep the facial hair lighter and shorter as described. Realistic eye size (not big anime eyes), calm face, mouth closed, a small easy smile at most, eyes dry. Plain round-neck tee in a neutral colour. No text, letters or numbers.",
+   "out": "projects/thoda-waqt-hi/board/work/friends/A-portrait-1.png"
+  },
+  {
+   "id": "friendB-portrait-1",
+   "aspect": "1:1",
+   "refs": [
+    "projects/thoda-waqt-hi/refs/friend-b-photo-ref.png",
+    "projects/thoda-waqt-hi/board/work/friends/B-photo-face.png",
+    "projects/thoda-waqt-hi/refs/lead-s2-master.png"
+   ],
+   "prompt": "Images 1 and 2 are photos of ONE real young man (image 2 is a close crop of his face). Image 3 shows only the DRAWING STYLE to use (clean anime ink outline, flat cel colour, soft shade tones); do NOT copy image 3's face, hair or eyes. Draw an anime portrait of THIS man from images 1 and 2: head and shoulders, front three-quarter, on a plain light warm-grey background. LIKENESS FIRST: keep his exact face shape, eye shape and spacing, eyelids, brows, nose, lips, ears, hairline and hair, and his skin tone, so a friend would recognise him at once. His features: an oval face, a little long, with fuller soft lower cheeks and a soft rounded jaw; short dark black hair, slightly wavy, swept BACK and up from a low straight hairline, a little volume on top, short at the sides; thick straight dark brows; eyes slightly narrow and a little hooded, dark brown, calm; a straight nose with a broad soft tip; a neat dark moustache along the upper lip, a small patch of light stubble on the chin, cheeks clean; medium-full lips; warm brown skin. Only change: make him look about 19 to 20 (smoother skin, slightly softer jaw) and keep the facial hair lighter and shorter as described. Realistic eye size (not big anime eyes), calm face, mouth closed, a small easy smile at most, eyes dry. Plain round-neck tee in a neutral colour. No text, letters or numbers.",
+   "out": "projects/thoda-waqt-hi/board/work/friends/B-portrait-1.png"
+  }
+ ]
+}

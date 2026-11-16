@@ -1,0 +1,16 @@
+{
+ "board": "projects/thoda-waqt-hi/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S2-11a-nr2",
+   "refs": [
+    "projects/thoda-waqt-hi/board/work/norain/S2-11a-nr.png"
+   ],
+   "prompt": "Edit image 1. Inside the window, the LOWER half of the panes still shows misty grey rain haze and many white rain drops. Make every pane of the window clear like the upper panes: no haze, no mist, no rain drops, no streaks; behind the glass the same wet green leaves with a few bright glints and, lower down, the distant trees in clear soft early sunlight under a pale clearing sky. Everything else stays EXACTLY as image 1: window frame, grille bars, curtains, room, the young man, light, crop and style.",
+   "out": "projects/thoda-waqt-hi/board/work/norain/S2-11a-nr2.png"
+  }
+ ]
+}

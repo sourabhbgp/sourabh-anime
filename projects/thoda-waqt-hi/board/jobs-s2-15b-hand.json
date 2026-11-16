@@ -1,0 +1,18 @@
+{
+ "board": "projects/thoda-waqt-hi/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S2-15b",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-15b.png",
+   "note": "Reject fix: her right arm and hand as the fixed S2-15a (diagonal forearm, straight wrist, palm down); his face (15b) unchanged",
+   "refs": [
+    "projects/thoda-waqt-hi/board/work/S2-15b-v-handbad.png",
+    "projects/thoda-waqt-hi/board/work/S2-15a-arm-crop.png"
+   ],
+   "prompt": "Portrait 9:16 vertical film frame (keep it a tall 9:16 portrait), no borders, no text. EDIT image 1. Keep image 1 exactly: the camera and framing, the room, window, rain, curtain and light, the young man completely unchanged (his face and its expression exactly as they are: the wet full eyes, red rims, pressed lips, raised chin; his hair, tee, arms, hands; cheeks dry, no tear), and the mother's face, head, hair, braid, saree, body and her LEFT hand in her lap exactly as they are. Change ONLY HER RIGHT ARM AND HAND: draw them EXACTLY as in image 2, which is a crop of the same shot at the same size and position: her right upper arm goes down from her right shoulder close beside her body, the elbow bent low beside her, the FOREARM rises DIAGONALLY up and toward picture left in one straight line to his left shoulder, the WRIST STRAIGHT in line with the forearm, not bent, not twisted; the hand lies flat on top of his left shoulder, PALM DOWN, the back of her hand to us, four fingers together and softly curved over the shoulder toward his neck, the thumb relaxed along the front of his shoulder just below the index finger; two thin gold bangles at her wrist. Her arm clearly joined to her own right shoulder and sleeve. Exactly five fingers. Nothing else changes. Style exactly as image 1. No text, no numbers, no letters anywhere."
+  }
+ ]
+}

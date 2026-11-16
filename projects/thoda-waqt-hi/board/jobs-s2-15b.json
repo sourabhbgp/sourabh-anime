@@ -1,0 +1,18 @@
+{
+ "board": "projects/thoda-waqt-hi/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S2-15b",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-15b.png",
+   "note": "EDIT of S2-15a, fix 1: stronger: eyes clearly fuller and wetter, brows up and together, lips pressed white, jaw clenched; no tear on cheek",
+   "prompt": "Portrait 9:16 vertical film frame (keep it a tall 9:16 portrait), no borders, no text. EDIT image 1. Image 2 is the young man's master, only to keep him the same person (do not copy its pose, expression or background). Keep image 1 exactly: the same camera and framing, the room, window, rain, curtain and light; the mother completely unchanged (face, hair, braid, saree, both hands, her hand on his shoulder); the young man's head position and size, hair and fringe strands, ears, tee, arms and hands exactly as they are. Change ONLY HIS FACE EXPRESSION, and make the change CLEARLY VISIBLE even at small phone size (the previous attempt was too faint): he is a moment from breaking but still holds it in. EYES: clearly glassier and fuller than image 1: a thick bright pool of water along both lower lids that catches the window light as a bright white line, extra wet highlights on both irises, the lower lids and eye rims visibly reddened; the eyes stay open, looking down and ahead, iris fully visible; nothing falls. BROWS: the inner ends of both brows clearly RAISED and drawn together (worried, pained), a small vertical crease between them; outer ends stay level. MOUTH: lips pressed hard together into a thin tight line, slightly paler from the pressure, both corners pulled down, the chin pushed up and slightly bunched below the lower lip. JAW AND THROAT: the jaw clenched, a visible ink line of the jaw muscle bulging just in front of and below each ear; the throat tight mid-swallow, the Adam's apple raised with a small shadow. His cheeks stay completely DRY: no tear, no drop, no wet streak and no shine on the cheeks anywhere. Gold eye stays picture LEFT, brown eye picture right, never mirrored. Nothing else changes. Style exactly as image 1. No text, no numbers, no letters anywhere.",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S2-15a.png",
+    "projects/thoda-waqt-hi/refs/lead-s2-master.png"
+   ]
+  }
+ ]
+}

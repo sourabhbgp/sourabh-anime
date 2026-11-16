@@ -1,0 +1,18 @@
+{
+ "board": "projects/thoda-waqt-hi/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S2-16a-nr",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S2-16a.png",
+    "projects/thoda-waqt-hi/board/work/norain/S2-14a-nr.png"
+   ],
+   "prompt": "Edit image 1. Change ONLY what is seen outside, through the window glass: the rain has stopped. Remove all falling rain, rain streaks, rain sheets and grey downpour haze. The outside view must match image 2 (the same window seen from a little further back): the same wet, glistening trees and leaves, the same pale clearing early-morning sky with a few thin clouds, the same soft low warm early sun. At most a few small still drops resting on the glass, no streaks. Everything else stays EXACTLY as image 1: same crop, people, faces, hair, hands, clothes, room, curtain, window frame and grille bars, light and style.",
+   "out": "projects/thoda-waqt-hi/board/work/norain/S2-16a-nr.png",
+   "note": "no rain window master for camera S2-16"
+  }
+ ]
+}
