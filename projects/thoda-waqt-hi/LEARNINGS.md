@@ -119,3 +119,19 @@ Resume file: `HANDOFF-2026-11-16.md`. Everything below is also in memory or a sk
 ## Orchestration
 - Close every agent the moment it reports. Do not let a drawer run a whole set before he sees one or two.
 - Keep me (the orchestrator) as a relay with briefs on disk; my context filled by night: pause with a handoff.
+
+# Session 2026-11-16/17 (night): Scenes 1 and 2 finished, Scene 3 to step 2
+
+Resume file: `HANDOFF-2026-11-17.md`. Everything below is also in memory or a skill.
+- Scene 1 finish: lip sync on ONE plate (a second plate moving the jaw read unstable); the angle change hidden inside a
+  blink; hold 1.75 s on the hands grip (time taken from the face shot); silent crying face = one mouth open-close + one
+  slow tear; voices placed by screen direction and distance; AniSora (Modal, first = last frame, masked) for her hair and
+  skirt; the match cut into Scene 2 = slow push into his hair, cut at the same framing, gentle zoom out, music fade 3 s.
+- Scene 2: rain stopped in the morning (sound AND window); one constant outside view (build-time window layer);
+  near-duplicate frames dropped (S2-15, S2-16d/e, S2-14c "he slides"); door swing as hard swaps with one face; AniSora
+  shoulders for the held-in sobs; Codex in-betweens mostly failed QA (faces/hair redrawn): clean cuts and blinks first.
+  Blinks: 10 idle blinks were too many; only to hide picture changes.
+- Scene 3: real-photo friends drawn in the lead's anime style (likeness first was "too realistic"); outfits by visual
+  options; sequence cells can carry physics errors into every frame (legs in the bench): check them; fresh session after
+  repeated failure; staging variety (2 variations per sequence); flashback/memory line removed (he prefers rain + face).
+- Music: Edits for licensed tracks at the very end (agents cannot hear them); Simple Duet (CC BY) from Scene 3 on.

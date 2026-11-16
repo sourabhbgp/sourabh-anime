@@ -56,6 +56,8 @@ RFPS = int(arg("--fps", 24))
 FR = 1 / 24                      # timing unit: joins and swaps are written in 24 fps frames
 AUDIO = PROJ / "audio/S3/S3-FINAL-music.wav"   # v3/v4: with the music (Simple Duet)
 OUT = HERE / ("S3-slideshow-v4.mp4" if RFPS == 24 else f"S3-slideshow-v4-{RFPS}fps.mp4")
+if "--out" in sys.argv:
+    OUT = HERE / sys.argv[sys.argv.index("--out") + 1]
 tj = json.load(open(PROJ / "audio/S3/timing.json"))
 BEAT = tj["beats"]
 DIS = tj["dissolves"]
@@ -197,19 +199,11 @@ def glow_k(t):
 
 sys.path.insert(0, str(HERE))
 import layers_s3 as LAYERS   # noqa: E402
-try:                          # the FACES patch (anim/S3/faces/patch.py): face_plate(name, t) -> PIL image or None
-    from faces import patch as FACES   # noqa: E402
-except Exception:
-    FACES = None
 NO_LAYERS = "--no-layers" in sys.argv
 
 
 def render_plate(name, box, t=None):
     im, ox, oy, bw, bh = plate(name)
-    if t is not None and FACES is not None:
-        fp = FACES.face_plate(name, t)
-        if fp is not None:
-            im = fp
     if t is not None and not NO_LAYERS:
         arr = LAYERS.apply(name, t, np.asarray(im, np.float32))
         im = Image.fromarray(np.clip(arr + 0.5, 0, 255).astype(np.uint8))
@@ -498,6 +492,16 @@ def join():
     RFPS = 24
     encode(frames(), n_all, ["-i", str(wav)], HERE / "S2S3-join.mp4")
     wav.unlink()
+
+
+# the FACES patch (anim/S3/faces/README.md): wraps plate() and render_shot(); paints his face on the PLATE (lip flap
+# on S3-01b, blinks inside the same-face changes, the S3-10 tear) before the layers and the camera crop. SLOW_03C off.
+NO_FACES = "--no-faces" in sys.argv
+if not NO_FACES:
+    sys.path.insert(0, str(HERE / "faces"))
+    import s3_faces   # noqa: E402
+    assert not s3_faces.SLOW_03C, "SLOW_03C must stay off (Sourabh)"
+    s3_faces.install(globals())
 
 
 def main():

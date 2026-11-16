@@ -1,0 +1,223 @@
+{
+ "fits": {
+  "S3-03-him-half": {
+   "err": 3.22,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S3-03-him-closed": {
+   "err": 2.91,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S3-03-him-outside_mask_p95": 10.4,
+  "S3-03c-him-half": {
+   "err": 2.49,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S3-03c-him-closed": {
+   "err": 3.11,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S3-03c-him-outside_mask_p95": 8.8,
+  "S3-07a-him-half": {
+   "err": 3.38,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S3-07a-him-closed": {
+   "err": 3.02,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S3-07a-him-outside_mask_p95": 11.1,
+  "S3-07b-him-half": {
+   "err": 3.59,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S3-07b-him-closed": {
+   "err": 2.85,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S3-07b-him-outside_mask_p95": 10.9,
+  "S3-08a-him-half": {
+   "err": 2.52,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S3-08a-him-closed": {
+   "err": 3.08,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S3-08a-him-outside_mask_p95": 8.8,
+  "S3-08b-him-half": {
+   "err": 3.61,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S3-08b-him-closed": {
+   "err": 2.99,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S3-08b-him-outside_mask_p95": 10.2,
+  "S3-10-him-half": {
+   "err": 1.89,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S3-10-him-closed": {
+   "err": 2.08,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S3-10-him-outside_mask_p95": 8.1
+ },
+ "eyes": {
+  "S3-03|him": [
+   [
+    7,
+    50,
+    57,
+    71
+   ],
+   [
+    96,
+    50,
+    134,
+    71
+   ]
+  ],
+  "S3-03c|him": [
+   [
+    13,
+    149,
+    162,
+    206
+   ],
+   [
+    272,
+    129,
+    425,
+    206
+   ]
+  ],
+  "S3-07a|him": [
+   [
+    30,
+    80,
+    67,
+    100
+   ],
+   [
+    92,
+    66,
+    131,
+    88
+   ]
+  ],
+  "S3-07b|him": [
+   [
+    35,
+    73,
+    76,
+    101
+   ],
+   [
+    102,
+    56,
+    138,
+    80
+   ]
+  ],
+  "S3-08a|him": [
+   [
+    31,
+    43,
+    78,
+    76
+   ],
+   [
+    99,
+    30,
+    133,
+    68
+   ]
+  ],
+  "S3-08b|him": [
+   [
+    32,
+    55,
+    77,
+    79
+   ],
+   [
+    104,
+    43,
+    133,
+    67
+   ]
+  ],
+  "S3-10|him": [
+   [
+    14,
+    97,
+    171,
+    201
+   ],
+   [
+    302,
+    212,
+    464,
+    294
+   ]
+  ]
+ }
+}

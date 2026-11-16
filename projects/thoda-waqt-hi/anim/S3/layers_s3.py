@@ -247,5 +247,6 @@ def apply(name, t, arr):
             g = drift_field(52, t, size, scale=1.6, vel=(0.1, 2.6), blur=1.2)
             arr = arr * (1 + 0.09 * grow * (0.7 * f + 0.3 * g) * lit)[..., None]
             return window_rain(arr, t, (31.5, 21.0, 66.5, 39.5), T0)
-        return arr * (1 + 0.07 * grow * f * lit)[..., None]   # on him (S3-10, 11): only the large slow field
+        big = drift_field(53, t, size, scale=6.5, vel=(0.0, 3.0), blur=1.4)   # on him: large, soft blobs only
+        return arr * (1 + 0.07 * grow * big * lit)[..., None]
     return arr
