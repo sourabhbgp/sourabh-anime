@@ -69,3 +69,8 @@ Scene 2 the same way.
 - In-betweening "thirds": `docs/research/inbetween-thirds-2026-11-16.md`; used in the animation step (timing chart per
   move: knees giving, hand lift, hand fall).
 - Camera and body lessons of this scene: `reel-direction` skill, section "Camera and body lessons from Thoda Waqt".
+
+## Open audio decisions (2026-11-16)
+
+- The stunned rain muffle after "Ab mann badal gaya" (about 2.5 s): Sourabh heard it as a dropout on audio alone.
+  Kept as built; he judges it over the picture in the animation step (keep, soften or remove).

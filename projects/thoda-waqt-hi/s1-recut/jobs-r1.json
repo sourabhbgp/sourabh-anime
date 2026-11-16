@@ -1,0 +1,14 @@
+{"board": "projects/thoda-waqt-hi/s1-recut",
+ "defaults": {"aspect": "9:16"},
+ "jobs": [
+  {"id": "S1-03a-raw",
+   "out": "projects/thoda-waqt-hi/s1-recut/work/S1-03a-raw.png",
+   "refs": ["projects/thoda-waqt-hi/board/frames/S1-03c.png"],
+   "note": "eyes only edit of S1-03c: before the blow",
+   "prompt": "Edit image 1. This is an in-place edit: keep the whole picture identical, pixel for pixel in intent: same framing and size, same head position and tilt, every wet hair strand, face shape, nose, jaw, closed lips, neck, shoulders, the soaked navy tee with mustard trim, the gate, porch lamp, lane, light and every water drop. Do not move, zoom, crop or mirror anything. Change ONLY his eyes and eyebrows, to the moment just BEFORE the bad news lands: eyebrows almost level and calm, only the inner ends lifted very slightly, no pinch, no crease between the brows. Eyes open at a normal height, upper lids neither heavy nor wide, irises fully visible, gaze fixed on her exactly where it points now (to picture right). Eyes clear and dry: one small normal catchlight each, NO glassy wet shine, no brimming water on the lower lids, no tears. Keep the eye colours exactly: the eye on picture LEFT is gold-yellow, the eye on picture RIGHT is brown. Lips stay closed as now. Same anime art style, same line weight and colours."},
+  {"id": "S1-03hc-raw",
+   "out": "projects/thoda-waqt-hi/s1-recut/work/S1-03hc-raw.png",
+   "refs": ["projects/thoda-waqt-hi/board/frames/S1-03hb.png"],
+   "note": "her shrug edit of S1-03hb",
+   "prompt": "Edit image 1. This is an in-place edit: keep the whole picture identical in intent: same camera, framing and size, the same wet road, reflections, leaves, lane, fence, pole and house, the same light. His arm and hand on the left stay EXACTLY as they are (same pose, same fingers, same position), and his body edge on the far left too. Do not move, zoom, crop or mirror anything. Change ONLY the woman, from behind: she gives one small shrug. Both her shoulders are lifted a little (a few centimetres) and her denim jacket rides up slightly with them, the jacket hem a little higher above the floral skirt. Her right hand still holds the umbrella shaft at the top of the picture, and the shaft is tipped a few degrees so its top leans toward picture left (toward him). A short line of a few extra water drops shaken off her umbrella falls through the air just in front of and across his lifted fingertips. Her face is never shown: the top edge of the picture still cuts her at the collar and hair as now. Her skirt, legs and brown ankle boots stay where they are. Same anime art style and colours."}
+ ]}

@@ -1,0 +1,31 @@
+{
+ "title": "Thoda Waqt S1 re-cut: new frames",
+ "fps": 24,
+ "note": "New frames for the 6-shot re-cut (anim/S1/RECUT-PLAN.md, approved by Sourabh 2026-11-16). Characters and places are the approved refs in ../board (S0-*). Never mirror a drawing (it swaps his eye colours). Rain is a later layer: frames show wetness only. Version B (director's 6-shot cut) discarded by Sourabh 2026-11-16; only version A's end face remains.",
+ "cuts": [
+  {
+   "id": "R-FALL2",
+   "secs": 0.3,
+   "shot": "Version A: ONE extra frame in the existing low wide (S1-07) so the fall flows into the existing top view (S1-07t)",
+   "action": "Mid-drop: his knees halfway to the road. Then a cut on the action into the top view, landing on the splash.",
+   "panels": [
+    {
+     "img": "frames/S1-07c.png",
+     "note": "EDIT of ../board/frames/S1-07b.png (same plate, same camera, same light; change ONLY him): mid-drop, his legs giving way: knees bent deep and dropping, about halfway between S1-07b and the road, hips low, torso pitched a little forward, head hanging, arms loose and coming forward; flip-flops still on the road. Everything else pixel-identical in intent."
+    }
+   ]
+  },
+  {
+   "id": "R-END",
+   "secs": 1.0,
+   "shot": "Version A ending: the final close-up of his bowed head (match frame)",
+   "action": "Heavier expression: he is about to cry. Eyes stay hidden under the hair; only the mouth and chin show it.",
+   "panels": [
+    {
+     "img": "frames/S1-08c2.png",
+     "note": "EDIT of ../board/frames/S1-08c.png (the approved final close-up, the match frame for Scene 2): change ONLY the visible lower face: lips pressed tight and pulled down at the corners, the lower lip trembling slightly pushed up, chin crumpled (the dimpled chin of someone holding back a sob), a faint wet line on the cheek below the hair (a tear, not rain). Eyes stay fully hidden under the wet hair. Head, hair, framing, light, shirt, background IDENTICAL (head locked, features only), so the Scene 2 match cut still works."
+    }
+   ]
+  }
+ ]
+}

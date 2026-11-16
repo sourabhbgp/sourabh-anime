@@ -1,0 +1,239 @@
+{
+ "scene": "Thoda Waqt S1",
+ "version": "B (director's 6 shots, rough)",
+ "fps": 24,
+ "scene_end": 36.67,
+ "note": "Shot times are join centres; each join is a dissolve of its own length (join_in_s). Built by build_slideshow_vB.py from RECUT-PLAN.md.",
+ "shots": [
+  {
+   "shot": 1,
+   "ids": [
+    "S1-01"
+   ],
+   "start": 0.0,
+   "end": 3.0,
+   "length": 3.0,
+   "join_in_s": null,
+   "join_out_s": 0.5,
+   "plates": [
+    "S1-01"
+   ],
+   "dissolves": [],
+   "note": "Two-shot from behind her, her line 0.35 to 2.38. One slow push 1.00 to 1.08 toward him (left third). Dissolve 0.5 s at 3.00."
+  },
+  {
+   "shot": 2,
+   "ids": [
+    "S1-03a",
+    "S1-03c",
+    "S1-03d"
+   ],
+   "start": 3.0,
+   "end": 10.4,
+   "length": 7.4,
+   "join_in_s": 0.5,
+   "join_out_s": 0.4,
+   "plates": [
+    "S1-03a",
+    "S1-03c",
+    "S1-03d"
+   ],
+   "dissolves": [
+    {
+     "from": "S1-03a",
+     "to": "S1-03c",
+     "start": 4.3,
+     "frames": 12
+    },
+    {
+     "from": "S1-03c",
+     "to": "S1-03d",
+     "start": 8.7,
+     "frames": 12
+    }
+   ],
+   "note": "His face, frozen. 'Bhool jao mujhe' 3.87 to 4.98 lands on S1-03a (NEW, eyes only); a to c on 'mujhe' 4.30 to 4.80 (12 fr, only the eyes change). His line 6.71 to 10.14 on c; c to d at 8.70 (12 fr) for the line's end, as v2. One slow push 1.00 to 1.14 over the whole shot. Dissolve 0.4 s at 10.40."
+  },
+  {
+   "shot": 3,
+   "ids": [
+    "S1-03ha",
+    "S1-03hb",
+    "S1-03hc"
+   ],
+   "start": 10.4,
+   "end": 13.05,
+   "length": 2.65,
+   "join_in_s": 0.4,
+   "join_out_s": 0.33,
+   "plates": [
+    "S1-03ha",
+    "S1-03hb",
+    "S1-03hc",
+    "S1-03hb"
+   ],
+   "dissolves": [
+    {
+     "from": "S1-03ha",
+     "to": "S1-03hb",
+     "start": 10.7,
+     "frames": 12
+    },
+    {
+     "from": "S1-03hb",
+     "to": "S1-03hc",
+     "start": 11.937,
+     "frames": 5
+    },
+    {
+     "from": "S1-03hc",
+     "to": "S1-03hb",
+     "start": 12.145,
+     "frames": 7
+    }
+   ],
+   "note": "From behind his hand. No answer: the hand lifts toward her sleeve 10.70 to 11.20 (ha to hb, 12 fr) and stays. 'Kaha tha to?' 11.42 to 12.30. Her shrug on 'to?': hb to hc (NEW) in 5 fr around 12.02, back in 7 fr. Push 1.00 to 1.05 toward the gap between his fingers and her. Dissolve 0.33 s at 13.05."
+  },
+  {
+   "shot": 4,
+   "ids": [
+    "S1-04ea",
+    "S1-04en"
+   ],
+   "start": 13.05,
+   "end": 17.12,
+   "length": 4.07,
+   "join_in_s": 0.33,
+   "join_out_s": 0.6,
+   "plates": [
+    "S1-04ea",
+    "S1-04en"
+   ],
+   "dissolves": [
+    {
+     "from": "S1-04ea",
+     "to": "S1-04en",
+     "start": 14.5,
+     "frames": 14
+    }
+   ],
+   "note": "Only his eyes. 'Ab mann badal gaya' 13.22 to 14.45; the light leaves them at 14.50 (ea to en, 14 fr); then 2.6 s of nothing. Push 1.00 to 1.06. Dissolve 0.6 s at 17.12 into what they see."
+  },
+  {
+   "shot": 5,
+   "ids": [
+    "S1-05pa",
+    "S1-05pb",
+    "S1-05pc"
+   ],
+   "start": 17.12,
+   "end": 22.0,
+   "length": 4.88,
+   "join_in_s": 0.6,
+   "join_out_s": 0.6,
+   "plates": [
+    "S1-05pa",
+    "S1-05pb",
+    "S1-05pc"
+   ],
+   "dissolves": [
+    {
+     "from": "S1-05pa",
+     "to": "S1-05pb",
+     "start": 18.6,
+     "frames": 18
+    },
+    {
+     "from": "S1-05pb",
+     "to": "S1-05pc",
+     "start": 21.112,
+     "frames": 14
+    }
+   ],
+   "note": "From behind the same hand: she walks away down the lane. pa to pb (she further, the hand starts to sink) 18.60 (18 fr); pb to pc (the dark takes her, fingers close on nothing) 21.11 to 21.70 (14 fr). Push 1.00 to 1.08 down the lane. Dissolve 0.6 s at 22.00."
+  },
+  {
+   "shot": 6,
+   "ids": [
+    "S1-09a..f (sheet)",
+    "S1-08a",
+    "S1-08b"
+   ],
+   "start": 22.0,
+   "end": 36.67,
+   "length": 14.67,
+   "join_in_s": 0.6,
+   "join_out_s": null,
+   "plates": [
+    "sheet-a",
+    "sheet-b",
+    "sheet-c",
+    "sheet-d",
+    "sheet-e",
+    "sheet-f",
+    "S1-08a",
+    "S1-08b"
+   ],
+   "dissolves": [
+    {
+     "from": "sheet-a",
+     "to": "sheet-b",
+     "start": 22.9,
+     "frames": 19
+    },
+    {
+     "from": "sheet-b",
+     "to": "sheet-c",
+     "start": 24.0,
+     "frames": 6
+    },
+    {
+     "from": "sheet-c",
+     "to": "sheet-d",
+     "start": 24.3,
+     "frames": 4
+    },
+    {
+     "from": "sheet-d",
+     "to": "sheet-e",
+     "start": 24.5,
+     "frames": 2
+    },
+    {
+     "from": "sheet-e",
+     "to": "sheet-f",
+     "start": 24.62,
+     "frames": 21
+    },
+    {
+     "from": "sheet-f",
+     "to": "S1-08a",
+     "start": 27.7,
+     "frames": 20
+    },
+    {
+     "from": "S1-08a",
+     "to": "S1-08b",
+     "start": 31.0,
+     "frames": 16
+    }
+   ],
+   "note": "The collapse as one camera, one eased push 0.85 to 1.25 (S1-08a units) from 22.00 to 36.17, then still. ROUGH: a to f are crops of the sequence sheet (same window in every panel), upscaled about 4.5x, so soft. a stands (22.0), head sinks 22.9 to 23.7, knees give 24.17, land on the splash 24.57, sits back to 25.5. Sheet f dissolves into the approved S1-08a 27.70 to 28.53 (head matched). Tear lands 30.37 (later layer). Grip: S1-08a to S1-08b 31.00 (16 fr; stands in for S1-09g, a closer drawing, so a small size step), 08b then pushes 1.00 to 1.08 to 36.17 and holds (stands in for S1-09h). S1-08c not used."
+  }
+ ],
+ "shot6_camera": {
+  "units": "S1-08a scale",
+  "start": 0.85,
+  "end": 1.25,
+  "t0": 22.0,
+  "t1": 36.17,
+  "sheet_to_08a": [
+   27.7,
+   20
+  ],
+  "grip_08b": [
+   31.0,
+   16
+  ]
+ }
+}

@@ -1,0 +1,803 @@
+{
+ "scene": "Thoda Waqt S1",
+ "fps": 24,
+ "audio": "audio/S1/S1-FINAL-snehithane.wav",
+ "scene_end": 36.67,
+ "note": "Cut starts from audio/S1/timing.json (final mix). Boxes are percent x, y, w, h of the 9:16 plate. Built by build_slideshow.py.",
+ "cuts": [
+  {
+   "id": "S1-00w",
+   "start": 0.0,
+   "length": 2.0,
+   "board_secs": 2.0,
+   "shortened_by": 0.0,
+   "plates": [
+    "frames/S1-00w.png"
+   ],
+   "camera": {
+    "from_box": [
+     0,
+     0,
+     100,
+     100
+    ],
+    "to_box": [
+     1.92,
+     1.92,
+     96.15,
+     96.15
+    ],
+    "ease": "inout",
+    "fraction_of_board_move": 1.0
+   },
+   "dissolves": [],
+   "note": "Same length. Very slow push 1.00 to 1.04 (camera note). Her first line starts at 0.35.",
+   "flags": []
+  },
+  {
+   "id": "S1-01",
+   "start": 2.0,
+   "length": 1.087,
+   "board_secs": 2.4,
+   "shortened_by": 1.313,
+   "plates": [
+    "frames/S1-01.png"
+   ],
+   "camera": {
+    "from_box": [
+     0,
+     0,
+     100,
+     100
+    ],
+    "to_box": [
+     1.31,
+     1.31,
+     95.88,
+     95.88
+    ],
+    "ease": "inout",
+    "fraction_of_board_move": 0.453
+   },
+   "dissolves": [],
+   "note": "Her line 1 runs on over it; cut moved to the hand-tightens beat 3.087. Push goes only part way (about 1.00 to 1.045, same speed as the board). Her shoulder parallax needs layers: later.",
+   "flags": []
+  },
+  {
+   "id": "S1-01f",
+   "start": 3.087,
+   "length": 0.698,
+   "board_secs": 1.6,
+   "shortened_by": 0.902,
+   "plates": [
+    "frames/S1-01ia.png",
+    "frames/S1-01ib.png"
+   ],
+   "camera": {
+    "from_box": [
+     0,
+     0,
+     100,
+     100
+    ],
+    "to_box": [
+     1.04,
+     1.04,
+     97.92,
+     97.92
+    ],
+    "ease": "inout",
+    "fraction_of_board_move": 0.436
+   },
+   "dissolves": [
+    {
+     "from": "S1-01ia",
+     "to": "S1-01ib",
+     "start": 3.287,
+     "length": 0.2,
+     "kind": "crossfade"
+    }
+   ],
+   "note": "Her hand on the umbrella; ia to ib (fingers tighten) at 0.20 s, 6 frames (the board gives no time; its motion line still describes the old feet shot).",
+   "flags": [
+    "DROP CANDIDATE (0.70 s)"
+   ]
+  },
+  {
+   "id": "S1-02",
+   "start": 3.785,
+   "length": 2.71,
+   "board_secs": 4.4,
+   "shortened_by": 1.69,
+   "plates": [
+    "frames/S1-02a.png",
+    "frames/S1-02b.png",
+    "frames/S1-02c.png"
+   ],
+   "camera": {
+    "from_box": [
+     0,
+     0,
+     100,
+     100
+    ],
+    "to_box": [
+     2.28,
+     2.4,
+     92.42,
+     92.42
+    ],
+    "ease": "inout",
+    "fraction_of_board_move": 0.616
+   },
+   "dissolves": [
+    {
+     "from": "S1-02a",
+     "to": "S1-02b",
+     "start": 4.4,
+     "length": 0.333,
+     "kind": "crossfade"
+    },
+    {
+     "from": "S1-02b",
+     "to": "S1-02c",
+     "start": 5.756,
+     "length": 0.333,
+     "kind": "crossfade"
+    }
+   ],
+   "note": "'Bhool jao mujhe' at 3.87; a to b on 'mujhe' (4.40); b to c proportional (board 3.2 s) at 5.76, before his breath and line. Pause before his line shortened by the audio.",
+   "flags": []
+  },
+  {
+   "id": "S1-03c",
+   "start": 6.495,
+   "length": 3.804,
+   "board_secs": 5.0,
+   "shortened_by": 1.196,
+   "plates": [
+    "frames/S1-03c.png",
+    "frames/S1-03d.png"
+   ],
+   "camera": {
+    "from_box": [
+     0,
+     0,
+     100,
+     100
+    ],
+    "to_box": [
+     2.66,
+     2.43,
+     91.86,
+     91.86
+    ],
+    "ease": "inout",
+    "fraction_of_board_move": 0.761
+   },
+   "dissolves": [
+    {
+     "from": "S1-03c",
+     "to": "S1-03d",
+     "start": 9.62,
+     "length": 0.333,
+     "kind": "crossfade"
+    }
+   ],
+   "note": "His line 6.71 to about 9.6. c to d starts as 'jaogi' ends (9.62) instead of 4.1 s in, so d holds only about 0.35 s. The board's after-line wait is gone with the shortened gap.",
+   "flags": []
+  },
+  {
+   "id": "S1-03f",
+   "start": 10.299,
+   "length": 0.313,
+   "board_secs": 1.2,
+   "shortened_by": 0.887,
+   "plates": [
+    "frames/S1-01f.png",
+    "frames/S1-03fb.png"
+   ],
+   "camera": {
+    "from_box": [
+     0,
+     0,
+     100,
+     100
+    ],
+    "to_box": [
+     0.38,
+     0.38,
+     99.24,
+     99.24
+    ],
+    "ease": "inout",
+    "fraction_of_board_move": 0.261
+   },
+   "dissolves": [
+    {
+     "from": "S1-01f",
+     "to": "S1-03fb",
+     "start": 10.379,
+     "length": 0.133,
+     "kind": "crossfade"
+    }
+   ],
+   "note": "Feet, his half step: a 0.08 s then b. Only 0.31 s left between his line and her answer.",
+   "flags": [
+    "DROP CANDIDATE (0.31 s)"
+   ]
+  },
+  {
+   "id": "S1-03h",
+   "start": 10.612,
+   "length": 0.73,
+   "board_secs": 2.8,
+   "shortened_by": 2.07,
+   "plates": [
+    "frames/S1-03ha.png",
+    "frames/S1-03hb.png"
+   ],
+   "camera": {
+    "from_box": [
+     0,
+     0,
+     100,
+     100
+    ],
+    "to_box": [
+     0.55,
+     0.94,
+     98.51,
+     98.51
+    ],
+    "ease": "inout",
+    "fraction_of_board_move": 0.261
+   },
+   "dissolves": [
+    {
+     "from": "S1-03ha",
+     "to": "S1-03hb",
+     "start": 10.712,
+     "length": 0.267,
+     "kind": "crossfade"
+    }
+   ],
+   "note": "The reach: hand lifts at 0.10 s; the board's 1.9 s wait is now about 0.35 s (gap 9.9 to 11.4 cut to 1.5 s by him).",
+   "flags": [
+    "NEAR DROP (0.73 s)"
+   ]
+  },
+  {
+   "id": "S1-04s",
+   "start": 11.342,
+   "length": 1.778,
+   "board_secs": 2.0,
+   "shortened_by": 0.222,
+   "plates": [
+    "frames/S1-04sa.png",
+    "frames/S1-04sb.png",
+    "frames/S1-04sc.png"
+   ],
+   "camera": {
+    "from_box": [
+     0,
+     0,
+     100,
+     100
+    ],
+    "to_box": [
+     1.51,
+     1.6,
+     94.93,
+     94.93
+    ],
+    "ease": "inout",
+    "fraction_of_board_move": 0.889
+   },
+   "dissolves": [
+    {
+     "from": "S1-04sa",
+     "to": "S1-04sb",
+     "start": 11.92,
+     "length": 0.2,
+     "kind": "crossfade"
+    },
+    {
+     "from": "S1-04sb",
+     "to": "S1-04sc",
+     "start": 12.587,
+     "length": 0.267,
+     "kind": "crossfade"
+    }
+   ],
+   "note": "'Kaha tha to?' from 11.42; a to b centred on the shrug beat 12.02; b to c proportional at 12.59.",
+   "flags": []
+  },
+  {
+   "id": "S1-04e",
+   "start": 13.12,
+   "length": 4.0,
+   "board_secs": 4.0,
+   "shortened_by": -0.0,
+   "plates": [
+    "frames/S1-04ea.png",
+    "frames/S1-04en.png"
+   ],
+   "camera": {
+    "from_box": [
+     0,
+     0,
+     100,
+     100
+    ],
+    "to_box": [
+     3.7,
+     3.7,
+     92.6,
+     92.6
+    ],
+    "ease": "stunned",
+    "fraction_of_board_move": 1.0
+   },
+   "dissolves": [
+    {
+     "from": "S1-04ea",
+     "to": "S1-04en",
+     "start": 14.52,
+     "length": 0.4,
+     "kind": "crossfade"
+    }
+   ],
+   "note": "Same length. Cut 0.10 s before 'Ab' (13.22). Push 1.00 to 1.06 by 1.4 s ('gaya' ends 14.45), a to b at 1.4 s, then the push eases to a stop at 1.08. Hard cut out on her exit 17.12.",
+   "flags": []
+  },
+  {
+   "id": "S1-05t",
+   "start": 17.12,
+   "length": 1.8,
+   "board_secs": 1.8,
+   "shortened_by": -0.0,
+   "plates": [
+    "frames/S1-05ta.png",
+    "frames/S1-05tb.png"
+   ],
+   "camera": {
+    "from_box": [
+     5.9,
+     5.9,
+     87.0,
+     87.0
+    ],
+    "to_box": [
+     6.9,
+     6.9,
+     84.7,
+     84.7
+    ],
+    "ease": "inout",
+    "fraction_of_board_move": 1.0
+   },
+   "dissolves": [
+    {
+     "from": "S1-05ta",
+     "to": "S1-05tb",
+     "start": 17.92,
+     "length": 0.5,
+     "kind": "crossfade"
+    }
+   ],
+   "note": "Same length, hard cut in on her exit 17.12. Push 1.15 to 1.18. The umbrella's slide is a cut-out layer job (later); here a to b is a 0.5 s dissolve at 0.8 s.",
+   "flags": []
+  },
+  {
+   "id": "S1-05j",
+   "start": 18.92,
+   "length": 1.1,
+   "board_secs": 1.1,
+   "shortened_by": 0.0,
+   "plates": [
+    "frames/S1-05ja.png",
+    "frames/S1-05jb.png"
+   ],
+   "camera": {
+    "from_box": [
+     0,
+     0,
+     100,
+     100
+    ],
+    "to_box": [
+     1.5,
+     1.7,
+     97.1,
+     97.1
+    ],
+    "ease": "inout",
+    "fraction_of_board_move": 1.0
+   },
+   "dissolves": [
+    {
+     "from": "S1-05ja",
+     "to": "S1-05jb",
+     "start": 19.27,
+     "length": 0.0,
+     "kind": "hard swap"
+    }
+   ],
+   "note": "Same length. Hard swap a to b on the puddle step 19.27.",
+   "flags": []
+  },
+  {
+   "id": "S1-05p",
+   "start": 20.02,
+   "length": 1.809,
+   "board_secs": 2.3,
+   "shortened_by": 0.491,
+   "plates": [
+    "frames/S1-05pa.png",
+    "frames/S1-05pb.png",
+    "frames/S1-05pc.png"
+   ],
+   "camera": {
+    "from_box": [
+     0,
+     0,
+     100,
+     100
+    ],
+    "to_box": [
+     3.62,
+     2.2,
+     94.18,
+     94.18
+    ],
+    "ease": "inout",
+    "fraction_of_board_move": 0.787
+   },
+   "dissolves": [
+    {
+     "from": "S1-05pa",
+     "to": "S1-05pb",
+     "start": 20.492,
+     "length": 0.333,
+     "kind": "crossfade"
+    },
+    {
+     "from": "S1-05pb",
+     "to": "S1-05pc",
+     "start": 21.12,
+     "length": 0.4,
+     "kind": "crossfade"
+    }
+   ],
+   "note": "Starts on 'colder' 20.02. a to b proportional (20.49); b to c centred on 'her gone' 21.32 so the hand-closed plate gets about 0.3 s alone.",
+   "flags": []
+  },
+  {
+   "id": "S1-06",
+   "start": 21.829,
+   "length": 0.815,
+   "board_secs": 1.6,
+   "shortened_by": 0.785,
+   "plates": [
+    "frames/S1-06a.png",
+    "frames/S1-06b.png"
+   ],
+   "camera": {
+    "from_box": [
+     0,
+     0,
+     100,
+     100
+    ],
+    "to_box": [
+     1.22,
+     1.22,
+     96.69,
+     96.69
+    ],
+    "ease": "inout",
+    "fraction_of_board_move": 0.509
+   },
+   "dissolves": [
+    {
+     "from": "S1-06a",
+     "to": "S1-06b",
+     "start": 22.287,
+     "length": 0.333,
+     "kind": "crossfade"
+    }
+   ],
+   "note": "Halved by the cut gap (her gone to his knees: 2.85 s). Gaze drops (b) at 0.46 s.",
+   "flags": []
+  },
+  {
+   "id": "S1-06w",
+   "start": 22.644,
+   "length": 0.814,
+   "board_secs": 1.6,
+   "shortened_by": 0.786,
+   "plates": [
+    "frames/S1-06w.png"
+   ],
+   "camera": {
+    "from_box": [
+     0,
+     0,
+     100,
+     100
+    ],
+    "to_box": [
+     0.0,
+     0.0,
+     100.0,
+     100.0
+    ],
+    "ease": "inout",
+    "fraction_of_board_move": 1.0
+   },
+   "dissolves": [],
+   "note": "Halved by the same gap. Held still (board).",
+   "flags": []
+  },
+  {
+   "id": "S1-07",
+   "start": 23.458,
+   "length": 1.112,
+   "board_secs": 1.8,
+   "shortened_by": 0.688,
+   "plates": [
+    "frames/S1-07a.png",
+    "frames/S1-07b.png"
+   ],
+   "camera": {
+    "from_box": [
+     0,
+     0,
+     100,
+     100
+    ],
+    "to_box": [
+     1.05,
+     1.54,
+     96.48,
+     96.48
+    ],
+    "ease": "in",
+    "fraction_of_board_move": 0.618
+   },
+   "dissolves": [
+    {
+     "from": "S1-07a",
+     "to": "S1-07b",
+     "start": 24.17,
+     "length": 0.4,
+     "kind": "crossfade"
+    }
+   ],
+   "note": "Hold on a, b (knees give) from the knees-give beat 24.17, fully in at the impact cut. Creeping push, faster at the end (part way, board speed).",
+   "flags": []
+  },
+  {
+   "id": "S1-07i1",
+   "start": 24.57,
+   "length": 0.8,
+   "board_secs": 0.8,
+   "shortened_by": -0.0,
+   "plates": [
+    "frames/S1-07i1.png"
+   ],
+   "camera": {
+    "from_box": [
+     0,
+     0,
+     100,
+     100
+    ],
+    "to_box": [
+     1.3,
+     1.5,
+     97.1,
+     97.1
+    ],
+    "ease": "inout",
+    "fraction_of_board_move": 1.0
+   },
+   "dissolves": [],
+   "note": "Same length. Hard cut on the knee splash 24.57.",
+   "flags": []
+  },
+  {
+   "id": "S1-07t",
+   "start": 25.37,
+   "length": 2.4,
+   "board_secs": 2.4,
+   "shortened_by": 0.0,
+   "plates": [
+    "frames/S1-07t.png"
+   ],
+   "camera": {
+    "from_box": [
+     6.9,
+     6.9,
+     84.7,
+     84.7
+    ],
+    "to_box": [
+     0.0,
+     0.0,
+     100.0,
+     100.0
+    ],
+    "ease": "inout",
+    "fraction_of_board_move": 1.0
+   },
+   "dissolves": [],
+   "note": "Same length. Starts on S1-05t's last box, pulls back to full.",
+   "flags": []
+  },
+  {
+   "id": "S1-08a",
+   "start": 27.77,
+   "length": 1.6,
+   "board_secs": 1.6,
+   "shortened_by": -0.0,
+   "plates": [
+    "frames/S1-08a.png"
+   ],
+   "camera": {
+    "from_box": [
+     0,
+     0,
+     100,
+     100
+    ],
+    "to_box": [
+     0.0,
+     0.0,
+     100.0,
+     100.0
+    ],
+    "ease": "inout",
+    "fraction_of_board_move": 1.0
+   },
+   "dissolves": [],
+   "note": "Same length. Held still (board gives no move).",
+   "flags": []
+  },
+  {
+   "id": "S1-08d",
+   "start": 29.37,
+   "length": 1.8,
+   "board_secs": 1.8,
+   "shortened_by": -0.0,
+   "plates": [
+    "frames/S1-08da.png"
+   ],
+   "camera": {
+    "from_box": [
+     0,
+     0,
+     100,
+     100
+    ],
+    "to_box": [
+     0.0,
+     0.0,
+     100.0,
+     100.0
+    ],
+    "ease": "inout",
+    "fraction_of_board_move": 1.0
+   },
+   "dissolves": [],
+   "note": "Same length. Locked camera. The drop lands at 1.0 s = 30.37 (the drop is the motion layer, later).",
+   "flags": []
+  },
+  {
+   "id": "S1-08g",
+   "start": 31.17,
+   "length": 1.6,
+   "board_secs": 1.6,
+   "shortened_by": -0.0,
+   "plates": [
+    "frames/S1-08ga.png",
+    "frames/S1-08gb.png"
+   ],
+   "camera": {
+    "from_box": [
+     0,
+     0,
+     100,
+     100
+    ],
+    "to_box": [
+     0.0,
+     0.0,
+     100.0,
+     100.0
+    ],
+    "ease": "inout",
+    "fraction_of_board_move": 1.0
+   },
+   "dissolves": [
+    {
+     "from": "S1-08ga",
+     "to": "S1-08gb",
+     "start": 31.67,
+     "length": 0.333,
+     "kind": "crossfade"
+    }
+   ],
+   "note": "Same length, still. The grip (b) at 0.5 s (the board gives no time).",
+   "flags": []
+  },
+  {
+   "id": "S1-08i2",
+   "start": 32.77,
+   "length": 0.9,
+   "board_secs": 0.9,
+   "shortened_by": 0.0,
+   "plates": [
+    "frames/S1-08i2.png"
+   ],
+   "camera": {
+    "from_box": [
+     0,
+     0,
+     100,
+     100
+    ],
+    "to_box": [
+     0.0,
+     0.0,
+     100.0,
+     100.0
+    ],
+    "ease": "inout",
+    "fraction_of_board_move": 1.0
+   },
+   "dissolves": [],
+   "note": "Same length, still. The puddle drop at 0.3 s (33.07).",
+   "flags": []
+  },
+  {
+   "id": "S1-08r",
+   "start": 33.67,
+   "length": 3.0,
+   "board_secs": 3.0,
+   "shortened_by": 0.0,
+   "plates": [
+    "frames/S1-08b.png",
+    "frames/S1-08c.png"
+   ],
+   "camera": {
+    "from_box": [
+     4.8,
+     3.2,
+     89.3,
+     89.3
+    ],
+    "to_box": [
+     11.7,
+     7.8,
+     74.1,
+     74.1
+    ],
+    "ease": "hold_last",
+    "fraction_of_board_move": 1.0
+   },
+   "dissolves": [
+    {
+     "from": "S1-08b",
+     "to": "S1-08c",
+     "start": 35.87,
+     "length": 0.3,
+     "kind": "crossfade"
+    }
+   ],
+   "note": "Same length (3.0 s; its motion line's 4.8 s is from before the retime). Push 1.12 to 1.35 over 2.5 s, dissolving into the drawn match frame c as it lands; c still for the last 0.5 s and held under the music ring-out to the end of the audio.",
+   "flags": []
+  }
+ ]
+}

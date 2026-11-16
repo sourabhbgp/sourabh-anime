@@ -1,0 +1,18 @@
+{
+ "defaults": {
+  "board": "projects/thoda-waqt-hi/board",
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "S0-bedroom",
+   "prompt": "Image 1 is a REFERENCE for the kind of room and the drawing style: a 20-year-old son's bedroom in an average middle-class Indian family home (reel 8). Ignore the person and the night light in it. Do NOT copy it: make a different room of the same class, taste and style (rich illustrated anime, clean ink outlines, flat cel colour with soft shade tones, natural colours). Image 2 is the outside of this same house (natural colours, for the family's home). Draw: MASTER of his bedroom, NO PEOPLE, 16:9. This is the MAP for a whole scene, so the layout is exact: camera in the south-east corner of the room at standing eye height, looking north-west, wide lens, so three things are in one picture: the WEST wall (picture left) with the window and the bed along it, the NORTH wall (picture right half) with the open door, and the open floor in front. THE ROOM: a tidy, cared-for middle-class Bengaluru son's room, about 3.0 by 3.4 m: smooth painted walls in good repair (a soft pale grey-green or warm off-white paint, clean, no stains, no cracks, no peeling), skirting, light polished floor tiles, a small woven rug on the floor beside the bed. BED: a decent wooden single-plus bed about 1.2 m wide with a proper wooden headboard, in the north-west corner: its long side against the WEST wall under the window, headboard and pillow end at the NORTH wall, FOOT end toward us. It has NOT been slept in: a neat fitted bedsheet in a soft blue-grey with a subtle pattern, smooth and tucked, a plump pillow in a matching cover at the head, a soft quilt folded square beside the pillow. WINDOW: on the west wall above the bed's long side, a good two-leaf window (wooden or painted frame) with a neat grille, glass shut, rain drops and thin runs of water on the glass, grey sky and wet green leaves outside, nice cotton curtains tied to one side. It is the only light. DOOR: a well-kept painted wooden panel door in the north wall, right of the bed's head end, hinged on its RIGHT jamb, opening INTO the room, standing open at about 100 degrees; through it a clean corridor wall in soft shade and, from the left far down the corridor, a faint warm glow from the kitchen (no bulb visible). HIS THINGS (a 20-year-old, lived in but tidy): a study table with a chair on the south side at the near edge of the picture: a closed laptop, a desk lamp (switched off), a pen stand, a few books, wired headphones; a wall shelf above it with books with blank spines and a small potted plant; a small cork board with a few photos pinned (no readable text); a wardrobe with a long mirror on one door on the east wall (picture right edge); a backpack on a wall hook near the door; a ceiling fan (off) and a wall tube light (off). Natural and a little imperfect (a shirt over the chair back, a charger cable on the table), never shabby, never poor, nothing old or broken. TIME AND LIGHT: about 6 in the morning, light rain: cool, soft, grey-blue overcast daylight from the window on the left, no lamp or tube light on, soft shadows, the far right a little dimmer; the room still looks pleasant and cared for. No falling rain inside, no text, no numbers, no posters with letters, no calendar.",
+   "out": "projects/thoda-waqt-hi/board/frames/S0-bedroom.png",
+   "note": "redraw: tidy middle-class son's room after reel 8's son's room (his note: was too old and poor)",
+   "refs": [
+    "projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s6-final/F1-son.png",
+    "projects/thoda-waqt-hi/board/frames/S0-gate.png"
+   ]
+  }
+ ]
+}

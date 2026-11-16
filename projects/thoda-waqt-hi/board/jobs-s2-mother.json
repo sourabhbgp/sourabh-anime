@@ -1,0 +1,20 @@
+{
+ "defaults": {
+  "board": "projects/thoda-waqt-hi/board"
+ },
+ "jobs": [
+  {
+   "id": "S0-mother",
+   "aspect": "16:9",
+   "out": "projects/thoda-waqt-hi/board/frames/S0-mother.png",
+   "note": "Mother = film 02 Mummy aged to 40-45 (his correction), muted dusty rose saree, single loose braid, no ornaments but bindi and sindoor",
+   "prompt": "This is the SAME woman as images 1 to 3 (the mother from our earlier film): keep her identity exactly: the face of image 1 (round soft face, full cheeks, her eyes, brows, nose and mouth, warm brown skin, dark wavy hair, centre parting with sindoor, small red bindi), the build and height of image 2 (5 feet 2 inches, softly rounded body), her proportions on every view. AGE: draw her naturally aged to about 40 to 45 (some years older than in images 1 to 3): the same face structure and features, a slightly softer jaw and a fuller round face, a few fine lines at the eye corners and one soft line beside the mouth, a few grey strands at the temples in her dark hair; realistic eye size; still a clear, warm, healthy adult woman, NOT old, NOT young or girlish, no deep wrinkles, no dark circles. Image 3 shows her at night at home: the single loose braid and no ornaments. Image 4 is her son's sheet: draw her in the same drawing style and line weight as image 4 (clean ink outlines, flat cel colour with one or two soft shade tones, natural colours), so mother and son belong to one film; her head reaches about his chin. 16:9 character sheet on a plain light warm-grey background, no text, no labels, no numbers. FOUR views, left to right: (1) FRONT full figure, standing, arms loose at her sides; (2) THREE-QUARTER full figure turned toward picture LEFT, her right hand resting flat against the edge of a door frame at shoulder height (draw only a thin plain vertical strip of wooden door frame beside her for the hand to rest on), her left hand holding the pallu at her waist; (3) SEATED on a plain low box (stands in for a bed edge), three-quarter toward picture LEFT, knees together, both hands in her lap holding the end of her pallu; (4) a large HEAD-AND-SHOULDERS close, three-quarter toward picture LEFT. EXPRESSION on every view, including the close: quietly worried for her son: the inner ends of both eyebrows raised and drawn together, eyes open and soft, lips closed, mouth corners relaxed. NO smile at all (not even a small one), no blush, never stern, never frowning. Eyes dry, no tears, no wet shine. OUTFIT, 6 in the morning at home, just got up: a soft washed DUSTY ROSE home cotton saree, muted and greyish rose (NOT bright pink, not rani pink, not salmon), a thin muted maroon border, plain maroon blouse with short sleeves, the pallu over her LEFT shoulder, the cloth a little creased from the night. Hair: her dark wavy hair in ONE loose braid hanging over her shoulder as in image 3, a few strands out. No ornaments at home: no earrings, no necklace, no mangalsutra, no bangles, no flowers; only the small red bindi and the sindoor in the parting. Bare feet. Nothing in her hands except the pallu. Nothing photo-real.",
+   "refs": [
+    "projects/film-02-mummy-birthday/chars/mummy-face-D2.png",
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-E.png",
+    "projects/film-02-mummy-birthday/chars/mummy-sheet-night-d.png",
+    "projects/thoda-waqt-hi/board/frames/S0-lead.png"
+   ]
+  }
+ ]
+}

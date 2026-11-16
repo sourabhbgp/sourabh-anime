@@ -1,0 +1,31 @@
+{
+ "defaults": {
+  "board": "projects/thoda-waqt-hi/board"
+ },
+ "jobs": [
+  {
+   "id": "S0-lead-morning",
+   "prompt": "Image 1 is his soaked sheet from the night before (layout, style, line weight, his hair outline when bowed), image 2 his dry base sheet (the tee and shorts, his proportions), image 3 his face (phase 2 master: messy spiky jet-black hair, one strand between the eyes, his RIGHT eye honey gold on the LEFT of the picture, left eye dark brown on the right, warm brown skin), image 4 his build (8 head-lengths, average, shoulders a bit broad, oversized tee). 16:9 character sheet on a plain light warm-grey background, no text, no labels, no numbers, the same clean anime ink and flat cel style as image 1 and 2. FIVE views, left to right: (1) FRONT full figure standing, arms hanging, head a little low, face visible: tired, red-rimmed dry eyes, brows slightly up and together, mouth closed, flat; (2) SEATED on a plain low box (stands in for a bed edge) seen from his front RIGHT, forearms resting on his thighs, fingers of both hands interlaced tight between his knees, head bowed about 50 degrees so the fringe hides both eyes, bare feet flat on the floor; (3) BACK full figure standing; (4) a large BOWED-HEAD close like the close on image 1: head down about 50 degrees, turned a little toward picture right, fringe hanging over BOTH eyes, only the nose tip, closed lips and chin visible under it, the mustard collar; (5) a small close of his two hands, fingers interlaced tight, knuckles pale. STATE, the morning after the rain: he never changed and never slept. DAMP, not soaked: the navy oversized ringer tee has dried back to navy in places, with clearly DARKER wet patches on both shoulders, the upper back and the sleeves; the mustard collar and cuffs still a shade dark; the cloth wrinkled and creased where it dried on him, hanging loose, not clinging, no gloss. Black shorts damp and matte, creased. Bare feet, no flip-flops. Skin DRY: no drips, no beads of water, no wet sheen anywhere. HAIR: half dried in clumps, dishevelled, flat on top with stray tufts, the fringe still heavy and a little damp so it falls over his eyes when he bows; the same outline as the bowed head of image 1 but matte, no drips at the tips. Adult, about 20, never childlike; no muscle lines; no birthmark, no sweat drops, no anime marks. Nothing photo-real.",
+   "out": "projects/thoda-waqt-hi/board/frames/S0-lead-morning.png",
+   "note": "Him the next morning, damp, five views",
+   "aspect": "16:9",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S0-lead-wet.png",
+    "projects/thoda-waqt-hi/board/frames/S0-lead.png",
+    "brand/characters/lead/master-face.png",
+    "brand/characters/lead/body.png"
+   ]
+  },
+  {
+   "id": "S0-bedroom",
+   "prompt": "Images 1 and 2 are STYLE and HOUSE references only: draw in their rich illustrated anime style (clean ink outlines, flat cel colour with one or two soft shade tones, natural colours); image 1 is the outside of this same house in its natural faded colours. Do NOT copy the room, bed, lamp, curtains or furniture of image 2. MASTER of his bedroom, NO PEOPLE, 16:9. This picture is the MAP: every Scene 2 frame is drawn from it and nothing in it moves. Camera in the south-east corner of the room at standing eye height, looking north-west, wide lens, so three things are in one picture: the WEST wall (picture left) with the window and the bed along it, the NORTH wall (picture right half) with the open door, and the open floor in front. THE ROOM: small (about 3.0 by 3.4 m), in the same house as image 1, natural colours: plain off-white plastered walls a little marked, pale cream floor tiles. BED: a simple wooden bed about 1.2 m wide in the north-west corner, its long side against the WEST wall under the window, pillow end at the NORTH wall, FOOT end toward us. It has NOT been slept in: pale blue-grey cotton sheet flat and tucked, pillow plump and smooth at the far end, a cotton blanket folded square beside the pillow. WINDOW: on the west wall above the bed's long side, a two-leaf wooden window with a plain iron grille, glass shut, rain drops and thin runs of water on the glass, grey sky and wet green leaves outside (the side yard, not the lane), a thin pale cotton curtain pushed to one side. It is the only light. DOOR: a plain wooden door in the north wall just right of the bed's pillow end, hinged on its RIGHT jamb, opening INTO the room, standing open at about 100 degrees; through it a dim corridor wall and, from the far left of the corridor, a faint warm light (a kitchen bulb). ALSO: a wooden wardrobe on the east wall (picture right edge), a small study table with a chair and a few books with blank spines on the south side (foreground edge), two wall hooks with a shirt and a bag near the door, a ceiling fan (off). Lived in, a little untidy, nothing loud, nothing symmetrical. TIME AND LIGHT: about 6 in the morning, rain outside: cool soft grey-blue daylight from the window, no lamp or tube light on, soft shadows, the far corner dim. No falling rain in the room, no text, no calendar numbers, no posters with letters. Style: the same as Scene 1 (reel 8 style: rich illustrated anime, ink outline, natural colours, nothing photo-real), one style for people and room. No text or numbers anywhere. Keep it imperfect and natural: nothing symmetrical, slightly uneven tiles, a small crack line or stain on the plaster, things not perfectly aligned.",
+   "out": "projects/thoda-waqt-hi/board/frames/S0-bedroom.png",
+   "note": "Bedroom master, rainy 6 am, no people (the map)",
+   "aspect": "16:9",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S0-gate.png",
+    "projects/thoda-waqt-hi/refs/style-reel8/STYLE-mother-room.png"
+   ]
+  }
+ ]
+}

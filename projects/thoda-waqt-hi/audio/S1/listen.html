@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thoda Waqt S1 audio</title>
+<style>
+  :root { --bg:#0f1418; --card:#182027; --ink:#e8edf1; --dim:#93a1ad; --her:#e7a3c0; --him:#8fc7ff; --beat:#f2c46b; --line:#2a3540; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui, -apple-system, Segoe UI, sans-serif; }
+  main { max-width:860px; margin:0 auto; padding:24px 16px 64px; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .sub { color:var(--dim); margin:0 0 20px; font-size:14px; }
+  audio { width:100%; margin:8px 0 6px; }
+  .bar { position:relative; height:46px; background:var(--card); border-radius:8px; cursor:pointer; overflow:hidden; }
+  .bar .seg { position:absolute; top:6px; height:16px; border-radius:4px; opacity:.85; }
+  .bar .mk { position:absolute; top:26px; width:2px; height:16px; background:var(--beat); }
+  .bar .ph { position:absolute; top:0; bottom:0; width:2px; background:#fff; }
+  .bar .muf { position:absolute; top:0; bottom:0; background:rgba(120,160,255,.13); }
+  .clock { color:var(--dim); font-variant-numeric:tabular-nums; font-size:14px; margin-top:4px; }
+  h2 { font-size:16px; margin:28px 0 8px; color:var(--dim); font-weight:600; }
+  table { width:100%; border-collapse:collapse; font-size:15px; }
+  td { padding:7px 6px; border-bottom:1px solid var(--line); vertical-align:top; }
+  td.t { width:70px; color:var(--dim); font-variant-numeric:tabular-nums; cursor:pointer; }
+  tr.on td { background:#22303b; }
+  .who { font-weight:700; font-size:12px; letter-spacing:.04em; margin-right:6px; }
+  .GIRL { color:var(--her); } .HIM { color:var(--him); } .beat { color:var(--beat); }
+  .note { color:var(--dim); font-size:14px; }
+  .alt { background:var(--card); border-radius:8px; padding:10px 12px; margin:8px 0; }
+  .alt b { display:block; font-size:15px; margin-bottom:4px; }
+  .alt audio { margin:4px 0 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Thoda Waqt, Scene 1: complete audio</h1>
+  <p class="sub">Round 6. The rain muffle is gone (rain steady after her last line). Main mix: no music. Below: six music options in the new two-part shape: soft and low from right after her first line (ducked under every line), opening up once she leaves, fullest just after the tear, ringing out past the cut.</p>
+  <audio id="a" controls preload="auto" src="S1-mix.mp3"></audio>
+  <div class="bar" id="bar"><div class="ph" id="ph"></div></div>
+  <div class="clock" id="clock">0.0 s</div>
+
+  <h2>Music options (full mixes, each rings out about 5 s past the cut)</h2>
+  <div id="alts"></div>
+
+  <h2>Lines and beats of the main mix (click a time to jump)</h2>
+  <table id="rows"></table>
+  <p class="note" id="foot"></p>
+</main>
+<script>
+const LABEL = {
+  her_line_1: "Her first line", hand_tightens: "Her hand tightens on the umbrella", his_breath_held: "His breath in, held",
+  her_shrug: "Her shrug: shaken drops on him", stunned_muffle_in: "Stunned beat: the rain goes far away",
+  snap_back: "Snap back: rain full again", her_exit_starts: "She walks off (her steps)", her_puddle_step: "Her step breaks his reflection",
+  her_gone: "Her umbrella gone", colder: "Colder, thinner rain", shaky_breath: "One shaky breath", knees_give: "Knees start to give",
+  knee_splash: "Knee splash", the_drop_lands: "The first tear lands on his hand", crying_starts: "Held-in crying starts",
+  puddle_drop: "A drop into the puddle", caught_breath: "A breath catches", hold_on_knees: "Hold on his knees",
+  scene_end: "Cut to Scene 2 (the music rings on a few seconds, then stops for now)",
+  slow_exhale: "One slow, controlled exhale", his_cry: "His short, held-in cry (after the tear)"
+};
+const ALTS = [
+  ["music-01-penumbra.mp3", "1. Penumbra, Scott Buckley: low drone, then a solo cello and low strings; slow, cinematic, aching"],
+  ["music-02-way-supposed-to-be.mp3", "2. The Way It's Supposed To Be, tobias_weber: soft piano, guitar, a male singer (English); his inner voice, heartbroken"],
+  ["music-03-trio-piano-cello.mp3", "3. Trio for Piano, Cello and Clarinet, Kevin MacLeod: soft piano, then cello; quiet, tender, contemplative"],
+  ["music-04-chopin-prelude-e-minor.mp3", "4. Prelude in E minor, Chopin: solo piano, sinking chords and one swell; classic grief"],
+  ["music-05-helenas-lament.mp3", "5. Helena's Lament, Shane Ivers: delicate solo piano; plain, intimate, honest sadness"],
+  ["music-06-ref-snehithane-PRIVATE.mp3", "6. Snehithane (Reprised Version), Varun Sunil: private test, not licensed. Your reference; only 28.7 s, so it enters during her last lines, not after the first"],
+];
+const altBox = document.getElementById('alts');
+ALTS.forEach(([f, label]) => {
+  const d = document.createElement('div'); d.className = 'alt';
+  d.innerHTML = `<b>${label}</b><audio controls preload="none" src="${f}"></audio>`;
+  altBox.appendChild(d);
+});
+const a = document.getElementById('a'), bar = document.getElementById('bar'), ph = document.getElementById('ph');
+fetch('timing.json').then(r => r.json()).then(T => {
+  const total = T.file_length || T.total, pct = s => (100 * s / total) + '%';
+  const rows = [];
+  T.lines.forEach(l => {
+    const d = document.createElement('div'); d.className = 'seg';
+    d.style.left = pct(l.voice_on); d.style.width = pct(l.end - l.voice_on);
+    d.style.background = l.speaker === 'GIRL' ? 'var(--her)' : 'var(--him)'; bar.appendChild(d);
+    rows.push({ s: l.voice_on, e: l.end, html: `<span class="who ${l.speaker}">${l.speaker === 'GIRL' ? 'HER' : 'HIM'}</span>${l.text}` });
+  });
+  const B = T.beats;
+  if (B.stunned_muffle_in) { const m = document.createElement('div'); m.className = 'muf';
+    m.style.left = pct(B.stunned_muffle_in); m.style.width = pct(B.snap_back - B.stunned_muffle_in); bar.appendChild(m); }
+  Object.entries(B).forEach(([k, v]) => {
+    if (k === 'her_line_1' || k === 'scene_end') return;
+    const s = Array.isArray(v) ? v[0] : v, e = Array.isArray(v) ? v[1] : null;
+    const d = document.createElement('div'); d.className = 'mk'; d.style.left = pct(s); bar.appendChild(d);
+    rows.push({ s, e: e || s + 0.8, html: `<span class="beat">${LABEL[k] || k}${e ? ` (${s.toFixed(1)} to ${e.toFixed(1)} s)` : ''}</span>` });
+  });
+  rows.sort((x, y) => x.s - y.s);
+  const tb = document.getElementById('rows');
+  rows.forEach(r => {
+    const tr = document.createElement('tr'); tr.dataset.s = r.s; tr.dataset.e = r.e;
+    tr.innerHTML = `<td class="t">${r.s.toFixed(2)}</td><td>${r.html}</td>`;
+    tr.querySelector('.t').onclick = () => { a.currentTime = Math.max(0, r.s - 0.3); a.play(); };
+    tb.appendChild(tr);
+  });
+  document.getElementById('foot').textContent = `Scene ${T.total.toFixed(1)} s, ending on the cut to Scene 2. Main mix: no music. Her voice: ElevenLabs Srishti J (GIRL). His voice: Chinku (BETA).`;
+  bar.onclick = ev => { const r = bar.getBoundingClientRect(); a.currentTime = total * (ev.clientX - r.left) / r.width; };
+  const tick = () => {
+    const c = a.currentTime; ph.style.left = pct(c);
+    document.getElementById('clock').textContent = c.toFixed(1) + ' s';
+    tb.querySelectorAll('tr').forEach(tr => tr.classList.toggle('on', c >= +tr.dataset.s && c < +tr.dataset.e));
+    requestAnimationFrame(tick);
+  };
+  tick();
+});
+</script>
+</body>
+</html>

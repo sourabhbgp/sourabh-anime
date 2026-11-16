@@ -1,0 +1,34 @@
+{
+ "jobs": [
+  {
+   "id": "fall-sa",
+   "out": "projects/thoda-waqt-hi/anim/S1/fall/work/sa.png",
+   "refs": [
+    "projects/thoda-waqt-hi/anim/S1/fall/work/r10.png",
+    "projects/thoda-waqt-hi/anim/S1/fall/f11.png"
+   ],
+   "prompt": "Edit image 1 in place. Keep the whole picture identical: same framing, size, background, road, light, anime style and line quality; do not move, zoom, crop or mirror anything. He stays exactly the same man (soaked navy-black tee with mustard trim, black shorts, white flip-flops, wet black hair over his eyes, face hidden), the same size, kneeling on both knees on exactly the same spot: his knees and shins stay exactly where they are in image 1. Change ONLY his upper body and arms: exactly halfway between image 1 and image 2: torso a little less pitched forward than in image 1, hips just starting to sink back toward his heels, hands on the front of his thighs, head hanging. No rain lines, no splash, no tears.",
+   "aspect": "9:16"
+  },
+  {
+   "id": "fall-sb",
+   "out": "projects/thoda-waqt-hi/anim/S1/fall/work/sb.png",
+   "refs": [
+    "projects/thoda-waqt-hi/anim/S1/fall/work/r13.png",
+    "projects/thoda-waqt-hi/anim/S1/fall/f12.png"
+   ],
+   "prompt": "Edit image 1 in place. Keep the whole picture identical: same framing, size, background, road, light, anime style and line quality; do not move, zoom, crop or mirror anything. He stays exactly the same man (soaked navy-black tee with mustard trim, black shorts, white flip-flops, wet black hair over his eyes, face hidden), the same size, kneeling on both knees on exactly the same spot: his knees and shins stay exactly where they are in image 1. Change ONLY his upper body and arms: one third of the way from image 1 toward image 2: hips sinking back a little more toward his heels, torso a little more upright than image 1, hands sliding up onto his thighs, head bowed. No rain lines, no splash, no tears.",
+   "aspect": "9:16"
+  },
+  {
+   "id": "fall-sc",
+   "out": "projects/thoda-waqt-hi/anim/S1/fall/work/sc.png",
+   "refs": [
+    "projects/thoda-waqt-hi/anim/S1/fall/work/r13.png",
+    "projects/thoda-waqt-hi/anim/S1/fall/f12.png"
+   ],
+   "prompt": "Edit image 1 in place. Keep the whole picture identical: same framing, size, background, road, light, anime style and line quality; do not move, zoom, crop or mirror anything. He stays exactly the same man (soaked navy-black tee with mustard trim, black shorts, white flip-flops, wet black hair over his eyes, face hidden), the same size, kneeling on both knees on exactly the same spot: his knees and shins stay exactly where they are in image 1. Change ONLY his upper body and arms: two thirds of the way from image 1 toward image 2, already very close to image 2: sat back nearly onto his heels, torso almost as upright as image 2, both hands resting on his thighs, head bowed. No rain lines, no splash, no tears.",
+   "aspect": "9:16"
+  }
+ ]
+}

@@ -1,0 +1,444 @@
+{
+ "scene": "Thoda Waqt S1",
+ "version": 2,
+ "fps": 24,
+ "scene_end": 36.67,
+ "join_dissolve_s": 0.45,
+ "note": "Shot times are the join centres; each join is a 0.45 s cross-dissolve centred on it. Built by build_slideshow_v2.py.",
+ "shots": [
+  {
+   "shot": 1,
+   "ids": [
+    "S1-00w"
+   ],
+   "start": 0.0,
+   "end": 2.0,
+   "length": 2.0,
+   "plates": [
+    "frames/S1-00w.png"
+   ],
+   "zoom": {
+    "S1-00w": "1.000 to 1.050"
+   },
+   "dissolves": [],
+   "note": "Wide. Slow push 1.00 to 1.05. Her line 1 starts at 0.35."
+  },
+  {
+   "shot": 2,
+   "ids": [
+    "S1-01"
+   ],
+   "start": 2.0,
+   "end": 3.8,
+   "length": 1.8,
+   "plates": [
+    "frames/S1-01.png"
+   ],
+   "zoom": {
+    "S1-01": "1.000 to 1.090"
+   },
+   "dissolves": [],
+   "note": "Over her shoulder, push toward his face. Her line 1 ends 2.38 on this shot."
+  },
+  {
+   "shot": 3,
+   "ids": [
+    "S1-02a",
+    "S1-02b",
+    "S1-02c"
+   ],
+   "start": 3.8,
+   "end": 6.5,
+   "length": 2.7,
+   "plates": [
+    "frames/S1-02a.png",
+    "frames/S1-02b.png",
+    "frames/S1-02c.png"
+   ],
+   "zoom": {
+    "S1-02a": "1.000 to 1.097",
+    "S1-02b": "1.000 to 1.097",
+    "S1-02c": "1.000 to 1.097"
+   },
+   "dissolves": [
+    {
+     "from": "S1-02a",
+     "to": "S1-02b",
+     "start": 4.3,
+     "frames": 12
+    },
+    {
+     "from": "S1-02b",
+     "to": "S1-02c",
+     "start": 5.55,
+     "frames": 12
+    }
+   ],
+   "note": "'Bhool jao mujhe' 3.87. a to b on 'mujhe' (4.30, 12 fr), b to c at 5.55 (12 fr), c holds into the join."
+  },
+  {
+   "shot": 4,
+   "ids": [
+    "S1-03c",
+    "S1-03d"
+   ],
+   "start": 6.5,
+   "end": 9.6,
+   "length": 3.1,
+   "plates": [
+    "frames/S1-03c.png",
+    "frames/S1-03d.png"
+   ],
+   "zoom": {
+    "S1-03c": "1.000 to 1.082",
+    "S1-03d": "1.000 to 1.082"
+   },
+   "dissolves": [
+    {
+     "from": "S1-03c",
+     "to": "S1-03d",
+     "start": 8.7,
+     "frames": 12
+    }
+   ],
+   "note": "His line from 6.71. c to d at 8.70 (12 fr) on 'kabhi chhodkar', d holds to the join 9.6."
+  },
+  {
+   "shot": 5,
+   "ids": [
+    "S1-03ha",
+    "S1-03hb"
+   ],
+   "start": 9.6,
+   "end": 11.3,
+   "length": 1.7,
+   "plates": [
+    "frames/S1-03ha.png",
+    "frames/S1-03hb.png"
+   ],
+   "zoom": {
+    "S1-03ha": "1.000 to 1.046",
+    "S1-03hb": "1.000 to 1.046"
+   },
+   "dissolves": [
+    {
+     "from": "S1-03ha",
+     "to": "S1-03hb",
+     "start": 9.95,
+     "frames": 14
+    }
+   ],
+   "note": "His line's last words run over it. Hand lifts 9.95 (14 fr, the hand moves: long dissolve), up and still from 10.53 to the join."
+  },
+  {
+   "shot": 6,
+   "ids": [
+    "S1-04sa",
+    "S1-04sb"
+   ],
+   "start": 11.3,
+   "end": 13.1,
+   "length": 1.8,
+   "plates": [
+    "frames/S1-04sa.png",
+    "frames/S1-04sb.png"
+   ],
+   "zoom": {
+    "S1-04sa": "1.000 to 1.060",
+    "S1-04sb": "1.000 to 1.060"
+   },
+   "dissolves": [
+    {
+     "from": "S1-04sa",
+     "to": "S1-04sb",
+     "start": 11.812,
+     "frames": 10
+    }
+   ],
+   "note": "'Kaha tha to?' 11.42. a to b centred on the shrug 12.02 (10 fr). Plate c (settle) dropped: it fell on the join and made three plates in 0.5 s."
+  },
+  {
+   "shot": 7,
+   "ids": [
+    "S1-04ea",
+    "S1-04en"
+   ],
+   "start": 13.1,
+   "end": 17.1,
+   "length": 4.0,
+   "plates": [
+    "frames/S1-04ea.png",
+    "frames/S1-04en.png"
+   ],
+   "zoom": {
+    "S1-04ea": "1.000 to 1.080",
+    "S1-04en": "1.000 to 1.080"
+   },
+   "dissolves": [
+    {
+     "from": "S1-04ea",
+     "to": "S1-04en",
+     "start": 14.5,
+     "frames": 12
+    }
+   ],
+   "note": "Join centred on 'Ab' side (13.1, word at 13.22). One continuous push 1.00 to 1.08 over the whole shot (v1's slow-motion speed change removed). a to b at 14.50 after 'gaya' (12 fr)."
+  },
+  {
+   "shot": 8,
+   "ids": [
+    "S1-05ta",
+    "S1-05tb"
+   ],
+   "start": 17.1,
+   "end": 18.9,
+   "length": 1.8,
+   "plates": [
+    "frames/S1-05ta.png",
+    "frames/S1-05tb.png"
+   ],
+   "zoom": {
+    "S1-05ta": "1.149 to 1.181",
+    "S1-05tb": "1.149 to 1.181"
+   },
+   "dissolves": [
+    {
+     "from": "S1-05ta",
+     "to": "S1-05tb",
+     "start": 17.75,
+     "frames": 14
+    }
+   ],
+   "note": "Her exit 17.12 on the join. Push 1.15 to 1.18. a to b (umbrella moves on) at 17.75, 14 fr; the umbrella slide itself is a later layer."
+  },
+  {
+   "shot": 9,
+   "ids": [
+    "S1-05ja",
+    "S1-05jb"
+   ],
+   "start": 18.9,
+   "end": 20.4,
+   "length": 1.5,
+   "plates": [
+    "frames/S1-05ja.png",
+    "frames/S1-05jb.png"
+   ],
+   "zoom": {
+    "S1-05ja": "1.000 to 1.030",
+    "S1-05jb": "1.000 to 1.030"
+   },
+   "dissolves": [
+    {
+     "from": "S1-05ja",
+     "to": "S1-05jb",
+     "start": 19.103,
+     "frames": 12
+    }
+   ],
+   "note": "Her boot breaks his reflection: a to b from 19.10, half way at 19.35 (the step 19.27 sound leads by 2 frames). Was a hard swap in v1; now 12 fr."
+  },
+  {
+   "shot": 10,
+   "ids": [
+    "S1-05pb",
+    "S1-05pc"
+   ],
+   "start": 20.4,
+   "end": 21.9,
+   "length": 1.5,
+   "plates": [
+    "frames/S1-05pb.png",
+    "frames/S1-05pc.png"
+   ],
+   "zoom": {
+    "S1-05pb": "1.000 to 1.067",
+    "S1-05pc": "1.000 to 1.067"
+   },
+   "dissolves": [
+    {
+     "from": "S1-05pb",
+     "to": "S1-05pc",
+     "start": 21.028,
+     "frames": 14
+    }
+   ],
+   "note": "Starts on plate b (she is far, hand lowering); plate a dropped (two dissolves in 1.5 s). b to c (the dark takes her, hand closes) centred on 'her gone' 21.32, 14 fr."
+  },
+  {
+   "shot": 11,
+   "ids": [
+    "S1-06a",
+    "S1-06b"
+   ],
+   "start": 21.9,
+   "end": 23.5,
+   "length": 1.6,
+   "plates": [
+    "frames/S1-06a.png",
+    "frames/S1-06b.png"
+   ],
+   "zoom": {
+    "S1-06a": "1.000 to 1.070",
+    "S1-06b": "1.000 to 1.070"
+   },
+   "dissolves": [
+    {
+     "from": "S1-06a",
+     "to": "S1-06b",
+     "start": 22.55,
+     "frames": 12
+    }
+   ],
+   "note": "His gaze follows, then drops: a to b at 22.55 (12 fr)."
+  },
+  {
+   "shot": 12,
+   "ids": [
+    "S1-07a",
+    "S1-07b"
+   ],
+   "start": 23.5,
+   "end": 25.4,
+   "length": 1.9,
+   "plates": [
+    "frames/S1-07a.png",
+    "frames/S1-07b.png"
+   ],
+   "zoom": {
+    "S1-07a": "1.000 to 1.060",
+    "S1-07b": "1.000 to 1.060"
+   },
+   "dissolves": [
+    {
+     "from": "S1-07a",
+     "to": "S1-07b",
+     "start": 24.02,
+     "frames": 13
+    }
+   ],
+   "note": "Knees give 24.17: a to b 24.02 to 24.56, fully in on the splash 24.57 (13 fr, the body moves). Push 1.00 to 1.06 with the board's small tilt down."
+  },
+  {
+   "shot": 13,
+   "ids": [
+    "S1-07t"
+   ],
+   "start": 25.4,
+   "end": 27.8,
+   "length": 2.4,
+   "plates": [
+    "frames/S1-07t.png"
+   ],
+   "zoom": {
+    "S1-07t": "1.107 to 1.000"
+   },
+   "dissolves": [],
+   "note": "Knelt, slow pull back to the full frame (leaving him small in the wet lane)."
+  },
+  {
+   "shot": 14,
+   "ids": [
+    "S1-08a",
+    "S1-08da"
+   ],
+   "start": 27.8,
+   "end": 31.2,
+   "length": 3.4,
+   "plates": [
+    "frames/S1-08a.png",
+    "frames/S1-08da.png"
+   ],
+   "zoom": {
+    "S1-08a": "1.000 to 1.050",
+    "S1-08da": "1.000 to 1.040"
+   },
+   "dissolves": [
+    {
+     "from": "S1-08a",
+     "to": "S1-08da",
+     "start": 29.2,
+     "frames": 14
+    }
+   ],
+   "note": "One shot: wide 08a dissolves into the close 08da at 29.20 (14 fr, done 29.78) so the drop hangs about 0.6 s before it lands 30.37 (the drop is a later layer). Each plate a slow push (1.05 toward him, 1.04 toward his chin)."
+  },
+  {
+   "shot": 15,
+   "ids": [
+    "S1-08ga",
+    "S1-08gb",
+    "S1-08b",
+    "S1-08c"
+   ],
+   "start": 31.2,
+   "end": 36.67,
+   "length": 5.47,
+   "plates": [
+    "frames/S1-08ga.png",
+    "frames/S1-08gb.png",
+    "frames/S1-08b.png",
+    "frames/S1-08c.png"
+   ],
+   "zoom": {
+    "S1-08ga": "1.000 to 1.040",
+    "S1-08gb": "1.000 to 1.040",
+    "S1-08b": "1.120 to 1.350",
+    "S1-08c": "still, full frame"
+   },
+   "dissolves": [
+    {
+     "from": "S1-08ga",
+     "to": "S1-08gb",
+     "start": 31.75,
+     "frames": 12
+    },
+    {
+     "from": "S1-08gb",
+     "to": "S1-08b",
+     "start": 33.05,
+     "frames": 14
+    },
+    {
+     "from": "S1-08b",
+     "to": "S1-08c",
+     "start": 35.753,
+     "frames": 10
+    }
+   ],
+   "note": "The grip (ga to gb at 31.75, 12 fr), then 08b at 33.05 (14 fr) already inside the board push 1.12 to 1.35 (one ease over the whole shot, about 1.20 when it appears), landing at 36.17 as the drawn match frame c dissolves in (10 fr); c still for the last 0.5 s and held under the music ring-out."
+  }
+ ],
+ "dropped": [
+  {
+   "id": "S1-01f",
+   "what": "her hand tightens on the umbrella"
+  },
+  {
+   "id": "S1-03f",
+   "what": "his half step (feet)"
+  },
+  {
+   "id": "S1-06w",
+   "what": "him alone, wide"
+  },
+  {
+   "id": "S1-07i1",
+   "what": "knee impact insert"
+  },
+  {
+   "id": "S1-08i2",
+   "what": "the drop in the puddle"
+  }
+ ],
+ "plates_dropped": [
+  {
+   "id": "S1-04sc",
+   "what": "shot 6 settle after the shrug"
+  },
+  {
+   "id": "S1-05pa",
+   "what": "shot 10 first plate (her nearer)"
+  }
+ ]
+}

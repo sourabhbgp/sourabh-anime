@@ -1,0 +1,190 @@
+{
+ "scene": "Thoda Waqt S1",
+ "total": 36.67,
+ "file_length": 41.67,
+ "shift_after_his_line": 0.065,
+ "dialogue_gaps": [
+  {
+   "from": 2.072,
+   "to": 3.872,
+   "length": 1.8
+  },
+  {
+   "from": 4.708,
+   "to": 6.708,
+   "length": 2.0
+  },
+  {
+   "from": 9.92,
+   "to": 11.42,
+   "length": 1.5
+  },
+  {
+   "from": 21.32,
+   "to": 24.17,
+   "length": 2.85
+  }
+ ],
+ "sample_rate": 48000,
+ "master_gain_db": 11.42,
+ "line": "voice/03-him.wav",
+ "cry": "voice/cry.wav",
+ "music": "music-plans/03-trio-piano-cello.json",
+ "lines": [
+  {
+   "id": "01-girl",
+   "speaker": "GIRL",
+   "text": "Mujhe ab tumhare saath nahi rehna.",
+   "file": "voice/01-girl.wav",
+   "start": 0.047,
+   "voice_on": 0.35,
+   "end": 2.375
+  },
+  {
+   "id": "02-girl",
+   "speaker": "GIRL",
+   "text": "Bhool jao mujhe.",
+   "file": "voice/02-girl.wav",
+   "start": 3.581,
+   "voice_on": 3.872,
+   "end": 4.982
+  },
+  {
+   "id": "03-him",
+   "speaker": "HIM",
+   "text": "Tumne kaha tha... kabhi chhodkar nahi jaogi.",
+   "file": "voice/03-him.wav",
+   "start": 6.456,
+   "voice_on": 6.708,
+   "end": 10.136
+  },
+  {
+   "id": "04-girl",
+   "speaker": "GIRL",
+   "text": "Kaha tha to?",
+   "file": "voice/04-girl.wav",
+   "start": 11.218,
+   "voice_on": 11.42,
+   "end": 12.297
+  },
+  {
+   "id": "05-girl",
+   "speaker": "GIRL",
+   "text": "Ab mann badal gaya.",
+   "file": "voice/05-girl.wav",
+   "start": 12.928,
+   "voice_on": 13.22,
+   "end": 14.445
+  }
+ ],
+ "beats": {
+  "her_line_1": 0.35,
+  "hand_tightens": 3.087,
+  "her_shrug": 12.02,
+  "her_exit_starts": 17.12,
+  "her_puddle_step": 19.27,
+  "her_gone": 21.32,
+  "colder": 20.02,
+  "knees_give": 24.17,
+  "knee_splash": 24.57,
+  "the_drop_lands": 30.37,
+  "puddle_drop": 33.07,
+  "hold_on_knees": [
+   27.77,
+   36.67
+  ],
+  "his_cry": 30.52,
+  "scene_end": 36.67
+ },
+ "cuts": [
+  {
+   "id": "S1-00w",
+   "start": 0.0
+  },
+  {
+   "id": "S1-01",
+   "start": 2.0
+  },
+  {
+   "id": "S1-01f",
+   "start": 3.087
+  },
+  {
+   "id": "S1-02",
+   "start": 3.785
+  },
+  {
+   "id": "S1-03c",
+   "start": 6.495
+  },
+  {
+   "id": "S1-03f",
+   "start": 10.299
+  },
+  {
+   "id": "S1-03h",
+   "start": 10.612
+  },
+  {
+   "id": "S1-04s",
+   "start": 11.342
+  },
+  {
+   "id": "S1-04e",
+   "start": 13.12
+  },
+  {
+   "id": "S1-05t",
+   "start": 17.12
+  },
+  {
+   "id": "S1-05j",
+   "start": 18.92
+  },
+  {
+   "id": "S1-05p",
+   "start": 20.02
+  },
+  {
+   "id": "S1-06",
+   "start": 21.829
+  },
+  {
+   "id": "S1-06w",
+   "start": 22.644
+  },
+  {
+   "id": "S1-07",
+   "start": 23.458
+  },
+  {
+   "id": "S1-07i1",
+   "start": 24.57
+  },
+  {
+   "id": "S1-07t",
+   "start": 25.37
+  },
+  {
+   "id": "S1-08a",
+   "start": 27.77
+  },
+  {
+   "id": "S1-08d",
+   "start": 29.37
+  },
+  {
+   "id": "S1-08g",
+   "start": 31.17
+  },
+  {
+   "id": "S1-08i2",
+   "start": 32.77
+  },
+  {
+   "id": "S1-08r",
+   "start": 33.67
+  }
+ ],
+ "note": "Real times in seconds from the scene start (after the round-2 shift). voice_on = first sound of the words. total = the cut to Scene 2; the file runs on with the music ring-out (a preview of the carry into Scene 2). Picture follows this."
+}

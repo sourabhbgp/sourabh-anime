@@ -1,0 +1,25 @@
+{
+ "defaults": {
+  "board": "projects/thoda-waqt-hi/board"
+ },
+ "jobs": [
+  {
+   "id": "S0-lead-morning",
+   "resume": "01a1e44d-5272-7063-9d4a-554272cebbc7",
+   "edit_last": 1,
+   "aspect": "16:9",
+   "out": "projects/thoda-waqt-hi/board/frames/S0-lead-morning.png",
+   "note": "fix: picture-right eye brown, fringe hides eyes in bowed close, clean hand interlace, seated view from his front right",
+   "prompt": "Edit the last image. Keep EVERYTHING identical (layout, the five views, sizes, style, clothes, damp patches, hair, background); change ONLY these four things: (1) view 1, the front face: his RIGHT eye (on the LEFT of the picture) stays honey gold, his LEFT eye (on the RIGHT of the picture) is DARK BROWN, not gold; tired red-rimmed dry eyes as now. (2) view 4, the large bowed-head close: the heavy fringe hangs down and COVERS BOTH EYES completely: no eye lines, no lashes and no eyelids visible anywhere, only hair above the nose; the nose tip, closed lips and chin stay visible as now. (3) view 5, the hands close: redraw the two hands as a clean, believable tight interlace: the fingers of both hands alternate between each other (four fingers of each hand, eight in all, each finger a single clear shape), the two thumbs crossed on top, knuckles pale; exactly two hands, ten digits in all, no extra fingertips. (4) view 2, the seated figure: turn him about 30 degrees so we see him from his front RIGHT (his right shoulder nearer to us, toward picture left), same pose: forearms on thighs, fingers interlaced between his knees, head bowed, fringe over both eyes, bare feet flat."
+  },
+  {
+   "id": "S0-bedroom",
+   "resume": "01a1e44d-5272-7b40-b7a4-1537f6ef8a0b",
+   "edit_last": 1,
+   "aspect": "16:9",
+   "out": "projects/thoda-waqt-hi/board/frames/S0-bedroom.png",
+   "note": "fix: cool grey-blue rainy 6 am light (was warm beige), a little lived-in",
+   "prompt": "Edit the last image. Keep EVERYTHING identical: the same camera, room, walls, window, bed, door, wardrobe, table, hooks, fan, every object in the same place and size, the same anime style. Change ONLY the light and colour grade, and add two tiny lived-in touches: LIGHT: about 6 in the morning on an overcast rainy day, NO lamp or bulb on in this room. The whole room is lit by cool, soft, grey-blue daylight coming only from the window on the left: the walls read cool pale grey-blue off-white (not beige, not yellow), the sheet a pale blue-grey, the wood a muted cool brown, soft shadows, the right side and the far right corner a little dimmer than the window side. The ONLY warm light is the small faint warm glow of the kitchen bulb far down the corridor through the open door, staying inside the corridor. LIVED-IN: a pair of rubber slippers placed a little crooked under the table edge is NOT wanted; instead add only a phone charger cable hanging off the table edge and one shirt draped over the chair back. Nothing else changes."
+  }
+ ]
+}

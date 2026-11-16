@@ -1,0 +1,26 @@
+{
+ "defaults": {
+  "board": "projects/thoda-waqt-hi/board"
+ },
+ "jobs": [
+  {
+   "id": "S0-lead-morning",
+   "resume": "01a1e44d-5272-7063-9d4a-554272cebbc7",
+   "edit_last": 1,
+   "aspect": "16:9",
+   "out": "projects/thoda-waqt-hi/board/frames/S0-lead-morning.png",
+   "note": "fix: no orange under the eyes in view 1, everything else kept",
+   "prompt": "Edit the last image. Keep EVERYTHING identical; change ONLY this: in view 1 (the front standing figure, far left), the skin under and around both of his eyes is his natural warm brown skin, the same colour as his cheeks: remove the orange-red patch and any orange or red tint under the eyes and on the lower lids. His eyes stay as they are (gold eye on the picture left, dark brown eye on the picture right), tired, dry. Nothing else changes in any view."
+  },
+  {
+   "id": "S0-bedroom-view",
+   "aspect": "9:16",
+   "out": "projects/thoda-waqt-hi/board/frames/S0-bedroom-view.png",
+   "note": "scene view (camera A) drawn from the approved master",
+   "prompt": "Image 1 is the APPROVED master of this exact room: the MAP. Same room, same objects, same colours, same wall paint, same bedding pattern, same door, same anime style; only the camera moves. NO PEOPLE, 9:16, from the camera of Scene 2: standing on the open floor south of the bed's foot, a little toward the window side, lens about 1.25 m up, tilted down about 10 degrees, looking north-north-east along the bed. IN THE PICTURE: the FOOT EDGE of the bed runs across the lower middle (its top at about 60% down), with the empty spot where he will sit left of centre and the empty spot for Mother right of centre; the flat unslept bed runs away from us up the left and middle (sheet tucked, pillow and folded blanket at the far end against the north wall); the north wall fills the top; the OPEN DOOR is in the right half in depth (about 50 to 98% across; its lintel at or just above the top edge, its floor at about 62% down), the door leaf swung in on the right (hinges on the RIGHT jamb), the dim corridor with the faint warm kitchen light beyond. Pale floor tiles in the bottom fifth. The window is NOT in this view (it is out of frame on the left): only its cool soft light, falling from picture LEFT across the sheet, with the soft shadow of the window grille on the bed. Same time and light as the master: grey rainy 6 am, no lamp on. Style: the same as Scene 1 (reel 8 style: rich illustrated anime, ink outline, natural colours, nothing photo-real), one style for people and room. No text or numbers anywhere. Keep every object exactly as in image 1 where it is visible (the headboard, the bedding pattern, the folded quilt, the pillow, the backpack hook, the framed prints, the door and its handle side); do not add new furniture.",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S0-bedroom.png"
+   ]
+  }
+ ]
+}

@@ -63,6 +63,11 @@
     "why": "Nani's son, about 50, a busy city man, heard only through a phone (reel six, 2026-10-22). Our own Voice Design voice (eleven_ttv_v3, guidance 5), description b preview 1; recipe in brand/voice/README.md, candidates in projects/everyday-ai-diwali-safai-hi/media/voice/mama-cast/. Picked by measure: on his own shouted line (same text, same take, eleven_v4, stability 0.0) he sits at ~247 Hz vs PAPA ~203 Hz and BETA ~226 Hz (Papa's normal speaking ~139 to 143 Hz, NARRATOR ~97 Hz); his preview median ~204 Hz. His formants are clearly apart from Papa's (F1 592 vs 501, F3 2791 vs 2654 Hz), the dry floor is clean (-86 dB) and Whisper heard every word. Rejected: a2 (~115 Hz preview, formants a twin of Papa's and a noisy floor), a1/a3/b2 (within 1 semitone of Papa), b3 (Beta's range).",
     "record": "Record at STABILITY=0.0 with [hurried] [shouting]; recorded clean, the phone band and platform are added in the mix."
   },
+  "GIRL": {
+    "voice_id": "m8vKGp6nlSnFXrFvUX71",
+    "name": "Srishti J - Sarcastic, Relatable & Bold",
+    "why": "the girlfriend who ends it in Thoda Waqt Scene 1 (2026-11-16), about 22 to 25, cold and flat, irritated on 'Kaha tha to?'. Picked by measure (not yet by Sourabh's ear) from 5 library candidates on her real lines (eleven_v4, stability 0.0): neutral library speech ~258 Hz (young Hindi woman norm ~262; Mummy ~215, +3.2 st above her), on the cold lines ~219 Hz; timbre (MFCC) as far from Mummy and Neha as they are from each other; Whisper heard every word and read 'Kaha tha to?' as a real question. Rejected: Meher (timbre nearest Mummy, neutral ~188 Hz, too mature), Kanika and Tarini (customer-care voices, flat but read as an agent), Gargi (backup: young and raw, but Whisper misheard 'Kaha' and less bite on the irritated line). Candidates: projects/thoda-waqt-hi/audio/S1/girl-cast/."
+  },
   "OPERATOR": {
     "voice_id": "4Mhjd1Q9JRWcKfDQvn26",
     "name": "Gaia - Customer Service Agent",

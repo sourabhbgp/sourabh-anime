@@ -1,5 +1,18 @@
 # State
 
+## 2026-11-16 (afternoon): Thoda Waqt Scene 1 AUDIO APPROVED (branch `reel/10-thoda-waqt`)
+
+- Final: `projects/thoda-waqt-hi/audio/S1/FINAL.md` (round 6 + music option 6, Varun Sunil's "Snehithane" reprise;
+  36.7 s scene, `timing.json` is the animation's timing master). Lead voice = Chinku (BETA), take A1, soft and strong;
+  girl = new cast GIRL (Srishti J); rain at half; no muffle; only a small held-in cry after the tear.
+- OPEN before posting: the Snehithane reprise is not licensed and not in Instagram's library (see FINAL.md options).
+- New: `scripts/serve_listen.py` (listening pages that can seek); Edits for Mac MCP works (`metapilot-native`), an
+  optional last step for Instagram-library songs only (memory `edits-optional-last-step`). Research:
+  `docs/research/breakup-rain-scene-music-2026-11-16.md`, `ref-reel-breakup-edit-2026-11-16.md`.
+- NEXT: Scene 1 ANIMATION on the approved audio (motion design base: rain layers, push-ins, the tear; in-betweens
+  only on the knees, hand lift, hand fall), then Scene 2 the same way.
+
+
 ## 2026-11-16 (early morning): Reel 10 "Thoda Waqt" STARTED; Scene 1 storyboard APPROVED (branch `reel/10-thoda-waqt`)
 
 - Project `projects/thoda-waqt-hi/` (script.md = Sourabh's final script, 7 scenes, about 2:25, 9:16). Studio board

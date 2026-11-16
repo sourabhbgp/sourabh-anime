@@ -153,3 +153,159 @@ person, same place, only the camera and his position changing")
   gate bars and pillar fill the background close behind him (one step), soft focus, the lamp glow above them; never a
   house far away down the lane.
 - Same house drawing in every frame (copy S0-gate: door left with lamp above, window right, arched gate in front).
+
+# Scene 2: details (next morning with Mother, his bedroom)
+
+Added 2026-11-16 by the Scene 2 director. Cut list: `konte.json` (`S2-01`, `S2-01w`, `S2-02` to `S2-05`). Plain shot list: `S2-PLAN.md`.
+Sequence images: `S2-SECTIONS.md`. Approved refs win over anything here: `S0-mother`, `S0-lead-morning`, `S0-bedroom`
+(the MAP), `S0-bedroom-view`.
+
+## What the scene is about
+
+He has held it alone all night. She asks once, gets no answer, asks nothing more, and sits. It changes when her hand
+touches his shoulder: his fingers let go, then he does. He ends held, not healed.
+
+## Scene 2, the match (first frame = Scene 1's last frame)
+
+- Source: `frames/S1-08c.png` (version A's last frame; the heavier face edit is `../s1-recut/frames/S1-08c2.png`,
+  same head). The drawing is the truth: lay it over S2-01a at 50% and match the hair outline.
+- Numbers (from "The LAST frame" above, checked on S1-08c): head centre **45% across, 30% down**; crown at about
+  15% down, the lowest point of the hidden face about 45% down (head about 28 to 30% of frame height); hair outline
+  about 19 to 71% across (skull about 42% of frame width); bowed about **50 degrees**, turned about **25 degrees
+  toward frame right**; camera slightly above, about 10 degrees down; both shoulders in frame, lower on the right;
+  arms going down out of frame, hands not in frame; nose tip, closed lips and chin visible under the fringe.
+- What changes across the cut: wet night to damp morning (no drips, no gloss), warm lamp rim to a cool window rim
+  on the SAME side (upper left), gate and lit window behind him to bed and pale wall. What stays: head position,
+  size, angle, the mustard collar, the forward lean.
+- The match plate S2-01a is drawn a little wider than the match frame: its box (7, 7, 83.3, 83.3) is the first
+  frame of the scene (the numbers above hold INSIDE that box); in the whole plate the head centre is about 44.5%
+  across, 32% down, head about 24% of the height. S2-04 pushes in and ends exactly on that box.
+- In the wide S2-01b / S2-01c the same head sits at 36% across, 39% down, about 15% of the frame height; S2-01a is
+  the box (8.2, 19, 62.5, 62.5) of the wide, redrawn sharp.
+
+## Floor plan (from above; north at the top; the cameras look from the bottom of the plan)
+
+```
+        corridor: dim; a faint warm light from the kitchen, far to the left
+  N ==============================[   DOOR 0.9 m   ]==============+
+    | pillow, folded blanket        .             \               |
+  W | +--------------------+        .              \ door leaf:   | E wall:
+  I | |                    |        .  her path      hinged on    | wardrobe
+  N | |   BED 1.2 x 1.95 m |        .  (3 steps,     the RIGHT    |
+  D | |   NOT slept in     |        .   never drawn) jamb, open   |
+  O | |                    |        .                into the     |
+  W | |                    |        v                room         |
+    | +---[ HIM ]-[ MUM ]--+  <- the FOOT edge of the bed          |
+    |    (window  (door                                            |
+    |     side)    side)          open floor, pale tiles           |
+    |                                                              |
+    |  cam M / A            cam D           cam C                  |
+    |  (his front right,    (straight in    (his front right,      |
+    |   1.25 m up)           front, 0.95 m)  looking down)         |
+  S ============ study table, chair, shelf (never seen in Scene 2) +
+```
+
+- **Room:** about 3.0 m wide (west to east) by 3.4 m deep, at the back of the same house as `S0-gate`. Off-white
+  plastered walls a little marked, pale cream floor tiles, ceiling fan (off).
+- **Bed:** wooden, 1.2 m wide, in the north-west corner: one long side against the WEST wall under the window,
+  pillow end at the NORTH wall, FOOT end toward the cameras. NOT slept in: pale blue-grey cotton sheet flat and
+  tucked, pillow plump and smooth, a cotton blanket folded square beside the pillow.
+- **Window:** on the WEST wall above the bed's long side. Two-leaf wooden window, plain iron grille, glass shut,
+  rain on the glass; grey sky and wet leaves of the side yard outside; a thin pale curtain pushed aside. The only
+  light source in the room. It is out of frame (picture left) in cameras M, A, B and C; in camera D it shows far
+  back at the left edge.
+- **Door:** in the NORTH wall, just right of the bed's pillow end. Plain wooden door, hinged on its RIGHT jamb (as
+  the cameras see it), opening INTO the room, standing open at about 100 degrees from the first frame to the last.
+  Nobody opens or closes it.
+- **Him:** sits on the foot edge, on the window side (about 0.4 m from the west wall), facing the cameras (south),
+  feet on the floor. He does not get up, turn or shift in the whole scene. His only moves: fingers, mouth, then the
+  fold onto her shoulder.
+- **Mother:** stands just inside the door frame (S2-01c, S2-02), then sits on the foot edge to HIS LEFT (the door
+  side), a hand's width from him, her knees and body turned about 40 degrees toward him.
+- **Also in the room** (S0-bedroom): wardrobe on the east wall, study table with chair and blank-spined books on
+  the south side, two wall hooks with a shirt and a bag near the door. No text, no calendar numbers, no posters
+  with letters.
+
+## The line and screen sides (never flip)
+
+- He is screen LEFT, Mother is screen RIGHT, in all five cuts. She looks frame LEFT (and down) at him.
+- He never looks at her. His head stays turned about 25 degrees toward frame right, bowed.
+- She moves once, from the door (far, upper right) to the bed edge (near, right): toward the cameras. It is heard
+  over his hands at the start of S2-03 and is never drawn; her lap then slides into that picture.
+- All cameras stay on the open-floor side of the bed's foot (south). No reverse from the door side.
+
+## Cameras
+
+| Code | Where and how | Cuts |
+|---|---|---|
+| M | his front right, lens 1.25 m, about 10 degrees down, CLOSE: head and shoulders (the match framing, on a plate a little wider) | S2-01, S2-04 |
+| A | the same line further back, MEDIUM: him from the knees up left and low (head at 36% x, 39% y), the bed running away behind him, the door upper right (about 50 to 98% across), Mother's head about 72% across, 13 to 20% down | S2-01w |
+| B | low and near him (lens about 1.0 m, tilted up a little), slightly long lens: Mother WAIST UP in the door frame, face about 30% of frame width at 58% x, 30% y; his head a soft dark shape bottom left (at most a fifth of the frame) | S2-02 |
+| C | his front right, lens about 1.0 m, looking DOWN about 40 degrees into his lap: hands at 40% x, 42% y; the empty place on the bed in the right third | S2-03 |
+| D | straight in front of the bed's foot, LEVEL at chest height (0.95 m), MEDIUM two-shot from mid-thigh up; pushes 1.23 toward chest up. His head 36% x, 33% y (upright), hers 62% x, 30% y | S2-05 |
+
+What is directly behind the head, per camera: M and A: the flat bed and the pale north wall (door edge far right);
+B: the dim corridor wall and the door frame; D: the bed running straight back, the far wall, window far left, a
+sliver of the open door far right.
+
+## Light (locked)
+
+- About 6 in the morning, light rain all night and still falling. Overcast: cool, soft, grey-blue daylight, no
+  hard patches, soft shadows.
+- ONE source: the window on the west wall = from picture LEFT in every camera. It rims the top of his hair and
+  his shoulder on picture left (where the warm lamp rim was in Scene 1) and lights her face when she sits.
+- No lamp, no tube light in his room. The only warm light: the faint kitchen bulb down the corridor, seen through
+  the door; it edges Mother's hair and shoulder while she stands in the door. Once she sits, the warm things in the
+  picture are her saree and her skin.
+- The light does not change during the scene: nothing "gets better".
+- Added later in motion design, not drawn: the soft moving shadows of water running down the window glass on the
+  sheet and wall; breathing; the stroke of her hand.
+
+## Wardrobe and state
+
+**Him (continuity from Scene 1: the same clothes, about 8 hours later, never changed, never slept):**
+- Navy ringer tee, mustard collar and cuffs: DAMP, not soaked. Dried back to navy in places, with clearly darker
+  wet patches on both shoulders, the upper back and the sleeves; collar and cuffs a shade dark; wrinkled and creased
+  where it dried on him; no longer clinging, no gloss. The patches sit in the same places in every frame.
+- Black shorts: damp, matte, creased. Bare feet (the flip-flops stayed at the house door; barefoot indoors).
+- Hair: half dried in clumps, dishevelled, flat on top with stray tufts; the fringe still heavy and a little damp,
+  hanging over BOTH eyes while he bows. Same outline as S1-08c, but matte: no drips at the tips.
+- Skin dry: no drips, no beads, no wet sheen. Tired. Eyes (never shown) would be red-rimmed.
+- A slightly darker damp patch on the sheet where he sits.
+- Hands: fingers interlaced tight between his knees until S2-03d; no birthmark; half sleeves, so bare forearms.
+- 173 cm, average build, shoulders a bit broad, adult. Never childlike, also when he folds onto her shoulder.
+
+**Mother (just up, at home, 6 am):**
+- About 45 to 48, a clear adult, 157 cm, a little soft and full in the body. Round soft face a little fuller at
+  the jaw, smooth forehead, only fine lines, realistic eye size, no dark circles, warm brown skin. Reel 8 Mummy's
+  face family, healthy.
+- Hair black with a few grey strands at the temples, centre parting, a loose low bun from the night, a few strands
+  out. No flowers.
+- Soft washed dusty rose cotton home saree, thin maroon border, plain maroon blouse with elbow-length sleeves,
+  pallu over her LEFT shoulder. A little creased: she is not showroom-perfect at this hour.
+- Small maroon bindi, small gold ear studs, thin black-bead mangalsutra, TWO thin gold bangles on EACH wrist. Bare
+  feet. No make-up. Nothing in her hands.
+- Her hands in order: right hand on the door frame, left holding the pallu at her waist (door); both in her lap on
+  the pallu end (seated); LEFT hand to his near shoulder (S2-03c, S2-04, S2-05a); then LEFT hand on his hair and
+  RIGHT arm round his back, the right hand on his far shoulder (S2-05c to e).
+- His RIGHT hand ends on her LEFT upper arm, on the blouse sleeve, holding lightly.
+
+## Framing rules for this scene
+
+- Two people stack in depth or lean into one shape: far and high (her at the door) against near and low (him); in
+  the two-shot his fold makes one diagonal shape, her head above his.
+- Her face is the emotional face: about 30% of frame width in S2-02 and about 26% at the end of S2-05, with the
+  room still readable. His eyes are never shown; his mouth and chin are big in S2-04 (the match close).
+- Nothing important in the bottom 20%. In S2-05 the three hand contacts sit inside the end box.
+- One foreground only: his soft head and shoulder in S2-02 (bottom left, at most a fifth of the frame).
+- Each camera once; M twice on purpose (S2-01, S2-04).
+- Joins and moves (audit table in `S2-PLAN.md`): one hard cut (the match cut in), five soft cuts of 6 to 8 frames,
+  one dissolve (out, to Scene 3); four pose swaps of 8 frames, never within 0.5 s of a join; every camera move about
+  3% a second and never stopping at a join; entrances, the tear, the stroke and the lean are real movement.
+
+## The LAST frame of Scene 2 (end of the S2-05 push; Scene 3 dissolves from it)
+
+S2-05e inside the end box (9.3, 6.7, 81.3, 81.3): chest-up two-shot, his head on her right shoulder at about the
+centre left, her head above it right of centre, eyes closed, cheek on his hair, her left hand on the back of his
+head (the stroke ends near the nape), her right hand on his far shoulder, his right hand on her left upper arm. Cool light from the left. Scene 3A
+(she brings food, one afternoon) is a time jump: join by a slow dissolve, no match needed.
