@@ -1,0 +1,19 @@
+{
+ "defaults": {
+  "aspect": "16:9",
+  "board": "projects/thoda-waqt-hi/lead-options"
+ },
+ "jobs": [
+  {
+   "id": "S2SEQ-Q1C",
+   "prompt": "Image 1 is the five-panel storyboard image to EDIT. Image 2 is ONLY a framing reference for an extreme eye close-up from an earlier scene (do NOT copy its night light, its water drops on the hair or its wet skin). Image 3 is THE face of the young man. Edit image 1. Keep panels 1, 2, 3 and 5 EXACTLY as they are (panel 5, his face close-up with full eyes, is where a slow zoom-out ends). Replace ONLY PANEL 4 with an EXTREME CLOSE-UP of his EYES, framed like image 2: the two eyes across the middle of the panel and filling its width, from the brows to just below the lower lids and the top of the nose, the damp hair strands of his fringe hanging down across the top and between and over the eyes. It is the SAME drawing as panel 5, a sharp crop of panel 5 redrawn at full detail: the same hair strands in the same places, the same eye shape and gaze (looking a little to picture RIGHT, at his mother), the GOLD eye is his RIGHT eye on picture LEFT, the dark BROWN eye on picture right, the same cool soft morning light, the same skin tone. The eyes are FILLED with tears that do not fall: along each lower lid a standing line of water, a bright pale band gathering into one small bright bead at the inner corner that stays ON the lid; the eyes wet and glossy with an extra small highlight low in each iris, lower lid rims a little pink; inner ends of the brows lifted a little and together. NO tear has fallen: the skin below the lower lashes and on the nose is DRY and matte, no drop, no streak; the hair is damp but not dripping (no drops at the hair tips). No sparkle or star highlights, no sweat drops.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q1C.png",
+   "note": "C v3 (his note): panel 4 = extreme eye close-up (sharp crop of panel 5), slow zoom-out ends on panel 5; eyes full, no tear",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q1C.png",
+    "projects/thoda-waqt-hi/board/frames/S1-04en.png",
+    "brand/characters/lead/master-face.png"
+   ]
+  }
+ ]
+}

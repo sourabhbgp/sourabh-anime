@@ -1,0 +1,72 @@
+{
+ "shot2": {
+  "shot": 2,
+  "span": [
+   1.85,
+   3.95
+  ],
+  "frames": 49,
+  "changed_pixels_any_frame": 881930,
+  "face_changed_pixels_max": 0,
+  "rain_on_eyes_mouth_max_level": 0.0,
+  "tip_travel": [
+   {
+    "plate": "S1-01",
+    "layer": "hair",
+    "max_step_px": 0.83,
+    "peak_travel_px": 6.6
+   },
+   {
+    "plate": "S1-01",
+    "layer": "hem",
+    "max_step_px": 0.73,
+    "peak_travel_px": 4.7
+   }
+  ]
+ },
+ "shot4": {
+  "shot": 4,
+  "span": [
+   6.183,
+   9.85
+  ],
+  "frames": 87,
+  "changed_pixels_any_frame": 1041803,
+  "face_changed_pixels_max": 0,
+  "rain_on_eyes_mouth_max_level": 0.0,
+  "tip_travel": [
+   {
+    "plate": "S1-03c",
+    "layer": "hair tips",
+    "max_step_px": 0.47,
+    "peak_travel_px": 4.0
+   },
+   {
+    "plate": "S1-03d",
+    "layer": "hair tips",
+    "max_step_px": 0.47,
+    "peak_travel_px": 4.0
+   }
+  ]
+ },
+ "shot13": {
+  "shot": 13,
+  "span": [
+   24.404,
+   29.5
+  ],
+  "frames": 122,
+  "changed_pixels_any_frame": 1146748,
+  "face_changed_pixels_max": 0,
+  "rain_on_eyes_mouth_max_level": 0.0,
+  "tip_travel": []
+ },
+ "rain_clock": {
+  "same_particles_same_time": true,
+  "frame_to_frame_change_mean_range": [
+   0.00174,
+   0.00193
+  ],
+  "note": "rain positions are a function of scene time only (layers.rain_alpha); a join only blends the shots' light and mattes, the drops keep falling"
+ }
+}

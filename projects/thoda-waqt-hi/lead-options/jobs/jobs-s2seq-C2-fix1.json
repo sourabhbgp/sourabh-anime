@@ -1,0 +1,17 @@
+{
+ "defaults": {
+  "aspect": "16:9",
+  "board": "projects/thoda-waqt-hi/lead-options"
+ },
+ "jobs": [
+  {
+   "id": "S2SEQ-Q2C",
+   "prompt": "Image 1 is the three-panel storyboard image to EDIT. Edit image 1. Keep EVERYTHING identical in all three panels; change ONLY her face in PANELS 1 and 2: remove the small tear drops below her eyes: NO tear has fallen, her cheeks are dry and matte, no drop and no wet streak under either eye. Keep only a thin glossy wet line ALONG her lower lids (the water standing in her eyes). Her brows, eyes, mouth, head and everything else stay exactly as they are. Panel 3 does not change.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q2C.png",
+   "note": "C v2 fix: no tear fallen on her cheeks in panels 1-2 (wet lower lids only)",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q2C.png"
+   ]
+  }
+ ]
+}

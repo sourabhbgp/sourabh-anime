@@ -1,0 +1,17 @@
+{
+ "board": "projects/thoda-waqt-hi/board",
+ "defaults": {"aspect": "9:16"},
+ "jobs": [
+  {
+   "id": "S2-11c",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-11c.png",
+   "note": "redo batch 2: EDIT of S2-11b: only his head lifted a little toward her (no neck turn); door and Mother unchanged",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S2-11b.png",
+    "projects/thoda-waqt-hi/refs/lead-s2-master.png",
+    "projects/thoda-waqt-hi/board/work/s2c/cells/Q1C-3.png"
+   ],
+   "prompt": "Portrait 9:16 vertical film frame (keep it a tall 9:16 portrait), no borders, no text. Image 1 is the frame to EDIT. Keep image 1 exactly: the same camera, framing, room, light, the half-open door, the warm corridor light, and the mother at the door exactly as she is (same pose, same hands, same face, same place). Change ONLY THE YOUNG MAN'S HEAD, as in image 3 (the approved storyboard cell): he has LIFTED HIS HEAD A LITTLE toward his mother at the door: the head comes up from the deep bow to about halfway, tipped slightly toward picture RIGHT (toward the door), but he does NOT turn his neck: we still see him three-quarter from behind, his face still NOT visible (only the back and left side of his head, the edge of the ear, and at most the tip of his nose and jaw line). His damp half-dried hair is unchanged in shape and still hangs over his face. His shoulders, back, arms, clasped hands, legs, feet, clothes and his place on the bed stay EXACTLY as in image 1 (image 2 is his master, only to keep him the same person and the head the same size). Head the same size as in image 1. Nothing else changes. Style exactly as image 1. No text, no numbers, no letters anywhere."
+  }
+ ]
+}

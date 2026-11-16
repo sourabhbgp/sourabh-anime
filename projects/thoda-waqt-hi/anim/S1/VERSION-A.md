@@ -14,3 +14,4 @@
   fall with ONE new frame S1-07c (knees halfway) and a cut on the action into the top view on the splash. The knee
   insert alternate (S1-slideshow-vA-knee.mp4) rejected. This locks Step 1 (timing and shots). Open: S1-08c2 (heavier
   end face) not yet judged; the end-face edit goes in the motion step if he approves it.
+- 2026-11-16: the heavier end face (S1-08c2 to c6) dropped by Sourabh: "silent is the best". The end stays S1-08c.

@@ -1,0 +1,18 @@
+{
+ "defaults": {
+  "aspect": "16:9",
+  "board": "projects/thoda-waqt-hi/lead-options"
+ },
+ "jobs": [
+  {
+   "id": "S2SEQ-Q1C",
+   "note": "toned down (his note): adult restraint in the eye close-up and the face; eyes full, no red nose, no puffy lids or cheeks, mouth closed, chin relaxed",
+   "prompt": "Image 2 is THE face of the young man (keep his identity). Image 1 is the five-panel storyboard image to EDIT. Edit image 1. Keep panels 1, 2 and 3 EXACTLY as they are. In PANEL 4 (the extreme eye close-up) and PANEL 5 (the zoomed-out face) keep the framing, camera, the damp hair strands across his face, the gaze (a little to picture RIGHT), the GOLD eye on picture LEFT and the BROWN eye on picture right, the clothes, room and light; change ONLY his expression, toning it DOWN to an ADULT man of about 20 quietly holding it in: eyes full and glassy with tears that do not fall, a shining line of water standing on the lower lids, the lid rims only a little red; the inner ends of the brows only slightly raised, the brows otherwise level (no heavy frown, no deep crease); the lower lids NOT puffy; NO red nose (normal skin colour on the nose); in panel 5 the mouth CLOSED and gently pressed, corners level or barely down, the chin smooth and relaxed (NOT crumpled or dimpled), the cheeks lean (no puffy or round cheeks), only a faint tiredness. No tear on the cheeks, skin dry below the lashes. Keep the full picture edge to edge: no white borders or bars.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q1C.png",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q1C.png",
+    "brand/characters/lead/master-face.png"
+   ]
+  }
+ ]
+}

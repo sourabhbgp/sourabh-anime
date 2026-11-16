@@ -1,0 +1,17 @@
+{
+ "defaults": {
+  "aspect": "16:9",
+  "board": "projects/thoda-waqt-hi/lead-options"
+ },
+ "jobs": [
+  {
+   "id": "S2SEQ-Q2B",
+   "prompt": "Image 1 is the storyboard image to EDIT (four panels side by side). Edit image 1. Keep EVERYTHING identical in all four panels (camera, framing, bodies, clothes, her hands, the bed, the floor, the light); change ONLY his two hands in PANEL 4 (the rightmost panel): his grip has given way: the fingers have come UNDONE and the two hands have slid apart, each hand resting loose and separate on top of its own thigh near the knee, palms down or turned slightly in, fingers relaxed and a little curled, a clear gap of about a hand's width between the two hands; the hands do NOT touch each other and make NO shape (no heart, no triangle, no steeple). Knuckles their normal colour. Nothing else changes.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q2B.png",
+   "note": "fix: panel 4 hands come apart (was reading as a heart sign)",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q2B.png"
+   ]
+  }
+ ]
+}

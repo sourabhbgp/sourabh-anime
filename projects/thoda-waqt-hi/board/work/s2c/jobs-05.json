@@ -1,0 +1,28 @@
+{
+ "defaults": {
+  "aspect": "9:16",
+  "board": "projects/thoda-waqt-hi/board"
+ },
+ "jobs": [
+  {
+   "id": "S2-13b",
+   "prompt": "Portrait 9:16 vertical film frame. Image 1 is the frame to EDIT. Image 2 is the APPROVED storyboard cell for this frame: copy its placement, poses, camera and framing (it is a rough: redraw it at full quality). Edit image 1: keep EVERYTHING identical (camera, framing, room, light, every person, face, size and position) and change ONLY what this note says. FRAME S2-13b: EDIT of S2-13a: only the door and her left arm: the door FULLY open (a narrow strip at the far right edge), the whole doorway open behind her, more warm light along her hair; her left arm coming down, hand relaxed. Her face, head, braid, right hand and saree unchanged.  Quality: a finished full-detail frame, the hero exactly like his references (the GOLD eye is his RIGHT eye on picture LEFT, the dark BROWN eye on picture right), head the right size for his body. Nothing photo-real. No text, no numbers, no borders.",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-13b.png",
+   "note": "EDIT of S2-13a: only the door and her left arm: the door FULLY open (a narrow strip at the far right edge), the whole doorway open behind he",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S2-13a.png",
+    "projects/thoda-waqt-hi/board/work/s2c/cells/Q2C-2.png"
+   ]
+  },
+  {
+   "id": "S2-14c",
+   "prompt": "Portrait 9:16 vertical film frame. Image 1 is the frame to EDIT. Image 2 is the APPROVED storyboard cell for this frame: copy its placement, poses, camera and framing (it is a rough: redraw it at full quality). Edit image 1: keep EVERYTHING identical (camera, framing, room, light, every person, face, size and position) and change ONLY what this note says. FRAME S2-14c: EDIT of S2-14b: her RIGHT hand resting on the top of his LEFT shoulder (palm down, fingers toward his neck, bangles at the wrist); and his hands let go: loose and apart on his thighs, a gap between them, making no shape.  Quality: a finished full-detail frame, the hero exactly like his references (the GOLD eye is his RIGHT eye on picture LEFT, the dark BROWN eye on picture right), head the right size for his body. Nothing photo-real. No text, no numbers, no borders.",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-14c.png",
+   "note": "EDIT of S2-14b: her RIGHT hand resting on the top of his LEFT shoulder (palm down, fingers toward his neck, bangles at the wrist); and his h",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S2-14b.png",
+    "projects/thoda-waqt-hi/board/work/s2c/cells/Q2C-5.png"
+   ]
+  }
+ ]
+}

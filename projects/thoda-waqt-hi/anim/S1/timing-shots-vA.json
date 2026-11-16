@@ -960,25 +960,25 @@
   {
    "shot": 15,
    "ids": [
-    "S1-08b",
-    "S1-08c"
+    "S1-08b3",
+    "S1-08c3"
    ],
    "start": 32.4,
    "end": 34.67,
    "length": 2.27,
    "plates": [
-    "frames/S1-08b.png",
-    "frames/S1-08c.png"
+    "frames/S1-08b3.png",
+    "frames/S1-08c3.png"
    ],
    "zoom": {
-    "S1-08b": "1.180 to 1.350, centre (46.8, 42.4) to (48.8, 44.8)",
-    "S1-08c": "still, full frame"
+    "S1-08b3": "1.180 to 1.350, centre (46.8, 42.4) to (48.8, 44.8)",
+    "S1-08c3": "full plate at 34.17, then a creep of 0.75% a second to the last frame; at the cut 34.67 (Scene 2's match frame) zoom 1.0037, box [0.0, 0.0, 99.63, 99.63]"
    },
    "ease": "end",
    "dissolves": [
     {
-     "from": "S1-08b",
-     "to": "S1-08c",
+     "from": "S1-08b3",
+     "to": "S1-08c3",
      "start": 33.837,
      "frames": 8
     }

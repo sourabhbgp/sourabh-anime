@@ -1,0 +1,18 @@
+{
+ "defaults": {
+  "aspect": "9:16",
+  "board": "projects/thoda-waqt-hi/board"
+ },
+ "jobs": [
+  {
+   "id": "S2-12b",
+   "prompt": "Portrait 9:16 vertical film frame (keep it a tall 9:16 portrait). Image 1 is the frame to EDIT. Image 2 is the approved Scene 1 frame of the same young man (his face, proportions and rendering). Edit image 1. Give the young man a LIGHT athletic hint: shoulders slightly broader and a little more defined, a bit of shoulder and chest shape showing under the loose damp tee, a firm adult neck. A little muscular is fine, but NOT bulky and NOT gym-muscular: still a lean average young man. Keep EVERYTHING else identical: the same face and features, hair, eyes (gold on picture LEFT, brown on picture right), the expression (eyes full of standing water, mouth closed, no tear on the cheek), the damp matte tee, the framing, the window, curtain and bed behind him, the light. No text, no borders.",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-12b.png",
+   "note": "his note: a little muscular (light athletic hint under the tee), not bulky; all else kept",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S2-12b.png",
+    "projects/thoda-waqt-hi/board/frames/S1-03d.png"
+   ]
+  }
+ ]
+}

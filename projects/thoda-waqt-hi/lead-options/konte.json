@@ -48,33 +48,6 @@
    ]
   },
   {
-   "id": "SEQ-V1",
-   "scene": "Scene 1 sequences, version 1 (7.5-8/10)",
-   "action": "Kept as is (Sourabh). Version 2 with bolder camera comes next.",
-   "panels": [
-    {
-     "img": "frames/SEQ1-P1.png",
-     "note": "P1 0:00-0:08 she ends it: low two-shot, her hand tightens on the umbrella, him over her shoulder"
-    },
-    {
-     "img": "frames/SEQ1-P2.png",
-     "note": "P2 0:08-0:18 he tries to speak: his face, his dripping hand, his line, her umbrella rim"
-    },
-    {
-     "img": "frames/SEQ1-P3.png",
-     "note": "P3 0:18-0:24 her answer: his face from a little above, ECU eyes, one small tear (world goes quiet)"
-    },
-    {
-     "img": "frames/SEQ1-P4.png",
-     "note": "P4 0:24-0:31 she leaves: wide, her boot in the puddle, over his shoulder down the lane, his gaze drops"
-    },
-    {
-     "img": "frames/SEQ1-P5.png",
-     "note": "P5 0:31-0:43 he breaks: low wide, knee into the puddle, high wide, bowed close, hands grip, drop in the puddle"
-    }
-   ]
-  },
-  {
    "id": "SEQ-V2",
    "scene": "Scene 1 sequences, version 2 (bolder camera, body language)",
    "action": "Fable director's v2: pictures that answer each other (feet twice, his hand twice, the high frame twice), her body says she is done, the first tear on his hand.",
@@ -109,61 +82,33 @@
     {
      "img": "frames/MOV-1.png",
      "note": "Option 1 (not used)"
-    },
-    {
-     "img": "frames/MOV-2.png",
-     "note": "Option 2 (not used)"
-    },
-    {
-     "img": "frames/MOV-3.png",
-     "note": "Option 3 (not used)"
     }
    ]
   },
   {
    "id": "S2SEQ",
    "scene": "Scene 2 sequences",
-   "action": "Scene 2 split into its 4 sections (board/S2-SECTIONS.md); TWO variations of each section's sequence (A and B). Pick the variation that works per section (approve it, reject the other); then the full-size frames are drawn from the picked cells.",
+   "action": "Scene 2 sequences, variation C only (Sourabh's staging; A and B discarded 2026-11-16). Approve each; then the full-size frames are drawn from them.",
    "panels": [
     {
-     "img": "frames/S2SEQ-Q1A.png",
+     "img": "frames/S2SEQ-Q1C.png",
      "aspect": "16:9",
-     "note": "Section Q1, variation A"
+     "note": "Section Q1, variation C (Sourabh's: half-open door, his welling eyes)"
     },
     {
-     "img": "frames/S2SEQ-Q1B.png",
+     "img": "frames/S2SEQ-Q2C.png",
      "aspect": "16:9",
-     "note": "Section Q1, variation B"
+     "note": "Section Q2, variation C (Sourabh's: half-open door, his welling eyes)"
     },
     {
-     "img": "frames/S2SEQ-Q2A.png",
+     "img": "frames/S2SEQ-Q3C.png",
      "aspect": "16:9",
-     "note": "Section Q2, variation A"
+     "note": "Section Q3, variation C: continues the approved Q1C staging"
     },
     {
-     "img": "frames/S2SEQ-Q2B.png",
+     "img": "frames/S2SEQ-Q4C.png",
      "aspect": "16:9",
-     "note": "Section Q2, variation B"
-    },
-    {
-     "img": "frames/S2SEQ-Q3A.png",
-     "aspect": "16:9",
-     "note": "Section Q3, variation A"
-    },
-    {
-     "img": "frames/S2SEQ-Q3B.png",
-     "aspect": "16:9",
-     "note": "Section Q3, variation B"
-    },
-    {
-     "img": "frames/S2SEQ-Q4A.png",
-     "aspect": "16:9",
-     "note": "Section Q4, variation A"
-    },
-    {
-     "img": "frames/S2SEQ-Q4B.png",
-     "aspect": "16:9",
-     "note": "Section Q4, variation B"
+     "note": "Section Q4, variation C: continues the approved Q1C staging"
     }
    ]
   }

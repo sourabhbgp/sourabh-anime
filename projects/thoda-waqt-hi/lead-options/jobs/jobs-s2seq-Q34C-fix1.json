@@ -1,0 +1,27 @@
+{
+ "defaults": {
+  "aspect": "16:9",
+  "board": "projects/thoda-waqt-hi/lead-options"
+ },
+ "jobs": [
+  {
+   "id": "S2SEQ-Q3C",
+   "note": "fix: his hands stay loose and apart (they let go at the end of Q2C)",
+   "prompt": "Image 1 is the two-panel storyboard image to EDIT. Image 2 is the sequence just before it (its last panel shows his hands already let go). Edit image 1. Keep EVERYTHING identical in both panels (his face, the tear in panel 2, her face, her hand on his shoulder, clothes, room, light, framing); change ONLY HIS HANDS in BOTH panels: they are NOT interlaced any more: the two hands rest loose and apart on his thighs near the knees, palms down, fingers relaxed and a little curled, a clear gap between them, making no shape, exactly as at the end of image 2.",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q3C.png",
+    "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q2C.png"
+   ],
+   "out": "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q3C.png"
+  },
+  {
+   "id": "S2SEQ-Q4C",
+   "note": "fix: no clinging hug: his left hand rests lightly on the end of her pallu in her lap",
+   "prompt": "Image 1 is the five-panel storyboard image to EDIT. Edit image 1. Keep EVERYTHING identical (camera, room, framing, both faces, her right arm round his back, her left hand on his hair, his head on her shoulder, clothes, light). Change ONLY HIS LEFT ARM in PANELS 3, 4 and 5: he is NOT hugging her: his arm does NOT go around or across her waist or body. Instead his left forearm rests on his own thigh and his LEFT HAND lies lightly on the end of her pallu in her lap beside him, fingers loosely closed on the cloth, the wrist relaxed. Fill what his arm covered with her saree as it naturally is. Panels 1 and 2 do not change at all.",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q4C.png"
+   ],
+   "out": "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q4C.png"
+  }
+ ]
+}

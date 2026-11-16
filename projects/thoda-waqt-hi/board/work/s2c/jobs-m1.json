@@ -1,0 +1,20 @@
+{
+ "defaults": {
+  "aspect": "9:16",
+  "board": "projects/thoda-waqt-hi/board"
+ },
+ "jobs": [
+  {
+   "id": "S2-12b",
+   "prompt": "Portrait 9:16 vertical film frame (keep it a tall 9:16 portrait). Image 1 is the frame to EDIT. Image 2 is the MASTER for the young man this morning (body, build, damp clothes, hair). Image 3 is his Scene 1 face close-up (his face and the rendering). Image 4 is a second Scene 1 face close-up of him. Edit image 1. Change ONLY THE YOUNG MAN so he is exactly this one person. HE IS ONE FIXED PERSON: FACE exactly the Scene 1 face (image 3): a slightly long face, a slim defined jaw and chin, high cheekbones, a straight nose, the same eye shape; the GOLD eye is his RIGHT eye on picture LEFT, the dark BROWN eye on picture right; black hair in the same shape, here damp and half dried, a heavy fringe with strands over the forehead. AGE: a young adult of about 20: an adult jaw and neck (a hint of the Adam's apple), adult proportions, NEVER boyish, never a child's round face or big head. BUILD and CLOTHES exactly as image 2 (his master for this morning): slim and lean, narrow gently sloping shoulders (at the seams about 1.6 times the width of his head including the hair), a thin neck and thin arms, the oversized navy ringer tee hanging loose, DAMP and MATTE with darker damp patches on the shoulders and sleeves (no gloss), mustard collar and cuffs, damp black shorts, bare feet; head the right size for his body. RENDERING: the rich Scene 1 rendering (fine ink lines, soft painted shading), in this frame's cool grey morning light. Keep his gaze (a little to picture RIGHT), his restrained expression (inner brows slightly up, eyes full of standing water on the lower lids, rims a little red, mouth closed, no tear on the cheek), the framing, the window and curtain behind him. No text, no borders.",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-12b.png",
+   "note": "master for this camera: him as ONE person (S0-lead-morning build and clothes, Scene 1 face, young adult)",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S2-12b.png",
+    "projects/thoda-waqt-hi/board/frames/S0-lead-morning.png",
+    "projects/thoda-waqt-hi/board/frames/S1-02a.png",
+    "projects/thoda-waqt-hi/board/frames/S1-03c.png"
+   ]
+  }
+ ]
+}

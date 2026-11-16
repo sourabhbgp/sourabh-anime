@@ -1,0 +1,26 @@
+{
+ "defaults": {
+  "aspect": "16:9",
+  "board": "projects/thoda-waqt-hi/lead-options"
+ },
+ "jobs": [
+  {
+   "id": "S2SEQ-Q4A",
+   "prompt": "Image 1 is the five-panel storyboard image to EDIT. Edit image 1. Keep EVERYTHING identical (the camera, room, framing, both faces, her hands on his head and back, his head on her shoulder, the clothes, the light); change ONLY HIS RIGHT ARM in PANELS 3, 4 and 5: he is NOT hugging or clutching her: his arm does NOT wrap around her body or reach across her. Instead his right forearm hangs down between them and his RIGHT HAND rests LIGHTLY on her NEAR upper arm (her left arm, the one on the side next to him), on the maroon blouse sleeve, fingers loosely closed on the cloth, the wrist relaxed. Fill what his arm used to cover with her saree and blouse as they naturally are. Panels 1 and 2 do not change at all.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q4A.png",
+   "note": "fix: his hand rests lightly on her near upper arm (was a clinging hug across her body)",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q4A.png"
+   ]
+  },
+  {
+   "id": "S2SEQ-Q4B",
+   "prompt": "Image 1 is the five-panel storyboard image to EDIT. Edit image 1. Keep EVERYTHING identical (the camera, room, framing, both faces, her hands on his head and back, his head on her shoulder, the clothes, the light); change ONLY HIS RIGHT ARM in PANELS 3, 4 and 5: he is NOT hugging or clutching her: his arm does NOT wrap around her body or reach across her. Instead his right forearm hangs down between them and his RIGHT HAND rests LIGHTLY on her NEAR upper arm (her left arm, the one on the side next to him), on the maroon blouse sleeve, fingers loosely closed on the cloth, the wrist relaxed. Fill what his arm used to cover with her saree and blouse as they naturally are. Panels 1 and 2 do not change at all.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q4B.png",
+   "note": "fix: his hand rests lightly on her near upper arm (was a clinging hug across her body)",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q4B.png"
+   ]
+  }
+ ]
+}

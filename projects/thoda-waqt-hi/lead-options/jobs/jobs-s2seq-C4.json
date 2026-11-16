@@ -1,0 +1,18 @@
+{
+ "defaults": {
+  "aspect": "16:9",
+  "board": "projects/thoda-waqt-hi/lead-options"
+ },
+ "jobs": [
+  {
+   "id": "S2SEQ-Q1C",
+   "prompt": "Image 1 is the five-panel storyboard image to EDIT. Image 2 is THE face of the young man (keep his identity). Edit image 1. Keep panels 1, 2 and 3 EXACTLY as they are. In PANEL 4 (the extreme close-up of his eyes) and PANEL 5 (his face close-up, where the slow zoom-out from the eyes ends) keep the framing, the camera, the damp hair strands across his face, his head position, the gaze (a little to picture RIGHT, at his mother), the GOLD eye on picture LEFT and the BROWN eye on picture right, the clothes, the room and the light exactly as they are; change ONLY his facial expression, the SAME in both panels (panel 4 shows the eye region of panel 5): his whole FACE looks like he has been crying all night and is holding the rest in: the inner ends of both brows pushed UP and drawn together, a clear crease between them (heartbreak, not anger: the brows are never pulled down); upper lids a little heavy and tired but both irises fully visible; the lower lids PUFFY and swollen, the rims and the inner corners red-pink; a soft redness around the eyes and on the tip of the nose; the eyes FILLED with tears that do not fall: a thick standing line of water along each lower lid, gathering into a small bright bead at the inner corner that stays ON the lid, the eyes wet and glistening with an extra small highlight low in each iris; lips pressed together with the mouth corners pulled DOWN; the chin tight and crumpled (dimpled, the lower lip pushed up); a tired, drawn, worn look in the cheeks. NO tear has fallen: below the lower lashes the cheeks, the side of the nose and the chin are DRY and matte, no drop, no streak. Eyes open, not squeezed; mouth shut, no teeth. Not calm, not blank, not a plea, not a glare. In panel 4 show it in the eye region: the pushed-up inner brows and crease, the puffy red-rimmed lower lids, the full standing water, the redness at the eyes and the top of the nose. No sparkle or star highlights, no sweat drops, no blush lines.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q1C.png",
+   "note": "C v4 (his note): eye close-up then zoom-out face; whole face cried-all-night (brows up and together, puffy red lids, red nose tip, corners down, crumpled chin), eyes full, no tear on the cheek",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q1C.png",
+    "brand/characters/lead/master-face.png"
+   ]
+  }
+ ]
+}

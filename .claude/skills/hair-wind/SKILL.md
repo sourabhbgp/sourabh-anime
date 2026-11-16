@@ -66,3 +66,9 @@ The fringe should lead: at breeze-to-steady about 34 px fringe vs 23 px back at 
 
 New lock shapes instead of only bending the drawing; sleeves and clothes on the same gust (storm); fringe swing for
 wind from above or below; generalise the mask and eye-zone steps so a new shot needs no hand-tuning.
+
+## Verdict on close-ups (Sourabh, 2026-11-16, Thoda Waqt S1 motion v2)
+
+The pinned travelling-wave deformation reads as "a wave going through" on CLOSE elements (hair in close and medium
+shots, near leaves, near cloth). Use it only on DISTANT foliage (small background trees, far plants) where the eye
+does not study it. Close hair or cloth that must move needs drawn frames (held drawings / in-betweens), not warps.

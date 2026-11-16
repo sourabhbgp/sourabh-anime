@@ -309,3 +309,6 @@ S2-05e inside the end box (9.3, 6.7, 81.3, 81.3): chest-up two-shot, his head on
 centre left, her head above it right of centre, eyes closed, cheek on his hair, her left hand on the back of his
 head (the stroke ends near the nape), her right hand on his far shoulder, his right hand on her left upper arm. Cool light from the left. Scene 3A
 (she brings food, one afternoon) is a time jump: join by a slow dissolve, no match needed.
+
+**Wind, updated 2026-11-16 (motion design):** the light breeze blows to picture LEFT in every shot (matches the approved
+S1-01 drawing, her hair and skirt drawn blown left); earlier "left to right" lines are replaced by this.

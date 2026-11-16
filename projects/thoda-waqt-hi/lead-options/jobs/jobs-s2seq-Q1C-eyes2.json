@@ -1,0 +1,18 @@
+{
+ "defaults": {
+  "aspect": "16:9",
+  "board": "projects/thoda-waqt-hi/lead-options"
+ },
+ "jobs": [
+  {
+   "id": "S2SEQ-Q1C",
+   "note": "panel 4 redrawn to match Scene 1's eye close-up (SEQ1-P3), cool morning light, eyes full, no tear on the cheek",
+   "prompt": "Image 1 is the five-panel storyboard image to EDIT. Image 2 is the REFERENCE for panel 4: its MIDDLE and RIGHT panels are the eye close-up to match. Edit image 1. Keep panels 1, 2, 3 and 5 EXACTLY as they are. Redraw ONLY PANEL 4 to match the eye close-up of image 2: the same framing (the panel filled by BOTH eyes side by side across its width, sitting a little below the middle; the dark fringe of hair strands falling across from the top edge over the brows and between the eyes; framed from the hair down to about mid-nose, the nose bridge running down to the bottom edge; NO mouth, NO chin), the same rich, detailed illustrated style, line weight and eye drawing (detailed irises with layered highlights, crisp lashes, heavy dark brows). The GOLD eye on picture LEFT, the BROWN eye on picture right. CHANGES from image 2: this is the next MORNING indoors, so the light is cool, soft grey-blue daylight (no warm lamp glow, no orange cast); the hair is DAMP and matte, half dried: NO water drops on the hair, the forehead or the skin; the face is the same adult as panel 5, quietly holding it in: inner brows only slightly up, eyes FULL of tears that do not fall: a glistening line of water standing along each lower lid, at most a small tear bead forming at an inner corner that stays on the lid; the lid rims only a little red; skin dry below the lashes, no tear on the cheek, no red nose. Keep the full picture edge to edge: no white borders or bars.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q1C.png",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q1C.png",
+    "projects/thoda-waqt-hi/lead-options/frames/SEQ1-P3.png"
+   ]
+  }
+ ]
+}

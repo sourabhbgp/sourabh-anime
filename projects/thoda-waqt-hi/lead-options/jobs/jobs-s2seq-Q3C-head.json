@@ -1,0 +1,20 @@
+{
+ "defaults": {
+  "aspect": "16:9",
+  "board": "projects/thoda-waqt-hi/lead-options"
+ },
+ "jobs": [
+  {
+   "id": "S2SEQ-Q3C",
+   "note": "fix (his reject): his head back to body size (about her head size, narrower than his shoulders), damp hair flatter; face restrained; one thin tear in panel 2",
+   "prompt": "Image 1 is the storyboard image to REDRAW (keep its camera, framing, room, light, her figure and face, her hand on his shoulder, his clothes and hands exactly). Image 2 is his approved BODY and build (about 8 head-lengths tall, average build, shoulders a little broad). Image 3 is the sequence just before (his head size against hers in its panels 3 to 5 is correct). Image 4 is THE face of the young man. A two-panel storyboard, two tall portrait panels side by side, the same as image 1, with ONE correction in BOTH panels: HIS HEAD is the right size for his body: an adult of about 8 head-lengths, his head (with hair) about the same size as his mother's head or only slightly larger, and clearly narrower than his shoulders (about a third of his shoulder width plus the hair); the HAIR is DAMP and half dried, lying flatter and heavier against the head in clumps, with damp strands over the forehead and eyes (NOT dry, NOT spiky, NOT a big volume of hair). Keep his restrained adult face: inner brows only slightly up, eyes glassy with water on the lower lids, rims a little red, lips pressed, mouth CLOSED, jaw set, the GOLD eye on picture LEFT and the BROWN eye on picture right. PANEL 1: no tear. PANEL 2: the same face with ONE thin tear running down his cheek beside his nose, mouth still closed. His hands rest loose and apart on his thighs in both panels. Her: exactly as in image 1 (dry eyes, soft and calm, her right hand on his left shoulder). No text, no white borders.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q3C.png",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q3C.png",
+    "brand/characters/lead/body.png",
+    "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q2C.png",
+    "brand/characters/lead/master-face.png"
+   ]
+  }
+ ]
+}

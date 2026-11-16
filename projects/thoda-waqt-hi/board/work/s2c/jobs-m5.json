@@ -1,0 +1,17 @@
+{
+ "defaults": {
+  "aspect": "9:16",
+  "board": "projects/thoda-waqt-hi/board"
+ },
+ "jobs": [
+  {
+   "id": "S2-12b",
+   "prompt": "Portrait 9:16 vertical film frame (keep it a tall 9:16 portrait). Image 1 is the frame to EDIT. Edit image 1. Keep his FACE, hair and head EXACTLY as they are: the same size, the same position in the frame, the same features and expression (eyes full of standing water, gold eye on picture LEFT, brown on picture right, mouth closed, no tear on the cheek). Change ONLY his shoulders and chest: draw them at their NATURAL width for this head size, as in a real close-up: his shoulders are WIDER than now and run out past BOTH the left and right edges of the frame, cut by the frame (the sleeves can be outside the frame). Do NOT shrink or squeeze the body to fit inside the frame. A light athletic hint under the loose damp matte navy tee, mustard collar; not bulky. Keep the window, curtain, bed and light behind him. No text, no borders.",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-12b.png",
+   "note": "his note: natural close-up crop, shoulders at natural width run past the frame edges (not squeezed); face unchanged",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S2-12b.png"
+   ]
+  }
+ ]
+}

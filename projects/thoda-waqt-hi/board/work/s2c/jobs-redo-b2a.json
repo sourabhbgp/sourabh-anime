@@ -1,0 +1,19 @@
+{
+ "board": "projects/thoda-waqt-hi/board",
+ "defaults": {"aspect": "9:16"},
+ "jobs": [
+  {
+   "id": "S2-11b",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-11b.png",
+   "note": "redo batch 2: EDIT of approved S2-11a: only the door (half open) and Mother peeking in; him unchanged (S2-CAMERAS.md row S2-11)",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S2-11a.png",
+    "projects/thoda-waqt-hi/refs/lead-s2-master.png",
+    "projects/thoda-waqt-hi/board/frames/S0-mother.png",
+    "projects/thoda-waqt-hi/board/work/s2c/cells/Q1C-2.png",
+    "projects/thoda-waqt-hi/board/frames/S0-bedroom-view.png"
+   ],
+   "prompt": "Portrait 9:16 vertical film frame (keep it a tall 9:16 portrait), no borders, no text. Image 1 is the APPROVED frame to EDIT. Keep image 1 exactly: the same camera, framing, room, light, bed, window, curtain, framed prints, hooks with the backpack, rug, ceiling fan, study table, and the young man exactly as he is (same pose, head bowed, same place, same size, same clothes; image 2 is his master, only to keep him the same person). Change ONLY TWO THINGS. (1) THE DOOR: it is now HALF OPEN, about 45 degrees: the same door leaf, still hinged on its RIGHT jamb, has swung INTO the room toward us on the right, so we see the leaf at an angle on the right side of the doorway, its steel lever on the free edge, and the open gap is on the LEFT side of the doorway. Through the gap: the dim corridor as in image 5, with a faint WARM kitchen light far down it; a thin warm wedge of light falls through the gap onto the floor tiles just inside the door. The door frame stays in the same place and size as in image 1. (2) MOTHER at the door, as in image 4 (the approved storyboard cell): she stands ON THE THRESHOLD in the gap, has NOT come into the room, and peeks in round the door's free edge, her body and face turned toward him (toward picture LEFT and a little down). Her RIGHT hand rests flat on the LEFT door jamb; her LEFT hand holds the door's free edge near the lever. Her size is right for her place: she is at the door about 2 m behind him, so she is smaller in the frame than him, her head well below the door's top, standing on the same floor level, bare feet on the threshold. MOTHER exactly as image 3 (her approved sheet): an Indian mother of about 40 to 45, a clear adult, a little soft and full in the body, round soft face, realistic eye size, black hair with a few grey strands in one loose braid over her shoulder, a few strands loose, centre parting with red sindoor, a small red bindi; a soft washed dusty rose cotton saree with a thin maroon border, maroon blouse with short sleeves, pallu over her LEFT shoulder; two thin gold bangles on each wrist; bare feet. Her face: soft and worried, inner ends of her brows a little up, eyes open and DRY (no tears, no wet eyes, no shine), lips closed; calm, gentle, strong for him; she never cries. The warm corridor light edges her hair and shoulder softly; the room itself stays cool grey-blue morning light from the window on the left. Nothing else changes: same young man, same pose, same room. Style exactly as image 1. No text, no numbers, no letters anywhere."
+  }
+ ]
+}

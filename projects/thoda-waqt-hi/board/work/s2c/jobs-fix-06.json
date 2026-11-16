@@ -1,0 +1,41 @@
+{
+ "defaults": {
+  "aspect": "9:16",
+  "board": "projects/thoda-waqt-hi/board"
+ },
+ "jobs": [
+  {
+   "id": "S2-11c",
+   "prompt": "Portrait 9:16 vertical film frame. Image 1 is the frame to EDIT. Image 2 is the APPROVED storyboard cell for this frame: copy its placement, poses, camera and framing (it is a rough: redraw it at full quality). Image 3 is his master face (copy the face exactly). Image 4 is the young man in four APPROVED frames from Scene 1 of this film: he must look exactly like THAT young man (face, slim build, rendering). Edit image 1: keep EVERYTHING identical (camera, framing, room, light, every person, face, size and position) and change ONLY what this note says. FRAME S2-11c: EDIT of S2-11b: only his head: lifted a little toward her (no neck turn, shoulders unchanged), damp hair still over his face.  HIM: he must look exactly like the young man of the Scene 1 reference sheet (attached): the Scene 1 face (slightly long face, slim defined jaw, the same eyes, nose and mouth) and the Scene 1 rendering (fine ink lines, soft painted shading). BUILD as Scene 1 (measured on S1-02a): his shoulder width is only about 1.6 times the width of his head including the hair (about 2.8 times the width of his face): NARROW, gently SLOPING shoulders, a thin neck, thin upper arms and wrists, a slim lean chest, no muscle at all; the oversized navy tee hangs LOOSE off his shoulders with soft folds and drop-shoulder seams. The tee is DAMP, not wet: MATTE cloth with a few darker damp patches on the shoulders and sleeves, NO gloss, NO shine, NO wet sheen; skin dry. The output is a tall 9:16 portrait. Quality: a finished full-detail frame, the hero exactly like his references (the GOLD eye is his RIGHT eye on picture LEFT, the dark BROWN eye on picture right), head the right size for his body. Nothing photo-real. No text, no numbers, no borders.",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-11c.png",
+   "note": "EDIT of S2-11b: only his head: lifted a little toward her (no neck turn, shoulders unchanged), damp hair still over his face.",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S2-11b.png",
+    "projects/thoda-waqt-hi/board/work/s2c/cells/Q1C-3.png",
+    "brand/characters/lead/master-face.png",
+    "projects/thoda-waqt-hi/board/work/s2c/S1-HERO-REF.png"
+   ]
+  },
+  {
+   "id": "S2-14c",
+   "prompt": "Portrait 9:16 vertical film frame. Image 1 is the frame to EDIT. Image 2 is the APPROVED storyboard cell for this frame: copy its placement, poses, camera and framing (it is a rough: redraw it at full quality). Image 3 is the young man in four APPROVED frames from Scene 1 of this film: he must look exactly like THAT young man (face, slim build, rendering). Edit image 1: keep EVERYTHING identical (camera, framing, room, light, every person, face, size and position) and change ONLY what this note says. FRAME S2-14c: EDIT of S2-14b: her RIGHT hand resting on the top of his LEFT shoulder (palm down, fingers toward his neck, bangles at the wrist); and his hands let go: loose and apart on his thighs, a gap between them, making no shape.  HIM: he must look exactly like the young man of the Scene 1 reference sheet (attached): the Scene 1 face (slightly long face, slim defined jaw, the same eyes, nose and mouth) and the Scene 1 rendering (fine ink lines, soft painted shading). BUILD as Scene 1 (measured on S1-02a): his shoulder width is only about 1.6 times the width of his head including the hair (about 2.8 times the width of his face): NARROW, gently SLOPING shoulders, a thin neck, thin upper arms and wrists, a slim lean chest, no muscle at all; the oversized navy tee hangs LOOSE off his shoulders with soft folds and drop-shoulder seams. The tee is DAMP, not wet: MATTE cloth with a few darker damp patches on the shoulders and sleeves, NO gloss, NO shine, NO wet sheen; skin dry. The output is a tall 9:16 portrait. Quality: a finished full-detail frame, the hero exactly like his references (the GOLD eye is his RIGHT eye on picture LEFT, the dark BROWN eye on picture right), head the right size for his body. Nothing photo-real. No text, no numbers, no borders.",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-14c.png",
+   "note": "EDIT of S2-14b: her RIGHT hand resting on the top of his LEFT shoulder (palm down, fingers toward his neck, bangles at the wrist); and his h",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S2-14b.png",
+    "projects/thoda-waqt-hi/board/work/s2c/cells/Q2C-5.png",
+    "projects/thoda-waqt-hi/board/work/s2c/S1-HERO-REF.png"
+   ]
+  },
+  {
+   "id": "S2-16e",
+   "prompt": "Portrait 9:16 vertical film frame. Image 1 is the frame to EDIT. Image 2 is the young man in four APPROVED frames from Scene 1 of this film: he must look exactly like THAT young man (face, slim build, rendering). Edit image 1: keep EVERYTHING identical (camera, framing, room, light, every person, face, size and position) and change ONLY what this note says. FRAME S2-16e: EDIT of S2-16d: only her eyes: closed gently (soft curved lash line). No tear. Nothing else changes.  HIM: he must look exactly like the young man of the Scene 1 reference sheet (attached): the Scene 1 face (slightly long face, slim defined jaw, the same eyes, nose and mouth) and the Scene 1 rendering (fine ink lines, soft painted shading). BUILD as Scene 1 (measured on S1-02a): his shoulder width is only about 1.6 times the width of his head including the hair (about 2.8 times the width of his face): NARROW, gently SLOPING shoulders, a thin neck, thin upper arms and wrists, a slim lean chest, no muscle at all; the oversized navy tee hangs LOOSE off his shoulders with soft folds and drop-shoulder seams. The tee is DAMP, not wet: MATTE cloth with a few darker damp patches on the shoulders and sleeves, NO gloss, NO shine, NO wet sheen; skin dry. The output is a tall 9:16 portrait. Quality: a finished full-detail frame, the hero exactly like his references (the GOLD eye is his RIGHT eye on picture LEFT, the dark BROWN eye on picture right), head the right size for his body. Nothing photo-real. No text, no numbers, no borders.",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-16e.png",
+   "note": "EDIT of S2-16d: only her eyes: closed gently (soft curved lash line). No tear. Nothing else changes.",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S2-16d.png",
+    "projects/thoda-waqt-hi/board/work/s2c/S1-HERO-REF.png"
+   ]
+  }
+ ]
+}

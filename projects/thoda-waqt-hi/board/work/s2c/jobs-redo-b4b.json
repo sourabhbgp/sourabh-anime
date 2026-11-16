@@ -1,0 +1,17 @@
+{
+ "board": "projects/thoda-waqt-hi/board",
+ "defaults": {"aspect": "9:16"},
+ "jobs": [
+  {
+   "id": "S2-13b",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-13b.png",
+   "note": "redo: EDIT of S2-13a per the slot note: door fully open, her left arm down, more warm light on her hair; face unchanged",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S2-13a.png",
+    "projects/thoda-waqt-hi/board/frames/S0-mother.png",
+    "projects/thoda-waqt-hi/board/work/s2c/cells/Q2C-2.png"
+   ],
+   "prompt": "Portrait 9:16 vertical film frame (keep it a tall 9:16 portrait), no borders, no text. Image 1 is the frame to EDIT. Keep image 1 exactly: the same camera and framing, the left door jamb, the corridor, and the mother's face, head, hair, braid, right hand flat on the left jamb, blouse and saree, all in the same place and size (image 2 is her sheet, only to keep her the same woman). Change ONLY: (1) THE DOOR is now FULLY OPEN: the leaf has swung on its right-jamb hinges all the way into the room toward the wall, so only a narrow strip of the door's edge remains at the far RIGHT edge of the picture; the whole doorway is open behind her, showing more of the dim corridor; (2) her LEFT arm has let go of the door's edge and is coming down beside her body, the hand relaxed and open near her hip (as in image 3, the approved storyboard cell), two thin gold bangles at the wrist; (3) a little more of the faint WARM corridor light along the back of her hair and her shoulder. Her face does not change: same expression (inner brows a little up and together, eyes open, DRY and steady on him, lips softly closed). She never cries: no tears, no wet eyes, no shine under the eyes. The bedroom light on her front stays the cool grey-blue morning light from picture left. Nothing else changes. Style exactly as image 1. No text, no numbers, no letters anywhere."
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "defaults": {
+  "aspect": "9:16",
+  "board": "projects/thoda-waqt-hi/board"
+ },
+ "jobs": [
+  {
+   "id": "S2-15a",
+   "prompt": "Portrait 9:16 vertical film frame (keep it a tall 9:16 portrait). Image 1 is the frame to EDIT. Image 2 is the MASTER for the young man this morning: his body, build, damp clothes and hair must match it exactly (slim, lean, narrow gently sloping shoulders, thin arms, the oversized navy tee hanging loose, damp and matte). Image 3 is his Scene 1 face close-up: his face and the rendering. Image 4 is his mother's sheet. Image 5 is the room. Edit image 1. Change ONLY THE YOUNG MAN's build: his shoulders NARROWER and more sloping, so his shoulder width at the shoulder seams is about 1.6 times the width of his head including the hair (now it is wider), a thinner neck and thinner upper arms, the tee hanging loose off the shoulders, matte. Keep his face, expression (eyes full, mouth closed, no tear on the cheek), head size, hair, pose, hands, and keep his mother, her hand on his shoulder, the room, the camera and the light exactly. No text, no borders.",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-15a.png",
+   "note": "his shoulders narrowed to S0-lead-morning's ratio (about 1.6x head width); everything else kept",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S2-15a.png",
+    "projects/thoda-waqt-hi/board/frames/S0-lead-morning.png",
+    "projects/thoda-waqt-hi/board/frames/S1-02a.png",
+    "projects/thoda-waqt-hi/board/frames/S0-mother.png",
+    "projects/thoda-waqt-hi/board/frames/S0-bedroom-view.png"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "defaults": {
+  "aspect": "16:9",
+  "board": "projects/thoda-waqt-hi/lead-options"
+ },
+ "jobs": [
+  {
+   "id": "S2SEQ-Q3C",
+   "note": "no tear on his cheek (his rule); behind them the flat bed, not a sofa back",
+   "prompt": "Image 1 is the two-panel storyboard image to EDIT. Edit image 1. In BOTH panels: NO tear on his cheeks anywhere: remove every tear streak, wet line and drop from his cheeks, the side of his nose and his chin; the skin there dry and matte. His eyes stay FILLED with tears that do not fall: a glistening line of water standing on the full lower lids. Also, what they sit on is his BED: behind them the flat mattress top with the patterned blue sheet runs straight back level to the wall under the window; there is NO raised sofa back or cushion behind them (the wall and the window are seen above the flat bed). Keep EVERYTHING else identical (faces, head sizes, hair, poses, hands, her, clothes, light, framing). Keep the full picture edge to edge: no white borders or bars.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q3C.png",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q3C.png"
+   ]
+  },
+  {
+   "id": "S2SEQ-Q4C",
+   "note": "no tear on his cheek (his rule)",
+   "prompt": "Image 1 is the five-panel storyboard image to EDIT. Edit image 1. In EVERY panel: NO tear on his cheeks anywhere: remove every tear streak, wet line and drop from his cheeks, the side of his nose and his chin; the skin there dry and matte. His eyes stay FILLED with tears that do not fall: a glistening line of water standing on the full lower lids. Keep EVERYTHING else identical (faces, head sizes, hair, poses, hands, her, clothes, light, framing). Keep the full picture edge to edge: no white borders or bars.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q4C.png",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q4C.png"
+   ]
+  }
+ ]
+}

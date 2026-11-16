@@ -1,0 +1,17 @@
+{
+ "defaults": {
+  "aspect": "16:9",
+  "board": "projects/thoda-waqt-hi/lead-options"
+ },
+ "jobs": [
+  {
+   "id": "S2SEQ-Q1C",
+   "note": "panel 4 reframed on the eyes only (brows to just under the eyes, fringe on top); zoom-out face unchanged",
+   "prompt": "Image 1 is the five-panel storyboard image to EDIT. Edit image 1. Keep panels 1, 2, 3 and 5 EXACTLY as they are. Re-frame ONLY PANEL 4 as a much tighter EXTREME CLOSE-UP on his EYES ONLY: push in so far that the two eyes fill the whole WIDTH of the panel (each eye nearly half the panel width, the outer corners at the panel's left and right edges), the eyes sitting in the lower part of the panel; above them the brows and then the wet fringe of damp black hair strands filling the upper part of the panel and hanging down across the brows and between the eyes; below the eyes only the lower lids, the top of the cheeks and at most the bridge of the nose, cut by the bottom edge. NO mouth, NO lips, NO chin, NO nose tip anywhere in panel 4. The same face, eyes and expression as panel 5 (an adult quietly holding it in): the GOLD eye on picture LEFT, the BROWN eye on picture right, looking a little to picture RIGHT; eyes full and glassy, a shining line of water standing on the lower lids, rims only a little red, inner brows only slightly up; no tear on the skin; no red nose. Keep the full picture edge to edge: no white borders or bars.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q1C.png",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q1C.png"
+   ]
+  }
+ ]
+}

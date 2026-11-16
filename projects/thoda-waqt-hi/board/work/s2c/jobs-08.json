@@ -1,0 +1,19 @@
+{
+ "defaults": {
+  "aspect": "9:16",
+  "board": "projects/thoda-waqt-hi/board"
+ },
+ "jobs": [
+  {
+   "id": "S2-16d",
+   "prompt": "Portrait 9:16 vertical film frame. Image 1 is the frame just before this one (the same camera, framing, room, light and the same two people): keep all of that exactly. Image 2 is the approved storyboard cell for this frame (the settled hold). Image 3 is her sheet. FRAME S2-16d, END KEY, settled: his head rests on her RIGHT shoulder (the shoulder next to him), his face turned into it and hidden (we see his damp hair, ear and the line of his jaw), his body folded toward her, his long back bent. CONTACTS, and each person has EXACTLY TWO arms and two hands: HER RIGHT ARM goes round behind his back and her right hand rests on his FAR shoulder (seen at picture LEFT of him), bangles at that wrist; HER LEFT ARM comes up in front of her and her left hand rests on the back of his head, fingers in his damp hair, bangles at that wrist; there is NO other arm or hand of hers anywhere. HIS LEFT HAND lies lightly on the end of her pallu in her lap, fingers loosely closed on the cloth; his right arm hangs loose in his lap. No hug around her waist. She sits straight and takes his weight, her cheek lightly on his hair, her face toward the camera side: inner brows a little up, eyes OPEN, clear and DRY, looking past his head into the room, lips softly closed: strong for him. No tears anywhere. Same style, no text, no borders.",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-16d.png",
+   "note": "redraw 1: exactly two arms each (a third arm of hers had appeared); contacts as the note",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S2-16c.png",
+    "projects/thoda-waqt-hi/board/work/s2c/cells/Q4C-4.png",
+    "projects/thoda-waqt-hi/board/frames/S0-mother.png"
+   ]
+  }
+ ]
+}

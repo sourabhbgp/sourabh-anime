@@ -1,0 +1,17 @@
+{
+ "board": "projects/thoda-waqt-hi/board",
+ "defaults": {"aspect": "9:16"},
+ "jobs": [
+  {
+   "id": "S2-12a",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-12a.png",
+   "note": "eye close-up = box (405,379,735,966) of approved S2-12b, redrawn sharp (zoom-out start to S2-12b)",
+   "refs": [
+    "projects/thoda-waqt-hi/board/work/s2c/S2-12a-crop-from-12b.png",
+    "projects/thoda-waqt-hi/board/frames/S2-12b.png",
+    "projects/thoda-waqt-hi/board/work/s2c/SEQ1-P3-eyes-panel.png"
+   ],
+   "prompt": "Portrait 9:16 vertical film frame (keep it a tall 9:16 portrait), one picture, no borders, no text. Image 1 is a blown-up crop of the approved frame image 2 (the eyes of this young man): it is SOFT because it was enlarged. REDRAW image 1 at full sharpness and full detail, keeping EXACTLY its framing and everything in it in the same place and the same size: the damp black fringe filling the top of the frame and falling in strands across the forehead and between and over the eyes; both eyes side by side across the frame, the GOLD eye on picture LEFT and the dark BROWN eye on picture right, each strand of hair crossing the eyes where it crosses them in image 1; the brows (inner ends slightly up, one short crease); the nose down to its tip and nostrils at the bottom edge; no mouth, no chin. Same face as image 2 exactly (same eye shape, same iris colours and highlights, same gaze: looking up and a little to picture right through the hair). THE EYES: filled with tears that DO NOT FALL: a bright standing line of water along each lower lid, thickest at the inner corner, the lower lid rims a little red, the whites faintly pink at the corners, a small extra highlight low in each iris. Skin below the eyes, cheeks and nose DRY and matte: no tear on the skin, no wet streak, no drop. The hair is DAMP and MATTE: no water drops on the hair or the forehead, no drips. Image 3 is a reference only for how detailed and sharp an eye close-up in this film is drawn (fine ink lines, glossy irises, individual hair strands): do NOT copy its water drops, drips, wet shine or tear, and do not copy its warm night light. LIGHT: the cool, soft, grey-blue rainy morning light of image 2; the face in soft even light. Style: the rich illustrated anime of image 2. No text, no numbers, no letters anywhere."
+  }
+ ]
+}

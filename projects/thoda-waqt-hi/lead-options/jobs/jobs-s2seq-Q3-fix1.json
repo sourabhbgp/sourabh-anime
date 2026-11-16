@@ -1,0 +1,26 @@
+{
+ "defaults": {
+  "aspect": "16:9",
+  "board": "projects/thoda-waqt-hi/lead-options"
+ },
+ "jobs": [
+  {
+   "id": "S2SEQ-Q3A",
+   "prompt": "Image 1 is the two-panel storyboard image to EDIT. Edit image 1. Keep HIM exactly as he is in both panels (his bowed head, hair, mouth, the tear in panel 2, his tee, his place and size) and keep the room behind. Change ONLY his mother: in BOTH panels she is further to the RIGHT, mostly OUT of the frame: her head and face are NOT in the picture at all; all we see of her is her forearm and LEFT hand resting on the top of his near shoulder (palm down, fingers over the shoulder toward his neck, back of the hand toward us, two thin gold bangles at the wrist) and, at the very right edge, a soft out-of-focus sliver of her dusty rose sleeve and pallu. Where her head and braid were, show the room behind (the bed, the wall, the open door) continuing naturally.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q3A.png",
+   "note": "fix: her face out of frame (plan: only her hand and a sliver of her at the right edge)",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q3A.png"
+   ]
+  },
+  {
+   "id": "S2SEQ-Q3B",
+   "prompt": "Image 1 is the two-panel storyboard image to EDIT. Edit image 1. Keep EVERYTHING identical in both panels; change ONLY this: remove the small shiny water drop on his nose in BOTH panels (no drop, no sweat drop, no highlight blob on the nose; plain dry skin there). In panel 2 keep the one thin tear line beside his nose exactly as it is.",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q3B.png",
+   "note": "fix: removed the sweat-drop-like shine on his nose",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q3B.png"
+   ]
+  }
+ ]
+}

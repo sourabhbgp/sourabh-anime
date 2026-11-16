@@ -1,0 +1,867 @@
+{
+ "title": "Thoda Waqt",
+ "fps": 30,
+ "note": "Scene 1 (rain breakup), 0:00 to 0:43, camera coverage revision 2026-11-16 (20 cuts, 30 frames). Floor plan, camera set C1 to C11, wardrobe and the last frame's numbers: DETAILS.md. Camera on the lane side: she is screen RIGHT, he is screen LEFT and looks frame RIGHT; she exits frame RIGHT. One exception: S1-05r, over his shoulder from the gate side as she goes. Warm shared lamp light until she leaves, colder blue from S1-05r. Speed and sound changes are in each cut's motion and sound fields (the stunned beat S1-04e, the snap at S1-05). Rain is a later layer: frames show wetness only. Never mirror a drawing (it swaps his eye colours). Scene 2 (next morning with Mother), VARIATION C (Sourabh's, approved sequences lead-options S2SEQ-Q1C..Q4C): 6 cuts S2-11 to S2-16, 17 frames; positions and rules in S2-SECTIONS.md ('Positions in C', 'Final frame list, variation C'). He on the bed's door-side edge facing the door; she beside him on his left (screen RIGHT in the front camera). Mother never cries; no tear on his cheek anywhere.",
+ "cuts": [
+  {
+   "id": "S0-REF",
+   "secs": 0,
+   "panels": [
+    {
+     "img": "frames/S0-lead.png",
+     "name": "Him (the lead, phase 2)",
+     "kind": "character",
+     "aspect": "16:9",
+     "note": "Base sheet of the lead from the phase 2 master (master-face-phase2.png + face set): front, three-quarter, back full body, plus a head-and-shoulders close. Navy ringer tee, black shorts, white flip-flops, dry. Average build with the phase 2 broader neck and shoulders. Every later frame of him uses this."
+    },
+    {
+     "img": "frames/S0-lead-wet.png",
+     "note": "Soaked lead sheet, flat anime cel like lead-sheet-C, grey sheet background: front full figure, 3/4 full figure (turned toward picture RIGHT, as in lead-sheet-C), back full figure, and a bowed-head close (head down about 50 degrees, wet fringe hanging over BOTH eyes, drips at the hair tips and chin). Navy ringer tee soaked near black, clinging at shoulders and chest, mustard collar and cuffs darkened; black shorts soaked; white flip-flops, wet feet. Hair his own, rain-flattened and heavy, fringe in wet strands on the forehead. Gold eye = his right eye = picture LEFT. Average build. No birthmark.",
+     "name": "Him, soaked",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "img": "frames/S0-girl-back.png",
+     "note": "The girl, adult about 20, NO FACE anywhere on the sheet: (1) back full figure under the open umbrella, (2) back three-quarter from behind her LEFT shoulder (the OTS view), umbrella shaft in her LEFT hand, (3) the leaving turn: she turns to her right, the canopy tips back over her left shoulder and covers her whole head from camera. Plain black umbrella. Dusty mauve full-sleeve kurti over dark blue jeans, low ponytail, thin sling-bag strap across the back, dark rubber sandals. She is DRY: only jean hems and sandals damp.",
+     "name": "The girl, from behind",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S1"
+     ]
+    },
+    {
+     "img": "frames/S0-gate.png",
+     "note": "The gate view (approved HV-N2n): reel 8's home in natural faded off-white, small black arched gate on the left, porch lamp over the door as the warm light, wet lane running off to the right. Camera side for Scene 1.",
+     "name": "His gate, night",
+     "kind": "place",
+     "aspect": "9:16",
+     "scenes": [
+      "S1"
+     ]
+    },
+    {
+     "img": "frames/S0-street.png",
+     "name": "The lane, master",
+     "kind": "place",
+     "aspect": "16:9",
+     "scenes": [
+      "S1"
+     ],
+     "note": "MASTER of the whole place (approved MV-M6): the lane bending away, our house part way along on the left, natural uneven neighbours, leaning pole, scooter, streetlights. Every camera angle in Scene 1 is drawn from this set."
+    },
+    {
+     "img": "frames/S0-mother.png",
+     "name": "Mother (this film)",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S2"
+     ],
+     "note": "Mother's look for THIS film, as she is at 6 in the morning at home. Sheet on a plain grey background, 16:9, four views: (1) front full figure, standing, arms loose; (2) three-quarter full figure turned toward picture LEFT (the way she faces him in Scene 2), one hand lifted as if resting on a door frame; (3) SEATED on a bed edge, three-quarter toward picture LEFT, hands in her lap holding the end of her pallu; (4) head-and-shoulders close, three-quarter toward picture left, a soft worried face (inner brow ends up and together a little, eyes open, lips closed), eyes dry. WHO: an Indian mother of a son of 20 to 22: about 45 to 48, a clear ADULT, 157 cm (he is 173 cm: draw a small height bar or keep her head at his chin level), a little soft and full in the body, never slim-glamorous, never old. FACE: the same face family as reel 8's Mummy (attach projects/everyday-ai-totli-zabaan-hi/board/chatgpt/s8-final/S8-06-face.png for the face and the drawing clarity) but HEALTHY: round soft face a little fuller at the jaw, smooth forehead, only fine lines at the eye corners and one soft smile line, realistic eye size (not anime-big), no dark circles, warm brown skin. HAIR: black with a few grey strands at the temples, centre parting, a loose low bun from the night with a few strands out; no flowers. WEARS: a soft washed DUSTY ROSE cotton home saree with a thin maroon border, plain maroon blouse with elbow-length sleeves, pallu over her LEFT shoulder; a little creased (she has just got up; not showroom-perfect). Small maroon bindi, small gold ear studs, a thin black-bead mangalsutra, TWO thin gold bangles on EACH wrist, bare feet. No make-up, no heavy jewellery, nothing in her hands. Saree drape and jewellery can follow brand/characters/mummy-young-sheet.png (drape only: NOT its cartoon proportions or big eyes). Style: the same as Scene 1 (reel 8 style: rich illustrated anime, ink outline, natural colours, nothing photo-real), one style for people and room. No text or numbers anywhere. Attach also frames/S0-lead.png (style and height) and refs/style-reel8/STYLE-mother-room.png (style)."
+    },
+    {
+     "img": "frames/S0-lead-morning.png",
+     "name": "Him, next morning (damp)",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S2"
+     ],
+     "note": "The lead the morning after the rain: he never changed and never slept. Sheet on a plain grey background, 16:9, made from S0-lead and S0-lead-wet (attach both, plus brand/characters/lead/master-face.png and body.png): (1) front full figure standing; (2) SEATED on a bed edge seen from his front right, forearms on his thighs, fingers interlaced tight between his knees, head bowed; (3) back full figure; (4) bowed-head close like the one on S0-lead-wet: head down about 50 degrees, fringe hanging over BOTH eyes, nose tip, closed lips and chin visible; (5) a small close of his two hands, fingers interlaced tight, knuckles pale. STATE: DAMP, not soaked. The navy ringer tee has dried back to navy in places, with clearly DARKER wet patches on both shoulders, the upper back and the sleeves; mustard collar and cuffs still a shade dark; the cloth is wrinkled and creased where it dried on him, no longer clinging, no gloss. Black shorts damp and matte, creased. Bare feet (flip-flops left at the house door). Skin DRY: no drips, no beads of water, no wet sheen. HAIR: half dried in clumps, dishevelled, flat on top with stray tufts, the fringe still heavy and a little damp so it falls over his eyes when he bows; the same outline as the bowed head on S0-lead-wet, but matte, no drips at the tips. If the eyes show (view 1 only): tired, red-rimmed, dry; gold eye = his right eye = picture LEFT. Adult, average build, shoulders a bit broad (body.png), never childlike. No birthmark. Style: the same as Scene 1 (reel 8 style: rich illustrated anime, ink outline, natural colours, nothing photo-real), one style for people and room. No text or numbers anywhere."
+    },
+    {
+     "img": "frames/S0-bedroom.png",
+     "name": "His bedroom, master (rainy morning)",
+     "kind": "place",
+     "aspect": "16:9",
+     "scenes": [
+      "S2"
+     ],
+     "note": "MASTER of his bedroom, NO PEOPLE, 16:9. This picture is the MAP: every Scene 2 frame is drawn from it and nothing in it moves. Camera in the south-east corner of the room at standing eye height, looking north-west, wide lens, so three things are in one picture: the WEST wall (picture left) with the window and the bed along it, the NORTH wall (picture right half) with the open door, and the open floor in front. Floor plan and sizes: DETAILS.md, 'Scene 2'. THE ROOM: small (about 3.0 by 3.4 m), in the same house as S0-gate (reel 8's home, natural colours): plain off-white plastered walls a little marked, pale cream floor tiles. BED: a simple wooden bed about 1.2 m wide in the north-west corner, its long side against the WEST wall under the window, pillow end at the NORTH wall, FOOT end toward us. It has NOT been slept in: pale blue-grey cotton sheet flat and tucked, pillow plump and smooth at the far end, a cotton blanket folded square beside the pillow. WINDOW: on the west wall above the bed's long side, a two-leaf wooden window with a plain iron grille, glass shut, rain drops and thin runs of water on the glass, grey sky and wet green leaves outside (the side yard, not the lane), a thin pale cotton curtain pushed to one side. It is the only light. DOOR: a plain wooden door in the north wall just right of the bed's pillow end, hinged on its RIGHT jamb, opening INTO the room, standing open at about 100 degrees; through it a dim corridor wall and, from the far left of the corridor, a faint warm light (a kitchen bulb). ALSO: a wooden wardrobe on the east wall (picture right edge), a small study table with a chair and a few books with blank spines on the south side (foreground edge), two wall hooks with a shirt and a bag near the door, a ceiling fan (off). Lived in, a little untidy, nothing loud, nothing symmetrical. TIME AND LIGHT: about 6 in the morning, rain outside: cool soft grey-blue daylight from the window, no lamp or tube light on, soft shadows, the far corner dim. No falling rain in the room, no text, no calendar numbers, no posters with letters. Style: the same as Scene 1 (reel 8 style: rich illustrated anime, ink outline, natural colours, nothing photo-real), one style for people and room. No text or numbers anywhere. Attach frames/S0-gate.png and refs/style-reel8/STYLE-mother-room.png for the house and the style."
+    },
+    {
+     "img": "frames/S0-bedroom-view.png",
+     "name": "His bedroom, the scene's view",
+     "kind": "place",
+     "aspect": "9:16",
+     "scenes": [
+      "S2"
+     ],
+     "note": "The same room as S0-bedroom (attach it: it is the MAP), NO PEOPLE, 9:16, from the camera of Scene 2 (camera A in DETAILS.md): standing on the open floor south of the bed's foot, a little toward the window side, lens about 1.25 m up, tilted down about 10 degrees, looking north-north-east along the bed. IN THE PICTURE: the FOOT EDGE of the bed runs across the lower middle (its top at about 60% down), with the empty spot where he will sit left of centre and the empty spot for Mother right of centre; the flat unslept bed runs away from us up the left and middle (sheet tucked, pillow and folded blanket at the far end against the north wall); the north wall fills the top; the OPEN DOOR is in the right half in depth (about 50 to 98% across; its lintel at or just above the top edge, its floor at about 62% down), the door leaf swung in on the right (hinges on the RIGHT jamb), the dim corridor with the faint warm kitchen light beyond. Pale floor tiles in the bottom fifth. The window is NOT in this view (it is out of frame on the left): only its cool soft light, falling from picture LEFT across the sheet, with the soft shadow of the window grille on the bed. Same time and light as the master: grey rainy 6 am, no lamp on. Style: the same as Scene 1 (reel 8 style: rich illustrated anime, ink outline, natural colours, nothing photo-real), one style for people and room. No text or numbers anywhere."
+    }
+   ],
+   "action": "Reference sheets for the drawers. Not in the film.",
+   "camera": "",
+   "dialogue": [],
+   "sound": "",
+   "refs": true
+  },
+  {
+   "id": "S1-00w",
+   "scene": "Scene 1",
+   "secs": 2.0,
+   "panels": [
+    {
+     "img": "frames/S1-00w.png",
+     "note": "Extreme wide from far down the lane: both small at the gate, warm porch lamp, blue rain lane"
+    }
+   ],
+   "action": "Both of them small at his gate under the one warm light; she under her umbrella, he soaked.",
+   "camera": "EWS, eye level, about 25 m back on the street side (the S0-street master angle). Very slow push 1.00 to 1.04.",
+   "dialogue": [
+    "GIRL (cold, from 0.3 s): Mujhe ab tumhare saath nahi rehna."
+   ],
+   "sound": "Rain over the whole lane, her line close and dry."
+  },
+  {
+   "id": "S1-01",
+   "secs": 2.4,
+   "shot": "P1, C1 low over-the-shoulder two-shot: the whole situation in the first picture",
+   "panels": [
+    {
+     "img": "frames/S1-01.png",
+     "note": "Same camera as v1 S1-01, with the body language added. Low OTS two-shot from the lane side. HER, near and big, from the waist up on the RIGHT half, back to us: denim jacket, wavy shoulder-length dark hair, NAVY umbrella held straight up over HERSELF only, shaft in her RIGHT hand (as on S0-girl-back). She stands half turned away already: hips and shoulders turned about 30 degrees toward the lane (frame right), only her head turned back to him, so we see her back and a little of her right side; her free LEFT hand is in her jacket pocket (just the bent elbow shows). No cheek, no ear in profile. HE stands about 1.5 m beyond her at the LEFT third, knees up, in front of the small black arched gate in the off-white wall, porch lamp warm above and behind him: no umbrella, soaked, white flip-flops (he ran out as he was), arms hanging, hands open and empty with the palms a little forward, shoulders still up, looking frame right at her face (above the lens). Her canopy rim ends well short of him: a clear step of open rain between her dry circle and him, drips hanging on the rim. The wet lane edge and its warm streak reflections at the bottom (above the bottom 20%). His face at about 30% from the top: disbelief, lips just parted, eyes glassy. Rain wet on the skin only, NO tear (FACES-S1 UPDATE 2: no tear anywhere before he is on his knees). Light: warm porch lamp shared by both (he in the pool, her canopy rim catching it), blue night around.",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      2.9,
+      2.9,
+      90.9,
+      90.9
+     ]
+    }
+   ],
+   "action": "Opening image, no establishing prelude: her dry under her own umbrella, him soaked at his gate in flip-flops, a step of rain between them. She is half turned to the lane already, one hand in her pocket, and says it flatly over her shoulder. He stands with empty open hands, not yet understanding.",
+   "camera": "MEDIUM WIDE two-shot, LOW angle (lens at her waist, about 1 m, tilted up a little), behind and beside her LEFT shoulder, normal lens, deep focus. Power to her: she is near, big and dark; he is further and smaller.",
+   "motion": "Normal speed. Slow eased PUSH IN 1.00 to 1.10 toward his face. Her shoulder and canopy are a real foreground: they slide 2% right against the push (parallax allowed). Life: drips off her canopy rim, his hair tips.",
+   "dialogue": [
+    "GIRL (back to camera, flat, no warmth), from 0.3 s: Mujhe ab tumhare saath nahi rehna."
+   ],
+   "sound": "Rain from frame 1: close drumming on her umbrella (loudest of the scene), hiss on the road, drips off the gate. No music."
+  },
+  {
+   "id": "S1-01f",
+   "secs": 1.6,
+   "shot": "P1, NEW: their feet (ground level). Her boots already point away",
+   "panels": [
+    {
+     "img": "frames/S1-01ia.png",
+     "note": "From version 1 (SEQ1-P1 cell 2), his pick: close on HER RIGHT hand on the black umbrella handle, denim cuff, the porch lamp and door soft behind; grip relaxed"
+    },
+    {
+     "img": "frames/S1-01ib.png",
+     "note": "Same shot: her fingers tighten on the handle, knuckles firm, a drip runs off (she means it)"
+    }
+   ],
+   "action": "Close on her hand on the umbrella handle: the fingers tighten. She means it.",
+   "camera": "Insert, close, her hand height, from behind her right side; porch lamp and door soft behind (version 1 cell 2-3).",
+   "motion": "Normal speed. Slow push 1.00 to 1.05. Nothing moves except rain rings on his side and the splashes at the edge of her dry circle.",
+   "dialogue": [],
+   "sound": "The tail of her first line ends in the first 0.2 s. Rain on the road, close: busy around him, the drumming on her canopy above. No words."
+  },
+  {
+   "id": "S1-02",
+   "secs": 4.4,
+   "shot": "P1, C2 over-the-shoulder single on him, framed by her canopy and shoulder: it lands, he tries to speak",
+   "panels": [
+    {
+     "img": "frames/S1-02a.png",
+     "note": "Same picture as v1 S1-02a. MCU on him from her side: only the soft dark rim of her navy canopy and a sliver of her denim LEFT shoulder at the right edge (frame within a frame: he is boxed between them). He is chest up at the LEFT third, face about 35% of frame width, 3/4 toward frame right (gold eye picture LEFT, the near eye), looking at her. Wet fringe stuck to his forehead, drips at the hair tips, shoulders still up. Face: stung (FACES-S1). Rain wet on the skin only, NO tear (FACES-S1 UPDATE 2: no tear anywhere before he is on his knees). Light: warm porch lamp shared by both (he in the pool, her canopy rim catching it), blue night around.",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      3.7,
+      3.9,
+      87.7,
+      87.7
+     ]
+    },
+    {
+     "img": "frames/S1-02b.png",
+     "note": "Same drawing as S1-02a, only eyes and brows: inner brow ends up hard and drawn together, a soft crease between, eyes fixed on her, a little wider, dark and glassy, jaw tightening, lips pressed, chin pushed up. He HOLDS IT IN. Rain wet on the skin only, NO tear (FACES-S1 UPDATE 2: no tear anywhere before he is on his knees)."
+    },
+    {
+     "img": "frames/S1-02c.png",
+     "note": "Same drawing as S1-02b, only the mouth and the shoulders: his lips part a little to speak and nothing comes; the shoulders have come down a little (the breath he took to speak goes out). Jaw still tight; he swallows (motion layer: a small throat move). Rain wet on the skin only, NO tear (FACES-S1 UPDATE 2: no tear anywhere before he is on his knees)."
+    }
+   ],
+   "action": "On 'Bhool jao mujhe' the blow lands: brows pinch up, eyes widen, lips stay closed. He keeps looking at her. Then his lips part to speak and nothing comes.",
+   "camera": "MEDIUM CLOSE-UP (chest up), EYE LEVEL, over her LEFT shoulder from the lane side, normal lens, her canopy rim and shoulder soft and dark at the right edge. We sit on her side while her words hit him.",
+   "motion": "Normal speed. Slow eased PUSH IN 1.00 to 1.14 over the whole cut. a to b crossfade 10 frames on 'mujhe' (about 1.3 s). b to c crossfade 10 frames at 3.2 s. Blinks at about 2.2 s and 3.9 s.",
+   "dialogue": [
+    "GIRL (back to camera, flat), from 0.2 s: Bhool jao mujhe."
+   ],
+   "sound": "Umbrella drumming a little softer. Rain, gate drips. From 3.2 s his breath in, held."
+  },
+  {
+   "id": "S1-03c",
+   "secs": 5.0,
+   "shot": "P2, C3 close-up, plain and steady: his one line (first and only use of this close-up). Same pictures as v1",
+   "panels": [
+    {
+     "img": "frames/S1-03c.png",
+     "note": "Same picture as v1 S1-03c (the C3 head drawing, v1 S1-03a, with the lip-flap set for the line). Close on him, 3/4 toward frame right: face on the LEFT third, about 45% of frame width, looking frame right into the empty two thirds (dark wet lane, one out-of-focus far streetlight). Gold eye picture LEFT. Warm porch-lamp rim from upper left on the wet hair, drips at hair tips and chin. Face: inner brow ends up and together, soft crease, eyes glassy and pleading on her, voice held steady by force. He HOLDS IT IN. Rain wet on the skin only, NO tear (FACES-S1 UPDATE 2: no tear anywhere before he is on his knees). Light: warm porch lamp shared by both (he in the pool, her canopy rim catching it), blue night around.",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      3.5,
+      3.2,
+      89.3,
+      89.3
+     ]
+    },
+    {
+     "img": "frames/S1-03d.png",
+     "note": "Same drawing, only eyes and mouth: line done, lips pressed again, chin pushed up, jaw tight, glassy eyes fixed on her face, waiting. He HOLDS IT IN. Rain wet on the skin only, NO tear (FACES-S1 UPDATE 2: no tear anywhere before he is on his knees)."
+    }
+   ],
+   "action": "The cut comes in as he finally speaks. Quietly, with a break in the middle, he says it. Nothing else happens in the picture: no trick, the words carry it. After the line he waits, chin pushed up, eyes fixed on her.",
+   "camera": "CLOSE-UP (face and a little neck), EYE LEVEL, from the lane side, slightly long lens, shallow depth, no foreground: face on the left third about 45% of frame width, looking into the empty two thirds. The plain steady shot of the scene, kept for his line.",
+   "motion": "Normal speed. One slow eased PUSH IN 1.00 to 1.12 over the whole cut (focus on his eyes), nothing else. Flap on the words only. c to d crossfade 10 frames at 4.1 s.",
+   "dialogue": [
+    "BOY (quiet, hurt, voice held steady by force), from 0.4 s: Tumne kaha tha... kabhi chhodkar nahi jaogi."
+   ],
+   "sound": "Rain only, her umbrella drumming off frame right and soft. His breath before the line. Keep the pause after 'kaha tha' (about 0.8 s of rain)."
+  },
+  {
+   "id": "S1-03f",
+   "secs": 1.2,
+   "shot": "P2, feet camera again: his half step; hers do not move",
+   "panels": [
+    {
+     "img": "frames/S1-01f.png",
+     "note": "Start of the cut: the S1-01f plate as it was (no new drawing).",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      1.5,
+      1.9,
+      97.1,
+      97.1
+     ]
+    },
+    {
+     "img": "frames/S1-03fb.png",
+     "note": "EDIT of the S1-01f plate, change only his feet: his near (right) foot has come half a step toward her and is planted at the edge of her dry circle, in the line of splashes, a small splash ring around it, the flip-flop heel just settling; his other foot where it was. Her boots have NOT moved: same place, toes still pointing down the lane, away from him."
+    }
+   ],
+   "action": "No answer comes, so he comes half a step toward her. Her boots do not turn to him and do not move at all.",
+   "camera": "INSERT, GROUND LEVEL, the feet camera of S1-01f (second and last use), same plate, on purpose: the same frame with one thing changed.",
+   "motion": "Normal speed. Camera nearly still (1.00 to 1.03). Plate a for 0.3 s, then b: crossfade 6 frames at 0.3 s with a small splash ring overlay under his foot. Hold b to the cut.",
+   "dialogue": [],
+   "sound": "One small wet step (a soft flip-flop slap in water) at 0.3 s. Rain. Nothing from her."
+  },
+  {
+   "id": "S1-03h",
+   "secs": 2.8,
+   "shot": "P2, NEW: from behind his hand: the reach that stops (the wait)",
+   "panels": [
+    {
+     "img": "frames/S1-03ha.png",
+     "note": "From behind him, LOW, at his right hip (lens about 85 cm up), on the lane side, looking toward her. His RIGHT hand, SHARP, big in the foreground left of centre (about 28 to 42% across, 48 to 72% down), hanging at his side: open and empty, palm turned a little forward, water dripping off the fingertips; back of the hand toward the lens, thumb on the far side (picture RIGHT); the wet edge of his black shorts at the left edge; bare wrist, no sleeve in frame, no birthmark. Beyond, SOFT (out of focus), on the right half: HER from collar to knees only. The top edge of the frame cuts her at the collar: no head, no chin, no face (a few hair tips on the collar at most). She stands side-on to him, body turned toward the lane (frame right): dry denim jacket, her LEFT hand buried in the jacket pocket on the side nearest us, floral skirt. A thin line of drops falls from her canopy rim (the rim itself is out of frame above) between his hand and her. Wet road with the warm lamp streak between them. Light: warm porch lamp shared by both (he in the pool, her canopy rim catching it), blue night around.",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      2.1,
+      3.6,
+      94.3,
+      94.3
+     ]
+    },
+    {
+     "img": "frames/S1-03hb.png",
+     "note": "Same drawing as S1-03ha, only his hand: lifted a few centimetres toward her sleeve, fingers open, stopped in the air just short of the line of drops; the drops fall past his fingertips. She has not moved: her hand is still in her pocket, her body still turned to the lane."
+    }
+   ],
+   "action": "His hand lifts a little toward her sleeve and stops in the air, exactly where the water runs off her umbrella. Her own hand stays in her pocket; her body stays turned to the lane. He waits like that for her answer. This is his one big gesture of the scene; it is not repeated.",
+   "camera": "LOW (hip height), from behind him at his right side, looking toward her: his hand sharp in the foreground, she soft beyond with her head out of the top of the frame (her face is hidden by the framing). He stays frame left, she frame right. Long lens feel, shallow depth. We are on HIS side for the first time: this is what he reaches for.",
+   "motion": "Normal speed. Slow push 1.00 to 1.06 toward the gap between his fingers and her sleeve. a to b crossfade 10 frames at 0.5 s (the hand lifts). From 0.9 s to the cut the hand stays up and still: 1.9 s of waiting. Life: the line of drops (overlay), drips off his fingers.",
+   "dialogue": [],
+   "sound": "Rain drumming on her canopy close on the right, open rain on him. No voice at all: 1.9 s of waiting for her answer."
+  },
+  {
+   "id": "S1-04s",
+   "secs": 2.0,
+   "shot": "P3, C2 again: her shrug in front, his face behind it. Replaces v1 S1-04",
+   "panels": [
+    {
+     "img": "frames/S1-04sa.png",
+     "note": "Same camera as S1-02 (C2, second and last use), a new base drawing because he is half a step nearer: MCU on him over her LEFT shoulder, he is chest up at the LEFT third, a little bigger than in S1-02 (face about 42% of frame width), 3/4 toward frame right, gold eye picture LEFT. Her soft dark shapes at the right edge: the sliver of her denim LEFT shoulder low right, the navy canopy rim across the top right. Face: still hoping (FACES S1-03d): brows up and together, glassy eyes fixed on her, lips pressed, chin pushed up. Rain wet on the skin only, NO tear (FACES-S1 UPDATE 2: no tear anywhere before he is on his knees). Light: warm porch lamp shared by both (he in the pool, her canopy rim catching it), blue night around.",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      1.7,
+      1.8,
+      94.3,
+      94.3
+     ]
+    },
+    {
+     "img": "frames/S1-04sb.png",
+     "note": "Same drawing as S1-04sa. Her near shoulder has lifted in one small shrug (the denim sliver sits higher in the frame) and the canopy rim has tipped a few degrees with it: a spray of drops shaken off the rim, a few landing on his shoulder and hair (not on his cheeks: nothing that could be read as a tear). His face: the hope starting to go (FACES S1-04a): brows trembling, a small flinch of the lids as the drops hit, lips pressed hard, jaw tight. He does not step back. Rain wet on the skin only, NO tear (FACES-S1 UPDATE 2: no tear anywhere before he is on his knees)."
+    },
+    {
+     "img": "frames/S1-04sc.png",
+     "note": "Same drawing as S1-04sb, her side back to rest: shoulder down, canopy rim level, the last shaken drops falling. His face as in S1-04sb, the eyes still on her. Rain wet on the skin only, NO tear (FACES-S1 UPDATE 2: no tear anywhere before he is on his knees)."
+    }
+   ],
+   "action": "'Kaha tha to?' On 'to?' her near shoulder lifts and drops: one small shrug, the only rude move she makes. The umbrella rocks with it and shakes its water off onto him. He does not step back and does not wipe it. The hope in his face starts to go.",
+   "camera": "MEDIUM CLOSE-UP on him, EYE LEVEL, over her LEFT shoulder (C2 again): the same seat as 'Bhool jao mujhe', on purpose: her second blow from the same place, but he has come nearer. Her shrug plays soft and dark in the foreground, his face sharp behind it: the gesture and what it does in one picture.",
+   "motion": "Normal speed. Slow PUSH IN 1.00 to 1.06. a to b crossfade 6 frames at about 0.9 s (on 'to?'); b to c crossfade 8 frames at 1.4 s. Shaken drops on the overlay from 0.9 s.",
+   "dialogue": [
+    "GIRL (off screen right, cold, irritated), from 0.3 s: Kaha tha to? ..."
+   ],
+   "sound": "Her voice from frame right. On the shrug the umbrella drumming breaks rhythm for a moment and a patter of shaken drops lands. Rain normal."
+  },
+  {
+   "id": "S1-04e",
+   "secs": 4.0,
+   "shot": "P3, C5 extreme close-up: his eyes (the stunned beat). No tear",
+   "panels": [
+    {
+     "img": "frames/S1-04ea.png",
+     "note": "Same picture as v1 S1-04ea. ECU of his eyes only, brows to the top of the nose, frame-wide: gold eye picture LEFT, brown eye right, wet fringe strands with hanging drops across the top. Eyes still fixed on her, dark and glassy, lower lids wet with shine. Rain wet on the skin only, NO tear (FACES-S1 UPDATE 2: no tear anywhere before he is on his knees).",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      3.7,
+      3.7,
+      92.6,
+      92.6
+     ]
+    },
+    {
+     "img": "frames/S1-04en.png",
+     "note": "Same drawing as S1-04ea, only the eyes: pupils smaller, focus gone (looking through her), upper lids heavier, the shine in the eyes duller: the light has left them. Lower lids wet with shine but NOTHING spills: no tear, no drop on the lid or the cheek (this replaces v1 S1-04eb, which had the tear)."
+    }
+   ],
+   "action": "Cut on her word 'Ab'. On 'Ab mann badal gaya' the light goes out of his eyes. He goes completely still: no answer, no blink, no tear. The world slows and goes quiet for him.",
+   "camera": "EXTREME CLOSE-UP, eyes only, EYE LEVEL, long lens, very shallow depth: wet fringe tips hanging into the top of frame.",
+   "motion": "SPEED CHANGE. 0 to 1.4 s normal speed: slow push 1.00 to 1.06, a to b crossfade 12 frames at 1.4 s (after 'gaya'). From 1.4 s to the end: SLOW MOTION feel: the push eases almost to a stop (1.06 to 1.08 over 2.6 s), the drip overlay plays at 35% speed: one rain drop slowly gathers at a fringe tip above his brow and falls past the OUTSIDE of his face (never across the eye or down the cheek, so it cannot be read as a tear). No blink, no breath. Ends on a HARD CUT (the snap back).",
+   "dialogue": [
+    "GIRL (off screen right, cold), from 0.1 s: Ab mann badal gaya."
+   ],
+   "sound": "SOUND CHANGE. Her line clear, then from 1.4 s the rain is pulled down about 12 dB with a low-pass (muffled, far away, as if underwater); nothing else; his breath gone. At the cut to S1-05t the rain snaps back to full."
+  },
+  {
+   "id": "S1-05t",
+   "secs": 1.8,
+   "shot": "P4, NEW high wide: she is already going (the snap back). Replaces v1 S1-05",
+   "panels": [
+    {
+     "img": "frames/S1-05ta.png",
+     "note": "MASTER PLATE of the high camera (S1-07t is an edit of this same drawing). Camera about 5 m up over the lane, on the lane side, looking down about 65 degrees toward the gate (nearly overhead). Top left: the foot of the off-white wall, the small black arched gate, the kerb, the warm pool of the porch lamp on the footpath and road. HE stands in the pool about 38% across, 36% down, small (about a sixth of the frame height), foreshortened from above: bare wet head, soaked shoulders, flip-flops, facing lower right where she stood, his right hand still a little out from his side, open (forgotten in the air), shoulders dropped. HER: only her navy canopy seen from above, a dark wet disc with its ribs and small top ferrule, about 30% of the frame width, a ring of drips off its rim; it hides her head, hair and body completely (at most a sliver of floral skirt hem under its near edge). She has ALREADY turned and gone two steps: the disc is at about 68% across, 58% down, heading for the right edge. On the spot where she stood (about 55% across, 48% down) the road was calm; rain rings are already falling on it. Blue wet road with rain rings fills the right side and the bottom; keep it empty (S1-07t pulls back over it). Light: warm porch lamp shared by both (he in the pool, her canopy rim catching it), blue night around.",
+     "box": [
+      5.9,
+      5.9,
+      87.0,
+      87.0
+     ],
+     "end": [
+      6.9,
+      6.9,
+      84.7,
+      84.7
+     ]
+    },
+    {
+     "img": "frames/S1-05tb.png",
+     "note": "Same plate, only the disc: it has slid to the right edge (centre about 92% across, 68% down), half out of the frame. He has not moved; his hand is still a little out. Build note: the disc (with its drip ring and the skirt sliver) is ONE cut-out layer that slides across the plate; no walk drawings are needed from this height. This panel is drawn only for the sequence image."
+    }
+   ],
+   "action": "Hard cut, rain loud. She did not wait for his silence to end: from above, her umbrella is already two steps away, sliding toward the right edge. She does not turn back. He stands where he was, the hand he lifted still a little out, forgotten. Rain is already falling on the spot she kept dry.",
+   "camera": "HIGH WIDE (about 5 m up, looking down about 65 degrees), from the lane side, normal lens, deep focus. From here she is only her umbrella: no face, no back of the head to turn. The far shot that re-places everyone after the eyes, and the frame that returns in S1-07t.",
+   "motion": "SNAP BACK: normal speed, hard cut in. Plays inside the plate: slow push 1.15 to 1.18. The disc layer slides from its a position to its b position over the whole cut, steady, with a slight ease in and a 1% bob (her steps), and is half out of frame at the cut. He does not move. Rain rings spread on the spot she left.",
+   "dialogue": [],
+   "sound": "Rain back to FULL on the cut (the snap). Her umbrella drumming loud for a moment, then moving off to the right and thinning. No footsteps."
+  },
+  {
+   "id": "S1-05j",
+   "secs": 1.1,
+   "shot": "P4, NEW: puddle level, her step breaks his reflection. Replaces v1 S1-05i1",
+   "panels": [
+    {
+     "img": "frames/S1-05ja.png",
+     "note": "Puddle level (lens almost on the road), from the lane side looking back toward the gate. A shallow puddle fills the middle of the frame (about 40 to 75% from the top). In it, SHARP, the UPSIDE-DOWN reflection of him standing under the warm porch lamp: a small full figure, the lamp a warm glow, the dark arch of the gate. Above the puddle, at the top edge, the real him only as soft out-of-focus legs and warm light. Blue wet road around, one or two fallen leaves. Calm water, tiny rain rings at the edges only. Nothing of her yet.",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      1.5,
+      1.7,
+      97.1,
+      97.1
+     ]
+    },
+    {
+     "img": "frames/S1-05jb.png",
+     "note": "Same drawing as S1-05ja. Her brown ankle boot has come down in the middle of the puddle, moving toward frame RIGHT, the floral skirt hem at the top edge; a splash and spreading rings: his reflection is broken into wobbling warm pieces. Of her only boot, ankle and hem."
+    }
+   ],
+   "action": "She walks on. Her boot comes down on his reflection and breaks it. She does not notice.",
+   "camera": "INSERT, extreme LOW (puddle level), from the lane side, normal lens, shallow depth: the reflection sharp, the real him soft.",
+   "motion": "Normal speed. Hold a for 0.35 s, camera nearly still (1.00 to 1.03). b comes in as a HARD swap at 0.35 s with the splash (an impact, not a fade); ripple overlay spreading to the cut.",
+   "dialogue": [],
+   "sound": "One soft water splash on the step at 0.35 s (the only sound of her walking in the scene). Rain full."
+  },
+  {
+   "id": "S1-05p",
+   "secs": 2.3,
+   "shot": "P4, NEW: from behind his hand again: she goes, the hand falls. Replaces v1 S1-05r",
+   "panels": [
+    {
+     "img": "frames/S1-05pa.png",
+     "note": "From behind him, LOW, at his right hip (lens about 85 cm up), on the lane side, now looking down the lane the way she goes (a sister of S1-03h: the same hand in the same place in the frame, a new background). His RIGHT hand big and SOFT (out of focus) in the foreground left of centre (about 28 to 42% across, 46 to 70% down): still a little lifted and open, as he left it; back of the hand toward the lens, thumb on the far side (picture RIGHT), water dripping off the fingertips; the edge of his soaked black shorts at the left edge; bare wrist, no sleeve in frame, no birthmark. Beyond, SHARP: the wet lane running away from us (from S0-street: compound walls and gates on the left, the leaning pole with cables and the empty plot on the right, far streetlights) and HER, small (about 14% of the frame height), right of centre (about 62% across, 38% down), back to us under the navy umbrella, one hand still in her pocket, walking away, not looking back. Light: COLDER from this cut on: blue lane, the porch lamp only a warm rim on his hand and a streak on the road beside it.",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      4.6,
+      2.8,
+      92.6,
+      92.6
+     ]
+    },
+    {
+     "img": "frames/S1-05pb.png",
+     "note": "Same drawing as S1-05pa. She is further: half the size, almost at the bend, going into the dark. His hand, still soft, has begun to sink and the fingers have begun to close."
+    },
+    {
+     "img": "frames/S1-05pc.png",
+     "note": "Same drawing as S1-05pb. The lane is empty and now SOFT (out of focus). His hand is SHARP: back at his side, fingers closed on nothing, water running off the knuckles. Build note: one all-sharp lane plate and the three hand poses as cut-out layers; the focus change is done by blurring the layers."
+    }
+   ],
+   "action": "We are at his side again, behind the same hand. She walks away down the lane, small, and does not look back. The dark takes her. Only then the hand he had lifted sinks, and the fingers close on nothing. It is the last thing of him that still hoped.",
+   "camera": "LOW (hip height), from behind him at his right side, looking down the lane: his hand in the foreground, her in the distance. He stays frame left and the lane runs away on the right, so screen sides hold (no reverse in v2); her face is hidden because she walks away from us. Long lens feel, shallow depth. Same hand setup as S1-03h: there it rose toward her, here it falls.",
+   "motion": "Normal speed. Slow push 1.00 to 1.08 down the lane. The hand is a real foreground: it slides 2% left against the push. a to b crossfade 10 frames at 0.6 s (she is further, the hand starts down). b to c crossfade 12 frames at 1.3 s (the dark takes her) together with the RACK FOCUS from the lane to the hand, 1.3 to 1.8 s. Hand closed and still by 1.9 s; hold to the cut. The grade goes colder from this cut on.",
+   "dialogue": [],
+   "sound": "Her umbrella drumming far and fading under the rain, gone by 1.3 s. Rain full, colder (a little less low end). After the focus change the small drips off his knuckles are heard close."
+  },
+  {
+   "id": "S1-06",
+   "secs": 1.6,
+   "shot": "P4, C8 medium on him, slightly high: he looks after her, the gaze drops. Same camera as v1",
+   "panels": [
+    {
+     "img": "frames/S1-06a.png",
+     "note": "Same camera and composition as v1 S1-06a. Medium single, waist up, seen from slightly above. He is at the left third, body and face turned toward frame right, looking past the right edge down the empty lane. Shoulders sunk lower than before, arms hanging, both hands loosely closed, chest mid-breath, mouth slightly open; the head is still up. Gate behind him. Face: holding it in: inner brows up, heavy lids, glassy eyes fixed down the lane and blinking, lips pressed, jaw tight, swallowing. Rain wet on the skin only, NO tear (FACES-S1 UPDATE 2: no tear anywhere before he is on his knees). Light: COLDER. She is gone: blue fill takes his front, the porch lamp is only a thin warm rim on his hair and shoulders and a streak on the road.",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      2.4,
+      2.4,
+      93.5,
+      93.5
+     ]
+    },
+    {
+     "img": "frames/S1-06b.png",
+     "note": "Same drawing as S1-06a, only the eyes, brows and head a few degrees: lids lowered, gaze dropped to the wet ground in front of him; for the first time the head is no longer held up. A rain drop hangs at the chin (rain, cool, not a tear). Rain wet on the skin only, NO tear (FACES-S1 UPDATE 2: no tear anywhere before he is on his knees)."
+    }
+   ],
+   "action": "He keeps looking where she went. His breath shakes once. Then his gaze drops: the head he held up all scene comes down.",
+   "camera": "MEDIUM (waist up), SLIGHTLY HIGH (camera a little above his eye line: the one who lost), from roughly where she stood, normal lens. After feet, hands and the high wide, his face again, plainly.",
+   "motion": "Normal speed. Slow PUSH IN 1.00 to 1.07. The shaky breath is a small shoulder rise in the motion layer at 0.3 s. a to b crossfade 10 frames at 0.9 s.",
+   "dialogue": [],
+   "sound": "Rain. One shaky in-breath, close."
+  },
+  {
+   "id": "S1-06w",
+   "scene": "Scene 1",
+   "secs": 1.6,
+   "panels": [
+    {
+     "img": "frames/S1-06w.png",
+     "note": "The same far frame as S1-00w: only him, small, alone at the gate"
+    }
+   ],
+   "action": "Him alone at his gate in the rain, small. She is gone from the frame.",
+   "camera": "Same as S1-00w (EWS, far down the lane), held still.",
+   "dialogue": [],
+   "sound": "Rain only, wide and even."
+  },
+  {
+   "id": "S1-07",
+   "secs": 1.8,
+   "shot": "P5, C9 low wide: the empty lane, then the knees go. Same pictures and move as v1",
+   "panels": [
+    {
+     "img": "frames/S1-07a.png",
+     "note": "Low wide: he stands at the left third in front of his gate, full figure, body 3/4 toward frame right, head down, arms hanging, hands loosely closed, shoulders sunk; the empty wet lane where she stood fills the right two thirds; a puddle in the lower middle (above the bottom 20%) with the broken lamp streak settling. Light: COLDER. She is gone: blue fill takes his front, the porch lamp is only a thin warm rim on his hair and shoulders and a streak on the road. Face hidden by the hanging wet fringe. Rain wet on the skin only, NO tear (FACES-S1 UPDATE 2: no tear anywhere before he is on his knees).",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      1.7,
+      2.5,
+      94.3,
+      94.3
+     ]
+    },
+    {
+     "img": "frames/S1-07b.png",
+     "note": "Same plate, small pose change: knees softening and bending, shoulders dropping, head lower. Feet still planted."
+    }
+   ],
+   "action": "Hold the empty lane a beat (anticipation): he stands alone on the left, head down, hands closed at his sides; the place she stood is empty on the right. Then his knees soften and he starts to go down. No tear yet.",
+   "camera": "WIDE, LOW (lens about 40 cm above the road, level), from the lane side, normal lens, deep focus. Low and wide for the kneel.",
+   "motion": "Normal speed. HOLD on a for 1.4 s (camera creeping 1.00 to 1.03), then b crossfades in over 12 frames while the push continues to 1.06 with a small TILT DOWN following his head.",
+   "dialogue": [],
+   "sound": "Rain, colder. His breath uneven. Nothing else."
+  },
+  {
+   "id": "S1-07i1",
+   "secs": 0.8,
+   "shot": "P5, insert: knee into the puddle. Same picture as v1",
+   "panels": [
+    {
+     "img": "frames/S1-07i1.png",
+     "note": "Ground level: his bare knee (below the soaked black shorts hem) landing in a shallow puddle, a splash crown and ring, droplets in the air, cold blue water with one thin warm streak; his white flip-flop heel lifting behind, soft.",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      1.3,
+      1.5,
+      97.1,
+      97.1
+     ]
+    }
+   ],
+   "action": "His knee hits the wet road.",
+   "camera": "INSERT, ground level, side-front, normal lens, shallow depth.",
+   "motion": "Normal speed. Hard cut on the impact. Camera nearly still (1.00 to 1.03); splash drawn, rings spread on the overlay.",
+   "dialogue": [],
+   "sound": "A soft wet thud and small splash. Rain."
+  },
+  {
+   "id": "S1-07t",
+   "secs": 2.4,
+   "shot": "P5, NEW: the same high frame, now without her. Replaces v1 S1-07h",
+   "panels": [
+    {
+     "img": "frames/S1-07t.png",
+     "note": "EDIT of the S1-05ta plate (same high camera, same drawing of the place; change only what is listed). Her umbrella is gone: where the disc was and where it left there is only wet road with rain rings. He is on his knees where he stood (about 38% across, 38% down), small, sitting back toward his heels, head bowed, hands coming down onto his thighs, flip-flop heels lifted off his soles. Light: COLDER. She is gone: blue fill takes his front, the porch lamp is only a thin warm rim on his hair and shoulders and a streak on the road. The warm pool has shrunk to the footpath by the gate. The full plate is seen at the end of the move: more empty wet lane on the right and below. Rain wet on the skin only, NO tear (FACES-S1 UPDATE 2: no tear anywhere before he is on his knees).",
+     "box": [
+      6.9,
+      6.9,
+      84.7,
+      84.7
+     ],
+     "end": [
+      0,
+      0,
+      100,
+      100
+     ]
+    }
+   ],
+   "action": "Both knees down, he sits back toward his heels, his hands landing on his thighs. It is the same high frame in which her umbrella slid away. Now there is no umbrella in it, only him, small, and the rain on the whole road.",
+   "camera": "HIGH WIDE (second and last use), the same position and plate as S1-05t, on purpose: the comparison is the shot.",
+   "motion": "Normal speed. Starts on exactly the last frame box of S1-05t, then a slow PULL BACK 1.18 to 1.00 over the whole cut (leaving him alone in a big wet place). Rain rings everywhere, also where she stood.",
+   "dialogue": [],
+   "sound": "Rain, the whole lane of it, wider in the stereo. No drumming on an umbrella any more: its absence is heard. His breathing, small and far."
+  },
+  {
+   "id": "S1-08a",
+   "scene": "Scene 1",
+   "secs": 1.6,
+   "panels": [
+    {
+     "img": "frames/S1-08a.png",
+     "note": "From version 1 (SEQ1-P5 cell 5): medium close, kneeling, head bowed, wet hair over his eyes, hands on his thighs, gate bars right behind him"
+    }
+   ],
+   "action": "Kneeling on his spot, head bowed, hands on his thighs. Still holding it.",
+   "camera": "MCU kneeling, his shoulder height, front right, slightly down (version 1 cell 5).",
+   "dialogue": [],
+   "sound": "Rain, his breath."
+  },
+  {
+   "id": "S1-08d",
+   "secs": 1.8,
+   "shot": "P5, NEW: THE FIRST TEAR: one drop from under his hair onto the back of his hand. Replaces v1 S1-08, S1-08i1, S1-08i2",
+   "panels": [
+    {
+     "img": "frames/S1-08da.png",
+     "note": "Close, built for the tall frame: camera at the height of his thighs, at his front right (lane side), level. TOP of the frame (about 5 to 30% down): his bowed head from the eyes down: the hanging wet fringe covers both eyes completely; we see the tip of the nose, the lips pressed tight, the chin. Cool small rain drips at the hair tips. MIDDLE: dark quiet space in front of his soaked navy tee, slightly soft. LOWER (about 58 to 76% down): his RIGHT hand (the near one) flat on the soaked black shorts above the knee, back of the hand up, fingers toward the knee, thumb on the inner side; the skin of the back of the hand is matte and dry-looking, with no beads on it (it is sheltered under his bowed head), while the shorts, the wrist and everything around shine wet. His other hand soft beyond. ONE drop has gathered at his chin, having run down from under the fringe: rounder and bigger than the rain drips and glowing WARM (it catches the porch light), about to let go. Cold blue light, a thin warm rim on the hair. ONE frame only (Sourabh): the hand is already there; the tear drop forming at the chin, falling and landing on the hand is done in motion design over this single frame. Draw the frame without a drop in the air (only the hand, matte back of the hand).",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      0,
+      0,
+      100,
+      100
+     ]
+    }
+   ],
+   "action": "The still moment. Under his bowed head the back of his hand has stayed almost dry. One drop comes from under his hair, hangs at his chin, falls, and lands on that hand: the first tear of the scene, and the only thing that moves. His fingers begin to grip the cloth.",
+   "camera": "INSERT, CLOSE, thigh height, front right, level, normal lens, shallow depth: chin at the top, hand at the bottom, the fall between them down the tall frame. The whole path of the drop is in one picture so it is read as his tear, not rain.",
+   "motion": "Motion design: one drop forms at his chin, falls and lands on the back of his hand (small warm splash), over the single frame S1-08da. Normal speed. LOCKED camera: the only shot in the scene with no camera move (the stillness is the point; rain layer and hair drips keep the picture alive). The drop hangs on a for 0.5 s, falls from 0.5 to 1.0 s (a drawn drop on the motion layer, slightly slower than real; b is its midpoint), lands at 1.0 s: c in with a 4 frame crossfade. Fingers begin to curl from 1.4 s.",
+   "dialogue": [],
+   "sound": "The rain thins a little as we lean in (about 4 dB down, not muffled). A held breath. No sound for the drop itself; as it lands the breath breaks: one caught in-breath."
+  },
+  {
+   "id": "S1-08g",
+   "scene": "Scene 1",
+   "secs": 1.6,
+   "panels": [
+    {
+     "img": "frames/S1-08ga.png",
+     "note": "Close insert (from version 1, his pick): both hands resting flat on his wet thighs, knees a hand-width apart, the first tear's drop still shining on the right hand"
+    },
+    {
+     "img": "frames/S1-08gb.png",
+     "note": "Same shot: his fingers tighten and grip the wet shorts (the crying starts)"
+    }
+   ],
+   "action": "Close on his hands on his thighs: they rest, then the fingers grip the wet cloth as the crying starts.",
+   "camera": "Insert, close, thigh height, front, level; the gate bars soft behind, warm rim from the porch lamp behind him, cool blue on the hands.",
+   "dialogue": [],
+   "sound": "Rain thin; a held breath breaks."
+  },
+  {
+   "id": "S1-08i2",
+   "scene": "Scene 1",
+   "secs": 0.9,
+   "panels": [
+    {
+     "img": "frames/S1-08i2.png",
+     "note": "From version 1 (SEQ1-P5 cell 8): a drop falls into the puddle beside his knee and breaks the porch lamp's warm reflection into rings"
+    }
+   ],
+   "action": "A drop falls into the puddle by his knee; the warm reflection breaks.",
+   "camera": "Insert, ground level, the puddle beside his knee (version 1 cell 8).",
+   "dialogue": [],
+   "sound": "One small drop."
+  },
+  {
+   "id": "S1-08r",
+   "secs": 3.0,
+   "shot": "P5, C11 medium close: he cries. One long unbroken push to the match frame (the hold)",
+   "panels": [
+    {
+     "img": "frames/S1-08b.png",
+     "note": "Same picture as v1 S1-08b (the only C11 drawing v2 needs). He kneels, sitting back, body 3/4 toward frame right, head fully bowed, wet fringe hanging over BOTH eyes, fingers curled and gripping the soaked shorts above the knees, shoulders rounded. Now, and only now, he cries: small tear drops falling from under the hair among the rain drips (small, FACES-S1). Head at 45% x, 30% y, about 21% of frame height; hands at about 70% from the top. Warm lamp rim only on the top of his wet hair and shoulders, cold blue everywhere else. END box of the push = the match frame for Scene 2 (numbers in DETAILS.md).",
+     "box": [
+      4.8,
+      3.2,
+      89.3,
+      89.3
+     ],
+     "end": [
+      11.7,
+      7.8,
+      74.1,
+      74.1
+     ]
+    },
+    {
+     "img": "frames/S1-08c.png",
+     "note": "THE MATCH FRAME (end of the push, drawn full size so it stays sharp): close on his bowed head and shoulders, exactly the DETAILS.md 'LAST frame' numbers: head centre at 45% across, 30% down; crown to the hidden face about 28% of frame height, head about 42% of frame width; bowed about 50 degrees (crown and hanging wet fringe, no eyes), turned about 25 degrees to frame right; camera slightly above; both shoulders in frame, shoulder line at 52 to 55% down. Gate bars soft behind, warm lamp rim on the hair top and shoulders, cold blue elsewhere. Scene 2's first frame copies this head exactly."
+    }
+   ],
+   "action": "Now we are with him and we stay: head bowed, wet hair over his eyes, hands gripping, shoulders shaking. He cries without a sound breaking out. He does not shout and does not call her. No cut until Scene 2.",
+   "camera": "MEDIUM CLOSE (head to thighs) going to CLOSE, camera at his kneeling shoulder height, a little to his front right, looking very slightly down, normal lens (C11, used once). The script's 'the camera slowly comes close' as one unbroken shot.",
+   "motion": "Normal speed. ONE continuous slow eased PUSH IN and slightly UP, 1.12 to 1.35 over the 4.8 s (focus head at 45% x, 30% y), no cut inside: this is the scene's hold. Shoulder tremble on the motion layer from the start, one caught breath at about 1.8 s (a small shoulder jerk), small drops falling from under the hair. Still for the last 0.5 s on the match frame. Hard cut to Scene 2 on the last frame.",
+   "dialogue": [],
+   "sound": "Rain, uneven breathing, one caught breath, restrained crying (closed mouth, no sob out loud). No narration."
+  },
+  {
+   "id": "S2-11",
+   "scene": "Scene 2",
+   "secs": 4.4,
+   "shot": "Q1C panels 1-3, camera behind him: the shut door, the door half open with Mother, his head lifts",
+   "camera": "From the open floor behind and to the side of him, a little above: he three-quarter from behind on the LEFT, on the bed's door-side edge, the door in the RIGHT half in front of him. Slow pull back.",
+   "action": "He sits facing his shut door. It opens half way; Mother peeks in, in front of him: \"Raat bhar soya nahi?\" No answer. He lifts his head a little (no neck turn).",
+   "dialogue": [
+    "MOTHER (softly, from the door): Raat bhar soya nahi?"
+   ],
+   "sound": "Rain; bare steps and bangles stop outside; the latch, the hinge; her line; silence.",
+   "panels": [
+    {
+     "img": "frames/S2-11a.png",
+     "note": "PLATE (b and c are edits). Cell: lead-options S2SEQ-Q1C panel 1. The wide: he on the LEFT in three-quarter back view, leaning forward, forearms on his thighs, fingers interlaced between his knees, head bowed; the DOOR in the right half SHUT (panelled leaf flat, steel lever on its LEFT side, hinges on the RIGHT jamb); no warm light anywhere. Unslept bed behind him on the left with the window wall; hooks with the dark bag, two framed prints; study table edge in the foreground. HIM as on S0-lead-morning + the phase 2 face (master-face.png): about 20, adult, about 8 heads tall, average build, head the right size for the body; navy oversized ringer tee DAMP (darker wet patches on the shoulders and sleeves, mustard collar and cuffs), damp black shorts, bare feet, skin dry; damp half-dried hair lying flat-ish in clumps, strands over the forehead and eyes. Gold eye = his RIGHT eye = picture LEFT; brown on picture right; never mirrored. Holds it in: mouth closed, restrained (Q1C's face is the upper limit). His eyes may be filled with tears, but NO tear on his cheek anywhere. Positions (S2-SECTIONS, 'Positions in C'): he sits on the bed's LONG side nearest the door, near the pillow end, facing the door, and never moves from that spot; she sits right beside him on that edge on HIS LEFT (screen RIGHT in the front camera), a hand's width away. Room: S0-bedroom (the map), about 6 am, light rain, cool soft grey-blue daylight from the window, no lamp on; warm kitchen glow only through the open door. Style: Scene 1's frames (rich illustrated anime, ink outline, natural colours). No text."
+    },
+    {
+     "img": "frames/S2-11b.png",
+     "note": "EDIT of S2-11a: only the door and Mother. The door HALF open (about 45 degrees, swung into the room on its RIGHT jamb), the warm corridor wedge in the gap; Mother on the threshold peeking round the door's edge, IN FRONT of him, body and head toward him, right hand on the left jamb, left hand on the door's edge. She has not come in. MOTHER as on S0-mother (film 02 Mummy at 40 to 45): round soft face, realistic eye size, dusty rose cotton saree with a thin maroon border, maroon blouse, pallu over her LEFT shoulder, one loose braid, small red bindi and sindoor, two thin gold bangles on each wrist, bare feet. She never cries: no tears, no wet eyes; soft, sad, calm, strong for him."
+    },
+    {
+     "img": "frames/S2-11c.png",
+     "note": "EDIT of S2-11b: only his head: lifted a little toward her (no neck turn, shoulders unchanged), damp hair still over his face."
+    }
+   ]
+  },
+  {
+   "id": "S2-12",
+   "scene": "Scene 2",
+   "secs": 4.6,
+   "shot": "Q1C panels 4-5: extreme close-up on his eyes, then a slow zoom out to his face",
+   "camera": "Camera E: in front of him, beside the door, at his eye height; the window wall soft behind him. Starts on the eye close-up (a sharp crop), slow zoom out to the face.",
+   "action": "Through his damp hair, his eyes: full of tears that do not fall. He holds it in.",
+   "dialogue": [],
+   "sound": "Rain; one held breath.",
+   "panels": [
+    {
+     "img": "frames/S2-12a.png",
+     "note": "The zoom-out's START: a sharp redrawn crop of S2-12b framed like Scene 1's eye close-up (lead-options SEQ1-P3, middle panels): both eyes across the frame width, the damp fringe falling across from the top, framed from the hair to about mid-nose; no mouth, no chin. Eyes full, a glistening line of water on the lower lids, rims a little red, no tear on the skin. Cool morning light. Cell: S2SEQ-Q1C panel 4. HIM as on S0-lead-morning + the phase 2 face (master-face.png): about 20, adult, about 8 heads tall, average build, head the right size for the body; navy oversized ringer tee DAMP (darker wet patches on the shoulders and sleeves, mustard collar and cuffs), damp black shorts, bare feet, skin dry; damp half-dried hair lying flat-ish in clumps, strands over the forehead and eyes. Gold eye = his RIGHT eye = picture LEFT; brown on picture right; never mirrored. Holds it in: mouth closed, restrained (Q1C's face is the upper limit). His eyes may be filled with tears, but NO tear on his cheek anywhere."
+    },
+    {
+     "img": "frames/S2-12b.png",
+     "note": "PLATE (12a is its crop). Cell: S2SEQ-Q1C panel 5. Medium close of his head and shoulders, face almost frontal, turned a little toward picture RIGHT (the door, his mother), head lifted a little and level; damp strands over his face, both eyes clear through them; the window with grille and rain drops and the pale leaf-print curtain soft behind him. Face: inner brows slightly up, eyes glassy and full, rims a little red, mouth closed and gently pressed, chin relaxed, no puffy cheeks, no red nose, no tear on the cheek. HIM as on S0-lead-morning + the phase 2 face (master-face.png): about 20, adult, about 8 heads tall, average build, head the right size for the body; navy oversized ringer tee DAMP (darker wet patches on the shoulders and sleeves, mustard collar and cuffs), damp black shorts, bare feet, skin dry; damp half-dried hair lying flat-ish in clumps, strands over the forehead and eyes. Gold eye = his RIGHT eye = picture LEFT; brown on picture right; never mirrored. Holds it in: mouth closed, restrained (Q1C's face is the upper limit). His eyes may be filled with tears, but NO tear on his cheek anywhere."
+    }
+   ]
+  },
+  {
+   "id": "S2-13",
+   "scene": "Scene 2",
+   "secs": 3.1,
+   "shot": "Q2C panels 1-2: Mother at the half-open door, then the door fully open",
+   "camera": "Camera B: from where he sits, at his eye height, slightly long lens; a clean single of her. Slow push.",
+   "action": "She meets his eyes. She does not ask again. She pushes the door fully open.",
+   "dialogue": [],
+   "sound": "Rain; the hinge; one bangle click; her first bare step.",
+   "panels": [
+    {
+     "img": "frames/S2-13a.png",
+     "note": "PLATE (b is an edit). Cell: S2SEQ-Q2C panel 1. Mother WAIST UP on the threshold in the gap of the half-open door: left jamb on the left with her RIGHT hand flat on it, the door leaf on the RIGHT (hinged on the right jamb, about 45 degrees open, steel lever on its free edge) with her LEFT hand holding its edge; body and head toward picture LEFT and a little down, at him; the faint warm corridor light behind her. Face: inner brows a little up and together, eyes open and DRY, steady on him, lips softly closed. MOTHER as on S0-mother (film 02 Mummy at 40 to 45): round soft face, realistic eye size, dusty rose cotton saree with a thin maroon border, maroon blouse, pallu over her LEFT shoulder, one loose braid, small red bindi and sindoor, two thin gold bangles on each wrist, bare feet. She never cries: no tears, no wet eyes; soft, sad, calm, strong for him. Room: S0-bedroom (the map), about 6 am, light rain, cool soft grey-blue daylight from the window, no lamp on; warm kitchen glow only through the open door. Style: Scene 1's frames (rich illustrated anime, ink outline, natural colours). No text."
+    },
+    {
+     "img": "frames/S2-13b.png",
+     "note": "EDIT of S2-13a: only the door and her left arm: the door FULLY open (a narrow strip at the far right edge), the whole doorway open behind her, more warm light along her hair; her left arm coming down, hand relaxed. Her face, head, braid, right hand and saree unchanged."
+    }
+   ]
+  },
+  {
+   "id": "S2-14",
+   "scene": "Scene 2",
+   "secs": 5.2,
+   "shot": "Q2C panels 3-5: the front two-shot: she sits beside him; her hand goes to his shoulder; his fingers let go",
+   "camera": "Front two-shot: in front of them on the open floor, level at chest height, both from the knees up; the window wall and the bed behind them, the open door at the right edge. Slow push.",
+   "action": "She has sat right beside him. Silence. Her right hand rises to his left shoulder; his locked fingers let go.",
+   "dialogue": [],
+   "sound": "Rain; the bed creaks as she sits; two seconds of nothing; one bangle.",
+   "panels": [
+    {
+     "img": "frames/S2-14a.png",
+     "note": "PLATE (b and c are edits). Cell: S2SEQ-Q2C panel 3. Both seated on the bed's door-side edge: HE on the LEFT (leaning forward a little, forearms on his thighs, fingers interlaced tight between his knees, head lifted a little, damp hair over his face, eyes full through it), SHE on the RIGHT right beside him, a hand's width away, body turned toward him, both hands in her lap on the end of her pallu, looking at him. Behind them the flat unslept bed and the window wall (grille window, leaf-print curtain), the framed prints, the hooks with the dark bag; the open door with the faint warm glow at the right edge. HIM as on S0-lead-morning + the phase 2 face (master-face.png): about 20, adult, about 8 heads tall, average build, head the right size for the body; navy oversized ringer tee DAMP (darker wet patches on the shoulders and sleeves, mustard collar and cuffs), damp black shorts, bare feet, skin dry; damp half-dried hair lying flat-ish in clumps, strands over the forehead and eyes. Gold eye = his RIGHT eye = picture LEFT; brown on picture right; never mirrored. Holds it in: mouth closed, restrained (Q1C's face is the upper limit). His eyes may be filled with tears, but NO tear on his cheek anywhere. MOTHER as on S0-mother (film 02 Mummy at 40 to 45): round soft face, realistic eye size, dusty rose cotton saree with a thin maroon border, maroon blouse, pallu over her LEFT shoulder, one loose braid, small red bindi and sindoor, two thin gold bangles on each wrist, bare feet. She never cries: no tears, no wet eyes; soft, sad, calm, strong for him. Positions (S2-SECTIONS, 'Positions in C'): he sits on the bed's LONG side nearest the door, near the pillow end, facing the door, and never moves from that spot; she sits right beside him on that edge on HIS LEFT (screen RIGHT in the front camera), a hand's width away. Room: S0-bedroom (the map), about 6 am, light rain, cool soft grey-blue daylight from the window, no lamp on; warm kitchen glow only through the open door. Style: Scene 1's frames (rich illustrated anime, ink outline, natural colours). No text."
+    },
+    {
+     "img": "frames/S2-14b.png",
+     "note": "EDIT of S2-14a: only her RIGHT hand: it has left her lap and is rising toward his left shoulder, in the air between them."
+    },
+    {
+     "img": "frames/S2-14c.png",
+     "note": "EDIT of S2-14b: her RIGHT hand resting on the top of his LEFT shoulder (palm down, fingers toward his neck, bangles at the wrist); and his hands let go: loose and apart on his thighs, a gap between them, making no shape."
+    }
+   ]
+  },
+  {
+   "id": "S2-15",
+   "scene": "Scene 2",
+   "secs": 2.8,
+   "shot": "Q3C: closer two-shot: her hand on his shoulder; he fights it",
+   "camera": "In front of them, closer: both from the waist up, he LEFT, she RIGHT; the window wall behind. Slow push.",
+   "action": "Her hand rests on his shoulder. He fights it with his jaw. Nothing falls.",
+   "dialogue": [],
+   "sound": "Rain; his breath held, one swallow.",
+   "panels": [
+    {
+     "img": "frames/S2-15a.png",
+     "note": "PLATE (b is an edit). Cell: S2SEQ-Q3C panel 1. Waist-up two-shot: HE on the LEFT, sitting upright-ish, head lifted a little, damp hair over his forehead and eyes, eyes glassy and full; mouth closed and pressed, jaw set; his hands loose apart on his thighs. SHE on the RIGHT, her RIGHT hand on his LEFT shoulder, her left hand in her lap, looking at him, dry-eyed, soft and calm. His head the same size as hers or slightly larger, narrower than his shoulders. Behind: the flat bed, the window with grille and rain drops, the leaf-print curtain, the framed prints, the bag on the hooks, the open door with warm glow on the right. HIM as on S0-lead-morning + the phase 2 face (master-face.png): about 20, adult, about 8 heads tall, average build, head the right size for the body; navy oversized ringer tee DAMP (darker wet patches on the shoulders and sleeves, mustard collar and cuffs), damp black shorts, bare feet, skin dry; damp half-dried hair lying flat-ish in clumps, strands over the forehead and eyes. Gold eye = his RIGHT eye = picture LEFT; brown on picture right; never mirrored. Holds it in: mouth closed, restrained (Q1C's face is the upper limit). His eyes may be filled with tears, but NO tear on his cheek anywhere. MOTHER as on S0-mother (film 02 Mummy at 40 to 45): round soft face, realistic eye size, dusty rose cotton saree with a thin maroon border, maroon blouse, pallu over her LEFT shoulder, one loose braid, small red bindi and sindoor, two thin gold bangles on each wrist, bare feet. She never cries: no tears, no wet eyes; soft, sad, calm, strong for him. Positions (S2-SECTIONS, 'Positions in C'): he sits on the bed's LONG side nearest the door, near the pillow end, facing the door, and never moves from that spot; she sits right beside him on that edge on HIS LEFT (screen RIGHT in the front camera), a hand's width away. Room: S0-bedroom (the map), about 6 am, light rain, cool soft grey-blue daylight from the window, no lamp on; warm kitchen glow only through the open door. Style: Scene 1's frames (rich illustrated anime, ink outline, natural colours). No text."
+    },
+    {
+     "img": "frames/S2-15b.png",
+     "note": "EDIT of S2-15a: only his eyes, brows, mouth and jaw: the water in his eyes fuller (a brighter standing line on the lower lids, nothing falls), inner brows a touch higher, lips pressed harder, the jaw muscle showing, one swallow: he is losing the fight, not giving it up. No tear on the cheek."
+    }
+   ]
+  },
+  {
+   "id": "S2-16",
+   "scene": "Scene 2",
+   "secs": 6.0,
+   "shot": "Q4C: the front two-shot, one take: he folds onto her shoulder, she holds him",
+   "camera": "Front two-shot as S2-14, a little closer (both from mid-thigh up), level at chest height. One slow push. One take, no cut.",
+   "action": "He stops fighting: his head comes down onto her shoulder. She takes him in. They stay. He is not better. He is held.",
+   "dialogue": [],
+   "sound": "Rain; cloth as he folds; her breath; nothing else.",
+   "panels": [
+    {
+     "img": "frames/S2-16a.png",
+     "note": "START KEY (b to e are edits of it, same camera and room). Cell: S2SEQ-Q4C panel 1. Both upright on the bed's door-side edge, he LEFT leaning forward a little, head lifted a little, damp hair over his face, eyes full, hands loose on his thighs; she RIGHT beside him, her RIGHT hand on his left shoulder, her left hand in her lap, looking at him, dry-eyed. HIM as on S0-lead-morning + the phase 2 face (master-face.png): about 20, adult, about 8 heads tall, average build, head the right size for the body; navy oversized ringer tee DAMP (darker wet patches on the shoulders and sleeves, mustard collar and cuffs), damp black shorts, bare feet, skin dry; damp half-dried hair lying flat-ish in clumps, strands over the forehead and eyes. Gold eye = his RIGHT eye = picture LEFT; brown on picture right; never mirrored. Holds it in: mouth closed, restrained (Q1C's face is the upper limit). His eyes may be filled with tears, but NO tear on his cheek anywhere. MOTHER as on S0-mother (film 02 Mummy at 40 to 45): round soft face, realistic eye size, dusty rose cotton saree with a thin maroon border, maroon blouse, pallu over her LEFT shoulder, one loose braid, small red bindi and sindoor, two thin gold bangles on each wrist, bare feet. She never cries: no tears, no wet eyes; soft, sad, calm, strong for him. Positions (S2-SECTIONS, 'Positions in C'): he sits on the bed's LONG side nearest the door, near the pillow end, facing the door, and never moves from that spot; she sits right beside him on that edge on HIS LEFT (screen RIGHT in the front camera), a hand's width away. Room: S0-bedroom (the map), about 6 am, light rain, cool soft grey-blue daylight from the window, no lamp on; warm kitchen glow only through the open door. Style: Scene 1's frames (rich illustrated anime, ink outline, natural colours). No text."
+    },
+    {
+     "img": "frames/S2-16b.png",
+     "note": "BREAKDOWN. Cell: S2SEQ-Q4C panel 2. He gives way: shoulders fold in, his head tips toward her about a third of the way; her RIGHT hand slides round behind his back to his far shoulder; her LEFT hand rises toward his head."
+    },
+    {
+     "img": "frames/S2-16c.png",
+     "note": "BREAKDOWN. Cell: S2SEQ-Q4C panel 3. His temple reaches her RIGHT shoulder, face turning into it (hair, ear, cheek, jaw only); her LEFT hand on the back of his head; her right hand's fingers on his far shoulder; his LEFT hand lies lightly on the end of her pallu in her lap (no hug, no arm round her)."
+    },
+    {
+     "img": "frames/S2-16d.png",
+     "note": "END KEY, settled. Cell: S2SEQ-Q4C panel 4. His head rests on her shoulder, face hidden in it; her right arm round his back, fingers on his far shoulder; her left hand on his damp hair; his left hand lightly on her pallu in her lap. She sits straight, her cheek lightly on his hair, eyes OPEN, clear and dry, looking past his head; lips softly closed: strong for him."
+    },
+    {
+     "img": "frames/S2-16e.png",
+     "note": "EDIT of S2-16d: only her eyes: closed gently (soft curved lash line). No tear. Nothing else changes."
+    }
+   ]
+  }
+ ]
+}

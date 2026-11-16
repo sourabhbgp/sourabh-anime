@@ -1,0 +1,38 @@
+{
+ "defaults": {
+  "aspect": "16:9",
+  "board": "projects/thoda-waqt-hi/lead-options"
+ },
+ "jobs": [
+  {
+   "id": "S2SEQ-Q2C",
+   "note": "his face only, panels 3-5: adult holding it in, mouth closed, glassy eyes",
+   "prompt": "Image 2 is THE face of the young man (keep his identity). Image 1 is the five-panel storyboard image to EDIT. Edit image 1. Change ONLY HIS FACE in PANELS 3, 4 and 5 (panels 1 and 2 show only her: do not change them): his face is an ADULT man of about 20 quietly holding it in: the inner ends of the brows only slightly raised, the brows otherwise level; the eyes glassy with a thin line of water on the lower lids and the rims a little red; lips pressed together, mouth CLOSED, no trembling open mouth, no pout; the jaw set, the face long and lean (no puffy or round baby cheeks, no scrunched or crumpled face); only a light redness, no red nose, no heavy redness. Not crying like a child. The damp hair strands over his face, the GOLD eye on picture LEFT and the BROWN eye on picture right stay as they are. No tear on his cheeks. Keep EVERYTHING else identical: the camera, framing, room, light, his pose, hands, clothes and hair, her whole figure and face, every position. Keep the full picture edge to edge: no white borders or bars. ",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q2C.png",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q2C.png",
+    "brand/characters/lead/master-face.png"
+   ]
+  },
+  {
+   "id": "S2SEQ-Q3C",
+   "note": "his face only: adult holding it in, mouth closed; one thin tear only in panel 2",
+   "prompt": "Image 2 is THE face of the young man (keep his identity). Image 1 is the two-panel storyboard image to EDIT. Edit image 1. Change ONLY HIS FACE in BOTH panels: his face is an ADULT man of about 20 quietly holding it in: the inner ends of the brows only slightly raised, the brows otherwise level; the eyes glassy with a thin line of water on the lower lids and the rims a little red; lips pressed together, mouth CLOSED, no trembling open mouth, no pout; the jaw set, the face long and lean (no puffy or round baby cheeks, no scrunched or crumpled face); only a light redness, no red nose, no heavy redness. Not crying like a child. The damp hair strands over his face, the GOLD eye on picture LEFT and the BROWN eye on picture right stay as they are. PANEL 1: no tear. PANEL 2: the same restrained face, mouth still CLOSED, with ONE thin tear running down his cheek beside his nose (a single thin clear line), nothing else wet. Keep EVERYTHING else identical: the camera, framing, room, light, his pose, hands, clothes and hair, her whole figure and face, every position. Keep the full picture edge to edge: no white borders or bars. ",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q3C.png",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q3C.png",
+    "brand/characters/lead/master-face.png"
+   ]
+  },
+  {
+   "id": "S2SEQ-Q4C",
+   "note": "his face only: restrained adult face in panels 1-2, hidden against her shoulder after",
+   "prompt": "Image 2 is THE face of the young man (keep his identity). Image 1 is the five-panel storyboard image to EDIT. Edit image 1. Change ONLY HIS FACE in PANELS 1 and 2 (in panels 3 to 5 his face is turned into her shoulder; keep it mostly hidden there and, where any of it shows, restrained the same way, mouth closed): his face is an ADULT man of about 20 quietly holding it in: the inner ends of the brows only slightly raised, the brows otherwise level; the eyes glassy with a thin line of water on the lower lids and the rims a little red; lips pressed together, mouth CLOSED, no trembling open mouth, no pout; the jaw set, the face long and lean (no puffy or round baby cheeks, no scrunched or crumpled face); only a light redness, no red nose, no heavy redness. Not crying like a child. The damp hair strands over his face, the GOLD eye on picture LEFT and the BROWN eye on picture right stay as they are. At most one thin tear line on his cheek in panel 1, nothing more. Keep EVERYTHING else identical: the camera, framing, room, light, his pose, hands, clothes and hair, her whole figure and face, every position. Keep the full picture edge to edge: no white borders or bars. ",
+   "out": "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q4C.png",
+   "refs": [
+    "projects/thoda-waqt-hi/lead-options/frames/S2SEQ-Q4C.png",
+    "brand/characters/lead/master-face.png"
+   ]
+  }
+ ]
+}

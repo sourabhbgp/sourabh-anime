@@ -1,5 +1,12 @@
 # State
 
+## 2026-11-16 (night): Thoda Waqt paused; READ `projects/thoda-waqt-hi/HANDOFF-2026-11-16.md` first
+
+- Scene 1: audio final, version A final, final frame S1-08c4q, motion v3 (rain, distant-only wind) to review.
+- Scene 2: variation C; refs + sequences approved; frames in batches (S2-11, S2-12, S2-13b approved; S2-13a fix and
+  S2-14a/b drawing at pause; S2-14c, S2-15, S2-16 left). Lead master refs/lead-s2-master.png; camera map S2-CAMERAS.md.
+
+
 ## 2026-11-16 (afternoon): Thoda Waqt Scene 1 AUDIO APPROVED (branch `reel/10-thoda-waqt`)
 
 - Final: `projects/thoda-waqt-hi/audio/S1/FINAL.md` (round 6 + music option 6, Varun Sunil's "Snehithane" reprise;

@@ -1,0 +1,48 @@
+{
+ "defaults": {
+  "aspect": "9:16",
+  "board": "projects/thoda-waqt-hi/board"
+ },
+ "jobs": [
+  {
+   "id": "S2-15b",
+   "prompt": "Portrait 9:16 vertical film frame. Image 1 is the frame to EDIT. Image 2 is his master face (copy the face exactly). Edit image 1: keep EVERYTHING identical (camera, framing, room, light, every person, face, size and position) and change ONLY what this note says. FRAME S2-15b: EDIT of S2-15a: only his eyes, brows, mouth and jaw: the water in his eyes fuller (a brighter standing line on the lower lids, nothing falls), inner brows a touch higher, lips pressed harder, the jaw muscle showing, one swallow: he is losing the fight, not giving it up. No tear on the cheek.  Quality: a finished full-detail frame, the hero exactly like his references (the GOLD eye is his RIGHT eye on picture LEFT, the dark BROWN eye on picture right), head the right size for his body. Nothing photo-real. No text, no numbers, no borders.",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-15b.png",
+   "note": "EDIT of S2-15a: only his eyes, brows, mouth and jaw: the water in his eyes fuller (a brighter standing line on the lower lids, nothing falls",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S2-15a.png",
+    "brand/characters/lead/master-face.png"
+   ]
+  },
+  {
+   "id": "S2-16b",
+   "prompt": "Portrait 9:16 vertical film frame. Image 1 is the frame to EDIT. Image 2 is the APPROVED storyboard cell for this frame: copy its placement, poses, camera and framing (it is a rough: redraw it at full quality). Edit image 1: the same camera, framing, room and light, the same two people (faces, sizes, clothes); only their two bodies move as this note says, posed like image 2. FRAME S2-16b: BREAKDOWN. Cell: S2SEQ-Q4C panel 2. He gives way: shoulders fold in, his head tips toward her about a third of the way; her RIGHT hand slides round behind his back to his far shoulder; her LEFT hand rises toward his head.  Quality: a finished full-detail frame, the hero exactly like his references (the GOLD eye is his RIGHT eye on picture LEFT, the dark BROWN eye on picture right), head the right size for his body. Nothing photo-real. No text, no numbers, no borders.",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-16b.png",
+   "note": "BREAKDOWN. Cell: S2SEQ-Q4C panel 2. He gives way: shoulders fold in, his head tips toward her about a third of the way; her RIGHT hand slide",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S2-16a.png",
+    "projects/thoda-waqt-hi/board/work/s2c/cells/Q4C-2.png"
+   ]
+  },
+  {
+   "id": "S2-16c",
+   "prompt": "Portrait 9:16 vertical film frame. Image 1 is the frame to EDIT. Image 2 is the APPROVED storyboard cell for this frame: copy its placement, poses, camera and framing (it is a rough: redraw it at full quality). Edit image 1: the same camera, framing, room and light, the same two people (faces, sizes, clothes); only their two bodies move as this note says, posed like image 2. FRAME S2-16c: BREAKDOWN. Cell: S2SEQ-Q4C panel 3. His temple reaches her RIGHT shoulder, face turning into it (hair, ear, cheek, jaw only); her LEFT hand on the back of his head; her right hand's fingers on his far shoulder; his LEFT hand lies lightly on the end of her pallu in her lap (no hug, no arm round her).  Quality: a finished full-detail frame, the hero exactly like his references (the GOLD eye is his RIGHT eye on picture LEFT, the dark BROWN eye on picture right), head the right size for his body. Nothing photo-real. No text, no numbers, no borders.",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-16c.png",
+   "note": "BREAKDOWN. Cell: S2SEQ-Q4C panel 3. His temple reaches her RIGHT shoulder, face turning into it (hair, ear, cheek, jaw only); her LEFT hand ",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S2-16a.png",
+    "projects/thoda-waqt-hi/board/work/s2c/cells/Q4C-3.png"
+   ]
+  },
+  {
+   "id": "S2-16d",
+   "prompt": "Portrait 9:16 vertical film frame. Image 1 is the frame to EDIT. Image 2 is the APPROVED storyboard cell for this frame: copy its placement, poses, camera and framing (it is a rough: redraw it at full quality). Edit image 1: the same camera, framing, room and light, the same two people (faces, sizes, clothes); only their two bodies move as this note says, posed like image 2. FRAME S2-16d: END KEY, settled. Cell: S2SEQ-Q4C panel 4. His head rests on her shoulder, face hidden in it; her right arm round his back, fingers on his far shoulder; her left hand on his damp hair; his left hand lightly on her pallu in her lap. She sits straight, her cheek lightly on his hair, eyes OPEN, clear and dry, looking past his head; lips softly closed: strong for him.  Quality: a finished full-detail frame, the hero exactly like his references (the GOLD eye is his RIGHT eye on picture LEFT, the dark BROWN eye on picture right), head the right size for his body. Nothing photo-real. No text, no numbers, no borders.",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-16d.png",
+   "note": "END KEY, settled. Cell: S2SEQ-Q4C panel 4. His head rests on her shoulder, face hidden in it; her right arm round his back, fingers on his f",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S2-16a.png",
+    "projects/thoda-waqt-hi/board/work/s2c/cells/Q4C-4.png"
+   ]
+  }
+ ]
+}

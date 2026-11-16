@@ -1,0 +1,21 @@
+{
+ "defaults": {
+  "aspect": "9:16",
+  "board": "projects/thoda-waqt-hi/board"
+ },
+ "jobs": [
+  {
+   "id": "S2-15b",
+   "prompt": "Portrait 9:16 vertical film frame (keep it a tall 9:16 portrait). Image 1 is the frame to EDIT. Image 2 is the MASTER for the young man this morning: his body, build, damp clothes and hair must match it exactly (slim, lean, narrow gently sloping shoulders, thin arms, the oversized navy tee hanging loose, damp and matte). Image 3 is his Scene 1 face close-up: his face and the rendering. Image 4 is his mother's sheet. Image 5 is the room. Edit image 1: keep EVERYTHING identical (both people, build, size, clothes, positions, room, light) and change ONLY what this note says. EDIT of S2-15a: only his eyes, brows, mouth and jaw: the water in his eyes fuller (a brighter standing line on the lower lids, nothing falls), inner brows a touch higher, lips pressed harder, the jaw muscle showing, one swallow: he is losing the fight, not giving it up. No tear on the cheek. Keep the full picture edge to edge.",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-15b.png",
+   "note": "re-derived from the fixed S2-15a",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S2-15a.png",
+    "projects/thoda-waqt-hi/board/frames/S0-lead-morning.png",
+    "projects/thoda-waqt-hi/board/frames/S1-02a.png",
+    "projects/thoda-waqt-hi/board/frames/S0-mother.png",
+    "projects/thoda-waqt-hi/board/frames/S0-bedroom-view.png"
+   ]
+  }
+ ]
+}

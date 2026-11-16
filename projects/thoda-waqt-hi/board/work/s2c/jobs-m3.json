@@ -1,0 +1,18 @@
+{
+ "defaults": {
+  "aspect": "9:16",
+  "board": "projects/thoda-waqt-hi/board"
+ },
+ "jobs": [
+  {
+   "id": "S2-12b",
+   "prompt": "Portrait 9:16 vertical film frame (keep it a tall 9:16 portrait). Image 1 is the frame to EDIT. Image 2 is the approved Scene 1 frame of the same young man (his proportions and rendering). Edit image 1. Make the young man about 4 to 5 kg heavier, still an AVERAGE build, NOT muscular: his shoulders a little BROADER, his neck a little FULLER, his face a touch fuller in the cheeks and jaw (still a defined adult jaw), his chest a touch fuller under the loose tee. Keep EVERYTHING else identical: the same face and features, hair, eyes (gold on picture LEFT, brown on picture right), the expression (eyes full of standing water, mouth closed, no tear on the cheek), the damp matte tee, the framing, the window, curtain and bed behind him, the light. No text, no borders.",
+   "out": "projects/thoda-waqt-hi/board/frames/S2-12b.png",
+   "note": "his note: shoulders a little broader, 4-5 kg heavier (still average); all else kept",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S2-12b.png",
+    "projects/thoda-waqt-hi/board/frames/S1-03d.png"
+   ]
+  }
+ ]
+}

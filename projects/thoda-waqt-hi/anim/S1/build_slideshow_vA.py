@@ -42,6 +42,12 @@ def arg(name, default):
 
 
 KNEE = "--knee" in sys.argv  # alternate: the knee-impact insert S1-07i1 between the fall and the top view
+# THE END CREEP (Sourabh 2026-11-16: "never hold a still picture"): the final push never stops. It eases DOWN to a slow
+# steady creep (CREEP: zoom grows 0.75% a second) instead of landing; the match frame S1-08c3 comes in at the board's
+# framing (full plate) and keeps creeping through the cut (34.67) and the music ring-out to the last frame (39.67).
+# The match frame for Scene 2 is S1-08c3's framing at 34.67 (timing json). --hold-end renders the old still ending.
+HOLD_END = "--hold-end" in sys.argv
+CREEP = 0.0 if HOLD_END else 0.0075
 OUT = HERE / arg("--out", "S1-slideshow-vA-knee.mp4" if KNEE else "S1-slideshow-vA.mp4")
 W, H = 1080, 1920
 RFPS = int(arg("--fps", 24))  # render rate
@@ -200,8 +206,10 @@ shot(14, ["S1-08ga", "S1-08gb"], ["S1-08ga", "S1-08gb"], (FULL, at_zoom(1.06, 50
           "after his cry starts 30.52; settled 0.7 s before the join.")
 _b, _e = kbox("S1-08r")
 _u = (_b[2] - 100 / 1.18) / (_b[2] - _e[2])
-shot(15, ["S1-08b", "S1-08c"], ["S1-08b", "S1-08c"], (lerp(_b, _e, _u), _e), ((48, 31), (48, 31)),
-     fades=[(0, 1, SCENE_END - 0.5 - SWAP * FR, SWAP)], fixed=["S1-08c"], hold_last=0.5, ease="end",
+# 2026-11-16 (Sourabh): the final frame is S1-08c3 (his suppressed cry: gritted teeth, a tear line), the push plate
+# S1-08b3 (same drawing, same face). Until S1-08b3.png exists, S1-08b stands in for it (PLATE_PATHS below).
+shot(15, ["S1-08b3", "S1-08c3"], ["S1-08b3", "S1-08c3"], (lerp(_b, _e, _u), _e), ((48, 31), (48, 31)),
+     fades=[(0, 1, SCENE_END - 0.5 - SWAP * FR, SWAP)], fixed=["S1-08c3"], hold_last=0.5, ease="end",
      note="The one final view: the board's push, now 1.18 to 1.35, to his bowed head, moving as it comes in and "
           "easing out to land at 34.17 as the drawn match frame c comes in (8 fr); c still to the cut 34.67 and "
           "held under the music ring-out to 39.67. His second small catch (33.6) is on this view.")
@@ -361,9 +369,37 @@ def ease(kind, x):
         return 0.5 - 0.5 * math.cos(math.pi * x)
     if kind == "start":  # accelerates over the first quarter, then steady
         return ease_start(x, 0.25)
-    if kind == "end":  # steady, then decelerates over the last 40% to land
-        return 1 - ease_start(1 - x, 0.4)
+    if kind == "end":  # steady, then decelerates over the last 40%: lands (HOLD_END) or slows to the creep speed
+        return (1 - END_SLOPE) * (1 - ease_start(1 - x, 0.4)) + END_SLOPE * x
     return x  # "lin": one steady speed through the joins
+
+
+def _end_slope():
+    """Shot 15's ease ends at the creep speed instead of 0: the share of linear motion c with
+    (1/z) dz/dt = CREEP at the landing (box width w lerps from wf to we over the span)."""
+    s = SHOTS[-1]
+    a, _ = vis(s["start"], s["end"], False, True)
+    span = s["end"] - s["hold_last"] - a
+    wf, we = s["cam"][0][2], s["cam"][1][2]
+    return CREEP * span * we / (wf - we)
+
+
+END_SLOPE = _end_slope()
+
+
+def creep_box(t):
+    """S1-08c3 (the drawn match frame): the full plate when it is fully in (34.17), then creeping in toward his bowed
+    head at CREEP per second, never stopping (through 34.67 and the ring-out). Full plate before 34.17 (its fade-in,
+    while S1-08b3 is already moving at the same creep speed underneath)."""
+    t0 = SCENE_END - SHOTS[-1]["hold_last"]
+    return at_zoom(1.0 + CREEP * max(0.0, t - t0), *SHOTS[-1]["subj"][1])
+
+
+def box_for(s, t, name):
+    """The crop of plate name in shot s at time t (every renderer uses this)."""
+    if name in s["fixed"]:
+        return creep_box(t) if (s["n"] == len(SHOTS) and CREEP > 0) else FULL
+    return plate_box(s, t, name)
 
 
 def plate_box(s, t, name=None):
@@ -396,7 +432,9 @@ def to_srgb(x):
 
 
 _cache = {}
-PLATE_PATHS = {"S1-07c": PROJ / "s1-recut" / "frames" / "S1-07c.png"}  # new frames not yet in board/frames
+RECUT = PROJ / "s1-recut" / "frames"
+PLATE_PATHS = {"S1-07c": RECUT / "S1-07c.png", "S1-08c3": RECUT / "S1-08c3.png",   # new frames not in board/frames
+               "S1-08b3": RECUT / "S1-08b3.png" if (RECUT / "S1-08b3.png").exists() else BOARD / "frames" / "S1-08b.png"}
 
 
 def plate(name):
@@ -425,12 +463,15 @@ def render_shot(s, t):
     for name, k in zip(s["plates"], weights(s, t)):
         if k <= 1e-4:
             continue
-        a = render_plate(name, FULL if name in s["fixed"] else plate_box(s, t, name)) * k
+        a = render_plate(name, box_for(s, t, name)) * k
         img = a if img is None else img + a
     return img
 
 
 def frame(t):
+    """The picture at t. After the cut (SCENE_END) the last shot stays on screen and its camera keeps creeping (the
+    camera clock is the real t; only the choice of shot is clamped)."""
+    tc = t if CREEP > 0 else min(t, SCENE_END - 1e-6)
     t = min(t, SCENE_END - 1e-6)
     out = None
     for i, s in enumerate(SHOTS):
@@ -445,7 +486,7 @@ def frame(t):
             k = min(k, 1 - ease("inout", (t - (s["end"] - xb / 2)) / xb))
         if k <= 1e-4:
             continue
-        a_img = render_shot(s, t) * k
+        a_img = render_shot(s, tc if i == len(SHOTS) - 1 else t) * k
         out = a_img if out is None else out + a_img
     return np.clip(to_srgb(out) + 0.5, 0, 255).astype(np.uint8)
 
@@ -484,7 +525,13 @@ def boxes_summary(s):
     res = {}
     for name in s["plates"]:
         if name in s["fixed"]:
-            res[name] = "still, full frame"
+            if CREEP > 0:
+                mb = creep_box(SCENE_END)
+                res[name] = (f"full plate at {SCENE_END - s['hold_last']:.2f}, then a creep of {CREEP * 100:.2f}% "
+                             f"a second to the last frame; at the cut {SCENE_END} (Scene 2's match frame) zoom "
+                             f"{zoom(mb):.4f}, box {[round(v, 2) for v in mb]}")
+            else:
+                res[name] = "still, full frame"
             continue
         f, e = s["cam"]
         res[name] = (f"{zoom(f):.3f} to {zoom(e):.3f}, centre ({centre(f)[0]:.1f}, {centre(f)[1]:.1f}) to "
@@ -543,7 +590,7 @@ def main():
     end_frame = round(SCENE_END * RFPS)
     last = None
     for n in range(nframes):
-        if n >= end_frame and last is not None:
+        if CREEP == 0 and n >= end_frame and last is not None:
             enc.stdin.write(last)
             continue
         last = frame(n / RFPS).tobytes()
