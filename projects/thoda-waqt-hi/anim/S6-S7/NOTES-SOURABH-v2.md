@@ -109,3 +109,5 @@ APPROVED 00:5x: kitchen shoulder2 (anim/S6-S7/kitchen/shoulder2/: steadier shoul
 APPROVED 03:2x: Scene 1 girl's footsteps fix (anim/S1/steps/: S1-motion-v14-steps.mp4 + -30fps, build_steps_v14.py) = new Scene 1 base. Must be merged with the S1 ending/hold from the music work (loop/E versions: the master cut S1 end).
 
 APPROVED 03:4x: Scene 1 song ending = E3 (audio/edits-s1s2/end-E3.mp4; LOOP.md end: loop repeat, middle chord, no pause; cut S1 > S2 at 40.30 (30 fps, frame 1209); Kadhal shifted; cry dips; silent lead clip before Kadhal Rojave (Edits 45 ms burst bug)).
+
+39. (05:0x) Final QA round (anim/JOIN/QA-ROUND-FINAL.md): Sourabh: none of the items visible or worth fixing; posts as is.
