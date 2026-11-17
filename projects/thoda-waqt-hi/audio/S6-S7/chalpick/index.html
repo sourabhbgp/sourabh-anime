@@ -1,0 +1,13 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Chal hat: pick one</title>
+<style>body{background:#111;color:#eee;font-family:system-ui;max-width:640px;margin:40px auto;padding:0 16px}
+button{display:block;width:100%;font-size:22px;padding:18px;margin:14px 0;border-radius:12px;border:0;background:#2b5cff;color:#fff;cursor:pointer}
+button.alt{background:#444}p{color:#aaa}</style></head><body>
+<h1>Chal hat: pick one</h1>
+<p>Each plays the full Scenes 6+7 mix from 2 s before her line ("Dho liye!" then "Chal hat!"). New takes: funny, teasing, never stern; one quick phrase.</p>
+<button onclick="go('optA.mp3')">Option A: sarcastic but fond, smiling (cleanest, quickest)</button>
+<button onclick="go('optB.mp3')">Option B: playful, a little giggle first</button>
+<button onclick="go('optC.mp3')">Option C: teasing, laughing (brightest)</button>
+<button class="alt" onclick="go('v2-soft.mp3')">Old soft version</button>
+<audio id="a" controls style="width:100%;margin-top:20px"></audio>
+<script>const a=document.getElementById('a');function go(f){a.src=f;a.onloadedmetadata=()=>{a.currentTime=9.0;a.play()};a.load()}</script>
+</body></html>

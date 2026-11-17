@@ -1,0 +1,640 @@
+{
+ "scene": "Thoda Waqt S6 + S7 (homecoming after the rain, the kitchen ending; no narrator)",
+ "clock": "t: 0 = centre of the Scene 5 > S6-01 dissolve (= S5 t 12.0); END = the music's final cadence + 1.8 s; picture 30 fps",
+ "file": {
+  "name": "S6S7-FINAL-music.wav",
+  "starts_at_t": -0.35,
+  "ends_at_t": 20.99,
+  "length": 21.34,
+  "file_time": "t + 0.35"
+ },
+ "sample_rate": 48000,
+ "master_gain_db": 11.42,
+ "end": 20.99,
+ "wide": 19.19,
+ "plan_shift": "v2 (Sourabh: less laughter): S7-02 12.6 to 14.4 (was 15.2), S7-03 from 14.4, the laugh 12.3 to about 15.2 (was 12.3 to 20.9); the wide / end stay 19.19 / 20.99 (the plan's 19.0 / 20.8 + 0.19: the only clean music edit fixes the cadence), so the slow pull back runs 14.4 to 19.19 (4.8 s, was 3.8 s) with the house fading",
+ "join_in": {
+  "dissolve": [
+   -0.35,
+   0.35
+  ],
+  "from": "Scene 5 (S5-04, the three-shot laugh)",
+  "audio": "S5-FINAL-music.wav to S5 t 11.65 (its file time 12.0), then this file from its start; 0.2 s equal-gain crossfade (identical signal under it: this file's first 0.7 s carry Scene 5's stems sample-exact)"
+ },
+ "join_out": {
+  "end": 20.99,
+  "audio": "the film ends: a 6-frame fade ending on the last frame, the chord ringing; no black, no hold"
+ },
+ "cuts": [
+  {
+   "id": "S6-01",
+   "camera": "C10 (S1-07t's high wide)",
+   "t": 0.0,
+   "join": "dissolve 0.7"
+  },
+  {
+   "id": "S6-02",
+   "camera": "D1 threshold insert",
+   "t": 2.5,
+   "join": "soft cut 6 frames"
+  },
+  {
+   "id": "S6-03",
+   "camera": "H1 hall",
+   "t": 4.0,
+   "join": "soft cut 8 frames"
+  },
+  {
+   "id": "S6-04",
+   "camera": "H2 MCU",
+   "t": 6.6,
+   "join": "soft cut 8 frames"
+  },
+  {
+   "id": "S7-01",
+   "camera": "K1 kitchen",
+   "t": 9.2,
+   "join": "soft cut 8 frames"
+  },
+  {
+   "id": "S7-02",
+   "camera": "K2 two-shot",
+   "t": 12.6,
+   "join": "soft cut 8 frames"
+  },
+  {
+   "id": "S7-03",
+   "camera": "K1 then X (the house from across the lane)",
+   "t": 14.4,
+   "join": "soft cut 8 frames"
+  }
+ ],
+ "beats": {
+  "flipflop_tap_1": 0.55,
+  "flipflop_tap_2": 1.05,
+  "puddle_step": 1.5,
+  "gate_latch": 1.95,
+  "gate_hinge": [
+   2.0,
+   2.45
+  ],
+  "steps_through_gate": 2.2,
+  "flipflop_kicked_off": 2.4,
+  "bare_step_threshold": 2.68,
+  "left_flipflop_off": 3.15,
+  "bare_step_in": 3.55,
+  "bare_step_hall": 4.05,
+  "kitchen_far_in": 3.9,
+  "ladle_tap_far": 6.88,
+  "smile_swap_blink": 7.3,
+  "turn_starts": 8.4,
+  "bare_steps_out": [
+   8.62,
+   8.98
+  ],
+  "ladle_tap_close": 9.24,
+  "palms_up": 9.3,
+  "reach_for_bite": 10.4,
+  "ladle_on_hand": 10.9,
+  "bite_to_mouth": 11.7,
+  "laugh_burst": 12.3,
+  "her_laugh_catches": 12.75,
+  "laugh_pulse_swap": 13.6,
+  "head_to_shoulder": 14.75,
+  "pull_back": [
+   14.4,
+   19.19
+  ],
+  "house_fades": [
+   14.4,
+   19.19
+  ],
+  "wide": 19.19,
+  "eave_drip": 19.79,
+  "end": 20.99,
+  "music_edit": 1.58
+ },
+ "lines": [
+  {
+   "id": "01-him-call",
+   "speaker": "BETA",
+   "take": "takes/call-3.mp3 0.00-1.78",
+   "text": "Mummy! Kahan ho?",
+   "voice_on": 4.4,
+   "end": 6.11,
+   "words": [
+    [
+     4.34,
+     4.9
+    ],
+    [
+     5.06,
+     5.52
+    ],
+    [
+     5.52,
+     5.88
+    ]
+   ],
+   "level_db": 0.0,
+   "how": "close, the hall's small reverb, pan -0.12"
+  },
+  {
+   "id": "02-her-haath",
+   "speaker": "MUMMY",
+   "take": "takes/haath-1.mp3 0.00-2.10",
+   "text": "Yahan hoon, pehle haath dho le.",
+   "voice_on": 6.3,
+   "end": 8.37,
+   "words": [
+    [
+     6.24,
+     6.66
+    ],
+    [
+     6.66,
+     6.84
+    ],
+    [
+     7.02,
+     7.5
+    ],
+    [
+     7.5,
+     7.8
+    ],
+    [
+     7.8,
+     8.14
+    ]
+   ],
+   "level_db": -5.0,
+   "how": "off screen, just through the kitchen arch behind the camera: -5, low-passed 5.2 kHz, kitchen wet, pan +0.45"
+  },
+  {
+   "id": "03-him-dho",
+   "speaker": "BETA",
+   "take": "takes/dho-1.mp3 0.00-1.00",
+   "text": "Dho liye!",
+   "voice_on": 9.4,
+   "end": 10.37,
+   "words": [
+    [
+     9.34,
+     10.16
+    ]
+   ],
+   "level_db": 0.0,
+   "how": "close, kitchen slap, pan -0.28"
+  },
+  {
+   "id": "04-her-chal",
+   "speaker": "MUMMY",
+   "take": "takes/chalsoft2-1.mp3 0.84-1.27 + 1.42-1.96",
+   "text": "Chal hat!",
+   "voice_on": 11.0,
+   "end": 11.94,
+   "words": [
+    [
+     10.98,
+     11.35
+    ],
+    [
+     11.48,
+     11.7
+    ]
+   ],
+   "level_db": -3.5,
+   "how": "soft take, close, kitchen slap, pan +0.28, -3.5 vs speech (the music dips to -24 and its 1-4 kHz band 6 dB under it)"
+  },
+  {
+   "id": "05-him-laugh",
+   "speaker": "BETA",
+   "take": "takes/hislaugh2-1.mp3 0.00-2.00",
+   "text": "(laugh)",
+   "voice_on": 12.3,
+   "end": 14.23,
+   "level_db": -3.0,
+   "pan": -0.25
+  },
+  {
+   "id": "06-her-laugh",
+   "speaker": "MUMMY",
+   "take": "takes/herlaugh3-4.mp3 0.00-2.45",
+   "text": "(laugh)",
+   "voice_on": 12.75,
+   "end": 15.05,
+   "level_db": -4.0,
+   "pan": 0.25
+  }
+ ],
+ "laugh_level_db_per_frame": {
+  "from_frame": 360,
+  "fps": 30,
+  "note": "voice stem level per frame (after the through-window change), for the laugh pulses and mouth states",
+  "db": [
+   -62.6,
+   -63.6,
+   -69.2,
+   -73.3,
+   -79.0,
+   -84.8,
+   -86.8,
+   -62.3,
+   -50.4,
+   -40.1,
+   -38.8,
+   -39.7,
+   -42.9,
+   -27.8,
+   -35.2,
+   -34.7,
+   -39.0,
+   -24.6,
+   -23.9,
+   -31.3,
+   -35.9,
+   -40.4,
+   -26.3,
+   -24.2,
+   -24.0,
+   -21.6,
+   -31.7,
+   -38.5,
+   -41.8,
+   -24.9,
+   -22.7,
+   -25.8,
+   -35.2,
+   -41.4,
+   -32.3,
+   -28.4,
+   -32.8,
+   -40.3,
+   -42.2,
+   -40.6,
+   -36.6,
+   -33.1,
+   -36.2,
+   -35.1,
+   -33.6,
+   -30.5,
+   -28.9,
+   -31.4,
+   -23.4,
+   -23.4,
+   -26.1,
+   -33.6,
+   -36.5,
+   -39.8,
+   -22.2,
+   -21.2,
+   -24.8,
+   -33.8,
+   -37.8,
+   -42.2,
+   -25.9,
+   -24.7,
+   -27.8,
+   -36.5,
+   -41.5,
+   -44.3,
+   -33.7,
+   -28.8,
+   -28.2,
+   -34.5,
+   -41.7,
+   -45.5,
+   -43.3,
+   -36.5,
+   -34.3,
+   -32.9,
+   -45.9,
+   -49.9,
+   -47.8,
+   -40.7,
+   -39.5,
+   -39.4,
+   -38.6,
+   -37.4,
+   -41.8,
+   -49.8,
+   -53.4,
+   -59.1,
+   -63.6,
+   -69.8,
+   -65.9,
+   -75.0,
+   -80.7,
+   -84.5,
+   -89.0,
+   -93.6,
+   -99.1,
+   -103.8,
+   -110.3,
+   -114.2,
+   -119.8,
+   -123.3,
+   -130.1,
+   -132.0,
+   -144.4,
+   -155.1,
+   -162.7,
+   -165.5,
+   -171.1,
+   -173.8,
+   -175.2,
+   -175.8,
+   -175.3,
+   -175.2,
+   -175.8,
+   -175.5,
+   -175.4,
+   -175.4,
+   -175.2,
+   -175.4,
+   -175.0,
+   -175.4,
+   -175.2,
+   -175.0,
+   -174.9,
+   -174.7,
+   -174.7,
+   -174.9,
+   -174.7,
+   -174.6,
+   -174.6,
+   -173.8,
+   -173.9,
+   -173.4,
+   -173.0,
+   -173.4,
+   -173.5,
+   -173.6,
+   -173.5,
+   -174.0,
+   -174.4,
+   -174.2,
+   -173.9,
+   -173.9,
+   -173.9,
+   -174.4,
+   -174.0,
+   -175.0,
+   -174.3,
+   -174.4,
+   -174.5,
+   -174.3,
+   -174.6,
+   -175.0,
+   -174.7,
+   -174.7,
+   -174.6,
+   -174.0,
+   -174.2,
+   -174.7,
+   -175.0,
+   -174.6,
+   -175.0,
+   -175.2,
+   -174.9,
+   -173.9,
+   -173.7,
+   -173.7,
+   -174.6,
+   -174.9,
+   -174.6,
+   -175.5,
+   -175.6,
+   -175.6,
+   -175.9,
+   -175.7,
+   -175.9,
+   -175.7,
+   -176.0,
+   -176.0,
+   -176.4,
+   -176.5,
+   -176.7,
+   -176.5,
+   -176.6,
+   -176.8,
+   -176.9,
+   -176.7,
+   -177.0,
+   -176.8,
+   -177.0,
+   -177.1,
+   -177.2,
+   -177.3,
+   -177.4,
+   -177.6,
+   -177.8,
+   -177.8,
+   -177.7,
+   -177.7,
+   -177.6,
+   -177.9,
+   -178.0,
+   -178.3,
+   -178.3,
+   -178.3,
+   -178.3,
+   -178.4,
+   -178.4,
+   -178.6,
+   -178.6,
+   -178.8,
+   -178.8,
+   -178.8,
+   -178.9,
+   -178.9,
+   -178.9,
+   -178.9,
+   -179.0,
+   -178.9,
+   -178.8,
+   -178.9,
+   -179.1,
+   -179.1,
+   -179.1,
+   -179.1,
+   -179.1,
+   -179.2,
+   -179.2,
+   -179.2,
+   -179.3,
+   -179.4,
+   -179.3,
+   -179.3,
+   -179.4,
+   -179.3,
+   -179.3,
+   -179.4,
+   -179.4,
+   -179.4,
+   -179.5,
+   -179.4,
+   -179.5,
+   -179.4,
+   -179.5,
+   -179.5,
+   -179.5,
+   -179.4,
+   -179.5,
+   -179.5,
+   -179.5,
+   -179.6,
+   -179.6,
+   -179.6,
+   -179.6,
+   -179.6,
+   -179.6,
+   -179.6,
+   -179.6,
+   -179.5,
+   -179.6,
+   -179.6,
+   -179.6,
+   -179.6,
+   -179.7,
+   -179.7,
+   -179.7,
+   -179.7,
+   -179.7
+  ]
+ },
+ "music": {
+  "track": "Simple Duet, Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "file": "../music-cands-film/p2-simple-duet.mp3",
+  "track_gain_db": -0.5,
+  "source": "t + 152.82 until the edit; t + 167.22 after it",
+  "edit": {
+   "t": 1.58,
+   "source_out": 154.4,
+   "source_in": 168.8,
+   "crossfade_s": 0.4,
+   "why": "the lift's sub-phrase dip repeats 14.40 s later (chroma 0.72, beat-aligned); one forward edit during the walk, no line on it"
+  },
+  "cadence": {
+   "source": 186.41,
+   "t": 19.19
+  },
+  "env_db_vs_speech": [
+   [
+    -0.35,
+    -18.59090909090909
+   ],
+   [
+    0.0,
+    -17.0
+   ],
+   [
+    0.35,
+    -17.0
+   ],
+   [
+    1.2,
+    -16.0
+   ],
+   [
+    2.0,
+    -15.0
+   ],
+   [
+    4.35,
+    -15.0
+   ],
+   [
+    4.65,
+    -23.0
+   ],
+   [
+    6.1,
+    -23.0
+   ],
+   [
+    6.4,
+    -24.0
+   ],
+   [
+    8.35,
+    -24.0
+   ],
+   [
+    8.8,
+    -17.0
+   ],
+   [
+    9.25,
+    -17.0
+   ],
+   [
+    9.45,
+    -20.0
+   ],
+   [
+    10.35,
+    -20.0
+   ],
+   [
+    10.5,
+    -17.0
+   ],
+   [
+    10.85,
+    -17.0
+   ],
+   [
+    11.02,
+    -24.0
+   ],
+   [
+    11.9,
+    -24.0
+   ],
+   [
+    12.1,
+    -18.0
+   ],
+   [
+    12.2,
+    -18.0
+   ],
+   [
+    12.45,
+    -19.0
+   ],
+   [
+    14.4,
+    -19.0
+   ],
+   [
+    15.5,
+    -16.0
+   ],
+   [
+    16.8,
+    -13.0
+   ],
+   [
+    18.4,
+    -12.0
+   ],
+   [
+    19.14,
+    -10.0
+   ],
+   [
+    19.490000000000002,
+    -7.0
+   ],
+   [
+    20.99,
+    -7.0
+   ]
+  ],
+  "carve_1_4k_db": -3.0,
+  "join_residual_vs_scene5_db": -109.6
+ }
+}

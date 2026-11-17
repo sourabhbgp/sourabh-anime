@@ -1,0 +1,52 @@
+{
+ "jobs": [
+  {
+   "id": "walk-1",
+   "out": "projects/thoda-waqt-hi/anim/S6-S7/inbetweens/raw/walk-1.png",
+   "aspect": "2:3",
+   "refs": [
+    "projects/thoda-waqt-hi/anim/S6-S7/inbetweens/crops/walk-a.png",
+    "projects/thoda-waqt-hi/anim/S6-S7/inbetweens/crops/walk-b.png"
+   ],
+   "prompt": "Portrait 2:3 frame. The two pictures are the start and end of one walk seen from the same fixed high camera over a wet night lane. Edit the FIRST picture. Keep EVERYTHING else identical, pixel for pixel: the same framing and size, every background detail, the light, the same anime cel style with clean ink outlines; do not move, resize or redraw anything else. ONLY the young man (denim jacket, navy tee, black shorts, white flip-flops) moves: draw him one third of the way along his path from where he walks in the first picture toward where he stands at the gate in the second picture, mid-stride (a natural walking pose, the other foot forward), walking picture LEFT toward the gate, head up; his reflection on the wet road under him moves with him; the gate stays CLOSED. Where he was in the first picture, show the wet road and pavement as they are around him. Same person, same clothes, same proportions and size. Eyes dry, no tears. No text, no labels."
+  },
+  {
+   "id": "walk-2",
+   "out": "projects/thoda-waqt-hi/anim/S6-S7/inbetweens/raw/walk-2.png",
+   "aspect": "2:3",
+   "refs": [
+    "projects/thoda-waqt-hi/anim/S6-S7/inbetweens/crops/walk-a.png",
+    "projects/thoda-waqt-hi/anim/S6-S7/inbetweens/crops/walk-b.png"
+   ],
+   "prompt": "Portrait 2:3 frame. The two pictures are the start and end of one walk seen from the same fixed high camera over a wet night lane. Edit the FIRST picture. Keep EVERYTHING else identical, pixel for pixel: the same framing and size, every background detail, the light, the same anime cel style with clean ink outlines; do not move, resize or redraw anything else. ONLY the young man (denim jacket, navy tee, black shorts, white flip-flops) moves: draw him two thirds of the way along his path from where he walks in the first picture toward where he stands at the gate in the second picture, mid-stride (a natural walking pose, the other foot forward), walking picture LEFT toward the gate, head up; his reflection on the wet road under him moves with him; the gate stays CLOSED. Where he was in the first picture, show the wet road and pavement as they are around him. Same person, same clothes, same proportions and size. Eyes dry, no tears. No text, no labels."
+  },
+  {
+   "id": "reach-1",
+   "out": "projects/thoda-waqt-hi/anim/S6-S7/inbetweens/raw/reach-1.png",
+   "aspect": "1:1",
+   "refs": [
+    "projects/thoda-waqt-hi/anim/S6-S7/inbetweens/crops/reach-a.png",
+    "projects/thoda-waqt-hi/anim/S6-S7/inbetweens/crops/reach-b.png"
+   ],
+   "prompt": "Square 1:1 frame. The two pictures are the start and end of one move from the same fixed camera. Edit the FIRST picture. Keep EVERYTHING else identical, pixel for pixel: the same framing and size, every background detail, the light, the same anime cel style with clean ink outlines; do not move, resize or redraw anything else. ONLY his RIGHT arm and hand and her ladle arm change: draw the moment halfway: his right hand has left the raised-palms pose and is darting toward the kadhai, halfway between, fingers ready to pinch; his left hand going down to the counter edge; her ladle lifting out of the kadhai toward his hand. Both faces, heads and hair EXACTLY as in the first picture. Same person, same clothes, same proportions and size. Eyes dry, no tears. No text, no labels."
+  },
+  {
+   "id": "feet-1",
+   "out": "projects/thoda-waqt-hi/anim/S6-S7/inbetweens/raw/feet-1.png",
+   "aspect": "2:3",
+   "refs": [
+    "projects/thoda-waqt-hi/anim/S6-S7/inbetweens/crops/feet-a.png"
+   ],
+   "prompt": "Portrait 2:3 frame. Edit the FIRST picture. Keep EVERYTHING else identical, pixel for pixel: the same framing and size, every background detail, the light, the same anime cel style with clean ink outlines; do not move, resize or redraw anything else. ONLY his LEFT foot changes: it has just slipped OUT of its white flip-flop: the bare left foot lifted a little off the doormat, heel up, toes just leaving the flip-flop, which stays on the mat where it was; his right bare foot stays on the threshold exactly as it is. Five toes on each foot. Same person, same clothes, same proportions and size. Eyes dry, no tears. No text, no labels."
+  },
+  {
+   "id": "lean-0",
+   "out": "projects/thoda-waqt-hi/anim/S6-S7/inbetweens/raw/lean-0.png",
+   "aspect": "1:1",
+   "refs": [
+    "projects/thoda-waqt-hi/anim/S6-S7/inbetweens/crops/lean-a.png"
+   ],
+   "prompt": "Square 1:1 frame. Edit the FIRST picture. Keep EVERYTHING else identical, pixel for pixel: the same framing and size, every background detail, the light, the same anime cel style with clean ink outlines; do not move, resize or redraw anything else. ONLY her head and neck change: draw the moment just BEFORE she rests her head on his shoulder: her head a little more upright, about a hand's width above and away from his shoulder, tilting toward him, still laughing with the same face, eyes in happy crescents; his head and face, both bodies, her braid's lower part and everything else stay EXACTLY as they are. Same person, same clothes, same proportions and size. Eyes dry, no tears. No text, no labels."
+  }
+ ]
+}

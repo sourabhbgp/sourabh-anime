@@ -1,6 +1,15 @@
 # State
 
-**On "resume": read `projects/thoda-waqt-hi/HANDOFF-2026-11-17.md` first.**
+**On "resume": read `projects/thoda-waqt-hi/HANDOFF-2026-11-17-evening.md` first.**
+
+## 2026-11-17 (evening): Thoda Waqt: Scenes 1-5 FINAL, Scenes 6+7 being finished, full film 2:30 joined (branch `reel/10-thoda-waqt`)
+
+- Finals: S1 v10, S2 v12 (pause trimmed), S3 v5c, S4 v4 (seasons + Devanagari title), S5 v2. Scenes 6+7: audio approved
+  ("Chal hat" option A), video v2 in progress; move 5 (Mother's head onto his shoulder) open. Full film
+  `anim/JOIN/thoda-waqt-FULL.mp4`. No narrator (new rule).
+- Edits: one project "THODA WAQT FINAL (S1-S4 music)": Scene 1 = "Dil Ki Khamoshi" (alonesinghkdm), Scene 2 = Kadhal
+  Rojave; last step = swap in the full master, his listen, share from Edits.
+- NEXT: his notes on the last scene, finish it, Edits swap, YouTube version, caption (closing line), cover, consent.
 
 ## 2026-11-17 (early morning): Thoda Waqt: Scenes 1 and 2 DONE, Scene 3 in step 2 (branch `reel/10-thoda-waqt`)
 

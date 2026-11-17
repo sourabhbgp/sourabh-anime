@@ -135,3 +135,20 @@ Resume file: `HANDOFF-2026-11-17.md`. Everything below is also in memory or a sk
   options; sequence cells can carry physics errors into every frame (legs in the bench): check them; fresh session after
   repeated failure; staging variety (2 variations per sequence); flashback/memory line removed (he prefers rain + face).
 - Music: Edits for licensed tracks at the very end (agents cannot hear them); Simple Duet (CC BY) from Scene 3 on.
+
+# Session 2026-11-17 (day to evening): Scenes 3 to 7, the joins, Edits music
+
+Resume file: `HANDOFF-2026-11-17-evening.md`. Rules are in memory; the short list:
+- Wrong reference = wrong image: redraw a broken staging from scratch with only approved refs (S3-07 chai: friend too
+  far); a hand that fails twice = change the method (both hands like an approved frame, then the video model).
+- Eye direction changes move ONLY the irises; lids/shape stay the approved drawing.
+- Video model: walks and shaky hand moves only, faces always from plates; it is the LAST option (in-betweens first).
+  A100 in one container = cheap but slow; H100 split across containers = fast.
+- Time passing over months needs seasons and many fast cycles, not one day; a cinematic title is centred and bold but
+  toned so the image stays the hero; titles ease in slowly (opacity steps under ~6% a frame).
+- Later outside shots reuse Scene 1's own pixels (no relights or new windows).
+- Edits: agents cannot hear licensed songs; match by envelope against our own reference file + the beat grid; copy the
+  approved fade tail exactly; never start a new song section on a cut; one continuous stretch per part (no repeats);
+  he identifies songs by ear faster (Dil Ki Khamoshi was the real Scene 1 song).
+- No ending narrator; Mother's teasing lines are funny, never stern; voice options on a one-box pick page by an agent.
+- Orchestration: never close a worker before its report; answer his question before acting when he asks for a view.

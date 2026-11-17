@@ -361,11 +361,14 @@ sc = sc * (SPEECH_RMS / active_rms(sc))
 pn = np.linspace(-0.6, 0.5, len(sc))
 place(fx, (pan(sc, 0) * 0 + np.stack([sc * np.cos((pn + 1) * np.pi / 4), sc * np.sin((pn + 1) * np.pi / 4)], 1)),
       B["scooter_3C"], -24)
-# S3-07: the glass slides along the plank from A (right) to him (centre-left), then his fingers close round it
-B["glass_slide"] = 17.30 + SH
-gs = clip(SRC / "fs-581138_4891278.mp3", 2.60, 3.40, lp=6000, fi=0.03, fo=0.2)
-gpan = np.linspace(0.3, -0.1, len(gs))
-place(fx, np.stack([gs * np.cos((gpan + 1) * np.pi / 4), gs * np.sin((gpan + 1) * np.pi / 4)], 1), B["glass_slide"], -22)
+# S3-07: his fingers close round the glass. The glass slide (17.30 + SH) is DROPPED (orchestrator 2026-11-17, v5): in the
+# redrawn S3-07 the glass is already in A's hand, nothing slides. GLASS_SLIDE = True rebuilds the v4 mix.
+GLASS_SLIDE = False
+if GLASS_SLIDE:
+    B["glass_slide"] = 17.30 + SH
+    gs = clip(SRC / "fs-581138_4891278.mp3", 2.60, 3.40, lp=6000, fi=0.03, fo=0.2)
+    gpan = np.linspace(0.3, -0.1, len(gs))
+    place(fx, np.stack([gs * np.cos((gpan + 1) * np.pi / 4), gs * np.sin((gpan + 1) * np.pi / 4)], 1), B["glass_slide"], -22)
 B["fingers_close"] = 22.00 + SH
 gl = clip(SRC / "fs-497946_10783560.mp3", 4.36, 4.60, lp=5000, fo=0.12)
 place(fx, space(gl, IR_OUT, -18, -0.15), B["fingers_close"], -33)

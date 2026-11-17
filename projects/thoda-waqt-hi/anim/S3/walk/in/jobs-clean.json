@@ -1,0 +1,7 @@
+{"defaults": {"aspect": "9:16", "refs": ["projects/thoda-waqt-hi/board/frames/S3-06.png"]},
+ "jobs": [
+  {"id": "S3-06-clean-a", "out": "projects/thoda-waqt-hi/anim/S3/walk/in/S3-06-clean-a.png",
+   "prompt": "Edit the attached image. Remove ONLY the young man with black spiky hair walking on the left (denim jacket, black shorts, white flip-flops), completely, including his shadow. Where he stood, continue what is behind him exactly: the weathered wooden bench with its blue paint, the mossy stone wall with leaf light, the bamboo pole, the brick pavement with its tile pattern and fallen leaves. Keep EVERYTHING else pixel-identical: same framing, same size, same colours and light, the tree, the scooter, the two seated men, the tea stall and its owner, the road. Do not add any person or object. Same anime painting style."},
+  {"id": "S3-06-clean-b", "out": "projects/thoda-waqt-hi/anim/S3/walk/in/S3-06-clean-b.png",
+   "prompt": "Edit the attached image: make the walking young man on the left (black hair, denim jacket, black shorts, white flip-flops) disappear, and paint the empty place behind him: the long wooden bench continues to the left end, the mossy wall, the brick pavement and leaves. Nothing else in the picture changes: same composition and size, same scooter, same two seated men, same tea stall, same tree and road. No new people."}
+ ]}

@@ -1,0 +1,238 @@
+{
+ "scene": "Thoda Waqt S4 v3 (window time-lapse, months; title design B; 10-frame days)",
+ "clock": "S4 t: 0 = centre of the S3-12 > S4 dissolve (= S3 t 45.6), 7.25 = centre of the S4 > Scene 5 dissolve; 24 fps; day phase, speeds and season crossfades in anim/S4/s4v3_clock.py",
+ "file": {
+  "name": "S4-v3-FINAL-music.wav",
+  "starts_at_t": -0.35,
+  "ends_at_t": 7.6,
+  "length": 7.95,
+  "file_time": "t + 0.35"
+ },
+ "sample_rate": 48000,
+ "master_gain_db": 11.42,
+ "scene_end": 7.25,
+ "join_in": {
+  "dissolve": [
+   -0.35,
+   0.35
+  ],
+  "from": "S3-12",
+  "audio": "S3-FINAL-music.wav to S3 45.25, then this file from its start; 0.2 s equal-gain crossfade (identical signal under it)"
+ },
+ "join_out": {
+  "dissolve": [
+   6.9,
+   7.6
+  ],
+  "to": "Scene 5 (camera W, the stall at evening)",
+  "audio": "the stall leads the picture by 3 frames (in from 6.775, full at 7.60)"
+ },
+ "segments_s": [
+  {
+   "id": "JOIN IN",
+   "t": [
+    -0.35,
+    0.33
+   ]
+  },
+  {
+   "id": "MONSOON real speed",
+   "t": [
+    0.33,
+    0.75
+   ]
+  },
+  {
+   "id": "MONSOON ramp",
+   "t": [
+    0.75,
+    1.81
+   ],
+   "rain_night_t": 1.446
+  },
+  {
+   "id": "OCTOBER",
+   "t": [
+    1.81,
+    2.75
+   ],
+   "rain_off_t": [
+    1.8125,
+    2.0208333333333335
+   ],
+   "yellow_t": [
+    2.4166666666666665,
+    2.6666666666666665
+   ],
+   "bare_t": [
+    2.625,
+    2.875
+   ],
+   "leaves_fall_t": [
+    2.5,
+    3.1666666666666665
+   ]
+  },
+  {
+   "id": "WINTER",
+   "t": [
+    2.75,
+    3.83
+   ],
+   "razai_on_t": [
+    3.1041666666666665,
+    3.2291666666666665
+   ]
+  },
+  {
+   "id": "LANDING",
+   "t": [
+    3.83,
+    5.0
+   ],
+   "bloom_and_sheet_t": [
+    4.270833333333333,
+    4.520833333333333
+   ],
+   "last_night_t": 4.406
+  },
+  {
+   "id": "BLOOM MORNING real speed",
+   "t": [
+    5.0,
+    6.92
+   ]
+  },
+  {
+   "id": "JOIN OUT",
+   "t": [
+    6.92,
+    7.6
+   ]
+  }
+ ],
+ "nights_t": [
+  1.446,
+  1.917,
+  2.335,
+  2.752,
+  3.169,
+  3.585,
+  4.406
+ ],
+ "sunrises_t": [
+  1.613,
+  2.042,
+  2.46,
+  2.877,
+  3.294,
+  3.752,
+  4.873
+ ],
+ "events": {
+  "time_starts": 0.75,
+  "swell": [
+   0.75,
+   4.95
+  ],
+  "swell_stops": [
+   4.95,
+   5.2
+  ],
+  "rain": [
+   -0.35,
+   2.02
+  ],
+  "thunder_roll": [
+   1.08,
+   4.3
+  ],
+  "dry_wind_leaves": [
+   2.55,
+   3.45
+  ],
+  "day_night_beds": "birds + traffic gated by the day light, crickets by the night (80 ms smoothing)",
+  "koel_call": [
+   5.1,
+   5.72
+  ],
+  "stall_in": [
+   6.775,
+   7.6
+  ],
+  "music_phrase_end": 3.56,
+  "music_dip": [
+   3.56,
+   7.06
+  ]
+ },
+ "music": {
+  "track": "Simple Duet, Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "file": "../music-cands-film/p2-simple-duet.mp3",
+  "track_gain_db": -0.5,
+  "source": "t + 35.44",
+  "env_db_vs_speech": [
+   [
+    -0.35,
+    -18.219
+   ],
+   [
+    -0.15,
+    -18.094
+   ],
+   [
+    0.35,
+    -16.0
+   ],
+   [
+    7.6,
+    -16.0
+   ]
+  ],
+  "for_scene_5": "at t 7.25 the source is 42.69 s (the next phrase starts 42.78), level -16; continue from there"
+ },
+ "stall_for_scene_5": {
+  "street": {
+   "file": "audio/S3/sfx/src/fs-689356_1661766.mp3",
+   "start": 116.0,
+   "level": -23,
+   "hp": 90,
+   "w": 0.8,
+   "file_time_at_t": "start + (t - 6.775)"
+  },
+  "kettle": {
+   "file": "audio/S3/sfx/src/fs-627045_5843132.mp3",
+   "start": 124.0,
+   "level": -31,
+   "hp": 200,
+   "lp": 7000,
+   "w": 0.3,
+   "pan": [
+    -5,
+    0
+   ],
+   "file_time_at_t": "start + (t - 6.775)"
+  }
+ },
+ "title": {
+  "design": "B (Eczar, centred)",
+  "file": "anim/S4/title.txt",
+  "line1_in": [
+   4.95,
+   5.4
+  ],
+  "line2_in": [
+   5.15,
+   5.6
+  ],
+  "full": [
+   5.4,
+   7.2
+  ],
+  "out": [
+   7.2,
+   7.55
+  ]
+ },
+ "earlier": "v1: mix_s4.py (6.0 s scene); v2: mix_s4_v2.py (9-frame days); both rebuild their own files"
+}

@@ -1,0 +1,25 @@
+{
+ "board": "projects/thoda-waqt-hi/board",
+ "jobs": [
+  {
+   "id": "S6-04b",
+   "aspect": "9:16",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S6-04a.png"
+   ],
+   "out": "projects/thoda-waqt-hi/board/frames/S6-04b.png",
+   "note": "S6-04b (s67): FEATURES ONLY on S6-04a (head, hair, body locked): the real smile with eye crinkle (swapped inside a blink at 7.3)",
+   "prompt": "EDIT image 1. Keep EVERYTHING exactly the same: the camera, hall, light, his head position and angle, hair, ears, neck, body, jacket, the framing. Change ONLY his eyes, eyebrows and mouth: a real warm smile: lower eyelids pushed up, a small eye crinkle, cheeks lifted, lips parted showing a little of the upper teeth, both mouth corners up evenly, brows relaxed and level; eyes still looking to picture right just past the camera. NOT a laugh, not a smirk. Never mirror."
+  },
+  {
+   "id": "S6-04c",
+   "aspect": "9:16",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S6-04a.png"
+   ],
+   "out": "projects/thoda-waqt-hi/board/frames/S6-04c.png",
+   "note": "S6-04c (s67): end key of his turn (animated from b): body turned toward the camera and picture right, first step, about to pass the lens at picture right (kitchen behind the camera)",
+   "prompt": "A new picture from the SAME camera, hall and light as image 1, about one second later: the same young man (same face, hair, jacket, tee and shorts) has turned and taken a first step TOWARD the camera, heading to pass it on the camera's RIGHT side (the kitchen is behind the camera): his body turned toward picture right and toward us, head leading, the warm smile kept (both corners up, eyes bright, brows level), his head now about 72% across and 34% down and bigger than in image 1 (he is closer); his left shoulder and arm close to the right edge of the frame, his near arm swinging forward with the step, both hands complete. The same background (the end wall with the flower painting, the key holder, the corridor opening, the door edge with the night sliver at the far left) seen past him. Strong and open, never cocky. Eyes dry. No text. Never mirror."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+# Scene 4 camera: director's opinion (dirq, 2026-11-17)
+
+**Verdict: a third option. Keep the S3-09 corner camera and push in harder, so the window ends up dominant. Not front-on.**
+
+1. **He is right about the goal:** the eye must go to the changing light. He is also right that the current plan does not quite get there. The 1.00 to 1.06 push is 1%/s, and our own rule says anything under 1.5%/s reads as static. The bright desk, the bottle and the headphones (bottom 35%) pull the eye in the day and bloom states.
+2. **Front-on loses the scene's point.** Scene 4 means "the room where he cried is calm now". That only lands because it is the SAME camera as S3-09, seen 10 s earlier, with one thing changed. A new front-on camera is a window the viewer has never seen: a generic time-lapse wallpaper with no echo.
+3. **Front-on loses depth and the light in the room.** The corner has three layers (desk near, bed in the middle, window and tree far). Front-on is a flat wall with a hole. In the corner view the grille light lands on the bed, the right wall and the print, so time shows INSIDE his room. Front-on, that light falls toward the camera, and a window shot straight on by day turns the room into a dark silhouette.
+4. **Front-on costs a lot:** a new place ref for Sourabh to approve, a new night base, and new relights. The pixel lock to S3-09 (zero change outside the masks) and the two approved refs are thrown away.
+5. **Readability is already fine:** in `S0-window-bloom` the pink tree fills the glass and reads at phone size. A front-on window at 55-60% would show more sky, but the bloom does not need it.
+6. **Joins:** both cameras can match S3-12's bulb (49%, 50%) to the window. The corner push keeps the eye moving up into the window, then out through the streetlight into Scene 5's bulb. Nothing is gained there by going front-on.
+7. **What front-on would gain:** a bigger sky and a neat symmetric title spot. The push below gets most of both.
+8. **The framing I would shoot:** the exact S3-09 frame at t = 0, with one constant push to 1.20 over the 6 s (about 3.3%/s, eased only at the two dissolves), centred near (55%, 40%). At the bloom (t 3.45) it is about 1.12. At the end the glass is about 44% of the frame width and centred, the bed and pillow stay in, the print just holds at the right, and most of the desk clutter has slid out of the bottom.
+9. **Also:** grade the desk foreground about 15% darker in the day and morning states (a grade, not a part warp), so the brightest thing in the frame is always the window. Keep the text screen-fixed just under the window.
+10. **Before you lock it:** at 1.20 the 941 px drawing is upscaled about 1.38x. Check that it is sharp at the end scale. If it is soft, upscale the NIGHT base once, before the relights, with a geometry-preserving upscaler. That keeps the one-base rule and the 2 px registration.

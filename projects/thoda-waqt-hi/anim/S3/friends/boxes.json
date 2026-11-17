@@ -1,0 +1,102 @@
+{
+ "B08": {
+  "plates": [
+   "S3-08a",
+   "S3-08b"
+  ],
+  "box": [
+   744,
+   980,
+   52
+  ],
+  "states": [
+   "closed",
+   "slight",
+   "aa",
+   "drawn"
+  ],
+  "files": [
+   "B08-0.png",
+   "B08-1.png",
+   "B08-2.png",
+   null
+  ]
+ },
+ "A08": {
+  "plates": [
+   "S3-08a",
+   "S3-08b"
+  ],
+  "box": [
+   494,
+   998,
+   74
+  ],
+  "states": [
+   "grin",
+   "small",
+   "mid",
+   "drawn"
+  ],
+  "files": [
+   "A08-0.png",
+   "A08-1.png",
+   "A08-2.png",
+   null
+  ]
+ },
+ "B06": {
+  "plates": [
+   "S3-06"
+  ],
+  "box": [
+   578,
+   890,
+   24
+  ],
+  "states": [
+   "closed",
+   "drawn"
+  ],
+  "files": [
+   "B06-0.png",
+   null
+  ]
+ },
+ "A06": {
+  "plates": [
+   "S3-06"
+  ],
+  "box": [
+   466,
+   918,
+   26
+  ],
+  "states": [
+   "drawn",
+   "open"
+  ],
+  "files": [
+   null,
+   "A06-1.png"
+  ]
+ },
+ "B12": {
+  "plates": [
+   "S3-12"
+  ],
+  "box": [
+   520,
+   964,
+   24
+  ],
+  "states": [
+   "closed",
+   "drawn"
+  ],
+  "files": [
+   "B12-0.png",
+   null
+  ]
+ }
+}

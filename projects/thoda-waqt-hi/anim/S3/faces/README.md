@@ -4,6 +4,11 @@ Worker FACES of `ANIM-BRIEF-S3-STEP2.md`, built 2026-11-17 on the approved frame
 (`build_slideshow_v2.py` picture, the S3 clock of `audio/S3/timing.json`). Only his face changes: the mouth on
 S3-01b, the lids across the same-face picture changes, one slow tear on S3-10. No video model, no drawn in-betweens.
 
+## v5 lips fix (2026-11-17, "the bottom has two lips")
+- `mouths/mouth0..3.png` are now made from the PLATE itself by `lipsync/make_mouths_v5.py` (the Codex cells are gone): per column the plate's open mouth is squeezed to the state's opening, the plate's ONE lower lip moves up as a block, the dip is stretched back to the plate; the chin (rows >= 236, leaves left of it >= 203) is the plate's, identical in all four states. Line, rim light and skin are the plate's pixels.
+- The closed mouth is a dark line (no teeth or grey); the lower lip's lit top rim is shaded under the upper lip; on closed the lower lip's front rises 2.6 px so the lips meet (no notch of leaves); the moved leaves left of the lips are bridged and softened (no seam). Same box (210, 450, 240), `s3_faces.py` unchanged.
+- Check: shot 2 rendered at 24 and 30 fps, every frame's mouth at 3x in `../work/lips-v5/strip.jpg` (138 frames): one lower lip, no pop below the lip (only the jaw drop on aa/o, smooth), no seam or halo. 4x states: `work/mouth-v5-check.png`.
+
 ## Merge into the S3 build (v4)
 
 In the v4 builder (a copy of `build_slideshow_v2.py` with the LAYERS code), after `plate()`, `render_shot()` and
@@ -85,3 +90,12 @@ All on the real builder (`build_slideshow_v2.py`, v3's picture) with the patch i
   (visible only at 6x).
 - 07a > 07b and 08a > 08b are a blink at natural speed (0.17 s) right on the swap: the swap now reads as the eyes
   reopening on the new look rather than a jump.
+
+## v5: the NEW S3-07a/b/c (2026-11-17, worker v5build)
+- Old 07 lids/crops/fits are void. New: `v5-07/` (crops at box [180, 680, 200], Codex raw: ONE closed edit for a, b, c +
+  a half per plate; 07c's half redone on plate v8), `v5-07/align_lids_07.py` (fit, all scale 1.000 shift 0),
+  `v5-07/build_lids_07.py` (closed = plate a's eye band with the closed edit in a tight eye mask, alpha = the whole
+  band where a, b, c differ: the closed frame is the same picture on all three; half = each plate + its half edit).
+- Swaps: a>b 26.20 (627 H, 628 C | 629 C, 630 H), b>c 27.55 (660 H, 661 C | c 661 C, 662 C, 663 H).
+- Friend A lip flap: `lipsync/statesA.json` (`v5-07/make_statesA.py`), mouths `mouthsA/mouth0..3.png` at box
+  (590, 830, 80) from A's own drawn mouth (`v5-07/make_mouths_A.py`), closed on every other frame of the shot.

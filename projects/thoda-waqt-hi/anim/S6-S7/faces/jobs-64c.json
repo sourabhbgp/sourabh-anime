@@ -1,0 +1,23 @@
+{
+ "defaults": {
+  "aspect": "1:1"
+ },
+ "jobs": [
+  {
+   "id": "him64c-half",
+   "out": "projects/thoda-waqt-hi/anim/S6-S7/faces/raw/him64c-half.png",
+   "refs": [
+    "projects/thoda-waqt-hi/anim/S6-S7/faces/crops/him64c-1024.png"
+   ],
+   "prompt": "Square 1:1 frame. Edit this exact picture. Keep EVERYTHING identical, pixel for pixel: the same framing and size, the same head position and angle, the hair and every hair strand, the ears, the nose, the neck, the clothes, the skin colour and every skin line, the warm indoor evening light and shadows, the background, the same anime cel style with clean dark ink outlines and flat cel colour; do not simplify, do not move, resize or redraw anything. ONLY his eyelids change, as written; the eyebrows, the mouth, the nose and everything else stay EXACTLY as they are. He is a young man smiling, listening to his mother's voice. His eyelids HALF closed mid-blink: the upper lids lowered to cover the top half of each iris, the same lash line shape, the lower lids where they are, the eyes looking the same way. Eyes dry, no tears. No text, no labels."
+  },
+  {
+   "id": "him64c-closed",
+   "out": "projects/thoda-waqt-hi/anim/S6-S7/faces/raw/him64c-closed.png",
+   "refs": [
+    "projects/thoda-waqt-hi/anim/S6-S7/faces/crops/him64c-1024.png"
+   ],
+   "prompt": "Square 1:1 frame. Edit this exact picture. Keep EVERYTHING identical, pixel for pixel: the same framing and size, the same head position and angle, the hair and every hair strand, the ears, the nose, the neck, the clothes, the skin colour and every skin line, the warm indoor evening light and shadows, the background, the same anime cel style with clean dark ink outlines and flat cel colour; do not simplify, do not move, resize or redraw anything. ONLY his eyelids change, as written; the eyebrows, the mouth, the nose and everything else stay EXACTLY as they are. He is a young man smiling, listening to his mother's voice. His eyes CLOSED mid-blink: each upper lid down to meet the lower lid in one gently curved lash line (a relaxed closed eye, NOT a squeeze, NOT a laughing crescent), the lashes the same ink colour. Eyes dry, no tears. No text, no labels."
+  }
+ ]
+}

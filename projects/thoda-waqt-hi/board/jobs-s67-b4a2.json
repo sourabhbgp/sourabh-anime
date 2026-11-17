@@ -1,0 +1,16 @@
+{
+ "board": "projects/thoda-waqt-hi/board",
+ "jobs": [
+  {
+   "id": "S6-01a",
+   "aspect": "9:16",
+   "refs": [
+    "projects/thoda-waqt-hi/board/work/s67/S6-01-plate.png",
+    "projects/thoda-waqt-hi/board/frames/S0-lead-jacket.png"
+   ],
+   "out": "projects/thoda-waqt-hi/board/frames/S6-01a.png",
+   "note": "S6-01a v2 (s67 self-check): v1 redrew the plate closer (not registered to S1-07t), made him too big and added a second puddle; redrawn as a strict edit of the S1-07t relight plate",
+   "prompt": "EDIT image 1. Do NOT change the camera, the zoom, the framing or anything already in image 1: every pixel of the house, window, lamp, gate, wall, paving, road, the ONE puddle and the sky stays where it is. ADD ONLY ONE SMALL FIGURE: the young man of image 2 (spiky black hair, the washed mid-blue denim jacket OPEN with mustard rolled cuffs, navy tee with a mustard collar, black shorts, white flip-flops), seen from high above, walking on the road toward picture LEFT, toward the gate. He is SMALL: from head to feet about 16% of the picture height, the same scale as a person standing at that spot in image 1 (compare with the gate: his head reaches about the top of the gate). Place him on the road just to the RIGHT of the one existing puddle, his feet at about 42% across and 60% down, his front foot about to step into the puddle's right edge. Upright, head up, light quick step, arms swinging loosely, nothing in his hands. A soft evening shadow under him. Add NO new puddle and nothing else. Same style as image 1. Never mirror."
+  }
+ ]
+}

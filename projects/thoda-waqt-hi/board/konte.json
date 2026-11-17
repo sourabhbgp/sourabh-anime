@@ -114,7 +114,8 @@
           "kind": "character",
           "aspect": "16:9",
           "scenes": [
-            "S3"
+            "S3",
+            "S5"
           ],
           "note": "CHANGED AGAIN by Sourabh 2026-11-17 (wins over everything below): BOTH friends are drawn from REAL PHOTOS and must LOOK LIKE those people (he said the first try did not match the face). FRIEND A = refs/friend-a-photo-ref.png; FRIEND B = refs/friend-b-photo-ref.png (replaces the curly-haired glasses design: B is now this man: slim-medium build, a little taller than the lead, short dark hair swept back, a neat moustache with light chin stubble, warm brown skin, a red thread on his right wrist). Both about 19 to 20 (the lead's age): smoother skin, lighter beards, but the SAME face: face shape, eye shape and spacing, brows, nose, lips, hairline and hair. Anime style like the lead, but a likeness first: a viewer who knows them must recognise them. Outfits: A as already drawn (brick-red tee / olive shirt, jeans, slides, beaded bracelet); B: outfit 1 a plain light-green cotton kurta-style shirt (short, untucked) with jeans, outfit 2 a pale blue half-sleeve shirt over a white tee with khaki chinos; sneakers.  (old design notes follow) CHANGED by Sourabh 2026-11-17 (wins over the FRIEND A text below): FRIEND A is drawn FROM A REAL PHOTO, refs/friend-a-photo-ref.png (attach it): keep his face shape (fuller face, broad cheeks), his eyes and brows, his nose, his hairstyle (dark hair swept up and back in a pompadour quiff, short faded sides), his warm brown skin, his beaded bracelet. Make him YOUNGER: about 19 to 20, the same age as the lead: smoother skin, a softer jaw, and a much LIGHTER short beard (light stubble along the jaw and a thin moustache, not the full beard). Same stocky-not-fat build, 168 cm. In our anime style (the same as the lead, never photoreal). Keep FRIEND B exactly as already drawn on the sheet (EDIT the current sheet: only Friend A changes). Sheet on a plain grey background, 16:9: FRIEND A and FRIEND B, each in two outfits (four front full figures), plus a head-and-shoulders three-quarter close of each (calm warm faces, mouths closed, small easy smile at most), and a small height line with HIM (attach frames/S0-lead.png and refs/lead-s2-master.png for his size and the drawing style). Ordinary, warm Bengaluru college-age friends, about 20 to 22, clear adults, clearly different from each other and from him (he has spiky black hair and a navy ringer tee). No names anywhere. FRIEND A (the one who speaks; steady): 168 cm, a little shorter and broader than him (stocky, NOT fat), round face, darker brown skin, short neat crop with a low fade, a thin moustache and light stubble, calm kind eyes, a steel kada on his right wrist. Outfit 1: plain brick-red crew-neck tee, blue jeans, black slip-on sandals. Outfit 2: dark olive half-sleeve cotton shirt buttoned, the same jeans and sandals. FRIEND B (the talker; lively): 180 cm, taller and leaner than him, wheatish skin, medium curly black hair, thin black rectangular glasses, clean shaven, a black analog wristwatch, expressive hands. Outfit 1: pale blue half-sleeve shirt open over a white tee, khaki chinos rolled at the ankle, white sneakers. Outfit 2: plain grey hoodie (no print), black track pants, the same sneakers. Never a pity face, a frown or a lecturing finger. Style: the same as Scenes 1 and 2 (reel 8 style: rich illustrated anime, ink outline, natural colours, nothing photo-real), one style for people and places. No text, letters or numbers anywhere."
         },
@@ -173,9 +174,133 @@
           "name": "Him going out: denim jacket (Sourabh's pick)",
           "kind": "character",
           "scenes": [
-            "S3"
+            "S3",
+            "S5"
           ],
           "note": "APPROVED by Sourabh 2026-11-17 (options board S3-JKT-3): when he goes OUT (the tea stall, 3C, 3D, 3F, and Scene 5) he wears this washed mid-blue denim jacket OPEN, sleeves rolled once showing MUSTARD inner cuffs, a small mustard stitch line on the chest pockets, over the navy ringer tee (mustard collar visible), black shorts, white flip-flops. At home: the charcoal ringer (S0-lead-days)."
+        },
+        {
+          "img": "frames/S0-scooter-day.png",
+          "name": "Passing scooter",
+          "kind": "character",
+          "aspect": "16:9",
+          "scenes": [
+            "S3"
+          ],
+          "note": "New stranger + prop for S3-06 (day): a generic young rider, helmet on with visor down (face not readable), plain clothes, no logos, on a grey-blue Indian scooter, true side view moving LEFT to RIGHT, on a flat plain background for the cut-out. Different from the friends and the lead. The cut-out sprite (anim/S3/sprites/scooter-day.png) passes along the foreground road lane."
+        },
+        {
+          "img": "frames/S0-scooter-dusk.png",
+          "name": "Passing scooter, dusk",
+          "kind": "character",
+          "aspect": "16:9",
+          "scenes": [
+            "S3"
+          ],
+          "note": "The SAME scooter and rider for S3-12 (dusk): an edit of the day image, warmer and darker, headlight ON and tail light ON. Sprite anim/S3/sprites/scooter-dusk.png."
+        },
+        {
+          "img": "frames/S0-window-night.png",
+          "name": "His window from the S3-09 corner (night, empty)",
+          "kind": "place",
+          "aspect": "9:16",
+          "scenes": [
+            "S4"
+          ],
+          "note": "Scene 4 NIGHT base = S3-09 with two region edits only: no rain on the glass, the bed made and empty (him and the phone gone). Every other state (day, dusk, morning bloom) is ONE relight of this. Camera = S3-09 corner (director's option, Sourabh 2026-11-17), push to 1.20 over the scene. 9:16, 941x1672."
+        },
+        {
+          "img": "frames/S0-window-bloom.png",
+          "name": "His window, months later (morning, pink bloom)",
+          "kind": "place",
+          "aspect": "9:16",
+          "scenes": [
+            "S4"
+          ],
+          "note": "MORNING: one relight of S0-window-night, the tree in pink bloom in first warm sun; 'Kuch mahine baad' lands on it. 9:16, 941x1672."
+        },
+        {
+          "img": "frames/S0-window-monsoon.png",
+          "name": "His window, monsoon day (rain, grey)",
+          "kind": "place",
+          "aspect": "9:16",
+          "scenes": [
+            "S4"
+          ],
+          "note": "S4 v2 MONSOON DAY (plan S4-02a): one edit of anim/S4/work/day.png, glass only: heavy slate sky, the tree dark wet green, drops and streaks on the glass. Everything outside the glass mask is day.png's own pixels (diff 0); landmarks within 0.8 px. The cool grey room grade is code. 9:16, 941x1672."
+        },
+        {
+          "img": "frames/S0-window-winter.png",
+          "name": "His window, winter day (bare tree, maroon razai)",
+          "kind": "place",
+          "aspect": "9:16",
+          "scenes": [
+            "S4"
+          ],
+          "note": "S4 v2 WINTER DAY (plan S4-02b): one edit of anim/S4/work/day.png: glass = the same tree bare (dry branches, a few brown leaves), pale hazy sky, low warm sun; bed = a thick maroon razai spread over the made bed, folded back under the pillow (the off-white quilt gone). Everything outside the glass and bed masks is day.png's own pixels (diff 0); landmarks within 0.9 px. The warm low sun on the room is code. 9:16, 941x1672."
+        },
+        {
+          "img": "frames/S0-stall-spring.png",
+          "name": "Tea stall, spring evening (months later)",
+          "kind": "place",
+          "aspect": "9:16",
+          "scenes": [
+            "S5"
+          ],
+          "note": "EDIT of the approved S0-stall-view (image 1; S0-stall attached as the MAP): the same stall months later, about 5:30 pm in March, dry and clear. Same camera W, same 9:16 framing, the tree, house, bench and layout on the same pixels. MONTHS HAVE PASSED, the place visibly CHANGED (Sourabh 2026-11-17: 'be a little creative; it still looks EXACTLY the same'), six changes: (1) a NEW plain saffron-orange tarp, crisp, on the same bamboo poles, replaces the faded blue-white stripes; (2) the kiosk REPAINTED fresh mint green (old blue only in a few chips at the bottom corners), same shape and rusty tin roof; (3) UGADI hint (Bengaluru new year, March): a mango-leaf toran across the kiosk's front edge and a marigold string tied on each bamboo pole; (4) the uncle (same man) WIPING a steel glass with his towel instead of pouring, and a NEW glass-front box of golden fried bondas on the counter; (5) the grey scooter GONE, the kerb empty (no bicycle, Sourabh 2026-11-17); v5: just after a rain shower, everything wet, fallen pink blossoms; (6) the mossy compound wall freshly WHITEWASHED (moss gone). SAME PLACE, kept recognisable: the rain tree (trunk, branches; spring leaves and pink puffs), the cream house with the black water tank, the cables, the layout, the old weathered bench (the seat of the S3-07 rhyme, unchanged), the blue stool, the kettle, the bananas. Season: the rain tree in fresh lighter yellow-green leaves with small pink-and-white powder-puff flowers scattered (not a solid pink mass); pavers clean of Scene 3's dry yellow leaves (two or three fallen pink puffs at most). Warm low sun from picture LEFT, long soft shadows to the right, dappled leaf light, kettle steam backlit gold, no bulb lit. NO people except the uncle. One style with the characters. No signboard, no text. 9:16. Used by S5-01 (camera W) and as the look of the stall in S5-02 (T), S5-03 (O) and S5-04 (F)."
+        },
+        {
+          "img": "frames/S0-stall-spring-reverse.png",
+          "name": "Tea stall, spring: along the bench (camera O)",
+          "kind": "place",
+          "aspect": "9:16",
+          "scenes": [
+            "S5"
+          ],
+          "note": "The view camera O needs (S5-03), drawn from S0-stall (the MAP) with S0-stall-spring as the CHANGED place, season, light and style (saffron tarp, whitewashed wall, marigold strings on the poles, the kerb empty, wet after a rain shower, fallen pink blossoms): NO people. Camera on the footpath at the bench's RIGHT (kiosk) end, a little toward the road, about 1.0 m up (seated head height), looking along the bench toward its TREE end (west, the direction of picture LEFT in camera W). In the picture: the weathered bench plank runs from the bottom right toward the middle left, empty; the whitewashed compound wall runs along the picture RIGHT into depth behind the bench; the big rain-tree trunk beyond the bench's far end, right of centre, with the bamboo pole at the bench's far end; the canopy across the top (spring: fresh light leaves, small pink puffs); the edge of the new saffron tarp overhead at the top right; the wet empty lane beyond the bench's far end at picture LEFT (no bicycle); the road along picture left and the residential lane going away (gate pillars, low compound walls, an electric pole, trees), as S0-stall shows to the left of the tree. About 5:30 pm, the low sun AHEAD of the camera, hidden behind the canopy and trunk (no flare): glowing leaf edges, long shadows toward the camera, warm bounce light on the bench. Not visible: the kiosk, the owner, the stool (behind the camera). One style with the characters. No signboard, no text. 9:16."
+        },
+        {
+          "img": "frames/S0-mother-evening.png",
+          "name": "Mother, an easy evening (new saree)",
+          "kind": "character",
+          "aspect": "16:9",
+          "scenes": [
+            "S6",
+            "S7"
+          ],
+          "note": "Edit of S0-mother (attach it: the SAME face, body, height): about 40 to 45, a clear adult, a little soft and full; round soft face, smooth forehead, only fine lines at the eye corners, realistic eye size, now rested and healthy (no dark circles, no worry). Her hair now in the long single BRAID over her shoulder (centre parting with a thin line of sindoor, a few grey strands at the temples, a few loose strands). NEW clothes for months later: a soft SEA-GREEN cotton home saree with a thin MUSTARD border, plain MUSTARD blouse with elbow-length sleeves, the pallu brought round and TUCKED INTO HER WAIST at the left (she is cooking). Small maroon bindi, small gold ear studs, thin black-bead mangalsutra, TWO thin gold bangles on EACH wrist, barefoot. Sheet on a plain grey background, flat anime cel like S0-mother, 16:9: (1) front full figure; (2) three-quarter full figure at a stove-height counter, a steel ladle in her RIGHT hand, head and shoulders turned over her left shoulder with a warm smile; (3) head-and-shoulders close LAUGHING (her laugh master for Scene 7): torso turned with the head, eyes crinkled, cheeks high, mouth open showing the upper teeth, FULLY SEEN (no hand over the mouth), brows relaxed and level (NOT pulled up together). Eyes dry, no tears."
+        },
+        {
+          "img": "frames/S0-house-dusk.png",
+          "name": "The house and lane, after-rain afterglow",
+          "kind": "place",
+          "aspect": "9:16",
+          "scenes": [
+            "S6",
+            "S7"
+          ],
+          "note": "NOTE FOR SOURABH: this CHANGES the approved house window. S0-gate shows a fixed glass grid with a living-room look behind it; here (and in S6-01) it becomes opening CASEMENTS with the KITCHEN behind, so the ending's camera can pull back out through it. Scene 1's night frames stay as drawn (months earlier, curtain drawn). The SAME house as S0-gate and S0-street (door at picture LEFT with the porch lamp above it, the cream walls and pillars, the arched black iron gate, the creeper, potted plants, the tree overhang at the top left, the flowering tree at the right), seen STRAIGHT ON from across the lane, a little high (lens about 2.4 m, tilted down a little), so the compound wall's top sits below the window sill and the whole window shows over it. Window centre about (55%, 36%), about 38% of the frame width; porch lamp about (20%, 26%); the closed gate and the kneel-spot puddle one step in front of it between 60 and 72% of the height (above the caption zone). THE WINDOW: the same opening and wooden frame, four tall wooden-framed glass casements, the middle two open OUTWARD and folded back against the wall, thin vertical grille bars just inside (wide spacing: the room reads clearly between them), the sheer curtain gathered left, glowing warm amber: inside the KITCHEN-DINING room (S0-kitchen): the back counter with the stove, the small lavender-blue back window, the warm bulb, a dining chair near the window; EMPTY of people (place ref). LIGHT: about 6:10 pm after the afternoon shower, the sunset AFTERGLOW: warm PEACH and ROSE sky with soft pink-lit clouds, deep blue only at the very top edge; small streetlights just on far down the lane; the PORCH LAMP ON (the only warm lamp outside); nothing falling, no wind. The road DRYING (matte grey, damp patches), only the small puddle at the kneel spot still wet, mirroring the pink sky and the lamp's warm dot; a few wet fallen pink blossoms. The gate CLOSED. No person in the lane, no text, no house number."
+        },
+        {
+          "img": "frames/S0-entrance.png",
+          "name": "The entrance hall, evening",
+          "kind": "place",
+          "aspect": "9:16",
+          "scenes": [
+            "S6"
+          ],
+          "note": "Inside the same house, seen from the wide open arch on the hall's EAST wall (the kitchen behind the camera), camera 1.4 m up looking WEST into the hall, level. Looking west, the SOUTH wall is picture LEFT: in it, near the far end, the front doorway (the same wooden panelled door as S0-gate, seen from inside) with the door leaf standing open inward against the far (west) wall; through the doorway the porch and the peach-rose afterglow: the porch lamp's warm glow, the arched gate bars, a strip of the lane. A coir doormat outside on the porch with a pair of a woman's brown chappals neatly side by side at its edge, toes out; a grey stone threshold; a low wooden shoe rack against the left (south) wall just this side of the door. The hall about 2.2 m wide: off-white walls a little marked, pale cream floor tiles (as the bedroom), a small framed painting of flowers on the west wall (no text), a wooden key holder, a light switch board. On the NORTH wall at picture RIGHT the opening of the dim corridor running back to the bedrooms. Hall light OFF: lit only by warm kitchen light spilling from behind the camera (a warm pool on the floor) and the peach afterglow through the door. Empty, lived-in, natural colours, slightly imperfect, same illustrated anime style as S0-bedroom."
+        },
+        {
+          "img": "frames/S0-kitchen.png",
+          "name": "The kitchen-dining room, evening",
+          "kind": "place",
+          "aspect": "9:16",
+          "scenes": [
+            "S6",
+            "S7"
+          ],
+          "note": "The room behind the big front window of S0-gate, seen from just inside that window (camera 1.4 m up, looking NORTH, a little down). An ordinary Bengaluru middle-class kitchen-dining room, natural colours, lived-in and slightly imperfect, same illustrated anime style as S0-bedroom. Along the NORTH (back) wall a cooking counter about 85 cm high (a young man can sit up on its front edge) with a black stone top and pale cream tile backsplash: at its left half a steel sink under a small back window (soft lavender-blue evening: the one cool spot), a small checked hand towel on a hook; at its right half a two-burner gas stove with a steel kadhai of dry aloo sabzi on the front burner (small blue flame, a little steam) and a pressure cooker on the back burner; an open round steel masala dabba beside the stove; a clear stretch of counter between the sink and the stove (where he will sit); above, a wall shelf of steel tins (no labels) and a steel plate rack. The counter turns down the EAST wall at picture right (more counter, the fridge at its near end, partly out of frame). At the far LEFT edge the wide open arch to the hall, dim. The floor pale cream tiles; open floor between the camera and the counter; the dining table with chairs at the right edge near the camera only as a soft edge (nothing across the bottom). ONE warm ceiling bulb in a plain white shade over the middle of the room lights it softly; warm field, the back window the only cool. EMPTY of people (place ref). No text, no calendar, no brand names."
         }
       ],
       "action": "Reference sheets for the drawers. Not in the film.",
@@ -982,6 +1107,10 @@
           "note": "Draw from lead-options/frames/S3SEQ-H1-V3.png top row cell 3 (work/s3cells/H1V3-3.png) as the layout, the room as S0-bedroom-afternoon. Camera low behind the desk at desk height: the near desk top across the lower third with the black desk lamp (OFF) at the left edge, a pen cup, the steel water bottle and a used glass. At the centre-right of the desk: Mother's two hands setting down a plain steel thali (rice, yellow dal in a small steel katori, green beans palya, two folded rotis, three cucumber slices, as S0-props-s3), soft steam rising. Her hands and forearms come in from the RIGHT edge: dusty-rose saree edge with the maroon border and the maroon blouse sleeve at the elbow (S0-mother), TWO thin gold bangles on each wrist, five fingers each, holding the plate's rim from the sides and under; her body is cut by the frame edge: NO face, nothing above her shoulder. In the background, small and sharp enough to read: HIM standing at the sunlit window, his back to us, right hand on the grille, as S3-01; the rumpled bed beside him. Warm 3 pm sun from the window, grille shadows. Clothes: HOME look (S0-lead-days figure 1): faded charcoal ringer tee with mustard collar and cuffs, plain dark grey track pants, barefoot. HIM: refs/lead-s2-master.png face + brand/characters/lead/body.png build: about 20, adult, average build, head the right size for the body; spiky black hair DRY; gold eye = his RIGHT eye = picture LEFT when he faces us; never mirrored. Strong, holding it in: no hunched child pose, no smirk. NO checked shirt anywhere (the desk chair is empty). No text, letters or numbers anywhere. Style: Scenes 1 and 2 (rich illustrated anime, ink outline, natural colours), one style for people and places. 9:16."
         },
         {
+          "img": "frames/S3-02ab.png",
+          "note": "IN-BETWEEN (ib3, 2026-11-17) of S3-02a > S3-02b: her two hands just lifted off the thali rim, starting to draw back toward her body at the right. Built as a Codex edit of S3-02a; only her hands and forearms (and the rim and bowl edge they uncover) pasted back on S3-02a through a feathered mask; everything else is S3-02a's pixels. Shows 5.95 to 6.04 (2 frames at 24 fps) before S3-02b."
+        },
+        {
           "img": "frames/S3-02b.png",
           "note": "EDIT of S3-02a: her hands, forearms and saree removed (the desk and room continue where they were); the plate rests on the desk with a little steam. Nothing else changes: he still stands at the window with his back to us."
         }
@@ -1094,7 +1223,7 @@
         },
         {
           "img": "frames/S3-07c.png",
-          "note": "EDIT of S3-07b (layout STa cell 4): his right hand's fingers closed quietly round the glass on the plank; his eyes lowered to the glass; mouth closed. Nothing else changes. Eyes dry, no tears, no wet streaks or shine on the cheeks."
+          "note": "END of the handover (new version, seq07, GIF approach from 07b): A's right hand resting relaxed on his own right knee, A still looking at him warmly; he holds the chai in both hands just in front of his chest (backs of hands to camera, as board/ref/lead-grip-S3-08a.png), eyes down on it (07a's approved eyes). Faces, hair, background = 07b pixels."
         }
       ]
     },
@@ -1190,6 +1319,244 @@
         {
           "img": "frames/S3-12.png",
           "note": "CHANGED (Sourabh 2026-11-17): a DRY evening on another day: no rain, no drips, dry road; he in the navy ringer + open denim jacket + black shorts + flip-flops. Draw from lead-options/frames/S3SEQ-STb.png cell 3 (work/s3cells/STb-3.png) as the layout and S0-stall-view as the exact place and framing. About 7 pm, dusk after a drizzle: deep blue sky, the stall's one bare warm bulb lit under the tarp, the road and footpath wet and shining with its reflection, drips at the tarp edge. On the bench: HIM at the LEFT end right beside A (shoulders nearly touching), turned a little toward B, a glass of tea in his hand, listening, no smile; A (outfit 1: brick-red tee, jeans, black slides); B on the stool (outfit 1: lime-green kurta-style shirt, jeans, white sneakers) talking; the owner at the kettle. People small. Clothes (3F): charcoal ringer tee (mustard collar and cuffs) + dark grey track pants + white flip-flops + the same open DENIM jacket. FRIENDS exactly as S0-friends (anime, clean-shaven): A shorter, stocky, round face, brown quiff with faded sides, wooden bead bracelet on his LEFT wrist; B taller, slim, black hair swept back, red thread on his RIGHT wrist. Eyes dry, no tears, no wet streaks or shine on the cheeks. No signboard, no text. Style: Scenes 1 and 2 (rich illustrated anime, ink outline, natural colours), one style for people and places. 9:16."
+        }
+      ]
+    },
+    {
+      "id": "S5-01",
+      "scene": "Scene 5",
+      "secs": 2.4,
+      "shot": "Wide from across the road, the changed stall in spring: the camera eases down from the canopy to the three on the bench in a quiet lull; at the end he starts to turn to A",
+      "camera": "Camera W (the S0-stall-view framing, locked). Starts at scale 1.18 with the top of the picture at the frame top (the sunlit canopy gap at about 52%, 30%; the bench and him already inside the picture), eases DOWN to scale 1.04, centre (49%, 53%), the scene's one deliberate move (about 5% a second), slowing into a drift at the cut.",
+      "action": "Months later, same stall, changed. B has just finished a story: the three smile and sip, a lull. He sits upright facing the road, glass lowered to his left thigh, a small easy smile. From 2.05 his head and torso begin to turn toward A (the turn carries over the cut).",
+      "dialogue": [
+        "FRIENDS (background: the last soft chuckle of B's story, then quiet)."
+      ],
+      "sound": "Stall bed leads the picture by 3 frames under the dissolve: kettle hiss, a glass set on steel, mynas and sparrows, one far koel. Music: Simple Duet from source 2:20.82 at t = 0, the lift's soft passage (S5-PLAN.md, Sound). His first syllable at 2.3.",
+      "motion": "Join in: DISSOLVE 0.7 s from Scene 4 (centred on its end; this cut's first 0.35 s overlaps Scene 4's out-handle). 3 to 5 pink puffs drift down through the canopy (sprites), leaf-shadow flicker (S3 layer), steam, sun shimmer. His turn: S5-01t (two in-between drawings of his head and shoulders, region paste on his figure only) from 2.05, on twos. Join out: soft cut 8 frames into S5-02, CUT ON ACTION (the turn continues), his first syllable 3 frames before the picture.",
+      "panels": [
+        {
+          "img": "frames/S5-01.png",
+          "note": "Draw on S0-stall-spring as the exact place and framing (tree at left, saffron tarp, bench across the lower middle with its seat about 62% down, mint kiosk at right, road in the bottom 18 percent); seating layout as S3-12 (people about a quarter of the frame height). About 5:30 pm in spring, JUST AFTER a rain shower (rain stopped, everything wet: dark road with reflections and puddles, glistening pavers, wet fallen pink blossoms, drops on the tarp edge, damp bench, washed leaves), a soft warm low sun through clearing clouds from picture LEFT, long soft shadows to the right, dappled leaf light, kettle steam backlit gold, no bulb lit. They sit FACING THE ROAD: him at the bench's tree end; A on HIS LEFT (picture right of him), A's RIGHT shoulder next to him; B on the stool at the kiosk end. HIM at the picture-LEFT end, back straight, chin level, facing the road (body and head toward the camera, a touch toward picture right), a glass of tea in his LEFT hand lowered to his left thigh after a sip, right hand loose on his right thigh, a small closed smile (brows relaxed and level, lids high); A right beside him at picture right of him, shoulders nearly touching, smiling, a glass in his RIGHT hand lowered after a sip; B on the blue stool at the bench's kiosk end, turned toward them, smiling, just finished his story, hands DOWN, his glass in his right hand on his knee; the uncle small behind the counter wiping a glass. HIM: refs/lead-s2-master.png face + brand/characters/lead/body.png build: about 20, adult, average build, head the right size for the body; AS AT HIS FIRST VISIT (S0-lead-jacket): the washed mid-blue denim jacket OPEN, sleeves rolled once showing MUSTARD inner cuffs, over the NAVY ringer tee (mustard collar visible), black shorts, white flip-flops; spiky black hair DRY, a little combed; head UP so both eyes read; gold eye = his RIGHT eye = picture LEFT when he faces us; never mirrored. Strong and open, adult: no smirk, no one raised brow, chin not lifted, no hunch. FRIENDS exactly as S0-friends (attach it): A shorter, stocky, round face, brown quiff with faded sides, outfit 1 (brick-red crew tee, blue jeans, black slides), wooden bead bracelet on his LEFT wrist; B taller, slim, black hair swept back, outfit 2 (pale blue half-sleeve shirt open over a white tee, khaki chinos, white sneakers), red thread on his RIGHT wrist. Eyes dry, no tears, no wet streaks or shine on the cheeks. Style: Scenes 1 to 3 (rich illustrated anime, ink outline, natural colours), one style for people and places. No signboard, no text. 9:16."
+        }
+      ]
+    },
+    {
+      "id": "S5-02",
+      "scene": "Scene 5",
+      "secs": 3.2,
+      "shot": "The S3-07a two-shot, EXACT framing: his turn lands and he asks A (the rhyme: then A spoke and he looked down; now he speaks)",
+      "camera": "Camera T: exactly the S3-07a camera and framing (road side in front of the bench, seated eye level, a little right of centre; medium two-shot from the canopy to the knees, the plank across the bottom about 88 to 96% down; faces about halfway down: his head about 27%, 41%, A's about 73%, 45%; the house with the water tank above the tarp). Slow push 1.00 to 1.08 toward (45%, 42%), between the two faces.",
+      "action": "The cut lands on the end of his turn (S5-02t, then the base by 2.65). Turned to A, his right hand opens palm-up across his chest toward A, and he asks with easy interest. A, glass in both hands at his chest, is pleasantly surprised; A starts to answer at 5.0.",
+      "dialogue": [
+        "HIM (easy interest, warm, relaxed, a smile in the voice), 2.3 to about 4.1: Aur suna, tera kya chal raha hai?",
+        "FRIEND A (background, from 5.0): ordinary reply, murmur level."
+      ],
+      "sound": "His line close, slightly left (2.3 to about 4.1). A's reply from 5.0, about 8 dB under his line. Stall bed soft. Music soft passage ducked 15 dB or more under his line.",
+      "motion": "Join in: soft cut 8 frames from S5-01, on action: S5-02t (the turn's last in-between, mouth open on 'Aur') for the first 0.25 s, then the S5-02 base. Lip flap on his line (mouth plates, features only on the locked base); one blink after the line (about 4.7). A: closed smile through his line, then A's open-mouth plate flaps on A's first words from 5.0. Steam behind, dappled leaf light. Join out: soft cut 8 frames into S5-03 on A speaking.",
+      "panels": [
+        {
+          "img": "frames/S5-02.png",
+          "note": "Draw on frames/S3-07a.png as the EXACT camera and framing (lay it over at 50 percent: plank, kettle, tarp edge, bamboo pole, tree trunk, water tank on the same pixels within 2 percent of the width), in the changed spring place of S0-stall-spring (the tarp now saffron-orange, the kiosk mint green with a mango-leaf toran, a marigold string on the bamboo pole, the glass box of bondas on the counter, the leaves at the top lighter with a few small pink puffs, a few tiny fallen pink blossoms on the ground under the bench; same shapes and places). About 5:30 pm in spring, JUST AFTER a rain shower (rain stopped, everything wet: dark road with reflections and puddles, glistening pavers, wet fallen pink blossoms, drops on the tarp edge, damp bench, washed leaves), a soft warm low sun through clearing clouds from picture LEFT, long soft shadows to the right, dappled leaf light, kettle steam backlit gold, no bulb lit. They sit FACING THE ROAD: him at the bench's tree end; A on HIS LEFT (picture right of him), A's RIGHT shoulder next to him; B on the stool at the kiosk end. HIM at LEFT on the plank, sitting upright, knees in frame, turned three-quarter to picture RIGHT toward A, head tilted slightly toward A, both brows lifted a little (interest), eyes bright and open on A, lids high, iris fully visible, mouth open mid-word with both corners a little up; his RIGHT hand open palm-up ACROSS HIS CHEST toward A at chest height; a glass of tea in his LEFT hand resting on his left thigh. A at RIGHT beside him on the same plank, half-turned to him, a glass held in BOTH hands at his chest, brows up, eyes a little wider, a warm surprised smile starting, mouth closed. B small and soft behind them at the far right on the blue stool, looking at them, hands down. HIM: refs/lead-s2-master.png face + brand/characters/lead/body.png build: about 20, adult, average build, head the right size for the body; AS AT HIS FIRST VISIT (S0-lead-jacket): the washed mid-blue denim jacket OPEN, sleeves rolled once showing MUSTARD inner cuffs, over the NAVY ringer tee (mustard collar visible), black shorts, white flip-flops; spiky black hair DRY, a little combed; head UP so both eyes read; gold eye = his RIGHT eye = picture LEFT when he faces us; never mirrored. Strong and open, adult: no smirk, no one raised brow, chin not lifted, no hunch. FRIENDS exactly as S0-friends (attach it): A shorter, stocky, round face, brown quiff with faded sides, outfit 1 (brick-red crew tee, blue jeans, black slides), wooden bead bracelet on his LEFT wrist; B taller, slim, black hair swept back, outfit 2 (pale blue half-sleeve shirt open over a white tee, khaki chinos, white sneakers), red thread on his RIGHT wrist. Eyes dry, no tears, no wet streaks or shine on the cheeks. Style: Scenes 1 to 3 (rich illustrated anime, ink outline, natural colours), one style for people and places. No signboard, no text. 9:16."
+        }
+      ]
+    },
+    {
+      "id": "S5-03",
+      "scene": "Scene 5",
+      "secs": 4.4,
+      "shot": "Along the bench over A's near shoulder: he listens, leaning in; then the real smile comes and holds 3 s",
+      "camera": "Camera O: on the footpath at the bench's kiosk end, on the ROAD side of the bench line, just behind and beside A's LEFT (kiosk-side) shoulder, seated head height (about 1.0 m), looking along the bench toward its tree end at him; the view of S0-stall-spring-reverse. Slow push 1.00 to 1.10 toward his face (36%, 38%).",
+      "action": "A tells his ordinary news (we hear it, his back to us). He listens, leaning a little toward A; on A's small funny turn (about 6.8) the real smile comes, inside a blink at 7.0 (1.4 s into the cut), and holds to the cut at 10.0.",
+      "dialogue": [
+        "FRIEND A (background, partly off mic): ordinary reply continues; a small funny turn at about 6.8; the punch line at about 9.5.",
+        "FRIEND B (off screen): a small laugh at about 6.9."
+      ],
+      "sound": "A's murmur over the cut and on; B's small laugh off screen right; the music's full entry (Simple Duet 2:28.42) at 7.6, 0.6 s after the smile; the three's laugh burst at 9.87 (4 frames before the cut); stall bed.",
+      "motion": "Join in: soft cut 8 frames on A speaking. a: attentive (no idle blink). a to b: the smile, swap INSIDE A BLINK at 7.0 (features only: eyes, brows, mouth on the locked a base); hold b to the cut. Leaf-light flicker and a warm rim shimmer on his hair; nothing on A's shoulder moves (no part warps). Join out: soft cut 8 frames into S5-04 on the laugh.",
+      "panels": [
+        {
+          "img": "frames/S5-03a.png",
+          "note": "Camera O (S5-CAMERAS.md), drawn on S0-stall-spring-reverse as the place behind him. They sit FACING THE ROAD: him at the bench's tree end; A on HIS LEFT (picture right of him), A's RIGHT shoulder next to him; B on the stool at the kiosk end. Picture RIGHT foreground: A's LEFT shoulder, upper arm in the brick-red tee (his bead bracelet on that wrist if the forearm shows) and the back of his head with the brown quiff and faded side, head turned left toward him, soft and dark, at most a quarter of the frame, never over his face or hands. The weathered plank runs from the bottom right toward the middle left. Mid LEFT: HIM from the waist up (head about 36%, 38%), three-quarter facing the camera, leaning a little toward A, forearms on his thighs, the glass of tea held in BOTH hands between his knees; attentive: brows relaxed and slightly lifted, eyes on A (frame right), lids high, iris fully visible, mouth closed and soft, corners a touch up. Behind him: the rain-tree trunk beyond the bench's far end, the whitewashed wall running away at picture right, the empty lane at picture left, soft. The low sun is ahead of the camera, hidden behind the canopy: a warm rim on his hair and shoulder, his FACE fully lit by warm bounce from the pavers and the bench, no shade band across the eyes, no lens flare. HIM: refs/lead-s2-master.png face + brand/characters/lead/body.png build: about 20, adult, average build, head the right size for the body; AS AT HIS FIRST VISIT (S0-lead-jacket): the washed mid-blue denim jacket OPEN, sleeves rolled once showing MUSTARD inner cuffs, over the NAVY ringer tee (mustard collar visible), black shorts, white flip-flops; spiky black hair DRY, a little combed; head UP so both eyes read; gold eye = his RIGHT eye = picture LEFT when he faces us; never mirrored. Strong and open, adult: no smirk, no one raised brow, chin not lifted, no hunch. FRIENDS exactly as S0-friends (attach it): A shorter, stocky, round face, brown quiff with faded sides, outfit 1 (brick-red crew tee, blue jeans, black slides), wooden bead bracelet on his LEFT wrist; B taller, slim, black hair swept back, outfit 2 (pale blue half-sleeve shirt open over a white tee, khaki chinos, white sneakers), red thread on his RIGHT wrist. Eyes dry, no tears, no wet streaks or shine on the cheeks. Style: Scenes 1 to 3 (rich illustrated anime, ink outline, natural colours), one style for people and places. No signboard, no text. 9:16."
+        },
+        {
+          "img": "frames/S5-03b.png",
+          "note": "EDIT of S5-03a, features only (eyes, brows, mouth; head, hair, body, background unchanged, registered): a REAL smile: lower eyelids pushed up, eye crinkle, cheeks lifted, both mouth corners up, lips parted showing a little of the upper teeth, brows relaxed. Not a wide laugh, eyes not shut. Also the blink plate of S5-03a (lids only) the swap hides in. Eyes dry, no tears, no wet streaks or shine on the cheeks."
+        }
+      ]
+    },
+    {
+      "id": "S5-04",
+      "scene": "Scene 5",
+      "secs": 2.0,
+      "shot": "Staging C: the S3-08b three-shot (camera F): A lands the punch line, B laughs with both hands up, he laughs lightly, a hand on A's shoulder",
+      "camera": "Camera F: the S3-08b camera and framing (in front of the bench on the road side, about 2.5 m, level at seated eye height; three-shot from the tarp to the knees, faces about halfway down: him about 20%, 52%; A about 52%, 56%; B about 84%, 55%). PULL BACK 1.06 to 1.00, easing through the out-dissolve, at rest only at its end.",
+      "action": "A has just delivered his punch line; B laughs, both hands up; he laughs lightly, head a little back, his LEFT hand on A's RIGHT (near) shoulder, the glass in his right hand. He is one of them.",
+      "dialogue": [
+        "ALL THREE (laugh, small; B biggest; his own short soft breath laugh under the friends')."
+      ],
+      "sound": "The laugh burst lands 4 frames before the cut (9.87); stall bed; the music keeps playing into Scene 6 (no stop).",
+      "motion": "Join in: soft cut 8 frames on the laugh. Steam, the uncle wiping a glass (small loop), leaf light, a pink puff drifting. Held drawing (no part warps). Join out: DISSOLVE 0.7 s into Scene 6 (time and place: he goes home); his head at about (20%, 52%).",
+      "panels": [
+        {
+          "img": "frames/S5-04.png",
+          "note": "Draw on frames/S3-08b.png as the camera and framing (camera F three-shot: the tarp across the top, the kiosk behind them with the kettle and steam at the left of the counter, the uncle in the middle, jars at right, bananas at the top right, the trunk at the left edge), in the changed spring place of S0-stall-spring (saffron tarp, mint kiosk with a mango-leaf toran, marigold string on the pole, the uncle wiping a glass beside the box of bondas, fresh leaves with a few pink puffs at the top left). About 5:30 pm in spring, JUST AFTER a rain shower (rain stopped, everything wet: dark road with reflections and puddles, glistening pavers, wet fallen pink blossoms, drops on the tarp edge, damp bench, washed leaves), a soft warm low sun through clearing clouds from picture LEFT, long soft shadows to the right, dappled leaf light, kettle steam backlit gold, no bulb lit. They sit FACING THE ROAD: him at the bench's tree end; A on HIS LEFT (picture right of him), A's RIGHT shoulder next to him; B on the stool at the kiosk end. HIM at the LEFT (head about 20%, 52%): laughing lightly, head tipped a little back, eyes crinkled, open smile, his LEFT hand resting on A's RIGHT (near) shoulder, the glass of tea in his RIGHT hand on his right thigh; laughing WITH them, not a smirk. A in the middle: mid punch line, mouth open laughing, one hand out explaining, glass in his RIGHT hand on his knee. B at the RIGHT on the blue stool: laughing, head back, both hands up. HIM: refs/lead-s2-master.png face + brand/characters/lead/body.png build: about 20, adult, average build, head the right size for the body; AS AT HIS FIRST VISIT (S0-lead-jacket): the washed mid-blue denim jacket OPEN, sleeves rolled once showing MUSTARD inner cuffs, over the NAVY ringer tee (mustard collar visible), black shorts, white flip-flops; spiky black hair DRY, a little combed; head UP so both eyes read; gold eye = his RIGHT eye = picture LEFT when he faces us; never mirrored. Strong and open, adult: no smirk, no one raised brow, chin not lifted, no hunch. FRIENDS exactly as S0-friends (attach it): A shorter, stocky, round face, brown quiff with faded sides, outfit 1 (brick-red crew tee, blue jeans, black slides), wooden bead bracelet on his LEFT wrist; B taller, slim, black hair swept back, outfit 2 (pale blue half-sleeve shirt open over a white tee, khaki chinos, white sneakers), red thread on his RIGHT wrist. Eyes dry, no tears, no wet streaks or shine on the cheeks. Style: Scenes 1 to 3 (rich illustrated anime, ink outline, natural colours), one style for people and places. No signboard, no text. 9:16."
+        }
+      ]
+    },
+    {
+      "id": "S6-01",
+      "scene": "Scene 6",
+      "secs": 2.5,
+      "shot": "High wide over the lane at dusk (Scene 1's S1-07t camera): he walks the last steps home over the spot where he knelt and through the gate",
+      "camera": "C10: EXACTLY S1-07t's camera and plate (high wide, about 5 m up, looking down about 65 degrees), registered to S1-07t (gate, pillars, wall, lamp, window, road on the same pixels within 1% of the width). Push 1.00 to 1.08 toward the gate (centre about 30%, 45%), about 3% a second: the answer to S1-07t's pull back.",
+      "action": "He is already in frame at the first picture, on the road just right of the gate (head about 42%, 54%), walking picture LEFT, upright, light quick steps, head up, arms loose. His step crosses the small puddle one step in front of the gate (the spot where he knelt): one ripple through the pink reflection. At the gate his LEFT hand pushes the gate leaf open without stopping (it swings inward); he steps through at 2.2.",
+      "dialogue": [],
+      "sound": "After-rain lane: drips from the eaves and gate bars, crows and mynas settling (early only); two light flip-flop taps on the road (no footstep bed), the gate latch and a short hinge creak at 2.0. Music: Simple Duet's lift continues from Scene 5 (sub-phrase end about t 1.4); the single forward edit at a phrase boundary so the final cadence lands at 19.0 (S6-S7-PLAN.md, Sound).",
+      "motion": "Join in: DISSOLVE 0.7 s from S5-04 (time and place), he is moving from the first frame. Walk (time-boxed; fallback: cut in at the gate): small-figure walk (AniSora small figure composited, or whole GIF drawings on twos) between S6-01a and S6-01b; gate leaf swing; puddle ripple (code); drips; porch lamp glow steady. Join out: soft cut 6 frames, CUT ON ACTION (his step through the gate becomes his step onto the threshold), the flip-flop slap 3 frames early.",
+      "panels": [
+        {
+          "img": "frames/S6-01a.png",
+          "note": "Edit of frames/S1-07t.png, same camera and framing, every landmark on the same pixels. Remove the kneeling boy completely (road restored where he was). Relight to the after-rain AFTERGLOW of S0-house-dusk: warm peach and rose sky with soft pink-lit clouds, deep blue only at the very top edge; porch lamp ON above the door; the road and pavement DRYING (matte, damp patches), only the small puddle one step in front of the gate still wet, mirroring the pink sky; a few wet fallen pink blossoms. The front window becomes the S0-house-dusk window: four tall wooden-framed glass casements, the middle two open, thin grille bars, the curtain gathered left, the kitchen behind lit warm. NO rain rings, no falling rain, no glossy wet sheet. The arched gate CLOSED. HIM small (about 16% of the frame height) walking on the road just right of the gate, head about (42%, 54%), mid-stride toward picture LEFT, upright, head up, light step, arms loose, white flip-flops, seen from above three-quarter; his front foot about to land in the small puddle in front of the gate. HIM: face refs/lead-s2-master.png + phase 2 face set, build brand/characters/lead/body.png (about 20, adult, average build, shoulders a bit broad); S0-lead-jacket outfit: washed mid-blue denim jacket OPEN, sleeves rolled once showing MUSTARD inner cuffs, NAVY ringer tee with mustard collar, black shorts; gold eye = his RIGHT eye = picture LEFT when he faces us; never mirrored."
+        },
+        {
+          "img": "frames/S6-01b.png",
+          "note": "Same plate as S6-01a (registered). HIM at the gate (head about 28%, 48%), LEFT hand flat on the gate leaf pushing it, the leaf swung inward about 40 degrees the way it stands open in Scene 1, his right foot stepping through onto the inner paving, body turned into the gate (three-quarter back to camera), head up. The puddle behind him rippled. Everything else identical to S6-01a."
+        }
+      ]
+    },
+    {
+      "id": "S6-02",
+      "scene": "Scene 6",
+      "secs": 1.5,
+      "shot": "Insert at the threshold, from inside, floor level: his flip-flops come off, one crooked right beside Mother's neat chappals",
+      "camera": "D1: just inside the open front door, lens about 25 cm above the floor, looking SOUTH out through the door, slightly down. Push 1.00 to 1.04.",
+      "action": "ONE drawing, continuous motion, no swap: his RIGHT foot, bare, steps onto the threshold; the right flip-flop already lies kicked off crooked on the mat beside Mother's neat chappals; the LEFT foot slips out of its flip-flop (in-betweens) and the feet step in out of frame top by 3.8.",
+      "dialogue": [],
+      "sound": "Two flip-flop slaps, the flick, bare feet on stone; the kitchen sizzle starts faint from picture right 4 frames before the next cut.",
+      "motion": "One drawing; the left foot slipping out and both feet stepping in are animated (GIF approach in-betweens on the plate), never a hard swap (Codex QA: no swap under 2 s). Join out: soft cut 8 frames on the step in.",
+      "panels": [
+        {
+          "img": "frames/S6-02.png",
+          "note": "From inside the house, camera low on the floor just behind the threshold looking SOUTH out through the open front door. The grey stone threshold across the lower middle; outside on the porch a coir doormat; the porch tiles damp at the edge; beyond, a slice of the peach-rose afterglow and the gate bars soft (S0-house-dusk). The porch lamp's warm light from above falls on the mat and his toes. His shins and feet in the middle (about 45%, 62%): the RIGHT foot BARE stepping onto the threshold, the LEFT foot still in its white flip-flop on the mat. His RIGHT white flip-flop lies kicked off CROOKED, half turned over, on the mat right beside Mother's pair of brown chappals, which stand neat, side by side, toes pointing out, at the mat's edge at picture RIGHT: crooked beside neat, both in the shot. Inside at picture LEFT the end of a low wooden shoe rack (looking south, the hall's east side is picture left). Pale cream floor tiles inside; black shorts' hem at the top edge at most. Nothing in the bottom 20% but floor."
+        }
+      ]
+    },
+    {
+      "id": "S6-03",
+      "scene": "Scene 6",
+      "secs": 2.6,
+      "shot": "Medium from the kitchen arch looking into the hall: he steps in from the dusk and calls toward the kitchen",
+      "camera": "H1: in the kitchen arch, 1.4 m up, looking WEST into the hall, level. Push 1.00 to 1.06.",
+      "action": "He steps in through the doorway on the left wall (picture LEFT), turns to the camera (the kitchen is behind the camera), RIGHT hand lifted palm up, and calls brightly. At 6.3 her voice starts off screen, from behind the camera at picture right; his head turns toward it (the cut lands on the turn).",
+      "dialogue": [
+        "HIM (BETA, Chinku), cheerful, light, called into the house (4.4 to 5.5): \"Mummy! Kahan ho?\" (script Hindi, word for word)",
+        "MOTHER (off screen, from 6.3, continues over S6-04)."
+      ],
+      "sound": "Bare feet on tile, the far kitchen sizzle and a ladle from picture right, the dusk outside through the open door behind him (drips, birds). Music ducked 15 dB under the line.",
+      "motion": "Lip flap on his line (one plate). His step-in settle in the first 0.3 s. Join out: soft cut 8 frames, cut on his head turning to her voice.",
+      "panels": [
+        {
+          "img": "frames/S6-03.png",
+          "note": "S0-entrance as the exact place (H1: from the kitchen arch looking WEST). HIM just inside the open front door, picture LEFT of centre, full figure to the knees, people about 45% of the frame height, head about (36%, 32%), barefoot, turned to the camera, body turned the same way as his head, RIGHT hand lifted palm up, calling: brows lifted a little, eyes bright, lids high, mouth open on 'Mummy', both mouth corners up, head forward a little. Looking west, the SOUTH wall is picture LEFT: the open doorway in it near the far end with the peach-rose afterglow through it (porch lamp glow, gate bars, a strip of the lane), the door leaf open against the far (west) wall, the shoe rack against the left wall this side of the door; behind him the hall's off-white west wall with a small framed painting of flowers (no text); the dim corridor opening on the north wall at picture RIGHT. His face and front lit WARM from the kitchen behind the camera; a peach dusk rim on his hair and shoulders from the door. Eyes dry. HIM: face refs/lead-s2-master.png + phase 2 face set, build brand/characters/lead/body.png (about 20, adult, average build, shoulders a bit broad); S0-lead-jacket outfit: washed mid-blue denim jacket OPEN, sleeves rolled once showing MUSTARD inner cuffs, NAVY ringer tee with mustard collar, black shorts; gold eye = his RIGHT eye = picture LEFT when he faces us; never mirrored."
+        }
+      ]
+    },
+    {
+      "id": "S6-04",
+      "scene": "Scene 6",
+      "secs": 2.6,
+      "shot": "MCU in the hall: her answer plays over his face; he grins, then goes to her",
+      "camera": "H2: 30 to 35 degrees SOUTH of H1 (against the hall's south wall a step in from the arch, beside the shoe rack), about 1.1 m from him, lens 1.25 m, looking west-north-west; MCU, 1.6x closer than H1. Push 1.00 to 1.06.",
+      "action": "He listens to her voice (eyes to picture right just past the lens), grins at the ever-same instruction with a tiny fond head shake; at 7.3 (inside a blink) the smile blooms; from 8.4 he turns and comes TOWARD the camera, passing it at picture RIGHT close to the lens (the kitchen is behind the camera), out by 9.1.",
+      "dialogue": [
+        "MOTHER (MUMMY, Kahani), off screen picture right, one room away, busy and warm, a smile in it (6.3 to 8.0): \"Yahan hoon, pehle haath dho le.\" (script Hindi, word for word)"
+      ],
+      "sound": "A ladle tap on the kadhai just before 'pehle'; the sizzle; her voice placed right with a little kitchen reverb. His small amused breath-laugh through the nose at about 8.1 (BETA, Chinku, non-verbal).",
+      "motion": "Feature swap a > b (eyes, brows, mouth only, head locked) inside a blink at 7.3. b > c is an ANIMATED turn and step (GIF approach in-betweens, c = the end key), not a hard swap. Join out: soft cut 8 frames, the short edit into the kitchen (time skipped: he washed his hands); the kitchen sound jumps from far to close.",
+      "panels": [
+        {
+          "img": "frames/S6-04a.png",
+          "note": "H2 view of the S0-entrance hall (same hall, same light), 30 to 35 degrees round from S6-03's camera, from the hall's south wall near the arch looking west-north-west: HIM waist up, head about (44%, 34%), head and body turned toward picture right, eyes just past the lens to picture right (toward her voice), a smile starting: brows relaxed, mouth closed, both corners lifting. Behind him the hall's west wall and the north-west corner, the dim corridor opening at picture right behind his shoulder, the open door's edge with the peach afterglow at the far LEFT edge, soft. Warm kitchen light on his face from picture right; a peach rim from the door at the left. Eyes dry. HIM: face refs/lead-s2-master.png + phase 2 face set, build brand/characters/lead/body.png (about 20, adult, average build, shoulders a bit broad); S0-lead-jacket outfit: washed mid-blue denim jacket OPEN, sleeves rolled once showing MUSTARD inner cuffs, NAVY ringer tee with mustard collar, black shorts; gold eye = his RIGHT eye = picture LEFT when he faces us; never mirrored."
+        },
+        {
+          "img": "frames/S6-04b.png",
+          "note": "FEATURES ONLY on the S6-04a base (head, hair, body locked): real smile with eye crinkle: lower lids pushed up, cheeks lifted, lips parted showing a little of the upper teeth; NOT a laugh, brows relaxed."
+        },
+        {
+          "img": "frames/S6-04c.png",
+          "note": "Same set and light (H2): the END KEY of his turn: body turned to picture right and toward the camera, first step taken, head leading, the smile kept, his shoulder about to pass the lens at picture RIGHT (head about 72%, 34%, bigger than in a)."
+        }
+      ]
+    },
+    {
+      "id": "S7-01",
+      "scene": "Scene 7",
+      "secs": 3.4,
+      "shot": "Kitchen two-shot from the front window: he sits up on the counter beside her at the stove, shows his washed palms, steals a bite, gets the ladle",
+      "camera": "K1: inside the kitchen just in front of the open front window, lens 1.4 m, looking NORTH, a little down. Push 1.00 to 1.06 toward the two.",
+      "action": "The cut lands on her at the stove (picture right), steam rising. He is already up on the counter edge beside her (picture left), both washed palms held up to her like a proud kid ('Dho liye!', 9.4 to 9.9); she smiles at the palms. 10.4 his RIGHT hand darts into the kadhai for a piece of potato; 10.9 she taps the back of his hand with the flat of the ladle, mock-stern with smiling eyes ('Chal hat!', 11.0 to 11.5); he snatches the bite back, caught; his laugh bursts at 12.3.",
+      "dialogue": [
+        "HIM (BETA, Chinku), proud like a kid, palms up (9.4 to 9.9): \"Dho liye!\" (NEW LINE, approved by Sourabh 2026-11-17)",
+        "MOTHER (MUMMY, Kahani), playful mock-scold with a smile in it, never guilt (11.0 to 11.5): \"Chal hat!\" (NEW LINE, approved)",
+        "His laugh starts at 12.3."
+      ],
+      "sound": "Close kitchen: the sizzle and the ladle (from 3 frames before the cut), the pressure cooker quiet. The ladle's light tap on his hand at 10.9. Music under the lines about 10 dB down.",
+      "motion": "Join in: soft cut 8 frames (the short edit); his palms rise right after the cut. a > b is an ANIMATED move (palms down, the right hand darting to the kadhai, her ladle meeting it: GIF approach in-betweens, b = the end key), not a hard swap. Steam (code), flame flicker (code). Lip flap for both lines. Join out: soft cut 8 frames on his laugh burst.",
+      "panels": [
+        {
+          "img": "frames/S7-01a.png",
+          "note": "S0-kitchen as the exact place and framing (K1 view). HER at the stove at picture RIGHT (head about 66%, 34%), standing, back three-quarter to us, RIGHT hand on a steel ladle in the kadhai of dry aloo sabzi on the front burner (blue flame, steam), LEFT hand on the counter edge, head and shoulders turned to him (picture left), a fond smile at his palms. HIM sitting up on the counter's front edge between the sink and the stove, at picture LEFT of her (head about 30%, 30%, higher than hers), legs hanging, barefoot, body turned toward her, face three-quarter to us, BOTH washed palms held up open toward her, proud like a kid, big grin. Behind: pale tile backsplash, the small back window over the sink a soft lavender-blue, the small checked hand towel on its hook, the steel plate rack, steel tins and the open masala dabba; the arch to the hall at the far left edge, dim. One warm ceiling bulb lights the room from above and in front; faces never dark. Eyes dry. Mother = S0-mother-evening (about 40 to 45, round soft face, smooth forehead, only fine lines, realistic eye size; sea-green saree with mustard border, mustard blouse, pallu tucked at the waist, braid, two gold bangles each wrist). HIM: face refs/lead-s2-master.png + phase 2 face set, build brand/characters/lead/body.png (about 20, adult, average build, shoulders a bit broad); S0-lead-jacket outfit: washed mid-blue denim jacket OPEN, sleeves rolled once showing MUSTARD inner cuffs, NAVY ringer tee with mustard collar, black shorts; gold eye = his RIGHT eye = picture LEFT when he faces us; never mirrored."
+        },
+        {
+          "img": "frames/S7-01b.png",
+          "note": "Same plate (END KEY of the move). HIM: his RIGHT hand in the kadhai pinching a piece of potato, his LEFT hand on the counter edge, caught: eyes wide on her, a cheeky grin, shoulders up a little. HER: the flat of the steel ladle (her RIGHT hand) tapping the back of his right hand, MOCK-stern: brows a little together only in play, lips pressed with the corners twitching up, eyes smiling; never angry, no guilt. Steam between them."
+        }
+      ]
+    },
+    {
+      "id": "S7-02",
+      "scene": "Scene 7",
+      "secs": 2.6,
+      "shot": "Chest-up two-shot, closer and lower: the laugh, shared (eye contact, her first laugh fully seen)",
+      "camera": "K2: about 1.6 m from them, lens 1.2 m, about 25 degrees to the right of K1 (from the south-east part of the room). Slight pull 1.04 to 1.00, handing over to S7-03's pull.",
+      "action": "(a) He laughs openly AT her, torso turned to her, the stolen piece at his chest; her mock-stern face breaks and she laughs, eyes on his, her laugh fully seen (no hand over the mouth), torso turned to him. (b, swap at 13.9) both laughing eye to eye, leaning toward each other, her LEFT hand on his knee: the laugh passes between them.",
+      "dialogue": [
+        "HIM and MOTHER: the laugh, HEARD, his first, hers catching it a beat later (his open belly laugh, BETA Chinku laugh take; hers warm, a little higher, MUMMY Kahani laugh take)."
+      ],
+      "sound": "The laughter on top; the sizzle under; music up to about -16 vs speech under the laugh.",
+      "motion": "Laugh pulse swap a > b at about 13.9 (1.3 s from both joins). Steam at the bottom right edge. Join out: soft cut 8 frames, the laugh continues.",
+      "panels": [
+        {
+          "img": "frames/S7-02a.png",
+          "note": "Same kitchen, same light, closer and lower (K2, about 25 degrees right of K1), chest-up two-shot. HIM picture LEFT and higher (head about 34%, 33%, face about 24% of the frame width), sitting on the counter, torso turned to her: laughing openly AT her, mouth WIDE open showing the upper teeth, eyes crinkled but still on her, cheeks high, brows relaxed and level (NOT pulled up together), the stolen piece of potato in his right hand at his chest, left hand on the counter edge. HER picture RIGHT, lower and nearer (head about 64%, 44%, face about 20%), torso turned to him: her mock-stern face breaking into a laugh, eyes crinkled and on his, cheeks high, mouth open showing the upper teeth, FULLY SEEN (no hand over her mouth), the ladle resting in the kadhai, her right hand on its handle. Behind his head the small back window (lavender-blue); behind her the tile backsplash and steel shelf. Eyes dry, no tears, no wet shine. Mother = S0-mother-evening (about 40 to 45, round soft face, smooth forehead, only fine lines, realistic eye size; sea-green saree with mustard border, mustard blouse, pallu tucked at the waist, braid, two gold bangles each wrist). HIM: face refs/lead-s2-master.png + phase 2 face set, build brand/characters/lead/body.png (about 20, adult, average build, shoulders a bit broad); S0-lead-jacket outfit: washed mid-blue denim jacket OPEN, sleeves rolled once showing MUSTARD inner cuffs, NAVY ringer tee with mustard collar, black shorts; gold eye = his RIGHT eye = picture LEFT when he faces us; never mirrored."
+        },
+        {
+          "img": "frames/S7-02b.png",
+          "note": "Same plate and framing. Second pulse: both laughing EYE TO EYE, leaning toward each other, HIM eyes crinkled, mouth open, head forward; HER laughing fully seen, her LEFT hand (bangles) resting on his knee. Laugh guard: brows relaxed, cheeks high, corners wide up."
+        }
+      ]
+    },
+    {
+      "id": "S7-03",
+      "scene": "Scene 7",
+      "secs": 5.6,
+      "shot": "The pull back: from the two laughing at the counter, straight back out of the open front window to the house front and the lane at dusk; the film's last frame",
+      "camera": "K1 (S7-01's exact framing) at the start, then the camera retreats straight SOUTH out through the open front window and across the lane to X (across the lane on the far footpath, on K1's axis, lens about 2.4 m up, tilted down about 8 degrees). Window hole: the exterior plate S7-03x with the window opening cut over the interior plate S7-03a, ONE camera clock (reel 8 ending pull-out method). Eased log smoothstep about 2.6x from the cut 15.2 to the wide at 19.0 (slow), then a crawl outward (plate scale 1.02 to 1.00) to the end at 20.8, never still.",
+      "action": "Still laughing; right after the cut she rests her head against his LEFT shoulder (picture right of him), his head tilts toward hers. The window frame slides in at about 16.6, then the wall, the porch lamp, the gate and the lane. Wide reached at 19.0: the warm open window with the two inside, her head on his shoulder, steam drifting out, a drip from the porch eave at about 19.6.",
+      "dialogue": [
+        "HIM and MOTHER: the laughter continues, HEARD, going 'through the window' from 16.6 (level down, room on, gentle high cut); one last shared burst at 17.8 (hers on top), a faint shared chuckle near the cut (about 20.2)."
+      ],
+      "sound": "Outside comes up softly from 16.6: eave drips only (no birds, no scooter late). MUSIC: the final cadence (Simple Duet, source about 3:06.5) lands at 19.0 on the wide; the chord rings to the end; 6-frame audio fade ending on the last frame. NO narrator.",
+      "motion": "Join in: soft cut 8 frames (about 2x wider), the pull already moving; her head moves onto his shoulder right after the cut (animated lean). The two small inside: a 2-drawing laugh bob on the interior plate. Steam drifting out of the window (code), drips, the kneel-spot puddle's pink shimmer. END: cut at t_end = cadence + 1.8 s (planned 20.8): the file ends on this frame. No fade, no black, no text card.",
+      "panels": [
+        {
+          "img": "frames/S7-03a.png",
+          "note": "INTERIOR PLATE: S7-01's exact framing and set (K1), outpainted about 15% on every side so the window hole can travel. HIM on the counter at picture LEFT and HER at the stove at picture RIGHT, both laughing (laugh guard): she rests her head against his LEFT shoulder (picture right of him), her right hand on the counter edge, the ladle laid in the kadhai; his head tilted toward hers, mouth open laughing. Same light as S7-01. Readable as a shape at small size: her head on his shoulder."
+        },
+        {
+          "img": "frames/S7-03x.png",
+          "note": "The last frame: S0-gate's own pixels (rain rings removed, road wet), the two of them inside Scene 1's lit window, her head on his shoulder."
         }
       ]
     }

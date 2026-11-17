@@ -5,52 +5,45 @@
   450,
   240
  ],
- "ellipse": [
-  125.0,
-  146.0,
-  35.0,
-  21.0
+ "method": "v5: remap of the plate (make_mouths_v5.py), one lower lip, chin rows >= 203 (leaves) / 236 (skin) untouched",
+ "region": [
+  50,
+  126,
+  162,
+  239
  ],
- "fits": [
+ "mouths": [
   {
    "mouth": 0,
    "name": "closed",
-   "scale": 1.0,
-   "shift": [
-    0.0,
-    0.0
-   ],
-   "err": 8.39
+   "opening_front_px": 1.6,
+   "corner_x": 144.0,
+   "teeth": false,
+   "rows": 4.0
   },
   {
    "mouth": 1,
    "name": "slight",
-   "scale": 1.0,
-   "shift": [
-    0.0,
-    0.0
-   ],
-   "err": 8.22
+   "opening_front_px": 3.2,
+   "corner_x": 144.0,
+   "teeth": false,
+   "rows": 8.0
   },
   {
    "mouth": 2,
    "name": "aa",
-   "scale": 1.0,
-   "shift": [
-    0.0,
-    0.0
-   ],
-   "err": 8.19
+   "opening_front_px": 7.5,
+   "corner_x": 144.0,
+   "teeth": true,
+   "rows": null
   },
   {
    "mouth": 3,
    "name": "o",
-   "scale": 1.0,
-   "shift": [
-    0.0,
-    0.0
-   ],
-   "err": 8.04
+   "opening_front_px": 5.5,
+   "corner_x": 137.0,
+   "teeth": false,
+   "rows": null
   }
  ]
 }

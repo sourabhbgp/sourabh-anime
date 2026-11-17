@@ -1,0 +1,14 @@
+{
+ "jobs": [
+  {
+   "id": "X-raw",
+   "aspect": "9:16",
+   "refs": [
+    "projects/thoda-waqt-hi/board/work/s67/X-plate-s1.png",
+    "projects/thoda-waqt-hi/board/frames/S7-03a.png"
+   ],
+   "out": "projects/thoda-waqt-hi/board/work/s67/X-raw.png",
+   "prompt": "EDIT image 1. Do NOT change the camera, the zoom, the framing, the light or anything outside the big lit front window: every pixel of the house, door, lamp, gate, wall, wet road and sky stays where it is. Inside the big front window ONLY (behind the glass and its wooden grid, the curtain and the warm room stay as they are): add the two people of image 2, small, seen through the glass in the warm room: the young man in the blue denim jacket sitting, and the mother in the sea-green saree standing close beside him, resting her head on his shoulder, both laughing; warm backlit by the room's lamp, their shapes clearly readable through the glass panes at this distance (the window grid's wooden bars pass in front of them). Him at the left, her at the right. Nothing else changes. Same style as image 1. Never mirror."
+  }
+ ]
+}

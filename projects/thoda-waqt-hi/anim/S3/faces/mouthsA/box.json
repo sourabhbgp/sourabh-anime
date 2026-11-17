@@ -1,0 +1,35 @@
+{
+ "plates": [
+  "S3-07a",
+  "S3-07b",
+  "S3-07c"
+ ],
+ "box": [
+  590,
+  830,
+  80
+ ],
+ "method": "the same A (0 px change in the mouth box), so one set of patches serves 07a, 07b and 07c. All four states are made from",
+ "states": [
+  {
+   "mouth": 0,
+   "name": "closed",
+   "open": 0.0
+  },
+  {
+   "mouth": 1,
+   "name": "slight",
+   "open": 0.35
+  },
+  {
+   "mouth": 2,
+   "name": "aa",
+   "open": 0.7
+  },
+  {
+   "mouth": 3,
+   "name": "wide",
+   "open": 1.0
+  }
+ ]
+}

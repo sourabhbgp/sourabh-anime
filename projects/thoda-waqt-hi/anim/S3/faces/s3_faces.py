@@ -33,6 +33,19 @@ LIP_PLATE = "S3-01b"
 MOUTHS = ["closed", "slight", "aa", "o"]
 
 
+# ---- 1b. v5: Friend A's lip flap on the NEW S3-07a/b/c: "Tu aaya kar, baat karne ka mann nahi hai toh mat kar."
+# (23.15 to 26.33). A's drawn mouth is open: his CLOSED mouth is pasted on every other frame of the shot.
+LIPA = json.loads((HERE / "lipsync/statesA.json").read_text())
+LIPA_PLATES = set(LIPA["plates"]) | {f"S3-07v{i:02d}" for i in range(15)}   # v5c: the handover plates
+# v5c: the handover plates carry 07b's face (v00) or 07c's face (v01..v14), pixel for pixel: their lids
+LID_ALIAS = {"S3-07v00": "S3-07b", **{f"S3-07v{i:02d}": "S3-07c" for i in range(1, 15)}}
+
+
+def mouthA_at(t):
+    i = f24(t) - LIPA["first_frame"]
+    return LIPA["states"][i] if 0 <= i < len(LIPA["states"]) else 0
+
+
 def mouth_at(t):
     """0..3 for the 24 fps frame covering t. Outside the chart: 0 (closed). The plate's own mouth (open, teeth) never
     shows: state 0 is pasted too."""
@@ -49,9 +62,16 @@ EVENTS = [
     # laugh (9.79), stay shut under the whole dissolve, open on "Sun na" (sun 10.18): half 10.21, open 10.25.
     ("S3-03", "him", 235, [H] + [C] * 9, "cut 10.00 out: closes on the wide, shut through the dissolve"),
     ("S3-03c", "him", 236, [C] * 9 + [H], "cut 10.00 in: shut under the dissolve, opens on her 'Sun na'"),
-    # 26.20: S3-07a > 07b HARD (his eyes lift to A as A finishes): a natural blink with the swap inside it
+    # v5, the NEW S3-07a/b/c (2026-11-17 redraw: A beside him, glass in A's hand). One head; the closed frame is the
+    # same picture on a, b and c (v5-07/build_lids_07.py), so each swap happens while nothing on screen changes.
+    # 26.20: 07a > 07b HARD (his eyes lift to A as A finishes 26.33): a natural blink with the swap inside it
     ("S3-07a", "him", 627, [H, C], "swap 26.20 out"),
     ("S3-07b", "him", 629, [C, H], "swap 26.20 in: opens looking at A"),
+    # v5c: the HANDOVER (video model, anim/S3/handover-video/, plates S3-07v00..v14 on twos f650 to f680, then 07c).
+    # His eyes drop inside a blink at the start of the move: v00 (07b's eyes) f650 half, f651 closed; v01 (07c's
+    # eyes) f652 closed, f653 half. The hand touches the glass on f662 (27.583), the finger sound 27.6.
+    ("S3-07v00", "him", 650, [H, C], "handover starts: eyes close on 07b's look"),
+    ("S3-07v01", "him", 652, [C, H], "eyes open down on the glass (07c's look)"),
     # 31.64: S3-08a > 08b HARD (the ONE smile, 4 frames after A's laugh 31.47): the smile arrives as the eyes open
     ("S3-08a", "him", 758, [H, C], "swap 31.64 out"),
     ("S3-08b", "him", 760, [C, H], "swap 31.64 in: opens into the small smile"),
@@ -59,8 +79,8 @@ EVENTS = [
     # are shut and is sliding when they open (the wet eye changes inside the blink)
     ("S3-10", "him", 909, [H, C, C, C, H], "37.875 to 38.04: the blink that lets the tear go"),
 ]
-# Not blinked, on purpose: S3-07b > 07c at 27.45 (the face is the same drawing, 0 px: only the hand and glass change;
-# a blink there would be an idle blink, as Scene 2's 14a > 14b), and the optional slow blink on S3-03c (her message):
+# v4's note (void since the S3-07 redraw: 07b > 07c now changes the eyes too, so it is blinked above). Not blinked,
+# on purpose: the optional slow blink on S3-03c (her message):
 # the eyes already open on her first word at 10.21; a second blink 1.5 s later dilutes it. Switch on below if wanted.
 SLOW_03C = False
 if SLOW_03C:   # between "aaj" (11.32) and "soch" (about 11.75): he takes her voice in
@@ -174,9 +194,10 @@ def paint_key(name, t):
         return ("mouth", mouth_at(t))
     lids = SCHED.get((name, f24(t)))
     tear = tear_state(t) if name == TEAR_PLATE else None
-    if not lids and tear is None:
+    ma = mouthA_at(t) if name in LIPA_PLATES else None
+    if not lids and tear is None and ma is None:
         return None
-    return ("face", tuple(sorted(lids.items())) if lids else (), f24(t) if tear is not None else None)
+    return ("face", tuple(sorted(lids.items())) if lids else (), f24(t) if tear is not None else None, ma)
 
 
 def paint(name, t, im):
@@ -189,7 +210,10 @@ def paint(name, t, im):
         _lay(out, f"{LIP_PLATE}|mouth", f"mouths/mouth{k[1]}.png")
     else:
         for who, st in k[1]:
-            _lay(out, f"{name}|{who}", f"lids/{name}-{who}-{st}.png")
+            src = LID_ALIAS.get(name, name)
+            _lay(out, f"{src}|{who}", f"lids/{src}-{who}-{st}.png")
+        if k[3] is not None:
+            _lay(out, "S3-07|mouthA", f"mouthsA/mouth{k[3]}.png")
         if k[2] is not None:
             x, y, w, h = TEAR_BOX
             out[y:y + h, x:x + w] = draw_tear(out[y:y + h, x:x + w], f24(t) / 24.0, x, y)

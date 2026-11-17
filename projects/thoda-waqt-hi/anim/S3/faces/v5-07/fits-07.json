@@ -1,0 +1,99 @@
+{
+ "fits": {
+  "S3-07a-him-half": {
+   "err": 3.52,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S3-07a-him-closed": {
+   "err": 2.38,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S3-07a-him-outside_mask_p95": 10.5,
+  "S3-07b-him-half": {
+   "err": 2.3,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S3-07b-him-closed": {
+   "err": 2.38,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S3-07b-him-outside_mask_p95": 10.5,
+  "S3-07c-him-half": {
+   "err": 3.38,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S3-07c-him-closed": {
+   "err": 2.78,
+   "scale": 1.0,
+   "shift_crop_px": [
+    0.0,
+    0.0
+   ]
+  },
+  "S3-07c-him-outside_mask_p95": 10.8
+ },
+ "eyes": {
+  "S3-07a|him": [
+   [
+    27,
+    109,
+    70,
+    132
+   ],
+   [
+    101,
+    114,
+    144,
+    133
+   ]
+  ],
+  "S3-07b|him": [
+   [
+    27,
+    109,
+    70,
+    132
+   ],
+   [
+    101,
+    114,
+    144,
+    133
+   ]
+  ],
+  "S3-07c|him": [
+   [
+    26,
+    114,
+    69,
+    132
+   ],
+   [
+    102,
+    116,
+    144,
+    133
+   ]
+  ]
+ }
+}

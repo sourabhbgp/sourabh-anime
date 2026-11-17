@@ -1,0 +1,15 @@
+**Strong concept, but revise before drawing.** I read the brief and supporting plans and inspected the Scene 1 frames and existing character, house, Scene 2 and Scene 5 references. No files edited.
+
+- **Homecoming:** S1-07t already has the warm porch lamp and window. “Lights on” cannot establish the reversal. Make his upright, loose, purposeful movement through the gate unmistakable; retain visibly lighter dusk beyond the house.
+- **The peak is not yet differentiated:** S5-04 already shows a wide-open, eyes-closed laugh. Scene 7 must surpass it through connection: shared eye contact, Mother’s spontaneous response, then contagious laughter and touch. More mouth opening alone will repeat Scene 5.
+- **Mother’s laugh needs exposure:** a hand half-covering her mouth weakens her first laugh. Let us see it clearly before her hand rises; turn her torso with her head. Preserve her 40–45 appearance without worry or guilt.
+- **The window move has unresolved geometry:** S0-gate shows a prominent grille, and the planned kitchen must coexist with the visible furnishings. Establish operable window construction, grille clearance and an unobstructed view over the compound wall in the new refs. Match interior/exterior perspective before committing to the move.
+- **The camera map contradicts itself:** D1 looks south, so the east-side shoe rack appears screen LEFT, not right. H1 looks west, so exiting screen right leads north toward the corridor; reaching the kitchen requires approaching the camera and turning through the arch. Fix the staging or camera.
+- **Cuts have useful variety, but the change count is wrong:** the JSON adds swaps at 3.3, 8.5 and 10.3 seconds beyond the stated eight changes. The footwear swap also violates the under-two-second rule. Simplify these actions or specify continuous animation, then recount actual discontinuities.
+- **Protect the laugh’s time:** 20 seconds is workable, but the kitchen’s three-second setup packs in towel toss, storytelling, reply and laugh onset. Start with hands just dried and one brief exchange; give the saved time to their reaction.
+- **The ending risks announcing departure:** a 2.6× retreat in 2.8 seconds is brisk, followed by a largely resolved 1.8-second tail. Spread the retreat more evenly, retain a faint shared chuckle near the cut, and remove competing late bird/scooter cues. Scale 1.00→1.02 also reverses the stated outward crawl.
+- **Music and loop remain unproven:** the proposed splice is plausible on paper, but trimming 0.2 seconds inside a phrase needs listening. Let the musical phrase determine timing. The gate provides a thematic loop; matching the actual opening’s framing and sound needs a separate check.
+
+**Keep:** his reaction under Mother’s ordinary instruction, the footwear beat, consistent mother–son screen sides, the proposed identity-preserving refs and laugh sheet, and the picture-only ending.
+
+**Top 3 changes:** 1) Resolve window and camera geometry. 2) Make their shared laughter clearly exceed S5-04. 3) Simplify action changes and retime the retreat/music so the final seconds still feel alive.

@@ -1,0 +1,79 @@
+{
+  "canvas": [
+    1672,
+    941
+  ],
+  "order": "body, wheels, over (bottom to top)",
+  "direction": "moves LEFT to RIGHT",
+  "tyre_radius_px": 131,
+  "day": {
+    "plain": "scooter-day.png",
+    "body": "scooter-day-body.png",
+    "over": "scooter-day-over.png",
+    "wheels": {
+      "rear": {
+        "file": "wheel-day-rear.png",
+        "axle_xy": [
+          480.5,
+          806.5
+        ],
+        "size": 154,
+        "paste_xy": [
+          404,
+          730
+        ],
+        "spokes": 6,
+        "note": "the spoke ring only; rotate about the image centre, paste at paste_xy between body and over; clockwise = rolling LEFT to RIGHT; one turn per 2*pi*131 = 823 px of travel at sprite scale (tyre radius 131 px)"
+      },
+      "front": {
+        "file": "wheel-day-front.png",
+        "axle_xy": [
+          1206.5,
+          805.5
+        ],
+        "size": 150,
+        "paste_xy": [
+          1132,
+          731
+        ],
+        "spokes": 5,
+        "note": "the spoke ring only; rotate about the image centre, paste at paste_xy between body and over; clockwise = rolling LEFT to RIGHT; one turn per 2*pi*131 = 823 px of travel at sprite scale (tyre radius 131 px)"
+      }
+    }
+  },
+  "dusk": {
+    "plain": "scooter-dusk.png",
+    "body": "scooter-dusk-body.png",
+    "over": "scooter-dusk-over.png",
+    "wheels": {
+      "rear": {
+        "file": "wheel-dusk-rear.png",
+        "axle_xy": [
+          480.5,
+          806.5
+        ],
+        "size": 154,
+        "paste_xy": [
+          404,
+          730
+        ],
+        "spokes": 6,
+        "note": "the spoke ring only; rotate about the image centre, paste at paste_xy between body and over; clockwise = rolling LEFT to RIGHT; one turn per 2*pi*131 = 823 px of travel at sprite scale (tyre radius 131 px)"
+      },
+      "front": {
+        "file": "wheel-dusk-front.png",
+        "axle_xy": [
+          1206.5,
+          805.5
+        ],
+        "size": 150,
+        "paste_xy": [
+          1132,
+          731
+        ],
+        "spokes": 5,
+        "note": "the spoke ring only; rotate about the image centre, paste at paste_xy between body and over; clockwise = rolling LEFT to RIGHT; one turn per 2*pi*131 = 823 px of travel at sprite scale (tyre radius 131 px)"
+      }
+    }
+  }
+}

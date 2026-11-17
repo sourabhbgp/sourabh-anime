@@ -1,0 +1,22 @@
+{
+ "jobs": [
+  {
+   "id": "S1-07t-clean",
+   "aspect": "9:16",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S1-07t.png"
+   ],
+   "out": "projects/thoda-waqt-hi/board/work/s67/S1-07t-clean-raw.png",
+   "prompt": "EDIT image 1 and change NOTHING except what is listed. It has just STOPPED raining: REMOVE every falling raindrop and rain streak, and every small round rain ripple ring on the road, the pavement and the puddles; the road and pavement stay WET and glossy with exactly the same warm lamp reflections and blue reflections as image 1, the same puddles, the same fallen leaves. ALSO REMOVE the kneeling boy completely: where he was, continue the wet paving and the road with the same lamp reflection streaks around it. Keep the camera, the framing, the house, the window and the room behind it, the lamp, the gate, the plants, the sky, the light and the colours EXACTLY as image 1. No new objects. Never mirror."
+  },
+  {
+   "id": "S0-gate-clean",
+   "aspect": "9:16",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S0-gate.png"
+   ],
+   "out": "projects/thoda-waqt-hi/board/work/s67/S0-gate-clean-raw.png",
+   "prompt": "EDIT image 1 and change NOTHING except what is listed. It has just STOPPED raining: REMOVE every falling raindrop and rain streak, and every small round rain ripple ring on the road, the pavement and the puddles; the road and pavement stay WET and glossy with exactly the same warm lamp reflections and blue reflections as image 1, the same puddles, the same fallen leaves. Keep the camera, the framing, the house, the window and the room behind it, the lamp, the gate, the plants, the sky, the light and the colours EXACTLY as image 1. No new objects, no people. Never mirror."
+  }
+ ]
+}

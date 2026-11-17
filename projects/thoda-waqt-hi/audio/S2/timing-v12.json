@@ -1,0 +1,96 @@
+{
+ "scene": "Thoda Waqt S2 v12",
+ "total": 28.096,
+ "sample_rate": 48000,
+ "master_gain_db": 11.42,
+ "from_v11": {
+  "total": 30.763,
+  "cuts": [
+   {
+    "start": 17.8333,
+    "length": 1.1667,
+    "out_at": 17.8333
+   },
+   {
+    "start": 20.8333,
+    "length": 0.5,
+    "out_at": 19.6667
+   },
+   {
+    "start": 22.3,
+    "length": 0.3333,
+    "out_at": 20.6333
+   },
+   {
+    "start": 23.4,
+    "length": 0.6667,
+    "out_at": 21.4
+   }
+  ],
+  "crossfade": 0.06
+ },
+ "join": "Scene 1 cuts at 34.67 s (audio/S1/timing.json); Scene 2 time 0.0 = that cut",
+ "lines": [
+  {
+   "id": "01-mummy",
+   "speaker": "MUMMY",
+   "text": "Raat bhar soya nahi?",
+   "file": "takes/mummy-D.wav",
+   "voice_on": 5.7,
+   "end": 7.513
+  }
+ ],
+ "beats": {
+  "match_cut": 0.0,
+  "far_crow": 0.95,
+  "her_steps_outside": [
+   2.4,
+   2.85,
+   3.28,
+   3.7
+  ],
+  "steps_stop_outside": 3.7,
+  "latch": 4.4,
+  "door_half_hinge": [
+   4.52,
+   5.3
+  ],
+  "her_line": 5.7,
+  "her_line_end": 7.513,
+  "no_answer": [
+   7.513,
+   8.363
+  ],
+  "his_turn": 8.363,
+  "his_breath_held": 10.363,
+  "her_face": 12.963,
+  "door_full_open": 14.263,
+  "door_full_bangle": 14.483,
+  "her_first_step_in": 14.763,
+  "her_steps_in": [
+   14.763,
+   15.313,
+   15.843,
+   16.343
+  ],
+  "she_sits": 16.863,
+  "silence": [
+   17.263,
+   18.096
+  ],
+  "hand_lifts": 18.096,
+  "fingers_let_go": 19.096,
+  "s2_15_breath": 19.946,
+  "swallow": 20.713,
+  "head_to_shoulder": 21.796,
+  "catch_1": 22.446,
+  "catch_2": 23.246,
+  "her_breath": 23.996,
+  "settled_hold": [
+   23.896,
+   28.096
+  ],
+  "scene_end": 28.096
+ },
+ "note": "v12 clock (Scene 2 time 0 = Scene 1's cut). Beats inside a cut are None (silence end moved)."
+}

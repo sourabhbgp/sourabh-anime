@@ -1,0 +1,24 @@
+# QA: Scenes 6 + 7 plan (qa67, Opus, 2026-11-17, read only)
+
+**Verdict: a strong plan. Fix 3 things before the refs: the colour of the homecoming, a visible reason for the laugh, and a last frame that reads at phone size.**
+
+## Wrong or weak (with the fix)
+1. **Q1: the opposite does not read at once.** At blue-hour dusk, S6-01 is S1-07t's blue, wet, lamp-lit plate with the rain removed. For its first second it looks like *that night again*, and the last frame (blue house, warm window, wet road) is close to S0-gate, Scene 1's own wide. Fix: give these scenes the last warm light. A peach and rose sky over the lane's end, the road drying with only the puddle at the kneel spot still wet (reflecting the pink sky), blossoms down. Deep blue only at the top edge. Warm against Scene 1's cold should read before his walk does.
+2. **Q3: the laugh has no reason the viewer can see.** He laughs at a story nobody hears ("aur phir woh bola...") and bursts out on cue. That reads like a sitcom laugh track. Fix: pay off her only line. In S7-01 b he holds up both washed palms to her, proud like a kid ("Dho liye!"), then sneaks a bite from the kadhai. She swats his hand with the ladle ("Chal hat!"), and the laugh breaks from that. It costs no extra frames (S7-01 b already has "palms open"). It is earned, it reads without words, and it is a real-mother moment for the 18-34 female audience. Mother never adds guilt: keep the swat playful.
+3. **Q4: the last frame does not read at phone size.** Faces are about 4% of the width, so the laugh cannot carry it, and "her hand on his forearm" is too small to see. Fix: from S7-03 she laughs and rests her head against his shoulder. He sits on the counter, so her standing head is at his shoulder height: the pose is natural. That reverses Scene 2's head-on-shoulder (now she leans on him), and the shape reads as a clear silhouette in the window.
+4. **Safe zone.** "The empty spot one step in front of the gate" sits on the road in the bottom 22%, at the lower left: under Instagram's caption and username. The film's last payoff would be covered. Fix: put the camera at X a little higher, or tilt it down, so the gate and the spot sit at 60 to 72% height. Then check against the safe-zone mask.
+5. **The kitchen behind the window is not free.** The plan says it changes no approved picture. But S0-gate and S1-07t show a fixed gridded window with a living room behind it (curtain, table lamp, chair). S6-01 reuses that exact plate 15 s before the camera pulls back through it into a kitchen. Fix: S0-house-dusk shows casements that open, and the same interior is painted into the S6-01 plate. Tell Sourabh about this change when the ref goes to him; do not treat it as free.
+6. **The pull back is not "slow".** It goes 2.6x in 2.8 s (15.4 to 18.2), then holds only 1.8 s. The script asks for slow. Fix: start it at the cut (15.2) and reach the wide at about 19.0, with the end about 20.8. Move the music edit so the cadence lands at the wide. The scene's budget allows +0.8 s.
+7. **The ledger contradicts the plan on the flip-flop.** The plan says it lands "beside Mother's neat chappals on the shoe rack". The ledger (S6-02 b) says "on the mat beside the right one". The crooked-beside-neat contrast is the point of the insert. Fix: one wording, with her chappals in the same shot and touching distance from the flip-flop.
+8. **Minor:** S6-03 to S6-04 is the same axis at 1.6x and 15 degrees, close to a jump cut. Push in during one shot, or move H2 30 degrees or more. The S6-01 walk, the gate swing and the ripple all fall in 2 clean seconds: build it as a small-figure GIF or AniSora walk, time-boxed, with a fallback of cutting in at the gate.
+
+## Strong
+- The rhyme table: the same camera with the move reversed, feet into feet, the same sides as Scene 2. "Pehle haath dho le" as the turn into ordinary life is right.
+- The camera list is varied (C10, D1, H1/H2, K1, K2, X), and the floor plan and sides are consistent (I checked H1's west view and his gaze to picture right).
+- The ending with no narrator: the end is tied to the cadence, it cuts while the chord still rings, there is no black, and the warm gate loops into the rain gate. The laugh is heard through the window.
+- The refs list is right (4 new ones, each needed). Her new sea-green saree is a good fresh-day signal, and her age lines are present. The laugh guard (no inner-brow lift) is there.
+
+## Top 3 changes
+1. A warm peach after-rain sky and a drying road in S6-01 and X, so the homecoming reads as Scene 1's opposite in the first second.
+2. A visible reason for the laugh: his washed-palms show, the stolen bite, her ladle swat. Then the open laugh.
+3. A last frame that reads small: her head on his shoulder in the window, the kneel spot moved above the caption zone, and the pull back slowed to about 3.8 s.

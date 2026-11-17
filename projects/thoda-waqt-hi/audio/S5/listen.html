@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thoda Waqt S5 audio</title>
+<style>
+  :root { --bg:#0f1418; --card:#182027; --ink:#e8edf1; --dim:#93a1ad; --him:#8fc7ff; --fa:#9fe0a8; --fb:#d9b8ff; --beat:#f2c46b; --line:#2a3540; --cut:#6f8496; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui, -apple-system, Segoe UI, sans-serif; }
+  main { max-width:860px; margin:0 auto; padding:24px 16px 64px; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .sub { color:var(--dim); margin:0 0 18px; font-size:14px; }
+  .tabs { display:flex; gap:8px; flex-wrap:wrap; margin:6px 0 4px; }
+  .tabs button { background:var(--card); color:var(--ink); border:1px solid var(--line); border-radius:999px; padding:6px 14px; font:inherit; font-size:14px; cursor:pointer; }
+  .tabs button.on { background:#2b4152; border-color:#4b6a80; }
+  audio { width:100%; margin:8px 0 6px; }
+  .bar { position:relative; height:58px; background:var(--card); border-radius:8px; cursor:pointer; overflow:hidden; }
+  .bar .seg { position:absolute; top:6px; height:14px; border-radius:4px; opacity:.9; }
+  .bar .mk { position:absolute; top:24px; width:2px; height:14px; background:var(--beat); }
+  .bar .ct { position:absolute; top:40px; width:1px; height:18px; background:var(--cut); }
+  .bar .ctl { position:absolute; top:41px; font-size:9px; color:var(--dim); padding-left:2px; white-space:nowrap; }
+  .bar .ph { position:absolute; top:0; bottom:0; width:2px; background:#fff; }
+  .clock { color:var(--dim); font-variant-numeric:tabular-nums; font-size:14px; margin-top:4px; }
+  h2 { font-size:16px; margin:28px 0 8px; color:var(--dim); font-weight:600; }
+  table { width:100%; border-collapse:collapse; font-size:15px; }
+  td { padding:7px 6px; border-bottom:1px solid var(--line); vertical-align:top; }
+  td.t { width:70px; color:var(--dim); font-variant-numeric:tabular-nums; cursor:pointer; }
+  tr.on td { background:#22303b; }
+  .who { font-weight:700; font-size:12px; letter-spacing:.04em; margin-right:6px; }
+  .BETA { color:var(--him); } .FRIEND_A { color:var(--fa); } .FRIEND_B { color:var(--fb); }
+  .beat { color:var(--beat); } .cutl { color:var(--cut); }
+  .note { color:var(--dim); font-size:14px; }
+  .alt { background:var(--card); border-radius:8px; padding:10px 12px; margin:8px 0; }
+  .alt b { display:block; font-size:15px; margin-bottom:2px; }
+  .alt audio { margin:4px 0 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Thoda Waqt, Scene 5: complete audio (with the music)</h1>
+  <p class="sub">The same tea stall months later, just after a rain shower, 12.0 s on the plan's clock. He turns to A and
+    asks, A tells a small funny story, the three laugh. Simple Duet's lift blooms on his smile and keeps playing into
+    Scene 6. Every voice sits where its speaker is on screen.</p>
+
+  <div class="tabs" id="tabs">
+    <button data-src="S5-FINAL-music.mp3" data-off="0.35" class="on">Scene 5</button>
+    <button data-src="S4S5-join.mp3" data-off="5.0">Join: Scene 4's last 5 s into Scene 5</button>
+  </div>
+  <audio id="a" controls preload="auto" src="S5-FINAL-music.mp3"></audio>
+  <div class="bar" id="bar"><div class="ph" id="ph"></div></div>
+  <div class="clock" id="clock">0.00 s</div>
+  <p class="note" id="joinnote" hidden>Join: Scene 4 (the window, the time-lapse, the bloom morning) plays to about
+    5.0 s on this player, then Scene 5 through the dissolve. Times in the table are Scene 5 times.</p>
+
+  <h2>What happens when (click a time to jump)</h2>
+  <table id="tbl"></table>
+
+  <h2>Choices made (say if you want any changed)</h2>
+  <p class="note"><b>His line</b> is take 2 of 3: easy and warm, a smile in it, lighter than his Scene 3 line and not
+    excited (take 3 was too high). Hear all three below.</p>
+  <p class="note"><b>A's reply</b> is background chat, about 8 dB under his line, so it is heard as talk, not followed:
+    "Kuch khaas nahi yaar... pehle hi din boss ki kursi pe baith gaya! Wo bola... bhai, ek chai la de!" The funny turn
+    ("boss") lands at 6.8, just before your smile; the punch line runs into the laugh.</p>
+  <p class="note"><b>The laugh</b> is small: B the biggest, A, and his own two soft "ha"s under them (Scene 7 keeps the
+    big laugh).</p>
+  <p class="note"><b>After the rain:</b> drips from the tarp and tree onto wood, a few on the tin roof, mynas and sparrows
+    coming back, one far koel (Scene 4's bird), one car through the wet street in the wide (gone before his line), the
+    kettle, and the uncle setting a glass down. No rain falling, no thunder, no footsteps.</p>
+  <p class="note"><b>The music</b> continues Simple Duet from Scene 4 with no overlap: Scene 4's part is in its own
+    near-silent dip at the join; the lift fades in under the dissolve, stays soft under his line, blooms at 7.6 (just
+    after the smile), eases down under the laugh and comes back up into Scene 6 without a stop.</p>
+
+  <h2>His line, three takes (used one first)</h2>
+  <div class="alt"><b>Take 2 (used)</b><span class="note">casual, with a smile, 147 Hz</span><audio controls preload="none" src="takes/him-2.mp3"></audio></div>
+  <div class="alt"><b>Take 1</b><span class="note">warm, relaxed, a bit swingy</span><audio controls preload="none" src="takes/him-1.mp3"></audio></div>
+  <div class="alt"><b>Take 3</b><span class="note">friendly, higher (219 Hz): reads excited</span><audio controls preload="none" src="takes/him-3.mp3"></audio></div>
+  <h2>A's reply (raw takes, edited into the scene)</h2>
+  <div class="alt"><b>Reply take 1</b><span class="note">used: "pehle hi din..." and "wo bola... chai la de"</span><audio controls preload="none" src="takes/reply-1.mp3"></audio></div>
+  <div class="alt"><b>Reply take 2</b><span class="note">used: "Kuch khaas nahi yaar"</span><audio controls preload="none" src="takes/reply-2.mp3"></audio></div>
+  <h2>The laughs (raw takes; only the laugh at the start is used)</h2>
+  <div class="alt"><b>B's big laugh</b><audio controls preload="none" src="takes/blaugh-2.mp3"></audio></div>
+  <div class="alt"><b>B's small chuckle</b><audio controls preload="none" src="takes/bchuckle2-1.mp3"></audio></div>
+  <div class="alt"><b>A's laugh</b><audio controls preload="none" src="takes/alaugh2-1.mp3"></audio></div>
+  <div class="alt"><b>His soft laugh</b><audio controls preload="none" src="takes/hislaugh2-2.mp3"></audio></div>
+</main>
+<script>
+const a = document.getElementById('a'), bar = document.getElementById('bar'), ph = document.getElementById('ph');
+const clock = document.getElementById('clock'), tbl = document.getElementById('tbl'), jn = document.getElementById('joinnote');
+let off = 0.35, T = null, rows = [];
+const WHO = { BETA: 'HIM', FRIEND_A: 'FRIEND A', FRIEND_B: 'FRIEND B' };
+const COL = { BETA: 'var(--him)', FRIEND_A: 'var(--fa)', FRIEND_B: 'var(--fb)' };
+const LABEL = {
+  koel: 'the stall after the rain: drips, birds coming back, a far koel', wet_road_pass_peak: 'a car through the wet street, far',
+  glass_set_down: 'the uncle sets a glass down', turn_starts: 'he turns to A',
+  funny_turn: "A's funny turn (\"boss\")", smile_swap: 'his real smile', music_full_entry: 'the music blooms',
+  a_punch_line: "A's punch line", laugh_burst: 'the three laugh', glass_touch_s5_04: 'a glass on the counter',
+};
+fetch('timing.json').then(r => r.json()).then(t => {
+  T = t;
+  const items = [];
+  t.lines.forEach(l => items.push({ at: l.voice_on, html: `<span class="who ${l.speaker}">${WHO[l.speaker]}</span>${l.text}` }));
+  Object.entries(LABEL).forEach(([k, txt]) => { if (k in t.beats) items.push({ at: t.beats[k], html: `<span class="beat">${txt}</span>` }); });
+  t.cuts.forEach(c => items.push({ at: c.t, html: `<span class="cutl">cut ${c.id} (camera ${c.camera})</span>` }));
+  items.sort((x, y) => x.at - y.at);
+  items.forEach(it => {
+    const tr = document.createElement('tr');
+    tr.innerHTML = `<td class="t">${it.at.toFixed(2)}</td><td>${it.html}</td>`;
+    tr.dataset.at = it.at;
+    tr.querySelector('.t').onclick = () => { a.currentTime = Math.max(0, it.at + off - 0.3); a.play(); };
+    tbl.appendChild(tr); rows.push(tr);
+  });
+  draw();
+});
+function total() { return (T ? T.file.ends_at_t : 12.35) + off; }
+function draw() {
+  if (!T) return;
+  bar.querySelectorAll('.seg,.mk,.ct,.ctl').forEach(e => e.remove());
+  const len = total(), x = s => ((s + off) / len * 100) + '%';
+  T.lines.forEach(l => { const d = document.createElement('div'); d.className = 'seg'; d.style.background = COL[l.speaker]; d.style.left = x(l.voice_on); d.style.width = ((l.end - l.voice_on) / len * 100) + '%'; bar.appendChild(d); });
+  Object.keys(LABEL).forEach(k => { if (k in T.beats) { const d = document.createElement('div'); d.className = 'mk'; d.style.left = x(T.beats[k]); bar.appendChild(d); } });
+  T.cuts.forEach(c => { const d = document.createElement('div'); d.className = 'ct'; d.style.left = x(c.t); bar.appendChild(d);
+    const l = document.createElement('div'); l.className = 'ctl'; l.style.left = x(c.t); l.textContent = c.id.replace('S5-', ''); bar.appendChild(l); });
+}
+bar.onclick = e => { const r = bar.getBoundingClientRect(); a.currentTime = (e.clientX - r.left) / r.width * total(); };
+a.ontimeupdate = () => {
+  ph.style.left = (a.currentTime / total() * 100) + '%';
+  const s = a.currentTime - off;
+  clock.textContent = `player ${a.currentTime.toFixed(2)} s, scene 5 ${s.toFixed(2)} s`;
+  let cur = null; rows.forEach(r => { if (+r.dataset.at <= s) cur = r; r.classList.remove('on'); }); if (cur) cur.classList.add('on');
+};
+document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('#tabs button').forEach(x => x.classList.remove('on')); b.classList.add('on');
+  off = +(b.dataset.off || 0); jn.hidden = off < 1;
+  a.src = b.dataset.src; a.currentTime = 0; draw();
+});
+</script>
+</body>
+</html>

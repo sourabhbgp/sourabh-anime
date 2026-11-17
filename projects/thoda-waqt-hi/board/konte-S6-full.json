@@ -1,0 +1,93 @@
+{
+ "title": "Thoda Waqt",
+ "fps": 30,
+ "note": "Scene 6 (homecoming at dusk), planned with Scene 7 as one flowing sequence (about 20 s total, t = 0 at the Scene 5 > 6 dissolve centre). director67 plan 2026-11-17, FIXED by s67 after the plan QA (Sourabh approved): warm afterglow, one-drawing footwear beat, H2 30 to 35 degrees off H1, his exit toward the camera, casement window. 4 cuts S6-01 to S6-04, 0.0 to 9.2 s. One clock with Scene 7: his line 4.4 to 5.5, her off-screen line 6.3 to 8.0, smile swap 7.3, the short edit into the kitchen at 9.2. Rhymes: S6-01 = S1-07t's high wide (he knelt there; now he walks over the spot and through the gate, the camera pushes in with him); S6-02 answers S1-07a's feet in flip-flops. NO NARRATOR at the end (Sourabh 2026-11-17). Plan: S6-S7-PLAN.md. Cameras: S6-S7-CAMERAS.md. Light, wardrobe, ledger, face plan: DETAILS.md 'Scenes 6 and 7'. Refs that gate it: S0-mother-evening, S0-house-dusk, S0-entrance, S0-kitchen (new); S0-lead-jacket, S0-gate, S0-street (reused). Never mirror a drawing.",
+ "cuts": [
+  {
+   "id": "S6-01",
+   "scene": "Scene 6",
+   "secs": 2.5,
+   "shot": "High wide over the lane at dusk (Scene 1's S1-07t camera): he walks the last steps home over the spot where he knelt and through the gate",
+   "camera": "C10: EXACTLY S1-07t's camera and plate (high wide, about 5 m up, looking down about 65 degrees), registered to S1-07t (gate, pillars, wall, lamp, window, road on the same pixels within 1% of the width). Push 1.00 to 1.08 toward the gate (centre about 30%, 45%), about 3% a second: the answer to S1-07t's pull back.",
+   "action": "He is already in frame at the first picture, on the road just right of the gate (head about 42%, 54%), walking picture LEFT, upright, light quick steps, head up, arms loose. His step crosses the small puddle one step in front of the gate (the spot where he knelt): one ripple through the pink reflection. At the gate his LEFT hand pushes the gate leaf open without stopping (it swings inward); he steps through at 2.2.",
+   "dialogue": [],
+   "sound": "After-rain lane: drips from the eaves and gate bars, crows and mynas settling (early only); two light flip-flop taps on the road (no footstep bed), the gate latch and a short hinge creak at 2.0. Music: Simple Duet's lift continues from Scene 5 (sub-phrase end about t 1.4); the single forward edit at a phrase boundary so the final cadence lands at 19.0 (S6-S7-PLAN.md, Sound).",
+   "motion": "Join in: DISSOLVE 0.7 s from S5-04 (time and place), he is moving from the first frame. Walk (time-boxed; fallback: cut in at the gate): small-figure walk (AniSora small figure composited, or whole GIF drawings on twos) between S6-01a and S6-01b; gate leaf swing; puddle ripple (code); drips; porch lamp glow steady. Join out: soft cut 6 frames, CUT ON ACTION (his step through the gate becomes his step onto the threshold), the flip-flop slap 3 frames early.",
+   "panels": [
+    {
+     "img": "frames/S6-01a.png",
+     "note": "Edit of frames/S1-07t.png, same camera and framing, every landmark on the same pixels. Remove the kneeling boy completely (road restored where he was). Relight to the after-rain AFTERGLOW of S0-house-dusk: warm peach and rose sky with soft pink-lit clouds, deep blue only at the very top edge; porch lamp ON above the door; the road and pavement DRYING (matte, damp patches), only the small puddle one step in front of the gate still wet, mirroring the pink sky; a few wet fallen pink blossoms. The front window becomes the S0-house-dusk window: four tall wooden-framed glass casements, the middle two open, thin grille bars, the curtain gathered left, the kitchen behind lit warm. NO rain rings, no falling rain, no glossy wet sheet. The arched gate CLOSED. HIM small (about 16% of the frame height) walking on the road just right of the gate, head about (42%, 54%), mid-stride toward picture LEFT, upright, head up, light step, arms loose, white flip-flops, seen from above three-quarter; his front foot about to land in the small puddle in front of the gate. HIM: face refs/lead-s2-master.png + phase 2 face set, build brand/characters/lead/body.png (about 20, adult, average build, shoulders a bit broad); S0-lead-jacket outfit: washed mid-blue denim jacket OPEN, sleeves rolled once showing MUSTARD inner cuffs, NAVY ringer tee with mustard collar, black shorts; gold eye = his RIGHT eye = picture LEFT when he faces us; never mirrored."
+    },
+    {
+     "img": "frames/S6-01b.png",
+     "note": "Same plate as S6-01a (registered). HIM at the gate (head about 28%, 48%), LEFT hand flat on the gate leaf pushing it, the leaf swung inward about 40 degrees the way it stands open in Scene 1, his right foot stepping through onto the inner paving, body turned into the gate (three-quarter back to camera), head up. The puddle behind him rippled. Everything else identical to S6-01a."
+    }
+   ],
+   "note_override": "**OVERRIDE, Sourabh 2026-11-17 (latest; wins over the warm-light, casement and kitchen-window lines anywhere in these files): COPY THE ENVIRONMENT FROM SCENE 1.** Every outside frame is the Scene 1 frame's OWN PIXELS with only: the kneeling boy removed (S1-07t), the rain ripple rings removed (it has just stopped: the road stays WET with Scene 1's own reflections, the same blue night and warm porch lamp), and our people added. NO relight to peach, NO drying road, NO new sky, NO casements: Scene 1's window and the lit room behind it stay exactly. Built: S6-01a/b = S1-07t cleaned + him (he is about 28% of the frame height, the scale of the kneeling boy), S7-03x = S0-gate cleaned with the two of them seen inside its lit window (her head on his shoulder). Method: Codex edit, then ONLY the changed region pasted back (diff 0 elsewhere): `board/work/s67/`. Consequences: (1) S7-03's window-hole pull from the kitchen is dropped (Scene 1's window shows a room, not the K1 kitchen view): S7-03 = S7-03a (K1, her head on his shoulder) then a slow dissolve or soft cut to S7-03x and a slow pull back on X; (2) the outside seen through the front door in S6-02 and S6-03 is the same blue wet night with the warm porch lamp (not the peach afterglow of S0-entrance's doorway); (3) S0-house-dusk (approved earlier) is superseded for frames: Scene 1 wins. "
+  },
+  {
+   "id": "S6-02",
+   "scene": "Scene 6",
+   "secs": 1.5,
+   "shot": "Insert at the threshold, from inside, floor level: his flip-flops come off, one crooked right beside Mother's neat chappals",
+   "camera": "D1: just inside the open front door, lens about 25 cm above the floor, looking SOUTH out through the door, slightly down. Push 1.00 to 1.04.",
+   "action": "ONE drawing, continuous motion, no swap: his RIGHT foot, bare, steps onto the threshold; the right flip-flop already lies kicked off crooked on the mat beside Mother's neat chappals; the LEFT foot slips out of its flip-flop (in-betweens) and the feet step in out of frame top by 3.8.",
+   "dialogue": [],
+   "sound": "Two flip-flop slaps, the flick, bare feet on stone; the kitchen sizzle starts faint from picture right 4 frames before the next cut.",
+   "motion": "One drawing; the left foot slipping out and both feet stepping in are animated (GIF approach in-betweens on the plate), never a hard swap (Codex QA: no swap under 2 s). Join out: soft cut 8 frames on the step in.",
+   "panels": [
+    {
+     "img": "frames/S6-02.png",
+     "note": "From inside the house, camera low on the floor just behind the threshold looking SOUTH out through the open front door. The grey stone threshold across the lower middle; outside on the porch a coir doormat; the porch tiles damp at the edge; beyond, a slice of the peach-rose afterglow and the gate bars soft (S0-house-dusk). The porch lamp's warm light from above falls on the mat and his toes. His shins and feet in the middle (about 45%, 62%): the RIGHT foot BARE stepping onto the threshold, the LEFT foot still in its white flip-flop on the mat. His RIGHT white flip-flop lies kicked off CROOKED, half turned over, on the mat right beside Mother's pair of brown chappals, which stand neat, side by side, toes pointing out, at the mat's edge at picture RIGHT: crooked beside neat, both in the shot. Inside at picture LEFT the end of a low wooden shoe rack (looking south, the hall's east side is picture left). Pale cream floor tiles inside; black shorts' hem at the top edge at most. Nothing in the bottom 20% but floor."
+    }
+   ]
+  },
+  {
+   "id": "S6-03",
+   "scene": "Scene 6",
+   "secs": 2.6,
+   "shot": "Medium from the kitchen arch looking into the hall: he steps in from the dusk and calls toward the kitchen",
+   "camera": "H1: in the kitchen arch, 1.4 m up, looking WEST into the hall, level. Push 1.00 to 1.06.",
+   "action": "He steps in through the doorway on the left wall (picture LEFT), turns to the camera (the kitchen is behind the camera), RIGHT hand lifted palm up, and calls brightly. At 6.3 her voice starts off screen, from behind the camera at picture right; his head turns toward it (the cut lands on the turn).",
+   "dialogue": [
+    "HIM (BETA, Chinku), cheerful, light, called into the house (4.4 to 5.5): \"Mummy! Kahan ho?\" (script Hindi, word for word)",
+    "MOTHER (off screen, from 6.3, continues over S6-04)."
+   ],
+   "sound": "Bare feet on tile, the far kitchen sizzle and a ladle from picture right, the dusk outside through the open door behind him (drips, birds). Music ducked 15 dB under the line.",
+   "motion": "Lip flap on his line (one plate). His step-in settle in the first 0.3 s. Join out: soft cut 8 frames, cut on his head turning to her voice.",
+   "panels": [
+    {
+     "img": "frames/S6-03.png",
+     "note": "S0-entrance as the exact place (H1: from the kitchen arch looking WEST). HIM just inside the open front door, picture LEFT of centre, full figure to the knees, people about 45% of the frame height, head about (36%, 32%), barefoot, turned to the camera, body turned the same way as his head, RIGHT hand lifted palm up, calling: brows lifted a little, eyes bright, lids high, mouth open on 'Mummy', both mouth corners up, head forward a little. Looking west, the SOUTH wall is picture LEFT: the open doorway in it near the far end with the peach-rose afterglow through it (porch lamp glow, gate bars, a strip of the lane), the door leaf open against the far (west) wall, the shoe rack against the left wall this side of the door; behind him the hall's off-white west wall with a small framed painting of flowers (no text); the dim corridor opening on the north wall at picture RIGHT. His face and front lit WARM from the kitchen behind the camera; a peach dusk rim on his hair and shoulders from the door. Eyes dry. HIM: face refs/lead-s2-master.png + phase 2 face set, build brand/characters/lead/body.png (about 20, adult, average build, shoulders a bit broad); S0-lead-jacket outfit: washed mid-blue denim jacket OPEN, sleeves rolled once showing MUSTARD inner cuffs, NAVY ringer tee with mustard collar, black shorts; gold eye = his RIGHT eye = picture LEFT when he faces us; never mirrored."
+    }
+   ]
+  },
+  {
+   "id": "S6-04",
+   "scene": "Scene 6",
+   "secs": 2.6,
+   "shot": "MCU in the hall: her answer plays over his face; he grins, then goes to her",
+   "camera": "H2: 30 to 35 degrees SOUTH of H1 (against the hall's south wall a step in from the arch, beside the shoe rack), about 1.1 m from him, lens 1.25 m, looking west-north-west; MCU, 1.6x closer than H1. Push 1.00 to 1.06.",
+   "action": "He listens to her voice (eyes to picture right just past the lens), grins at the ever-same instruction with a tiny fond head shake; at 7.3 (inside a blink) the smile blooms; from 8.4 he turns and comes TOWARD the camera, passing it at picture RIGHT close to the lens (the kitchen is behind the camera), out by 9.1.",
+   "dialogue": [
+    "MOTHER (MUMMY, Kahani), off screen picture right, one room away, busy and warm, a smile in it (6.3 to 8.0): \"Yahan hoon, pehle haath dho le.\" (script Hindi, word for word)"
+   ],
+   "sound": "A ladle tap on the kadhai just before 'pehle'; the sizzle; her voice placed right with a little kitchen reverb. His small amused breath-laugh through the nose at about 8.1 (BETA, Chinku, non-verbal).",
+   "motion": "Feature swap a > b (eyes, brows, mouth only, head locked) inside a blink at 7.3. b > c is an ANIMATED turn and step (GIF approach in-betweens, c = the end key), not a hard swap. Join out: soft cut 8 frames, the short edit into the kitchen (time skipped: he washed his hands); the kitchen sound jumps from far to close.",
+   "panels": [
+    {
+     "img": "frames/S6-04a.png",
+     "note": "H2 view of the S0-entrance hall (same hall, same light), 30 to 35 degrees round from S6-03's camera, from the hall's south wall near the arch looking west-north-west: HIM waist up, head about (44%, 34%), head and body turned toward picture right, eyes just past the lens to picture right (toward her voice), a smile starting: brows relaxed, mouth closed, both corners lifting. Behind him the hall's west wall and the north-west corner, the dim corridor opening at picture right behind his shoulder, the open door's edge with the peach afterglow at the far LEFT edge, soft. Warm kitchen light on his face from picture right; a peach rim from the door at the left. Eyes dry. HIM: face refs/lead-s2-master.png + phase 2 face set, build brand/characters/lead/body.png (about 20, adult, average build, shoulders a bit broad); S0-lead-jacket outfit: washed mid-blue denim jacket OPEN, sleeves rolled once showing MUSTARD inner cuffs, NAVY ringer tee with mustard collar, black shorts; gold eye = his RIGHT eye = picture LEFT when he faces us; never mirrored."
+    },
+    {
+     "img": "frames/S6-04b.png",
+     "note": "FEATURES ONLY on the S6-04a base (head, hair, body locked): real smile with eye crinkle: lower lids pushed up, cheeks lifted, lips parted showing a little of the upper teeth; NOT a laugh, brows relaxed."
+    },
+    {
+     "img": "frames/S6-04c.png",
+     "note": "Same set and light (H2): the END KEY of his turn: body turned to picture right and toward the camera, first step taken, head leading, the smile kept, his shoulder about to pass the lens at picture RIGHT (head about 72%, 34%, bigger than in a)."
+    }
+   ]
+  }
+ ]
+}

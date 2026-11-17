@@ -1,0 +1,272 @@
+{
+ "scene": "Thoda Waqt S5 (the same tea stall months later, just after rain; he starts the talk)",
+ "clock": "S5 t: 0 = centre of the Scene 4 > S5-01 dissolve (= S4 t 7.25); 12.0 = centre of the S5-04 > Scene 6 dissolve; picture 30 fps",
+ "file": {
+  "name": "S5-FINAL-music.wav",
+  "starts_at_t": -0.35,
+  "ends_at_t": 12.35,
+  "length": 12.7,
+  "file_time": "t + 0.35"
+ },
+ "sample_rate": 48000,
+ "master_gain_db": 11.42,
+ "scene_end": 12.0,
+ "join_in": {
+  "dissolve": [
+   -0.35,
+   0.35
+  ],
+  "from": "Scene 4 (S4-01e, the bloom window)",
+  "audio": "S4-v3-FINAL-music.wav to S4 t 6.90 (its file time 7.25), then this file from its start; 0.2 s equal-gain crossfade (identical signal under it: this file's first 0.7 s carry Scene 4's stems-v3 sample-exact)"
+ },
+ "join_out": {
+  "dissolve": [
+   11.65,
+   12.35
+  ],
+  "to": "Scene 6 (he goes home)",
+  "audio": "the music keeps playing (no stop): at t 12.0 the source is 152.82 s at -17 vs speech; its sub-phrase ends about source 154 (t 13.2); Scene 6 continues source = t6 + 152.82"
+ },
+ "cuts": [
+  {
+   "id": "S5-01",
+   "camera": "W",
+   "t": 0.0,
+   "join": "dissolve 0.7"
+  },
+  {
+   "id": "S5-02",
+   "camera": "T",
+   "t": 2.4,
+   "join": "soft cut 8 frames"
+  },
+  {
+   "id": "S5-03",
+   "camera": "O",
+   "t": 5.6,
+   "join": "soft cut 8 frames"
+  },
+  {
+   "id": "S5-04",
+   "camera": "F",
+   "t": 10.0,
+   "join": "soft cut 8 frames"
+  }
+ ],
+ "beats": {
+  "turn_starts": 2.05,
+  "his_line_first_syllable": 2.3,
+  "blink_after_line": 4.7,
+  "a_reply_starts": 5.0,
+  "funny_turn": 6.8,
+  "b_small_laugh": 6.9,
+  "smile_swap": 7.0,
+  "music_full_entry": 7.6,
+  "a_punch_line": 9.5,
+  "laugh_burst": 9.87,
+  "scene_end": 12.0,
+  "koel": 0.8,
+  "wet_road_pass_peak": 0.95,
+  "glass_set_down": 1.45,
+  "glass_touch_s5_04": 11.15
+ },
+ "lines": [
+  {
+   "id": "01-him",
+   "speaker": "BETA",
+   "take": "takes/him-2.mp3 0.00-2.05",
+   "text": "Aur suna, tera kya chal raha hai?",
+   "voice_on": 2.3,
+   "end": 4.16,
+   "pan": -0.15,
+   "level_db": 0
+  },
+  {
+   "id": "02-friendA",
+   "speaker": "FRIEND_A",
+   "take": "takes/reply-2.mp3 + reply-1.mp3 (edited, A_SEGS)",
+   "text": "(background) Kuch khaas nahi yaar... pehle hi din boss ki kursi pe baith gaya! Wo bola... bhai, ek chai la de!",
+   "voice_on": 5.0,
+   "end": 10.12,
+   "segments": [
+    {
+     "take": "reply-2.mp3",
+     "file": [
+      0.04,
+      1.1
+     ],
+     "at": 4.96
+    },
+    {
+     "take": "reply-1.mp3",
+     "file": [
+      5.86,
+      7.8
+     ],
+     "at": 6.16
+    },
+    {
+     "take": "reply-1.mp3",
+     "file": [
+      7.93,
+      8.8
+     ],
+     "at": 8.12
+    },
+    {
+     "take": "reply-1.mp3",
+     "file": [
+      9.04,
+      10.3
+     ],
+     "at": 8.92
+    }
+   ],
+   "pan": "0.30 (S5-02) > 0.38 off axis (S5-03) > 0.10 (S5-04)",
+   "level_db": -8.0
+  },
+  {
+   "id": "03-b-chuckle",
+   "speaker": "FRIEND_B",
+   "take": "takes/bchuckle2-1.mp3 0.20-0.82",
+   "text": "(laugh)",
+   "voice_on": 6.9,
+   "end": 7.45,
+   "pan": 0.6,
+   "level_db": -15.0
+  },
+  {
+   "id": "04-b-laugh",
+   "speaker": "FRIEND_B",
+   "take": "takes/blaugh-2.mp3 0.18-2.75",
+   "text": "(laugh)",
+   "voice_on": 9.87,
+   "end": 12.4,
+   "pan": 0.45,
+   "level_db": -6.0
+  },
+  {
+   "id": "05-a-laugh",
+   "speaker": "FRIEND_A",
+   "take": "takes/alaugh2-1.mp3 0.52-1.12",
+   "text": "(laugh)",
+   "voice_on": 10.12,
+   "end": 10.66,
+   "pan": 0.1,
+   "level_db": -9.0
+  },
+  {
+   "id": "06-him-laugh",
+   "speaker": "BETA",
+   "take": "takes/hislaugh2-2.mp3 0.24-0.62",
+   "text": "(laugh)",
+   "voice_on": 10.02,
+   "end": 10.36,
+   "pan": -0.4,
+   "level_db": -12.0
+  }
+ ],
+ "music": {
+  "track": "Simple Duet, Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "file": "../music-cands-film/p2-simple-duet.mp3",
+  "track_gain_db": -0.5,
+  "source": "t + 140.82 (the lift)",
+  "full_entry": {
+   "source": 148.42,
+   "t": 7.6
+  },
+  "env_db_vs_speech": [
+   [
+    -0.35,
+    -70.0
+   ],
+   [
+    0.0,
+    -34.0
+   ],
+   [
+    0.6,
+    -20.0
+   ],
+   [
+    1.3,
+    -14.0
+   ],
+   [
+    2.1,
+    -14.0
+   ],
+   [
+    2.25,
+    -15.0
+   ],
+   [
+    4.2,
+    -15.0
+   ],
+   [
+    4.6,
+    -14.0
+   ],
+   [
+    7.0,
+    -14.0
+   ],
+   [
+    7.55,
+    -16.0
+   ],
+   [
+    8.4,
+    -16.0
+   ],
+   [
+    9.3,
+    -19.0
+   ],
+   [
+    9.8,
+    -22.0
+   ],
+   [
+    10.9,
+    -22.0
+   ],
+   [
+    12.0,
+    -17.0
+   ],
+   [
+    12.35,
+    -17.0
+   ]
+  ],
+  "carve_1_4k_db": -2.5,
+  "scene4_music": "Scene 4's M3 (source t + 42.69) in its own dip, out by t 0.03 (before its 42.75 phrase)",
+  "for_scene_6": "continue source = t + 140.82 at -17 (no stop); 'the ending' (3:03) stays for Scene 7"
+ },
+ "stall_continued": {
+  "street": {
+   "file": "audio/S3/sfx/src/fs-689356_1661766.mp3",
+   "file_time_at_t": "116.475 + t",
+   "fit_db": -27.0
+  },
+  "kettle_end": {
+   "file": "audio/S3/sfx/src/fs-627045_5843132.mp3",
+   "file_time_at_t": "124.475 + t",
+   "fit_db": -22.06,
+   "out": [
+    1.6,
+    3.4
+   ]
+  },
+  "kettle_steady": {
+   "file": "audio/S3/sfx/src/fs-627045_5843132.mp3",
+   "file_time_at_t": "96.0 + (t - 1.6)",
+   "in": [
+    1.6,
+    3.4
+   ]
+  }
+ }
+}

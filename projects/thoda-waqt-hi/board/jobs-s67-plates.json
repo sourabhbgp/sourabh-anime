@@ -1,0 +1,26 @@
+{
+ "jobs": [
+  {
+   "id": "S6-01-plate",
+   "aspect": "9:16",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S1-07t.png",
+    "projects/thoda-waqt-hi/board/frames/S0-kitchen.png",
+    "projects/thoda-waqt-hi/board/frames/S0-house-dusk.png"
+   ],
+   "out": "projects/thoda-waqt-hi/board/work/s67/S6-01-plate.png",
+   "prompt": "EDIT image 1 (Scene 1's approved high wide over the lane at night in the rain, a boy kneeling in front of the gate). Image 2 is the kitchen behind the front window; image 3 shows the same house's new window and the warm evening light (reference only for the window and the light; do NOT copy its camera or house shape). REMOVE the kneeling boy completely: the paving and road restored where he was, with the one small puddle in his place. RELIGHT the whole picture to a dry, warm after-rain EVENING: about 6:10 pm just after a rain shower has STOPPED, the sunset AFTERGLOW: the sky warm PEACH and ROSE with soft pink-lit clouds, deep blue only along the very top edge; NO rain falling, no rain streaks, no rain rings, no splashes anywhere; the road and pavement DRYING: matte grey with darker damp patches near the kerb and the wall foot, NOT a glossy wet mirror; the warm lamp reflections on the road gone except inside the one puddle; ONLY ONE small puddle still wet, on the paving one step in front of the gate (exactly where the boy knelt), mirror-like, holding the pink sky and the porch lamp's tiny warm dot; a few wet fallen pink blossoms on the road and pavement (the fallen yellow leaves may stay, fewer). The porch lamp ON (warm). Far streetlights small and just on. THE ONE CHANGE TO THE HOUSE: the big front window keeps its opening and wooden frame, but becomes four tall wooden-framed glass casements: the middle two stand OPEN, swung OUTWARD and folded back against the wall, the outer two closed, thin vertical black grille bars just inside, the sheer curtain gathered to the left, and through the opening the warm-lit KITCHEN of the reference picture (the back counter with the stove and a wisp of steam, the small lavender-blue back window, the shelf of steel tins, the warm hanging bulb); nobody inside. KEEP EVERYTHING ELSE EXACTLY on the same pixels: the camera and framing, the house, the door, the porch roof and lamp, the creeper, the potted plants, the gate and its pillars, the compound wall, the paving, the road, the trees, the neighbours and the lane; the same style (rich illustrated anime, clean ink outlines, natural colours, nothing photo-real). No person anywhere, no vehicle, no text. Never mirror."
+  },
+  {
+   "id": "X-plate",
+   "aspect": "9:16",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S0-gate.png",
+    "projects/thoda-waqt-hi/board/frames/S0-kitchen.png",
+    "projects/thoda-waqt-hi/board/frames/S0-house-dusk.png"
+   ],
+   "out": "projects/thoda-waqt-hi/board/work/s67/X-plate.png",
+   "prompt": "EDIT image 1 (Scene 1's approved eye-level view of our house and the lane at night in the rain). Image 2 is the kitchen behind the front window; image 3 shows the same house's new window and the warm evening light (reference only for the window and the light; do NOT copy its camera or house shape). RELIGHT the whole picture to a dry, warm after-rain EVENING: about 6:10 pm just after a rain shower has STOPPED, the sunset AFTERGLOW: the sky warm PEACH and ROSE with soft pink-lit clouds, deep blue only along the very top edge; NO rain falling, no rain streaks, no rain rings, no splashes anywhere; the road and pavement DRYING: matte grey with darker damp patches near the kerb and the wall foot, NOT a glossy wet mirror; the warm lamp reflections on the road gone except inside the one puddle; ONLY ONE small puddle still wet, on the paving one step in front of the gate (exactly where the boy knelt), mirror-like, holding the pink sky and the porch lamp's tiny warm dot; a few wet fallen pink blossoms on the road and pavement (the fallen yellow leaves may stay, fewer). The porch lamp ON (warm). Far streetlights small and just on. THE ONE CHANGE TO THE HOUSE: the big front window keeps its opening and wooden frame, but becomes four tall wooden-framed glass casements: the middle two stand OPEN, swung OUTWARD and folded back against the wall, the outer two closed, thin vertical black grille bars just inside, the sheer curtain gathered to the left, and through the opening the warm-lit KITCHEN of the reference picture (the back counter with the stove and a wisp of steam, the small lavender-blue back window, the shelf of steel tins, the warm hanging bulb); nobody inside. KEEP EVERYTHING ELSE EXACTLY on the same pixels: the camera and framing, the house, the door, the porch roof and lamp, the creeper, the potted plants, the gate and its pillars, the compound wall, the paving, the road, the trees, the neighbours and the lane; the same style (rich illustrated anime, clean ink outlines, natural colours, nothing photo-real). No person anywhere, no vehicle, no text. Never mirror."
+  }
+ ]
+}

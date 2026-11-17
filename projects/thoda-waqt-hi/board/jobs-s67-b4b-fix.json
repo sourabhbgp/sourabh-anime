@@ -1,0 +1,16 @@
+{
+ "board": "projects/thoda-waqt-hi/board",
+ "jobs": [
+  {
+   "id": "S6-01b",
+   "aspect": "9:16",
+   "refs": [
+    "projects/thoda-waqt-hi/board/work/s67/S6-01b-v1.png",
+    "projects/thoda-waqt-hi/board/frames/S6-01a.png"
+   ],
+   "out": "projects/thoda-waqt-hi/board/frames/S6-01b.png",
+   "note": "S6-01b v2 (s67 self-check): v1 left a stray gate stub at the left pillar and his hand in the air; now ONE leaf swung inward on the right pillar, his right hand flat on it",
+   "prompt": "EDIT image 1. Keep the camera, framing and everything else EXACTLY (the house, lamp, window, wall, road, the puddle, the young man's place, size, clothes and walking legs). Image 2 shows the same gate CLOSED: it is ONE single arched iron leaf filling the opening between the two pillars. Fix the gate and his hand only: the ONE leaf stands swung open INWARD into the front yard about 40 degrees, hinged on the RIGHT pillar (the pillar with the flower pot nearer the window), its arched top intact; between the LEFT pillar and the open leaf there is now an EMPTY opening showing the inner paving and the steps to the front door: remove the narrow iron piece standing at the left pillar. He steps through that opening, his RIGHT hand (the hand nearer the leaf) resting flat on the open leaf's edge, pushing it; his left arm swinging loosely at his side. Each hand complete. No other change. Never mirror."
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Thoda Waqt",
+  "fps": 24,
+  "note": "Scene 4 (the window time-lapse, about 6 s, 24 fps). One cut, five light states of ONE plate (the S3-09 camera), revised 2026-11-17 after the plan QA: no sleeper, no dips, one NIGHT base from S3-09, the bloom in the morning sun. Plan and timing: S4-PLAN.md; light and set per state: DETAILS.md 'Scene 4'. Gated by the refs S0-window-night and S0-window-bloom (konte.json S0-REF). Frame slots are added to konte.json per batch, after the refs are approved.",
+  "cuts": [
+    {
+      "id": "S4-01",
+      "scene": "Scene 4",
+      "secs": 6.0,
+      "shot": "The window time-lapse: the S3-09 camera, locked, light cycling day > afternoon > dusk > night > morning (tree in pink bloom) > night again; text 'Kuch mahine baad' on the morning.",
+      "camera": "The S3-09 camera (desk corner, a little above the desk, looking across to the bed and the window). Locked composition; one slow push 1.00 to 1.06 toward the window centre (48%, 36%) over 6 s (about 1%/s), eased only under the in- and out-dissolves. No other camera move.",
+      "action": "No person, no incident. The room is empty in every state, dry glass, the bed made. From the morning on, the tree outside is in pink bloom: months have passed.",
+      "dialogue": [],
+      "sound": "Simple Duet continues from source 0:35.44 (no jump), -16 vs speech; its own dip under the morning, the text and the last night. One continuous room bed. Four or five overlapping sounds through the window: day birds + far traffic (thinning into dusk); one far temple bell at about 2.0 carrying dusk into night; crickets from about 2.5 to the end; one koel at about 3.6 on the bloom; the Scene 5 stall bed leading the out-dissolve by 2 to 4 frames. No dog, no car. Free sources only. Detail: S4-PLAN.md 'Sound'.",
+      "motion": "Timing table in S4-PLAN.md (t=0 = centre of the in-dissolve, 24 fps). In: DISSOLVE 0.7 s from S3-12 (S3-12's camera keeps easing through the overlap). DAY a 0.35-1.05 (clouds in the glass mask if real sky shows, else a gentle sway of the distant tree); AFTERNOON 1.05-1.65 on a + warm grade + the code sun patch per surface (sheet, pillow, right wall); to DUSK b 1.50-1.85; DUSK 1.85-2.35 (streetlight on at 2.20, one 3-frame flicker); to NIGHT c 2.35-2.65; NIGHT 2.65-3.15; to MORNING d 3.15-3.45; MORNING 3.45-4.45 (warming grade); to NIGHT 2 e 4.45-4.75; NIGHT 2 4.75-5.65 (sky deepening); out: DISSOLVE 0.7 s centred on 6.0 into Scene 5. Text 'Kuch mahine baad' (Baloo 2 700, about 64 px, about 60% down) in 3.50-3.80, full to 5.65, out 5.65-6.05. Pixel lock: one glass mask (panes only, grille and curtain excluded) for every outside change; states registered to the base; never outlines multiplied over a relight; never a part warp.",
+      "panels": [
+        {
+          "img": "frames/S4-01a.png",
+          "note": "DAY (about 11 am). ONE relight of the approved frames/S0-window-night.png (prepared in anim/S4/work/day.png). Soft bright even daylight, no direct sun, natural colours; the SAME green tree in daylight, clear blue sky with a few small white clouds in the gaps; streetlight OFF. Same camera and framing as S0-window-night (= S3-09), registered to it: every edge within 2 px. Room empty, bed made, desk lamp OFF. Style: Scenes 1 to 3 (rich illustrated anime, ink outline, natural colours). 9:16, 941x1672."
+        },
+        {
+          "img": "frames/S4-01b.png",
+          "note": "DUSK (about 6:45 pm). ONE relight of the approved frames/S0-window-night.png (prepared in anim/S4/work/dusk.png). Orange low sky, violet-pink, blue at the top, through the same green leaves now dark with warm rims; the room dim, cool violet-grey, a faint warm glow on the ceiling near the window; streetlight OFF (it comes on by code). Same camera and framing as S0-window-night (= S3-09), registered to it: every edge within 2 px. Room empty, bed made, desk lamp OFF. Style: Scenes 1 to 3 (rich illustrated anime, ink outline, natural colours). 9:16, 941x1672."
+        },
+        {
+          "img": "frames/S4-01c.png",
+          "note": "NIGHT (about 1 am). A BYTE COPY of the approved frames/S0-window-night.png: no redraw, no edit."
+        },
+        {
+          "img": "frames/S4-01d.png",
+          "note": "MORNING (about 7 am), months later. A BYTE COPY of the approved frames/S0-window-bloom.png: no redraw, no edit. The tree in full pink bloom in the first warm sun; the text lands here."
+        },
+        {
+          "img": "frames/S4-01e.png",
+          "note": "NIGHT 2 (about 8 pm), months later. frames/S0-window-night.png with ONLY the glass mask changed (anim/S4/work/glass-mask.png): the bloom tree of S0-window-bloom (same branches, pink trumpet flowers) in night colours, blossoms dark rose and leaves near-black under the cool streetlight, the sky deep blue a touch lighter than S4-01c. Grille, frame, curtain and the whole room are S0-window-night's own pixels. The last frame of Scene 4. 9:16, 941x1672."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+ "defaults": {
+  "aspect": "1:1"
+ },
+ "jobs": [
+  {
+   "id": "S5-03a-him-half",
+   "out": "projects/thoda-waqt-hi/anim/S5/faces/raw/S5-03a-him-half.png",
+   "prompt": "Edit this exact picture. Keep EVERYTHING identical, pixel for pixel: the same framing and size, the same head position and angle, the same hair and every hair strand (including the strands that cross in front of the eyes), the eyebrows exactly as they are, the nose, the mouth exactly as it is, the skin colour and every skin line, the light and shadows, the background, the same anime cel style with clean ink outlines, do not simplify, do not move, resize or redraw anything. ONLY the upper eyelids of BOTH eyes change: a calm natural blink, not sleepy, not squinting, not squeezed, no new wrinkles. Warm golden late-afternoon light after rain. He has a small soft closed-mouth smile, keep it exactly. Both eyes HALF closed: each upper lid lowered about halfway, covering the top half of the iris; the lower half of each iris still shows in the SAME place and with the SAME colours as the original (the eye on the picture-left is golden yellow, the eye on the picture-right is brown), looking the same direction as the original; the dark upper lashes on the lowered lid edge, a soft lid crease above. Eyes dry, no tears, no wet streaks or shine on the cheeks. No text, no labels.",
+   "refs": [
+    "projects/thoda-waqt-hi/anim/S5/faces/crops/S5-03a-him-face-1024.png"
+   ]
+  },
+  {
+   "id": "S5-03a-him-closed",
+   "out": "projects/thoda-waqt-hi/anim/S5/faces/raw/S5-03a-him-closed.png",
+   "prompt": "Edit this exact picture. Keep EVERYTHING identical, pixel for pixel: the same framing and size, the same head position and angle, the same hair and every hair strand (including the strands that cross in front of the eyes), the eyebrows exactly as they are, the nose, the mouth exactly as it is, the skin colour and every skin line, the light and shadows, the background, the same anime cel style with clean ink outlines, do not simplify, do not move, resize or redraw anything. ONLY the upper eyelids of BOTH eyes change: a calm natural blink, not sleepy, not squinting, not squeezed, no new wrinkles. Warm golden late-afternoon light after rain. He has a small soft closed-mouth smile, keep it exactly. Both eyes fully CLOSED: each upper lid comes all the way down, a clean dark lash line curving gently downward where the eye was, the lashes along it, a soft lid crease above, smooth skin-coloured lids in the same light and shading as the skin around them; no iris and no eye white visible. The closed lash lines sit at the height of the bottom of the open eyes (the lower lid line), the same width as the eyes. Eyes dry, no tears, no wet streaks or shine on the cheeks. No text, no labels.",
+   "refs": [
+    "projects/thoda-waqt-hi/anim/S5/faces/crops/S5-03a-him-face-1024.png"
+   ]
+  },
+  {
+   "id": "S5-03b-him-half",
+   "out": "projects/thoda-waqt-hi/anim/S5/faces/raw/S5-03b-him-half.png",
+   "prompt": "Edit this exact picture. Keep EVERYTHING identical, pixel for pixel: the same framing and size, the same head position and angle, the same hair and every hair strand (including the strands that cross in front of the eyes), the eyebrows exactly as they are, the nose, the mouth exactly as it is, the skin colour and every skin line, the light and shadows, the background, the same anime cel style with clean ink outlines, do not simplify, do not move, resize or redraw anything. ONLY the upper eyelids of BOTH eyes change: a calm natural blink, not sleepy, not squinting, not squeezed, no new wrinkles. Warm golden late-afternoon light after rain. He has a real open smile showing the upper teeth and smile lines under the eyes, keep the mouth, cheeks and the lines under the eyes exactly as they are. Both eyes HALF closed: each upper lid lowered about halfway, covering the top half of the iris; the lower half of each iris still shows in the SAME place and with the SAME colours as the original (the eye on the picture-left is golden yellow, the eye on the picture-right is brown), looking the same direction as the original; the dark upper lashes on the lowered lid edge, a soft lid crease above. Eyes dry, no tears, no wet streaks or shine on the cheeks. No text, no labels.",
+   "refs": [
+    "projects/thoda-waqt-hi/anim/S5/faces/crops/S5-03b-him-face-1024.png"
+   ]
+  },
+  {
+   "id": "S5-03b-him-closed",
+   "out": "projects/thoda-waqt-hi/anim/S5/faces/raw/S5-03b-him-closed.png",
+   "prompt": "Edit this exact picture. Keep EVERYTHING identical, pixel for pixel: the same framing and size, the same head position and angle, the same hair and every hair strand (including the strands that cross in front of the eyes), the eyebrows exactly as they are, the nose, the mouth exactly as it is, the skin colour and every skin line, the light and shadows, the background, the same anime cel style with clean ink outlines, do not simplify, do not move, resize or redraw anything. ONLY the upper eyelids of BOTH eyes change: a calm natural blink, not sleepy, not squinting, not squeezed, no new wrinkles. Warm golden late-afternoon light after rain. He has a real open smile showing the upper teeth and smile lines under the eyes, keep the mouth, cheeks and the lines under the eyes exactly as they are. Both eyes fully CLOSED: each upper lid comes all the way down, a clean dark lash line curving gently downward where the eye was, the lashes along it, a soft lid crease above, smooth skin-coloured lids in the same light and shading as the skin around them; no iris and no eye white visible. The closed lash lines sit at the height of the bottom of the open eyes (the lower lid line), the same width as the eyes. Eyes dry, no tears, no wet streaks or shine on the cheeks. No text, no labels.",
+   "refs": [
+    "projects/thoda-waqt-hi/anim/S5/faces/crops/S5-03b-him-face-1024.png"
+   ]
+  }
+ ]
+}
