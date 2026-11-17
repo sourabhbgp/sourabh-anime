@@ -1,0 +1,73 @@
+<!doctype html><html><head><meta charset="utf-8"><title>QA fixes S1-S5</title>
+<style>body{background:#111;color:#eee;font:15px system-ui;margin:16px}figure{margin:0 0 28px}img{max-width:100%;border:1px solid #333}h2{border-bottom:1px solid #444}figcaption{margin:6px 0}</style></head>
+<body><h1>QA fixes: before / after (Scenes 1 to 5)</h1>
+<p>Each worker keeps its own section between its markers.</p>
+<!-- qa1 start -->
+<section id="qa1"><h2>qa1: Scene 1 (S1 v11 to v12)</h2>
+<p>Top row v11, bottom row v12. Codex art changes are shown first as plate before/after.</p>
+<figure><figcaption><b>B7</b>  hands flat (Codex, hands only): plate before / after</figcaption><img src="../S1/qafix12/sheets/S1-07t-before-after.jpg"></figure>
+<figure><figcaption><b>S6</b>  fist in 06a (Codex, hand only): plate before / after</figcaption><img src="../S1/qafix12/sheets/S1-06af-before-after.jpg"></figure>
+<figure><figcaption><b>S6</b>  fist loosening (Codex): plate before / after</figcaption><img src="../S1/qafix12/sheets/S1-06ah-before-after.jpg"></figure>
+<figure><figcaption><b>N1</b>  half-curled grip (Codex): plate before / after</figcaption><img src="../S1/qafix12/sheets/S1-08gh-before-after.jpg"></figure>
+<figure><figcaption><b>S4</b>  his feet kept in jb (Codex): plate before / after</figcaption><img src="../S1/qafix12/sheets/S1-05jb-before-after.jpg"></figure>
+<figure><figcaption><b>S3</b>  road outpainted on the right (Codex): plate before / after</figcaption><img src="../S1/qafix12/sheets/S1-05ta-before-after.jpg"></figure>
+<figure><figcaption><b>S1</b> shot 2 > 3: hard cut at 3.875 (no small head inside the big face)</figcaption><img src="../S1/qafix12/pairs/S1.jpg"></figure>
+<figure><figcaption><b>S2</b> shot 7 brows: hard swap at 14.667 (no doubled brow)</figcaption><img src="../S1/qafix12/pairs/S2.jpg"></figure>
+<figure><figcaption><b>S3</b> shot 8: camera 20% right on the outpainted plate, umbrella inside x 940</figcaption><img src="../S1/qafix12/pairs/S3.jpg"></figure>
+<figure><figcaption><b>S4</b> shot 9: his feet stay beside her boot</figcaption><img src="../S1/qafix12/pairs/S4.jpg"></figure>
+<figure><figcaption><b>S5</b> shot 10: hand closes as a hard swap at 21.333 (no ghost fingers)</figcaption><img src="../S1/qafix12/pairs/S5.jpg"></figure>
+<figure><figcaption><b>S6</b> shot 11: the fist carries over and loosens as his eyes drop</figcaption><img src="../S1/qafix12/pairs/S6.jpg"></figure>
+<figure><figcaption><b>S7</b> shot 11 > 12: hard cut at 23.583 (no double head)</figcaption><img src="../S1/qafix12/pairs/S7.jpg"></figure>
+<figure><figcaption><b>B7</b> shot 13: hands flat on the thighs (as in the close-up)</figcaption><img src="../S1/qafix12/pairs/B7.jpg"></figure>
+<figure><figcaption><b>S8</b> shot 14: the tear on his hand is clear water</figcaption><img src="../S1/qafix12/pairs/S8.jpg"></figure>
+<figure><figcaption><b>N1</b> shot 14: one half-curled grip (30.667, 2 fr) before the fists</figcaption><img src="../S1/qafix12/pairs/N1.jpg"></figure>
+<p><b>A2</b> girl line 1 +3 dB (0.35-2.4: -19.3 to -16.6 LUFS), <b>A5</b> rain -2 dB shelf above 8 kHz: audio/S1/mix_s1_v12.py; null test exact outside 0-3 s. <b>N2</b>: S2 side, note JOIN/QAFIX-N2-NOTE-qa1-to-qa23.md.</p></section>
+<!-- qa1 end -->
+<!-- qa23 start -->
+<section id="qa23"><h2>qa23: Scenes 2 and 3</h2>
+<figure><figcaption><b>S9</b> Scene 2 shot 3 starts wider, eyes clear of the right buttons</figcaption><img loading="lazy" src="work/qa23/ba/S9-eyes-start-strip.jpg"></figure>
+<figure><figcaption><b>S10</b> Scene 2 hard cut on the bed creak (no big face over the two-shot)</figcaption><img loading="lazy" src="work/qa23/ba/S10-hard-cut-strip.jpg"></figure>
+<figure><figcaption><b>S11</b> Scene 2 one in-between before the lean (hands no longer jump)</figcaption><img loading="lazy" src="work/qa23/ba/S11-inbetween-strip.jpg"></figure>
+<figure><figcaption><b>N2</b> Scene 2 zooms out from the match cut's first frame</figcaption><img loading="lazy" src="work/qa23/ba/N2-match-cut-strip.jpg"></figure>
+<figure><figcaption><b>N3</b> His eyes and brows in S2-14a (Codex, features only)</figcaption><img loading="lazy" src="work/qa23/ba/N3-S2-14a-face.jpg"></figure>
+<figure><figcaption><b>N3</b> His eyes and brows in S2-14b</figcaption><img loading="lazy" src="work/qa23/ba/N3-S2-14b-face.jpg"></figure>
+<figure><figcaption><b>N3</b> His eyes and brows in S2-16a</figcaption><img loading="lazy" src="work/qa23/ba/N3-S2-16a-face.jpg"></figure>
+<figure><figcaption><b>S12</b> S3-01b: palm flat on the grille upright (Codex, hand only)</figcaption><img loading="lazy" src="work/qa23/ba/S12-S3-01b-hand.jpg"></figure>
+<figure><figcaption><b>S12 S13</b> Scene 3 shots 2 to 3: new hand, shot 3 re-cropped</figcaption><img loading="lazy" src="work/qa23/ba/S12-S13-shot2-3-strip.jpg"></figure>
+<figure><figcaption><b>S15</b> Thali settles onto the desk on the clink</figcaption><img loading="lazy" src="work/qa23/ba/S15-settle-strip.jpg"></figure>
+<figure><figcaption><b>S14</b> Her arms and sari slide out right</figcaption><img loading="lazy" src="work/qa23/ba/S14-slide-strip.jpg"></figure>
+<figure><figcaption><b>S16</b> Shot 7: phone and glow higher</figcaption><img loading="lazy" src="work/qa23/ba/S16-phone-strip.jpg"></figure>
+<figure><figcaption><b>S17</b> Friend A laughs with open eyes (Codex, eyes only)</figcaption><img loading="lazy" src="work/qa23/ba/S17-S3-08a-A-eyes.jpg"></figure>
+<figure><figcaption><b>N5</b> His small smile reaches the eyes (S3-08b)</figcaption><img loading="lazy" src="work/qa23/ba/N5-S3-08b-smile.jpg"></figure>
+<figure><figcaption><b>N5</b> 07c > 08 dissolve 0.5 s</figcaption><img loading="lazy" src="work/qa23/ba/N5-dissolve-07c-08-strip.jpg"></figure>
+<figure><figcaption><b>B9</b> S3-11 quilt grey-white (Codex)</figcaption><img loading="lazy" src="work/qa23/ba/B9-S3-11-quilt.jpg"></figure>
+<figure><figcaption><b>B9</b> S3-10 quilt grey-white (Codex, quilt only)</figcaption><img loading="lazy" src="work/qa23/ba/B9-S3-10-quilt.jpg"></figure>
+<figure><figcaption><b>B9 N5</b> Scene 3 S3-10 in the film: quilt and bigger tear</figcaption><img loading="lazy" src="work/qa23/ba/B9-S3-10-strip.jpg"></figure>
+<figure><figcaption><b>S18</b> S3-11 fist tightens: start, ib1, mid, tight</figcaption><img loading="lazy" src="work/qa23/ba/S18-S3-11-fist.jpg"></figure>
+<figure><figcaption><b>S18</b> S3-11 in the film</figcaption><img loading="lazy" src="work/qa23/ba/S18-fist-strip.jpg"></figure>
+</section>
+<!-- qa23 end -->
+<!-- qa45 start -->
+<section id="qa45"><h2>qa45: Scenes 4 and 5 (S4 v5, S5 v6)</h2>
+<figure><figcaption><b>S19 N6</b> S4 title v4 (top) vs v5 (bottom): fully in by S4 5.75 (film 115.77), readable 1.38 s, gone 7.21; block 15 px left</figcaption><img loading="lazy" src="work/qafix-all/qa45/S19-N6-title-before-after.jpg"></figure>
+<figure><figcaption><b>N6</b> S4 v5 title at 1:1 with the right rail (red line x 940)</figcaption><img loading="lazy" src="work/qafix-all/qa45/N6-title-v5-1to1-rail940.png"></figure>
+<figure><figcaption><b>B10</b> S5-01 friend B: Codex edit, hand only (plate crop | edit pasted | mask)</figcaption><img loading="lazy" src="work/qafix-all/qa45/B10-codex-crop-before-after-mask.png"></figure>
+<figure><figcaption><b>B10</b> S5-01 friend B in the film, 1:1: v5 holds a glass, v6 hand empty on his thigh</figcaption><img loading="lazy" src="work/qafix-all/qa45/B10-hand-before-after.jpg"></figure>
+<figure><figcaption><b>N7</b> S5-01 his head turn: Codex, head only, neck and jacket locked (plate | t1 | t2 | mask)</figcaption><img loading="lazy" src="work/qafix-all/qa45/N7-codex-head-turn-before-t1-t2-mask.png"></figure>
+<figure><figcaption><b>N7</b> S5-01 in the film: t1 from 2.00, t2 from 2.125 to the cut (v5 top, v6 bottom)</figcaption><img loading="lazy" src="work/qafix-all/qa45/N7-headturn-before-after.jpg"></figure>
+<figure><figcaption><b>N7</b> S5-02 'kya chal raha hai': the slight dips held 2 frames (every frame from S5 3.40)</figcaption><img loading="lazy" src="work/qafix-all/qa45/N7-mouth-before-after.jpg"></figure>
+<figure><figcaption><b>N8</b> S5 soft cut at 2.4, every frame: 4 frames (v5 6.4)</figcaption><img loading="lazy" src="work/qafix-all/qa45/N8-softcut-2.4-before-after.jpg"></figure>
+<figure><figcaption><b>N8</b> S5 soft cut at 5.6</figcaption><img loading="lazy" src="work/qafix-all/qa45/N8-softcut-5.6-before-after.jpg"></figure>
+<figure><figcaption><b>N8</b> S5 soft cut at 10.0</figcaption><img loading="lazy" src="work/qafix-all/qa45/N8-softcut-10.0-before-after.jpg"></figure>
+</section>
+<!-- qa45 end -->
+<!-- fixq start -->
+<section id="finalqa"><h2>final QA (worker fixq, 2026-11-18): S3 v5g, S1 v13</h2>
+<figure><figcaption><b>#2</b> S3-08 friend B closed mouth: v5f plate | Codex features-only edit (it moved the jaw, so not used whole) | v5g, mouth only pasted | paste mask</figcaption><img loading="lazy" src="work/qafix-all/fixq/2-B08-codex-crop-before-codex-after-mask.png"></figure>
+<figure><figcaption><b>#2</b> In the film at 1x (v5f top, v5g bottom): two closed frames in his talk (1:34.2), then 1:35.4 to 1:38.1</figcaption><img loading="lazy" src="work/qafix-all/fixq/2-B08-film-strip-1x.jpg"></figure>
+<figure><figcaption><b>#2</b> The same at 2x</figcaption><img loading="lazy" src="work/qafix-all/fixq/2-B08-film-strip-2x.jpg"></figure>
+<figure><figcaption><b>#2</b> Phone size, film 1:36.75 (v5f left, v5g right)</figcaption><img loading="lazy" src="work/qafix-all/fixq/2-B08-fullframe-v5f-v5g.jpg"></figure>
+<figure><figcaption><b>#3</b> S1 top view to hands, every 2nd frame: v12 1 s dissolve (top), v13 5-frame soft cut (bottom)</figcaption><img loading="lazy" src="work/qafix-all/fixq/3-S1-softcut-v12-v13.jpg"></figure>
+</section>
+<!-- fixq end -->
+</body></html>

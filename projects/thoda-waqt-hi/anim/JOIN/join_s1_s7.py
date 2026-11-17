@@ -1,9 +1,14 @@
 """Thoda Waqt: the FULL FILM, Scenes 1 to 7 (worker "join7", 2026-11-17; ANIM-BRIEF-JOIN-S1-S7.md).
 
+FINAL (worker final, 2026-11-18, FINAL-BRIEF-EDITS-FULL.md): Scene 1 = v14-steps + the approved E3 ending (cut 40.300 at
+30 fps / 40.292 at 24 fps; extra Scene 1 frames from its own renderer, rain run on: join_s1_s5 S1_CUT, worker_s1,
+scene1_long). The pre-final film is thoda-waqt-FULL-pre-final(-30fps).mp4, its JSONs and docs in work/pre-final/.
+
 Scenes 1 to 5 and their four joins are join_s1_s5.py's, unchanged: this script imports it (its plan, live join frames
 in work/live<fps>/, the no-music rebuilds of Scenes 1 and 2, the master chain) and only replaces Scene 5's end with:
 
-  S6+S7 FINAL  anim/S6-S7/S6S7-v1.mp4 (+30fps)       audio: audio/S6-S7/S6S7-FINAL-music.wav (Simple Duet to its cadence)
+  S6+S7 FINAL  anim/S6-S7/S6S7-v3.mp4 (+30fps)       audio: audio/S6-S7/S6S7-v5-E1.wav (Simple Duet to its true final C)
+  (v3, build67b: its head rebuilt with Scene 5 v5's stems; Scene 5 = v5, so S5 > S6 is drawn from build_s5_v5.frame)
   5. S5 > S6  0.7 s DISSOLVE, centred on Scene 6's 0 = Scene 5's t 12.0 (its file time 12.35). Scene 6's own file starts
      at its -0.35 (= Scene 5's t 11.65, file time 12.0, a whole frame at 24 and 30 fps: 288 / 360) and already carries
      the whole dissolve, drawn from Scene 5 v2's OWN out-handle frames (build_s6s7.s5_frame = build_s5_v2.frame(t + 12),
@@ -15,7 +20,7 @@ in work/live<fps>/, the no-music rebuilds of Scenes 1 and 2, the master chain) a
      sample-exact (identical signal under the crossfade: one track, no jump).
      30 fps: Scene 5's picture sits 1/60 s before its sound (join 4); Scene 6 follows Scene 5's picture, so the same
      17 ms holds for Scenes 6 and 7 (sound late; far inside lip sync).
-  End: Scene 7's file to its last frame (its t 20.99, the music's cadence + 1.8 s): the film ends on the picture with
+  End: Scene 7's file to its last frame (v3: its t 19.40, the final C chord at 16.82 rung out; v1/v2: 20.99): the film ends on the picture with
      Simple Duet's chord ringing. The scene's own 6-frame sound fade ending on the last frame is kept; nothing added
      except a 10 ms tail fade (the wav is 7 ms longer than the last frame; no click on the truncation). No black.
 
@@ -42,11 +47,12 @@ ANIM, PROJ, AU, SR, W, H = J5.ANIM, J5.PROJ, J5.AU, J5.SR, J5.W, J5.H
 FPS = J5.FPS
 arg = J5.arg
 
-S6_VER = arg("--s6ver", "v2")   # the approved Scene 6+7 render (v1 until 2026-11-17 19:xx, then v2)
+S6_VER = arg("--s6ver", "v6")   # build6 2026-11-18: v6 = v5 + kitchen shoulder2 (same audio v7). join8: v5 (walkcut 2026-11-18 00:0x: walk cut on the gate touch; audio v7 E1walk)
+# the approved Scene 6+7 render (v1, v2, then v3 FINAL 2026-11-17 23:xx: E1 audio)
 S6_SRC = Path(arg("--s6", str(ANIM / (f"S6-S7/S6S7-{S6_VER}.mp4" if FPS == 24 else f"S6-S7/S6S7-{S6_VER}-{FPS}fps.mp4"))))
 if not S6_SRC.is_absolute():
     S6_SRC = (Path.cwd() / S6_SRC).resolve()
-S6_AUDIO = AU / "S6-S7/S6S7-FINAL-music.wav"
+S6_AUDIO = AU / {"v6": "S6-S7/S6S7-v7-E1walk.wav", "v5": "S6-S7/S6S7-v7-E1walk.wav", "v4": "S6-S7/S6S7-v6-E1short.wav", "v3": "S6-S7/S6S7-v5-E1.wav"}.get(S6_VER, "S6-S7/S6S7-FINAL-music.wav")
 S6_AT = 12.0            # Scene 6's file start (its t -0.35) on Scene 5's FILE clock (S5 t 11.65; timing.json join_in)
 S6_XF = 0.2             # the audio handover, equal-gain linear
 TAIL_FADE = 0.01
@@ -205,6 +211,8 @@ def frames(P, start=0):
             k += 1
             if kind in R:
                 yield R[kind].get(j)
+            elif kind == "s1x":
+                yield J5.png(J5.LIVE / f"s1x_{j:05d}.png")
             elif kind == "d3":
                 yield J5.png(J5.LIVE / f"s5head_{P['d3'][j]['i']:03d}.png")
             elif kind == "d1":
@@ -226,7 +234,7 @@ def frames(P, start=0):
 def main():
     P = plan()
     if "--worker" in sys.argv:
-        {"s2": J5.worker_s2, "s3": J5.worker_s3, "s5": J5.worker_s5}[arg("--worker", "")](P)
+        {"s1": J5.worker_s1, "s2": J5.worker_s2, "s3": J5.worker_s3, "s5": J5.worker_s5}[arg("--worker", "")](P)
         return
     P["handover_check"] = check_handover(P)
     json.dump(P, open(HERE / f"plan-{TAG}.json", "w"), indent=1)
@@ -238,8 +246,9 @@ def main():
         need_s3 = not (all((LIVE / f"s3head_{r['k'] + 50:03d}.png").exists() for r in P["d1"]) and
                        all((LIVE / f"s3tail_{j:05d}.png").exists() for j in P["live_s3_tail"]))
         need_s5 = bool(P["d3"]) and not all((LIVE / f"s5head_{r['i']:03d}.png").exists() for r in P["d3"])
-        for w, need in (("s2", need_s2), ("s3", need_s3), ("s5", need_s5)):
-            if need or ("--fresh" in sys.argv and (w != "s5" or P["d3"])):
+        need_s1 = bool(P["live_s1"]) and not all((LIVE / f"s1x_{j:05d}.png").exists() for j in P["live_s1"])
+        for w, need in (("s1", need_s1), ("s2", need_s2), ("s3", need_s3), ("s5", need_s5)):
+            if need or ("--fresh" in sys.argv and (w not in ("s5", "s1") or (P["d3"] if w == "s5" else P["live_s1"]))):
                 subprocess.run([py, __file__, "--worker", w, "--fps", str(FPS)], check=True)
     wav = build_audio(P)
     if "--audio-only" in sys.argv:

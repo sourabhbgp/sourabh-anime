@@ -1,0 +1,106 @@
+{
+ "width": 960,
+ "height": 960,
+ "steps": 8,
+ "shift": 5.0,
+ "guide": 1.0,
+ "frames": 33,
+ "clips": [
+  {
+   "name": "walk-run1-s4096",
+   "image": "in/walk-first.png",
+   "frames": 41,
+   "seed": 4096,
+   "width": 768,
+   "height": 1152,
+   "prompt": "2D anime, hand-drawn cel animation, Indian home, night after rain, a high view of a wet shining lane beside a small house with a black iron gate and a porch lamp. A young man with spiky black hair, an open blue denim jacket with rolled mustard-yellow cuffs, a navy t-shirt, black shorts and white flip-flops walks calmly up the wet lane toward the gate, two unhurried steps, his reflection in the wet road moving with him; he reaches the gate and pushes it open with his right hand, his back now to us. Natural weighted walk, feet planted, no sliding. Locked static camera, no zoom, no pan. The background stays still, nothing else moves. aesthetic score: 6.0. motion score: 3.0. There is no text in the video.",
+   "last": "in/walk-last.png"
+  },
+  {
+   "name": "walk-run1-s1234",
+   "image": "in/walk-first.png",
+   "frames": 41,
+   "seed": 1234,
+   "width": 768,
+   "height": 1152,
+   "prompt": "2D anime, hand-drawn cel animation, Indian home, night after rain, a high view of a wet shining lane beside a small house with a black iron gate and a porch lamp. A young man with spiky black hair, an open blue denim jacket with rolled mustard-yellow cuffs, a navy t-shirt, black shorts and white flip-flops walks calmly up the wet lane toward the gate, two unhurried steps, his reflection in the wet road moving with him; he reaches the gate and pushes it open with his right hand, his back now to us. Natural weighted walk, feet planted, no sliding. Locked static camera, no zoom, no pan. The background stays still, nothing else moves. aesthetic score: 6.0. motion score: 3.0. There is no text in the video.",
+   "last": "in/walk-last.png"
+  },
+  {
+   "name": "feet-run1-s4096",
+   "image": "in/feet-first.png",
+   "frames": 33,
+   "seed": 4096,
+   "width": 768,
+   "height": 1152,
+   "prompt": "2D anime, hand-drawn cel animation, Indian home, night, a low shot from inside a home at the front door threshold, the wet porch, the gate and the rainy lane behind. A young man's legs in black shorts: his left foot is already bare on the doormat; he lifts his right foot out of the white flip-flop, leaving it on the mat, and steps forward barefoot onto the cream floor tiles toward us, then his left foot follows. Slow, tired, weighted steps. Locked static camera, no zoom, no pan. The background stays still, nothing else moves. aesthetic score: 6.0. motion score: 3.0. There is no text in the video."
+  },
+  {
+   "name": "feet-run1-s1234",
+   "image": "in/feet-first.png",
+   "frames": 33,
+   "seed": 1234,
+   "width": 768,
+   "height": 1152,
+   "prompt": "2D anime, hand-drawn cel animation, Indian home, night, a low shot from inside a home at the front door threshold, the wet porch, the gate and the rainy lane behind. A young man's legs in black shorts: his left foot is already bare on the doormat; he lifts his right foot out of the white flip-flop, leaving it on the mat, and steps forward barefoot onto the cream floor tiles toward us, then his left foot follows. Slow, tired, weighted steps. Locked static camera, no zoom, no pan. The background stays still, nothing else moves. aesthetic score: 6.0. motion score: 3.0. There is no text in the video."
+  },
+  {
+   "name": "turn-run1-s4096",
+   "image": "in/turn-first.png",
+   "frames": 33,
+   "seed": 4096,
+   "width": 768,
+   "height": 1360,
+   "prompt": "2D anime, hand-drawn cel animation, Indian home, warm hallway at night, a medium close shot of a smiling young man with spiky black hair, an open blue denim jacket with rolled mustard-yellow cuffs and a navy t-shirt. He stands looking to the right toward the kitchen, then turns his body to the right and walks forward toward the kitchen, his right arm swinging naturally. Smooth, natural body turn. Locked static camera, no zoom, no pan. The background stays still, nothing else moves. aesthetic score: 6.0. motion score: 3.0. There is no text in the video.",
+   "last": "in/turn-last.png"
+  },
+  {
+   "name": "turn-run1-s1234",
+   "image": "in/turn-first.png",
+   "frames": 33,
+   "seed": 1234,
+   "width": 768,
+   "height": 1360,
+   "prompt": "2D anime, hand-drawn cel animation, Indian home, warm hallway at night, a medium close shot of a smiling young man with spiky black hair, an open blue denim jacket with rolled mustard-yellow cuffs and a navy t-shirt. He stands looking to the right toward the kitchen, then turns his body to the right and walks forward toward the kitchen, his right arm swinging naturally. Smooth, natural body turn. Locked static camera, no zoom, no pan. The background stays still, nothing else moves. aesthetic score: 6.0. motion score: 3.0. There is no text in the video.",
+   "last": "in/turn-last.png"
+  },
+  {
+   "name": "reach-run1-s4096",
+   "image": "in/reach-first.png",
+   "frames": 33,
+   "seed": 4096,
+   "width": 960,
+   "height": 960,
+   "prompt": "2D anime, hand-drawn cel animation, Indian home, a warm kitchen at night. A young man in an open blue denim jacket sits on the kitchen counter with both palms raised; he lowers his left hand onto the counter edge and leans to reach his right hand toward the kadhai on the gas stove to pick a fried snack; his mother at the stove, in a teal sari and yellow blouse, swings her steel ladle and taps the back of his hand with it. Playful, light, quick hand movement. Their bodies stay seated and standing where they are. Locked static camera, no zoom, no pan. The background stays still, nothing else moves. aesthetic score: 6.0. motion score: 3.0. There is no text in the video.",
+   "last": "in/reach-last.png"
+  },
+  {
+   "name": "reach-run1-s1234",
+   "image": "in/reach-first.png",
+   "frames": 33,
+   "seed": 1234,
+   "width": 960,
+   "height": 960,
+   "prompt": "2D anime, hand-drawn cel animation, Indian home, a warm kitchen at night. A young man in an open blue denim jacket sits on the kitchen counter with both palms raised; he lowers his left hand onto the counter edge and leans to reach his right hand toward the kadhai on the gas stove to pick a fried snack; his mother at the stove, in a teal sari and yellow blouse, swings her steel ladle and taps the back of his hand with it. Playful, light, quick hand movement. Their bodies stay seated and standing where they are. Locked static camera, no zoom, no pan. The background stays still, nothing else moves. aesthetic score: 6.0. motion score: 3.0. There is no text in the video.",
+   "last": "in/reach-last.png"
+  },
+  {
+   "name": "lean-run1-s4096",
+   "image": "in/lean-first.png",
+   "frames": 33,
+   "seed": 4096,
+   "width": 960,
+   "height": 960,
+   "prompt": "2D anime, hand-drawn cel animation, Indian home, a warm kitchen at night. A young man in an open blue denim jacket sits on the kitchen counter laughing; his mother in a teal sari and yellow blouse stands beside him with her head resting on his shoulder, laughing with her eyes closed. She slowly lifts her head off his shoulder and stands upright beside him, still laughing. Gentle, slow, weighted movement of her head and shoulders only; he stays sitting still. Locked static camera, no zoom, no pan. The background stays still, nothing else moves. aesthetic score: 6.0. motion score: 3.0. There is no text in the video."
+  },
+  {
+   "name": "lean-run1-s1234",
+   "image": "in/lean-first.png",
+   "frames": 33,
+   "seed": 1234,
+   "width": 960,
+   "height": 960,
+   "prompt": "2D anime, hand-drawn cel animation, Indian home, a warm kitchen at night. A young man in an open blue denim jacket sits on the kitchen counter laughing; his mother in a teal sari and yellow blouse stands beside him with her head resting on his shoulder, laughing with her eyes closed. She slowly lifts her head off his shoulder and stands upright beside him, still laughing. Gentle, slow, weighted movement of her head and shoulders only; he stays sitting still. Locked static camera, no zoom, no pan. The background stays still, nothing else moves. aesthetic score: 6.0. motion score: 3.0. There is no text in the video."
+  }
+ ]
+}

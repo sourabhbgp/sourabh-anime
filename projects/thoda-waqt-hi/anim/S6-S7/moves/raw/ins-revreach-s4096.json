@@ -1,0 +1,28 @@
+{
+ "model": "IndexTeam/Index-anisora V3.2 (Wan2.2 i2v-A14B base)",
+ "name": "ins-revreach-s4096",
+ "image": "../kitchen/insert/I-tap-720.png",
+ "frames": 33,
+ "seed": 4096,
+ "width": 720,
+ "height": 1280,
+ "prompt": "2D anime, hand-drawn cel animation, close shot looking down at a gas stove in a warm Indian home kitchen. A black kadhai full of golden fried potato cubes on a blue flame, a steel saucepan at the right edge, cream tiled wall behind, black granite counter. From the left edge a young man's right forearm in a blue denim sleeve with a yellow cuff, his hand over the kadhai pinching one potato cube. From the right edge his mother's right hand with gold bangles holds a long steel ladle by its handle; the ladle's round bowl rests on the back of his wrist. Her hand lifts the ladle up off his wrist and away, then lowers the ladle's bowl into the right side of the kadhai and slowly stirs. His hand puts the potato cube back down among the other potatoes, lets go, opens, and the empty hand and arm withdraw smoothly to the left, completely out of the frame. By the end only her hand stirring with the ladle is in the picture. Exactly two hands, five fingers each, one ladle always held in her right hand. The kadhai, the potatoes in it, the stove, the saucepan, the wall and the counter do not move or change at all. Locked static camera, no zoom, no pan, no shake. No steam, no smoke. aesthetic score: 6.0. motion score: 3.0. There is no text in the video.",
+ "steps": 8,
+ "shift": 5.0,
+ "guide": 1.0,
+ "fps": 16,
+ "gpu": "H100",
+ "gen_s": 165.3,
+ "shape": [
+  33,
+  1280,
+  720
+ ],
+ "load_s": 66.4,
+ "container_s": 233.8,
+ "attention": "flash_attn",
+ "gpu_name": "NVIDIA H100 80GB HBM3",
+ "peak_vram_gb": 41.2,
+ "container_cost_usd": 0.306,
+ "wall_s": 249.4
+}

@@ -85,7 +85,7 @@
    "id": "02-friendA",
    "speaker": "FRIEND_A",
    "take": "takes/reply-2.mp3 + reply-1.mp3 (edited, A_SEGS)",
-   "text": "(background) Kuch khaas nahi yaar... pehle hi din boss ki kursi pe baith gaya! Wo bola... bhai, ek chai la de!",
+   "text": "Kuch khaas nahi yaar... pehle hi din boss ki kursi pe baith gaya! Wo bola... bhai, ek chai la de!",
    "voice_on": 5.0,
    "end": 10.12,
    "segments": [
@@ -122,8 +122,8 @@
      "at": 8.92
     }
    ],
-   "pan": "0.30 (S5-02) > 0.38 off axis (S5-03) > 0.10 (S5-04)",
-   "level_db": -8.0
+   "pan": "0.20 (S5-02) > 0.25 foreground (S5-03) > 0.05 (S5-04)",
+   "level_db": 0.0
   },
   {
    "id": "03-b-chuckle",
@@ -132,7 +132,7 @@
    "text": "(laugh)",
    "voice_on": 6.9,
    "end": 7.45,
-   "pan": 0.6,
+   "pan": 0.3,
    "level_db": -15.0
   },
   {
@@ -142,7 +142,7 @@
    "text": "(laugh)",
    "voice_on": 9.87,
    "end": 12.4,
-   "pan": 0.45,
+   "pan": 0.25,
    "level_db": -6.0
   },
   {
@@ -152,8 +152,8 @@
    "text": "(laugh)",
    "voice_on": 10.12,
    "end": 10.66,
-   "pan": 0.1,
-   "level_db": -9.0
+   "pan": 0.05,
+   "level_db": -7.5
   },
   {
    "id": "06-him-laugh",
@@ -162,8 +162,28 @@
    "text": "(laugh)",
    "voice_on": 10.02,
    "end": 10.36,
-   "pan": -0.4,
-   "level_db": -12.0
+   "pan": -0.25,
+   "level_db": -9.0
+  },
+  {
+   "id": "07-a-laugh2",
+   "speaker": "FRIEND_A",
+   "take": "takes/alaugh2-1.mp3|rb 0.52-1.12",
+   "text": "(laugh)",
+   "voice_on": 11.33,
+   "end": 12.02,
+   "pan": 0.08,
+   "level_db": -7.0
+  },
+  {
+   "id": "08-him-laugh2",
+   "speaker": "BETA",
+   "take": "takes/../../S6-S7/takes/hislaugh2-1.mp3 2.25-3.25",
+   "text": "(laugh)",
+   "voice_on": 11.43,
+   "end": 12.39,
+   "pan": -0.25,
+   "level_db": -7.5
   }
  ],
  "music": {

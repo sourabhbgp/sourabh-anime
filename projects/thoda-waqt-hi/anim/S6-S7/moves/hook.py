@@ -27,6 +27,11 @@ MAP = {
     "turn": dict(names=("S6-04b", "S6-04c"), faces=("him64b", "him64c"), shot=4, inner=("S6-04b", "S6-04c")),
     "reach": dict(names=("S7-01a", "S7-01b"), faces=("him71a", "him71b", "mum71b"), shot=5, inner=("S7-01a", "S7-01b")),
     "lean": dict(names=("S7-03a",), faces=("two73a",), shot=7, inner=None),
+    # kvid: the whole S7-01 shot 9.2-12.6 from the new finals P1 > P2 > P3 (two video-model moves, the plates' own faces
+    # with lip charts): every plate S7-01 asks for inside the window is the kitchen drawing; the old reach/bite
+    # in-betweens are covered by the prefixes; the builder's own faces are off for the whole window
+    "kitchen": dict(names=("S7-01a", "S7-01b", "P1", "P2", "P3"), prefixes=("IB:reach", "IB:bite"),
+                    faces=("him71a", "him71b", "mum71b"), shot=5, inner=None),
 }
 
 
@@ -41,6 +46,8 @@ class Track:
         self._c = {}
 
     def window(self):
+        if "window" in self.chart:                    # kitchen: the chart names its own window (the whole shot)
+            return tuple(self.chart["window"])
         return self.f[0] / 24, (self.f[-1] + 1) / 24
 
     def idx(self, t):
@@ -75,7 +82,7 @@ def install(B, only=None):
 
     def live(name, t):
         for m, tr in T.items():
-            if name in MAP[m]["names"]:
+            if name in MAP[m]["names"] or name.startswith(MAP[m].get("prefixes", ("\0",))):
                 j = tr.idx(t)
                 if j is not None and t < tr.window()[1] + 1e-6:
                     return m, tr, j
@@ -99,7 +106,7 @@ def install(B, only=None):
 
     def _paint_faces(name, t, arr):
         hit = live(name, t)
-        if hit and hit[2] < len(hit[1].f) - 1:
+        if hit and (hit[2] < len(hit[1].f) - 1 or hit[0] == "kitchen"):
             return arr                                 # the move carries the plates' own features while it plays
         return paint_faces(name, t, arr)
 
@@ -117,6 +124,9 @@ def install(B, only=None):
             continue
         sh = MAP[m]["shot"]
         end = tr.f[-1] / 24
+        if m == "walk":       # vmwalk: v2's held walk poses (IB:walk-*) are replaced whole by the model's walk
+            B.INNER[sh] = [(end, "S6-01a", "S6-01b", "hard", 0.0)]
+            continue
         B.INNER[sh] = [(end, a, b, "hard", 0.0) if (a, b) == inn else (tt, a, b, k, ln)
                        for tt, a, b, k, ln in B.INNER[sh]]
         if m == "turn":

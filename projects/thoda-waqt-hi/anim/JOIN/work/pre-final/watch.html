@@ -1,0 +1,51 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thoda Waqt Full Film</title><style>
+body{background:#111;color:#ddd;font:15px/1.45 system-ui,sans-serif;margin:0;padding:16px}
+.top{display:flex;gap:22px;align-items:flex-start;flex-wrap:wrap}
+video{height:80vh;max-width:100%;background:#000}
+.side{max-width:560px}
+.now{font-size:22px;font-weight:600;margin:6px 0 12px}
+button{background:#2a2a2a;color:#fff;border:1px solid #555;border-radius:4px;padding:6px 12px;cursor:pointer;font:inherit;margin:3px 0;display:block;text-align:left;width:100%}
+button:hover{background:#246}
+.fps button{display:inline-block;width:auto;margin-right:6px}
+.fps button.on{background:#246;border-color:#6af}
+small{color:#999}
+a{color:#8bf}
+</style></head><body>
+<h2 style="margin:0 0 10px">Thoda Waqt: the full film, Scenes 1 to 7 (2:27.4, with the S1 hold: S1 v13, S2 v14, S3 v5g, S4 v5, S5 v6, S6+7 v6)</h2>
+<div class="top">
+<video id="v" src="thoda-waqt-FULL.mp4?r6" controls preload="auto" playsinline></video>
+<div class="side">
+<div class="now" id="now">-</div>
+<div class="fps"><button class="on" data-src="thoda-waqt-FULL.mp4?r6">24 fps</button><button data-src="thoda-waqt-FULL-30fps.mp4?r6">30 fps</button></div>
+<p><small>Each button plays from 3 s before the join (or the ending).</small></p>
+<button class="j" data-t="33.5">1. S1 &gt; S2 at 0:37.0: hard match cut on his hair, now ON the song's resolving chord (the hold: his face 0.54 s longer, hold57)</button>
+<button class="j" data-t="26.0">S1 at 0:29.0: top view to his hands, now a 5-frame soft cut (v13, QA #3)</button>
+<button class="j" data-t="52.84">S2 v12 trim at 0:53.8: Mom sits, her hand, his breath, swallow, lean (4.9 s, was 7.6 s)</button>
+<button class="j" data-t="61.96">2. S2 &gt; S3 at 1:04.9: 0.7 s dissolve from Mom holding him to the next day (rebuilt from S2 v12)</button>
+<button class="j" data-t="67.96">S3 at 1:10.9: the thali lands on the clink, her arms fade out in place (v5f)</button>
+<button class="j" data-t="92.94">S3 at 1:35.9: friend B's closed mouth, a firm lip line (v5g, QA #2)</button>
+<button class="j" data-t="107.56">3. S3 &gt; S4 at 1:50.5: 0.7 s dissolve, the evening street to his window (months pass)</button>
+<button class="j" data-t="114.81">4. S4 &gt; S5 at 1:57.8: 0.7 s dissolve, his window into the tea stall after rain (title gone before the middle)</button>
+<button class="j" data-t="126.81">5. S5 &gt; S6 at 2:09.8: 0.7 s dissolve, the friends laughing at the stall into the wet lane at night, him walking home</button>
+<button class="j" data-t="128.14">S6 at 2:11.1: the walk cut on his hand touching the shut gate (latch), to the feet (v5)</button>
+<button class="j" data-t="128.96">S6 at 2:11.9: feet to the hall, now a 4-frame soft cut (v6, QA #4)</button>
+<button class="j" data-t="129.95">S6 at 2:12.9: the hall call, his mouth shuts as "Mummy!" ends (v6, QA #6)</button>
+<button class="j" data-t="133.38">S6 at 2:16.3: his turn, b &gt; c inside one blink, the warm smile (v5, new turn drawing)</button>
+<button class="j" data-t="134.2">Scene 7 at 2:17.2: the kitchen (v6: shoulder2, the steady shoulder), the laugh, her head on his shoulder</button>
+<button class="j" data-t="138.46">S7 at 2:21.4: P4 &gt; P5 hard cut on her laugh (v5)</button>
+<button class="j" data-t="141.82">The ending at 2:24.8: into the house from across the lane, the stop on the final chord</button>
+<button class="j" data-t="144.37">End at 2:27.37: the last 3 s, the chord ringing, the 6-frame fade</button>
+<button class="j" data-t="0">From the start</button>
+<p><small>No licensed music in this master: the Scene 1 and 2 songs go on in Edits at the end, so those two scenes play
+with rain, room and voices only. Simple Duet (CC BY) starts in Scene 3 and carries through Scenes 4 and 5 to its true final C chord at the end of Scene 7.
+Join table: <a href="JOINS.md">JOINS.md</a>. QA: <a href="REPORT.md">REPORT.md</a>.</small></p>
+</div></div>
+<script>
+const v=document.getElementById('v'),now=document.getElementById('now');
+const scenes=[[0,'Scene 1: rain breakup'],[37.0,'Scene 2: morning with Mother'],[64.609,'Scene 3: passing days'],[110.209,'Scene 4: months pass'],[117.459,'Scene 5: the tea stall, months later'],[129.459,'Scene 6: homecoming'],[139.009,'Scene 7: the kitchen']];
+function upd(){let s='';for(const [t,n] of scenes) if(v.currentTime>=t) s=n;const m=Math.floor(v.currentTime/60),sec=(v.currentTime%60).toFixed(1).padStart(4,'0');now.textContent=m+':'+sec+'  '+s;}
+v.addEventListener('timeupdate',upd);
+document.querySelectorAll('button.j').forEach(b=>b.onclick=()=>{v.currentTime=parseFloat(b.dataset.t);v.play();});
+document.querySelectorAll('.fps button').forEach(b=>b.onclick=()=>{const t=v.currentTime;document.querySelectorAll('.fps button').forEach(x=>x.classList.remove('on'));b.classList.add('on');v.src=b.dataset.src;v.addEventListener('loadedmetadata',()=>{v.currentTime=t;},{once:true});});
+</script></body></html>

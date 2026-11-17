@@ -1,0 +1,23 @@
+{
+ "defaults": {
+  "aspect": "1:1"
+ },
+ "jobs": [
+  {
+   "id": "him64c5-lidhalf",
+   "out": "projects/thoda-waqt-hi/anim/S6-S7/faces/smile5/raw/him64c5-lidhalf.png",
+   "refs": [
+    "projects/thoda-waqt-hi/anim/S6-S7/faces/smile5/him64c5-1024.png"
+   ],
+   "prompt": "Square 1:1 frame. Edit this exact picture. Keep EVERYTHING identical, pixel for pixel: the same framing and size, the same head position and angle, the hair and every hair strand, the ears, the nose, the neck, the clothes, the skin colour and every skin line, the warm indoor evening light and shadows, the background, the same anime cel style with clean dark ink outlines and flat cel colour; do not simplify, do not move, resize or redraw anything. ONLY his eyelids change, as written; the eyebrows, the mouth (the same open smile), the nose, the hair strands over the eyes and everything else stay EXACTLY as they are. A happy young man mid-blink: both upper eyelids HALF lowered, each lid line down to the middle of the iris, the lashes following the lid, the lower half of each iris still visible (picture-left eye gold, picture-right eye brown), the lower lids unchanged. No text."
+  },
+  {
+   "id": "him64c5-lidclosed",
+   "out": "projects/thoda-waqt-hi/anim/S6-S7/faces/smile5/raw/him64c5-lidclosed.png",
+   "refs": [
+    "projects/thoda-waqt-hi/anim/S6-S7/faces/smile5/him64c5-1024.png"
+   ],
+   "prompt": "Square 1:1 frame. Edit this exact picture. Keep EVERYTHING identical, pixel for pixel: the same framing and size, the same head position and angle, the hair and every hair strand, the ears, the nose, the neck, the clothes, the skin colour and every skin line, the warm indoor evening light and shadows, the background, the same anime cel style with clean dark ink outlines and flat cel colour; do not simplify, do not move, resize or redraw anything. ONLY his eyelids change, as written; the eyebrows, the mouth (the same open smile), the nose, the hair strands over the eyes and everything else stay EXACTLY as they are. A happy young man mid-blink: both eyes CLOSED, each upper lid all the way down to the lower lash line, one soft dark curved lash line per eye, no iris visible, relaxed (no squeeze lines). No text."
+  }
+ ]
+}

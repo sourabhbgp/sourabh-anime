@@ -1,0 +1,7 @@
+ffprobe: {"programs": [], "stream_groups": [], "streams": [{"codec_name": "h264", "width": 1080, "height": 1920, "r_frame_rate": "24/1", "nb_frames": "416"}, {"codec_name": "aac", "sample_rate": "48000", "channels": 2, "r_frame_rate": "0/0", "nb_frames": "813"}], "format": {"duration": "17.333333"}}
+black/freeze: lavfi.freezedetect.freeze_start: 15.583333 | lavfi.freezedetect.freeze_duration: 1.5 | lavfi.freezedetect.freeze_end: 17.083333
+flicker: 416 frames, 0 flash frames
+dropout: 416 frames, 0 suspect frames
+loudness: I:         -15.3 LUFS     Threshold: -25.6 LUFS    Loudness range: | true peak -0.4 dBFS
+silence >1 s under -45 dB: none
+last hold frame step (16.9 to the fade): min 0.107 median 0.157 max 0.256

@@ -29,6 +29,12 @@ REGION = {
     "him72b": ((135, 160, 58, 48), 18, "wide"),
     "mum72b": ((88, 175, 58, 48), 18, "wide"),
     "two73a": ((96, 107, 62, 42), 16, "wide"),
+    # v3 (build67): the new kitchen finals P4, P5, P6
+    "himP4": ((125, 170, 52, 44), 18, "wide"),
+    "mumP4": ((95, 218, 54, 42), 18, "wide"),
+    "himP5": ((135, 163, 42, 34), 18, "smile"),
+    "mumP5": ((110, 170, 48, 40), 18, "half"),
+    "twoP6": ((162, 140, 24, 18), 16, "half"),
 }
 # hand-drawn masks (crop px): the whole lower face, chin and jaw edge (a closing mouth lifts the jaw), B also his eye
 POLY = {   # lids: one fixed eye band (both eyes, the far one partly under the hair), brows kept outside

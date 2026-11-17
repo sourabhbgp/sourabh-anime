@@ -1,0 +1,50 @@
+{
+ "width": 960,
+ "height": 960,
+ "steps": 8,
+ "shift": 5.0,
+ "guide": 1.0,
+ "frames": 41,
+ "clips": [
+  {
+   "image": "in/S3-07b-960.png",
+   "last": "in/S3-07c-960.png",
+   "prompt": "2D anime, golden late afternoon, sun dapples through a tree on two young men sitting side by side on a wooden bench, seen from the chest down. A calm natural handover: the friend in the red t-shirt passes a small glass of milky chai; the boy in the open blue denim jacket with rolled mustard-yellow cuffs lifts both hands slowly from his thighs and takes the small glass in both hands, holding it in front of his chest; the friend lets go and his hand goes back down to rest on his own knee. Gentle, unhurried, weighted hand movement. Locked static camera, no zoom, no pan. Their bodies, the bench and the background stay still, nothing else moves. aesthetic score: 6.0. motion score: 3.0. There is no text in the video.",
+   "frames": 41,
+   "name": "h2-k06-41-s777",
+   "seed": 777,
+   "keys": [
+    [
+     "in/S3-07h06-960.png",
+     0.45
+    ]
+   ]
+  },
+  {
+   "image": "in/S3-07b-960.png",
+   "last": "in/S3-07c-960.png",
+   "prompt": "2D anime, golden late afternoon, sun dapples through a tree on two young men sitting side by side on a wooden bench, seen from the chest down. A calm natural handover: the friend in the red t-shirt passes a small glass of milky chai; the boy in the open blue denim jacket with rolled mustard-yellow cuffs lifts both hands slowly from his thighs and takes the small glass in both hands, holding it in front of his chest; the friend lets go and his hand goes back down to rest on his own knee. Gentle, unhurried, weighted hand movement. Locked static camera, no zoom, no pan. Their bodies, the bench and the background stay still, nothing else moves. aesthetic score: 6.0. motion score: 3.0. There is no text in the video.",
+   "frames": 41,
+   "name": "h2-k0608-41-s4096",
+   "seed": 4096,
+   "keys": [
+    [
+     "in/S3-07h06-960.png",
+     0.42
+    ],
+    [
+     "in/S3-07h08-960.png",
+     0.68
+    ]
+   ]
+  },
+  {
+   "image": "in/S3-07b-960.png",
+   "last": "in/S3-07c-960.png",
+   "prompt": "2D anime, golden late afternoon, sun dapples through a tree on two young men sitting side by side on a wooden bench, seen from the chest down. A calm natural handover: the friend in the red t-shirt passes a small glass of milky chai; the boy in the open blue denim jacket with rolled mustard-yellow cuffs lifts both hands slowly from his thighs and takes the small glass in both hands, holding it in front of his chest; the friend lets go and his hand goes back down to rest on his own knee. Gentle, unhurried, weighted hand movement. Locked static camera, no zoom, no pan. Their bodies, the bench and the background stay still, nothing else moves. aesthetic score: 6.0. motion score: 3.0. There is no text in the video.",
+   "frames": 41,
+   "name": "h2-flf-41-s777",
+   "seed": 777
+  }
+ ]
+}

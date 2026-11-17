@@ -1,3 +1,113 @@
+# The FINAL build (2026-11-18, worker final, `FINAL-BRIEF-EDITS-FULL.md`)
+
+Scene 1 = v14-steps (footsteps fix) + the approved E3 ending (cut 40.300 / 40.292; extra S1 frames from its own renderer, rain
+run on), then S2 v14, S3 v5g, S4 v5, S5 v6, S6+7 v6. `work/run-final.sh` built both rates and ran `qa_join_s1_s7.py`.
+**PASS (scripted).** 4520 frames (30) / 3616 (24), both 2:30.667. Every join after the cut moved exactly +3.300 / +3.292 s;
+per-join max frame step, click and RMS either side, scene sync (0 ms at 24 fps; 30 fps S5/S6 +20/+15 ms, the designed
+1/60 s, as before), S4 > S5 vs the approved join (6.158, unchanged), S5 > S6 vs files (1.82 / 1.79), end vs file (1.65 / 1.74,
+last frame luma 6.5 / 6.6), flicker 0 flash and dropout 0 suspect at both rates. No black, no silence; the only freeze is the
+designed last hold (2:28.5, 1.9 s). Loudness -15.2 LUFS, LRA 22.8, TP -1.5 (both). The S1 > S2 hard cut: step 62.4 (pre-final
+59.6), click 0.006 (file p99.9 0.14). Scene 1 vs the approved E3 cut: picture 0.9 to 1.4 mean abs (encode; the cut lands on the
+same frame 1209), sound up to the cut -101 to -122 dB (wav vs wav). Edits export of this film with the songs:
+`audio/edits-final/` (listen.html, check-post.json). Pre-final: `thoda-waqt-FULL-pre-final(.mp4|-30fps.mp4)`, `work/pre-final/`.
+
+# The hold rebuild (2026-11-18, worker hold57, `BUILD-BRIEF-S1-HOLD.md`)
+
+S1 > S2 cut 36.42 > **37.0** (on Dil Ki Khamoshi's tonic; `audio/edits-s1s2/AUDIO-QA.md`, approved). `work/run-hold57.sh`
+rebuilt both rates and ran `qa_join_s1_s7.py`. **PASS (scripted).** 3537 / 4421 frames (+13 / +17), 2:27.375 / 2:27.367.
+Every join after the cut moved exactly +0.542 / +0.567 s; per-join max frame step, click and RMS either side, scene sync
+(0 ms at 24 fps; 30 fps S5/S6 +20/+15 ms as before), S5 > S6 vs files, end vs file, flicker (0 flash) and dropout (0 suspect)
+all read the same as the pre-hold film. Loudness -15.2 LUFS, LRA 22.2, TP -1.5 (24) / -1.4 (30; pre-hold -1.5). Scene 1
+and 2 no-music rebuild residuals -113.8 / -116.8 dB (unchanged). The new S1 end: his push keeps moving, easing (30 fps step
+7.2 to 5.6), cut at 37.000 to S2-10's hair (step 59.5, as the old cut's 59.0); strips `work/hold57/s1-end-cut-{24,30}fps.jpg`.
+S1 rain: steady -43 dB to 36.9, thinning into the cut as before (main rain extended past its 36.67 stem end with its own
+rain from 2.5 s earlier, 0.3 s equal-power crossfade). Pre-hold: `thoda-waqt-FULL-pre-hold(.mp4|-30fps.mp4)`, `work/pre-hold/`.
+
+# Thoda Waqt: the FULL FILM, Scenes 1 to 7: QA report (2026-11-18 01:2x, worker build6; v6 film, final-QA fixes)
+
+`join_s1_s7.py` -> `thoda-waqt-FULL.mp4` (24 fps, 3524 frames, 2:26.83) and `thoda-waqt-FULL-30fps.mp4` (4404 frames,
+2:26.80; the Edits file). Sources: **S1 v13, S2 v14, S3 v5g, S4 v5, S5 v6, S6+7 v6**, audio `S6S7-v7-E1walk.wav`. The v5 film
+(join8, below) is kept as `thoda-waqt-FULL-v5film(.mp4|-30fps.mp4)`. Logs `work/build6/`; QA `qa-s7-24.json` / `qa-s7-30.json`;
+diff against the v5 film `work/build6/film_diff.py` -> `film-diff-24.json` / `-30.json`.
+
+**Verdict: PASS (scripted).** Every scripted check reads the same as the v5 film within encode noise, at both rates. Length
+is 3524 / 4404 frames, -15.2 LUFS, LRA 22.2, TP -1.5. 0 flash and 0 dropout frames. No black or silence. The only freeze
+is the designed final hold (2:24.67, 1.9 s). Joins 1-5 max step / median are within 0.05 of v5's, and S5 > S6 vs files is
+1.82 / 2.80. A/V sync is unchanged. **Audio:** the decoded PCM is identical to the v5 film at both rates.
+
+What changed against the v5 film (the decoded frames, full res where small), and nothing else:
+| QA-FULL-FINAL | Fix (source) | Film frames that change (24 fps / 30 fps) |
+|---|---|---|
+| #3 | S1 top view > hands: 5-frame soft cut, centre 29.0 (S1 v13, fixq) | 0:28.58-0:29.46 (686-707 / 857-884), block max 39.5 |
+| #2 | S3 friend B's closed mouth: a firm lip line (S3 v5g, fixq) | 1:35.5-1:38.3 in B's mouth box (2292-2359, 50 frames / 2874-2948, 66) |
+| #4 | S6-02 feet > S6-03 hall: 4-frame soft cut (was 8/30 s), same centre (S6+7 v6) | 2:11.29-2:11.54 (3151-3157 / 3937-3945) |
+| #6 | Hall call: the mouth closes 2 frames earlier after "Mummy!" (S6+7 v6) | 2:12.38-2:12.46 (3177-3179 / 3970-3973), mouth block 17-22 vs 2-4 |
+| (approved 00:5x) | Kitchen = shoulder2, the seven redrawn drawings, the steady shoulder (S6+7 v6) | 2:17.71-2:20.17 (3305-3364 / 4130-4225) |
+Elsewhere the scan finds only re-encode noise (block max at most 2.7) in the GOPs around those fixes, in S1's re-encoded GOP
+(0:24.3-0:36.4) and in S3's tail at 30 fps. These are not picture changes. Strips for #4/#6: `S6-S7/work/proof-v6/`; for
+#2/#3: `qafix-all.html#finalqa`.
+
+Notes: the 30 fps run again printed ffmpeg "Broken pipe" from a frame reader closed early (as in every earlier run; all 4404
+frames decode, 0 dropouts). Open from the final QA (not in this round): the items marked nice-to-have in `QA-FULL-FINAL.md`
+other than #2, #3, #4 and #6.
+
+---
+
+# Thoda Waqt: the FULL FILM, Scenes 1 to 7: QA report (2026-11-18 00:2x, worker join8; the QA-fixed scenes)
+
+`join_s1_s7.py` -> `thoda-waqt-FULL.mp4` (24 fps, 3524 frames, 2:26.83) and `thoda-waqt-FULL-30fps.mp4` (4404 frames,
+2:26.80; the Edits file). Sources: S1 v12, S2 v14, S3 v5f, S4 v5, S5 v6, S6+7 v5 (`S6-S7/REPORT-v5.md`), audio
+`audio/S6-S7/S6S7-v7-E1walk.wav`. Previous build kept as `thoda-waqt-FULL-prev(.mp4|-30fps.mp4)`. QA: `qa_join_s1_s7.py`
+-> `qa-s7-24.json` / `qa-s7-30.json`, sheets `work/qa-s7-<fps>/`; logs `work/join8/`. Scenes 1-5 alone:
+`thoda-waqt-S1-S5-qafix(.mp4|-30fps.mp4)`, `qa-s5-<fps>-qafix.json`.
+
+**Verdict: PASS (scripted).** No black, no silence, 0 flash / 0 dropout frames at both rates.
+
+| Check | 24 fps | 30 fps |
+|---|---|---|
+| Length | 3524 frames = 2:26.83, audio 146.84 | 4404 = 2:26.80, audio 146.82 |
+| Loudness (MP4) | -15.2 LUFS, LRA 22.2, TP -1.5 dBTP | the same |
+| A/V sync vs each scene file | 0 ms all six | 0 ms S1-S4; S5 20 ms, S6S7 15 ms (the designed 1/60 s) |
+| Audio rebuilds | S1 (no music) vs v12 wav -113.8 dB; S2 (no ring-out, v14 ride) vs `S2-FINAL-v14.wav` -116.8 dB | the same |
+| Live join frames | S2 tail vs builder 0.000; S3 head / tail vs v5f file 2.66 / 3.84 (encode level) | 2.76 / 3.90; S5 heads vs file 2.34 / 3.38 |
+| Scene identity (frames vs the new files) | S4 piece vs `S4-v5` 1.72 (vs v4 3.14: the new title); S5 after the dissolve vs `S5-v6` 2.17 | S5 vs `S5-v6-30fps` 2.10 |
+| Joins 1-4 (max step / scene median / click) | 59.1 / 8.5 / 0.006 (match cut); 8.9 / 1.7 / 0.001; 9.4 / 5.7 / 0.031; 26.7 / 6.7 / 0.021 | 59.0 / 7.6; 7.4 / 1.4; 7.7 / 5.0; 24.7 / 5.1 |
+| S5 > S6 (centre 2:09.267) | max step 9.4; reel vs the two files laid as designed 120 frames mean 1.82, worst 2.80 (S6+7's head draws Scene 5 v5, identical to v6 there); sound residual -20.1 dB (the lane bed, by design); step 0.16 = Scene 5's own laugh, as before | 150 frames mean 1.79, worst 2.47 |
+| End 2:26.83 | last 3 s = the S6S7 file (mean 1.65); last frame luma 6.5, no black; sound -55 dB in the last 50 ms | 1.74; luma 6.6; -58 dB |
+| freezedetect | 2:24.67 to the end (1.9 s): the designed still hold on the house after the final chord (as `S6-S7/REPORT-v5.md`) | 2:24.60, 2.0 s, the same |
+
+Notes: the 30 fps run printed ffmpeg "Broken pipe" from a frame reader closed early (the same as the v3 run's log;
+the file decodes all 4404 frames, 0 dropouts). `qa_join_s1_s7.py` now compares Scene 5 against the plan's file (it was
+hard-coded to S5 v5); its `s4s5_vs_join_v5` (24 fps) still compares with the old `S5/S4S5-join-v5.mp4` (S4 v4 title) and
+reads 6.2 by design; the S4 piece is checked against `S4-v5` above. Open from the scene reports: S6+7 v5's turn plate is a
+new drawing for Sourabh's eye (`S6-S7/REPORT-v5.md`); the S3 scooter and the S3 phone glow partly in the caption band
+(`QAFIX-qa23.md`).
+
+---
+
+# Thoda Waqt: the FULL FILM, Scenes 1 to 7: QA report (2026-11-17 23:1x, worker build67b; earlier run by join7 below)
+
+`join_s1_s7.py` -> `thoda-waqt-FULL.mp4` (24 fps, 3568 frames, 2:28.67) and `thoda-waqt-FULL-30fps.mp4` (4458
+frames, 2:28.60; the Edits file). Sources: S1 v11, S2 v13, S3 v5d, S4 v4, S5 v5, S6+7 v3 (`S6-S7/REPORT-v3.md`), audio
+`audio/S6-S7/S6S7-v5-E1.wav` (head rebuilt with Scene 5 v5's stems). QA: `qa_join_s1_s7.py` -> `qa-s7-24.json` /
+`qa-s7-30.json`, sheets `work/qa-s7-24/`, `work/qa-s7-30/`; audio `audio-s7-<fps>.json`; log `work/full-v3.log`.
+
+**Verdict: PASS (scripted).** No black, no freeze, no silence, 0 flash / 0 dropout frames at both rates.
+
+| Check | 24 fps | 30 fps |
+|---|---|---|
+| Length | 3568 frames = 2:28.67, audio 148.67 | 4458 = 2:28.60, audio 148.61 |
+| Loudness (MP4) | -15.2 LUFS, LRA 22.2, TP -1.6 | the same |
+| A/V sync vs each scene file | lag 0 ms all six (S6S7 corr 0.976) | 0 ms S1-S4; S5, S6S7 20 ms (the designed 1/60 s) |
+| Joins 1 to 4 | as the approved S1-S5 film; S4 > S5 vs `S5/S4S5-join-v5.mp4` mean 1.87 (encode level) | as before |
+| S5 > S6 (centre 2:09.267) | max step 9.3, settles at Scene 6's own; reel vs the two files laid as designed: 120 frames mean 2.08, worst 3.0; Scene 6 frame 0 vs Scene 5 frame 288 encode level. Sound: residual -20 dB relative under the crossfade (the lane bed coming in, by design); sample step 0.16 is Scene 5 v5's own laugh 29 ms before the handover (not a seam) | 150 frames mean 2.13, worst 2.96 |
+| End 2:28.67 | the reel's last 3 s = the S6S7 file's (mean 1.71); the camera stops on the final chord at 2:26.09; last frame = the scene's 6-frame fade at 1/7 (luma 6.4), no black frame; sound to -63 dB in the last 50 ms | the same |
+
+Minors: the 30 fps 17 ms (unchanged, below); delivery loudness -15.2 (set after the Edits music). The full-film
+freezedetect finds no freeze (the S6S7 30 fps file alone flags its still-camera last hold; see `S6-S7/REPORT-v3.md`).
+
+---
+
 # Thoda Waqt: the FULL FILM, Scenes 1 to 7: QA report (worker "join7", 2026-11-17)
 
 `join_s1_s7.py` -> `thoda-waqt-FULL.mp4` (24 fps) and `thoda-waqt-FULL-30fps.mp4` (the Edits file,

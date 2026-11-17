@@ -1,0 +1,34 @@
+{
+ "jobs": [
+  {
+   "id": "S5-02-wet",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S5-02.png",
+    "projects/thoda-waqt-hi/board/frames/S0-stall-spring.png"
+   ],
+   "out": "projects/thoda-waqt-hi/board/work/s5-wet/S5-02-wet.png",
+   "prompt": "EDIT image 1. Keep EVERY person EXACTLY as drawn: same poses, same faces and expressions, same eyes and mouths, same hands and fingers, same glasses of tea, same clothes (their clothes stay DRY), same sizes and positions, same camera and framing, every landmark on the same pixels. Change ONLY the weather and light of the SET, to match image 2 (the same place a moment after a rain shower; the rain has STOPPED, nothing falls): the ground under the bench dark and wet with small puddles reflecting the warm sky and the fallen pink blossoms wet and stuck to it; the bench plank darker and damp at its edges (they sit on a folded cloth on the plank); small drops hanging along the saffron tarp's lower edge and the tin roof's edge; the leaves washed fresh and glossy with tiny drops; the kiosk's mint paint slightly darker with damp near its foot; the kettle steam a little stronger; the sky in the gap clearing (grey-white clouds and washed blue); the light a little lower and warmer: a soft warm low sun breaking through clearing grey-white clouds from picture LEFT, golden glints on wet surfaces, the same warm light falling on the people (only their colour temperature changes, never their drawing). Same style. No text.",
+   "aspect": "9:16"
+  },
+  {
+   "id": "S5-01-wet",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S5-01.png",
+    "projects/thoda-waqt-hi/board/frames/S0-stall-spring.png"
+   ],
+   "out": "projects/thoda-waqt-hi/board/work/s5-wet/S5-01-wet.png",
+   "prompt": "EDIT image 1. Keep EVERY person EXACTLY as drawn: same poses, same faces and expressions, same eyes and mouths, same hands and fingers, same glasses of tea, same clothes (their clothes stay DRY), same sizes and positions, same camera and framing, every landmark on the same pixels. Change ONLY the weather and light of the SET, to match image 2 (the same place a moment after a rain shower; the rain has STOPPED, nothing falls): the paver footpath dark and glistening, the road dark and wet with soft warm reflections of the tree, tarp and kiosk and two or three shallow puddles near the kerb, the fallen pink blossoms wet and stuck to the pavers and road, the kerb dark with damp; small drops along the tarp's lower edge and the tin roof's edge; the bench plank darker and damp (they sit on a folded cloth); the leaves washed fresh and glossy; a damp band at the foot of the whitewashed wall; the sky clearing with soft grey-white clouds and washed blue; the kettle steam a little stronger; the light a little lower and warmer: a soft warm low sun breaking through clearing grey-white clouds from picture LEFT, golden glints on wet surfaces, the same warm light falling on the people (only their colour temperature changes, never their drawing). Same style. No text.",
+   "aspect": "9:16"
+  },
+  {
+   "id": "S5-03a-wet",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S5-03a.png",
+    "projects/thoda-waqt-hi/board/frames/S0-stall-spring-reverse.png"
+   ],
+   "out": "projects/thoda-waqt-hi/board/work/s5-wet/S5-03a-wet.png",
+   "prompt": "EDIT image 1. Keep EVERY person EXACTLY as drawn: same poses, same faces and expressions, same eyes and mouths, same hands and fingers, same glasses of tea, same clothes (their clothes stay DRY), same sizes and positions, same camera and framing, every landmark on the same pixels. Change ONLY the weather and light of the SET, to match image 2 (the same place a moment after a rain shower; the rain has STOPPED, nothing falls): the lane's asphalt behind him dark and wet with soft warm reflections and a shallow puddle or two, the paver footpath glistening, the fallen pink blossoms wet and stuck to the ground and a few on the damp bench plank, small drops along the tarp's lower edge, the leaves washed fresh and glossy with tiny drops, a damp band at the foot of the wall; the low sun stays HIDDEN behind the canopy (no sun disc, no lens flare), a warm rim on his hair and shoulder, his face evenly lit; a little steam rising from his glass of chai; the light a little lower and warmer: a soft warm low sun breaking through clearing grey-white clouds from picture LEFT, golden glints on wet surfaces, the same warm light falling on the people (only their colour temperature changes, never their drawing). Same style. No text.",
+   "aspect": "9:16"
+  }
+ ]
+}

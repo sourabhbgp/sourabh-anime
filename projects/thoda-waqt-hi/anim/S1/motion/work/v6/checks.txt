@@ -1,0 +1,4 @@
+S1-motion-v6.mp4: ['24/1,952', '0/0,1860', '39.666667']; freeze/black hits: none
+S1-motion-v6-30fps.mp4: ['30/1,1190', '0/0,1860', '39.666667']; freeze/black hits: none
+MP4 vs the checked PNGs (5.9-7.0, 30.0-34.7): worst mean diff 2.58 (encode noise)
+v6 vs v5 outside the two fixes: 850 frames, mean 1.44, max 15.37 at 30.875 s

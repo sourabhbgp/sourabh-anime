@@ -290,16 +290,20 @@ bed = stall_bed + drips + tin + birds + road
 voice = np.zeros((N, 2), np.float32)
 lines = []
 
+# v4 (Sourabh 2026-11-17, ANIM-BRIEF-S5-LAUGH2): every voice sounds from its person on screen: one room (IR_OUT) for
+# all three, wet by shot distance only (two-shot/OTS close: -17; three-shot F a step wider: -15), level by nearness,
+# pans gentle (0.15 to 0.30, mono-safe), no far-background treatment on anyone talking in the shot.
+WET_CLOSE, WET_THREE = -17.0, -15.0
 # his line (him-2, picked by measure: TAKES.md): close, slightly left (screen direction), the stall's open slap
 him = REF
 on_him = onset(him)
 AT_HIM = BEAT["his_line_first_syllable"]
-place(voice, space(him, IR_OUT, -17.0, -0.15, dry_db=-0.5), AT_HIM - on_him)
+place(voice, space(him, IR_OUT, WET_CLOSE, -0.15, dry_db=-0.5), AT_HIM - on_him)
 lines.append({"id": "01-him", "speaker": "BETA", "take": "takes/him-2.mp3 0.00-2.05",
               "text": "Aur suna, tera kya chal raha hai?", "voice_on": AT_HIM,
               "end": round(AT_HIM - on_him + 1.95, 2), "pan": -0.15, "level_db": 0})
 
-# A's reply: background chat (about 8 dB under his line), edited from two takes so its beats land on the plan:
+# A's reply (v4: in-scene, his level; was background chat 8 dB under his line), edited from two takes so its beats land on the plan:
 # seg1 "Kuch khaas nahi yaar" (reply-2) from 5.0; seg2 "pehle hi din boss ki kursi pe baith gaya" (reply-1) with
 # "boss" on the funny turn (6.8); seg3 "wo bola... bhai, ek chai la de!" (reply-1, laughing) with "chai" at about 9.5
 # and the gap inside it shortened. In S5-02 (5.0 to 5.6) A faces us at picture right; from the S5-03 cut his back is
@@ -316,38 +320,79 @@ for f, a, b, at in A_SEGS:
     i = int(round((at - T0) * SR))
     a_raw[i:i + len(x)] += x[: N - i]
 a_raw = to_speech(a_raw)
-A_LVL = -8.0
+# v4: an in-scene voice (was -8 dB "background chat", Sourabh: it sounded like it came from somewhere else). S5-02: A
+# beside him at picture right, the same size: his level, his room, pan +0.20. S5-03: A in the foreground at picture
+# right, back to us, nearer than him: full level, only a touch of off-axis air (lowpass 7 kHz), pan +0.25. S5-04:
+# A in the middle of the three-shot: a step wider (wet -15, dry -1), pan +0.05.
+A_LVL = 0.0
 cut_o = qs(5.6 - SOFT / 2, 5.6 + SOFT / 2)
-a_face = space(a_raw, IR_OUT, -15.0, 0.30, dry_db=0.0)[:N]
-a_back = space(filt(a_raw, "lowpass", 3200), IR_OUT, -11.0, 0.38, dry_db=-2.0)[:N]
+a_face = space(a_raw, IR_OUT, WET_CLOSE, 0.20, dry_db=-0.5)[:N]
+a_back = space(filt(a_raw, "lowpass", 7000), IR_OUT, WET_CLOSE, 0.25, dry_db=0.0)[:N]
 a_voice = (a_face.T * (1 - cut_o)).T + (a_back.T * cut_o).T
-# in the S5-04 three-shot (from 10.0) his laughing tail is face-on again, centre-right
+# in the S5-04 three-shot (from 10.0) his laughing tail is face-on again, centre
 cut_f = qs(10.0 - SOFT / 2, 10.0 + SOFT / 2)
-a_three = space(a_raw, IR_OUT, -14.0, 0.10, dry_db=-0.5)[:N]
+a_three = space(a_raw, IR_OUT, WET_THREE, 0.05, dry_db=-1.0)[:N]
 a_voice = (a_voice.T * (1 - cut_f)).T + (a_three.T * cut_f).T
 voice += a_voice * db(A_LVL)
 lines.append({"id": "02-friendA", "speaker": "FRIEND_A", "take": "takes/reply-2.mp3 + reply-1.mp3 (edited, A_SEGS)",
-              "text": "(background) Kuch khaas nahi yaar... pehle hi din boss ki kursi pe baith gaya! Wo bola... "
+              "text": "Kuch khaas nahi yaar... pehle hi din boss ki kursi pe baith gaya! Wo bola... "
                       "bhai, ek chai la de!", "voice_on": 5.0, "end": round(8.92 + 10.24 - 9.04, 2),
               "segments": [{"take": f, "file": [a, b], "at": at} for f, a, b, at in A_SEGS],
-              "pan": "0.30 (S5-02) > 0.38 off axis (S5-03) > 0.10 (S5-04)", "level_db": A_LVL})
+              "pan": "0.20 (S5-02) > 0.25 foreground (S5-03) > 0.05 (S5-04)", "level_db": A_LVL})
 
 # the laughs: B's small chuckle off screen on the funny turn; then the three together (B biggest, A, his own soft
 # breath laugh under the friends') from 9.87, 4 frames before the S5-04 cut; S5-04 positions: him picture left (20%),
 # A next to him, B on the stool at picture right
 LAUGHS = [  # id, speaker, take, a, b, at (onset), pan, level, lowpass, wet
-    ("03-b-chuckle", "FRIEND_B", "bchuckle2-1.mp3", 0.20, 0.82, BEAT["b_small_laugh"], 0.60, -15.0, 5000, -9.0),
-    ("04-b-laugh", "FRIEND_B", "blaugh-2.mp3", 0.18, 2.75, BEAT["laugh_burst"], 0.45, -6.0, None, -13.0),
-    ("05-a-laugh", "FRIEND_A", "alaugh2-1.mp3", 0.52, 1.12, 10.12, 0.10, -9.0, None, -14.0),
-    ("06-him-laugh", "BETA", "hislaugh2-2.mp3", 0.24, 0.62, 10.02, -0.40, -12.0, None, -15.0),
+    # v4: B off screen in S5-03 (on his stool behind A, as in S5-02): picture right, a step back; the laughs in the
+    # three-shot: one room (wet -15), pans to each face (him left -0.25, A centre +0.05, B right +0.25)
+    ("03-b-chuckle", "FRIEND_B", "bchuckle2-1.mp3", 0.20, 0.82, BEAT["b_small_laugh"], 0.30, -15.0, 6500, WET_CLOSE + 2),
+    ("04-b-laugh", "FRIEND_B", "blaugh-2.mp3", 0.18, 2.75, BEAT["laugh_burst"], 0.25, -6.0, None, WET_THREE),
+    # v5 (Sourabh 2026-11-17, ANIM-BRIEF-S5-LAUGH3: "only B laughs in the last seconds; A and he just have their
+    # mouths open"): THREE distinct laughs in the second burst. The first-burst laughs of A and him up (-9 > -7.5,
+    # -12 > -9) so they are heard, and each gets a second laugh with B's run (B 11.23, A 11.33, him 11.43: staggered):
+    # him = Scene 6+7's take hislaugh2-1, its SECOND "hahaha" phrase 2.25-3.25 (AST snicker/giggle/laughter; Scene 7
+    # uses 0.00-2.00 of it, so not the same laugh twice); A = his only laugh phrase (alaugh2-1 0.52-1.12) re-shaped so
+    # it is not a copy of his first: rubberband 1.25x longer, +0.8 st, formants kept (his timbre). B dips 2 dB from
+    # 11.15 so the other two are clearly heard (B still the loudest). No new ElevenLabs credits.
+    ("05-a-laugh", "FRIEND_A", "alaugh2-1.mp3", 0.52, 1.12, 10.12, 0.05, -7.5, None, WET_THREE),
+    ("06-him-laugh", "BETA", "hislaugh2-2.mp3", 0.24, 0.62, 10.02, -0.25, -9.0, None, WET_THREE),
+    ("07-a-laugh2", "FRIEND_A", "alaugh2-1.mp3|rb", 0.52, 1.12, 11.33, 0.08, -7.0, None, WET_THREE),
+    ("08-him-laugh2", "BETA", "../../S6-S7/takes/hislaugh2-1.mp3", 2.25, 3.25, 11.43, -0.25, -7.5, None, WET_THREE),
 ]
+B_DIP = (11.15, 11.30, -2.0)   # B's laugh: -2 dB from the second burst on (ramp 11.15 to 11.30)
+
+
+def reshape(path, a, b, tempo=0.8, semis=0.8):
+    """rubberband (formants kept) on a take slice: tempo < 1 = longer, pitch up `semis`."""
+    src, dst = HERE / "_rb_in.wav", HERE / "_rb_out.wav"
+    write(src, np.stack([load(path, a, b - a, mono=True)] * 2, 1))
+    subprocess.run(["rubberband", "-q", "-3", "-F", "-T", f"{tempo}", "-p", f"{semis}", str(src), str(dst)], check=True)
+    y = load(dst, mono=True)
+    src.unlink(); dst.unlink()
+    return y
+
+
+laugh_dry = {}                                   # v5: each speaker's laughs alone (dry, as placed) for the mouth charts
 for lid, who, f, a, b, at, p, lvl, lp, wet in LAUGHS:
-    x = clip(TK / f, a, b, lp=lp, hp=90, fi=0.01, fo=0.25 if (b - a) > 1 else 0.1)
+    if f.endswith("|rb"):
+        x = filt(reshape(TK / f[:-3], a, b), "highpass", 90)
+        x = fade(x, 0.01, 0.12)
+    else:
+        x = clip(TK / f, a, b, lp=lp, hp=90, fi=0.01, fo=0.25 if (b - a) > 1 else 0.1)
     x = x * (SPEECH_RMS / active_rms(x))     # RMS levelling: clips under 0.4 s have no gated LUFS
     on = onset(x)
-    place(voice, space(x, IR_OUT, wet, p), at - on, lvl)
+    sp = space(x, IR_OUT, wet, p)
+    if lid == "04-b-laugh":
+        g = np.interp(at - on + np.arange(len(sp)) / SR, B_DIP[:2], [1.0, db(B_DIP[2])]).astype(np.float32)
+        sp = (sp.T * g).T
+    place(voice, sp, at - on, lvl)
+    d = laugh_dry.setdefault(who, np.zeros((N, 2), np.float32))
+    place(d, x * (g[:len(x)] if lid == "04-b-laugh" else 1.0), at - on, lvl, p=0.0)
     lines.append({"id": lid, "speaker": who, "take": f"takes/{f} {a:.2f}-{b:.2f}", "text": "(laugh)",
-                  "voice_on": at, "end": round(at - on + (b - a), 2), "pan": p, "level_db": lvl})
+                  "voice_on": at, "end": round(at - on + len(x) / SR, 2), "pan": p, "level_db": lvl})
+for who, d in laugh_dry.items():
+    write(HERE / "stems" / "laughs" / f"{who}.wav", d)
 
 # ================================================================ 4. the music: Simple Duet, "the lift"
 TRACK_GAIN = SPEECH_LUFS - lufs_file(TRACK)

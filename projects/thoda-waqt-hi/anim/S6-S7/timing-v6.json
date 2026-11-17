@@ -1,0 +1,314 @@
+{
+ "scene": "Thoda Waqt S6+S7 v6",
+ "fps": 30,
+ "clock": "audio/S6-S7/timing.json (approved 2026-11-17; t 0 = Scene 5 > S6-01 dissolve centre)",
+ "file": [
+  -0.35,
+  19.4
+ ],
+ "plan": {
+  "clock": "audio/S6-S7/timing.json (approved 2026-11-17; t 0 = Scene 5 > S6-01 dissolve centre)",
+  "file": [
+   -0.35,
+   19.4
+  ],
+  "cuts": {
+   "s601_s602": 2.5,
+   "s602_s603": 4.0,
+   "s603_s604": 6.6,
+   "s604_s701": 9.2,
+   "s701_s702": 12.6,
+   "s702_s703": 13.3
+  },
+  "swaps": {
+   "s601_a_b": 1.42,
+   "s604_smile_blink": 7.3,
+   "s604_turn": 8.4,
+   "s701_reach": 10.65,
+   "s702_pulse": 13.6
+  },
+  "dissolve_03a_x": [
+   15.0,
+   16.0
+  ],
+  "wide": 16.82,
+  "end": 19.4,
+  "lines": {
+   "01-him-call": [
+    4.4,
+    6.11
+   ],
+   "02-her-haath": [
+    6.3,
+    8.37
+   ],
+   "03-him-dho": [
+    9.4,
+    10.37
+   ],
+   "04-her-chal": [
+    11.0,
+    11.99
+   ],
+   "05-him-laugh": [
+    12.3,
+    13.18
+   ],
+   "06-her-laugh": [
+    12.75,
+    13.7
+   ]
+  },
+  "laugh": {
+   "him_burst": 12.3,
+   "her_join": 12.75
+  },
+  "bite": 11.7,
+  "reach": 10.4,
+  "left_off": 3.15,
+  "puddle_step": 1.5,
+  "eave_drip_x": 17.38
+ },
+ "shots": [
+  {
+   "n": 1,
+   "plate": "S6-01",
+   "visible": [
+    -0.35,
+    2.6
+   ],
+   "cam_start": [
+    0.0,
+    0.0,
+    100.0,
+    100.0
+   ],
+   "cam_end": [
+    0.0,
+    0.0,
+    92.593,
+    92.593
+   ]
+  },
+  {
+   "n": 2,
+   "plate": "S6-02",
+   "visible": [
+    3.21,
+    4.083
+   ],
+   "cam_start": [
+    0.0,
+    0.0,
+    100.0,
+    100.0
+   ],
+   "cam_end": [
+    0.0,
+    3.642,
+    96.358,
+    96.358
+   ]
+  },
+  {
+   "n": 3,
+   "plate": "S6-03",
+   "visible": [
+    3.917,
+    6.733
+   ],
+   "cam_start": [
+    0.0,
+    0.0,
+    99.898,
+    99.898
+   ],
+   "cam_end": [
+    0.0,
+    0.0,
+    94.34,
+    94.34
+   ]
+  },
+  {
+   "n": 4,
+   "plate": "S6-04",
+   "visible": [
+    6.467,
+    9.333
+   ],
+   "cam_start": [
+    0.0,
+    0.0,
+    100.0,
+    100.0
+   ],
+   "cam_end": [
+    12.281,
+    0.0,
+    87.719,
+    87.719
+   ]
+  },
+  {
+   "n": 5,
+   "plate": "S7-01a",
+   "visible": [
+    9.067,
+    12.733
+   ],
+   "cam_start": [
+    0.0,
+    0.0,
+    100.0,
+    100.0
+   ],
+   "cam_end": [
+    4.83,
+    0.0,
+    94.34,
+    94.34
+   ]
+  },
+  {
+   "n": 6,
+   "plate": "P4",
+   "visible": [
+    12.467,
+    13.458
+   ],
+   "cam_start": [
+    1.923,
+    0.0,
+    96.154,
+    96.154
+   ],
+   "cam_end": [
+    0.0,
+    0.0,
+    100.0,
+    100.0
+   ]
+  },
+  {
+   "n": 7,
+   "plate": "P5",
+   "visible": [
+    13.458,
+    16.0
+   ],
+   "cam_start": [
+    1.0,
+    0.0,
+    92.0,
+    92.0
+   ],
+   "cam_end": [
+    0.0,
+    0.0,
+    100.0,
+    100.0
+   ]
+  },
+  {
+   "n": 8,
+   "plate": "S7-03x",
+   "visible": [
+    15.0,
+    19.4
+   ],
+   "cam_start": [
+    7.8,
+    0.0,
+    90.0,
+    90.0
+   ],
+   "cam_end": [
+    0.0,
+    0.0,
+    100.0,
+    100.0
+   ]
+  }
+ ],
+ "inner_swaps": {
+  "1": [
+   [
+    99.0,
+    "S6-01a",
+    "S6-01b",
+    "hard",
+    0.0
+   ]
+  ],
+  "4": [
+   [
+    7.291666666666667,
+    "S6-04a",
+    "S6-04b",
+    "hard",
+    0.0
+   ],
+   [
+    8.375,
+    "S6-04b",
+    "S6-04c",
+    "hard",
+    0.0
+   ]
+  ],
+  "5": [],
+  "6": []
+ },
+ "blink_24fps_frames": {
+  "173": [
+   "him64a",
+   "half"
+  ],
+  "174": [
+   "him64a",
+   "closed"
+  ],
+  "175": [
+   "him64b",
+   "closed"
+  ],
+  "176": [
+   "him64b",
+   "half"
+  ],
+  "199": [
+   "him64b",
+   "half"
+  ],
+  "200": [
+   "him64b",
+   "closed"
+  ],
+  "201": [
+   "him64c",
+   "closed"
+  ],
+  "202": [
+   "him64c",
+   "half"
+  ]
+ },
+ "laugh_fit": {
+  "takes/hislaugh2-1.mp3": {
+   "take_starts_at": 12.227,
+   "onset_in_take": 0.073
+  },
+  "takes/herlaugh3-4.mp3": {
+   "take_starts_at": 12.615,
+   "onset_in_take": 0.135
+  }
+ },
+ "not_animated_yet": [
+  "S6-01 walk a>b: dip through the empty lane (6 frames)",
+  "S6-02 feet: one held drawing",
+  "S6-04 turn b>c: hard cut inside a blink",
+  "S7-01 reach a>b: hard cut on the action at the reach sound",
+  "S7-02b>S7-03a lean onto his shoulder: the soft cut"
+ ]
+}

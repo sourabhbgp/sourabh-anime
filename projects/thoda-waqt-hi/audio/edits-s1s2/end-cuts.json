@@ -1,0 +1,29 @@
+{
+ "bus_gain_db": 2.89,
+ "s1v13_vs_v2cut_frame1109_meanabs": 2.25,
+ "A_rebuild_vs_v2cut_sound_1_to_36.9_residual_db": -24.1,
+ "A": {
+  "cut": 37.0,
+  "cut_frame": 1110,
+  "frames": 1959,
+  "expected_frames": 1959,
+  "seconds": 65.3,
+  "file": "S1S2-master-cut-endA-30fps.mp4"
+ },
+ "B": {
+  "cut": 37.6,
+  "cut_frame": 1128,
+  "frames": 1977,
+  "expected_frames": 1977,
+  "seconds": 65.9,
+  "file": "S1S2-master-cut-endB-30fps.mp4"
+ },
+ "C": {
+  "cut": 38.2,
+  "cut_frame": 1146,
+  "frames": 1995,
+  "expected_frames": 1995,
+  "seconds": 66.5,
+  "file": "S1S2-master-cut-endC-30fps.mp4"
+ }
+}

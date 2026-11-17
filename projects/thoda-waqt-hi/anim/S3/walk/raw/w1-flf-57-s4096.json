@@ -1,0 +1,29 @@
+{
+ "model": "IndexTeam/Index-anisora V3.2 (Wan2.2 i2v-A14B base)",
+ "name": "w1-flf-57-s4096",
+ "image": "in/clean-960.png",
+ "last": "in/plate-960.png",
+ "seed": 4096,
+ "prompt": "2D anime, golden late afternoon at a roadside tea stall in Bengaluru. A young man with messy spiky black hair, an open blue denim jacket with rolled mustard-yellow cuffs, a navy t-shirt, black shorts and white flip-flops walks into the picture from the left edge, slowly, head down, both hands in his jacket pockets, tired and sad. He takes three slow steps to the right along the brick pavement in front of the long wooden bench, each foot planting firmly on the ground, his body bobbing gently with each step. He passes behind the parked scooter in the foreground. Locked static camera, no zoom, no pan. The scooter, the bench, the wall, the tree, the pole and the two seated men stay still. aesthetic score: 6.0. motion score: 3.0. There is no text in the video.",
+ "width": 960,
+ "height": 960,
+ "steps": 8,
+ "shift": 5.0,
+ "guide": 1.0,
+ "fps": 16,
+ "gpu": "H100",
+ "gen_s": 237.2,
+ "shape": [
+  57,
+  960,
+  960
+ ],
+ "load_s": 74.7,
+ "container_s": 724.3,
+ "attention": "flash_attn",
+ "gpu_name": "NVIDIA H100 80GB HBM3",
+ "peak_vram_gb": 51.1,
+ "run_cost_usd": 0.949,
+ "clips_in_run": 3,
+ "wall_s": 1247.8
+}

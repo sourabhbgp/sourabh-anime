@@ -1,0 +1,29 @@
+{
+ "model": "IndexTeam/Index-anisora V3.2 (Wan2.2 i2v-A14B base)",
+ "name": "kal-reach-s4096",
+ "image": "kitchen/in/a-reach-first.png",
+ "last": "kitchen/in/a-reach-last.png",
+ "frames": 41,
+ "seed": 4096,
+ "width": 944,
+ "height": 800,
+ "prompt": "2D anime, hand-drawn cel animation, a warm Indian home kitchen at night. A young man with spiky black hair in an open blue denim jacket, navy t-shirt and black shorts sits ON the black granite counter top; beside him on the counter is one two-burner gas stove with one black kadhai of fried potatoes and one steel saucepan. His mother in a teal sari with a yellow blouse and a long braid stands on the floor at the stove, her right hand holding a long steel ladle by its handle, her left hand flat on the granite counter top. He has both palms raised beside his face; he lowers his left hand flat onto the counter top and brings his RIGHT hand down and forward over the stove into the kadhai, pinching one fried potato between his fingers. His mother lifts the ladle out of the kadhai and taps the back of his right wrist with the ladle's bowl. Playful, light, quick. His left hand stays flat on the counter top. Her head stays upright, her left hand stays flat on the counter. The ladle is always in her right hand. One right hand, five fingers, nothing passes through the counter, the stove, the kadhai or the other person. Their bodies stay sitting and standing where they are. Locked static camera, no zoom, no pan. The background stays still. aesthetic score: 6.0. motion score: 3.0. There is no text in the video.",
+ "steps": 8,
+ "shift": 5.0,
+ "guide": 1.0,
+ "fps": 16,
+ "gpu": "H100",
+ "gen_s": 127.5,
+ "shape": [
+  41,
+  800,
+  944
+ ],
+ "load_s": 65.1,
+ "container_s": 193.7,
+ "attention": "flash_attn",
+ "gpu_name": "NVIDIA H100 80GB HBM3",
+ "peak_vram_gb": 41.2,
+ "container_cost_usd": 0.254,
+ "wall_s": 205.0
+}

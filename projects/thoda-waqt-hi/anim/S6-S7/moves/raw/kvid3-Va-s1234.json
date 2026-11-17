@@ -1,0 +1,25 @@
+{
+ "model": "IndexTeam/Index-anisora V3.2 (Wan2.2 i2v-A14B base)",
+ "name": "kvid3-Va-s1234",
+ "image": "../kitchen/frames/P1.png",
+ "seed": 1234,
+ "prompt": "2D anime, hand-drawn cel animation, a warm Indian home kitchen at dusk, one pendant lamp. A young man with spiky black hair, an open blue denim jacket with mustard-yellow cuffs, a navy t-shirt and black shorts sits ON the black granite counter top, bare feet hanging in front of the wooden cabinets. Right beside him on the same counter stands one two-burner gas stove with one black kadhai of fried potatoes and one steel saucepan. His mother in a teal sari with a yellow blouse and a long braid stands on the floor at the stove, her right hand holding a long steel ladle by its handle with the ladle's bowl in the kadhai, her left hand flat on the granite counter top. He lowers his raised palms, puts his left hand flat on the counter top beside his thigh, and reaches his RIGHT hand forward into the kadhai and pinches one fried potato between his fingers. His mother lifts the ladle and lightly taps the back of his right wrist with the ladle's bowl, smiling. He lifts the potato to his mouth with the same right hand and bites it, laughing, and the ladle goes back into the kadhai. She smiles and laughs. Playful, light, quick. One right hand with five fingers, the ladle always in her right hand, her head stays upright, nothing passes through the counter, the stove, the kadhai or the other person. Their bodies stay sitting and standing where they are, his legs and her feet stay still. Locked static camera, no zoom, no pan. The room, the shelves, the window, the fridge and the floor stay perfectly still. Low motion everywhere except the hands and faces. Eyes open. aesthetic score: 6.0. motion score: 3.0. There is no text in the video.",
+ "steps": 8,
+ "shift": 5.0,
+ "guide": 1.0,
+ "fps": 16,
+ "gpu": "H100",
+ "gen_s": 188.4,
+ "shape": [
+  49,
+  1280,
+  720
+ ],
+ "load_s": 63.0,
+ "container_s": 252.8,
+ "attention": "flash_attn",
+ "gpu_name": "NVIDIA H100 80GB HBM3",
+ "peak_vram_gb": 47.4,
+ "container_cost_usd": 0.331,
+ "wall_s": 340.1
+}

@@ -1,0 +1,124 @@
+{
+ "a": "S2-16a",
+ "b": "S2-16c (+ sobs, v14's)",
+ "clock": "v11 frames at 24 fps (v12/v14 clock = frame - 64)",
+ "swaps": [
+  {
+   "frame": 585,
+   "time": 24.375,
+   "image": "LS-D1",
+   "hold_frames": 2
+  },
+  {
+   "frame": 587,
+   "time": 24.4583,
+   "image": "LS-D2",
+   "hold_frames": 2
+  },
+  {
+   "frame": 589,
+   "time": 24.5417,
+   "image": "LS-D3",
+   "hold_frames": 2
+  },
+  {
+   "frame": 591,
+   "time": 24.625,
+   "image": "LS-D4",
+   "hold_frames": 2
+  },
+  {
+   "frame": 593,
+   "time": 24.7083,
+   "image": "LS-D5",
+   "hold_frames": 2
+  },
+  {
+   "frame": 595,
+   "time": 24.7917,
+   "image": "LS-D6",
+   "hold_frames": 2
+  },
+  {
+   "frame": 597,
+   "time": 24.875,
+   "image": "LS-D7",
+   "hold_frames": 2
+  }
+ ],
+ "b_from": 599,
+ "plate": "P599.png = v14's picture on frame 599",
+ "proof": {
+  "LS-D1": {
+   "max_diff_to_P599_outside_the_mattes": 0,
+   "mattes_pct_of_frame": 18.02,
+   "mattes_bbox": [
+    152,
+    389,
+    848,
+    1108
+   ]
+  },
+  "LS-D2": {
+   "max_diff_to_P599_outside_the_mattes": 0,
+   "mattes_pct_of_frame": 17.83,
+   "mattes_bbox": [
+    183,
+    392,
+    845,
+    1108
+   ]
+  },
+  "LS-D3": {
+   "max_diff_to_P599_outside_the_mattes": 0,
+   "mattes_pct_of_frame": 16.82,
+   "mattes_bbox": [
+    216,
+    396,
+    841,
+    1108
+   ]
+  },
+  "LS-D4": {
+   "max_diff_to_P599_outside_the_mattes": 0,
+   "mattes_pct_of_frame": 16.21,
+   "mattes_bbox": [
+    216,
+    403,
+    839,
+    1108
+   ]
+  },
+  "LS-D5": {
+   "max_diff_to_P599_outside_the_mattes": 0,
+   "mattes_pct_of_frame": 15.64,
+   "mattes_bbox": [
+    216,
+    418,
+    838,
+    1108
+   ]
+  },
+  "LS-D6": {
+   "max_diff_to_P599_outside_the_mattes": 0,
+   "mattes_pct_of_frame": 15.28,
+   "mattes_bbox": [
+    216,
+    433,
+    838,
+    1108
+   ]
+  },
+  "LS-D7": {
+   "max_diff_to_P599_outside_the_mattes": 0,
+   "mattes_pct_of_frame": 6.13,
+   "mattes_bbox": [
+    282,
+    397,
+    707,
+    1065
+   ]
+  }
+ },
+ "note": "hard swaps on twos; 30 fps takes the picture whose time span covers the frame (as v14)"
+}

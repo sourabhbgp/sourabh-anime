@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thoda Waqt S5 v4</title>
+<style>
+  :root { --bg:#0f1418; --card:#182027; --ink:#e8edf1; --dim:#93a1ad; --line:#2a3540; --acc:#f2c46b; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui, -apple-system, Segoe UI, sans-serif; }
+  main { max-width:900px; margin:0 auto; padding:24px 16px 64px; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .sub { color:var(--dim); margin:0 0 18px; font-size:14px; }
+  .pair { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  @media (max-width:640px) { .pair { grid-template-columns:1fr; } }
+  .card { background:var(--card); border-radius:10px; padding:10px; }
+  .card b { display:block; margin-bottom:6px; }
+  video { width:100%; border-radius:6px; background:#000; }
+  h2 { font-size:16px; margin:28px 0 8px; color:var(--dim); font-weight:600; }
+  table { width:100%; border-collapse:collapse; font-size:15px; }
+  td { padding:7px 6px; border-bottom:1px solid var(--line); vertical-align:top; }
+  td.t { width:96px; color:var(--acc); font-variant-numeric:tabular-nums; cursor:pointer; white-space:nowrap; }
+  .note { color:var(--dim); font-size:14px; }
+  img { max-width:100%; border-radius:6px; }
+  a { color:var(--acc); }
+</style>
+</head>
+<body>
+<main>
+<h1>Scene 5 v4: voices placed on their faces, all three laugh</h1>
+<p class="sub">Left: v4 (new). Right: v3 (before). Tap a time to jump both players there. Phone speaker and headphones both worth a listen.</p>
+
+<div class="pair">
+  <div class="card"><b>v4 (new audio + second laugh)</b><video id="v4" controls playsinline preload="auto" src="http://127.0.0.1:8771/S5/S5-v4.mp4"></video></div>
+  <div class="card"><b>v3 (before)</b><video id="v3" controls playsinline preload="auto" src="http://127.0.0.1:8771/S5/S5-v3.mp4"></video></div>
+</div>
+
+<h2>What changed in the sound</h2>
+<table>
+  <tr><td class="t" data-t="5.0">5.35 to 5.95</td><td>Friend A starts his reply in the two-shot, beside him at picture right: now his level (was 8 dB under, "background"), the same stall room, a gentle pan right.</td></tr>
+  <tr><td class="t" data-t="5.6">5.95 to 10.35</td><td>Over-the-shoulder shot: A is the shoulder in the foreground right, nearer than him: full level, only a touch of air because his back is to us (was muffled and far).</td></tr>
+  <tr><td class="t" data-t="9.6">10.0 to 10.5</td><td>"bhai, ek chai la de!" into the three-shot: A in the middle, centred.</td></tr>
+  <tr><td class="t" data-t="9.9">10.2 to 12.7</td><td>The laughs: one room for all three, each from his own face: him left, A centre, B right (pans 25% at most, mono-safe).</td></tr>
+  <tr><td class="t" data-t="7.2">7.25</td><td>B's small chuckle (off screen, on his stool behind A): pan pulled in from 60% to 30%.</td></tr>
+</table>
+<p class="note">Times are the mp4's own clock (scene time + 0.35). Music, room, street, kettle and every sound effect are bit-identical to v3; only the voice stem changed. His own line was already placed right and is unchanged.</p>
+
+<h2>Picture: the second laugh (11.55 to 12.7)</h2>
+<p class="note">The audio has one voice in the second burst (B). A's laugh ends at 10.97 and his at 10.61 (mp4 clock). So him and A now hold an open laughing smile from 11.56 with B's burst (no mouth flapping on silence), instead of a closed smile.</p>
+<img src="S5-laugh-chart.png" alt="Each voice's laugh level over time">
+
+<h2>Mouth strips (every frame)</h2>
+<p class="note">One cell per frame: the face from the final mp4, its mouth state, and a bar for that character's own voice.</p>
+<div id="strips"></div>
+</main>
+<script>
+  const v4 = document.getElementById('v4'), v3 = document.getElementById('v3');
+  document.querySelectorAll('td.t').forEach(td => td.addEventListener('click', () => {
+    const t = parseFloat(td.dataset.t) + 0.35;
+    v3.pause(); v4.currentTime = t; v3.currentTime = t; v4.play().catch(() => {});
+  }));
+  const S = ['1-him-line-S5-02', '2-A-reply-S5-02', '3-laugh-him-S5-04', '4-laugh-A-S5-04', '5-laugh-B-S5-04'];
+  const box = document.getElementById('strips');
+  S.forEach(s => {
+    const a = document.createElement('a'); a.href = 'http://127.0.0.1:8771/S5/laugh2/strips/' + s + '.jpg'; a.target = '_blank';
+    a.textContent = s; const p = document.createElement('p'); p.appendChild(a); box.appendChild(p);
+  });
+</script>
+</body>
+</html>

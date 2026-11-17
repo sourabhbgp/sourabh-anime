@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thoda Waqt Post Check</title>
+<style>
+  :root { --bg:#0f1418; --card:#182027; --ink:#e8edf1; --dim:#93a1ad; --mus:#f0b37e; --mas:#5d7385; --beat:#f2c46b; --line:#2a3540; --ok:#8fd19e; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui, -apple-system, Segoe UI, sans-serif; }
+  main { max-width:900px; margin:0 auto; padding:20px 16px 64px; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .sub { color:var(--dim); margin:0 0 14px; font-size:14px; }
+  .player { display:flex; gap:16px; flex-wrap:wrap; align-items:flex-start; }
+  video { width:100%; max-width:300px; border-radius:10px; background:#000; }
+  .side { flex:1; min-width:260px; }
+  .tabs { display:flex; gap:8px; flex-wrap:wrap; margin:0 0 8px; }
+  .tabs button { background:var(--card); color:var(--ink); border:1px solid var(--line); border-radius:999px; padding:6px 14px; font:inherit; font-size:14px; cursor:pointer; }
+  .tabs button.on { background:#2b4152; border-color:#4b6a80; }
+  .clock { color:var(--dim); font-variant-numeric:tabular-nums; font-size:20px; }
+  canvas { width:100%; height:170px; background:var(--card); border-radius:8px; cursor:pointer; display:block; margin-top:14px; }
+  .legend { font-size:13px; color:var(--dim); margin:4px 0 0; }
+  .legend span { margin-right:14px; } .legend i { display:inline-block; width:10px; height:10px; border-radius:2px; margin-right:4px; vertical-align:-1px; }
+  h2 { font-size:16px; margin:26px 0 8px; color:var(--dim); font-weight:600; }
+  table { width:100%; border-collapse:collapse; font-size:15px; }
+  td { padding:7px 6px; border-bottom:1px solid var(--line); vertical-align:top; }
+  td.t { width:66px; color:var(--dim); font-variant-numeric:tabular-nums; cursor:pointer; white-space:nowrap; }
+  tr.on td { background:#22303b; }
+  .ok { color:var(--ok); font-weight:700; }
+  .note { color:var(--dim); font-size:14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Thoda Waqt, the whole film with the Instagram songs</h1>
+  <p class="sub">Exported from Edits project "THODA WAQT POST" (FHD 1080x1920, 30 fps, 2:30.67): our final master + Dil Ki Khamoshi
+  and Kadhal Rojave placed exactly as the approved E3 check. Switch the sound to compare at the same moment. Not shared, not posted.</p>
+  <div class="player">
+    <video id="v" src="THODA-WAQT-POST-export.mp4" controls playsinline preload="auto"></video>
+    <div class="side">
+      <div class="tabs" id="tabs">
+        <button data-m="export" class="on">Edits export (with songs)</button>
+        <button data-m="master">Our master (no songs)</button>
+        <button data-m="music">Songs only</button>
+      </div>
+      <div class="clock" id="clock">0:00.0</div>
+      <audio id="mas" src="master-30fps.mp3" preload="auto"></audio>
+      <audio id="mus" src="music-only-post.mp3" preload="auto"></audio>
+      <p class="note">Click a time below or on the graph to jump there. "Our master" and "Songs only" play over the muted picture
+      ("Songs only" = export minus master: a little codec hiss is left under speech).</p>
+    </div>
+  </div>
+  <canvas id="cv" width="1800" height="340"></canvas>
+  <div class="legend"><span><i style="background:var(--mus)"></i>songs (export minus master)</span><span><i style="background:var(--mas)"></i>our master</span><span><i style="background:var(--beat)"></i>cue points</span></div>
+  <h2>Listen for (all measured: <span class="ok">pass</span>, details in check-post.json)</h2>
+  <table id="cues"></table>
+</main>
+<script>
+const CUES = [
+  [0, "No music under the five lines at the start."],
+  [13.5, "Dil Ki Khamoshi comes in from 0:14.3, first swell 0:16, bigger swell under her walking away (0:21.5), gone by 0:23.4."],
+  [27.0, "The pause, only rain; the song returns ON its hit at 0:30.0."],
+  [30.2, "His cry under the song with the two dips (0:30.5 and 0:33.6). Measured song over cry 7.1 / 19.9 / 21.6 dB = the approved E3."],
+  [33.5, "Build to the loudest bar on his face (0:34 to 0:37), the C lands, the G/C chord at full to 0:38.77."],
+  [37.8, "THE LOOP + REPEAT: the quieter copy strikes on the beat (0:38.79), no pause between them, on his crying face."],
+  [39.5, "THE CUT at 0:40.30 (frame 1209) in the middle of the repeat; it fades over the morning's first 1.5 s, gone by 0:41.8."],
+  [45.5, "Mummy's line: no music under it. Then Kadhal Rojave enters 0:48.4 (3 s fade), no click or burst at its start."],
+  [59.5, "The rise on head to shoulder (1:01.1): +5.2 dB, then out by 1:08.23 (the S2 > S3 dissolve centre)."],
+  [66.0, "Music fully gone before Scene 3 (dissolve 1:08.2); Simple Duet only starts at 1:21.4: no overlap."],
+  [78.5, "Simple Duet enters (our master; from here on the export equals the master)."],
+  [145.0, "The ending: final C chord ringing, the 6-frame fade, last frame 2:30.67."],
+];
+const MARKS = [14.3, 23.4, 30.0, 38.79, 40.3, 48.4, 61.1, 68.233, 81.43];
+const v = document.getElementById("v"), mas = document.getElementById("mas"), mus = document.getElementById("mus"),
+      clock = document.getElementById("clock"), cv = document.getElementById("cv"), ctx = cv.getContext("2d");
+let mode = "export", env = [], DUR = 150.667;
+const fmt = t => `${Math.floor(t/60)}:${(t%60).toFixed(1).padStart(4,"0")}`;
+const side = () => mode === "master" ? mas : mode === "music" ? mus : null;
+function seek(t){ v.currentTime = t; const a = side(); if (a) a.currentTime = t; }
+function apply(){
+  const t = v.currentTime, playing = !v.paused;
+  [mas, mus].forEach(a => a.pause());
+  const a = side();
+  v.muted = !!a;
+  if (a) { a.currentTime = t; if (playing) a.play(); }
+}
+document.getElementById("tabs").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  document.querySelectorAll("#tabs button").forEach(x => x.classList.toggle("on", x === b));
+  mode = b.dataset.m; apply();
+});
+v.addEventListener("play", () => { const a = side(); if (a) { a.currentTime = v.currentTime; a.play(); } });
+v.addEventListener("pause", () => { const a = side(); if (a) a.pause(); });
+v.addEventListener("seeked", () => { const a = side(); if (a) a.currentTime = v.currentTime; });
+setInterval(() => { const a = side(); if (a && !v.paused && Math.abs(a.currentTime - v.currentTime) > 0.08) a.currentTime = v.currentTime; }, 500);
+const tb = document.getElementById("cues");
+CUES.forEach(([t, s]) => { const tr = document.createElement("tr"); tr.innerHTML = `<td class="t">${fmt(t)}</td><td>${s}</td>`; tr.dataset.t = t;
+  tr.querySelector(".t").onclick = () => { seek(t); v.play(); }; tb.appendChild(tr); });
+function draw(){
+  const W = cv.width, H = cv.height; ctx.clearRect(0, 0, W, H);
+  const x = t => t / DUR * W, y = d => H - (Math.max(-70, Math.min(0, d)) + 70) / 70 * H;
+  for (const [k, c] of [["master", "#5d7385"], ["music", "#f0b37e"]]) {
+    ctx.strokeStyle = c; ctx.lineWidth = 2; ctx.beginPath();
+    env.forEach((e, i) => i ? ctx.lineTo(x(e.t), y(e[k])) : ctx.moveTo(x(e.t), y(e[k]))); ctx.stroke();
+  }
+  ctx.strokeStyle = "#f2c46b"; ctx.lineWidth = 1; MARKS.forEach(m => { ctx.beginPath(); ctx.moveTo(x(m), 0); ctx.lineTo(x(m), H); ctx.stroke(); });
+  ctx.strokeStyle = "#fff"; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(x(v.currentTime), 0); ctx.lineTo(x(v.currentTime), H); ctx.stroke();
+}
+cv.onclick = e => { const r = cv.getBoundingClientRect(); seek((e.clientX - r.left) / r.width * DUR); };
+v.addEventListener("timeupdate", () => { clock.textContent = fmt(v.currentTime);
+  let on = null; tb.querySelectorAll("tr").forEach(tr => { if (+tr.dataset.t <= v.currentTime) on = tr; });
+  tb.querySelectorAll("tr").forEach(tr => tr.classList.toggle("on", tr === on)); draw(); });
+fetch("envelope-post.json").then(r => r.json()).then(j => { env = j; draw(); }).catch(() => {});
+</script>
+</body>
+</html>

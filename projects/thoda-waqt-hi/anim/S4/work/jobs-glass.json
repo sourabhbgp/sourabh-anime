@@ -1,0 +1,7 @@
+{"defaults": {"aspect": "2:3"},
+ "jobs": [
+  {"id": "S4-glass-dry",
+   "refs": ["projects/thoda-waqt-hi/anim/S4/work/win-crop-s309.png"],
+   "prompt": "EDIT image 1, a crop of a window from our anime film at night. The rain has stopped and the glass is dry. Remove EVERY raindrop, droplet, bead and rain streak from the glass and from the grille bars. Keep EVERYTHING else exactly as it is, pixel for pixel in position and shape: the window frame, the full grid grille (thin dark vertical AND horizontal bars, same spacing, same count), the two window handles, the curtain at the left edge, the bottom sill, the same green tree with the same leaves in the same places (left pane full of leaves, a small cluster at the bottom of the right pane), the same deep navy sky, the same cool streetlight glow in the upper middle of the right pane. Same drawing style, same night colours, same light. Do not simplify, do not redraw the tree, do not change the grille. Same crop and framing.",
+   "out": "projects/thoda-waqt-hi/anim/S4/work/glass-dry-raw.png"}
+ ]}

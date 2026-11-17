@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S6-S7 ending A</title>
+<style>
+  :root { --bg:#0f1418; --card:#182027; --ink:#e8edf1; --dim:#93a1ad; --him:#8fc7ff; --fa:#9fe0a8; --fb:#d9b8ff; --mum:#ffb38f; --beat:#f2c46b; --line:#2a3540; --cut:#6f8496; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui, -apple-system, Segoe UI, sans-serif; }
+  main { max-width:860px; margin:0 auto; padding:24px 16px 64px; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .sub { color:var(--dim); margin:0 0 18px; font-size:14px; }
+  .tabs { display:flex; gap:8px; flex-wrap:wrap; margin:6px 0 4px; }
+  .tabs button { background:var(--card); color:var(--ink); border:1px solid var(--line); border-radius:999px; padding:6px 14px; font:inherit; font-size:14px; cursor:pointer; }
+  .tabs button.on { background:#2b4152; border-color:#4b6a80; }
+  audio { width:100%; margin:8px 0 6px; }
+  .bar { position:relative; height:58px; background:var(--card); border-radius:8px; cursor:pointer; overflow:hidden; }
+  .bar .seg { position:absolute; top:6px; height:14px; border-radius:4px; opacity:.9; }
+  .bar .mk { position:absolute; top:24px; width:2px; height:14px; background:var(--beat); }
+  .bar .ct { position:absolute; top:40px; width:1px; height:18px; background:var(--cut); }
+  .bar .ctl { position:absolute; top:41px; font-size:9px; color:var(--dim); padding-left:2px; white-space:nowrap; }
+  .bar .ph { position:absolute; top:0; bottom:0; width:2px; background:#fff; }
+  .clock { color:var(--dim); font-variant-numeric:tabular-nums; font-size:14px; margin-top:4px; }
+  h2 { font-size:16px; margin:28px 0 8px; color:var(--dim); font-weight:600; }
+  table { width:100%; border-collapse:collapse; font-size:15px; }
+  td { padding:7px 6px; border-bottom:1px solid var(--line); vertical-align:top; }
+  td.t { width:70px; color:var(--dim); font-variant-numeric:tabular-nums; cursor:pointer; }
+  tr.on td { background:#22303b; }
+  .who { font-weight:700; font-size:12px; letter-spacing:.04em; margin-right:6px; }
+  .BETA { color:var(--him); } .FRIEND_A { color:var(--fa); } .FRIEND_B { color:var(--fb); } .MUMMY { color:var(--mum); }
+  .beat { color:var(--beat); } .cutl { color:var(--cut); }
+  .note { color:var(--dim); font-size:14px; }
+  .alt { background:var(--card); border-radius:8px; padding:10px 12px; margin:8px 0; }
+  .alt b { display:block; font-size:15px; margin-bottom:2px; }
+  .alt audio { margin:4px 0 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Scenes 6 + 7: ending option A (new audio)</h1>
+  <p class="sub">Short laughs (his 12.3 to 13.18, hers 12.75 to 13.70, each 1.5 dB quieter), then 5.5 s of quiet:
+    the music starts its rise at 13.8, the kitchen stays low and thins 17.2 to 18.4 as the lane outside comes up.
+    Last chord 19.19, end 20.99, as before. Everything up to 12.2 is the same sound as the approved mix.</p>
+  <div class="alt">
+    <b>New: ending A (full Scenes 6 + 7)</b>
+    <audio id="a" controls preload="auto" src="S6S7-v3-endingA.mp3"></audio>
+    <div class="bar" id="bar"><div class="ph" id="ph"></div></div>
+    <div class="clock" id="clock">0.00 s</div>
+    <table id="tbl" style="margin-top:10px"></table>
+    <b style="margin-top:16px">Old: the approved mix, for comparison</b>
+    <audio controls preload="none" src="S6S7-FINAL-music.mp3"></audio>
+  </div>
+</main>
+<script>
+const a = document.getElementById('a'), bar = document.getElementById('bar'), ph = document.getElementById('ph');
+const clock = document.getElementById('clock'), tbl = document.getElementById('tbl');
+const off = 0.35; let T = null, rows = [];
+const WHO = { BETA: 'HIM', MUMMY: 'MOTHER' }, COL = { BETA: 'var(--him)', MUMMY: 'var(--mum)' };
+const LABEL = { laugh_burst: 'his laugh (one burst)', head_to_shoulder: 'her head on his shoulder',
+  pull_back: 'the camera starts moving away (music rise from 13.8)', house_fades: 'kitchen thins, the lane outside comes up',
+  wide: 'THE WIDE: the last chord', eave_drip: 'one drip off the porch eave', end: 'THE END' };
+fetch('timing-v3.json?' + Date.now()).then(r => r.json()).then(t => {
+  T = t; const items = [];
+  t.lines.forEach(l => items.push({ at: l.voice_on, html: `<span class="who ${l.speaker}">${WHO[l.speaker]}</span>${l.text}` }));
+  Object.entries(LABEL).forEach(([k, s]) => { if (k in t.beats) items.push({ at: [].concat(t.beats[k])[0], html: `<span class="beat">${s}</span>` }); });
+  t.cuts.forEach(c => items.push({ at: c.t, html: `<span class="cutl">${c.id}: ${c.camera}</span>` }));
+  items.sort((x, y) => x.at - y.at);
+  items.forEach(it => { const tr = document.createElement('tr'); tr.dataset.at = it.at;
+    tr.innerHTML = `<td class="t">${it.at.toFixed(2)}</td><td>${it.html}</td>`;
+    tr.querySelector('.t').onclick = () => { a.currentTime = Math.max(0, it.at + off - 0.3); a.play(); };
+    tbl.appendChild(tr); rows.push(tr); });
+  const len = t.file.ends_at_t + off, x = s => ((s + off) / len * 100) + '%';
+  t.lines.forEach(l => { const d = document.createElement('div'); d.className = 'seg'; d.style.background = COL[l.speaker];
+    d.style.left = x(l.voice_on); d.style.width = ((l.end - l.voice_on) / len * 100) + '%'; bar.appendChild(d); });
+  t.cuts.forEach(c => { const d = document.createElement('div'); d.className = 'ct'; d.style.left = x(c.t); bar.appendChild(d); });
+});
+const total = () => (T ? T.file.ends_at_t : 20.99) + off;
+bar.onclick = e => { const r = bar.getBoundingClientRect(); a.currentTime = (e.clientX - r.left) / r.width * total(); };
+a.ontimeupdate = () => { ph.style.left = (a.currentTime / total() * 100) + '%'; const s = a.currentTime - off;
+  clock.textContent = `scene time ${s.toFixed(2)} s`;
+  let cur = null; rows.forEach(r => { if (+r.dataset.at <= s) cur = r; r.classList.remove('on'); }); if (cur) cur.classList.add('on'); };
+</script>
+</body>
+</html>

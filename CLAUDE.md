@@ -78,6 +78,7 @@ brand) is not this brand.
 | `.claude/skills/reel-art/SKILL.md` | Any ChatGPT image or art-agent brief (load it first) |
 | `.claude/skills/reel-expression/SKILL.md` | Any face or emotional pose: face recipes and wording before drawing, the expression review of every batch |
 | `.claude/skills/reel-qa/SKILL.md` | Any render (one scene or the whole reel) before Sourabh sees it: independent QA |
+| `.claude/skills/hand-action/SKILL.md` | Any hand/arm action with contact (reach, tap, eat, hand over): the approved kitchen method |
 | `.claude/skills/hair-wind/SKILL.md` | Hair moving in wind or a breeze from a still (method, wind table, checks) |
 | `.claude/skills/insta-upload/SKILL.md` | Posting a reel or trial reel by API, token, API errors |
 | `.claude/skills/reel-analytics/SKILL.md` | Any reel numbers: how a reel did, drop-off, best reel, audience (live API) |

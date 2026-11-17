@@ -14,9 +14,10 @@ from PIL import Image, ImageDraw
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
 FPS = int(sys.argv[sys.argv.index("--fps") + 1]) if "--fps" in sys.argv else 24
-MP4 = HERE / ("thoda-waqt-S1-S5.mp4" if FPS == 24 else f"thoda-waqt-S1-S5-{FPS}fps.mp4")
-P = json.load(open(HERE / f"plan-s5-{FPS}.json"))
-QA = HERE / "work" / f"qa-s5-{FPS}"
+SUFFIX = __import__("os").environ.get("JOIN_SUFFIX", "")   # join8: "-qafix"
+MP4 = HERE / (f"thoda-waqt-S1-S5{SUFFIX}.mp4" if FPS == 24 else f"thoda-waqt-S1-S5{SUFFIX}-{FPS}fps.mp4")
+P = json.load(open(HERE / f"plan-s5-{FPS}{SUFFIX}.json"))
+QA = HERE / "work" / f"qa-s5-{FPS}{SUFFIX}"
 QA.mkdir(parents=True, exist_ok=True)
 SR = 48000
 R = P["reel_starts"]
@@ -148,7 +149,7 @@ for k in ("s1", "s2", "s3", "s4", "s5"):
 rep["sync_vs_scene_files"] = sync
 
 # ---- S4 > S5 against the approved join: 24 fps reel frames from 3 s before the dissolve to 1 s after it against
-#      anim/S5/S4S5-join-v2.mp4 (S4 frames 62..173 + S5-v2); 30 fps: the rest of Scene 5 against its own file.
+#      anim/S5/S4S5-join-v5.mp4 (S4 frames 62..173 + S5-v5; v5 2026-11-17); 30 fps: the rest of Scene 5 against its own file.
 def grab(p, a, n):
     o = subprocess.run(["ffmpeg", "-v", "error", "-i", str(p), "-vf", f"select=between(n\\,{a}\\,{a + n - 1})", "-vsync",
                         "0", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout
@@ -158,14 +159,50 @@ def grab(p, a, n):
 r5 = round(R["s5"] * FPS)
 if FPS == 24:
     a = grab(MP4, r5 - 72, 96)
-    b = grab(HERE.parent / "S5/S4S5-join-v2.mp4", 112 - 72, 96)
-    rep["s4s5_vs_join_v2"] = dict(frames=len(a), mean_abs=round(float(np.abs(a - b).mean()), 3),
+    b = grab(HERE.parent / "S5/S4S5-join-v5.mp4", 112 - 72, 96)
+    rep["s4s5_vs_join_v5"] = dict(frames=len(a), mean_abs=round(float(np.abs(a - b).mean()), 3),
                                   max_frame=round(float(np.abs(a - b).mean((1, 2, 3)).max()), 3))
 nd = len(P["d3"])
 a = grab(MP4, r5 + nd, 48)
-b = grab(HERE.parent / ("S5/S5-v2.mp4" if FPS == 24 else "S5/S5-v2-30fps.mp4"), nd, 48)
+b = grab(HERE.parent / ("S5/S5-v5.mp4" if FPS == 24 else "S5/S5-v5-30fps.mp4"), nd, 48)
 rep["s5_after_dissolve_vs_file"] = dict(frames=len(a), mean_abs=round(float(np.abs(a - b).mean()), 3))
-json.dump(rep, open(HERE / f"qa-s5-{FPS}.json", "w"), indent=1)
+
+
+# ---- Scene 5's sound in the reel = S5 v5's (audio/S5/S5-FINAL-music.wav, mix_s5.py v5): the reel's scene-level wav
+#      (before the reel gain/limiter) against the S5 file from the end of the 0.2 s handover crossfade; and the final
+#      MP4's laugh window (S5 t 11.2 to 12.3) against the S5 v5 and v4 MP4s (level-matched residual).
+def wav(p):
+    return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(p), "-ac", "2", "-ar", str(SR), "-f",
+                                         "f32le", "-"], capture_output=True).stdout, np.float32).reshape(-1, 2)
+
+
+au = json.load(open(HERE / f"audio-s5-{FPS}.json"))
+lvl = wav(HERE / "work" / f"reel-s5-{FPS}-scenelevel.wav")
+s5w = wav(HERE.parents[1] / "audio/S5/S5-FINAL-music.wav")
+a5 = int(round(R["s4"] * SR)) + int(round(7.25 * SR))     # as join_s1_s5.build_audio at["s5a"]
+res = {}
+if a5 is not None:
+    k0 = int(0.25 * SR)
+    n5 = min(len(s5w) - k0, len(lvl) - a5 - k0) - int(0.6 * SR)     # before the reel's 0.55 s end fade
+    d = lvl[a5 + k0:a5 + k0 + n5] - s5w[k0:k0 + n5]
+    res["scenelevel_vs_S5_FINAL_v5_max_abs"] = float(np.abs(d).max())
+    res["scenelevel_vs_S5_FINAL_v5_resid_db"] = round(float(10 * np.log10(np.mean(d ** 2) / np.mean(s5w[k0:k0 + n5] ** 2) + 1e-20)), 1)
+t_a, t_b = R["s5"] + 11.2 + 0.35, R["s5"] + 12.3 + 0.35   # reel seconds (Scene 5's file time = its t + 0.35)
+seg = x[int(t_a * SR):int(t_b * SR)].mean(1)
+for tag, f in (("v5", "S5/S5-v5.mp4" if FPS == 24 else "S5/S5-v5-30fps.mp4"), ("v4", "S5/S5-v4.mp4")):
+    y = wav(HERE.parent / f).mean(1)
+    best = None
+    for L in range(-1440, 1441, 8):                     # +-30 ms (AAC priming; 30 fps: S5 sound 1/60 s off its picture)
+        i0 = int((11.2 + 0.35) * SR) + L
+        yy = y[i0:i0 + len(seg)]
+        if len(yy) < len(seg):
+            continue
+        g = float(np.dot(seg, yy) / (np.dot(yy, yy) + 1e-12))
+        r = float(10 * np.log10(np.mean((seg - g * yy) ** 2) / np.mean(seg ** 2)))
+        best = r if best is None or r < best else best
+    res[f"laugh_window_vs_{tag}_resid_db"] = round(best, 1)
+rep["s5_audio_is_v5"] = res
+json.dump(rep, open(HERE / f"qa-s5-{FPS}{SUFFIX}.json", "w"), indent=1)
 print(json.dumps({k: v for k, v in rep.items() if k not in ("joins",)}, indent=1)[:6000])
 for j in J:
     print(j["name"], "max step", j["max_step"], "scene median", j["median_scene_step"], "click", j["max_sample_step_+-50ms"],

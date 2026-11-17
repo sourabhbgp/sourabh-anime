@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thoda Waqt S5 v5</title>
+<style>
+  :root { --bg:#0f1418; --card:#182027; --ink:#e8edf1; --dim:#93a1ad; --acc:#f2c46b; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui, -apple-system, Segoe UI, sans-serif; }
+  main { max-width:520px; margin:0 auto; padding:24px 16px 64px; }
+  h1 { font-size:20px; margin:0 0 6px; }
+  .card { background:var(--card); border-radius:10px; padding:10px; }
+  video { width:100%; border-radius:6px; background:#000; }
+  p { color:var(--dim); font-size:14px; }
+  button { background:var(--acc); color:#111; border:0; border-radius:6px; padding:8px 12px; font:inherit; cursor:pointer; }
+</style>
+</head>
+<body>
+<main>
+<h1>Scene 5 v5: all three laugh</h1>
+<div class="card">
+  <video id="v" controls playsinline preload="auto" src="http://127.0.0.1:8771/S5/S5-v5.mp4"></video>
+  <p><button id="j">Play the laugh (from 10.0)</button></p>
+  <p>Last 2 seconds: B (right), A (middle) and him (left) each laugh in their own voice, staggered, each mouth opening and closing on its own laugh.</p>
+</div>
+</main>
+<script>
+  const v = document.getElementById('v');
+  document.getElementById('j').addEventListener('click', () => { v.currentTime = 10.0; v.play().catch(() => {}); });
+</script>
+</body>
+</html>

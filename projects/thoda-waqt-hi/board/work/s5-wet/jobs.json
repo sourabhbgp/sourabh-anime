@@ -1,0 +1,22 @@
+{
+ "jobs": [
+  {
+   "id": "stall-spring-wet",
+   "aspect": "9:16",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S0-stall-spring.png"
+   ],
+   "out": "projects/thoda-waqt-hi/board/work/s5-wet/spring-wet.png",
+   "prompt": "EDIT image 1. Keep the SAME place, camera, framing and every landmark on the same pixels and shapes: the rain tree, its branches and pink puffs, the cream house and black water tank, the cables, the saffron tarp on the bamboo poles with the marigold strings, the whitewashed wall, the bench, the blue stool, the mint-green kiosk with the mango-leaf toran, the uncle wiping a glass, the kettle, the bondas box, the bananas, the drain grate. Change ONLY the weather and light. It is now the same evening JUST AFTER A RAIN SHOWER (Bengaluru's usual 4 pm rain): the rain has STOPPED, no falling rain, no rain streaks, but everything is wet. The sky clearing: broken soft grey-white rain clouds parting, patches of washed blue, and a soft warm LOW SUN breaking through from picture LEFT, about 5:30 pm, golden light glinting on every wet surface. Wet details: the paver footpath dark and glistening with thin bright sheen, the fallen pink blossoms wet and stuck flat to the pavers and the road, the kerb dark with damp; the asphalt road DARK and wet with soft warm reflections of the tree, the tarp and the kiosk, and two or three shallow puddles near the kerb catching the golden sky; small drops hanging along the tarp's lower edge and the tin roof's edge; the old bench plank darker and damp with a few beads of water (one dry folded cloth may lie on its left end); the tree's leaves washed fresh and glossy with tiny drops; the whitewashed wall with a slightly darker damp band at its foot; a little extra steam from the kettle. Softer, cleaner air than before. No people added. No text."
+  },
+  {
+   "id": "stall-reverse-wet",
+   "aspect": "9:16",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S0-stall-spring-reverse.png"
+   ],
+   "out": "projects/thoda-waqt-hi/board/work/s5-wet/reverse-wet.png",
+   "prompt": "EDIT image 1. Keep the SAME place, camera, framing and every landmark on the same pixels and shapes: the rain tree trunk and canopy with pink puffs, the bamboo pole with marigolds, the saffron tarp, the whitewashed wall, the grass, the old bench, the lane, the houses, gates and the electric pole. Change ONLY the weather and light. It is now the same evening JUST AFTER A RAIN SHOWER (Bengaluru's usual 4 pm rain): the rain has STOPPED, no falling rain, no rain streaks, but everything is wet. The sky clearing: broken soft grey-white rain clouds parting, patches of washed blue, and a soft warm LOW SUN breaking through from picture LEFT, about 5:30 pm, golden light glinting on every wet surface. Wet details: the paver footpath dark and glistening with thin bright sheen, the fallen pink blossoms wet and stuck flat to the pavers and the road, the kerb dark with damp; the lane's asphalt DARK and wet with soft warm reflections of the trees and houses and two or three shallow puddles along the kerb catching the golden sky; small drops hanging along the tarp's lower edge; the old bench plank darker and damp with beads of water; the leaves washed fresh and glossy with tiny drops; the wall with a slightly darker damp band at its foot. Softer, cleaner air. No people. No text."
+  }
+ ]
+}

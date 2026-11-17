@@ -1,6 +1,16 @@
 # State
 
-**On "resume": read `projects/thoda-waqt-hi/HANDOFF-2026-11-17-evening.md` first.**
+**On "resume": read `projects/thoda-waqt-hi/HANDOFF-2026-11-18.md` first.**
+
+
+## 2026-11-18 (04:10): Thoda Waqt VIDEO COMPLETE, posting tomorrow (branch `reel/10-thoda-waqt`)
+
+- Final master `anim/JOIN/thoda-waqt-FULL(-30fps).mp4`, 2:30.7 (S1 footsteps + E3 song-ending hold, S2 v14, S3 v5g,
+  S4 v5, S5 v6, S6+7 v6: new walk cut on the gate touch, kitchen GIF method + steady shoulder, short laugh ending,
+  E1 true final chord). All QA items fixed or parked by him. Instagram version = Edits project "THODA WAQT POST"
+  (two library songs, 46.5 s licensed; export checked). YouTube version dropped for now.
+- NEXT: caption + cover, he posts FROM EDITS, Facebook via share (free-music backup if muted), friends' consent.
+- New skill `hand-action` (the kitchen method). Modal free credit used up.
 
 ## 2026-11-17 (evening): Thoda Waqt: Scenes 1-5 FINAL, Scenes 6+7 being finished, full film 2:30 joined (branch `reel/10-thoda-waqt`)
 

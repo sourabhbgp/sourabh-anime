@@ -1,0 +1,247 @@
+{
+ "export": "THODA-WAQT-POST-export.mp4",
+ "master": "anim/JOIN/thoda-waqt-FULL-30fps.mp4",
+ "cut": 40.3,
+ "s2_s3_centre": 68.23333333333333,
+ "duet_first_cue": 81.433,
+ "probe_export": {
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+   {
+    "codec_name": "hevc",
+    "width": 1080,
+    "height": 1920,
+    "r_frame_rate": "30/1",
+    "bit_rate": "9344190",
+    "nb_read_packets": "4520"
+   },
+   {
+    "codec_name": "aac",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "bit_rate": "125693",
+    "nb_read_packets": "6491"
+   }
+  ],
+  "format": {
+   "duration": "150.666667"
+  }
+ },
+ "probe_master": {
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+   {
+    "codec_name": "h264",
+    "width": 1080,
+    "height": 1920,
+    "r_frame_rate": "30/1",
+    "bit_rate": "9540107",
+    "nb_read_packets": "4520"
+   },
+   {
+    "codec_name": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "bit_rate": "195400",
+    "nb_read_packets": "7064"
+   }
+  ],
+  "format": {
+   "duration": "150.666667"
+  }
+ },
+ "audio_len_s": {
+  "export": 150.67285416666667,
+  "master": 150.67733333333334
+ },
+ "align": {
+  "delay_samples": 47.69,
+  "gain_db": -0.049
+ },
+ "music_layer_dbfs": {
+  "no_song_0_14.3": {
+   "rms": -40.7,
+   "peak": -14.4
+  },
+  "P1_14.3_23.4": {
+   "rms": -24.2,
+   "swell_21_to_21_6": -19.6
+  },
+  "gap_23.6_30": {
+   "rms": -51.6,
+   "peak": -17.2
+  },
+  "hit_30.0_30.6": -22.5,
+  "build_31.1_33.6": -16.6,
+  "peak_bar_34_37": -13.9,
+  "GC_chord_37.9_38.77": -16.1,
+  "join_38.3_39.3_windows_under_-40": 0,
+  "repeat_on_face_39.0_40.3": -23.6,
+  "after_cut_40.3_41.0": -23.7,
+  "gone_41.9_47.9": {
+   "rms": -48.8,
+   "peak": -25.9
+  },
+  "kadhal_lead_47.9_48.6_peak": -33.5,
+  "kadhal_entry_48.4_51.4_per_s": [
+   -45.0,
+   -37.2,
+   -30.5
+  ],
+  "kadhal_bed_53.9_60.9": -29.8,
+  "kadhal_lift_62.9_64.9": -24.6,
+  "kadhal_rise_db": 5.2,
+  "kadhal_out_67.0_68.233": [
+   -33.1,
+   -32.4,
+   -36.9,
+   -38.2,
+   -41.1,
+   -47.9
+  ],
+  "after_s2s3_centre_to_duet": {
+   "rms": -47.2,
+   "peak": -22.2
+  },
+  "repeat_strike_s": 38.79
+ },
+ "cry_song_over_cry_db": {
+  "catch1": 6.3,
+  "exhale": 12.0,
+  "catch2": 19.2
+ },
+ "voice_over_music_db": {
+  "girl": 22.9,
+  "mummy": 30.2
+ },
+ "null_after_s2": {
+  "span": [
+   68.28,
+   150.57
+  ],
+  "residual_vs_master_db": -24.4,
+  "residual_rms_dbfs": -43.6,
+  "residual_peak_dbfs": -15.2,
+  "per_10s": [
+   -27.6,
+   -28.6,
+   -27.6,
+   -23.0,
+   -24.3,
+   -22.1,
+   -23.9,
+   -24.0
+  ]
+ },
+ "null_before_songs_1_14": -22.7,
+ "clicks": [
+  {
+   "t": 14.3,
+   "ratio": 1.86
+  },
+  {
+   "t": 23.4,
+   "ratio": 1.03
+  },
+  {
+   "t": 30.0,
+   "ratio": 1.27
+  },
+  {
+   "t": 30.3,
+   "ratio": 0.46
+  },
+  {
+   "t": 30.6,
+   "ratio": 0.64
+  },
+  {
+   "t": 31.1,
+   "ratio": 3.67
+  },
+  {
+   "t": 31.8,
+   "ratio": 0.81
+  },
+  {
+   "t": 33.533,
+   "ratio": 0.57
+  },
+  {
+   "t": 33.667,
+   "ratio": 0.68
+  },
+  {
+   "t": 33.967,
+   "ratio": 0.64
+  },
+  {
+   "t": 38.767,
+   "ratio": 1.14
+  },
+  {
+   "t": 38.8,
+   "ratio": 0.79
+  },
+  {
+   "t": 41.767,
+   "ratio": 0.95
+  },
+  {
+   "t": 48.0,
+   "ratio": 0.63
+  },
+  {
+   "t": 48.4,
+   "ratio": 1.21
+  },
+  {
+   "t": 49.0,
+   "ratio": 0.73
+  },
+  {
+   "t": 61.1,
+   "ratio": 0.98
+  },
+  {
+   "t": 62.1,
+   "ratio": 0.33
+  },
+  {
+   "t": 68.233,
+   "ratio": 0.01
+  }
+ ],
+ "clicks_max_ratio": 3.67,
+ "loudness_export": {
+  "I": -15.6,
+  "LRA": 16.1,
+  "TP": -1.1
+ },
+ "loudness_master": {
+  "I": -15.2,
+  "LRA": 22.8,
+  "TP": -1.5
+ },
+ "picture_meanabs_vs_master": {
+  "0": 1.32,
+  "600": 1.48,
+  "1207": 1.07,
+  "1208": 1.15,
+  "1209": 0.93,
+  "1210": 0.94,
+  "2047": 1.9,
+  "3000": 1.58,
+  "4000": 1.92,
+  "4519": 0.54
+ },
+ "picture_cut_steps": {
+  "1207>1208": 1.58,
+  "1208>1209": 55.86,
+  "1209>1210": 1.73
+ }
+}

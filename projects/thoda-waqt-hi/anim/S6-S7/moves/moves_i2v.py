@@ -53,8 +53,7 @@ def _patch_attention():
     return "sdpa"
 
 
-@app.function(gpu=GPU, memory=MEM_GB * 1024, timeout=100 * 60, volumes={"/w": vol})
-def generate(clips: list, width: int, height: int, steps: int, shift: float, guide: float) -> dict:
+def _run(clips: list, width: int, height: int, steps: int, shift: float, guide: float) -> dict:
     """clips: [{name, image (bytes), keys [(bytes, pos)], last (bytes or b''), prompt, seed, frames}]."""
     t0 = time.time()
     W0, H0 = width, height
@@ -94,10 +93,57 @@ def generate(clips: list, width: int, height: int, steps: int, shift: float, gui
         p.stdin.write(arr.tobytes()); p.stdin.close(); p.wait()
         out.append({"name": c["name"], "mp4": open("/tmp/out.mp4", "rb").read(), "gen_s": round(time.time() - t1, 1),
                     "shape": [int(T), int(H), int(W)]})
+        # vmwalk fix: keep each finished clip on the volume at once, so a stop never loses a done clip
+        os.makedirs("/w/moves-out", exist_ok=True)
+        open(f"/w/moves-out/{c['name']}.mp4", "wb").write(out[-1]["mp4"]); vol.commit()
         print(c["name"], "done", out[-1]["gen_s"], "s", arr.shape, flush=True)
     return {"clips": out, "load_s": round(t_load, 1), "container_s": round(time.time() - t0, 1), "attention": attn,
             "gpu_name": torch.cuda.get_device_name(0),
             "peak_vram_gb": round(torch.cuda.max_memory_allocated() / 2**30, 1)}
+
+
+@app.function(gpu=GPU, memory=MEM_GB * 1024, timeout=100 * 60, volumes={"/w": vol})
+def generate(clips: list, width: int, height: int, steps: int, shift: float, guide: float) -> dict:
+    return _run(clips, width, height, steps, shift, guide)
+
+
+@app.function(gpu="H100", memory=MEM_GB * 1024, timeout=40 * 60, volumes={"/w": vol})
+def generate_one(clip: dict, width: int, height: int, steps: int, shift: float, guide: float) -> dict:
+    """vmwalk: ONE clip per container (H100), run in parallel with .map; each returns the moment it is done."""
+    return _run([clip], width, height, steps, shift, guide)
+
+
+def _save(here, c, src, spec, r, wall):
+    used = "H100" if "H100" in r["gpu_name"] else "A100-80GB"
+    cost = r["container_s"] / 3600 * (RATE[used] + MEM_GB * 0.008)
+    outp = here / "raw" / f"{c['name']}.mp4"
+    outp.write_bytes(c.pop("mp4"))
+    meta = {"model": "IndexTeam/Index-anisora V3.2 (Wan2.2 i2v-A14B base)", **src, "steps": spec.get("steps", 8),
+            "shift": spec.get("shift", 5.0), "guide": spec.get("guide", 1.0), "fps": 16, "gpu": used, **c, **r,
+            "container_cost_usd": round(cost, 3), "wall_s": round(wall, 1)}
+    outp.with_suffix(".json").write_text(json.dumps(meta, indent=1))
+    print(json.dumps({"clip": c["name"], "gpu": used, "container_s": r["container_s"], "load_s": r["load_s"],
+                      "gen_s": c["gen_s"], "cost_usd": round(cost, 3)}), flush=True)
+    return cost
+
+
+@app.local_entrypoint()
+def parallel(jobs: str):
+    """vmwalk: one H100 container per clip, all at once; each clip is written to raw/ as soon as it comes back."""
+    here = pathlib.Path(__file__).resolve().parent
+    spec = json.loads(pathlib.Path(jobs).read_text())
+    clips = [{"name": c["name"], "image": (here / c["image"]).read_bytes(),
+              "last": (here / c["last"]).read_bytes() if c.get("last") else b"", "keys": [],
+              "width": c.get("width", spec["width"]), "height": c.get("height", spec["height"]),
+              "prompt": c["prompt"], "seed": c.get("seed", 4096), "frames": c.get("frames", spec["frames"])}
+             for c in spec["clips"]]
+    by = {c["name"]: c for c in spec["clips"]}
+    t0 = time.time(); total = 0.0
+    args = (spec["width"], spec["height"], spec.get("steps", 8), spec.get("shift", 5.0), spec.get("guide", 1.0))
+    for r in generate_one.map(clips, *[[a] * len(clips) for a in args], order_outputs=False):
+        c = r.pop("clips")[0]
+        total += _save(here, c, by[c["name"]], spec, r, time.time() - t0)
+    print(json.dumps({"run": jobs, "total_cost_usd": round(total, 3), "wall_s": round(time.time() - t0, 1)}))
 
 
 @app.local_entrypoint()

@@ -11,7 +11,11 @@ from scipy import signal
 HERE = Path(__file__).resolve().parent
 AU = HERE.parent
 SR = 48000
-T = json.loads((HERE / "timing.json").read_text())
+import os
+V4 = os.environ.get("V4") == "1"   # V4=1 checks the shorter ending (S6S7-v4-short, stems-v4, timing-v4)
+V3 = os.environ.get("V3") == "1"   # V3=1 checks the ending option A mix (S6S7-v3-endingA, stems-v3, timing-v3)
+VER = "v4" if V4 else "v3" if V3 else ""
+T = json.loads((HERE / (f"timing-{VER}.json" if VER else "timing.json")).read_text())
 T0 = T["file"]["starts_at_t"]
 
 
@@ -44,7 +48,7 @@ def sl(x, a, b):
     return x[int(round((a - T0) * SR)):int(round((b - T0) * SR))]
 
 
-out = HERE / "S6S7-FINAL-music.wav"
+out = HERE / T["file"]["name"]
 I, tp, stmax = ebu(out)
 print(f"master: integrated {I:.1f} LUFS, true peak {tp:.1f} dBTP, max short-term {stmax:.1f}")
 mp4 = HERE / "_chk.m4a"
@@ -65,7 +69,7 @@ lv = [rms_db(x[i:i + w]) for i in range(0, int(1.2 * SR), w)]
 print("first 1.2 s RMS per 0.1 s:", " ".join(f"{v:.0f}" for v in lv))
 
 # stems: voice over music and over music + bed, phone band (300 Hz to 4 kHz)
-st = {k: load(HERE / "stems" / f"{k}.wav") for k in ["voice", "bed", "fx", "s5tail", "music"]}
+st = {k: load(HERE / (f"stems-{VER}" if VER else "stems") / f"{k}.wav") for k in ["voice", "bed", "fx", "s5tail", "music"]}
 V = band(st["voice"], 300, 4000)
 M = band(st["music"], 300, 4000)
 Bd = band(st["bed"] + st["fx"] + st["s5tail"], 300, 4000)
@@ -85,6 +89,10 @@ d2 = np.abs(np.diff(m, 2))
 loc = np.sqrt(np.convolve(m ** 2, np.ones(480) / 480, "same"))[1:-1] + 1e-4
 clk = np.flatnonzero(d2 > 40 * loc)
 print("clicks:", len(clk), np.unique(np.round(clk / SR + T0, 2))[:12])
+if "splice" in T["music"]:  # the v4 splice: the mix and the music stem around it, per 25 ms (a seam shows as a step)
+    c = T["music"]["splice"]["centre_t"]
+    print("splice %.2f: clicks within 0.3 s: %d" % (c, int(np.sum(np.abs(clk / SR + T0 - c) < 0.3))))
+    print("  music stem per 25 ms:", " ".join(f"{rms_db(sl(st['music'], s, s + 0.025)):.0f}" for s in np.arange(c - 0.3, c + 0.3, 0.025)))
 e = np.array([rms_db(x[i:i + int(0.05 * SR)]) for i in range(0, len(x) - int(0.05 * SR), int(0.05 * SR))])
 print(f"dropouts (50 ms < -60 dBFS): {int(np.sum(e < -60))}")
 mono = x.mean(1)

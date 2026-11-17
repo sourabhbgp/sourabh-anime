@@ -143,7 +143,7 @@ for k in ("s1", "s2", "s3", "s4", "s5", "s6"):
                                       "f32le", "-"], capture_output=True).stdout, np.float32).reshape(-1, 2)
     a0 = R[k] + (0.5 if k != "s4" else 0.5)
     t_scene = 0.5 if k != "s4" else 0.5
-    dur = {"s1": 34.0, "s2": 29.0, "s3": 44.0, "s4": 6.5, "s5": 11.0, "s6": 20.3}[k]
+    dur = {"s1": 34.0, "s2": 29.0, "s3": 44.0, "s4": 6.5, "s5": 11.0, "s6": 18.7}[k]
     seg_r = env(x[int(a0 * SR):int((a0 + dur) * SR)])
     seg_s = env(y[int(t_scene * SR):int((t_scene + dur) * SR)])
     nn = min(len(seg_r), len(seg_s))
@@ -155,7 +155,7 @@ for k in ("s1", "s2", "s3", "s4", "s5", "s6"):
 rep["sync_vs_scene_files"] = sync
 
 # ---- S4 > S5 against the approved join: 24 fps reel frames from 3 s before the dissolve to 1 s after it against
-#      anim/S5/S4S5-join-v2.mp4 (S4 frames 62..173 + S5-v2); 30 fps: the rest of Scene 5 against its own file.
+#      anim/S5/S4S5-join-v5.mp4 (S4 frames 62..173 + S5-v2); 30 fps: the rest of Scene 5 against its own file.
 def grab(p, a, n):
     o = subprocess.run(["ffmpeg", "-v", "error", "-i", str(p), "-vf", f"select=between(n\\,{a}\\,{a + n - 1})", "-vsync",
                         "0", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout
@@ -165,12 +165,12 @@ def grab(p, a, n):
 r5 = round(R["s5"] * FPS)
 if FPS == 24:
     a = grab(MP4, r5 - 72, 96)
-    b = grab(HERE.parent / "S5/S4S5-join-v2.mp4", 112 - 72, 96)
-    rep["s4s5_vs_join_v2"] = dict(frames=len(a), mean_abs=round(float(np.abs(a - b).mean()), 3),
+    b = grab(HERE.parent / "S5/S4S5-join-v5.mp4", 112 - 72, 96)
+    rep["s4s5_vs_join_v5"] = dict(frames=len(a), mean_abs=round(float(np.abs(a - b).mean()), 3),
                                   max_frame=round(float(np.abs(a - b).mean((1, 2, 3)).max()), 3))
 nd = len(P["d3"])
 a = grab(MP4, r5 + nd, 48)
-b = grab(HERE.parent / ("S5/S5-v2.mp4" if FPS == 24 else "S5/S5-v2-30fps.mp4"), nd, 48)
+b = grab(ROOT / "projects/thoda-waqt-hi" / P["files"]["s5"], nd, 48)
 rep["s5_after_dissolve_vs_file"] = dict(frames=len(a), mean_abs=round(float(np.abs(a - b).mean()), 3))
 # S5 > S6: the reel's frames from 2.5 s before Scene 6's file start to 2.5 s after it against the two files laid as
 # designed (Scene 5's file to its frame s6_at, then Scene 6+7's file from its frame 0)
@@ -178,7 +178,7 @@ r6 = round(R["s6"] * FPS)
 s6a = P["s6_at_s5_file_frame"]
 k6 = round(2.5 * FPS)
 a = grab(MP4, r6 - k6, 2 * k6)
-b = np.concatenate([grab(HERE.parent / ("S5/S5-v2.mp4" if FPS == 24 else "S5/S5-v2-30fps.mp4"), s6a - k6, k6),
+b = np.concatenate([grab(ROOT / "projects/thoda-waqt-hi" / P["files"]["s5"], s6a - k6, k6),
                     grab(ROOT / "projects/thoda-waqt-hi" / P["files"]["s6"], 0, k6)])
 dd = np.abs(a - b).mean((1, 2, 3))
 rep["s5s6_vs_files"] = dict(frames=len(a), mean_abs=round(float(dd.mean()), 3), max_frame=round(float(dd.max()), 3))

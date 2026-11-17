@@ -1,0 +1,23 @@
+{
+ "defaults": {
+  "aspect": "1:1"
+ },
+ "jobs": [
+  {
+   "id": "b04-half",
+   "out": "projects/thoda-waqt-hi/anim/S5/faces3/raw/b04-half.png",
+   "refs": [
+    "projects/thoda-waqt-hi/anim/S5/faces3/base/b04-eo-1024.png"
+   ],
+   "prompt": "Square 1:1 frame. Edit this exact picture. Keep EVERYTHING identical, pixel for pixel: the same framing and size, the same head position and angle, the hair and every hair strand, the ears, the nose, the OPEN EYES and eyebrows exactly as they are (same irises, highlights, lids and gaze), the neck, the clothes, the skin colour, the warm golden late-afternoon light and shadows, the background, the same anime cel style with clean dark ink outlines and flat cel colour; do not simplify, do not move, resize or redraw anything. ONLY the mouth changes (the lips and the opening, the jaw a hair with it, the cheeks right beside it). He is a slim young man in three-quarter profile, laughing toward his friends on the left, eye open and bright. The SAME laugh with the mouth HALF as open: the opening about half as tall as the original, the upper teeth along the top, less of the dark inside and the tongue; the cheeks still pushed up. The mouth keeps its exact place and size on the face, the corners where they are; ONE upper lip line and ONE lower lip with ONE clean contour (never a second line or a double lower lip, never two chins); the same lip and ink colours as the original; no new wrinkles; the chin outline moves only as much as the jaw needs. Eyes dry, no tears. No text, no labels."
+  },
+  {
+   "id": "b04-smile",
+   "out": "projects/thoda-waqt-hi/anim/S5/faces3/raw/b04-smile.png",
+   "refs": [
+    "projects/thoda-waqt-hi/anim/S5/faces3/base/b04-eo-1024.png"
+   ],
+   "prompt": "Square 1:1 frame. Edit this exact picture. Keep EVERYTHING identical, pixel for pixel: the same framing and size, the same head position and angle, the hair and every hair strand, the ears, the nose, the OPEN EYES and eyebrows exactly as they are (same irises, highlights, lids and gaze), the neck, the clothes, the skin colour, the warm golden late-afternoon light and shadows, the background, the same anime cel style with clean dark ink outlines and flat cel colour; do not simplify, do not move, resize or redraw anything. ONLY the mouth changes (the lips and the opening, the jaw a hair with it, the cheeks right beside it). He is a slim young man in three-quarter profile, laughing toward his friends on the left, eye open and bright. The laugh settling into a big CLOSED-mouth smile: the lips together in one curved dark line, the corner up high, the cheeks pushed up, no teeth, no gap. The mouth keeps its exact place and size on the face, the corners where they are; ONE upper lip line and ONE lower lip with ONE clean contour (never a second line or a double lower lip, never two chins); the same lip and ink colours as the original; no new wrinkles; the chin outline moves only as much as the jaw needs. Eyes dry, no tears. No text, no labels."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "model": "IndexTeam/Index-anisora V3.2 (Wan2.2 i2v-A14B base)",
+ "name": "walk-h100-s1234",
+ "image": "in/walk-first.png",
+ "frames": 41,
+ "seed": 1234,
+ "width": 768,
+ "height": 1152,
+ "prompt": "2D anime, hand-drawn cel animation, Indian home, night after rain, a high view of a wet shining lane beside a small house with a black iron gate and a porch lamp. A young man with spiky black hair, an open blue denim jacket with rolled mustard-yellow cuffs, a navy t-shirt, black shorts and white flip-flops walks calmly up the wet lane toward the gate with a real alternating walk: left foot forward, then right foot forward, then left foot, then right foot, each foot planted flat on the road as the other leg swings past it, his reflection in the wet road moving with him; he reaches the gate, puts his right hand on it and pushes the gate open, it swings away from him, his back now to us. Natural weighted walk, feet planted, no sliding. Locked static camera, no zoom, no pan. The background stays still, nothing else moves. aesthetic score: 6.0. motion score: 3.0. There is no text in the video.",
+ "last": "in/walk-last.png",
+ "steps": 8,
+ "shift": 5.0,
+ "guide": 1.0,
+ "fps": 16,
+ "gpu": "H100",
+ "gen_s": 157.3,
+ "shape": [
+  41,
+  1152,
+  768
+ ],
+ "load_s": 86.6,
+ "container_s": 246.6,
+ "attention": "flash_attn",
+ "gpu_name": "NVIDIA H100 80GB HBM3",
+ "peak_vram_gb": 43.6,
+ "container_cost_usd": 0.323,
+ "wall_s": 262.6
+}

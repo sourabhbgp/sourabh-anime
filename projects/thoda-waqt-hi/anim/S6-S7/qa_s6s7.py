@@ -74,13 +74,19 @@ def strip(name, i0, i1, crop=None, scale=0.25, cols=9):
 
 _spec = importlib.util.spec_from_file_location("b67", str(HERE / "build_s6s7.py"))
 _argv = sys.argv[:]
-sys.argv = [sys.argv[0]]
+V5 = "v5" in mp4.stem
+V4 = "v4" in mp4.stem or V5
+V3 = "v3" in mp4.stem or V4
+SH = 1.81 if V5 else 2.41 if V4 else 0.0   # v4/v5: the strips below name v3-clock times; the file shows them SH earlier
+sys.argv = [sys.argv[0]] + (["--v5"] if V5 else ["--v4"] if V4 else ["--v3"] if V3 else [])
 B = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(B)
 sys.argv = _argv
-CH = json.loads((HERE / "work" / f"charts-{"v2" if "v2" in mp4.stem else "v1"}.json").read_text())["charts"]
+CH = json.loads((HERE / "work" / f"charts-{"v5" if V5 else "v4" if V4 else "v3" if V3 else "v2" if "v2" in mp4.stem else "v1"}.json").read_text())["charts"]
 SHOT = {"S6-03": 3, "S6-04a": 4, "S6-04b": 4, "S6-04c": 4, "S7-01a": 5, "S7-01b": 5, "S7-02a": 6, "S7-02b": 6,
-        "S7-03a": 7}
+        "S7-03a": 7, "P4": 6, "P5": 7 if "v3" in mp4.stem else 6, "P6": 7}
+if V3:   # the kitchen move's faces (P1 room, plate px; the move pastes the plates' own mouths: kvid's charts)
+    B.FBOX.update({"k_him": ["S7-01a", 250, 600, 180], "k_mum": ["S7-01a", 650, 620, 180]})
 
 
 def scr_box(face, t, pad=10):
@@ -98,12 +104,14 @@ def scr_box(face, t, pad=10):
 
 def face_strip(name, face, t0, t1, scale=1.0, cols=8):
     tiles = []
-    for i in range(max(0, i_of(t0)), min(n, i_of(t1))):
-        t = t_of(i)
+    for i in range(max(0, i_of(t0 - SH)), min(n, i_of(t1 - SH))):
+        t = t_of(i) + SH
         im = Image.fromarray(F[i]).crop(scr_box(face, t))
         im = im.resize((int(im.width * scale), int(im.height * scale)), Image.LANCZOS)
         st = CH.get(face, {}).get(str(B.f24(t)), "lids" if face.startswith("him64") else "plate")
-        ImageDraw.Draw(im).text((4, 4), f"{i} {t:.3f} {st}", fill=(255, 255, 0))
+        if V4 and face == "mumP5" and B.f24(t) in B.V4_LIDS["P5"]["mumP5"]:
+            st += " " + B.V4_LIDS["P5"]["mumP5"][B.f24(t)]
+        ImageDraw.Draw(im).text((4, 4), f"{i} {t - SH:.3f} {st}", fill=(255, 255, 0))
         tiles.append(im)
     w = max(im.width for im in tiles)
     h = max(im.height for im in tiles)
@@ -114,22 +122,52 @@ def face_strip(name, face, t0, t1, scale=1.0, cols=8):
 
 
 face_strip("mouth-him63", "him63", 4.15, 6.45, scale=0.9, cols=10)
-face_strip("mouth-him71a", "him71a", 9.25, 10.38, scale=1.6, cols=10)
-face_strip("mouth-mum71b", "mum71b", 10.6, 12.2, scale=1.6, cols=10)
-face_strip("laugh-him71b", "him71b", 12.1, 12.7, scale=1.6, cols=10)
-face_strip("laugh-him72a", "him72a", 12.5, 13.65, scale=0.7, cols=10)
-face_strip("laugh-mum72a", "mum72a", 12.5, 13.65, scale=0.7, cols=10)
-face_strip("laugh-him72b", "him72b", 13.55, 14.5, scale=0.7, cols=10)
-face_strip("laugh-mum72b", "mum72b", 13.55, 14.5, scale=0.7, cols=10)
-face_strip("laugh-two73a", "two73a", 14.3, 15.6, scale=1.0, cols=10)
+if V3:
+    face_strip("mouth-k-him", "k_him", 9.25, 10.45, scale=1.4, cols=10)
+    face_strip("mouth-k-mum", "k_mum", 10.6, 12.2, scale=1.4, cols=10)
+    face_strip("laugh-k-him", "k_him", 12.1, 12.6, scale=1.4, cols=10)
+    face_strip("laugh-himP4", "himP4", 12.5, 13.6, scale=0.8, cols=10)
+    face_strip("laugh-mumP4", "mumP4", 12.5, 13.6, scale=0.8, cols=10)
+    face_strip("laugh-himP5", "himP5", 13.3, 14.2, scale=0.8, cols=10)
+    face_strip("laugh-mumP5", "mumP5", 13.3, 14.2, scale=0.8, cols=10)
+else:
+    face_strip("mouth-him71a", "him71a", 9.25, 10.38, scale=1.6, cols=10)
+    face_strip("mouth-mum71b", "mum71b", 10.6, 12.2, scale=1.6, cols=10)
+    face_strip("laugh-him71b", "him71b", 12.1, 12.7, scale=1.6, cols=10)
+    face_strip("laugh-him72a", "him72a", 12.5, 13.65, scale=0.7, cols=10)
+    face_strip("laugh-mum72a", "mum72a", 12.5, 13.65, scale=0.7, cols=10)
+    face_strip("laugh-him72b", "him72b", 13.55, 14.5, scale=0.7, cols=10)
+    face_strip("laugh-mum72b", "mum72b", 13.55, 14.5, scale=0.7, cols=10)
+    face_strip("laugh-two73a", "two73a", 14.3, 15.6, scale=1.0, cols=10)
 face_strip("blink-7.3", "him64a", 7.15, 7.42, scale=0.8, cols=8)
 face_strip("blink-turn", "him64b", 8.25, 8.4, scale=0.8, cols=8)
+if V4:
+    face_strip("smile-him64b-v4", "him64b", 7.2, 8.4, scale=0.8, cols=10)
 face_strip("blink-turn-c", "him64c", 8.4, 8.55, scale=0.8, cols=8)
 cl = B.CLK
 marks = [0.0] + list(cl["cuts"].values()) + [cl["swaps"]["s601_a_b"], cl["swaps"]["s604_smile_blink"],
                                                cl["swaps"]["s604_turn"], cl["swaps"]["s701_reach"],
-                                               cl["swaps"]["s702_pulse"], 16.2]
+                                               cl["swaps"]["s702_pulse"], 16.2] if not V3 else \
+    [0.0] + [c for c in cl["cuts"].values() if c < 13.0] + [cl["swaps"]["s601_a_b"], cl["swaps"]["s604_smile_blink"],
+     cl["swaps"]["s604_turn"], 10.9, 11.7, 13.3, 15.0, 15.5, 16.0, 16.82]
+if V4:   # the v4 clock: S5 > S6, the walk, the gate cut, S6-02 > S6-03, the hall on (v3 - 2.41)
+    marks = [0.0, 0.5, 0.90, 1.59, 1.59 + 2.6, 4.89, 5.99, 6.79, 8.29, 9.29, 10.19, 10.89, 12.59, 13.09, 13.59, 14.41]
+if V5:   # the v5 clock: the walk as v3 to the touch (1.333), the cut 1.50, then v4 + 0.60
+    marks = [0.0, 0.5, 1.0, 1.333, 1.50] + [round(m + 0.60, 2) for m in marks[3:] if m != 10.89] + [6.58, 11.65]
 for c in marks:
     strip(f"join-{c:05.2f}", i_of(c) - 6 - int(0.13 * fps), i_of(c) + 12 + int(0.13 * fps), scale=0.2, cols=10)
 strip("end", n - 12, n, scale=0.3, cols=6)
+if V3:   # the last hold, every 6th frame from the chord to the end (the rain and the window alive, the eave drip)
+    hold = list(range(i_of(16.82 - SH), n, 6))
+    tiles = [Image.fromarray(F[i]).resize((216, 384)) for i in hold]
+    sh = Image.new("RGB", (216 * 8, 384 * ((len(tiles) + 7) // 8)))
+    for k, (i, im) in enumerate(zip(hold, tiles)):
+        ImageDraw.Draw(im).text((4, 4), f"{i} {t_of(i):.2f}", fill=(255, 255, 0))
+        sh.paste(im, ((k % 8) * 216, (k // 8) * 384))
+    sh.save(OUT / "last-hold.jpg", quality=85)
+    # motion in the last hold: mean abs frame step (a frozen picture would read ~0)
+    st = [float(np.abs(F[i + 1].astype(np.int16) - F[i].astype(np.int16)).mean()) for i in range(i_of(16.9 - SH), n - 7)]
+    print("last hold frame step: min %.3f median %.3f max %.3f" % (min(st), float(np.median(st)), max(st)))
+    with open(OUT / "scripted.txt", "a") as fh:
+        fh.write("last hold frame step (16.9 to the fade): min %.3f median %.3f max %.3f\n" % (min(st), float(np.median(st)), max(st)))
 print("frames", n, "->", OUT)

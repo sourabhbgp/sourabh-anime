@@ -1,0 +1,77 @@
+{
+ "fps": 24,
+ "frames": [
+  430,
+  430
+ ],
+ "threshold": 1.0,
+ "unchanged_median": 0.536,
+ "runs": [
+  {
+   "file_frames": [
+    59,
+    63
+   ],
+   "v3_clock": [
+    3.918,
+    4.085
+   ],
+   "max": 6.15,
+   "where": "S6-02>S6-03 soft cut (#4)"
+  },
+  {
+   "file_frames": [
+    122,
+    122
+   ],
+   "v3_clock": [
+    6.543,
+    6.543
+   ],
+   "max": 1.02,
+   "where": "UNEXPECTED"
+  },
+  {
+   "file_frames": [
+    211,
+    217
+   ],
+   "v3_clock": [
+    10.252,
+    10.502
+   ],
+   "max": 1.56,
+   "where": "kitchen shoulder2 drawings"
+  },
+  {
+   "file_frames": [
+    222,
+    230
+   ],
+   "v3_clock": [
+    10.71,
+    11.043
+   ],
+   "max": 1.71,
+   "where": "kitchen shoulder2 drawings"
+  },
+  {
+   "file_frames": [
+    238,
+    267
+   ],
+   "v3_clock": [
+    11.377,
+    12.585
+   ],
+   "max": 1.73,
+   "where": "kitchen shoulder2 drawings"
+  }
+ ],
+ "unexpected": 1,
+ "audio_identical": true,
+ "audio_md5": [
+  "7cb702c28857df4ebf0dacb0bdf9430d",
+  "7cb702c28857df4ebf0dacb0bdf9430d"
+ ]
+}

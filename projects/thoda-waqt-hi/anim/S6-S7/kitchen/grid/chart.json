@@ -1,0 +1,40 @@
+{
+ "move": "kitchen",
+ "method": "one grid (kgrid): P1 room lock + one fixed mask",
+ "window": [
+  9.0,
+  12.6
+ ],
+ "drawings": [
+  {
+   "frame24": 216,
+   "time": 9.0,
+   "drawing": "P1"
+  },
+  {
+   "frame24": 254,
+   "time": 10.5833,
+   "drawing": "g2"
+  },
+  {
+   "frame24": 258,
+   "time": 10.75,
+   "drawing": "g3"
+  },
+  {
+   "frame24": 262,
+   "time": 10.9167,
+   "drawing": "P2"
+  },
+  {
+   "frame24": 275,
+   "time": 11.4583,
+   "drawing": "g5"
+  },
+  {
+   "frame24": 281,
+   "time": 11.7083,
+   "drawing": "P3"
+  }
+ ]
+}

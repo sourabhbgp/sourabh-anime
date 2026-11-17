@@ -1,0 +1,6 @@
+{"defaults": {"aspect": "9:16"},
+ "jobs": [
+  {"id": "qa23-S3-10-quilt2", "refs": ["projects/thoda-waqt-hi/anim/JOIN/work/qa23/art/raw/S3-10-quilt.png"],
+   "prompt": "Edit image 1 in place. Change ONLY the diamond-stitched blue blanket at the bottom right corner (below the flowered pillow): it becomes the same plain grey-white diamond-stitched quilt as the quilt at the top left of this image, lit by the same cool moonlight (light grey with blue shadows). Keep the blue flowered pillow in front of his face exactly as it is, and keep his face, eyes, hair, shirt, the top-left quilt and the dark blue night light pixel identical. Same anime cel style, same framing.",
+   "out": "projects/thoda-waqt-hi/anim/JOIN/work/qa23/art/raw/S3-10-quilt2.png"}
+ ]}

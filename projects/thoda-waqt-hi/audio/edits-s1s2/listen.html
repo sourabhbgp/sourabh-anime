@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thoda Waqt S1-S2 Edits check</title>
+<style>
+  :root { --bg:#0f1418; --card:#182027; --ink:#e8edf1; --dim:#93a1ad; --mus:#f0b37e; --mas:#5d7385; --voice:#8fc7ff; --beat:#f2c46b; --line:#2a3540; --ok:#8fd19e; --warn:#f2c46b; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui, -apple-system, Segoe UI, sans-serif; }
+  main { max-width:860px; margin:0 auto; padding:20px 16px 64px; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .sub { color:var(--dim); margin:0 0 14px; font-size:14px; }
+  .player { display:flex; gap:16px; flex-wrap:wrap; align-items:flex-start; }
+  video { width:100%; max-width:300px; border-radius:10px; background:#000; }
+  .side { flex:1; min-width:260px; }
+  .tabs { display:flex; gap:8px; flex-wrap:wrap; margin:0 0 8px; }
+  .tabs button { background:var(--card); color:var(--ink); border:1px solid var(--line); border-radius:999px; padding:6px 14px; font:inherit; font-size:14px; cursor:pointer; }
+  .tabs button.on { background:#2b4152; border-color:#4b6a80; }
+  .clock { color:var(--dim); font-variant-numeric:tabular-nums; font-size:14px; }
+  canvas { width:100%; height:170px; background:var(--card); border-radius:8px; cursor:pointer; display:block; margin-top:14px; }
+  .legend { font-size:13px; color:var(--dim); margin:4px 0 0; }
+  .legend span { margin-right:14px; } .legend i { display:inline-block; width:10px; height:10px; border-radius:2px; margin-right:4px; vertical-align:-1px; }
+  h2 { font-size:16px; margin:26px 0 8px; color:var(--dim); font-weight:600; }
+  table { width:100%; border-collapse:collapse; font-size:15px; }
+  td { padding:7px 6px; border-bottom:1px solid var(--line); vertical-align:top; }
+  td.t { width:66px; color:var(--dim); font-variant-numeric:tabular-nums; cursor:pointer; white-space:nowrap; }
+  tr.on td { background:#22303b; }
+  .ok { color:var(--ok); font-weight:700; } .warn { color:var(--warn); font-weight:700; }
+  .note { color:var(--dim); font-size:14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Thoda Waqt Scenes 1 and 2, exported from Edits</h1>
+  <p class="sub">Edits project "THODA WAQT S1-S2 CHECK": our master plus Dil Ki Khamoshi and Kadhal Rojave. <b>v2 = the hold</b>: Scene 1 stays 0.57 s longer, so the cut to the morning lands on the song's resolving chord (0:37.0). Pick a version, then switch the sound to compare at the same moment.</p>
+
+  <div class="tabs" id="vers">
+    <button data-v="dip" class="on">v2 hold, WITH cry dips</button>
+    <button data-v="nodip">v2 hold, NO dips</button>
+    <button data-v="v1">v1 (before the hold)</button>
+  </div>
+  <p class="note" id="vnote"></p>
+
+  <div class="player">
+    <video id="v" src="S1S2-edits-export-v2.mp4" controls playsinline preload="auto"></video>
+    <div class="side">
+      <div class="tabs" id="tabs">
+        <button data-src="export" class="on">Edits export (with songs)</button>
+        <button data-src="master">Our master (no songs)</button>
+        <button data-src="music" >Songs only (export minus master)</button>
+      </div>
+      <div class="clock" id="clock">0:00.0</div>
+      <audio id="mus" src="music-only-v2.mp3" preload="auto"></audio>
+      <p class="note">Click a time below or on the graph to jump there. "Songs only" plays the measured difference over the muted picture (a little codec hiss is left under the speech).</p>
+    </div>
+  </div>
+
+  <canvas id="cv" width="1600" height="340"></canvas>
+  <div class="legend"><span><i style="background:var(--mus)"></i>songs (export minus master)</span><span><i style="background:var(--mas)"></i>our master</span><span><i style="background:var(--voice)"></i>dialogue</span><span><i style="background:var(--beat)"></i>cue points</span></div>
+
+  <h2>Listen for</h2>
+  <table id="cues"></table>
+</main>
+<script>
+const V = {
+  dip:   {exp:"S1S2-edits-export-v2.mp4", mas:"S1S2-master-cut-v2-30fps.mp4", mus:"music-only-v2.mp3", env:"envelope-v2.json", dur:65.3,
+          marks:[14.3,16.0,21.5,30.1,33.6,37.0,45.1,58.8,64.933],
+          note:"v2 with the two cry dips (Fixes 2): the song is lowered a little under his first sob (0:30.5) and under the catch at 0:33.6."},
+  nodip: {exp:"S1S2-edits-export-v2-nodip.mp4", mas:"S1S2-master-cut-v2-30fps.mp4", mus:"music-only-v2-nodip.mp3", env:"envelope-v2-nodip.json", dur:65.3,
+          marks:[14.3,16.0,21.5,30.1,33.6,37.0,45.1,58.8,64.933],
+          note:"v2 without the dips: the same hold, the song under his cry as approved (no dip)."},
+  v1:    {exp:"S1S2-edits-export.mp4", mas:"S1S2-master-cut-30fps.mp4", mus:"music-only.mp3", env:"envelope.json", dur:64.733,
+          marks:[14.3,16.0,21.5,30.1,36.433,44.533,58.233,64.367],
+          note:"v1, before the hold: the cut at 0:36.43, one beat before the song resolves."},
+};
+const CUES2 = [
+  [0, "No music at all under the five lines (girl, him, girl)."],
+  [13.5, "Violin comes in from 14.3, in by 15, first swell at 0:16.0."],
+  [19.5, "Bigger bar under her walking away, swell at 0:21.5, then the song's own decay, gone by 0:23.4."],
+  [24.0, "The pause: only rain, 0:23.4 to 0:30.0. The song comes back ON its hit at 0:30.1."],
+  [30.3, "His cry under the song (0:30.5 to 0:34). Compare WITH dips and NO dips here: is the cry heard?"],
+  [33.4, "The catch at 0:33.6 (the second dip in the dip version), then the build to the loudest bar on his face (0:36.1)."],
+  [36.0, "THE HOLD: his face stays 0.57 s longer; the cut to the morning lands at 0:37.0 exactly as the song resolves."],
+  [37.0, "Morning: the resolved chord rings under the first second, then eases out, gone by 0:39.1 (before the new section)."],
+  [42.3, "Mummy's line 'Raat bhar soya nahi?': no music under it."],
+  [45.1, "Kadhal Rojave enters on his head lift (0:45.1, 3 s fade in)."],
+  [57.0, "The lift: +5 dB from 0:57.8, full on head to shoulder (0:58.8)."],
+  [61.5, "Fades out 1:01.9 to 1:04.93, silent before the dissolve ends (1:05.3)."],
+];
+const CUES1 = [
+  [0, "No music at all under the five lines (girl, him, girl). Measured: none, only codec hiss."],
+  [13.5, "Violin comes in from 14.3, in by 15, first swell at 0:16.0."],
+  [19.5, "Bigger bar under her walking away, swell at 0:21.5, then the song's own decay, gone by 0:23.4."],
+  [24.0, "The pause: only rain, 0:23.4 to 0:30.0. The song comes back ON its hit at 0:30.1."],
+  [30.3, "His cry under the song (0:30.5 to 0:34)."],
+  [33.5, "Build to the loudest moment at 0:36.1, right on the hair match cut (0:36.43)."],
+  [36.43, "Morning: the song eases out under Scene 2, gone by 0:39.1. No new section starts."],
+  [41.8, "Mummy's line 'Raat bhar soya nahi?' (0:42.2 to 0:44.0): no music under it."],
+  [44.5, "Kadhal Rojave enters on his head lift (0:44.53, 3 s fade in)."],
+  [56.5, "The lift: +5 dB from 0:57.2, full on head to shoulder (0:58.23)."],
+  [61.0, "Fades out 1:01.4 to 1:04.37, silent before the dissolve ends (1:04.7)."],
+];
+let ver = "dip";
+const v = document.getElementById("v"), mus = document.getElementById("mus"), clock = document.getElementById("clock");
+let mode = "export";
+const src = m => m === "master" ? V[ver].mas : V[ver].exp;
+const fmt = t => `${Math.floor(t/60)}:${(t%60).toFixed(1).padStart(4,"0")}`;
+function seek(t){ v.currentTime = t; if (mode==="music") mus.currentTime = t; }
+document.getElementById("tabs").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  document.querySelectorAll("#tabs button").forEach(x => x.classList.toggle("on", x===b));
+  mode = b.dataset.src; apply();
+});
+function apply(){
+  const t = v.currentTime, playing = !v.paused, file = src(mode === "music" ? "export" : mode);
+  if (!v.src.endsWith(file)) { v.src = file; v.addEventListener("loadedmetadata", () => { v.currentTime = t; if (mode==="music") mus.currentTime = t; if (playing) { v.play(); } }, {once:true}); }
+  if (mode === "music") { v.muted = true; mus.currentTime = t; if (playing) mus.play(); }
+  else { mus.pause(); v.muted = false; }
+}
+document.getElementById("vers").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  document.querySelectorAll("#vers button").forEach(x => x.classList.toggle("on", x===b));
+  ver = b.dataset.v; mus.src = V[ver].mus; loadVer(); apply();
+});
+v.addEventListener("play", () => { if (mode==="music") { mus.currentTime = v.currentTime; mus.play(); } });
+v.addEventListener("pause", () => mus.pause());
+v.addEventListener("seeked", () => { if (mode==="music") mus.currentTime = v.currentTime; });
+
+const tb = document.getElementById("cues");
+function loadVer(){
+  document.getElementById("vnote").textContent = V[ver].note;
+  tb.innerHTML = "";
+  (ver === "v1" ? CUES1 : CUES2).forEach(([t, txt]) => { const tr = document.createElement("tr"); tr.innerHTML = `<td class="t">${fmt(t)}</td><td>${txt}</td>`; tr.dataset.t = t; tr.querySelector(".t").onclick = () => seek(t); tb.appendChild(tr); });
+  E = null; DUR = V[ver].dur;
+  fetch(V[ver].env).then(r => r.json()).then(j => { E = j; draw(); }).catch(() => {});
+}
+
+const cv = document.getElementById("cv"), cx = cv.getContext("2d");
+let E = null, DUR = 65.3; const LO = -70, HI = -5;
+const X = t => t / DUR * cv.width, Y = d => cv.height - (Math.max(LO, Math.min(HI, d)) - LO) / (HI - LO) * (cv.height - 20) - 4;
+function draw(){
+  cx.clearRect(0,0,cv.width,cv.height);
+  const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+  if (E) {
+    cx.fillStyle = css("--voice"); cx.globalAlpha = .35;
+    E.voice.forEach(([a,b]) => cx.fillRect(X(a), 0, X(b)-X(a), 10)); cx.globalAlpha = 1;
+    [["master_db","--mas"],["music_db","--mus"]].forEach(([k,c]) => { cx.strokeStyle = css(c); cx.lineWidth = 2.5; cx.beginPath(); E.t.forEach((t,i) => i ? cx.lineTo(X(t), Y(E[k][i])) : cx.moveTo(X(t), Y(E[k][i]))); cx.stroke(); });
+  }
+  cx.fillStyle = css("--beat"); V[ver].marks.forEach(t => cx.fillRect(X(t)-1, 12, 2, cv.height));
+  cx.fillStyle = "#fff"; cx.fillRect(X(v.currentTime)-1.5, 0, 3, cv.height);
+  cx.fillStyle = css("--dim"); cx.font = "22px system-ui"; for (let s = 0; s <= 60; s += 10) cx.fillText(fmt(s).replace(".0",""), X(s)+4, cv.height-6);
+}
+cv.addEventListener("click", e => { const r = cv.getBoundingClientRect(); seek((e.clientX - r.left) / r.width * DUR); });
+function tick(){ clock.textContent = fmt(v.currentTime); draw();
+  let on = null; document.querySelectorAll("#cues tr").forEach(tr => { if (+tr.dataset.t <= v.currentTime + .05) on = tr; tr.classList.remove("on"); }); if (on) on.classList.add("on");
+  requestAnimationFrame(tick); }
+loadVer();
+tick();
+</script>
+</body>
+</html>

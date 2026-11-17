@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scene 1 song ending</title>
+<style>
+  :root { --bg:#0f1418; --card:#182027; --ink:#e8edf1; --dim:#93a1ad; --acc:#f0b37e; --line:#2a3540; --on:#2b4152; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui, -apple-system, Segoe UI, sans-serif; }
+  main { max-width:1100px; margin:0 auto; padding:20px 16px 64px; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .sub { color:var(--dim); margin:0 0 18px; font-size:14px; max-width:760px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px; }
+  .card.rec { border-color:#4b6a80; }
+  .card h2 { margin:0 0 2px; font-size:18px; }
+  .card h2 b { color:var(--acc); }
+  .what { margin:0 0 10px; font-size:15px; }
+  video { width:100%; border-radius:8px; background:#000; display:block; aspect-ratio:9/16; max-height:62vh; }
+  button { background:var(--on); color:var(--ink); border:1px solid #4b6a80; border-radius:999px; padding:7px 16px; font:inherit; font-size:14px; cursor:pointer; margin:10px 0 6px; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  td { padding:5px 4px; border-bottom:1px solid var(--line); vertical-align:top; }
+  td:first-child { color:var(--dim); width:52%; }
+  .note { color:var(--dim); font-size:13px; margin-top:18px; max-width:760px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Scene 1: where the song ends</h1>
+  <p class="sub">Three versions of the S1 to S2 cut, each a full export from Edits (same project, same cry dips).
+    The song's home chord (C) arrives at 0:37.0 in all three. Only the cut moves: how long the chord rings on his face
+    before the morning. Each button plays from 0:26.</p>
+  <h2 style="font-size:19px;margin:6px 0 4px">Newest: E2 without the pause</h2>
+  <p class="sub">In E2 the leading chord was faded out early and then there was a fifth of a second of silence before
+    the soft repeat came in, a little late. Now the leading chord plays to its very end and the repeat strikes right
+    on the next beat, where the song itself moves on. No silence between the two. The button plays from 0:26.</p>
+  <div class="grid" style="margin-bottom:28px">
+    <div class="card rec">
+      <h2>E3: cut <b>0:40.30</b></h2>
+      <p class="what">C, the leading chord to its end, then the loop again softly on the very next beat. The morning comes halfway through the repeat.</p>
+      <video id="vE3" src="end-E3.mp4" controls playsinline preload="metadata"></video>
+      <button data-v="vE3">Play from 0:26</button>
+      <table>
+        <tr><td>C and the leading chord</td><td>0:37.0 to 0:38.77, now at full to its end</td></tr>
+        <tr><td>Silence before the repeat</td><td>none (E2: 0.2 s)</td></tr>
+        <tr><td>Soft repeat</td><td>0:38.79 to 0:41.8, on the beat (E2 came 0.17 s late), about 9 dB lower</td></tr>
+        <tr><td>Morning starts</td><td>0:40.30 (0.17 s earlier than E2, same place in the repeat)</td></tr>
+        <tr><td>Picture</td><td>Scene 1 with the new footsteps fix</td></tr>
+      </table>
+    </div>
+  </div>
+  <h2 style="font-size:19px;margin:6px 0 4px">Before: the middle chord before the repeat</h2>
+  <p class="sub">After the home chord (C) the song keeps it for two more beats with G on top, the chord that leads on.
+    E jumped back to F after one beat and skipped it. Now the song plays that chord, takes a short breath, and the soft
+    repeat comes in where the song's own next phrase would start. The button plays from 0:26.</p>
+  <div class="grid" style="margin-bottom:28px">
+    <div class="card rec">
+      <h2>E2: cut <b>0:40.47</b></h2>
+      <p class="what">C, then the leading chord, a breath, then the loop again softly. The morning comes halfway through the repeat.</p>
+      <video id="vE2" src="end-E2.mp4" controls playsinline preload="metadata"></video>
+      <button data-v="vE2">Play from 0:26</button>
+      <table>
+        <tr><td>The loop</td><td>0:34.6 to 0:37.0 (F minor, G, then C)</td></tr>
+        <tr><td>C and the leading chord</td><td>0:37.0 to 0:38.7 (was 0.6 s, now 1.7 s)</td></tr>
+        <tr><td>Soft repeat</td><td>0:39.0 to 0:41.9, about 9 dB lower</td></tr>
+        <tr><td>Morning starts</td><td>0:40.47 (1.4 s later than E); his face holds longer, rain still falling</td></tr>
+      </table>
+    </div>
+  </div>
+  <h2 style="font-size:19px;margin:6px 0 4px">Before: the 3 second loop plays once more, softly</h2>
+  <p class="sub">The loop is the song's last phrase: F minor, G, then the home chord, 0:34.6 to 0:37.6 (3 s). Right after it,
+    the same loop plays again about 9 dB softer: the first half on his crying face, then the morning comes and the
+    second half fades out under it. The morning keeps its length. The button plays from 0:26.</p>
+  <div class="grid" style="margin-bottom:28px">
+    <div class="card rec">
+      <h2>E: cut <b>0:39.07</b></h2>
+      <p class="what">The loop repeats once, quietly, and the morning arrives in the middle of it.</p>
+      <video id="vE" src="end-E.mp4" controls playsinline preload="metadata"></video>
+      <button data-v="vE">Play from 0:26</button>
+      <table>
+        <tr><td>The loop</td><td>0:34.6 to 0:37.6 (song 143.5 to 146.5)</td></tr>
+        <tr><td>Soft repeat</td><td>0:37.6 to 0:40.5, about 9 dB lower</td></tr>
+        <tr><td>On his face</td><td>first half of the repeat, 0:37.6 to 0:39.07</td></tr>
+        <tr><td>Morning starts</td><td>0:39.07; the repeat fades out by 0:40.5</td></tr>
+      </table>
+    </div>
+  </div>
+  <h2 style="font-size:19px;margin:6px 0 4px">Before: the last wave repeats once, softer, on his face</h2>
+  <p class="sub">The song's home chord lands at 0:37.0 and rings one beat. Two beats after it, the same chord comes back
+    once at about -10 dB and fades to silence by 0:39.1, all on his crying face. Only then the morning comes.
+    The morning part is the same length as before. Each button plays from 0:26.</p>
+  <div class="grid" style="margin-bottom:28px">
+    <div class="card rec">
+      <h2>D1: cut <b>0:39.37</b></h2>
+      <p class="what">Shortest hold: the echo rings and settles on his face, then the morning comes on the next bar.</p>
+      <video id="vD1" src="end-D1.mp4" controls playsinline preload="metadata"></video>
+      <button data-v="vD1">Play from 0:26</button>
+      <table>
+        <tr><td>Chord lands</td><td>0:37.0, full for one beat, then fades</td></tr>
+        <tr><td>Echo</td><td>0:38.1, about 10 dB softer, gone by 0:39.1</td></tr>
+        <tr><td>Quiet on his face after the echo</td><td>0.27 s (rain only)</td></tr>
+        <tr><td>Morning starts</td><td>0:39.37 (2.4 s later than A)</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h2>D2: cut <b>0:39.67</b></h2>
+      <p class="what">A little more room: the same echo, then a slightly longer quiet on his face before the morning.</p>
+      <video id="vD2" src="end-D2.mp4" controls playsinline preload="metadata"></video>
+      <button data-v="vD2">Play from 0:26</button>
+      <table>
+        <tr><td>Chord lands</td><td>0:37.0, full for one beat, then fades</td></tr>
+        <tr><td>Echo</td><td>0:38.1, about 10 dB softer, gone by 0:39.1</td></tr>
+        <tr><td>Quiet on his face after the echo</td><td>0.57 s (rain only)</td></tr>
+        <tr><td>Morning starts</td><td>0:39.67 (2.7 s later than A)</td></tr>
+      </table>
+    </div>
+  </div>
+  <h2 style="font-size:19px;margin:6px 0 4px">Earlier: where the cut falls</h2>
+  <div class="grid">
+    <div class="card">
+      <h2>A: cut <b>0:37.0</b></h2>
+      <p class="what">Now (reference). The picture cuts the moment C arrives, so the resolution is heard under the morning.</p>
+      <video id="vA" src="end-A.mp4" controls playsinline preload="metadata"></video>
+      <button data-v="vA">Play from 0:26</button>
+      <table>
+        <tr><td>C lands</td><td>0:37.0</td></tr>
+        <tr><td>C rings on his face</td><td>0 s (cut on the chord)</td></tr>
+        <tr><td>Song at the cut</td><td>-1.5 dB under its peak (0:36.1)</td></tr>
+        <tr><td>After the cut</td><td>-6 dB at +0.5 s, -10 dB at +1 s, gone by 0:38.9</td></tr>
+      </table>
+    </div>
+    <div class="card rec">
+      <h2>B: cut <b>0:37.6</b></h2>
+      <p class="what">C lands on his face and rings 0.6 s; the cut falls on the next beat. The song fades out under the morning.</p>
+      <video id="vB" src="end-B.mp4" controls playsinline preload="metadata"></video>
+      <button data-v="vB">Play from 0:26</button>
+      <table>
+        <tr><td>C lands</td><td>0:37.0</td></tr>
+        <tr><td>C rings on his face</td><td>0.6 s, at full level</td></tr>
+        <tr><td>Song at the cut</td><td>-3 dB under the landing (the chord's own decay)</td></tr>
+        <tr><td>After the cut</td><td>-6 dB at +0.5 s, -11 dB at +1 s, gone by 0:39.0</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h2>C: cut <b>0:38.2</b></h2>
+      <p class="what">C rings the whole held chord on his face and fades there. The song is almost gone when the morning comes.</p>
+      <video id="vC" src="end-C.mp4" controls playsinline preload="metadata"></video>
+      <button data-v="vC">Play from 0:26</button>
+      <table>
+        <tr><td>C lands</td><td>0:37.0</td></tr>
+        <tr><td>C rings on his face</td><td>1.2 s (full to 0:37.4, then fading)</td></tr>
+        <tr><td>Song at the cut</td><td>-12 dB under the landing</td></tr>
+        <tr><td>After the cut</td><td>-19 dB at +0.25 s, gone by 0:38.6</td></tr>
+      </table>
+    </div>
+  </div>
+  <p class="note">The song never reaches its next section (0:39.25) in any version. Scene 2's song moves with the cut
+    (+0.6 s in B, +1.2 s in C), so it still lands on head to shoulder (in D1, D2 and E too). The Edits project is left on E2.</p>
+</main>
+<script>
+  const vids = [...document.querySelectorAll('video')];
+  document.querySelectorAll('button[data-v]').forEach(b => b.addEventListener('click', () => {
+    const v = document.getElementById(b.dataset.v);
+    vids.forEach(o => { if (o !== v) o.pause(); });
+    v.currentTime = 26; v.play();
+  }));
+  vids.forEach(v => v.addEventListener('play', () => vids.forEach(o => { if (o !== v) o.pause(); })));
+</script>
+</body>
+</html>

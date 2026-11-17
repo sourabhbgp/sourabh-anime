@@ -11,7 +11,7 @@ HERE = Path(__file__).resolve().parent
 S67 = HERE.parent
 PROJ = HERE.parents[2]
 WIN = {"walk": (-0.30, 2.62), "feet": (2.35, 4.10), "turn": (7.90, 9.40), "reach": (9.90, 11.40), "lean": (14.10, 15.60)}
-LABEL = {"walk": "dip through the empty lane", "feet": "one held drawing", "turn": "hard cut in a blink",
+LABEL = {"walk": "held poses", "feet": "one held drawing", "turn": "hard cut in a blink",
          "reach": "hard cut on the action", "lean": "S7-03a held"}
 
 if __name__ == "__main__":
@@ -37,7 +37,7 @@ if __name__ == "__main__":
                             "-pix_fmt", "yuv420p", str(raw)], stdin=subprocess.PIPE)
     for t, L, R in zip(ts, left, right):
         im = Image.new("RGB", (PW * 2, PH_))
-        for k, (F, txt) in enumerate(((L, f"v1: {LABEL[move]}"), (R, f"video model: {move}"))):
+        for k, (F, txt) in enumerate(((L, f"v2: {LABEL[move]}"), (R, f"video model: {move}"))):
             im.paste(Image.fromarray(F).resize((PW, PH_), Image.LANCZOS), (k * PW, 0))
             d = ImageDraw.Draw(im)
             bb = d.textbbox((k * PW + 12, 10), txt, font=font)

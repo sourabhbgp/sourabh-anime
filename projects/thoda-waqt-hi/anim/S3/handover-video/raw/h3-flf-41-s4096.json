@@ -1,0 +1,30 @@
+{
+ "model": "IndexTeam/Index-anisora V3.2 (Wan2.2 i2v-A14B base)",
+ "image": "in/S3-07b-960.png",
+ "last": "in/S3-07c-960.png",
+ "frames": 41,
+ "name": "h3-flf-41-s4096",
+ "seed": 4096,
+ "prompt": "2D anime, golden late afternoon, sun dapples through a tree on two young men sitting side by side on a wooden bench, seen from the chest down. A calm natural handover: the friend in the red t-shirt passes a small glass of milky chai; the boy in the open blue denim jacket with rolled mustard-yellow cuffs lifts both hands slowly from his thighs and takes the small glass in both hands, holding it in front of his chest; the friend lets go and his hand goes back down to rest on his own knee. Gentle, unhurried, weighted hand movement. Locked static camera, no zoom, no pan. Their bodies, the bench and the background stay still, nothing else moves. aesthetic score: 6.0. motion score: 3.0. There is no text in the video.",
+ "width": 960,
+ "height": 960,
+ "steps": 8,
+ "shift": 5.0,
+ "guide": 1.0,
+ "fps": 16,
+ "gpu": "H100",
+ "gen_s": 156.4,
+ "shape": [
+  41,
+  960,
+  960
+ ],
+ "load_s": 67.0,
+ "container_s": 513.0,
+ "attention": "flash_attn",
+ "gpu_name": "NVIDIA H100 80GB HBM3",
+ "peak_vram_gb": 44.7,
+ "run_cost_usd": 0.672,
+ "clips_in_run": 3,
+ "wall_s": 525.2
+}

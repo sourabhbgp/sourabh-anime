@@ -45,6 +45,13 @@ Run (.venv-parler): python build_s6s7.py [--fps 30] [--still T ...] [--strip T0 
                     [--audio-clock] [--out PATH]
 """
 import json, math, subprocess, sys
+V5 = "--v5" in sys.argv          # v5 (walkcut, ANIM-BRIEF-S6-S7-V5-WALKCUT.md): v4 with v3's walk to the touch (see V5 below)
+V6 = "--v6" in sys.argv          # v6 (build6, ANIM-BRIEF-S6-S7-V6.md): v5 + kitchen shoulder2 + QA-FULL-FINAL #4 and #6 (needs --v5)
+if V5 and "--v4" not in sys.argv:
+    sys.argv.append("--v4")
+V4 = "--v4" in sys.argv          # v4 (build67b, ANIM-BRIEF-S6-S7-V4.md): v3 on a warped clock (see V4 below)
+if V4 and "--v3" not in sys.argv:
+    sys.argv.append("--v3")
 from pathlib import Path
 
 import numpy as np
@@ -94,10 +101,13 @@ PLAN = dict(
 CLK = PLAN
 TAG = "prep"
 AUDIO = None
+E1 = "--v3" in sys.argv            # v3 FINAL (build67b): the approved E1 audio (timing-v5-E1.json, true final chord 16.82)
 if "--plan-clock" not in sys.argv:   # v1: the approved audio's clock (audio/S6-S7/timing.json, v2 of the mix)
-    TJ = json.loads((PROJ / "audio/S6-S7/timing.json").read_text())
+    TJ = json.loads((PROJ / ("audio/S6-S7/timing-v5-E1.json" if E1 else "audio/S6-S7/timing.json")).read_text())
     B = TJ["beats"]
     cut = {c["id"]: c["t"] for c in TJ["cuts"]}
+    if E1:                          # E1 cuts: S7-02 = P4 12.6, S7-02b = the lean P4 > P5 13.3, S7-03x = P5 > X 15.0
+        cut["S7-03"] = cut["S7-02b"]
     CLK = dict(
         clock="audio/S6-S7/timing.json (approved 2026-11-17; t 0 = Scene 5 > S6-01 dissolve centre)",
         file=[TJ["file"]["starts_at_t"], TJ["end"]],
@@ -106,13 +116,14 @@ if "--plan-clock" not in sys.argv:   # v1: the approved audio's clock (audio/S6-
         swaps={"s601_a_b": 1.42, "s604_smile_blink": B["smile_swap_blink"], "s604_turn": B["turn_starts"],
                # the reach (10.4) and the ladle tap (10.9) share one drawing until the in-betweens: cut halfway
                "s701_reach": round((B["reach_for_bite"] + B["ladle_on_hand"]) / 2, 3), "s702_pulse": B["laugh_pulse_swap"]},
-        dissolve_03a_x=[15.5, 16.9],
-        wide=TJ["wide"], end=TJ["end"],
+        dissolve_03a_x=[cut["S7-03x"], cut["S7-03x"] + 1.0] if E1 else [15.5, 16.9],
+        # E1: the true final C chord lands at 16.819 (timing music.ending); X stops on it
+        wide=16.82 if E1 else TJ["wide"], end=TJ["end"],
         lines={ln["id"]: [ln["voice_on"], ln["end"]] for ln in TJ["lines"]},
         laugh={"him_burst": B["laugh_burst"], "her_join": B["her_laugh_catches"]}, bite=B["bite_to_mouth"], reach=B["reach_for_bite"], left_off=B["left_flipflop_off"],
         puddle_step=B["puddle_step"], eave_drip_x=B["eave_drip"])
-    TAG = arg("--tag", "v1")
-    AUDIO = PROJ / "audio/S6-S7/S6S7-FINAL-music.wav"
+    TAG = arg("--tag", "v3" if "--v3" in sys.argv else "v1")
+    AUDIO = PROJ / ("audio/S6-S7/S6S7-v5-E1.wav" if E1 else "audio/S6-S7/S6S7-FINAL-music.wav")
 T0, T1 = CLK["file"]
 C = CLK["cuts"]
 SWP = CLK["swaps"]
@@ -248,6 +259,62 @@ IB_PARENT = {"bite": "S7-01b", "lean": "S7-02a", "walk": "EMPTY:S6-01a", "reach"
 DIP = {"S6-01a": WORK67 / "S6-01-plate-s1.png"}
 DIP_AS = {"EMPTY:S6-01a": "S6-01-empty"}
 
+# ================================================================ v3 (build67, 2026-11-17, ANIM-BRIEF-S6-S7-V3-BUILD.md)
+# S7-01 = the kitchen move (moves/kitchen via hook, P1 > P2 > P3); after its window (12.6) the shot's soft out holds the
+# move's LAST drawing. S7-02 = P4 (two-shot laugh) > P5 (head on his shoulder) by a soft cut on the lean (13.5);
+# S7-03a = P6 (the wide hold); S7-03x = S7-03x-v2 (eyes open). v2's cut times, dissolves and camera moves kept.
+V3 = "--v3" in sys.argv
+V3FILES = {}
+LEAN_T = 13.5
+if V3:
+    KP = HERE / "kitchen" / "plates"
+    KMOVE = arg("--kitchen-move", "kitchen")       # the hook move that carries S7-01 (kib's drawn in-betweens may rename it)
+    _kc = json.loads((HERE / "moves" / KMOVE / "frames/chart.json").read_text())
+    V3FILES = {"P4": KP / "P4.png", "P5": KP / "P5.png", "P6": KP / "P6.png", "S7-03x": KP / "S7-03x-v2.png",
+               "S7-01a": HERE / "moves" / KMOVE / "frames" / _kc["drawings"][-1]["plate"]}
+    # v3 FINAL (build67b, E1 clock, DIRECTOR-SHORTER.md option A): S7-01 = kitchen gif2 (its hook) to 12.6; P4 two-shot
+    # laugh 12.6-13.3; the lean = a 4-frame soft cut P4 > P5 at 13.3; P5 still to 14.0, then a slow pull back (crop
+    # 92% > 100%, ease in) through the P5 > X dissolve 15.0-16.0; X (S7-03x-v2) pulls 90% > 100% and STOPS on the final
+    # chord (16.82); last hold to the end (19.40), rain and window alive; a 6-frame fade ending on the last frame.
+    # P6 and every old S7-0x plate are out.
+    LEAN_T = C["s702_s703"]                          # 13.3
+    P5_STILL = 14.0
+    LS = 2 / 24                                      # half the 4-frame lean soft cut
+    S_P5 = 1 / 0.92
+    S_X = 1 / 0.90
+
+    def cam_p4(t):
+        a = CUTS[4] - SOFT / 2
+        u = (t - a) / (LEAN_T + LS - a)
+        return zoom(1.04, 1.00, hermite(u, 1.0, 1.0)), 50, lerp(46, 50, u)
+
+    def cam_p5(t):
+        if t <= P5_STILL:
+            return S_P5, 47, 46
+        u = (t - P5_STILL) / (DX1 - P5_STILL)
+        v = hermite(u, 0.0, 1.3)                     # ease in: the first 0.5 s nearly invisible, still moving at 16.0
+        return zoom(S_P5, 1.0, v), lerp(47, 50, v), lerp(46, 50, v)
+
+    def cam_x3(t):
+        if t >= WIDE:
+            return 1.0, 50, 50                       # stopped on the chord: the last hold
+        u = (t - DX0) / (WIDE - DX0)
+        v = hermite(u, 1.0, 0.0)                     # moving as it appears, easing out to a stop on the chord
+        return zoom(S_X, 1.0, v), lerp(XWIN[0], 50, v), lerp(45, 50, v)
+
+    SHOTS[4]["name"] = "S7-01a"
+    SHOTS[5:] = [
+        dict(n=6, name="P4", start=CUTS[4] - SOFT / 2, end=LEAN_T + LS, cam=cam_p4, soft_out=2 * LS),
+        dict(n=7, name="P5", start=LEAN_T - LS, end=DX1, cam=cam_p5, soft_out=DX1 - DX0),
+        dict(n=8, name="S7-03x", start=DX0, end=T1, cam=cam_x3, soft_out=0),
+    ]
+    SOFT_IN.update({6: SOFT, 7: 2 * LS, 8: DX1 - DX0})
+    INNER[5] = []                                    # the gif2 move carries reach, tap and bite (kitchen/gif2/hook.py)
+    INNER[6] = []
+    INNER.pop(7, None)
+    FADE_N = 6                                       # the last 6 frames fade 6/7 .. 1/7 (no black frame)
+    L67.use_v3(eave=CLK["eave_drip_x"])
+
 
 # ================================================================ plates
 _pl = {}
@@ -272,7 +339,7 @@ def base_plate(name):
         a[y:y + h, x:x + w] = a[y:y + h, x:x + w] * (1 - al) + p[..., :3] * al
         _pl[name] = a
     if name not in _pl:
-        src = DIP[name[6:]] if name.startswith("EMPTY:") else FRAMES / f"{name}.png"
+        src = DIP[name[6:]] if name.startswith("EMPTY:") else V3FILES.get(name, FRAMES / f"{name}.png")
         a = np.asarray(Image.open(src).convert("RGB"), np.float32)
         if a.shape[:2] != (PH, PW):   # 941 x 1671 / 940 x 1672 / 941 x 1670: edge rows/columns repeated (no resample)
             a = a[:PH, :PW]
@@ -290,6 +357,9 @@ ON_PLATE = {"S6-03": ["him63"], "S6-04a": ["him64a"], "S6-04b": ["him64b"], "S6-
             "S7-03a": ["two73a"]}
 ON_PLATE.update({f"IB:bite-{i}": ["him71b", "mum71b"] for i in (1, 2, 3)})
 ON_PLATE["IB:reach-1"] = ["him71a"]
+# v3 faces (faces/v3_faces.py): mouths only on the new finals, eyes open as drawn
+PLATE_STATE.update({"himP4": "wide", "mumP4": "wide", "himP5": "smile", "mumP5": "half", "twoP6": "half"})
+ON_PLATE.update({"P4": ["himP4", "mumP4"], "P5": ["himP5", "mumP5"], "P6": ["twoP6"]})
 _patch = {}
 
 
@@ -369,10 +439,13 @@ def _env(x, step):
     return np.array([np.sqrt(np.mean(x[i * h:(i + 1) * h] ** 2) + 1e-12) for i in range(len(x) // h)])
 
 
-def laugh_levels(take, t_on, dur):
+def laugh_levels(take, t_on, dur, fade=0.0):
     """per 24 fps frame, the laugh take's level 0..1 as placed by audio/S6-S7/mix_s67.py: the take starts at
     t_on - onset (onset = the first sample over 6% of the peak, as the mix measures it)."""
-    x = _load(PROJ / "audio/S6-S7" / take, 0, dur)
+    x = _load(PROJ / "audio/S6-S7" / take, 0, dur).copy()
+    if fade:
+        nf = int(fade * 16000)
+        x[-nf:] *= np.linspace(1, 0, nf, dtype=np.float32)
     ons = np.argmax(np.abs(x) > np.abs(x).max() * 0.06) / 16000
     start = t_on - ons
     db = 20 * np.log10(_env(x, 1 / 24))
@@ -410,8 +483,17 @@ FCH = {}
 
 def make_charts():
     ln = {x["id"]: x for x in TJ["lines"]}
-    his = laugh_levels("takes/hislaugh2-1.mp3", ln["05-him-laugh"]["voice_on"], 2.0)
-    her = laugh_levels("takes/herlaugh3-4.mp3", ln["06-her-laugh"]["voice_on"], 2.45)
+    if E1:      # the take as the E1 mix cut it ("takes/x.mp3 0.00-0.95") and its fade out
+        def _cut(l):
+            tk, rg = l["take"].split()
+            return tk, float(rg.split("-")[1]), l.get("fade_out_s", 0.0)
+        tk, d, fo = _cut(ln["05-him-laugh"])
+        his = laugh_levels(tk, ln["05-him-laugh"]["voice_on"], d, fo)
+        tk, d, fo = _cut(ln["06-her-laugh"])
+        her = laugh_levels(tk, ln["06-her-laugh"]["voice_on"], d, fo)
+    else:
+        his = laugh_levels("takes/hislaugh2-1.mp3", ln["05-him-laugh"]["voice_on"], 2.0)
+        her = laugh_levels("takes/herlaugh3-4.mp3", ln["06-her-laugh"]["voice_on"], 2.45)
     lo, hi = f24(CUTS[3]) - 6, f24(T1) + 2
     FCH["him71b"] = laugh_states(his, lo, hi, "grin", during="half")
     FCH["him72a"] = laugh_states(his, lo, hi, "smile", during="half")
@@ -419,6 +501,11 @@ def make_charts():
     FCH["mum72a"] = laugh_states(her, lo, hi, "smile", during="half")
     FCH["mum72b"] = FCH["mum72a"]
     FCH["two73a"] = laugh_states(her, lo, hi, "smile", during="half")
+    FCH["himP4"] = laugh_states(his, lo, hi, "smile", during="half")
+    FCH["mumP4"] = laugh_states(her, lo, hi, "smile", during="half")
+    FCH["himP5"] = laugh_states(his, lo, hi, "smile", during="half")
+    FCH["mumP5"] = laugh_states(her, lo, hi, "smile", during="half")
+    FCH["twoP6"] = laugh_states(her, lo, hi, "smile", during="half")
     for k, pts in CH.items():
         FCH[k] = {f: bp(pts, f / 24) for f in range(f24(T0) - 2, f24(T1) + 2)}
     (HERE / "work").mkdir(exist_ok=True)
@@ -451,6 +538,13 @@ def paint_faces(name, t, arr):
             continue
         _, x, y, _s = FBOX[face]
         lay(arr, pa, (x, y))
+    if V4 and name in V4_LIDS:                       # v4 item e: lids over the mouth state (eye band only)
+        for face, ev in V4_LIDS[name].items():
+            if f in ev:
+                pa = patch(face, ev[f])
+                if pa is not None:
+                    _, x, y, _s = FBOX[face]
+                    lay(arr, pa, (x, y))
     return arr
 
 
@@ -518,6 +612,8 @@ STEAM = {"S7-01a": dict(src=(55.6, 44.6), n=9, rise=8.0, life=2.8, spread=1.4, r
          "S7-02b": dict(src=(93.0, 88.0), n=9, rise=14.0, life=3.0, spread=2.4, r0=2.0, r1=6.0, alpha=0.14, seed=72)}
 FLAME_BOX = {"S7-01a": (430, 770, 640, 880), "S7-01b": (430, 770, 640, 880), "S7-03a": (640, 760, 800, 860)}
 BIRDS = [(104, 3.0, -0.3, -9.0, 1.1, 3.2, 74, 9.0), (110, 6.0, 0.0, -10.5, 1.0, 3.6, 70, 10.5)]   # S6-01
+if V3:
+    CLEAN.pop("S7-03x", None)        # S7-03x-v2 is a redraw (17% off the clean plate): no person mask from it
 
 
 def drips(arr, t, key):
@@ -672,7 +768,7 @@ def plate_at(s, t):
     """[(plate, weight)] for this shot at t. Inner changes: "hard" (on a 24 fps frame, inside a blink or on a burst),
     "cross" (a short dissolve), "dip" (the first drawing fades to its empty plate, then the second fades in: the two
     drawings of a person are never on screen together)."""
-    cur = [(s["name"], 1.0)] if s["name"] in ON_PLATE or (FRAMES / f"{s['name']}.png").exists() else None
+    cur = [(s["name"], 1.0)] if s["name"] in ON_PLATE or s["name"] in V3FILES or (FRAMES / f"{s['name']}.png").exists() else None
     ch = INNER.get(s["n"], [])
     if not ch:
         return cur
@@ -733,7 +829,10 @@ def s5_frame(t):
         argv = sys.argv[:]
         sys.argv = [sys.argv[0], "--fps", str(RFPS)]
         sys.path.insert(0, str(PROJ / "anim" / "S5"))
-        import build_s5_v2 as S5
+        if E1:
+            import build_s5_v5 as S5      # v3 FINAL: Scene 5 v5 (approved in the S1-S5 join)
+        else:
+            import build_s5_v2 as S5
         sys.argv = argv
         S5.make_charts()
         _S5.append(S5)
@@ -762,28 +861,178 @@ def frame(t):
             continue
         out += render_shot(s, t) * k
         tot += k
-    return np.clip(out / max(tot, 1e-6) + 0.5, 0, 255).astype(np.uint8)
+    out = out / max(tot, 1e-6)
+    if V3 and not V4:                       # a 6-frame fade ending on the last frame (last frame at 1/6, no black)
+        n = nframes()
+        i = int(round((t - T0) * RFPS))
+        if i > n - 1 - FADE_N:
+            out = out * ((n - i) / (FADE_N + 1))
+    return np.clip(out + 0.5, 0, 255).astype(np.uint8)
 
 
 def nframes():
-    return int(math.floor((T1 - T0) * RFPS + 1e-6))
+    return int(math.floor((TEND - T0) * RFPS + 1e-6))
 
 
 def encode(out, audio=None):
-    a_in = ["-i", str(audio)] if audio else ["-f", "lavfi", "-t", f"{(T1 - T0):.3f}", "-i",
+    ra, rb = float(arg("--from", T0)), float(arg("--to", TEND))
+    vf = ["-vf", f"scale={W // 2}:{H // 2}"] if "--half" in sys.argv else []
+    a_in = ["-ss", f"{ra - T0:.4f}", "-t", f"{rb - ra:.4f}", "-i", str(audio)] if audio else ["-f", "lavfi", "-t", f"{(TEND - T0):.3f}", "-i",
                                              "anullsrc=r=48000:cl=stereo"]
     cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(RFPS),
-           "-i", "-", *a_in, "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "slow", "-crf", "16",
+           "-i", "-", *a_in, "-map", "0:v", "-map", "1:a", *vf, "-c:v", "libx264", "-preset", "slow", "-crf", "16",
            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(out)]
     enc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
-    n = nframes()
-    for i in range(n):
+    i0 = int(math.ceil((ra - T0) * RFPS - 1e-6))
+    n = int(math.floor((rb - T0) * RFPS + 1e-6))
+    for i in range(i0, n):
         enc.stdin.write(frame(T0 + i / RFPS).tobytes())
         if i % 48 == 0:
             print("frame", i, "/", n, flush=True)
     enc.stdin.close()
     enc.wait()
     print("frames", n, "->", out)
+
+
+# ================================================================ v4 (build67b, Sourabh's round on v3, NOTES item 27 a-e)
+# The audio v6 (audio/S6-S7/S6S7-v6-E1short.wav, timing-v6.json) is E1 one bar (D = 2.41 s) shorter inside 0-4 s.
+# The picture is v3 on a warped clock t' (everything inside, charts, gif2, layers, stays on v3's own clock):
+#   S5 > S6 dissolve      Scene 5 v5 at t' (as v3)
+#   S6-01 walk            v3's S6-01 at t' + W (W = 1.10: mid-lane under the dissolve), the walk held on walk-19 (the
+#                         gate only a LITTLE open; walk-20 and the fully open S6-01b dropped), 6-frame soft cut at 0.90
+#   S6-02 feet            v3's S6-02 at t' + D, 0.90 to 1.59 (0.69 s, was 1.5 s), its push re-timed to the new length
+#   S6-03 to the end      v3 at t' + D exactly (the hall line 1.99, the final chord 14.41, the end 16.99)
+#   d. S6-04b             the warm open smile (faces/smile4/, features only, head locked) + its new blink lids
+#   e. one slow blink     Mummy on P5 as her laugh settles (v3 13.75, t' 11.34)
+TEND = T1
+# v5 (walkcut, Sourabh 23:38 on v4: "the walk got faster; everything was fine before"; the gate still opened):
+#   S6-01 = v3's S6-01 exactly (W = 0: the same start, the same speed, the same drawings) to walk-13, the first drawing
+#   with his right hand on the gate while it is SHUT (1.333); walk-13 held; the 6-frame soft cut to S6-02 centred 1.50
+#   (the music splice); S6-02 0.69 s as v4 (to 2.19); from S6-03 on: v4 exactly, 0.60 s later (= v3 - 1.81). Audio v7.
+V5_LAST = "walk-13.png"
+if V4:
+    V4D, V4W, V4CUT = (1.81, 0.0, 1.50) if V5 else (2.41, 1.10, 0.90)
+    TEND = round(T1 - V4D, 2)                        # v4 16.99, v5 17.59
+    AUDIO = PROJ / ("audio/S6-S7/S6S7-v7-E1walk.wav" if V5 else "audio/S6-S7/S6S7-v6-E1short.wav")
+    TAG = arg("--tag", "v5" if V5 else "v4")
+    SM4 = HERE / "faces" / "smile4"
+    V3FILES["S6-04b"] = SM4 / "S6-04b-v4.png"
+    _patch_orig = patch
+
+    def patch(face, st):                             # v4 lids first (smile4/states), else the v3 states
+        p = SM4 / "states" / f"{face}-{st}.png"
+        if p.exists():
+            if p not in _patch:
+                a = np.asarray(Image.open(p).convert("RGBA"), np.float32)
+                _patch[p] = (a[..., :3], a[..., 3:] / 255)
+            return _patch[p]
+        return _patch_orig(face, st)
+
+    _bf = f24(13.75)                                 # her slow blink: half 2, closed 3, half 2 frames (24 fps grid)
+    V4_LIDS = {"P5": {"mumP5": {_bf: "lidhalf", _bf + 1: "lidhalf", _bf + 2: "lidclosed", _bf + 3: "lidclosed",
+                                _bf + 4: "lidclosed", _bf + 5: "lidhalf", _bf + 6: "lidhalf"}}}
+    if V5:
+        # QA-v4 #1 + Sourabh (the b > c jump "very off", c much bigger): c = a NEW turn plate drawn from b's own framing
+        # (faces/smile5: the same hallway, camera and scale, his head in b's place at b's size; the turn pose; the warm
+        # smile), and the change sits inside one blink: b half, b closed | c closed, c half (the a > b swap's grammar)
+        SM5 = HERE / "faces" / "smile5"
+        V3FILES["S6-04c"] = SM5 / "S6-04c-v5.png"
+        FBOX["him64c"] = ["S6-04c", 270, 370, 260]
+        _patch_v4 = patch
+
+        def patch(face, st):
+            if face == "him64c":
+                p = SM5 / "states" / f"him64c5-{st}.png"
+                if p not in _patch:
+                    a = np.asarray(Image.open(p).convert("RGBA"), np.float32)
+                    _patch[p] = (a[..., :3], a[..., 3:] / 255)
+                return _patch[p]
+            return _patch_v4(face, st)
+
+        BLINK.update({TURN_F - 2: ("him64b", "half"), TURN_F - 1: ("him64b", "closed"),
+                      TURN_F: ("him64c", "closed"), TURN_F + 1: ("him64c", "half")})
+        # QA-v4 #2: the lean P4 > P5 is a HARD cut on her laugh peak (her last pulse, 13.458 = 24 fps frame 323), no
+        # dissolve (no two Mummies); P4's push ends on it, P5 as before
+        LEAN_T, LS = 323 / 24, 0.0
+        SHOTS[5]["end"], SHOTS[5]["soft_out"] = LEAN_T, 1e-6
+        SHOTS[6]["start"] = LEAN_T - 1e-4
+        SOFT_IN[7] = 1e-6
+        # QA-v4 #6: her P4 laugh reads as pulses: open (the plate's wide laugh) on her bursts, HALF only in the two
+        # troughs between them (24 fps frames 309-310, 313-314: -35 to -42 dB) and in the quiet tail before the cut
+        # (317-322), open again on the last burst at the cut (323)
+        _mc_v4 = make_charts
+
+        def make_charts():
+            _mc_v4()
+            f_on = f24(LEAN_T) - 17                  # 306: her laugh's first burst (voice on 12.75)
+            for f in range(f_on, f24(LEAN_T) + 1):
+                FCH["mumP4"][f] = "half" if f in (309, 310, 313, 314) or 317 <= f <= 322 else "wide"
+            (HERE / "work" / f"charts-{TAG}.json").write_text(json.dumps(
+                dict(fit=LAUGH_FIT, charts={k: {str(f): s for f, s in sorted(v.items())} for k, v in FCH.items()}),
+                indent=0))
+    if V6:
+        # v6 (build6, final QA anim/JOIN/QA-FULL-FINAL.md): #4 the S6-02 feet > S6-03 hall soft cut was 8/30 s (the big
+        # legs over the small figure for 3 frames): now a 4-frame soft cut (4/24 s) on the same centre, the cameras
+        # unchanged; #6 the hall call: his mouth closes 2 frames earlier after "Mummy!" (voice ends v3 4.953):
+        # ee 116-117, slight 118, closed from 119 (was ee 116-118, slight 119-120, closed 121; 24 fps frames, v3 clock)
+        S4F = 4 / 24
+        SHOTS[1]["end"], SHOTS[1]["soft_out"] = CUTS[1] + S4F / 2, S4F
+        SHOTS[2]["start"] = CUTS[1] - S4F / 2
+        SOFT_IN[3] = S4F
+        HIM63[HIM63.index((4.93, "slight"))] = (4.89, "slight")
+        HIM63[HIM63.index((5.02, "closed"))] = (4.95, "closed")
+    s2_start = V4CUT + V4D - SOFT6 / 2
+
+    def cam602v4(t):
+        u = (t - s2_start) / (CUTS[1] + SOFT / 2 - s2_start)
+        return zoom(1.00, 1.04, u), 48, lerp(50, 58, u)
+
+    SHOTS[1]["start"], SHOTS[1]["cam"] = s2_start, cam602v4
+    SOFT_IN[2] = SOFT6
+
+    def frame_v4(tp):
+        out = np.zeros((H, W, 3), np.float32)
+        tot = 0.0
+        if tp < DX / 2:                              # Scene 5 v5 under the dissolve, on its own clock
+            k = 1 - ease_io((tp + DX / 2) / DX)
+            if k > 1e-4:
+                out += s5_frame(tp) * k
+                tot += k
+        if tp < V4CUT + SOFT6 / 2:                   # S6-01 at t' + W
+            k = ease_io((tp + DX / 2) / DX)
+            if tp > V4CUT - SOFT6 / 2:
+                k = min(k, 1 - ease_io((tp - (V4CUT - SOFT6 / 2)) / SOFT6))
+            if k > 1e-4:
+                out += render_shot(SHOTS[0], tp + V4W) * k
+                tot += k
+        t = tp + V4D                                 # S6-02 on: v3 exactly, D later
+        for i, s in enumerate(SHOTS[1:], 1):
+            last = i == len(SHOTS) - 1
+            if not (s["start"] <= t < s["end"] or (last and t >= s["start"])):
+                continue
+            k = ease_io((t - s["start"]) / SOFT_IN[s["n"]])
+            if not last and t > s["end"] - s["soft_out"]:
+                k = min(k, 1 - ease_io((t - (s["end"] - s["soft_out"])) / s["soft_out"]))
+            if k > 1e-4:
+                out += render_shot(s, t) * k
+                tot += k
+        out = out / max(tot, 1e-6)
+        n = nframes()
+        i = int(round((tp - T0) * RFPS))
+        if i > n - 1 - FADE_N:                       # the 6-frame fade ending on the last frame (6/7 .. 1/7)
+            out = out * ((n - i) / (FADE_N + 1))
+        return np.clip(out + 0.5, 0, 255).astype(np.uint8)
+
+    frame = frame_v4
+
+
+def walk_v4(T):
+    """v4 b/c: the walk ends on walk-19 (the gate a little open): walk-20 dropped, walk-19 held, no swap to S6-01b."""
+    tr = T["walk"]
+    k = next(j for j, d in enumerate(tr.dr) if d["plate"] == (V5_LAST if V5 else "walk-19.png"))
+    tr.f, tr.paths = tr.f[:k + 1] + [10 ** 6], tr.paths[:k + 1] + [tr.paths[k]]
+    tr.chart = dict(tr.chart, window=[tr.f[0] / 24, 99.0])
+    INNER[1] = [(99.0, "S6-01a", "S6-01b", "hard", 0.0)]
 
 
 def write_json():
@@ -807,7 +1056,22 @@ def main():
         sys.path.insert(0, str(HERE / "moves"))
         import hook
         only = arg("--moves", None)
-        T = hook.install(sys.modules[__name__], only=only.split(",") if only else None)
+        only = only.split(",") if only else None
+        if V3 and only and "kitchen" in only:     # v3 FINAL: the kitchen = the approved gif2 (its own hook, READY.md)
+            only = [m for m in only if m != "kitchen"]
+            KDIR = HERE / "kitchen" / arg("--kitchen", "shoulder2" if V6 else "gif2")   # v6: --kitchen shoulder2 (approved drop-in, RESULT.md)
+            sys.path.insert(0, str(KDIR))
+            import importlib.util
+            sp = importlib.util.spec_from_file_location("kgif2_hook", KDIR / "hook.py")
+            kgif2 = importlib.util.module_from_spec(sp)
+            sp.loader.exec_module(kgif2)
+            T = dict(kgif2.install(sys.modules[__name__], only=["kitchen"]))
+        else:
+            T = {}
+        if only:
+            T.update(hook.install(sys.modules[__name__], only=only))
+        if V4 and "walk" in T:
+            walk_v4(T)
         print("moves:", {m: [round(v, 3) for v in tr.window()] for m, tr in T.items()}, flush=True)
     make_charts()
     write_json()

@@ -374,3 +374,34 @@ def apply(name, t, arr, t_lo, t_hi, puddle_step=None, people=None, protect=True,
         f = _ell("face" + name, FACES[name], 8)
         out = out * (1 - f[..., None]) + base * f[..., None]
     return out
+
+
+# ---------------------------------------------------------------- v3 (build67, 2026-11-17): the new kitchen finals
+def use_v3(eave=None):
+    """S7-01a/b now stand for the kitchen move (P1 > P2 > P3, moves/kitchen/frames, P1's room): flame, steam, bulb,
+    back window and faces re-measured on kitchen/frames/P1.png at plate size. P4 (two-shot laugh), P5 (head on his
+    shoulder), P6 (wide hold) and S7-03x (= S7-03x-v2, eyes open) are the new plates; old S7-02a/b, S7-03a gone."""
+    for d in (FACES, FLAME, STEAM, STEAM_SCALE, SKY_WIN, LIGHTS):
+        for k in ("S7-01a", "S7-01b", "S7-02a", "S7-02b", "S7-03a"):
+            d.pop(k, None)
+    p1_faces = [(330, 688, 82, 92), (372, 700, 70, 84), (738, 706, 66, 82)]     # him (P1 and his reach/bite lean), her
+    FACES.update({"S7-01a": p1_faces, "S7-01b": p1_faces,
+                  "P4": [(240, 430, 112, 142), (760, 445, 112, 150)],
+                  "P5": [(215, 345, 96, 112), (420, 425, 102, 142)],
+                  "P6": [(285, 695, 40, 50), (365, 735, 44, 54)],
+                  "S7-03x": [(494, 662, 24, 28), (531, 674, 24, 28)]})
+    FLAME.update({"S7-01a": (490, 922, 705, 962), "S7-01b": (490, 922, 705, 962),
+                  "P4": (625, 1018, 765, 1078), "P5": (870, 895, 941, 955), "P6": (590, 942, 820, 982)})
+    STEAM.update({"S7-01a": (56.3, 52.0), "S7-01b": (56.3, 52.0), "P4": (50.5, 58.5), "P5": (95.6, 49.6),
+                  "P6": (66.8, 53.8)})
+    STEAM_SCALE.update({"P4": 2.0, "P5": 2.0})
+    SKY_WIN.update({"S7-01a": (160, 430, 410, 700), "S7-01b": (160, 430, 410, 700), "P4": (0, 0, 230, 480),
+                    "P5": (0, 0, 460, 240), "P6": (150, 430, 395, 700)})
+    LIGHTS.update({"S7-01a": [((400, 165, 545, 262), 238, True, 3.0, 0.05, 3.7, 0.0)],
+                   "S7-01b": [((400, 165, 545, 262), 238, True, 3.0, 0.05, 3.7, 0.0)],
+                   "P6": [((400, 170, 550, 262), 238, True, 3.0, 0.05, 3.7, 0.0)]})
+    CLEAN.pop("S7-03x", None)      # S7-03x-v2 is a redraw: its people sit inside the window, far from the road layers
+    if eave is not None:           # E1 (build67b): the mix's one eave drip (picture left, the lamp side) lands at `eave`
+        dr = DRIPS["S7-03x"]
+        dr[0] = dr[0][:7] + ((eave,),)
+        dr[2] = dr[2][:7] + ((),)

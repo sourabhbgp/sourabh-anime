@@ -1,0 +1,6 @@
+ffprobe: {"programs": [], "stream_groups": [], "streams": [{"codec_name": "h264", "width": 1080, "height": 1920, "r_frame_rate": "30/1", "nb_frames": "381"}, {"codec_name": "aac", "sample_rate": "48000", "channels": 2, "r_frame_rate": "0/0", "nb_frames": "597"}], "format": {"duration": "12.700000"}}
+black/freeze: 
+flicker: 381 frames, 0 flash frames
+dropout: 381 frames, 0 suspect frames
+loudness: I:         -15.5 LUFS     Threshold: -26.5 LUFS    Loudness range: | true peak -1.8 dBFS
+silence >1 s under -45 dB: none

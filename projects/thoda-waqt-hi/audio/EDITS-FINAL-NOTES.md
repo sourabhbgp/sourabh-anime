@@ -312,3 +312,8 @@ The meter windows drift by a second or two (each call has overhead), so treat th
 
 Answer each "ok", "early" or "late" (roughly how much): a beat is 0.67 s, a bar 2.68 s. Faster: play a song clip alone
 and drop hand beat markers at "main tune starts" / "biggest swell"; the agent reads them and re-anchors.
+
+**Stacks: never stack a left-trimmed copy (hold57, 2026-11-18, measured).** A copy whose LEFT edge was trimmed plays
+15 samples (0.31 ms) off its in-sync twin, so a long stack of the two comb-filters (-0.8 to -0.9 dB on Dil Ki Khamoshi's
+peak bar). Copies trimmed only on the right sum exactly. For a dip, end the base and crossfade into ONE clip at the summed
+volume instead (details `edits-s1s2/CHECK.md`, v2).

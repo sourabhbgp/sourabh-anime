@@ -1,0 +1,170 @@
+{
+ "scene": "Thoda Waqt S5 v1",
+ "fps": 30,
+ "file": [
+  -0.35,
+  12.35
+ ],
+ "clock": "audio/S5/timing.json (t 0 = Scene 4 > S5-01 dissolve centre; 12.0 = S5-04 > Scene 6 dissolve centre)",
+ "audio": "audio/S5/S5-FINAL-music.wav",
+ "joins": [
+  {
+   "t": 0.0,
+   "kind": "dissolve",
+   "length": 0.7,
+   "from_": "Scene 4 out-handle (S4-v4)"
+  },
+  {
+   "t": 2.4,
+   "kind": "soft cut",
+   "length": 0.267
+  },
+  {
+   "t": 5.6,
+   "kind": "soft cut",
+   "length": 0.267
+  },
+  {
+   "t": 10.0,
+   "kind": "soft cut",
+   "length": 0.267
+  },
+  {
+   "t": 12.0,
+   "kind": "dissolve (Scene 6)",
+   "length": 0.7
+  }
+ ],
+ "shots": [
+  {
+   "n": 1,
+   "plate": "S5-01",
+   "visible": [
+    -0.35,
+    2.533
+   ],
+   "camera": [
+    [
+     9.6,
+     0.0,
+     84.75,
+     84.75
+    ],
+    [
+     4.0,
+     15.25,
+     84.75,
+     84.75
+    ]
+   ],
+   "move": "descend",
+   "note": "W: from the sunlit canopy (pink puffs) down to the bench, ease-out, then a slow drift"
+  },
+  {
+   "n": 2,
+   "plate": "S5-02",
+   "visible": [
+    2.267,
+    5.733
+   ],
+   "camera": [
+    [
+     0.0,
+     0.0,
+     100.0,
+     100.0
+    ],
+    [
+     4.7037037037037095,
+     0.0,
+     92.59259259259258,
+     92.59259259259258
+    ]
+   ],
+   "move": "lin",
+   "note": "T: the S3-07a rhyme, push 1.00 > 1.08 between the faces; his line; A's first words"
+  },
+  {
+   "n": 3,
+   "plate": "S5-03",
+   "visible": [
+    5.467,
+    10.133
+   ],
+   "camera": [
+    [
+     0.0,
+     0.0,
+     100.0,
+     100.0
+    ],
+    [
+     6.5,
+     3.1,
+     90.9090909090909,
+     90.9090909090909
+    ]
+   ],
+   "move": "lin",
+   "note": "O: over A's kiosk-side shoulder; push 1.00 > 1.10 into his face; the smile at 7.0 in a blink"
+  },
+  {
+   "n": 4,
+   "plate": "S5-04",
+   "visible": [
+    9.867,
+    12.35
+   ],
+   "camera": [
+    [
+     2.0,
+     3.0,
+     94.33962264150944,
+     94.33962264150944
+    ],
+    [
+     0.0,
+     0.0,
+     100.0,
+     100.0
+    ]
+   ],
+   "move": "settle",
+   "note": "F: the three-shot; pull back 1.06 > 1.00 easing through the out-dissolve; the laugh"
+  }
+ ],
+ "smile_swap": {
+  "t": 7.0,
+  "blink_24fps_frames": {
+   "166": [
+    "S5-03a",
+    "half"
+   ],
+   "167": [
+    "S5-03a",
+    "closed"
+   ],
+   "168": [
+    "S5-03b",
+    "closed"
+   ],
+   "169": [
+    "S5-03b",
+    "half"
+   ]
+  }
+ },
+ "last_frame": {
+  "plate": "S5-04",
+  "box_at_12_0": [
+   0.143,
+   0.215,
+   99.584,
+   99.584
+  ],
+  "his_head_pct": [
+   20,
+   52
+  ]
+ }
+}

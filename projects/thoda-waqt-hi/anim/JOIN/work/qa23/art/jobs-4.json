@@ -1,0 +1,6 @@
+{"defaults": {"aspect": "9:16"},
+ "jobs": [
+  {"id": "qa23-S3-11-mid", "refs": ["projects/thoda-waqt-hi/anim/S3/plates-qa23/S3-11.png", "projects/thoda-waqt-hi/anim/JOIN/work/qa23/art/raw/S3-11-tight.png"],
+   "prompt": "Image 1 is the START drawing of a fist gripping a quilt, image 2 is the END drawing of the same fist gripping tighter. Draw the IN-BETWEEN drawing exactly halfway between them: edit image 1 so the fist is halfway to image 2 (the knuckles half as raised and half as pale, the fingers half as curled in, the quilt wrinkles halfway). The hand stays at exactly the same place, size and angle as in both images. Keep everything else pixel identical to image 1: chin, shirt, sleeve, forearm, the rest of the quilt, the dark blue night light. Same anime cel style, same framing.",
+   "out": "projects/thoda-waqt-hi/anim/JOIN/work/qa23/art/raw/S3-11-mid.png"}
+ ]}

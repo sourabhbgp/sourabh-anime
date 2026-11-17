@@ -19,19 +19,23 @@ join_s1_s4.py (worker "join") with Scene 5 added; S1 to S4 and their three joins
   End: the reel stops at Scene 5's file end (S5 t 12.35, the laugh, no Scene 6 yet); sound fade over the last 0.55 s
      (the music runs on into Scene 6).
 
+QA fix (worker qafix, 2026-11-17): S1 v11, S2 v13, S3 v5d = v10, v12, v5c with blockers B1-B6 as hard cuts
+(spliced, audio identical; proofs anim/JOIN/work/qafix/). The join audio is the pre-fix join's stream, copied.
+Scene 5 = v5 (worker s5laugh3, 2026-11-17: all three laugh, ANIM-BRIEF-S5-LAUGH3.md): S5-v5.mp4 (+30fps), its audio
+audio/S5/S5-FINAL-music.wav (mix_s5.py v5); the 30 fps S4 > S5 dissolve heads re-rendered by build_s5_v5.
 Everything below is join_s1_s4.py's text.
 
 Every scene is its approved FINAL file; only the joins are built here. No scene's content is changed.
 
-  S1 FINAL  anim/S1/S1-motion-v10.mp4 (+30fps)       audio: S1-FINAL-space-cut3642 WITHOUT the music stem (below)
-  S2 FINAL  anim/S2/S2-slideshow-v12.mp4 (+30fps)    audio: S2-FINAL-v12 WITHOUT Scene 1's ring-out (below)
+  S1 FINAL  anim/S1/S1-motion-v11.mp4 (+30fps)       audio: S1-FINAL-space-cut3642 WITHOUT the music stem (below)
+  S2 FINAL  anim/S2/S2-slideshow-v13.mp4 (+30fps)    audio: S2-FINAL-v12 WITHOUT Scene 1's ring-out (below)
             (v12 = v11 with 2.667 s of dead time cut before his lean, worker "trim2", anim/S2/TRIM-PROPOSAL.md)
-  S3 FINAL  anim/S3/S3-slideshow-v5c.mp4 (+30fps)    audio: audio/S3/S3-FINAL-music.wav (Simple Duet, CC BY)
+  S3 FINAL  anim/S3/S3-slideshow-v5d.mp4 (+30fps)    audio: audio/S3/S3-FINAL-music.wav (Simple Duet, CC BY)
   S4 FINAL  anim/S4/S4-v4.mp4 (+30fps)               audio: audio/S4/S4-v3-FINAL-music.wav (Simple Duet continued)
 
 The joins (designed by each scene's builder; times on each scene's own clock):
-  1. S1 > S2  HARD MATCH CUT on his hair at Scene 1's 36.42 = Scene 2's 0 (S2 opens at Scene 1's last framing and
-     zooms out). Picture: Scene 1's frames with t < 36.42, then Scene 2 from its frame 0. Sound: Scene 1's rain to the
+  1. S1 > S2  HARD MATCH CUT on his hair at Scene 1's 37.0 (hold57; was 36.42) = Scene 2's 0 (S2 opens at Scene 1's last framing and
+     zooms out). Picture: Scene 1's frames with t < 37.0, then Scene 2 from its frame 0. Sound: Scene 1's rain to the
      cut (30 ms equal-power tail over the cut, no click), Scene 2 from its 0 (rain has stopped: morning).
      The 3 s music fade across this cut belongs to the Instagram tracks placed in Edits at the very end: the masters
      carry NO licensed music (audio/S1/FINAL.md, HANDOFF-2026-11-17.md), so both no-music mixes are rebuilt here from
@@ -94,16 +98,24 @@ FPS = int(arg("--fps", 24))
 LIVE = HERE / "work" / f"live{FPS}"
 LIVE.mkdir(parents=True, exist_ok=True)
 
-SRC = {24: dict(s1=ANIM / "S1/S1-motion-v10.mp4", s2=ANIM / "S2/S2-slideshow-v12.mp4",
-                s3=ANIM / "S3/S3-slideshow-v5c.mp4", s4=ANIM / "S4/S4-v4.mp4", s5=ANIM / "S5/S5-v2.mp4"),
-       30: dict(s1=ANIM / "S1/S1-motion-v10-30fps.mp4", s2=ANIM / "S2/S2-slideshow-v12-30fps.mp4",
-                s3=ANIM / "S3/S3-slideshow-v5c-30fps.mp4", s4=ANIM / "S4/S4-v4-30fps.mp4",
-                s5=ANIM / "S5/S5-v2-30fps.mp4")}[FPS]
-OUT = HERE / ("thoda-waqt-S1-S5.mp4" if FPS == 24 else f"thoda-waqt-S1-S5-{FPS}fps.mp4")
-TAG = f"s5-{FPS}"         # this builder's own plan/audio/work names (join_s1_s4.py's files are kept)
+SRC = {24: dict(s1=ANIM / "S1/steps/S1-motion-v14-steps.mp4", s2=ANIM / "S2/S2-slideshow-v14.mp4",
+                s3=ANIM / "S3/S3-slideshow-v5g.mp4", s4=ANIM / "S4/S4-v5.mp4", s5=ANIM / "S5/S5-v6.mp4"),
+       30: dict(s1=ANIM / "S1/steps/S1-motion-v14-steps-30fps.mp4", s2=ANIM / "S2/S2-slideshow-v14-30fps.mp4",
+                s3=ANIM / "S3/S3-slideshow-v5g-30fps.mp4", s4=ANIM / "S4/S4-v5-30fps.mp4",
+                s5=ANIM / "S5/S5-v6-30fps.mp4")}[FPS]
+SUFFIX = __import__("os").environ.get("JOIN_SUFFIX", "")   # join8: e.g. "-qafix" -> a new file, the approved one kept
+OUT = HERE / (f"thoda-waqt-S1-S5{SUFFIX}.mp4" if FPS == 24 else f"thoda-waqt-S1-S5{SUFFIX}-{FPS}fps.mp4")
+TAG = f"s5-{FPS}{SUFFIX}"  # this builder's own plan/audio/work names (join_s1_s4.py's files are kept)
 
 # ---------------------------------------------------------------- designed join points (each scene's own clock)
-S1_CUT = 36.42          # Scene 1 v10's cut = Scene 2's 0 (build_motion_v10.py, S2 build_slideshow_v11.py M_IN)
+S1_CUT = {30: 1209 / 30, 24: 967 / 24}[FPS]   # final 2026-11-18: Sourabh's approved E3 ending (audio/edits-s1s2/LOOP.md):
+                        # the cut 40.300 (30 fps frame 1209) in the middle of the song's loop repeat; 24 fps the nearest
+                        # frame, 967 = 40.2917 (8 ms early). Scene 1 = v14-steps (footsteps fix) to its last frame
+                        # (39.633 / 39.625), then S1's own renderer (build_motion_v13.frame) for the extra frames
+                        # (worker_s1, LIVE/s1x_*.png): the last shot's creep push and the rain run on.
+S1_CUT_HOLD57 = 37.0    # hold57 2026-11-18: the cut on Dil Ki Khamoshi's tonic (audio/edits-s1s2/AUDIO-QA.md; was 36.42 =
+                        # Scene 1 v10's cut, build_motion_v10.py). S1 v13 runs to 39.67: its own push carries on, no redraw.
+                        # 24 fps 888 frames, 30 fps 1110 frames: both exactly 37.000
 S2_END = 30.763 - 16 / 6  # Scene 2 v12's clock end (v11 30.763 minus the four trim cuts, 2.667 s) = 28.0963
 S2_AT0 = S2_END - 0.15  # Scene 3's 0 on Scene 2's clock: 0.15 s before its end (S3 build_slideshow_v5.py, there 30.613)
 XIN = 0.7               # the S2 > S3 dissolve, -0.35 .. 0.35 on Scene 3's clock
@@ -132,7 +144,7 @@ def plan():
     """Frame indices of every piece of the reel, at FPS."""
     f = FPS
     n = {k: nframes(v) for k, v in SRC.items()}
-    s1_n = math.ceil(S1_CUT * f - 1e-9)            # Scene 1 frames with t < 36.42
+    s1_n = math.ceil(S1_CUT * f - 1e-9)            # Scene 1 frames with t < S1_CUT (37.0: 888 / 1110)
     s3_at = round(S2_AT0 * f)                      # Scene 2 frame index that carries Scene 3's 0
     h = math.floor(XIN / 2 * f + 1e-9)             # dissolve frames each side of the centre (k = -h .. h)
     d1 = [dict(k=k, t3=k / f, s2=s3_at + k, w3=ease_io((k / f + XIN / 2) / XIN)) for k in range(-h, h + 1)]
@@ -150,7 +162,8 @@ def plan():
     n_dx = math.ceil(S5_DX * f - 1e-9)            # S5 file frames with Scene 4 in them (t < 0.35)
     d3 = [dict(i=i, t5=S5_T0 + i / f, s4=s5_at + i, file_s4=int(round((S5_T0 + i / f + 7.60) * f))) for i in range(n_dx)]
     live5 = any(r["s4"] != r["file_s4"] for r in d3)
-    pieces = [("s1", 0, s1_n), ("s2", 0, s3_at - h), ("d1", 0, len(d1)), ("s3", h + 1, s4_at), ("d2", 0, len(d2)),
+    s1_file = min(s1_n, n["s1"])
+    pieces = [("s1", 0, s1_file)] + ([("s1x", s1_file, s1_n)] if s1_n > s1_file else []) + [("s2", 0, s3_at - h), ("d1", 0, len(d1)), ("s3", h + 1, s4_at), ("d2", 0, len(d2)),
               ("s4", len(d2), s5_at)] + ([("d3", 0, n_dx), ("s5", n_dx, n["s5"])] if live5 else [("s5", 0, n["s5"])])
     total = sum(b - a for _, a, b in pieces)
     r2 = s1_n / f
@@ -164,11 +177,26 @@ def plan():
                 shift_vs_design=dict(s2_after_s1=round(r2 - S1_CUT, 4), s3_on_s2=round(s3_at / f - S2_AT0, 4),
                                      s4_on_s3=round(s4_at / f - (S3_END + S4_T0), 4),
                                      s5_picture_on_s4=round(s5_at / f - S5_AT, 4), s5_sound_on_s4=0.0),
-                live_s2=[r["s2"] for r in d1 if r["s2"] >= n["s2"]],
+                live_s2=[r["s2"] for r in d1 if r["s2"] >= n["s2"]], live_s1=list(range(s1_file, s1_n)),
                 live_s3_tail=[r["s3"] for r in d2 if r["s3"] >= n["s3"]])
 
 
 # ---------------------------------------------------------------- live workers (one builder per process)
+def worker_s1(P):
+    """Scene 1 past its file end (final, E3 ending): build_motion_v13.frame at this fps (its own renderer; v14-steps only
+    differs from v13 at ~16.8 to 19.8 s). Also renders the file's last frame to prove the renderer matches the file."""
+    from PIL import Image
+    sys.argv = [sys.argv[0], "--fps", str(FPS)]
+    sys.path.insert(0, str(ANIM / "S1/motion"))
+    import build_motion_v13 as V      # noqa: E402
+    assert V.RFPS == FPS, (V.RFPS, FPS)
+    for j in P["live_s1"]:
+        Image.fromarray(V.frame(j / FPS)).save(LIVE / f"s1x_{j:05d}.png")
+    last = P["live_s1"][0] - 1
+    Image.fromarray(V.frame(last / FPS)).save(LIVE / f"s1x_check_{last:05d}.png")
+    print("S1 extra frames", P["live_s1"][0], "to", P["live_s1"][-1], "rendered; check frame", last)
+
+
 def worker_s2(P):
     """Scene 2 v12's S2-16c past its file end: shot 7's push continued (log-zoom, same rate), last sobs drawing held
     (build_slideshow_v12.live)."""
@@ -227,10 +255,10 @@ def worker_s5(P):
     """Scene 5 v2's builder: the S4 > S5 dissolve frames with Scene 4 frames s5_at + i (30 fps only, see plan())."""
     sys.argv = [sys.argv[0], "--fps", str(FPS)]
     sys.path.insert(0, str(ANIM / "S5"))
-    import build_s5_v2 as b5
+    import build_s5_v6 as b5          # join8: S5 v6 (draws Scene 4 with build_s4_v5)
     from PIL import Image
     assert abs(b5.S4_FILE_AT - (S5_AT - S5_T0)) < 1e-9 and abs(b5.T0 - S5_T0) < 1e-9 and abs(b5.DX - S5_DX) < 1e-9
-    charts = ANIM / "S5/work/charts-v2.json"
+    charts = ANIM / "S5/work/charts-v6.json"
     keep = charts.read_bytes() if charts.exists() else None
     b5.make_charts()                                   # the mouth/uncle charts frame() reads (deterministic)
     if keep is not None:
@@ -299,39 +327,110 @@ def resid_db(a, b):
     return 20 * np.log10(np.sqrt(np.mean((a[:n] - b[:n]) ** 2)) / np.sqrt(np.mean(b[:n] ** 2)) + 1e-12)
 
 
-def scene1_nomusic():
-    """extend_cut_s1.py's mix (S1-FINAL-space-cut3642) with the music stem left out; same rain, fx, voice, chain."""
+def scene1_nomusic(new=None):
+    """extend_cut_s1.py's mix (S1-FINAL-space-cut3642) with the music stem left out; same rain, fx, voice, chain.
+    hold57: the rain splice end NEW follows S1_CUT (37.0); the with-music check against the approved 36.42 file is
+    built at NEW 36.42 (same code), so it still proves the chain; the delivered no-music mix uses S1_CUT."""
     s1 = AU / "S1"
     gain = json.loads((s1 / "timing.json").read_text())["master_gain_db"]
-    sd = s1 / "stems-S1-FINAL-space"
+    sd = s1 / "stems-S1-FINAL-space-v12"   # qa1: S1 v12 audio (A2 ride, A5 rain shelf; mix_s1_v12.py)
     S = {k: load(sd / f"{k}.wav") for k in ["voice", "rain", "fx", "music"]}
     N = len(S["music"])
-    OLD, NEW, G, X = 34.67, 36.42, 0.80, 0.3
+    OLD, G, X = 34.67, 0.80, 0.3
     main = np.zeros((N, 2), np.float32)
-    m = load(s1 / "stems" / "rain.wav")[:N]
+    m = load(s1 / "stems" / "rain-v12.wav")[:N]
     main[:len(m)] = m * G
-    tail = np.zeros((N, 2), np.float32)
-    d = int(round((NEW - OLD) * SR))
-    tail[d:] = S["rain"][:N - d]
     t = np.arange(N) / SR
 
     def ramp(a, b):
         return (np.clip((t - a) / (b - a), 0, 1) ** 0.5).astype(np.float32)
 
-    w_in, w_out = ramp(OLD - X - 0.1, OLD - 0.1), ramp(NEW - 0.1, NEW - 0.1 + X)
-    rain = S["rain"] * (1 - w_in)[:, None] + main * (w_in * (1 - w_out))[:, None] + tail * (w_in * w_out)[:, None]
+    def rain_at(NEW):
+        main_x = main
+        L = len(m) / SR                            # the main rain stem ends at 36.67
+        if NEW - 0.1 + X > L - 0.02:              # 36.42: the splice ends 36.62, inside the stem: unchanged
+            # hold57: the main rain must run past its stem end (to NEW + 0.2). It carries on with its own rain from
+            # 2.5 s earlier (source 33.9 to 34.8, steady -53 dB, no event), joined by a 0.3 s equal-power crossfade
+            # ending 0.02 s before the stem's end. Only for cuts after 36.42, so the 36.42 reference check is unchanged.
+            DS, XF = 2.5, 0.3
+            ext = np.zeros((N, 2), np.float32)
+            ds = int(round(DS * SR))
+            ext[ds:] = main[:N - ds]
+            a = L - 0.02 - XF
+            u = np.clip((t - a) / XF, 0, 1).astype(np.float32)
+            main_x = main * np.cos(u * np.pi / 2)[:, None] + ext * np.sin(u * np.pi / 2)[:, None]
+            assert NEW - 0.1 + X < L + DS - 0.05
+        tail = np.zeros((N, 2), np.float32)
+        d = int(round((NEW - OLD) * SR))
+        tail[d:] = S["rain"][:N - d]
+        w_in, w_out = ramp(OLD - X - 0.1, OLD - 0.1), ramp(NEW - 0.1, NEW - 0.1 + X)
+        return S["rain"] * (1 - w_in)[:, None] + main_x * (w_in * (1 - w_out))[:, None] + tail * (w_in * w_out)[:, None]
 
-    def build(with_music):
-        x = S["voice"] + rain + S["fx"] + (S["music"] if with_music else 0)
+    def build(with_music, NEW):
+        x = S["voice"] + rain_at(NEW) + S["fx"] + (S["music"] if with_music else 0)
         x = x.astype(np.float32)
         x[:int(0.12 * SR)] *= np.linspace(0, 1, int(0.12 * SR))[:, None]
         x[-int(0.05 * SR):] *= np.linspace(1, 0, int(0.05 * SR))[:, None]
         return master(x, gain, "s1m" if with_music else "s1")
 
-    ref = load(s1 / "S1-FINAL-space-cut3642.wav")
-    r = resid_db(build(True), ref)
-    print(f"S1 rebuild with music vs S1-FINAL-space-cut3642.wav: residual {r:.1f} dB")
-    return build(False), r
+    ref = load(s1 / "S1-FINAL-space-cut3642-v12.wav")
+    r = resid_db(build(True, 36.42), ref)
+    print(f"S1 rebuild with music (NEW 36.42) vs S1-FINAL-space-cut3642-v12.wav: residual {r:.1f} dB")
+    NEW = S1_CUT if new is None else new
+    if NEW > 38.5:                                 # final (E3 cut 40.3): past the stems' end, the echo1/loop builder
+        return scene1_long(NEW), r
+    assert N > int((NEW + 0.05) * SR), "Scene 1 stems end before the cut"
+    return build(False, NEW), r
+
+
+def scene1_long(NEW, PAD=41.0):
+    """audio/edits-s1s2/make_echo_cuts.scene1, copied unchanged (it made the approved E3 master cut's Scene 1 sound):
+    scene1_nomusic with the stems padded with silence past 39.67 (voice ends 34.0, fx 33.4) and the main rain run on
+    past 39.17 with a second splice from 7.0 s earlier (steady -53.7 dB, no event). Identical to scene1_nomusic up to
+    39.1 (echo-cuts.json residual)."""
+    s1 = AU / "S1"
+    gain = json.loads((s1 / "timing.json").read_text())["master_gain_db"]
+    sd = s1 / "stems-S1-FINAL-space-v12"
+    N = int(PAD * SR)
+
+    def pad(x):
+        y = np.zeros((N, 2), np.float32)
+        y[:len(x)] = x[:N]
+        return y
+
+    S = {k: pad(load(sd / f"{k}.wav")) for k in ["voice", "rain", "fx"]}
+    n0 = len(load(sd / "voice.wav"))
+    OLD, G, X = 34.67, 0.80, 0.3
+    m = load(s1 / "stems" / "rain-v12.wav")
+    main = pad(m * G)
+    t = np.arange(N) / SR
+
+    def ramp(a, b):
+        return (np.clip((t - a) / (b - a), 0, 1) ** 0.5).astype(np.float32)
+
+    L = len(m) / SR
+    main_x = main
+    for k, (DS, end) in enumerate([(2.5, L - 0.02), (7.0, L + 2.5 - 0.05)]):
+        if k == 1 and NEW - 0.1 + X < L + 2.5 - 0.05:
+            break
+        XF = 0.3
+        ext = np.zeros((N, 2), np.float32)
+        ds = int(round(DS * SR))
+        ext[ds:] = main[:N - ds]
+        u = np.clip((t - (end - XF)) / XF, 0, 1).astype(np.float32)
+        main_x = main_x * np.cos(u * np.pi / 2)[:, None] + ext * np.sin(u * np.pi / 2)[:, None]
+    assert NEW - 0.1 + X < L + 7.0 - 0.05
+    tail = np.zeros((N, 2), np.float32)
+    d = int(round((NEW - OLD) * SR))
+    tail[d:] = S["rain"][:N - d]
+    w_in, w_out = ramp(OLD - X - 0.1, OLD - 0.1), ramp(NEW - 0.1, NEW - 0.1 + X)
+    rain = S["rain"] * (1 - w_in)[:, None] + main_x * (w_in * (1 - w_out))[:, None] + tail * (w_in * w_out)[:, None]
+    x = (S["voice"] + rain + S["fx"]).astype(np.float32)
+    x[:int(0.12 * SR)] *= np.linspace(0, 1, int(0.12 * SR))[:, None]
+    if NEW + 0.1 < n0 / SR:
+        x = x[:n0]
+    x[-int(0.05 * SR):] *= np.linspace(1, 0, int(0.05 * SR))[:, None]
+    return master(x, gain, "s1echo")
 
 
 def scene2_nomusic():
@@ -340,6 +439,10 @@ def scene2_nomusic():
     gain = json.loads((AU / "S1" / "timing.json").read_text())["master_gain_db"]
     N = int(round(S2_END * SR))
     st = {k: load(s2 / f"stems-v12/{k}.wav")[:N] for k in ("voice", "room", "fx", "ring")}
+    # join8: S2 v14 audio = v12's stems with mix_s2_v14's -2 dB ride on "nahi?" (voice stem 7.04 to 7.56)
+    sys.path.insert(0, str(s2))
+    import mix_s2_v14 as M14
+    st["voice"] = (st["voice"] * M14.ride(len(st["voice"]))).astype(np.float32)
 
     def build(with_ring):
         x = (st["voice"] + st["room"] + st["fx"] + (st["ring"] if with_ring else 0)).astype(np.float32)
@@ -348,9 +451,9 @@ def scene2_nomusic():
         y[:240] *= np.linspace(0, 1, 240)[:, None]
         return y
 
-    ref = load(s2 / "S2-FINAL-v12.wav")
+    ref = load(s2 / "S2-FINAL-v14.wav")
     r = resid_db(build(True), ref)
-    print(f"S2 rebuild with ring-out vs S2-FINAL-v12.wav: residual {r:.1f} dB")
+    print(f"S2 rebuild with ring-out vs S2-FINAL-v14.wav: residual {r:.1f} dB")
     return build(False), r
 
 
@@ -483,6 +586,8 @@ def frames(P):
         for j in range(a, b):
             if kind in ("s1", "s2", "s3", "s4", "s5"):
                 yield R[kind].get(j)
+            elif kind == "s1x":
+                yield png(LIVE / f"s1x_{j:05d}.png")
             elif kind == "d3":
                 yield png(LIVE / f"s5head_{P['d3'][j]['i']:03d}.png")
             elif kind == "d1":
@@ -507,12 +612,14 @@ def main():
     P = plan()
     json.dump(P, open(HERE / f"plan-{TAG}.json", "w"), indent=1)
     if "--worker" in sys.argv:
-        {"s2": worker_s2, "s3": worker_s3, "s5": worker_s5}[arg("--worker", "")](P)
+        {"s1": worker_s1, "s2": worker_s2, "s3": worker_s3, "s5": worker_s5}[arg("--worker", "")](P)
         return
     print(json.dumps({k: P[k] for k in ("pieces", "total_frames", "seconds", "reel_starts", "shift_vs_design",
                                         "live_s2", "live_s3_tail", "s5_audio_at")}))
     if "--audio-only" not in sys.argv:
         py = sys.executable
+        if P["live_s1"] and (not all((LIVE / f"s1x_{j:05d}.png").exists() for j in P["live_s1"]) or "--fresh" in sys.argv):
+            subprocess.run([py, __file__, "--worker", "s1", "--fps", str(FPS)], check=True)
         for w in ("s2", "s3"):
             need = P["live_s2"] if w == "s2" else P["d1"]
             done = all((LIVE / f"s2_{j:05d}.png").exists() for j in P["live_s2"]) if w == "s2" else \

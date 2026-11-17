@@ -1,17 +1,17 @@
 {
  "fps": 24,
- "s1_residual_db": -111.9,
- "s2_residual_db": -117.3,
- "s5_s6_handover_residual_db": -18.4,
+ "s1_residual_db": -113.8,
+ "s2_residual_db": -116.8,
+ "s5_s6_handover_residual_db": -20.1,
  "scene_lufs": {
   "s1": {
-   "I": -16.9,
-   "LRA": 21.5,
+   "I": -16.7,
+   "LRA": 23.2,
    "TP": -1.9
   },
   "s2": {
-   "I": -20.4,
-   "LRA": 24.8,
+   "I": -21.2,
+   "LRA": 24.1,
    "TP": -1.9
   },
   "s3": {
@@ -25,32 +25,32 @@
    "TP": -12.7
   },
   "s5": {
-   "I": -15.7,
-   "LRA": 4.0,
+   "I": -13.0,
+   "LRA": 4.4,
    "TP": -1.9
   },
   "s6s7": {
-   "I": -15.7,
-   "LRA": 7.9,
+   "I": -15.4,
+   "LRA": 8.6,
    "TP": -1.9
   }
  },
  "joined_scene_level": {
-  "I": -17.0,
-  "LRA": 22.0,
+  "I": -16.3,
+  "LRA": 23.6,
   "TP": -1.9
  },
  "master_gain_db": 2.89,
  "limiter_ceiling_dbfs": -2.0,
  "prelimiter_peak_over_ceiling_db": 3.0,
  "reel_wav": {
-  "I": -15.6,
-  "LRA": 21.1,
+  "I": -15.2,
+  "LRA": 22.8,
   "TP": -2.0
  },
  "mp4": {
-  "I": -15.6,
-  "LRA": 21.2,
-  "TP": -1.6
+  "I": -15.2,
+  "LRA": 22.8,
+  "TP": -1.5
  }
 }
