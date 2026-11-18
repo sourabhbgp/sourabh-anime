@@ -37,6 +37,12 @@ After a new reel is posted, add its line (shortcode, name, MP4 length) to `REELS
 | Who watches? | `audience` | Reached and engaged shares by age, gender, country. Proportions only: the sample is small |
 | When to post? | Follower online hours (IST) | Post 1 to 2 h before the peak |
 
+## Fresh reels: wait for reach to catch up
+
+In the first hour, reach lags views (Time Heals trial, 2026-11-18: 1,064 views but reach 264, views/reach 4.0) and
+skip % / avg watch come out wrong (it read 15.9 % skip, then 41.9 % once reach was 1,024). Do not read skip or avg
+watch while views/reach is above about 1.5; say "reach still catching up" instead.
+
 ## Why does the video drop? (do it in this order)
 
 1. **Hook:** skip % against our other reels. High skip = the first 3 s (first frame, first line, sound) did not stop
