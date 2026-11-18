@@ -4,6 +4,11 @@
 
 
 ## 2026-11-18 (evening): TRIAL reel LIVE 4:21 PM IST: Df4VH8itQuh ("TIME HEALS TRIAL", 2:19.9, HOOK1 + trims A/C, manual graduation). Read at 24 h (2026-11-19 ~4:20 PM) with reel-analytics; graduate to followers if skip is in our 27-35 % range.
+  1 h 15 min: skip 41.9 %, avg 17.4 s, completion 12 % (the 15.9 % at 50 min was a reach-lag artifact). NOT shared.
+  His idea for trial #2 (decide after the 24 h read): a SHORT version = Scene 1, straight into Mummy bringing food,
+  Scenes 3 to 5, ending on the tea-stall laugh with the camera pulling out (Scene 2 and Scenes 6-7 out). Needs a new
+  S1 > S3 transition, a new Simple Duet ending on S5, only the Dil Ki Khamoshi song in Edits; ~1-2 h worker time.
+  Post it >= 24 h after this trial (duplicate filter).
 
 ## 2026-11-18 (late afternoon): first post DELETED; re-cut HOOK1 to go out as a TRIAL reel
 
