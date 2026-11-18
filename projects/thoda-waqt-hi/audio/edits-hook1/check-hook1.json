@@ -1,0 +1,409 @@
+{
+ "export": "TIME-HEALS-HOOK1-export.mp4",
+ "master": "anim/JOIN/thoda-waqt-HOOK1-30fps.mp4",
+ "shift_s": 6.566667,
+ "cut": 33.733,
+ "s2_s3_centre": 61.667,
+ "duet_first_cue": 74.867,
+ "probe_export": {
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+   {
+    "codec_name": "hevc",
+    "width": 1080,
+    "height": 1920,
+    "r_frame_rate": "30/1",
+    "bit_rate": "9337715",
+    "nb_read_packets": "4323"
+   },
+   {
+    "codec_name": "aac",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "bit_rate": "125812",
+    "nb_read_packets": "6208"
+   }
+  ],
+  "format": {
+   "duration": "144.100000"
+  }
+ },
+ "probe_master": {
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+   {
+    "codec_name": "h264",
+    "width": 1080,
+    "height": 1920,
+    "r_frame_rate": "30/1",
+    "bit_rate": "10928402",
+    "nb_read_packets": "4323"
+   },
+   {
+    "codec_name": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "bit_rate": "299024",
+    "nb_read_packets": "6757"
+   }
+  ],
+  "format": {
+   "duration": "144.110000"
+  }
+ },
+ "audio_len_s": {
+  "export": 144.10160416666668,
+  "master": 144.128
+ },
+ "align": {
+  "delay_samples": 47.69,
+  "gain_db": -0.043
+ },
+ "music_layer_dbfs": {
+  "no_song_0_14.3 (0.3-7.6 here)": {
+   "rms": -39.8,
+   "peak": -12.4
+  },
+  "P1_14.3_23.4": {
+   "rms": -24.2,
+   "swell_21_to_21_6": -19.6
+  },
+  "gap_23.6_30": {
+   "rms": -53.6,
+   "peak": -27.1
+  },
+  "hit_30.0_30.6": -22.4,
+  "build_31.1_33.6": -16.6,
+  "peak_bar_34_37": -13.9,
+  "GC_chord_37.9_38.77": -17.6,
+  "join_38.3_39.3_windows_under_-40": 0,
+  "repeat_on_face_39.0_40.3": -23.6,
+  "after_cut_40.3_41.0": -23.7,
+  "gone_41.9_47.9": {
+   "rms": -48.9,
+   "peak": -26.0
+  },
+  "kadhal_lead_47.9_48.6_peak": -32.8,
+  "kadhal_entry_48.4_51.4_per_s": [
+   -45.0,
+   -37.2,
+   -30.5
+  ],
+  "kadhal_bed_53.9_60.9": -29.8,
+  "kadhal_lift_62.9_64.9": -24.6,
+  "kadhal_rise_db": 5.2,
+  "kadhal_out_67.0_68.233": [
+   -33.1,
+   -32.4,
+   -36.9,
+   -38.2,
+   -41.1,
+   -47.9
+  ],
+  "after_s2s3_centre_to_duet": {
+   "rms": -47.0,
+   "peak": -23.9
+  },
+  "repeat_strike_s (POST 38.78)": 32.21,
+  "kadhal_entry_max_45ms_rms_dbfs": -42.0
+ },
+ "cry_song_over_cry_db": {
+  "catch1": 6.4,
+  "exhale": 12.0,
+  "catch2": 19.2
+ },
+ "voice_over_music_db": {
+  "girl (0.3-7.6, before P1)": 23.2,
+  "mummy": 30.2
+ },
+ "null_after_s2": {
+  "span": [
+   61.72,
+   144.0
+  ],
+  "residual_vs_master_db": -24.6,
+  "residual_rms_dbfs": -43.7,
+  "residual_peak_dbfs": -15.7,
+  "per_10s": [
+   -27.4,
+   -28.4,
+   -28.2,
+   -23.0,
+   -24.6,
+   -22.5,
+   -24.0,
+   -23.9
+  ]
+ },
+ "null_before_songs_0.3_7.6": -23.1,
+ "clicks": [
+  {
+   "t": 7.733,
+   "ratio": 2.54
+  },
+  {
+   "t": 16.833,
+   "ratio": 0.99
+  },
+  {
+   "t": 23.433,
+   "ratio": 1.32
+  },
+  {
+   "t": 23.733,
+   "ratio": 0.51
+  },
+  {
+   "t": 24.033,
+   "ratio": 0.66
+  },
+  {
+   "t": 24.533,
+   "ratio": 3.31
+  },
+  {
+   "t": 25.233,
+   "ratio": 0.71
+  },
+  {
+   "t": 26.967,
+   "ratio": 0.54
+  },
+  {
+   "t": 27.1,
+   "ratio": 0.75
+  },
+  {
+   "t": 27.4,
+   "ratio": 0.66
+  },
+  {
+   "t": 32.2,
+   "ratio": 0.79
+  },
+  {
+   "t": 32.233,
+   "ratio": 1.15
+  },
+  {
+   "t": 35.2,
+   "ratio": 0.94
+  },
+  {
+   "t": 41.433,
+   "ratio": 0.5
+  },
+  {
+   "t": 41.833,
+   "ratio": 1.05
+  },
+  {
+   "t": 42.433,
+   "ratio": 0.77
+  },
+  {
+   "t": 54.533,
+   "ratio": 0.97
+  },
+  {
+   "t": 55.533,
+   "ratio": 0.38
+  },
+  {
+   "t": 61.667,
+   "ratio": 0.01
+  }
+ ],
+ "clicks_max_ratio": 3.31,
+ "loudness_export": {
+  "I": -15.7,
+  "LRA": 16.3,
+  "TP": -1.4
+ },
+ "loudness_master": {
+  "I": -15.3,
+  "LRA": 22.9,
+  "TP": -1.6
+ },
+ "picture_meanabs_vs_master": {
+  "0": 1.35,
+  "403": 1.5,
+  "1010": 1.07,
+  "1011": 1.16,
+  "1012": 0.93,
+  "1013": 0.94,
+  "1850": 1.8,
+  "2803": 1.56,
+  "3803": 1.72,
+  "4322": 0.54
+ },
+ "picture_cut_steps": {
+  "1010>1011": 1.58,
+  "1011>1012": 55.81,
+  "1012>1013": 1.72
+ },
+ "post_reference": {
+  "music_layer_dbfs": {
+   "no_song_0_14.3": {
+    "rms": -40.7,
+    "peak": -14.4
+   },
+   "P1_14.3_23.4": {
+    "rms": -24.2,
+    "swell_21_to_21_6": -19.6
+   },
+   "gap_23.6_30": {
+    "rms": -51.6,
+    "peak": -17.2
+   },
+   "hit_30.0_30.6": -22.5,
+   "build_31.1_33.6": -16.6,
+   "peak_bar_34_37": -13.9,
+   "GC_chord_37.9_38.77": -17.6,
+   "join_38.3_39.3_windows_under_-40": 0,
+   "repeat_on_face_39.0_40.3": -23.6,
+   "after_cut_40.3_41.0": -23.7,
+   "gone_41.9_47.9": {
+    "rms": -48.8,
+    "peak": -25.9
+   },
+   "kadhal_lead_47.9_48.6_peak": -33.5,
+   "kadhal_entry_48.4_51.4_per_s": [
+    -45.0,
+    -37.2,
+    -30.5
+   ],
+   "kadhal_bed_53.9_60.9": -29.8,
+   "kadhal_lift_62.9_64.9": -24.6,
+   "kadhal_rise_db": 5.2,
+   "kadhal_out_67.0_68.233": [
+    -33.1,
+    -32.4,
+    -36.9,
+    -38.2,
+    -41.1,
+    -47.9
+   ],
+   "after_s2s3_centre_to_duet": {
+    "rms": -47.2,
+    "peak": -22.2
+   },
+   "repeat_strike_s": 38.78
+  },
+  "cry_song_over_cry_db": {
+   "catch1": 6.3,
+   "exhale": 12.0,
+   "catch2": 19.2
+  },
+  "voice_over_music_db": {
+   "girl": 22.9,
+   "mummy": 30.2
+  },
+  "null_after_s2": {
+   "span": [
+    68.28,
+    150.57
+   ],
+   "residual_vs_master_db": -24.4,
+   "residual_rms_dbfs": -43.6,
+   "residual_peak_dbfs": -15.2,
+   "per_10s": [
+    -27.6,
+    -28.6,
+    -27.6,
+    -23.0,
+    -24.3,
+    -22.1,
+    -23.9,
+    -24.0
+   ]
+  },
+  "clicks_max_ratio": 3.67,
+  "loudness_export": {
+   "I": -15.6,
+   "LRA": 16.1,
+   "TP": -1.1
+  },
+  "loudness_master": {
+   "I": -15.2,
+   "LRA": 22.8,
+   "TP": -1.5
+  },
+  "picture_cut_steps": {
+   "1207>1208": 1.58,
+   "1208>1209": 55.86,
+   "1209>1210": 1.73
+  }
+ },
+ "music_vs_post_shifted": {
+  "post_align": {
+   "delay_samples": 47.69,
+   "gain_db": -0.049
+  },
+  "extra_lag_samples_after_S": -0.0,
+  "gain_db": -0.018,
+  "before_P1_0.3_7.6": {
+   "hook_music_dbfs": -39.7,
+   "post_music_dbfs": -39.5,
+   "residual_dbfs": -37.6,
+   "residual_vs_music_db": 2.0,
+   "corr": 0.1935
+  },
+  "P1": {
+   "hook_music_dbfs": -24.8,
+   "post_music_dbfs": -24.8,
+   "residual_dbfs": -43.2,
+   "residual_vs_music_db": -18.4,
+   "corr": 0.9929
+  },
+  "K_hit_to_join": {
+   "hook_music_dbfs": -15.9,
+   "post_music_dbfs": -15.9,
+   "residual_dbfs": -42.1,
+   "residual_vs_music_db": -26.2,
+   "corr": 0.9988
+  },
+  "repeat": {
+   "hook_music_dbfs": -24.7,
+   "post_music_dbfs": -24.7,
+   "residual_dbfs": -48.7,
+   "residual_vs_music_db": -24.0,
+   "corr": 0.998
+  },
+  "gap": {
+   "hook_music_dbfs": -48.9,
+   "post_music_dbfs": -48.9,
+   "residual_dbfs": -47.2,
+   "residual_vs_music_db": 1.7,
+   "corr": 0.2653
+  },
+  "kadhal": {
+   "hook_music_dbfs": -28.8,
+   "post_music_dbfs": -28.8,
+   "residual_dbfs": -53.6,
+   "residual_vs_music_db": -24.8,
+   "corr": 0.9984
+  },
+  "after_kadhal_to_duet": {
+   "hook_music_dbfs": -47.0,
+   "post_music_dbfs": -47.2,
+   "residual_dbfs": -45.1,
+   "residual_vs_music_db": 2.1,
+   "corr": 0.2107
+  },
+  "rest_of_film": {
+   "hook_music_dbfs": -43.3,
+   "post_music_dbfs": -43.2,
+   "residual_dbfs": -41.3,
+   "residual_vs_music_db": 1.8,
+   "corr": 0.2222
+  },
+  "from_7.7_to_s2s3": {
+   "residual_vs_music_db": -23.6
+  }
+ }
+}

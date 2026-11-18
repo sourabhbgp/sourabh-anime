@@ -3,6 +3,16 @@
 **On "resume": read `projects/thoda-waqt-hi/HANDOFF-2026-11-18.md` first, then the posting-day entry below.**
 
 
+## 2026-11-18 (evening): TRIAL reel LIVE 4:21 PM IST: Df4VH8itQuh ("TIME HEALS TRIAL", 2:19.9, HOOK1 + trims A/C, manual graduation). Read at 24 h (2026-11-19 ~4:20 PM) with reel-analytics; graduate to followers if skip is in our 27-35 % range.
+
+## 2026-11-18 (late afternoon): first post DELETED; re-cut HOOK1 to go out as a TRIAL reel
+
+- He deleted Df4BYGnpcQO ~3:45 PM (skip 43-47 %, our worst). New version HOOK1 = director Option 1 (opens on his plea,
+  first 197 frames cut): master `anim/JOIN/thoda-waqt-HOOK1-30fps.mp4`, Edits project "TIME HEALS HOOK1" (checked PASS,
+  `audio/edits-hook1/NOTES.md`). He asked for a small trim (3-5 s) of the silent stretch after the last line: Fable
+  director on it (`DIRECTOR-BRIEF-HOOK1-PAUSE.md` > `DIRECTOR-HOOK1-TRIM.md`, preview in `hook-options/`). Then: his
+  check, Edits rebuild if the trim is approved, post as TRIAL (same cover + caption), read at 24 h, graduate or not.
+
 ## 2026-11-18 (afternoon): Thoda Waqt POSTED as "TIME HEALS" (branch `reel/10-thoda-waqt`)
 
 - Live 1:28 PM IST from Edits: https://www.instagram.com/sourabh.anime/reel/Df4BYGnpcQO/ (normal reel, AI label on,
