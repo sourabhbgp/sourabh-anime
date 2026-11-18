@@ -1,6 +1,17 @@
 # State
 
-**On "resume": read `projects/thoda-waqt-hi/HANDOFF-2026-11-18.md` first.**
+**On "resume": read `projects/thoda-waqt-hi/HANDOFF-2026-11-18.md` first, then the posting-day entry below.**
+
+
+## 2026-11-18 (afternoon): Thoda Waqt POSTED as "TIME HEALS" (branch `reel/10-thoda-waqt`)
+
+- Live 1:28 PM IST from Edits: https://www.instagram.com/sourabh.anime/reel/Df4BYGnpcQO/ (normal reel, AI label on,
+  cover `projects/thoda-waqt-hi/cover/cover.png`, caption `projects/thoda-waqt-hi/publish.md`). The 0:38.77 song join was
+  fixed in Edits first (K3b fade-out 0.3 s, re-export checked: `audio/edits-final/NOTES.md`).
+- Early (50 min): skip 43 %, avg 15.5 s, best saves/comments per 1k. His plan: WAIT; read at 24 h and 48 h; re-cut the
+  opening (face + line on frame 0) and re-upload only if skip > 35 % AND daily views ~0 at 48 h. Lessons: LEARNINGS.md.
+- OPEN: Facebook (no toggle on the Mac share sheet), friends' consent, his retention-graph screenshot, then clean-up +
+  media push to HF and merge to main.
 
 
 ## 2026-11-18 (04:10): Thoda Waqt VIDEO COMPLETE, posting tomorrow (branch `reel/10-thoda-waqt`)

@@ -36,6 +36,7 @@ REELS = {
     "DfHvknKOuh_": ("R7 nani ghost TRIAL", 155.0),
     "DfZg3n7Mp2G": ("R9 anjaan aadmi", 29.6),
     "DfhYOhANsIk": ("R8 totli zabaan", 149.7),
+    "Df4BYGnpcQO": ("R10 time heals", 150.7),
 }
 REEL_METRICS = ["views", "reach", "likes", "comments", "shares", "saved", "total_interactions", "reposts",
                 "ig_reels_avg_watch_time", "ig_reels_video_view_total_time", "reels_skip_rate", "total_views"]

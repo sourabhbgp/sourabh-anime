@@ -49,3 +49,13 @@ need `resolution` "1080x1920" + `resolutionType` "HD" + `aspectRatio` "nineBySix
 | Picture vs master | mean abs 0.5 to 1.9 at sampled frames (HEVC re-encode) | PASS |
 
 I cannot hear: Sourabh listens on the page.
+
+## 2026-11-18 (day): join fix at 0:38.77 (Sourabh: "feels merged, not natural")
+K3b (44C06546) fade-out 0.033 > **0.3 s** (ends 38.800 as before). The G/C chord was cut at full level (-12 dB) straight
+into the repeat (-25 dB); now it eases to the repeat's level. He picked option B on a preview page. Re-exported
+(FHD 30 fps SDR High) over `THODA-WAQT-POST-export.mp4`: vs the old export the ONLY change is 38.53-38.80 (null test);
+Kadhal entry identical (no burst); all 10 clips licensed + available. Project saved.
+Full re-check (`check_post.py` on the new export): 62 measured values, 60 identical to the approved export; changed only
+the G/C chord average 37.9-38.77 (-16.1 > -17.6 dB, the intended fade) and the repeat strike 38.79 > 38.78 (10 ms window).
+Cry dips, voices, Kadhal entry (no burst), Simple Duet, null test, loudness -15.6 LUFS, picture vs master and the S1 > S2
+cut at frame 1209 all unchanged. Edits project read back by MCP: 11 elements = the table above except K3b fade-out 0.3.

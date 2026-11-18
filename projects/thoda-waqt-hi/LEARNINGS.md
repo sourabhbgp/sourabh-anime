@@ -152,3 +152,17 @@ Resume file: `HANDOFF-2026-11-17-evening.md`. Rules are in memory; the short lis
   he identifies songs by ear faster (Dil Ki Khamoshi was the real Scene 1 song).
 - No ending narrator; Mother's teasing lines are funny, never stern; voice options on a one-box pick page by an agent.
 - Orchestration: never close a worker before its report; answer his question before acting when he asks for a view.
+
+## Posting day, 2026-11-18 (posted 1:28 PM IST from Edits, Df4BYGnpcQO, cover "TIME HEALS")
+- Edits join at 0:38.77: a song clip cut at full level straight into a quieter copy sounds pasted. Ease the outgoing
+  clip down 0.3 s to the incoming level (no gap). Check every Edits clip-to-clip join by its envelope, not only clicks.
+- Edits' share sheet (Mac) is not reachable by the MCP or macOS accessibility (unnamed buttons): he fills it; we give
+  the caption on the clipboard (pbcopy) and the cover on the Desktop, then check his screenshot before Share.
+  Edits "Edit cover" accepts a PNG from file. No Facebook toggle on the Mac share sheet.
+- Cover: he wants a 2 to 3 word film-style title, no subline, cinematic serif (Cinzel), English when that is what people
+  say ("TIME HEALS"; "Waqt" read as too Hindi, "Samay" stiff), environment shown, face hidden.
+- First 50 min: skip 43 % (worst with R2), avg watch 15.5 s of 150.7, but saves 10.3/1k and comments 7.3/1k (our best).
+  Opening diagnosis: words start at 0.35 s, but the first 3 s show a far wide street with two tiny figures (no face, reads
+  as a rain wallpaper); the average viewer leaves at ~0:16, right after the last line (14.4 s), in the 10 s silent exit and
+  kneel; the healing promise comes at 0:43. Next time: face + line on frame 0, hint the journey early, no silent stretch
+  without a new picture. Decision rule (his): wait; at 48 h re-cut the opening only if skip > 35 % AND daily views ~0.
