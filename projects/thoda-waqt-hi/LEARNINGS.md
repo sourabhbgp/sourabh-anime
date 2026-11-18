@@ -166,3 +166,21 @@ Resume file: `HANDOFF-2026-11-17-evening.md`. Rules are in memory; the short lis
   as a rain wallpaper); the average viewer leaves at ~0:16, right after the last line (14.4 s), in the 10 s silent exit and
   kneel; the healing promise comes at 0:43. Next time: face + line on frame 0, hint the journey early, no silent stretch
   without a new picture. Decision rule (his): wait; at 48 h re-cut the opening only if skip > 35 % AND daily views ~0.
+
+## The verdict, 2026-11-18 evening (full report: `FABLE-WHY-NOT-WORKING.md`, independent Fable analysis)
+Numbers at ~5 h (trial Df4VH8itQuh, shared to followers + Facebook ~7-8 PM): skip 45.9 %, avg watch 19.8 s of 140,
+completion 14 %, shares 2.5/1k (lowest of all ten reels; hits 15 to 24), saves 5.0/1k, likes 52.5/1k. Retention curve:
+54 % at 0:03, ~40 % at 0:04, ~22 % at 0:10, ~15 % at 0:20, ~8.5 % at the end (the film holds after 0:20).
+1. **Genre: a boy's breakup, not a family hurt** (Sourabh's read, agreed). Every reel under 31 % skip opens on a mother
+   or grandmother at home; nobody sends a breakup reel to the family group (shares 2.5/1k). Our audience came for family
+   drama; romance is a different audience. Not separable yet from the new anime look (first posted reel in it).
+2. **No story question and no words for 27 s** (last word 7.6 s, next 35.0 s: eyes hold, rain-only pause, 9.5 s with no
+   face). By 0:08 a stranger knows everything. 72 of every 100 left between 0:03 and 0:20.
+3. **The other person was never shown** (a skirt and boots). The hits show BOTH people and their bond in 2 s.
+4. **The cover and caption told the ending** ("TIME HEALS", "waqt ke saath sab theek hone lagta hai").
+5. **Not the cause:** length (hits are 2:02 to 2:30), posting time, trial mode, deleting and re-posting, the cover.
+   Our first diagnosis (far wide + quiet line) was tested by HOOK1 and skip did not move: a face and a line on frame 0
+   are not enough without the family and the question.
+6. Process: an emotional slow film was approved shot by shot for craft; nobody tested the first 30 s as a stranger
+   before building. Next time judge the first 30 s on a rough board/animatic against these rules BEFORE any animation.
+Parked (his call, 2026-11-19): keep or delete the trial; a Mummy-first re-cut (~1:25, existing shots) as trial #2.

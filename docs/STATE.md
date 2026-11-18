@@ -1,6 +1,16 @@
 # State
 
-**On "resume": read `projects/thoda-waqt-hi/HANDOFF-2026-11-18.md` first, then the posting-day entry below.**
+**Reel 10 is CLOSED (merged to main 2026-11-18). Next: a new reel (pick with reel-idea; family drama, trial first).**
+
+## 2026-11-18 (night): reel 10 "Time Heals" CLOSED, did not work
+
+- Trial Df4VH8itQuh shared to followers + Facebook ~7-8 PM. At ~5 h: skip 45.9 %, avg 19.8 s (14 %), shares 2.5/1k
+  (our lowest). Verdict (Fable, `projects/thoda-waqt-hi/FABLE-WHY-NOT-WORKING.md`): a breakup is not our family-drama
+  audience; 27 s without words and no question; cover + caption told the ending. Learnings: the reel's LEARNINGS.md,
+  docs/analytics.md Reading 8 + learnings 17-19, reel-idea / reel-script / reel skills.
+- His call on 2026-11-19: keep or delete the trial. Parked: Mummy-first re-cut (~1:25, existing shots) as trial #2.
+  YouTube: not posted (Edits songs are Instagram-only; needs free music in their place).
+- Media: drafts pruned, the rest on HF (`media.py pull projects/thoda-waqt-hi`). Edits projects kept.
 
 
 ## 2026-11-18 (evening): TRIAL reel LIVE 4:21 PM IST: Df4VH8itQuh ("TIME HEALS TRIAL", 2:19.9, HOOK1 + trims A/C, manual graduation). Read at 24 h (2026-11-19 ~4:20 PM) with reel-analytics; graduate to followers if skip is in our 27-35 % range.

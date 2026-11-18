@@ -206,6 +206,9 @@ clear question as the title (reel two: "AC kitne pe chalayein?" / red 16 vs blue
 auto-sized inside the margins and inside the 3:4 profile-grid crop (y 240 to 1680), faces clear.
 The title must read as natural Hindi on its own: no half-phrases.
 
+Never answer the film's question in the cover or caption (reel ten "TIME HEALS" + "sab theek hone lagta hai" told the
+ending before the first frame).
+
 ### 11. Caption (`publish.md`, rules in `docs/research/captions.md`)
 - Short and simple, clean punctuation and spacing: a one-line hook question, one line only the
   video cannot say (the caveat), one open question, one AI-disclosure line, 2 to 5 hashtags
@@ -217,6 +220,9 @@ The title must read as natural Hindi on its own: no half-phrases.
   SEE before his go (reel five, 2026-10-13: he asked four times and was shown only a description). If the plan changes
   (trial failed, re-post), redo the whole checklist: cover, caption, settings.
 - Trial reels: the API flag did not work (reel five went out normal); a trial goes through the phone app.
+- **Post every new reel as a TRIAL first** (Sourabh, 2026-11-18; Edits' share sheet has the trial toggle, manual
+  graduation). Read at 24 h; share to followers only if skip is in our 27-35 % range. Edits-library songs are
+  Instagram-only: a YouTube upload needs a version with free music in their place (never the Edits export).
 
 - **Once the reel is live, clean up** (Sourabh, 2026-10-14): `.claude/skills/reel/scripts/clean_reel.sh
   projects/<reel> --yes` deletes render frames, join-tmp and draft MP4/WAVs (~45 GB over five reels). It keeps

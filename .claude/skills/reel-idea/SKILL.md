@@ -20,6 +20,7 @@ be there.** A premise is not an idea until it has all three. Raw evidence and hi
 | Longer is fine when the story is good; watch time rose with length | PROVEN (5 reels) | avg watch 14, 27, 43, 57, 76 s |
 | A sequel reaches far less than its part 1 | GUESS | part 2 193k vs part 1 2.3M, better per-view rates |
 | Comment question about the viewer's own life gets answers | GUESS (2 of 3) | "Aap Sourabh hote toh?", "last gift kya diya?" |
+| Family drama (mother, grandmother hurt at home) is the engine; a boy's breakup/romance is a different audience | PROVEN on our page, one romance reel | reel ten Time Heals: shares 2.5/1k (hits 15 to 24), skip 46 % with two openings; all reels under 31 % skip open on a mother/grandmother at home |
 | Audience: leans female (about 60%) but mostly 18 to 34 (daughters and sons more than mothers), Hindi, non-technical | GUESS (small API sample) | Sourabh assumed women 24 to 40 (2026-10-02); API Oct sample 2026-10-13, docs/analytics.md |
 
 ## Where ideas come from (in this order)
@@ -53,7 +54,11 @@ be there.** A premise is not an idea until it has all three. Raw evidence and hi
    teased, but he must stay likeable.
 7. **Can we make it in time?** About 4 to 5 days for a light 90 s reel (script 1, audio 0.5, art 1 to 2, scenes and
    render 1 to 2; GUESS from part 2). New characters, ages or locations add art days.
-8. **The comment question writes itself** and asks about the viewer's own life.
+8. **The send test.** Who would she send it to, and what would she write? "Nobody, she would save it" = a small reel
+   (reel ten: saved, never sent). Romance or the lead's own heartbreak only as a separate short trial series.
+9. **A question only the ending answers** ("will he remember?", "what is she trying to say?"), planted by 15 s. If the
+   premise is answered in its title ("Time heals"), it has no question.
+10. **The comment question writes itself** and asks about the viewer's own life.
 
 ## Process
 

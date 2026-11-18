@@ -65,6 +65,11 @@ words, and retired rules: `EVIDENCE.md` (read on demand).
   pehle"); for reel five he wanted something different (2026-10-12). Not a ban: offer new devices first, and the
   used one may sit in the list as one option. Name each hook's device in the script header.
 - Sourabh sees the hook alone before the rest is joined.
+- **The first 30 s, judged as a stranger before anything is built** (reel ten, 2026-11-18: 85 % gone by 0:20):
+  both people of the conflict and their bond visible by 2 to 3 s (a family member in a lit home, an everyday line);
+  the wrong by 5 s; a question only the ending answers by 15 s; no more than ~5 s without a spoken word in the first
+  30 s, never two such gaps back to back. Silence and long holds only after the viewer cares. A face + a line on frame 0
+  alone did not fix a lone, wordless opening (HOOK1 test: skip unchanged).
 - **A hook needs a villain beat:** love offered, a refusal, the hurt face held (part 1's mechanic). A polite "baad mein
   karti hoon" costs nothing; make the excuse visible (reel six: mattresses on the floor, room for guests, not for her).
 

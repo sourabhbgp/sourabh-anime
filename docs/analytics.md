@@ -199,6 +199,15 @@ Question (Sourabh): has YouTube stopped pushing the channel after Nani? Studio, 
 - Film 02 retells the story whose two Shorts here got 1.6K and 299.
 - Instagram success has not transferred to YouTube once (R4 p1 5.9M IG vs 1.6K YT; R8 3.1M vs 1.7K).
 
+### Reading 8: 2026-11-18 ~9 PM IST (reel ten "Time Heals", trial at ~5 h; app retention curve)
+
+- First post Df4BYGnpcQO (1:28 PM, far wide opening): skip 43-47 %, avg 15.5-19.3 s; deleted ~3:45 PM.
+- Trial Df4VH8itQuh (4:21 PM, opens on his face + plea; shared to followers and Facebook ~7-8 PM): 3,412 views, skip
+  45.9 %, avg 19.8 s of 140 (14 %), shares 2.5/1k (our lowest), saves 5.0/1k, likes 52.5/1k, 1 comment. Curve: 54 % at
+  0:03, ~22 % at 0:10, ~15 % at 0:20, ~8.5 % at the end. Viewers 38 % followers after sharing.
+- Diagnosis (independent Fable, `projects/thoda-waqt-hi/FABLE-WHY-NOT-WORKING.md`): genre (breakup, not family), no
+  question and no words for 27 s, the other person never shown, cover and caption gave the ending away.
+
 ## What we learned so far
 
 Each item: date written. When a later reading changes one, add the new date and what changed.
@@ -253,6 +262,16 @@ Each item: date written. When a later reading changes one, add the new date and 
 16. **[2026-11-01]** **Followers come when the creator's family is the hero.** Profile visits per 1k reach: R4 p1 ~42,
    R5 ~49 (son "Sourabh" is the hero) vs R6 ~4.5 (Nani is the hero). Every reel had "follow karo", so the ask is
    not the difference.
+
+17. **[2026-11-18]** **Family drama is the engine; a breakup is a different audience** (reel ten, Sourabh's read,
+   agreed). The only romance reel had our lowest shares (2.5/1k vs 15 to 24 for the hits) and 46 % skip with two
+   different openings. Every reel under 31 % skip opens on a mother or grandmother at home. Romance, if ever, runs as
+   its own short trial series, never on the main line. One reel; the new anime look is a confound.
+18. **[2026-11-18]** **The first 30 s need a question and words.** Hits: both people and their bond by 2 s, the wrong by
+   5 s, a question only the ending answers, never more than ~8 s without a word. Reel ten: 27 s without a word, no
+   question; 85 % gone by 0:20. A face and a line on frame 0 alone did not fix it (tested).
+19. **[2026-11-18]** **Never tell the ending in the cover or caption.** "TIME HEALS" + "sab theek hone lagta hai" answered
+   the only question the film had.
 
 ## To test in the next reels
 
