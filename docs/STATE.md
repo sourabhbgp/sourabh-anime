@@ -1,6 +1,21 @@
 # State
 
-**Reel 10 is CLOSED (merged to main 2026-11-18). Next: a new reel (pick with reel-idea; family drama, trial first).**
+**NOW: "Chhota Sourabh" series (branch `series/chhota-sourabh`), style test waiting for his pick in Studio.**
+
+## 2026-11-19 (night): new direction, Chhota Sourabh short series; style test drawn
+
+- Why: long reels cost days and R9/R10 failed; he wants a simple, frequent format with the lead's face. Debated
+  formats (CRITIC.md), direction (Fable `docs/research/direction-2026-11-18/STRATEGY.md`: audience first, brand deals,
+  YouTube only via free compilation tests) and two reference accounts
+  (`docs/research/ref-short-animation-accounts-2026-11-19.md`). He rejected Day-N and long stories for now.
+- Picked: **Chhota Sourabh** = the lead at 4 (gold right eye, same hair, mini navy/mustard tee) + Mummy (+ Papa),
+  10-30 s relatable home moments, one text line + trending audio or one voice line, 4-8 simple drawings,
+  4-5 reels a week + Stories. Pilot 3 as trials, judge after ~10 posts. IG 55,314 followers (2026-11-18).
+- Style test: board `projects/chhota-sourabh/style-test` (A flat chibi, B soft storybook, C simplified anime; same
+  "teacher" moment). B and C read 7-8 years old, not 4 (fix in the sheet if picked). NEXT: his pick in Studio, then
+  character sheets (kid + Mummy) in that style for approval, his 15 real childhood moments, a child voice test if
+  any episode speaks, 3 pilot episodes.
+
 
 ## 2026-11-18 (night): reel 10 "Time Heals" CLOSED, did not work
 
