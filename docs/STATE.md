@@ -1,6 +1,16 @@
 # State
 
-**NOW: "Chhota Sourabh" series (branch `series/chhota-sourabh`): sample v2 (cute design + voice) shown to him.**
+**NOW: next reel = his new family-drama idea (new session from `main`, own `reel/11-...` branch). Chhota Sourabh is ON
+HOLD (merged into main 2026-11-21).**
+
+## 2026-11-21 (late): Chhota Sourabh put on hold
+
+- His call: hold the series, go back to family-drama reels. Last state: sample v2 (drawn poses + voices) and
+  `projects/chhota-sourabh/showcase/` (15 s, only 4 drawings: face, light and motion all code; NOTES.md has the
+  honest verdict). My pick if resumed: drawn heads/bodies + code face and motion; needs a daylight test vs CF-2,
+  a kit (head angles, poses, Mummy, rooms at matching line weight), his notes on v2 + showcase (never given).
+- Media on HF: `media.py pull projects/chhota-sourabh`. Voice Bholu and face CF-2 are my picks, not his approvals.
+
 
 ## 2026-11-21: style A chosen; cute redesign; voiced HTML sample v2
 
