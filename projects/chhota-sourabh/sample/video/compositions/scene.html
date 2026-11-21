@@ -1,0 +1,355 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #f6d9b8;
+      font-family: "Nunito", sans-serif;
+    }
+    .layer { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .abs { position: absolute; }
+    #s-bg-img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+
+    /* Mummy lives in the background layer, clipped to the kitchen doorway opening */
+    #s-mum-clip { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px;
+      clip-path: inset(606px 273px 668px 488px); }
+    #s-mum { position: absolute; left: 575px; top: 731px; width: 300px; height: 534px; }
+    .mp { position: absolute; left: 0; top: 0; width: 300px; height: 534px; opacity: 0; }
+
+    /* Teddy */
+    #s-teddy-shadow { left: 84px; top: 1628px; width: 230px; height: 28px; border-radius: 50%;
+      background: rgba(120, 72, 40, 0.28); }
+    #s-teddy { left: 20px; top: 1307px; width: 350px; height: 350px; }
+    #s-teddy img { width: 350px; height: 350px; display: block; }
+
+    /* Kid rig: box -> jump -> squash -> sway -> breathe -> pose images (1024x1536 art at 0.508) */
+    #s-kid-shadow { left: 385px; top: 1642px; width: 290px; height: 34px; border-radius: 50%;
+      background: rgba(120, 72, 40, 0.3); }
+    #s-kid { left: 270px; top: 893px; width: 520px; height: 780px; }
+    #s-kid-jump, #s-kid-squash, #s-kid-sway, #s-kid-breathe { position: absolute; inset: 0; }
+    .kp { position: absolute; left: 0; top: 0; width: 520px; height: 780px; opacity: 0; }
+
+    .puff { width: 70px; height: 34px; border-radius: 50%; background: rgba(255, 246, 232, 0.95);
+      border: 5px solid #4a2a18; opacity: 0; }
+    #s-puff-l { left: 390px; top: 1630px; }
+    #s-puff-r { left: 620px; top: 1630px; }
+
+    #s-sweat { left: 662px; top: 975px; width: 56px; height: 80px; opacity: 0; }
+    #s-shock { left: 470px; top: 800px; width: 300px; height: 120px; }
+    #s-shock line { opacity: 0; }
+
+    .heart { width: 60px; height: 56px; opacity: 0; }
+    .spark { width: 54px; height: 54px; opacity: 0; }
+
+    /* Title: screen space, never pushed by the camera */
+    .title { position: absolute; left: 70px; top: 318px; width: 940px; text-align: center;
+      font-weight: 900; font-size: 88px; line-height: 1.04; color: #ffffff;
+      -webkit-text-stroke: 16px #3a1f12; paint-order: stroke fill;
+      text-shadow: 0 9px 0 rgba(58, 31, 18, 0.35); }
+    #s-pill { left: 70px; top: 280px; width: 940px; height: 262px; border-radius: 74px;
+      background: #fff7eb; box-shadow: 0 10px 0 rgba(58, 31, 18, 0.16); }
+    .title .w { display: inline-block; opacity: 1; margin: 0 9px; }
+    .title .acc { color: #ffc93c; }
+  </style>
+
+  <div id="root" data-composition-id="scene" data-width="1080" data-height="1920">
+    <!-- BACKGROUND: drift (parallax, slower) -> camera (same framing as the characters) -->
+    <div id="s-bg-drift" class="layer">
+      <div id="s-bg-cam" class="layer">
+        <img id="s-bg-img" src="assets/bg-living.png" alt="" />
+        <div id="s-mum-clip">
+          <div id="s-mum">
+            <img id="m-peek" class="mp" src="assets/mummy-peek.png" alt="" />
+            <img id="m-smile-0" class="mp" src="assets/mum-smile-0.png" alt="" />
+            <img id="m-smile-1" class="mp" src="assets/mum-smile-1.png" alt="" />
+            <img id="m-smile-2" class="mp" src="assets/mum-smile-2.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CHARACTERS: drift -> camera -->
+    <div id="s-ch-drift" class="layer">
+      <div id="s-ch-cam" class="layer">
+        <div id="s-teddy-shadow" class="abs"></div>
+        <div id="s-teddy" class="abs"><img src="assets/teddy.png" alt="" /></div>
+
+        <div id="s-kid-shadow" class="abs"></div>
+        <div id="s-kid" class="abs">
+          <div id="s-kid-jump"><div id="s-kid-squash"><div id="s-kid-sway"><div id="s-kid-breathe">
+            <img id="k-scold-0" class="kp" src="assets/k2-scold-0.png" alt="" />
+            <img id="k-scold-1" class="kp" src="assets/k2-scold-1.png" alt="" />
+            <img id="k-scold-2" class="kp" src="assets/k2-scold-2.png" alt="" />
+            <img id="k-scold-blink" class="kp" src="assets/k2-scold-blink.png" alt="" />
+            <img id="k-down-0" class="kp" src="assets/k2-down-0.png" alt="" />
+            <img id="k-down-1" class="kp" src="assets/k2-down-1.png" alt="" />
+            <img id="k-down-2" class="kp" src="assets/k2-down-2.png" alt="" />
+            <img id="k-caught" class="kp" src="assets/k2-caught.png" alt="" />
+            <img id="k-grin-0" class="kp" src="assets/k2-grin-0.png" alt="" />
+            <img id="k-grin-1" class="kp" src="assets/k2-grin-1.png" alt="" />
+            <img id="k-grin-2" class="kp" src="assets/k2-grin-2.png" alt="" />
+          </div></div></div></div>
+        </div>
+
+        <div id="s-puff-l" class="abs puff"></div>
+        <div id="s-puff-r" class="abs puff"></div>
+
+        <svg id="s-shock" class="abs" viewBox="0 0 300 120">
+          <g stroke="#3a1f12" stroke-width="9" stroke-linecap="round">
+            <line x1="70" y1="100" x2="40" y2="40" />
+            <line x1="150" y1="90" x2="150" y2="14" />
+            <line x1="230" y1="100" x2="262" y2="40" />
+          </g>
+        </svg>
+
+        <svg id="s-sweat" class="abs" viewBox="0 0 56 80">
+          <path d="M28 4 C 40 26, 52 40, 52 54 A 24 24 0 0 1 4 54 C 4 40, 16 26, 28 4 Z"
+            fill="#9fd8ff" stroke="#3a1f12" stroke-width="5" stroke-linejoin="round" />
+          <ellipse cx="19" cy="52" rx="5" ry="9" fill="#ffffff" />
+        </svg>
+
+        <svg id="s-h1" class="abs heart" viewBox="0 0 60 56"><path d="M30 52 C 6 36, 2 22, 8 12 C 14 2, 26 4, 30 14 C 34 4, 46 2, 52 12 C 58 22, 54 36, 30 52 Z" fill="#ff6f91" stroke="#3a1f12" stroke-width="5" stroke-linejoin="round"/></svg>
+        <svg id="s-h2" class="abs heart" viewBox="0 0 60 56"><path d="M30 52 C 6 36, 2 22, 8 12 C 14 2, 26 4, 30 14 C 34 4, 46 2, 52 12 C 58 22, 54 36, 30 52 Z" fill="#ff8fa8" stroke="#3a1f12" stroke-width="5" stroke-linejoin="round"/></svg>
+        <svg id="s-h3" class="abs heart" viewBox="0 0 60 56"><path d="M30 52 C 6 36, 2 22, 8 12 C 14 2, 26 4, 30 14 C 34 4, 46 2, 52 12 C 58 22, 54 36, 30 52 Z" fill="#ff6f91" stroke="#3a1f12" stroke-width="5" stroke-linejoin="round"/></svg>
+        <svg id="s-h4" class="abs heart" viewBox="0 0 60 56"><path d="M30 52 C 6 36, 2 22, 8 12 C 14 2, 26 4, 30 14 C 34 4, 46 2, 52 12 C 58 22, 54 36, 30 52 Z" fill="#ff8fa8" stroke="#3a1f12" stroke-width="5" stroke-linejoin="round"/></svg>
+        <svg id="s-h5" class="abs heart" viewBox="0 0 60 56"><path d="M30 52 C 6 36, 2 22, 8 12 C 14 2, 26 4, 30 14 C 34 4, 46 2, 52 12 C 58 22, 54 36, 30 52 Z" fill="#ff6f91" stroke="#3a1f12" stroke-width="5" stroke-linejoin="round"/></svg>
+        <svg id="s-p1" class="abs spark" viewBox="0 0 54 54"><path d="M27 2 L33 21 L52 27 L33 33 L27 52 L21 33 L2 27 L21 21 Z" fill="#ffe27a" stroke="#3a1f12" stroke-width="4" stroke-linejoin="round"/></svg>
+        <svg id="s-p2" class="abs spark" viewBox="0 0 54 54"><path d="M27 2 L33 21 L52 27 L33 33 L27 52 L21 33 L2 27 L21 21 Z" fill="#ffe27a" stroke="#3a1f12" stroke-width="4" stroke-linejoin="round"/></svg>
+        <svg id="s-p3" class="abs spark" viewBox="0 0 54 54"><path d="M27 2 L33 21 L52 27 L33 33 L27 52 L21 33 L2 27 L21 21 Z" fill="#ffe27a" stroke="#3a1f12" stroke-width="4" stroke-linejoin="round"/></svg>
+      </div>
+    </div>
+
+    <!-- TITLE (screen space, whole film) -->
+    <div id="s-pill" class="abs"></div>
+    <div id="s-t1" class="title">
+      <span class="w">Jab</span><span class="w acc" id="s-acc">Mummy</span><span class="w">ki</span><span class="w">daant</span><br />
+      <span class="w">yaad</span><span class="w">ho</span><span class="w">jaaye</span>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const END = 17.6;
+      const FPS = 30, F = 1 / FPS;
+      const V0 = 0.3;                 // voice starts here (film time = audio time + V0)
+      const VF = Math.round(V0 * FPS);
+      const at = a => a + V0;         // audio time -> film time
+
+      // Lip-flap states per audio frame (scripts/lipflap.py on assets/voice.wav): 0 closed, 1 half, 2-3 open
+      const FLAP = /*FLAP*/[0,0,0,3,3,0,0,0,0,2,2,2,2,3,3,2,2,1,1,3,3,3,3,1,1,2,2,1,1,3,3,2,2,3,3,2,2,1,1,2,2,2,2,3,3,2,2,1,1,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,3,3,1,1,1,1,3,3,3,3,2,2,2,2,2,2,0,0,0,0,2,2,2,2,0,0,3,3,0,0,3,3,2,2,3,3,2,2,1,1,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,2,2,3,3,1,1,0,0,3,3,3,3,2,2,0,0,3,3,0,0,3,3,3,3,2,2,3,3,1,1,3,3,2,2,3,3,1,1,2,2,2,2,0,0,0,0,0,0,0,0,0,0,3,3,2,2,0,0,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,2,2,0,0,0,0,2,2,2,2,1,1,2,2,0,0,0,0,2,2,1,1,3,3,1,1,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,3,3,2,2,0,0,3,3,2,2,3,3,3,3,1,1,2,2,2,2,2,2,3,3,1,1,3,3,3,3,3,3,2,2,1,1,2,2,2,2,0,0,0,0,0,0,0,0,3,3,2,2,1,1,3,3,3,3,1,1,1,1,0,0,2,2,2,2,1,1,0,0,0,0,0,0,3,3,1,1,2,2,1,1,0,0,2,2,2,2,1,1,0,0,0,0,0,0,0,0,2,2,2,2,2,2,2,2,1,1,2,2,0,0,3,3,3,3,1,1,2,2,2,2,2,2,3,3,1,1,2,2,2,2,1,1,1,1,3,3,0,0,2,2,3,3,1,1,2,2,3,3,2,2,3,3,1,1,3,3,0,0,1,1,3,3,2,2,3,3,2,2,1,1,2,2,2,2,2,2,0,0,0,0,0,0,0,0,0,0,2,2,2,2,1,1,2,2,2,2,2,2,0,0,1,1,3,3,2,2,3,3,2,2,1,1,1,1,0,0,3,3,2,2,2,2,2,2,1,1,2,2,2,2,1,1,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0];
+      const KID_TALK = [[0.0, 5.78], [9.66, 14.40]];   // audio seconds where the kid's voice is heard
+      const MUM_TALK = [[14.38, 16.50]];               // Mummy's flapped line (line 3 is hand-over-mouth, no flap)
+      const inR = (a, R) => R.some(([s, e]) => a >= s && a < e);
+      const mouthAt = (f, R) => {           // film frame -> 0/1/2 for the speaker whose ranges are R
+        const af = f - VF;
+        if (af < 0 || af >= FLAP.length || !inR(af / FPS, R)) return 0;
+        return Math.min(2, FLAP[af]);
+      };
+
+      // ---------- initial states ----------
+      tl.set("#s-bg-drift, #s-ch-drift", { transformOrigin: "540px 1150px", scale: 1 }, 0);
+      tl.set("#s-bg-cam, #s-ch-cam", { transformOrigin: "0px 0px" }, 0);
+      tl.set("#s-kid-squash, #s-kid-sway, #s-kid-breathe", { transformOrigin: "50% 98%" }, 0);
+      tl.set("#s-kid-jump", { y: 0 }, 0);
+      tl.set("#s-teddy", { transformOrigin: "50% 92%", rotation: 0, scaleY: 1, y: 0 }, 0);
+      tl.set("#s-mum", { x: 262, y: 0, transformOrigin: "50% 97%" }, 0);
+      tl.set("#s-sweat", { scale: 0, y: 0, transformOrigin: "50% 100%" }, 0);
+      tl.set("#s-shock line", { scale: 0.4, transformOrigin: "50% 100%" }, 0);
+
+      // ---------- camera ----------
+      // framing: world point F lands at screen point S with zoom z  ->  x = Sx - z*Fx, y = Sy - z*Fy (origin 0 0)
+      const shot = (z, fx, fy, sx, sy) => ({ scale: z, x: sx - z * fx, y: sy - z * fy });
+      const S0 = shot(1.1, 540, 1150, 540, 1150);   // the room, kid centre
+      const S1 = shot(1.9, 716, 792, 560, 860);     // Mummy's face big, kid's caught face low left
+      const S2 = shot(1.3, 540, 1180, 540, 1200);   // back on the kid
+      const S3 = shot(1.45, 622, 1005, 540, 1080); // both, tighter
+      const CAM = "#s-bg-cam, #s-ch-cam";            // same framing for both layers: feet never slide on the floor
+      tl.set(CAM, S0, 0);
+      tl.to(CAM, { ...S1, duration: 0.85, ease: "power2.inOut" }, at(5.92));
+      tl.to(CAM, { ...S2, duration: 0.75, ease: "power2.inOut" }, at(9.58));
+      tl.to(CAM, { ...S3, duration: 0.8, ease: "power2.inOut" }, at(14.22));
+      // slow drift the whole film; the room drifts less (parallax)
+      tl.fromTo("#s-ch-drift", { scale: 1 }, { scale: 1.035, duration: END, ease: "none" }, 0);
+      tl.fromTo("#s-bg-drift", { scale: 1 }, { scale: 1.018, duration: END, ease: "none" }, 0);
+
+      // ---------- title: per-word pop on the pill ----------
+      tl.fromTo("#s-pill", { scale: 0.86, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.4, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s-t1 .w", { scale: 0.72, y: 10 }, { scale: 1, y: 0, duration: 0.32, ease: "back.out(2.6)", stagger: 0.055 }, 0);
+      // "Mummy" gives a little hop when she appears
+      tl.to("#s-acc", { scale: 1.16, y: -8, duration: 0.14, ease: "power2.out", transformOrigin: "50% 80%" }, at(5.95));
+      tl.to("#s-acc", { scale: 1, y: 0, duration: 0.45, ease: "elastic.out(1, 0.45)" }, at(6.09));
+
+      // ---------- kid: pose set per moment, mouth per frame from the voice ----------
+      // set schedule (film time): scold = finger up, down = pointing at teddy
+      const SETS = [
+        [0, "scold"], [at(1.28), "down"], [at(1.86), "scold"], [at(3.18), "down"], [at(3.94), "scold"],
+        [at(4.84), "down"], [at(6.15), "caught"], [at(9.66), "grin"],
+      ];
+      const BLINK = [Math.round(at(1.98) * FPS), 3];   // one blink: start frame, length (mouth is shut there)
+      const setAt = t => { let s = SETS[0][1]; SETS.forEach(([t0, n]) => { if (t >= t0 - 1e-6) s = n; }); return s; };
+      const NF = Math.round(END * FPS);
+      let prevK = null, prevM = null;
+      for (let f = 0; f < NF; f++) {
+        const t = f / FPS;
+        const set = setAt(t);
+        let img = set === "caught" ? "caught" : set + "-" + mouthAt(f, KID_TALK);
+        if (f >= BLINK[0] && f < BLINK[0] + BLINK[1] && set === "scold") img = "scold-blink";
+        if (img !== prevK) {
+          if (prevK) tl.set("#k-" + prevK, { opacity: 0 }, t);
+          tl.set("#k-" + img, { opacity: 1 }, t);
+          prevK = img;
+        }
+        // Mummy: hand over mouth until she softens during his excuse, then smile + flap on her line
+        const mimg = t < at(12.0) ? "peek" : "smile-" + mouthAt(f, MUM_TALK);
+        if (mimg !== prevM) {
+          if (prevM) tl.set("#m-" + prevM, { opacity: 0 }, t);
+          tl.set("#m-" + mimg, { opacity: 1 }, t);
+          prevM = mimg;
+        }
+      }
+      // voice onsets (mouth opens after a shut/half run) for bounces
+      function onsets(a0, a1, gap) {
+        const out = []; let last = -9;
+        for (let af = Math.round(a0 * FPS); af < Math.min(FLAP.length, Math.round(a1 * FPS)); af++) {
+          if (FLAP[af] >= 2 && (af === 0 || FLAP[af - 1] < 2) && af / FPS - last >= gap) { out.push(af / FPS); last = af / FPS; }
+        }
+        return out;
+      }
+
+      // soft cute bounce: hop up with a stretch, land with a little squash
+      function bounce(t, h, s) {
+        tl.to("#s-kid-jump", { y: -h, duration: 0.11, ease: "sine.out" }, t);
+        tl.to("#s-kid-jump", { y: 0, duration: 0.13, ease: "sine.in" }, t + 0.11);
+        tl.to("#s-kid-squash", { scaleY: 1 + s, scaleX: 1 - s * 0.6, duration: 0.11, ease: "sine.out" }, t);
+        tl.to("#s-kid-squash", { scaleY: 1 - s * 0.8, scaleX: 1 + s * 0.6, duration: 0.07, ease: "sine.in" }, t + 0.17);
+        tl.to("#s-kid-squash", { scaleY: 1, scaleX: 1, duration: 0.3, ease: "elastic.out(1, 0.5)" }, t + 0.24);
+      }
+      function teddyFlinch(t, amt) {
+        tl.to("#s-teddy", { rotation: -amt, scaleY: 0.96, duration: 0.09, ease: "power2.out" }, t);
+        tl.to("#s-teddy", { rotation: amt * 0.6, duration: 0.14, ease: "sine.inOut" }, t + 0.09);
+        tl.to("#s-teddy", { rotation: -amt * 0.3, duration: 0.14, ease: "sine.inOut" }, t + 0.23);
+        tl.to("#s-teddy", { rotation: 0, scaleY: 1, duration: 0.22, ease: "sine.out" }, t + 0.37);
+      }
+
+      // breathing idles (finite, deterministic)
+      tl.fromTo("#s-kid-breathe", { scaleY: 1 }, { scaleY: 1.012, duration: 0.85, ease: "sine.inOut", repeat: 19, yoyo: true }, 0);
+      tl.fromTo("#s-teddy img", { scaleY: 1 }, { scaleY: 1.012, duration: 1.1, ease: "sine.inOut", repeat: 15, yoyo: true, transformOrigin: "50% 95%" }, 0);
+
+      // ---------- lines 1-2: scolding the teddy ----------
+      tl.set("#s-kid-sway", { rotation: 0 }, 0);
+      tl.to("#s-kid-sway", { rotation: -1.2, duration: 0.3, ease: "sine.out" }, 0.05);       // hmph lean
+      // stressed words: Kitni BAAR bola hai BHALU | ek BAAR mein SUNTE kyun NAHI | BILKUL apne PAPA pe gaye HO
+      [[0.52, 9, 0.022], [1.30, 12, 0.03], [2.44, 8, 0.02], [2.86, 9, 0.022], [3.48, 12, 0.03],
+       [4.16, 9, 0.022], [4.86, 12, 0.03], [5.44, 14, 0.035]].forEach(([a, h, s]) => bounce(at(a) - 0.02, h, s));
+      // lean into the point (towards the teddy) on each pointing-down stretch, back on finger-up
+      [[1.28, 1.86], [3.18, 3.94], [4.84, 6.15]].forEach(([a0, a1]) => {
+        tl.to("#s-kid-sway", { rotation: -3, duration: 0.16, ease: "sine.out" }, at(a0));
+        if (a1 < 6) tl.to("#s-kid-sway", { rotation: -1.2, duration: 0.22, ease: "sine.inOut" }, at(a1));
+      });
+      teddyFlinch(at(1.36), 4);
+      teddyFlinch(at(3.52), 5);
+      teddyFlinch(at(4.92), 6);
+      // teddy guilty: shrinks a touch while being told off
+      tl.to("#s-teddy", { scaleY: 0.975, duration: 0.6, ease: "sine.inOut" }, at(5.4));
+
+      // ---------- Mummy slides into the doorway (gap after line 2) ----------
+      tl.to("#s-mum", { x: 0, duration: 0.42, ease: "back.out(1.3)" }, at(5.5));
+      tl.fromTo("#s-mum", { rotation: 4 }, { rotation: 0, duration: 0.55, ease: "power2.out" }, at(5.5));
+      // laugh shakes on her soft laugh and amused nods through line 3 (driven by her voice)
+      const laughOn = onsets(5.9, 7.25, 0.12), lineOn = onsets(7.25, 9.6, 0.22);
+      laughOn.forEach((a, i) => {
+        tl.to("#s-mum", { y: -6, rotation: i % 2 ? 1.6 : -1.6, duration: 0.07, ease: "sine.out" }, at(a));
+        tl.to("#s-mum", { y: 0, duration: 0.09, ease: "sine.in" }, at(a) + 0.07);
+      });
+      lineOn.forEach((a, i) => {
+        tl.to("#s-mum", { y: -3, rotation: i % 2 ? 1 : -1, duration: 0.09, ease: "sine.out" }, at(a));
+        tl.to("#s-mum", { y: 0, duration: 0.12, ease: "sine.in" }, at(a) + 0.09);
+      });
+      tl.to("#s-mum", { rotation: 0, y: 0, duration: 0.25, ease: "sine.inOut" }, at(9.62));
+
+      // ---------- CAUGHT (he hears her laugh) ----------
+      const TC = at(6.15);
+      tl.to("#s-kid-sway", { rotation: 0, duration: 0.12, ease: "power2.out" }, TC);
+      tl.to("#s-kid-jump", { y: -55, duration: 0.15, ease: "power2.out" }, TC);
+      tl.to("#s-kid-squash", { scaleY: 1.06, scaleX: 0.95, duration: 0.15, ease: "power2.out" }, TC);
+      tl.to("#s-kid-jump", { y: 0, duration: 0.13, ease: "power2.in" }, TC + 0.15);
+      tl.to("#s-kid-squash", { scaleY: 0.88, scaleX: 1.1, duration: 0.06, ease: "power2.out" }, TC + 0.28);
+      tl.to("#s-kid-squash", { scaleY: 1, scaleX: 1, duration: 0.5, ease: "elastic.out(1, 0.4)" }, TC + 0.34);
+      tl.to("#s-kid-shadow", { scaleX: 0.7, opacity: 0.5, duration: 0.15, ease: "power2.out" }, TC);
+      tl.to("#s-kid-shadow", { scaleX: 1, opacity: 1, duration: 0.13, ease: "power2.in" }, TC + 0.15);
+      tl.fromTo("#s-puff-l", { opacity: 0, scale: 0.3, x: 0 }, { opacity: 1, scale: 1, x: -40, duration: 0.18, ease: "power2.out" }, TC + 0.28);
+      tl.fromTo("#s-puff-r", { opacity: 0, scale: 0.3, x: 0 }, { opacity: 1, scale: 1, x: 40, duration: 0.18, ease: "power2.out" }, TC + 0.28);
+      tl.to("#s-puff-l, #s-puff-r", { opacity: 0, scale: 1.4, y: -18, duration: 0.3, ease: "power2.in" }, TC + 0.46);
+      tl.to("#s-shock line", { opacity: 1, scale: 1, duration: 0.12, ease: "back.out(3)", stagger: 0.03 }, TC);
+      tl.to("#s-shock line", { opacity: 0, duration: 0.15, ease: "power2.in" }, TC + 0.75);
+      tl.to("#s-sweat", { scale: 1, opacity: 1, duration: 0.22, ease: "back.out(3)" }, TC + 0.32);
+      tl.to("#s-sweat", { y: 50, duration: 2.4, ease: "power1.in" }, TC + 0.55);
+      tl.to("#s-sweat", { opacity: 0, scale: 0.6, duration: 0.2, ease: "power2.in" }, at(9.5));
+      // teddy: startled little hop on his stool, no fall
+      tl.to("#s-teddy", { y: -18, rotation: -7, scaleY: 1.03, duration: 0.12, ease: "power2.out" }, TC + 0.05);
+      tl.to("#s-teddy", { y: 0, scaleY: 0.96, duration: 0.12, ease: "power2.in" }, TC + 0.17);
+      tl.to("#s-teddy", { rotation: 0, scaleY: 1, duration: 0.6, ease: "elastic.out(1, 0.4)" }, TC + 0.29);
+      // nervous tremble while she talks (soft, small)
+      for (let i = 0; i < 16; i++) {
+        tl.to("#s-kid-sway", { rotation: i % 2 ? -0.7 : 0.7, duration: 0.07, ease: "sine.inOut" }, TC + 0.95 + i * 0.07);
+      }
+      tl.to("#s-kid-sway", { rotation: 0, duration: 0.12 }, TC + 0.95 + 16 * 0.07);
+      // tiny gulp-shrink near the end of her line
+      tl.to("#s-kid-squash", { scaleY: 0.97, scaleX: 1.015, duration: 0.25, ease: "sine.inOut", yoyo: true, repeat: 1 }, at(8.9));
+
+      // ---------- line 4: sheepish grin, giggle bounces on "Hehe", shy sway ----------
+      const TG = at(9.66);
+      tl.to("#s-kid-squash", { scaleY: 0.95, scaleX: 1.03, duration: 0.1, ease: "power2.out" }, TG - 0.1);
+      tl.to("#s-kid-squash", { scaleY: 1.03, scaleX: 0.98, duration: 0.12, ease: "power2.out" }, TG);
+      tl.to("#s-kid-squash", { scaleY: 1, scaleX: 1, duration: 0.35, ease: "elastic.out(1, 0.5)" }, TG + 0.12);
+      onsets(9.72, 11.35, 0.2).forEach((a, i) => {
+        bounce(at(a) - 0.02, 13, 0.03);
+        tl.to("#s-kid-sway", { rotation: i % 2 ? 3.2 : -3.2, duration: 0.14, ease: "sine.out" }, at(a) - 0.02);
+      });
+      tl.to("#s-kid-sway", { rotation: 2.4, duration: 0.35, ease: "sine.inOut" }, at(11.36));
+      tl.to("#s-kid-sway", { rotation: -2.4, duration: 0.7, ease: "sine.inOut", repeat: 3, yoyo: true }, at(11.71));
+      onsets(11.4, 14.2, 0.42).forEach(a => bounce(at(a) - 0.02, 5, 0.012));
+      // on "Mummy": leans towards her
+      tl.to("#s-kid-sway", { rotation: 3.5, duration: 0.3, ease: "sine.out" }, at(13.72));
+      tl.to("#s-kid-sway", { rotation: 0, duration: 0.6, ease: "sine.inOut" }, at(14.3));
+      // Mummy softens: little settle on the swap to her smile, then a warm sway
+      tl.to("#s-mum", { scaleY: 0.97, scaleX: 1.02, duration: 0.08, ease: "power2.out" }, at(12.0) - 0.08);
+      tl.to("#s-mum", { scaleY: 1, scaleX: 1, duration: 0.4, ease: "elastic.out(1, 0.5)" }, at(12.0));
+      tl.to("#s-mum", { rotation: -1.6, duration: 0.9, ease: "sine.inOut", yoyo: true, repeat: 1 }, at(12.5));
+
+      // ---------- line 5: Mummy, warm; kid beams ----------
+      tl.to("#s-mum", { rotation: -2.2, duration: 0.6, ease: "sine.out" }, at(14.4));
+      onsets(14.4, 16.4, 0.3).forEach((a, i) => {
+        tl.to("#s-mum", { y: -3, duration: 0.1, ease: "sine.out" }, at(a));
+        tl.to("#s-mum", { y: 0, duration: 0.14, ease: "sine.in" }, at(a) + 0.1);
+      });
+      tl.to("#s-mum", { rotation: 0, duration: 0.8, ease: "sine.inOut" }, at(16.3));
+      tl.to("#s-kid-sway", { rotation: 1.8, duration: 0.8, ease: "sine.inOut", yoyo: true, repeat: 1 }, at(14.6));
+      const TH = at(16.32);                                   // happy hop after her line
+      bounce(TH, 22, 0.045);
+      tl.to("#s-kid-sway", { rotation: -2, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 1 }, TH + 0.3);
+
+      // ---------- hearts + sparkles around the kid's head ----------
+      const hearts = [[330, 1010, -30, 0.0], [490, 890, -10, 0.18], [430, 930, -15, 0.38], [270, 1130, -25, 0.55], [540, 970, 15, 0.75]];
+      hearts.forEach(([x, y, dx, d], i) => {
+        const id = "#s-h" + (i + 1), t = TH + d;
+        tl.set(id, { left: x, top: y }, 0);
+        tl.fromTo(id, { opacity: 0, scale: 0.3, x: 0, y: 0, rotation: -10 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2.5)" }, t);
+        tl.to(id, { y: -170, x: dx, rotation: 12, duration: 1.4, ease: "sine.out" }, t);
+        tl.to(id, { opacity: 0, duration: 0.35, ease: "power1.in" }, Math.min(t + 1.0, END - 0.4));
+      });
+      const sparks = [[300, 900, 0.05], [240, 1220, 0.25], [610, 1250, 0.45]];
+      sparks.forEach(([x, y, d], i) => {
+        const id = "#s-p" + (i + 1), t = TH + d;
+        tl.set(id, { left: x, top: y }, 0);
+        tl.fromTo(id, { opacity: 0, scale: 0, rotation: 0 }, { opacity: 1, scale: 1, rotation: 45, duration: 0.3, ease: "back.out(3)" }, t);
+        tl.to(id, { scale: 0.55, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 1 }, t + 0.3);
+        tl.to(id, { opacity: 0, scale: 0, rotation: 90, duration: 0.3, ease: "power2.in" }, Math.min(t + 0.95, END - 0.35));
+      });
+
+      window.__timelines["scene"] = tl;
+    })();
+  </script>
+</template>

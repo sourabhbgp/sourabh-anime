@@ -1,0 +1,44 @@
+{
+ "defaults": {
+  "aspect": "9:16",
+  "refs": [
+   "projects/chhota-sourabh/style-test/frames/ST-A.png",
+   "brand/characters/lead/master-face.png"
+  ]
+ },
+ "jobs": [
+  {
+   "id": "bg-living",
+   "out": "projects/chhota-sourabh/sample/art/bg-living.png",
+   "refs": [
+    "projects/chhota-sourabh/style-test/frames/ST-A.png"
+   ],
+   "prompt": "STYLE: exactly the flat chibi style of the attached ST-A picture: very simple flat colours, no gradients, at most one flat shadow shape, thick even dark-brown outlines, friendly bright palette. No text, no letters anywhere. An EMPTY Indian living room, NO people, NO teddy, NO stool, NO toys: the same room as the attached picture but calmer and simpler: sofa with printed cover on the left, a small TV unit, a wall calendar, a tube light, plain warm cream walls with lots of calm empty wall in the top third. On the right side an open kitchen doorway (empty, a kitchen shelf visible inside). A clear empty floor area in the lower middle where characters will be placed. Eye level a child's height, straight-on view."
+  },
+  {
+   "id": "kid-scold",
+   "out": "projects/chhota-sourabh/sample/art/kid-scold-open.png",
+   "transparent": true,
+   "prompt": "STYLE: exactly the flat chibi style of the attached ST-A picture: very simple flat colours, no gradients, at most one flat shadow shape, thick even dark-brown outlines, friendly bright palette. No text, no letters anywhere. CHHOTA SOURABH, a 4-year-old Indian boy, about 2.5 heads tall (big head, small body), exactly like the boy in the attached ST-A picture: jet-black messy spiky hair with one strand between the eyes, his RIGHT eye (on the LEFT side of the picture) gold #EAA81A and his left eye brown #663928, both big and clearly visible, warm brown skin, tiny navy ringer t-shirt with mustard collar and cuffs, black shorts, barefoot. Full body, centred, facing three-quarter to the LEFT (towards a teddy that is off-picture on the left), one hand on his hip, the other arm raised with the index finger pointing UP and wagging, cute stern scolding face, brows down, mouth OPEN mid-scold. Isolated character on a fully transparent background, nothing else in the picture, no ground shadow."
+  },
+  {
+   "id": "mummy-peek",
+   "out": "projects/chhota-sourabh/sample/art/mummy-peek.png",
+   "transparent": true,
+   "refs": [
+    "projects/chhota-sourabh/style-test/frames/ST-A.png"
+   ],
+   "prompt": "STYLE: exactly the flat chibi style of the attached ST-A picture: very simple flat colours, no gradients, at most one flat shadow shape, thick even dark-brown outlines, friendly bright palette. No text, no letters anywhere. MUMMY, an Indian mother about 33, in the same chibi style as the woman in the attached picture (about 4 heads tall): simple cotton saree in cream with a maroon border, hair in a low bun, small bindi. Full body, standing, turned to the LEFT, peeking, holding a steel ladle in one hand, the other hand over her mouth hiding a laugh, eyes wide and amused. Isolated on a fully transparent background, nothing else."
+  },
+  {
+   "id": "teddy",
+   "out": "projects/chhota-sourabh/sample/art/teddy.png",
+   "transparent": true,
+   "aspect": "1:1",
+   "refs": [
+    "projects/chhota-sourabh/style-test/frames/ST-A.png"
+   ],
+   "prompt": "STYLE: exactly the flat chibi style of the attached ST-A picture: very simple flat colours, no gradients, at most one flat shadow shape, thick even dark-brown outlines, friendly bright palette. No text, no letters anywhere. The brown teddy bear with a red bow tie from the attached picture, sitting on a small light-blue plastic stool, facing to the RIGHT, innocent face. Isolated on a fully transparent background, nothing else."
+  }
+ ]
+}

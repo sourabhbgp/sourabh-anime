@@ -1,0 +1,46 @@
+{
+ "defaults": {
+  "aspect": "2:3",
+  "transparent": true,
+  "refs": [
+   "projects/chhota-sourabh/cute-face/frames/CF-2.png"
+  ]
+ },
+ "jobs": [
+  {
+   "id": "kid-scold-open",
+   "out": "projects/chhota-sourabh/sample/art2/kid-scold-open.png",
+   "prompt": "Draw the attached cute boy EXACTLY as designed (same face, same soft messy black hair with the little curl on top and one strand between the eyes, same huge shiny eyes: his RIGHT eye on the LEFT side of the picture GOLD, his LEFT eye on the RIGHT side BROWN, same chubby cheeks with blush, same navy t-shirt with mustard collar and cuffs, black shorts, barefoot, same flat chibi style with thick dark-brown outlines, same proportions), WITHOUT the teddy. Full body, the same size in every picture: feet at the bottom, head near the top, centred. Isolated on a fully transparent background, nothing else, no motion lines, no text. Keep him adorable: soft round shapes, even when cross he looks like a cute pouting toddler, never mean. Pose: three-quarter turned to the LEFT, one hand on his hip, the other arm raised with the index finger pointing UP like a teacher, cute cross pout brows (soft), mouth OPEN mid-word."
+  },
+  {
+   "id": "kid-scold-closed",
+   "out": "projects/chhota-sourabh/sample/art2/kid-scold-closed.png",
+   "prompt": "Draw the attached cute boy EXACTLY as designed (same face, same soft messy black hair with the little curl on top and one strand between the eyes, same huge shiny eyes: his RIGHT eye on the LEFT side of the picture GOLD, his LEFT eye on the RIGHT side BROWN, same chubby cheeks with blush, same navy t-shirt with mustard collar and cuffs, black shorts, barefoot, same flat chibi style with thick dark-brown outlines, same proportions), WITHOUT the teddy. Full body, the same size in every picture: feet at the bottom, head near the top, centred. Isolated on a fully transparent background, nothing else, no motion lines, no text. Keep him adorable: soft round shapes, even when cross he looks like a cute pouting toddler, never mean. Pose: three-quarter turned to the LEFT, one hand on his hip, the other arm raised with the index finger pointing UP like a teacher, cute cross pout brows (soft), mouth CLOSED in a small pout."
+  },
+  {
+   "id": "kid-scold-down",
+   "out": "projects/chhota-sourabh/sample/art2/kid-scold-down.png",
+   "prompt": "Draw the attached cute boy EXACTLY as designed (same face, same soft messy black hair with the little curl on top and one strand between the eyes, same huge shiny eyes: his RIGHT eye on the LEFT side of the picture GOLD, his LEFT eye on the RIGHT side BROWN, same chubby cheeks with blush, same navy t-shirt with mustard collar and cuffs, black shorts, barefoot, same flat chibi style with thick dark-brown outlines, same proportions), WITHOUT the teddy. Full body, the same size in every picture: feet at the bottom, head near the top, centred. Isolated on a fully transparent background, nothing else, no motion lines, no text. Keep him adorable: soft round shapes, even when cross he looks like a cute pouting toddler, never mean. Pose: three-quarter turned to the LEFT, leaning forward a little, finger pointing FORWARD and DOWN at something low on the left, other hand on hip, cute cross pout brows, mouth OPEN mid-word."
+  },
+  {
+   "id": "kid-scold-down-closed",
+   "out": "projects/chhota-sourabh/sample/art2/kid-scold-down-closed.png",
+   "prompt": "Draw the attached cute boy EXACTLY as designed (same face, same soft messy black hair with the little curl on top and one strand between the eyes, same huge shiny eyes: his RIGHT eye on the LEFT side of the picture GOLD, his LEFT eye on the RIGHT side BROWN, same chubby cheeks with blush, same navy t-shirt with mustard collar and cuffs, black shorts, barefoot, same flat chibi style with thick dark-brown outlines, same proportions), WITHOUT the teddy. Full body, the same size in every picture: feet at the bottom, head near the top, centred. Isolated on a fully transparent background, nothing else, no motion lines, no text. Keep him adorable: soft round shapes, even when cross he looks like a cute pouting toddler, never mean. Pose: three-quarter turned to the LEFT, leaning forward a little, finger pointing FORWARD and DOWN at something low on the left, other hand on hip, cute cross pout brows, mouth CLOSED in a small pout."
+  },
+  {
+   "id": "kid-caught",
+   "out": "projects/chhota-sourabh/sample/art2/kid-caught.png",
+   "prompt": "Draw the attached cute boy EXACTLY as designed (same face, same soft messy black hair with the little curl on top and one strand between the eyes, same huge shiny eyes: his RIGHT eye on the LEFT side of the picture GOLD, his LEFT eye on the RIGHT side BROWN, same chubby cheeks with blush, same navy t-shirt with mustard collar and cuffs, black shorts, barefoot, same flat chibi style with thick dark-brown outlines, same proportions), WITHOUT the teddy. Full body, the same size in every picture: feet at the bottom, head near the top, centred. Isolated on a fully transparent background, nothing else, no motion lines, no text. Keep him adorable: soft round shapes, even when cross he looks like a cute pouting toddler, never mean. Pose: CAUGHT: head turned to look over his shoulder to the RIGHT, huge eyes wide and startled, mouth a tiny round 'o', both little hands frozen up near his chest, body stiff."
+  },
+  {
+   "id": "kid-grin",
+   "out": "projects/chhota-sourabh/sample/art2/kid-grin.png",
+   "prompt": "Draw the attached cute boy EXACTLY as designed (same face, same soft messy black hair with the little curl on top and one strand between the eyes, same huge shiny eyes: his RIGHT eye on the LEFT side of the picture GOLD, his LEFT eye on the RIGHT side BROWN, same chubby cheeks with blush, same navy t-shirt with mustard collar and cuffs, black shorts, barefoot, same flat chibi style with thick dark-brown outlines, same proportions), WITHOUT the teddy. Full body, the same size in every picture: feet at the bottom, head near the top, centred. Isolated on a fully transparent background, nothing else, no motion lines, no text. Keep him adorable: soft round shapes, even when cross he looks like a cute pouting toddler, never mean. Pose: facing the viewer, both hands hidden behind his back, swaying shyly, a sheepish innocent toothy grin, eyes open looking up, extra rosy cheeks."
+  },
+  {
+   "id": "kid-grin-talk",
+   "out": "projects/chhota-sourabh/sample/art2/kid-grin-talk.png",
+   "prompt": "Draw the attached cute boy EXACTLY as designed (same face, same soft messy black hair with the little curl on top and one strand between the eyes, same huge shiny eyes: his RIGHT eye on the LEFT side of the picture GOLD, his LEFT eye on the RIGHT side BROWN, same chubby cheeks with blush, same navy t-shirt with mustard collar and cuffs, black shorts, barefoot, same flat chibi style with thick dark-brown outlines, same proportions), WITHOUT the teddy. Full body, the same size in every picture: feet at the bottom, head near the top, centred. Isolated on a fully transparent background, nothing else, no motion lines, no text. Keep him adorable: soft round shapes, even when cross he looks like a cute pouting toddler, never mean. Pose: facing the viewer, both hands hidden behind his back, a sheepish smile with the mouth open mid-word (small 'aa'), eyes open looking up, extra rosy cheeks."
+  }
+ ]
+}

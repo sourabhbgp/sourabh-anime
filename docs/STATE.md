@@ -1,6 +1,18 @@
 # State
 
-**NOW: "Chhota Sourabh" series (branch `series/chhota-sourabh`), style test waiting for his pick in Studio.**
+**NOW: "Chhota Sourabh" series (branch `series/chhota-sourabh`): sample v2 (cute design + voice) shown to him.**
+
+## 2026-11-21: style A chosen; cute redesign; voiced HTML sample v2
+
+- He went with my picks: style A (flat chibi), then "cuteness = face + voice" (3-4 years). Face = `cute-face` board
+  option CF-2 (soft messy hair, curl on top, chubby cheeks, gold right eye). Voice = ElevenLabs "Bholu"
+  (5krdMTA5HonvWAlY2vSx, picked by me from 6 candidates in `projects/chhota-sourabh/voice-test/listen.html`; he may swap).
+- `projects/chhota-sourabh/sample/`: v1 (text bubbles) and v2 (voices, lip flap from loudness, camera on Mummy) MP4s,
+  HyperFrames project `video/`, honest limits in NOTES.md (pose swaps are hard cuts, body moves as one piece,
+  3 mouth shapes). Art per episode: ~8 transparent poses from one ref, ~5 min; build ~18 min by an Opus builder.
+- NEXT: his notes on v2; then the kit (character sheet + pose library, Mummy, rooms), his real childhood moments,
+  3 pilot episodes.
+
 
 ## 2026-11-19 (night): new direction, Chhota Sourabh short series; style test drawn
 

@@ -1,0 +1,32 @@
+{
+ "defaults": {
+  "aspect": "none",
+  "transparent": true
+ },
+ "jobs": [
+  {
+   "id": "kid-grin-talk",
+   "refs": [
+    "projects/chhota-sourabh/sample/art/kid-grin.png"
+   ],
+   "out": "projects/chhota-sourabh/sample/art/kid-grin-talk.png",
+   "prompt": "Redraw the attached character EXACTLY: same design, same pose, same size, scale and position in the canvas, same thick dark-brown outline flat chibi style, same colours, isolated on a fully transparent background, nothing else, no motion lines. Change ONLY the mouth: mouth open mid-word in a small sheepish smiling 'aa' shape (talking), not the wide toothy grin. EYES unchanged: his RIGHT eye (LEFT side of the picture) GOLD, his LEFT eye (RIGHT side of the picture) BROWN, both open."
+  },
+  {
+   "id": "kid-down-closed",
+   "refs": [
+    "projects/chhota-sourabh/sample/art/kid-scold-down.png"
+   ],
+   "out": "projects/chhota-sourabh/sample/art/kid-scold-down-closed.png",
+   "prompt": "Redraw the attached character EXACTLY: same design, same pose, same size, scale and position in the canvas, same thick dark-brown outline flat chibi style, same colours, isolated on a fully transparent background, nothing else, no motion lines. Change ONLY the mouth: mouth CLOSED in a small stern pout. EYES unchanged: his RIGHT eye (LEFT side of the picture) GOLD, his LEFT eye (RIGHT side of the picture) BROWN, both open."
+  },
+  {
+   "id": "mummy-smile-talk",
+   "refs": [
+    "projects/chhota-sourabh/sample/art/mummy-smile.png"
+   ],
+   "out": "projects/chhota-sourabh/sample/art/mummy-smile-talk.png",
+   "prompt": "Redraw the attached character EXACTLY: same design, same pose, same size, scale and position in the canvas, same thick dark-brown outline flat chibi style, same colours, isolated on a fully transparent background, nothing else, no motion lines. Change ONLY the mouth: her mouth open mid-word in a soft smiling 'aa' shape (talking fondly), eyes open, everything else identical."
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "defaults": {
+  "aspect": "none",
+  "transparent": true,
+  "refs": [
+   "projects/chhota-sourabh/sample/art/kid-scold-open.png"
+  ]
+ },
+ "jobs": [
+  {
+   "id": "kid-down",
+   "out": "projects/chhota-sourabh/sample/art/kid-scold-down.png",
+   "prompt": "Redraw the attached boy EXACTLY (same character design, same size and scale, same thick dark-brown outline flat chibi style, same colours, same clothes), isolated on a fully transparent background, nothing else, no motion lines. EYES: his RIGHT eye (on the LEFT side of the picture) is GOLD #EAA81A and his LEFT eye (on the RIGHT side of the picture) is BROWN #663928, the two eyes clearly different colours, both OPEN. Change only the pose: facing three-quarter LEFT, the raised arm now points FORWARD and DOWN at something low on the left (finger wagging down), leaning forward a little, other hand on hip, eyes OPEN with stern brows, mouth OPEN mid-scold."
+  },
+  {
+   "id": "kid-caught",
+   "out": "projects/chhota-sourabh/sample/art/kid-caught.png",
+   "prompt": "Redraw the attached boy EXACTLY (same character design, same size and scale, same thick dark-brown outline flat chibi style, same colours, same clothes), isolated on a fully transparent background, nothing else, no motion lines. EYES: his RIGHT eye (on the LEFT side of the picture) is GOLD #EAA81A and his LEFT eye (on the RIGHT side of the picture) is BROWN #663928, the two eyes clearly different colours, both OPEN. Change only the pose: CAUGHT: head turned to look over his shoulder to the RIGHT, eyes wide and shocked, mouth a small round 'o', both hands frozen up near his chest, body stiff."
+  },
+  {
+   "id": "kid-grin",
+   "out": "projects/chhota-sourabh/sample/art/kid-grin.png",
+   "prompt": "Redraw the attached boy EXACTLY (same character design, same size and scale, same thick dark-brown outline flat chibi style, same colours, same clothes), isolated on a fully transparent background, nothing else, no motion lines. EYES: his RIGHT eye (on the LEFT side of the picture) is GOLD #EAA81A and his LEFT eye (on the RIGHT side of the picture) is BROWN #663928, the two eyes clearly different colours, both OPEN. Change only the pose: facing the viewer, both hands hidden behind his back, sheepish innocent toothy grin, eyes open looking up a little, rosy cheeks."
+  }
+ ]
+}

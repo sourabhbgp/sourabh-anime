@@ -1,0 +1,50 @@
+{
+ "defaults": {
+  "aspect": "none",
+  "transparent": true
+ },
+ "jobs": [
+  {
+   "id": "kid-closed",
+   "resume": "01a1fd0c-b66c-7d20-a8d8-572655e03fb7",
+   "edit_last": 1,
+   "out": "projects/chhota-sourabh/sample/art/kid-scold-closed.png",
+   "prompt": "Keep the same character, same size, same position, same line style and colours, same framing, transparent background, nothing else. Change ONLY: his mouth is CLOSED (a small stern pout). Also remove the little motion lines near the finger."
+  },
+  {
+   "id": "kid-blink",
+   "resume": "01a1fd0c-b66c-7d20-a8d8-572655e03fb7",
+   "edit_last": 1,
+   "out": "projects/chhota-sourabh/sample/art/kid-scold-blink.png",
+   "prompt": "Keep the same character, same size, same position, same line style and colours, same framing, transparent background, nothing else. Change ONLY: compared to the FIRST picture of this chat: his eyes are fully CLOSED (a blink, two simple curved lines), mouth closed in a small stern pout, no motion lines."
+  },
+  {
+   "id": "kid-down",
+   "resume": "01a1fd0c-b66c-7d20-a8d8-572655e03fb7",
+   "edit_last": 1,
+   "out": "projects/chhota-sourabh/sample/art/kid-scold-down.png",
+   "prompt": "Keep the same character, same size, same position, same line style and colours, same framing, transparent background, nothing else. Change ONLY: compared to the FIRST picture of this chat: the raised arm now points FORWARD and DOWN at something low on the left (finger wagging down), leaning forward a little, mouth OPEN mid-scold, no motion lines."
+  },
+  {
+   "id": "kid-caught",
+   "resume": "01a1fd0c-b66c-7d20-a8d8-572655e03fb7",
+   "edit_last": 1,
+   "out": "projects/chhota-sourabh/sample/art/kid-caught.png",
+   "prompt": "Keep the same character, same size, same position, same line style and colours, same framing, transparent background, nothing else. Change ONLY: compared to the FIRST picture of this chat: he is CAUGHT: head turned to look over his shoulder to the RIGHT, eyes wide and shocked (still showing the gold and brown irises), mouth a small round 'o', both hands frozen up near his chest, body stiff."
+  },
+  {
+   "id": "kid-grin",
+   "resume": "01a1fd0c-b66c-7d20-a8d8-572655e03fb7",
+   "edit_last": 1,
+   "out": "projects/chhota-sourabh/sample/art/kid-grin.png",
+   "prompt": "Keep the same character, same size, same position, same line style and colours, same framing, transparent background, nothing else. Change ONLY: compared to the FIRST picture of this chat: he faces the viewer (three-quarter to the right), both hands hidden behind his back, a sheepish innocent toothy grin, eyes OPEN and looking up a little, rosy cheeks."
+  },
+  {
+   "id": "mummy-smile",
+   "resume": "01a1fd0c-b66c-75c3-8fb5-8d89a83c8ccd",
+   "edit_last": 1,
+   "out": "projects/chhota-sourabh/sample/art/mummy-smile.png",
+   "prompt": "Keep the same character, same size, same position, same line style and colours, same framing, transparent background, nothing else. Change ONLY: her hand comes down from her mouth: a warm fond smile with eyes OPEN, the free hand on her hip, still holding the ladle, head tilted a little."
+  }
+ ]
+}
