@@ -1,0 +1,602 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0d1634; font-family: "Nunito", sans-serif; }
+    .layer { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 0 0; }
+    .abs { position: absolute; }
+    .full { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .scr { mix-blend-mode: screen; }
+    .tint { filter: url(#night); }
+
+    /* masks: light only falls on the drawing it belongs to */
+    .m-bed { -webkit-mask: url(assets/bed-back.png) 0 0 / 1080px 1920px no-repeat; mask: url(assets/bed-back.png) 0 0 / 1080px 1920px no-repeat; }
+    .m-head { -webkit-mask: url(assets/head.png) 0 0 / 1254px 1254px no-repeat; mask: url(assets/head.png) 0 0 / 1254px 1254px no-repeat; }
+    .m-head-rr { -webkit-mask: url(assets/head-rim-r.png) 0 0 / 1254px 1254px no-repeat; mask: url(assets/head-rim-r.png) 0 0 / 1254px 1254px no-repeat; }
+    .m-head-rl { -webkit-mask: url(assets/head-rim-l.png) 0 0 / 1254px 1254px no-repeat; mask: url(assets/head-rim-l.png) 0 0 / 1254px 1254px no-repeat; }
+    .m-body { -webkit-mask: url(assets/body.png) 0 0 / 853px 853px no-repeat; mask: url(assets/body.png) 0 0 / 853px 853px no-repeat; }
+    .m-body-rr { -webkit-mask: url(assets/body-rim-r.png) 0 0 / 853px 853px no-repeat; mask: url(assets/body-rim-r.png) 0 0 / 853px 853px no-repeat; }
+    .m-body-rl { -webkit-mask: url(assets/body-rim-l.png) 0 0 / 853px 853px no-repeat; mask: url(assets/body-rim-l.png) 0 0 / 853px 853px no-repeat; }
+
+    /* kid rig: everything in head-canvas units (1254), scaled into the room by #kid */
+    #kid { position: absolute; left: 0; top: 0; width: 1254px; height: 1500px; transform-origin: 0 0; }
+    #torso { position: absolute; left: 0; top: 0; width: 1254px; height: 1500px; transform-origin: 627px 1440px; }
+    #body-w { position: absolute; left: 202px; top: 784px; width: 853px; height: 853px; transform-origin: 426px 680px; }
+    #body-w img, #body-w div { position: absolute; left: 0; top: 0; width: 853px; height: 853px; }
+    #arm-plain { position: absolute; left: 143.1px; top: 1078.8px; width: 469px; height: 469px; transform-origin: 228.9px 198.2px; }
+    #arm-phone { position: absolute; left: 478.2px; top: 1007.6px; width: 602px; height: 602px; transform-origin: 400.8px 266.4px; }
+    #arm-phone img { position: absolute; left: 0; top: 0; width: 602px; height: 602px; }
+    #phone-glow { position: absolute; left: -96px; top: 7px; width: 600px; height: 600px; border-radius: 50%;
+      background: radial-gradient(closest-side, rgba(235,252,255,0.9) 0%, rgba(160,225,255,0.4) 16%, rgba(110,190,255,0.12) 45%, rgba(110,190,255,0) 100%); }
+    #head-w { position: absolute; left: 0; top: 0; width: 1254px; height: 1254px; transform-origin: 627px 1040px; }
+    #head-w > img, #head-w > div, #head-w > svg { position: absolute; left: 0; top: 0; width: 1254px; height: 1254px; }
+    #curl { transform-origin: 768px 195px; }
+    #hl-under { background: linear-gradient(to top, rgba(190,235,255,0.72) 16%, rgba(150,215,255,0.4) 34%, rgba(110,185,255,0.1) 54%, rgba(110,185,255,0) 68%); }
+    #bl-under { background: linear-gradient(to top, rgba(190,235,255,0.6) 30%, rgba(140,205,255,0.3) 60%, rgba(110,185,255,0.05) 100%); }
+    .warm { background: #ffb765; }
+    .cool { background: #9fc0ff; }
+
+    #hook { position: absolute; left: 60px; top: 292px; width: 960px; text-align: center; font-weight: 900; font-size: 62px;
+      line-height: 1.1; color: #fff8e6; -webkit-text-stroke: 13px #111a40; paint-order: stroke fill;
+      text-shadow: 0 7px 0 rgba(8, 12, 40, 0.55); letter-spacing: 0.5px; }
+    #hook .w { display: inline-block; margin: 0 7px; transform-origin: 50% 80%; }
+    #hook .acc { color: #ffcf4a; }
+    .mote { position: absolute; border-radius: 50%; }
+    .zz { position: absolute; left: 0; top: 0; width: 60px; height: 60px; transform-origin: 30px 30px; }
+  </style>
+
+  <div id="root" data-composition-id="scene" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+    <svg width="0" height="0" style="position:absolute">
+      <defs>
+        <filter id="night" color-interpolation-filters="sRGB" x="0" y="0" width="1" height="1">
+          <feColorMatrix id="nightM" type="matrix" values="0.6 0 0 0 0  0 0.66 0 0 0  0 0 0.92 0 0  0 0 0 1 0" />
+        </filter>
+      </defs>
+    </svg>
+
+    <!-- FAR: the room (moves a little less than the bed: depth) -->
+    <div id="L-far" class="layer">
+      <img class="full" src="assets/room.png" alt="" />
+      <div id="moon-halo" class="abs scr" style="left:22px;top:659px;width:300px;height:300px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,244,205,0.55),rgba(190,215,255,0.18) 55%,rgba(190,215,255,0) 100%)"></div>
+      <div id="moon-shaft" class="full scr" style="clip-path:polygon(62px 760px,348px 760px,236px 1492px,-60px 1492px);background:linear-gradient(to bottom,rgba(170,200,255,0.20),rgba(150,185,255,0.05))"></div>
+      <div id="stars"></div>
+      <div id="door-wash" class="abs scr" style="left:560px;top:560px;width:640px;height:1100px;background:radial-gradient(closest-side,rgba(255,190,100,0.42),rgba(255,170,80,0.12) 55%,rgba(255,170,80,0) 100%)"></div>
+      <div id="beam-x" class="full scr" style="background:linear-gradient(to bottom,rgba(255,196,96,0.0) 1320px,rgba(255,190,90,0.85) 1345px,rgba(255,176,80,0.5) 1560px,rgba(255,170,80,0) 1740px)"></div>
+      <img id="door" class="full" src="assets/door.png" alt="" style="transform-origin:1062px 1000px" />
+      <div id="motes-far"></div>
+    </div>
+
+    <!-- MID: bed, kid, blanket -->
+    <div id="L-mid" class="layer">
+      <div id="wall-glow" class="abs scr" style="left:124px;top:860px;width:800px;height:800px;border-radius:50%;background:radial-gradient(closest-side,rgba(150,210,255,0.5),rgba(120,180,255,0.14) 55%,rgba(120,180,255,0) 100%)"></div>
+      <img class="full" src="assets/bed-back.png" alt="" />
+      <div id="bed-warm" class="full m-bed scr" style="background:linear-gradient(to left,rgba(255,176,90,0.55) 24%,rgba(255,176,90,0) 56%)"></div>
+      <div id="bed-blue" class="full m-bed scr" style="background:radial-gradient(circle 330px at 528px 1400px,rgba(170,225,255,0.85),rgba(130,195,255,0.3) 55%,rgba(130,195,255,0) 100%)"></div>
+
+      <div id="kid">
+        <div id="torso">
+          <img id="arm-plain" class="tint" src="assets/arm-plain.png" alt="" />
+          <div id="body-w">
+            <img class="tint" src="assets/body.png" alt="" />
+            <div id="bl-under" class="m-body scr"></div>
+            <div id="b-rr" class="m-body-rr warm"></div>
+            <div id="b-rl" class="m-body-rl cool"></div>
+          </div>
+          <div id="head-w">
+            <img class="tint" src="assets/head.png" alt="" />
+            <img id="curl" class="tint" src="assets/curl.png" alt="" />
+            <svg id="face" class="tint" viewBox="0 0 1254 1254" style="overflow:visible">
+              <defs>
+                <linearGradient id="g-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c07d08"/><stop offset="0.45" stop-color="#EAA81A"/><stop offset="1" stop-color="#f6bd35"/></linearGradient>
+                <linearGradient id="g-brown" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#47241a"/><stop offset="0.5" stop-color="#663928"/><stop offset="1" stop-color="#7a4632"/></linearGradient>
+                <mask id="skin" maskUnits="userSpaceOnUse" x="0" y="0" width="1254" height="1254"><image href="assets/face-mask.png" x="0" y="0" width="1254" height="1254"/></mask>
+                <clipPath id="cL"><ellipse id="cL-e"/></clipPath>
+                <clipPath id="cR"><ellipse id="cR-e"/></clipPath>
+                <clipPath id="cM"><path id="cM-p"/></clipPath>
+              </defs>
+              <ellipse id="blushL" cx="437" cy="902" rx="64" ry="46" fill="#ff6a5c" opacity="0"/>
+              <ellipse id="blushR" cx="818" cy="898" rx="64" ry="46" fill="#ff6a5c" opacity="0"/>
+              <g mask="url(#skin)">
+                <g id="eL">
+                  <g clip-path="url(#cL)">
+                    <ellipse id="eL-w" fill="#ffffff"/>
+                    <g id="eL-i"><circle r="64" fill="url(#g-gold)" stroke="#2a0d00" stroke-width="12"/><circle id="eL-h1" cx="-22" cy="-26" r="19" fill="#fff"/><circle id="eL-h2" cx="26" cy="14" r="9" fill="#fff"/></g>
+                  </g>
+                  <path id="eL-o" fill="none" stroke="#2a0d00" stroke-width="13" stroke-linecap="round"/>
+                  <path id="eL-s" fill="none" stroke="#2a0d00" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+                <g id="eR">
+                  <g clip-path="url(#cR)">
+                    <ellipse id="eR-w" fill="#ffffff"/>
+                    <g id="eR-i"><circle r="64" fill="url(#g-brown)" stroke="#2a0d00" stroke-width="12"/><circle id="eR-h1" cx="-22" cy="-26" r="19" fill="#fff"/><circle id="eR-h2" cx="26" cy="14" r="9" fill="#fff"/></g>
+                  </g>
+                  <path id="eR-o" fill="none" stroke="#2a0d00" stroke-width="13" stroke-linecap="round"/>
+                  <path id="eR-s" fill="none" stroke="#2a0d00" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+              </g>
+              <path id="brL" fill="none" stroke="#3b1100" stroke-width="17" stroke-linecap="round"/>
+              <path id="brR" fill="none" stroke="#3b1100" stroke-width="17" stroke-linecap="round"/>
+              <g id="mouth">
+                <path id="m-in" fill="#7c1f1c"/>
+                <g clip-path="url(#cM)">
+                  <ellipse id="m-tg" fill="#f27a72"/>
+                  <rect id="m-te" fill="#ffffff"/>
+                </g>
+                <path id="m-ln" fill="none" stroke="#2a0d00" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+              <g id="sweat" fill="#bfe6ff" stroke="#2a0d00" stroke-width="7" stroke-linejoin="round">
+                <path id="sw1" d="M0 -26 C 14 -6 18 4 18 12 A 18 18 0 1 1 -18 12 C -18 4 -14 -6 0 -26 Z"/>
+                <path id="sw2" d="M0 -26 C 14 -6 18 4 18 12 A 18 18 0 1 1 -18 12 C -18 4 -14 -6 0 -26 Z"/>
+                <path id="sw3" d="M0 -20 C 10 -5 13 3 13 9 A 13 13 0 1 1 -13 9 C -13 3 -10 -5 0 -20 Z"/>
+                <path id="sw4" d="M0 -20 C 10 -5 13 3 13 9 A 13 13 0 1 1 -13 9 C -13 3 -10 -5 0 -20 Z"/>
+                <path id="sw5" d="M0 -20 C 10 -5 13 3 13 9 A 13 13 0 1 1 -13 9 C -13 3 -10 -5 0 -20 Z"/>
+              </g>
+            </svg>
+            <div id="hl-under" class="m-head scr"></div>
+            <div id="h-rr" class="m-head-rr warm"></div>
+            <div id="h-rl" class="m-head-rl cool"></div>
+          </div>
+          <div id="arm-phone">
+            <img class="tint" src="assets/arm-phone.png" alt="" />
+            <div id="phone-glow" class="scr"></div>
+          </div>
+        </div>
+      </div>
+
+      <svg id="blanket" class="full" viewBox="0 0 1080 1920" style="overflow:visible">
+        <defs>
+          <clipPath id="cB"><path id="cB-p"/></clipPath>
+          <radialGradient id="g-bl" gradientUnits="userSpaceOnUse" cx="530" cy="1410" r="200">
+            <stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="0.34" stop-color="#bdeaff" stop-opacity="0.88"/>
+            <stop offset="0.72" stop-color="#84c4ff" stop-opacity="0.36"/><stop offset="1" stop-color="#6fb2ff" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="g-blw" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#ffb060" stop-opacity="0.5"/><stop offset="0.5" stop-color="#ffb060" stop-opacity="0"/></linearGradient>
+          <linearGradient id="g-bls" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#87a8ea"/><stop offset="1" stop-color="#6f90d8"/></linearGradient>
+        </defs>
+        <path id="bl-fill" fill="url(#g-bls)"/>
+        <g clip-path="url(#cB)">
+          <g id="bl-folds" fill="none" stroke="#4d6cb8" stroke-width="5" stroke-linecap="round" opacity="0.8"></g>
+          <path id="bl-trim" fill="none" stroke="#a9c4f6" stroke-width="13" stroke-linecap="round"/>
+          <g id="bl-stars"></g>
+          <rect id="bl-warm" x="200" y="900" width="680" height="700" fill="url(#g-blw)" style="mix-blend-mode:screen"/>
+          <rect id="bl-glow" x="100" y="800" width="880" height="800" fill="url(#g-bl)" style="mix-blend-mode:screen"/>
+          <path id="bl-leak" fill="none" stroke="#eafaff" stroke-width="9" stroke-linecap="round" style="mix-blend-mode:screen"/>
+        </g>
+        <path id="bl-line" fill="none" stroke="#2a1408" stroke-width="9" stroke-linejoin="round"/>
+      </svg>
+      <img id="curl-pop" class="abs tint" src="assets/curl.png" alt="" style="left:0;top:0;width:414px;height:414px;transform-origin:253px 66px" />
+      <img class="full" src="assets/bed-front.png" alt="" />
+      <div id="bedf-blue" class="full scr" style="-webkit-mask:url(assets/bed-front.png) 0 0/1080px 1920px no-repeat;mask:url(assets/bed-front.png) 0 0/1080px 1920px no-repeat;background:linear-gradient(to bottom,rgba(150,210,255,0.5) 1470px,rgba(150,210,255,0) 1600px)"></div>
+      <svg id="fx" class="full" viewBox="0 0 1080 1920" style="overflow:visible">
+        <g id="zs" fill="#eaf2ff" stroke="#1a2350" stroke-width="5" stroke-linejoin="round"></g>
+      </svg>
+    </div>
+
+    <!-- NEAR: soft motes close to the lens (move more than the bed) -->
+    <div id="L-near" class="layer"><div id="motes-near"></div></div>
+
+    <!-- SCREEN: grade, impact, hook line -->
+    <div id="vig" class="full" style="background:radial-gradient(ellipse 78% 62% at 50% 56%,rgba(6,9,32,0) 52%,rgba(6,9,32,0.62) 100%)"></div>
+    <div id="topfade" class="full" style="background:linear-gradient(to bottom,rgba(6,9,32,0.5) 0px,rgba(6,9,32,0) 560px)"></div>
+    <svg id="speed" class="full" viewBox="0 0 1080 1920"><g id="speed-g" fill="#f2fbff"></g></svg>
+    <div id="flash" class="full" style="background:#e9f7ff;opacity:0"></div>
+    <div id="hook"><span class="w">Raat</span><span class="w">ko</span><span class="w acc">Mummy</span><span class="w">ki</span><span class="w">checking</span></div>
+  </div>
+
+  <script>
+    (function () {
+      const DUR = 15, FPS = 30;
+      const $ = id => document.getElementById(id);
+      const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
+      const lerp = (a, b, u) => a + (b - a) * u;
+      const NS = "http://www.w3.org/2000/svg";
+      const EASE = {
+        lin: u => u, in: u => u * u, out: u => 1 - (1 - u) * (1 - u),
+        io: u => (u < 0.5 ? 2 * u * u : 1 - 2 * (1 - u) * (1 - u)),
+        out3: u => 1 - Math.pow(1 - u, 3), in3: u => u * u * u,
+        back: u => { const c = 2.4, v = u - 1; return 1 + (c + 1) * v * v * v + c * v * v; },
+      };
+      // keyframe track: [[time, value, ease into this key], ...]
+      const K = (t, keys) => {
+        if (t <= keys[0][0]) return keys[0][1];
+        for (let i = 1; i < keys.length; i++) {
+          if (t < keys[i][0]) {
+            const a = keys[i - 1], b = keys[i];
+            return a[1] + (b[1] - a[1]) * EASE[b[2] || "io"]((t - a[0]) / (b[0] - a[0]));
+          }
+        }
+        return keys[keys.length - 1][1];
+      };
+      const bump = (t, t0, amp, f, d) => (t < t0 ? 0 : amp * Math.exp(-d * (t - t0)) * Math.sin(2 * Math.PI * f * (t - t0)));
+      const hash = n => { const s = Math.sin(n * 127.1 + 311.7) * 43758.5453; return s - Math.floor(s); };
+      const vnoise = x => { const i = Math.floor(x), f = x - i, u = f * f * (3 - 2 * f); return lerp(hash(i), hash(i + 1), u); };
+      const inR = (t, a, b) => t >= a && t < b;
+
+      // ================= voice (film seconds; voice file starts at 1.0) =================
+      // Lip-flap loudness states per film frame (scripts/lipflap.py on assets/voice-kid.wav): 0 closed .. 3 wide
+      const FLAP = /*FLAP*/[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,3,3,3,3,3,3,3,3,1,1,2,2,2,2,2,2,2,2,1,1,2,2,1,1,1,1,1,1,3,3,2,2,3,3,2,2,1,1,3,3,2,2,3,3,3,3,1,1,3,3,2,2,1,1,1,1,0,0,0,0,0,0,0,0,0,0,1,1,2,2,2,2,1,1,1,1,3,3,0,0,0,0,0,0,1,1,3,3,3,3,0,0,0,0,1,1,3,3,3,3,2,2,2,2,1,1,3,3,2,2,3,3,3,3,1,1,3,3,2,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,3,3,1,1,3,3,3,3,1,1,0,0,0,0,0,0,0,0,2,2,1,1,1,1,3,3,2,2,1,1,2,2,2,2,3,3,2,2,2,2,3,3,1,1,3,3,3,3,3,3,2,2,1,1,2,2,0,0,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0];
+      const flapAt = t => { const f = Math.round(t * FPS); return f >= 0 && f < FLAP.length ? FLAP[f] : 0; };
+      // mouth shapes: w half-width, h opening, s smile, r roundness of the top lip, te teeth, wv wavy line
+      const SH = {
+        rest:  { w: 30, h: 0, s: 1.0, r: 0, te: 0, wv: 0 },
+        tiny:  { w: 15, h: 0, s: 0.3, r: 0, te: 0, wv: 0 },
+        M:     { w: 24, h: 0, s: 0.0, r: 0, te: 0, wv: 0 },
+        A:     { w: 38, h: 44, s: 0.0, r: 0.3, te: 0, wv: 0 },
+        E:     { w: 46, h: 21, s: 0.5, r: 0.15, te: 1, wv: 0 },
+        O:     { w: 23, h: 33, s: 0.0, r: 1.0, te: 0, wv: 0 },
+        U:     { w: 15, h: 17, s: 0.0, r: 1.0, te: 0, wv: 0 },
+        mid:   { w: 29, h: 15, s: 0.1, r: 0.4, te: 0, wv: 0 },
+        oh:    { w: 15, h: 18, s: 0.0, r: 1.0, te: 0, wv: 0 },
+        wavy:  { w: 30, h: 0, s: 0.0, r: 0, te: 0, wv: 1 },
+        grit:  { w: 27, h: 31, s: -0.4, r: 0.85, te: 0, wv: 0 },
+        yawn:  { w: 42, h: 84, s: 0.0, r: 0.95, te: 0, wv: 0 },
+      };
+      // what the mouth forms on each sound (timed on the waveform)
+      const VIS = [
+        [4.50, 4.88, "A"], [4.88, 4.96, "M"], [4.96, 5.10, "A"], [5.10, 5.17, "M"], [5.17, 5.50, "E"],        // Haan Mum-my
+        [5.86, 6.00, "E"], [6.00, 6.11, "A"], [6.11, 6.28, "O"],                                             // main toh
+        [6.46, 6.60, "A"], [6.60, 6.70, "M"],                                                               // kab
+        [6.79, 6.99, "A"], [6.99, 7.24, "O"], [7.24, 7.44, "A"], [7.44, 7.72, "A"],                           // ka so ga-ya
+        [11.39, 11.52, "U"], [11.52, 11.79, "O"],                                                           // Woh...
+        [12.06, 12.24, "mid"], [12.24, 12.42, "O"], [12.42, 12.50, "M"],                                     // phone
+        [12.50, 12.56, "M"], [12.56, 12.69, "E"], [12.69, 12.88, "O"],                                       // bhi so
+        [12.88, 13.00, "A"], [13.00, 13.13, "A"], [13.13, 13.30, "A"], [13.30, 13.52, "E"],                   // ra-ha hai
+      ];
+      const KID_TALK = [[4.45, 7.75], [11.36, 13.54]];
+      const mix = (a, b, u) => ({ w: lerp(a.w, b.w, u), h: lerp(a.h, b.h, u), s: lerp(a.s, b.s, u), r: lerp(a.r, b.r, u), te: lerp(a.te, b.te, u), wv: lerp(a.wv, b.wv, u) });
+      const restMouth = t => {
+        if (t < 1.27) return SH.rest;
+        if (t < 1.93) return SH.oh;
+        if (t < 3.62) return SH.wavy;
+        if (t < 4.46) { const u = K(t, [[3.62, 0], [3.84, 1, "out"], [4.14, 1], [4.46, 0.12, "io"]]); return mix(SH.tiny, SH.yawn, u); }
+        if (t < 7.72) return SH.tiny;
+        if (t < 9.30) return SH.M;
+        if (t < 9.62) return SH.oh;
+        if (t < 11.12) return SH.wavy;
+        if (t < 11.39) return SH.grit;
+        if (t < 13.54) return SH.mid;
+        return SH.wavy;
+      };
+      const mouthRaw = t => {
+        if (KID_TALK.some(([a, b]) => inR(t, a, b))) {
+          const seg = VIS.find(([a, b]) => inR(t, a, b));
+          const st = flapAt(t);
+          if (seg) {
+            const v = SH[seg[2]];
+            if (v.h === 0) return v;
+            const panic = t > 11;                                  // the caught line is shouted: bigger shapes
+            const amp = [0.4, 0.7, 0.95, 1.12][st] * (panic ? 1.5 : 1.14);
+            return { w: v.w * (panic ? 1.34 : 1.12), h: v.h * amp, s: v.s, r: v.r, te: v.te, wv: 0 };
+          }
+          return st >= 2 ? SH.mid : restMouth(t);
+        }
+        return restMouth(t);
+      };
+      const mouthAt = t => mix(mix(mouthRaw(t), mouthRaw(t - 1 / FPS), 0.36), mouthRaw(t - 2 / FPS), 0.12);
+
+      // ================= tracks =================
+      const CAM_Z = [[0, 1.05], [3.3, 1.5, "io"], [4.0, 2.02, "io"], [7.7, 2.2, "lin"], [8.45, 2.2], [9.3, 1.62, "io"], [11.1, 1.66, "lin"], [11.22, 2.84, "out3"], [11.36, 2.7, "io"], [13.5, 2.78, "lin"], [13.95, 1.56, "out3"], [15, 1.62, "lin"]];
+      const CAM_X = [[0, 540], [3.3, 548, "io"], [4.0, 524, "io"], [8.45, 524], [9.3, 548, "io"], [11.1, 548], [11.22, 528, "out3"], [13.5, 532, "lin"], [13.95, 534, "out3"]];
+      const CAM_Y = [[0, 990], [3.3, 1170, "io"], [4.0, 1160, "io"], [8.45, 1156], [9.3, 1290, "io"], [11.1, 1290], [11.22, 1150, "out3"], [13.5, 1158, "lin"], [13.95, 1235, "out3"], [15, 1228, "lin"]];
+      const DOOR = [[0, 0], [0.5, 0], [1.12, 0.66, "io"], [1.5, 0.56, "io"], [7.9, 0.56], [8.5, 1, "io"]];
+      const GLOW = [[0, 0.5], [1.32, 0.5], [1.9, 0, "out"], [8.5, 0], [8.6, 0.55, "out"], [8.7, 0.3, "io"], [8.95, 1, "out"], [11.78, 1], [11.92, 0.4, "out"], [13.55, 0.4], [13.72, 1.2, "out"], [15, 1.1]];
+      const PHONE = [[0, 0], [11.8, 0], [11.9, 1, "out"], [13.5, 1], [13.62, 0, "in"]];
+      const LIFT = [[13.5, 0], [13.74, 1.07, "out3"], [13.9, 0.96, "io"], [14.06, 1, "io"]];
+
+      const EYE_O = [[0, 0.84], [1.24, 0.84], [1.3, 1.18, "out"], [1.7, 1.12], [1.76, 0.9, "io"], [1.92, 0.9], [1.98, 0, "in"]];
+      const EYE_OL = [[7.76, 0], [7.84, 0.52, "out"], [8.05, 0.52], [8.14, 0.8, "out"], [9.26, 0.8], [9.32, 1.2, "out"], [11.1, 1.12], [11.16, 1.26, "out"], [12.5, 1.2], [12.84, 1.16, "io"], [12.96, 0, "in"]];
+      const EYE_OR = [[9.26, 0], [9.32, 1.2, "out"], [11.1, 1.12], [11.16, 1.26, "out"], [12.5, 1.2], [12.84, 1.16, "io"], [12.96, 0, "in"]];
+      const GX = [[0, -5], [0.5, 6, "io"], [0.95, -4, "io"], [1.24, 0, "io"], [1.3, 23, "out"], [1.7, 23], [1.78, 4, "io"], [7.7, 4], [7.76, 26], [9.15, 26], [9.22, 8, "io"], [9.85, 8], [9.92, 25, "io"], [10.4, 25], [10.47, 6, "io"], [10.85, 6], [10.92, 24, "io"], [11.1, 24], [11.16, 15, "out"], [11.86, 15], [11.94, 20, "io"], [12.3, 20], [12.42, 14, "io"]];
+      const GY = [[0, 17], [1.24, 17], [1.3, -3, "out"], [1.7, -3], [1.78, 18, "io"], [7.7, 18], [7.76, 0], [9.15, 0], [9.22, 24, "io"], [9.85, 24], [9.92, 0, "io"], [10.4, 0], [10.47, 24, "io"], [10.85, 24], [10.92, -2, "io"], [11.16, -4], [11.86, -4], [11.94, 17, "io"], [12.3, 17], [12.42, 0, "io"]];
+      const IRIS = [[0, 1], [1.24, 1], [1.3, 0.74, "out"], [1.9, 0.8], [7.76, 0.95], [8.05, 0.95], [8.14, 0.82, "out"], [9.26, 0.82], [9.32, 0.66, "out"], [11.1, 0.7], [11.16, 0.56, "out"], [12.3, 0.6], [12.62, 1.02, "io"]];
+      const JIT = [[11.1, 0], [11.16, 1.6], [12.3, 1.4], [12.6, 0]];
+      const SHIM = [[12.3, 0], [12.62, 1], [12.96, 1]];
+      const BR_Y = [[0, 0], [1.24, 0], [1.3, -24, "out"], [1.9, -20], [1.98, 12, "in"], [3.5, 12], [3.72, -12, "io"], [4.4, -10], [4.72, 3, "io"], [7.76, 3], [8.14, -8, "out"], [9.26, -8], [9.32, -28, "out"], [11.1, -24], [11.16, -34, "out"], [12.84, -30], [12.96, 8, "in"]];
+      const BR_YL = [[7.76, 0], [7.84, -9, "out"], [8.14, -14, "out"], [9.26, -14], [9.32, 0]];
+      const BR_A = [[0, 2], [1.24, 2], [1.3, 7, "out"], [1.9, 7], [1.98, -11, "in"], [3.5, -11], [3.72, 9, "io"], [4.72, 4, "io"], [7.84, 6], [8.14, 10], [9.32, 17, "out"], [11.16, 23, "out"], [12.84, 23], [12.96, 15]];
+      const SQZ = t => (inR(t, 1.9, 4.48) || t > 12.9 ? 1 : 0);        // squeezed chevrons vs soft sleeping arcs
+      const BLUSH = [[0, 0], [9.3, 0], [9.8, 0.25, "io"], [12.6, 0.3], [13.0, 0.55, "io"]];
+
+      const HEAD_R = [[0, -3], [1.24, -3], [1.3, 2.5, "out"], [1.9, 1], [2.08, -10, "back"], [3.55, -10], [3.82, 3.5, "io"], [4.4, 2], [5.6, 8, "io"], [7.7, 10, "io"], [8.14, 8, "io"], [9.26, 8], [9.38, 0, "back"], [11.1, 0], [11.16, -2.5, "out"], [12.5, -2], [12.84, 7, "io"], [13.5, 8]];
+      const HEAD_Y = [[0, 6], [1.24, 6], [1.3, -28, "out"], [1.52, -6, "io"], [1.9, -4], [2.08, 10, "io"], [3.55, 10], [3.82, -12, "io"], [4.4, -4], [5.6, 6, "io"], [7.7, 12, "io"], [9.26, 10], [9.34, -24, "out"], [9.6, -4, "io"], [11.1, -4], [11.16, -18, "out"], [11.42, -8, "io"], [13.5, -6]];
+      const TREM = [[1.98, 0], [2.12, 1.1], [3.4, 0.9], [3.6, 0], [9.4, 0], [9.62, 0.7], [11.1, 0.9], [11.16, 1.9], [12.4, 1.3], [12.9, 0.7], [13.5, 0.7]];
+      const ARM_P = [[0, 0], [3.66, 0], [3.96, 140, "back"], [4.3, 134, "io"], [4.76, 0, "in"]];
+      const ARM_F = [[0, -58], [11.78, -58], [11.94, 42, "back"], [12.5, 38, "io"], [12.86, 53, "io"], [13.5, 55], [13.62, -40, "in"]];
+      const headR = t => K(t, HEAD_R) + 0.7 * Math.sin(t * 1.9) * (inR(t, 4.5, 7.7) ? 1 : 0.25);
+
+      // ================= static builds =================
+      // wall star stickers + sparkle
+      const STARS = [[683, 735, 46, 0.0], [529, 815, 34, 2.1], [652, 886, 34, 4.0]];
+      STARS.forEach((s, i) => {
+        const d = document.createElement("div"); d.id = "st" + i; d.className = "abs scr";
+        d.style.cssText = `left:${s[0] - 90}px;top:${s[1] - 90}px;width:180px;height:180px;border-radius:50%;background:radial-gradient(closest-side,rgba(226,255,150,0.85),rgba(200,255,140,0.22) 45%,rgba(200,255,140,0) 100%)`;
+        $("stars").appendChild(d);
+      });
+      // motes: [x, y, size, seed] in their layer
+      const mk = (host, n, seed, box, col, blur) => {
+        const out = [];
+        for (let i = 0; i < n; i++) {
+          const m = document.createElement("div"); m.className = "mote scr";
+          const sz = box[4] + hash(seed + i * 3.1) * box[5];
+          m.style.cssText = `width:${sz}px;height:${sz}px;background:${col};left:0;top:0;` + (blur ? `filter:blur(${blur}px);` : "");
+          $(host).appendChild(m);
+          out.push({ el: m, x: box[0] + hash(seed + i * 7.7) * box[2], y: box[1] + hash(seed + i * 5.3) * box[3], p: hash(seed + i * 1.9) * 6.28, s: 0.5 + hash(seed + i * 2.3) });
+        }
+        return out;
+      };
+      const MOTE_DOOR = mk("motes-far", 14, 3, [800, 760, 150, 640, 4, 5], "rgba(255,214,140,0.95)", 0);
+      const MOTE_MOON = mk("motes-far", 10, 40, [40, 800, 290, 640, 3, 4], "rgba(205,225,255,0.9)", 0);
+      const MOTE_NEAR = mk("motes-near", 7, 80, [60, 500, 960, 1300, 26, 40], "rgba(190,215,255,0.5)", 9);
+
+      // blanket: stars and folds live in blanket space (u across, v from hem to foot)
+      const BSTARS = [];
+      const starPath = (r) => { let d = ""; for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? r * 0.46 : r; d += (i ? "L" : "M") + (Math.cos(a) * rr).toFixed(1) + " " + (Math.sin(a) * rr).toFixed(1); } return d + "Z"; };
+      [[0.1, 0.18], [0.3, 0.42], [0.2, 0.74], [0.42, 0.14], [0.5, 0.62], [0.62, 0.3], [0.72, 0.8], [0.84, 0.16], [0.9, 0.52], [0.36, 0.9], [0.06, 0.52], [0.58, 0.92], [0.78, 0.5]].forEach(([u, v], i) => {
+        const p = document.createElementNS(NS, "path");
+        p.setAttribute("d", starPath(10 + hash(i * 3.3) * 5)); p.setAttribute("fill", "#e3c96a"); p.setAttribute("stroke", "#3a2a16"); p.setAttribute("stroke-width", "2.5"); p.setAttribute("stroke-linejoin", "round");
+        $("bl-stars").appendChild(p); BSTARS.push({ el: p, u, v, a: hash(i * 9.1) * 60 - 30 });
+      });
+      const BFOLDS = [[0.2, 0.06, 0.13, 0.5], [0.8, 0.05, 0.88, 0.45], [0.47, 0.3, 0.4, 0.75]].map(f => { const p = document.createElementNS(NS, "path"); $("bl-folds").appendChild(p); return { el: p, f }; });
+      // zzz
+      const ZS = [[2.5, 612, 1036, 1.0], [2.95, 628, 1030, 1.25], [3.36, 618, 1034, 1.5], [5.5, 640, 1060, 1.15], [14.5, 560, 965, 1.2], [14.78, 580, 960, 1.45]].map(z => {
+        const p = document.createElementNS(NS, "path"); p.setAttribute("d", "M-12 -13 H12 L-12 13 H12"); p.setAttribute("fill", "none"); p.setAttribute("stroke", "#1a2350"); p.setAttribute("stroke-width", "11"); p.setAttribute("stroke-linecap", "round"); p.setAttribute("stroke-linejoin", "round");
+        const q = document.createElementNS(NS, "path"); q.setAttribute("d", "M-12 -13 H12 L-12 13 H12"); q.setAttribute("fill", "none"); q.setAttribute("stroke", "#eef4ff"); q.setAttribute("stroke-width", "5.5"); q.setAttribute("stroke-linecap", "round"); q.setAttribute("stroke-linejoin", "round");
+        const g = document.createElementNS(NS, "g"); g.appendChild(p); g.appendChild(q); $("zs").appendChild(g); return { g, z };
+      });
+      // speed lines
+      const SPD = [];
+      for (let i = 0; i < 22; i++) {
+        const a = (i / 22) * Math.PI * 2 + hash(i * 4.4) * 0.2, r0 = 620 + hash(i * 2.2) * 240, r1 = 1500, wd = 0.012 + hash(i * 6.1) * 0.02;
+        const P = (r, da) => (540 + Math.cos(a + da) * r).toFixed(0) + " " + (980 + Math.sin(a + da) * r * 1.25).toFixed(0);
+        const p = document.createElementNS(NS, "path"); p.setAttribute("d", `M${P(r0, 0)} L${P(r1, -wd)} L${P(r1, wd)} Z`); $("speed-g").appendChild(p); SPD.push(p);
+      }
+
+      // ================= geometry helpers =================
+      const S = 0.33, KX = 317.1, KY = 943.5;                   // kid: head canvas -> room
+      const XL = y => 312 - (y - 1309) * (76 / 181) - 8, XR = y => 735 + (y - 1309) * (71 / 181) + 8;   // mattress edges (+ overhang)
+      const FOOT = 1532;
+      const smooth = pts => {                                    // Catmull-Rom through points -> cubic path
+        let d = `M${pts[0][0].toFixed(1)} ${pts[0][1].toFixed(1)}`;
+        for (let i = 0; i < pts.length - 1; i++) {
+          const p0 = pts[Math.max(0, i - 1)], p1 = pts[i], p2 = pts[i + 1], p3 = pts[Math.min(pts.length - 1, i + 2)];
+          d += ` C${(p1[0] + (p2[0] - p0[0]) / 6).toFixed(1)} ${(p1[1] + (p2[1] - p0[1]) / 6).toFixed(1)} ${(p2[0] - (p3[0] - p1[0]) / 6).toFixed(1)} ${(p2[1] - (p3[1] - p1[1]) / 6).toFixed(1)} ${p2[0].toFixed(1)} ${p2[1].toFixed(1)}`;
+        }
+        return d;
+      };
+      const eyeArc = (cx, cy, rx, ry) => {                       // open-eye outline: all round except the bottom
+        const P = a => [cx + rx * Math.cos(a), cy + ry * Math.sin(a)];
+        const a0 = (128 * Math.PI) / 180, a1 = (412 * Math.PI) / 180, p0 = P(a0), p1 = P(a1);
+        return `M${p0[0].toFixed(1)} ${p0[1].toFixed(1)} A${rx.toFixed(1)} ${ry.toFixed(1)} 0 1 1 ${p1[0].toFixed(1)} ${p1[1].toFixed(1)}`;
+      };
+
+      // ================= element refs =================
+      const el = {};
+      ["L-far", "L-mid", "L-near", "moon-halo", "moon-shaft", "door-wash", "beam-x", "door", "wall-glow", "bed-warm", "bed-blue", "bedf-blue", "kid", "torso", "body-w", "arm-plain", "arm-phone", "phone-glow", "head-w", "curl", "hl-under", "bl-under", "h-rr", "h-rl", "b-rr", "b-rl", "nightM",
+        "cL-e", "cR-e", "eL-w", "eR-w", "eL-i", "eR-i", "eL-o", "eR-o", "eL-s", "eR-s", "eL-h1", "eL-h2", "eR-h1", "eR-h2", "brL", "brR", "m-in", "m-tg", "m-te", "m-ln", "cM-p", "blushL", "blushR", "sw1", "sw2", "sw3", "sw4", "sw5",
+        "cB-p", "bl-fill", "bl-trim", "bl-glow", "bl-warm", "bl-leak", "bl-line", "g-bl", "curl-pop", "flash", "speed", "hook", "vig"].forEach(i => (el[i] = $(i)));
+      const HOOK = Array.from(document.querySelectorAll("#hook .w"));
+      const A = (e, o) => { for (const k in o) e.setAttribute(k, o[k]); };
+
+      const EYES = [
+        { k: "L", cx: 462, cy: 772, inx: 1 },    // picture-left = HIS RIGHT eye = gold
+        { k: "R", cx: 792, cy: 772, inx: -1 },   // picture-right = brown
+      ];
+      const RX = 86, RY = 92;
+
+      function drawEye(e, o, sq, gx, gy, isc, shim, t) {
+        const w = el["e" + e.k + "-w"], c = el["c" + e.k + "-e"], ir = el["e" + e.k + "-i"], ol = el["e" + e.k + "-o"], sh = el["e" + e.k + "-s"];
+        if (o < 0.14) {                                          // shut
+          w.style.display = "none"; ir.style.display = "none"; ol.style.display = "none"; sh.style.display = "";
+          const y = e.cy + 26;
+          if (sq) {                                              // squeezed: > <
+            const ox = e.cx - e.inx * 58, ix = e.cx + e.inx * 54;
+            sh.setAttribute("d", `M${ox} ${y - 36} L${ix} ${y + 2} L${ox} ${y + 36}`);
+          } else {                                               // soft sleeping arc
+            sh.setAttribute("d", `M${e.cx - 70} ${y - 8} Q${e.cx} ${y + 40} ${e.cx + 70} ${y - 8}`);
+          }
+          return;
+        }
+        w.style.display = ""; ir.style.display = ""; ol.style.display = ""; sh.style.display = "none";
+        const ry = RY * Math.min(o, 1.25), cy = e.cy + RY * (1 - Math.min(o, 1)) * 0.42, rx = RX * (0.96 + 0.04 * Math.min(o, 1.25));
+        A(c, { cx: e.cx, cy: cy.toFixed(1), rx: rx.toFixed(1), ry: ry.toFixed(1) });
+        A(w, { cx: e.cx, cy: cy.toFixed(1), rx: rx.toFixed(1), ry: ry.toFixed(1) });
+        ol.setAttribute("d", eyeArc(e.cx, cy, rx, ry));
+        ir.setAttribute("transform", `translate(${(e.cx + e.inx * 7 + gx).toFixed(1)} ${(e.cy + 7 + gy).toFixed(1)}) scale(${isc.toFixed(3)})`);
+        const h1 = el["e" + e.k + "-h1"], h2 = el["e" + e.k + "-h2"];
+        A(h1, { cx: (-22 + shim * 2.2 * Math.sin(t * 31)).toFixed(1), cy: (-26 + shim * 1.6 * Math.cos(t * 27)).toFixed(1), r: (19 + shim * 3).toFixed(1) });
+        A(h2, { cx: (26 + shim * 2.4 * Math.cos(t * 23)).toFixed(1), cy: (14 + shim * 2 * Math.sin(t * 29)).toFixed(1), r: (9 + shim * 3).toFixed(1) });
+      }
+      function drawBrow(p, cx, cy, dir, ang, raise) {            // dir: +1 inner end is on the right (left brow)
+        const half = 50, a = (ang * Math.PI) / 180;
+        const ix = cx + dir * half, ox = cx - dir * half;
+        const iy = cy + raise - Math.sin(a) * half, oy = cy + raise + Math.sin(a) * half * 0.6;
+        p.setAttribute("d", `M${ox.toFixed(1)} ${oy.toFixed(1)} Q${cx.toFixed(1)} ${(cy + raise - 20 - Math.abs(ang) * 0.2).toFixed(1)} ${ix.toFixed(1)} ${iy.toFixed(1)}`);
+      }
+      function drawMouth(m, t, trem) {
+        const cx = 627 + trem * 1.5 * Math.sin(t * 61), cy = 908;
+        const ln = el["m-ln"], inn = el["m-in"], tg = el["m-tg"], te = el["m-te"];
+        if (m.h < 3) {
+          inn.style.display = "none"; tg.style.display = "none"; te.style.display = "none";
+          if (m.wv > 0.5) {
+            const w = m.w, a = 9 + trem * 2;
+            ln.setAttribute("d", `M${cx - w} ${cy} q${w / 4} ${-a} ${w / 2} 0 t${w / 2} 0 t${w / 2} 0 t${w / 2} 0`);
+          } else {
+            const s = m.s * 13;
+            ln.setAttribute("d", `M${(cx - m.w).toFixed(1)} ${(cy - s).toFixed(1)} Q${cx.toFixed(1)} ${(cy + s * 1.7).toFixed(1)} ${(cx + m.w).toFixed(1)} ${(cy - s).toFixed(1)}`);
+          }
+          return;
+        }
+        inn.style.display = ""; tg.style.display = ""; te.style.display = m.te > 0.5 ? "" : "none";
+        const w = m.w, h = m.h, cyy = cy - h * 0.25, c = cyy - m.s * 9, top = cyy - h * 0.55 * m.r - m.s * 2;
+        const d = `M${(cx - w).toFixed(1)} ${c.toFixed(1)} Q${cx.toFixed(1)} ${(2 * top - c).toFixed(1)} ${(cx + w).toFixed(1)} ${c.toFixed(1)} C${(cx + w * 0.95).toFixed(1)} ${(cyy + h * 1.3).toFixed(1)} ${(cx - w * 0.95).toFixed(1)} ${(cyy + h * 1.3).toFixed(1)} ${(cx - w).toFixed(1)} ${c.toFixed(1)} Z`;
+        ln.setAttribute("d", d); inn.setAttribute("d", d); el["cM-p"].setAttribute("d", d);
+        A(tg, { cx: cx.toFixed(1), cy: (cyy + h * 1.0).toFixed(1), rx: (w * 0.62).toFixed(1), ry: (h * 0.42).toFixed(1) });
+        A(te, { x: (cx - w).toFixed(1), y: (top - 4).toFixed(1), width: (w * 2).toFixed(1), height: (Math.max(6, h * 0.34) + (cyy - top) * 0.5).toFixed(1) });
+      }
+
+      // ================= the frame =================
+      function render(t) {
+        const door = K(t, DOOR), lift = K(t, LIFT), phone = K(t, PHONE);
+        const flick = 0.8 + 0.2 * vnoise(t * 11) - 0.14 * (vnoise(t * 3.1 + 9) > 0.72 ? 1 : 0);
+        const glow = K(t, GLOW) * flick;
+
+        // ---- camera: three planes
+        const z = K(t, CAM_Z), cx = K(t, CAM_X), cy = K(t, CAM_Y);
+        [["L-far", 0.9], ["L-mid", 1], ["L-near", 1.3]].forEach(([id, d]) => {
+          const zd = 1 + (z - 1) * d, x = 540 + (cx - 540) * d, y = 960 + (cy - 960) * d;
+          el[id].style.transform = `translate(${(540 - x * zd).toFixed(2)}px, ${(960 - y * zd).toFixed(2)}px) scale(${zd.toFixed(4)})`;
+        });
+
+        // ---- room light
+        el["moon-halo"].style.opacity = (0.78 + 0.22 * Math.sin(t * 1.3)).toFixed(3);
+        el["moon-shaft"].style.opacity = (0.8 + 0.2 * Math.sin(t * 0.9 + 1)).toFixed(3);
+        STARS.forEach((s, i) => {
+          const tw = 0.5 + 0.5 * Math.sin(t * (2.1 + i * 0.7) + s[3]), sp = Math.pow(Math.max(0, Math.sin(t * 1.7 + s[3] * 2)), 14);
+          const e = $("st" + i); e.style.opacity = (0.35 + 0.45 * tw + 0.4 * sp).toFixed(3); e.style.transform = `scale(${(0.8 + 0.25 * tw + 0.5 * sp).toFixed(3)})`;
+        });
+        el["door"].style.transform = `scaleX(${(1 - 0.115 * door).toFixed(4)})`;
+        el["door-wash"].style.opacity = (0.3 + 0.7 * door).toFixed(3);
+        const bx = 905 + 150 * door;                             // the floor light spreads right as the door opens
+        el["beam-x"].style.clipPath = `polygon(872px 1332px, ${(884 + 14 * door).toFixed(0)}px 1336px, ${bx + 190}px 1740px, 960px 1740px)`;
+        el["beam-x"].style.opacity = (door * 0.9).toFixed(3);
+        MOTE_DOOR.forEach(m => {
+          const x = m.x + 16 * Math.sin(t * 0.5 * m.s + m.p) + 60 * door * (hash(m.p) - 0.3), y = m.y - ((t * 14 * m.s + m.p * 40) % 640) + 320;
+          m.el.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px)`; m.el.style.opacity = ((0.12 + 0.5 * door) * (0.5 + 0.5 * Math.sin(t * 2.2 * m.s + m.p))).toFixed(3);
+        });
+        MOTE_MOON.forEach(m => {
+          const x = m.x + 14 * Math.sin(t * 0.4 * m.s + m.p), y = m.y + 12 * Math.cos(t * 0.33 * m.s + m.p) + t * 5 * m.s;
+          m.el.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px)`; m.el.style.opacity = (0.3 * (0.5 + 0.5 * Math.sin(t * 1.6 * m.s + m.p))).toFixed(3);
+        });
+        MOTE_NEAR.forEach(m => {
+          const x = m.x + 30 * Math.sin(t * 0.25 * m.s + m.p), y = m.y + 24 * Math.cos(t * 0.2 * m.s + m.p) - t * 6;
+          m.el.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px)`; m.el.style.opacity = (0.16 + 0.1 * Math.sin(t * 0.9 + m.p)).toFixed(3);
+        });
+
+        // ---- blanket glow on the bed and wall
+        el["wall-glow"].style.opacity = (glow * (0.25 + 0.6 * lift)).toFixed(3);
+        el["bed-blue"].style.opacity = (glow * 0.75).toFixed(3);
+        el["bedf-blue"].style.opacity = (glow * 0.6).toFixed(3);
+        el["bed-warm"].style.opacity = (0.25 + 0.6 * door).toFixed(3);
+
+        // ---- kid body
+        const hr = headR(t), br = 0.34 * headR(t - 0.12);
+        const breath = 0.011 * Math.sin(t * 2.4) + 0.03 * K(t, [[3.62, 0], [3.9, 1, "out"], [4.3, 1], [4.6, 0, "io"]]);
+        const trem = K(t, TREM), tx = trem * 3.2 * Math.sin(t * 2 * Math.PI * 11);
+        const jolt = bump(t, 1.28, 0.07, 3.4, 7) + bump(t, 9.33, 0.06, 3.4, 7) + bump(t, 11.15, 0.07, 3.6, 7);
+        el["kid"].style.transform = `translate(${KX}px, ${KY}px) scale(${S})`;
+        el["kid"].style.display = t > 13.8 ? "none" : "";          // fully under the blanket by then
+        el["torso"].style.transform = `rotate(${br.toFixed(3)}deg)`;
+        el["body-w"].style.transform = `scale(${(1 - breath * 0.3).toFixed(4)}, ${(1 + breath).toFixed(4)})`;
+        const hy = K(t, HEAD_Y) - breath * 430 + 4 * Math.sin(t * 2.4 - 0.5);
+        el["head-w"].style.transform = `translate(${tx.toFixed(2)}px, ${hy.toFixed(2)}px) rotate(${(hr - br).toFixed(3)}deg) scale(${(1 - jolt * 0.6).toFixed(4)}, ${(1 + jolt).toFixed(4)})`;
+        const curl = 2 * Math.sin(t * 2.2) + bump(t, 1.28, 22, 3.2, 3.2) + bump(t, 2.0, -14, 3.2, 3.5) + bump(t, 3.8, 9, 2.8, 3) + bump(t, 7.8, 5, 3, 4) + bump(t, 9.34, 20, 3.2, 3.2) + bump(t, 11.15, 24, 3.4, 3) + bump(t, 12.6, -10, 3, 3.5);
+        el["curl"].style.transform = `rotate(${curl.toFixed(2)}deg)`;
+        const ap = K(t, ARM_P), au = clamp(ap / 130, 0, 1);       // the shoulder shrugs up with the stretch
+        el["arm-plain"].style.transform = `translate(${(-46 * au).toFixed(1)}px, ${(-52 * au).toFixed(1)}px) rotate(${(ap + bump(t, 3.96, 7, 4, 5)).toFixed(2)}deg)`;
+        const af = K(t, ARM_F) + bump(t, 11.94, 5, 4, 6) + trem * 1.2 * Math.sin(t * 70);
+        el["arm-phone"].style.transform = `rotate(${af.toFixed(2)}deg)`;
+        el["arm-phone"].style.display = inR(t, 11.74, 13.66) ? "" : "none";
+        el["phone-glow"].style.opacity = (phone * (0.82 + 0.18 * vnoise(t * 13))).toFixed(3);
+
+        // ---- light on the kid
+        const face = Math.max(glow * 0.62 * (1 - lift), phone * (0.9 + 0.1 * vnoise(t * 13)));
+        el["hl-under"].style.opacity = clamp(face, 0, 1).toFixed(3);
+        el["bl-under"].style.opacity = clamp(face * 0.9, 0, 1).toFixed(3);
+        const lit = clamp(face * 0.45 + phone * 0.25, 0, 1);
+        el["nightM"].setAttribute("values", `${lerp(0.6, 0.86, lit).toFixed(3)} 0 0 0 0  0 ${lerp(0.66, 0.93, lit).toFixed(3)} 0 0 0  0 0 ${lerp(0.92, 1.0, lit).toFixed(3)} 0 0  0 0 0 1 0`);
+        const rimW = 0.22 + 0.62 * door, rimC = 0.3;
+        el["h-rr"].style.opacity = rimW.toFixed(3); el["b-rr"].style.opacity = rimW.toFixed(3);
+        el["h-rl"].style.opacity = rimC; el["b-rl"].style.opacity = rimC;
+
+        // ---- face
+        const blink = tb => { const u = (t - tb) * FPS; return u < 0 || u > 4 ? 1 : [0.5, 0.05, 0.05, 0.55, 1][Math.floor(u)]; };
+        const bl = blink(0.62) * blink(10.2);
+        const oBase = K(t, EYE_O);
+        const oL = (t < 7.76 ? oBase : K(t, EYE_OL)) * bl, oR = (t < 9.26 ? oBase : K(t, EYE_OR)) * bl;
+        const jit = K(t, JIT), shim = K(t, SHIM);
+        const gx = K(t, GX) + jit * Math.sin(t * 71), gy = K(t, GY) + jit * Math.cos(t * 83), isc = K(t, IRIS);
+        drawEye(EYES[0], oL, SQZ(t), gx, gy, isc, shim, t);
+        drawEye(EYES[1], oR, SQZ(t), gx, gy, isc, shim, t);
+        const by = K(t, BR_Y), ba = K(t, BR_A), byl = K(t, BR_YL);
+        drawBrow(el["brL"], 478, 640, 1, ba, by + byl);
+        drawBrow(el["brR"], 776, 640, -1, ba, by);
+        drawMouth(mouthAt(t), t, trem);
+        const blu = K(t, BLUSH); el["blushL"].setAttribute("opacity", (blu * 0.55).toFixed(3)); el["blushR"].setAttribute("opacity", (blu * 0.55).toFixed(3));
+        // sweat: two slow drops, then a little burst on the panic
+        const drop = (e, t0, dur, x, y, dy, sc) => {
+          const u = (t - t0) / dur;
+          if (u < 0 || u > 1) { e.style.display = "none"; return; }
+          e.style.display = ""; e.setAttribute("opacity", (u < 0.12 ? u / 0.12 : u > 0.8 ? (1 - u) / 0.2 : 1).toFixed(3));
+          e.setAttribute("transform", `translate(${x} ${(y + dy * u * u).toFixed(1)}) scale(${(sc * Math.min(1, u * 8)).toFixed(3)})`);
+        };
+        drop(el["sw1"], 8.3, 1.3, 872, 640, 110, 1.15);
+        drop(el["sw2"], 9.7, 1.3, 392, 640, 100, 1.05);
+        [[el["sw3"], -70, 0.0], [el["sw4"], -20, 0.06], [el["sw5"], 35, 0.03]].forEach(([e, ang, dl]) => {
+          const u = (t - 11.14 - dl) / 0.55;
+          if (u < 0 || u > 1) { e.style.display = "none"; return; }
+          const a = ((ang - 90) * Math.PI) / 180, r = 330 + 150 * (1 - (1 - u) * (1 - u));
+          e.style.display = ""; e.setAttribute("opacity", (1 - u * u).toFixed(3));
+          e.setAttribute("transform", `translate(${(627 + Math.cos(a) * r).toFixed(1)} ${(660 + Math.sin(a) * r).toFixed(1)}) rotate(${ang}) scale(1.5)`);
+        });
+
+        // ---- blanket
+        const wob = bump(t, 1.82, 7, 4.2, 4.5) + bump(t, 3.92, 4, 4, 5) + bump(t, 4.76, 5, 4, 5) + bump(t, 9.34, 6, 4.2, 4.5) + bump(t, 11.9, 5, 4.2, 5) + bump(t, 13.74, 12, 3.6, 3.2) + (lift > 0.5 ? 1.6 * Math.sin(t * 2 * Math.PI * 9) : 0);
+        const tent = K(t, [[0, 1], [1.8, 1], [1.95, 0.25, "out"], [8.5, 0.25], [9.0, 0.6, "io"], [11.8, 0.6], [11.95, 0.2, "out"]]);
+        const topY = 936 - bump(t, 13.74, 30, 3.4, 4.5) + 3 * Math.sin(t * 5.2);
+        const hem = x => {
+          const rest = 1358 - 8 * tent * Math.exp(-Math.pow((x - 528) / 110, 2)) + 3 * Math.sin(x / 58 + 1.3) + wob * Math.sin(x / 46 - t * 13);
+          if (lift <= 0) return rest;
+          const u = Math.abs(x - 528) / 240, dome = u < 1 ? Math.pow(1 - Math.pow(u, 2.5), 0.62) : 0;   // rounded mound, edge to edge
+          return rest - (rest - topY) * dome * lift + wob * 0.5 * Math.sin(x / 40 - t * 12) * dome;
+        };
+        const x0 = XL(1356), x1 = XR(1356), pts = [];
+        const N = 44;
+        for (let i = 0; i <= N; i++) { const x = lerp(x0, x1, i / N); pts.push([x, hem(x)]); }
+        const hemD = smooth(pts);
+        const full = `${hemD} L${XR(FOOT).toFixed(1)} ${FOOT} L${XL(FOOT).toFixed(1)} ${FOOT} Z`;
+        el["bl-fill"].setAttribute("d", full); el["cB-p"].setAttribute("d", full); el["bl-line"].setAttribute("d", full);
+        el["bl-trim"].setAttribute("d", smooth(pts.map(p => [p[0], p[1] + 15])));
+        el["bl-leak"].setAttribute("d", smooth(pts.filter(p => Math.abs(p[0] - 528) < 150).map(p => [p[0], p[1] + 5])));
+        el["bl-leak"].setAttribute("opacity", clamp(glow * 0.9 * (1 - lift), 0, 1).toFixed(3));
+        const B = (u, v) => { const yr = lerp(1356, FOOT, v), x = lerp(XL(yr), XR(yr), u), yh = hem(x); return [x, lerp(yh, FOOT, v)]; };
+        BSTARS.forEach(s => { const p = B(s.u, s.v); s.el.setAttribute("transform", `translate(${p[0].toFixed(1)} ${p[1].toFixed(1)}) rotate(${s.a.toFixed(0)})`); });
+        BFOLDS.forEach(({ el: e, f }) => { const a = B(f[0], f[1]), b = B(f[2], f[3]), m = B((f[0] + f[2]) / 2 + 0.03, (f[1] + f[3]) / 2); e.setAttribute("d", `M${a[0].toFixed(1)} ${a[1].toFixed(1)} Q${m[0].toFixed(1)} ${m[1].toFixed(1)} ${b[0].toFixed(1)} ${b[1].toFixed(1)}`); });
+        A(el["g-bl"], { cx: lerp(528, 536, lift).toFixed(1), cy: lerp(1420, 1240, lift).toFixed(1), r: (lerp(230, 350, lift) * (0.94 + 0.06 * flick)).toFixed(1) });
+        el["bl-glow"].setAttribute("opacity", clamp(glow * lerp(0.95, 1, lift), 0, 1).toFixed(3));
+        el["bl-warm"].setAttribute("opacity", (0.3 + 0.7 * door).toFixed(3));
+        // the curl pops out of the lump
+        const cp = K(t, [[14.3, 0], [14.42, 1, "back"]]);
+        el["curl-pop"].style.display = cp > 0 ? "" : "none";
+        el["curl-pop"].style.transform = `translate(${(528 - 253 + 6).toFixed(1)}px, ${(hem(528) - 66 + 6).toFixed(1)}px) scale(${(0.86 * cp).toFixed(3)}) rotate(${(bump(t, 14.4, 26, 3.2, 3.2) + 3 * Math.sin(t * 9)).toFixed(2)}deg)`;
+
+        // ---- zzz
+        ZS.forEach(({ g, z: [t0, x, y, sc] }) => {
+          const u = (t - t0) / 1.25;
+          if (u < 0 || u > 1) { g.style.display = "none"; return; }
+          g.style.display = ""; g.setAttribute("opacity", (u < 0.15 ? u / 0.15 : u > 0.7 ? (1 - u) / 0.3 : 1).toFixed(3));
+          g.setAttribute("transform", `translate(${(x + 46 * u + 9 * Math.sin(u * 9)).toFixed(1)} ${(y - 96 * u).toFixed(1)}) rotate(${(-10 + 14 * Math.sin(u * 7)).toFixed(1)}) scale(${(sc * (0.5 + 0.9 * Math.min(1, u * 3))).toFixed(3)})`);
+        });
+
+        // ---- impact on the panic: flash + speed lines (no shake)
+        el["flash"].style.opacity = K(t, [[11.1, 0], [11.13, 0.82, "out"], [11.2, 0.4, "lin"], [11.32, 0, "out"]]).toFixed(3);
+        const so = K(t, [[11.1, 0], [11.14, 0.75, "out"], [11.4, 0.5, "lin"], [11.62, 0, "io"]]);
+        el["speed"].style.opacity = so.toFixed(3);
+        SPD.forEach((p, i) => p.setAttribute("opacity", (0.45 + 0.55 * hash(i + Math.floor(t * 15))).toFixed(2)));
+        el["vig"].style.opacity = (1 - 0.35 * clamp(glow, 0, 1)).toFixed(3);
+
+        // ---- hook line: words pop in, "Mummy" hops when she speaks
+        HOOK.forEach((w, i) => {
+          const u = clamp((t - 0.12 - i * 0.07) / 0.3, 0, 1), s = u <= 0 ? 0 : EASE.back(u);
+          const hop = i === 2 ? bump(t, 1.2, 12, 3, 5) + bump(t, 8.03, 10, 3, 5) : 0;
+          w.style.transform = `translateY(${(14 * (1 - s) - Math.abs(hop)).toFixed(1)}px) scale(${(0.6 + 0.4 * s).toFixed(3)}) rotate(${(i === 2 ? hop * 0.4 : (1 - s) * (i % 2 ? 6 : -6)).toFixed(2)}deg)`;
+          w.style.opacity = clamp(u * 3, 0, 1).toFixed(3);
+        });
+      }
+
+      // GSAP drives render() through a getter/setter, so every seek redraws the frame from time alone
+      const clock = { _t: 0, t(v) { if (arguments.length) { this._t = v; render(v); } return this._t; } };
+      const tl = gsap.timeline({ paused: true });
+      tl.to(clock, { t: DUR, duration: DUR, ease: "none" }, 0);
+      render(0);
+      window.__timelines["scene"] = tl;
+    })();
+  </script>
+</template>

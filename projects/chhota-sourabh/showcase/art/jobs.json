@@ -1,0 +1,51 @@
+{
+ "defaults": {
+  "refs": [
+   "projects/chhota-sourabh/cute-face/frames/CF-2.png"
+  ]
+ },
+ "jobs": [
+  {
+   "id": "bedroom-night",
+   "aspect": "9:16",
+   "transparent": false,
+   "prompt": "Flat chibi style exactly like the attached cute boy picture: very simple flat colours, thick even dark-brown outlines, no gradients, no text anywhere. An EMPTY child's bedroom in an Indian home at NIGHT, NO people. Lights off: cool deep blue night palette, moonlight through a small window on the left with simple curtains, a few glow-in-the-dark star stickers on the wall. On the RIGHT wall a door that is slightly open, a warm yellow strip of light coming through the gap onto the floor. In the lower middle a small wooden bed seen from the front, headboard against the back wall, a pillow, the bed EMPTY with the blanket pulled back flat. Calm empty wall in the top third. Straight-on view.",
+   "out": "projects/chhota-sourabh/showcase/art/bedroom-night.png"
+  },
+  {
+   "id": "blanket-front",
+   "aspect": "16:9",
+   "transparent": true,
+   "prompt": "Flat chibi style exactly like the attached cute boy picture: very simple flat colours, thick even dark-brown outlines, no gradients, no text anywhere. ONLY a child's blanket seen from the front, as a foreground layer: a soft quilted blanket in light blue with small yellow stars, draped over a small bed and falling over the front edge, its top edge a soft wavy line (as if covering a child up to the chest). In NIGHT colours (cool blue light). Nothing else, fully transparent background.",
+   "out": "projects/chhota-sourabh/showcase/art/blanket-front.png"
+  },
+  {
+   "id": "kid-head-blank",
+   "aspect": "1:1",
+   "transparent": true,
+   "prompt": "Flat chibi style exactly like the attached cute boy picture: very simple flat colours, thick even dark-brown outlines, no gradients, no text anywhere. ONLY the HEAD of the attached cute boy CHHOTA SOURABH (same soft messy black hair with the little curl on top and one strand falling between the eyes, same chubby round face, warm brown skin, rosy blush, same navy t-shirt with mustard collar and cuffs) seen from the front, BUT with a BLANK FACE: NO eyes, NO eyebrows, NO mouth, keep only a tiny button nose and the rosy blush on the cheeks, ears visible, the hair exactly as designed with the curl on top. Flat front lighting (normal colours, not night). Fully transparent background, nothing else.",
+   "out": "projects/chhota-sourabh/showcase/art/kid-head-blank.png"
+  },
+  {
+   "id": "kid-body-sit",
+   "aspect": "1:1",
+   "transparent": true,
+   "prompt": "Flat chibi style exactly like the attached cute boy picture: very simple flat colours, thick even dark-brown outlines, no gradients, no text anywhere. ONLY the BODY of the attached cute boy CHHOTA SOURABH (same soft messy black hair with the little curl on top and one strand falling between the eyes, same chubby round face, warm brown skin, rosy blush, same navy t-shirt with mustard collar and cuffs) WITHOUT the head and WITHOUT arms: just the neck stub, the navy t-shirt torso with mustard collar, sitting upright, seen from the front, cut off at the waist (the bottom edge straight, it will hide behind a blanket). The sleeves present but empty openings where the arms attach. Flat front lighting (normal colours). Fully transparent background, nothing else.",
+   "out": "projects/chhota-sourabh/showcase/art/kid-body-sit.png"
+  },
+  {
+   "id": "kid-arm-phone",
+   "aspect": "1:1",
+   "transparent": true,
+   "prompt": "Flat chibi style exactly like the attached cute boy picture: very simple flat colours, thick even dark-brown outlines, no gradients, no text anywhere. ONLY one small chubby child's ARM in a navy short sleeve with mustard cuff, warm brown skin, the hand holding a smartphone with a bright plain white-blue glowing screen facing the viewer. The arm hangs from the shoulder at the top of the picture, bent at the elbow. Fully transparent background, nothing else.",
+   "out": "projects/chhota-sourabh/showcase/art/kid-arm-phone.png"
+  },
+  {
+   "id": "kid-arm-plain",
+   "aspect": "1:1",
+   "transparent": true,
+   "prompt": "Flat chibi style exactly like the attached cute boy picture: very simple flat colours, thick even dark-brown outlines, no gradients, no text anywhere. ONLY one small chubby child's ARM in a navy short sleeve with mustard cuff, warm brown skin, an open small hand, hanging relaxed straight down from the shoulder at the top of the picture. Fully transparent background, nothing else.",
+   "out": "projects/chhota-sourabh/showcase/art/kid-arm-plain.png"
+  }
+ ]
+}
