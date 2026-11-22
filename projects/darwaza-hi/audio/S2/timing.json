@@ -1,0 +1,543 @@
+{
+ "scene": "Darwaza S2 (two calls, two bells)",
+ "clock": "reel seconds (the Hook starts at 0)",
+ "file_starts_at": 40.91,
+ "file_ends_at": 73.28,
+ "file_length": 32.37,
+ "scene_picture_length": 32.37,
+ "sample_rate": 48000,
+ "master_gain_db": 8.2,
+ "files": {
+  "A": "S2-mix.wav"
+ },
+ "join_in": "Scene 1 S1-mix.wav up to reel 40.78, its tail S1-tail.wav to 40.91, then this file (which starts on that tail)",
+ "tail_for_join": {
+  "A": "S2-tail.wav",
+  "starts_at": 72.78,
+  "note": "the scene running on 4 s past its end (the room, the thin lane, the last high note dying); crossfade S3 in over it"
+ },
+ "music": {
+  "A": {
+   "title": "Midvinter",
+   "artist": "Scott Buckley",
+   "licence": "CC BY 4.0",
+   "url": "https://www.scottbuckley.com.au/library/midvinter/",
+   "stem": "stems/music.wav (swap this stem only if candidate B is picked)",
+   "pieces": [
+    {
+     "what": "rung one: the theme carries on from Scene 1, its low notes filtered (lighter)",
+     "track": [
+      36.46,
+      50.42
+     ],
+     "at": 40.91
+    },
+    {
+     "what": "the hug's HOLD: one warm held chord",
+     "track": [
+      250.86,
+      254.6
+     ],
+     "at": 52.82
+    },
+    {
+     "what": "rung two: the sparse outro, slower, the last notes low",
+     "track": [
+      245.6,
+      250.55
+     ],
+     "at": 54.62
+    },
+    {
+     "what": "under her lie: one soft chord fading under his Achha; anything left stops dead with the call",
+     "track": [
+      255.2,
+      259.3
+     ],
+     "at": 61.48
+    },
+    {
+     "what": "the unopened box: one high note that rings out and ends",
+     "track": [
+      259.35,
+      268.0
+     ],
+     "at": 71.83
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "id": "S2-l1",
+   "speaker": "BETA",
+   "voice": "phone (filtered)",
+   "text": "Mummy! Aaj pehli salary aayi hai!",
+   "file": "takes/take-c.mp3",
+   "take_cut": [
+    0.0,
+    2.547
+   ],
+   "tempo": 1.0,
+   "placed_at": 41.03,
+   "start": 41.06,
+   "end": 43.48,
+   "words": [
+    {
+     "w": "Mummy!",
+     "s": 41.06,
+     "e": 41.57
+    },
+    {
+     "w": "Aaj",
+     "s": 41.78,
+     "e": 42.19
+    },
+    {
+     "w": "pehli",
+     "s": 42.19,
+     "e": 42.64
+    },
+    {
+     "w": "salary",
+     "s": 42.64,
+     "e": 43.01
+    },
+    {
+     "w": "aayi",
+     "s": 43.01,
+     "e": 43.21
+    },
+    {
+     "w": "hai!",
+     "s": 43.21,
+     "e": 43.48
+    }
+   ]
+  },
+  {
+   "id": "S2-l2",
+   "speaker": "MUMMY",
+   "voice": "close",
+   "text": "(laughs softly) Ghanti baji toh laga... tum aa gaye.",
+   "file": "takes/take-a.mp3",
+   "take_cut": [
+    2.714,
+    7.008
+   ],
+   "tempo": 1.06,
+   "placed_at": 44.89,
+   "start": 44.89,
+   "end": 48.88,
+   "words": [
+    {
+     "w": "(laughs)",
+     "s": 44.89,
+     "e": 46.25
+    },
+    {
+     "w": "Ghanti",
+     "s": 46.3,
+     "e": 46.78
+    },
+    {
+     "w": "baji",
+     "s": 46.78,
+     "e": 47.1
+    },
+    {
+     "w": "toh",
+     "s": 47.1,
+     "e": 47.29
+    },
+    {
+     "w": "laga...",
+     "s": 47.29,
+     "e": 47.87
+    },
+    {
+     "w": "tum",
+     "s": 48.09,
+     "e": 48.5
+    },
+    {
+     "w": "aa",
+     "s": 48.5,
+     "e": 48.6
+    },
+    {
+     "w": "gaye.",
+     "s": 48.6,
+     "e": 48.88
+    }
+   ]
+  },
+  {
+   "id": "S2-l3",
+   "speaker": "BETA",
+   "voice": "phone (filtered)",
+   "text": "(laughs) Main nahi hoon, Mummy! Parcel hai, maine bheja hai.",
+   "file": "takes/take-a.mp3",
+   "take_cut": [
+    7.008,
+    11.59
+   ],
+   "tempo": 1.08,
+   "placed_at": 48.41,
+   "start": 48.53,
+   "end": 52.57,
+   "words": [
+    {
+     "w": "(laughs)",
+     "s": 48.53,
+     "e": 49.15
+    },
+    {
+     "w": "Main",
+     "s": 49.2,
+     "e": 49.76
+    },
+    {
+     "w": "nahi",
+     "s": 49.76,
+     "e": 50.01
+    },
+    {
+     "w": "hoon,",
+     "s": 50.01,
+     "e": 50.14
+    },
+    {
+     "w": "Mummy!",
+     "s": 50.14,
+     "e": 50.48
+    },
+    {
+     "w": "Parcel",
+     "s": 50.83,
+     "e": 51.35
+    },
+    {
+     "w": "hai,",
+     "s": 51.35,
+     "e": 51.57
+    },
+    {
+     "w": "maine",
+     "s": 51.74,
+     "e": 52.13
+    },
+    {
+     "w": "bheja",
+     "s": 52.13,
+     "e": 52.42
+    },
+    {
+     "w": "hai.",
+     "s": 52.42,
+     "e": 52.57
+    }
+   ]
+  },
+  {
+   "id": "S2-l4",
+   "speaker": "BETA",
+   "voice": "phone (filtered)",
+   "text": "Mummy, two minutes mein meeting hai. Awaaz bhaari lag rahi hai... tabiyat theek hai?",
+   "file": "takes/take-b.mp3",
+   "take_cut": [
+    13.151,
+    17.789
+   ],
+   "tempo": 1.1,
+   "placed_at": 55.56,
+   "start": 55.87,
+   "end": 59.68,
+   "words": [
+    {
+     "w": "Mummy,",
+     "s": 55.87,
+     "e": 56.3
+    },
+    {
+     "w": "two",
+     "s": 56.39,
+     "e": 56.6
+    },
+    {
+     "w": "minutes",
+     "s": 56.6,
+     "e": 56.84
+    },
+    {
+     "w": "mein",
+     "s": 56.84,
+     "e": 56.93
+    },
+    {
+     "w": "meeting",
+     "s": 56.93,
+     "e": 57.21
+    },
+    {
+     "w": "hai.",
+     "s": 57.21,
+     "e": 57.31
+    },
+    {
+     "w": "Awaaz",
+     "s": 57.56,
+     "e": 58.03
+    },
+    {
+     "w": "bhaari",
+     "s": 58.03,
+     "e": 58.34
+    },
+    {
+     "w": "lag",
+     "s": 58.34,
+     "e": 58.48
+    },
+    {
+     "w": "rahi",
+     "s": 58.48,
+     "e": 58.67
+    },
+    {
+     "w": "hai...",
+     "s": 58.67,
+     "e": 58.78
+    },
+    {
+     "w": "tabiyat",
+     "s": 59.09,
+     "e": 59.38
+    },
+    {
+     "w": "theek",
+     "s": 59.38,
+     "e": 59.59
+    },
+    {
+     "w": "hai?",
+     "s": 59.59,
+     "e": 59.68
+    }
+   ]
+  },
+  {
+   "id": "S2-l5",
+   "speaker": "MUMMY",
+   "voice": "close",
+   "text": "Bilkul theek hoon, beta. Abhi so ke uthi thi.",
+   "file": "takes/take-c.mp3",
+   "take_cut": [
+    16.707,
+    20.5
+   ],
+   "tempo": 1.0,
+   "placed_at": 61.68,
+   "start": 61.93,
+   "end": 65.38,
+   "words": [
+    {
+     "w": "Bilkul",
+     "s": 61.93,
+     "e": 62.58
+    },
+    {
+     "w": "theek",
+     "s": 62.58,
+     "e": 62.93
+    },
+    {
+     "w": "hoon,",
+     "s": 62.93,
+     "e": 63.06
+    },
+    {
+     "w": "beta.",
+     "s": 63.06,
+     "e": 63.44
+    },
+    {
+     "w": "Abhi",
+     "s": 63.94,
+     "e": 64.27
+    },
+    {
+     "w": "so",
+     "s": 64.27,
+     "e": 64.59
+    },
+    {
+     "w": "ke",
+     "s": 64.59,
+     "e": 64.78
+    },
+    {
+     "w": "uthi",
+     "s": 64.78,
+     "e": 65.13
+    },
+    {
+     "w": "thi.",
+     "s": 65.13,
+     "e": 65.38
+    }
+   ]
+  },
+  {
+   "id": "S2-l6",
+   "speaker": "BETA",
+   "voice": "phone (filtered)",
+   "text": "Achha. Main call back karta hoon.",
+   "file": "takes/take-b.mp3",
+   "take_cut": [
+    21.28,
+    23.334
+   ],
+   "tempo": 1.05,
+   "placed_at": 65.4,
+   "start": 65.56,
+   "end": 67.23,
+   "words": [
+    {
+     "w": "Achha.",
+     "s": 65.56,
+     "e": 66.01
+    },
+    {
+     "w": "Main",
+     "s": 66.21,
+     "e": 66.58
+    },
+    {
+     "w": "call",
+     "s": 66.58,
+     "e": 66.76
+    },
+    {
+     "w": "back",
+     "s": 66.76,
+     "e": 66.91
+    },
+    {
+     "w": "karta",
+     "s": 66.91,
+     "e": 67.12
+    },
+    {
+     "w": "hoon.",
+     "s": 67.12,
+     "e": 67.23
+    }
+   ]
+  }
+ ],
+ "her_laugh": {
+  "file": "../S1/takes/take-c.mp3",
+  "take_cut": [
+   21.46,
+   22.43
+  ],
+  "at": 42.31,
+  "gain_db": -9
+ },
+ "beats": {
+  "dissolve": [
+   40.91,
+   41.71
+  ],
+  "her_laugh": 42.31,
+  "plate": 43.01,
+  "bell3": 43.91,
+  "cut_s2_02": 43.91,
+  "dong3": 44.41,
+  "cut_s2_03": 44.49,
+  "chair": 44.59,
+  "cut_s2_04": 51.07,
+  "door_open": 51.02,
+  "scooter": 51.37,
+  "box_take": 51.97,
+  "hug": 52.77,
+  "hold_hug": [
+   52.77,
+   53.77
+  ],
+  "cut_s2_05": 54.07,
+  "dissolve2": [
+   54.07,
+   54.87
+  ],
+  "cooker": 54.17,
+  "ring": 54.42,
+  "cough": 55.07,
+  "answer": 55.62,
+  "cut_s2_06": 56.47,
+  "cut_s2_07": 60.03,
+  "therm": 60.63,
+  "hold_therm": [
+   60.63,
+   61.63
+  ],
+  "cut_s2_08": 61.83,
+  "call_drop": 67.38,
+  "hold_phone": [
+   67.58,
+   68.88
+  ],
+  "crow": 68.13,
+  "bell4": 68.88,
+  "dong4": 69.38,
+  "cut_s2_09": 69.68,
+  "door_open2": 69.66,
+  "dog": 70.38,
+  "box_lift": 70.88,
+  "box_set": 71.78,
+  "hold_box": [
+   71.78,
+   73.28
+  ],
+  "end": 73.28
+ },
+ "cuts_planned_from_audio": {
+  "S2-01": [
+   40.91,
+   43.91
+  ],
+  "S2-02": [
+   43.91,
+   44.49
+  ],
+  "S2-03": [
+   44.49,
+   51.07
+  ],
+  "S2-04": [
+   51.07,
+   54.07
+  ],
+  "S2-05": [
+   54.07,
+   56.47
+  ],
+  "S2-06": [
+   56.47,
+   60.03
+  ],
+  "S2-07": [
+   60.03,
+   61.83
+  ],
+  "S2-08": [
+   61.83,
+   69.68
+  ],
+  "S2-09": [
+   69.68,
+   73.28
+  ]
+ }
+}

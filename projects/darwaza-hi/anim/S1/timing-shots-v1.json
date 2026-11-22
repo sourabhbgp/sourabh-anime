@@ -1,0 +1,159 @@
+{
+ "scene": "Darwaza S1",
+ "clock": "reel seconds",
+ "fps": 30,
+ "audio": "A",
+ "join_dissolve": 0.4,
+ "time_dissolve": [
+  6.0,
+  6.8
+ ],
+ "shots": [
+  {
+   "id": "H-04",
+   "plates": [
+    "H-04"
+   ],
+   "start": 5.5,
+   "end": 6.0,
+   "length": 0.5,
+   "fades": [],
+   "note": "The Hook's floor frame, locked; the young voice 'Haan...' starts over it at 5.50."
+  },
+  {
+   "id": "S1-01",
+   "plates": [
+    "S1-01"
+   ],
+   "start": 6.0,
+   "end": 8.478,
+   "length": 2.478,
+   "fades": [],
+   "note": "0.8 s time dissolve from H-04 (6.0 to 6.8), the door in the same place; push 1.00 to 1.04."
+  },
+  {
+   "id": "S1-02",
+   "plates": [
+    "S1-02a",
+    "S1-02b"
+   ],
+   "start": 8.478,
+   "end": 17.72,
+   "length": 9.242,
+   "fades": [
+    {
+     "frm": "S1-02a",
+     "to": "S1-02b",
+     "start": 11.3,
+     "frames": 14
+    }
+   ],
+   "note": "a under 'Wahan ki thand alag hoti hai, beta' (pats 9.23, 10.51); fold 11.07; a to b 11.30 to 11.77 (14 fr), b in on the lift 11.74, holds under his line. Push 1.00 to 1.06."
+  },
+  {
+   "id": "S1-03",
+   "plates": [
+    "S1-03a",
+    "S1-03b"
+   ],
+   "start": 17.72,
+   "end": 22.396,
+   "length": 4.676,
+   "fades": [
+    {
+     "frm": "S1-03a",
+     "to": "S1-03b",
+     "start": 20.726,
+     "frames": 12
+    }
+   ],
+   "note": "'Yahin rehne do. Aake pehnunga.' 18.04 to 19.73; her hurt holds 19.73 to 20.73; a to b (the small smile) 20.73 to 21.13 (12 fr), the horn 20.78. Push 1.00 to 1.04 toward her (konte box)."
+  },
+  {
+   "id": "S1-04",
+   "plates": [
+    "S1-04"
+   ],
+   "start": 22.396,
+   "end": 27.246,
+   "length": 4.85,
+   "fades": [],
+   "note": "Close-up at the door: 'Jao, beta. Khoob bada banna. Meri chinta mat karna.' 22.95 to 26.87. Push 1.00 to 1.02 (konte box)."
+  },
+  {
+   "id": "S1-05",
+   "plates": [
+    "S1-05"
+   ],
+   "start": 27.246,
+   "end": 29.046,
+   "length": 1.8,
+   "fades": [],
+   "note": "He touches her feet (bend 27.13), her hand on his head. 1.80 s. Push 1.00 to 1.04."
+  },
+  {
+   "id": "S1-06",
+   "plates": [
+    "S1-06a",
+    "S1-06b"
+   ],
+   "start": 29.046,
+   "end": 32.491,
+   "length": 3.445,
+   "fades": [
+    {
+     "frm": "S1-06a",
+     "to": "S1-06b",
+     "start": 29.65,
+     "frames": 12
+    }
+   ],
+   "note": "'Bas two-three saal, Mummy. Phir wapas aa jaunga.' 29.35 to 32.15; her hand leaves his head 29.65 to 30.05 (12 fr). Push 1.00 to 1.04 (konte box)."
+  },
+  {
+   "id": "S1-07",
+   "plates": [
+    "S1-07a",
+    "S1-07b",
+    "S1-07c"
+   ],
+   "start": 32.491,
+   "end": 39.01,
+   "length": 6.519,
+   "fades": [
+    {
+     "frm": "S1-07a",
+     "to": "S1-07b",
+     "start": 34.25,
+     "frames": 12
+    },
+    {
+     "frm": "S1-07b",
+     "to": "S1-07c",
+     "start": 36.6,
+     "frames": 12
+    }
+   ],
+   "note": "From the lane, on the crop [18,26,64,64] with a slow drift. 'Mudna nahi!' 33.63; a to b (grin, hand back over his shoulder) 34.25 to 34.65; b to c (he has got in) 36.60 to 37.00, before the car door 37.01. THE ONE MOVE: pull back 37.31 to 39.11, scale 1.56 to 1.00 (log-eased), she small in the door."
+  },
+  {
+   "id": "S1-08",
+   "plates": [
+    "S1-08a",
+    "S1-08b"
+   ],
+   "start": 39.01,
+   "end": 40.91,
+   "length": 1.9,
+   "fades": [
+    {
+     "frm": "S1-08a",
+     "to": "S1-08b",
+     "start": 39.277,
+     "frames": 10
+    }
+   ],
+   "note": "Inside, the master: the door shuts, b fully in on the door sound 39.61 (10 fr); holds 1.3 s to 40.91. Push 1.00 to 1.02, easing to a stop at the end."
+  }
+ ]
+}

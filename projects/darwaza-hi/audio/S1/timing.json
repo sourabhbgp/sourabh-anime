@@ -1,0 +1,500 @@
+{
+ "scene": "Darwaza S1 (packing and leaving)",
+ "clock": "reel seconds (the Hook starts at 0)",
+ "file_starts_at": 5.5,
+ "file_ends_at": 40.91,
+ "file_length": 35.41,
+ "scene_picture_length": 34.91,
+ "sample_rate": 48000,
+ "master_gain_db": 8.4,
+ "files": {
+  "A": "S1-mix.wav",
+  "B": "S1-mix-B.wav"
+ },
+ "join_in": "Hook H-mix.wav up to reel 5.50, then this file (it starts on the Hook's own muffled tail, H-tail-room.wav)",
+ "tail_for_join": {
+  "A": "S1-tail.wav",
+  "B": "S1-tail-B.wav",
+  "starts_at": 40.41,
+  "note": "the scene running on 4 s past its end (room, outside thin, the theme low); crossfade S2 in over it"
+ },
+ "music": {
+  "A": {
+   "title": "Midvinter",
+   "artist": "Scott Buckley",
+   "licence": "CC BY 4.0",
+   "url": "https://www.scottbuckley.com.au/library/midvinter/",
+   "first_note_at": 6.05,
+   "track_offset_at_file_end": 36.46
+  },
+  "B": {
+   "title": "The Long Way Home",
+   "artist": "Scott Buckley",
+   "licence": "CC BY 4.0",
+   "url": "https://www.scottbuckley.com.au/library/the-long-way-home/",
+   "first_note_at": 6.05,
+   "track_offset_at_file_end": 35.76
+  }
+ },
+ "lines": [
+  {
+   "id": "S1-l1a",
+   "speaker": "MUMMY",
+   "text": "Haan... ekdum naap ka bana hai.",
+   "file": "takes/take-a.mp3",
+   "take_cut": [
+    0.0,
+    2.74
+   ],
+   "tempo": 0.95,
+   "placed_at": 5.5,
+   "start": 5.5,
+   "end": 8.3,
+   "words": [
+    {
+     "w": "Haan...",
+     "s": 5.5,
+     "e": 6.11
+    },
+    {
+     "w": "ekdum",
+     "s": 6.26,
+     "e": 7.2
+    },
+    {
+     "w": "naap",
+     "s": 7.2,
+     "e": 7.66
+    },
+    {
+     "w": "ka",
+     "s": 7.66,
+     "e": 7.9
+    },
+    {
+     "w": "bana",
+     "s": 7.9,
+     "e": 8.17
+    },
+    {
+     "w": "hai.",
+     "s": 8.17,
+     "e": 8.3
+    }
+   ]
+  },
+  {
+   "id": "S1-l1b",
+   "speaker": "MUMMY",
+   "text": "Wahan ki thand alag hoti hai, beta.",
+   "file": "takes/take-a.mp3",
+   "take_cut": [
+    3.13,
+    5.36
+   ],
+   "tempo": 0.95,
+   "placed_at": 8.709,
+   "start": 8.78,
+   "end": 10.97,
+   "words": [
+    {
+     "w": "Wahan",
+     "s": 8.78,
+     "e": 9.33
+    },
+    {
+     "w": "ki",
+     "s": 9.33,
+     "e": 9.48
+    },
+    {
+     "w": "thand",
+     "s": 9.48,
+     "e": 9.86
+    },
+    {
+     "w": "alag",
+     "s": 9.86,
+     "e": 10.24
+    },
+    {
+     "w": "hoti",
+     "s": 10.24,
+     "e": 10.5
+    },
+    {
+     "w": "hai,",
+     "s": 10.5,
+     "e": 10.63
+    },
+    {
+     "w": "beta.",
+     "s": 10.63,
+     "e": 10.97
+    }
+   ]
+  },
+  {
+   "id": "S1-l2",
+   "speaker": "BETA",
+   "text": "(laughs) Mummy, wahan heater hai, jacket hai... itna bhaari sweater kaun pehnega?",
+   "file": "takes/take-a.mp3",
+   "take_cut": [
+    5.46,
+    11.31
+   ],
+   "tempo": 1.0,
+   "placed_at": 11.637,
+   "start": 11.69,
+   "end": 17.4,
+   "words": [
+    {
+     "w": "(laughs)",
+     "s": 11.69,
+     "e": 12.45
+    },
+    {
+     "w": "Mummy,",
+     "s": 12.5,
+     "e": 13.0
+    },
+    {
+     "w": "wahan",
+     "s": 13.28,
+     "e": 13.66
+    },
+    {
+     "w": "heater",
+     "s": 13.66,
+     "e": 14.08
+    },
+    {
+     "w": "hai,",
+     "s": 14.08,
+     "e": 14.38
+    },
+    {
+     "w": "jacket",
+     "s": 14.54,
+     "e": 15.06
+    },
+    {
+     "w": "hai...",
+     "s": 15.06,
+     "e": 15.28
+    },
+    {
+     "w": "itna",
+     "s": 15.72,
+     "e": 16.1
+    },
+    {
+     "w": "bhaari",
+     "s": 16.1,
+     "e": 16.36
+    },
+    {
+     "w": "sweater",
+     "s": 16.36,
+     "e": 16.7
+    },
+    {
+     "w": "kaun",
+     "s": 16.7,
+     "e": 16.96
+    },
+    {
+     "w": "pehnega?",
+     "s": 16.96,
+     "e": 17.4
+    }
+   ]
+  },
+  {
+   "id": "S1-l3",
+   "speaker": "BETA",
+   "text": "Yahin rehne do. Aake pehnunga.",
+   "file": "takes/take-a.mp3",
+   "take_cut": [
+    11.67,
+    13.42
+   ],
+   "tempo": 0.95,
+   "placed_at": 17.971,
+   "start": 18.04,
+   "end": 19.73,
+   "words": [
+    {
+     "w": "Yahin",
+     "s": 18.04,
+     "e": 18.47
+    },
+    {
+     "w": "rehne",
+     "s": 18.47,
+     "e": 18.7
+    },
+    {
+     "w": "do.",
+     "s": 18.7,
+     "e": 18.82
+    },
+    {
+     "w": "Aake",
+     "s": 18.98,
+     "e": 19.3
+    },
+    {
+     "w": "pehnunga.",
+     "s": 19.3,
+     "e": 19.73
+    }
+   ]
+  },
+  {
+   "id": "S1-l4",
+   "speaker": "MUMMY",
+   "text": "Jao, beta. Khoob bada banna. Meri chinta mat karna.",
+   "file": "takes/take-a.mp3",
+   "take_cut": [
+    13.7,
+    17.57
+   ],
+   "tempo": 0.95,
+   "placed_at": 22.881,
+   "start": 22.95,
+   "end": 26.87,
+   "words": [
+    {
+     "w": "Jao,",
+     "s": 22.95,
+     "e": 23.62
+    },
+    {
+     "w": "beta.",
+     "s": 23.62,
+     "e": 23.96
+    },
+    {
+     "w": "Khoob",
+     "s": 24.34,
+     "e": 24.69
+    },
+    {
+     "w": "bada",
+     "s": 24.69,
+     "e": 24.95
+    },
+    {
+     "w": "banna.",
+     "s": 24.95,
+     "e": 25.26
+    },
+    {
+     "w": "Meri",
+     "s": 25.45,
+     "e": 25.93
+    },
+    {
+     "w": "chinta",
+     "s": 25.93,
+     "e": 26.25
+    },
+    {
+     "w": "mat",
+     "s": 26.25,
+     "e": 26.45
+    },
+    {
+     "w": "karna.",
+     "s": 26.45,
+     "e": 26.87
+    }
+   ]
+  },
+  {
+   "id": "S1-l5",
+   "speaker": "BETA",
+   "text": "Bas two-three saal, Mummy. Phir wapas aa jaunga.",
+   "file": "takes/fix-f.mp3",
+   "take_cut": [
+    3.95,
+    6.9
+   ],
+   "tempo": 1.0,
+   "placed_at": 29.287,
+   "start": 29.35,
+   "end": 32.15,
+   "words": [
+    {
+     "w": "Bas",
+     "s": 29.35,
+     "e": 29.83
+    },
+    {
+     "w": "two-three",
+     "s": 29.83,
+     "e": 30.3
+    },
+    {
+     "w": "saal,",
+     "s": 30.3,
+     "e": 30.54
+    },
+    {
+     "w": "Mummy.",
+     "s": 30.54,
+     "e": 30.83
+    },
+    {
+     "w": "Phir",
+     "s": 31.03,
+     "e": 31.34
+    },
+    {
+     "w": "wapas",
+     "s": 31.34,
+     "e": 31.65
+    },
+    {
+     "w": "aa",
+     "s": 31.65,
+     "e": 31.74
+    },
+    {
+     "w": "jaunga.",
+     "s": 31.74,
+     "e": 32.15
+    }
+   ]
+  },
+  {
+   "id": "S1-l6",
+   "speaker": "MUMMY",
+   "text": "(laughs) Mudna nahi! Jaate waqt peeche nahi dekhte!",
+   "file": "takes/take-a.mp3",
+   "take_cut": [
+    20.84,
+    24.86
+   ],
+   "tempo": 1.0,
+   "placed_at": 32.654,
+   "start": 32.71,
+   "end": 36.59,
+   "words": [
+    {
+     "w": "(laughs)",
+     "s": 32.71,
+     "e": 33.58
+    },
+    {
+     "w": "Mudna",
+     "s": 33.63,
+     "e": 34.13
+    },
+    {
+     "w": "nahi!",
+     "s": 34.13,
+     "e": 34.49
+    },
+    {
+     "w": "Jaate",
+     "s": 34.87,
+     "e": 35.27
+    },
+    {
+     "w": "waqt",
+     "s": 35.27,
+     "e": 35.49
+    },
+    {
+     "w": "peeche",
+     "s": 35.49,
+     "e": 35.95
+    },
+    {
+     "w": "nahi",
+     "s": 35.95,
+     "e": 36.15
+    },
+    {
+     "w": "dekhte!",
+     "s": 36.15,
+     "e": 36.59
+    }
+   ]
+  }
+ ],
+ "beats": {
+  "dissolve": [
+   6.0,
+   6.8
+  ],
+  "cut_s1_02": 8.478,
+  "pat1": 9.225,
+  "pat2": 10.509,
+  "fold": 11.074,
+  "lift": 11.744,
+  "cut_s1_03": 17.72,
+  "chair": 17.78,
+  "hurt_hold": [
+   19.726,
+   20.726
+  ],
+  "horn": 20.776,
+  "zip": 21.396,
+  "door_open": 22.096,
+  "cut_s1_04": 22.396,
+  "clink1": 22.536,
+  "cut_s1_05": 27.246,
+  "bend": 27.126,
+  "clink2": 27.966,
+  "koel": 28.296,
+  "cut_s1_06": 29.046,
+  "cut_s1_07": 32.491,
+  "wheels": [
+   32.491,
+   35.391
+  ],
+  "car_door": 37.01,
+  "pull": 37.31,
+  "crow": 38.56,
+  "cut_s1_08": 39.01,
+  "door_shut": 39.61,
+  "end": 40.91
+ },
+ "cuts_planned_from_audio": {
+  "S1-01": [
+   6.0,
+   8.48
+  ],
+  "S1-02": [
+   8.48,
+   17.72
+  ],
+  "S1-03": [
+   17.72,
+   22.4
+  ],
+  "S1-04": [
+   22.4,
+   27.25
+  ],
+  "S1-05": [
+   27.25,
+   29.05
+  ],
+  "S1-06": [
+   29.05,
+   32.49
+  ],
+  "S1-07": [
+   32.49,
+   39.01
+  ],
+  "S1-08": [
+   39.01,
+   40.91
+  ]
+ }
+}

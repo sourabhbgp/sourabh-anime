@@ -1,0 +1,96 @@
+== darwaza-v3-mix.wav (120.31 s)
+  ok   integrated -14.1 LUFS (target -14), true peak -2.8 dBTP, max short-term -10.5
+         loudest 3 s window ends at about 2.9 s
+  ok   after AAC 192k: -14.1 LUFS, true peak -1.4 dBTP (<= -1.0); short-term max -10.5 (<= -10)
+  ok   clicks: 0 []
+  ok   edges: first sample -138.5 dBFS (the bell's front edge follows in 6 ms), last 20 ms -240.0 dB
+  ok   dropouts (dips of 18 dB inside 0.1 s) not in a voice take or a designed cut: []
+  ok   digital silence frames before the last 0.5 s: 0
+  ok   mono fold-down: worst loss per scene 0.2 dB (F); more than 3 dB = phase cancelling
+  ok   mono fold-down integrated -17.2 LUFS vs stereo -14.1 (a centred mix folds to -3.0 by the 0.5+0.5 sum; within 1 dB of that)
+  ok   phone: H       voice over everything else: 10th pct  11.7 dB (bar 8.0), median  23.2  | Sourabh? Aayi beta, aay...
+  ok   phone: S1a     voice over everything else: 10th pct  16.2 dB (bar 8.0), median  25.0  | Haan... ekdum naap ka bana hai.
+  ok   phone: S1b     voice over everything else: 10th pct  15.1 dB (bar 8.0), median  21.5  | Wahan ki thand alag hoti hai, beta.
+  ok   phone: S1c     voice over everything else: 10th pct  18.2 dB (bar 8.0), median  25.8  | (laughs) Mummy... itna bhaari sweater kaun p
+  ok   phone: S1d     voice over everything else: 10th pct  15.1 dB (bar 8.0), median  21.2  | Yahin rehne do. Aake pehnunga.
+  ok   phone: S1e     voice over everything else: 10th pct  10.0 dB (bar 8.0), median  16.5  | (laughs) Mudna nahi! Jaate waqt peeche nahi 
+  ok   phone: S2a     voice over everything else: 10th pct  10.7 dB (bar 8.0), median  20.7  | Mummy! Aaj pehli salary aayi hai!
+  ok   phone: S2b     voice over everything else: 10th pct   9.5 dB (bar 8.0), median  18.8  | (laughs softly) Ghanti baji toh laga... tum 
+  ok   phone: S2c     voice over everything else: 10th pct  14.4 dB (bar 8.0), median  23.2  | (laughs) Main nahi hoon, Mummy! Parcel hai, 
+  ok   phone: S2d     voice over everything else: 10th pct  17.3 dB (bar 8.0), median  25.2  | Mummy, two minutes mein meeting hai. Awaaz b
+  ok   phone: S2e     voice over everything else: 10th pct  13.7 dB (bar 8.0), median  20.0  | Bilkul theek hoon, beta. Abhi so ke uthi thi
+  ok   phone: S2f     voice over everything else: 10th pct  11.3 dB (bar 8.0), median  24.4  | Achha. Main call back karta hoon.
+  ok   phone: S3a     voice over everything else: 10th pct   9.5 dB (bar 8.0), median  30.3  | Mummy, aaj shaam ek surprise aa raha hai! Gh
+  ok   phone: S3b     voice over everything else: 10th pct   8.7 dB (bar 8.0), median  20.3  | Kahin... khud toh nahi aa raha?
+  ok   phone: F1      voice over everything else: 10th pct   4.4 dB (bar 3.0), median  26.2  | Aunty ji? ... Parcel bahar rakh diya hai!
+  ok   phone: E1try   voice over everything else: 10th pct   7.3 dB (bar 4.0), median  20.0  | (exhales) S... Sau...
+  ok   phone: E1      voice over everything else: 10th pct  14.5 dB (bar 8.0), median  25.2  | Kitne duble ho gaye ho, beta.
+  ok   phone: E2      voice over everything else: 10th pct  18.7 dB (bar 8.0), median  26.1  | (laughs softly) Tumne kaha tha na... aake pe
+  ok   phone: E3laugh voice over everything else: 10th pct   6.6 dB (bar 5.0), median  11.9  | (a small soft laugh, no words)
+  ok   phone: E3      voice over everything else: 10th pct   5.9 dB (bar 5.0), median  10.7  | Bajne do, beta. Tum khao.
+  ok   her close lines' loudness spread 3.7 LU (<= 4): H -10.5, S1a -11.1, S1b -11.1, S1e -14.2, S2b -11.8, S2e -11.3, S3b -11.4, E1 -10.9, E2 -12.2
+  ok   music over the room, S1 her palm on the shut door  25.20 to  27.40: +12.6 dB
+  ok   music over the room, S3a alone  59.34 to  67.54: +15.4 dB
+  ok   music over the room, S3b her hope (the wait)  76.11 to  77.21: +14.3 dB
+  ok   music over the room, E2 the return, very soft  92.81 to  96.31:  +8.0 dB
+  ok   music over the room, E3 the naap opens 106.85 to 108.55: +30.2 dB
+  ok   music over the room, E3 the zoom out 109.55 to 114.91: +31.8 dB
+  ok   music over the room, black: the last note 118.91 to 119.71: +117.8 dB
+  ok   music in the hook (no music) 0.00 to 5.10: -240.0 dBFS
+  ok   music in the floor and the call (no music) 77.81 to 92.10: -240.0 dBFS
+== levels against her speech level (full band, stems)
+   room H     -30.4 dB under speech   music -228.6
+   room S1    -25.4 dB under speech   music  -25.1
+   room S2    -29.2 dB under speech   music  -18.9
+   room S3a   -26.1 dB under speech   music  -12.1
+   room S3b   -27.0 dB under speech   music  -20.3
+   room F     -33.7 dB under speech   music -228.6
+   room E1    -27.4 dB under speech   music  -63.1
+   room E2    -29.2 dB under speech   music  -22.3
+   room E3    -38.7 dB under speech   music  -16.5
+   music under H       -229.4 dB
+   music under S1a     -228.1 dB
+   music under S1b     -229.2 dB
+   music under S1c     -227.8 dB
+   music under S1d     -228.1 dB
+   music under S1e     -225.6 dB
+   music under S2a      -13.5 dB
+   music under S2b      -22.6 dB
+   music under S2c      -18.6 dB
+   music under S2d      -25.7 dB
+   music under S2e      -22.6 dB
+   music under S2f      -36.8 dB
+   music under S3a      -28.2 dB
+   music under S3b      -22.2 dB
+   music under F1      -218.7 dB
+   music under E1try   -223.3 dB
+   music under E1       -23.7 dB
+   music under E2       -26.4 dB
+   music under E3laugh  -13.6 dB
+   music under E3       -20.9 dB
+   bell1: 0.0 outside
+   chair_h           1.20  peak  -35.1 dB vs voice peak
+   box_trip          2.38  peak   -0.6 dB vs voice peak
+   knock             2.72  peak    0.0 dB vs voice peak
+   glasses           3.00  peak   -2.9 dB vs voice peak
+   body              3.15  peak   -2.9 dB vs voice peak
+   door_shut        24.90  peak   -4.5 dB vs voice peak
+   bell3            30.14  peak   -2.1 dB vs voice peak
+   bell4            53.94  peak   -2.1 dB vs voice peak
+   bell5            61.44  peak   -3.8 dB vs voice peak
+   plate_fingers    60.14  peak  -21.9 dB vs voice peak
+   box_out          64.84  peak  -20.3 dB vs voice peak
+   latch1           66.94  peak   -7.6 dB vs voice peak
+   chime            67.96  peak  -14.9 dB vs voice peak
+   comb             74.26  peak  -18.8 dB vs voice peak
+   plate2           75.31  peak  -17.9 dB vs voice peak
+   bell6            77.83  peak   -1.0 dB vs voice peak
+   thud2            78.31  peak   -1.0 dB vs voice peak
+   box_out2         80.96  peak  -17.1 dB vs voice peak
+   bell7           114.91  peak   -5.8 dB vs voice peak
+   bell8           118.81  peak   -4.8 dB vs voice peak
+   pat3            106.55  peak  -19.1 dB vs voice peak
+  ok   BELL 1 on frame 0: first 0.3 s peak -3.2 dBFS (about -3 asked)
+  ok   bell vs the bansuri in E (raga Bhairav E F G# A B C D#): ding 838 Hz G#5+15c, dong 653 Hz E5-15c
+
+RESULT: PASS

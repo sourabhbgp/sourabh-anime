@@ -1,0 +1,16 @@
+{
+ "board": "projects/darwaza-hi/board",
+ "jobs": [
+  {
+   "id": "S0-mummy-ill",
+   "aspect": "16:9",
+   "refs": [
+    "projects/darwaza-hi/board/frames/S0-mummy-young.png",
+    "projects/darwaza-hi/board/frames/S0-mummy-old.png"
+   ],
+   "note": "Mummy about 50, unwell: edit of S0-mummy-young. Silver temple streaks, looser braid, pale with dark circles, softer pink saree, maroon-brown shawl from S0-mummy-old; seated view with thermometer.",
+   "prompt": "Landscape 16:9 widescreen character sheet on the same plain light grey background, no text. Edit image 1, the approved character sheet of this woman: keep her face, face shape, eyes, nose, mouth, skin tone, build, her long black braid, the sheet layout (full figures on the left, a large face close-up on the right) and the drawing style EXACTLY (flat anime cel, clean ink outline, one shadow tone). Image 2 is the same woman much older: use image 2 ONLY for the SHAWL design, never for her face, age, glasses, hair or bun. She is the woman of image 1 a few years later, about 50, unwell with a fever, still lovable and gentle, never scary. Change ONLY: (1) hair: a clear silver-grey streak at each temple running back into the braid (more grey than image 1, far less than image 2), the same long black braid over her shoulder, a little looser, a few soft loose strands by the face; middle parting, NO red sindoor; (2) unwell, not old: skin a shade paler, soft grey-brown dark circles under the eyes, lips a little dry and pale, upper lids a little heavy but the iris fully visible; NO extra wrinkles, the same round soft face and smooth forehead as image 1, realistic eye size, no glasses; (3) the shawl: the dull maroon-brown wool shawl with a small woven dot texture and a thin cream border stripe along its edges, the same design as image 2 but newer and a slightly richer maroon-brown, wrapped over BOTH shoulders and held closed at the front; (4) the same rose-pink cotton saree with the thin maroon border, a shade softer from washing, pallu over her LEFT shoulder under the shawl; plain maroon blouse with elbow sleeves; two thin gold bangles on EACH wrist, small gold ear studs, small maroon bindi, bare feet, a thin silver toe ring; NO black-bead chain or necklace; NO mustard or yellow anywhere on her. Three views, left to right: (1) front full figure standing, the shawl wrapped round her, both hands holding it closed at the chest, five fingers each; (2) seated on a plain wooden dining chair, three-quarter view facing right, full figure, the shawl over both shoulders, a white digital stick thermometer (about a finger long, a small plain grey display with no digits) held in her RIGHT hand resting on her lap, her left hand on her knee; (3) large face close-up three-quarter, tired, a small soft closed smile, brows a little raised in the middle, eyes open with the iris visible, shawl edge at the neck. Eyes dry, no tears, no wet streaks or shine on the cheeks. No sweat drops, no blush lines. No text, no labels anywhere.",
+   "out": "projects/darwaza-hi/board/frames/S0-mummy-ill.png"
+  }
+ ]
+}

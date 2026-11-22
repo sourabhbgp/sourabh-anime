@@ -1,0 +1,26 @@
+{
+ "board": "projects/darwaza-hi/board",
+ "jobs": [
+  {
+   "id": "S0-hall-gone-low",
+   "aspect": "9:16",
+   "refs": [
+    "projects/darwaza-hi/board/work/v3/S0-hall-gone-low-v2.png"
+   ],
+   "out": "projects/darwaza-hi/board/frames/S0-hall-gone-low.png",
+   "note": "v3 ref fix: one chime box only.",
+   "prompt": "Portrait 9:16 vertical frame. EDIT image 1 IN PLACE: keep everything exactly the same. Change ONLY the back wall: there must be only ONE small beige chime box, the one directly above the front door; REMOVE the second beige box on the wall to the left of it (above the key hook): plain faded wall there. No text."
+  },
+  {
+   "id": "S0-hall-gone-master",
+   "aspect": "9:16",
+   "refs": [
+    "projects/darwaza-hi/board/frames/S0-hall-evening.png",
+    "projects/darwaza-hi/board/work/v3/S0-hall-gone-low-v2.png"
+   ],
+   "out": "projects/darwaza-hi/board/frames/S0-hall-gone-master.png",
+   "note": "v3 ref: the master, days later at dusk, gone off, the table as she left it.",
+   "prompt": "Portrait 9:16 vertical frame. Image 1 is THE PLATE: keep its camera, lens, framing, every wall, door, window, table, chair, sofa, cabinet, shoe rack, shelf, fan, lamp, photo and paintings in the same place and size. Image 2 = the same hall from low, in the gone-off state: match its decay so both views agree. There is exactly ONE chime box (above the door), ONE key hook and ONE switch plate, as in image 1. STATE EDIT of the approved master frames/S0-hall-evening.png (attach it as the PLATE: the SAME camera, lens and framing, every wall, door, window, table, chair, sofa, sideboard, shelf, fan, lamp, photo in the same place and size; attach frames/S0-hall-gone-low.png for the decay so both views agree). Days after the fall, nobody, DUSK: low GOLD light through the right-wall window, a warm patch falling across the table and his chair (the only warm thing), the rest of the hall cool blue. Change ONLY the state: the pendant lamp DEAD (bulb dark), a long cobweb from its shade to the ceiling fan; a grey film of dust on the tiles, table and sofa, the tile shine gone; the curtain hanging off one hook; the plant a bare brown stalk, dry leaves under it; FOUR small white slips (no text) under the shut door; his parcel TIPPED on its side at the foot of the wall LEFT of the door; the stack up to the chime box; the mustard sweater on his chair as before (faded, dust on the shoulders); on the table: the two steel plates still laid (his with a little dried dal and a hard dried roti, hers empty), the lids off the dal pot and roti box, her phone lying dark (a dead black slab) beside her plate with dust on it, a steel glass with a water line dried inside. Her chair pushed in at her place. Dust, not ruin. Never mirror: door hinged on its LEFT, handle right, parcel shelf right of the door. No people, no text anywhere. The zoom out (E3-03) is built from this state."
+  }
+ ]
+}

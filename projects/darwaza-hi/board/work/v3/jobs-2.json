@@ -1,0 +1,26 @@
+{
+ "board": "projects/darwaza-hi/board",
+ "jobs": [
+  {
+   "id": "S0-mummy-hurt",
+   "aspect": "16:9",
+   "resume": "01a2028b-447b-7f01-8d19-24c67d3090ee",
+   "edit_last": 1,
+   "out": "projects/darwaza-hi/board/frames/S0-mummy-hurt.png",
+   "note": "v3 ref fix: chappal on her left foot, bangles right wrist only, the two wound states separated.",
+   "prompt": "Landscape 16:9 widescreen frame. Edit the last image. Keep EVERYTHING identical (the same woman, the five views, poses, hair, clothes, style, background) except these four corrections: (1) view 2, the BACK view: the single worn rubber chappal is on her LEFT foot, which from behind is the foot on picture LEFT; her RIGHT foot (picture right) is bare; (2) view 1, the FRONT view: the two thin gold bangles only on her RIGHT wrist (picture LEFT in the front view); her left wrist (picture right) bare, no bangle; (3) view 4, the face DAYS later (glasses on, smiling): the wound above her right eyebrow is a flat DRY dark brown-red scab the size of a large coin, NO line running down from it; a yellow-green and violet bruise spreads from it onto her right upper eyelid and the temple; keep the crooked glasses with the cracked right lens and the soft happy smile with eyes open; (4) view 5, the face the FIRST NIGHT (glasses off, dazed): a raised dark-red lump with a purple edge above the right eyebrow, the skin split in a short line at its top, ONE thin dark-red line dried from it down to the eyebrow; NO yellow-green bruise and no bruise on the eyelid yet (fresh). The wound always dry: no running blood. No text."
+  },
+  {
+   "id": "S0-hall-gone-low",
+   "aspect": "9:16",
+   "refs": [
+    "projects/darwaza-hi/board/frames/H-02a.png",
+    "projects/darwaza-hi/board/frames/S0-hall-evening.png",
+    "projects/darwaza-hi/board/frames/S0-hall-doorcorner.png"
+   ],
+   "out": "projects/darwaza-hi/board/frames/S0-hall-gone-low.png",
+   "note": "v3 ref: H-02a's view without her, days later at dusk, gone off (dust, dead lamp, web, curtain off a hook, dead plant, four slips, tipped parcel).",
+   "prompt": "Portrait 9:16 vertical frame. Image 1 is THE PLATE: keep its low camera, lens, framing, the hall, door, shelf, sofa, window, lamp, fan and the chair leg at the near left in the same place and size. Image 2 = the hall from standing height (the room). Image 3 = the door wall from low (the door, the wall left of it and its parcel). STATE EDIT of the approved H-02a view (attach frames/H-02a.png as the PLATE: the SAME low camera about 15 cm above the tiles behind HER chair, the same lens, the same hall, door, shelf, sofa, window, lamp and fan in the same place and size; attach frames/S0-hall-evening.png for the room and frames/S0-hall-doorcorner.png for the door wall). REMOVE old Mummy entirely (clean tiles and hall where she ran). Her chair's back leg stays at the near LEFT, the chair still pushed back as she left it. Days after the fall, nobody home, DUSK: low GOLD light through the right-wall window laying long warm bars across the tiles toward the left (the light of the day he left), the rest of the hall cooling to blue. Gone off: the shine gone from the tiles under a grey film of dust (the gold bars show the dust); the pendant lamp DEAD (bulb dark) with a long cobweb running from its shade to the ceiling fan; the curtain on the right window hanging off one hook, sagging; the potted plant on the shelf by the door a bare brown stalk with dry leaves on the tiles around the pot; FOUR small white paper slips (no text) pushed under the shut front door onto the tiles; his parcel lying TIPPED on its side at the foot of the wall LEFT of the door (corner crushed, tape split, as in H-07), the chip in the paint above it; the stack of boxes on the shelf up to the chime box, dusty; the strip under the door a thin gold line. A crumpled pair of worn chappals near the wall, one of them missing. Dust, not ruin: no broken things, no rubbish. Never mirror: door hinged on its LEFT, handle right, parcel shelf right of the door. No people, no text anywhere. Used unchanged as E2-03 (the hall without her)."
+  }
+ ]
+}

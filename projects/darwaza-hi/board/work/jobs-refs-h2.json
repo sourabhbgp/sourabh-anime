@@ -1,0 +1,13 @@
+{
+  "board": "projects/darwaza-hi/board",
+  "jobs": [
+    {"id": "S0-mummy-old-fix", "resume": "01a1fe83-5fe7-7a51-8554-153320e0a664", "edit_last": 1, "aspect": "16:9",
+     "out": "projects/darwaza-hi/board/frames/S0-mummy-old.png",
+     "note": "Fix: side view bangles moved to her right wrist (hidden far arm); rest unchanged",
+     "prompt": "Edit the last image. Keep EVERYTHING identical: same woman, same face, same four views, same poses, same colours, same style, same background. Change ONLY the side view (the second figure, standing in profile): she wears her two thin gold bangles on her RIGHT wrist only, and in that profile view her right arm is the far arm, so remove the bangles from the near arm's wrist (that is her LEFT wrist, it must be bare). The near hand keeps five fingers and its exact pose. Nothing else changes. No text."},
+    {"id": "S0-hall-evening-fix", "resume": "01a1fe83-5fe7-7b12-897f-071519b803b4", "edit_last": 1, "aspect": "9:16",
+     "out": "projects/darwaza-hi/board/frames/S0-hall-evening.png",
+     "note": "Fix: parcel stack made tall (top box just below the chime box); rest unchanged",
+     "prompt": "Edit the last image. Keep EVERYTHING identical: same camera, same room, same table and chairs, same lamp, same door, same window, same light and colours. Change ONLY the stack of courier boxes on the knee-high shelf between the door and the far right corner: make it a TALL neat stack of about ten plain brown unopened cardboard boxes of mixed sizes with brown tape, rising from the shelf top up to just below the height of the beige chime box above the door (taller than the door), a few with plain white labels and no readable text, no logos. Unopened, piled up over many weeks, tidy. Nothing else in the picture changes. No people, no text."}
+  ]
+}

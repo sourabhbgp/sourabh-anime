@@ -1,0 +1,34 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Darwaza Scene 1 step 2</title>
+<style>
+:root{--bg:#141210;--fg:#eee6dc;--mut:#a89c8e;--acc:#e0a050}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif;padding:20px}
+h1{font-size:20px;margin:0 0 4px;text-align:center}p{color:var(--mut);margin:4px auto 14px;max-width:900px;text-align:center}
+.row{display:flex;gap:20px;justify-content:center;flex-wrap:wrap}
+figure{margin:0;text-align:center}figcaption{color:var(--mut);margin-top:6px}
+video{height:76vh;max-width:calc(50vw - 30px);border-radius:8px;background:#000}
+.bar{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+button{background:#221e1a;color:var(--fg);border:1px solid #3a332c;border-radius:8px;padding:8px 12px;cursor:pointer;font:inherit}
+button:hover{border-color:var(--acc)}button b{color:var(--acc)}button.on{border-color:var(--acc)}
+@media (max-width:700px){video{height:auto;width:calc(100vw - 32px);max-width:none}}
+</style></head><body>
+<h1>Darwaza Scene 1: step 1 v1 and step 2 v1, side by side</h1>
+<p>Same cut, timing, camera and audio. Step 2: lip sync on every line with a face, the naap pats, the sweater lifted out of the suitcase and hung on the chair, the collar fix, the feet and the blessing hand, her hand slipping off his head, his walk and the wave over his shoulder, her laugh with open eyes, the door shutting. The buttons play both videos together (reel time).</p>
+<div class="bar"><button id="tj" class="on">Hook + Scene 1 (40.9 s)</button><button id="ts">Scene 1 alone (35.4 s)</button><button id="pp"><b>Play / pause both</b></button></div>
+<div class="bar" id="list"></div>
+<div class="row">
+<figure><video id="a" src="HS1-joined-v1.mp4" controls playsinline muted></video><figcaption>Step 1 v1 (approved, muted)</figcaption></figure>
+<figure><video id="b" src="HS1-step2-joined-v1.mp4" controls playsinline></video><figcaption>Step 2 v1 (with sound)</figcaption></figure>
+</div>
+<script>
+const a=document.getElementById('a'),b=document.getElementById('b');let off=0;
+const shots=[[0,"Hook (step 2)"],[5.5,"H-04 to S1-01"],[8.48,"S1-02 naap pats, the lift"],[17.72,"S1-03 the chair, her small smile"],
+[22.40,"S1-04 collar fix, Jao beta"],[27.25,"S1-05 the feet, the blessing"],[29.05,"S1-06 her hand slips off"],
+[32.49,"S1-07 walk, wave, open eyes"],[39.01,"S1-08 the door shuts"]];
+document.getElementById('list').innerHTML=shots.map(s=>`<button data-t="${s[0]}"><b>${s[0].toFixed(2)}</b> ${s[1]}</button>`).join('');
+document.querySelectorAll('#list button').forEach(x=>x.onclick=()=>{const t=Math.max(0,+x.dataset.t-off-0.3);a.currentTime=b.currentTime=t;a.play();b.play()});
+function tab(j){off=j?0:5.5;a.src=j?"HS1-joined-v1.mp4":"S1-slideshow-v1.mp4";b.src=j?"HS1-step2-joined-v1.mp4":"S1-step2-v1.mp4";
+document.getElementById('tj').className=j?'on':'';document.getElementById('ts').className=j?'':'on';}
+document.getElementById('tj').onclick=()=>tab(true);document.getElementById('ts').onclick=()=>tab(false);
+document.getElementById('pp').onclick=()=>{if(b.paused){a.currentTime=b.currentTime;a.play();b.play()}else{a.pause();b.pause()}};
+</script></body></html>

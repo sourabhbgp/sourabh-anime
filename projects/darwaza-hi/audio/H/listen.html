@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Darwaza Hook audio</title>
+<style>
+  :root { --bg:#0f1418; --card:#182027; --ink:#e8edf1; --dim:#93a1ad; --her:#e7a3c0; --beat:#f2c46b; --line:#2a3540; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui, -apple-system, Segoe UI, sans-serif; }
+  main { max-width:860px; margin:0 auto; padding:24px 16px 64px; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .sub { color:var(--dim); margin:0 0 20px; font-size:14px; }
+  .line { font-size:22px; margin:6px 0 14px; }
+  .line .who { color:var(--her); font-size:13px; font-weight:700; letter-spacing:.05em; margin-right:8px; }
+  audio { width:100%; margin:8px 0 6px; }
+  .bar { position:relative; height:58px; background:var(--card); border-radius:8px; cursor:pointer; overflow:hidden; }
+  .bar .seg { position:absolute; top:6px; height:16px; border-radius:4px; background:var(--her); opacity:.85; }
+  .bar .mk { position:absolute; top:28px; width:2px; height:14px; background:var(--beat); }
+  .bar .cut { position:absolute; top:0; bottom:0; width:1px; background:#5d6b78; }
+  .bar .cl { position:absolute; bottom:2px; font-size:10px; color:var(--dim); padding-left:3px; }
+  .bar .ph { position:absolute; top:0; bottom:0; width:2px; background:#fff; }
+  .bar .muf { position:absolute; top:0; bottom:0; background:rgba(120,160,255,.13); }
+  .clock { color:var(--dim); font-variant-numeric:tabular-nums; font-size:14px; margin-top:4px; }
+  h2 { font-size:16px; margin:28px 0 8px; color:var(--dim); font-weight:600; }
+  table { width:100%; border-collapse:collapse; font-size:15px; }
+  td { padding:7px 6px; border-bottom:1px solid var(--line); vertical-align:top; }
+  td.t { width:70px; color:var(--dim); font-variant-numeric:tabular-nums; cursor:pointer; }
+  tr.on td { background:#22303b; }
+  .her { color:var(--her); font-weight:600; } .beat { color:var(--beat); }
+  .note { color:var(--dim); font-size:14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Darwaza, the Hook: complete audio</h1>
+  <p class="sub">0:00 to 0:06. No music. The bell on frame 0, her one line, the run, her bare foot slipping on the tiles, the fall, then the world goes muffled and the bell rings again far away. The muffled room carries on past the end so Scene 1's first line can enter over it.</p>
+  <p class="line"><span class="who">MUMMY</span>Sourabh? Aayi beta, aayi!</p>
+  <p class="note">v2: slip instead of snag. No saree on the chair leg any more: her bare foot skids on the smooth tiles (one short squeak), so the chair screech and the chair rocking back are gone too. Everything else is as v1.</p>
+  <audio id="a" controls preload="auto" src="H-mix.mp3?v=2"></audio>
+  <div class="bar" id="bar"><div class="ph" id="ph"></div></div>
+  <div class="clock" id="clock">0.00 s</div>
+
+  <h2>Timing (click a time to jump)</h2>
+  <table id="rows"></table>
+  <p class="note">Pink: her voice. Yellow ticks: sounds. Grey lines: where the picture cuts (H-01 to H-04), planned from this audio. Blue: the muffled world.</p>
+</main>
+<script>
+const TOTAL = 6.0;
+const WORDS = [["Sourabh?",0.68,1.20],["(a quick gasp, she is getting up)",1.56,1.84],["Aayi",2.08,2.42],["beta,",2.44,2.80],["aayi!",2.92,3.42]];
+const BEATS = [
+  [0.03,"BELL 1: the doorbell, ding dong (frame 0)"],
+  [1.45,"Her chair pushed back as she rises"],
+  [3.02,"Bare foot on the tiles"],[3.27,"Second step"],
+  [3.50,"Her bare foot slips on the smooth tiles (a short squeak)"],
+  [3.64,"Her glasses hit the tiles and bounce"],[3.98,"The glasses skid toward us"],
+  [4.08,"Soft body thud"],
+  [4.28,"Everything goes muffled (her ears ringing a little)"],
+  [4.63,"BELL 2: far away and muffled, as she hears it"],[6.00,"End: muffled room held, Scene 1's first line enters here"]
+];
+const CUTS = [[0,"H-01"],[3.00,"H-02"],[3.58,"H-03"],[4.28,"H-04"]];
+const a = document.getElementById("a"), bar = document.getElementById("bar"), ph = document.getElementById("ph");
+const pct = t => (t / TOTAL * 100) + "%";
+const m = document.createElement("div"); m.className = "muf"; m.style.left = pct(4.28); m.style.width = pct(TOTAL - 4.28); bar.appendChild(m);
+CUTS.forEach(([t, n]) => { const c = document.createElement("div"); c.className = "cut"; c.style.left = pct(t); bar.appendChild(c);
+  const l = document.createElement("div"); l.className = "cl"; l.style.left = pct(t); l.textContent = n; bar.appendChild(l); });
+WORDS.forEach(([w, s, e]) => { const d = document.createElement("div"); d.className = "seg"; d.style.left = pct(s); d.style.width = pct(e - s); d.title = w; bar.appendChild(d); });
+BEATS.forEach(([t, n]) => { const d = document.createElement("div"); d.className = "mk"; d.style.left = pct(Math.min(t, TOTAL - 0.02)); d.title = n; bar.appendChild(d); });
+const rows = document.getElementById("rows");
+const items = WORDS.map(([w, s]) => [s, `<span class="her">MUMMY</span> ${w}`]).concat(BEATS.map(([t, n]) => [t, `<span class="beat">${n}</span>`]))
+  .sort((x, y) => x[0] - y[0]);
+items.forEach(([t, h]) => { const tr = document.createElement("tr"); tr.dataset.t = t;
+  tr.innerHTML = `<td class="t">${t.toFixed(2)} s</td><td>${h}</td>`; tr.querySelector(".t").onclick = () => { a.currentTime = t; a.play(); }; rows.appendChild(tr); });
+bar.onclick = e => { const r = bar.getBoundingClientRect(); a.currentTime = (e.clientX - r.left) / r.width * TOTAL; a.play(); };
+(function tick() { const t = a.currentTime; ph.style.left = pct(t); document.getElementById("clock").textContent = t.toFixed(2) + " s";
+  let on = null; rows.querySelectorAll("tr").forEach(tr => { tr.classList.remove("on"); if (+tr.dataset.t <= t + 0.01) on = tr; }); if (on) on.classList.add("on");
+  requestAnimationFrame(tick); })();
+</script>
+</body>
+</html>

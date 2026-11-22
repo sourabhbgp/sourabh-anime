@@ -1,0 +1,51 @@
+== S2-mix.wav
+  ok   integrated -15.4 LUFS (Scene 1: -15.2; a quieter scene by design, her voice at Scene 1's level; the reel master gets loudnorm -14), true peak -1.9 dBTP, max short-term -13.6
+  ok   after AAC: -15.4 LUFS, true peak -1.9 dBTP (<= -1.0); short-term max -13.6 (<= about -10)
+  ok   clicks: 0 []
+  ok   edges: start -31.9 dB (Scene 1's tail continues here, by design), end -84.7 dB
+  ok   dropouts (dips of 18 dB inside 0.1 s) not in the voice take itself: [] (performance stops: [47.29, 47.3, 47.31, 59.19, 59.2, 59.35, 59.51, 59.52, 66.69, 66.7, 66.71, 66.83, 67.0])
+  ok   digital silence frames: 0
+  ok   mono fold-down: worst loss per shot 1.0 dB (3 dB = uncorrelated stereo width; more = phase cancelling)
+  ok   phone: S2-l1  (phone (filtered)) voice over everything else (50 ms voiced frames): 10th pct  12.7 dB, median  20.8 dB
+  ok   phone: S2-l2  (close           ) voice over everything else (50 ms voiced frames): 10th pct   8.2 dB, median  17.0 dB
+  ok   phone: S2-l3  (phone (filtered)) voice over everything else (50 ms voiced frames): 10th pct  10.0 dB, median  19.6 dB
+  ok   phone: S2-l4  (phone (filtered)) voice over everything else (50 ms voiced frames): 10th pct  11.7 dB, median  23.4 dB
+  ok   phone: S2-l5  (close           ) voice over everything else (50 ms voiced frames): 10th pct  11.4 dB, median  22.8 dB
+  ok   phone: S2-l6  (phone (filtered)) voice over everything else (50 ms voiced frames): 10th pct  18.2 dB, median  32.0 dB
+  ok   music over beds, the hug's HOLD (one warm note)  52.9 to  53.8:  22.8 dB
+  ok   music over beds, rung two opens (the sparse notes)  54.9 to  55.6:  20.7 dB
+  ok   music over beds, the unopened box (one high note)  71.9 to  73.3:  24.2 dB
+         music in the thermometer HOLD (near silence by design):  -67.0 dBFS
+         music in the dead line HOLD (no music by design): -240.0 dBFS
+== levels against speech (full band, stems)
+   beds rung one, inside (S2-01)      -27.2 dB under speech
+   beds rung one, door open (S2-04)   -24.4 dB under speech
+   beds rung two, inside (S2-07)      -28.1 dB under speech
+   beds rung two, door open (S2-09)   -29.2 dB under speech
+   music under S2-l1   -16.8 dB
+   music under S2-l2   -20.4 dB
+   music under S2-l3   -18.3 dB
+   music under S2-l4   -19.8 dB
+   music under S2-l5   -22.8 dB
+   music under S2-l6  -108.1 dB
+   plate      peak  -23.0 dB vs voice peak
+   bell3      peak   -6.3 dB vs voice peak
+   chair      peak   -9.8 dB vs voice peak
+   door_open  peak  -26.6 dB vs voice peak
+   box_take   peak  -23.4 dB vs voice peak
+   hug        peak  -21.5 dB vs voice peak
+   ring       peak  -15.3 dB vs voice peak
+   cough      peak  -15.1 dB vs voice peak
+   therm      peak  -25.7 dB vs voice peak
+   call_drop  peak  -22.0 dB vs voice peak
+   bell4      peak   -6.4 dB vs voice peak
+   door_open2 peak  -12.1 dB vs voice peak
+   box_lift   peak  -25.2 dB vs voice peak
+   box_set    peak  -16.8 dB vs voice peak
+== the Scene 1 join
+  ok   no click at the splice (40.78 s); level 0.1 s before -33.1 dB, after -31.4 dB
+  ok   no click at the splice (40.91 s); level 0.1 s before -30.5 dB, after -30.0 dB
+  ok   her voice across the join: Scene 1 -14.0 LUFS, Scene 2 -14.0 LUFS
+         his voice: Scene 1 (in the room) -13.2 LUFS, Scene 2 (on the phone) -14.9 LUFS
+
+RESULT: PASS

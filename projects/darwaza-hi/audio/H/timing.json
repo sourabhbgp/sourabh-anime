@@ -1,0 +1,85 @@
+{
+ "scene": "Darwaza H (hook)",
+ "total": 6.0,
+ "sample_rate": 48000,
+ "master_gain_db": 7.5,
+ "file": "H-mix.wav",
+ "tail_for_join": {
+  "file": "H-tail-room.wav",
+  "starts_at": 5.5,
+  "note": "muffled room from 5.5 s on, 4.5 s long; crossfade S1 in over it"
+ },
+ "lines": [
+  {
+   "id": "H-mummy",
+   "speaker": "MUMMY",
+   "text": "Sourabh? Aayi beta, aayi!",
+   "file": "takes/line-e.wav",
+   "take": "E",
+   "file_placed_at": 0.56,
+   "start": 0.68,
+   "end": 3.42,
+   "words": [
+    {
+     "w": "Sourabh?",
+     "s": 0.68,
+     "e": 1.2
+    },
+    {
+     "w": "(gasp, rising)",
+     "s": 1.56,
+     "e": 1.84
+    },
+    {
+     "w": "Aayi",
+     "s": 2.08,
+     "e": 2.42
+    },
+    {
+     "w": "beta,",
+     "s": 2.44,
+     "e": 2.8
+    },
+    {
+     "w": "aayi!",
+     "s": 2.92,
+     "e": 3.42
+    }
+   ]
+  }
+ ],
+ "beats": {
+  "bell1": 0.03,
+  "dong": 0.53,
+  "chair_back": 1.45,
+  "cut_h02_run": 3.0,
+  "step1": 3.02,
+  "step2": 3.27,
+  "slip": 3.5,
+  "cut_h03": 3.58,
+  "glasses_hit": 3.64,
+  "glasses_skid": 3.98,
+  "impact_thud": 4.08,
+  "cut_h04_muffle": 4.28,
+  "bell2": 4.63,
+  "end": 6.0
+ },
+ "cuts_planned_from_audio": {
+  "H-01": [
+   0.0,
+   3.0
+  ],
+  "H-02": [
+   3.0,
+   3.58
+  ],
+  "H-03": [
+   3.58,
+   4.28
+  ],
+  "H-04": [
+   4.28,
+   6.0
+  ]
+ }
+}

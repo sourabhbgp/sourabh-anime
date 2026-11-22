@@ -1,0 +1,15 @@
+{
+ "board": "projects/darwaza-hi/board",
+ "jobs": [
+  {
+   "id": "S0-hall-gone-master",
+   "aspect": "9:16",
+   "refs": [
+    "projects/darwaza-hi/board/work/v3/S0-hall-gone-master-v1.png"
+   ],
+   "out": "projects/darwaza-hi/board/frames/S0-hall-gone-master.png",
+   "note": "v3 ref fix: dried dal and a hard dried roti on his plate.",
+   "prompt": "Portrait 9:16 vertical frame. EDIT image 1 IN PLACE: keep everything exactly the same (camera, room, dust, light, sweater, every object on the table). Change ONLY the near steel plate (his, in front of the chair with the mustard sweater): it now holds a little dried yellow dal crusted at the bottom of its katori and smeared on the plate, and one hard dried-out roti, curled at the edges, lying on the plate. Her plate (far side) stays empty. No text."
+  }
+ ]
+}

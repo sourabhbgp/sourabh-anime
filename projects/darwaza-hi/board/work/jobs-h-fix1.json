@@ -1,0 +1,48 @@
+{
+ "board": "projects/darwaza-hi/board",
+ "jobs": [
+  {
+   "id": "H-01a",
+   "aspect": "9:16",
+   "refs": [
+    "projects/darwaza-hi/board/work/h/v1/H-01a.png",
+    "projects/darwaza-hi/board/frames/S0-mummy-old.png"
+   ],
+   "out": "projects/darwaza-hi/board/frames/H-01a.png",
+   "note": "H-01a fix: gaze to his chair (just left of camera); stray chair back at right removed",
+   "prompt": "Edit image 1. Keep EVERYTHING identical (same woman, same face and age, same clothes, same pose and hands folded on the table, same table, plates, pots, phone, sweater, lamp, hall, door, framing). Change ONLY two things: (1) her gaze: her head turns slightly toward screen LEFT and her eyes look just LEFT of the camera, down a little, at the empty near chair with the mustard sweater (lower left of the frame); the face stays contained hope: brows softly raised in the middle, eyes open and bright, iris fully visible, lips closed with both corners lifting a little. Image 2 is her true face for reference. (2) Remove the wooden chair back that shows behind her LEFT shoulder at the right side of the frame (between her shawl and the door): replace it with the hall floor and wall that would be behind it, matching the rest. Nothing else changes. Eyes dry, no tears. No anime marks. No text anywhere. Same style, colours and light."
+  },
+  {
+   "id": "H-02a",
+   "aspect": "9:16",
+   "refs": [
+    "projects/darwaza-hi/board/work/h/v1/H-02a.png"
+   ],
+   "out": "projects/darwaza-hi/board/frames/H-02a.png",
+   "note": "H-02a fix: bangles moved to her right wrist (screen-right arm from behind)",
+   "prompt": "Edit image 1. Keep EVERYTHING identical (same woman from behind, same running pose, same saree, shawl, hair, glasses, chair leg, hall, light, framing). Change ONLY the bangles: she wears her two thin gold bangles on her RIGHT wrist only. Seen from behind, her RIGHT arm is the arm on screen RIGHT (the forward fist near the door side): put the two bangles on that wrist, and remove the bangles from the arm on screen LEFT (her left wrist must be bare). Hands keep five fingers and their exact pose. Nothing else changes. Eyes dry, no tears. No anime marks. No text anywhere. Same style, colours and light."
+  },
+  {
+   "id": "H-02b",
+   "aspect": "9:16",
+   "refs": [
+    "projects/darwaza-hi/board/work/h/v1/H-02b.png"
+   ],
+   "out": "projects/darwaza-hi/board/frames/H-02b.png",
+   "note": "H-02b fix: bangles moved to her right wrist (screen-right arm from behind)",
+   "prompt": "Edit image 1. Keep EVERYTHING identical (same woman from behind, same pose, the hem wrapped taut round the chair leg, same chair, hall, light, framing). Change ONLY the bangles: she wears her two thin gold bangles on her RIGHT wrist only. Seen from behind, her RIGHT arm is the arm on screen RIGHT (the forward fist near the door side): put the two bangles on that wrist, and remove the bangles from the arm on screen LEFT (her left wrist must be bare). Hands keep five fingers and their exact pose. Nothing else changes. Eyes dry, no tears. No anime marks. No text anywhere. Same style, colours and light."
+  },
+  {
+   "id": "H-04",
+   "aspect": "9:16",
+   "refs": [
+    "projects/darwaza-hi/board/frames/S0-hall-floor.png",
+    "projects/darwaza-hi/board/frames/S0-mummy-old.png",
+    "projects/darwaza-hi/board/work/h/glasses-ref.png"
+   ],
+   "out": "projects/darwaza-hi/board/frames/H-04.png",
+   "note": "H-04 redo: on S0-hall-floor unchanged; cheek sliver low left, right hand palm down, oval glasses, two feet shadows",
+   "prompt": "Edit image 1 (the empty hall seen from a camera lying on the floor). Keep image 1 EXACTLY: same door, same strip of light, same position and size of every element, same parcel stack, shelf, shoe rack, key hooks, window, tiles, ceiling, light, focus and framing (do not move, zoom or reframe anything). Add only these four things. A woman (image 2: about 60, grey hair, two thin gold bangles on her RIGHT wrist) has fallen and lies on her LEFT side on the tiles, head toward the door, the camera on the floor at her right side, just behind her head. (1) Her HEAD is so near the lens that only a soft, out-of-focus sliver of it shows at the frame's LEFT edge, LOW in the frame, resting on the floor: x 0 to 28 percent, y 56 to 78 percent of the frame: the curve of her right cheekbone and temple with grey hair above it and a few loose strands from the bun; her head lies sideways on the tiles (the side of her face on the floor), the frame edge cuts her face at the cheekbone so her eyes, nose and mouth are OUT of frame; warm lamp light from behind touches it. Nothing of her in the upper half of the frame. (2) Her RIGHT arm flung forward along the floor, the hand lying palm DOWN flat on the tiles at x 18 to 34, y 55 to 60, fingers loosely curled and pointing toward the door; because it is her RIGHT hand pointing away to the right, the THUMB is on the FAR side of the hand (the upper edge, away from camera) and the little finger is nearest the camera; five fingers; two thin gold bangles on that wrist; slightly soft. (3) Her reading glasses exactly like image 3 (thin gold full-rim OVAL glasses, both temples attached), lying open on the tile at x 34 to 50, y 63 to 71, one temple bent, lenses catching the light, no crack, slightly soft. (4) In the thin bright strip under the far door, two dark feet shadows of someone standing outside on the mat, at x 58 to 60.5 and 62.5 to 65, breaking the strip and stretching as two dark fingers into the light fan on the tiles to about y 60, clearly readable. Focus stays on the bottom of the door. Nothing important below y 80. No blood, no wound. Eyes dry, no tears. No anime marks. No text anywhere. Same style, colours and light."
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Darwaza Scene 1 audio</title>
+<style>
+  :root { --bg:#0f1418; --card:#182027; --ink:#e8edf1; --dim:#93a1ad; --her:#e7a3c0; --him:#8fc4ef; --beat:#f2c46b; --line:#2a3540; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui, -apple-system, Segoe UI, sans-serif; }
+  main { max-width:900px; margin:0 auto; padding:24px 16px 64px; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .sub { color:var(--dim); margin:0 0 16px; font-size:14px; }
+  .lines p { font-size:19px; margin:4px 0; }
+  .who { font-size:12px; font-weight:700; letter-spacing:.05em; margin-right:8px; }
+  .M { color:var(--her); } .B { color:var(--him); }
+  .tag { font-size:11px; color:var(--beat); border:1px solid var(--beat); border-radius:4px; padding:0 4px; margin-left:6px; }
+  .pick { display:flex; gap:8px; margin:18px 0 6px; flex-wrap:wrap; }
+  .pick button { flex:1 1 260px; text-align:left; background:var(--card); color:var(--ink); border:2px solid var(--line); border-radius:8px; padding:10px 12px; font:inherit; cursor:pointer; }
+  .pick button.on { border-color:var(--beat); }
+  .pick small { display:block; color:var(--dim); font-size:13px; }
+  audio { width:100%; margin:8px 0 6px; }
+  .bar { position:relative; height:64px; background:var(--card); border-radius:8px; cursor:pointer; overflow:hidden; }
+  .bar .seg { position:absolute; top:6px; height:16px; border-radius:3px; opacity:.85; }
+  .bar .seg.M { background:var(--her); } .bar .seg.B { background:var(--him); }
+  .bar .mk { position:absolute; top:28px; width:2px; height:14px; background:var(--beat); }
+  .bar .cut { position:absolute; top:0; bottom:0; width:1px; background:#5d6b78; }
+  .bar .cl { position:absolute; bottom:2px; font-size:9px; color:var(--dim); padding-left:2px; }
+  .bar .ph { position:absolute; top:0; bottom:0; width:2px; background:#fff; }
+  .bar .hook { position:absolute; top:0; bottom:0; background:rgba(120,160,255,.10); }
+  .clock { color:var(--dim); font-variant-numeric:tabular-nums; font-size:14px; margin-top:4px; }
+  h2 { font-size:16px; margin:26px 0 8px; color:var(--dim); font-weight:600; }
+  table { width:100%; border-collapse:collapse; font-size:15px; }
+  td { padding:6px; border-bottom:1px solid var(--line); vertical-align:top; }
+  td.t { width:70px; color:var(--dim); font-variant-numeric:tabular-nums; cursor:pointer; }
+  tr.on td { background:#22303b; }
+  .beat { color:var(--beat); }
+  .note { color:var(--dim); font-size:14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Darwaza, Hook then Scene 1: complete audio</h1>
+  <p class="sub">The approved Hook (0:00 to 0:05.5) runs straight into Scene 1, so you hear the join: her young voice starts
+  over the muffled floor, then the morning opens out. Scene 1 runs to 40.9 s (34.9 s of picture);
+  the pictures will follow this timing.</p>
+  <div class="lines">
+  <p><span class="who M">MUMMY</span>Sourabh? Aayi beta, aayi!<span class=tag>Hook</span></p><p><span class="who M">MUMMY</span>Haan... ekdum naap ka bana hai.</p><p><span class="who M">MUMMY</span>Wahan ki thand alag hoti hai, beta.</p><p><span class="who B">BETA</span>(laughs) Mummy, wahan heater hai, jacket hai... itna bhaari sweater kaun pehnega?</p><p><span class="who B">BETA</span>Yahin rehne do. Aake pehnunga.</p><p><span class="who M">MUMMY</span>Jao, beta. Khoob bada banna. Meri chinta mat karna.</p><p><span class="who B">BETA</span>Bas two-three saal, Mummy. Phir wapas aa jaunga.<span class=tag>NEW TAKE (fix)</span></p><p><span class="who M">MUMMY</span>(laughs) Mudna nahi! Jaate waqt peeche nahi dekhte!</p>
+  </div>
+  <div class="pick">
+    <button id="bA" class="on">A: "Midvinter" by Scott Buckley<small>a slow, simple lullaby for piano with soft strings (the default)</small></button>
+    <button id="bB">B: "The Long Way Home" by Scott Buckley<small>soft, simple nostalgic piano, almost like a lullaby</small></button>
+  </div>
+  <audio id="a" controls preload="auto" src="listen/H+S1-A.mp3?v=1795320979"></audio>
+  <div class="bar" id="bar"><div class="ph" id="ph"></div></div>
+  <div class="clock" id="clock">0.00 s</div>
+  <p class="note">Switching A and B keeps your place. Pink: Mummy. Blue: Beta. Yellow ticks: sounds. Grey lines: where the
+  picture cuts (H-01 to H-04, then S1-01 to S1-08), planned from this audio. Shaded: the Hook.</p>
+
+  <h2>Timing (click a time to jump)</h2>
+  <table id="rows"></table>
+  <p class="note">One line is a new take: in all three full takes the voice said Hindi "do teen" for "two-three"; it was
+  re-recorded inside its scene with the English numbers. Music is CC BY 4.0 (credit line in CREDITS.md). Word times are
+  approximate (about 0.2 s).</p>
+</main>
+<script>
+const TOTAL = 40.910;
+const WORDS = [["Sourabh?", 0.68, 1.2, "M"], ["(gasp, rising)", 1.56, 1.84, "M"], ["Aayi", 2.08, 2.42, "M"], ["beta,", 2.44, 2.8, "M"], ["aayi!", 2.92, 3.42, "M"], ["Haan...", 5.5, 6.11, "M"], ["ekdum", 6.26, 7.2, "M"], ["naap", 7.2, 7.66, "M"], ["ka", 7.66, 7.9, "M"], ["bana", 7.9, 8.17, "M"], ["hai.", 8.17, 8.3, "M"], ["Wahan", 8.78, 9.33, "M"], ["ki", 9.33, 9.48, "M"], ["thand", 9.48, 9.86, "M"], ["alag", 9.86, 10.24, "M"], ["hoti", 10.24, 10.5, "M"], ["hai,", 10.5, 10.63, "M"], ["beta.", 10.63, 10.97, "M"], ["(laughs)", 11.69, 12.45, "B"], ["Mummy,", 12.5, 13.0, "B"], ["wahan", 13.28, 13.66, "B"], ["heater", 13.66, 14.08, "B"], ["hai,", 14.08, 14.38, "B"], ["jacket", 14.54, 15.06, "B"], ["hai...", 15.06, 15.28, "B"], ["itna", 15.72, 16.1, "B"], ["bhaari", 16.1, 16.36, "B"], ["sweater", 16.36, 16.7, "B"], ["kaun", 16.7, 16.96, "B"], ["pehnega?", 16.96, 17.4, "B"], ["Yahin", 18.04, 18.47, "B"], ["rehne", 18.47, 18.7, "B"], ["do.", 18.7, 18.82, "B"], ["Aake", 18.98, 19.3, "B"], ["pehnunga.", 19.3, 19.73, "B"], ["Jao,", 22.95, 23.62, "M"], ["beta.", 23.62, 23.96, "M"], ["Khoob", 24.34, 24.69, "M"], ["bada", 24.69, 24.95, "M"], ["banna.", 24.95, 25.26, "M"], ["Meri", 25.45, 25.93, "M"], ["chinta", 25.93, 26.25, "M"], ["mat", 26.25, 26.45, "M"], ["karna.", 26.45, 26.87, "M"], ["Bas", 29.35, 29.83, "B"], ["two-three", 29.83, 30.3, "B"], ["saal,", 30.3, 30.54, "B"], ["Mummy.", 30.54, 30.83, "B"], ["Phir", 31.03, 31.34, "B"], ["wapas", 31.34, 31.65, "B"], ["aa", 31.65, 31.74, "B"], ["jaunga.", 31.74, 32.15, "B"], ["(laughs)", 32.71, 33.58, "M"], ["Mudna", 33.63, 34.13, "M"], ["nahi!", 34.13, 34.49, "M"], ["Jaate", 34.87, 35.27, "M"], ["waqt", 35.27, 35.49, "M"], ["peeche", 35.49, 35.95, "M"], ["nahi", 35.95, 36.15, "M"], ["dekhte!", 36.15, 36.59, "M"]];
+const BEATS = [[0.03, "BELL 1 (Hook)"], [4.28, "Hook: everything goes muffled"], [4.63, "BELL 2, far and muffled (Hook)"], [6.0, "The floor melts into the gold morning: the muffled room opens out, birds, the far pressure cooker"], [6.05, "Her theme: first note, warm, on the dissolve"], [9.225, "Pat on his shoulder (on 'thand')"], [10.509, "Second pat (on 'beta')"], [11.074, "She folds the sweater and presses it into the suitcase"], [11.744, "He lifts it straight back out (his laugh)"], [17.78, "The sweater lands on the back of his chair: a wooden creak"], [19.726, "HOLD 1.0: her face takes it; near quiet, the theme falls away"], [20.776, "Taxi horn in the lane, two short toots (through the window)"], [21.396, "He zips the suitcase shut"], [22.096, "The front door opens: the lane comes in, the taxi idling"], [22.536, "Bangles as she fixes his collar"], [27.126, "Cloth as he bends to touch her feet"], [27.966, "Bangles: her hand comes down on his head"], [28.296, "One far koel through the open door"], [37.01, "The taxi door thuds shut"], [37.31, "The taxi pulls away to the right and fades"], [38.56, "A far crow, the lane settling"], [39.61, "She shuts the front door: the first door sound of the reel. Outside goes thin, the theme thins"], [39.81, "HOLD 1.0 on the shut door: the quiet hall, the sweater on his chair"], [40.91, "End of Scene 1 (the room and the theme carry on in S1-tail.wav for the S2 join)"]];
+const CUTS = [[0, "H-01"], [3.0, "H-02"], [3.58, "H-03"], [4.28, "H-04"], [6.0, "S1-01"], [8.48, "S1-02"], [17.72, "S1-03"], [22.4, "S1-04"], [27.25, "S1-05"], [29.05, "S1-06"], [32.49, "S1-07"], [39.01, "S1-08"]];
+const a = document.getElementById("a"), bar = document.getElementById("bar"), ph = document.getElementById("ph");
+const pct = t => (t / TOTAL * 100) + "%";
+const hk = document.createElement("div"); hk.className = "hook"; hk.style.left = 0; hk.style.width = pct(6.0); bar.appendChild(hk);
+CUTS.forEach(([t, n]) => { const c = document.createElement("div"); c.className = "cut"; c.style.left = pct(t); bar.appendChild(c);
+  const l = document.createElement("div"); l.className = "cl"; l.style.left = pct(t); l.textContent = n.replace("S1-0", ""); bar.appendChild(l); });
+WORDS.forEach(([w, s, e, k]) => { const d = document.createElement("div"); d.className = "seg " + k; d.style.left = pct(s); d.style.width = pct(Math.max(0.05, e - s)); d.title = w; bar.appendChild(d); });
+BEATS.forEach(([t, n]) => { const d = document.createElement("div"); d.className = "mk"; d.style.left = pct(Math.min(t, TOTAL - 0.05)); d.title = n; bar.appendChild(d); });
+const rows = document.getElementById("rows");
+const LINES = [[0.68, "MUMMY", "Sourabh? Aayi beta, aayi!"], [5.5, "MUMMY", "Haan... ekdum naap ka bana hai."], [8.78, "MUMMY", "Wahan ki thand alag hoti hai, beta."], [11.69, "BETA", "(laughs) Mummy, wahan heater hai, jacket hai... itna bhaari sweater kaun pehnega?"], [18.04, "BETA", "Yahin rehne do. Aake pehnunga."], [22.95, "MUMMY", "Jao, beta. Khoob bada banna. Meri chinta mat karna."], [29.35, "BETA", "Bas two-three saal, Mummy. Phir wapas aa jaunga."], [32.71, "MUMMY", "(laughs) Mudna nahi! Jaate waqt peeche nahi dekhte!"]];
+const items = LINES.map(([t, s, txt]) => [t, `<span class="who ${s == "MUMMY" ? "M" : "B"}">${s}</span>${txt}`])
+  .concat(BEATS.map(([t, n]) => [t, `<span class="beat">${n}</span>`])).sort((x, y) => x[0] - y[0]);
+items.forEach(([t, h]) => { const tr = document.createElement("tr"); tr.dataset.t = t;
+  tr.innerHTML = `<td class="t">${t.toFixed(2)} s</td><td>${h}</td>`; tr.querySelector(".t").onclick = () => { a.currentTime = t; a.play(); }; rows.appendChild(tr); });
+bar.onclick = e => { const r = bar.getBoundingClientRect(); a.currentTime = (e.clientX - r.left) / r.width * TOTAL; a.play(); };
+function pick(k) { const t = a.currentTime, playing = !a.paused; a.src = "listen/H+S1-" + k + ".mp3?v=1795320979";
+  a.addEventListener("loadedmetadata", () => { a.currentTime = t; if (playing) a.play(); }, { once: true });
+  document.getElementById("bA").classList.toggle("on", k == "A"); document.getElementById("bB").classList.toggle("on", k == "B"); }
+document.getElementById("bA").onclick = () => pick("A"); document.getElementById("bB").onclick = () => pick("B");
+(function tick() { const t = a.currentTime; ph.style.left = pct(t); document.getElementById("clock").textContent = t.toFixed(2) + " s";
+  let on = null; rows.querySelectorAll("tr").forEach(tr => { tr.classList.remove("on"); if (+tr.dataset.t <= t + 0.01) on = tr; }); if (on) on.classList.add("on");
+  requestAnimationFrame(tick); })();
+</script>
+</body>
+</html>

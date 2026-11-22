@@ -1,0 +1,15 @@
+{
+ "board": "projects/darwaza-hi/board",
+ "jobs": [
+  {
+   "id": "S0-hall-gone-low",
+   "aspect": "9:16",
+   "refs": [
+    "projects/darwaza-hi/board/work/v3/S0-hall-gone-low-v1.png"
+   ],
+   "out": "projects/darwaza-hi/board/frames/S0-hall-gone-low.png",
+   "note": "v3 ref fix: one key hook and one switch plate only.",
+   "prompt": "Portrait 9:16 vertical frame. EDIT image 1 IN PLACE: keep everything exactly the same (camera, room, light, dust, dead lamp and web, curtain, dead plant, slips under the door, tipped parcel, chappals, chair leg). Change ONLY the back wall left of the door: there must be only ONE wooden key hook with keys and ONE white switch plate below it, the pair nearest the door (just left of the door frame). REMOVE the other key hook and the other switch plate further left (between the photo and the door): plain faded wall there. No text."
+  }
+ ]
+}

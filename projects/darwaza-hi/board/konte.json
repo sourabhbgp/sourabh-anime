@@ -1,0 +1,1332 @@
+{
+ "title": "Darwaza",
+ "fps": 30,
+ "note": "Story v3 (STORY-V3.md, approved; Hook option A in HOOK-3S.md; the wall fall in H-FALL-PLAN.md). About 1:58.0: the cuts sum to 116.5 s and the reel ends on 1.5 s of black. Plain cut list: V3-PLAN.md. Set, states, faces and join audits: DETAILS.md (the 'Story v3' part is newest and wins). Fixed set for the whole reel: one hall, every camera on the inner side looking toward the door (his chair near LEFT, her chair facing us, door far upper RIGHT, window on the right wall); never a reverse, never mirror a drawing. Hook H (0:00 to 0:05.1): H-00 (new close faces H-00a/b), H-01 (H-01b), H-02 (H-02a), the wall fall H-05, H-06, H-07 on S0-hall-doorcorner. H-01a is no longer in the Hook: it ends the wait in S3-05. Scene 1 (0:05.1 to 0:27.5): S1-01, S1-02, S1-03, S1-07, S1-08 (S1-04, S1-05, S1-06 out of the cut list; frames kept on disk). Scene 2 (0:27.5 to 0:56.5): all approved cuts, gaps tightened. Scene 3a (0:56.5 to 1:06.0, no words): S3-A1 to S3-A3. Scene 3b (1:06.0 to 1:16.0): S3-B1, S3-03 to S3-06 (S3-01, S3-02 dropped). The floor (1:16.0 to 1:22.0): S3-07 (H-07, f, g, j). The end E (1:22.0 to 1:58.0): E1 the call (E1-01 to E1-04), E2 the days (E2-01 to E2-03, one locked picture), E3 the sweater and the zoom out (E3-01 to E3-03). The son is never seen after S1 and never arrives. Refs (S0-REF) gate every scene that uses them: new in v3 are S0-mummy-hurt, S0-hall-gone-low (also used as E2-03) and S0-hall-gone-master; S0-hall-doorcorner is still to approve. No music in the Hook; the bansuri enters at 0:23, is silent 1:16 to 1:30, returns at 1:30, opens at 1:43.",
+ "cuts": [
+  {
+   "id": "S0-REF",
+   "refs": true,
+   "secs": 0,
+   "panels": [
+    {
+     "img": "frames/S0-mummy-old.png",
+     "name": "Old Mummy (about 60)",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "H",
+      "S3",
+      "E"
+     ],
+     "note": "Character sheet, grey sheet background, the drawing style of projects/thoda-waqt-hi/board/frames/S0-mother.png (flat anime cel, clean ink, one shadow tone; attach it): the SAME woman twelve years older, about 60, a little thinner, cheeks less full with a soft hollow under the cheekbone, fine lines at the eye corners and two soft smile lines, softer jaw, realistic eye size (not 75, not gaunt). Salt and pepper hair, grey all through and whitest at the temples, combed back into a neat low bun at the nape, middle parting, no sindoor, small maroon bindi. Thin gold full-rim oval reading glasses on her nose. Faded soft cotton saree, washed-out rose-beige with a thin maroon border, pallu over the left shoulder, back hem brushing the floor; plain maroon blouse with elbow sleeves; dull maroon-brown wool shawl with a thin cream border over both shoulders, ends loose in front (NOT mustard). Barefoot, thin silver toe ring, two thin gold bangles on the right wrist, small gold studs. Four views: (1) front full figure standing, (2) side full figure facing right, (3) seated on a plain wooden dining chair at a small wooden table, hands folded on the table edge, (4) face close-up, three-quarter, calm with a small closed smile. Eyes dry, no tears. No text on the sheet."
+    },
+    {
+     "img": "frames/S0-hall-evening.png",
+     "name": "The hall, evening (master)",
+     "kind": "place",
+     "aspect": "9:16",
+     "scenes": [
+      "H",
+      "S3",
+      "E"
+     ],
+     "note": "Character-free MASTER wide of the hall, present day, evening, painted interior in the style of projects/thoda-waqt-hi/board/frames/S0-entrance.png (attach it and S0-kitchen.png). Draw at the largest size: later frames are crops or edits of it. Camera at the INNER (dining) end, standing eye height, looking down the long hall (about 4.2 m wide, 8 m long) into the far RIGHT corner, floor visible in the bottom quarter. Near LEFT, low: his plain wooden slatted dining chair, back to camera, a mustard hand-knit sweater hung on it (shoulders over the top rail, sleeves down the back, a little faded, dust on the shoulders). Middle: a small square wooden table with a crochet mat, two steel plates with katoris and steel glasses laid (one at his chair, one at hers), a lidded steel dal pot and a lidded round roti box in the middle; HER chair across the table facing us, empty. One warm pendant lamp with a cream cloth shade hangs low over the table: the only warm light, the tube light off. Beyond, the living part: a two-seater cane sofa against the LEFT wall facing right, clear glossy pale beige 60 cm tiles down the middle. Far end (the door wall): a small wooden-framed photo of a man about 50 on the LEFT part above a low sideboard (plain, no garland, small); the front door RIGHT of centre about 1 m from the far right corner: solid teak-brown panelled wooden door, shut, hinges on its left, steel handle on the right, a thin bright strip of light under it; a plain beige chime box (no text) just above the door frame; a knee-high wooden shelf between the door and the corner with a TALL stack of plain brown unopened courier boxes reaching just below the chime box (no logos, no readable text). RIGHT side wall near the far corner: a window with steel grille bars and thin pale curtains half drawn, cool blue dusk outside. Walls pale cream, faded, a few peeled patches near the door and above the skirting. A ceiling fan (off) over the living part. Bengaluru middle-class home, tidy and comfortable, no poverty props. Light: one warm source in a cool blue field. No people, no text anywhere."
+    },
+    {
+     "img": "frames/S0-hall-floor.png",
+     "name": "The hall from the floor, evening (RETIRED 2026-11-22: the fall now ends at the door wall, see S0-hall-doorcorner)",
+     "kind": "place",
+     "aspect": "9:16",
+     "scenes": [],
+     "note": "The SAME hall as S0-hall-evening (same door, chime box, parcel shelf, window, tiles, light), empty, seen from a camera lying ON the floor tiles (lens about 3 cm up) about 3.5 m from the front door, long-lens look, focus on the bottom of the door. Exact composition (percent of the 9:16 frame, x from left, y from top), S3 reuses it unchanged: floor line where the tiles meet the door wall at y 56, glossy tile lines converging toward the door; the shut door small and far at x 55 to 68, y 38 to 56; the gap under the door a thin pale warm-white strip at y 55.5 to 56 throwing a soft fan of light on the glossy tiles toward us to about y 60, the strip CLEAN (no shadows in it); the chime box tiny and dark at x 60 to 63, y 34 to 36; the tall parcel stack on its shelf at x 70 to 80, y 39 to 56, soft; the right wall window edge in cool blue at x 92 to 100, y 30 to 50, soft. Near tiles (y 60 to 100) soft and out of focus with a faint warm reflection of the pendant lamp behind the camera. Cool blue dusk in the hall, a little warm grazing light on the near tiles. No people, no glasses, no hand, no text."
+    },
+    {
+     "img": "frames/S0-hall-doorcorner.png",
+     "name": "The hall, the door corner from low, evening (before the fall)",
+     "kind": "place",
+     "aspect": "9:16",
+     "scenes": [
+      "H",
+      "S3",
+      "E"
+     ],
+     "note": "The SAME hall as S0-hall-evening (attach it; attach frames/S2-09b.png for the door, the left door frame, the key hook and the switch plate up close, frames/S2-02.png for the chime box, frames/S0-hall-floor.png for the evening light at floor level): the front door and the bare wall LEFT of it, seen LOW and close, present day, evening, NOBODY in it. Never mirror: the door hinges on its LEFT, handle on its right, the parcel shelf right of the door. Camera about 40 cm above the tiles (the eye of a person sitting on the floor), in the hall about 1.8 m out from the door wall, in front of the door's RIGHT part, turned back to the LEFT about 30 degrees: the door is near on the right and the bare wall left of it runs away to the left. Deep focus, everything sharp. Exact composition (percent of the 9:16 frame, x from left, y from top): the shut teak-brown panelled door x 50 to 88, y 14 to 66 (its right edge a little taller, nearer), steel handle at x 82, y 42; its LEFT wooden frame (architrave) a narrow strip at x 47 to 50, y 11 to 66; the plain beige chime box (no text, unlit) above the door at x 64 to 72, y 6 to 10 with its thin wire; the thin pale warm-white strip of light under the door at y 65.5 to 66.5, x 51 to 88, throwing a soft fan of light on the glossy tiles toward us to about y 71; the wall LEFT of the door x 0 to 47, pale cream, faded, a peeled patch of old paint beside the door frame at about x 38 to 46, y 34 to 46 (flaking at its edges), damp marks above the skirting; on it the wooden key hook with keys at x 22 to 36, y 30 and the white switch plate at x 27 to 34, y 37 to 41; the skirting and floor line from y 66 at the door frame rising to y 60 at the left border (the wall recedes); glossy pale beige 60 cm tiles from y 60 down, tile lines running away. At the RIGHT border x 92 to 100, y 46 to 68, soft and cut by the frame: the near end of the knee-high parcel shelf and its two lowest dusty boxes. ON THE FLOOR, the cause of the fall (this is the before state): ONE plain brown courier box, medium, about knee-low (a 35 cm cube), brown tape, one plain white label with no readable text, standing on the tiles about 60 cm out from the door, in front of the door's LEFT part and the left frame, at x 35 to 55, y 61 to 74 (it hides the left part of the light strip): his newest parcel, too heavy for her to lift onto the full stack. Lived in, a little messy: a pair of worn rubber chappals kicked askew against the skirting at x 8 to 20, y 60 to 64, dust along the skirting. LIGHT: cool blue dusk; a faint warm glow of the far table lamp grazing the tiles from the LEFT behind the camera; the strip under the door is the brightest warm line in the frame. No people, no text anywhere."
+    },
+    {
+     "img": "frames/S0-mummy-young.png",
+     "name": "Young Mummy (about 48), golden late afternoon",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S1",
+      "S2"
+     ],
+     "note": "EDIT of projects/thoda-waqt-hi/board/frames/S0-mother-evening.png (attach it; the approved last-reel Mummy; keep her face, build, braid and drawing style EXACTLY: flat anime cel, clean ink, one shadow tone). Change ONLY: (1) the saree to bright rose-pink cotton with a thin maroon border (the same design old Mummy wears faded in S0-mummy-old; attach it for the border only, never for the face), pallu over the left shoulder; (2) the mustard blouse to a plain maroon cotton blouse with elbow sleeves (NO mustard anywhere on her: the hand-knit sweater owns that colour); (3) REMOVE the red sindoor from the hair parting and REMOVE the black-bead chain (she is a widow already: Papa's photo is on the wall); bindi small and maroon; (4) hair: the same long braid, neater for the day, fewer loose strands, a few grey strands at the temples; (5) two thin gold bangles on EACH wrist, small gold studs, barefoot, thin silver toe ring. Age: about 45 to 48, round soft face, smooth forehead, only fine lines at the eye corners, realistic eye size. Four views on a plain grey sheet: (1) front full figure standing, (2) side full figure facing RIGHT, (3) three-quarter standing, holding a mustard hand-knit cable-knit crew-neck pullover up in front of her by its two shoulders with both hands (the sweater of S0-hall-evening, attach it, but NEW: bright, clean, no fading or dust), (4) face close-up three-quarter, a small proud closed smile with an eye crinkle. Eyes dry, no tears. No text on the sheet."
+    },
+    {
+     "img": "frames/S0-son-22.png",
+     "name": "The son at 22, travel clothes",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S1"
+     ],
+     "note": "EDIT of projects/thoda-waqt-hi/board/frames/S0-lead-jacket.png (attach it and S0-lead.png; the approved lead, phase 2 face; keep face, hair, build, the faded denim jacket and the locked navy ringer tee with mustard crew collar and cuffs EXACTLY). His GOLD eye is his RIGHT eye (picture LEFT in the front view). Change ONLY: the black shorts to plain black full-length straight trousers; the white flip-flops to plain white low sneakers (no logo); add a charcoal-grey backpack (no logo) worn on his RIGHT shoulder by one strap; a black phone in his right hand in view 1. Add the travel suitcase beside him in view 1: a bottle-green hard-shell trolley suitcase, medium size (top at his hip), black wheels, black telescopic handle pulled up, no logo, no tags. Four views on a plain grey sheet: (1) front full figure standing, left hand on the suitcase handle at his left side, (2) side full figure facing RIGHT, (3) BACK view full figure (the backpack on the right shoulder, jacket back, hair from behind), (4) face close-up three-quarter, a warm easy grin with the eyes OPEN (no crescent), brows relaxed. Never cocky (no smirk, no chin up). Eyes dry. No text on the sheet."
+    },
+    {
+     "img": "frames/S0-hall-morning.png",
+     "name": "The hall, past, golden late afternoon (master)",
+     "kind": "place",
+     "aspect": "9:16",
+     "scenes": [
+      "S1",
+      "S2"
+     ],
+     "note": "EDIT of frames/S0-hall-evening.png (attach it): the SAME room from the SAME camera, every wall, door, window, table, chair, sofa, cabinet, shoe rack, key hook, switch plate, fan and the small framed photo of Papa in the same place and size. Twelve years earlier, golden late afternoon, about 5 pm. Change ONLY: (1) light: the pendant lamp OFF; bright low gold late-afternoon sun through the right-wall window, curtains drawn open, laying long warm gold bars across the tiles toward the left; the strip under the shut front door bright warm gold; the whole room warm and airy (no blue dusk); outside the window, sunny green leaves; (2) walls freshly painted cream: no peeled patches, no damp mark; (3) the tall stack of courier boxes REMOVED: the knee-high shelf right of the door holds only a small money plant in a pot and a pair of rubber chappals; (4) the mustard sweater REMOVED from his chair (near left): the bare slatted chair back; (5) the table: no plates, pots, glasses or phone; on the crochet mat two steel knitting needles and a ball of the same mustard wool, and one steel tumbler of tea; (6) on the open floor about 1.5 m beyond the table, on the hall's centre line: a bottle-green hard-shell suitcase lying flat and OPEN (lid hinged on its right side and lying open toward the left wall), half packed with folded clothes; a charcoal-grey backpack leaning against the end of the cane sofa. No people, no text anywhere."
+    },
+    {
+     "img": "frames/S0-house-morning.png",
+     "name": "The lane and our house, golden dusk (last reel's street)",
+     "kind": "place",
+     "aspect": "16:9",
+     "scenes": [
+      "S1"
+     ],
+     "note": "Golden-dusk LIGHT EDIT of last reel's street master projects/thoda-waqt-hi/board/frames/S0-street.png (attach it; attach S0-gate.png for our gate). Our house is last reel's house, UNCHANGED: never invent or re-angle a place. Keep the SAME camera, framing and 16:9 shape, the SAME row of linked houses along the lane, OUR house (second from the LEFT: flat roof with four small vents, porch with a hanging lamp, wooden front door, iron gate between two pillars, big front window with a curtain), the neighbour's tiled-roof house on the left, the two-storey yellow house with the outside stair, the trees, the electric pole, the street lamps, the half-built house on the right, every wall and kerb. Change ONLY the light and weather: (1) golden dusk, about 6 pm: warm low sun from the far end of the lane, long soft gold light along the walls, a warm gold-to-pink sky with soft clouds (no night blue, no rain); (2) the road and pavement DRY: no wet shine, no puddles, no reflections, no rain; (3) street lamps and the porch lamp OFF (still daylight); our window warm but not lamp-lit. No people, no vehicles, no text, no readable signs. Shots outside (S1-07) are 9:16 crops of this plate plus the people, the open gate and door and the taxi."
+    },
+    {
+     "img": "frames/S0-mummy-ill.png",
+     "name": "Mummy a few years on, unwell (shawl)",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S2"
+     ],
+     "note": "EDIT of frames/S0-mummy-young.png (attach it; the approved young Mummy; keep her face, build, braid and drawing style EXACTLY: flat anime cel, clean ink, one shadow tone). Attach frames/S0-mummy-old.png for the SHAWL ONLY, never for the face. The same woman a few years later (about 50), unwell with a fever. Change ONLY: (1) hair: a clear silver-grey streak at each temple (more grey than the young sheet, far less than S0-mummy-old), the same long braid, a little looser, a few loose strands by the face; (2) unwell: skin a little paler, soft dark circles under the eyes, lips a little dry, upper lids a little heavy but the iris fully visible (ill is not old: NO extra wrinkles, the same round soft face, realistic eye size); (3) the shawl: the dull maroon-brown wool shawl with a thin cream border of S0-mummy-old (the same design; she lays it on the sweater in S4), here newer and a richer colour, wrapped over both shoulders and held closed at the front; (4) the same rose-pink cotton saree with the thin maroon border, a shade softer from washing; maroon blouse with elbow sleeves; two thin gold bangles on each wrist, small gold studs, barefoot, thin silver toe ring; no sindoor, no black-bead chain; NO mustard anywhere on her. Three views on a plain grey sheet: (1) front full figure standing, the shawl wrapped, both hands holding it closed at the chest; (2) seated on a plain wooden dining chair, three-quarter, a white digital stick thermometer in her right hand resting on her lap (a plain small grey display, no digits); (3) face close-up three-quarter, tired, a small soft closed smile, brows a little up in the middle, eyes open. Eyes dry, no tears. No text on the sheet."
+    },
+    {
+     "img": "frames/S0-mummy-hurt.png",
+     "name": "Old Mummy after the fall (wound, loose hair, cracked glasses)",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S3",
+      "E"
+     ],
+     "note": "Character sheet, grey sheet background, the drawing style of S0-mummy-old (attach it: flat anime cel, clean ink, one shadow tone; attach frames/H-07.png for the bump's place). The SAME woman as S0-mummy-old, after the fall, alone for days. Keep her face, build and age EXACTLY (about 60, truly aged, realistic eye size). What changes: (a) the wound above her RIGHT eyebrow, never treated; (b) hair LOOSE: the bun gone, salt and pepper hair hanging uncombed past her shoulders down her back, strands across her face; (c) the thin gold oval glasses CROOKED (right temple bent, frame lower on her right), the RIGHT lens (picture left when she faces us) cracked in a small spider web from its lower outer corner, the left lens whole; (d) the same faded rose-beige saree with the thin maroon border, crumpled and dusty at the hem, maroon blouse with elbow sleeves; (e) a little thinner and paler than the Hook, lips dry (ill is not old: no extra wrinkles). Two thin gold bangles on the right wrist, small gold studs, no sindoor. Five views: (1) front full figure standing, the shawl over both shoulders, barefoot, arms hanging; (2) BACK view full figure standing, the shawl on, the loose hair down her back, arms hanging, ONE worn rubber chappal on her LEFT foot, the right foot bare; (3) seated on a plain wooden dining chair, three-quarter, NO shawl, forearms bare below the elbow sleeves, hands resting on a table edge, shoulders a little drawn in from cold; (4) face close-up three-quarter, DAYS after: a dark brown-red DRY scab the size of a large coin above the right eyebrow, a yellow-green and violet bruise spread from it onto the right upper eyelid and the temple, glasses on and crooked with the cracked right lens; a soft happy small smile, both corners up, light eye crinkle, eyes OPEN; (5) face close-up, the FIRST NIGHT, glasses off: a raised dark-red lump the size of a large coin with a purple edge above the right eyebrow, the skin split in a short line at its top, ONE thin dark-red line dried from it down to the eyebrow; eyes half open, dazed. The wound is always DRY: no running blood, no pool, no gore, no bandage. Eyes dry, no tears, no wet streaks or shine on the cheeks. No anime marks (no sweat drops, blush lines, sparkles). No text on the sheet."
+    },
+    {
+     "img": "frames/S0-hall-gone-low.png",
+     "name": "The hall gone off, from low behind her chair (days later, dusk)",
+     "kind": "place",
+     "aspect": "9:16",
+     "scenes": [
+      "E"
+     ],
+     "note": "STATE EDIT of the approved H-02a view (attach frames/H-02a.png as the PLATE: the SAME low camera about 15 cm above the tiles behind HER chair, the same lens, the same hall, door, shelf, sofa, window, lamp and fan in the same place and size; attach frames/S0-hall-evening.png for the room and frames/S0-hall-doorcorner.png for the door wall). REMOVE old Mummy entirely (clean tiles and hall where she ran). Her chair's back leg stays at the near LEFT, the chair still pushed back as she left it. Days after the fall, nobody home, DUSK: low GOLD light through the right-wall window laying long warm bars across the tiles toward the left (the light of the day he left), the rest of the hall cooling to blue. Gone off: the shine gone from the tiles under a grey film of dust (the gold bars show the dust); the pendant lamp DEAD (bulb dark) with a long cobweb running from its shade to the ceiling fan; the curtain on the right window hanging off one hook, sagging; the potted plant on the shelf by the door a bare brown stalk with dry leaves on the tiles around the pot; FOUR small white paper slips (no text) pushed under the shut front door onto the tiles; his parcel lying TIPPED on its side at the foot of the wall LEFT of the door (corner crushed, tape split, as in H-07), the chip in the paint above it; the stack of boxes on the shelf up to the chime box, dusty; the strip under the door a thin gold line. A crumpled pair of worn chappals near the wall, one of them missing. Dust, not ruin: no broken things, no rubbish. Never mirror: door hinged on its LEFT, handle right, parcel shelf right of the door. No people, no text anywhere. Used unchanged as E2-03 (the hall without her)."
+    },
+    {
+     "img": "frames/S0-hall-gone-master.png",
+     "name": "The hall gone off, the master (days later, dusk)",
+     "kind": "place",
+     "aspect": "9:16",
+     "scenes": [
+      "E"
+     ],
+     "note": "STATE EDIT of the approved master frames/S0-hall-evening.png (attach it as the PLATE: the SAME camera, lens and framing, every wall, door, window, table, chair, sofa, sideboard, shelf, fan, lamp, photo in the same place and size; attach frames/S0-hall-gone-low.png for the decay so both views agree). Days after the fall, nobody, DUSK: low GOLD light through the right-wall window, a warm patch falling across the table and his chair (the only warm thing), the rest of the hall cool blue. Change ONLY the state: the pendant lamp DEAD (bulb dark), a long cobweb from its shade to the ceiling fan; a grey film of dust on the tiles, table and sofa, the tile shine gone; the curtain hanging off one hook; the plant a bare brown stalk, dry leaves under it; FOUR small white slips (no text) under the shut door; his parcel TIPPED on its side at the foot of the wall LEFT of the door; the stack up to the chime box; the mustard sweater on his chair as before (faded, dust on the shoulders); on the table: the two steel plates still laid (his with a little dried dal and a hard dried roti, hers empty), the lids off the dal pot and roti box, her phone lying dark (a dead black slab) beside her plate with dust on it, a steel glass with a water line dried inside. Her chair pushed in at her place. Dust, not ruin. Never mirror: door hinged on its LEFT, handle right, parcel shelf right of the door. No people, no text anywhere. The zoom out (E3-03) is built from this state."
+    }
+   ]
+  },
+  {
+   "id": "H-00",
+   "scene": "H",
+   "secs": 1.15,
+   "shot": "Close on her hopeless face (frame 0); the bell; her eyes lift and her head turns to the door: 'Sourabh?'",
+   "panels": [
+    {
+     "img": "frames/H-00a.png",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      3,
+      3,
+      94,
+      94
+     ],
+     "note": "FRAME 0. CLOSE: a closer version of H-01a (attach frames/H-01a.png as the CAMERA, SET, LIGHT and FACE ref: the SAME spot just right of his chair at seated eye height, only a longer lens; never a new angle; H-01a is 941 px wide, so this is a full redraw, not a crop). Her face about 40% of the frame width, face centre at x 58, y 34 (upper third), head, shoulders and the shawl to the upper chest. Near LEFT edge, very soft and dark: a sliver of the mustard knit shoulder of the sweater on his chair (x 0 to 14, never over her). Behind her, soft: the hall in cool dusk blue and, at the upper RIGHT, part of the shut front door (teak-brown panels, its top cut by the frame). The pendant lamp's warm pool on her face from above-left. The table edge, if seen, only below y 82. Hair FRESHLY combed into the neat low bun, glasses on. FACE (sad, hopeless, 2; round 6 wording, reel-expression): the inner ends of both brows tilted up and drawn together with a faint vertical crease; upper eyelids heavy over the top of the iris, the eyes dull and tired with small dim highlights, looking down to the LEFT at his empty chair; mouth closed, thin lips, both corners down, chin slightly raised; head a little lowered, shoulders sunk. No smile. Eyes dry, no tears, no wet streaks or shine on the cheeks. Old Mummy = the same woman as the S0-mother sheet twelve years older (attach S0-mummy-old): about 60 and truly aged, never made up: forehead lines, crow's feet, soft nasolabial lines, cheeks and jaw a little sagging, thin lips, a few age spots, dull skin, bony veined hands, no makeup, realistic eye size; salt and pepper hair, thin gold oval reading glasses, faded rose-beige cotton saree with a thin maroon border, maroon blouse, dull maroon-brown wool shawl with a cream border, two thin gold bangles on the right wrist, barefoot. No sindoor. No anime marks (no sweat drops, blush lines, sparkles)."
+    },
+    {
+     "img": "frames/H-00b.png",
+     "note": "Same camera, set, light and framing as H-00a (the room and the sweater sliver pixel-identical; her head and shoulders redrawn for the turn at the same size and place, base drawing for the motion step's in-betweens). On the bell her eyes lift and her head turns to screen RIGHT toward the far door, shoulders turning with it (body turns with the head; head at most a little past three-quarter), face centre moving to about x 62, y 33. FACE (desperate trembling hope over the sadness, 3; round 6 wording): the inner ends of the brows still tilted up and worried while the outer ends lift; eyes widening, the upper lids lifted off the iris, a thin wet shine on the lower lids only (no tear falling, nothing on the cheeks), eyes fixed on the far door; mouth opening on 'Sourabh?', lips parted, the corners NOT turned up, a slight tremble. Not a bright happy face. Talking panel: lip flap on this drawing. Old Mummy = the same woman as the S0-mother sheet twelve years older (attach S0-mummy-old): about 60 and truly aged, never made up: forehead lines, crow's feet, soft nasolabial lines, cheeks and jaw a little sagging, thin lips, a few age spots, dull skin, bony veined hands, no makeup, realistic eye size; salt and pepper hair, thin gold oval reading glasses, faded rose-beige cotton saree with a thin maroon border, maroon blouse, dull maroon-brown wool shawl with a cream border, two thin gold bangles on the right wrist, barefoot. No sindoor. No anime marks (no sweat drops, blush lines, sparkles)."
+    }
+   ],
+   "action": "Frame 0: she sits ready, combed, hopeless, eyes down on his empty chair. The bell. Her eyes lift, her head turns to the door and her face opens: 'Sourabh?'",
+   "camera": "CLOSE, the H-01 camera with a longer lens (a closer version of H-01a). Already PUSHING at frame 0: 1.00 to 1.05 over the cut (about 4% a second, motion visible from the first frame). a to b: her eyes lift at 0.25 s, the head turn 0.25 to 0.55 s (the motion step draws it; board: 4-frame swap). Join OUT: HARD cut on action at 1.15 (she shoves up off the table; close to medium is about 1.8 times: a clear change).",
+   "motion": "Normal speed. Life: the push; her eyes lift before the head (thought first). Lip flap on b from 0.55.",
+   "dialogue": [
+    "MUMMY (desperate hope, fast), from 0.55 s: Sourabh?"
+   ],
+   "sound": "BELL 1 'ding' at 0.00 with a hard front edge, about -3 dB peak, no room fade before it; the 'dong' at 0.50, ducked under her voice. 'Sourabh?' 0.55 to 1.07. Quiet room, the lane far. No music."
+  },
+  {
+   "id": "H-01",
+   "scene": "H",
+   "secs": 0.5,
+   "shot": "Medium: she shoves up from the table, half risen, calling (H-01b only; H-01a now lives in S3-05)",
+   "panels": [
+    {
+     "img": "frames/H-01b.png",
+     "note": "Same camera and set as H-01a. On the bell: her head turns to screen RIGHT toward the far door and her shoulders and chest turn with it (body turns with the head, head at most a little past three-quarter), she is half risen, both hands pushing on the table edge, her chair starting to slide back, the shawl end swinging. FACE (surprised joy, 3), seen three-quarter: brows up at both ends, eyes wide and shining, lower lids pushed up by lifted cheeks, mouth open in a big smile mid-word ('Sourabh?'), teeth may show, eyes OPEN (no crescent), years fall off her face; lamp light warm on her face. Talking panel: lip flap on this drawing. Old Mummy = the same woman as the S0-mother sheet twelve years older (attach S0-mummy-old): about 60, a little thinner, fine lines only at the eye corners and smile lines, realistic eye size, salt and pepper hair in a neat low bun, thin gold oval reading glasses, faded rose-beige cotton saree with a thin maroon border, maroon blouse, dull maroon-brown wool shawl with a cream border, barefoot. Eyes dry, no tears, no wet streaks or shine on the cheeks. No anime marks.",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      2,
+      2,
+      96,
+      96
+     ]
+    }
+   ],
+   "action": "Half risen, both hands pushing on the table edge, the chair scraping back, calling to the door.",
+   "camera": "MEDIUM, the H-01 camera (seated eye level just right of his chair; sweater shoulder soft at the left edge). Join IN: HARD cut on action at 1.15 (from the close H-00b: size about 1.8 times, same side, her face stays right of centre: eye trace under 15%). The push continues at the same speed 1.00 to 1.02. Join OUT: HARD cut on action at 1.65 as she leaves the chair (into H-02).",
+   "motion": "Normal speed. Life: the chair sliding back, the shawl end swinging. Lip flap on 'Aayi beta,'.",
+   "dialogue": [
+    "MUMMY (desperate hope, fast), from 1.35 s (0.20 into the cut): Aayi beta,"
+   ],
+   "sound": "A gasp right behind 'Sourabh?' (no gap over 0.3 s), the chair scraped back hard at 1.20. 'Aayi beta,' from 1.35, running over the cut into H-02."
+  },
+  {
+   "id": "H-02",
+   "scene": "H",
+   "secs": 0.6,
+   "shot": "Low insert: she runs too fast toward the door (one drawing; the trip happens at the door, next cut)",
+   "panels": [
+    {
+     "img": "frames/H-02a.png",
+     "note": "Low insert, camera about 15 cm above the tiles behind HER chair (inner side), looking up the hall toward the door. Near LEFT, big and dark: the back right leg of her wooden chair, upright, the chair just pushed back. She runs away from camera, up and to the RIGHT, fast and careless with excitement: a long eager stride, body leaning forward, arms pumping, the rear foot pushing off (heel up, toes on the tile), the front bare foot landing quick and flat ahead, silver toe ring; the faded rose-beige saree hem with its thin maroon border flying FREE behind her ankles, nowhere near the chair. Glossy tiles with her reflection, the hall soft beyond (lived in: clothes on the sofa, wilted plant, dusty parcels), the shut door far and small at upper right with its thin bright strip. Same hall and light as S0-hall-evening. Approved, kept unchanged (H-FALL-PLAN.md). The one drawing of the run: an eased push carries it, the cut goes on her next stride. The parcel by the door is too small to read at this distance; it is not added here."
+    }
+   ],
+   "action": "Two quick careless barefoot steps toward the door, too fast with excitement, eyes on the door.",
+   "camera": "LOW INSERT (about 15 cm), behind her chair, looking up the hall to the door. Eased push 1.00 to 1.04 toward her. Join IN: HARD cut on action at 1.65 (she leaves the chair; first footfall 1.68). Join OUT: HARD cut at 2.25 on her next stride (into H-05).",
+   "motion": "Normal speed. One drawing (H-02b is dropped: no slip). The second stride lands on the cut into H-05 (cut on action, she keeps moving up and right).",
+   "dialogue": [
+    "(end of 'Aayi beta,' to about 2.05; 'aay...' starts at 2.12 and runs into H-05)"
+   ],
+   "sound": "Bare feet slapping the tiles: 1.68 and 1.93. Her voice over it. No music."
+  },
+  {
+   "id": "H-05",
+   "scene": "H",
+   "secs": 0.47,
+   "shot": "Low by the door: her toes catch his parcel on the floor and she pitches forward toward the door frame",
+   "panels": [
+    {
+     "img": "frames/H-05a.png",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      3,
+      3,
+      94,
+      94
+     ],
+     "note": "Drawn on frames/S0-hall-doorcorner.png (attach it as the PLATE; it must be approved first: the same camera, door, left frame, chime box, wall, key hook, switch plate, chappals, shelf edge, tiles and light, every line in the same place). Attach S0-mummy-old for her, frames/H-02a.png for the run, her clothes and the light on her. Add old Mummy at the instant of the TRIP: she has run in from the LEFT, fast and careless, eyes up on the door (not on the floor), and her RIGHT bare foot has struck the parcel: her toes and the top of her foot jammed against the box's near face low down, the box shoved a few centimetres and tipping onto its far bottom edge; her left foot behind her, already off the tiles; her whole body pitching forward and to the RIGHT toward the left edge of the door frame, about 35 degrees off upright, both arms flung forward and out, hands open, too late to catch anything; the shawl and pallu swinging forward, the bun jolted, her glasses still on her nose, sliding. Seen from behind-right (lost profile): her right cheek, ear and the side of the glasses; FACE (shock, 3): brows shooting up, eye wide, mouth a small open gasp. She fills about x 8 to 60, y 22 to 74; her head at about x 40 to 50, y 26 to 34, about a forearm short of the wall; the foot and the box low centre at x 32 to 55, y 61 to 74 so the cause reads at a glance. The box is the SAME box as on the plate (plain brown, tape, blank white label). Physics: her toes ON the box (contact), nothing floats, the saree hem free of the box. The door, the strip and the wall unchanged. Not comic: no speed lines, no blur on the face, no cartoon pose. Old Mummy = the same woman as the S0-mother sheet twelve years older (attach S0-mummy-old): about 60, a little thinner, fine lines only at the eye corners and smile lines, realistic eye size, visibly old (lines, soft sagging skin, a few age spots, no makeup), salt and pepper hair in a low bun, thin gold oval reading glasses, faded rose-beige cotton saree with a thin maroon border, maroon blouse, dull maroon-brown wool shawl with a cream border, barefoot, thin silver toe ring, two thin gold bangles on the right wrist. No anime marks. Eyes dry."
+    }
+   ],
+   "action": "At the door end: her toes catch his newest parcel left on the floor and she pitches forward toward the door frame, arms out, too late.",
+   "camera": "LOW (about 40 cm), the door-corner camera (S0-hall-doorcorner), in front of the door's right part looking back left along the wall. Eased push 1.00 to 1.05 toward the box (fast, under the action). Join IN: HARD cut on action at 2.25 (her stride from H-02; she still moves up and right). HOLD the drawing through 0.32 s of near silence (she is in the air, the wall coming). Join OUT: HARD cut at 2.72, fully in on the knock (H-06).",
+   "motion": "Normal speed, one key drawing; the motion step may add one GIF in-between before it (her right foot swinging into the box). The box tips on the trip sound (3.50).",
+   "dialogue": [
+    "MUMMY, 'aay...' (the last word, cut off by the box at 2.38)"
+   ],
+   "sound": "Her 'aay...' broken at 2.38 by the box: toes striking the cardboard, a dull hollow thump and a short scrape. Then everything sucked out: 0.3 s of near silence to 2.70 (do not trim it). No music."
+  },
+  {
+   "id": "H-06",
+   "scene": "H",
+   "secs": 0.43,
+   "shot": "Medium close along the wall: her forehead strikes the wall at the edge of the door frame, then she sinks",
+   "panels": [
+    {
+     "img": "frames/H-06a.png",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      2,
+      2,
+      96,
+      96
+     ],
+     "note": "NEW CAMERA, the impact (no plate of its own: build it from frames/S0-hall-doorcorner.png and frames/S2-09b.png for the cream wall, the left door frame, the peeled patch, the key hook and the switch plate; attach S0-mummy-old). MEDIUM CLOSE, camera at about 1 m height, close to the door wall and to the RIGHT of her (in front of the door), looking LEFT along the wall: the near left door frame and a sliver of the door's edge are a dark soft vertical band at the RIGHT border (x 88 to 100); the pale cream wall runs from it away to the left as a receding plane across the right half of the frame, the peeled patch and the key hook on it; the left half of the frame is the dim hall beyond, cool blue, very soft, a faint warm lamp glow far away (no furniture or photo featured). Old Mummy in PROFILE facing screen RIGHT, head and shoulders to the chest (head at x 50 to 72, y 24 to 42: face in the upper third), at the instant her FOREHEAD strikes the wall right beside the door frame (contact point x 73, y 32, on the peeled patch): her forehead flat against the wall, her head stopped, the bun and a few grey strands jolted forward past her face, a few flakes of old paint and a small puff of plaster dust bursting from the contact point; her glasses knocked off her nose, in the air in front of her face, tilted, about to fall; her shoulders still coming forward, both arms low and forward, hands BELOW the frame (no hands in frame). FACE (pain at impact, 3, profile): eye squeezed shut, brow pinched down, nose scrunched, mouth open in a short sharp gasp. Readable at phone size: the wall, her forehead on it, the paint dust. Not comic: no stars, no impact lines, no sweat drops, no bounce. No blood, no cut, no mark yet. Old Mummy = the same woman as the S0-mother sheet twelve years older (attach S0-mummy-old): about 60, a little thinner, fine lines only at the eye corners and smile lines, realistic eye size, visibly old (lines, soft sagging skin, a few age spots, no makeup), salt and pepper hair in a low bun, thin gold oval reading glasses, faded rose-beige cotton saree with a thin maroon border, maroon blouse, dull maroon-brown wool shawl with a cream border, barefoot, thin silver toe ring, two thin gold bangles on the right wrist. No anime marks. Eyes dry."
+    },
+    {
+     "img": "frames/H-06b.png",
+     "note": "Same camera and set as H-06a, about 0.2 s later (a GIF pair with H-06a: same wall, frame, light; only she, the glasses and the flakes move). She SINKS: her head has rebounded a few centimetres off the wall and drops, her knees buckling so her head is lower (head at x 44 to 66, y 40 to 58), her body sliding down along the wall and turning toward the camera (her right shoulder dropping toward us, her front coming round), her chin tipping down. FACE (dazed, 2): lids closed and soft, brows relaxed with the inner ends a little up, mouth slightly open, jaw loose. A faint red mark on her forehead above the right eyebrow where it struck (skin unbroken, no blood). The bun loosened, strands across her cheek. Her glasses falling past her chest at x 38 to 52, y 64 to 74 (above the 80 line), one temple open; the paint flakes drifting down; on the wall at the contact point (x 73, y 32, same place) a small fresh chip in the old paint. Hands still below the frame or soft at the bottom edge. No blood, no wound. Old Mummy = the same woman as the S0-mother sheet twelve years older (attach S0-mummy-old): about 60, a little thinner, fine lines only at the eye corners and smile lines, realistic eye size, visibly old (lines, soft sagging skin, a few age spots, no makeup), salt and pepper hair in a low bun, thin gold oval reading glasses, faded rose-beige cotton saree with a thin maroon border, maroon blouse, dull maroon-brown wool shawl with a cream border, barefoot, thin silver toe ring, two thin gold bangles on the right wrist. No anime marks. Eyes dry."
+    }
+   ],
+   "action": "Her forehead strikes the wall right at the edge of the door frame: a dull knock, paint flakes, her glasses fly off. Her knees go and she slides down the wall, turning toward us.",
+   "camera": "MEDIUM CLOSE, about 1 m high, beside the door looking LEFT along the wall (her right side, the same side of the line as H-05; she faces screen RIGHT as she moved). No push, no shake: the hard cut and the knock carry the impact. Join IN: HARD cut at 2.72 on the knock. a to b at 2.90 (GIF move; the motion step draws the sink). Join OUT: HARD cut on the body settling (3.15).",
+   "motion": "Normal speed, GIF approach (keys a and b plus in-betweens). A 2-frame hold on the contact, then the sink. Glasses fall through b.",
+   "dialogue": [],
+   "sound": "At 2.72 ('head_knock'): one dull, short, felt knock on plaster (low, close, not sharp, no ring, not comic). A small breath out, no cry. The glasses: a light metal click on the tiles at 3.00. Her body settles at 3.15 (the cut)."
+  },
+  {
+   "id": "H-07",
+   "scene": "H",
+   "secs": 1.95,
+   "shot": "The held frame: she lies at the foot of the wall by the door, the bump on her forehead, the door a body's length away, two feet under it",
+   "panels": [
+    {
+     "img": "frames/H-07.png",
+     "note": "Drawn on frames/S0-hall-doorcorner.png (attach it as the PLATE: the same camera, door, left frame, chime box, wall, key hook, switch plate, chappals, shelf edge, tiles and light, every line in the same place). Attach S0-mummy-old, frames/H-05a.png and frames/H-06b.png (her clothes, the box, the mark). Changes: the parcel has MOVED (see 3), so the strip under the door is clear along its whole width; these are added: (1) OLD MUMMY lying crumpled at the foot of the wall LEFT of the door, on her LEFT side, her front toward the camera, curled, knees drawn up a little; the TOP of her head against the wall at the foot of the left door frame (head x 34 to 50, y 54 to 66; her face about 16% of the frame width), her left cheek on the tile, face turned to camera three-quarter; her body angled out from the wall to the left and toward us: shoulder and shawl x 22 to 42, y 60 to 72, hip x 6 to 26, y 64 to 76; her legs run out of the LEFT border (no feet in frame); the saree and the shawl spread on the tiles, the bun loose, grey strands across her cheek and on the floor. (2) HER RIGHT ARM (the upper one) lying forward along the tiles in front of her chest toward the door, forearm flat, the HAND palm down at x 52 to 62, y 67 to 72 at the edge of the light fan, fingers together and loosely curled toward the strip, thumb on the near side, two thin gold bangles at the wrist: a plain, clear hand, sharp, normal size (not big, not blurred, five fingers). (3) THE PARCEL she tripped on, dragged by her foot: tipped onto its side beside her bent knees near the LEFT border at x 0 to 18, y 66 to 78, one corner crushed, the tape split, its blank label turned up. (4) HER GLASSES on the tiles in front of her face, between her face and us, at x 44 to 58, y 73 to 79, open, one temple bent, a lens catching the warm strip light (no crack visible). (5) THE BUMP: on her forehead a little above her right eyebrow (the side toward the camera), a round raised red swelling the size of a small coin with a soft purple edge, skin unbroken; NO blood, no cut. (6) On the wall at the left edge of the door frame, about x 44 to 48, y 39 to 43, a small fresh chip in the old paint, two or three paint flakes on the floor below it. (7) In the strip under the door, two dark FEET SHADOWS (someone standing on the mat outside) at x 61 to 67 and x 70 to 76, breaking the strip and stretching as two dark fingers into the light fan toward her hand; they must read at phone size. FACE (dazed and hopeless, 2): eyes HALF OPEN, upper lids heavy, iris partly visible, unfocused, looking low to screen RIGHT toward the strip under the door; brows soft, inner ends a little up; mouth slightly open, slack; cheeks slack. Eyes dry, no tears. Nothing important below y 80 (only the tiles). LIGHT: as the plate: cool blue dusk, the strip the brightest warm line, the far lamp grazing warm from the left behind the camera onto her shawl, cheek and hand. Old Mummy = the same woman as the S0-mother sheet twelve years older (attach S0-mummy-old): about 60, a little thinner, fine lines only at the eye corners and smile lines, realistic eye size, visibly old (lines, soft sagging skin, a few age spots, no makeup), salt and pepper hair in a low bun, thin gold oval reading glasses, faded rose-beige cotton saree with a thin maroon border, maroon blouse, dull maroon-brown wool shawl with a cream border, barefoot, thin silver toe ring, two thin gold bangles on the right wrist. No anime marks. Here: glasses OFF (on the floor), bun loosened. S3 reuses this frame unchanged for 10.5 s."
+    }
+   ],
+   "action": "She lies crumpled at the foot of the wall, her head against it, the bump rising on her forehead, eyes half open on the light under the door. His parcel lies by her knees. A body's length away, under the shut door, two feet stand in the strip of light. The bell rings again, muffled. She cannot get up.",
+   "camera": "LOW (about 40 cm), the door-corner camera again (the same picture as H-05, she now on the floor: pictures that answer each other). LOCKED: no move (S3-07 holds it again). Join IN: HARD cut on the body settling at 3.15, fully in on it. Join OUT: dissolve 0.8 s into S1-01 at 5.10 (time jump; her young voice from 4.60 carries the join).",
+   "motion": "Stunned: picture at normal speed, sound muffled. Life right after the cut: the feet shadows shift weight once; one slow blink on bell 2 (3.70, she hears it); a loose grey strand by her lips lifts and falls with her breath; dust motes in the light fan.",
+   "dialogue": [],
+   "sound": "The body settling on the tiles at 3.15 (dull, soft), then snap to muffled (low-pass, as through water), a faint high ring in her ears. BELL 2 at 3.70, muffled and far. Her young voice from Scene 1 begins at about 4.60 ('Haan...')."
+  },
+  {
+   "id": "S1-01",
+   "scene": "S1",
+   "secs": 2.4,
+   "shot": "Knee-low on the open suitcase and their feet; the door stays where it was in the floor frame, the picture warms",
+   "panels": [
+    {
+     "img": "frames/S1-01.png",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      2,
+      2,
+      96,
+      96
+     ],
+     "note": "Same hall as S0-hall-morning (attach it; DETAILS.md 'Scene 1'): golden late afternoon about 5 pm, the pendant lamp OFF, low warm sunlight through the right-wall window laying long gold bars across the tiles toward the left, fresh cream walls, the door teak-brown, hinges on its LEFT as seen from inside, the knee-high shelf right of the door holds a small money plant and a pair of rubber chappals (NO parcels). Camera knee-low (about 30 cm up) on the hall's centre line just past the table's far edge, long-lens look, aimed at the front door. The DOOR sits EXACTLY where it is in H-04 (attach frames/H-04.png for its place only): shut, x 55 to 68, y 38 to 56, its gap strip a bright gold line at y 55.5 to 56 throwing a warm fan of light on the tiles. Near, at the LEFT, x 0 to 40, y 60 to 80, soft: the open bottle-green suitcase lying flat, folded clothes inside, its lid open to the left (it sits where her cheek was in H-04). Mid-ground beyond the suitcase, sharp, x 18 to 50, y 44 to 60: two pairs of feet on the tiles: HIS white sneakers and black trouser hems, pointing toward camera-left; just behind his heels to the right, HER bare feet with a thin silver toe ring and the rose-pink saree hem with its thin maroon border, pointing left at him, her heels lifted off the floor (she is reaching up to his shoulders). Their legs leave the frame top. Glossy gold-lit tiles; the shelf right of the door with the money plant and chappals, soft. Nothing important below y 80. No faces in frame."
+    }
+   ],
+   "action": "Her young voice has started over the held frame. The picture dissolves from the cold floor by the door to a gold late afternoon: an open suitcase and two pairs of feet. Her heels lift as she reaches up to his shoulders.",
+   "camera": "v3 (5.10 to 7.50): dissolve 0.8 s in from H-07 (5.10 to 5.90), counted inside this cut; 'Haan... ekdum naap ka bana hai.' started at 4.60 over H-07 and ends about 7.40. KNEE-LOW, long lens, the door far on screen right. Join IN: dissolve 0.8 s from H-07 (time jump), counted inside this cut; H-07 keeps its full hold. Since the fall moved to the door wall (H-FALL-PLAN.md) the door no longer matches H-07's spot: it is a plain time dissolve, the voice carries it. Then a slow eased push 1.00 to 1.04.",
+   "motion": "Life after the dissolve: her heels lift and settle once (the pat), his right sneaker taps once, dust motes in the gold fan. Cut out soft (6 frames) on her second pat.",
+   "dialogue": [
+    "MUMMY (proud, normal), from -0.5 s, under H-07: Haan... ekdum naap ka bana hai."
+   ],
+   "sound": "The Hook's muffled room opens out into a bright golden late afternoon on the dissolve: birds outside (a koel, mynas, a crow far off), a far pressure-cooker whistle from a neighbour, a soft fan. Her theme enters warm on the dissolve (a lullaby tune, a few notes)."
+  },
+  {
+   "id": "S1-02",
+   "scene": "S1",
+   "secs": 6.5,
+   "shot": "Master two-shot stacked in depth: the naap, then he lifts the sweater straight back out of the suitcase",
+   "panels": [
+    {
+     "img": "frames/S1-02a.png",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      3,
+      3,
+      94,
+      94
+     ],
+     "note": "Same hall as S0-hall-morning (attach it; DETAILS.md 'Scene 1'): golden late afternoon about 5 pm, the pendant lamp OFF, low warm sunlight through the right-wall window laying long gold bars across the tiles toward the left, fresh cream walls, the door teak-brown, hinges on its LEFT as seen from inside, the knee-high shelf right of the door holds a small money plant and a pair of rubber chappals (NO parcels). WIDE, camera standing eye height (about 1.5 m) on the RIGHT side of the table, near the table's right end, looking up the hall toward the door wall; floor visible in the bottom quarter. Near LEFT edge, low and soft: the table's right corner and the slatted back of HIS chair (bare), at most a quarter of the frame. Mid-ground on the open tiles, about 2.5 m from camera: the open green suitcase lying flat at x 30 to 62, y 64 to 74, folded clothes inside. Just beyond it, stacked in depth: HE stands nearer, LEFT of centre (x 20 to 48, feet at y 63), three-quarter toward camera-left, head bowed a little to the black phone in his right hand at chest height; SHE stands just behind him to the RIGHT (x 45 to 66, feet at y 60, higher and smaller), three-quarter to camera, holding the mustard hand-knit cable-knit sweater spread flat across his upper back by its shoulders, both palms pressing it flat on his shoulders (the naap), the sleeves hanging down his back; her face in view to the right of his shoulder. Far upper RIGHT: the shut door, its gold strip, the shelf with the money plant. Figures at most half the frame height; faces in the upper third. FACES: SHE (proud, 2): brows relaxed, eyes on the sweater at his shoulder, lower lids lifted by a small closed smile with an eye crinkle, mouth mid-word (talking panel). HE (careless, half-listening, 1): brows level and slack, lids half-lowered but iris visible, on his phone, mouth loose and flat with one corner just lifted, amused. Young Mummy = the S0-mummy-young sheet (attach it): about 45 to 48, round soft face, smooth forehead, only fine lines at the eye corners, realistic eye size, black hair in one long braid with a few grey strands at the temples, NO sindoor, small maroon bindi, bright rose-pink cotton saree with a thin maroon border, maroon blouse with elbow sleeves, two thin gold bangles on each wrist, small gold studs, barefoot with a thin silver toe ring. No black-bead chain. The son = the S0-son-22 sheet (attach it): the lead, phase 2 face, 22, messy black hair, his GOLD eye is his RIGHT eye (picture LEFT when he faces us), navy ringer tee with mustard crew collar and cuffs, faded denim jacket open over it, plain black full-length trousers, white sneakers. Strong and warm, never cocky (no smirk, no chin up), never weak (no hunch). Backpack leaning on the sofa end, not on him. Eyes dry, no tears, no wet streaks or shine on the cheeks. No anime marks (no sweat drops, blush lines, sparkles)."
+    },
+    {
+     "img": "frames/S1-02b.png",
+     "note": "Same camera, set and plate as S1-02a (in-place edit; nothing else moves). She has folded the sweater and pressed it flat into the open suitcase and is still crouched at the suitcase's RIGHT side, both palms resting on the folded clothes, face turned up to him. HE has stooped and lifted the sweater straight back out with his LEFT hand by one shoulder and now holds it up at his side, unfolded, sleeves dangling, the phone still in his right hand; he is laughing, head tipped toward her, eyes OPEN (no crescent), mouth open in a laugh mid-word (talking panel). Careless and warm, not mean: brows level, no frown. SHE (caught out, fond, 1 to 2): brows lifted softly in the middle, eyes on the sweater in his hand, lips closed with a small surprised smile that has not left. Young Mummy = the S0-mummy-young sheet (attach it): about 45 to 48, round soft face, smooth forehead, only fine lines at the eye corners, realistic eye size, black hair in one long braid with a few grey strands at the temples, NO sindoor, small maroon bindi, bright rose-pink cotton saree with a thin maroon border, maroon blouse with elbow sleeves, two thin gold bangles on each wrist, small gold studs, barefoot with a thin silver toe ring. No black-bead chain. The son = the S0-son-22 sheet (attach it): the lead, phase 2 face, 22, messy black hair, his GOLD eye is his RIGHT eye (picture LEFT when he faces us), navy ringer tee with mustard crew collar and cuffs, faded denim jacket open over it, plain black full-length trousers, white sneakers. Strong and warm, never cocky (no smirk, no chin up), never weak (no hunch). Eyes dry, no tears, no wet streaks or shine on the cheeks. No anime marks (no sweat drops, blush lines, sparkles)."
+    }
+   ],
+   "action": "She pats both shoulders flat: the naap, proud. She folds it and presses it flat into the suitcase. He laughs and lifts it straight back out by one shoulder, half his eye on his phone.",
+   "camera": "v3 (7.50 to 14.00): his line is trimmed in the take: '[laughs] Mummy... itna bhaari sweater kaun pehnega?' (the middle 'wahan heater hai, jacket hai' cut, about 2.7 s out). Pats about 8.2 and 9.5; 'Wahan ki thand alag hoti hai, beta.' about 7.9 to 10.1; his line about 10.8 to 13.9. WIDE two-shot from the right side of the table, standing eye level. Slow eased PUSH 1.00 to 1.06 over the whole cut (about 1.4% a second rising to 2% through b, no stop). a to b is a drawn move on one locked plate (hand-action method: her fold and press, his lift), not a crossfade.",
+   "motion": "a holds 2.2 s (pat, pat on 'thand' and 'beta'), then the fold and press (0.8 s), then his lift; b holds under his line. Cut out on action: he turns toward camera-left to his chair (cut on the turn, 3 frames of overlap into S1-03).",
+   "dialogue": [
+    "MUMMY (proud, normal), from 0.0 s: Wahan ki thand alag hoti hai, beta.",
+    "BETA (careless, fast), from 2.8 s: [laughs] Mummy, wahan heater hai, jacket hai... itna bhaari sweater kaun pehnega?"
+   ],
+   "sound": "Two soft pats on denim. Knit cloth rustle, the suitcase's folded clothes. His short laugh. Birds outside, fan. Theme under, warm, ducked under lines."
+  },
+  {
+   "id": "S1-03",
+   "scene": "S1",
+   "secs": 3.6,
+   "shot": "Over his back at his chair: he hangs the sweater on it; her hurt lands for one breath, then she covers it",
+   "panels": [
+    {
+     "img": "frames/S1-03a.png",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      2,
+      1,
+      96,
+      96
+     ],
+     "note": "Same hall as S0-hall-morning (attach it; DETAILS.md 'Scene 1'): golden late afternoon about 5 pm, the pendant lamp OFF, low warm sunlight through the right-wall window laying long gold bars across the tiles toward the left, fresh cream walls, the door teak-brown, hinges on its LEFT as seen from inside, the knee-high shelf right of the door holds a small money plant and a pair of rubber chappals (NO parcels). MEDIUM, camera seated eye height (about 1.2 m) just behind and slightly right of HIS chair at the table's near end, looking up the hall. Near LEFT, big and soft (at most a third of the frame): his back from behind (denim jacket, hair from behind, NO face), his left hand draping the mustard sweater over the chair's top rail, shoulders over the rail, one sleeve already hanging down the chair back; the phone in his right hand at his side. Beyond, CENTRE-RIGHT, sharp: SHE stands on the open tiles behind the open suitcase, risen from crouching, waist up, face at about 32% from the top, face about 17% of frame width, both hands loosely together at her waist, looking at the sweater on his chair. Behind her, far upper right: the shut door with its gold strip. Never a table across the bottom: at most the table's far-left corner low at the right edge. FACE (holding back hurt, 2): brows UP and drawn together in the middle, eyes open and dropping to the sweater on the chair, lips pressed closed, corners slightly down, chin a little up; still. Never anger: brows never down, no stare at him. Not crying. Young Mummy = the S0-mummy-young sheet (attach it): about 45 to 48, round soft face, smooth forehead, only fine lines at the eye corners, realistic eye size, black hair in one long braid with a few grey strands at the temples, NO sindoor, small maroon bindi, bright rose-pink cotton saree with a thin maroon border, maroon blouse with elbow sleeves, two thin gold bangles on each wrist, small gold studs, barefoot with a thin silver toe ring. No black-bead chain. The son = the S0-son-22 sheet (attach it): the lead, phase 2 face, 22, messy black hair, his GOLD eye is his RIGHT eye (picture LEFT when he faces us), navy ringer tee with mustard crew collar and cuffs, faded denim jacket open over it, plain black full-length trousers, white sneakers. Strong and warm, never cocky (no smirk, no chin up), never weak (no hunch). Eyes dry, no tears, no wet streaks or shine on the cheeks. No anime marks (no sweat drops, blush lines, sparkles)."
+    },
+    {
+     "img": "frames/S1-03b.png",
+     "note": "Same camera, plate, head and body as S1-03a: change ONLY her eyes, brows and mouth (feature paste on the locked head) and his hand: his left hand has let go of the sweater (now hanging on the top rail exactly as in S0-hall-evening, shoulders over the rail, sleeves down the back) and his shoulders start to turn toward the door. HER FACE (covering it with a smile, 2): brows still a little up in the middle, eyes lifting to him, lips closed in a small soft smile, both corners up a little, a faint eye crinkle. The smile stays SMALL and closed; the sad brows stay. Young Mummy = the S0-mummy-young sheet (attach it): about 45 to 48, round soft face, smooth forehead, only fine lines at the eye corners, realistic eye size, black hair in one long braid with a few grey strands at the temples, NO sindoor, small maroon bindi, bright rose-pink cotton saree with a thin maroon border, maroon blouse with elbow sleeves, two thin gold bangles on each wrist, small gold studs, barefoot with a thin silver toe ring. No black-bead chain. Eyes dry, no tears, no wet streaks or shine on the cheeks. No anime marks (no sweat drops, blush lines, sparkles)."
+    }
+   ],
+   "action": "He drapes the sweater one-handed over the back of his chair: 'Yahin rehne do. Aake pehnunga.' Her face takes it for one breath, brows up in the middle, eyes on the sweater. Then she covers it with a small smile before he looks. A taxi horn outside.",
+   "camera": "v3 (14.00 to 17.60): 'Yahin rehne do. Aake pehnunga.' about 14.3 to 16.0; HOLD 1.0 on her face 16.0 to 17.0 (feature paste at the end of the hold); the taxi horn at 17.1 takes us straight to the lane (S1-04, S1-05, S1-06 are out of the cut list; their frames stay on disk). Join OUT: soft cut 6 frames on the horn's tail into S1-07 (place change; the horn bridges). MEDIUM over his back, seated eye level, size 1.5 times or more than S1-02 (soft cut in on his turn, 6 frames). Slow eased PUSH 1.00 to 1.05 toward her. a to b: feature paste on her locked head (8-frame dissolve on the registered features) at 2.6 s, after the HOLD.",
+   "motion": "Life right after the cut: the sleeve swings and settles on the chair. Her blink at 1.9 s (after his line, before the smile). Cut out on the taxi horn.",
+   "dialogue": [
+    "BETA (casual, normal), from 0.1 s, his face hidden (no flap): Yahin rehne do. Aake pehnunga."
+   ],
+   "sound": "The wooden chair creaks under the sweater's weight. Line, then HOLD 1.0 in near quiet (birds only, the theme down to one held note). Taxi horn at 3.3 s from the lane: two short toots, through the window, real and small."
+  },
+  {
+   "id": "S1-07",
+   "scene": "S1",
+   "secs": 6.8,
+   "shot": "The reverse from the lane: he walks toward us, she waves him on from the doorway; he gets in and we pull away with the taxi",
+   "panels": [
+    {
+     "img": "frames/S1-07a.png",
+     "box": [
+      18,
+      26,
+      64,
+      64
+     ],
+     "note": "Same lane and house as the S0-house-morning slot (last reel's S0-street in golden dusk, our house UNCHANGED; attach it and projects/thoda-waqt-hi/board/frames/S0-gate.png): golden dusk, warm low sun from the far end of the lane, dry road, the gate open, the front door open inward (its hinges on the RIGHT as seen from the lane, the leaf swung in out of sight), the plain white taxi at the kerb to the RIGHT of the gate, nose to screen right. Use the street plate as one large plate (a tall crop around our house and the lane) (the cut starts on a crop and pulls back to the full plate). Camera standing eye height in the lane beside the taxi's rear door: near RIGHT edge, dark and soft, the white taxi's rear door edge and window pillar (at most a quarter of the frame). Inside the starting crop (x 18 to 82, y 26 to 90 of the plate): HE walks toward camera on the paved strip just outside the open gate, LEFT of centre, waist up and near (lower and bigger), wheeling the green suitcase with his left hand at picture right, backpack on his right shoulder; his head is just starting to turn back over his right shoulder toward the house (a quarter turn, body still facing us). Behind him, further and higher, small: SHE stands in the open doorway under the porch, one hand on the door frame, the other raised waving him on, laughing (her face small; no detail needed beyond an open laughing mouth and lifted cheeks). Golden dusk, long soft gold light along the lane. FACE (him): fond, a grin starting, eyes open, brows relaxed. The son = the S0-son-22 sheet (attach it): the lead, phase 2 face, 22, messy black hair, his GOLD eye is his RIGHT eye (picture LEFT when he faces us), navy ringer tee with mustard crew collar and cuffs, faded denim jacket open over it, plain black full-length trousers, white sneakers. Strong and warm, never cocky (no smirk, no chin up), never weak (no hunch). Young Mummy as S0-mummy-young. Eyes dry, no tears, no wet streaks or shine on the cheeks. No anime marks (no sweat drops, blush lines, sparkles)."
+    },
+    {
+     "img": "frames/S1-07b.png",
+     "note": "Same camera, plate and crop as S1-07a; she the same in the doorway, her arm higher (waving him on). HE has stepped nearer to the taxi (picture right of centre, still facing us): he has NOT turned; head straight to camera, a big warm grin, eyes OPEN (no crescent), and his RIGHT hand lifted up and backwards over his right shoulder, palm back toward her, a goodbye without looking. Suitcase still in his left hand. Never cocky (no smirk). The son = the S0-son-22 sheet (attach it): the lead, phase 2 face, 22, messy black hair, his GOLD eye is his RIGHT eye (picture LEFT when he faces us), navy ringer tee with mustard crew collar and cuffs, faded denim jacket open over it, plain black full-length trousers, white sneakers. Strong and warm, never cocky (no smirk, no chin up), never weak (no hunch). Eyes dry, no tears, no wet streaks or shine on the cheeks. No anime marks (no sweat drops, blush lines, sparkles)."
+    },
+    {
+     "img": "frames/S1-07c.png",
+     "box": [
+      18,
+      26,
+      64,
+      64
+     ],
+     "end": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "note": "Same plate and camera as S1-07a and b, with HIM GONE (he has got into the taxi at the right edge) and the taxi door edge at the right still there. Only SHE remains, small in the open doorway under the porch, her waving hand lowering to her chest, the other hand on the door frame. The full plate must be composed as the END frame of a slow pull back: the house, the porch, the open gate, the boundary wall, the trees and the gold lane, her small in the doorway at about x 22, y 52; the gold dusk lane. Young Mummy as S0-mummy-young. No text."
+    }
+   ],
+   "action": "From the lane: he wheels the suitcase toward the taxi; his head starts to turn back to her. She waves him on, laughing: no looking back. He grins, does not turn, lifts one hand backwards over his shoulder and gets in. The taxi pulls away and she gets small in the doorway.",
+   "camera": "v3 (17.60 to 24.40): his head starts to turn; 'Mudna nahi! Jaate waqt peeche nahi dekhte!' about 17.9 to 21.8; car door 22.0; the pull back from 22.3; SLOW 1 (1.8 s, 22.3 to 24.1): her wave slows, the hand stays up after the lane is empty, then comes down (2 new in-betweens of her arm in the motion step, between S1-07b and S1-07c). The bansuri ENTERS at 23.0 (1.5 s fade in) as the taxi pulls away. REVERSE from the lane (its own background: the house front), eye level, on the taxi's side. a and b on the same crop with a slow drift; then THE ONE MOVE of the scene: from 2.8 s, a slow eased PULL BACK from the crop to the full plate (scale about 1.55 to 1.00 over 1.8 s, easing out over the last 0.8 s) with a slight drift to screen right: we leave with the taxi. Join IN: soft cut 6 frames on his turn (screen direction: he went out of the door and now walks toward us; exit to screen RIGHT). a to b to c: drawn moves on one locked plate (his head and arm, then he leaves frame right), never crossfades of two drawings of him.",
+   "motion": "Life: leaves stir, her sari pallu lifts in the late afternoon breeze, his backpack bounces once. He exits frame right at 2.7 s; the taxi door thuds shut off frame right at 2.9 s, the pull starts with the engine.",
+   "dialogue": [
+    "MUMMY (happy, fast), from 0.2 s, from the doorway, a little distant: [laughs] Mudna nahi! Jaate waqt peeche nahi dekhte!"
+   ],
+   "sound": "Suitcase wheels on the paving. Her line from the doorway (outdoor perspective, a little distant). Car door thud, the engine pulls away to the right and fades. Birds and the lane. The theme rises a little with the pull back, then thins."
+  },
+  {
+   "id": "S1-08",
+   "scene": "S1",
+   "secs": 3.1,
+   "shot": "Inside, the master: she shuts the door; near us, the sweater on his chair",
+   "panels": [
+    {
+     "img": "frames/S1-08a.png",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      1,
+      1,
+      98,
+      98
+     ],
+     "note": "EDIT of frames/S0-hall-morning.png (the master, SAME camera as S0-hall-evening; attach both). Golden late afternoon, lamp off. The open suitcase and the backpack are GONE from the floor. Near LEFT: his chair with the mustard hand-knit sweater hung on it exactly as in S0-hall-evening (shoulders over the top rail, sleeves down the back) but NEW and bright: clean, no fading, no dust. On the table: the knitting needles and the ball of mustard wool, the tumbler of tea. Far upper RIGHT: SHE stands at the front door with her BACK to us, small, her right hand flat on the door pushing it shut: the door nearly closed (it swings inward toward the left, hinges on its left), a narrow wedge of bright gold light from the gap falling across the tiles toward us. Her braid down her back, rose-pink saree. No faces. Young Mummy as S0-mummy-young (from behind). No text."
+    },
+    {
+     "img": "frames/S1-08b.png",
+     "note": "Same plate and camera as S1-08a (in-place edit). Change ONLY: the door is SHUT (the gold strip under it only), the wedge of light gone; she stands still at the door, back to us, her right hand still flat on the door, her head bowed a little. Everything else, especially the sweater on the chair, pixel-identical."
+    }
+   ],
+   "action": "Inside, she pushes the door shut: the first door sound of the reel. She stays at the door, her hand on it. Near us, the mustard sweater on his chair.",
+   "camera": "v3 (24.40 to 27.50): the door shuts at 25.0, her palm stays flat on it: HOLD 2.5 (was 1.3). The bansuri's first clear phrase lands on the palm. Join OUT: dissolve 0.8 s on the same plate into S2-01. MASTER WIDE (the reel's fixed camera, the same as the Hook's hall master). Very slow eased PUSH 1.00 to 1.03, easing to a stop at the end (scene end). Join IN: soft cut 8 frames on the engine fading (place change outside to inside; the sound bridges). a to b: the door closes (a drawn move on the locked plate) at 0.6 s, the door sound fully in on b.",
+   "motion": "HOLD 1.0 after the shut. Life: dust in the gold sun bars, a sleeve of the sweater still swinging very slightly. Designed for S2: the next scene can open on this same master (a time dissolve on the same plate) with her at the table on the phone.",
+   "dialogue": [],
+   "sound": "The door: a solid wooden close and the latch clicking (the reel's first door sound, clear, close enough). Outside goes thin (birds far). The bansuri (not Midvinter) carries on low under the palm. S2's phone voice starts on the door shutting."
+  },
+  {
+   "id": "S2-01",
+   "scene": "S2",
+   "secs": 2.6,
+   "shot": "The master, weeks later: on the phone, his first salary; she quietly takes back the plate she laid for him",
+   "panels": [
+    {
+     "img": "frames/S2-01a.png",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      2,
+      2,
+      96,
+      96
+     ],
+     "note": "MASTER WIDE: the SAME camera, lens and framing as S0-hall-morning, S0-hall-evening and S1-08 (attach S1-08b if drawn, for the plate): standing eye height at the inner end, looking down the hall to the door wall; the front door far upper RIGHT, shut, hinges on its LEFT; his chair near LEFT; floor in the bottom quarter. HER chair is the middle chair on the far side of the table, facing us. Same hall as S0-hall-morning (attach it; DETAILS.md 'Scene 2'): the SAME room, every wall, door, window, table, chair, sofa, cabinet, shoe rack, key hook, switch plate, fan and Papa's small photo in place. A few weeks after S1, MIDDAY about 1 pm: the pendant lamp OFF; bright white-gold midday sun through the right-wall window, curtains open, short bright sun patches on the tiles near the right wall only (no long low bars); the room bright and warm; fresh cream walls; the shelf right of the door holds the small money plant and the rubber chappals (NO parcels); the suitcase, backpack, knitting needles and wool GONE. His chair (near left): the mustard hand-knit sweater on it exactly as in S1-08 (shoulders over the top rail, sleeves down the back), new and bright. On the table (crochet mat in the middle): HER steel plate in front of her with a simple lunch (rice, a katori of dal, a little sabzi) and a steel glass of water; a SECOND steel plate, empty and shining, with an empty katori and a steel glass, laid at HIS place on the near side in front of his chair (the sweater's chair). SHE sits on her chair across the table facing us, small in the wide, upright, her phone (a smartphone in a new glossy brown flip cover) held to her LEFT ear with her LEFT hand (picture right), her right hand resting on the table edge; beaming: head lifted, a big open happy smile with eyes OPEN, shoulders up with joy (her body carries it: the face is small here). Young Mummy = the S0-mummy-young sheet (attach it): about 45 to 48, round soft face, smooth forehead, only fine lines at the eye corners, realistic eye size, black hair in one long braid with a few grey strands at the temples, NO sindoor, small maroon bindi, bright rose-pink cotton saree with a thin maroon border, maroon blouse with elbow sleeves, two thin gold bangles on each wrist, small gold studs, barefoot with a thin silver toe ring. No black-bead chain. Eyes dry, no tears, no wet streaks or shine on the cheeks. No anime marks (no sweat drops, blush lines, sparkles). Physics: one of each plate, katori and glass; her hand ON the table; nothing floats."
+    },
+    {
+     "img": "frames/S2-01b.png",
+     "note": "Same plate, camera and set as S2-01a (in-place edit, hand-action method). Change ONLY her right arm and hand and the second plate: she has leaned forward a little, reached across the table and drawn HIS plate (its katori and glass on it) back to her own side, set down beside her own plate; his place in front of the sweater's chair is now bare (wood and the mat's edge). Her head a little down toward the plate, the smile smaller and closed (too small for more). The phone still at her left ear. Everything else pixel-identical, above all the sweater, the door and the light. Young Mummy = the S0-mummy-young sheet (attach it): about 45 to 48, round soft face, smooth forehead, only fine lines at the eye corners, realistic eye size, black hair in one long braid with a few grey strands at the temples, NO sindoor, small maroon bindi, bright rose-pink cotton saree with a thin maroon border, maroon blouse with elbow sleeves, two thin gold bangles on each wrist, small gold studs, barefoot with a thin silver toe ring. No black-bead chain. Eyes dry, no tears, no wet streaks or shine on the cheeks. No anime marks (no sweat drops, blush lines, sparkles)."
+    }
+   ],
+   "action": "Weeks later, the same wide: she is at the table on the phone, beaming: his first salary. Out of habit she has laid a second plate at his chair. She notices, and quietly draws it back to her side.",
+   "camera": "v3 (27.5 to 30.1): re-timed from the built S2 (32.4 s) to 29.0 s, gaps only (STORY-V2); internal marks below scale with the audio re-time, which sets them exactly. Music is the bansuri, low under lines, up in the gaps. MASTER WIDE (S1-08's camera). Join IN: dissolve 0.8 s on the SAME plate from S1-08b (time jump: she fades from the door to her chair, the gold late-afternoon light to bright midday, the needles out, the plates in; the door, his chair and the sweater never move), counted inside this cut. Then a slow eased PUSH 1.00 to 1.05 (about 2% a second), no stop. a to b: a drawn move of her arm and the plate on the locked plate (not a crossfade) at 1.9 s, after his line.",
+   "motion": "Life right after the dissolve: her shoulders lift with a happy laugh; sun dust near the window. Cut out hard on BELL 3 at 3.0 s.",
+   "dialogue": [
+    "BETA (excited, fast), phone (filtered), from 0.0 s, under the dissolve: Mummy! Aaj pehli salary aayi hai!"
+   ],
+   "sound": "S1's thinned theme rests on the door shut; his phone voice opens S2 (small, tinny, warm). Midday room: a crow, a far pressure cooker, a vendor's call down the lane. Her soft happy laugh under 'salary'. A small steel clink as she sets his plate down on her side at 2.1 s. Her tune, lighter than in S1 (a few notes fewer)."
+  },
+  {
+   "id": "S2-02",
+   "scene": "S2",
+   "secs": 0.5,
+   "shot": "The bell box above the door, ringing: the first time we see it",
+   "panels": [
+    {
+     "img": "frames/S2-02.png",
+     "note": "EXTREME CLOSE-UP: a long-lens CROP of the master camera on the chime box (the SAME angle as S0-hall-morning; attach it and crop x 54 to 70%, y 20 to 36% of it, redrawn at full detail; never a new angle). In this 9:16 frame: the plain beige plastic chime box with a small slotted grille on its front (no brand, no text, no light) at x 40 to 58, y 44 to 52, on the fresh cream wall; a thin white wire from the box down to the door frame; below, from y 58 down, the top of the teak-brown door frame and the tops of the door's two upper panels across the frame; plain cream wall above. Light: bright midday, soft warm bounce from the right (the window side), the box crisp. Nothing else, no people, no text. This is THE bell box picture of the reel: S3 and S5 reuse this camera and size, and only the wall and the light change."
+    }
+   ],
+   "action": "The bell rings. For the first time we see the box above the door.",
+   "camera": "v3 (30.1 to 30.6): re-timed from the built S2 (32.4 s) to 29.0 s, gaps only (STORY-V2); internal marks below scale with the audio re-time, which sets them exactly. Music is the bansuri, low under lines, up in the gaps. ECU, crop of the master, locked. Join IN: hard cut on the first tone (an impact). In the build, a 2-pixel tremble of the box on each tone; nothing else moves.",
+   "motion": "Cut out on the second tone into S2-03, her rise already under way.",
+   "dialogue": [],
+   "sound": "BELL 3: the two-tone ding-dong, clear and close: the SAME chime sound as the Hook's bell 1 (one bell sound for the whole reel). The phone line is quiet under it."
+  },
+  {
+   "id": "S2-03",
+   "scene": "S2",
+   "secs": 5.9,
+   "shot": "The medium (the Hook's camera, 12 years earlier): she is half out of her chair before she knows it, then laughs at herself",
+   "panels": [
+    {
+     "img": "frames/S2-03a.png",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      2,
+      2,
+      95,
+      95
+     ],
+     "note": "MEDIUM: the SAME camera and framing as H-01a (attach frames/H-01a.png for the CAMERA, TABLE PLACE AND FRAMING ONLY, never for her face, clothes, light or props): seated eye height (about 1.1 m) just right of his chair, looking across the table at HER; near LEFT edge, soft: the mustard knit shoulder of the sweater on his chair's top rail (at most a quarter of the frame); she sits centre-right facing us, face at about 30% from the top, face about 22% of frame width; the table top across the lower third (nothing important below y 80); behind her, soft: the hall, the cane sofa at the left, Papa's small photo, and the front door far upper RIGHT with the chime box above it, its top cut by the frame. Set and light as the S2-01 state (attach frames/S2-01b.png when drawn): bright midday, lamp off, the door shut, the shelf right of the door with the money plant (no parcels); on the table her lunch plate with HIS plate drawn back beside it. On the bell: she is HALF RISEN from her chair, her head turned to screen RIGHT toward the far door and her shoulders and chest turned with it (the body turns with the head; head at most a little past three-quarter); the phone still at her LEFT ear in her LEFT hand; her RIGHT hand pressing flat on the table edge; her chair starting back; the braid swinging. FACE (surprised hope, 3), three-quarter: brows up at both ends, eyes wide and bright on the door, lower lids lifted, lips parted (no smile yet), eyes OPEN. This pose rhymes with old Mummy's H-01b (attach it for the POSE ONLY). Young Mummy = the S0-mummy-young sheet (attach it): about 45 to 48, round soft face, smooth forehead, only fine lines at the eye corners, realistic eye size, black hair in one long braid with a few grey strands at the temples, NO sindoor, small maroon bindi, bright rose-pink cotton saree with a thin maroon border, maroon blouse with elbow sleeves, two thin gold bangles on each wrist, small gold studs, barefoot with a thin silver toe ring. No black-bead chain. Eyes dry, no tears, no wet streaks or shine on the cheeks. No anime marks (no sweat drops, blush lines, sparkles)."
+    },
+    {
+     "img": "frames/S2-03b.png",
+     "note": "Same camera, plate, head and body as S2-03a: change ONLY her eyes, brows and mouth (feature paste on the locked head). FACE (laughing at herself, sheepish, 2): brows relaxed and a little up in the middle, eyes OPEN (no crescent) dropping from the door to the table, cheeks lifted, mouth open in a soft embarrassed laugh, mid-word (talking panel). Never a big grin. Young Mummy = the S0-mummy-young sheet (attach it): about 45 to 48, round soft face, smooth forehead, only fine lines at the eye corners, realistic eye size, black hair in one long braid with a few grey strands at the temples, NO sindoor, small maroon bindi, bright rose-pink cotton saree with a thin maroon border, maroon blouse with elbow sleeves, two thin gold bangles on each wrist, small gold studs, barefoot with a thin silver toe ring. No black-bead chain. Eyes dry, no tears, no wet streaks or shine on the cheeks. No anime marks (no sweat drops, blush lines, sparkles)."
+    }
+   ],
+   "action": "She is half out of her chair before she knows it, eyes on the door, phone still at her ear. Then she laughs at herself.",
+   "camera": "v3 (30.6 to 36.5): re-timed from the built S2 (32.4 s) to 29.0 s, gaps only (STORY-V2); internal marks below scale with the audio re-time, which sets them exactly. Music is the bansuri, low under lines, up in the gaps. MEDIUM, the Hook's H-01 camera (about 4 times the size of the wide: a clear change). Join IN: cut on the bell's second tone, her rise already under way (cut on action, 3 frames overlap). Slow eased PUSH 1.00 to 1.05. a to b: feature paste (8-frame dissolve on the registered features) at 0.9 s.",
+   "motion": "Life right after the cut: her braid settles, the chair stops sliding. One blink before the laugh. She stays half risen through her line (no sit-down drawing); cut out soft under his line.",
+   "dialogue": [
+    "MUMMY (sheepish, normal), from 0.5 s, phone at her ear: [laughs softly] Ghanti baji toh laga... tum aa gaye.",
+    "BETA (amused, fast), phone (filtered), from 2.7 s, over the cut into S2-04: [laughs] Main nahi hoon, Mummy! Parcel hai, maine bheja hai."
+   ],
+   "sound": "Chair legs scrape on the tiles at 0.1 s (the Hook's scrape, softer). The bell's tail rings out under her first word. Her soft laugh. His laugh on the phone, small."
+  },
+  {
+   "id": "S2-04",
+   "scene": "S2",
+   "secs": 2.8,
+   "shot": "The door wall (a crop of the master): the courier's hands give her the box; she hugs it to her chest like a child",
+   "panels": [
+    {
+     "img": "frames/S2-04a.png",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      1,
+      1,
+      97,
+      97
+     ],
+     "note": "DOOR WALL: a long-lens CROP of the master camera (the SAME angle as S0-hall-morning, only closer; attach S0-hall-morning and crop x 39 to 85%, y 20 to 66% of it, redrawn at full detail; never a new angle). In this 9:16 frame (x from left, y from top): the chime box x 47 to 53, y 15 to 18; the front door x 34 to 65, y 20 to 62 (hinges on its LEFT, opens INWARD, the leaf swings toward the LEFT); the key hook with keys x 17 to 30, y 30, the switch plate below it; the knee-high shelf right of the door x 70 to 88, y 51 to 64; the right wall's curtain edge at the far right border; floor tiles y 62 to 100, tile lines converging to the door; in the lower-left corner (x 0 to 30, y 84 to 100) the top rail of her empty chair, very soft. Nothing important below y 80. Light and state as S2-01 (bright midday, the money plant and chappals on the shelf, NO parcels). The front door OPEN: the leaf swung inward to the LEFT, seen almost edge-on against the left jamb; the doorway full of bright midday daylight: the porch floor, a potted plant, and beyond the porch the iron gate of last reel's S0-gate (attach projects/thoda-waqt-hi/board/frames/S0-gate.png for the gate only) and the bright lane. SHE stands just inside the doorway, her back three-quarter to us (braid, rose-pink pallu), the phone tucked between her LEFT ear and shoulder, head tilted to hold it, both hands taking a plain brown cardboard box (about 35 x 25 x 15 cm, brown tape, a blank white label, no logo, no text) at chest height. The COURIER is NOT seen: he stands outside to the RIGHT of the doorway, hidden by the wall; only his two forearms in plain navy-blue full sleeves (no logo, no watch) and his brown hands enter the doorway from its RIGHT jamb, holding the box out to her. Her figure about 37% of the frame height, feet on the floor at y 62. Hands: four hands on one box, each joined to an arm; nothing through anything. Young Mummy = the S0-mummy-young sheet (attach it): about 45 to 48, round soft face, smooth forehead, only fine lines at the eye corners, realistic eye size, black hair in one long braid with a few grey strands at the temples, NO sindoor, small maroon bindi, bright rose-pink cotton saree with a thin maroon border, maroon blouse with elbow sleeves, two thin gold bangles on each wrist, small gold studs, barefoot with a thin silver toe ring. No black-bead chain. No anime marks (no sweat drops, blush lines, sparkles)."
+    },
+    {
+     "img": "frames/S2-04b.png",
+     "note": "Same camera and plate as S2-04a (the door, light and set pixel-identical; GIF approach: keys plus in-betweens, never a crossfade of two drawings of her). The courier's hands are GONE (withdrawn past the doorway's right jamb). SHE has turned three-quarter TOWARD us (toward the hall), one step in from the threshold, hugging the box to her chest with BOTH arms wrapped round it, her cheek resting on its top edge, the phone still tucked between her left ear and shoulder. FACE (tender joy, 2), small in frame: eyes OPEN and soft, looking down at the box, a small closed smile with lifted cheeks, brows softly up. Behind her, the doorway: the empty bright porch and the gate. Young Mummy = the S0-mummy-young sheet (attach it): about 45 to 48, round soft face, smooth forehead, only fine lines at the eye corners, realistic eye size, black hair in one long braid with a few grey strands at the temples, NO sindoor, small maroon bindi, bright rose-pink cotton saree with a thin maroon border, maroon blouse with elbow sleeves, two thin gold bangles on each wrist, small gold studs, barefoot with a thin silver toe ring. No black-bead chain. Eyes dry, no tears, no wet streaks or shine on the cheeks. No anime marks (no sweat drops, blush lines, sparkles)."
+    }
+   ],
+   "action": "She has opened the door. Only the courier's hands and a box: his parcel. She takes it and hugs it to her chest like a child.",
+   "camera": "v3 (36.5 to 39.3): re-timed from the built S2 (32.4 s) to 29.0 s, gaps only (STORY-V2); internal marks below scale with the audio re-time, which sets them exactly. Music is the bansuri, low under lines, up in the gaps. DOOR WALL, a long-lens crop of the master (the reel's door camera; S3 holds it). Join IN: soft cut 6 frames under his line (same moment, a new place in the room; his voice bridges). Very slow eased PUSH 1.00 to 1.03. a to b: GIF move (she takes the box, the hands withdraw, she turns into the hug) from 0.9 to 1.7 s, then HOLD 0.8 on b.",
+   "motion": "Life: the box creaks as she squeezes it, her pallu settles, sun on the porch. Cut out: dissolve 0.8 s into S2-05 (years pass), counted in S2-05.",
+   "dialogue": [
+    "(BETA, phone, continues from S2-03 to about 1.5 s: ...Parcel hai, maine bheja hai.)"
+   ],
+   "sound": "The door is just opened at 0.0 (latch tail, a soft hinge creak). Cardboard handed over, a soft scrape. Through the open door: the lane by day, a scooter far off, birds. The courier says nothing. HOLD 1.0: her tune holds one warm note."
+  },
+  {
+   "id": "S2-05",
+   "scene": "S2",
+   "secs": 2.1,
+   "shot": "The master again, years later: the same room, paler; five boxes by the door; her phone rings",
+   "panels": [
+    {
+     "img": "frames/S2-05.png",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      2,
+      2,
+      96,
+      96
+     ],
+     "note": "MASTER WIDE: the SAME camera, lens and framing as S0-hall-morning, S0-hall-evening and S1-08 (attach S1-08b if drawn, for the plate): standing eye height at the inner end, looking down the hall to the door wall; the front door far upper RIGHT, shut, hinges on its LEFT; his chair near LEFT; floor in the bottom quarter. HER chair is the middle chair on the far side of the table, facing us. Same hall as S0-hall-morning (attach it; DETAILS.md 'Scene 2'): the SAME room, every object in place. A few YEARS after S1, MIDDAY about 1 pm but overcast: the pendant lamp OFF; flat pale grey-white daylight from the right-wall window, curtains half drawn, NO sun patches anywhere, the room cooler, flatter and a little dull; the walls still unpeeled but a shade duller; on the knee-high shelf right of the door: FIVE plain brown courier boxes stacked (mixed sizes, brown tape, blank white labels, no logos, no readable text), the money plant gone from the shelf, the chappals on its lower shelf. His chair (near left): the mustard sweater on it exactly as before, clean, a touch less bright. On the table (crochet mat in the middle): NO plates; a steel glass of water and a silver tablet blister strip (no text) near her right hand; nothing at his place. Her phone (brown flip cover, a little worn) lies on the table to her LEFT (picture right of her place), its screen lit, ringing. SHE sits on her chair across the table facing us, small, drawn a little into her shawl; her LEFT hand reaching to the ringing phone; her RIGHT hand resting on the table holding a white digital stick thermometer. Mummy a few years on, unwell = the S0-mummy-ill sheet (attach it; the same woman as S0-mummy-young): about 50, the same round soft face (ill is not old: no extra wrinkles), only fine lines at the eye corners, realistic eye size, a clear silver-grey streak at each temple, the long braid a little looser with a few loose strands, skin a little pale, soft dark circles under the eyes, lips a little dry; the same rose-pink cotton saree with the thin maroon border, a shade softer from washing; maroon blouse; the dull maroon-brown wool shawl with a thin cream border wrapped over both shoulders (the shawl of S0-mummy-old, here newer); two thin gold bangles on each wrist, small gold studs, barefoot. No sindoor, no black-bead chain. Eyes dry, no tears, no wet streaks or shine on the cheeks. No anime marks (no sweat drops, blush lines, sparkles)."
+    }
+   ],
+   "action": "Years on. The same table, the same wide: five boxes stacked by the door, the light pale. She sits in a shawl, a thermometer in her hand. Her phone rings: him, between meetings.",
+   "camera": "v3 (39.3 to 41.4): re-timed from the built S2 (32.4 s) to 29.0 s, gaps only (STORY-V2); internal marks below scale with the audio re-time, which sets them exactly. Music is the bansuri, low under lines, up in the gaps. MASTER WIDE, the same camera as S2-01 (the comparison: one thing changed, the years). Join IN: dissolve 0.8 s from S2-04b (time jump of years; 1.6 s clean after it). Slow eased PUSH 1.00 to 1.04. Cut out on action: her hand lifting the phone (3 frames overlap into S2-06).",
+   "motion": "Life: the phone screen glow pulses with the ring; the curtain edge stirs once; no sun dust (overcast).",
+   "dialogue": [
+    "BETA (distracted, fast), phone (filtered), from 1.8 s, over the cut: Mummy, two minutes mein meeting hai..."
+   ],
+   "sound": "The theme is down to a few notes, slower. A plain phone ringtone (a simple marimba ring, not a song) and its buzz on the wood from 0.0. Overcast midday room tone, a far vendor, a neighbour's pressure cooker. Her small dry cough at 1.0 s."
+  },
+  {
+   "id": "S2-06",
+   "scene": "S2",
+   "secs": 3.2,
+   "shot": "The medium, rung two: phone at her ear, the thermometer in her hand; he hears it in her voice",
+   "panels": [
+    {
+     "img": "frames/S2-06.png",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      2,
+      2,
+      96,
+      96
+     ],
+     "note": "MEDIUM: the SAME camera and framing as H-01a (attach frames/H-01a.png for the CAMERA, TABLE PLACE AND FRAMING ONLY, never for her face, clothes, light or props): seated eye height (about 1.1 m) just right of his chair, looking across the table at HER; near LEFT edge, soft: the mustard knit shoulder of the sweater on his chair's top rail (at most a quarter of the frame); she sits centre-right facing us, face at about 30% from the top, face about 22% of frame width; the table top across the lower third (nothing important below y 80); behind her, soft: the hall, the cane sofa at the left, Papa's small photo, and the front door far upper RIGHT with the chime box above it, its top cut by the frame. Set and light as S2-05 (attach frames/S2-05.png when drawn): overcast pale midday, lamp off, the five boxes on the shelf beside the far door, soft at the upper right. She sits facing us in her shawl, the phone (worn brown flip cover) held to her LEFT ear with her LEFT hand (picture right); in her RIGHT hand (picture left), resting on the table edge, a white digital stick thermometer, its small display turned up toward her (a plain glowing grey screen with soft dark digit shapes, NOT readable); on the table a steel glass of water and a silver tablet strip near her right hand, no plates, his place bare. FACE (caught out, unwell, 1 to 2): brows a little up in the middle, eyes lowered to the thermometer in her hand, upper lids a little heavy but the iris fully visible, lips closed and flat, still; pale, soft dark circles. Not crying. Mummy a few years on, unwell = the S0-mummy-ill sheet (attach it; the same woman as S0-mummy-young): about 50, the same round soft face (ill is not old: no extra wrinkles), only fine lines at the eye corners, realistic eye size, a clear silver-grey streak at each temple, the long braid a little looser with a few loose strands, skin a little pale, soft dark circles under the eyes, lips a little dry; the same rose-pink cotton saree with the thin maroon border, a shade softer from washing; maroon blouse; the dull maroon-brown wool shawl with a thin cream border wrapped over both shoulders (the shawl of S0-mummy-old, here newer); two thin gold bangles on each wrist, small gold studs, barefoot. No sindoor, no black-bead chain. Eyes dry, no tears, no wet streaks or shine on the cheeks. No anime marks (no sweat drops, blush lines, sparkles)."
+    }
+   ],
+   "action": "Phone at her ear, she listens to him rushing. When he asks if she is all right, her eyes are on the thermometer in her hand.",
+   "camera": "v3 (41.4 to 44.6): re-timed from the built S2 (32.4 s) to 29.0 s, gaps only (STORY-V2); internal marks below scale with the audio re-time, which sets them exactly. Music is the bansuri, low under lines, up in the gaps. MEDIUM, the H-01 camera, the same framing as S2-03 (the comparison). Join IN: cut on action (the phone lifted to her ear). Slow eased PUSH 1.00 to 1.04.",
+   "motion": "Life: one slow blink on 'awaaz bhaari'; the shawl lifts with one breath. Cut out soft on her eyes settling on the thermometer.",
+   "dialogue": [
+    "BETA (distracted, fast), phone (filtered), continues: ...Awaaz bhaari lag rahi hai... tabiyat theek hai?"
+   ],
+   "sound": "His line small and tinny, an office behind him (far keys, a chair). Her breath. Theme: one held low note."
+  },
+  {
+   "id": "S2-07",
+   "scene": "S2",
+   "secs": 1.8,
+   "shot": "Insert: she lays the thermometer down, face down",
+   "panels": [
+    {
+     "img": "frames/S2-07a.png",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      1,
+      1,
+      99,
+      99
+     ],
+     "note": "INSERT: a CROP of the H-01 camera on the table at HER right hand (the SAME angle as S2-06, only closer; attach frames/S2-06.png when drawn and crop around her right hand; never a new angle), seated eye height across the table top. Centre: her right hand (two thin gold bangles, the edge of the maroon-brown shawl at the wrist) holding the white digital stick thermometer just above the table, display up: a small glowing grey screen with soft dark digit shapes, NOT readable; on the wood beside it a steel glass of water (left) and a silver tablet blister strip with two tablets gone (right, no text). Out of focus behind: her shawl and the saree front. Overcast pale light. Nothing important below y 80. One hand, five fingers, joined to her arm."
+    },
+    {
+     "img": "frames/S2-07b.png",
+     "note": "Same plate and camera as S2-07a (in-place edit of her hand and the thermometer only, hand-action method): the thermometer now lies FACE DOWN flat on the table (the display against the wood, only its plain white back seen), her fingertips resting on it. Everything else pixel-identical."
+    }
+   ],
+   "action": "She looks at the thermometer in her hand. She puts it down, face down.",
+   "camera": "v3 (44.6 to 46.4): re-timed from the built S2 (32.4 s) to 29.0 s, gaps only (STORY-V2); internal marks below scale with the audio re-time, which sets them exactly. Music is the bansuri, low under lines, up in the gaps. INSERT, crop of the H-01 camera, a tiny eased push 1.00 to 1.02. Join IN: soft cut 6 frames on her eyes dropping to it (eye trace: the hand sits where her eyes were looking). a to b: drawn move of the hand at 0.5 s (it turns over and goes down, 6 frames), then HOLD 1.0.",
+   "motion": "Life: her fingertips lift off it slowly in the hold. The face-down turn is the gesture S4 repeats with her phone: draw it clearly.",
+   "dialogue": [],
+   "sound": "A small plastic tap as it meets the wood at 0.6 s. Then near silence: the room, his line open and quiet (a faint office murmur). The HOLD 1.0."
+  },
+  {
+   "id": "S2-08",
+   "scene": "S2",
+   "secs": 7.0,
+   "shot": "The medium again: her sweet lie; his 'call back'; the line goes dead and she keeps the phone at her ear (the slow push); then the bell",
+   "panels": [
+    {
+     "img": "frames/S2-08a.png",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      6,
+      2,
+      90,
+      90
+     ],
+     "note": "MEDIUM: the SAME camera and framing as H-01a (attach frames/H-01a.png for the CAMERA, TABLE PLACE AND FRAMING ONLY, never for her face, clothes, light or props): seated eye height (about 1.1 m) just right of his chair, looking across the table at HER; near LEFT edge, soft: the mustard knit shoulder of the sweater on his chair's top rail (at most a quarter of the frame); she sits centre-right facing us, face at about 30% from the top, face about 22% of frame width; the table top across the lower third (nothing important below y 80); behind her, soft: the hall, the cane sofa at the left, Papa's small photo, and the front door far upper RIGHT with the chime box above it, its top cut by the frame. Same camera, framing, body, shawl and phone as S2-06 (attach it). She sits facing us, the phone at her LEFT ear in her LEFT hand, her right hand now flat on the table beside the face-down thermometer (white back up), the glass and the tablet strip beside it. FACE (a sweet lie, 2): a warm small smile, both corners up, a light eye crinkle, brows level and soft, eyes open and lifted off the table into the middle distance, mouth mid-word (talking panel); the illness stays only in the pale skin and the dark circles. The smile must look real (a mother's practised smile), never a grin. Mummy a few years on, unwell = the S0-mummy-ill sheet (attach it; the same woman as S0-mummy-young): about 50, the same round soft face (ill is not old: no extra wrinkles), only fine lines at the eye corners, realistic eye size, a clear silver-grey streak at each temple, the long braid a little looser with a few loose strands, skin a little pale, soft dark circles under the eyes, lips a little dry; the same rose-pink cotton saree with the thin maroon border, a shade softer from washing; maroon blouse; the dull maroon-brown wool shawl with a thin cream border wrapped over both shoulders (the shawl of S0-mummy-old, here newer); two thin gold bangles on each wrist, small gold studs, barefoot. No sindoor, no black-bead chain. Eyes dry, no tears, no wet streaks or shine on the cheeks. No anime marks (no sweat drops, blush lines, sparkles)."
+    },
+    {
+     "img": "frames/S2-08b.png",
+     "note": "Same camera, plate, head and body as S2-08a: change ONLY her eyes, brows and mouth (feature paste on the locked head). FACE (holding back hurt, 2): the smile gone, lips softly pressed, corners slightly down, brows up and drawn together in the middle, eyes open, lowered and unfocused on the table, a thin wet shine on the lower lids only (glistening: NO tear falling, no streaks, nothing on the cheeks). The phone still at her ear. Mummy a few years on, unwell = the S0-mummy-ill sheet (attach it; the same woman as S0-mummy-young): about 50, the same round soft face (ill is not old: no extra wrinkles), only fine lines at the eye corners, realistic eye size, a clear silver-grey streak at each temple, the long braid a little looser with a few loose strands, skin a little pale, soft dark circles under the eyes, lips a little dry; the same rose-pink cotton saree with the thin maroon border, a shade softer from washing; maroon blouse; the dull maroon-brown wool shawl with a thin cream border wrapped over both shoulders (the shawl of S0-mummy-old, here newer); two thin gold bangles on each wrist, small gold studs, barefoot. No sindoor, no black-bead chain. No anime marks (no sweat drops, blush lines, sparkles)."
+    },
+    {
+     "img": "frames/S2-08c.png",
+     "note": "Same camera and room as S2-08a and b (the room pixel-identical; her head and body redrawn for the turn, the same size and place). On the bell: her head turns to screen RIGHT toward the far door at once, her shoulders and chest turning with it (head at most a little past three-quarter), the phone hand lowering from her ear to her chest, her RIGHT hand pressing flat on the table to push herself up, slowly; the shawl slips a little off her right shoulder. FACE (the old reflex, hope, 2): brows lifting, eyes open wide toward the door, lips parted; the thin wet shine still on the lower lids, no tear falling. Mummy a few years on, unwell = the S0-mummy-ill sheet (attach it; the same woman as S0-mummy-young): about 50, the same round soft face (ill is not old: no extra wrinkles), only fine lines at the eye corners, realistic eye size, a clear silver-grey streak at each temple, the long braid a little looser with a few loose strands, skin a little pale, soft dark circles under the eyes, lips a little dry; the same rose-pink cotton saree with the thin maroon border, a shade softer from washing; maroon blouse; the dull maroon-brown wool shawl with a thin cream border wrapped over both shoulders (the shawl of S0-mummy-old, here newer); two thin gold bangles on each wrist, small gold studs, barefoot. No sindoor, no black-bead chain. No anime marks (no sweat drops, blush lines, sparkles)."
+    }
+   ],
+   "action": "Sweetly she lies: perfectly fine, she just woke up. He says he will call back and the line cuts. She keeps the phone at her ear. Then the bell: her head turns to the door at once, and she pushes herself up slowly, a hand on the table.",
+   "camera": "v3 (46.4 to 53.4): re-timed from the built S2 (32.4 s) to 29.0 s, gaps only (STORY-V2); internal marks below scale with the audio re-time, which sets them exactly. Music is the bansuri, low under lines, up in the gaps. MEDIUM, the H-01 camera (the same setup as S2-06, the insert between them). Join IN: soft cut 6 frames off the insert (her hand leaves it). THE ONE MOVE of the scene: from 3.9 s (the line goes dead), a slow eased PUSH from 1.00 to 1.11 toward her face over 1.9 s (about 5% a second, easing out), then held. a to b: feature paste (10-frame dissolve on the registered features) at 4.1 s. b to c: pose swap on BELL 4 at 5.4 s (4 frames; the animation step replaces it with in-betweens).",
+   "motion": "Blinks only at the changes (one before the lie, one as the smile goes). After the line dies her phone hand does not move; one breath lifts the shawl. Cut out on her rising (cut on action into S2-09).",
+   "dialogue": [
+    "MUMMY (sweet, normal), from 0.1 s: Bilkul theek hoon, beta. Abhi so ke uthi thi.",
+    "BETA (distracted, fast), phone (filtered), from 2.5 s, over her smile: Achha. Main call back karta hoon."
+   ],
+   "sound": "Her line warm and steady (the lie is in how steady it is). His quick line, then the call drops at 3.9 s: a short soft disconnect tone, then nothing in the earpiece. The theme drops out. HOLD 1.5 in near silence (a far crow). BELL 4 at 5.4 s: the same ding-dong, clear."
+  },
+  {
+   "id": "S2-09",
+   "scene": "S2",
+   "secs": 3.1,
+   "shot": "The door wall again: nobody; a box on the mat; she sets it on the stack, unopened",
+   "panels": [
+    {
+     "img": "frames/S2-09a.png",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      1,
+      1,
+      97,
+      97
+     ],
+     "note": "DOOR WALL: a long-lens CROP of the master camera (the SAME angle as S0-hall-morning, only closer; attach S0-hall-morning and crop x 39 to 85%, y 20 to 66% of it, redrawn at full detail; never a new angle). In this 9:16 frame (x from left, y from top): the chime box x 47 to 53, y 15 to 18; the front door x 34 to 65, y 20 to 62 (hinges on its LEFT, opens INWARD, the leaf swings toward the LEFT); the key hook with keys x 17 to 30, y 30, the switch plate below it; the knee-high shelf right of the door x 70 to 88, y 51 to 64; the right wall's curtain edge at the far right border; floor tiles y 62 to 100, tile lines converging to the door; in the lower-left corner (x 0 to 30, y 84 to 100) the top rail of her empty chair, very soft. Nothing important below y 80. Light and state as S2-05 (overcast pale midday; the FIVE boxes stacked on the shelf right of the door). The front door OPEN as in S2-04 (the leaf swung inward to the LEFT, edge-on against the left jamb); the doorway full of pale overcast daylight: the empty porch, a potted plant, beyond it the iron gate of last reel's S0-gate (attach projects/thoda-waqt-hi/board/frames/S0-gate.png for the gate only), shut, and the lane beyond EMPTY: nobody anywhere. On the doormat just outside the threshold: one plain brown cardboard box like the five on the shelf, alone. SHE stands just inside the doorway, her back three-quarter to us, in the shawl, her LEFT hand on the edge of the open door, her phone in her right hand at her side, head bowed toward the box on the mat; still. Her figure about 37% of the frame height, feet at y 62. No face. Mummy a few years on, unwell = the S0-mummy-ill sheet (attach it; the same woman as S0-mummy-young): about 50, the same round soft face (ill is not old: no extra wrinkles), only fine lines at the eye corners, realistic eye size, a clear silver-grey streak at each temple, the long braid a little looser with a few loose strands, skin a little pale, soft dark circles under the eyes, lips a little dry; the same rose-pink cotton saree with the thin maroon border, a shade softer from washing; maroon blouse; the dull maroon-brown wool shawl with a thin cream border wrapped over both shoulders (the shawl of S0-mummy-old, here newer); two thin gold bangles on each wrist, small gold studs, barefoot. No sindoor, no black-bead chain."
+    },
+    {
+     "img": "frames/S2-09b.png",
+     "note": "Same camera and plate as S2-09a (GIF approach: keys plus in-betweens; the room, the door and the light pixel-identical). She has picked up the box and set it on TOP of the stack on the shelf right of the door (now SIX boxes, the new one on top, its blank white label toward us), her RIGHT hand resting flat on its top, the phone in her left hand at her side; she stands beside the shelf, three-quarter back to us, head a little bowed. The door still OPEN on the empty pale porch and the shut gate; the mat bare. No face. Mummy a few years on, unwell = the S0-mummy-ill sheet (attach it; the same woman as S0-mummy-young): about 50, the same round soft face (ill is not old: no extra wrinkles), only fine lines at the eye corners, realistic eye size, a clear silver-grey streak at each temple, the long braid a little looser with a few loose strands, skin a little pale, soft dark circles under the eyes, lips a little dry; the same rose-pink cotton saree with the thin maroon border, a shade softer from washing; maroon blouse; the dull maroon-brown wool shawl with a thin cream border wrapped over both shoulders (the shawl of S0-mummy-old, here newer); two thin gold bangles on each wrist, small gold studs, barefoot. No sindoor, no black-bead chain."
+    }
+   ],
+   "action": "She has opened the door: a parcel on the mat, the lane empty. She picks it up and sets it on the stack, unopened.",
+   "camera": "HOLD 1.0 on her back at the stack (was 1.5). Join OUT: dissolve 0.8 s into S3-A1 (time jump of years; S3a). v3 (53.4 to 56.5): re-timed from the built S2 (32.4 s) to 29.0 s, gaps only (STORY-V2); internal marks below scale with the audio re-time, which sets them exactly. Music is the bansuri, low under lines, up in the gaps. DOOR WALL, the same crop as S2-04 (the comparison: in rung one a courier and a hug, in rung two nobody). Join IN: cut on action (her rise in S2-08c; the bell's tail bridges). Very slow eased push 1.00 to 1.03, easing to a stop at the scene end. a to b: GIF move (she stoops, lifts, turns right, sets it) from 1.2 to 2.1 s, then HOLD 1.5 on b.",
+   "motion": "Life: her shawl edge lifts in the draught from the open door; a leaf crosses the porch outside. The last frame is designed for S3's locked door-wall frame (the same crop), so S3 can open on it or dissolve from it.",
+   "dialogue": [],
+   "sound": "The door just opened at 0.0 (latch, hinge). Outside: a thin lane by day, nothing passing, a far dog. Cardboard set on cardboard: a dull soft knock at 2.1 s. HOLD 1.5: no music; her theme has gone to one high note that ends. The light mode of the reel ends here."
+  },
+  {
+   "id": "S3-A1",
+   "scene": "S3",
+   "secs": 3.6,
+   "shot": "The master past the sweater's faded shoulders, dusk, lamp NOT lit: she far and small over ONE plate, turning a piece of roti, not eating",
+   "panels": [
+    {
+     "img": "frames/S3-A1a.png",
+     "box": [
+      0,
+      30,
+      75,
+      75
+     ],
+     "end": [
+      0,
+      24,
+      82,
+      82
+     ],
+     "note": "STATE EDIT of the master (attach frames/S0-hall-evening.png as the PLATE: the SAME camera, lens and room, every wall, door, shelf, sofa, photo, table and chair in the same place; attach frames/S2-05.png for her place at the table seen from this camera). Some years after S2, before the Hook, DUSK: the pendant lamp OFF (cream shade dark, no warm pool), the hall lit only by the cool blue dusk from the right-wall window and a pale strip under the shut door; the room dim and grey-blue. The mustard sweater on his chair at the near LEFT, faded, dust on its shoulders (the near foreground). The stack of boxes on the shelf right of the door has reached the chime box. Walls faded, a few peeled patches. On the table: ONE steel plate, in front of her, with a little dal in its katori and half a roti; HIS place bare wood; the lidded dal pot and roti box on the crochet mat; no phone on the table. OLD MUMMY sits at her place across the table facing us, far and small (head about 4% of the frame width), the shawl over both shoulders, head bowed low over the plate, her RIGHT hand holding a torn piece of roti between thumb and fingers just above the plate, turning it, not eating; left hand flat on the table edge. Hair in the low bun, not freshly combed. No face reading (head bowed; HOLLOW, 2: the body says it: shoulders down, head low, still). Old Mummy = the same woman as the S0-mother sheet twelve years older (attach S0-mummy-old): about 60 and truly aged, never made up: forehead lines, crow's feet, soft nasolabial lines, cheeks and jaw a little sagging, thin lips, a few age spots, dull skin, bony veined hands, no makeup, realistic eye size; salt and pepper hair, thin gold oval reading glasses, faded rose-beige cotton saree with a thin maroon border, maroon blouse, dull maroon-brown wool shawl with a cream border, two thin gold bangles on the right wrist, barefoot. No sindoor. No anime marks (no sweat drops, blush lines, sparkles). Physics: one of each prop, fingers ON what they touch, every hand joined to an arm in frame or entering from the named edge, nothing floats. Never mirror: door hinged on its LEFT, handle right, parcel shelf right of the door."
+    },
+    {
+     "img": "frames/S3-A1b.png",
+     "note": "Same plate, camera and set as S3-A1a, pixel-identical outside her right hand and the roti (in-place edit, hand-action method): the piece of roti turned over in her fingers (the other face up), the hand a little lower, still above the plate. Nothing else changes."
+    }
+   ],
+   "action": "More years. Dusk, and she has not switched on the lamp. Past the sweater's faded shoulders: she is far and small across the table, head bowed over one plate, turning a piece of roti in her fingers. She does not eat it.",
+   "camera": "MASTER, standing eye height (S2-05's camera), a 9:16 crop of the master that holds the sweater's shoulders near and low at the left and her far at the table (box start x 0 to 75, the crop of the master area). Join IN: dissolve 0.8 s from S2-09b (time jump of years; different camera, 1.5 s clean on both sides). Slow eased PUSH about 1.00 to 1.10 toward her over the cut (about 2.8% a second). a to b: drawn move of the hand at 1.8 s (the roti turns). BELL rings at 3.4 s (first tone); Join OUT: HARD cut on the second tone at 3.6 (into S3-A2).",
+   "motion": "Life after the cut: the roti turning; her shoulders rise and fall once with a breath. No face.",
+   "dialogue": [],
+   "sound": "Dusk room tone, the lane thin. A wall clock ticking (heard, never shown: it ticks from here to E2). A small steel sound of her fingers on the plate at 1.8 s. The bansuri alone, a little louder (no words in S3a). BELL at 3.4 (ding) and 3.6 (dong, on the cut). The bansuri does not react to the bell."
+  },
+  {
+   "id": "S3-A2",
+   "scene": "S3",
+   "secs": 3.4,
+   "shot": "SLOW 2: from behind her chair, the bell: her hands go to the table edge, her shoulders lift an inch and sink; the door far up the hall stays shut",
+   "panels": [
+    {
+     "img": "frames/S3-A2a.png",
+     "note": "NEW CAMERA on the approved hall (no plate of its own: build it from frames/H-02a.png for the line, the hall and the door seen from behind her chair, and frames/S0-hall-evening.png and S3-A1a for the room, the dusk state and the stack). Camera BEHIND HER CHAIR on H-02a's line, but at her shoulder height (about 1.0 m), looking over her shoulders up the long hall to the shut door far away at the upper RIGHT (the door small, about x 58 to 68, y 18 to 34, the chime box above it, the tall stack right of it, the pale strip under it). Same dusk as S3-A1a: lamp OFF, cool blue, grey. Near and low: OLD MUMMY from BEHIND, seated on her chair (the chair's slatted back at the bottom centre), her back, the shawl over both shoulders, the low bun, the back of her head at about x 38 to 52, y 40 to 50; her shoulders and upper back fill x 22 to 70, y 46 to 78. KEY 1 (the bell has just rung): both her hands have gone to the table edge in front of her (only the elbows bent out at her sides show; hands hidden by her body), her shoulders starting to lift, her head still level, not turned. The table's far edge and her plate are hidden by her body; the sofa soft at the left. Old Mummy = the same woman as the S0-mother sheet twelve years older (attach S0-mummy-old): about 60 and truly aged, never made up: forehead lines, crow's feet, soft nasolabial lines, cheeks and jaw a little sagging, thin lips, a few age spots, dull skin, bony veined hands, no makeup, realistic eye size; salt and pepper hair, thin gold oval reading glasses, faded rose-beige cotton saree with a thin maroon border, maroon blouse, dull maroon-brown wool shawl with a cream border, two thin gold bangles on the right wrist, barefoot. No sindoor. No anime marks (no sweat drops, blush lines, sparkles). Never mirror: door hinged on its LEFT, handle right, parcel shelf right of the door."
+    },
+    {
+     "img": "frames/S3-A2b.png",
+     "note": "Same camera, plate and room as S3-A2a, pixel-identical outside her body (in-place edit, hand-action method). KEY 2: her shoulders lifted about an inch (3 to 4% of the frame higher), the shawl tightening across her back, elbows pressed out, the old habit of rising; her head lifted a little toward the door, NOT turned (no face)."
+    },
+    {
+     "img": "frames/S3-A2c.png",
+     "note": "Same camera, plate and room as S3-A2a, pixel-identical outside her body. KEY 3: the shoulders have SUNK, lower than in key 1, her back rounded, her elbows dropped to her sides, her hands slid off the table edge and lying open in her lap (hidden by her body; the forearms angle down), her head a little lower. The door far away unchanged, shut."
+    }
+   ],
+   "action": "The bell. Her hands go to the table edge, her shoulders lift an inch, the old habit, and sink. Her hands slide off and lie open. Outside a box is set down and a scooter leaves. The door, far up the hall, stays shut.",
+   "camera": "Behind her chair, shoulder height, looking up the hall to the door (her chair's line; H-02a's direction raised to her shoulders). A slow eased PUSH 1.00 to 1.06 toward the door over the cut. Join IN: HARD cut on the bell's second tone (3.6 into the scene; cut on action, her hands already moving to the table edge). SLOW 2, 0.1 to 3.1 s: key a at 0.1, key b at 1.4 (the peak), key c at 2.6; the motion step adds about 4 in-betweens (a to b, b to c) and plays them slow. HOLD c to the cut. Join OUT: dissolve 0.6 s into S3-A3 at 3.4 (later that night).",
+   "motion": "SLOW 2: the in-betweens played slowly, sound muffled. Life after the cut: the shawl fringe settles. She never turns, never stands.",
+   "dialogue": [],
+   "sound": "Muffled (slow motion): the bell's tail, the clock. Outside, small: a box set down on the mat at 2.9 s (a dull soft knock), a scooter starting at 3.1 and fading down the lane. No footsteps. The bansuri alone, it does not react."
+  },
+  {
+   "id": "S3-A3",
+   "scene": "S3",
+   "secs": 2.5,
+   "shot": "Later, dark, the door-corner camera: her foot in a worn chappal drags the box in over the sill; it scrapes and stops where she will trip on it",
+   "panels": [
+    {
+     "img": "frames/S3-A3a.png",
+     "note": "Drawn on frames/S0-hall-doorcorner.png (attach it as the PLATE: the same low camera, door, left frame, chime box, wall, key hook, switch plate, shelf edge, tiles; it must be approved first). NIGHT, dark: the hall dark blue, only a faint lamp glow from the left behind the camera; outside the door the lane's street-lamp white. The door OPEN inward about 45 cm (hinged on its LEFT: the leaf swung in toward the left, its free edge at about x 62; the gap of cold white street light between the leaf and the right door frame, x 62 to 88). On the sill in the gap: the plain brown courier box (a 35 cm cube, brown tape, a blank white label), being scraped in over the sill by HER FOOT: her RIGHT foot in a worn rubber chappal, the side of the foot against the box's far face, pushing it in; she stands in the doorway, seen only from the knees down (her shins, the faded saree hem and the shawl's fringe from the sill up to about y 40; the top of the frame cuts her at the knees: no face, no hands). The worn chappals by the skirting are gone from the plate (she is wearing them). Never mirror: door hinged on its LEFT, handle right, parcel shelf right of the door. Physics: one of each prop, fingers ON what they touch, every hand joined to an arm in frame or entering from the named edge, nothing floats."
+    },
+    {
+     "img": "frames/S3-A3b.png",
+     "note": "Same plate and camera as S3-A3a. The door SHUT again (as the plate), the thin cold street-lamp strip under it; nobody in frame. The box stands on the tiles exactly where S0-hall-doorcorner has it (x 35 to 55, y 61 to 74, in front of the door's LEFT part, hiding the strip's left part), a fresh scrape mark on the dusty tiles from the sill to it. NIGHT light as S3-A3a. This is the state the Hook finds (light aside)."
+    }
+   ],
+   "action": "Later, dark. The door open: her foot in a worn chappal pushes the box in over the sill. It scrapes and stops on the floor in front of the door. She does not bend. HOLD on the box: the one she will trip on.",
+   "camera": "LOW (about 40 cm), the door-corner camera (S0-hall-doorcorner), LOCKED (the Hook's trip and the held frame use this camera: the box is planted on the exact spot). Join IN: dissolve 0.6 s from S3-A2c (time, the same night). a: the scrape 0.4 to 1.3 s (the motion step draws 2 in-betweens of the box sliding); a to b at 1.5 (the door closes, a drawn move of the leaf, 6 frames; the box stays). HOLD b 1.0. Join OUT: dissolve 0.6 s on the SAME plate into S3-B1 (night to the afternoon of the surprise).",
+   "motion": "Life: the street light flickers once on the tiles before the door shuts. She never bends; no hands.",
+   "dialogue": [],
+   "sound": "Night room tone, the clock far behind us. Cardboard scraping over the wooden sill and onto the tiles 0.4 to 1.3 s, a short stop. The door closing, the latch at 1.6. The bansuri alone, low."
+  },
+  {
+   "id": "S3-B1",
+   "scene": "S3",
+   "secs": 1.1,
+   "shot": "The same door corner turns to afternoon; the box where her foot left it; her phone chimes (behind us)",
+   "panels": [
+    {
+     "img": "frames/S3-B1.png",
+     "note": "LIGHT EDIT of frames/S3-A3b.png (attach it; pixel-identical in every line, the box exactly in place): the afternoon of the surprise, about 4 pm: soft warm grey daylight in the hall, the strip under the door bright warm white, the fan of light on the tiles; the scrape mark faint under a day's dust. Nobody. Then evening comes in the Hook (S0-hall-doorcorner's dusk)."
+    }
+   ],
+   "action": "The same door picture turns to afternoon; the box is where her foot left it. Her phone chimes.",
+   "camera": "LOW, the door-corner camera, LOCKED. Join IN: dissolve 0.6 s on the same plate from S3-A3b (counted inside this cut; 0.5 s clean after it, short on purpose: an empty frame, the chime and his voice carry it). Join OUT: soft cut 6 frames under his voice note into S3-03 (the voice comes first).",
+   "motion": "Life: dust motes in the strip's fan.",
+   "dialogue": [
+    "BETA (excited, normal), voice note (her phone, behind us, small), from 0.6 s: Mummy, aaj shaam ek surprise aa raha hai!..."
+   ],
+   "sound": "Afternoon room tone, the lane by day. Her phone's message chime at 0.3 s from behind us (the table). His voice note starts at 0.6, small and bright, and runs into S3-03. The bansuri lifts a little with his voice."
+  },
+  {
+   "id": "S3-03",
+   "scene": "S3",
+   "secs": 4.9,
+   "shot": "The Hook's table camera, earlier that evening: she plays the 'surprise' note; hope wakes in her face; she combs her hair",
+   "panels": [
+    {
+     "img": "frames/S3-03a.png",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      4,
+      3,
+      92,
+      92
+     ],
+     "note": "MEDIUM: the SAME camera and framing as H-01a (attach frames/H-01a.png as the PLATE for the camera, table, lamp, chair, sweater shoulder and room: the same place and size of everything): seated eye height just right of his chair, looking across the table at HER; near LEFT edge, soft: the mustard knit shoulder of the sweater on his chair's top rail (at most a quarter of the frame, a little dusty); she sits centre-right facing us, face at about 30% from the top, face about 22% of frame width; the table across the lower third (nothing important below y 80); behind her, soft: the hall in cool dusk blue, the cane sofa at the left, Papa's small photo, the front door far upper RIGHT. The pendant lamp warm above. Earlier the same evening, BEFORE she gets ready (the differences from H-01a): her hair NOT combed: the same low bun but loose and a little lopsided, several grey strands fallen at both temples and over her forehead; on the table ONLY her own steel plate in front of her, the lidded dal pot and lidded roti box on the crochet mat, a used steel glass, the tablet strip and the folded newspaper as in H-01a, and a small plain black comb beside the newspaper; HIS place (lower left, in front of the sweater) BARE wood. She holds her phone (worn brown flip cover, open) in BOTH hands in front of her chest, face up, screen softly lit (a plain glow, no readable app or text), playing the voice note on speaker. FACE (the waiting face, tired and hopeless, 1 to 2): brows level with the inner ends a little up, eyes lowered to the phone, upper lids a little heavy but the iris visible, mouth closed and flat with the corners slightly down, no smile; the cheeks a little slack. Old Mummy = the same woman as the S0-mother sheet twelve years older (attach S0-mummy-old and, for the face and hair ONLY, frames/H-01a.png): about 60 and truly aged, never made up: forehead lines, crow's feet, soft nasolabial lines, cheeks and jaw a little sagging, thin lips, a few age spots, dull skin, bony veined hands, no makeup, realistic eye size; salt and pepper hair, thin gold oval reading glasses, faded rose-beige cotton saree with a thin maroon border, maroon blouse, dull maroon-brown wool shawl with a cream border, two thin gold bangles on the right wrist, barefoot. No sindoor. No anime marks (no sweat drops, blush lines, sparkles). Eyes dry, no tears, no wet streaks or shine on the cheeks."
+    },
+    {
+     "img": "frames/S3-03b.png",
+     "note": "Same camera, plate, head and body as S3-03a: change ONLY her eyes, brows and mouth (feature paste on the locked head; hair, glasses and hands unchanged). FACE (hope waking, 2): brows lifting softly in the middle, upper lids rising so the top of the iris shows, eyes lifting OFF the phone to just LEFT of camera (his chair, the sweater), lips parted mid-word (talking panel), one corner just beginning to lift; not yet a smile, not tired any more. Old Mummy = the same woman as the S0-mother sheet twelve years older (attach S0-mummy-old and, for the face and hair ONLY, frames/H-01a.png): about 60 and truly aged, never made up: forehead lines, crow's feet, soft nasolabial lines, cheeks and jaw a little sagging, thin lips, a few age spots, dull skin, bony veined hands, no makeup, realistic eye size; salt and pepper hair, thin gold oval reading glasses, faded rose-beige cotton saree with a thin maroon border, maroon blouse, dull maroon-brown wool shawl with a cream border, two thin gold bangles on the right wrist, barefoot. No sindoor. No anime marks (no sweat drops, blush lines, sparkles). Eyes dry, no tears, no wet streaks or shine on the cheeks."
+    },
+    {
+     "img": "frames/S3-03c.png",
+     "note": "Same camera and room as S3-03a and b (the room, the table and the sweater pixel-identical; in-place edit of her arms, hands and hair, head locked: hand-action method). She has laid the phone face up on the table to the right of her plate (picture right, screen dark), her LEFT hand resting flat beside it; her RIGHT hand draws the small black comb back through the grey hair above her right temple (picture left) toward the bun, the hair it has passed smooth, a few strands on the other side still loose. FACE (the years fall off, 2): a real small smile, both corners up, closed, cheeks lifted, the lower lids pushed up with a light eye crinkle, eyes OPEN and bright on his chair just LEFT of camera (no crescent eyes), brows softly up; a little shy, not a grin. Physics: one comb, held between her thumb and fingers, its teeth IN the hair; one phone, flat on the table. Old Mummy = the same woman as the S0-mother sheet twelve years older (attach S0-mummy-old and, for the face and hair ONLY, frames/H-01a.png): about 60 and truly aged, never made up: forehead lines, crow's feet, soft nasolabial lines, cheeks and jaw a little sagging, thin lips, a few age spots, dull skin, bony veined hands, no makeup, realistic eye size; salt and pepper hair, thin gold oval reading glasses, faded rose-beige cotton saree with a thin maroon border, maroon blouse, dull maroon-brown wool shawl with a cream border, two thin gold bangles on the right wrist, barefoot. No sindoor. No anime marks (no sweat drops, blush lines, sparkles). Eyes dry, no tears, no wet streaks or shine on the cheeks."
+    }
+   ],
+   "action": "At the table, earlier that evening: tired, hair undone, one plate. She plays his voice note: a surprise this evening, stay home. Hope wakes: could he be coming himself? She puts the phone down and combs her hair.",
+   "camera": "v3 (67.1 to 72.0): the voice note started on S3-B1 and runs to about 2.2 s here; her line about 2.4 to 4.3; c (the comb) from 4.4. MEDIUM, the H-01 camera. Join IN: soft cut 6 frames under his voice note. Slow eased PUSH 1.00 to 1.08 over the cut. a to b: feature paste (10-frame dissolve on the registered features) at 2.3 s, after his line. b to c: GIF move of her arms (phone down, comb up) 4.3 to 4.7 s. Join OUT: soft cut 6 frames on the comb finishing its stroke into S3-04.",
+   "motion": "Life right after the cut: her thumb steadies the phone. Blinks only at the changes (one as hope wakes, one before the comb). Hold c to the cut, the comb finishing its stroke (cut on action into S3-04).",
+   "dialogue": [
+    "BETA (excited, normal), voice note (phone speaker, in her hands), continues to about 2.2 s: ...Ghar pe hi rehna, haan?",
+    "MUMMY (hopeful, slow), to herself, from 2.4 s: Kahin... khud toh nahi aa raha?"
+   ],
+   "sound": "His voice note small and bright in the room. Evening room tone, the lane thin. After 'haan?' a short pause; her line soft and slow, the pause inside it held. The phone set on the wood at 4.4 (a soft tap), the comb through hair at 4.6, her bangles heard again. The bansuri lifts with her hope (level only)."
+  },
+  {
+   "id": "S3-04",
+   "scene": "S3",
+   "secs": 1.2,
+   "shot": "Insert, hands only, quick: her palm wipes the dust off the wool, then her hands lay the second plate at his chair",
+   "panels": [
+    {
+     "img": "frames/S3-04c.png",
+     "note": "FIRST of this cut (order c, a, b). Same crop and plate as S3-04a (attach frames/S3-04a.png once drawn, or build both from frames/H-01a.png's lower-left crop x 0 to 60, y 55 to 100 redrawn at full detail; never a new angle): the mustard knit shoulder of the sweater on his chair at the LEFT edge, large, dusty, the bare wood of his place in front of it. HER RIGHT hand (old, bony, veins, two thin gold bangles at the wrist, the maroon blouse sleeve edge) comes in from the upper RIGHT and lies flat on the knit shoulder, mid-wipe, palm down, fingers together, drawing the dust off toward the right: a cleaner swept band of brighter mustard behind her palm, a faint puff of dust lifting off the wool. No plate yet; no face. Physics: one of each prop, fingers ON what they touch, every hand joined to an arm in frame or entering from the named edge, nothing floats."
+    },
+    {
+     "img": "frames/S3-04a.png",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      1,
+      1,
+      97,
+      97
+     ],
+     "note": "INSERT: a long-lens CROP of the H-01 camera on HIS place (attach frames/H-01a.png and crop its lower-left x 0 to 60, y 55 to 100, redrawn at full detail as a 9:16 frame at table height; never a new angle): the wooden table top across the lower half, the edge of the crochet mat and the lidded dal pot soft at the upper right; the mustard knit shoulder of the sweater on his chair at the LEFT edge, large and soft, dusty; warm lamp light from above. HER two hands (old, bony, a few veins and age spots, two thin gold bangles on the RIGHT wrist, the faded rose-beige saree cuff and the maroon blouse sleeve edge only) come in from the upper right holding a steel plate by its rim, with a small steel katori on it, lowering it about 3 cm above the bare wood in front of the sweater; a steel glass already set at its upper right. No face. Physics: one plate, one katori, one glass, both hands joined to arms reaching from the upper right edge, fingers ON the rim, nothing floats except the plate in her hands."
+    },
+    {
+     "img": "frames/S3-04b.png",
+     "note": "Same crop and plate as S3-04a (in-place edit of her hands only; the table, sweater, glass and light pixel-identical). The plate is DOWN, flat on the wood in front of the sweater, exactly where his plate sits in H-01a; her right fingertips give it a small straightening touch on its rim, her left hand already lifting away to the upper right. Physics: plate flat ON the table, no gap; one of each prop."
+    }
+   ],
+   "action": "Hands only, quick: her palm wipes the dust off the sweater's shoulder; then her hands set a plate down at his place, in front of the sweater, and square it.",
+   "camera": "v3 (72.0 to 73.2): INSERT, a crop of the H-01 camera (lower left, his place and the sweater shoulder). Join IN: soft cut 6 frames on the comb finishing its stroke; her hand already on the wool. c: the wipe 0.0 to 0.45 s (one drawn stroke); c to a at 0.5 (her hands come back with the plate, 4 frames); a to b: the plate touches down at 0.8. Very slow push 1.00 to 1.03.",
+   "motion": "Life: the katori rocks once as the plate lands. Cut out: soft cut 6 frames into S3-05 as her hand leaves.",
+   "dialogue": [],
+   "sound": "A soft brush of palm on wool at 0.1 s; her bangles. Steel on wood: a soft clear clink at 0.8 s (the plate she drew back in S2, laid again). Room tone. The bansuri."
+  },
+  {
+   "id": "S3-05",
+   "scene": "S3",
+   "secs": 2.4,
+   "shot": "The wait, one picture: combed, upright, two plates, the light still gold; the light dies and her back sinks; it ends on H-01a",
+   "panels": [
+    {
+     "img": "frames/S3-05a.png",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      2,
+      2,
+      96,
+      96
+     ],
+     "note": "IN-PLACE EDIT of frames/H-01a.png (attach it as the PLATE: the SAME camera, framing, table, two plates, pots, phone, sweater shoulder, lamp and room in the same place; her head and body redrawn on the same spot, the same size). The START of the wait, about an hour before H-01a: LIGHT: the last warm GOLD of the late afternoon still in the hall behind her (the window light warm on the far wall and the tiles), the lamp on but not yet the only light. HER: freshly combed, glasses on, the shawl, sitting UPRIGHT, back straight off the chair back, chin up, both hands folded on the table edge, her head turned a little toward screen RIGHT (toward the door behind her, listening). FACE (weak hope, 2; Hope row): brows softly up in the middle, upper lids HIGH so the top of the iris shows, eyes bright and alert, looking just right of camera toward the door side, mouth closed with one corner lifting a little. Not the Hook's sad face yet. Eyes dry, no tears, no wet streaks or shine on the cheeks. Old Mummy = the same woman as the S0-mother sheet twelve years older (attach S0-mummy-old): about 60 and truly aged, never made up: forehead lines, crow's feet, soft nasolabial lines, cheeks and jaw a little sagging, thin lips, a few age spots, dull skin, bony veined hands, no makeup, realistic eye size; salt and pepper hair, thin gold oval reading glasses, faded rose-beige cotton saree with a thin maroon border, maroon blouse, dull maroon-brown wool shawl with a cream border, two thin gold bangles on the right wrist, barefoot. No sindoor. No anime marks (no sweat drops, blush lines, sparkles)."
+    },
+    {
+     "img": "frames/H-01a.png",
+     "box": [
+      2,
+      2,
+      96,
+      96
+     ],
+     "end": [
+      5,
+      4,
+      90,
+      90
+     ],
+     "note": "REUSED UNCHANGED: the approved H-01a (frame 0 until v3; Option A now opens on H-00a, its closer version). Do not redraw. The END of the wait: hair freshly combed into the neat low bun, two plates laid (his in front of the sweater), phone face up beside her plate, the light gone to dusk blue behind her, her back sunk, the face of round 6 (sad, hopeless: brows up in the middle, heavy lids, eyes down-left on his empty chair, corners down)."
+    }
+   ],
+   "action": "The wait: combed, upright, two plates, listening. The gold light goes blue and her back sinks. It ends on the picture the Hook's close opened on (H-01a, of which H-00a is the closer version).",
+   "camera": "v3 (73.2 to 75.6): MEDIUM, the H-01 camera. Join IN: soft cut 6 frames off the plate insert (her hand has left it). One continuous slow PUSH toward her face, 1.00 to about 1.12 over the cut (it ends as near H-00a's framing as H-01a's 941 px allow). a to H-01a: a slow TIME change 0.9 to 1.7 s on the same plate: the light dissolves gold to blue while her body sinks (the motion step draws the sink as 2 to 3 in-betweens on the locked plate; never a whole-face dissolve). HOLD H-01a to the cut. Join OUT: HARD cut on BELL 1 at 2.4 (into S3-06).",
+   "motion": "One blink before the sink. Her line and run are NOT replayed.",
+   "dialogue": [],
+   "sound": "The room; the lane fading; the clock. The bansuri's last note dies with the light (by about 1.9 s), half a second of bare room, then BELL 1 at the very end, the Hook's own chime, on the cut."
+  },
+  {
+   "id": "S3-06",
+   "scene": "S3",
+   "secs": 0.4,
+   "shot": "The bell box above the door, ringing, now (S2-02's camera, present state)",
+   "panels": [
+    {
+     "img": "frames/S3-06.png",
+     "note": "EXTREME CLOSE-UP: the SAME crop as S2-02 (attach frames/S2-02.png as the PLATE: the chime box, its wire and the top of the door frame in exactly the same place and size: the box at x 40 to 58, y 44 to 52, the top of the teak-brown door frame and its two upper panels from y 58 down). A STATE EDIT to the present (attach frames/S0-hall-evening.png for the state (S3-02 is dropped in v3)): the plain beige plastic chime box a little yellowed with dust in its grille (no brand, no text, no light); the wall around it faded and dull, one peeled patch of paint to the right of the box and a hairline crack, a single loose cobweb thread from the box's corner; the top edge of the tallest parcel box just entering the frame's right border below the box height. LIGHT: cool blue dusk, dim, a faint warm lamp glow from below-left. Nothing else, no people, no text."
+    }
+   ],
+   "action": "The bell rings.",
+   "camera": "v3 (75.6 to 76.0). ECU, S2-02's crop of the master, locked. Join IN: hard cut on the first tone (an impact). A 2-pixel tremble of the box on each tone.",
+   "motion": "Cut out HARD on the second tone, straight into the floor frame with the thud.",
+   "dialogue": [],
+   "sound": "BELL 1 again: the same two-tone chime, clear and close. The second tone is cut off by the thud of S3-07."
+  },
+  {
+   "id": "S3-07",
+   "scene": "S3",
+   "secs": 6.0,
+   "shot": "The held frame from the Hook (H-07): the feet set a parcel down and go; her fingers open toward the light and rest; the strip goes orange, then dark; night",
+   "panels": [
+    {
+     "img": "frames/H-07.png",
+     "note": "REUSED UNCHANGED: the approved H-07 (DETAILS.md 'The held frame'). Do not redraw. She lies at the foot of the wall by the door, the bump, her hand toward the strip, the glasses, his parcel by her knees, two feet in the strip under the door. Every later panel of this cut is an in-place edit of this exact file; the frame never cuts or moves. (v3: held 6.0 s, was 10.5.)"
+    },
+    {
+     "img": "frames/S3-07f.png",
+     "note": "IN-PLACE EDIT of frames/H-07.png (attach it; pixel-identical everywhere except the two regions named): (1) THE STRIP UNDER THE DOOR (x 51 to 88, y 65.5 to 71): the two feet shadows are GONE; in their place one low, wide dark block breaks the strip from about x 60 to 77 (a parcel left on the mat outside, blocking the light), throwing one short wide dark band into the light fan on the tiles toward her hand; the strip on either side still pale warm white. (2) HER RIGHT HAND (x 50 to 66, y 66 to 73): the fingers have opened and stretched toward the door, the hand a few centimetres further forward into the light fan, palm down, fingers loosely spread, the two thin gold bangles in place, sharp as before. Nothing else changes: her face, the bump, her hair, body, glasses, the box by her knees, the door, the wall, the light."
+    },
+    {
+     "img": "frames/S3-07g.png",
+     "note": "IN-PLACE EDIT of frames/S3-07f.png (attach it; pixel-identical except the regions named): (1) HER RIGHT HAND back to rest: the fingers relaxed and softly curled on the tile where they reached (not pulled back), still. (2) LIGHT, outside only: the strip under the door (still broken by the parcel block) is now deep warm ORANGE (sunset outside), its fan on the glossy tiles and the touch of it on her fingertips orange. The hall itself a shade darker; the warm lamp glow from the left on her shawl, cheek and hand unchanged."
+    },
+    {
+     "img": "frames/S3-07j.png",
+     "note": "IN-PLACE EDIT of frames/S3-07g.png (attach it; pixel-identical except the regions named; attach S0-mummy-hurt view 5 for the wound): NIGHT, some hours later. (1) LIGHT: the hall dark blue; the strip under the door a THIN cold white street-lamp line, broken by the dark parcel block (x 60 to 77), a faint narrow cold fan that just reaches her fingertips; the door, wall, key hook and shelf edge sunk in dark blue, shapes readable; the warm lamp glow from the left behind the camera stays on her shawl, cheek, hand and glasses (the only warm light). (2) THE WOUND (her forehead above the right eyebrow, about x 40 to 46, y 56 to 59): the bump swollen into a raised dark-red lump with a purple edge, the skin split in a short line at its top, ONE thin dark-red line DRIED from it down to the eyebrow; dry, no fresh blood, nothing on the tiles. (3) HER GLASSES (x 44 to 58, y 73 to 79, not moved): the RIGHT lens now shows a small spider-web crack catching the lamp glow. Her face, eyes, hand, hair, body, the box by her knees: unchanged from S3-07g. Eyes dry, no tears, no wet streaks or shine on the cheeks. Old Mummy on the night of the fall = the S0-mummy-hurt sheet, view 5 (attach it, and S0-mummy-old for the face): the same face as H-07, about 60; above her RIGHT eyebrow (the side toward the camera) the bump has swollen into a raised dark-red lump the size of a large coin with a purple edge, the skin split in a short line at its top, and ONE thin dark-red line has DRIED from it down to the eyebrow (dried, not running; no fresh blood, no pool, nothing on the tiles); glasses OFF (on the floor); bun loose, grey strands across her cheek. No anime marks (no sweat drops, blush lines, sparkles)."
+    }
+   ],
+   "action": "Hard cut on the ring: the held frame from the Hook, the thud. Through the door the courier calls; the feet set a box down and go. A scooter. Her fingers open toward the light and rest. The strip goes orange, then dark. The red mark has swollen, a thin dark line dried down to the brow; one lens of the glasses in front of her face is cracked.",
+   "camera": "LOW (about 40 cm), the H-07 door-corner camera. Join IN: HARD cut on the bell's second tone with the thud (the fall is heard, never re-shown). LOCKED for the whole 6.0 s: no cut, no move. Panel changes on the same plate only: H-07 to f at 2.6 s (the feet lift away, the parcel block stays: a 6-frame change in the strip only; her fingers open 3.0 to 3.6 s as a drawn move of the hand); f to g at 3.8 s (fingers rest; the strip warms to orange over 0.8 s); g to j 4.8 to 5.6 s (a slow time dissolve: the light dies to night and the thin white street-lamp line, the wound swells and dries in its region only, the lens crack shows). Hold j into E1-01 (the same plate goes on: no cut).",
+   "motion": "Stunned: picture at normal speed, sound muffled. Life: the feet shift weight once before they go; a loose grey strand by her lips lifts and falls with her breath all through (she is alive); dust motes in the light fan until the light dies.",
+   "dialogue": [
+    "COURIER (plain, normal), through the shut door, muffled and far, from 0.9 s: Aunty ji? ... Parcel bahar rakh diya hai!"
+   ],
+   "sound": "Hard in on the THUD (the Hook's own) and straight to muffled, the faint ring in her ears. BELL 2 at 0.4 s, muffled and far. The courier's line at 0.9. A box set on the mat outside at 2.6 (dull soft knock). No footsteps. A scooter starting at 3.0, fading by 5.0. Then near silence, night coming. NO MUSIC (14 s of silence begins here and runs to 1:30)."
+  },
+  {
+   "id": "E1-01",
+   "scene": "E",
+   "secs": 1.4,
+   "shot": "The same floor picture, night: a ringtone far behind us; her half-open eyes move toward it",
+   "panels": [
+    {
+     "img": "frames/E1-01a.png",
+     "note": "Same plate, camera and set as frames/S3-07j.png (attach it; head locked, features only): change ONLY her eyes and brows. FACE (lost, then hearing, 2): the upper lids still heavy, iris partly visible, but the eyes have MOVED toward the camera and a little up (the sound is behind us, up the hall), focusing; the inner brow ends lifting a little. Mouth unchanged, slightly open. Eyes dry, no tears, no wet streaks or shine on the cheeks. Old Mummy on the night of the fall = the S0-mummy-hurt sheet, view 5 (attach it, and S0-mummy-old for the face): the same face as H-07, about 60; above her RIGHT eyebrow (the side toward the camera) the bump has swollen into a raised dark-red lump the size of a large coin with a purple edge, the skin split in a short line at its top, and ONE thin dark-red line has DRIED from it down to the eyebrow (dried, not running; no fresh blood, no pool, nothing on the tiles); glasses OFF (on the floor); bun loose, grey strands across her cheek. No anime marks (no sweat drops, blush lines, sparkles)."
+    }
+   ],
+   "action": "Night; the strip is the street lamp's thin white. A ringtone, the one from Scene 2, far behind us. Her half-open eyes move toward it.",
+   "camera": "LOW, the door-corner camera, LOCKED: the same plate as S3-07j goes on (no join; the cut boundary is only the scene's start). j to a: feature paste on the registered eyes at 0.5 s (8 frames). Join OUT: HARD cut on the second ring at 1.4 (into E1-02: 'her eyes, then what she hears'; the ring points to it).",
+   "motion": "One slow blink before the eyes move (at 0.3 s, a change). The hair strand by her lips with her breath.",
+   "dialogue": [],
+   "sound": "Still NO music. Night room tone. The ringtone of Scene 2 (the simple marimba ring) at 0.0, far and behind us (the table up the hall), slightly muffled; second ring at 1.4 on the cut."
+  },
+  {
+   "id": "E1-02",
+   "scene": "E",
+   "secs": 1.8,
+   "shot": "The table, close, under the lamp she left on: her phone lights and shivers on the wood beside the plates; the sweater soft at the edge",
+   "panels": [
+    {
+     "img": "frames/E1-02a.png",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      3,
+      3,
+      94,
+      94
+     ],
+     "note": "INSERT: a long-lens CROP of the H-01 camera on the table middle (attach frames/H-01a.png and crop its x 30 to 100, y 50 to 90, redrawn at full detail as a 9:16 frame at the table; never a new angle; attach frames/S2-05.png for the phone in its brown cover). NIGHT: the pendant lamp ON above (she left it on), its warm pool on the table; beyond the table edge, the dark hall, deep blue, and her EMPTY chair pushed back (soft, upper middle). On the wood, as H-01a left them: the two steel plates laid and empty, the lidded dal pot and roti box on the crochet mat, the steel glasses. Her phone (worn brown flip cover, open) lying face up beside her plate, the screen LIT (a plain soft glow, no readable text or icons), light spilling at its edges onto the wood, a faint blur of vibration at its edges. At the LEFT edge, large and soft: the mustard knit shoulder of the sweater on his chair. Nothing important below y 80. Physics: one phone, flat on the wood. Never mirror: door hinged on its LEFT, handle right, parcel shelf right of the door."
+    },
+    {
+     "img": "frames/E1-02b.png",
+     "note": "Same crop and plate as E1-02a, pixel-identical except the phone (in-place edit): the phone has crept about a finger's width (about 1.5% of the frame) toward the table's near edge and turned a few degrees, a faint shiver blur on its edges, the screen still lit; its glow on the wood moved with it."
+    }
+   ],
+   "action": "The table, close, under the lamp she left on: her phone in its brown cover lights at the edges and shivers on the wood beside the laid plates, creeping a finger's width with every ring. At the edge, the sweater.",
+   "camera": "INSERT, a crop of the H-01 camera (the S2-07 kind of crop). Join IN: HARD cut on the second ring (her eyes, then what she hears). Slow eased PUSH 1.00 to 1.04. a to b at 0.8 s on the third ring (the creep, 4 frames). Join OUT: HARD cut at 1.8 on the fourth ring into E1-03.",
+   "motion": "Life: the phone's buzz shiver on every ring (a 1-pixel tremble in the build); the lamp steady.",
+   "dialogue": [],
+   "sound": "The ringtone close and clear now (the phone in frame), the phone's buzz rattling on the wood at each ring. Nothing else: no music, the room at night."
+  },
+  {
+   "id": "E1-03",
+   "scene": "E",
+   "secs": 2.8,
+   "shot": "SLOW 3: her face on the floor, close: the wound, no glasses; her lips open to call him and no word comes; her hand lifts an inch toward the sound and comes down",
+   "panels": [
+    {
+     "img": "frames/E1-03a.png",
+     "note": "CLOSE on the H-07 camera: a closer version of H-07 (attach frames/S3-07j.png and crop it at x 26 to 70, y 46 to 84 as the first ref, redrawn at full detail as a 9:16 frame: the same camera, the same side, never a new angle, never mirrored; attach S0-mummy-hurt view 5 and S0-mummy-old for the face). Her head lies on its LEFT cheek on the tile, the top of her head against the wall at the foot of the door frame (wall and frame soft at the upper left and right), face three-quarter to camera, about 40 to 45% of the frame width, eyes at about y 40; her RIGHT hand on the tiles in front of her face at the lower right (palm down, fingers loosely curled, two thin gold bangles), sharp, normal size; the thin cold strip light from the door's gap grazing the tiles at the right; the warm lamp glow from the left on her cheek. Loose grey strands across her cheek and the tile. The wound as S3-07j, now plain at this size: the swollen dark-red lump above the right eyebrow, the short split, the one dried thin line to the brow. No glasses (they are out of frame below). FACE (pleading, unable to speak, 3; Pleading row): brows up hard and drawn together; eyes half open but lifted toward the camera (the sound), a thin wet shine on the lower lids only (no tear falling); lips parted, a breath. Nothing important below y 80 except the hand's fingertips. Old Mummy on the night of the fall = the S0-mummy-hurt sheet, view 5 (attach it, and S0-mummy-old for the face): the same face as H-07, about 60; above her RIGHT eyebrow (the side toward the camera) the bump has swollen into a raised dark-red lump the size of a large coin with a purple edge, the skin split in a short line at its top, and ONE thin dark-red line has DRIED from it down to the eyebrow (dried, not running; no fresh blood, no pool, nothing on the tiles); glasses OFF (on the floor); bun loose, grey strands across her cheek. No anime marks (no sweat drops, blush lines, sparkles)."
+    },
+    {
+     "img": "frames/E1-03b.png",
+     "note": "Same camera, plate, head and body as E1-03a: change ONLY the mouth and brows (feature paste on the locked head). The try at his name: lips drawn back a little, teeth almost together on an 'S', the upper lip trembling; the brows straining higher in the middle. Eyes as a. Talking panel for the broken 'S... Sau...'."
+    },
+    {
+     "img": "frames/E1-03c.png",
+     "note": "Same camera, plate and head as E1-03b (in-place edit of her right hand and wrist only, hand-action method; everything else pixel-identical). KEY of SLOW 3: her RIGHT hand lifted about an inch off the tiles at the wrist, the fingers opened and trembling, reaching a little TOWARD THE CAMERA (the sound is behind us); the bangles slid down the wrist; a gap of tile visible under the palm. Hand joined to its forearm on the tiles. Face as b, the mouth closed again on a breath."
+    }
+   ],
+   "action": "Her face on the floor, close: the wound, no glasses. Her lips open to call him. No word comes: a breath, a broken start, a breath. Her hand lifts an inch off the tiles toward the sound, the fingers trembling, and comes down.",
+   "camera": "CLOSE, the H-07 camera with a longer lens (size about 2.6 times H-07: a clear change, the same side). Join IN: HARD cut on the fourth ring. LOCKED, a very slow push 1.00 to 1.03. a to b: feature paste at 0.5 s (the try). SLOW 3, 0.8 to 2.8 s: the hand lifts to key c by 1.8 s and comes down to rest by 2.7 (the motion step: 3 in-betweens, the hand-action method with one locked plate and limb mattes), played slow. Join OUT: HARD cut at 2.8 as the ring stops in the middle of a ring.",
+   "motion": "SLOW 3: the hand in-betweens played slowly, sound a little muffled. Life: her breath moving the strand by her lips; one blink before the try.",
+   "dialogue": [
+    "MUMMY (the try at his name, not a line): short tries at the first syllable, cut off: 'S...' at 0.5 s, a breath, 'Sau...' at 1.1 s, a breath. No moaning, no long vowel."
+   ],
+   "sound": "The ringtone far behind us again (the camera is at the door), a little muffled. Her breath close. Her two tries. The ring is CUT OFF in the middle of a ring exactly on the cut at 2.8. No music."
+  },
+  {
+   "id": "E1-04",
+   "scene": "E",
+   "secs": 2.0,
+   "shot": "From low behind her chair (the camera of her run): the long hall at night, and she far and small on the floor at the door. Nobody in the house",
+   "panels": [
+    {
+     "img": "frames/E1-04.png",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      1,
+      1,
+      98,
+      98
+     ],
+     "note": "The H-02a camera (attach frames/H-02a.png as the CAMERA and ROOM ref: the SAME low camera about 15 cm above the tiles behind HER chair, the same lens and framing; her chair's back leg at the near LEFT, pushed back as she left it; attach S0-hall-gone-low only for the empty floor where the runner was (IGNORE its decay, dust and light), and frames/H-07.png for how she lies). In-place edit of H-02a: REMOVE the running figure, the tiles clean. NIGHT, the evening of the fall, NOTHING gone off yet: tiles glossy, plant green, curtains as in H-02a. The pendant lamp ON (warm light behind and above the camera spilling a little on the near tiles), the rest of the hall deep blue; the strip under the far door a thin cold-white line. FAR and small at the foot of the wall LEFT of the door (where H-07 has her): OLD MUMMY lying crumpled on her left side, her front toward us, the shawl a dark shape on the tiles, her right arm forward toward the strip (her figure about 6% of the frame width, readable as a person at phone size), his parcel tipped by her knees, the stack beside the door. No face reading at this size. Never mirror: door hinged on its LEFT, handle right, parcel shelf right of the door. Old Mummy = the same woman as the S0-mother sheet twelve years older (attach S0-mummy-old): about 60 and truly aged, never made up: forehead lines, crow's feet, soft nasolabial lines, cheeks and jaw a little sagging, thin lips, a few age spots, dull skin, bony veined hands, no makeup, realistic eye size; salt and pepper hair, thin gold oval reading glasses, faded rose-beige cotton saree with a thin maroon border, maroon blouse, dull maroon-brown wool shawl with a cream border, two thin gold bangles on the right wrist, barefoot. No sindoor. No anime marks (no sweat drops, blush lines, sparkles)."
+    }
+   ],
+   "action": "The ring stops in the middle of a ring. From low behind her chair: the long hall, and she far and small on the floor at the door. Nobody is in the house.",
+   "camera": "LOW (about 15 cm), the H-02a camera (her run's camera: the place she ran from), LOCKED. Join IN: HARD cut on the ring cutting off (a sound suddenly stopping). HOLD 2.0, a barely visible push 1.00 to 1.02 easing to a stop (the picture must be still for E2's dissolves). Join OUT: dissolve 1.0 s on the SAME plate into E2-01 (night to a grey morning).",
+   "motion": "Nothing moves but dust in the lamp light near the camera. HOLD 2.0.",
+   "dialogue": [],
+   "sound": "Silence after the cut-off ring: only night room tone and the clock ticking far behind us. No music (the 14 s of silence ends here)."
+  },
+  {
+   "id": "E2-01",
+   "scene": "E",
+   "secs": 2.5,
+   "shot": "The same locked picture, a grey morning: she sits up against the wall under the chip, a hand at her forehead; she looks at her fingers and lets the hand fall",
+   "panels": [
+    {
+     "img": "frames/E2-01a.png",
+     "note": "IN-PLACE EDIT of frames/E1-04.png (attach it; the same camera, room, door, shelf, chair leg, every line in the same place). A GREY MORNING (the next day): flat cool grey daylight through the right-wall window, the curtains as before; the pendant lamp still ON but pale and weak in the daylight; the strip under the door a pale grey line. Nothing gone off yet. OLD MUMMY, far and small, now SITTING UP on the tiles with her back against the wall LEFT of the door, under the chip in the paint, knees drawn up, the shawl round her, hair loose; her RIGHT hand at her forehead (on the wound), her head bowed a little; his parcel still tipped beside her; her glasses not on her (a tiny glint on the tiles by her knee). No face reading at this size. Old Mummy days after the fall = the S0-mummy-hurt sheet (attach it, and S0-mummy-old for the face only): the same woman, about 60, a little thinner and paler than in the Hook, lips dry; above her RIGHT eyebrow a dark brown-red DRY scab the size of a large coin, a yellow-green and violet bruise spread from it onto the right upper eyelid and the temple, nothing ever put on it (no bandage, no ointment shine, no running blood, no gore); hair LOOSE and uncombed, salt and pepper, hanging past her shoulders down her back, a few strands across her face; the thin gold oval glasses back on but CROOKED (right temple bent, the frame lower on her right), the RIGHT lens (picture left when she faces us) cracked in a small spider web from its lower outer corner, the left lens whole; the same faded rose-beige saree with the thin maroon border, crumpled, dusty at the hem; maroon blouse with elbow sleeves; two thin gold bangles on the right wrist; realistic eye size. The dull maroon-brown wool shawl with the cream border over both shoulders. No anime marks (no sweat drops, blush lines, sparkles)."
+    },
+    {
+     "img": "frames/E2-01b.png",
+     "note": "Same plate as E2-01a, pixel-identical except her right arm and head (in-place edit, tiny): her right hand has come down from her forehead to in front of her face, palm toward her, fingers spread (she looks at her fingers), then (in the build) drops to her knee. Head tilted down to the hand."
+    }
+   ],
+   "action": "Grey morning. She is sitting up against the wall under the chip in the paint, one hand at her forehead. She looks at her fingers and lets the hand fall. The lamp is still on, pale in the daylight. Nobody has come.",
+   "camera": "The SAME locked picture as E1-04 (no move, no cut in E2). Join IN: dissolve 1.0 s from E1-04 (night to morning, time). a to b at 1.6 s (a tiny drawn move of the arm, 6 frames); the hand falls to her knee by 2.2. Join OUT: dissolve 1.0 s on the same plate into E2-02.",
+   "motion": "Life: dust in the grey light; the curtain edge breathes once.",
+   "dialogue": [],
+   "sound": "The bansuri RETURNS here, very soft, alone: the phrase it entered on when he left (0:23). Morning room tone, a crow far off, the lane faint. The clock ticking."
+  },
+  {
+   "id": "E2-02",
+   "scene": "E",
+   "secs": 2.5,
+   "shot": "The same picture, another day, flat noon: she stands in the middle of the hall with her back to us, facing nothing; one slip under the door; the plant dropping its leaves; the lamp dead",
+   "panels": [
+    {
+     "img": "frames/E2-02.png",
+     "note": "IN-PLACE EDIT of frames/E2-01a.png (attach it; same camera, room and lines; attach S0-hall-gone-low for where things are going). ANOTHER DAY, flat white NOON light, shadowless, cold. The pendant lamp DEAD (bulb dark). The potted plant on the shelf by the door drooping, dropped leaves on the tiles around it. ONE small white paper slip (no text) pushed under the shut door. A first film of dust dulling the tiles. His parcel still tipped at the foot of the wall. OLD MUMMY stands in the MIDDLE of the hall, about halfway to the door (full figure about 12% of the frame height), her BACK to us, facing the bare wall between the sofa and the door, facing nothing; arms hanging at her sides, the shawl slipping off one shoulder, hair loose down her back, the same saree crumpled; ONE worn rubber chappal on her LEFT foot, the right foot bare (sheet view 2). No face. Old Mummy days after the fall = the S0-mummy-hurt sheet (attach it, and S0-mummy-old for the face only): the same woman, about 60, a little thinner and paler than in the Hook, lips dry; above her RIGHT eyebrow a dark brown-red DRY scab the size of a large coin, a yellow-green and violet bruise spread from it onto the right upper eyelid and the temple, nothing ever put on it (no bandage, no ointment shine, no running blood, no gore); hair LOOSE and uncombed, salt and pepper, hanging past her shoulders down her back, a few strands across her face; the thin gold oval glasses back on but CROOKED (right temple bent, the frame lower on her right), the RIGHT lens (picture left when she faces us) cracked in a small spider web from its lower outer corner, the left lens whole; the same faded rose-beige saree with the thin maroon border, crumpled, dusty at the hem; maroon blouse with elbow sleeves; two thin gold bangles on the right wrist; realistic eye size. The dull maroon-brown wool shawl with the cream border over both shoulders. No anime marks (no sweat drops, blush lines, sparkles)."
+    }
+   ],
+   "action": "Another day, flat noon. She stands in the middle of the hall with her back to us, facing nothing, arms hanging, hair loose down her back, one chappal on. The plant has dropped its leaves. One white slip lies under the door. The lamp is dead.",
+   "camera": "The same locked picture. Join IN: dissolve 1.0 s from E2-01b (another day). Join OUT: dissolve 1.0 s into E2-03.",
+   "motion": "She does not move (the hold is the point); only her hair end stirs once. Dust in the light.",
+   "dialogue": [],
+   "sound": "The bansuri very soft. Noon: a far pressure cooker from a neighbour, a vendor far down the lane, then quiet. The clock."
+  },
+  {
+   "id": "E2-03",
+   "scene": "E",
+   "secs": 4.0,
+   "shot": "The same picture, days later, dusk: she is not in it; the hall gone off; the clock stops; her voice, bright: 'Kitne duble ho gaye ho, beta.'",
+   "panels": [
+    {
+     "img": "frames/S0-hall-gone-low.png",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "note": "REUSED UNCHANGED: the place ref S0-hall-gone-low IS this picture (approve it once in Characters and places; no second drawing). Days later, dusk: nobody; dust, the web from the dead lamp to the fan, the curtain off one hook, the plant a brown stalk, four slips under the door, his parcel tipped at the foot of the wall, low gold light through the window (the light of the day he left)."
+    }
+   ],
+   "action": "Days later, dusk. She is not in the picture. The hall has gone off. The clock that has ticked since Scene 3a stops. Gold light comes in low through the window. Over this dead picture, her voice, bright, the Scene 1 warmth back in it.",
+   "camera": "The same locked picture. Join IN: dissolve 1.0 s from E2-02 (days). HOLD. Join OUT: HARD cut on 'beta' at 4.0 (into E3-01; the word points to the chair).",
+   "motion": "Nothing moves but dust in the gold bars. HOLD.",
+   "dialogue": [
+    "MUMMY (bright, warm, the Scene 1 voice), off screen, from 2.0 s: Kitne duble ho gaye ho, beta."
+   ],
+   "sound": "The bansuri low. The CLOCK STOPS at 1.5 s (the tick simply does not come). Dusk room tone, birds going home far off. Her line from 2.0 to about 3.9, close and warm (not far: she is in the house), the cut on 'beta'."
+  },
+  {
+   "id": "E3-01",
+   "scene": "E",
+   "secs": 1.5,
+   "shot": "His chair, nobody in it: her hand runs down the sweater's sleeve; the sleeve is flat under her palm",
+   "panels": [
+    {
+     "img": "frames/E3-01a.png",
+     "note": "INSERT: a long-lens CROP of the master/H-01 direction on HIS chair back (attach frames/S0-hall-gone-master.png and crop it on his chair and sweater, redrawn at full detail as a 9:16 frame; attach frames/S1-03a.png for how the sweater hangs: shoulders over the top rail, sleeves down the chair back toward us). The mustard hand-knit cable sweater fills the frame from the top rail (y 10) down the slatted chair back, faded, dusty; the gold dusk patch lying warm across it. HER RIGHT hand (old, thin, veins, two thin gold bangles, the maroon elbow-sleeve edge and the shawl's fringe at the top) comes over the top rail from the upper right and lies on the upper part of the RIGHT sleeve (picture left), palm down, fingers together, gentle. The sleeve is FLAT under her palm: no arm inside, the knit pressed to the wooden slats. No face. Nothing important below y 80. Physics: one of each prop, fingers ON what they touch, every hand joined to an arm in frame or entering from the named edge, nothing floats."
+    },
+    {
+     "img": "frames/E3-01b.png",
+     "note": "Same crop and plate as E3-01a, pixel-identical except her hand and the sleeve under it (in-place edit, hand-action method): her palm has run DOWN the sleeve to about the elbow, the sleeve still flat under it, the cleaner swept band of knit behind her palm where the dust came off."
+    }
+   ],
+   "action": "Cut on 'beta': his chair, nobody in it. Her hand runs down the sweater's sleeve; the sleeve is flat under her palm.",
+   "camera": "INSERT, a crop of the master direction on his chair (the same side as every hall camera: no reverse). Join IN: HARD cut on 'beta' (the word points to it). a to b: the stroke 0.2 to 1.2 s (GIF move: keys plus 2 in-betweens). Slow eased push 1.00 to 1.04. Join OUT: cut on action as her hand leaves the sleeve and rises (soft 6 frames into E3-02; her hands arrive on the shoulders).",
+   "motion": "Life: dust lifting off the wool behind her palm in the gold light.",
+   "dialogue": [],
+   "sound": "A soft brush of a palm on wool; her bangles (the house's sound coming back). The bansuri low. The room at dusk."
+  },
+  {
+   "id": "E3-02",
+   "scene": "E",
+   "secs": 5.5,
+   "shot": "Her face above the sweater's shoulders, close, the happiest since he left: 'Tumne kaha tha na... aake pehnunga.' SLOW 4: both palms lift and pat the knit shoulders flat: the naap",
+   "panels": [
+    {
+     "img": "frames/E3-02a.png",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      2,
+      2,
+      96,
+      96
+     ],
+     "note": "CLOSE, standing height, on the hook's line (attach frames/S0-hall-gone-master.png for the room and light and frames/S1-02a.png for the naap staging: in Scene 1 she stood behind HIM with her hands on his shoulders; now the sweater takes his place). The sweater on his chair is NEAR and LOW: its knit shoulders across the bottom of the frame (y 66 to 90, the top rail under them), seen from its front (it faces us, like a son sitting facing us). OLD MUMMY stands just BEHIND it (on the table side of his chair), facing us, leaning a little over it: her face at about x 50, y 34, about 30% of the frame width, both her hands resting on the knit shoulders (her RIGHT hand on the picture-left shoulder, LEFT hand on the picture-right one, fingers spread on the wool, two thin gold bangles on the right wrist). The shawl over her shoulders. Behind her, soft: the dusty table with the two plates, her empty chair, the dim hall and far upper RIGHT the shut door; the gold dusk patch warm on her face and the sweater, the rest cool. FACE (real small smile, warm, 2 to 3; her happiest since S1): brows relaxed and softly up, the lower lids pushed up with a light eye crinkle, eyes OPEN and bright (no crescent), looking DOWN at the sweater's collar as if at his face; both mouth corners up, lips parted mid-word with a soft laugh (talking panel). The wound and glasses must read: the scab, the bruise on the eyelid, the crooked glasses with the cracked right lens (picture left). Eyes dry, no tears, no wet streaks or shine on the cheeks. Old Mummy days after the fall = the S0-mummy-hurt sheet (attach it, and S0-mummy-old for the face only): the same woman, about 60, a little thinner and paler than in the Hook, lips dry; above her RIGHT eyebrow a dark brown-red DRY scab the size of a large coin, a yellow-green and violet bruise spread from it onto the right upper eyelid and the temple, nothing ever put on it (no bandage, no ointment shine, no running blood, no gore); hair LOOSE and uncombed, salt and pepper, hanging past her shoulders down her back, a few strands across her face; the thin gold oval glasses back on but CROOKED (right temple bent, the frame lower on her right), the RIGHT lens (picture left when she faces us) cracked in a small spider web from its lower outer corner, the left lens whole; the same faded rose-beige saree with the thin maroon border, crumpled, dusty at the hem; maroon blouse with elbow sleeves; two thin gold bangles on the right wrist; realistic eye size. The dull maroon-brown wool shawl with the cream border over both shoulders. No anime marks (no sweat drops, blush lines, sparkles). Physics: one of each prop, fingers ON what they touch, every hand joined to an arm in frame or entering from the named edge, nothing floats."
+    },
+    {
+     "img": "frames/E3-02b.png",
+     "note": "Same camera, plate and head as E3-02a (in-place edit of both arms and hands, hand-action method; the face locked, mouth closed in the smile). KEY 1 of SLOW 4: both palms LIFTED about 10 cm off the knit shoulders, flat, fingers together, ready to pat; the wool a little raised where her hands left it. Eyes on the shoulders."
+    },
+    {
+     "img": "frames/E3-02c.png",
+     "note": "Same camera, plate and head as E3-02a (in-place edit of arms, hands and the features). KEY 2: both palms come DOWN flat on the knit shoulders, the wool giving under them (pressed, a soft fold out at each side), exactly the Scene 1 pat. FACE for the HOLD (the warmest, 3): lips closed in a full soft smile, both corners up, cheeks lifted, eye crinkle, eyes OPEN, soft, on the collar. Eyes dry, no tears, no wet streaks or shine on the cheeks."
+    }
+   ],
+   "action": "She stands at the chair as she stood behind him in Scene 1. Her face above its shoulders, close: the happiest we have seen her since he left. She gives his promise back to him. Then both palms lift and come down on the knit shoulders, and pat them flat, twice: the naap. The wool gives under her hands.",
+   "camera": "CLOSE, standing eye height on the master/H-01 side (a camera position not used elsewhere in E: the button of the scene's warm half). Join IN: soft cut 6 frames on action (her hand rises from the sleeve onto the shoulder). Slow eased PUSH 1.00 to 1.06 toward her face. a: the line 0.1 to 2.5 s. SLOW 4, 2.5 to 4.5 s: a to b (palms lift) by 3.1, b to c (palms down) at 3.6, up and down again for the second pat by 4.4 (the motion step: 3 in-betweens; Scene 1's pat in-betweens are the guide). HOLD c 1.0 (4.5 to 5.5). Join OUT: soft cut 6 frames into E3-03 (a little later: the cooler gold and her seated tell the time; a dissolve would double her face, the two faces do not sit eye on eye).",
+   "motion": "SLOW 4 played slowly, sound soft. Life: one blink before the pats; the wool settling after each pat.",
+   "dialogue": [
+    "MUMMY (soft laugh, warm, the Scene 1 voice), from 0.1 s: [laughs softly] Tumne kaha tha na... aake pehnunga."
+   ],
+   "sound": "Her line close and warm, the pause inside it held. The bansuri's widest phrase BEGINS on the first pat (2.9 s), a soft tanpura on E joining under it. Two soft pats on wool. The room falls quiet under the music."
+  },
+  {
+   "id": "E3-03",
+   "scene": "E",
+   "secs": 10.5,
+   "shot": "The hook's camera: close on her face, listening to 'him', laughing softly; ONE unbroken zoom out to the whole dead hall; the bell; 'Bajne do, beta. Tum khao.'; black on the second ring",
+   "panels": [
+    {
+     "img": "frames/E3-03a.png",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "note": "INNER LAYER (the start). IN-PLACE EDIT of frames/H-00a.png (attach it as the PLATE: the SAME camera, lens and framing as frame 0 of the reel, her face centre at x 58, y 34, about 40% of the frame width; attach frames/S0-hall-gone-master.png for the room's state and S0-mummy-hurt for her). A little later the same dusk, the gold a shade cooler: the warm light now from the low window sun (the lamp is dead), lying on her face and on the near sweater; the hall behind her dim and dusty. Near LEFT edge: the mustard knit shoulder of the sweater, now with HER maroon-brown shawl with the cream border laid round its shoulders (x 0 to 16). HER: seated at her place, NO shawl, forearms bare (sheet view 3), hair loose, the crooked cracked glasses, the scab and bruise. FACE (listening, happy, 2): brows relaxed and softly up, eyes OPEN and bright, looking just LEFT of camera at 'him' (the sweater), lips closed, a small warm smile, both corners up, a light eye crinkle. This must answer frame 0: same camera, same size, hopeless then, happy now. Eyes dry, no tears, no wet streaks or shine on the cheeks. Old Mummy days after the fall = the S0-mummy-hurt sheet (attach it, and S0-mummy-old for the face only): the same woman, about 60, a little thinner and paler than in the Hook, lips dry; above her RIGHT eyebrow a dark brown-red DRY scab the size of a large coin, a yellow-green and violet bruise spread from it onto the right upper eyelid and the temple, nothing ever put on it (no bandage, no ointment shine, no running blood, no gore); hair LOOSE and uncombed, salt and pepper, hanging past her shoulders down her back, a few strands across her face; the thin gold oval glasses back on but CROOKED (right temple bent, the frame lower on her right), the RIGHT lens (picture left when she faces us) cracked in a small spider web from its lower outer corner, the left lens whole; the same faded rose-beige saree with the thin maroon border, crumpled, dusty at the hem; maroon blouse with elbow sleeves; two thin gold bangles on the right wrist; realistic eye size. NO shawl on her: her forearms bare below the elbow sleeves (thin, a few veins), her own shawl is on the sweater. No anime marks (no sweat drops, blush lines, sparkles)."
+    },
+    {
+     "img": "frames/E3-03a2.png",
+     "note": "Same camera, plate and head as E3-03a: change ONLY the eyes, brows and mouth (feature paste on the locked head). She laughs softly at an answer we do not hear: mouth a little open in a soft laugh, both corners up, cheeks lifted, lower lids pushed up with an eye crinkle, eyes OPEN (no crescent), still on 'him'. Eyes dry, no tears, no wet streaks or shine on the cheeks."
+    },
+    {
+     "img": "frames/E3-03b.png",
+     "note": "MIDDLE LAYER: the same camera axis zoomed out 2 times. Draw it as an OUTPAINT of E3-03a at half size: E3-03a's whole picture occupies exactly the region x 29 to 79, y 17 to 67 of this frame (her face stays at x 58, y 34: the zoom's fixed point), and everything outside it is new and matches it at the seams. The framing is now about H-01a's (attach it for the table and the sweater at this size): the table across the lower third with the two plates (his with dried dal in the katori and a hard dried roti, hers empty), the dal pot and roti box with lids off, the dark dead phone beside her plate, dust on the wood; the sweater on his chair at the near LEFT, bigger, her shawl round its shoulders (it reaches the frame edge: a real foreground object, cut out as its own parallax layer in the build); her bare forearms on the table, her RIGHT hand on the rim of HIS plate. Behind her the dim dusty hall, the door far upper right. Old Mummy days after the fall = the S0-mummy-hurt sheet (attach it, and S0-mummy-old for the face only): the same woman, about 60, a little thinner and paler than in the Hook, lips dry; above her RIGHT eyebrow a dark brown-red DRY scab the size of a large coin, a yellow-green and violet bruise spread from it onto the right upper eyelid and the temple, nothing ever put on it (no bandage, no ointment shine, no running blood, no gore); hair LOOSE and uncombed, salt and pepper, hanging past her shoulders down her back, a few strands across her face; the thin gold oval glasses back on but CROOKED (right temple bent, the frame lower on her right), the RIGHT lens (picture left when she faces us) cracked in a small spider web from its lower outer corner, the left lens whole; the same faded rose-beige saree with the thin maroon border, crumpled, dusty at the hem; maroon blouse with elbow sleeves; two thin gold bangles on the right wrist; realistic eye size. NO shawl on her: her forearms bare below the elbow sleeves (thin, a few veins), her own shawl is on the sweater. No anime marks (no sweat drops, blush lines, sparkles). Physics: one of each prop, fingers ON what they touch, every hand joined to an arm in frame or entering from the named edge, nothing floats."
+    },
+    {
+     "img": "frames/E3-03b2.png",
+     "note": "Same as E3-03b, pixel-identical except her right arm, hand and his plate (in-place edit, hand-action method): she has PUSHED his plate of dried food nearer to his chair (about 10 cm toward the sweater, a short drag line in the dust on the wood), her hand still on its rim, her shoulders drawn in a little from cold."
+    },
+    {
+     "img": "frames/E3-03c.png",
+     "note": "OUTER LAYER (the end): the same camera axis zoomed out 4 times (2 times E3-03b). Draw it as an OUTPAINT of E3-03b at half size: E3-03b occupies exactly x 29 to 79, y 17 to 67 of this frame (her face still at x 58, y 34, now about 10% of the frame width, small). The WHOLE dead hall from her table, seated eye height just right of his chair (attach frames/S0-hall-gone-master.png for every object and its state; it is the same room from the master's side): above, the DEAD pendant lamp and the long cobweb to the ceiling fan; the dusty tiles, the cane sofa at the left, Papa's small photo, the plant a brown stalk, the curtain off one hook on the right-wall window, the low gold sun coming through it onto the table, her and the sweater (the only warm patch); far behind her, small at the end of the long hall: the shut front door, FOUR white slips under it, his parcel tipped at the foot of the wall left of it, the stack up to the chime box. Near LEFT, large: his chair and the sweater with her shawl round its shoulders (x 0 to 30, y 40 to 100). She has her back to the door. Nothing important below y 80 except the near chair. Old Mummy days after the fall = the S0-mummy-hurt sheet (attach it, and S0-mummy-old for the face only): the same woman, about 60, a little thinner and paler than in the Hook, lips dry; above her RIGHT eyebrow a dark brown-red DRY scab the size of a large coin, a yellow-green and violet bruise spread from it onto the right upper eyelid and the temple, nothing ever put on it (no bandage, no ointment shine, no running blood, no gore); hair LOOSE and uncombed, salt and pepper, hanging past her shoulders down her back, a few strands across her face; the thin gold oval glasses back on but CROOKED (right temple bent, the frame lower on her right), the RIGHT lens (picture left when she faces us) cracked in a small spider web from its lower outer corner, the left lens whole; the same faded rose-beige saree with the thin maroon border, crumpled, dusty at the hem; maroon blouse with elbow sleeves; two thin gold bangles on the right wrist; realistic eye size. NO shawl on her: her forearms bare below the elbow sleeves (thin, a few veins), her own shawl is on the sweater. No anime marks (no sweat drops, blush lines, sparkles). Never mirror: door hinged on its LEFT, handle right, parcel shelf right of the door."
+    },
+    {
+     "img": "frames/E3-03c2.png",
+     "note": "Same as E3-03c, pixel-identical except her right arm, head and mouth (in-place edit at this small size): on the bell her head does NOT turn; her RIGHT hand goes out across the table, palm DOWN, toward the sweater, as if he had started to get up; her face (tiny) still smiling at it, lips mid-word."
+    }
+   ],
+   "action": "A little later, the gold a shade cooler. She sits at her place across from it: the hook's first picture, the same camera. Close on her face: she is listening to 'him', nods, laughs softly. The zoom out begins and never stops. Her hand pushes the plate of dried food nearer to his chair. Her arms are bare; her shawl is round the sweater's shoulders. She shivers once and keeps smiling. The dead hall opens round them, the door far behind her. The bell. She does not turn: 'Bajne do, beta. Tum khao.' The bell again: black.",
+   "camera": "The HOOK'S CAMERA (H-00a's axis, seated eye height just right of his chair). ONE unbroken ZOOM OUT over the three nested layers (one large drawing made sharp at both ends: a inside b inside c, each registered into the next by feature alignment; her face at x 58, y 34 is the fixed point the whole way). Scale 4.0 to 1.0 over 10.5 s, eased: slowest for the first 3 s while her face fills the frame, faster as the hall opens, slowest at the end. Inner layers blend out as they shrink below 70% of the frame (a by about 4.5 s, b by about 7.0 s), so the bell beat plays on c alone. The sweater-and-shawl near left is cut out as a foreground layer and slides out a little faster than the room (parallax, a real foreground). Pose changes: a to a2 (laugh) at 1.5 s (feature paste); b to b2 (the plate pushed) 3.6 to 4.4 s (drawn move); a shiver 5.5 s (a 2-frame body tremble in the build, no drawing); c to c2 (hand out palm down) at 7.3 s, the line 7.6 to 9.6. Join IN: soft cut 6 frames from E3-02c (a little later; no dissolve: two different face drawings). Join OUT: HARD CUT TO BLACK on the second ring at 10.5; black 1.5 s to the end of the reel (1:58.0).",
+   "motion": "Life: she nods once at 1.2 s (a small chin dip in the build, head locked); her laugh; the shiver; dust in the gold bars. She never looks at the door.",
+   "dialogue": [
+    "MUMMY (warm, unhurried, the Scene 1 voice), at 7.6 s, far with the picture: Bajne do, beta. Tum khao."
+   ],
+   "sound": "Only the room at first (her small laugh at 1.5 s). The bansuri at its widest through the zoom, cresting about 4 s (1:50) as the hall opens; the volume does not jump; no drum, pulse or hit. Her voice gets far with the picture. BELL at 7.0 s (1:53), clear, from the door: the music does not react, as she does not. Her line 7.6 to 9.6. BELL again at 10.5 (1:56.5): BLACK on the ring; the tanpura lets go; the bansuri's long last note alone over the black (1.5 s). No narrator, no card, no text."
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+== S1-mix.wav (music A)
+  ok   integrated -15.2 LUFS (the approved Hook: -15.2; both voice stems -14; the reel master gets loudnorm -14), true peak -1.9 dBTP, max short-term -13.1
+  ok   after AAC: -15.3 LUFS, true peak -1.2 dBTP (<= -1.0); short-term max -13.1 (<= about -10)
+  ok   clicks: 0 []
+  ok   edges: start -33.6 dB (the Hook's muffled tail continues here, by design), end -73.9 dB
+  ok   dropouts (dips of 18 dB inside 0.1 s) not in the voice take itself: [] (performance stops: [16.56, 16.57, 19.16, 25.86, 26.07, 26.09, 33.52])
+  ok   digital silence frames: 0
+  ok   mono fold-down: worst loss per shot 1.5 dB (3 dB = uncorrelated stereo width; more = phase cancelling)
+  ok   phone: S1-l1a  voice over everything else (50 ms voiced frames): 10th pct  12.7 dB, median  23.1 dB
+  ok   phone: S1-l1b  voice over everything else (50 ms voiced frames): 10th pct   9.2 dB, median  16.5 dB
+  ok   phone: S1-l2   voice over everything else (50 ms voiced frames): 10th pct  13.6 dB, median  22.2 dB
+  ok   phone: S1-l3   voice over everything else (50 ms voiced frames): 10th pct  13.9 dB, median  23.7 dB
+  ok   phone: S1-l4   voice over everything else (50 ms voiced frames): 10th pct  11.7 dB, median  17.9 dB
+  ok   phone: S1-l5   voice over everything else (50 ms voiced frames): 10th pct  14.7 dB, median  20.3 dB
+  ok   phone: S1-l6   voice over everything else (50 ms voiced frames): 10th pct  10.4 dB, median  17.9 dB
+         music over beds (300 Hz to 4 kHz), gap  20.0 to  22.6:  -7.5 dB  (the hurt hold: the theme falls away by design)
+         music over beds (300 Hz to 4 kHz), gap  27.2 to  29.1:  12.9 dB
+         music over beds (300 Hz to 4 kHz), gap  37.1 to  40.6:  10.5 dB
+== S1-mix-B.wav (music B)
+  ok   integrated -15.2 LUFS (the approved Hook: -15.2; both voice stems -14; the reel master gets loudnorm -14), true peak -1.9 dBTP, max short-term -13.1
+  ok   after AAC: -15.2 LUFS, true peak -1.4 dBTP (<= -1.0); short-term max -13.1 (<= about -10)
+  ok   clicks: 0 []
+  ok   edges: start -33.6 dB (the Hook's muffled tail continues here, by design), end -72.3 dB
+  ok   dropouts (dips of 18 dB inside 0.1 s) not in the voice take itself: [] (performance stops: [9.12, 13.88, 16.57, 19.16, 25.86, 26.07, 26.08, 26.09, 33.52])
+  ok   digital silence frames: 0
+  ok   mono fold-down: worst loss per shot 3.0 dB (3 dB = uncorrelated stereo width; more = phase cancelling)
+  ok   phone: S1-l1a  voice over everything else (50 ms voiced frames): 10th pct  14.8 dB, median  24.4 dB
+  ok   phone: S1-l1b  voice over everything else (50 ms voiced frames): 10th pct  12.7 dB, median  19.6 dB
+  ok   phone: S1-l2   voice over everything else (50 ms voiced frames): 10th pct  16.7 dB, median  24.9 dB
+  ok   phone: S1-l3   voice over everything else (50 ms voiced frames): 10th pct  18.1 dB, median  25.4 dB
+  ok   phone: S1-l4   voice over everything else (50 ms voiced frames): 10th pct  10.5 dB, median  20.3 dB
+  ok   phone: S1-l5   voice over everything else (50 ms voiced frames): 10th pct  16.6 dB, median  22.8 dB
+  ok   phone: S1-l6   voice over everything else (50 ms voiced frames): 10th pct   9.6 dB, median  18.9 dB
+         music over beds (300 Hz to 4 kHz), gap  20.0 to  22.6:  -4.5 dB  (the hurt hold: the theme falls away by design)
+         music over beds (300 Hz to 4 kHz), gap  27.2 to  29.1:  10.3 dB
+         music over beds (300 Hz to 4 kHz), gap  37.1 to  40.6:  14.9 dB
+== levels against speech (full band, stems)
+   beds hall, inside (S1-02)    -27.7 dB under speech
+   beds door open (S1-04)       -24.3 dB under speech
+   beds lane (S1-07)            -24.9 dB under speech
+   beds after the shut          -25.7 dB under speech
+   music under S1-l1a   -19.1 dB
+   music under S1-l1b   -16.8 dB
+   music under S1-l2    -15.9 dB
+   music under S1-l3    -18.9 dB
+   music under S1-l4    -15.7 dB
+   music under S1-l5    -16.8 dB
+   music under S1-l6    -18.8 dB
+   pat1       peak  -18.0 dB vs voice peak
+   fold       peak  -25.7 dB vs voice peak
+   lift       peak  -19.0 dB vs voice peak
+   chair      peak  -16.3 dB vs voice peak
+   horn       peak  -15.3 dB vs voice peak
+   zip        peak  -12.8 dB vs voice peak
+   door_open  peak  -13.6 dB vs voice peak
+   clink1     peak  -10.6 dB vs voice peak
+   bend       peak  -19.0 dB vs voice peak
+   clink2     peak  -23.0 dB vs voice peak
+   car_door   peak   -8.1 dB vs voice peak
+   pull       peak  -10.5 dB vs voice peak
+   door_shut  peak   -6.7 dB vs voice peak
+== the Hook join
+  ok   no click at the splice (5.50 s); level 0.1 s before -23.5 dB, after -30.8 dB
+  ok   speech level across the join: Hook voice -14.0 LUFS, S1 voice -14.0 LUFS
+
+RESULT: PASS

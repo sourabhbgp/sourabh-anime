@@ -1,0 +1,235 @@
+{
+ "scene": "Darwaza S2",
+ "clock": "reel seconds",
+ "fps": 30,
+ "joins": [
+  [
+   40.91,
+   41.71
+  ],
+  [
+   43.51,
+   43.91
+  ],
+  [
+   44.69,
+   45.09
+  ],
+  [
+   50.87,
+   51.27
+  ],
+  [
+   54.07,
+   54.87
+  ],
+  [
+   56.27,
+   56.67
+  ],
+  [
+   59.83,
+   60.23
+  ],
+  [
+   61.63,
+   62.03
+  ],
+  [
+   69.48,
+   69.88
+  ]
+ ],
+ "shots": [
+  {
+   "id": "S2-01",
+   "plates": [
+    "S2-01a",
+    "S2-01b"
+   ],
+   "start": 40.91,
+   "end": 43.71,
+   "length": 2.8,
+   "visible": [
+    40.91,
+    43.91
+   ],
+   "fades": [
+    {
+     "frm": "S2-01a",
+     "to": "S2-01b",
+     "start": 42.61,
+     "frames": 12
+    }
+   ],
+   "note": "Time dissolve 40.91 to 41.71 on the same plate. 'Mummy! Aaj pehli salary aayi hai!' 41.06 to 43.48; her laugh 42.31; a to b (she draws his plate back) 42.61 to 43.01, in on the plate sound. Push 1.02 to 1.05 (continuing S1-08's)."
+  },
+  {
+   "id": "S2-02",
+   "plates": [
+    "S2-02"
+   ],
+   "start": 43.71,
+   "end": 44.89,
+   "length": 1.18,
+   "visible": [
+    43.51,
+    45.09
+   ],
+   "fades": [],
+   "note": "The bell box: dissolve in 43.51 to 43.91, clean on bell 3 (43.91) and the dong (44.41), out on her laugh. 1.18 s (the plan's 1.0 s; the audio cut list had 0.58 s). Push 1.00 to 1.02."
+  },
+  {
+   "id": "S2-03",
+   "plates": [
+    "S2-03a",
+    "S2-03b"
+   ],
+   "start": 44.89,
+   "end": 51.07,
+   "length": 6.18,
+   "visible": [
+    44.69,
+    51.27
+   ],
+   "fades": [
+    {
+     "frm": "S2-03a",
+     "to": "S2-03b",
+     "start": 45.3,
+     "frames": 10
+    }
+   ],
+   "note": "Half out of her chair, eyes on the door; she laughs at herself 44.89, a to b 45.30 to 45.63. 'Ghanti baji toh laga... tum aa gaye.' 46.30 to 48.88; his laugh and 'Main nahi hoon, Mummy!' from 48.53. Push 1.00 to 1.05."
+  },
+  {
+   "id": "S2-04",
+   "plates": [
+    "S2-04a",
+    "S2-04b"
+   ],
+   "start": 51.07,
+   "end": 54.47,
+   "length": 3.4,
+   "visible": [
+    50.87,
+    54.87
+   ],
+   "fades": [
+    {
+     "frm": "S2-04a",
+     "to": "S2-04b",
+     "start": 52.303,
+     "frames": 14
+    }
+   ],
+   "note": "The door: the courier's hands, 'Parcel hai, maine bheja hai.' to 52.57; box taken 51.97; a to b 52.30 to 52.77, in on the hug; hug held to 53.77. Push 1.00 to 1.03."
+  },
+  {
+   "id": "S2-05",
+   "plates": [
+    "S2-05"
+   ],
+   "start": 54.47,
+   "end": 56.47,
+   "length": 2.0,
+   "visible": [
+    54.07,
+    56.67
+   ],
+   "fades": [],
+   "note": "Years dissolve 54.07 to 54.87. The wide, paler, five boxes, the thermometer; ring 54.42, cough 55.07, she answers 55.62. Push 1.00 to 1.04."
+  },
+  {
+   "id": "S2-06",
+   "plates": [
+    "S2-06"
+   ],
+   "start": 56.47,
+   "end": 60.03,
+   "length": 3.56,
+   "visible": [
+    56.27,
+    60.23
+   ],
+   "fades": [],
+   "note": "'Mummy, two minutes mein meeting hai... tabiyat theek hai?' 55.87 to 59.68, her eyes on the thermometer. Push 1.00 to 1.04."
+  },
+  {
+   "id": "S2-07",
+   "plates": [
+    "S2-07a",
+    "S2-07b"
+   ],
+   "start": 60.03,
+   "end": 61.83,
+   "length": 1.8,
+   "visible": [
+    59.83,
+    62.03
+   ],
+   "fades": [
+    {
+     "frm": "S2-07a",
+     "to": "S2-07b",
+     "start": 60.297,
+     "frames": 10
+    }
+   ],
+   "note": "Her hand: a to b (the thermometer face down) 60.30 to 60.63, in on the tap 60.63; held to 61.63. Push 1.00 to 1.02."
+  },
+  {
+   "id": "S2-08",
+   "plates": [
+    "S2-08a",
+    "S2-08b",
+    "S2-08c"
+   ],
+   "start": 61.83,
+   "end": 69.68,
+   "length": 7.85,
+   "visible": [
+    61.63,
+    69.88
+   ],
+   "fades": [
+    {
+     "frm": "S2-08a",
+     "to": "S2-08b",
+     "start": 67.58,
+     "frames": 10
+    },
+    {
+     "frm": "S2-08b",
+     "to": "S2-08c",
+     "start": 68.88,
+     "frames": 10
+    }
+   ],
+   "note": "'Bilkul theek hoon, beta. Abhi so ke uthi thi.' 61.93 to 65.38; 'Achha. Main call back karta hoon.' 65.56 to 67.23; the line dies 67.38. Very slow push 1.00 to 1.02, then THE ONE MOVE 67.38 to 69.28, 1.02 to 1.11 toward her face, easing out. a to b (the smile goes) 67.58 to 67.91; b to c (her head to the door) on bell 4, 68.88 to 69.21."
+  },
+  {
+   "id": "S2-09",
+   "plates": [
+    "S2-09a",
+    "S2-09b"
+   ],
+   "start": 69.68,
+   "end": 73.28,
+   "length": 3.6,
+   "visible": [
+    69.48,
+    73.28
+   ],
+   "fades": [
+    {
+     "frm": "S2-09a",
+     "to": "S2-09b",
+     "start": 71.313,
+     "frames": 14
+    }
+   ],
+   "note": "The door again: nobody, a box on the mat; lift 70.88, a to b 71.31 to 71.78, in on the set; held to 73.28. Push 1.00 to 1.03, easing to a stop."
+  }
+ ]
+}

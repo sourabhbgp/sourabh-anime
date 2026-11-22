@@ -42,7 +42,8 @@ words, and retired rules: `EVIDENCE.md` (read on demand).
 - **Every scene is a full place:** what is around them, who else is there, and its layered sound (traffic, crowd,
   festival music far off). Write it in the director's read.
 - **Never replay what viewers already saw** (a scold, a voice note, a recap). **A joke prop stays a joke.**
-- **Names:** the name "Sourabh" is heard exactly once per reel, where a real person would say it (reel five: Mummy calling
+- **Names:** the name "Sourabh" is heard AT LEAST once per reel, where a real person would say it (reel five: Mummy calling
+  him out of the trial room, "Sourabh, ho gaya? Bahar niklo!"); twice is fine (Sourabh 2026-11-21), never decorative; otherwise Mummy calls him "Beta".
   him out of the trial room, "Sourabh, ho gaya? Bahar niklo!"), never repeated, never decorative; Mummy calls him "Beta" (Sourabh 2026-10-12).
 - **Mummy:** calls the son "Beta"; never adds to his guilt; hides her own hurt from him; cares at once even when hurt.
   Jokes aim at the situation or the son, never mock her.

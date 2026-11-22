@@ -1,0 +1,15 @@
+{
+ "board": "projects/darwaza-hi/board",
+ "jobs": [
+  {
+   "id": "S0-house-morning",
+   "aspect": "16:9",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S0-street.png"
+   ],
+   "out": "projects/darwaza-hi/board/frames/S0-house-morning.png",
+   "note": "Edit of thoda-waqt S0-street, unchanged framing and buildings; only light and weather: dry golden dusk, porch lamp on.",
+   "prompt": "Landscape 16:9 widescreen frame. Edit image 1. This is a light-and-weather edit ONLY. Keep EVERY object exactly as it is, in the same place, size and shape, with the same camera and framing: every house in the row (the tiled-roof house at the left, our cream house with the porch, the porch lamp, the gate and the window, the yellow two-storey house with the staircase, every neighbour further down the lane), every wall, gate, step, potted plant, creeper, tree and branch, the covered scooter and white plastic chair and green bin, the leaning electric pole with its transformer and wires, the streetlights, the half-built brick house at the right, the bending lane, kerb, footpath, verge and fence. Do not add, remove, move, repaint or redesign anything. Change ONLY the time and weather: a dry golden dusk instead of a rainy night. Warm low golden sunlight from the left grazing the house fronts and treetops, long soft shadows across the lane, a clear warm evening sky (pale gold near the horizon fading to soft blue above, a few lit clouds); the porch lamp of our house ON with a small warm glow; the streetlights just switched on, soft; the road, footpath and walls completely DRY: no rain, no puddles, no wet shine, no reflections in the road, no water drops, no fallen wet leaves stuck to the road. Same anime background style. No people, no text."
+  }
+ ]
+}

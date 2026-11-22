@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Darwaza Scene 2 audio</title>
+<style>
+  :root { --bg:#0f1418; --card:#182027; --ink:#e8edf1; --dim:#93a1ad; --her:#e7a3c0; --him:#8fc4ef; --beat:#f2c46b; --line:#2a3540; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui, -apple-system, Segoe UI, sans-serif; }
+  main { max-width:900px; margin:0 auto; padding:24px 16px 64px; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .sub { color:var(--dim); margin:0 0 16px; font-size:14px; }
+  .lines p { font-size:18px; margin:4px 0; }
+  .lines p.S1 { opacity:.55; font-size:15px; }
+  .sc { font-size:11px; color:var(--dim); margin-right:8px; }
+  .who { font-size:12px; font-weight:700; letter-spacing:.05em; margin-right:8px; }
+  .M { color:var(--her); } .B { color:var(--him); }
+  .tag { font-size:11px; color:var(--him); border:1px solid var(--him); border-radius:4px; padding:0 4px; margin-left:6px; }
+  .btns { display:flex; gap:8px; flex-wrap:wrap; margin:16px 0 4px; }
+  .btns button { background:var(--card); color:var(--ink); border:2px solid var(--line); border-radius:8px; padding:8px 12px; font:inherit; cursor:pointer; }
+  audio { width:100%; margin:8px 0 6px; }
+  .bar { position:relative; height:64px; background:var(--card); border-radius:8px; cursor:pointer; overflow:hidden; }
+  .bar .seg { position:absolute; top:6px; height:16px; border-radius:3px; opacity:.85; }
+  .bar .seg.M { background:var(--her); } .bar .seg.B { background:var(--him); }
+  .bar .mk { position:absolute; top:28px; width:2px; height:14px; background:var(--beat); }
+  .bar .cut { position:absolute; top:0; bottom:0; width:1px; background:#5d6b78; }
+  .bar .cl { position:absolute; bottom:2px; font-size:9px; color:var(--dim); padding-left:2px; }
+  .bar .ph { position:absolute; top:0; bottom:0; width:2px; background:#fff; }
+  .bar .s1 { position:absolute; top:0; bottom:0; background:rgba(120,160,255,.10); }
+  .clock { color:var(--dim); font-variant-numeric:tabular-nums; font-size:14px; margin-top:4px; }
+  h2 { font-size:16px; margin:26px 0 8px; color:var(--dim); font-weight:600; }
+  table { width:100%; border-collapse:collapse; font-size:15px; }
+  td { padding:6px; border-bottom:1px solid var(--line); vertical-align:top; }
+  td.t { width:76px; color:var(--dim); font-variant-numeric:tabular-nums; cursor:pointer; }
+  tr.on td { background:#22303b; }
+  .beat { color:var(--beat); }
+  .note { color:var(--dim); font-size:14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Darwaza, Scene 1 then Scene 2: complete audio</h1>
+  <p class="sub">Scene 1 (already heard) runs straight into Scene 2 at 40.9 s, so you hear the join.
+  Scene 2 is 32.4 s (40.9 to 73.3 s on the reel clock). The pictures will follow this timing.</p>
+  <div class="lines"><p class="S1"><span class="sc">S1</span><span class="who M">MUMMY</span>Haan... ekdum naap ka bana hai.</p><p class="S1"><span class="sc">S1</span><span class="who M">MUMMY</span>Wahan ki thand alag hoti hai, beta.</p><p class="S1"><span class="sc">S1</span><span class="who B">BETA</span>(laughs) Mummy, wahan heater hai, jacket hai... itna bhaari sweater kaun pehnega?</p><p class="S1"><span class="sc">S1</span><span class="who B">BETA</span>Yahin rehne do. Aake pehnunga.</p><p class="S1"><span class="sc">S1</span><span class="who M">MUMMY</span>Jao, beta. Khoob bada banna. Meri chinta mat karna.</p><p class="S1"><span class="sc">S1</span><span class="who B">BETA</span>Bas two-three saal, Mummy. Phir wapas aa jaunga.</p><p class="S1"><span class="sc">S1</span><span class="who M">MUMMY</span>(laughs) Mudna nahi! Jaate waqt peeche nahi dekhte!</p><p class="S2"><span class="sc">S2</span><span class="who B">BETA</span>Mummy! Aaj pehli salary aayi hai!<span class=tag>on the phone</span></p><p class="S2"><span class="sc">S2</span><span class="who M">MUMMY</span>(laughs softly) Ghanti baji toh laga... tum aa gaye.</p><p class="S2"><span class="sc">S2</span><span class="who B">BETA</span>(laughs) Main nahi hoon, Mummy! Parcel hai, maine bheja hai.<span class=tag>on the phone</span></p><p class="S2"><span class="sc">S2</span><span class="who B">BETA</span>Mummy, two minutes mein meeting hai. Awaaz bhaari lag rahi hai... tabiyat theek hai?<span class=tag>on the phone</span></p><p class="S2"><span class="sc">S2</span><span class="who M">MUMMY</span>Bilkul theek hoon, beta. Abhi so ke uthi thi.</p><p class="S2"><span class="sc">S2</span><span class="who B">BETA</span>Achha. Main call back karta hoon.<span class=tag>on the phone</span></p></div>
+  <div class="btns">
+    <button id="j1">From the start of Scene 1</button>
+    <button id="j2">From just before the join</button>
+    <button id="j3">Scene 2's second call</button>
+  </div>
+  <audio id="a" controls preload="auto" src="listen/S1+S2.mp3?v=1795323181"></audio>
+  <div class="bar" id="bar"><div class="ph" id="ph"></div></div>
+  <div class="clock" id="clock">0.00 s</div>
+  <p class="note">Times are the reel clock (the Hook starts at 0). Pink: Mummy. Blue: Beta (in Scene 2 always on the phone).
+  Yellow ticks: sounds. Grey lines: where the picture cuts, planned from this audio. Shaded: Scene 1.</p>
+
+  <h2>Timing (click a time to jump)</h2>
+  <table id="rows"></table>
+  <p class="note">Theme: "Midvinter" by Scott Buckley (CC BY 4.0), Scene 1's candidate A, on its own stem so a switch to B
+  changes only the music. It loses notes rung by rung: lighter in the first call, one held chord on the hug, a few slow notes
+  after the years, one soft chord under her lie, then one high note that ends over the unopened box. Word times are
+  approximate (about 0.2 s).</p>
+</main>
+<script>
+const OFF = 5.5, TOTAL = 73.280, SPAN = TOTAL - OFF;
+const WORDS = [["Haan...", 5.5, 6.11, "M"], ["ekdum", 6.26, 7.2, "M"], ["naap", 7.2, 7.66, "M"], ["ka", 7.66, 7.9, "M"], ["bana", 7.9, 8.17, "M"], ["hai.", 8.17, 8.3, "M"], ["Wahan", 8.78, 9.33, "M"], ["ki", 9.33, 9.48, "M"], ["thand", 9.48, 9.86, "M"], ["alag", 9.86, 10.24, "M"], ["hoti", 10.24, 10.5, "M"], ["hai,", 10.5, 10.63, "M"], ["beta.", 10.63, 10.97, "M"], ["(laughs)", 11.69, 12.45, "B"], ["Mummy,", 12.5, 13.0, "B"], ["wahan", 13.28, 13.66, "B"], ["heater", 13.66, 14.08, "B"], ["hai,", 14.08, 14.38, "B"], ["jacket", 14.54, 15.06, "B"], ["hai...", 15.06, 15.28, "B"], ["itna", 15.72, 16.1, "B"], ["bhaari", 16.1, 16.36, "B"], ["sweater", 16.36, 16.7, "B"], ["kaun", 16.7, 16.96, "B"], ["pehnega?", 16.96, 17.4, "B"], ["Yahin", 18.04, 18.47, "B"], ["rehne", 18.47, 18.7, "B"], ["do.", 18.7, 18.82, "B"], ["Aake", 18.98, 19.3, "B"], ["pehnunga.", 19.3, 19.73, "B"], ["Jao,", 22.95, 23.62, "M"], ["beta.", 23.62, 23.96, "M"], ["Khoob", 24.34, 24.69, "M"], ["bada", 24.69, 24.95, "M"], ["banna.", 24.95, 25.26, "M"], ["Meri", 25.45, 25.93, "M"], ["chinta", 25.93, 26.25, "M"], ["mat", 26.25, 26.45, "M"], ["karna.", 26.45, 26.87, "M"], ["Bas", 29.35, 29.83, "B"], ["two-three", 29.83, 30.3, "B"], ["saal,", 30.3, 30.54, "B"], ["Mummy.", 30.54, 30.83, "B"], ["Phir", 31.03, 31.34, "B"], ["wapas", 31.34, 31.65, "B"], ["aa", 31.65, 31.74, "B"], ["jaunga.", 31.74, 32.15, "B"], ["(laughs)", 32.71, 33.58, "M"], ["Mudna", 33.63, 34.13, "M"], ["nahi!", 34.13, 34.49, "M"], ["Jaate", 34.87, 35.27, "M"], ["waqt", 35.27, 35.49, "M"], ["peeche", 35.49, 35.95, "M"], ["nahi", 35.95, 36.15, "M"], ["dekhte!", 36.15, 36.59, "M"], ["Mummy!", 41.06, 41.57, "B"], ["Aaj", 41.78, 42.19, "B"], ["pehli", 42.19, 42.64, "B"], ["salary", 42.64, 43.01, "B"], ["aayi", 43.01, 43.21, "B"], ["hai!", 43.21, 43.48, "B"], ["(laughs)", 44.89, 46.25, "M"], ["Ghanti", 46.3, 46.78, "M"], ["baji", 46.78, 47.1, "M"], ["toh", 47.1, 47.29, "M"], ["laga...", 47.29, 47.87, "M"], ["tum", 48.09, 48.5, "M"], ["aa", 48.5, 48.6, "M"], ["gaye.", 48.6, 48.88, "M"], ["(laughs)", 48.53, 49.15, "B"], ["Main", 49.2, 49.76, "B"], ["nahi", 49.76, 50.01, "B"], ["hoon,", 50.01, 50.14, "B"], ["Mummy!", 50.14, 50.48, "B"], ["Parcel", 50.83, 51.35, "B"], ["hai,", 51.35, 51.57, "B"], ["maine", 51.74, 52.13, "B"], ["bheja", 52.13, 52.42, "B"], ["hai.", 52.42, 52.57, "B"], ["Mummy,", 55.87, 56.3, "B"], ["two", 56.39, 56.6, "B"], ["minutes", 56.6, 56.84, "B"], ["mein", 56.84, 56.93, "B"], ["meeting", 56.93, 57.21, "B"], ["hai.", 57.21, 57.31, "B"], ["Awaaz", 57.56, 58.03, "B"], ["bhaari", 58.03, 58.34, "B"], ["lag", 58.34, 58.48, "B"], ["rahi", 58.48, 58.67, "B"], ["hai...", 58.67, 58.78, "B"], ["tabiyat", 59.09, 59.38, "B"], ["theek", 59.38, 59.59, "B"], ["hai?", 59.59, 59.68, "B"], ["Bilkul", 61.93, 62.58, "M"], ["theek", 62.58, 62.93, "M"], ["hoon,", 62.93, 63.06, "M"], ["beta.", 63.06, 63.44, "M"], ["Abhi", 63.94, 64.27, "M"], ["so", 64.27, 64.59, "M"], ["ke", 64.59, 64.78, "M"], ["uthi", 64.78, 65.13, "M"], ["thi.", 65.13, 65.38, "M"], ["Achha.", 65.56, 66.01, "B"], ["Main", 66.21, 66.58, "B"], ["call", 66.58, 66.76, "B"], ["back", 66.76, 66.91, "B"], ["karta", 66.91, 67.12, "B"], ["hoon.", 67.12, 67.23, "B"]];
+const BEATS = [[39.61, "Scene 1: she shuts the door"], [40.91, "Scene 2 begins: the shut door melts into midday, weeks later. His voice on her phone"], [42.31, "Her soft happy laugh while he tells her"], [43.01, "She draws his plate back to her side: a small steel clink"], [43.91, "BELL 3: the bell box, first seen (the Hook's bell)"], [44.59, "Her chair slides back: she is half up before she knows it"], [51.02, "The door, just opened (the same door as Scene 1)"], [51.37, "A scooter far off in the lane"], [51.97, "The courier's hands give her the box"], [52.77, "She hugs it to her chest: the box creaks. HOLD 1.0: one warm held chord"], [54.07, "Years pass (dissolve). The fan is off now; a neighbour's pressure cooker, far"], [54.42, "Her phone rings on the table and buzzes on the wood"], [55.07, "Her small dry cough"], [55.62, "She answers"], [60.63, "The thermometer laid face down: a tiny tap. HOLD 1.0, near silence"], [67.38, "The line cuts: two soft pips, then nothing. HOLD 1.5, the phone still at her ear"], [68.13, "One far crow"], [68.88, "BELL 4: her head turns at once"], [69.66, "The door opened: nobody, the lane empty"], [70.38, "A far dog"], [70.88, "She lifts the box off the mat"], [71.78, "She sets it on the stack, unopened. HOLD 1.5: one high note that ends"], [73.28, "End of Scene 2"]];
+const CUTS = [[6.0, "S1-01"], [8.48, "S1-02"], [17.72, "S1-03"], [22.4, "S1-04"], [27.25, "S1-05"], [29.05, "S1-06"], [32.49, "S1-07"], [39.01, "S1-08"], [40.91, "S2-01"], [43.91, "S2-02"], [44.49, "S2-03"], [51.07, "S2-04"], [54.07, "S2-05"], [56.47, "S2-06"], [60.03, "S2-07"], [61.83, "S2-08"], [69.68, "S2-09"]];
+const LINES = [[5.5, "MUMMY", "Haan... ekdum naap ka bana hai.", "S1"], [8.78, "MUMMY", "Wahan ki thand alag hoti hai, beta.", "S1"], [11.69, "BETA", "(laughs) Mummy, wahan heater hai, jacket hai... itna bhaari sweater kaun pehnega?", "S1"], [18.04, "BETA", "Yahin rehne do. Aake pehnunga.", "S1"], [22.95, "MUMMY", "Jao, beta. Khoob bada banna. Meri chinta mat karna.", "S1"], [29.35, "BETA", "Bas two-three saal, Mummy. Phir wapas aa jaunga.", "S1"], [32.71, "MUMMY", "(laughs) Mudna nahi! Jaate waqt peeche nahi dekhte!", "S1"], [41.06, "BETA", "Mummy! Aaj pehli salary aayi hai!", "S2"], [44.89, "MUMMY", "(laughs softly) Ghanti baji toh laga... tum aa gaye.", "S2"], [48.53, "BETA", "(laughs) Main nahi hoon, Mummy! Parcel hai, maine bheja hai.", "S2"], [55.87, "BETA", "Mummy, two minutes mein meeting hai. Awaaz bhaari lag rahi hai... tabiyat theek hai?", "S2"], [61.93, "MUMMY", "Bilkul theek hoon, beta. Abhi so ke uthi thi.", "S2"], [65.56, "BETA", "Achha. Main call back karta hoon.", "S2"]];
+const a = document.getElementById("a"), bar = document.getElementById("bar"), ph = document.getElementById("ph");
+const pct = t => ((t - OFF) / SPAN * 100) + "%";
+const s1 = document.createElement("div"); s1.className = "s1"; s1.style.left = 0; s1.style.width = pct(40.91); bar.appendChild(s1);
+CUTS.forEach(([t, n]) => { const c = document.createElement("div"); c.className = "cut"; c.style.left = pct(t); bar.appendChild(c);
+  const l = document.createElement("div"); l.className = "cl"; l.style.left = pct(t); l.textContent = n.slice(1).replace("-0", "."); bar.appendChild(l); });
+WORDS.forEach(([w, s, e, k]) => { const d = document.createElement("div"); d.className = "seg " + k; d.style.left = pct(s); d.style.width = ((Math.max(0.05, e - s)) / SPAN * 100) + "%"; d.title = w; bar.appendChild(d); });
+BEATS.forEach(([t, n]) => { const d = document.createElement("div"); d.className = "mk"; d.style.left = pct(Math.min(t, TOTAL - 0.05)); d.title = n; bar.appendChild(d); });
+const rows = document.getElementById("rows");
+const items = LINES.map(([t, s, txt, sc]) => [t, `<span class="sc">${sc}</span><span class="who ${s == "MUMMY" ? "M" : "B"}">${s}</span>${txt}`])
+  .concat(BEATS.map(([t, n]) => [t, `<span class="beat">${n}</span>`])).sort((x, y) => x[0] - y[0]);
+const seek = t => { a.currentTime = Math.max(0, t - OFF); a.play(); };
+items.forEach(([t, h]) => { const tr = document.createElement("tr"); tr.dataset.t = t;
+  tr.innerHTML = `<td class="t">${t.toFixed(2)} s</td><td>${h}</td>`; tr.querySelector(".t").onclick = () => seek(t); rows.appendChild(tr); });
+bar.onclick = e => { const r = bar.getBoundingClientRect(); seek(OFF + (e.clientX - r.left) / r.width * SPAN); };
+document.getElementById("j1").onclick = () => seek(OFF);
+document.getElementById("j2").onclick = () => seek(36.91);
+document.getElementById("j3").onclick = () => seek(53.07);
+(function tick() { const t = a.currentTime + OFF; ph.style.left = pct(t); document.getElementById("clock").textContent = t.toFixed(2) + " s";
+  let on = null; rows.querySelectorAll("tr").forEach(tr => { tr.classList.remove("on"); if (+tr.dataset.t <= t + 0.01) on = tr; }); if (on) on.classList.add("on");
+  requestAnimationFrame(tick); })();
+</script>
+</body>
+</html>

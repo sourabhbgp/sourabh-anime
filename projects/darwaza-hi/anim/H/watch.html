@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Darwaza Hook step 2</title>
+<style>
+:root{--bg:#141210;--fg:#eee6dc;--mut:#a89c8e;--acc:#e0a050}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif;padding:20px}
+h1{font-size:20px;margin:0 0 4px;text-align:center}p{color:var(--mut);margin:4px auto 14px;max-width:900px;text-align:center}
+.row{display:flex;gap:20px;justify-content:center;flex-wrap:wrap}
+figure{margin:0;text-align:center}figcaption{color:var(--mut);margin-top:6px}
+video{height:78vh;max-width:calc(50vw - 30px);border-radius:8px;background:#000}
+.bar{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+button{background:#221e1a;color:var(--fg);border:1px solid #3a332c;border-radius:8px;padding:8px 12px;cursor:pointer;font:inherit}
+button:hover{border-color:var(--acc)}button b{color:var(--acc)}
+@media (max-width:700px){video{height:auto;width:calc(100vw - 32px);max-width:none}}
+</style></head><body>
+<h1>Darwaza Hook: step 1 v2 and step 2 v1, side by side</h1>
+<p>Same cut, timing, camera and audio. Step 2: real in-betweens for her turn, lip sync on her line, the run and the slip drawn frame by frame, the glasses bounce and skid. H-04 stays still. The buttons play both videos together.</p>
+<div class="bar">
+<button data-t="0"><b>0.00</b> turn + "Sourabh? Aayi beta, aayi!"</button>
+<button data-t="2.6"><b>2.97</b> run and slip</button>
+<button data-t="3.5"><b>3.60</b> glasses and fall</button>
+<button data-t="4.0"><b>4.27</b> floor frame</button>
+<button id="pp"><b>Play / pause both</b></button>
+</div>
+<div class="row">
+<figure><video id="a" src="H-slideshow-v2.mp4" controls playsinline muted></video><figcaption>Step 1 v2 (approved, muted)</figcaption></figure>
+<figure><video id="b" src="H-step2-v1.mp4" controls playsinline></video><figcaption>Step 2 v1 (with sound)</figcaption></figure>
+</div>
+<script>
+const a=document.getElementById('a'),b=document.getElementById('b');
+document.querySelectorAll('button[data-t]').forEach(x=>x.onclick=()=>{a.currentTime=b.currentTime=+x.dataset.t;a.play();b.play()});
+document.getElementById('pp').onclick=()=>{if(b.paused){a.currentTime=b.currentTime;a.play();b.play()}else{a.pause();b.pause()}};
+</script></body></html>

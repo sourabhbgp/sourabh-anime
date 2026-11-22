@@ -1,0 +1,13 @@
+{
+ "jobs": [
+  {
+   "id": "H-01a-crop-fix",
+   "aspect": "none",
+   "refs": [
+    "projects/darwaza-hi/board/work/h/H-01a-crop.png"
+   ],
+   "out": "projects/darwaza-hi/board/work/h/H-01a-crop-fixed.png",
+   "prompt": "Edit image 1 and return the SAME picture at the same framing and proportions (a tall crop, same size and position of everything, do not zoom, do not reframe, do not move her head). Change ONLY two small things: (1) her EYES: the irises and pupils move to look toward the LEFT side of the picture and a little down (she gazes at an empty chair at the lower left, outside this picture); keep the eyelids, brows (softly raised in the middle), glasses, mouth (closed, corners lifting a little), face shape and head position exactly the same; iris fully visible, eyes dry. (2) On the right side of the picture, the wooden chair back that sticks up behind her shoulder (the vertical wooden post and top rail between her shawl and the door): remove it, and paint in the pale floor tiles and cream wall of the hall behind it, matching their colours and light. Nothing else changes: same woman, same shawl, same hands, same door, same lamp light, same style. No text."
+  }
+ ]
+}

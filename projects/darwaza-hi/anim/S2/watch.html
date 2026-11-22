@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Darwaza Scene 2 step 1</title>
+<style>
+:root{--bg:#141210;--fg:#eee6dc;--mut:#a89c8e;--acc:#e0a050}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif;display:flex;gap:28px;padding:20px;flex-wrap:wrap;justify-content:center}
+video{height:86vh;max-width:100%;border-radius:8px;background:#000}
+.side{max-width:460px}h1{font-size:20px;margin:0 0 4px}p{color:var(--mut);margin:4px 0 12px}
+.tabs{display:flex;gap:8px;margin:0 0 12px}
+button{display:block;width:100%;text-align:left;background:#221e1a;color:var(--fg);border:1px solid #3a332c;border-radius:8px;padding:8px 12px;margin:0 0 6px;cursor:pointer;font:inherit}
+.tabs button{text-align:center;margin:0}button.on{border-color:var(--acc)}
+button:hover{border-color:var(--acc)}button b{color:var(--acc)}small{color:var(--mut)}
+@media (max-width:700px){video{height:auto;width:calc(100vw - 32px)}}
+</style></head><body>
+<video id="v" src="HS12-joined-v1.mp4" controls playsinline></video>
+<div class="side"><h1>Darwaza Scene 2, video step 1 (v1)</h1>
+<p>Approved frames on the approved Scene 2 audio. Slideshow only: no lip sync or in-betweens yet. Times are reel time; click a shot to jump.</p>
+<div class="tabs"><button id="tj" class="on">Hook + S1 + S2 (73.3 s)</button><button id="ts">Scene 2 alone (32.4 s)</button></div>
+<div id="list"></div>
+</div>
+<script>
+const v=document.getElementById('v');let off=0;
+const shots=[[38.5,"End of Scene 1","into the time dissolve"],[40.91,"S2-01 first salary","time dissolve on the same wide; she draws his plate back 42.6"],
+[43.71,"S2-02 the bell box","clean on bell 3 (43.91), 1.18 s"],[44.89,"S2-03 half out of her chair","laughs at herself 45.3; Ghanti baji toh laga..."],
+[51.07,"S2-04 the courier's box","the hug 52.77"],[54.07,"S2-05 years later","years dissolve; the phone rings 54.42"],
+[56.47,"S2-06 tabiyat theek hai?","eyes on the thermometer"],[60.03,"S2-07 the thermometer","face down 60.63"],
+[61.83,"S2-08 Bilkul theek hoon","line dies 67.38, the push on her face; bell 4 68.88"],[69.68,"S2-09 nobody at the door","box on the stack 71.78, hold"]];
+document.getElementById('list').innerHTML=shots.map(s=>`<button data-t="${s[0]}"><b>${s[0].toFixed(2)}</b> ${s[1]}<br><small>${s[2]}</small></button>`).join('');
+document.querySelectorAll('#list button').forEach(b=>b.onclick=()=>{v.currentTime=Math.max(0,+b.dataset.t-off-0.3);v.play()});
+function tab(j){off=j?0:40.91;v.src=j?"HS12-joined-v1.mp4":"S2-slideshow-v1.mp4";document.getElementById('tj').className=j?'on':'';document.getElementById('ts').className=j?'':'on';}
+document.getElementById('tj').onclick=()=>tab(true);document.getElementById('ts').onclick=()=>tab(false);
+</script></body></html>

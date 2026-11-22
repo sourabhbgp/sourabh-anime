@@ -1,0 +1,30 @@
+{
+ "board": "projects/darwaza-hi/board",
+ "jobs": [
+  {
+   "id": "H-02a",
+   "refs": [
+    "projects/darwaza-hi/board/studio/versions/H-02a/v003.png",
+    "projects/darwaza-hi/board/frames/S0-mummy-old.png",
+    "projects/darwaza-hi/board/frames/S0-hall-evening.png"
+   ],
+   "note": "Round 3: no snag. She runs too fast toward the door, barefoot on the shiny tiles; saree free, chair upright and untouched.",
+   "prompt": "Portrait 9:16 vertical frame. Edit image 1 (the frame you drew earlier in this chat). Keep the same low camera about 15 cm above the tiles behind her chair, the same composition, the same room and light, the same chair leg standing upright at the near left edge, the same door far up on screen right, the same anime style. She runs away from us toward the door, up and to the right, FAST and careless with excitement: a long eager stride, body leaning forward, arms pumping, the rear foot pushing off with heel up and toes on the tile, the front bare foot landing flat and quick on the glossy tile ahead, the tiles shiny with a clear reflection of her feet. The saree hem flies FREE behind her ankles, nowhere near the chair, nothing touches or wraps the chair leg; the chair is upright and still. Her look stays exactly as image 1 and image 2 (the approved sheet): the loose untidy sagging grey bun with a few loose strands, gold glasses, the faded pilled dull maroon-brown shawl with the cream border, the faded softly crumpled rose-beige saree with the thin maroon border, maroon elbow-sleeve blouse, two thin gold bangles on her RIGHT wrist (the arm on screen right as we see her from behind), bare feet with a thin silver toe ring. The room stays exactly as image 1 (lived in, clothes on the cane sofa, wilted plant, dusty parcels, dull stained walls, cobweb). Never mirror: the door stays far up on screen RIGHT. No text anywhere. No blood.",
+   "out": "projects/darwaza-hi/board/frames/H-02a.png",
+   "resume": "01a1feb4-207a-7d73-9139-8e76445a3d66",
+   "aspect": "9:16"
+  },
+  {
+   "id": "H-02b",
+   "refs": [
+    "projects/darwaza-hi/board/frames/H-02a.png",
+    "projects/darwaza-hi/board/frames/S0-mummy-old.png"
+   ],
+   "note": "Round 3: the slip. Her front foot slides out on the tile, heel skidding forward, body tipping back and twisting to her left, arms flung out; saree free, chair untouched.",
+   "prompt": "Portrait 9:16 vertical frame. Image 1 is the frame you just drew. Same camera, same composition, same room and light, same upright chair leg at the near left edge (untouched, not tipped), same door far up on screen right, same anime style; 0.4 seconds later. She SLIPS on the smooth tiles: her front bare foot slides out from under her on the glossy tile, the heel skidding forward with a short faint streak in the tile reflection and the toes lifting off the floor, her other foot leaving the floor; her body tips back and twists toward her left, off balance, both arms flung out wide to the sides, hands open, the shawl and saree swinging out with the jolt. The saree hem is FREE, nothing is caught on anything, nothing touches the chair. Her face is not visible (seen from behind, at most the edge of a cheek and the glasses). Her look stays exactly as image 1 and image 2 (the approved sheet): the loose untidy sagging grey bun with a few loose strands, gold glasses, the faded pilled dull maroon-brown shawl with the cream border, the faded softly crumpled rose-beige saree with the thin maroon border, maroon elbow-sleeve blouse, two thin gold bangles on her RIGHT wrist (the arm on screen right as we see her from behind), bare feet with a thin silver toe ring. The room stays exactly as image 1 (lived in, clothes on the cane sofa, wilted plant, dusty parcels, dull stained walls, cobweb). Never mirror: the door stays far up on screen RIGHT. No text anywhere. No blood.",
+   "out": "projects/darwaza-hi/board/frames/H-02b.png",
+   "resume": "01a1feb4-207a-7d73-9139-8e76445a3d66",
+   "aspect": "9:16"
+  }
+ ]
+}

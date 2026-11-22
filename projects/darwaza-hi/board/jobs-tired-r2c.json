@@ -1,0 +1,17 @@
+{
+ "board": "projects/darwaza-hi/board",
+ "jobs": [
+  {
+   "id": "S0-hall-floor",
+   "aspect": "9:16",
+   "resume": "01a1feab-77ac-79d1-94b4-02f39c559957",
+   "refs": [
+    "projects/darwaza-hi/board/studio/versions/S0-hall-floor/v002.png",
+    "projects/darwaza-hi/board/frames/S0-hall-evening.png"
+   ],
+   "out": "projects/darwaza-hi/board/frames/S0-hall-floor.png",
+   "note": "Same floor view in the new tired state: dusty parcels, wilted plant, dull stained walls, cobweb, duller tiles, dust along the skirting; strip and path clean.",
+   "prompt": "Portrait 9:16 vertical frame. Edit image 1 (the floor-level view of the hall you drew earlier in this chat). Keep EVERYTHING in place exactly: the same low camera on the floor tiles, same perspective, same composition, same teak-brown panelled front door in the same place with the same beige chime box above it and the same thin warm strip of light under it with its warm reflection running toward us on the tiles, same key hooks and switch plate, same shoe rack with the potted plant, same low cabinet at the left edge, same knee-high shelf with the same tall stack of courier boxes, same window with grille and curtains on the right, same ceiling fan, same evening light, same soft focus on the near tiles, same anime background style. No people, no glasses, no hands, no shadows of feet; the light strip under the door stays clean and unbroken. Change ONLY how cared-for it looks, to match image 2 (the same hall, now lived in and a little messy): a grey film of dust on top of the courier boxes; the potted plant wilted with drooping yellow and brown leaves and two dry leaves fallen on the shoe rack; a small grey cobweb in the top corner where the back wall meets the right wall; the walls duller and a little greyer with faint damp stains low near the skirting on the right wall and a faded patch near the switch plate; the floor tiles less glossy (a soft dull sheen, the warm reflection still visible but softer); a thin line of grey dust and one or two small fluff balls along the skirting at the left and right edges. Keep the floor between the camera and the door clear. Never dirty or poor. No text anywhere."
+  }
+ ]
+}

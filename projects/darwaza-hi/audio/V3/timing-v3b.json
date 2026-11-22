@@ -1,0 +1,1627 @@
+{
+ "reel": "Darwaza v3b (reel 11), the complete audio, pace fixed",
+ "clock": "reel seconds, 0 = the first frame",
+ "length": 125.31,
+ "sample_rate": 48000,
+ "file": "darwaza-v3b-mix.wav",
+ "pads": {
+  "S1-01": 1.35,
+  "S1-02": 1.7,
+  "S2-02": 0.8,
+  "S3-A2": -0.3,
+  "S3-B1": 0.3,
+  "S3-03": 0.45,
+  "E1-01": 0.6,
+  "E2-02": -0.3,
+  "E2-03": -0.3,
+  "E3-02": 0.3
+ },
+ "master_gain_db": 10.55,
+ "scenes": [
+  {
+   "id": "H",
+   "title": "The hook",
+   "start": 0.0,
+   "end": 6.45,
+   "length": 6.45,
+   "cap": 6.45,
+   "over_cap": 0.0
+  },
+  {
+   "id": "S1",
+   "title": "The sweater and the goodbye",
+   "start": 6.45,
+   "end": 30.55,
+   "length": 24.1,
+   "cap": 24.1,
+   "over_cap": 0.0
+  },
+  {
+   "id": "S2",
+   "title": "Two calls, two bells",
+   "start": 30.55,
+   "end": 62.59,
+   "length": 32.04,
+   "cap": 30.2,
+   "over_cap": 1.84
+  },
+  {
+   "id": "S3a",
+   "title": "The bell she lets ring",
+   "start": 62.59,
+   "end": 72.09,
+   "length": 9.5,
+   "cap": 9.5,
+   "over_cap": 0.0
+  },
+  {
+   "id": "S3b",
+   "title": "The surprise",
+   "start": 72.09,
+   "end": 83.01,
+   "length": 10.92,
+   "cap": 10.45,
+   "over_cap": 0.47
+  },
+  {
+   "id": "F",
+   "title": "The floor",
+   "start": 83.01,
+   "end": 89.61,
+   "length": 6.6,
+   "cap": 6.6,
+   "over_cap": 0.0
+  },
+  {
+   "id": "E1",
+   "title": "The call",
+   "start": 89.61,
+   "end": 97.61,
+   "length": 8.0,
+   "cap": 8.0,
+   "over_cap": 0.0
+  },
+  {
+   "id": "E2",
+   "title": "The days",
+   "start": 97.61,
+   "end": 106.01,
+   "length": 8.4,
+   "cap": 8.4,
+   "over_cap": 0.0
+  },
+  {
+   "id": "E3",
+   "title": "The sweater, the zoom out, black",
+   "start": 106.01,
+   "end": 125.31,
+   "length": 19.3,
+   "cap": 19.3,
+   "over_cap": 0.0
+  }
+ ],
+ "lines": [
+  {
+   "id": "H",
+   "speaker": "MUMMY",
+   "text": "Sourabh? Aayi beta, aay...",
+   "scene": "H",
+   "start": 0.55,
+   "end": 2.38,
+   "words_heard": [
+    {
+     "w": "sauraba?",
+     "s": 0.58,
+     "e": 1.1
+    },
+    {
+     "w": "ai",
+     "s": 1.16,
+     "e": 1.6
+    },
+    {
+     "w": "peta,",
+     "s": 1.6,
+     "e": 1.98
+    },
+    {
+     "w": "ai!",
+     "s": 2.14,
+     "e": 2.4
+    }
+   ]
+  },
+  {
+   "id": "S1a",
+   "speaker": "MUMMY",
+   "text": "Haan... ekdum naap ka bana hai.",
+   "scene": "S1",
+   "start": 7.65,
+   "end": 10.43,
+   "words_heard": [
+    {
+     "w": "ha~,",
+     "s": 8.12,
+     "e": 8.72
+    },
+    {
+     "w": "ekadama",
+     "s": 8.72,
+     "e": 9.32
+    },
+    {
+     "w": "napa",
+     "s": 9.32,
+     "e": 9.76
+    },
+    {
+     "w": "ka",
+     "s": 9.76,
+     "e": 9.96
+    },
+    {
+     "w": "bana",
+     "s": 9.96,
+     "e": 10.22
+    },
+    {
+     "w": "hai,",
+     "s": 10.22,
+     "e": 10.36
+    }
+   ]
+  },
+  {
+   "id": "S1b",
+   "speaker": "MUMMY",
+   "text": "Wahan ki thand alag hoti hai, beta.",
+   "scene": "S1",
+   "start": 10.55,
+   "end": 12.79,
+   "words_heard": [
+    {
+     "w": "hai,",
+     "s": 10.22,
+     "e": 10.36
+    },
+    {
+     "w": "vaham",
+     "s": 10.5,
+     "e": 10.9
+    },
+    {
+     "w": "ki",
+     "s": 10.9,
+     "e": 11.06
+    },
+    {
+     "w": "thamda",
+     "s": 11.06,
+     "e": 11.48
+    },
+    {
+     "w": "alaga",
+     "s": 11.48,
+     "e": 11.9
+    },
+    {
+     "w": "hoti",
+     "s": 11.9,
+     "e": 12.2
+    },
+    {
+     "w": "hai",
+     "s": 12.2,
+     "e": 12.34
+    },
+    {
+     "w": "beta",
+     "s": 12.34,
+     "e": 12.7
+    }
+   ]
+  },
+  {
+   "id": "S1c",
+   "speaker": "BETA",
+   "text": "(laughs) Mummy... itna bhaari sweater kaun pehnega?",
+   "scene": "S1",
+   "start": 13.39,
+   "end": 16.83,
+   "words_heard": [
+    {
+     "w": "mammi,",
+     "s": 14.11,
+     "e": 14.71
+    },
+    {
+     "w": "itana",
+     "s": 14.95,
+     "e": 15.45
+    },
+    {
+     "w": "bhari",
+     "s": 15.45,
+     "e": 15.75
+    },
+    {
+     "w": "svetara",
+     "s": 15.75,
+     "e": 16.05
+    },
+    {
+     "w": "kauna",
+     "s": 16.05,
+     "e": 16.33
+    },
+    {
+     "w": "pahanega?",
+     "s": 16.33,
+     "e": 16.77
+    }
+   ]
+  },
+  {
+   "id": "S1d",
+   "speaker": "BETA",
+   "text": "Yahin rehne do. Aake pehnunga.",
+   "scene": "S1",
+   "start": 17.18,
+   "end": 18.88,
+   "words_heard": [
+    {
+     "w": "yahi",
+     "s": 16.97,
+     "e": 17.39
+    },
+    {
+     "w": "rahane",
+     "s": 17.39,
+     "e": 17.69
+    },
+    {
+     "w": "do.",
+     "s": 17.69,
+     "e": 17.81
+    },
+    {
+     "w": "ake",
+     "s": 18.0,
+     "e": 18.4
+    },
+    {
+     "w": "pahanu~ga",
+     "s": 18.4,
+     "e": 18.92
+    }
+   ]
+  },
+  {
+   "id": "S1e",
+   "speaker": "MUMMY",
+   "text": "(laughs) Mudna nahi! Jaate waqt peeche nahi dekhte!",
+   "scene": "S1",
+   "start": 20.85,
+   "end": 24.8,
+   "words_heard": [
+    {
+     "w": "mur3ana",
+     "s": 21.26,
+     "e": 22.18
+    },
+    {
+     "w": "nahim",
+     "s": 22.18,
+     "e": 22.56
+    },
+    {
+     "w": "jate",
+     "s": 22.77,
+     "e": 23.33
+    },
+    {
+     "w": "vakta",
+     "s": 23.33,
+     "e": 23.61
+    },
+    {
+     "w": "piche",
+     "s": 23.61,
+     "e": 24.01
+    },
+    {
+     "w": "nahim",
+     "s": 24.01,
+     "e": 24.23
+    },
+    {
+     "w": "dekhate|",
+     "s": 24.23,
+     "e": 24.83
+    }
+   ]
+  },
+  {
+   "id": "S2a",
+   "speaker": "BETA",
+   "text": "Mummy! Aaj pehli salary aayi hai!",
+   "scene": "S2",
+   "start": 31.45,
+   "end": 33.87,
+   "source": [
+    "S2/takes/take-c.mp3",
+    0.0,
+    2.547
+   ],
+   "words_heard": [
+    {
+     "w": "pahali",
+     "s": 32.33,
+     "e": 32.95
+    },
+    {
+     "w": "selari",
+     "s": 32.95,
+     "e": 33.33
+    },
+    {
+     "w": "ai",
+     "s": 33.33,
+     "e": 33.51
+    },
+    {
+     "w": "hai",
+     "s": 33.51,
+     "e": 33.75
+    }
+   ]
+  },
+  {
+   "id": "S2b",
+   "speaker": "MUMMY",
+   "text": "(laughs softly) Ghanti baji toh laga... tum aa gaye.",
+   "scene": "S2",
+   "start": 34.89,
+   "end": 38.88,
+   "source": [
+    "S2/takes/take-a.mp3",
+    2.714,
+    7.008
+   ],
+   "words_heard": [
+    {
+     "w": "ghamti",
+     "s": 35.89,
+     "e": 36.61
+    },
+    {
+     "w": "baji",
+     "s": 36.61,
+     "e": 36.95
+    },
+    {
+     "w": "to",
+     "s": 36.95,
+     "e": 37.11
+    },
+    {
+     "w": "laga",
+     "s": 37.11,
+     "e": 37.49
+    },
+    {
+     "w": "tuma",
+     "s": 37.96,
+     "e": 38.32
+    },
+    {
+     "w": "a",
+     "s": 38.32,
+     "e": 38.44
+    },
+    {
+     "w": "gae",
+     "s": 38.44,
+     "e": 38.68
+    },
+    {
+     "w": "maim",
+     "s": 38.68,
+     "e": 39.56
+    }
+   ]
+  },
+  {
+   "id": "S2c",
+   "speaker": "BETA",
+   "text": "(laughs) Main nahi hoon, Mummy! Parcel hai, maine bheja hai.",
+   "scene": "S2",
+   "start": 38.33,
+   "end": 42.37,
+   "source": [
+    "S2/takes/take-a.mp3",
+    7.008,
+    11.59
+   ],
+   "words_heard": [
+    {
+     "w": "tuma",
+     "s": 37.96,
+     "e": 38.32
+    },
+    {
+     "w": "a",
+     "s": 38.32,
+     "e": 38.44
+    },
+    {
+     "w": "gae",
+     "s": 38.44,
+     "e": 38.68
+    },
+    {
+     "w": "maim",
+     "s": 38.68,
+     "e": 39.56
+    },
+    {
+     "w": "nahim",
+     "s": 39.56,
+     "e": 39.78
+    },
+    {
+     "w": "hu~",
+     "s": 39.78,
+     "e": 39.92
+    },
+    {
+     "w": "mami",
+     "s": 39.92,
+     "e": 40.26
+    },
+    {
+     "w": "parsala",
+     "s": 40.59,
+     "e": 41.13
+    },
+    {
+     "w": "hai,",
+     "s": 41.13,
+     "e": 41.37
+    },
+    {
+     "w": "maimne",
+     "s": 41.53,
+     "e": 41.89
+    },
+    {
+     "w": "bheja",
+     "s": 41.89,
+     "e": 42.21
+    },
+    {
+     "w": "hai",
+     "s": 42.21,
+     "e": 42.33
+    }
+   ]
+  },
+  {
+   "id": "S2d",
+   "speaker": "BETA",
+   "text": "Mummy, two minutes mein meeting hai. Awaaz bhaari lag rahi hai... tabiyat theek hai?",
+   "scene": "S2",
+   "start": 45.07,
+   "end": 48.88,
+   "source": [
+    "S2/takes/take-b.mp3",
+    13.151,
+    17.789
+   ],
+   "words_heard": [
+    {
+     "w": "mami",
+     "s": 44.81,
+     "e": 45.33
+    },
+    {
+     "w": "tu",
+     "s": 45.33,
+     "e": 45.63
+    },
+    {
+     "w": "minitsa",
+     "s": 45.63,
+     "e": 45.89
+    },
+    {
+     "w": "mem",
+     "s": 45.89,
+     "e": 45.99
+    },
+    {
+     "w": "mitimga",
+     "s": 45.99,
+     "e": 46.27
+    },
+    {
+     "w": "hai",
+     "s": 46.27,
+     "e": 46.39
+    },
+    {
+     "w": "avaja",
+     "s": 46.39,
+     "e": 47.13
+    },
+    {
+     "w": "bhari",
+     "s": 47.13,
+     "e": 47.45
+    },
+    {
+     "w": "laga",
+     "s": 47.45,
+     "e": 47.61
+    },
+    {
+     "w": "rahi",
+     "s": 47.61,
+     "e": 47.81
+    },
+    {
+     "w": "hai",
+     "s": 47.81,
+     "e": 47.87
+    },
+    {
+     "w": "taba",
+     "s": 48.13,
+     "e": 48.45
+    },
+    {
+     "w": "yaha",
+     "s": 48.45,
+     "e": 48.55
+    },
+    {
+     "w": "thika",
+     "s": 48.55,
+     "e": 48.77
+    },
+    {
+     "w": "hai?",
+     "s": 48.77,
+     "e": 48.91
+    }
+   ]
+  },
+  {
+   "id": "S2e",
+   "speaker": "MUMMY",
+   "text": "Bilkul theek hoon, beta. Abhi so ke uthi thi.",
+   "scene": "S2",
+   "start": 50.93,
+   "end": 54.38,
+   "source": [
+    "S2/takes/take-c.mp3",
+    16.707,
+    20.5
+   ],
+   "words_heard": [
+    {
+     "w": "bilakura",
+     "s": 51.41,
+     "e": 51.93
+    },
+    {
+     "w": "thika",
+     "s": 51.93,
+     "e": 52.23
+    },
+    {
+     "w": "hu~",
+     "s": 52.23,
+     "e": 52.33
+    },
+    {
+     "w": "beta.",
+     "s": 52.33,
+     "e": 52.67
+    },
+    {
+     "w": "abhi",
+     "s": 52.98,
+     "e": 53.38
+    },
+    {
+     "w": "so",
+     "s": 53.38,
+     "e": 53.66
+    },
+    {
+     "w": "ke",
+     "s": 53.66,
+     "e": 53.86
+    },
+    {
+     "w": "uthi",
+     "s": 53.86,
+     "e": 54.12
+    },
+    {
+     "w": "thi",
+     "s": 54.12,
+     "e": 54.36
+    },
+    {
+     "w": "accha",
+     "s": 54.36,
+     "e": 54.78
+    }
+   ]
+  },
+  {
+   "id": "S2f",
+   "speaker": "BETA",
+   "text": "Achha. Main call back karta hoon.",
+   "scene": "S2",
+   "start": 54.5,
+   "end": 56.17,
+   "source": [
+    "S2/takes/take-b.mp3",
+    21.28,
+    23.334
+   ],
+   "words_heard": [
+    {
+     "w": "thi",
+     "s": 54.12,
+     "e": 54.36
+    },
+    {
+     "w": "accha",
+     "s": 54.36,
+     "e": 54.78
+    },
+    {
+     "w": "maim",
+     "s": 55.0,
+     "e": 55.44
+    },
+    {
+     "w": "kala",
+     "s": 55.44,
+     "e": 55.64
+    },
+    {
+     "w": "beka",
+     "s": 55.64,
+     "e": 55.78
+    },
+    {
+     "w": "karata",
+     "s": 55.78,
+     "e": 56.04
+    },
+    {
+     "w": "hu~",
+     "s": 56.04,
+     "e": 56.14
+    }
+   ]
+  },
+  {
+   "id": "S3a",
+   "speaker": "BETA",
+   "text": "Mummy, aaj shaam ek surprise aa raha hai! Ghar pe hi rehna, haan?",
+   "scene": "S3b",
+   "start": 72.84,
+   "end": 76.37,
+   "words_heard": [
+    {
+     "w": "az2a",
+     "s": 73.22,
+     "e": 73.66
+    },
+    {
+     "w": "zama",
+     "s": 73.66,
+     "e": 74.1
+    },
+    {
+     "w": "eka",
+     "s": 74.1,
+     "e": 74.22
+    },
+    {
+     "w": "sarpraija",
+     "s": 74.22,
+     "e": 74.78
+    },
+    {
+     "w": "a",
+     "s": 74.78,
+     "e": 74.92
+    },
+    {
+     "w": "raha",
+     "s": 74.92,
+     "e": 75.1
+    },
+    {
+     "w": "hai",
+     "s": 75.1,
+     "e": 75.32
+    },
+    {
+     "w": "ghara",
+     "s": 75.32,
+     "e": 75.68
+    },
+    {
+     "w": "pe",
+     "s": 75.68,
+     "e": 75.82
+    },
+    {
+     "w": "hi",
+     "s": 75.82,
+     "e": 75.9
+    },
+    {
+     "w": "rahana",
+     "s": 75.9,
+     "e": 76.16
+    },
+    {
+     "w": "ha~",
+     "s": 76.16,
+     "e": 76.38
+    }
+   ]
+  },
+  {
+   "id": "S3b",
+   "speaker": "MUMMY",
+   "text": "Kahin... khud toh nahi aa raha?",
+   "scene": "S3b",
+   "start": 76.55,
+   "end": 78.76,
+   "words_heard": [
+    {
+     "w": "ha~",
+     "s": 76.16,
+     "e": 76.38
+    },
+    {
+     "w": "kahim",
+     "s": 76.38,
+     "e": 77.04
+    },
+    {
+     "w": "khuda",
+     "s": 77.37,
+     "e": 77.85
+    },
+    {
+     "w": "to",
+     "s": 77.85,
+     "e": 78.01
+    },
+    {
+     "w": "nahim",
+     "s": 78.01,
+     "e": 78.21
+    },
+    {
+     "w": "a",
+     "s": 78.21,
+     "e": 78.35
+    },
+    {
+     "w": "raha",
+     "s": 78.35,
+     "e": 78.67
+    }
+   ]
+  },
+  {
+   "id": "F1",
+   "speaker": "COURIER",
+   "text": "Aunty ji? ... Parcel bahar rakh diya hai!",
+   "scene": "F",
+   "start": 83.91,
+   "end": 86.44,
+   "words_heard": [
+    {
+     "w": "amti",
+     "s": 83.66,
+     "e": 84.26
+    },
+    {
+     "w": "ji",
+     "s": 84.26,
+     "e": 84.56
+    },
+    {
+     "w": "parsala",
+     "s": 84.56,
+     "e": 85.54
+    },
+    {
+     "w": "bahara",
+     "s": 85.54,
+     "e": 85.92
+    },
+    {
+     "w": "rakha",
+     "s": 85.92,
+     "e": 86.08
+    },
+    {
+     "w": "diya",
+     "s": 86.08,
+     "e": 86.38
+    },
+    {
+     "w": "hai",
+     "s": 86.38,
+     "e": 86.56
+    }
+   ]
+  },
+  {
+   "id": "E1try",
+   "speaker": "MUMMY",
+   "text": "(exhales) S... Sau...",
+   "scene": "E1",
+   "start": 92.86,
+   "end": 95.46,
+   "note": "her try at his name, not a line: exhale, 'S...', 'Sau...', a breath",
+   "words_heard": [
+    {
+     "w": "jhala",
+     "s": 92.18,
+     "e": 93.58
+    },
+    {
+     "w": "jhala",
+     "s": 93.58,
+     "e": 94.18
+    },
+    {
+     "w": "so",
+     "s": 94.21,
+     "e": 95.15
+    }
+   ]
+  },
+  {
+   "id": "E1",
+   "speaker": "MUMMY",
+   "text": "Kitne duble ho gaye ho, beta.",
+   "scene": "E2",
+   "start": 103.96,
+   "end": 105.99,
+   "words_heard": [
+    {
+     "w": "kitane",
+     "s": 103.76,
+     "e": 104.4
+    },
+    {
+     "w": "dubale",
+     "s": 104.4,
+     "e": 104.9
+    },
+    {
+     "w": "ho",
+     "s": 104.9,
+     "e": 105.1
+    },
+    {
+     "w": "gae",
+     "s": 105.1,
+     "e": 105.28
+    },
+    {
+     "w": "ho",
+     "s": 105.28,
+     "e": 105.42
+    },
+    {
+     "w": "beta",
+     "s": 105.42,
+     "e": 105.86
+    }
+   ]
+  },
+  {
+   "id": "E2",
+   "speaker": "MUMMY",
+   "text": "(laughs softly) Tumne kaha tha na... aake pehnunga.",
+   "scene": "E3",
+   "start": 107.91,
+   "end": 111.4,
+   "words_heard": [
+    {
+     "w": "tumane",
+     "s": 108.59,
+     "e": 109.47
+    },
+    {
+     "w": "kaha",
+     "s": 109.47,
+     "e": 109.77
+    },
+    {
+     "w": "tha",
+     "s": 109.77,
+     "e": 109.99
+    },
+    {
+     "w": "na",
+     "s": 109.99,
+     "e": 110.21
+    },
+    {
+     "w": "ake",
+     "s": 110.21,
+     "e": 110.81
+    },
+    {
+     "w": "pahanumga",
+     "s": 110.81,
+     "e": 111.39
+    }
+   ]
+  },
+  {
+   "id": "E3laugh",
+   "speaker": "MUMMY",
+   "text": "(a small soft laugh, no words)",
+   "scene": "E3",
+   "start": 114.81,
+   "end": 115.81,
+   "words_heard": []
+  },
+  {
+   "id": "E3",
+   "speaker": "MUMMY",
+   "text": "Bajne do, beta. Tum khao.",
+   "scene": "E3",
+   "start": 120.91,
+   "end": 122.76,
+   "words_heard": [
+    {
+     "w": "bacane",
+     "s": 120.82,
+     "e": 121.38
+    },
+    {
+     "w": "do",
+     "s": 121.38,
+     "e": 121.54
+    },
+    {
+     "w": "keta",
+     "s": 121.54,
+     "e": 121.82
+    },
+    {
+     "w": "tumakao",
+     "s": 122.14,
+     "e": 122.78
+    }
+   ]
+  }
+ ],
+ "slow": {
+  "SLOW 1 (her wave)": [
+   25.75,
+   27.55
+  ],
+  "SLOW 2 (shoulders lift and sink, sound muffled)": [
+   65.89,
+   69.29
+  ],
+  "SLOW 3 (her hand lifts toward the ring)": [
+   94.01,
+   95.61
+  ],
+  "SLOW 4 (the naap on the empty sweater)": [
+   111.15,
+   112.75
+  ]
+ },
+ "holds": {
+  "H floor frame (stillness after she lands)": [
+   3.15,
+   6.45
+  ],
+  "H dissolve to the past": [
+   6.45,
+   8.05
+  ],
+  "S1 her face (after 'Aake pehnunga')": [
+   18.88,
+   19.88
+  ],
+  "S1 palm on the shut door": [
+   27.95,
+   30.55
+  ],
+  "S2 the hug": [
+   42.47,
+   43.47
+  ],
+  "S2 thermometer face down": [
+   49.63,
+   50.63
+  ],
+  "S2 phone at her ear after the line dies": [
+   56.49,
+   57.79
+  ],
+  "S2 the box unopened": [
+   61.19,
+   62.59
+  ],
+  "S3a the box she will trip on": [
+   70.89,
+   72.09
+  ],
+  "S3b the wait": [
+   80.41,
+   82.61
+  ],
+  "F the floor after the scooter": [
+   88.29,
+   89.61
+  ],
+  "E1 the long hall, nobody": [
+   95.61,
+   97.61
+  ],
+  "E2 the days (three dissolves)": [
+   97.61,
+   103.96
+  ],
+  "E3 her face after the naap": [
+   112.55,
+   113.31
+  ],
+  "E3 the zoom out (one move)": [
+   113.31,
+   123.81
+  ],
+  "black": [
+   123.81,
+   125.31
+  ]
+ },
+ "beats": {
+  "bell1": 0.0,
+  "dong1": 0.5,
+  "chair_h": 1.2,
+  "step1": 1.68,
+  "step2": 1.93,
+  "box_trip": 2.38,
+  "air": [
+   2.4,
+   2.7
+  ],
+  "knock": 2.72,
+  "breath_h": 2.8,
+  "glasses": 3.0,
+  "body": 3.15,
+  "bell2": 4.35,
+  "breath_slow": 5.45,
+  "dissolve1": [
+   6.45,
+   8.05
+  ],
+  "pat1": 10.997,
+  "pat2": 12.282,
+  "fold": 12.89,
+  "lift": 13.44,
+  "chair_s1": 17.14,
+  "hurt_hold": [
+   18.88,
+   19.88
+  ],
+  "horn": 20.35,
+  "wheels": [
+   20.65,
+   23.45
+  ],
+  "car_door": 25.15,
+  "pull": 25.45,
+  "slow1": [
+   25.75,
+   27.55
+  ],
+  "M_in": 26.05,
+  "crow1": 26.7,
+  "door_shut": 27.95,
+  "dissolve2": [
+   30.55,
+   31.85
+  ],
+  "s2laugh": 32.7,
+  "plate1": 33.45,
+  "bell3": 33.99,
+  "dong3": 34.49,
+  "chair_s2": 34.59,
+  "door_open1": 40.72,
+  "scooter1": 41.07,
+  "box_take": 41.67,
+  "hug": 42.47,
+  "hold_hug": [
+   42.47,
+   43.47
+  ],
+  "dissolve3": [
+   43.57,
+   44.37
+  ],
+  "ring1": 43.57,
+  "cooker2": 43.67,
+  "cough": 44.57,
+  "answer": 44.82,
+  "therm": 49.63,
+  "hold_therm": [
+   49.63,
+   50.63
+  ],
+  "call_drop": 56.29,
+  "hold_phone": [
+   56.49,
+   57.79
+  ],
+  "crow2": 57.04,
+  "bell4": 57.79,
+  "dong4": 58.29,
+  "door_open2": 59.17,
+  "dog": 59.89,
+  "box_lift": 60.39,
+  "box_set": 61.19,
+  "hold_box": [
+   61.19,
+   62.59
+  ],
+  "clock_on": 62.59,
+  "plate_fingers": 64.19,
+  "bell5": 65.39,
+  "dong5": 65.89,
+  "slow2": [
+   65.89,
+   69.29
+  ],
+  "box_out": 68.79,
+  "scooter2": 68.99,
+  "scrape": [
+   69.69,
+   70.59
+  ],
+  "latch1": 70.89,
+  "chime": 72.39,
+  "phone_down": 78.84,
+  "comb": 78.96,
+  "wool1": 79.31,
+  "plate2": 80.01,
+  "bell6": 82.53,
+  "light_dies": 82.11,
+  "thud2": 83.01,
+  "bell2b": 83.41,
+  "box_out2": 85.66,
+  "scooter3": 86.79,
+  "rings": [
+   89.61,
+   91.01,
+   92.41,
+   93.81,
+   95.21
+  ],
+  "ring_cut": 95.61,
+  "try_exhale": 92.86,
+  "try_S": 93.23,
+  "try_Sau": 94.61,
+  "try_breath": 95.76,
+  "slow3": [
+   94.01,
+   95.61
+  ],
+  "crow3": 98.51,
+  "cooker3": 100.41,
+  "birds_home": 102.21,
+  "clock_stop": 103.51,
+  "wool2": 106.16,
+  "bangles3": 106.36,
+  "pat3": 111.55,
+  "pat4": 112.25,
+  "slow4": [
+   111.15,
+   112.75
+  ],
+  "laugh2": 114.81,
+  "bell7": 119.91,
+  "black": 123.81,
+  "bell8": 123.81,
+  "M_widest": 111.55,
+  "clock_last_tick": 98.108,
+  "M1_breath": [
+   54.63,
+   58.641
+  ]
+ },
+ "music": {
+  "track": "Bansuri sample E bass (raga Bhairav alap) by Prithoo, Wikimedia Commons, public domain",
+  "file": "music/src/bansuri-bhairav-alap-E-full.mp3",
+  "cues": [
+   {
+    "id": "M1",
+    "what": "enters as the taxi pulls away (1.5 s fade in), continuous to the light dying in S3b, played at tempo x0.927 then x0.920 (pitch kept, re-timed in v3b so every phrase keeps its v3 place); its own breath between phrases (file 26.5 to 27.9) is widened to 4.01 s and falls across his 'Achha', the dead line and bell 4; its last low note dies with the light",
+    "file": [
+     0.0,
+     49.5
+    ],
+    "reel": [
+     26.05,
+     82.36
+    ],
+    "breath": [
+     54.63,
+     58.641
+    ]
+   },
+   {
+    "id": "silence",
+    "what": "the floor and the call: no music",
+    "reel": [
+     82.41,
+     97.4
+    ]
+   },
+   {
+    "id": "M2",
+    "what": "returns with the grey morning: the phrase it entered on, very soft, low under her two lines",
+    "file": [
+     0.0,
+     14.4
+    ],
+    "reel": [
+     97.15,
+     111.55
+    ]
+   },
+   {
+    "id": "M3",
+    "what": "opens on the first pat (A4 meets A4): the widest phrase, up to E5, cresting through the zoom out; does not react to the bell",
+    "file": [
+     50.25,
+     62.66
+    ],
+    "reel": [
+     111.55,
+     123.81
+    ]
+   },
+   {
+    "id": "tanpura",
+    "what": "a soft tanpura on E (Freesound 148850, CC0, 38 cents up) under M3; lets go on the last bell",
+    "reel": [
+     111.35,
+     124.61
+    ]
+   },
+   {
+    "id": "M4",
+    "what": "the long last note (Sa) alone over the black",
+    "file": [
+     89.4,
+     90.9
+    ],
+    "reel": [
+     123.81,
+     125.31
+    ]
+   }
+  ]
+ },
+ "bell": {
+  "source": "Freesound 709948 (the Hook's bell), retuned -2.515 semitones with rubberband (timing kept): ding G#5, dong E5, the bansuri's Ga and Sa",
+  "rings": {
+   "bell1": 0.0,
+   "bell2": 4.35,
+   "bell3": 33.99,
+   "bell4": 57.79,
+   "bell5": 65.39,
+   "bell6": 82.53,
+   "bell2b": 83.41,
+   "bell7": 119.91,
+   "bell8": 123.81
+  }
+ },
+ "cuts": {
+  "H-00": {
+   "konte": [
+    0.0,
+    1.15
+   ]
+  },
+  "H-01": {
+   "konte": [
+    1.15,
+    1.65
+   ]
+  },
+  "H-02": {
+   "konte": [
+    1.65,
+    2.25
+   ]
+  },
+  "H-05": {
+   "konte": [
+    2.25,
+    2.72
+   ]
+  },
+  "H-06": {
+   "konte": [
+    2.72,
+    3.15
+   ]
+  },
+  "H-07": {
+   "konte": [
+    3.15,
+    5.1
+   ]
+  },
+  "S1-01": {
+   "konte": [
+    6.45,
+    8.85
+   ]
+  },
+  "S1-02": {
+   "konte": [
+    10.55,
+    17.05
+   ]
+  },
+  "S1-03": {
+   "konte": [
+    17.05,
+    20.65
+   ],
+   "audio_start": 17.08
+  },
+  "S1-07": {
+   "konte": [
+    20.65,
+    27.45
+   ],
+   "audio_start": 20.65
+  },
+  "S1-08": {
+   "konte": [
+    27.45,
+    30.55
+   ],
+   "audio_start": 27.45
+  },
+  "S2-01": {
+   "konte": [
+    30.55,
+    33.15
+   ],
+   "audio_start": 30.55
+  },
+  "S2-02": {
+   "konte": [
+    33.95,
+    34.45
+   ]
+  },
+  "S2-03": {
+   "konte": [
+    34.45,
+    40.35
+   ],
+   "audio_start": 34.49
+  },
+  "S2-04": {
+   "konte": [
+    40.35,
+    43.15
+   ],
+   "audio_start": 40.77
+  },
+  "S2-05": {
+   "konte": [
+    43.15,
+    45.25
+   ],
+   "audio_start": 43.57
+  },
+  "S2-06": {
+   "konte": [
+    45.25,
+    48.45
+   ],
+   "audio_start": 45.37
+  },
+  "S2-07": {
+   "konte": [
+    48.45,
+    50.25
+   ],
+   "audio_start": 49.03
+  },
+  "S2-08": {
+   "konte": [
+    50.25,
+    57.25
+   ],
+   "audio_start": 50.83
+  },
+  "S2-09": {
+   "konte": [
+    57.25,
+    60.35
+   ],
+   "audio_start": 59.19
+  },
+  "S3-A1": {
+   "konte": [
+    60.35,
+    63.95
+   ],
+   "audio_start": 62.59
+  },
+  "S3-A2": {
+   "konte": [
+    63.65,
+    67.05
+   ],
+   "audio_start": 65.89
+  },
+  "S3-A3": {
+   "konte": [
+    67.05,
+    69.55
+   ],
+   "audio_start": 69.29
+  },
+  "S3-B1": {
+   "konte": [
+    69.85,
+    70.95
+   ],
+   "audio_start": 72.09
+  },
+  "S3-03": {
+   "konte": [
+    71.4,
+    76.3
+   ],
+   "audio_start": 73.64
+  },
+  "S3-04": {
+   "konte": [
+    76.3,
+    77.5
+   ],
+   "audio_start": 79.21
+  },
+  "S3-05": {
+   "konte": [
+    77.5,
+    79.9
+   ],
+   "audio_start": 80.41
+  },
+  "S3-06": {
+   "konte": [
+    79.9,
+    80.3
+   ],
+   "audio_start": 82.61
+  },
+  "S3-07": {
+   "konte": [
+    80.3,
+    86.3
+   ],
+   "audio_start": 83.01
+  },
+  "E1-01": {
+   "konte": [
+    86.9,
+    88.3
+   ],
+   "audio_start": 89.61
+  },
+  "E1-02": {
+   "konte": [
+    88.3,
+    90.1
+   ],
+   "audio_start": 91.01
+  },
+  "E1-03": {
+   "konte": [
+    90.1,
+    92.9
+   ],
+   "audio_start": 92.81
+  },
+  "E1-04": {
+   "konte": [
+    92.9,
+    94.9
+   ],
+   "audio_start": 95.61
+  },
+  "E2-01": {
+   "konte": [
+    94.9,
+    97.4
+   ],
+   "audio_start": 97.61
+  },
+  "E2-02": {
+   "konte": [
+    97.1,
+    99.6
+   ],
+   "audio_start": 99.81
+  },
+  "E2-03": {
+   "konte": [
+    99.3,
+    103.3
+   ],
+   "audio_start": 102.01
+  },
+  "E3-01": {
+   "konte": [
+    103.3,
+    104.8
+   ],
+   "audio_start": 106.01
+  },
+  "E3-02": {
+   "konte": [
+    105.1,
+    110.6
+   ],
+   "audio_start": 107.81
+  },
+  "E3-03": {
+   "konte": [
+    110.6,
+    121.1
+   ],
+   "audio_start": 113.31
+  }
+ },
+ "notes": [
+  "S1 his sweater line: wanted 13.35, the voice needs 13.39 (+0.04 s)",
+  "cut S1-03: wanted 17.05, the voice needs 17.08 (+0.03 s)",
+  "BELL 3: wanted 33.95, the voice needs 33.99 (+0.04 s)",
+  "cut S2-04: wanted 40.35, the voice needs 40.77 (+0.42 s)",
+  "cut S2-07: wanted 48.45, the voice needs 49.03 (+0.58 s)",
+  "S2 'Achha': wanted 53.33, the voice needs 54.50 (+1.17 s)",
+  "S2 call drop: wanted 54.73, the voice needs 56.29 (+1.56 s)",
+  "Scene 2 runs +2.24 s over its cap (S3a starts 62.59)",
+  "cut S3-04: wanted 78.54, the voice needs 79.21 (+0.67 s)",
+  "Scene 3b runs +0.47 s over its cap to keep the wait (S3-05) at 2.2 s",
+  "the reel ends at 125.31 (v3 120.31; the wall is 126.00)"
+ ],
+ "words_note": "words_heard: what Whisper heard on the v3 voice stem, moved with each line (v3b moves whole lines only), on the reel clock, in its own Latin spelling (a check that every line reads, not lip-sync data)"
+}
