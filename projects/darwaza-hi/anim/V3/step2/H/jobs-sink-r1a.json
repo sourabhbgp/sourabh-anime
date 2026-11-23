@@ -1,0 +1,15 @@
+{
+ "jobs": [
+  {
+   "id": "H06r1-guide",
+   "aspect": "2:3",
+   "out": "projects/darwaza-hi/anim/V3/step2/H/sink_r1/guide6.png",
+   "refs": [
+    "projects/darwaza-hi/anim/V3/step2/H/sink_r1/template6.png",
+    "projects/darwaza-hi/board/frames/H-06a.png",
+    "projects/darwaza-hi/board/frames/H-06b.png"
+   ],
+   "prompt": "Image 1 is an animation sheet: a 3 by 2 grid of 6 cells, read left to right, top row then bottom row, white gutters. Cell 1 is image 2 (the START), cell 6 is image 3 (the END). Redraw cells 2 to 5 as the smooth in-between frames from cell 1 to cell 6, keeping the exact same layout and borders and, in every cell, the exact same camera, crop, wall, door frame on picture-right, key hook with keys, light switch and blue hall behind: the background never moves. One action: an old Indian woman of about 60 (grey hair in a low bun, maroon-brown shawl, faded rose saree) has just struck her forehead on the wall at the edge of the door frame; she slides slowly down the wall, her head tipping toward us, eyes closing. Her gold glasses, already off her face, fall STRAIGHT DOWN close to her cheek, a little lower in each cell, from where they are in cell 1 to where they are in cell 6. Her head size stays the same in every cell. No plaster flakes, no dust, no debris, no motion lines, no speed lines, no airborne arc: a quiet, real fall. Eyes dry, no tears, no blood. No text, no numbers, no labels."
+  }
+ ]
+}

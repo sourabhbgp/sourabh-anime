@@ -1,0 +1,18 @@
+{
+ "board": "projects/darwaza-hi/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "E3-03c-r8s",
+   "resume": "01a202d7-4d0c-7b12-9be6-96b8b02663f8",
+   "refs": [
+    "projects/darwaza-hi/board/work/v3/E3/E3-03c-r8.png"
+   ],
+   "out": "projects/darwaza-hi/board/work/v3/E3/E3-03c-r8s-raw.png",
+   "note": "raw",
+   "prompt": "Portrait 9:16. EDIT image 1 IN PLACE, the same framing and scale, every object at its exact pixel position. There are TWO cane sofas along the left wall; keep only the far one (beside her, nearer the door). REMOVE the NEAR cane sofa at the far left edge of the frame (about x 0% to 26%, y 35% to 60%) with its throw and towel, and paint what is behind it: the plain grey-blue painted left wall with a damp stain and a peeled patch near the skirting, the skirting with a line of dust, the dusty matte grey floor with the gold sun bars continuing. Nothing else changes. No text."
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "board": "projects/darwaza-hi/board",
+ "jobs": [
+  {
+   "id": "S3-A2a",
+   "aspect": "9:16",
+   "resume": "01a202d6-34ec-7211-9a46-cb4293b7a104",
+   "refs": [
+    "projects/darwaza-hi/board/frames/H-01a.png",
+    "projects/darwaza-hi/board/frames/S3-A1a.png",
+    "projects/darwaza-hi/board/frames/S0-mummy-old.png"
+   ],
+   "out": "projects/darwaza-hi/board/frames/S3-A2a.png",
+   "note": "Round 7: restaged on the H-01 camera, she faces us, head bowed; key 1 (hands to the table edge).",
+   "prompt": "Portrait 9:16 vertical frame, one single full-quality frame. Image 1 = THE PLATE: the approved table shot at this camera (seated eye height just right of his chair, the sweater's knit shoulder soft at the near left, her chair across the table facing us, the hall behind her, the front door far upper right). Keep its camera, framing, table, chairs, sweater shoulder, lamp, sofa, photo, door and room EXACTLY in place and size. Image 2 = the same hall at this dusk from the master camera (the light, the lamp OFF, the table's state). Image 3 = her sheet. STATE (as image 2): some years before the Hook, DUSK, the pendant lamp OFF (shade dark, no warm pool), the room lit only by cool blue dusk from the window, the strip under the far door pale; the sweater on his chair faded with dust on its shoulder. On the table: ONE steel plate in front of her with a little dal in its katori and half a roti; HIS place in front of the sweater BARE wood; the lidded dal pot and roti box on the crochet mat; no phone, no second plate, no comb. HER (KEY 1, the bell has just rung): old Mummy sits at her place FACING US, MEDIUM, her head bowed LOW so her face does not read (the top of her head and the bun toward us, the brow and glasses rim at most), hair in the low bun not freshly combed, the shawl over both shoulders; BOTH hands flat on the table edge on either side of her plate, fingers on the wood, elbows a little out, her shoulders just starting to lift. Two thin gold bangles on her RIGHT wrist (picture left).  IMPORTANT OVERRIDE: she is the TRULY OLD woman of the attached S0-mummy-old sheet: deep forehead lines, crow's feet, deep nasolabial lines, sagging cheeks and jaw, a few age spots, thin lips, dull skin, bony veined hands, no makeup look; never smooth or young. Five fingers on every hand, every hand joined to its arm. Never mirror: the door at the upper right. No text. Nothing important below 80% of the height."
+  },
+  {
+   "id": "glasses",
+   "aspect": "3:2",
+   "refs": [
+    "projects/darwaza-hi/board/work/v3/drawer/r7/glasses-crop.png"
+   ],
+   "out": "projects/darwaza-hi/board/work/v3/drawer/r7/glasses-cracked.png",
+   "prompt": "Landscape frame. Image 1 is a close crop of a pair of thin gold oval reading glasses lying open on dark night tiles, lit by a warm lamp glow. EDIT IT IN PLACE: keep the glasses, their exact position, size, angle, the frame, the temples, the tiles and the light pixel-identical. Change ONLY the LEFT lens as it lies (the lens on the picture-left side): a clear spider-web CRACK covering about 60% of that lens: 6 to 8 thin BRIGHT hairlines radiating from an impact point at the lens's lower outer corner, each catching the warm lamp glow, plus one short bright chip at the rim there. The other lens stays whole. No text."
+  },
+  {
+   "id": "S3-A3a-edit",
+   "aspect": "9:16",
+   "refs": [
+    "projects/darwaza-hi/board/work/v3/drawer/r7/S3-A3a-v1.png"
+   ],
+   "out": "projects/darwaza-hi/board/work/v3/drawer/r7/S3-A3a-edit.png",
+   "prompt": "Portrait 9:16 vertical frame. EDIT image 1 IN PLACE: keep EVERYTHING pixel-identical (the open door leaf, her shins, saree hem, shawl fringe, her chappals, the box, the wall, the key hook, switch plate, the tiles, the hall light). Change ONLY the lane seen through the door gap: make it completely DRY: matte grey asphalt, NO reflections, NO puddles, NO wet shine or sparkle; the street lamp's light falls as a soft dull pool on dry ground. Keep the lamp post, the trees, the walls and the lit window outside. No text."
+  }
+ ]
+}

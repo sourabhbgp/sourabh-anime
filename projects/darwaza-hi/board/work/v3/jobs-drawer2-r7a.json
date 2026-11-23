@@ -1,0 +1,44 @@
+{
+ "board": "projects/darwaza-hi/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "E1-02a-r7",
+   "resume": "01a202d7-4d0c-7472-91af-744e0b03b84e",
+   "refs": [
+    "projects/darwaza-hi/board/work/v3/E1/E1-02a-r6.png",
+    "projects/darwaza-hi/board/frames/H-01b.png",
+    "projects/darwaza-hi/board/frames/H-02a.png"
+   ],
+   "out": "projects/darwaza-hi/board/work/v3/E1/E1-02a-r7-raw.png",
+   "note": "raw",
+   "prompt": "Portrait 9:16. EDIT image 1 IN PLACE: the table and everything ON it (plates, pots, glasses, the lit phone, the crochet mat, the medicine strip), the table edge and the sweater at the left edge stay EXACTLY as they are. Change ONLY the area ABOVE the table (the upper 46% of the frame): (1) HER CHAIR beyond the table is no longer tucked in: it has been shoved back about 40 cm from the table and turned a little toward the front door (picture right), left askew as she pushed it when she jumped up and ran (image 2 shows her shoving it back); (2) it is NIGHT: the hall beyond is dark night blue, the sofa and the shelf dim and blue, only the pendant lamp's warm spill reaching the floor just beyond the table and the chair; no warm evening light on the walls. Same room layout, same objects in the same places. No people. No text."
+  },
+  {
+   "id": "E3-02a-r7",
+   "resume": "01a202d7-4d0c-7b12-9be6-96b8b02663f8",
+   "refs": [
+    "projects/darwaza-hi/board/work/v3/E3/E3-02a-outpaint-canvas.png",
+    "projects/darwaza-hi/board/work/v3/E3/E3-02a-r6.png"
+   ],
+   "out": "projects/darwaza-hi/board/work/v3/E3/E3-02a-r7-raw.png",
+   "note": "raw",
+   "prompt": "Portrait 9:16. OUTPAINT image 1: the picture fills the frame except a flat grey band at the BOTTOM; keep everything above the grey band EXACTLY as it is (her face, glasses, hands, the sweater on the chair rail, the room, the light). Fill ONLY the grey band, continuing the picture downward seamlessly: more of the mustard cable-knit sweater body hanging down in front of the chair back, its ribbed hem, then the wooden slatted chair back below it (the vertical slats and the chair's frame), the same warm gold dusk light on the knit fading to cool shade lower down. Image 2 is the full picture for reference. Nothing else changes. No text."
+  },
+  {
+   "id": "E3-03b-r7",
+   "resume": "01a202d7-4d0c-7b12-9be6-96b8b02663f8",
+   "refs": [
+    "projects/darwaza-hi/board/work/v3/E3/E3-03b-canvas-r7.png",
+    "projects/darwaza-hi/board/frames/H-01a.png",
+    "projects/darwaza-hi/board/frames/S0-hall-gone-master.png",
+    "projects/darwaza-hi/board/work/v3/E3/E3-03b-r6.png"
+   ],
+   "out": "projects/darwaza-hi/board/work/v3/E3/E3-03b-r7-raw.png",
+   "note": "raw",
+   "prompt": "Portrait 9:16, the MIDDLE LAYER of a zoom out. TRUE OUTPAINT of image 1: the picture in the middle box (the close frame at exactly half size) must stay EXACTLY as it is, where it is, the same size: do NOT redraw it, do not move or rescale her. Draw ONLY the flat grey surround, continuing the inner picture seamlessly across its four edges (her hair, shoulders, blouse and saree, the shawl-wrapped sweater at its left edge, the dim room). Her pose is the inner picture's pose: she sits upright, both hands down in her lap; the table's near top begins right at the bottom edge of the inner box and hides her lap and hands (her forearms go down behind the table edge); she does NOT reach for anything. The table across the lower part of the frame, dusty wood: HIS plate at the near LEFT (toward the sweater) with a little dried dal in its katori and a hard dried roti, HER plate in front of her empty, the steel dal pot and round roti box with their lids OFF, a steel glass with a dried water line, her phone a dark dead slab beside her plate, a dust film. Near LEFT, bigger, reaching the left edge: his wooden slatted chair with the faded mustard cable-knit sweater, her maroon-brown shawl with the cream border round its shoulders (continuing what the inner picture shows at its left). Above and around: the dim dusty hall (image 3 for its state: dead lamp with a cobweb, dust, the plant a stalk), the shut front door far upper RIGHT. Low gold dusk from the right-wall window warm on her, the table and the sweater, the rest cool. Image 4 is an older version of this layer for the table and props only. Old Mummy days after the fall = the S0-mummy-hurt sheet (attached; S0-mummy-old for the face only): the same woman, about 60 and truly aged (forehead lines, crow's feet, soft nasolabial lines, thin lips, age spots, dull skin, bony veined hands, realistic eye size), a little thinner and paler than before, lips dry, NO bindi, no makeup; above her RIGHT eyebrow (picture LEFT when she faces us) a dark brown-red DRY scab the size of a large coin, a yellow-green and violet bruise spread from it onto the right upper eyelid and the temple, nothing put on it (no bandage, no ointment shine, no running blood, no gore); hair LOOSE and uncombed, salt and pepper, past her shoulders, a few strands across her face; the thin gold oval glasses on but CROOKED (right temple bent, the frame lower on her right), the RIGHT lens (picture left) cracked in a small spider web from its lower outer corner, the left lens whole; the faded rose-beige cotton saree with the thin maroon border, crumpled; maroon blouse with elbow sleeves; two thin gold bangles on the RIGHT wrist. NO shawl on her. Eyes dry, no tears, no wet streaks or shine on the cheeks. No anime marks (no sweat drops, blush lines, sparkles). No text anywhere."
+  }
+ ]
+}

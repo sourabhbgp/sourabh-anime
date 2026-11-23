@@ -1,0 +1,27 @@
+{
+ "scene": "S1",
+ "shots": [
+  "S1-01",
+  "S1-02",
+  "S1-03",
+  "S1-07",
+  "S1-08"
+ ],
+ "file": "seg-S1.mov",
+ "handle": 2.0,
+ "clock": "reel seconds; frame k of the mov = reel frame first_frame + k",
+ "start": 4.45,
+ "end": 32.55,
+ "handles": 2.0,
+ "scene_start": 6.45,
+ "scene_end": 30.55,
+ "first_frame": 134,
+ "frames": 842,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "rendered_by": "joiner, single process (step2/H/render_seg_single.py)",
+ "note": "reel clock; frame k of the .mov = reel frame first_frame + k. The first shot is fully on from the start and the last shot to the end: the joins into and out of the scene are made by the joiner exactly as step 1 (build_v3.py)."
+}

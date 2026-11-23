@@ -1,0 +1,70 @@
+{
+ "board": "projects/darwaza-hi/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "E1-02a",
+   "resume": "01a202d7-4d0c-7472-91af-744e0b03b84e",
+   "refs": [
+    "projects/darwaza-hi/board/work/v3/E1/E1-02a-v2.png",
+    "projects/darwaza-hi/board/frames/H-01a.png"
+   ],
+   "out": "projects/darwaza-hi/board/frames/E1-02a.png",
+   "note": "E1-02a: phone moved back beside HER plate (the far place, as in H-01a).",
+   "prompt": "Portrait 9:16. EDIT image 1 IN PLACE: the same camera, framing, table, lamp, light, chair, sweater and every other prop exactly. Change ONLY where the phone lies: move the lit phone in its open brown flip cover from the near right corner to the FAR side of the table, lying flat on the wood just to the RIGHT of the FAR steel plate (her place, where her phone lay in image 2), screen up and lit with a plain soft white glow (no text, no icons), its glow spilling on the wood there, a faint vibration blur at its edges. Where the phone was, plain wood with the lamp's reflection. One phone only. Nothing else changes. No text."
+  },
+  {
+   "id": "E1-02b",
+   "resume": "01a202d7-4d0c-7472-91af-744e0b03b84e",
+   "edit_last": 1,
+   "out": "projects/darwaza-hi/board/frames/E1-02b.png",
+   "note": "E1-02b: edit of E1-02a, the phone has crept a finger's width toward the near edge and turned a few degrees.",
+   "prompt": "EDIT the last image IN PLACE, portrait 9:16: the same camera, framing, table, plates, pots, lamp, light, chair and sweater, every line in the same place. Change ONLY the phone: it has crept about a finger's width (about 1.5% of the frame) toward the table's NEAR edge (toward the camera) and turned a few degrees clockwise, a faint shiver blur on its edges, the screen still lit with a plain glow (no text); its glow on the wood moved with it. Nothing else changes. No text."
+  },
+  {
+   "id": "E3-02b",
+   "resume": "01a202d7-4d0c-7b12-9be6-96b8b02663f8",
+   "refs": [
+    "projects/darwaza-hi/board/frames/E3-02a.png"
+   ],
+   "out": "projects/darwaza-hi/board/frames/E3-02b.png",
+   "note": "E3-02b: edit of E3-02a, both palms lifted 10 cm off the knit shoulders, mouth closed in the smile.",
+   "prompt": "Portrait 9:16. EDIT image 1 IN PLACE: the same camera, framing, room, light, sweater on its chair rail, her head, face, hair, glasses, wound, shawl and body, every line in the same place. Change ONLY her two forearms and hands and her mouth: both palms LIFTED about 10 cm above the knit shoulders, flat, fingers together, palms facing down, ready to pat; the wool a little raised where her hands left it; her mouth now CLOSED in the same warm smile (both corners up), eyes still OPEN, looking down at the shoulders. Five fingers on each hand, each hand joined to its forearm, the two bangles on her right wrist (picture left). Nothing else changes. Eyes dry, no tears, no wet streaks or shine on the cheeks. No anime marks (no sweat drops, blush lines, sparkles). No text anywhere."
+  },
+  {
+   "id": "E3-02c",
+   "resume": "01a202d7-4d0c-7b12-9be6-96b8b02663f8",
+   "refs": [
+    "projects/darwaza-hi/board/frames/E3-02a.png"
+   ],
+   "out": "projects/darwaza-hi/board/frames/E3-02c.png",
+   "note": "E3-02c: edit of E3-02a, both palms pressed flat on the knit shoulders (the pat), closed full smile, the warmest face.",
+   "prompt": "Portrait 9:16. EDIT image 1 IN PLACE: the same camera, framing, room, light, sweater on its chair rail, her head, hair, glasses, wound, shawl and body, every line in the same place. Change ONLY her forearms and hands, and her eyes, brows and mouth: both palms come DOWN FLAT on the knit shoulders, fingers together, the wool giving under them (pressed, a soft fold pushed out at each side), exactly a mother's pat on a son's shoulders. FACE, the warmest of the reel: lips CLOSED in a full soft smile, both corners up, cheeks lifted, a light eye crinkle, eyes OPEN (not crescents), soft, on the collar; brows relaxed and softly up. Five fingers on each hand, the two bangles on her right wrist (picture left). Nothing else changes. Eyes dry, no tears, no wet streaks or shine on the cheeks. No anime marks (no sweat drops, blush lines, sparkles). No text anywhere."
+  },
+  {
+   "id": "E2-01b",
+   "resume": "01a202d7-4d0c-7a10-822b-eed6b4e0cd7c",
+   "refs": [
+    "projects/darwaza-hi/board/frames/E2-01a.png"
+   ],
+   "out": "projects/darwaza-hi/board/frames/E2-01b.png",
+   "note": "E2-01b: edit of E2-01a, her right hand down from her forehead to before her face, she looks at her fingers.",
+   "prompt": "Portrait 9:16. EDIT image 1 IN PLACE (panel 2 of the sequence sheet): the same camera, room, light, door, parcel, glasses on the tiles and her body, every line in the same place. Change ONLY her right arm, hand and head, tiny at this size: her RIGHT hand has come down from her forehead to in front of her face, palm toward her, fingers spread; her head tilted down to look at her fingers. Nothing else changes. Eyes dry, no tears, no wet streaks or shine on the cheeks. No anime marks (no sweat drops, blush lines, sparkles). No text anywhere."
+  },
+  {
+   "id": "E2-02",
+   "resume": "01a202d7-4d0c-7a10-822b-eed6b4e0cd7c",
+   "refs": [
+    "projects/darwaza-hi/board/frames/E2-01a.png",
+    "projects/darwaza-hi/board/frames/S0-mummy-hurt.png",
+    "projects/darwaza-hi/board/frames/S0-mummy-old.png",
+    "projects/darwaza-hi/board/frames/S0-hall-gone-low.png"
+   ],
+   "out": "projects/darwaza-hi/board/frames/E2-02.png",
+   "note": "E2-02: in-place edit of E2-01a: another day, flat noon, lamp dead, plant drooping, one slip, first dust; she stands mid-hall, back to us, one chappal.",
+   "prompt": "Portrait 9:16, PANEL 3 of the sequence sheet. IN-PLACE EDIT of image 1 (E2-01a): the SAME low camera, room, door, shelf, box stack, sofa, pictures, window and chair leg at the near left, every line in the same place; image 4 shows where the house is heading (use only what is listed). ANOTHER DAY, flat white NOON light, shadowless, cold. The pendant lamp DEAD (bulb dark, no glow). The potted plant on the low shelf left of the door drooping, a few dropped leaves on the tiles around it. ONE small white paper slip (no text) pushed under the shut door. A first film of dust dulling the tiles (less shine). Her glasses gone from the floor (she wears them). The small brown parcel still tipped on its side at the foot of the wall left of the door. Nobody sits at the wall now. OLD MUMMY STANDS in the MIDDLE of the hall, about halfway between the camera and the door, a little left of centre (full figure about 12% of the frame height), her BACK to us, facing the bare left wall between the sofa and the door, facing nothing; arms hanging at her sides; the shawl slipping off one shoulder; hair LOOSE down her back; the saree crumpled, dusty at the hem; ONE worn rubber chappal on her LEFT foot (picture left from behind), the right foot bare (image 2, view 2). No face. Old Mummy days after the fall = the S0-mummy-hurt sheet (attached; S0-mummy-old for the face only): the same woman, about 60 and truly aged (forehead lines, crow's feet, soft nasolabial lines, thin lips, age spots, dull skin, bony veined hands, realistic eye size), a little thinner and paler than before, lips dry, NO bindi, no makeup; above her RIGHT eyebrow (picture LEFT when she faces us) a dark brown-red DRY scab the size of a large coin, a yellow-green and violet bruise spread from it onto the right upper eyelid and the temple, nothing put on it (no bandage, no ointment shine, no running blood, no gore); hair LOOSE and uncombed, salt and pepper, past her shoulders, a few strands across her face; the thin gold oval glasses on but CROOKED (right temple bent, the frame lower on her right), the RIGHT lens (picture left) cracked in a small spider web from its lower outer corner, the left lens whole; the faded rose-beige cotton saree with the thin maroon border, crumpled; maroon blouse with elbow sleeves; two thin gold bangles on the RIGHT wrist. The dull maroon-brown wool shawl with the cream border over both shoulders. Barefoot. Never mirror: door hinged on its LEFT, handle right, parcel shelf right of the door. Eyes dry, no tears, no wet streaks or shine on the cheeks. No anime marks (no sweat drops, blush lines, sparkles). No text anywhere."
+  }
+ ]
+}

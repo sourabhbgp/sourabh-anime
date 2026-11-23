@@ -1,0 +1,49 @@
+{
+ "board": "projects/darwaza-hi/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "E3-03a2",
+   "refs": [
+    "projects/darwaza-hi/board/frames/E3-03a.png"
+   ],
+   "out": "projects/darwaza-hi/board/work/v3/E3/E3-03a2-raw.png",
+   "note": "raw",
+   "prompt": "Portrait 9:16. EDIT image 1 IN PLACE, a feature-only change: keep the head EXACTLY as it is (the same position, size, tilt and turn; do NOT turn the head), the same hair strands, glasses, wound, clothes, room, light and framing. Change ONLY her eyes, brows and mouth: she laughs softly at something said to her: mouth a little open in a soft laugh showing a little of the upper teeth, both corners up, cheeks lifted, the lower lids pushed up with an eye crinkle, eyes OPEN (not crescents, iris visible); her gaze stays where it is now, toward PICTURE LEFT and a little down (at the sweater at the left edge). Eyes dry, no tears, no wet streaks or shine on the cheeks. No anime marks (no sweat drops, blush lines, sparkles). No text anywhere."
+  },
+  {
+   "id": "E1-03b",
+   "resume": "01a202d7-4d0c-7472-91af-744e0b03b84e",
+   "refs": [
+    "projects/darwaza-hi/board/frames/E1-03a.png"
+   ],
+   "out": "projects/darwaza-hi/board/work/v3/E1/E1-03b-raw.png",
+   "note": "raw",
+   "prompt": "Portrait 9:16. EDIT image 1 IN PLACE, a feature-only change: keep her head, hair, wound, hand, the floor, the door and the light EXACTLY as they are. Change ONLY her mouth and brows: she tries to say his name and cannot: lips drawn back a little, teeth almost together as on an 'S' sound, the upper lip trembling; the inner ends of the brows straining higher and closer together. Eyes as they are (half open, lifted toward the camera, the thin wet shine on the lower lids only, no tear falling). No anime marks. No text."
+  },
+  {
+   "id": "E3-03b2",
+   "resume": "01a202d7-4d0c-7b12-9be6-96b8b02663f8",
+   "refs": [
+    "projects/darwaza-hi/board/frames/E3-03b.png"
+   ],
+   "out": "projects/darwaza-hi/board/work/v3/E3/E3-03b2-raw.png",
+   "note": "raw",
+   "prompt": "Portrait 9:16. EDIT image 1 IN PLACE: the same camera, framing, room, light, the sweater and shawl on his chair, the table and every other prop, her face and head exactly. Change ONLY her right arm and hand (picture left), his plate, and her shoulders: she has PUSHED his plate (the one with the dried dal katori and the hard roti) about 10 cm along the table toward the sweater on his chair, a short clean drag line in the dust on the wood behind it; her right hand still on its rim, fingers on the steel, the two bangles on that wrist; her shoulders drawn in a little from the cold. One plate there, not two. Nothing else changes. Eyes dry, no tears, no wet streaks or shine on the cheeks. No anime marks (no sweat drops, blush lines, sparkles). No text anywhere."
+  },
+  {
+   "id": "E3-03c",
+   "resume": "01a202d7-4d0c-7b12-9be6-96b8b02663f8",
+   "refs": [
+    "projects/darwaza-hi/board/work/v3/E3/E3-03c-canvas.png",
+    "projects/darwaza-hi/board/frames/S0-hall-gone-master.png",
+    "projects/darwaza-hi/board/frames/S0-mummy-hurt.png"
+   ],
+   "out": "projects/darwaza-hi/board/frames/E3-03c.png",
+   "note": "E3-03c: outer zoom layer, an outpaint of E3-03b at half size (inner box x 25.5-75.5%, y 16.8-66.8%): the whole dead hall from beside his chair.",
+   "prompt": "Portrait 9:16, the OUTER LAYER of a zoom out. OUTPAINT image 1: the picture in its middle (the table frame you drew, at half size) must stay EXACTLY where it is and as it is, the same size; replace ONLY the flat grey surround with the rest of the room, the same camera axis zoomed out two times more, matching the inner picture seamlessly at its edges. The WHOLE dead hall from her table, seated eye height just right of his chair (image 2 is the same room in the same state from the master's side: every object and its state from it): above, the DEAD pendant lamp and a long cobweb from its shade to the ceiling fan; the ceiling; the dusty tiles; the cane sofa at the left; Papa's small photo on the far wall; the plant by the door a bare brown stalk; the right-wall window with its curtain off one hook, the low gold sun coming through it onto the table, her and the sweater (the only warm patch); far behind her, small at the end of the long hall, the shut teak-brown front door with FOUR white paper slips (no text) under it, his small brown parcel tipped at the foot of the wall left of it, the tall box stack on the shelf right of the door up to the chime box. Near LEFT, large (about the left 30% of the frame, from 40% down to the bottom): his wooden slatted chair and the mustard sweater with her maroon-brown shawl round its shoulders, continuing what the inner picture shows at its left. She sits small at the table with her back to the door. Nothing important in the bottom fifth except the near chair. Old Mummy days after the fall = the S0-mummy-hurt sheet (attached; S0-mummy-old for the face only): the same woman, about 60 and truly aged (forehead lines, crow's feet, soft nasolabial lines, thin lips, age spots, dull skin, bony veined hands, realistic eye size), a little thinner and paler than before, lips dry, NO bindi, no makeup; above her RIGHT eyebrow (picture LEFT when she faces us) a dark brown-red DRY scab the size of a large coin, a yellow-green and violet bruise spread from it onto the right upper eyelid and the temple, nothing put on it (no bandage, no ointment shine, no running blood, no gore); hair LOOSE and uncombed, salt and pepper, past her shoulders, a few strands across her face; the thin gold oval glasses on but CROOKED (right temple bent, the frame lower on her right), the RIGHT lens (picture left) cracked in a small spider web from its lower outer corner, the left lens whole; the faded rose-beige cotton saree with the thin maroon border, crumpled; maroon blouse with elbow sleeves; two thin gold bangles on the RIGHT wrist. NO shawl on her. Never mirror: door hinged on its LEFT, handle right, parcel shelf right of the door. Eyes dry, no tears, no wet streaks or shine on the cheeks. No anime marks (no sweat drops, blush lines, sparkles). No text anywhere."
+  }
+ ]
+}

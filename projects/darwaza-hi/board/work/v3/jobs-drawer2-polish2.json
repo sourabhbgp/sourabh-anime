@@ -1,0 +1,25 @@
+{
+ "jobs": [
+  {
+   "id": "a-face",
+   "aspect": "1:1",
+   "refs": [
+    "projects/darwaza-hi/board/work/v3/P2/a-face.png",
+    "projects/darwaza-hi/board/work/v3/P2/ref-face.png"
+   ],
+   "out": "projects/darwaza-hi/board/work/v3/P2/a-face-fixed.png",
+   "note": "raw",
+   "prompt": "Square image. EDIT image 1 IN PLACE: the same face, the same head position, angle and size, the same hair strands, eyes, eyebrows, closed smile, ears, earrings and light, every line where it is. Image 2 is the same woman a moment earlier: copy ITS injuries and glasses exactly onto image 1. Change ONLY: (1) the glasses: thin gold oval frame sitting CROOKED as in image 2: the frame lower on her right (picture LEFT), the right temple bent; the RIGHT lens (picture LEFT) shattered with a clear bright white spider-web crack spreading from its lower outer corner over most of that lens, as in image 2; the other lens whole; (2) the black eye exactly as image 2: a strong yellow-green and violet bruise spread round her right eye (picture left) onto the upper lid, under the eye and up to the temple; (3) the scab exactly as image 2: a dark brown-red dry crusted scab the size of a large coin above her right eyebrow, with the violet bruise round it. No blood, no bandage. Eyes dry, no tears. Nothing else changes. No text."
+  },
+  {
+   "id": "S3-A3-ajar",
+   "refs": [
+    "projects/darwaza-hi/board/frames/S3-A3b.png",
+    "projects/darwaza-hi/board/frames/S3-A3a.png"
+   ],
+   "out": "projects/darwaza-hi/anim/V3/step2/S3/edits/.S3-A3-door-ajar-raw.png",
+   "note": "raw",
+   "prompt": "Portrait 9:16. EDIT image 1 IN PLACE: the same camera, framing, walls, key hook, switch plate, chime box, shelf, box stack, tiles and night light, every line at the same pixel position. Change ONLY the front door and the box: (1) the door stands open about a hand's width: hinged on its LEFT, its leaf swung slightly INTO the room at its right (handle) edge, so a narrow vertical gap shows between the leaf's right edge and the door frame, the cold white streetlight of the night lane (image 2 shows the lane) shining through that gap and laying a wider strip of cold light across the floor tiles toward us; (2) the cardboard box a few centimetres further back than now, nearer the door, its back edge right at the foot of the door, as if just dragged in over the sill, a fresh short scrape mark on the tiles behind it. Nobody visible: no foot, no hand, no person. Never mirror. Nothing else changes. No text."
+  }
+ ]
+}

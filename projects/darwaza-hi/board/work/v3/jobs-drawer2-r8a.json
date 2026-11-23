@@ -1,0 +1,19 @@
+{
+ "board": "projects/darwaza-hi/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "E3-03b-r8",
+   "resume": "01a202d7-4d0c-7b12-9be6-96b8b02663f8",
+   "refs": [
+    "projects/darwaza-hi/board/work/v3/E3/E3-03b-r7v2.png",
+    "projects/darwaza-hi/board/frames/S0-hall-gone-master.png"
+   ],
+   "out": "projects/darwaza-hi/board/work/v3/E3/E3-03b-r8-raw.png",
+   "note": "raw",
+   "prompt": "Portrait 9:16. EDIT image 1 IN PLACE, the same framing and scale, every object at its exact pixel position and size: her, the table, plates, phone, lamp, door, window and the sweater with the shawl at the bottom left stay unchanged. Change ONLY three things: (1) LEFT of her, between her left shoulder and the sofa (about x 22% to 36%, y 34% to 66% of the frame) there is a strip of a mustard sweater and a maroon shawl standing upright above the table: REMOVE it completely and paint what is behind it: the far end of the cane sofa with its pink throw, the dim floor, the edge of her own wooden chair back beside her, the dim grey-blue wall; (2) make the sofa, its cushion, the floor and the wall run continuously across that area with no straight vertical seam; (3) at the far front door (upper right): four small white paper slips (no text) lying on the floor pushed in under the door, a fan of them at its foot, as in image 2. Nothing else changes. No text."
+  }
+ ]
+}

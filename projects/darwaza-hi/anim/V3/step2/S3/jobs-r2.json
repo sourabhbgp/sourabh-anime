@@ -1,0 +1,22 @@
+{
+ "jobs": [
+  {
+   "id": "A3-ajar-nobox",
+   "aspect": "9:16",
+   "out": "projects/darwaza-hi/anim/V3/step2/S3/r2/ajar-nobox.png",
+   "refs": [
+    "projects/darwaza-hi/anim/V3/step2/S3/edits/S3-A3-door-ajar.png"
+   ],
+   "prompt": "Edit image 1 in place. Remove ONLY the cardboard box and its shadow from the floor, and continue the tiled floor, its reflections and the light on it naturally where the box was, including any scuff mark next to it. Keep everything else pixel-identical: the same framing and size, the door exactly as it is, the wall, key hook, switches, the shelf and boxes on the right, the light, and the anime style and line quality of image 1. Do not move, zoom, crop or mirror anything. No people, no text."
+  },
+  {
+   "id": "A3-b-nobox",
+   "aspect": "9:16",
+   "out": "projects/darwaza-hi/anim/V3/step2/S3/r2/b-nobox.png",
+   "refs": [
+    "projects/darwaza-hi/board/frames/S3-A3b.png"
+   ],
+   "prompt": "Edit image 1 in place. Remove ONLY the cardboard box and its shadow from the floor, and continue the tiled floor, its reflections and the light on it naturally where the box was, including any scuff mark next to it. Keep everything else pixel-identical: the same framing and size, the door exactly as it is, the wall, key hook, switches, the shelf and boxes on the right, the light, and the anime style and line quality of image 1. Do not move, zoom, crop or mirror anything. No people, no text."
+  }
+ ]
+}

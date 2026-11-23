@@ -1,7 +1,22 @@
 # State
 
-**NOW: next reel = his new family-drama idea (new session from `main`, own `reel/11-...` branch). Chhota Sourabh is ON
-HOLD (merged into main 2026-11-21).**
+**NOW: reel 11 "Darwaza" (branch `reel/11-darwaza`, project `projects/darwaza-hi/`): full film v1 DONE 2026-11-23,
+sent to his WhatsApp Myself for review. Next: his notes, then cover, caption, trial post (his action).**
+
+## 2026-11-21 to 23: Darwaza (reel 11), idea to full film v1
+
+- Story (his idea, story v3 approved): a mother waits for her son abroad; every bell is his parcel; she trips on his
+  parcel and her forehead hits the wall; days pass untreated; she talks to his sweater as her son; slow zoom out; a
+  bell she lets ring. `story-v3.html`, `script-roman.txt` (v3, 18 lines), `STORY-V3.md`.
+- Board: Studio `projects/darwaza-hi/board` (87 frames, all approved; the last day he was away and QA approved on his
+  behalf, his instruction). Same house and cast as Thoda Waqt (row of linked houses: S0-street).
+- Audio: `audio/V3/darwaza-v3b-mix.wav` (2:05.3, approved; bansuri raga Bhairav alap by Prithoo, public domain, reel
+  six's music by his choice).
+- Video: `anim/V3/darwaza-v3-step2.mp4` = `out/darwaza-final-v1.mp4` (step 2: lip sync, in-betweens, four slow-motion
+  beats, zoom out; polish rounds 1 and 2 from a taste review and reel-qa; final QA PASS with 2 minor notes:
+  a 0.4 s layer edge in the caption band at 118 s, a 1.8 s still at 100 to 102 s). Phone copy `anim/V3/darwaza-phone.mp4`.
+- Left: his notes on v1; cover (no spoiler) and caption; post as a TRIAL reel first (his action); YouTube after.
+- Lessons in memory: lived-in-not-perfect, old-looks-old, same-home-same-cast, close panes only when no shells run.
 
 ## 2026-11-21 (late): Chhota Sourabh put on hold
 

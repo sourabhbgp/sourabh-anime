@@ -1,0 +1,18 @@
+{
+ "board": "projects/darwaza-hi/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "E3-03b-r7h",
+   "resume": "01a202d7-4d0c-7b12-9be6-96b8b02663f8",
+   "refs": [
+    "projects/darwaza-hi/board/work/v3/E3/E3-03b-r7.png"
+   ],
+   "out": "projects/darwaza-hi/board/work/v3/E3/E3-03b-r7h-raw.png",
+   "note": "raw",
+   "prompt": "Portrait 9:16. EDIT image 1 IN PLACE, the same framing and scale: it is a picture made of an inner rectangle (her, seated, from her head to her waist, with the room close behind her: x 25% to 75%, y 16% to 66% of the frame) pasted into a wider picture, and the two do not join. Keep the inner rectangle EXACTLY (her, and the room inside it: the dead lamp shade at its top left, the tall door at its right side, the wall and shelf at its left). Repaint ONLY the outside so it continues the inner rectangle seamlessly across all four edges, the same perspective and scale: there is ONE pendant lamp: the shade inside the rectangle; draw only its cord going straight up to the ceiling above it, and REMOVE the second lamp shade above. The door at the rectangle's right edge continues outside it (its top above, its frame), so there is only ONE door. Walls, the window at the right, the sofa at the left, the floor and the light continue the lines inside the rectangle. Below the rectangle keep the table with the plates, pots, dead phone and the sweater and shawl at the near left, its near edge meeting her waist. No visible rectangle edges anywhere. No text."
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "board": "projects/darwaza-hi/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "E3-03c-r9",
+   "refs": [
+    "projects/darwaza-hi/board/work/v3/E3/E3-03c-r9-comp0.png",
+    "projects/darwaza-hi/board/frames/S0-hall-gone-master.png"
+   ],
+   "out": "projects/darwaza-hi/board/work/v3/E3/E3-03c-r9-raw.png",
+   "note": "raw",
+   "prompt": "Portrait 9:16. EDIT image 1 IN PLACE, the SAME framing and scale: do NOT zoom, do NOT move or enlarge anything; every object stays at its exact pixel position and size; her, the table, the plates, the door end, the window, the sun bars and the near chair with the sweater and shawl stay exactly. Fix only these: (1) the CEILING is one continuous plane of the same flat cool grey-blue plaster everywhere, the same tone and texture as the ceiling just above the lamp, no lighter rectangle, no edge; (2) at the left, the cane sofa beside her (its right part is already drawn, behind her chair) continues to the LEFT to its own left armrest and cushion end, solid and opaque, standing on the floor against the left wall, with its pink throw; nothing half-transparent; (3) the small round ceiling fitting near the top centre becomes a dusty ceiling fan with three blades, a thin sheet of cobweb hanging from the dead lamp's shade to the fan (as in image 2). Keep the plain grey-blue walls with damp stains and peel, the dust, the cobweb sheets in the corners. Nothing else changes. No text."
+  }
+ ]
+}

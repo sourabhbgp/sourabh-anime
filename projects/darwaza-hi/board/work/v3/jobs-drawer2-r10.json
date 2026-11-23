@@ -1,0 +1,15 @@
+{
+ "board": "projects/darwaza-hi/board",
+ "jobs": [
+  {
+   "id": "E3-03c2-hand",
+   "aspect": "1:1",
+   "refs": [
+    "projects/darwaza-hi/board/work/v3/E3/hand-crop.png"
+   ],
+   "out": "projects/darwaza-hi/board/work/v3/E3/hand-crop-fixed.png",
+   "note": "raw",
+   "prompt": "Square image. EDIT image 1 IN PLACE: the same picture, framing, scale and light; every line stays where it is: the forearm, the two gold bangles, the table, the plate with the roti and the katori, the floor, the wall and the sofa leg. Change ONLY the HAND at the end of the forearm (below the bangles, lower middle-left): redraw it as one complete, fully opaque old woman's RIGHT hand, PALM DOWN (we see the back of the hand: knuckles, a few veins, thin wrinkled skin, the same skin tone as the forearm), joined smoothly at the wrist just below the bangles, five fingers: the four fingers together and gently extended, relaxed, slightly curved, reaching down toward the lower left (toward his chair, as if he had started to get up), the fingertips in the air above the floor, not touching anything; the thumb on the near side of the hand (the side toward the viewer), relaxed beside the index finger. Clean crisp ink outline like the forearm, flat cel shading. No transparency, no ghost fingers, no smear: the floor around the hand clean dusty tiles with the gold sun bars as now. Nothing else changes. No text."
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "board": "projects/darwaza-hi/board",
+ "jobs": [
+  {
+   "id": "S3-A3b",
+   "aspect": "9:16",
+   "resume": "01a202d6-34ec-7211-9a46-cb4293b7a104",
+   "refs": [
+    "projects/darwaza-hi/board/frames/S0-hall-doorcorner.png",
+    "projects/darwaza-hi/board/frames/S3-A3a.png"
+   ],
+   "out": "projects/darwaza-hi/board/frames/S3-A3b.png",
+   "note": "v3 S3-A3b fix: night edit of the door-corner plate, door shut, nobody, the box on its exact spot, scrape mark.",
+   "prompt": "Portrait 9:16 vertical frame. EDIT image 1 IN PLACE (the approved door corner): keep its camera, door (SHUT), frame, chime box, wall, key hook, switch plate, shelf edge, tiles and the brown box EXACTLY where they are. Change ONLY: (1) the light to NIGHT as in image 2: the hall dark blue, only a faint lamp glow from the left behind the camera; the strip under the shut door a THIN cold white street-lamp line, the box hiding its left part; (2) a fresh scrape mark on the dusty tiles from the door sill to the box; (3) REMOVE the pair of rubber chappals by the skirting (she is wearing them). NOBODY in the frame: no person, no foot, no hand. No text."
+  },
+  {
+   "id": "S3-03c",
+   "aspect": "9:16",
+   "resume": "01a202d6-34ec-75a2-90a5-6f313bae60b6",
+   "refs": [
+    "projects/darwaza-hi/board/frames/S3-03a.png",
+    "projects/darwaza-hi/board/frames/S3-03b.png",
+    "projects/darwaza-hi/board/frames/S0-mummy-old.png"
+   ],
+   "out": "projects/darwaza-hi/board/frames/S3-03c.png",
+   "note": "v3 S3-03c: edit of S3-03a, phone down, combing, the years fall off.",
+   "prompt": "Portrait 9:16 vertical frame. EDIT image 1 IN PLACE: the same camera, framing, room, light and colours, the same woman with the same face, age, hair and clothes; everything outside the change stays pixel-identical. Image 2 is the frame just before (same head). Image 3 = her sheet. Same camera and room as S3-03a and b (the room, the table and the sweater pixel-identical; in-place edit of her arms, hands and hair, head locked: hand-action method). She has laid the phone face up on the table to the right of her plate (picture right, screen dark), her LEFT hand resting flat beside it; her RIGHT hand draws the small black comb back through the grey hair above her right temple (picture left) toward the bun, the hair it has passed smooth, a few strands on the other side still loose. FACE (the years fall off, 2): a real small smile, both corners up, closed, cheeks lifted, the lower lids pushed up with a light eye crinkle, eyes OPEN and bright on his chair just LEFT of camera (no crescent eyes), brows softly up; a little shy, not a grin. Physics: one comb, held between her thumb and fingers, its teeth IN the hair; one phone, flat on the table. Old Mummy = the same woman as the S0-mother sheet twelve years older (attach S0-mummy-old and, for the face and hair ONLY, frames/H-01a.png): about 60 and truly aged, never made up: forehead lines, crow's feet, soft nasolabial lines, cheeks and jaw a little sagging, thin lips, a few age spots, dull skin, bony veined hands, no makeup, realistic eye size; salt and pepper hair, thin gold oval reading glasses, faded rose-beige cotton saree with a thin maroon border, maroon blouse, dull maroon-brown wool shawl with a cream border, two thin gold bangles on the right wrist, barefoot. No sindoor. No anime marks (no sweat drops, blush lines, sparkles). Eyes dry, no tears, no wet streaks or shine on the cheeks. IMPORTANT OVERRIDE: she is the TRULY OLD woman of the attached S0-mummy-old sheet: deep forehead lines, crow's feet, deep nasolabial lines, sagging cheeks and jaw, a few age spots, thin lips, dull skin, bony veined hands, no makeup look; never smooth or young. Five fingers on every hand. No anime marks. No text."
+  },
+  {
+   "id": "S3-07g",
+   "aspect": "9:16",
+   "resume": "01a202d6-34ec-7ee2-acb7-b51a89842e71",
+   "refs": [
+    "projects/darwaza-hi/board/frames/S3-07f.png"
+   ],
+   "out": "projects/darwaza-hi/board/frames/S3-07g.png",
+   "note": "v3 S3-07g: edit of S3-07f, fingers at rest, the strip orange.",
+   "prompt": "Portrait 9:16 vertical frame. EDIT image 1 IN PLACE: the same camera, framing, room, light and colours, the same woman with the same face, age, hair and clothes; everything outside the change stays pixel-identical. IN-PLACE EDIT of frames/S3-07f.png (attach it; pixel-identical except the regions named): (1) HER RIGHT HAND back to rest: the fingers relaxed and softly curled on the tile where they reached (not pulled back), still. (2) LIGHT, outside only: the strip under the door (still broken by the parcel block) is now deep warm ORANGE (sunset outside), its fan on the glossy tiles and the touch of it on her fingertips orange. The hall itself a shade darker; the warm lamp glow from the left on her shawl, cheek and hand unchanged. Five fingers. No blood. No text."
+  }
+ ]
+}

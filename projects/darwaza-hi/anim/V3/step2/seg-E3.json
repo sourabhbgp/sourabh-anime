@@ -1,0 +1,24 @@
+{
+ "scene": "E3",
+ "shots": [
+  "E3-01",
+  "E3-02",
+  "E3-03"
+ ],
+ "file": "seg-E3.mov",
+ "handle": 2.0,
+ "clock": "reel seconds; frame k of the mov = reel frame first_frame + k",
+ "start": 104.01,
+ "end": 127.31,
+ "handles": 2.0,
+ "scene_start": 106.01,
+ "scene_end": 125.31,
+ "first_frame": 3120,
+ "frames": 699,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "note": "reel clock; frame k of the .mov = reel frame first_frame + k. The first shot is fully on from the start and the last shot to the end: the joins into and out of the scene are made by the joiner exactly as step 1 (build_v3.py)."
+}

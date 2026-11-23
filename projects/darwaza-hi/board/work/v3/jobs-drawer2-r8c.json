@@ -1,0 +1,19 @@
+{
+ "board": "projects/darwaza-hi/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "E3-03c-r8h",
+   "resume": "01a202d7-4d0c-7b12-9be6-96b8b02663f8",
+   "refs": [
+    "projects/darwaza-hi/board/work/v3/E3/E3-03c-r8-n1.png",
+    "projects/darwaza-hi/board/frames/S0-hall-gone-master.png"
+   ],
+   "out": "projects/darwaza-hi/board/work/v3/E3/E3-03c-r8h-raw.png",
+   "note": "raw",
+   "prompt": "Portrait 9:16. EDIT image 1 IN PLACE, the SAME framing and scale: do NOT zoom, do NOT enlarge her or the table; every object stays at its exact pixel position and size. It is a wide picture with an inner rectangle pasted in (her at the table, x 25% to 75%, y 16% to 66%). Keep the inner rectangle EXACTLY, except its bottom-left corner. Change ONLY: (1) at the inner rectangle's bottom-left corner (about x 25% to 45%, y 54% to 66%) there is a small second mustard sweater with a maroon shawl on a chair back: REMOVE it and paint what is behind it: the near edge of the dusty table top, its front apron and the dusty floor; the only sweater-and-shawl chair is the big one at the near left of the frame; (2) the right wall OUTSIDE the rectangle: REMOVE the big window and its curtain there; that wall is plain grey-blue paint with damp stains and a peeled patch near the skirting; the only window is the far one inside the rectangle (image 2: ONE window, near the door end); (3) make every line outside the rectangle continue the rectangle seamlessly: the walls the same grey-blue as inside it, the ceiling, the floor; a thick grey matte dust film on the tiles (few glossy reflections), a dust line along the skirting, thin pale sheets of cobweb in the ceiling corners. Nothing else changes. No text."
+  }
+ ]
+}

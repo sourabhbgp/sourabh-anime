@@ -1,0 +1,84 @@
+{
+ "board": "projects/darwaza-hi/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "E1-02a",
+   "resume": "01a202d7-4d0c-7472-91af-744e0b03b84e",
+   "refs": [
+    "projects/darwaza-hi/board/work/v3/E1/H-01a-table-crop.png",
+    "projects/darwaza-hi/board/frames/H-01a.png",
+    "projects/darwaza-hi/board/frames/S2-05.png"
+   ],
+   "out": "projects/darwaza-hi/board/frames/E1-02a.png",
+   "note": "E1-02a: insert crop of the H-01 camera on the table, night, her phone lit and ringing beside her plate, sweater at left edge.",
+   "prompt": "Full-size portrait 9:16 frame of PANEL 1 of the sequence sheet you just drew, at full detail. Image 1 is a crop of the H-01a picture (image 2) on the table middle: draw THAT crop as the frame, the same camera direction and table, a long-lens insert, never a new angle; the frame is taller than the crop, so above the table edge show the dark hall beyond and her EMPTY chair pushed back (soft, upper middle). NIGHT: the pendant lamp ON above (she left it on), its warm pool on the table; the hall beyond deep blue. On the wood exactly as image 2 left them: the two steel plates laid and EMPTY with katoris, the lidded steel dal pot and lidded round roti box on the crochet mat, the steel glasses, the folded napkin, the medicine strip. Her phone (image 3: worn brown flip cover, open) lying face up beside her plate, the screen LIT with a plain soft glow (no readable text or icons), light spilling at its edges onto the wood, a faint blur of vibration at its edges. At the LEFT edge, large and soft: the mustard hand-knit cable shoulder of the sweater on his chair. Nothing important in the bottom fifth. Physics: one phone, flat on the wood; one of each prop. Never mirror: door hinged on its LEFT, handle right, parcel shelf right of the door. No people. No text anywhere."
+  },
+  {
+   "id": "E1-02b",
+   "resume": "01a202d7-4d0c-7472-91af-744e0b03b84e",
+   "edit_last": 1,
+   "out": "projects/darwaza-hi/board/frames/E1-02b.png",
+   "note": "E1-02b: edit of E1-02a, the phone has crept a finger's width toward the near edge and turned a few degrees.",
+   "prompt": "EDIT the last image IN PLACE, portrait 9:16: the same camera, framing, table, plates, pots, lamp, light and sweater, every line in the same place. Change ONLY the phone: it has crept about a finger's width (about 1.5% of the frame) toward the table's NEAR edge (toward the camera) and turned a few degrees clockwise, a faint shiver blur on its edges, the screen still lit with a plain glow (no text); its glow on the wood moved with it. Nothing else changes. No text."
+  },
+  {
+   "id": "E1-04",
+   "resume": "01a202d7-4d0c-7472-91af-744e0b03b84e",
+   "refs": [
+    "projects/darwaza-hi/board/frames/H-02a.png",
+    "projects/darwaza-hi/board/frames/S0-mummy-hurt.png",
+    "projects/darwaza-hi/board/frames/S0-mummy-old.png",
+    "projects/darwaza-hi/board/frames/S0-hall-gone-low.png"
+   ],
+   "out": "projects/darwaza-hi/board/frames/E1-04.png",
+   "note": "E1-04: in-place edit of H-02a: runner removed, night, lamp on, she small and crumpled at the wall foot left of the door.",
+   "prompt": "Portrait 9:16. IN-PLACE EDIT of image 1 (the H-02a picture): the SAME low camera about 15 cm above the tiles behind HER chair, the same lens and framing, her chair's back leg at the near LEFT exactly where it is, every wall, door, shelf, picture, window and tile line in the same place. REMOVE the running woman entirely; the tiles where she was are clean and glossy (image 4 shows that empty floor; IGNORE its dust, decay and light). NIGHT, the evening of the fall, nothing gone off yet: tiles glossy, the plant green, the curtains as in image 1. The pendant lamp ON (warm light behind and above, a little warm spill on the near tiles), the rest of the long hall deep night blue; the strip under the far door a thin cold-white line. FAR and small at the foot of the wall LEFT of the door: OLD MUMMY lying crumpled on her LEFT side on the tiles, her front toward us, her head toward the door, the maroon-brown shawl a dark shape on the tiles, her RIGHT arm forward on the tiles toward the door's light strip, her knees bent; a small brown cardboard parcel tipped on its side by her knees; the box stack beside the door unchanged. Her figure about 6% of the frame width, readable as a person lying at phone size; no face reading at this size. Old Mummy = the S0-mummy-old sheet (attached), the same woman, about 60 and truly aged, never made up: salt and pepper hair, faded rose-beige cotton saree with a thin maroon border, maroon blouse, dull maroon-brown wool shawl with a cream border, two thin gold bangles on the right wrist, barefoot. Her hair now loose. Never mirror: door hinged on its LEFT, handle right, parcel shelf right of the door. No anime marks. No text anywhere."
+  },
+  {
+   "id": "E3-01a",
+   "resume": "01a202d7-4d0c-7b12-9be6-96b8b02663f8",
+   "refs": [
+    "projects/darwaza-hi/board/work/v3/E3/master-chair-crop.png",
+    "projects/darwaza-hi/board/frames/S0-hall-gone-master.png",
+    "projects/darwaza-hi/board/frames/S1-03a.png",
+    "projects/darwaza-hi/board/frames/S0-mummy-hurt.png"
+   ],
+   "out": "projects/darwaza-hi/board/frames/E3-01a.png",
+   "note": "E3-01a: insert on his chair back, the sweater, her right hand over the top rail on the flat right sleeve (picture left).",
+   "prompt": "Full-size portrait 9:16 frame of PANEL 1 of the sequence sheet you just drew, at full detail. INSERT: a long-lens close crop of the master direction on HIS chair back (image 1 is that crop of the S0-hall-gone-master picture, image 2; image 3 shows how the sweater hangs: shoulders over the top rail, sleeves down the chair back toward us). The faded, dusty mustard hand-knit cable crew-neck sweater fills the frame from the top rail (at about 10% from the top) down the wooden slatted chair back; beyond, soft and dim, the dusty hall in cool blue-grey. The low gold dusk patch lies warm across the sweater. HER RIGHT hand (old, thin, bony, veined, age spots, two thin gold bangles, the maroon elbow-sleeve edge and the shawl's fringe at the top) comes over the top rail from the upper RIGHT and lies on the upper part of the sweater's RIGHT sleeve (picture LEFT), palm down, fingers together, gentle, fingers ON the wool. The sleeve is FLAT under her palm: no arm inside, the knit pressed against the wooden slats. No face. Nothing important in the bottom fifth. Physics: one sweater, five fingers, the hand joined to its forearm which enters from the upper right edge, nothing floats. No text anywhere."
+  },
+  {
+   "id": "E3-01b",
+   "resume": "01a202d7-4d0c-7b12-9be6-96b8b02663f8",
+   "edit_last": 1,
+   "out": "projects/darwaza-hi/board/frames/E3-01b.png",
+   "note": "E3-01b: edit of E3-01a, her palm has run down the flat sleeve to the elbow, a swept clean band behind it.",
+   "prompt": "EDIT the last image IN PLACE, portrait 9:16: the same camera, framing, chair, sweater, light and background, every line in the same place. Change ONLY her hand and arm and the sleeve under it: her palm has run DOWN the sweater's sleeve (picture left) to about the elbow, palm down, fingers together, the sleeve still FLAT under it against the slats; her forearm still enters from the upper right over the top rail, longer now; behind her palm a cleaner swept band of knit where the dust came off. Five fingers, the bangles on this wrist. Nothing else changes. No text."
+  },
+  {
+   "id": "E3-02a",
+   "resume": "01a202d7-4d0c-7b12-9be6-96b8b02663f8",
+   "refs": [
+    "projects/darwaza-hi/board/frames/S0-hall-gone-master.png",
+    "projects/darwaza-hi/board/frames/H-01a.png",
+    "projects/darwaza-hi/board/frames/S1-02a.png",
+    "projects/darwaza-hi/board/frames/S0-mummy-hurt.png",
+    "projects/darwaza-hi/board/frames/S0-mummy-old.png"
+   ],
+   "out": "projects/darwaza-hi/board/frames/E3-02a.png",
+   "note": "E3-02a: close, standing height on the H-01 side: she stands behind the sweater on its chair, hands on its shoulders, laughing softly, happiest since he left.",
+   "prompt": "Full-size portrait 9:16 frame of PANEL 3 of the sequence sheet you just drew, at full detail. CLOSE, standing eye height, on the H-01 side of the table (image 2 shows that side: the sweater on his chair near left, the table, her place across it, the door far upper right). Image 1 = the room's state and light (dust, the dead lamp, gold dusk). Image 3 = the Scene 1 naap: she stood behind him with her hands on his shoulders; now the sweater takes his place. The sweater on his chair is NEAR and LOW: its knit shoulders and crew collar across the bottom of the frame (from about 66% to 90% of the height, the top rail under them), seen from its FRONT (it faces us, like a son sitting facing us). OLD MUMMY stands just BEHIND it, between his chair and the table, facing us, leaning a little over it: her face at about x 50%, y 34%, about 30% of the frame width; both her hands resting on the knit shoulders (her RIGHT hand on the picture-LEFT shoulder, her LEFT hand on the picture-RIGHT one), fingers spread on the wool, the two bangles on her right wrist (picture left). The maroon-brown shawl with the cream border over her shoulders. Behind her, soft: the dusty table with two plates, her empty chair, the dim hall and far upper RIGHT the shut door. The gold dusk patch warm on her face and the sweater, the rest cool. FACE (real small smile, warm, her happiest since he left): brows relaxed and softly up, the lower lids pushed up with a light eye crinkle, eyes OPEN and bright (not crescents), looking DOWN at the sweater's collar as if at his face; both mouth corners up, lips parted mid-word in a soft laugh. The wound and glasses must read. Old Mummy days after the fall = the S0-mummy-hurt sheet (attached; S0-mummy-old for the face only): the same woman, about 60 and truly aged (forehead lines, crow's feet, soft nasolabial lines, thin lips, age spots, dull skin, bony veined hands, realistic eye size), a little thinner and paler than before, lips dry, NO bindi, no makeup; above her RIGHT eyebrow (picture LEFT when she faces us) a dark brown-red DRY scab the size of a large coin, a yellow-green and violet bruise spread from it onto the right upper eyelid and the temple, nothing put on it (no bandage, no ointment shine, no running blood, no gore); hair LOOSE and uncombed, salt and pepper, past her shoulders, a few strands across her face; the thin gold oval glasses on but CROOKED (right temple bent, the frame lower on her right), the RIGHT lens (picture left) cracked in a small spider web from its lower outer corner, the left lens whole; the faded rose-beige cotton saree with the thin maroon border, crumpled; maroon blouse with elbow sleeves; two thin gold bangles on the RIGHT wrist. Eyes dry, no tears, no wet streaks or shine on the cheeks. No anime marks (no sweat drops, blush lines, sparkles). No text anywhere. Physics: one of each prop, fingers ON what they touch, every hand joined to an arm, nothing floats."
+  },
+  {
+   "id": "E3-02b",
+   "resume": "01a202d7-4d0c-7b12-9be6-96b8b02663f8",
+   "edit_last": 1,
+   "out": "projects/darwaza-hi/board/frames/E3-02b.png",
+   "note": "E3-02b: edit of E3-02a, both palms lifted 10 cm off the knit shoulders, mouth closed in the smile.",
+   "prompt": "EDIT the last image IN PLACE, portrait 9:16: the same camera, framing, room, light, sweater, her head, face, hair, glasses, wound and body, every line in the same place. Change ONLY her two forearms and hands and her mouth: both palms LIFTED about 10 cm off the knit shoulders, flat, fingers together, palms facing down, ready to pat; the wool a little raised where her hands left it; her mouth now CLOSED in the same warm smile (corners up), eyes still open on the shoulders. Five fingers on each hand, each hand joined to its forearm, the bangles on her right wrist (picture left). Nothing else changes. Eyes dry, no tears. No text."
+  }
+ ]
+}
