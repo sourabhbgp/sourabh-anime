@@ -1,7 +1,8 @@
 # State
 
-**NOW: reel 11 "Darwaza" (branch `reel/11-darwaza`, project `projects/darwaza-hi/`): full film v1 DONE 2026-11-23,
-sent to his WhatsApp Myself for review. Next: his notes, then cover, caption, trial post (his action).**
+**NOW: reel 11 "Darwaza" (branch `reel/11-darwaza`, project `projects/darwaza-hi/`): film v1 REJECTED by him
+2026-11-24. Restart from scratch: audio first (he listens), then one scene at a time with his approval.
+Read `projects/darwaza-hi/RESTART.md` first.**
 
 ## 2026-11-21 to 23: Darwaza (reel 11), idea to full film v1
 
