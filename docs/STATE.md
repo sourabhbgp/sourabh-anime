@@ -1,8 +1,15 @@
 # State
 
-**NOW: reel 11 "Darwaza" (branch `reel/11-darwaza`, project `projects/darwaza-hi/`): film v1 REJECTED by him
-2026-11-24. Restart from scratch: audio first (he listens), then one scene at a time with his approval.
-Read `projects/darwaza-hi/RESTART.md` first.**
+**NOW: reel 11 "Darwaza" PARKED 2026-11-26 (his call: the new story is long, he wants something faster); he moves
+to another branch. Darwaza handoff: `projects/darwaza-hi/RESTART.md` (from-scratch script in `reviews/scratch/`).**
+
+## 2026-11-24 to 26: Darwaza restart, then parked
+
+- His v1 notes: time passing and loneliness not visible; home too neat and shiny; one camera angle; "looks off".
+- Fable review of v3 (`reviews/director-fable-r2.md`) and a from-scratch Fable director (`reviews/scratch/`):
+  pick "Bahar rakh do, beta" (doorbells train her to stop getting up; he comes home; Ending B he never comes), ~2:27.
+  Not approved; he parked it for a faster format.
+- Lesson: "think from scratch" = brief the premise, audience and his notes only, never the old script to rate.
 
 ## 2026-11-21 to 23: Darwaza (reel 11), idea to full film v1
 

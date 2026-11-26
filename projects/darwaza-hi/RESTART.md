@@ -1,5 +1,16 @@
 # Darwaza: restart (2026-11-24)
 
+**PARKED 2026-11-26 (his call): the from-scratch story is longer (~2:27) and slow to build; he wants something faster
+and moved to another branch.** Where it stands:
+- Fable director round 2 (review of v3): `reviews/director-fable-r2.md` (direction 4/10, time passing 3, loneliness 3.5).
+- Fable director FROM SCRATCH: `reviews/scratch/DIRECTIONS.md` (3 directions) and `reviews/scratch/SCRIPT.md`
+  (picked: Direction 1 "Bahar rakh do, beta", the bell trains her to stop getting up; he comes home in December;
+  Ending B = he never comes). My view: Direction 1 with ending A, courier scene cut to ~12 s; the sweater dropped.
+- Open for him if resumed: Direction 1 yes/no, ending A or B. Then script v4, script gates, full audio, then
+  characters and places (Beta ~28, courier hands/cap, door from outside) before any frame.
+- Fix in the new script: "Koi baat nahi, beta" repeats Mummy Birthday 2; reel six owns the Diwali clock.
+
+
 Sourabh watched film v1 (`out/darwaza-final-v1.mp4`, 2:05) and did not like the complete video. His call: start
 again from scratch, one step at a time. **Audio first: he hears the audio, then one scene at a time.**
 
@@ -10,6 +21,16 @@ again from scratch, one step at a time. **Audio first: he hears the audio, then 
    `audio/V3/darwaza-v3b-mix.wav` and fix it, or re-record from a new script. Do not assume.
 3. Then one scene at a time: plan, frames, his approval, build that scene, he watches it, next scene.
    No autonomous full builds, no QA approving on his behalf.
+
+## His notes on v1 (2026-11-24, first round)
+
+- The video "looks a little off", "does not feel okay".
+- The transitions and how time passes do not come through.
+- "I can't see the loneliness."
+- The home looks still, very neat, tidy and shining (it should show years of a woman alone).
+- Everything is in one camera angle.
+- His order: start with the script. A Fable director reviews script + direction first (rating + suggestions):
+  `reviews/director-fable-r2.md`.
 
 ## Kept unless he says otherwise
 
