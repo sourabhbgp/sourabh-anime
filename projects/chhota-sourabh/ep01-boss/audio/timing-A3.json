@@ -1,0 +1,524 @@
+{
+ "version": "A2",
+ "kid_voice": "bholu",
+ "total": 45.95,
+ "night_cut": 21.9,
+ "grip": 42.95,
+ "trim": {
+  "at": 6.2,
+  "removed_s": 1.41,
+  "from": "A",
+  "note": "no-voice stretch after the boss line: 04 1.40>1.10, 05 1.80>1.40, 06+07 2.30>1.59; everything after moves 1.41 s earlier"
+ },
+ "fade_out": {
+  "start": 47.05,
+  "dur": 1.2
+ },
+ "words_measured": "align.py on each dry clip (Whisper word boundaries snapped to the voice's own onsets and pauses)",
+ "music": [
+  {
+   "track": "Hand Trolley (Kevin MacLeod)",
+   "in": 2.38,
+   "out": 21.9
+  },
+  {
+   "track": "Reunited (Kevin MacLeod)",
+   "in": 42.6,
+   "out": 48.25
+  }
+ ],
+ "beats": [
+  {
+   "id": "01-papa",
+   "speaker": "PAPA",
+   "start": 0.08,
+   "end": 1.96,
+   "src": "fix/day-open-1/media/voice/01-papa.wav",
+   "words": [
+    {
+     "w": "\u092c\u0947\u091f\u093e,",
+     "s": 0.14,
+     "e": 0.55
+    },
+    {
+     "w": "\u0918\u0930",
+     "s": 0.84,
+     "e": 1.07
+    },
+    {
+     "w": "\u0915\u093e",
+     "s": 1.07,
+     "e": 1.21
+    },
+    {
+     "w": "\u0927\u094d\u092f\u093e\u0928",
+     "s": 1.21,
+     "e": 1.5
+    },
+    {
+     "w": "\u0930\u0916\u0928\u093e\u0964",
+     "s": 1.5,
+     "e": 1.8
+    }
+   ]
+  },
+  {
+   "id": "02-boss",
+   "speaker": "KID",
+   "start": 2.7,
+   "end": 5.95,
+   "src": "A/media/voice/02-boss.wav",
+   "words": [
+    {
+     "w": "\u092e\u092e\u094d\u092e\u0940,",
+     "s": 2.75,
+     "e": 3.22
+    },
+    {
+     "w": "\u0906\u091c",
+     "s": 3.49,
+     "e": 3.74
+    },
+    {
+     "w": "\u0938\u0947",
+     "s": 3.79,
+     "e": 4.07
+    },
+    {
+     "w": "\u0907\u0938",
+     "s": 4.15,
+     "e": 4.38
+    },
+    {
+     "w": "\u0918\u0930",
+     "s": 4.38,
+     "e": 4.59
+    },
+    {
+     "w": "\u0915\u093e",
+     "s": 4.65,
+     "e": 4.84
+    },
+    {
+     "w": "\u092c\u0949\u0938",
+     "s": 4.84,
+     "e": 5.22
+    },
+    {
+     "w": "\u092e\u0948\u0902",
+     "s": 5.22,
+     "e": 5.66
+    },
+    {
+     "w": "\u0939\u0942\u0901!",
+     "s": 5.66,
+     "e": 5.81
+    }
+   ]
+  },
+  {
+   "id": "03-phone",
+   "speaker": "KID",
+   "start": 10.29,
+   "end": 14.6,
+   "src": "A/media/voice/03-phone.wav",
+   "words": [
+    {
+     "w": "\u092e\u092e\u094d\u092e\u0940,",
+     "s": 10.35,
+     "e": 10.84
+    },
+    {
+     "w": "\u091c\u094d\u092f\u093e\u0926\u093e",
+     "s": 11.13,
+     "e": 11.61
+    },
+    {
+     "w": "\u092b\u094b\u0928",
+     "s": 11.75,
+     "e": 11.92
+    },
+    {
+     "w": "\u0928\u0939\u0940\u0902",
+     "s": 11.92,
+     "e": 12.31
+    },
+    {
+     "w": "\u0926\u0947\u0916\u0928\u093e\u0964",
+     "s": 12.31,
+     "e": 12.75
+    },
+    {
+     "w": "\u0906\u0901\u0916\u0947\u0902",
+     "s": 13.05,
+     "e": 13.42
+    },
+    {
+     "w": "\u0916\u0930\u093e\u092c",
+     "s": 13.47,
+     "e": 13.84
+    },
+    {
+     "w": "\u0939\u094b",
+     "s": 13.84,
+     "e": 14.01
+    },
+    {
+     "w": "\u091c\u093e\u090f\u0901\u0917\u0940\u0964",
+     "s": 14.01,
+     "e": 14.45
+    }
+   ]
+  },
+  {
+   "id": "04-biscuit",
+   "speaker": "KID",
+   "start": 17.95,
+   "end": 20.2,
+   "src": "A/media/voice/04-biscuit.wav",
+   "words": [
+    {
+     "w": "\u092a\u0939\u0932\u0947",
+     "s": 18.0,
+     "e": 18.38
+    },
+    {
+     "w": "\u0916\u093e\u0928\u093e,",
+     "s": 18.47,
+     "e": 19.03
+    },
+    {
+     "w": "\u092b\u093f\u0930",
+     "s": 19.29,
+     "e": 19.54
+    },
+    {
+     "w": "\u092c\u093f\u0938\u094d\u0915\u0941\u091f!",
+     "s": 19.54,
+     "e": 20.05
+    }
+   ]
+  },
+  {
+   "id": "05-mummy",
+   "speaker": "KID",
+   "start": 26.5,
+   "end": 27.78,
+   "src": "A/media/voice/05-mummy.wav",
+   "words": [
+    {
+     "w": "\u092e\u092e\u094d\u092e\u0940...",
+     "s": 26.55,
+     "e": 27.59
+    }
+   ]
+  },
+  {
+   "id": "06-kyahua",
+   "speaker": "MUMMY",
+   "start": 28.88,
+   "end": 30.42,
+   "src": "A/media/voice/06-kyahua.wav",
+   "words": [
+    {
+     "w": "\u0915\u094d\u092f\u093e",
+     "s": 28.94,
+     "e": 29.31
+    },
+    {
+     "w": "\u0939\u0941\u0906",
+     "s": 29.31,
+     "e": 29.61
+    },
+    {
+     "w": "\u092c\u0949\u0938?",
+     "s": 29.61,
+     "e": 30.26
+    }
+   ]
+  },
+  {
+   "id": "07-bathroom",
+   "speaker": "KID",
+   "start": 30.77,
+   "end": 34.0,
+   "src": "A/media/voice/07-bathroom.wav",
+   "words": [
+    {
+     "w": "Bathroom",
+     "s": 30.82,
+     "e": 31.5
+    },
+    {
+     "w": "\u091c\u093e\u0928\u093e",
+     "s": 31.5,
+     "e": 31.96
+    },
+    {
+     "w": "\u0939\u0948...",
+     "s": 31.96,
+     "e": 32.38
+    },
+    {
+     "w": "\u0938\u093e\u0925",
+     "s": 32.7,
+     "e": 33.08
+    },
+    {
+     "w": "\u091a\u0932\u094b",
+     "s": 33.19,
+     "e": 33.59
+    },
+    {
+     "w": "\u0928\u093e\u0964",
+     "s": 33.59,
+     "e": 33.83
+    }
+   ]
+  },
+  {
+   "id": "08-lekin",
+   "speaker": "MUMMY",
+   "start": 34.5,
+   "end": 37.66,
+   "src": "B/media/voice/08-lekin.wav",
+   "words": [
+    {
+     "w": "\u0932\u0947\u0915\u093f\u0928",
+     "s": 34.56,
+     "e": 35.18
+    },
+    {
+     "w": "\u0907\u0938",
+     "s": 35.42,
+     "e": 35.63
+    },
+    {
+     "w": "\u0918\u0930",
+     "s": 35.63,
+     "e": 35.89
+    },
+    {
+     "w": "\u0915\u0947",
+     "s": 35.89,
+     "e": 36.12
+    },
+    {
+     "w": "\u092c\u0949\u0938",
+     "s": 36.12,
+     "e": 36.42
+    },
+    {
+     "w": "\u0924\u094b",
+     "s": 36.48,
+     "e": 36.61
+    },
+    {
+     "w": "\u0906\u092a",
+     "s": 36.74,
+     "e": 36.98
+    },
+    {
+     "w": "\u0939\u094b",
+     "s": 36.98,
+     "e": 37.25
+    },
+    {
+     "w": "\u0928\u093e?",
+     "s": 37.25,
+     "e": 37.52
+    }
+   ]
+  },
+  {
+   "id": "09-raat",
+   "speaker": "KID",
+   "start": 39.76,
+   "end": 42.35,
+   "src": "A/media/voice/09-raat.wav",
+   "words": [
+    {
+     "w": "\u0930\u093e\u0924",
+     "s": 39.81,
+     "e": 40.29
+    },
+    {
+     "w": "\u092e\u0947\u0902",
+     "s": 40.47,
+     "e": 40.74
+    },
+    {
+     "w": "\u0906\u092a",
+     "s": 40.97,
+     "e": 41.24
+    },
+    {
+     "w": "\u092c\u0949\u0938",
+     "s": 41.46,
+     "e": 41.87
+    },
+    {
+     "w": "\u0939\u094b\u0964",
+     "s": 41.87,
+     "e": 42.17
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "01",
+   "start": 0.0,
+   "end": 1.8,
+   "what": "front door, Papa's hand on his head: Papa's line"
+  },
+  {
+   "id": "02",
+   "start": 1.8,
+   "end": 2.4,
+   "what": "chair edge insert: little feet dangle (hard cut, comic beat)"
+  },
+  {
+   "id": "03",
+   "start": 2.4,
+   "end": 6.2,
+   "what": "low angle, sunglasses, chest out: boss line"
+  },
+  {
+   "id": "04",
+   "start": 6.2,
+   "end": 7.3,
+   "what": "reverse: Mummy stops, raises an eyebrow"
+  },
+  {
+   "id": "05",
+   "start": 7.3,
+   "end": 8.7,
+   "what": "child-height wide: he slides off the chair, hands on hips (chair slide)"
+  },
+  {
+   "id": "06",
+   "start": 8.7,
+   "end": 10.29,
+   "what": "over his shoulder: Mummy on the sofa with her phone (07 finger insert deleted, its time is here)"
+  },
+  {
+   "id": "08",
+   "start": 10.29,
+   "end": 14.9,
+   "what": "two-shot: phone line (his finger rises inside this shot)"
+  },
+  {
+   "id": "09",
+   "start": 14.9,
+   "end": 17.8,
+   "what": "one table plate: she lays the phone face-down, then her hand travels to the biscuits (09 and 10 merged)"
+  },
+  {
+   "id": "11",
+   "start": 17.8,
+   "end": 20.4,
+   "what": "side medium: biscuit line"
+  },
+  {
+   "id": "12",
+   "start": 20.4,
+   "end": 21.9,
+   "what": "Mummy close-up: suppressed smile (hold)"
+  },
+  {
+   "id": "13",
+   "start": 21.9,
+   "end": 23.9,
+   "what": "NIGHT, hard cut: locked wide corridor, warm room light, dark corridor; music gone"
+  },
+  {
+   "id": "14",
+   "start": 23.9,
+   "end": 26.1,
+   "what": "floor level: little feet, a tentative step, stop, retreat (cloth only, no footsteps)"
+  },
+  {
+   "id": "15",
+   "start": 26.1,
+   "end": 28.28,
+   "what": "rear three-quarter, leaning out of the doorway: 'Mummy...'"
+  },
+  {
+   "id": "16",
+   "start": 28.28,
+   "end": 30.41,
+   "what": "wide: Mummy enters frame from the right: 'Kya hua boss?'"
+  },
+  {
+   "id": "16b",
+   "start": 30.41,
+   "end": 34.3,
+   "what": "closer on him at the door jamb: 'Bathroom jaana hai... saath chalo na'"
+  },
+  {
+   "id": "17",
+   "start": 34.3,
+   "end": 37.76,
+   "what": "side two-shot, she bends: her line"
+  },
+  {
+   "id": "18",
+   "start": 37.76,
+   "end": 42.95,
+   "what": "MCU: 2 s pause, he looks away: his line; she smiles"
+  },
+  {
+   "id": "19",
+   "start": 42.95,
+   "end": 45.95,
+   "what": "hands only: his tiny hand curls round two of her fingers, they walk; hold, fade"
+  }
+ ],
+ "sfx": [
+  {
+   "t": 2.38,
+   "sound": "glint (sunglasses, ours)",
+   "gain_db": -14
+  },
+  {
+   "t": 7.75,
+   "sound": "chair slide (Freesound 232932)",
+   "gain_db": 0
+  },
+  {
+   "t": 15.45,
+   "sound": "phone set down on the table (Freesound 552615)",
+   "gain_db": 0
+  },
+  {
+   "t": 16.85,
+   "sound": "fingertip tick on the steel plate rim (ours)",
+   "gain_db": 0
+  },
+  {
+   "t": 24.4,
+   "sound": "cloth rustle: tentative step (Freesound 481075)",
+   "gain_db": 0
+  },
+  {
+   "t": 25.35,
+   "sound": "cloth rustle: retreat (Freesound 481075)",
+   "gain_db": 0
+  },
+  {
+   "t": 28.28,
+   "sound": "cloth rustle: Mummy comes to the doorway (Freesound 481075)",
+   "gain_db": 0
+  }
+ ],
+ "master": {
+  "lufs": -14.1,
+  "true_peak": -2.0
+ },
+ "end_trim": {
+  "from": 48.25,
+  "to": 45.95,
+  "note": "Sourabh 2026-11-27: end felt stretched; shot 19 5.3 s > 3.0 s; mix faded out over the last 1.4 s with the picture"
+ }
+}

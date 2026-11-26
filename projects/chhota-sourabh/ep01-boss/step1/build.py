@@ -10,10 +10,10 @@ from PIL import Image
 HERE = Path(__file__).parent
 EP = HERE.parent
 FPS, W, H = 30, 1080, 1920
-T = json.load(open(EP / "audio/timing-A2.json"))
+T = json.load(open(EP / "audio/timing-A3.json"))
 SHOTS = T["shots"]
 TOTAL = T["total"]
-AUDIO = EP / "audio/A2-bholu.wav"
+AUDIO = EP / "audio/A3-bholu.wav"
 FADE_END = 1.2
 SFX = {s["sound"].split(" (")[0]: s["t"] for s in T["sfx"]}
 
@@ -78,7 +78,7 @@ def render(s, t):
 
 
 def main():
-    name = sys.argv[1] if len(sys.argv) > 1 else "step1-v3"
+    name = sys.argv[1] if len(sys.argv) > 1 else "step1-v4"
     out = HERE / "out"
     out.mkdir(exist_ok=True)
     n = round(TOTAL * FPS)
