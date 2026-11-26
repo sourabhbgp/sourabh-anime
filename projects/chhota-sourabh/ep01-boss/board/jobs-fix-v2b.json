@@ -1,0 +1,33 @@
+{
+ "defaults": {
+  "aspect": "9:16",
+  "board": "projects/chhota-sourabh/ep01-boss/board"
+ },
+ "jobs": [
+  {
+   "id": "S1-12b",
+   "out": "/private/tmp/claude-501/-Users-sourabh-Desktop-sourabh-anime/e2af7fb1-c92f-4854-af61-7048b875f94b/scratchpad/v2/new/S1-12b.png",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-12.png"
+   ],
+   "prompt": "Edit image 1, vertical 9:16, same anime style. No text. Keep EVERYTHING identical: head position, head size and outline, hair and loose strands, claw clutcher, sindoor, bindi, ears, mangalsutra, stole, nightie, sofa, painting, window, light and framing. Change ONLY her face features into a HELD-IN LAUGH, a laugh about to burst out that she is holding back in front of her very serious little boy: lips pressed TIGHT together and rolled in a little, the closed mouth pulled wide and wobbly with both corners up, BOTH cheeks clearly PUFFED OUT round with held air, eyes half squeezed with laughter but still OPEN (iris visible, lower lids pushed up), brows lifted a little and relaxed: happy, NOT worried, NOT sad, NOT pained; a touch of blush. She stays about 30: smooth young skin, no extra wrinkles, no crow's feet lines. Her shoulders lifted a touch with the held laugh. Eyes dry, no tears."
+  },
+  {
+   "id": "S1-12c",
+   "out": "/private/tmp/claude-501/-Users-sourabh-Desktop-sourabh-anime/e2af7fb1-c92f-4854-af61-7048b875f94b/scratchpad/v2/new/S1-12c.png",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-12.png"
+   ],
+   "prompt": "Edit image 1, vertical 9:16, same anime style. No text. Keep EVERYTHING identical: head position, head size and outline, hair and loose strands, claw clutcher, sindoor, bindi, ears, mangalsutra, stole, nightie, sofa, painting, window, light and framing. Change ONLY her face features into a HELD-IN LAUGH, a laugh about to burst out that she is holding back in front of her very serious little boy: lips pressed TIGHT together and rolled in a little, the closed mouth pulled wide and wobbly with both corners up, BOTH cheeks clearly PUFFED OUT round with held air, eyes half squeezed with laughter but still OPEN (iris visible, lower lids pushed up), brows lifted a little and relaxed: happy, NOT worried, NOT sad, NOT pained; a touch of blush. She stays about 30: smooth young skin, no extra wrinkles, no crow's feet lines. Her shoulders lifted a touch with the held laugh. Eyes dry, no tears."
+  },
+  {
+   "id": "S1-16b",
+   "out": "/private/tmp/claude-501/-Users-sourabh-Desktop-sourabh-anime/e2af7fb1-c92f-4854-af61-7048b875f94b/scratchpad/v2/new/S1-16b.png",
+   "refs": [
+    "/private/tmp/claude-501/-Users-sourabh-Desktop-sourabh-anime/e2af7fb1-c92f-4854-af61-7048b875f94b/scratchpad/v2/S1-16-crop.png",
+    "projects/chhota-sourabh/ep01-boss/board/frames/S0-boy.png"
+   ],
+   "prompt": "Final colour storyboard frame, vertical 9:16, EXACTLY the same anime style as image 1 (clean ink outlines, flat cel colour with one or two shade tones). Absolutely NO text anywhere. Image 1 is a crop of the approved wide shot: the same moment, the same boy, the same door, the same night light, seen CLOSER. The boy is Chhota Sourabh, about 4, exactly as image 2 (character sheet): big messy spiky black hair, round soft cheeks, warm brown skin, navy t-shirt with yellow-gold collar and cuffs. EYES: his RIGHT eye is GOLD-yellow, his LEFT eye is dark BROWN; the GOLD eye is on the LEFT side of the picture. No sunglasses. CLOSE SHOT at his eye height from the dark corridor: his head and shoulders, his face about 40 percent of the frame width, beside the vertical free edge of the half-open wooden bedroom door, which runs top to bottom at picture-right of his face; his two small hands curled around that door edge (five fingers each, fingertips over the edge). The warm lamp-lit bedroom softly blurred behind him at picture-left (bed, bedside lamp, as in image 1). He looks UP to picture-right, at Mummy who is off frame: worried and small, brows up and pulled together, big shining eyes (dry, no tears), lower lip pushed out a little, mouth slightly open as if saying 'saath chalo na', shoulders drawn in, head tucked a little toward the door edge. Light exactly as image 1: warm yellow lamp light from the room behind on his hair and cheek, cool blue corridor light on the front of his face. Cosy and quiet, NOT horror."
+  }
+ ]
+}

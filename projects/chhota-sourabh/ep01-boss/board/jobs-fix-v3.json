@@ -1,0 +1,34 @@
+{
+ "defaults": {
+  "aspect": "9:16",
+  "board": "projects/chhota-sourabh/ep01-boss/board"
+ },
+ "jobs": [
+  {
+   "id": "S1-08",
+   "out": "/private/tmp/claude-501/-Users-sourabh-Desktop-sourabh-anime/e2af7fb1-c92f-4854-af61-7048b875f94b/scratchpad/v3/new/S1-08.png",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-08.png",
+    "/private/tmp/claude-501/-Users-sourabh-Desktop-sourabh-anime/e2af7fb1-c92f-4854-af61-7048b875f94b/scratchpad/v3/biscuits-ref.png"
+   ],
+   "prompt": "Edit image 1, vertical 9:16, same anime style. No text. Change ONLY the biscuits on the round steel plate on the side table: they become the same FLAT ROUND golden crackers as image 2: thin flat discs with a scalloped edge and a pattern of small dotted holes on top, three or four of them lying flat and overlapping on the plate. Same plate, same size, same position, same light. Do NOT change anything else: the people, faces, hands, table, glass, phone, plant, room and framing stay exactly identical."
+  },
+  {
+   "id": "S1-11",
+   "out": "/private/tmp/claude-501/-Users-sourabh-Desktop-sourabh-anime/e2af7fb1-c92f-4854-af61-7048b875f94b/scratchpad/v3/new/S1-11.png",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-11.png",
+    "/private/tmp/claude-501/-Users-sourabh-Desktop-sourabh-anime/e2af7fb1-c92f-4854-af61-7048b875f94b/scratchpad/v3/biscuits-ref.png"
+   ],
+   "prompt": "Edit image 1, vertical 9:16, same anime style. No text. Change ONLY the biscuits on the round steel plate on the side table: they become the same FLAT ROUND golden crackers as image 2: thin flat discs with a scalloped edge and a pattern of small dotted holes on top, three or four of them lying flat and overlapping on the plate. Same plate, same size, same position, same light. Do NOT change anything else: the people, faces, hands, table, glass, phone, plant, room and framing stay exactly identical."
+  },
+  {
+   "id": "S1-12",
+   "out": "/private/tmp/claude-501/-Users-sourabh-Desktop-sourabh-anime/e2af7fb1-c92f-4854-af61-7048b875f94b/scratchpad/v3/new/S1-12.png",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-12.png"
+   ],
+   "prompt": "Edit image 1, vertical 9:16, same anime style. No text. Keep EVERYTHING identical: head, hair, clutcher, sindoor, bindi, the pressed wobbly closed mouth, the puffed cheeks, the blush, stole, nightie, background, light, framing. Change ONLY her two eyes and the skin right around them: she is still holding in a laugh, but BOTH eyes are clearly OPEN: half squeezed with laughter, the lower lids pushed up a little, yet the dark iris and a bright white highlight are clearly visible in each eye. Remove the crow's-feet lines and creases at the outer corners of both eyes and under the eyes: smooth young skin, she is about 30. Eyes dry, no tears."
+  }
+ ]
+}

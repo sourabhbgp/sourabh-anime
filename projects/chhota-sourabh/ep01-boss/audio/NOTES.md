@@ -10,6 +10,30 @@
 - Scripts: `../script-hi.txt`, `../script-roman.txt` (his lines unchanged; moods, paces, HOLDs).
   `take-script.txt` = the script plus a throwaway Mummy guard line at the end (cut off).
 
+## A2 (2026-11-27, AUDIO-FIX-BRIEF.md): trimmed, words measured
+- `A2-bholu.wav` / `.mp3`, `timing-A2.json`, `stems/A2/`. 48.25 s (A was 49.66), -14.1 LUFS, true peak -2.0 dBTP.
+  Rebuild: `tools/build.py A2`, then `tools/qa.py A2`.
+- **The trim: 1.41 s out of the no-voice stretch after the boss line, from 6.2 s** (04 1.40>1.10, 05 1.80>1.40,
+  06 plus the deleted 07 2.30>1.59). Done in the timeline: every event after 6.2 s is 1.41 s earlier; each line is
+  sample-identical to A (checked against `stems/A/voice.wav`). Same takes, same levels.
+- Why 1.41 and not 1.50: Hand Trolley plays straight through (no music edit), so the trim sets where it stops at the
+  night cut. 1.41 puts the stop (19.98 s into the track) in the rest between notes (19.93 to 20.04), just before the
+  note at 20.05: nothing is chopped mid-note. `build.py` asserts it. Beds are built on the new timeline (no edit, no
+  click: the only sharp spot in any stem is the designed hard cut to night, same as A). Chair slide 7.75, inside 05.
+- **Words re-measured** on each dry clip (`tools/align.py`: Whisper word timestamps, snapped to the voice's own
+  onsets and pauses). On A's timeline it reproduces QA's measured line edges within 0.03 s (0.07 s at two line ends).
+  Example: "Pehle" now 18.00 (= A's measured 19.42 minus 1.41). A's json words stay as they were; use A2's.
+- Shot list: 02 = 0.60 s (01 cut at 1.80, Papa's line ends 1.78; 03 still at 2.40); 07 deleted, time to 06; 09 and
+  10 merged into "09" (2.9 s: phone down at 15.45, then the reach); 16 split at 30.41 (her last word ends 30.26, his
+  first starts 30.82) into 16 (wide, her line) and 16b (closer on him, his line); `fade_out` 1.2 s from 47.05 for
+  the picture. The audio's own end fade stays 2.5 s, as in A.
+- Plate slide replaced by a soft fingertip tick on the steel rim at 16.85 (ours, synthesized, like the glint; about
+  3 dB over the music in its first 60 ms). The scooter in the stretch is 4.4 s instead of 5 s so it ends before the
+  phone line.
+- qa.py: every cue in a gap; speech 17.5 to 21.1 dB over music, 27 to 33 dB over beds. Whisper on the phone-sim mix
+  as A, except "Mummy..." 0.75 (heard as "ममी", one m; same voice samples and same bed level as A, so it is Whisper's
+  spelling). Not heard by a human yet.
+
 ## What I did
 1. One Text to Dialogue take of the whole episode per version (`A/take1.mp3`, `B/take1.mp3`), split with `split_take.py`.
 2. Fixes inside their scene, never the whole take:
