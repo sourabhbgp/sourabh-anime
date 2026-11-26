@@ -1,0 +1,17 @@
+{
+ "defaults": {
+  "aspect": "9:16",
+  "board": "projects/chhota-sourabh/ep01-boss/board"
+ },
+ "jobs": [
+  {
+   "id": "S1-10",
+   "out": "projects/chhota-sourabh/ep01-boss/board/frames/S1-10.png",
+   "note": "fix: reaching arm attached to her (body moved right, out of frame)",
+   "prompt": "Edit image 1, vertical 9:16, same anime style. Keep the table, plant, biscuit plate, black phone, glass, the reaching RIGHT arm and hand with the gold bangle and the light IDENTICAL. No text. Change ONLY the blurred background at the top: remove the seated figure (her lap in the blue nightie, the stole and the resting hand with the bangle) from the upper left; there is now only the mustard sofa arm, the sofa seat and the cushions, soft and out of focus. She sits just out of frame to the RIGHT, so her reaching arm comes from her shoulder beyond the right edge of the frame.",
+   "refs": [
+    "/private/tmp/claude-501/-Users-sourabh-Desktop-sourabh-anime/53ab2d69-ef7e-4098-bad2-8b7852db052f/scratchpad/r3/S1-10-v3.png"
+   ]
+  }
+ ]
+}

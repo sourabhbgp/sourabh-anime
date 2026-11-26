@@ -1,0 +1,24 @@
+{
+ "defaults": {
+  "aspect": "9:16",
+  "board": "projects/chhota-sourabh/ep01-boss/board"
+ },
+ "jobs": [
+  {
+   "id": "S1-10",
+   "out": "projects/chhota-sourabh/ep01-boss/board/frames/S1-10.png",
+   "resume": "01a21968-93b9-7b83-81d6-d7ad0c156993",
+   "edit_last": 1,
+   "note": "fix: reaching arm attached to her (body moved right, out of frame)",
+   "prompt": "Edit the last image. Keep the table, plant, biscuit plate, black phone, glass, the reaching RIGHT arm and hand with the gold bangle and the light IDENTICAL. No text. Change ONLY the blurred background at the top: remove the seated figure (her lap in the blue nightie, the stole and the resting hand with the bangle) from the upper left; there is now only the mustard sofa arm, the sofa seat and the cushions, soft and out of focus. She sits just out of frame to the RIGHT, so her reaching arm comes from her shoulder beyond the right edge of the frame."
+  },
+  {
+   "id": "S1-07",
+   "out": "projects/chhota-sourabh/ep01-boss/board/frames/S1-07.png",
+   "resume": "01a2195d-1b3d-75f0-b5ec-2127adbdd755",
+   "edit_last": 1,
+   "note": "fix: thumb clearly visible so the raised finger reads as the index",
+   "prompt": "Edit the last image. Keep the background, sleeve, arm, light and the hand size IDENTICAL; we still see the BACK of his small chubby right hand. No text. Change ONLY the hand shape so the raised finger clearly reads as the INDEX finger: rotate the hand a little so the thumb side turns slightly toward the camera; the small thumb is clearly visible on the LEFT edge of the hand, bent and pressed against the curled middle finger, right next to the base of the raised index finger; the index finger points up from the LEFT side of the knuckle row (next to the thumb), not from the middle; the middle, ring and little fingers curled, their knuckles showing to the right. Exactly five fingers. A cute 'listen to me' teacher finger, never a rude gesture."
+  }
+ ]
+}

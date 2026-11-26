@@ -1,0 +1,34 @@
+{
+ "defaults": {
+  "aspect": "9:16",
+  "board": "projects/chhota-sourabh/ep01-boss/board"
+ },
+ "jobs": [
+  {
+   "id": "S1-04",
+   "out": "projects/chhota-sourabh/ep01-boss/board/frames/S1-04.png",
+   "resume": "01a2195d-1b3d-7c42-9f51-7739a94e5979",
+   "edit_last": 1,
+   "note": "fix: one eyebrow clearly raised",
+   "prompt": "Edit the last image. Keep EVERYTHING identical (room, sofa, side table, her pose, phone, clothes, light, framing, style). Change ONLY her eyebrows and mouth: her LEFT eyebrow (picture-right) arched HIGH up in a clear, strong raise, her RIGHT eyebrow (picture-left) stays low and level, giving a skeptical 'oh really?' look; eyes open looking at the camera; lips closed with one small amused curve. Amused, never angry. No text."
+  },
+  {
+   "id": "S1-05",
+   "out": "projects/chhota-sourabh/ep01-boss/board/frames/S1-05.png",
+   "resume": "01a2195d-1b3d-7e62-871c-e79ad326f9f6",
+   "edit_last": 1,
+   "note": "fix: he stands right at the chair front (just slid off)",
+   "prompt": "Edit the last image. Keep the room, chair, camera, light and his pose, face, outfit and sunglasses-on-head IDENTICAL. Change ONLY his position: move him back so he stands on the floor RIGHT in front of the big carved chair, his heels just in front of the chair's front legs, the chair seat cushion just above his shoulder height behind him, so it reads that he has just slid off the seat. He stays the same size relative to the chair as a 4 year old would be (the seat is at his chest height). Hands on hips, feet apart, proud closed-mouth smile. No text."
+  },
+  {
+   "id": "S1-14",
+   "out": "projects/chhota-sourabh/ep01-boss/board/frames/S1-14.png",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S0-corridor.png",
+    "brand/characters/chhota-sourabh/turnaround.png"
+   ],
+   "note": "redraw: front view of the hesitant step, clear anatomy",
+   "prompt": "Final colour storyboard frame, vertical 9:16, EXACTLY the same anime style as the attached pictures: clean ink outlines, flat cel colour with one or two shade tones, soft painted background in the same style. Absolutely NO text, letters, numbers, subtitles, logos or watermark anywhere in the picture. FLOOR-LEVEL CLOSE-UP, camera lying on the dark corridor floor just outside the bedroom doorway, looking straight at the doorway and the boy, FRONT VIEW. We see a 4 year old boy's two small bare brown feet and shins from the FRONT, up to just below the black shorts hem at the top of the frame; both feet point toward the camera, toes toward us. His LEFT foot (picture-right) stands flat on the warm lamp-lit floor tile just inside the doorway. His RIGHT foot (picture-left) is half a step forward, hovering a few centimetres above the cold blue corridor tile, only the heel about to touch, toes curled up hesitantly. The door frame and threshold strip run across the frame between the feet: warm yellow light behind and under his left foot, cool blue darkness on the near corridor tiles in front. Behind his legs, the warm bedroom softly out of focus. Both legs clearly seen from the front, knees forward, no twisting. Exactly five toes on each foot, big toe on the inside of each foot. No face. NIGHT: the corridor is cool blue-grey darkness, the open bedroom doorway spills warm yellow lamp light; cosy and quiet, NOT horror."
+  }
+ ]
+}

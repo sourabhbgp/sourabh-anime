@@ -1,0 +1,32 @@
+{
+ "defaults": {
+  "aspect": "9:16",
+  "board": "projects/chhota-sourabh/ep01-boss/board"
+ },
+ "jobs": [
+  {
+   "id": "S1-19",
+   "out": "projects/chhota-sourabh/ep01-boss/board/frames/S1-19.png",
+   "resume": "01a2195f-0151-7311-8fef-ad87d16157ae",
+   "edit_last": 1,
+   "note": "fix: short tee sleeve, bare forearm; his hand a little smaller",
+   "prompt": "Edit the last image. Keep EVERYTHING else pixel-identical: camera, framing, background, light, colours, style. No text. Change ONLY the boy's arm and hand. 1) His sleeve: the long yellow cuff at the bottom must become the SHORT navy t-shirt sleeve of a 4 year old with a mustard-yellow cuff, sitting at his UPPER arm near the bottom-left corner of the frame; below it his bare forearm, warm brown skin, no sleeve on the forearm. 2) Make his hand a little smaller next to hers (about 15 percent smaller), chubby small child fingers, still curled around exactly two of her fingers (index and middle), his thumb on top, four small fingers wrapping them. Her hand, bangle, sleeve, stole and the background stay exactly the same. Exactly five fingers on each hand."
+  },
+  {
+   "id": "S1-10",
+   "out": "projects/chhota-sourabh/ep01-boss/board/frames/S1-10.png",
+   "resume": "01a2195d-f7db-7c51-a383-f63eacca69a4",
+   "edit_last": 1,
+   "note": "fix: phone is the same black phone as S1-09/S1-11",
+   "prompt": "Edit the last image. Keep EVERYTHING else pixel-identical: camera, framing, background, light, colours, style. No text. Change ONLY the phone's colour: the navy-blue phone lying face-down on the table becomes a MATTE BLACK phone (black back, dark grey camera bump with two lenses and a small flash), same size, same position, same angle, still face-down. Her hand, the biscuits, the plate, the glass, the plant and the table stay exactly the same."
+  },
+  {
+   "id": "S1-07",
+   "out": "projects/chhota-sourabh/ep01-boss/board/frames/S1-07.png",
+   "resume": "01a2195d-1b3d-75f0-b5ec-2127adbdd755",
+   "edit_last": 1,
+   "note": "fix: a small 4 year old's hand (shorter, chubbier fingers)",
+   "prompt": "Edit the last image. Keep EVERYTHING else pixel-identical: camera, framing, background, light, colours, style. No text. Change ONLY the raised hand and forearm: make it a SMALL 4 YEAR OLD's hand: noticeably smaller and rounder, short chubby fingers, soft dimpled knuckles, a short pudgy index finger pointing straight up (not long), the other three fingers curled into the palm and the small thumb folded over them, a short chubby forearm. Exactly five fingers. The navy sleeve with the yellow cuff at the bottom-left edge and the blurred living room behind stay exactly the same."
+  }
+ ]
+}

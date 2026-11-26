@@ -24,32 +24,12 @@
   },
   {
    "id": "MUM",
-   "scene": "Mummy options",
-   "action": "Mummy at about 30, same family face as the Thoda Waqt mother, in the boy's style. Approve one (or say which mix).",
+   "scene": "Mummy (approved)",
+   "action": "MM-3 approved 2026-11-26.",
    "panels": [
-    {
-     "img": "frames/MM-1.png",
-     "note": "1: pink cotton saree, braid (the Thoda Waqt mother, younger)"
-    },
-    {
-     "img": "frames/MM-2.png",
-     "note": "2: cotton salwar kurta, low bun"
-    },
     {
      "img": "frames/MM-3.png",
      "note": "3: home nightie (very relatable)"
-    },
-    {
-     "img": "frames/MM-4.png",
-     "note": "4: modern young mom: kurti + leggings"
-    },
-    {
-     "img": "frames/MM-5.png",
-     "note": "5: saree, cuter style to match the boy"
-    },
-    {
-     "img": "frames/MM-6.png",
-     "note": "6: from the young-Mummy sheet (reel four flashback), restyled"
     }
    ]
   },
@@ -77,6 +57,21 @@
     {
      "img": "frames/PL-bedroom.png",
      "note": "5: bedroom doorway from the corridor (he leans out, Mummy comes)"
+    }
+   ]
+  },
+  {
+   "id": "PAPA",
+   "scene": "Papa (hand and sleeve only in ep 01)",
+   "action": "Papa about 33 (same man as the family sheet), office look. Sheet + the shot 01 test. Approve both.",
+   "panels": [
+    {
+     "img": "frames/PAPA.png",
+     "note": "1: Papa sheet (watch on his LEFT wrist)"
+    },
+    {
+     "img": "frames/PAPA-shot01.png",
+     "note": "2: shot 01 test: his hand on the boy's head at the door"
     }
    ]
   }

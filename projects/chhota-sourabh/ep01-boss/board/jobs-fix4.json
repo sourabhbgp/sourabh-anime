@@ -1,0 +1,66 @@
+{
+ "defaults": {
+  "aspect": "9:16",
+  "board": "projects/chhota-sourabh/ep01-boss/board"
+ },
+ "jobs": [
+  {
+   "id": "S1-03",
+   "out": "projects/chhota-sourabh/ep01-boss/board/frames/S1-03.png",
+   "refs": [
+    "/private/tmp/claude-501/-Users-sourabh-Desktop-sourabh-anime/53ab2d69-ef7e-4098-bad2-8b7852db052f/scratchpad/r3/S1-03.png",
+    "projects/chhota-sourabh/ep01-boss/board/frames/S0-chair.png",
+    "projects/chhota-sourabh/ep01-boss/board/frames/S0-boy.png",
+    "brand/characters/chhota-sourabh/expressions.png"
+   ],
+   "note": "fix: much lower camera looking up (powerful)",
+   "prompt": "No text anywhere. Same anime style (clean ink outlines, flat cel colour). Redraw image 1 as the SAME moment, same boy, same pose and expression, same chair, same room and the same warm afternoon light, but with a much stronger LOW-ANGLE camera: the camera sits LOW, just below the front edge of the chair seat, looking steeply UP at him. Big dramatic perspective: his small dangling bare feet and short shins are closest to the camera at the bottom of the frame (feet hanging in the air, not touching the floor), the carved chair's arms and tall posts rise and converge upward, the carved flower crest towers above his head, the ceiling lamp high above; the chair and the boy look powerful, like a king on a throne. He is Chhota Sourabh, 4 years old, exactly as the attached sheet (messy spiky black hair, navy tee with yellow-gold collar and cuffs, black shorts, barefoot), small BLACK sunglasses ON his eyes, chin up, chest out, arms crossed over his chest, mouth open in a proud cute grin mid-word. Cute, not arrogant. Hands: five fingers each where visible. Vertical 9:16."
+  },
+  {
+   "id": "S1-05",
+   "out": "projects/chhota-sourabh/ep01-boss/board/frames/S1-05.png",
+   "refs": [
+    "/private/tmp/claude-501/-Users-sourabh-Desktop-sourabh-anime/53ab2d69-ef7e-4098-bad2-8b7852db052f/scratchpad/r3/S1-05.png",
+    "projects/chhota-sourabh/ep01-boss/board/frames/S0-chair.png",
+    "projects/chhota-sourabh/ep01-boss/board/frames/S0-boy.png",
+    "brand/characters/chhota-sourabh/expressions.png"
+   ],
+   "note": "fix: child-height medium-wide, he fills half the frame",
+   "prompt": "No text anywhere. Same anime style (clean ink outlines, flat cel colour). Redraw image 1 as the SAME moment in the SAME room with the same warm afternoon light, but as a child-height MEDIUM-WIDE shot: camera at a 4 year old's eye height, closer to him, so that he fills about HALF the frame height, standing on the tiled floor just in front of Papa's big carved wooden chair (the chair from image 2: carved flower crest, turned posts, cream striped seat cushion) which stands behind him and is cut by the frame at the top; part of the wall clock and the shelf with the radio may show at the edges. He faces the camera, feet apart, BOTH fists on his hips with elbows out, chest out, chin up, proud closed-mouth smile, his small black sunglasses pushed UP resting on top of his messy hair (not on his eyes), eyes visible. His RIGHT eye is GOLD, his LEFT eye BROWN; with both eyes visible the gold one is on the picture-LEFT side (here hidden by the sunglasses or turned as described). He is Chhota Sourabh, 4 years old, exactly as the attached sheet: navy tee with yellow-gold collar and cuffs, black shorts, barefoot. The chair seat is at about his chest height. Five fingers per hand. Vertical 9:16."
+  },
+  {
+   "id": "S1-07",
+   "out": "projects/chhota-sourabh/ep01-boss/board/frames/S1-07.png",
+   "resume": "01a2195d-1b3d-75f0-b5ec-2127adbdd755",
+   "edit_last": 1,
+   "note": "fix: back of his small right hand toward camera (camera behind him)",
+   "prompt": "Edit the last image. Keep the blurred living room, Mummy, the light, the navy sleeve with the yellow cuff at the bottom-left and the hand's size and position IDENTICAL. No text. Change ONLY which side of the hand we see: the camera is BEHIND the boy looking past him toward Mummy, so we see the BACK of his small chubby RIGHT hand: the back of the hand and its little knuckle dimples facing the camera, the index finger pointing straight UP (we see its back and the fingernail on top of it), the middle, ring and little fingers curled into the palm so only their folded backs and knuckles show, NO thumbnail visible over the curled fingers; the thumb is on the LEFT side of the hand, tucked in toward the palm, mostly hidden. Exactly five fingers. Small 4 year old hand."
+  },
+  {
+   "id": "S1-14",
+   "out": "projects/chhota-sourabh/ep01-boss/board/frames/S1-14.png",
+   "resume": "01a21961-a1c4-7b60-a62e-be8ff50ec808",
+   "edit_last": 1,
+   "note": "fix: short chubby 4 year old legs, small feet",
+   "prompt": "Edit the last image. Keep the doorway, the threshold, the warm room behind, the blue corridor tiles, the light, the camera and the step (his RIGHT foot, picture-left, lifted hesitantly over the threshold, toes curled up; his LEFT foot flat on the warm floor) IDENTICAL. No text. Change ONLY his legs and feet: SHORT, CHUBBY 4 year old legs: short thighs and shins, soft round knees with little dimples, plump calves, SMALL short feet with small round toes (five per foot); the black shorts end at MID-THIGH. Child proportions, never long or adult-looking legs. "
+  },
+  {
+   "id": "S1-02",
+   "out": "projects/chhota-sourabh/ep01-boss/board/frames/S1-02.png",
+   "resume": "01a2195d-1b3d-7da2-91bd-7c2f1c9b3c11",
+   "edit_last": 1,
+   "note": "fix: short chubby 4 year old legs, small feet",
+   "prompt": "Edit the last image. Keep the chair, the cushion, the floor, the sunlight and the camera IDENTICAL; the feet still dangle well above the floor, one foot swinging a little forward. No text. Change ONLY his legs and feet: SHORT, CHUBBY 4 year old legs: short thighs and shins, soft round knees with little dimples, plump calves, SMALL short feet with small round toes (five per foot); the black shorts end at MID-THIGH. Child proportions, never long or adult-looking legs. "
+  },
+  {
+   "id": "S1-10",
+   "out": "projects/chhota-sourabh/ep01-boss/board/frames/S1-10.png",
+   "refs": [
+    "/private/tmp/claude-501/-Users-sourabh-Desktop-sourabh-anime/53ab2d69-ef7e-4098-bad2-8b7852db052f/scratchpad/r3/S1-09.png",
+    "projects/chhota-sourabh/ep01-boss/board/frames/S0-mummy.png"
+   ],
+   "note": "fix: table layout matches S1-09 (plate left, phone middle, glass back right)",
+   "prompt": "No text anywhere. Same anime style (clean ink outlines, flat cel colour). TABLE-LEVEL INSERT of the SAME side table as image 1, same props in the SAME places as image 1: the potted plant at the far left edge, the round steel plate with the round golden biscuits on the LEFT front of the table, the MATTE BLACK phone lying face-down in the MIDDLE of the table exactly where she put it, the glass of water at the BACK RIGHT. Same wood, same warm afternoon sunlight, the mustard sofa and her lap in the blue nightie with small cream flowers soft behind. Camera a little lower than image 1, at the height of the table top. Mummy's RIGHT hand (thin gold bangle, blue nightie sleeve with small cream flowers) reaches in from the right, fingers open and relaxed, about to pick up a biscuit from the plate, not touching it yet. Exactly five fingers, natural adult hand. No face. Vertical 9:16."
+  }
+ ]
+}

@@ -13,8 +13,8 @@ finalize"). Same illustrated anime style as the reels (Thoda Waqt), NOT the flat
 - Age about 4, child proportions (about 5 heads tall), round soft cheeks with a light blush, small nose and mouth.
 - Hair jet black, messy spiky anime hair (the grown lead's hair, softer), one strand of fringe between the eyes,
   never across the gold eye.
-- Eyes: his RIGHT eye GOLD `#EAA81A` (on the LEFT of the picture when he faces us), LEFT eye BROWN `#663928`. In a
-  profile facing right we see his LEFT (brown) eye.
+- Eyes: his RIGHT eye GOLD `#EAA81A` (on the LEFT of the picture when he faces us), LEFT eye BROWN `#663928`. A profile facing
+  picture-RIGHT shows his RIGHT side = the GOLD eye; facing picture-LEFT shows the BROWN eye.
 - Skin warm brown. Outfit: navy ringer tee with mustard collar and cuffs, a little loose; black shorts; barefoot at home.
 - KC-6's pose is shy (hands together, head tilt): that is an expression, not the design. Expressions change, the face does not.
 
