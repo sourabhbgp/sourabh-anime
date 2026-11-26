@@ -1,7 +1,25 @@
-# State
+**NOW: Chhota Sourabh ep 01 "Ghar Ka Naya Boss" (his script, `projects/chhota-sourabh/ep01-boss/`). Character, Mummy,
+places and AUDIO approved (2026-11-27). NEXT: Papa ref (hand + sleeve only), then the storyboard frames in Studio.**
 
-**NOW: next reel = his new family-drama idea (new session from `main`, own `reel/11-...` branch). Chhota Sourabh is ON
-HOLD (merged into main 2026-11-21).**
+## 2026-11-27: ep 01 look and audio approved
+
+- Look changed: not flat chibi; the reels' illustrated anime style. Boy = KC-6 (`brand/characters/chhota-sourabh/`
+  master, turnaround, expressions); Mummy = MM-3 (about 30, blue flowered nightie, clutcher bun: `mummy.png`); places =
+  5 views of the Thoda Waqt home years earlier, camera at his eye height (`projects/chhota-sourabh/character/frames/PL-*`).
+- Audio A (Bholu) approved: `ep01-boss/audio/FINAL.md`, timing master `timing-A.json`. Cast `CHHOTA` = Bholu.
+- Studio did not record his approvals this session (he approved in chat); logged in `studio/FEEDBACK.md`.
+
+
+## 2026-11-26: Chhota Sourabh scripts (family comedy) and hooks; he will give his own story
+
+- He did not like showcase v1 (reason not given). Asked for 30-60 s relatable family comedy scripts, 7.5+.
+- Fable wrote 7, two blind rounds (Opus director, Codex, 3-viewer panel): S7 Nani ki chappal 7.7, S4 Bhagwan ji katti
+  7.7, S2 Mummy ka naam 7.6, S3 Pyaaz ko jail 7.0; S1, S5, S6 dropped. Page `projects/chhota-sourabh/scripts/stories.html`,
+  table `scripts/SCORES.md`.
+- He said the hooks were not thought through (right). Hook rounds: only S7-B "Rangey haath" (Mummy catches him putting
+  Nani's chappal in the fridge, frame 0) reached 8 (Codex); others ~7. Learned: kid + reacting adult in frame 0 beats a
+  lone kid with an odd object; the muted first frame must carry it. `scripts/hooks/hooks.html`.
+- Then he stopped the agents: he will provide the story himself. NEXT: his story > script > hook designed first.
 
 ## 2026-11-21 (late): Chhota Sourabh put on hold
 

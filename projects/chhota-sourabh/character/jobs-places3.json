@@ -1,0 +1,17 @@
+{
+ "defaults": {
+  "aspect": "9:16",
+  "board": "projects/chhota-sourabh/character"
+ },
+ "jobs": [
+  {
+   "id": "PL-bedroom",
+   "out": "projects/chhota-sourabh/character/frames/PL-bedroom.png",
+   "refs": [
+    "projects/chhota-sourabh/character/frames/PL-corridor.png"
+   ],
+   "note": "place 3b: bedroom doorway seen from the corridor (night)",
+   "prompt": "Background painting, vertical 9:16, NO people, no text anywhere. EXACTLY the same art style and the SAME HOUSE and night as the attached picture. The REVERSE view: the camera now stands in the dark corridor at a 4 year old child's eye height (about 90 cm) and looks back at the open BEDROOM DOORWAY: the doorway is a warm glowing rectangle of yellow lamp light (inside: the edge of a bed with a blanket, a small night lamp), the open wooden door, and around it the corridor walls in soft blue-grey darkness. Leave space at the side of the doorway where a small boy can lean out, and floor space in front where his mother can step in. Cosy inside, a little dark outside, NOT horror."
+  }
+ ]
+}

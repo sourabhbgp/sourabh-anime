@@ -1,0 +1,26 @@
+{
+ "defaults": {
+  "aspect": "9:16",
+  "board": "projects/chhota-sourabh/character"
+ },
+ "jobs": [
+  {
+   "id": "PL-chair",
+   "out": "projects/chhota-sourabh/character/frames/PL-chair.png",
+   "refs": [
+    "projects/chhota-sourabh/character/frames/PL-living.png"
+   ],
+   "note": "place 2b: living room reverse, toward Papa's big chair (day)",
+   "prompt": "Background painting, vertical 9:16, NO people, no text anywhere. EXACTLY the same art style and the SAME HOUSE as the attached picture (same tiles, walls, wood, light). The camera stands at a 4 year old child's eye height (about 90 cm), so furniture looks big. Leave clear floor space in the lower half. THE SAME LIVING ROOM, the REVERSE view: the camera now stands near the sofa and looks at the opposite wall. Against that wall: a big old grown-up WOODEN ARMCHAIR with a tall carved back and a thin cushion (Papa's chair, so big that a small child's feet would dangle far above the floor), a small shelf with a radio and a few books beside it, a wall clock, a framed family photo (faces too small to read), the same rug edge in front, the same warm afternoon light from the window now coming from the side."
+  },
+  {
+   "id": "PL-corridor",
+   "out": "projects/chhota-sourabh/character/frames/PL-corridor.png",
+   "refs": [
+    "projects/chhota-sourabh/character/frames/PL-corridor.png"
+   ],
+   "note": "place 3: night corridor from the bedroom doorway (fixed: darker, no shoe rack)",
+   "prompt": "Background painting, vertical 9:16, NO people, no text anywhere. EXACTLY the same art style and the SAME HOUSE as the attached picture (same tiles, walls, wood, light). The camera stands at a 4 year old child's eye height (about 90 cm), so furniture looks big. Leave clear floor space in the lower half. Keep this exact composition (camera just inside the bedroom doorway, the door frame at the edges, the corridor going away to the closed bathroom door at the far end) but make it CLEARLY NIGHT: all lights in the corridor off, the corridor in deep soft blue-grey darkness, only a narrow band of warm yellow lamp light from the bedroom falling on the first metre of floor at the bottom, faint moonlight from a small window. Remove the shoe rack and shoes (this is the inside corridor). Quiet and a little scary for a small child, NOT horror: soft shadows, nothing creepy."
+  }
+ ]
+}

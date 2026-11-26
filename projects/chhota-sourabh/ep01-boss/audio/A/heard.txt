@@ -1,0 +1,44 @@
+01-papa  (PAPA)  match 1.00  edges -180/-180 dB
+  script: बेटा, घर का ध्यान रखना।
+  roman:  Beta, ghar ka dhyan rakhna.
+  heard:  बेटा घर का ध्यान रखना
+
+02-boss  (KID)  match 0.96  edges -92/-180 dB
+  script: मम्मी, आज से इस घर का बॉस मैं हूँ!
+  roman:  Mummy, aaj se is ghar ka boss main hoon!
+  heard:  ममी, आज से इस घर का बॉस मैं हूँ.
+
+03-phone  (KID)  match 0.95  edges -103/-180 dB
+  script: मम्मी, ज्यादा फोन नहीं देखना। आँखें खराब हो जाएँगी।
+  roman:  Mummy, zyada phone nahi dekhna. Aankhein kharab ho jayengi.
+  heard:  मम्मी, ज्यादा फोन नहीं देखना, आखे खराब हो जाएंगी.
+
+04-biscuit  (KID)  match 0.94  edges -87/-180 dB
+  script: पहले खाना, फिर बिस्कुट!
+  roman:  Pehle khana, phir biscuit!
+  heard:  पहले खाना, फिर बिस्किट.
+
+05-mummy  (KID)  match 1.00  edges -92/-180 dB
+  script: मम्मी...
+  roman:  Mummy...
+  heard:  मम्मी
+
+06-kyahua  (MUMMY)  match 0.90  edges -101/-180 dB
+  script: क्या हुआ बॉस?
+  roman:  Kya hua boss?
+  heard:  क्या हुआ बोस?
+
+07-bathroom  (KID)  match 0.67  edges -94/-180 dB  CHECK
+  script: Bathroom जाना है... साथ चलो ना।
+  roman:  Bathroom jaana hai... saath chalo na.
+  heard:  बाथरूम जाना है, साथ चलो ना
+
+08-lekin  (MUMMY)  match 0.93  edges -101/-180 dB
+  script: लेकिन इस घर के बॉस तो आप हो ना?
+  roman:  Lekin is ghar ke boss toh aap ho na?
+  heard:  लेकिन इस घर के बहुस तो आप हो ना?
+
+09-raat  (KID)  match 1.00  edges -94/-180 dB
+  script: रात में आप बॉस हो।
+  roman:  Raat mein aap boss ho.
+  heard:  रात में आप बॉस हो।

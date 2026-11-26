@@ -1,0 +1,36 @@
+{
+ "defaults": {
+  "aspect": "9:16",
+  "board": "projects/chhota-sourabh/character"
+ },
+ "jobs": [
+  {
+   "id": "PL-door",
+   "out": "projects/chhota-sourabh/character/frames/PL-door.png",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S0-entrance.png"
+   ],
+   "prompt": "Background painting, vertical 9:16, NO people, no text anywhere. EXACTLY the same art style and the same house as the attached pictures: a painted anime background with soft light, clean shapes and rich but natural colours; a comfortable middle-class Bengaluru home: cream walls, glossy cream floor tiles, warm wooden doors and frames, arched openings, a few plants, lived-in but tidy. The camera stands at a 4 year old child's eye height (about 90 cm from the floor), so furniture looks big and the ceiling is high above. Leave clear floor space in the lower half where characters will stand. THE FRONT DOOR, seen from inside the house, daytime: the open wooden main door with daylight and a bit of green garden outside, the shoe rack beside it with a few pairs of shoes (one pair of small kids' sandals), a key holder on the wall, a small framed picture. Morning light falls across the tiles from the doorway.",
+   "note": "place 1: front door from inside (day)"
+  },
+  {
+   "id": "PL-living",
+   "out": "projects/chhota-sourabh/character/frames/PL-living.png",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S0-entrance.png",
+    "projects/thoda-waqt-hi/board/frames/S0-kitchen.png"
+   ],
+   "prompt": "Background painting, vertical 9:16, NO people, no text anywhere. EXACTLY the same art style and the same house as the attached pictures: a painted anime background with soft light, clean shapes and rich but natural colours; a comfortable middle-class Bengaluru home: cream walls, glossy cream floor tiles, warm wooden doors and frames, arched openings, a few plants, lived-in but tidy. The camera stands at a 4 year old child's eye height (about 90 cm from the floor), so furniture looks big and the ceiling is high above. Leave clear floor space in the lower half where characters will stand. THE LIVING ROOM, daytime, the camera looking toward the sofa: a three-seat fabric sofa (warm mustard-brown) against the wall with cushions, a low wooden side table beside it with a steel plate holding a few biscuits and a glass of water, a window with light curtains and daylight, a TV on a low unit at the edge of the frame, a rug on the tiles. Warm afternoon light.",
+   "note": "place 2: living room toward the sofa (day)"
+  },
+  {
+   "id": "PL-corridor",
+   "out": "projects/chhota-sourabh/character/frames/PL-corridor.png",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S0-entrance.png"
+   ],
+   "prompt": "Background painting, vertical 9:16, NO people, no text anywhere. EXACTLY the same art style and the same house as the attached pictures: a painted anime background with soft light, clean shapes and rich but natural colours; a comfortable middle-class Bengaluru home: cream walls, glossy cream floor tiles, warm wooden doors and frames, arched openings, a few plants, lived-in but tidy. The camera stands at a 4 year old child's eye height (about 90 cm from the floor), so furniture looks big and the ceiling is high above. Leave clear floor space in the lower half where characters will stand. THE CORRIDOR AT NIGHT, seen from the open bedroom doorway (the camera stands just inside the bedroom, looking out): the near edge of the bedroom door frame on one side, warm yellow light from the bedroom spilling a little onto the corridor floor, and beyond it the corridor going away into soft cool blue darkness, the bathroom door at the far end, closed, a small switchboard on the wall far away. Quiet, a little scary for a small child but NOT horror: soft shadows, no creepy shapes.",
+   "note": "place 3: night corridor from the bedroom doorway"
+  }
+ ]
+}

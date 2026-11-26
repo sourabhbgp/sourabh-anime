@@ -1,0 +1,134 @@
+# heard.txt: Chhota Sourabh ep 01, both versions
+# Per beat: the script line, what Whisper (large-v3-turbo, hi) heard in the dry beat, and the match on the
+# FINAL mix through a phone filter (mono, 300 Hz to 3.4 kHz). 'Bathroom' is written in Latin in the script and
+# Whisper writes it in Devanagari, so that line scores about 0.65 with every word right.
+
+===== Version A (bholu), 49.66 s =====
+
+01-papa  PAPA  at 0.08-1.96 s  from fix/day-open-1
+  script: बेटा, घर का ध्यान रखना।
+  roman:  बेटा, घर का ध्यान रखना।
+  heard:  बेटा, घर का ध्यान रखना.
+  dry: 1.00   edges -180/-88 dB   phone-sim final mix: 1.00
+  heard in final mix: बेटा, घर का ध्यान रखना
+
+02-boss  KID  at 2.70-5.95 s  from A
+  script: मम्मी, आज से इस घर का बॉस मैं हूँ!
+  roman:  Mummy, aaj se is ghar ka boss main hoon!
+  heard:  ममी, आज से इस घर का बॉस मैं हूँ.
+  dry: 0.96   edges -92/-180 dB   phone-sim final mix: 0.96
+  heard in final mix: ममी, आज से इस घर का बॉस मैं हूँ
+
+03-phone  KID  at 11.70-16.01 s  from A
+  script: मम्मी, ज्यादा फोन नहीं देखना। आँखें खराब हो जाएँगी।
+  roman:  Mummy, zyada phone nahi dekhna. Aankhein kharab ho jayengi.
+  heard:  मम्मी, ज्यादा फोन नहीं देखना, आखे खराब हो जाएंगी.
+  dry: 0.95   edges -103/-180 dB   phone-sim final mix: 0.96
+  heard in final mix: मम्मी, ज्यादा फोन नहीं देखना, आखें खराब हो जाएंगी.
+
+04-biscuit  KID  at 19.36-21.61 s  from A
+  script: पहले खाना, फिर बिस्कुट!
+  roman:  Pehle khana, phir biscuit!
+  heard:  पहले खाना, फिर बिस्किट.
+  dry: 0.94   edges -87/-180 dB   phone-sim final mix: 0.94
+  heard in final mix: पहले खाना फिर बिस्किट
+
+05-mummy  KID  at 27.91-29.19 s  from A
+  script: मम्मी...
+  roman:  Mummy...
+  heard:  मम्मी
+  dry: 1.00   edges -92/-180 dB   phone-sim final mix: 1.00
+  heard in final mix: मम्मी
+
+06-kyahua  MUMMY  at 30.29-31.83 s  from A
+  script: क्या हुआ बॉस?
+  roman:  Kya hua boss?
+  heard:  क्या हुआ बोस?
+  dry: 0.90   edges -101/-180 dB   phone-sim final mix: 0.90
+  heard in final mix: क्या हुआ बोस?
+
+07-bathroom  KID  at 32.18-35.41 s  from A
+  script: Bathroom जाना है... साथ चलो ना।
+  roman:  Bathroom jaana hai... saath chalo na.
+  heard:  बाथरूम जाना है, साथ चलो ना
+  dry: 0.67   edges -94/-180 dB   phone-sim final mix: 0.67
+  heard in final mix: पाथरूम जाना है, साथ चलो ना।
+
+08-lekin  MUMMY  at 35.91-39.07 s  from B
+  script: लेकिन इस घर के बॉस तो आप हो ना?
+  roman:  Lekin is ghar ke boss toh aap ho na?
+  heard:  लेकिन इस घर के बॉस तो आप हो ना?
+  dry: 1.00   edges -94/-180 dB   phone-sim final mix: 1.00
+  heard in final mix: लेकिन इस घर के बॉस तो आप हो ना?
+
+09-raat  KID  at 41.17-43.76 s  from A
+  script: रात में आप बॉस हो।
+  roman:  Raat mein aap boss ho.
+  heard:  रात में आप बॉस हो।
+  dry: 1.00   edges -94/-180 dB   phone-sim final mix: 1.00
+  heard in final mix: रात में आप बॉस हो
+
+===== Version B (mini), 50.049 s =====
+
+01-papa  PAPA  at 0.08-1.96 s  from fix/day-open-1
+  script: बेटा, घर का ध्यान रखना।
+  roman:  बेटा, घर का ध्यान रखना।
+  heard:  बेटा, घर का ध्यान रखना.
+  dry: 1.00   edges -180/-88 dB   phone-sim final mix: 1.00
+  heard in final mix: बेटा, घर का ध्यान रखना
+
+02-boss  KID  at 2.70-6.00 s  from B
+  script: मम्मी, आज से इस घर का बॉस मैं हूँ!
+  roman:  Mummy, aaj se is ghar ka boss main hoon!
+  heard:  मम्मी, आज से इस घर का बॉस मैं हूँ.
+  dry: 1.00   edges -180/-180 dB   phone-sim final mix: 1.00
+  heard in final mix: मम्मी, आज से इस घर का बॉस मैं हूँ
+
+03-phone  KID  at 11.75-15.74 s  from B
+  script: मम्मी, ज्यादा फोन नहीं देखना। आँखें खराब हो जाएँगी।
+  roman:  Mummy, zyada phone nahi dekhna. Aankhein kharab ho jayengi.
+  heard:  मम्मी, ज्यादा फोन नहीं देखना, आखें खराब हो जाएंगी.
+  dry: 0.96   edges -96/-180 dB   phone-sim final mix: 0.94
+  heard in final mix: मम्मी, ज्यादा फोल नहीं देखना, आखें खराब हो जाएंगी
+
+04-biscuit  KID  at 19.09-21.34 s  from B
+  script: पहले खाना, फिर बिस्कुट!
+  roman:  Pehle khana, phir biscuit!
+  heard:  पहले खाना फिर बिस्किट
+  dry: 0.94   edges -96/-180 dB   phone-sim final mix: 0.89
+  heard in final mix: पहले खाना, फिर बिस्कित
+
+05-mummy  KID  at 27.64-29.18 s  from fix/night-B-4
+  script: मम्मी...
+  roman:  मम्मी...
+  heard:  मम्ममी
+  dry: 0.91   edges -180/-82 dB   phone-sim final mix: 0.44
+  heard in final mix: मम्मम्मम्मम्म
+
+06-kyahua  MUMMY  at 30.28-31.82 s  from A
+  script: क्या हुआ बॉस?
+  roman:  Kya hua boss?
+  heard:  क्या हुआ बोस?
+  dry: 0.90   edges -101/-180 dB   phone-sim final mix: 0.90
+  heard in final mix: क्या हुआ बोस
+
+07-bathroom  KID  at 32.17-35.73 s  from fix/night-B-4
+  script: Bathroom जाना है... साथ चलो ना।
+  roman:  Bathroom जाना है... साथ चलो ना।
+  heard:  बादरून जाना है, साथ चलो ना
+  dry: 0.67   edges -102/-70 dB   phone-sim final mix: 0.65
+  heard in final mix: बाद्रून जाना है, साथ चलो ना
+
+08-lekin  MUMMY  at 36.23-39.39 s  from B
+  script: लेकिन इस घर के बॉस तो आप हो ना?
+  roman:  Lekin is ghar ke boss toh aap ho na?
+  heard:  लेकिन इस घर के बॉस तो आप हो ना?
+  dry: 1.00   edges -94/-180 dB   phone-sim final mix: 1.00
+  heard in final mix: लेकिन इस घर के बॉस तो आप हो ना?
+
+09-raat  KID  at 41.49-44.15 s  from fix/night-B-4
+  script: रात में आप बॉस हो।
+  roman:  रात में आप बॉस हो।
+  heard:  रात में आप बॉस हो
+  dry: 1.00   edges -103/-64 dB   phone-sim final mix: 1.00
+  heard in final mix: रात में आप बॉस हो

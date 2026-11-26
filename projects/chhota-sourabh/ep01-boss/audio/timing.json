@@ -1,0 +1,1031 @@
+{
+ "_note": "Timing master for the animation. Two versions differ only in the boy's voice (A Bholu, B Mini); line lengths differ slightly, so each has its own times. Use the version Sourabh approves. Times in seconds from the start of the audio. Shots follow SCRIPT-SOURABH.md's table, stretched to the real lines.",
+ "A": {
+  "version": "A",
+  "kid_voice": "bholu",
+  "total": 49.66,
+  "night_cut": 23.31,
+  "grip": 44.36,
+  "music": [
+   {
+    "track": "Hand Trolley (Kevin MacLeod)",
+    "in": 2.38,
+    "out": 23.31
+   },
+   {
+    "track": "Reunited (Kevin MacLeod)",
+    "in": 44.01,
+    "out": 49.66
+   }
+  ],
+  "beats": [
+   {
+    "id": "01-papa",
+    "speaker": "PAPA",
+    "start": 0.08,
+    "end": 1.96,
+    "src": "fix/day-open-1/media/voice/01-papa.wav",
+    "words": [
+     {
+      "w": "बेटा,",
+      "s": 0.09,
+      "e": 0.47
+     },
+     {
+      "w": "घर",
+      "s": 0.63,
+      "e": 1.05
+     },
+     {
+      "w": "का",
+      "s": 1.05,
+      "e": 1.19
+     },
+     {
+      "w": "ध्यान",
+      "s": 1.19,
+      "e": 1.41
+     },
+     {
+      "w": "रखना।",
+      "s": 1.41,
+      "e": 1.75
+     }
+    ]
+   },
+   {
+    "id": "02-boss",
+    "speaker": "KID",
+    "start": 2.7,
+    "end": 5.95,
+    "src": "A/media/voice/02-boss.wav",
+    "words": [
+     {
+      "w": "मम्मी,",
+      "s": 2.618,
+      "e": 2.863
+     },
+     {
+      "w": "आज",
+      "s": 3.355,
+      "e": 3.808
+     },
+     {
+      "w": "से",
+      "s": 3.808,
+      "e": 4.053
+     },
+     {
+      "w": "इस",
+      "s": 4.053,
+      "e": 4.336
+     },
+     {
+      "w": "घर",
+      "s": 4.336,
+      "e": 4.582
+     },
+     {
+      "w": "का",
+      "s": 4.582,
+      "e": 4.77
+     },
+     {
+      "w": "बॉस",
+      "s": 4.77,
+      "e": 5.129
+     },
+     {
+      "w": "मैं",
+      "s": 5.129,
+      "e": 5.563
+     },
+     {
+      "w": "हूँ!",
+      "s": 5.563,
+      "e": 5.789
+     }
+    ]
+   },
+   {
+    "id": "03-phone",
+    "speaker": "KID",
+    "start": 11.7,
+    "end": 16.01,
+    "src": "A/media/voice/03-phone.wav",
+    "words": [
+     {
+      "w": "मम्मी,",
+      "s": 11.681,
+      "e": 12.207
+     },
+     {
+      "w": "ज्यादा",
+      "s": 12.405,
+      "e": 13.036
+     },
+     {
+      "w": "फोन",
+      "s": 13.036,
+      "e": 13.373
+     },
+     {
+      "w": "नहीं",
+      "s": 13.373,
+      "e": 13.689
+     },
+     {
+      "w": "देखना।",
+      "s": 13.689,
+      "e": 14.131
+     },
+     {
+      "w": "आँखें",
+      "s": 14.299,
+      "e": 14.468
+     },
+     {
+      "w": "खराब",
+      "s": 14.805,
+      "e": 15.31
+     },
+     {
+      "w": "हो",
+      "s": 15.31,
+      "e": 15.457
+     },
+     {
+      "w": "जाएँगी।",
+      "s": 15.61,
+      "e": 15.763
+     }
+    ]
+   },
+   {
+    "id": "04-biscuit",
+    "speaker": "KID",
+    "start": 19.36,
+    "end": 21.61,
+    "src": "A/media/voice/04-biscuit.wav",
+    "words": [
+     {
+      "w": "पहले",
+      "s": 19.075,
+      "e": 19.795
+     },
+     {
+      "w": "खाना,",
+      "s": 19.795,
+      "e": 20.375
+     },
+     {
+      "w": "फिर",
+      "s": 20.571,
+      "e": 20.931
+     },
+     {
+      "w": "बिस्कुट!",
+      "s": 21.431,
+      "e": 21.931
+     }
+    ]
+   },
+   {
+    "id": "05-mummy",
+    "speaker": "KID",
+    "start": 27.91,
+    "end": 29.19,
+    "src": "A/media/voice/05-mummy.wav",
+    "words": [
+     {
+      "w": "मम्मी...",
+      "s": 28.233,
+      "e": 28.505
+     }
+    ]
+   },
+   {
+    "id": "06-kyahua",
+    "speaker": "MUMMY",
+    "start": 30.29,
+    "end": 31.83,
+    "src": "A/media/voice/06-kyahua.wav",
+    "words": [
+     {
+      "w": "क्या",
+      "s": 30.134,
+      "e": 30.724
+     },
+     {
+      "w": "हुआ",
+      "s": 30.724,
+      "e": 31.018
+     },
+     {
+      "w": "बॉस?",
+      "s": 31.413,
+      "e": 31.808
+     }
+    ]
+   },
+   {
+    "id": "07-bathroom",
+    "speaker": "KID",
+    "start": 32.18,
+    "end": 35.41,
+    "src": "A/media/voice/07-bathroom.wav",
+    "words": [
+     {
+      "w": "Bathroom",
+      "s": 32.242,
+      "e": 32.445
+     },
+     {
+      "w": "जाना",
+      "s": 32.853,
+      "e": 33.309
+     },
+     {
+      "w": "है...",
+      "s": 33.309,
+      "e": 33.527
+     },
+     {
+      "w": "साथ",
+      "s": 33.766,
+      "e": 34.592
+     },
+     {
+      "w": "चलो",
+      "s": 34.592,
+      "e": 34.961
+     },
+     {
+      "w": "ना।",
+      "s": 34.961,
+      "e": 35.2
+     }
+    ]
+   },
+   {
+    "id": "08-lekin",
+    "speaker": "MUMMY",
+    "start": 35.91,
+    "end": 39.07,
+    "src": "B/media/voice/08-lekin.wav",
+    "words": [
+     {
+      "w": "लेकिन",
+      "s": 35.893,
+      "e": 36.672
+     },
+     {
+      "w": "इस",
+      "s": 36.711,
+      "e": 37.048
+     },
+     {
+      "w": "घर",
+      "s": 37.048,
+      "e": 37.258
+     },
+     {
+      "w": "के",
+      "s": 37.258,
+      "e": 37.469
+     },
+     {
+      "w": "बॉस",
+      "s": 37.469,
+      "e": 37.806
+     },
+     {
+      "w": "तो",
+      "s": 37.806,
+      "e": 38.037
+     },
+     {
+      "w": "आप",
+      "s": 38.037,
+      "e": 38.479
+     },
+     {
+      "w": "हो",
+      "s": 38.479,
+      "e": 38.69
+     },
+     {
+      "w": "ना?",
+      "s": 38.69,
+      "e": 38.964
+     }
+    ]
+   },
+   {
+    "id": "09-raat",
+    "speaker": "KID",
+    "start": 41.17,
+    "end": 43.76,
+    "src": "A/media/voice/09-raat.wav",
+    "words": [
+     {
+      "w": "रात",
+      "s": 41.04,
+      "e": 41.823
+     },
+     {
+      "w": "में",
+      "s": 41.823,
+      "e": 42.192
+     },
+     {
+      "w": "आप",
+      "s": 42.192,
+      "e": 42.736
+     },
+     {
+      "w": "बॉस",
+      "s": 42.877,
+      "e": 43.018
+     },
+     {
+      "w": "हो।",
+      "s": 43.301,
+      "e": 43.562
+     }
+    ]
+   }
+  ],
+  "shots": [
+   {
+    "id": "01",
+    "start": 0.0,
+    "end": 1.98,
+    "what": "front door, Papa's hand on his head: Papa's line"
+   },
+   {
+    "id": "02",
+    "start": 1.98,
+    "end": 2.4,
+    "what": "chair edge insert: little feet dangle (hard cut, comic beat)"
+   },
+   {
+    "id": "03",
+    "start": 2.4,
+    "end": 6.2,
+    "what": "low angle, sunglasses, chest out: boss line"
+   },
+   {
+    "id": "04",
+    "start": 6.2,
+    "end": 7.6,
+    "what": "reverse: Mummy stops, raises an eyebrow"
+   },
+   {
+    "id": "05",
+    "start": 7.6,
+    "end": 9.4,
+    "what": "child-height wide: he slides off the chair, hands on hips (chair slide)"
+   },
+   {
+    "id": "06",
+    "start": 9.4,
+    "end": 10.6,
+    "what": "over his shoulder: Mummy on the sofa with her phone"
+   },
+   {
+    "id": "07",
+    "start": 10.6,
+    "end": 11.7,
+    "what": "insert: little index finger raised"
+   },
+   {
+    "id": "08",
+    "start": 11.7,
+    "end": 16.31,
+    "what": "two-shot: phone line"
+   },
+   {
+    "id": "09",
+    "start": 16.31,
+    "end": 17.81,
+    "what": "close-up: she puts the phone down, amused (phone on the table)"
+   },
+   {
+    "id": "10",
+    "start": 17.81,
+    "end": 19.21,
+    "what": "table insert: her hand reaches for a biscuit (plate)"
+   },
+   {
+    "id": "11",
+    "start": 19.21,
+    "end": 21.81,
+    "what": "side medium: biscuit line"
+   },
+   {
+    "id": "12",
+    "start": 21.81,
+    "end": 23.31,
+    "what": "Mummy close-up: suppressed smile (hold)"
+   },
+   {
+    "id": "13",
+    "start": 23.31,
+    "end": 25.31,
+    "what": "NIGHT, hard cut: locked wide corridor, warm room light, dark corridor; music gone"
+   },
+   {
+    "id": "14",
+    "start": 25.31,
+    "end": 27.51,
+    "what": "floor level: little feet, a tentative step, stop, retreat (cloth only, no footsteps)"
+   },
+   {
+    "id": "15",
+    "start": 27.51,
+    "end": 29.69,
+    "what": "rear three-quarter, leaning out of the doorway: 'Mummy...'"
+   },
+   {
+    "id": "16",
+    "start": 29.69,
+    "end": 35.71,
+    "what": "Mummy enters frame: her line, then his"
+   },
+   {
+    "id": "17",
+    "start": 35.71,
+    "end": 39.17,
+    "what": "side two-shot, she bends: her line"
+   },
+   {
+    "id": "18",
+    "start": 39.17,
+    "end": 44.36,
+    "what": "MCU: 2 s pause, he looks away: his line; she smiles"
+   },
+   {
+    "id": "19",
+    "start": 44.36,
+    "end": 49.66,
+    "what": "hands only: his tiny hand curls round two of her fingers, they walk; hold, fade"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 2.38,
+    "sound": "glint (sunglasses, ours)",
+    "gain_db": -14
+   },
+   {
+    "t": 8.05,
+    "sound": "chair slide (Freesound 232932)",
+    "gain_db": 0
+   },
+   {
+    "t": 16.86,
+    "sound": "phone set down on the table (Freesound 552615)",
+    "gain_db": 0
+   },
+   {
+    "t": 18.26,
+    "sound": "biscuit plate slide (Freesound 275584)",
+    "gain_db": 0
+   },
+   {
+    "t": 25.81,
+    "sound": "cloth rustle: tentative step (Freesound 481075)",
+    "gain_db": 0
+   },
+   {
+    "t": 26.76,
+    "sound": "cloth rustle: retreat (Freesound 481075)",
+    "gain_db": 0
+   },
+   {
+    "t": 29.69,
+    "sound": "cloth rustle: Mummy comes to the doorway (Freesound 481075)",
+    "gain_db": 0
+   }
+  ],
+  "master": {
+   "lufs": -14.1,
+   "true_peak": -2.0
+  }
+ },
+ "B": {
+  "version": "B",
+  "kid_voice": "mini",
+  "total": 50.049,
+  "night_cut": 23.04,
+  "grip": 44.749,
+  "music": [
+   {
+    "track": "Hand Trolley (Kevin MacLeod)",
+    "in": 2.38,
+    "out": 23.04
+   },
+   {
+    "track": "Reunited (Kevin MacLeod)",
+    "in": 44.399,
+    "out": 50.049
+   }
+  ],
+  "beats": [
+   {
+    "id": "01-papa",
+    "speaker": "PAPA",
+    "start": 0.08,
+    "end": 1.96,
+    "src": "fix/day-open-1/media/voice/01-papa.wav",
+    "words": [
+     {
+      "w": "बेटा,",
+      "s": 0.09,
+      "e": 0.47
+     },
+     {
+      "w": "घर",
+      "s": 0.63,
+      "e": 1.05
+     },
+     {
+      "w": "का",
+      "s": 1.05,
+      "e": 1.19
+     },
+     {
+      "w": "ध्यान",
+      "s": 1.19,
+      "e": 1.41
+     },
+     {
+      "w": "रखना।",
+      "s": 1.41,
+      "e": 1.75
+     }
+    ]
+   },
+   {
+    "id": "02-boss",
+    "speaker": "KID",
+    "start": 2.7,
+    "end": 6.0,
+    "src": "B/media/voice/02-boss.wav",
+    "words": [
+     {
+      "w": "मम्मी,",
+      "s": 2.61,
+      "e": 3.195
+     },
+     {
+      "w": "आज",
+      "s": 3.365,
+      "e": 3.874
+     },
+     {
+      "w": "से",
+      "s": 3.874,
+      "e": 4.157
+     },
+     {
+      "w": "इस",
+      "s": 4.157,
+      "e": 4.459
+     },
+     {
+      "w": "घर",
+      "s": 4.459,
+      "e": 4.667
+     },
+     {
+      "w": "का",
+      "s": 4.667,
+      "e": 4.874
+     },
+     {
+      "w": "बॉस",
+      "s": 4.874,
+      "e": 5.195
+     },
+     {
+      "w": "मैं",
+      "s": 5.195,
+      "e": 5.629
+     },
+     {
+      "w": "हूँ!",
+      "s": 5.629,
+      "e": 5.855
+     }
+    ]
+   },
+   {
+    "id": "03-phone",
+    "speaker": "KID",
+    "start": 11.75,
+    "end": 15.74,
+    "src": "B/media/voice/03-phone.wav",
+    "words": [
+     {
+      "w": "मम्मी,",
+      "s": 11.622,
+      "e": 12.254
+     },
+     {
+      "w": "ज्यादा",
+      "s": 12.44,
+      "e": 13.029
+     },
+     {
+      "w": "फोन",
+      "s": 13.029,
+      "e": 13.324
+     },
+     {
+      "w": "नहीं",
+      "s": 13.324,
+      "e": 13.577
+     },
+     {
+      "w": "देखना।",
+      "s": 13.577,
+      "e": 13.977
+     },
+     {
+      "w": "आँखें",
+      "s": 14.151,
+      "e": 14.324
+     },
+     {
+      "w": "खराब",
+      "s": 14.672,
+      "e": 15.051
+     },
+     {
+      "w": "हो",
+      "s": 15.051,
+      "e": 15.156
+     },
+     {
+      "w": "जाएँगी।",
+      "s": 15.34,
+      "e": 15.524
+     }
+    ]
+   },
+   {
+    "id": "04-biscuit",
+    "speaker": "KID",
+    "start": 19.09,
+    "end": 21.34,
+    "src": "B/media/voice/04-biscuit.wav",
+    "words": [
+     {
+      "w": "पहले",
+      "s": 19.013,
+      "e": 19.533
+     },
+     {
+      "w": "खाना,",
+      "s": 19.533,
+      "e": 20.073
+     },
+     {
+      "w": "फिर",
+      "s": 20.293,
+      "e": 20.653
+     },
+     {
+      "w": "बिस्कुट!",
+      "s": 21.078,
+      "e": 21.503
+     }
+    ]
+   },
+   {
+    "id": "05-mummy",
+    "speaker": "KID",
+    "start": 27.64,
+    "end": 29.177,
+    "src": "fix/night-B-4/media/voice/05-mummy.wav",
+    "words": [
+     {
+      "w": "मम्मी...",
+      "s": 27.89,
+      "e": 28.259
+     }
+    ]
+   },
+   {
+    "id": "06-kyahua",
+    "speaker": "MUMMY",
+    "start": 30.277,
+    "end": 31.817,
+    "src": "A/media/voice/06-kyahua.wav",
+    "words": [
+     {
+      "w": "क्या",
+      "s": 30.121,
+      "e": 30.711
+     },
+     {
+      "w": "हुआ",
+      "s": 30.711,
+      "e": 31.005
+     },
+     {
+      "w": "बॉस?",
+      "s": 31.4,
+      "e": 31.795
+     }
+    ]
+   },
+   {
+    "id": "07-bathroom",
+    "speaker": "KID",
+    "start": 32.167,
+    "end": 35.727,
+    "src": "fix/night-B-4/media/voice/07-bathroom.wav",
+    "words": [
+     {
+      "w": "Bathroom",
+      "s": 32.71,
+      "e": 32.84
+     },
+     {
+      "w": "जाना",
+      "s": 33.102,
+      "e": 33.58
+     },
+     {
+      "w": "है...",
+      "s": 33.58,
+      "e": 33.776
+     },
+     {
+      "w": "साथ",
+      "s": 33.95,
+      "e": 34.95
+     },
+     {
+      "w": "चलो",
+      "s": 34.95,
+      "e": 35.298
+     },
+     {
+      "w": "ना।",
+      "s": 35.298,
+      "e": 35.559
+     }
+    ]
+   },
+   {
+    "id": "08-lekin",
+    "speaker": "MUMMY",
+    "start": 36.227,
+    "end": 39.387,
+    "src": "B/media/voice/08-lekin.wav",
+    "words": [
+     {
+      "w": "लेकिन",
+      "s": 36.21,
+      "e": 36.989
+     },
+     {
+      "w": "इस",
+      "s": 37.028,
+      "e": 37.365
+     },
+     {
+      "w": "घर",
+      "s": 37.365,
+      "e": 37.575
+     },
+     {
+      "w": "के",
+      "s": 37.575,
+      "e": 37.786
+     },
+     {
+      "w": "बॉस",
+      "s": 37.786,
+      "e": 38.123
+     },
+     {
+      "w": "तो",
+      "s": 38.123,
+      "e": 38.354
+     },
+     {
+      "w": "आप",
+      "s": 38.354,
+      "e": 38.796
+     },
+     {
+      "w": "हो",
+      "s": 38.796,
+      "e": 39.007
+     },
+     {
+      "w": "ना?",
+      "s": 39.007,
+      "e": 39.281
+     }
+    ]
+   },
+   {
+    "id": "09-raat",
+    "speaker": "KID",
+    "start": 41.487,
+    "end": 44.149,
+    "src": "fix/night-B-4/media/voice/09-raat.wav",
+    "words": [
+     {
+      "w": "रात",
+      "s": 41.466,
+      "e": 42.14
+     },
+     {
+      "w": "में",
+      "s": 42.14,
+      "e": 42.488
+     },
+     {
+      "w": "आप",
+      "s": 42.659,
+      "e": 42.83
+     },
+     {
+      "w": "बॉस",
+      "s": 43.002,
+      "e": 43.174
+     },
+     {
+      "w": "हो।",
+      "s": 43.345,
+      "e": 43.517
+     }
+    ]
+   }
+  ],
+  "shots": [
+   {
+    "id": "01",
+    "start": 0.0,
+    "end": 1.98,
+    "what": "front door, Papa's hand on his head: Papa's line"
+   },
+   {
+    "id": "02",
+    "start": 1.98,
+    "end": 2.4,
+    "what": "chair edge insert: little feet dangle (hard cut, comic beat)"
+   },
+   {
+    "id": "03",
+    "start": 2.4,
+    "end": 6.25,
+    "what": "low angle, sunglasses, chest out: boss line"
+   },
+   {
+    "id": "04",
+    "start": 6.25,
+    "end": 7.65,
+    "what": "reverse: Mummy stops, raises an eyebrow"
+   },
+   {
+    "id": "05",
+    "start": 7.65,
+    "end": 9.45,
+    "what": "child-height wide: he slides off the chair, hands on hips (chair slide)"
+   },
+   {
+    "id": "06",
+    "start": 9.45,
+    "end": 10.65,
+    "what": "over his shoulder: Mummy on the sofa with her phone"
+   },
+   {
+    "id": "07",
+    "start": 10.65,
+    "end": 11.75,
+    "what": "insert: little index finger raised"
+   },
+   {
+    "id": "08",
+    "start": 11.75,
+    "end": 16.04,
+    "what": "two-shot: phone line"
+   },
+   {
+    "id": "09",
+    "start": 16.04,
+    "end": 17.54,
+    "what": "close-up: she puts the phone down, amused (phone on the table)"
+   },
+   {
+    "id": "10",
+    "start": 17.54,
+    "end": 18.94,
+    "what": "table insert: her hand reaches for a biscuit (plate)"
+   },
+   {
+    "id": "11",
+    "start": 18.94,
+    "end": 21.54,
+    "what": "side medium: biscuit line"
+   },
+   {
+    "id": "12",
+    "start": 21.54,
+    "end": 23.04,
+    "what": "Mummy close-up: suppressed smile (hold)"
+   },
+   {
+    "id": "13",
+    "start": 23.04,
+    "end": 25.04,
+    "what": "NIGHT, hard cut: locked wide corridor, warm room light, dark corridor; music gone"
+   },
+   {
+    "id": "14",
+    "start": 25.04,
+    "end": 27.24,
+    "what": "floor level: little feet, a tentative step, stop, retreat (cloth only, no footsteps)"
+   },
+   {
+    "id": "15",
+    "start": 27.24,
+    "end": 29.677,
+    "what": "rear three-quarter, leaning out of the doorway: 'Mummy...'"
+   },
+   {
+    "id": "16",
+    "start": 29.677,
+    "end": 36.027,
+    "what": "Mummy enters frame: her line, then his"
+   },
+   {
+    "id": "17",
+    "start": 36.027,
+    "end": 39.487,
+    "what": "side two-shot, she bends: her line"
+   },
+   {
+    "id": "18",
+    "start": 39.487,
+    "end": 44.749,
+    "what": "MCU: 2 s pause, he looks away: his line; she smiles"
+   },
+   {
+    "id": "19",
+    "start": 44.749,
+    "end": 50.049,
+    "what": "hands only: his tiny hand curls round two of her fingers, they walk; hold, fade"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 2.38,
+    "sound": "glint (sunglasses, ours)",
+    "gain_db": -14
+   },
+   {
+    "t": 8.1,
+    "sound": "chair slide (Freesound 232932)",
+    "gain_db": 0
+   },
+   {
+    "t": 16.59,
+    "sound": "phone set down on the table (Freesound 552615)",
+    "gain_db": 0
+   },
+   {
+    "t": 17.99,
+    "sound": "biscuit plate slide (Freesound 275584)",
+    "gain_db": 0
+   },
+   {
+    "t": 25.54,
+    "sound": "cloth rustle: tentative step (Freesound 481075)",
+    "gain_db": 0
+   },
+   {
+    "t": 26.49,
+    "sound": "cloth rustle: retreat (Freesound 481075)",
+    "gain_db": 0
+   },
+   {
+    "t": 29.677,
+    "sound": "cloth rustle: Mummy comes to the doorway (Freesound 481075)",
+    "gain_db": 0
+   }
+  ],
+  "master": {
+   "lufs": -14.2,
+   "true_peak": -2.0
+  }
+ }
+}
