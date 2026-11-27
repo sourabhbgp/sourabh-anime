@@ -1,0 +1,74 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "18-nohand",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-18.png"
+   ],
+   "out": "projects/chhota-sourabh/ep01-boss/step2/shots/18/raw/nohand.png",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Change ONLY: the boy's raised right arm (picture-left, hand on his head) now hangs down relaxed at his side, hand open by his thigh. Where his hand was on his head, draw his black spiky hair continuing exactly as the hair around it. His head shape, head angle, hair outline and every hair strand, ears and face stay exactly as in image 1, pixel for pixel. His left hand still holds the shirt hem. The mother is unchanged. Everything else stays exactly as in image 1. Eyes dry, no tears. No text."
+  },
+  {
+   "id": "18-mid2",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-18.png"
+   ],
+   "out": "projects/chhota-sourabh/ep01-boss/step2/shots/18/raw/mid2.png",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Change ONLY: the boy's right hand (picture-left) is lifted a little off his head: open hand beside his head at ear height, a small gap between hand and hair, five fingers. Where his hand was on his hair, draw his black spiky hair continuing as the hair around it. His head shape, head angle, hair outline and every hair strand, ears and face stay exactly as in image 1, pixel for pixel. The mother is unchanged. Everything else stays exactly as in image 1. Eyes dry, no tears. No text."
+  },
+  {
+   "id": "18-eyesup",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-18.png"
+   ],
+   "out": "projects/chhota-sourabh/ep01-boss/step2/shots/18/raw/eyesup.png",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Change ONLY: the boy's eyes and mouth only: his eyes open wide and look up at his mother (irises toward picture-right and up), brows lifted a little, mouth a small closed neutral line (caught, no smile). Eye outlines stay in place. His head shape, head angle, hair outline and every hair strand, ears stay exactly as in image 1, pixel for pixel. The mother is unchanged. Everything else stays exactly as in image 1. Eyes dry, no tears. No text."
+  },
+  {
+   "id": "18-kblink",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-18.png"
+   ],
+   "out": "projects/chhota-sourabh/ep01-boss/step2/shots/18/raw/kblink.png",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Change ONLY: the boy's eyes are fully closed in a soft blink: each eye one curved lash line, plain smooth skin where the eye was (no trace of the iris or eye outline), same brows, mouth a small closed line. His head shape, head angle, hair outline and every hair strand, ears stay exactly as in image 1, pixel for pixel. The mother is unchanged. Everything else stays exactly as in image 1. Eyes dry, no tears. No text."
+  },
+  {
+   "id": "18-msmile2",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-18.png"
+   ],
+   "out": "projects/chhota-sourabh/ep01-boss/step2/shots/18/raw/msmile2.png",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Change ONLY: the mother's smile grows a little warmer: her closed-lip smile slightly wider, cheeks lifted a little, eyes open with irises visible, still looking at the boy. She is about 30: smooth young skin under and beside her eyes, NO lines, creases or wrinkles under or beside the eyes. Her head, hair, body and hands stay exactly as they are. The boy is unchanged. Everything else stays exactly as in image 1. Eyes dry, no tears. No text."
+  },
+  {
+   "id": "16-boypeek2",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-16.png"
+   ],
+   "out": "projects/chhota-sourabh/ep01-boss/step2/shots/16/raw/boypeek2.png",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Change ONLY: the little boy leans clearly out of the doorway toward his mother: his head and shoulders come out past the door edge to the right by about 8 percent of the frame width (his head now in front of the door edge), body tilted toward her, both hands still holding the door edge, same worried face looking up at her. His feet stay where they are. The mother and the door are unchanged. Everything else stays exactly as in image 1. Eyes dry, no tears. No text."
+  },
+  {
+   "id": "16-mum-p12",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-16.png",
+    "projects/chhota-sourabh/ep01-boss/step2/shots/16/raw/mum-p1.png",
+    "projects/chhota-sourabh/ep01-boss/step2/shots/16/raw/mum-p2.png"
+   ],
+   "out": "projects/chhota-sourabh/ep01-boss/step2/shots/16/raw/mum-p12.png",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Change ONLY: the mother is walking in from the right. Draw her exactly HALFWAY between her pose in image 2 and her pose in image 3: halfway in position, body lean, stride and arm swing, the same nightdress, dupatta and face as in those images, head turned to the boy with the same soft smile. Where she is not, the blue wall and doorway frame continue. The boy and the doorway are unchanged. Everything else stays exactly as in image 1. Eyes dry, no tears. No text."
+  },
+  {
+   "id": "16-mum-p23",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-16.png",
+    "projects/chhota-sourabh/ep01-boss/step2/shots/16/raw/mum-p2.png"
+   ],
+   "out": "projects/chhota-sourabh/ep01-boss/step2/shots/16/raw/mum-p23.png",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Change ONLY: the mother is walking in from the right. Draw her exactly HALFWAY between her pose in image 2 and her pose in image 1: halfway in position, body lean, stride and arm swing, the same nightdress, dupatta and face as in those images, head turned to the boy with the same soft smile. Where she is not, the blue wall and doorway frame continue. The boy and the doorway are unchanged. Everything else stays exactly as in image 1. Eyes dry, no tears. No text."
+  }
+ ]
+}

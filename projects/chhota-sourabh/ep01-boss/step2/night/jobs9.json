@@ -1,0 +1,15 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "16-clean",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-16.png"
+   ],
+   "out": "projects/chhota-sourabh/ep01-boss/step2/shots/16/raw/clean.png",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Change ONLY: remove the mother completely: where she stood, draw the dark blue wall, the door frame edge, the framed flower picture and the floor continuing exactly as around them. The boy at the door stays exactly as he is. Everything else stays exactly as in image 1. No text."
+  }
+ ]
+}

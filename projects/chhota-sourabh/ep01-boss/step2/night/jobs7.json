@@ -1,0 +1,23 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "17-mo2",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-17.png"
+   ],
+   "out": "projects/chhota-sourabh/ep01-boss/step2/shots/17/raw/m-o2.png",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Change ONLY: the mother's mouth only: a small soft rounded mouth as she says 'o', the opening small and relaxed (not pursed, not a kiss, not surprised), the corners of her lips still turned up in her warm playful smile. The mouth is the same size as her smile in image 1. Her eyes, eyelids, brows, cheeks, blush, nose, hair and head stay exactly as in image 1. The boy is unchanged. Everything else stays exactly as in image 1. Eyes dry, no tears. No text."
+  },
+  {
+   "id": "17-to2",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/step2/shots/17/raw/tilt-closed.png"
+   ],
+   "out": "projects/chhota-sourabh/ep01-boss/step2/shots/17/raw/t-o2.png",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Change ONLY: the mother's mouth only: a small soft rounded mouth as she says 'o', the opening small and relaxed (not pursed, not a kiss, not surprised), the corners of her lips still turned up in her warm playful smile. The mouth is the same size as her smile in image 1. Her eyes, eyelids, brows, cheeks, blush, nose, hair and head stay exactly as in image 1. The boy is unchanged. Everything else stays exactly as in image 1. Eyes dry, no tears. No text."
+  }
+ ]
+}

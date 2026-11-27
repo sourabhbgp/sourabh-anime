@@ -1,8 +1,10 @@
 """Chhota Sourabh ep 01 "Ghar Ka Naya Boss": complete audio mix, version A (Bholu) or B (Mini).
 
-Usage (from ep01-boss/audio): ../../../../.venv-voice/bin/python tools/build.py A|B
+Usage (from ep01-boss/audio): ../../../../.venv-voice/bin/python tools/build.py A|B|A2
 Writes <V>-<name>.wav (master), stems/<V>/*.wav, timing-<V>.json. Everything is placed on a timeline built from
 the shot table in SCRIPT-SOURABH.md, stretched to the real line lengths (the audio is the timing master).
+A2 (2026-11-27, AUDIO-FIX-BRIEF.md) = A's takes and levels on the trimmed timeline: 1.41 s less no-voice stretch
+after the boss line, the approved picture edits in the shot list, and every word measured on the dry clip (align.py).
 """
 import io, json, subprocess, sys
 from pathlib import Path
@@ -12,7 +14,8 @@ from scipy.signal import fftconvolve, butter, sosfilt
 SR = 48000
 HERE = Path(__file__).resolve().parent.parent  # audio/
 V = sys.argv[1]
-NAME = {"A": "bholu", "B": "mini"}[V]
+NAME = {"A": "bholu", "B": "mini", "A2": "bholu"}[V]
+A2 = V == "A2"
 rng = np.random.default_rng(7)
 
 
@@ -66,7 +69,7 @@ SRCS = {  # beat -> (split folder, tempo)
           "06-kyahua": "A", "07-bathroom": "A", "08-lekin": "B", "09-raat": "A"},
     "B": {"01-papa": "fix/day-open-1", "02-boss": "B", "03-phone": "B", "04-biscuit": "B", "05-mummy": "fix/night-B-4",
           "06-kyahua": "A", "07-bathroom": "fix/night-B-4", "08-lekin": "B", "09-raat": "fix/night-B-4"},
-}[V]
+}[V[0]]
 TEMPO = {"02-boss": 1.06}  # the hook: his line a touch quicker (natural kid read was 3.4 s)
 LEVEL = {"05-mummy": -1.5, "07-bathroom": -1.0, "09-raat": -1.0, "06-kyahua": -1.0, "08-lekin": -0.5}  # LU vs scene
 SPEECH = -21.0  # active-speech RMS dBFS every line is matched to before the master gain
@@ -88,6 +91,10 @@ for bid, folder in SRCS.items():
     beats[bid] = {"x": x, "dur": len(x) / SR, "speaker": speaker,
                   "words": [{"w": w["w"], "s": w["s"] / tempo - off, "e": w["e"] / tempo - off} for w in words],
                   "src": f"{folder}/media/voice/{bid}.wav"}
+    if A2:  # measure every word on the dry clip as placed (the split's own word times were off by up to 0.5 s)
+        sys.path.insert(0, str(HERE / "tools")); from align import align
+        beats[bid]["words"], _ = align(x, SR, [w["w"] for w in words])
+        beats[bid]["words_measured"] = True
 
 # ---------- timeline (shot table, stretched to the real lines) ----------
 shots, place = [], {}
@@ -105,19 +112,32 @@ def line(bid, at):
 
 
 e = line("01-papa", 0.08)
-shot("01", e + 0.02, "front door, Papa's hand on his head: Papa's line")
-shot("02", 0.42, "chair edge insert: little feet dangle (hard cut, comic beat)")
+if A2:  # cut 01 to 02 at Papa's line end (1.78 measured), 03 on the same frame as A (2.40)
+    shot("01", 1.80, "front door, Papa's hand on his head: Papa's line")
+    shot("02", 0.60, "chair edge insert: little feet dangle (hard cut, comic beat)")
+else:
+    shot("01", e + 0.02, "front door, Papa's hand on his head: Papa's line")
+    shot("02", 0.42, "chair edge insert: little feet dangle (hard cut, comic beat)")
 e = line("02-boss", t + 0.30)  # sunglasses reveal: glint + music entry in the first 0.3 s
 shot("03", e - shots[-1]["end"] + 0.25, "low angle, sunglasses, chest out: boss line")
-shot("04", 1.40, "reverse: Mummy stops, raises an eyebrow")
-shot("05", 1.80, "child-height wide: he slides off the chair, hands on hips (chair slide)")
-shot("06", 1.20, "over his shoulder: Mummy on the sofa with her phone")
-s07 = t
-e = line("03-phone", t + 1.10)
-shot("07", 1.10, "insert: little index finger raised")
-shot("08", e - t + 0.30, "two-shot: phone line")
-shot("09", 1.50, "close-up: she puts the phone down, amused (phone on the table)")
-shot("10", 1.40, "table insert: her hand reaches for a biscuit (plate)")
+if A2:
+    # the trim: 1.41 s out of the no-voice stretch (A: 04 1.40 + 05 1.80 + 06 1.20 + 07 1.10 = 5.50 s; A2: 4.09 s).
+    # 06 = 1.59 puts the night cut where Hand Trolley sits in the rest before the note at 20.05 s (checked below).
+    shot("04", 1.10, "reverse: Mummy stops, raises an eyebrow")
+    shot("05", 1.40, "child-height wide: he slides off the chair, hands on hips (chair slide)")
+    shot("06", 1.59, "over his shoulder: Mummy on the sofa with her phone (07 finger insert deleted, its time is here)")
+    e = line("03-phone", t)
+    shot("08", e - t + 0.30, "two-shot: phone line (his finger rises inside this shot)")
+    shot("09", 2.90, "one table plate: she lays the phone face-down, then her hand travels to the biscuits (09 and 10 merged)")
+else:
+    shot("04", 1.40, "reverse: Mummy stops, raises an eyebrow")
+    shot("05", 1.80, "child-height wide: he slides off the chair, hands on hips (chair slide)")
+    shot("06", 1.20, "over his shoulder: Mummy on the sofa with her phone")
+    e = line("03-phone", t + 1.10)
+    shot("07", 1.10, "insert: little index finger raised")
+    shot("08", e - t + 0.30, "two-shot: phone line")
+    shot("09", 1.50, "close-up: she puts the phone down, amused (phone on the table)")
+    shot("10", 1.40, "table insert: her hand reaches for a biscuit (plate)")
 e = line("04-biscuit", t + 0.15)
 shot("11", e - t + 0.20, "side medium: biscuit line")
 shot("12", 1.50, "Mummy close-up: suppressed smile (hold)")
@@ -127,8 +147,14 @@ shot("14", 2.20, "floor level: little feet, a tentative step, stop, retreat (clo
 e = line("05-mummy", t + 0.40)
 shot("15", e - t + 0.50, "rear three-quarter, leaning out of the doorway: 'Mummy...'")
 e = line("06-kyahua", t + 0.60)
+her_end = place["06-kyahua"] + beats["06-kyahua"]["words"][-1]["e"]
 e = line("07-bathroom", e + 0.35)
-shot("16", e - t + 0.30, "Mummy enters frame: her line, then his")
+if A2:  # split: wide for her line, closer on him for his; the cut just after her last word
+    cut16 = round(her_end + 0.15, 2)
+    shot("16", cut16 - t, "wide: Mummy enters frame from the right: 'Kya hua boss?'")
+    shot("16b", e + 0.30 - t, "closer on him at the door jamb: 'Bathroom jaana hai... saath chalo na'")
+else:
+    shot("16", e - t + 0.30, "Mummy enters frame: her line, then his")
 e = line("08-lekin", t + 0.20)
 shot("17", e - t + 0.10, "side two-shot, she bends: her line")
 e = line("09-raat", t + 2.00)  # the 2 s pause he wrote
@@ -137,6 +163,8 @@ GRIP = t
 shot("19", 5.30, "hands only: his tiny hand curls round two of her fingers, they walk; hold, fade")
 TOTAL = t
 N = int(TOTAL * SR) + 1
+S = {s["id"]: s for s in shots}
+FADE = 1.2 if A2 else 2.5  # picture fade at the end (approved 1.2 s for A2)
 
 
 def track():
@@ -238,9 +266,9 @@ put(day, fades(birds, 0.5, 0.02), 0, pan=0.0)
 far = level(filt(seg("fs-612272_13578264.mp3", 20.0, D), 120, 1800), -33)  # far traffic wash through the wall
 put(day, fades(far * drift(far.shape[1], 2.0, 0.12, 13), 0.5, 0.02), 0)
 # one far scooter pass in the long silent stretch after the hook (outside, through the wall)
-sc = filt(seg("fs-450702_612689.mp3", 4.0, 5.0), 150, 2200)
+sc = filt(seg("fs-450702_612689.mp3", 4.0, 4.4 if A2 else 5.0), 150, 2200)  # A2: gone before the phone line
 sc = level(sc, -27) ; sc = fades(sc, 1.2, 1.5)
-put(day, sc, shots[3]["start"] - 0.4)
+put(day, sc, S["04"]["start"] - 0.4)
 day *= under_lines(-3.0)
 
 # ---------- night bed (NIGHT to end) ----------
@@ -287,20 +315,35 @@ def glint():
     return fades(out / np.abs(out).max(), 0.002, 0.1)
 
 
-s02, s03 = shots[1], shots[2]
+s03 = S["03"]
 cue("glint (sunglasses, ours)", glint(), s03["start"] - 0.02, -14)
 chair = fades(load(HERE / "src/sfx/fs-232932_4211564.mp3")[int(2.75 * SR):int(3.6 * SR)], 0.01, 0.15)
-cue("chair slide (Freesound 232932)", level(filt(chair, 120, 9000), -10), shots[4]["start"] + 0.45, 0)
+cue("chair slide (Freesound 232932)", level(filt(chair, 120, 9000), -10), S["05"]["start"] + 0.45, 0)
 tab = fades(load(HERE / "src/sfx/fs-552615_9961300.mp3")[int(0.33 * SR):], 0.005, 0.1)
-cue("phone set down on the table (Freesound 552615)", level(tab, -12), shots[8]["start"] + 0.55, 0)
-plate = fades(load(HERE / "src/sfx/fs-275584_3191786.mp3")[int(1.0 * SR):int(2.0 * SR)], 0.02, 0.2)
-cue("biscuit plate slide (Freesound 275584)", level(filt(plate, 150), -14), shots[9]["start"] + 0.45, 0)
+cue("phone set down on the table (Freesound 552615)", level(tab, -12), S["09"]["start"] + 0.55, 0)
+
+
+def rim_tick():
+    """a fingertip touching a steel plate rim: soft contact thump + a short, damped metal ring (ours)"""
+    r = np.random.default_rng(5); tt = np.arange(int(0.25 * SR)) / SR
+    ring = sum(a * np.sin(2 * np.pi * f * tt + r.uniform(0, 6)) * np.exp(-tt * d)
+               for f, a, d in [(1870, 1.0, 38), (3240, 0.55, 55), (4910, 0.3, 75), (6880, 0.12, 95)])
+    thump = filt(r.standard_normal(len(tt)) * np.exp(-tt * 160), 200, 1600)
+    x = 0.35 * ring / np.abs(ring).max() + thump / np.abs(thump).max()
+    return fades(x, 0.001, 0.08)
+
+
+if A2:  # the plate never moves: a soft tick at the reach instead of the slide
+    cue("fingertip tick on the steel plate rim (ours)", level(rim_tick(), -20), S["09"]["start"] + 1.95, 0)
+else:
+    plate = fades(load(HERE / "src/sfx/fs-275584_3191786.mp3")[int(1.0 * SR):int(2.0 * SR)], 0.02, 0.2)
+    cue("biscuit plate slide (Freesound 275584)", level(filt(plate, 150), -14), shots[9]["start"] + 0.45, 0)
 cl = load(HERE / "src/sfx/fs-481075_6652872.mp3")
 def rustle(a, d=0.45):
     return fades(filt(cl[int(a * SR):int((a + d) * SR)], 300, 8000), 0.05, 0.15)
-cue("cloth rustle: tentative step (Freesound 481075)", level(rustle(1.6), -22), shots[13]["start"] + 0.5, 0, 0.1, True)
-cue("cloth rustle: retreat (Freesound 481075)", level(rustle(6.9, 0.4), -24), shots[13]["start"] + 1.45, 0, 0.1, True)
-cue("cloth rustle: Mummy comes to the doorway (Freesound 481075)", level(rustle(18.1, 0.6), -25), shots[15]["start"] + 0.0, 0, -0.2, True)
+cue("cloth rustle: tentative step (Freesound 481075)", level(rustle(1.6), -22), S["14"]["start"] + 0.5, 0, 0.1, True)
+cue("cloth rustle: retreat (Freesound 481075)", level(rustle(6.9, 0.4), -24), S["14"]["start"] + 1.45, 0, 0.1, True)
+cue("cloth rustle: Mummy comes to the doorway (Freesound 481075)", level(rustle(18.1, 0.6), -25), S["16"]["start"] + 0.0, 0, -0.2, True)
 
 # ---------- music ----------
 mus = track()
@@ -309,6 +352,9 @@ ht = load(HERE / "src/music/hand-trolley.mp3", mono=False)
 m_in = s03["start"] - 0.02
 mlen = NIGHT - m_in + 0.02
 day_m = ht[:, int(0.48 * SR):int(0.48 * SR) + int(mlen * SR)]
+stop_at = 0.48 + NIGHT - 0.02 - m_in  # where in the track the hard stop falls (centre of the fade-out)
+if A2:  # the rest between notes in Hand Trolley is 19.93-20.04 s; the note after it starts at 20.05
+    assert 19.93 <= stop_at <= 20.02, stop_at
 day_m = filt(day_m, 60)
 put(mus, level(day_m, 0), m_in)
 # end: Reunited, soft piano, faded in after his last line under the hand grip
@@ -368,6 +414,11 @@ for _ in range(4):
 print(f"{V}: total {TOTAL:.2f} s, night cut {NIGHT:.2f}, integrated {I:.1f} LUFS, true peak {TP:.1f} dBTP")
 
 timing = {"version": V, "kid_voice": NAME, "total": round(TOTAL, 3), "night_cut": round(NIGHT, 3), "grip": round(GRIP, 3),
+          **({"trim": {"at": round(S["04"]["start"], 3), "removed_s": 1.41, "from": "A",
+                       "note": "no-voice stretch after the boss line: 04 1.40>1.10, 05 1.80>1.40, 06+07 2.30>1.59; everything after moves 1.41 s earlier"},
+              "fade_out": {"start": round(TOTAL - FADE, 3), "dur": FADE},
+              "words_measured": "align.py on each dry clip (Whisper word boundaries snapped to the voice's own onsets and pauses)"}
+             if A2 else {}),
           "music": [{"track": "Hand Trolley (Kevin MacLeod)", "in": round(m_in, 3), "out": round(NIGHT, 3)},
                     {"track": "Reunited (Kevin MacLeod)", "in": round(end_in, 3), "out": round(TOTAL, 3)}],
           "beats": [{"id": b, "speaker": beats[b]["speaker"], "start": round(place[b], 3), "end": round(place[b] + beats[b]["dur"], 3),

@@ -1,0 +1,19 @@
+{
+ "defaults": {
+  "aspect": "9:16",
+  "board": "projects/chhota-sourabh/character"
+ },
+ "jobs": [
+  {
+   "id": "PAPA-shot01",
+   "out": "projects/chhota-sourabh/character/frames/PAPA-shot01.png",
+   "refs": [
+    "projects/chhota-sourabh/character/frames/PL-door.png",
+    "brand/characters/chhota-sourabh/master.png",
+    "projects/chhota-sourabh/character/frames/PAPA.png"
+   ],
+   "note": "shot 01 test: Papa's hand on his head at the front door",
+   "prompt": "A single film frame, vertical 9:16, no text anywhere. EXACTLY the art style, the house and the light of the attached front-door picture (first image): the open wooden main door, morning daylight. Tight close-up at a 4 year old's eye height. CHHOTA SOURABH (the attached little boy, exactly as in his sheet: spiky jet-black hair, his RIGHT eye GOLD on the LEFT of the picture, his LEFT eye BROWN, navy tee with mustard collar) fills the lower half of the frame, head and shoulders, looking UP with big serious eyes, proud and attentive, as if given a very important job. PAPA (the attached father: light blue short-sleeved shirt, brown leather strap watch on his LEFT wrist) is only partly in frame: we see his shirt from the chest down on the right side of the frame, his face is OUT of frame above. His big warm LEFT hand, with the watch, rests gently on top of the boy's hair (palm down, fingers spread a little into the hair, five fingers, natural). The office bag strap is visible on his shoulder edge. The open door and daylight behind them, softly out of focus."
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "19-h1",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Image 2 is only a rough motion guide for the pose (ignore its framing, size and softness). Change ONLY: add the child's small hand and forearm entering from the bottom-left corner of the frame, pose as in image 2: navy sleeve with a yellow cuff at the very bottom-left edge, chubby small forearm rising diagonally, small hand open, palm up-forward, fingers loosely spread, still well below her fingertips (a wide gap of dark floor between them). Five fingers, thumb on the upper side. Her hand stays exactly as in image 1. Everything else stays exactly as in image 1 (do not move, redraw, restyle or recolour anything else). No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/alone.png",
+    "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/cells/c05.png"
+   ],
+   "out": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/h1.png"
+  },
+  {
+   "id": "19-h2",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Image 2 is only a rough motion guide for the pose (ignore its framing, size and softness). Change ONLY: add the child's small hand and forearm reaching up from the bottom-left corner, pose as in image 2: navy sleeve with a yellow cuff at the bottom-left edge, chubby forearm rising diagonally, small open hand reaching up toward her index and middle fingertips, his fingertips a small gap below hers, not touching yet. Five fingers, thumb on the upper side. Her hand stays exactly as in image 1. Everything else stays exactly as in image 1 (do not move, redraw, restyle or recolour anything else). No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/alone.png",
+    "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/cells/c07.png"
+   ],
+   "out": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/h2.png"
+  },
+  {
+   "id": "19-h3",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Image 2 is only a rough motion guide for the pose (ignore its framing, size and softness). Change ONLY: add the child's small hand and forearm reaching up from the bottom-left corner, pose as in image 2: navy sleeve with a yellow cuff at the bottom-left edge, his small open hand now touching the tips of her index and middle fingers from below, his fingers just starting to bend around them. Five fingers, thumb on the upper side. Her hand stays exactly as in image 1. Everything else stays exactly as in image 1 (do not move, redraw, restyle or recolour anything else). No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/alone.png",
+    "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/cells/c09.png"
+   ],
+   "out": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/h3.png"
+  },
+  {
+   "id": "19-h4",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Image 2 is only a rough motion guide for the pose (ignore its framing, size and softness). Change ONLY: the child's small hand is only HALF closed around her two fingers: his fingers bent about halfway, wrapping loosely around her index and middle fingers, a little gap between his palm and her fingers, his hand slightly lower on her fingers. His arm and sleeve stay where they are. Her hand stays exactly as in image 1. Everything else stays exactly as in image 1 (do not move, redraw, restyle or recolour anything else). No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-19.png",
+    "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/cells/c11.png"
+   ],
+   "out": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/h4.png"
+  },
+  {
+   "id": "19-h6",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Image 2 is only a rough motion guide for the pose (ignore its framing, size and softness). Change ONLY: her fingers close a little around his small hand: her ring and little fingers curl in slightly and her thumb comes in toward his hand, a gentle holding. His hand and arm stay exactly as in image 1. Everything else stays exactly as in image 1 (do not move, redraw, restyle or recolour anything else). No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-19.png",
+    "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/cells/c16.png"
+   ],
+   "out": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/h6.png"
+  },
+  {
+   "id": "14-a-flat",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Image 2 is only a rough motion guide for the pose (ignore its framing, size and softness). Change ONLY: his left foot (picture-left, the lifted one) is set down flat on the warm floor behind the metal threshold strip, side by side with the right foot, sole on the floor, toes relaxed, its soft contact shadow under it; the left leg straight like the right one. The right leg and foot stay exactly as they are. The blue corridor tiles and their reflections stay. Five toes. Everything else stays exactly as in image 1 (do not move, redraw, restyle or recolour anything else). No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-14.png",
+    "projects/chhota-sourabh/ep01-boss/step2/shots/14/raw/cells/c01.png"
+   ],
+   "out": "projects/chhota-sourabh/ep01-boss/step2/shots/14/raw/a-flat.png"
+  },
+  {
+   "id": "14-b-heel",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Image 2 is only a rough motion guide for the pose (ignore its framing, size and softness). Change ONLY: his left foot (picture-left) is just starting to lift: heel raised off the warm floor, toes still touching the floor behind the metal threshold strip, knee bent a little. The right leg and foot stay exactly as they are. Five toes. Everything else stays exactly as in image 1 (do not move, redraw, restyle or recolour anything else). No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-14.png",
+    "projects/chhota-sourabh/ep01-boss/step2/shots/14/raw/cells/c04.png"
+   ],
+   "out": "projects/chhota-sourabh/ep01-boss/step2/shots/14/raw/b-heel.png"
+  },
+  {
+   "id": "14-d-hover",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Image 2 is only a rough motion guide for the pose (ignore its framing, size and softness). Change ONLY: his left foot (picture-left) reaches further forward and hovers right above the metal threshold strip, toes pointing toward the dark blue corridor tile but not touching it, the foot a little lower and closer to camera than now, its soft shadow on the strip below it. The right leg and foot stay exactly as they are. Five toes. Everything else stays exactly as in image 1 (do not move, redraw, restyle or recolour anything else). No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-14.png",
+    "projects/chhota-sourabh/ep01-boss/step2/shots/14/raw/cells/c08.png"
+   ],
+   "out": "projects/chhota-sourabh/ep01-boss/step2/shots/14/raw/d-hover.png"
+  },
+  {
+   "id": "14-e-curl",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Image 2 is only a rough motion guide for the pose (ignore its framing, size and softness). Change ONLY: his left foot (picture-left) hovers right above the metal threshold strip, toes pointing toward the dark blue corridor tile but not touching it, and his toes curl up and back in hesitation; the foot a little lower and closer to camera than now. The right leg and foot stay exactly as they are. Five toes. Everything else stays exactly as in image 1 (do not move, redraw, restyle or recolour anything else). No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-14.png",
+    "projects/chhota-sourabh/ep01-boss/step2/shots/14/raw/cells/c11.png"
+   ],
+   "out": "projects/chhota-sourabh/ep01-boss/step2/shots/14/raw/e-curl.png"
+  }
+ ]
+}

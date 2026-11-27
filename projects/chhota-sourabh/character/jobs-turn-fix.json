@@ -1,0 +1,18 @@
+{
+ "defaults": {
+  "aspect": "16:9",
+  "board": "projects/chhota-sourabh/character"
+ },
+ "jobs": [
+  {
+   "id": "turnaround",
+   "out": "projects/chhota-sourabh/character/frames/turnaround.png",
+   "refs": [
+    "brand/characters/chhota-sourabh/master.png",
+    "projects/chhota-sourabh/character/frames/turnaround.png"
+   ],
+   "note": "turnaround v3: side view eye fixed (facing right shows the GOLD eye)",
+   "prompt": "Redraw the attached turnaround sheet (second image) EXACTLY: same boy, same style, same four views, same scale, same background, no text. Change ONLY view (3), the side profile facing the RIGHT edge of the picture: when he faces right we see the RIGHT side of his face, so the one visible eye is his RIGHT eye, which is GOLD #EAA81A (not brown). Everything else unchanged."
+  }
+ ]
+}

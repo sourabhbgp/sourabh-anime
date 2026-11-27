@@ -1,0 +1,22 @@
+{
+ "jobs": [
+  {
+   "id": "03f-a",
+   "prompt": "IN-PLACE EDIT of image 1, a crop from our anime cartoon: a little boy's two bare feet hanging over the front edge of a cushioned wooden chair, seen from a LOW camera in front of him. Return the SAME picture: same framing and size, same line art, colours, light and style; the cushion, chair wood, rails, the shins and knees stay exactly as they are. Change ONLY the two feet: he happily flexes both feet UP at the ankles (toes pulled up toward his shins), the heels stay where they are. Because the camera is low and in front, we now see the flat SOLES of both feet facing the camera like two small pads: rounded heel at the bottom, the ball of the foot above it, and FIVE small round toes in a row along the TOP edge of each sole, toes pointing up, straight and relaxed (not curled). Big toe on the inner side of each foot (the side toward the middle of the picture), little toe on the outer side. Soles soft pinkish beige, cartoon simple. Same foot size as now. No toenails visible. Everything else identical. No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/step2/day-work/fix2/in-03-feet.png"
+   ],
+   "aspect": "16:9",
+   "out": "projects/chhota-sourabh/ep01-boss/step2/day-work/fix2/03f-a.png"
+  },
+  {
+   "id": "03f-b",
+   "prompt": "IN-PLACE EDIT of image 1, a crop from our anime cartoon: a little boy's two bare feet hanging over the front edge of a cushioned wooden chair, seen from a LOW camera in front of him. Return the SAME picture: same framing and size, same line art, colours, light and style; the cushion, chair wood, rails, the shins and knees stay exactly as they are. Change ONLY the two feet: both feet tip up from the heels in a little proud kick: the heels stay low at the same spot, the toes rise UP, so each foot now stands upright like a paddle and the camera sees its sole flat on: heel pad at the bottom, arch, ball of the foot, and five little toe pads on top pointing up to the ceiling. Biggest toe nearest the middle of the picture on both feet. Clean simple anime feet, same size and skin colour as now, no curled toes, no extra toes. Everything else identical. No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/step2/day-work/fix2/in-03-feet.png"
+   ],
+   "aspect": "16:9",
+   "out": "projects/chhota-sourabh/ep01-boss/step2/day-work/fix2/03f-b.png"
+  }
+ ]
+}

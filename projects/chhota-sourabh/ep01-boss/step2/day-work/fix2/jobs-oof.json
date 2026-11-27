@@ -1,0 +1,22 @@
+{
+ "jobs": [
+  {
+   "id": "05-oof",
+   "prompt": "IN-PLACE EDIT of image 1, a crop from our anime cartoon (a little boy's face). Return the SAME picture: same framing and size, same line art, colours, light and style; hair, eyes, brows, blush, nose, ears and face outline stay exactly as they are. Change ONLY his mouth: a small round 'oof' mouth, a little open O about the size of his current smile's width at most half, dark inside with a hint of tongue, NO teeth, same mouth position. Everything else identical. No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/step2/day-work/fix2/in-05-face.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/chhota-sourabh/ep01-boss/step2/day-work/fix2/05-oof.png"
+  },
+  {
+   "id": "05-oof2",
+   "prompt": "IN-PLACE EDIT of image 1, a crop from our anime cartoon (a little boy's face). Return the SAME picture: same framing and size, same line art, colours, light and style; hair, eyes, brows, blush, nose, ears and face outline stay exactly as they are. Change ONLY his mouth: a small surprised 'oof' mouth as he lands, a little open O about the size of his current smile's width at most half, dark inside with a hint of tongue, NO teeth, same mouth position. Everything else identical. No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/step2/day-work/fix2/in-05-face.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/chhota-sourabh/ep01-boss/step2/day-work/fix2/05-oof2.png"
+  }
+ ]
+}

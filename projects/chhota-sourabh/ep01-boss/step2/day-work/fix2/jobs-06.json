@@ -1,0 +1,23 @@
+{
+ "jobs": [
+  {
+   "id": "06-eyesup",
+   "aspect": "1:1",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/step2/day-work/fix2/in-06-mum.png"
+   ],
+   "out": "projects/chhota-sourabh/ep01-boss/step2/day-work/fix2/06-eyesup.png",
+   "prompt": "IN-PLACE EDIT of image 1, a crop from our anime cartoon (a woman's face, head tilted, looking down at her phone). Return the SAME picture: same framing and size, same line art, colours, light and style. Her head, hair, brows, nose, mouth and smile stay exactly as they are. Change ONLY her eyes: she glances UP at her little son who stands close in front of her, toward the upper RIGHT of the picture. Both irises move up and to the right inside the eyes, touching the upper eyelid, with clear white visible UNDER each iris; the upper eyelids lift a little (eyes a bit more open). Same eye shape and colour. No text."
+  },
+  {
+   "id": "06-tiltmid",
+   "aspect": "9:16",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-06.png",
+    "projects/chhota-sourabh/ep01-boss/step2/day-work/fix2/in-06-tilt.png"
+   ],
+   "out": "projects/chhota-sourabh/ep01-boss/step2/day-work/fix2/06-tiltmid.png",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime cartoon: a little boy seen from behind in the foreground right, his mother on the sofa. Image 2 is the same frame a moment later, his head tilted. Return the SAME picture: same framing and size, same line art, colours, light and style. Draw image 1 with the boy's head EXACTLY HALFWAY between image 1 and image 2: the head tilted half as much as in image 2, the same hair, same sunglasses on his head, same ear. Everything else (his shirt, the room, the mother) identical to image 1. No text."
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "19-h0b",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/h1.png"
+   ],
+   "out": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/h0b.png",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Change ONLY: the child's hand and arm slide straight back down-left along the arm's own direction, toward the bottom-left corner, at EXACTLY the same size and the same hand shape: now only his four fingertips and the top edge of his palm show in the bottom-left corner, everything else of his hand, wrist, arm and sleeve is beyond the frame edge. The mother's hand, the floor with its blue window-light pattern and the corridor stay exactly as in image 1. No text."
+  },
+  {
+   "id": "19-h01b",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/h1.png"
+   ],
+   "out": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/h01b.png",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Change ONLY: the child's hand and arm slide straight back down-left along the arm's own direction, toward the bottom-left corner, at EXACTLY the same size and the same open hand shape: now his whole hand and the wrist show near the bottom-left corner, the forearm and the sleeve are beyond the frame edge. The mother's hand, the floor with its blue window-light pattern and the corridor stay exactly as in image 1. No text."
+  }
+ ]
+}

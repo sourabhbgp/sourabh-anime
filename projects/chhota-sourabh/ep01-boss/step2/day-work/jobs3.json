@@ -1,0 +1,50 @@
+{
+ "jobs": [
+  {
+   "id": "05-clean",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime cartoon. Return the SAME picture: same framing and size, same camera, same line art, colours, light, style and every object exactly where it is. Change ONLY this: REMOVE the little boy completely: show the EMPTY big carved wooden chair behind where he stood: the same carved flower crest, the same vertical back slats continuing exactly as they show at the sides of image 1 and in image 2, the same striped cushion on the seat, the same legs, rails and floor reflections. Nothing else changes. Everything else stays identical. Do not crop, zoom, shift, recolour or restyle anything. No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-05.png",
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-05a.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/chhota-sourabh/ep01-boss/step2/day-work/05/05-clean.png"
+  },
+  {
+   "id": "03-aa2",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime cartoon. Return the SAME picture: same framing and size, same camera, same line art, colours, light, style and every object exactly where it is. Change ONLY this: on the boy's face only: his mouth opens in an 'aa' shape (open mouth, tongue at the bottom) but SMALL: the same width and scale as the small mouth already drawn there now (only taller, about twice as tall). Sunglasses, head, hair and arms unchanged. Everything else stays identical. Do not crop, zoom, shift, recolour or restyle anything. No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/step2/day-work/03/in-03-slight.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/chhota-sourabh/ep01-boss/step2/day-work/03/03-aa2.png"
+  },
+  {
+   "id": "03-chinaa2",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime cartoon. Return the SAME picture: same framing and size, same camera, same line art, colours, light, style and every object exactly where it is. Change ONLY this: on the boy's face only: his mouth opens in an 'aa' shape (open mouth, tongue at the bottom) but SMALL: the same width and scale as the small mouth already drawn there now (only taller, about twice as tall). Sunglasses, head, hair and arms unchanged. Everything else stays identical. Do not crop, zoom, shift, recolour or restyle anything. No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/step2/day-work/03/in-03-chinslight.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/chhota-sourabh/ep01-boss/step2/day-work/03/03-chinaa2.png"
+  },
+  {
+   "id": "12-snort2a",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime cartoon. Return the SAME picture: same framing and size, same camera, same line art, colours, light, style and every object exactly where it is. Change ONLY this: on the woman's EYES only: keep the held-in snort (puffed cheeks, pressed lips, lifted shoulders) but her eyes are visibly OPEN: squeezed only half by the smile, the brown irises and their white highlights clearly showing in both eyes, looking toward picture-right as before. Never closed crescent eyes. Everything else stays identical. Do not crop, zoom, shift, recolour or restyle anything. No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/step2/shots/12/12_face-snort.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/chhota-sourabh/ep01-boss/step2/day-work/12/12-snort2a.png"
+  },
+  {
+   "id": "12-snort2b",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime cartoon. Return the SAME picture: same framing and size, same camera, same line art, colours, light, style and every object exactly where it is. Change ONLY this: on the woman's EYES only: keep the held-in snort (puffed cheeks, pressed lips, lifted shoulders) but her eyes are visibly OPEN: squeezed only half by the smile, the brown irises and their white highlights clearly showing in both eyes, looking toward picture-right as before. Never closed crescent eyes. Everything else stays identical. Do not crop, zoom, shift, recolour or restyle anything. No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/step2/shots/12/12_face-snort.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/chhota-sourabh/ep01-boss/step2/day-work/12/12-snort2b.png"
+  }
+ ]
+}

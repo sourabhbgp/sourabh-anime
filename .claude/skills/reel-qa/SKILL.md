@@ -60,6 +60,13 @@ The render (`out/*.mp4`), the storyboard (`STORYBOARD*.md`: shots, times, overla
   every 3rd frame of every face at 2x; step through every transition frame by frame. A dissolve between two different
   drawings of one face (two noses, four eyes for a few frames) is major: hard cut on the hold or same-plate change.
 
+- **Lip sync at phone size** (Chhota Sourabh ep 01, 2026-11-27: timing passed QA, Sourabh saw "completely off"): view each
+  talking shot at phone size and confirm the mouth VISIBLY changes per syllable; a tiny or near-identical mouth set, or a
+  head swap mid-line, fails even when the timing is right.
+- **Every drawing, not every shot** (same reel: extra fingers left under a pasted hand passed two rounds): for drawn
+  in-betweens, check each unique drawing at full size (diff against the shot's base to find pasted regions; count
+  digits; look for ghost limbs, doubled outlines, seams, eye colour) before any render goes to Sourabh.
+
 ## 3. Say-see sync (one row per spoken line)
 
 `time | words (romanized) | on screen | verdict`, where the verdict is one of:

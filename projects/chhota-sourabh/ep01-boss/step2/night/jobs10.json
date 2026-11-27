@@ -1,0 +1,15 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "16-a4",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-16.png"
+   ],
+   "out": "projects/chhota-sourabh/ep01-boss/step2/shots/16/raw/mum-a4.png",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Change ONLY: the mother is one small step before her place: her whole figure about 35 pixels further to picture-right than in image 1, finishing her last step (back foot lifting, weight on the front foot), arms a little in motion. Same outfit, same dupatta, same claw clip, same face and expression, same size. Everything else stays exactly as in image 1 (the framed flower picture, the door, the boy stay pixel for pixel). Eyes dry, no tears. No text."
+  }
+ ]
+}

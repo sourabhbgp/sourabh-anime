@@ -1,66 +1,2880 @@
 {
  "repo": "datasets/sourabhbgp1994/sourabh-anime-media",
- "commit": "6a32f9f1d139ca2d88c9cda163a1002dc02305df",
+ "commit": "022ef407edeb3606f8d306b7d6d1cafd44e0bc79",
  "files": [
   {
-   "path": "projects/chhota-sourabh/cute-face/frames/CF-1.png",
-   "size": 1451319,
-   "sha256": "1200308572f7a7076d99ff9e37adb15184c99a7cf6af9662a52651fed490deb4",
-   "git_sha1": "c52007778e274290ffdf3032c38ab7972b044721"
+   "path": "projects/chhota-sourabh/character/frames/MM-3.png",
+   "size": 2339931,
+   "sha256": "d10c71de7219f6ee3ffa6641075bddcff21d500cb2a43cd600446e67696e8fcb",
+   "git_sha1": "e04978634eb1c1368aabeb459d8ca33215c7451a"
   },
   {
-   "path": "projects/chhota-sourabh/cute-face/frames/CF-2.png",
-   "size": 1470222,
-   "sha256": "2a92e243961296f3b59b1975e0768c2cf4a6ae5fc1fe80027ae1e3d1cff730ee",
-   "git_sha1": "f4cceec148587cc8933e0666221f88831c1eb98f"
+   "path": "projects/chhota-sourabh/character/frames/PAPA-shot01.png",
+   "size": 1915099,
+   "sha256": "9fe3a0fddb3f82e3857d229f2e481985bad736d16e45791f06b1a9d3931460f5",
+   "git_sha1": "42d0612f6f835e085cb0e0fbc0f5877d74c43918"
   },
   {
-   "path": "projects/chhota-sourabh/cute-face/frames/CF-3.png",
-   "size": 1454421,
-   "sha256": "2832a26c95d53531d2d5f0e19b51c6139303c97c33a6a5830900227c8faf13fd",
-   "git_sha1": "d1d7ea4b6f66868185b6bd10c839a7ae45c8d2b5"
+   "path": "projects/chhota-sourabh/character/frames/PAPA.png",
+   "size": 1672056,
+   "sha256": "c57357bded1ef16a29e20bf432d4570070894786b3d82bea7aaeccb9f38fd25d",
+   "git_sha1": "3f9e0513b241b3b68c37e51d83795b2be4ed0ceb"
   },
   {
-   "path": "projects/chhota-sourabh/cute-face/frames/codex-images.jsonl",
+   "path": "projects/chhota-sourabh/character/frames/PL-bedroom.png",
+   "size": 1585905,
+   "sha256": "61b4669522671f3c975a75730a27fb6032e9244ef827d1b94a437c3bc2cf861b",
+   "git_sha1": "6db0bffbdd25727918c3a4d8bf14978a94900b72"
+  },
+  {
+   "path": "projects/chhota-sourabh/character/frames/PL-chair.png",
+   "size": 2064732,
+   "sha256": "7759a2fc81e3478b6e2c203fed28ec11fb3c68df9998ce0c290bd579f2436729",
+   "git_sha1": "64c35f7cbfb86eb2dbd6b7d93924ffffab97e989"
+  },
+  {
+   "path": "projects/chhota-sourabh/character/frames/PL-corridor.png",
+   "size": 1510599,
+   "sha256": "9f1e4349857a2d178f2961a1c03e451ff38e0b9963d662b70b4e3261b1949b4b",
+   "git_sha1": "de25296268c2feee8af01b006a0420144b4ab0f0"
+  },
+  {
+   "path": "projects/chhota-sourabh/character/frames/PL-door.png",
+   "size": 1809244,
+   "sha256": "a90ce15e26c493304c3bfca9fa0f2f5a4bf1bd0a557ce3e08931acdb18b6ccb8",
+   "git_sha1": "994c00947b5d9204e5b31b4a270a7abd519db8f8"
+  },
+  {
+   "path": "projects/chhota-sourabh/character/frames/PL-living.png",
+   "size": 2086636,
+   "sha256": "4d2e74fca567daccb26c63bc3bac57722c598a675ec7988dbefaab5476035061",
+   "git_sha1": "62b7e52b2b5042f7941b60b9a28b1d5a2ef797cc"
+  },
+  {
+   "path": "projects/chhota-sourabh/character/frames/master.png",
+   "size": 1622464,
+   "sha256": "a521792f3bab064e8478753ad3d6537a1df30a840bc8dde08871bb7e1d3d2283",
+   "git_sha1": "bebacc6584c0bca64bcb6d04df4c95cfa2ce0d63"
+  },
+  {
+   "path": "projects/chhota-sourabh/character/frames/poses.png",
+   "size": 1732575,
+   "sha256": "0f567e912107d5dc5fbd4a11e951c9c1ff8945b34c1ec866c6d52acf7f35baf3",
+   "git_sha1": "d30f5371ed5ca82d5cc942091fe22b63f9df40b9"
+  },
+  {
+   "path": "projects/chhota-sourabh/character/frames/turnaround.png",
+   "size": 1867238,
+   "sha256": "0af617d7cb6a29cfe7daf0754320deaa0a78c35629344ded94209b1f4672f250",
+   "git_sha1": "26582031329461ed3f0baa248a260717805202ec"
+  },
+  {
+   "path": "projects/chhota-sourabh/character/jobs-papa.json",
+   "size": 1535,
+   "sha256": "92d9ef7319bf6f11127924b15b0de66306b5dc1b1bcefb1f21efc439c98c0712",
+   "git_sha1": "4d1485b3df9ac47fbbfe2513f2cb96150ced143c"
+  },
+  {
+   "path": "projects/chhota-sourabh/character/jobs-papa2.json",
+   "size": 1543,
+   "sha256": "a4c4b58cd5e3db6de7887296593510b501fdcf5355eda4dca273d12427e2fc9a",
+   "git_sha1": "5e34d1806ff9a406213fbbfab0ebc465ffd1bbcc"
+  },
+  {
+   "path": "projects/chhota-sourabh/character/jobs-turn-fix.json",
+   "size": 805,
+   "sha256": "757cff9d6a18b248964c19aeeee0a7b890087682b6c6f0db167803f2bba9fa6e",
+   "git_sha1": "d5ad1b1099c11a1e66c626371dc755951399d6ed"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/A/media/voice/01-papa.wav",
+   "size": 282010,
+   "sha256": "3a0e61c52a67936f4b2ae6c11fe3bf09bf39333198a0c90474cf2bc629139087",
+   "git_sha1": "47d2132616816d6ed5eaa93b7f1fb015fad6a213"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/A/media/voice/02-boss.wav",
+   "size": 1061838,
+   "sha256": "0294e9b453beccaa8492115cb04d547e4877f5b0c72d00b02f6c5b9aa87ecc8a",
+   "git_sha1": "4bc19598e519b68897921e2d1677b9963bc8410e"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/A/media/voice/03-phone.wav",
+   "size": 817356,
+   "sha256": "74dd5cb8b627c8a4ef9dfac13407ddcd7c8531d6d41af23fc69d049148ecbb87",
+   "git_sha1": "bc719018cf372c0990ba5de1759ac07380abf971"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/A/media/voice/04-biscuit.wav",
+   "size": 783344,
+   "sha256": "4bba7af490d1eb55c83aa06981bcb723dd3dc7eadb34641586dd4736cfecedfb",
+   "git_sha1": "e90695807a1e6ca50c0fa2fd6b1b805a55d82092"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/A/media/voice/05-mummy.wav",
+   "size": 191436,
+   "sha256": "18c1518af27016ca6d21fde601139479d9c5eaf7671501dba2d2eeb1abf5d6b3",
+   "git_sha1": "54f1f23338ea8301f2019ef0123ec2acd604574e"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/A/media/voice/06-kyahua.wav",
+   "size": 174702,
+   "sha256": "648eb19b9d0f36b3f96ee4ad7fa19202c7d938fc9ad8977b6416087d6864d219",
+   "git_sha1": "81aaf20f6e3bc6188a9668122903f8fccb65323e"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/A/media/voice/07-bathroom.wav",
+   "size": 362072,
+   "sha256": "fe452bf208836f67c248d7bca7a0a868e1645af940841ea1f3ba83bea99ee5ab",
+   "git_sha1": "f2a895d10f23d809e3f6fd2883d7f53905161123"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/A/media/voice/08-lekin.wav",
+   "size": 508672,
+   "sha256": "698f8c942bfa49d3343764157390c5c632a60a854a0c6bd4e834e3ecb90dac46",
+   "git_sha1": "ac7eb58657fe4036a8a702ed306d0adbed86fafe"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/A/media/voice/09-raat.wav",
+   "size": 834330,
+   "sha256": "3c30b4b22fab1415eff8d2946ea0b4e644793898b7dc48bfc87e5c5f263522cb",
+   "git_sha1": "c1fa2cea3c5d1b370705b76d20b84f3a25417629"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/A/media/voice/zz-guard.wav",
+   "size": 114688,
+   "sha256": "d6f00318adad13fa2540a0ab43051ba2668ff18dc64318e2a0c214556a523654",
+   "git_sha1": "c61f431f68f50183cdb447a3b7b0bca2a1d13f05"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/A/take1.mp3",
+   "size": 409225,
+   "sha256": "7b1abbb7bc88b8d7297e4ff7daa697c0ebad34d0010965996bffe53e3a36a78c",
+   "git_sha1": "8c67371b655de79001c4870bd144be6f7db9407e"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/A2-bholu.mp3",
+   "size": 1546029,
+   "sha256": "b7859904806f3aae9e1b62cd5eb9ad4dc2b8981224190df3160755aa8510e460",
+   "git_sha1": "be7190b87bb0b849fd679aaf59cd9e6bd2a1291b"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/A2-bholu.wav",
+   "size": 13896102,
+   "sha256": "7804a5c0f61c4918f7b14d5f430e3f78a983bab47838abb4b72e7a9d1c503f24",
+   "git_sha1": "80fc950f01912a99cf47ccf7910c2b6f79b8b9a2"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/A3-bholu.wav",
+   "size": 8822478,
+   "sha256": "706b4bf2c1d5c9efaca811da4776dc934ad7d0c7da8948918327b03651675b5a",
+   "git_sha1": "fc05fced4951363feedaddd2dd31604e8e595352"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/fix/day-open-1.mp3",
+   "size": 109966,
+   "sha256": "0a03c647434bda3f9c2bc83c0b33777852b84e5fc8ef2da124d9b0f12cd4b01d",
+   "git_sha1": "81799e89576826740e1b605749c2adade2f1e879"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/fix/day-open-1/media/voice/01-papa.wav",
+   "size": 195728,
+   "sha256": "31af4c449d1291c2e15bc20909654aacdadf9a3ddfe15a82262f621ec571f43f",
+   "git_sha1": "439f4a46594f33e8cae6b6a25b1c6486893756cf"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/fix/day-open-1/media/voice/02-boss.wav",
+   "size": 355088,
+   "sha256": "cf8412950c5321efaf9709448570a2c0cc494c2fe95e155f67d8c452db098179",
+   "git_sha1": "23218ecb84122fd1f47a769da5781678cfe39436"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/fix/day-open-1/media/voice/zz-guard.wav",
+   "size": 114870,
+   "sha256": "718e9f4d3a652f499b38fb4fe107b941228469351362753e777782ddf9cf3c6a",
+   "git_sha1": "a7c224bc3864c4f89c0c9df2788d850422e5915e"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/src/music/hand-trolley.mp3",
+   "size": 3913549,
+   "sha256": "d626af714984a4759a52772f56bd39215f161eafee1bd01a2df9c2fafcea32ff",
+   "git_sha1": "4ba4f3cfbe5a7bd3168c4d3634c8a2ac5bc7ad35"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/src/music/reunited.mp3",
+   "size": 2859802,
+   "sha256": "94b7af4fbb4b291c4ce20e09671bc1bc1eccc799a80bb7afc254db85608f9f84",
+   "git_sha1": "ebeb1d5f3c090fe1845e123d9944b06b4882ec88"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/src/sfx/fs-232932_4211564.mp3",
+   "size": 187625,
+   "sha256": "a110098a6adba2ed9d240f4195da9bddec0eccea10682977107473b99eb425e1",
+   "git_sha1": "ebfacac9fd45491fa22378172329ff8fc7e7316a"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/src/sfx/fs-275584_3191786.mp3",
+   "size": 110413,
+   "sha256": "ba01f38c21c558a261145fe48c9aeb0fee90e9d41f0f8dfdcb8f8d5e8a57e259",
+   "git_sha1": "913fc16af866902654d92a0826a13b07c7604e1c"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/src/sfx/fs-434841_1738686.mp3",
+   "size": 1201664,
+   "sha256": "bf62ea35e7d4fde77703d83ac1a47e419913b9c0b1ee86fd991a952dcfe86f6a",
+   "git_sha1": "337b502ebd31bdbb17ad8607120c4b6f451027e1"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/src/sfx/fs-450702_612689.mp3",
+   "size": 977184,
+   "sha256": "35bbc63a80c7ec61200f91177b8326cfeb52c758dc8454bc944bcdb1e25e9b00",
+   "git_sha1": "c8f0e734e26c28e72a27dade679b6069fd6cd448"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/src/sfx/fs-451946_612689.mp3",
+   "size": 1938912,
+   "sha256": "f029fc8d297289ecdc0e0763c0b85b451485866141938a257cdf0dd9f8d39ad4",
+   "git_sha1": "92f388cade7a9acf23e8aebc61ff3c53fdb103f4"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/src/sfx/fs-481075_6652872.mp3",
+   "size": 733584,
+   "sha256": "9b7e5537e661d7a561fc462d9363febd8b68956ae1b252af8b672953468b66e1",
+   "git_sha1": "07b0356864f007bde4b6df1a6df4d51b87e9f86b"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/src/sfx/fs-552615_9961300.mp3",
+   "size": 21528,
+   "sha256": "9092524e9aac4594f596e4abca22ea4c999bc5f0f604577a4da2f1adc5c3fdbc",
+   "git_sha1": "3cb79d861924d156f74cfd1fabaabdaf0e5f3472"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/src/sfx/fs-612272_13578264.mp3",
+   "size": 1272096,
+   "sha256": "ad5b6ea5734c627a8a3d529cc02ff6aad4ae7176430aea8194884faae7b9afb7",
+   "git_sha1": "283b1382913c04648785449ebde39486c6f69b49"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/src/sfx/fs-635732_612689.mp3",
+   "size": 2504400,
+   "sha256": "daa93eb66112680b1754c17d130ecd891a495220d53ccec62c65bb16fa4e41b7",
+   "git_sha1": "0bc06dd652d50abe90edb855812d56160fc24b05"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/src/sfx/fs-690626_15050538.mp3",
+   "size": 1504512,
+   "sha256": "5ebcae5742973e230cdd92b7e04bf95d421d3806a4acdd42e9288c36b5bde50d",
+   "git_sha1": "dc6107cefaad05e1124779ad92f8510bc71d68d7"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/src/sfx/fs-752071_71257.mp3",
+   "size": 850128,
+   "sha256": "661c164aa317f0e927aa264dcd7fa8d09d0df85a18d8f12c43425084d43eaeb7",
+   "git_sha1": "092366b2fe0f854b60d1d9f02b2d26773bce87af"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/src/sfx/fs-803447_15375955.mp3",
+   "size": 716928,
+   "sha256": "59442c2e130a73e2d3d4d9fb86b2bb0661b8368c1e513143b911aa4c028abc91",
+   "git_sha1": "0c484324c3f8b705119e06e7caf2369d697bb4a4"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/src/sfx/pop.mp3",
+   "size": 23040,
+   "sha256": "19ab7193f626ff57fdeef60b45543bac416fcbcec803cfb417abe4b271c1b352",
+   "git_sha1": "e3ed16fef09641bbd7c0d53f508c71d6af863efb"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/src/sfx/sparkle.mp3",
+   "size": 57678,
+   "sha256": "a66b2829a307bcb5b1f6551d7cdc72fe45bbe9a91abfb994d28db8d5e4e42ea8",
+   "git_sha1": "dae37802ff423cfb82a259a60812a83e5397a520"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/stems/A/day.wav",
+   "size": 19069528,
+   "sha256": "b689f63b6b83adcabda07ed166758f4eb2b25e0541c5e312c08edf148aac65ac",
+   "git_sha1": "c4dc1b549b2f531972203197324630e9e4df7d31"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/stems/A/music.wav",
+   "size": 19069528,
+   "sha256": "dfe4fe50107ab96e2c760ce9ad2ad28c96ff0a36f090582909f3f65f97b13870",
+   "git_sha1": "4a8f7c0ab4c3fca699065ba511990c907f334246"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/stems/A/night.wav",
+   "size": 19069528,
+   "sha256": "f36a6d7dc076eb5772ebd59ef15e589897413bf9cdae1eb7f6b0a44b4de5db97",
+   "git_sha1": "e7e35da01c90942eb3a8bccafc7d11c631c3600f"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/stems/A/premaster.wav",
+   "size": 19069528,
+   "sha256": "543180d4c5e0caeb7a87aebe83caac180847506444692efd14d445a90eac5848",
+   "git_sha1": "0339ca2b92d4d25b56d4dae8554455aa7b56a522"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/stems/A/sfx.wav",
+   "size": 19069528,
+   "sha256": "8f67e4dd52d1d692139b8390331e0d4ec0d2e5fb3eb6b5f778340950fee08455",
+   "git_sha1": "2a9051b024b4b03ee3c389ff42aef5869f17d7fe"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/stems/A/voice.wav",
+   "size": 19069528,
+   "sha256": "822bc80e116ae62afdc93c58433bf700e9cb1ca1d759f56d0f840edb2fa32585",
+   "git_sha1": "5d32481efc8b4ecd7a05cb504447de69a74c01c7"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/stems/A2/day.wav",
+   "size": 18528088,
+   "sha256": "e91d9101145253551eb730716e989efb9424cdd9f1aea25151e6d327150559f3",
+   "git_sha1": "d049fdc7158a93d6e482387ef87841aba8cacca5"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/stems/A2/music.wav",
+   "size": 18528088,
+   "sha256": "c9661e076f09df9f14d5a5ea46c3f370774de60818ad1c194899d7614b3eea3b",
+   "git_sha1": "a6f58a647244d26c5844824814cc7c902dd69610"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/stems/A2/night.wav",
+   "size": 18528088,
+   "sha256": "3c2cec3eee55e4013fbdd95d0f43f8f3aa2f36068b2e11ee1cc166bd31b59843",
+   "git_sha1": "04a5ae6ee6fddf9d1eb95e30e9662cd983b4d1e0"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/stems/A2/premaster.wav",
+   "size": 18528088,
+   "sha256": "1ee3408e25502423d263f0528d6523a10e06c3f1dbfe747be3f6ccfdbc99a2f9",
+   "git_sha1": "969c8ecf1d0a6a41d30538774418bac1a01cf2fa"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/stems/A2/qa-heard.json",
+   "size": 1068,
+   "sha256": "26a36757069add680605551d96b209baee917728fba115ca7297c15a0840227d",
+   "git_sha1": "9ed0a3d61f996960b15dc122a206180357478e56"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/stems/A2/sfx.wav",
+   "size": 18528088,
+   "sha256": "89201fbb156db07b697477dd283680cd5f89a79f59611c04c0b75a8dbe5ff0ad",
+   "git_sha1": "e35b5b5d7f10f00254c8887a6ccda775e1d0ae19"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/stems/A2/voice.wav",
+   "size": 18528088,
+   "sha256": "568aa20b46989ef35233887b727026b9a56f8c59c924f2a587ddd305bff828d1",
+   "git_sha1": "12d2b2d87b541da2aeb79fe6c2c29aa567c3165a"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/stems/_qa.wav",
+   "size": 89324,
+   "sha256": "f5413b122ff1eac66184b335d945bfd8d30bec25ff87ccf5adbfd3a72ef77b6d",
+   "git_sha1": "a1af3aecb6b91efaa904982963991d6e6047a529"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/audio/tools/align.py",
+   "size": 5074,
+   "sha256": "75571471efca7e22df0ea3826260fca31ba05bd892baf5c6eccf11ecf2c0224f",
+   "git_sha1": "4a13ac2d34be0ebbbe7593613965fa97c77dff57"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/board/frames/S0-bedroom.png",
+   "size": 1585905,
+   "sha256": "61b4669522671f3c975a75730a27fb6032e9244ef827d1b94a437c3bc2cf861b",
+   "git_sha1": "6db0bffbdd25727918c3a4d8bf14978a94900b72"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/board/frames/S0-boy.png",
+   "size": 1622464,
+   "sha256": "a521792f3bab064e8478753ad3d6537a1df30a840bc8dde08871bb7e1d3d2283",
+   "git_sha1": "bebacc6584c0bca64bcb6d04df4c95cfa2ce0d63"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/board/frames/S0-chair.png",
+   "size": 2064732,
+   "sha256": "7759a2fc81e3478b6e2c203fed28ec11fb3c68df9998ce0c290bd579f2436729",
+   "git_sha1": "64c35f7cbfb86eb2dbd6b7d93924ffffab97e989"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/board/frames/S0-corridor.png",
+   "size": 1510599,
+   "sha256": "9f1e4349857a2d178f2961a1c03e451ff38e0b9963d662b70b4e3261b1949b4b",
+   "git_sha1": "de25296268c2feee8af01b006a0420144b4ab0f0"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/board/frames/S0-door.png",
+   "size": 1809244,
+   "sha256": "a90ce15e26c493304c3bfca9fa0f2f5a4bf1bd0a557ce3e08931acdb18b6ccb8",
+   "git_sha1": "994c00947b5d9204e5b31b4a270a7abd519db8f8"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/board/frames/S0-living.png",
+   "size": 2086636,
+   "sha256": "4d2e74fca567daccb26c63bc3bac57722c598a675ec7988dbefaab5476035061",
+   "git_sha1": "62b7e52b2b5042f7941b60b9a28b1d5a2ef797cc"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/board/frames/S0-mummy.png",
+   "size": 2339931,
+   "sha256": "d10c71de7219f6ee3ffa6641075bddcff21d500cb2a43cd600446e67696e8fcb",
+   "git_sha1": "e04978634eb1c1368aabeb459d8ca33215c7451a"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/board/frames/S0-papa.png",
+   "size": 1672056,
+   "sha256": "c57357bded1ef16a29e20bf432d4570070894786b3d82bea7aaeccb9f38fd25d",
+   "git_sha1": "3f9e0513b241b3b68c37e51d83795b2be4ed0ceb"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/board/frames/S1-01.png",
+   "size": 1826289,
+   "sha256": "2b1a44e6ed5468225288d843af40362076b305e0db693e49ca4e5647c55b9523",
+   "git_sha1": "7456c37886ef95a24a934f2d3d46d910c9b1816b"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/board/frames/S1-02.png",
+   "size": 1723428,
+   "sha256": "37e9ba6c8f408883d83fdcbc3114d9cac6ec6dd1e417152389ccfe4926a50a9f",
+   "git_sha1": "e1e07dab39236a238cf936c49f8ca717d9fcc67c"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/board/frames/S1-03.png",
+   "size": 2074293,
+   "sha256": "65561b35d040a9956f14445d6e2f68518807b8e0e4543f04b0d874310f3a9912",
+   "git_sha1": "42f61f617bc82869f7bd9785fa2e80bb672a4c2c"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/board/frames/S1-04.png",
+   "size": 2326443,
+   "sha256": "37ef3c1298d414c063e0fa32d97add5077b53008752a1712b9bfd3cf4678b3ad",
+   "git_sha1": "9b54655d5290c962c2388d6c32ea60f3f982726b"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/board/frames/S1-05.png",
+   "size": 1965823,
+   "sha256": "8f6cccecca1d9a05540266f642d90696f0acd157491edb5f7a72e2c0565b41fc",
+   "git_sha1": "7f26995c05b3721a50f290d4a68652a2c746ecf4"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/board/frames/S1-05a.png",
+   "size": 1897876,
+   "sha256": "edbb1c95179584a556ee48f52358c57367e1415c5dbdf256c8a10f6e51b6860f",
+   "git_sha1": "1a3872e674b592c010f0b3ec71ff014d87492299"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/board/frames/S1-06.png",
+   "size": 1981084,
+   "sha256": "74cf42eeb1e4e3962d1c57cb3dc4216daf0d3b0c3559757d921bfa536bcbb28c",
+   "git_sha1": "f6d7960ff80ea11d271f5c8d6426f91a7107c642"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/board/frames/S1-08.png",
+   "size": 2332682,
+   "sha256": "63db49342b723e272b0020ee24b1d657dc5164efa330f87c0e697925df905f43",
+   "git_sha1": "d24e4d5a92d027956500e5f971545a5007973745"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/board/frames/S1-09m.png",
+   "size": 1870005,
+   "sha256": "329d889742c556aaea61d8600e8814a44ca983753a06a2333c4afb29592191d4",
+   "git_sha1": "f64e6c07c348e6195896ed486905609a09c08bb3"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/board/frames/S1-09n.png",
+   "size": 1876579,
+   "sha256": "fad2eceb01129788965692c759dfb9b98c1e442a3042560e50ddf609fca9539b",
+   "git_sha1": "0b59d80bf9772d1ac5815eb89ecfce70391e3dbc"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/board/frames/S1-11.png",
+   "size": 2359224,
+   "sha256": "4abd4a20938fb1ea1ead9271a3753512bf059f0ae5c3dc83f62a8409084eae92",
+   "git_sha1": "dc62092cb2b9c8a9ce9231f302c46c942df71c9f"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/board/frames/S1-12.png",
+   "size": 2291727,
+   "sha256": "7b837f2cf760afee45d2b20c5fdf252d30ee10534ca2709def29f20bc0848d99",
+   "git_sha1": "c98a8705b8bc95595b03007221022b2bbfe086e5"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/board/frames/S1-13.png",
+   "size": 1516521,
+   "sha256": "5eb37b8464f6c72c79f1c7ac13c4a3011ffbd964d03d8e63c765b701ce4e52d4",
+   "git_sha1": "bea4de78dac1a971f494f64cf9b8fc1a1d918512"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/board/frames/S1-14.png",
+   "size": 1601333,
+   "sha256": "7a39420123bebb8a1d5c31487281dc834bdc2cb0e33d247de7c1d3710362db3a",
+   "git_sha1": "8f5ef6c604adbbec52b18523ed3652e6e061c269"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/board/frames/S1-15.png",
+   "size": 1583553,
+   "sha256": "551a98207445761b4a2ddcd9e19a5101fbc125c0a490aae3724d786f1da8fa54",
+   "git_sha1": "91d6f39edfd5ba1920b9795cca9903ae6382d7a8"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/board/frames/S1-16.png",
+   "size": 1961661,
+   "sha256": "e61ef4a54a86a53c2e46c3b5b434dc811c13fdd5f96be04337c41a49616cf3f2",
+   "git_sha1": "b99d2d5d3f1516b306a44e2ed4cc9575bb5ff398"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/board/frames/S1-16b.png",
+   "size": 1595370,
+   "sha256": "5b625043bfe9ba2930cdb094779bec68012fb12eaf70ca7220b5f910e5c68c91",
+   "git_sha1": "5276490feffb14785955ba4c47f2d5d1fd9d0793"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/board/frames/S1-17.png",
+   "size": 2007509,
+   "sha256": "ccb74c9ca00eb9798fbb8745a422715bd266f025dc7195783c9a5bcc7c6f7db3",
+   "git_sha1": "9edd349a905cf49a86565b026d5c3b775954f421"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/board/frames/S1-18.png",
+   "size": 1977232,
+   "sha256": "e7252cc858cdd9b2586f8894753e32cce5010e2ce6e8c630d423d8967b60a084",
+   "git_sha1": "6cc60d10d8cbe9e886b203c0f1ae8678361c1152"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/board/frames/S1-19.png",
+   "size": 1628403,
+   "sha256": "19b2940dcb9307eb760aac2d2f848b6efa4349750a86f717cff22ad9776865df",
+   "git_sha1": "1360c1b8f48dc907475552e1a278ec1dc6a14bfb"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/board/frames/codex-images.jsonl",
+   "size": 61880,
+   "sha256": "c6e88bdb3c6e95372458023801d8133f150321c911376b53b0b66fd36a199d3f",
+   "git_sha1": "0d6e8f63fbda3cdb16ff69f808ce2875c16c4308"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/board/plates/S1-09-plate.png",
+   "size": 1790449,
+   "sha256": "f2e9f34d0b68f4032a1aeb71a44dd1c609a601b284a289d6256071054e94d8dc",
+   "git_sha1": "ecb1b2981436b3fd922e8a74cb61ad7f14aee725"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/board/studio/events.jsonl",
+   "size": 16031,
+   "sha256": "1938472033d79f0f146867eb75879f50d1c28f1b2a7ca3aee0ce86e2e7c00850",
+   "git_sha1": "4c584cd8c6204b5950d1a6adcccab055213ffe8e"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/board/studio/status.json",
+   "size": 4029,
+   "sha256": "0ae51276309093def068bc728da20d9014a90cd6f587ab2416bfb629d877247a",
+   "git_sha1": "537a850dca555cc57f47922b81b75fce0dc5d8b7"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/cover/baloo2-latin-800.woff2",
+   "size": 18632,
+   "sha256": "3e36c57e37bda5b5f28cf10636d6d3aed4de5250df923f1b203b64ad857c79a7",
+   "git_sha1": "1e41e13dc11ec9247360a1f6a27018f539fd52f0"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/cover/bg.png",
+   "size": 4339545,
+   "sha256": "ff4b9c8a2038fb96d058e6bbba89b6ca7f801ee2a2710d117f8c5b703333abac",
+   "git_sha1": "de19b18df0d8cc1f08246f68794f4bc8c90a6837"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/cover/cover.jpg",
+   "size": 454465,
+   "sha256": "3ac0cbc377241a02ed4b0984db8e0c7b7837ab42bdb7bbd15ffc6960868f406e",
+   "git_sha1": "f2a09a8fda31053a8e090333fb6b65ae96578ede"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/cover/cover.png",
+   "size": 2435740,
+   "sha256": "330de91587a36299d4125ce8c7377a32c82faa1cfd3aa2ee5d8c7bd5a2606072",
+   "git_sha1": "3db29edcadfd5476ef86fde68c976fcd99d1a457"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-tools/assemble.py",
+   "size": 3118,
+   "sha256": "f3fb05200e2b6200517c9538818ec4e881b7cebb741ea07fa0fae75d1a623c6b",
+   "git_sha1": "dc6432855de318859e5ba228086854a32e601a76"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-tools/comp.py",
+   "size": 5826,
+   "sha256": "600d01a54af0db1259f6503085840bf4ff968f3875b2fa07eb9956764ad1a6b0",
+   "git_sha1": "71bb3aba3a69714b6581bf4e40f9d8e697418f88"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-tools/fix01.py",
+   "size": 2455,
+   "sha256": "955245bd94d03772a9ec43b6a95f0bfb40761cbaa32e48685a8f9e9924248b73",
+   "git_sha1": "82895ddea0e8e81ac1fefc171aa6860cb6cb2ea3"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-tools/fix03.py",
+   "size": 2939,
+   "sha256": "8d4f7b7c9944ab4ff1f0dee9bf3773300cac3c40b03d3843995472ec1434a8b0",
+   "git_sha1": "63b810acb6c6bff3f2aeea9c86bd482b1dd57b24"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-tools/fix03b.py",
+   "size": 7223,
+   "sha256": "977a71967e8b05850511bad9896b540d67fc24532d2dd7f5ad4320f826b9e325",
+   "git_sha1": "3d5516ea36e36317338c3be2a863dab1acdae492"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-tools/fix05.py",
+   "size": 7661,
+   "sha256": "bcccbc96046831efacfef10da0f38cb832ada9ca958afe6f5a357d4465097b48",
+   "git_sha1": "819df02d7b6cf2c05cfc5a7681f7b117f4269f5d"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-tools/fix12.py",
+   "size": 1084,
+   "sha256": "f40c1f3ab2c9f63606cda7aadb634b9655ad7871bf6f4d113b1786dc18c68199",
+   "git_sha1": "f04da2b48a1a6f45d1ced16fbd024c5a76a20dc0"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-tools/grid.py",
+   "size": 935,
+   "sha256": "a3c3b6f0f7c34a10a77e601a63bebf96b02f29bd39b7bd0e58959c6ed1389641",
+   "git_sha1": "8ca851da1253fe2ddfd9db827a4dc76e41b1adb3"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-tools/make_jobs1.py",
+   "size": 12292,
+   "sha256": "2246daa96ffb745ccd88fb347445ff5cddf03eaaf7d97f124a53fa044d38acbe",
+   "git_sha1": "690e0d592319fd77c8ac8eb4e830ed12662e276d"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-tools/preview.py",
+   "size": 1411,
+   "sha256": "b097eae71c5a70d67af311500c21b06e37b2f35355b03d83431b50f2579ebc84",
+   "git_sha1": "a67986f6abef6f5f9aa63d7bc35b62d1723f5715"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-tools/run_patches.py",
+   "size": 687,
+   "sha256": "c9d1253cecc2b85c2cafedc4076a9cd31119faab4781f506b8ad2b7c1cc0df53",
+   "git_sha1": "9f65f43270d0fc30b4c0ff6cfb5adcd3b9e4f93b"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-tools/sheet.py",
+   "size": 426,
+   "sha256": "fadc0324f76cb69a4e154c527fff61ee45946b45374406539ccd7e573e985c42",
+   "git_sha1": "53d8c52e784f7810ae51748e3f4b90dd5912b47c"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-tools/shots.py",
+   "size": 5664,
+   "sha256": "83341aad1e0508be0be3961d84c38c3869e4f2952dccf184fb015b092ca5f3d5",
+   "git_sha1": "ae963b4ef686db500d342178d3a54c8aef0e83bd"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-tools/specs1.py",
+   "size": 4038,
+   "sha256": "7350dd83f7bb4e3b1357709d791e1a56323ea7e084e4b1fbd8de0cc9a66eb8c3",
+   "git_sha1": "17030c7beec8b0ad6790aab34bc38add23f5567e"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-tools/strip.py",
+   "size": 1493,
+   "sha256": "a21464019309f9acee26b7e94a6cf26e05905896e05e039448905858f810fdb5",
+   "git_sha1": "3cc00968c538704f98b7a94c3a18aa75a852c82e"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-work/01/codex-images.jsonl",
+   "size": 6871,
+   "sha256": "97b345055409db0453a3601f9822cd2aee968f10a853db7daf4d74ecfbf2e7f6",
+   "git_sha1": "fb0b49d7ed059fe29cc133ba2f628ebd5c1a7625"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-work/02/codex-images.jsonl",
+   "size": 4797,
+   "sha256": "3abfe9a9eff3397e760f8b545d01f1a76d05a2c66773a7fdd0cf27e66c4fbe13",
+   "git_sha1": "c1d2bfa6c79148bfd2e3f40f06603e5238c427a6"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-work/03/codex-images.jsonl",
+   "size": 13488,
+   "sha256": "2d85a7d95c7a6c46a77a2d3473f8bd03daa38c83232e487a84b93e75f89f8219",
+   "git_sha1": "1218f1a0d6208f1204c697f15349a22ae2b80217"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-work/04/codex-images.jsonl",
    "size": 5607,
-   "sha256": "4334f49baec99aaed64a125ef4b6a2cd7cec3340c89f8dc0582951c4d6c96d6b",
-   "git_sha1": "514c92062c047126cb98535c875567492ad5eb2a"
+   "sha256": "63c5c7985587c850d42c2ca3ebf8f9feec08fd5145e70b6608be6b165e65d61e",
+   "git_sha1": "b9050876b6068e39309f436f171a24d942e56efc"
   },
   {
-   "path": "projects/chhota-sourabh/cute-face/studio/agents/codex_image.json",
-   "size": 88,
-   "sha256": "b8235e991e18b75ca5518a575aa86f5b5ce013f7b98b7edb3870b2ba2942d0a8",
-   "git_sha1": "921d743891e0c2ade00feef1e0a2658dbdefe3c4"
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-work/05/codex-images.jsonl",
+   "size": 18262,
+   "sha256": "efc644d1c0c1a0c28a3f53be324d730085956726481386febda2adf8ae08e6f7",
+   "git_sha1": "7733b668c958f00f814b7024661ccc6223b08b75"
   },
   {
-   "path": "projects/chhota-sourabh/cute-face/studio/events.jsonl",
-   "size": 732,
-   "sha256": "556a8f53f7937fa6a36de78f63b9ad9a18b4dab49933a012f7a6d0fe8e7fa1b6",
-   "git_sha1": "ae81aa3dc0831980c98f797749b99535065698e0"
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-work/06/codex-images.jsonl",
+   "size": 4541,
+   "sha256": "f9783f686d9ca039eb81e373398bdfd1c4428386a02323fa9b449e0b539f857c",
+   "git_sha1": "fec9fb975061424bc14e8e38d798c178cbd48912"
   },
   {
-   "path": "projects/chhota-sourabh/cute-face/studio/status.json",
-   "size": 541,
-   "sha256": "02c001fbedd7076d4a6c9356b323c43bf8f964d3e54ebafd6b7c47c524d61a65",
-   "git_sha1": "e154f89bc12ef663bd22ad164b372a8e8e8f1997"
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-work/08/codex-images.jsonl",
+   "size": 9771,
+   "sha256": "4d59dfb346a3b82875ff6b2c18d2820c53355447a03f83fe69b0c607e0f5774f",
+   "git_sha1": "1428bef0f00219bd92c22907e26e2347276ea1be"
   },
   {
-   "path": "projects/chhota-sourabh/cute-face/studio/versions/CF-1/v001.png",
-   "size": 1451319,
-   "sha256": "1200308572f7a7076d99ff9e37adb15184c99a7cf6af9662a52651fed490deb4",
-   "git_sha1": "c52007778e274290ffdf3032c38ab7972b044721"
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-work/09/codex-images.jsonl",
+   "size": 10913,
+   "sha256": "8a67890b79a3ab8439ba2f1212c5b7ff4be7a2c0f50e00decdf2661c5fec17c9",
+   "git_sha1": "41b1158bdf31b0d05aeefb85f144901fd76c4305"
   },
   {
-   "path": "projects/chhota-sourabh/cute-face/studio/versions/CF-2/v001.png",
-   "size": 1470222,
-   "sha256": "2a92e243961296f3b59b1975e0768c2cf4a6ae5fc1fe80027ae1e3d1cff730ee",
-   "git_sha1": "f4cceec148587cc8933e0666221f88831c1eb98f"
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-work/11/codex-images.jsonl",
+   "size": 6607,
+   "sha256": "a1fa25760620f07c5ef91840bbad98f4e319724a60825f8f92b96128926a9268",
+   "git_sha1": "c6ed11fe86185103fd81710830c2027777958bb8"
   },
   {
-   "path": "projects/chhota-sourabh/cute-face/studio/versions/CF-3/v001.png",
-   "size": 1454421,
-   "sha256": "2832a26c95d53531d2d5f0e19b51c6139303c97c33a6a5830900227c8faf13fd",
-   "git_sha1": "d1d7ea4b6f66868185b6bd10c839a7ae45c8d2b5"
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-work/12/codex-images.jsonl",
+   "size": 5799,
+   "sha256": "a8ae4132c0e69c7500ea901599cb8154458c2f119406f5a24540f81cd7c398a3",
+   "git_sha1": "964421afd836be60f6b68cbcbb4cf375cc3a95be"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-work/fix2/codex-images.jsonl",
+   "size": 14394,
+   "sha256": "b15a280516dd80a727fbc306357632840927ef09b6b52b3ba6d7b8399f2692f6",
+   "git_sha1": "4c88ed4d4f12021c827768e7c5a69d5e34837b07"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-work/fix2/jobs-06.json",
+   "size": 1723,
+   "sha256": "6450a1d07ce5ac450a504e9280136a97b2a79cf7391498a288a05a6cde6f86db",
+   "git_sha1": "17987b337c6b04836e4dc0f9c61b56e31ac1bd87"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-work/fix2/jobs-06.log",
+   "size": 431,
+   "sha256": "c14a2e9ae8a5fe60507fbbe8f0e34bafd8723a8ae02075eabeaefd6da14e2ad0",
+   "git_sha1": "f65bd7b24fe55ce691a6334b9a61dd7687c75bb8"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-work/fix2/jobs-11.json",
+   "size": 1942,
+   "sha256": "eb0904a0d03afe8e26d3b96796e8577ce85eafd02164a8c8c5c56165371fc1ab",
+   "git_sha1": "d09935869466f6372291caf2bd5e7d7adb897da8"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-work/fix2/jobs-11.log",
+   "size": 429,
+   "sha256": "b7a9218b64482b1d0cf5b64801f09a7a8b6a4b8e0fd1cfed982c32beda9e8d25",
+   "git_sha1": "49b697a4d87412e5178489b149b0d6c0202fccd3"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-work/fix2/jobs-feet.json",
+   "size": 2370,
+   "sha256": "a8de8c291997aea9cb5b95b02e3de77c205b70b0cf5c37f2429b9d0e0781f150",
+   "git_sha1": "8f66cdc869e40b22258b729e838a11d62eed8874"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-work/fix2/jobs-feet.log",
+   "size": 403,
+   "sha256": "ff4a9f22702cc98897f83e4468018286188289b3e67b9107cee19282c45d3d16",
+   "git_sha1": "2067ba894c7e3ec82ce8dda704175ee7e2540adb"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-work/fix2/jobs-oof.json",
+   "size": 1452,
+   "sha256": "24fe2f76b52fb0c4231adf1fe2988216034035d941c5f708e9df75b83e226c71",
+   "git_sha1": "43c355a57b0c53b6f9cbe5e94631852f3c1706dd"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-work/fix2/jobs-oof.log",
+   "size": 414,
+   "sha256": "99d05e4802a151673b44d789acd0cb621fca36007582f5a31100436145a2ad2b",
+   "git_sha1": "137e9ab61a3477b8df49f00fa2d1425ce0929b1a"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-work/fix2/jobs-torso.json",
+   "size": 1902,
+   "sha256": "903069a148bacffb39f6298b656740a517f5e917a8e10e422cf9d151348b30ca",
+   "git_sha1": "8207d0521d99ad1ab4be0f14be8d3dfc1e81d0e2"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-work/fix2/jobs-torso2.json",
+   "size": 863,
+   "sha256": "5bc0e14bb198ccd337839360e1f1415e331ecf6e3883d1e33568ff916ee2f101",
+   "git_sha1": "66f2293d3a90f2c856cb94abc01854032ccbe2a1"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-work/fix2/jobs-torso2.log",
+   "size": 242,
+   "sha256": "0b29fb131cf52dee0f0d5d599f47fdeb943b8d01ecdb3ec0aeada528e79c39be",
+   "git_sha1": "006ca82a889c57d4bdc70a82b8306026d05adf42"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-work/jobs1.json",
+   "size": 35999,
+   "sha256": "0035156d9d700a7fe2fe9c39e17845bed3a9c059ea037df92538f51e0a53c1c1",
+   "git_sha1": "b7eb4d44dcf12381f0a354f9a3eb30e210fdb66d"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-work/jobs1.log",
+   "size": 8369,
+   "sha256": "dd6e8caa1267e263faec315ee160d3ebb2d8116cb62cd712f4a0d0035247814a",
+   "git_sha1": "a70dcbb25534d07e4022884818a5c42511000d00"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-work/jobs2.json",
+   "size": 13982,
+   "sha256": "cb92cf0b599c339155e33e999eff24ead459622c8238178ea1b907bc09ed5f3e",
+   "git_sha1": "a8310b652e95e4b48868d1a025db84c7aace12f0"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-work/jobs2.log",
+   "size": 2851,
+   "sha256": "00dcc2e10b428d433351a30f77bf94e2f44f9e32c4a3af9516a01e81f2b47758",
+   "git_sha1": "fd83b0af64f3196ba0cf9a26b6fc5836e4146dfd"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-work/jobs3.json",
+   "size": 4252,
+   "sha256": "b4bf5d30bdd8ddd5360ec6a713b9a4a803c5920a6a3dc178dc3db28b79becbe9",
+   "git_sha1": "9ebfafba54ec859ef000984838c0785f62c59d13"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-work/jobs3.log",
+   "size": 953,
+   "sha256": "da0a1f5daa58256a99554f0ca8fc9da386659c6e2cd675afe8aff97454062d3c",
+   "git_sha1": "5a552aa2381823e04c74232855c7b365f571d513"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-work/jobs4.json",
+   "size": 4168,
+   "sha256": "47ef0d9d21b66b768568bacdec64e857566e7157993639a1ad97882738b1cdc5",
+   "git_sha1": "823ae22beb503b58e2ae6bfc92efe0011f1108f0"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-work/jobs4.log",
+   "size": 924,
+   "sha256": "da9018901aa17283fb3cd76bb5e4e1a5b4cb27cecbf38bed59d0d3ad8f13f760",
+   "git_sha1": "de0df72d178ce2ca6ad92d88323e13f8a2f498ae"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/day-work/lipflap-voiceA.json",
+   "size": 4496,
+   "sha256": "923d2548071980acb9405a2c0fb79df429f5558310142910327d93b44ca774d8",
+   "git_sha1": "7e21eb647d6259a66fc9514184271a4504e07135"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/arrive16.py",
+   "size": 5152,
+   "sha256": "2b7eeb075763bb4873d8039d333c693b6634168c3f99091bcdaf0905d661c3d7",
+   "git_sha1": "bb18d22ba1ffa3616fad10664c0ce59e2029d8c1"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/build_night.py",
+   "size": 4836,
+   "sha256": "1c0c713f40f2475fb4ecb3912cf29fcc27ae65ddc1c94e550a7f02516cee575d",
+   "git_sha1": "fdf688235a524480f99fa451a9419d9e205281f4"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/cells.py",
+   "size": 809,
+   "sha256": "1af87de4d38509c96f61e054c03eb1a7dea783b9844540d5cc3f501117a87aee",
+   "git_sha1": "534b142bb8f123134a8354739f8d7133ac73d7df"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/comp.py",
+   "size": 6052,
+   "sha256": "8dd5b1e0cd381957cb2562e5e0a7e31c66001893bae1e1e054f355e9985e5375",
+   "git_sha1": "85f872b0985b2423fb7f99a1a287c17d4e807bc7"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/fix18.py",
+   "size": 3319,
+   "sha256": "56f9dafb6d7b1ac885f91cadebeda4c8e62bf84e1a7a3d79272c8ce6af614c1d",
+   "git_sha1": "d8103020f023a5bb26487c2385aaa1ef7443f091"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/flap.json",
+   "size": 4370,
+   "sha256": "294fd7aa0e43772c1facc87baca8caea18d72bb596300312720c9545d2a0fd8b",
+   "git_sha1": "709fd6b633e54204caff9b2b01419219e46cda48"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/hand19.py",
+   "size": 1308,
+   "sha256": "4141a557cc92595360441e573f2cac24ab848fce7188d7ee450b773e7eecfe92",
+   "git_sha1": "204ab071f65f7ee79da3024c3febdec87915fdfd"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/jobs1.json",
+   "size": 30187,
+   "sha256": "dde212d809402b72e92b5b8558b08fbf89bcb3a3ed581fd1c99fb47c8efc4f83",
+   "git_sha1": "56b25678f05c0451b6227b1b4b023d88315620e6"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/jobs1.log",
+   "size": 6436,
+   "sha256": "9699d84cfa194a06840739a136b0babe6e675814a937a1b196492346ba0770ed",
+   "git_sha1": "56c3c9b340a241648243a79abb7eb6ea47891633"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/jobs10.json",
+   "size": 923,
+   "sha256": "562f4fb88bcaa4b715a6edcf2d9c5bfb0e4a5230a751ff3bada3987f6d301a8c",
+   "git_sha1": "da4289de0911cd70543fbc4ae78a176e3c0e67b2"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/jobs10.log",
+   "size": 236,
+   "sha256": "0bfd1777d7fc011141d7841c047f711b0ff2e7a51c868a2faebca53d9c7916b1",
+   "git_sha1": "f7a81dbe34fe94929244d606d614de480f8b31d6"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/jobs11.json",
+   "size": 1779,
+   "sha256": "9c4da3f8a1acea1ecea31963f57833775a4062b99ac6e128af9efc0ac42c2b74",
+   "git_sha1": "f8a8177ff106bb19a1baa36e1ae420f146f12a03"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/jobs11.log",
+   "size": 404,
+   "sha256": "20cf41bc04c70f2ccb6465e379e21df8781717cc12cdd5102052ab53d2d04679",
+   "git_sha1": "bc57b6e83faf7142ca97ec8f84d44bc8b178295a"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/jobs2.json",
+   "size": 9340,
+   "sha256": "f779fc6fd099b4a334532f1b0663dac0daedf903e70b339478d546d59b5bd520",
+   "git_sha1": "25e84b51072a76ff0920a5091d3ce4962f4fb573"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/jobs2.log",
+   "size": 1588,
+   "sha256": "2013fac4147a3b857f0523cdb15f2695ce02f4cbaa1255bb0b77181c6af85ba7",
+   "git_sha1": "75cebc6d15dd90ae9d52c52eb71bc6209a7ed2d7"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/jobs3.json",
+   "size": 3183,
+   "sha256": "51bd9568febaad97ae2bad2ede906b2df42052e278b337e7840101b5b0b34f82",
+   "git_sha1": "8666d7bc915875c8552641a72485d23ed5765393"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/jobs3.log",
+   "size": 778,
+   "sha256": "82fbfac10962a47f14b081f1941c34ebf1242a1b249263259ea6883a6d6dde03",
+   "git_sha1": "591292b1480223e42cc05ec3da1906e165d5d388"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/jobs4.json",
+   "size": 1705,
+   "sha256": "ac047067120cc668822dbd3eea9c39a795b73cc8ee9a35d93c236100a6dc878a",
+   "git_sha1": "d704d94add1c78d7fb500fdea9be58e02c72880d"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/jobs4.log",
+   "size": 428,
+   "sha256": "31a6cf1f03c044fdad50297f8fad1e9755bd86cac45ea945469bba434acf1d05",
+   "git_sha1": "a7be971a3f7167baa8ae32da6bfeafd405f06e7b"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/jobs5.json",
+   "size": 7324,
+   "sha256": "daed907a94a493b51f7185b0c1ada8762688ebb16f3bfe2671880e75c2b85db5",
+   "git_sha1": "a90c42b2fa9b0d016627309ccd776610531a6ea8"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/jobs5.log",
+   "size": 1479,
+   "sha256": "eb823845cf3bf8dea21abcdbaa6bdfc61add7947b6f8d70d9277ea719bf4c4ef",
+   "git_sha1": "7c07ca1c54f5375e3baba85a61f00c50f6abde0a"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/jobs6.json",
+   "size": 11068,
+   "sha256": "f64284f8f1c276db05a12130bccecaee94f3d34eb373f855c1d6928cb703f7aa",
+   "git_sha1": "64687e520b094b5d2aafbab153ea9e98a9cf7ea5"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/jobs6.log",
+   "size": 2105,
+   "sha256": "ff6337e2bde426ed82c0ff720428a8c967b217526119e4aea869e375b4af8199",
+   "git_sha1": "9836b739b3119bd9dc8f1d8170c2f73688438657"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/jobs7.json",
+   "size": 1810,
+   "sha256": "519fe462c02079767c4d3d1d46835956637695bb9f74837ac63072343ea06ea6",
+   "git_sha1": "1cc155dcc1e68991e6ff8748f3ba4267ef90f5f6"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/jobs7.log",
+   "size": 403,
+   "sha256": "73ddd19a81b0f62de5d4cb99ac3313cd7082e578c77dad53559e9f9f4aebb938",
+   "git_sha1": "daf552a27814275a8aeedde8e27c4196841b5e86"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/jobs8.json",
+   "size": 1204,
+   "sha256": "552d243524c9949c918588c1a7dfcd19294fc2e012cea4a3e19b2d8a05893497",
+   "git_sha1": "3e58ef2ed7d92df9b909f9d0e64c4f74ec6f4c68"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/jobs8.log",
+   "size": 239,
+   "sha256": "0a3202edb263fedf15d9b919f7e3bd9b145787486d3a9b0ecc113101c007f155",
+   "git_sha1": "789ae0897c590d4aa8dd9db6f85c6105f4cd9e67"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/jobs9.json",
+   "size": 751,
+   "sha256": "20697d4f26cb520244c8dfdee096923ecd059d5d8f0f04b403146db3f8248771",
+   "git_sha1": "d2ea4a556885ec87ba4750ed20d7cff77f53a621"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/jobs9.log",
+   "size": 241,
+   "sha256": "a19bb59326a9c308f0b5d7298cdcf36bc454b2b1893fd892a656979cb83143d9",
+   "git_sha1": "5b88eb602e9f85d90d5f265d081aea2fbc3d6eb5"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/lean13.py",
+   "size": 4224,
+   "sha256": "aea0971ed924850612aec4362f5e136d95be34e01d819cea6f0f87f34b90525c",
+   "git_sha1": "9dd2424683e732f60862ae63b8121ac7e4799be7"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/make_jobs1.py",
+   "size": 10745,
+   "sha256": "623e4ea2b00070607322b6f52b864ef65a906411d9394530e1f3e3d3cd9704c3",
+   "git_sha1": "cf89e52f7ac89cc02c83020f5e3ad4bd7b36b89a"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/make_jobs2.py",
+   "size": 4484,
+   "sha256": "59cd707d9c3bdd3483d9e99bbc48c5cb236bf3684bea5735141a5733e9746135",
+   "git_sha1": "cca22a84f32a70ac7cc64856fe65a2968e47fdb4"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/make_jobs3.py",
+   "size": 1907,
+   "sha256": "d445638e162a092c7af649ca11dad705b969b714abb8c0c55d9ff0d4d6f80769",
+   "git_sha1": "5cac7a4195c37cdd05365b8b36d1fe79b4ecfb13"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/make_jobs6.py",
+   "size": 5736,
+   "sha256": "a38a186444400c5d8251d7cc673a41e5c3bc603f175511b75923669906adfb24",
+   "git_sha1": "89c2b0cc1cebc15e5d3a32d8d16b1fd3a66857c2"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/make_jobs7.py",
+   "size": 1157,
+   "sha256": "b830381081fce9e5aad6398412d1c314ebfe2220262880f13c15ffc8fa76ffbe",
+   "git_sha1": "7024feb7f0489b9dc0a3de69902a2b14701cb1e5"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/patch_all.py",
+   "size": 2708,
+   "sha256": "d51610820a3575b811fe79b8bb5d0e3fd97bbe991d5598e706431f5b69180ad0",
+   "git_sha1": "8e09176d831a5c3c75c2f742fa381199f01a897a"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/preview.py",
+   "size": 1374,
+   "sha256": "158e1cc2738685cbefd6726d8f6ca75f253f3d92405091f1f637264d75c24625",
+   "git_sha1": "1939aed4e4b2f3c476183c74f6de458d83c3468b"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/reach19.py",
+   "size": 3207,
+   "sha256": "3d93ec751fad28efdd9c345c95812362e095149f2c2b68ccf594832a4401525e",
+   "git_sha1": "c84f56ef07d95237422e56e78829437731e0156f"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/seq.py",
+   "size": 3555,
+   "sha256": "37a05909ad76b722b46f8dfbc4f195274b76602dfcc7da8c63f74135631c3eaf",
+   "git_sha1": "b02483fb46dafb9467aa73c506a6d75579f15319"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/sheet.py",
+   "size": 773,
+   "sha256": "6961f08a8e4952e904999f53e771ef940b479913d3798f05dfa51abddb192aa6",
+   "git_sha1": "829dde1c284de61dd6f36295776dba66ba9af63d"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/night/tone17.py",
+   "size": 987,
+   "sha256": "8fb1362f8a71c1b1c0b09ca3056f0e219f8494748af7d82719b991e34a9e4e3a",
+   "git_sha1": "4ec791383bbfc3ad2ce374b55acbe57bdae34a37"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/out/step2-v4.mp4",
+   "size": 32843452,
+   "sha256": "7463e4ff9335152c07888dfbdce92169b1c39056d6fc4d2f74affd03669afdc6",
+   "git_sha1": "b43f33ade8930d41542c04f643114cfef2f451dc"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/01/01_base.png",
+   "size": 1826289,
+   "sha256": "2b1a44e6ed5468225288d843af40362076b305e0db693e49ca4e5647c55b9523",
+   "git_sha1": "7456c37886ef95a24a934f2d3d46d910c9b1816b"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/01/01_eyes-closed.png",
+   "size": 1809146,
+   "sha256": "ba3948f7b00ba57f2c097088c6eb8b934cb9cbd9ae4f4c13e15e3fad8dc505f1",
+   "git_sha1": "8676c239fdc7e7061f4b635214952405998dd138"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/01/01_eyes-half.png",
+   "size": 1816850,
+   "sha256": "d68db4090905df62b9d2abbe34176ccd6259820d70fd78aae0dba3832c1467a4",
+   "git_sha1": "14e003a5e846f3e27d3ea017a507de5a8b283313"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/01/01_hand-lift.png",
+   "size": 1824368,
+   "sha256": "3997a1c641f59aaff279a5515d4d6f2a0eb3532e40a101008752b95567f27491",
+   "git_sha1": "325ed47abfacbd61a87e85f71927b6b41025b0a4"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/01/01_hand-up.png",
+   "size": 1823931,
+   "sha256": "aa1e84901fc16a4a42dad2b5275611345931bf35ff7f6c598ac9b1472792fa24",
+   "git_sha1": "b7b51bddeb974d8b24c35979c0c90ce70259a7b7"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/02/02_base.png",
+   "size": 1612384,
+   "sha256": "16201dc8478c59d40dd90ec84b191cba3f921cbe20da156a1b9412f11a287fe9",
+   "git_sha1": "012d02e70f2ef4337d96050b8b18d6a218b658ee"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/02/02_legs-back.png",
+   "size": 1613536,
+   "sha256": "24119d2d97796f97f6f73b258c7e576802061cec5779f16f3e4d4929ae1507d9",
+   "git_sha1": "5e02048ecfa911c622ef15f7143506b5b90987e4"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/02/02_legs-fwd.png",
+   "size": 1618747,
+   "sha256": "cd95ba635b90e7dbcba5078d63b724181b43bd92cb4848aade44d23a39174878",
+   "git_sha1": "adcc9436e6d473db3af389b7d037402bc7b32ba1"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/03/03_m-aa.png",
+   "size": 2009206,
+   "sha256": "3fd42983dd195adbc57821a760a5111b001f52ef71cca560dc9a75cbd993e767",
+   "git_sha1": "dd33b84e231905b4dd6eae1b87a463fec05a2b99"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/03/03_m-closed.png",
+   "size": 2007909,
+   "sha256": "41d26bf843d04f6ace84c9ccc84f4a6787985599c7d2bdfe17231d65b6f7bd62",
+   "git_sha1": "0017a075a07c92f5baecf883be501a3564d0490a"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/03/03_m-ee.png",
+   "size": 2009013,
+   "sha256": "06b78aef1fea8aed2fd6bcf2126282337779436d8d5a1d1eda03ef633fd47cee",
+   "git_sha1": "2e4fffe7a64cc0eabf8cf6cbf1446c71e37b480a"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/03/03_m-mb.png",
+   "size": 2007363,
+   "sha256": "b34721c8ef60f077eed7aee97537768570337c14723a55274b0b3b472b735506",
+   "git_sha1": "1e6600a0ec2acb429f2403d7ea6cca1529e223db"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/03/03_m-o.png",
+   "size": 2008190,
+   "sha256": "fe7d6fa2c3eb43c5c0d2bdb860b7a4ab6165f85e5030b3f9d152f98a275266a2",
+   "git_sha1": "0cfc4c6f7d40f1fc570bd87bda6ce515994f4c0a"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/03/03_m-small.png",
+   "size": 2007831,
+   "sha256": "f6e5264e1f2f158b4f2209a29ce175187c595c66a7862e4472821772f5ae50d3",
+   "git_sha1": "ad0831c5deac5c59e31779f9c6c89ed750d15978"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/04/04_base.png",
+   "size": 2299378,
+   "sha256": "afa60417a4592832a8cf9396c58eca50015950bd62a0377e6a77294bd1e931b3",
+   "git_sha1": "4ff253361f3fd8bd9cd0a8c48a05f4b5e4d6ea4f"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/04/04_face-brow.png",
+   "size": 2298517,
+   "sha256": "5ea919fa949b717b64c091e44c6fafc9fc140356ef721f9c7c1a802c40fff895",
+   "git_sha1": "396673917016ec385a70d86cedcd5e9e509e428a"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/04/04_face-closed.png",
+   "size": 2295547,
+   "sha256": "02aadefcc4a5711f49779a6a7367184867988d6f5bc2ded8e405cb610eb06aca",
+   "git_sha1": "8f6da42486c9474f560e1e579d99a28b5c466fab"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/04/04_face-down.png",
+   "size": 2296556,
+   "sha256": "9bf35d110875cde02a353ecc0f8e283606341f146572555dd91a243d9abdf7af",
+   "git_sha1": "b2b1f3fe9c5d3d084f32fe92a54b94d5c60f17a1"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/04/04_face-half.png",
+   "size": 2296969,
+   "sha256": "9834c8538ff50e6addff68b6220fd3cd54484e28a5ebb4c2980d900feeda5f6c",
+   "git_sha1": "b36e81e7f221a72236a5a14bef8b716ae356f4ad"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/05/05_sit-05a.png",
+   "size": 1901137,
+   "sha256": "49163a1244c17ebba9857b2e922a03f81fb948c48c81243bb88a504a874c931a",
+   "git_sha1": "465a72217cf2372935d3888b52bf7da66fcc8e4c"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/05/05_slide-s03.png",
+   "size": 1904416,
+   "sha256": "8a3c155ac72681775de72400894321853a8f9ba3665266f3627f93b022ae6f70",
+   "git_sha1": "df8eb4fbcbb7a1ef2da91e465814172000fbe981"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/05/05_slide-s04.png",
+   "size": 1922316,
+   "sha256": "dee56c25bdd9ab821efcef202a801b92090d613e02d0f66b65094be56977826c",
+   "git_sha1": "6641050f6c07035880d65d7393794b0d47e4abd6"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/05/05_slide-s08.png",
+   "size": 1923436,
+   "sha256": "5dacef251d3e5f8d52e0759e6b22f087d886cc788e99b93414c21b54ddf6c6f5",
+   "git_sha1": "db4032ca135e0f015cff854a36ef7d0df23bca84"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/05/05_slide-s10.png",
+   "size": 1924450,
+   "sha256": "7b1d057d9846c45bc4bac9d400b034266f3879dfbd314d3e3deb76ad4f4e75af",
+   "git_sha1": "d82c21e7b451f648df265085269a7d7dfcf01312"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/05/05_slide-s11.png",
+   "size": 1924490,
+   "sha256": "83ece4cf1d2f015cbef9da1dd532a4ba82a5c467bbdad4e3d5a0c548abd1076f",
+   "git_sha1": "12d45ff7cd85b42dc91f73f4d6ab3dd6ace501eb"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/05/05_stand-blink.png",
+   "size": 1920361,
+   "sha256": "186cc7f7749bc401d599e0f1e5c4553cdeddecd0721df8dfae35240ad56557af",
+   "git_sha1": "9e1c4d244d6a5490e1b6d309091d1a9c28e3fd5a"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/05/05_stand.png",
+   "size": 1927163,
+   "sha256": "34ce3bed23ebf8cd89fe537b07205ca49c3e034e4dce063ff9fcebb89d3c6e6f",
+   "git_sha1": "5708b160a3449ab5a80e4b37d6d7f31b0891c364"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/06/06_base.png",
+   "size": 1981084,
+   "sha256": "74cf42eeb1e4e3962d1c57cb3dc4216daf0d3b0c3559757d921bfa536bcbb28c",
+   "git_sha1": "f6d7960ff80ea11d271f5c8d6426f91a7107c642"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/06/06_boy-tilt.png",
+   "size": 1970503,
+   "sha256": "0e48cc8494e6b6c7deec13133dc5faaa3f9b884893170cf9e3084d9013b54177",
+   "git_sha1": "5ea0867d22c382761050d031853082edef38887b"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/06/06_boy-tilt_thumb-scroll.png",
+   "size": 1970505,
+   "sha256": "e61a11dff3792b8fd32a03705380b6572ac67002fb719316943f4b4a199849f7",
+   "git_sha1": "9b7102014db573b4ff50c57072c19f475b6779d0"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/06/06_boy-tiltmid.png",
+   "size": 1977308,
+   "sha256": "2d0215ef89d598863ac4f9080623d9d20b32f67fedfb9707b06cc984acb4c178",
+   "git_sha1": "f0c37a858584c3ebb351d880b5d8f7477b479322"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/06/06_mum-up.png",
+   "size": 1980873,
+   "sha256": "63969534c8735303ef24c196b5e7335576d6bbbbd859716d43543db86aecc761",
+   "git_sha1": "d5027e9a2530634ac62affacb684a1f0cc5d435e"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/08/08_arm-hip_mouth-closed.png",
+   "size": 2328537,
+   "sha256": "1fcf0f8ee45c0425c1f93434f2fc6bddb231951b869696f5f8c6f7e052b51f93",
+   "git_sha1": "e94a3013920984932e78ebb801e61b57c725f6e8"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/08/08_arm-hip_mouth-o.png",
+   "size": 2328821,
+   "sha256": "04989a4c52ed72476c0342b6043e7e58bbe2c0f6b1699480db004bef0dc8fbf0",
+   "git_sha1": "2628cfaced17e5bcae557bdb292e0074d9d71731"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/08/08_arm-mid_mouth-o.png",
+   "size": 2329910,
+   "sha256": "ec30706a37c533a85c2785abdaa26315ab862cb3e5c23c1f63b301fea9486864",
+   "git_sha1": "1366d216c59911db4fd1dd58c876dc3fb803ff5a"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/08/08_arm-wag_mouth-aa.png",
+   "size": 2332041,
+   "sha256": "78b80864294cac6d4afd0949849467c4943dad02aa636a85968379545b1ba5cf",
+   "git_sha1": "1d542d8241e0c530a86d13a8701afd610ff88d00"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/08/08_arm-wag_mouth-slight.png",
+   "size": 2331250,
+   "sha256": "8216ad28f5a57a9aa09835ea8dfae118be0fd862279a23451d0a3f1ea396683c",
+   "git_sha1": "b8a740ad40d32a03011aaf04330f847dab8a3634"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/08/08_mouth-aa.png",
+   "size": 2332682,
+   "sha256": "63db49342b723e272b0020ee24b1d657dc5164efa330f87c0e697925df905f43",
+   "git_sha1": "d24e4d5a92d027956500e5f971545a5007973745"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/08/08_mouth-aa_mum-smile.png",
+   "size": 2332444,
+   "sha256": "a1d67504ebde532b9310e616482a21919916df7a1d9e5ff33b9c324f37f03d97",
+   "git_sha1": "f3f24151a69035ea3f10938a3294487ffd0d0209"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/08/08_mouth-closed.png",
+   "size": 2331799,
+   "sha256": "a8d04a75250f5418a778b15167f218fa9c100450490b627ca04af734a2d3e5f7",
+   "git_sha1": "0542cb959fc7f4e09a01ef86beccf0a0b4fabc8d"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/08/08_mouth-closed_mum-closed.png",
+   "size": 2329339,
+   "sha256": "441105517c33597e0dcc076ea5433aea6217748ee2928e19585e78f19437e4fa",
+   "git_sha1": "7319298d4b6fb09e0de2955ac72a865f45ab7313"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/08/08_mouth-closed_mum-smile.png",
+   "size": 2331498,
+   "sha256": "10c0289ca2efe1b895b78124b5bed695addc9488a411e789a4560a42fefc3fdf",
+   "git_sha1": "977abb1c93e180bb94349291c205c8a65dc457c8"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/08/08_mouth-o.png",
+   "size": 2332034,
+   "sha256": "c6ae75d2bad0f553d6b83bc00f18f2879c27379d43a26e6491382a8f90e54cca",
+   "git_sha1": "4d72ff437508eec281b033d9392de07139d50d05"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/08/08_mouth-slight.png",
+   "size": 2331970,
+   "sha256": "9a8f1a5c70018eb717748fcda01695a4092c49fd5b16ca9c285e7f53461ba970",
+   "git_sha1": "ed36bf9696f1cad14c46d11b43a5334098b1458c"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/08/08_mouth-slight_mum-smile.png",
+   "size": 2331726,
+   "sha256": "0e3eed3653cbb04de3f27b45824bec710cb282d84d9d116179ebcdf99c69ba56",
+   "git_sha1": "d82d11b736e9dd1cbe8d24ba99f06111cb58457f"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/09/09_hand-a.png",
+   "size": 1858730,
+   "sha256": "6215c4cc087fec610d2f37baebc1b2a04cd2997ff320b394c3e93e69e063d369",
+   "git_sha1": "7b9951c21ee8fd7a2555322b22197111ea93b4b1"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/09/09_hand-b.png",
+   "size": 1852230,
+   "sha256": "a2033a4ff70cf63eacdabc80c5706b757ab4f3d19e37ebb7df7d42ef819702c2",
+   "git_sha1": "58c32e0148ecb3a8ba33ae1089441c68f6ac118f"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/09/09_hand-c.png",
+   "size": 1870232,
+   "sha256": "a6e89eeed90226d8f0f48b977979c3295b3dcf1f01577f977266f77cb995e2b5",
+   "git_sha1": "d70334f8c4a1cf5bd31b78d9ef10a7f8069db38c"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/09/09_hand-d.png",
+   "size": 1864076,
+   "sha256": "01deb8086c0c5a48a1a8e81d8abe35c2075a4e9736c83ba01c32fb70f5d7ea46",
+   "git_sha1": "9ee93935248fe4738cd230d1debdfaccd9be5dbf"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/09/09_hand-de.png",
+   "size": 1879089,
+   "sha256": "08689fdb59310844690e10179b63482d530081da463f84f033c7ab7d15ba7a18",
+   "git_sha1": "e25cb789154561e5613690eb8d02e8de52eeb27f"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/09/09_hand-e.png",
+   "size": 1876909,
+   "sha256": "6bb289055573c56fd3437fba56ff9f324570398d435875030914fcd11ae5b4dc",
+   "git_sha1": "9a60659ed5a91d2b442ce7cb406f43d323e2d3fc"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/09/09_hand-f.png",
+   "size": 1876986,
+   "sha256": "de5b2e07fc78aaa041798c90c7c043c95dcacea06f9046d5c5d0e5bff8af9095",
+   "git_sha1": "388463bce70cc98256002f429ac069b40f2bc018"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/09/09_hand-g.png",
+   "size": 1884803,
+   "sha256": "cba5eef9c790dfca7f630ea73d6e876a0aa57d4a1dcc9b05cb8f5e5932c6e6bb",
+   "git_sha1": "54321869b4674fc19540fd1d869bfb8a4ffe8971"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/11/11_fingers-back_mouth-aa.png",
+   "size": 2358906,
+   "sha256": "afef4826414cc46aabe6e03e6429ead9f8557d784d765ebd2b9d6661dc10f073",
+   "git_sha1": "74864a11ab3c257ca6b639c9ce48a30ff5942dae"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/11/11_fingers-back_mouth-closed.png",
+   "size": 2358081,
+   "sha256": "1eb7135f4595b6b37bddc1e6b2d56816cf8f5af32863aa92bd696e5f252e8095",
+   "git_sha1": "888f3e40233ee7d7c68d275884ab6b398750104e"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/11/11_fingers-back_mouth-slight.png",
+   "size": 2358153,
+   "sha256": "b58558db25215e3d4ed70c6e85e34c8698f19dcc422e4813c6474e9dcb658ed9",
+   "git_sha1": "0f430455924b8787f478dd4a0e558596a236b28f"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/11/11_mouth-aa.png",
+   "size": 2359233,
+   "sha256": "483fe4269ce5c108193f0a9cac5efa7b00f5ef5d542b90115022f8182e1b4187",
+   "git_sha1": "f9e2499bbcddc2dca1e525abe0fc25bfaf4e7c91"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/11/11_mouth-aa_palm-back.png",
+   "size": 2359323,
+   "sha256": "19a9780c0a28630b57da0ffa9d4bcec145b52e6eaff5dea771ac53b1565587be",
+   "git_sha1": "009a306831c2cf8723d8ee5d1d1c151e943ef8a9"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/11/11_mouth-closed.png",
+   "size": 2358391,
+   "sha256": "378ae5bf7f9c9e93a88df643aab334bdec2290527ba22f6fba30b7ab03920fcc",
+   "git_sha1": "48889ad7846d693fd024ba8a03c46909f8c961a6"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/11/11_mouth-closed_palm-back.png",
+   "size": 2358407,
+   "sha256": "146eef71167d7f92913d30b066e28f0f192a59fd267d437a88041638df778a63",
+   "git_sha1": "998f69caa43dc2778d8931708a112d049c23ffbf"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/11/11_mouth-slight.png",
+   "size": 2358521,
+   "sha256": "c618509980f9960cfbedfefd7ea663fdc97c131f65932b956ceb9759e4dfe761",
+   "git_sha1": "5e70f4e66c3b442196933c445d4f95d0b95b7edb"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/11/11_mouth-slight_palm-back.png",
+   "size": 2358414,
+   "sha256": "3ea69da26ce6db6063e236abcb2d3e96a770f2797db5e262ea0890595f4571cc",
+   "git_sha1": "eb52f648c06d871c71df6a7338a0e11e7525861b"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/12/12_base.png",
+   "size": 2291727,
+   "sha256": "7b837f2cf760afee45d2b20c5fdf252d30ee10534ca2709def29f20bc0848d99",
+   "git_sha1": "c98a8705b8bc95595b03007221022b2bbfe086e5"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/12/12_face-press.png",
+   "size": 2291585,
+   "sha256": "7501c6f214f69465b56feef86daffd2c752b421aee07560f57d636d6a551148f",
+   "git_sha1": "fff57abc8f41d7840170372923e36e2f93f0fe94"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/12/12_face-snort.png",
+   "size": 2293440,
+   "sha256": "1d7e5114a4fcee094ed1d456cb893c745c7db9b8b92e979782ea6ce0489dd269",
+   "git_sha1": "939b19a4e90034ae0464aeb944f4ed1b4d3f0313"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/13/d01.png",
+   "size": 1311224,
+   "sha256": "d48f6a6ba02e94ad8f0d0623ed1c7a8ab9d917c9899e1eb18d602f3335cd1739",
+   "git_sha1": "666e22eec5751147cc4730f8676e5b3bbf33379c"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/13/d02.png",
+   "size": 1315214,
+   "sha256": "227397f9953b173cc034b4cb5ef72c893284f39afe8d19a73e875b587f5d27bd",
+   "git_sha1": "6e5e106daf4a9cf5f7ad0c7897625ceb5f61875d"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/13/d03.png",
+   "size": 1314956,
+   "sha256": "7dc9e2d8c1837d4ebed537172f8c1c755082239617966818058478f6c0e532af",
+   "git_sha1": "512c1732f3895504b91d1520c05277789a1a9630"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/13/d04.png",
+   "size": 1314519,
+   "sha256": "9938877c4da7f2a80d9ec49f3554ac88d5df3112039b5485a8e80e3c3ebdba2d",
+   "git_sha1": "918e28d6d52581bd7557bcbf8b9c6b5454f5cbdd"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/13/drawings.json",
+   "size": 102,
+   "sha256": "ff1ee8f29132802a4e2d9a29191cebfae979b71f38323d853ee9e73839a51476",
+   "git_sha1": "57c143efac15fdd86d1e81da459232627cde8d6e"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/13/p/l0.png",
+   "size": 1650921,
+   "sha256": "68834aedbcdd69930c402878eeb8066b05e26857202925b1052f1c9220e1cd2e",
+   "git_sha1": "759cce6fa77f96c354a93a4049e0e52f969ad49f"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/13/p/l1.png",
+   "size": 1655333,
+   "sha256": "b4559ab729f734a4299cc23c3c5f1af9ccb33aac1b5f85aab28d6ee478c9d1a5",
+   "git_sha1": "3cf805d8937954d44eddfb2c8476a0f0a8f82665"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/13/p/l2.png",
+   "size": 1654926,
+   "sha256": "1c153e4ece98299574932609b64ffddb7c980990287ff8179037173ee9582634",
+   "git_sha1": "e3de7183989d4540f1d33d875da38cee8f1408c6"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/13/p/l3.png",
+   "size": 1654400,
+   "sha256": "9ea0e81db58859602fe175a424c4e0262ef13d3b72738c874317fec943c62c0f",
+   "git_sha1": "a521c7537672132aa3bfe8af03f75d25254fd4a2"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/13/raw/clean.png",
+   "size": 1486936,
+   "sha256": "747be446aae05eaf0877f9b8df261bc04a8803d35db43db5592a928ef7b914de",
+   "git_sha1": "ce3630458aec5c846d93495d0c9fd55b0d7f09f1"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/13/raw/codex-images.jsonl",
+   "size": 5117,
+   "sha256": "5caea29d8bb21e334dfab98c3ef34b51a0a4b7f4131b75b210edd51493937fb0",
+   "git_sha1": "84c11c84a6b1c0cdbb29c43741bab5d4c100af8d"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/14/d01.png",
+   "size": 1412969,
+   "sha256": "71dd0e884563d336fc2d074d685f364742e76afd1bbee8ab346db2aaac9d2ab4",
+   "git_sha1": "536d2e4a0b30b0bd0c1f6547874537ba418fe14a"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/14/d02.png",
+   "size": 1411159,
+   "sha256": "8a6cda7b54cf15e121f02c12ca74a674751fd5b039750fcd13e0150692aedbec",
+   "git_sha1": "b10461ec36324add93b696b80aa8b3f1888d35a3"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/14/d03.png",
+   "size": 1415579,
+   "sha256": "686fdb34264c1a72fc9f2bfd50e3dd6aa0fb2cd7600b4677ae6a272b57b6a9e1",
+   "git_sha1": "81e7450acd63223e8255c6fea1bef011ff4a5931"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/14/d04.png",
+   "size": 1419626,
+   "sha256": "17b38ab512adfbd508a342f513eba634914493603d4086247ddfd50932e5d11e",
+   "git_sha1": "46c17c4f87126e0b1c96658b9996184076f0f8a3"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/14/d05.png",
+   "size": 1422098,
+   "sha256": "aa458d999a359a75d94b858fe34ffce67161388ee5851d31124340e8dbbf5750",
+   "git_sha1": "8538cbb3e0a6559d6045e6c432bfeeeb8252cef3"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/14/drawings.json",
+   "size": 147,
+   "sha256": "bd627fa65f151aefcdb83ed07748dfb5ff1b6ff3deac1b08befdea2039a5745f",
+   "git_sha1": "183fc621b74b2f0204611462949ad47916388669"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/14/p/a-flat.png",
+   "size": 1826378,
+   "sha256": "2f30a6c2b5383b9c80464077c31be593eaad25a9f903911a8e60522a94c16c76",
+   "git_sha1": "a7067fa8deca748f7db7e8be09b82d31c330be16"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/14/p/b-heel.png",
+   "size": 1794328,
+   "sha256": "82b02ffcd52c78012de3f7149ce095a5debba0639251108d10e1ee6013208e81",
+   "git_sha1": "f20ab90d7e8b881dfe964a8cd4852fd7a04e4a96"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/14/p/d-hover.png",
+   "size": 1745122,
+   "sha256": "19782b77426bc80f8d06146f6976d21ecfc7629bf8d9c673a417bac837efadbd",
+   "git_sha1": "ca330af66d5d3d692abefc1d2368e8a29ab08ab2"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/14/p/e-curl.png",
+   "size": 1808553,
+   "sha256": "91110129a158d2a906cc8b3a605366878df47e1cc011b3b27f9faa6086c72652",
+   "git_sha1": "ff5e87045900a9232de0681621db66c19f255543"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/14/raw/a-flat.png",
+   "size": 1574651,
+   "sha256": "3df60bbfbea9755bca5c06d0440f83053cd913f0b641448fed630f5d203d57ec",
+   "git_sha1": "5d824dac62322391ee6e0dfbca3445cdf5eabb2b"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/14/raw/b-heel.png",
+   "size": 1562617,
+   "sha256": "03a924a6e0e2cce651c1a66e8d5fec3225e6702302fd323a15bf763569cac15b",
+   "git_sha1": "eb1d0c67c4faf5cbb1b3e174dc1380baca3d0d64"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/14/raw/cells/c01.png",
+   "size": 454017,
+   "sha256": "098da36691d6afa3291ff01dbcec0f5a037cfaf1c6b9972ef23c281845d47429",
+   "git_sha1": "9e41708a553b9c2425b7e0db9a555ce36663979e"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/14/raw/cells/c02.png",
+   "size": 453315,
+   "sha256": "15be23f93ec6a87275b1a428abec8a78e7e798bd2776d6626d7f07b1662a23d2",
+   "git_sha1": "de616d73ac6a2023fc81cab3ca72e2ac259eff63"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/14/raw/cells/c03.png",
+   "size": 454392,
+   "sha256": "f490d9c2a142571189b08d3ae784fcc99c51dd2417482f7b724b5e092f680582",
+   "git_sha1": "f3e5acc266bbcb69267a339569b73333b22f314e"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/14/raw/cells/c04.png",
+   "size": 459103,
+   "sha256": "da32ff1039d7b1e27625e9da9475ff951971f9ab15a19bd568fc32f97bee49bc",
+   "git_sha1": "553a68055e69a876969665920a65a0af92fba0ca"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/14/raw/cells/c05.png",
+   "size": 465597,
+   "sha256": "16658ab519379308657738e5b16d453801fafb71c69de2ac296542faf70dd943",
+   "git_sha1": "12d146a4bd79d7afb50f167e18fd31e8c2869534"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/14/raw/cells/c06.png",
+   "size": 468255,
+   "sha256": "b17ac6b81899d9f5b665f6515e9d1d102a4b402b973718bbe5a4b2a29cb768d3",
+   "git_sha1": "87f50e3fbaa0390c507323a4eed800a671ccc0ff"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/14/raw/cells/c07.png",
+   "size": 467761,
+   "sha256": "83c50f364a2e05820e29e1a35970a35371153d4e8f5e01977768be41186da252",
+   "git_sha1": "90cb23a1ac0e72545f95d47c5aab0a2915e2a038"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/14/raw/cells/c08.png",
+   "size": 460359,
+   "sha256": "86c146f8894fe9b1b85a8b7d2b3d69602cf4514f3d27f775efd68bff1a09bd78",
+   "git_sha1": "96050879e8f8bf5d77e7439052db1ecd970f57a5"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/14/raw/cells/c09.png",
+   "size": 463772,
+   "sha256": "32571508e30ca892499ebda3286ebde9890b563eaa9472e54470b652ef28d30a",
+   "git_sha1": "e03a86516d367cae44d6c941028a16e06f42d494"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/14/raw/cells/c10.png",
+   "size": 463492,
+   "sha256": "9c5b767b25e8f08c8f9be2ca69e1098734dbe1e69421dda6fddec052cb62d34f",
+   "git_sha1": "d3b930622c47ab9423ff05859a56caa14b49d85b"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/14/raw/cells/c11.png",
+   "size": 464890,
+   "sha256": "26e46a31e7811fec504c87465ba665ddda930d4fff35108fa37433ae4fc1c455",
+   "git_sha1": "d75675a832d930637828ab1954fb201c641945ab"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/14/raw/cells/c12.png",
+   "size": 460421,
+   "sha256": "4b36d0feaab9ae24197b17ff7aefd4fe0400bda3a1764706e6da98d3527b638c",
+   "git_sha1": "54f49c0bc24b6b5b679d1ecde731610f7a4da96a"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/14/raw/cells/c13.png",
+   "size": 458239,
+   "sha256": "65cd09257f3d6cde5b034ce4f1468f440f799e63847579b3647f53d8c48be4b3",
+   "git_sha1": "6d430ec850280e3f859a706513fd68662e7525bb"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/14/raw/cells/c14.png",
+   "size": 455258,
+   "sha256": "2d1e6e87c7cdecadfaf7af8751b6540be4a8c564346044a3f89fc66416d6e122",
+   "git_sha1": "7e22ac2b4c8b6ec72b63ee29724ab154fccf0893"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/14/raw/cells/c15.png",
+   "size": 458463,
+   "sha256": "1a329d982700e195c01075220984277aff959378d7f9547ab2f91b16cad4f1ef",
+   "git_sha1": "808e7ada9e8d29579d0cbc9226a20079a438aaf7"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/14/raw/cells/c16.png",
+   "size": 454590,
+   "sha256": "cec7c715c7dd0dde9a91bd180f10a2ad02562ba76459de5388a81c67feb9fba3",
+   "git_sha1": "9c815446f8713a8cafe0882def92a9364b0f8f7d"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/14/raw/codex-images.jsonl",
+   "size": 7343,
+   "sha256": "332909ca395345ae5196d59bd24ce97611ec62f44777d3e29c393f0464a4069f",
+   "git_sha1": "4b28bd2acb0e824fb6e7282c62875ffc6bc1f57d"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/14/raw/d-hover.png",
+   "size": 1535192,
+   "sha256": "ba37a89c0f7be284a49d91105f3a6111d560daabfe822bf01dacdf80d756c413",
+   "git_sha1": "cca5c84b937122c2d9f514aca224eef18f8bb357"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/14/raw/e-curl.png",
+   "size": 1589597,
+   "sha256": "add5e4629e11ae8bfba4ed05c74bd7e0ba30d8d80d1098fc8bff0614760068e2",
+   "git_sha1": "3a676fe216f155fecafae9496958475d7f973901"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/14/raw/guide.png",
+   "size": 1801591,
+   "sha256": "2ce3ce991e52347556d339b04d1067af3ac08db4d63a7ed556887300b3e02be1",
+   "git_sha1": "5c5a0e2bc2e22c4b8391f8658fa812cdb391631e"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/15/d01.png",
+   "size": 1407994,
+   "sha256": "5d3d76129acd775d80bf54f49191bb27aebc7aae76015badb11d347cd3762891",
+   "git_sha1": "1e0bb03074acc62ccf58b82022189f15253e8ad2"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/15/d02.png",
+   "size": 1417568,
+   "sha256": "5ea5dc1ead4fb1868575b2b7db84abf268ab2ab25b3e8c2a60c7fb9a396c5ed0",
+   "git_sha1": "faaae673ecef6f99b3d1b3d694e651e4a4f4dcdc"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/15/d03.png",
+   "size": 1417733,
+   "sha256": "5d0c9a9424e9f30c822dbdb9908653effff42cc47e3a526a117374efea8218dd",
+   "git_sha1": "cdb57e3925180dc5866aa833fae4e772704a9656"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/15/drawings.json",
+   "size": 107,
+   "sha256": "07afc35255c90d33a28afc575707297d0f41a756dace9204e82078eeafb42a33",
+   "git_sha1": "76eba8d893aa765c6bc6bc84c5334892127a3589"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/15/p/closed.png",
+   "size": 1724912,
+   "sha256": "130aa4f0ee2121feaa157c022c29360faa371879d20113cab5ce0ad78a398f01",
+   "git_sha1": "5a4f2e54abd7f8c1fc6cc8a391fa037876489c13"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/15/p/lc-mouth.png",
+   "size": 1763701,
+   "sha256": "f8489c6b71091f3b1edd8915e4dfa966d68c1ea6c062de835fdb1fd662fe9031",
+   "git_sha1": "442eea8ff68507340d32fd378f2dee2ea92c4a46"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/15/p/leanclosed.png",
+   "size": 1762351,
+   "sha256": "c05622419ff9be32a319d45dba740f0977e5e478052cbbd5a530a8742bc99e76",
+   "git_sha1": "4d3fdd212a0af677085a8291afda17a9e6fbdd24"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/15/p/leanopen.png",
+   "size": 1765071,
+   "sha256": "2ddb0e35bd1f5cf2dd5115fe0a37643339708f598371cd2b928d20cb0b623130",
+   "git_sha1": "d7f37a4c18f2d34bff14b61670337a505ff41858"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/15/raw/closed.png",
+   "size": 1541091,
+   "sha256": "1e97345e526199cdab0a3261d6f36bb17384fa851f8f36e8f0d548454983c0c5",
+   "git_sha1": "9c6e19e148495f518e19e16ae1a16252c28ae885"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/15/raw/codex-images.jsonl",
+   "size": 3574,
+   "sha256": "19736e06da01ff05e17a5dea6fd04dd13e6d0ebedde1d87242c862027765c853",
+   "git_sha1": "c11295faaaadee074e86789e70cd2ea4af537039"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/15/raw/leanclosed.png",
+   "size": 1545250,
+   "sha256": "33216fda2d72c748807a28a2ea456c909c86fe4ba3100189a223a8c35c2b6794",
+   "git_sha1": "e2fcf9e80312961492d9df96b3beb281b8003e0e"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/15/raw/leanopen.png",
+   "size": 1560007,
+   "sha256": "e4585a3778efb1fd19d19528e53445e0a30b34bee81dc0bb2baa13ae88710694",
+   "git_sha1": "553d5a826b47d59825b5aaca39a13943fbc4538d"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16/d01.png",
+   "size": 1721659,
+   "sha256": "a34109e412659b5a3dc5b2ae8fb3528fc3f0e1e9be3aac82e1f46bed29602087",
+   "git_sha1": "aa6128da423ac97b14d1d2817034bc6aa14c6c5f"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16/d02.png",
+   "size": 1864466,
+   "sha256": "96366e05e3e7311c408b9c3f8a9c985945da48caffb0f0cb8c03a44ff5b8d98b",
+   "git_sha1": "ef3b47fe6bf08999f568e99b80454228184ce577"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16/d03.png",
+   "size": 1894949,
+   "sha256": "c00bb7ee18514daf47458f7ef76ea7e965cfd42b0bf76c388796166defbdea26",
+   "git_sha1": "8b6271197ed2613a44452c59228f7dfe6b643457"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16/d04.png",
+   "size": 1925267,
+   "sha256": "7ea7225527d99a18faab0f8d8edd3da375b6881d4175442d0cf3728a2a138446",
+   "git_sha1": "b5d0fd918376657c1518fc737f828c83714beb1f"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16/d05.png",
+   "size": 1969574,
+   "sha256": "b9104524f4a559bd8836c464dd406475a750a5af4e910a82e9c539b1a652ce8c",
+   "git_sha1": "405316fdb598f142766b324cf2d91e464421d4bd"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16/d06.png",
+   "size": 1970240,
+   "sha256": "566411a52d723b3c6e773d525fb6883147c0a2c8515fd5703743c53978838cb1",
+   "git_sha1": "344880d17a9a1dfd5824488f74621ca4ac7f41c4"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16/d07.png",
+   "size": 1971065,
+   "sha256": "27743fbb9352aab8c088b1ab9349ca65dcdec1151c0b517747f90851da4483e5",
+   "git_sha1": "102cfb851c7c6f149c35e0f0db87e30d1c3cf25c"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16/d08.png",
+   "size": 1969138,
+   "sha256": "e3d2795402ebc666a75aee5eef5cb817409cb0abcab1b90a647973d299a883f5",
+   "git_sha1": "85c9e41cd60c8e32b6e18dfe39411b33690719d4"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16/drawings.json",
+   "size": 345,
+   "sha256": "44972de68fd10c0ba4ac7db2fab638912960d5e382c9e346fcd108b677754ac9",
+   "git_sha1": "2babd193b6a2e8862b9bbff2f3ddcfd0ef4cc1a3"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16/p/boypeek2.png",
+   "size": 2325483,
+   "sha256": "85bf28a63ae89bdcdf7cbad92d1178db52deb2464aaa6420e09cee629c5fbd79",
+   "git_sha1": "c1810117967fdf3fa293f32746481b29e3b874b0"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16/p/m-o.png",
+   "size": 2260647,
+   "sha256": "e825f767692ddda0ecee851d5e8f0940437cfaa6c78a5304c53f23157c5e20c0",
+   "git_sha1": "52eddaf49936d42c8f1ab6e701da049508cd3c56"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16/p/m-open.png",
+   "size": 2257196,
+   "sha256": "8892eee3ac70dea295953a4e85fc34b030e3ed8d9730d14cb04a45f1d78cf2c1",
+   "git_sha1": "56143e85b2c251e17b2fa8e268bed1f0703b4bdd"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16/p/m-wide.png",
+   "size": 2264287,
+   "sha256": "d705088f0e95a9b819c0b08b08ccca00e9d9e2fe770bcf76e6d5955da89f7e01",
+   "git_sha1": "fe2a3a6259b3f150c50146986150b7e3ba81054d"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16/p/mum-a1-head.png",
+   "size": 1659694,
+   "sha256": "645df2c4e10e2cc79f4daffd27edee2aa035d4c3d07cf16a27f5315a0f68f966",
+   "git_sha1": "0a2a59b7ba32fa979b2c4933dc69066be517f2e3"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16/p/mum-a1.png",
+   "size": 1991938,
+   "sha256": "b920e99e72c9e87ab6aaafa9ec75527c810cd383430ca38c41e3757a7bb12083",
+   "git_sha1": "6adb572f2be1d5daf14143e05c45d3b1c059f039"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16/p/mum-a15-head.png",
+   "size": 1925223,
+   "sha256": "abbe58f31c4b86ad65d5dcf4a0169bb9c53d6a6ab947f8ee123ff04e7af10e28",
+   "git_sha1": "dddb87c95b4cb91cc9516e0419f251f554842663"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16/p/mum-a15.png",
+   "size": 2131815,
+   "sha256": "0d2d35c73473e5cb5ea9c39696b0551ee6a7a266e53217c9a41a20aa6c68f98d",
+   "git_sha1": "ef7aaeb773863d89ff1e0c698e548c381e9befbb"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16/p/mum-a3-head.png",
+   "size": 2033190,
+   "sha256": "2b2f41227ce0f39a746358bd7b720a37bdd9bd02b527d17956c71737a2aac6d4",
+   "git_sha1": "60e89be6fe1d26642dec1ff51e5b92a2cc7e3eb4"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16/p/mum-a3.png",
+   "size": 2165990,
+   "sha256": "f539a441b56d314e68c77391e9938f2a481449331c1d3edbdc2842b9c408b1fe",
+   "git_sha1": "5f1a6497ddf8e365a9f7cc05744fa41aa4aad358"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16/p/mum-a4-head.png",
+   "size": 2139850,
+   "sha256": "ac64d4b95d37a2034999eaf37d0c331fbb5a37d1e8cbbfa96c86cea494596866",
+   "git_sha1": "c17d6de0f0c4982f0c8cf920cda4ac962b7ca6ef"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16/p/mum-a4.png",
+   "size": 2244042,
+   "sha256": "0618440374ef4bb2ac60d094d22736c48458be73d7bdbe13c983dcd2f7fba24f",
+   "git_sha1": "17c034808d2e91240453932b3b98fe0b9937f5e2"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16/raw/boypeek2.png",
+   "size": 1976151,
+   "sha256": "c09ff8345bd5f1d15e5cdf9c9079b9b25628eabec9ff83d0d0ab3167e4f4a3b1",
+   "git_sha1": "6e9415b3fbbcc32de4ccbdf8fb256b1db7b1391a"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16/raw/clean.png",
+   "size": 1611387,
+   "sha256": "c677d8e23291daf4db9db63a595ffc158e7c61344efa5ccbd842163304b17a8d",
+   "git_sha1": "6061f1c764962a4d9a95ebde92f672b0daeb0f86"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16/raw/codex-images.jsonl",
+   "size": 21640,
+   "sha256": "b940b406d63f1aa34f82e5533ac9930458c5c4a25b03f5c9b50928cc18dc33de",
+   "git_sha1": "83a538780a11a629981bdd7f8cacc3ac2cb8f8ad"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16/raw/m-o.png",
+   "size": 1945474,
+   "sha256": "c79f8d969af7312b1a6660c1b3918e0f8071e4b0dd9922c9ea5be24d145eba06",
+   "git_sha1": "d3575155011b66a8f58810e9764d820cc3493d45"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16/raw/m-open.png",
+   "size": 1954521,
+   "sha256": "37abed20c8250f62da426eef2875f2a2720e328acce5f89c2fbb877d6eafe701",
+   "git_sha1": "77d6dddddab3ab51734055cad33b07faa808c6ec"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16/raw/m-wide.png",
+   "size": 1940547,
+   "sha256": "257a1a5e70fa99bd05a3a5f6bc43db3561ef243d171b95367d3e5095f84ecfc9",
+   "git_sha1": "fbca0a5cfc582bc89093b779bb293b8bdddba1f1"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16/raw/mum-a1.png",
+   "size": 1749666,
+   "sha256": "3dbaf5ddf5bee76007272fdc5755ad807f2d6c6f99038c78f91dbcc4c9e8ecfe",
+   "git_sha1": "7f3fec720df9ded1bfb325056052aa3e63d1c46b"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16/raw/mum-a15.png",
+   "size": 1881718,
+   "sha256": "4859651378215e7891feb600cec8c0bf5c0dc67c0576456189f3385ae2048e45",
+   "git_sha1": "806b5b476ffcc88136d1dcfbf3dd4bc4afc9ae19"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16/raw/mum-a3.png",
+   "size": 1896131,
+   "sha256": "f65c54595d36eb8df8e476eb56c15c9cdb9674a10a37a30eaeee816ee13ba810",
+   "git_sha1": "d2991ddc7e3a21147ce9813b9fb0231693c6144c"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16/raw/mum-a4.png",
+   "size": 1932790,
+   "sha256": "a81b5c62403e9be75f8f0ee38a3878b602607fde01701177860ad40adb7a93e9",
+   "git_sha1": "3f7fb7437e40f5df145cd608782c585807c59c55"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16/raw/mum-p23.png",
+   "size": 1982801,
+   "sha256": "928ab30b151dcab887419ab49b345d3712b1b0016296db71247d0232a49cfe8d",
+   "git_sha1": "3730b0467b14c352e64afed1a58d26dfb9aea405"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16b/d01.png",
+   "size": 1595757,
+   "sha256": "c82ae826686ded44f29176a548ef6c51fe10c2c7822074d3973c6f988619d341",
+   "git_sha1": "b339f20c21d8eda801887c7d0347412e83d78257"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16b/d02.png",
+   "size": 1597020,
+   "sha256": "885d584def886f11ad81ac989ff014b50c79065056a1d0b29d073bb4c0594a2f",
+   "git_sha1": "a034ed3d5fd87fc744b8ab0a581245e7e222ae78"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16b/d03.png",
+   "size": 1599192,
+   "sha256": "3103cf0fea1cf5f66884a96df3903d2fc776fcd242925a8342d4e74be10b9a7a",
+   "git_sha1": "2e0d9c2cf804a135c7313a58dd2f5e99b5c1790b"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16b/d04.png",
+   "size": 1595370,
+   "sha256": "5b625043bfe9ba2930cdb094779bec68012fb12eaf70ca7220b5f910e5c68c91",
+   "git_sha1": "5276490feffb14785955ba4c47f2d5d1fd9d0793"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16b/d05.png",
+   "size": 1603175,
+   "sha256": "ec23d8a235ea9eb53aee01652ea4b57b7182ac393265c431302eac63acf8933a",
+   "git_sha1": "5a2375bd6c35573e60b3afde411c1dfb0973f3c2"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16b/d06.png",
+   "size": 1589971,
+   "sha256": "5ed4463ac78fb7b25a01115bf85a5cd929b7ede438046a7943f97c1bcd9ba45f",
+   "git_sha1": "352cc79dd800f0270542fc231254f81ca17ff1f0"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16b/d07.png",
+   "size": 1606197,
+   "sha256": "b265fea969408a0fd3e434461b79527a2f9dbdf8f505835b12be83396111c8d3",
+   "git_sha1": "91092f929303872effe282477940ac593aa4ffa2"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16b/d08.png",
+   "size": 1605910,
+   "sha256": "96601aad4a33c692d23e8866db787e5a4810f345a5c29bdc8ba00976e1eaca14",
+   "git_sha1": "0b9f65670f37adda1d3cbcd24833bcc0f43b99a8"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16b/d09.png",
+   "size": 1609606,
+   "sha256": "1953bd744c35a8f5b89aba8478afc1f39ef0e8a089f1d7ee5a53e1cac8e14c10",
+   "git_sha1": "952f92ef3bc98462f241aa017b554cea461bf20a"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16b/d10.png",
+   "size": 1613544,
+   "sha256": "5fad022b8b1986a08517fb637928c1baeba38cce4b61907ffc77fabc84c0c433",
+   "git_sha1": "474cd6f1e52be568f0aa648b39852eaecb13d316"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16b/drawings.json",
+   "size": 367,
+   "sha256": "aed22a9ddc6ec977f287f40891f78c102ce5c3a24364621b45624d6899de6cda",
+   "git_sha1": "c5605f04a8e8ffe5fc031ade24dd2e0eb5959f2b"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16b/p/e-blink.png",
+   "size": 1999728,
+   "sha256": "8075c94a2ef60ab2a5ab9f303403383a2d4d089a45bbe8167fcf8abb24598c83",
+   "git_sha1": "93eb244b4c253b26ffcd840b2193df967bca993a"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16b/p/e-pleadbrows.png",
+   "size": 1988398,
+   "sha256": "f53f25ea5f826e817870d0cea827316f0e82c7250fd1463439a3efe373d8f17d",
+   "git_sha1": "6ac07dc91695a7282c11baf3299d3e288cd130ed"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16b/p/m-aa.png",
+   "size": 2021140,
+   "sha256": "4354d9561041c655d2eaa9eb99b6d8bcf3ceeb3c89e8c1f48ad4e92ed1a98347",
+   "git_sha1": "98cf91e1297043fe97bb6ec659b33b892cb76dc2"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16b/p/m-closed.png",
+   "size": 2034663,
+   "sha256": "d4348ce03a89fcf04cd3eb0631252a6390277f04b2962b8cd82eddedc2cf09f0",
+   "git_sha1": "34ca5c17ef82218d5e3552461d57c9a51af59d00"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16b/p/m-ee.png",
+   "size": 2058689,
+   "sha256": "575428460d55e633d1be11bc0dda8d0d40ad12a8fba1116c301b4bfb4d561430",
+   "git_sha1": "dc80fbbd6b0fcd15e7a1f33adf312e5bb804ddd0"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16b/p/m-o.png",
+   "size": 2041510,
+   "sha256": "ed81a7eab402695d41bb6a10007d8e442fa96f7fe26603829515197f1010f7f3",
+   "git_sha1": "2812396128bc11d8bd2170e068b384837d73453e"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16b/p/m-slight.png",
+   "size": 2068047,
+   "sha256": "390c49f7ca02b6f3327aa8ad31bedde50cd264fe67a1f2b5c2ab176c345eac0f",
+   "git_sha1": "f6b238705e3622ae71c8b70b42b9d250b1960a43"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16b/raw/codex-images.jsonl",
+   "size": 9411,
+   "sha256": "ad2fb3b8d747a80ff9727aeb195730d8c062f3124c7068713ce1d918e656da8c",
+   "git_sha1": "ec3b015e418a5cac0ef113711dfc00c5db9c9160"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16b/raw/e-blink.png",
+   "size": 1753626,
+   "sha256": "ba3c4396b049bb4242c5f017e19ddc6ff31987ca79d800a15652a59b2ee4547a",
+   "git_sha1": "b864ccf90536f8839baa778bb92e35774dca5d0b"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16b/raw/e-down.png",
+   "size": 1782422,
+   "sha256": "6df0f3ddb490721311d12229d0554f8f572d9e219dc7eee97bcb48201da30897",
+   "git_sha1": "b96c47197b788703686547047e958ad33e8cb9c3"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16b/raw/e-pleadbrows.png",
+   "size": 1756091,
+   "sha256": "bfb78d077fe3cd1a81951cf45b0cf2538500f15e9e65c9e182c472cdf22f446b",
+   "git_sha1": "98a5f55c2d174a7553986ad17a467675ef211ac8"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16b/raw/m-aa.png",
+   "size": 1772283,
+   "sha256": "b2f5124670aee3c7dc79d06a2effeaaf9678ac02aa5df0df24cb1b796f2c4346",
+   "git_sha1": "a70f4c9278f5dd809aff2008db4b9f7804f1a809"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16b/raw/m-closed.png",
+   "size": 1800483,
+   "sha256": "87d0f365cb81e2efcc6d4906dfc62b384ac0ad0cf5901d2bcf509cc711577403",
+   "git_sha1": "51e9be0629bb854725071f7e5c85135f2ac4f582"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16b/raw/m-ee.png",
+   "size": 1796272,
+   "sha256": "3d631059a4e2a5df078923b7539a1b6c890de6bfe16ccfc392b20264d36b29fe",
+   "git_sha1": "55ffde6ec0c8f8d93683c5369c4ea8dc97d70f86"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16b/raw/m-o.png",
+   "size": 1802734,
+   "sha256": "28963bd642b20e8cf74a57e206fb4d59e6c542eb5f2b75442b820d3a08ae9b1d",
+   "git_sha1": "a9d525ac59d543e44ba0c96c9807479aeb7b5b15"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/16b/raw/m-slight.png",
+   "size": 1790647,
+   "sha256": "8ca5c252665f04f5ffd61cb5e557b1f96163ea6b79c155b3e75895e185589c4f",
+   "git_sha1": "86f5574cc16d0f3d74dbba94b8268080895d9b25"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/d01.png",
+   "size": 1905153,
+   "sha256": "9a49b77638c3cc01ec2ff0a687a4db1909e8519c76233c6a6bf373730ad7db16",
+   "git_sha1": "5240d082a0ae0891426d40afe30d4de3a0bc0704"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/d02.png",
+   "size": 1906420,
+   "sha256": "d1373148a884426e533e723f7bd011d2c6e17a1fa0df578b167e7921d3118054",
+   "git_sha1": "b09dfde1d936f57b23a547c04879d96d47a720de"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/d03.png",
+   "size": 1905490,
+   "sha256": "8dc0e2e884b36aeee77bda100f15587d1f48d465654de78d4fffc9de7084952b",
+   "git_sha1": "9d7c7d111307326fc0db0bf36c004a48e244b178"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/d04.png",
+   "size": 1903507,
+   "sha256": "4df283b9da158b6ce8b54263d851ee2ab915006dad007c981401a76333d406d0",
+   "git_sha1": "a5e3f4ee0cf8cdd25cba3d683662a6010a5e52e7"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/d05.png",
+   "size": 1903925,
+   "sha256": "48c2d135c1f80e63daaed64695d80acb98cc50befdd850b6741f7c1dca90747a",
+   "git_sha1": "7d22d799286be6b9f98ba1da72be68c3f1cd02df"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/d06.png",
+   "size": 1900444,
+   "sha256": "487cf5f243447c9716bfd76fb638593dcc00b6288f72acdb05e1c79151a1820e",
+   "git_sha1": "c85a64b52c91b7431ff2a7e427027647b7168241"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/d07.png",
+   "size": 1895255,
+   "sha256": "4873a0537fb86feb528d0e7827d2d987847ffb752c1e8cca53979de0b8dfb4ce",
+   "git_sha1": "78cee948544c2bd0eb8503e5c216bfd6682c5f28"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/d08.png",
+   "size": 1892931,
+   "sha256": "29714cd2a98e2690ec6592187da55a02a9dacd5a652b465863d8a953345b3340",
+   "git_sha1": "23822a8346cad90b7346ccb4cf3efd75d5592be7"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/d09.png",
+   "size": 1896508,
+   "sha256": "27c90801242711faf2a84ced08cbe334ba4046bbfebbd160054daa2366859b61",
+   "git_sha1": "432ce958892492a680c64d7d15439f315116ca75"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/d10.png",
+   "size": 1895774,
+   "sha256": "a0a3346fbf5f4187ae7f0a01f86a5b91122392a55d5f7ac24f521c49ad59fbcb",
+   "git_sha1": "dcafdf5fb743d8a13dd6ca5619dccf573ba151f1"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/d11.png",
+   "size": 1895941,
+   "sha256": "02d07de66ddb6581ce62cde7a807db4cafd88ba3a26acdc6904f41e54ed99333",
+   "git_sha1": "d39eb914d9b50dd6bc39aa3495cc42c5a1f333a5"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/drawings.json",
+   "size": 434,
+   "sha256": "38b5ca13dfc17b149f097995441c41c4bcaa46c68a04a7187ae6657ee7211d40",
+   "git_sha1": "335bf3351ae11dbf9e734478c35ee4fe71eb5659"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/p/k-blink2.png",
+   "size": 2226803,
+   "sha256": "347c20e6d022531f01ce39c5ba7b339d158a98af032200eaf487acdf4598bdbb",
+   "git_sha1": "2076e870791ba92f2a96ac3e0d7477863352351d"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/p/k-down2.png",
+   "size": 2258724,
+   "sha256": "a6079e57760b4bd04978873d3e8a410776bea647341a58672c1cdad3ab0dffc4",
+   "git_sha1": "c5f3b72300088e2f71e573e9bfda2dbbd1b75ed0"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/p/m-o2.png",
+   "size": 2210849,
+   "sha256": "e5ed7c3caedc73e3fc16ba3d735365cbb2d7f4b93bfd0deaf5bb840fc976aee6",
+   "git_sha1": "dc4ff66c6d22304c7dda72c830ba03569097b307"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/p/m-open.png",
+   "size": 2188435,
+   "sha256": "16707ba8fc3191b69dfd8c1258d75fe727049b81ee48693a5cd63d1d2f50f19e",
+   "git_sha1": "428c8fda4cb8227200c07b0e955a6f04836e8dac"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/p/m-wide.png",
+   "size": 2240168,
+   "sha256": "7f7b7abeb56d98c93e2912cc9c84b2da415a2602029d370e76b0fed464846f85",
+   "git_sha1": "7577055b6bdbad91c951882e1e93a6309985d54c"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/p/mb.png",
+   "size": 2115278,
+   "sha256": "475a07f36eb689f1468330e4b3bea424bf1766d808bbc5d0ec842cb898d51ee8",
+   "git_sha1": "8c1dd805c48046bb520a396cba68abb211386d19"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/p/t-half.png",
+   "size": 2248845,
+   "sha256": "b86e3a3ec8b78486d36ab5f72e72b82e0b0709298c89696ba0cde5e447952bda",
+   "git_sha1": "2e61bfec1b104b676ac19c34091c98400cf402c6"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/p/t-o2.png",
+   "size": 2200117,
+   "sha256": "4653f60bf7b7d98e4c3f1a096bbabdfd67df860e1251b7db0e4a52781ff570cb",
+   "git_sha1": "fe5c789c7a25151ceec4f4872048614bd5ef425a"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/p/t-open.png",
+   "size": 2190886,
+   "sha256": "e8df441c044326c7315aaac54e6f568112cfcef978d6b7a822ec71deba87ff65",
+   "git_sha1": "aaffc26b5532b055b19da4d2dbca6eecda7d0a23"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/p/tilt-closed.png",
+   "size": 2193803,
+   "sha256": "b5612fdf1c050515465dabaf2518e27d7a82c905866642a8c0aa0a475d141c5b",
+   "git_sha1": "623a7064a3a3cf0e72407911f92184e596834091"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/raw/codex-images.jsonl",
+   "size": 19448,
+   "sha256": "d28acc3f1abbe5ac03637d7b7bff577abaf5c1b249e728011bb0e65de7c3aa35",
+   "git_sha1": "d9a746b2f4c3043c87b396466a0aaab195916ddc"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/raw/k-blink2.png",
+   "size": 1897084,
+   "sha256": "3450d2322edb6e6d007473bc6bf2d5d33bd7564ef65bd9a95e88f8a8c95143d0",
+   "git_sha1": "c686e7ac0fa0ba66e6226925112e01d10b4cd24d"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/raw/k-down2.png",
+   "size": 1915416,
+   "sha256": "ca77eedb5ca3f179632f5fc109c38913f8486e1aa594791a78f11a6a6cf11aac",
+   "git_sha1": "e7fe07500f73aa08e904483fc3e56a2f0d5839ca"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/raw/m-blink.png",
+   "size": 1910031,
+   "sha256": "ab8979a2c1e20c9f215252f5435341d841f4c0141519fc8d929aa43058bfbc5b",
+   "git_sha1": "c710a824c01b1cfbc83ac001c26e6321ba4ba172"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/raw/m-o2.png",
+   "size": 1898520,
+   "sha256": "08cd4ae3383d3dd0ef75a8e0f37ffcd77ab17a0476921a2231f54ec92dbdda75",
+   "git_sha1": "e2786237e2940a2fc2c96363f6725d2d9507d775"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/raw/m-open.png",
+   "size": 1911869,
+   "sha256": "b42b09cf072dccaa51666028e1e238d804e0183547882cdebae9828c071bba03",
+   "git_sha1": "d045f4eb9a67fc1766833156582a22ac339142da"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/raw/m-wide.png",
+   "size": 1952312,
+   "sha256": "0a1d7521c462bf95b8bded5f85b4c688e0c76912ae359614ba807b732dd2b43d",
+   "git_sha1": "f3671166755bee896aaef50c9af66fa184fc340c"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/raw/t-half.png",
+   "size": 1952959,
+   "sha256": "f7dcfc552ad9a85421da11a4b0d355e1ee5ce2cdf016effdc7887b73a0b1cf86",
+   "git_sha1": "07d78e55e3b05136d467d82a768542b6cad897d4"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/raw/t-o2.png",
+   "size": 1903731,
+   "sha256": "fbae049f408b1b01546cebd37b3152d1ffb90e3229c4be58dad20c67f02acf48",
+   "git_sha1": "b532f2e4e02dbec6791012326610b19b5a468e49"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/raw/t-open.png",
+   "size": 1898129,
+   "sha256": "b3f7e1f3ffc1f3b9b6e1bfd1489fd313815ba866c1fdf4261523e8c62c444f96",
+   "git_sha1": "0522ce1123256b982504b04194c16d204265c4fe"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/17/raw/tilt-closed.png",
+   "size": 1908712,
+   "sha256": "124374c4458ea4c97a1014bb59c0eeeddd0b5af714187b15756b7d3bb47afb02",
+   "git_sha1": "8416547901d172bd71d145f71340704a80a95690"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/18/d03.png",
+   "size": 1970143,
+   "sha256": "4f2f98a7281d9ee38c7c4322b84cc0720951297448cf61e10cb1d188c108af32",
+   "git_sha1": "1a30ca31383aa4142af69f9701fe78b62ba83dcb"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/18/d04.png",
+   "size": 1979108,
+   "sha256": "f199e4a9697723dc14c1497f7844b8a3a5353bf2fdbdaf1f14fb416b19241956",
+   "git_sha1": "990a9a95c31a3a0c10bafa13d506326adf633861"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/18/d05.png",
+   "size": 1977232,
+   "sha256": "e7252cc858cdd9b2586f8894753e32cce5010e2ce6e8c630d423d8967b60a084",
+   "git_sha1": "6cc60d10d8cbe9e886b203c0f1ae8678361c1152"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/18/d06.png",
+   "size": 1978260,
+   "sha256": "20ffdba719d806007c4f786ab826f9b4d0890b01bb02dcd7370e68a93859ae82",
+   "git_sha1": "48509fe1d020d6687d3d3d3faa605dbd41a5802c"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/18/d07.png",
+   "size": 1978888,
+   "sha256": "ba392cb333fcc7d9ac5da603bb9cdbd263cae5d18cd6bec446942962eb7cfb06",
+   "git_sha1": "1599804a7bfc48c7c0e42e137f8a85a83c49329f"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/18/d08.png",
+   "size": 1977771,
+   "sha256": "a50b9de03cc63510df9acf139b1a7f0ecbfc1aa59691d3d8fc4de70bf38f51de",
+   "git_sha1": "927cde83ec6f1f9d7fdf68cd3ee6da4520ce03b3"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/18/d09.png",
+   "size": 1976787,
+   "sha256": "9ef53863b74ea1bc1d68f1a8f2a50db43e5e343c90aa52c4f45ada01272e8003",
+   "git_sha1": "74fa32f6322f928be2f4faae53b29ffcbf6e3c0c"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/18/d10.png",
+   "size": 1974534,
+   "sha256": "6a5636908f8988114eb4ebedfa0576ec024e0b4a3040f4d9eb240c382f7fa459",
+   "git_sha1": "5599fc25917a3c24cc2e2935ceff4e1b4c78847f"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/18/drawings.json",
+   "size": 367,
+   "sha256": "bb56e9db65853a8586a79d40ddc417fd8834f7af832c8853bc15206ac1f6a49f",
+   "git_sha1": "fc7c1e003336b861f47d9f37cff0022cbb3f95c5"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/18/p/k-armdown.png",
+   "size": 2290150,
+   "sha256": "f0e485643227103d255a6518b57df0d671fd0b6bcdd5026f3310714464933aac",
+   "git_sha1": "8423d13f0b10f6f2154bf9686c32900b737d4f13"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/18/p/k-blink.png",
+   "size": 2315859,
+   "sha256": "bd0c3f21bd0888e38942418da966b98e64a6b6f0eec63e67bcfb3e27433a57df",
+   "git_sha1": "9f1dd2647b2105ef5f791eb075f4c64374c7207f"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/18/p/k-eyesup.png",
+   "size": 2338709,
+   "sha256": "738a9aa96f800625639b6c31241300d989ee4326cf2a130f47d7670720313053",
+   "git_sha1": "7a268021ceb52a619c3fedfe1603622c9dc87af7"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/18/p/k-mid.png",
+   "size": 2339417,
+   "sha256": "1d0f59baa48dad8188d4c6b62f97f4ed36537ed0e410739b7f93e65b136b2124",
+   "git_sha1": "900a6ff16ceba7f5e90640416bbc3a2fd43fc727"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/18/p/k-o.png",
+   "size": 2313304,
+   "sha256": "220c401589de89ab628a224fc30731b1235127f9630bb30a50367280a3c2c9bb",
+   "git_sha1": "86e89ee0b4ea8f1da8e271a9c39fbc6c79c89282"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/18/p/k-open.png",
+   "size": 2308107,
+   "sha256": "2594ecf7347feee2465f85814b9019b371169c55bd8d5f655170c5af8306733b",
+   "git_sha1": "69752c9e70c0dbb69fc8e8d79dc7b2915c11e652"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/18/p/k-slight.png",
+   "size": 2317416,
+   "sha256": "ec6f6a7b43bafa88244ef5a714ce1475fe913833b86c9a0f1da0a7594241c407",
+   "git_sha1": "60061513909713301fbe3158d69fea1593af24be"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/18/p/m-blink.png",
+   "size": 2298930,
+   "sha256": "6c65b5602d593fa50307bb6884bcb3bec8cf11509fc9f1bdffebbe318d2c2f22",
+   "git_sha1": "63400d49eba6d38bcc57b06d4583a22c771fabfa"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/18/p/m-smile.png",
+   "size": 2317255,
+   "sha256": "41d3357def5bdde613833d50dccbff6353a2334995901cb64d216b55b3d5edac",
+   "git_sha1": "6950a3b2c24702966e4ed002206d7f1cc364e292"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/18/raw/codex-images.jsonl",
+   "size": 16430,
+   "sha256": "29a7cc6334d6da049b01a6742c496e340e3c46bf080fa39837952bef8a3c63f5",
+   "git_sha1": "b533042b5e12a8fe8a32595a62a06094202b5c30"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/18/raw/eyesup.png",
+   "size": 2058772,
+   "sha256": "c2cb5ed62a3c122f9de0e59c43380d0408f68843581bd3ff2ab6984e9967767e",
+   "git_sha1": "d0444348f73e394ede7b95c7dba61c9e9c47ff02"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/18/raw/k-o.png",
+   "size": 2023927,
+   "sha256": "83e8abd1294b1bc07cff8020349a51bbb62e349f04833a56db7f4cb2ba8d2095",
+   "git_sha1": "369007e1f7e9c0871cdac9474a7df244e1e2196d"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/18/raw/k-open.png",
+   "size": 1999865,
+   "sha256": "1d032783bf2ab5d19f0fb8f1d79046277316cd2039aaef2003b73efc94cb4b90",
+   "git_sha1": "ddc2e6728af643621c3cbfeaffb8cccbe08ee57c"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/18/raw/k-slight.png",
+   "size": 2027166,
+   "sha256": "2f8f2dbab9486f7d14c52a90e3cf796fa2f38e7cfaef855db228b243d9454a06",
+   "git_sha1": "652119b0647cc6a4ed1017bf27c1dfc15f0c8245"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/18/raw/kblink.png",
+   "size": 2008861,
+   "sha256": "5dce5cfa99eb6e950f483468b606c6c5240cd704a3488fe20bb9844b6d57a444",
+   "git_sha1": "1d9a4f4d355b53ee1338ef98aa26da94785ffb67"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/18/raw/m-blink.png",
+   "size": 2002293,
+   "sha256": "4b865f498a777000b8ca8cbff5b5a1689afe991b728b890b89a76a10be108c53",
+   "git_sha1": "55899547c4c3ce4d6b0f9f2f53b74ea731e071a0"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/18/raw/m-smile.png",
+   "size": 2005469,
+   "sha256": "bf5defbac35f7676c6ab87abbb236f488d0d12be0b6dea58634456e7b88e6b77",
+   "git_sha1": "c3bd02cf051ca2550065464798f086ecc538e46c"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/18/raw/mid3.png",
+   "size": 2013611,
+   "sha256": "a42781bff8ec1c04070d15aafd610f0965d8c13d95db8feea7948d9830fd9999",
+   "git_sha1": "b1616dc1e54bf22b355001e72a68e0db4ffc85d4"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/18/raw/msmile2.png",
+   "size": 2036669,
+   "sha256": "7447e85a0d825bc72c66762ac8192832c03aa070b1ed098457e1ceae9fe6b23c",
+   "git_sha1": "187fb4aa42a2c4912ddadfdeafa184c55c152c37"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/18/raw/nohand.png",
+   "size": 2061256,
+   "sha256": "99c3ba050265ac97d027663b958f92c850a57df6ec4fa02e7013b19f3992de16",
+   "git_sha1": "3cf8179f7c376287dfc4d5073bfc15ec5eb30155"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/d01.png",
+   "size": 1417155,
+   "sha256": "ee5037c50a0bcc71a07166ada750e79ea1e74db1d3528ad08f5553f3f1f5667a",
+   "git_sha1": "6b3a978eeedff23af0472af2da37e53f4ca29f20"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/d02.png",
+   "size": 1434447,
+   "sha256": "e7fa26d220e9e468bb16ce0c899f430af0a9c2e7b4939096ab58d128d287bda8",
+   "git_sha1": "940fecaa467bd297a26033d099ca250d671af71a"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/d03.png",
+   "size": 1455908,
+   "sha256": "04a2e11afff58e5b27e3a076c979ff4f5571d201c6b03ba8098095d816d0ac57",
+   "git_sha1": "12e7e8fb392decc49629f4648650f46309ce317e"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/d04.png",
+   "size": 1481588,
+   "sha256": "736d26f289550ca7c0f93420ca439f16f8a650af4b32ff070a07f9f22a3d8d2f",
+   "git_sha1": "dd187157e44ddf50cdaeea05f44a732498d80a40"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/d05.png",
+   "size": 1481490,
+   "sha256": "e749cc0bda662730ded071fb4a77a7ba5f0cf6bb332417ef97297c30380666b1",
+   "git_sha1": "a4f2a7733a9df246d60ec22f5eaea7fc6028dd2a"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/d06.png",
+   "size": 1483220,
+   "sha256": "1b93a598c37e576295b92a3c62ed950444f4e1fe0d50c42349de91af176af286",
+   "git_sha1": "6f0499e904e52a9dce3fc3f58d45f388746c9abf"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/d07.png",
+   "size": 1480800,
+   "sha256": "ec88e3d5d6144444b9fdcec7c263871a86f6a52fc85d97df72b7160d2a89c0cc",
+   "git_sha1": "d4aa7f2824bf925e7a6c369a9d8e7c1f624747a4"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/d08.png",
+   "size": 1468275,
+   "sha256": "c05c6e4e541c92c01e3cc3dfe6b0afa30117f0bcaa219edb05d475fe1f7347bd",
+   "git_sha1": "8e90b5ba3a97ad8607659e97d2fdb9c5dcb27f28"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/d09.png",
+   "size": 1468600,
+   "sha256": "7d6505e03249880d2420b4df9c784328a97ef521e2f481e6e1dbad6644662abe",
+   "git_sha1": "145680e0b5cc5d6d5fa7fe39dda3886ce21dba22"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/d10.png",
+   "size": 1451215,
+   "sha256": "09b7b1fded3a5df492aa909c57fc0cf861e08269ae2ed9dd8bff43cb1ad683f8",
+   "git_sha1": "8a7f3d8ab5cadc2131d862613d7a728920900579"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/d11.png",
+   "size": 1451215,
+   "sha256": "09b7b1fded3a5df492aa909c57fc0cf861e08269ae2ed9dd8bff43cb1ad683f8",
+   "git_sha1": "8a7f3d8ab5cadc2131d862613d7a728920900579"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/drawings.json",
+   "size": 374,
+   "sha256": "875efe581814eb70e22338beba1bd6880f0a681de5df649e6318e03ee18af585",
+   "git_sha1": "3c50631cce2065667f3608876bac04d1a8856bee"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/p/alone.png",
+   "size": 1891140,
+   "sha256": "a5eddd8494961cf706577456ff32768d52b95ae71ad6b941105228533909bd08",
+   "git_sha1": "d8e9b6e71852f2ab53ef9e98b3d75062b551b2fc"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/p/h0.png",
+   "size": 49060,
+   "sha256": "1b250d75f5726779be4fea78d3f6f84441c880b7d582e5de99d2347199dca1ae",
+   "git_sha1": "5dd9ed23978d0f49b6a96f03c0477b60b578efab"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/p/h01.png",
+   "size": 133290,
+   "sha256": "0939d2bcd6e68560cfc0c5170502adf05d84f915284853d67acfa949cfc78742",
+   "git_sha1": "57c62e08c72951911093df494fefb0218f113d73"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/p/h1.png",
+   "size": 1853940,
+   "sha256": "233255ba1a0a004f1f521aa3cbe95b6f839a5c75c1e7e4eae696449f7e0064c8",
+   "git_sha1": "6fa7f610f36e16cc34133fd5d88e6b152f065422"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/p/h12.png",
+   "size": 1841540,
+   "sha256": "7d572c26dcae27e8012f0e4c512d888a130418927f190780fbde23096376de58",
+   "git_sha1": "3dd0c0cb7d699f348ad1fe66bb0756ebede3a328"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/p/h2.png",
+   "size": 1878145,
+   "sha256": "fc900c205cbe138d36e6f8e47b624f006745f3d854c363332a8d920e39c95cdc",
+   "git_sha1": "1da055bd625c1254b9e204a8bbd06ed389f4f2c8"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/p/h23.png",
+   "size": 1871716,
+   "sha256": "3a4288bc15bb8a7821bf395c6fc5fe1ec1c2c181ff6a4441510220a34c76571a",
+   "git_sha1": "101ec90470c8ac0c725cbc11fd4b01b64666a73a"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/p/h3.png",
+   "size": 1781700,
+   "sha256": "8738943b9983273430eac52a67981294c225e9f9713c6ddb4f9b17954b0ddc2c",
+   "git_sha1": "20ee0a58c307287804a72f7ee32d63d5046804d4"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/p/h4.png",
+   "size": 1852206,
+   "sha256": "8b70c4f06c5b0489ce5c25a1e37ed73ac70d83e1ade006c198d358b6591b571b",
+   "git_sha1": "ae863748d2aaf5dcb4516c6a3fab50436c2d6002"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/p/h6.png",
+   "size": 1899220,
+   "sha256": "098154f1d4fd450ad71e19cf1284dd39c7ad1b07d7cceab0918b50d3a34b90d3",
+   "git_sha1": "b3d2989d11044acb1e8a38318c3ef08a96b345a2"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/alone-comp.png",
+   "size": 1417155,
+   "sha256": "ee5037c50a0bcc71a07166ada750e79ea1e74db1d3528ad08f5553f3f1f5667a",
+   "git_sha1": "6b3a978eeedff23af0472af2da37e53f4ca29f20"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/alone.png",
+   "size": 1598001,
+   "sha256": "13c0a39dd4f4a2c4b6456030001e6deda2e9a776d3916dd867725092a89f8999",
+   "git_sha1": "0783079644017cd9a1a2988f25711191a17ef381"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/cells/c01.png",
+   "size": 442702,
+   "sha256": "e301e8feef39b2910a191eee9efd062c671f7b8562c53e92d243b5305603cf63",
+   "git_sha1": "0f3d74b6f19b083914c0b3788698038553d3be86"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/cells/c02.png",
+   "size": 449876,
+   "sha256": "e7e2c469d7134f867a3ac8f18d9ac0e3be57a491a744ede4e06b725299f123ca",
+   "git_sha1": "b22465dcfda779f49d0ae4445d5aa6770ec314cd"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/cells/c03.png",
+   "size": 449473,
+   "sha256": "c53d7700a5aba5fe00aacd77ed3366a4a6d40f429292913efbc2adbccdf62a55",
+   "git_sha1": "8cb0c8a5cc25fecb4df07ee8d41115d5f0cb3196"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/cells/c04.png",
+   "size": 494273,
+   "sha256": "9b81ff5ad74689005e9060716952aa9da8bf0fa195ecf34a8eaf35f6280a4663",
+   "git_sha1": "d403fbc94b3812cc71cdd807aba8e31a308df488"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/cells/c05.png",
+   "size": 503232,
+   "sha256": "830b644fa7f1c275281484214c8efc71c3cc724662dd31d8c854603cebb7cccc",
+   "git_sha1": "dd95689169ebf5dc810194c6568c2517a43ce40e"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/cells/c06.png",
+   "size": 513408,
+   "sha256": "f3d615c383463dd7646a75d68050bb9289ebe49789c4853eb427d604bc540d48",
+   "git_sha1": "09e65ca80236af797d9aea5405349a5b9834a25e"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/cells/c07.png",
+   "size": 508693,
+   "sha256": "a63b222e545dd28f7ada3f85e16717098e1d8ad829e18662828a7fb692fc2394",
+   "git_sha1": "075f306fbc23eb3eb9c1144a96201f3849edb9e3"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/cells/c08.png",
+   "size": 506720,
+   "sha256": "395b3c30dbd17fbce759e78e1b61a20bb2cd671e5528b0d11a9846d89fbec852",
+   "git_sha1": "7b2234628291d5478e77fb66134f089a8bb8268f"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/cells/c09.png",
+   "size": 508174,
+   "sha256": "5091372275e48bd7d040e5ba625d7a9b95d11d7e46559cd5b2be30d8a2178e31",
+   "git_sha1": "5228c1d0af4659641f390e51bfc7e5c19112b2c6"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/cells/c10.png",
+   "size": 513524,
+   "sha256": "7e55ce1c9673733428f34349bbe4047ddc4171ace199f22adfe3720273a92ffc",
+   "git_sha1": "7e1aa27527669aa7db2551aa14e7c1233e5f6027"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/cells/c11.png",
+   "size": 514674,
+   "sha256": "f8429cf30ade2aa0ae6bd1aecb90c0fb0db904d28edf88c94da7977e5db5357e",
+   "git_sha1": "82640e67e22260be4084835fc3bae42539fd2629"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/cells/c12.png",
+   "size": 511568,
+   "sha256": "d53e53ed15d4cc79ea610b658699417153d304bb6f5b6bb43159caa5cdd0d271",
+   "git_sha1": "6bc7a73762cc5919539197de62fa50d79cd90bbd"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/cells/c13.png",
+   "size": 505186,
+   "sha256": "c860539107bd660919e0f71d0f71bc606784002274b41605c5c78d60e4a3046b",
+   "git_sha1": "234d23e0d8fb26d8cadfa595a7e1eb73917d92c9"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/cells/c14.png",
+   "size": 510753,
+   "sha256": "29503242e4f53426775857a8d746f6baea32b8a82cfcae0b3b2e43cebd2cebb1",
+   "git_sha1": "7a8e6515a6eb9adcc6bc4278a6be092b85ff3512"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/cells/c15.png",
+   "size": 511112,
+   "sha256": "b1d14e4415d0c03f287de961be77c905931be14f308d9396fb623465ae07e90f",
+   "git_sha1": "8ec718e963fcb9f97a4939112e75a4ec5a699cd2"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/cells/c16.png",
+   "size": 508386,
+   "sha256": "3f7471a1c320646f73f364d999e27136dc786dbae51d56381bdb3f2677ea462f",
+   "git_sha1": "8a0801b66d4aaf2bd1a901fbeaaff9fe499ae601"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/codex-images.jsonl",
+   "size": 17748,
+   "sha256": "779a6ffa7b483748f3d38fd691f9c4a5d00c2f06886e1e82a4a5d6bb16ae8965",
+   "git_sha1": "be78a4fce8dcc7accb01473c997b7eb8a1c505a4"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/guide.png",
+   "size": 1920707,
+   "sha256": "770b06f172778a1367629c998abed6b715215d190c170121f18531f05cc47eff",
+   "git_sha1": "060150c64e962fd40e58ed827997d6151fd0c1a9"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/h01b.png",
+   "size": 1644121,
+   "sha256": "9007a738618f9aba0a1680b61a9f83ec19f5592f01abacca7db879b5478c1934",
+   "git_sha1": "0816d8a9c5ae4875001ae8d1bf40987bfbccc6c1"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/h0b.png",
+   "size": 1599895,
+   "sha256": "cd71a80bc8fa3e0d9c831bfbc1e4382619d44cba7a3d1d8768b82b5465f73eb1",
+   "git_sha1": "9439a23785cebc268cc0056868cb8432e0252bd4"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/h1.png",
+   "size": 1641074,
+   "sha256": "71286437949ceb60877666ef8fd5cbd5392b7c7d646a138f63e54d524df76176",
+   "git_sha1": "0c063c385df43f1d1fdcb75a9d3a98462ec42961"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/h12.png",
+   "size": 1645890,
+   "sha256": "5b5f035da529b92cb7300b75cc7a00af987097c293a964b0203b347684b21091",
+   "git_sha1": "f92e7ef0fbb92c208c492354d2a89f99d87bbb33"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/h2.png",
+   "size": 1651379,
+   "sha256": "a655ca3d2f5e03bf035b1c39a9bf4a8a272b6998d94a06928c76c3c8e813561b",
+   "git_sha1": "1a9e51baa579ad1fa6ebf762b93f2238bc020912"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/h23.png",
+   "size": 1674104,
+   "sha256": "ba12a85c971a44ddc061210d5d10746029e6fed36bfa0f8ec2040287edae91d5",
+   "git_sha1": "f3b6cb719ff8a2412b857af6e4a86d13fda2e147"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/h3.png",
+   "size": 1637094,
+   "sha256": "0bad34c10215459d0d57d1750e13c0dc8b394d5b96d096afd961b9d7877832b9",
+   "git_sha1": "fac98d38fe7fb6d02ca5e5e94effafbdfeaf2186"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/h4.png",
+   "size": 1614510,
+   "sha256": "98052b329c28a26667d84bea536b49c751d85b5f64cbb58b710a3c5042fc8ffc",
+   "git_sha1": "472007849728bbf56e34a4bab7b083780b73bdb1"
+  },
+  {
+   "path": "projects/chhota-sourabh/ep01-boss/step2/shots/19/raw/h6.png",
+   "size": 1634858,
+   "sha256": "82494b24197936d256f99d87138c420cd7fc1830d97e9e8c84976b8613a80419",
+   "git_sha1": "b3afcef751d4c2f258927ec95bb54200e8f505fa"
   },
   {
    "path": "projects/chhota-sourabh/sample/art/bg-living.png",
@@ -757,66 +3571,6 @@
    "size": 4203,
    "sha256": "ba3b173106388958cd52929dff08bbaa631f3c353f2646d20136ba6b1a823706",
    "git_sha1": "331aab4c521a9078c2a6212aab2245be8ad134f2"
-  },
-  {
-   "path": "projects/chhota-sourabh/style-test/frames/ST-A.png",
-   "size": 1591194,
-   "sha256": "b04ddceb37c5d8fe21313d2ec4753ca7f8de3fabaad8010ce5db47f4522146f1",
-   "git_sha1": "3474f3ecf11fdae96dfb641447df8a24cda08bb4"
-  },
-  {
-   "path": "projects/chhota-sourabh/style-test/frames/ST-B.png",
-   "size": 2222229,
-   "sha256": "facb54058df0ddb107b8a11ba54394b40b7e3b46bc417398053c185a8d5d7fd6",
-   "git_sha1": "30548c3d0f52bcae5169193e1a4f259470990211"
-  },
-  {
-   "path": "projects/chhota-sourabh/style-test/frames/ST-C.png",
-   "size": 1917580,
-   "sha256": "cdbeeaf86e4d235b7883ffe3eb5476d484cc81e93e17ea55a9c722bda250b053",
-   "git_sha1": "bcb87ae47f59e08d1df87ae055e9157dbc0d5b02"
-  },
-  {
-   "path": "projects/chhota-sourabh/style-test/frames/codex-images.jsonl",
-   "size": 7222,
-   "sha256": "1370d600f5a6ed931f048e0e721ef57b4783e152498945ee7f3b97c5f34bf50c",
-   "git_sha1": "6815bffc38a53a006a54142de405e752bd59d48a"
-  },
-  {
-   "path": "projects/chhota-sourabh/style-test/studio/agents/codex_image.json",
-   "size": 88,
-   "sha256": "758c5abe38a5040828d1b9a4f379a8b27b1be7d002d21449c546472b2848a298",
-   "git_sha1": "2e5c3efd4f5ec2d33b73178a27dff9d030221844"
-  },
-  {
-   "path": "projects/chhota-sourabh/style-test/studio/events.jsonl",
-   "size": 741,
-   "sha256": "e10cf2b57724d5c4e6023246357f9d08beb27f6f7c34f749daab22cb602b28d4",
-   "git_sha1": "618adca76aa9fc1e43f1bc87bd25937904f06948"
-  },
-  {
-   "path": "projects/chhota-sourabh/style-test/studio/status.json",
-   "size": 529,
-   "sha256": "2931d54f5856332ea5330646b92bc4a1daf2e83ba7064f525d610736495b37dd",
-   "git_sha1": "3a5788b086d51be0caa0e427e7712b0a8403e0d6"
-  },
-  {
-   "path": "projects/chhota-sourabh/style-test/studio/versions/ST-A/v001.png",
-   "size": 1591194,
-   "sha256": "b04ddceb37c5d8fe21313d2ec4753ca7f8de3fabaad8010ce5db47f4522146f1",
-   "git_sha1": "3474f3ecf11fdae96dfb641447df8a24cda08bb4"
-  },
-  {
-   "path": "projects/chhota-sourabh/style-test/studio/versions/ST-B/v001.png",
-   "size": 2222229,
-   "sha256": "facb54058df0ddb107b8a11ba54394b40b7e3b46bc417398053c185a8d5d7fd6",
-   "git_sha1": "30548c3d0f52bcae5169193e1a4f259470990211"
-  },
-  {
-   "path": "projects/chhota-sourabh/style-test/studio/versions/ST-C/v001.png",
-   "size": 1917580,
-   "sha256": "cdbeeaf86e4d235b7883ffe3eb5476d484cc81e93e17ea55a9c722bda250b053",
-   "git_sha1": "bcb87ae47f59e08d1df87ae055e9157dbc0d5b02"
   },
   {
    "path": "projects/chhota-sourabh/voice-test/BHOLU.mp3",

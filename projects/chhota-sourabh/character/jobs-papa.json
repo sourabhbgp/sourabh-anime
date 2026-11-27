@@ -1,0 +1,19 @@
+{
+ "defaults": {
+  "aspect": "16:9",
+  "board": "projects/chhota-sourabh/character"
+ },
+ "jobs": [
+  {
+   "id": "PAPA",
+   "out": "projects/chhota-sourabh/character/frames/PAPA.png",
+   "refs": [
+    "brand/characters/family-sheet-papa.png",
+    "brand/characters/chhota-sourabh/master.png",
+    "brand/characters/chhota-sourabh/mummy.png"
+   ],
+   "note": "Papa about 33: sheet (full body + hand/sleeve close-up)",
+   "prompt": "Character sheet, wide 16:9, plain light grey background, no text anywhere. Art style EXACTLY like the attached little boy and mother sheets (rich illustrated anime, soft cel shading, clean lines, believable adult proportions), NOT the cartoon style of the attached older father sheet. PAPA: the same man as in the attached older father sheet (same face shape, thin rectangular glasses, black moustache, short dark hair) but about 33 years old: no grey hair, slimmer, fresher face, a small belly only. About 5 feet 5 inches. Office look: light blue short-sleeved formal shirt with a pen in the pocket, dark grey trousers, black belt, black shoes, a brown leather strap watch on his left wrist, a brown leather office bag. Three views side by side: (1) full body front, standing, holding the office bag, a calm fond smile; (2) full body three-quarter; (3) a big close-up of his RIGHT HAND and forearm from the side: the short blue sleeve edge, a warm brown adult hand, relaxed and slightly cupped as if about to rest on a small child's head, five fingers, natural knuckles and nails. Real anatomy."
+  }
+ ]
+}

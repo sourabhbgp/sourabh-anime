@@ -1,0 +1,154 @@
+{
+ "jobs": [
+  {
+   "id": "01-pat-up",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime cartoon. Return the SAME picture: same framing and size, same camera, same line art, colours, light, style and every object exactly where it is. Change ONLY this: Papa's FINGERS lift a little off the boy's hair (a pat starting): the heel of his palm still rests on the hair, the four fingers and thumb bend up about 1 cm off the hair. The hair keeps EXACTLY the same shape and strands. Hand position left-right, wrist and watch unchanged. The boy's face does not change. Everything else stays identical. Do not crop, zoom, shift, recolour or restyle anything. No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-01.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/chhota-sourabh/ep01-boss/step2/day-work/01/01-pat-up.png"
+  },
+  {
+   "id": "01-pat-lift",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime cartoon. Return the SAME picture: same framing and size, same camera, same line art, colours, light, style and every object exactly where it is. Change ONLY this: Papa's whole hand is raised only 1.5 cm (a thin gap) above the boy's hair, palm down, fingers relaxed, same hand drawing, same left-right position; the hair keeps EXACTLY the same shape and strands as image 1; the wrist and watch move up the same 1.5 cm. The boy's face does not change. Everything else stays identical. Do not crop, zoom, shift, recolour or restyle anything. No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-01.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/chhota-sourabh/ep01-boss/step2/day-work/01/01-pat-lift.png"
+  },
+  {
+   "id": "02-fwd2",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime cartoon. Return the SAME picture: same framing and size, same camera, same line art, colours, light, style and every object exactly where it is. Change ONLY this: only the boy's lower legs and bare feet: both lower legs swing a LITTLE forward from the knees (about 15 degrees), toes tipping slightly toward the camera; the same clean skin, line and shading as image 1 (no blotches); knees, shorts and chair unchanged. Everything else stays identical. Do not crop, zoom, shift, recolour or restyle anything. No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-02.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/chhota-sourabh/ep01-boss/step2/day-work/02/02-fwd2.png"
+  },
+  {
+   "id": "02-back2",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime cartoon. Return the SAME picture: same framing and size, same camera, same line art, colours, light, style and every object exactly where it is. Change ONLY this: only the boy's lower legs and bare feet: both lower legs swing a LITTLE back from the knees (about 15 degrees), the feet a bit further back but still fully visible below the seat with all toes; the same clean skin, line and shading; knees, shorts and chair unchanged. Everything else stays identical. Do not crop, zoom, shift, recolour or restyle anything. No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-02.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/chhota-sourabh/ep01-boss/step2/day-work/02/02-back2.png"
+  },
+  {
+   "id": "03-closed2",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime cartoon. Return the SAME picture: same framing and size, same camera, same line art, colours, light, style and every object exactly where it is. Change ONLY this: on the boy's face only: his mouth is CLOSED: a single curved smug smile line, lips together, NO teeth, NO open mouth, in the same place; sunglasses, head, hair and arms unchanged. Everything else stays identical. Do not crop, zoom, shift, recolour or restyle anything. No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/step2/day-work/03/in-03-head.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/chhota-sourabh/ep01-boss/step2/day-work/03/03-closed2.png"
+  },
+  {
+   "id": "03-feet-up2",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime cartoon. Return the SAME picture: same framing and size, same camera, same line art, colours, light, style and every object exactly where it is. Change ONLY this: only the boy's two bare feet in the foreground: a happy little kick: both heels lift about 2 cm off the cushion and the toes curl gently (natural child toes, not spread); soles still face the camera, same size and style; legs, cushion and chair unchanged. Everything else stays identical. Do not crop, zoom, shift, recolour or restyle anything. No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-03.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/chhota-sourabh/ep01-boss/step2/day-work/03/03-feet-up2.png"
+  },
+  {
+   "id": "04-brow2",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime cartoon. Return the SAME picture: same framing and size, same camera, same line art, colours, light, style and every object exactly where it is. Change ONLY this: on the woman's face only: her eyebrow on picture-right shoots HIGH UP in a sharp arch ('really?'), lifted well above its place, clearly higher than the other brow; the other brow unchanged; her eyes stay open looking at the camera; the small closed smile unchanged. Everything else stays identical. Do not crop, zoom, shift, recolour or restyle anything. No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/step2/day-work/04/in-04-face.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/chhota-sourabh/ep01-boss/step2/day-work/04/04-brow2.png"
+  },
+  {
+   "id": "06-thumb2",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime cartoon. Return the SAME picture: same framing and size, same camera, same line art, colours, light, style and every object exactly where it is. Change ONLY this: only her right thumb on the phone: the thumb is LIFTED clearly up off the screen and moved higher, curled, mid-scroll; the phone, other fingers, face and clothes unchanged. Everything else stays identical. Do not crop, zoom, shift, recolour or restyle anything. No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/step2/day-work/06/in-06-mum.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/chhota-sourabh/ep01-boss/step2/day-work/06/06-thumb2.png"
+  },
+  {
+   "id": "09-de",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime cartoon. Return the SAME picture: same framing and size, same camera, same line art, colours, light, style and every object exactly where it is. Change ONLY this: Draw the woman's right forearm and hand coming in from the top right edge, the same arm, sleeve, gold bangle, skin and hand as image 2, five fingers. Her hand is in the air just LEFT of the phone (past the phone's left end), about 5 cm above the table, palm down, fingers loosely open, moving toward the steel plate of biscuits; the phone stays on the table as in image 1. Everything else stays identical. Do not crop, zoom, shift, recolour or restyle anything. No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/plates/S1-09-plate.png",
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-09m.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/chhota-sourabh/ep01-boss/step2/day-work/09/09-de.png"
+  },
+  {
+   "id": "05-s03",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime cartoon. Return the SAME picture: same framing and size, same camera, same line art, colours, light, style and every object exactly where it is. Change ONLY this: only the little boy (navy t-shirt with yellow trims, black shorts, sunglasses on his head, barefoot): draw him in the pose of image 2 (a rough motion guide): he scoots forward to the front edge of the cushion, both hands pressing on the cushion edge beside his thighs, body leaning forward, feet dangling. Same size and drawing style as image 1, same place in front of the same chair; the chair, cushion, floor and room exactly as image 1. Everything else stays identical. Do not crop, zoom, shift, recolour or restyle anything. No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-05a.png",
+    "projects/chhota-sourabh/ep01-boss/step2/day-work/05/g03.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/chhota-sourabh/ep01-boss/step2/day-work/05/05-s03.png"
+  },
+  {
+   "id": "05-s04",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime cartoon. Return the SAME picture: same framing and size, same camera, same line art, colours, light, style and every object exactly where it is. Change ONLY this: only the little boy (navy t-shirt with yellow trims, black shorts, sunglasses on his head, barefoot): draw him in the pose of image 2 (a rough motion guide): he slides off the front edge: his bottom slips off the cushion edge, body lower and upright in front of the seat, hands still gripping the cushion edge, feet reaching down toward the floor. Same size and drawing style as image 1, same place in front of the same chair; the chair, cushion, floor and room exactly as image 1. Everything else stays identical. Do not crop, zoom, shift, recolour or restyle anything. No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-05a.png",
+    "projects/chhota-sourabh/ep01-boss/step2/day-work/05/g04.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/chhota-sourabh/ep01-boss/step2/day-work/05/05-s04.png"
+  },
+  {
+   "id": "05-s08",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime cartoon. Return the SAME picture: same framing and size, same camera, same line art, colours, light, style and every object exactly where it is. Change ONLY this: only the little boy (navy t-shirt with yellow trims, black shorts, sunglasses on his head, barefoot): draw him in the pose of image 2 (a rough motion guide): he drops in front of the chair: feet just touching the floor, knees starting to bend, arms out to the sides for balance. Same size and drawing style as image 1, same place in front of the same chair; the chair, cushion, floor and room exactly as image 1. Everything else stays identical. Do not crop, zoom, shift, recolour or restyle anything. No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-05.png",
+    "projects/chhota-sourabh/ep01-boss/step2/day-work/05/g08.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/chhota-sourabh/ep01-boss/step2/day-work/05/05-s08.png"
+  },
+  {
+   "id": "05-s10",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime cartoon. Return the SAME picture: same framing and size, same camera, same line art, colours, light, style and every object exactly where it is. Change ONLY this: only the little boy (navy t-shirt with yellow trims, black shorts, sunglasses on his head, barefoot): draw him in the pose of image 2 (a rough motion guide): he lands in a squat in front of the chair: knees bent, both feet flat on the floor, arms out to the sides, a determined face. Same size and drawing style as image 1, same place in front of the same chair; the chair, cushion, floor and room exactly as image 1. Everything else stays identical. Do not crop, zoom, shift, recolour or restyle anything. No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-05.png",
+    "projects/chhota-sourabh/ep01-boss/step2/day-work/05/g10.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/chhota-sourabh/ep01-boss/step2/day-work/05/05-s10.png"
+  },
+  {
+   "id": "05-s11",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime cartoon. Return the SAME picture: same framing and size, same camera, same line art, colours, light, style and every object exactly where it is. Change ONLY this: only the little boy (navy t-shirt with yellow trims, black shorts, sunglasses on his head, barefoot): draw him in the pose of image 2 (a rough motion guide): he rises from the landing: knees a little bent, arms coming in toward his hips, proud face. Same size and drawing style as image 1, same place in front of the same chair; the chair, cushion, floor and room exactly as image 1. Everything else stays identical. Do not crop, zoom, shift, recolour or restyle anything. No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-05.png",
+    "projects/chhota-sourabh/ep01-boss/step2/day-work/05/g11.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/chhota-sourabh/ep01-boss/step2/day-work/05/05-s11.png"
+  },
+  {
+   "id": "05-bounce",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime cartoon. Return the SAME picture: same framing and size, same camera, same line art, colours, light, style and every object exactly where it is. Change ONLY this: only the little boy (navy t-shirt with yellow trims, black shorts, sunglasses on his head, barefoot): a proud little bounce: he puffs his chest out and rises slightly on his toes (heels 1 cm up), chin up a little, hands still on his hips; same face and size. Everything else stays identical. Do not crop, zoom, shift, recolour or restyle anything. No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-05.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/chhota-sourabh/ep01-boss/step2/day-work/05/05-bounce.png"
+  },
+  {
+   "id": "05-blink",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime cartoon. Return the SAME picture: same framing and size, same camera, same line art, colours, light, style and every object exactly where it is. Change ONLY this: only the face of the little boy (navy t-shirt with yellow trims, black shorts, sunglasses on his head, barefoot): a proud blink, both eyes fully closed as soft curved lash lines, the same smug smile. Everything else stays identical. Do not crop, zoom, shift, recolour or restyle anything. No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-05.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/chhota-sourabh/ep01-boss/step2/day-work/05/05-blink.png"
+  }
+ ]
+}

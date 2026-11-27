@@ -2,7 +2,7 @@
 import sys, json, subprocess, io, difflib, unicodedata, re
 import numpy as np, soundfile as sf, mlx_whisper
 from scipy.signal import butter, sosfilt
-V = sys.argv[1]; NAME = {"A": "bholu", "B": "mini"}[V]; SR = 48000
+V = sys.argv[1]; NAME = {"A": "bholu", "B": "mini", "A2": "bholu"}[V]; SR = 48000
 T = json.load(open(f"timing-{V}.json"))
 hi = [re.sub(r"\[[^\]]*\]\s*", "", m.group(1)).strip() for l in open("../script-hi.txt") if (m := re.match(r"\[[A-Z]+, \w+, \w+\] (.+)", l.strip()))]
 bare = lambda t: "".join(c for c in t.lower() if unicodedata.category(c)[0] not in "PSZ")
@@ -25,8 +25,9 @@ st = {k: band(f"stems/{V}/{k}.wav") for k in ["voice", "music", "day", "night", 
 def rdb(y, a, e): s = y[int(a * SR):int(e * SR)]; return 20 * np.log10(np.sqrt(np.mean(s ** 2)) + 1e-12)
 print("speech-vs-music under lines (dB):", [round(rdb(st["voice"], b["start"], b["end"]) - rdb(st["music"], b["start"], b["end"]), 1) for b in T["beats"] if b["start"] < T["night_cut"]])
 print("speech-vs-bed under lines (dB):", [round(rdb(st["voice"], b["start"], b["end"]) - rdb(st["day"] + st["night"], b["start"], b["end"]), 1) for b in T["beats"]])
-gaps = [(4, 0, "S04-07"), (16.5, 18.5, "S09-10"), (T["grip"] + 0.8, T["total"] - 2.6, "grip")]
-for a, e, n in [(T["shots"][3]["start"], T["shots"][6]["end"], "S04-07 gap"), (T["shots"][8]["start"], T["shots"][9]["end"], "S09-10 gap"), (T["grip"] + 1, T["total"] - 2.6, "grip")]:
+Sh = {s["id"]: s for s in T["shots"]}
+last_day = "07" if "07" in Sh else "06"; tab_end = Sh["10"]["end"] if "10" in Sh else Sh["09"]["end"]
+for a, e, n in [(Sh["04"]["start"], Sh[last_day]["end"], f"S04-{last_day} gap"), (Sh["09"]["start"], tab_end, "table gap"), (T["grip"] + 1, T["total"] - 2.6, "grip")]:
     bed = st["day"] + st["night"]
     print(f"{n}: music over bed {rdb(st['music'], a, e) - rdb(bed, a, e):+.1f} dB")
 words = [(w["s"], w["e"]) for b in T["beats"] for w in b["words"]]

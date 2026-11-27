@@ -1,5 +1,6 @@
-**NOW: Chhota Sourabh ep 01 "Ghar Ka Naya Boss" (his script, `projects/chhota-sourabh/ep01-boss/`). Character, Mummy,
-places and AUDIO approved (2026-11-27). NEXT: Papa ref (hand + sleeve only), then the storyboard frames in Studio.**
+**NOW: Chhota Sourabh ep 01 "Ghar Ka Naya Boss" POSTED as a TRIAL reel 2026-11-27 2:11 PM IST
+(https://www.instagram.com/reel/DgPRg6eNMK4/). NEXT: read it at ~24 h (reel-analytics), graduate or not; then ep 02
+(his story; try the API trial route from the insta-upload skill). Learnings: `projects/chhota-sourabh/ep01-boss/LEARNINGS.md`.**
 
 ## 2026-11-27: ep 01 look and audio approved
 

@@ -1,0 +1,22 @@
+{
+ "jobs": [
+  {
+   "id": "11-pull-a",
+   "prompt": "IN-PLACE EDIT of image 1, a crop from our anime cartoon: a woman's hand (gold bangle) hovering over a steel plate of biscuits on a side table. Return the SAME picture: same framing and size, same line art, colours, light and style; the biscuits, plate, glass, phone, table, plant and her blue flowered dress stay exactly as they are. Change ONLY her hand and wrist: she pulls her hand back from the biscuits, guilty: the whole hand and wrist move about a finger-length UP and to the RIGHT, away from the plate toward her lap; the fingers close loosely into a soft relaxed half-curl (not a fist). Same bangle on the wrist. Five fingers. Where the hand was, show the plant and the dress behind it. Everything else identical. No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/step2/day-work/fix2/in-11-hand.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/chhota-sourabh/ep01-boss/step2/day-work/fix2/11-pull-a.png"
+  },
+  {
+   "id": "11-pull-b",
+   "prompt": "IN-PLACE EDIT of image 1, a crop from our anime cartoon: a woman's hand (gold bangle) hovering over a steel plate of biscuits on a side table. Return the SAME picture: same framing and size, same line art, colours, light and style; the biscuits, plate, glass, phone, table, plant and her blue flowered dress stay exactly as they are. Change ONLY her hand and wrist: she withdraws her hand from the biscuits: the hand lifts and moves back to the right, toward her own knee, so it is clearly further from the plate than now (about 50 pixels); fingers gently folded in, palm turned down. Same gold bangle on her wrist. Five fingers. The plate and biscuits are fully visible now. Everything else identical. No text.",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/step2/day-work/fix2/in-11-hand.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/chhota-sourabh/ep01-boss/step2/day-work/fix2/11-pull-b.png"
+  }
+ ]
+}

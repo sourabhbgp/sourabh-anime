@@ -1,0 +1,23 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "17-k-down2",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-17.png"
+   ],
+   "out": "projects/chhota-sourabh/ep01-boss/step2/shots/17/raw/k-down2.png",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Change ONLY: inside the little boy's two eyes only, the irises and pupils slide down to the bottom edge of the eye openings, so he glances down at the floor; his upper lids drop a little. The eye outlines, eyebrows, head angle (still tilted up toward his mother), hair, ears, cheeks and mouth stay exactly as in image 1, pixel for pixel. The mother is unchanged. Everything else stays exactly as in image 1. Eyes dry, no tears. No text."
+  },
+  {
+   "id": "17-k-blink2",
+   "refs": [
+    "projects/chhota-sourabh/ep01-boss/board/frames/S1-17.png"
+   ],
+   "out": "projects/chhota-sourabh/ep01-boss/step2/shots/17/raw/k-blink2.png",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Change ONLY: the little boy's two eyes are fully closed in a soft blink: each eye is one curved dark lash line, with plain smooth skin where the eye was (no trace of the iris or the eye outline). Eyebrows, head angle, hair, cheeks and mouth stay exactly as in image 1. The mother is unchanged. Everything else stays exactly as in image 1. Eyes dry, no tears. No text."
+  }
+ ]
+}
