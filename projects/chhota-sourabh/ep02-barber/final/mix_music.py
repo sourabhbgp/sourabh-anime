@@ -6,15 +6,15 @@ to S1-01a). The room bed + foley from the no-music cut stay as they are, ducked 
 disappears). Then two-pass linear loudnorm to TARGET LUFS, true peak TP.
 
 Run: .venv-voice/bin/python final/mix_music.py   (from the repo root or anywhere)
-Out: final/out/final-v1-music.mp4 (video stream copied), final/out/music-mix.wav, final/out/music-stem.wav
+Out: final/out/final-v2-music.mp4 (video stream copied), final/out/music-mix.wav, final/out/music-stem.wav
 """
 import json, subprocess, sys
 from pathlib import Path
 
 D = Path(__file__).resolve().parent
-NOMUSIC = D / "out/final-v1-nomusic.mp4"
+NOMUSIC = D / "out/final-v2-nomusic.mp4"
 MUSIC = D / "music/heartbreaking-kevinmacleod.mp3"
-OUT = D / "out/final-v1-music.mp4"
+OUT = D / "out/final-v2-music.mp4"
 WAV = D / "out/music-mix.wav"
 STEM = D / "out/music-stem.wav"
 

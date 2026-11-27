@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Ep 02 final v1 (short): irritation (S1-01a..e + S1-02) -> betrayal test v2 frames as they are -> ending
-(S1-08r1, S1-08r2). Faces in final/frames/ carry the test's clustered hair map (regfaces.py).
+"""Ep 02 final v2 (short): irritation opening as motion (open/frames, built by open/build_open.py: one locked plate,
+snips, hair falling and building on his face, light reactions) -> S1-02 brush insert -> betrayal test v2 frames as
+they are -> ending (S1-08r1, S1-08r2). Ending faces in final/frames/ carry the test's clustered hair map.
 Run with .venv-parler python. Writes final/render/f%04d.png and final/timing.json."""
 import json
 import shutil
@@ -33,16 +34,8 @@ def cam(img, cx, cy, z):
 
 
 # shot list: (id, source image, frames, camera from (cx, cy, z), camera to)
-OPEN = [("01a", 20), ("01b", 20), ("01c", 22), ("01d", 18), ("01e", 25)]  # one continuous push across hard cuts
-SHOTS = []
-n_open = sum(n for _, n in OPEN)
-k = 0
-for sid, n in OPEN:  # the five irritation drawings share one camera, so the push runs on across the cuts
-    a, b = k / n_open, (k + n) / n_open
-    c0 = (470, lerp(930, 940, a), lerp(1.10, 1.30, a))
-    c1 = (470, lerp(930, 940, b), lerp(1.10, 1.30, b))
-    SHOTS.append((sid, F / f"S1-{sid}.png", n, c0, c1))
-    k += n
+OT = json.load(open(HERE / "open/timing-open.json"))   # the opening is pre-rendered with its own push (1.10 -> 1.30)
+SHOTS = [("open", None, OT["frames"], None, None)]
 SHOTS.append(("02", BOARD / "S1-02.png", 24, (400, 1000, 1.06), (400, 990, 1.16)))
 TEST_N = 219
 SHOTS.append(("betrayal", None, TEST_N, None, None))
@@ -57,14 +50,15 @@ f = 0
 tl = []
 for sid, src, n, c0, c1 in SHOTS:
     tl.append(dict(id=sid, start_frame=f, end_frame=f + n, start=round(f / FPS, 3), end=round((f + n) / FPS, 3)))
-    if sid == "betrayal":
+    if sid in ("open", "betrayal"):
+        src_dir = HERE / "open/frames" if sid == "open" else TEST / "frames"
         for i in range(n):
-            shutil.copy(TEST / f"frames/f{i:04d}.png", out / f"f{f + i:04d}.png")
+            shutil.copy(src_dir / f"f{i:04d}.png", out / f"f{f + i:04d}.png")
         f += n
         continue
     img = Image.open(src).convert("RGB")
     for i in range(n):
-        t = ease(i / max(1, n - 1)) if sid not in [s for s, _ in OPEN] else i / max(1, n - 1)  # open: linear, continuous
+        t = ease(i / max(1, n - 1))
         cx, cy, z = (lerp(c0[j], c1[j], t) for j in range(3))
         cam(img, cx, cy, z).save(out / f"f{f + i:04d}.png")
     f += n
@@ -88,11 +82,11 @@ sfx = []
 def cue(sound, frame, **kw):
     sfx.append(dict(sound=sound, frame=int(frame), t=round(frame / FPS, 3), **kw))
 
-cue("snip", st["01a"] + 2, note="tuft falls")
-cue("snip", st["01b"] + 4)
-cue("blow", st["01c"] + 5, note="puffs at the nose hair")
-cue("snip", st["01d"] + 6)
-cue("snip_soft", st["01e"] + 8)
+for i, fr in enumerate(OT["snips"]):
+    cue("snip", st["open"] + fr, n=i + 1, note="blades close, cut hair falls")
+for fr in OT["ticks"]:
+    cue("tick", st["open"] + fr, note="hair lands on his face")
+cue("puff", st["open"] + OT["puff"], note="tiny puff at the hair on his lip")
 cue("pickup", B0 + bt["grab"], note="hand grips the brush")
 for i, c in enumerate(bt["stroke_contacts"]):
     cue("stroke", B0 + c, n=i + 1, note="bristles land at the elbow")
@@ -103,6 +97,7 @@ cue("snip_soft", st["08r2"] + 22, note="barber cuts on, cold")
 music_in = B0 + bt["stroke_contacts"][0]
 json.dump(dict(fps=FPS, total_frames=TOTAL, total=round(TOTAL / FPS, 3), music_in=music_in,
                music_in_t=round(music_in / FPS, 3), music_in_note="first brush stroke lands on the barber's arm",
-               loop="last frame (S1-08r2) hard-cuts back to S1-01a", shots=tl, sfx=sfx),
+               loop="last frame (S1-08r2) hard-cuts back to the opening's frame 0 (clean face)",
+               open_reactions=OT["reactions"], shots=tl, sfx=sfx),
           open(HERE / "timing.json", "w"), indent=1)
 print("frames", TOTAL, "=", round(TOTAL / FPS, 2), "s; music_in", music_in)

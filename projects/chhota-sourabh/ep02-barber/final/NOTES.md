@@ -35,3 +35,38 @@ strokes + hair ticks, set-down + bounce at their contact frames, one soft snip i
 barber shops gets it). The brush reads a bit like an ice cream at sheet size. Kada: on the hand that holds his head
 (01a-e) and the hand at his ear (08r1/r2), same hand as the test's left wrist. S1-01a/b/c/e and 08 keep the board's
 amber/brown eye pair (in the board frames themselves).
+
+# v2 (2026-11-28): the irritation opening rebuilt as motion (`IRRITATION-BRIEF.md`)
+
+**Output:** `out/final-v2-nomusic.mp4`, `out/final-v2-music.mp4` (16.83 s; opening 5.87 s instead of 3.5 s, the rest is
+v1 frame for frame), sheet `out/final-v2-sheet.jpg`, checks `CHECK.md`. `music_in` = frame 258 = 8.600 s.
+Rebuild: `open/reg.py`, `open/build_open.py` (uv + opencv + scipy) -> `build.py` -> `mix.py` (.venv-parler) ->
+ffmpeg (same command) -> `mix_music.py` (.venv-voice).
+
+**His notes:** expression too big, transitions not smooth, wanted the hair falling and building. So: one locked plate
+(board S1-01a), one push 1.10 -> 1.30, nothing cuts until the brush insert.
+
+| frame (30 fps) | what |
+|---|---|
+| 0 | clean neutral face, two lone strands |
+| 8, 42, 77, 112 | the blades close (half, open, half, closed drawings; snip sound); cut hair drops from the blades |
+| 25, 42 | first hairs on the forehead and cheek: two small blinks with a nose twitch |
+| 74 to 82 | more on the cheek and chin: lips press (8 frame dissolve), a blink at 81 |
+| 106 | hair beside the nose under his eye and between the eyes: a blink that opens into a slight squint |
+| 135, 141 to 157 | one hair lands across his upper lip; tiny "o" puff, the hair lifts off and drops to the cape |
+| 158 | a blink that opens with his eyes on the brush; hold to 175, cut to S1-02 |
+
+**Method (hand-action + features-only):** 10 Codex images (quota still 24%). `N-clean` (neutral face, hair removed,
+edit of the S1-01a face crop) -> `N-full` (the test master's clusters drawn onto it) + face edits of `N-clean`
+(`F-half`, `F-blink2`, `F-squint`, `F-puff`, `F-side`) + scissors `SC-half`, `SC-open` (edits of the plate crop). All
+registered to the plate within 0.2 px. Layers: plate + clean face -> eyes/brows, nose, mouth mattes (only where an
+edit differs) -> hair matte (N-full darker than N-clean on skin) split into 28 cells, each cell revealed when its
+falling lock lands -> scissors mattes. Falling locks are code-drawn in output space (2 to 4 near-parallel hairs,
+drift, turn, settle on the cell's own direction); 11 more miss the face and stay on the cape.
+
+**Calls I made:** the brief asks for a hair on his upper lip AND a final map equal to the betrayal shots (nothing on
+the lip), so the puff blows it off. Eyes keep the character's amber / brown pair. The first blink drawing came out as
+a happy arc; redrawn as a low lash line (`F-blink2`), the arc one deleted.
+
+**Open:** v1's S1-01a..e frames, crops and `draw/H-S1-01*` are no longer used by `build.py` (not deleted yet). The
+reel loops from the hurt look back to a clean face.

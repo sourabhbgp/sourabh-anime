@@ -54,9 +54,16 @@ for c in T["sfx"]:
     s, t = c["sound"], c["t"]
     if s in ("snip", "snip_soft"):
         a = SNIPS[si % len(SNIPS)]; si += 1
-        put(fade(lvl(load(792726, a - 0.01, a + 0.30), -12 if s == "snip" else -19), 0.003, 0.12), t - 0.01)
+        db = -19 if s == "snip_soft" else [-12, -13.5, -12.5, -14][(c.get("n", 1) - 1) % 4]   # no two snips alike
+        put(fade(lvl(load(792726, a - 0.01, a + 0.30), db), 0.003, 0.12), t - 0.01)
     elif s == "blow":
         put(fade(lvl(load(432170, 4.48, 4.82), -19), 0.003, 0.12), t - 0.01)
+    elif s == "puff":       # a small breath, not the big blow: shorter and quieter
+        put(fade(lvl(load(432170, 4.50, 4.70, "highpass=f=250"), -25), 0.004, 0.10), t - 0.01)
+    elif s == "tick":       # soft tick as a hair lands on his face (the test's hair tick)
+        tick = rng.normal(0, 1, int(0.012 * SR)) * np.exp(-np.linspace(0, 9, int(0.012 * SR)))
+        tick = np.convolve(tick, [1, -0.9], "same")
+        put(lvl(tick, -36 - rng.uniform(0, 3)), t)
     elif s == "pickup":
         put(fade(lvl(load(123011, 0.07, 0.50), -20)), t - 0.01)
     elif s == "stroke":
