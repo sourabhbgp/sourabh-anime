@@ -52,3 +52,37 @@ dusts his own arm -> stunned) is a real gag. It is a strong rough, not final: fi
 ## Encode
 `ffmpeg -framerate 30 -i frames/f%04d.png -i out/mix.wav -c:v libx264 -crf 17 -preset slow -pix_fmt yuv420p
 -c:a aac -b:a 192k -shortest -movflags +faststart out/betrayal-test.mp4`
+
+# v2 (fix brief, 2026-11-28): clustered face hair, no brush pop, set-down on the wide camera
+
+**Output:** `out/betrayal-test-v2.mp4` (1080x1920, 30 fps, 7.3 s, same timing as v1). Rebuild: `v2/regfaces.py`,
+`v2/regarms.py` (uv + opencv) -> `build2.py` -> `mix2.py` -> ffmpeg (v1 command, `v2/frames`, `v2/mix.wav`).
+Blind checks: `CHECK.md` (v2 section). 17 Codex images (about 1% of the weekly limit, now 24%).
+
+## Face hair (his note: "too arranged")
+- Master first: `v2/draw2/H-FA-happy.png` (1:1 in-place edit of a face crop, hair only): thick clump on the picture-left
+  cheek, small bunch beside the nose (picture-right), cluster under the fringe, small chin cluster, a few single
+  strands, picture-right cheek mostly bare, nothing on the upper lip. Round 1 came out as cross-hatched (# / X) clumps
+  and the blind check said "arranged"; round 2 redrew them as loose strands lying mostly one way, ragged edges, strays.
+- Then the master's map copied into every face used (FA, FB-happy, FB-stun, FC-down, FD-up, new FA-sad) as in-place
+  edits of 1:1 crops with the master as image 2; registered back (scale 0.815-0.82 = the 1254/1024 crop, 535-1412
+  inliers) and pasted with a feathered ellipse, then the usual face mattes. No seams at full size.
+- Blind check now: no longer "an even pattern"; the map stays put across shots. It still says "arranged" because it
+  expects scattered hairs, not the clusters his note asks for. His call.
+
+## Motion fixes
+1. **Brush pop in the lift:** the held Wr2 pose is gone (its brush is drawn about 40% bigger). The lift is now
+   DR (hand open above the brush) -> DA2 grip -> DA3 held; one brush size all through the wide. A redraw of Wr2 with a
+   smaller brush (DA4) came out too small and was dropped.
+2. **Set-down on the wide camera (Wr2), the frame-0 spot:** shot C is now the A camera: DA3 -> DS1 (base a finger above
+   the counter) -> DA2 knock (4.30 s) -> DS1 2 frames (bounce) -> DA2 settle (soft second tap 4.47 s) -> DR release.
+   Frame 0 and the release are the same drawing (DR, an edit of DA2 opening the hand), so the brush stands on the
+   exact pixel spot it started on. Blind check: "ends upright on the counter in front of the boy, roughly where it
+   started" (v1's check placed it elsewhere because C was another camera).
+3. New face FA-sad for C on the wide (watches the brush go down, sad brows). Mask audit: max diff outside the mattes
+   0.55/765.
+
+## Still open
+- The brown right eye in shot A is in board frame S1-04Wr2 itself (left amber, right brown); not touched here.
+- E stays on S1-07r1 (closer camera, brush alone); the "same spot" is proved on the wide in C.
+- The bounce is a held brush lifting a finger's height for 2 frames: reads as a small settle, not a drop.
