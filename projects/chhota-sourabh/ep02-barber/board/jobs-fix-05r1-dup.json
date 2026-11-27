@@ -1,0 +1,4 @@
+{"defaults": {"aspect": "9:16", "board": "projects/chhota-sourabh/ep02-barber/board"},
+ "jobs": [{"id": "S1-05r1", "out": "projects/chhota-sourabh/ep02-barber/board/frames/S1-05r1.png", "note": "remove the duplicate brush from the counter",
+  "refs": ["projects/chhota-sourabh/ep02-barber/board/frames/S1-05r1.png"],
+  "prompt": "Edit image 1. There are TWO brushes: one in the barber's hand and one standing on the counter at the bottom-left. There is only ONE brush and it is in the barber's hand. Remove the red-and-white brush standing on the counter at the bottom-left completely: there the counter top is empty (bare wood, maybe a faint ring where it stood) and the boy's cape and chair arm continue naturally behind it. Keep everything else identical: the barber dusting his own forearm, hair falling, the boy's stunned face and his eyes on the barber's arm. No text."}]}

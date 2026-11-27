@@ -1,0 +1,48 @@
+{
+ "board": "projects/chhota-sourabh/ep02-barber/board",
+ "jobs": [
+  {
+   "id": "S0-shop-A-empty",
+   "aspect": "9:16",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/board/frames/S0-shop-A.png"
+   ],
+   "prompt": "Edit the attached image. Keep every pixel of the room, the chairs, the light, the camera and the style exactly the same. Change only one thing: remove the white neck brush with the red handle at bottom picture-left completely, and continue the grey mosaic floor and the bottom of the frame naturally where it was. Nothing else changes. No readable words, letters, numbers, labels or logos anywhere.",
+   "out": "projects/chhota-sourabh/ep02-barber/board/frames/S0-shop-A-empty.png",
+   "note": "PL-A with the brush place empty (S07 start)"
+  },
+  {
+   "id": "S0-shop-B",
+   "aspect": "9:16",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/board/frames/S0-shop-B.png"
+   ],
+   "prompt": "Edit the attached image. Keep the room, the chairs, the ceiling, the light, the camera and the style exactly the same. Change only the right edge and the bottom: remove the wall mirror and its wooden frame at the picture-right edge and the counter with all its objects (radio, comb mug, napkins, tray, spray bottle, tin) at the bottom right; in their place continue the pale sea-green wall with the cream tile band at the right and the grey mosaic floor at the bottom. No mirror anywhere. No readable words, letters, numbers, labels or logos anywhere.",
+   "out": "projects/chhota-sourabh/ep02-barber/board/frames/S0-shop-B.png",
+   "note": "PL-B v2: mirror and counter removed (no camera sees the mirror)"
+  },
+  {
+   "id": "S0-shop-C",
+   "aspect": "9:16",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/board/frames/S0-shop-A.png",
+    "brand/characters/chhota-sourabh/master.png"
+   ],
+   "prompt": "Style: the same illustrated anime style as the attached character sheet: clean dark ink outlines, flat cel colour with one or two shade tones, soft simple shading, simplified detail, never painterly, never photo-real. A 9:16 vertical background view of a small Bengaluru barber shop, empty of people. The shop (exactly as in the attached master view): pale sea-green chalky walls, a cream tile band low on the walls, grey mosaic floor, ceiling fan and tube light, maroon barber chairs with chrome arms, chair 1 with a wooden plank across its arms, a wooden bench with a folded newspaper, a hairstyle chart of drawn faceless heads, a wall calendar with a rock picture and a blank grid, a wall fan, a switchboard, a red-and-cream striped curtain, two towels on hooks. The street end is a fully open shop front with a rolled-up blue shutter, a tree, a parked grey scooter and a cream compound wall in soft warm morning daylight. No people. The first attached image is the same shop seen looking north (use it as the map); the second is only for the drawing style. THIS view is from the other side: the camera stands EAST of chair 1, close beside it where the barber stands, lens 1.15 m high, level, and looks diagonally toward the street corner (north-west). So: chair 1 with its plank is near and big at picture-left of centre (about x 30 %), seen three-quarter from its side; the bright open shop front with the tree, the scooter and the compound wall fills the picture-LEFT third, glowing with soft daylight; the north wall with the wooden bench and folded newspaper, the wall fan and the switchboard runs from the centre to the picture-RIGHT edge. Chair 2, the curtain, the towels and the mirror are all BEHIND the camera and NOT in this picture. No counter or objects across the bottom: the bottom of the frame is the mosaic floor. No readable words, letters, numbers, labels or logos anywhere.",
+   "out": "projects/chhota-sourabh/ep02-barber/board/frames/S0-shop-C.png",
+   "note": "PL-C v2: true north-west view, chair 2 and curtain behind the camera"
+  },
+  {
+   "id": "S0-shop-D",
+   "aspect": "9:16",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/board/frames/S0-shop-A.png",
+    "projects/chhota-sourabh/ep02-barber/board/frames/S0-brush.png",
+    "brand/characters/chhota-sourabh/master.png"
+   ],
+   "prompt": "Style: the same illustrated anime style as the attached character sheet: clean dark ink outlines, flat cel colour with one or two shade tones, soft simple shading, simplified detail, never painterly, never photo-real. A 9:16 vertical background view of a small Bengaluru barber shop, empty of people. The shop (exactly as in the attached master view): pale sea-green chalky walls, a cream tile band low on the walls, grey mosaic floor, ceiling fan and tube light, maroon barber chairs with chrome arms, chair 1 with a wooden plank across its arms, a wooden bench with a folded newspaper, a hairstyle chart of drawn faceless heads, a wall calendar with a rock picture and a blank grid, a wall fan, a switchboard, a red-and-cream striped curtain, two towels on hooks. The street end is a fully open shop front with a rolled-up blue shutter, a tree, a parked grey scooter and a cream compound wall in soft warm morning daylight. No people. The first attached image is the same shop seen looking north (use it as the map); the second is the neck brush; the third is only for the drawing style. THIS view looks straight WEST toward the street: the camera sits very low on the cream laminate counter that runs along the mirror wall, lens at the height of the middle of the brush handle, tilted up 5 degrees. The counter top runs straight away from the lens toward the open shop front. The open shop front fills the CENTRE of the background directly behind the brush: rolled-up blue shutter at the top, bright soft morning daylight, the tree, the parked scooter and the compound wall, soft and glowing. Standing on the counter: the neck brush from the second image (big round fluffy white bristle dome, short bright red handle, round flat red base), upright, about 45 % of the frame height, at x 42 %, the dome about 40 % from the top, rim-lit from behind by the street daylight so the white bristles glow at their edges. Around its base, soft and a little out of focus: a plain talc tin, a water spray bottle, a folded white napkin. At the very picture-LEFT edge only a thin sliver of the wall mirror at a grazing angle, reflecting only the pale green wall with the wooden bench. At the picture-RIGHT edge only a narrow strip of the pale green north wall near the shop front. No barber chairs, no curtain, no towels in this view. No readable words, letters, numbers, labels or logos anywhere.",
+   "out": "projects/chhota-sourabh/ep02-barber/board/frames/S0-shop-D.png",
+   "note": "PL-D v2: true west view, street straight behind the brush"
+  }
+ ]
+}

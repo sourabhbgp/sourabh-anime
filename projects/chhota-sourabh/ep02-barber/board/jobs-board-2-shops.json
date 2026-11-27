@@ -1,0 +1,21 @@
+{
+ "board": "projects/chhota-sourabh/ep02-barber/board",
+ "jobs": [
+  {
+   "id": "S0-shop-A",
+   "aspect": "9:16",
+   "refs": ["projects/chhota-sourabh/ep02-barber/board/frames/S0-shop-A.png", "projects/chhota-sourabh/ep02-barber/board/frames/S0-brush.png"],
+   "prompt": "Edit the first attached image. Keep the room, the chairs, the plank, the floor, the light, the camera, the framing and the drawing style exactly the same. Change only one thing: the white neck brush in the foreground at bottom picture-left is redrawn with the proportions of the brush in the second image: the white bristle dome about 30 % smaller than now, only about one and a fifth times as wide as the red handle's top collar, round and fluffy, the whole dome inside the frame (not cut by the left edge). The red handle keeps its size, colour and place, its base still cut by the bottom edge. Where the dome was bigger, continue the grey mosaic floor and the shop front naturally. Nothing else changes. No readable words, letters, numbers, labels or logos anywhere.",
+   "out": "projects/chhota-sourabh/ep02-barber/board/frames/S0-shop-A.png",
+   "note": "PL-A v3: brush dome smaller to match the new P1"
+  },
+  {
+   "id": "S0-shop-D",
+   "aspect": "9:16",
+   "refs": ["projects/chhota-sourabh/ep02-barber/board/frames/S0-shop-D.png", "projects/chhota-sourabh/ep02-barber/board/frames/S0-brush.png"],
+   "prompt": "Edit the first attached image. Keep the room, the counter, the open shop front, the tree, the scooter, the spray bottle, the tin, the napkin, the light, the camera and the drawing style exactly the same. Change only one thing: the white neck brush standing on the counter is redrawn with the proportions of the brush in the second image: the white bristle dome about 30 % smaller than now, only about one and a fifth times as wide as the red handle's top collar, round and fluffy, still rim-lit by the street daylight behind it. The red handle and round red base keep their size, colour and place. Where the dome was bigger, continue the street, the tree and the shutter behind it naturally. Nothing else changes. No readable words, letters, numbers, labels or logos anywhere.",
+   "out": "projects/chhota-sourabh/ep02-barber/board/frames/S0-shop-D.png",
+   "note": "PL-D v3: brush dome smaller to match the new P1"
+  }
+ ]
+}

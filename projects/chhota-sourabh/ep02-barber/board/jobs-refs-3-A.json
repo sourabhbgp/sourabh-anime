@@ -1,0 +1,16 @@
+{
+ "board": "projects/chhota-sourabh/ep02-barber/board",
+ "jobs": [
+  {
+   "id": "S0-shop-A",
+   "aspect": "9:16",
+   "prompt": "Edit the first attached image (the second attached image is the neck brush to use). Keep the room, the chairs, the walls, the light, the camera and the style exactly the same. Change only the bottom of the frame: remove the counter strip and every object standing on it (talc tin, spray bottle, comb mug, steel tray, napkins, radio). Make the neck brush bigger and closer to the lens at bottom picture-LEFT: a big round fluffy white bristle dome on a short bright red handle, the dome between 52 and 70 % from the top of the frame and covering about x 6 to 30 %, the red handle going down out of the frame so the base is cut by the bottom edge; no counter edge or table line anywhere across the frame. The lower part of the chair and the floor continue behind the brush. No readable words.",
+   "out": "projects/chhota-sourabh/ep02-barber/board/frames/S0-shop-A.png",
+   "note": "PL-A v2: no counter strip, brush higher and bigger at bottom-left",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/board/frames/S0-shop-A.png",
+    "projects/chhota-sourabh/ep02-barber/board/frames/S0-brush.png"
+   ]
+  }
+ ]
+}

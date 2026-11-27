@@ -1,0 +1,37 @@
+{
+ "board": "projects/chhota-sourabh/ep02-barber/board",
+ "jobs": [
+  {
+   "id": "S1-03b",
+   "aspect": "9:16",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/board/frames/S1-03a.png",
+    "projects/chhota-sourabh/ep02-barber/board/frames/S0-boy-barber.png"
+   ],
+   "prompt": "Edit the first attached image. Keep the camera, the framing, the shop background, the light, the brush in the foreground, the chair, the boy's size and place, his hair, the cape and every cut-hair clipping on his face and cape exactly the same, and the same drawing style. Change only what follows. POSE: he is upright again, sitting straight up on the plank, no lean, shoulders a little raised. The barber's left hand: four fingertips resting on the top of his head. The barber's right hand still holds the long steel scissors OPEN, right beside the picture-right side of his head at ear height. FACE (timid fear): both irises slid to the UP-RIGHT corners of his eyes, looking at the open scissors beside his ear; eyes wide, upper lids high; brows up; lips rolled in and pressed. Age: about 4 years old, round soft cheeks, small nose and mouth, the same face as the master. Eyes: his RIGHT eye gold (#EAA81A, on the picture-left when he faces us), his LEFT eye brown (#663928). Eyes dry, no tears, no wet streaks or shine on the cheeks. Mouth closed, lips pressed together, no pout, no lips pushed forward. No sweat drops, no blush lines added, no veins, no sparkles. No readable words, letters, numbers, labels or logos anywhere. No speech bubbles, no motion lines, no text.",
+   "out": "projects/chhota-sourabh/ep02-barber/board/frames/S1-03b.png",
+   "note": "S03 F5b: upright again, eyes flick up-right to the open scissors by his ear"
+  },
+  {
+   "id": "S1-03c",
+   "aspect": "9:16",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/board/frames/S1-03a.png",
+    "projects/chhota-sourabh/ep02-barber/board/frames/S0-boy-barber.png"
+   ],
+   "prompt": "Edit the first attached image. Keep the camera, the framing, the shop background, the light, the brush in the foreground, the chair, the boy's size and place, his hair, the cape and every cut-hair clipping on his face and cape exactly the same, and the same drawing style. Change only what follows. POSE: he sits up very straight on purpose, chin tucked a little, shoulders squared under the cape, head facing straight to the camera, no lean. The barber's left hand: four fingertips on the top of his head. The barber's right hand holds the long steel scissors beside the picture-right side of his head, blades now closing on a spike of hair. FACE (longing held in): head facing straight front but both irises pushed hard into the DOWN-LEFT corners of the eyes, onto the brush in the foreground; brows up at the inner ends; lips pressed shut, small; shoulders stiff. Age: about 4 years old, round soft cheeks, small nose and mouth, the same face as the master. Eyes: his RIGHT eye gold (#EAA81A, on the picture-left when he faces us), his LEFT eye brown (#663928). Eyes dry, no tears, no wet streaks or shine on the cheeks. Mouth closed, lips pressed together, no pout, no lips pushed forward. No sweat drops, no blush lines added, no veins, no sparkles. No readable words, letters, numbers, labels or logos anywhere. No speech bubbles, no motion lines, no text.",
+   "out": "projects/chhota-sourabh/ep02-barber/board/frames/S1-03c.png",
+   "note": "S03 F5: sits straight on purpose; only his eyes creep back down-left to the brush"
+  },
+  {
+   "id": "S1-03a",
+   "aspect": "9:16",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/board/frames/S1-03a.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/board/frames/S1-03a.png",
+   "prompt": "Edit the attached image. Keep EVERYTHING else exactly the same: the camera, framing, background, hands, brush, the head, hair, cape, every clipping, the mouth and the brows. Change ONLY where the pupils point: both irises move to the LOWER-LEFT corners of his eyes, toward the white brush in the lower-left corner of the image: the gold eye's iris touches the lower outer corner of that eye, the brown eye's iris sits at the lower inner corner near the nose; upper lids high, irises fully visible; inner ends of the brows softly up. Also: his lips rolled in and pressed shut into a short flat line (no smile). Age: about 4 years old, round soft cheeks, small nose and mouth, the same face as the master. Eyes: his RIGHT eye gold (#EAA81A, on the picture-left when he faces us), his LEFT eye brown (#663928). Eyes dry, no tears, no wet streaks or shine on the cheeks. Mouth closed, lips pressed together, no pout, no lips pushed forward. No sweat drops, no blush lines added, no veins, no sparkles. No readable words, letters, numbers, labels or logos anywhere. No speech bubbles, no motion lines, no text.",
+   "note": "S03 F4 v3: eyes onto the brush at lower-left, lips sealed"
+  }
+ ]
+}

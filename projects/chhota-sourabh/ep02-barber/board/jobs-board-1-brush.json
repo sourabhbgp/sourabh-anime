@@ -1,0 +1,15 @@
+{
+ "board": "projects/chhota-sourabh/ep02-barber/board",
+ "jobs": [
+  {
+   "id": "S0-brush",
+   "aspect": "16:9",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/board/studio/versions/S0-brush/v001.png"
+   ],
+   "prompt": "Edit the attached image. Keep the layout, the four views, the light grey background, the shadows, the red handles and round red bases, the hand, the checked sleeve and the drawing style exactly the same. Change only one thing: the white bristle dome of every brush is a little smaller, about 30 % smaller in width than now (not more). Each dome is still clearly wider than the red base under it (about one and a fifth times the base width) and about as wide as an adult palm; in the held view the dome is about as wide as the hand holding the handle, not wider. The domes stay round, full, soft and fluffy white with the same rim glow, and the fourth brush keeps its few black hairs in the tips. The handles and bases keep their size and shape. No readable words, letters, numbers, labels or logos anywhere.",
+   "out": "projects/chhota-sourabh/ep02-barber/board/frames/S0-brush.png",
+   "note": "P1 v2: white dome about 30 % smaller (Sourabh: brush a little too large)"
+  }
+ ]
+}

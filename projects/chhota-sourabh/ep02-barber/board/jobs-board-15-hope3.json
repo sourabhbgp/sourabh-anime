@@ -1,0 +1,52 @@
+{
+ "board": "projects/chhota-sourabh/ep02-barber/board",
+ "jobs": [
+  {
+   "id": "S1-03h2",
+   "aspect": "9:16",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/board/frames/S1-03h1.png",
+    "brand/characters/chhota-sourabh/master.png",
+    "projects/chhota-sourabh/ep02-barber/board/frames/S0-boy-barber.png"
+   ],
+   "prompt": "Edit the first attached image. Keep the camera, the framing, the shop background, the light, the chair, the boy's size, place and head pose, his hair, the cape and every cut-hair clipping on his face and cape, the tuft on his upper lip, the barber's LEFT hand on his crown and the shirt at the right edge exactly the same, and the same drawing style. Change only what follows. Keep the brush dome in the corner, the scissor tips at the top-right and his eyes (both irises down-left on the dome) exactly the same. Change ONLY his mouth and cheeks: both mouth corners lift just a hair into a tiny smile with the lips still sealed and pressed, cheeks pushed up a little so the lower lids rise a touch. Nothing else changes. Age: about 4 years old, round soft cheeks, small nose and mouth, the same face as the master. Eyes: his RIGHT eye gold (#EAA81A, on the picture-left when he faces us), his LEFT eye brown (#663928). Eyes dry, no tears, no wet streaks or shine on the cheeks. Mouth closed, lips pressed together, no pout, no lips pushed forward. No sweat drops, no blush lines added, no veins, no sparkles. No readable words, letters, numbers, labels or logos anywhere. No speech bubbles, no motion lines, no text.",
+   "out": "projects/chhota-sourabh/ep02-barber/board/frames/S1-03h2.png",
+   "note": "S03 H2: features only, a tiny sealed smile starts"
+  },
+  {
+   "id": "S1-04a",
+   "aspect": "9:16",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/board/frames/S1-03h1.png",
+    "projects/chhota-sourabh/ep02-barber/board/frames/S0-brush.png",
+    "projects/chhota-sourabh/ep02-barber/board/frames/S0-barber.png",
+    "brand/characters/chhota-sourabh/master.png",
+    "projects/chhota-sourabh/ep02-barber/board/frames/S0-boy-barber.png"
+   ],
+   "prompt": "Edit the first attached image. Keep the camera, the framing, the shop background, the light, the chair, the boy's size, place and head pose, his hair, the cape and every cut-hair clipping on his face and cape, the tuft on his upper lip, the barber's LEFT hand on his crown and the shirt at the right edge exactly the same, and the same drawing style. Change only what follows. 1) The scissor tips at the top-right are gone (the scissors were laid down). 2) THE BRUSH RISES FROM ITS PLACE: the barber's RIGHT hand has come down and now holds the neck brush by its red handle, lifting it straight up out of the bottom-left corner where it stood: the white dome is now fully in frame in the lower-left, still big and a little soft (it is near the lens), bristles up. Between the right edge of the dome and the cape there is a clear gap of background (the chair and the wall), at least 90 pixels wide: the brush touches nothing. 3) The hand is a NORMAL adult hand size for its distance (only a little bigger than his left hand on the crown), five fingers wrapped round the red handle under the dome, thumb on top, NO kada or thread on this wrist. His right forearm runs from that hand low across the bottom of the frame, in front of the lower cape, to the right edge where it goes into the pale blue checked half sleeve of his shirt and his body: one continuous arm. 4) FACE (hope, he is taking it): eyes wide open with big highlights, BOTH irises down and toward picture-left on the white dome; both brows lifted high; mouth shut in a tiny smile with both corners up; cheeks lifted. Age: about 4 years old, round soft cheeks, small nose and mouth, the same face as the master. Eyes: his RIGHT eye gold (#EAA81A, on the picture-left when he faces us), his LEFT eye brown (#663928). Eyes dry, no tears, no wet streaks or shine on the cheeks. Mouth closed, lips pressed together, no pout, no lips pushed forward. No sweat drops, no blush lines added, no veins, no sparkles. No readable words, letters, numbers, labels or logos anywhere. No speech bubbles, no motion lines, no text.",
+   "out": "projects/chhota-sourabh/ep02-barber/board/frames/S1-04a.png",
+   "note": "S04 F6: the brush rises from where S1-03h1 has it; normal-size right hand joined to the sleeve; a clear gap to the cape"
+  },
+  {
+   "id": "S1-08b",
+   "aspect": "9:16",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/board/frames/S1-08b.png",
+    "projects/chhota-sourabh/ep02-barber/board/frames/S1-08a.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/board/frames/S1-08b.png",
+   "note": "F14 (Sourabh): the side-eye with eyes filled with water, same amount as S1-08a",
+   "prompt": "Edit the first attached image. Keep EVERYTHING exactly the same: camera, framing, background, the barber's hand, the boy's head, hair, every clipping, brows, the flat lowered upper lids, the side-eye gaze (both irises in the far up-right corners), the flat pressed mouth and the drawing style. Change ONLY the eyes themselves: his eyes are FILLED with water exactly like the second attached image: a thick glossy pool of tears along each lower lid, brimming right up to the edge, big wet highlights in the irises, the eyes visibly shimmering, about to cry; NOTHING falls: no tear drop, no streak, cheeks completely dry. No readable words, letters, numbers or logos, no text."
+  },
+  {
+   "id": "S1-06c",
+   "aspect": "9:16",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/board/frames/S1-06c.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/board/frames/S1-06c.png",
+   "note": "try 2: brush moved right, a finger-wide air gap to his ear and jaw",
+   "prompt": "Edit the attached image. Keep EVERYTHING exactly the same (the boy, his face, eyes, smile, lean, hair, every clipping, the cape, the barber's left fingertips on the spike with the kada and red thread, the shirt at the top-right, the room, the light, the style). Change ONLY the position of the white brush and the right hand holding it: move them together about 80 pixels further to picture-right, so there is a wide clear gap of plain green wall, about 90 pixels (one adult finger wide), between the left edge of the white bristle dome and the boy's ear, jaw and cheek; the dome stays at the same height and size, the hand still holds the red handle the same way with no kada on that wrist, and the forearm runs off the right edge up into the checked sleeve of the shirt. No text."
+  }
+ ]
+}

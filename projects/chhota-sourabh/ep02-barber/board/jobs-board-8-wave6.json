@@ -1,0 +1,27 @@
+{
+ "board": "projects/chhota-sourabh/ep02-barber/board",
+ "jobs": [
+  {
+   "id": "S1-07",
+   "aspect": "9:16",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/board/frames/S1-03c.png",
+    "projects/chhota-sourabh/ep02-barber/board/frames/S0-brush.png",
+    "projects/chhota-sourabh/ep02-barber/board/frames/S0-barber.png"
+   ],
+   "prompt": "Edit the first attached image. Keep the camera, the framing, the shop background, the light, the chair, the boy's size and place, his hair, the cape and every cut-hair clipping on his face and cape exactly the same, and the same drawing style. Change only what follows. THE BRUSH: the barber's RIGHT hand comes down from the top right, his forearm reaching down past the boy, and has just set the neck brush back on the counter in its exact place at the bottom picture-left (same place and size as before, dome between 52 and 70 % from the top): his fingers and thumb still lightly round the red handle, just letting go. A few short black cut hairs are now caught in the white bristle tips. The scissors are not in his hand. The barber's LEFT hand: four fingertips on the boy's crown, kada and red thread on that wrist. THE BOY: upright, no lean. FACE (loss, small): both irises down and to the picture-left on the brush; inner ends of the brows rising and pinched; mouth shut, corners turning down; a small clump of clippings on his upper lip as before. THE NECK BRUSH exactly as the attached brush sheet: a round fluffy white bristle dome about the width of an adult palm (about one and a fifth times the width of its red handle's top collar, never bigger than the hand that holds it), a short glossy bright red handle, a round flat red base. THE BARBER: seen only as hands, forearms and shirt, never his face, chin, jaw or neck; if his body shows, the top of the frame cuts him at or below the collarbone. Pale blue small-check half-sleeve shirt as in the attached barber sheet, comb in the shirt pocket. A steel kada and a red thread on his LEFT wrist only, no watch; his right wrist is bare. Five fingers on every visible hand. Every touch on the boy is gentle fingertips or a flat palm, never a grip. Age: about 4 years old, round soft cheeks, small nose and mouth, the same face as the master. Eyes: his RIGHT eye gold (#EAA81A, on the picture-left when he faces us), his LEFT eye brown (#663928). Eyes dry, no tears, no wet streaks or shine on the cheeks. Mouth closed, lips pressed together, no pout, no lips pushed forward. No sweat drops, no blush lines added, no veins, no sparkles. No readable words, letters, numbers, labels or logos anywhere. No speech bubbles, no motion lines, no text.",
+   "out": "projects/chhota-sourabh/ep02-barber/board/frames/S1-07.png",
+   "note": "S07 F12 small: the brush set back in its place bottom-left with a few hairs in its tips; his eyes on it"
+  },
+  {
+   "id": "S1-04b",
+   "aspect": "9:16",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/board/frames/S1-04b.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/board/frames/S1-04b.png",
+   "prompt": "Edit the attached image. Keep everything exactly the same: the camera, the framing, the background, the boy's face, eyes shut, closed smile, hair, cape and every clipping, the brush and the hand holding it. Change ONLY the wrist of the hand that holds the red brush: remove the steel bangle and the red thread from that wrist completely; it is his RIGHT hand and its wrist is bare skin. No other bangle or thread anywhere in the picture. No readable words, letters, numbers, labels or logos anywhere. No speech bubbles, no motion lines, no text.",
+   "note": "S04 F7 v2: kada and red thread removed from the brush hand (right wrist bare)"
+  }
+ ]
+}

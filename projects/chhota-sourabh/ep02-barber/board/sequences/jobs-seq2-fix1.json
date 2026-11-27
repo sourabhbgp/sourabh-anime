@@ -1,0 +1,24 @@
+{
+ "defaults": {
+  "aspect": "1:1"
+ },
+ "jobs": [
+  {
+   "id": "SEQ2-1r1",
+   "out": "projects/chhota-sourabh/ep02-barber/board/sequences/SEQ2-1-irritation-r1.png",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/board/sequences/SEQ2-1-irritation.png",
+    "projects/chhota-sourabh/ep02-barber/board/sequences/SEQ2-2-hope.png"
+   ],
+   "prompt": "Edit image 1, a 6-panel storyboard sheet (3 columns x 2 rows). Keep panels 1, 2, 3 and 4 EXACTLY as they are, pixel for pixel, and keep the layout, borders, panel numbers, style, characters and shop. Change only panels 5 and 6. PROBLEM: in panels 5 and 6 the boy's eyes are crossed inward, so he seems to look at the hair on his own lip, not at the brush. NEW PANEL 5: the same framing and composition as panel 1 of image 2 (image 2 is the next sheet of the same reel): the boy from the chest up facing the camera, the barber's two hands in his hair at the top-right, the edge of the wooden counter at the very bottom, and the small brush (white dome, red handle) standing at the BOTTOM CENTRE in front of him, its dome about half as wide as his face. He has just noticed it: lips still rolled in and sealed tight, the tuft on his upper lip, head tipped down only a little, eyes wide open and round, both irises LOW in his eyes and PARALLEL (the same distance apart as when he looks straight ahead, NOT pulled toward his nose, not cross-eyed), pupils aimed straight down and forward at the white dome below; brows lifted a little in the middle: 'what is that?'. PANEL 6 stays the same wide picture (counter along the bottom, brush at the bottom centre, boy in the chair facing us, the barber whole at the picture-right cutting his hair, the shop) with one change: the boy's eyes. Both irises low and PARALLEL, not crossed, aimed straight down and forward at the brush on the counter in front of him, eyes open with irises and highlights fully visible, head tipped down a little, lips sealed, brows softly raised in the middle. Cut-hair clippings stay on his face and cape. His gold eye on the picture-left, brown eye on the picture-right. No smiles. No text other than the panel numbers."
+  },
+  {
+   "id": "SEQ2-4r1",
+   "out": "projects/chhota-sourabh/ep02-barber/board/sequences/SEQ2-4-ending-r1.png",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/board/sequences/SEQ2-4-ending.png"
+   ],
+   "prompt": "Edit image 1, a 6-panel storyboard sheet (3 columns x 2 rows). Keep EVERYTHING identical in every panel: layout, borders, numbers, faces, poses, eye directions, the barber, the brush, the shop. Change ONLY the tears. PROBLEM: tear drops hang below the boy's eyes and run on his cheeks. Nothing may fall. FIX in every panel (1, 2, 3, 4, 5 and 6): remove every tear drop, bead and streak from below his eyes and from his cheeks; the skin under his eyes and his cheeks are completely dry (the short black cut-hair clippings stay). The water stays INSIDE the eyes only: a thick glossy pool of water resting along the inside of each lower eyelid, inside the eye outline, and a wet shine over the irises with larger soft highlights. His eyes look full and about to spill, but nothing has left the eye. Brows stay pinched up, lips pressed. In panel 6 also make sure a small tuft of cut black hair is clearly falling in mid-air just above his nose, his wet eyes rolled up at it. His gold eye on the picture-left, brown eye on the picture-right. No smiles. No text other than the panel numbers."
+  }
+ ]
+}

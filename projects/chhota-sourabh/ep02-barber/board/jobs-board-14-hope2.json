@@ -1,0 +1,85 @@
+{
+ "board": "projects/chhota-sourabh/ep02-barber/board",
+ "jobs": [
+  {
+   "id": "S1-03w2",
+   "aspect": "9:16",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/board/frames/S1-03w1.png",
+    "brand/characters/chhota-sourabh/master.png",
+    "projects/chhota-sourabh/ep02-barber/board/frames/S0-boy-barber.png"
+   ],
+   "prompt": "Edit the first attached image. Keep the camera, the framing, the whole shop, the light, the chair and plank, the boy's size and place, his hair, the cape and every clipping on it, the tuft on his upper lip, the barber's body, shirt, belt and LEFT hand on the boy's crown with the kada and red thread exactly the same, and the same drawing style. Change only what follows. Keep the brush and the scissors exactly as they are. Change ONLY his head and eyes: his chin lifts about 3 degrees; BOTH irises move to the UPPER-RIGHT corners of his eyes, looking up past the top-right corner of the frame at the barber's face (above the frame); upper lids high, brows raised a little more than before, inner ends up; the tiny sealed smile still there, the lips pressed a little tighter; no frown. Age: about 4 years old, round soft cheeks, small nose and mouth, the same face as the master. Eyes: his RIGHT eye gold (#EAA81A, on the picture-left when he faces us), his LEFT eye brown (#663928). Eyes dry, no tears, no wet streaks or shine on the cheeks. Mouth closed, lips pressed together, no pout, no lips pushed forward. No sweat drops, no blush lines added, no veins, no sparkles. No readable words, letters, numbers, labels or logos anywhere. No speech bubbles, no motion lines, no text.",
+   "out": "projects/chhota-sourabh/ep02-barber/board/frames/S1-03w2.png",
+   "note": "S03W H3: chin up 3 degrees, eyes up-right at the barber's face; lips a little tighter"
+  },
+  {
+   "id": "S1-04w1",
+   "aspect": "9:16",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/board/frames/S1-03w1.png",
+    "brand/characters/chhota-sourabh/master.png",
+    "projects/chhota-sourabh/ep02-barber/board/frames/S0-boy-barber.png"
+   ],
+   "prompt": "Edit the first attached image. Keep the camera, the framing, the whole shop, the light, the chair and plank, the boy's size and place, his hair, the cape and every clipping on it, the tuft on his upper lip, the barber's body, shirt, belt and LEFT hand on the boy's crown with the kada and red thread exactly the same, and the same drawing style. Change only what follows. 1) The barber's right hand stays where it is with the scissors, but the scissors have STOPPED: blades open in the air above the boy's head, not touching the hair. 2) FACE (the fear flicker, cute not terrified): he has just looked up at the stern barber and his eyes have dropped back fast: BOTH irises in the lower-left corners on the white brush dome; upper lids high; both brows raised up; lips rolled in and pressed tighter than before, mouth a short flat line, the smile gone (not turned down); his shoulders raised a hair and pulled in under the cape, a tiny shrink. No white all round the irises, no open mouth, no trembling, no sweat. Age: about 4 years old, round soft cheeks, small nose and mouth, the same face as the master. Eyes: his RIGHT eye gold (#EAA81A, on the picture-left when he faces us), his LEFT eye brown (#663928). Eyes dry, no tears, no wet streaks or shine on the cheeks. Mouth closed, lips pressed together, no pout, no lips pushed forward. No sweat drops, no blush lines added, no veins, no sparkles. No readable words, letters, numbers, labels or logos anywhere. No speech bubbles, no motion lines, no text.",
+   "out": "projects/chhota-sourabh/ep02-barber/board/frames/S1-04w1.png",
+   "note": "S04W H3f to H4: eyes snapped back to the brush, brows up, lips tight, shoulders a little in; scissors stopped open"
+  },
+  {
+   "id": "S1-04w2",
+   "aspect": "9:16",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/board/frames/S1-03w1.png",
+    "projects/chhota-sourabh/ep02-barber/board/frames/S0-brush.png",
+    "projects/chhota-sourabh/ep02-barber/board/frames/S0-barber.png",
+    "brand/characters/chhota-sourabh/master.png",
+    "projects/chhota-sourabh/ep02-barber/board/frames/S0-boy-barber.png"
+   ],
+   "prompt": "Edit the first attached image. Keep the camera, the framing, the whole shop, the light, the chair and plank, the boy's size and place, his hair, the cape and every clipping on it, the tuft on his upper lip, the barber's body, shirt, belt and LEFT hand on the boy's crown with the kada and red thread exactly the same, and the same drawing style. Change only what follows. 1) The barber's RIGHT hand no longer holds the scissors (laid down below the bottom edge, not visible). His right arm now reaches down and forward: traceable from the checked half sleeve at his shoulder on the right, the bare forearm passes down in front of the lower cape toward the camera, to the brush in the foreground at the bottom-left. His five fingers are closed round the red handle, thumb on top, NO kada on this wrist; the hand is bigger than his left hand on the crown only because it is much nearer the camera. The brush is lifting just off the counter, its base about a finger above its place, the white dome the same size as before. The dome stays more than a finger width away from the boy and the cape. 2) FACE (hope, he is taking it): eyes wide open with big highlights, BOTH irises down-left on the rising dome; both brows lifted high; mouth shut in a tiny smile with both corners up; cheeks lifted. Age: about 4 years old, round soft cheeks, small nose and mouth, the same face as the master. Eyes: his RIGHT eye gold (#EAA81A, on the picture-left when he faces us), his LEFT eye brown (#663928). Eyes dry, no tears, no wet streaks or shine on the cheeks. Mouth closed, lips pressed together, no pout, no lips pushed forward. No sweat drops, no blush lines added, no veins, no sparkles. No readable words, letters, numbers, labels or logos anywhere. No speech bubbles, no motion lines, no text.",
+   "out": "projects/chhota-sourabh/ep02-barber/board/frames/S1-04w2.png",
+   "note": "S04W F6: the barber's right hand closed on the red handle, the dome lifting; his eyes wide on it"
+  },
+  {
+   "id": "S1-03g1",
+   "aspect": "9:16",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/board/frames/S0-barber-B.png",
+    "projects/chhota-sourabh/ep02-barber/board/frames/S0-shop-E.png",
+    "projects/chhota-sourabh/ep02-barber/board/frames/S0-barber.png",
+    "projects/chhota-sourabh/ep02-barber/board/frames/S0-boy-barber.png"
+   ],
+   "prompt": "A 9:16 vertical storyboard frame, final colour. CAMERA: a small boy's point of view from the barber chair: low, at a seated child's eye height, looking UP about 30 degrees at a grown man standing close beside him; he is big and above us. Slow, steady, no tilt. THE BARBER'S FACE (option B, 'the grey handlebar', exactly as the first attached image): a Bengaluru neighbourhood barber of about 45 to 50, a long hard face with a strong jaw and high cheekbones, deep frown lines between the brows and across the forehead, heavy-lidded narrow eyes that look down, thick grey brows, a big curled GREY handlebar moustache whose ends curl up past his cheeks, grey hair slicked straight back, warm brown skin. He looks stern and gruff, scary to a small child, but he is NOT cruel or evil: no sneer, no evil grin, no glare, no glowing eyes; he is only absorbed in his work. No glasses, no black moustache. Pale blue small-check half-sleeve shirt, black comb in the breast pocket, a small white napkin over his LEFT shoulder, a steel kada and a thin red thread on his LEFT wrist only, nothing on the right wrist. Use the first attached image for his face, moustache, hair, age and shirt, the third for the shirt, sleeve, comb and napkin. FRAME: the barber from mid-chest up, his face about 36 percent of the frame width, centred at about 58 percent across, his eyes about 30 percent from the top; his head tilted down toward picture-left, toward the boy's head (off frame at the bottom-left). His checked half sleeve and the napkin on his left shoulder (picture-right) show. His RIGHT hand (on the picture-left) holds the long steel scissors at the bottom-left of the frame, the blade tips cutting the tips of a few black spikes of a child's hair that just enter the bottom-left corner; a few black clippings fall. FACE (key expression B1, total concentration): heavy-lidded narrow eyes looking down at the scissor tips (the line from each pupil ends on the blade tips), both irises clearly visible under the lids; brows drawn together over the deep frown lines; mouth a hard flat line under the grey handlebar; absorbed, stern-looking, not angry at anyone; he does not look at the viewer. BEHIND HIM: the ceiling and the top of the east wall exactly as the second attached image: the cool tube light behind his head, the brown ceiling fan, the pale green wall with towels on hooks and the top of the striped curtain. Warm daylight from the street on the picture-left side of his face, cool tube light on his hair. No mirror. Style: the same illustrated anime style as the attached references: clean dark ink outlines, flat cel colour with one or two shade tones, soft simple shading, simplified detail, never painterly, never photo-real. Light: warm soft morning daylight from the open shop front on the picture-left, cool tube light from above. No readable words, letters, numbers, labels or logos anywhere. No speech bubbles, no motion lines, no text.",
+   "out": "projects/chhota-sourabh/ep02-barber/board/frames/S1-03g1.png",
+   "note": "S03G B1: the barber's stern face from below (C4 option B), eyes on the scissor tips; PL-E behind"
+  },
+  {
+   "id": "S1-08a",
+   "aspect": "9:16",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/board/frames/S1-08a.png",
+    "brand/characters/chhota-sourabh/master.png"
+   ],
+   "prompt": "Edit the first attached image. Keep EVERYTHING exactly the same: camera, framing, background, the barber's hand, the boy's head, hair, every clipping, brows, eyelids, gaze (eyes looking down at his chest), the flat pressed mouth and the drawing style. Change ONLY the eyes themselves: his eyes are FILLED with water: a thick glossy pool of tears along each lower lid, brimming right up to the edge, big wet highlights in the irises, the eyes visibly shimmering, about to cry; NOTHING falls: no tear drop, no streak, cheeks completely dry. Brows stay up and pinched, lips stay pressed flat (cute, holding it in). No readable words, letters, numbers, labels or logos anywhere. No speech bubbles, no motion lines, no text.",
+   "out": "projects/chhota-sourabh/ep02-barber/board/frames/S1-08a.png",
+   "note": "F13 (Sourabh): eyes filled with water, brimming, nothing falls"
+  },
+  {
+   "id": "S1-03h1",
+   "resume": "01a21db8-89e7-75a0-a337-1cd542240ae6",
+   "edit_last": 1,
+   "aspect": "9:16",
+   "out": "projects/chhota-sourabh/ep02-barber/board/frames/S1-03h1.png",
+   "note": "try 2: scissor hand removed; only blade tips at the top-right snipping a spike",
+   "prompt": "Edit the last image. Keep EVERYTHING exactly the same (boy, face, eyes, hair, clippings, cape, the barber's LEFT hand on his crown with the kada and red thread, the shirt at the right, the soft brush dome in the bottom-left corner, the room, the light, the style). Change ONLY the barber's right hand with the scissors at the top-right: remove that hand completely (fill with the green wall and ceiling behind). Instead, only the steel tips of the open scissor blades enter the frame from the right edge at the height of the top of the boy's hair, cutting the tip of one black spike on the picture-right side of his head, clear of the left hand and its kada; no hand, no fingers visible. A few tiny cut hairs fall from the blades. No text."
+  },
+  {
+   "id": "S1-06c",
+   "resume": "01a21db8-89e7-7051-aa3d-8592cec5eb7b",
+   "edit_last": 1,
+   "aspect": "9:16",
+   "out": "projects/chhota-sourabh/ep02-barber/board/frames/S1-06c.png",
+   "note": "try 2: brush moved right, a finger-wide air gap to his ear and jaw",
+   "prompt": "Edit the last image. Keep EVERYTHING exactly the same (boy, face, eyes, smile, lean, hair, clippings, cape, the barber's left fingertips on the spike, the room, the light, the style). Change ONLY the position of the brush and the right hand holding it: move them together about 70 pixels further to picture-right, so there is a wide clear gap of green wall, about 90 pixels (one adult finger wide), between the left edge of the white bristle dome and the boy's ear, jaw and cheek; the dome stays at the same height and size, the hand still holds the red handle the same way, and the forearm still runs off the right edge up into the checked sleeve of the shirt. No text."
+  }
+ ]
+}
