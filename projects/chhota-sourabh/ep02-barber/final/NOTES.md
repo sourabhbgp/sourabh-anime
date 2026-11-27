@@ -70,3 +70,27 @@ a happy arc; redrawn as a low lash line (`F-blink2`), the arc one deleted.
 
 **Open:** v1's S1-01a..e frames, crops and `draw/H-S1-01*` are no longer used by `build.py` (not deleted yet). The
 reel loops from the hurt look back to a clean face.
+
+# v3 (2026-11-28): a held look at the brush before the pickup (`../FINAL-V3-BRIEF.md`)
+
+**Output:** `out/final-v3-nomusic.mp4` (1080x1920, 30 fps, 19.23 s, -21.7 LUFS, peak -1.1 dBFS), sheet
+`out/final-v3-sheet.jpg`, joins `look/v3-joins.jpg`. No music mix (waiting for his song pick). `music_in` = frame 330 =
+11.000 s (was 258). Everything after 6.667 s moved +72 frames (2.4 s); `timing.json` rebuilt by `build.py`.
+Rebuild: `regfaces_v3.py` (uv + opencv) -> `build.py` -> `mix.py` (.venv-parler) -> ffmpeg (same command).
+
+| s | shot |
+|---|---|
+| 6.667-8.267 | NEW `frames/S1-03Wr1.png`: wide from the counter, brush big centre-front, he stares down at it, the barber cuts on; 8 frame dissolve in from the S1-02 insert; slow push 1.03 -> 1.17 toward the brush and his face; two soft snips |
+| 8.267-9.067 | NEW `frames/S1-03r1.png`: close "from the brush", eyes on it, scissors at the top; 5 frame soft dissolve in; push 1.04 -> 1.11; one soft snip. It also hides the barber's move from behind the chair to the counter before the pickup wide (no wide-to-wide jump) |
+| 9.067- | betrayal, 08r1, 08r2 as v2 |
+
+**Art (4 Codex images, quota 25%):** 1:1 face crops (`crops-v3.json`) -> hair edit to the clustered master
+(H-FA-happy as image 2, `jobs-v3.json`) -> same chat, edit_last: quiet hope (level relaxed brows, eye sparkle, faint
+blush, no smile, lip clean; `jobs-v3-hope.json`) -> registered back with a feathered ellipse (scale 0.82, 350 and 533
+inliers). Changes stay inside the face box (diff checked), no seams at full size. `board/frames/` untouched.
+
+**Blind check (Codex, no context):** single stills: "looking down at the big shaving brush ... quiet, slightly uneasy"
+(wide), "wide-eyed, slightly nervous" (close). In sequence (`look/v3-beat.jpg`: irritation end, insert, wide, close,
+pickup): "the boy watches the brush with curiosity and anticipation, seeming eager for the barber to use it to dust off
+the itchy hair clippings." The hope reads in context; alone the face is closer to uneasy (the first hair-only edit read
+"slightly worried"; one hope edit moved it a little).

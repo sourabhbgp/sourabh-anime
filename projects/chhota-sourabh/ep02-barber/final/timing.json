@@ -1,9 +1,9 @@
 {
  "fps": 30,
- "total_frames": 505,
- "total": 16.833,
- "music_in": 258,
- "music_in_t": 8.6,
+ "total_frames": 577,
+ "total": 19.233,
+ "music_in": 330,
+ "music_in_t": 11.0,
  "music_in_note": "first brush stroke lands on the barber's arm",
  "loop": "last frame (S1-08r2) hard-cuts back to the opening's frame 0 (clean face)",
  "open_reactions": {
@@ -33,65 +33,79 @@
    "end": 6.667
   },
   {
-   "id": "betrayal",
-   "start_frame": 200,
-   "end_frame": 419,
-   "start": 6.667,
-   "end": 13.967
-  },
-  {
-   "id": "betrayal-A",
-   "what": "pickup (S1-04Wr2 wide)",
+   "id": "03W",
    "start_frame": 200,
    "end_frame": 248,
    "start": 6.667,
    "end": 8.267
   },
   {
+   "id": "03c",
+   "start_frame": 248,
+   "end_frame": 272,
+   "start": 8.267,
+   "end": 9.067
+  },
+  {
+   "id": "betrayal",
+   "start_frame": 272,
+   "end_frame": 491,
+   "start": 9.067,
+   "end": 16.367
+  },
+  {
+   "id": "betrayal-A",
+   "what": "pickup (S1-04Wr2 wide)",
+   "start_frame": 272,
+   "end_frame": 320,
+   "start": 9.067,
+   "end": 10.667
+  },
+  {
    "id": "betrayal-B",
    "what": "3 strokes on his own arm (S1-05r1)",
-   "start_frame": 248,
-   "end_frame": 320,
-   "start": 8.267,
-   "end": 10.667
+   "start_frame": 320,
+   "end_frame": 392,
+   "start": 10.667,
+   "end": 13.067
   },
   {
    "id": "betrayal-C",
    "what": "set-down, wide (S1-04Wr2)",
-   "start_frame": 320,
-   "end_frame": 356,
-   "start": 10.667,
-   "end": 11.867
+   "start_frame": 392,
+   "end_frame": 428,
+   "start": 13.067,
+   "end": 14.267
   },
   {
    "id": "betrayal-D",
    "what": "looks up at barber (S1-06r1)",
-   "start_frame": 356,
-   "end_frame": 383,
-   "start": 11.867,
-   "end": 12.767
+   "start_frame": 428,
+   "end_frame": 455,
+   "start": 14.267,
+   "end": 15.167
   },
   {
    "id": "betrayal-E",
    "what": "looks back at the brush (S1-07r1)",
-   "start_frame": 383,
-   "end_frame": 419,
-   "start": 12.767,
-   "end": 13.967
+   "start_frame": 455,
+   "end_frame": 491,
+   "start": 15.167,
+   "end": 16.367
   },
   {
    "id": "08r1",
-   "start_frame": 419,
-   "end_frame": 459,
-   "start": 13.967,
-   "end": 15.3
+   "start_frame": 491,
+   "end_frame": 531,
+   "start": 16.367,
+   "end": 17.7
   },
   {
    "id": "08r2",
-   "start_frame": 459,
-   "end_frame": 505,
-   "start": 15.3,
-   "end": 16.833
+   "start_frame": 531,
+   "end_frame": 577,
+   "start": 17.7,
+   "end": 19.233
   }
  ],
  "sfx": [
@@ -191,46 +205,64 @@
   },
   {
    "sound": "pickup",
-   "frame": 210,
-   "t": 7.0,
+   "frame": 282,
+   "t": 9.4,
    "note": "hand grips the brush"
   },
   {
    "sound": "stroke",
-   "frame": 258,
-   "t": 8.6,
+   "frame": 330,
+   "t": 11.0,
    "n": 1,
    "note": "bristles land at the elbow"
   },
   {
    "sound": "stroke",
-   "frame": 274,
-   "t": 9.133,
+   "frame": 346,
+   "t": 11.533,
    "n": 2,
    "note": "bristles land at the elbow"
   },
   {
    "sound": "stroke",
-   "frame": 290,
-   "t": 9.667,
+   "frame": 362,
+   "t": 12.067,
    "n": 3,
    "note": "bristles land at the elbow"
   },
   {
    "sound": "setdown",
-   "frame": 329,
-   "t": 10.967,
+   "frame": 401,
+   "t": 13.367,
    "note": "brush knocks the counter, frame-0 spot"
   },
   {
    "sound": "setdown_bounce",
-   "frame": 334,
-   "t": 11.133
+   "frame": 406,
+   "t": 13.533
   },
   {
    "sound": "snip_soft",
-   "frame": 481,
-   "t": 16.033,
+   "frame": 214,
+   "t": 7.133,
+   "note": "barber cuts on while he stares at the brush"
+  },
+  {
+   "sound": "snip_soft",
+   "frame": 238,
+   "t": 7.933,
+   "note": "barber cuts on while he stares at the brush"
+  },
+  {
+   "sound": "snip_soft",
+   "frame": 260,
+   "t": 8.667,
+   "note": "scissors at the top of frame close"
+  },
+  {
+   "sound": "snip_soft",
+   "frame": 553,
+   "t": 18.433,
    "note": "barber cuts on, cold"
   }
  ]

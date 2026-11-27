@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Ep 02 final v2 (short): irritation opening as motion (open/frames, built by open/build_open.py: one locked plate,
-snips, hair falling and building on his face, light reactions) -> S1-02 brush insert -> betrayal test v2 frames as
+"""Ep 02 final v3 (short): irritation opening as motion (open/frames, built by open/build_open.py: one locked plate,
+snips, hair falling and building on his face, light reactions) -> S1-02 brush insert -> v3: S1-03Wr1 wide (brush front, he stares at it,
+barber cuts on) dissolving in, then S1-03r1 close from the brush -> betrayal test v2 frames as
 they are -> ending (S1-08r1, S1-08r2). Ending faces in final/frames/ carry the test's clustered hair map.
 Run with .venv-parler python. Writes final/render/f%04d.png and final/timing.json."""
 import json
@@ -33,10 +34,14 @@ def cam(img, cx, cy, z):
     return img.resize((OW, OH), Image.LANCZOS, box=(x0, y0, x0 + w, y0 + h))
 
 
-# shot list: (id, source image, frames, camera from (cx, cy, z), camera to)
+# shot list: (id, source image, frames, camera from (cx, cy, z), camera to[, dissolve-in frames])
 OT = json.load(open(HERE / "open/timing-open.json"))   # the opening is pre-rendered with its own push (1.10 -> 1.30)
 SHOTS = [("open", None, OT["frames"], None, None)]
 SHOTS.append(("02", BOARD / "S1-02.png", 24, (400, 1000, 1.06), (400, 990, 1.16)))
+# v3 (Sourabh 2026-11-28, ref-reel 5.5-7.4 s): a held look at the brush from the counter before the pickup.
+# Slow push toward the brush and his face; dissolves in from the insert, then a short soft dissolve to the close.
+SHOTS.append(("03W", F / "S1-03Wr1.png", 48, (466, 1130, 1.03), (464, 1080, 1.17), 8))
+SHOTS.append(("03c", F / "S1-03r1.png", 24, (470, 1030, 1.04), (470, 1010, 1.11), 5))
 TEST_N = 219
 SHOTS.append(("betrayal", None, TEST_N, None, None))
 SHOTS.append(("08r1", F / "S1-08r1.png", 40, (460, 1040, 1.12), (460, 1050, 1.22)))
@@ -48,20 +53,27 @@ if out.exists():
 out.mkdir()
 f = 0
 tl = []
-for sid, src, n, c0, c1 in SHOTS:
+prev = None   # last rendered frame, for dissolves
+for sid, src, n, c0, c1, *dx in SHOTS:
+    dx = dx[0] if dx else 0
     tl.append(dict(id=sid, start_frame=f, end_frame=f + n, start=round(f / FPS, 3), end=round((f + n) / FPS, 3)))
     if sid in ("open", "betrayal"):
         src_dir = HERE / "open/frames" if sid == "open" else TEST / "frames"
         for i in range(n):
             shutil.copy(src_dir / f"f{i:04d}.png", out / f"f{f + i:04d}.png")
         f += n
+        prev = Image.open(out / f"f{f - 1:04d}.png").convert("RGB")
         continue
     img = Image.open(src).convert("RGB")
     for i in range(n):
         t = ease(i / max(1, n - 1))
         cx, cy, z = (lerp(c0[j], c1[j], t) for j in range(3))
-        cam(img, cx, cy, z).save(out / f"f{f + i:04d}.png")
+        fr = cam(img, cx, cy, z)
+        if i < dx and prev is not None:   # dissolve in from the previous shot's last frame (held)
+            fr = Image.blend(prev, fr, ease((i + 1) / (dx + 1)))
+        fr.save(out / f"f{f + i:04d}.png")
     f += n
+    prev = fr
 TOTAL = f
 
 # betrayal sub-shots and contacts, moved to the final timeline
@@ -92,6 +104,9 @@ for i, c in enumerate(bt["stroke_contacts"]):
     cue("stroke", B0 + c, n=i + 1, note="bristles land at the elbow")
 cue("setdown", B0 + bt["setdown"], note="brush knocks the counter, frame-0 spot")
 cue("setdown_bounce", B0 + bt["bounce"])
+cue("snip_soft", st["03W"] + 14, note="barber cuts on while he stares at the brush")
+cue("snip_soft", st["03W"] + 38, note="barber cuts on while he stares at the brush")
+cue("snip_soft", st["03c"] + 12, note="scissors at the top of frame close")
 cue("snip_soft", st["08r2"] + 22, note="barber cuts on, cold")
 
 music_in = B0 + bt["stroke_contacts"][0]
