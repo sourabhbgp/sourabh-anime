@@ -67,6 +67,13 @@ first trial post check in the app that it really is a trial.
 **FAILED 2026-10-13 (reel five, Debw6D0Douq):** `trial_params` MANUAL was sent through this Facebook Login route and the
 reel went out as a normal post (read back is_shared_to_feed=true, profile posts +1, Sourabh confirmed in the app).
 Until a fix is proven, a trial reel goes through the phone app (Trial toggle), not this script.
+**Likely cause found (research 2026-11-27, Meta docs):** every documented trial example sends `video_url` (a public link)
+with a JSON body; the resumable (rupload) example never shows `trial_params`, and our script uses resumable, so Meta
+probably ignored it. To try (Sourabh: on ep 02, not ep 01): upload the MP4 to a temporary public link, create the
+container with JSON `{"media_type":"REELS","video_url":...,"trial_params":{"graduation_strategy":"MANUAL"}}`, then read
+back `is_shared_to_feed` right after publish (false = trial held) and confirm in the app. Sources: developers.facebook.com
+IG User Media reference, Content Publishing guide, changelog 2025-12-03.
+
 Using a trial (Instagram creators blog; checked 2026-10-30): only non-followers see it; insights after about 24 h.
 If it does well, tap "Share to everyone" on the SAME trial (keeps its views and comments); never upload a new copy
 (starts at zero, risks duplicate/unoriginal). If it does badly, leave it as a trial; never delete it (the insights

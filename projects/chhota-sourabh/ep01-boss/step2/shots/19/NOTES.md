@@ -25,3 +25,4 @@ The entry hands h0/h01 are scaled Codex drawings (hand only); their outline is a
 | 43.77 | d09.png | alone + h4 |
 | 43.87 | d10.png | plate |
 | 44.20 | d11.png | h6 |
+- 2026-11-27: Sourabh saw extra fingers on Mummy's hand in the held grip (d11: ghost thumb at left, doubled fingers at right). d11 replaced by d10 (= the approved board grip, 5 + 5 digits).
