@@ -1,0 +1,5 @@
+# 05 slide off the chair (7.30-8.70; orchestrator shifts it +0.25 s to its sound)
+- Fix 2 (`day-tools/fix05.py`): ONE room for every drawing (the clean empty-chair plate), the boy only pasted: radio, slats, crest never change inside the shot. The end pose is the S1-05 boy on that room, with S1-05's own cushion (so no seam).
+- Every slide drawing wears the S1-05 plate's own head (its pixels, scale 0.92 s03, 0.95 s04, 1.0 after; chin on the old chin), with a small no-teeth "oof" o mouth (one Codex mouth edit, pasted) on s03 to s10; s11 (rising) has the plate's smile. Old big spiky heads removed. s03 and s04 got their torso filled under the new head by one Codex edit each (patched in the gap only).
+- Timeline: sit 7.300, s03 7.433, s04 7.567, s08 landing 7.633, s10 7.767, s11 7.900, stand 7.967, blink 8.567-8.633. The bounce is dropped (it was a whole-body swap with a new face); the stand holds for the comedy beat.
+- Weak: the head is the same upright tilted head in every pose (no head lean while sliding); a small jagged shirt edge left of the neck in s10.
