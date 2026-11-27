@@ -1,0 +1,1146 @@
+{
+ "repo": "datasets/sourabhbgp1994/sourabh-anime-media",
+ "commit": "179f13852244c8e3795290302e6c7aeced9ec6da",
+ "files": [
+  {
+   "path": "lab/gif-test/A-ours.mp4",
+   "size": 1970347,
+   "sha256": "4486aa7e7df454a9e808ef5c0f71aebeaf5b4d1f1de24ad4b2680f7699fab3f0",
+   "git_sha1": "01028f09c8064498ef93c565f1ff995fdd352327"
+  },
+  {
+   "path": "lab/gif-test/B-raw.gif",
+   "size": 637660,
+   "sha256": "1ac00e9f9cc701cf20ea944d45e2a5202d0ec9b804da72850963940a8fe57012",
+   "git_sha1": "4c71d8974d02c02be74b2c6e947c47a78599283b"
+  },
+  {
+   "path": "lab/gif-test/B1-gif-whole.mp4",
+   "size": 2009413,
+   "sha256": "fec9d2b156643a1d9981de0af1a69f2d83b01fb0edc9b495715f9f3fea85fac8",
+   "git_sha1": "d72f8f48530d78fe6b7fbb622c47d61ebc70f498"
+  },
+  {
+   "path": "lab/gif-test/B2-hand-composite.mp4",
+   "size": 1619287,
+   "sha256": "59f6c2061bc4fe3e7bbcd8798133ecdc3a0a9a6dd87ff5f438ed47185e1ae49f",
+   "git_sha1": "00546ab17610691b890a2abdc867be0a2a45aae0"
+  },
+  {
+   "path": "lab/gif-test/B2-mask.png",
+   "size": 14358,
+   "sha256": "c2a0aa0ec5244722e73e3fe4bd662926b6cbd6ad20e18cc9c16b2012f06328e0",
+   "git_sha1": "82b124b0e83dec3506e93ee74fa974c62c7661ad"
+  },
+  {
+   "path": "lab/gif-test/C-frames/C-01.png",
+   "size": 1909010,
+   "sha256": "89fc557589a8427c98f4760c5e3b21613b96068b27668486338593488ebcc7d5",
+   "git_sha1": "295bfec15d38501994764b87d6e10c9a8013862e"
+  },
+  {
+   "path": "lab/gif-test/C-frames/C-02.png",
+   "size": 1909228,
+   "sha256": "cd7443a68f78f079e801c5084d1a0778bae703641f6c7d1d9c10123a8efbf98e",
+   "git_sha1": "717192ce35b16c16615612cf3f08959d4e1ac04a"
+  },
+  {
+   "path": "lab/gif-test/C-frames/C-03.png",
+   "size": 1868248,
+   "sha256": "ba15b4fc9dc2ccecce3e8dd323a3cc4fb9033e93779dfd62fe3b89789211d50c",
+   "git_sha1": "b4fcff6917e9364ba26844ce2779602b9dc77132"
+  },
+  {
+   "path": "lab/gif-test/C-frames/C-04.png",
+   "size": 1917075,
+   "sha256": "5f8e69652d7455304dda4f9536f458e4ec0ceaa75a3d4fa58aa1128af3f98fad",
+   "git_sha1": "a2a60022be9ed0c7bc9284181f6743fcfcc68dd1"
+  },
+  {
+   "path": "lab/gif-test/C-frames/C-05.png",
+   "size": 1912282,
+   "sha256": "6ff89d2807a2aa2ba7fd2ebcac6509ffec8a52bd8b96b8f99b348702a30a5aed",
+   "git_sha1": "e21894e10b0e3077f3b6b2b30eada36af1692a01"
+  },
+  {
+   "path": "lab/gif-test/C-frames/C-06.png",
+   "size": 1911785,
+   "sha256": "eb8f56465b6120e11286a2f86352f837fe6fc4e7695f4b7dd73a2ca18c76bf02",
+   "git_sha1": "f77e8adaeef303fd921d037d23b0677e70bff36d"
+  },
+  {
+   "path": "lab/gif-test/C-frames/C-07.png",
+   "size": 1915110,
+   "sha256": "c6e33241d83bc64eb4da9341d78185da4cdf4920da59be6bf7c1fcc70d1a5843",
+   "git_sha1": "36efae2963b5e8dff449832a0dbf3b7b1ea40710"
+  },
+  {
+   "path": "lab/gif-test/C-frames/C-08.png",
+   "size": 1877089,
+   "sha256": "53541e1b33860e631c34081d87c8547063adce23e1e1b0ffa8f42ba2ab847da0",
+   "git_sha1": "52dd4be8467e6fb4cd08af6c345cb6a24180cdc5"
+  },
+  {
+   "path": "lab/gif-test/C-frames/C-09.png",
+   "size": 1912582,
+   "sha256": "2d0c21c548f165f98214f7cbb392c2af5bf04d3f836ce72e617c344b446310d8",
+   "git_sha1": "aaed830d04631e1935833afc8005c7573fff3cba"
+  },
+  {
+   "path": "lab/gif-test/C-frames/C-10.png",
+   "size": 1911045,
+   "sha256": "e18f6fe202439b72f8f532cecaca158604707537a476bce94bd5770011d29681",
+   "git_sha1": "23fc32a37e974c858619307197a36e23df556431"
+  },
+  {
+   "path": "lab/gif-test/C-frames/codex-images.jsonl",
+   "size": 10520,
+   "sha256": "6878fef1234fdf40127dd194c686a4f2b6bc9d4526faf87e1ebd17744f22ab29",
+   "git_sha1": "1d319c3c434351c1eb716cf2231ce55468295b5f"
+  },
+  {
+   "path": "lab/gif-test/C-frames/comp/C-01.png",
+   "size": 1773866,
+   "sha256": "e30a3998abbaeecbdd41ab12f4b5a502f09adbf27452b4b8a208d7eed8daae0b",
+   "git_sha1": "07a18ede97c3b13fd63e0ed1575ea84d4407bd7a"
+  },
+  {
+   "path": "lab/gif-test/C-frames/comp/C-02.png",
+   "size": 1773504,
+   "sha256": "6653b1ebeaa888eaca54f3546f4f484a84845aabd1850d9ff556a2812d474d9a",
+   "git_sha1": "e2476673260c0f98548590c647078af9f24432c2"
+  },
+  {
+   "path": "lab/gif-test/C-frames/comp/C-03.png",
+   "size": 1765781,
+   "sha256": "716ac554583a4f22415089792f9161d0bb74eb3840afd39e8ee7ee79811ecce6",
+   "git_sha1": "92f1a182cfa8eed561e04179fc79de0f36f12080"
+  },
+  {
+   "path": "lab/gif-test/C-frames/comp/C-04.png",
+   "size": 1769435,
+   "sha256": "870aebcc5a984f104cc873516d9d0a0bd9e83a24b2f6448fb00aae61d03ef620",
+   "git_sha1": "565fce90d28b267486c36c89420769b1c9f3e163"
+  },
+  {
+   "path": "lab/gif-test/C-frames/comp/C-05.png",
+   "size": 1769509,
+   "sha256": "188fa1343d6d32419fbad810e8839a085bdb9acfa5f5fbe2d198359314a19e38",
+   "git_sha1": "b83db4c87630cc7090bc7df284a0e242a17ea538"
+  },
+  {
+   "path": "lab/gif-test/C-frames/comp/C-06.png",
+   "size": 1774155,
+   "sha256": "be6a67d18a55ea9c1d4ef808ccaa9c759c94246d13fae4ee46a828af0f9e157d",
+   "git_sha1": "9acae4050a03c3046aeba4d99f7c112d00ec7399"
+  },
+  {
+   "path": "lab/gif-test/C-frames/comp/C-07.png",
+   "size": 1771535,
+   "sha256": "cf6c48f504095a70290a1edd7e1e26e51197e13ccf3b5a901740644e9d76b847",
+   "git_sha1": "95c371a8802ef357055a4520a16f58a516f4724e"
+  },
+  {
+   "path": "lab/gif-test/C-frames/comp/C-08.png",
+   "size": 1766928,
+   "sha256": "c24236ba7caf4345554517b601110d3cb949804717690640a236bf7ac4a1dd28",
+   "git_sha1": "a7d1ff06bc9eb9f3a855c961f7fd7100f541ea3d"
+  },
+  {
+   "path": "lab/gif-test/C-frames/comp/C-09.png",
+   "size": 1768296,
+   "sha256": "5ca8d98a1a8691b861b48778484fe8e94396bb0a780770c58076384058e599e6",
+   "git_sha1": "41fb0ff2b0891a1251f97da1c7f581bb8f913bb4"
+  },
+  {
+   "path": "lab/gif-test/C-frames/comp/C-10.png",
+   "size": 1769283,
+   "sha256": "d90d3d239c8f4e0f16eaec9f7790b7f8343967d0a6cdbbb46edc13037210b7d1",
+   "git_sha1": "f2275e132419808959dd59a0cb2dfed9532888ab"
+  },
+  {
+   "path": "lab/gif-test/C-frames/comp/sheet.png",
+   "size": 2356303,
+   "sha256": "a84e3552915b6f3508d3d64de47238ef8a87ae5c8b051e76995e5525df746672",
+   "git_sha1": "9f2d7836201045fbbb8895ff97ee9d68392c7289"
+  },
+  {
+   "path": "lab/gif-test/C-frames/sheet.png",
+   "size": 2793203,
+   "sha256": "3d3494695d16769debe36bb625a54cc7cb1be19543642735584563a60b127262",
+   "git_sha1": "e59bd9b4f859edba585d350b2cec3224f9be2711"
+  },
+  {
+   "path": "lab/gif-test/C-gifmotion.mp4",
+   "size": 1626705,
+   "sha256": "f628130f7d6f8a227e8e1940c9c4137370490d977483d95b55e1e3ae191bf71b",
+   "git_sha1": "c0b9399d35c5aa48f12ca3e453362245861b75d1"
+  },
+  {
+   "path": "lab/gif-test/C-mask.png",
+   "size": 23810,
+   "sha256": "82302da0ec364d19727e11e877781fae415ccd2c7ec0c8753d9fc63225454e38",
+   "git_sha1": "11ed1f9ff957394cd72e17c808c47aeeaa1eb466"
+  },
+  {
+   "path": "lab/gif-test/C-refs/r01.png",
+   "size": 1922049,
+   "sha256": "cab435f81e8f1673fd4e5959b1b98754497bcc339311b126f35fbe05449d0f8c",
+   "git_sha1": "f320a90b99ef570823eb76bd5c9cfb8b120a9fee"
+  },
+  {
+   "path": "lab/gif-test/C-refs/r02.png",
+   "size": 1923674,
+   "sha256": "bdd64d7109f89b882c5b222ad31ea057451bdc45b23885439ee1738dc80a47b6",
+   "git_sha1": "867850f833c3c434646b6cffd69780d830ba26f5"
+  },
+  {
+   "path": "lab/gif-test/C-refs/r03.png",
+   "size": 1931015,
+   "sha256": "fe3775dcf2aa00aa142de9627ad9466e3a085abe149583411f22fed988d4b8db",
+   "git_sha1": "98afc356e8ff1beea82ca5f04a3b35d444baa924"
+  },
+  {
+   "path": "lab/gif-test/C-refs/r04.png",
+   "size": 1930439,
+   "sha256": "482f258c9c2cc554462b418b5e02a2963167ba0c717b8fefe0a29a56218d7d8d",
+   "git_sha1": "914981c71d021f3a2224a93be9bf9ea763ed6f65"
+  },
+  {
+   "path": "lab/gif-test/C-refs/r05.png",
+   "size": 1928547,
+   "sha256": "4b6e53ced08330b0dabdf9afae83cb197ae280cee30a1aae5868e482907c0061",
+   "git_sha1": "74dbcc5758b0b9a315fdce38510b36cf62648240"
+  },
+  {
+   "path": "lab/gif-test/C-refs/r06.png",
+   "size": 1929943,
+   "sha256": "9d1ed409aaf490c02e4b06115a0a2f20b7f45e441a71357685fbef09081788eb",
+   "git_sha1": "f3fef2bc3d8610eaf3fd0a17e221f13fa18e7a82"
+  },
+  {
+   "path": "lab/gif-test/C-refs/r07.png",
+   "size": 1931028,
+   "sha256": "4906736fb25c4acc80eb9d34391f2679fc57f92754d215277faede58ad35304c",
+   "git_sha1": "45420ddf471c335feea6bffac7c3dc9150ef2fd4"
+  },
+  {
+   "path": "lab/gif-test/C-refs/r08.png",
+   "size": 1931688,
+   "sha256": "3b3bf9dbb3697bc7f03641501f9f14acd489702099df502a3a0169485094d0fa",
+   "git_sha1": "414f43721ea22e41db28c708d8e1446dce563637"
+  },
+  {
+   "path": "lab/gif-test/C-refs/r09.png",
+   "size": 1922249,
+   "sha256": "9ca1d6446949fd7e6b5481fb243d95305982acfdaa719cd9bf6c602696a7aedc",
+   "git_sha1": "1892946a9621551c8abc5a0aecbd577c0edbfdd1"
+  },
+  {
+   "path": "lab/gif-test/C-refs/r10.png",
+   "size": 1916535,
+   "sha256": "ff1e498d9d4ce9ffd44b12034b5f81f7ac846729b6cd6864d0547a7a73e080ef",
+   "git_sha1": "9902f5ba32c6b5e27f1b7c6ba32ed884f8350c1b"
+  },
+  {
+   "path": "lab/gif-test/C-refs/r11.png",
+   "size": 1919596,
+   "sha256": "d1e84da7b01a5e15cb8e8ef5c424a593646bce1dcd4ad332cb54b6b00b58ca8b",
+   "git_sha1": "1352fecacad7316887601ea636b94904c09d4ab7"
+  },
+  {
+   "path": "lab/gif-test/C-refs/r12.png",
+   "size": 1934621,
+   "sha256": "e4603dc1d8b12b47c6281153bc47cedcb14306caae5bc57194328d3ffedb1c27",
+   "git_sha1": "0c6838af109e95a9fa6ea5ac18879abb50aaa5c3"
+  },
+  {
+   "path": "lab/gif-test/C-refs/r13.png",
+   "size": 1921723,
+   "sha256": "778ad0a734c2311ff4b51e362647e9dac1b4ab43bf63689cfdc28550538b6cbb",
+   "git_sha1": "0f75a0b82bbdc492a21a45f0360b56d275bd3cda"
+  },
+  {
+   "path": "lab/gif-test/C-refs/r14.png",
+   "size": 1924662,
+   "sha256": "b85fe4c9f60f29a67ab52dd63366efdd1c4fc234c1b29599e584844402234d3f",
+   "git_sha1": "0e74eb0949b61eadce67ca18dbda9b3cd2dc36d6"
+  },
+  {
+   "path": "lab/gif-test/C-refs/r15.png",
+   "size": 1924181,
+   "sha256": "2033b150ecd1262b080b946990d4642546684b4a58c2f435097c793144602abb",
+   "git_sha1": "398ef90b4955f363ec260f9f72d0294d9e2ad0e7"
+  },
+  {
+   "path": "lab/gif-test/C-refs/r16.png",
+   "size": 1930939,
+   "sha256": "1043190abe9601d021b8245c4ecc518f69061ad310882f5680e97b7a50c861d5",
+   "git_sha1": "3e9c00201637cec60ddb8e1b960dddf4ff9bf9ff"
+  },
+  {
+   "path": "lab/gif-test/C-refs/sheet.png",
+   "size": 4207190,
+   "sha256": "d185aa795e43843ddcaa3b0466e8cee3b18cca0c828bf31f2904eb83f96d228c",
+   "git_sha1": "ad31e8f70dca4b5b65587e3dd2cc620f788feba4"
+  },
+  {
+   "path": "lab/gif-test/K-12p1.png",
+   "size": 1876571,
+   "sha256": "9dee59d37723571b4ba490e2228e777c28bcee2269ac70939bf3fe738c9c81e0",
+   "git_sha1": "7ac0a88fa718658ec0eff7f1dd4435d8c7706a82"
+  },
+  {
+   "path": "lab/gif-test/K-12p5.png",
+   "size": 1888749,
+   "sha256": "5451c725b13446ab0545a47a547373f8b737a1bf452461250642b51d141b73f7",
+   "git_sha1": "f3dfd331b4939bca541d41419c7e235a989a5a33"
+  },
+  {
+   "path": "lab/gif-test/chk/A-ours.png",
+   "size": 714716,
+   "sha256": "4073b05b9c65312eb66e033974ff14f6b2d6dedfb23689ffa0e48e9fc99e8c5a",
+   "git_sha1": "a4ab6ea640a1563571f1cdb3e49ea1c62a61b5a5"
+  },
+  {
+   "path": "lab/gif-test/chk/B1-gif-whole.png",
+   "size": 663617,
+   "sha256": "13757f6d406cea978b7b1af1c8f82d7eaec82260bee0af89813a8857ef8ec295",
+   "git_sha1": "9c51ae27eaad7629a23b156c7041c8c351a6149b"
+  },
+  {
+   "path": "lab/gif-test/chk/B2-hand-composite.png",
+   "size": 692453,
+   "sha256": "bea0776c69b896c768ef0bed0bcac7ed1294dd7e68c62f2d1c20b1e721e32d7c",
+   "git_sha1": "e0cbce814eb677910b06d5c938faf52fec9cbd7a"
+  },
+  {
+   "path": "lab/gif-test/chk/C-down.png",
+   "size": 1214353,
+   "sha256": "6d24d7af0da979e3aa456925ba756a1c0e2ce8ed2d54af333eeb2eb813d97dc4",
+   "git_sha1": "470096ee55905b655582d82a7290c493fc0a3097"
+  },
+  {
+   "path": "lab/gif-test/chk/C-mask-crop.png",
+   "size": 19526,
+   "sha256": "a68b57efd4b5d5f6fa8d598f64dc8265546d16edf65c8f6fb69b887e1d62ff42",
+   "git_sha1": "6f512451e9aea63ac0c158d31ee1d98cff5afece"
+  },
+  {
+   "path": "lab/gif-test/chk/C-maskov.png",
+   "size": 592759,
+   "sha256": "51ea6ffb8c8d753138226413a155e05dae150b0e4e6bae7e014af1ef1f20de58",
+   "git_sha1": "de24514a27f4f961abf76314ce78b79d932e57ab"
+  },
+  {
+   "path": "lab/gif-test/chk/C-up.png",
+   "size": 608886,
+   "sha256": "54881c9a5bddb88fcefc1ea0576407ee0a37fae9d74552c47c16b037d7ea202d",
+   "git_sha1": "2738e8965dc4e35d262a30deb7ec5d4948b41abe"
+  },
+  {
+   "path": "lab/gif-test/chk/all.png",
+   "size": 2070984,
+   "sha256": "60cd2593464b2fc41e57a141015429348fa6d927859b4f093eef016257c38f05",
+   "git_sha1": "e6cb49297fa6e2fb492486bf647754d774110966"
+  },
+  {
+   "path": "lab/gif-test/chk/b2zoom.png",
+   "size": 776707,
+   "sha256": "3b1f83a270e148ec21c41d1109864dad2575bdc8dad7b726173e7ae95d3e931e",
+   "git_sha1": "bbc4b802e7566da2eb0672c852a51180180703c1"
+  },
+  {
+   "path": "lab/gif-test/chk/maskov.png",
+   "size": 247301,
+   "sha256": "b155e465af332ca569f60484b02235102529ba06bda1b11d5a83c255f8906501",
+   "git_sha1": "4770559de1e66404590404df71e19f8a95ff3a66"
+  },
+  {
+   "path": "lab/gif-test/compare-hand.png",
+   "size": 756987,
+   "sha256": "ea62421efa4360483d07aef24d12a2f1a4e344838df156f557eb6f975e0d9e5f",
+   "git_sha1": "09b23d721e08124aadad6cb0e96f88d0aa259950"
+  },
+  {
+   "path": "lab/gif-test/compare.mp4",
+   "size": 5540678,
+   "sha256": "af58ca5ea7dcdcc635ed98c43f03ccaa6e33ade0da6c8c89cd4600b04c83e415",
+   "git_sha1": "be90e102dc8254f1a8ffecfb9c101b7763fead8a"
+  },
+  {
+   "path": "lab/gif-test/compare2-hand.png",
+   "size": 2068687,
+   "sha256": "7b6a34da780d96f1ed3adf70d6d557cc64a94417dbdf8b6f312bc28fdc189ddd",
+   "git_sha1": "baf6948df4d564d51564537a569c6eaee5b1afe3"
+  },
+  {
+   "path": "lab/gif-test/compare2.mp4",
+   "size": 5531263,
+   "sha256": "755cdbc4f1bbfb8588cdd718397462bc809e0d10125b8cbb19dcde243f2de387",
+   "git_sha1": "65cfc36e13bb85da0e4ab644c44c067148f49801"
+  },
+  {
+   "path": "lab/gif-test/gif1/f01.png",
+   "size": 80438,
+   "sha256": "1340efdcf478d36a2a42952272181febf6ab749ed12004328e482090f477743c",
+   "git_sha1": "8d2de09b1c63fbc151add01d41001e6213ab66b9"
+  },
+  {
+   "path": "lab/gif-test/gif1/f02.png",
+   "size": 81303,
+   "sha256": "843f409b247f7d7d9de34d19a6f1d097fa1ddeca34f3abcb68ebedef1f9df229",
+   "git_sha1": "b16711bd61fb1150f9f04c843357c0febff85df0"
+  },
+  {
+   "path": "lab/gif-test/gif1/f03.png",
+   "size": 81489,
+   "sha256": "a9eed00043bd876154c58dfa9965e62d0c58fdb2790957d910dc365be2fe2a5e",
+   "git_sha1": "5e308e4db09ef9fd87bf147c48a244e3d63aab7c"
+  },
+  {
+   "path": "lab/gif-test/gif1/f04.png",
+   "size": 80701,
+   "sha256": "8e768781b71d0c37abffe26663a0fd9332e971dd92be134726fa10fae302fa17",
+   "git_sha1": "eb84c9d84a34a5185f6129661c6e947f7cb74efc"
+  },
+  {
+   "path": "lab/gif-test/gif1/f05.png",
+   "size": 81684,
+   "sha256": "3b2502b6c3be0aa936e8dcddcea6157a37cad212531430999f3cd088efdb090c",
+   "git_sha1": "51d241932267aded73a130bb18780fdd29ece47e"
+  },
+  {
+   "path": "lab/gif-test/gif1/f06.png",
+   "size": 82745,
+   "sha256": "548bb5d9f128dd2365dd5f4c79deb4e84d122c76ea6bf124ac45f1b33103f57b",
+   "git_sha1": "af1ae4b592797be27610bfd6785053c88da0e7a5"
+  },
+  {
+   "path": "lab/gif-test/gif1/f07.png",
+   "size": 82976,
+   "sha256": "42fb4d6306c8b0810dddd50f3e09d775d672176e0d6a4470d7d337e0711eec86",
+   "git_sha1": "8bbc2995d666b0eaf637987a07b0d18523de8378"
+  },
+  {
+   "path": "lab/gif-test/gif1/f08.png",
+   "size": 81921,
+   "sha256": "db99fc453c19a0475677aee4b4b5767a2f296ccf8c619c31e551169abe9a6b47",
+   "git_sha1": "e17437678eed50e3ab000784a2990e7256bf5f3f"
+  },
+  {
+   "path": "lab/gif-test/gif1/f09.png",
+   "size": 81641,
+   "sha256": "b339bf527b79baa8d2abe0a5a1c1dd1850933b52f2b915ce33fd1392b5d4c635",
+   "git_sha1": "b219c65293b15b31c173ae69fd61acd21febe389"
+  },
+  {
+   "path": "lab/gif-test/gif1/f10.png",
+   "size": 82302,
+   "sha256": "4ed32b1c4e086142f6d5508fc17db47f3b2f9cdd63445f08f5e951f896fd0b15",
+   "git_sha1": "3b1b3a23a502a5db8f15803789bf8ec45dc6255e"
+  },
+  {
+   "path": "lab/gif-test/gif1/f11.png",
+   "size": 82293,
+   "sha256": "abc650f2a7767ce09f841be96bf567863ed20338b24f672867ee0229e1a0e7e5",
+   "git_sha1": "9483603d4716957f565a193e0856fb941fee1967"
+  },
+  {
+   "path": "lab/gif-test/gif1/f12.png",
+   "size": 81732,
+   "sha256": "f3b4014f2322185b144189a08e5484bc6b88c1954d4098215d2231b2b0843ede",
+   "git_sha1": "fb98a3399e9634837e336b924517d7be819bbdf1"
+  },
+  {
+   "path": "lab/gif-test/gif1/f13.png",
+   "size": 81832,
+   "sha256": "c1d3a1fb1a2bb606b0f17fdbd6c0358b2580d818df11b4c7929948a773702e71",
+   "git_sha1": "3e747034d7196a27f00b0fae0ed7757430dd1e9a"
+  },
+  {
+   "path": "lab/gif-test/gif1/f14.png",
+   "size": 81723,
+   "sha256": "47db9a2020408ee80a88939f79442dc8773c3a5e8fd2c6918d3d6bf40bdf2c7a",
+   "git_sha1": "768d921a8d4bd33a629039aec255929f43cf33f6"
+  },
+  {
+   "path": "lab/gif-test/gif1/f15.png",
+   "size": 82521,
+   "sha256": "545d7ada611faa5f823f3c8e7a8b063997ec4212c55ce4d06cf796a24bd82e9d",
+   "git_sha1": "61e353bd382a086084dae2ff64cce8138404e242"
+  },
+  {
+   "path": "lab/gif-test/gif1/f16.png",
+   "size": 82288,
+   "sha256": "109f8ebf9389aae37df18d240f2c52ea136e6b413b8fdc48d1ce57357177a91a",
+   "git_sha1": "a529abcebe818404c2cd1342296f4890b3318648"
+  },
+  {
+   "path": "lab/gif-test/gif1/sheet.png",
+   "size": 1175877,
+   "sha256": "1eb2b5ba71fc605039b79fee5f1e11f3309101eadf18b24aea2d11a7b9a54aa7",
+   "git_sha1": "c07d1dc13b4c7d2a2d80fbfdc07198cb97696448"
+  },
+  {
+   "path": "lab/gif-test/gif1/try1.gif",
+   "size": 637660,
+   "sha256": "1ac00e9f9cc701cf20ea944d45e2a5202d0ec9b804da72850963940a8fe57012",
+   "git_sha1": "4c71d8974d02c02be74b2c6e947c47a78599283b"
+  },
+  {
+   "path": "lab/gif-test/gif1/x4/f01.png",
+   "size": 3545876,
+   "sha256": "ba80205360fb1e12e75e3f1caef85f6a66f6927b6a5cd7e83ffc81c0af1a7fc6",
+   "git_sha1": "bfb48d9e98c50f2c3dfefcf2415a9235ef19fea3"
+  },
+  {
+   "path": "lab/gif-test/gif1/x4/f02.png",
+   "size": 3561236,
+   "sha256": "9a0cde59273ab101b92570d0c5692b3d5bf5d06cfe37936079d1dbd95d656f87",
+   "git_sha1": "083a659227f4d739419933004050b357fee65def"
+  },
+  {
+   "path": "lab/gif-test/gif1/x4/f03.png",
+   "size": 3561660,
+   "sha256": "c6654ac861eeb9e0e9cb4b09462348566d944adc5701586c00c8cef4b514e18a",
+   "git_sha1": "d3c2672823ad0239947f380036dc75afb7e7b1d3"
+  },
+  {
+   "path": "lab/gif-test/gif1/x4/f04.png",
+   "size": 3559749,
+   "sha256": "daee02f54cd5080882f63db1a16211b44ce3c389bcf296326efa9f887e0a791a",
+   "git_sha1": "06f26620c6ac532a76b5b0defd02a55925f1caf9"
+  },
+  {
+   "path": "lab/gif-test/gif1/x4/f05.png",
+   "size": 3566594,
+   "sha256": "eb37e49fb6b0fc437a2b8331818f262b6f08f4c676e16ae8fcf8d4c5408e0907",
+   "git_sha1": "5f7732ae7dd325cc1b2593a0b5aae4cdaddf7d71"
+  },
+  {
+   "path": "lab/gif-test/gif1/x4/f06.png",
+   "size": 3568953,
+   "sha256": "415bcf9666f0cac987fdae21934bb7d9321533269bbc3344db657e213372d448",
+   "git_sha1": "0367327a8b76d1682c9aacefd5e4f658cb4b1444"
+  },
+  {
+   "path": "lab/gif-test/gif1/x4/f07.png",
+   "size": 3576923,
+   "sha256": "8b60e2506bc69a1bc44720078e5809f1544aabcb071cf812aa95252efc8d2b09",
+   "git_sha1": "ed29d27494c9fc5f9d2532d67fc5df9787abda59"
+  },
+  {
+   "path": "lab/gif-test/gif1/x4/f08.png",
+   "size": 3578516,
+   "sha256": "56b77672d6b2ebdde87716408f7caba7b5482d3314e07bc436a58cf0464beab9",
+   "git_sha1": "69894eabbd3f98290b99cac3a4269ed508e9a71e"
+  },
+  {
+   "path": "lab/gif-test/gif1/x4/f09.png",
+   "size": 3555501,
+   "sha256": "df4079f78d5f7c2b2e9d9374cafbdbb02a16fe5913cc764766c282d5f40385ff",
+   "git_sha1": "6d715ed3ac7027abd193ffb38af5036d6035e283"
+  },
+  {
+   "path": "lab/gif-test/gif1/x4/f10.png",
+   "size": 3563968,
+   "sha256": "986f7b00bf4f84e70a1b8b596df11fe2e0b75fd414d38516dd15905eaf823afc",
+   "git_sha1": "aef51f4677493bda2030324c7b59cab5f277a45f"
+  },
+  {
+   "path": "lab/gif-test/gif1/x4/f11.png",
+   "size": 3567967,
+   "sha256": "f271b04adf0fc0f795a645417e6c55aa364f1f8f1fea52b0b8923e4b21890529",
+   "git_sha1": "9d36f5de75b4c056aaf650442dd8b60fa0460004"
+  },
+  {
+   "path": "lab/gif-test/gif1/x4/f12.png",
+   "size": 3571815,
+   "sha256": "3f966f736606c1e6c27b66bb33d0bf79bbecfd3afa872d2decb423341499c78e",
+   "git_sha1": "272ffa7257a6bed88c5fde9f46f3751ab2b94a73"
+  },
+  {
+   "path": "lab/gif-test/gif1/x4/f13.png",
+   "size": 3570816,
+   "sha256": "db07156f98293b68ab4101f21c90b47b8b821920c11ec585fcfaedaa5667ec8a",
+   "git_sha1": "86d3546351022075259d0f4264a268215c919b72"
+  },
+  {
+   "path": "lab/gif-test/gif1/x4/f14.png",
+   "size": 3569320,
+   "sha256": "1621b08b76be825df80d2f8a31c18ad1acc96b9ca68313e626c4bc0c390c933f",
+   "git_sha1": "91fa53a415333abb1801c0e17f6bc72f0487b232"
+  },
+  {
+   "path": "lab/gif-test/gif1/x4/f15.png",
+   "size": 3571508,
+   "sha256": "09cd353e347a781c79a2297aa4afbc92a2aa5ff78bbf1a7a053f7ff80bea89ee",
+   "git_sha1": "1cc61f9c367fd857589efbc1360961cd48e2f0e0"
+  },
+  {
+   "path": "lab/gif-test/gif1/x4/f16.png",
+   "size": 3573722,
+   "sha256": "b0e465884a556c47a8c80ef99b193836a489c3002e1fdd21cca19695f46b201f",
+   "git_sha1": "4ba8d618fdccb95bcce31fe3b8e8c1e4f4516aa6"
+  },
+  {
+   "path": "lab/gif-test/gif1/x4/sheet.png",
+   "size": 56751566,
+   "sha256": "46494bc1208ab63e15160fe09415f76a7698b898017fd3060228ef9bd05e9f34",
+   "git_sha1": "19e0dd4d4e4d3691e6300079f03c02b1ba3f9b89"
+  },
+  {
+   "path": "lab/gif-test/gif2/f01.png",
+   "size": 127985,
+   "sha256": "e5859a076773d3d74fcbc5c95146baf2d6f3b05805c787632e91d00afb95dd00",
+   "git_sha1": "efb4035f8ca26c37f3e12d39194f4a6a032c0a5e"
+  },
+  {
+   "path": "lab/gif-test/gif2/f02.png",
+   "size": 127985,
+   "sha256": "e5859a076773d3d74fcbc5c95146baf2d6f3b05805c787632e91d00afb95dd00",
+   "git_sha1": "efb4035f8ca26c37f3e12d39194f4a6a032c0a5e"
+  },
+  {
+   "path": "lab/gif-test/gif2/f03.png",
+   "size": 127985,
+   "sha256": "e5859a076773d3d74fcbc5c95146baf2d6f3b05805c787632e91d00afb95dd00",
+   "git_sha1": "efb4035f8ca26c37f3e12d39194f4a6a032c0a5e"
+  },
+  {
+   "path": "lab/gif-test/gif2/f04.png",
+   "size": 127799,
+   "sha256": "5997c5ac38cae6326a589c821208a64b3a815195fc687c7f9080d527b2e9a22f",
+   "git_sha1": "fb000d30cf8a00fe8753da484110660b61189272"
+  },
+  {
+   "path": "lab/gif-test/gif2/f05.png",
+   "size": 127799,
+   "sha256": "5997c5ac38cae6326a589c821208a64b3a815195fc687c7f9080d527b2e9a22f",
+   "git_sha1": "fb000d30cf8a00fe8753da484110660b61189272"
+  },
+  {
+   "path": "lab/gif-test/gif2/f06.png",
+   "size": 127799,
+   "sha256": "5997c5ac38cae6326a589c821208a64b3a815195fc687c7f9080d527b2e9a22f",
+   "git_sha1": "fb000d30cf8a00fe8753da484110660b61189272"
+  },
+  {
+   "path": "lab/gif-test/gif2/f07.png",
+   "size": 129114,
+   "sha256": "cedfe129f65296bb6efa057d184c711e4f53cb58ff242091eccb8dc2d3b19995",
+   "git_sha1": "b46e36f01bd128fd800e62b6b7b68670d8fdec25"
+  },
+  {
+   "path": "lab/gif-test/gif2/f08.png",
+   "size": 129114,
+   "sha256": "cedfe129f65296bb6efa057d184c711e4f53cb58ff242091eccb8dc2d3b19995",
+   "git_sha1": "b46e36f01bd128fd800e62b6b7b68670d8fdec25"
+  },
+  {
+   "path": "lab/gif-test/gif2/f09.png",
+   "size": 129114,
+   "sha256": "cedfe129f65296bb6efa057d184c711e4f53cb58ff242091eccb8dc2d3b19995",
+   "git_sha1": "b46e36f01bd128fd800e62b6b7b68670d8fdec25"
+  },
+  {
+   "path": "lab/gif-test/gif2/f10.png",
+   "size": 127773,
+   "sha256": "eebc44d6b024cb7015958a87ad1d7af96f2b6e12b266bb3cd12aa36784352fe8",
+   "git_sha1": "9c00fb33d7a8a0610588fdec49e4048f47dc74c0"
+  },
+  {
+   "path": "lab/gif-test/gif2/f11.png",
+   "size": 127773,
+   "sha256": "eebc44d6b024cb7015958a87ad1d7af96f2b6e12b266bb3cd12aa36784352fe8",
+   "git_sha1": "9c00fb33d7a8a0610588fdec49e4048f47dc74c0"
+  },
+  {
+   "path": "lab/gif-test/gif2/f12.png",
+   "size": 127773,
+   "sha256": "eebc44d6b024cb7015958a87ad1d7af96f2b6e12b266bb3cd12aa36784352fe8",
+   "git_sha1": "9c00fb33d7a8a0610588fdec49e4048f47dc74c0"
+  },
+  {
+   "path": "lab/gif-test/gif2/f13.png",
+   "size": 128155,
+   "sha256": "095e6deed2d769bb0113cce595b2c5da3aa3d04b6789c4b99ff17c503f826635",
+   "git_sha1": "e2f13a44eec190b1a0371cd194bc24f82654098f"
+  },
+  {
+   "path": "lab/gif-test/gif2/f14.png",
+   "size": 128155,
+   "sha256": "095e6deed2d769bb0113cce595b2c5da3aa3d04b6789c4b99ff17c503f826635",
+   "git_sha1": "e2f13a44eec190b1a0371cd194bc24f82654098f"
+  },
+  {
+   "path": "lab/gif-test/gif2/f15.png",
+   "size": 128155,
+   "sha256": "095e6deed2d769bb0113cce595b2c5da3aa3d04b6789c4b99ff17c503f826635",
+   "git_sha1": "e2f13a44eec190b1a0371cd194bc24f82654098f"
+  },
+  {
+   "path": "lab/gif-test/gif2/f16.png",
+   "size": 128282,
+   "sha256": "5cdd868b606167801102a094d2a6097db4e0e029e7643a4c6b1953556df5764b",
+   "git_sha1": "9d17f87e2a0eac01706f09c5b03e8bcbc7c4d943"
+  },
+  {
+   "path": "lab/gif-test/gif2/f17.png",
+   "size": 128282,
+   "sha256": "5cdd868b606167801102a094d2a6097db4e0e029e7643a4c6b1953556df5764b",
+   "git_sha1": "9d17f87e2a0eac01706f09c5b03e8bcbc7c4d943"
+  },
+  {
+   "path": "lab/gif-test/gif2/f18.png",
+   "size": 128282,
+   "sha256": "5cdd868b606167801102a094d2a6097db4e0e029e7643a4c6b1953556df5764b",
+   "git_sha1": "9d17f87e2a0eac01706f09c5b03e8bcbc7c4d943"
+  },
+  {
+   "path": "lab/gif-test/gif2/f19.png",
+   "size": 128807,
+   "sha256": "48cb45749df1dc75dbae705f3d6a03e05125e860b978b0444f557044a8e5fc0d",
+   "git_sha1": "6d69cb98d8efe726adb4f03aef73a873f5f8106f"
+  },
+  {
+   "path": "lab/gif-test/gif2/f20.png",
+   "size": 128807,
+   "sha256": "48cb45749df1dc75dbae705f3d6a03e05125e860b978b0444f557044a8e5fc0d",
+   "git_sha1": "6d69cb98d8efe726adb4f03aef73a873f5f8106f"
+  },
+  {
+   "path": "lab/gif-test/gif2/f21.png",
+   "size": 128807,
+   "sha256": "48cb45749df1dc75dbae705f3d6a03e05125e860b978b0444f557044a8e5fc0d",
+   "git_sha1": "6d69cb98d8efe726adb4f03aef73a873f5f8106f"
+  },
+  {
+   "path": "lab/gif-test/gif2/f22.png",
+   "size": 127615,
+   "sha256": "e0718cd1e4a9053434c9e8977ab1959b770cc28554299d52db6425e0974a4b80",
+   "git_sha1": "9f64dba817fc2f9260ea97ef50d20c6a9643869b"
+  },
+  {
+   "path": "lab/gif-test/gif2/f23.png",
+   "size": 127615,
+   "sha256": "e0718cd1e4a9053434c9e8977ab1959b770cc28554299d52db6425e0974a4b80",
+   "git_sha1": "9f64dba817fc2f9260ea97ef50d20c6a9643869b"
+  },
+  {
+   "path": "lab/gif-test/gif2/f24.png",
+   "size": 127615,
+   "sha256": "e0718cd1e4a9053434c9e8977ab1959b770cc28554299d52db6425e0974a4b80",
+   "git_sha1": "9f64dba817fc2f9260ea97ef50d20c6a9643869b"
+  },
+  {
+   "path": "lab/gif-test/gif2/sheet.png",
+   "size": 612413,
+   "sha256": "15bf561346cfb585704c61562639d5fa568b18f1129968992a3ca09caa447d9e",
+   "git_sha1": "4283b35dadff249d0f40136e88d1287c66a55fb2"
+  },
+  {
+   "path": "lab/gif-test/gif2/try2.gif",
+   "size": 514321,
+   "sha256": "26a38aec63fa719b19d34a0bb19ccfb31d1b4b755488262c08b6f73c71d76941",
+   "git_sha1": "7e3364bf18a82546576eee603b1aceb2bdcfbb67"
+  },
+  {
+   "path": "lab/gif-test/gif3/f01.png",
+   "size": 82871,
+   "sha256": "d2a153511d4ef7f59e6aa8f23c80e7ed2d516777d3525bdc99b425dd5f9bda65",
+   "git_sha1": "f0ab7808d7dfb4cebd280f956df261de039f937d"
+  },
+  {
+   "path": "lab/gif-test/gif3/f02.png",
+   "size": 83792,
+   "sha256": "22c0479317c6bd7bf63a5d68d8e489abccc10cc667c813b56920d57dccb51699",
+   "git_sha1": "25159ac2ed13a6f84c0bf7dea7296f26a70de8d1"
+  },
+  {
+   "path": "lab/gif-test/gif3/f03.png",
+   "size": 81752,
+   "sha256": "a605b72826654032e90a19b0564081f1f429574666515c4f5dff804902625925",
+   "git_sha1": "113e5077d00ab51af0e3075d570b4666585a5106"
+  },
+  {
+   "path": "lab/gif-test/gif3/f04.png",
+   "size": 80950,
+   "sha256": "cadedcda9bc923c21d53a55b1a44261004660fa8cdc37774192847eab58a3268",
+   "git_sha1": "bf98d1c31fd62edc4d77a94f9a40889d76c205ef"
+  },
+  {
+   "path": "lab/gif-test/gif3/f05.png",
+   "size": 81646,
+   "sha256": "041f8e5372aecbbdb130b21953a3e93f1cec0f7b403de837ff7ab1cbd08c85bd",
+   "git_sha1": "69893536d38c16295515563ecb0d2132706cbcbf"
+  },
+  {
+   "path": "lab/gif-test/gif3/f06.png",
+   "size": 83310,
+   "sha256": "7e3cdf88280dc0a56fb7bbdfb5bc9f9aaccd9ba93b2cec628390c0773e9fb87f",
+   "git_sha1": "6d03090e61802991c5d91cdf531eed1832647ce8"
+  },
+  {
+   "path": "lab/gif-test/gif3/f07.png",
+   "size": 83981,
+   "sha256": "db9916bda77bcec83b7d2ff2687f0d2701569b75f111936b55252244db74bc5c",
+   "git_sha1": "0f732024b3c755ace004685311e10a51c6830f80"
+  },
+  {
+   "path": "lab/gif-test/gif3/f08.png",
+   "size": 82431,
+   "sha256": "d874e5f803eb0efb136026ebddc1f92240d8ee1e5faf397eb4d0304d1eaed374",
+   "git_sha1": "2d3fbf1c87ddbdab72d3646d19133312e23688be"
+  },
+  {
+   "path": "lab/gif-test/gif3/f09.png",
+   "size": 82548,
+   "sha256": "f02acdf8dfbbf108bfd5206b2aa0d03206f00f2bbe24228d1add205ea7ea6b35",
+   "git_sha1": "4aa75784f62539ddf7d50ea3a7e07c9379f552ec"
+  },
+  {
+   "path": "lab/gif-test/gif3/f10.png",
+   "size": 82497,
+   "sha256": "8259e73d1620aaa8f9412b2371234ca0d6df60a6984250bac7698f40ac408726",
+   "git_sha1": "4d196b067e6d87573e8137b393af4bc3a80dbbfd"
+  },
+  {
+   "path": "lab/gif-test/gif3/f11.png",
+   "size": 83255,
+   "sha256": "56b840445ba2a67753562e99e3b93b8b739025fecc0b3e086f26d3a9d92b0eba",
+   "git_sha1": "002f62523f57caf8a28da94c5b396d0459a399a5"
+  },
+  {
+   "path": "lab/gif-test/gif3/f12.png",
+   "size": 82923,
+   "sha256": "fc309c596a6339e96f9ca7053cc2a02121c2587fb228668cf1a7043a265f72dd",
+   "git_sha1": "1999b66518143798169465a94a0b66f59f1206ba"
+  },
+  {
+   "path": "lab/gif-test/gif3/f13.png",
+   "size": 82086,
+   "sha256": "c69f12fbb3075415238a970a71eee4dd065a532ced230468b48be583fc724a1c",
+   "git_sha1": "5d19de6e72b4bdd9e26a89887b38c7f053df2b4e"
+  },
+  {
+   "path": "lab/gif-test/gif3/f14.png",
+   "size": 81220,
+   "sha256": "03b9db9039208cc7deda3d8aa78fc9979b72b5c09e2b50d3b69bb933cbac3226",
+   "git_sha1": "44644dcf0f9452fdae25edce72e8edcde40e08d8"
+  },
+  {
+   "path": "lab/gif-test/gif3/f15.png",
+   "size": 81027,
+   "sha256": "8399861cada5afa6c6722bf2616df61a670b1f58deb82cd341e00fffbd37c049",
+   "git_sha1": "a75ec934edf5895fe24fabf09c995192876e7dab"
+  },
+  {
+   "path": "lab/gif-test/gif3/f16.png",
+   "size": 81775,
+   "sha256": "1fad21df50fab59970417dd14494a826e5d6f70aa1fd679237da795fcc424765",
+   "git_sha1": "8f02c75019a11caf7281866b1bf5598c031d72ea"
+  },
+  {
+   "path": "lab/gif-test/gif3/reg-sheet.png",
+   "size": 1594057,
+   "sha256": "3e71c93f8f17f9fa552cfc40ee0df419040d4edc9153a9cf3b0c8d57b58421fa",
+   "git_sha1": "e8be60a95d20ecc84ed33c822d5c436f8d7c5316"
+  },
+  {
+   "path": "lab/gif-test/gif3/reg/f01.png",
+   "size": 315945,
+   "sha256": "e0ad7e908568ff8cbb4fb08f87c77d88675dce0aebf1eba9652a86a3ab94a34f",
+   "git_sha1": "a51ee0ada8f6769ce5d97b998b6879b5d7b87afa"
+  },
+  {
+   "path": "lab/gif-test/gif3/reg/f02.png",
+   "size": 324428,
+   "sha256": "2c0e62bb25ac18a2142afeefb6011d65565d5e08694174d038df51484ca7f836",
+   "git_sha1": "536ecc96ac73f882f772f9486aa03855a88d9950"
+  },
+  {
+   "path": "lab/gif-test/gif3/reg/f03.png",
+   "size": 318745,
+   "sha256": "26633a54573cda0934ce6cd589d4b130e74fd54c1c0bda97c1d0fd9db95f31ea",
+   "git_sha1": "d0ca802f5192bbceffe20254d04b00641509fdff"
+  },
+  {
+   "path": "lab/gif-test/gif3/reg/f04.png",
+   "size": 310194,
+   "sha256": "bc803a6356dc5fa5f5b64c7d5d97caed4a782e22018c4e3b055031b2005fde6a",
+   "git_sha1": "8422aebc0cd9232f3690f1cd5470aedc6b0d2af1"
+  },
+  {
+   "path": "lab/gif-test/gif3/reg/f05.png",
+   "size": 311413,
+   "sha256": "c6cedfa0ef9efb6690fc77001ceb3f9d1d6c79c18c9005987f41d0d3b825fdb6",
+   "git_sha1": "6568569a6bd385e01b613450596380964ce9d52f"
+  },
+  {
+   "path": "lab/gif-test/gif3/reg/f06.png",
+   "size": 323513,
+   "sha256": "43f59c680028997ee0ff29144fc9607bc223b5b94d98c3ab28c8a2a1c067f4d7",
+   "git_sha1": "e6c1b8f1f5ee04ec8570b5494385016657d3cfc3"
+  },
+  {
+   "path": "lab/gif-test/gif3/reg/f07.png",
+   "size": 323075,
+   "sha256": "f70c84d543d8b2531245cbb7976c7eb64ee20cdd1af36ebdabc54beedd2eec42",
+   "git_sha1": "39f93392c56965eacb3ea5195a30d67e8ed7403d"
+  },
+  {
+   "path": "lab/gif-test/gif3/reg/f08.png",
+   "size": 311192,
+   "sha256": "ec13a5dbdde5258eec8edff435fd20719ab3529ab6b6b678aa90fd63d5008c71",
+   "git_sha1": "d1ff15735fc9db30e1165befe71bf5329cad21a2"
+  },
+  {
+   "path": "lab/gif-test/gif3/reg/f09.png",
+   "size": 322872,
+   "sha256": "9c10ed54be01305ba8ee3d9854f5642d7938c35254b11f9a61e85e10f1e4f30c",
+   "git_sha1": "942cd01e6afc89072e6abd61a146d0c769f76beb"
+  },
+  {
+   "path": "lab/gif-test/gif3/reg/f10.png",
+   "size": 319431,
+   "sha256": "7a2c8b3844ff7cccc81b6be9b71d7b412121a78e28a2d7bab0bc6bf42bfdd21e",
+   "git_sha1": "35d16260ed88e354c66b9425a0014d9666c0db40"
+  },
+  {
+   "path": "lab/gif-test/gif3/reg/f11.png",
+   "size": 318498,
+   "sha256": "1e9927581932534078878c5c94ed4524a96e3b457b5d23aff643c3888c3584ea",
+   "git_sha1": "a70af117fe4e45825b1e236dcb52e3668326c7e6"
+  },
+  {
+   "path": "lab/gif-test/gif3/reg/f12.png",
+   "size": 310344,
+   "sha256": "b807dd7f5f6b3f2debf3761991821bd84bc04662c9cf612b4df0a14e3847966c",
+   "git_sha1": "c346433aba230e7529a7816c51ec1500af43ccd1"
+  },
+  {
+   "path": "lab/gif-test/gif3/reg/f13.png",
+   "size": 316718,
+   "sha256": "aa3a290d710018126c735562e1229876c67a71fded3c9cf58b58186081238068",
+   "git_sha1": "d4c127e939d2ecdea9646914065db4fbbcc08617"
+  },
+  {
+   "path": "lab/gif-test/gif3/reg/f14.png",
+   "size": 319591,
+   "sha256": "dc906ddc4b21f37c4b00f63e6b9c9a01290dfc83ac5cadf52720c9663a421a72",
+   "git_sha1": "68d12711182e07b52b5d6acc5abe577a0d50bdb8"
+  },
+  {
+   "path": "lab/gif-test/gif3/reg/f15.png",
+   "size": 312336,
+   "sha256": "2d76a0c7523da47e8aa7ae96e4450c0ec433b40a01e36eee8af356e697b7598d",
+   "git_sha1": "d56cf2ea4ba0dc948979c2d4bd5c7b61d9730e39"
+  },
+  {
+   "path": "lab/gif-test/gif3/reg/f16.png",
+   "size": 310597,
+   "sha256": "b53487f58dd985580fc23330c4ab09ac80011dc0a23d2ead8fdc4df81e2ee297",
+   "git_sha1": "f19779b5e4af129a3774792a49bedf15679e8861"
+  },
+  {
+   "path": "lab/gif-test/gif3/sheet.png",
+   "size": 1215217,
+   "sha256": "94f9e444f7d05ec7b50792d1af175a7aaadf5683b4241eb3577f9ed1db83759a",
+   "git_sha1": "f211a5eb0d87e309055c6dfafd1f5c99afd2cb85"
+  },
+  {
+   "path": "lab/gif-test/gif3/try3.gif",
+   "size": 645065,
+   "sha256": "9ee7bd53d054de7196b0f3de6ee3cb7380d2198a7047b9d12069719aa9e39424",
+   "git_sha1": "66d1a69a10d9b47828bc3f6002255aa5e4e43a52"
+  },
+  {
+   "path": "lab/gif-test/gif3/x2/f01.png",
+   "size": 821284,
+   "sha256": "c5906367677db3cacc90ca9024f5fd69361c3acd9a0283f1440116bf708b9af0",
+   "git_sha1": "f148e2abd4b20b476f20cc15199a4dca18a8ccac"
+  },
+  {
+   "path": "lab/gif-test/gif3/x2/f02.png",
+   "size": 822928,
+   "sha256": "cba486d6a1b3de91bce573ff1a8da94907eb5c6df42920b7430f851306693998",
+   "git_sha1": "d8939b90c336767a62d6b693e80e61fed471e906"
+  },
+  {
+   "path": "lab/gif-test/gif3/x2/f03.png",
+   "size": 822031,
+   "sha256": "d81a8dd3737a81b2f81ef3da82ca2e2fcf4dd9e188d18ff64e724aacb4fe3da1",
+   "git_sha1": "b1f0bd5728a7ecbe1ae827e7557113e53c9b3a75"
+  },
+  {
+   "path": "lab/gif-test/gif3/x2/f04.png",
+   "size": 824728,
+   "sha256": "cd642596fae3a9bf86a3ebf44c8a870ffe08434696c8be75e620446b9a76b167",
+   "git_sha1": "74b6e569bd2bb4356a860607e6bad87a9c559740"
+  },
+  {
+   "path": "lab/gif-test/gif3/x2/f05.png",
+   "size": 819519,
+   "sha256": "ef8a97e895e80e86a5c5ce68ba4d03fb2e12bf7b2ad7d9fdfeaf1ca66328c023",
+   "git_sha1": "9860d871b33494f3534a0060c6d3f00c5dac03ee"
+  },
+  {
+   "path": "lab/gif-test/gif3/x2/f06.png",
+   "size": 826035,
+   "sha256": "967c9ca3ac916b4f8ad84aa42223fd7e5e147141228e25a2320dda775130fd5b",
+   "git_sha1": "53e8a67e5152e9da191d3857c550b96652d4175f"
+  },
+  {
+   "path": "lab/gif-test/gif3/x2/f07.png",
+   "size": 825046,
+   "sha256": "9b4f14c0d01439c7af2a2b0720695418b52847c1edf0c1f9faa6d2f2d9d1a9b3",
+   "git_sha1": "d22fa77e1c1bd7438a8a8a7bd5c08cfee34cab7d"
+  },
+  {
+   "path": "lab/gif-test/gif3/x2/f08.png",
+   "size": 825588,
+   "sha256": "f271be57f9675248b4ae241b1e6988d618ce6100016e4f581d376c70247b6492",
+   "git_sha1": "c6ce0d7ce4fdcbdf084f0c01ee098832efb53f9d"
+  },
+  {
+   "path": "lab/gif-test/gif3/x2/f09.png",
+   "size": 825123,
+   "sha256": "ca9bde445f975d23146b7210f05b311f4a9b02851080c0daecdf946dca4dde00",
+   "git_sha1": "4228fa1a6c7f323be9622403d5850cd64a18f3bf"
+  },
+  {
+   "path": "lab/gif-test/gif3/x2/f10.png",
+   "size": 829448,
+   "sha256": "0cdd0ee0bb01b205ed396252d5406ec09924bda03c51b26001ba0a1fa8be5318",
+   "git_sha1": "ac40ede3caa000991461449cf8c4d58892355e7c"
+  },
+  {
+   "path": "lab/gif-test/gif3/x2/f11.png",
+   "size": 828154,
+   "sha256": "ac13c1e0b35742ab9c859371dc35ee3d1bb6600013ecdd2a664eab8d2ea414b4",
+   "git_sha1": "f90fd845429344228c5c7d612033adff24c74724"
+  },
+  {
+   "path": "lab/gif-test/gif3/x2/f12.png",
+   "size": 825020,
+   "sha256": "d19277b2ef514dc0e3f21fcf5ecb5e043ef0d75f50aa43521603efd5bc287af8",
+   "git_sha1": "e27c0f082d00a6a0fc5e97d4ff8b26299f709cf2"
+  },
+  {
+   "path": "lab/gif-test/gif3/x2/f13.png",
+   "size": 820251,
+   "sha256": "487e0a6e3c0f9a0e51bf827eafa0290948ef5117e9622bb88f3800f81e201f21",
+   "git_sha1": "280076d7878430f21d2d8fff604e9a331d256af1"
+  },
+  {
+   "path": "lab/gif-test/gif3/x2/f14.png",
+   "size": 826259,
+   "sha256": "4e3c96b58b283f7abd45fb3b9f2bb8256de353728c7d235562c07ceca44f64a4",
+   "git_sha1": "72ee63fd8c5d68d3dc6333609e0fa1871fdf5d8b"
+  },
+  {
+   "path": "lab/gif-test/gif3/x2/f15.png",
+   "size": 823689,
+   "sha256": "0b073a94d6c9a4f79c4afe50a7c09fa5919c2a8874d4728a6f5af041d38bdae4",
+   "git_sha1": "cc95e3e9adcdb1598cb5b36ea117a8d1e3a1cac6"
+  },
+  {
+   "path": "lab/gif-test/gif3/x2/f16.png",
+   "size": 820289,
+   "sha256": "39bd0b4cbab7a9228cd28e21b46551e1e4fda6fd5dabbe0b192833b7b84b4950",
+   "git_sha1": "a15328ba332033da27669748cce853431b5b8599"
+  },
+  {
+   "path": "lab/gif-test/gif3/x2/reg-sheet.png",
+   "size": 10511591,
+   "sha256": "8dc49bbe7771b378417a1d27ca43fbb30c59e349d6969ceb258731bd5b87fffa",
+   "git_sha1": "bc501808797e64523278c0ba2d3e78f8a39d2d70"
+  },
+  {
+   "path": "lab/gif-test/gif3/x2/sheet.png",
+   "size": 13140484,
+   "sha256": "8cd7e2a9abe91942627573c1b390b53c4f3fc14df4d7d84be4e12f29a339a9b2",
+   "git_sha1": "6ab8c9f3aed45e167aaf711bb691c8f7dbc9101c"
+  },
+  {
+   "path": "lab/gif-test/hand-crop-input.png",
+   "size": 383677,
+   "sha256": "5ad4a05be63e5376a37eda73ede9d6cfbbbaf087a3cde23e11f34278fcf1bfbc",
+   "git_sha1": "429f365436f20da74c1778fbd14487ffdbca3091"
+  },
+  {
+   "path": "lab/gif-test/src/K-12p1.png",
+   "size": 1876571,
+   "sha256": "9dee59d37723571b4ba490e2228e777c28bcee2269ac70939bf3fe738c9c81e0",
+   "git_sha1": "7ac0a88fa718658ec0eff7f1dd4435d8c7706a82"
+  },
+  {
+   "path": "lab/gif-test/src/K-12p5.png",
+   "size": 1888749,
+   "sha256": "5451c725b13446ab0545a47a547373f8b737a1bf452461250642b51d141b73f7",
+   "git_sha1": "f3dfd331b4939bca541d41419c7e235a989a5a33"
+  },
+  {
+   "path": "lab/gif-test/src/align.py",
+   "size": 1801,
+   "sha256": "dffb4c8a18833d5ed587207805197828a9203290b3892d9ed8e80f5a0f24193a",
+   "git_sha1": "90bdbf93a0868c6788959352b6e2da5c4f23fc6d"
+  },
+  {
+   "path": "lab/gif-test/src/c_check.py",
+   "size": 804,
+   "sha256": "8bc0f322dfa6c2c59cd1533880048952d5edcbff78423be76a80f653fa2c699d",
+   "git_sha1": "31ece7ac9274de016e7680812cb7c80cd9161815"
+  },
+  {
+   "path": "lab/gif-test/src/c_comp.py",
+   "size": 2975,
+   "sha256": "733e5e44f831ed70d846947b25b7044223d3906278441f5f424187fdb3477ea4",
+   "git_sha1": "b588c620229228c3a2c1b31b0c5f801ee16c7154"
+  },
+  {
+   "path": "lab/gif-test/src/c_refs.py",
+   "size": 1045,
+   "sha256": "164d22b345f49e1624268c9a6458d026ae640b3e81a190edff82d6146059471b",
+   "git_sha1": "1d7361085639bac6dad9cf8db01c7bc84cea49ef"
+  },
+  {
+   "path": "lab/gif-test/src/compare.py",
+   "size": 1887,
+   "sha256": "31499ee71bd852d4c9e2cb00e4086b4ceec24c08d68f43ee8639c3656b4fd4d6",
+   "git_sha1": "7becfabda056ab96dd1973cbb2f90b786217f8f0"
+  },
+  {
+   "path": "lab/gif-test/src/compare2.py",
+   "size": 1970,
+   "sha256": "0fd41774b7fb7e602dea0434f07324112bbbb8803f0935c2e1116a641d28aa0a",
+   "git_sha1": "b1dcc66fa021937a243ac67f99551d45bc088d8c"
+  },
+  {
+   "path": "lab/gif-test/src/register3.py",
+   "size": 1233,
+   "sha256": "4844a4ea702c31634775c6cdb1c3859e098f4c30dda094f0666e78079cca34fa",
+   "git_sha1": "9d8ce9bda6a7f58b71e36134fb04bcf61c2562a7"
+  },
+  {
+   "path": "lab/gif-test/src/render_a.py",
+   "size": 1809,
+   "sha256": "38825b578fb326e1d75e67e6d364ed6da6774dad4f1594820e352fc5e7ac4645",
+   "git_sha1": "5f8d1f58ceaebf73c360416adb3fac166fa2725e"
+  },
+  {
+   "path": "lab/gif-test/src/render_b.py",
+   "size": 3984,
+   "sha256": "e58a583e9e85f8d133e9f35818f4fdbbf9a367664bcdb707fef4a9b23b474ab6",
+   "git_sha1": "e6f7ceffc38671975c9475c72623e890d42c9813"
+  },
+  {
+   "path": "lab/gif-test/src/render_c.py",
+   "size": 1081,
+   "sha256": "7eb060a2fc5f844154cac4a5c1512ae510d1e58dfbe99f99231ed4de8e56be47",
+   "git_sha1": "b67dd779fe592b0fde34918c99644d3177beecb1"
+  }
+ ]
+}

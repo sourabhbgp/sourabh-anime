@@ -23,7 +23,8 @@ from huggingface_hub import HfApi, hf_hub_download
 REPO = "sourabhbgp1994/sourabh-anime-media"
 ROOT = Path(subprocess.run(["git", "rev-parse", "--show-toplevel"], capture_output=True, text=True,
                            cwd=Path(__file__).parent, check=True).stdout.strip())
-SKIP = ("__pycache__", ".DS_Store", "node_modules")
+SKIP = ("__pycache__", ".DS_Store", "node_modules")  # cache files: never pushed, deleted by free
+LOCAL = (".venv", "venv")  # Python installs: never pushed, never deleted
 api = HfApi()
 
 
@@ -35,7 +36,7 @@ def rel(folder):
 def untracked(folder):
     out = subprocess.run(["git", "ls-files", "--others", "-z", "--", folder], capture_output=True, cwd=ROOT,
                          check=True).stdout.decode().split("\0")
-    files = [f for f in out if f]
+    files = [f for f in out if f and not os.path.islink(ROOT / f) and not any(s in f.split("/") for s in LOCAL)]  # symlinks stay local (they point at pushed files)
     keep = [f for f in files if not any(s in f.split("/") for s in SKIP) and f != f"{folder}/MEDIA.json"]
     return keep, [f for f in files if f not in keep and f != f"{folder}/MEDIA.json"]
 
