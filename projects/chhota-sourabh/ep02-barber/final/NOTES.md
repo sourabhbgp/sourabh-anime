@@ -94,3 +94,34 @@ inliers). Changes stay inside the face box (diff checked), no seams at full size
 pickup): "the boy watches the brush with curiosity and anticipation, seeming eager for the barber to use it to dust off
 the itchy hair clippings." The hope reads in context; alone the face is closer to uneasy (the first hair-only edit read
 "slightly worried"; one hope edit moved it a little).
+
+# v4 (2026-11-28): much more cut hair on his face (`../MORE-HAIR-BRIEF.md`)
+
+**Output:** `out/final-v4-nomusic.mp4` (1080x1920, 30 fps, 19.23 s, -21.7 LUFS, peak -1.2 dBFS), sheet
+`out/final-v4-sheet.jpg`. Same shots, same timing as v3 (`music_in` 330); only the hair-landing ticks in the opening
+moved with the new landings (snips, puff, pickup, strokes, set-down unchanged). Checks: `CHECK.md` (v4 section).
+Rebuild (from `ep02-barber/`): `final/v4/regfaces4.py` (uv + opencv + scipy) -> `HAIR=v4 betrayal-test/build2.py`
+(.venv-parler) -> `HAIR=v4 final/open/build_open.py` (uv) -> `HAIR=v4 final/build.py` -> `final/mix.py` -> ffmpeg (same
+command, `out/final-v4-nomusic.mp4`). Without `HAIR=v4` every script still builds v3.
+
+**Master:** `v4/draw/M-dense-c.png` (= `open/draw/N-dense.png`), an in-place edit of the opening's N-full face: about
+2.5x the hair (14,789 hair px on the opening plate vs 6,126), as clusters with bare skin between: big clump on the
+picture-left cheek, a new clump of the same size on the picture-right cheek, forehead cluster under the fringe plus a
+small one on the left, bunches on both sides of the nose, chin cluster (chin only), strands across the picture-right
+brow and in its upper lashes, loose strays; nothing on the upper lip. First two tries (whole face furry, beard on the
+jaw) and a third (goatee spot) deleted. 15 Codex images in all, quota still 25%.
+
+**Every face from the brush insert on** (03W wide, 03 close, FA, FA-happy, FA-sad, FB-happy, FB-stun, FC-down, FD-up,
+08r1, 08r2): in-place edits of the current hair crops with the master as image 2 (`v4/jobs-faces.json`), then pasted
+hair only: registered to the current crop (0.34-0.56 px), the edit's pixels taken only where they are darker than
+the current face, inside the face ellipse, never on the current head hair (large dark areas protected), skin tone
+matched. So eyes, mouths, blush, tears and the fringe stay the current pixels. A whole-ellipse paste (v1-v3 method)
+changed FA's head-hair outline and left a ghost; dropped. Betrayal face mattes also take the added-hair alpha (thin
+strands the diff matte would open away).
+
+**Opening:** the build-up ends at the dense map (69 cells, 4 snips kept). Each clump grows over the snips (cells
+nearest a clump's centre land first): snip 1 forehead + left cheek start (2,848 px), snip 2 most clumps (8,484),
+snip 3 the eye/nose bunch before the squint (10,968), snip 4 a big wave on both cheeks, chin, left nose (14,789).
+Locks fall in a cascade (up to 10 frames after a snip). Cape: 34 locks land and stay (was 11). Hair is on skin only:
+pieces of the master's eye whites sat over the moving irises in the glance, so the lash strands are not in the
+opening (they are in every later face).

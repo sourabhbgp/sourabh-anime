@@ -5,6 +5,7 @@ barber cuts on) dissolving in, then S1-03r1 close from the brush -> betrayal tes
 they are -> ending (S1-08r1, S1-08r2). Ending faces in final/frames/ carry the test's clustered hair map.
 Run with .venv-parler python. Writes final/render/f%04d.png and final/timing.json."""
 import json
+import os
 import shutil
 from pathlib import Path
 import numpy as np
@@ -15,6 +16,11 @@ F = HERE / "frames"
 BOARD = HERE / "../board/frames"
 TEST = HERE / "../betrayal-test/v2"
 FPS, OW, OH = 30, 1080, 1920
+# v4 (MORE-HAIR-BRIEF, HAIR=v4): denser face hair everywhere: opening open/frames4 (build_open.py), faces in v4/frames
+# (v4/regfaces4.py), betrayal v2/frames4 (build2.py). Same shots, same timing.
+V4 = os.environ.get("HAIR") == "v4"
+if V4:
+    F = HERE / "v4/frames"
 
 
 def ease(t):
@@ -35,7 +41,7 @@ def cam(img, cx, cy, z):
 
 
 # shot list: (id, source image, frames, camera from (cx, cy, z), camera to[, dissolve-in frames])
-OT = json.load(open(HERE / "open/timing-open.json"))   # the opening is pre-rendered with its own push (1.10 -> 1.30)
+OT = json.load(open(HERE / ("open/timing-open4.json" if V4 else "open/timing-open.json")))   # the opening is pre-rendered with its own push (1.10 -> 1.30)
 SHOTS = [("open", None, OT["frames"], None, None)]
 SHOTS.append(("02", BOARD / "S1-02.png", 24, (400, 1000, 1.06), (400, 990, 1.16)))
 # v3 (Sourabh 2026-11-28, ref-reel 5.5-7.4 s): a held look at the brush from the counter before the pickup.
@@ -58,7 +64,7 @@ for sid, src, n, c0, c1, *dx in SHOTS:
     dx = dx[0] if dx else 0
     tl.append(dict(id=sid, start_frame=f, end_frame=f + n, start=round(f / FPS, 3), end=round((f + n) / FPS, 3)))
     if sid in ("open", "betrayal"):
-        src_dir = HERE / "open/frames" if sid == "open" else TEST / "frames"
+        src_dir = (HERE / ("open/frames4" if V4 else "open/frames")) if sid == "open" else TEST / ("frames4" if V4 else "frames")
         for i in range(n):
             shutil.copy(src_dir / f"f{i:04d}.png", out / f"f{f + i:04d}.png")
         f += n

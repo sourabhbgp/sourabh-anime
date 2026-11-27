@@ -42,3 +42,18 @@ may be the frames picked for the sheet).
 - The falling hair is code-drawn locks (2 to 4 near-parallel hairs); they read as hair at phone size, and at full
   size they are a little bolder than the drawn clippings they turn into.
 - Watched as frames and sheets, with sound checked by cue times and loudness, not by ear.
+
+# v4 checks (MORE-HAIR-BRIEF), 2026-11-28 (builder self-check + Codex blind; the continuity gate has not run on v4)
+
+| Question | Result |
+|---|---|
+| Master face, blind (Codex, `v4/look/master-360.png` at 360 px): "How much cut hair... a little, some, or a lot? Cut hair?" | "A lot of cut hair is on his face. It looks like haircut clippings, though some clumps resemble facial hair." (`v4/look/blind-master.txt`) |
+| Sheet, blind (`out/final-v4-sheet.jpg`, same question + what happens) | "A lot. It reads as cut hair, though the dense cheek patches sometimes look like dirt or whiskers." Story: "the boy hopes the barber's brush will clean his face, but the barber brushes his own arm and keeps cutting"; "uncomfortable to hopeful, then shocked and disappointed." (`v4/look/blind-sheet.txt`) |
+| Expressions unchanged | Hair-only paste: outside the edit's darker strokes every pixel is the v3 face. Checked old/new side by side at full size for all 11 faces: eyes, mouths, blush, tears, fringe the same |
+| Upper lip | Clean in the master and all 11 faces; opening hair mask blocks the lip box. The opening's lip strand is still blown off by the puff |
+| Plate fixed | Opening max diff outside mattes 0.021/255; betrayal 0.55/765 (as v2) |
+| Seams | None at full size (08r2 checked at 1:1, others at about 1.5x) |
+
+**Weak / open:** the blind checks name "facial hair / whiskers / dirt" for some dense cheek patches (the clumps are
+dark and packed); a lighter clump edge would read more like loose clippings. In the wide shots (03W, pickup,
+set-down) the face is small, so the hair reads as dark patches. The opening has no strands in the lashes (see NOTES).
