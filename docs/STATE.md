@@ -1,6 +1,11 @@
 **NOW: Chhota Sourabh ep 01 "Ghar Ka Naya Boss" POSTED as a TRIAL reel 2026-11-27 2:11 PM IST
-(https://www.instagram.com/reel/DgPRg6eNMK4/). NEXT: read it at ~24 h (reel-analytics), graduate or not; then ep 02
-(his story; try the API trial route from the insta-upload skill). Learnings: `projects/chhota-sourabh/ep01-boss/LEARNINGS.md`.**
+(https://www.instagram.com/reel/DgPRg6eNMK4/). 4 h read: 9.7K views, skip 18.9 %, completion 65 % (best ever, provisional:
+views/reach 1.66), shares 0.5/1k (very low). NEXT: re-read at ~24 h (reel-analytics): graduate if skip < ~30 % and
+completion > ~45 %. Sourabh starts a NEW project next session. Ep 02 later (his story; try the API trial route from the
+insta-upload skill). Learnings: `projects/chhota-sourabh/ep01-boss/LEARNINGS.md`.
+Storage (2026-11-27): all old projects and lab folders are on HF (MEDIA.json each; `media.py pull <folder>` restores),
+Mac 68 GB free, repo 6.5 GB. Later, his call: the 3 old worktrees (~3 GB: code-anim, studio, reel09) and HF at ~78 GB
+of a likely ~100 GB free limit (prune old drafts on HF or upgrade).**
 
 ## 2026-11-27: ep 01 look and audio approved
 

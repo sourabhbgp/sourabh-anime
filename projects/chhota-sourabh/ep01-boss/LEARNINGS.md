@@ -31,3 +31,8 @@ Posted 2026-11-27 2:11 PM IST as a TRIAL reel from Edits: https://www.instagram.
   of resumable upload (see insta-upload skill: try `video_url` + JSON body on ep 02).
 - Edits MCP can build the project and swap media but cannot fill the share sheet; he pastes the caption and picks the cover.
 - Studio did not record his approvals all session (logged in studio/FEEDBACK.md); chat approvals were used.
+
+## Numbers
+- 4 h (provisional, views/reach 1.66): 9,693 views, skip 18.9 %, avg watch 29.8 s (65 %), likes 62/1k, shares 0.5/1k,
+  3 comments (laughing and heart emojis). Hook and completion beat every past reel; shares near zero: watched and liked,
+  not sent. Ep 02 needs a moment people forward ("this is our house").
