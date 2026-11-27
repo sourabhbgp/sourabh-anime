@@ -1,0 +1,119 @@
+uid=45_0 RootWebArea "Channel customization - YouTube Studio" url="https://studio.youtube.com/channel/UC6JqCn5_hmCc8SjBTrWXadA/editing/profile"
+  uid=45_1 generic atomic live="polite" relevant="additions text"
+  uid=45_2 generic live="polite" relevant="additions text"
+    uid=45_3 "Channel customization"
+  uid=45_4 banner
+    uid=45_5 button "Collapse menu"
+    uid=45_6 link "YouTube Studio dashboard" description="YouTube Studio dashboard" url="https://studio.youtube.com/channel/UC6JqCn5_hmCc8SjBTrWXadA"
+      uid=45_7 image "YouTube Studio dashboard" url="https://www.gstatic.com/youtube/img/creator/yt_studio_logo_v2.svg"
+    uid=45_8 generic
+      uid=45_9 button "Skip navigation"
+    uid=45_10 generic
+      uid=45_11 form
+        uid=45_12 textbox "Search across your channel"
+    uid=45_13 button "Help"
+    uid=45_14 button "Notifications"
+    uid=45_15 button "Ask Studio"
+    uid=45_16 generic
+      uid=45_17 button "Create"
+    uid=45_18 button "Account" haspopup="menu"
+  uid=45_19 navigation
+    uid=45_20 generic
+    uid=45_21 image "Sourabh" url="https://yt3.ggpht.com/6MUlpxRdyp20rReMrRFVcDs24xHHjtBGXZUKhAzXJmdWBLnna2Lur1bRDRghCTxFIrd7UHTqFQ=s176-c-k-c0x00ffffff-no-rj"
+    uid=45_22 "Your channel"
+    uid=45_23 "Sourabh"
+    uid=45_24 menu orientation="vertical"
+      uid=45_25 menuitem "Dashboard"
+        uid=45_26 generic
+      uid=45_27 menuitem "Content"
+        uid=45_28 generic
+      uid=45_29 menuitem "Analytics"
+        uid=45_30 generic
+      uid=45_31 menuitem "Community"
+        uid=45_32 generic
+      uid=45_33 menuitem "Languages"
+        uid=45_34 generic
+      uid=45_35 menuitem "Content detection"
+        uid=45_36 generic
+      uid=45_37 menuitem "Earn"
+        uid=45_38 generic
+      uid=45_39 menuitem "Customization"
+        uid=45_40 generic
+      uid=45_41 menuitem "Audio library"
+        uid=45_42 generic
+    uid=45_43 button "Settings"
+    uid=45_44 generic
+      uid=45_45 button "Send feedback"
+  uid=45_46 main
+    uid=45_47 heading "Channel customization" level="1"
+    uid=45_48 tablist orientation="horizontal"
+      uid=45_49 tab "Profile " selectable selected
+      uid=45_50 tab "Home tab " selectable
+    uid=45_51 generic
+      uid=45_52 button "View channel"
+    uid=45_53 generic
+      uid=45_54 button "Cancel"
+    uid=45_55 generic
+      uid=45_56 button "Publish"
+    uid=45_57 "Banner image"
+    uid=45_58 "This image will appear across the top of your channel"
+    uid=45_59 "For the best results on all devices, use an image that’s at least 2048 x 1152 pixels and 6MB or less."
+    uid=45_60 generic
+      uid=45_61 button "Change"
+    uid=45_62 generic
+      uid=45_63 button "Remove"
+    uid=45_64 "Picture"
+    uid=45_65 "Your profile picture will appear where your channel is presented on YouTube, like next to your videos and comments"
+    uid=45_66 image "Profile picture" url="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABDgAAAQ4CAYAAADsEGyPAAAQAElEQVR4AexdB2BmRbX+zty/pCfb2GUXWHovUsTyQCmK5QE+KzbQ57M31KdgQ1BUUKz4bIiiIlas2LtgBxREeq+7bM+m/e3eed8397/Jn2yym2Sz2eySmzlzypw2Z26yeybZrDv60H39YXt1+Mc9+tH+hBOe5487/gX+2ONeNAjHHCv6heRTOObY5... <truncated>"
+    uid=45_67 "Use a PNG or static GIF that's at least 98 x 98 pixels and 4 MB or less, and follows YouTube Community Guidelines"
+    uid=45_68 generic
+      uid=45_69 button "Change" focusable focused
+    uid=45_70 generic
+      uid=45_71 button "Remove"
+    uid=45_72 heading "Name" level="2"
+    uid=45_73 "Choose a channel name that represents you and your content. Changes made to your name and picture are visible only on YouTube and not other Google services. You can change your name twice in 14 days."
+    uid=45_74 textbox "Enter channel name" value="Sourabh"
+    uid=45_75 heading "Handle" level="2"
+    uid=45_76 "Your handle is a unique @name that helps people find your channel, different from your channel name. You can change your handle twice within a 14-day period. We hold your previous handle for 14 days in case you’d like to switch back."
+    uid=45_77 "@"
+    uid=45_78 textbox "Set your handle" value="thesourabhanime"
+    uid=45_79 "https://www.youtube.com/@thesourabhanime"
+    uid=45_80 heading "Description" level="2"
+    uid=45_81 textbox "Tell viewers about your channel. Your description will appear in the About section of your channel and search results, among other places." multiline value="Who is Sourabh?
+Subscribe to find out.
+
+Also on Instagram: @sourabh.anime
+"
+      uid=45_82 "Who is Sourabh?
+Subscribe to find out.
+
+Also on Instagram: @sourabh.anime
+"
+    uid=45_83 generic
+      uid=45_84 button "Add language"
+    uid=45_85 heading "Channel URL" level="2"
+    uid=45_86 "This is the standard web address for your channel. It includes your unique channel ID, which is the numbers and letters at the end of the URL. "
+    uid=45_87 generic "Your channel can have more than one URL that directs your audience to your channel homepage. These URLs can look different from one another, but each URL can point your audience to the same place - your channel. Handle URLs, custom URLs, and legacy username URLs are all forms of personalized URLs. You can view all URLs associated with your channel at youtube.com/handle." description="Your channel can have more than one URL that directs your audience to your channel homepage. These URLs can look different from one another, but each URL can point your audience to the same place - your channel. Handle URLs, custom URLs, and legacy username URLs are all forms of personalized URLs. You can view all URLs associated with your channel at youtube.com/handle. Please press L to learn more."
+    uid=45_88 textbox readonly value="https://www.youtube.com/channel/UC6JqCn5_hmCc8SjBTrWXadA"
+    uid=45_89 button "Copy"
+    uid=45_90 heading "Links" level="2"
+    uid=45_91 "Share external links with your viewers. They'll be visible on your channel profile and about page."
+    uid=45_92 generic
+      uid=45_93 "Link title (required)"
+      uid=45_94 textbox "Enter a title" value="Instagram"
+      uid=45_95 "URL (required)"
+      uid=45_96 textbox "Enter a URL" value="https://www.instagram.com/sourabh.anime/"
+      uid=45_97 button "Remove"
+    uid=45_98 generic
+      uid=45_99 button "Add link"
+    uid=45_100 heading "Contact info" level="2"
+    uid=45_101 "Let people know how to contact you with business inquiries. The email address you enter may appear in the About section of your channel and be visible to viewers."
+    uid=45_102 "Email"
+    uid=45_103 textbox "Email address"
+    uid=45_104 "Video watermark"
+    uid=45_105 "The watermark will appear on your videos in the right-hand corner of the video player"
+    uid=45_106 "An image that’s 150 x 150 pixels is recommended. Use a PNG, GIF (no animations), BMP, or JPEG file that’s 1MB or less."
+    uid=45_107 generic
+      uid=45_108 button "Upload"
+  uid=45_109 generic
+    uid=45_110 generic live="polite" relevant="additions text"
