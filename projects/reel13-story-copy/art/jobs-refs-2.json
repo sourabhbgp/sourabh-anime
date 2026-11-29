@@ -1,0 +1,105 @@
+{
+ "board": "projects/reel13-story-copy/board",
+ "jobs": [
+  {
+   "id": "S0-boy-wet",
+   "prompt": "Model sheet on a 16:9 canvas of EXACTLY the boy in the attached sheet (same face, same hair, same build, same uniform), now soaked from walking home in heavy monsoon rain, evening: (1) front full body, (2) three-quarter full body turned toward picture right, (3) back full body, (4) large head-and-shoulders close-up looking up a little, tired, eyes heavy. Hair wet and flattened, the side parting broken into wet strands on his forehead, drops at the hair tips and chin. White shirt soaked, clinging and see-through grey at the shoulders, darker patches; navy shorts soaked darker; socks wet and sagging; shoes wet. The old navy backpack dark with rain. Shoulders hanging. Same anime style as the attached sheet: clean thin ink outlines, flat cel colour with one soft shadow tone. No text, no labels, no watermark. Plain light grey sheet background.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S0-boy.png"
+   ],
+   "aspect": "16:9",
+   "out": "projects/reel13-story-copy/board/frames/S0-boy-wet.png",
+   "note": "The boy, soaked, home in the evening"
+  },
+  {
+   "id": "S0-maa-dawn",
+   "prompt": "Model sheet on a 16:9 canvas of EXACTLY the mother in the attached sheet (same face, same age, same cloudy grey-white eyes, same burn mark on the inside of her RIGHT wrist, same bangles), before dawn: (1) front full body, (2) three-quarter full body turned toward picture left, (3) back full body showing a loose single plait down her back, (4) large face close-up with her eyes CLOSED, head tilted a little, listening. Hair in a loose plait, a few strands free around her face. An older faded mauve cotton house saree with a plain border, pallu tucked at the waist, the same maroon blouse colour family. Barefoot. Calm, concentrated. Same anime style as the attached sheet: clean thin ink outlines, flat cel colour with one soft shadow tone. No text, no labels, no watermark. Plain light grey sheet background.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S0-maa.png"
+   ],
+   "aspect": "16:9",
+   "out": "projects/reel13-story-copy/board/frames/S0-maa-dawn.png",
+   "note": "Maa before dawn: loose plait, older saree"
+  },
+  {
+   "id": "S0-kitchen-tools",
+   "prompt": "Prop sheet on a 16:9 canvas, one image, neat grid of 6 cells on a plain light grey background, same anime prop style as the attached sheet: (1) a small two-burner stainless steel Indian gas stove, the black round knob bare; (2) close-up of the same black knob with a thin RED rubber band wound twice around it, the twist making a small bump on top; (3) a round black iron tawa with a short handle, and a pair of steel chimta (flat Indian tongs) lying beside it; (4) an old wind-up twin-bell alarm clock, round metal body, two bells on top, a hammer between them, simple dial with plain dots instead of numbers, a key on the back; (5) a steel plate piled with six burnt black parathas, edges cracked; (6) a big roaring blue gas flame wrapping a tawa next to a small steady blue flame under a tawa (blue flames only, never yellow). Clean thin ink outlines, flat cel colour, one shade tone. No text, no numbers, no labels.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S0-tiffins.png"
+   ],
+   "aspect": "16:9",
+   "out": "projects/reel13-story-copy/board/frames/S0-kitchen-tools.png",
+   "note": "Kitchen props: knob bare and banded, tawa, chimta, clock, plate of black parathas, flames"
+  },
+  {
+   "id": "S0-class-desk",
+   "prompt": "Inside an ordinary Indian government school classroom in the monsoon, class 6. Camera at the blackboard side, a little above a seated child's eye level, looking slightly down at ONE two-seat wooden bench-and-desk in the near-middle of frame: old scratched brown wood, a carved groove, an ink stain. The window wall is on the LEFT of the picture: tall windows with vertical iron bars, grey rain streaming outside, cold grey-green daylight. Behind the bench, more rows of identical empty two-seat benches toward the back wall; a cream wall with a green lower dado, a ceiling fan, one tube light on. Mood: cold, grey, rain. Style: Japanese TV-anime background art in the SAME line and colour style as the attached character sheet (clean thin ink outlines, flat cel colour, one or two shade tones, simplified detail, soft atmospheric light), NOT photo-real, NOT painterly. The attached image is a STYLE reference only: do NOT draw the boy or any person. The place is EMPTY of people. Vertical 9:16 frame. No text, no signs with letters, no logos, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S0-boy.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S0-class-desk.png",
+   "note": "Classroom desk frame, rain"
+  },
+  {
+   "id": "S0-class-corner",
+   "prompt": "The same Indian government school classroom, seen from very high in the FRONT RIGHT corner near the ceiling, an extreme wide looking down across the whole room: five rows of two-seat wooden benches in two columns with an aisle, the tall barred windows along the LEFT wall with grey rain outside, the front bench by the window nearest the window wall. Cream walls with a green dado, ceiling fans (one fan blade soft and close at the top edge of the frame), tube lights, a few school bags on benches, a lot of empty wall above the benches. Cold grey rain light. Style: Japanese TV-anime background art in the SAME line and colour style as the attached character sheet (clean thin ink outlines, flat cel colour, one or two shade tones, simplified detail, soft atmospheric light), NOT photo-real, NOT painterly. The attached image is a STYLE reference only: do NOT draw the boy or any person. The place is EMPTY of people. Vertical 9:16 frame. No text, no signs with letters, no logos, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S0-boy.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S0-class-corner.png",
+   "note": "Classroom high corner wide, rain"
+  },
+  {
+   "id": "S0-class-top",
+   "prompt": "Straight-down overhead view of the top of one old two-seat wooden school desk, brown scratched wood with carved initials-like grooves (no readable letters) and an ink stain, a pencil groove along the top edge. Bright morning sun falls across it in stripes through window bars from the left: warm gold light bands with soft dust in the air, shadows of vertical bars. Fills the frame. Style: Japanese TV-anime background art in the SAME line and colour style as the attached character sheet (clean thin ink outlines, flat cel colour, one or two shade tones, simplified detail, soft atmospheric light), NOT photo-real, NOT painterly. The attached image is a STYLE reference only: do NOT draw the boy or any person. The place is EMPTY of people. Vertical 9:16 frame. No text, no signs with letters, no logos, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S0-boy.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S0-class-top.png",
+   "note": "Bench top from above, sun (day 3)"
+  },
+  {
+   "id": "S0-class-window",
+   "prompt": "View from OUTSIDE the school building looking in through one classroom window, eye level: at the top a concrete chajja (sunshade ledge) with monsoon rain pouring off its edge in streams, vertical iron window bars painted green and chipped, wet; through the bars, inside, the two-seat wooden bench by the window, empty, the window frame cutting at about desk height; dim cold interior. Rain streaks across the whole frame. Style: Japanese TV-anime background art in the SAME line and colour style as the attached character sheet (clean thin ink outlines, flat cel colour, one or two shade tones, simplified detail, soft atmospheric light), NOT photo-real, NOT painterly. The attached image is a STYLE reference only: do NOT draw the boy or any person. The place is EMPTY of people. Vertical 9:16 frame. No text, no signs with letters, no logos, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S0-boy.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S0-class-window.png",
+   "note": "From outside the window, rain"
+  },
+  {
+   "id": "S0-kitchen-wide",
+   "prompt": "A small clean rented-house kitchen in Bengaluru, India, seen from the doorway at a child's eye height, a dark doorframe edge on the LEFT of the picture. Across a metre of floor: a polished black stone counter along the far wall running into the RIGHT corner; a small two-burner steel gas stove in that corner with a black iron tawa; a wall shelf beside the stove with steel dabbas and jars; a steel plate-and-glass rack; a small grill window on the far wall centre-left with a blue rainy dusk outside and rain on the grill. One bare yellow bulb hanging from the ceiling makes a warm amber pool over the counter; the rest of the room cool blue. Modest, lived in, tidy, not poor. Style: Japanese TV-anime background art in the SAME line and colour style as the attached character sheet (clean thin ink outlines, flat cel colour, one or two shade tones, simplified detail, soft atmospheric light), NOT photo-real, NOT painterly. The attached image is a STYLE reference only: do NOT draw the boy or any person. The place is EMPTY of people. Vertical 9:16 frame. No text, no signs with letters, no logos, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S0-boy.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S0-kitchen-wide.png",
+   "note": "Kitchen master wide from the doorway, rainy evening, one bulb"
+  },
+  {
+   "id": "S0-kitchen-counter",
+   "prompt": "The same small Indian kitchen: counter-end view at counter height, three-quarter angle. Near: the polished black stone counter top running away from camera, an empty space on it where a tiffin will go. Behind the counter (where the mother will stand): the far wall with a small grill window showing grey morning rain, a bare yellow bulb above glowing warm, the steel shelf with dabbas at the edge, the gas stove corner at the right edge. Warm bulb light on the counter against the grey cool window behind. Rainy morning. Style: Japanese TV-anime background art in the SAME line and colour style as the attached character sheet (clean thin ink outlines, flat cel colour, one or two shade tones, simplified detail, soft atmospheric light), NOT photo-real, NOT painterly. The attached image is a STYLE reference only: do NOT draw the boy or any person. The place is EMPTY of people. Vertical 9:16 frame. No text, no signs with letters, no logos, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S0-boy.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S0-kitchen-counter.png",
+   "note": "Kitchen counter end (tiffin frame), rainy morning"
+  },
+  {
+   "id": "S0-kitchen-stove",
+   "prompt": "The same small Indian kitchen, close on the stove corner and shelf, stove height: a two-burner steel gas stove, a black iron tawa on the right burner over a SMALL steady blue flame, the black knobs in front; beside the stove a wall shelf with steel dabbas, a matchbox and an old twin-bell alarm clock. Before dawn: NO lamp on, the room dark; the only light is cold blue from a small grill window to the left and the small blue flame glowing on the underside of the tawa. Style: Japanese TV-anime background art in the SAME line and colour style as the attached character sheet (clean thin ink outlines, flat cel colour, one or two shade tones, simplified detail, soft atmospheric light), NOT photo-real, NOT painterly. The attached image is a STYLE reference only: do NOT draw the boy or any person. The place is EMPTY of people. Vertical 9:16 frame. No text, no signs with letters, no logos, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S0-boy.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S0-kitchen-stove.png",
+   "note": "Stove and shelf, before dawn, no lamp"
+  }
+ ]
+}

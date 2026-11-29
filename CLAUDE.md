@@ -73,6 +73,7 @@ brand) is not this brand.
 | `.claude/skills/reel-idea/SKILL.md` | Picking or judging the next reel idea |
 | `.claude/skills/reel-script/SKILL.md` | Writing or critiquing any script (load it first) |
 | `.claude/skills/reel-direction/SKILL.md` | Planning shots, camera angles, moves and staging (the storyboard) |
+| `.claude/skills/cinematic/SKILL.md` | Making a scene cinematic: angles and heights, body language over faces, slow emotional beats (ma, pillow shots), light and weather, the per-shot critic checklist |
 | `.claude/skills/studio/SKILL.md` | Storyboard frames on the live Studio page (localhost:4747): set up, art briefs, his approve/reject rounds |
 | `.claude/skills/rough-board/SKILL.md` | Seeing a story before it is built: the storyboard (ChatGPT cut sheet on an HTML page) |
 | `.claude/skills/reel-art/SKILL.md` | Any ChatGPT image or art-agent brief (load it first) |
