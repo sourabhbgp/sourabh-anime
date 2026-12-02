@@ -1,3 +1,8 @@
+**NOW (2026-12-02): Reel 13 "Poora" (burnt tiffin), branch `reel/13-story-copy`, worktree `~/Desktop/sourabh-anime-reel13`.
+Scene 1 FINAL (v4, `projects/reel13-story-copy/s1anim/out/s1-step2-v4.mp4`). NEXT: Scene 2, same steps.
+On "resume": read `projects/reel13-story-copy/HANDOFF.md` first (approved items, Scene 2 cut list, the 10 steps,
+his lessons). Rule: copy the reference frame by frame, made Indian; our lead at ~11 + the Thoda Waqt mother, poor.**
+
 **NOW: Chhota Sourabh ep 01 "Ghar Ka Naya Boss" POSTED as a TRIAL reel 2026-11-27 2:11 PM IST
 (https://www.instagram.com/reel/DgPRg6eNMK4/). 4 h read: 9.7K views, skip 18.9 %, completion 65 % (best ever, provisional:
 views/reach 1.66), shares 0.5/1k (very low). NEXT: re-read at ~24 h (reel-analytics): graduate if skip < ~30 % and

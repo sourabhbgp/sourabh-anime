@@ -1,0 +1,39 @@
+{
+ "board": "projects/reel13-story-copy/board",
+ "jobs": [
+  {
+   "id": "S1-01a",
+   "prompt": "The first image is the REFERENCE FRAME: copy its camera: a TIGHT close, high angle, the tiffin FILLING most of the frame width, the checked cloth and a little desk around it, nothing else (no people, no background). Redraw it as our version (second image shows our tiffin and food): his two child hands (worn greyish cuffs) lift the lid from the near side, the lid just coming up, a crack of burnt black food visible inside. Hands and tiffin only. Our anime style, poor and matte, the old dull dented steel dabba on the faded red-and-white checked gamchha on the old scratched desk, cold grey rainy light. No text, no watermark. Vertical 9:16.",
+   "refs": [
+    "projects/reel13-story-copy/ref/copy/c0.3.png",
+    "projects/reel13-story-copy/board/frames/S1-01b.png",
+    "projects/reel13-story-copy/board/frames/S0-tiffins.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S1-01a.png",
+   "note": "Top close: his hands lift the lid"
+  },
+  {
+   "id": "S1-01b",
+   "prompt": "The first image is the REFERENCE FRAME: copy its camera: a TIGHT close, high angle, the open tiffin FILLING most of the frame, the lid lifted away at the top edge, the checked cloth around; NO people and NO background desks or classroom in frame. Our version: the open tiffin with two folded parathas, half of them burnt black and cracked with pale fold strips, yellow aloo; his hand holding the lifted lid at the top edge (no face, no body). Our anime style, poor and matte, the old dull dented steel dabba on the faded red-and-white checked gamchha on the old scratched desk, cold grey rainy light. No text, no watermark. Vertical 9:16.",
+   "refs": [
+    "projects/reel13-story-copy/ref/copy/c1.2.png",
+    "projects/reel13-story-copy/board/frames/S0-tiffins.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S1-01b.png",
+   "note": "Lid up: half-burnt parathas"
+  },
+  {
+   "id": "S1-04a",
+   "prompt": "Redraw EXACTLY the first image (same camera, framing, the boy soft in the left foreground, the smug bully, the classroom, the bully's box) with one change: in front of the boy on the desk is his old dull dented steel rectangular dabba with burnt parathas and aloo on the faded checked gamchha (exactly like the second image), not a round plate. Our anime style, poor and matte, the old dull dented steel dabba on the faded red-and-white checked gamchha on the old scratched desk, cold grey rainy light. No text, no watermark. Vertical 9:16.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-04a.png",
+    "projects/reel13-story-copy/board/frames/S0-tiffins.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S1-04a.png",
+   "note": "Reverse: the bully, smug"
+  }
+ ]
+}

@@ -85,6 +85,15 @@ Protected feeling beats, all at their v2 lengths: full tiffin and her fingers st
 (13) 6 s; his made smile and the lie (14) 9.5 s; her hand finds his cheek (15) 6 s; the knot (18) 3.5 s; the lid
 on day 3 (19) 4 s; his tears (25) 12 s; empty tiffin (26) 6 s; the two of them and the message (27) 6.5 s.
 
+## Cast and look change (Sourabh, 2026-12-01; overrides section 6's "new family")
+
+Our own family and style, not a new one: the boy is THE LEAD at about 11 (gold right eye, his hair), Maa is the
+Thoda Waqt mother (her pink saree and maroon blouse, long plait every day, cloudy eyes, burn mark on the right
+wrist). They are POOR: a small dim rented kitchen (rough soot-stained plaster, cement counter, plank shelf,
+curtained grill window, one bare bulb, cylinder and buckets under a cloth curtain, cracked cement floor), a worn
+hand-me-down uniform, dull dented steel. Light is low throughout, like the reference. The approved sheets in
+`board/frames/S0-*.png` override any look written below.
+
 ## 1. Logline
 
 A schoolboy's tiffin comes burnt and the class laughs at his mother's cooking; she is going blind, so before
@@ -177,19 +186,28 @@ The shot cell gives size, height and angle, lens feel, layers (near / mid / back
 "v2" is the previous shot number, "Ref" the reference time. SLOW marks a feelings beat. Lines are romanized
 Hindi with the meaning in brackets.
 
-### Scene 1. The hook: school, day 1, with one glimpse of that morning (0:00 to 0:09)
 
-Point: he is mocked for her food, defends her with a lie, and keeps eating because she asked him to.
-Hook device: public humiliation on frame 0 plus a loyal lie. Lengths: 1.5 / 1.8 / 3.2 / 2.5.
+**Framing rule for every shot (house rule, Sourabh):** a character fills at most about half of the frame and the room, school or street is always visible around them; no face or body filling 70 to 80%. Emotional face beats: the face about 40 to 50% of the frame width WITH the room still visible. Hands-only inserts: the hands and object at most about half the frame, the place readable around them.
+
+### Scene 1. The hook: school, day 1 (0:00 to 0:09). REVISED 2026-12-01
+
+Sourabh 2026-12-01: open like the reference, on the lunch box from the top, the lid being opened; focus on the
+lunch box from the start. Maa is NOT shown anywhere in the opening (no face, no hands, no voice): her blindness is
+the suspense; she is first seen at home and her eyes at 0:39. Her old hook line "Poora khatam karna, haan?" is
+cut; the ending's "Beta... poora khaya?" / "Haan, Mummy. Poora." stands on its own.
+Frame ids stay as drawn: shot 1 = S1-00a/b (new), shot 2 = S1-01a/b, shot 3 = S1-02a/b, shot 4 = S1-04a/b.
+(S1-03, the morning glimpse, is deleted.)
+
+Point: his own tiffin opens on burnt food; he is mocked for his mother's food, defends her with a lie, and eats it.
 
 | # | Time | v2 / Ref | Shot | Picture and body | Line and voice | Sound and music |
 |---|---|---|---|---|---|---|
-| 1 | 0:00-0:01.5 | NEW (v2 2 + 3) / REF 0:00-0:05 | S-DESK (frame spec below). Medium close, slightly high (he is the one looked down on), frontal, wide look, deep focus. Near: his open tiffin in the lower third, above the bottom fifth. Mid: the boy's face in the upper third; the bully's arm from the right edge, passing behind the dabba to the lid. Back: the bully's face leaning in at the right edge, KID2's at the left edge (he has come over from his own seat), cold window light. Camera still (the hand is the move). Hold 1.5 s. V1 V3 | Frame 0 is the impact drawing: the steel lid already lies flat on the wood, centre left, under the bully's flat palm (no hand in mid flip); two black, cracked parathas are in view; the boy's eyes are up on that hand, caught. 0.8 s, picture only: two pointing fingers come in from the edges, the bully's hand lifts off the lid to point, the boy's eyes drop to his food. 2 pose states | BULLY (loud, teasing, fast, 0.2 to 1.45 s): "Abey! Paratha hai ya koyla?" (Is that a paratha or coal?) | 0.0: the lid hits the wood, loud khat and steel ring. Rain, fan. Nothing under his line. The class laughter bursts at 1.5 s, on the cut, just after "koyla". No music |
-| 2 | 0:01.5-0:03.3 | v2 4 / REF 0:05-0:11 | S-FACE. Medium close up, his eye level, frontal three quarter, long lens look, face about 40% of frame width. Mid: his face, his fingers and the paratha at the bottom of frame. Back: soft laughing shapes. Drift 1%. Hold 1.8 s. V1 V2 | Eyes down. The shot starts with the torn black piece already at his lips; he bites: a dry loud crunch at 1.8 s. He chews and speaks without looking up. This is the frame his tears come back to. 2 pose states | SON (quiet, plain, chewing, 2.1 to 3.2 s): "Mummy ne banaya hai..." (My mother made it...) The sentence finishes over shot 3 | Laughter from 1.5 s, full until 2.1 s, then held low under his voice. The crunch is close and dry, mixed above the laughter |
-| 3 | 0:03.3-0:06.5 | v2 1 / NEW (picture from REF 0:58) | K-TIF, higher crop. Medium, counter height, three quarter, long lens look. Near: the open dabba on the counter, the same dent. Mid: Maa, smiling, her face turned toward the doorway on the left, her fingers tucking the same dark paratha into the dabba. Back: the grey rain window behind her, the bulb above; no smoke. Soft dissolve in, 0.4 s, then 2.8 s fully clear. Drift 1%. Hold 3.2 s. V4 V6 V9 | Her eyes are toward the doorway, not on the food, and are not readable: the smile narrows them and the window behind her keeps them in soft shade (check at phone size). Her fingertips rest on the paratha's edge as she tucks it in: one small press, no groping, no feeling around. A viewer may suspect; nothing is solved. Warm bulb against the cold room we came from. After her line she holds the smile toward the doorway for 0.5 s. 2 pose states | SON (over her, quiet, 3.5 to 4.1 s): "...achha hai." (...it is good.) MAA (warm, to the doorway, 4.5 to 6.0 s): "Poora khatam karna, haan?" (Finish all of it, okay?) | The laughter fades out with the dissolve and is gone by 3.7 s: a quiet flame, bangles, rain on the grill. Her line ends 0.5 s before the cut and nothing covers it. No music |
-| 4 | 0:06.5-0:09 | NEW (v2 5) / REF 0:11-0:20 | S-DESK, second use (planned repeat); one thing changed: he is eating it. Soft cut in, 6 frames. Drift 1.5%. Hold 2.5 s. V1 V6 | 7.1 s: he swallows hard; we see it go down his throat. 8.0 s: without lifting his eyes his hand goes back into the tiffin for the next black piece. The bully's face at the right edge is laughing; the fingers are gone. He finishes it because she asked. 2 pose states | none (v3's second insult is cut; "teri mummy" waits for day 2) | The class laughter comes back hard on the cut at 6.5 s and runs through the shot, the bully's laugh nearest; his swallow, close. The bell starts at 8.6 s under the dissolve. Rain |
+| 1 | 0:00-0:01.8 | NEW / REF 0:00-0:01.5 | S-TOP close. High angle (about 70 degrees down), close on the dabba: the dented dull steel dabba on the red and white gamchha on the old scratched desk fills about half the frame, desk wood and the gamchha around it. Camera still, slight push 2%. Hold 1.8 s. Hands only, no face. | a: his two hands (worn shirt cuffs at the frame edge) unclip the side clips and lift the lid a little: a crack of black shows. b: the lid lifted and tilted away at the top of frame: two black cracked parathas, pale fold strips, yellow aloo, fully revealed. 2 pose states | none | 0.0: two clips click, the lid scrapes up, rain on the windows. Silence for the reveal. No music |
+| 2 | 0:01.8-0:04.3 | v3 1 / REF 0:01.5-0:05 | S-DESK (frame spec below). Medium close, slightly high, frontal. Frames S1-01a/b. Hold 2.5 s. | a: the bully leans in and slaps his palm on the lid, shouting; KID2 at the left edge smirks; the class leans in; the boy's eyes on the bully's hand, caught. b: the bully and KID2 point at the food; the boy's eyes drop. | BULLY (loud, teasing, fast, 2.0 to 3.25 s): "Abey! Paratha hai ya koyla?" | The slap on the lid at 1.9 s. The class laughter bursts at 3.3 s, just after "koyla" |
+| 3 | 0:04.3-0:06.8 | v3 2 / REF 0:05-0:11 | S-FACE, medium close at his eye level, three quarter; face about 40% of frame width with the classroom visible. Frames S1-02a/b. Drift 1%. Hold 2.5 s. | The burnt piece at his lips, eyes down; he bites (dry crunch), chews, without looking up | SON (quiet, plain, chewing, 4.6 to 6.5 s): "Mummy ne banaya hai... achha hai." (pause after "hai") | Laughter held low under his voice; the crunch close and dry |
+| 4 | 0:06.8-0:09 | v3 4 / REF 0:11-0:20 | S-DESK again. Frames S1-04a/b. Soft cut in, 6 frames. Hold 2.2 s. | a: he swallows hard, the class laughing. b: his hand goes back into the tiffin for the next black piece, tired and sad | none | The laughter comes back hard on the cut; his swallow, close; the bell at 8.6 s under the dissolve |
 
-Hook timeline (seconds from the start; every sound and line in shots 1 to 4):
+Hook timeline (OLD v3.1, superseded by the revised Scene 1 table above; kept for reference):
 
 | Time | Picture | Voice | Other sound |
 |---|---|---|---|

@@ -1,0 +1,29 @@
+{
+ "board": "projects/reel13-story-copy/board",
+ "jobs": [
+  {
+   "id": "S1-01a",
+   "prompt": "Redraw the first attached frame (same room, same people, same light, same tiffin, lid and the bully's palm on the lid) with the camera MUCH CLOSER: a medium close-up from slightly above. Crop so that: the boy's head and shoulders fill the upper part, his FACE about ONE THIRD of the frame width, centred about 30% from the top; the open tiffin with the two black cracked parathas and yellow aloo below him, about 45% of the frame width, its bottom edge about three quarters of the way down with desk wood below it, not touching the right side; the lid flat on the desk centre-left, just behind and left of the tiffin, under the bully's flat right palm; the bully's arm entering from the right edge behind the tiffin; the bully's grinning face cut by the right edge in the upper third; KID2's laughing face cut by the left edge in the upper third. The boy's EYES look DOWN-RIGHT at the bully's HAND on the lid (not at the bully's face), caught, mouth closed, shoulders tight. His RIGHT eye GOLD on the picture LEFT, left eye brown, hair never covering the gold eye. Same anime style as the attached sheets. Poor, worn, matte, nothing shiny. No text, no watermark. Single vertical 9:16 frame.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-01a.png",
+    "projects/reel13-story-copy/board/frames/S0-boy.png",
+    "projects/reel13-story-copy/art/s1/ref-kids.png",
+    "projects/reel13-story-copy/board/frames/S0-tiffins.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S1-01a.png",
+   "note": "Frame 0 closer: face 1/3 width, eyes on the hand"
+  },
+  {
+   "id": "S1-03a",
+   "prompt": "Redraw the first attached frame (same kitchen, camera, light, Maa's pose, saree, plait, bangles, hand on the paratha, tiffin and lid). ONE fix: her face must be fully DRAWN with her EYE clearly visible: in this three-quarter profile facing picture left, draw her eye open, with the upper lid, lashes and a soft grey-brown iris, softly smiling, gentle; the eye is looking toward the doorway on the picture left, a little unfocused, NOT down at the food. No shadow band over her eyes; her face lit softly by the bulb. Same face as her attached sheet. Same anime style as the attached sheets. Poor, worn, matte, nothing shiny. No text, no watermark. Single vertical 9:16 frame.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-03a.png",
+    "projects/reel13-story-copy/board/frames/S0-maa.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S1-03a.png",
+   "note": "Maa packs the paratha, eye drawn, looking to the doorway"
+  }
+ ]
+}

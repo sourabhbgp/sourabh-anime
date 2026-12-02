@@ -1,0 +1,51 @@
+{
+ "board": "projects/reel13-story-copy/board",
+ "jobs": [
+  {
+   "id": "S1-03a",
+   "prompt": "Full-quality single vertical 9:16 frame redrawing the first attached frame with ONE correction: Maa's head and face turned to the PICTURE LEFT (toward the dark doorway at the left edge, where her son's voice comes from), seen in three-quarter profile facing left, smiling softly, eyes narrowed by the smile and in soft shadow so the eyes are not readable; she is NOT looking at the food. Keep the same kitchen, light, camera, her pink saree and maroon blouse, plait, bangles, her RIGHT hand's fingertips resting on the edge of the dark paratha in the tiffin, the tiffin and lid as they are. Same anime style. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-03a.png",
+    "projects/reel13-story-copy/board/frames/S0-maa.png",
+    "projects/reel13-story-copy/board/frames/S0-kitchen-counter.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S1-03a.png",
+   "note": "Maa packs the burnt paratha, face to the doorway (left)"
+  },
+  {
+   "id": "S1-01b",
+   "prompt": "Redraw EXACTLY the first attached frame: same camera, framing, light, background, people, clothes, tiffin and every position. Only this change: the bully's hand has lifted off the lid and his index finger now POINTS down at the burnt parathas (his hand above the lid area, never covering the food); KID2 at the left edge also points at the tiffin, laughing; the boy's eyes have DROPPED to his food, his head a little lower, shoulders tight. Everything else identical. Same anime style. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-01a.png",
+    "projects/reel13-story-copy/art/s1/ref-kids.png",
+    "projects/reel13-story-copy/board/frames/S0-boy.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S1-01b.png",
+   "note": "Fingers point, his eyes drop to the food"
+  },
+  {
+   "id": "S1-02b",
+   "prompt": "Redraw EXACTLY the first attached frame: same camera, framing, light, background, people, clothes, tiffin and every position. Only this change: he has bitten: the black piece in his RIGHT hand now has a bite missing and is lowered a little below his mouth; he is chewing, lips closed, one cheek slightly full, eyes still DOWN, brows a little pinched. Everything else identical. Same anime style. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-02a.png",
+    "projects/reel13-story-copy/board/frames/S0-boy.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S1-02b.png",
+   "note": "Bitten, chewing, eyes down"
+  },
+  {
+   "id": "S1-04b",
+   "prompt": "Redraw EXACTLY the first attached frame: same camera, framing, light, background, people, clothes, tiffin and every position. Only this change: his RIGHT hand has gone into the tiffin and pinches the edge of the black paratha to tear the next piece; his left hand stays at the tiffin's edge; eyes still DOWN, face set; the bully still laughing at the right edge. Everything else identical. Same anime style. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-04a.png",
+    "projects/reel13-story-copy/board/frames/S0-boy.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S1-04b.png",
+   "note": "His hand goes for the next black piece"
+  }
+ ]
+}

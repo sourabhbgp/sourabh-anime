@@ -1,0 +1,37 @@
+{
+ "board": "projects/reel13-story-copy/board",
+ "jobs": [
+  {
+   "id": "S1-01b",
+   "prompt": "Redraw EXACTLY the first attached frame: same camera, framing, sizes, grey rainy window, cold light, background classmates, gamchha, tiffin, lid and every position. Only these changes: the bully's hand has lifted off the lid; his forearm stays BEHIND the tiffin and his index finger points down at the burnt parathas from behind the box's back rim, NOT touching the food, not over it; KID2 at the left edge points one finger at the parathas, laughing with eyes open; the boy's eyes have DROPPED to his food, brows still lifted in the middle (shame, not anger), lower lip tight, head a little lower. Everything else identical. The boy's RIGHT eye GOLD on the picture LEFT; his plain worn greyish shirt with the darn; a child's neck (no Adam's apple). Same anime style. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-01a.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S1-01b.png",
+   "note": "Fingers point at the food, his eyes drop (shame)"
+  },
+  {
+   "id": "S1-04a",
+   "prompt": "Redraw EXACTLY the first attached frame: same camera, framing, sizes, grey rainy window, cold light, background classmates, gamchha, tiffin, lid and every position. Only these changes: the bully's hand is off the lid and back on his side (the lid lies flat where it was); the bully LAUGHS with mouth open and eyes OPEN, looking at the boy; KID2 still at the left edge laughing, no pointing hand; one piece has been torn from the first paratha; the boy SWALLOWS hard: chin dipped, eyelids dropped hard, lips pressed thin, a small soft bulge at his child's throat, shoulders lifted; his two hands hold the tiffin's near rim. Everything else identical. The boy's RIGHT eye GOLD on the picture LEFT; his plain worn greyish shirt with the darn; a child's neck (no Adam's apple). Same anime style. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-01a.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S1-04a.png",
+   "note": "He swallows hard, the class laughing"
+  },
+  {
+   "id": "S1-02a",
+   "prompt": "Medium close-up of the boy (EXACTLY the boy of the attached sheet and frame) at his eye level, his head turned about 20 degrees to the picture RIGHT (frontal three-quarter), long-lens look. Face about 40% of the frame width, centred about 40% from the top. Eyes DOWN, brows lifted in the middle, hurt but quiet, no tears. In the BOTTOM fifth of the frame: his RIGHT hand holding a torn black burnt piece of paratha up to his lips (the piece meets his lips), about to bite. Background: the worn classroom with grey rain light, the laughing classmates heavily blurred into soft shapes, no readable faces. His RIGHT eye GOLD on the picture LEFT, left eye brown, hair not covering the gold eye. His plain worn greyish-cream shirt with the darn by the pocket, no printed pattern. Same anime style, poor and matte, no text, no watermark. Single vertical 9:16 frame.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-01a.png",
+    "projects/reel13-story-copy/board/frames/S0-boy.png",
+    "projects/reel13-story-copy/board/frames/S1-02b.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S1-02a.png",
+   "note": "Close: piece at his lips, three-quarter, soft background"
+  }
+ ]
+}

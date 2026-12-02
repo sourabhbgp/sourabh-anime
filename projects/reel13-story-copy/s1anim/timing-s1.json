@@ -1,0 +1,19 @@
+{"total": 28.0, "fps": 30,
+ "audio": "projects/reel13-story-copy/media/s1/S1-mix.wav",
+ "voice_stem": "projects/reel13-story-copy/media/s1/stems/S1-voice.wav",
+ "shots": [
+  {"id": "01", "start": 0.0, "end": 1.7, "plates": ["S1-01a", "S1-01b"]},
+  {"id": "02", "start": 1.7, "end": 5.53, "plates": ["S1-02a"]},
+  {"id": "03", "start": 5.53, "end": 11.77, "plates": ["S1-03a"]},
+  {"id": "04", "start": 11.77, "end": 15.47, "plates": ["S1-04a"]},
+  {"id": "05", "start": 15.47, "end": 19.93, "plates": ["S1-05a", "S1-05b"]},
+  {"id": "06", "start": 19.93, "end": 22.83, "plates": ["S1-06a"]},
+  {"id": "07", "start": 22.83, "end": 28.0, "plates": ["S1-07a"]}],
+ "voice": [
+  {"who": "BULLY", "text": "Abey... tera khaana jala hua kyun hai?", "start": 3.177, "end": 6.157, "shot": "02 (runs 0.6 s into 03; in 03 his head is soft in the foreground, mouth not seen)"},
+  {"who": "SON", "text": "Mummy ne banaya hai.", "start": 7.792, "end": 9.412, "shot": "03"},
+  {"who": "SON", "text": "Sach mein achha hai.", "start": 10.292, "end": 11.792, "shot": "03"},
+  {"who": "BULLY", "text": "Toh teri mummy ka khaana... bahut bekaar hoga.", "start": 12.221, "end": 15.701, "shot": "04"},
+  {"who": "BULLY", "text": "(laugh)", "start": 15.701, "end": 17.371, "shot": "05"}],
+ "sfx": [{"t": 0.0, "what": "left clip"}, {"t": 0.47, "what": "right clip"}, {"t": 0.95, "what": "lid lift starts"},
+         {"t": 20.11, "what": "fingers push burnt part 1"}, {"t": 21.78, "what": "push 2"}, {"t": 25.15, "what": "far group laugh burst"}]}

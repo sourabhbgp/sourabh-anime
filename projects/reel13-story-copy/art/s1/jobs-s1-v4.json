@@ -1,0 +1,38 @@
+{
+ "board": "projects/reel13-story-copy/board",
+ "jobs": [
+  {
+   "id": "S1-01b",
+   "prompt": "Redraw EXACTLY the first attached frame: same camera, framing, room, light, gamchha, tiffin, lid, food, background, and every head in EXACTLY the same position and size (do not move KID2's or the bully's head). Only these changes: the bully's hand has lifted off the lid: his forearm stays behind the tiffin, his index finger points down at the parathas from behind the box's back rim, not touching the food; his mouth open on an 'aa' (end of the shout). KID2's right hand comes in from the left edge pointing one finger at the parathas, his mouth now open laughing, eyes open, his two buck teeth with the gap. The boy's eyes have DROPPED to his food, brows lifted in the middle (shame), lower lip tight, head a little lower. Everything else identical. The boy's RIGHT eye GOLD on the picture LEFT; a child's neck. Same anime style, poor and matte. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-01a.png",
+    "projects/reel13-story-copy/board/frames/S0-kid2.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S1-01b.png",
+   "note": "Fingers point at the food, his eyes drop (shame)"
+  },
+  {
+   "id": "S1-04a",
+   "prompt": "Redraw EXACTLY the first attached frame: same camera, framing, room, light, gamchha, tiffin, lid, food, background, and every head in EXACTLY the same position and size (do not move KID2's or the bully's head). Only these changes: the bully's hand is gone from the lid and his arm is back on his side (lid flat where it was); the bully LAUGHS, mouth open, eyes OPEN looking at the boy, head in the same place cut by the right edge; KID2 laughs, eyes open, buck teeth with the gap, no pointing hand; the background classmates laugh too; one piece has been torn from the first paratha; the boy SWALLOWS hard: chin dipped, eyelids dropped, lips pressed thin, a small soft bulge at his throat, shoulders lifted; both his hands hold the tiffin's near rim. Everything else identical. The boy's RIGHT eye GOLD on the picture LEFT; a child's neck. Same anime style, poor and matte. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-01a.png",
+    "projects/reel13-story-copy/board/frames/S0-kid2.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S1-04a.png",
+   "note": "He swallows hard, the class laughing"
+  },
+  {
+   "id": "S1-02a",
+   "prompt": "Redraw EXACTLY the first attached frame (same camera, head turn, face, eyes, hand, blurred background, light, shirt). Only change: the torn piece in his hand is the SAME burnt paratha as in the second image: a near-black cracked crust on top, with one pale torn strip only at the torn edge; not tan, not blistered. Everything else identical. Same anime style. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-02a.png",
+    "projects/reel13-story-copy/board/frames/S1-01a.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S1-02a.png",
+   "note": "Close: the black piece at his lips"
+  }
+ ]
+}
