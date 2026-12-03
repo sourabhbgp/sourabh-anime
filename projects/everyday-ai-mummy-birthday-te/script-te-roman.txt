@@ -1,0 +1,63 @@
+# PART 1 of 2, TELUGU DUB DRAFT (job 1, 2026-12-03). Same picture, music and room sound as the posted Hindi
+#   reel (final-instagram-c.mp4); only the voices change. Every line sized to the Hindi line's slot.
+# Format per line: [SPEAKER, mood, pace] telugu-in-roman | Telugu script | English gloss | slot s | est s
+# Cast: NARRATOR, MUMMY (Amma), BETA (the son, Sourabh; calls her Amma), ASKMAPS, NEHA (his sister, calls him Annayya).
+# Ask Maps lines (05, 06) are in simple English: Telugu is not announced for Ask Maps in India (REPORT-JOB1.md).
+
+# ===== HOOK (her call, his shout, the spoon) =====
+[MUMMY, hopeful, normal] Nanna! (Son!) | slot 0.50 | est 0.50
+#   H1: Hook: cut from the Telugu take of S5-09 (its first word). She calls toward his room, on camera (lip flap).
+[MUMMY, hopeful, normal] Payasama, carrot... (Payasam, or carrot...) | slot 1.94 | est 1.46
+#   H2: Hook: cut from S5-09, faded out mid-word where his shout cuts in (overlap 0.08 s, as in Hindi).
+[BETA, angry, fast] Abba, entamma! Podduti nunchi burra tintunnav! (Ugh, what is it, Amma! You've been eating my brain since morning!) | slot 2.50 | est 2.68
+#   H3: Hook: first two sentences of the S5-10 take, off screen (camera on her). 'Burra tinadam' = the same idiom as 'dimaag khana'.
+
+# ===== S1 Morning, the hall =====
+[NARRATOR, plain, normal] Ivvala Sourabh valla Amma birthday... Sourabh ki gurte ledu. (Today is Sourabh's Amma's birthday... and Sourabh doesn't remember.) | slot 5.33 | est 5.33
+#   01: Off screen (calendar, then him on the sofa).
+[MUMMY, excited, normal] Nanna! Choodu... ela unnanu? (Son! Look... how do I look?) | slot 2.80 | est 2.35
+#   02: On camera, the twirl (lip flap). Echo e1 is cut from this take: 'ela unnanu?'
+[BETA, distracted, fast] Haa haa... baagunnav le. (Yeah yeah... you look fine.) | slot 1.76 | est 1.51
+#   03: On camera, never looks up.
+[MUMMY, hopeful, normal] Nanna, gudiki teesuke... (Son, take me to the temple...) | slot 2.08 | est 2.08
+#   04: Stops mid-word, like the Hindi. 'Gudi' (temple) in her own talk; the place keeps its name in S2.
+
+# ===== S2 Ask Maps =====
+[MUMMY, sweet, normal] Birla Mandir, please. A sweet shop on the way, and the walking route? ((English, spoken to Ask Maps)) | slot 5.81 | est 4.82
+#   05: SPOKEN TO ASK MAPS, IN SIMPLE ENGLISH (recommended): Ask Maps in India is announced in English and Hindi only, not Telugu (see Ask Maps check). Three phrases, as the three word-by-word caption cards. ALT-05 below if a real run proves Telugu.
+[ASKMAPS, warm, normal] About twenty-one minutes on foot. On your way is Lakdikapul, which has sweet shops. ((English, the assistant's answer)) | slot 6.53 | est 4.77
+#   06: 21 min stays (on screen). Gole Market (Delhi) becomes Lakdikapul (Hyderabad, near Birla Mandir, has a metro exit like the picture): the map label is code-drawn. To confirm in a real Maps run before the voice.
+
+# ===== S3 Home, the sweets =====
+[MUMMY, happy, normal] Idigo, gudi prasadam. Nee kaju katli kuda techaanu. (Here, prasadam from the temple. I brought your kaju katli too.) | slot 5.30 | est 4.46
+#   07: On camera with the box. Echo e2 is cut from this take: 'nee kaju katli...'.
+[BETA, distracted, fast] Amma, tarvata! Pettey. (Amma, later! Just put it down.) | slot 1.87 | est 1.67
+#   08: 'Tarvata!' must end by the cut where Hindi 'baad mein!' ends (posted 54.01); 'Pettey' is voice-over on the box insert.
+
+# ===== S5 Evening, the scold (S4 before it is silent) =====
+[MUMMY, hopeful, normal] Nanna! Payasama, carrot halwana? Ivvala... (Son! Payasam, or carrot halwa? Today...) | slot 5.05 | est 5.05
+#   09: Kheer becomes payasam (the bowl in S7 reads as payasam). He cuts her off 0.05 s after. Hook H1 and H2 are cut from this take.
+[BETA, angry, fast] Abba, entamma! Podduti nunchi burra tintunnav! Edo okati chey, game lo unna ippudu! (Ugh, what is it, Amma! You've been eating my brain since morning! Make anything, I'm in a game right now!) | slot 5.08 | est 4.94
+#   10: On camera at his PC. Careless raised voice, not a growl. Echo e3 and hook H3 come from this take.
+[MUMMY, tender, slow] Annam pettaanu, kanna... time unnappudu, tinu. (I've kept your food, dear... when you get time, eat.) | slot 3.88 | est 3.69
+#   11: 'Kanna' (dear one) instead of 'nanna' here: softer, and no word repeated in a row.
+
+# ===== S7 His room, the voice note (S6 before it is silent) =====
+[NEHA, friendly, normal] Annayya! Ammaki wish chesaava? Gift enti? (Big brother! Did you wish Amma? What gift?) | slot 3.31 | est 2.96
+#   12: Phone voice note (band-limited), off screen.
+[MUMMY, echo] ela unnanu? (how do I look?) | slot 1.26 | est 1.05
+#   e1: Grey flash. Cut from the Telugu 02 take (lowpass + echo, as in Hindi).
+[MUMMY, echo] nee kaju katli... (your kaju katli...) | slot 1.83 | est 1.14
+#   e2: Grey flash. Cut from the Telugu 07 take, faded on 'katli' (the full phrase runs about 0.5 s over this slot).
+[BETA, echo] Podduti nunchi burra tintunnav (you've been eating my brain since morning) | slot 1.38 | est 1.53
+#   e3: Grey flash, louder. Cut from the Telugu 10 take.
+
+# ===== S8 Cliffhanger and the ask =====
+[NARRATOR, plain, normal] Eleven daatipoyindi... shops kuda moosesaaru. Amma birthday ayipovadaniki okka gante undi. (It's past eleven... the shops have shut too. Only one hour is left of Amma's birthday.) | slot 7.86 | est 7.65
+#   14: Clock shows 11:05: 'past eleven' stays true. Number spoken in English, as people say it.
+[NARRATOR, plain, normal] Meeru Sourabh aithe, em chestaru? Comment lo cheppandi. Amma birthday marchipoye mee intlo vaallaki ee video pampandi, part two kosam follow avvandi. (If you were Sourabh, what would you do? Tell us in the comments. Send this video to the one at home who forgets Amma's birthday, and follow for part 2.) | slot 10.80 | est 10.80
+#   15: 'Bhai ya behen' becomes 'mee intlo vaallaki' (whoever at home): shorter, and fits every viewer. Cards change with it. Next start = reel end (126.87 B time).
+
+# ===== ALTERNATIVE for S2, only if a real Ask Maps run in Telugu works (unproven today) =====
+[MUMMY, sweet, normal] Birla Mandir ki vellali. Daarilo sweet shop cheppu, nadichi ela vellali? (I have to go to Birla Mandir. Tell me a sweet shop on the way, how do I walk there?)
+[ASKMAPS, warm, normal] Nadichi vellite sumaru twenty-one minutes. Mee daarilo Lakdikapul vastundi, akkada sweet shops unnayi. (On foot, about twenty-one minutes. Lakdikapul comes on your way, there are sweet shops there.)

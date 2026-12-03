@@ -1,0 +1,507 @@
+{
+ "heard": [
+  {
+   "id": "01",
+   "script": "ఇవాళ సౌరభ్ వాళ్ళ అమ్మ బర్త్‌డే... సౌరభ్‌కి గుర్తే లేదు.",
+   "heard": "ఇవాళ సావరబ వాళల అమ్మా బాట్టే సావరబ కి గుర్తే లేదు"
+  },
+  {
+   "id": "02",
+   "script": "నాన్నా! చూడు... ఎలా ఉన్నాను?",
+   "heard": "నానా చ్యోడు యలా ఉనాను"
+  },
+  {
+   "id": "03",
+   "script": "హా హా... బాగున్నావ్ లే.",
+   "heard": "మావన్నౌ లే"
+  },
+  {
+   "id": "04",
+   "script": "నాన్నా, గుడికి తీసుకె...",
+   "heard": "నానా గుడి కితీ ఇస్కి"
+  },
+  {
+   "id": "05",
+   "script": "Birla Mandir, please. A sweet shop on the way, and the walking route?",
+   "heard": "Birla Mandir, please. A sweet shop on the way and the walking route?"
+  },
+  {
+   "id": "06",
+   "script": "About twenty-one minutes on foot. On your way is Lakdikapul, which has sweet shops.",
+   "heard": "About 21 minutes on foot. On your way is Lakti Ka Pul, which has sweet shops."
+  },
+  {
+   "id": "07",
+   "script": "ఇదిగో, గుడి ప్రసాదం. నీ కాజు కట్లీ కూడా తెచ్చాను.",
+   "heard": "ఇదగో గుడి ప్రసాదం ని కాజు కట్లి కోడా తేచ్చాను"
+  },
+  {
+   "id": "08",
+   "script": "అమ్మా, తర్వాత! పెట్టెయ్.",
+   "heard": "అమా తరవాథ పిటే"
+  },
+  {
+   "id": "09",
+   "script": "నాన్నా! పాయసమా, క్యారెట్ హల్వానా? ఇవాళ...",
+   "heard": "నానా పాయసమా కారట్ హల్వానా ఇవాళా.."
+  },
+  {
+   "id": "10",
+   "script": "అబ్బా, ఏంటమ్మా! పొద్దుటి నుంచి బుర్ర తింటున్నావ్! ఏదో ఒకటి చెయ్యి, గేమ్‌లో ఉన్నా ఇప్పుడు!",
+   "heard": "అబా యేంటామా పొద్దుట్ నుచు బురా తింటునాఉ ఏదా ఒకడు చే గేమ్ లోనా ఇప్పిడు"
+  },
+  {
+   "id": "11",
+   "script": "అన్నం పెట్టాను, కన్నా... టైమ్ ఉన్నప్పుడు, తిను.",
+   "heard": "అన్నం పేట్టేయాను కన్న టైమ్ నపుడు తిను"
+  },
+  {
+   "id": "12",
+   "script": "అన్నయ్యా! అమ్మకి విష్ చేశావా? గిఫ్ట్ ఏంటి?",
+   "heard": "అన్న్యా అమమా కి విశ్ చేసావా గిఫ్టేంటి"
+  },
+  {
+   "id": "14",
+   "script": "ఎలెవెన్ దాటిపోయింది... షాపులు కూడా మూసేశారు. అమ్మ బర్త్‌డే అయిపోవడానికి ఒక్క గంటే ఉంది.",
+   "heard": "లెవన దాట పోయంది శాపుల కోడా మూసే సారో అమ్మా బాద్య ఆయి పోడాని కి వొక్క గంటే ఉంది"
+  },
+  {
+   "id": "15",
+   "script": "మీరు సౌరభ్ అయితే, ఏం చేస్తారు? కామెంట్‌లో చెప్పండి. అమ్మ బర్త్‌డే మర్చిపోయే మీ ఇంట్లో వాళ్ళకి ఈ వీడియో పంపండి, పార్ట్ 2 కోసం ఫాలో అవ్వండి.",
+   "heard": "మీరు సవరా భాయతే ఏం చేస్తారు కామెంట్ లో చపపండి అమ్మ బాడ్డే మర్చు పోయే మీ ఇంట్ లో వాళకి ఈ వీడ్యో పంపండి పాట్ చోకోసమ్ ఫాలో వందే"
+  },
+  {
+   "id": "e1",
+   "script": "ఎలా ఉన్నాను?",
+   "heard": "లలలలలలల tribesaro లలలలలల Charlotte"
+  },
+  {
+   "id": "e2",
+   "script": "నీ కాజు కట్లీ...",
+   "heard": "Mika..."
+  },
+  {
+   "id": "e3",
+   "script": "పొద్దుటి నుంచి బుర్ర తింటున్నావ్",
+   "heard": "పుద్దుట్నుచే భురా దేటు నావ"
+  },
+  {
+   "id": "hook-beta",
+   "script": "",
+   "heard": "నానా?"
+  },
+  {
+   "id": "hook-aaj",
+   "script": "",
+   "heard": "పాయా సమా కారట హల్వా నా?"
+  },
+  {
+   "id": "hook-shout",
+   "script": "",
+   "heard": "అబా యేంటామా పొద్దుట్ నుచు బురా తిండునాఉ"
+  },
+  {
+   "id": "e1-dry",
+   "script": "ఎలా ఉన్నాను?",
+   "heard": "యలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలలల"
+  },
+  {
+   "id": "e2-dry",
+   "script": "నీ కాజు కట్లీ...",
+   "heard": "మి కాజు గట్లి కార్యాండి"
+  },
+  {
+   "id": "e3-dry",
+   "script": "పొద్దుటి నుంచి బుర్ర తింటున్నావ్",
+   "heard": "పొద్దుట్ నుచు బురా దీంటు నాఉ"
+  }
+ ],
+ "edges": [
+  {
+   "id": "01",
+   "head_dB_below_peak": 3.0,
+   "tail_dB_below_peak": 19.4
+  },
+  {
+   "id": "02",
+   "head_dB_below_peak": 1.6,
+   "tail_dB_below_peak": 20.6
+  },
+  {
+   "id": "03",
+   "head_dB_below_peak": 26.7,
+   "tail_dB_below_peak": 27.8
+  },
+  {
+   "id": "04",
+   "head_dB_below_peak": 3.3,
+   "tail_dB_below_peak": 28.5
+  },
+  {
+   "id": "05",
+   "head_dB_below_peak": 4.1,
+   "tail_dB_below_peak": 29.9
+  },
+  {
+   "id": "06",
+   "head_dB_below_peak": 2.0,
+   "tail_dB_below_peak": 27.1
+  },
+  {
+   "id": "07",
+   "head_dB_below_peak": 6.6,
+   "tail_dB_below_peak": 25.6
+  },
+  {
+   "id": "08",
+   "head_dB_below_peak": 7.4,
+   "tail_dB_below_peak": 25.3
+  },
+  {
+   "id": "09",
+   "head_dB_below_peak": 5.7,
+   "tail_dB_below_peak": 25.9
+  },
+  {
+   "id": "10",
+   "head_dB_below_peak": 20.3,
+   "tail_dB_below_peak": 27.4
+  },
+  {
+   "id": "11",
+   "head_dB_below_peak": 16.1,
+   "tail_dB_below_peak": 15.6
+  },
+  {
+   "id": "12",
+   "head_dB_below_peak": 4.3,
+   "tail_dB_below_peak": 24.1
+  },
+  {
+   "id": "14",
+   "head_dB_below_peak": 3.5,
+   "tail_dB_below_peak": 30.3
+  },
+  {
+   "id": "15",
+   "head_dB_below_peak": 17.5,
+   "tail_dB_below_peak": 27.9
+  },
+  {
+   "id": "HINDI 01",
+   "head_dB_below_peak": 6.0,
+   "tail_dB_below_peak": 17.1
+  },
+  {
+   "id": "HINDI 02",
+   "head_dB_below_peak": 8.3,
+   "tail_dB_below_peak": 9.8
+  },
+  {
+   "id": "HINDI 03",
+   "head_dB_below_peak": 21.5,
+   "tail_dB_below_peak": 22.3
+  },
+  {
+   "id": "HINDI 04",
+   "head_dB_below_peak": 6.2,
+   "tail_dB_below_peak": 10.7
+  },
+  {
+   "id": "HINDI 05",
+   "head_dB_below_peak": 16.8,
+   "tail_dB_below_peak": 7.5
+  },
+  {
+   "id": "HINDI 06",
+   "head_dB_below_peak": 1.5,
+   "tail_dB_below_peak": 26.0
+  },
+  {
+   "id": "HINDI 07",
+   "head_dB_below_peak": 2.4,
+   "tail_dB_below_peak": 18.5
+  },
+  {
+   "id": "HINDI 08",
+   "head_dB_below_peak": 23.7,
+   "tail_dB_below_peak": 27.1
+  },
+  {
+   "id": "HINDI 09",
+   "head_dB_below_peak": 3.2,
+   "tail_dB_below_peak": 15.1
+  },
+  {
+   "id": "HINDI 10",
+   "head_dB_below_peak": 24.8,
+   "tail_dB_below_peak": 21.4
+  },
+  {
+   "id": "HINDI 11",
+   "head_dB_below_peak": 17.8,
+   "tail_dB_below_peak": 17.4
+  },
+  {
+   "id": "HINDI 12",
+   "head_dB_below_peak": 11.8,
+   "tail_dB_below_peak": 22.8
+  },
+  {
+   "id": "HINDI 14",
+   "head_dB_below_peak": 7.0,
+   "tail_dB_below_peak": 21.3
+  },
+  {
+   "id": "HINDI 15",
+   "head_dB_below_peak": 3.2,
+   "tail_dB_below_peak": 20.0
+  }
+ ],
+ "audible": [
+  {
+   "id": "01",
+   "te_voice_over_bed_dB": 18.9,
+   "hi_voice_over_bed_dB": 19.0
+  },
+  {
+   "id": "02",
+   "te_voice_over_bed_dB": 16.5,
+   "hi_voice_over_bed_dB": 17.2
+  },
+  {
+   "id": "03",
+   "te_voice_over_bed_dB": 17.3,
+   "hi_voice_over_bed_dB": 17.4
+  },
+  {
+   "id": "04",
+   "te_voice_over_bed_dB": 25.8,
+   "hi_voice_over_bed_dB": 26.3
+  },
+  {
+   "id": "05",
+   "te_voice_over_bed_dB": 18.6,
+   "hi_voice_over_bed_dB": 19.1
+  },
+  {
+   "id": "06",
+   "te_voice_over_bed_dB": 16.8,
+   "hi_voice_over_bed_dB": 17.5
+  },
+  {
+   "id": "07",
+   "te_voice_over_bed_dB": 17.5,
+   "hi_voice_over_bed_dB": 18.6
+  },
+  {
+   "id": "08",
+   "te_voice_over_bed_dB": 18.1,
+   "hi_voice_over_bed_dB": 16.9
+  },
+  {
+   "id": "09",
+   "te_voice_over_bed_dB": 18.6,
+   "hi_voice_over_bed_dB": 18.4
+  },
+  {
+   "id": "10",
+   "te_voice_over_bed_dB": 17.3,
+   "hi_voice_over_bed_dB": 17.8
+  },
+  {
+   "id": "11",
+   "te_voice_over_bed_dB": 17.3,
+   "hi_voice_over_bed_dB": 17.3
+  },
+  {
+   "id": "12",
+   "te_voice_over_bed_dB": 14.5,
+   "hi_voice_over_bed_dB": 14.8
+  },
+  {
+   "id": "14",
+   "te_voice_over_bed_dB": 17.4,
+   "hi_voice_over_bed_dB": 17.4
+  },
+  {
+   "id": "15",
+   "te_voice_over_bed_dB": 18.3,
+   "hi_voice_over_bed_dB": 18.1
+  },
+  {
+   "id": "e1",
+   "te_voice_over_bed_dB": 10.8,
+   "hi_voice_over_bed_dB": 13.8
+  },
+  {
+   "id": "e2",
+   "te_voice_over_bed_dB": 9.5,
+   "hi_voice_over_bed_dB": 11.0
+  },
+  {
+   "id": "e3",
+   "te_voice_over_bed_dB": 13.5,
+   "hi_voice_over_bed_dB": 15.4
+  },
+  {
+   "id": "hook-beta",
+   "te_voice_over_bed_dB": 38.9,
+   "hi_voice_over_bed_dB": 36.2
+  },
+  {
+   "id": "hook-aaj",
+   "te_voice_over_bed_dB": 224.1,
+   "hi_voice_over_bed_dB": 225.0
+  },
+  {
+   "id": "hook-shout",
+   "te_voice_over_bed_dB": 222.7,
+   "hi_voice_over_bed_dB": 224.2
+  }
+ ],
+ "scenes": [
+  {
+   "id": "01",
+   "scene": "S1",
+   "start": 13.9,
+   "end": 18.61,
+   "scene_end": 33.07,
+   "inside": true
+  },
+  {
+   "id": "02",
+   "scene": "S1",
+   "start": 20.73,
+   "end": 22.96,
+   "scene_end": 33.07,
+   "inside": true
+  },
+  {
+   "id": "03",
+   "scene": "S1",
+   "start": 24.13,
+   "end": 25.93,
+   "scene_end": 33.07,
+   "inside": true
+  },
+  {
+   "id": "04",
+   "scene": "S1",
+   "start": 28.49,
+   "end": 30.47,
+   "scene_end": 33.07,
+   "inside": true
+  },
+  {
+   "id": "05",
+   "scene": "S2",
+   "start": 33.07,
+   "end": 38.13,
+   "scene_end": 47.31,
+   "inside": true
+  },
+  {
+   "id": "06",
+   "scene": "S2",
+   "start": 39.28,
+   "end": 44.84,
+   "scene_end": 47.31,
+   "inside": true
+  },
+  {
+   "id": "07",
+   "scene": "S3",
+   "start": 47.31,
+   "end": 50.85,
+   "scene_end": 56.18,
+   "inside": true
+  },
+  {
+   "id": "08",
+   "scene": "S3",
+   "start": 52.91,
+   "end": 54.58,
+   "scene_end": 56.18,
+   "inside": true
+  },
+  {
+   "id": "09",
+   "scene": "S5",
+   "start": 69.31,
+   "end": 73.23,
+   "scene_end": 89.24,
+   "inside": true
+  },
+  {
+   "id": "10",
+   "scene": "S5",
+   "start": 73.28,
+   "end": 78.31,
+   "scene_end": 89.24,
+   "inside": true
+  },
+  {
+   "id": "11",
+   "scene": "S5",
+   "start": 84.36,
+   "end": 88.06,
+   "scene_end": 89.24,
+   "inside": true
+  },
+  {
+   "id": "12",
+   "scene": "S7",
+   "start": 104.04,
+   "end": 107.16,
+   "scene_end": 120.1,
+   "inside": true
+  },
+  {
+   "id": "14",
+   "scene": "S8",
+   "start": 120.1,
+   "end": 126.43,
+   "scene_end": 140.76,
+   "inside": true
+  },
+  {
+   "id": "15",
+   "scene": "S8",
+   "start": 128.96,
+   "end": 139.03,
+   "scene_end": 140.76,
+   "inside": true
+  },
+  {
+   "id": "e1",
+   "scene": "S7",
+   "start": 108.25,
+   "end": 109.59,
+   "scene_end": 120.1,
+   "inside": true
+  },
+  {
+   "id": "e2",
+   "scene": "S7",
+   "start": 110.34,
+   "end": 111.62,
+   "scene_end": 120.1,
+   "inside": true
+  },
+  {
+   "id": "e3",
+   "scene": "S7",
+   "start": 112.78,
+   "end": 114.59,
+   "scene_end": 120.1,
+   "inside": true
+  }
+ ],
+ "no_hindi": {
+  "residual_outside_te_windows_dB": -240.0,
+  "worst_0.5s_block_dB": -200.0,
+  "worst_at_s": 0,
+  "bed_level_dB": -28.4
+ }
+}

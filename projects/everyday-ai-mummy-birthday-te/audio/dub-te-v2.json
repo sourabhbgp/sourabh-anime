@@ -1,0 +1,473 @@
+{
+ "beats": [
+  {
+   "id": "01",
+   "take": "v2/takes/n-A",
+   "cut": [
+    0.0,
+    4.26
+   ],
+   "tempo": 0.95,
+   "dur": 4.43,
+   "slot": 5.33,
+   "over": -0.9,
+   "file": "voice/v2/beats/01.wav",
+   "speaker": "NARRATOR",
+   "roman": "Ivvala Saurabh valla Amma birthday... Saurabh ki gurte ledu.",
+   "b_start": 0.0,
+   "posted_start": 13.9,
+   "posted_end": 18.33,
+   "hindi_lufs": -17.4,
+   "gain_dB": 3.9,
+   "lufs": -17.4,
+   "tp": -1.5
+  },
+  {
+   "id": "02",
+   "take": "v2/takes/s1-D",
+   "cut": [
+    0.0,
+    2.46
+   ],
+   "tempo": 0.95,
+   "dur": 2.53,
+   "slot": 2.8,
+   "over": -0.27,
+   "file": "voice/v2/beats/02.wav",
+   "speaker": "MUMMY",
+   "roman": "Nanna! Choodu... ela unnanu?",
+   "b_start": 6.83,
+   "posted_start": 20.73,
+   "posted_end": 23.26,
+   "hindi_lufs": -19.5,
+   "gain_dB": 1.8,
+   "lufs": -19.5,
+   "tp": -5.0
+  },
+  {
+   "id": "03",
+   "take": "v2/takes/s1-B",
+   "cut": [
+    4.36,
+    6.05
+   ],
+   "tempo": 1.0,
+   "dur": 1.69,
+   "slot": 1.76,
+   "over": -0.07,
+   "file": "voice/v2/beats/03.wav",
+   "speaker": "BETA",
+   "roman": "Haa haa... baagunnav le.",
+   "b_start": 10.23,
+   "posted_start": 24.13,
+   "posted_end": 25.82,
+   "hindi_lufs": -18.0,
+   "gain_dB": 2.2,
+   "lufs": -18.0,
+   "tp": -2.6
+  },
+  {
+   "id": "04",
+   "take": "v2/takes/s1-C",
+   "cut": [
+    5.46,
+    7.51
+   ],
+   "tempo": 0.9855769230769229,
+   "dur": 2.07,
+   "slot": 2.08,
+   "over": -0.01,
+   "file": "voice/v2/beats/04.wav",
+   "speaker": "MUMMY",
+   "roman": "Nanna, gudiki teesuke...",
+   "b_start": 14.59,
+   "posted_start": 28.49,
+   "posted_end": 30.56,
+   "hindi_lufs": -18.0,
+   "gain_dB": 9.3,
+   "lufs": -18.0,
+   "tp": -6.1
+  },
+  {
+   "id": "05",
+   "take": "v2/takes/s2-A",
+   "cut": [
+    0.21,
+    5.41
+   ],
+   "tempo": 0.95,
+   "dur": 5.47,
+   "slot": 5.81,
+   "over": -0.34,
+   "file": "voice/v2/beats/05.wav",
+   "speaker": "MUMMY",
+   "roman": "Birla Mandir ki vellali. Daarilo sweet shop cheppu... nadichi ela vellali?",
+   "b_start": 19.17,
+   "posted_start": 33.07,
+   "posted_end": 38.54,
+   "hindi_lufs": -18.6,
+   "gain_dB": 6.6,
+   "lufs": -18.6,
+   "tp": -5.3,
+   "phrases": [
+    {
+     "text": "Birla Mandir ki vellali.",
+     "posted_start": 33.07,
+     "posted_end": 34.55
+    },
+    {
+     "text": "Daarilo sweet shop cheppu...",
+     "posted_start": 34.94,
+     "posted_end": 36.65
+    },
+    {
+     "text": "nadichi ela vellali?",
+     "posted_start": 37.32,
+     "posted_end": 38.54
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "take": "v2/test/am-janaki",
+   "cut": [
+    0.0,
+    7.26
+   ],
+   "tempo": 1.0,
+   "dur": 7.2,
+   "slot": 6.53,
+   "over": 0.67,
+   "file": "voice/v2/beats/06.wav",
+   "speaker": "ASKMAPS",
+   "roman": "Nadichi velithe sumaaru twenty-one minutes. Mee daarilo Lakdikapul vastundi, akkada sweet shops unnayi.",
+   "b_start": 25.38,
+   "posted_start": 39.28,
+   "posted_end": 46.48,
+   "hindi_lufs": -18.4,
+   "gain_dB": 3.4,
+   "lufs": -18.4,
+   "tp": -3.6,
+   "phrases": [
+    {
+     "text": "Nadichi velithe sumaaru 21 minutes.",
+     "posted_start": 39.28,
+     "posted_end": 42.09
+    },
+    {
+     "text": "Mee daarilo Lakdikapul vastundi,",
+     "posted_start": 42.52,
+     "posted_end": 44.6
+    },
+    {
+     "text": "akkada sweet shops unnayi.",
+     "posted_start": 44.9,
+     "posted_end": 46.48
+    }
+   ]
+  },
+  {
+   "id": "07",
+   "take": "v2/takes/s3-B",
+   "cut": [
+    0.0,
+    4.84
+   ],
+   "tempo": 0.95,
+   "dur": 5.03,
+   "slot": 5.3,
+   "over": -0.27,
+   "file": "voice/v2/beats/07.wav",
+   "speaker": "MUMMY",
+   "roman": "Idigo Nanna, gudi prasadam. Neeku ishtamaina kaju katli kuda techaanu.",
+   "b_start": 33.41,
+   "posted_start": 47.31,
+   "posted_end": 52.34,
+   "hindi_lufs": -17.9,
+   "gain_dB": 6.0,
+   "lufs": -17.9,
+   "tp": -2.9
+  },
+  {
+   "id": "08",
+   "take": "v2/takes/s3-B",
+   "cut": [
+    5.16,
+    7.02
+   ],
+   "tempo": 1.0,
+   "dur": 1.86,
+   "slot": 1.87,
+   "over": -0.01,
+   "file": "voice/v2/beats/08.wav",
+   "speaker": "BETA",
+   "roman": "Amma, tarvata! Akkada pettey.",
+   "b_start": 39.01,
+   "posted_start": 52.91,
+   "posted_end": 54.77,
+   "hindi_lufs": -18.2,
+   "gain_dB": 1.9,
+   "lufs": -18.2,
+   "tp": -2.5
+  },
+  {
+   "id": "09",
+   "take": "v2/takes/s5-C",
+   "cut": [
+    [
+     [
+      0.0,
+      2.97
+     ],
+     [
+      3.22,
+      5.23
+     ]
+    ],
+    null
+   ],
+   "tempo": 0.9714151006937429,
+   "dur": 5.04,
+   "slot": 5.05,
+   "over": -0.01,
+   "file": "voice/v2/beats/09.wav",
+   "speaker": "MUMMY",
+   "roman": "Nanna! Payasama, carrot halwana? Em cheyamantav... nee kosam?",
+   "b_start": 54.29,
+   "posted_start": 68.19,
+   "posted_end": 73.23,
+   "hindi_lufs": -17.8,
+   "gain_dB": 4.6,
+   "lufs": -17.8,
+   "tp": -1.5
+  },
+  {
+   "id": "10",
+   "take": "v2/takes/s5-C",
+   "cut": [
+    5.56,
+    10.83
+   ],
+   "tempo": 1.0,
+   "dur": 5.27,
+   "slot": 5.08,
+   "over": 0.19,
+   "file": "voice/v2/beats/10.wav",
+   "speaker": "BETA",
+   "roman": "Abba, entamma! Podduti nunchi burra tintunnav! Edo okati chey, game lo unna ippudu!",
+   "b_start": 59.38,
+   "posted_start": 73.28,
+   "posted_end": 78.55,
+   "hindi_lufs": -17.5,
+   "gain_dB": 2.3,
+   "lufs": -17.5,
+   "tp": -1.5
+  },
+  {
+   "id": "11",
+   "take": "v2/takes/s5-B",
+   "cut": [
+    11.21,
+    15.66
+   ],
+   "tempo": 1.0,
+   "dur": 4.45,
+   "slot": 3.88,
+   "over": 0.57,
+   "file": "voice/v2/beats/11.wav",
+   "speaker": "MUMMY",
+   "roman": "Annam pettaanu, kanna... time unnappudu... tinu.",
+   "b_start": 70.46,
+   "posted_start": 84.36,
+   "posted_end": 88.81,
+   "hindi_lufs": -17.1,
+   "gain_dB": 12.0,
+   "lufs": -17.1,
+   "tp": -2.6
+  },
+  {
+   "id": "12",
+   "take": "takes/s7-a",
+   "cut": [
+    0.0,
+    3.17
+   ],
+   "tempo": 0.95,
+   "dur": 3.12,
+   "slot": 3.31,
+   "over": -0.19,
+   "file": "voice/v2/beats/12.wav",
+   "speaker": "NEHA",
+   "roman": "Annayya! Ammaki wish chesaava? Gift enti?",
+   "b_start": 90.14,
+   "posted_start": 104.04,
+   "posted_end": 107.16,
+   "hindi_lufs": -18.3,
+   "gain_dB": 1.0,
+   "lufs": -18.3,
+   "tp": -1.6
+  },
+  {
+   "id": "14",
+   "take": "takes/n-a",
+   "cut": [
+    5.12,
+    11.35
+   ],
+   "tempo": 0.95,
+   "dur": 6.33,
+   "slot": 7.86,
+   "over": -1.53,
+   "file": "voice/v2/beats/14.wav",
+   "speaker": "NARRATOR",
+   "roman": "Eleven daatipoyindi... shops kuda moosesaaru. Amma birthday ayipovadaniki okka gante undi.",
+   "b_start": 106.2,
+   "posted_start": 120.1,
+   "posted_end": 126.43,
+   "hindi_lufs": -17.8,
+   "gain_dB": 4.1,
+   "lufs": -17.8,
+   "tp": -2.2
+  },
+  {
+   "id": "15",
+   "take": "v2/takes/n-A",
+   "cut": [
+    5.0,
+    14.44
+   ],
+   "tempo": 0.95,
+   "dur": 9.92,
+   "slot": 10.8,
+   "over": -0.88,
+   "file": "voice/v2/beats/15.wav",
+   "speaker": "NARRATOR",
+   "roman": "Meeru Saurabh aithe, em chestaru? Comment lo cheppandi. Amma birthday marchipoye mee intlo vaallaki ee video pampandi, part two kosam follow avvandi.",
+   "b_start": 115.06,
+   "posted_start": 128.96,
+   "posted_end": 138.88,
+   "hindi_lufs": -18.2,
+   "gain_dB": 3.5,
+   "lufs": -18.2,
+   "tp": -2.1
+  }
+ ],
+ "echoes": [
+  {
+   "id": "e1",
+   "take": "v2/takes/s1-D",
+   "cut": [
+    1.74,
+    2.46
+   ],
+   "dur": 1.11,
+   "slot": 1.74,
+   "posted_start": 108.25,
+   "posted_end": 109.36,
+   "file": "voice/v2/beats/e1.wav",
+   "speaker": "MUMMY",
+   "roman": "ela unnanu?",
+   "hindi_lufs": -24.0,
+   "lift_dB": 4.0,
+   "lufs": -20.0
+  },
+  {
+   "id": "e2",
+   "take": "v2/takes/s3-B",
+   "cut": [
+    3.42,
+    4.84
+   ],
+   "dur": 1.84,
+   "slot": 2.1,
+   "posted_start": 110.34,
+   "posted_end": 112.18,
+   "file": "voice/v2/beats/e2.wav",
+   "speaker": "MUMMY",
+   "roman": "kaju katli kuda techaanu",
+   "hindi_lufs": -24.0,
+   "lift_dB": 4.0,
+   "lufs": -20.0
+  },
+  {
+   "id": "e3",
+   "take": "v2/takes/s5-C",
+   "cut": [
+    7.22,
+    8.59
+   ],
+   "dur": 1.73,
+   "slot": 1.82,
+   "posted_start": 112.78,
+   "posted_end": 114.51,
+   "file": "voice/v2/beats/e3.wav",
+   "speaker": "BETA",
+   "roman": "podduti nunchi burra tintunnav",
+   "hindi_lufs": -20.0,
+   "lift_dB": 3.0,
+   "lufs": -17.0
+  }
+ ],
+ "hook": [
+  {
+   "piece": "beta",
+   "take": "v2/takes/s5-C",
+   "cut": [
+    0.0,
+    0.58
+   ],
+   "dur": 0.54,
+   "file": "voice/v2/hook-beta.wav",
+   "speaker": "MUMMY",
+   "roman": "Nanna!",
+   "at": 0.0,
+   "ends": 0.54
+  },
+  {
+   "piece": "aaj",
+   "take": "v2/takes/s5-C",
+   "cut": [
+    0.92,
+    2.74
+   ],
+   "dur": 1.87,
+   "file": "voice/v2/hook-aaj.wav",
+   "speaker": "MUMMY",
+   "roman": "Payasama, carrot halwana?",
+   "at": 0.65,
+   "ends": 2.52
+  },
+  {
+   "piece": "shout",
+   "take": "v2/takes/s5-C",
+   "cut": [
+    5.56,
+    8.59
+   ],
+   "dur": 3.03,
+   "file": "voice/v2/hook-shout.wav",
+   "speaker": "BETA",
+   "roman": "Abba, entamma! Podduti nunchi burra tintunnav!",
+   "at": 2.51,
+   "ends": 5.54
+  }
+ ],
+ "voice_track": {
+  "samples": 5594755,
+  "hindi_samples": 5594755,
+  "peak_dBFS": -1.5
+ },
+ "note": "Job 3A v2 beats on the POSTED timeline (seconds). Beats and echoes: posted_start/posted_end. Hook pieces: at/ends are posted seconds too (the hook starts at 0). Mouths: run lipflap on each 'file'. Echoes are lowpassed memory voices over the grey flashes (no mouth). The mix (dub-te-v2.wav) is written after this file.",
+ "mix": {
+  "gain_dB": 6.3,
+  "limit_dB": -1.9,
+  "I_LUFS": -13.9,
+  "TP_dBTP": -1.5,
+  "dur": 140.765,
+  "bed_dur": 140.765,
+  "posted": {
+   "I_LUFS": -14.1,
+   "TP_dBTP": -1.5
+  }
+ }
+}

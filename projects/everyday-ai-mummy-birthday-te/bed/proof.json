@@ -1,0 +1,205 @@
+{
+ "hook_rebuilt_vs_hook.wav": {
+  "signal_dB": -19.84,
+  "residual_dB": -240.0
+ },
+ "b_rebuilt_vs_mix-full.wav": {
+  "signal_dB": -17.32,
+  "residual_dB": -240.0,
+  "gain_dB": 6.3,
+  "limit_dB": -1.9,
+  "passes": [
+   [
+    6.0,
+    -1.9,
+    -14.3,
+    -1.9
+   ],
+   [
+    6.3,
+    -1.9,
+    -14.1,
+    -1.9
+   ]
+  ]
+ },
+ "posted_c_vs_hook+B_rebuilt": {
+  "aac_lag_samples": 0,
+  "signal_dB": -17.52,
+  "residual_dB": -57.1
+ },
+ "posted_c_minus_bed_(=voice_part)": {
+  "signal_dB": -17.52,
+  "residual_dB": -18.18
+ },
+ "per_line": [
+  {
+   "line": "H beta",
+   "t": 0.15,
+   "posted_dB": -18.7,
+   "bed_dB": -52.3,
+   "voice_in_posted_dB": -18.7,
+   "rebuild_residual_dB": -68.4
+  },
+  {
+   "line": "H aaj",
+   "t": 0.8,
+   "posted_dB": -14.9,
+   "bed_dB": -240.0,
+   "voice_in_posted_dB": -14.9,
+   "rebuild_residual_dB": -63.4
+  },
+  {
+   "line": "H shout",
+   "t": 2.66,
+   "posted_dB": -16.3,
+   "bed_dB": -240.0,
+   "voice_in_posted_dB": -16.3,
+   "rebuild_residual_dB": -63.1
+  },
+  {
+   "line": "01-yaad",
+   "t": 13.9,
+   "posted_dB": -14.7,
+   "bed_dB": -31.1,
+   "voice_in_posted_dB": -14.8,
+   "rebuild_residual_dB": -52.9
+  },
+  {
+   "line": "02-kaisi",
+   "t": 20.73,
+   "posted_dB": -16.8,
+   "bed_dB": -31.7,
+   "voice_in_posted_dB": -17.0,
+   "rebuild_residual_dB": -57.2
+  },
+  {
+   "line": "03-theek",
+   "t": 24.13,
+   "posted_dB": -16.4,
+   "bed_dB": -33.0,
+   "voice_in_posted_dB": -16.5,
+   "rebuild_residual_dB": -49.7
+  },
+  {
+   "line": "04-mandir-le",
+   "t": 28.49,
+   "posted_dB": -14.0,
+   "bed_dB": -36.9,
+   "voice_in_posted_dB": -14.1,
+   "rebuild_residual_dB": -58.2
+  },
+  {
+   "line": "05-birla",
+   "t": 33.07,
+   "posted_dB": -14.9,
+   "bed_dB": -30.9,
+   "voice_in_posted_dB": -15.0,
+   "rebuild_residual_dB": -55.1
+  },
+  {
+   "line": "06-paidal",
+   "t": 39.28,
+   "posted_dB": -15.3,
+   "bed_dB": -30.3,
+   "voice_in_posted_dB": -15.5,
+   "rebuild_residual_dB": -57.8
+  },
+  {
+   "line": "07-prasad",
+   "t": 47.31,
+   "posted_dB": -14.6,
+   "bed_dB": -32.6,
+   "voice_in_posted_dB": -14.7,
+   "rebuild_residual_dB": -52.7
+  },
+  {
+   "line": "08-baad-mein",
+   "t": 52.91,
+   "posted_dB": -16.9,
+   "bed_dB": -31.8,
+   "voice_in_posted_dB": -17.1,
+   "rebuild_residual_dB": -56.1
+  },
+  {
+   "line": "09-kheer",
+   "t": 68.18,
+   "posted_dB": -15.6,
+   "bed_dB": -32.0,
+   "voice_in_posted_dB": -15.7,
+   "rebuild_residual_dB": -55.1
+  },
+  {
+   "line": "10-dimaag",
+   "t": 73.28,
+   "posted_dB": -15.9,
+   "bed_dB": -31.9,
+   "voice_in_posted_dB": -16.0,
+   "rebuild_residual_dB": -54.3
+  },
+  {
+   "line": "11-khaana",
+   "t": 84.36,
+   "posted_dB": -14.5,
+   "bed_dB": -30.0,
+   "voice_in_posted_dB": -14.6,
+   "rebuild_residual_dB": -59.9
+  },
+  {
+   "line": "12-neha",
+   "t": 104.04,
+   "posted_dB": -17.8,
+   "bed_dB": -30.9,
+   "voice_in_posted_dB": -18.0,
+   "rebuild_residual_dB": -61.7
+  },
+  {
+   "line": "e1",
+   "t": 108.25,
+   "posted_dB": -21.0,
+   "bed_dB": -29.2,
+   "voice_in_posted_dB": -21.7,
+   "rebuild_residual_dB": -68.8
+  },
+  {
+   "line": "e2",
+   "t": 110.34,
+   "posted_dB": -20.6,
+   "bed_dB": -29.3,
+   "voice_in_posted_dB": -21.3,
+   "rebuild_residual_dB": -66.5
+  },
+  {
+   "line": "e3",
+   "t": 112.78,
+   "posted_dB": -17.6,
+   "bed_dB": -29.4,
+   "voice_in_posted_dB": -17.9,
+   "rebuild_residual_dB": -67.8
+  },
+  {
+   "line": "14-ghanta",
+   "t": 120.1,
+   "posted_dB": -14.6,
+   "bed_dB": -29.8,
+   "voice_in_posted_dB": -14.7,
+   "rebuild_residual_dB": -54.5
+  },
+  {
+   "line": "15-follow",
+   "t": 128.96,
+   "posted_dB": -15.5,
+   "bed_dB": -30.9,
+   "voice_in_posted_dB": -15.6,
+   "rebuild_residual_dB": -52.0
+  }
+ ],
+ "loudness_bed-full": {
+  "I_LUFS": -22.4,
+  "TP_dBTP": -1.5
+ },
+ "loudness_posted": {
+  "I_LUFS": -14.1,
+  "TP_dBTP": -1.5
+ }
+}

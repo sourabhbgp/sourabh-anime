@@ -1,0 +1,160 @@
+<!doctype html>
+<html><head><meta charset="UTF-8" /></head><body>
+<template>
+<style>
+@font-face { font-family: "Baloo 2"; font-weight: 800; src: url("assets/fonts/baloo2-latin-800.woff2") format("woff2"); }
+@font-face { font-family: "Baloo 2"; font-weight: 600; src: url("assets/fonts/baloo2-latin-600.woff2") format("woff2"); }
+[id="s4-root"] { position: absolute; inset: 0; }
+.stage { position: absolute; inset: 0; overflow: hidden; background: #1E140E; }
+.shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+.kb { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.kb img.panel, img.panel { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: block; }
+.shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,10,4,.22) 0%, rgba(20,10,4,0) 14%, rgba(20,10,4,0) 78%, rgba(20,10,4,.26) 100%); }
+.ui { font-family: "Baloo 2", sans-serif; color: #2B2340; }
+/* our own lock screen (856 x 1680): plain soft wallpaper, time, notification cards */
+.lock { position: absolute; left: 0; top: 0; width: 856px; height: 1680px; overflow: hidden;
+  background: radial-gradient(circle at 22% 18%, #F4B6A6 0%, rgba(244,182,166,0) 46%), radial-gradient(circle at 82% 42%, #B8A5DD 0%, rgba(184,165,221,0) 52%),
+              radial-gradient(circle at 30% 86%, #F0C68E 0%, rgba(240,198,142,0) 50%), radial-gradient(circle at 78% 92%, #D99BB8 0%, rgba(217,155,184,0) 45%), #CDB8D3; }
+.lock .lk { position: absolute; left: 50%; top: 70px; width: 40px; height: 52px; margin-left: -20px; }
+.lock .tm { position: absolute; left: 0; right: 0; top: 128px; text-align: center; font-weight: 600; font-size: 176px; line-height: 1; color: #FFFFFF; text-shadow: 0 4px 18px rgba(80,40,70,.25); }
+.card { position: absolute; left: 40px; width: 776px; height: 190px; border-radius: 42px; background: rgba(255,255,255,.90); box-shadow: 0 10px 30px rgba(70,40,70,.18); }
+.card .av { position: absolute; left: 28px; top: 30px; width: 92px; height: 92px; border-radius: 50%; color: #fff; font-weight: 800; font-size: 50px; line-height: 104px; text-align: center; }
+.card .nm { position: absolute; left: 144px; top: 24px; font-weight: 800; font-size: 40px; line-height: 1.1; color: #2B2340; }
+.card .ab { position: absolute; right: 32px; top: 30px; font-weight: 600; font-size: 32px; line-height: 1.1; color: #8C8398; }
+.card .tx { position: absolute; left: 144px; top: 86px; font-weight: 600; font-size: 46px; line-height: 1.15; color: #2B2340; white-space: nowrap; }
+.off { position: absolute; left: 0; top: 0; width: 856px; height: 1680px; background: linear-gradient(160deg, #1B1A22 0%, #121118 55%, #18171F 100%); }
+.off i { position: absolute; left: -200px; top: 0; width: 520px; height: 1900px; background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.06), rgba(255,255,255,0)); transform: rotate(18deg); }
+/* full-frame phone */
+.fs-bg { position: absolute; left: -60px; top: -60px; width: 1200px; height: 2040px; object-fit: cover; filter: blur(22px) brightness(.72) saturate(1.05); }
+.fs-ph { position: absolute; left: 92px; top: 150px; width: 896px; height: 1720px; border-radius: 86px; background: #1F1B24; box-shadow: 0 30px 70px rgba(20,8,2,.55); }
+.fs-scr { position: absolute; left: 20px; top: 20px; width: 856px; height: 1680px; border-radius: 68px; overflow: hidden; }
+.fs-notch { position: absolute; left: 50%; top: 22px; width: 150px; height: 34px; margin-left: -75px; border-radius: 17px; background: #1F1B24; }
+/* the same lock screen warped onto the phone in the over-the-shoulder art (oversized; the front layer masks it) */
+.scr { position: absolute; left: 0; top: 0; width: 856px; height: 1680px; overflow: hidden; transform-origin: 0 0;
+  transform: matrix3d(0.21976399,-0.06147464,0,-0.00009613,-0.11904092,0.18478173,0,-0.00007156,0,0,1,0,585.844,990.844,0,1); }
+.mote { position: absolute; width: 9px; height: 9px; border-radius: 50%; background: rgba(255,226,180,.85); box-shadow: 0 0 10px 4px rgba(255,210,150,.45); }
+</style>
+<div id="s4-root" data-composition-id="s4" data-width="1080" data-height="1920">
+<div class="stage">
+
+<!-- 1. full-frame: her phone, the wishes arrive one by one -->
+<div class="shot" id="s4-fs"><img class="fs-bg" src="assets/img/v8/s4i-ots.png" alt="" /><div class="kb" id="s4-fskb">
+  <div class="fs-ph"><div class="fs-scr ui"><div class="lock">
+    <svg class="lk" viewBox="0 0 40 52"><rect x="4" y="22" width="32" height="26" rx="6" fill="#fff"/><path d="M11 22 V15 A9 9 0 0 1 29 15 V22" stroke="#fff" stroke-width="5" fill="none"/></svg>
+    <div class="tm">12:10</div>
+    <div class="card" id="s4-fc0" style="top:470px"><div class="av" style="background:#0E8C8C">N</div><div class="nm">Neha</div><div class="ab">ippude</div><div class="tx">Happy birthday Amma!</div></div>
+    <div class="card" id="s4-fc1" style="top:685px"><div class="av" style="background:#E2457A">C</div><div class="nm">Chinni</div><div class="ab">ippude</div><div class="tx" style="font-size:39px">Puttinaroju subhakankshalu Akka!</div></div>
+    <div class="card" id="s4-fc2" style="top:900px"><div class="av" style="background:#F28C28">P</div><div class="nm">Pakkinti aunty</div><div class="ab">ippude</div><div class="tx">Happy birthday aunty garu!</div></div>
+  </div><div class="fs-notch"></div></div></div>
+  <!-- her hand: fingertips on the left edge, thumb and palm at the bottom, gold bangles, a sliver of saree -->
+  <svg viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible">
+    <defs><linearGradient id="s4-fsk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6B57A"/><stop offset=".6" stop-color="#EE9C5C"/><stop offset="1" stop-color="#D9834A"/></linearGradient>
+      <linearGradient id="s4-fgold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE08A"/><stop offset=".5" stop-color="#E9B23C"/><stop offset="1" stop-color="#B47A1C"/></linearGradient></defs>
+    <path d="M-20 1980 L-20 1700 C80 1640 160 1700 260 1800 L330 1980 Z" fill="#D81B6A" stroke="#2A1810" stroke-width="6"/>
+    <path d="M-20 1760 C70 1710 150 1750 230 1830" stroke="#E9B23C" stroke-width="26" fill="none"/>
+    <g stroke="#2A1810" stroke-width="6" stroke-linejoin="round">
+      <path d="M60 1250 C92 1236 118 1252 116 1282 L112 1330 C110 1356 84 1366 62 1356 Z" fill="url(#s4-fsk)"/>
+      <path d="M56 1400 C92 1384 120 1402 118 1434 L114 1484 C112 1510 84 1520 60 1510 Z" fill="url(#s4-fsk)"/>
+      <path d="M58 1554 C92 1540 118 1558 116 1588 L112 1632 C108 1656 82 1664 60 1654 Z" fill="url(#s4-fsk)"/>
+      <path d="M380 1990 C420 1880 520 1810 640 1790 C720 1720 790 1640 860 1610 C900 1594 930 1612 922 1650 C910 1700 860 1770 820 1830 C860 1880 880 1940 880 1990 Z" fill="url(#s4-fsk)"/>
+    </g>
+    <path d="M700 1740 C730 1730 760 1734 780 1748" stroke="#B9774A" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M868 1622 C890 1614 908 1622 910 1640" stroke="#FBD7B8" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <g stroke="#7A4E12" stroke-width="4">
+      <path d="M560 1890 C600 1810 700 1790 800 1822 L806 1858 C716 1830 626 1846 590 1906 Z" fill="url(#s4-fgold)"/>
+      <path d="M584 1934 C624 1856 726 1840 816 1872 L818 1906 C740 1882 652 1896 612 1950 Z" fill="url(#s4-fgold)"/>
+    </g>
+  </svg>
+</div></div>
+
+<!-- 2. (long version only) she smiles down at the wishes -->
+<div class="shot" id="s4-look" style="opacity:0"><div class="kb" id="s4-lookkb"><img class="panel" src="assets/img/v8/s4i-look.png" alt="" /><img class="panel" src="assets/img/v8/s4i-look-box.png" alt="" />
+  <div id="s4-lglow" style="position:absolute;inset:0;mix-blend-mode:screen;opacity:0;background:radial-gradient(ellipse 330px 300px at 565px 880px, rgba(255,205,130,.85) 0%, rgba(255,190,110,.35) 45%, rgba(255,180,100,0) 100%), radial-gradient(ellipse 200px 230px at 582px 740px, rgba(255,200,140,.4) 0%, rgba(255,190,120,0) 100%)"></div></div></div>
+
+<!-- 3. over her shoulder: the wishes on her phone, she looks up at him, back to her, laughing on his call; click, screen off -->
+<div class="shot" id="s4-ots" style="opacity:0"><div class="kb" id="s4-otskb">
+  <img class="panel" src="assets/img/v8/s4i-ots.png" alt="" />
+  <div class="scr ui"><div class="lock">
+    <svg class="lk" viewBox="0 0 40 52"><rect x="4" y="22" width="32" height="26" rx="6" fill="#fff"/><path d="M11 22 V15 A9 9 0 0 1 29 15 V22" stroke="#fff" stroke-width="5" fill="none"/></svg>
+    <div class="tm">12:10</div>
+    <div class="card" style="top:470px"><div class="av" style="background:#0E8C8C">N</div><div class="nm">Neha</div><div class="ab">ippude</div><div class="tx">Happy birthday Amma!</div></div>
+    <div class="card" style="top:685px"><div class="av" style="background:#E2457A">C</div><div class="nm">Chinni</div><div class="ab">ippude</div><div class="tx" style="font-size:39px">Puttinaroju subhakankshalu Akka!</div></div>
+    <div class="card" style="top:900px"><div class="av" style="background:#F28C28">P</div><div class="nm">Pakkinti aunty</div><div class="ab">ippude</div><div class="tx">Happy birthday aunty garu!</div></div>
+  </div><div class="off" id="s4-off"><i></i></div></div>
+  <img class="panel" src="assets/img/v8/s4i-ots-front.png" alt="" />
+  <img class="panel" src="assets/img/v8/s4i-ots-box.png" alt="" />
+</div><div id="s4-cool" style="position:absolute;inset:0;background:rgba(40,48,80,.14)"></div></div>
+
+<!-- 4. pillow: the table, the box unopened, the gajra wilting; afternoon turns to evening -->
+<div class="shot" id="s4-pil" style="opacity:0"><div class="kb" id="s4-pilkb">
+  <img class="panel" src="assets/img/v8/s4i-pillow.png" alt="" />
+  <img class="panel" id="s4-pdim" src="assets/img/v8/s4i-pillow.png" alt="" style="filter:saturate(.72) brightness(.82) contrast(1.04)" />
+  <div class="mote" id="s4-m0" style="left:700px;top:380px"></div><div class="mote" id="s4-m1" style="left:820px;top:250px;width:7px;height:7px"></div>
+  <div class="mote" id="s4-m2" style="left:905px;top:520px"></div><div class="mote" id="s4-m3" style="left:760px;top:640px;width:6px;height:6px"></div>
+  <div class="mote" id="s4-m4" style="left:985px;top:330px;width:7px;height:7px"></div>
+</div>
+  <div id="s4-dusk" style="position:absolute;inset:0;mix-blend-mode:multiply;background:linear-gradient(205deg, rgba(255,255,255,0) 0%, rgba(150,150,200,.25) 35%, rgba(52,60,128,.62) 100%)"></div>
+  <div id="s4-sun" style="position:absolute;inset:0;mix-blend-mode:overlay;background:radial-gradient(circle 760px at 960px 230px, rgba(255,128,30,.75) 0%, rgba(255,128,30,0) 72%)"></div>
+  <div id="s4-vig" style="position:absolute;inset:0;background:radial-gradient(ellipse 760px 1150px at 50% 56%, rgba(12,10,26,0) 55%, rgba(12,10,26,.5) 100%)"></div>
+</div>
+
+<div class="shade"></div>
+</div></div>
+<script>
+window.__timelines = window.__timelines || {};
+(function () {
+  // All shot times live here. LONG = true (in use, 2026-10-02): the paced 12.0 s version, reel 49.0 to 61.0. LONG = false is the old 6.0 s cut (drops the "she smiles reading" panel).
+  const LONG = true;
+  const T = LONG
+    ? { dur: 12.0, cards: [0.3, 1.4, 2.5], look: [3.0, 5.0], ots: 5.0, click: 6.9, pil: 7.4, grade: [7.9, 9.4] }
+    : { dur: 6.0, cards: [0.25, 0.95, 1.65], look: null, ots: 2.4, click: 3.85, pil: 4.1, grade: [4.4, 5.9] };
+  const SID = "s4", DUR = T.dur, DIS = 0.5;
+  const P = (n) => document.querySelector('[id="' + SID + "-" + n + '"]');
+  const tl = gsap.timeline({ paused: true });
+  const set0 = (el, v) => { gsap.set(el, v); tl.set(el, v, 0); };
+
+  // ---- cuts: hard cut fs -> (look) -> ots; soft dissolve ots -> pillow ----
+  set0(P("fs"), { opacity: 1 }); set0(P("look"), { opacity: 0 }); set0(P("ots"), { opacity: 0 }); set0(P("pil"), { opacity: 0 });
+  const fsEnd = T.look ? T.look[0] : T.ots;
+  if (T.look) { tl.set(P("fs"), { opacity: 0 }, T.look[0]); tl.set(P("look"), { opacity: 1 }, T.look[0]); tl.set(P("look"), { opacity: 0 }, T.look[1]); }
+  tl.set(P("fs"), { opacity: 0 }, T.ots); tl.set(P("ots"), { opacity: 1 }, T.ots);
+  tl.to(P("pil"), { opacity: 1, duration: DIS, ease: "sine.inOut" }, T.pil);
+  tl.set(P("ots"), { opacity: 0 }, T.pil + DIS);
+
+  // ---- 1. full-frame phone: slow push, the wishes slide in softly (no bounce) ----
+  gsap.set(P("fskb"), { transformOrigin: "540px 760px" }); set0(P("fskb"), { scale: 1.0, y: 0 });
+  tl.to(P("fskb"), { scale: 1.03, y: -10, duration: fsEnd, ease: "sine.inOut" }, 0);
+  T.cards.forEach((t, i) => { set0(P("fc" + i), { opacity: 0, y: 36 }); tl.to(P("fc" + i), { opacity: 1, y: 0, duration: 0.5, ease: "sine.out" }, t); });
+
+  // ---- 2. (long) she smiles at the phone: slow push on her ----
+  set0(P("lookkb"), { scale: 1.0 });
+  if (T.look) { gsap.set(P("lookkb"), { transformOrigin: "580px 715px" }); tl.to(P("lookkb"), { scale: 1.10, duration: T.look[1] - T.look[0], ease: "sine.inOut" }, T.look[0]);
+    set0(P("lglow"), { opacity: 0 }); tl.to(P("lglow"), { opacity: 0.7, duration: 0.7, ease: "sine.inOut" }, T.look[0] + 0.1); }
+
+  // ---- 3. over the shoulder: the frame lifts slowly from her phone to him (her look up), click, screen off ----
+  const otsLen = T.pil + DIS - T.ots;
+  gsap.set(P("otskb"), { transformOrigin: "540px 960px" }); set0(P("otskb"), { scale: 1.07, y: -58 });
+  tl.to(P("otskb"), { scale: 1.04, y: 34, duration: otsLen, ease: "sine.inOut" }, T.ots);
+  // (no head bob on his laugh: a moving cut-out of the still shook the room; the slow lift carries the shot)
+  // the hurt: a faint cool wash comes in as she looks up
+  set0(P("cool"), { opacity: 0 }); tl.to(P("cool"), { opacity: 1, duration: 1.0, ease: "sine.inOut" }, T.click - 0.7);
+  set0(P("off"), { opacity: 0 }); tl.to(P("off"), { opacity: 1, duration: 0.12, ease: "none" }, T.click);
+
+  // ---- 4. pillow: slow push on the box and the gajra; the light goes from afternoon to evening ----
+  gsap.set(P("pilkb"), { transformOrigin: "644px 1150px" }); set0(P("pilkb"), { scale: 1.0 });
+  tl.to(P("pilkb"), { scale: 1.035, duration: DUR - T.pil, ease: "sine.inOut" }, T.pil);
+  const gl = T.grade[1] - T.grade[0];
+  ["pdim", "dusk", "vig"].forEach((n) => { set0(P(n), { opacity: 0 }); tl.to(P(n), { opacity: 1, duration: gl, ease: "sine.inOut" }, T.grade[0]); });
+  set0(P("sun"), { opacity: 0.15 }); tl.to(P("sun"), { opacity: 1, duration: gl, ease: "sine.inOut" }, T.grade[0]);
+  // dust motes drifting in the window light (the one small movement in the hold)
+  [[0, -46, -14], [1, -38, 10], [2, -52, -8], [3, -30, 12], [4, -44, -16]].forEach(([i, dy, dx]) => {
+    set0(P("m" + i), { opacity: 0, x: 0, y: 0 });
+    tl.to(P("m" + i), { opacity: 0.8, duration: 0.8, ease: "sine.inOut" }, T.pil + 0.2 + i * 0.15);
+    tl.to(P("m" + i), { x: dx, y: dy, duration: DUR - T.pil, ease: "none" }, T.pil);
+  });
+
+  tl.set({}, {}, DUR);
+  window.__timelines[SID] = tl;
+})();
+</script>
+</template></body></html>

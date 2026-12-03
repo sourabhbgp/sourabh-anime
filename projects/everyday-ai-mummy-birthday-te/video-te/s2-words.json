@@ -1,0 +1,13 @@
+{
+ "_note": "Scene times (S2 starts at posted 33.067). t = when the word is spoken (the card shows it at t - 0.1). Measured on voice/v2/beats/05.wav and 06.wav: Whisper word stamps (words/v2-05.json, v2-06.json) with onsets after pauses taken from the loudness runs. Her words (q, oq) follow the voice. Ask Maps' answer runs about 0.65 s later than the Hindi one under the same cuts, so on fa, r and j the later words are pulled earlier (text typed ahead of the voice, as an assistant's reply streams) so each card shows its whole sentence before the cut. Spoken onsets are kept in 'spoken'.",
+ "T_OTS": 1.70,
+ "q":  [{"w": "Birla", "t": 0.44, "spoken": 0.0}, {"w": "Mandir", "t": 0.50, "spoken": 0.48}, {"w": "ki", "t": 0.86, "spoken": 0.86}, {"w": "vellali.", "t": 0.94, "spoken": 0.92}],
+ "oq": [{"w": "Daarilo", "t": 1.87, "spoken": 1.87}, {"w": "sweet", "t": 2.48, "spoken": 2.48}, {"w": "shop", "t": 3.04, "spoken": 3.04}, {"w": "cheppu...", "t": 3.24, "spoken": 3.24}],
+ "oq_bars": [1.87, 3.65],
+ "fsq": "...nadichi ela vellali?",
+ "fa": [{"w": "Nadichi", "t": 6.21, "spoken": 6.21}, {"w": "velithe", "t": 6.69, "spoken": 6.69}, {"w": "sumaaru", "t": 7.05, "spoken": 7.09}, {"w": "21", "t": 7.30, "spoken": 7.87}, {"w": "minutes.", "t": 7.55, "spoken": 8.23}],
+ "fa_bars": [6.21, 9.03],
+ "r":  [{"w": "Mee", "t": 9.44, "spoken": 9.44}, {"w": "daarilo", "t": 9.59, "spoken": 9.59}, {"w": "Lakdikapul", "t": 9.99, "spoken": 9.99, "pink": true}, {"w": "vastundi,", "t": 10.35, "spoken": 10.99}],
+ "sl": [[8.80, 0.8], [9.65, 0.7], [10.25, 0.4], [11.87, 0.8]],
+ "j":  [{"w": "akkada", "t": 11.55, "spoken": 11.87}, {"w": "sweet", "t": 11.85, "spoken": 12.39, "pink": true}, {"w": "shops", "t": 12.02, "spoken": 12.79, "pink": true}, {"w": "unnayi.", "t": 12.22, "spoken": 13.09}]
+}
