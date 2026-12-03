@@ -1,0 +1,984 @@
+{
+ "repo": "datasets/sourabhbgp1994/sourabh-anime-media",
+ "commit": "96411a9da18d07ee71528b5a0d13262695a407a0",
+ "files": [
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/audio/b-te-v2.wav",
+   "size": 24358198,
+   "sha256": "ef350425576ebc6bd067129d8a922374f0a2552754f6c08c11e18600fc0bb332",
+   "git_sha1": "d64320a7304f2e0a8e1aed49d003e00250e486cd"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/audio/dub-te-v2.mp3",
+   "size": 3380013,
+   "sha256": "f60044829ba1cdbda396713c7af7f739dfbf1e1fec66094403180889eecf56a7",
+   "git_sha1": "4d688c847db7bfd66dddf136021a837c28e40386"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/audio/dub-te-v2.wav",
+   "size": 27026998,
+   "sha256": "6681f6fb844d01c1b5d04530a3b1a5d77f21373195c986b9154edba0e987823e",
+   "git_sha1": "9e538376f0ec481b208e85dd84134d6ee6fa0dbb"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/audio/hook-te-v2.wav",
+   "size": 2670798,
+   "sha256": "f3ecf220bc58a925422411b4b40d3826cc01eee632ee1914cbc5a38566762272",
+   "git_sha1": "cc401164be230603900bfc01c36ac8e9e04fc53c"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/bed/b-bed.wav",
+   "size": 24358198,
+   "sha256": "85f5adf08325133e8af49816e92e2c8c0d88a8dd77426e2ebedaf52a2166f229",
+   "git_sha1": "c88476ff5469f1df6c426e07700a6fa721d03ff2"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/bed/b-rebuilt.wav",
+   "size": 24358198,
+   "sha256": "453443ff2100a53beb17a24728194d84c9ea2243a9136e2420f1e17ca39d1e16",
+   "git_sha1": "dbc4f71db6caf9368179bcb84c3396803a43f477"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/bed/bed-full.mp3",
+   "size": 3380013,
+   "sha256": "67f388bf05c9cdab306b298b9f35ef31e2c199ffc82627eee74e09abc0fd8864",
+   "git_sha1": "6972d0c0a37d1b86583177a55bde97c5bec612db"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/bed/bed-full.wav",
+   "size": 27026998,
+   "sha256": "f138366c7406c85935021818f1a4ce579ed6fbb5e764b6ae535f5fa74362a236",
+   "git_sha1": "2c08294ef86cc91866d31f5fc5fc16ad7260221c"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/bed/hook-bed.wav",
+   "size": 2670798,
+   "sha256": "82b5b3fd1c5409bb5b62ea914c83e34e6e2db81184758cb2488d2a9fabdfeded",
+   "git_sha1": "71675e46708c7f3d26f8d759f06d8831f175495c"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/bed/hook-rebuilt.wav",
+   "size": 2670798,
+   "sha256": "ba20f1b0377a538e2a689e1b90c38b42f7c7362cf0faa5303b8f9d99fbf48a41",
+   "git_sha1": "d57ca9efd15d7e1e77c1dfb42e1bb2ed34ce880a"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/media/view/PREVIEW-te-v2.mp4",
+   "size": 123074350,
+   "sha256": "5f0977a3199e43c5ad3224ec30e9dee5659eca6f7f735816036e54e45344f815",
+   "git_sha1": "a806d8f96f9fec92c21235d2e4b97df0402e9ee5"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/video-te/assets/fonts/baloo2-devanagari-600.woff2",
+   "size": 65912,
+   "sha256": "1ee3c4bc8b0c91b004a3d8e30cba582e6ac05eeab9767175f56a81644b4469a1",
+   "git_sha1": "f1c4231b07403b4f23b5118faca955cd37eb4b20"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/video-te/assets/fonts/baloo2-devanagari-800.woff2",
+   "size": 56996,
+   "sha256": "f997772fad84e3e975ebe472919536901adffeed9be5c9ecff72db84e3a58630",
+   "git_sha1": "df95a57ddab4bcf7981eaa66050317bceed31e9e"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/video-te/assets/fonts/baloo2-latin-600.woff2",
+   "size": 19496,
+   "sha256": "ffc22b431dcb01372be1986bc472bd400bbcb56b712a863c3abec7f8302e1bdd",
+   "git_sha1": "3a8a59970e507eae3b1788b4cbdfb60083abea4e"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/video-te/assets/fonts/baloo2-latin-800.woff2",
+   "size": 18632,
+   "sha256": "3e36c57e37bda5b5f28cf10636d6d3aed4de5250df923f1b203b64ad857c79a7",
+   "git_sha1": "1e41e13dc11ec9247360a1f6a27018f539fd52f0"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/video-te/assets/fonts/bebasneue-regular.ttf",
+   "size": 61400,
+   "sha256": "08e4623805102d819f58601e46e345648846075e363b2ceb23313c2d1c83ec73",
+   "git_sha1": "c328c6e08b20a20a1de47d823e007ee73812a438"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/video-te/assets/fonts/cinzel-latin-600.woff2",
+   "size": 15228,
+   "sha256": "37543dc7dab57876ceccbd51df4014106d9f847211b39eb9b6a33ef6c7c67b5a",
+   "git_sha1": "b48b9120f651e002e07969affacd52f770610e5e"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/video-te/assets/fonts/gaegu-700.ttf",
+   "size": 2961780,
+   "sha256": "e48f58ff3e4163f5a8163de982556b0c4343e4e3b5584df2d14f79737fca60ae",
+   "git_sha1": "3363943bcbb8baac994976d97d14bf91d63e78cd"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/video-te/assets/fonts/greatvibes-latin-400.woff2",
+   "size": 29596,
+   "sha256": "0237c8316409c1e4c267156adcc6b17a1d5573320efa45b707fe39989ac3874b",
+   "git_sha1": "a4140228435b0c425b566882c59108c46deca3cf"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/video-te/assets/fonts/playfair-latin-800i.woff2",
+   "size": 23156,
+   "sha256": "dd0d16ee5b7356f18e746f2eabedc2c4621e5a1412e6ac94e7da6367133e5bdb",
+   "git_sha1": "405f9f6e5e58bd19a389d9ee389df8c2c88dcf4f"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/video-te/out/te-b-s2-v2.mp4",
+   "size": 18936184,
+   "sha256": "8a1d47a4bdaeef0399862bddb54b3e6c216cc400380e1428722e1bef335cbcb1",
+   "git_sha1": "76a4f8268665e4907aa5af652bf3857e7748d674"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/video-te/out/te-b-s5-v2.mp4",
+   "size": 35654645,
+   "sha256": "1558cc67330259b705932b5c94061c801a48b09f0a42af66d93b1f4817e0aa60",
+   "git_sha1": "522412df11604a05f794336a4f8e49c50fc15572"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/video-te/out/te-b-s7-v2.mp4",
+   "size": 22086352,
+   "sha256": "678f2942b5d28db905c6fefb2bed6ed483b5a60747e9d344ffbcbf923418ebce",
+   "git_sha1": "18cca3817e9238a83fab35376f29107fa091f429"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/video-te/out/te-hook-c-v2.mp4",
+   "size": 24747415,
+   "sha256": "84a48b8ec04f19e910fe43d9cb7b33552b47128b0c763811a17337b636840572",
+   "git_sha1": "9662affd4a46cd193e15d5fb14a888b96d07ac8c"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/video-te/out/te-s1-v2.mp4",
+   "size": 30702578,
+   "sha256": "c39cd94b2354e25a5e9f41f8307ee5e8d1fe9294b9756768f658b0b22c4bc646",
+   "git_sha1": "1ce4e284f4f01f7ba12fd4368d2f905b9d932ab6"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/video-te/out/te-s3-v2.mp4",
+   "size": 16401848,
+   "sha256": "2b5640c2893355065b9f80ab4ae0682df33e80d14ec975d98564fcb8e7270b1a",
+   "git_sha1": "6035289b3cad5198f7d600862491528adbd09d5e"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/video-te/out/te-s4-v2.mp4",
+   "size": 16080285,
+   "sha256": "5e1bccf89ab56db0ae7800b6cb15044139816f66433d9dee84d8ceda094612b0",
+   "git_sha1": "4dc78352dc05d5da1f90a12856e35cea4d872d7e"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/video-te/out/te-s8-v2.mp4",
+   "size": 20643704,
+   "sha256": "5f0d72a57ff21668de2c31abfcd7505d88631e9296d6b3db1683b66c8050bac8",
+   "git_sha1": "f7d96ccdc0ac450fff7ff74d64a17856d73dc0c0"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/beats/01.wav",
+   "size": 830888,
+   "sha256": "5971bcd18b2c0329bb6f7eec79f690510184ecdede9f4f8a611dcdcf97679cae",
+   "git_sha1": "01bf662c360c21903b5ed1942ffe2919dc55bdee"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/beats/02.wav",
+   "size": 392820,
+   "sha256": "c8420211e392429caabb92de8251772e855339d4e31d53097620d7cafe490e2a",
+   "git_sha1": "f2c8bef28025e4b0845c4d88ecf769803d0f1d61"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/beats/03.wav",
+   "size": 318180,
+   "sha256": "1caa21f55b28b184faaacda2c3bcb511e72cfa1b95c487edd5f9dc9b69743c8c",
+   "git_sha1": "1e06e83525e020144dc85de79dfe32cbd95eddfc"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/beats/04.wav",
+   "size": 349860,
+   "sha256": "100c047e6faf1605361cbd930b28c3576d1530e185f1b6c03de50431daca3e73",
+   "git_sha1": "e4e7a2c1413c69b70048ecd07e636d0f02486de8"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/beats/05.wav",
+   "size": 893296,
+   "sha256": "625c2bd7414fb42db0789cc8f6b6e392ae9595075dbf80692a8eab1f5144901e",
+   "git_sha1": "2cec815fef3541a9252835f32061abf865b24c7a"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/beats/06.wav",
+   "size": 981256,
+   "sha256": "36f58f25de87ea6fd590e7dd3df2edddd087c9e975bed9729a21e3f011716d96",
+   "git_sha1": "d862be56c02d4ee779d3551b2a7afacb442a9e8f"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/beats/07.wav",
+   "size": 624448,
+   "sha256": "ee0695ddadfef41d81f7f89701dcc9d488bab90916a373232d894f71c913857b",
+   "git_sha1": "36de8a9496dab564f8ff4b48ae6d6b17efd2ed72"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/beats/08.wav",
+   "size": 294288,
+   "sha256": "b42dc21fa8f7b46d8555bfa85ebf209812cf90cea148d82bcb7c80b52ccb5981",
+   "git_sha1": "5ddde654498c94b186a5c60924e6cec86ce2baea"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/beats/09.wav",
+   "size": 691360,
+   "sha256": "8f959b82366ec50ee175d51999330f8678abcc834b6c46984c8e6642f54789d2",
+   "git_sha1": "8a089a3d6a56487f7f55e22938f318a800dc934b"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/beats/10.wav",
+   "size": 887284,
+   "sha256": "aa602989571bd763af8dc1aa1a6a73b46583700fb2f58ff4c0f6bd7b798438e6",
+   "git_sha1": "4cfcdd5ec48462cc85e093245db91bec5cb1284b"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/beats/11.wav",
+   "size": 653296,
+   "sha256": "2c274270f4b8bd7500ec3f954fdfcc566113b0a9d46b2368e240d63d45196509",
+   "git_sha1": "21a744f110d8a5d4b37ddc57628c22b0b8f13265"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/beats/12.wav",
+   "size": 549852,
+   "sha256": "b8948c4251cc442dc20c247124de20de6a52f7fe42f789cd80b1b8af75d47b24",
+   "git_sha1": "59cee082e724e481bddf478d6fa9aba761071106"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/beats/14.wav",
+   "size": 1117464,
+   "sha256": "8e3876b591061bf738831a57cfe4411f4777b53bccea5813bf9889a6f127cf5e",
+   "git_sha1": "2d90000289220222297ec17b064807148a0cf2a7"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/beats/15.wav",
+   "size": 1777260,
+   "sha256": "bd4c4a3ba788b9649db68346502e8b7ea594c2fdd69107ea2180b296b6ddb8c0",
+   "git_sha1": "e7f94cdcacf237f1a4f9007e61584ede687b9406"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/beats/e1.wav",
+   "size": 236972,
+   "sha256": "abdcd9e774902dd3197c877fd7ee603594d7bca3450749eea643cbd229624aa0",
+   "git_sha1": "b4c35c84e37c56fff4e829b1b681b9fd2e545557"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/beats/e2.wav",
+   "size": 225996,
+   "sha256": "35060bef3fed588380300d92d685c259facbf789dc5ddd7899ca8c86bc706016",
+   "git_sha1": "5040dbba43fc4775dd7f847a829e11ab59b93836"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/beats/e3.wav",
+   "size": 319376,
+   "sha256": "1af3ce148934a1e6a411eb96a364c3c720716c09086811c036c08bf21ef92d6b",
+   "git_sha1": "a4cd24b49801fe94335bea0d3bfa2a6554ea1f2e"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/hook-aaj.wav",
+   "size": 317532,
+   "sha256": "84ef9324ba323e5c03dc53186c688439d8335282504b1ee77eea887e12b7f021",
+   "git_sha1": "167645a3d1b16a4b103b57ad47a9dc63ec79a71d"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/hook-beta.wav",
+   "size": 80928,
+   "sha256": "7c1112afcf4d69c854b4d3ad734174bfe6661164ad8f3fdf338df6c1b2f80f0c",
+   "git_sha1": "12db243f45592659bf7513d8a332c3187fda2751"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/hook-shout.wav",
+   "size": 492364,
+   "sha256": "3659852abde4a4127d4482a8c8213b1cfc716a5e1326a150c7e6db242e35d808",
+   "git_sha1": "9ebdd9f1e97aa70a9d86858a44b9d9914f017810"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/mp3/01.mp3",
+   "size": 95653,
+   "sha256": "377c3b7a1770a9383be8e25859cefb9239dcb0d5304b1bcacc14d2eec5d090fc",
+   "git_sha1": "263f379b2d1d55944834d2a281044aafc30fb708"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/mp3/02.mp3",
+   "size": 46020,
+   "sha256": "fb0235fd218867a963725c869738bc7f17844ca9529bc5a6846e2cecca83a3ed",
+   "git_sha1": "ac5cb0f136f9f667490995ad5524f8f052395efd"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/mp3/03.mp3",
+   "size": 37661,
+   "sha256": "de10e670e9e9aea6021e1fbb708a1fb40c3e425f0593ffc88a4c6cc95de93703",
+   "git_sha1": "253d73205d01bdbe17a41c32f3d99913d4d543e9"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/mp3/04.mp3",
+   "size": 40796,
+   "sha256": "911277f374928a58d4498313261e762e9283bef0b721d8a5ffbae5570ec46673",
+   "git_sha1": "85b14ec67a3821ae10d79b50185b99002c01ee26"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/mp3/05.mp3",
+   "size": 102445,
+   "sha256": "43365ba7ec46d10cafb0d5cac9a00858c8ca16fd4b924af9e3916c606499274a",
+   "git_sha1": "5fbdad38bab38799fff52e1f3789237bb789ef51"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/mp3/06.mp3",
+   "size": 112371,
+   "sha256": "0e9651756e78d4e7c823526bc5e34ca448a87db3d6c0fdcdccc9030fd6a75b69",
+   "git_sha1": "0a932f3d714d517a91ceffb94fe89503fa8da26f"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/mp3/07.mp3",
+   "size": 72143,
+   "sha256": "d1e7025dc09a29aab2c190bfd5244aad944bbd4dbefb488b69201d7213bda3c7",
+   "git_sha1": "ad9820cae97feea86de2653ec50043bbf2cfe2f1"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/mp3/08.mp3",
+   "size": 34526,
+   "sha256": "84713da4d9ebdfaac111e16cb13a4aefad7ebd6dfa207d1e04da502fe9e7d3f2",
+   "git_sha1": "03a52b0561535c81bb7942b37e5c920eb9d3781c"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/mp3/09.mp3",
+   "size": 79979,
+   "sha256": "9be2c9040641ecbcbe8d8dc11c830fd1e5cc075985e44a41b812fc305b136498",
+   "git_sha1": "34f39d5601d5f1ec34bcde282821c8125d99213b"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/mp3/10.mp3",
+   "size": 101922,
+   "sha256": "3a68cbc05e97bb6b584fbd8e0097a2d0a0766a06536aa6bd95723e042a0683e5",
+   "git_sha1": "e10f5365da1fa27ccffb9c597e313bd40c7d6a90"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/mp3/11.mp3",
+   "size": 75277,
+   "sha256": "2b1f61c2883ec34189a8055214460a32a73fd52d8bb7b1999cf9cac1373a6ef7",
+   "git_sha1": "38388738db283de7192614eee9a3a502f3f669a6"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/mp3/12.mp3",
+   "size": 63783,
+   "sha256": "edc77269d3995db6bd28b3a7fd74be7114f314f0f2e2afb2d3b7fb3fdfa3fe9c",
+   "git_sha1": "26c04e205d39ab6b5ad4a501ef519ffe5b03f0af"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/mp3/14.mp3",
+   "size": 128045,
+   "sha256": "ce164029330f1032bc584263c538bd94b62e9869c55c3b4e9b50576af07a0868",
+   "git_sha1": "7be9165c1aa947946d24936fa981b686d5862bf3"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/mp3/15.mp3",
+   "size": 202755,
+   "sha256": "f5aa07738b320e9e31360eda8d9925301b935fb2024ee82687f02d3655f023dc",
+   "git_sha1": "8a17489a2ec0cd4e88c28bd76e53702754d9ed76"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/mp3/e1.mp3",
+   "size": 28257,
+   "sha256": "5af1a8c14ae76fb7a17539738cd9ea6a452fb3176ecff2052b1d4aa65c0675e8",
+   "git_sha1": "94c344ee4d171a41fe8f1d6982a50dccccd2922c"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/mp3/e2.mp3",
+   "size": 27212,
+   "sha256": "f4f9a2d2975c660897d78a68ccf8af59fb975c933cc306eefa2e5c810d8ea5cb",
+   "git_sha1": "f1edafca1af4bf19c09ec8c2c9ff6f7ef25d7d12"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/mp3/e3.mp3",
+   "size": 37661,
+   "sha256": "404a130f30412f65654de46bb4df9dda3eaae790d47fa4e181fd9224835f9114",
+   "git_sha1": "78fbdf4fa31ed5da38c87bae66655120c9252844"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/mp3/hook-aaj.mp3",
+   "size": 37138,
+   "sha256": "04d346287d3e34740e52d5d003abc64eb50ee3d41ee30bc1572b9c605750924c",
+   "git_sha1": "4223168cbe425d066044356da909dd09e5f617d5"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/mp3/hook-beta.mp3",
+   "size": 10494,
+   "sha256": "2ead117498e8925164ef00f2aa7ec12d07b214abf01c317f1e6f6046f7017929",
+   "git_sha1": "5aabdae97afa89d5c379c8615aaffa0cdd94af7d"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/mp3/hook-shout.mp3",
+   "size": 56992,
+   "sha256": "899c5918a2b3cc089bd1c0f49c7a8daa68186003891bcecd6240d43ef35d67f6",
+   "git_sha1": "121e658de7fa50f41dabfb951781ea25ef9d76ed"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/takes/n-a.mp3",
+   "size": 350710,
+   "sha256": "1c5be151b0e7bd45554e15972c2f7db07484aa0d5faadc159ed7469f0ff07ac8",
+   "git_sha1": "bf9f950725c73efd3a3014d39173fb4eb8ae0cbb"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/takes/n-b.mp3",
+   "size": 333992,
+   "sha256": "ff1be26e3f74b713dad41b4c4ef1280f6b5e7346fc6f374cc2308f975f6e39d9",
+   "git_sha1": "23048cd218c96cd155b9f219b51af3d016b4049f"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/takes/s1-a.mp3",
+   "size": 108712,
+   "sha256": "ab97af6dba5e261b459b1e2224d2fb0ecaa9aae65e5782736d633d966b2b0dfe",
+   "git_sha1": "df7cd215ed23f5e50deb203cd9685c4c3b422c86"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/takes/s1-b.mp3",
+   "size": 118743,
+   "sha256": "387d6e265f9c9e2b67c10beef104f57f95f3e4eab90a7ed8f845427b47379ca9",
+   "git_sha1": "6cb864a6126590592279704501cb01ca8dc9e6b5"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/takes/s2-a.mp3",
+   "size": 175167,
+   "sha256": "c125207dc4f79c00e0253d3afc58c32a9077b7d22776e05d005d8ec47ef145b1",
+   "git_sha1": "a1e3682b676f2503f9e255e727933dd10f95fa9c"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/takes/s3-a.mp3",
+   "size": 103278,
+   "sha256": "72377ae4789d139d2aafea5d3cd147f2791bd973bfb5eaffeafbb607160e085b",
+   "git_sha1": "d59195460249f5e3395fd3a3a8784fff31bf7e68"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/takes/s5-a.mp3",
+   "size": 219889,
+   "sha256": "660638fbd8f5fe709ebff7d8e39457bbc2430d24a445a418fd0387fe60f28e63",
+   "git_sha1": "3c5d0ecb87ec91c55da1a2a46b17fd5351e4356a"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/takes/s5-b.mp3",
+   "size": 216127,
+   "sha256": "d67f50a72c2cbd6960705ca674afd04397fb9abd9952326bd24eaf0206382d38",
+   "git_sha1": "11125b6c3f4524098a65c4bc7903a12c39bee0ca"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/takes/s7-a.mp3",
+   "size": 59811,
+   "sha256": "888d1f15d8a518cb6bdb91c11c0c4e62809bf0de1324d859734b8d8641399128",
+   "git_sha1": "82556aec485899e6b4ce339741d228fdc057ff33"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/test/beta-v3.mp3",
+   "size": 58557,
+   "sha256": "ff59ee8899aff6aa28eb72bfe851b206b99a94fccbc8d0a14181c3369aef49ae",
+   "git_sha1": "7cd683ea9436a69172077b63278c6b9fbac74b9d"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/test/beta-v4.mp3",
+   "size": 57303,
+   "sha256": "1fecfaf8379a4304282db1e22348d15f525e6fae42ed8ad47053a053beb64bed",
+   "git_sha1": "4ef4cbbb1b089c40626bec3a33789dd526525e98"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/test/mummy-v3.mp3",
+   "size": 70260,
+   "sha256": "324026030c4f884a284f5741b5d8aea3d6dc44aabbf89e3676e8c0f3875cc542",
+   "git_sha1": "daad31132735197cc8c1294573e77fdf7524a87f"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/test/mummy-v4.mp3",
+   "size": 40585,
+   "sha256": "6a4b79edf47226d8bd41af725e80c779c86ed06d985840dae931f853a761fc40",
+   "git_sha1": "02d88cd6d07db5605cc4d29c35bdf41719e99800"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/test/narrator-v3.mp3",
+   "size": 103278,
+   "sha256": "8912abb4439b3ac13c2f8fdd7443634271d0ea6e3244768d83f9cf17bd7a54b5",
+   "git_sha1": "b9c8194187df9e757f8c654592a011463a723fa9"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/test/narrator-v4.mp3",
+   "size": 82798,
+   "sha256": "17af297c39cf8e96c62723624363ed8c81b2c5e8e035ace586a1306be704c9ce",
+   "git_sha1": "b2c6b80818202c06fbc342fae565a1ceadaaa32b"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/test/neha-v3.mp3",
+   "size": 89486,
+   "sha256": "9f4bda3b534385b043811e47c3bdf525a4bef8b32e72528d55beee37b15ec4aa",
+   "git_sha1": "7ad76358f775d6084aeb10738e3f568c76ed1bb1"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/test/neha-v4.mp3",
+   "size": 57303,
+   "sha256": "6e5ad83ff1e71d1ca23dd703dafa41a2ccdd09017cf98ac34759c48c9bedffa5",
+   "git_sha1": "832356bca6aefee893282a1dc84758274d7ee0d6"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/alts/02-s1-A.mp3",
+   "size": 73187,
+   "sha256": "cb150ecd861e036d810b7ed5df6baa54e7504752909b6ba4387e08e695183063",
+   "git_sha1": "7f145ee05f9628819eff3192f63dd7bbdbb708c0"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/alts/02-s1-C.mp3",
+   "size": 56469,
+   "sha256": "5d77e72eed9c559546f8178d6d1ee8d4347f83312f9b51b0fa4b1136bd34b7bd",
+   "git_sha1": "42dc26cd2c0b832365a0b81faf0381eb5aa17cd3"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/alts/02-s1-D.mp3",
+   "size": 50722,
+   "sha256": "c11458cf852fca453d81c67ec9bac63e59931ef91cf52cc62f3bb28088fa658c",
+   "git_sha1": "56656864eaa00988f9200ad612dfcf6933ac3a8c"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/alts/09-s5-A.mp3",
+   "size": 100355,
+   "sha256": "d9e17c5ed3b756353e364aa2d526ce6e1199ecc3d5612e0791e1bd2465da26ee",
+   "git_sha1": "25dc4638540ed52d351d444a3f94d1cff8647dfc"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/alts/09-s5-B.mp3",
+   "size": 100355,
+   "sha256": "4af348639b36f21ad5d9c69930fe67b386e4da0185acfdcf6f22799d08431549",
+   "git_sha1": "d2bfcadadc5a8ef9f4a161258e01019ac4fddf5f"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/alts/09-s5-C.mp3",
+   "size": 106102,
+   "sha256": "a5908585ffc3585b709cf5a59de6c9904c680308b05c0f2effdc9604cfb5dbfa",
+   "git_sha1": "1bf281559e99b75a6057081bdefa2724f37f6c5e"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/alts/09-s5-D.mp3",
+   "size": 115506,
+   "sha256": "fbb982a3927f4a03837bf352fa71c26af70657dd0a875c5052e823cb0d179565",
+   "git_sha1": "23f4308a60491cf9a92fde446813985fe1a2c101"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/alts/10-s5-A.mp3",
+   "size": 103489,
+   "sha256": "215ef7e79ddce10db7f539ca549298cf4d3a85eb794684560102a59d8fd60d4d",
+   "git_sha1": "a8774789c8ae526ff8a01db4c121910bfe850280"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/alts/10-s5-B.mp3",
+   "size": 107669,
+   "sha256": "3c87873cabade1f5bb71d99ca2941933ffef57f43907ef89f200844703f8d4b3",
+   "git_sha1": "e88044d796990628b33dcec2a8324a63c614074b"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/alts/10-s5-C.mp3",
+   "size": 106624,
+   "sha256": "4b9e061770319d73e807332498582143ba2baefe82f561f58274d80678cd3ce1",
+   "git_sha1": "a47495491eab135d00c96fb7f3a5261ddbc67de7"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/alts/10-s5-D.mp3",
+   "size": 110281,
+   "sha256": "ff5be53400bc68649073a1d9695a1a7c738b40dbe737ab803695978ca9bdbd05",
+   "git_sha1": "b4e7ff53c402c18a5b64930c8452c673220bff45"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/alts/11-s5-A.mp3",
+   "size": 92518,
+   "sha256": "ed0bba284d0d7d9e46ce9d3e5c746412acec0b05836a726b1ba2e9e4b0a5058d",
+   "git_sha1": "f1b36ddf228212af1c0cd0653f1f2e3d80e01460"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/alts/11-s5-B.mp3",
+   "size": 90428,
+   "sha256": "c0d6cddd13bfd0be5e86a5d0b7cd24efb0ba203ad6812a52e96ba3680a0c7edf",
+   "git_sha1": "714ca20e7cd737cb019096063914246bb845126f"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/alts/11-s5-C.mp3",
+   "size": 88861,
+   "sha256": "8d2b6119936634da7f5587996559ea6a25eb29f282f256764fd83412a7d92831",
+   "git_sha1": "b3e40d4a5de9775f45c5fc5446b1a8ae46f9aa81"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/alts/11-s5-D.mp3",
+   "size": 85204,
+   "sha256": "f854106eb7ef972b15cc5e123ed1aacda13b299cfcaeef6470954795eb784b18",
+   "git_sha1": "2a368203a20d75150763fa12d633691f3e7cfd4b"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/beats/01.wav",
+   "size": 782180,
+   "sha256": "7b038348b5c632d86e80579ab70596e4c23a38d53970becb96b4b0e9a5635ce8",
+   "git_sha1": "a3148222db8ad5ce4eeeda9fef5bec2129262d34"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/beats/02.wav",
+   "size": 447124,
+   "sha256": "b8249338e57ac76543a67864c0fa9b37cd8e97dab5785097ffaba8bbf242055e",
+   "git_sha1": "30328719d84f700a6e424eb29041e543f682ba6e"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/beats/03.wav",
+   "size": 297888,
+   "sha256": "8b9a6698c6eddd651a5eaaa2c9972765d849e7dbc2e9b2a252c9d7d7281bd94b",
+   "git_sha1": "6431a1b2f0b57852d55168b21fc28eda93b9dbe7"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/beats/04.wav",
+   "size": 365916,
+   "sha256": "90499f6c40badca75eb164d169c2df7332b53f068a9dcb64a91310b519b09341",
+   "git_sha1": "44e49053f2cd58e276440e23baded1d235f03d4c"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/beats/05.wav",
+   "size": 964776,
+   "sha256": "f62c0b55a4614d37c2a587cd446e5982330de45af64fa1cd1c74ba5e54803963",
+   "git_sha1": "8137f25fa30b61827b4dff5d48b47bb872bf78af"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/beats/06.wav",
+   "size": 1269520,
+   "sha256": "df6af1195134038b942666d7577203e0dec77a535b50d7bf39d40204a063048a",
+   "git_sha1": "7e8be32daca9cdb080a5bcaf22a8925092e72f61"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/beats/07.wav",
+   "size": 887736,
+   "sha256": "5ddebedadb75c30db8a4b6e476b5cf4016392cc1ff727c04a466b0523b4ae7b1",
+   "git_sha1": "36f97e918db07f36992fbedd1df26c4e52bdf87f"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/beats/08.wav",
+   "size": 328192,
+   "sha256": "4cb435dd5763f51502c29e30fbcf4e49f75a4cf76fd3c67b57fa0b9acccc0adb",
+   "git_sha1": "1770f5c36e4d96a43995c0b79cc9729b5ffef064"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/beats/09.wav",
+   "size": 890028,
+   "sha256": "48dc5233b0cf73513be1ed87869191e485746446a74d60ad7fd31a1548793a0b",
+   "git_sha1": "9e7bdbd34acbfde08bb26b97bac970835f299560"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/beats/10.wav",
+   "size": 929720,
+   "sha256": "a07ff068dba5f92f1c5fcf58ca766a51e51bf38d30ef08f5b04ace230e6c5ae0",
+   "git_sha1": "5c65535d0bc7f1ff01b843c160128fe045ef9549"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/beats/11.wav",
+   "size": 784768,
+   "sha256": "104df0d37291f9b7d400d523abfdf63133a1a3df0b82d26bf9a906b250291428",
+   "git_sha1": "54c477eec46cfa8f74d7f580a7b5580c58fb3396"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/beats/12.wav",
+   "size": 549852,
+   "sha256": "b8948c4251cc442dc20c247124de20de6a52f7fe42f789cd80b1b8af75d47b24",
+   "git_sha1": "59cee082e724e481bddf478d6fa9aba761071106"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/beats/14.wav",
+   "size": 1117464,
+   "sha256": "8e3876b591061bf738831a57cfe4411f4777b53bccea5813bf9889a6f127cf5e",
+   "git_sha1": "2d90000289220222297ec17b064807148a0cf2a7"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/beats/15.wav",
+   "size": 1750420,
+   "sha256": "6032728327eb235bbd047772a130329d836232c2976b29acf145d1b54cc31076",
+   "git_sha1": "648f4b0b0fcdd9b91a995ec0db180e60a559f6be"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/beats/e1.wav",
+   "size": 195736,
+   "sha256": "983c4d9d29f4d94db313e8cdcc331f54d02e9d919715c4868cf3c7057893c6d3",
+   "git_sha1": "a340c6d2f7e90a9fccc8eee3e62b7d2948fe10d1"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/beats/e2.wav",
+   "size": 325368,
+   "sha256": "78f22485c0ba5293e9a20b72c2df28b4943543038b7e72fa1f5a0253c7881b64",
+   "git_sha1": "085c5a51edd99554bcabf856223bd75475ce9873"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/beats/e3.wav",
+   "size": 305264,
+   "sha256": "128c355fc213237ac924f0322a237bd66cb2e4b3c866df93ede1d89db5a93308",
+   "git_sha1": "45711df9425f8a1b17e5ad11a03d6caa7fe284f4"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/hook-aaj.wav",
+   "size": 329396,
+   "sha256": "d2b99d158dcd3723f38c626a9970b0bf74c3fcb3f00f1ace656c2b9f97c95b88",
+   "git_sha1": "6f4d5b9bdff5b4e5ee34f6481da076c4ee9cf21a"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/hook-beta.wav",
+   "size": 95924,
+   "sha256": "26a1da322c961f66af5b8a38c492c8c5ad660a59b90a60d2dbe67127fc7698ab",
+   "git_sha1": "ebf6470190761ae55d02463cf542c9b1995de925"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/hook-shout.wav",
+   "size": 534584,
+   "sha256": "467aa8d8088b865a82f9644c9d439fe020293f8517185c430bb93243e99ca5e2",
+   "git_sha1": "6847e3e69f6ff362256bbbb8b8e2e02115fa24fd"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/mp3/01.mp3",
+   "size": 89906,
+   "sha256": "b402eb88c27c117127133bd55cc258eb46c46b165b41a243f0bc69012b35d97f",
+   "git_sha1": "2abd9a887a40edacd7d763203bbb59a641422de9"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/mp3/02.mp3",
+   "size": 52289,
+   "sha256": "56b3ec8879f07d0674be9aa937581b9ae162b22b9c762ee63035849d9c03fdf0",
+   "git_sha1": "9ba91bec0d6b207e6166d8d33567a1356a4cf265"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/mp3/03.mp3",
+   "size": 35049,
+   "sha256": "066067df09664879384d322217ea159477f36573b12022b3b8123ca7f25b4a9f",
+   "git_sha1": "929fb0ea6f2e6fa4ddd1cd0e6d2714f937c92767"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/mp3/04.mp3",
+   "size": 42885,
+   "sha256": "090995b4beb42ba5fcdb9e7d0e8c8b729fce43d6795e4d432ff6086fe00f245a",
+   "git_sha1": "97da3c3b80df3186dedaa196805f88b0541dbb27"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/mp3/05.mp3",
+   "size": 110804,
+   "sha256": "65885a45b27db1e1cd32e00cef812dac3c456c3b2f1232455e31933be4ee17a5",
+   "git_sha1": "a8a4c32fc730c135cbd4665b40cb87024d18caf5"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/mp3/06.mp3",
+   "size": 145285,
+   "sha256": "58845c7af6276a879b221e3e91db4a044ed8d79c12d3796a039aceef83dc7f34",
+   "git_sha1": "f4709a44d6f4bdf26aeeaa716e27631cf6d98795"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/mp3/07.mp3",
+   "size": 101922,
+   "sha256": "f61814ea54792389999d5a04ee5c2cf09e71778e57b7ceefbda35c08989abdca",
+   "git_sha1": "31a6cb0afe5f71875df01026eb2925f74851e838"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/mp3/08.mp3",
+   "size": 38706,
+   "sha256": "7ac274c95a0cb0296e068342aef7716721a7795281293b92dfc4e4049b2b1657",
+   "git_sha1": "4af408ad41f904c56b662702e9272352ca7105ac"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/mp3/09.mp3",
+   "size": 102445,
+   "sha256": "900c6e5f49a97a1a90745740a9136c52b8ef671dc8598c623a3ace02fe965ac1",
+   "git_sha1": "7636fc32ca3f79ea5d92e6e3e9a0aada490cfb1a"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/mp3/10.mp3",
+   "size": 106624,
+   "sha256": "cf39559bd696733ea13f84292a46f4a8eeddcf96c47d9e14cf67bd951c3a6a50",
+   "git_sha1": "561a73923f708cda035942ff4e16293b8c398b10"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/mp3/11.mp3",
+   "size": 90428,
+   "sha256": "38545a6071456c29ac05293666dbb3c731be00f16ababf0e0d359545a4bbf170",
+   "git_sha1": "2142ea8a6783d7089fefd3c8d90fdfbc9bf7e5b3"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/mp3/12.mp3",
+   "size": 63783,
+   "sha256": "edc77269d3995db6bd28b3a7fd74be7114f314f0f2e2afb2d3b7fb3fdfa3fe9c",
+   "git_sha1": "26c04e205d39ab6b5ad4a501ef519ffe5b03f0af"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/mp3/14.mp3",
+   "size": 128045,
+   "sha256": "ce164029330f1032bc584263c538bd94b62e9869c55c3b4e9b50576af07a0868",
+   "git_sha1": "7be9165c1aa947946d24936fa981b686d5862bf3"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/mp3/15.mp3",
+   "size": 199620,
+   "sha256": "3f61676659266cfb417fb8ff6b9d7a59ff79d3f5cf8ba8b8443c3bcd099e818c",
+   "git_sha1": "238980859312f81cd020f16362d1f0a9925e8e24"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/mp3/e1.mp3",
+   "size": 23555,
+   "sha256": "9012e855b2a179f15f44a7adb2d7cfa26cd0d440698e3f811277a64afcffa3b0",
+   "git_sha1": "fb9eddcb610f32f04af1c21c5eb53f5f7e39e51f"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/mp3/e2.mp3",
+   "size": 38183,
+   "sha256": "b9c129a509eab00efa51740685b8350db13ddff86cf013af24caed6647be11de",
+   "git_sha1": "a7d8089ddb7703b50e2f3616076813f1e5367f13"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/mp3/e3.mp3",
+   "size": 36094,
+   "sha256": "8777a0dab5bcd81e6e95f9ae2c294b1344e17430e59c15511e37245eeb6964e1",
+   "git_sha1": "74459bdff43255f792cb590ba49cb1e2d5f47344"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/mp3/hook-aaj.mp3",
+   "size": 38706,
+   "sha256": "e2c6dd24cc42fdd4b1cf9fe45b01cc29e38ccc8562969b25f5d7c09b5e210ab2",
+   "git_sha1": "943831a485dc9815df6edf8f452e31ce0bb77ec3"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/mp3/hook-beta.mp3",
+   "size": 12061,
+   "sha256": "c3104a0bb53a2d7f58f4a5d44bc620985e80e134088d9525ce22fb0f15a86968",
+   "git_sha1": "f43ca1fb22df740470f88c8d149bfc10b2105ff8"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/mp3/hook-shout.mp3",
+   "size": 61694,
+   "sha256": "a8a01b5669d36f05294e72b29b84d0a868f18a9c3414465323a63fc44b86ffb7",
+   "git_sha1": "8c8bc6dbde07174c09373be272369a26b591fad2"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/takes/n-A.mp3",
+   "size": 236607,
+   "sha256": "f0136ff202292ebbdaa41139acbfcaf2febd4f709a4fa5eecbb81967dfd61f70",
+   "git_sha1": "20886250c43e0f32ef6174c1315424672acf3b83"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/takes/n-B.mp3",
+   "size": 232846,
+   "sha256": "7707eec6c33624a6be93ee75ce3ab671870f11241c5436e82b7cb6d2f01160f7",
+   "git_sha1": "f4ee46c2bba8c43718070f6721151b5150f10464"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/takes/s1-A.mp3",
+   "size": 142985,
+   "sha256": "c48caecc5f4a9b9f65b3feca3ababd29f4dd0fe47616977a79926c36adbdc209",
+   "git_sha1": "4ed69c74a7d38bbc441c7438bcd63688b72cfd96"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/takes/s1-B.mp3",
+   "size": 147164,
+   "sha256": "845dfbbc54225a5abb420a0432bc8e69b60e7ce05cc489eb67a84edb21e76fc8",
+   "git_sha1": "80f7b36ea2e8a4ced95a3f34f59f46ea0dcf4508"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/takes/s1-C.mp3",
+   "size": 129192,
+   "sha256": "d02c905d580329c5c4a618192d610dd1e5c4c1b1398cfde0f54357860dade393",
+   "git_sha1": "a8ff3deeb5a94c4b8003e6d1eef648a25ab9095c"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/takes/s1-D.mp3",
+   "size": 56049,
+   "sha256": "30db764c967966bb05354c870cd28b61be482e8998721c27fc61c1cf4e2c4042",
+   "git_sha1": "505b143b7d926eacfe0b36e08003432a53272596"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/takes/s1-E.mp3",
+   "size": 49780,
+   "sha256": "428a796b17b92c3e2e123173ccc6b2dd2d4e1022fdb82f0ebb227ef3da3638f5",
+   "git_sha1": "6d9bb9f58e9e4b85dfbc132677ba79bd5f4a8e24"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/takes/s2-A.mp3",
+   "size": 93247,
+   "sha256": "7925b7b0a5ebdc4a2829fe6f9f1b829724be2a9faa45eaee1738c261105586fe",
+   "git_sha1": "4faa35525a03cdebab30f870b86b159cad1cfbe6"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/takes/s2-B.mp3",
+   "size": 91994,
+   "sha256": "a58b83117e5ca6d37957373f80b650fa32721cf04b69d653f2232eaaba5e8c35",
+   "git_sha1": "72b9ff617559188718cbcab70f858f2d6c5c7e71"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/takes/s3-A.mp3",
+   "size": 139223,
+   "sha256": "fc391aca804c66e10edfa95bbf8e8038f0eadd654f7094794f97d4ea425275ee",
+   "git_sha1": "27ffdc503ff72b927ecb42d22036982a2758a670"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/takes/s3-B.mp3",
+   "size": 127938,
+   "sha256": "ba3a17a806e67397bde99119ce7ee3f5d1652889ef6ed4bd5ad07e64348bc625",
+   "git_sha1": "9f358575dc1e69dc44c227c8ff3cb0a2c4b55e1a"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/takes/s3-C.mp3",
+   "size": 108712,
+   "sha256": "4d53a62029c7fb9cca0303cabd7b097ce2d57b10e2d18320984f2ec311cc52ec",
+   "git_sha1": "facbd9d40682f7853ff330dfe8f8372241b41976"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/takes/s5-A.mp3",
+   "size": 255834,
+   "sha256": "9024d59ef2031690e853d3ac2a3378ea2bcddf4d2249d1da029cdf998832d919",
+   "git_sha1": "4d85a5f0ad6a2a3e4c52d29c6566d8b17a0a7814"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/takes/s5-B.mp3",
+   "size": 258341,
+   "sha256": "d1173a64fe5a882efabb258e423dcbe2ed3b77f23e8c56ce77695d151f214ea0",
+   "git_sha1": "64b8b89b809386b5da98f5097f35ae77ac00e246"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/takes/s5-C.mp3",
+   "size": 258341,
+   "sha256": "323a9ccee14fa1ec3ba4511a4a1d4d6803f39df4f9cafccb0e4a8457df422125",
+   "git_sha1": "2ead49f50a673f51458822d247cf089d810d8bf1"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/takes/s5-D.mp3",
+   "size": 263357,
+   "sha256": "19c6e7226a930760c50e7d89ae0e96c1270ab5d2457a67bdd5e028ff80d388c4",
+   "git_sha1": "9000ad9b2f1a1f08d47395842618f73da2fd48b7"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/test/am-janaki.mp3",
+   "size": 122505,
+   "sha256": "29f76edbfa0bfdb2cf6530730098c6ee93c9a37fe4d3b005027387a94c90f54d",
+   "git_sha1": "a68f0779fea6d7461f21c3e41e0a4ef845be3e82"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/test/am-madhavi.mp3",
+   "size": 119997,
+   "sha256": "fe763d4c1240847d2e65da3dbd934687ff253f4a31c66aa3d64c47d03b5a1e77",
+   "git_sha1": "dae811ab559c92fec5e3790c6acbc931f8957e72"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/test/am-riya.mp3",
+   "size": 118743,
+   "sha256": "434b1e072dd029d09ab6097a09693f06668b0fa4e315e2b1db78e73bf5b0e91b",
+   "git_sha1": "5437861a9a858c2464dac85a18761c3396264e95"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/test/name.mp3",
+   "size": 262103,
+   "sha256": "d14a0332d455708bf7340d227015758eb82d6ae66abfb6d63acf3dd0d0b3016b",
+   "git_sha1": "648d477a9d603eb697210e11a309400f9f03f24f"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/test/name2.mp3",
+   "size": 175167,
+   "sha256": "524825eaeb63c0cca84c47fefacbd1781996b01e8f68e1d7b8bf8ac30efc5406",
+   "git_sha1": "c6ece0dd98eec66f25b49ba3d60936c1674d8d75"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/v2/voice-full-te-v2.wav",
+   "size": 22379100,
+   "sha256": "e4a72cbbf1d85e9acd35ab91a34d9397a470ea4eed3c32ac87af0e887ab38da7",
+   "git_sha1": "b7227c1e7c3d45b49fabbdd7c43de20a0f3a4f2a"
+  },
+  {
+   "path": "projects/everyday-ai-mummy-birthday-te/voice/voice-full-te.wav",
+   "size": 22379100,
+   "sha256": "670bcd146c159e36dd86b305ff1304febb61467be44758ff6443f3e704ab55ab",
+   "git_sha1": "dd318c6c1b98db789ba8316eec133602dd62fa80"
+  }
+ ]
+}
