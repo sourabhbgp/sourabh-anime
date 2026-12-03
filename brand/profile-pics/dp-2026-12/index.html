@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>New DP options, December 2026</title>
+<style>
+  body { background: #fafafa; color: #222; font: 16px/1.4 -apple-system, system-ui, sans-serif; margin: 24px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  p.note { color: #666; margin: 0 0 24px; }
+  .row { display: flex; align-items: center; gap: 28px; padding: 18px 0; border-top: 1px solid #e3e3e3; }
+  .label { font-size: 40px; font-weight: 700; width: 44px; }
+  .sq { width: 360px; height: 360px; object-fit: cover; border-radius: 6px; }
+  .c320 { width: 320px; height: 320px; border-radius: 50%; object-fit: cover; }
+  .c110 { width: 110px; height: 110px; border-radius: 50%; object-fit: cover; }
+  .feed { display: flex; align-items: center; gap: 10px; background: #fff; border: 1px solid #ddd; border-radius: 10px; padding: 10px 14px; }
+  .feed b { font-size: 14px; }
+  .desc { max-width: 260px; color: #444; font-size: 14px; }
+  .dark .feed { background: #000; color: #fff; border-color: #333; }
+</style>
+</head>
+<body>
+<h1>New Instagram DP: options A to F</h1>
+<p class="note">Each option: the full square, a 320 px circle, and a 110 px circle (about phone size in the feed). The last column repeats the 110 px circle on dark mode.</p>
+
+<div class="row">
+  <div class="label">Now</div>
+  <div class="feed"><img class="c110" src="../pfp-final-dusk-violet.png" alt="current DP"><b>sourabh.anime</b></div>
+  <div class="desc">Current DP (old phase 1 face).</div>
+</div>
+
+<div id="opts"></div>
+
+<script>
+const opts = [
+  ["A", "Front, easy half smile, deep teal."],
+  ["B", "Slight three-quarter, friendly half smile, mustard to orange."],
+  ["C", "Slight head tilt, cool and calm, dusk violet to peach."],
+  ["D", "Front, steady confident look, small smile, sky blue."],
+  ["E", "Shoulders turned, warm soft smile, coral."],
+  ["F", "Slight tilt, chin down, charming half smile, mint to aqua."]
+];
+const host = document.getElementById("opts");
+for (const [k, d] of opts) {
+  const src = k + ".png";
+  host.insertAdjacentHTML("beforeend", `
+  <div class="row">
+    <div class="label">${k}</div>
+    <img class="sq" src="${src}" alt="option ${k}">
+    <img class="c320" src="${src}" alt="option ${k} circle">
+    <div class="feed"><img class="c110" src="${src}" alt="option ${k} phone size"><b>sourabh.anime</b></div>
+    <div class="dark"><div class="feed"><img class="c110" src="${src}" alt="option ${k} dark mode"><b>sourabh.anime</b></div></div>
+    <div class="desc">${d}</div>
+  </div>`);
+}
+</script>
+</body>
+</html>

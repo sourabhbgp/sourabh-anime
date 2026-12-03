@@ -1,3 +1,9 @@
+**2026-12-03 side work (not a reel):** (1) Telugu DUB of reel 4 part 1 "Mummy ka Birthday": done, he liked it; lives
+on branch `dub/te-mummy-birthday` only (never merged), read its `projects/everyday-ai-mummy-birthday-te/HANDOFF.md`;
+not posted (where is his call, not @sourabh.anime; needs a native Telugu listener first). (2) New profile picture:
+`brand/profile-pics/pfp-2026-12-orange-brown-eyes.png` (phase 2 lead, both eyes brown at his ask), README there;
+setting it on Instagram is his action.
+
 **Ep 02 "barber brush" PARKED (2026-12-03): blind panel stuck at 6.5 to 7.0 (gate 7.5). Everything lives on branch
 `reel/12-barber-brush` (not merged, not posted): `projects/chhota-sourabh/ep02-barber/PARKED.md` has the restart notes;
 media on HF (`git switch reel/12-barber-brush`, then `media.py pull projects/chhota-sourabh/ep02-barber`).**
