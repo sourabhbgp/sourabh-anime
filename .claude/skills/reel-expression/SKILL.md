@@ -67,6 +67,13 @@ Brows = inner ends unless said. "Lids" = upper lid. PROVEN = caught or approved 
 Mixed feelings (smile with sad eyes): the smile wins at phone size (a smiling mouth makes eyes read happy, research),
 so keep the mouth SMALL and closed and push the sad brows harder than you think.
 
+**Tears (reel 13, 2026-12-02).** Tears only where the story (or the copied reference) has them, never added to the
+shots around them (S3-05/06 were set back to dry eyes). Crying = wet glistening eyes and tear lines ONLY: write "no red
+rims, no red under the eyes, no blush" in every crying prompt and check for red before he sees it (it read as a rash).
+**Forced smile with wet eyes** (the child hiding hurt from his blind mother, S3-04): the voice is light, the eyes tell
+the truth. Tears fill the lower lids over about 1.5 s (fade from the dry plate to the wet one), the smile stays small
+and closed, the eyes stay wet through it. PROVEN (approved 2026-12-02).
+
 **The lead (yellow-eyed Sourabh).** Strong and honest: guilt is a flicker in the eyes and a small honest half smile.
 Never cocky (smirk, chin up, one brow raised, leaning back) and never weak (bowed head, hunched shoulders, fidgeting
 hands) PROVEN (2026-10-28).

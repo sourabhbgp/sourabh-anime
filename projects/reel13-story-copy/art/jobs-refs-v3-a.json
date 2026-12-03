@@ -1,0 +1,65 @@
+{
+ "board": "projects/reel13-story-copy/board",
+ "jobs": [
+  {
+   "id": "S0-kitchen-wide",
+   "prompt": "The family is POOR: nothing shiny, nothing new, nothing polished. Matte, old, worn, faded, but clean and cared for. Redraw the attached kitchen as the SAME room with the same layout (same camera from the doorway, window on the far wall on the left, the counter along the far wall turning into the right side, the stove on the far wall, a shelf above, the pendant bulb), but as a poor family's old rented kitchen: NO modular wooden cabinets and NO fridge: under the counter open space with a faded cloth curtain on a string, steel buckets and a gas cylinder visible; the counter a plain old grey cement or kadappa stone slab, chipped at the edge; walls with old faded whitewash, damp patches and a few cracks, a small band of old cracked white tiles behind the stove only; one bare yellow bulb on a wire instead of a pendant shade; an old rusty grill window with a faded cloth curtain; an open wooden plank shelf with a few dented dull steel dabbas and jars, a matchbox, an old calendar with no readable text; a cheap old two-burner stove; a rough cement floor, matte, uneven, no reflections; a dented aluminium pot, a plastic bucket. Rainy monsoon evening: the window blue with rain, the bulb on making a small warm pool, the rest cool blue and shadowy. Same anime background style as the attached image. Empty of people. Vertical 9:16. No text, no readable signs, no logos, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/art/style/S0-kitchen.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S0-kitchen-wide.png",
+   "note": "Our kitchen, poor: same layout, old and plain, rainy evening"
+  },
+  {
+   "id": "S0-boy",
+   "prompt": "Redraw EXACTLY this boy sheet (same face, same gold RIGHT eye on the picture LEFT and brown left eye, same hair, same build, same layout and poses, same style). The family is POOR: nothing shiny, nothing new, nothing polished. Matte, old, worn, faded, but clean and cared for. Change only his clothes and things to a poor child's: the white school shirt old and slightly greyed/yellowed with washing, a little too big (a hand-me-down), a small neat darn near the pocket, a missing top button; navy shorts faded and a bit shiny-worn at the seat, a safety pin at the waist; white socks thin and greyish; black school shoes old, cracked and scuffed, one sole a little worn; the backpack old, faded, one strap stitched. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S0-boy.png"
+   ],
+   "aspect": "16:9",
+   "out": "projects/reel13-story-copy/board/frames/S0-boy.png",
+   "note": "The lead at 11, poor child's uniform"
+  },
+  {
+   "id": "S0-tiffins",
+   "prompt": "Redraw EXACTLY this prop sheet (same 9 cells, same contents and states, same layout, same style) but make every steel object OLD, DULL and MATTE, not shiny: a cheap thin steel dabba, grey and scratched, with dents, no reflections; the gamchha faded and frayed. Keep cell (4) and (5) with the broken paratha in exactly TWO pieces. Keep the bully's plastic box bright and new (he is not poor). No text.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S0-tiffins.png"
+   ],
+   "aspect": "16:9",
+   "out": "projects/reel13-story-copy/board/frames/S0-tiffins.png",
+   "note": "Tiffins, old and dull"
+  },
+  {
+   "id": "S0-kitchen-tools",
+   "prompt": "Redraw EXACTLY this prop sheet (same 6 cells, same objects and layout, same style) but make everything old, cheap and dull, not shiny: an old cheap two-burner stove with a scratched, stained matte steel body, chipped black knobs; the tawa worn; dull chimta; the alarm clock old and a little rusty; a dull dented steel plate. No text.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S0-kitchen-tools.png"
+   ],
+   "aspect": "16:9",
+   "out": "projects/reel13-story-copy/board/frames/S0-kitchen-tools.png",
+   "note": "Kitchen props, old and dull"
+  },
+  {
+   "id": "S0-class-desk",
+   "prompt": "Redraw EXACTLY this classroom view (same camera, same bench in the middle, same windows on the left with rain, same layout) but as a poor government school: a rough MATTE grey cement floor with cracks and no reflections, walls with peeling old paint and damp stains, old battered benches, rusty window bars, one dim tube light. Cold rain light. Same anime background style as the attached image. Empty of people. Vertical 9:16. No text, no readable signs, no logos, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S0-class-desk.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S0-class-desk.png",
+   "note": "Classroom desk frame, rain, worn"
+  },
+  {
+   "id": "S0-class-corner",
+   "prompt": "Redraw EXACTLY this classroom view (same high corner camera, same rows and layout, windows on the left with rain) but as a poor government school: a rough MATTE cement floor with no reflections, peeling paint and damp stains on the walls, battered benches, rusty bars, dim tube lights. Cold rain light. Same anime background style as the attached image. Empty of people. Vertical 9:16. No text, no readable signs, no logos, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S0-class-corner.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S0-class-corner.png",
+   "note": "Classroom high corner wide, rain, worn"
+  }
+ ]
+}

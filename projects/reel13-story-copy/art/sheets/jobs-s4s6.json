@@ -1,0 +1,33 @@
+{
+  "jobs": [
+    {
+      "id": "S0-class-sun",
+      "aspect": "9:16",
+      "refs": [
+        "projects/reel13-story-copy/board/frames/S0-class-desk.png",
+        "projects/reel13-story-copy/board/frames/S2-02a.png"
+      ],
+      "prompt": "Portrait 9:16 vertical frame, no people. Redraw the FIRST image (our empty classroom) with the SAME camera, framing and layout exactly: the same worn wooden benches with rusty iron legs in the same places and rows, the same front bench with the ink splat, the same barred iron windows along the LEFT wall, the same peeling plaster walls with the green lower band, the same ceiling fan, the same tube light on the back wall, the same cracked grey cement floor. Only the time and light change: it is now a dry, sunny late afternoon, day three. Warm low golden sun comes in through the window bars from the left and lays long diagonal shadows of the bars across the benches and the floor; soft dust specks floating in the sun beams; outside the windows green trees and the old school building in clear warm light, no rain, no wet sill, no drops, no puddles. The tube light is OFF. Keep the room poor, old and matte: chipped paint, worn wood, rust, nothing shiny, nothing new, no reflections. Same anime style as the SECOND image (our approved frame): clean outlines, flat cel colour with one or two shade tones, simplified detail, not photo-real. Use the second image only for the drawing style; do not copy its people, lunch boxes or rain. No people, no bags, no text.",
+      "out": "projects/reel13-story-copy/board/frames/S0-class-sun.png"
+    },
+    {
+      "id": "S0-class-top",
+      "aspect": "9:16",
+      "refs": [
+        "projects/reel13-story-copy/board/frames/S2-01a.png",
+        "projects/reel13-story-copy/board/frames/S0-class-desk.png"
+      ],
+      "prompt": "Portrait 9:16 vertical frame, no people, no hands, no lunch box. The SAME close top view as the FIRST image: the camera looks down at the boy's bench top from just above, the dark worn brown wooden bench top fills the whole frame (scratched, chipped, faded ink stain, old and matte), and the same faded red and off-white checked cotton gamchha with frayed edges and a few small holes lies spread flat in the middle of the bench, in the same place and size as in the first image, empty. Remove the hands, the sleeves and the steel tiffin completely; nothing on the gamchha. Light: dry sunny late afternoon, warm low golden sun through the classroom window bars from the LEFT, long soft diagonal shadows of the window bars across the bench top and the gamchha, a few dust specks in the light. Same anime style as the first image: clean outlines, flat cel colour with one or two shade tones, not photo-real. Poor and matte: nothing shiny, nothing new, no reflections. The second image is the classroom this bench stands in (same wood and rust), for reference only. No text.",
+      "out": "projects/reel13-story-copy/board/frames/S0-class-top.png"
+    },
+    {
+      "id": "S0-maa-dawn",
+      "aspect": "16:9",
+      "refs": [
+        "projects/reel13-story-copy/art/sheets/old/S0-maa-dawn-v3.png"
+      ],
+      "prompt": "Landscape 16:9. EDIT this character sheet. Keep EVERYTHING exactly the same, pixel for pixel: every figure, pose, face, closed eyes, hair, plait, sindoor, bindi, the pink saree and maroon blouse, the existing burn mark at her right wrist, the red and green glass bangles, the grey background, the layout and the drawing style. Add ONLY this: three or four small burn marks up her RIGHT forearm between the wrist and the elbow, on the left-hand front figure (her right arm is the arm on the picture-left side) and on the forearm in the small inset on the right (the hand on the stove knob). Mix old and new: two or three small healed marks (faded brown, slightly shiny-smooth skin patches, irregular, coin-size or smaller) and one fresher small mark (pinkish red). Small and subtle, matching the flat cel style, not gory. Change nothing else.",
+      "out": "projects/reel13-story-copy/board/frames/S0-maa-dawn.png"
+    }
+  ]
+}

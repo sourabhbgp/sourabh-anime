@@ -1,0 +1,15 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "s306-thumb",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/fix1/lefthand/plate-new.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/fix1/lefthand/r-thumb.png",
+   "prompt": "Image 1 is a frame of our anime short: a poor blind mother (pink saree, maroon blouse, long braid, cloudy white eyes) stands facing her 11-year-old son in a dim kitchen; he holds a red checked cloth bundle; her LEFT hand (her far arm, coming from behind her body on the side of her torso nearest the boy) cups his cheek. This is one drawing of a slow ONE-SECOND reach: she is blind and finds his face by touch. Return the SAME image edited in place: identical camera, framing, scale, colours, dim lighting, outlines and anime line style. Change ONLY her LEFT thumb and hand (the one cupping his cheek): her thumb has slid a little along his cheekbone toward his ear in one tender stroke, the thumb still below his eye and never covering it. Her palm stays on his cheek exactly where it is; her fingers stay along his jaw toward his ear. Her arm, her face, eyes, braid, saree, her other arm, the boy (his face, eye, ear, hair, shirt, backpack, hands, bundle) and the room stay exactly as in image 1. Five fingers, green and red glass bangles. Matte. No text."
+  }
+ ]
+}

@@ -106,6 +106,14 @@ words, and retired rules: `EVIDENCE.md` (read on demand).
   the line, not at the end.
 - **Narrator: calm, plain, gives context only** (not "amused" or jokey). Emotional face-to-face lines are hesitant and
   voiced, never whispered unless the story needs quiet. Tears are allowed where the emotion calls for them (Sourabh, 2026-11-14); write in the script where they come.
+- **One steady tone per character per scene** (Sourabh 2026-12-02, reel 13): no jump from happy to very sad inside a
+  scene; small shifts by weight and pauses only. Ask what the character wants the listener on screen to believe: a
+  child hiding hurt from his mother sounds calm and light (the picture shows the tears). Too sad and too flat both
+  fail: name the approved take to match ("Scene 1's tone, `voice/s1/son.mp3`") and measure new takes against it.
+- **Rude or smug is not polite:** even word levels read polite. The reference bully punches one or two words much louder
+  (loudness dynamics p95 minus p30: reference 22.9 dB, approved takes 15.5 to 21.4, rejected polite 10 to 14), plus a
+  lazy drawn word; no whisper (`projects/reel13-story-copy/voice/s2/TONE.md`). An audio QA agent measures
+  every set of takes before he hears them (`projects/reel13-story-copy/voice/s456/QA.md`).
 - **A laugh needs words to laugh through:** "haha" syllables sound mechanical; write a short laughed line ("[laughing]
   Chup kar!") and offset the partner's chuckle by 0.2 to 0.4 s. PROVEN (reel five S5, 2026-10-13)
 - **Light reel:** comic timing, stickers, pops allowed. **Sad beats:** no stickers, pops or comic music; few frames,

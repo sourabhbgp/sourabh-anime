@@ -1,0 +1,22 @@
+{
+ "jobs": [
+  {
+   "id": "06-mid1b",
+   "prompt": "Image 1 is a frame of our anime short. Return the SAME image edited in place: identical camera, framing, scale, colours, lighting, outlines, line style and every detail, except the change below. Change ONLY: the woman's right forearm and hand (the arm reaching toward the boy): her shoulder, maroon sleeve, upper arm and elbow stay EXACTLY where they are; only the forearm swings lower: the open hand is lower and a little nearer her, at the height of the boy's collar, in front of his chest, about halfway between her waist and his face, fingers soft and open, reaching slowly, not touching him. Five fingers, the green and red glass bangles on the wrist and the small burn mark on the forearm stay. The boy (face, eye, ear, hair, backpack, the red checked bundle), her face, braid, saree and the room stay exactly as in image 1. Dim, matte. No text.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-c/p06/arm-mid2.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-c/raw/mid1b.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "06-mid1c",
+   "prompt": "Image 1 is a frame of our anime short. Return the SAME image edited in place: identical camera, framing, scale, colours, lighting, outlines, line style and every detail, except the change below. Change ONLY: the woman's right forearm and hand (the arm reaching toward the boy): her shoulder, maroon sleeve, upper arm and elbow stay EXACTLY where they are; only the forearm swings lower: the open hand is lower and a little nearer her, at the height of the boy's collar, in front of his chest, about halfway between her waist and his face, fingers soft and open, reaching slowly, not touching him. Five fingers, the green and red glass bangles on the wrist and the small burn mark on the forearm stay. The boy (face, eye, ear, hair, backpack, the red checked bundle), her face, braid, saree and the room stay exactly as in image 1. Dim, matte. No text.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-c/p06/arm-mid2.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-c/raw/mid1c.png",
+   "aspect": "9:16"
+  }
+ ]
+}

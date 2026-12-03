@@ -1,0 +1,46 @@
+{
+ "board": "projects/reel13-story-copy/board",
+ "jobs": [
+  {
+   "id": "S0-kitchen-counter",
+   "prompt": "The SAME kitchen as the attached image (same rough soot-stained walls, same cement counter, same shelf, same stove, same curtained window, same bare bulb), seen from the end of the counter at counter height, three-quarter angle: near, the rough cement counter top running away from camera with a clear empty space where a tiffin will be packed; behind it the curtained grill window with grey morning rain, the bare bulb on above, the plank shelf with dull dabbas, the stove at the edge with a tawa. Rainy morning: grey cool window light and a small warm bulb pool, still dim. Same poor, dim, matte kitchen and same anime background style as the attached image; nothing shiny. Empty of people. Vertical 9:16. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S0-kitchen-wide.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S0-kitchen-counter.png",
+   "note": "Kitchen counter end, rainy morning"
+  },
+  {
+   "id": "S0-kitchen-stove",
+   "prompt": "The SAME kitchen as the attached image, close on the stove and the plank shelf above it at stove height: the same cheap old two-burner stove with a black iron tawa on one burner over a SMALL steady blue flame, chipped black knobs in front; on the shelf the dull dabbas, a matchbox and an old twin-bell alarm clock. Before dawn: the bulb OFF, the room nearly dark; only faint cold blue light from the window on the left and the small blue flame glowing under the tawa. Same poor, dim, matte kitchen and same anime background style as the attached image; nothing shiny. Empty of people. Vertical 9:16. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S0-kitchen-wide.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S0-kitchen-stove.png",
+   "note": "Stove and shelf, before dawn, no lamp"
+  },
+  {
+   "id": "S0-kitchen-sun",
+   "prompt": "Redraw EXACTLY the attached kitchen (same camera, same room, every object in place). Change only the light: afternoon after rain, the bulb OFF, warm sunlight coming in through the grill window and the faded curtain, throwing grill-bar shadows across the counter and the floor, dust in the beam; the room still modest and matte, the corners still in soft shadow. Same poor, dim, matte kitchen and same anime background style as the attached image; nothing shiny. Empty of people. Vertical 9:16. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S0-kitchen-wide.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S0-kitchen-sun.png",
+   "note": "Kitchen wide, sunlit afternoon"
+  },
+  {
+   "id": "S0-boy-wet",
+   "prompt": "Model sheet on a 16:9 canvas of EXACTLY the 11-year-old boy in the first attached sheet (same face, gold RIGHT eye on the picture LEFT, brown left eye, same build, same old worn uniform with the darn and the safety pin, same old bag, same style), now soaked from walking home in heavy monsoon rain, evening; the second attached sheet shows his grown self soaked (wet hair reference only). (1) front full body, (2) three-quarter full body, (3) back full body, (4) large head-and-shoulders close-up looking up a little, tired, eyes heavy, NO tears. Hair wet, heavy, flattened, strands on the forehead, never across the gold eye, drops at the hair tips only. The old shirt soaked with darker damp patches and creases, NOT see-through; shorts darker with rain; socks sagging; cracked shoes wet; bag dark with rain. Shoulders hanging. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S0-boy.png",
+    "projects/reel13-story-copy/art/style/S0-lead-wet.png"
+   ],
+   "aspect": "16:9",
+   "out": "projects/reel13-story-copy/board/frames/S0-boy-wet.png",
+   "note": "The boy soaked, poor uniform"
+  }
+ ]
+}

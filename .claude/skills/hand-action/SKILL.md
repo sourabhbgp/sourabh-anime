@@ -40,5 +40,13 @@ Root cause of all: each drawing carried its own body, room and shoulder. The fix
 7. **Timing:** held drawings on twos/threes, contacts on the sounds; never retime an approved move.
 8. Show a side-by-side (old | new) with sound; he approves.
 
+## Touches between two people facing each other (reel 13, 2026-12-02)
+- Use the MIRRORED hand: her LEFT hand on his visible RIGHT cheek. The near arm crossing the body to the far side reads
+  twisted and staged (Sourabh rejected it three times). Name the hand from the toucher's side in every brief.
+- A gentle touch: elbow bent, arm relaxed, she stands close; palm flat on the cheek, fingers toward the ear, thumb on
+  the cheekbone; never a grip under the jaw or chin, never a stiff straight arm.
+- After a second rejection, redraw the frame from the reference instead of patching the plate (approved option:
+  `projects/reel13-story-copy/art/s3/touch/opt-b.png`, brief `TOUCH-REDO-BRIEF.md`). Memory facing-touch-mirror-hand.
+
 Video model: only for walks (memory no-video-models). Never faces from any model. Related memories:
 kitchen-hand-action-method, gif-approach, closeup-same-set-scale, head-locked-features-only, eyes-open-laughing.

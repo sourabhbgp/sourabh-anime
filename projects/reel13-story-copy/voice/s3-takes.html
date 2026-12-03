@@ -1,0 +1,67 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Reel 13 Scene 3: voice takes</title><style>
+body{background:#151515;color:#e8e4dc;font:17px/1.5 -apple-system,system-ui,sans-serif;padding:28px 40px;max-width:980px}
+h1{font-size:24px;margin:0 0 6px}.sub{color:#a9a39a}section{border-top:1px solid #333;padding:16px 0}h2{font-size:19px;margin:0 0 4px}
+.line{color:#f3d9a4}.row{display:flex;align-items:center;gap:14px;margin:8px 0}.tag{width:130px;color:#c9a15a;flex:none}.note{color:#8f8a82;font-size:14px}
+.pick .tag{color:#7fd17f;font-weight:600}.dir{color:#d7cfc2}.before{opacity:.75}.fail{color:#b07a6a;font-size:14px}</style></head><body>
+<h1>Reel 13, Scene 3: voice takes v2 (one steady tone)</h1>
+<p class="sub">Your note on round 1: Maa very happy, then very sad, and the son very sad. New direction in <code>s3/TONE-v2.md</code>.
+An independent QA checked every v2 take against your rule (Maa one gentle tired tone in all three lines, the boy calm and
+fully voiced, every word heard). It cannot listen: the verdicts are from measurement, your ear decides. Full report:
+<code>s3/QA-v2.md</code>. Pitch is the median.</p>
+<section><h2>QA set: the five lines in order</h2>
+<p class="dir">Maa's three lines sit within 0.9 semitones and 0.2 LU of each other (round 1: 3.3 st and 3.6 LU).</p>
+
+<div class="row pick"><span class="tag">MAA 1</span><audio controls src="s3/v2/maa1-maa-c.mp3"></audio><span class="note">&quot;Le beta, tera tiffin.&quot; (maa1-maa-c) 186 Hz, -28.6 LUFS, 63% voiced. Same request as line 2, so one voice. 186 Hz, even, not bright. One Whisper model heard &quot;beta&quot; as &quot;beka&quot;: check it by ear.</span></div>
+<div class="row pick"><span class="tag">MAA 2</span><audio controls src="s3/v2/maa2-maa-c.mp3"></audio><span class="note">&quot;Maaf karna beta... kal bhi jal gaya tha na? Meri aankhein... ab theek se dikhta nahi.&quot; (maa2-maa-c) 196 Hz, -28.5 LUFS, 81% voiced. 196 Hz (round 1 was 234), &quot;Meri&quot; stays low, fully voiced, no crying cue. Its pauses are short: the joined player opens them to the reference.</span></div>
+<div class="row pick"><span class="tag">BOY 3</span><audio controls src="s3/v2/boy3-single-f.mp3"></audio><span class="note">&quot;Koi baat nahi, Mummy. Achha tha. Sach mein.&quot; (boy3-single-f) 212 Hz, -24.4 LUFS, 67% voiced. The most voiced line 3 of all takes, &quot;Sach mein&quot; included. Only a short low creak at the end of &quot;tha&quot;.</span></div>
+<div class="row pick"><span class="tag">BOY 4</span><audio controls src="s3/v2/boy4-single-e.mp3"></audio><span class="note">&quot;Thank you, Mummy.&quot; (boy4-single-e) 196 Hz, -23.2 LUFS, 71% voiced. Same pitch as his line 3, unhurried. Quiet breath before and after the words (cut at 1.26 s if the end sounds like a sigh).</span></div>
+<div class="row pick"><span class="tag">MAA 5</span><audio controls src="s3/v2/maa5-maa-a.mp3"></audio><span class="note">&quot;Thank you, beta.&quot; (maa5-maa-a) 187 Hz, -28.4 LUFS, 72% voiced. 187 Hz, &quot;beta&quot; fully voiced, same level as lines 1 and 2. If it sounds lighter than them, use scene-a below.</span></div>
+<div class="row pick"><span class="tag">All five joined</span><audio controls src="s3/qa-v2/qa-set.mp3"></audio><span class="note">Each line on its reference start (61.3, 63.2, 78.3, 84.5, 88.4 s); line 2&#x27;s four phrases on the reference phrase starts (63.2, 64.6, 68.6, 70.5), cut in its own pauses. Raw levels: the boy is about 4 LU louder than Maa until the mix. The long silence before the boy is the reference&#x27;s reaction shot.</span></div>
+</section>
+<section><h2>Line 1, shot S3-02: MAA: other passing takes</h2><p class="line">"Le beta, tera tiffin."</p>
+<div class="row"><span class="tag">scene-a</span><audio controls src="s3/v2/maa1-scene-a.mp3"></audio><span class="note">184 Hz, -29.9 LUFS, 81% voiced. Flattest line 1, clean words; from another request than line 2.</span></div>
+<div class="row"><span class="tag">maa-d</span><audio controls src="s3/v2/maa1-maa-d.mp3"></audio><span class="note">181 Hz, -30.4 LUFS, 65% voiced. 181 Hz; one model ran &quot;Le beta&quot; together.</span></div>
+<div class="row"><span class="tag">scene-b</span><audio controls src="s3/v2/maa1-scene-b.mp3"></audio><span class="note">191 Hz, -25.6 LUFS, 78% voiced. Passes alone but loudest line 1: no matching set.</span></div>
+<p class="fail">Failed: maa-a, maa-e, maa-f bright (lifted &quot;Le&quot;, the round 1 happy shape); maa-b words garbled.</p></section>
+<section><h2>Line 2, shot S3-03: MAA (close on her eyes): other passing takes</h2><p class="line">"Maaf karna beta... kal bhi jal gaya tha na? Meri aankhein... ab theek se dikhta nahi."</p>
+<div class="row"><span class="tag">scene-b</span><audio controls src="s3/v2/maa2-scene-b.mp3"></audio><span class="note">199 Hz, -27.2 LUFS, 79% voiced. 199 Hz, no lift on &quot;Meri&quot;, clean words; a short creak on &quot;tha na&quot;.</span></div>
+<div class="row"><span class="tag">maa-d</span><audio controls src="s3/v2/maa2-maa-d.mp3"></audio><span class="note">200 Hz, -28.5 LUFS, 72% voiced. 200 Hz; one model heard &quot;bikhta&quot;, a little creaky on &quot;gaya tha&quot;.</span></div>
+<p class="fail">Failed: scene-a &quot;jal&quot; heard as &quot;chal&quot; by both models; maa-a, maa-b, maa-e, maa-f jump 2 st or more above line 1 (the round 1 jump).</p></section>
+<section><h2>Line 3, shot S3-04: BOY: other passing takes</h2><p class="line">"Koi baat nahi, Mummy. Achha tha. Sach mein."</p>
+<div class="row"><span class="tag">single-a</span><audio controls src="s3/v2/boy3-single-a.mp3"></audio><span class="note">192 Hz, -23.7 LUFS, 64% voiced. At his Scene 1 pitch, but &quot;tha&quot; and &quot;mein&quot; end in creak: may read a bit tired.</span></div>
+<p class="fail">Failed: scene-a, single-b, single-g bright; scene-b, single-c, single-d, single-e breathy or unvoiced on &quot;achha tha / sach mein&quot;; single-c, single-d also low.</p></section>
+<section><h2>Line 4, shot S3-05: BOY: other passing takes</h2><p class="line">"Thank you, Mummy."</p>
+<div class="row"><span class="tag">scene-a</span><audio controls src="s3/v2/boy4-scene-a.mp3"></audio><span class="note">160 Hz, -23.5 LUFS, 84% voiced. Closest pitch to line 3, fully voiced, but quick (0.8 s).</span></div>
+<div class="row"><span class="tag">scene-b</span><audio controls src="s3/v2/boy4-scene-b.mp3"></audio><span class="note">176 Hz, -24.0 LUFS, 87% voiced. Fully voiced, quick (0.8 s); one model heard &quot;tak-yu&quot;.</span></div>
+<div class="row"><span class="tag">single-c</span><audio controls src="s3/v2/boy4-single-c.mp3"></audio><span class="note">169 Hz, -22.3 LUFS, 73% voiced. Voiced; an out-breath after &quot;Mummy&quot;: cut at 1.07 s.</span></div>
+<div class="row"><span class="tag">single-b</span><audio controls src="s3/v2/boy4-single-b.mp3"></audio><span class="note">204 Hz, -21.8 LUFS, 80% voiced. Voiced, but brighter (&quot;Thank&quot; +2 st) and loudest.</span></div>
+<p class="fail">Failed: single-a whispered &quot;Thank&quot;; single-d bright (+4 st).</p></section>
+<section><h2>Line 5, shot S3-06: MAA: other passing takes</h2><p class="line">"Thank you, beta."</p>
+<div class="row"><span class="tag">scene-a</span><audio controls src="s3/v2/maa5-scene-a.mp3"></audio><span class="note">181 Hz, -29.3 LUFS, 55% voiced. Flattest, a little slower and softer: the swap if maa-a sounds light.</span></div>
+<div class="row"><span class="tag">maa-f</span><audio controls src="s3/v2/maa5-maa-f.mp3"></audio><span class="note">181 Hz, -29.3 LUFS, 51% voiced. 181 Hz; short creak on &quot;beta&quot;.</span></div>
+<div class="row"><span class="tag">maa-e</span><audio controls src="s3/v2/maa5-maa-e.mp3"></audio><span class="note">186 Hz, -28.5 LUFS, 48% voiced. Clean words, but the farthest voice colour from lines 1 and 2; creaky &quot;beta&quot;.</span></div>
+<p class="fail">Failed: scene-b drops low (153 Hz); maa-c creaky; maa-b and maa-d &quot;beta&quot; misheard by both models.</p></section>
+<section class="before"><h2>Before: round 1 (rejected by your ear)</h2>
+<div class="row"><span class="tag">maa1-t1 (was picked)</span><audio controls src="s3/maa1-t1.mp3"></audio><span class="note">193 Hz, -26.9 LUFS, 83% voiced</span></div>
+<div class="row"><span class="tag">maa1-t2</span><audio controls src="s3/maa1-t2.mp3"></audio><span class="note">175 Hz, -35.7 LUFS, 32% voiced</span></div>
+<div class="row"><span class="tag">maa1-t3</span><audio controls src="s3/maa1-t3.mp3"></audio><span class="note">189 Hz, -28.1 LUFS, 51% voiced</span></div>
+<div class="row"><span class="tag">maa2-t1</span><audio controls src="s3/maa2-t1.mp3"></audio><span class="note">211 Hz, -28.5 LUFS, 57% voiced</span></div>
+<div class="row"><span class="tag">maa2-t2 (was picked)</span><audio controls src="s3/maa2-t2.mp3"></audio><span class="note">234 Hz, -27.9 LUFS, 75% voiced</span></div>
+<div class="row"><span class="tag">maa2-t3</span><audio controls src="s3/maa2-t3.mp3"></audio><span class="note">212 Hz, -28.5 LUFS, 60% voiced</span></div>
+<div class="row"><span class="tag">boy3-t1</span><audio controls src="s3/boy3-t1.mp3"></audio><span class="note">179 Hz, -28.6 LUFS, 32% voiced</span></div>
+<div class="row"><span class="tag">boy3-t2</span><audio controls src="s3/boy3-t2.mp3"></audio><span class="note">191 Hz, -27.5 LUFS, 35% voiced</span></div>
+<div class="row"><span class="tag">boy3-t3</span><audio controls src="s3/boy3-t3.mp3"></audio><span class="note">196 Hz, -25.4 LUFS, 34% voiced</span></div>
+<div class="row"><span class="tag">boy3-t4</span><audio controls src="s3/boy3-t4.mp3"></audio><span class="note">187 Hz, -26.9 LUFS, 43% voiced</span></div>
+<div class="row"><span class="tag">boy3-t5 (was picked)</span><audio controls src="s3/boy3-t5.mp3"></audio><span class="note">204 Hz, -26.2 LUFS, 47% voiced</span></div>
+<div class="row"><span class="tag">boy3-t6</span><audio controls src="s3/boy3-t6.mp3"></audio><span class="note">75 Hz, -29.2 LUFS, 5% voiced</span></div>
+<div class="row"><span class="tag">boy3-t7</span><audio controls src="s3/boy3-t7.mp3"></audio><span class="note">187 Hz, -27.8 LUFS, 33% voiced</span></div>
+<div class="row"><span class="tag">boy3-t8</span><audio controls src="s3/boy3-t8.mp3"></audio><span class="note">178 Hz, -26.4 LUFS, 40% voiced</span></div>
+<div class="row"><span class="tag">boy4-t1 (was picked)</span><audio controls src="s3/boy4-t1.mp3"></audio><span class="note">173 Hz, -24.9 LUFS, 37% voiced</span></div>
+<div class="row"><span class="tag">boy4-t2</span><audio controls src="s3/boy4-t2.mp3"></audio><span class="note">212 Hz, -28.2 LUFS, 41% voiced</span></div>
+<div class="row"><span class="tag">boy4-t3</span><audio controls src="s3/boy4-t3.mp3"></audio><span class="note">264 Hz, -23.2 LUFS, 63% voiced</span></div>
+<div class="row"><span class="tag">maa5-t1</span><audio controls src="s3/maa5-t1.mp3"></audio><span class="note">233 Hz, -25.3 LUFS, 59% voiced</span></div>
+<div class="row"><span class="tag">maa5-t2 (was picked)</span><audio controls src="s3/maa5-t2.mp3"></audio><span class="note">233 Hz, -30.5 LUFS, 32% voiced</span></div>
+<div class="row"><span class="tag">maa5-t3</span><audio controls src="s3/maa5-t3.mp3"></audio><span class="note">178 Hz, -30.8 LUFS, 22% voiced</span></div>
+</section>
+<p class="note">Numbers: <code>s3/qa-v2/measures.jsonl</code> (pitch, loudness, voicing, AST), <code>breath.jsonl</code> (whisper vs creak), <code>heard.jsonl</code> (two Whisper models), <code>perword.txt</code>.</p>
+</body></html>

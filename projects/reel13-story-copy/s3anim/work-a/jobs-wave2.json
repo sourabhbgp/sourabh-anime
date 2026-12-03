@@ -1,0 +1,14 @@
+{
+ "jobs": [
+  {
+   "id": "02-guide",
+   "aspect": "16:9",
+   "out": "projects/reel13-story-copy/s3anim/work-a/out/02-guide.png",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-a/out/02-start.png",
+    "projects/reel13-story-copy/board/frames/S3-02a.png"
+   ],
+   "prompt": "Image 1 is the START and image 2 is the END of one shot of our anime film (same camera, same woman, same room). Draw a motion sheet: 4 tall frames side by side in one row (left to right), each frame the WHOLE shot framed exactly as image 1 and image 2: frame 1 = image 1 exactly, frame 2 = one third of the way from image 1 to image 2, frame 3 = two thirds of the way, frame 4 = image 2 exactly. Between frames only her head (lifting from looking down at the bundle and turning toward the boy) and her two arms with the red checked bundle (rising and coming forward toward the boy) move, smoothly and evenly. Her body, sari, braid, the boy in front and the kitchen are the same in all 4 frames. Same style, dim warm light. No text, no numbers, thin dark gaps between the frames."
+  }
+ ]
+}

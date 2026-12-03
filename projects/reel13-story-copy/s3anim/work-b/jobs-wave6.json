@@ -1,0 +1,40 @@
+{
+ "jobs": [
+  {
+   "id": "04a-slight",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his mouth is SLIGHTLY open while talking: a small dark gap between the lips. Sad, holding back tears: no smile, the mouth corners stay slightly down, small child mouth, no teeth, no tongue. His eyes, eyelids and eyebrows do not change. Keep the wet shine and the welled tears in his eyes exactly as they are. His hair, nose and face outline do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-b/in/c04a-wet.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-b/out04/a-slight.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "04a-aa",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his mouth is OPEN as saying 'aa': the lower lip dropped, dark inside, small (not wide). Sad, holding back tears: no smile, the mouth corners stay slightly down, small child mouth, no teeth, no tongue. His eyes, eyelids and eyebrows do not change. Keep the wet shine and the welled tears in his eyes exactly as they are. His hair, nose and face outline do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-b/in/c04a-wet.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-b/out04/a-aa.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "04a-ee",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his mouth is NARROW as saying 'ee': a thin dark gap, the jaw almost closed. Sad, holding back tears: no smile, the mouth corners stay slightly down, small child mouth, no teeth, no tongue. His eyes, eyelids and eyebrows do not change. Keep the wet shine and the welled tears in his eyes exactly as they are. His hair, nose and face outline do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-b/in/c04a-wet.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-b/out04/a-ee.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "04a-o",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his mouth is a SMALL round 'o' as saying 'koi', lips softly rounded, dark inside, small. Sad, holding back tears: no smile, the mouth corners stay slightly down, small child mouth, no teeth, no tongue. His eyes, eyelids and eyebrows do not change. Keep the wet shine and the welled tears in his eyes exactly as they are. His hair, nose and face outline do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-b/in/c04a-wet.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-b/out04/a-o.png",
+   "aspect": "1:1"
+  }
+ ]
+}

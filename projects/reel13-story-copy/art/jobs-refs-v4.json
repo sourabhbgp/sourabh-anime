@@ -1,0 +1,35 @@
+{
+ "board": "projects/reel13-story-copy/board",
+ "jobs": [
+  {
+   "id": "S0-class-top",
+   "prompt": "Straight-down overhead view of ONE desk from the SAME worn classroom as the attached image: an old heavy wooden two-seat school desk, one long plank top, grey-brown wood, deeply scratched, chipped corners, carved grooves (no letters), an old ink stain, a nail head, paint flecks; the attached long plank bench seat below it, battered; a rusty iron frame. Around it the rough cracked grey cement floor with dust, no tiles. Morning sun falls across in warm gold stripes through window bars from the left, dust in the beams. Fills the frame. Same anime background style as the attached image. A POOR government school / poor home: nothing new, nothing polished, nothing shiny, no tiles. Empty of people. Vertical 9:16. No text, no readable letters, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S0-class-desk.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S0-class-top.png",
+   "note": "Bench top from above, sun, worn"
+  },
+  {
+   "id": "S0-class-window",
+   "prompt": "View from OUTSIDE the SAME worn classroom as the attached image, looking in through one of its windows at eye level: at the top an old stained concrete chajja with monsoon rain pouring off its edge, rusty vertical iron bars, chipped old green paint, a cracked damp wall below the window with moss. Through the bars, inside: the same battered wooden two-seat bench-desk by the window, empty, the window cutting it at desk height; behind it peeling damp walls and the old benches of the attached image, dim and cold. Rain streaks across the frame. No bookcase, no plant inside, no tiles, no fresh paint. Same anime background style as the attached image. A POOR government school / poor home: nothing new, nothing polished, nothing shiny, no tiles. Empty of people. Vertical 9:16. No text, no readable letters, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S0-class-desk.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S0-class-window.png",
+   "note": "From outside the window, rain, worn"
+  },
+  {
+   "id": "S0-kitchen-stove",
+   "prompt": "Redraw EXACTLY the attached image (same poor kitchen, same camera on the stove and the shelf, same before-dawn darkness, same faint blue window light, same alarm clock on the shelf). One change: on the lit burner, instead of the kadhai, a FLAT round black iron TAWA (Indian griddle, flat, with a short handle) over a SMALL steady blue flame; on the other burner nothing. Keep everything else. Same anime background style as the attached image. A POOR government school / poor home: nothing new, nothing polished, nothing shiny, no tiles. Empty of people. Vertical 9:16. No text, no readable letters, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S0-kitchen-stove.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S0-kitchen-stove.png",
+   "note": "Stove and shelf, before dawn, tawa"
+  }
+ ]
+}

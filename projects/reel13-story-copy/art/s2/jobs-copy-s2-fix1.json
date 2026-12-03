@@ -1,0 +1,66 @@
+{
+ "board": "projects/reel13-story-copy/board",
+ "jobs": [
+  {
+   "id": "S2-01a",
+   "prompt": "EDIT the FIRST image, our approved frame. Keep EVERYTHING exactly the same: the same close high-angle camera, the same desk, gamchha, tiffin, lid, both hands, sleeves, light and drawing style. The frame shows ONLY the desk top, the tiffin and his hands: no people, no other desks, no background room. Change ONE thing: the food visible in the gap under the lifting lid is now pitch BLACK, charred and cracked all through (no pale part, no yellow aloo). No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-01a.png",
+    "projects/reel13-story-copy/ref/copy/c28.0.png",
+    "projects/reel13-story-copy/board/frames/S0-tiffins.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S2-01a.png",
+   "note": "Day 2: same lid lift, black shows"
+  },
+  {
+   "id": "S2-01b",
+   "prompt": "EDIT the FIRST image, our approved frame. Keep EVERYTHING exactly the same: the same close high-angle camera, desk, gamchha, tiffin, lifted lid, hands, light and drawing style. The frame shows ONLY the desk top, the tiffin and his hands: no people, no other desks, no background room. Change ONE thing: the WHOLE tiffin is black now: both folded parathas charred black and cracked all over with no pale strips, the aloo scorched dark brown-black. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-01b.png",
+    "projects/reel13-story-copy/ref/copy/c29.5.png",
+    "projects/reel13-story-copy/board/frames/S0-tiffins.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S2-01b.png",
+   "note": "Lid up: the whole tiffin black"
+  },
+  {
+   "id": "S2-02a",
+   "prompt": "EDIT the FIRST image. Keep EVERYTHING exactly the same (both boys, poses, hands, desks, food, room, light, style; the boy's head, hair and face shape locked). Change ONE thing: the boy on the left now looks DOWN at the burnt food in his tiffin: eyelids lowered, eyes on the food, a quiet sad face, no smile. His gold right eye stays on the picture left. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S2-02a.png",
+    "projects/reel13-story-copy/ref/copy/c32.0.png",
+    "projects/reel13-story-copy/board/frames/S0-boy.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S2-02a.png",
+   "note": "Two-shot: bully, 'burnt food again?'"
+  },
+  {
+   "id": "S2-03b",
+   "prompt": "EDIT the FIRST image. Keep EVERYTHING exactly the same: the same camera over our boy's shoulder, his head, hand and tiffin in the foreground, the same room, the same classmates, light and style. The standing kid is KID2 from the SECOND image's sheet (curly hair, round glasses, gap teeth, chubby, white shirt): keep him exactly that same kid. Change ONE thing: KID2 now stands up straight behind his desk, his right arm stretched out pointing at our boy's tiffin, mouth wide open shouting with a mean gleeful grin; the two classmates near him turn their heads to look at our boy. No lunch box on KID2's desk. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S2-03a.png",
+    "projects/reel13-story-copy/board/frames/S0-kid2.png",
+    "projects/reel13-story-copy/ref/copy/c34.5.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S2-03b.png",
+   "note": "KID2 points: 'Sab dekho!'"
+  },
+  {
+   "id": "S2-05a",
+   "prompt": "The FIRST image is the REFERENCE FRAME to copy: copy its camera angle, shot size, composition, staging, body poses, expressions, eye-lines and lighting mood as exactly as possible. Redraw it as a VERTICAL 9:16 frame (extend the scene above and below; keep the subjects in the same arrangement and relative size), in OUR anime style with OUR characters and places from the other attached images (match the style of our already approved frames exactly). Indian version: the boy eats parathas and aloo with his RIGHT HAND (no chopsticks, no rice, no egg). DAY TWO: today the food is burnt COMPLETELY BLACK all through: the folded parathas charred black and cracked everywhere with no pale part, the aloo dark brown and scorched. Ignore any text or watermark in the reference. Our boy: 11, his RIGHT eye GOLD (on the picture LEFT when facing us), left eye brown, messy spiky black hair never covering the gold eye, worn greyish hand-me-down shirt with a darn by the pocket, no backpack straps. The bully: big boy with gelled spiky hair, crisp white shirt, black watch; his bright red, yellow and blue three-tier plastic lunch box beside him. The classroom: our poor, worn government school (peeling damp walls, rusty barred windows on the left, old scratched wooden desks, cracked cement floor), cold grey-blue rainy light, rain outside. Poor, matte, worn, nothing shiny or modern. Characters take at most about half the frame; the room stays visible. No text, no watermark. The tiffin: our old dull dented steel dabba on the faded red-and-white checked gamchha; when open, its lid lies flat on the gamchha to the LEFT of the tiffin. Shot: close front on our boy at his desk, NOTHING in the foreground (no other person, no shoulder, no watch, no other lunch box). His head bowed, EYES CLOSED, a quiet sad face holding it in, chewing; his right hand brings a piece of black burnt paratha to his mouth; the open black tiffin at the bottom edge of the frame with its lid flat to the LEFT. The dim classroom soft behind him, a barred window on the left. No smile.",
+   "refs": [
+    "projects/reel13-story-copy/ref/copy/c45.0.png",
+    "projects/reel13-story-copy/board/frames/S0-boy.png",
+    "projects/reel13-story-copy/board/frames/S0-tiffins.png",
+    "projects/reel13-story-copy/board/frames/S2-02a.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S2-05a.png",
+   "note": "Close: eats the burnt bite, eyes closed"
+  }
+ ]
+}

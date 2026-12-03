@@ -1,0 +1,216 @@
+{
+ "total": 25.5,
+ "fps": 30,
+ "audio": "projects/reel13-story-copy/media/half1/S3-mix.wav",
+ "voice_stem": "projects/reel13-story-copy/media/half1/stems/S3-voice.wav",
+ "ref": "ref/dl/ref.mp4 54.4 to 96.0 (scene time = ref - 54.4), band crop crop=1080:608:0:654; per-shot frame sheets s3anim/refsheets/ref-0N.jpg (4 fps)",
+ "rain_clock": 55.5,
+ "note": "RETIMED 2026-12-02 (Sourabh: too many pauses). Cuts, plate changes and lines are the half mix's (media/half1/cues.json). Lines: 0.45 to 0.8 s between speakers, short breaths inside Maa's line 2, one held beat (0.9 s) before \"Achha tha\". Word groups = the take's phrases (-40 dB) at their new places; the agents chart syllables from the stem. Takes as placed (scene = take + shift): maa1 +4.82, maa2 pieces +6.63 / +6.67 / +7.00 / +7.10 (cut at take 1.79 / 3.355 / 4.495), boy3 +13.55 / +13.95 (cut at take 1.44), boy4 +17.64, maa5 +19.14. Old timing: timing-s3-ref.json (41.6 s). FIX 2 (2026-12-02): shot 06 held +1.0 s on the closed eyes (cut 21.5 -> 22.5); shot 07 and its sounds +1.0; scene 25.5 s, half 81.0 s. Voices unchanged.",
+ "shots": [
+  {
+   "id": "01",
+   "start": 0.0,
+   "end": 3.7,
+   "plates": [
+    "S3-01a",
+    "S3-01b"
+   ],
+   "ref": "54.4-58.63 (01b from 2.5, unchanged)"
+  },
+  {
+   "id": "02",
+   "start": 3.7,
+   "end": 6.75,
+   "plates": [
+    "S3-02a"
+   ],
+   "ref": "58.63-63.0"
+  },
+  {
+   "id": "03",
+   "start": 6.75,
+   "end": 13.1,
+   "plates": [
+    "S3-03a",
+    "S3-03b"
+   ],
+   "ref": "63.0-73.07 (03b from 10.1)"
+  },
+  {
+   "id": "04",
+   "start": 13.1,
+   "end": 17.25,
+   "plates": [
+    "S3-04a",
+    "S3-04b"
+   ],
+   "ref": "73.07-82.13 (04b from 14.85, in the held beat after \"Koi baat nahi, Mummy.\")"
+  },
+  {
+   "id": "05",
+   "start": 17.25,
+   "end": 19.05,
+   "plates": [
+    "S3-05a"
+   ],
+   "ref": "82.13-86.07"
+  },
+  {
+   "id": "06",
+   "start": 19.05,
+   "end": 22.5,
+   "plates": [
+    "S3-06a"
+   ],
+   "ref": "86.07-91.77 (fix 2: held 1.0 s longer on his closed eyes under her hand, cut 22.5)"
+  },
+  {
+   "id": "07",
+   "start": 22.5,
+   "end": 25.5,
+   "plates": [
+    "S3-07a"
+   ],
+   "ref": "91.77-96.0"
+  }
+ ],
+ "voice": [
+  {
+   "who": "MAA",
+   "text": "Le beta, tera tiffin.",
+   "start": 5.0,
+   "end": 6.61,
+   "shot": "02",
+   "words": [
+    {
+     "w": "Le beta, tera tiffin.",
+     "start": 5.0,
+     "end": 6.61
+    }
+   ]
+  },
+  {
+   "who": "MAA",
+   "text": "Maaf karna beta... kal bhi jal gaya tha na? ... Meri aankhein... ab theek se dikhta nahi.",
+   "start": 7.1,
+   "end": 12.95,
+   "shot": "03 (03a to 10.1, 03b after)",
+   "words": [
+    {
+     "w": "Maaf karna beta...",
+     "start": 7.1,
+     "end": 8.2
+    },
+    {
+     "w": "kal bhi jal gaya tha na?",
+     "start": 8.65,
+     "end": 9.8
+    },
+    {
+     "w": "Meri aankhein...",
+     "start": 10.55,
+     "end": 11.35
+    },
+    {
+     "w": "ab theek se dikhta nahi.",
+     "start": 11.9,
+     "end": 12.95
+    }
+   ]
+  },
+  {
+   "who": "BOY",
+   "text": "Koi baat nahi, Mummy. Achha tha. Sach mein.",
+   "start": 13.7,
+   "end": 17.1,
+   "shot": "04 (04a wet eyes on \"Koi baat nahi, Mummy\", 04b the forced smile from 14.85)",
+   "words": [
+    {
+     "w": "Koi baat nahi, Mummy.",
+     "start": 13.7,
+     "end": 14.74
+    },
+    {
+     "w": "Achha tha.",
+     "start": 15.64,
+     "end": 16.18
+    },
+    {
+     "w": "Sach mein.",
+     "start": 16.64,
+     "end": 17.1
+    }
+   ]
+  },
+  {
+   "who": "BOY",
+   "text": "Thank you, Mummy.",
+   "start": 17.9,
+   "end": 18.9,
+   "shot": "05 (quiet in-breath from 17.74, outside the words)",
+   "words": [
+    {
+     "w": "Thank you, Mummy.",
+     "start": 17.9,
+     "end": 18.9
+    }
+   ]
+  },
+  {
+   "who": "MAA",
+   "text": "Thank you, beta.",
+   "start": 19.6,
+   "end": 20.26,
+   "shot": "06",
+   "words": [
+    {
+     "w": "Thank you, beta.",
+     "start": 19.6,
+     "end": 20.26
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "t": 1.1,
+   "what": "burner and sizzle at their loudest (to 2.0): the flame is high"
+  },
+  {
+   "t": 2.0,
+   "what": "burner and sizzle fall (to 2.9): she turns the flame down"
+  },
+  {
+   "t": 2.5,
+   "what": "door hinge squeak peaks: the door opens, 01b"
+  },
+  {
+   "t": 3.95,
+   "what": "gamchha rustle as she turns and holds the bundle out (to 5.25)"
+  },
+  {
+   "t": 13.1,
+   "what": "sizzle gone (shot 04 on)"
+  },
+  {
+   "t": 17.3,
+   "what": "cloth: both his hands close on the knot and pull"
+  },
+  {
+   "t": 17.7,
+   "what": "the steel tiffin settles inside the cloth (weight into his hands)"
+  },
+  {
+   "t": 19.3,
+   "what": "her glass bangles clink as her hand comes up to his face"
+  },
+  {
+   "t": 22.5,
+   "what": "sizzle back (shot 07), burner up"
+  },
+  {
+   "t": 23.7,
+   "what": "door hinge squeak close to camera: he pulls the door as he leaves"
+  }
+ ]
+}

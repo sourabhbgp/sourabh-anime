@@ -1,0 +1,40 @@
+{
+ "jobs": [
+  {
+   "id": "05-dn1",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text. Change ONLY this: his right hand holding the SAME bitten burnt piece (keep its bite notch and shape) has moved DOWN from his mouth to his chest, about halfway to the tin, lowering it. Same hand drawing, five fingers, child hand, bare forearm. His face, eyes, closed mouth, hair, the tin and food, the lid on the left do not change.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S2-05a.png"
+   ],
+   "out": "projects/reel13-story-copy/s2anim/work-a/out05/dn1.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "05-dn2",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text. Change ONLY this: his right hand holding the SAME bitten burnt piece (keep its bite notch and shape) has moved DOWN to just above the open tin, about to set the piece back in it at the left end of the food. Same hand drawing, five fingers, child hand, bare forearm. His face, eyes, closed mouth, hair, the tin and food, the lid on the left do not change.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S2-05a.png"
+   ],
+   "out": "projects/reel13-story-copy/s2anim/work-a/out05/dn2.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "05-e1",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his eyes are MORE closed: the upper lids lowered further so only a third of the eye shows, still looking down, heavy and sad. Same eye colours (his right eye on the picture left is gold). The eyebrows, nose, mouth, hair, hand and piece do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s2anim/work-a/in/f05a.png"
+   ],
+   "out": "projects/reel13-story-copy/s2anim/work-a/out05/e1.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "05-e2",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his eyes are ALMOST closed: the upper lids down to a thin slit, lashes down, sad and heavy. The eyebrows, nose, mouth, hair, hand and piece do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s2anim/work-a/in/f05a.png"
+   ],
+   "out": "projects/reel13-story-copy/s2anim/work-a/out05/e2.png",
+   "aspect": "1:1"
+  }
+ ]
+}

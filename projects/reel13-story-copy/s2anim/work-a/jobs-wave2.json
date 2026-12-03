@@ -1,0 +1,54 @@
+{
+ "jobs": [
+  {
+   "id": "05-reach",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text. Change ONLY this: his right hand has set the bitten burnt piece back in the tin (it lies on the food at the left end) and BOTH his hands now hold the empty steel lid that lies open on the red cloth on the left: fingers on its far and near edges, about to lift it, like panel 1 of image 2. The open steel tin with the black food on the right does NOT move at all: same place, same size. His head, face, eyes (heavy, half open, looking down), mouth and hair do not change. Child hands, five fingers each, bare forearms, same short sleeves.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S2-05a.png",
+    "projects/reel13-story-copy/s2anim/work-a/out05/guide.png"
+   ],
+   "out": "projects/reel13-story-copy/s2anim/work-a/out05/reach.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "05-carry",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text. Change ONLY this: the bitten burnt piece lies back in the tin on the food at the left end. BOTH his hands have lifted the empty steel lid from the cloth on the left and carry it toward the tin: the lid is in the air a little above the cloth, halfway between its old place and the tin, held by its two short ends, tilted slightly, like panel 2 of image 2; the cloth on the left is now bare. The open steel tin with the black food on the right does NOT move at all: same place, same size. His head, face, eyes (heavy, half open, looking down), mouth and hair do not change. Child hands, five fingers each, bare forearms, same short sleeves.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S2-05a.png",
+    "projects/reel13-story-copy/s2anim/work-a/out05/guide.png"
+   ],
+   "out": "projects/reel13-story-copy/s2anim/work-a/out05/carry.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "05-over",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text. Change ONLY this: the bitten burnt piece lies back in the tin on the food. BOTH his hands hold the steel lid by its two short ends just ABOVE the tin, lined up with it, about to set it on, like panel 3 of image 2; the cloth on the left where the lid lay is now bare red checked cloth. The open steel tin with the black food on the right does NOT move at all: same place, same size. His head, face, eyes (heavy, half open, looking down), mouth and hair do not change. Child hands, five fingers each, bare forearms, same short sleeves.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S2-05a.png",
+    "projects/reel13-story-copy/s2anim/work-a/out05/guide.png"
+   ],
+   "out": "projects/reel13-story-copy/s2anim/work-a/out05/over.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "05-seat",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text. Change ONLY this: the steel lid is now CLOSED on the tin, sitting exactly on its rim (same place and size as the tin, the food hidden), and his two hands rest on top of the closed lid with fingers lightly curled at its two ends, like image 2 but with fingers still curved; the cloth on the left where the lid lay is now bare red checked cloth. The open steel tin with the black food on the right does NOT move at all: same place, same size. His head, face, eyes (heavy, half open, looking down), mouth and hair do not change. Child hands, five fingers each, bare forearms, same short sleeves.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S2-05a.png",
+    "projects/reel13-story-copy/board/frames/S2-05b.png"
+   ],
+   "out": "projects/reel13-story-copy/s2anim/work-a/out05/seat.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "05-press",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text. Change ONLY this: the steel lid is now CLOSED on the tin, sitting exactly on its rim (same place and size as the tin, the food hidden), and both his hands lie FLAT on top of the closed lid pressing it shut, fingers straight and flat, like image 2; the cloth on the left where the lid lay is now bare red checked cloth. The open steel tin with the black food on the right does NOT move at all: same place, same size. His head, face, eyes (heavy, half open, looking down), mouth and hair do not change. Child hands, five fingers each, bare forearms, same short sleeves.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S2-05a.png",
+    "projects/reel13-story-copy/board/frames/S2-05b.png"
+   ],
+   "out": "projects/reel13-story-copy/s2anim/work-a/out05/press.png",
+   "aspect": "9:16"
+  }
+ ]
+}

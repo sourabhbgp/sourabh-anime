@@ -1,0 +1,103 @@
+{
+ "jobs": [
+  {
+   "id": "01-clean",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Change ONLY this: REMOVE the lid and both of the boy's hands and both grey sleeves completely. The steel tiffin box is now OPEN: show its whole inside from this same high camera, filled like the visible front part: folded burnt rotis (black charred patches, cracked) on the left two thirds and yellow aloo sabzi cubes on the right third, same food style. Where the hands and sleeves were, show the dark wooden desk and the red-checked cloth continuing naturally. The box body, its two side latches, the cloth and the desk stay exactly where they are. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-01a.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/s1anim/work-a/01/01-clean.png"
+  },
+  {
+   "id": "01-guide",
+   "prompt": "Make ONE image: a 4x4 sprite sheet, 16 equal 9:16 cells, read left to right, top to bottom, the frames of a short animation with a LOCKED camera identical to image 1 (same framing in every cell, same anime style). Cell 1 = image 1 exactly. The boy's two hands lift the lid off the steel tiffin. Cells 2-3: his left thumb flicks the left side latch, the lid's left edge pops up a few mm. Cells 4-5: the right latch, the right edge pops up too. Cells 6-14: both hands, fingers on the lid's side rims, lift the lid straight up toward the camera and back toward the top of the frame, tilting its near edge up, revealing the burnt rotis and yellow aloo inside. Cells 15-16: the lid and hands have gone out of the top of the frame; the open box with food stays. Only the moving parts move; the room, table and everything else stay still in every cell. No numbers, no text, thin white gaps between cells.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-01a.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/s1anim/work-a/01/01-guide.png"
+  },
+  {
+   "id": "03-guide",
+   "prompt": "Make ONE image: a 4x4 sprite sheet, 16 equal square cells, read left to right, top to bottom, the frames of a short animation with a LOCKED camera identical to image 1 (same framing in every cell, same anime style). Cell 1 = image 1 exactly. The boy (about 11, eyes down) brings the burnt roti piece in his right hand up to his mouth, opens his mouth, bites a small piece off (lips close on it), the hand pulls the piece back down to where it started (now a small bite missing), then he chews with his mouth closed: jaw goes down and up twice, cheek a little full. His head, hair, eyes and shirt stay still. Only the moving parts move; the room, table and everything else stay still in every cell. No numbers, no text, thin white gaps between cells.",
+   "refs": [
+    "projects/reel13-story-copy/s1anim/work-a/03/in-03-bite.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/reel13-story-copy/s1anim/work-a/03/03-guide.png"
+  },
+  {
+   "id": "06-guide",
+   "prompt": "Make ONE image: a 4x4 sprite sheet, 16 equal 9:16 cells, read left to right, top to bottom, the frames of a short animation with a LOCKED camera identical to image 1 (same framing in every cell, same anime style). Cell 1 = image 1 exactly. The boy's fingers (four fingertips on the top burnt roti, as in image 1) push the burnt top roti aside to the left: cells 2-6 the fingertips press and slide it left about 4 cm, it slides with them, showing more of the roti under it; cells 7-10 the fingers lift a little and move back to the right onto the burnt edge again; cells 11-15 a second push slides it a further 3 cm left and a bit down; cell 16 the fingers rest. The box, aloo, cloth and desk stay still. Only the moving parts move; the room, table and everything else stay still in every cell. No numbers, no text, thin white gaps between cells.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-06a.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/s1anim/work-a/06/06-guide.png"
+  },
+  {
+   "id": "03-m-closed",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Change ONLY this: on the boy's face (about 11, anime, looking down at his food, quiet) only: his mouth is CLOSED: lips gently together, a short soft mouth line with a hint of the lower lip, same place, at the normal width of his mouth. Calm, no smile, no frown. Head, hair, eyes (gold left iris, brown right iris), skin and everything else unchanged. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text.",
+   "refs": [
+    "projects/reel13-story-copy/s1anim/work-a/03/in-03-face.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/reel13-story-copy/s1anim/work-a/03/03-m-closed.png"
+  },
+  {
+   "id": "03-m-slight",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Change ONLY this: on the boy's face (about 11, anime, looking down at his food, quiet) only: his mouth is a little OPEN: a small dark gap between the lips, about a third as tall as it is wide, upper lip line kept, same place. Head, hair, eyes (gold left iris, brown right iris), skin and everything else unchanged. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text.",
+   "refs": [
+    "projects/reel13-story-copy/s1anim/work-a/03/in-03-face.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/reel13-story-copy/s1anim/work-a/03/03-m-slight.png"
+  },
+  {
+   "id": "03-m-aa",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Change ONLY this: on the boy's face (about 11, anime, looking down at his food, quiet) only: his mouth is OPEN WIDE as saying 'aa': a clearly open mouth about as tall as it is wide (about twice the size of the small mouth in image 1), dark inside, a hint of upper teeth and the tongue at the bottom, jaw lower. Must read clearly at phone size. Head, hair, eyes (gold left iris, brown right iris), skin and everything else unchanged. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text.",
+   "refs": [
+    "projects/reel13-story-copy/s1anim/work-a/03/in-03-face.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/reel13-story-copy/s1anim/work-a/03/03-m-aa.png"
+  },
+  {
+   "id": "03-m-o",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Change ONLY this: on the boy's face (about 11, anime, looking down at his food, quiet) only: his lips make a ROUND 'o': a small round open mouth, rounded lips, a bit taller than wide, dark inside, clearly rounder than image 1. Head, hair, eyes (gold left iris, brown right iris), skin and everything else unchanged. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text.",
+   "refs": [
+    "projects/reel13-story-copy/s1anim/work-a/03/in-03-face.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/reel13-story-copy/s1anim/work-a/03/03-m-o.png"
+  },
+  {
+   "id": "03-m-ee",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Change ONLY this: on the boy's face (about 11, anime, looking down at his food, quiet) only: his mouth is open in a WIDE FLAT 'ee': stretched sideways, wider than image 1, upper and lower teeth showing with a thin dark gap, corners pulled to the sides. Head, hair, eyes (gold left iris, brown right iris), skin and everything else unchanged. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text.",
+   "refs": [
+    "projects/reel13-story-copy/s1anim/work-a/03/in-03-face.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/reel13-story-copy/s1anim/work-a/03/03-m-ee.png"
+  },
+  {
+   "id": "03-e-half",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Change ONLY this: on the boy's face (about 11, anime, looking down at his food, quiet) only: his eyes are HALF CLOSED mid-blink: both upper lids come down to cover the top half of each iris (the gold iris on picture-left, the brown iris on picture-right keep their colours), lash lines curved; brows and mouth unchanged. Head, hair, skin and everything else unchanged. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text.",
+   "refs": [
+    "projects/reel13-story-copy/s1anim/work-a/03/in-03-face.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/reel13-story-copy/s1anim/work-a/03/03-e-half.png"
+  },
+  {
+   "id": "03-e-closed",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Change ONLY this: on the boy's face (about 11, anime, looking down at his food, quiet) only: his eyes are fully CLOSED in a blink: each eye is a soft downward-curved lash line in the same place and width, no iris visible; brows and mouth unchanged. Head, hair, skin and everything else unchanged. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text.",
+   "refs": [
+    "projects/reel13-story-copy/s1anim/work-a/03/in-03-face.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/reel13-story-copy/s1anim/work-a/03/03-e-closed.png"
+  }
+ ]
+}

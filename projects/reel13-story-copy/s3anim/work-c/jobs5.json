@@ -1,0 +1,23 @@
+{
+ "jobs": [
+  {
+   "id": "01-k2b",
+   "prompt": "Image 1 is a crop of an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the change below. Change ONLY: her right hand on the stove knob only: she turns the knob a little further down: her wrist rotates a little more anticlockwise (about 25 degrees more), the fingers still gripping the knob. The knob stays EXACTLY the same size and in exactly the same place (do not enlarge or move it); same hand size, five fingers, the green and red glass bangles.  Everything else stays exactly as in image 1 (do not move, redraw, restyle or recolour anything else). Dim, matte, nothing shiny. No text.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-c/crops/01hand-k1.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-c/raw/k2b.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "01-hm",
+   "prompt": "Image 1 and image 2 are two crops of the same frame of our anime short: in image 1 the woman looks down at the stove, in image 2 her head has turned a little toward the picture-left and lifted. Return image 1 edited in place to the pose HALFWAY between them: her head and neck turned and lifted half as much as in image 2, face still mostly toward the stove, her cloudy white blind eyes unfocused looking at nothing. Same face, hair, grey streak, sindoor, braid and blouse; the window, wall, stove and steam stay exactly as in image 1. Identical camera, crop, scale, colours, line style. Dim, matte. No text.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-c/crops/01head.png",
+    "projects/reel13-story-copy/s3anim/work-c/raw/h1.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-c/raw/hm.png",
+   "aspect": "1:1"
+  }
+ ]
+}

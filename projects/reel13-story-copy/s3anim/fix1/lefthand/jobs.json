@@ -1,0 +1,23 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "s306-left-a",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/fix1/lefthand/plate-in.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/fix1/lefthand/r-plate-a.png",
+   "prompt": "Image 1 is a frame of our anime short: a poor blind mother (pink saree, maroon blouse, long braid, cloudy white eyes) stands facing her 11-year-old son in a dim kitchen at night; he faces her, holding a red checked cloth bundle against his chest; she cups his cheek. Return the SAME image edited in place: identical camera, framing, scale, colours, dim lighting, outlines and anime line style; the boy's head, hair, eye, ear, nose, mouth, his body, backpack, hands and the bundle, her face, eyes, braid, saree and the room all stay exactly as in image 1. Change ONLY her two arms. They face each other, so she touches him with the MIRRORED hand: her LEFT hand (her far arm: it comes from behind her body, from the side of her torso nearest the boy, the upper arm hidden behind her chest and the saree, only the forearm and hand showing, never crossing in front of her body) gently cups his cheek that faces us: the palm resting on his cheek, the fingers along the side of his face toward his ear, the thumb near his cheekbone, below his eye, never covering the eye. Her RIGHT arm (the near arm, nearest to us, which reaches across to his face in image 1) now hangs relaxed down by her side, the hand loosely holding the edge of her saree pallu at her waist. Green and red glass bangles on BOTH wrists; a small burn mark on her RIGHT wrist. Five fingers on each hand, thumbs on the correct side, wrists naturally bent, nothing passing through anything. Gentle, tender. Matte, poor, nothing shiny. No text."
+  },
+  {
+   "id": "s306-left-b",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/fix1/lefthand/plate-in.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/fix1/lefthand/r-plate-b.png",
+   "prompt": "Image 1 is a frame of our anime short: a poor blind mother (pink saree, maroon blouse, long braid, cloudy white eyes) stands facing her 11-year-old son in a dim kitchen at night; he faces her, holding a red checked cloth bundle against his chest; she cups his cheek. Return the SAME image edited in place: identical camera, framing, scale, colours, dim lighting, outlines and anime line style; the boy's head, hair, eye, ear, nose, mouth, his body, backpack, hands and the bundle, her face, eyes, braid, saree and the room all stay exactly as in image 1. Change ONLY her two arms. They face each other, so she touches him with the MIRRORED hand: her LEFT hand (her far arm: it comes from behind her body, from the side of her torso nearest the boy, the upper arm hidden behind her chest and the saree, only the forearm and hand showing, never crossing in front of her body) gently cups his cheek that faces us: the palm resting on his cheek, the fingers along the side of his face toward his ear, the thumb near his cheekbone, below his eye, never covering the eye. Her RIGHT arm (the near arm, nearest to us, which reaches across to his face in image 1) now hangs relaxed down by her side, the hand loosely holding the edge of her saree pallu at her waist. Green and red glass bangles on BOTH wrists; a small burn mark on her RIGHT wrist. Five fingers on each hand, thumbs on the correct side, wrists naturally bent, nothing passing through anything. Gentle, tender. Matte, poor, nothing shiny. No text."
+  }
+ ]
+}

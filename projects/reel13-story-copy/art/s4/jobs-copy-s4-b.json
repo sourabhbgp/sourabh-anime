@@ -1,0 +1,46 @@
+{
+ "board": "projects/reel13-story-copy/board",
+ "jobs": [
+  {
+   "id": "S4-01b",
+   "prompt": "EDIT this image. Keep EVERYTHING else exactly the same, pixel for pixel: the camera and framing, the room, desks, window, sun stripes, light, both boys' head positions, sizes and hair, their clothes, the lunch boxes and the drawing style. Change ONLY these: (1) our boy (left desk) now HESITATES: his hands slide to the near edge of the closed lid, the fingertips of both hands resting on the lid's front edge, not lifting it yet; his eyes still DOWN on the tiffin (irises visible under lowered lids), brows up at the inner ends, mouth pressed closed: worried; (2) the bully's mouth is now CLOSED in a smug side smirk (one corner up), his eyes slid sideways toward the boy's tiffin, waiting. Nothing else moves. Gold eye stays on the picture LEFT. Eyes dry. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S4-01a.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S4-01b.png",
+   "note": "He hesitates, fingers on the lid edge, eyes down; bully side-eye smirk, waiting (ref 1:41)"
+  },
+  {
+   "id": "S4-02b",
+   "prompt": "EDIT the FIRST image (our frame). Keep the camera, framing, the tiffin box's size and place, the gamchha, the desk, the gold sun stripes, the light and the drawing style exactly the same. Change ONLY the lid and his hands: the lid is now lifted UP and AWAY to the top of the frame, held by his hand at its edge, exactly where the lid and hand are in the SECOND image (use the second image ONLY for the lid and hand position: its food and light are wrong). The tiffin is now fully OPEN and we see all of the food: Today the food is PERFECT for the first time: two folded parathas, warm GOLDEN with a few small light-brown spots, soft and NOT burnt (no black anywhere), and yellow aloo sabzi beside them; NO butter on top, no butter cube, at most a faint matte ghee sheen. Golden and soft, no black, no char, no burnt spots. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S4-02a.png",
+    "projects/reel13-story-copy/board/frames/S1-01b.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S4-02b.png",
+   "note": "Lid up: golden parathas and aloo, not burnt (ref 1:45.8)"
+  },
+  {
+   "id": "S4-03a",
+   "prompt": "EDIT this image. Keep EVERYTHING else exactly the same, pixel for pixel: the camera and framing, the room, desks, window, sun stripes, light, both boys' head positions, sizes and hair, their clothes, the lunch boxes and the drawing style. Change ONLY these: (1) our boy's tiffin is now OPEN: its lid lies flat on the gamchha to the LEFT of the tiffin; inside: Today the food is PERFECT for the first time: two folded parathas, warm GOLDEN with a few small light-brown spots, soft and NOT burnt (no black anywhere), and yellow aloo sabzi beside them; NO butter on top, no butter cube, at most a faint matte ghee sheen. (2) our boy, head bent down, eyes down on the food (irises visible), picks a torn piece of golden paratha with his RIGHT hand, his left hand resting on the desk beside the tiffin; a quiet face, mouth closed, no smile; (3) the bully leans further IN toward the boy's open tiffin, his head lower and closer over the gap between the desks, staring at the golden food; his smirk is FADING: mouth closed, only a faint leftover smile, brows lifting in surprise. Gold eye stays on the picture LEFT. Eyes dry. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S4-01a.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S4-03a.png",
+   "note": "Two-shot, tiffin open: boy picks a piece, head down; the bully leans in, smirk dropping (ref 1:47)"
+  },
+  {
+   "id": "S4-04b",
+   "prompt": "EDIT this image. Keep EVERYTHING else exactly the same, pixel for pixel: the camera and framing, the room, desks, window, sun stripes, light, both boys' head positions, sizes and hair, their clothes, the lunch boxes and the drawing style. Change ONLY his eyes, brows and mouth (the head, hand, food and everything else stay): he has tasted it and is puzzled: his eyes still lowered on the food in his hand (irises visible), brows a little drawn together in thought, one brow slightly higher; mouth closed with a very small soft smile, both corners lifted only a little, a surprised gentle face. No big smile, no teeth. Gold eye stays on the picture LEFT. Eyes dry, no tears. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S4-04a.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S4-04b.png",
+   "note": "Tastes, puzzled, a very small smile; says his line (ref 1:55)"
+  }
+ ]
+}

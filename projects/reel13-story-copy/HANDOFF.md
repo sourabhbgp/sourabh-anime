@@ -1,6 +1,29 @@
-# Reel 13 "Poora" (burnt tiffin): HANDOFF, 2026-12-02
+# Reel 13 "Poora" (burnt tiffin): HANDOFF, CLOSED 2026-12-02
 
-**When Sourabh says "resume": Scene 1 is FINAL (v4). Start Scene 2 with exactly the same steps as Scene 1 (below).**
+**CLOSED: POSTED directly (not a trial) to @sourabh.anime on 2026-12-02 evening.** Nothing left to build. Where
+everything is:
+- **Posted file:** `media/final/poora-final.mp4` (2:09.5, -14.7 LUFS, true peak -1.7 dBTP), made from the approved
+  `media/view/FULL-v5.mp4` = `media/half1/HALF1-v5.mp4` (Scenes 1 to 3) + `s456anim/out/s456-step2-v4.mp4` (Scenes 4
+  to 6), audio from the `media/full/` mix. Music "At Rest" (Kevin MacLeod, CC BY 4.0).
+- **Cover:** A, `cover/cover-A.png` ("Roz tiffin jal kyun jaata hai?"; he switched from C at posting time).
+  **Caption:** `CAPTION.md` (its notes still mention cover C; A went out).
+- **Decisions:** `S456-DECISIONS.md` (Scenes 4 to 6, ending, cover, post), `S3-PLAN.md` (Scene 3 retime, tears, touch),
+  `qa/PART2-SOURABH-NOTES.md` (the ending), this file (Scenes 1 and 2, the 10 steps, cast, Studio).
+- **Learnings:** `LEARNINGS.md` (folded into the reel, reel-art, hand-action, reel-expression, sound-mix and
+  reel-script skills). Image throttle debug: `DEBUG-IMAGES.md`.
+- **Build:** per scene `s1anim/`, `s2anim/`, `s3anim/`, `s456anim/` (`build.py`, `shots/*/seq.json`), sound
+  `sound/*/build_*.py`, joins `media/half1/join_half1.py`, motion design `motionfx.py`; voices `voice/` (cast keys
+  `LEADKID`, `BULLY`, `KIDTWO`, and Maa = `MUMMY`, in `brand/voice/cast.json`); frames `board/frames/`; reference `ref/`.
+- **Left:** the 24 h analytics read (reel-analytics), the YouTube Shorts twin if wanted, the delete list
+  (`CLOSE-DELETE-LIST.md`, his yes first), then `scripts/media.py push`/`free` and the merge into `main`.
+
+---
+Below: the working handoff as it stood during the build.
+
+
+**State 2026-12-02 (evening): FULL REEL v5 APPROVED by Sourabh (`media/view/FULL-v5.mp4`, 2:09.5). Left: music score (options agent running, `music/options.html`), caption with the music credit, post directly with cover C (`cover/cover-C.png`). Decisions: `S456-DECISIONS.md`.**
+
+**Earlier (noon):** Scene 1 FINAL = `s1anim/out/s1-step2-v4.mp4`; day-two transition (1 s, empty classroom + bell, `s1anim/day2_transition.py`); Scene 2 FINAL = `s2anim/out/s2-step2-v1.mp4` (joined `s2anim/out/s1s2-v1.mp4`, approved by Sourabh; open issues listed in `s2anim/out/V1-REPORT.md` only if he asks for fine tuning). Scene 3: frames, voices (QA set), lines approved; sound and step 2 in progress (`S3-PLAN.md`, `s3anim/`). Scenes 4 to 6: planners writing `S4-PLAN.md`..`S6-PLAN.md`. Sourabh: orchestrator only, run agents in parallel, faster without losing quality.**
 Branch `reel/13-story-copy`, worktree `~/Desktop/sourabh-anime-reel13`. Run everything from the worktree root.
 
 ## What this reel is
@@ -35,7 +58,7 @@ Reference cuts: 27.9, 30.1, 32.83, 35.1, 43.17, 47.43, 54.1 (white flash 54.1 to
 | 2 | 30.1-32.83 | two-shot at the desks, the bully again | "Did your mom pack you burnt food again?" |
 | 3 | 32.83-35.1 | over the boy's shoulder: KID2 stands, points, shouts | "Guys, look at his lunch! It's burnt!" |
 | 4 | 35.1-43.17 | high wide: the whole class turns and stares at him | none (8 s) |
-| 5 | 43.17-47.43 | close: he eats the burnt bite anyway, eyes closed, then shuts the lid with both hands | none |
+| 5 | 43.17-47.43 | close: he eats the burnt bite anyway, heavy half-open eyes looking down (one a bit more open), then eyes close as he shuts the lid with both hands | none |
 | 6 | 47.43-54.1 | profile at the barred window, rain outside, holding back | none (7 s) |
 | 7 | 54.1-54.4 | white flash | (a sung line in the score) |
 Verify these against the reference frames before planning (look at `ref/sheet_05.jpg` to `sheet_10.jpg`).

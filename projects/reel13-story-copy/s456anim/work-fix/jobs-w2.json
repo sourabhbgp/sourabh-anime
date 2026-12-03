@@ -1,0 +1,54 @@
+{
+ "jobs": [
+  {
+   "id": "63-pair",
+   "prompt": "IN-PLACE EDIT of image 1, a crop of a deep wide classroom frame from our 2D anime film (clean ink outlines, flat cel colour). Return the SAME picture: same framing, same crop, same desks, room, light, colours, line art and style; the two boys keep their exact place, size, pose, hair and clothes. Do not crop, zoom, shift or restyle. No text. Change ONLY these, to match image 2 (the same two boys a moment earlier, closer): (1) the thin boy's steel tiffin is OPEN, golden parathas with brown spots (one partly eaten) and yellow aloo inside, its steel lid lying FLAT on the checked cloth to the LEFT of the box, his two hands resting on the cloth either side of the box; (2) the thin boy's face as in image 2: eyes still WET with a little shine and a faint tear line, a small calm smile, no red anywhere on his face, his picture-left eye golden; (3) the chubby boy's face as in image 2: sulking, eyes looking DOWN and AWAY to the side (not at the camera), brows lowered, mouth pressed; his crossed arms and boxes stay; (4) the classmate behind them looks down at his own desk, not at the camera.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-fix/in/c63-pair.png",
+    "projects/reel13-story-copy/s456anim/work-fix/in/c62-pair.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-fix/raw/63-pair.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "62-class",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of the background of a classroom frame from our 2D anime film. Return the SAME picture: same framing, crop, colours, soft background focus, light, line art and style; everything else pixel-identical. Do not crop, zoom, shift or restyle. No text. Change ONLY the faces of the two small classmates in the background: a neutral quiet expression, eyes looking DOWN at their own desks, no smile, not looking at the camera. Same heads, hair, size and place.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-fix/in/c62-class.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-fix/raw/62-class.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "42-iM",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our 2D anime film (clean ink outlines, flat cel colour). Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture and style, every object exactly where it is. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. Matte, nothing shiny. No text. Image 1 and image 2 are two drawings of one quick move (top view: a boy lifts the steel lid off his tiffin). Return image 1 changed ONLY in the lid, the hands and the bare forearms: the IN-BETWEEN, exactly half way from image 1 to image 2: the lid half way between its place in image 1 and in image 2 and tilted between the two angles, BOTH hands still holding it (his right hand on the picture left, his left hand on the picture right, five fingers each, child-sized), bare forearms from the top edge as in both images (no sleeves). The lid keeps ONE size (the same as both images). The box, the food, the checked cloth, the desk and the sun stripes do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/shots/42/i1.png",
+    "projects/reel13-story-copy/s456anim/shots/42/i2.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-fix/raw/42-iM.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "53-c4a2",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our 2D anime film (clean ink outlines, flat cel colour). Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture and style, every object exactly where it is. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. Matte, nothing shiny. No text. Keep the dark before-dawn kitchen exactly: the black iron tawa, the blue gas flame, the clock, the stove and her hand, glass bangles and burnt forearm as they are drawn. Image 1 and image 2 are two drawings of one quick move (she flips a paratha with the chimta). Return image 1 changed ONLY in the paratha, the chimta and her hand: the IN-BETWEEN, half way from image 1 to image 2: the chimta tips hold the paratha's near edge, lifted HALF way up to where it is in image 2 (clearly higher than in image 1), the disc slanting up at about 45 degrees with its far edge still resting on the tawa, the golden brown-spotted underside showing on the lifted half; her hand and the chimta half way between their places in the two images. The paratha keeps ONE size.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/shots/53/53-c4-P.png",
+    "projects/reel13-story-copy/s456anim/shots/53/53-c4b-f2.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-fix/raw/53-c4a2.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "53-c5b",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our 2D anime film (clean ink outlines, flat cel colour). Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture and style, every object exactly where it is. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. Matte, nothing shiny. No text. Keep the dark before-dawn kitchen exactly: the black iron tawa, the blue gas flame, the clock, the stove and her hand, glass bangles and burnt forearm as they are drawn. Change ONLY the flipping paratha, the chimta and her hand. Image 2 is the moment before (the paratha held up at the left) and image 3 the moment after (it has landed flat on the tawa, golden side up). Draw the moment BETWEEN them: the paratha past vertical, turning over as it falls toward the tawa, at a height half way between image 2 and image 3; the WHOLE disc is in the air ABOVE the tawa (its lowest edge clearly above the tawa surface, nothing cut or hidden by the rim); the golden brown-spotted side facing up-right, a light motion blur trail behind it; the chimta tips still on its upper edge, her hand half way between its places in images 2 and 3. The paratha keeps ONE size (as in image 2).",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/shots/53/53-c5-P.png",
+    "projects/reel13-story-copy/s456anim/shots/53/53-03b-P.png",
+    "projects/reel13-story-copy/s456anim/shots/53/53-c6-P.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-fix/raw/53-c5b.png",
+   "aspect": "9:16"
+  }
+ ]
+}

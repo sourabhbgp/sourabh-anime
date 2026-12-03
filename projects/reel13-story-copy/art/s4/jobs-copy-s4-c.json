@@ -1,0 +1,35 @@
+{
+ "board": "projects/reel13-story-copy/board",
+ "jobs": [
+  {
+   "id": "S4-01c",
+   "prompt": "EDIT this image. Keep EVERYTHING else exactly the same, pixel for pixel: the camera and framing, the room, desks, window, sun stripes, light, both boys' head positions, sizes and hair, their clothes, the lunch boxes and the drawing style. Change ONLY our boy's hands and the lid: with both hands at the lid's NEAR edge he starts to lift it: the near edge of the lid is tilted up a few centimetres, the far edge still resting on the box; only a dark gap under it, no food visible yet. His face, eyes on the tiffin, and the bully's side-eye smirk stay exactly as they are. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S4-01b.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S4-01c.png",
+   "note": "He starts to lift the lid (ref 1:43.5)"
+  },
+  {
+   "id": "S4-03b",
+   "prompt": "EDIT this image. Keep EVERYTHING else exactly the same, pixel for pixel: the camera and framing, the room, desks, window, sun stripes, light, both boys' head positions, sizes and hair, their clothes, the lunch boxes and the drawing style. Our boy stays EXACTLY as he is. Change ONLY the bully: he sits back UP straight on his bench, away from the boy, and turns his face away toward the picture RIGHT and a little down, sulking: mouth closed, corners turned down, lower lip pushed out a little, brows level and heavy, eyes looking down at his own desk, nothing to say. Not angry, no frown lines, no fist. His arms rest on his own desk beside his three-tier box. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S4-03a.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S4-03b.png",
+   "note": "The bully sits back, turns his face away, sulking, nothing to say (ref 1:50)"
+  },
+  {
+   "id": "S4-02b",
+   "prompt": "EDIT this image. Keep EVERYTHING exactly the same, pixel for pixel: the camera and framing, the steel box's size, shape and place, the gamchha, the desk, the gold sun stripes, the light and the drawing style. Change ONLY the lid, his hands and the food now uncovered: the lid is lifted UP and AWAY, tilted, held at the TOP edge of the frame by his right hand's fingers and thumb on its edge (only that one hand and his cuff visible at the top; his other hand gone out of frame); the box below is now fully OPEN and we see all the food inside, the SAME food as the gap shows now: the two folded parathas on the left, warm GOLDEN with a few small light-brown spots, soft and NOT burnt, and the yellow aloo sabzi on the right; no butter, no black, no char. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S4-02a.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S4-02b.png",
+   "note": "Lid up: golden parathas and aloo, not burnt (ref 1:45.8)"
+  }
+ ]
+}

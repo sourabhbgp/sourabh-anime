@@ -1,0 +1,17 @@
+{
+ "board": "projects/reel13-story-copy/board",
+ "jobs": [
+  {
+   "id": "S2-05b",
+   "prompt": "EDIT the FIRST image. Keep EVERYTHING exactly the same: the same close front camera, the boy's head, hair, face shape, bowed head and CLOSED eyes, his shirt, the desk, the gamchha, the room, light and style. Nothing in the foreground. Change ONLY this: his paratha is gone from his hand; the steel lid is now on the tiffin, closed; both his hands rest flat on top of the lid, gently pressing it shut; his lips pressed together, holding it in. No smile. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S2-05a.png",
+    "projects/reel13-story-copy/ref/copy/c47.2.png",
+    "projects/reel13-story-copy/board/frames/S0-tiffins.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S2-05b.png",
+   "note": "Both hands shut the lid, eyes closed"
+  }
+ ]
+}

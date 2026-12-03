@@ -1,0 +1,34 @@
+{
+ "jobs": [
+  {
+   "id": "05-midA2",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text. Change ONLY this: the boy's two hands are HALF WAY up from his waist toward the bundle's two sides, open, palms facing the bundle, fingers relaxed, not touching it yet; pose like image 2. The red checked bundle and the mother's raised open palms (still touching and supporting the bundle's bottom), her bangles and arms stay EXACTLY as image 1. His head, face, shirt, backpack and body do not change. Child hands, five fingers each, bare forearms, short sleeves. Eyes dry, no tears.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-b/out05/start2.png",
+    "projects/reel13-story-copy/s3anim/work-b/out05/midA.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-b/out05/midA2.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "05-mid12",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text. Change ONLY this: the boy's two open hands just TOUCH the bundle's two sides, fingers open, not gripping yet; pose like image 2. The red checked bundle and the mother's raised open palms (still touching and supporting the bundle's bottom), her bangles and arms stay EXACTLY as image 1. His head, face, shirt, backpack and body do not change. Child hands, five fingers each, bare forearms, short sleeves. Eyes dry, no tears.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-b/out05/start2.png",
+    "projects/reel13-story-copy/s3anim/work-b/out05/mid1.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-b/out05/mid12.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "05-grip2",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text. Change ONLY this: the boy's two hands GRIP the bundle's two sides exactly like image 2 (same hand positions, fingers curled over the cloth). The red checked bundle and the mother's raised open palms (still touching and supporting the bundle's bottom), her bangles and arms stay EXACTLY as image 1. His head, face, shirt, backpack and body do not change. Child hands, five fingers each, bare forearms, short sleeves. Eyes dry, no tears.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-b/out05/start2.png",
+    "projects/reel13-story-copy/board/frames/S3-05a.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-b/out05/grip2.png",
+   "aspect": "9:16"
+  }
+ ]
+}

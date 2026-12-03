@@ -1,0 +1,56 @@
+{
+ "board": "projects/reel13-story-copy/board",
+ "jobs": [
+  {
+   "id": "S3-03b",
+   "prompt": "EDIT this image. Keep EVERYTHING else exactly the same, pixel for pixel: the camera and framing, the head position, size and tilt, hair, face shape, ears, nose, clothes, hands, the room, the bulb, light and drawing style. Change ONLY her eyes, brows and mouth: her CLOUDY milky eyes now look DOWN and to the picture LEFT, heavy upper lids half closed over pale grey-white irises (the eyes still clearly visible, not closed, not blank), looking at nothing; brows still pulled up at the inner ends; mouth a little open, lips parted, corners turned down: ashamed. A thin wet shine on the lower lids, no tear falls. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S3-03a.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S3-03b.png",
+   "note": "Eyes down, ashamed: 'Meri aankhein... ab theek se dikhta nahi' (ref 1:10)"
+  },
+  {
+   "id": "S3-04b",
+   "prompt": "EDIT this image. Keep EVERYTHING else exactly the same, pixel for pixel: the camera and framing, the head position, size and tilt, hair, face shape, ears, nose, clothes, hands, the room, the bulb, light and drawing style. The GOLD eye stays on the picture LEFT, the brown eye on the right. Change ONLY his mouth and cheeks: a small brave FORCED smile for her: lips closed, both mouth corners lifted gently, cheeks lifted a little. His brows stay up at the inner ends (sad), his eyes still look up at her with the wet shine along the lower lids, no tear falls. A sad, brave smile, not a happy one. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S3-04a.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S3-04b.png",
+   "note": "He smiles for her (she cannot see it): 'Koi baat nahi, Mummy. Achha tha.' (ref 1:20)"
+  },
+  {
+   "id": "S3-05a",
+   "prompt": "EDIT this image. Keep EVERYTHING else exactly the same, pixel for pixel: the camera and framing, the head position, size and tilt, hair, face shape, ears, nose, clothes, hands, the room, the bulb, light and drawing style. Change TWO things only: (1) the boy's eyes now look UP and to the picture RIGHT at Maa's face (both irises turned up and right; the gold eye stays on the picture LEFT); his head does not move; (2) remove the brown burn mark from the forearm with the green and red bangles at the bottom right (her left arm): plain clean skin there. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S3-05a.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S3-05a.png",
+   "note": "He takes the tiffin with both hands (ref 1:24)"
+  },
+  {
+   "id": "S3-06a",
+   "prompt": "EDIT this image. Keep EVERYTHING else exactly the same, pixel for pixel: the camera and framing, the head position, size and tilt, hair, face shape, ears, nose, clothes, hands, the room, the bulb, light and drawing style. Change ONLY Maa's eyes: her CLOUDY milky eyes now aim PAST the boy, over the top of his head toward the dark window on the left, unfocused, upper lids a little lowered; they do NOT look at his face or eyes. Keep her smile, mouth, brows, her hand on his cheek and the burn mark exactly as they are. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S3-06a.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S3-06a.png",
+   "note": "She reaches out, finds his cheek by touch, holds it (ref 1:29)"
+  },
+  {
+   "id": "S3-01b",
+   "prompt": "EDIT the FIRST image (our frame). Keep EVERYTHING else exactly the same, pixel for pixel: the camera and framing, the head position, size and tilt, hair, face shape, ears, nose, clothes, hands, the room, the bulb, light and drawing style. Maa stays at the stove exactly as she is (pose, face, her hand on the knob), the high blue flame and smoke unchanged. Change ONLY the door in the LEFT side wall: it now stands OPEN, its wooden leaf swung inward toward the camera, and in the doorway stands our boy from the SECOND image (11, messy spiky black hair, worn off-white school shirt, faded navy shorts, grey socks, worn black shoes, his navy backpack on both shoulders), small, full body, standing still on the threshold, facing into the kitchen toward Maa, a quiet face; cold blue rainy light from outside behind him, his figure partly in shadow. Nobody else. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S3-01a.png",
+    "projects/reel13-story-copy/board/frames/S0-boy.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S3-01b.png",
+   "note": "The boy appears in the doorway behind her (ref 0:57)"
+  }
+ ]
+}

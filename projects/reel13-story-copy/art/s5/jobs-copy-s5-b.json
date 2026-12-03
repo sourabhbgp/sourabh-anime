@@ -1,0 +1,46 @@
+{
+ "board": "projects/reel13-story-copy/board",
+ "jobs": [
+  {
+   "id": "S5-01b",
+   "prompt": "EDIT this image. Keep EVERYTHING else exactly the same, pixel for pixel: the camera and framing, the stove, the counter, the clock, the tawa, the wall, the light and the drawing style. Change ONLY one thing: BOTH of her hands and forearms are gone, slid back out of the frame to the left. The clock now stands ALONE on the counter, untouched, in exactly the same place and size; the red-banded knob is alone on the stove front, turned a little. Fill where the arms were with the same dark counter, stove front and shadow that would be behind them. The small blue flame stays. Nobody in the frame. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S5-01a.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/art/s5/edits/S5-01b-edit.png",
+   "note": "Hands slide back; the clock stays alone"
+  },
+  {
+   "id": "S5-03b",
+   "prompt": "EDIT the FIRST image (our frame). Keep EVERYTHING else exactly the same, pixel for pixel: the camera and framing, the stove, the counter, the clock, the tawa, the wall, the light and the drawing style. Change ONLY this: her RIGHT hand comes in from the picture LEFT edge holding our worn flat steel CHIMTA (Indian kitchen tongs, two long flat steel strips joined at the back end, from the tools sheet); only her hand, wrist and a little forearm show (warm brown skin, green and red glass bangles, the small brown burn mark on the inside of the wrist and a few burn marks on the forearm, as on the SECOND image's arms). The chimta pinches the near edge of the paratha and LIFTS it, turning it over: the paratha is up in the air above the tawa, tilted almost upright, mid-flip, so we see its UNDERSIDE: golden brown with darker brown spots, cooked, not burnt. The tawa below is now empty, dark, the blue flame ring under it. The clock in the lower left unchanged. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S5-03a.png",
+    "projects/reel13-story-copy/board/frames/S0-maa-dawn.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/art/s5/edits/S5-03b-edit.png",
+   "note": "Her chimta lifts and turns it over"
+  },
+  {
+   "id": "S5-03c",
+   "prompt": "EDIT this image. Keep EVERYTHING else exactly the same, pixel for pixel: the camera and framing, the stove, the counter, the clock, the tawa, the wall, the light and the drawing style. Change ONLY the paratha: it has been flipped and lies flat in the same place on the tawa, the same size and shape, now its COOKED side UP: golden with brown toasted spots and a few darker brown patches, the edges a little crisp and darker, a faint touch of ghee shine on the surface (very little, matte overall), a thin wisp of steam. NO butter, nothing on top. Not perfect, just not burnt. No hands, no tool. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S5-03a.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/art/s5/edits/S5-03c-edit.png",
+   "note": "It lands golden with brown spots, not burnt"
+  },
+  {
+   "id": "S5-02a",
+   "prompt": "EDIT this image. Keep EVERYTHING exactly the same, pixel for pixel: her face, closed eyes, hair, the tawa, the flame, the window, the wall and the light. Change ONLY the shelf at the top right: remove the small alarm clock standing on the right end of the shelf; that spot is now empty dark shelf and wall. The tins, the jar and the matchbox stay. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S5-02a.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/art/s5/edits/S5-02a-noclock.png",
+   "note": "Close, low: her face bent to the tawa, eyes closed, listening (clock off the shelf: it is on the counter)"
+  }
+ ]
+}

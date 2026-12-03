@@ -1,0 +1,25 @@
+{
+ "board": "projects/reel13-story-copy/board",
+ "jobs": [
+  {
+   "id": "S6-01a-fix1",
+   "prompt": "EDIT this image. Keep EVERYTHING exactly the same, pixel for pixel: the camera and framing, his head position, size and angle, hair, brows, face shape, nose, mouth, ears, shirt, both hands and the food, the dabba, the gamchha, the bully's shoulder, the classmates, the room, the gold light and the drawing style. Change ONLY his eyes: he now looks straight DOWN at the food in the dabba below him: upper lids lowered a little more, both irises moved to the BOTTOM of the eye openings (still clearly visible, NOT closed), not looking sideways and not at the camera. The GOLD eye stays on the picture LEFT, the brown eye on the picture right. Eyes dry, no tears. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/art/s6/edits/S6-01a-v1.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/art/s6/edits/S6-01a-fix1.png",
+   "note": "01a eye-line fix: eyes down at the food"
+  },
+  {
+   "id": "S6-02a-fix1",
+   "prompt": "EDIT this image. Keep EVERYTHING exactly the same, pixel for pixel: the camera and framing, both boys' heads, hair, face shapes, mouths, bodies, hands, clothes, the lunch boxes, the desks, the classmates, the room, the gold light and the drawing style. Change ONLY two things: (1) the small boy on the LEFT: the rims of his eyes are a little RED with a soft pink-red flush just under both eyes, and a thin glossy wet line along both lower lids (he has just cried); keep his small calm smile, his gaze, the gold eye on the picture LEFT and the faint tear trace on his cheek; (2) the big bully on the RIGHT: heavy, half-lowered upper lids, his eyes looking DOWN at the desk a little to the picture left, sulking; brows still pulled down, the same pout. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/art/s6/edits/S6-02a-v1.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/art/s6/edits/S6-02a-fix1.png",
+   "note": "02a fix: boy's eyes a little red and wet; bully heavy lids, looking down"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "jobs": [
+  {
+   "id": "by-e0h",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a frame from our 2D anime film (clean ink outlines, flat cel colour). Return the SAME picture: same framing, same crop, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, warm sunny light and style. Everything else stays identical. Do not crop, zoom, shift or restyle anything. Matte, nothing shiny. No text. Change ONLY this: his eyes are HALF closed in a blink: both upper eyelids halfway down over his downcast eyes. He is a thin 11-year-old boy. Keep his eye colours exactly: the eye on the PICTURE LEFT is GOLD-amber, the eye on the picture right is BROWN. Eyes dry, no tears, no red anywhere around the eyes, no blush.  His eyebrows stay LEVEL and relaxed exactly as now. His mouth, nose, cheeks, face outline and hair do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-c/crops/by-e0.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-c/raw/by-e0h.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "by-e0c",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a frame from our 2D anime film (clean ink outlines, flat cel colour). Return the SAME picture: same framing, same crop, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, warm sunny light and style. Everything else stays identical. Do not crop, zoom, shift or restyle anything. Matte, nothing shiny. No text. Change ONLY this: his eyes are CLOSED in a blink: both eyelids fully shut, curved closed lid lines with the lashes down. He is a thin 11-year-old boy. Keep his eye colours exactly: the eye on the PICTURE LEFT is GOLD-amber, the eye on the picture right is BROWN. Eyes dry, no tears, no red anywhere around the eyes, no blush.  His eyebrows stay LEVEL and relaxed exactly as now. His mouth, nose, cheeks, face outline and hair do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-c/crops/by-e0.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-c/raw/by-e0c.png",
+   "aspect": "1:1"
+  }
+ ]
+}

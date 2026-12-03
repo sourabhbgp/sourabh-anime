@@ -1,0 +1,16 @@
+{
+ "board": "projects/reel13-story-copy/board",
+ "jobs": [
+  {
+   "id": "S4-03a",
+   "prompt": "EDIT the FIRST image. Keep EVERYTHING exactly the same, pixel for pixel, except the food inside the open steel dabba on the boy's desk (his hand and the small torn piece he holds stay as they are). The food must be exactly like the SECOND image (use it only for the food): EXACTLY TWO parathas, each folded in half into a half-moon, lying flat and STACKED: the top half-moon covers most of the bottom one, the bottom one shows only as a thin second curved edge just below it; their straight folded edges along the LEFT wall of the box, their curved edges toward the right; together they fill the LEFT two-thirds of the box; warm GOLDEN with a few small light-brown spots. The yellow aloo sabzi fills the RIGHT third. No third piece, no triangles, no butter, no black. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/art/s4/edits/S4-03a-food-raw.png",
+    "projects/reel13-story-copy/board/frames/S4-02b.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/art/s4/edits/S4-03a-food2-raw.png",
+   "note": "Two-shot, tiffin open: boy picks a piece, head down; the bully leans in, smirk dropping (ref 1:47)"
+  }
+ ]
+}

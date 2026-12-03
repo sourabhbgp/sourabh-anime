@@ -1,0 +1,13 @@
+{
+ "jobs": [
+  {
+   "id": "tb-L5b",
+   "prompt": "Image 1 is a frame of our anime short: a poor blind mother (pink saree, maroon blouse, long grey-streaked braid down her back, cloudy grey-white eyes) stands close, facing her 11-year-old son in a dim night kitchen; he holds a red and white checked cloth bundle with both hands; her LEFT arm (the arm nearest the camera, in front of her body) reaches forward and her left hand rests on his cheek. This is one drawing of a slow ONE-SECOND reach: she is blind and finds his face by touch. Return the SAME image edited in place: identical camera, framing, scale, colours, dim warm lighting, outlines and anime line style; everything outside her left arm stays exactly as in image 1. Change ONLY her LEFT arm and hand: almost exactly as in image 1, the moment just before her palm lands: her fingers already rest on his cheek in front of his ear exactly as in image 1, but the heel of her palm and her thumb are still lifted a little off his cheek (a thin gap of background between her palm and his face), the wrist a little lower and further from him than in image 1. Her hand stays on the upper cheek: nothing under his jaw or his chin, his jaw line and chin fully visible. Her face, eyes, mouth, braid, blouse and saree, the boy (his face, gold eye, ear, hair, shirt, backpack, his hands and the bundle) and the room stay exactly as in image 1; where her arm or hand no longer covers something, draw what is behind it as it would be (his cheek, jaw and ear unchanged in shape, the stove, the curtain, her blouse and saree). The arm keeps the same length and thickness and comes from the same shoulder as in image 1. Five fingers, the thumb on the correct side, the same green and red glass bangles on her left wrist, no burn mark on this arm. Nothing passes through anything. Matte. No text. Output aspect ratio 9:16 portrait, the same as image 1.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/touchb/plate.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/touchb/raw/L5.png",
+   "aspect": "9:16"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "jobs": [
+  {
+   "id": "02-i1",
+   "out": "projects/reel13-story-copy/s3anim/work-a/out/02-i1.png",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S3-02a.png",
+    "projects/reel13-story-copy/s3anim/work-a/in/g2.png"
+   ],
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, dim warm light, matte texture, style and every object exactly where it is. Do not crop, zoom, shift, recolour or restyle anything. No text. Change ONLY this: the woman in the pink sari (right) changes pose to match image 2 (a rough motion sketch of the same shot): her head tilted DOWN looking at the bundle, turned a little toward the picture left, her blind eyes downcast, mouth closed; the bundle low at her waist, close to her body, a little higher and further forward than at her belly. Her body, sari folds below her arms, shoulders, braid and her size stay exactly as image 1; her face is the same woman as image 1 (same face shape, cloudy blind white eyes with no pupils, bindi, hair), at the new head angle. She holds the same red checked cloth bundle (same size, knot on top) with both hands under it, five fingers each, glass bangles on the wrist as now. The boy in the foreground (left) and the whole kitchen do not change."
+  },
+  {
+   "id": "02-i2",
+   "out": "projects/reel13-story-copy/s3anim/work-a/out/02-i2.png",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S3-02a.png",
+    "projects/reel13-story-copy/s3anim/work-a/in/g3.png"
+   ],
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, dim warm light, matte texture, style and every object exactly where it is. Do not crop, zoom, shift, recolour or restyle anything. No text. Change ONLY this: the woman in the pink sari (right) changes pose to match image 2 (a rough motion sketch of the same shot): her head lifting, halfway up, face turning toward the boy, her blind eyes half lowered, a soft small smile, mouth closed; the bundle raised to the height of her lower ribs and coming forward toward the boy, her arms half extended. Her body, sari folds below her arms, shoulders, braid and her size stay exactly as image 1; her face is the same woman as image 1 (same face shape, cloudy blind white eyes with no pupils, bindi, hair), at the new head angle. She holds the same red checked cloth bundle (same size, knot on top) with both hands under it, five fingers each, glass bangles on the wrist as now. The boy in the foreground (left) and the whole kitchen do not change."
+  },
+  {
+   "id": "02-i3",
+   "out": "projects/reel13-story-copy/s3anim/work-a/out/02-i3.png",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S3-02a.png",
+    "projects/reel13-story-copy/s3anim/work-a/in/g3.png"
+   ],
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, dim warm light, matte texture, style and every object exactly where it is. Do not crop, zoom, shift, recolour or restyle anything. No text. Change ONLY this: the woman in the pink sari (right) is ALMOST in the pose of image 1 but not quite: her head is a little lower than in image 1 (chin a bit down, a soft small closed smile, blind cloudy eyes slightly lowered), and the red checked bundle is a little lower and closer to her body than in image 1 (a hand's width lower), arms slightly less extended. Image 2 is a rough sketch of a slightly earlier moment, for direction only. Her body, sari, braid and size stay exactly as image 1; same face, same woman. The boy in the foreground and the whole kitchen do not change."
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "jobs": [
+  {
+   "id": "bh-edge",
+   "prompt": "IN-PLACE EDIT of image 1, a crop of a frame from our 2D anime film (clean ink outlines, flat cel colour). Return the SAME picture: same framing, same crop, same colours, warm sunny light, line art and style; the steel tin box, the red checked cloth, the desk and his shirt stay exactly where and as they are, same size. Do not crop, zoom, shift or restyle anything. Matte, nothing shiny. No text. Change ONLY this: his two hands only: the fingers curl over the front rim of the closed lid and hold it, pose as image 2. The lid stays CLOSED, flat on the box. Thin 11-year-old boy's hands, five fingers each, the right hand on the picture left, same size, same skin colour and line style as image 1. Image 2 is only a pose guide: copy the hand pose from it, never its drawing or framing.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-c/crops/bh.png",
+    "projects/reel13-story-copy/s456anim/work-c/crops/bhg4.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-c/raw/bh-edge.png",
+   "aspect": "3:2"
+  },
+  {
+   "id": "bh-crack",
+   "prompt": "IN-PLACE EDIT of image 1, a crop of a frame from our 2D anime film (clean ink outlines, flat cel colour). Return the SAME picture: same framing, same crop, same colours, warm sunny light, line art and style; the steel tin box, the red checked cloth, the desk and his shirt stay exactly where and as they are, same size. Do not crop, zoom, shift or restyle anything. Matte, nothing shiny. No text. Change ONLY this: his two hands and the lid only: holding the front rim, he lifts the lid a TINY crack: a very thin dark gap (about the thickness of a finger nail) between the lid and the box at the front, the lid's back edge still on the box, pose as image 2 but with a thinner gap. Thin 11-year-old boy's hands, five fingers each, the right hand on the picture left, same size, same skin colour and line style as image 1. Image 2 is only a pose guide: copy the hand pose from it, never its drawing or framing.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-c/crops/bh.png",
+    "projects/reel13-story-copy/s456anim/work-c/crops/bhg5.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-c/raw/bh-crack.png",
+   "aspect": "3:2"
+  },
+  {
+   "id": "bfa-e-closed",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a frame from our 2D anime film (clean ink outlines, flat cel colour). Return the SAME picture: same framing, same crop, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, warm sunny light and style. Everything else stays identical. Do not crop, zoom, shift or restyle anything. Matte, nothing shiny. No text. Change ONLY this: his eyes are CLOSED in a blink: both eyelids fully shut, curved closed lid lines with the lashes down. He is a chubby 12-year-old schoolboy, the class bully: thick black eyebrows, spiky black hair, round cheeks.  His smiling mouth, eyebrows, nose, cheeks, face outline and hair do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-c/crops/bf-a.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-c/raw/bfa-e-closed.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "bh-ib1",
+   "prompt": "IN-PLACE EDIT of image 1, a crop of a frame from our 2D anime film (clean ink outlines, flat cel colour). Return the SAME picture: same framing, same crop, same colours, warm sunny light, line art and style; the steel tin box, the red checked cloth, the desk and his shirt stay exactly where and as they are, same size. Do not crop, zoom, shift or restyle anything. Matte, nothing shiny. No text. Change ONLY this: his two hands only: the fingers start to slide forward over the top of the closed lid toward its front rim, pose as image 2. The lid stays closed. Thin 11-year-old boy's hands, five fingers each, the right hand on the picture left, same size, same skin colour and line style as image 1. Image 2 is only a pose guide: copy the hand pose from it, never its drawing or framing.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-c/crops/bh.png",
+    "projects/reel13-story-copy/s456anim/work-c/crops/bhg2.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-c/raw/bh-ib1.png",
+   "aspect": "3:2"
+  },
+  {
+   "id": "bf3b-e-closed",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a frame from our 2D anime film (clean ink outlines, flat cel colour). Return the SAME picture: same framing, same crop, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, warm sunny light and style. Everything else stays identical. Do not crop, zoom, shift or restyle anything. Matte, nothing shiny. No text. Change ONLY this: his eyes are CLOSED in a blink: both eyelids fully shut, curved closed lid lines with the lashes down, sulky. He is a chubby 12-year-old schoolboy, the class bully: thick black eyebrows, spiky black hair, round cheeks.  His sulky mouth, eyebrows, nose, cheeks, face outline and hair do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-c/crops/bf3b.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-c/raw/bf3b-e-closed.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "by3-e-closed",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a frame from our 2D anime film (clean ink outlines, flat cel colour). Return the SAME picture: same framing, same crop, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, warm sunny light and style. Everything else stays identical. Do not crop, zoom, shift or restyle anything. Matte, nothing shiny. No text. Change ONLY this: his eyes are CLOSED in a blink: both eyelids fully shut, curved closed lid lines with the lashes down. He is a thin 11-year-old boy. Keep his eye colours exactly: the eye on the PICTURE LEFT is GOLD-amber, the eye on the picture right is BROWN. Eyes dry, no tears, no red anywhere around the eyes, no blush.  His mouth, eyebrows, nose, cheeks, face outline and hair do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-c/crops/by3.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-c/raw/by3-e-closed.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "bh-tight",
+   "prompt": "IN-PLACE EDIT of image 1, a crop of a frame from our 2D anime film (clean ink outlines, flat cel colour). Return the SAME picture: same framing, same crop, same colours, warm sunny light, line art and style; the steel tin box, the red checked cloth, the desk and his shirt stay exactly where and as they are, same size. Do not crop, zoom, shift or restyle anything. Matte, nothing shiny. No text. Change ONLY this: his two hands only: the fingers curl over the front rim of the closed lid and grip it TIGHTER: knuckles a little raised and tense, fingertips pressing under the rim, pose as image 2. The lid stays CLOSED, flat on the box. Thin 11-year-old boy's hands, five fingers each, the right hand on the picture left, same size, same skin colour and line style as image 1. Image 2 is only a pose guide: copy the hand pose from it, never its drawing or framing.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-c/crops/bh.png",
+    "projects/reel13-story-copy/s456anim/work-c/crops/bhg4.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-c/raw/bh-tight.png",
+   "aspect": "3:2"
+  },
+  {
+   "id": "bh3-d2",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a frame from our 2D anime film (clean ink outlines, flat cel colour). Return the SAME picture: same framing, same crop, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, warm sunny light and style. Everything else stays identical. Do not crop, zoom, shift or restyle anything. Matte, nothing shiny. No text. Change ONLY this: his right hand (on the picture left) only: the hand is a LITTLE lower than now (halfway between the paratha in the box and its current height), still pinching the same small piece of paratha between thumb and fingers. Thin boy's hand, five fingers, same size and skin colour. The paratha, the potato sabzi, the steel box, the lid, the checked cloth, his shirt and his other hand do not change. ",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-c/crops/bh3.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-c/raw/bh3-d2.png",
+   "aspect": "3:2"
+  },
+  {
+   "id": "by3-e-half",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a frame from our 2D anime film (clean ink outlines, flat cel colour). Return the SAME picture: same framing, same crop, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, warm sunny light and style. Everything else stays identical. Do not crop, zoom, shift or restyle anything. Matte, nothing shiny. No text. Change ONLY this: his eyes are HALF closed in a slow blink: both upper eyelids lower, about halfway down over his downcast eyes. He is a thin 11-year-old boy. Keep his eye colours exactly: the eye on the PICTURE LEFT is GOLD-amber, the eye on the picture right is BROWN. Eyes dry, no tears, no red anywhere around the eyes, no blush.  His mouth, eyebrows, nose, cheeks, face outline and hair do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-c/crops/by3.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-c/raw/by3-e-half.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "bfb-e-half",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a frame from our 2D anime film (clean ink outlines, flat cel colour). Return the SAME picture: same framing, same crop, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, warm sunny light and style. Everything else stays identical. Do not crop, zoom, shift or restyle anything. Matte, nothing shiny. No text. Change ONLY this: his eyes are HALF closed in a slow smug blink: both upper eyelids lower, about halfway down over the eyes. He is a chubby 12-year-old schoolboy, the class bully: thick black eyebrows, spiky black hair, round cheeks.  His smirking mouth, eyebrows, nose, cheeks, face outline and hair do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-c/crops/bf-b.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-c/raw/bfb-e-half.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "by-e0h",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a frame from our 2D anime film (clean ink outlines, flat cel colour). Return the SAME picture: same framing, same crop, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, warm sunny light and style. Everything else stays identical. Do not crop, zoom, shift or restyle anything. Matte, nothing shiny. No text. Change ONLY this: his eyes are HALF closed in a blink: both upper eyelids halfway down over his downcast eyes. He is a thin 11-year-old boy. Keep his eye colours exactly: the eye on the PICTURE LEFT is GOLD-amber, the eye on the picture right is BROWN. Eyes dry, no tears, no red anywhere around the eyes, no blush.  His eyebrows stay LEVEL and relaxed exactly as now. His mouth, nose, cheeks, face outline and hair do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-c/crops/by-e0.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-c/raw/by-e0h.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "bfa-e-half",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a frame from our 2D anime film (clean ink outlines, flat cel colour). Return the SAME picture: same framing, same crop, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, warm sunny light and style. Everything else stays identical. Do not crop, zoom, shift or restyle anything. Matte, nothing shiny. No text. Change ONLY this: his eyes are HALF closed in a blink: both upper eyelids halfway down over the eyes, still smug. He is a chubby 12-year-old schoolboy, the class bully: thick black eyebrows, spiky black hair, round cheeks.  His smiling mouth, eyebrows, nose, cheeks, face outline and hair do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-c/crops/bf-a.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-c/raw/bfa-e-half.png",
+   "aspect": "1:1"
+  }
+ ]
+}

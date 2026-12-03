@@ -1,0 +1,259 @@
+{
+ "total": 48.5,
+ "fps": 30,
+ "audio": null,
+ "voice_guide": "projects/reel13-story-copy/s456anim/voice-guide.wav",
+ "ref": "ref/dl/ref.mp4 96.0 to 144.5 (scene time = ref - 96.0), band crop crop=1080:608:0:654; per-shot 4 fps sheets s456anim/refsheets/ref-NN.jpg",
+ "note": "Scenes 4, 5, 6 as one piece (the second half), on the reference times. NO sound mix yet: step renders are silent. Voices APPROVED by Sourabh 2026-12-02: Scene 4 s4bully-e (voice/s456/takes, file at 0.76), s4boy-e (file at 17.54); Scene 6 v3 (voice/s456/s6v3/takes, TONE-s6v3.md): s6l1-v3h file at 32.36, s6l2-v3b at 35.32, s6l3-v3a at 37.83 (first sound on the reference starts 128.42 / 131.44 / 134.18) (scene time = take time + file start), joined in voice-guide.wav (scene clock, 48 kHz). Line and phrase times below are measured on that guide (Scene 4 at -40 dB; the breathy Scene 6 v3 takes at -46 dB). Re-timed 2026-12-02 from the QA set to the approved v3 (Scene 6 lines moved +0.02 to +0.24 s). No end card: S6-03 and its black hold are dropped; the piece ends on the deep wide (the ending is planned separately). Shot 62/63 = S6-02 split at the plate change so the dolly back can dissolve 02a into a zoomed 02b.",
+ "shots": [
+  {
+   "id": "41",
+   "cut": "S4-01",
+   "start": 0.0,
+   "end": 8.2,
+   "plates": [
+    "S4-01a",
+    "S4-01b",
+    "S4-01c"
+   ],
+   "ref": "96.0-104.2 (white dissolve in 96.0-96.25)"
+  },
+  {
+   "id": "42",
+   "cut": "S4-02",
+   "start": 8.2,
+   "end": 10.3,
+   "plates": [
+    "S4-02a",
+    "S4-02b"
+   ],
+   "ref": "104.2-106.3"
+  },
+  {
+   "id": "43",
+   "cut": "S4-03",
+   "start": 10.3,
+   "end": 15.37,
+   "plates": [
+    "S4-03a",
+    "S4-03b"
+   ],
+   "ref": "106.3-111.37"
+  },
+  {
+   "id": "44",
+   "cut": "S4-04",
+   "start": 15.37,
+   "end": 21.43,
+   "plates": [
+    "S4-04a",
+    "S4-04b"
+   ],
+   "ref": "111.37-117.43"
+  },
+  {
+   "id": "51",
+   "cut": "S5-01",
+   "start": 21.43,
+   "end": 23.77,
+   "plates": [
+    "S5-01a",
+    "S5-01b"
+   ],
+   "ref": "117.43-119.77"
+  },
+  {
+   "id": "52",
+   "cut": "S5-02",
+   "start": 23.77,
+   "end": 26.47,
+   "plates": [
+    "S5-02a"
+   ],
+   "ref": "119.77-122.47"
+  },
+  {
+   "id": "53",
+   "cut": "S5-03",
+   "start": 26.47,
+   "end": 30.5,
+   "plates": [
+    "S5-03a",
+    "S5-03b",
+    "S5-03c"
+   ],
+   "ref": "122.47-126.5"
+  },
+  {
+   "id": "61",
+   "cut": "S6-01",
+   "start": 30.5,
+   "end": 42.57,
+   "plates": [
+    "S6-01a",
+    "S6-01b",
+    "S6-01c",
+    "S6-01d"
+   ],
+   "ref": "126.5-138.57"
+  },
+  {
+   "id": "62",
+   "cut": "S6-02 (two-shot)",
+   "start": 42.57,
+   "end": 44.7,
+   "plates": [
+    "S6-02a"
+   ],
+   "ref": "138.57-140.7 (first frames soft: focus pull)"
+  },
+  {
+   "id": "63",
+   "cut": "S6-02 (deep wide)",
+   "start": 44.7,
+   "end": 48.5,
+   "plates": [
+    "S6-02b"
+   ],
+   "ref": "140.7-144.5 (dolly back ends about 143.5)"
+  }
+ ],
+ "voice": [
+  {
+   "who": "BULLY",
+   "take": "s4bully-e",
+   "text": "Chal, dekhte hain aaj ka...",
+   "start": 0.84,
+   "end": 3.83,
+   "shot": "41",
+   "words": [
+    {
+     "w": "Chal,",
+     "start": 0.84,
+     "end": 1.31
+    },
+    {
+     "w": "dekhte hain",
+     "start": 1.57,
+     "end": 2.42
+    },
+    {
+     "w": "aaj ka...",
+     "start": 2.88,
+     "end": 3.83,
+     "note": "drawn-out aaaj, ka fades on breath (mouth small, closing)"
+    }
+   ]
+  },
+  {
+   "who": "BOY",
+   "take": "s4boy-e",
+   "text": "Lagta hai aaj Mummy ne kuch alag tarah se banaya hai.",
+   "start": 17.74,
+   "end": 21.35,
+   "shot": "44 (04b)",
+   "words": [
+    {
+     "w": "Lagta hai aaj",
+     "start": 17.74,
+     "end": 18.6
+    },
+    {
+     "w": "Mummy ne kuch alag tarah se banaya hai.",
+     "start": 18.95,
+     "end": 21.35
+    }
+   ]
+  },
+  {
+   "who": "BOY",
+   "take": "s6l1-v3h",
+   "text": "Ab jala hua nahi lagta...",
+   "start": 32.48,
+   "end": 34.34,
+   "shot": "61 (eyes fill under it)",
+   "words": [
+    {
+     "w": "Ab jala hua nahi lagta...",
+     "start": 32.48,
+     "end": 34.34,
+     "note": "breathy, low (23% voiced): small mouths; jala"
+    }
+   ]
+  },
+  {
+   "who": "BOY",
+   "take": "s6l2-v3b",
+   "text": "Thank you, Mummy.",
+   "start": 35.5,
+   "end": 36.6,
+   "shot": "61 (wet eyes)",
+   "words": [
+    {
+     "w": "Thank you, Mummy.",
+     "start": 35.5,
+     "end": 36.6,
+     "note": "low, held back: small mouths"
+    }
+   ]
+  },
+  {
+   "who": "BOY",
+   "take": "s6l3-v3a",
+   "text": "Aapko dikhta bhi nahi... phir bhi aap itni koshish karti ho.",
+   "start": 38.2,
+   "end": 42.2,
+   "shot": "61 (01d, tears running)",
+   "words": [
+    {
+     "w": "Aapko dikhta bhi nahi...",
+     "start": 38.2,
+     "end": 39.58
+    },
+    {
+     "w": "phir bhi aap itni koshish karti ho.",
+     "start": 40.31,
+     "end": 42.2
+    }
+   ]
+  }
+ ],
+ "sfx_planned": [
+  {
+   "t": 0.0,
+   "what": "white dissolve in, music up, then drops to near silence for the hesitation (ref 97-101)"
+  },
+  {
+   "t": 7.5,
+   "what": "lid scrape in the quiet as he starts to lift (ref 103.5)"
+  },
+  {
+   "t": 8.5,
+   "what": "lid comes off (ref 104.5), music returns"
+  },
+  {
+   "t": 21.43,
+   "what": "hard cut to the dark kitchen: score peak, clock tick (close, loud, every second)"
+  },
+  {
+   "t": 21.9,
+   "what": "knob click and gas whoosh as her right hand turns the knob"
+  },
+  {
+   "t": 23.77,
+   "what": "gas hiss, soft sizzle, the tick"
+  },
+  {
+   "t": 29.4,
+   "what": "flip: chimta lifts, the paratha slaps down golden about 29.72"
+  },
+  {
+   "t": 30.5,
+   "what": "hard cut back to the sunny class: far kids, fan"
+  },
+  {
+   "t": 42.0,
+   "what": "music dips hard 42 to 44 (ref 138-140), returns with a soft hum"
+  }
+ ]
+}

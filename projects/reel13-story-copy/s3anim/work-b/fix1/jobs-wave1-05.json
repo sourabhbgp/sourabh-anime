@@ -1,0 +1,22 @@
+{
+ "jobs": [
+  {
+   "id": "05-o2",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his mouth is a ROUND 'oo' as saying 'you': lips rounded and pushed a little forward, a clear dark round opening about as tall as it is wide, clearly visible (bigger than a dot, still a small child's mouth), calm. No teeth showing, no tongue. Eyes and eyebrows do not change. His eyes stay dry: no tears, no shine on the cheeks. His hair, nose and face outline do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-b/in/c05.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-b/fix1/m05-o2.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "05-ee2",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his mouth is open as saying 'ee' in 'Mummy': a clear wide dark gap between the lips, about half as tall as an 'aa', the jaw a little open, calm. No teeth showing, no tongue. Eyes and eyebrows do not change. His eyes stay dry: no tears, no shine on the cheeks. His hair, nose and face outline do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-b/in/c05.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-b/fix1/m05-ee2.png",
+   "aspect": "1:1"
+  }
+ ]
+}

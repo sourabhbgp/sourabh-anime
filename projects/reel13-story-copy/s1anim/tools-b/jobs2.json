@@ -1,0 +1,122 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "02-h1",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Change ONLY: Image 2 is a rough motion sketch of the same shot: copy ONLY the pose of his right arm and hand from image 2, drawn sharp at image 1's quality, size and style. the small thin boy on the left lifts the piece of burnt roti up from the tin toward his mouth: his right hand is halfway up, about at the height of his collar, elbow bent, the burnt piece pinched between thumb and fingers. Five fingers, his right hand (picture-left side of his body) is the one moving; thumb and fingers pinch the piece. His left hand, his head, hair, eyes and face stay exactly as in image 1. The small boy's right eye (picture-left) stays golden yellow, his left eye (picture-right) brown. Everything else stays exactly as in image 1 (do not move, redraw, restyle or recolour anything else; the room, desks, tiffins and the other people stay identical). Eyes dry, no tears. No text.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-02a.png",
+    "projects/reel13-story-copy/s1anim/shots/02/raw/guide-c05.png"
+   ],
+   "out": "projects/reel13-story-copy/s1anim/shots/02/raw/h1.png"
+  },
+  {
+   "id": "02-h2",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Change ONLY: Image 2 is a rough motion sketch of the same shot: copy ONLY the pose of his right arm and hand from image 2, drawn sharp at image 1's quality, size and style. the small thin boy on the left bites the piece of burnt roti: his right hand holds the piece at his lips, the piece's edge just inside his slightly open mouth, elbow bent, head still bowed as in image 1. Only his right arm, hand, the piece and his mouth change. Five fingers, his right hand (picture-left side of his body) is the one moving; thumb and fingers pinch the piece. His left hand, his head, hair and eyes stay exactly as in image 1. The small boy's right eye (picture-left) stays golden yellow, his left eye (picture-right) brown. Everything else stays exactly as in image 1 (do not move, redraw, restyle or recolour anything else; the room, desks, tiffins and the other people stay identical). Eyes dry, no tears. No text.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-02a.png",
+    "projects/reel13-story-copy/s1anim/shots/02/raw/guide-c08.png"
+   ],
+   "out": "projects/reel13-story-copy/s1anim/shots/02/raw/h2.png"
+  },
+  {
+   "id": "02-h3",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Change ONLY: Image 2 is a rough motion sketch of the same shot: copy ONLY the pose of his right arm and hand from image 2, drawn sharp at image 1's quality, size and style. the small thin boy on the left lowers his hand after a bite, chewing with his mouth closed: his right hand is halfway down at the height of his collar, holding the bitten, smaller piece of burnt roti (a bite-shaped gap in it). Five fingers, his right hand (picture-left side of his body) is the one moving; thumb and fingers pinch the piece. His left hand, his head, hair, eyes and face stay exactly as in image 1. The small boy's right eye (picture-left) stays golden yellow, his left eye (picture-right) brown. Everything else stays exactly as in image 1 (do not move, redraw, restyle or recolour anything else; the room, desks, tiffins and the other people stay identical). Eyes dry, no tears. No text.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-02a.png",
+    "projects/reel13-story-copy/s1anim/shots/02/raw/guide-c11.png"
+   ],
+   "out": "projects/reel13-story-copy/s1anim/shots/02/raw/h3.png"
+  },
+  {
+   "id": "02-h4",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Change ONLY: the small thin boy on the left has put his right hand back down over the steel tiffin exactly as in image 1, but the burnt piece he pinches is now smaller, with a bite-shaped gap on its upper edge. Only the piece in his fingers changes. Five fingers. The small boy's right eye (picture-left) stays golden yellow, his left eye (picture-right) brown. Everything else stays exactly as in image 1 (do not move, redraw, restyle or recolour anything else; the room, desks, tiffins and the other people stay identical). Eyes dry, no tears. No text.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-02a.png"
+   ],
+   "out": "projects/reel13-story-copy/s1anim/shots/02/raw/h4.png"
+  },
+  {
+   "id": "05-h1",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Change ONLY: Image 2 is a rough motion sketch of the same shot: copy ONLY the pose of his right arm and hand from image 2, drawn sharp at image 1's quality, size and style. the small thin boy on the left lifts the piece of burnt roti from his chest toward his mouth: his right hand is at the height of his chin, elbow bent. Five fingers, his right hand (picture-left side of his body) is the one moving; thumb and fingers pinch the piece. His left hand, his head, hair, eyes and face stay exactly as in image 1. The small boy's right eye (picture-left) stays golden yellow, his left eye (picture-right) brown. Everything else stays exactly as in image 1 (do not move, redraw, restyle or recolour anything else; the room, desks, tiffins and the other people stay identical). Eyes dry, no tears. No text.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-05a.png",
+    "projects/reel13-story-copy/s1anim/shots/05/raw/hand-guide-c06.png"
+   ],
+   "out": "projects/reel13-story-copy/s1anim/shots/05/raw/h1.png"
+  },
+  {
+   "id": "05-h2",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Change ONLY: Image 2 is a rough motion sketch of the same shot: copy ONLY the pose of his right arm and hand from image 2, drawn sharp at image 1's quality, size and style. the small thin boy on the left bites the piece of burnt roti: his right hand holds the piece at his lips, the piece's edge just inside his slightly open mouth, head still bowed, eyes down. Only his right arm, hand, the piece and his mouth change. Five fingers, his right hand (picture-left side of his body) is the one moving; thumb and fingers pinch the piece. His left hand, his head, hair and eyes stay exactly as in image 1. The small boy's right eye (picture-left) stays golden yellow, his left eye (picture-right) brown. Everything else stays exactly as in image 1 (do not move, redraw, restyle or recolour anything else; the room, desks, tiffins and the other people stay identical). Eyes dry, no tears. No text.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-05a.png",
+    "projects/reel13-story-copy/s1anim/shots/05/raw/hand-guide-c09.png"
+   ],
+   "out": "projects/reel13-story-copy/s1anim/shots/05/raw/h2.png"
+  },
+  {
+   "id": "05-h3",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Change ONLY: the small thin boy on the left holds the piece of burnt roti at his chest exactly as in image 1, chewing with his mouth closed, but the piece is now smaller with a bite-shaped gap on its upper edge. Only the piece in his fingers changes. Five fingers. The small boy's right eye (picture-left) stays golden yellow, his left eye (picture-right) brown. Everything else stays exactly as in image 1 (do not move, redraw, restyle or recolour anything else; the room, desks, tiffins and the other people stay identical). Eyes dry, no tears. No text.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-05a.png"
+   ],
+   "out": "projects/reel13-story-copy/s1anim/shots/05/raw/h3.png"
+  },
+  {
+   "id": "05-t1",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-05a.png",
+    "projects/reel13-story-copy/s1anim/shots/05/raw/turn-guide-c06.png"
+   ],
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Change ONLY the big boy on the right (his head, hair, face, shirt, arms and shoulders): still laughing hard with his eyes squeezed shut and mouth wide open, his head thrown back, he has begun to turn his head and upper body away to the picture-right: his face is now in three-quarter view turned toward the picture-right, shoulders turned a little. He stays sitting in the same seat behind the same tiffin stack, same size, same white short-sleeve school shirt, same black hair. The tiffin stack in front of him, the desk, the small boy on the left and the background children do not change. Image 2 is a rough motion sketch: copy only his pose from it, drawn sharp at image 1's quality and style. No text.",
+   "out": "projects/reel13-story-copy/s1anim/shots/05/raw/t1.png"
+  },
+  {
+   "id": "05-t2",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-05a.png",
+    "projects/reel13-story-copy/s1anim/shots/05/raw/turn-guide-c07.png"
+   ],
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Change ONLY the big boy on the right (his head, hair, face, shirt, arms and shoulders): still laughing with his mouth open, he turns further away: his head is in profile facing the picture-right and slightly away from us, we see his ear and the side of his laughing face, his upper body half turned away so we see more of his back. He stays sitting in the same seat behind the same tiffin stack, same size, same white short-sleeve school shirt, same black hair. The tiffin stack in front of him, the desk, the small boy on the left and the background children do not change. Image 2 is a rough motion sketch: copy only his pose from it, drawn sharp at image 1's quality and style. No text.",
+   "out": "projects/reel13-story-copy/s1anim/shots/05/raw/t2.png"
+  },
+  {
+   "id": "05-t3",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-05a.png",
+    "projects/reel13-story-copy/s1anim/shots/05/raw/turn-guide-c08.png"
+   ],
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Change ONLY the big boy on the right (his head, hair, face, shirt, arms and shoulders): he has almost turned his back to us: we see the back and side of his head and his ear, only a sliver of his cheek, his upper body turned away from the camera toward the front of the class, the back of his white shirt showing. He stays sitting in the same seat behind the same tiffin stack, same size, same white short-sleeve school shirt, same black hair. The tiffin stack in front of him, the desk, the small boy on the left and the background children do not change. Image 2 is a rough motion sketch: copy only his pose from it, drawn sharp at image 1's quality and style. No text.",
+   "out": "projects/reel13-story-copy/s1anim/shots/05/raw/t3.png"
+  },
+  {
+   "id": "05-t4",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-05a.png",
+    "projects/reel13-story-copy/board/frames/S1-05b.png"
+   ],
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Change ONLY the big boy on the right (his head, hair, face, shirt, arms and shoulders): he now sits with his BACK to the camera, turned toward the front of the class, exactly like the big boy in image 2: the back of his head and spiky hair, a sliver of his cheek and laughing grin at the picture-right, the back of his white shirt, his right forearm resting beside the tiffin stack. He stays sitting in the same seat behind the same tiffin stack, same size, same white short-sleeve school shirt, same black hair. The tiffin stack in front of him, the desk, the small boy on the left and the background children do not change. Image 2 is another approved frame of the same scene: copy only his back pose from it, drawn sharp at image 1's quality and style. No text.",
+   "out": "projects/reel13-story-copy/s1anim/shots/05/raw/t4.png"
+  },
+  {
+   "id": "07-h-down",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Change ONLY: Image 2 is a rough motion sketch of the same shot: copy ONLY the pose of his right arm and hand from image 2, drawn sharp at image 1's quality, size and style. the lonely small boy alone at the left desk has lowered his right hand to his steel plate: his hand is just above the plate picking up a piece of roti, his head still bowed over the plate, mouth closed. Only his right arm and hand change. Five fingers. The small boy's right eye (picture-left) stays golden yellow, his left eye (picture-right) brown. Everything else stays exactly as in image 1 (do not move, redraw, restyle or recolour anything else; the room, desks, tiffins and the other people stay identical). Eyes dry, no tears. No text.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-07a.png",
+    "projects/reel13-story-copy/s1anim/shots/07/raw/hand-guide-c02.png"
+   ],
+   "out": "projects/reel13-story-copy/s1anim/shots/07/raw/h-down.png"
+  },
+  {
+   "id": "07-h-mid",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the one change below. Change ONLY: Image 2 is a rough motion sketch of the same shot: copy ONLY the pose of his right arm and hand from image 2, drawn sharp at image 1's quality, size and style. the lonely small boy alone at the left desk lifts a piece of roti toward his mouth: his right hand is halfway between the plate and his mouth, at the height of his chest, elbow bent, mouth closed. Only his right arm and hand change. Five fingers. The small boy's right eye (picture-left) stays golden yellow, his left eye (picture-right) brown. Everything else stays exactly as in image 1 (do not move, redraw, restyle or recolour anything else; the room, desks, tiffins and the other people stay identical). Eyes dry, no tears. No text.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-07a.png",
+    "projects/reel13-story-copy/s1anim/shots/07/raw/hand-guide-c05.png"
+   ],
+   "out": "projects/reel13-story-copy/s1anim/shots/07/raw/h-mid.png"
+  }
+ ]
+}

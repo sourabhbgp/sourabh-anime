@@ -343,3 +343,22 @@ ending before the first frame).
   restage it (both from-scratch redos were rejected: "the previous was better").
 - Skills updated from this reel: `reel-direction` (coverage, visible moves, walks), `reel-expression` (head locked,
   features only), `reel-art` (left/right per shot, face reference, Codex floor), `sound-mix`, `reel-qa`.
+
+## Reel 13 lessons (2026-12-02, "Poora", copied from a reference; detail `projects/reel13-story-copy/LEARNINGS.md`)
+
+- **Copying a reference reel: frame by frame** (Sourabh 2026-12-01). Per cut: extract the reference frame
+  (`ffmpeg -ss <t> ... -frames:v 1`), put it FIRST in the image job as the composition ref, draw ours (our cast, made
+  Indian), show a pair page (ref left, ours right). Same shots, order, staging, expressions and tears; lines = the
+  reference's lines in plain Hindi. Trim its dead air (Scene 3: 41.6 s to 24.5 s, 0.45 to 0.8 s between speakers).
+  The 10 steps per scene: `projects/reel13-story-copy/HANDOFF.md`.
+- **Orchestrator only** (Sourabh 2026-12-02): the main session reads reports, decides and briefs; every job (drawing,
+  sound, voice, build, QA, even a page or a crop check) is a herdr agent with a written `*-BRIEF.md`. Independent
+  scenes and parts run in parallel (planners for three scenes at once; draw and build agents split by shot).
+- **Render only what changed:** build scripts take `--from/--to` (or one scene) and the full reel is joined from
+  unchanged scene files; never re-render the whole reel for a one-shot fix.
+- **View copies:** he watches files in `media/view/` (`PART1-vN`, `PART2-vN`, `FULL-vN`); builders never write to a
+  file he may have open, and never overwrite an approved file (new name per version).
+- **Image budget across all agents:** at most about 90 images an hour and 6 in flight in total (`codex_image.py`
+  enforces it and stops on a 429). Say the share in every multi-agent art brief; the job that blocks him goes first.
+- **Ending:** no card, no narrator, nobody looks at the camera; a continuous pull-back from the last close into an
+  approved wide frame, the CTA text pills (Share, Comment, Follow) fading in together with one soft fade.

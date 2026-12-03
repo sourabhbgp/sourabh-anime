@@ -1,0 +1,22 @@
+{
+ "jobs": [
+  {
+   "id": "01-outpainta",
+   "out": "projects/reel13-story-copy/s1anim/work-a/01/v3/outpainta.png",
+   "aspect": "none",
+   "refs": [
+    "projects/reel13-story-copy/s1anim/work-a/01/v3/K0a-pad.png"
+   ],
+   "prompt": "Image 1 is a frame from our anime film with a plain GREY band added on its right side. Return the same picture at the same size (3:4, the whole width including the band), and fill ONLY the grey band by continuing the picture outward: the worn dark wooden desk, the red checked cloth, and the rest of the boy's hand and bare forearm on the right that were cut by the old frame edge (his left hand holding the steel lid's right side; complete the hand naturally: back of the hand, the wrist and the forearm coming down from the top edge, the same skin, line art and size). Everything that is already in the picture stays exactly the same, pixel-identical, at the same place. No text."
+  },
+  {
+   "id": "01-outpaintb",
+   "out": "projects/reel13-story-copy/s1anim/work-a/01/v3/outpaintb.png",
+   "aspect": "none",
+   "refs": [
+    "projects/reel13-story-copy/s1anim/work-a/01/v3/K0a-pad.png"
+   ],
+   "prompt": "Image 1 is a frame from our anime film with a plain GREY band added on its right side. Return the same picture at the same size (3:4, the whole width including the band), and fill ONLY the grey band by continuing the picture outward: the worn dark wooden desk, the red checked cloth, and the rest of the boy's hand and bare forearm on the right that were cut by the old frame edge (his left hand holding the steel lid's right side; complete the hand naturally: back of the hand, the wrist and the forearm coming down from the top edge, the same skin, line art and size). Everything that is already in the picture stays exactly the same, pixel-identical, at the same place. No text."
+  }
+ ]
+}

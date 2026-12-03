@@ -1,0 +1,25 @@
+{
+ "board": "projects/reel13-story-copy/board",
+ "jobs": [
+  {
+   "id": "S6-02b-fix1",
+   "prompt": "EDIT this image. Keep EVERYTHING else exactly the same, pixel for pixel: the camera, the two boys and their desks and lunch boxes, all the other kids, desks, windows, gold light and bar shadows, the ceiling fan, the tube light, the blackboard, the walls and the drawing style. Change ONLY three things: (1) remove the small wall fan on the back wall above the left end of the blackboard: plain peeling plaster wall there; (2) remove the cork notice board on the back wall to the LEFT of the blackboard: plain peeling plaster wall there; and add the same old cork notice board with a few pinned papers on the back wall just to the RIGHT of the blackboard, partly cut by the right edge of the picture; (3) remove the dark-blue ink splat on the top of the big empty desk in the foreground: plain worn wood there with the same bar shadows. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/art/s6/edits/S6-02b-v1.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/art/s6/edits/S6-02b-fix1.png",
+   "note": "02b fix: notice board right of the blackboard, no wall fan, no ink splat on the empty desk"
+  },
+  {
+   "id": "S6-01a-fix2",
+   "prompt": "EDIT this image. Keep EVERYTHING else exactly the same, pixel for pixel: the boy, his face, hands and food, the dabba, the gamchha, the bully's shoulder, the room and the light. Change ONLY one thing: remove the dark-blue ink splat on the front of the desk top at the bottom right (below the gamchha): plain worn wood there with the same bar shadows and grain. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/art/s6/edits/S6-01a-v2.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/art/s6/edits/S6-01a-fix2.png",
+   "note": "01a fix: no ink splat on the boy's desk"
+  }
+ ]
+}

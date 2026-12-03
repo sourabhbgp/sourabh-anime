@@ -1,0 +1,22 @@
+{
+ "jobs": [
+  {
+   "id": "06-thumba",
+   "prompt": "Image 1 is a crop of an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the change below. Change ONLY: the woman's THUMB only: one loving stroke: her thumb has slid a little along his cheek toward his nose and slightly down (about the width of the thumb tip), still resting softly on his cheek; same thumb size and shape.  Everything else stays exactly as in image 1: the boy's face, eye, eyebrow, nose, lips, ear, hair, collar, her four fingers, wrist, bangles, burn mark and the room do not move or change. Dim, matte, nothing shiny. No text.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-c/crops/06hand-new.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-c/raw/thumbNa.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "06-thumbb",
+   "prompt": "Image 1 is a crop of an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the change below. Change ONLY: the woman's THUMB only: one loving stroke: her thumb has slid a little along his cheek toward his nose and slightly down (about the width of the thumb tip), still resting softly on his cheek; same thumb size and shape.  Everything else stays exactly as in image 1: the boy's face, eye, eyebrow, nose, lips, ear, hair, collar, her four fingers, wrist, bangles, burn mark and the room do not move or change. Dim, matte, nothing shiny. No text.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-c/crops/06hand-new.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-c/raw/thumbNb.png",
+   "aspect": "1:1"
+  }
+ ]
+}

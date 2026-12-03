@@ -1,0 +1,15 @@
+s6l1-v2a 1.10-1.95s, one char per 10 ms:
+   VVVVVVVVVVVVVVVVVVVVVVVVVVVVV          w.cc...cccccccccccccc.wwwwwwwwwwww      
+   level dB vs peak per 50 ms: [-7, -4, -2, -5, -5, -23, -42, -53, -14, -10, -15, -17, -25, -30, -35, -43]
+   pitch per 50 ms: [195, 220, 220, 187, 165, 142, '-', '-', '-', '-', '-', '-', '-', '-', '-', '-']
+s6l2-v2a 0.30-1.95s, one char per 10 ms:
+                   wwwwwwwwwVVVVVVVVVVVVVVVVVVVVfffffffffVVVVVVVVVVVVVVVVVVVVVVVVwwwwwwwwwwww                      cccccccVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVwwwwwww       
+   level dB vs peak per 50 ms: [-67, -68, -64, -29, -12, -3, -2, -1, -7, -12, -7, -5, -5, -8, -12, -25, -27, -32, -38, -43, -48, -48, -29, -8, -7, -7, -7, -6, -6, -12, -27, -35, -46]
+   pitch per 50 ms: ['-', '-', '-', '-', '-', 241, 220, 211, 206, '-', 191, 179, 164, 154, 150, 157, '-', '-', '-', '-', '-', '-', '-', 154, 153, 147, 147, 149, 154, 160, 169, '-', '-']
+voiced level dB: {'s6l1-v2a': 31.6, 's6l1-v2b': 26.9, 's6l1-v2c': 32.0, 's6l1-v2d': 33.2, 's6l2-v2a': 27.9, 's6l2-v2b': 30.4, 's6l2-v2c': 25.4, 's6l2-v2d': 29.3, 's6l3-v2a': 29.9, 's6l3-v2b': 26.2, 's6l3-v2c': 30.3, 's6l3-v2d': 29.9}
+first 0.4 s of voice Hz: {'s6l1-v2a': 225, 's6l1-v2b': 239, 's6l1-v2c': 235, 's6l1-v2d': 220, 's6l2-v2a': 210, 's6l2-v2b': 196, 's6l2-v2c': 246, 's6l2-v2d': 269, 's6l3-v2a': 254, 's6l3-v2b': 231, 's6l3-v2c': 263, 's6l3-v2d': 285}
+v2a colour l1-l2/l2-l3/l1-l3 31 24 26 | to boy3-single-f [19, 21, 25] to s4boy-e [35, 33, 34] to round-1 set [27, 55, 25]
+v2b colour l1-l2/l2-l3/l1-l3 43 40 37 | to boy3-single-f [31, 33, 35] to s4boy-e [18, 45, 34] to round-1 set [43, 65, 30]
+v2c colour l1-l2/l2-l3/l1-l3 43 19 32 | to boy3-single-f [21, 37, 28] to s4boy-e [44, 43, 35] to round-1 set [29, 29, 13]
+v2d colour l1-l2/l2-l3/l1-l3 41 25 36 | to boy3-single-f [27, 23, 29] to s4boy-e [41, 33, 37] to round-1 set [25, 44, 12]
+yardstick boy3-single-f vs boy4-single-e 27 | boy3-single-f vs s4boy-e 27

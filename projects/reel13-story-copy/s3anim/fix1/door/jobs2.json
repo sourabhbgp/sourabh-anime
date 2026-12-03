@@ -1,0 +1,26 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "s301-latch-r2",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/fix1/door/c-open.png",
+    "projects/reel13-story-copy/s3anim/fix1/door/c-closed.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/fix1/door/r-latch.png",
+   "prompt": "Image 1 is a crop of a frame of our anime short: an old wooden door standing open toward us, a boy in the rainy doorway. Return the SAME image edited in place, identical in every detail, except ONE change: on the open door leaf, replace the metal door handle and its plate with the same simple dark iron latch bar (a flat sliding bolt) that the door has in image 2, at the same height near the door's free edge, small, dull, rusty. The boy, the rain, the doorway, the floor and the rest of the door stay exactly as in image 1. Same camera, framing, scale, colours, dim night lighting, outlines and anime line style. The room wall, floor, the woman's saree edge at the right and everything outside the door and doorway stay exactly as in image 1. Matte, poor old wooden door. No text."
+  },
+  {
+   "id": "s301-h1-r2",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/fix1/door/c-half.png",
+    "projects/reel13-story-copy/s3anim/fix1/door/c-open.png",
+    "projects/reel13-story-copy/s3anim/fix1/door/c-closed.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/fix1/door/r-h1.png",
+   "prompt": "Image 1 and image 2 are two frames of our anime short, a crop of an old wooden door opening toward us at night (hinges on the door's right side, its free edge swinging toward the camera and to the right), revealing a boy with a school bag standing in the rainy doorway. Draw the in-between frame ONE THIRD of the way from image 1 to image 2: the door leaf swung one third further open than image 1, the doorway gap wider, more of the boy visible (his left side, face and bag strap now showing, the door still covering his right side), the blue rain light and the floor wedge growing. The boy's pose, clothes and face are exactly those of image 2. The door keeps its planks and wood colour and has the small dark iron latch bar of image 3 (no handle). Same camera, framing, scale, colours, dim night lighting, outlines and anime line style. The room wall, floor, the woman's saree edge at the right and everything outside the door and doorway stay exactly as in image 1. Matte, poor old wooden door. No text."
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "jobs": [
+  {
+   "id": "06-clean-crop1",
+   "aspect": "none",
+   "out": "projects/reel13-story-copy/s1anim/work-a/06/v2/clean-crop1.png",
+   "refs": [
+    "projects/reel13-story-copy/s1anim/work-a/06/v2/crop-torn.png"
+   ],
+   "prompt": "IN-PLACE EDIT of image 1 (a crop of a frame from our anime film: a steel lid at the top, an open steel tiffin box with burnt rotis below, a boy's hand reaching in from the top left). Return the SAME picture at the same framing, size and position: every edge, crack, rust spot and rim stays exactly where it is. Change ONLY this: REMOVE the hand and arm completely and paint what was hidden behind it, continuing exactly what is around it: the steel lid's left part and its rim, the red checked cloth at the top left, the box's left wall and rim with its latch, and the left part of the top burnt roti with the same black crust, cracks and burn spots as the rest of that roti. No hand, no fingers, no shadow of a hand. Do not zoom, crop, shift or restyle. No text."
+  },
+  {
+   "id": "06-clean-crop2",
+   "aspect": "none",
+   "out": "projects/reel13-story-copy/s1anim/work-a/06/v2/clean-crop2.png",
+   "refs": [
+    "projects/reel13-story-copy/s1anim/work-a/06/v2/crop-torn.png"
+   ],
+   "prompt": "IN-PLACE EDIT of image 1 (a crop of a frame from our anime film: a steel lid at the top, an open steel tiffin box with burnt rotis below, a boy's hand reaching in from the top left). Return the SAME picture at the same framing, size and position: every edge, crack, rust spot and rim stays exactly where it is. Change ONLY this: REMOVE the hand and arm completely and paint what was hidden behind it, continuing exactly what is around it: the steel lid's left part and its rim, the red checked cloth at the top left, the box's left wall and rim with its latch, and the left part of the top burnt roti with the same black crust, cracks and burn spots as the rest of that roti. No hand, no fingers, no shadow of a hand. Do not zoom, crop, shift or restyle. No text."
+  }
+ ]
+}

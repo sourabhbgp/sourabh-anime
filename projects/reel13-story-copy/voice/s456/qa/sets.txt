@@ -1,0 +1,10 @@
+REF cry L1         {'crying': 0, 'whimper': 0.01, 'sigh': 0.01}
+REF cry L2         {'crying': 0, 'whimper': 0.01, 'sigh': 0}
+REF cry L3         {'crying': 0, 'whimper': 0.01, 'sigh': 0}
+REF whole S6 stem  {'crying': 0, 'whimper': 0.03, 'sigh': 0.02}
+voiced level dB: {'s6l1-a': -25.2, 's6l1-b': -21.0, 's6l1-c': -21.9, 's6l1-d': -22.4, 's6l1-e': -28.2, 's6l2-a': -26.2, 's6l2-b': -24.8, 's6l2-c': -24.2, 's6l2-d': -29.0, 's6l2-e': -29.4, 's6l3-a': -22.5, 's6l3-b': -22.8, 's6l3-c': -22.8, 's6l3-d': -23.0, 's6l3-e': -23.7}
+same-request distances l1-l2 / l2-l3 / l1-l3: {'a': (45, 24, 28), 'b': (44, 28, 28), 'c': (41, 36, 29), 'd': (60, 42, 26), 'e': (40, 42, 30)}
+['s6l1-a', 's6l2-a', 's6l3-a'] f0 [309, 303, 336] range 1.8 st voiced level [-25.2, -26.2, -22.5] range 3.6 dB LUFS [-23.8, -27.0, -21.9] worst MFCC dist 45
+['s6l1-a', 's6l2-a', 's6l3-c'] f0 [309, 303, 305] range 0.3 st voiced level [-25.2, -26.2, -22.8] range 3.3 dB LUFS [-23.8, -27.0, -22.5] worst MFCC dist 45
+['s6l1-b', 's6l2-a', 's6l3-a'] f0 [266, 303, 336] range 4.0 st voiced level [-21.0, -26.2, -22.5] range 5.2 dB LUFS [-20.2, -27.0, -21.9] worst MFCC dist 48
+['s6l1-b', 's6l2-a', 's6l3-c'] f0 [266, 303, 305] range 2.4 st voiced level [-21.0, -26.2, -22.8] range 5.2 dB LUFS [-20.2, -27.0, -22.5] worst MFCC dist 48

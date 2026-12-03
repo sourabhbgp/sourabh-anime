@@ -1,0 +1,17 @@
+{
+ "board": "projects/reel13-story-copy/board",
+ "jobs": [
+  {
+   "id": "S2-05a",
+   "prompt": "EDIT the FIRST image. Keep EVERYTHING exactly the same: the camera, his head angle, hair, face shape, nose, mouth, ears, shirt, his hand and the burnt paratha, the tiffin, gamchha, desk, room, light and drawing style. Change ONLY his EYES, copying the SECOND image (the reference): heavy, half-closed eyelids, the eyes still OPEN as thin slits, looking DOWN at the burnt food, sad and tired, holding it in. One eye a little more open than the other, like the reference. His RIGHT eye is GOLD (on the picture LEFT), his left eye brown: a sliver of each iris shows under the heavy lids. Same brows, no smile. No text, no watermark.",
+   "refs": [
+    "/private/tmp/claude-501/-Users-sourabh-Desktop-sourabh-anime-reel13/32959e07-1bde-4f0a-9e6c-d9a4742c355a/scratchpad/S2-05a-v2.png",
+    "projects/reel13-story-copy/ref/copy/c45.0.png",
+    "projects/reel13-story-copy/board/frames/S0-boy.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S2-05a.png",
+   "note": "Close: eats the burnt bite, heavy half-open eyes"
+  }
+ ]
+}

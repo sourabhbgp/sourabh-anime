@@ -1,0 +1,51 @@
+{
+ "board": "projects/reel13-story-copy/board",
+ "jobs": [
+  {
+   "id": "S6-01b",
+   "prompt": "EDIT the FIRST image (our frame). Keep EVERYTHING exactly the same, pixel for pixel: the camera and framing, the head position, size and angle, hair, face shape, nose, mouth, ears, shirt, both hands and the food in his hand, the dabba, the gamchha, the bully's shoulder, the classmates, the room, the gold light and the drawing style. The GOLD eye stays on the picture LEFT, the brown eye on the picture right, same size, shape and downward gaze. Change ONLY his eyes, brows and the skin just under the eyes, to match the SECOND image (the reference; copy only the feeling, not its 3D style): the inner ends of his brows lift a little and draw together (hurt); the rims of his eyes turn RED and a soft pink-red flush spreads just under both eyes; a thin glossy line of clear water wells along BOTH lower lid rims, with a small bright highlight on it, the eyes starting to fill. The tears do NOT fall: nothing on the cheeks. Still looking down at the food. Same anime style: clean ink lines, flat cel colour, never realistic or 3D. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S6-01a.png",
+    "projects/reel13-story-copy/ref/copy/c130.0.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/art/s6/edits/S6-01b-edit.png",
+   "note": "Same, speaking, rims red, eyes filling (ref 2:10)"
+  },
+  {
+   "id": "S6-01c",
+   "prompt": "EDIT the FIRST image (our frame). Keep EVERYTHING exactly the same, pixel for pixel: the camera and framing, the head position, size and angle, hair, face shape, nose, mouth, ears, shirt, both hands and the food in his hand, the dabba, the gamchha, the bully's shoulder, the classmates, the room, the gold light and the drawing style. Change ONLY his eyes, brows and the skin just under the eyes, to match the SECOND image (the reference; copy only the feeling, not its 3D style): he SQUEEZES his eyes shut tight against the tears: both eyes closed, the lids pressed into curved creased lines, wet lashes clumped and glistening, a little water caught at the inner corners; brows pulled together and up in the middle, a small crease between them; red rims and a pink-red flush under both eyes. No tear on the cheeks yet. Same anime style: clean ink lines, flat cel colour, never realistic or 3D. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S6-01a.png",
+    "projects/reel13-story-copy/ref/copy/c133.0.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/art/s6/edits/S6-01c-edit.png",
+   "note": "Same, eyes squeezed shut, holding it in (ref 2:13)"
+  },
+  {
+   "id": "S6-01d",
+   "prompt": "EDIT the FIRST image (our frame). Keep EVERYTHING exactly the same, pixel for pixel: the camera and framing, the head position, size and angle, hair, face shape, nose, mouth, ears, shirt, both hands and the food in his hand, the dabba, the gamchha, the bully's shoulder, the classmates, the room, the gold light and the drawing style. The GOLD eye stays on the picture LEFT, the brown eye on the picture right, same size, shape and downward gaze. Change ONLY his eyes, brows and cheeks, to match the SECOND image (the reference; copy only the tears, not its 3D style): brows up and together (crying); both eyes FULL of tears: a thick glossy pool of clear water on both lower lid rims, over the bottom of the irises, bright highlights; the rims red and a pink-red flush under both eyes; and ONE clear tear has spilled from his LEFT eye (the brown eye, on the picture RIGHT) and runs as a thin wet streak straight down his cheek with a small drop at its end. Still looking down at the food. Same anime style: clean ink lines, flat cel colour, never realistic or 3D. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S6-01a.png",
+    "projects/reel13-story-copy/ref/copy/c137.5.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/art/s6/edits/S6-01d-edit.png",
+   "note": "Same, tears running while he speaks and lifts the next bite (ref 2:17.5)"
+  },
+  {
+   "id": "S6-02b",
+   "prompt": "The FIRST image is the REFERENCE FRAME to copy: copy its camera angle, shot size, composition, staging, body poses, hand positions, expressions, eye-lines and lighting mood as exactly as possible. Redraw it as a VERTICAL 9:16 frame (extend the scene above and below; keep the subjects in the same arrangement and relative size), in OUR anime style (clean ink outlines, flat cel colour with one or two shade tones, the same style as the attached character sheets) with OUR characters, props and place from the other attached images. Ignore any text, subtitle or watermark in the reference. Indian version, a POOR government school classroom on a sunny afternoon (the attached sunny classroom sheet): warm low GOLD sunlight pours through the tall rusty barred window on the picture LEFT and lays long diagonal bar shadows across the desks and floor; peeling damp plaster walls with a faded green lower band, old scratched wooden desks with rusty iron legs, a rusty ceiling fan, a worn blackboard at the far wall. No rain. Matte, worn and dusty: nothing shiny, new or polished. The SECOND image is our previous shot of the same two boys at the same two desks: keep THEM exactly as there (same clothes, poses, lunch boxes, faces, the boy's slightly red eyes), only far away and small. Shot: the camera has pulled straight back to a DEEP WIDE of the whole classroom, the same angle as the reference: the two boys sit side by side in the middle of the frame, small (together about a fifth of the frame height), the boy on the left at the window desk with both hands on his closed steel dabba on the red checked gamchha, the bully on the right hunched over his open red, yellow and blue boxes. Rows of old wooden desks in front of and around them (empty desks in the foreground), a few other classmates small and far eating at desks on the right, the tall barred windows down the LEFT wall pouring gold sun and bar shadows across the floor, the rusty ceiling fan, a wall fan, the long blackboard on the far wall, peeling plaster. Calm, still, golden. Leave the upper middle of the picture fairly quiet (plain wall) because text will be laid over it later, but draw NO text. No text, no watermark, no subtitles.",
+   "refs": [
+    "projects/reel13-story-copy/ref/copy/c142.5.png",
+    "projects/reel13-story-copy/board/frames/S6-02a.png",
+    "projects/reel13-story-copy/board/frames/S0-class-sun.png",
+    "projects/reel13-story-copy/board/frames/S0-class.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S6-02b.png",
+   "note": "Dolly straight back to a deep wide of the room; end card text fades in over it later (ref 2:22.5)"
+  }
+ ]
+}

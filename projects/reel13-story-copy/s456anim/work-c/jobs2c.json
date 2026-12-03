@@ -1,0 +1,24 @@
+{
+ "jobs": [
+  {
+   "id": "sit-ib1",
+   "prompt": "IN-PLACE EDIT of image 1, a crop of a frame from our 2D anime film (clean ink outlines, flat cel colour). Return the SAME picture: same framing, same crop, same colours, warm sunny light, line art and style. The background, the desks, the thin boy at the far left and the red, yellow and blue tiffin stack stay EXACTLY where and as they are (same place, same size). Do not crop, zoom, shift or restyle anything. Matte. No text. Change ONLY this: the chubby boy's pose only: he is sitting back up: torso rising off his crossed arms, arms sliding back toward him on the desk, his head starting to turn from the thin boy toward the front, eyes lowered, the smile gone, pose as image 2. He is the same chubby 12-year-old boy (white school shirt, black wristwatch on his left wrist, spiky black hair, thick eyebrows), same body size and same head size as in image 1; five fingers on each hand. Image 2 is only a pose guide: copy the body pose from it, never its drawing, framing or the tiffin's place.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-c/crops/sit-a.png",
+    "projects/reel13-story-copy/s456anim/work-c/crops/sitg2.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-c/raw/sit-ib1.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "sit-ib2",
+   "prompt": "IN-PLACE EDIT of image 1, a crop of a frame from our 2D anime film (clean ink outlines, flat cel colour). Return the SAME picture: same framing, same crop, same colours, warm sunny light, line art and style. The background, the desks, the thin boy at the far left and the red, yellow and blue tiffin stack stay EXACTLY where and as they are (same place, same size). Do not crop, zoom, shift or restyle anything. Matte. No text. Change ONLY this: the chubby boy's pose only: he is nearly upright, head almost facing forward and looking down sulkily (lips pressed), both hands on the desk at the left and right sides of his tiffin stack, touching it, pose as image 2. He is the same chubby 12-year-old boy (white school shirt, black wristwatch on his left wrist, spiky black hair, thick eyebrows), same body size and same head size as in image 1; five fingers on each hand. Image 2 is only a pose guide: copy the body pose from it, never its drawing, framing or the tiffin's place.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-c/crops/sit-a24.png",
+    "projects/reel13-story-copy/s456anim/work-c/crops/sitg3.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-c/raw/sit-ib2.png",
+   "aspect": "1:1"
+  }
+ ]
+}

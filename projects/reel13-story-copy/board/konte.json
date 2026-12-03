@@ -15,6 +15,7 @@
      "aspect": "16:9",
      "scenes": [
       "S1",
+      "S3",
       "S2",
       "S4",
       "S6"
@@ -89,9 +90,9 @@
      "kind": "character",
      "aspect": "16:9",
      "scenes": [
-      "S3"
+      "unused"
      ],
-     "note": "Same boy, soaked from the rain, home in the evening."
+     "note": "Same boy, soaked from the rain, home in the evening. (Not used by the copy plan: the reference boy is dry at home.)"
     },
     {
      "img": "frames/S0-maa-dawn.png",
@@ -141,7 +142,6 @@
      "kind": "place",
      "aspect": "9:16",
      "scenes": [
-      "S2",
       "S4"
      ],
      "note": "Overhead of the bench top, sun through the bars (day 3)."
@@ -152,9 +152,9 @@
      "kind": "place",
      "aspect": "9:16",
      "scenes": [
-      "S2"
+      "unused"
      ],
-     "note": "From outside: chajja rain, iron bars, his bench inside."
+     "note": "From outside: chajja rain, iron bars, his bench inside. (Not used by the copy plan so far: the reference shows the window from inside.)"
     },
     {
      "img": "frames/S0-kitchen-wide.png",
@@ -199,7 +199,8 @@
      ],
      "note": "Same master wide in afternoon sun through the grill."
     }
-   ]
+   ],
+   "dialogue": []
   },
   {
    "id": "S1-01",
@@ -307,6 +308,403 @@
    ],
    "dialogue": [],
    "sound": "Laughter far off"
+  },
+  {
+   "id": "S2-01",
+   "scene": "Scene 2",
+   "secs": 2.2,
+   "panels": [
+    {
+     "img": "frames/S2-01a.png",
+     "note": "Day 2: same lid lift (ref 0:28)"
+    },
+    {
+     "img": "frames/S2-01b.png",
+     "note": "Lid up: the whole tiffin black"
+    }
+   ],
+   "dialogue": [],
+   "sound": "Rain, lid scrape"
+  },
+  {
+   "id": "S2-02",
+   "scene": "Scene 2",
+   "secs": 2.7,
+   "panels": [
+    {
+     "img": "frames/S2-02a.png",
+     "note": "Two-shot: the bully leans in again (ref 0:30)"
+    }
+   ],
+   "dialogue": [
+    "BULLY: Abey, teri mummy ne phir koyla bhej diya? (laughs)"
+   ],
+   "sound": "Rain, class murmur"
+  },
+  {
+   "id": "S2-03",
+   "scene": "Scene 2",
+   "secs": 2.3,
+   "panels": [
+    {
+     "img": "frames/S2-03a.png",
+     "note": "Over his shoulder: KID2 stands, laughing (ref 0:33)"
+    },
+    {
+     "img": "frames/S2-03b.png",
+     "note": "KID2 points and shouts"
+    }
+   ],
+   "dialogue": [
+    "KID2: Oye, sab dekho! Iska khaana phir jal gaya! (laughs)"
+   ],
+   "sound": "Chair scrape"
+  },
+  {
+   "id": "S2-04",
+   "scene": "Scene 2",
+   "secs": 8.1,
+   "panels": [
+    {
+     "img": "frames/S2-04a.png",
+     "note": "High wide: the class turns (ref 0:35)"
+    },
+    {
+     "img": "frames/S2-04b.png",
+     "note": "The whole class stares at him"
+    }
+   ],
+   "dialogue": [],
+   "sound": "Murmur, laughs, then quiet rain"
+  },
+  {
+   "id": "S2-05",
+   "scene": "Scene 2",
+   "secs": 4.3,
+   "panels": [
+    {
+     "img": "frames/S2-05a.png",
+     "note": "Close: eats the burnt bite, heavy half-open eyes (ref 0:43)"
+    },
+    {
+     "img": "frames/S2-05b.png",
+     "note": "Both hands shut the lid"
+    }
+   ],
+   "dialogue": [],
+   "sound": "Chew, lid click"
+  },
+  {
+   "id": "S2-06",
+   "scene": "Scene 2",
+   "secs": 6.9,
+   "panels": [
+    {
+     "img": "frames/S2-06a.png",
+     "note": "Profile at the barred window, rain (ref 0:47)"
+    }
+   ],
+   "dialogue": [],
+   "sound": "Rain on bars; white flash at 54.1"
+  },
+  {
+   "id": "S3-01",
+   "scene": "Scene 3",
+   "secs": 4.23,
+   "panels": [
+    {
+     "img": "frames/S3-01a.png",
+     "note": "Home, dark kitchen, one bulb: Maa at the stove, flame high, hand on the knob, eyes not on the pan (ref 0:54)"
+    },
+    {
+     "img": "frames/S3-01b.png",
+     "note": "The boy appears in the doorway behind her"
+    }
+   ],
+   "dialogue": [],
+   "sound": "White flash out; stove hiss, rain outside"
+  },
+  {
+   "id": "S3-02",
+   "scene": "Scene 3",
+   "secs": 4.37,
+   "panels": [
+    {
+     "img": "frames/S3-02a.png",
+     "note": "Over his shoulder: she turns, smiles, holds out the tiffin tied in the red checked gamchha (ref 0:59)"
+    }
+   ],
+   "dialogue": [
+    "MAA: Le beta, tera tiffin."
+   ],
+   "sound": "Pan sizzle"
+  },
+  {
+   "id": "S3-03",
+   "scene": "Scene 3",
+   "secs": 10.07,
+   "panels": [
+    {
+     "img": "frames/S3-03a.png",
+     "note": "Close on Maa: cloudy white eyes, she talks (ref 1:03)"
+    },
+    {
+     "img": "frames/S3-03b.png",
+     "note": "Eyes down, ashamed"
+    }
+   ],
+   "dialogue": [
+    "MAA: Maaf karna beta... kal bhi jal gaya tha na? Meri aankhein... ab theek se dikhta nahi."
+   ],
+   "sound": "Bulb hum low, rain"
+  },
+  {
+   "id": "S3-04",
+   "scene": "Scene 3",
+   "secs": 9.06,
+   "panels": [
+    {
+     "img": "frames/S3-04a.png",
+     "note": "Close on the boy looking up at her, swallowing (ref 1:13)"
+    },
+    {
+     "img": "frames/S3-04b.png",
+     "note": "Eyes close, then he smiles for her (she cannot see it)"
+    }
+   ],
+   "dialogue": [
+    "BOY: Koi baat nahi, Mummy. Achha tha. Sach mein."
+   ],
+   "sound": ""
+  },
+  {
+   "id": "S3-05",
+   "scene": "Scene 3",
+   "secs": 3.94,
+   "panels": [
+    {
+     "img": "frames/S3-05a.png",
+     "note": "He takes the tiffin with both hands (ref 1:22)"
+    }
+   ],
+   "dialogue": [
+    "BOY: Thank you, Mummy."
+   ],
+   "sound": "Cloth rustle"
+  },
+  {
+   "id": "S3-06",
+   "scene": "Scene 3",
+   "secs": 5.7,
+   "panels": [
+    {
+     "img": "frames/S3-06a.png",
+     "note": "She reaches out, finds his cheek by touch, holds it (ref 1:26)"
+    }
+   ],
+   "dialogue": [
+    "MAA: Thank you, beta."
+   ],
+   "sound": ""
+  },
+  {
+   "id": "S3-07",
+   "scene": "Scene 3",
+   "secs": 4.23,
+   "panels": [
+    {
+     "img": "frames/S3-07a.png",
+     "note": "From the dark doorway: she stands alone at the stove (ref 1:32)"
+    }
+   ],
+   "dialogue": [],
+   "sound": "Door, rain, stove hiss"
+  },
+  {
+   "id": "S4-01",
+   "scene": "Scene 4",
+   "secs": 8.2,
+   "panels": [
+    {
+     "img": "frames/S4-01a.png",
+     "note": "Day 3, gold sun, same classroom (white dissolve in): his hands rest on the closed tiffin, the bully leans in smirking, talks (ref 1:37)"
+    },
+    {
+     "img": "frames/S4-01b.png",
+     "note": "He hesitates, fingers on the lid edge, eyes down; bully side-eye smirk, waiting (ref 1:41)"
+    },
+    {
+     "img": "frames/S4-01c.png",
+     "note": "He starts to lift the lid (ref 1:43.5)"
+    }
+   ],
+   "dialogue": [
+    "BULLY: Chal, dekhte hain aaj ka..."
+   ],
+   "sound": "White dissolve in; music drops to near silence; fan, far chatter, birds, no rain"
+  },
+  {
+   "id": "S4-02",
+   "scene": "Scene 4",
+   "secs": 2.1,
+   "panels": [
+    {
+     "img": "frames/S4-02a.png",
+     "note": "Day 3: same lid lift, top view, gold sun bars on the desk (ref 1:44.6)"
+    },
+    {
+     "img": "frames/S4-02b.png",
+     "note": "Lid up: golden parathas and aloo, not burnt (ref 1:45.8)"
+    }
+   ],
+   "dialogue": [],
+   "sound": "Lid scrape in the quiet; music returns"
+  },
+  {
+   "id": "S4-03",
+   "scene": "Scene 4",
+   "secs": 5.07,
+   "panels": [
+    {
+     "img": "frames/S4-03a.png",
+     "note": "Two-shot, tiffin open: boy picks a piece, head down; the bully leans in, smirk dropping (ref 1:47)"
+    },
+    {
+     "img": "frames/S4-03b.png",
+     "note": "The bully sits back, turns his face away, sulking, nothing to say (ref 1:50)"
+    }
+   ],
+   "dialogue": [],
+   "sound": "Class murmur, music"
+  },
+  {
+   "id": "S4-04",
+   "scene": "Scene 4",
+   "secs": 6.06,
+   "panels": [
+    {
+     "img": "frames/S4-04a.png",
+     "note": "Close over the bully's blurred shoulder: he eats a bite of paratha and aloo by hand, eyes down (ref 1:52)"
+    },
+    {
+     "img": "frames/S4-04b.png",
+     "note": "Tastes, puzzled, a very small smile; says his line (ref 1:55)"
+    }
+   ],
+   "dialogue": [
+    "SON: Lagta hai aaj Mummy ne kuch alag tarah se banaya hai."
+   ],
+   "sound": "Chew, music under"
+  },
+  {
+   "id": "S5-01",
+   "scene": "Scene 5",
+   "secs": 2.33,
+   "panels": [
+    {
+     "img": "frames/S5-01a.png",
+     "note": "Flashback before dawn, near black: her left hand on the twin-bell clock, burnt right forearm turns the red-banded knob (ref 1:57)"
+    },
+    {
+     "img": "frames/S5-01b.png",
+     "note": "Hands slide back; the clock stays alone"
+    }
+   ],
+   "dialogue": [],
+   "sound": "Score peak; clock tick, knob click, gas whoosh"
+  },
+  {
+   "id": "S5-02",
+   "scene": "Scene 5",
+   "secs": 2.7,
+   "panels": [
+    {
+     "img": "frames/S5-02a.png",
+     "note": "Close, low: her face bent to the tawa, eyes closed, listening; blue flame behind, tawa rim in the corner (ref 2:00)"
+    }
+   ],
+   "dialogue": [],
+   "sound": "Gas hiss, soft sizzle, tick"
+  },
+  {
+   "id": "S5-03",
+   "scene": "Scene 5",
+   "secs": 4.03,
+   "panels": [
+    {
+     "img": "frames/S5-03a.png",
+     "note": "Tawa on the flame, clock beside: one aloo paratha, pale side up (ref 2:02)"
+    },
+    {
+     "img": "frames/S5-03b.png",
+     "note": "Her chimta lifts and turns it over"
+    },
+    {
+     "img": "frames/S5-03c.png",
+     "note": "It lands golden with brown spots, not burnt"
+    }
+   ],
+   "dialogue": [],
+   "sound": "Sizzle, flip slap"
+  },
+  {
+   "id": "S6-01",
+   "scene": "Scene 6",
+   "secs": 12.07,
+   "panels": [
+    {
+     "img": "frames/S6-01a.png",
+     "note": "Close over the bully's shoulder, gold sun: he eats the golden parathas by hand, dry eyes, chewing (ref 2:06.5)"
+    },
+    {
+     "img": "frames/S6-01b.png",
+     "note": "Same, speaking, rims red, eyes filling (ref 2:10)"
+    },
+    {
+     "img": "frames/S6-01c.png",
+     "note": "Same, eyes squeezed shut, first tear (ref 2:13)"
+    },
+    {
+     "img": "frames/S6-01d.png",
+     "note": "Same, tears running down while he speaks and lifts the next bite (ref 2:17.5)"
+    }
+   ],
+   "dialogue": [
+    "BOY: Ab jala hua nahi lagta...",
+    "BOY: Thank you, Mummy.",
+    "BOY: Aapko dikhta bhi nahi, Mummy... (A: ...phir bhi aap itni koshish karti ho.)"
+   ],
+   "sound": "Sunny class, far kids, fan; music full"
+  },
+  {
+   "id": "S6-02",
+   "scene": "Scene 6",
+   "secs": 5.93,
+   "panels": [
+    {
+     "img": "frames/S6-02a.png",
+     "note": "Wide two-shot in gold: boy calm small smile, bully sulking, eyes away (ref 2:18.6)"
+    },
+    {
+     "img": "frames/S6-02b.png",
+     "note": "Dolly straight back to a deep wide of the room; card text fades in at 2:19.9, picture fades to black 2:23.3-2:24.5 (ref 2:22.5)"
+    }
+   ],
+   "dialogue": [],
+   "sound": "Music dips 2:18-2:20, returns with a soft hum"
+  },
+  {
+   "id": "S6-03",
+   "scene": "Scene 6",
+   "secs": 6.7,
+   "panels": [
+    {
+     "img": "frames/S6-03a.png",
+     "note": "Black end card, typeset (not drawn): Nazar chali gayi. Par tum tak ka raasta nahi bhooli. (proposal; English kept as option) (ref 2:24.5-2:31.2)"
+    }
+   ],
+   "dialogue": [],
+   "sound": "Music fades out by 2:31"
   }
  ]
 }

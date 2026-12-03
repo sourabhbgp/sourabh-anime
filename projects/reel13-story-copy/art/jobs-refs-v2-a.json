@@ -1,0 +1,162 @@
+{
+ "board": "projects/reel13-story-copy/board",
+ "jobs": [
+  {
+   "id": "S0-boy",
+   "prompt": "Model sheet on a 16:9 canvas, same layout as the first attached sheet: (1) front full body, (2) three-quarter full body, (3) back full body, (4) large head-and-shoulders close-up, quiet gentle face. The character: THE SAME BOY as the first two attached images (the lead), but at about 11 years old: the same face made younger, between the grown lead (image 1 and 2) and his 4-year-old self (image 3). Keep his identity exactly: his RIGHT eye GOLD (on the LEFT of the picture when he faces us), his LEFT eye BROWN, both clearly visible; warm brown skin; jet black messy spiky anime hair with one strand of fringe between the eyes, never across the gold eye. Age 11: child proportions (about 6 heads tall), slimmer, softer rounder cheeks, smaller jaw, thin neck and arms, no adult shoulders. Outfit: an ordinary Indian government school uniform: white half-sleeve shirt a little too big for him, navy blue shorts to the knee, thin black belt, white socks, black school shoes; an old faded navy school backpack in the front and back views. No badge, no logo. Exactly the same anime style as the attached references (same line weight, same flat cel colour and soft shading, same face drawing). No text, no labels, no logos, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/art/style/S0-lead.png",
+    "brand/characters/lead/master-face.png",
+    "brand/characters/chhota-sourabh/master.png"
+   ],
+   "aspect": "16:9",
+   "out": "projects/reel13-story-copy/board/frames/S0-boy.png",
+   "note": "The lead at about 11, school uniform (gold right eye)"
+  },
+  {
+   "id": "S0-maa",
+   "prompt": "Model sheet on a 16:9 canvas, same layout as the attached sheet: (1) front full body, (2) three-quarter full body, (3) back full body, (4) large face close-up with a gentle smile, looking a little past the viewer, (5) a small inset of her right inner wrist. The character: EXACTLY the same mother as the attached images (same face, same hair, same saree and blouse, same bindi and sindoor), a few years younger (about 38, still a clear adult). Her hair in her usual long plait. One change: her EYES have a soft milky grey-white cloud over both irises (cataract-like), the brown iris still faintly visible under the cloud, gentle and sad, NOT horror white, NOT glowing; her gaze rests a little off target. Add two thin glass bangles on each wrist, and one old healed brown burn mark (a small irregular patch) on the inside of her RIGHT wrist, shown in the inset. Exactly the same anime style as the attached references (same line weight, same flat cel colour and soft shading, same face drawing). No text, no labels, no logos, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/art/style/S0-mother.png",
+    "projects/reel13-story-copy/art/style/S0-mother-evening.png"
+   ],
+   "aspect": "16:9",
+   "out": "projects/reel13-story-copy/board/frames/S0-maa.png",
+   "note": "Maa = the Thoda Waqt mother, cloudy eyes, burn mark on right wrist"
+  },
+  {
+   "id": "S0-bully",
+   "prompt": "Model sheet on a 16:9 canvas: (1) front full body, (2) three-quarter full body, (3) back full body, (4) head close-up with a wide teasing grin, (5) head close-up with a blank deflated 'nothing to say' face, eyes sliding away. A NEW character, drawn in the same anime style as the attached sheet (style only, do not copy these faces): an Indian schoolboy, 12, clearly bigger and heavier than other kids, round strong face, wheatish skin, black hair gelled up in short spikes at the front, small confident eyes, thick eyebrows. Crisp new school uniform: white half-sleeve shirt, navy shorts, black digital watch on his left wrist, new white sports shoes. No logo. Exactly the same anime style as the attached references (same line weight, same flat cel colour and soft shading, same face drawing). No text, no labels, no logos, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/art/style/S0-friends.png"
+   ],
+   "aspect": "16:9",
+   "out": "projects/reel13-story-copy/board/frames/S0-bully.png",
+   "note": "The bully, 12"
+  },
+  {
+   "id": "S0-kid2",
+   "prompt": "Model sheet on a 16:9 canvas: (1) front full body, (2) three-quarter full body, (3) back full body, (4) head close-up shouting, mouth wide open, (5) half body pointing with his right arm straight out, laughing. A NEW character, in the same anime style as the attached sheet (style only, do not copy these faces): an Indian schoolboy, 11, round and chubby, full cheeks, dark brown skin, short messy curly black hair, round black-rimmed glasses, a gap in his front teeth, loud and cheeky. Untidy school uniform: white half-sleeve shirt half untucked, navy shorts, socks slipping down, scuffed black shoes. No logo. Exactly the same anime style as the attached references (same line weight, same flat cel colour and soft shading, same face drawing). No text, no labels, no logos, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/art/style/S0-friends.png"
+   ],
+   "aspect": "16:9",
+   "out": "projects/reel13-story-copy/board/frames/S0-kid2.png",
+   "note": "KID2, 11"
+  },
+  {
+   "id": "S0-class",
+   "prompt": "Group character sheet on a 16:9 canvas in the same anime style as the attached sheet (style only, new faces): eight Indian classmates, about 11, standing in a loose row, full body, all clearly different: girl with two plaits looped with red ribbons; girl with a short bob and a hairband; tall girl with one long plait and glasses; small girl with two pigtails and white ribbons; thin tall boy with a crew cut; small boy with big ears and a cowlick; boy with wavy hair and a smirk; boy with a navy patka. Boys: white half-sleeve shirts, navy shorts. Girls: navy pinafore dresses over white shirts. White socks, black shoes. Varied skin shades. No logo. Exactly the same anime style as the attached references (same line weight, same flat cel colour and soft shading, same face drawing). No text, no labels, no logos, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/art/style/S0-friends.png"
+   ],
+   "aspect": "16:9",
+   "out": "projects/reel13-story-copy/board/frames/S0-class.png",
+   "note": "Classmates, 8"
+  },
+  {
+   "id": "S0-tiffins",
+   "prompt": "Prop sheet on a 16:9 canvas, grid of 9 cells on a plain light grey background, drawn in the same anime style as the attached kitchen (flat cel, soft shading, not photo-real), slightly from above: an old rectangular stainless steel tiffin dabba with rounded corners, two side clips, a dent near one lid corner, and a red-and-white checked gamchha. (1) tied in the gamchha, knot on top; (2) shut, on the untied open gamchha; (3) open, day 1: two folded parathas burnt black and cracked, pale strips at the folds, yellow aloo sabzi in a corner; (4) open, day 2: two parathas black all through, one whole and the other broken into exactly TWO pieces like a tile, burnt dark aloo, black flakes inside the lid; (5) the same as 4 with one small bite torn from the whole paratha; (6) open, day 3: two golden folded parathas with brown spots, a blob of white butter, yellow aloo; (7) open and empty, clean steel, a few crumbs; (8) a colourful three-tier plastic clip lunch box, red, yellow, blue, no brand; (9) the lid alone showing the dent. No text, no numbers.",
+   "refs": [
+    "projects/reel13-story-copy/art/style/S0-kitchen.png"
+   ],
+   "aspect": "16:9",
+   "out": "projects/reel13-story-copy/board/frames/S0-tiffins.png",
+   "note": "Tiffin in every state, gamchha, bully's box"
+  },
+  {
+   "id": "S0-kitchen-tools",
+   "prompt": "Prop sheet on a 16:9 canvas, grid of 6 cells on a plain light grey background, in the same anime style as the attached kitchen and the SAME stove as in it: (1) the two-burner steel gas stove, black knobs bare; (2) close-up of one black knob with a thin RED rubber band wound twice around it, the twist making a small bump; (3) a black iron tawa and steel chimta tongs; (4) an old wind-up twin-bell alarm clock, plain dots instead of numbers, key at the back; (5) a steel plate piled with six burnt black parathas; (6) a big roaring blue flame wrapping a tawa beside a small steady blue flame under a tawa (blue only, never yellow). No text, no numbers.",
+   "refs": [
+    "projects/reel13-story-copy/art/style/S0-kitchen.png"
+   ],
+   "aspect": "16:9",
+   "out": "projects/reel13-story-copy/board/frames/S0-kitchen-tools.png",
+   "note": "Kitchen props"
+  },
+  {
+   "id": "S0-class-desk",
+   "prompt": "An ordinary Indian government school classroom in the monsoon, class 6. Camera at the blackboard side, a little above a seated child's eye level, looking slightly down at ONE old two-seat wooden bench-and-desk in the middle of the frame (scratches, an ink stain). Window wall on the LEFT: tall windows with vertical iron bars, grey rain outside, cold grey-green daylight. More rows of empty two-seat benches behind toward the back wall; cream wall with a green lower dado, a ceiling fan, one tube light on. Background art in EXACTLY the same anime background style as the attached images (same rendering, same light, same level of detail). Empty of people. Vertical 9:16. No text, no readable signs, no logos, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/art/style/S0-kitchen.png",
+    "projects/reel13-story-copy/art/style/S0-gate.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S0-class-desk.png",
+   "note": "Classroom desk frame, rain"
+  },
+  {
+   "id": "S0-class-corner",
+   "prompt": "The same classroom seen from very high in the FRONT RIGHT corner near the ceiling, an extreme wide looking down: five rows of two-seat wooden benches in two columns with an aisle, the barred windows along the LEFT wall with grey rain outside, the front bench by the window. Cream walls, green dado, ceiling fans (one blade soft and close at the top edge), tube lights, a few bags on benches, lots of empty wall. Cold rain light. Background art in EXACTLY the same anime background style as the attached images (same rendering, same light, same level of detail). Empty of people. Vertical 9:16. No text, no readable signs, no logos, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/art/style/S0-kitchen.png",
+    "projects/reel13-story-copy/art/style/S0-gate.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S0-class-corner.png",
+   "note": "Classroom high corner wide, rain"
+  },
+  {
+   "id": "S0-class-top",
+   "prompt": "Straight-down overhead view of the top of one old two-seat wooden school desk, scratched brown wood, carved grooves (no letters), an ink stain, a pencil groove. Bright morning sun across it in stripes through window bars from the left, warm gold bands, dust in the air. Fills the frame. Background art in EXACTLY the same anime background style as the attached images (same rendering, same light, same level of detail). Empty of people. Vertical 9:16. No text, no readable signs, no logos, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/art/style/S0-kitchen.png",
+    "projects/reel13-story-copy/art/style/S0-gate.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S0-class-top.png",
+   "note": "Bench top from above, sun"
+  },
+  {
+   "id": "S0-class-window",
+   "prompt": "From OUTSIDE the school building looking in through one classroom window at eye level: at the top a concrete chajja with monsoon rain pouring off its edge, vertical iron bars painted green and chipped, wet; inside, the empty two-seat bench by the window, the frame cutting at desk height; dim cold interior. Rain streaks across the frame. Background art in EXACTLY the same anime background style as the attached images (same rendering, same light, same level of detail). Empty of people. Vertical 9:16. No text, no readable signs, no logos, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/art/style/S0-kitchen.png",
+    "projects/reel13-story-copy/art/style/S0-gate.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S0-class-window.png",
+   "note": "From outside the window, rain"
+  },
+  {
+   "id": "S0-kitchen-wide",
+   "prompt": "Redraw EXACTLY this kitchen (the attached image): the same room, camera, counter, stove, shelf, window, fridge, pendant bulb and every object in place, same style. Change only the time and light: a rainy monsoon evening, the window blue with rain streaks on it and the grill, the pendant bulb on, a warm amber pool over the counter, the rest of the room cool blue. Remove the chair in the foreground and the food on the stove; the stove off. Empty of people. No text.",
+   "refs": [
+    "projects/reel13-story-copy/art/style/S0-kitchen.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S0-kitchen-wide.png",
+   "note": "Kitchen wide (Thoda Waqt kitchen), rainy evening"
+  },
+  {
+   "id": "S0-kitchen-counter",
+   "prompt": "The SAME kitchen as the attached image (same counter, tiles, shelf, window, stove, pendant bulb), seen from the end of the counter at counter height, three-quarter angle: near, the black stone counter top running away with an empty space where a tiffin will go; behind it, the window with grey morning rain, the bulb above warm, the shelf with steel dabbas, the stove at the edge. Warm bulb light against a grey cool window. Rainy morning. Background art in EXACTLY the same anime background style as the attached images (same rendering, same light, same level of detail). Empty of people. Vertical 9:16. No text, no readable signs, no logos, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/art/style/S0-kitchen.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S0-kitchen-counter.png",
+   "note": "Kitchen counter end, rainy morning"
+  },
+  {
+   "id": "S0-kitchen-stove",
+   "prompt": "The SAME kitchen as the attached image, close on the stove and the shelf above it at stove height: the same two-burner steel stove, a black iron tawa on one burner over a SMALL steady blue flame, the black knobs in front; the shelf with steel dabbas, a matchbox and an old twin-bell alarm clock. Before dawn: no lamp on, the room dark; only cold blue light from the window on the left and the small blue flame glowing under the tawa. Background art in EXACTLY the same anime background style as the attached images (same rendering, same light, same level of detail). Empty of people. Vertical 9:16. No text, no readable signs, no logos, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/art/style/S0-kitchen.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S0-kitchen-stove.png",
+   "note": "Stove and shelf, before dawn, no lamp"
+  },
+  {
+   "id": "S0-kitchen-sun",
+   "prompt": "Redraw EXACTLY this kitchen (the attached image): same camera, room and every object in place, same style. Change only the light: a clear afternoon after rain, the bulb OFF, warm golden sunlight through the window throwing the grill-bar shadows across the counter and floor, dust in the beam, a clear sky and wet green leaves outside. Remove the chair in the foreground and the food on the stove. Empty of people. No text.",
+   "refs": [
+    "projects/reel13-story-copy/art/style/S0-kitchen.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S0-kitchen-sun.png",
+   "note": "Kitchen wide, sunlit afternoon"
+  }
+ ]
+}

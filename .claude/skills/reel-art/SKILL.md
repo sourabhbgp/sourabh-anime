@@ -17,6 +17,11 @@ Same ChatGPT image model; each image lands straight at its `out` path. Run `--he
 
 - Runs exactly as many calls as there are jobs (1 job = 1 call), at most `--max-parallel` at once (default 6; 12
   worked but used 3.9 GB RAM on the 16 GB Mac). Only jobs whose prompts are final go in a batch. ~50 s per image.
+- **Shared limits (2026-12-02):** all runs on the Mac together keep at most 6 calls in flight and 90 starts per rolling
+  hour (state in `~/.codex/codex_image_shared/`; runs wait and say so). Past that OpenAI answers 429 and Codex used to
+  hide it in silent ~505 s retries (calls took 5 to 25 min). Now the first 429 kills the call, prints
+  `THROTTLED: retry after N s`, and every run pauses until then. Never copy the script to change its timeout: use
+  `--timeout` (waiting does not count). `--dry-run` shows slots busy, starts this hour and any throttle.
 - References are file paths (`refs`), so anchors and approved frames go in without uploads. One chat per scene becomes:
   pass the scene's approved anchors and previous frame as refs (parallel). For a small fix to one image, continue its
   chat with `resume` (session id from `codex-images.jsonl`) and `edit_last: 1`; jobs in one chat run one after another.
@@ -25,6 +30,9 @@ Same ChatGPT image model; each image lands straight at its `out` path. Run `--he
 - Every call spends the weekly Codex limit; the log records `used_percent` after each call. Check it before big batches.
 - **Budget floor (Sourabh 2026-11-09):** generate every frame, in-between and redraw that quality needs until
   `used_percent` reaches 98; only then ration and ask. Brief art agents "quality first, no retry cap, floor 98".
+- **Budget the hour, not the concurrency** (reel 13, `projects/reel13-story-copy/DEBUG-IMAGES.md`): 136 images in one
+  hour from several agents tripped the 429; concurrency itself never slowed a call. Plan batches against the 90 per
+  hour shared budget; never kill and resend a slow call (it keeps the account throttled).
 - Chrome + ChatGPT (below) is the fallback only: when Codex is down, the limit is reached, or a chat must be shared.
 
 ## Step 0: characters and places, approved before any scene frame
@@ -186,6 +194,18 @@ Write one line per panel in ART-MAP: who holds what, how, pass/fail.
 - **Emotional beats are full panels, never face patches** (reel six: patches ghosted, wiped mouths, doubled mouth
   corners). Mouth sheets come from ChatGPT off the face crop, with a true closed-lips state (open mouths freeze as grins
   in pauses); check the mouth strips myself before render.
+
+## Second failure: redraw from the reference (reel 13, 2026-12-02)
+
+- A frame he rejects twice is not patched a third time: redraw it fresh, with the reference frame (or one approved
+  key frame) first and the approved shot of the same room second. Maa's cheek touch failed three patch rounds on the
+  old plate and passed first time as a fresh redraw (`projects/reel13-story-copy/TOUCH-REDO-BRIEF.md`).
+- **Outpaint fails on scale:** extending a close into a wide shrank the boy's body next to a huge bully. A wider
+  frame is drawn as its own image (scale and layout copied from an approved two-shot), approved as a still, then the
+  camera move is built from the close into it (`projects/reel13-story-copy/ENDWIDE2-BRIEF.md`).
+- **Check the plate's head before drawing on it:** every drawing inherits the plate (S2-05: hair piled off the skull,
+  a brow drawn over the fringe). Fix the plate once and paste the new head over all drawings with one fixed matte
+  (`projects/reel13-story-copy/qa/HEADALIGN.md`).
 
 ## Accounts and limits
 

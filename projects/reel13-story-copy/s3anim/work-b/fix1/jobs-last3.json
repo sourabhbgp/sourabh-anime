@@ -1,0 +1,31 @@
+{
+ "jobs": [
+  {
+   "id": "a-aa2",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his mouth is OPEN as saying 'aa' while sad: the lower lip dropped clearly lower so the dark opening is taller than a thin slit (a small child's mouth, rounded, dark inside, about one and a half times taller than a narrow slit), the corners turned slightly down. No teeth, no tongue. His eyes, eyelids, tears and eyebrows do not change. His hair, nose and face outline do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-b/in/c04a-wet.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-b/fix1/a-aa2.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "fs-mid",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his mouth is half way between pressed flat and this smile: lips pressed together, the corners only very slightly up (half of what they are now). His eyes, eyelids, tears and eyebrows do not change. His hair, nose and face outline do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-b/fix1/fs-closed.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-b/fix1/fs-mid.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "fs-slight",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his mouth is SLIGHTLY open while talking, inside this small smile: a small dark gap between the lips. The smile stays small and forced: both corners only a little up, never wider than now. No teeth, no tongue. His eyes, eyelids, tears and eyebrows do not change. His hair, nose and face outline do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-b/fix1/fs-closed.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-b/fix1/fs-slight.png",
+   "aspect": "1:1"
+  }
+ ]
+}

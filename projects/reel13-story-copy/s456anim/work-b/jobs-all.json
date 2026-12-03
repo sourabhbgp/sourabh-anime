@@ -1,0 +1,232 @@
+{
+ "jobs": [
+  {
+   "id": "42clean",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S4-02b.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-b/out42/clean.png",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Do not crop, zoom, shift, recolour or restyle anything. No text. Change ONLY this: REMOVE the loose tin lid at the top and the boy's hand and torn grey sleeve holding it (top left). Where they were, continue what is under them: the old dark wooden desk with its worn texture and the same diagonal bars of warm window light and shadow, and the red checked cloth's top edge as it continues. The open tin box with the folded paratha and the potato sabzi, the whole red checked cloth below and the desk at the bottom stay EXACTLY as they are. No lid, no hands, no arms anywhere."
+  },
+  {
+   "id": "44a-chew1",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: he is CHEWING with his mouth closed: lips together, the mouth line a little shorter and pushed forward, the jaw and the cheek near the mouth slightly fuller as if food is inside. No smile. Eyes and eyebrows do not change. His eyes stay dry: no tears, no wet shine. No red anywhere on the face: no blush, no red cheeks, no red under the eyes. His LEFT-of-picture eye stays golden yellow, the other eye brown. His hair, nose, ears, face outline, shirt and hand do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-b/in/f44a.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-b/out44/a-chew1.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "44a-chew2",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: he is CHEWING with his mouth closed: the jaw a little LOWER than normal (the chin slightly longer), lips still together and soft, a small soft fold under the lower lip. No smile. Eyes and eyebrows do not change. His eyes stay dry: no tears, no wet shine. No red anywhere on the face: no blush, no red cheeks, no red under the eyes. His LEFT-of-picture eye stays golden yellow, the other eye brown. His hair, nose, ears, face outline, shirt and hand do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-b/in/f44a.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-b/out44/a-chew2.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "44a-press",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: he swallows: his lips are pressed together, the mouth line a little shorter and flatter, the chin pushed up slightly. No smile. Eyes and eyebrows do not change. His eyes stay dry: no tears, no wet shine. No red anywhere on the face: no blush, no red cheeks, no red under the eyes. His LEFT-of-picture eye stays golden yellow, the other eye brown. His hair, nose, ears, face outline, shirt and hand do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-b/in/f44a.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-b/out44/a-press.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "44a-half",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his eyes are HALF closed in a blink (upper eyelids down past the middle of the irises, still looking down). Eyebrows and mouth do not change. His eyes stay dry: no tears, no wet shine. No red anywhere on the face: no blush, no red cheeks, no red under the eyes. His LEFT-of-picture eye stays golden yellow, the other eye brown. His hair, nose, ears, face outline, shirt and hand do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-b/in/f44a.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-b/out44/a-half.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "44a-closed",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his eyes are CLOSED in a blink (soft curved closed lids with lashes, looking down). Eyebrows and mouth do not change. No tears, no red. His hair, nose, ears, face outline, shirt and hand do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-b/in/f44a.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-b/out44/a-closed.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "44b-half",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his eyes are HALF closed in a blink (upper eyelids down past the middle of the irises, still looking down). Eyebrows and mouth do not change. His eyes stay dry: no tears, no wet shine. No red anywhere on the face: no blush, no red cheeks, no red under the eyes. His LEFT-of-picture eye stays golden yellow, the other eye brown. His hair, nose, ears, face outline, shirt and hand do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-b/in/f44b.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-b/out44/b-half.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "44b-closed",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his eyes are CLOSED in a blink (soft curved closed lids with lashes, looking down). Eyebrows and mouth do not change. No tears, no red. His hair, nose, ears, face outline, shirt and hand do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-b/in/f44b.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-b/out44/b-closed.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "44b-slight",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his mouth is SLIGHTLY open while talking: a small dark gap between the lips. Calm and a little puzzled: small child mouth, the corners softly up as now, no teeth, no tongue. Eyes and eyebrows do not change. His eyes stay dry: no tears, no wet shine. No red anywhere on the face: no blush, no red cheeks, no red under the eyes. His LEFT-of-picture eye stays golden yellow, the other eye brown. His hair, nose, ears, face outline, shirt and hand do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-b/in/f44b.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-b/out44/b-slight.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "44b-aa",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his mouth is OPEN as saying 'aa': the lower lip dropped, dark inside, small and child-sized (not wide). Calm and a little puzzled: small child mouth, the corners softly up as now, no teeth, no tongue. Eyes and eyebrows do not change. His eyes stay dry: no tears, no wet shine. No red anywhere on the face: no blush, no red cheeks, no red under the eyes. His LEFT-of-picture eye stays golden yellow, the other eye brown. His hair, nose, ears, face outline, shirt and hand do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-b/in/f44b.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-b/out44/b-aa.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "44b-ee",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his mouth is NARROW as saying 'ee': a thin wide dark gap, the jaw almost closed. Calm and a little puzzled: small child mouth, the corners softly up as now, no teeth, no tongue. Eyes and eyebrows do not change. His eyes stay dry: no tears, no wet shine. No red anywhere on the face: no blush, no red cheeks, no red under the eyes. His LEFT-of-picture eye stays golden yellow, the other eye brown. His hair, nose, ears, face outline, shirt and hand do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-b/in/f44b.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-b/out44/b-ee.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "44b-smile2",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his closed small smile grows a touch: both mouth corners a little higher and the lips a little wider, still closed, still small and soft (a quiet happy surprise, not a grin). Eyes and eyebrows do not change. His eyes stay dry: no tears, no wet shine. No red anywhere on the face: no blush, no red cheeks, no red under the eyes. His LEFT-of-picture eye stays golden yellow, the other eye brown. His hair, nose, ears, face outline, shirt and hand do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-b/in/f44b.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-b/out44/b-smile2.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "44h1",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his hand has moved UP a little and toward his mouth: the piece of paratha is now half way between where it is and his lips (about 25 pixels higher and 20 pixels to the right in this crop); his mouth stays closed. His RIGHT hand (at the left of the picture): a child's hand, five fingers, the same fingers and the same pinch as now (thumb and fingertips holding the piece of paratha with potato), the same short sleeve and forearm. His head, hair, eyes, eyebrows, nose and face outline do not move at all. His eyes stay dry: no tears, no wet shine. No red anywhere on the face: no blush, no red cheeks, no red under the eyes. His LEFT-of-picture eye stays golden yellow, the other eye brown.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-b/in/h44a.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-b/out44/h1.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "44h2",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his hand has moved up so the piece of paratha just TOUCHES his lips (its corner at the middle of his mouth); his lips are still closed. His RIGHT hand (at the left of the picture): a child's hand, five fingers, the same fingers and the same pinch as now (thumb and fingertips holding the piece of paratha with potato), the same short sleeve and forearm. His head, hair, eyes, eyebrows, nose and face outline do not move at all. His eyes stay dry: no tears, no wet shine. No red anywhere on the face: no blush, no red cheeks, no red under the eyes. His LEFT-of-picture eye stays golden yellow, the other eye brown.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-b/in/h44a.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-b/out44/h2.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "44h3",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his hand has moved up so the piece of paratha is AT his mouth and his lips are OPEN around its corner (taking a bite: a small dark opening, the corner of the piece going between his lips, no teeth showing). His RIGHT hand (at the left of the picture): a child's hand, five fingers, the same fingers and the same pinch as now (thumb and fingertips holding the piece of paratha with potato), the same short sleeve and forearm. His head, hair, eyes, eyebrows, nose and face outline do not move at all. His eyes stay dry: no tears, no wet shine. No red anywhere on the face: no blush, no red cheeks, no red under the eyes. His LEFT-of-picture eye stays golden yellow, the other eye brown.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-b/in/h44a.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-b/out44/h3.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "44h4",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his hand has moved up so the piece of paratha is AT his mouth and his lips are CLOSED on its corner (biting: the corner of the piece hidden between his closed lips). His RIGHT hand (at the left of the picture): a child's hand, five fingers, the same fingers and the same pinch as now (thumb and fingertips holding the piece of paratha with potato), the same short sleeve and forearm. His head, hair, eyes, eyebrows, nose and face outline do not move at all. His eyes stay dry: no tears, no wet shine. No red anywhere on the face: no blush, no red cheeks, no red under the eyes. His LEFT-of-picture eye stays golden yellow, the other eye brown.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-b/in/h44a.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-b/out44/h4.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "44h5",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: he has just taken a bite: his hand is slightly lower than the piece at his lips, a little up and right of where it is now, and the piece of paratha is SMALLER, one corner bitten off (a small curved bite edge). His lips are closed, chewing. His RIGHT hand (at the left of the picture): a child's hand, five fingers, the same fingers and the same pinch as now (thumb and fingertips holding the piece of paratha with potato), the same short sleeve and forearm. His head, hair, eyes, eyebrows, nose and face outline do not move at all. His eyes stay dry: no tears, no wet shine. No red anywhere on the face: no blush, no red cheeks, no red under the eyes. His LEFT-of-picture eye stays golden yellow, the other eye brown.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-b/in/h44a.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-b/out44/h5.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "44h6",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: the piece of paratha in his fingers is SMALLER, one corner bitten off (a small curved bite edge where the top right corner was); his hand stays exactly where it is now. His lips are closed. His RIGHT hand (at the left of the picture): a child's hand, five fingers, the same fingers and the same pinch as now (thumb and fingertips holding the piece of paratha with potato), the same short sleeve and forearm. His head, hair, eyes, eyebrows, nose and face outline do not move at all. His eyes stay dry: no tears, no wet shine. No red anywhere on the face: no blush, no red cheeks, no red under the eyes. His LEFT-of-picture eye stays golden yellow, the other eye brown.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-b/in/h44a.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-b/out44/h6.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "62boy-half",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his eyes are HALF closed in a blink (upper eyelids down to the middle of the irises). His eyes stay WET as now (the shine and the thin tear lines on his cheeks stay), but no red anywhere: no red rims, no blush, no red under the eyes. The picture-left eye stays golden yellow, the other brown. His small smile does not change. His hair, nose, ears, face outline, shirt and hand do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-b/in/boy62.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-b/out62/boy-half.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "62boy-closed",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his eyes are CLOSED in a blink (soft curved closed lids with wet lashes). His eyes stay WET as now (the shine and the thin tear lines on his cheeks stay), but no red anywhere: no red rims, no blush, no red under the eyes. The picture-left eye stays golden yellow, the other brown. His small smile does not change. His hair, nose, ears, face outline, shirt and hand do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-b/in/boy62.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-b/out62/boy-closed.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "62bully-half",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his eyes are HALF closed in a slow sulky blink (upper eyelids lower, only a thin sliver of the irises showing). His sulky frown, his eyebrows and his pressed mouth do not change. His hair, ears, face outline and shirt do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-b/in/bully62.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-b/out62/bully-half.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "62bully-closed",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his eyes are CLOSED in a blink (thick curved closed lids with lashes). His sulky frown, his eyebrows and his pressed mouth do not change. His hair, ears, face outline and shirt do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-b/in/bully62.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-b/out62/bully-closed.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "42i1",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text. Change ONLY this: the lid is ONE THIRD of the way from its place in image 2 (resting a crack open on the box, both his hands on its two sides) to its place in image 1 (lifted off, held up at the top): it is lifted a little above the box and tilting up at its far (top) edge, still over the top of the box and hiding the back part of the food; BOTH his hands hold its two short sides (the picture-left hand on the left side, the picture-right hand on the right side), coming from the top corners as in image 2. Top view. The tin box with the folded paratha and the potato sabzi, the red checked cloth and the desk stay EXACTLY as in image 1 (nothing on them moves). The lid is the same lid (same size, shape, dents and rust) as in both images. Child hands, five fingers each, the same torn grey sleeves as image 2. Matte, nothing shiny.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S4-02b.png",
+    "projects/reel13-story-copy/board/frames/S4-02a.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-b/out42/i1.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "42i2",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text. Change ONLY this: the lid is TWO THIRDS of the way from its place in image 2 (resting on the box) to its place in image 1 (held up at the top): lifted up and moved toward the top of the picture, the whole box and food now visible below it, tilted a little; his picture-left hand holds its upper left corner as in image 1, his picture-right hand has let go and is moving away up to the top right corner (only the hand and sleeve at the top right edge). Top view. The tin box with the folded paratha and the potato sabzi, the red checked cloth and the desk stay EXACTLY as in image 1 (nothing on them moves). The lid is the same lid (same size, shape, dents and rust) as in both images. Child hands, five fingers each, the same torn grey sleeves as image 2. Matte, nothing shiny.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S4-02b.png",
+    "projects/reel13-story-copy/board/frames/S4-02a.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-b/out42/i2.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "42i0",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text. Change ONLY this: the lid is lifted slightly more open than in image 2: its near (bottom) edge still resting on the front of the box, its far (top) edge raised so the gap shows more of the paratha and sabzi; BOTH his hands on its two short sides exactly as in image 2. Top view. The tin box with the folded paratha and the potato sabzi, the red checked cloth and the desk stay EXACTLY as in image 1 (nothing on them moves). The lid is the same lid (same size, shape, dents and rust) as in both images. Child hands, five fingers each, the same torn grey sleeves as image 2. Matte, nothing shiny.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S4-02b.png",
+    "projects/reel13-story-copy/board/frames/S4-02a.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-b/out42/i0.png",
+   "aspect": "9:16"
+  }
+ ]
+}

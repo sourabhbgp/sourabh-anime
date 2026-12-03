@@ -1,16 +1,18 @@
 #!/usr/bin/env python3
 """Reel 13 Scene 1, step 2 build: approved plates on the approved audio (media/s1/S1-mix.wav), camera moves,
-soft dissolves, the agents' drawn motion (shots/<id>/seq.json) swapped in per frame, and a rain overlay on the
-windows. Shots without a seq.json fall back to their plates (a/b crossfaded).
+soft dissolves, the agents' drawn motion (shots/<id>/seq.json) swapped in per frame, and the motion design
+overlays from ../motionfx.py (rain, drops, fans, window light, dust, micro drift; FX table below). Shots without a seq.json fall back to their plates (a/b crossfaded).
 Usage: python3 projects/reel13-story-copy/s1anim/build.py [name]   (writes s1anim/out/<name>.mp4)"""
 import json
-import random
 import subprocess
 import sys
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+import motionfx as mfx  # noqa: E402  (motion design overlays, shared with Scene 3)
 
 HERE = Path(__file__).parent
 PRJ = HERE.parent
@@ -38,12 +40,24 @@ PLATES = {
     "01": [("S1-01a", 0.0, 0), ("S1-01b", 0.95, 0.5)],
     "05": [("S1-05a", 15.47, 0), ("S1-05b", 17.6, 0.4)],
 }
-# rain on the window glass: boxes as fractions of the frame (x0, y0, x1, y1)
-RAIN = {
-    "02": [(0.0, 0.02, 0.30, 0.48)],
-    "03": [(0.0, 0.0, 0.52, 0.40)],
-    "05": [(0.0, 0.02, 0.20, 0.50), (0.25, 0.20, 0.33, 0.42)],
-    "07": [(0.0, 0.15, 0.18, 0.50), (0.25, 0.25, 0.38, 0.50)],
+# motion design overlays per shot (motionfx.py, plate space, fractions of the frame). Glass boxes = Scene 1 v4's rain
+# boxes (the mask keeps only bright glass inside them); fans turn; cloud light drifts from the windows; dust in the
+# window light; micro drift on the emotional closes (03 his lines, 06 the fingers on the burnt food).
+FX = {
+    "01": mfx.Shot(seed=11, light=0.07, light_side="topleft", glass_light=0),
+    "02": mfx.Shot(seed=12, glass=[(0.0, 0.02, 0.30, 0.48)], fans=[mfx.Fan((0.66, 0.105), 0.28, phase=0.4)],
+                   motes=[(0.08, 0.14, 0.50, 0.42)], n_motes=14),
+    "03": mfx.Shot(seed=13, glass=[(0.0, 0.0, 0.52, 0.40)], drop_size=1.5, motes=[(0.0, 0.05, 0.55, 0.42)],
+                   n_motes=16, drift=3.0),
+    "04": mfx.Shot(seed=14, glass=[(0.0, 0.0, 0.20, 0.30)], fans=[mfx.Fan((0.645, 0.10), 0.25, phase=1.1)]),
+    "05": mfx.Shot(seed=15, glass=[(0.0, 0.02, 0.20, 0.50), (0.25, 0.20, 0.33, 0.42)],
+                   fans=[mfx.Fan((0.667, 0.10), 0.27, phase=2.0, root=0.3, cut_hub=True,   # fix 1: offset brackets, ellipse below the disc
+                                 cut=[[(958 / 1440, 287 / 2559), (985 / 1440, 294 / 2559), (1010 / 1440, 296 / 2559),
+                                       (1035 / 1440, 293 / 2559), (1056 / 1440, 283 / 2559), (1064 / 1440, 314 / 2559),
+                                       (952 / 1440, 314 / 2559)]])], motes=[(0.05, 0.14, 0.45, 0.40)], n_motes=12),
+    "06": mfx.Shot(seed=16, light=0.07, light_side="topleft", glass_light=0, drift=2.5),
+    "07": mfx.Shot(seed=17, glass=[(0.0, 0.15, 0.18, 0.50), (0.25, 0.25, 0.38, 0.50)],
+                   fans=[mfx.Fan((0.66, 0.095), 0.24, phase=0.7)], motes=[(0.05, 0.18, 0.42, 0.45)], n_motes=10),
 }
 
 
@@ -115,52 +129,21 @@ def base(s, t):
     return im
 
 
-# rain: streak layers pre-drawn once at 1440 width, scrolled down over time
-RNG = random.Random(13)
-RAIN_TILE = None
-
-
-def rain_tile(w, h):
-    tile = Image.new("L", (w, h), 0)
-    d = ImageDraw.Draw(tile)
-    for _ in range(int(w * h / 2600)):
-        x, y = RNG.uniform(0, w), RNG.uniform(0, h)
-        ln = RNG.uniform(18, 46)
-        d.line([(x, y), (x - ln * 0.12, y + ln)], fill=RNG.randint(60, 150), width=1)
-    return tile.filter(ImageFilter.GaussianBlur(0.6))
-
-
-GLASS = {}
-
-
-def rain(sid, im, t):
-    global RAIN_TILE
-    if sid not in RAIN:
-        return im
-    w, h = im.size
-    if RAIN_TILE is None or RAIN_TILE.size != (w, h):
-        RAIN_TILE = rain_tile(w, h)
-    key = (sid, id(im))
-    if key not in GLASS:
-        if len(GLASS) > 40:
-            GLASS.clear()
-        lum = np.asarray(im.convert("L"), dtype=np.float32)
-        box = np.zeros_like(lum)
-        for x0, y0, x1, y1 in RAIN[sid]:
-            box[int(y0 * h):int(y1 * h), int(x0 * w):int(x1 * w)] = 1
-        glass = np.clip((lum - 95) / 60, 0, 1) * box          # bright glass and sky only, not bars or wall
-        GLASS[key] = Image.fromarray((glass * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(2))
-    off = int(t * 900) % h
-    streaks = Image.fromarray(np.roll(np.asarray(RAIN_TILE), off, axis=0))
-    alpha = Image.fromarray((np.asarray(streaks, dtype=np.float32) * np.asarray(GLASS[key], dtype=np.float32) / 255 * 0.55).astype(np.uint8))
-    return Image.composite(Image.new("RGB", im.size, (225, 232, 240)), im, alpha)
-
-
 def render(s, t):
+    """One frame of shot s at scene time t: drawing -> motion design overlays (plate space) -> camera."""
     z0, z1, fx, fy, _ = MOVE[s["id"]]
     a, b = s["start"] - 0.2, s["end"] + 0.2
     z = z0 + (z1 - z0) * ease((t - a) / (b - a))
-    return view(rain(s["id"], base(s, t), t), z, fx, fy)
+    fxs = FX.get(s["id"])
+    im = base(s, t)
+    if fxs is None:
+        return view(im, z, fx, fy)
+    im = fxs.apply(im, t - s["start"], rain_t=t)
+    if fxs.drift:                                   # handheld micro drift needs a little room: +1% zoom
+        z += 0.01
+        dx, dy = fxs.drift_at(t)
+        fx, fy = fx + dx / (W * z), fy + dy / (H * z)
+    return view(im, z, fx, fy)
 
 
 def main():

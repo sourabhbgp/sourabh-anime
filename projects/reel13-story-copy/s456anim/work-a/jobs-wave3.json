@@ -1,0 +1,13 @@
+{
+ "jobs": [
+  {
+   "id": "61-e-b-wet",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a boy's face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style; the hand and food at the bottom left stay. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: the tears welled along both lower eyelids are a little FULLER and more visible: a thicker clear water line resting on each lower lid with one small bright white highlight in it, the eyes glistening (a second small catch-light in each iris). No tear runs down the cheek yet. The eye shapes, irises (picture-left iris golden yellow, the other dark brown), eyelids and eyebrows do not change. Mouth does not change. No red or pink anywhere: no red eye rims, no blush, no red nose. Matte skin.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-a/in/f-b.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-a/out/e-b-wet.png",
+   "aspect": "1:1"
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reel 13 Poora: cover options</title>
+<style>
+@font-face{font-family:'Baloo2';font-weight:800;src:url(cover/fonts/baloo2-latin-800.woff2) format('woff2')}
+:root{
+  --room:#1d1511;      /* the kitchen at night */
+  --wall:#2a1f19;
+  --bulb:#f4c77a;      /* the one bulb */
+  --cream:#f6ead6;
+  --muted:#b9a690;
+  --check:#b02a26;     /* the tiffin cloth */
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--room);color:var(--cream);font:16px/1.5 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;padding:40px 32px 64px}
+h1{font-family:'Baloo2',sans-serif;font-weight:800;font-size:40px;line-height:1.1;color:var(--cream)}
+.sub{color:var(--muted);margin-top:8px;max-width:72ch}
+.covers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:32px}
+@media (max-width:1100px){.covers{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.covers{grid-template-columns:1fr}}
+.cover{background:var(--wall);border-radius:14px;padding:14px 14px 18px;position:relative}
+.cover.pick{outline:3px solid var(--bulb);outline-offset:0}
+.tag{position:absolute;top:-14px;left:18px;padding:3px 12px;border-radius:4px;font-weight:700;font-size:14px;color:#2a120f;background:var(--bulb)}
+.cover > a img{display:block;width:100%;aspect-ratio:9/16;border-radius:8px}
+.id{font-family:'Baloo2',sans-serif;font-weight:800;font-size:26px;margin-top:12px;line-height:1.15}
+.line{color:var(--bulb);font-weight:600}
+.why{color:var(--muted);font-size:14.5px;margin-top:6px}
+.crops{display:flex;gap:8px;margin-top:12px;align-items:flex-end}
+.crops figure{flex:1}
+.crops img{display:block;width:100%;border-radius:4px}
+.crops figcaption{font-size:12px;color:var(--muted);margin-top:3px}
+section.later{margin-top:48px;background:var(--wall);border-radius:14px;padding:20px 22px;max-width:760px}
+section.later h2{font-family:'Baloo2',sans-serif;font-weight:800;font-size:26px}
+section.later p{color:var(--muted);margin-top:6px}
+.notes{margin-top:36px;max-width:80ch;color:var(--muted);font-size:14.5px}
+.notes li{margin:4px 0 4px 18px}
+a:focus-visible{outline:3px solid var(--bulb);outline-offset:3px}
+</style>
+</head>
+<body>
+<h1>Poora: four cover options</h1>
+<p class="sub">1080x1920, built from approved frames (HD versions). No cover shows Maa's eyes. Each line is new (checked against every earlier cover). Under each cover: the 3:4 profile grid, the 4:5 feed and the old 1:1 crop. Every line sits inside all three and inside the 60 px side margins. Click a cover to open it full size.</p>
+
+<div class="covers">
+
+  <article class="cover pick">
+    <span class="tag">My pick</span>
+    <a href="cover/cover-A.png"><img src="cover/cover-A.png" alt="Cover A: half-burnt parathas in a dented steel tiffin, lid lifting"></a>
+    <div class="id">A <span class="line">"Roz tiffin jal kyun jaata hai?"</span></div>
+    <p class="why"><b>Why it's my pick:</b> the burnt tiffin reads at any size, even as a tiny grid tile, and it asks the one question only the ending answers. Frame S1-01b.</p>
+    <div class="crops">
+      <figure><img src="cover/cover-A-grid-3x4.png" alt=""><figcaption>3:4 grid</figcaption></figure>
+      <figure><img src="cover/cover-A-feed-4x5.png" alt=""><figcaption>4:5 feed</figcaption></figure>
+      <figure><img src="cover/cover-A-grid-1x1.png" alt=""><figcaption>1:1</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="cover">
+    <a href="cover/cover-B.png"><img src="cover/cover-B.png" alt="Cover B: a classmate points and shouts at the boy's burnt tiffin"></a>
+    <div class="id">B <span class="line">"Sab hanse, par woh khata raha"</span></div>
+    <p class="why">The public shaming with his loyalty in the line. The pointing kid is the loudest face on the cover, not our boy. Frame S2-03b.</p>
+    <div class="crops">
+      <figure><img src="cover/cover-B-grid-3x4.png" alt=""><figcaption>3:4 grid</figcaption></figure>
+      <figure><img src="cover/cover-B-feed-4x5.png" alt=""><figcaption>4:5 feed</figcaption></figure>
+      <figure><img src="cover/cover-B-grid-1x1.png" alt=""><figcaption>1:1</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="cover">
+    <a href="cover/cover-C.png"><img src="cover/cover-C.png" alt="Cover C: the boy at home, wet eyes, forced smile"></a>
+    <div class="id">C <span class="line">"Maa se kya chhupa raha hai?"</span></div>
+    <p class="why">The strongest face and a secret, without giving away hers. Weak spot: at grid size his tears vanish and he reads as a smiling boy. Frame S3-04b.</p>
+    <div class="crops">
+      <figure><img src="cover/cover-C-grid-3x4.png" alt=""><figcaption>3:4 grid</figcaption></figure>
+      <figure><img src="cover/cover-C-feed-4x5.png" alt=""><figcaption>4:5 feed</figcaption></figure>
+      <figure><img src="cover/cover-C-grid-1x1.png" alt=""><figcaption>1:1</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="cover">
+    <a href="cover/cover-D.png"><img src="cover/cover-D.png" alt="Cover D: Maa, seen from behind, hands him the tiffin in the red check cloth"></a>
+    <div class="id">D <span class="line">"Jala tha, par Maa ka tha"</span></div>
+    <p class="why">The bond, with Maa in frame for our audience but only from behind. It's warm but asks no question. Frame S3-05a (S3-02a was dropped: her milky eyes show even in the medium shot).</p>
+    <div class="crops">
+      <figure><img src="cover/cover-D-grid-3x4.png" alt=""><figcaption>3:4 grid</figcaption></figure>
+      <figure><img src="cover/cover-D-feed-4x5.png" alt=""><figcaption>4:5 feed</figcaption></figure>
+      <figure><img src="cover/cover-D-grid-1x1.png" alt=""><figcaption>1:1</figcaption></figure>
+    </div>
+  </article>
+
+</div>
+
+<section class="later">
+  <h2>Captions: later</h2>
+  <p>On hold (Sourabh, 2026-12-02): the score is chosen at the end, and the caption's last line is that music's credit. The captions get written once the music is final.</p>
+</section>
+
+<ul class="notes">
+  <li>Type: Baloo 2 ExtraBold, cream, with a dark drop shadow and a soft scrim behind it. The small red check bar is the tiffin cloth, our one mark.</li>
+  <li>Sources: <code>cover/cover-X.html</code> (editable). <code>python3 projects/reel13-story-copy/cover/build_covers.py</code> rebuilds every cover and crop.</li>
+  <li>No cover or line says or shows that Maa is losing her sight. Nothing from the perfect day-3 tiffin is used.</li>
+</ul>
+</body>
+</html>

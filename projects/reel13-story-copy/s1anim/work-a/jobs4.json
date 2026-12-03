@@ -1,0 +1,23 @@
+{
+ "jobs": [
+  {
+   "id": "06-s1",
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/s1anim/work-a/06/06-s1.png",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-06a.png",
+    "projects/reel13-story-copy/s1anim/work-a/06/t-s2.png"
+   ],
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Change ONLY this: the in-between of a scrape: image 2 shows the END of the move. Draw the MIDDLE: the boy's hand is halfway between image 1 and image 2 (about 25 px to the left of where it is in image 1), index and middle fingertips pressing into the top roti and dragging left; a small line of black charred crumbs is gathering in front of the fingertips, and only a short lighter scraped streak shows just behind them (to their right). Same hand, skin and size, thumb hidden, no extra fingers. The roti outline, the box, the aloo, the lid, the cloth and the desk do not change. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text."
+  },
+  {
+   "id": "06-s3",
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/s1anim/work-a/06/06-s3.png",
+   "refs": [
+    "projects/reel13-story-copy/s1anim/work-a/06/t-s2.png"
+   ],
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Change ONLY this: ONLY the boy's hand: it has lifted and moved back to the RIGHT, about 70 px to the right of where it is now and about 30 px lower, the fingertips hovering just above the burnt roti, a tiny gap and a soft shadow under them, ready to scrape again; same hand shape, skin and size, index and middle fingertips leading, thumb hidden, no extra fingers. The heap of black crumbs by the left wall, the lighter scraped strip, the roti, the box, the aloo, the lid, the cloth and the desk stay exactly as they are. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "jobs": [
+  {
+   "id": "w2-open",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: make his welled-up tears MUCH more visible (he is about to cry but holds it in): along BOTH lower eyelids a thick, bright, clear band of pooled water that catches the light (a glossy light blue-white water line the full length of each lower lid, clearly brighter than the eye white), a second big round white catch light on the pooled water in each eye, the bottom of each iris slightly blurred under the water, the lower lashes clumped and wet. The tears stay on the lids: nothing falls, no streaks on the cheeks. NO red or pink anywhere: not on the eyelids, not under the eyes, not on the cheeks or nose; the skin colour stays exactly as it is. The eye on the LEFT of the picture keeps its GOLD iris, the eye on the right keeps its BROWN iris. His eyebrows, mouth, hair, nose and face outline do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-b/in/c04a-wet.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-b/fix1/w2-open.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "fs-closed",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his mouth becomes a SMALL FORCED smile: lips pressed together, the mouth line a little shorter than now, only the two corners pushed up a little, a tense brave smile he puts on for his mother while holding back tears (not a happy grin, no teeth, not wide). The chin stays as it is. His eyes, eyelids, tears and eyebrows do not change. His hair, nose and face outline do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-b/in/c04a-wet.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-b/fix1/fs-closed.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "a-aa2",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his mouth is OPEN as saying 'aa' while sad: the lower lip dropped clearly lower so the dark opening is taller than a thin slit (a small child's mouth, rounded, dark inside, about one and a half times taller than a narrow slit), the corners turned slightly down. No teeth, no tongue. His eyes, eyelids, tears and eyebrows do not change. His hair, nose and face outline do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-b/in/c04a-wet.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-b/fix1/a-aa2.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "05-o2",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his mouth is a ROUND 'oo' as saying 'you': lips rounded and pushed a little forward, a clear dark round opening about as tall as it is wide, clearly visible (bigger than a dot, still a small child's mouth), calm. No teeth showing, no tongue. Eyes and eyebrows do not change. His eyes stay dry: no tears, no shine on the cheeks. His hair, nose and face outline do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-b/in/c05.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-b/fix1/m05-o2.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "05-ee2",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his mouth is open as saying 'ee' in 'Mummy': a clear wide dark gap between the lips, about half as tall as an 'aa', the jaw a little open, calm. No teeth showing, no tongue. Eyes and eyebrows do not change. His eyes stay dry: no tears, no shine on the cheeks. His hair, nose and face outline do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-b/in/c05.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-b/fix1/m05-ee2.png",
+   "aspect": "1:1"
+  }
+ ]
+}

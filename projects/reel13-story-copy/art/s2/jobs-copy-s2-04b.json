@@ -1,0 +1,16 @@
+{
+ "board": "projects/reel13-story-copy/board",
+ "jobs": [
+  {
+   "id": "S2-04b",
+   "prompt": "EDIT the FIRST image. Keep EVERYTHING exactly the same: the high corner camera, the room, every desk, the window, light, style, the same classmates in the same places with the same faces and clothes, and our boy at the FAR back desk beside the bully, head down over his tiffin. Change ONLY the classmates: now EVERY classmate has turned in their seat and stares at OUR BOY at the far back desk (their eyes on him, not on the camera); several point at him and laugh with mean grins, a few just stare silently with cold faces; the bully laughs at him; KID2 still points. Our boy does not move: small, alone, head down. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S2-04a.png",
+    "projects/reel13-story-copy/ref/copy/c42.9.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S2-04b.png",
+   "note": "The whole class stares at him"
+  }
+ ]
+}

@@ -1,9 +1,23 @@
 #!/usr/bin/env python3
 """Generate images with Codex's built-in image_gen (ChatGPT plan, no browser, no API key).
 
-Runs exactly as many Codex calls as there are jobs, at most --max-parallel at once
+Runs exactly as many Codex calls as there are jobs, at most --max-parallel at once in this run
 (default 6: 12 at once used 3.9 GB RAM and left the 16 GB Mac at the edge).
 Jobs that continue the same Codex chat (same "resume" id) run one after another.
+
+Shared limits (every run on this Mac, all agents together; state in ~/.codex/codex_image_shared/):
+  - at most 6 codex exec calls in flight in total (lock-file slots; a slot frees itself if a run dies)
+  - at most 90 calls started per rolling hour (every attempt counts); over it, a run waits and says so
+  - throttle: OpenAI answers 429 Too Many Requests when the account sends too much, and Codex hides it by waiting
+    ~505 s and retrying up to 5 times (calls then take 5 to 25 min with no error; debugged 2026-12-02,
+    projects/reel13-story-copy/DEBUG-IMAGES.md). Each call runs with RUST_LOG=codex_core::responses_retry=warn;
+    on the first 429 the call is killed, "THROTTLED: retry after N s" is printed and throttled.json is written:
+    every run starts nothing until it expires, then the job is sent again (a throttle does not use a --retries;
+    a job throttled 8 times fails).
+    A timed-out call is never resent while the account is throttled. Codex's own retry count cannot be lowered per
+    call: its keys (stream_max_retries, request_max_retries) live on the built-in "openai" provider, which Codex
+    refuses to override.
+  Waiting for a slot, the hour budget or a throttle does not count toward --timeout. --dry-run shows the shared state.
 
 One job, straight from the command line:
   python3 scripts/codex_image.py --prompt "Mummy pours tea" --ref brand/characters/mummy-saree-sheet.png \
@@ -50,7 +64,7 @@ Exit codes: 0 all done; 3 held (checked first); 1 a job failed or was refused (e
 refused by the gate and nothing failed.
 
 --fake (tests only): no Codex call, no quota; each job writes a generated placeholder picture with its id on it
-(after CODEX_IMAGE_FAKE_SECS seconds, default 0.5).
+(after CODEX_IMAGE_FAKE_SECS seconds, default 0.5). Fakes skip the shared limits.
 """
 import argparse
 import concurrent.futures as cf
@@ -76,7 +90,12 @@ ASPECTS = {
     "3:2": "Landscape 3:2 frame.",
     "none": "",
 }
-TIMEOUT_S = 600
+TIMEOUT_S = 600  # default --timeout, seconds per codex exec call (waiting for a slot or a throttle not counted)
+SHARED_DIR = Path(os.environ.get("CODEX_IMAGE_SHARED", CODEX_HOME / "codex_image_shared"))
+TOTAL_SLOTS = int(os.environ.get("CODEX_IMAGE_TOTAL", "6"))  # codex exec calls in flight, all runs together
+HOUR_BUDGET = int(os.environ.get("CODEX_IMAGE_HOUR_BUDGET", "90"))  # calls started per rolling hour, all runs
+THROTTLE_DEFAULT_S = 600  # when a 429 line names no delay
+MAX_THROTTLES = 8  # a job throttled this many times fails
 EXIT_HELD = 3
 EXIT_GATED = 4
 FAKE_SIZES = {"9:16": (360, 640), "16:9": (640, 360), "1:1": (480, 480), "2:3": (400, 600), "3:2": (600, 400),
@@ -198,6 +217,125 @@ class Board:
                          json.dumps({"agent": "codex_image", "doing": doing, "at": now_local()}) + "\n")
 
 
+class Shared:
+    """Limits shared by every codex_image run on this Mac: TOTAL_SLOTS calls in flight (flock slots), HOUR_BUDGET
+    starts per rolling hour (starts.log under budget.lock), and the throttle flag (throttled.json)."""
+
+    def __init__(self, base):
+        self.dir = Path(base)
+        self.dir.mkdir(parents=True, exist_ok=True)
+        self.said = {}
+
+    def _say_once(self, key, msg):
+        now = time.time()
+        if now - self.said.get(key, 0) >= 60:  # one waiting line per kind per minute, not a flood
+            self.said[key] = now
+            log(msg)
+
+    # --- throttle flag
+    def throttled_until(self):
+        try:
+            d = json.loads((self.dir / "throttled.json").read_text(encoding="utf-8"))
+            return float(d.get("until", 0))
+        except (OSError, ValueError):
+            return 0.0
+
+    def set_throttled(self, secs, who):
+        import fcntl
+        until = time.time() + secs
+        with open(self.dir / "budget.lock", "a+") as lk:
+            fcntl.flock(lk, fcntl.LOCK_EX)
+            if until > self.throttled_until():
+                write_atomic(self.dir / "throttled.json", json.dumps(
+                    {"until": until, "until_local": time.strftime("%H:%M:%S", time.localtime(until)),
+                     "set_at": now_local(), "by": who, "pid": os.getpid()}) + "\n")
+        return until
+
+    def wait_throttle(self, jid):
+        while True:
+            left = self.throttled_until() - time.time()
+            if left <= 0:
+                return
+            self._say_once("throttle", f"[{jid}] paused: account throttled (429), "
+                           f"resuming at {time.strftime('%H:%M:%S', time.localtime(time.time() + left))}")
+            time.sleep(min(left, 15))
+
+    # --- hour budget
+    def starts(self):
+        try:
+            lines = (self.dir / "starts.log").read_text(encoding="utf-8").split()
+        except OSError:
+            return []
+        now = time.time()
+        return [float(x) for x in lines if x.replace(".", "", 1).isdigit() and now - float(x) < 3600]
+
+    def take_budget(self):
+        """Record a start and return 0 when under budget; else return the seconds until a start frees up."""
+        import fcntl
+        with open(self.dir / "budget.lock", "a+") as lk:
+            fcntl.flock(lk, fcntl.LOCK_EX)
+            recent = sorted(self.starts())
+            if len(recent) >= HOUR_BUDGET:
+                return max(1.0, recent[len(recent) - HOUR_BUDGET] + 3600 - time.time())
+            recent.append(time.time())
+            write_atomic(self.dir / "starts.log", "\n".join(f"{t:.1f}" for t in recent) + "\n")
+            return 0
+
+    # --- slots
+    def acquire_slot(self, jid):
+        """Block until one of TOTAL_SLOTS lock files is ours; returns the open file (close it to free the slot)."""
+        import fcntl
+        while True:
+            for i in range(TOTAL_SLOTS):
+                f = open(self.dir / f"slot-{i}.lock", "a+")
+                try:
+                    fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                    return f
+                except OSError:
+                    f.close()
+            self._say_once("slot", f"[{jid}] waiting: all {TOTAL_SLOTS} shared Codex slots busy (other runs)")
+            time.sleep(2)
+
+    def slots_busy(self):
+        import fcntl
+        busy = 0
+        for i in range(TOTAL_SLOTS):
+            with open(self.dir / f"slot-{i}.lock", "a+") as f:
+                try:
+                    fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                    fcntl.flock(f, fcntl.LOCK_UN)
+                except OSError:
+                    busy += 1
+        return busy
+
+    def start_call(self, jid):
+        """Wait for: no throttle, a free slot, room in the hour budget. Returns (slot file, seconds waited)."""
+        t0 = time.time()
+        while True:
+            self.wait_throttle(jid)
+            slot = self.acquire_slot(jid)
+            if self.throttled_until() > time.time():
+                slot.close()
+                continue
+            wait = self.take_budget()
+            if not wait:
+                return slot, round(time.time() - t0)
+            slot.close()
+            self._say_once("budget", f"[{jid}] waiting: {HOUR_BUDGET} calls already started in the last hour "
+                           f"(all runs); next start in {round(wait)} s")
+            time.sleep(min(wait, 30))
+
+
+THROTTLE_RE = re.compile(r"429 Too Many Requests")
+RETRY_IN_RE = re.compile(r"\bin ([0-9]+(?:\.[0-9]+)?)s\b")
+
+
+class Throttled(Exception):
+    def __init__(self, secs, session):
+        super().__init__(f"429, retry after {secs} s")
+        self.secs, self.session = secs, session
+
+
 def build_args(job):
     aspect = job.get("aspect", "9:16")
     if aspect not in ASPECTS:
@@ -302,7 +440,7 @@ def run_fake(job):
     return src, "fake", round(time.time() - t0, 1), ""
 
 
-def run_codex(job, args, effort):
+def run_codex(job, args, effort, timeout=TIMEOUT_S):
     cmd = ["codex", "exec"]
     if job.get("resume"):
         cmd += ["resume", job["resume"]]
@@ -310,11 +448,47 @@ def run_codex(job, args, effort):
     if not job.get("resume"):
         cmd += ["-s", "read-only"]
     cmd.append(instruction(args))
+    env = dict(os.environ, RUST_LOG="codex_core::responses_retry=warn")
     t0 = time.time()
-    proc = subprocess.run(cmd, cwd=WORK_DIR, stdin=subprocess.DEVNULL, capture_output=True, text=True,
-                          timeout=TIMEOUT_S)
+    proc = subprocess.Popen(cmd, cwd=WORK_DIR, stdin=subprocess.DEVNULL, stdout=subprocess.PIPE,
+                            stderr=subprocess.PIPE, text=True, env=env)
+    out_lines, err_lines, hit = [], [], []
+
+    def read_out():
+        for line in proc.stdout:
+            out_lines.append(line)
+
+    def read_err():
+        for line in proc.stderr:
+            err_lines.append(line)
+            if not hit and THROTTLE_RE.search(line):
+                m = RETRY_IN_RE.search(line)
+                hit.append(round(float(m.group(1))) if m else THROTTLE_DEFAULT_S)
+                kill(proc)
+
+    readers = [threading.Thread(target=read_out, daemon=True), threading.Thread(target=read_err, daemon=True)]
+    for r in readers:
+        r.start()
+    try:
+        proc.wait(timeout=timeout)
+    except subprocess.TimeoutExpired:
+        kill(proc)
+        raise
+    finally:
+        for r in readers:
+            r.join(timeout=5)
+    session = job.get("resume")
+    for line in out_lines:
+        if '"thread.started"' in line:
+            try:
+                session = json.loads(line).get("thread_id", session)
+            except json.JSONDecodeError:
+                pass
+    if hit:
+        raise Throttled(hit[0], session)
+    proc_stdout, proc_stderr = "".join(out_lines), "".join(err_lines)
     session, reply, error = job.get("resume"), "", ""
-    for line in proc.stdout.splitlines():
+    for line in proc_stdout.splitlines():
         try:
             ev = json.loads(line)
         except json.JSONDecodeError:
@@ -335,11 +509,27 @@ def run_codex(job, args, effort):
         if pngs:
             src = max(pngs, key=lambda p: p.stat().st_mtime)
     if not src and not error:
-        error = (proc.stderr.strip().splitlines() or ["no image returned"])[-1][:400]
+        error = (proc_stderr.strip().splitlines() or ["no image returned"])[-1][:400]
+    if not src and THROTTLE_RE.search(error + proc_stderr):  # Codex gave up on its own retries: still a throttle
+        raise Throttled(THROTTLE_DEFAULT_S, session)
     return src, session, round(time.time() - t0), error
 
 
-def do_job(job, effort, force, retries, board=None, fake=False, progress=None):
+def kill(proc):
+    """Stop a codex exec: SIGTERM, then SIGKILL after 5 s."""
+    for stop in (proc.terminate, proc.kill):
+        try:
+            stop()
+        except ProcessLookupError:
+            return
+        try:
+            proc.wait(timeout=5)
+            return
+        except subprocess.TimeoutExpired:
+            continue
+
+
+def do_job(job, effort, force, retries, board=None, fake=False, progress=None, shared=None, timeout=TIMEOUT_S):
     out = resolve(job["out"])
     args = build_args(job)
     redraw = None
@@ -357,15 +547,32 @@ def do_job(job, effort, force, retries, board=None, fake=False, progress=None):
             board.status(f"drawing {board.slot(out) or job['id']} ({progress()})")
     if out.exists() and not force and not redraw:  # check before the call: a filled slot costs no quota
         return {"id": job["id"], "ok": False, "error": f"{out} exists (use --force)"}
-    for attempt in range(retries + 1):
-        log(f"[{job['id']}] start{' (retry)' if attempt else ''}")
+    attempt, throttles, waited = 0, 0, 0
+    while attempt <= retries:
+        slot, w = shared.start_call(job["id"]) if shared else (None, 0)
+        waited += w
+        log(f"[{job['id']}] start{' (retry)' if attempt else ''}{f' after waiting {w}s' if w >= 5 else ''}")
         try:
-            src, session, secs, err = run_fake(job) if fake else run_codex(job, args, effort)
+            src, session, secs, err = run_fake(job) if fake else run_codex(job, args, effort, timeout)
         except subprocess.TimeoutExpired:
-            src, session, secs, err = None, job.get("resume"), TIMEOUT_S, "timeout"
+            src, session, secs, err = None, job.get("resume"), timeout, "timeout"
+        except Throttled as t:
+            throttles += 1
+            until = shared.set_throttled(t.secs, job["id"]) if shared else time.time() + t.secs
+            log(f"THROTTLED: retry after {t.secs} s (429 Too Many Requests; [{job['id']}] stopped, no run starts a "
+                f"call before {time.strftime('%H:%M:%S', time.localtime(until))})")
+            src, session, secs, err = None, t.session, None, f"throttled (429) {throttles} times"
+            if throttles >= MAX_THROTTLES:
+                break
+            continue  # sent again once the throttle expires (start_call waits); a throttle uses no retry
+        finally:
+            if slot:
+                slot.close()
         if src:
             break
         log(f"[{job['id']}] failed after {secs}s: {err}")
+        attempt += 1
+        # the next attempt goes through start_call: never resent while the account is throttled
     if not src:
         return {"id": job["id"], "ok": False, "error": err, "session": session}
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -379,7 +586,7 @@ def do_job(job, effort, force, retries, board=None, fake=False, progress=None):
     rl = {} if fake else (rate_limit(session) or {})
     rec = {"time": time.strftime("%Y-%m-%dT%H:%M:%S"), "id": job["id"], "ok": True,
            "out": str(out.relative_to(REPO)) if out.is_relative_to(REPO) else str(out),
-           "size": f"{w}x{h}", "seconds": secs, "session": session, "source": str(src),
+           "size": f"{w}x{h}", "seconds": secs, "waited": waited, "session": session, "source": str(src),
            "prompt": args["prompt"], "refs": args.get("referenced_image_paths", []),
            "resume": job.get("resume"), "edit_last": job.get("edit_last"), **rl}
     if fake:
@@ -440,9 +647,14 @@ def main():
     ap.add_argument("--resume", help="Codex session id to continue (same chat)")
     ap.add_argument("--edit-last", type=int, help="earlier images of the chat the model sees (edits)")
     ap.add_argument("--transparent", action="store_true")
-    ap.add_argument("--max-parallel", type=int, default=6, help="ceiling on calls at once (default 6)")
+    ap.add_argument("--max-parallel", type=int, default=6,
+                    help=f"ceiling on calls at once in this run (default 6); all runs together never pass "
+                         f"{TOTAL_SLOTS} in flight or {HOUR_BUDGET} starts per hour")
     ap.add_argument("--effort", default="low", help="Codex reasoning effort for the wrapper (default low)")
-    ap.add_argument("--retries", type=int, default=1)
+    ap.add_argument("--retries", type=int, default=1, help="resends after a failed or timed-out call (default 1); "
+                    "a 429 throttle does not use one")
+    ap.add_argument("--timeout", type=int, default=TIMEOUT_S,
+                    help=f"seconds one codex exec call may take (default {TIMEOUT_S}); waits do not count")
     ap.add_argument("--force", action="store_true", help="overwrite existing outputs")
     ap.add_argument("--dry-run", action="store_true", help="show what would run, call nothing")
     ap.add_argument("--board", help="Studio board folder: read Hold before each job, notes, redraws (studio/CONTRACT.md)")
@@ -457,8 +669,14 @@ def main():
         lanes.setdefault(j.get("resume") or f"new:{j['id']}", []).append(j)
     workers = max(1, min(a.max_parallel, len(lanes)))
 
+    shared = None if a.fake else Shared(SHARED_DIR)  # fakes cost nothing: no shared slots, budget or throttle
     if a.dry_run:
         print(f"{len(jobs)} job(s), {len(lanes)} lane(s), {workers} at once{' (fake: no Codex call)' if a.fake else ''}")
+        left = shared.throttled_until() - time.time() if shared else 0
+        shared and print(f"shared ({shared.dir}): {shared.slots_busy()} of {TOTAL_SLOTS} slots busy; "
+              f"{len(shared.starts())} of {HOUR_BUDGET} starts used in the last hour; "
+              + (f"THROTTLED until {time.strftime('%H:%M:%S', time.localtime(time.time() + left))}" if left > 0
+                 else "not throttled") + f"; timeout {a.timeout} s per call")
         if board:
             held, note = board.hold()
             print(f"board {board.dir}")
@@ -498,7 +716,7 @@ def main():
             return f"{started[0]} of {len(jobs)}"
 
     def run_lane(lane):
-        return [do_job(j, a.effort, a.force, a.retries, board, a.fake, progress) for j in lane]
+        return [do_job(j, a.effort, a.force, a.retries, board, a.fake, progress, shared, a.timeout) for j in lane]
 
     results = []
     with cf.ThreadPoolExecutor(max_workers=workers) as ex:

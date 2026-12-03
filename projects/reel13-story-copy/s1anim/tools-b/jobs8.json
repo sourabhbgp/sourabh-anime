@@ -1,0 +1,23 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "07-blink3a",
+   "refs": [
+    "projects/reel13-story-copy/s1anim/shots/07/base.png"
+   ],
+   "out": "projects/reel13-story-copy/s1anim/shots/07/raw/boy-blink3a.png",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail. Change ONLY the lonely small boy's eyes (the boy alone at the left desk, hand at his mouth): he blinks, both eyes fully closed. Draw each closed eye as one thin dark curved lash line exactly where the eye is, with his normal warm brown skin above and below it (the eyelid is the same skin colour as his face: no grey, no white, no shadow band, no makeup). Eyebrows, hair, face, hand and everything else stay identical. No text."
+  },
+  {
+   "id": "07-blink3b",
+   "refs": [
+    "projects/reel13-story-copy/s1anim/shots/07/base.png"
+   ],
+   "out": "projects/reel13-story-copy/s1anim/shots/07/raw/boy-blink3b.png",
+   "prompt": "Image 1 is an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail. Change ONLY the lonely small boy's eyes (the boy alone at the left desk, hand at his mouth): he blinks, both eyes fully closed. Draw each closed eye as one thin dark curved lash line exactly where the eye is, with his normal warm brown skin above and below it (the eyelid is the same skin colour as his face: no grey, no white, no shadow band, no makeup). Eyebrows, hair, face, hand and everything else stay identical. No text."
+  }
+ ]
+}

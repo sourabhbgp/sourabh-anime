@@ -1,0 +1,23 @@
+{
+ "jobs": [
+  {
+   "id": "05-seat2",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text. Change ONLY this: the lid is lowered straight down and now sits CLOSED on the tin's rim, covering the food, and his two hands still hold its two short ends, fingers lightly curved over its edges. The tin does NOT move or change size at all: same place, same outline, same side clips; the lid is exactly the tin's size. His head, face, eyes, mouth, hair and shirt do not change. Child hands, five fingers each, bare forearms.",
+   "refs": [
+    "projects/reel13-story-copy/s2anim/work-a/out05/over.png"
+   ],
+   "out": "projects/reel13-story-copy/s2anim/work-a/out05/seat2.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "05-press2",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text. Change ONLY this: the lid is lowered straight down and now sits CLOSED on the tin's rim, covering the food, and both his hands lie FLAT on top of the closed lid pressing it shut, palms down, fingers straight and flat, like image 2. The tin does NOT move or change size at all: same place, same outline, same side clips; the lid is exactly the tin's size. His head, face, eyes, mouth, hair and shirt do not change. Child hands, five fingers each, bare forearms.",
+   "refs": [
+    "projects/reel13-story-copy/s2anim/work-a/out05/over.png",
+    "projects/reel13-story-copy/board/frames/S2-05b.png"
+   ],
+   "out": "projects/reel13-story-copy/s2anim/work-a/out05/press2.png",
+   "aspect": "9:16"
+  }
+ ]
+}

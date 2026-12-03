@@ -1,0 +1,26 @@
+{
+ "board": "projects/reel13-story-copy/board",
+ "jobs": [
+  {
+   "id": "S3-01a",
+   "prompt": "EDIT the FIRST image (our frame). Keep the same camera, the same Maa (face, hair, plait, saree, pose, her hand on the knob), the same window, curtains, sink, shelf, bulb, stove, counter, gas cylinder, buckets, foreground sack and basket, light and drawing style. Change THREE things: (1) the old wooden plank door is no longer in the back wall: the LEFT part of the picture is now a SIDE wall that turns toward the camera at the corner just left of the window (seen in perspective, receding), and the same closed wooden door stands in that side wall; (2) the gas flame is turned HIGH: big tall blue flames licking up around the edge of the iron tawa, and the paratha on the tawa is going dark brown and black at the edges, more grey smoke curling up; (3) her cloudy eyes are lowered to the dark counter edge in front of her, unfocused, NOT on the tawa. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S3-01a.png",
+    "projects/reel13-story-copy/ref/copy/c55.0.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S3-01a.png",
+   "note": "Dark kitchen, one bulb: Maa at the stove, flame high, hand on the knob, eyes not on the pan (ref 0:55)"
+  },
+  {
+   "id": "S3-02a",
+   "prompt": "EDIT this image. Keep EVERYTHING exactly the same (both people, faces, hands, the tiffin bundle, room, light, style). Change ONE thing: remove the brown burn mark from the forearm and wrist of the hand UNDER the tiffin (her left arm, with the bangles): that skin is clean and plain. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S3-02a.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S3-02a.png",
+   "note": "Over his shoulder: she turns, smiles, holds out the tiffin tied in the red checked gamchha (ref 0:62)"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "jobs": [
+  {
+   "id": "05-start2",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text. Change ONLY this: the mother's two open palms (bottom of the picture, with her green and red glass bangles) are raised a little, so that both palms touch and support the bottom of the red checked bundle from below: she is holding it out to him on her palms. Her fingers curve slightly up against the cloth. Her arm, sleeve and bangles move up with her hands, same size. The bundle stays EXACTLY where it is, same size and shape. The boy (his low open hands, his arms, body, head, face, backpack) does not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-b/out05/start.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-b/out05/start2.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "05-midA",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text. Change ONLY this: the boy's two hands are HALF WAY up toward the bundle's sides: open, palms facing the bundle, fingers relaxed, about a palm's width below and outside the bundle's sides, not touching it. Child hands, five fingers each, bare forearms, short sleeves. The bundle, the mother's hands and bangles, his head, face, shirt, backpack and body do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-b/out05/start.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-b/out05/midA.png",
+   "aspect": "9:16"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>S3-06 touch: 3 options</title>
+<style>
+  body { margin: 0; background: #16130f; color: #eee4d6; font: 16px/1.45 -apple-system, system-ui, sans-serif; }
+  main { max-width: 1500px; margin: 0 auto; padding: 24px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  h2 { font-size: 17px; margin: 32px 0 10px; color: #f0b860; }
+  p.note { margin: 0 0 8px; color: #bfb3a3; max-width: 1000px; }
+  .refs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+  .refs figure { margin: 0; }
+  .refs img { width: 100%; display: block; border-radius: 4px; }
+  figcaption { font-size: 13px; color: #bfb3a3; margin-top: 4px; }
+  .opts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .opt img { width: 100%; display: block; border-radius: 6px; }
+  .opt h3 { margin: 10px 0 2px; font-size: 18px; }
+  .opt p { margin: 0; color: #d8ccbb; }
+  .rejected { max-width: 420px; position: relative; }
+  .rejected img { width: 100%; display: block; border-radius: 6px; opacity: .75; outline: 4px solid #c0392b; }
+  .tag { position: absolute; top: 12px; left: 12px; background: #c0392b; color: #fff; font-weight: 700; padding: 4px 10px; border-radius: 4px; letter-spacing: .05em; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Scene 3 shot 06: Maa touches his cheek. Three new options</h1>
+  <p class="note">All three were drawn fresh, not from the old frame. The pose comes from the reference. One change from the reference: there she uses her right hand. We use her LEFT hand on his right cheek (the mirrored hand), with her body side-on to the camera so her arm reaches forward and does not cross her body. Spec: <code>art/s3/touch/SPEC.md</code>.</p>
+
+  <h2>Reference (86.5 to 90.5 s)</h2>
+  <div class="refs">
+    <figure><img src="ref/copy/c86.5.png" alt="ref 86.5"><figcaption>86.5: hand comes in flat</figcaption></figure>
+    <figure><img src="ref/copy/c87.5.png" alt="ref 87.5"><figcaption>87.5: reaching</figcaption></figure>
+    <figure><img src="ref/copy/c88.0.png" alt="ref 88.0"><figcaption>88.0: lands on the cheek</figcaption></figure>
+    <figure><img src="ref/copy/c88.5.png" alt="ref 88.5"><figcaption>88.5: the pose we copy</figcaption></figure>
+    <figure><img src="ref/copy/c89.0.png" alt="ref 89.0"><figcaption>89.0: hold</figcaption></figure>
+    <figure><img src="ref/copy/c89.5.png" alt="ref 89.5"><figcaption>89.5: hold</figcaption></figure>
+    <figure><img src="ref/copy/c90.5.png" alt="ref 90.5"><figcaption>90.5: he leans into her hand, eyes closed</figcaption></figure>
+  </div>
+
+  <h2>Options</h2>
+  <div class="opts">
+    <div class="opt"><img src="art/s3/touch/opt-a.png" alt="option a"><h3>A</h3><p>The reference's distance and moment, with her left hand.</p></div>
+    <div class="opt"><img src="art/s3/touch/opt-b.png" alt="option b"><h3>B</h3><p>Half a step closer, her head bowed further toward him (Sourabh's pick, now the S3-06 plate).</p></div>
+    <div class="opt"><img src="art/s3/touch/opt-c.png" alt="option c"><h3>C</h3><p>As A, plus her right hand on his far shoulder (burn mark and bangles visible).</p></div>
+  </div>
+
+  <h2>Old frame</h2>
+  <div class="rejected"><img src="art/s3/edits/pre-touchb/S3-06a.png" alt="old S3-06a, rejected"><span class="tag">REJECTED</span></div>
+  <p class="note">S3-06a, rejected three times: her arm is stretched out straight across the frame and her hand grips his jaw and chin.</p>
+</main>
+</body>
+</html>

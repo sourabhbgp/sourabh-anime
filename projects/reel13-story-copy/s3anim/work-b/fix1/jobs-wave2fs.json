@@ -1,0 +1,40 @@
+{
+ "jobs": [
+  {
+   "id": "fs-mid",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his mouth is half way between pressed flat and this smile: lips pressed together, the corners only very slightly up (half of what they are now). His eyes, eyelids, tears and eyebrows do not change. His hair, nose and face outline do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-b/fix1/fs-closed.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-b/fix1/fs-mid.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "fs-slight",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his mouth is SLIGHTLY open while talking, inside this small smile: a small dark gap between the lips. The smile stays small and forced: both corners only a little up, never wider than now. No teeth, no tongue. His eyes, eyelids, tears and eyebrows do not change. His hair, nose and face outline do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-b/fix1/fs-closed.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-b/fix1/fs-slight.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "fs-aa",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his mouth is OPEN as saying 'aa', inside this small forced smile: the lower lip dropped, a dark rounded opening, small and child-sized, NOT a wide happy grin. The smile stays small and forced: both corners only a little up, never wider than now. No teeth, no tongue. His eyes, eyelids, tears and eyebrows do not change. His hair, nose and face outline do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-b/fix1/fs-closed.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-b/fix1/fs-aa.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "fs-ee",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his mouth is NARROW-open as saying 'ee' or 'ch', inside this small forced smile: a thin dark gap between the lips, the jaw almost closed. The smile stays small and forced: both corners only a little up, never wider than now. No teeth, no tongue. His eyes, eyelids, tears and eyebrows do not change. His hair, nose and face outline do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-b/fix1/fs-closed.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-b/fix1/fs-ee.png",
+   "aspect": "1:1"
+  }
+ ]
+}

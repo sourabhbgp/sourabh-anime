@@ -1,0 +1,24 @@
+{
+ "jobs": [
+  {
+   "id": "61-h-mid1",
+   "prompt": "IN-PLACE EDIT of image 1, a crop from our anime film (a crying boy at his school desk). Return the SAME picture: same framing, size, line art, colours, light and style; his face, mouth, eyes, tear, shirt, collar and the background stay pixel-identical. No text. Change ONLY this: his right hand (picture left) holding the folded paratha piece is one third of the way from its position in image 1 to its position in image 2 (lifting slowly toward his mouth). Same grip, child hand, five fingers, same piece (same size and filling), the forearm from the same elbow.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-a/in/h-d.png",
+    "projects/reel13-story-copy/s456anim/work-a/out/h-end.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-a/out/h-mid1.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "61-h-mid2",
+   "prompt": "IN-PLACE EDIT of image 1, a crop from our anime film (a crying boy at his school desk). Return the SAME picture: same framing, size, line art, colours, light and style; his face, mouth, eyes, tear, shirt, collar and the background stay pixel-identical. No text. Change ONLY this: his right hand (picture left) holding the folded paratha piece is two thirds of the way from its position in image 1 to its position in image 2 (lifting slowly toward his mouth). Same grip, child hand, five fingers, same piece (same size and filling), the forearm from the same elbow.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-a/in/h-d.png",
+    "projects/reel13-story-copy/s456anim/work-a/out/h-end.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-a/out/h-mid2.png",
+   "aspect": "1:1"
+  }
+ ]
+}

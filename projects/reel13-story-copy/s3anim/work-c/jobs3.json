@@ -1,0 +1,40 @@
+{
+ "jobs": [
+  {
+   "id": "06-mslight",
+   "prompt": "Image 1 is a crop of an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the change below. Change ONLY: the woman's mouth only, she is speaking softly and warmly (gentle, loving, a little smile in it), a small mouth at the scale of her face, no tongue: lips just parted, a thin dark gap between the lips, no teeth, corners softly up. Keep her eyes (cloudy white, looking past, unfocused), eyebrows, nose, hair, ear, face outline, jaw, chin and line weight exactly as they are. Everything else stays exactly as in image 1. Dim, matte, nothing shiny. No text.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-c/crops/06maa-closed.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-c/raw/mslight.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "06-maa",
+   "prompt": "Image 1 is a crop of an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the change below. Change ONLY: the woman's mouth only, she is speaking softly and warmly (gentle, loving, a little smile in it), a small mouth at the scale of her face, no tongue: mouth gently open on an 'aa' sound: the lower lip drops, dark inside, a thin line of upper teeth, corners softly up; not wide. Keep her eyes (cloudy white, looking past, unfocused), eyebrows, nose, hair, ear, face outline, jaw, chin and line weight exactly as they are. Everything else stays exactly as in image 1. Dim, matte, nothing shiny. No text.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-c/crops/06maa-closed.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-c/raw/maa.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "06-mee",
+   "prompt": "Image 1 is a crop of an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the change below. Change ONLY: the woman's mouth only, she is speaking softly and warmly (gentle, loving, a little smile in it), a small mouth at the scale of her face, no tongue: mouth on an 'ee' sound: lips parted in a narrow wide shape, a narrow strip of teeth, corners softly up. Keep her eyes (cloudy white, looking past, unfocused), eyebrows, nose, hair, ear, face outline, jaw, chin and line weight exactly as they are. Everything else stays exactly as in image 1. Dim, matte, nothing shiny. No text.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-c/crops/06maa-closed.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-c/raw/mee.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "06-mo",
+   "prompt": "Image 1 is a crop of an approved frame of our anime short. Return the SAME image edited in place: identical camera, framing, crop, scale, colours, lighting, outlines, line style and every detail, except the change below. Change ONLY: the woman's mouth only, she is speaking softly and warmly (gentle, loving, a little smile in it), a small mouth at the scale of her face, no tongue: mouth on an 'oo' sound: lips softly rounded into a small dark oval, no teeth. Keep her eyes (cloudy white, looking past, unfocused), eyebrows, nose, hair, ear, face outline, jaw, chin and line weight exactly as they are. Everything else stays exactly as in image 1. Dim, matte, nothing shiny. No text.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-c/crops/06maa-closed.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-c/raw/mo.png",
+   "aspect": "1:1"
+  }
+ ]
+}

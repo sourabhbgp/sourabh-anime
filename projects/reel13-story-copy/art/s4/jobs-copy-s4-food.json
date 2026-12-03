@@ -1,0 +1,16 @@
+{
+ "board": "projects/reel13-story-copy/board",
+ "jobs": [
+  {
+   "id": "S4-03a",
+   "prompt": "EDIT the FIRST image. Keep EVERYTHING exactly the same, pixel for pixel: the camera, the room, both boys, their faces, hands, clothes, the boy's fingers holding the small torn piece, the steel box itself, its lid on the left, the gamchha, the bully's box, the sun stripes, the light and the drawing style. Change ONLY the food inside the open steel dabba on the boy's desk: replace the cut paratha triangles with the SAME food as in the SECOND image (use it only for the food): TWO round parathas each folded in HALF into a half-moon, stacked one over the other on the LEFT of the box, curved edge toward the right, warm GOLDEN with a few small light-brown spots, soft, not burnt; the yellow aloo sabzi on the RIGHT, as now. No triangles, no butter, no black. Drawn small at this size, as the box is small in this frame. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S4-03a.png",
+    "projects/reel13-story-copy/board/frames/S4-02b.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/art/s4/edits/S4-03a-food-raw.png",
+   "note": "Two-shot, tiffin open: boy picks a piece, head down; the bully leans in, smirk dropping (ref 1:47)"
+  }
+ ]
+}

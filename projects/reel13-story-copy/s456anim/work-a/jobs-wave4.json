@@ -1,0 +1,13 @@
+{
+ "jobs": [
+  {
+   "id": "61-e-d-half",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a boy's face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, skin colour, line art, light and style; the hand and food at the bottom left stay. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Change ONLY this: his eyes are HALF closed in a slow wet blink (upper eyelids down to the middle of the irises, wet lashes, the welled tears still along the lower lids). The left iris (picture left) stays golden yellow, the other dark brown. The eyebrows stay exactly as now. The tear line running down his cheek stays exactly as it is. Mouth does not change. No red or pink anywhere on his face: no blush, no red cheeks, no red nose, no red eye rims. Matte skin.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-a/in/f-d.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-a/out/e-d-half.png",
+   "aspect": "1:1"
+  }
+ ]
+}

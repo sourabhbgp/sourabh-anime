@@ -1,0 +1,202 @@
+{
+ "jobs": [
+  {
+   "id": "02-start",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, dim warm light, matte texture, style and every object exactly where it is. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text. Change ONLY this: the woman in the pink sari (right) has NOT yet turned to the boy: her head is turned a little more toward the stove on the picture left and tilted DOWN, chin lowered, face looking down at the bundle in her hands (her blind cloudy eyes downcast), a quiet soft face, mouth closed. Her two arms are lower and closer to her body: she holds the same red checked cloth bundle (same size, knot on top) at her waist, close against her belly, both hands under it, her bangles and wrists as now. Her body, sari, shoulders, braid and size do not change. The boy in the foreground (left, back of his head) and the whole kitchen do not change.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S3-02a.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-a/out/02-start.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "02-m-closed",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a woman's face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, bindi, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Her eyes are blind: cloudy milky white, no dark pupils, they look at nothing. Eyes dry, no new tears. She is about 35 to 40, poor, tired, gentle. Change ONLY this: her lips are CLOSED in a warm, gentle, small closed smile, corners just a little up. She speaks gently and kindly, a soft warm face. The mouth stays small and soft, about the same width as now, same lip colour and line style. No tongue. Her eyes, eyelids, eyebrows, nose, cheeks, chin outline and hair do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-a/in/f02a.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-a/out/02-m-closed.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "02-m-slight",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a woman's face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, bindi, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Her eyes are blind: cloudy milky white, no dark pupils, they look at nothing. Eyes dry, no new tears. She is about 35 to 40, poor, tired, gentle. Change ONLY this: her lips are only SLIGHTLY parted, a thin dark gap between them, no teeth. She speaks gently and kindly, a soft warm face. The mouth stays small and soft, about the same width as now, same lip colour and line style. No tongue. Her eyes, eyelids, eyebrows, nose, cheeks, chin outline and hair do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-a/in/f02a.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-a/out/02-m-slight.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "02-m-aa",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a woman's face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, bindi, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Her eyes are blind: cloudy milky white, no dark pupils, they look at nothing. Eyes dry, no new tears. She is about 35 to 40, poor, tired, gentle. Change ONLY this: her mouth is open as saying 'aa': the lower lip and jaw dropped a little, dark inside, a thin line of upper teeth at most. She speaks gently and kindly, a soft warm face. The mouth stays small and soft, about the same width as now, same lip colour and line style. No tongue. Her eyes, eyelids, eyebrows, nose, cheeks, chin outline and hair do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-a/in/f02a.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-a/out/02-m-aa.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "02-m-ee",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a woman's face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, bindi, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Her eyes are blind: cloudy milky white, no dark pupils, they look at nothing. Eyes dry, no new tears. She is about 35 to 40, poor, tired, gentle. Change ONLY this: her mouth is wide and NARROW as saying 'ee': lips stretched a little sideways, a thin dark gap, jaw almost closed. She speaks gently and kindly, a soft warm face. The mouth stays small and soft, about the same width as now, same lip colour and line style. No tongue. Her eyes, eyelids, eyebrows, nose, cheeks, chin outline and hair do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-a/in/f02a.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-a/out/02-m-ee.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "02-m-o",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a woman's face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, bindi, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Her eyes are blind: cloudy milky white, no dark pupils, they look at nothing. Eyes dry, no new tears. She is about 35 to 40, poor, tired, gentle. Change ONLY this: her mouth is a small round 'o', lips rounded and pushed slightly forward, dark inside, small. She speaks gently and kindly, a soft warm face. The mouth stays small and soft, about the same width as now, same lip colour and line style. No tongue. Her eyes, eyelids, eyebrows, nose, cheeks, chin outline and hair do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-a/in/f02a.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-a/out/02-m-o.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "02-e-half",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a woman's face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, bindi, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Her eyes are blind: cloudy milky white, no dark pupils, they look at nothing. Eyes dry, no new tears. She is about 35 to 40, poor, tired, gentle. Change ONLY this: her eyes are HALF closed in a slow blink: both upper eyelids halfway down over the cloudy white eyes, lashes lowered. Her mouth, eyebrows, nose, cheeks and hair do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-a/in/f02a.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-a/out/02-e-half.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "02-e-closed",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a woman's face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, bindi, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Her eyes are blind: cloudy milky white, no dark pupils, they look at nothing. Eyes dry, no new tears. She is about 35 to 40, poor, tired, gentle. Change ONLY this: her eyes are CLOSED in a blink: both eyelids fully shut, soft curved closed lid lines with the lashes down. Her mouth, eyebrows, nose, cheeks and hair do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-a/in/f02a.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-a/out/02-e-closed.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "03a-m-closed",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a woman's face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, bindi, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Her eyes are blind: cloudy milky white, no dark pupils, they look at nothing. Eyes dry, no new tears. She is about 35 to 40, poor, tired, gentle. Change ONLY this: her lips are CLOSED and gently pressed together, sad, corners slightly down, a small sad closed mouth. She is sad and ashamed, speaking softly. The mouth stays small and soft, about the same width as now, same lip colour and line style. No tongue. Her eyes, eyelids, eyebrows, nose, cheeks, chin outline and hair do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-a/in/f03a.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-a/out/03a-m-closed.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "03a-m-slight",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a woman's face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, bindi, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Her eyes are blind: cloudy milky white, no dark pupils, they look at nothing. Eyes dry, no new tears. She is about 35 to 40, poor, tired, gentle. Change ONLY this: her lips are only SLIGHTLY parted, a thin dark gap between them, no teeth. She is sad and ashamed, speaking softly. The mouth stays small and soft, about the same width as now, same lip colour and line style. No tongue. Her eyes, eyelids, eyebrows, nose, cheeks, chin outline and hair do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-a/in/f03a.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-a/out/03a-m-slight.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "03a-m-aa",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a woman's face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, bindi, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Her eyes are blind: cloudy milky white, no dark pupils, they look at nothing. Eyes dry, no new tears. She is about 35 to 40, poor, tired, gentle. Change ONLY this: her mouth is open as saying 'aa': the lower lip and jaw dropped a little, dark inside, a thin line of upper teeth at most. She is sad and ashamed, speaking softly. The mouth stays small and soft, about the same width as now, same lip colour and line style. No tongue. Her eyes, eyelids, eyebrows, nose, cheeks, chin outline and hair do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-a/in/f03a.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-a/out/03a-m-aa.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "03a-m-ee",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a woman's face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, bindi, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Her eyes are blind: cloudy milky white, no dark pupils, they look at nothing. Eyes dry, no new tears. She is about 35 to 40, poor, tired, gentle. Change ONLY this: her mouth is wide and NARROW as saying 'ee': lips stretched a little sideways, a thin dark gap, jaw almost closed. She is sad and ashamed, speaking softly. The mouth stays small and soft, about the same width as now, same lip colour and line style. No tongue. Her eyes, eyelids, eyebrows, nose, cheeks, chin outline and hair do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-a/in/f03a.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-a/out/03a-m-ee.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "03b-m-closed",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a woman's face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, bindi, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Her eyes are blind: cloudy milky white, no dark pupils, they look at nothing. Eyes dry, no new tears. She is about 35 to 40, poor, tired, gentle. Change ONLY this: her lips are CLOSED and gently pressed together, sad, corners slightly down, a small sad closed mouth. She is sad and ashamed, speaking softly. The mouth stays small and soft, about the same width as now, same lip colour and line style. No tongue. Her eyes, eyelids, eyebrows, nose, cheeks, chin outline and hair do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-a/in/f03b.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-a/out/03b-m-closed.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "03b-m-aa",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a woman's face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, bindi, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Her eyes are blind: cloudy milky white, no dark pupils, they look at nothing. Eyes dry, no new tears. She is about 35 to 40, poor, tired, gentle. Change ONLY this: her mouth is open as saying 'aa': the lower lip and jaw dropped a little, dark inside, a thin line of upper teeth at most. She is sad and ashamed, speaking softly. The mouth stays small and soft, about the same width as now, same lip colour and line style. No tongue. Her eyes, eyelids, eyebrows, nose, cheeks, chin outline and hair do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-a/in/f03b.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-a/out/03b-m-aa.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "03b-m-ee",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a woman's face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, bindi, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Her eyes are blind: cloudy milky white, no dark pupils, they look at nothing. Eyes dry, no new tears. She is about 35 to 40, poor, tired, gentle. Change ONLY this: her mouth is wide and NARROW as saying 'ee': lips stretched a little sideways, a thin dark gap, jaw almost closed. She is sad and ashamed, speaking softly. The mouth stays small and soft, about the same width as now, same lip colour and line style. No tongue. Her eyes, eyelids, eyebrows, nose, cheeks, chin outline and hair do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-a/in/f03b.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-a/out/03b-m-ee.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "03b-m-o",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a woman's face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, bindi, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Her eyes are blind: cloudy milky white, no dark pupils, they look at nothing. Eyes dry, no new tears. She is about 35 to 40, poor, tired, gentle. Change ONLY this: her mouth is a small round 'o', lips rounded and pushed slightly forward, dark inside, small. She is sad and ashamed, speaking softly. The mouth stays small and soft, about the same width as now, same lip colour and line style. No tongue. Her eyes, eyelids, eyebrows, nose, cheeks, chin outline and hair do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-a/in/f03b.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-a/out/03b-m-o.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "03a-e-half",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a woman's face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, bindi, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Her eyes are blind: cloudy milky white, no dark pupils, they look at nothing. Eyes dry, no new tears. She is about 35 to 40, poor, tired, gentle. Change ONLY this: her eyes are HALF closed, closing slowly in shame: both upper eyelids halfway down over the cloudy white eyes, lashes lowered, looking down. Same sad raised inner eyebrows. Her mouth, eyebrows, nose, cheeks and hair do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-a/in/f03a.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-a/out/03a-e-half.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "03a-e-closed",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a woman's face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, bindi, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Her eyes are blind: cloudy milky white, no dark pupils, they look at nothing. Eyes dry, no new tears. She is about 35 to 40, poor, tired, gentle. Change ONLY this: her eyes are CLOSED: both eyelids fully shut, soft curved closed lid lines, lashes down, a sad face. Same sad raised inner eyebrows. Her mouth, eyebrows, nose, cheeks and hair do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-a/in/f03a.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-a/out/03a-e-closed.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "03b-e-closed",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a woman's face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, bindi, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Her eyes are blind: cloudy milky white, no dark pupils, they look at nothing. Eyes dry, no new tears. She is about 35 to 40, poor, tired, gentle. Change ONLY this: her eyes are CLOSED: both eyelids fully shut, soft curved closed lid lines, lashes down, a sad face. Same sad raised inner eyebrows. Her mouth, eyebrows, nose, cheeks and hair do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-a/in/f03b.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-a/out/03b-e-closed.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "03b-e-low",
+   "prompt": "IN-PLACE EDIT of image 1, a close crop of a woman's face from our anime film. Return the SAME picture: same framing, same head position, size and tilt, same hair (every strand), face shape, ears, nose, bindi, skin colour, line art, light and style. Everything else stays pixel-identical. Do not crop, zoom, shift or restyle anything. No text. Her eyes are blind: cloudy milky white, no dark pupils, they look at nothing. Eyes dry, no new tears. She is about 35 to 40, poor, tired, gentle. Change ONLY this: her eyes are almost closed: both upper eyelids lowered further, only a thin sliver of the cloudy white eyes shows under the lids, lashes down. Her mouth, eyebrows, nose, cheeks and hair do not change.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-a/in/f03b.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-a/out/03b-e-low.png",
+   "aspect": "1:1"
+  },
+  {
+   "id": "03-hands-tight",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, dim warm light, matte texture, style and every object exactly where it is. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text. Change ONLY this: her two hands at her chest grip the pink sari pallu TIGHTER and twist it a little: the fingers curl in harder, knuckles a bit more bent, the cloth between her fists twisted into a tighter fold. Same hands, same size and place, five fingers each, the glass bangles and the dark burn mark on the wrist on the picture left stay. Her face, hair, braid, blouse and the room do not change.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S3-03a.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-a/out/03-hands-tight.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "03-hands-mid",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, dim warm light, matte texture, style and every object exactly where it is. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text. Change ONLY this: her two hands at her chest grip the pink sari pallu a LITTLE tighter: the fingers curl in slightly more, the cloth fold between her fists pulled a bit tighter. Same hands, same size and place, five fingers each, the glass bangles and the dark burn mark on the wrist on the picture left stay. Her face, hair, braid, blouse and the room do not change.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S3-03a.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-a/out/03-hands-mid.png",
+   "aspect": "9:16"
+  }
+ ]
+}

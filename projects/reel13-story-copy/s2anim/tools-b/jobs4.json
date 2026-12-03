@@ -1,0 +1,44 @@
+{
+ "jobs": [
+  {
+   "id": "02-g1",
+   "prompt": "Image 1 is an approved frame of our anime short. Image 2 is a ROUGH cut-and-shift GUIDE made from image 1: it shows only WHERE the big boy's head, neck and shoulders must be (it has seams and a doubled edge: ignore those). Return image 1 redrawn cleanly with the big boy's head, neck and shoulders at EXACTLY the position, height and tilt they have in image 2, not one step further: he leans a little toward the small boy. His eyes look down sideways at the small boy's burnt food, his mouth CLOSED in the same smug smirk as image 1. His folded forearms, hands and black watch stay on the desk where they are in image 1, joined naturally to his shoulders; same size, same white shirt, same hair, no seams, no doubled lines. Everything else exactly as image 1: the small boy on the left (face, hair, hands, food, lid, cloth), the tiffin stack, the desks, the room and the children behind. Anatomically possible. No text.",
+   "refs": [
+    "projects/reel13-story-copy/s2anim/tools-b/base02c.png",
+    "projects/reel13-story-copy/s2anim/tools-b/guide-g1.png"
+   ],
+   "out": "projects/reel13-story-copy/s2anim/shots/02/raw/g1.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "02-g2",
+   "prompt": "Image 1 is an approved frame of our anime short. Image 2 is a ROUGH cut-and-shift GUIDE made from image 1: it shows only WHERE the big boy's head, neck and shoulders must be (it has seams and a doubled edge: ignore those). Return image 1 redrawn cleanly with the big boy's head, neck and shoulders at EXACTLY the position, height and tilt they have in image 2, not one step further: he leans a little toward the small boy. His eyes look down sideways at the small boy's burnt food, his mouth CLOSED in the same smug smirk as image 1. His folded forearms, hands and black watch stay on the desk where they are in image 1, joined naturally to his shoulders; same size, same white shirt, same hair, no seams, no doubled lines. Everything else exactly as image 1: the small boy on the left (face, hair, hands, food, lid, cloth), the tiffin stack, the desks, the room and the children behind. Anatomically possible. No text.",
+   "refs": [
+    "projects/reel13-story-copy/s2anim/tools-b/base02c.png",
+    "projects/reel13-story-copy/s2anim/tools-b/guide-g2.png"
+   ],
+   "out": "projects/reel13-story-copy/s2anim/shots/02/raw/g2.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "02-gK",
+   "prompt": "Image 1 is an approved frame of our anime short. Image 2 is a ROUGH cut-and-shift GUIDE made from image 1: it shows only WHERE the big boy's head, neck and shoulders must be (it has seams and a doubled edge: ignore those). Return image 1 redrawn cleanly with the big boy's head, neck and shoulders at EXACTLY the position, height and tilt they have in image 2, not one step further: he leans a little toward the small boy. His eyes look down sideways at the small boy's burnt food, his mouth CLOSED in the same smug smirk as image 1. His folded forearms, hands and black watch stay on the desk where they are in image 1, joined naturally to his shoulders; same size, same white shirt, same hair, no seams, no doubled lines. Everything else exactly as image 1: the small boy on the left (face, hair, hands, food, lid, cloth), the tiffin stack, the desks, the room and the children behind. Anatomically possible. No text.",
+   "refs": [
+    "projects/reel13-story-copy/s2anim/tools-b/base02c.png",
+    "projects/reel13-story-copy/s2anim/tools-b/guide-gK.png"
+   ],
+   "out": "projects/reel13-story-copy/s2anim/shots/02/raw/gK.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "02-gKb",
+   "prompt": "Image 1 is an approved frame of our anime short. Image 2 is a ROUGH cut-and-shift GUIDE made from image 1: it shows only WHERE the big boy's head, neck and shoulders must be (it has seams and a doubled edge: ignore those). Return image 1 redrawn cleanly with the big boy's head, neck and shoulders at EXACTLY the position, height and tilt they have in image 2, not one step further: he leans a little toward the small boy. His eyes look down sideways at the small boy's burnt food, his mouth CLOSED in the same smug smirk as image 1. His folded forearms, hands and black watch stay on the desk where they are in image 1, joined naturally to his shoulders; same size, same white shirt, same hair, no seams, no doubled lines. Everything else exactly as image 1: the small boy on the left (face, hair, hands, food, lid, cloth), the tiffin stack, the desks, the room and the children behind. Anatomically possible. No text.",
+   "refs": [
+    "projects/reel13-story-copy/s2anim/tools-b/base02c.png",
+    "projects/reel13-story-copy/s2anim/tools-b/guide-gK.png"
+   ],
+   "out": "projects/reel13-story-copy/s2anim/shots/02/raw/gKb.png",
+   "aspect": "9:16"
+  }
+ ]
+}

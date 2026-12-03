@@ -1,0 +1,31 @@
+{
+ "jobs": [
+  {
+   "id": "06-torn",
+   "out": "projects/reel13-story-copy/s1anim/work-a/06/v2/torn.png",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Change ONLY this: the TOP burnt roti (the big half-moon on top of the stack) has been TORN: a piece about the size of a child's palm is missing from its upper right part, near its pointed upper tip (the area about 60 to 140 px down and left of the tip). The missing piece leaves a ragged, torn, bread-like edge with small soft fibres, and through the gap you see the second burnt roti underneath, a little darker and in shadow. The rest of the top roti keeps every crack, burn mark and its outline exactly as it is. The hand, the box, the aloo, the lid and the cloth do not change. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text.",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-06a.png"
+   ]
+  },
+  {
+   "id": "06-clean",
+   "out": "projects/reel13-story-copy/s1anim/work-a/06/v2/clean.png",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Change ONLY this: REMOVE the boy's hand and arm completely. Where the hand was, show what is behind it, continuing exactly what is around it: the steel lid's left part and its rim, the box's left wall and rim, the cloth and the left part of the top burnt roti with the same black crust and cracks as the rest of it. Everything else stays exactly as it is. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text.",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-06a.png"
+   ]
+  },
+  {
+   "id": "06-end",
+   "out": "projects/reel13-story-copy/s1anim/work-a/06/v2/end.png",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Change ONLY this: REMOVE the boy's hand and arm completely and show what is behind it (the lid's left part, the box's left wall and rim, the left part of the top roti). On the top roti, the black burnt crust has been SCRAPED off along a narrow strip where his fingertips were dragged: the strip runs from where his lowest fingertip was (about x 205, y 845) to the LEFT toward the box's left wall, about 120 px long and 40 px wide, and in it the roti is lighter golden-brown with a few dark specks. At the left end of the strip, against the box's left wall, a small heap of black charred crumbs and flakes sits on the roti. The rest of the roti keeps every crack and burn mark exactly as it is. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text.",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S1-06a.png"
+   ]
+  }
+ ]
+}

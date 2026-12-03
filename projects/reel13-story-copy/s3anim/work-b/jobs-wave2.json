@@ -1,0 +1,24 @@
+{
+ "jobs": [
+  {
+   "id": "05-mid1",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text. Change ONLY this: the boy's two hands are one third of the way from their position in image 1 to their position in image 2: rising toward the bundle's two sides, open, fingers starting to curve to grip, not touching it yet (mid2: almost touching). Child hands, five fingers each, bare forearms, short sleeves. The red checked bundle, the mother's hands and bangles, his head, face, shirt, backpack and body stay EXACTLY as image 1. Eyes dry, no tears.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-b/out05/start.png",
+    "projects/reel13-story-copy/board/frames/S3-05a.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-b/out05/mid1.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "05-mid2",
+   "prompt": "IN-PLACE EDIT of image 1, a frame from our anime film. Return the SAME picture: same framing and size, same camera, same line art, colours, light, texture, style and every object exactly where it is. Everything else stays pixel-identical. Do not crop, zoom, shift, recolour or restyle anything. No text. Change ONLY this: the boy's two hands are two thirds of the way from their position in image 1 to their position in image 2: rising toward the bundle's two sides, open, fingers starting to curve to grip, not touching it yet (mid2: almost touching). Child hands, five fingers each, bare forearms, short sleeves. The red checked bundle, the mother's hands and bangles, his head, face, shirt, backpack and body stay EXACTLY as image 1. Eyes dry, no tears.",
+   "refs": [
+    "projects/reel13-story-copy/s3anim/work-b/out05/start.png",
+    "projects/reel13-story-copy/board/frames/S3-05a.png"
+   ],
+   "out": "projects/reel13-story-copy/s3anim/work-b/out05/mid2.png",
+   "aspect": "9:16"
+  }
+ ]
+}

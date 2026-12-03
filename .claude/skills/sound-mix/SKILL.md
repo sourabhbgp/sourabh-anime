@@ -50,6 +50,13 @@ Raw evidence: `docs/research/sound-learning/notes-mixing-phone.md`.
 - **Never two musics overlapping at a scene join:** the same track may run through a dip; a new track waits until the
   old one has faded out in the dip, then a beat of room tone, then the next. PROVEN (Sourabh, reel eight 2026-11-09)
 
+- **Music never drops** (Sourabh 2026-12-02, reel 13: "lower it, but never drop it, else it looks broken"): between
+  scenes, at transitions, white flashes and held beats it stays within about 8 to 10 dB of its running level, slow ramps.
+  A track's own rests (a quiet bar under a key line) count as drops: bridge each with a held copy of the chord before
+  it (averaged spectrum, soft pad, 3 dB under, crossfaded in under the decay and out under the next chord;
+  `projects/reel13-story-copy/sound/half1/build_half1.py`). Check: a dip table of the music stem in 1 s windows vs its
+  10 s running median, no dip over 6 dB except planned ones. PROVEN (reel 13, worst dip 4.5 dB)
+
 ## Bus and loudness
 
 - Pre-limiter peak at most 3 dB over the ceiling; tame loud hits on their stems. PROVEN (part 2 v2 vs v3)

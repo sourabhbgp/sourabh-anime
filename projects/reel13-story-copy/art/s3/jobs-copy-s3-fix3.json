@@ -1,0 +1,25 @@
+{
+ "board": "projects/reel13-story-copy/board",
+ "jobs": [
+  {
+   "id": "S3-01b",
+   "prompt": "EDIT this image. Keep EVERYTHING else exactly the same, pixel for pixel: the camera and framing, the head position, size and tilt, hair, face shape, ears, nose, clothes, hands, the room, the bulb, light and drawing style. Change ONLY the small boy's face in the doorway on the left: NO smile: mouth closed and flat, corners a little down, a quiet tired face, eyes on Maa at the stove. Everything else unchanged. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S3-01b.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S3-01b.png",
+   "note": "The boy appears in the doorway behind her (ref 0:57)"
+  },
+  {
+   "id": "S3-05a",
+   "prompt": "EDIT this image. Keep EVERYTHING else exactly the same, pixel for pixel: the camera and framing, the head position, size and tilt, hair, face shape, ears, nose, clothes, hands, the room, the bulb, light and drawing style. Change ONLY the hands around the checked tiffin bundle: the boy now holds it with BOTH his hands, one on each side: his right hand on the LEFT side of the bundle as now, and his LEFT hand on the RIGHT side of the bundle, coming from his own left arm behind the bundle, fingers curled under it. Maa's two hands are UNDER the bottom of the bundle, palms up, just letting go: her left hand with the green and red bangles in the middle, her right hand beside it, no burn mark on the bangle arm. Exactly four hands in total, each joined to its own arm. The bundle, the knot and both faces unchanged. No text, no watermark.",
+   "refs": [
+    "projects/reel13-story-copy/board/frames/S3-05a.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/reel13-story-copy/board/frames/S3-05a.png",
+   "note": "He takes the tiffin with both hands (ref 1:24)"
+  }
+ ]
+}

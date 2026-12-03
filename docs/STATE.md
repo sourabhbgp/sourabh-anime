@@ -1,16 +1,26 @@
-**NOW (2026-12-02): Reel 13 "Poora" (burnt tiffin), branch `reel/13-story-copy`, worktree `~/Desktop/sourabh-anime-reel13`.
-Scene 1 FINAL (v4, `projects/reel13-story-copy/s1anim/out/s1-step2-v4.mp4`). NEXT: Scene 2, same steps.
-On "resume": read `projects/reel13-story-copy/HANDOFF.md` first (approved items, Scene 2 cut list, the 10 steps,
-his lessons). Rule: copy the reference frame by frame, made Indian; our lead at ~11 + the Thoda Waqt mother, poor.**
+**NOW (2026-12-02 evening): Reel 13 "Poora" (burnt tiffin, 2:09.5) POSTED directly (not a trial) to @sourabh.anime,
+cover A, caption `projects/reel13-story-copy/CAPTION.md`. Branch `reel/13-story-copy`, worktree
+`~/Desktop/sourabh-anime-reel13`. NEXT: (1) the 24 h read with the reel-analytics skill (skip, completion, shares,
+follows; add a Reading to `docs/analytics.md`); (2) the YouTube Shorts twin if he wants it (reel skill step 13);
+(3) close-out: his yes on the delete list `projects/reel13-story-copy/CLOSE-DELETE-LIST.md` (close-out part 1), then `media.py push`/`free`, then merge
+the branch. Learnings: `projects/reel13-story-copy/LEARNINGS.md` (folded into the skills).**
 
-**NOW: Chhota Sourabh ep 01 "Ghar Ka Naya Boss" POSTED as a TRIAL reel 2026-11-27 2:11 PM IST
+## 2026-12-02: reel 13 built in one day (was NOW)
+
+- Copied the reference frame by frame, made Indian; Scene 1 v4 approved overnight, Scenes 2 to 6 and FULL v1 to v5
+  in one day with parallel agents, the orchestrator doing no hands-on work. Image throttle (429) found and fixed in
+  `scripts/codex_image.py`. Record: `projects/reel13-story-copy/HANDOFF.md` (CLOSED).
+
+## 2026-11-27: Chhota Sourabh ep 01 trial (was NOW)
+
+Chhota Sourabh ep 01 "Ghar Ka Naya Boss" POSTED as a TRIAL reel 2026-11-27 2:11 PM IST
 (https://www.instagram.com/reel/DgPRg6eNMK4/). 4 h read: 9.7K views, skip 18.9 %, completion 65 % (best ever, provisional:
 views/reach 1.66), shares 0.5/1k (very low). NEXT: re-read at ~24 h (reel-analytics): graduate if skip < ~30 % and
 completion > ~45 %. Sourabh starts a NEW project next session. Ep 02 later (his story; try the API trial route from the
 insta-upload skill). Learnings: `projects/chhota-sourabh/ep01-boss/LEARNINGS.md`.
 Storage (2026-11-27): all old projects and lab folders are on HF (MEDIA.json each; `media.py pull <folder>` restores),
 Mac 68 GB free, repo 6.5 GB. Later, his call: the 3 old worktrees (~3 GB: code-anim, studio, reel09) and HF at ~78 GB
-of a likely ~100 GB free limit (prune old drafts on HF or upgrade).**
+of a likely ~100 GB free limit (prune old drafts on HF or upgrade).
 
 ## 2026-11-27: ep 01 look and audio approved
 

@@ -1,0 +1,54 @@
+{
+ "jobs": [
+  {
+   "id": "bh-ib1",
+   "prompt": "IN-PLACE EDIT of image 1, a crop of a frame from our 2D anime film (clean ink outlines, flat cel colour). Return the SAME picture: same framing, same crop, same colours, warm sunny light, line art and style; the steel tin box, the red checked cloth, the desk and his shirt stay exactly where and as they are, same size. Do not crop, zoom, shift or restyle anything. Matte, nothing shiny. No text. Change ONLY this: his two hands only: the fingers start to slide forward over the top of the closed lid toward its front rim, pose as image 2. The lid stays closed. Thin 11-year-old boy's hands, five fingers each, the right hand on the picture left, same size, same skin colour and line style as image 1. Image 2 is only a pose guide: copy the hand pose from it, never its drawing or framing.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-c/crops/bh.png",
+    "projects/reel13-story-copy/s456anim/work-c/crops/bhg2.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-c/raw/bh-ib1.png",
+   "aspect": "3:2"
+  },
+  {
+   "id": "bh-ib2",
+   "prompt": "IN-PLACE EDIT of image 1, a crop of a frame from our 2D anime film (clean ink outlines, flat cel colour). Return the SAME picture: same framing, same crop, same colours, warm sunny light, line art and style; the steel tin box, the red checked cloth, the desk and his shirt stay exactly where and as they are, same size. Do not crop, zoom, shift or restyle anything. Matte, nothing shiny. No text. Change ONLY this: his two hands only: the fingertips reach the front rim of the closed lid, pose as image 2. The lid stays closed. Thin 11-year-old boy's hands, five fingers each, the right hand on the picture left, same size, same skin colour and line style as image 1. Image 2 is only a pose guide: copy the hand pose from it, never its drawing or framing.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-c/crops/bh.png",
+    "projects/reel13-story-copy/s456anim/work-c/crops/bhg3.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-c/raw/bh-ib2.png",
+   "aspect": "3:2"
+  },
+  {
+   "id": "bh-edge",
+   "prompt": "IN-PLACE EDIT of image 1, a crop of a frame from our 2D anime film (clean ink outlines, flat cel colour). Return the SAME picture: same framing, same crop, same colours, warm sunny light, line art and style; the steel tin box, the red checked cloth, the desk and his shirt stay exactly where and as they are, same size. Do not crop, zoom, shift or restyle anything. Matte, nothing shiny. No text. Change ONLY this: his two hands only: the fingers curl over the front rim of the closed lid and hold it, pose as image 2. The lid stays CLOSED, flat on the box. Thin 11-year-old boy's hands, five fingers each, the right hand on the picture left, same size, same skin colour and line style as image 1. Image 2 is only a pose guide: copy the hand pose from it, never its drawing or framing.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-c/crops/bh.png",
+    "projects/reel13-story-copy/s456anim/work-c/crops/bhg4.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-c/raw/bh-edge.png",
+   "aspect": "3:2"
+  },
+  {
+   "id": "bh-tight",
+   "prompt": "IN-PLACE EDIT of image 1, a crop of a frame from our 2D anime film (clean ink outlines, flat cel colour). Return the SAME picture: same framing, same crop, same colours, warm sunny light, line art and style; the steel tin box, the red checked cloth, the desk and his shirt stay exactly where and as they are, same size. Do not crop, zoom, shift or restyle anything. Matte, nothing shiny. No text. Change ONLY this: his two hands only: the fingers curl over the front rim of the closed lid and grip it TIGHTER: knuckles a little raised and tense, fingertips pressing under the rim, pose as image 2. The lid stays CLOSED, flat on the box. Thin 11-year-old boy's hands, five fingers each, the right hand on the picture left, same size, same skin colour and line style as image 1. Image 2 is only a pose guide: copy the hand pose from it, never its drawing or framing.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-c/crops/bh.png",
+    "projects/reel13-story-copy/s456anim/work-c/crops/bhg4.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-c/raw/bh-tight.png",
+   "aspect": "3:2"
+  },
+  {
+   "id": "bh-crack",
+   "prompt": "IN-PLACE EDIT of image 1, a crop of a frame from our 2D anime film (clean ink outlines, flat cel colour). Return the SAME picture: same framing, same crop, same colours, warm sunny light, line art and style; the steel tin box, the red checked cloth, the desk and his shirt stay exactly where and as they are, same size. Do not crop, zoom, shift or restyle anything. Matte, nothing shiny. No text. Change ONLY this: his two hands and the lid only: holding the front rim, he lifts the lid a TINY crack: a very thin dark gap (about the thickness of a finger nail) between the lid and the box at the front, the lid's back edge still on the box, pose as image 2 but with a thinner gap. Thin 11-year-old boy's hands, five fingers each, the right hand on the picture left, same size, same skin colour and line style as image 1. Image 2 is only a pose guide: copy the hand pose from it, never its drawing or framing.",
+   "refs": [
+    "projects/reel13-story-copy/s456anim/work-c/crops/bh.png",
+    "projects/reel13-story-copy/s456anim/work-c/crops/bhg5.png"
+   ],
+   "out": "projects/reel13-story-copy/s456anim/work-c/raw/bh-crack.png",
+   "aspect": "3:2"
+  }
+ ]
+}
