@@ -1,0 +1,16 @@
+{
+ "defaults": {
+  "aspect": "1:1"
+ },
+ "jobs": [
+  {
+   "id": "H-FA-happy",
+   "aspect": "1:1",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/betrayal-test/v2/crops/FA-happy.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/betrayal-test/v2/draw/H-FA-happy.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1 pixel for pixel: the framing, the background, his hair style, head shape and size, the cape, and his whole expression (eyes, eyebrows, open happy smile, pink cheeks), in the same anime cel style with clean outlines. Change ONLY the cut hair clippings stuck on his face: first remove every existing cut-hair stroke from his face (paint clean skin with the same skin colour and the same pink blush where it is), then draw new clippings that look like hair really sticks after a haircut: in irregular clusters, not spread evenly. THE HAIR MAP (picture left/right as we look at him): (1) a THICK CLUMP on the picture-LEFT cheek: about 20 short black cut hairs piled and crossing each other in a dense patch the size of his eye, some overlapping in little tangles, denser in the middle and thinning at its edges; (2) a SMALL BUNCH of 5 or 6 hairs stuck together just beside the nose on the picture-RIGHT side, at the side of the nostril; (3) a CLUSTER of about 8 to 10 hairs on the forehead just under the fringe, toward picture-right, some lying almost along the fringe; (4) a small cluster of 5 or 6 hairs on the chin, a little to picture-left of centre; (5) between these, only a few SCATTERED single strands: two on the picture-right cheek, one on the nose bridge, one near the picture-left jaw; (6) the rest of the skin CLEAN: the picture-right cheek mostly bare skin, the area between the eyes clean, NOTHING on the upper lip (no moustache look), nothing on the eyes or lips. Each hair is a real clipped hair: a thin tapered black stroke, short (some very short bits, some longer curved ones), each at a different angle, some slightly curved, uneven spacing. Uneven density, NOT an even pattern, NOT evenly spaced dots or strokes, NOT stubble or beard, NOT freckles. Clearly visible on a small phone screen. Nothing else changes."
+  }
+ ]
+}

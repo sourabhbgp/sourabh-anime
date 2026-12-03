@@ -1,281 +1,219 @@
 {
  "fps": 30,
- "total_frames": 577,
- "total": 19.233,
- "music_in": 330,
- "music_in_t": 11.0,
- "music_in_note": "first brush stroke lands on the barber's arm",
- "loop": "last frame (S1-08r2) hard-cuts back to the opening's frame 0 (clean face)",
- "open_reactions": {
-  "blink_twitch": [
-   25,
-   42
+ "total_frames": 463,
+ "total": 15.433,
+ "P": 201,
+ "P_t": 6.7,
+ "song_src_at_P": 64.86,
+ "song_src_at_0": 58.16,
+ "music_in": 0,
+ "music_in_t": 0.0,
+ "music_in_note": "song from frame 0 (soft fade-in), one contiguous stretch; 'aaja' on the pickup cut P",
+ "loop": "last frame hard-cuts back to the opening's frame 0 (clean face)",
+ "open": {
+  "fps": 30,
+  "frames": 105,
+  "snips": [
+   13,
+   33
   ],
-  "lips_press": 74,
-  "blink": 81,
-  "squint": 106,
-  "puff": 141,
-  "eyes_slide": 158
+  "lands": {
+   "clump1": 24,
+   "nose_tuft": 44,
+   "tuft_back": 76
+  },
+  "reactions": {
+   "light_face": 26,
+   "tightens_to": 36,
+   "cross_eyed": 42,
+   "blow": 62,
+   "tuft_hop": 64,
+   "tuft_lands_back": 76,
+   "tighten2": 77,
+   "blink": 87,
+   "eyes_slide": 89
+  },
+  "shots": {
+   "main": [
+    0,
+    105
+   ]
+  }
  },
  "shots": [
   {
    "id": "open",
    "start_frame": 0,
-   "end_frame": 176,
+   "end_frame": 105,
    "start": 0.0,
-   "end": 5.867
+   "end": 3.5,
+   "what": "one plate: hair lands, light face tightens, tuft, pff, it lands back, eyes slide to the brush"
   },
   {
    "id": "02",
-   "start_frame": 176,
-   "end_frame": 200,
-   "start": 5.867,
-   "end": 6.667
+   "start_frame": 105,
+   "end_frame": 129,
+   "start": 3.5,
+   "end": 4.3,
+   "what": "brush insert"
   },
   {
    "id": "03W",
-   "start_frame": 200,
-   "end_frame": 248,
-   "start": 6.667,
-   "end": 8.267
+   "start_frame": 129,
+   "end_frame": 177,
+   "start": 4.3,
+   "end": 5.9,
+   "what": "wide, he looks at the brush"
   },
   {
    "id": "03c",
-   "start_frame": 248,
-   "end_frame": 272,
-   "start": 8.267,
-   "end": 9.067
+   "start_frame": 177,
+   "end_frame": 201,
+   "start": 5.9,
+   "end": 6.7,
+   "what": "close stare"
   },
   {
-   "id": "betrayal",
-   "start_frame": 272,
-   "end_frame": 491,
-   "start": 9.067,
-   "end": 16.367
+   "id": "A",
+   "start_frame": 201,
+   "end_frame": 249,
+   "start": 6.7,
+   "end": 8.3,
+   "what": "pickup, he smiles"
   },
   {
-   "id": "betrayal-A",
-   "what": "pickup (S1-04Wr2 wide)",
-   "start_frame": 272,
-   "end_frame": 320,
-   "start": 9.067,
-   "end": 10.667
+   "id": "B",
+   "start_frame": 249,
+   "end_frame": 329,
+   "start": 8.3,
+   "end": 10.967,
+   "what": "3 strokes on the barber's own forearm"
   },
   {
-   "id": "betrayal-B",
-   "what": "3 strokes on his own arm (S1-05r1)",
-   "start_frame": 320,
-   "end_frame": 392,
-   "start": 10.667,
-   "end": 13.067
+   "id": "C",
+   "start_frame": 329,
+   "end_frame": 359,
+   "start": 10.967,
+   "end": 11.967
   },
   {
-   "id": "betrayal-C",
-   "what": "set-down, wide (S1-04Wr2)",
-   "start_frame": 392,
-   "end_frame": 428,
-   "start": 13.067,
-   "end": 14.267
+   "id": "D",
+   "start_frame": 359,
+   "end_frame": 379,
+   "start": 11.967,
+   "end": 12.633
   },
   {
-   "id": "betrayal-D",
-   "what": "looks up at barber (S1-06r1)",
-   "start_frame": 428,
-   "end_frame": 455,
-   "start": 14.267,
-   "end": 15.167
+   "id": "E",
+   "start_frame": 379,
+   "end_frame": 403,
+   "start": 12.633,
+   "end": 13.433
   },
   {
-   "id": "betrayal-E",
-   "what": "looks back at the brush (S1-07r1)",
-   "start_frame": 455,
-   "end_frame": 491,
-   "start": 15.167,
-   "end": 16.367
-  },
-  {
-   "id": "08r1",
-   "start_frame": 491,
-   "end_frame": 531,
-   "start": 16.367,
-   "end": 17.7
-  },
-  {
-   "id": "08r2",
-   "start_frame": 531,
-   "end_frame": 577,
-   "start": 17.7,
-   "end": 19.233
+   "id": "last",
+   "start_frame": 403,
+   "end_frame": 463,
+   "start": 13.433,
+   "end": 15.433
   }
  ],
  "sfx": [
   {
    "sound": "snip",
-   "frame": 8,
-   "t": 0.267,
+   "frame": 13,
+   "t": 0.433,
    "n": 1,
-   "note": "blades close, cut hair falls"
+   "close": true,
+   "note": "right at his ear, hair falls"
   },
   {
    "sound": "snip",
-   "frame": 42,
-   "t": 1.4,
+   "frame": 33,
+   "t": 1.1,
    "n": 2,
-   "note": "blades close, cut hair falls"
+   "close": true,
+   "note": "right at his ear, the nose tuft falls"
   },
   {
-   "sound": "snip",
-   "frame": 77,
-   "t": 2.567,
-   "n": 3,
-   "note": "blades close, cut hair falls"
+   "sound": "snip_soft",
+   "frame": 143,
+   "t": 4.767,
+   "note": "barber cuts on while he stares at the brush"
   },
   {
-   "sound": "snip",
-   "frame": 112,
-   "t": 3.733,
-   "n": 4,
-   "note": "blades close, cut hair falls"
+   "sound": "snip_soft",
+   "frame": 167,
+   "t": 5.567,
+   "note": "barber cuts on while he stares at the brush"
   },
   {
-   "sound": "tick",
-   "frame": 27,
-   "t": 0.9,
-   "note": "hair lands on his face"
-  },
-  {
-   "sound": "tick",
-   "frame": 37,
-   "t": 1.233,
-   "note": "hair lands on his face"
-  },
-  {
-   "sound": "tick",
-   "frame": 49,
-   "t": 1.633,
-   "note": "hair lands on his face"
-  },
-  {
-   "sound": "tick",
-   "frame": 57,
-   "t": 1.9,
-   "note": "hair lands on his face"
-  },
-  {
-   "sound": "tick",
-   "frame": 74,
-   "t": 2.467,
-   "note": "hair lands on his face"
-  },
-  {
-   "sound": "tick",
-   "frame": 82,
-   "t": 2.733,
-   "note": "hair lands on his face"
-  },
-  {
-   "sound": "tick",
-   "frame": 93,
-   "t": 3.1,
-   "note": "hair lands on his face"
-  },
-  {
-   "sound": "tick",
-   "frame": 104,
-   "t": 3.467,
-   "note": "hair lands on his face"
-  },
-  {
-   "sound": "tick",
-   "frame": 110,
-   "t": 3.667,
-   "note": "hair lands on his face"
-  },
-  {
-   "sound": "tick",
-   "frame": 129,
-   "t": 4.3,
-   "note": "hair lands on his face"
-  },
-  {
-   "sound": "tick",
-   "frame": 135,
-   "t": 4.5,
-   "note": "hair lands on his face"
-  },
-  {
-   "sound": "tick",
-   "frame": 150,
-   "t": 5.0,
-   "note": "hair lands on his face"
-  },
-  {
-   "sound": "puff",
-   "frame": 142,
-   "t": 4.733,
-   "note": "tiny puff at the hair on his lip"
+   "sound": "snip_soft",
+   "frame": 189,
+   "t": 6.3,
+   "note": "barber cuts on while he stares at the brush"
   },
   {
    "sound": "pickup",
-   "frame": 282,
-   "t": 9.4,
+   "frame": 211,
+   "t": 7.033,
    "note": "hand grips the brush"
   },
   {
    "sound": "stroke",
-   "frame": 330,
-   "t": 11.0,
+   "frame": 275,
+   "t": 9.167,
    "n": 1,
-   "note": "bristles land at the elbow"
+   "note": "bristles run along the barber's own forearm, wrist to elbow"
   },
   {
    "sound": "stroke",
-   "frame": 346,
-   "t": 11.533,
+   "frame": 291,
+   "t": 9.7,
    "n": 2,
-   "note": "bristles land at the elbow"
+   "note": "bristles run along the barber's own forearm, wrist to elbow"
   },
   {
    "sound": "stroke",
-   "frame": 362,
-   "t": 12.067,
+   "frame": 307,
+   "t": 10.233,
    "n": 3,
-   "note": "bristles land at the elbow"
+   "note": "bristles run along the barber's own forearm, wrist to elbow"
   },
   {
    "sound": "setdown",
-   "frame": 401,
-   "t": 13.367,
-   "note": "brush knocks the counter, frame-0 spot"
+   "frame": 338,
+   "t": 11.267,
+   "note": "brush knocks the counter"
   },
   {
    "sound": "setdown_bounce",
-   "frame": 406,
-   "t": 13.533
+   "frame": 343,
+   "t": 11.433
   },
   {
    "sound": "snip_soft",
-   "frame": 214,
-   "t": 7.133,
-   "note": "barber cuts on while he stares at the brush"
-  },
-  {
-   "sound": "snip_soft",
-   "frame": 238,
-   "t": 7.933,
-   "note": "barber cuts on while he stares at the brush"
-  },
-  {
-   "sound": "snip_soft",
-   "frame": 260,
-   "t": 8.667,
-   "note": "scissors at the top of frame close"
-  },
-  {
-   "sound": "snip_soft",
-   "frame": 553,
-   "t": 18.433,
+   "frame": 413,
+   "t": 13.767,
    "note": "barber cuts on, cold"
   }
- ]
+ ],
+ "picture_beats": {
+  "open": {
+   "light_face": 26,
+   "tightens_to": 36,
+   "cross_eyed": 42,
+   "blow": 62,
+   "tuft_hop": 64,
+   "tuft_lands_back": 76,
+   "tighten2": 77,
+   "blink": 87,
+   "eyes_slide": 89
+  },
+  "smile": 223,
+  "end_blow": 429,
+  "end_tuft_hop": 431,
+  "end_tuft_back": 441
+ },
+ "sounds_note": "only scissors and brush sounds: no bed, no ticks, no breath, no pff"
 }

@@ -1,0 +1,71 @@
+{
+ "defaults": {
+  "aspect": "1:1"
+ },
+ "jobs": [
+  {
+   "id": "clean-FA",
+   "prompt": "Square close crop of an anime frame. Edit this image only: remove EVERY loose cut-hair clipping, dark hair clump, stubble tick and dark speck from the boy's face skin (forehead, eyelids, cheeks, nose, chin, jaw) so all his face skin is clean, smooth, flat warm cel colour with its normal soft shading and blush. Keep EVERYTHING else exactly identical and in exactly the same place: the face shape and outline, both eyes (one amber, one brown), irises, eye highlights, eyelids, eyebrows, nose line, mouth and the exact expression, his black head hair and fringe, ears, the cape and the hairs on the cape, any hand, the chair and background, the framing, colours and the clean anime line style. Do not redraw, restyle, move, zoom or crop anything. Eyes dry as they are now, no tears, no wet streaks.",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/final/v6/end/clean/in/FA.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/final/v6/end/clean/out/FA.png"
+  },
+  {
+   "id": "clean-FA-happy",
+   "prompt": "Square close crop of an anime frame. Edit this image only: remove EVERY loose cut-hair clipping, dark hair clump, stubble tick and dark speck from the boy's face skin (forehead, eyelids, cheeks, nose, chin, jaw) so all his face skin is clean, smooth, flat warm cel colour with its normal soft shading and blush. Keep EVERYTHING else exactly identical and in exactly the same place: the face shape and outline, both eyes (one amber, one brown), irises, eye highlights, eyelids, eyebrows, nose line, mouth and the exact expression, his black head hair and fringe, ears, the cape and the hairs on the cape, any hand, the chair and background, the framing, colours and the clean anime line style. Do not redraw, restyle, move, zoom or crop anything. Eyes dry as they are now, no tears, no wet streaks.",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/final/v6/end/clean/in/FA-happy.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/final/v6/end/clean/out/FA-happy.png"
+  },
+  {
+   "id": "clean-FA-sad",
+   "prompt": "Square close crop of an anime frame. Edit this image only: remove EVERY loose cut-hair clipping, dark hair clump, stubble tick and dark speck from the boy's face skin (forehead, eyelids, cheeks, nose, chin, jaw) so all his face skin is clean, smooth, flat warm cel colour with its normal soft shading and blush. Keep EVERYTHING else exactly identical and in exactly the same place: the face shape and outline, both eyes (one amber, one brown), irises, eye highlights, eyelids, eyebrows, nose line, mouth and the exact expression, his black head hair and fringe, ears, the cape and the hairs on the cape, any hand, the chair and background, the framing, colours and the clean anime line style. Do not redraw, restyle, move, zoom or crop anything. Eyes dry as they are now, no tears, no wet streaks.",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/final/v6/end/clean/in/FA-sad.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/final/v6/end/clean/out/FA-sad.png"
+  },
+  {
+   "id": "clean-FC-down",
+   "prompt": "Square close crop of an anime frame. Edit this image only: remove EVERY loose cut-hair clipping, dark hair clump, stubble tick and dark speck from the boy's face skin (forehead, eyelids, cheeks, nose, chin, jaw) so all his face skin is clean, smooth, flat warm cel colour with its normal soft shading and blush. Keep EVERYTHING else exactly identical and in exactly the same place: the face shape and outline, both eyes (one amber, one brown), irises, eye highlights, eyelids, eyebrows, nose line, mouth and the exact expression, his black head hair and fringe, ears, the cape and the hairs on the cape, any hand, the chair and background, the framing, colours and the clean anime line style. Do not redraw, restyle, move, zoom or crop anything. Eyes: no tear on any cheek and no drop hanging under any eyelid (remove them, clean skin there); instead the eyes are brimming: a bright wet waterline along each lower eyelid inside the eye and slightly bigger eye highlights, nothing spilling.",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/final/v6/end/clean/in/FC-down.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/final/v6/end/clean/out/FC-down.png"
+  },
+  {
+   "id": "clean-FD-up",
+   "prompt": "Square close crop of an anime frame. Edit this image only: remove EVERY loose cut-hair clipping, dark hair clump, stubble tick and dark speck from the boy's face skin (forehead, eyelids, cheeks, nose, chin, jaw) so all his face skin is clean, smooth, flat warm cel colour with its normal soft shading and blush. Keep EVERYTHING else exactly identical and in exactly the same place: the face shape and outline, both eyes (one amber, one brown), irises, eye highlights, eyelids, eyebrows, nose line, mouth and the exact expression, his black head hair and fringe, ears, the cape and the hairs on the cape, any hand, the chair and background, the framing, colours and the clean anime line style. Do not redraw, restyle, move, zoom or crop anything. Eyes: no tear on any cheek and no drop hanging under any eyelid (remove them, clean skin there); instead the eyes are brimming: a bright wet waterline along each lower eyelid inside the eye and slightly bigger eye highlights, nothing spilling.",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/final/v6/end/clean/in/FD-up.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/final/v6/end/clean/out/FD-up.png"
+  },
+  {
+   "id": "clean-S1-03Wr1",
+   "prompt": "Square close crop of an anime frame. Edit this image only: remove EVERY loose cut-hair clipping, dark hair clump, stubble tick and dark speck from the boy's face skin (forehead, eyelids, cheeks, nose, chin, jaw) so all his face skin is clean, smooth, flat warm cel colour with its normal soft shading and blush. Keep EVERYTHING else exactly identical and in exactly the same place: the face shape and outline, both eyes (one amber, one brown), irises, eye highlights, eyelids, eyebrows, nose line, mouth and the exact expression, his black head hair and fringe, ears, the cape and the hairs on the cape, any hand, the chair and background, the framing, colours and the clean anime line style. Do not redraw, restyle, move, zoom or crop anything. Eyes dry as they are now, no tears, no wet streaks.",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/final/v6/end/clean/in/S1-03Wr1.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/final/v6/end/clean/out/S1-03Wr1.png"
+  },
+  {
+   "id": "clean-S1-03r1",
+   "prompt": "Square close crop of an anime frame. Edit this image only: remove EVERY loose cut-hair clipping, dark hair clump, stubble tick and dark speck from the boy's face skin (forehead, eyelids, cheeks, nose, chin, jaw) so all his face skin is clean, smooth, flat warm cel colour with its normal soft shading and blush. Keep EVERYTHING else exactly identical and in exactly the same place: the face shape and outline, both eyes (one amber, one brown), irises, eye highlights, eyelids, eyebrows, nose line, mouth and the exact expression, his black head hair and fringe, ears, the cape and the hairs on the cape, any hand, the chair and background, the framing, colours and the clean anime line style. Do not redraw, restyle, move, zoom or crop anything. Eyes dry as they are now, no tears, no wet streaks.",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/final/v6/end/clean/in/S1-03r1.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/final/v6/end/clean/out/S1-03r1.png"
+  },
+  {
+   "id": "clean-S1-08r2",
+   "prompt": "Square close crop of an anime frame. Edit this image only: remove EVERY loose cut-hair clipping, dark hair clump, stubble tick and dark speck from the boy's face skin (forehead, eyelids, cheeks, nose, chin, jaw) so all his face skin is clean, smooth, flat warm cel colour with its normal soft shading and blush. Keep EVERYTHING else exactly identical and in exactly the same place: the face shape and outline, both eyes (one amber, one brown), irises, eye highlights, eyelids, eyebrows, nose line, mouth and the exact expression, his black head hair and fringe, ears, the cape and the hairs on the cape, any hand, the chair and background, the framing, colours and the clean anime line style. Do not redraw, restyle, move, zoom or crop anything. Eyes: no tear on any cheek and no drop hanging under any eyelid (remove them, clean skin there); instead the eyes are brimming: a bright wet waterline along each lower eyelid inside the eye and slightly bigger eye highlights, nothing spilling.",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/final/v6/end/clean/in/S1-08r2.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/final/v6/end/clean/out/S1-08r2.png"
+  }
+ ]
+}

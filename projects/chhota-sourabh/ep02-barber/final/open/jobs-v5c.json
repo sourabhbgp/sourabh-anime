@@ -1,0 +1,31 @@
+{
+ "jobs": [
+  {
+   "id": "CB1",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1 pixel for pixel: the framing, the background, the red barber chair, the boy's head, face, expression, eyes, ears, black hair, neck, the barber's shirt at the right edge, the white cape's colour and its gathered collar around the neck, the small black cut-hair bits lying on the cape, same anime cel style with clean outlines, same colours. Change ONLY the white barber cape below the collar and the boy's shoulders under it. No hand, no fingers and no skin are visible anywhere: both of his hands stay completely hidden UNDER the cape, the cape has no opening. Under the cape, the boy has started to push his picture-left hand up toward his itchy face: a clear rounded fist-sized LUMP pushes the cloth outward from inside at the middle of his chest (about one third of the way down from the collar to the bottom edge of the picture, a little picture-left of the centre line). The cloth is stretched smooth over the lump with a small highlight on top and a soft shadow under it, and three or four tension folds run from the lump toward the collar and toward the picture-left shoulder. Both shoulders are raised a little (the cape's shoulder line sits slightly higher against the red chair than in image 1). The lump must be clearly readable on a small phone screen. Nothing else changes.",
+   "aspect": "1:1",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/final/open/crops/cape.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/final/open/draw/CB1.png"
+  },
+  {
+   "id": "CB2",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1 pixel for pixel: the framing, the background, the red barber chair, the boy's head, face, expression, eyes, ears, black hair, neck, the barber's shirt at the right edge, the white cape's colour and its gathered collar around the neck, the small black cut-hair bits lying on the cape, same anime cel style with clean outlines, same colours. Change ONLY the white barber cape below the collar and the boy's shoulders under it. No hand, no fingers and no skin are visible anywhere: both of his hands stay completely hidden UNDER the cape, the cape has no opening. Under the cape, the boy pushes his picture-left fist UP hard toward his itchy face but cannot get it out: a big clear rounded fist-sized LUMP pushes the cloth outward from inside HIGH on his chest, just below the gathered collar and a little picture-left of the centre line, almost touching the collar. The cloth is pulled tight and smooth over the lump with a highlight on top and a soft shadow under it; strong straight tension folds run from the lump down to the bottom corners of the cape and the cloth below it is pulled upward. Both shoulders are HUNCHED UP toward his ears: the cape's shoulder line on both sides sits clearly higher against the red chair than in image 1 and the collar is pushed up closer to the chin. The lump and the hunched shoulders must be clearly readable on a small phone screen. Nothing else changes.",
+   "aspect": "1:1",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/final/open/crops/cape.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/final/open/draw/CB2.png"
+  },
+  {
+   "id": "CB3",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1 pixel for pixel: the framing, the background, the red barber chair, the boy's head, face, expression, eyes, ears, black hair, neck, the barber's shirt at the right edge, the white cape's colour and its gathered collar around the neck, the small black cut-hair bits lying on the cape, same anime cel style with clean outlines, same colours. Change ONLY the white barber cape below the collar and the boy's shoulders under it. No hand, no fingers and no skin are visible anywhere: both of his hands stay completely hidden UNDER the cape, the cape has no opening. Under the cape, the boy wriggles his fist around trying to reach his itchy face but cannot get it out: a big clear rounded fist-sized LUMP pushes the cloth outward from inside HIGH on his chest, just below the gathered collar and clearly to the picture-RIGHT of the centre line, with a second smaller elbow bump lower down on the picture-left side of the cape. The cloth is pulled tight and smooth over the lump with a highlight on top and a soft shadow under it; tension folds run diagonally from the lump to the picture-left bottom corner. Both shoulders are HUNCHED UP toward his ears, the picture-right shoulder a little higher than the picture-left one: the cape's shoulder line sits clearly higher against the red chair than in image 1. The lump and the hunched shoulders must be clearly readable on a small phone screen. Nothing else changes.",
+   "aspect": "1:1",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/final/open/crops/cape.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/final/open/draw/CB3.png"
+  }
+ ]
+}

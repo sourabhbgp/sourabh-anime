@@ -1,0 +1,23 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "DB0",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/betrayal-test/reg/DB1.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/betrayal-test/draw/DB0-raw.png",
+   "prompt": "Edit image 1 in place. It is one drawing of an animation: keep EVERYTHING identical to image 1 pixel for pixel: the same camera, framing and size, the whole barber shop, the boy in the red chair exactly as image 1, the barber's head, face, moustache, body, shirt, towel, trousers and shoes, and his LEFT forearm held out level in front of his belt with the steel kada and red thread on the LEFT wrist, all exactly as image 1; the same anime cel style, sharp clean outlines. ONLY the barber's RIGHT upper arm, forearm, right hand and the shaving brush change. The pose: the START of a stroke, the brush further toward his LEFT ELBOW than in image 1: the white bristles pressed on his left arm right AT the elbow joint, at the far picture-right end of the forearm; his right hand and forearm cross in front of his chest further to picture right and a little higher than in image 1. ONE brush only (white bristles, red handle) held by the red handle in his right hand, five fingers, the arm joined naturally to his right shoulder. Nothing passes through anything; where the arm or brush was and is no longer, draw what is behind it (shirt, wall, floor)."
+  },
+  {
+   "id": "DB3",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/betrayal-test/reg/DB2.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/betrayal-test/draw/DB3-raw.png",
+   "prompt": "Edit image 1 in place. It is one drawing of an animation: keep EVERYTHING identical to image 1 pixel for pixel: the same camera, framing and size, the whole barber shop, the boy in the red chair exactly as image 1, the barber's head, face, moustache, body, shirt, towel, trousers and shoes, and his LEFT forearm held out level in front of his belt with the steel kada and red thread on the LEFT wrist, all exactly as image 1; the same anime cel style, sharp clean outlines. ONLY the barber's RIGHT upper arm, forearm, right hand and the shaving brush change. The pose: the END of a stroke, follow-through: the brush has swept right off the end of his left arm and is in the air just beyond the fingertips of his left hand (further to picture left and a little lower than in image 1), bristles bent back by the flick. A few small CLUMPS of black cut hair fly off ahead of the bristles into the air toward picture left and down. ONE brush only (white bristles, red handle) held by the red handle in his right hand, five fingers, the arm joined naturally to his right shoulder. Nothing passes through anything; where the arm or brush was and is no longer, draw what is behind it (shirt, wall, floor)."
+  }
+ ]
+}

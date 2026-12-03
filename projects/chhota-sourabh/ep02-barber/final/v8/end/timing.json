@@ -1,0 +1,39 @@
+{
+ "fps": 30,
+ "frames": 134,
+ "note": "relative to the first ending frame (= P+128, right after v6-arm's B); 08r1 dropped",
+ "shots": {
+  "C": 0,
+  "D": 30,
+  "E": 50,
+  "last": 74
+ },
+ "setdown": 9,
+ "bounce": 14,
+ "release": 18,
+ "E_cut_note": "E starts 50 frames after B ends = P+178, the second 'kaahe ghabraaye'",
+ "snip_soft": [
+  84
+ ],
+ "tuft_hop": 102,
+ "tuft_back": 112,
+ "blow": 100,
+ "loop": "last frame hard-cuts to the opening's frame 0",
+ "pre": {
+  "frames": 144,
+  "shots": {
+   "02": 0,
+   "03W": 24,
+   "03c": 72,
+   "A": 96
+  },
+  "grab": 106,
+  "smile": 118,
+  "snip_soft": [
+   38,
+   62,
+   84
+  ],
+  "P": 96
+ }
+}

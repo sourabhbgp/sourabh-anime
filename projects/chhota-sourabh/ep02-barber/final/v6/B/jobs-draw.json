@@ -1,0 +1,55 @@
+{
+ "defaults": {
+  "aspect": "9:16",
+  "refs": [
+   "projects/chhota-sourabh/ep02-barber/final/v6/B/keys/key-a.png"
+  ]
+ },
+ "jobs": [
+  {
+   "id": "B-P-clean",
+   "out": "projects/chhota-sourabh/ep02-barber/final/v6/B/draw/P-clean-raw.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1: same camera, same framing, same scale and position of everything, same room, same boy, same barber's head, body, shirt, towel and trousers, same style and colours. Change ONLY this: remove every cut black hair stuck on the barber's outstretched left forearm and hand, so that forearm is clean smooth skin (keep its outline, shading and the kada and red thread exactly). The brush and his right hand stay exactly where they are. Nothing else changes. One brush only (red handle, white round bristles). The barber has exactly two hands; steel kada and red thread stay on his LEFT wrist (the outstretched arm). No text."
+  },
+  {
+   "id": "B-DE1",
+   "out": "projects/chhota-sourabh/ep02-barber/final/v6/B/draw/DE1-raw.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1: same camera, same framing, same scale and position of everything, same room, same boy, same barber's head, body, shirt, towel and trousers, same style and colours. Change ONLY this: the barber's LEFT forearm is still rising: his left elbow stays at the same place but the forearm hangs angled DOWN about 35 degrees (the hand lower than the elbow, near the height of his belt, palm down, fingers relaxed), the kada and red thread on that wrist; where the forearm was there is now plain mint wall and window. His RIGHT hand holds the red brush higher, near his own shoulder height, bristles up, not touching anything. He looks down toward his left forearm. Nothing else changes. One brush only (red handle, white round bristles). The barber has exactly two hands; steel kada and red thread stay on his LEFT wrist (the outstretched arm). No text."
+  },
+  {
+   "id": "B-DE2",
+   "out": "projects/chhota-sourabh/ep02-barber/final/v6/B/draw/DE2-raw.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1: same camera, same framing, same scale and position of everything, same room, same boy, same barber's head, body, shirt, towel and trousers, same style and colours. Change ONLY this: the barber's RIGHT hand with the brush is raised higher: the white bristles are about one hand-length above the left wrist (not touching the arm), the same grip on the red handle. The outstretched left forearm stays exactly as it is. Nothing else changes. One brush only (red handle, white round bristles). The barber has exactly two hands; steel kada and red thread stay on his LEFT wrist (the outstretched arm). No text."
+  },
+  {
+   "id": "B-DS1",
+   "out": "projects/chhota-sourabh/ep02-barber/final/v6/B/draw/DS1-raw.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1: same camera, same framing, same scale and position of everything, same room, same boy, same barber's head, body, shirt, towel and trousers, same style and colours. Change ONLY this: the barber's RIGHT hand presses the brush down onto the TOP of his outstretched left forearm just behind the kada (the wrist end, on the elbow side of the kada): the white bristles touch the skin and splay out flat a little, a few cut hairs flicking up from under the bristles. The left forearm stays exactly as it is. Nothing else changes. One brush only (red handle, white round bristles). The barber has exactly two hands; steel kada and red thread stay on his LEFT wrist (the outstretched arm). No text."
+  },
+  {
+   "id": "B-DS2",
+   "out": "projects/chhota-sourabh/ep02-barber/final/v6/B/draw/DS2-raw.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1: same camera, same framing, same scale and position of everything, same room, same boy, same barber's head, body, shirt, towel and trousers, same style and colours. Change ONLY this: the barber's RIGHT hand has slid the brush along the TOP of his outstretched left forearm to the MIDDLE of the forearm (halfway between the kada and the elbow): the white bristles press on the skin, bent and dragged toward the elbow, cut hairs flicking up off the arm behind them. The left forearm stays exactly as it is. Nothing else changes. One brush only (red handle, white round bristles). The barber has exactly two hands; steel kada and red thread stay on his LEFT wrist (the outstretched arm). No text."
+  },
+  {
+   "id": "B-DS3",
+   "out": "projects/chhota-sourabh/ep02-barber/final/v6/B/draw/DS3-raw.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1: same camera, same framing, same scale and position of everything, same room, same boy, same barber's head, body, shirt, towel and trousers, same style and colours. Change ONLY this: the barber's RIGHT hand has swept the brush along the TOP of his outstretched left forearm to just before the ELBOW (the end of the stroke, at the gingham sleeve's edge side but on the bare forearm): the white bristles press on the skin, bent toward the elbow, a little puff of cut hairs flying up off the arm. His right forearm and hand are moved toward the elbow accordingly. The left forearm stays exactly as it is. Nothing else changes. One brush only (red handle, white round bristles). The barber has exactly two hands; steel kada and red thread stay on his LEFT wrist (the outstretched arm). No text."
+  },
+  {
+   "id": "B-DS4",
+   "out": "projects/chhota-sourabh/ep02-barber/final/v6/B/draw/DS4-raw.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1: same camera, same framing, same scale and position of everything, same room, same boy, same barber's head, body, shirt, towel and trousers, same style and colours. Change ONLY this: the barber's RIGHT hand lifts the brush up off his left forearm and carries it back toward the wrist: the white bristles are in the air about a hand-width above the MIDDLE of the left forearm, not touching it, tilted toward the wrist. The left forearm stays exactly as it is. Nothing else changes. One brush only (red handle, white round bristles). The barber has exactly two hands; steel kada and red thread stay on his LEFT wrist (the outstretched arm). No text."
+  },
+  {
+   "id": "B-FB-stun",
+   "out": "projects/chhota-sourabh/ep02-barber/final/v6/B/draw/FB-stun-raw.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1: same camera, same framing, same scale and position of everything, same room, same boy, same barber's head, body, shirt, towel and trousers, same style and colours. Change ONLY this: the boy's face expression only, his head, hair, ears and face outline do not move or change size: he is frozen in stunned disbelief, his smile frozen half-open and stiff, eyes opened wider with smaller pupils, eyebrows up, still looking up at the barber's arm. Keep his face clean, no hair on it. Nothing else changes. One brush only (red handle, white round bristles). The barber has exactly two hands; steel kada and red thread stay on his LEFT wrist (the outstretched arm). No text."
+  },
+  {
+   "id": "B-FB-shock",
+   "out": "projects/chhota-sourabh/ep02-barber/final/v6/B/draw/FB-shock-raw.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1: same camera, same framing, same scale and position of everything, same room, same boy, same barber's head, body, shirt, towel and trousers, same style and colours. Change ONLY this: the boy's face expression only, his head, hair, ears and face outline do not move or change size: big comic shock, eyes very wide open and round with tiny pupils, eyebrows raised high, jaw dropped with the mouth open in a big tall oval, still looking up at the barber's arm. Cute and physical, not grotesque. Keep his face clean, no hair on it. Nothing else changes. One brush only (red handle, white round bristles). The barber has exactly two hands; steel kada and red thread stay on his LEFT wrist (the outstretched arm). No text."
+  }
+ ]
+}

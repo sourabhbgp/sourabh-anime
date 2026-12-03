@@ -1,0 +1,64 @@
+{
+ "jobs": [
+  {
+   "id": "H2-FA",
+   "aspect": "1:1",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/betrayal-test/v2/crops/FA.png",
+    "projects/chhota-sourabh/ep02-barber/betrayal-test/v2/draw2/H-FA-happy.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/betrayal-test/v2/draw2/H-FA.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1 pixel for pixel: the framing, the background, his hair style, head shape, size and angle, the cape, and his whole expression (eyes, eyebrows, mouth, cheeks), in the same anime cel style with clean outlines. Change ONLY the cut hair clippings stuck on his face: remove every existing cut-hair stroke from his face (clean skin, same skin colour, keep any pink blush), then draw the SAME clusters of cut hair as on the boy's face in image 2, same places, same look (loose hairs lying mostly one way, ragged clumps, stray strands, NO cross-hatching, NO X or # marks), following his head angle in image 1 (image 2 is the same boy from another shot: copy only the hair clippings from it, never its face, expression, framing or size). The big clump on the picture-left cheek, the small bunch beside the nose on the picture-right side, the forehead cluster under the fringe toward picture-right, the small chin cluster left of centre, a few single strands between, picture-right cheek mostly bare, nothing on the upper lip, eyes or lips. Clearly visible on a small phone screen. Nothing else changes."
+  },
+  {
+   "id": "H2-FB-happy",
+   "aspect": "1:1",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/betrayal-test/v2/crops/FB-happy.png",
+    "projects/chhota-sourabh/ep02-barber/betrayal-test/v2/draw2/H-FA-happy.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/betrayal-test/v2/draw2/H-FB-happy.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1 pixel for pixel: the framing, the background, his hair style, head shape, size and angle, the cape, and his whole expression (eyes, eyebrows, mouth, cheeks), in the same anime cel style with clean outlines. Change ONLY the cut hair clippings stuck on his face: remove every existing cut-hair stroke from his face (clean skin, same skin colour, keep any pink blush), then draw the SAME clusters of cut hair as on the boy's face in image 2, same places, same look (loose hairs lying mostly one way, ragged clumps, stray strands, NO cross-hatching, NO X or # marks), following his head angle in image 1 (image 2 is the same boy from another shot: copy only the hair clippings from it, never its face, expression, framing or size). The big clump on the picture-left cheek, the small bunch beside the nose on the picture-right side, the forehead cluster under the fringe toward picture-right, the small chin cluster left of centre, a few single strands between, picture-right cheek mostly bare, nothing on the upper lip, eyes or lips. Clearly visible on a small phone screen. Nothing else changes."
+  },
+  {
+   "id": "H2-FB-stun",
+   "aspect": "1:1",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/betrayal-test/v2/crops/FB-stun.png",
+    "projects/chhota-sourabh/ep02-barber/betrayal-test/v2/draw2/H-FA-happy.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/betrayal-test/v2/draw2/H-FB-stun.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1 pixel for pixel: the framing, the background, his hair style, head shape, size and angle, the cape, and his whole expression (eyes, eyebrows, mouth, cheeks), in the same anime cel style with clean outlines. Change ONLY the cut hair clippings stuck on his face: remove every existing cut-hair stroke from his face (clean skin, same skin colour, keep any pink blush), then draw the SAME clusters of cut hair as on the boy's face in image 2, same places, same look (loose hairs lying mostly one way, ragged clumps, stray strands, NO cross-hatching, NO X or # marks), following his head angle in image 1 (image 2 is the same boy from another shot: copy only the hair clippings from it, never its face, expression, framing or size). The big clump on the picture-left cheek, the small bunch beside the nose on the picture-right side, the forehead cluster under the fringe toward picture-right, the small chin cluster left of centre, a few single strands between, picture-right cheek mostly bare, nothing on the upper lip, eyes or lips. Clearly visible on a small phone screen. Nothing else changes."
+  },
+  {
+   "id": "H2-FC-down",
+   "aspect": "1:1",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/betrayal-test/v2/crops/FC-down.png",
+    "projects/chhota-sourabh/ep02-barber/betrayal-test/v2/draw2/H-FA-happy.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/betrayal-test/v2/draw2/H-FC-down.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1 pixel for pixel: the framing, the background, his hair style, head shape, size and angle, the cape, and his whole expression (eyes, eyebrows, mouth, cheeks), in the same anime cel style with clean outlines. Change ONLY the cut hair clippings stuck on his face: remove every existing cut-hair stroke from his face (clean skin, same skin colour, keep any pink blush), then draw the SAME clusters of cut hair as on the boy's face in image 2, same places, same look (loose hairs lying mostly one way, ragged clumps, stray strands, NO cross-hatching, NO X or # marks), following his head angle in image 1 (image 2 is the same boy from another shot: copy only the hair clippings from it, never its face, expression, framing or size). His head is tilted down here, so the clusters sit on the same parts of the face seen from slightly above. The big clump on the picture-left cheek, the small bunch beside the nose on the picture-right side, the forehead cluster under the fringe toward picture-right, the small chin cluster left of centre, a few single strands between, picture-right cheek mostly bare, nothing on the upper lip, eyes or lips. Clearly visible on a small phone screen. Nothing else changes."
+  },
+  {
+   "id": "H2-FD-up",
+   "aspect": "1:1",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/betrayal-test/v2/crops/FD-up.png",
+    "projects/chhota-sourabh/ep02-barber/betrayal-test/v2/draw2/H-FA-happy.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/betrayal-test/v2/draw2/H-FD-up.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1 pixel for pixel: the framing, the background, his hair style, head shape, size and angle, the cape, and his whole expression (eyes, eyebrows, mouth, cheeks), in the same anime cel style with clean outlines. Change ONLY the cut hair clippings stuck on his face: remove every existing cut-hair stroke from his face (clean skin, same skin colour, keep any pink blush), then draw the SAME clusters of cut hair as on the boy's face in image 2, same places, same look (loose hairs lying mostly one way, ragged clumps, stray strands, NO cross-hatching, NO X or # marks), following his head angle in image 1 (image 2 is the same boy from another shot: copy only the hair clippings from it, never its face, expression, framing or size). This is a close-up with his head tilted up, so the clusters are bigger in the frame and follow the face turned up. The big clump on the picture-left cheek, the small bunch beside the nose on the picture-right side, the forehead cluster under the fringe toward picture-right, the small chin cluster left of centre, a few single strands between, picture-right cheek mostly bare, nothing on the upper lip, eyes or lips. Clearly visible on a small phone screen. Nothing else changes."
+  },
+  {
+   "id": "H2-FA-sad",
+   "aspect": "1:1",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/betrayal-test/v2/draw/H-FA-sad.png",
+    "projects/chhota-sourabh/ep02-barber/betrayal-test/v2/draw2/H-FA-happy.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/betrayal-test/v2/draw2/H-FA-sad.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1 pixel for pixel: the framing, background, his hair style, head, the cape, and his whole sad expression (eyes looking down, sad pinched eyebrows, glistening eyes, pressed lips), same anime cel style. Change ONLY the cut hair clippings on his face: make them exactly like the clippings on the face in image 2 (same places, same look: loose hairs lying mostly one way, ragged clumps, stray strands, NO cross-hatching, NO X or # marks); image 2 is the same boy in the same shot, copy only its clippings. Nothing on the upper lip. Nothing else changes."
+  }
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "timing": "final/timing.json",
+ "opening": "/Users/sourabh/Desktop/sourabh-anime/projects/chhota-sourabh/ep02-barber/final/v6/open/timing-open6.json",
+ "P": 10.066666666666666,
+ "S": 54.79333333333334,
+ "r_in": 9.736666666666665,
+ "fo_st": 17.296666666666667,
+ "fo_end": 18.55,
+ "giveup": [
+  5.5,
+  6.366666666666666
+ ],
+ "g_open": 10.99999999997959,
+ "g4": 14.24,
+ "song_gain": 3.9450000000000003,
+ "foley_up": 2.0,
+ "events": [
+  {
+   "kind": "snip",
+   "f": 6,
+   "t": 0.2,
+   "which": "",
+   "tuft": false,
+   "n": 0,
+   "of": 5
+  },
+  {
+   "kind": "tick",
+   "f": 13,
+   "t": 0.43333333333333335,
+   "which": "forehead",
+   "tuft": false
+  },
+  {
+   "kind": "sniff",
+   "f": 15,
+   "t": 0.5,
+   "which": "",
+   "tuft": false
+  },
+  {
+   "kind": "snip",
+   "f": 33,
+   "t": 1.1,
+   "which": "",
+   "tuft": false,
+   "n": 1,
+   "of": 5
+  },
+  {
+   "kind": "tick",
+   "f": 41,
+   "t": 1.3666666666666667,
+   "which": "eyelid",
+   "tuft": false
+  },
+  {
+   "kind": "thump",
+   "f": 46,
+   "t": 1.5333333333333334,
+   "which": "",
+   "tuft": false
+  },
+  {
+   "kind": "rustle",
+   "f": 59,
+   "t": 1.9666666666666666,
+   "which": "",
+   "tuft": false
+  },
+  {
+   "kind": "rustle",
+   "f": 62,
+   "t": 2.066666666666667,
+   "which": "",
+   "tuft": false
+  },
+  {
+   "kind": "snip",
+   "f": 78,
+   "t": 2.6,
+   "which": "",
+   "tuft": false,
+   "n": 2,
+   "of": 5
+  },
+  {
+   "kind": "tick",
+   "f": 85,
+   "t": 2.8333333333333335,
+   "which": "nose_tuft",
+   "tuft": true
+  },
+  {
+   "kind": "breath_in",
+   "f": 88,
+   "t": 2.933333333333333,
+   "which": "",
+   "tuft": false
+  },
+  {
+   "kind": "breath_out",
+   "f": 93,
+   "t": 3.1,
+   "which": "",
+   "tuft": false
+  },
+  {
+   "kind": "snip",
+   "f": 108,
+   "t": 3.6,
+   "which": "",
+   "tuft": false,
+   "n": 3,
+   "of": 5
+  },
+  {
+   "kind": "blow",
+   "f": 117,
+   "t": 3.9,
+   "which": "",
+   "tuft": false
+  },
+  {
+   "kind": "flutter",
+   "f": 119,
+   "t": 3.966666666666667,
+   "which": "",
+   "tuft": false
+  },
+  {
+   "kind": "tick_back",
+   "f": 129,
+   "t": 4.3,
+   "which": "tuft_back",
+   "tuft": false
+  },
+  {
+   "kind": "snip",
+   "f": 147,
+   "t": 4.9,
+   "which": "",
+   "tuft": false,
+   "n": 4,
+   "of": 5
+  },
+  {
+   "kind": "exhale",
+   "f": 160,
+   "t": 5.333333333333333,
+   "which": "",
+   "tuft": false
+  },
+  {
+   "kind": "blow",
+   "f": 530,
+   "t": 17.666666666666668,
+   "soft": 4.0
+  },
+  {
+   "kind": "flutter",
+   "f": 532,
+   "t": 17.733333333333334,
+   "soft": 3.0
+  },
+  {
+   "kind": "tick_back",
+   "f": 542,
+   "t": 18.066666666666666,
+   "soft": 3.0
+  }
+ ],
+ "late": [
+  {
+   "sound": "snip_soft",
+   "frame": 244,
+   "t": 8.133
+  },
+  {
+   "sound": "snip_soft",
+   "frame": 268,
+   "t": 8.933
+  },
+  {
+   "sound": "snip_soft",
+   "frame": 290,
+   "t": 9.667
+  },
+  {
+   "sound": "pickup",
+   "frame": 312,
+   "t": 10.4
+  },
+  {
+   "sound": "stroke",
+   "frame": 376,
+   "t": 12.533
+  },
+  {
+   "sound": "stroke",
+   "frame": 392,
+   "t": 13.067
+  },
+  {
+   "sound": "stroke",
+   "frame": 408,
+   "t": 13.6
+  },
+  {
+   "sound": "setdown",
+   "frame": 439,
+   "t": 14.633
+  },
+  {
+   "sound": "setdown_bounce",
+   "frame": 444,
+   "t": 14.8
+  },
+  {
+   "sound": "snip_soft",
+   "frame": 514,
+   "t": 17.133
+  }
+ ]
+}

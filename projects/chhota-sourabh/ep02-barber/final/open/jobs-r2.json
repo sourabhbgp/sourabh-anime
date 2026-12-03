@@ -1,0 +1,59 @@
+{
+ "jobs": [
+  {
+   "id": "N-full",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/final/open/draw/N-clean.png",
+    "projects/chhota-sourabh/ep02-barber/betrayal-test/v2/draw2/H-FA-happy.png"
+   ],
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1 pixel for pixel: the framing, the background, the scissors, his hair style, head shape, size and angle, the cape, and his whole calm neutral expression (eyes and eye colours, eyebrows, nose, the small straight mouth), in the same anime cel style with clean outlines. Change ONLY one thing: add cut hair clippings stuck on his face. Draw the SAME clusters of cut hair as on the boy's face in image 2, same places, same look (loose thin dark hairs lying mostly one way, ragged clumps, stray strands, NO cross-hatching, NO X or # marks), following his head angle in image 1 (image 2 is the same boy from another shot: copy only the hair clippings from it, never its face, expression, blush, framing or size). The big clump on the picture-left cheek below the picture-left eye toward the ear, the small bunch beside the nose on the picture-right side at the side of the nostril just under the inner corner of the picture-right eye, the forehead cluster under the fringe toward picture-right above the picture-right eyebrow, the small chin cluster left of centre, a few single stray strands between, picture-right cheek mostly bare, NOTHING on the upper lip (no moustache look), nothing on the eyes, eyebrows or lips. Clearly visible on a small phone screen. Nothing else changes.",
+   "aspect": "1:1",
+   "out": "projects/chhota-sourabh/ep02-barber/final/open/draw/N-full.png"
+  },
+  {
+   "id": "F-half",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/final/open/draw/N-clean.png"
+   ],
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1 pixel for pixel: the framing, the background, the scissors, the boy's black hair and fringe, head shape, size and angle, ears, face outline, clean skin with no marks, the cape, the eye colours (picture-left eye amber, picture-right eye dark brown), same anime cel style with clean outlines. Eyes dry, no tears, no sweat drops, no blush, no anime anger marks. Change ONLY his two eyes: he is in the middle of a blink. Both upper eyelids are lowered HALFWAY, each covering the top half of its iris, the lower half of each iris and pupil still visible, looking straight ahead; the lower lids stay where they are. Eyebrows, nose and mouth stay exactly as in image 1. Nothing else changes.",
+   "aspect": "1:1",
+   "out": "projects/chhota-sourabh/ep02-barber/final/open/draw/F-half.png"
+  },
+  {
+   "id": "F-blink",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/final/open/draw/N-clean.png"
+   ],
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1 pixel for pixel: the framing, the background, the scissors, the boy's black hair and fringe, head shape, size and angle, ears, face outline, clean skin with no marks, the cape, the eye colours (picture-left eye amber, picture-right eye dark brown), same anime cel style with clean outlines. Eyes dry, no tears, no sweat drops, no blush, no anime anger marks. Change ONLY his two eyes and the top of his nose: a small soft blink with a tiny nose twitch, as when something tickles the face. Both eyes gently CLOSED: each eye is one smooth downward-curved lash line where the lower lid was, relaxed, not squeezed tight, no wrinkles at the eye corners. The nose scrunches very slightly: two tiny short wrinkle lines on the bridge of the nose between the eyes, and the nostrils a touch higher. Eyebrows stay level as in image 1, mouth stays the same small straight line. Small and cute. Nothing else changes.",
+   "aspect": "1:1",
+   "out": "projects/chhota-sourabh/ep02-barber/final/open/draw/F-blink.png"
+  },
+  {
+   "id": "F-squint",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/final/open/draw/N-clean.png"
+   ],
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1 pixel for pixel: the framing, the background, the scissors, the boy's black hair and fringe, head shape, size and angle, ears, face outline, clean skin with no marks, the cape, the eye colours (picture-left eye amber, picture-right eye dark brown), same anime cel style with clean outlines. Eyes dry, no tears, no sweat drops, no blush, no anime anger marks. Change ONLY his eyes, eyebrows and mouth, a little: a mildly irritated small boy holding still, light and cute, not angry. Both eyes narrowed slightly: the upper lids a little lower and the lower lids pushed up a little, so the eyes are about three-quarters open; the picture-right (brown) eye narrowed a bit more than the other, as if something tickles just below it; both irises and pupils fully visible, still looking straight ahead. The eyebrows come down and together only slightly at the inner ends. The mouth: lips pressed together, one short slightly wavy pressed line with a tiny dimple at each corner, same size and place as the mouth in image 1. No puffed cheeks, no forehead lines, no teeth. Nothing else changes.",
+   "aspect": "1:1",
+   "out": "projects/chhota-sourabh/ep02-barber/final/open/draw/F-squint.png"
+  },
+  {
+   "id": "F-puff",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/final/open/draw/N-clean.png"
+   ],
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1 pixel for pixel: the framing, the background, the scissors, the boy's black hair and fringe, head shape, size and angle, ears, face outline, clean skin with no marks, the cape, the eye colours (picture-left eye amber, picture-right eye dark brown), same anime cel style with clean outlines. Eyes dry, no tears, no sweat drops, no blush, no anime anger marks. Change ONLY his mouth: he blows one tiny puff of air to get a hair off his upper lip. The lips are pushed forward into a very small round 'o' (a tiny dark oval opening, about half the width of the mouth line in image 1), the lower lip pushed slightly forward, at the same place as the mouth in image 1. The cheeks are NOT puffed out: the cheek and jaw outline stay exactly as in image 1. Eyes, eyebrows and nose stay exactly as in image 1. Small and cute. Nothing else changes.",
+   "aspect": "1:1",
+   "out": "projects/chhota-sourabh/ep02-barber/final/open/draw/F-puff.png"
+  },
+  {
+   "id": "F-side",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/final/open/draw/N-clean.png"
+   ],
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1 pixel for pixel: the framing, the background, the scissors, the boy's black hair and fringe, head shape, size and angle, ears, face outline, clean skin with no marks, the cape, the eye colours (picture-left eye amber, picture-right eye dark brown), same anime cel style with clean outlines. Eyes dry, no tears, no sweat drops, no blush, no anime anger marks. Change ONLY his eyes and eyebrows: his eyes slide to look at something low on the picture-LEFT side. Both irises and pupils sit in the lower picture-left corner of each eye (white showing on the picture-right side of each iris), both eyes looking the same way; the upper lids lowered slightly, eyes about three-quarters open; the eyebrows down and together only slightly at the inner ends (mild annoyance, not anger). The head does not turn. Nose and mouth stay exactly as in image 1. Nothing else changes.",
+   "aspect": "1:1",
+   "out": "projects/chhota-sourabh/ep02-barber/final/open/draw/F-side.png"
+  }
+ ]
+}

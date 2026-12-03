@@ -1,0 +1,217 @@
+{
+ "fps": 30,
+ "total_frames": 403,
+ "total": 13.433,
+ "P": 173,
+ "P_t": 5.767,
+ "song_src_at_P": 64.86,
+ "song_src_at_0": 59.093,
+ "music_in": 0,
+ "music_in_t": 0.0,
+ "music_in_note": "song from frame 0, opening on the 'Sar jo tera chakraaye' phrase; 'aaja' on the pickup cut P",
+ "loop": "last frame hard-cuts back to the opening's frame 0 (clean face)",
+ "shots": [
+  {
+   "id": "open",
+   "start_frame": 0,
+   "end_frame": 92,
+   "start": 0.0,
+   "end": 3.067,
+   "what": "one plate: hair builds in clumps, nose wiggle, near-sneeze, head-shake stopped by the palm, eyes to the brush"
+  },
+  {
+   "id": "02",
+   "start_frame": 92,
+   "end_frame": 116,
+   "start": 3.067,
+   "end": 3.867,
+   "what": "brush insert (cut hair on the bristles and counter)"
+  },
+  {
+   "id": "03W",
+   "start_frame": 116,
+   "end_frame": 146,
+   "start": 3.867,
+   "end": 4.867,
+   "what": "wide: brush > barber > brush"
+  },
+  {
+   "id": "03c",
+   "start_frame": 146,
+   "end_frame": 173,
+   "start": 4.867,
+   "end": 5.767,
+   "what": "close stare"
+  },
+  {
+   "id": "A",
+   "start_frame": 173,
+   "end_frame": 221,
+   "start": 5.767,
+   "end": 7.367,
+   "what": "pickup, big smile"
+  },
+  {
+   "id": "B",
+   "start_frame": 221,
+   "end_frame": 301,
+   "start": 7.367,
+   "end": 10.033,
+   "what": "3 strokes on the barber's own forearm; his face changes per stroke; push-in on stroke 3"
+  },
+  {
+   "id": "C",
+   "start_frame": 301,
+   "end_frame": 322,
+   "start": 10.033,
+   "end": 10.733,
+   "what": "brush set down"
+  },
+  {
+   "id": "D",
+   "start_frame": 322,
+   "end_frame": 334,
+   "start": 10.733,
+   "end": 11.133,
+   "what": "looks up at the barber"
+  },
+  {
+   "id": "E",
+   "start_frame": 334,
+   "end_frame": 348,
+   "start": 11.133,
+   "end": 11.6,
+   "what": "looks back at the brush"
+  },
+  {
+   "id": "last",
+   "start_frame": 348,
+   "end_frame": 403,
+   "start": 11.6,
+   "end": 13.433,
+   "what": "barber cuts on; a fresh clump lands on his nose; cross-eyed deadpan; hard cut to frame 0"
+  }
+ ],
+ "sfx": [
+  {
+   "sound": "snip",
+   "frame": 13,
+   "t": 0.433,
+   "n": 1,
+   "close": true,
+   "note": "at his ear: cheek, brow and edge clumps fall"
+  },
+  {
+   "sound": "snip",
+   "frame": 33,
+   "t": 1.1,
+   "n": 2,
+   "close": true,
+   "note": "at his ear: the bridge, lip and edge clumps fall"
+  },
+  {
+   "sound": "snip_soft",
+   "frame": 128,
+   "t": 4.267,
+   "note": "wide, the barber cuts on"
+  },
+  {
+   "sound": "snip_soft",
+   "frame": 158,
+   "t": 5.267,
+   "note": "close stare, scissors at the top"
+  },
+  {
+   "sound": "pickup",
+   "frame": 183,
+   "t": 6.1,
+   "note": "hand grips the brush"
+  },
+  {
+   "sound": "stroke",
+   "frame": 247,
+   "t": 8.233,
+   "n": 1,
+   "note": "bristles along the barber's own forearm"
+  },
+  {
+   "sound": "stroke",
+   "frame": 263,
+   "t": 8.767,
+   "n": 2,
+   "note": "bristles along the barber's own forearm"
+  },
+  {
+   "sound": "stroke",
+   "frame": 279,
+   "t": 9.3,
+   "n": 3,
+   "note": "bristles along the barber's own forearm"
+  },
+  {
+   "sound": "hit",
+   "frame": 279,
+   "t": 9.3,
+   "note": "stroke 3: the jaw drops, quick push-in"
+  },
+  {
+   "sound": "setdown",
+   "frame": 310,
+   "t": 10.333,
+   "note": "brush knocks the counter"
+  },
+  {
+   "sound": "setdown_bounce",
+   "frame": 315,
+   "t": 10.5
+  },
+  {
+   "sound": "snip_soft",
+   "frame": 356,
+   "t": 11.867,
+   "note": "the barber cuts on: the fresh clump drops"
+  },
+  {
+   "sound": "tick",
+   "frame": 366,
+   "t": 12.2,
+   "note": "the clump lands on his nose (dry tick)"
+  }
+ ],
+ "open": {
+  "snips": [
+   13,
+   33
+  ],
+  "lands": [
+   24,
+   44
+  ],
+  "cross": 25,
+  "wiggle": [
+   25,
+   44
+  ],
+  "sneeze": [
+   44,
+   54
+  ],
+  "tilt": [
+   54,
+   66
+  ],
+  "blink": 74,
+  "slide": 76
+ },
+ "picture_beats": {
+  "smile": 195,
+  "strokes": [
+   247,
+   263,
+   279
+  ],
+  "topper_land": 366,
+  "topper_cross": 368
+ },
+ "sounds_note": "scissors, brush and small foley only (hit on stroke 3, tick on the topper); no bed"
+}

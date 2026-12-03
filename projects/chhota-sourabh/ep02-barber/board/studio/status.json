@@ -1,0 +1,283 @@
+{
+ "updated": "2026-11-27T19:24:26.745Z",
+ "frames": {
+  "S0-boy-barber": {
+   "status": "needs_approval",
+   "version": 2,
+   "scene": "refs"
+  },
+  "S0-barber": {
+   "status": "needs_approval",
+   "version": 2,
+   "scene": "refs"
+  },
+  "S0-brush": {
+   "status": "needs_approval",
+   "version": 3,
+   "scene": "refs"
+  },
+  "S0-props": {
+   "status": "needs_approval",
+   "version": 1,
+   "scene": "refs"
+  },
+  "S0-shop-A": {
+   "status": "needs_approval",
+   "version": 3,
+   "scene": "refs"
+  },
+  "S0-shop-A-empty": {
+   "status": "needs_approval",
+   "version": 1,
+   "scene": "refs"
+  },
+  "S0-shop-B": {
+   "status": "needs_approval",
+   "version": 2,
+   "scene": "refs"
+  },
+  "S0-shop-C": {
+   "status": "needs_approval",
+   "version": 2,
+   "scene": "refs"
+  },
+  "S0-shop-D": {
+   "status": "needs_approval",
+   "version": 3,
+   "scene": "refs"
+  },
+  "S1-02": {
+   "status": "needs_approval",
+   "version": 2,
+   "scene": "S1"
+  },
+  "S1-01a": {
+   "status": "needs_approval",
+   "version": 5,
+   "scene": "S1"
+  },
+  "S1-01b": {
+   "status": "needs_approval",
+   "version": 3,
+   "scene": "S1"
+  },
+  "S1-01c": {
+   "status": "needs_approval",
+   "version": 3,
+   "scene": "S1"
+  },
+  "S1-01d": {
+   "status": "needs_approval",
+   "version": 3,
+   "scene": "S1"
+  },
+  "S1-01e": {
+   "status": "needs_approval",
+   "version": 5,
+   "scene": "S1"
+  },
+  "S1-08d": {
+   "status": "needs_approval",
+   "version": 2,
+   "scene": "S1"
+  },
+  "S0-barber-face": {
+   "status": "needs_approval",
+   "version": 2,
+   "scene": "refs"
+  },
+  "S0-shop-E": {
+   "status": "needs_approval",
+   "version": 1,
+   "scene": "refs"
+  },
+  "S0-barber-B": {
+   "status": "needs_approval",
+   "version": 1,
+   "scene": "refs"
+  },
+  "S1-03g1": {
+   "status": "needs_approval",
+   "version": 1,
+   "scene": "S1"
+  },
+  "S1-03r1": {
+   "status": "needs_approval",
+   "version": 8,
+   "scene": "S1"
+  },
+  "S1-03Wr1": {
+   "status": "needs_approval",
+   "version": 8,
+   "scene": "S1"
+  },
+  "S1-03Wr2": {
+   "status": "needs_approval",
+   "version": 8,
+   "scene": "S1"
+  },
+  "S1-04Wr1": {
+   "status": "needs_approval",
+   "version": 7,
+   "scene": "S1"
+  },
+  "S1-04Wr2": {
+   "status": "needs_approval",
+   "version": 6,
+   "scene": "S1"
+  },
+  "S1-05r1": {
+   "status": "needs_approval",
+   "version": 4,
+   "scene": "S1"
+  },
+  "S1-06r1": {
+   "status": "needs_approval",
+   "version": 1,
+   "scene": "S1"
+  },
+  "S1-06r2": {
+   "status": "needs_approval",
+   "version": 6,
+   "scene": "S1"
+  },
+  "S1-07r1": {
+   "status": "needs_approval",
+   "version": 6,
+   "scene": "S1"
+  },
+  "S1-08r1": {
+   "status": "needs_approval",
+   "version": 1,
+   "scene": "S1"
+  },
+  "S1-08r2": {
+   "status": "needs_approval",
+   "version": 2,
+   "scene": "S1"
+  },
+  "S1-08r3": {
+   "status": "needs_approval",
+   "version": 2,
+   "scene": "S1"
+  }
+ },
+ "counts": {
+  "todo": 0,
+  "needs_approval": 32,
+  "approved": 0,
+  "rejected": 0,
+  "total": 32,
+  "drawn": 32,
+  "unsent": 0,
+  "unplaced": 24
+ },
+ "locked": false,
+ "refs": {
+  "S0-boy-barber": {
+   "name": "Chhota Sourabh, barber look (C1)",
+   "kind": "character",
+   "scenes": null,
+   "status": "needs_approval"
+  },
+  "S0-barber": {
+   "name": "The barber: hands, arms, shirt (C3)",
+   "kind": "character",
+   "scenes": null,
+   "status": "needs_approval"
+  },
+  "S0-brush": {
+   "name": "The neck brush (P1)",
+   "kind": "character",
+   "scenes": null,
+   "status": "needs_approval"
+  },
+  "S0-props": {
+   "name": "Scissors and the chair with the plank (P2, P3)",
+   "kind": "character",
+   "scenes": null,
+   "status": "needs_approval"
+  },
+  "S0-shop-A": {
+   "name": "Shop master, looking north, brush in front (PL-A)",
+   "kind": "place",
+   "scenes": null,
+   "status": "needs_approval"
+  },
+  "S0-shop-A-empty": {
+   "name": "Shop master, brush place empty (PL-A)",
+   "kind": "place",
+   "scenes": null,
+   "status": "needs_approval"
+  },
+  "S0-shop-B": {
+   "name": "Shop deep end, from the brush (PL-B)",
+   "kind": "place",
+   "scenes": null,
+   "status": "needs_approval"
+  },
+  "S0-shop-C": {
+   "name": "Shop from the barber side (PL-C)",
+   "kind": "place",
+   "scenes": null,
+   "status": "needs_approval"
+  },
+  "S0-shop-D": {
+   "name": "Counter to the street (PL-D)",
+   "kind": "place",
+   "scenes": null,
+   "status": "needs_approval"
+  },
+  "S0-barber-face": {
+   "name": "The barber's face: pick A, B or C (C4)",
+   "kind": "character",
+   "scenes": null,
+   "status": "needs_approval"
+  },
+  "S0-barber-B": {
+   "name": "The barber's face, option B: the grey handlebar (C4)",
+   "kind": "character",
+   "scenes": null,
+   "status": "needs_approval"
+  },
+  "S0-shop-E": {
+   "name": "Up at the ceiling behind the barber's head (PL-E)",
+   "kind": "place",
+   "scenes": null,
+   "status": "needs_approval"
+  }
+ },
+ "gates": {
+  "S1": {
+   "open": false,
+   "waits": [
+    "S0-boy-barber",
+    "S0-barber",
+    "S0-brush",
+    "S0-props",
+    "S0-shop-A",
+    "S0-shop-A-empty",
+    "S0-shop-B",
+    "S0-shop-C",
+    "S0-shop-D",
+    "S0-barber-face",
+    "S0-barber-B",
+    "S0-shop-E"
+   ],
+   "by": [
+    "S0-boy-barber",
+    "S0-barber",
+    "S0-brush",
+    "S0-props",
+    "S0-shop-A",
+    "S0-shop-A-empty",
+    "S0-shop-B",
+    "S0-shop-C",
+    "S0-shop-D",
+    "S0-barber-face",
+    "S0-barber-B",
+    "S0-shop-E"
+   ]
+  }
+ }
+}

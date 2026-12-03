@@ -1,0 +1,47 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "FA-happy",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/betrayal-test/reg/FA.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/betrayal-test/draw/FA-happy-raw.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1 pixel for pixel: the camera, framing, the whole shop, the barber, the brush, the boy's body, cape, hair, head shape and size, and every cut hair clipping on his face, in the same anime cel style. Change ONLY the boy's facial features (eyes, eyebrows, mouth, cheeks): he is clearly HAPPY, anime style, readable on a small phone: relief and joy, cheeks pushed up and pink, eyes bright and sparkling with big highlights, still looking at the brush in the barber's hand, eyebrows lifted and relaxed, a small OPEN happy smile (mouth open a little, the cut hairs stay on his face, none on the upper lip). Still cute, the same boy. Nothing else changes."
+  },
+  {
+   "id": "FB-happy",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/betrayal-test/reg/FB.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/betrayal-test/draw/FB-happy-raw.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1 pixel for pixel: the camera, framing, the whole shop, the barber, the brush, the boy's body, cape, hair, head shape and size, and every cut hair clipping on his face, in the same anime cel style. Change ONLY the boy's facial features (eyes, eyebrows, mouth, cheeks): he is clearly HAPPY and expectant, anime style, readable on a small phone: cheeks pushed up and pink, eyes bright and sparkling with big highlights, still looking at the barber, eyebrows lifted, a small OPEN happy smile. Still cute, the same boy. Nothing else changes."
+  },
+  {
+   "id": "FB-stun",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/betrayal-test/reg/FB.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/betrayal-test/draw/FB-stun-raw.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1 pixel for pixel: the camera, framing, the whole shop, the barber, the brush, the boy's body, cape, hair, head shape and size, and every cut hair clipping on his face, in the same anime cel style. Change ONLY the boy's facial features (eyes, eyebrows, mouth, cheeks): he is clearly STUNNED, anime style, readable on a small phone: eyes opened very wide, white all round, SMALL pupils, still looking at the barber, eyebrows shot up high, mouth DROPPED OPEN in a round O, jaw down. Still cute, the same boy. Nothing else changes."
+  },
+  {
+   "id": "FD-up",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/betrayal-test/reg/FD.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/betrayal-test/draw/FD-up-raw.png",
+   "prompt": "Edit image 1 in place. Keep the camera, framing, the whole shop, the blurred barber at picture right, the boy's cape, hair style and every cut hair clipping on his face, in the same anime cel style. Change ONLY the boy's head pose and face: his head TILTS UP clearly, chin raised, face turned up toward the barber's face at the upper right, eyes looking UP at the barber, stunned and hurt: eyes wide and glistening, small pupils, eyebrows up and pinched in the middle, mouth dropped open a little. Still cute, the same boy, same size. Nothing else changes."
+  },
+  {
+   "id": "FC-down",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/betrayal-test/reg/FC.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/betrayal-test/draw/FC-down-raw.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1 pixel for pixel: the camera, framing, the whole shop, the barber, the brush, the boy's body, cape, hair, head shape and size, and every cut hair clipping on his face, in the same anime cel style. Change ONLY the boy's facial features (eyes, eyebrows, mouth, cheeks) and a small tilt of his head DOWN: he looks clearly DOWN at the brush standing on the counter in front of him, all happiness gone: eyebrows raised and pinched in the middle (sad), eyes glistening with water but no tear falling, upper lids a little lowered, lips pressed flat and small. Still cute, the same boy. Nothing else changes."
+  }
+ ]
+}

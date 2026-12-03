@@ -18,9 +18,10 @@ TEST = HERE / "../betrayal-test/v2"
 FPS, OW, OH = 30, 1080, 1920
 # v4 (MORE-HAIR-BRIEF, HAIR=v4): denser face hair everywhere: opening open/frames4 (build_open.py), faces in v4/frames
 # (v4/regfaces4.py), betrayal v2/frames4 (build2.py). Same shots, same timing.
-V4 = os.environ.get("HAIR") == "v4"
+H5 = os.environ.get("HAIR") == "v5"     # v5 (V5-BRIEF): thinned hatch + loose strands (v5/faces5.py), new opening (open/build_open_v5.py)
+V4 = os.environ.get("HAIR") in ("v4", "v5")
 if V4:
-    F = HERE / "v4/frames"
+    F = HERE / ("v5/frames" if H5 else "v4/frames")
 
 
 def ease(t):
@@ -29,6 +30,28 @@ def ease(t):
 
 def lerp(a, b, t):
     return a + (b - a) * t
+
+
+# v5 (V5-CUTS-BRIEF Part 1): CUT=v5 reframes 02/03W/03c above Instagram's bottom 420 px (y > 1500), hard-cuts 02 -> 03W
+# (no ghost brush) and matches the head across the 03W -> 03c dissolve. Without CUT=v5 the v4 path is untouched.
+V5 = os.environ.get("CUT") == "v5"
+OUTDIR = Path(os.environ["OUT"]) if os.environ.get("OUT") else None
+
+
+def padbottom(img, extra, band=60):
+    """Extend the counter downward with its own wood (final/v5/wood.py: reflect-tiled clean patch, seam crossfaded)."""
+    import sys
+    sys.path.insert(0, str(HERE / "v5"))
+    from wood import wood_pad
+    arr = np.asarray(img, np.float32)
+    return Image.fromarray(wood_pad(arr, extra, (0, 330, arr.shape[0] - band)).clip(0, 255).astype(np.uint8))
+
+
+def cam0(img, x0, y0, z):
+    """Camera by window corner: window width W/z, height at 9:16, top-left (x0, y0)."""
+    W, H = img.size
+    w = W / z; h = w * OH / OW
+    return img.resize((OW, OH), Image.LANCZOS, box=(x0, y0, x0 + w, y0 + h))
 
 
 def cam(img, cx, cy, z):
@@ -41,7 +64,8 @@ def cam(img, cx, cy, z):
 
 
 # shot list: (id, source image, frames, camera from (cx, cy, z), camera to[, dissolve-in frames])
-OT = json.load(open(HERE / ("open/timing-open4.json" if V4 else "open/timing-open.json")))   # the opening is pre-rendered with its own push (1.10 -> 1.30)
+OPEN5 = V5 and os.environ.get("OPEN5") == "1" and (HERE / "open/timing-open5.json").exists()
+OT = json.load(open(HERE / ("open/timing-open5.json" if OPEN5 else "open/timing-open4.json" if V4 else "open/timing-open.json")))   # the opening is pre-rendered with its own push (1.10 -> 1.30)
 SHOTS = [("open", None, OT["frames"], None, None)]
 SHOTS.append(("02", BOARD / "S1-02.png", 24, (400, 1000, 1.06), (400, 990, 1.16)))
 # v3 (Sourabh 2026-11-28, ref-reel 5.5-7.4 s): a held look at the brush from the counter before the pickup.
@@ -53,7 +77,7 @@ SHOTS.append(("betrayal", None, TEST_N, None, None))
 SHOTS.append(("08r1", F / "S1-08r1.png", 40, (460, 1040, 1.12), (460, 1050, 1.22)))
 SHOTS.append(("08r2", F / "S1-08r2.png", 46, (480, 800, 1.0), (470, 820, 1.08)))
 
-out = HERE / "render"
+out = OUTDIR or (HERE / "render")
 if out.exists():
     shutil.rmtree(out)
 out.mkdir()
@@ -64,13 +88,41 @@ for sid, src, n, c0, c1, *dx in SHOTS:
     dx = dx[0] if dx else 0
     tl.append(dict(id=sid, start_frame=f, end_frame=f + n, start=round(f / FPS, 3), end=round((f + n) / FPS, 3)))
     if sid in ("open", "betrayal"):
-        src_dir = (HERE / ("open/frames4" if V4 else "open/frames")) if sid == "open" else TEST / ("frames4" if V4 else "frames")
+        src_dir = (HERE / ("open/frames5" if OPEN5 else "open/frames4" if V4 else "open/frames")) if sid == "open" else TEST / ("frames5" if H5 else "frames4" if V4 else "frames")
         for i in range(n):
-            shutil.copy(src_dir / f"f{i:04d}.png", out / f"f{f + i:04d}.png")
+            sp = src_dir / f"f{i:04d}.png"
+            if V5 and sid == "betrayal" and (HERE / f"v5/betrayal-frames/f{i:04d}.png").exists():
+                sp = HERE / f"v5/betrayal-frames/f{i:04d}.png"   # pickup (A) and set-down (C) reframed above y 1500
+            shutil.copy(sp, out / f"f{f + i:04d}.png")
         f += n
         prev = Image.open(out / f"f{f - 1:04d}.png").convert("RGB")
         continue
     img = Image.open(src).convert("RGB")
+    if V5 and sid == "03W":
+        # hard cut in from 02 (dx=0: no ghost brush); slow push with the brush head above y 1500, then an accelerating push
+        # to the close's head scale and place; the last wide frame (247) is that match, then a hard push-cut into 03c (no dissolve: nothing doubles).
+        WIDE = padbottom(img, 260, 60); V5_WIDE = WIDE
+        A = (0, 215, 1.00); B = (30, 325, 1.10); C = (191, 435, 1.749)
+        V5_FRAMES = []
+        for k in range(n):
+            # V5-BRIEF: one slow push for the whole shot, then a plain hard cut to the close. (The first v5 pass whip-pushed
+            # to the close's framing over the last 7 frames; that took the brush head under y 1500 and out of frame.)
+            t = ease(k / (n - 1)); p = [lerp(A[j], B[j], t) for j in range(3)]
+            V5_FRAMES.append(cam0(WIDE, *p))
+        for i in range(n):
+            V5_FRAMES[i].save(out / f"f{f + i:04d}.png")
+        f += n; prev = V5_FRAMES[n - 1]
+        continue
+    if V5 and sid == "03c":
+        CLOSE = padbottom(img, 120, 80)
+        P0 = (17, 100, 1.04); P1 = (30, 150, 1.09)
+        for i in range(n):
+            t = ease(i / max(1, n - 1))
+            x0, y0, z = (lerp(P0[j], P1[j], t) for j in range(3))
+            fr = cam0(CLOSE, x0, y0, z)
+            fr.save(out / f"f{f + i:04d}.png")
+        f += n; prev = fr
+        continue
     for i in range(n):
         t = ease(i / max(1, n - 1))
         cx, cy, z = (lerp(c0[j], c1[j], t) for j in range(3))
@@ -104,7 +156,7 @@ for i, fr in enumerate(OT["snips"]):
     cue("snip", st["open"] + fr, n=i + 1, note="blades close, cut hair falls")
 for fr in OT["ticks"]:
     cue("tick", st["open"] + fr, note="hair lands on his face")
-cue("puff", st["open"] + OT["puff"], note="tiny puff at the hair on his lip")
+cue("puff", st["open"] + OT.get("puff", OT.get("blow")), note="small pff at the hair on his nose")
 cue("pickup", B0 + bt["grab"], note="hand grips the brush")
 for i, c in enumerate(bt["stroke_contacts"]):
     cue("stroke", B0 + c, n=i + 1, note="bristles land at the elbow")

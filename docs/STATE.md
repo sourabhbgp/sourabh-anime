@@ -1,3 +1,9 @@
+**NOW (2026-12-03): Ep 02 "barber brush" PARKED by Sourabh (feeling too hard to convey; maybe later). Blind panel
+stuck at 6.5 to 7.0 over v7 to v11 (gate 7.5). Drafts deleted (14 GB > 1.3 GB), media on HF
+(`projects/chhota-sourabh/ep02-barber/MEDIA.json`), restart notes `ep02-barber/PARKED.md`, branch `reel/12-barber-brush`
+(not merged: not posted). Reel 13 (burnt tiffin, `reel/13-story-copy`, own workspace) is running: script approved
+2026-11-28, characters and places next.**
+
 **NOW: Chhota Sourabh ep 01 "Ghar Ka Naya Boss" POSTED as a TRIAL reel 2026-11-27 2:11 PM IST
 (https://www.instagram.com/reel/DgPRg6eNMK4/). 4 h read: 9.7K views, skip 18.9 %, completion 65 % (best ever, provisional:
 views/reach 1.66), shares 0.5/1k (very low). NEXT: re-read at ~24 h (reel-analytics): graduate if skip < ~30 % and

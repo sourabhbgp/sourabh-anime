@@ -1,0 +1,405 @@
+{
+ "fps": 30,
+ "total_frames": 564,
+ "total": 18.8,
+ "P": 302,
+ "P_t": 10.067,
+ "song_src_at_P": 64.9,
+ "music_in": 291,
+ "music_in_t": 9.7,
+ "music_in_note": "song fades in from the bar line 64.53 so that 'aaja' starts on the pickup cut P; no song before it",
+ "silence": [
+  165,
+  191
+ ],
+ "silence_t": [
+  5.5,
+  6.367
+ ],
+ "loop": "last frame hard-cuts back to the opening's frame 0 (clean face)",
+ "open": {
+  "fps": 30,
+  "frames": 206,
+  "snips": [
+   6,
+   33,
+   78,
+   108,
+   147
+  ],
+  "snip_far": [
+   108
+  ],
+  "lands": {
+   "forehead": 13,
+   "eyelid": 41,
+   "nose_tuft": 85,
+   "tuft_back": 129
+  },
+  "sniff": 15,
+  "head_jerk": 42,
+  "palm_press": 46,
+  "cape_rustle": [
+   59,
+   62
+  ],
+  "breath_in": 88,
+  "breath_out": 93,
+  "blow": 117,
+  "tuft_hop": 119,
+  "exhale": 160,
+  "giveup": 165,
+  "giveup_end": 191,
+  "eyes_slide": 195,
+  "shots": {
+   "main_a": [
+    0,
+    80
+   ],
+   "nose_closeup": [
+    80,
+    99
+   ],
+   "main_c": [
+    99,
+    136
+   ],
+   "barber_face": [
+    136,
+    160
+   ],
+   "main_d": [
+    160,
+    206
+   ]
+  },
+  "reactions": {
+   "twitch": 15,
+   "eyes_up_forehead": 19,
+   "scrunch": 42,
+   "palm_press": 46,
+   "eyes_up_hand": 52,
+   "hand_under_cape": 59,
+   "hand_stuck": 62,
+   "cross_eyed": 99,
+   "blow": 117,
+   "tuft_lands_back": 129,
+   "frustrated_scrunch": 130,
+   "give_up": 160,
+   "eyes_slide": 195
+  }
+ },
+ "shots": [
+  {
+   "id": "open",
+   "start_frame": 0,
+   "end_frame": 206,
+   "start": 0.0,
+   "end": 6.867
+  },
+  {
+   "id": "02",
+   "start_frame": 206,
+   "end_frame": 230,
+   "start": 6.867,
+   "end": 7.667
+  },
+  {
+   "id": "03W",
+   "start_frame": 230,
+   "end_frame": 278,
+   "start": 7.667,
+   "end": 9.267
+  },
+  {
+   "id": "03c",
+   "start_frame": 278,
+   "end_frame": 302,
+   "start": 9.267,
+   "end": 10.067
+  },
+  {
+   "id": "A",
+   "start_frame": 302,
+   "end_frame": 350,
+   "start": 10.067,
+   "end": 11.667,
+   "what": "pickup, he smiles"
+  },
+  {
+   "id": "B",
+   "start_frame": 350,
+   "end_frame": 430,
+   "start": 11.667,
+   "end": 14.333,
+   "what": "3 strokes on his own forearm"
+  },
+  {
+   "id": "C",
+   "start_frame": 430,
+   "end_frame": 460,
+   "start": 14.333,
+   "end": 15.333
+  },
+  {
+   "id": "D",
+   "start_frame": 460,
+   "end_frame": 480,
+   "start": 15.333,
+   "end": 16.0
+  },
+  {
+   "id": "E",
+   "start_frame": 480,
+   "end_frame": 504,
+   "start": 16.0,
+   "end": 16.8
+  },
+  {
+   "id": "last",
+   "start_frame": 504,
+   "end_frame": 564,
+   "start": 16.8,
+   "end": 18.8
+  },
+  {
+   "id": "open-main_a",
+   "start_frame": 0,
+   "end_frame": 80,
+   "start": 0.0,
+   "end": 2.667
+  },
+  {
+   "id": "open-nose_closeup",
+   "start_frame": 80,
+   "end_frame": 99,
+   "start": 2.667,
+   "end": 3.3
+  },
+  {
+   "id": "open-main_c",
+   "start_frame": 99,
+   "end_frame": 136,
+   "start": 3.3,
+   "end": 4.533
+  },
+  {
+   "id": "open-barber_face",
+   "start_frame": 136,
+   "end_frame": 160,
+   "start": 4.533,
+   "end": 5.333
+  },
+  {
+   "id": "open-main_d",
+   "start_frame": 160,
+   "end_frame": 206,
+   "start": 5.333,
+   "end": 6.867
+  }
+ ],
+ "sfx": [
+  {
+   "sound": "snip",
+   "frame": 6,
+   "t": 0.2,
+   "n": 1,
+   "close": true,
+   "note": "right at his ear"
+  },
+  {
+   "sound": "tick",
+   "frame": 13,
+   "t": 0.433,
+   "where": "forehead",
+   "note": "a clump of cut hair lands"
+  },
+  {
+   "sound": "sniff",
+   "frame": 15,
+   "t": 0.5,
+   "note": "one nose twitch"
+  },
+  {
+   "sound": "snip",
+   "frame": 33,
+   "t": 1.1,
+   "n": 2,
+   "close": true,
+   "note": "right at his ear"
+  },
+  {
+   "sound": "tick",
+   "frame": 41,
+   "t": 1.367,
+   "where": "eyelid",
+   "note": "a clump of cut hair lands"
+  },
+  {
+   "sound": "thump",
+   "frame": 46,
+   "t": 1.533,
+   "note": "the barber's palm presses his head back to centre (soft)"
+  },
+  {
+   "sound": "rustle",
+   "frame": 59,
+   "t": 1.967,
+   "note": "his hand pushes up under the cape"
+  },
+  {
+   "sound": "rustle",
+   "frame": 62,
+   "t": 2.067,
+   "note": "it stops at the collar"
+  },
+  {
+   "sound": "snip",
+   "frame": 78,
+   "t": 2.6,
+   "n": 3,
+   "close": true,
+   "note": "right at his ear"
+  },
+  {
+   "sound": "tick",
+   "frame": 85,
+   "t": 2.833,
+   "where": "nose_tuft",
+   "note": "a clump of cut hair lands"
+  },
+  {
+   "sound": "breath_in",
+   "frame": 88,
+   "t": 2.933,
+   "note": "nose close-up, the tuft trembles"
+  },
+  {
+   "sound": "breath_out",
+   "frame": 93,
+   "t": 3.1
+  },
+  {
+   "sound": "snip",
+   "frame": 108,
+   "t": 3.6,
+   "n": 4,
+   "close": true,
+   "note": "right at his ear"
+  },
+  {
+   "sound": "blow",
+   "frame": 117,
+   "t": 3.9,
+   "note": "pff at the tuft"
+  },
+  {
+   "sound": "flutter",
+   "frame": 119,
+   "t": 3.967,
+   "note": "the tuft hops up"
+  },
+  {
+   "sound": "tick",
+   "frame": 129,
+   "t": 4.3,
+   "where": "tuft_back",
+   "note": "the tuft lands back on his nose"
+  },
+  {
+   "sound": "snip",
+   "frame": 147,
+   "t": 4.9,
+   "n": 5,
+   "close": true,
+   "note": "seen on the barber's face insert"
+  },
+  {
+   "sound": "exhale",
+   "frame": 160,
+   "t": 5.333,
+   "note": "shoulders drop"
+  },
+  {
+   "sound": "snip_soft",
+   "frame": 244,
+   "t": 8.133,
+   "note": "barber cuts on while he stares at the brush"
+  },
+  {
+   "sound": "snip_soft",
+   "frame": 268,
+   "t": 8.933,
+   "note": "barber cuts on while he stares at the brush"
+  },
+  {
+   "sound": "snip_soft",
+   "frame": 290,
+   "t": 9.667,
+   "note": "scissors at the top of frame close"
+  },
+  {
+   "sound": "pickup",
+   "frame": 312,
+   "t": 10.4,
+   "note": "hand grips the brush"
+  },
+  {
+   "sound": "stroke",
+   "frame": 376,
+   "t": 12.533,
+   "n": 1,
+   "note": "bristles run along his own forearm, wrist to elbow"
+  },
+  {
+   "sound": "stroke",
+   "frame": 392,
+   "t": 13.067,
+   "n": 2,
+   "note": "bristles run along his own forearm, wrist to elbow"
+  },
+  {
+   "sound": "stroke",
+   "frame": 408,
+   "t": 13.6,
+   "n": 3,
+   "note": "bristles run along his own forearm, wrist to elbow"
+  },
+  {
+   "sound": "setdown",
+   "frame": 439,
+   "t": 14.633,
+   "note": "brush knocks the counter"
+  },
+  {
+   "sound": "setdown_bounce",
+   "frame": 444,
+   "t": 14.8
+  },
+  {
+   "sound": "snip_soft",
+   "frame": 514,
+   "t": 17.133,
+   "note": "barber cuts on, cold"
+  },
+  {
+   "sound": "blow",
+   "frame": 530,
+   "t": 17.667,
+   "note": "one small defeated pff at the hair on his nose"
+  },
+  {
+   "sound": "flutter",
+   "frame": 532,
+   "t": 17.733,
+   "note": "the tuft hops up again"
+  },
+  {
+   "sound": "tick",
+   "frame": 542,
+   "t": 18.067,
+   "where": "tuft_back",
+   "note": "and lands back on his nose: the button"
+  }
+ ]
+}

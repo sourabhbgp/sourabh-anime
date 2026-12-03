@@ -1,0 +1,208 @@
+{
+ "fps": 30,
+ "total_frames": 404,
+ "total": 13.467,
+ "P": 168,
+ "P_t": 5.6,
+ "song_src_at_0": 59.15,
+ "song_src_at_P": 64.75,
+ "music_in": 0,
+ "music_in_t": 0.0,
+ "music_in_note": "song from frame 0, opening on the 'Sar jo tera chakraaye' phrase; 'aaja' 3 frames after the pickup cut P",
+ "loop": "last frame (the sneeze inhale) hard-cuts back to the opening's frame 0",
+ "shots": [
+  {
+   "id": "open",
+   "start_frame": 0,
+   "end_frame": 92,
+   "start": 0.0,
+   "end": 3.067,
+   "what": "one plate: hair builds in clumps, nose wiggle, near-sneeze, head-shake stopped by the palm, eyes to the brush"
+  },
+  {
+   "id": "02",
+   "start_frame": 92,
+   "end_frame": 108,
+   "start": 3.067,
+   "end": 3.6,
+   "what": "brush insert (shop wall behind, as the wide); one cut hair drops onto the counter"
+  },
+  {
+   "id": "03W",
+   "start_frame": 108,
+   "end_frame": 126,
+   "start": 3.6,
+   "end": 4.2,
+   "what": "wide: he looks at the brush"
+  },
+  {
+   "id": "03c",
+   "start_frame": 126,
+   "end_frame": 168,
+   "start": 4.2,
+   "end": 5.6,
+   "what": "close: stare, nose twitch, 'please?' look up at the barber, back to the brush"
+  },
+  {
+   "id": "A",
+   "start_frame": 168,
+   "end_frame": 220,
+   "start": 5.6,
+   "end": 7.333,
+   "what": "pickup: grip, lift, big smile (hair on his face)"
+  },
+  {
+   "id": "B",
+   "start_frame": 220,
+   "end_frame": 318,
+   "start": 7.333,
+   "end": 10.6,
+   "what": "strokes on the barber's own forearm; barber enjoys it (half-closed eyes, puff on stroke 3); close on the boy for strokes 1-2 (a swept hair lands on his face, he flinches); jaw-drop close"
+  },
+  {
+   "id": "C",
+   "start_frame": 318,
+   "end_frame": 335,
+   "start": 10.6,
+   "end": 11.167,
+   "what": "brush set down"
+  },
+  {
+   "id": "D",
+   "start_frame": 335,
+   "end_frame": 347,
+   "start": 11.167,
+   "end": 11.567,
+   "what": "looks up at the barber"
+  },
+  {
+   "id": "last",
+   "start_frame": 347,
+   "end_frame": 404,
+   "start": 11.567,
+   "end": 13.467,
+   "what": "barber cuts on; a clump falls slowly, eyes follow, lands on his nose tip, cross-eyed, twitch, sneeze builds; hard cut to frame 0 on the inhale"
+  }
+ ],
+ "sfx": [
+  {
+   "sound": "snip",
+   "frame": 13,
+   "t": 0.433,
+   "n": 1,
+   "close": true,
+   "note": "at his ear: cheek, temple, lash and edge clumps fall"
+  },
+  {
+   "sound": "snip",
+   "frame": 33,
+   "t": 1.1,
+   "n": 2,
+   "close": true,
+   "note": "at his ear: the bridge, lip and edge clumps fall"
+  },
+  {
+   "sound": "snip_soft",
+   "frame": 116,
+   "t": 3.867,
+   "note": "wide, the barber cuts on"
+  },
+  {
+   "sound": "snip_soft",
+   "frame": 148,
+   "t": 4.933,
+   "note": "close, under the 'please?' look: the barber cuts on"
+  },
+  {
+   "sound": "pickup",
+   "frame": 169,
+   "t": 5.633,
+   "note": "hand grips the brush"
+  },
+  {
+   "sound": "stroke",
+   "frame": 250,
+   "t": 8.333,
+   "n": 1,
+   "note": "bristles along the barber's own forearm"
+  },
+  {
+   "sound": "stroke",
+   "frame": 266,
+   "t": 8.867,
+   "n": 2,
+   "note": "bristles along the barber's own forearm"
+  },
+  {
+   "sound": "stroke",
+   "frame": 282,
+   "t": 9.4,
+   "n": 3,
+   "note": "bristles along the barber's own forearm"
+  },
+  {
+   "sound": "puff",
+   "frame": 284,
+   "t": 9.467,
+   "note": "the barber blows the last hairs off his arm"
+  },
+  {
+   "sound": "hit",
+   "frame": 292,
+   "t": 9.733,
+   "note": "cut to the jaw-drop close"
+  },
+  {
+   "sound": "setdown",
+   "frame": 326,
+   "t": 10.867,
+   "note": "brush knocks the counter"
+  },
+  {
+   "sound": "setdown_bounce",
+   "frame": 331,
+   "t": 11.033
+  },
+  {
+   "sound": "snip_soft",
+   "frame": 355,
+   "t": 11.833,
+   "note": "the barber cuts on: the fresh clump drops"
+  },
+  {
+   "sound": "whoosh_fall",
+   "frame": 356,
+   "t": 11.867,
+   "end": 371,
+   "note": "tiny slow whoosh under the clump's fall"
+  },
+  {
+   "sound": "tick",
+   "frame": 371,
+   "t": 12.367,
+   "note": "the clump lands on his nose tip (dry tick)"
+  },
+  {
+   "sound": "inhale",
+   "frame": 391,
+   "t": 13.033,
+   "end": 404,
+   "note": "nasal sneeze inhale, chopped by the hard cut to frame 0"
+  }
+ ],
+ "picture_beats": {
+  "smile": 182,
+  "strokes": [
+   250,
+   266,
+   282
+  ],
+  "speck_land": 273,
+  "puff": 284,
+  "topper_land": 371,
+  "topper_cross": 366,
+  "twitch": 385,
+  "sneeze_build": 391
+ },
+ "sounds_note": "scissors, brush and small foley only; no bed"
+}

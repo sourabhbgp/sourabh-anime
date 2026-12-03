@@ -1,0 +1,25 @@
+{
+ "jobs": [
+  {
+   "id": "INS-barber2",
+   "aspect": "9:16",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/final/v6/open/draw/INS-barber.png",
+    "projects/chhota-sourabh/ep02-barber/final/v6/open/crops-hands.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/final/v6/open/draw/INS-barber2.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1 pixel for pixel: the framing, the barber's face, grey hair, moustache, checked shirt, napkin, comb, his LEFT hand lying flat on the boy's head with the steel bangle and the red thread at picture-right, the boy's hair, clean face, cross-eyed eyes and pout, the cape, the red chair, the mint green wall and tube light, same anime cel style. Change ONLY the barber's RIGHT arm, right hand and the scissors. Remove the hand and the scissors at picture-left completely: at picture-left there is now only his shirt sleeve and upper arm going down and across behind the boy's head, no hand there. Instead his right hand now comes in from the picture-RIGHT side, below and in front of his left forearm, exactly as the two hands sit in image 2: the right hand at the picture-right edge of the boy's hair holds the long plain steel scissors by their two finger rings, the handles at picture-right, the closed blades pointing to picture-LEFT, level, lying just above the boy's fringe, the tips over the middle of his forehead. Bare right wrist (no bangle, no thread). Exactly two barber hands in the picture, five fingers each, one pair of scissors. Nothing covers the boy's eyes, nose or mouth. Nothing else changes."
+  },
+  {
+   "id": "INS-barber3",
+   "aspect": "9:16",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/board/frames/S0-barber-B.png",
+    "projects/chhota-sourabh/ep02-barber/final/open/draw/N-clean.png",
+    "projects/chhota-sourabh/ep02-barber/final/v6/open/crops-hands.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/final/v6/open/draw/INS-barber3.png",
+   "prompt": "Vertical 9:16 anime cel frame, clean outlines and flat cel colour, the same drawing style as image 2. LOW ANGLE medium shot inside a small Indian barber shop, the camera at the boy's chest height looking UP. LOWER part of the frame: the boy from image 2 (same face, same black spiky hair and fringe, picture-left eye amber, picture-right eye dark brown, white barber cape with a gathered collar, the red rexine chair back behind his shoulders), seen from the front from the collar up; his head is about 45 percent of the frame width and his whole face sits between 48 and 74 percent of the frame height. His skin is completely clean: no marks, no hair bits, no dirt. He looks miserably cross-eyed DOWN at the tip of his own nose: both irises turned down and in toward the nose, lips pressed shut in a small pout, eyebrows tilted up at the inner ends. Eyes dry, no tears, no sweat drops. UPPER part of the frame: the barber of image 1, version B: about 55, grey swept-back hair, big grey handlebar moustache, pale blue small-check half-sleeve shirt, a comb in the chest pocket, a white napkin on his LEFT shoulder (picture-right). He towers behind and above the boy, a little to picture-right; his big stern face fills the top third of the frame, tilted down, heavy lowered brows, mouth hidden under the moustache, eyes fixed on the tips of his own scissors, completely absorbed in his work. He does NOT look at the boy's face. BOTH of his hands come in from the picture-RIGHT side, exactly as in image 3: his LEFT hand (a steel bangle and a red thread on that wrist only) lies flat, palm down, on the crown of the boy's head, holding it still; below it his RIGHT hand (bare wrist), at the picture-right edge of the boy's hair, holds long plain steel scissors by their rings, handles at picture-right, the closed blades pointing to picture-LEFT, level, just above the boy's fringe, tips over the middle of his forehead. Nothing covers the boy's eyes, nose or mouth. Exactly two barber hands, five fingers each, one pair of scissors. Background: plain mint green wall with a tube light near the top, soft and simple. The bottom 22 percent of the frame is only the white cape. No text, no letters."
+  }
+ ]
+}

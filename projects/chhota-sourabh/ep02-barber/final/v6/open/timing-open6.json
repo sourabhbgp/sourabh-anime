@@ -1,0 +1,72 @@
+{
+ "fps": 30,
+ "frames": 206,
+ "snips": [
+  6,
+  33,
+  78,
+  108,
+  147
+ ],
+ "snip_far": [
+  108
+ ],
+ "lands": {
+  "forehead": 13,
+  "eyelid": 41,
+  "nose_tuft": 85,
+  "tuft_back": 129
+ },
+ "sniff": 15,
+ "head_jerk": 42,
+ "palm_press": 46,
+ "cape_rustle": [
+  59,
+  62
+ ],
+ "breath_in": 88,
+ "breath_out": 93,
+ "blow": 117,
+ "tuft_hop": 119,
+ "exhale": 160,
+ "giveup": 165,
+ "giveup_end": 191,
+ "eyes_slide": 195,
+ "shots": {
+  "main_a": [
+   0,
+   80
+  ],
+  "nose_closeup": [
+   80,
+   99
+  ],
+  "main_c": [
+   99,
+   136
+  ],
+  "barber_face": [
+   136,
+   160
+  ],
+  "main_d": [
+   160,
+   206
+  ]
+ },
+ "reactions": {
+  "twitch": 15,
+  "eyes_up_forehead": 19,
+  "scrunch": 42,
+  "palm_press": 46,
+  "eyes_up_hand": 52,
+  "hand_under_cape": 59,
+  "hand_stuck": 62,
+  "cross_eyed": 99,
+  "blow": 117,
+  "tuft_lands_back": 129,
+  "frustrated_scrunch": 130,
+  "give_up": 160,
+  "eyes_slide": 195
+ }
+}

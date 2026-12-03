@@ -1,0 +1,100 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "DA1",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/board/frames/S1-04Wr2.png",
+    "projects/chhota-sourabh/ep02-barber/betrayal-test/cells/G1-03.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/betrayal-test/draw/DA1-raw.png",
+   "prompt": "Edit image 1 in place. It is one drawing of an animation: keep EVERYTHING identical to image 1 pixel for pixel: the same camera, framing and size, the whole barber shop (walls, poster, fan, tube light, chair, bench, floor, counter), the light, the boy in the cape with his head, face, eyes, mouth and hair exactly as image 1, the barber's head, face, moustache, body, shirt, towel, trousers and shoes exactly as image 1, in the same places; the same anime cel style, sharp clean outlines. ONLY the barber's RIGHT forearm, right hand and the shaving brush change, to the pose shown in image 2 (image 2 is a small rough motion guide of the same shot: copy only the arm and brush positions from it, never its drawing, size or framing). The pose: the white shaving brush with the red handle STANDS upright on its base on the wooden counter top in the foreground, bottom centre of the frame, just in front of the boy; the barber's right hand reaches down toward it, open, fingers just above the red handle, not touching yet. Rules: ONE shaving brush only (white bristles, red handle). His LEFT wrist keeps the steel kada and red thread. Five fingers, thumb on the correct side. The brush never touches the boy. Nothing passes through anything. Where an arm or the brush was in image 1 and is no longer, draw what is behind it (the cape, the chair, the counter, the floor)."
+  },
+  {
+   "id": "DA2",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/board/frames/S1-04Wr2.png",
+    "projects/chhota-sourabh/ep02-barber/betrayal-test/cells/G1-05.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/betrayal-test/draw/DA2-raw.png",
+   "prompt": "Edit image 1 in place. It is one drawing of an animation: keep EVERYTHING identical to image 1 pixel for pixel: the same camera, framing and size, the whole barber shop (walls, poster, fan, tube light, chair, bench, floor, counter), the light, the boy in the cape with his head, face, eyes, mouth and hair exactly as image 1, the barber's head, face, moustache, body, shirt, towel, trousers and shoes exactly as image 1, in the same places; the same anime cel style, sharp clean outlines. ONLY the barber's RIGHT forearm, right hand and the shaving brush change, to the pose shown in image 2 (image 2 is a small rough motion guide of the same shot: copy only the arm and brush positions from it, never its drawing, size or framing). The pose: the brush STANDS upright on its base on the wooden counter top in the foreground, bottom centre, just in front of the boy; the barber's right hand grips its red handle, fingers wrapped round it, about to lift. Rules: ONE shaving brush only (white bristles, red handle). His LEFT wrist keeps the steel kada and red thread. Five fingers, thumb on the correct side. The brush never touches the boy. Nothing passes through anything. Where an arm or the brush was in image 1 and is no longer, draw what is behind it (the cape, the chair, the counter, the floor)."
+  },
+  {
+   "id": "DA3",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/board/frames/S1-04Wr2.png",
+    "projects/chhota-sourabh/ep02-barber/betrayal-test/cells/G1-09.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/betrayal-test/draw/DA3-raw.png",
+   "prompt": "Edit image 1 in place. It is one drawing of an animation: keep EVERYTHING identical to image 1 pixel for pixel: the same camera, framing and size, the whole barber shop (walls, poster, fan, tube light, chair, bench, floor, counter), the light, the boy in the cape with his head, face, eyes, mouth and hair exactly as image 1, the barber's head, face, moustache, body, shirt, towel, trousers and shoes exactly as image 1, in the same places; the same anime cel style, sharp clean outlines. ONLY the barber's RIGHT forearm, right hand and the shaving brush change, to the pose shown in image 2 (image 2 is a small rough motion guide of the same shot: copy only the arm and brush positions from it, never its drawing, size or framing). The pose: the barber's right hand holds the brush by its red handle, lifted halfway: the brush base is about a hand's width above the counter top, in front of the lower part of the boy's cape (lower than in image 1). Rules: ONE shaving brush only (white bristles, red handle). His LEFT wrist keeps the steel kada and red thread. Five fingers, thumb on the correct side. The brush never touches the boy. Nothing passes through anything. Where an arm or the brush was in image 1 and is no longer, draw what is behind it (the cape, the chair, the counter, the floor)."
+  },
+  {
+   "id": "DB1",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/betrayal-test/draw/P2-clean-raw.png",
+    "projects/chhota-sourabh/ep02-barber/betrayal-test/cells/G2-05.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/betrayal-test/draw/DB1-raw.png",
+   "prompt": "Edit image 1 in place. It is one drawing of an animation: keep EVERYTHING identical to image 1 pixel for pixel: the same camera, framing and size, the whole barber shop (walls, poster, fan, tube light, chair, bench, floor, counter), the light, the boy in the red chair with his head, face, eyes, mouth and hair exactly as image 1, the barber's head, face, moustache, body, shirt, towel, trousers and shoes exactly as image 1, in the same places; the same anime cel style, sharp clean outlines. ONLY the barber's RIGHT forearm, right hand and the shaving brush change, to the pose shown in image 2 (a rough motion guide of the same shot: copy only the arm and brush positions). The pose: he dusts his OWN left forearm: the white bristles press on the top of his LEFT forearm right next to his LEFT ELBOW (the picture-right end of the level forearm), his right hand higher and further to picture right than in image 1. His LEFT forearm stays exactly as image 1, held out level in front of his belt. Rules: ONE shaving brush only (white bristles, red handle). His LEFT wrist keeps the steel kada and red thread. Five fingers, thumb on the correct side. The brush never touches the boy. Nothing passes through anything. Where an arm or the brush was in image 1 and is no longer, draw what is behind it (the cape, the chair, the counter, the floor)."
+  },
+  {
+   "id": "DB2",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/betrayal-test/draw/P2-clean-raw.png",
+    "projects/chhota-sourabh/ep02-barber/betrayal-test/cells/G2-08.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/betrayal-test/draw/DB2-raw.png",
+   "prompt": "Edit image 1 in place. It is one drawing of an animation: keep EVERYTHING identical to image 1 pixel for pixel: the same camera, framing and size, the whole barber shop (walls, poster, fan, tube light, chair, bench, floor, counter), the light, the boy in the red chair with his head, face, eyes, mouth and hair exactly as image 1, the barber's head, face, moustache, body, shirt, towel, trousers and shoes exactly as image 1, in the same places; the same anime cel style, sharp clean outlines. ONLY the barber's RIGHT forearm, right hand and the shaving brush change, to the pose shown in image 2 (a rough motion guide of the same shot: copy only the arm and brush positions). The pose: the end of the stroke: the white bristles flick off his OWN left forearm just past the steel kada on his LEFT wrist, over the back of his left hand, the brush tilted, his right hand further to picture left and a little lower than in image 1. His LEFT forearm stays exactly as image 1, held out level in front of his belt. Rules: ONE shaving brush only (white bristles, red handle). His LEFT wrist keeps the steel kada and red thread. Five fingers, thumb on the correct side. The brush never touches the boy. Nothing passes through anything. Where an arm or the brush was in image 1 and is no longer, draw what is behind it (the cape, the chair, the counter, the floor)."
+  },
+  {
+   "id": "DC1",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/board/frames/S1-07r1.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/betrayal-test/draw/DC1-raw.png",
+   "prompt": "Edit image 1 in place. It is one drawing of an animation: keep EVERYTHING identical to image 1 pixel for pixel: the same camera, framing and size, the whole barber shop (walls, poster, fan, tube light, chair, bench, floor, counter), the light, the boy in the cape with his head, face, eyes, mouth and hair exactly as image 1, the barber's head, face, moustache, body, shirt, towel, trousers and shoes exactly as image 1, in the same places; the same anime cel style, sharp clean outlines. ONLY the barber's RIGHT forearm, right hand and the shaving brush change: the brush is still in the air, held by its red handle, about a hand's width ABOVE the counter top, directly above the spot where it stands in image 1, being lowered; his right arm a little higher to match. His left hand on the scissors stays exactly as image 1. Rules: ONE shaving brush only (white bristles, red handle). His LEFT wrist keeps the steel kada and red thread. Five fingers, thumb on the correct side. The brush never touches the boy. Nothing passes through anything. Where an arm or the brush was in image 1 and is no longer, draw what is behind it (the cape, the chair, the counter, the floor)."
+  },
+  {
+   "id": "DC2",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/board/frames/S1-07r1.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/betrayal-test/draw/DC2-raw.png",
+   "prompt": "Edit image 1 in place. It is one drawing of an animation: keep EVERYTHING identical to image 1 pixel for pixel: the same camera, framing and size, the whole barber shop (walls, poster, fan, tube light, chair, bench, floor, counter), the light, the boy in the cape with his head, face, eyes, mouth and hair exactly as image 1, the barber's head, face, moustache, body, shirt, towel, trousers and shoes exactly as image 1, in the same places; the same anime cel style, sharp clean outlines. ONLY the barber's RIGHT forearm and right hand change: he has LET GO of the brush: the brush stands alone upright on the counter exactly where it stands in image 1 (same place, same size); his right hand has lifted off it and moved up and to picture right, open and relaxed, beside his own belt, no longer touching the brush. His left hand on the scissors stays exactly as image 1. Rules: ONE shaving brush only (white bristles, red handle). His LEFT wrist keeps the steel kada and red thread. Five fingers, thumb on the correct side. The brush never touches the boy. Nothing passes through anything. Where an arm or the brush was in image 1 and is no longer, draw what is behind it (the cape, the chair, the counter, the floor)."
+  },
+  {
+   "id": "FA",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/board/frames/S1-04Wr2.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/betrayal-test/draw/FA-raw.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1 pixel for pixel (camera, framing, the whole shop, the barber, the brush, the boy's body, cape, hair, head shape and size) and the same anime cel style. Change ONLY the boy's face: add MORE cut hair on his face, clearly visible even on a small phone screen: many more short black clippings, thicker and darker strokes, scattered on his nose, both cheeks, his forehead and his chin (none on the upper lip, no moustache shape). Keep his expression exactly as image 1 (wide eyes on the brush, small closed mouth). Nothing else changes."
+  },
+  {
+   "id": "FB",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/board/frames/S1-05r1.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/betrayal-test/draw/FB-raw.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1 pixel for pixel (camera, framing, the whole shop, the barber, the brush, the boy's body, cape, hair, head shape and size) and the same anime cel style. Change ONLY the boy's face: add MORE cut hair on his face, clearly visible even on a small phone screen: many more short black clippings, thicker and darker strokes, scattered on his nose, both cheeks, his forehead and his chin (none on the upper lip, no moustache shape). Keep his expression exactly as image 1 (stunned, eyes wide on the barber, mouth a little open). Nothing else changes."
+  },
+  {
+   "id": "FC",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/board/frames/S1-07r1.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/betrayal-test/draw/FC-raw.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1 pixel for pixel (camera, framing, the whole shop, the barber, the brush, the boy's body, cape, hair, head shape and size) and the same anime cel style. Change ONLY the boy's face: add MORE cut hair on his face, clearly visible even on a small phone screen: many more short black clippings, thicker and darker strokes, scattered on his nose, both cheeks, his forehead and his chin (none on the upper lip, no moustache shape). Keep his expression and his eyes exactly as image 1 (looking down at the brush on the counter, brows a little up, small sad closed mouth). Nothing else changes."
+  },
+  {
+   "id": "FD",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/board/frames/S1-06r1.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/betrayal-test/draw/FD-raw.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1 pixel for pixel (camera, framing, the whole shop, the barber, the brush, the boy's body, cape, hair, head shape and size) and the same anime cel style. Change ONLY the boy's face: add MORE cut hair on his face, clearly visible even on a small phone screen: many more short black clippings, thicker and darker strokes, scattered on his nose, both cheeks, his forehead and his chin (none on the upper lip, no moustache shape). Keep his expression exactly as image 1 (stunned, eyes wide on the barber, mouth a little open). Nothing else changes, the background blur stays."
+  }
+ ]
+}

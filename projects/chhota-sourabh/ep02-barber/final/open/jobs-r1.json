@@ -1,0 +1,31 @@
+{
+ "jobs": [
+  {
+   "id": "N-clean",
+   "aspect": "1:1",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/final/crops/S1-01a.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/final/open/draw/N-clean.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1 pixel for pixel: the framing, the background, the scissors and the barber's hands, the boy's black hair style and fringe, head shape, size and angle, ears, the cape, the eye colours (picture-left eye amber, picture-right eye dark brown), same anime cel style with clean outlines. Change ONLY two things on the boy's face. ONE: remove every cut hair clipping from his face and the small dark tuft falling in the air between his eyebrows: completely clean plain skin everywhere on the face (forehead, cheeks, beside the nose, chin), same skin colour, no strands, no smudges, no blush. TWO: his expression becomes calm and neutral, a small boy sitting still for a haircut: both eyebrows relaxed and level in their normal resting place (not raised, not slanted, not knitted), both eyes open at normal size looking straight ahead at the camera with the iris in the middle of each eye, a small closed mouth drawn as one short straight relaxed line (no smile, no frown, no pout). Eyes dry, no tears, no sweat drops, no blush lines. Same eye size and position, same nose, same face outline as image 1. Nothing else changes."
+  },
+  {
+   "id": "SC-open",
+   "aspect": "1:1",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/final/open/crops/scissors.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/final/open/draw/SC-open.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1 pixel for pixel: the framing, the background, the boy's black hair, the barber's other hand resting on the boy's head with its steel kada and red thread on the wrist, the sleeve, same anime cel style with clean outlines, same colours. Change ONLY the barber's hand holding the scissors (picture-right) and the scissors: the scissors are now OPEN, ready to cut: the two blades spread apart in a clear V of about 35 degrees, the blade tips at the same place on the boy's fringe as in image 1 (one blade above the fringe hair, one below), the pivot screw at the same place as in image 1. The thumb ring is lifted up and the finger ring pulled down, so the thumb and fingers of that hand are spread a little wider apart; the same hand, same size, same wrist position, thumb through the upper ring, fingers through the lower ring. Exactly one pair of scissors, two blades, two rings. Nothing else changes."
+  },
+  {
+   "id": "SC-half",
+   "aspect": "1:1",
+   "refs": [
+    "projects/chhota-sourabh/ep02-barber/final/open/crops/scissors.png"
+   ],
+   "out": "projects/chhota-sourabh/ep02-barber/final/open/draw/SC-half.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING identical to image 1 pixel for pixel: the framing, the background, the boy's black hair, the barber's other hand resting on the boy's head with its steel kada and red thread on the wrist, the sleeve, same anime cel style with clean outlines, same colours. Change ONLY the barber's hand holding the scissors (picture-right) and the scissors: the scissors are now HALF OPEN, in the middle of a snip: the two blades slightly apart in a narrow V of about 15 degrees, the blade tips at the same place on the boy's fringe as in image 1, the pivot screw at the same place as in image 1. The thumb ring is lifted a little and the finger ring pulled down a little; the same hand, same size, same wrist position, thumb through the upper ring, fingers through the lower ring. Exactly one pair of scissors, two blades, two rings. Nothing else changes."
+  }
+ ]
+}

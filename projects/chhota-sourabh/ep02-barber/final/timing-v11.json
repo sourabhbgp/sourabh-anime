@@ -1,0 +1,262 @@
+{
+ "fps": 30,
+ "total_frames": 452,
+ "total": 15.067,
+ "P": 168,
+ "P_t": 5.6,
+ "song_src_at_0": 59.15,
+ "song_src_at_P": 64.75,
+ "music_in": 0,
+ "music_in_t": 0.0,
+ "music_in_note": "song from frame 0 on 'Sar jo tera chakraaye'; 'aaja' 3 frames after P; the sneeze on bar 72.38 (held 'ghabraaye')",
+ "loop": "last frame (the hand on the brush again) hard-cuts back to frame 0 (clean face, the scissors): the sneeze cleaned his face, the haircut starts again",
+ "shots": [
+  {
+   "id": "open",
+   "start_frame": 0,
+   "end_frame": 92,
+   "start": 0.0,
+   "end": 3.067,
+   "what": "one plate: hair builds in clumps, nose wiggle, near-sneeze, head-shake stopped by the palm, needy eyes to the brush"
+  },
+  {
+   "id": "02",
+   "start_frame": 92,
+   "end_frame": 108,
+   "start": 3.067,
+   "end": 3.6,
+   "what": "brush insert (shop wall behind); one cut hair drops onto the counter"
+  },
+  {
+   "id": "03c",
+   "start_frame": 108,
+   "end_frame": 168,
+   "start": 3.6,
+   "end": 5.6,
+   "what": "close: stare at the brush, squirms twice (effort face), nose twitch, puppy-eye 'please?' up at the barber, back"
+  },
+  {
+   "id": "A",
+   "start_frame": 168,
+   "end_frame": 220,
+   "start": 5.6,
+   "end": 7.333,
+   "what": "pickup: grip, lift, big smile (hair on his face)"
+  },
+  {
+   "id": "B",
+   "start_frame": 220,
+   "end_frame": 330,
+   "start": 7.333,
+   "end": 11.0,
+   "what": "wide: stroke 1 on the barber's own forearm > CLOSE on the barber: eyes shut, smug smile, proud puff (stroke 2) > close on the boy: smile freezes, stroke 3 sweeps a clump off the arm, it falls 0.5 s onto his face, flinch > jaw-drop close"
+  },
+  {
+   "id": "C",
+   "start_frame": 330,
+   "end_frame": 342,
+   "start": 11.0,
+   "end": 11.4,
+   "what": "brush set down"
+  },
+  {
+   "id": "D",
+   "start_frame": 342,
+   "end_frame": 351,
+   "start": 11.4,
+   "end": 11.7,
+   "what": "looks up at the barber (wet eyes)"
+  },
+  {
+   "id": "last",
+   "start_frame": 351,
+   "end_frame": 407,
+   "start": 11.7,
+   "end": 13.567,
+   "what": "barber cuts on; a lock falls onto his nose tip, cross-eyed, twitch, sneeze builds, AACHOO: the hair on his face bursts off toward the barber's forearm"
+  },
+  {
+   "id": "arm",
+   "start_frame": 407,
+   "end_frame": 422,
+   "start": 13.567,
+   "end": 14.067,
+   "what": "insert: the barber's freshly dusted forearm, covered in the boy's hair again"
+  },
+  {
+   "id": "bar",
+   "start_frame": 422,
+   "end_frame": 440,
+   "start": 14.067,
+   "end": 14.667,
+   "what": "barber close: smug -> stunned/annoyed, eyes down at his arm"
+  },
+  {
+   "id": "wide2",
+   "start_frame": 440,
+   "end_frame": 452,
+   "start": 14.667,
+   "end": 15.067,
+   "what": "wide: his hand goes back for the brush (same spot); the boy, face nearly clean, a small relieved sniff; hard cut to frame 0 (clean face: the loop)"
+  }
+ ],
+ "sfx": [
+  {
+   "sound": "snip",
+   "frame": 13,
+   "t": 0.433,
+   "n": 1,
+   "close": true,
+   "note": "at his ear: cheek, temple, lash and edge clumps fall"
+  },
+  {
+   "sound": "snip",
+   "frame": 33,
+   "t": 1.1,
+   "n": 2,
+   "close": true,
+   "note": "at his ear: the bridge, lip and edge clumps fall"
+  },
+  {
+   "sound": "snip_soft",
+   "frame": 148,
+   "t": 4.933,
+   "note": "close, under the 'please?' look: the barber cuts on"
+  },
+  {
+   "sound": "pickup",
+   "frame": 169,
+   "t": 5.633,
+   "note": "hand grips the brush"
+  },
+  {
+   "sound": "stroke",
+   "frame": 250,
+   "t": 8.333,
+   "n": 1,
+   "note": "bristles along the barber's own forearm"
+  },
+  {
+   "sound": "stroke",
+   "frame": 266,
+   "t": 8.867,
+   "n": 2,
+   "note": "bristles along the barber's own forearm"
+  },
+  {
+   "sound": "puff",
+   "frame": 269,
+   "t": 8.967,
+   "note": "the barber blows on his arm (barber close)"
+  },
+  {
+   "sound": "stroke",
+   "frame": 282,
+   "t": 9.4,
+   "n": 3,
+   "note": "bristles along the barber's own forearm"
+  },
+  {
+   "sound": "whoosh_fall",
+   "frame": 282,
+   "t": 9.4,
+   "end": 297,
+   "note": "the swept clump falls onto the boy"
+  },
+  {
+   "sound": "tick",
+   "frame": 297,
+   "t": 9.9,
+   "note": "the clump lands on his face"
+  },
+  {
+   "sound": "hit",
+   "frame": 304,
+   "t": 10.133,
+   "note": "cut to the jaw-drop close"
+  },
+  {
+   "sound": "setdown",
+   "frame": 335,
+   "t": 11.167,
+   "note": "brush knocks the counter"
+  },
+  {
+   "sound": "setdown_bounce",
+   "frame": 340,
+   "t": 11.333
+  },
+  {
+   "sound": "snip_soft",
+   "frame": 354,
+   "t": 11.8,
+   "note": "the barber cuts on: the fresh lock drops"
+  },
+  {
+   "sound": "whoosh_fall",
+   "frame": 355,
+   "t": 11.833,
+   "end": 369,
+   "note": "tiny slow whoosh under the lock's fall"
+  },
+  {
+   "sound": "tick",
+   "frame": 369,
+   "t": 12.3,
+   "note": "the lock lands on his nose tip (dry tick)"
+  },
+  {
+   "sound": "inhale",
+   "frame": 383,
+   "t": 12.767,
+   "end": 397,
+   "note": "the sneeze build: a child's inhale"
+  },
+  {
+   "sound": "sneeze",
+   "frame": 397,
+   "t": 13.233,
+   "note": "AACHOO (child)"
+  },
+  {
+   "sound": "whoosh_burst",
+   "frame": 397,
+   "t": 13.233,
+   "note": "the hair bursts off his face toward the barber"
+  },
+  {
+   "sound": "huh",
+   "frame": 427,
+   "t": 14.233,
+   "note": "the barber's small 'huh' breath on the drop (or silence)"
+  },
+  {
+   "sound": "sniff",
+   "frame": 441,
+   "t": 14.7,
+   "note": "the boy's small relieved sniff"
+  },
+  {
+   "sound": "pickup",
+   "frame": 443,
+   "t": 14.767,
+   "note": "his hand grabs the brush again"
+  }
+ ],
+ "picture_beats": {
+  "smile": 182,
+  "strokes": [
+   250,
+   266,
+   282
+  ],
+  "barber_close": 256,
+  "clump_land": 297,
+  "topper_land": 369,
+  "sneeze": 397,
+  "arm": 407,
+  "barber_stun": 427,
+  "grip": 443
+ },
+ "sounds_note": "scissors, brush, the sneeze and small foley only; no bed"
+}

@@ -1,0 +1,65 @@
+{
+ "P-clean": {
+  "scale": 0.9999,
+  "tx": 0.0,
+  "ty": 0.2,
+  "inliers": 5003,
+  "median_diff": 6.0
+ },
+ "DE1": {
+  "scale": 1.0001,
+  "tx": -0.0,
+  "ty": 0.0,
+  "inliers": 2151,
+  "median_diff": 9.0
+ },
+ "DE2": {
+  "scale": 0.9999,
+  "tx": 0.1,
+  "ty": 0.2,
+  "inliers": 4159,
+  "median_diff": 13.0
+ },
+ "DS1": {
+  "scale": 0.9999,
+  "tx": 0.1,
+  "ty": 0.2,
+  "inliers": 4495,
+  "median_diff": 9.0
+ },
+ "DS2": {
+  "scale": 1.0,
+  "tx": 0.1,
+  "ty": 0.3,
+  "inliers": 4292,
+  "median_diff": 8.0
+ },
+ "DS3": {
+  "scale": 0.9999,
+  "tx": -0.0,
+  "ty": 0.2,
+  "inliers": 4012,
+  "median_diff": 6.0
+ },
+ "DS4": {
+  "scale": 0.9999,
+  "tx": 0.1,
+  "ty": 0.2,
+  "inliers": 4600,
+  "median_diff": 8.0
+ },
+ "FB-stun": {
+  "scale": 0.9999,
+  "tx": 0.1,
+  "ty": 0.2,
+  "inliers": 4671,
+  "median_diff": 8.0
+ },
+ "FB-shock": {
+  "scale": 0.9998,
+  "tx": 0.1,
+  "ty": 0.3,
+  "inliers": 4517,
+  "median_diff": 8.0
+ }
+}

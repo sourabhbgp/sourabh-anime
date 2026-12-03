@@ -1,3 +1,15 @@
+## CURRENT DECISIONS (Sourabh, 2026-11-28): these override anything below
+- ENDING CHANGED (Sourabh, 2026-11-28, after three blind panels at 7.0): after the brimming eyes, a fresh clump lands on
+  his nose, he SNEEZES, the hair flies onto the barber's freshly dusted forearm, the barber's smug face drops and he reaches
+  for the brush again, then the loop. Small revenge replaces ending on cute sadness (the brimming eyes stay before it).
+- Music: "Sar Jo Tera Chakraye" (Pyaasa) from frame 0, one smooth stretch of the song (it is his pick and he liked it);
+  no room tone / fan bed, only the scissors and brush sounds on top.
+- At the pickup the boy SMILES (happy, "now it is my turn"): his request; the "no smile" lines below are void there.
+- Expressions in the irritation are LIGHT and physical (he rejected the big cross-eyed / puffed-cheek faces of v1).
+- Lots of cut hair on his face, readable as hair; the barber is stern (option B) and never looks at him.
+- The final cut is short (about 15 to 18 s): irritation, brush, the pickup smile, the barber dusts his own forearm,
+  the brush back, he looks at the barber and the brush, eyes brimming (nothing falling), loop.
+
 # Ep 02 "the barber's brush": the story (direction A, about 28 s, silent)
 
 A small neighbourhood barber shop. Chhota Sourabh sits on a wooden plank laid across the arms of the big chair, an
