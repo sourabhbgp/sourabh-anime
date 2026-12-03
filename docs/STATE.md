@@ -1,3 +1,7 @@
+**Ep 02 "barber brush" PARKED (2026-12-03): blind panel stuck at 6.5 to 7.0 (gate 7.5). Everything lives on branch
+`reel/12-barber-brush` (not merged, not posted): `projects/chhota-sourabh/ep02-barber/PARKED.md` has the restart notes;
+media on HF (`git switch reel/12-barber-brush`, then `media.py pull projects/chhota-sourabh/ep02-barber`).**
+
 **NOW (2026-12-02 evening): Reel 13 "Poora" (burnt tiffin, 2:09.5) POSTED directly (not a trial) to @sourabh.anime,
 cover A, caption `projects/reel13-story-copy/CAPTION.md`. Branch `reel/13-story-copy`, worktree
 `~/Desktop/sourabh-anime-reel13`. NEXT: (1) the 24 h read with the reel-analytics skill (skip, completion, shares,
