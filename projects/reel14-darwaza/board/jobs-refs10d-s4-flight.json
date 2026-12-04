@@ -1,0 +1,16 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "jobs": [
+  {
+   "id": "S0-plane-flight",
+   "out": "projects/reel14-darwaza/board/frames/S0-plane-flight.png",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S0-sky-plane.png",
+    "projects/reel14-darwaza/board/frames/S0-airport-snow.png"
+   ],
+   "note": "NEW place: the jet in flight above the clouds, night turning to pale dawn (shot 1b, the travel)",
+   "prompt": "Draw ONE vertical background picture in EXACTLY the same anime background style as image 1 and image 2 (clean painted cel style, soft gradients, simple clean shapes, same line weight and level of detail; style references only, do not copy their places). The scene: high ABOVE the clouds during a long night flight, as night turns to a pale dawn. The plane: ONE white passenger jet (the same plain white jet as the small one in image 1), seen side-on at a slight three-quarter from a little below and in front, flying from LEFT to RIGHT, nose pointing to picture right, wings level, two engines under the wings, a row of small dark windows, a faint blinking light at the wingtip. It is small and WHOLE in the frame: about 40 % of the frame width from nose to tail, both wings and the tail fin fully inside the frame with clear sky around it, placed a little above the middle of the frame and a little left of centre (room ahead of its nose on the right). The sky: deep night blue-violet at the top with a few faint stars, fading through soft lilac to a pale peach-gold dawn glow low on the right horizon; a thin crescent moon high on the left. Below the plane, about the lowest 35 % of the frame, a soft rolling sea of clouds lit cool blue on top with a pale gold rim toward the dawn. A faint thin contrail behind the tail. Calm, quiet, far from home, hopeful. The plane is PLAIN white with a light grey belly: NO airline logos, no livery stripes, no brand, no words, no letters, no numbers, no flags anywhere."
+  }
+ ]
+}

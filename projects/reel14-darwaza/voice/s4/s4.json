@@ -1,0 +1,85 @@
+{
+ "04-beta-pahunch-gaya": {
+  "file": "04-beta-pahunch-gaya.wav",
+  "text": "Mummy! Pahunch gaya! Khaana bhi kha liya, daanto mat!",
+  "src": "voice/dialogue-full.wav",
+  "take": "s04-a",
+  "src_from": 34.59,
+  "src_to": 38.75,
+  "handle_pre": 0.08,
+  "length": 4.16,
+  "speech": 3.92,
+  "measure": {
+   "phrases_s": [
+    [
+     0.0,
+     0.61
+    ],
+    [
+     0.9,
+     1.56
+    ],
+    [
+     1.9,
+     2.82
+    ],
+    [
+     3.01,
+     3.79
+    ]
+   ],
+   "words": [
+    "Mummy!",
+    "Pahunch gaya!",
+    "Khaana bhi kha liya,",
+    "daanto mat!"
+   ],
+   "syl_per_s_talking": 4.38,
+   "f0_p10_p50_p90": [
+    130,
+    229,
+    334
+   ],
+   "f0_first_q": 272,
+   "f0_last_q": 200
+  }
+ },
+ "layout": {
+  "times": {
+   "plane_in": 0.0,
+   "flight": 4.0,
+   "cut2": 5.2,
+   "L": 6.2,
+   "gaya_end": 7.76,
+   "cut3": 8.66,
+   "khaana": 9.86,
+   "mat_end": 11.75,
+   "smile_peak": 11.35,
+   "end": 15.75
+  },
+  "frames_30fps": {
+   "plane_in": 0,
+   "flight": 120,
+   "cut2": 156,
+   "L": 186,
+   "gaya_end": 233,
+   "cut3": 260,
+   "khaana": 296,
+   "mat_end": 352,
+   "smile_peak": 340,
+   "end": 472
+  },
+  "length": 16.15,
+  "voice": "split in the gap after gaya: A direct (dry) at the airport, B phone (320-3300 Hz, light saturation, -1.5 dB) in her shot, 0.6 s after the cut",
+  "sounds": {
+   "dusk lane": "fs-562250 (hook src)",
+   "jet overhead": "fs-348595 kingsrow 'PlaneFlyoverDistant'",
+   "snow + wind": "fs-90898 krnd 'snowing in Dresden-Heide'",
+   "airport front, far": "fs-843280 joeffl 'Airport, Exterior, Orlando International'",
+   "trolley stopping": "fs-423707 Aurelon 'Rolling suitcase 1' (s3 src)",
+   "hall fan": "fs-803447 Valerie-Vivegnis 'Ceiling fan in silent room'",
+   "sparrows outside": "fs-223659 Trautwein 'sparrows spring street' (s3 src)"
+  },
+  "note": "all Freesound CC0; voice + rough sound layout for listening, not the final mix"
+ }
+}

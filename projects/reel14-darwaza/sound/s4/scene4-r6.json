@@ -1,0 +1,54 @@
+{
+ "version": "scene 4 r6 (FIX-R6-SOUND-BRIEF.md)",
+ "length_s": 16.733333333333334,
+ "picture_end_s": 15.733,
+ "tail_s": 1.0,
+ "fps": 30,
+ "master_db": 11.0,
+ "lufs": -14.2,
+ "true_peak_dbfs": -1.9,
+ "times": {
+  "plane_in": 0.0,
+  "flight": 4.0,
+  "cut2": 5.2,
+  "L": 6.2,
+  "gaya_end": 7.76,
+  "cut3": 8.66,
+  "khaana": 9.86,
+  "mat_end": 11.75,
+  "smile_peak": 11.35,
+  "end": 15.733,
+  "diss_in": 0.7,
+  "d1b": [
+   3.667,
+   4.333
+  ],
+  "stop": 5.267,
+  "car": 7.95,
+  "exhale": 9.3,
+  "mat": 10.97
+ },
+ "lines": [
+  {
+   "part": "A direct",
+   "text": "Mummy! Pahunch gaya!",
+   "at": 6.2,
+   "end": 7.76
+  },
+  {
+   "part": "B phone",
+   "text": "Khaana bhi kha liya, daanto mat!",
+   "at": 9.86,
+   "end": 11.75
+  }
+ ],
+ "files": {
+  "mix": "scene4-r6.wav",
+  "stems": {
+   "voice-beta": "stems/r6/voice-beta.wav",
+   "voice-mummy": "stems/r6/voice-mummy.wav",
+   "beds": "stems/r6/beds.wav",
+   "fx": "stems/r6/fx.wav"
+  }
+ }
+}

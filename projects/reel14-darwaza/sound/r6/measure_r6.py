@@ -1,0 +1,54 @@
+"""Reel 14 Darwaza r6: Whisper intelligibility of EVERY line on the reel mix (FIX-R6-SOUND-BRIEF.md).
+For each line in reel-r6.json: Whisper large-v3-turbo (mlx_whisper, language hi) on the clean voice stem, then on the
+mix as mono, a phone sim (mono, 300-3400 Hz band-pass) and phone sim + room noise (-30 dBFS); similarity (difflib on
+the romanised text, as qa-r5b-audio.md) of each to the clean result. Pass: 0.95 or better on phone + noise.
+Run from the repo root after mix_r6.py: .venv-voice/bin/python projects/reel14-darwaza/sound/r6/measure_r6.py
+Writes sound/r6/whisper-r6.json.
+"""
+import json, difflib
+from pathlib import Path
+import numpy as np
+import soundfile as sf
+import mlx_whisper
+from scipy.signal import butter, sosfilt, resample_poly
+
+D = Path("projects/reel14-darwaza/sound/r6")
+J = json.load(open(D / "reel-r6.json"))
+SR = 48000
+mix = sf.read(D / "reel-r6.wav")[0].mean(1)
+voice = sf.read(D / "stems/voice.wav")[0].mean(1)
+M = "mlx-community/whisper-large-v3-turbo"
+rng = np.random.default_rng(6)
+
+
+def bp(x): return sosfilt(butter(4, [300, 3400], "band", fs=SR, output="sos"), x)
+
+
+def asr(x):
+    y = resample_poly(x, 1, 3).astype(np.float32)
+    y = y / (np.abs(y).max() + 1e-9) * 0.9
+    r = mlx_whisper.transcribe(y, path_or_hf_repo=M, language="hi", temperature=0.0, condition_on_previous_text=False)
+    return r["text"].strip()
+
+
+def sim(a, b):
+    from unicodedata import normalize
+    f = lambda s: "".join(ch for ch in normalize("NFC", s) if ch.isalnum())   # noqa: E731
+    return round(difflib.SequenceMatcher(None, f(a), f(b)).ratio(), 2)
+
+
+REF = {"hook": "\u0906 \u0930\u0939\u0940 \u0939\u0942\u0901!"}   # the script text, for a clean-stem loop
+out = []
+for L in J["lines"]:
+    a, b = int(max(0, L["at"] - 0.3) * SR), int((L["end"] + 0.35) * SR)
+    clean = asr(voice[a:b])
+    if len(clean) > 3 * len(L["text"]):                 # Whisper looped on the clean stem: use the script text
+        clean = REF.get(L["line"], clean)
+    m = mix[a:b]; ph = bp(m)
+    noise = rng.normal(0, 1, len(ph)); noise = bp(noise) / np.sqrt(np.mean(bp(noise) ** 2)) * 10 ** (-30 / 20)
+    r = dict(line=L["line"], text=L["text"], clean=clean)
+    for k, x in (("mix_mono", m), ("phone", ph), ("phone_noise", ph + noise)):
+        t = asr(x); r[k] = t; r[k + "_sim"] = sim(clean, t)
+    out.append(r)
+    print(r["line"], "| mono %.2f phone %.2f phone+noise %.2f" % (r["mix_mono_sim"], r["phone_sim"], r["phone_noise_sim"]))
+json.dump(out, open(D / "whisper-r6.json", "w"), indent=1, ensure_ascii=False)

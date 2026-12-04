@@ -1,0 +1,96 @@
+{
+ "version": "hook r6 (FIX-HOOK-S2-R2-BRIEF.md)",
+ "length_s": 6.733333333333333,
+ "fps": 30,
+ "frames": 202,
+ "master_db": 4.7,
+ "lufs": -14.8,
+ "true_peak_dbfs": -1.9,
+ "frames_map": {
+  "H1b": 0,
+  "H1c": 5,
+  "H3a": 17,
+  "H3b": 24,
+  "H3c": 31,
+  "F1": 38,
+  "F12": 42,
+  "F2": 45,
+  "H5": 47,
+  "H9fa": 95,
+  "H9fb": 125,
+  "H9fc": 151,
+  "bloom": 184,
+  "end": 202
+ },
+ "lines": [
+  {
+   "id": "01-mummy-aa-rahi (part 2 only)",
+   "speaker": "MUMMY",
+   "text": "aa rahi hoon!",
+   "start": 0.15,
+   "words": [
+    0.2,
+    1.02
+   ],
+   "take": "hac-panting",
+   "file_from": 3.26,
+   "file_to": 4.2
+  }
+ ],
+ "sounds": {
+  "words": 0.2,
+  "slap": 0.8,
+  "catch": 1.033,
+  "gasp": 1.333,
+  "thud": 1.567,
+  "breath": 2.02,
+  "breath2": 2.86,
+  "giggle_muff": 2.7,
+  "slide": 4.05,
+  "wet_breath": 4.75,
+  "dead": 7.733
+ },
+ "bell": {
+  "period_s": 1.24,
+  "dings": [
+   0.0,
+   1.24,
+   2.48,
+   3.72
+  ],
+  "dongs": [
+   0.5,
+   1.74,
+   2.98
+  ],
+  "inside": [
+   0.0,
+   1.567
+  ],
+  "muffled": [
+   1.567,
+   4.18
+  ],
+  "stop": 4.18
+ },
+ "swell": {
+  "source": "fs-880769 (CC0)",
+  "file_rise": [
+   0,
+   1.6
+  ],
+  "at": 5.133,
+  "rms_dbfs": -27.0
+ },
+ "files": {
+  "mix": "hook-r6.wav",
+  "stems": {
+   "bell": "stems/r6/bell.wav",
+   "beds": "stems/r6/beds.wav",
+   "fx": "stems/r6/fx.wav",
+   "voice": "stems/r6/voice.wav",
+   "voice-mummy": "stems/r6/voice-mummy.wav",
+   "swell": "stems/r6/swell.wav"
+  }
+ }
+}

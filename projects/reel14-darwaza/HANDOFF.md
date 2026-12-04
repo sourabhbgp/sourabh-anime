@@ -126,3 +126,31 @@ off), panes closed when done.
   Fine for now; fix at the end. Cheapest options: a few words in an existing line (Mummy: "Itni door ja raha hai..."
   or his line naming the country/job), or a visual (passport + ticket in his hand, a luggage tag); scene 4's snowy
   airport already shows "abroad". Decide in the final script pass.
+
+## 2026-12-04 ~22:20 (resume session)
+- S2>S3 transition approved as a plan: the raised hall in 3 steps (S2-00-plate-up > S2S3-a2 > S2S3-a3), objects carry
+  the years (plant grows, his shoes grow, the teen-uniform photo from the hook's stool appears on the rack). No light
+  cycles. Brief `FRAMES-S2S3-AGE-BRIEF.md` (agent tjump).
+- Graduation photo DROPPED (Sourabh): in this story he leaves for abroad to STUDY (degree), so no graduation before
+  scene 3. This also answers the open script note: scene 3/4 = going abroad to study.
+- Sourabh: pacing too fast vs earlier reels (Poora, Mummy ka Birthday): build emotion with holds and background music;
+  "don't create junk". Agent pace: `PACING-BRIEF.md` > `director/PACING.md`. Scene 4 (agent s4,
+  `S4-PLAN-REFS-BRIEF.md`) told to plan at that pace.
+- ~22:50 shoe growth in 4 steps (S2S3-s1..s4, Mummy's slippers as a constant) shown; Sourabh simplified (~23:00):
+  ONE swap: S2-04 with SMALLER school shoes (S2-04b), slow push, fade to the same spot with his white travel sneakers,
+  then he puts them on (feet only, trolley) under "Mummy, flight chhoot jayegi!". Brief FRAMES-S2S3-SHOES-V2-BRIEF.md.
+  The scene 3 line order around this shot is for the scene 3 re-plan (EMOTION-PACING.md S3-1/S3-2).
+- ~23:05 APPROVED (Sourabh, in chat): S2-04b (smaller school shoes) + S2S3-b1/b2/b3 (sneakers, foot in, step out with the
+  trolley). My phone-size + safe-zone check: true scale holds (upright kid vs adult shoe at the same depth = 1.55x, real
+  ~1.5x); nothing in the top bar; the side-lying sneaker's toe touches the right-button zone in b1/b2 and its sole sits
+  just above the caption zone: in the build keep the push centred on the shoes (or a touch left), never drifting right.
+  Scene 3 then opens at the door (S3-01a) after b3. Next: the emotion + pacing plan (director/EMOTION-PACING.md) to him.
+- 2026-12-05 ~00:05: r4b (`video/r4/hook-s2-s3-r4b.mp4`, 49.3 s, score + new pace) shown. Sourabh: camera speed jumps
+  ("instant zoom"), too many frames at the end. Fix approved: one slow constant push per shot (1.00-1.04), only 0.7 s
+  dissolves, no zoom-throughs, end = 03a > 03c-cu > 03b and 05a > 05b-cu > 05c-cu. Brief BUILD-R5-BRIEF.md (agent build5).
+- 2026-12-05 ~00:40: QA on r5b: blind 7/7 (gate 7.5), visual FAIL (3 must: face-over-face dissolves, slam heard on an
+  open door), audio FAIL (cab line unintelligible, beds too hot). Sourabh: fix everything QA reports; hard cuts where her
+  face changes size, dissolves only for time/place. Scene 4 refs + 10 frames APPROVED (plane-in-flight shot 1b added,
+  his mustard cuffs/collar/beanie stripe). Agents: art6 (FIX-R6-ART-BRIEF.md), snd6 (FIX-R6-SOUND-BRIEF.md), then a
+  builder on BUILD-R6-BRIEF.md > video/r6/hook-s4-r6.mp4. Known, not fixed: young Mummy (S2) does not read as the same
+  woman (both blind judges); his call.

@@ -1,0 +1,48 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S3-02f",
+   "out": "projects/reel14-darwaza/art/s3-emotion/S3-02f.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S3-03b.png",
+    "projects/reel14-darwaza/board/frames/S0-mummy48.png",
+    "projects/reel14-darwaza/board/frames/S0-beta25-travel.png"
+   ],
+   "prompt": "Portrait 9:16 vertical frame, flat cel anime style matching image 1 exactly (clean ink outlines, flat colour, one or two shade tones). Same camera, framing and place as image 1: the front porch camera looking at our wooden front door, the same wall, vine, hanging lamp, open door, hall behind, the yellowed bell switch plate on the wall (same place, same size), the potted pink flowers, the same soft morning light. Mummy (image 2, about 48, pink saree, maroon blouse, long braid over her right shoulder, bindi, sindoor, gold bangles) stands IN the doorway, the same size and place as in image 1, facing the camera a little to picture left. Pose: BOTH arms opened wide toward him for a hug, elbows slightly bent, hands open at shoulder height, palms forward, fingers soft (two hands, five fingers each), the hands inside the frame. At the near picture-LEFT edge, very close to the camera and soft (slightly out of focus), the back of HIS shoulder and upper arm in the denim jacket of image 3 with the mustard cuff, cut by the frame edge, turning away to picture left toward the lane; no face of his, no hand. Her face: she is asking for a hug and the hope is stalling because he is already turning away: lips CLOSED in a small hopeful smile whose corners are just starting to slip, the inner ends of her brows lifted softly, eyes open and lifted, looking at him (picture left, just past the lens), her eyes bright with a little extra shine on the irises, the lower lids still DRY (no water line). Nothing important (no face, no hand) in the bottom 20 percent of the frame or the right 13 percent. No falling tear, nothing on the cheeks, no wet streaks. No red rims, no red or pink under the eyes, no blush, no anime marks. Age about 48: round soft face, smooth forehead, only fine lines, realistic eye size, a few grey strands at the temples; the same woman as image 1. No text.",
+   "note": "02f NEW: front porch camera, arms wide open on 'gale toh', his shoulder soft at the near edge; hopeful closed smile stalling, inner brows softly up, extra shine, lids dry"
+  },
+  {
+   "id": "S3-03b",
+   "out": "projects/reel14-darwaza/art/s3-emotion/S3-03b-raw.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S3-03b.png",
+    "projects/reel14-darwaza/art/s3-emotion/ref-wet-eyes-reel13-S3-04b.png"
+   ],
+   "prompt": "Portrait 9:16 vertical frame, flat cel anime style. EDIT image 1. Keep EVERYTHING identical, pixel for pixel: the camera, the porch, the wall, the vine, the hanging lamp, the door, the hall behind her, the yellowed bell switch plate, the potted flowers, the light, her body, arms, hands, saree, blouse, braid, hair, bindi, sindoor, bangles, her head size, head position and head angle. Keep her MOUTH exactly as it is (open on a word, the same teasing smile, the same teeth and lips) and her gaze direction. Change ONLY her eyes and brows: her eyes WET and glistening: a thick bright line of clear water brimming along each lower eyelid rim, the irises swimming in shine with two or three extra small white highlights, a glossy glassy film over the eyes; the inner ends of her brows lifted a little more and drawn together (the hurt under the tease). She is still smiling and teasing; only her eyes tell the truth. Image 2 shows ONLY how wet eyes are drawn (the water line on the lower lids and the shine on the irises): copy that eye treatment and nothing else from it (not its face, style, colours or character). No falling tear, nothing on the cheeks, no wet streaks. No red rims, no red or pink under the eyes, no blush, no anime marks. Age about 48: round soft face, smooth forehead, only fine lines, realistic eye size, a few grey strands at the temples; the same woman as image 1. No text.",
+   "note": "03b CHANGED: same tease smile and pose, eyes now wet (lower lids brimming, glistening)"
+  },
+  {
+   "id": "S3-05a",
+   "out": "projects/reel14-darwaza/art/s3-emotion/S3-05a-raw.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S3-05a.png",
+    "projects/reel14-darwaza/art/s3-emotion/ref-wet-eyes-reel13-S3-04b.png"
+   ],
+   "prompt": "Portrait 9:16 vertical frame, flat cel anime style. EDIT image 1. Keep EVERYTHING identical, pixel for pixel: the camera, the porch, the wall, the vine, the hanging lamp, the door, the hall behind her, the yellowed bell switch plate, the potted flowers, the light, her body, arms, hands, saree, blouse, braid, hair, bindi, sindoor, bangles, her head size, head position and head angle. Keep her mouth exactly as it is (closed, still) and her eyes still looking at the switch. Change ONLY her eyes and brows: her eyes WET and glistening: a thick bright line of clear water brimming along each lower eyelid rim, the irises swimming in shine with two or three extra small white highlights, a glossy glassy film over the eyes; the inner ends of her brows lifted a little and drawn together; a still, lost, quietly hurt face. Image 2 shows ONLY how wet eyes are drawn (the water line on the lower lids and the shine on the irises): copy that eye treatment and nothing else from it (not its face, style, colours or character). No falling tear, nothing on the cheeks, no wet streaks. No red rims, no red or pink under the eyes, no blush, no anime marks. Age about 48: round soft face, smooth forehead, only fine lines, realistic eye size, a few grey strands at the temples; the same woman as image 1. No text.",
+   "note": "05a CHANGED: same pose and still mouth, eyes on the switch now wet (lower lids brimming)"
+  },
+  {
+   "id": "S3-05b",
+   "out": "projects/reel14-darwaza/art/s3-emotion/S3-05b-raw.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S3-05b.png",
+    "projects/reel14-darwaza/art/s3-emotion/ref-wet-eyes-reel13-S3-04b.png"
+   ],
+   "prompt": "Portrait 9:16 vertical frame, flat cel anime style. EDIT image 1. Keep EVERYTHING identical, pixel for pixel: the camera, the porch, the wall, the vine, the hanging lamp, the door, the hall behind her, the yellowed bell switch plate, the potted flowers, the light, her body, arms, hands, saree, blouse, braid, hair, bindi, sindoor, bangles, her head size, head position and head angle. Keep her eyes looking at the switch. Change ONLY her eyes, brows and mouth: a wet-eyed smile: the mouth SMALL and CLOSED, both corners only gently up (smaller than in image 1, no teeth); the inner ends of her brows pushed UP hard and drawn together (a sad, aching brow over the smile); her eyes WET and glistening: a thick bright line of clear water brimming along each lower eyelid rim, the irises swimming in shine with two or three extra small white highlights, a glossy glassy film over the eyes. It must read as a smile through held-back tears, not a happy smile. Image 2 shows ONLY how wet eyes are drawn (the water line on the lower lids and the shine on the irises): copy that eye treatment and nothing else from it (not its face, style, colours or character). No falling tear, nothing on the cheeks, no wet streaks. No red rims, no red or pink under the eyes, no blush, no anime marks. Age about 48: round soft face, smooth forehead, only fine lines, realistic eye size, a few grey strands at the temples; the same woman as image 1. No text.",
+   "note": "05b CHANGED: smile kept small and closed, inner brows pushed up hard, eyes brimming"
+  }
+ ]
+}

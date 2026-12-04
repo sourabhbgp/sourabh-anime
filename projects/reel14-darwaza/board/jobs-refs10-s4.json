@@ -1,0 +1,50 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "jobs": [
+  {
+   "id": "S0-sky-plane",
+   "out": "projects/reel14-darwaza/board/frames/S0-sky-plane.png",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S0-porch-day.png",
+    "projects/reel14-darwaza/board/frames/S0-lane-cab.png",
+    "projects/reel14-darwaza/board/frames/S0-porch-old.png"
+   ],
+   "note": "NEW view from the approved set: the sky over our lane from our doorstep, dusk, a plane and its trail",
+   "prompt": "Draw ONE vertical background picture of the SAME place as image 1 and image 2 (our house and our Bengaluru lane): the view from our front doorstep, the camera at a standing woman's shoulder height, TILTED UP about 35 degrees at the sky above the lane. Same anime background style as image 1 (clean painted cel style, soft gradients, simple shapes), same house materials and colours. What is in frame: at the very top edge, the underside and front edge of our cream concrete porch canopy with its black hanging lantern (as image 1), cut by the frame; at the left edge, the leafy branches of the big tree that grows beside our porch (as image 1), dark against the sky; at the bottom of the frame, about the lowest 20 %, the tops of the houses across the lane seen from below (flat cream and pale yellow roofs, a black water tank, a parapet), one electric pole on the right with its wires crossing the sky diagonally (as image 2). The rest, about 60 % of the frame, is a big open DUSK sky: deep warm orange low near the rooftops, rose and lilac in the middle, a soft blue-violet at the top, a few thin lit clouds (image 3 shows this dusk palette on the same house). High in the sky, a little right of centre, a SMALL white passenger jet seen from below, wings level, flying from right to left, about 6 % of the frame width, with one long thin white contrail glowing pink behind it. Lamp in the lantern OFF. Quiet, wide, a little lonely, warm. No people, no birds, no text, no labels, no logos on the plane, no numbers."
+  },
+  {
+   "id": "S0-airport-snow",
+   "out": "projects/reel14-darwaza/board/frames/S0-airport-snow.png",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S0-lane-cab.png",
+    "projects/reel14-darwaza/board/frames/S0-porch-day.png"
+   ],
+   "note": "NEW place: outside a glass airport terminal abroad, snow falling, coats, no readable signs",
+   "prompt": "Draw ONE vertical background picture in EXACTLY the same anime background style as image 1 and image 2 (clean painted cel style, soft gradients, simple clean shapes, same line weight and level of detail; they are style references only, do not copy their place). The place: OUTSIDE a big modern airport terminal in a cold foreign city in winter, on the wide pick-up pavement in front of the entrance, the camera at standing eye height (1.6 m), looking along the glass front at about 30 degrees. The terminal: a tall wall of big glass panels in thin dark grey steel frames, a long flat steel canopy overhead, warm yellow light glowing inside through the glass (check-in hall shapes, soft), a pair of glass sliding doors in the middle distance. SNOW: soft snow falling everywhere in big and small flakes, snow lying in a thin white layer on the canopy edge, along the kerb and on a row of low bollards; the pavement wet and grey with slush, a few footprints. Overcast cold white-grey sky, cool blue-grey daylight, breath-cold air. People: a few travellers far back, small and soft, in long dark winter coats, hats and scarves, some pulling trolley bags, one with an umbrella; all of them simple, small, no faces in detail, not looking at the camera. Signs: one or two overhead sign boards on the canopy showing only simple white PICTOGRAMS (an airplane icon, an arrow) on dark blue, with NO letters and no words at all. Leave the near middle of the pavement clear and open (a character will be drawn there later, standing). No brands, no logos, no readable words, no letters anywhere, no numbers, no flags."
+  },
+  {
+   "id": "S0-beta25-coat",
+   "out": "projects/reel14-darwaza/board/frames/S0-beta25-coat.png",
+   "aspect": "16:9",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S0-beta25-travel.png",
+    "projects/thoda-waqt-hi/board/frames/S0-lead.png"
+   ],
+   "note": "Costume EDIT of S0-beta25-travel: long dark winter coat, scarf, keypad mobile at his ear; face and hair untouched",
+   "prompt": "EDIT image 1 (character sheet of our lead). COSTUME EDIT ONLY. Keep EXACTLY the same young man, the same three-figure sheet layout, camera, proportions and plain light grey background, the same drawing style (clean ink outline, flat cel colour). Do NOT change his face, his eyes, his skin tone or his spiky black hair at all: they stay exactly as image 1 and image 2. His RIGHT eye (picture left when he faces us) is gold/yellow, his left eye (picture right) is brown, exactly as image 2's close-up. Keep the same dark blue jeans, the same white sneakers with dark laces, the same dark grey backpack and the same dark grey hard-shell trolley bag (telescopic handle up) beside the front standing pose. Change only, for arriving in a snowy foreign city: (1) over his navy t-shirt and denim jacket he now wears a LONG dark charcoal-grey wool winter coat, knee length, buttoned, with a turned-down collar and two side pockets, plain, no logo; the yellow collar of the tee may peek at the neck; (2) a plain mid-grey knitted scarf wrapped once round his neck, one end hanging in front; (3) MIDDLE figure: the same standing pose but his right hand holds a small plain black keypad mobile phone (an old candy-bar phone, about 11 cm, small screen and a number keypad) to his right ear, elbow up, a bright happy open smile, eyes crinkled a little; (4) the seated figure keeps its pose on the same bench, wearing the coat and scarf. A few snowflakes resting on his coat shoulders and hair are fine. Ordinary proportions, average build, adult man about 25. No text, no labels, no logos."
+  },
+  {
+   "id": "S0-hall-48",
+   "out": "projects/reel14-darwaza/board/frames/S0-hall-48.png",
+   "aspect": "16:9",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S0-hall-old.png",
+    "projects/reel14-darwaza/board/frames/S0-hall-young.png"
+   ],
+   "note": "State edit of S0-hall-old (same camera): 20 years earlier (Mummy 48 era), morning, her new plastic chair and stool with the keypad mobile",
+   "prompt": "EDIT image 1. Keep EXACTLY the same frame, pixel-close: same camera, height, angle, lens and framing; the front door at the left, the shoe rack and plant, the small flower picture and key hooks on the back wall, the steel trunk against the back wall, the corridor opening, the window with curtains on the right wall, the runner on the floor, the plastic chair and the wooden stool at the right all stay in the same places and sizes. Do not re-angle, crop, move or redraw the layout. Change only the STATE: the same hall about 20 YEARS EARLIER, on a bright ordinary MORNING (image 2 shows the same hall when it was new and freshly painted: use it for the cleaner walls and the colours). (1) Light: clear warm morning sun through the window, a soft sun patch on the floor tiles, the room bright and cheerful (not dusk, no dark corners). (2) Walls: the same cream paint, clean and fresh, no damp marks, no stains, no dust; the door wood richer and shinier; floor tiles clean with a soft sheen. (3) Front door SHUT. (4) The runner lies FLAT and straight, no curled corner. (5) The big framed photo of the man on the right wall with the flower garland is GONE (the wall there is plain; nothing hangs there). (6) The plastic chair is the SAME model in the same place, but NEW and clean, cream-white, no scratches. (7) On the wooden stool beside it: a small plain black keypad mobile phone (old candy-bar phone, small screen, number keys) lying face up, a steel glass of water, and the same small framed photo of a little boy in school uniform; NO pill strips, no medicine. (8) The steel trunk stays where it is, clean. Same anime background style as image 1 (clean painted cel style). No people, no text, no labels, no numbers, no brand."
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "jobs": [
+  {
+   "id": "S0-beta25-coat",
+   "out": "projects/reel14-darwaza/board/frames/S0-beta25-coat.png",
+   "aspect": "16:9",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S0-beta25-coat.png",
+    "projects/reel14-darwaza/board/frames/S3-01a.png"
+   ],
+   "note": "Prop edit of S0-beta25-coat: his phone = the black smartphone he holds in scene 3 (S3-01a); everything else untouched",
+   "prompt": "EDIT image 1 (character sheet of our lead in winter clothes). PROP EDIT ONLY. Keep EVERYTHING in image 1 exactly as it is, pixel-close: the same three figures, poses, layout, camera, background, drawing style; the same face, eyes (gold eye on picture left, brown on picture right), skin, spiky black hair, grey beanie, olive puffer parka with fur hood, grey scarf, navy tee, jeans, white sneakers, backpacks, trolley bag and bench. Change ONLY the phone in the MIDDLE figure's right hand at his ear: replace the small old keypad phone with a modern black SMARTPHONE, the same phone he holds in image 2 (a plain black slim smartphone with a full touch screen, no keypad, a small dark camera bump on the back), held flat against his right ear the normal way, his fingers wrapped around its back, the phone about 15 cm long in true scale to his hand. His hand, fingers and arm stay where they are. No text, no labels, no logos."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S3-05c-cu-wet",
+   "out": "projects/reel14-darwaza/art/s3-emotion/S3-05c-cu-W-raw.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S3-05c-cu.png",
+    "projects/reel14-darwaza/board/frames/S3-05b-cu.png"
+   ],
+   "prompt": "Portrait 9:16 vertical frame, flat cel anime style. EDIT image 1. Keep EVERYTHING identical, pixel for pixel: the framing, background, switch, light, hair, head, her brows exactly, her mouth exactly, her chin, the shape and opening of her eyelids, her gaze. Change ONLY the wetness of her eyes so it matches image 2 exactly: the same bright glossy band of clear water along each lower eyelid rim as in image 2 (same thickness and brightness), and the same white highlights on the irises as in image 2 (one large soft highlight plus small ones, same places). Image 2 is only the reference for the eye water and highlights; copy nothing else from it. NO tear drop on the cheek, nothing running down the face. No red rims, no red under the eyes, no blush. No text."
+  },
+  {
+   "id": "S3-05c-wet",
+   "out": "projects/reel14-darwaza/art/s3-emotion/S3-05c-W-raw.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S3-05c.png",
+    "projects/reel14-darwaza/board/frames/S3-05b.png"
+   ],
+   "prompt": "Portrait 9:16 vertical frame, flat cel anime style. EDIT image 1. Keep EVERYTHING identical, pixel for pixel: the framing, background, switch, light, hair, head, her brows exactly, her mouth exactly, her chin, the shape and opening of her eyelids, her gaze. Change ONLY the wetness of her eyes so it matches image 2 exactly: the same bright glossy band of clear water along each lower eyelid rim as in image 2 (same thickness and brightness), and the same white highlights on the irises as in image 2 (one large soft highlight plus small ones, same places). Image 2 is only the reference for the eye water and highlights; copy nothing else from it. NO tear drop on the cheek, nothing running down the face. No red rims, no red under the eyes, no blush. No text."
+  }
+ ]
+}

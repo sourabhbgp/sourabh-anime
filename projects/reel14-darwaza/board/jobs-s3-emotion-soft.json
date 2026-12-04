@@ -1,0 +1,23 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S3-03c-soft",
+   "out": "projects/reel14-darwaza/art/s3-emotion/S3-03c-S-raw.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S3-03c.png"
+   ],
+   "prompt": "Portrait 9:16 vertical frame, flat cel anime style. EDIT image 1. Keep EVERYTHING identical, pixel for pixel: the framing, background, light, hair, head size, position and angle, her brows exactly, her eyes and the light wetness in them exactly, her gaze, her nose, her body. Change ONLY her lips and chin, and make them soft and calm: lips gently closed and relaxed, the mouth corners only slightly down, NO pressed or tight lips, NO pushed-up chin, a smooth chin with NO dimpling, NO creases or lines on the chin. Quiet and wistful, not holding back a cry. No red, no blush. No text."
+  },
+  {
+   "id": "S3-03c-cu-soft",
+   "out": "projects/reel14-darwaza/art/s3-emotion/S3-03c-cu-S-raw.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S3-03c-cu.png"
+   ],
+   "prompt": "Portrait 9:16 vertical frame, flat cel anime style. EDIT image 1. Keep EVERYTHING identical, pixel for pixel: the framing, background, light, hair, head size, position and angle, her brows exactly, her eyes and the light wetness in them exactly, her gaze, her nose, her body. Change ONLY her lips and chin, and make them soft and calm: lips gently closed and relaxed, the mouth corners only slightly down, NO pressed or tight lips, NO pushed-up chin, a smooth chin with NO dimpling, NO creases or lines on the chin. Quiet and wistful, not holding back a cry. No red, no blush. No text."
+  }
+ ]
+}

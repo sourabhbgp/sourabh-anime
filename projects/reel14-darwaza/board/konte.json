@@ -158,6 +158,56 @@
       "S3"
      ],
      "note": "State edit of Thoda Waqt S0-street (row of linked houses, ours left of centre): clear morning, dry road, a white cab parked at our gate with its rear door open, gate open."
+    },
+    {
+     "img": "frames/S0-sky-plane.png",
+     "name": "Sky over our lane, plane (dusk)",
+     "kind": "place",
+     "aspect": "9:16",
+     "scenes": [
+      "S4"
+     ],
+     "note": "[approved in chat 2026-12-05] NEW view of the approved set (from S0-porch-day / S0-lane-cab): from our doorstep tilted up at a dusk sky, porch canopy edge and lantern at the top, the porch tree at the left, rooftops across the lane and the pole and wires low; a small white jet right to left with a pink contrail. Shot 1 puts Mummy 48's shoulder and head in the foreground."
+    },
+    {
+     "img": "frames/S0-plane-flight.png",
+     "name": "The flight, above the clouds (night to dawn)",
+     "kind": "place",
+     "aspect": "9:16",
+     "scenes": [
+      "S4"
+     ],
+     "note": "[approved in chat 2026-12-05] NEW (Sourabh 2026-12-05, shot 1b, the travel): a plain white passenger jet, side-on three-quarter, flying left to right above a sea of clouds, night turning to a pale dawn, thin moon; small and whole (about 40 % of the width). No livery, no logos, no words."
+    },
+    {
+     "img": "frames/S0-airport-snow.png",
+     "name": "Airport abroad, snow",
+     "kind": "place",
+     "aspect": "9:16",
+     "scenes": [
+      "S4"
+     ],
+     "note": "[approved in chat 2026-12-05] NEW: outside a glass airport terminal in a cold foreign city, snow falling, slush, long-coated travellers small and soft, pictogram-only signs (no letters, no brands). Abroad is shown, never said."
+    },
+    {
+     "img": "frames/S0-beta25-coat.png",
+     "name": "Beta 25, student arriving (winter)",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S4"
+     ],
+     "note": "[approved in chat 2026-12-05] Costume EDIT of S0-beta25-travel (v2, Sourabh: he goes abroad to STUDY): olive puffer parka with a fur-trimmed hood, grey beanie, grey knit scarf, big student backpack, same jeans, sneakers and trolley; middle pose: his black SMARTPHONE at his right ear (the same phone as S3-01a; v3 prop edit), bright smile. v4: his signature MUSTARD reads at phone size (mustard collar at the neck, mustard cuffs at both sleeve ends, a mustard stripe on the beanie fold), same mustard as S0-beta25-travel. Face and hair untouched, gold RIGHT eye (picture left)."
+    },
+    {
+     "img": "frames/S0-hall-48.png",
+     "name": "Hall, Mummy 48 era (morning)",
+     "kind": "place",
+     "aspect": "16:9",
+     "scenes": [
+      "S4"
+     ],
+     "note": "[approved in chat 2026-12-05] State EDIT of S0-hall-old (same camera), 20 years earlier: bright morning, fresh walls, door shut, runner flat, no Papa photo (he is alive), her plastic chair new, stool with the keypad mobile, steel glass and Beta's school photo, no pills. Her seat by the phone for scene 4 (and the base for scene 5's)."
     }
    ]
   },
@@ -671,11 +721,72 @@
     {
      "img": "frames/S2-04.png",
      "note": "copy of S0-schoolshoes: his school shoes kicked off on the inside doorstep, sun patch"
+    },
+    {
+     "img": "frames/S2-04b.png",
+     "note": "S2-04b (Sourabh 2026-12-04 23:00, replaces S2-04): same frame, school shoes a 7-year-old's size (front 0.41 tile), same poses and spot; pixel-identical to S2-04 elsewhere"
     }
    ],
    "action": "His tiny school shoes kicked off on the inside doorstep tile; voices go inside.",
    "camera": "Insert; slow push 1.00 to 1.06, hold to the end",
    "sound": "Her chuckle 5.25; giggle and chuckle move inside, darker; last second quiet"
+  },
+  {
+   "id": "S2S3-AGE",
+   "secs": 0,
+   "note": "S2>S3 time jump: the raised hall camera ages in 3 steps with soft dissolves (S2-00-plate-up, S2S3-a2, S2S3-a3). Objects carry the years; no day/night cycling.",
+   "panels": [
+    {
+     "img": "frames/S2S3-a2.png",
+     "note": "Step 2, ~9 years on: in-place edit of S2-00-plate-up. Plant half grown, teen sports shoes top left, the teen-uniform photo (from S1-H1b) on the rack top right, paint/tile/light halfway to the 48 plate."
+    },
+    {
+     "img": "frames/S2S3-a3.png",
+     "note": "Step 3, ~18 years on: in-place edit of S2-00-plate-up-48 with only the teen-uniform photo (from S1-H1b) standing where it stands in S2S3-a2. No graduation photo (he leaves to study abroad; not graduated yet)."
+    }
+   ]
+  },
+  {
+   "id": "S2S3-SHOES",
+   "secs": 0,
+   "note": "S2>S3 time jump v2 (Sourabh 2026-12-04): on S2-04's spot his shoes grow, soft dissolves; Mummy's maroon chappals stay identical (she stays, he grows); light cools to S3-00. Every step registered to S2-04 (tile grid = the ruler). Front shoe length per tile width: 0.55, 0.77, 0.89, 0.98.",
+   "panels": [
+    {
+     "img": "frames/S2S3-s1.png",
+     "note": "S2-04 + Mummy's maroon house chappals (left, near threshold); pixel-identical to S2-04 elsewhere. Kid shoe 0.55 tile"
+    },
+    {
+     "img": "frames/S2S3-s2.png",
+     "note": "~12: bigger scuffed black school shoes, no socks, one tipped on its side; light 1/3 cooler. 0.77 tile"
+    },
+    {
+     "img": "frames/S2S3-s3.png",
+     "note": "~16: plain navy canvas shoes, one on its side, laces trailing; light 2/3 cooler. 0.89 tile"
+    },
+    {
+     "img": "frames/S2S3-s4.png",
+     "note": "~25: his white sneakers (S3-00 design), adult size, one on its side; cool morning tone of S3-00. 0.98 tile"
+    }
+   ]
+  },
+  {
+   "id": "S2S3-SWAP",
+   "secs": 0,
+   "note": "Time jump v3 (Sourabh 2026-12-04 23:00): S2-04b push in, fade to the SAME spot with his adult white sneakers, then he puts them on while saying 'Mummy, flight chhoot jayegi!'. All on the S2-04 camera, registered; S3 cool morning tone.",
+   "panels": [
+    {
+     "img": "frames/S2S3-b1.png",
+     "note": "b1: his white sneakers (S3-00 design), kicked off where the school shoes were, 0.98 tile; no slippers, no people"
+    },
+    {
+     "img": "frames/S2S3-b2.png",
+     "note": "b2: his right leg (dark jeans) from top right, right foot in the upright sneaker, other sneaker still on the floor; trolley wheels at right edge; no hands"
+    },
+    {
+     "img": "frames/S2S3-b3.png",
+     "note": "b3: both feet in the sneakers, mid-step toward the door, trolley rolling at right"
+    }
+   ]
   },
   {
    "id": "S3-00",
@@ -713,6 +824,10 @@
     {
      "img": "frames/S3-02a.png",
      "note": "02a (f91-152): cut in 1.12: her arms wide open; him turned three-quarter away to the cab, mouth hidden, trolley handle and phone"
+    },
+    {
+     "img": "frames/S3-02f.png",
+     "note": "02f NEW (front, plate B porch camera): Mummy 48 in the doorway, arms wide open on 'gale toh' / his 'Mummy, flight chhoot jayegi!'; his shoulder soft at the near left edge turning away; hopeful closed smile stalling, inner brows softly up, eyes on him with extra shine, lids still dry"
     }
    ],
    "action": "Her arms wide open; he is already turned to the cab.",
@@ -745,6 +860,14 @@
     {
      "img": "frames/S3-03a.png",
      "note": "03a (f175-199): behind her, close: arms still open on the empty step; him at the cab's rear door with the trolley"
+    },
+    {
+     "img": "frames/S3-03c.png",
+     "note": "03c NEW (after the slam, before the tease): features-only edit of 03b, same body and arms half down: brows up and together, lips pressed, chin pushed up, lower lids filling and glistening, eyes on the cab off-frame; 8-frame features dissolve into 03b"
+    },
+    {
+     "img": "frames/S3-03c-cu.png",
+     "note": "CLOSE of 03c (crop of the approved frame redrawn sharp, same set and light): face ~43% of width, eyes ~35% from top; pressed lips, chin up, brows up and together, water band on the lower lids, no drop"
     },
     {
      "img": "frames/S3-03b.png",
@@ -813,11 +936,111 @@
     {
      "img": "frames/S3-05b.png",
      "note": "05b (f419-455): only her face: eyes soft, small smile at the switch"
+    },
+    {
+     "img": "frames/S3-05c.png",
+     "note": "05c NEW (scene 3 peak): features-only edit of 05b: smile gone into pressed lips, inner brows up hard, eyes brimming to the edge, no falling tear"
+    },
+    {
+     "img": "frames/S3-05c-catch.png",
+     "note": "05c-catch: 05c with only the lips parted a little (one breath catch, open-close once, then still)"
+    },
+    {
+     "img": "frames/S3-05b-cu.png",
+     "note": "CLOSE of 05b (crop redrawn sharp): face ~42% of width, eyes ~37% from top, bell switch at the right edge; small closed smile, brows up hard, eyes brimming"
+    },
+    {
+     "img": "frames/S3-05c-cu.png",
+     "note": "CLOSE 05c: features-only edit registered on 05b-cu: smile fails into pressed lips, corners down, chin up, brows up hard, eyes brimming to the edge, no drop"
+    },
+    {
+     "img": "frames/S3-05c-catch-cu.png",
+     "note": "CLOSE 05c-catch: 05c-cu with only the lips parted a little (one breath catch), registered"
     }
    ],
    "action": "'...ungli nahi hataunga!' lands on the switch; she smiles at it.",
    "camera": "From the porch (S0-porch-day), waist up; push 1.00 to 1.04 toward her face and the switch; hold 1.2 s",
    "sound": "'ungli nahi hataunga!' f394-424 off screen; cab fading; sparrows"
+  },
+  {
+   "id": "S4-01",
+   "scene": "Scene 4",
+   "secs": 4.0,
+   "panels": [
+    {
+     "img": "frames/S4-01a.png",
+     "note": "01a (f0-119): S0-sky-plane with the plane removed + Mummy 48 from behind low left foreground, face up (lost profile), dusk rim light; ~30% of frame height"
+    },
+    {
+     "img": "frames/S4-01-plane.png",
+     "note": "01-plane: the jet and its pink contrail alone on transparent, MIRRORED to fly left to right (sprite)"
+    }
+   ],
+   "action": "From her doorstep at dusk she looks up: a plane crosses the sky.",
+   "camera": "Over her shoulder, low, tilted up; push 1.00 to 1.04",
+   "sound": "dusk lane, birds; the jet rising and fading"
+  },
+  {
+   "id": "S4-01b",
+   "scene": "Scene 4",
+   "secs": 1.2,
+   "panels": [
+    {
+     "img": "frames/S4-01b-sky.png",
+     "note": "01b-sky: S0-plane-flight with the jet removed (clean sky and cloud sea)"
+    },
+    {
+     "img": "frames/S4-01b-jet.png",
+     "note": "01b-jet: the jet and its thin contrail alone on transparent (sprite)"
+    }
+   ],
+   "action": "The flight: the jet above the clouds, night to dawn.",
+   "camera": "Wide side-on; push 1.00 to 1.04",
+   "sound": "jet cruise"
+  },
+  {
+   "id": "S4-02",
+   "scene": "Scene 4",
+   "secs": 3.46,
+   "panels": [
+    {
+     "img": "frames/S4-02c.png",
+     "note": "02c (f156-185): 02a with only head and face: chin up, looking up at the snow, mouth closed, a little wonder"
+    },
+    {
+     "img": "frames/S4-02a.png",
+     "note": "02a (f186-233): Beta 25 student outside the snowy terminal, knees up ~62% height, phone at right ear, left hand on trolley, open grin 'Mummy!'"
+    },
+    {
+     "img": "frames/S4-02b.png",
+     "note": "02b: 02a with only the mouth changed (closed grin), lip flap pair"
+    }
+   ],
+   "action": "He has landed: 'Mummy! Pahunch gaya!'",
+   "camera": "Medium knees up, eye height, three-quarter front; push 1.00 to 1.04",
+   "sound": "snow hush, wind; Part A direct"
+  },
+  {
+   "id": "S4-03",
+   "scene": "Scene 4",
+   "secs": 7.1,
+   "panels": [
+    {
+     "img": "frames/S4-03c.png",
+     "note": "03c (f260-295): Mummy 48 in her chair, MCU, keypad mobile at her ear with both hands; held breath, eyes dry"
+    },
+    {
+     "img": "frames/S4-03a.png",
+     "note": "03a (f296-337): 03c with face changed and LEFT hand flat on her chest: relief, eyes lightly glassy, small soft closed smile"
+    },
+    {
+     "img": "frames/S4-03b.png",
+     "note": "03b (f338-472): 03a with face and head tilt changed: soft smile, glassy eyes, at most one thin tear line, never crying; held 4.0 s"
+    }
+   ],
+   "action": "Next morning by the phone: 'Khaana bhi kha liya, daanto mat!' Her relief.",
+   "camera": "MCU chest height three-quarter front; push 1.00 to 1.04",
+   "sound": "phone voice Part B; room, sparrows; score in the hold"
   }
  ]
 }

@@ -1,0 +1,25 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S3-03c",
+   "out": "projects/reel14-darwaza/art/s3-emotion/S3-03c-raw.png",
+   "refs": [
+    "projects/reel14-darwaza/art/s3-emotion/S3-03b.png"
+   ],
+   "prompt": "Portrait 9:16 vertical frame, flat cel anime style. EDIT image 1. Keep EVERYTHING identical, pixel for pixel: the camera, the porch, the wall, the vine, the hanging lamp, the door, the hall behind her, the yellowed bell switch plate, the potted flowers, the light, her body, arms, hands, saree, blouse, braid, hair, bindi, sindoor, bangles, her head size, head position and head angle. Keep her gaze direction (toward the lane at picture left, where the cab just shut its door). Change ONLY her eyes, brows and mouth: her face breaks for a moment and she holds it in: the smile is GONE, lips pressed together firmly in a straight line, mouth corners pulled down, the chin pushed up and slightly puckered; the inner ends of her brows pushed up and drawn tightly together (a crumpling, aching brow, small upward creases between them); the eyes wide open and fixed, the lower eyelids FILLING with water: a thick bright line of clear water brimming along each lower lid rim, the irises swimming in shine with extra small white highlights. A mother holding back tears so her son will not see; heartbroken, not angry. No falling tear, nothing on the cheeks, no wet streaks. No red rims, no red or pink under the eyes, no blush, no anime marks. Age about 48: round soft face, smooth forehead, only fine lines, realistic eye size, a few grey strands at the temples; the same woman as image 1. No text.",
+   "note": "03c NEW: features-only edit of 03b (same body, arms half down): brows up and together, lips pressed, chin up, lower lids filling, eyes on the cab off-frame"
+  },
+  {
+   "id": "S3-05c",
+   "out": "projects/reel14-darwaza/art/s3-emotion/S3-05c-raw.png",
+   "refs": [
+    "projects/reel14-darwaza/art/s3-emotion/S3-05b.png"
+   ],
+   "prompt": "Portrait 9:16 vertical frame, flat cel anime style. EDIT image 1. Keep EVERYTHING identical, pixel for pixel: the camera, the porch, the wall, the vine, the hanging lamp, the door, the hall behind her, the yellowed bell switch plate, the potted flowers, the light, her body, arms, hands, saree, blouse, braid, hair, bindi, sindoor, bangles, her head size, head position and head angle. Keep her eyes looking at the switch. Change ONLY her eyes, brows and mouth: the smile FAILS: lips pressed together tightly, mouth corners pulled DOWN, the chin pushed up and slightly puckered (trembling); the inner ends of her brows pushed UP HARD and drawn tightly together (steep tilted brows, small creases between them); the eyes brimming to the very edge: a thick bright line of clear water along each lower eyelid rim, swollen with water but not spilling, the irises glossy and swimming in shine with several small white highlights. Holding back tears with all her strength. No falling tear, nothing on the cheeks, no wet streaks. No red rims, no red or pink under the eyes, no blush, no anime marks. Age about 48: round soft face, smooth forehead, only fine lines, realistic eye size, a few grey strands at the temples; the same woman as image 1. No text.",
+   "note": "05c NEW: features-only edit of new 05b: smile gone into pressed lips, inner brows up hard, eyes brimming to the edge, no falling tear"
+  }
+ ]
+}
