@@ -208,6 +208,40 @@ Question (Sourabh): has YouTube stopped pushing the channel after Nani? Studio, 
 - Diagnosis (independent Fable, `projects/thoda-waqt-hi/FABLE-WHY-NOT-WORKING.md`): genre (breakup, not family), no
   question and no words for 27 s, the other person never shown, cover and caption gave the ending away.
 
+### Reading 9: 2026-12-04 ~10:30 AM IST (Graph API, all 12 reels on the account; Poora at 40 h, provisional)
+
+| Reel (type) | Age | Views | Reach | Skip % | Avg s | Len s | Compl. % | Shares/1k | Saves/1k | Likes/1k | Comments |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| R6 Agli Diwali (sad) | 42 d | 28,858,468 | 22,700,626 | 30.4 | 58.4 | 122.0 | 48 | 24.1 | 5.7 | 115.2 | 34,945 |
+| R4 p1 birthday (sad) | 62 d | 6,584,692 | 4,944,775 | 26.8 | 59.3 | 140.8 | 42 | 15.7 | 6.9 | 105.1 | 5,670 |
+| R8 Totli zabaan (sad) | 25 d | 3,898,815 | 3,165,596 | 27.1 | 58.4 | 149.7 | 39 | 15.5 | 3.0 | 65.2 | 2,919 |
+| R13 Poora (sad) * | 40 h | 2,828,876 | 2,019,934 | 27.6 | 54.2 | 129.5 | 42 | 12.5 | 5.0 | 119.4 | 4,036 |
+| R4 p2 birthday (follow-up) | 57 d | 901,703 | 656,274 | 17.6 | 81.1 | 131.2 | 62 | 10.8 | 8.7 | 189.2 | 519 |
+| R3 fridge remake (funny) | 65 d | 702,053 | 566,990 | 20.6 | 42.5 | 79.7 | 53 | 66.2 | 6.9 | 46.3 | 188 |
+| R5 kurta (funny) | 52 d | 500,947 | 419,899 | 23.3 | 31.0 | 64.0 | 48 | 14.9 | 3.7 | 78.8 | 138 |
+| R2 AC 16 (funny) | 66 d | 112,329 | 95,368 | 44.0 | 25.3 | 68.4 | 37 | 11.0 | 3.8 | 31.3 | 15 |
+| R1 fridge (funny, old style) | 67 d | 66,759 | 55,610 | 37.7 | 14.5 | 42.7 | 34 | 5.6 | 2.9 | 28.0 | 14 |
+| R9 Anjaan aadmi (30 s comedy) | 28 d | 62,349 | 47,116 | 45.5 | 12.3 | 29.6 | 42 | 3.8 | 1.5 | 25.6 | 5 |
+| CS01 Naya Boss TRIAL (kid comedy) | 7 d | 31,317 | 20,828 | 36.5 | 20.9 | 45.9 | 45 | 3.9 | 4.2 | 57.7 | 14 |
+| R10 Time Heals TRIAL (romance) | 16 d | 23,636 | 17,855 | 50.7 | 22.2 | 139.9 | 16 | 5.3 | 6.0 | 42.9 | 11 |
+
+\* Under 48 h. R7 Nani ghost trial (DfHvknKOuh_) is no longer on the account (not in the media list). Follows are
+account-only (see below; R4 p1 ~2.7 per 1k in Reading 5). Followers
+59,608 (2026-12-04) vs 55,314 (2026-11-18, STATE) and about 55.0K on 11-14 (back-computed from daily net follows).
+
+- Before Poora the account was fading: net follows +157/day (11-12) to about 0 (12-01), daily views 198K to 56K.
+  Poora alone added +2,941 net in its first 10.6 h (UTC day 12-02): 2.27M views that day, 685K on 12-03.
+- Poora sits in the R4 p1 / R8 band on every rate (skip 27.6, completion 42, shares 12.5/1k) with the highest
+  likes/1k (119) and comments/1k (2.0) of any reel. Not R6 level on shares (24/1k). Launch curve = R8, not R6
+  (account views, post UTC day then next day): Poora 2.27M then 0.68M; R8 2.11M then 0.94M; R6 13.2M then 8.5M.
+  Post-day follows per 1k reach: Poora 1.8, R8 1.2, R6 1.6. Provisional until 7 d.
+- All four sad family hurt reels passed 2.8M; no other type has passed 0.91M (8 reels). Every reel under 30 % skip
+  is a family reel at home.
+- The Chhota Sourabh trial missed its own bar: skip 36.5 % (bar 30), completion 45 % (bar 45, borderline), shares
+  3.9/1k (the hits 12 to 24, R3 66). Post day follows 150 = no lift over the baseline. One trial, non-followers.
+- Low-share types (under 6/1k): R9 short comedy, CS01 kid comedy, R10 romance, R1. Shares stay the cleanest split
+  between what spreads and what does not.
+
 ## What we learned so far
 
 Each item: date written. When a later reading changes one, add the new date and what changed.
@@ -304,6 +338,7 @@ Added 2026-10-01.
 | 2026-10-31 | Trial DfHvknKOuh_ at 18 h (provisional, non-followers only): 1,631 views, 1,398 reach, skip 45.5 % (worst yet), avg watch 25.8 s = 17 % of 2:35 (leaves just after the ~21 s wordless dream hook, in S2), shares 6.4/1k, 0 comments. Final read due 2026-11-01/02 |
 | 2026-11-14 | Reading 6 (IG + FB + YT): Facebook 739 to 10.5K followers from R8; YouTube flat except Nani |
 | 2026-11-07 | Reel nine "Anjaan aadmi" (DfZg3n7Mp2G, posted 2026-11-06) at 15 h: 22,593 views, skip 29.5 %, avg watch 15.2 s |
+| 2026-12-04 | Reading 9 (API, all 12 reels): Poora 2.83M at 40 h in the sad-hit band; Chhota Sourabh trial missed its bar; followers 59,608 |
 
 ## 2026-10-02: reel four part 1, hook question (to read on 2026-10-04)
 

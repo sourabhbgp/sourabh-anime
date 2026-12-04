@@ -1,0 +1,41 @@
+[
+ {
+  "id": "05-mummy-is-saal",
+  "who": "MUMMY",
+  "mood": "hopeful",
+  "pace": "normal",
+  "text": "Beta, is saal toh aaoge na?",
+  "take_from": 0.0,
+  "take_to": 2.32,
+  "dur": 2.442,
+  "heard": "vipayaa, is saal to aaoge naa?",
+  "heard_dev": "विपया, इस साल तो आओगे ना?",
+  "match": 0.71
+ },
+ {
+  "id": "05-beta-dekhta-hoon",
+  "who": "BETA",
+  "mood": "distracted",
+  "pace": "fast",
+  "text": "Dekhta hoon, Mummy... meeting shuru ho rahi hai, kal karta hoon.",
+  "take_from": 2.37,
+  "take_to": 6.055,
+  "dur": 3.685,
+  "heard": "dekhataa hoon mamee meeting shuroo ho rahee hai kal karataa hoon",
+  "heard_dev": "देखता हूँ ममी मीटिंग शुरू हो रही है कल करता हूँ",
+  "match": 0.98
+ },
+ {
+  "id": "05-mummy-kaam-karo",
+  "who": "MUMMY",
+  "mood": "warm",
+  "pace": "normal",
+  "text": "[laughs softly] Haan haan, tum kaam karo. Main kahan bhaagi ja rahi hoon.",
+  "take_from": 6.06,
+  "take_to": 10.84,
+  "dur": 5.032,
+  "heard": "haan haan tum kaam karo main kahaan bhaage jaa rahee hoon",
+  "heard_dev": "हाँ हाँ तुम काम करो मैं कहां भागे जा रही हूँ",
+  "match": 1.0
+ }
+]

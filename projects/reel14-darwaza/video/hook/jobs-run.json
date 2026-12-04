@@ -1,0 +1,8 @@
+{
+ "defaults": {"aspect": "9:16"},
+ "jobs": [
+  {"id": "H8-run-b", "out": "projects/reel14-darwaza/video/hook/run/H8-run-b.png",
+   "refs": ["projects/reel14-darwaza/board/frames/S1-H8.png", "projects/reel14-darwaza/board/frames/S0-laneboys.png"],
+   "prompt": "Portrait 9:16 vertical frame. EDIT image 1. Keep EXACTLY the same picture, pixel for pixel: the same house, porch lamp, door, gate, wall, trees, lane, leaves, light and framing. The three boys stay in EXACTLY the same places, the same size, the same direction (running away down the lane toward picture RIGHT), the same clothes and hair (image 2: red t-shirt and khaki shorts with black chappals; olive t-shirt with grey shorts, curly hair, blue chappals; the smallest in a too-big sky-blue t-shirt with navy shorts, buzz cut, green chappals). Change ONLY their legs and arms to the OPPOSITE phase of the running stride: for each boy, the leg that is forward in image 1 is now the back leg and the back leg is now forward, and the arms swap the same way. Each boy has exactly two legs and two arms, a chappal on each foot, clean side-view running stride. Each boy's small shadow stays under him. No motion lines, no dust. Same anime style. No text."}
+ ]
+}

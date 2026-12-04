@@ -1,0 +1,79 @@
+{
+ "approved": "Sourabh 2026-12-04: old Mummy (a)+(c), ringleader Tinku",
+ "length_s": 10.71,
+ "planned_length_s": 9.6,
+ "fps": 30,
+ "note": "Reel clock, seconds. END includes the 1 s dissolve into scene 2 (as the plan's 9.60). hook-final-tail.wav is 3.0 s more for the scene 2 join. The bell stop and every cue after it moved by shift_s (the bell stops right after the ringleader's last 'bhaag!').",
+ "shift_s": 1.11,
+ "lines": [
+  {
+   "id": "01-mummy-aa-rahi (part 1)",
+   "speaker": "MUMMY",
+   "text": "Aa rahi hoon...",
+   "start": 0.15,
+   "end": 2.1,
+   "take": "hac-panting",
+   "note": "includes her panting breath after the words"
+  },
+  {
+   "id": "01-mummy-aa-rahi (part 2)",
+   "speaker": "MUMMY",
+   "text": "...aa rahi hoon!",
+   "start": 2.05,
+   "end": 3.73,
+   "take": "hac-panting"
+  },
+  {
+   "id": "01-boy-bhaag",
+   "speaker": "LANEBOY",
+   "text": "[laughing] Aa rahi hai! Bhaag, bhaag!",
+   "start": 5.27,
+   "end": 7.41,
+   "take": "hb-tinku-3t",
+   "laugh_from": 4.95,
+   "note": "start = first word; laugh_from = his giggle on the snap cut, before the words"
+  }
+ ],
+ "sounds": {
+  "creak": 1.32,
+  "phone": 1.72,
+  "step1": 2.1,
+  "slap1": 2.2,
+  "step2": 2.7,
+  "slap2": 2.79,
+  "catch": 2.93,
+  "gasp": 3.66,
+  "thud": 4.0,
+  "snap": 4.9,
+  "giggle": 4.9,
+  "stop": 7.51,
+  "run": 7.63,
+  "moth": 8.56,
+  "scooter": 8.31,
+  "crow": 9.31,
+  "young_bell": 10.16,
+  "breath": 4.36
+ },
+ "sound_notes": {
+  "thud": "her forehead hits the floor (hard cut ON it)",
+  "snap": "cut outside, sound snaps back",
+  "stop": "the finger lifts, the bell STOPS DEAD",
+  "young_bell": "the young bell starts inside the dissolve",
+  "gasp": "sound QA 2026-12-04: moved from 3.24 (it sat under her words) to right after 'hoon!'",
+  "breath": "her stunned breath on the floor (H5), her own voice, cut by the snap"
+ },
+ "files": {
+  "mix": "hook-final.wav",
+  "tail": "hook-final-tail.wav",
+  "stems": {
+   "bell": "stems/final/bell.wav",
+   "beds": "stems/final/beds.wav",
+   "fx": "stems/final/fx.wav",
+   "voice": "stems/final/voice.wav",
+   "voice-mummy": "stems/final/voice-mummy.wav",
+   "voice-boy": "stems/final/voice-boy.wav"
+  }
+ },
+ "watch": "Her second call is late against the plan: the aged take pants between the halves, so in part 2 the words 'aa rahi hoon!' sit at about 3.0 to 3.73 (the panting fills 2.05 to 3.0), over the slipper catch (2.93); the gasp now follows the words at 3.66 (sound QA), ending 0.27 s before the thud (4.00). This is exactly what Sourabh approved by ear on hook.html (m-ac-panting). The picture should show her calling as she trips.",
+ "words": "Measured (sound QA 2026-12-04): part 1 = an effort grunt 0.15-0.26 and two pants 0.26-1.12; the WORDS 'Aa rahi hoon...' are 1.14-1.88 (they start just before the H2 cut at 1.30). Part 2 = pants 2.05-2.84, words 'aa rahi hoon!' 2.84-3.66. H1 lip sync: pant shapes 0.15-1.12, the words only from 1.14."
+}

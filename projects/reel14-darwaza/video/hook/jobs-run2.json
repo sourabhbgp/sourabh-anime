@@ -1,0 +1,8 @@
+{
+ "defaults": {"aspect": "9:16"},
+ "jobs": [
+  {"id": "H8-run-pass", "out": "projects/reel14-darwaza/video/hook/run/H8-run-pass.png",
+   "refs": ["projects/reel14-darwaza/board/frames/S1-H8.png", "projects/reel14-darwaza/board/frames/S0-laneboys.png"],
+   "prompt": "Portrait 9:16 vertical frame. EDIT image 1. Keep EXACTLY the same picture, pixel for pixel: the same house, porch lamp, door, gate, wall, trees, lane, leaves, light and framing. The three boys stay in EXACTLY the same places (the same head positions), the same size, seen from the same side-back angle running away toward picture RIGHT, the same clothes and hair as in image 1 and image 2. Change ONLY their legs and arms into the PASSING pose of a run cycle, clearly different from image 1: for each boy ONE foot is on the ground directly under his hips with that leg nearly straight, and the OTHER leg is bent with the knee lifted forward and the foot tucked up high behind him off the ground; both elbows bent with the arms close to the body (one fist forward at chest height, one back at the hip). The boy's body is a little higher than in image 1 (he is pushing up off the ground). Each boy has exactly two legs and two arms, a chappal on each foot. Each boy's small shadow stays under him, a little smaller. No motion lines, no dust. Same anime style. No text."}
+ ]
+}

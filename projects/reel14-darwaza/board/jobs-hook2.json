@@ -1,0 +1,52 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S1-H1",
+   "resume": "01a23fbc-9cb3-7c10-bd61-47987734032c",
+   "edit_last": 1,
+   "out": "projects/reel14-darwaza/board/frames/S1-H1.png",
+   "note": "v2: tighter, medium close-up (chest up), face about 40% of width; door far upper left; school photo soft lower right",
+   "prompt": "Redraw the last image CLOSER, as a MEDIUM CLOSE-UP: same woman, same face and expression, same saree and blouse, same chair, same hall, same dusk light, same slightly high camera. Frame her from the chest up only (her lap, legs and feet are OUT of the frame): her face in the upper third at picture RIGHT, the face about 40 percent of the frame width, three-quarter view turned toward picture LEFT, looking far away at the door. The SHUT brown wooden front door stays in the frame, small and far in the upper LEFT, softer (long-lens look). Her right hand on the armrest may show at the lower left; the phone is out of frame. At the lower RIGHT corner, soft and out of focus, the top of the stool with the small framed school photo of the boy, readable as a boy's photo. Face exactly as before: inner eyebrow ends lifted high, forehead lines deep, eyes wide and fixed far on the door with the top of the iris showing, lips just parted, mouth corners not lifted, no smile; tired, old, hope breaking through. Eyes dry: no tears, no wet shine, no red rims, no blush. No sweat drops or anime marks. Same anime style. No text, no labels, no numbers."
+  },
+  {
+   "id": "S1-H6",
+   "resume": "01a23fbc-9cb3-7830-847a-bbc95bb12418",
+   "edit_last": 1,
+   "out": "projects/reel14-darwaza/board/frames/S1-H6.png",
+   "note": "v2: B and C laugh with eyes open; motion marks removed",
+   "prompt": "EDIT the last image. Keep EVERYTHING identical: the same frame, house, door, lamp, switch, steps, light, the same three boys in the same places, poses and clothes. Change ONLY: (1) Boy B (olive t-shirt, curly hair) still laughing with his mouth open, but his eyes OPEN, crinkled with the iris clearly visible, not closed crescents. (2) Remove the small curved motion lines beside Boy B completely. (3) Boy C (sky-blue t-shirt) giggling behind his hand with his eyes OPEN, glancing up at Boy A, a little unsure, not closed crescent eyes. Same anime style. No text, no labels, no numbers."
+  },
+  {
+   "id": "S1-H7",
+   "resume": "01a23fbd-6f01-70c1-8184-2d8f7b024975",
+   "edit_last": 1,
+   "out": "projects/reel14-darwaza/board/frames/S1-H7.png",
+   "note": "v2: fingertip directly in front of the button, just lifted, small clear gap",
+   "prompt": "EDIT the last image. Keep EVERYTHING identical: the same switch, wall, door frame, light, red sleeve, olive blur. Change ONLY the hand position: the index fingertip is now directly in front of the square push button, centred on it, just LIFTED off it, with a small clear gap of air (about the thickness of a finger) between the fingertip and the button and a faint shadow of the fingertip on the button; the other fingers loosely curled, the thumb relaxed. Five fingers in total. Same anime style. No text, no labels, no numbers."
+  },
+  {
+   "id": "S1-H4b",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S1-H4.png",
+    "projects/reel14-darwaza/board/frames/S0-mummy68.png"
+   ],
+   "out": "projects/reel14-darwaza/board/frames/S1-H4b.png",
+   "note": "Fall 2, airborne: body ~60 degrees forward, back foot off the floor, arms reaching down-left",
+   "prompt": "EDIT image 1. Keep EXACTLY the same frame: the same hall, camera, framing, light, ceiling, walls, shut front door, shoe rack, trunk, window, runner with its curled corner, chair edge; every object in the same place and size. Change ONLY the old woman's pose and position (the same woman of image 2: same face, white hair in a loose bun, faded dusty-pink saree with maroon border, maroon blouse, grey-blue flip-flops on both feet, the same size in the frame). She is a fraction of a second later, AIRBORNE: moved about half a body length further toward picture LEFT along the runner, her body tipped forward about 60 degrees from upright and falling toward the floor, both arms stretched forward and down ahead of her, hands open, her back foot lifted off the floor behind her, her front foot only touching with its toes, her face in profile toward the lower left, eyes wide, mouth open in a gasp, loose white strands of hair flying forward. Body possible: two arms, two legs, two feet, both slippers on. Eyes dry: no tears, no wet shine, no red rims, no blush. No sweat drops or anime marks. Same anime style. No text, no labels, no numbers."
+  },
+  {
+   "id": "S1-H4c",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S1-H4.png",
+    "projects/reel14-darwaza/board/frames/S0-mummy68.png"
+   ],
+   "out": "projects/reel14-darwaza/board/frames/S1-H4c.png",
+   "note": "Fall 3, hands reaching: body almost flat just above the floor, palms about to touch, head down",
+   "prompt": "EDIT image 1. Keep EXACTLY the same frame: the same hall, camera, framing, light, ceiling, walls, shut front door, shoe rack, trunk, window, runner with its curled corner, chair edge; every object in the same place and size. Change ONLY the old woman's pose and position (the same woman of image 2: same face, white hair in a loose bun, faded dusty-pink saree with maroon border, maroon blouse, grey-blue flip-flops on both feet, the same size in the frame). She is the last instant before impact: moved about one body length further toward picture LEFT (toward the shut door), her body almost horizontal, about a hand's width above the floor, both arms reaching down to the tile floor ahead of her, palms open and about to touch the tiles, her head dropping down between her arms toward the floor, face toward the floor in profile facing picture LEFT, eyes squeezed shut, loose white hair swinging forward, both feet up behind her off the floor, both slippers still on. Body possible: two arms, two legs. Eyes dry: no tears, no wet shine, no red rims, no blush. No sweat drops or anime marks. Same anime style. No text, no labels, no numbers."
+  }
+ ]
+}

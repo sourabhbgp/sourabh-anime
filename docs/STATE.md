@@ -1,3 +1,9 @@
+**NOW (2026-12-04): Reel 14 "Darwaza" FROM SCRATCH** (his premise: son leaves, never comes, mother waits and loses her mind).
+Branch `reel/14-darwaza`, folder `projects/reel14-darwaza/`. Story, script, hook refs and hook voices approved; hook v6 failed
+QA (blind 6.5/6.5/7.0); he approved all fixes + his new ending (`director/PLAN-hook-v2.md`). **Resume: read
+`projects/reel14-darwaza/HANDOFF.md`.** Old Darwaza (`reel/11-darwaza`) is discarded. Analytics Reading 9 (2026-12-04)
+added: sad family hurt 4/4 past 2.8M; Poora 2.83M at 40 h; Chhota trial did not graduate.
+
 **2026-12-03 side work (not a reel):** (1) Telugu DUB of reel 4 part 1 "Mummy ka Birthday": done, he liked it; lives
 on branch `dub/te-mummy-birthday` only (never merged), read its `projects/everyday-ai-mummy-birthday-te/HANDOFF.md`;
 not posted (where is his call, not @sourabh.anime; needs a native Telugu listener first). (2) New profile picture:

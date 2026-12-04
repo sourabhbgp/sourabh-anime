@@ -1,0 +1,31 @@
+{"questions": [
+ {"title": "Old Mummy (scenes 1 and 6 to 10): keep Kahani, or an older voice?",
+  "why": "Kahani at 68 measures the same as Kahani at 30 (about 240 Hz, the same voice colour, the same clean tone), so the age comes only from the words. Same two scenes in four voices, levelled alike. Version B above is the whole reel with Dulari.",
+  "options": [
+   {"name": "Kahani (as cast, version A)", "note": "One voice for her whole life. Measures young at 68: same pitch, speed and clean tone as at 30.",
+    "clips": [{"label": "Scene 7", "src": "beats/s07-b/scene.wav"}, {"label": "Scene 10", "src": "beats/s10-b/scene.wav"}]},
+   {"name": "Dulari Didi (version B)", "pick": true, "note": "The only Hindi library voice tagged old. Slower (the same old lines run 5 to 27% longer) and rougher (1 to 5 dB less clean tone) than Kahani, every word heard. Cost: a different woman's voice from scene 6 on.",
+    "clips": [{"label": "Scene 7", "src": "beats/s07-dulari/scene.wav"}, {"label": "Scene 10", "src": "beats/s10-dulari2/scene.wav"}]},
+   {"name": "Aparna", "note": "Calm, soft motherly voice; shakiest tone of the four (highest shimmer), but the softest on \"Ji... aap kaun?\".",
+    "clips": [{"label": "Scene 7", "src": "beats/s07-aparna/scene.wav"}, {"label": "Scene 10", "src": "beats/s10-aparna/scene.wav"}]},
+   {"name": "Savitri", "note": "Mature, warm, a light Bihari touch. Weakest take: Whisper missed words in \"Ji... aap kaun?\" and \"itna sa\". Shown for her voice only.",
+    "clips": [{"label": "Scene 7", "src": "beats/s07-savitri/scene.wav"}, {"label": "Scene 10", "src": "beats/s10-savitri/scene.wav"}]}]},
+ {"title": "Lane boy, the ringleader (scenes 1 and 8)",
+  "why": "Must not sound like Bholu (Beta at 7). Measured on the same line against Bholu reading it.",
+  "options": [
+   {"name": "Riya (KIDTWO's voice)", "pick": true, "note": "Farthest from Bholu in voice colour (about twice Gappu's distance), every word heard. Risk: an adult-made voice that may read a little girlish.",
+    "clips": [{"label": "Scene 1", "src": "beats/s01-f/01-boy-bhaag.wav"}, {"label": "Scene 8", "src": "beats/s08-a/08-boy-pagal-dadi.wav"}]},
+   {"name": "Gappu", "note": "Lower and rough (reads more like a bigger boy), but closest to Bholu's colour, and Whisper heard \"Pagal dabhee\".",
+    "clips": [{"label": "Scene 1", "src": "beats/s01-gappu/01-boy-bhaag.wav"}, {"label": "Scene 8", "src": "beats/s08-gappu/08-boy-pagal-dadi.wav"}]},
+   {"name": "Bholu (reference only: Beta at 7)", "note": "The voice the lane boys must not sound like.",
+    "clips": [{"label": "Scene 1 line", "src": "beats/s01-bholuref/01-boy-bhaag.wav"}]}]},
+ {"title": "Lane boy, the smallest (scene 6)",
+  "why": "Small, honest, a bit scared. Must not sound like Bholu or the ringleader.",
+  "options": [
+   {"name": "Pintu", "pick": true, "note": "Farther from Bholu's voice colour than Kavya, every word right (the other take said \"hum bhi\" for \"hum hi\": not used).",
+    "clips": [{"label": "Scene 6", "src": "beats/s06-b/06-boy-kyun-aati.wav"}]},
+   {"name": "Kavya (male)", "note": "Cute and small, but the closest of all to Bholu's voice colour.",
+    "clips": [{"label": "Scene 6", "src": "beats/s06-kavya/06-boy-kyun-aati.wav"}]},
+   {"name": "Bholu (reference only)", "note": "Beta at 7.",
+    "clips": [{"label": "Scene 6 line", "src": "beats/s06-bholuref/06-boy-kyun-aati.wav"}]}]}
+]}

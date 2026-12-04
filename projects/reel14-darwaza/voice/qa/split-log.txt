@@ -1,0 +1,127 @@
+s01-a 01-mummy-aa-rahi        2.38s match 1.0 | aa rahee hoon, aa rahee hoon
+s01-a 01-boy-bhaag            3.55s match 1.0 | aa rahee hai bhaag bhaag
+s01-b 01-mummy-aa-rahi        2.12s match 1.0 | aa rahee hoon, aa rahee hoon
+s01-b 01-boy-bhaag            3.60s match 1.0 | aa rahee hai bhaag bhaag
+s01-bholuref 01-mummy-aa-rahi        2.19s match 1.0 | aa rahee hoon, aa rahee hoon
+s01-bholuref 01-boy-bhaag            3.20s match 1.0 | aa rahee hai bhaag bhaag
+s01-c 01-mummy-aa-rahi        2.18s match 1.0 | aa rahee hoon, aa rahee hoon
+s01-c 01-boy-bhaag            3.22s match 1.0 | aa rahee hai bhaag bhaag
+s01-d 01-mummy-aa-rahi        2.21s match 1.0 | aa rahee hoon, aa rahee hoon
+s01-d 01-boy-bhaag            3.52s match 1.0 | aa rahee hai bhaag bhaag
+s01-dulari 01-mummy-aa-rahi        2.40s match 1.0 | aa rahee hoon, aa rahee hoon
+s01-dulari 01-boy-bhaag            3.64s match 1.0 | aa rahee hai bhaag bhaag
+s01-gappu 01-mummy-aa-rahi        2.15s match 1.0 | aarahee hoon! aarahee hoon!
+s01-gappu 01-boy-bhaag            3.06s match 1.0 | aa rahee hai bhaag bhaag
+s02-a 02-mummy-ghanti-tod     2.79s match 0.96 | gntee tod doge kyaa? ungalee hataao
+s02-a 02-chhota-giggle        1.77s match 0.0  CHECK | h
+s02-b 02-mummy-ghanti-tod     2.65s match 0.96 | gntee tod doge kyaa? ungalee hataao
+s02-b 02-chhota-giggle        1.76s match 0.0  CHECK | vahahah
+s03-a 03-mummy-gale           2.50s match 0.94 | betaa ek baar gale to
+s03-a 03-beta-flight          3.29s match 0.94 | mamee, phlaait chhoot jaaegee, pahunch ke phon karataa hoon
+s03-a 03-mummy-aaram-se       2.81s match 0.96 | aaoge to ghntee aaraam se bajaanaa
+s03-a 03-beta-bilkul-nahi     4.62s match 0.9 | bilkul naheen, jab tak daatogee naheen, ungalee naheen hataaoongaa
+s03-b 03-mummy-gale           2.58s match 0.94 | betaa, ek baar gale to
+s03-b 03-beta-flight          3.29s match 0.96 | mammee, phlaait chhoot jaaegee pahunch ke phon karataa hoon
+s03-b 03-mummy-aaram-se       2.90s match 0.96 | aaoge to ghntee aaraam se bajaanaa
+s03-b 03-beta-bilkul-nahi     4.80s match 0.9 | bilkul naheen, jab tak daatogee naheen, ungalee naheen hataaoongaa
+s04-a 04-beta-pahunch-gaya    4.17s match 1.0 | mammee pahunch gayaa khaanaa bhee khaa liyaa daanto mat
+s04-b 04-beta-pahunch-gaya    4.16s match 0.98 | mammee pahuch gayaa khaanaa bhee khaa liyaa daanto mat
+s05-a 05-mummy-is-saal        2.44s match 0.71  CHECK | vipayaa, is saal to aaoge naa?
+s05-a 05-beta-dekhta-hoon     3.69s match 0.98 | dekhataa hoon mamee meeting shuroo ho rahee hai kal karataa hoon
+s05-a 05-mummy-kaam-karo      5.03s match 1.0 | haan haan tum kaam karo main kahaan bhaage jaa rahee hoon
+s05-b 05-mummy-is-saal        2.54s match 0.78 | betaa, is saahav to aaoge naa?
+s05-b 05-beta-dekhta-hoon     4.09s match 0.98 | dekhataa hoon mamee meeting shuroo ho rahee hai kal karataa hoon
+s05-b 05-mummy-kaam-karo      4.70s match 1.0 | haan haan tum kaam karo main kahaan bhaage jaa rahee hoon
+s05-c 05-mummy-is-saal        2.45s match 0.94 | betaa, is saal to aaoge naa?
+s05-c 05-beta-dekhta-hoon     3.77s match 0.98 | dekhataa hoon mamee meeting shuroo ho rahee hai kal karataa hoon
+s05-c 05-mummy-kaam-karo      4.82s match 1.0 | haan haan tum kaam karo main kahaan bhaagee jaa rahee hoon
+s05-d 05-mummy-is-saal        2.55s match 0.94 | betaa, is saal to aaoge naa?
+s05-d 05-beta-dekhta-hoon     3.81s match 0.98 | dekhataa hoon mamee meeting shuroo ho rahee hai kal karataa hoon
+s05-d 05-mummy-kaam-karo      5.07s match 1.0 | haan haan tum kaam karo main kahaan bhaagee jaa rahee hoon
+s06-a 06-boy-kyun-aati        6.06s match 0.98 | daadee aapako pataa hai naa ham bhee bajaate hain phir bhee aap dod ke kyon aatee hain
+s06-a 06-mummy-lambi-ghanti   7.69s match 0.94 | itanee lnbee ghntee sirph meraa betaa bajaataa thaa kisee din sach men vo aa gayaa to
+s06-b 06-boy-kyun-aati        6.03s match 1.0 | daadee aapako pataa hai naa ham hee bajaate hain phir bhee aap dod ke kyon aatee hain
+s06-b 06-mummy-lambi-ghanti   7.85s match 0.94 | itanee lnbee ghntee sirph meraa betaa bajaataa thaa kisee din sach men vo aa gayaa to
+s06-bholuref 06-boy-kyun-aati        6.15s match 1.0 | daadee, aapako pataa hai n, ham hee bajaate hain, phir bhee aap dod ke kyon aatee hain?
+s06-bholuref 06-mummy-lambi-ghanti   7.43s match 0.94 | itanee lnbee ghntee sirph meraa betaa bajaataa thaa kisee din sach men vo aa gayaa to
+s06-dulari 06-boy-kyun-aati        6.40s match 1.0 | daadee aapako pataa hai naa ham hee bajaate hain phir bhee aap dod ke kyon aatee hain
+s06-dulari 06-mummy-lambi-ghanti   9.80s match 0.94 | itanee lnbee ghntee sirph meraa betaa bajaataa thaa kisee din sach men vo aa gayaa to
+s06-kavya 06-boy-kyun-aati        6.23s match 1.0 | daadee, aapako pataa hai n, ham hee bajaate hain, phir bhee aap daud ke kyon aatee hain?
+s06-kavya 06-mummy-lambi-ghanti   7.67s match 0.94 | itanee lnbee ghnte sirph meraa betaa bajaataa thaa kisee din sach men vo aa gayaa to
+s07-a 07-mummy-ungli          5.52s match 0.9 | betaa abhee to daataa bhee naheen ungalee kyon aataale?
+s07-aparna 07-mummy-ungli          5.38s match 0.93 | betaa abhee to daataa bhee naheen ungalee kyon hataa lee
+s07-b 07-mummy-ungli          5.43s match 0.93 | betaa, abhee to daataa bhee naheen, ungalee kyon haataa lee?
+s07-dulari 07-mummy-ungli          5.91s match 0.93 | betaa, abhee to daataa bhee naheen, ungalee kyon hataalee?
+s07-savitri 07-mummy-ungli          5.08s match 0.93 | betaa, abhee to daataa bhee naheen, ungalee kyon hataa lee?
+s08-a 08-mummy-suno           4.12s match 0.98 | suno, meraa betaa naheen dikhaa, tumhaare saath hee padhataa hai
+s08-a 08-boy-pagal-dadi       2.79s match 1.0 | paagal daadee
+s08-b 08-mummy-suno           4.00s match 0.98 | suno, meraa betaa naheen dikhaa, tumhaare saath hee padhataa hai
+s08-b 08-boy-pagal-dadi       2.70s match 1.0 | paagal daadee
+s08-dulari 08-mummy-suno           4.70s match 0.98 | suno, meraa betaa naheen dikhaa, tumhaare saath hee padhataa hai
+s08-dulari 08-boy-pagal-dadi       3.02s match 1.0 | paagal daadee
+s08-gappu 08-mummy-suno           4.08s match 0.98 | suno, meraa betaa naheen dekhaa, tumhaare saath hee padhataa hai
+s08-gappu 08-boy-pagal-dadi       2.73s match 0.73  CHECK | paagal dabhee
+s09-a 09-beta-two-minute      1.85s match 0.96 | mammee, to minit hain bas
+s09-a 09-mummy-chhutti        6.73s match 0.95 | betaa skool kee chhuttee ho gaee seedhaa ghar aanaa aur ghnte aaraam se bajaanaa
+s09-a 09-beta-mummy           0.95s match 1.0 | mammee?
+s09-a 09-mummy-rakhti-hoon    3.83s match 1.0 | rakhatee hoon betaa, tumhaare aane se pahale bahut kaam hai
+s09-b 09-beta-two-minute      1.80s match 0.96 | mammee, to minit hain bas
+s09-b 09-mummy-chhutti        6.53s match 0.95 | betaa skool kee chhuttee ho gae seedhaa ghar aanaa aur ghntee aaraam se bajaanaa
+s09-b 09-beta-mummy           0.92s match 1.0 | mammee?
+s09-b 09-mummy-rakhti-hoon    3.78s match 1.0 | rakhatee hoon betaa, tumhaare aane se pahale bahut kaam hai
+s09-dulari 09-beta-two-minute      1.90s match 0.86 | mammee, 2 minute hai bas
+s09-dulari 09-mummy-chhutti        7.54s match 0.93 | betaa skool kee chhutee ho gaee seedhaa gharaanaa aur ghntee aaraam se bajaanaa
+s09-dulari 09-beta-mummy           0.94s match 1.0 | mammee?
+s09-dulari 09-mummy-rakhti-hoon    4.88s match 1.0 | rakhatee hoon betaa tumhaare aane se pahale bahut kaam hai
+s10-a 10-mummy-aa-gaya        2.29s match 1.0 | aa gayaa, meraa betaa aa gayaa
+s10-a 10-beta-daantogi        3.36s match 0.83 | daatogee naheen
+s10-a 10-mummy-aap-kaun       2.09s match 1.0 | jee, aap kaun?
+s10-a 10-beta-pehchaana       4.85s match 0.9 | mammee, rahachaanaa naheen. saurab, tumhaaraa betaa.
+s10-a 10-mummy-itna-sa        4.12s match 0.91 | meraa betaa, vo to itanaa saa hai
+s10-a 10-mummy-ghanti-mat     4.37s match 0.98 | aur aap ghntee aise mat bajaayaa keejiye, mujhe lagaa vo aa gayaa.
+s10-a 10-beta-crying          1.83s match 0.0  CHECK | jhaal jhaal
+s10-a 10-mummy-ghar-jaiye     3.96s match 0.97 | ghar jaaee betaa, aakee maa raah dekh rahee hogee
+s10-aparna 10-mummy-aa-gaya        2.62s match 1.0 | aa gayaa, meraa betaa aa gayaa
+s10-aparna 10-beta-daantogi        2.50s match 0.92 | daantogee naheen?
+s10-aparna 10-mummy-aap-kaun       2.10s match 1.0 | jee, aap kaun?
+s10-aparna 10-beta-pehchaana       4.70s match 0.95 | mammee, pahachaanaa naheen, saurab, tumhaaraa betaa.
+s10-aparna 10-mummy-itna-sa        3.59s match 0.91 | meraa betaa vo to itanaa saa hai
+s10-aparna 10-mummy-ghanti-mat     4.30s match 0.98 | aur aap ghntee aise mat bajaayaa keeje, mujhe lagaa vo aa gayaa.
+s10-aparna 10-beta-crying          1.99s match 0.0  CHECK | lag lag lag lag lag
+s10-aparna 10-mummy-ghar-jaiye     3.75s match 1.0 | ghar jaaee betaa, aapakee maa raah dekh rahee hogee
+s10-b 10-mummy-aa-gaya        2.31s match 1.0 | aa gayaa, meraa betaa aa gayaa.
+s10-b 10-beta-daantogi        2.79s match 0.83 | daatogee naheen
+s10-b 10-mummy-aap-kaun       2.16s match 1.0 | jee, aap kaun?
+s10-b 10-beta-pehchaana       4.70s match 0.95 | mammee, pahachaanaa naheen, saurab, tumhaaraa betaa
+s10-b 10-mummy-itna-sa        4.08s match 0.91 | meraa betaa vo to itanaa aisaa hai
+s10-b 10-mummy-ghanti-mat     4.35s match 0.98 | aur aap ghntee aise mat bajaayaa keejie, mujhe lagaa vo aa gayaa.
+s10-b 10-beta-crying          2.14s match 0.0  CHECK | hun hun hun hun
+s10-b 10-mummy-ghar-jaiye     3.96s match 0.97 | ghar jaaee betaa, aakee maa raah dekh rahee hoge
+s10-dulari 10-mummy-aa-gaya        2.81s match 1.0 | aa gayaa meraa betaa aa gayaa
+s10-dulari 10-beta-daantogi        2.72s match 0.92 | daantogee naheen?
+s10-dulari 10-mummy-aap-kaun       2.25s match 0.57  CHECK | jee agon?
+s10-dulari 10-beta-pehchaana       5.01s match 0.95 | mammee, pahachaanaa naheen, saurab, tumhaaraa betaa.
+s10-dulari 10-mummy-itna-sa        4.54s match 0.91 | meraa beetaa vo to itanaa saa hai
+s10-dulari 10-mummy-ghanti-mat     4.84s match 0.98 | aur aap ghntee aise mat bajaayaa keejie, mujhe lagaa vo aa gayaa
+s10-dulari 10-beta-crying          2.44s match 0.0  CHECK | ho ho ho ho ho
+s10-dulari 10-mummy-ghar-jaiye     4.11s match 1.0 | ghar jaaee betaa, aapakee maa raah dekh rahee hogee
+s10-dulari2 10-mummy-aa-gaya        2.73s match 1.0 | aa gayaa, meraa betaa aa gayaa
+s10-dulari2 10-beta-daantogi        2.71s match 0.62  CHECK | daaton kee naheen?
+s10-dulari2 10-mummy-aap-kaun       2.35s match 1.0 | jee aapakon?
+s10-dulari2 10-beta-pehchaana       5.20s match 0.95 | mammee, pahachaanaa naheen, saurab, tumhaaraa betaa.
+s10-dulari2 10-mummy-itna-sa        4.14s match 0.91 | meraa bitaa vo to itanaa saa hai
+s10-dulari2 10-mummy-ghanti-mat     4.61s match 0.98 | aur aap ghntee aise mat bajaayaa keeje, mujhe lagaa vo aa gayaa
+s10-dulari2 10-beta-crying          2.18s match 0.0  CHECK | hee plato
+s10-dulari2 10-mummy-ghar-jaiye     4.25s match 0.97 | ghar jaaee betaa, aapakee maav raah dekh rahee hogee
+s10-savitri 10-mummy-aa-gaya        2.23s match 1.0 | aa gayaa, meraa betaa aa gayaa
+s10-savitri 10-beta-daantogi        3.30s match 0.62  CHECK | daaton kee naheen?
+s10-savitri 10-mummy-aap-kaun       1.67s match 0.67  CHECK | jee ap
+s10-savitri 10-beta-pehchaana       4.85s match 0.84 | kaun? mammee, pahachaanaa naheen. saurab, tumhaaraa bet naheen.
+s10-savitri 10-mummy-itna-sa        3.47s match 0.76 | meraa betaa? vo to itanaa naa
+s10-savitri 10-mummy-ghanti-mat     5.00s match 0.91 | n sahe, aur aap ghntee aise mat bajaayaa keejie, mujhe lagaa vo aa gayaa.
+s10-savitri 10-beta-crying          2.60s match 0.0  CHECK | hee hmore hrue h d bash
+s10-savitri 10-mummy-ghar-jaiye     3.34s match 1.0 | ghar jaaee betaa, aapakee maa raah dekh rahee hogee
+s01-e 01-mummy-aa-rahi        2.29s match 1.0 | aar hee hun! aar hee hun!
+s01-e 01-boy-bhaag            3.60s match 1.0 | aa rahee hai bhaag bhaag
+s01-f 01-mummy-aa-rahi        2.21s match 1.0 | aa rahee hoon, aa rahee hoon
+s01-f 01-boy-bhaag            3.67s match 1.0 | aa rahee hai bhaag bhaag

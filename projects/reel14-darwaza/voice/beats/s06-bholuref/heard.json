@@ -1,0 +1,28 @@
+[
+ {
+  "id": "06-boy-kyun-aati",
+  "who": "SMALLBOY",
+  "mood": "nervous",
+  "pace": "normal",
+  "text": "Dadi, aapko pata hai na, hum hi bajate hain? Phir bhi aap daud ke kyun aati hain?",
+  "take_from": 0.03,
+  "take_to": 5.87,
+  "dur": 6.147,
+  "heard": "daadee, aapako pataa hai n, ham hee bajaate hain, phir bhee aap dod ke kyon aatee hain?",
+  "heard_dev": "दादी, आपको पता है न, हम ही बजाते हैं, फिर भी आप दोड के क्यों आती हैं?",
+  "match": 1.0
+ },
+ {
+  "id": "06-mummy-lambi-ghanti",
+  "who": "MUMMY",
+  "mood": "warm",
+  "pace": "slow",
+  "text": "Itni lambi ghanti sirf mera Beta bajata tha. [pause] Kisi din sach mein woh aa gaya toh?",
+  "take_from": 5.93,
+  "take_to": 12.77,
+  "dur": 7.435,
+  "heard": "itanee lnbee ghntee sirph meraa betaa bajaataa thaa kisee din sach men vo aa gayaa to",
+  "heard_dev": "इतनी लंबी घंटी सिर्फ मेरा बेटा बजाता था किसी दिन सच में वो आ गया तो",
+  "match": 0.94
+ }
+]

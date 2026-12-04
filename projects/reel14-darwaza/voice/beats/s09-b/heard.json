@@ -1,0 +1,54 @@
+[
+ {
+  "id": "09-beta-two-minute",
+  "who": "BETA",
+  "mood": "casual",
+  "pace": "fast",
+  "text": "Mummy, two minute hain bas.",
+  "take_from": 0.0,
+  "take_to": 1.8,
+  "dur": 1.8,
+  "heard": "mammee, to minit hain bas",
+  "heard_dev": "मम्मी, टो मिनिट हैं बस",
+  "match": 0.96
+ },
+ {
+  "id": "09-mummy-chhutti",
+  "who": "MUMMY",
+  "mood": "happy",
+  "pace": "normal",
+  "text": "Beta! School ki chhutti ho gayi? Seedha ghar aana... aur ghanti aaram se bajana!",
+  "take_from": 1.82,
+  "take_to": 8.02,
+  "dur": 6.526,
+  "heard": "betaa skool kee chhuttee ho gae seedhaa ghar aanaa aur ghntee aaraam se bajaanaa",
+  "heard_dev": "बेटा स्कूल की छुट्टी हो गए सीधा घर आना और घंटी आराम से बजाना",
+  "match": 0.95
+ },
+ {
+  "id": "09-beta-mummy",
+  "who": "BETA",
+  "mood": "surprised",
+  "pace": "slow",
+  "text": "...Mummy?",
+  "take_from": 8.05,
+  "take_to": 8.9,
+  "dur": 0.924,
+  "heard": "mammee?",
+  "heard_dev": "मम्मी?",
+  "match": 1.0
+ },
+ {
+  "id": "09-mummy-rakhti-hoon",
+  "who": "MUMMY",
+  "mood": "happy",
+  "pace": "fast",
+  "text": "Rakhti hoon, Beta. Tumhare aane se pehle bahut kaam hai.",
+  "take_from": 8.94,
+  "take_to": 12.72,
+  "dur": 3.78,
+  "heard": "rakhatee hoon betaa, tumhaare aane se pahale bahut kaam hai",
+  "heard_dev": "रखती हूँ बेटा, तुम्हारे आने से पहले बहुत काम है",
+  "match": 1.0
+ }
+]

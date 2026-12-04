@@ -1,0 +1,54 @@
+[
+ {
+  "id": "03-mummy-gale",
+  "who": "MUMMY",
+  "mood": "hopeful",
+  "pace": "normal",
+  "text": "Beta, ek baar gale toh...",
+  "take_from": 0.0,
+  "take_to": 2.38,
+  "dur": 2.505,
+  "heard": "betaa ek baar gale to",
+  "heard_dev": "बेटा एक बार गले तो",
+  "match": 0.94
+ },
+ {
+  "id": "03-beta-flight",
+  "who": "BETA",
+  "mood": "excited",
+  "pace": "fast",
+  "text": "Mummy, flight chhoot jayegi! Pahunch ke phone karta hoon.",
+  "take_from": 2.41,
+  "take_to": 5.705,
+  "dur": 3.295,
+  "heard": "mamee, phlaait chhoot jaaegee, pahunch ke phon karataa hoon",
+  "heard_dev": "ममी, फ्लाइट छूट जाएगी, पहुँच के फोन करता हूँ",
+  "match": 0.94
+ },
+ {
+  "id": "03-mummy-aaram-se",
+  "who": "MUMMY",
+  "mood": "teasing",
+  "pace": "normal",
+  "text": "Aaoge toh ghanti aaram se bajana!",
+  "take_from": 5.76,
+  "take_to": 8.425,
+  "dur": 2.805,
+  "heard": "aaoge to ghntee aaraam se bajaanaa",
+  "heard_dev": "आओगे तो घंटी आराम से बजाना",
+  "match": 0.96
+ },
+ {
+  "id": "03-beta-bilkul-nahi",
+  "who": "BETA",
+  "mood": "playful",
+  "pace": "fast",
+  "text": "[laughs] Bilkul nahi! Jab tak daantogi nahi, ungli nahi hataunga!",
+  "take_from": 8.425,
+  "take_to": 13.04,
+  "dur": 4.615,
+  "heard": "bilkul naheen, jab tak daatogee naheen, ungalee naheen hataaoongaa",
+  "heard_dev": "बिल्कुल नहीं, जब तक डाटोगी नहीं, उंगली नहीं हटाऊंगा",
+  "match": 0.9
+ }
+]

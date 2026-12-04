@@ -1,0 +1,44 @@
+{
+ "_note": "Radio-play layout of the whole reel. hold_w / gap_w = the script's written # HOLD (kept exactly). gap / hold_a = action time I estimated from the # SEE notes (flexible: join.py shrinks them, never under 0.25 s, so the scene fits its SCENES.md length when it can). Scenes start at their SCENES.md time or right after the previous scene. lufs = level target (default -19).",
+ "scenes": [
+  {"id": "s01", "start": 0, "planned": 9, "beats": [
+    {"id": "01-mummy-aa-rahi", "gap": 0.6, "why": "bell ringing, her head comes up"},
+    {"id": "01-boy-bhaag", "gap": 1.6, "why": "one step, two, she falls; cut outside", "gap_w": 0.8, "lufs": -17, "hold_a": 0.8, "hold_w": 1.5}]},
+  {"id": "s02", "start": 9, "planned": 9, "beats": [
+    {"id": "02-mummy-ghanti-tod", "gap": 2.5, "why": "she hurries down the hall, opens; he is still pressing"},
+    {"id": "02-chhota-giggle", "gap": 0.25, "lufs": -21, "hold_a": 0.8, "hold_w": 2.0}]},
+  {"id": "s03", "start": 18, "planned": 16, "beats": [
+    {"id": "03-mummy-gale", "gap": 1.5, "why": "trolley out, cab honks, she opens her arms"},
+    {"id": "03-beta-flight", "gap": 0.05, "fixed": true, "why": "he cuts in"},
+    {"id": "03-mummy-aaram-se", "gap": 1.8, "why": "half bend, gone; her arms stay open, come down"},
+    {"id": "03-beta-bilkul-nahi", "gap": 0.4, "hold_a": 1.0, "hold_w": 1.2}]},
+  {"id": "s04", "start": 34, "planned": 6, "beats": [
+    {"id": "04-beta-pahunch-gaya", "gap": 1.8, "why": "plane in the sky, cut to the airport", "phone": true, "hold_a": 0.5, "hold_w": 1.0}]},
+  {"id": "s05", "start": 40, "planned": 15, "beats": [
+    {"id": "05-mummy-is-saal", "gap": 1.5, "why": "she dials, it rings, he picks up"},
+    {"id": "05-beta-dekhta-hoon", "gap": 0.3},
+    {"id": "05-mummy-kaam-karo", "gap": 0.8, "why": "he ends the call; she does not know", "hold_a": 1.0, "hold_w": 2.0}]},
+  {"id": "s06", "start": 55, "planned": 14, "beats": [
+    {"id": "06-boy-kyun-aati", "gap": 3.0, "why": "the ring, she hurries, opens: nobody; the smallest boy frozen"},
+    {"id": "06-mummy-lambi-ghanti", "gap_w": 0.6, "hold_a": 1.0, "hold_w": 1.2}]},
+  {"id": "s07", "start": 69, "planned": 10, "beats": [
+    {"id": "07-mummy-ungli", "gap": 2.5, "why": "the ring, her head comes up; CUT: the floor, she lifts her head", "hold_w": 2.5}]},
+  {"id": "s08", "start": 79, "planned": 9, "beats": [
+    {"id": "08-mummy-suno", "gap": 2.5, "why": "trunk, the tiny shoes by the door, the boys at the gate"},
+    {"id": "08-boy-pagal-dadi", "gap": 0.4, "lufs": -18, "hold_a": 0.5, "hold_w": 1.2}]},
+  {"id": "s09", "start": 88, "planned": 15, "beats": [
+    {"id": "09-beta-two-minute", "gap": 1.5, "why": "glass office, snow, he dials"},
+    {"id": "09-mummy-chhutti", "gap": 0.2, "phone": true},
+    {"id": "09-beta-mummy", "gap": 0.6, "why": "he stops walking", "lufs": -21},
+    {"id": "09-mummy-rakhti-hoon", "gap": 0.3, "phone": true, "hold_a": 1.0, "hold_w": 1.5}]},
+  {"id": "s10", "start": 103, "planned": 31, "beats": [
+    {"id": "10-mummy-aa-gaya", "gap": 3.0, "why": "doorstep, finger on the switch, the long ring, her face lights up"},
+    {"id": "10-beta-daantogi", "gap": 1.8, "why": "she opens, looks down, nobody, looks up"},
+    {"id": "10-mummy-aap-kaun", "gap_w": 0.6},
+    {"id": "10-beta-pehchaana", "gap_w": 1.0},
+    {"id": "10-mummy-itna-sa", "gap": 0.4},
+    {"id": "10-mummy-ghanti-mat", "gap": 0.6, "why": "then she scolds him, as a stranger"},
+    {"id": "10-beta-crying", "gap_w": 1.0, "gap": 1.0, "why": "his hand falls (HOLD 1.0); he goes down at her feet", "lufs": -24},
+    {"id": "10-mummy-ghar-jaiye", "gap": 0.5, "why": "she bends, wipes his face", "hold_a": 1.5, "hold_w": 4.0}]}
+ ]
+}

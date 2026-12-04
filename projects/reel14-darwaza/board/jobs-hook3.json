@@ -1,0 +1,18 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S1-H4c",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S1-H4b.png",
+    "projects/reel14-darwaza/board/frames/S0-mummy68.png"
+   ],
+   "out": "projects/reel14-darwaza/board/frames/S1-H4c.png",
+   "note": "v2: runner held in place (v1 moved it), body low just above the floor, palms about to touch past the runner's end",
+   "prompt": "EDIT image 1. Keep EXACTLY the same frame, pixel for pixel outside the woman: the same hall, camera, framing, light, ceiling, walls, shut front door, shoe rack, trunk, window, chair edge, and the coir runner in EXACTLY the same place and shape (its far end by the shoe rack, its curled near corner at the lower right). Do not move, shorten or redraw the runner. Change ONLY the old woman (the same woman of image 2: same face, white hair in a loose bun, faded dusty-pink saree with maroon border, maroon blouse, grey-blue flip-flops on both feet, same size): the last instant before impact, a little further toward picture LEFT than in image 1, her body almost horizontal and LOW, only about a hand's width above the floor (her hips about knee height, falling), both arms reaching down, palms open about to touch the floor just past the far end of the runner in front of the shoe rack, her head dropping down between her arms toward the floor, face in profile facing picture LEFT, eyes squeezed shut, mouth open, loose white hair swinging forward, her feet trailing up behind her over the runner, both slippers on. A soft shadow right under her body on the floor. Body possible: two arms, two legs. Eyes dry: no tears, no red marks, no blood. Same anime style. No text, no labels, no numbers."
+  }
+ ]
+}
