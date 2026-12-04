@@ -1,3 +1,4 @@
+- 2026-12-04 night: reel 14 Darwaza hook v7c built (blind 7.5/7/7); session closed. Sourabh: hook over-engineered (7 to 8 h), 12 s too long, wants a 3 to 4 s hook and has another idea. Read projects/reel14-darwaza/HANDOFF.md (last section) first.
 **NOW (2026-12-04): Reel 14 "Darwaza" FROM SCRATCH** (his premise: son leaves, never comes, mother waits and loses her mind).
 Branch `reel/14-darwaza`, folder `projects/reel14-darwaza/`. Story, script, hook refs and hook voices approved; hook v6 failed
 QA (blind 6.5/6.5/7.0); he approved all fixes + his new ending (`director/PLAN-hook-v2.md`). **Resume: read

@@ -106,3 +106,101 @@ Checks after: -13.9 LUFS integrated, true peak -1.9 dBFS, loudest 3 s RMS -11.9 
 moment: thud +22.5, gasp +4.6, breath +4 to +7, switch +15, run +10, giggle +6, young bell +5, crow +1, moth -2 (small
 by design). The thud is now about 5 dB louder than her loudest word full band (100 ms RMS): his ear decides if it is
 too heavy. Not done: a real-phone listen.
+
+---
+
+# Hook v2 (PLAN-hook-v2.md, 2026-12-04)
+
+Built by `mix_hook_v2.py` (run from this folder with `../../../../.venv-voice/bin/python`). v1 files are untouched.
+Spec: `../../director/PLAN-hook-v2.md` (Heard column, builder and sound notes) and `../../SOUND-HOOK-V2-BRIEF.md`.
+No music. Voices: the approved takes at their v1 times (the script asserts them against `hook-final.json`).
+Checks: `tools/check_v2.py`, `tools/stem_vs_rest.py`.
+
+| File | What |
+|---|---|
+| `hook-v2.wav` | the full hook, 12.20 s (11.20 to the dissolve + the 1 s dissolve), -13.6 LUFS, TP -1.9 dBFS |
+| `hook-v2-tail.wav` | 3.0 s more: the young bell ringing on (held, same period), for the scene 2 join |
+| `hook-v2.json` | every cue the builder reads: lines, words, sounds, every ding and dong, bell perspectives |
+| `stems/v2/` | bell, beds, fx, voice, voice-mummy, voice-boy (float, master gain applied, pre-limiter) |
+
+## The doorbell
+
+A real classic two-tone "ding-dong" chime: **709948**, Squidems, "Doorbell", Freesound CC0. Ding about 968 Hz, dong
+about 752 Hz (a major third down), 0.50 s apart; AST on the recording "Doorbell 0.95, Ding-dong 0.16"; on the bell
+stem 0 to 1.24 s "Doorbell 0.72, Ding-dong 0.30". The recording's press and release clicks are cut off. The switch is
+held, so the chime repeats: one "ding-dong" every **1.24 s** (an electric chime repeats identically; each strike
++-0.6 dB). Dings 0.00, 1.24, 2.48, 3.72, 4.96, 6.20, 7.44; dongs 0.50, 1.74, 2.98, 4.22, 5.46, 6.70.
+
+Why 1.24 s: searched 1.15 to 2.0 s against the cues. It is the period where the first ding is on frame 0, a dong
+falls inside H5 (4.22, so the bell "keeps ringing" muffled over her stillness), a fresh ding lands right on the snap
+outside (4.96), nothing strikes on the thud (nearest 0.28 s before it, and the bell dips 5 dB for the 150 ms before
+it) or on the phone drop, and the last ding (7.44) is struck just after "bhaag!" ends (7.41) and is **cut 70 ms in by
+the lift at 7.51**: "ding-dong, ding-dong, di-" and the dong never comes. The cut: 25 ms power-off fade on the chime,
+the porch and hall tail let ring only 60 ms (measured 16 dB down by 7.53, 26 dB by 7.54, gone by 7.56).
+
+Perspectives: inside the hall (box above the door, hall reverb, 0 to 4.00; first ding-dong 3 dB up to 1.15 s so
+frame 0 is the bell), muffled and far in her ears (4.00 to 4.90, top gone, smeared, 12 dB under), through the shut
+door at the porch (4.90 to 7.51). Under her words -3 dB, under the boy's words -3 dB.
+Young bell (scene 2, years earlier): the SAME chime and period, inside the hall, first ding 11.40 (inside the
+dissolve), 6 dB softer at first (no startle after the silence), full by 12.20; then 12.64, 13.88, 15.12 (tail). Scene 2
+continues the pattern (next ding 16.36 if it is still held).
+
+## Cues (reel clock)
+
+| Time (s) | Shot | Sound | Source | Treatment |
+|---|---|---|---|---|
+| 0.00 to 7.51 | H1 to H7 | the held ding-dong (above) | 709948 | as above |
+| 0.00 to 4.90 | H1 to H5 | hall room tone; the dusk lane through the walls | 635732; 689356 | as v1 (room -31 vs speech; lane 120 Hz to 1.1 kHz, -35) |
+| 0.15 / 2.05 | H1 / H3 | (Mummy, approved take, v1 times) | voice | unchanged |
+| 1.55 | H2 | plastic chair creak | 276473 | as v1, +5 dB (it sits under her words) |
+| 1.93 | H2 | the phone landing on the seat | 723792 | +4 dB vs v1; the bell dips 3 dB around it |
+| 2.30 / 2.335 | H3b | the LAND: rubber sole on tile, then the slipper slapping her heel | 260120; 452865 | one footfall, sole on frame 69 |
+| 2.70 | H3c | the CATCH: dry rubber scuff on the coir runner + the corner rumpling over her toe | 260114; **154630** (crcavol, "Dragging_On_Carpet", CC0) | scuff as v1; 0.32 s of carpet drag shaped as one bunching move, 250 Hz to 5 kHz, -10 |
+| 3.445 / 3.47 | H4 F3 | palms, then knees on the tile: small dull knocks, not a thud | **787456** (nottooloud_1, "hand_on_table", CC0); **369889** (SpliceSound, "Hand elbow impact on tile", CC0, the soft hit at 6.70 s) | knee LP 1.8 kHz, peak on 3.47; palms 6 dB under it |
+| 3.66 | H4 F3 | her gasp | 471875 | as v1 QA, +2 dB; the bell dips 4 dB under it |
+| 4.000 | H4 > H5 | THE THUD | 181177 + 336490 | as v1 QA; 50 % point 4.0029 (measured) |
+| 4.00 to 4.90 | H5 | bell muffled and far; room dulled; lane through walls -6 | | as v1 |
+| 4.36 | H5 | her winded breath | her own take | as v1 QA |
+| 4.55 to 4.90 | H5 | **the boys' giggle through the shut door, heard from her floor** (J-cut), rising to the snap | 480702 (same recording position that continues at 4.90) | LP 900 + 1200 Hz, far reverb, -17 rising to -9 |
+| 4.90 | H6 | the snap: laughter and bell open, a fresh ding at 4.96 | | 20 ms crossfades |
+| 4.90 to 7.6 | H6, H7 | group laughter outdoors; one near boy's burst on the snap | 480702; 371342 | -9, -19 under his words, -15 on the drawn laugh bob 6.20 to 6.40, off 0.6 s after the stop |
+| 4.95 | H6 | (the ringer, approved take, v1 time; words 5.27 to 7.41) | voice | unchanged |
+| 4.90 to 9.20 | H6 to H8 | the dusk lane, open | 689356 | as v1; -3 in the 0.6 s after the stop, +1 for the H8 wide; **cut dead at 9.20** |
+| 7.51 | H7 | bell STOPS DEAD; the round button clicks back | 348225 | |
+| 7.62 to 9.20 | H7, H8 | a far scooter, left to right | 828204 | cut dead at 9.20 |
+| 8.21 to 9.20 | H7, H8 | birds settling (chirps only) | 562250 | in 0.7 s after the stop; cut dead at 9.20 |
+| 8.067 to 9.20 | H8 | chappals: three runners out of step, toward picture right, receding (darker and quieter); the smallest a step behind, lighter (+2 semitones), fading least, so heard last | 273100 (file 1.0, 6.0, 11.0 s) | starts +0, +0.07, +0.21 s; cut dead at 9.20. Not on H7. |
+| **9.20** | H8 > H9 | **hard cut into silence**: lane, birds, scooter, chappals cut dead (2-frame fade) | | mix drops from -33.5 to -45.6 dB (beds) |
+| 9.20 to 12.20 | H9 | hall room tone only, lower and darker (later dusk), unlooped (same file position running on) | 635732 | -34 vs speech, LP 6 kHz |
+| 9.70 | H9a > H9b | her hand sliding forward on the tile, very soft | **371032** (theshuggie, "Hand sliding on table", CC0) | 700 Hz to 7 kHz, -32 vs speech |
+| 10.30 | H9 | one far crow, through the walls | 249567 | LP 2.2 kHz, -21 |
+| 11.20 to 12.20 (+tail) | dissolve | the young bell (above); a faint afternoon outside through the walls fading in | 709948; 562250 (file 40 s on) | chirps 1.5 to 6 kHz at -36, scene 2 builds on it |
+
+New sources (all Freesound CC0, HQ mp3 previews, downloaded 2026-12-04, in `src/`): 709948, 154630, 369889, 787456,
+371032. Dropped from v1: the old trill bell (440870, judged as feedback/tinnitus), the moth (no lamp shot in v2), the
+second step pair (v2 has one landing), the H8 crow (one crow only, in H9).
+
+Written reasons for silence: H1 to H3 her saree (under her voice, no wind); H4 F4 arms giving way (the thud follows
+in 0.2 s); H6c the boys twisting to run (under the ringer's words); H7c the arm swinging away (sad mode: no whoosh);
+H9c fingers lifting off the tile (nothing to hear; the shot is the ma); the gate (nobody touches it).
+
+Rejected (downloaded, checked, not kept): bells 479991 (its second tone rises: "dong-ding"), 524316 (the same chime
+family, a harsher strike), 610096 (1.5 s between tones, too slow), 640766 (AST "Ding/Clang", not a doorbell),
+786690 (one pitch repeated), 438206, 417858, 263078, 507050 (other noises in the take), 841813 (tubular bells),
+571674, 361564, 442280 (one strike). Foley 452585, 97170, 71210, 119825, 393021 (labels or envelopes did not fit).
+
+## Checks (2026-12-04, `tools/check_v2.py`, `tools/stem_vs_rest.py`)
+
+- Loudness: -13.6 LUFS integrated, true peak -1.9 dBFS, loudest 3 s -12.1 LUFS short-term. Pre-limiter peak +1.1 dBFS
+  at 0.226 s: her approved effort grunt (the voice stem alone, identical to v1); everything else under -0.4.
+- Mono: L/R correlation 0.97, fold-down -0.06 dB.
+- Timing: first ding onset on frame 0 (bell -20 dB in the first 5 ms, full at 5 ms); thud 50 % point 4.0029; stop:
+  -22 dB at 7.51, -38 at 7.53, -48 at 7.54; H8 > H9: beds -35.8 before the cut, -45.6 after, fx -67 after.
+- Phone sim (mono, 300 to 3400 Hz), each sound's loudest 15 ms vs everything else at that moment: phone +11.7, catch
+  +8.6, gasp +4.1, slap +0.7 (over her pants), creak -4.5 and knee -7.5 (both under her loudest words, by design:
+  she shouts as she falls); vs the 300 ms before: thud +16.8, snap +15.8, run +19.8, crow +16.4, hand +10.6, young
+  bell +27. Voices over the bell in the phone band: "Aa rahi hoon..." +8.0, "aa rahi hoon!" +14.1, the ringer +10.7.
+- AST: bell stem "Doorbell / Ding-dong" in H1 and H6 windows; H9 window "Crow, Caw"; the tail "Doorbell, Ding-dong";
+  hand slide "Scrape, Rub". Windows under 1 s are not reliable for AST (the raw chime's own 0.6 s reads "Bell, Doorbell").
+- Not done: a real-phone listen and Sourabh's ear. Watch on his listen: the knee knock is mostly masked by her shout
+  (raise in `mix_hook_v2.py`, the `knee` hit, if he wants it heard); whether 1.24 s between ding-dongs feels right.

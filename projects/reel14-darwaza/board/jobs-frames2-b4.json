@@ -1,0 +1,9 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "defaults": {"aspect": "3:2"},
+ "jobs": [
+  {"id": "H9b-crop", "out": "projects/reel14-darwaza/art/hook-v2/frames2/raw/H9b-crop.png",
+   "refs": ["projects/reel14-darwaza/art/hook-v2/frames2/H9a-crop3x.png", "projects/reel14-darwaza/board/frames/S1-H5.png"],
+   "prompt": "Landscape 3:2 frame, same size and framing as image 1. Edit image 1, a close crop of a dark hall floor at dusk seen from floor level: an old woman lies face down (we see her loose white hair bun from behind, her pink saree and maroon blouse), her LEFT arm stretched forward on the tile at the left with the palm flat; far ahead the shut door with a thin line of warm light under it, a runner at the right. Keep EVERYTHING identical (her head, hair, shoulder, saree, the floor tiles, the door, the line of light, the runner, the light and colours) and change ONLY her left hand and forearm: the hand has SLID FORWARD along the floor about one hand's width toward the line of light under the door (forward = up and a little to the right in this picture), the arm a little straighter, the palm still on the tile, the fingers starting to curl (bent at the knuckles, fingertips still touching the tile), five fingers, the thumb on the side nearer her head. Same bony old hand, same skin tone and shading as image 1; image 2 shows the same hand flat on the tile close up. No other change. No text."}
+ ]
+}

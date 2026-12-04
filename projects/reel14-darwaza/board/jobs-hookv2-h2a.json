@@ -1,0 +1,21 @@
+{
+ "defaults": {
+  "aspect": "9:16",
+  "refs": [
+   "projects/reel14-darwaza/art/hook-v2/S1-H2-nophone.png",
+   "projects/reel14-darwaza/board/frames/S1-H2.png"
+  ]
+ },
+ "jobs": [
+  {
+   "id": "h2a2-a",
+   "out": "/private/tmp/claude-501/s/988095637550/scratchpad/h2a2-a.png",
+   "prompt": "Edit image 1. Keep EVERYTHING pixel-identical: her whole body and its size, the saree folds, her arm and her HAND on the armrest exactly as drawn, the chair, the floor, the door, the window, the light. Change ONLY these two small things:\n1. Her hips are sitting ON the seat: the underside of her saree behind the chair's front armrest post rests down on the plastic seat, no gap of seat visible between her and the seat; same body bulk, the thighs as full as now.\n2. The same black keypad phone (about a hand long, same model as image 2 shows on the seat) now lies flat on TOP of her lap, on the saree over her thigh, around the middle of the thigh between her knee and her hip, a little left of the hand, screen up, resting on the cloth (not on the seat).\nOutput 9:16 portrait 941 x 1672, same size as image 1. No text."
+  },
+  {
+   "id": "h2a2-b",
+   "out": "/private/tmp/claude-501/s/988095637550/scratchpad/h2a2-b.png",
+   "prompt": "Edit image 1. Keep EVERYTHING pixel-identical: her whole body and its size, the saree folds, her arm and her HAND on the armrest exactly as drawn, the chair, the floor, the door, the window, the light. Change ONLY these two small things:\n1. Her hips are sitting ON the seat: the underside of her saree behind the chair's front armrest post rests down on the plastic seat, no gap of seat visible between her and the seat; same body bulk, the thighs as full as now.\n2. The same black keypad phone (about a hand long, same model as image 2 shows on the seat) now lies flat on TOP of her lap, on the saree over her thigh, around the middle of the thigh between her knee and her hip, a little left of the hand, screen up, resting on the cloth (not on the seat).\nOutput 9:16 portrait 941 x 1672, same size as image 1. No text."
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "version": "hook v8 (v2 plan, re-ordered and fixed per FIX-HOOK-V8-BUILD-BRIEF.md)",
+ "length_s": 11.6,
+ "fps": 30,
+ "note": "Reel clock, seconds. Order H6 > H7 > H6c > H8 > H9; the hook ends on a 0.4 s fade to black (picture and sound) from 'fade' to length_s. No dissolve, no young bell, no tail. Voice lines and their times are unchanged from hook-final.json.",
+ "lines": [
+  {
+   "id": "01-mummy-aa-rahi (part 1)",
+   "speaker": "MUMMY",
+   "text": "Aa rahi hoon...",
+   "start": 0.15,
+   "end": 2.1,
+   "take": "hac-panting",
+   "note": "includes her panting breath after the words"
+  },
+  {
+   "id": "01-mummy-aa-rahi (part 2)",
+   "speaker": "MUMMY",
+   "text": "...aa rahi hoon!",
+   "start": 2.05,
+   "end": 3.73,
+   "take": "hac-panting"
+  },
+  {
+   "id": "01-boy-bhaag",
+   "speaker": "LANEBOY",
+   "text": "[laughing] Aa rahi hai! Bhaag, bhaag!",
+   "start": 5.27,
+   "end": 7.41,
+   "take": "hb-tinku-3t",
+   "laugh_from": 4.95,
+   "note": "start = first word; laugh_from = his giggle on the snap cut, before the words"
+  }
+ ],
+ "words": "Measured (sound QA 2026-12-04): part 1 = an effort grunt 0.15-0.26 and two pants 0.26-1.12; the WORDS 'Aa rahi hoon...' are 1.14-1.88 (they start just before the H2 cut at 1.30). Part 2 = pants 2.05-2.84, words 'aa rahi hoon!' 2.84-3.66. H1 lip sync: pant shapes 0.15-1.12, the words only from 1.14. Boy's words (Whisper, v8): 'Aa rahi hai' 5.22-6.16, 'Bhaag' 6.32-6.88, 'bhaag' 7.02-7.42.",
+ "sounds": {
+  "creak": 1.55,
+  "phone": 1.93,
+  "slap": 2.3,
+  "catch": 2.7,
+  "knee": 3.47,
+  "gasp": 3.66,
+  "thud": 4.0,
+  "breath": 4.36,
+  "giggle_muff": 4.55,
+  "snap": 4.9,
+  "giggle": 4.9,
+  "h7": 6.267,
+  "stop": 6.33,
+  "h6c": 7.033,
+  "scooter": 7.1,
+  "h8": 7.533,
+  "run": 7.4,
+  "cut_in": 8.533,
+  "hand": 9.033,
+  "hand2": 9.533,
+  "crow": 10.4,
+  "fade": 11.2
+ },
+ "h9_breaths": [
+  8.8,
+  10.02,
+  11.1
+ ],
+ "h9_clock": "Freesound 666582 (Greaseball, CC0), first tick 8.74, then every 1.00 s (the recording's own)",
+ "bell": {
+  "kind": "two-tone ding-dong chime, held: repeats every period",
+  "period_s": 1.24,
+  "dong_after_ding_s": 0.5,
+  "dings": [
+   0.0,
+   1.24,
+   2.48,
+   3.72,
+   4.96,
+   6.2
+  ],
+  "dongs": [
+   0.5,
+   1.74,
+   2.98,
+   4.22,
+   5.46
+  ],
+  "perspective": {
+   "inside (H1-H4)": [
+    0.0,
+    4.0
+   ],
+   "muffled, her ears (H5)": [
+    4.0,
+    4.9
+   ],
+   "through the door, porch (H6-H7)": [
+    4.9,
+    6.33
+   ]
+  },
+  "stop": 6.33,
+  "stop_note": "the 'ding' struck at 6.20 is cut dead at the lift (25 ms): the dong never comes"
+ },
+ "sound_notes": {
+  "thud": "her forehead hits the floor (H4 > H5 hard cut ON it, 50 % point at the cut + 3 ms)",
+  "knee": "H4 F3, knees and palms on the tile: small dull knocks, not a thud",
+  "giggle_muff": "the boys' laughter through the shut door from her floor, J-cut into H6 (rises to the snap)",
+  "snap": "cut outside: the bell and the laughter snap open; a fresh 'ding' at 4.96",
+  "stop": "H7: the finger lifts on the first 'Bhaag': the bell STOPS DEAD, the button clicks back",
+  "h6c": "back on the porch: the near boys turn on the second 'bhaag'; the giggle goes on",
+  "run": "chappals 4 frames before H8, three runners out of step, receding; the smallest last; the giggle recedes",
+  "cut_in": "H8 > H9 hard cut inside: lane, birds, scooter and chappals cut dead (2-frame fade); room tone, clock, her breath",
+  "hand": "H9a > H9b, her hand slides on the tile (very soft)",
+  "hand2": "H9b > H9c, the fingers reach and stop (softer still)",
+  "crow": "one far crow through the walls",
+  "fade": "fade to black, picture and sound together"
+ },
+ "files": {
+  "mix": "hook-v8.wav",
+  "stems": {
+   "bell": "stems/v8/bell.wav",
+   "beds": "stems/v8/beds.wav",
+   "fx": "stems/v8/fx.wav",
+   "voice": "stems/v8/voice.wav",
+   "voice-mummy": "stems/v8/voice-mummy.wav",
+   "voice-boy": "stems/v8/voice-boy.wav"
+  }
+ }
+}

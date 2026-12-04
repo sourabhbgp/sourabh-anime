@@ -1,0 +1,10 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "defaults": {"aspect": "3:2"},
+ "jobs": [
+  {"id": "H9b-arm2", "resume": "01a2410a-1c79-79b1-8e01-98021f318ddf", "edit_last": 1, "out": "projects/reel14-darwaza/art/hook-v2/frames2/raw/H9b-arm2.png",
+   "prompt": "Edit the last image again, same size and framing. Keep EVERYTHING identical (her head, hair, blouse, saree, the upper arm and elbow, the floor, the door, the line of light, the runner, light and colours) and change ONLY her left forearm and hand: the forearm still lies flat ON the tile, the hand has SLID FORWARD along the floor about one hand's width toward the line of light under the door (forward = up in this picture, along the floor), the palm still flat on the tile, the fingers starting to curl (bent at the knuckles, fingertips still touching the tile). Nothing raised. Five fingers, same bony old hand and skin tone. No other change. No text."},
+  {"id": "H9c-arm2", "resume": "01a2410a-1c79-79b1-8e01-98021f318ddf", "edit_last": 1, "out": "projects/reel14-darwaza/art/hook-v2/frames2/raw/H9c-arm2.png",
+   "prompt": "Edit the last image again, same size and framing. Keep EVERYTHING identical, the forearm and the heel of the hand still resting flat ON the tile in the same place, and change ONLY her fingers: the fingertips lift a little off the floor (one or two centimetres) and stretch toward the line of light under the door, and stop there, weak. The wrist and forearm stay on the floor, nothing else raised. Five fingers, same bony old hand. No other change. No text."}
+ ]
+}

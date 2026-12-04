@@ -1,0 +1,13 @@
+{
+ "defaults": {"aspect": "9:16"},
+ "jobs": [
+  {"id": "H1c-m-closed", "refs": ["projects/reel14-darwaza/board/frames/S1-H1c.png"], "out": "projects/reel14-darwaza/video/hook/mouths-v7/H1c-m-closed.png",
+   "prompt": "EDIT image 1. Keep EXACTLY the same picture, pixel for pixel: the same old woman rising from her chair, same head position, size and angle, same hopeful eyes and lifted eyebrows, wrinkles, hair, ear, saree, chair, hall, light and framing. Change ONLY her mouth: lips gently CLOSED, relaxed, mouth corners not lifted, no smile. Nothing else changes. Same anime style. No text."},
+  {"id": "H1c-m-parted", "refs": ["projects/reel14-darwaza/board/frames/S1-H1c.png"], "out": "projects/reel14-darwaza/video/hook/mouths-v7/H1c-m-parted.png",
+   "prompt": "EDIT image 1. Keep EXACTLY the same picture, pixel for pixel: the same old woman rising from her chair, same head position, size and angle, same hopeful eyes and lifted eyebrows, wrinkles, hair, ear, saree, chair, hall, light and framing. Change ONLY her mouth: lips just PARTED a little as she speaks a soft syllable, a narrow dark gap between the lips, jaw only slightly open (about half as open as now), mouth corners not lifted, no smile. Nothing else changes. Same anime style. No text."},
+  {"id": "H6a-m-closed", "refs": ["projects/reel14-darwaza/board/frames/S1-H6a.png"], "out": "projects/reel14-darwaza/video/hook/mouths-v7/H6a-m-closed.png",
+   "prompt": "EDIT image 1. Keep EXACTLY the same picture, pixel for pixel: the same three boys, the same poses, the same door, switch, lamp, steps, light and framing. Change ONLY the mouth of the boy in the red t-shirt on the top step at the door: lips CLOSED in a cheeky grin (mouth corners up, lips together, no teeth). His eyes, eyebrows, head and everything else stay exactly the same. Same anime style. No text."},
+  {"id": "H6a-m-half", "refs": ["projects/reel14-darwaza/board/frames/S1-H6a.png"], "out": "projects/reel14-darwaza/video/hook/mouths-v7/H6a-m-half.png",
+   "prompt": "EDIT image 1. Keep EXACTLY the same picture, pixel for pixel: the same three boys, the same poses, the same door, switch, lamp, steps, light and framing. Change ONLY the mouth of the boy in the red t-shirt on the top step at the door: HALF open as he talks, a small open mouth (about half as open as now) with the upper teeth edge showing, cheeky grin corners. His eyes, eyebrows, head and everything else stay exactly the same. Same anime style. No text."}
+ ]
+}

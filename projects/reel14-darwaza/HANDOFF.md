@@ -73,3 +73,23 @@ off), panes closed when done.
   each scene comes up. Beta at 45 is not lower than at 25 in scene 9 (option: small formant-kept pitch drop).
 - ElevenLabs: about 19k of 30k credits left this month. Codex images: about 1% of the weekly limit used.
 - Nothing heavy is in git (frames, audio, video stay local until the reel closes: media.py push then).
+
+## Live state 2026-12-04 evening (hook v8 in progress)
+- v7c built (`video/hook/hook-v7c.mp4`). Blind judges: 7.5 / 7 / 7 (`reviews/blind-hook-v7c/`). Independent QA FAIL
+  (`reviews/qa-hook-v7c-independent.md`). Sourabh has seen v7c.
+- Fixes running: art agent `artfix` (FIX-HOOK-V8-ART-BRIEF.md plus prompts: H1a0 eyes on the photo, ringer laugh
+  H6r1/r2, fall in-betweens F12/F23/F34, H6c2 boys left, H9 restaged ON HER FACE as S1-H9f-plate/fa/fb/fc per
+  Sourabh). Builder `builder8` (FIX-HOOK-V8-BUILD-BRIEF.md + QA #4, #7, #8, #11) builds hook-v8.mp4.
+- Next: a checker agent checks the new drawings at full size (not the orchestrator), then 3 fresh blind judges on v8
+  (BLIND-HOOK-V7-BRIEF.md with the v8 path), then show Sourabh if above 7.5.
+
+## Session closed 2026-12-04 night: Sourabh's verdict
+- About 7 to 8 hours went into a 12 s hook. Sourabh: "We are making an ordinary hook with so much effort... we have
+  over-engineered things." He does not like the hook much and finds 12 s too long. His earlier version did the
+  whole hook in 3 to 4 s: the bell rings, first step, second step, she falls by second 3.
+- Stopped mid-way: v8 art fix round (checker: 3 of 11 pass, `reviews/check-hook-v8-art.md`), the builder paused
+  before rendering v8. Every agent pane is closed.
+- My recommendation on record: fall by about 2.5 s, whole opening about 8 s. He also has another hook idea (not
+  told yet).
+- Next session: first ask for his other hook idea, then decide the hook in a 3 to 4 s rough (re-cut the existing
+  approved drawings, no new art) before any more drawing; time-box it (30 to 60 min).

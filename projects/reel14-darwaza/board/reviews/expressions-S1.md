@@ -13,3 +13,9 @@ The boys' faces are small and secondary (H6 Boy A over his shoulder).
 Guards in every prompt with her: eyes dry, no tears, no wet shine, no red rims; age line (about 68, truly old: deep
 forehead lines, crow's feet, sagging cheeks, age spots, thin white hair); no anime marks (no sweat drops, no blush
 lines, no sparkles); fewer, smaller eye highlights. Widow: no sindoor, no bindi, no mangalsutra.
+
+## Hook v2 (director/PLAN-hook-v2.md, 2026-12-04)
+
+| Cut | Thought (one line) | Feeling, intensity 1-3 | Recipe row | Master face to attach | Voice take | ChatGPT wording |
+|---|---|---|---|---|---|---|
+| S1-H1a / H1b / H1c | "The bell! Someone came, I'm coming" | HOPE, eager, 2 (not fear, not worry) | Hope (weak) pushed to eager: brows up SMOOTH (not knitted), lids high, no smile | `board/frames/S0-mummy68.png` (close face on the right) | bell from frame 0; pants 0.15-1.12; "Aa rahi hoon..." 1.14 (lip sync on H1c only) | inner AND outer brow ends lifted high and smooth, brows apart (no knit, no worry crease between them), forehead lines from lifting; eyes wide open and bright, upper lids high so the top of the iris shows, one clear small catchlight in each eye toward the door, lower lids soft; lips just parting as if to call out, corners neutral (not down, not up), no smile; chin lifted, neck stretched toward the door, chest leaning forward |

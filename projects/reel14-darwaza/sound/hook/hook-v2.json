@@ -1,0 +1,127 @@
+{
+ "version": "hook v2 (PLAN-hook-v2.md, approved by Sourabh 2026-12-04)",
+ "length_s": 12.2,
+ "to_dissolve_s": 11.2,
+ "fps": 30,
+ "note": "Reel clock, seconds. END includes the 1 s dissolve into scene 2. hook-v2-tail.wav is 3.0 s more (the young bell ringing on) for the scene 2 join. Voice lines and their times are unchanged from hook-final.json.",
+ "lines": [
+  {
+   "id": "01-mummy-aa-rahi (part 1)",
+   "speaker": "MUMMY",
+   "text": "Aa rahi hoon...",
+   "start": 0.15,
+   "end": 2.1,
+   "take": "hac-panting",
+   "note": "includes her panting breath after the words"
+  },
+  {
+   "id": "01-mummy-aa-rahi (part 2)",
+   "speaker": "MUMMY",
+   "text": "...aa rahi hoon!",
+   "start": 2.05,
+   "end": 3.73,
+   "take": "hac-panting"
+  },
+  {
+   "id": "01-boy-bhaag",
+   "speaker": "LANEBOY",
+   "text": "[laughing] Aa rahi hai! Bhaag, bhaag!",
+   "start": 5.27,
+   "end": 7.41,
+   "take": "hb-tinku-3t",
+   "laugh_from": 4.95,
+   "note": "start = first word; laugh_from = his giggle on the snap cut, before the words"
+  }
+ ],
+ "words": "Measured (sound QA 2026-12-04): part 1 = an effort grunt 0.15-0.26 and two pants 0.26-1.12; the WORDS 'Aa rahi hoon...' are 1.14-1.88 (they start just before the H2 cut at 1.30). Part 2 = pants 2.05-2.84, words 'aa rahi hoon!' 2.84-3.66. H1 lip sync: pant shapes 0.15-1.12, the words only from 1.14.",
+ "sounds": {
+  "creak": 1.55,
+  "phone": 1.93,
+  "slap": 2.3,
+  "catch": 2.7,
+  "knee": 3.47,
+  "gasp": 3.66,
+  "thud": 4.0,
+  "breath": 4.36,
+  "giggle_muff": 4.55,
+  "snap": 4.9,
+  "giggle": 4.9,
+  "stop": 7.51,
+  "scooter": 7.62,
+  "run": 8.067,
+  "cut_in": 9.2,
+  "hand": 9.7,
+  "crow": 10.3,
+  "dissolve": 11.2,
+  "young_bell": 11.4
+ },
+ "bell": {
+  "kind": "two-tone ding-dong chime, held: repeats every period",
+  "period_s": 1.24,
+  "dong_after_ding_s": 0.5,
+  "dings": [
+   0.0,
+   1.24,
+   2.48,
+   3.72,
+   4.96,
+   6.2,
+   7.44
+  ],
+  "dongs": [
+   0.5,
+   1.74,
+   2.98,
+   4.22,
+   5.46,
+   6.7
+  ],
+  "perspective": {
+   "inside (H1-H4)": [
+    0.0,
+    4.0
+   ],
+   "muffled, her ears (H5)": [
+    4.0,
+    4.9
+   ],
+   "through the door, porch (H6-H7)": [
+    4.9,
+    7.51
+   ]
+  },
+  "stop": 7.51,
+  "stop_note": "the 'ding' struck at 7.44 is cut dead at the lift (25 ms): the dong never comes",
+  "young_bell_dings": [
+   11.4,
+   12.64,
+   13.88,
+   15.12
+  ],
+  "young_bell_note": "the same chime, same period; scene 2 continues this pattern (next ding after the tail at 16.36)"
+ },
+ "sound_notes": {
+  "thud": "her forehead hits the floor (H4 > H5 hard cut ON it, 50 % point at the cut + 3 ms)",
+  "knee": "H4 F3, knees and palms on the tile: small dull knocks, not a thud",
+  "giggle_muff": "the boys' laughter through the shut door from her floor, J-cut into H6 (rises to the snap)",
+  "snap": "cut outside: the bell and the laughter snap open; a fresh 'ding' at 4.96",
+  "stop": "the finger lifts: the bell STOPS DEAD, the button clicks back",
+  "run": "chappals 4 frames before H8, three runners out of step, receding; the smallest last",
+  "cut_in": "H8 > H9 hard cut into silence: lane, birds, scooter and chappals cut dead (2-frame fade); room tone only",
+  "hand": "H9a > H9b, her hand slides on the tile (very soft)",
+  "crow": "one far crow through the walls",
+  "young_bell": "inside the dissolve: the same chime years earlier"
+ },
+ "files": {
+  "mix": "hook-v2.wav",
+  "tail": "hook-v2-tail.wav",
+  "stems": {
+   "bell": "stems/v2/bell.wav",
+   "beds": "stems/v2/beds.wav",
+   "fx": "stems/v2/fx.wav",
+   "voice": "stems/v2/voice.wav",
+   "voice-mummy": "stems/v2/voice-mummy.wav",
+   "voice-boy": "stems/v2/voice-boy.wav"
+  }
+ }
+}

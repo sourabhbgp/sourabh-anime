@@ -1,0 +1,9 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "defaults": {"aspect": "3:2"},
+ "jobs": [
+  {"id": "H9c-crop", "out": "projects/reel14-darwaza/art/hook-v2/frames2/raw/H9c-crop.png",
+   "resume": "01a24102-d0d6-7ff1-a7e4-6586fb20b299", "edit_last": 1,
+   "prompt": "Edit the last image again, same size and framing. Keep EVERYTHING identical (her head, hair, shoulder, saree, the floor tiles, the door, the line of light, the runner, light and colours) and change ONLY her left hand: it stays at the same place on the floor, the wrist still resting on the tile, but the fingers now LIFT a little off the tile and open slightly, reaching toward the line of light under the door, and stop there in the air just above the floor (a few centimetres), weak, not a fist. Five fingers, the thumb on the side nearer her head, same bony old hand and skin tone. No other change. No text."}
+ ]
+}
