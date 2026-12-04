@@ -122,3 +122,7 @@ off), panes closed when done.
   every script SEE line gets a frame (check table, e.g. `board/S2-SCRIPT-CHECK.md`); the cinematic skill's new
   section "Composition and frame space (9:16)" (figure 50-70 % height, floor/ceiling <= 25 %, walk to a goal on a
   diagonal, eyes/body to the goal, true scale between people and objects, whole objects when they move out).
+- **Script note for later (Sourabh, 22:05):** scene 3 never says where he is going (abroad for a job? studies?).
+  Fine for now; fix at the end. Cheapest options: a few words in an existing line (Mummy: "Itni door ja raha hai..."
+  or his line naming the country/job), or a visual (passport + ticket in his hand, a luggage tag); scene 4's snowy
+  airport already shows "abroad". Decide in the final script pass.
