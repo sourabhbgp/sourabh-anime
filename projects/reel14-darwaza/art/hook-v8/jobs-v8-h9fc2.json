@@ -1,0 +1,26 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "H9fc2-a",
+   "prompt": "Edit image 1 (the approved frame). Keep EVERYTHING pixel-identical: same camera, framing, door, the warm light line under it, walls, trunk, tile joints and reflections, light, and the old woman EXACTLY as she is (same head, face, open wet eyes looking at the door, tear, hair and loose strands on the tile, saree, blouse, shoulder, upper arm and elbow, same size and place). Image 2 is her character sheet: same woman. Change ONLY her LEFT forearm and LEFT hand (the arm reaching along the tile in front of her face toward the door). H9fc: the hand stays EXACTLY where image 1 has it (already slid forward toward the door) (same wrist, same palm on the tile), only the FINGERTIPS lift a little off the tile (the four fingers curl up slightly at the first joints, fingertips about 1 cm above the tile, reaching toward the light under the door) and stop. The palm heel and wrist stay down on the tile. The elbow stays where it is or moves at most a little forward with the reach. Five thin bony fingers, real adult hand size, the same hand as in image 1. No motion lines. Output 9:16 portrait 941 x 1672, the same size and framing as image 1. No text.",
+   "refs": [
+    "projects/reel14-darwaza/art/hook-v8/comp/S1-H9fb.png",
+    "projects/reel14-darwaza/board/frames/S0-mummy68.png"
+   ],
+   "out": "projects/reel14-darwaza/art/hook-v8/raw/H9fc2-a.png"
+  },
+  {
+   "id": "H9fc2-b",
+   "prompt": "Edit image 1 (the approved frame). Keep EVERYTHING pixel-identical: same camera, framing, door, the warm light line under it, walls, trunk, tile joints and reflections, light, and the old woman EXACTLY as she is (same head, face, open wet eyes looking at the door, tear, hair and loose strands on the tile, saree, blouse, shoulder, upper arm and elbow, same size and place). Image 2 is her character sheet: same woman. Change ONLY her LEFT forearm and LEFT hand (the arm reaching along the tile in front of her face toward the door). H9fc: the hand stays EXACTLY where image 1 has it (already slid forward toward the door) (same wrist, same palm on the tile), only the FINGERTIPS lift a little off the tile (the four fingers curl up slightly at the first joints, fingertips about 1 cm above the tile, reaching toward the light under the door) and stop. The palm heel and wrist stay down on the tile. The elbow stays where it is or moves at most a little forward with the reach. Five thin bony fingers, real adult hand size, the same hand as in image 1. No motion lines. Output 9:16 portrait 941 x 1672, the same size and framing as image 1. No text.",
+   "refs": [
+    "projects/reel14-darwaza/art/hook-v8/comp/S1-H9fb.png",
+    "projects/reel14-darwaza/board/frames/S0-mummy68.png"
+   ],
+   "out": "projects/reel14-darwaza/art/hook-v8/raw/H9fc2-b.png"
+  }
+ ]
+}

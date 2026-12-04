@@ -1,0 +1,23 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "jobs": [
+  {
+   "id": "S0-porch-day",
+   "out": "projects/reel14-darwaza/board/frames/S0-porch-day.png",
+   "aspect": "9:16",
+   "resume": "01a24162-1953-7d00-b871-7c3f646cc460",
+   "edit_last": 1,
+   "note": "Fix: bell switch plate yellowed with age, gate swung wider open; everything else kept",
+   "prompt": "EDIT the last image. Keep everything identical: same frame, house, door, plants, light, road and cab. Change only two things: (1) the small doorbell switch plate on the wall right of the door: same place and size, but clearly old and YELLOWED: a dull ivory-yellow plate with a darker yellowed edge and a faint grimy finger mark round the round button (it must read as yellowed, not white). (2) The black iron gate swung WIDER open inward, toward the steps, so the path to the steps is clear. No text, no people."
+  },
+  {
+   "id": "S0-lane-cab",
+   "out": "projects/reel14-darwaza/board/frames/S0-lane-cab.png",
+   "aspect": "16:9",
+   "resume": "01a24162-1954-7681-a72d-6b38880a2e51",
+   "edit_last": 1,
+   "note": "Fix: cab in the same painted cel style, no emblem or badges, the rear door on the gate side open",
+   "prompt": "EDIT the last image. Keep everything identical: the same frame, lane, houses, trees, light and the cab's place in front of our gate. Change only the cab: (1) draw it in the same painted anime cel style as the street around it (clean outlines, flat colour, soft shading), not photo-real; (2) remove the round emblem and every badge and lettering from the boot, the number plate stays a plain blank white rectangle; (3) the rear door on the LEFT side of the cab (the side facing our gate and the footpath) stands open, and every door on the right side (the road side) is shut. No people, no text, no logos."
+  }
+ ]
+}

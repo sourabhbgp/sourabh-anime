@@ -1,0 +1,26 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "H1a0-c",
+   "prompt": "Edit image 1 (the approved frame). Keep EVERYTHING pixel-identical: same camera, framing, hall, shut door far upper left, window, chair, stool, steel glass, pill strips, the boy's framed school photo on the stool at picture right below her, same light and style. Keep her HEAD, hair, ears, neck, face shape, nose, body, hands, saree and the phone on her lap exactly as in image 1: do not turn, tilt or move the head at all. Image 2 is her character sheet: same woman, same face. Change ONLY her eyes, eyelids, eyebrows and the corners of her mouth. Thought: 'is it my son?'. Her EYES look DOWN and to picture RIGHT at the boy's framed photo on the stool (both irises moved to the lower outer corners, both aimed at the photo). The eyes are WIDE and BRIGHT: upper lids RAISED high (not lowered, not heavy, no side-eye), a clear catchlight in each eye. Eyebrows lifted HIGH and arched, inner and outer ends up, smooth and apart, soft lifting lines on the forehead, no crease between the brows. Mouth: lips softly PARTED a little as if about to whisper a name, the two mouth corners lifted just a hair (a first tiny hopeful softening, NOT a smile, no teeth, no smirk, symmetric). The feeling reads as wonder and tender first hope ('is it him?'), not worry, not fear, not suspicion, not amusement. Eyes dry: no tears, no wet shine, no red rims, no red under the eyes, no blush. No sweat drops, no anime marks, no sparkles. Output 9:16 portrait 941 x 1672, the same size and framing as image 1. No text.",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S1-H1a.png",
+    "projects/reel14-darwaza/board/frames/S0-mummy68.png"
+   ],
+   "out": "projects/reel14-darwaza/art/hook-v8/raw/H1a0-c.png"
+  },
+  {
+   "id": "H1a0-d",
+   "prompt": "Edit image 1 (the approved frame). Keep EVERYTHING pixel-identical: same camera, framing, hall, shut door far upper left, window, chair, stool, steel glass, pill strips, the boy's framed school photo on the stool at picture right below her, same light and style. Keep her HEAD, hair, ears, neck, face shape, nose, body, hands, saree and the phone on her lap exactly as in image 1: do not turn, tilt or move the head at all. Image 2 is her character sheet: same woman, same face. Change ONLY her eyes, eyelids, eyebrows and the corners of her mouth. Thought: 'is it my son?'. Her EYES look DOWN and to picture RIGHT at the boy's framed photo on the stool (both irises moved to the lower outer corners, both aimed at the photo). The eyes are WIDE and BRIGHT: upper lids RAISED high (not lowered, not heavy, no side-eye), a clear catchlight in each eye. Eyebrows lifted HIGH and arched, inner and outer ends up, smooth and apart, soft lifting lines on the forehead, no crease between the brows. Mouth: lips softly PARTED a little as if about to whisper a name, the two mouth corners lifted just a hair (a first tiny hopeful softening, NOT a smile, no teeth, no smirk, symmetric). The feeling reads as wonder and tender first hope ('is it him?'), not worry, not fear, not suspicion, not amusement. Eyes dry: no tears, no wet shine, no red rims, no red under the eyes, no blush. No sweat drops, no anime marks, no sparkles. Output 9:16 portrait 941 x 1672, the same size and framing as image 1. No text.",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S1-H1a.png",
+    "projects/reel14-darwaza/board/frames/S0-mummy68.png"
+   ],
+   "out": "projects/reel14-darwaza/art/hook-v8/raw/H1a0-d.png"
+  }
+ ]
+}

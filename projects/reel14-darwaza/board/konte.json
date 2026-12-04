@@ -24,7 +24,8 @@
      "kind": "character",
      "aspect": "16:9",
      "scenes": [
-      "S1"
+      "S1",
+      "S2"
      ],
      "note": "EDIT of KC-6 (the lead at 4) aged to 7, same face and hair; gold RIGHT eye (picture left). White half-sleeve shirt, navy shorts, white socks, small black school shoes, school bag. Also the framed photo on her stool."
     },
@@ -57,6 +58,106 @@
       "S1"
      ],
      "note": "State edit of S0-gate (exact frame): dry road, dusk, porch lamp ON, faded paint, gate ajar, a yellowed old bell switch on the door's right jamb at about 1.4 m."
+    },
+    {
+     "img": "frames/S0-mummy30.png",
+     "name": "Mummy 30",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S2"
+     ],
+     "note": "EXISTS: brand/characters/chhota-sourabh/mummy.png (MM-3, about 30) copied unchanged; checked next to S0-mummy68: same round face, rounded nose tip, thick dark brows, brown eyes."
+    },
+    {
+     "img": "frames/S0-hall-young.png",
+     "name": "Hall young era (afternoon)",
+     "kind": "place",
+     "aspect": "16:9",
+     "scenes": [
+      "S2"
+     ],
+     "note": "State edit of S0-hall-old (same camera): years earlier, bright afternoon sun, fresh paint, tidy; no chair, stool, pills, Papa garland photo or trunk; flat runner; warm family sofa where her chair was; shoe rack with his school shoes missing. Door SHUT."
+    },
+    {
+     "img": "frames/S0-porch-young.png",
+     "name": "Porch young era (afternoon)",
+     "kind": "place",
+     "aspect": "9:16",
+     "scenes": [
+      "S2"
+     ],
+     "note": "State edit of S0-porch-old (same camera, door, step, gate): bright afternoon, fresh paint, lamp OFF, gate ajar, plants alive, the same bell switch on the right jamb but new (white plate, round button), clean step."
+    },
+    {
+     "img": "frames/S0-door-inside-young.png",
+     "name": "Door from inside, young era",
+     "kind": "place",
+     "aspect": "9:16",
+     "scenes": [
+      "S2"
+     ],
+     "note": "EXISTS: projects/chhota-sourabh/character/frames/PL-door.png copied unchanged; door matches the hall's (left wall, hinged on its right jamb, 4 panels, same flower picture, key hooks, switch plate)."
+    },
+    {
+     "img": "frames/S0-schoolshoes.png",
+     "name": "His school shoes by the door",
+     "kind": "place",
+     "aspect": "9:16",
+     "scenes": [
+      "S2"
+     ],
+     "note": "NEW prop insert: tiny black school shoes (age 7) kicked off on the inside doorstep tile at the open door's threshold, one on its side, white socks stuffed in one, bright afternoon."
+    },
+    {
+     "img": "frames/S0-mummy48.png",
+     "name": "Mummy 48",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S3"
+     ],
+     "note": "EDIT of Thoda Waqt S0-mother aged to 48: same face (between S0-mummy30 and S0-mummy68), a few grey strands at the temples, same braid, sindoor and bindi, fresh plain home cotton saree (same rose pink, maroon border). Calm warm faces; close-up a small hopeful smile."
+    },
+    {
+     "img": "frames/S0-beta25-travel.png",
+     "name": "Beta 25, travel day",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S3"
+     ],
+     "note": "Costume EDIT of the approved lead in the jacket (Thoda Waqt S0-lead-jacket): face and hair untouched, gold RIGHT eye (picture left); same denim jacket and navy tee, dark jeans, white sneakers, backpack strap over the shoulder, dark grey trolley bag."
+    },
+    {
+     "img": "frames/S0-door-inside-day.png",
+     "name": "Door from inside, morning (S3)",
+     "kind": "place",
+     "aspect": "9:16",
+     "scenes": [
+      "S3"
+     ],
+     "note": "State edit of S0-door-inside-young (same camera): morning, 18 years on (paint a little older, not shabby), door OPEN, a white cab waiting in the lane outside (no logo, no plate text), doorstep clear."
+    },
+    {
+     "img": "frames/S0-porch-day.png",
+     "name": "Porch, morning (S3)",
+     "kind": "place",
+     "aspect": "9:16",
+     "scenes": [
+      "S3"
+     ],
+     "note": "State edit of S0-porch-young (same camera): morning, 18 years on, the bell switch on the right jamb a little yellowed, door open, gate open, plants alive, the cab's back in the lane bottom right."
+    },
+    {
+     "img": "frames/S0-lane-cab.png",
+     "name": "Lane with the cab (S3)",
+     "kind": "place",
+     "aspect": "16:9",
+     "scenes": [
+      "S3"
+     ],
+     "note": "State edit of Thoda Waqt S0-street (row of linked houses, ours left of centre): clear morning, dry road, a white cab parked at our gate with its rear door open, gate open."
     }
    ]
   },
@@ -416,11 +517,307 @@
     {
      "img": "frames/S1-H9fc.png",
      "note": "H9fc: only the fingertips lift and stop"
+    },
+    {
+     "img": "frames/S1-H9fa-w.png",
+     "note": "r3: H9fa outpainted 80 px to the left (door frame, wall, floor continue; no mirror)"
+    },
+    {
+     "img": "frames/S1-H9fb-w.png",
+     "note": "r3: H9fb with the same new left strip as H9fa-w"
+    },
+    {
+     "img": "frames/S1-H9fc-w.png",
+     "note": "r3: H9fc with the same new left strip as H9fa-w"
     }
    ],
    "action": "Ending on her FACE (Sourabh 2026-12-04): she lies with her cheek near the tile, wet eyes on the shut door; her left hand slides toward the light under it, the fingertips lift and stop.",
    "camera": "Floor level, a bit wider than S1-H5; door at the left frame edge",
    "sound": "silence, faint shallow breath, slow clock, one far crow"
+  },
+  {
+   "id": "S2-00",
+   "scene": "Scene 2",
+   "secs": 1.9,
+   "panels": [
+    {
+     "img": "frames/S2-00-plate.png",
+     "note": "MATCH CUT of S1-H9f: same floor camera, young era (bright sun, fresh cream paint, shoe rack and plant for the trunk, door shut)"
+    },
+    {
+     "img": "frames/S2-00-plate-w.png",
+     "note": "S2-00-plate outpainted 80 px left, registers with S1-H9fa-w"
+    },
+    {
+     "img": "frames/S2-00a.png",
+     "note": "00a (~0.8 s): Mummy 30 hurries from right toward the door, face toward the door (not the camera), wiping hands on her dupatta, half laugh on her cheek"
+    },
+    {
+     "img": "frames/S2-00b.png",
+     "note": "00b (~0.7 s): at the door, hand on the handle, face and body to the door (profile / three-quarter from behind), half laugh on her cheek"
+    },
+    {
+     "img": "frames/S2-00-plate-up.png",
+     "note": "raised camera (her chest height ~1.2 m, level): same view direction and young room, floor only ~20-25 %"
+    },
+    {
+     "img": "frames/S2-00a-up.png",
+     "note": "00a on the raised plate: she enters from the right, close, three-quarter from behind, diagonal toward the door handle, wiping hands, half laugh, ~60 %"
+    },
+    {
+     "img": "frames/S2-00b-up.png",
+     "note": "00b on the raised plate: at the door, hand on the handle, facing the door, ~55 %"
+    },
+    {
+     "img": "frames/S2-00-plate-up-48.png",
+     "note": "time-lapse end plate (director option 1 on the approved raised camera): in-place state edit of S2-00-plate-up, registered 0 px: 18 years later, cool morning, paint older, switch yellowed, plant grown, adult white sneakers + black office shoes on his shelf; no people"
+    }
+   ],
+   "action": "Match cut (Sourabh 2026-12-04): the floor view of the hook, years earlier; young Mummy hurries to the door.",
+   "camera": "Same floor camera as S1-H9f; slow eased drift toward the door",
+   "sound": "bright bell; steps; the bolt on her hand in 00b"
+  },
+  {
+   "id": "S2-01",
+   "scene": "Scene 2",
+   "secs": 1.8,
+   "panels": [
+    {
+     "img": "frames/S2-01-plate.png",
+     "note": "locked plate: S1-H1b's camera, young era (S0-hall-young), no person; sofa arm near right"
+    },
+    {
+     "img": "frames/S2-01a.png",
+     "note": "01a (f0-23): Mummy 30 mid-stride up the runner, back three-quarter, wiping her hands on her nightie front, half laugh on the cheek"
+    },
+    {
+     "img": "frames/S2-01b.png",
+     "note": "01b (f24-53): at the door, small, hand on the latch, head half turned: cross and laughing"
+    },
+    {
+     "img": "frames/S2-01c.png",
+     "note": "01c (f0-23): NEW camera from the front door looking back down the young hall, her chest height; Mummy 30 mid-stride toward camera wiping her wet hands on the dupatta, half cross half laughing; ~55% of frame height"
+    },
+    {
+     "img": "frames/S2-01d.png",
+     "note": "01d (f24-53): in-place edit of 01c (room identical): one step closer, right hand reaching to the latch just off frame, still laughing; ~75% of frame height"
+    },
+    {
+     "img": "frames/S2-01e.png",
+     "note": "01e (r2, f0-23): SIDE view, her chest height, the shut front door at the left third; Mummy 30 hurries from picture right toward it, two steps away, wiping her hands on her dupatta, half cross half laughing"
+    },
+    {
+     "img": "frames/S2-01f.png",
+     "note": "01f (r2, f24-53, HARD CUT): in-place edit of 01e (plate identical outside her box): she has arrived, right hand on the lever latch, head half turned back, laughing"
+    }
+   ],
+   "action": "Bell rings; young Mummy hurries in from the near right up the runner to the shut door and pulls the latch.",
+   "camera": "r2 (Sourabh 2026-12-04: not straight at camera): SIDE view, chest height, door at the left third; 01e then 01f HARD CUT; push 1.00 to 1.04 toward the door. Earlier 01a-01d kept until he picks",
+   "sound": "Bell ding frame 0, dings 1.24, dongs 0.50, 1.74; her quick slipper steps"
+  },
+  {
+   "id": "S2-02",
+   "scene": "Scene 2",
+   "secs": 2.7,
+   "panels": [
+    {
+     "img": "frames/S2-02a.png",
+     "note": "02a (f54-116): over her right shoulder, open door, Beta 7 on the step, finger on the switch, grinning up at her"
+    },
+    {
+     "img": "frames/S2-02b.png",
+     "note": "02b (f117-134): only his face and shoulders change: grin squeezes, shoulders up, giggle held in"
+    },
+    {
+     "img": "frames/S2-02c.png",
+     "note": "02c: he springs off the step toward her, arms out, laughing, eyes open; her hands coming forward to catch"
+    },
+    {
+     "img": "frames/S2-02d.png",
+     "note": "02d: caught: his arms round her neck, giggling face over her shoulder to camera, her arms under his knees and back, shoes on"
+    }
+   ],
+   "action": "Door open: Beta on the step keeps his finger on the bell switch and grins up at her.",
+   "camera": "Over her shoulder, inside, her shoulder height looking down a little; push 1.00 to 1.05 on Beta",
+   "sound": "Latch click; her 'Ghanti tod doge kya! ... Ungli hatao!' 2.00 to 4.66; bell 3 dB under"
+  },
+  {
+   "id": "S2-03",
+   "scene": "Scene 2",
+   "secs": 0.9,
+   "panels": [
+    {
+     "img": "frames/S2-03a.png",
+     "note": "03a (f135-143): his small index finger pressing the round button"
+    },
+    {
+     "img": "frames/S2-03b.png",
+     "note": "03b (f144-151): finger lifted about 1 cm, visible gap; the bell dies"
+    },
+    {
+     "img": "frames/S2-03-plate.png",
+     "note": "03-plate (f152-161): the switch alone, hand gone; young-era state of S1-H7-plate"
+    }
+   ],
+   "action": "Insert: his finger on the switch lifts; the bell stops dead.",
+   "camera": "Insert, very close, the switch in sun; push 1.00 to 1.06",
+   "sound": "'...hatao!' ends 4.66; bell STOPS DEAD 4.80 + button click; giggle 4.95"
+  },
+  {
+   "id": "S2-04",
+   "scene": "Scene 2",
+   "secs": 2.0,
+   "panels": [
+    {
+     "img": "frames/S2-04.png",
+     "note": "copy of S0-schoolshoes: his school shoes kicked off on the inside doorstep, sun patch"
+    }
+   ],
+   "action": "His tiny school shoes kicked off on the inside doorstep tile; voices go inside.",
+   "camera": "Insert; slow push 1.00 to 1.06, hold to the end",
+   "sound": "Her chuckle 5.25; giggle and chuckle move inside, darker; last second quiet"
+  },
+  {
+   "id": "S3-00",
+   "scene": "Scene 3",
+   "secs": 1.5,
+   "panels": [
+    {
+     "img": "frames/S3-00.png",
+     "note": "MATCH CUT of S2-04, 18 years later: same floor camera on the inside doorstep, soft cool morning light, door and threshold a little older; school shoes gone; Beta 25's white sneaker planted on the threshold mid-step (jeans hem), grey trolley's wheels bumping over the step beside it"
+    }
+   ],
+   "action": "Time jump: the same doorstep 18 years later; his grown-up sneaker steps out over the threshold, the trolley wheels bump after it.",
+   "camera": "Insert, exact S2-04 framing (registered); same slow push 1.00 to 1.06 continuing",
+   "sound": "Trolley wheel thump on the step; morning sparrows"
+  },
+  {
+   "id": "S3-01",
+   "scene": "Scene 3",
+   "secs": 3.03,
+   "panels": [
+    {
+     "img": "frames/S3-01a.png",
+     "note": "01a (f0-90): over her shoulder inside (plate A, the scene 2 rhyme); her arms starting to open; Beta 25 on the step lifting the trolley; cab at the gate"
+    }
+   ],
+   "action": "Morning. Beta 25 lifts his trolley over the step; Mummy 48's arms start to open for a hug.",
+   "camera": "Over her shoulder, inside (S0-door-inside-day); push 1.00 to 1.04 toward the doorway",
+   "sound": "Trolley thumps f4/f10; cab honks f14/f20; her line f24-94 (no lip sync)"
+  },
+  {
+   "id": "S3-02",
+   "scene": "Scene 3",
+   "secs": 2.07,
+   "panels": [
+    {
+     "img": "frames/S3-02a.png",
+     "note": "02a (f91-152): cut in 1.12: her arms wide open; him turned three-quarter away to the cab, mouth hidden, trolley handle and phone"
+    }
+   ],
+   "action": "Her arms wide open; he is already turned to the cab.",
+   "camera": "Same camera, closer (crop 1.12); push 1.12 to 1.17",
+   "sound": "His 'Mummy, flight chhoot jayegi!' from f91 (mouth hidden)"
+  },
+  {
+   "id": "S3-02i",
+   "scene": "Scene 3",
+   "secs": 0.73,
+   "panels": [
+    {
+     "img": "frames/S3-02b.png",
+     "note": "02b (f153-163): her slippered feet on the threshold tile, his hand coming down from top right, ~10 cm above her toes"
+    },
+    {
+     "img": "frames/S3-02c.png",
+     "note": "02c (f164-174): only the hand changes: fingertips barely touching her slipper toe"
+    }
+   ],
+   "action": "Insert: he touches her feet in a hurry.",
+   "camera": "Low at the inside doorstep; push 1.00 to 1.03",
+   "sound": "'Pahunch ke phone karta hoon.' from f153"
+  },
+  {
+   "id": "S3-03",
+   "scene": "Scene 3",
+   "secs": 3.9,
+   "panels": [
+    {
+     "img": "frames/S3-03a.png",
+     "note": "03a (f175-199): behind her, close: arms still open on the empty step; him at the cab's rear door with the trolley"
+    },
+    {
+     "img": "frames/S3-03b.png",
+     "note": "03b (f200-292): FRONT camera on plate B (same as shot 5): arms coming down, hurt swallowed into a teasing smile, mouth open calling after him"
+    },
+    {
+     "img": "frames/S3-03b-m-closed.png",
+     "note": "03b-m-closed: 03b with only the mouth closed (lip flap on her tease f211-290)"
+    }
+   ],
+   "action": "He is gone; her open arms hold nothing. Cab door shuts; she drops her arms and teases after him.",
+   "camera": "03a behind her, a little low, push 1.00 to 1.06; cut on the cab door f199/200 to the front porch camera",
+   "sound": "Cab door shut f199; 0.95 s lane only; her tease f211-290 (lip flap 03b / 03b-m-closed)"
+  },
+  {
+   "id": "S3-04",
+   "scene": "Scene 3",
+   "secs": 3.37,
+   "panels": [
+    {
+     "img": "frames/S3-04-plate.png",
+     "note": "04-plate: our open gate and the lane at close size, NO cab"
+    },
+    {
+     "img": "frames/S3-04a.png",
+     "note": "04a (f293-393): the cab's rear window close, him leaning out, open-mouth grin, hand up"
+    },
+    {
+     "img": "frames/S3-04b.png",
+     "note": "04b: 04a with only the mouth changed (closed grin), lip flap"
+    },
+    {
+     "img": "frames/S3-04c.png",
+     "note": "04c (redraw, true scale): from the doorstep side at standing height, three-quarter rear of the WHOLE white cab at our gate (about 60% of width, room at both ends); Beta 25 leaning out of the rear window at real scale, waving, open-mouth laugh"
+    },
+    {
+     "img": "frames/S3-04d.png",
+     "note": "04d: 04c with only his mouth closed (lip flap pair)"
+    },
+    {
+     "img": "frames/S3-04e-plate.png",
+     "note": "04e-plate: 04c without the cab (clean lane and gate) for the drive-off; the builder slides the whole cab cut out of 04c/04d out of frame"
+    },
+    {
+     "img": "frames/S3-04f.png",
+     "note": "04f (his laugh and line): CLOSE at true scale from our gate side: the cab's rear door and window fill the width, Beta 25 leaning out, head and shoulders, right hand waving, open-mouth laugh, eyes open; face ~35% of width, eyes ~35% from top; lane and opposite wall above the roof. 04c stays for the drive-off only"
+    },
+    {
+     "img": "frames/S3-04g.png",
+     "note": "04g: 04f with only his mouth closed (closed grin), lip flap pair; paste only the lower face (jaw moves up slightly)"
+    }
+   ],
+   "action": "He leans out of the cab window laughing: 'Bilkul nahi! Jab tak daantogi nahi...'; the cab rolls left from f351.",
+   "camera": "Close on the cab's rear window from the gate, slightly low; push 1.00 to 1.03",
+   "sound": "His laugh f293, line to f387; cab pulls away f351"
+  },
+  {
+   "id": "S3-05",
+   "scene": "Scene 3",
+   "secs": 2.03,
+   "panels": [
+    {
+     "img": "frames/S3-05a.png",
+     "note": "05a (f394-418): front porch camera: Mummy 48 in the doorway, eyes go to the yellowed switch, face still, a little lost"
+    },
+    {
+     "img": "frames/S3-05b.png",
+     "note": "05b (f419-455): only her face: eyes soft, small smile at the switch"
+    }
+   ],
+   "action": "'...ungli nahi hataunga!' lands on the switch; she smiles at it.",
+   "camera": "From the porch (S0-porch-day), waist up; push 1.00 to 1.04 toward her face and the switch; hold 1.2 s",
+   "sound": "'ungli nahi hataunga!' f394-424 off screen; cab fading; sparrows"
   }
  ]
 }

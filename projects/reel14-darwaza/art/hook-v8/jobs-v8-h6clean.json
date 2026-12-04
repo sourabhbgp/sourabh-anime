@@ -1,0 +1,24 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "H6c-clean-a",
+   "prompt": "Edit image 1 (the approved frame). REMOVE the two boys in front (the boy in the olive t-shirt and the boy in the blue t-shirt) completely, with their shadows. Keep EVERYTHING else pixel-identical: same camera, framing, porch, door, lamp, bell switch, plants, window, the steps, the low walls, the paving with its joints and fallen leaves, light, and the boy in the red t-shirt at the door EXACTLY as he is (same pose, finger on the button, both legs and both slippers on the top step, fully visible now). Where the two boys were, draw the steps, the porch pillar, the low wall and the paving that belong there, continuing their lines and texture exactly. No new people, no new objects. Output 9:16 portrait 941 x 1672, the same size and framing as image 1. No text.",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S1-H6c.png"
+   ],
+   "out": "projects/reel14-darwaza/art/hook-v8/raw/H6c-clean-a.png"
+  },
+  {
+   "id": "H6c-clean-b",
+   "prompt": "Edit image 1 (the approved frame). REMOVE the two boys in front (the boy in the olive t-shirt and the boy in the blue t-shirt) completely, with their shadows. Keep EVERYTHING else pixel-identical: same camera, framing, porch, door, lamp, bell switch, plants, window, the steps, the low walls, the paving with its joints and fallen leaves, light, and the boy in the red t-shirt at the door EXACTLY as he is (same pose, finger on the button, both legs and both slippers on the top step, fully visible now). Where the two boys were, draw the steps, the porch pillar, the low wall and the paving that belong there, continuing their lines and texture exactly. No new people, no new objects. Output 9:16 portrait 941 x 1672, the same size and framing as image 1. No text.",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S1-H6c.png"
+   ],
+   "out": "projects/reel14-darwaza/art/hook-v8/raw/H6c-clean-b.png"
+  }
+ ]
+}

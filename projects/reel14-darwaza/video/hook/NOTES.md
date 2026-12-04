@@ -113,3 +113,14 @@ peak -1.9 dBFS:
 - Own QA on v8a (`qa_v8.py`, cuts 47, 62, 92, 120, 147, 188, 211, 226, 256, 336): no unexpected pops (largest step
   outside cuts = the H5 jolt, 5 px); only identical frames are 93-94 (F1 hold) and 347 (black). Cut strips:
   `work/qa-v8a/`. Not yet done: a frame-by-frame look at the strips, the safe-zone overlay, the full reel-qa pass.
+
+## Short rough r1 (ROUGH-HOOK-SHORT-BRIEF.md + Sourabh's update, 2026-12-04)
+
+`hook-short-r1.mp4`, 3.80 s / 114 frames (`build_short.py`; mix `sound/hook/mix_hook_short.py` > `hook-short-r1.wav/.json`, -13.3 LUFS, TP -1.9).
+- Timeline (frames): H1b 0 (ding on 0), H1c 5-16 (one "aa rahi hoon!" from 0.20, part 2 of hac-panting, runs over the feet) | H3a 17, H3b 24 (slap), H3c 31 (catch) | fall F1 38, F12 42, F2 45, frame 46 smeared down along the accelerating follow | H5 ON the thud at 47 (1.567; thud 50 % point +2.7 ms in the MP4) | frame 113 black, every sound dead on it.
+- H5 (Sourabh's update): jolt 20 px dy + 3 % z, decaying x0.55 over 6 frames; then an eased pull-out z 1.18 > 1.00 from tight on the forehead, still moving on frame 112.
+- Thud: v8's layers + a low body-weight knock (72 > 46 Hz, 0.15 s) + a short dull crack (700-3200 Hz, 25 ms), driven into the limiter: same peak as v8, +0.4 dB low end, about 3 dB more above the bed around it. Bell muffled (her ears) from the thud and still ringing to the black (the 3.72 ding is cut dead). Winded breaths 2.02, 2.86; muffled giggle through the door 2.70 rising to the end.
+- Cut: H1a, H2 (phone), F23, F3 hold, F34, F4, the knee knock, H6 to H9, the boys, the fade. No music.
+- Still soft: the drawings never show her head going down; F2 has her kneeling with the head up, so the "head into the floor" is carried by the smear, the cut, the jolt and the sound. F1 and F12 are nearly the same drawing (38-44 reads as one pose for 7 frames). A drawn head-drop frame (face a hand above the tile, motion-stretched) between F2 and H5 would make it hit harder.
+- Minor: on H1c the mouth stays one open drawing for frames 7-14 (the lip flap reads "aa rahi" as one open vowel).
+- QA strips: `work/qa-short-r1/` (h1-0-17, fall-cut-36-59, end-104-113). No frozen or black frames except 113; frame steps only on the swaps, the fall and the jolt.

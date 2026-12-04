@@ -1,0 +1,183 @@
+{
+ "03-mummy-gale": {
+  "file": "03-mummy-gale.wav",
+  "text": "Beta, ek baar gale toh...",
+  "src": "voice/dialogue-full.wav",
+  "take": "s03-a",
+  "src_from": 18.473,
+  "src_to": 20.945,
+  "handle_pre": 0.08,
+  "length": 2.472,
+  "speech": 2.35,
+  "measure": {
+   "phrases_s": [
+    [
+     0.01,
+     2.3
+    ]
+   ],
+   "syl_per_s_talking": 3.49,
+   "f0_p10_p50_p90": [
+    139,
+    244,
+    280
+   ],
+   "f0_first_q": 211,
+   "f0_last_q": 271,
+   "tail_db_last_300ms": 0.8
+  }
+ },
+ "03-beta-flight": {
+  "file": "03-beta-flight.wav",
+  "text": "Mummy, flight chhoot jayegi! Pahunch ke phone karta hoon.",
+  "src": "voice/dialogue-full.wav",
+  "take": "s03-a",
+  "src_from": 21.015,
+  "src_to": 24.29,
+  "handle_pre": 0.08,
+  "length": 3.275,
+  "speech": 3.06,
+  "measure": {
+   "phrases_s": [
+    [
+     0.0,
+     0.45
+    ],
+    [
+     0.73,
+     1.75
+    ],
+    [
+     2.08,
+     3.04
+    ]
+   ],
+   "syl_per_s_talking": 6.58,
+   "f0_p10_p50_p90": [
+    152,
+    243,
+    307
+   ],
+   "f0_first_q": 260,
+   "f0_last_q": 183,
+   "tail_db_last_300ms": -6.0
+  }
+ },
+ "03-mummy-aaram-se": {
+  "file": "03-mummy-aaram-se.wav",
+  "text": "Aaoge toh ghanti aaram se bajana!",
+  "src": "voice/dialogue-full.wav",
+  "take": "s03-a",
+  "src_from": 24.854,
+  "src_to": 27.633,
+  "handle_pre": 0.08,
+  "length": 2.779,
+  "speech": 2.63,
+  "measure": {
+   "phrases_s": [
+    [
+     0.0,
+     2.6
+    ]
+   ],
+   "syl_per_s_talking": 4.62,
+   "f0_p10_p50_p90": [
+    187,
+    252,
+    368
+   ],
+   "f0_first_q": 251,
+   "f0_last_q": 208,
+   "tail_db_last_300ms": -3.1
+  }
+ },
+ "03-beta-bilkul-nahi": {
+  "file": "03-beta-bilkul-nahi.wav",
+  "text": "[laughs] Bilkul nahi! Jab tak daantogi nahi, ungli nahi hataunga!",
+  "src": "voice/dialogue-full.wav",
+  "take": "s03-a",
+  "src_from": 27.893,
+  "src_to": 32.498,
+  "handle_pre": 0.08,
+  "length": 4.605,
+  "speech": 4.35,
+  "measure": {
+   "phrases_s": [
+    [
+     0.02,
+     1.41
+    ],
+    [
+     1.63,
+     3.15
+    ],
+    [
+     3.37,
+     4.35
+    ]
+   ],
+   "syl_per_s_talking": 4.63,
+   "f0_p10_p50_p90": [
+    112,
+    206,
+    274
+   ],
+   "f0_first_q": 223,
+   "f0_last_q": 210,
+   "tail_db_last_300ms": -3.6
+  }
+ },
+ "layout": {
+  "times": {
+   "thump1": 0.12,
+   "thump2": 0.34,
+   "honk1": 0.45,
+   "honk2": 0.68,
+   "L1": 0.8,
+   "L1_fade": 3.05,
+   "L2": 3.03,
+   "pahunch": 5.11,
+   "L2_end": 6.09,
+   "wheels_away": 5.84,
+   "cab_door": 6.64,
+   "L3": 7.04,
+   "L3_end": 9.67,
+   "L4": 9.77,
+   "ungli": 13.14,
+   "cab_roll": 11.7,
+   "L4_end": 14.12,
+   "smile": 13.97,
+   "end": 15.17
+  },
+  "frames_30fps": {
+   "thump1": 4,
+   "thump2": 10,
+   "honk1": 14,
+   "honk2": 20,
+   "L1": 24,
+   "L1_fade": 92,
+   "L2": 91,
+   "pahunch": 153,
+   "L2_end": 183,
+   "wheels_away": 175,
+   "cab_door": 199,
+   "L3": 211,
+   "L3_end": 290,
+   "L4": 293,
+   "ungli": 394,
+   "cab_roll": 351,
+   "L4_end": 424,
+   "smile": 419,
+   "end": 455
+  },
+  "length": 15.67,
+  "sounds": {
+   "lane bed": "fs-223659 Trautwein 'sparrows spring street'",
+   "cab idle + pull away": "fs-429405 leonelmail 'Car Arriving Idling And Pulling Away'",
+   "trolley thumps + wheels": "fs-423707 Aurelon 'Rolling suitcase 1'",
+   "honks": "fs-719428 BaggoNotes 'CarHorn_Takes'",
+   "cab door": "fs-778421 BlondPanda 'Car_Door_Closing_Dull_04'"
+  },
+  "note": "all Freesound CC0; voices + rough sound layout for listening, not the final mix"
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "version": "scene 2 r3 (FIX-S2-MATCHCUT-BRIEF.md)",
+ "length_s": 8.9,
+ "fps": 30,
+ "frames": 267,
+ "master_db": 7.4,
+ "lufs": -14.2,
+ "true_peak_dbfs": -1.9,
+ "frames_map": {
+  "S2-00-plate-up": 0,
+  "S2-00a-up": 15,
+  "S2-00b-up": 39,
+  "S2-02a": 60,
+  "S2-02b": 123,
+  "S2-03a": 141,
+  "S2-03b": 150,
+  "S2-02c": 162,
+  "S2-02d": 180,
+  "S2-04": 210
+ },
+ "sounds": {
+  "steps": [
+   0.55,
+   0.77,
+   0.99,
+   1.21,
+   1.33
+  ],
+  "latch": 1.62,
+  "open": 1.96,
+  "line": 2.2,
+  "stop": 5.0,
+  "giggle": 5.42,
+  "laugh": 6.15,
+  "fade_from": 7.05,
+  "quiet": 7.95
+ },
+ "bell": {
+  "period_s": 1.24,
+  "dings": [
+   0.0,
+   1.24,
+   2.48,
+   3.72
+  ],
+  "dongs": [
+   0.5,
+   1.74,
+   2.98,
+   4.22
+  ],
+  "dead": 5.0
+ },
+ "files": {
+  "mix": "scene2-r3.wav",
+  "stems": {
+   "bell": "stems/r3/bell.wav",
+   "beds": "stems/r3/beds.wav",
+   "fx": "stems/r3/fx.wav",
+   "voice": "stems/r3/voice.wav",
+   "swell": "stems/r3/swell.wav"
+  }
+ }
+}

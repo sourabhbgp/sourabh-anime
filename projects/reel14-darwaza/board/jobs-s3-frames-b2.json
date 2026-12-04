@@ -1,0 +1,50 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S3-05a",
+   "out": "projects/reel14-darwaza/board/frames/S3-05a.png",
+   "refs": [
+    "projects/reel14-darwaza/art/s3/S3-05a-v1.png",
+    "projects/reel14-darwaza/board/frames/S0-porch-day.png",
+    "projects/reel14-darwaza/board/frames/S0-mummy48.png"
+   ],
+   "note": "05a v2: camera pulled back and shifted right: switch moved out of the right 13 %, her figure ~60 % of the frame height",
+   "prompt": "Portrait 9:16 vertical frame, flat cel anime style matching the character sheets (clean ink outlines, flat colour, one or two shade tones). REDRAW image 1 with the SAME woman, same face, same expression, same saree, braid, bindi, sindoor, bangles, same door, same yellowed bell switch, same light and style; change ONLY the camera framing: the camera steps back a little and shifts to the RIGHT, so that (1) the whole doorway sits left of centre: the door's RIGHT wooden jamb (picture right) is at about 62 percent across the frame from the left, and the cream outer wall shows to its right; (2) the small square yellowed bell switch plate with its round button sits on the wall right beside that jamb, at about 68 to 74 percent across the frame from the left (never further right), at her shoulder height; (3) she stands in the doorway with her face at about 38 percent across, and her figure from the top of her head down to the bottom frame edge (cut at the hips) is about 60 percent of the frame height: the top of her head at about 40 percent down from the top of the frame, the doorway's top frame and the porch wall above it visible, the hanging porch lamp of image 2 above the door. Her head turned a little toward picture right, eyes on the switch, face still, a little lost: brows slightly lifted and soft, eyes open and dry, mouth closed and soft, no smile. Both arms down relaxed at her sides. Morning sun on the porch and on her face from picture left. Eyes dry, no tears, no wet streaks or shine on the cheeks. Age about 48: round soft face, smooth forehead, only fine lines, realistic eye size. Nothing important (no face, no hand, no key prop) in the bottom 20 percent of the frame or in the right 13 percent. No text, no marks, no sweat drops."
+  },
+  {
+   "id": "S3-02a",
+   "out": "projects/reel14-darwaza/board/frames/S3-02a.png",
+   "refs": [
+    "projects/reel14-darwaza/art/s3/S3-01a-crop112.png",
+    "projects/reel14-darwaza/board/frames/S0-beta25-travel.png",
+    "projects/reel14-darwaza/board/frames/S0-mummy48.png"
+   ],
+   "note": "02a: cut in 1.12 on 01a, redrawn sharp: her right arm wide open; him turned three-quarter away to the cab, mouth hidden, trolley handle and phone",
+   "prompt": "Portrait 9:16 vertical frame, flat cel anime style matching the character sheets (clean ink outlines, flat colour, one or two shade tones). EDIT image 1 (a crop of our shot) and redraw it SHARP at this size: keep the same camera, the same doorway, the door at the right, the porch, the potted plant, the path, the gate, the lane, the white cab at the gate with its rear door open, the morning light and leaf shadows, and the mother at the left edge seen from behind (same braid, maroon blouse, dusty-rose saree, gold bangle). Change ONLY two things. (1) The mother: her RIGHT arm now stretched WIDE open toward the doorway at chest height, elbow almost straight, palm open and forward, fingers spread a little, ready for a hug (one hand, five fingers, the gold bangle on the wrist); her face still NOT visible. (2) The young man (exactly the young man of image 2: messy spiky black hair, faded blue denim jacket with mustard-yellow rolled cuffs, navy t-shirt, dark jeans, white sneakers, black backpack on his right shoulder): he is now on the path just past the step, already turned three-quarter AWAY from us toward the cab at the gate: we see his back, his shoulder and the side of his head with his ear and the edge of his cheek; his face and mouth hidden by the turn. His LEFT hand holds the extended pull handle of the grey trolley suitcase, the suitcase tilted on its wheels behind him; his RIGHT hand holds his phone. Same size as in image 1. The step is empty. State ledger: door open; trolley on the path, his hand on the handle; cab at the gate, rear door open; morning. Nothing important (no face, no hand, no key prop) in the bottom 20 percent of the frame or in the right 13 percent. No text, no marks, no sweat drops."
+  },
+  {
+   "id": "S3-02c",
+   "out": "projects/reel14-darwaza/board/frames/S3-02c.png",
+   "resume": "01a2416f-a9a5-7560-acbb-b7aca6895b21",
+   "edit_last": 1,
+   "note": "02c: 02b with only the hand changed: fingertips barely touching her slipper toe",
+   "prompt": "EDIT the last image. Keep everything identical, pixel for pixel: the floor tiles, the threshold, the door, the doormat, the garden outside, the light and shadows, her saree hem, her feet and her maroon slippers, his denim sleeve and mustard cuff at the top right. Change ONLY his hand and forearm: the hand has come further DOWN so the fingertips of his index, middle and ring fingers just barely TOUCH the top of the toe of her nearer maroon slipper (a light touch, no gap), palm down, fingers together and gently bent, thumb relaxed; the forearm still coming from the top right corner, same sleeve, same cuff. One hand, five fingers. No other change, no text."
+  },
+  {
+   "id": "S3-04a",
+   "out": "projects/reel14-darwaza/board/frames/S3-04a.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S3-04-plate.png",
+    "projects/reel14-darwaza/board/frames/S0-lane-cab.png",
+    "projects/reel14-darwaza/board/frames/S0-beta25-travel.png",
+    "projects/reel14-darwaza/board/frames/S3-01a.png"
+   ],
+   "note": "04a: 04-plate + the cab side close at the gate, him leaning out of the rear window, open-mouth grin, hand up",
+   "prompt": "Portrait 9:16 vertical frame, flat cel anime style matching the character sheets (clean ink outlines, flat colour, one or two shade tones). EDIT image 1: keep the SAME camera and every line of image 1 where it is still visible (our cream gate pillar and open black iron gate at the left edge, the opposite compound wall, the trees, the leaning electric pole, the sky, the light and leaf shadows). ADD the white hatchback cab of image 2, stopped in the lane right in front of our gate, side-on, its LEFT side toward the camera, close: the rear left door and its window fill the middle of the frame, the car body runs off both the left and right edges, its roof line at about 40 percent down the frame, the bottom of the door at about 80 percent down. The rear window glass is rolled fully DOWN. Leaning out of that rear window toward the camera (toward the house): the young man of image 3, exactly his look (also image 4): messy spiky black hair, his RIGHT eye gold-yellow and his LEFT eye brown (gold eye on picture LEFT), faded blue denim jacket with mustard-yellow cuffs, navy t-shirt with a mustard-yellow collar rim. His head, shoulders and his raised RIGHT hand are out of the window: head and shoulders plus the raised hand about 55 percent of the frame height, his face in the upper middle of the frame (about 30 to 45 percent down), turned to the camera. Expression: a big playful laughing grin, mouth OPEN wide on a laugh (teeth showing), cheeks lifted, eyes OPEN and bright (not closed crescents), brows relaxed and lifted; his raised right hand open in a wave beside his head (one hand, five fingers), his left forearm resting on the window sill. Morning sun on him. State ledger: trolley in the cab (not seen); cab at our gate, rear window down, engine running. Nothing important (no face, no hand, no key prop) in the bottom 20 percent of the frame or in the right 13 percent. No text, no marks, no sweat drops."
+  }
+ ]
+}

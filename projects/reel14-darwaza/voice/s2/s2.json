@@ -1,0 +1,87 @@
+{
+ "mummy": {
+  "file": "02-mummy-ghanti-tod.wav",
+  "src": "voice/dialogue-full.wav",
+  "src_from": 10.617,
+  "src_to": 13.537,
+  "handle_pre": 0.08,
+  "length": 2.92,
+  "speech": 2.66
+ },
+ "giggle": {
+  "file": "02-chhota-giggle.wav",
+  "src": "voice/dialogue-full.wav",
+  "src_from": 13.727,
+  "src_to": 15.487,
+  "handle_pre": 0.08,
+  "length": 1.76,
+  "speech": 1.5
+ },
+ "laugh_s05c": {
+  "file": "mummy-chuckle-s05c.wav",
+  "src": "voice/takes/s05-c.mp3",
+  "src_from": 6.4,
+  "src_to": 7.14,
+  "handle_pre": 0.05,
+  "length": 0.74,
+  "speech": 0.65,
+  "gain_db": 4.3
+ },
+ "laugh_s10b": {
+  "file": "mummy-chuckle-s10b.wav",
+  "src": "voice/takes/s10-b.mp3",
+  "src_from": 11.4,
+  "src_to": 12.4,
+  "handle_pre": 0.05,
+  "length": 1.0,
+  "speech": 0.9,
+  "gain_db": 5.4
+ },
+ "measure": {
+  "speech_s": 2.66,
+  "syllables": 10,
+  "syl_per_s": 3.76,
+  "f0_p10_p50_p90": [
+   186,
+   236,
+   355
+  ],
+  "f0_ghanti": 212,
+  "f0_kya": 192,
+  "f0_hatao": 304,
+  "kya_ungli_gap_s": [
+   1.6,
+   1.9
+  ],
+  "peak_to_rms_db": 14.2
+ },
+ "layout": {
+  "times": {
+   "line": 2.0,
+   "stop": 4.8,
+   "giggle": 4.95,
+   "laugh": 5.25,
+   "fade_from": 5.6,
+   "end": 7.4
+  },
+  "bell_dings": [
+   0.0,
+   1.24,
+   2.48,
+   3.72
+  ],
+  "bell_dongs": [
+   0.5,
+   1.74,
+   2.98,
+   4.22
+  ],
+  "line_words": {
+   "Ghanti": 2.0,
+   "Ungli": 3.9,
+   "end": 4.66
+  },
+  "length": 8.0,
+  "note": "voices + bell + switch click only; no beds"
+ }
+}

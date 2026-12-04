@@ -1,0 +1,17 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S2-00a-up-raw2",
+   "out": "projects/reel14-darwaza/art/s2-match/S2-00a-up-raw2.png",
+   "prompt": "Portrait 9:16 vertical frame, flat cel anime style exactly matching image 1. EDIT image 1 IN PLACE: keep the room EXACTLY as image 1, pixel for pixel (door, picture, key hooks, switch, shoe rack, plant, floor, sunlight). ADD ONLY the young mother exactly as she is drawn in image 2 (same look as image 3: messy bun with black claw clutcher, sindoor, bindi, mangalsutra, gold bangles, blue nightie with small white flowers, cream dupatta with blue floral border, flat cream slippers), the same size as in image 2 (head to feet about 60 percent of the frame height, feet near the bottom of the frame), but in a different place and turn: she has JUST ENTERED from the RIGHT edge of the frame and stands in the CENTRE-RIGHT foreground (her body from about the middle of the frame to about 80 percent across, in front of the shoe rack), hurrying toward the door handle at picture left. THREE-QUARTER FROM BEHIND: we see most of her back, the back of her right shoulder and her bun, her body angled diagonally toward the door handle, her face turned to the door so only her left cheek and the corner of her mouth with a half laugh show, eyes open, NOT looking at the camera. Mid-stride, she wipes her hands on the end of her dupatta in front of her. Five fingers on each hand, each hand joined to her body. No text.",
+   "refs": [
+    "projects/reel14-darwaza/art/s2-match/S2-00-plate-up.png",
+    "projects/reel14-darwaza/art/s2-match/S2-00a-up-raw.png",
+    "projects/reel14-darwaza/board/frames/S0-mummy30.png"
+   ]
+  }
+ ]
+}

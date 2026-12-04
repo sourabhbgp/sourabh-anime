@@ -1,0 +1,30 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "F34-c",
+   "prompt": "Edit image 1 (the approved empty hall plate). Keep EVERYTHING pixel-identical: same camera, framing, window, curtains, garlanded photo, chair with the phone on its seat, stool with glass, pills and the boy's photo, the runner and its curled corner, tiles, light. Image 2 and image 3 are two approved frames of the same shot, the old woman falling (image 2 = earlier key, image 3 = later key). Image 4 is her character sheet: same woman, same face, white hair bun, dusty rose saree with maroon border, maroon blouse, grey-blue rubber slippers. Draw her into image 1 in the pose EXACTLY HALFWAY between image 2 and image 3: every body part halfway between its place in image 2 and its place in image 3 (head, shoulders, hips, knees, both arms and hands, both feet), same size and real adult proportions as in images 2 and 3 (head the same size), same light, same style. Halfway pose: on her knees, palms on the tile, elbows bending and giving way, shoulders sinking, head dropping halfway toward the tile, hair trailing back; her LEFT foot bare, the empty grey-blue slipper on the curled runner corner exactly where it is in images 2 and 3; her right foot in its slipper. Face: eyes squeezed shut, mouth open in pain. Nothing airborne: her feet and knees stay on or touching the floor, she does not float. Five fingers on each visible hand. No motion lines, no smears. Eyes dry where open: no tears, no wet shine, no red rims, no red under the eyes, no blush. No sweat drops, no anime marks, no sparkles. Output 9:16 portrait 941 x 1672, the same size and framing as image 1. No text.",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S1-H4-plate.png",
+    "projects/reel14-darwaza/board/frames/S1-H4F3.png",
+    "projects/reel14-darwaza/board/frames/S1-H4F4.png",
+    "projects/reel14-darwaza/board/frames/S0-mummy68.png"
+   ],
+   "out": "projects/reel14-darwaza/art/hook-v8/raw/F34-c.png"
+  },
+  {
+   "id": "F34-d",
+   "prompt": "Edit image 1 (the approved empty hall plate). Keep EVERYTHING pixel-identical: same camera, framing, window, curtains, garlanded photo, chair with the phone on its seat, stool with glass, pills and the boy's photo, the runner and its curled corner, tiles, light. Image 2 and image 3 are two approved frames of the same shot, the old woman falling (image 2 = earlier key, image 3 = later key). Image 4 is her character sheet: same woman, same face, white hair bun, dusty rose saree with maroon border, maroon blouse, grey-blue rubber slippers. Draw her into image 1 in the pose EXACTLY HALFWAY between image 2 and image 3: every body part halfway between its place in image 2 and its place in image 3 (head, shoulders, hips, knees, both arms and hands, both feet), same size and real adult proportions as in images 2 and 3 (head the same size), same light, same style. Halfway pose: on her knees, palms on the tile, elbows bending and giving way, shoulders sinking, head dropping halfway toward the tile, hair trailing back; her LEFT foot bare, the empty grey-blue slipper on the curled runner corner exactly where it is in images 2 and 3; her right foot in its slipper. Face: eyes squeezed shut, mouth open in pain. Nothing airborne: her feet and knees stay on or touching the floor, she does not float. Five fingers on each visible hand. No motion lines, no smears. Eyes dry where open: no tears, no wet shine, no red rims, no red under the eyes, no blush. No sweat drops, no anime marks, no sparkles. Output 9:16 portrait 941 x 1672, the same size and framing as image 1. No text.",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S1-H4-plate.png",
+    "projects/reel14-darwaza/board/frames/S1-H4F3.png",
+    "projects/reel14-darwaza/board/frames/S1-H4F4.png",
+    "projects/reel14-darwaza/board/frames/S0-mummy68.png"
+   ],
+   "out": "projects/reel14-darwaza/art/hook-v8/raw/F34-d.png"
+  }
+ ]
+}

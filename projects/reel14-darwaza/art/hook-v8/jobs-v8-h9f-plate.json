@@ -1,0 +1,28 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "H9f-plate-a",
+   "prompt": "Portrait 9:16 vertical frame, 941 x 1672, one final colour anime frame in the same style as image 1 (clean ink outlines, flat cel colour, soft painted shading). Image 1 is the approved floor close-up in this hall (copy its camera height, tile, wall colour, light and style). Image 2 is the approved hall set (the same hall: beige walls with damp patches, framed flower picture and key hook on the back wall, the brown four-panel wooden front door, grey-beige square floor tiles). Image 3 shows the same front door shut at dusk with a thin warm orange line of light under it. SHOT: an EMPTY floor-level view of the hall, NO person, no runner in the foreground. Camera lying on the tile about 10 cm above the floor, level, looking along the floor, a little WIDER than image 1 (the same hall and tile, the camera pulled back about a metre and a half). At the LEFT EDGE of the frame, the brown wooden front door, SHUT in its frame, cut by the frame edge (its right half and its handle visible), its bottom edge resting near the floor line at about 52 percent of the frame height from the top, with a THIN WARM ORANGE LINE OF LIGHT glowing under the door on the tile (porch lamp light leaking in) and a faint warm glow on the tile just in front of it. Beyond, the back wall with the flower picture and the key hook small and soft, the skirting line. The lower half of the frame is empty polished tile receding to the door, the tile joints converging, a soft sheen. Light: the same dim dusk interior light as image 1, a touch darker and cooler so the warm line under the door is the brightest thing on the floor. The background slightly soft (long-lens look), the foreground tile sharp. No people, no text, no sparkles.",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S1-H5.png",
+    "projects/reel14-darwaza/board/frames/S0-hall-old.png",
+    "projects/reel14-darwaza/board/frames/S1-H9-plate.png"
+   ],
+   "out": "projects/reel14-darwaza/art/hook-v8/raw/H9f-plate-a.png"
+  },
+  {
+   "id": "H9f-plate-b",
+   "prompt": "Portrait 9:16 vertical frame, 941 x 1672, one final colour anime frame in the same style as image 1 (clean ink outlines, flat cel colour, soft painted shading). Image 1 is the approved floor close-up in this hall (copy its camera height, tile, wall colour, light and style). Image 2 is the approved hall set (the same hall: beige walls with damp patches, framed flower picture and key hook on the back wall, the brown four-panel wooden front door, grey-beige square floor tiles). Image 3 shows the same front door shut at dusk with a thin warm orange line of light under it. SHOT: an EMPTY floor-level view of the hall, NO person, no runner in the foreground. Camera lying on the tile about 10 cm above the floor, level, looking along the floor, a little WIDER than image 1 (the same hall and tile, the camera pulled back about a metre and a half). At the LEFT EDGE of the frame, the brown wooden front door, SHUT in its frame, cut by the frame edge (its right half and its handle visible), its bottom edge resting near the floor line at about 52 percent of the frame height from the top, with a THIN WARM ORANGE LINE OF LIGHT glowing under the door on the tile (porch lamp light leaking in) and a faint warm glow on the tile just in front of it. Beyond, the back wall with the flower picture and the key hook small and soft, the skirting line. The lower half of the frame is empty polished tile receding to the door, the tile joints converging, a soft sheen. Light: the same dim dusk interior light as image 1, a touch darker and cooler so the warm line under the door is the brightest thing on the floor. The background slightly soft (long-lens look), the foreground tile sharp. No people, no text, no sparkles.",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S1-H5.png",
+    "projects/reel14-darwaza/board/frames/S0-hall-old.png",
+    "projects/reel14-darwaza/board/frames/S1-H9-plate.png"
+   ],
+   "out": "projects/reel14-darwaza/art/hook-v8/raw/H9f-plate-b.png"
+  }
+ ]
+}

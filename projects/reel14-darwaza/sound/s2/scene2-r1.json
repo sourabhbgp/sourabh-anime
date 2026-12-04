@@ -1,0 +1,60 @@
+{
+ "version": "scene 2 r1 (BUILD-S2-BRIEF.md)",
+ "length_s": 7.4,
+ "fps": 30,
+ "frames": 222,
+ "master_db": 7.4,
+ "lufs": -14.1,
+ "true_peak_dbfs": -1.9,
+ "frames_map": {
+  "S2-01c": 0,
+  "S2-01d": 24,
+  "S2-02a": 54,
+  "S2-02b": 117,
+  "S2-03a": 135,
+  "S2-03b": 144,
+  "S2-03-plate": 152,
+  "S2-04": 162
+ },
+ "sounds": {
+  "steps": [
+   0.1,
+   0.38,
+   0.66,
+   0.94,
+   1.22
+  ],
+  "latch": 1.8,
+  "line": 2.0,
+  "stop": 4.8,
+  "giggle": 4.95,
+  "laugh": 5.25,
+  "fade_from": 5.6,
+  "quiet": 6.4
+ },
+ "bell": {
+  "period_s": 1.24,
+  "dings": [
+   0.0,
+   1.24,
+   2.48,
+   3.72
+  ],
+  "dongs": [
+   0.5,
+   1.74,
+   2.98,
+   4.22
+  ],
+  "dead": 4.8
+ },
+ "files": {
+  "mix": "scene2-r1.wav",
+  "stems": {
+   "bell": "stems/r1/bell.wav",
+   "beds": "stems/r1/beds.wav",
+   "fx": "stems/r1/fx.wav",
+   "voice": "stems/r1/voice.wav"
+  }
+ }
+}

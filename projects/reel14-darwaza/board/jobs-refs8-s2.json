@@ -1,0 +1,37 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "jobs": [
+  {
+   "id": "S0-hall-young",
+   "out": "projects/reel14-darwaza/board/frames/S0-hall-young.png",
+   "aspect": "16:9",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S0-hall-old.png",
+    "projects/chhota-sourabh/character/frames/PL-door.png"
+   ],
+   "note": "State edit of S0-hall-old: years earlier, bright afternoon, fresh, tidy, sofa, no old-era props, door shut",
+   "prompt": "EDIT image 1. Keep EXACTLY the same frame, pixel-close: same camera, height, angle, lens and framing; the front door and its frame on the left wall, the shoe rack bottom left, the back wall with the flower picture, the key hooks and the switch plate, the corridor opening, the window with its curtains on the right wall, the ceiling lines and the floor tile grid all stay in the same places and sizes. Do not re-angle, crop, move or redraw the layout. Change only the STATE: the same home about 20 years EARLIER, a happy young family lives here. (1) Light: bright warm afternoon; sunlight comes in through the right-wall window and lays a clear warm sun patch with the window-grille shadow on the floor; the room is light, warm and alive. The window shows a bright blue afternoon sky and green leaves. (2) Fresh paint: walls a clean warm cream, no stains, no cracks, no peeling, no damp patch, clean skirting; floor tiles clean with a soft natural sheen (not mirror-shiny), no dust. Colours as warm as image 2 (the same house in that era). (3) REMOVE completely: the plastic chair, the wooden stool and everything on it (phone, glass, pill strips, the framed school photo), the garlanded photo on the right wall (that wall is plain there now), and the steel trunk against the back wall (plain wall and clean skirting there). (4) The runner lies FLAT and neat, a clean warm-coloured runner, no curled corner, same place on the floor. (5) Where the chair was, against the right wall under the window: a modest family sofa in a warm mustard colour with two cushions, an ordinary middle-class sofa, slightly used. (6) The flower picture on the back wall is fresh and bright; the key hooks hold two or three sets of keys. (7) Shoe rack bottom left, neat: a man's black office shoes, a woman's sandals and slippers, and one clearly EMPTY small gap on the top shelf (the child's school shoes are not there, he is out); the potted plant on it is green and healthy. (8) The front door is SHUT, the same door, same panels, same handle and frame, wood looking fresher and warmer. Same anime background style as image 1 (clean painted cel style, matching our characters). No people, no text, no labels, no numbers, no calendar, no clock face numbers."
+  },
+  {
+   "id": "S0-porch-young",
+   "out": "projects/reel14-darwaza/board/frames/S0-porch-young.png",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S0-porch-old.png"
+   ],
+   "note": "State edit of S0-porch-old: bright afternoon, fresh paint, lamp off, gate ajar, plants alive, new white bell switch",
+   "prompt": "EDIT image 1. Keep EXACTLY the same frame, pixel-close: same camera, height, angle and framing; the house, the porch canopy, the front door, the steps, the gate and gate pillars, the boundary wall, the window, the tree and the road all stay in the same places and sizes. Do not re-angle, crop, move or redraw the layout. Change only the STATE: the same house about 20 years EARLIER, a happy young family lives here. (1) Light: bright warm afternoon, clear blue sky with a few soft clouds, warm sunlight on the walls and road, crisp soft shadows of the tree leaves; no dusk, no street lamp glow. (2) Fresh paint: walls clean warm cream, no cracks, no stains, no moss; the door wood fresh and warm brown; the gate cleanly painted black, no rust; the step clean. (3) The porch lamp is OFF (unlit glass, no glow). (4) The gate stands ajar, as in image 1. (5) Plants alive and green: the potted plants on the pillars healthy with green leaves and a few flowers, the hedge green and fresh, the tree full and green. (6) The doorbell switch is in the SAME place and the same size as the old switch on the door's right jamb in image 1, but newer: a clean white square plate with a round button. Everything else on the walls and pillars stays where it is, just fresher. (7) Road clean, no dry leaves. Same anime background style as image 1 (clean painted cel style). No people, no text, no labels, no numbers, no house number."
+  },
+  {
+   "id": "S0-schoolshoes",
+   "out": "projects/reel14-darwaza/board/frames/S0-schoolshoes.png",
+   "aspect": "9:16",
+   "refs": [
+    "projects/chhota-sourabh/character/frames/PL-door.png",
+    "projects/reel14-darwaza/board/frames/S0-beta7.png"
+   ],
+   "note": "NEW prop insert: tiny black school shoes kicked off on the inside doorstep tile, bright afternoon",
+   "prompt": "A close insert shot, 9:16, low camera near the floor, in the same house and the same anime background style as image 1 (clean painted cel style, warm colours). Location: just inside the open front door of image 1, on the inside doorstep: the same light beige floor tiles, the wooden door threshold and the bottom of the open wooden door and its frame at the top of the frame, a little of the bright porch outside beyond the threshold. Bright warm afternoon sunlight falls through the open door across the tiles. Subject: a pair of tiny black school shoes for a 7 year old (the same small black school shoes the boy wears in image 2), just kicked off: one shoe upright pointing a bit sideways, the other lying on its side a little apart, laces loose; a pair of small white school socks stuffed into the upright shoe, one sock end hanging out. The shoes are small (each about the length of an adult hand), slightly scuffed at the toes, clean, lit warm with a soft shadow. Nothing else on the floor. No people, no feet, no hands, no text, no labels, no logos."
+  }
+ ]
+}

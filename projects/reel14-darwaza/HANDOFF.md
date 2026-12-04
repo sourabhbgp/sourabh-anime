@@ -93,3 +93,32 @@ off), panes closed when done.
   told yet).
 - Next session: first ask for his other hook idea, then decide the hook in a 3 to 4 s rough (re-cut the existing
   approved drawings, no new art) before any more drawing; time-box it (30 to 60 min).
+
+## 2026-12-04 late: hook DONE, scene 2 started
+- Hook = `video/hook/hook-short-r1.mp4` (3.8 s, `build_short.py`, `sound/hook/mix_hook_short.py`). Sourabh: "Hook is
+  better now... we don't have to over engineer. Hook is done." Boys outside, phone insert, H9 all cut from the hook
+  (the prank is shown in scene 6). The hook ends on a hard cut to black with the bell dead; scene 2 opens on the same bell.
+- Scene 2 refs agent `refs2` (REFS-S2-BRIEF.md): S0-mummy30, S0-beta7 (+S2), S0-hall-young, S0-porch-young,
+  S0-door-inside-young, S0-schoolshoes into Studio for his approval. Lean: no review rounds.
+
+## Session end 2026-12-04 ~22:00 (context full): where it stands
+- **APPROVED by Sourabh:** hook + scene 2 = `video/s2/hook-plus-s2-r3.mp4` (15.7 s; hook 6.7 s: rise, two steps,
+  fall by 1.6 s, thud, H9f floor face with the reaching hand, bloom from the light under the door; scene 2: empty
+  young hall at her height (`S2-00-plate-up`), she walks diagonally to the door (`S2-00a-up`, `S2-00b-up`), Beta at
+  the switch, "Ghanti tod doge kya! Ungli hatao!", finger lifts, he jumps into her arms (`S2-02c`, `S2-02d`), shoes).
+  Builds: `video/hook/build_short_r3*.py` / `video/s2/build_s2_r3*.py` (see `video/s2/NOTES.md` r3).
+- **Scene 3** frames all approved (S3-01a..05b, cab close `S3-04f/g`, cab wide `S3-04c/d` + `S3-04e-plate`).
+  Latest joined cut `video/s3/hook-s2-s3-r2.mp4` (31.8 s; scene 3 r3 builds `video/s3/*_r3.py`, NOTES r3).
+  Sourabh has not yet given notes on scene 3 r3 itself (cab two shots, empty-step beat +0.5 s).
+- **OPEN: the scene 2 > scene 3 transition (about 18 years).** Rejected: (1) shoes > sneaker dissolve (S3-00),
+  (2) the light time-lapse on the hall ("looks like a day passed, not years"). His direction: one frame that is made
+  OLDER step by step. My proposal for next session: the raised hall frame (`S2-00-plate-up` > `S2-00-plate-up-48`)
+  aged in 3 to 4 steps (about 0.6 s each, soft dissolves, no day/night light cycling), where OBJECTS carry the years:
+  a framed photo on the wall of Beta changing (7 > 12 > 17 > 25 at his graduation), the shoes on his shelf growing,
+  the plant growing, the paint dulling, the switch yellowing. Needs 2 to 3 in-place edits between the two plates.
+  Describe it to him in plain words first and get his yes; then draw; show frames; then build.
+- Then scene 4 (Far away: plane over the lane, snowy airport, his call). Refs per `director/CAST-PLACES.md`.
+- **How he wants it run (today):** lean, no judges/QA rounds; show every new frame and get his yes BEFORE any build;
+  every script SEE line gets a frame (check table, e.g. `board/S2-SCRIPT-CHECK.md`); the cinematic skill's new
+  section "Composition and frame space (9:16)" (figure 50-70 % height, floor/ceiling <= 25 %, walk to a goal on a
+  diagonal, eyes/body to the goal, true scale between people and objects, whole objects when they move out).

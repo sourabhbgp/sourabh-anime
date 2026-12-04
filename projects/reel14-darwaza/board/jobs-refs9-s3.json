@@ -1,0 +1,59 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "jobs": [
+  {
+   "id": "S0-mummy48",
+   "out": "projects/reel14-darwaza/board/frames/S0-mummy48.png",
+   "aspect": "16:9",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S0-mother.png",
+    "projects/reel14-darwaza/board/frames/S0-mummy30.png",
+    "projects/reel14-darwaza/board/frames/S0-mummy68.png"
+   ],
+   "note": "Age edit of Thoda Waqt S0-mother to 48: grey strands at the temples, same face, fresh home cotton saree; calm warm faces",
+   "prompt": "EDIT image 1 (a character sheet of an Indian mother). Keep the SAME woman, the SAME sheet layout, poses, drawing style (clean ink outline, flat cel colour, one or two shade tones), proportions and plain grey background. She is the same woman as image 2 (her at about 30) and image 3 (her at about 68): same round soft face, rounded nose tip, thick dark brows, brown eyes, same skin tone. Image 2 and image 3 are identity references only; do not copy their clothes, hair or ages. Change only: (1) AGE about 48: round soft face, a little fuller at the jaw, smooth forehead, realistic eye size, only fine lines at the outer eye corners and one soft smile line, no deep wrinkles, no age spots, no sagging. (2) HAIR: the same dark hair and the same long braid as image 1, neat and tidy, combed (not messy), with a few clear grey strands at both temples and one thin grey streak near the parting. Red sindoor in the parting and a small red bindi as in image 1. (3) SAREE: a plain everyday home cotton saree, fresh and neatly worn (not faded, not crumpled): the same dusty rose pink with the maroon border and maroon half-sleeve blouse as image 1, a thin gold bangle on each wrist, barefoot. (4) FACES: calm and warm, a mother on an ordinary morning; on the three full figures a soft relaxed face, brows level and relaxed, mouth closed. The big face close-up on the right: a small warm hopeful smile, both mouth corners up a little, lower lids lifted with a soft eye crinkle, eyes looking up and off to the side, brows relaxed; eyes dry, no tears, no wet shine on the cheeks, no blush. Keep the wooden post and the wooden seat as in image 1. No text, no labels."
+  },
+  {
+   "id": "S0-beta25-travel",
+   "out": "projects/reel14-darwaza/board/frames/S0-beta25-travel.png",
+   "aspect": "16:9",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S0-lead-jacket.png",
+    "projects/thoda-waqt-hi/board/frames/S0-lead.png"
+   ],
+   "note": "Costume edit of the approved lead in the jacket (S0-lead-jacket): dark jeans, sneakers, backpack strap, trolley bag; face and hair untouched",
+   "prompt": "EDIT image 1 (character sheet of our lead). COSTUME EDIT ONLY. Keep EXACTLY the same young man, the same three poses, the same sheet layout, camera, proportions and plain grey background, the same drawing style (clean ink outline, flat cel colour). Do NOT change his face, his eyes, his skin tone or his spiky black hair at all: they stay exactly as image 1 and image 2. His RIGHT eye (picture left when he faces us) is gold/yellow, his left eye (picture right) is brown, exactly as image 2's close-up. Keep the same washed blue denim jacket with the yellow pocket trims and rolled yellow cuffs and the same navy t-shirt with the yellow collar. Change only, for a travel day: (1) the black shorts become full-length dark blue jeans, slim straight fit, to the ankle; (2) the flip-flops become clean white sneakers with dark laces; (3) a dark grey backpack worn on his back, its strap over his right shoulder (picture left) clearly visible from the front, one hand holding the strap on the standing front view; (4) beside the front standing pose, on the floor at his left side (picture right), a medium dark grey hard-shell trolley bag (about up to his hip with the handle down, the telescopic handle pulled up to his waist), four small wheels, plain, no logo, no tags with text. In the seated pose he sits on the same bench, the backpack on the bench beside him. Ordinary proportions, average build, adult man about 25. No text, no labels, no logos."
+  },
+  {
+   "id": "S0-door-inside-day",
+   "out": "projects/reel14-darwaza/board/frames/S0-door-inside-day.png",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S0-door-inside-young.png"
+   ],
+   "note": "State edit of S0-door-inside-young (same camera): morning, 18 years on, door open, white cab waiting in the lane, doorstep clear",
+   "prompt": "EDIT image 1. Keep EXACTLY the same frame, pixel-close: same camera, height, angle, lens and framing; the arch, the open front door and its frame, the shoe rack and plant on the left, the flower picture, the key hooks, the switch plate, the corridor on the right, the ceiling and the floor tile grid all stay in the same places and sizes. Do not re-angle, crop, move or redraw the layout. Change only the STATE: the same home about 18 years later, on an ordinary MORNING. (1) Light: soft clear morning light, a little cooler and paler than image 1 (not golden afternoon, not dusk); a soft pale sun patch through the open door on the floor; outside is bright morning daylight. (2) Paint a little older: walls the same cream but slightly duller, one or two faint marks near the skirting, nothing peeling or shabby; the door wood a little darker and less shiny; floor tiles clean with a softer sheen. (3) The front door stays OPEN as in image 1. (4) Outside, seen through the open doorway past the porch and the gate: a plain white hatchback taxi cab waiting in the lane, its side visible, no logo, no sticker, no number plate text, no writing anywhere. (5) The doorstep and the floor by the door are completely clear: no bags, no shoes, nothing on the threshold except the doormat. (6) Shoe rack: the same rack and plant, a few grown-up shoes and sandals on it, no child's shoes. Same anime background style as image 1 (clean painted cel style). No people, no text, no labels, no numbers."
+  },
+  {
+   "id": "S0-porch-day",
+   "out": "projects/reel14-darwaza/board/frames/S0-porch-day.png",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S0-porch-young.png"
+   ],
+   "note": "State edit of S0-porch-young (same camera): morning, 18 years on, bell switch a little yellowed, door open, gate open, cab's back in the lane",
+   "prompt": "EDIT image 1. Keep EXACTLY the same frame, pixel-close: same camera, height, angle and framing; the house, the porch canopy and lamp, the front door and its frame, the steps, the gate pillars, the boundary wall, the big window, the trees and the road all stay in the same places and sizes. Do not re-angle, crop, move or redraw the layout. Change only the STATE: the same house about 18 years later, on an ordinary MORNING. (1) Light: soft clear morning light, slightly paler and cooler than image 1, long soft morning shadows, a light blue sky; porch lamp OFF. (2) Paint a little older, not shabby: the cream walls slightly duller with a few faint weather streaks under the canopy edge, the gate's black paint a little dull, the door wood a little darker. (3) The front door is OPEN, swung inward into the house, showing a slice of the softly lit hall inside. (4) The doorbell switch stays in EXACTLY the same place and size on the wall right of the door as in image 1, but its white plate is now a little yellowed with age and slightly grimy round the round button. (5) The gate is wide OPEN, swung inward toward the steps. (6) Plants still alive and green in the pots on the pillars, the hedge and the trees, a few flowers. (7) In the lane: the back part of a plain white hatchback taxi cab parked on the road at the bottom right edge of the frame, just past the gate, its boot and rear lights visible, the rest cut off by the frame edge; no logo, no sticker, no number plate text. Same anime background style as image 1 (clean painted cel style). No people, no text, no labels, no numbers, no house number."
+  },
+  {
+   "id": "S0-lane-cab",
+   "out": "projects/reel14-darwaza/board/frames/S0-lane-cab.png",
+   "aspect": "16:9",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S0-street.png",
+    "projects/reel14-darwaza/board/frames/S0-porch-young.png"
+   ],
+   "note": "State edit of Thoda Waqt S0-street: morning, dry, a white cab parked at our gate with its rear door open",
+   "prompt": "EDIT image 1 (a Bengaluru lane of linked houses). Keep EXACTLY the same frame, pixel-close: same camera, angle and framing, the same houses, gates, walls, trees, electric pole and wires, the curve of the road and the far buildings, all in the same places and sizes. Do not re-angle, crop, move or redraw the layout. Our house is the cream house left of centre with the porch lamp, the black iron gate between pillars, potted plants on the pillars and the big window (image 2 shows the same house from closer, as a style and colour guide). Change only the STATE: (1) an ordinary clear MORNING instead of a rainy night: soft morning sunlight, light blue sky with a few soft clouds, the road DRY (no puddles, no reflections, no rain), street lamps and the porch lamp OFF, windows not glowing; the same anime background style (clean painted cel style) with fresh morning colours. (2) A plain white hatchback taxi cab parked on the road right in front of our black gate, pointing down the lane away from the camera, its rear passenger door on our side standing OPEN; no driver visible, no logo, no sticker, no number plate text. (3) Our gate stands open. Everything else stays as it is. No people, no text, no labels, no numbers, no signboards with writing."
+  }
+ ]
+}

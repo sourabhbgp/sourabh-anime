@@ -1,0 +1,34 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S3-03b",
+   "out": "projects/reel14-darwaza/board/frames/S3-03b.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S3-05a.png"
+   ],
+   "note": "03b: front porch camera (edit of 05a): arms coming down, hurt swallowed into a teasing smile, mouth open calling after him",
+   "prompt": "Portrait 9:16 vertical frame, flat cel anime style. EDIT image 1. Keep EXACTLY the same camera and framing, every line of the porch, the wall, the vine, the hanging lamp, the door and doorway, the hall behind her, the yellowed bell switch plate on the wall (same place, same size), the potted pink flowers, the light; keep her the same woman, same size and position, same head size and place, same braid, saree, blouse, bindi, sindoor, bangles. Change ONLY her pose and face. Pose: her arms are COMING DOWN from a hug that did not happen: both forearms lowering in front of her, elbows bent, her hands at waist height, palms turning in, halfway to her sides (two hands, five fingers each). Head: turned a little toward picture LEFT and lifted, looking just past the camera's left side toward the lane where the cab is (not at the switch, not into the lens). Face: the hurt swallowed into a TEASING smile as she calls out after him: mouth OPEN on a word (relaxed open mouth, a hint of the upper teeth, both mouth corners up), cheeks lifted, eyes OPEN and bright with a playful glint (not closed crescents), the inner ends of her brows still a little lifted (the hurt under the tease), one brow very slightly arched. Fond and sing-song, never stern, never sad. Eyes dry, no tears, no wet streaks or shine on the cheeks. Age about 48: round soft face, smooth forehead, only fine lines, realistic eye size. Nothing important (no face, no hand, no key prop) in the bottom 20 percent of the frame or in the right 13 percent. No text, no marks, no sweat drops."
+  },
+  {
+   "id": "S3-05b",
+   "out": "projects/reel14-darwaza/board/frames/S3-05b.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S3-05a.png"
+   ],
+   "note": "05b: 05a with only her face changed: eyes soft, small smile at the switch",
+   "prompt": "Portrait 9:16 vertical frame, flat cel anime style. EDIT image 1. Keep EVERYTHING identical, pixel for pixel: the camera, the porch, the wall, the vine, the lamp, the door, the hall behind, the yellowed bell switch plate, the flowers, the light, her body, her arms down at her sides, her hands, her saree, braid, hair, head size, head position and head angle, her eyes still looking at the switch. Change ONLY her eyes, brows and mouth: a small soft fond smile at the switch: both mouth corners gently up with the lips CLOSED, the lower eyelids pushed up a little (a soft eye crinkle at the outer corners), eyes open and soft, warm, brows relaxed with the inner ends just slightly lifted (a little wistful). Small, tender, not a grin. Eyes dry, no tears, no wet streaks or shine on the cheeks. Age about 48: round soft face, smooth forehead, only fine lines, realistic eye size. No text."
+  },
+  {
+   "id": "S3-04b",
+   "out": "projects/reel14-darwaza/board/frames/S3-04b.png",
+   "resume": "01a24172-1fb8-7661-9d5a-bace5a772476",
+   "edit_last": 1,
+   "note": "04b: 04a with only the mouth changed (closed grin), lip flap",
+   "prompt": "EDIT the last image. Keep everything identical, pixel for pixel: the cab, the window, the gate, the trees, the pole, the sky, the light, his hair, his eyes (gold RIGHT eye on picture left, brown left eye), brows, cheeks, head size and position, his raised waving hand, his arm on the sill, his jacket. Change ONLY his mouth: CLOSED in a wide happy grin, lips together, both mouth corners pushed up, the same cheek lift. Nothing else changes. No text."
+  }
+ ]
+}
