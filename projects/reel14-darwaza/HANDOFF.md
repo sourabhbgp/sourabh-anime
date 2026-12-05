@@ -154,3 +154,27 @@ off), panes closed when done.
   his mustard cuffs/collar/beanie stripe). Agents: art6 (FIX-R6-ART-BRIEF.md), snd6 (FIX-R6-SOUND-BRIEF.md), then a
   builder on BUILD-R6-BRIEF.md > video/r6/hook-s4-r6.mp4. Known, not fixed: young Mummy (S2) does not read as the same
   woman (both blind judges); his call.
+
+## Session end 2026-12-05 ~02:15: where it stands (RESUME HERE)
+- **Latest cut: `video/r7/hook-s4-r7.mp4`** (63.7 s, hook + scene 2 + shoe time jump + scene 3 + scene 4; copy on his
+  Desktop `darwaza-r7.mp4`). Build `video/r7/build_r7.py`, check `video/r7/CHECK.md`, sound `sound/r7/mix_r7.py`
+  (+ `s2/s3/s4 mix_*_r7.py`, `score/build_score_v4.py`). QA r6 fixes all in; r7 itself NOT yet QA'd.
+- **FIRST THING next session: ask Sourabh for his r7 feedback** (he has notes; he said he will give them all after
+  "resume"). Wait for ALL notes before acting. Then ask his two open decisions if he has not answered:
+  1. Shorten the travel: S4 shot 1 (her watching the plane) 4 s > 2 s, 1b about 1.3 s, so "Mummy, pahunch gaya!"
+     comes sooner; keep her close-up hold. Both blind judges flagged 41-53 s (12 s with no words). I recommend yes.
+  2. Young Mummy (scene 2) restyled to the same braid + pink/red saree colours (face unchanged), so viewers know she is
+     the same woman at 30/48/68; three blind judges flagged it; ~8 approved frames. I recommend yes.
+- Then one round (his notes + the two answers), then QA: visual + audio + 2 blind judges (briefs `QA-R6-BRIEF.md`,
+  `SOUND-QA-R6-BRIEF.md`, `BLIND-R6-BRIEF-1/2.md`: copy to R8 with paths changed; check the visual QA prompt was
+  actually submitted: one herdr prompt stuck last time, send Enter). Blind gate 7.5 (r5b 7/7, r6 7/6.5).
+- Known small leftovers in r7 (accept unless he notices): S4-01a her head sits low; ~6 frames of hair softness in the S4
+  face dissolve after the hand move; S3-03a braid curves to her left (picture-left) from behind (should be her right),
+  short and hard to see.
+- Not done on purpose (his "keep it light" wins over QA): wetter tease eyes (03b), a sadder 05c peak.
+- Next after scene 4: scene 5 (work, the calls stop), plan + refs per `director/CAST-PLACES.md`, at the same slow
+  emotional pace, light faces, one camera rate, hard cuts on face-size changes.
+- Rules learned this session (also in memory): one slow push RATE per shot, dissolves only for time/place, never a
+  face-over-face dissolve or a dissolve between two poses (use in-betweens or a cut); close-ups for emotional beats
+  (face 40-50 % width); faces LIGHT (glassy, lightly filled eyes, no crying); the lead's mustard yellow visible in every
+  costume; he leaves to STUDY abroad (no graduation photo); background `herdr agent wait` on every agent.

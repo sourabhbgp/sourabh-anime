@@ -1,0 +1,64 @@
+{
+ "version": "scene 2 r7 (BUILD-R7-BRIEF.md)",
+ "length_s": 12.6,
+ "fps": 30,
+ "frames": 378,
+ "master_db": 7.4,
+ "lufs": -14.1,
+ "true_peak_dbfs": -1.9,
+ "frames_map": {
+  "S2-00-plate-up": 0,
+  "S2-00a-up": 15,
+  "S2-02a": 35,
+  "S2-02b": 123,
+  "S2-03a": 141,
+  "S2-03b": 150,
+  "S2-02c": 180,
+  "S2-02d": 198,
+  "S2-04b": 258,
+  "fade_to_b1": 348
+ },
+ "sounds": {
+  "steps": [
+   0.55,
+   0.75,
+   0.95,
+   1.1
+  ],
+  "latch": 1.382,
+  "open": 1.217,
+  "line": 2.2,
+  "stop": 5.0,
+  "giggle": 6.02,
+  "laugh": 6.75,
+  "fade_from": 8.65,
+  "quiet": 9.55,
+  "catch": 6.6
+ },
+ "bell": {
+  "period_s": 1.24,
+  "dings": [
+   0.0,
+   1.24,
+   2.48,
+   3.72
+  ],
+  "dongs": [
+   0.5,
+   1.74,
+   2.98,
+   4.22
+  ],
+  "dead": 5.0
+ },
+ "files": {
+  "mix": "scene2-r7.wav",
+  "stems": {
+   "bell": "stems/r7/bell.wav",
+   "beds": "stems/r7/beds.wav",
+   "fx": "stems/r7/fx.wav",
+   "voice": "stems/r7/voice.wav",
+   "swell": "stems/r7/swell.wav"
+  }
+ }
+}

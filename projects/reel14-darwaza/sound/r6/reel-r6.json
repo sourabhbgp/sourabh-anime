@@ -1,13 +1,13 @@
 {
  "version": "r6 reel mix (FIX-R6-SOUND-BRIEF.md)",
- "length_s": 63.316,
- "frames": 1899,
+ "length_s": 63.333,
+ "frames": 1900,
  "offsets": {
   "hook": 0.0,
   "s2": 6.733,
   "s3": 18.333,
-  "s4": 46.583,
-  "end": 63.316
+  "s4": 46.6,
+  "end": 63.333
  },
  "trims_db": {
   "s3": -5.4,
@@ -113,24 +113,24 @@
   {
    "line": "s4 A",
    "text": "Mummy! Pahunch gaya!",
-   "at": 52.783,
-   "end": 54.343,
+   "at": 52.8,
+   "end": 54.36,
    "voice_db": -11.2,
-   "music_under": 16.7,
+   "music_under": 16.8,
    "scene_under": 27.2,
-   "phone_band_snr": 13.6,
-   "music_100ms_max_step": 7.1
+   "phone_band_snr": 13.5,
+   "music_100ms_max_step": 5.1
   },
   {
    "line": "s4 B",
    "text": "Khaana bhi kha liya, daanto mat!",
-   "at": 56.443,
-   "end": 58.333,
+   "at": 56.46,
+   "end": 58.35,
    "voice_db": -13.2,
-   "music_under": 15.0,
+   "music_under": 14.9,
    "scene_under": 28.1,
-   "phone_band_snr": 13.8,
-   "music_100ms_max_step": 3.1
+   "phone_band_snr": 13.7,
+   "music_100ms_max_step": 4.3
   }
  ],
  "music_over_scene_300_4k": {
@@ -157,29 +157,29 @@
   },
   "S4 plane (1)": {
    "window": [
-    47.28,
-    50.58
+    47.3,
+    50.6
    ],
    "music_over_scene_db": 17.1
   },
   "S4 flight (1b)": {
    "window": [
-    50.58,
-    51.78
+    50.6,
+    51.8
    ],
-   "music_over_scene_db": 19.1
+   "music_over_scene_db": 19.0
   },
   "S4 her silent relief": {
    "window": [
-    55.24,
-    56.44
+    55.26,
+    56.46
    ],
    "music_over_scene_db": 17.1
   },
   "S4 relief hold": {
    "window": [
-    58.33,
-    62.32
+    58.35,
+    62.33
    ],
    "music_over_scene_db": 23.8
   }
@@ -499,7 +499,7 @@
   },
   {
    "sec": "47-48",
-   "music_db": -18.3,
+   "music_db": -18.2,
    "median10": -18.6,
    "dip": -0.4,
    "speech_share": 0.0,
@@ -539,10 +539,10 @@
   },
   {
    "sec": "52-53",
-   "music_db": -26.3,
+   "music_db": -26.1,
    "median10": -25.2,
-   "dip": 1.1,
-   "speech_share": 0.36,
+   "dip": 1.0,
+   "speech_share": 0.34,
    "duck_db": -7.0
   },
   {
@@ -555,11 +555,11 @@
   },
   {
    "sec": "54-55",
-   "music_db": -27.6,
+   "music_db": -27.7,
    "median10": -25.6,
-   "dip": 2.1,
+   "dip": 2.0,
    "speech_share": 1.0,
-   "duck_db": -6.8
+   "duck_db": -6.9
   },
   {
    "sec": "55-56",
@@ -573,7 +573,7 @@
    "sec": "56-57",
    "music_db": -27.1,
    "median10": -25.6,
-   "dip": 1.6,
+   "dip": 1.5,
    "speech_share": 1.0,
    "duck_db": -7.0
   },
@@ -595,25 +595,25 @@
   },
   {
    "sec": "59-60",
-   "music_db": -20.0,
+   "music_db": -20.1,
    "median10": -25.4,
-   "dip": -5.4,
+   "dip": -5.3,
    "speech_share": 0.0,
-   "duck_db": -3.4
+   "duck_db": -3.5
   },
   {
    "sec": "60-61",
-   "music_db": -18.8,
+   "music_db": -18.9,
    "median10": -25.2,
-   "dip": -6.4,
+   "dip": -6.3,
    "speech_share": 0.0,
-   "duck_db": -0.1
+   "duck_db": -0.2
   },
   {
    "sec": "61-62",
    "music_db": -17.8,
    "median10": -22.8,
-   "dip": -4.9,
+   "dip": -5.0,
    "speech_share": 0.0,
    "duck_db": 0.0
   }
@@ -637,15 +637,15 @@
    "cab": 37.013,
    "switch": 40.083,
    "smile_fails_05c": 43.083,
-   "s3_end": 46.583,
-   "s4": 46.583,
-   "flight": 50.583,
-   "airport": 51.783,
-   "her": 55.243,
-   "khaana": 56.443,
-   "mat_end": 58.333,
-   "s4_end": 62.316,
-   "end": 63.316
+   "s3_end": 46.6,
+   "s4": 46.6,
+   "flight": 50.6,
+   "airport": 51.8,
+   "her": 55.26,
+   "khaana": 56.46,
+   "mat_end": 58.35,
+   "s4_end": 62.333,
+   "end": 63.333
   },
   "splices": [
    [
