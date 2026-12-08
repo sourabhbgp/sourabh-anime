@@ -1,0 +1,43 @@
+{
+ "version": "scene 6 r3: hook echo + hook v7c H6-H8 (Sourabh 2026-12-05 12:55)",
+ "length": 7.2,
+ "frames": 216,
+ "segments": [
+  {
+   "src": "sound/hook/hook-short-r2.wav",
+   "src_s": [
+    0.0,
+    2.9
+   ],
+   "scene_f": [
+    0,
+    86
+   ],
+   "picture": "short hook r3 frames 0-46 as built, S1-H5 47-62 (thud), S1-H9fa-w 63-86"
+  },
+  {
+   "src": "sound/hook/hook-v2.wav",
+   "src_s": [
+    4.9,
+    9.2
+   ],
+   "scene_f": [
+    87,
+    215
+   ],
+   "picture": "hook-v7c.mp4 frames 147-275 as built: H6 87-163, H7 164-185, H8 186-215"
+  }
+ ],
+ "scene_times": {
+  "cut_out_snap": 2.9,
+  "boy_words": [
+   3.27,
+   5.41
+  ],
+  "bell_stop_lift": 5.51,
+  "run": 5.63,
+  "h7": 5.466666666666667,
+  "h8": 6.2,
+  "end": 7.2
+ }
+}

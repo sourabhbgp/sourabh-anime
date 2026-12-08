@@ -1,0 +1,11 @@
+{
+ "defaults": {"aspect": "9:16"},
+ "jobs": [
+  {"id": "S5-03b", "out": "projects/reel14-darwaza/art/s5/S5-03b-raw.png", "refs": ["projects/reel14-darwaza/board/frames/S5-03a.png"],
+   "prompt": "EDIT image 1, keeping EVERYTHING exactly as it is, pixel-close: camera, framing, office, colleague, his hair, eyes, brows, the phone in his hand at his ear, headset, shirt. Change ONLY his MOUTH: closed now, lips together, the same faint tired half-smile at one corner. No other change. No text."},
+  {"id": "S5-03c", "out": "projects/reel14-darwaza/art/s5/S5-03c-raw.png", "refs": ["projects/reel14-darwaza/board/frames/S5-03a.png"],
+   "prompt": "EDIT image 1, keeping EVERYTHING exactly as it is, pixel-close: camera, framing, office background, his hair, face shape, headset, shirt, the mustard cuffs and the watch. Change ONLY: (1) his hand has taken the black smartphone DOWN from his ear: he now holds it low in front of his chest at picture right, screen up, and his THUMB presses its screen (ending the call); the forearm and the mustard cuff follow naturally, the watch still on that wrist; (2) his eyes are already back on the monitor off the left edge of the frame, mouth closed, a flat tired face; (3) the colleague behind the glass door at picture right has lowered his arms and is turning away down the corridor (seen from the side, soft). No text on the phone screen, no logos."},
+  {"id": "S5-03i", "out": "projects/reel14-darwaza/art/s5/S5-03i-raw.png", "refs": ["projects/reel14-darwaza/board/frames/S5-03a.png"],
+   "prompt": "EDIT image 1, keeping EVERYTHING exactly as it is, pixel-close: camera, framing, office background, the colleague, his hair, face, headset and shirt. Change ONLY: his hand with the black smartphone is HALFWAY down from his ear, the phone at about the height of his jaw and a hand-width away from his cheek, moving down toward his chest; the forearm, mustard cuff and watch follow naturally. His mouth closed, eyes on the monitor off the left edge. No text."}
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S10-16b",
+   "out": "projects/reel14-darwaza/board/frames/S10-16b.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S10-16a.png"
+   ],
+   "note": "16b redraw from 16a (method switch after 2 fails): eyes up toward the pink flowers at picture left, down the lane",
+   "prompt": "EDIT image 1 (a frame of our film: our mother in her doorway at dusk, seen from below; she is looking DOWN toward the lower right corner). Keep EXACTLY the same camera, framing, background, light, colours and drawing style, and keep her head, hair, bun, face, the mark, shoulders, hand and saree exactly where they are. Change ONLY the direction of her eyes and her eyebrows: she now looks UP and ACROSS toward the potted PINK FLOWERS at the left border of the picture and beyond them, far away: in BOTH eyes the dark irises sit against the inner-left corner of the eye opening, on the same side of the eye as the pink flowers, the white of the eye showing on the side nearer the door bell; eyelids open, the full iris visible; eyebrows softly raised; lips closed in a tiny hopeful smile. She is no longer looking down. Eyes dry, no tears, no red. Same anime drawing style as the attached frames of our film: clean ink outlines, flat cel colour with one or two shade tones, simple painted background in the same style. No text, no labels, no logos, no watermark, no borders."
+  },
+  {
+   "id": "S10-06c",
+   "out": "projects/reel14-darwaza/board/frames/S10-06c.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S10-06b.png"
+   ],
+   "note": "06c fix: body locked on 06b, only the head lifts toward the left jamb",
+   "prompt": "EDIT image 1 (over our mother's shoulder from inside, at the open door at dusk; she leans out with her arms low). Keep EXACTLY the same camera, framing, door, porch, lane and light, and keep her body, shoulders, saree, both arms and both hands EXACTLY where they are in image 1, the same size and the same place in the frame (do not move or redraw her body). Change ONLY her head: it tilts UP from looking down at the doorstep to looking up and a little to picture LEFT, toward the left side of the door frame (where a tall man stands just outside, unseen); the back of her head and the white bun tilt back accordingly, staying on the same neck at the same place. Only the back and a sliver of her cheek are seen, no face. The doorway stays empty except the trolley corner. Same anime drawing style as the attached frames of our film: clean ink outlines, flat cel colour with one or two shade tones, simple painted background in the same style. No text, no labels, no logos, no watermark, no borders."
+  }
+ ]
+}

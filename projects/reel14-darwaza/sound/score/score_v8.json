@@ -1,0 +1,1312 @@
+{
+ "track": {
+  "file": "projects/reel14-darwaza/sound/score/src/bansuri-bhairav-alap-E.wav",
+  "title": "Bansuri sample E bass (raga Bhairav alap)",
+  "author": "Prithoo",
+  "source": "https://commons.wikimedia.org/wiki/File:Bansuri_sample_E_bass.ogg",
+  "licence": "public domain",
+  "sa": "E4"
+ },
+ "clock": {
+  "bloom": 5.166,
+  "s2": 6.033,
+  "bell_dead": 10.533,
+  "jump": 11.133,
+  "shoes": 13.733,
+  "timejump": 15.733,
+  "s3": 18.967,
+  "arms_open": 20.883,
+  "feet": 22.883,
+  "empty_step": 24.883,
+  "slam": 27.383,
+  "tease": 29.483,
+  "L3": 29.883,
+  "cab": 32.913,
+  "switch": 35.967,
+  "smile_fails_05c": 37.983,
+  "s3_end": 41.5,
+  "s4": 41.5,
+  "flight": 41.7,
+  "airport": 41.7,
+  "her": 41.7,
+  "khaana": 44.267,
+  "mat_end": 46.217,
+  "s4_end": 48.767,
+  "s5": 48.767,
+  "his": 50.367,
+  "her_answer": 57.9,
+  "screen": 63.134,
+  "next_evening": 64.534,
+  "s5_hold": 65.334,
+  "dis56": 67.534,
+  "s6": 68.333,
+  "s7": 74.267,
+  "smile": 76.767,
+  "s7_line": 77.457,
+  "s7_hold": 80.697,
+  "s7_end": 82.197,
+  "s8": 82.2,
+  "s8_m1": 86.033,
+  "s8_m3_end": 89.866,
+  "s8_hold": 92.533,
+  "s8_end": 94.133,
+  "s9": 94.133,
+  "s10": 113.3,
+  "sobs": 147.367,
+  "pallu": 150.067,
+  "ghar_end": 154.6,
+  "lane": 155.1,
+  "last": 157.5,
+  "fade": 161.5,
+  "end": 162.5
+ },
+ "segments": [
+  {
+   "reel": [
+    0,
+    12.858999999999998
+   ],
+   "shift": 5.715999999999999
+  },
+  {
+   "reel": [
+    12.579,
+    32.033
+   ],
+   "shift": 4.883
+  },
+  {
+   "reel": [
+    31.253,
+    162.5
+   ],
+   "shift": -6.6469999999999985,
+   "track": [
+    37.9,
+    169.15
+   ]
+  }
+ ],
+ "splice": [
+  [
+   12.579,
+   12.858999999999998
+  ],
+  [
+   31.253,
+   32.033
+  ],
+  [
+   52.073,
+   52.233
+  ],
+  [
+   56.083,
+   56.522999999999996
+  ],
+  [
+   61.833000000000006,
+   62.073
+  ]
+ ],
+ "seg6": {
+  "shift": 96.9,
+  "track_from": 0.0
+ },
+ "seg7": {
+  "shift": 148.7,
+  "track_from": 21.5
+ },
+ "seg4": {
+  "shift": -8.547,
+  "track_from": 70.5
+ },
+ "seg5": {
+  "shift": 26.097,
+  "track": [
+   64.8,
+   70.5
+  ]
+ },
+ "seg2b": {
+  "shift": -8.497,
+  "skip_track": [
+   58.8,
+   60.65
+  ]
+ },
+ "seg3": {
+  "shift": -33.047,
+  "track_from": 89.35
+ },
+ "bridges": [
+  {
+   "name": "bell dead: held Sa over P1's rest",
+   "source": [
+    11.749,
+    12.499
+   ],
+   "fade_in": [
+    12.349,
+    12.599
+   ],
+   "fade_out": [
+    12.849,
+    13.149
+   ],
+   "db_vs_source": -3.0
+  },
+  {
+   "name": "shoes: held ga",
+   "source": [
+    15.7,
+    16.45
+   ],
+   "fade_in": [
+    16.25,
+    16.65
+   ],
+   "fade_out": [
+    18.053,
+    18.453
+   ],
+   "db_vs_source": -3.0
+  },
+  {
+   "name": "S3 opens: held ma",
+   "source": [
+    19.88,
+    20.88
+   ],
+   "fade_in": [
+    21.48,
+    21.93
+   ],
+   "fade_out": [
+    24.13,
+    24.63
+   ],
+   "db_vs_source": -3.0
+  },
+  {
+   "name": "slam: held ma (splice)",
+   "source": [
+    29.38,
+    30.38
+   ],
+   "fade_in": [
+    30.78,
+    31.23
+   ],
+   "fade_out": [
+    32.05,
+    32.55
+   ],
+   "db_vs_source": -3.0
+  },
+  {
+   "name": "tease: held ma",
+   "source": [
+    32.65,
+    33.55
+   ],
+   "fade_in": [
+    33.75,
+    34.3
+   ],
+   "fade_out": [
+    37.15,
+    37.65
+   ],
+   "db_vs_source": -3.0
+  },
+  {
+   "name": "switch line end: held komal re'",
+   "source": [
+    40.3,
+    40.9
+   ],
+   "fade_in": [
+    40.75,
+    41.0
+   ],
+   "fade_out": [
+    41.3,
+    41.6
+   ],
+   "db_vs_source": -3.0
+  },
+  {
+   "name": "05c start: held Pa",
+   "source": [
+    41.4,
+    42.35
+   ],
+   "fade_in": [
+    42.6,
+    42.95
+   ],
+   "fade_out": [
+    43.7,
+    44.2
+   ],
+   "db_vs_source": -3.0
+  },
+  {
+   "name": "v6 S4 > S5 splice: held Sa",
+   "source": [
+    60.853,
+    61.653
+   ],
+   "fade_in": [
+    61.603,
+    61.903
+   ],
+   "fade_out": [
+    62.403,
+    62.903
+   ],
+   "db_vs_source": -3.0
+  },
+  {
+   "name": "v7 S10 P4 rest: held ma",
+   "source": [
+    173.7,
+    174.55
+   ],
+   "fade_in": [
+    174.45,
+    174.75
+   ],
+   "fade_out": [
+    176.45,
+    176.8
+   ],
+   "db_vs_source": -3.0
+  },
+  {
+   "name": "v8 S8 P1 rest to P3: held Sa",
+   "source": [
+    88.5,
+    89.25
+   ],
+   "fade_in": [
+    89.15,
+    89.45
+   ],
+   "fade_out": [
+    91.683,
+    92.033
+   ],
+   "db_vs_source": -3.0,
+   "clock": "r11"
+  }
+ ],
+ "leveler": {
+  "target_db": -21.8,
+  "amount": 0.6,
+  "max_db": 6,
+  "smooth_s": 1.2
+ },
+ "contour": [
+  [
+   0.0,
+   -60
+  ],
+  [
+   5.166,
+   -40
+  ],
+  [
+   7.966,
+   -6
+  ],
+  [
+   14.103,
+   -6
+  ],
+  [
+   15.903,
+   -3
+  ],
+  [
+   15.533000000000001,
+   0
+  ],
+  [
+   18.033,
+   -6
+  ],
+  [
+   24.553,
+   -6
+  ],
+  [
+   27.352999999999998,
+   0
+  ],
+  [
+   29.453,
+   0
+  ],
+  [
+   31.953,
+   -6
+  ],
+  [
+   35.737,
+   -6
+  ],
+  [
+   37.553,
+   2
+  ],
+  [
+   41.5,
+   2
+  ],
+  [
+   42.7,
+   0
+  ],
+  [
+   45.917,
+   0
+  ],
+  [
+   48.417,
+   2
+  ],
+  [
+   48.567,
+   2
+  ],
+  [
+   50.267,
+   0
+  ],
+  [
+   50.067,
+   0
+  ],
+  [
+   52.867,
+   -6
+  ],
+  [
+   57.4,
+   -6
+  ],
+  [
+   59.9,
+   0
+  ],
+  [
+   63.134,
+   0
+  ],
+  [
+   64.534,
+   2
+  ],
+  [
+   66.784,
+   2
+  ],
+  [
+   67.93400000000001,
+   -40
+  ],
+  [
+   68.333,
+   -60
+  ],
+  [
+   76.567,
+   -60
+  ],
+  [
+   76.767,
+   -40
+  ],
+  [
+   79.467,
+   -6
+  ],
+  [
+   80.397,
+   -6
+  ],
+  [
+   81.297,
+   -3
+  ],
+  [
+   81.997,
+   -3
+  ],
+  [
+   83.7,
+   -8
+  ],
+  [
+   85.2,
+   -6
+  ],
+  [
+   89.866,
+   -6
+  ],
+  [
+   91.933,
+   -6
+  ],
+  [
+   93.533,
+   -3
+  ],
+  [
+   94.033,
+   -3
+  ],
+  [
+   95.533,
+   -40
+  ],
+  [
+   96.133,
+   -60
+  ],
+  [
+   147.31699999999998,
+   -60
+  ],
+  [
+   147.367,
+   -40
+  ],
+  [
+   150.367,
+   -12
+  ],
+  [
+   151.067,
+   -9
+  ],
+  [
+   154.0,
+   -6
+  ],
+  [
+   155.0,
+   -1
+  ],
+  [
+   156.6,
+   0
+  ],
+  [
+   157.5,
+   2
+  ],
+  [
+   161.5,
+   2
+  ],
+  [
+   162.5,
+   -40
+  ]
+ ],
+ "v8": {
+  "clock": "r11 (video/r11/edl11.py)",
+  "layer_x_cuts_r10": [
+   {
+    "name": "A1",
+    "r10": [
+     5.1,
+     5.8
+    ],
+    "end_level_db": null
+   },
+   {
+    "name": "A2+A3",
+    "r10": [
+     5.866,
+     6.766
+    ],
+    "end_level_db": null
+   },
+   {
+    "name": "A4",
+    "r10": [
+     16.593,
+     17.593
+    ],
+    "end_level_db": -27.6
+   },
+   {
+    "name": "A5+A6",
+    "r10": [
+     21.753,
+     23.253
+    ],
+    "end_level_db": -22.7
+   },
+   {
+    "name": "A7",
+    "r10": [
+     35.813,
+     36.813
+    ],
+    "end_level_db": -20.9
+   },
+   {
+    "name": "A8",
+    "r10": [
+     49.363,
+     56.29633333333334
+    ],
+    "end_level_db": -28.9
+   },
+   {
+    "name": "A9+A10",
+    "r10": [
+     68.19,
+     69.28999999999999
+    ],
+    "end_level_db": -29.6
+   },
+   {
+    "name": "A11",
+    "r10": [
+     80.96666666666667,
+     81.46666666666667
+    ],
+    "end_level_db": null
+   },
+   {
+    "name": "A12",
+    "r10": [
+     87.9,
+     88.66666666666667
+    ],
+    "end_level_db": null
+   },
+   {
+    "name": "A13",
+    "r10": [
+     97.7,
+     99.5
+    ],
+    "end_level_db": null
+   },
+   {
+    "name": "A14",
+    "r10": [
+     100.6,
+     102.1
+    ],
+    "end_level_db": null
+   },
+   {
+    "name": "A15",
+    "r10": [
+     104.4,
+     104.66666666666667
+    ],
+    "end_level_db": null
+   },
+   {
+    "name": "A16",
+    "r10": [
+     113.1,
+     114.03333333333333
+    ],
+    "end_level_db": null
+   },
+   {
+    "name": "A17+A18a",
+    "r10": [
+     133.4,
+     135.66666666666666
+    ],
+    "end_level_db": null
+   },
+   {
+    "name": "A18b",
+    "r10": [
+     136.66666666666666,
+     137.0
+    ],
+    "end_level_db": null
+   },
+   {
+    "name": "A19",
+    "r10": [
+     141.96666666666667,
+     143.56666666666666
+    ],
+    "end_level_db": null
+   }
+  ],
+  "layer_y": {
+   "track0_at": 82.5,
+   "skip_track": [
+    7.93,
+    11.497
+   ],
+   "splice": [
+    90.35,
+    90.51
+   ],
+   "p3_attack": 91.933
+  },
+  "dropped_bridges": [
+   "scene 4 splice: held Sa",
+   "v7 S8 P1 rest: held Sa",
+   "v7 S8 P2 rest: held note"
+  ],
+  "clock_r10": {
+   "bloom": 5.866,
+   "s2": 6.733,
+   "bell_dead": 11.733,
+   "jump": 12.733,
+   "shoes": 15.333,
+   "timejump": 18.333,
+   "s3": 22.283,
+   "arms_open": 24.983,
+   "feet": 26.983,
+   "empty_step": 28.983,
+   "slam": 31.483,
+   "tease": 33.583,
+   "L3": 33.983,
+   "cab": 37.013,
+   "switch": 40.083,
+   "smile_fails_05c": 43.083,
+   "s3_end": 46.6,
+   "s4": 46.6,
+   "flight": 48.6,
+   "airport": 50.267,
+   "her": 53.727,
+   "khaana": 54.867,
+   "mat_end": 56.817,
+   "s4_end": 60.8,
+   "s5": 60.8,
+   "his": 63.0,
+   "her_answer": 71.033,
+   "screen": 76.267,
+   "next_evening": 77.667,
+   "s5_hold": 78.467,
+   "dis56": 80.667,
+   "s6": 81.467,
+   "s7": 88.667,
+   "smile": 91.167,
+   "s7_line": 91.857,
+   "s7_hold": 95.097,
+   "s7_end": 96.597,
+   "s8": 96.6,
+   "s8_m1": 103.733,
+   "s8_m3_end": 107.833,
+   "s8_hold": 110.5,
+   "s8_end": 112.1,
+   "s9": 112.1,
+   "s10": 132.2,
+   "sobs": 170.467,
+   "pallu": 173.167,
+   "ghar_end": 177.7,
+   "lane": 178.2,
+   "last": 180.6,
+   "fade": 184.6,
+   "end": 185.6
+  }
+ },
+ "ref_correction_db": -3.073,
+ "p3_in": 15.303,
+ "loudness": {
+  "integrated_lufs": -22.0,
+  "true_peak_dbfs": -7.5,
+  "ref_0db_section_lufs": -21.0
+ },
+ "worst_dip_1s": {
+  "sec": "35-36",
+  "rms_db": -29.7,
+  "median10_db": -24.8,
+  "dip_db": 4.9,
+  "contour_db": -6.0
+ },
+ "worst_holes_025s": [
+  [
+   12.6,
+   153.62
+  ],
+  [
+   12.6,
+   58.62
+  ],
+  [
+   11.9,
+   58.38
+  ],
+  [
+   9.3,
+   56.38
+  ],
+  [
+   6.6,
+   33.12
+  ],
+  [
+   6.3,
+   34.38
+  ]
+ ],
+ "dip_table": [
+  {
+   "sec": "9-10",
+   "rms_db": -29.4,
+   "median10_db": -28.9,
+   "dip_db": 0.5,
+   "contour_db": -6.0
+  },
+  {
+   "sec": "10-11",
+   "rms_db": -28.4,
+   "median10_db": -29.4,
+   "dip_db": -0.9,
+   "contour_db": -6.0
+  },
+  {
+   "sec": "11-12",
+   "rms_db": -25.9,
+   "median10_db": -28.9,
+   "dip_db": -3.1,
+   "contour_db": -6.0
+  },
+  {
+   "sec": "12-13",
+   "rms_db": -29.4,
+   "median10_db": -28.4,
+   "dip_db": 1.0,
+   "contour_db": -6.0
+  },
+  {
+   "sec": "13-14",
+   "rms_db": -28.4,
+   "median10_db": -28.4,
+   "dip_db": -0.0,
+   "contour_db": -6.0
+  },
+  {
+   "sec": "14-15",
+   "rms_db": -30.7,
+   "median10_db": -28.4,
+   "dip_db": 2.2,
+   "contour_db": -5.7
+  },
+  {
+   "sec": "15-16",
+   "rms_db": -29.4,
+   "median10_db": -28.4,
+   "dip_db": 0.9,
+   "contour_db": -3.4
+  },
+  {
+   "sec": "16-17",
+   "rms_db": -26.5,
+   "median10_db": -28.5,
+   "dip_db": -1.9,
+   "contour_db": -2.0
+  },
+  {
+   "sec": "17-18",
+   "rms_db": -27.3,
+   "median10_db": -28.9,
+   "dip_db": -1.6,
+   "contour_db": -5.4
+  },
+  {
+   "sec": "18-19",
+   "rms_db": -27.1,
+   "median10_db": -28.5,
+   "dip_db": -1.4,
+   "contour_db": -6.0
+  },
+  {
+   "sec": "19-20",
+   "rms_db": -28.5,
+   "median10_db": -28.5,
+   "dip_db": 0.0,
+   "contour_db": -6.0
+  },
+  {
+   "sec": "20-21",
+   "rms_db": -29.0,
+   "median10_db": -27.3,
+   "dip_db": 1.7,
+   "contour_db": -6.0
+  },
+  {
+   "sec": "21-22",
+   "rms_db": -30.2,
+   "median10_db": -27.3,
+   "dip_db": 2.9,
+   "contour_db": -6.0
+  },
+  {
+   "sec": "22-23",
+   "rms_db": -28.9,
+   "median10_db": -27.3,
+   "dip_db": 1.6,
+   "contour_db": -6.0
+  },
+  {
+   "sec": "23-24",
+   "rms_db": -25.2,
+   "median10_db": -27.1,
+   "dip_db": -1.8,
+   "contour_db": -6.0
+  },
+  {
+   "sec": "24-25",
+   "rms_db": -27.3,
+   "median10_db": -26.3,
+   "dip_db": 1.0,
+   "contour_db": -6.0
+  },
+  {
+   "sec": "25-26",
+   "rms_db": -26.3,
+   "median10_db": -25.2,
+   "dip_db": 1.1,
+   "contour_db": -4.5
+  },
+  {
+   "sec": "26-27",
+   "rms_db": -22.8,
+   "median10_db": -25.2,
+   "dip_db": -2.4,
+   "contour_db": -1.3
+  },
+  {
+   "sec": "27-28",
+   "rms_db": -24.5,
+   "median10_db": -25.2,
+   "dip_db": -0.8,
+   "contour_db": 0.0
+  },
+  {
+   "sec": "28-29",
+   "rms_db": -20.2,
+   "median10_db": -25.2,
+   "dip_db": -5.1,
+   "contour_db": 0.0
+  },
+  {
+   "sec": "29-30",
+   "rms_db": -21.7,
+   "median10_db": -26.3,
+   "dip_db": -4.6,
+   "contour_db": -0.0
+  },
+  {
+   "sec": "30-31",
+   "rms_db": -23.7,
+   "median10_db": -26.3,
+   "dip_db": -2.7,
+   "contour_db": -2.2
+  },
+  {
+   "sec": "31-32",
+   "rms_db": -26.6,
+   "median10_db": -24.8,
+   "dip_db": 1.8,
+   "contour_db": -5.5
+  },
+  {
+   "sec": "32-33",
+   "rms_db": -29.1,
+   "median10_db": -24.8,
+   "dip_db": 4.3,
+   "contour_db": -6.0
+  },
+  {
+   "sec": "33-34",
+   "rms_db": -26.8,
+   "median10_db": -24.8,
+   "dip_db": 2.0,
+   "contour_db": -6.0
+  },
+  {
+   "sec": "34-35",
+   "rms_db": -29.1,
+   "median10_db": -24.8,
+   "dip_db": 4.3,
+   "contour_db": -6.0
+  },
+  {
+   "sec": "35-36",
+   "rms_db": -29.7,
+   "median10_db": -24.8,
+   "dip_db": 4.9,
+   "contour_db": -6.0
+  },
+  {
+   "sec": "36-37",
+   "rms_db": -24.8,
+   "median10_db": -24.8,
+   "dip_db": 0.0,
+   "contour_db": -3.0
+  },
+  {
+   "sec": "37-38",
+   "rms_db": -21.8,
+   "median10_db": -21.8,
+   "dip_db": 0.0,
+   "contour_db": 2.0
+  },
+  {
+   "sec": "38-39",
+   "rms_db": -19.9,
+   "median10_db": -21.8,
+   "dip_db": -1.9,
+   "contour_db": 2.0
+  },
+  {
+   "sec": "39-40",
+   "rms_db": -19.2,
+   "median10_db": -21.8,
+   "dip_db": -2.5,
+   "contour_db": 2.0
+  },
+  {
+   "sec": "40-41",
+   "rms_db": -20.4,
+   "median10_db": -21.3,
+   "dip_db": -1.0,
+   "contour_db": 2.0
+  },
+  {
+   "sec": "41-42",
+   "rms_db": -19.8,
+   "median10_db": -21.3,
+   "dip_db": -1.6,
+   "contour_db": 2.0
+  },
+  {
+   "sec": "42-43",
+   "rms_db": -21.3,
+   "median10_db": -21.3,
+   "dip_db": 0.0,
+   "contour_db": 0.1
+  },
+  {
+   "sec": "43-44",
+   "rms_db": -25.3,
+   "median10_db": -21.3,
+   "dip_db": 4.0,
+   "contour_db": 0.0
+  },
+  {
+   "sec": "44-45",
+   "rms_db": -22.2,
+   "median10_db": -21.3,
+   "dip_db": 0.9,
+   "contour_db": 0.0
+  },
+  {
+   "sec": "45-46",
+   "rms_db": -21.3,
+   "median10_db": -22.2,
+   "dip_db": -0.9,
+   "contour_db": 0.0
+  },
+  {
+   "sec": "46-47",
+   "rms_db": -23.5,
+   "median10_db": -22.6,
+   "dip_db": 0.9,
+   "contour_db": 0.3
+  },
+  {
+   "sec": "47-48",
+   "rms_db": -21.0,
+   "median10_db": -23.2,
+   "dip_db": -2.2,
+   "contour_db": 1.4
+  },
+  {
+   "sec": "48-49",
+   "rms_db": -23.2,
+   "median10_db": -23.5,
+   "dip_db": -0.3,
+   "contour_db": 2.0
+  },
+  {
+   "sec": "49-50",
+   "rms_db": -22.6,
+   "median10_db": -23.5,
+   "dip_db": -0.9,
+   "contour_db": 0.8
+  },
+  {
+   "sec": "50-51",
+   "rms_db": -26.2,
+   "median10_db": -25.1,
+   "dip_db": 1.1,
+   "contour_db": -0.3
+  },
+  {
+   "sec": "51-52",
+   "rms_db": -25.1,
+   "median10_db": -26.2,
+   "dip_db": -1.1,
+   "contour_db": -3.1
+  },
+  {
+   "sec": "52-53",
+   "rms_db": -28.5,
+   "median10_db": -26.3,
+   "dip_db": 2.2,
+   "contour_db": -5.7
+  },
+  {
+   "sec": "53-54",
+   "rms_db": -29.9,
+   "median10_db": -27.4,
+   "dip_db": 2.5,
+   "contour_db": -6.0
+  },
+  {
+   "sec": "54-55",
+   "rms_db": -28.5,
+   "median10_db": -27.4,
+   "dip_db": 1.2,
+   "contour_db": -6.0
+  },
+  {
+   "sec": "55-56",
+   "rms_db": -26.3,
+   "median10_db": -27.4,
+   "dip_db": -1.1,
+   "contour_db": -6.0
+  },
+  {
+   "sec": "56-57",
+   "rms_db": -31.7,
+   "median10_db": -27.4,
+   "dip_db": 4.3,
+   "contour_db": -6.0
+  },
+  {
+   "sec": "57-58",
+   "rms_db": -27.4,
+   "median10_db": -27.4,
+   "dip_db": 0.0,
+   "contour_db": -6.0
+  },
+  {
+   "sec": "58-59",
+   "rms_db": -28.1,
+   "median10_db": -26.3,
+   "dip_db": 1.8,
+   "contour_db": -3.6
+  },
+  {
+   "sec": "59-60",
+   "rms_db": -21.6,
+   "median10_db": -25.6,
+   "dip_db": -4.1,
+   "contour_db": -0.4
+  },
+  {
+   "sec": "60-61",
+   "rms_db": -25.6,
+   "median10_db": -25.4,
+   "dip_db": 0.2,
+   "contour_db": 0.0
+  },
+  {
+   "sec": "61-62",
+   "rms_db": -25.4,
+   "median10_db": -25.4,
+   "dip_db": 0.0,
+   "contour_db": 0.0
+  },
+  {
+   "sec": "62-63",
+   "rms_db": -22.6,
+   "median10_db": -25.4,
+   "dip_db": -2.8,
+   "contour_db": 0.0
+  },
+  {
+   "sec": "63-64",
+   "rms_db": -25.4,
+   "median10_db": -24.7,
+   "dip_db": 0.7,
+   "contour_db": 0.3
+  },
+  {
+   "sec": "64-65",
+   "rms_db": -21.9,
+   "median10_db": -24.0,
+   "dip_db": -2.0,
+   "contour_db": 2.0
+  },
+  {
+   "sec": "65-66",
+   "rms_db": -24.0,
+   "median10_db": -24.7,
+   "dip_db": -0.7,
+   "contour_db": 2.0
+  },
+  {
+   "sec": "66-67",
+   "rms_db": -22.9,
+   "median10_db": -24.0,
+   "dip_db": -1.1,
+   "contour_db": 2.0
+  },
+  {
+   "sec": "79-80",
+   "rms_db": -32.0,
+   "median10_db": -31.6,
+   "dip_db": 0.4,
+   "contour_db": -6.0
+  },
+  {
+   "sec": "80-81",
+   "rms_db": -28.4,
+   "median10_db": -30.7,
+   "dip_db": -2.4,
+   "contour_db": -5.9
+  },
+  {
+   "sec": "85-86",
+   "rms_db": -25.5,
+   "median10_db": -28.4,
+   "dip_db": -2.9,
+   "contour_db": -6.0
+  },
+  {
+   "sec": "86-87",
+   "rms_db": -28.5,
+   "median10_db": -28.5,
+   "dip_db": 0.0,
+   "contour_db": -6.0
+  },
+  {
+   "sec": "87-88",
+   "rms_db": -27.7,
+   "median10_db": -28.5,
+   "dip_db": -0.8,
+   "contour_db": -6.0
+  },
+  {
+   "sec": "88-89",
+   "rms_db": -27.5,
+   "median10_db": -28.2,
+   "dip_db": -0.7,
+   "contour_db": -6.0
+  },
+  {
+   "sec": "89-90",
+   "rms_db": -30.3,
+   "median10_db": -28.1,
+   "dip_db": 2.1,
+   "contour_db": -6.0
+  },
+  {
+   "sec": "90-91",
+   "rms_db": -29.7,
+   "median10_db": -27.7,
+   "dip_db": 1.9,
+   "contour_db": -6.0
+  },
+  {
+   "sec": "91-92",
+   "rms_db": -29.9,
+   "median10_db": -28.1,
+   "dip_db": 1.8,
+   "contour_db": -6.0
+  },
+  {
+   "sec": "92-93",
+   "rms_db": -25.5,
+   "median10_db": -27.7,
+   "dip_db": -2.2,
+   "contour_db": -5.2
+  },
+  {
+   "sec": "151-152",
+   "rms_db": -30.0,
+   "median10_db": -30.0,
+   "dip_db": 0.0,
+   "contour_db": -8.8
+  },
+  {
+   "sec": "152-153",
+   "rms_db": -30.2,
+   "median10_db": -28.9,
+   "dip_db": 1.2,
+   "contour_db": -7.6
+  },
+  {
+   "sec": "153-154",
+   "rms_db": -27.8,
+   "median10_db": -27.8,
+   "dip_db": 0.0,
+   "contour_db": -6.2
+  },
+  {
+   "sec": "154-155",
+   "rms_db": -22.5,
+   "median10_db": -23.7,
+   "dip_db": -1.3,
+   "contour_db": -3.5
+  },
+  {
+   "sec": "155-156",
+   "rms_db": -23.7,
+   "median10_db": -22.5,
+   "dip_db": 1.3,
+   "contour_db": -0.8
+  },
+  {
+   "sec": "156-157",
+   "rms_db": -20.8,
+   "median10_db": -21.9,
+   "dip_db": -1.1,
+   "contour_db": -0.0
+  },
+  {
+   "sec": "157-158",
+   "rms_db": -19.6,
+   "median10_db": -21.4,
+   "dip_db": -1.8,
+   "contour_db": 2.0
+  },
+  {
+   "sec": "158-159",
+   "rms_db": -18.4,
+   "median10_db": -21.1,
+   "dip_db": -2.7,
+   "contour_db": 2.0
+  },
+  {
+   "sec": "159-160",
+   "rms_db": -19.3,
+   "median10_db": -20.8,
+   "dip_db": -1.5,
+   "contour_db": 2.0
+  },
+  {
+   "sec": "160-161",
+   "rms_db": -21.4,
+   "median10_db": -20.2,
+   "dip_db": 1.2,
+   "contour_db": 2.0
+  }
+ ]
+}

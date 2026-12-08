@@ -1,0 +1,16 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "jobs": [
+  {
+   "id": "S0-shoes-dusty",
+   "out": "projects/reel14-darwaza/board/frames/S0-shoes-dusty.png",
+   "aspect": "16:9",
+   "refs": [
+    "/private/tmp/claude-501/s/743775867002/scratchpad/s8/shoes-v1.png",
+    "projects/reel14-darwaza/board/frames/S2-04b.png"
+   ],
+   "note": "One fix: the shoes are BLACK leather (as scene 2), greyed by dust, not brown",
+   "prompt": "EDIT image 1. Keep EVERYTHING of image 1 identical (the layout, the two views, the shoe shapes, the laces tucked inside, the creases, the scuffs, the two tiles, the plain grey background, the drawing style). ONE fix only: the shoes are BLACK leather, exactly the black of the small school shoes in image 2: change the brown leather to black, dulled by age, with a thin film of light GREY dust on the toe caps and the tops (cool grey dust, not brown), the soles dark grey-black rubber. Make the light a little cooler and neutral (a soft evening lamp, no orange cast on the shoes). Nothing else changes. No text, no labels."
+  }
+ ]
+}

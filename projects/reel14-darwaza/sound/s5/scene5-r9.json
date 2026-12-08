@@ -1,0 +1,70 @@
+{
+ "version": "scene 5 r9 (BUILD-R9-BRIEF.md)",
+ "length_s": 20.6667,
+ "picture_end_s": 19.8667,
+ "fps": 30,
+ "master_db": 8.5,
+ "lufs": -14.1,
+ "true_peak_dbfs": -1.9,
+ "times": {
+  "in": 0.0,
+  "ring1": 0.5333,
+  "cut2": 2.2,
+  "pickup": 2.6667,
+  "m1": 3.1,
+  "m1_end": 5.3333,
+  "knock": 5.1,
+  "cut3": 5.8,
+  "b1": 6.1,
+  "b1_end": 9.6667,
+  "hangup": 9.8,
+  "cut4": 10.2333,
+  "m2": 10.4667,
+  "m2_end": 14.9667,
+  "cut5": 15.4667,
+  "endtone": 15.6333,
+  "dis6": 16.8667,
+  "s6": 17.6667,
+  "end": 19.8667,
+  "dis56": 19.8667
+ },
+ "lines": [
+  {
+   "key": "s5 phone",
+   "text": "Beta, is saal toh aaoge na?",
+   "at": 3.1,
+   "end": 5.333
+  },
+  {
+   "key": "s5 beta",
+   "text": "Dekhta hoon, Mummy... meeting shuru ho rahi hai, kal karta hoon.",
+   "at": 6.1,
+   "end": 9.667
+  },
+  {
+   "key": "s5 mummy",
+   "text": "Haan haan, tum kaam karo. Main kahan bhaagi ja rahi hoon.",
+   "at": 10.467,
+   "end": 14.967
+  }
+ ],
+ "sources": {
+  "fan": "fs-803447",
+  "lane": "fs-562250",
+  "scooter": "fs-828204",
+  "hvac": "fs-635732 (LP 700 Hz)",
+  "keyboard": "fs-348225 key clicks",
+  "knock": "fs-787456 + synth glass ring",
+  "lift": "fs-334219",
+  "ringback, buzz, end tone": "synthesized"
+ },
+ "files": {
+  "mix": "scene5-r9.wav",
+  "stems": {
+   "voice-mummy": "stems/r9/voice-mummy.wav",
+   "voice-beta": "stems/r9/voice-beta.wav",
+   "beds": "stems/r9/beds.wav",
+   "fx": "stems/r9/fx.wav"
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "jobs": [
+  {
+   "id": "S9-03b",
+   "out": "projects/reel14-darwaza/board/frames/S9-03b.png",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S9-03a.png"
+   ],
+   "note": "03b: last slowing step, smile gone",
+   "prompt": "Portrait 9:16. EDIT image 1. Keep EVERYTHING in image 1 pixel-identical (the same camera, framing, background, light, clothes, colours, hair, props, head size and position) and change ONLY: his last SLOWING step: legs nearly together, his left leg just landing beside the right, almost no shoulder swing, body upright. FACE: the smile GONE, lips closed and flat, brows lifted a little more at the inner ends, eyes starting to drift off to the middle distance (picture left of the lens). Same anime style as image 1. Any gold eye stays where it is; under the eyes only soft warm-brown shading, never black lines. No text, no letters, no labels, no logos anywhere."
+  },
+  {
+   "id": "S9-04d",
+   "out": "projects/reel14-darwaza/board/frames/S9-04d.png",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S9-04c.png"
+   ],
+   "note": "04d: 04c with eyes a little more filled, mouth closed",
+   "prompt": "Portrait 9:16. EDIT image 1. Keep EVERYTHING in image 1 pixel-identical (the same camera, framing, background, light, clothes, colours, hair, props, head size and position) and change ONLY: the EYES and MOUTH only: the eyes a little MORE filled (the wet shine along the lower lids slightly thicker and brighter, still NO tear drop and NO tear line on the cheek, no red), the lips now CLOSED and pressed lightly, corners down a touch. Brows as image 1. Head, phone and everything else unchanged. Same anime style as image 1. Any gold eye stays where it is; under the eyes only soft warm-brown shading, never black lines. No text, no letters, no labels, no logos anywhere."
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "jobs": [
+  {
+   "id": "S9-01b",
+   "out": "projects/reel14-darwaza/board/frames/S9-01b.png",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S9-01a.png"
+   ],
+   "note": "01b: passing position, body 1% higher",
+   "prompt": "Portrait 9:16. EDIT image 1. Keep EVERYTHING in image 1 pixel-identical (the same camera, framing, background, light, clothes, colours, hair, props, head size and position) and change ONLY: his walk moves on half a step to the PASSING position: his legs come together under his body (left leg straight, right leg swinging forward past it), his whole body and head about 1% of the frame height HIGHER than in image 1, shoulders square to the camera. Face, phone at his left ear, laptop under his right arm and the expression unchanged. Same anime style as image 1. Any gold eye stays where it is; under the eyes only soft warm-brown shading, never black lines. No text, no letters, no labels, no logos anywhere."
+  },
+  {
+   "id": "S9-01c",
+   "out": "projects/reel14-darwaza/board/frames/S9-01c.png",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S9-01a.png"
+   ],
+   "note": "01c: RIGHT leg contact, shoulders counter-turned",
+   "prompt": "Portrait 9:16. EDIT image 1. Keep EVERYTHING in image 1 pixel-identical (the same camera, framing, background, light, clothes, colours, hair, props, head size and position) and change ONLY: his walk moves on one step to the opposite CONTACT: now his RIGHT leg is forward (heel down) and his left leg behind, shoulders counter-turned the other way (left shoulder slightly forward). Head height the same as image 1. Face, phone at his left ear, laptop under his right arm and the expression unchanged. Same anime style as image 1. Any gold eye stays where it is; under the eyes only soft warm-brown shading, never black lines. No text, no letters, no labels, no logos anywhere."
+  },
+  {
+   "id": "S9-01d",
+   "out": "projects/reel14-darwaza/board/frames/S9-01d.png",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S9-01a.png"
+   ],
+   "note": "01d: passing position, body 1% higher",
+   "prompt": "Portrait 9:16. EDIT image 1. Keep EVERYTHING in image 1 pixel-identical (the same camera, framing, background, light, clothes, colours, hair, props, head size and position) and change ONLY: his walk moves to the PASSING position after a right step: his legs come together under his body (right leg straight, left leg swinging forward past it), his whole body and head about 1% of the frame height HIGHER than in image 1, shoulders square. Face, phone at his left ear, laptop under his right arm and the expression unchanged. Same anime style as image 1. Any gold eye stays where it is; under the eyes only soft warm-brown shading, never black lines. No text, no letters, no labels, no logos anywhere."
+  },
+  {
+   "id": "S9-03a",
+   "out": "projects/reel14-darwaza/board/frames/S9-03a.png",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S9-01a.png",
+    "projects/reel14-darwaza/board/frames/S0-beta45.png",
+    "projects/thoda-waqt-hi/board/frames/S0-lead.png"
+   ],
+   "note": "03a: a step closer (~62%), slowing step, smile fading",
+   "prompt": "Portrait 9:16. Image 1 is our frame of this corridor and this man. Redraw the SAME shot ONE STEP CLOSER: the same camera position, height and corridor view as image 1, the same light, snow and colours; he has walked one step nearer, so he is a little bigger: the top of his hair about 15% from the top of the frame, his eyes about 24% from the top, his waist about 78% down, the bottom edge cuts his upper thighs, head in the horizontal centre. THE MAN = our lead at about 45 (the character sheet attached): the SAME face, spiky black hair with clear GREY at both temples, fine lines at the outer eye corners, clean-shaven; his RIGHT eye (on PICTURE LEFT when he faces us) is GOLD/YELLOW, his left eye (picture right) is BROWN, never swapped. Under the eyes only very soft warm-brown shading, NEVER black lines, NEVER dark patches. Clothes: charcoal grey crew-neck sweater, MUSTARD YELLOW shirt collar points out over the sweater neck and mustard cuffs at the wrists (the mustard must read at phone size), dark trousers, plain dark watch on his LEFT wrist. Props: a plain black smartphone held in his LEFT hand against his LEFT ear (picture RIGHT), the phone's BACK to the camera, fingers around it, screen against his cheek; a thin closed SILVER laptop (no logo) tucked under his RIGHT arm (picture LEFT) against his side, his right hand under its bottom edge. Average build, ordinary adult proportions, head about a third of shoulder width. POSE: still walking but SLOWING: a shorter step, his RIGHT leg forward, less shoulder swing. FACE: listening to the phone, his easy smile FADING: lips closed, the corners nearly level, brows starting to lift a little at the inner ends, eyes still ahead. Same anime style as image 1. No text, no letters, no labels, no logos anywhere."
+  },
+  {
+   "id": "S9-04b",
+   "out": "projects/reel14-darwaza/board/frames/S9-04b.png",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S9-04a.png"
+   ],
+   "note": "04b: 04a mouth small open ('...Mummy?')",
+   "prompt": "Portrait 9:16. EDIT image 1. Keep EVERYTHING in image 1 pixel-identical (the same camera, framing, background, light, clothes, colours, hair, props, head size and position) and change ONLY: his MOUTH only: lips slightly parted in a SMALL open shape, saying a quiet, slow word (\"...Mummy?\"), teeth barely visible; jaw dropped only a little. Eyes, brows and everything else unchanged. Same anime style as image 1. Any gold eye stays where it is; under the eyes only soft warm-brown shading, never black lines. No text, no letters, no labels, no logos anywhere."
+  },
+  {
+   "id": "S9-04c",
+   "out": "projects/reel14-darwaza/board/frames/S9-04c.png",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S9-04a.png"
+   ],
+   "note": "04c: brows up together, lips parted, eyes glassy lightly filled",
+   "prompt": "Portrait 9:16. EDIT image 1. Keep EVERYTHING in image 1 pixel-identical (the same camera, framing, background, light, clothes, colours, hair, props, head size and position) and change ONLY: the EYES, BROWS and MOUTH only: inner ends of both brows lifted and drawn together (hurt), eyes open and GLASSY: a light wet shine along the lower lids, slightly larger catchlights, lightly filled, NO tear drop, NO tear line on the cheek, no red rims, no red under the eyes; lips slightly parted, corners a touch down. Head, hair, phone and everything else unchanged. Same anime style as image 1. Any gold eye stays where it is; under the eyes only soft warm-brown shading, never black lines. No text, no letters, no labels, no logos anywhere."
+  },
+  {
+   "id": "S9-02b",
+   "out": "projects/reel14-darwaza/board/frames/S9-02b.png",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S9-02a.png"
+   ],
+   "note": "02b: 02a mouth closed wide smile (lip flap pair)",
+   "prompt": "Portrait 9:16. EDIT image 1. Keep EVERYTHING in image 1 pixel-identical (the same camera, framing, background, light, clothes, colours, hair, props, head size and position) and change ONLY: her MOUTH only: the same wide warm smile but with the lips CLOSED (a closed wide smile, corners up, cheeks still lifted). Eyes, brows, bump, phone and everything else unchanged. Same anime style as image 1. Any gold eye stays where it is; under the eyes only soft warm-brown shading, never black lines. No text, no letters, no labels, no logos anywhere."
+  }
+ ]
+}

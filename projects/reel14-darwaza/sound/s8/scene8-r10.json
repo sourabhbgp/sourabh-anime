@@ -1,0 +1,74 @@
+{
+ "version": "scene 8 r10 (BUILD-R10-BRIEF.md)",
+ "picture_end_s": 15.5,
+ "times": {
+  "trunk": 0.0,
+  "face": 2.0,
+  "insert": 4.0,
+  "tap1": 4.3,
+  "tap2": 4.6333,
+  "hands_off": 4.8667,
+  "lane_in": 6.3,
+  "gate": 6.8,
+  "m1": 7.1333,
+  "boys": 7.8,
+  "m2": 8.0667,
+  "back": 9.5,
+  "m3": 9.7,
+  "m3_end": 11.2333,
+  "boys2": 11.5,
+  "b": 11.6667,
+  "b_end": 13.2667,
+  "run": 13.3,
+  "hold": 13.9,
+  "end": 15.5
+ },
+ "lines": [
+  {
+   "key": "s8 m1",
+   "text": "Suno!",
+   "at": 7.133,
+   "end": 7.693
+  },
+  {
+   "key": "s8 m2",
+   "text": "Mera Beta nahi dikha?",
+   "at": 8.067,
+   "end": 9.397
+  },
+  {
+   "key": "s8 m3",
+   "text": "Tumhare saath hi padhta hai.",
+   "at": 9.7,
+   "end": 11.24
+  },
+  {
+   "key": "s8 boy",
+   "text": "(laugh) Pagal Dadi!",
+   "at": 11.667,
+   "end": 13.267
+  }
+ ],
+ "sources": {
+  "room": "fs-635732",
+  "lane": "fs-689356",
+  "birds": "fs-562250",
+  "scooter": "fs-828204",
+  "cloth": "fs-154630",
+  "shoe taps": "fs-369889"
+ },
+ "length_s": 16.5,
+ "fps": 30,
+ "master_db": 8.2,
+ "lufs": -14.1,
+ "true_peak_dbfs": -1.9,
+ "files": {
+  "mix": "scene8-r10.wav",
+  "stems": {
+   "voice-mummy": "stems/r10/voice-mummy.wav",
+   "voice-boy": "stems/r10/voice-boy.wav",
+   "beds": "stems/r10/beds.wav",
+   "fx": "stems/r10/fx.wav"
+  }
+ }
+}

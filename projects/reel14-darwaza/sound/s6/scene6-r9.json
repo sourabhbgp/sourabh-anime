@@ -1,0 +1,46 @@
+{
+ "version": "scene 6 r9 (BUILD-R9-BRIEF.md)",
+ "length_s": 7.2,
+ "frames": 216,
+ "cut_s": 2.9,
+ "hook_master_db": 4.7,
+ "lufs_hook_r6": -14.8,
+ "lufs_hook_v2": -13.6,
+ "v7c_gain_db": -5.9,
+ "times": {
+  "cut_out_snap": 2.9,
+  "boy_words": [
+   3.27,
+   5.41
+  ],
+  "bell_stop_lift": 5.51,
+  "run": 5.63,
+  "h7": 5.466666666666667,
+  "h8": 6.2,
+  "end": 7.2,
+  "words": 0.2,
+  "thud": 1.567
+ },
+ "lines": [
+  {
+   "key": "s6 hook",
+   "text": "aa rahi hoon!",
+   "at": 0.2,
+   "end": 1.02
+  },
+  {
+   "key": "s6 boy",
+   "text": "Aa rahi hai! Bhaag, bhaag!",
+   "at": 3.27,
+   "end": 5.41
+  }
+ ],
+ "files": {
+  "stems": {
+   "hook-voice": "stems/r9/hook-voice.wav",
+   "hook-scene": "stems/r9/hook-scene.wav",
+   "outside": "stems/r9/outside.wav"
+  }
+ },
+ "note": "stems at the hook's pre-master level: the reel mix adds them at the hook gain, no glue (as the hook)"
+}

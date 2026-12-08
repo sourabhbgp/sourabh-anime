@@ -1,0 +1,37 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S8-01i",
+   "out": "projects/reel14-darwaza/board/frames/S8-01i.png",
+   "note": "in-between 01a > 01b: cloth falling back, hands moving to the shoes",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S8-01a.png",
+    "projects/reel14-darwaza/board/frames/S8-01b.png"
+   ],
+   "prompt": "EDIT image 1 (our frame) into the IN-BETWEEN drawing halfway between image 1 and image 2. Keep EVERYTHING identical to image 1: the same camera, framing, background, light, colours, drawing style (clean ink outlines, flat cel colour) and every object in the same place and size. No text. Change only the cloth and her hands: the cream floral cloth halfway folded back (between its state in image 1 and its flat open state in image 2), the shoes mostly uncovered and still resting on the cloth; her two hands halfway between their places in image 1 and image 2, moving toward the shoes, fingers relaxed and opening to take them. Old woman's hands: thin, lightly veined, short plain nails, no rings, no bangles, five fingers on each hand."
+  },
+  {
+   "id": "S8-05i",
+   "out": "projects/reel14-darwaza/board/frames/S8-05i.png",
+   "note": "in-between 05a > 05b: stopping and turning to her",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S8-05b.png",
+    "projects/reel14-darwaza/board/frames/S8-05a.png"
+   ],
+   "prompt": "EDIT image 1 (our frame) into the IN-BETWEEN drawing halfway between image 2 (the boys walking toward picture left) and image 1 (the boys stopped, turned toward picture left, wary). Keep EVERYTHING identical to image 1: the same camera, framing, background, light, colours, drawing style (clean ink outlines, flat cel colour) and every object in the same place and size. No text. The same three boys (same faces, hair, clothes, chappals, same size in the frame). Change only their poses: they are just STOPPING: the back foot coming forward to land next to the front foot, bodies turning from profile toward three-quarter facing picture left, arms ending their swing; the ringleader's smile fading into a wary look, eyes on her at picture left; the curly boy and the smallest slowing behind him. Each boy halfway between his place in image 2 and in image 1."
+  },
+  {
+   "id": "S8-06a-o",
+   "out": "projects/reel14-darwaza/art/s8/S8-06a-o-raw.png",
+   "note": "mouth: ringleader open nervous laugh",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S8-06a.png"
+   ],
+   "prompt": "EDIT image 1 (our frame). Keep EVERYTHING identical to image 1: the same camera, framing, background, light, colours, drawing style (clean ink outlines, flat cel colour) and every object in the same place and size. No text. Change ONLY the mouth of the boy in the red t-shirt (the front boy): open in a nervous half laugh as he says a word, the mouth open about a third of its width, upper teeth visible, the corners still pulled wide in the nervous grin. His eyes, eyebrows, head, hair, hands, body and the other two boys exactly as image 1, pixel for pixel."
+  }
+ ]
+}

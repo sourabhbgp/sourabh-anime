@@ -1,0 +1,51 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S10-06a-n",
+   "out": "projects/reel14-darwaza/art/r12b/raw/S10-06a-n.png",
+   "refs": [
+    "projects/reel14-darwaza/art/r12b/in/S10-06b-n2.png",
+    "projects/reel14-darwaza/art/r12b/in/S10-06a-mir-crop.png"
+   ],
+   "prompt": "EDIT image 1. Change ONLY her and the door leaf: she stands UPRIGHT just inside the doorway, seen from behind (her pose as in image 2), her LEFT hand (picture right) on the door's lever, pulling the door open; her other arm down at her side. The wooden door leaf on the picture right is only HALF open: swung inward about 45 degrees, its free edge with the lever near the middle-right of the picture, so it hides more of the right part of the doorway than in image 1. Keep every other pixel of image 1 identical: the doorway, the plaster porch, the ceiling lamp, the steps going down, the gate, the lane, the sky, the doormat, the floor, her white bun and her saree colours. She is the same old woman (Mummy, white hair in a bun, pink saree with maroon border, the pallu over her LEFT shoulder which is picture left, maroon blouse), same size, seen from behind. The door is hinged on the picture RIGHT. Same anime style, same line weight and colours as image 1, do not simplify. No text."
+  },
+  {
+   "id": "S10-06-i1",
+   "out": "projects/reel14-darwaza/art/r12b/raw/S10-06-i1.png",
+   "refs": [
+    "projects/reel14-darwaza/art/r12b/in/S10-06b-n2.png",
+    "projects/reel14-darwaza/art/r12b/in/S10-06a-mir-crop.png"
+   ],
+   "prompt": "EDIT image 1. Change ONLY her and the door leaf: her LEFT hand (picture right) has just let go of the door lever and is coming forward, her body starts to bend forward a little (about 20 degrees), head starting to lower, the other arm beginning to come forward. The wooden door leaf on the picture right is swung further open than in image 2 but not yet fully: about 70 degrees, still swinging (its free edge a little left of where it is in image 1). Keep every other pixel of image 1 identical: the doorway, the plaster porch, the ceiling lamp, the steps going down, the gate, the lane, the sky, the doormat, the floor, her white bun and her saree colours. She is the same old woman (Mummy, white hair in a bun, pink saree with maroon border, the pallu over her LEFT shoulder which is picture left, maroon blouse), same size, seen from behind. The door is hinged on the picture RIGHT. Same anime style, same line weight and colours as image 1, do not simplify. No text."
+  },
+  {
+   "id": "S10-06-i2",
+   "out": "projects/reel14-darwaza/art/r12b/raw/S10-06-i2.png",
+   "refs": [
+    "projects/reel14-darwaza/art/r12b/in/S10-06b-n2.png",
+    "projects/reel14-darwaza/art/r12b/in/S10-06a-mir-crop.png"
+   ],
+   "prompt": "EDIT image 1. Change ONLY her and the door leaf: she is bending forward (about 40 degrees), head lowering toward a child's height, both arms coming forward from her sides at hip height, hands opening. The wooden door leaf on the picture right is swung nearly fully open, almost as in image 1. Keep every other pixel of image 1 identical: the doorway, the plaster porch, the ceiling lamp, the steps going down, the gate, the lane, the sky, the doormat, the floor, her white bun and her saree colours. She is the same old woman (Mummy, white hair in a bun, pink saree with maroon border, the pallu over her LEFT shoulder which is picture left, maroon blouse), same size, seen from behind. The door is hinged on the picture RIGHT. Same anime style, same line weight and colours as image 1, do not simplify. No text."
+  },
+  {
+   "id": "S10-06-i3",
+   "out": "projects/reel14-darwaza/art/r12b/raw/S10-06-i3.png",
+   "refs": [
+    "projects/reel14-darwaza/art/r12b/in/S10-06b-n2.png"
+   ],
+   "prompt": "EDIT image 1. Change ONLY her arms and head: she bends forward as in image 1, both arms reaching out and going DOWN, hands opening, a little higher and closer to her body than in image 1 (about 60 px higher), head bent down. The door leaf stays exactly as in image 1. Keep every other pixel of image 1 identical: the doorway, the plaster porch, the ceiling lamp, the steps going down, the gate, the lane, the sky, the doormat, the floor, her white bun and her saree colours. She is the same old woman (Mummy, white hair in a bun, pink saree with maroon border, the pallu over her LEFT shoulder which is picture left, maroon blouse), same size, seen from behind. The door is hinged on the picture RIGHT. Same anime style, same line weight and colours as image 1, do not simplify. No text."
+  },
+  {
+   "id": "S10-06c-n",
+   "out": "projects/reel14-darwaza/art/r12b/raw/S10-06c-n.png",
+   "refs": [
+    "projects/reel14-darwaza/art/r12b/in/S10-06b-n2.png"
+   ],
+   "prompt": "EDIT image 1. Change ONLY her head and neck: still bent forward with her arms out low exactly as in image 1, her head has lifted up from looking down and turns a little toward picture LEFT (the left door jamb), as if hearing someone there. The back of her head and her bun turn with it; her face stays hidden (seen from behind). Keep every other pixel of image 1 identical: the doorway, the plaster porch, the ceiling lamp, the steps going down, the gate, the lane, the sky, the doormat, the floor, her white bun and her saree colours. She is the same old woman (Mummy, white hair in a bun, pink saree with maroon border, the pallu over her LEFT shoulder which is picture left, maroon blouse), same size, seen from behind. The door is hinged on the picture RIGHT. Same anime style, same line weight and colours as image 1, do not simplify. No text."
+  }
+ ]
+}

@@ -1,0 +1,2030 @@
+{
+ "version": "r10 reel mix (BUILD-R10-BRIEF.md)",
+ "glue": {
+  "threshold_dbfs": -9.0,
+  "ratio": 2.0,
+  "attack_ms": 10.0,
+  "release_ms": 100,
+  "max_gr_db": 2.7
+ },
+ "voice_peak_control": {
+  "over_speech_rms_db": 12.0,
+  "max_gr_db": 7.6
+ },
+ "limiter_after_hook": {
+  "glued_peak_dbfs": 6.1,
+  "max_gr_db": 8.0,
+  "at": 83.05
+ },
+ "length_s": 185.6,
+ "frames": 5568,
+ "offsets": {
+  "hook": 0.0,
+  "s2": 6.733,
+  "s3": 18.333,
+  "s4": 46.6,
+  "s5": 60.8,
+  "s6": 81.467,
+  "s7": 88.667,
+  "s8": 96.6,
+  "s9": 112.1,
+  "s10": 132.2,
+  "end": 185.6
+ },
+ "trims_db": {
+  "s3": -5.1,
+  "s4": -4.9,
+  "s5": -3.2,
+  "s7": 0.9,
+  "s8": -2.9,
+  "s9": -2.2,
+  "s10": -3.2
+ },
+ "master_gain_db": 4.6,
+ "pre_limiter_peak_dbfs": 6.4,
+ "lufs": -14.1,
+ "true_peak_dbtp": -1.9,
+ "speech_rms_db": -14.1,
+ "music_gain_db": -2.0,
+ "music_under_speech_db": 24.7,
+ "music_in_gaps_under_speech_db": 13.3,
+ "lines": [
+  {
+   "line": "hook",
+   "text": "aa rahi hoon!",
+   "at": 0.2,
+   "end": 1.02,
+   "voice_db": -11.2,
+   "music_under": 228.8,
+   "scene_under": 6.3,
+   "phone_band_snr": 17.0,
+   "music_100ms_max_step": 0.0
+  },
+  {
+   "line": "s2",
+   "text": "Ghanti tod doge kya! Ungli hatao!",
+   "at": 8.933,
+   "end": 11.593,
+   "voice_db": -11.4,
+   "music_under": 18.8,
+   "scene_under": 11.1,
+   "phone_band_snr": 9.1,
+   "music_100ms_max_step": 5.5
+  },
+  {
+   "line": "s3 LA",
+   "text": "Mummy, flight chhoot jayegi!",
+   "at": 20.433,
+   "end": 22.183,
+   "voice_db": -14.5,
+   "music_under": 17.2,
+   "scene_under": 15.2,
+   "phone_band_snr": 10.7,
+   "music_100ms_max_step": 6.3
+  },
+  {
+   "line": "s3 L1",
+   "text": "Beta, ek baar gale toh...",
+   "at": 23.133,
+   "end": 25.483,
+   "voice_db": -12.2,
+   "music_under": 19.3,
+   "scene_under": 14.7,
+   "phone_band_snr": 10.9,
+   "music_100ms_max_step": 3.6
+  },
+  {
+   "line": "s3 LB",
+   "text": "Pahunch ke phone karta hoon.",
+   "at": 27.133,
+   "end": 28.093,
+   "voice_db": -13.8,
+   "music_under": 16.0,
+   "scene_under": 17.2,
+   "phone_band_snr": 12.9,
+   "music_100ms_max_step": 2.7
+  },
+  {
+   "line": "s3 L3",
+   "text": "Aaoge toh ghanti aaram se bajana!",
+   "at": 33.983,
+   "end": 36.613,
+   "voice_db": -13.3,
+   "music_under": 17.4,
+   "scene_under": 15.4,
+   "phone_band_snr": 13.4,
+   "music_100ms_max_step": 6.7
+  },
+  {
+   "line": "s3 L4a",
+   "text": "(laugh) Bilkul nahi!",
+   "at": 36.713,
+   "end": 38.343,
+   "voice_db": -13.2,
+   "music_under": 19.3,
+   "scene_under": 16.8,
+   "phone_band_snr": 12.2,
+   "music_100ms_max_step": 6.7
+  },
+  {
+   "line": "s3 L4b",
+   "text": "Jab tak daantogi nahi, ungli nahi hataunga!",
+   "at": 38.343,
+   "end": 41.063,
+   "voice_db": -14.9,
+   "music_under": 15.3,
+   "scene_under": 13.1,
+   "phone_band_snr": 9.8,
+   "music_100ms_max_step": 7.1
+  },
+  {
+   "line": "s4 A",
+   "text": "Mummy! Pahunch gaya!",
+   "at": 51.267,
+   "end": 52.827,
+   "voice_db": -12.6,
+   "music_under": 15.4,
+   "scene_under": 25.4,
+   "phone_band_snr": 12.5,
+   "music_100ms_max_step": 3.9
+  },
+  {
+   "line": "s4 B",
+   "text": "Aur haan, khaana bhi kha liya!",
+   "at": 54.867,
+   "end": 56.817,
+   "voice_db": -12.8,
+   "music_under": 14.8,
+   "scene_under": 28.4,
+   "phone_band_snr": 14.2,
+   "music_100ms_max_step": 11.0
+  },
+  {
+   "line": "s5 phone",
+   "text": "Beta, is saal toh aaoge na?",
+   "at": 63.9,
+   "end": 66.133,
+   "voice_db": -12.7,
+   "music_under": 20.0,
+   "scene_under": 25.3,
+   "phone_band_snr": 16.8,
+   "music_100ms_max_step": 6.8
+  },
+  {
+   "line": "s5 beta",
+   "text": "Dekhta hoon, Mummy... meeting shuru ho rahi hai, kal karta hoon.",
+   "at": 66.9,
+   "end": 70.467,
+   "voice_db": -13.3,
+   "music_under": 17.9,
+   "scene_under": 30.1,
+   "phone_band_snr": 12.8,
+   "music_100ms_max_step": 5.7
+  },
+  {
+   "line": "s5 mummy",
+   "text": "Haan haan, tum kaam karo. Main kahan bhaagi ja rahi hoon.",
+   "at": 71.267,
+   "end": 75.767,
+   "voice_db": -12.8,
+   "music_under": 13.7,
+   "scene_under": 32.0,
+   "phone_band_snr": 8.0,
+   "music_100ms_max_step": 9.5
+  },
+  {
+   "line": "s6 hook",
+   "text": "aa rahi hoon!",
+   "at": 81.667,
+   "end": 82.487,
+   "voice_db": -11.2,
+   "music_under": 228.8,
+   "scene_under": 6.3,
+   "phone_band_snr": 17.0,
+   "music_100ms_max_step": 0.0
+  },
+  {
+   "line": "s6 boy",
+   "text": "Aa rahi hai! Bhaag, bhaag!",
+   "at": 84.737,
+   "end": 86.877,
+   "voice_db": NaN,
+   "music_under": NaN,
+   "scene_under": NaN,
+   "phone_band_snr": -221.8,
+   "music_100ms_max_step": 0.0
+  },
+  {
+   "line": "s7 beta",
+   "text": "Beta...?",
+   "at": 90.317,
+   "end": 91.007,
+   "voice_db": -14.2,
+   "music_under": 88.8,
+   "scene_under": 28.6,
+   "phone_band_snr": 27.7,
+   "music_100ms_max_step": 137.7
+  },
+  {
+   "line": "s7 ungli",
+   "text": "Abhi toh daanta bhi nahi... ungli kyun hata li?",
+   "at": 91.857,
+   "end": 95.097,
+   "voice_db": -11.4,
+   "music_under": 23.4,
+   "scene_under": 33.0,
+   "phone_band_snr": 17.3,
+   "music_100ms_max_step": 5.1
+  },
+  {
+   "line": "s8 m1",
+   "text": "Suno!",
+   "at": 103.733,
+   "end": 104.293,
+   "voice_db": -12.5,
+   "music_under": 19.6,
+   "scene_under": 28.1,
+   "phone_band_snr": 17.9,
+   "music_100ms_max_step": 2.7
+  },
+  {
+   "line": "s8 m2",
+   "text": "Mera Beta nahi dikha?",
+   "at": 104.667,
+   "end": 105.997,
+   "voice_db": -12.7,
+   "music_under": 16.0,
+   "scene_under": 27.3,
+   "phone_band_snr": 12.9,
+   "music_100ms_max_step": 10.5
+  },
+  {
+   "line": "s8 m3",
+   "text": "Tumhare saath hi padhta hai.",
+   "at": 106.3,
+   "end": 107.84,
+   "voice_db": -11.2,
+   "music_under": 20.8,
+   "scene_under": 32.5,
+   "phone_band_snr": 18.3,
+   "music_100ms_max_step": 8.9
+  },
+  {
+   "line": "s8 boy",
+   "text": "(laugh) Pagal Dadi!",
+   "at": 108.267,
+   "end": 109.867,
+   "voice_db": -15.1,
+   "music_under": 19.3,
+   "scene_under": 26.2,
+   "phone_band_snr": 15.0,
+   "music_100ms_max_step": 4.0
+  },
+  {
+   "line": "s9 beta",
+   "text": "Mummy, two minute hain bas.",
+   "at": 114.133,
+   "end": 115.833,
+   "voice_db": -12.4,
+   "music_under": 227.6,
+   "scene_under": 46.0,
+   "phone_band_snr": 43.5,
+   "music_100ms_max_step": 0.0
+  },
+  {
+   "line": "s9 mummy",
+   "text": "Beta! School ki chhutti ho gayi?",
+   "at": 116.267,
+   "end": 118.7,
+   "voice_db": -11.7,
+   "music_under": 228.3,
+   "scene_under": 228.3,
+   "phone_band_snr": 225.2,
+   "music_100ms_max_step": 0.0
+  },
+  {
+   "line": "s9 phone1",
+   "text": "Seedha ghar aana... aur ghanti aaram se bajana!",
+   "at": 119.233,
+   "end": 123.433,
+   "voice_db": -13.2,
+   "music_under": 226.8,
+   "scene_under": 39.5,
+   "phone_band_snr": 39.2,
+   "music_100ms_max_step": 0.0
+  },
+  {
+   "line": "s9 beta2",
+   "text": "...Mummy?",
+   "at": 124.5,
+   "end": 125.2,
+   "voice_db": -12.8,
+   "music_under": 227.2,
+   "scene_under": 43.2,
+   "phone_band_snr": 39.0,
+   "music_100ms_max_step": 0.0
+  },
+  {
+   "line": "s9 phone2",
+   "text": "Rakhti hoon, Beta. Tumhare aane se pehle bahut kaam hai.",
+   "at": 125.733,
+   "end": 129.567,
+   "voice_db": -12.8,
+   "music_under": 227.2,
+   "scene_under": 46.1,
+   "phone_band_snr": 44.0,
+   "music_100ms_max_step": 0.0
+  },
+  {
+   "line": "s10 mummy-aa-gaya",
+   "text": "Aa gaya! Mera Beta aa gaya!",
+   "at": 139.4,
+   "end": 141.71,
+   "voice_db": -12.0,
+   "music_under": 228.0,
+   "scene_under": 16.2,
+   "phone_band_snr": 14.9,
+   "music_100ms_max_step": 0.0
+  },
+  {
+   "line": "s10 beta-daantogi",
+   "text": "[laughs softly] Daantogi nahi?",
+   "at": 147.2,
+   "end": 149.71,
+   "voice_db": -12.7,
+   "music_under": 227.3,
+   "scene_under": 18.6,
+   "phone_band_snr": 9.1,
+   "music_100ms_max_step": 0.0
+  },
+  {
+   "line": "s10 mummy-aap-kaun",
+   "text": "Ji... aap kaun?",
+   "at": 150.333,
+   "end": 152.363,
+   "voice_db": -11.6,
+   "music_under": 228.4,
+   "scene_under": 37.6,
+   "phone_band_snr": 33.9,
+   "music_100ms_max_step": 0.0
+  },
+  {
+   "line": "s10 beta-pehchaana",
+   "text": "Mummy... pehchaana nahi? Sourabh... tumhara Beta.",
+   "at": 153.667,
+   "end": 158.147,
+   "voice_db": -12.5,
+   "music_under": 227.5,
+   "scene_under": 33.6,
+   "phone_band_snr": 34.0,
+   "music_100ms_max_step": 0.0
+  },
+  {
+   "line": "s10 mummy-itna-sa",
+   "text": "[laughs softly] Mera Beta? Woh toh itna sa hai.",
+   "at": 158.767,
+   "end": 162.867,
+   "voice_db": -11.4,
+   "music_under": 228.6,
+   "scene_under": 34.0,
+   "phone_band_snr": 34.3,
+   "music_100ms_max_step": 0.0
+  },
+  {
+   "line": "s10 mummy-ghanti-mat",
+   "text": "Aur aap ghanti aise mat bajaya kijiye... mujhe laga woh aa gaya.",
+   "at": 163.433,
+   "end": 167.873,
+   "voice_db": -11.9,
+   "music_under": 228.1,
+   "scene_under": 31.4,
+   "phone_band_snr": 34.0,
+   "music_100ms_max_step": 0.0
+  },
+  {
+   "line": "s10 beta-crying",
+   "text": "[crying] ... [sobs] ...",
+   "at": 170.467,
+   "end": 172.297,
+   "voice_db": -14.8,
+   "music_under": 38.2,
+   "scene_under": 24.3,
+   "phone_band_snr": 15.6,
+   "music_100ms_max_step": 4.6
+  },
+  {
+   "line": "s10 mummy-ghar-jaiye",
+   "text": "Ghar jaiye, Beta. Aapki Maa raah dekh rahi hogi.",
+   "at": 173.767,
+   "end": 177.687,
+   "voice_db": -12.4,
+   "music_under": 18.9,
+   "scene_under": 30.4,
+   "phone_band_snr": 12.7,
+   "music_100ms_max_step": 19.8
+  }
+ ],
+ "music_over_scene_300_4k": {
+  "S3 arms open (02f, no line)": {
+   "window": [
+    25.58,
+    26.98
+   ],
+   "music_over_scene_db": 3.5
+  },
+  "S3 empty step to slam": {
+   "window": [
+    28.98,
+    31.48
+   ],
+   "music_over_scene_db": 8.6
+  },
+  "S3 05c hold": {
+   "window": [
+    43.08,
+    46.58
+   ],
+   "music_over_scene_db": 21.7
+  },
+  "S4 plane (1)": {
+   "window": [
+    47.0,
+    48.27
+   ],
+   "music_over_scene_db": 18.2
+  },
+  "S4 flight (1b)": {
+   "window": [
+    48.93,
+    50.27
+   ],
+   "music_over_scene_db": 17.1
+  },
+  "S4 her silent relief": {
+   "window": [
+    53.73,
+    54.87
+   ],
+   "music_over_scene_db": 17.1
+  },
+  "S4 relief hold": {
+   "window": [
+    56.82,
+    60.8
+   ],
+   "music_over_scene_db": 21.8
+  },
+  "S5 waiting (shot 1)": {
+   "window": [
+    61.8,
+    63.0
+   ],
+   "music_over_scene_db": 13.1
+  },
+  "S5 screen + next evening hold": {
+   "window": [
+    76.27,
+    80.67
+   ],
+   "music_over_scene_db": 22.0
+  },
+  "S7 hold": {
+   "window": [
+    95.1,
+    96.6
+   ],
+   "music_over_scene_db": 20.7
+  },
+  "S8 trunk + face (no line)": {
+   "window": [
+    97.6,
+    100.6
+   ],
+   "music_over_scene_db": 63.9
+  },
+  "S8 her hold": {
+   "window": [
+    110.5,
+    112.1
+   ],
+   "music_over_scene_db": 17.2
+  },
+  "S10 bow (sobs)": {
+   "window": [
+    172.47,
+    173.17
+   ],
+   "music_over_scene_db": 10.1
+  },
+  "S10 lane look": {
+   "window": [
+    178.2,
+    180.6
+   ],
+   "music_over_scene_db": 33.4
+  },
+  "S10 last picture": {
+   "window": [
+    180.6,
+    184.6
+   ],
+   "music_over_scene_db": 36.5
+  }
+ },
+ "worst_dip": {
+  "sec": "71-72",
+  "music_db": -33.7,
+  "median10": -29.0,
+  "dip": 4.8,
+  "speech_share": 1.0,
+  "duck_db": -5.0
+ },
+ "dip_table": [
+  {
+   "sec": "9-10",
+   "music_db": -31.6,
+   "median10": -30.4,
+   "dip": 1.1,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "10-11",
+   "music_db": -29.2,
+   "median10": -29.8,
+   "dip": -0.6,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "11-12",
+   "music_db": -30.4,
+   "median10": -29.2,
+   "dip": 1.2,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "12-13",
+   "music_db": -32.0,
+   "median10": -28.6,
+   "dip": 3.4,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "13-14",
+   "music_db": -27.9,
+   "median10": -28.0,
+   "dip": -0.1,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "14-15",
+   "music_db": -31.7,
+   "median10": -27.9,
+   "dip": 3.9,
+   "speech_share": 0.4,
+   "duck_db": -4.6
+  },
+  {
+   "sec": "15-16",
+   "music_db": -27.9,
+   "median10": -27.9,
+   "dip": 0.0,
+   "speech_share": 0.0,
+   "duck_db": -1.3
+  },
+  {
+   "sec": "16-17",
+   "music_db": -27.3,
+   "median10": -27.9,
+   "dip": -0.6,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "17-18",
+   "music_db": -26.4,
+   "median10": -27.9,
+   "dip": -1.5,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "18-19",
+   "music_db": -24.7,
+   "median10": -27.9,
+   "dip": -3.2,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "19-20",
+   "music_db": -23.9,
+   "median10": -28.3,
+   "dip": -4.4,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "20-21",
+   "music_db": -28.3,
+   "median10": -28.3,
+   "dip": 0.0,
+   "speech_share": 0.7,
+   "duck_db": -5.7
+  },
+  {
+   "sec": "21-22",
+   "music_db": -33.8,
+   "median10": -30.8,
+   "dip": 3.0,
+   "speech_share": 1.0,
+   "duck_db": -7.0
+  },
+  {
+   "sec": "22-23",
+   "music_db": -31.2,
+   "median10": -30.8,
+   "dip": 0.3,
+   "speech_share": 1.0,
+   "duck_db": -6.3
+  },
+  {
+   "sec": "23-24",
+   "music_db": -31.3,
+   "median10": -30.8,
+   "dip": 0.5,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "24-25",
+   "music_db": -31.3,
+   "median10": -30.8,
+   "dip": 0.5,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "25-26",
+   "music_db": -32.2,
+   "median10": -30.8,
+   "dip": 1.4,
+   "speech_share": 0.68,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "26-27",
+   "music_db": -30.8,
+   "median10": -30.8,
+   "dip": 0.0,
+   "speech_share": 0.14,
+   "duck_db": -4.3
+  },
+  {
+   "sec": "27-28",
+   "music_db": -29.7,
+   "median10": -30.3,
+   "dip": -0.6,
+   "speech_share": 1.0,
+   "duck_db": -7.0
+  },
+  {
+   "sec": "28-29",
+   "music_db": -30.3,
+   "median10": -29.7,
+   "dip": 0.6,
+   "speech_share": 0.22,
+   "duck_db": -6.0
+  },
+  {
+   "sec": "29-30",
+   "music_db": -26.8,
+   "median10": -28.7,
+   "dip": -1.9,
+   "speech_share": 0.0,
+   "duck_db": -2.6
+  },
+  {
+   "sec": "30-31",
+   "music_db": -20.4,
+   "median10": -28.7,
+   "dip": -8.3,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "31-32",
+   "music_db": -22.0,
+   "median10": -28.7,
+   "dip": -6.7,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "32-33",
+   "music_db": -17.9,
+   "median10": -28.7,
+   "dip": -10.9,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "33-34",
+   "music_db": -19.2,
+   "median10": -28.7,
+   "dip": -9.5,
+   "speech_share": 0.16,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "34-35",
+   "music_db": -28.7,
+   "median10": -28.7,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -8.0
+  },
+  {
+   "sec": "35-36",
+   "music_db": -32.4,
+   "median10": -29.2,
+   "dip": 3.2,
+   "speech_share": 1.0,
+   "duck_db": -8.0
+  },
+  {
+   "sec": "36-37",
+   "music_db": -33.6,
+   "median10": -29.2,
+   "dip": 4.3,
+   "speech_share": 1.0,
+   "duck_db": -8.0
+  },
+  {
+   "sec": "37-38",
+   "music_db": -31.7,
+   "median10": -29.2,
+   "dip": 2.5,
+   "speech_share": 1.0,
+   "duck_db": -5.4
+  },
+  {
+   "sec": "38-39",
+   "music_db": -29.2,
+   "median10": -29.2,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "39-40",
+   "music_db": -31.9,
+   "median10": -29.2,
+   "dip": 2.6,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "40-41",
+   "music_db": -30.9,
+   "median10": -29.2,
+   "dip": 1.7,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "41-42",
+   "music_db": -24.6,
+   "median10": -24.6,
+   "dip": 0.0,
+   "speech_share": 0.2,
+   "duck_db": -4.0
+  },
+  {
+   "sec": "42-43",
+   "music_db": -19.6,
+   "median10": -19.6,
+   "dip": 0.0,
+   "speech_share": 0.0,
+   "duck_db": -0.6
+  },
+  {
+   "sec": "43-44",
+   "music_db": -17.6,
+   "median10": -19.6,
+   "dip": -2.0,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "44-45",
+   "music_db": -17.0,
+   "median10": -19.6,
+   "dip": -2.6,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "45-46",
+   "music_db": -18.0,
+   "median10": -19.6,
+   "dip": -1.6,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "46-47",
+   "music_db": -16.6,
+   "median10": -19.6,
+   "dip": -3.0,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "47-48",
+   "music_db": -18.9,
+   "median10": -19.6,
+   "dip": -0.7,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "48-49",
+   "music_db": -22.4,
+   "median10": -19.8,
+   "dip": 2.6,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "49-50",
+   "music_db": -20.7,
+   "median10": -20.7,
+   "dip": 0.0,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "50-51",
+   "music_db": -19.8,
+   "median10": -22.4,
+   "dip": -2.6,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "51-52",
+   "music_db": -26.2,
+   "median10": -26.0,
+   "dip": 0.2,
+   "speech_share": 0.88,
+   "duck_db": -7.0
+  },
+  {
+   "sec": "52-53",
+   "music_db": -30.2,
+   "median10": -26.0,
+   "dip": 4.3,
+   "speech_share": 1.0,
+   "duck_db": -7.0
+  },
+  {
+   "sec": "53-54",
+   "music_db": -26.0,
+   "median10": -26.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.1
+  },
+  {
+   "sec": "54-55",
+   "music_db": -26.6,
+   "median10": -26.0,
+   "dip": 0.6,
+   "speech_share": 1.0,
+   "duck_db": -7.0
+  },
+  {
+   "sec": "55-56",
+   "music_db": -28.2,
+   "median10": -26.0,
+   "dip": 2.2,
+   "speech_share": 1.0,
+   "duck_db": -7.0
+  },
+  {
+   "sec": "56-57",
+   "music_db": -26.7,
+   "median10": -26.0,
+   "dip": 0.7,
+   "speech_share": 0.94,
+   "duck_db": -7.0
+  },
+  {
+   "sec": "57-58",
+   "music_db": -22.9,
+   "median10": -23.1,
+   "dip": -0.2,
+   "speech_share": 0.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "58-59",
+   "music_db": -21.5,
+   "median10": -23.0,
+   "dip": -1.5,
+   "speech_share": 0.0,
+   "duck_db": -1.7
+  },
+  {
+   "sec": "59-60",
+   "music_db": -17.8,
+   "median10": -23.0,
+   "dip": -5.2,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "60-61",
+   "music_db": -20.7,
+   "median10": -23.0,
+   "dip": -2.3,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "61-62",
+   "music_db": -20.6,
+   "median10": -23.0,
+   "dip": -2.4,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "62-63",
+   "music_db": -23.1,
+   "median10": -23.0,
+   "dip": 0.1,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "63-64",
+   "music_db": -23.0,
+   "median10": -23.1,
+   "dip": -0.1,
+   "speech_share": 0.24,
+   "duck_db": -7.0
+  },
+  {
+   "sec": "64-65",
+   "music_db": -31.4,
+   "median10": -28.9,
+   "dip": 2.5,
+   "speech_share": 1.0,
+   "duck_db": -7.0
+  },
+  {
+   "sec": "65-66",
+   "music_db": -34.3,
+   "median10": -29.8,
+   "dip": 4.5,
+   "speech_share": 1.0,
+   "duck_db": -7.0
+  },
+  {
+   "sec": "66-67",
+   "music_db": -32.4,
+   "median10": -31.4,
+   "dip": 1.0,
+   "speech_share": 1.0,
+   "duck_db": -6.1
+  },
+  {
+   "sec": "67-68",
+   "music_db": -28.9,
+   "median10": -31.4,
+   "dip": -2.5,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "68-69",
+   "music_db": -32.3,
+   "median10": -31.4,
+   "dip": 0.9,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "69-70",
+   "music_db": -34.5,
+   "median10": -31.4,
+   "dip": 3.1,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "70-71",
+   "music_db": -29.8,
+   "median10": -29.8,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "71-72",
+   "music_db": -33.7,
+   "median10": -29.0,
+   "dip": 4.8,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "72-73",
+   "music_db": -23.8,
+   "median10": -28.9,
+   "dip": -5.1,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "73-74",
+   "music_db": -27.8,
+   "median10": -27.8,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "74-75",
+   "music_db": -29.0,
+   "median10": -25.6,
+   "dip": 3.4,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "75-76",
+   "music_db": -24.6,
+   "median10": -25.6,
+   "dip": -0.9,
+   "speech_share": 0.9,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "76-77",
+   "music_db": -25.6,
+   "median10": -25.6,
+   "dip": 0.0,
+   "speech_share": 0.0,
+   "duck_db": -3.0
+  },
+  {
+   "sec": "77-78",
+   "music_db": -19.9,
+   "median10": -25.6,
+   "dip": -5.7,
+   "speech_share": 0.0,
+   "duck_db": -0.0
+  },
+  {
+   "sec": "78-79",
+   "music_db": -21.1,
+   "median10": -27.8,
+   "dip": -6.8,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "79-80",
+   "music_db": -20.4,
+   "median10": -29.0,
+   "dip": -8.5,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "80-81",
+   "music_db": -29.9,
+   "median10": -29.9,
+   "dip": 0.0,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "81-82",
+   "music_db": -65.9,
+   "median10": -65.9,
+   "dip": 0.0,
+   "speech_share": 0.46,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "82-83",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "83-84",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "84-85",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 0.06,
+   "duck_db": -3.5
+  },
+  {
+   "sec": "85-86",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 0.0,
+   "duck_db": -0.2
+  },
+  {
+   "sec": "86-87",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "87-88",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "88-89",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "89-90",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 0.58,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "90-91",
+   "music_db": -104.8,
+   "median10": -104.8,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "91-92",
+   "music_db": -62.1,
+   "median10": -62.1,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "92-93",
+   "music_db": -47.3,
+   "median10": -47.3,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "93-94",
+   "music_db": -34.1,
+   "median10": -34.1,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "94-95",
+   "music_db": -32.1,
+   "median10": -32.1,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "95-96",
+   "music_db": -28.0,
+   "median10": -30.3,
+   "dip": -2.2,
+   "speech_share": 0.24,
+   "duck_db": -4.1
+  },
+  {
+   "sec": "96-97",
+   "music_db": -30.3,
+   "median10": -28.0,
+   "dip": 2.2,
+   "speech_share": 0.0,
+   "duck_db": -0.8
+  },
+  {
+   "sec": "97-98",
+   "music_db": -25.3,
+   "median10": -27.0,
+   "dip": -1.7,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "98-99",
+   "music_db": -27.0,
+   "median10": -27.0,
+   "dip": 0.0,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "99-100",
+   "music_db": -24.5,
+   "median10": -27.0,
+   "dip": -2.4,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "100-101",
+   "music_db": -25.2,
+   "median10": -27.0,
+   "dip": -1.8,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "101-102",
+   "music_db": -24.0,
+   "median10": -27.0,
+   "dip": -3.0,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "102-103",
+   "music_db": -26.1,
+   "median10": -27.0,
+   "dip": -0.9,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "103-104",
+   "music_db": -30.5,
+   "median10": -27.6,
+   "dip": 2.9,
+   "speech_share": 0.5,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "104-105",
+   "music_db": -33.1,
+   "median10": -30.5,
+   "dip": 2.6,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "105-106",
+   "music_db": -27.6,
+   "median10": -30.5,
+   "dip": -2.9,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "106-107",
+   "music_db": -32.7,
+   "median10": -30.5,
+   "dip": 2.2,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "107-108",
+   "music_db": -31.5,
+   "median10": -30.5,
+   "dip": 1.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "108-109",
+   "music_db": -33.7,
+   "median10": -31.5,
+   "dip": 2.2,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "109-110",
+   "music_db": -32.9,
+   "median10": -32.7,
+   "dip": 0.2,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "110-111",
+   "music_db": -26.3,
+   "median10": -32.7,
+   "dip": -6.4,
+   "speech_share": 0.02,
+   "duck_db": -3.4
+  },
+  {
+   "sec": "111-112",
+   "music_db": -23.4,
+   "median10": -32.9,
+   "dip": -9.5,
+   "speech_share": 0.0,
+   "duck_db": -0.1
+  },
+  {
+   "sec": "112-113",
+   "music_db": -27.6,
+   "median10": -33.7,
+   "dip": -6.1,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "113-114",
+   "music_db": -55.4,
+   "median10": -55.4,
+   "dip": 0.0,
+   "speech_share": 0.02,
+   "duck_db": -0.3
+  },
+  {
+   "sec": "114-115",
+   "music_db": -106.1,
+   "median10": -106.1,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "115-116",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "116-117",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "117-118",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "118-119",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "119-120",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -7.0
+  },
+  {
+   "sec": "120-121",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -7.0
+  },
+  {
+   "sec": "121-122",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -7.0
+  },
+  {
+   "sec": "122-123",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -7.0
+  },
+  {
+   "sec": "123-124",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -7.0
+  },
+  {
+   "sec": "124-125",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "125-126",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -7.0
+  },
+  {
+   "sec": "126-127",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -7.0
+  },
+  {
+   "sec": "127-128",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -7.0
+  },
+  {
+   "sec": "128-129",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -7.0
+  },
+  {
+   "sec": "129-130",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 0.64,
+   "duck_db": -7.0
+  },
+  {
+   "sec": "130-131",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 0.0,
+   "duck_db": -4.1
+  },
+  {
+   "sec": "131-132",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 0.0,
+   "duck_db": -0.8
+  },
+  {
+   "sec": "132-133",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "133-134",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "134-135",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "135-136",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "136-137",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "137-138",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "138-139",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "139-140",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 0.74,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "140-141",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "141-142",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 0.86,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "142-143",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 0.0,
+   "duck_db": -2.8
+  },
+  {
+   "sec": "143-144",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "144-145",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "145-146",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "146-147",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "147-148",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 0.92,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "148-149",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "149-150",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "150-151",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "151-152",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "152-153",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "153-154",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "154-155",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "155-156",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "156-157",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "157-158",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "158-159",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "159-160",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "160-161",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "161-162",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "162-163",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "163-164",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "164-165",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "165-166",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "166-167",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "167-168",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "168-169",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 0.0,
+   "duck_db": -3.3
+  },
+  {
+   "sec": "169-170",
+   "music_db": -240.0,
+   "median10": -240.0,
+   "dip": 0.0,
+   "speech_share": 0.0,
+   "duck_db": -0.1
+  },
+  {
+   "sec": "170-171",
+   "music_db": -64.5,
+   "median10": -64.5,
+   "dip": 0.0,
+   "speech_share": 0.66,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "171-172",
+   "music_db": -52.9,
+   "median10": -52.9,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "172-173",
+   "music_db": -40.1,
+   "median10": -40.1,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "173-174",
+   "music_db": -36.7,
+   "median10": -36.7,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "174-175",
+   "music_db": -32.4,
+   "median10": -33.1,
+   "dip": -0.7,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "175-176",
+   "music_db": -33.1,
+   "median10": -32.4,
+   "dip": 0.7,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "176-177",
+   "music_db": -31.3,
+   "median10": -31.3,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "177-178",
+   "music_db": -24.7,
+   "median10": -24.7,
+   "dip": 0.0,
+   "speech_share": 0.82,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "178-179",
+   "music_db": -24.0,
+   "median10": -24.0,
+   "dip": 0.0,
+   "speech_share": 0.0,
+   "duck_db": -2.7
+  },
+  {
+   "sec": "179-180",
+   "music_db": -18.4,
+   "median10": -22.4,
+   "dip": -4.0,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "180-181",
+   "music_db": -18.9,
+   "median10": -20.7,
+   "dip": -1.8,
+   "speech_share": 0.0,
+   "duck_db": -0.1
+  },
+  {
+   "sec": "181-182",
+   "music_db": -20.7,
+   "median10": -19.8,
+   "dip": 0.9,
+   "speech_share": 0.62,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "182-183",
+   "music_db": -18.4,
+   "median10": -18.9,
+   "dip": -0.5,
+   "speech_share": 0.0,
+   "duck_db": -2.0
+  },
+  {
+   "sec": "183-184",
+   "music_db": -18.5,
+   "median10": -18.7,
+   "dip": -0.2,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  }
+ ],
+ "score": {
+  "file": "score/score_v7.wav",
+  "clock": {
+   "bloom": 5.866,
+   "s2": 6.733,
+   "bell_dead": 11.733,
+   "jump": 12.733,
+   "shoes": 15.333,
+   "timejump": 18.333,
+   "s3": 22.283,
+   "arms_open": 24.983,
+   "feet": 26.983,
+   "empty_step": 28.983,
+   "slam": 31.483,
+   "tease": 33.583,
+   "L3": 33.983,
+   "cab": 37.013,
+   "switch": 40.083,
+   "smile_fails_05c": 43.083,
+   "s3_end": 46.6,
+   "s4": 46.6,
+   "flight": 48.6,
+   "airport": 50.267,
+   "her": 53.727,
+   "khaana": 54.867,
+   "mat_end": 56.817,
+   "s4_end": 60.8,
+   "s5": 60.8,
+   "his": 63.0,
+   "her_answer": 71.033,
+   "screen": 76.267,
+   "next_evening": 77.667,
+   "s5_hold": 78.467,
+   "dis56": 80.667,
+   "s6": 81.467,
+   "s7": 88.667,
+   "smile": 91.167,
+   "s7_line": 91.857,
+   "s7_hold": 95.097,
+   "s7_end": 96.597,
+   "s8": 96.6,
+   "s8_m1": 103.733,
+   "s8_m3_end": 107.833,
+   "s8_hold": 110.5,
+   "s8_end": 112.1,
+   "s9": 112.1,
+   "s10": 132.2,
+   "sobs": 170.467,
+   "pallu": 173.167,
+   "ghar_end": 177.7,
+   "lane": 178.2,
+   "last": 180.6,
+   "fade": 184.6,
+   "end": 185.6
+  },
+  "splices": [
+   [
+    12.579,
+    12.858999999999998
+   ],
+   [
+    31.253,
+    32.033
+   ],
+   [
+    52.073,
+    52.233
+   ],
+   [
+    56.083,
+    56.522999999999996
+   ],
+   [
+    61.833000000000006,
+    62.073
+   ]
+  ]
+ },
+ "files": {
+  "mix": "reel-r10.wav",
+  "stems": [
+   "stems/music.wav",
+   "stems/voice.wav",
+   "stems/scene.wav"
+  ]
+ }
+}

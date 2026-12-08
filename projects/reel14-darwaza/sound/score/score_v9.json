@@ -1,0 +1,24 @@
+{
+ "version": "score v9 (r12)",
+ "base": "sound/r11/stems/music.wav (score v8 as mixed in r11)",
+ "clock": "r12",
+ "speech_rms_db": -14.4,
+ "changes": [
+  "-6 dB 57.8-62.8",
+  "-6 dB 153.4-154.7",
+  "fade 65.3 > -40 dB at 67.6",
+  "cap -20.4 dB (400 ms RMS) 37.5-42.5 and 155-162.5 (r11 s)",
+  "tanpura drone Sa/Pa E, speech-30 dB, 120.0-148.6 r11 s, out for 'aap kaun'"
+ ],
+ "cut_windows_r11": [
+  [
+   5.45,
+   5.716666666666667
+  ],
+  [
+   6.45,
+   6.716666666666667
+  ]
+ ],
+ "drone_rms_db": -44.4
+}

@@ -1,0 +1,13 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "jobs": [
+  {
+   "id": "S0-doorstep-old",
+   "out": "projects/reel14-darwaza/board/frames/S0-doorstep-old.png",
+   "aspect": "9:16",
+   "refs": ["projects/reel14-darwaza/board/frames/S0-doorstep-old.png"],
+   "note": "fix: one bell only (the extra metal switch plate on the left pillar removed)",
+   "prompt": "EDIT image 1. Keep EVERYTHING identical: the same camera, composition, door, lamp, ivy, flower pot, steps, window, light, colours and drawing style, pixel for pixel where possible. Change ONLY one thing: on the short cream pillar at the lower LEFT (beside the steps, under the flower pot) there is a small square metal plate with a round button: REMOVE it completely and paint that spot as the same plain, slightly weathered cream pillar surface with the same light. The ONLY bell switch in the picture is the yellowed square switch on the wall to the RIGHT of the door: keep that one exactly as it is. No text, no logos."
+  }
+ ]
+}

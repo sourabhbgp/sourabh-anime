@@ -1,0 +1,47 @@
+{
+ "version": "scene 7 r9 (BUILD-R9-BRIEF.md)",
+ "length_s": 8.933333333333334,
+ "picture_end_s": 7.933333333333334,
+ "tail_s": 1.0,
+ "fps": 30,
+ "master_db": 4.4,
+ "lufs": -13.9,
+ "true_peak_dbfs": -3.4,
+ "times": {
+  "floor": 0.0,
+  "lift": 0.6,
+  "L": 0.9,
+  "beta_end": 2.34,
+  "smile": 2.5,
+  "L2": 3.19,
+  "line_end": 6.43,
+  "end": 7.93,
+  "cu": 3.066666666666667,
+  "hold": 6.433333333333334
+ },
+ "split_speech_s": 1.82,
+ "lines": [
+  {
+   "key": "s7 beta",
+   "text": "Beta...?",
+   "at": 1.65,
+   "end": 2.34
+  },
+  {
+   "key": "s7 ungli",
+   "text": "Abhi toh daanta bhi nahi... ungli kyun hata li?",
+   "at": 3.19,
+   "end": 6.43
+  }
+ ],
+ "sources": {
+  "room": "fs-635732 (hook src, file 70 s on)"
+ },
+ "files": {
+  "mix": "scene7-r9.wav",
+  "stems": {
+   "voice-mummy": "stems/r9/voice-mummy.wav",
+   "beds": "stems/r9/beds.wav"
+  }
+ }
+}

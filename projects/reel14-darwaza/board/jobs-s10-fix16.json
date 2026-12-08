@@ -1,0 +1,17 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S10-16b",
+   "out": "projects/reel14-darwaza/board/frames/S10-16b.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S10-16a.png"
+   ],
+   "note": "16b fix: her eyes look picture LEFT down the lane (were picture right)",
+   "prompt": "EDIT image 1 (a frame of our film: our mother in her doorway at dusk, from below, looking down to picture right). Keep EXACTLY the same camera, framing, composition, background, light, colours and drawing style, pixel for pixel outside the change. Her head, hair, bun, face shape, the mark, her shoulders, hand and saree stay exactly where they are (head locked); change ONLY her eyes, eyebrows and mouth: her irises move to the far LEFT corners of her eyes (picture LEFT, the opposite side from where she looked before) and a little UP: she looks past the camera far down the lane at picture left, as if watching for a child in a school uniform to come round the corner; eyelids open (iris fully visible), eyebrows softly up, a small soft hopeful look, lips closed, a tiny smile starting. Eyes dry, no tears, no red. Same anime drawing style as the attached frames of our film: clean ink outlines, flat cel colour with one or two shade tones, simple painted background in the same style. No text, no labels, no logos, no watermark, no borders."
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S8-03a",
+   "out": "projects/reel14-darwaza/board/frames/S8-03a.png",
+   "note": "03b edit: her hands set the shoes down side by side, toes to the door",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S8-03b.png",
+    "projects/reel14-darwaza/board/frames/S0-mummy68-bump.png"
+   ],
+   "prompt": "EDIT image 1 (our frame). Keep EVERYTHING identical to image 1: the same camera, framing, composition, background, light, colours, drawing style (clean ink outlines, flat cel colour) and every object in the same place and size. Change ONLY what follows. No text. ADD her two old hands (Mummy, about 68, image 2) coming down from the lower right of the frame, setting the shoes down: the right hand's fingers holding the right shoe at its heel collar, the left hand's fingers holding the left shoe at its heel collar, palms down, fingertips just touching the leather, the shoes already resting on the tile in EXACTLY the same place, size and angle as image 1. Her forearms enter from the bottom right edge of the frame, the maroon blouse sleeve edge and the rose-pink saree with the maroon border just visible at the bottom right corner; no face, no head in the frame. Warm porch light on the backs of her hands. Her hands are an old woman's hands: thin, lightly veined, soft wrinkles at the knuckles, short plain nails, no rings, no bangles, five fingers on each hand."
+  }
+ ]
+}

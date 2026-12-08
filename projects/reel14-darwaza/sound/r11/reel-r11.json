@@ -1,0 +1,772 @@
+{
+ "version": "r11 reel mix (BUILD-R11-BRIEF.md)",
+ "length_s": 162.5,
+ "frames": 4875,
+ "master_gain_db": 4.3,
+ "hook_gain_db": 4.3,
+ "lufs": -13.9,
+ "true_peak_dbtp": -1.9,
+ "music_gain_db": -2.0,
+ "speech_rms_db": -14.4,
+ "offsets_r11": {
+  "s2": 6.033,
+  "s3": 15.733,
+  "s4_dip": 41.5,
+  "her": 41.7,
+  "s5": 48.767,
+  "s6": 67.834,
+  "s7": 74.267,
+  "s8": 82.2,
+  "s9": 94.133,
+  "s10": 113.3,
+  "end": 162.5
+ },
+ "windows": {
+  "voice": {
+   "A1": [
+    5.1,
+    5.8
+   ],
+   "A2": [
+    6.733333333333333,
+    7.233333333333333
+   ],
+   "A3": [
+    12.333333333333334,
+    12.733333333333333
+   ],
+   "A4": [
+    16.833333333333332,
+    17.833333333333332
+   ],
+   "A5": [
+    19.4,
+    20.1
+   ],
+   "A6": [
+    22.266666666666666,
+    23.066666666666666
+   ],
+   "A7": [
+    41.1,
+    42.1
+   ],
+   "A8": [
+    46.8,
+    53.733333333333334
+   ],
+   "A9": [
+    62.36666666666667,
+    62.96666666666667
+   ],
+   "A10": [
+    62.96666666666667,
+    63.46666666666667
+   ],
+   "A11": [
+    80.96666666666667,
+    81.46666666666667
+   ],
+   "A12": [
+    87.9,
+    88.66666666666667
+   ],
+   "A13": [
+    96.8,
+    98.6
+   ],
+   "A14": [
+    100.6,
+    102.1
+   ],
+   "A15": [
+    104.4,
+    104.66666666666667
+   ],
+   "A16": [
+    113.1,
+    114.03333333333333
+   ],
+   "A17": [
+    133.4,
+    135.2
+   ],
+   "A18a": [
+    135.2,
+    135.66666666666666
+   ],
+   "A18b": [
+    136.66666666666666,
+    137.0
+   ],
+   "A19": [
+    141.96666666666667,
+    143.56666666666666
+   ]
+  },
+  "scene": {
+   "A1": [
+    5.1,
+    5.8
+   ],
+   "A2": [
+    6.733333333333333,
+    7.233333333333333
+   ],
+   "A3": [
+    12.333333333333334,
+    12.733333333333333
+   ],
+   "A4": [
+    16.833333333333332,
+    17.833333333333332
+   ],
+   "A5": [
+    19.4,
+    20.1
+   ],
+   "A6": [
+    22.733333333333334,
+    23.533333333333335
+   ],
+   "A7": [
+    41.1,
+    42.1
+   ],
+   "A8": [
+    46.8,
+    53.733333333333334
+   ],
+   "A9": [
+    62.36666666666667,
+    62.96666666666667
+   ],
+   "A10": [
+    62.96666666666667,
+    63.46666666666667
+   ],
+   "A11": [
+    80.96666666666667,
+    81.46666666666667
+   ],
+   "A12": [
+    87.9,
+    88.66666666666667
+   ],
+   "A13": [
+    96.8,
+    98.6
+   ],
+   "A14": [
+    100.6,
+    102.1
+   ],
+   "A15": [
+    104.4,
+    104.66666666666667
+   ],
+   "A16": [
+    113.1,
+    114.03333333333333
+   ],
+   "A17": [
+    133.4,
+    135.2
+   ],
+   "A18a": [
+    135.2,
+    135.66666666666666
+   ],
+   "A18b": [
+    136.66666666666666,
+    137.0
+   ],
+   "A19": [
+    141.96666666666667,
+    143.56666666666666
+   ]
+  },
+  "swell_a1": [
+   4.4,
+   5.1
+  ]
+ },
+ "faint_bell": {
+  "r11": [
+   126.767,
+   145.3
+  ],
+  "loudest_100ms_vs_aap_kaun_db": -32.0,
+  "scene_bus_loudest_100ms_under_aap_kaun_db": 29.4
+ },
+ "lines": [
+  {
+   "line": "hook",
+   "text": "aa rahi hoon!",
+   "at": 0.2,
+   "end": 1.02,
+   "voice_db": -11.5,
+   "music_under": 228.5,
+   "scene_under": 6.3,
+   "phone_band_snr": 17.0,
+   "music_100ms_max_step": 0.0
+  },
+  {
+   "line": "s2",
+   "text": "Ghanti tod doge kya! Ungli hatao!",
+   "at": 7.733,
+   "end": 10.393,
+   "voice_db": -11.7,
+   "music_under": 18.9,
+   "scene_under": 11.1,
+   "phone_band_snr": 9.1,
+   "music_100ms_max_step": 5.5
+  },
+  {
+   "line": "s3 LA",
+   "text": "Mummy, flight chhoot jayegi!",
+   "at": 17.133,
+   "end": 18.883,
+   "voice_db": -14.8,
+   "music_under": 16.9,
+   "scene_under": 15.2,
+   "phone_band_snr": 10.6,
+   "music_100ms_max_step": 2.8
+  },
+  {
+   "line": "s3 L1",
+   "text": "Beta, ek baar gale toh...",
+   "at": 19.033,
+   "end": 21.383,
+   "voice_db": -12.5,
+   "music_under": 19.3,
+   "scene_under": 12.1,
+   "phone_band_snr": 7.9,
+   "music_100ms_max_step": 3.6
+  },
+  {
+   "line": "s3 LB",
+   "text": "Pahunch ke phone karta hoon.",
+   "at": 23.033,
+   "end": 23.993,
+   "voice_db": -14.1,
+   "music_under": 15.9,
+   "scene_under": 17.2,
+   "phone_band_snr": 12.8,
+   "music_100ms_max_step": 2.7
+  },
+  {
+   "line": "s3 L3",
+   "text": "Aaoge toh ghanti aaram se bajana!",
+   "at": 29.883,
+   "end": 32.513,
+   "voice_db": -13.6,
+   "music_under": 17.3,
+   "scene_under": 15.4,
+   "phone_band_snr": 13.3,
+   "music_100ms_max_step": 6.7
+  },
+  {
+   "line": "s3 L4a",
+   "text": "(laugh) Bilkul nahi!",
+   "at": 32.613,
+   "end": 34.243,
+   "voice_db": -13.5,
+   "music_under": 17.4,
+   "scene_under": 16.8,
+   "phone_band_snr": 10.9,
+   "music_100ms_max_step": 7.6
+  },
+  {
+   "line": "s3 L4b",
+   "text": "Jab tak daantogi nahi, ungli nahi hataunga!",
+   "at": 34.243,
+   "end": 36.963,
+   "voice_db": -15.2,
+   "music_under": 14.8,
+   "scene_under": 13.1,
+   "phone_band_snr": 9.5,
+   "music_100ms_max_step": 7.1
+  },
+  {
+   "line": "s4 A",
+   "text": "Mummy! Pahunch gaya!",
+   "at": 42.1,
+   "end": 43.66,
+   "voice_db": -13.1,
+   "music_under": 14.0,
+   "scene_under": 28.0,
+   "phone_band_snr": 11.9,
+   "music_100ms_max_step": 4.1
+  },
+  {
+   "line": "s4 B",
+   "text": "Aur haan, khaana bhi kha liya!",
+   "at": 44.267,
+   "end": 46.217,
+   "voice_db": -13.1,
+   "music_under": 12.8,
+   "scene_under": 27.7,
+   "phone_band_snr": 12.4,
+   "music_100ms_max_step": 6.4
+  },
+  {
+   "line": "s5 phone",
+   "text": "Beta, is saal toh aaoge na?",
+   "at": 50.767,
+   "end": 53.0,
+   "voice_db": -13.0,
+   "music_under": 18.1,
+   "scene_under": 25.3,
+   "phone_band_snr": 15.5,
+   "music_100ms_max_step": 6.1
+  },
+  {
+   "line": "s5 beta",
+   "text": "Dekhta hoon, Mummy... meeting shuru ho rahi hai, kal karta hoon.",
+   "at": 53.767,
+   "end": 57.334,
+   "voice_db": -13.6,
+   "music_under": 17.4,
+   "scene_under": 30.1,
+   "phone_band_snr": 12.3,
+   "music_100ms_max_step": 5.8
+  },
+  {
+   "line": "s5 mummy",
+   "text": "Haan haan, tum kaam karo. Main kahan bhaagi ja rahi hoon.",
+   "at": 58.134,
+   "end": 62.634,
+   "voice_db": -13.1,
+   "music_under": 13.6,
+   "scene_under": 32.0,
+   "phone_band_snr": 7.9,
+   "music_100ms_max_step": 9.5
+  },
+  {
+   "line": "s6 hook",
+   "text": "aa rahi hoon!",
+   "at": 68.034,
+   "end": 68.854,
+   "voice_db": -11.5,
+   "music_under": 228.5,
+   "scene_under": 6.3,
+   "phone_band_snr": 17.0,
+   "music_100ms_max_step": 0.0
+  },
+  {
+   "line": "s6 boy",
+   "text": "Aa rahi hai! Bhaag, bhaag!",
+   "at": 71.104,
+   "end": 73.244,
+   "voice_db": NaN,
+   "music_under": NaN,
+   "scene_under": NaN,
+   "phone_band_snr": -221.5,
+   "music_100ms_max_step": 0.0
+  },
+  {
+   "line": "s7 beta",
+   "text": "Beta...?",
+   "at": 75.917,
+   "end": 76.607,
+   "voice_db": -14.5,
+   "music_under": 88.7,
+   "scene_under": 28.6,
+   "phone_band_snr": 27.7,
+   "music_100ms_max_step": 137.6
+  },
+  {
+   "line": "s7 ungli",
+   "text": "Abhi toh daanta bhi nahi... ungli kyun hata li?",
+   "at": 77.457,
+   "end": 80.697,
+   "voice_db": -11.7,
+   "music_under": 23.3,
+   "scene_under": 33.0,
+   "phone_band_snr": 17.2,
+   "music_100ms_max_step": 5.1
+  },
+  {
+   "line": "s8 m1",
+   "text": "Suno!",
+   "at": 86.033,
+   "end": 86.593,
+   "voice_db": -12.8,
+   "music_under": 20.2,
+   "scene_under": 28.1,
+   "phone_band_snr": 19.8,
+   "music_100ms_max_step": 4.6
+  },
+  {
+   "line": "s8 m2",
+   "text": "Mera Beta nahi dikha?",
+   "at": 86.7,
+   "end": 88.03,
+   "voice_db": -13.0,
+   "music_under": 17.0,
+   "scene_under": 27.3,
+   "phone_band_snr": 15.3,
+   "music_100ms_max_step": 5.6
+  },
+  {
+   "line": "s8 m3",
+   "text": "Tumhare saath hi padhta hai.",
+   "at": 88.333,
+   "end": 89.873,
+   "voice_db": -11.5,
+   "music_under": 20.1,
+   "scene_under": 32.5,
+   "phone_band_snr": 18.6,
+   "music_100ms_max_step": 4.3
+  },
+  {
+   "line": "s8 boy",
+   "text": "(laugh) Pagal Dadi!",
+   "at": 90.3,
+   "end": 91.9,
+   "voice_db": -15.4,
+   "music_under": 17.4,
+   "scene_under": 26.2,
+   "phone_band_snr": 13.9,
+   "music_100ms_max_step": 4.8
+  },
+  {
+   "line": "s9 beta",
+   "text": "Mummy, two minute hain bas.",
+   "at": 95.233,
+   "end": 96.933,
+   "voice_db": -12.7,
+   "music_under": 59.3,
+   "scene_under": 46.0,
+   "phone_band_snr": 43.3,
+   "music_100ms_max_step": 109.1
+  },
+  {
+   "line": "s9 mummy",
+   "text": "Beta! School ki chhutti ho gayi?",
+   "at": 97.367,
+   "end": 99.8,
+   "voice_db": -12.0,
+   "music_under": 228.0,
+   "scene_under": 228.0,
+   "phone_band_snr": 224.9,
+   "music_100ms_max_step": 0.0
+  },
+  {
+   "line": "s9 phone1",
+   "text": "Seedha ghar aana... aur ghanti aaram se bajana!",
+   "at": 100.333,
+   "end": 104.533,
+   "voice_db": -13.5,
+   "music_under": 226.5,
+   "scene_under": 39.5,
+   "phone_band_snr": 39.2,
+   "music_100ms_max_step": 0.0
+  },
+  {
+   "line": "s9 beta2",
+   "text": "...Mummy?",
+   "at": 105.6,
+   "end": 106.3,
+   "voice_db": -13.1,
+   "music_under": 226.9,
+   "scene_under": 43.2,
+   "phone_band_snr": 39.0,
+   "music_100ms_max_step": 0.0
+  },
+  {
+   "line": "s9 phone2",
+   "text": "Rakhti hoon, Beta. Tumhare aane se pehle bahut kaam hai.",
+   "at": 106.833,
+   "end": 110.667,
+   "voice_db": -13.1,
+   "music_under": 226.9,
+   "scene_under": 46.1,
+   "phone_band_snr": 44.0,
+   "music_100ms_max_step": 0.0
+  },
+  {
+   "line": "s10 mummy-aa-gaya",
+   "text": "Aa gaya! Mera Beta aa gaya!",
+   "at": 117.9,
+   "end": 120.21,
+   "voice_db": -12.3,
+   "music_under": 227.7,
+   "scene_under": 16.2,
+   "phone_band_snr": 14.9,
+   "music_100ms_max_step": 0.0
+  },
+  {
+   "line": "s10 beta-daantogi",
+   "text": "[laughs softly] Daantogi nahi?",
+   "at": 124.1,
+   "end": 126.61,
+   "voice_db": -13.0,
+   "music_under": 227.0,
+   "scene_under": 18.6,
+   "phone_band_snr": 9.1,
+   "music_100ms_max_step": 0.0
+  },
+  {
+   "line": "s10 mummy-aap-kaun",
+   "text": "Ji... aap kaun?",
+   "at": 127.233,
+   "end": 129.263,
+   "voice_db": -11.9,
+   "music_under": 228.1,
+   "scene_under": 32.9,
+   "phone_band_snr": 25.6,
+   "music_100ms_max_step": 0.0
+  },
+  {
+   "line": "s10 beta-pehchaana",
+   "text": "Mummy... pehchaana nahi? Sourabh... tumhara Beta.",
+   "at": 130.567,
+   "end": 135.047,
+   "voice_db": -12.8,
+   "music_under": 227.2,
+   "scene_under": 30.6,
+   "phone_band_snr": 26.9,
+   "music_100ms_max_step": 0.0
+  },
+  {
+   "line": "s10 mummy-itna-sa",
+   "text": "[laughs softly] Mera Beta? Woh toh itna sa hai.",
+   "at": 135.667,
+   "end": 139.767,
+   "voice_db": -11.7,
+   "music_under": 228.3,
+   "scene_under": 31.3,
+   "phone_band_snr": 27.2,
+   "music_100ms_max_step": 0.0
+  },
+  {
+   "line": "s10 mummy-ghanti-mat",
+   "text": "Aur aap ghanti aise mat bajaya kijiye... mujhe laga woh aa gaya.",
+   "at": 140.333,
+   "end": 144.773,
+   "voice_db": -12.2,
+   "music_under": 227.8,
+   "scene_under": 29.6,
+   "phone_band_snr": 28.6,
+   "music_100ms_max_step": 0.0
+  },
+  {
+   "line": "s10 beta-crying",
+   "text": "[crying] ... [sobs] ...",
+   "at": 147.367,
+   "end": 149.197,
+   "voice_db": -15.1,
+   "music_under": 38.1,
+   "scene_under": 24.3,
+   "phone_band_snr": 15.6,
+   "music_100ms_max_step": 4.6
+  },
+  {
+   "line": "s10 mummy-ghar-jaiye",
+   "text": "Ghar jaiye, Beta. Aapki Maa raah dekh rahi hogi.",
+   "at": 150.667,
+   "end": 154.587,
+   "voice_db": -12.7,
+   "music_under": 18.8,
+   "scene_under": 30.4,
+   "phone_band_snr": 12.6,
+   "music_100ms_max_step": 19.8
+  }
+ ],
+ "score": {
+  "file": "score/score_v8.wav",
+  "clock": {
+   "bloom": 5.166,
+   "s2": 6.033,
+   "bell_dead": 10.533,
+   "jump": 11.133,
+   "shoes": 13.733,
+   "timejump": 15.733,
+   "s3": 18.967,
+   "arms_open": 20.883,
+   "feet": 22.883,
+   "empty_step": 24.883,
+   "slam": 27.383,
+   "tease": 29.483,
+   "L3": 29.883,
+   "cab": 32.913,
+   "switch": 35.967,
+   "smile_fails_05c": 37.983,
+   "s3_end": 41.5,
+   "s4": 41.5,
+   "flight": 41.7,
+   "airport": 41.7,
+   "her": 41.7,
+   "khaana": 44.267,
+   "mat_end": 46.217,
+   "s4_end": 48.767,
+   "s5": 48.767,
+   "his": 50.367,
+   "her_answer": 57.9,
+   "screen": 63.134,
+   "next_evening": 64.534,
+   "s5_hold": 65.334,
+   "dis56": 67.534,
+   "s6": 68.333,
+   "s7": 74.267,
+   "smile": 76.767,
+   "s7_line": 77.457,
+   "s7_hold": 80.697,
+   "s7_end": 82.197,
+   "s8": 82.2,
+   "s8_m1": 86.033,
+   "s8_m3_end": 89.866,
+   "s8_hold": 92.533,
+   "s8_end": 94.133,
+   "s9": 94.133,
+   "s10": 113.3,
+   "sobs": 147.367,
+   "pallu": 150.067,
+   "ghar_end": 154.6,
+   "lane": 155.1,
+   "last": 157.5,
+   "fade": 161.5,
+   "end": 162.5
+  },
+  "v8": [
+   {
+    "name": "A1",
+    "r10": [
+     5.1,
+     5.8
+    ],
+    "end_level_db": null
+   },
+   {
+    "name": "A2+A3",
+    "r10": [
+     5.866,
+     6.766
+    ],
+    "end_level_db": null
+   },
+   {
+    "name": "A4",
+    "r10": [
+     16.593,
+     17.593
+    ],
+    "end_level_db": -27.6
+   },
+   {
+    "name": "A5+A6",
+    "r10": [
+     21.753,
+     23.253
+    ],
+    "end_level_db": -22.7
+   },
+   {
+    "name": "A7",
+    "r10": [
+     35.813,
+     36.813
+    ],
+    "end_level_db": -20.9
+   },
+   {
+    "name": "A8",
+    "r10": [
+     49.363,
+     56.29633333333334
+    ],
+    "end_level_db": -28.9
+   },
+   {
+    "name": "A9+A10",
+    "r10": [
+     68.19,
+     69.28999999999999
+    ],
+    "end_level_db": -29.6
+   },
+   {
+    "name": "A11",
+    "r10": [
+     80.96666666666667,
+     81.46666666666667
+    ],
+    "end_level_db": null
+   },
+   {
+    "name": "A12",
+    "r10": [
+     87.9,
+     88.66666666666667
+    ],
+    "end_level_db": null
+   },
+   {
+    "name": "A13",
+    "r10": [
+     97.7,
+     99.5
+    ],
+    "end_level_db": null
+   },
+   {
+    "name": "A14",
+    "r10": [
+     100.6,
+     102.1
+    ],
+    "end_level_db": null
+   },
+   {
+    "name": "A15",
+    "r10": [
+     104.4,
+     104.66666666666667
+    ],
+    "end_level_db": null
+   },
+   {
+    "name": "A16",
+    "r10": [
+     113.1,
+     114.03333333333333
+    ],
+    "end_level_db": null
+   },
+   {
+    "name": "A17+A18a",
+    "r10": [
+     133.4,
+     135.66666666666666
+    ],
+    "end_level_db": null
+   },
+   {
+    "name": "A18b",
+    "r10": [
+     136.66666666666666,
+     137.0
+    ],
+    "end_level_db": null
+   },
+   {
+    "name": "A19",
+    "r10": [
+     141.96666666666667,
+     143.56666666666666
+    ],
+    "end_level_db": null
+   }
+  ]
+ },
+ "files": {
+  "mix": "reel-r11.wav",
+  "stems": [
+   "stems/music.wav",
+   "stems/voice.wav",
+   "stems/scene.wav"
+  ]
+ }
+}

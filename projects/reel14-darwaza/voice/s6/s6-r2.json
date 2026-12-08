@@ -1,0 +1,53 @@
+{
+ "version": "scene 6 r2: the hook's day from outside (Sourabh 2026-12-05); no lines",
+ "times": {
+  "echo_H1": 0.0,
+  "echo_H3": 0.567,
+  "echo_H5": 1.567,
+  "echo_H9fa": 2.1,
+  "cut_out": 2.9,
+  "cut_04a": 3.7,
+  "thud": 4.3,
+  "swap_04d": 4.6,
+  "stop": 6.913,
+  "swap_04b": 6.9,
+  "swap_04c": 7.3,
+  "end": 8.333
+ },
+ "frames_30fps": {
+  "echo_H1": 0,
+  "echo_H3": 17,
+  "echo_H5": 47,
+  "echo_H9fa": 63,
+  "cut_out": 87,
+  "cut_04a": 111,
+  "thud": 129,
+  "swap_04d": 138,
+  "stop": 207,
+  "swap_04b": 207,
+  "swap_04c": 219,
+  "end": 250
+ },
+ "length": 8.333,
+ "hook_echo": {
+  "src": "sound/hook/hook-short-r2.wav",
+  "from_s": 0.0,
+  "to_s": 2.9,
+  "frames": "hook 0-46 as built (H1b 0, H1c 5, H3a 17, H3b 24, H3c-cm 31, F1 38, F12 42, F2 45), S1-H5 47-62 (thud), S1-H9fa-w 63-86"
+ },
+ "matches_hook": {
+  "chime_period": 1.24,
+  "thud_to_stop": 2.613
+ },
+ "conflict": "the hook mix (mix_hook_short_r2.py) plays the boys' giggle through the door AFTER the thud (giggle_muff 2.70 s, rising to ~4.5 s); scene 6 now cuts the giggles dead on the thud. Fix in the hook mix (not touched here): drop or shorten giggle_muff.",
+ "sounds": {
+  "hook echo": "hook-short-r2.wav (the approved hook mix)",
+  "chime through the door": "fs-709948 Squidems (the hook's bell), every 1.24 s, HP 220 LP 2.6k",
+  "finger click": "fs-348225 tbrook",
+  "dusk lane": "fs-689356 felix.blume",
+  "giggles": "fs-371342 Iamgiorgio, fs-480702 craigsmith",
+  "thud through the door": "fs-181177 jmdh + fs-336490 Faulkin (the hook's layers), LP 700/900",
+  "chappals running": "fs-273100 sturmankin"
+ },
+ "note": "all Freesound CC0; rough layout for listening and timing, not the final mix"
+}

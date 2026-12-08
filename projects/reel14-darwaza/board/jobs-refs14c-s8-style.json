@@ -1,0 +1,31 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "jobs": [
+  {
+   "id": "S0-trunk-open",
+   "out": "projects/reel14-darwaza/board/frames/S0-trunk-open.png",
+   "aspect": "16:9",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S0-hall-old.png",
+    "projects/reel14-darwaza/board/frames/S0-mummy68.png",
+    "projects/reel14-darwaza/board/frames/S2-04b.png",
+    "projects/reel14-darwaza/board/frames/S0-beta7.png"
+   ],
+   "note": "Redraw in the reel's ANIME style (was photoreal): the hall's old trunk shut and open, school clothes, bag, the tiny shoes in a cloth",
+   "prompt": "Draw ONE prop reference sheet as a 2D ANIME ILLUSTRATION, NOT a 3D render and NOT photoreal: exactly the drawing style of image 1 and image 2 (Japanese TV-anime background art: clean dark ink OUTLINES on every edge, FLAT cel colour fills with one or two soft shade tones, simple painted texture, no glossy specular highlights, no photographic detail, no ray-traced shadows). Plain light grey background like image 2's sheet, 16:9, no text, no labels. The prop is the OLD STEEL TRUNK standing against the back wall of the hall in image 1 (the long low box in the middle of the back wall), drawn as it looks there: a long, low rectangular steel trunk, dull blue-grey paint worn and chipped, flat brown rust patches along the edges, a flat hinged lid with a rim, a small brass hasp latch in the middle of the front, small brass corner caps, a steel handle at each end; old and a little dented. TWO VIEWS side by side, the same size, a soft warm lamp from the upper left: LEFT = the trunk SHUT, straight from the front. RIGHT = the same trunk with the lid OPEN (tilted back), three-quarter from the front and a little above, so we see inside: plain grey steel inside; at the back a small folded navy school sweater and a small folded white half-sleeve school shirt (a 7 year old's size, as worn in image 4), a small faded navy school bag lying flat; at the FRONT on top an old faded cotton cloth with a pale floral print folded open round the TINY pair of black school shoes from image 3 (the same shoes, drawn in image 3's style; small, true scale against the clothes), side by side, laces tucked in, no socks, a light grey dust on the black. No people, no hands. No text, no logos, no readable words."
+  },
+  {
+   "id": "S0-shoes-dusty",
+   "out": "projects/reel14-darwaza/board/frames/S0-shoes-dusty.png",
+   "aspect": "16:9",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S2-04b.png",
+    "projects/reel14-darwaza/board/frames/S0-schoolshoes.png",
+    "projects/reel14-darwaza/board/frames/S0-mummy68.png",
+    "projects/reel14-darwaza/board/frames/S0-hall-old.png"
+   ],
+   "note": "Redraw in the reel's ANIME style (was photoreal): the S2-04 shoes years later, black, dusty, side by side",
+   "prompt": "Draw ONE prop reference sheet as a 2D ANIME ILLUSTRATION, NOT a 3D render and NOT photoreal: exactly the drawing style of the shoes in image 1 and image 2 (clean dark ink OUTLINES, FLAT cel colour with one or two soft shade tones, simple painted shading, no glossy photographic detail). Plain light grey background like image 3's sheet, 16:9, no text, no labels. The prop: the SAME pair of tiny black school shoes as in image 1 (a 7 year old's size: the same lace-up shape, rounded toe, thick sole with the zigzag tread, black laces), drawn the way image 1 draws them, but MANY YEARS LATER: the black leather dull and greyed, a thin film of light grey dust on the toes and tops (drawn as soft flat grey patches), a few fine creases at the bend, the toe scuff from image 1 kept; NO socks; the laces tucked inside each shoe. They are set NEATLY SIDE BY SIDE, toes pointing the same way, touching at the sides. TWO VIEWS of the pair, the same size, a soft evening lamp from the upper left, a soft flat grey shadow under them: LEFT = three-quarter from the front and a little above; RIGHT = from the side at floor height (toes to picture left). Each view stands on one square of the old hall floor tile from image 4 (dull pale beige-grey glazed tile), drawn flat in the same style. They must read as a small child's shoes. No feet, no hands, no people. No text, no logos, no readable words."
+  }
+ ]
+}

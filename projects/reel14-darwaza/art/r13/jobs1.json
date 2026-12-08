@@ -1,0 +1,309 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S10-15-sb",
+   "out": "projects/reel14-darwaza/art/r13/raw/S10-15-sb.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S10-15.png"
+   ],
+   "prompt": "EDIT image 1 (our film: an old mother at her door at dusk touches the cheek of a kneeling grown man with the end of her saree). Change ONLY the kneeling man's eyebrows, eyes and mouth (his features): he is quietly sobbing at her touch. The inner ends of both eyebrows raised high and pulled together, a small crease between them; eyes wet and glistening with welling tears on the lower lids, a clear tear line running down his cheek, eyes still open and looking up toward her; mouth closed with the corners pulled DOWN, lips pressed and trembling, the chin pushed up and bunched (a small chin quiver). Absolutely no smile. His head, its tilt and outline, his hair, grey temples, ears, jaw line, scarf, coat and hands stay exactly as image 1; her face, her hand and the pallu stay exactly as image 1. Tears are wanted on him; no red rims, no red under the eyes, no blush. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text."
+  },
+  {
+   "id": "S10-15-p1",
+   "out": "projects/reel14-darwaza/art/r13/raw/S10-15-p1.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S10-15.png",
+    "projects/reel14-darwaza/board/frames/S10-15-w1.png",
+    "projects/reel14-darwaza/board/frames/S10-15-w2.png"
+   ],
+   "prompt": "EDIT image 1 (our film: an old mother at her door at dusk wipes the tears of a kneeling grown man with the end of her pink saree, the pallu). Change ONLY her right hand (the one at his face) with the bunched pallu cloth in it, and her forearm: the cloth in her fingers is now at the TOP of his cheek, just under his eye on the side facing her (picture left), the pallu cloth bunched in her fingers pressing lightly under the eye. The cloth and her hand look exactly like images 2 and 3 (same pink pallu with its maroon border bunched in the same fingers, same bangles), only its place on his cheek is as written. His face, eyes, mouth, hair and her face stay exactly as image 1; do not cover his eye or his mouth. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text."
+  },
+  {
+   "id": "S10-15-p2",
+   "out": "projects/reel14-darwaza/art/r13/raw/S10-15-p2.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S10-15.png",
+    "projects/reel14-darwaza/board/frames/S10-15-w1.png",
+    "projects/reel14-darwaza/board/frames/S10-15-w2.png"
+   ],
+   "prompt": "EDIT image 1 (our film: an old mother at her door at dusk wipes the tears of a kneeling grown man with the end of her pink saree, the pallu). Change ONLY her right hand (the one at his face) with the bunched pallu cloth in it, and her forearm: the cloth in her fingers is now in the MIDDLE of his cheek, half way down from under the eye to the jaw, her wrist turned a little as she draws the cloth down. The cloth and her hand look exactly like images 2 and 3 (same pink pallu with its maroon border bunched in the same fingers, same bangles), only its place on his cheek is as written. His face, eyes, mouth, hair and her face stay exactly as image 1; do not cover his eye or his mouth. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text."
+  },
+  {
+   "id": "S10-15-p3",
+   "out": "projects/reel14-darwaza/art/r13/raw/S10-15-p3.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S10-15.png",
+    "projects/reel14-darwaza/board/frames/S10-15-w1.png",
+    "projects/reel14-darwaza/board/frames/S10-15-w2.png"
+   ],
+   "prompt": "EDIT image 1 (our film: an old mother at her door at dusk wipes the tears of a kneeling grown man with the end of her pink saree, the pallu). Change ONLY her right hand (the one at his face) with the bunched pallu cloth in it, and her forearm: the cloth in her fingers is now at the BOTTOM of his cheek near the jaw line, the stroke ending, her fingers about to lift off. The cloth and her hand look exactly like images 2 and 3 (same pink pallu with its maroon border bunched in the same fingers, same bangles), only its place on his cheek is as written. His face, eyes, mouth, hair and her face stay exactly as image 1; do not cover his eye or his mouth. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text."
+  },
+  {
+   "id": "S10-16a-e",
+   "out": "projects/reel14-darwaza/art/r13/raw/S10-16a-e.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S10-16a.png"
+   ],
+   "prompt": "EDIT image 1 (our film: an old mother in her doorway at dusk, seen from below). Change ONLY her eyes and upper eyelids (and the eyebrows a touch): her gaze goes LEVEL-TO-DOWN toward picture RIGHT, as if looking down the lane below the porch, NOT up at the sky: irises moved to the lower right of the eye openings, upper lids lowered a little following the gaze, brows soft and slightly raised in the middle (a tender, longing look). Her head, its tilt, size and outline, hair, bun, ears, earrings, wrinkles, the soft smile, the mouth, the hand and the saree stay exactly as image 1. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text. Her face stays light and clean: no red rims, no red under the eyes, no blush; under-eye soft warm brown. Eyes dry, no tears."
+  },
+  {
+   "id": "S10-16b-e",
+   "out": "projects/reel14-darwaza/art/r13/raw/S10-16b-e.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S10-16b.png"
+   ],
+   "prompt": "EDIT image 1 (our film: an old mother in her doorway at dusk, seen from below). Change ONLY her eyes and upper eyelids (and the eyebrows a touch): her gaze goes LEVEL-TO-DOWN toward picture RIGHT, as if looking down the lane below the porch, NOT up at the sky: irises moved to the lower right of the eye openings, upper lids lowered a little following the gaze, brows soft and slightly raised in the middle (a tender, longing look). Her head, its tilt, size and outline, hair, bun, ears, earrings, wrinkles, the soft smile, the mouth, the hand and the saree stay exactly as image 1. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text. Her face stays light and clean: no red rims, no red under the eyes, no blush; under-eye soft warm brown. Eyes dry, no tears."
+  },
+  {
+   "id": "S10-17-he",
+   "out": "projects/reel14-darwaza/art/r13/raw/S10-17-he.png",
+   "refs": [
+    "projects/reel14-darwaza/art/r13/in/S10-17-head.png"
+   ],
+   "prompt": "EDIT image 1 (an enlarged crop of our film: an old mother standing in her doorway at dusk, her head in three-quarter view). Change ONLY her eyes and upper eyelids: the gaze is no longer UP; her eyes look LEVEL-TO-DOWN, lowered toward the lower right of the picture, as if looking down the lane in front of her house; upper lids lowered a little with the gaze; a tender, longing look, the same soft small smile. Her head, its angle, size and outline, hair, bun, ear, earring, nose, mouth and everything else stay exactly as image 1. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text. Her face stays light and clean: no red rims, no red under the eyes, no blush; under-eye soft warm brown. Eyes dry, no tears."
+  },
+  {
+   "id": "S7-R1",
+   "out": "projects/reel14-darwaza/art/r13/raw/S7-R1.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S7-H0-bp.png",
+    "projects/reel14-darwaza/board/frames/S7-H1-bp.png",
+    "projects/reel14-darwaza/art/r12b/in/S8-02-bump.png"
+   ],
+   "prompt": "EDIT image 1 (our film: an old mother lying fallen on the dark hall floor at dusk, head down on the floor; image 2 is the same shot with her head lifted toward the door). Change ONLY her head, neck and the hair around it: her head has risen one quarter of the way from where it is in image 1 to where it is in image 2 (head lifting off the floor toward the door at picture left, the neck extending), the same head size as images 1 and 2. Her face has the SAME expression and features as image 2 (worried, eyebrows raised, lips slightly parted as if about to call), the same red raised bump on her left forehead as image 2 (as image 3: deep red centre, pinker rim, soft highlight). Her arm on the floor, her body, saree, the floor, the light line under the door and the room stay identical to image 1. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text. Her face stays light and clean: no red rims, no red under the eyes, no blush; under-eye soft warm brown. Eyes dry, no tears."
+  },
+  {
+   "id": "S7-R2",
+   "out": "projects/reel14-darwaza/art/r13/raw/S7-R2.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S7-H0-bp.png",
+    "projects/reel14-darwaza/board/frames/S7-H1-bp.png",
+    "projects/reel14-darwaza/art/r12b/in/S8-02-bump.png"
+   ],
+   "prompt": "EDIT image 1 (our film: an old mother lying fallen on the dark hall floor at dusk, head down on the floor; image 2 is the same shot with her head lifted toward the door). Change ONLY her head, neck and the hair around it: her head has risen one half of the way from where it is in image 1 to where it is in image 2 (head lifting off the floor toward the door at picture left, the neck extending), the same head size as images 1 and 2. Her face has the SAME expression and features as image 2 (worried, eyebrows raised, lips slightly parted as if about to call), the same red raised bump on her left forehead as image 2 (as image 3: deep red centre, pinker rim, soft highlight). Her arm on the floor, her body, saree, the floor, the light line under the door and the room stay identical to image 1. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text. Her face stays light and clean: no red rims, no red under the eyes, no blush; under-eye soft warm brown. Eyes dry, no tears."
+  },
+  {
+   "id": "S7-R3",
+   "out": "projects/reel14-darwaza/art/r13/raw/S7-R3.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S7-H0-bp.png",
+    "projects/reel14-darwaza/board/frames/S7-H1-bp.png",
+    "projects/reel14-darwaza/art/r12b/in/S8-02-bump.png"
+   ],
+   "prompt": "EDIT image 1 (our film: an old mother lying fallen on the dark hall floor at dusk, head down on the floor; image 2 is the same shot with her head lifted toward the door). Change ONLY her head, neck and the hair around it: her head has risen three quarters of the way from where it is in image 1 to where it is in image 2 (head lifting off the floor toward the door at picture left, the neck extending), the same head size as images 1 and 2. Her face has the SAME expression and features as image 2 (worried, eyebrows raised, lips slightly parted as if about to call), the same red raised bump on her left forehead as image 2 (as image 3: deep red centre, pinker rim, soft highlight). Her arm on the floor, her body, saree, the floor, the light line under the door and the room stay identical to image 1. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text. Her face stays light and clean: no red rims, no red under the eyes, no blush; under-eye soft warm brown. Eyes dry, no tears."
+  },
+  {
+   "id": "S7-H3-cu-k1",
+   "out": "projects/reel14-darwaza/art/r13/raw/S7-H3-cu-k1.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S7-H3-cu-bp.png"
+   ],
+   "prompt": "EDIT image 1 (close-up of our film: an old mother lying on the floor, a fond puzzled smile). Change ONLY her eye: her upper eyelid lowered half way over the iris (a slow blink going down), lower lid unchanged. Everything else identical: her eyebrow, the red bump, hair strands, smile, mouth, cheek, ear, hand and floor. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text. Her face stays light and clean: no red rims, no red under the eyes, no blush; under-eye soft warm brown."
+  },
+  {
+   "id": "S7-H3-cu-k2",
+   "out": "projects/reel14-darwaza/art/r13/raw/S7-H3-cu-k2.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S7-H3-cu-bp.png"
+   ],
+   "prompt": "EDIT image 1 (close-up of our film: an old mother lying on the floor, a fond puzzled smile). Change ONLY her eye: her eye gently CLOSED in a slow blink, the upper lid down to the lower lash line, lashes curved down, relaxed (not squeezed). Everything else identical: her eyebrow, the red bump, hair strands, smile, mouth, cheek, ear, hand and floor. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text. Her face stays light and clean: no red rims, no red under the eyes, no blush; under-eye soft warm brown."
+  },
+  {
+   "id": "S9-02a-m1",
+   "out": "projects/reel14-darwaza/art/r13/raw/S9-02a-m1.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S9-02a-bp.png"
+   ],
+   "prompt": "EDIT image 1 (our film: an old mother on a keypad phone at home, laughing happily). Change ONLY her mouth: CLOSED: lips together in a soft closed smile, as for the sound B (mouth corners still lifted, no teeth). Her eyes, brows, the red bump, cheeks, hair, hand, phone and everything else stay exactly as image 1. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text. Her face stays light and clean: no red rims, no red under the eyes, no blush; under-eye soft warm brown. Eyes dry, no tears."
+  },
+  {
+   "id": "S9-02a-m2",
+   "out": "projects/reel14-darwaza/art/r13/raw/S9-02a-m2.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S9-02a-bp.png"
+   ],
+   "prompt": "EDIT image 1 (our film: an old mother on a keypad phone at home, laughing happily). Change ONLY her mouth: HALF OPEN: lips parted a little, top teeth just showing, a smaller opening than image 1, as for the sound ch, mouth corners still lifted in a happy smile. Her eyes, brows, the red bump, cheeks, hair, hand, phone and everything else stay exactly as image 1. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text. Her face stays light and clean: no red rims, no red under the eyes, no blush; under-eye soft warm brown. Eyes dry, no tears."
+  },
+  {
+   "id": "S10-11-a1",
+   "out": "projects/reel14-darwaza/art/r13/raw/S10-11-a1.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S10-11a.png",
+    "projects/reel14-darwaza/board/frames/S10-11b.png"
+   ],
+   "prompt": "EDIT image 1 (our film: an old mother and her grown son facing each other at her door at dusk; image 2 is the same shot a moment later, her arm out low showing how small he was). Change ONLY her arms and hands: her hands have just unclasped at her chest: her near hand (the one that goes out in image 2) has left the other hand and turned palm down, still at chest height. Her other hand rests at her chest as in image 2. Her face, head, saree and the man stay exactly as image 1. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text. Her face stays light and clean: no red rims, no red under the eyes, no blush; under-eye soft warm brown."
+  },
+  {
+   "id": "S10-11-a2",
+   "out": "projects/reel14-darwaza/art/r13/raw/S10-11-a2.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S10-11a.png",
+    "projects/reel14-darwaza/board/frames/S10-11b.png"
+   ],
+   "prompt": "EDIT image 1 (our film: an old mother and her grown son facing each other at her door at dusk; image 2 is the same shot a moment later, her arm out low showing how small he was). Change ONLY her arms and hands: that hand half way between her chest and its place in image 2: the forearm coming down and forward, palm down, about at her waist. Her other hand rests at her chest as in image 2. Her face, head, saree and the man stay exactly as image 1. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text. Her face stays light and clean: no red rims, no red under the eyes, no blush; under-eye soft warm brown."
+  },
+  {
+   "id": "S10-11-a3",
+   "out": "projects/reel14-darwaza/art/r13/raw/S10-11-a3.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S10-11a.png",
+    "projects/reel14-darwaza/board/frames/S10-11b.png"
+   ],
+   "prompt": "EDIT image 1 (our film: an old mother and her grown son facing each other at her door at dusk; image 2 is the same shot a moment later, her arm out low showing how small he was). Change ONLY her arms and hands: that hand almost at its place in image 2: arm out low and forward, palm down, fingers spread a little, about 30 px higher than in image 2. Her other hand rests at her chest as in image 2. Her face, head, saree and the man stay exactly as image 1. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text. Her face stays light and clean: no red rims, no red under the eyes, no blush; under-eye soft warm brown."
+  },
+  {
+   "id": "S10-11-h1",
+   "out": "projects/reel14-darwaza/art/r13/raw/S10-11-h1.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S10-11a.png",
+    "projects/reel14-darwaza/board/frames/S10-11b.png"
+   ],
+   "prompt": "EDIT image 1 (our film: an old mother and her grown son facing each other at her door at dusk; image 2 is the same shot a moment later). Change ONLY the man's head (and the top of his neck): it has turned one third of the way from its pose in image 1 to its pose in image 2, the same head size, the same face, hair, grey temples and expression. His body, coat, scarf and the old woman stay exactly as image 1. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text."
+  },
+  {
+   "id": "S10-11-h2",
+   "out": "projects/reel14-darwaza/art/r13/raw/S10-11-h2.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S10-11a.png",
+    "projects/reel14-darwaza/board/frames/S10-11b.png"
+   ],
+   "prompt": "EDIT image 1 (our film: an old mother and her grown son facing each other at her door at dusk; image 2 is the same shot a moment later). Change ONLY the man's head (and the top of his neck): it has turned two thirds of the way from its pose in image 1 to its pose in image 2, the same head size, the same face, hair, grey temples and expression. His body, coat, scarf and the old woman stay exactly as image 1. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text."
+  },
+  {
+   "id": "S3-04f-w1",
+   "out": "projects/reel14-darwaza/art/r13/raw/S3-04f-w1.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S3-04f.png"
+   ],
+   "prompt": "EDIT image 1 (our film: a young man in a denim jacket leans out of a white cab window waving goodbye). Change ONLY his raised hand: the raised open hand tilted at the wrist about 15 degrees toward picture LEFT (a wave to one side). The same hand size, five fingers, the same forearm and sleeve. His face, open mouth, eyes, hair, the cab and everything else stay exactly as image 1. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text."
+  },
+  {
+   "id": "S3-04f-w2",
+   "out": "projects/reel14-darwaza/art/r13/raw/S3-04f-w2.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S3-04f.png"
+   ],
+   "prompt": "EDIT image 1 (our film: a young man in a denim jacket leans out of a white cab window waving goodbye). Change ONLY his raised hand: the raised open hand tilted at the wrist about 15 degrees toward picture RIGHT (the wave to the other side). The same hand size, five fingers, the same forearm and sleeve. His face, open mouth, eyes, hair, the cab and everything else stay exactly as image 1. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text."
+  },
+  {
+   "id": "S3-04f-w3",
+   "out": "projects/reel14-darwaza/art/r13/raw/S3-04f-w3.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S3-04f.png"
+   ],
+   "prompt": "EDIT image 1 (our film: a young man in a denim jacket leans out of a white cab window waving goodbye). Change ONLY his raised hand: the raised open hand upright but the fingers bent a little forward mid-wave, the palm turned a touch toward picture right. The same hand size, five fingers, the same forearm and sleeve. His face, open mouth, eyes, hair, the cab and everything else stay exactly as image 1. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text."
+  },
+  {
+   "id": "S3-01a-st",
+   "out": "projects/reel14-darwaza/art/r13/raw/S3-01a-st.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S3-01a.png",
+    "projects/reel14-darwaza/board/frames/S3-01a-w1.png"
+   ],
+   "prompt": "EDIT image 1 (our film: from behind his mother at the open front door, a young man with a backpack at the lane takes his grey trolley bag; image 2 is the same shot a moment later, walking with it). Change ONLY the young man and his trolley: half way between image 1 and image 2: he straightens up from the bend with his right hand on the trolley's pulled-out handle, taking his first step, the trolley still upright on its wheels beside him. The same size and place on the path, same clothes, backpack and face. The mother at the front, the door, the lane and the light stay identical to image 1. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text."
+  },
+  {
+   "id": "S3-01a-tg",
+   "out": "projects/reel14-darwaza/art/r13/raw/S3-01a-tg.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S3-01a.png",
+    "projects/reel14-darwaza/board/frames/S3-01a-w1.png"
+   ],
+   "prompt": "EDIT image 1 (our film: from behind his mother at the open front door, a young man with a backpack at the lane takes his grey trolley bag; image 2 is the same shot a moment later, walking with it). Change ONLY the young man and his trolley: he tugs the trolley: leaning slightly away from it, his arm pulling the handle, the trolley tipping back onto its wheels, his weight on his front foot. The same size and place on the path as image 2, same clothes, backpack and face. The mother at the front, the door, the lane and the light stay identical to image 1. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text."
+  },
+  {
+   "id": "S1-H6-i1",
+   "out": "projects/reel14-darwaza/art/r13/raw/S1-H6-i1.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S1-H6b.png",
+    "projects/reel14-darwaza/board/frames/S1-H6c.png"
+   ],
+   "prompt": "EDIT image 1 (our film: three small boys play a doorbell prank at a porch at dusk; image 2 is the same shot a moment later, the two lower boys starting to run). Change ONLY the two boys at the bottom (the curly-haired boy in the olive t-shirt and the boy in the light blue t-shirt): their bodies one third of the way from their poses in image 1 (bent forward laughing) to their poses in image 2 (crouched to run, fists up): rising and turning, arms coming up, the same size and place on the ground, same faces and clothes. The boy at the door, the porch, the lamp and everything else stay identical to image 1. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text."
+  },
+  {
+   "id": "S1-H6-i2",
+   "out": "projects/reel14-darwaza/art/r13/raw/S1-H6-i2.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S1-H6b.png",
+    "projects/reel14-darwaza/board/frames/S1-H6c.png"
+   ],
+   "prompt": "EDIT image 1 (our film: three small boys play a doorbell prank at a porch at dusk; image 2 is the same shot a moment later, the two lower boys starting to run). Change ONLY the two boys at the bottom (the curly-haired boy in the olive t-shirt and the boy in the light blue t-shirt): their bodies two thirds of the way from their poses in image 1 (bent forward laughing) to their poses in image 2 (crouched to run, fists up): rising and turning, arms coming up, the same size and place on the ground, same faces and clothes. The boy at the door, the porch, the lamp and everything else stay identical to image 1. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text."
+  },
+  {
+   "id": "S8-05-j1",
+   "out": "projects/reel14-darwaza/art/r13/raw/S8-05-j1.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S8-05i.png",
+    "projects/reel14-darwaza/board/frames/S8-05b.png"
+   ],
+   "prompt": "EDIT image 1 (our film: three small boys in a lane at dusk by a compound wall; image 2 is the same shot a moment later). Change ONLY the three boys' bodies: their poses one third of the way from image 1 to image 2 (the boy in the olive t-shirt bringing his hands toward his belly, the others settling), the same sizes and places, same faces and clothes. The wall, the house, the lane and the sky stay identical to image 1. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text."
+  },
+  {
+   "id": "S8-05-j2",
+   "out": "projects/reel14-darwaza/art/r13/raw/S8-05-j2.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S8-05i.png",
+    "projects/reel14-darwaza/board/frames/S8-05b.png"
+   ],
+   "prompt": "EDIT image 1 (our film: three small boys in a lane at dusk by a compound wall; image 2 is the same shot a moment later). Change ONLY the three boys' bodies: their poses two thirds of the way from image 1 to image 2 (the boy in the olive t-shirt bringing his hands toward his belly, the others settling), the same sizes and places, same faces and clothes. The wall, the house, the lane and the sky stay identical to image 1. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text."
+  },
+  {
+   "id": "S8-06-j1",
+   "out": "projects/reel14-darwaza/art/r13/raw/S8-06-j1.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S8-06i.png",
+    "projects/reel14-darwaza/board/frames/S8-06b.png"
+   ],
+   "prompt": "EDIT image 1 (our film: three small boys in a lane at dusk recoil in fright; image 2 is the same shot a moment later, running away up the lane toward picture right). Change ONLY the three boys' bodies: one third of the way from image 1 to image 2: turning away and pushing off into the run, the first running step, their places moving one third of the way toward their places in image 2, same faces, sizes and clothes. The wall, the house, the lane and the sky stay identical to image 1. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text."
+  },
+  {
+   "id": "S8-06-j2",
+   "out": "projects/reel14-darwaza/art/r13/raw/S8-06-j2.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S8-06i.png",
+    "projects/reel14-darwaza/board/frames/S8-06b.png"
+   ],
+   "prompt": "EDIT image 1 (our film: three small boys in a lane at dusk recoil in fright; image 2 is the same shot a moment later, running away up the lane toward picture right). Change ONLY the three boys' bodies: two thirds of the way from image 1 to image 2: turning away and pushing off into the run, the first running step, their places moving two thirds of the way toward their places in image 2, same faces, sizes and clothes. The wall, the house, the lane and the sky stay identical to image 1. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text."
+  },
+  {
+   "id": "S3-02f-gr",
+   "out": "projects/reel14-darwaza/art/r13/raw/S3-02f-gr.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S3-02f.png",
+    "projects/reel14-darwaza/board/frames/S3-03c-cu.png"
+   ],
+   "prompt": "EDIT image 1 (our film: a mother of about 48 in her doorway, arms open). Change ONLY her hair at her LEFT temple (picture right) and a little above it: add the clear grey-white streak exactly as in image 2 (the same woman in close-up): a streak of grey from the left temple sweeping back over the side of her head into the braid. The rest of her hair stays black with a few grey strands. Her face, bindi, sindoor, the braid's shape, her arms and the room stay exactly as image 1. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text. Her face stays light and clean: no red rims, no red under the eyes, no blush; under-eye soft warm brown. Eyes dry, no tears."
+  },
+  {
+   "id": "S9-04a-gr",
+   "out": "projects/reel14-darwaza/art/r13/raw/S9-04a-gr.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S9-04a.png",
+    "projects/reel14-darwaza/board/frames/S9-01a.png"
+   ],
+   "prompt": "EDIT image 1 (our film: a man of about 45 in an office on the phone). Change ONLY his hair: his LEFT temple (picture right, at the phone side) already has grey; give his RIGHT temple (picture LEFT) the same grey: a grey-white patch at the side of the head above and in front of the ear, the same colour and size as the grey on the other side, as in image 2 (the same man, both temples grey). Black hair everywhere else. His face, eyes, phone, hand and the office stay exactly as image 1. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text."
+  },
+  {
+   "id": "S2-03a-sw",
+   "out": "projects/reel14-darwaza/art/r13/raw/S2-03a-sw.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S2-03a.png",
+    "projects/reel14-darwaza/board/frames/S6-02.png"
+   ],
+   "prompt": "EDIT image 1 (close-up of our film: a small boy's finger presses the doorbell switch on a sunny cream wall beside the door frame). The switch becomes a small square BRASS switch box with a round brass push button in the middle and two tiny screws, the same object as image 2 but NEWER and brighter: polished golden brass, clean edges, no tarnish, no cracks, mounted flat on the cream wall at the same place and the same size as the switch in image 1. His finger presses the round button. The finger, hand, the leaf shadows, the wall and the door frame stay exactly as image 1. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text."
+  },
+  {
+   "id": "S2-02b-sw",
+   "out": "projects/reel14-darwaza/art/r13/raw/S2-02b-sw.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S2-02b.png",
+    "projects/reel14-darwaza/board/frames/S6-02.png"
+   ],
+   "prompt": "EDIT image 1 (our film: a smiling schoolboy at the open front door presses the doorbell switch on the wall at picture left of the door, seen from inside). The switch becomes a small square BRASS switch box with a round brass push button in the middle and two tiny screws, the same object as image 2 but NEWER and brighter: polished golden brass, clean edges, no tarnish, no cracks, mounted flat on the cream wall at the same place and the same size as the switch in image 1. His fingertip still presses its button. The boy, his face, the mother at the front, the door and the garden stay exactly as image 1. Keep every other pixel of image 1 identical: same camera, framing, set, light, colours, clothes and all other body parts. Same anime style, same line weight and colours as image 1, do not simplify, do not redraw anything else. No text."
+  }
+ ]
+}

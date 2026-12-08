@@ -1,0 +1,25 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "jobs": [
+  {
+   "id": "S6-08b",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S6-08a.png"
+   ],
+   "note": "08b v2 (flat doorstep): in-place edit of 08a: he runs out past camera at picture left",
+   "prompt": "EDIT image 1. Keep EXACTLY the same camera, framing, house front, open door, lamp, switch, wall, plant, paving, light and drawing style, pixel for pixel; the doorstep stays FLAT (no steps). Change only the boy: he has turned away from the house and is RUNNING past the camera toward picture left, mid-stride, half out of the frame at the lower left edge, big and close, his legs and arms blurred with motion, his face turned down and away. The woman in the doorway exactly unchanged. No text, no readable signs, no logos.",
+   "out": "projects/reel14-darwaza/board/frames/S6-08b.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "S6-08c",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S6-08a.png"
+   ],
+   "note": "08c v2 (flat doorstep): in-place edit of 08a: she alone in the doorway, eyes on the lane, the smile gone quiet",
+   "prompt": "EDIT image 1. Keep EXACTLY the same camera, framing, house front, open door, lamp, switch, wall, plant, paving, light and drawing style, pixel for pixel; the doorstep stays FLAT (no steps). Change only: (1) the boy is GONE (the paving and wall where he stood drawn whole). (2) The woman in the doorway: the same pose and hand on the door frame, her eyes on the empty lane past the camera, her small smile gone quiet: lips softly closed, face still and tender, alone. Under the eyes only soft warm brown-pink shading, never black lines, no red. No text, no readable signs, no logos.",
+   "out": "projects/reel14-darwaza/board/frames/S6-08c.png",
+   "aspect": "9:16"
+  }
+ ]
+}

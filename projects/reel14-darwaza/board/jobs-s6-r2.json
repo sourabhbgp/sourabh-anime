@@ -1,0 +1,35 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "jobs": [
+  {
+   "id": "S6-04d",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S6-04a.png"
+   ],
+   "note": "04d NEW: in-place edit of 04a: the THUD from inside: giggling stops, heads turn to the door, scared",
+   "prompt": "EDIT image 1. Keep EXACTLY the same camera, framing, house front, SHUT door, lamp, switch, wall, plant, paving, light and drawing style, pixel for pixel; the doorstep stays FLAT. A heavy thud has just come from inside the house. Change ONLY the boys' faces and heads (bodies, arms, legs, clothes and positions stay exactly as they are): the two crouching boys have dropped their hands a little from their mouths, their heads turned to look at the SHUT door, frozen; the SMALLEST boy stays on tiptoe with his finger still on the switch, his head turned to stare at the door. Their faces SCARED, not laughing: eyes wide, eyebrows up and drawn together, mouths open in fright or pressed shut, no smiles, no teeth-grins. Children, frightened, not crying. No text, no readable signs, no logos.",
+   "out": "projects/reel14-darwaza/board/frames/S6-04d.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "S6-04b",
+   "refs": [
+    "/private/tmp/claude-501/s/650560263548/scratchpad/r2prev/S6-04b.png"
+   ],
+   "note": "04b r2: big boys run SCARED (not laughing); the small one's finger off the switch, looking back scared",
+   "prompt": "EDIT image 1. Keep EXACTLY the same camera, framing, house front, SHUT door, lamp, switch, wall, plant, paving, light and drawing style, pixel for pixel; the doorstep stays FLAT. Change ONLY: (1) the two running boys' faces: SCARED, not laughing: eyes wide, eyebrows up, mouths open in fright, glancing back over their shoulders at the door as they run (same running bodies, blur and positions). (2) The SMALLEST boy: his hand has come OFF the switch and dropped to shoulder height, his head turned back toward the camera, eyes wide, scared. No smiles anywhere. No text, no readable signs, no logos.",
+   "out": "projects/reel14-darwaza/board/frames/S6-04b.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "S6-04c",
+   "refs": [
+    "/private/tmp/claude-501/s/650560263548/scratchpad/r2prev/S6-04c.png"
+   ],
+   "note": "04c r2: the small one runs, looking back at the door SCARED",
+   "prompt": "EDIT image 1. Keep EXACTLY the same camera, framing, house front, SHUT door, lamp, switch, wall, plant, paving, light and drawing style, pixel for pixel; the doorstep stays FLAT. Change ONLY the boy's face: SCARED: eyes wide with fear, eyebrows up and drawn together, mouth open, looking back at the shut door as he runs (the same running body, pose and position). Not crying, no smile. No text, no readable signs, no logos.",
+   "out": "projects/reel14-darwaza/board/frames/S6-04c.png",
+   "aspect": "9:16"
+  }
+ ]
+}

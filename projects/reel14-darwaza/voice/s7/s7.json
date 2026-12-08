@@ -1,0 +1,126 @@
+{
+ "07-mummy-ungli": {
+  "file": "07-mummy-ungli.wav",
+  "text": "[exhales] Beta...? Abhi toh daanta bhi nahi... ungli kyun hata li?",
+  "src": "voice/dialogue-full.wav",
+  "take": "s07-b",
+  "src_from": 73.265,
+  "src_to": 78.655,
+  "post": "voice/scripts/age_voice.py defaults (OLD-MUMMY-RECIPE.md: -1.5 st formants kept, tempo 0.93, tremor 5.2 Hz +-1.2 %, breath -30 dB, seed 7)",
+  "handle_pre": 0.1,
+  "length": 5.796,
+  "speech": 5.43,
+  "measure_aged": {
+   "phrases_s": [
+    [
+     0.02,
+     0.46
+    ],
+    [
+     0.77,
+     1.46
+    ],
+    [
+     2.18,
+     3.67
+    ],
+    [
+     4.26,
+     5.42
+    ]
+   ],
+   "f0_p10_p50_p90": [
+    159,
+    240,
+    320
+   ],
+   "voiced_share": 0.55,
+   "f0_first_q": 195,
+   "f0_last_q": 217
+  },
+  "measure_plain": {
+   "phrases_s": [
+    [
+     0.01,
+     0.35
+    ],
+    [
+     0.71,
+     1.36
+    ],
+    [
+     2.02,
+     3.41
+    ],
+    [
+     3.96,
+     5.03
+    ]
+   ],
+   "f0_p10_p50_p90": [
+    176,
+    260,
+    350
+   ],
+   "voiced_share": 0.55,
+   "f0_first_q": 211,
+   "f0_last_q": 238
+  }
+ },
+ "layout": {
+  "times": {
+   "wide": 0.0,
+   "ring": 2.5,
+   "head_up": 2.7,
+   "cut_floor": 4.0,
+   "lift": 5.3,
+   "L": 5.7,
+   "beta_end": 7.14,
+   "cut_door": 7.49,
+   "cut_face": 8.69,
+   "L2": 9.09,
+   "line_end": 12.33,
+   "end": 14.83
+  },
+  "phrases_scene": [
+   [
+    5.7,
+    6.14
+   ],
+   [
+    6.45,
+    7.14
+   ],
+   [
+    9.09,
+    10.58
+   ],
+   [
+    11.17,
+    12.33
+   ]
+  ],
+  "frames_30fps": {
+   "wide": 0,
+   "ring": 75,
+   "head_up": 81,
+   "cut_floor": 120,
+   "lift": 159,
+   "L": 171,
+   "beta_end": 214,
+   "cut_door": 225,
+   "cut_face": 261,
+   "L2": 273,
+   "line_end": 370,
+   "end": 445
+  },
+  "length": 15.23,
+  "voice": "DIRECT on her face (lip flap), aged by the approved post chain; split in the gap after Beta...? around the door POV",
+  "sounds": {
+   "hall fan": "fs-803447 Valerie-Vivegnis 'Ceiling fan in silent room' (s4 src)",
+   "room tone": "fs-635732 (hook src)",
+   "doorbell": "fs-709948 Squidems (hook src, CC0), the hook's chime, 1.24 s strikes"
+  },
+  "note": "all Freesound CC0; voice + rough sound layout for listening, not the final mix; no music (scene 7 is music-free per SCENES.md; the score's choice is the mix's)"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S7-H0-mark",
+   "out": "projects/reel14-darwaza/art/s7/S7-H0-mark-raw.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S7-H0.png"
+   ],
+   "prompt": "Portrait 9:16 vertical frame. EDIT image 1, keeping everything identical, pixel for pixel: the whole frame, the hall, the door, the floor, her body, hand, hair, face, eyes, eyebrows, mouth, expression. Change ONLY the red swollen bump on her forehead: it is just after the fall, so there is NO swelling yet: replace the bump with a FAINT red mark in the same place, only slightly pink-red skin, flat, the same skin texture and forehead lines continuing through it, no lump, no raised shape, no purple, no dark red, no blood. Nothing else changes. No text."
+  },
+  {
+   "id": "S7-Hi-mark",
+   "out": "projects/reel14-darwaza/art/s7/S7-Hi-mark-raw.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S7-Hi.png"
+   ],
+   "prompt": "Portrait 9:16 vertical frame. EDIT image 1, keeping everything identical, pixel for pixel: the whole frame, the hall, the door, the floor, her body, hand, hair, face, eyes, eyebrows, mouth, expression. Change ONLY the red swollen bump on her forehead: it is just after the fall, so there is NO swelling yet: replace the bump with a FAINT red mark in the same place, only slightly pink-red skin, flat, the same skin texture and forehead lines continuing through it, no lump, no raised shape, no purple, no dark red, no blood. Nothing else changes. No text."
+  },
+  {
+   "id": "S7-H1-mark",
+   "out": "projects/reel14-darwaza/art/s7/S7-H1-mark-raw.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S7-H1.png"
+   ],
+   "prompt": "Portrait 9:16 vertical frame. EDIT image 1, keeping everything identical, pixel for pixel: the whole frame, the hall, the door, the floor, her body, hand, hair, face, eyes, eyebrows, mouth, expression. Change ONLY the red swollen bump on her forehead: it is just after the fall, so there is NO swelling yet: replace the bump with a FAINT red mark in the same place, only slightly pink-red skin, flat, the same skin texture and forehead lines continuing through it, no lump, no raised shape, no purple, no dark red, no blood. Nothing else changes. No text."
+  }
+ ]
+}

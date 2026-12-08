@@ -1,0 +1,35 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S10-14-h1",
+   "out": "projects/reel14-darwaza/art/r12b/raw/S10-14-h1.png",
+   "refs": [
+    "projects/reel14-darwaza/art/r12b/in/S10-14-b4.png",
+    "projects/reel14-darwaza/board/frames/S10-14b.png"
+   ],
+   "prompt": "EDIT image 1. Her clasped hands at her chest come apart: both hands open a little, still at her chest, fingers loosening, startled-gentle. Change ONLY the old woman's arms and hands; her face, head, body, saree, feet, the bowing man, the doorway, the trolley and the steps stay identical, every other pixel of image 1 the same. Same anime style, do not simplify. No text."
+  },
+  {
+   "id": "S10-14-h2",
+   "out": "projects/reel14-darwaza/art/r12b/raw/S10-14-h2.png",
+   "refs": [
+    "projects/reel14-darwaza/art/r12b/in/S10-14-b4.png",
+    "projects/reel14-darwaza/board/frames/S10-14b.png"
+   ],
+   "prompt": "EDIT image 1. Her hand nearer to him (picture right) moves out from her chest and down, halfway to the pose of her hand in image 2, the elbow opening; her other hand stays at her chest. Change ONLY the old woman's arms and hands; her face, head, body, saree, feet, the bowing man, the doorway, the trolley and the steps stay identical, every other pixel of image 1 the same. Same anime style, do not simplify. No text."
+  },
+  {
+   "id": "S10-14-h3",
+   "out": "projects/reel14-darwaza/art/r12b/raw/S10-14-h3.png",
+   "refs": [
+    "projects/reel14-darwaza/art/r12b/in/S10-14-b4.png",
+    "projects/reel14-darwaza/board/frames/S10-14b.png"
+   ],
+   "prompt": "EDIT image 1. Her hand nearer to him (picture right) is out and low toward him, palm down, exactly as her hand in image 2; her other hand stays at her chest as in image 2. Change ONLY the old woman's arms and hands; her face, head, body, saree, feet, the bowing man, the doorway, the trolley and the steps stay identical, every other pixel of image 1 the same. Same anime style, do not simplify. No text."
+  }
+ ]
+}

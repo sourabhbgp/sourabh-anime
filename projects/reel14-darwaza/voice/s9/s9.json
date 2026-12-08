@@ -1,0 +1,237 @@
+{
+ "09-beta-two-minute": {
+  "file": "09-beta-two-minute.wav",
+  "text": "Mummy, two minute hain bas.",
+  "src": "voice/dialogue-full.wav",
+  "take": "s09-a",
+  "src_from": 90.41,
+  "src_to": 92.26,
+  "handle_pre": 0.04,
+  "length": 1.85,
+  "speech": 1.68,
+  "measure": {
+   "phrases_s": [
+    [
+     0.0,
+     0.5
+    ],
+    [
+     0.76,
+     1.58
+    ]
+   ],
+   "syl_per_s_talking": 6.06,
+   "f0_p10_p50_p90": [
+    151,
+    240,
+    290
+   ],
+   "f0_first_q": 277,
+   "f0_last_q": 185
+  }
+ },
+ "09-mummy-chhutti": {
+  "file": "09-mummy-chhutti.wav",
+  "text": "Beta! School ki chhutti ho gayi? Seedha ghar aana... aur ghanti aaram se bajana!",
+  "src": "voice/dialogue-full.wav",
+  "take": "s09-a",
+  "src_from": 92.53,
+  "src_to": 99.23,
+  "handle_pre": 0.08,
+  "length": 7.204,
+  "speech": 7.02,
+  "measure": {
+   "phrases_s": [
+    [
+     0.0,
+     0.93
+    ],
+    [
+     1.12,
+     2.43
+    ],
+    [
+     2.81,
+     4.09
+    ],
+    [
+     4.38,
+     7.0
+    ]
+   ],
+   "syl_per_s_talking": 3.91,
+   "f0_p10_p50_p90": [
+    152,
+    233,
+    413
+   ],
+   "f0_first_q": 269,
+   "f0_last_q": 211
+  },
+  "post": "voice/scripts/age_voice.py defaults (OLD-MUMMY-RECIPE.md)",
+  "measure_plain": {
+   "phrases_s": [
+    [
+     0.0,
+     0.85
+    ],
+    [
+     1.03,
+     2.25
+    ],
+    [
+     2.61,
+     3.79
+    ],
+    [
+     4.07,
+     6.5
+    ]
+   ],
+   "syl_per_s_talking": 4.23,
+   "f0_p10_p50_p90": [
+    163,
+    253,
+    448
+   ],
+   "f0_first_q": 293,
+   "f0_last_q": 231
+  }
+ },
+ "09-beta-mummy": {
+  "file": "09-beta-mummy.wav",
+  "text": "...Mummy?",
+  "src": "voice/dialogue-full.wav",
+  "take": "s09-a",
+  "src_from": 99.501,
+  "src_to": 100.42,
+  "handle_pre": 0.08,
+  "length": 0.919,
+  "speech": 0.69,
+  "measure": {
+   "phrases_s": [
+    [
+     0.01,
+     0.68
+    ]
+   ],
+   "syl_per_s_talking": 2.99,
+   "f0_p10_p50_p90": [
+    119,
+    137,
+    537
+   ],
+   "f0_first_q": 120,
+   "f0_last_q": 533
+  }
+ },
+ "09-mummy-rakhti-hoon": {
+  "file": "09-mummy-rakhti-hoon.wav",
+  "text": "Rakhti hoon, Beta. Tumhare aane se pehle bahut kaam hai.",
+  "src": "voice/dialogue-full.wav",
+  "take": "s09-a",
+  "src_from": 100.689,
+  "src_to": 104.504,
+  "handle_pre": 0.09,
+  "length": 4.102,
+  "speech": 3.81,
+  "measure": {
+   "phrases_s": [
+    [
+     0.0,
+     1.35
+    ],
+    [
+     1.71,
+     3.81
+    ]
+   ],
+   "syl_per_s_talking": 4.93,
+   "f0_p10_p50_p90": [
+    150,
+    243,
+    307
+   ],
+   "f0_first_q": 221,
+   "f0_last_q": 199
+  },
+  "post": "voice/scripts/age_voice.py defaults (OLD-MUMMY-RECIPE.md)",
+  "measure_plain": {
+   "phrases_s": [
+    [
+     0.01,
+     1.26
+    ],
+    [
+     1.59,
+     3.55
+    ]
+   ],
+   "syl_per_s_talking": 5.3,
+   "f0_p10_p50_p90": [
+    165,
+    268,
+    333
+   ],
+   "f0_first_q": 243,
+   "f0_last_q": 219
+  }
+ },
+ "layout": {
+  "times": {
+   "in": 0.0,
+   "dial": 0.5,
+   "ring": 0.75,
+   "pickup": 1.75,
+   "b1": 2.05,
+   "b1_end": 3.73,
+   "cut2": 3.98,
+   "m1a": 4.18,
+   "m1a_end": 6.61,
+   "cut3": 6.71,
+   "m1b": 7.14,
+   "m1b_end": 11.35,
+   "stop": 10.95,
+   "cut4": 11.8,
+   "b2": 12.4,
+   "b2_end": 13.09,
+   "m2": 13.64,
+   "m2_end": 17.45,
+   "dead": 17.8,
+   "cut5": 18.6,
+   "end": 20.1
+  },
+  "split_after_chhutti_s": 2.62,
+  "frames_30fps": {
+   "in": 0,
+   "dial": 15,
+   "ring": 22,
+   "pickup": 52,
+   "b1": 61,
+   "b1_end": 112,
+   "cut2": 119,
+   "m1a": 125,
+   "m1a_end": 198,
+   "cut3": 201,
+   "m1b": 214,
+   "m1b_end": 340,
+   "stop": 328,
+   "cut4": 354,
+   "b2": 372,
+   "b2_end": 393,
+   "m2": 409,
+   "m2_end": 524,
+   "dead": 534,
+   "cut5": 558,
+   "end": 603
+  },
+  "length": 20.5,
+  "voice": "his lines DIRECT; her 'Beta! School ki chhutti ho gayi?' DIRECT on her face; 'Seedha ghar aana...' and 'Rakhti hoon...' PHONE voice in his shots (320-3300 Hz, light saturation, -5 dB); Mummy aged by the approved post chain",
+  "sounds": {
+   "office air": "fs-803447 low-passed (placeholder room tone, as scene 5)",
+   "hall fan + lane": "fs-803447, fs-562250 (as scene 5)",
+   "ringback, pickup click, call-ended tone, door hush": "synthesized here"
+  },
+  "note": "Freesound CC0 or synthesized; voice + rough layout for listening, not the final mix; no footsteps (the walk is seen, not heard)"
+ }
+}

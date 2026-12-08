@@ -1,0 +1,85 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "jobs": [
+  {
+   "id": "S6-03b",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S6-03a.png"
+   ],
+   "note": "03b: in-place edit of 03a: the next step, a little nearer",
+   "prompt": "EDIT image 1. Keep EXACTLY the same camera, framing, background, light, drawing style and everything not named below, pixel for pixel. Change only the woman's step: she has taken ONE more step toward the camera along the runner (about 40 cm nearer, so about 8 % taller in the frame), now her RIGHT foot forward and the left foot pushing off behind, the hand still gathering her saree pleats, the other hand a little out for balance, the same smile ready, the same face, hair and saree. Under the eyes only soft warm brown-pink shading, NEVER black lines, no red; warm brown irises with a small white catchlight. No text, no readable signs, no logos, no brands.",
+   "out": "projects/reel14-darwaza/board/frames/S6-03b.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "S6-06b",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S6-06a.png"
+   ],
+   "note": "06b: features-only edit of 06a: the honest question",
+   "prompt": "EDIT image 1. FEATURES-ONLY EDIT. Keep EXACTLY the same camera, framing, background, light, drawing style and everything not named below, pixel for pixel. Change only the boy's face: his head tilted a little to one side, eyebrows up and pulled together in an honest, puzzled question, eyes searching hers (still looking up toward picture right), mouth open a little mid-word. He is curious and sincere, not cheeky, not crying. No text, no readable signs, no logos, no brands.",
+   "out": "projects/reel14-darwaza/board/frames/S6-06b.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "S6-06a-m-closed",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S6-06a.png"
+   ],
+   "note": "06a mouth closed (lip flap)",
+   "prompt": "EDIT image 1. MOUTH-ONLY EDIT. Keep EXACTLY the same camera, framing, background, light, drawing style and everything not named below, pixel for pixel. Change ONLY his mouth: lips closed, relaxed, a little pressed with nerves. Eyes, brows, head, everything else unchanged. No text, no readable signs, no logos, no brands.",
+   "out": "projects/reel14-darwaza/board/frames/S6-06a-m-closed.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "S6-06a-m-open",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S6-06a.png"
+   ],
+   "note": "06a mouth open (lip flap)",
+   "prompt": "EDIT image 1. MOUTH-ONLY EDIT. Keep EXACTLY the same camera, framing, background, light, drawing style and everything not named below, pixel for pixel. Change ONLY his mouth: open wider, as on the vowel 'aa' (jaw down a little more than image 1, tongue soft, upper teeth just visible). Eyes, brows, head, everything else unchanged. No text, no readable signs, no logos, no brands.",
+   "out": "projects/reel14-darwaza/board/frames/S6-06a-m-open.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "S6-07b-m-open",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S6-07b.png"
+   ],
+   "note": "07b mouth open (lip flap)",
+   "prompt": "EDIT image 1. MOUTH-ONLY EDIT. Keep EXACTLY the same camera, framing, background, light, drawing style and everything not named below, pixel for pixel. Change ONLY her mouth: lips parted mid-word as she speaks softly (jaw down a little, upper teeth just visible, the corners of the mouth still gently smiling). Eyes, brows, head, hair, everything else unchanged. Under the eyes only soft warm brown-pink shading, NEVER black lines, no red; warm brown irises with a small white catchlight. No text, no readable signs, no logos, no brands.",
+   "out": "projects/reel14-darwaza/board/frames/S6-07b-m-open.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "S6-07c",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S6-07b.png"
+   ],
+   "note": "07c: features-only edit of 07b: brows a touch up, eyes brighter with hope, smile a little more",
+   "prompt": "EDIT image 1. FEATURES-ONLY EDIT. Keep EXACTLY the same camera, framing, background, light, drawing style and everything not named below, pixel for pixel. Change only her eyebrows, eyes and mouth, a little: the inner eyebrows lifted a touch more, the eyes a little more open and brighter with hope, still on the same far point (the empty lane), glassy and very lightly filled (a soft shine on the lower lids, no tear, no red); the closed-mouth smile a little warmer and wider. She is hoping, not crying. Under the eyes only soft warm brown-pink shading, NEVER black lines, no red; warm brown irises with a small white catchlight. No text, no readable signs, no logos, no brands.",
+   "out": "projects/reel14-darwaza/board/frames/S6-07c.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "S6-08b",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S6-08a.png"
+   ],
+   "note": "08b: in-place edit of 08a: he runs out past camera at picture left",
+   "prompt": "EDIT image 1. Keep EXACTLY the same camera, framing, background, light, drawing style and everything not named below, pixel for pixel. Change only the boy: he has turned away from the house and is RUNNING out of the gate past the camera toward picture left, mid-stride, half out of the frame at the left edge, big and close, his legs and arms blurred with motion, his face turned down and away. The woman in the doorway unchanged. No text, no readable signs, no logos, no brands.",
+   "out": "projects/reel14-darwaza/board/frames/S6-08b.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "S6-08c",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S6-08a.png"
+   ],
+   "note": "08c: in-place edit of 08a: she alone in the doorway, eyes on the lane, the smile gone quiet",
+   "prompt": "EDIT image 1. Keep EXACTLY the same camera, framing, background, light, drawing style and everything not named below, pixel for pixel. Change only: (1) the boy is GONE (empty path and gate where he stood; the paving, gate and posts drawn whole). (2) The woman in the doorway: the same pose and hand on the door frame, her eyes on the empty lane past the camera, her small smile gone quiet: lips softly closed, face still and tender, alone. Under the eyes only soft warm brown-pink shading, NEVER black lines, no red; warm brown irises with a small white catchlight. No text, no readable signs, no logos, no brands.",
+   "out": "projects/reel14-darwaza/board/frames/S6-08c.png",
+   "aspect": "9:16"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "length_s": 7.0,
+ "cut_into_airport_s": 0.5,
+ "line_onset_s": 1.5,
+ "line_end_s": 3.06,
+ "shot_end_range_s": [
+  4.5,
+  6.5
+ ],
+ "line_active_db": -13.1,
+ "bed_rms_db": -28.9,
+ "bed_matched_to_r10_db": -26.5,
+ "builder": [
+  "Insert the airport shot before her chair shot; lay airport-bed.wav + airport-line.wav with file t = 0.5 on the cut.",
+  "Cut the bed at the shot's end with a 20 ms fade; her room (the r13 scene stem from the old warm dip) follows on the cut.",
+  "Drop stems/voice-s4-phoneA.wav (her-shot phone copy of the same line); keep line B 'Aur haan, khaana bhi kha liya!' as phone on her shot.",
+  "Every later time shifts by the inserted length; the score: keep the S3 > S4 music running under the insert (no new cue), never a drop."
+ ]
+}

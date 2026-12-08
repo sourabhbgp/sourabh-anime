@@ -1,0 +1,152 @@
+{
+ "lines": {
+  "08-mummy-suno": {
+   "file": "08-mummy-suno.wav",
+   "text": "Suno! Mera Beta nahi dikha? Tumhare saath hi padhta hai.",
+   "take": "s08-a",
+   "speaker": "MUMMY",
+   "src": "voice/dialogue-full.wav",
+   "src_from": 81.557,
+   "src_to": 85.67,
+   "handle_pre": 0.02,
+   "length": 4.423,
+   "speech": 4.3,
+   "measure": {
+    "phrases_s": [
+     [
+      0.01,
+      0.57
+     ],
+     [
+      0.94,
+      2.27
+     ],
+     [
+      2.75,
+      4.29
+     ]
+    ],
+    "f0_p10_p50_p90": [
+     164,
+     256,
+     421
+    ],
+    "voiced_share": 0.67,
+    "f0_first_q": 270,
+    "f0_last_q": 259
+   },
+   "measure_plain": {
+    "phrases_s": [
+     [
+      0.01,
+      0.53
+     ],
+     [
+      0.87,
+      2.11
+     ],
+     [
+      2.55,
+      3.98
+     ]
+    ],
+    "f0_p10_p50_p90": [
+     180,
+     277,
+     454
+    ],
+    "voiced_share": 0.68,
+    "f0_first_q": 284,
+    "f0_last_q": 283
+   }
+  },
+  "08-boy-pagal-dadi": {
+   "file": "08-boy-pagal-dadi.wav",
+   "text": "[nervous laugh] Pagal Dadi!",
+   "take": "s08-tinku-a v3",
+   "speaker": "LANEBOY (Tinku)",
+   "src": "voice/beats/s08-tinku-a/08-boy-v3.wav",
+   "src_from": 0.0,
+   "src_to": 1.98,
+   "handle_pre": 0.09,
+   "length": 1.98,
+   "speech": 1.67,
+   "measure": {
+    "phrases_s": [
+     [
+      0.01,
+      0.53
+     ],
+     [
+      0.73,
+      1.64
+     ]
+    ],
+    "f0_p10_p50_p90": [
+     132,
+     226,
+     430
+    ],
+    "voiced_share": 0.32,
+    "f0_first_q": 189,
+    "f0_last_q": 266
+   }
+  }
+ },
+ "layout": {
+  "times": {
+   "trunk": 0.0,
+   "face": 2.0,
+   "insert": 4.0,
+   "tap1": 4.3,
+   "tap2": 4.62,
+   "hands_off": 4.85,
+   "lane_in": 6.3,
+   "gate": 6.8,
+   "m1": 7.15,
+   "boys": 7.8,
+   "m2": 8.05,
+   "back": 9.5,
+   "m3": 9.7,
+   "m3_end": 11.24,
+   "boys2": 11.5,
+   "b": 11.65,
+   "b_end": 13.28,
+   "run": 13.3,
+   "hold": 13.9,
+   "end": 15.5
+  },
+  "frames_30fps": {
+   "trunk": 0,
+   "face": 60,
+   "insert": 120,
+   "tap1": 129,
+   "tap2": 139,
+   "hands_off": 146,
+   "lane_in": 189,
+   "gate": 204,
+   "m1": 214,
+   "boys": 234,
+   "m2": 242,
+   "back": 285,
+   "m3": 291,
+   "m3_end": 337,
+   "boys2": 345,
+   "b": 350,
+   "b_end": 398,
+   "run": 399,
+   "hold": 417,
+   "end": 465
+  },
+  "length": 15.9,
+  "voice": "Mummy DIRECT (aged, s08-a Kahani, version A as scene 7): 'Suno!' and 'Tumhare saath hi padhta hai.' on her close-up with lip flap; 'Mera Beta nahi dikha?' off screen over the boys. 'Pagal Dadi!' direct on the ringleader (lip flap): Tinku (LANEBOY, the hook's ringleader), take s08-tinku-a v3, nervous half laugh then the line.",
+  "sounds": {
+   "room": "fs-635732 (hook src), very low",
+   "cloth": "fs-154630 (hook src)",
+   "shoe taps": "fs-369889 (hook src)",
+   "lane": "fs-689356 felix.blume (hook src)",
+   "chappals": "fs-452865 (hook src)"
+  },
+  "note": "Freesound CC0/CC BY as in the hook; voice + rough layout for listening, not the final mix; no music; no humming"
+ }
+}

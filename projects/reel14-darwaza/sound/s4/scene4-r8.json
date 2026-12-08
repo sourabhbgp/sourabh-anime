@@ -1,0 +1,55 @@
+{
+ "version": "scene 4 r8 (BUILD-R8-BRIEF.md)",
+ "length_s": 15.2,
+ "picture_end_s": 14.2,
+ "tail_s": 1.0,
+ "fps": 30,
+ "master_db": 10.2,
+ "lufs": -14.2,
+ "true_peak_dbfs": -1.9,
+ "times": {
+  "plane_in": 0.0,
+  "flight": 2.0,
+  "cut2": 3.667,
+  "L": 4.667,
+  "gaya_end": 6.227,
+  "cut3": 7.127,
+  "phone_end": 10.217,
+  "aur": 8.267,
+  "khaana": 9.107,
+  "smile_peak": 9.817,
+  "end": 14.2,
+  "diss_in": 0.7,
+  "d1b": [
+   1.667,
+   2.333
+  ],
+  "stop": 3.733,
+  "car": 6.417,
+  "exhale": 7.767,
+  "mat_end": 10.217
+ },
+ "lines": [
+  {
+   "part": "A direct",
+   "text": "Mummy! Pahunch gaya!",
+   "at": 4.667,
+   "end": 6.227
+  },
+  {
+   "part": "B phone",
+   "text": "Aur haan, khaana bhi kha liya!",
+   "at": 8.267,
+   "end": 10.217
+  }
+ ],
+ "files": {
+  "mix": "scene4-r8.wav",
+  "stems": {
+   "voice-beta": "stems/r8/voice-beta.wav",
+   "voice-mummy": "stems/r8/voice-mummy.wav",
+   "beds": "stems/r8/beds.wav",
+   "fx": "stems/r8/fx.wav"
+  }
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "05-mummy-is-saal": {
+  "file": "05-mummy-is-saal.wav",
+  "text": "Beta, is saal toh aaoge na?",
+  "src": "voice/dialogue-full.wav",
+  "take": "s05-c",
+  "src_from": 40.808,
+  "src_to": 43.221,
+  "handle_pre": 0.08,
+  "length": 2.413,
+  "speech": 2.25,
+  "measure": {
+   "phrases_s": [
+    [
+     0.0,
+     0.46
+    ],
+    [
+     0.95,
+     2.21
+    ]
+   ],
+   "syl_per_s_talking": 4.65,
+   "f0_p10_p50_p90": [
+    183,
+    258,
+    324
+   ],
+   "f0_first_q": 206,
+   "f0_last_q": 248
+  }
+ },
+ "05-beta-dekhta-hoon": {
+  "file": "05-beta-dekhta-hoon.wav",
+  "text": "Dekhta hoon, Mummy... meeting shuru ho rahi hai, kal karta hoon.",
+  "src": "voice/dialogue-full.wav",
+  "take": "s05-c",
+  "src_from": 43.491,
+  "src_to": 47.246,
+  "handle_pre": 0.08,
+  "length": 3.755,
+  "speech": 3.58,
+  "measure": {
+   "phrases_s": [
+    [
+     0.01,
+     0.75
+    ],
+    [
+     0.9,
+     1.33
+    ],
+    [
+     1.61,
+     2.73
+    ],
+    [
+     3.02,
+     3.49
+    ]
+   ],
+   "syl_per_s_talking": 6.88,
+   "f0_p10_p50_p90": [
+    107,
+    177,
+    239
+   ],
+   "f0_first_q": 183,
+   "f0_last_q": 183
+  }
+ },
+ "05-mummy-kaam-karo": {
+  "file": "05-mummy-kaam-karo.wav",
+  "text": "[laughs softly] Haan haan, tum kaam karo. Main kahan bhaagi ja rahi hoon.",
+  "src": "voice/dialogue-full.wav",
+  "take": "s05-c",
+  "src_from": 47.687,
+  "src_to": 52.447,
+  "handle_pre": 0.08,
+  "length": 4.76,
+  "speech": 4.5,
+  "measure": {
+   "phrases_s": [
+    [
+     0.01,
+     0.45
+    ],
+    [
+     0.59,
+     2.55
+    ],
+    [
+     2.94,
+     4.49
+    ]
+   ],
+   "syl_per_s_talking": 4.81,
+   "f0_p10_p50_p90": [
+    142,
+    201,
+    309
+   ],
+   "f0_first_q": 250,
+   "f0_last_q": 166
+  }
+ },
+ "layout": {
+  "times": {
+   "in": 0.0,
+   "ring1": 0.55,
+   "cut2": 2.2,
+   "pickup": 2.65,
+   "m1": 3.1,
+   "m1_end": 5.35,
+   "knock": 5.1,
+   "cut3": 5.8,
+   "b1": 6.1,
+   "b1_end": 9.68,
+   "hangup": 9.8,
+   "cut4": 10.23,
+   "m2": 10.48,
+   "m2_end": 14.98,
+   "cut5": 15.48,
+   "endtone": 15.63,
+   "dis6": 16.88,
+   "s6": 17.68,
+   "end": 19.88
+  },
+  "frames_30fps": {
+   "in": 0,
+   "ring1": 16,
+   "cut2": 66,
+   "pickup": 80,
+   "m1": 93,
+   "m1_end": 160,
+   "knock": 153,
+   "cut3": 174,
+   "b1": 183,
+   "b1_end": 290,
+   "hangup": 294,
+   "cut4": 307,
+   "m2": 314,
+   "m2_end": 449,
+   "cut5": 464,
+   "endtone": 469,
+   "dis6": 506,
+   "s6": 530,
+   "end": 596
+  },
+  "length": 20.28,
+  "voice": "her first line = PHONE voice in his shot (320-3300 Hz, light saturation, -5 dB: level with the direct lines); his line and her answer DIRECT",
+  "sounds": {
+   "hall fan": "fs-803447 Valerie-Vivegnis 'Ceiling fan in silent room' (s4 src)",
+   "lane at evening": "fs-562250 (hook src)",
+   "office air": "fs-803447 low-passed (placeholder for an office room tone)",
+   "ringback, buzz, knock, thumb, end tone": "synthesized here"
+  },
+  "note": "all Freesound CC0 or synthesized; voice + rough sound layout for listening, not the final mix"
+ }
+}

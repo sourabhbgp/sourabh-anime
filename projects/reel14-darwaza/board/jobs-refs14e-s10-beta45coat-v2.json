@@ -1,0 +1,18 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "S0-beta45-coat",
+   "out": "projects/reel14-darwaza/board/frames/S0-beta45-coat.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S0-beta45.png",
+    "projects/reel14-darwaza/board/frames/S0-beta45-coat.png"
+   ],
+   "note": "v2: costume edit of the NEW S0-beta45 (v2: more grey at the temples, deeper lines) so the faces match; coat, scarf, trolley, poses as v1",
+   "prompt": "EDIT image 1 (character sheet of our lead at about 45). COSTUME EDIT ONLY. Keep EXACTLY the same man as image 1: his face, his eyes, his skin tone, his spiky black hair with the GREY at the temples exactly as much grey as image 1, the lines at his eyes exactly as image 1, his expression in the close-up: all exactly as image 1. His RIGHT eye (picture left when he faces us) is gold/yellow, his left eye brown, exactly as image 1. Keep the same three-part sheet layout, the plain light grey background and the same drawing style (clean ink outline, flat cel colour). Change only the CLOTHES and the poses, copied from image 2 (the approved costume; take ONLY the clothes, bag and poses from image 2, never its face or hair): a long, plain, dark charcoal-navy wool OVERCOAT to the knee worn OPEN over the same charcoal crew-neck sweater and MUSTARD YELLOW shirt collar, a soft MUSTARD YELLOW scarf hanging loose round his neck, the same dark trousers, black shoes and watch; no laptop, no phone. LEFT figure: standing front, his left hand on the extended handle of the medium grey hard-shell TROLLEY BAG beside him (as image 2). MIDDLE figure: three-quarter view facing picture right, his RIGHT arm raised to shoulder height, the index finger pressing a small square cream wall switch (only the small switch plate on a short piece of cream wall), the trolley behind him; a small nervous grin, eyes glassy and a little wet (lower lids lightly filled, no tear drop, no red). RIGHT: the close-up of image 1's face, now with the overcoat collar and the mustard scarf at the neck. Under-eye only soft warm-brown shading, never dark lines. No text, no labels, no logos, no brand on the bag."
+  }
+ ]
+}

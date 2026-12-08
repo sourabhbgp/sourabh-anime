@@ -1,0 +1,417 @@
+{
+ "version": "r12 reel mix (BUILD-R12-BRIEF.md)",
+ "length_s": 161.967,
+ "frames": 4859,
+ "gain_vs_r11_db": 0.0,
+ "lufs": -14.0,
+ "true_peak_dbtp": -1.9,
+ "cut_windows_r11": [
+  [
+   5.45,
+   5.716666666666667
+  ],
+  [
+   6.45,
+   6.716666666666667
+  ]
+ ],
+ "fixes": {
+  "honk": {
+   "old_s": 18.984,
+   "new_s": 21.45,
+   "gain_fit": [
+    0.907,
+    0.917
+   ],
+   "region_db_before": -18.8,
+   "region_db_after": -21.1,
+   "honk_db": -22.5
+  },
+  "slap_hook": {
+   "at_s": 0.779,
+   "len_s": 0.115,
+   "source_back_s": 0.184,
+   "corr": 0.849,
+   "rms_before": -19.1,
+   "rms_after": -21.2
+  },
+  "slap_echo": {
+   "at_s": 68.612,
+   "len_s": 0.115,
+   "source_back_s": 0.184,
+   "corr": 0.849,
+   "rms_before": -19.1,
+   "rms_after": -21.2
+  },
+  "beds": {
+   "s9_home_db": -42.0,
+   "s9_office_db": -42.9,
+   "s8_room_db": -37.0
+  }
+ },
+ "holes_10ms_under_m70": [],
+ "offsets_r12": {
+  "s2": 5.766,
+  "s3": 15.2,
+  "s4_dip": 40.967,
+  "her": 41.167,
+  "s5": 48.234,
+  "s6": 67.301,
+  "s7": 73.734,
+  "s8": 81.667,
+  "s9": 93.6,
+  "s10": 112.767,
+  "end": 161.967
+ },
+ "lines": [
+  {
+   "line": "hook",
+   "text": "aa rahi hoon!",
+   "at": 0.2,
+   "end": 1.02,
+   "voice_db": -11.5,
+   "music_under": 228.5,
+   "scene_under": 6.5,
+   "phone_band_music_under": 226.1
+  },
+  {
+   "line": "s2",
+   "text": "Ghanti tod doge kya! Ungli hatao!",
+   "at": 7.2,
+   "end": 9.86,
+   "voice_db": -11.7,
+   "music_under": 18.9,
+   "scene_under": 11.1,
+   "phone_band_music_under": 17.3
+  },
+  {
+   "line": "s3 LA",
+   "text": "Mummy, flight chhoot jayegi!",
+   "at": 16.6,
+   "end": 18.35,
+   "voice_db": -14.8,
+   "music_under": 16.9,
+   "scene_under": 15.2,
+   "phone_band_music_under": 12.8
+  },
+  {
+   "line": "s3 L1",
+   "text": "Beta, ek baar gale toh...",
+   "at": 18.5,
+   "end": 20.85,
+   "voice_db": -12.5,
+   "music_under": 19.3,
+   "scene_under": 13.5,
+   "phone_band_music_under": 14.6
+  },
+  {
+   "line": "s3 LB",
+   "text": "Pahunch ke phone karta hoon.",
+   "at": 22.5,
+   "end": 23.46,
+   "voice_db": -14.1,
+   "music_under": 15.9,
+   "scene_under": 17.2,
+   "phone_band_music_under": 13.5
+  },
+  {
+   "line": "s3 L3",
+   "text": "Aaoge toh ghanti aaram se bajana!",
+   "at": 29.35,
+   "end": 31.98,
+   "voice_db": -13.6,
+   "music_under": 17.3,
+   "scene_under": 15.4,
+   "phone_band_music_under": 15.1
+  },
+  {
+   "line": "s3 L4a",
+   "text": "(laugh) Bilkul nahi!",
+   "at": 32.08,
+   "end": 33.71,
+   "voice_db": -13.5,
+   "music_under": 17.4,
+   "scene_under": 16.8,
+   "phone_band_music_under": 12.1
+  },
+  {
+   "line": "s3 L4b",
+   "text": "Jab tak daantogi nahi, ungli nahi hataunga!",
+   "at": 33.71,
+   "end": 36.43,
+   "voice_db": -15.2,
+   "music_under": 14.8,
+   "scene_under": 13.1,
+   "phone_band_music_under": 10.6
+  },
+  {
+   "line": "s4 A",
+   "text": "Mummy! Pahunch gaya!",
+   "at": 41.567,
+   "end": 43.127,
+   "voice_db": -13.1,
+   "music_under": 14.0,
+   "scene_under": 28.0,
+   "phone_band_music_under": 11.9
+  },
+  {
+   "line": "s4 B",
+   "text": "Aur haan, khaana bhi kha liya!",
+   "at": 43.734,
+   "end": 45.684,
+   "voice_db": -13.1,
+   "music_under": 12.8,
+   "scene_under": 27.7,
+   "phone_band_music_under": 12.5
+  },
+  {
+   "line": "s5 phone",
+   "text": "Beta, is saal toh aaoge na?",
+   "at": 50.234,
+   "end": 52.467,
+   "voice_db": -13.0,
+   "music_under": 18.1,
+   "scene_under": 25.3,
+   "phone_band_music_under": 16.1
+  },
+  {
+   "line": "s5 beta",
+   "text": "Dekhta hoon, Mummy... meeting shuru ho rahi hai, kal karta hoon.",
+   "at": 53.234,
+   "end": 56.801,
+   "voice_db": -13.6,
+   "music_under": 17.4,
+   "scene_under": 30.1,
+   "phone_band_music_under": 12.4
+  },
+  {
+   "line": "s5 mummy",
+   "text": "Haan haan, tum kaam karo. Main kahan bhaagi ja rahi hoon.",
+   "at": 57.601,
+   "end": 62.101,
+   "voice_db": -13.1,
+   "music_under": 19.6,
+   "scene_under": 32.0,
+   "phone_band_music_under": 13.9
+  },
+  {
+   "line": "s6 hook",
+   "text": "aa rahi hoon!",
+   "at": 67.501,
+   "end": 68.321,
+   "voice_db": -11.5,
+   "music_under": 228.5,
+   "scene_under": 6.5,
+   "phone_band_music_under": 226.1
+  },
+  {
+   "line": "s6 boy",
+   "text": "Aa rahi hai! Bhaag, bhaag!",
+   "at": 70.571,
+   "end": 72.711,
+   "voice_db": null
+  },
+  {
+   "line": "s7 beta",
+   "text": "Beta...?",
+   "at": 75.384,
+   "end": 76.074,
+   "voice_db": -14.5,
+   "music_under": 88.7,
+   "scene_under": 28.6,
+   "phone_band_music_under": 82.7
+  },
+  {
+   "line": "s7 ungli",
+   "text": "Abhi toh daanta bhi nahi... ungli kyun hata li?",
+   "at": 76.924,
+   "end": 80.164,
+   "voice_db": -11.7,
+   "music_under": 23.3,
+   "scene_under": 33.0,
+   "phone_band_music_under": 17.3
+  },
+  {
+   "line": "s8 m1",
+   "text": "Suno!",
+   "at": 85.5,
+   "end": 86.06,
+   "voice_db": -12.8,
+   "music_under": 20.2,
+   "scene_under": 28.1,
+   "phone_band_music_under": 20.4
+  },
+  {
+   "line": "s8 m2",
+   "text": "Mera Beta nahi dikha?",
+   "at": 86.167,
+   "end": 87.497,
+   "voice_db": -13.0,
+   "music_under": 17.0,
+   "scene_under": 27.3,
+   "phone_band_music_under": 15.6
+  },
+  {
+   "line": "s8 m3",
+   "text": "Tumhare saath hi padhta hai.",
+   "at": 87.8,
+   "end": 89.34,
+   "voice_db": -11.5,
+   "music_under": 20.1,
+   "scene_under": 32.6,
+   "phone_band_music_under": 18.8
+  },
+  {
+   "line": "s8 boy",
+   "text": "(laugh) Pagal Dadi!",
+   "at": 89.767,
+   "end": 91.367,
+   "voice_db": -15.4,
+   "music_under": 17.4,
+   "scene_under": 26.2,
+   "phone_band_music_under": 14.3
+  },
+  {
+   "line": "s9 beta",
+   "text": "Mummy, two minute hain bas.",
+   "at": 94.7,
+   "end": 96.4,
+   "voice_db": -12.7,
+   "music_under": 59.3,
+   "scene_under": 34.3,
+   "phone_band_music_under": 55.5
+  },
+  {
+   "line": "s9 mummy",
+   "text": "Beta! School ki chhutti ho gayi?",
+   "at": 96.834,
+   "end": 99.267,
+   "voice_db": -12.0,
+   "music_under": 228.0,
+   "scene_under": 30.1,
+   "phone_band_music_under": 224.9
+  },
+  {
+   "line": "s9 phone1",
+   "text": "Seedha ghar aana... aur ghanti aaram se bajana!",
+   "at": 99.8,
+   "end": 104.0,
+   "voice_db": -13.5,
+   "music_under": 226.5,
+   "scene_under": 29.1,
+   "phone_band_music_under": 224.1
+  },
+  {
+   "line": "s9 beta2",
+   "text": "...Mummy?",
+   "at": 105.067,
+   "end": 105.767,
+   "voice_db": -13.1,
+   "music_under": 226.9,
+   "scene_under": 34.1,
+   "phone_band_music_under": 220.4
+  },
+  {
+   "line": "s9 phone2",
+   "text": "Rakhti hoon, Beta. Tumhare aane se pehle bahut kaam hai.",
+   "at": 106.3,
+   "end": 110.134,
+   "voice_db": -13.1,
+   "music_under": 226.9,
+   "scene_under": 33.3,
+   "phone_band_music_under": 223.9
+  },
+  {
+   "line": "s10 mummy-aa-gaya",
+   "text": "Aa gaya! Mera Beta aa gaya!",
+   "at": 117.367,
+   "end": 119.677,
+   "voice_db": -12.3,
+   "music_under": 68.0,
+   "scene_under": 16.2,
+   "phone_band_music_under": 71.2
+  },
+  {
+   "line": "s10 beta-daantogi",
+   "text": "[laughs softly] Daantogi nahi?",
+   "at": 123.567,
+   "end": 126.077,
+   "voice_db": -13.0,
+   "music_under": 32.2,
+   "scene_under": 18.6,
+   "phone_band_music_under": 26.5
+  },
+  {
+   "line": "s10 mummy-aap-kaun",
+   "text": "Ji... aap kaun?",
+   "at": 126.7,
+   "end": 128.73,
+   "voice_db": -11.9,
+   "music_under": 228.1,
+   "scene_under": 32.9,
+   "phone_band_music_under": 219.7
+  },
+  {
+   "line": "s10 beta-pehchaana",
+   "text": "Mummy... pehchaana nahi? Sourabh... tumhara Beta.",
+   "at": 130.034,
+   "end": 134.514,
+   "voice_db": -12.8,
+   "music_under": 32.7,
+   "scene_under": 30.6,
+   "phone_band_music_under": 32.0
+  },
+  {
+   "line": "s10 mummy-itna-sa",
+   "text": "[laughs softly] Mera Beta? Woh toh itna sa hai.",
+   "at": 135.134,
+   "end": 139.234,
+   "voice_db": -11.7,
+   "music_under": 32.9,
+   "scene_under": 31.3,
+   "phone_band_music_under": 32.5
+  },
+  {
+   "line": "s10 mummy-ghanti-mat",
+   "text": "Aur aap ghanti aise mat bajaya kijiye... mujhe laga woh aa gaya.",
+   "at": 139.8,
+   "end": 144.24,
+   "voice_db": -12.2,
+   "music_under": 32.2,
+   "scene_under": 29.6,
+   "phone_band_music_under": 34.3
+  },
+  {
+   "line": "s10 beta-crying",
+   "text": "[crying] ... [sobs] ...",
+   "at": 146.834,
+   "end": 148.664,
+   "voice_db": -15.1,
+   "music_under": 34.0,
+   "scene_under": 24.3,
+   "phone_band_music_under": 24.3
+  },
+  {
+   "line": "s10 mummy-ghar-jaiye",
+   "text": "Ghar jaiye, Beta. Aapki Maa raah dekh rahi hogi.",
+   "at": 150.134,
+   "end": 154.054,
+   "voice_db": -12.7,
+   "music_under": 21.1,
+   "scene_under": 30.4,
+   "phone_band_music_under": 14.6
+  }
+ ],
+ "score": {
+  "file": "score/score_v9.wav",
+  "json": "score/score_v9.json"
+ },
+ "files": {
+  "mix": "reel-r12.wav",
+  "stems": [
+   "stems/music.wav",
+   "stems/voice.wav",
+   "stems/scene.wav"
+  ]
+ }
+}

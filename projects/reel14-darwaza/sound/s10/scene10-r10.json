@@ -1,0 +1,108 @@
+{
+ "version": "scene 10 r10 (BUILD-R10-BRIEF.md)",
+ "picture_end_s": 52.4,
+ "times": {
+  "s01_wide": 0.0,
+  "s02_switch": 3.0,
+  "press": 3.6,
+  "s03_face": 4.8,
+  "s04_seat": 6.8,
+  "aa_gaya": 7.2,
+  "s05_hurry": 9.7667,
+  "s06_door": 11.3667,
+  "s07_up": 13.2667,
+  "s08_him": 14.7667,
+  "daantogi": 15.0,
+  "bell_stop": 17.6667,
+  "s09_her": 17.6667,
+  "aap_kaun": 18.1333,
+  "s10_him": 21.1333,
+  "pehchaana": 21.4667,
+  "s11_two": 26.3333,
+  "itna_sa": 26.5667,
+  "s12_her": 31.0333,
+  "ghanti_mat": 31.2333,
+  "s13_hand": 35.9667,
+  "s14_bow": 37.5667,
+  "sobs": 38.2667,
+  "s15_pallu": 40.9667,
+  "ghar_jaiye": 41.5667,
+  "s16_lane": 46.0,
+  "s17_last": 48.4,
+  "fade": 52.4,
+  "end": 53.4
+ },
+ "lines": [
+  {
+   "key": "s10 mummy-aa-gaya",
+   "text": "Aa gaya! Mera Beta aa gaya!",
+   "at": 7.2,
+   "end": 9.51
+  },
+  {
+   "key": "s10 beta-daantogi",
+   "text": "[laughs softly] Daantogi nahi?",
+   "at": 15.0,
+   "end": 17.51
+  },
+  {
+   "key": "s10 mummy-aap-kaun",
+   "text": "Ji... aap kaun?",
+   "at": 18.133,
+   "end": 20.163
+  },
+  {
+   "key": "s10 beta-pehchaana",
+   "text": "Mummy... pehchaana nahi? Sourabh... tumhara Beta.",
+   "at": 21.467,
+   "end": 25.947
+  },
+  {
+   "key": "s10 mummy-itna-sa",
+   "text": "[laughs softly] Mera Beta? Woh toh itna sa hai.",
+   "at": 26.567,
+   "end": 30.667
+  },
+  {
+   "key": "s10 mummy-ghanti-mat",
+   "text": "Aur aap ghanti aise mat bajaya kijiye... mujhe laga woh aa gaya.",
+   "at": 31.233,
+   "end": 35.673
+  },
+  {
+   "key": "s10 beta-crying",
+   "text": "[crying] ... [sobs] ...",
+   "at": 38.267,
+   "end": 40.097
+  },
+  {
+   "key": "s10 mummy-ghar-jaiye",
+   "text": "Ghar jaiye, Beta. Aapki Maa raah dekh rahi hogi.",
+   "at": 41.567,
+   "end": 45.487
+  }
+ ],
+ "sources": {
+  "bell": "fs-709948",
+  "lane": "fs-689356",
+  "birds": "fs-562250",
+  "room": "fs-635732",
+  "cab": "fs-429405",
+  "bolt": "fs-715659",
+  "door swing": "synthesized"
+ },
+ "length_s": 53.4,
+ "fps": 30,
+ "master_db": 8.5,
+ "lufs": -14.2,
+ "true_peak_dbfs": -1.9,
+ "files": {
+  "mix": "scene10-r10.wav",
+  "stems": {
+   "voice-mummy": "stems/r10/voice-mummy.wav",
+   "voice-beta": "stems/r10/voice-beta.wav",
+   "beds": "stems/r10/beds.wav",
+   "fx": "stems/r10/fx.wav"
+  }
+ }
+}

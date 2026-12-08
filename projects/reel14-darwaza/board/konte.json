@@ -9,6 +9,26 @@
    "secs": 0,
    "panels": [
     {
+     "img": "frames/S0-mummy30v2.png",
+     "name": "Mummy 30 v2",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S2"
+     ],
+     "note": "EDIT of S0-mummy30 (MM-3, about 30), FACE UNCHANGED. Sourabh 2026-12-05: blind judges did not read her as the same woman as Mummy 48 and 68, so she gets Mummy 48's braid (over her RIGHT shoulder to the front, picture left) and a younger, brighter, fresher version of Mummy 48's saree: rose pink cotton saree, deep red border, deep red blouse; sindoor, bindi, mangalsutra, gold bangles, barefoot. Shown beside Mummy 48 and Mummy 68: one woman at three ages. Replaces S0-mummy30 (MM-3, nightie and bun), taken off the board 2026-12-05; Sourabh approved v2 in chat 2026-12-05."
+    },
+    {
+     "img": "frames/S0-mummy48.png",
+     "name": "Mummy 48",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S3"
+     ],
+     "note": "EDIT of Thoda Waqt S0-mother aged to 48: same face (between S0-mummy30 and S0-mummy68), a few grey strands at the temples, same braid, sindoor and bindi, fresh plain home cotton saree (same rose pink, maroon border). Calm warm faces; close-up a small hopeful smile."
+    },
+    {
      "img": "frames/S0-mummy68.png",
      "name": "Mummy 68",
      "kind": "character",
@@ -60,16 +80,6 @@
      "note": "State edit of S0-gate (exact frame): dry road, dusk, porch lamp ON, faded paint, gate ajar, a yellowed old bell switch on the door's right jamb at about 1.4 m."
     },
     {
-     "img": "frames/S0-mummy30.png",
-     "name": "Mummy 30",
-     "kind": "character",
-     "aspect": "16:9",
-     "scenes": [
-      "S2"
-     ],
-     "note": "EXISTS: brand/characters/chhota-sourabh/mummy.png (MM-3, about 30) copied unchanged; checked next to S0-mummy68: same round face, rounded nose tip, thick dark brows, brown eyes."
-    },
-    {
      "img": "frames/S0-hall-young.png",
      "name": "Hall young era (afternoon)",
      "kind": "place",
@@ -108,16 +118,6 @@
       "S2"
      ],
      "note": "NEW prop insert: tiny black school shoes (age 7) kicked off on the inside doorstep tile at the open door's threshold, one on its side, white socks stuffed in one, bright afternoon."
-    },
-    {
-     "img": "frames/S0-mummy48.png",
-     "name": "Mummy 48",
-     "kind": "character",
-     "aspect": "16:9",
-     "scenes": [
-      "S3"
-     ],
-     "note": "EDIT of Thoda Waqt S0-mother aged to 48: same face (between S0-mummy30 and S0-mummy68), a few grey strands at the temples, same braid, sindoor and bindi, fresh plain home cotton saree (same rose pink, maroon border). Calm warm faces; close-up a small hopeful smile."
     },
     {
      "img": "frames/S0-beta25-travel.png",
@@ -208,6 +208,166 @@
       "S4"
      ],
      "note": "[approved in chat 2026-12-05] State EDIT of S0-hall-old (same camera), 20 years earlier: bright morning, fresh walls, door shut, runner flat, no Papa photo (he is alive), her plastic chair new, stool with the keypad mobile, steel glass and Beta's school photo, no pills. Her seat by the phone for scene 4 (and the base for scene 5's)."
+    },
+    {
+     "img": "frames/S0-mummy55.png",
+     "name": "Mummy 55, grey streaks, widow",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S5"
+     ],
+     "note": "AGE + STATE EDIT of S0-mummy48 to about 55: salt-and-pepper braid, tired eyes, no sindoor or bindi (my call: Papa has died by 55; his photo is on the wall), faded dusty rose saree, one thin bangle each wrist. v2 eyes (Sourabh): under-eye lines now soft warm-brown creases, not black arcs; brown irises with catchlights; only the eye regions changed (composited), the rest pixel-identical. [APPROVED by Sourabh in chat 2026-12-05, recorded by orchestrator]"
+    },
+    {
+     "img": "frames/S0-beta30-work.png",
+     "name": "Beta 30 at work (night)",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S5"
+     ],
+     "note": "COSTUME EDIT of S0-beta25-travel: pale blue office shirt with mustard cuffs and collar, headset round the neck, light stubble, tired eyes; face, hair and gold eye unchanged. v2 = one fix for the under-eye shadows (read as black eyes); they are still too dark. If rejected for that, the next fix is a local paint-over of the under-eye skin only. [APPROVED by Sourabh in chat 2026-12-05, recorded by orchestrator] v5 eyes (Sourabh, after his approval): the dark under-eye patches repainted locally as soft, thin, light warm-brown shading below the lower lid (irises, gold eye on picture left and everything else pixel-identical); approved in Studio at v5 as he asked."
+    },
+    {
+     "img": "frames/S0-colleague.png",
+     "name": "His colleague abroad",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S5"
+     ],
+     "note": "NEW: about 30, European, silent; white shirt at night, watch on the left wrist; poses: front, tapping his watch, holding a glass door (scene 9). [APPROVED by Sourabh in chat 2026-12-05, recorded by orchestrator]"
+    },
+    {
+     "img": "frames/S0-office-night.png",
+     "name": "His office at night (snow)",
+     "kind": "place",
+     "aspect": "16:9",
+     "scenes": [
+      "S5"
+     ],
+     "note": "NEW: his desk with two monitors (nothing readable), glass door to a lit corridor at the right, tall window with snow and city lights at the left, the rest of the office dark. [APPROVED by Sourabh in chat 2026-12-05, recorded by orchestrator]"
+    },
+    {
+     "img": "frames/S0-hall-55.png",
+     "name": "Hall, Mummy 55 era (evening)",
+     "kind": "place",
+     "aspect": "16:9",
+     "scenes": [
+      "S5"
+     ],
+     "note": "State EDIT of S0-hall-48 (same camera), about 7 years on: amber evening, walls a little duller, Papa's photo with a fresh garland on the right wall, her chair and stool with the keypad mobile. [APPROVED by Sourabh in chat 2026-12-05, recorded by orchestrator]"
+    },
+    {
+     "img": "frames/S0-mummy68-bump.png",
+     "name": "Mummy 68 with the bump",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S7"
+     ],
+     "note": "STATE EDIT of S0-mummy68 (drawn 2026-12-04, v1, the SAME image, not redrawn): red swollen bump on her LEFT forehead above the left brow (picture right when she faces us), no blood, hair a little untidy. Scene 7 (the floor after the fall, her side). Put on the board so the approval is on record: the brief says approved, Studio had no approve event for it."
+    },
+    {
+     "img": "frames/S0-mummy65.png",
+     "name": "Mummy 65",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S6"
+     ],
+     "note": "[v2 approved by Sourabh in chat 2026-12-05, recorded by orchestrator] AGE EDIT of the approved S0-mummy68 made a little younger (about 65, scene 6): hair nearly white with a few dark-grey strands, same loose low bun, slightly fewer and softer lines, a little less sag; same widow (no sindoor, no bindi), same faded saree, same rubber slippers. No bump (the fall is scene 7). v2 (Sourabh 2026-12-05): eyes only, pasted back: soft warm brown-pink under-eye shading instead of black arcs, warm brown irises with catchlights; the rest pixel-identical."
+    },
+    {
+     "img": "frames/S0-door-inside-old.png",
+     "name": "Door from inside, old era (dusk, open)",
+     "kind": "place",
+     "aspect": "9:16",
+     "scenes": [
+      "S6"
+     ],
+     "note": "[approved by Sourabh in chat 2026-12-05, recorded by orchestrator] STATE EDIT of the approved S0-door-inside-day (same camera): old era, dusk, the door OPEN inward, the porch lamp on outside, the gate ajar, the lane empty in the dusk, walls dull and marked as S0-hall-old, no cab. For scene 6's over-her-shoulder door shot; scene 10 can reuse it."
+    },
+    {
+     "img": "frames/S0-trunk-open.png",
+     "name": "The old trunk, open (S8)",
+     "kind": "place",
+     "aspect": "16:9",
+     "scenes": [
+      "S8"
+     ],
+     "note": "NEW prop sheet (scene 8 agent): the SAME old grey steel trunk from S0-hall-old (chipped grey paint, rust patches, brass hasp and corner caps), shut and then open: inside, folded small school clothes, a faded small school bag and an old cotton cloth bundle opened round the tiny school shoes (S2-04b's), dusty."
+    },
+    {
+     "img": "frames/S0-shoes-dusty.png",
+     "name": "His school shoes, years later (dusty)",
+     "kind": "place",
+     "aspect": "16:9",
+     "scenes": [
+      "S8"
+     ],
+     "note": "NEW prop sheet (scene 8 agent; scene 10's last picture can reuse it): the SAME tiny black school shoes as S2-04b, now years old, set NEATLY side by side, laces tucked in, no socks, a grey film of dust, the leather dull and a little cracked, the scuffed toe kept."
+    },
+    {
+     "img": "frames/S0-beta45.png",
+     "name": "Beta 45 at the office (day)",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S9"
+     ],
+     "note": "AGE + COSTUME EDIT of S0-beta30-work to about 45: grey at the temples, a fuller face, fine lines at the eye corners, under-eye soft warm-brown only; gold RIGHT eye (picture left) unchanged. Charcoal crew-neck sweater over a mustard shirt (collar and cuffs out), dark trousers, black shoes, watch; thin silver laptop under his arm, black smartphone. Frames hold the phone at his LEFT ear (as scene 5) and the laptop under his RIGHT arm (the sheet shows the mirror). Scene 10 reuses this face for its coat."
+    },
+    {
+     "img": "frames/S0-colleague45.png",
+     "name": "The colleague, 15 years on (day)",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S9"
+     ],
+     "note": "AGE + COSTUME EDIT of the approved S0-colleague (scene 5) to about 45: the same man, greying hair, fine lines; navy blazer over a light blue shirt, silver watch, blank lanyard card. Poses: front, tapping his watch, holding a glass door open (scene 9's last shot). The same man who tapped his watch in scene 5 still holds the meeting door: the work never changed."
+    },
+    {
+     "img": "frames/S0-office-day.png",
+     "name": "Glass office by day (snow)",
+     "kind": "place",
+     "aspect": "16:9",
+     "scenes": [
+      "S9"
+     ],
+     "note": "NEW place, the same building as S0-office-night (same steel frames, carpet tiles, ceiling, plants): a glass corridor between meeting rooms on a winter morning, snow falling at the window wall (left), a pale snowy city, the near meeting room's glass door at the right. Nothing readable, no brands. He walks toward us down the corridor; the colleague holds the near door."
+    },
+    {
+     "img": "frames/S0-mummy68-s10.png",
+     "name": "Mummy 68, scene 10 (fading mark)",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S10"
+     ],
+     "note": "[approved by Sourabh in chat 2026-12-08, recorded by orchestrator] STATE EDIT of S0-mummy68 (scene 10, days after the fall, he has flown home): hair neat in the bun, a SMALL FADING bruise on her LEFT forehead where the scene 7/8 bump was (flat, yellow-brown, a thin dried scab line; no swelling, no red), warm polite face (she greets a stranger). His call: FADING."
+    },
+    {
+     "img": "frames/S0-doorstep-old.png",
+     "name": "Doorstep, old era, door open (S10 camera)",
+     "kind": "place",
+     "aspect": "9:16",
+     "scenes": [
+      "S10"
+     ],
+     "note": "[approved by Sourabh in chat 2026-12-08, recorded by orchestrator] NEW VIEW of the approved old-era porch (S0-porch-old, the hook/scene 6 v7c porch with steps; door and switch as S6-04b): from the path at the foot of the steps, a little left, LOW (kneeling head height), the door OPEN inward, warm hall light on the threshold and the landing, the yellowed switch right of the door, porch lamp on, dusk, nobody. Scene 10's two-shot, bow, pallu and last-picture camera (people and the school shoes placed later). His call: the porch with steps and the gate (S0-porch-old) for scene 10."
+    },
+    {
+     "img": "frames/S0-beta45-coat.png",
+     "name": "Beta 45, coat and trolley (S10)",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S10"
+     ],
+     "note": "[approved by Sourabh in chat 2026-12-08, recorded by orchestrator] COSTUME EDIT of S0-beta45 (scene 9's ref): face, grey temples and hair untouched, gold RIGHT eye (picture left); a long dark winter overcoat over his scene-9 clothes with mustard yellow visible (scarf or collar), the same grey trolley bag as scene 3; poses: standing with the trolley, finger on a wall switch, kneeling bow."
     }
    ]
   },
@@ -429,6 +589,14 @@
     {
      "img": "frames/S1-H6c2.png",
      "note": "v8 H6c2: H6c with the two near boys ~140 px left (blue boy's face left of x 800); ringer and plate as H6c"
+    },
+    {
+     "img": "frames/S1-H6-i1.png",
+     "note": "r13 #19: lower two boys one third from laughing (H6b) to the run start (H6c), on the H6b plate"
+    },
+    {
+     "img": "frames/S1-H6-i2.png",
+     "note": "r13 #19: two thirds"
     }
    ],
    "action": "The ringer keeps his finger on the bell, grinning back; the two others laugh, then turn to run on 'bhaag'.",
@@ -599,14 +767,6 @@
      "note": "S2-00-plate outpainted 80 px left, registers with S1-H9fa-w"
     },
     {
-     "img": "frames/S2-00a.png",
-     "note": "00a (~0.8 s): Mummy 30 hurries from right toward the door, face toward the door (not the camera), wiping hands on her dupatta, half laugh on her cheek"
-    },
-    {
-     "img": "frames/S2-00b.png",
-     "note": "00b (~0.7 s): at the door, hand on the handle, face and body to the door (profile / three-quarter from behind), half laugh on her cheek"
-    },
-    {
      "img": "frames/S2-00-plate-up.png",
      "note": "raised camera (her chest height ~1.2 m, level): same view direction and young room, floor only ~20-25 %"
     },
@@ -637,28 +797,12 @@
      "note": "locked plate: S1-H1b's camera, young era (S0-hall-young), no person; sofa arm near right"
     },
     {
-     "img": "frames/S2-01a.png",
-     "note": "01a (f0-23): Mummy 30 mid-stride up the runner, back three-quarter, wiping her hands on her nightie front, half laugh on the cheek"
-    },
-    {
-     "img": "frames/S2-01b.png",
-     "note": "01b (f24-53): at the door, small, hand on the latch, head half turned: cross and laughing"
-    },
-    {
      "img": "frames/S2-01c.png",
      "note": "01c (f0-23): NEW camera from the front door looking back down the young hall, her chest height; Mummy 30 mid-stride toward camera wiping her wet hands on the dupatta, half cross half laughing; ~55% of frame height"
     },
     {
      "img": "frames/S2-01d.png",
      "note": "01d (f24-53): in-place edit of 01c (room identical): one step closer, right hand reaching to the latch just off frame, still laughing; ~75% of frame height"
-    },
-    {
-     "img": "frames/S2-01e.png",
-     "note": "01e (r2, f0-23): SIDE view, her chest height, the shut front door at the left third; Mummy 30 hurries from picture right toward it, two steps away, wiping her hands on her dupatta, half cross half laughing"
-    },
-    {
-     "img": "frames/S2-01f.png",
-     "note": "01f (r2, f24-53, HARD CUT): in-place edit of 01e (plate identical outside her box): she has arrived, right hand on the lever latch, head half turned back, laughing"
     }
    ],
    "action": "Bell rings; young Mummy hurries in from the near right up the runner to the shut door and pulls the latch.",
@@ -685,6 +829,18 @@
     {
      "img": "frames/S2-02d.png",
      "note": "02d: caught: his arms round her neck, giggling face over her shoulder to camera, her arms under his knees and back, shoes on"
+    },
+    {
+     "img": "frames/S2-02d-sq.png",
+     "note": "r12 squeeze (in-place edit of 02d, only the two people changed): her arms tighten, his head tucks into her neck, his eyes gently shut, soft closed smile. Hold-swap once at 12.6"
+    },
+    {
+     "img": "frames/S2-02a-sw.png",
+     "note": "r13 #4: brass switch in the 6.7 s wide"
+    },
+    {
+     "img": "frames/S2-02b-sw.png",
+     "note": "r13 #4: brass switch in the 6.7 s wide"
     }
    ],
    "action": "Door open: Beta on the step keeps his finger on the bell switch and grins up at her.",
@@ -707,6 +863,18 @@
     {
      "img": "frames/S2-03-plate.png",
      "note": "03-plate (f152-161): the switch alone, hand gone; young-era state of S1-H7-plate"
+    },
+    {
+     "img": "frames/S2-03a-sw.png",
+     "note": "r13 #4: the switch is the brass box of S3 on, newer and brighter"
+    },
+    {
+     "img": "frames/S2-03b-sw.png",
+     "note": "r13 #4: brass switch, finger as 03b"
+    },
+    {
+     "img": "frames/S2-03-plate-sw.png",
+     "note": "r13 #4: brass switch, no hand"
     }
    ],
    "action": "Insert: his finger on the switch lifts; the bell stops dead.",
@@ -785,6 +953,14 @@
     {
      "img": "frames/S2S3-b3.png",
      "note": "b3: both feet in the sneakers, mid-step toward the door, trolley rolling at right"
+    },
+    {
+     "img": "frames/S2S3-b3r.png",
+     "note": "r8 b3r: b3 re-registered to b1 (similarity warp, door/garden residual 0.7 px median), and b1's clean door, door base and right floor put back right of his leg (b3's door base was 10 px off) [APPROVED by Sourabh in chat 2026-12-05 ~11:00 (sheet reviews/r8-art-s3.png), recorded by orchestrator]"
+    },
+    {
+     "img": "frames/S2S3-b4.png",
+     "note": "r8 b4: landing in-between after b3r: the stepping foot (picture right) planted flat one shoe length on, trolley wheels on the floor; only legs, feet and trolley differ from b3r [APPROVED by Sourabh in chat 2026-12-05 ~11:00 (sheet reviews/r8-art-s3.png), recorded by orchestrator]"
     }
    ]
   },
@@ -808,8 +984,28 @@
    "secs": 3.03,
    "panels": [
     {
+     "img": "frames/S3-01a-w1.png",
+     "note": "r8b walk w1 (redo): just over the threshold, stepping BACK out pulling the trolley over the step (tilted, behind her hand); contact [APPROVED by Sourabh in chat 2026-12-05 ~11:00 (sheet reviews/r8-art-s3.png), recorded by orchestrator]"
+    },
+    {
+     "img": "frames/S3-01a-w2.png",
+     "note": "r8b walk w2: passing, one short step further out, trolley on its wheels [APPROVED by Sourabh in chat 2026-12-05 ~11:00 (sheet reviews/r8-art-s3.png), recorded by orchestrator]"
+    },
+    {
+     "img": "frames/S3-01a-w3.png",
+     "note": "r8b walk w3: contact, almost on 01a's spot; 01a stays the last drawing [APPROVED by Sourabh in chat 2026-12-05 ~11:00 (sheet reviews/r8-art-s3.png), recorded by orchestrator]"
+    },
+    {
      "img": "frames/S3-01a.png",
      "note": "01a (f0-90): over her shoulder inside (plate A, the scene 2 rhyme); her arms starting to open; Beta 25 on the step lifting the trolley; cab at the gate"
+    },
+    {
+     "img": "frames/S3-01a-st.png",
+     "note": "r13 #7: the step: he straightens with the bag by its top handle (01a > st > tg > w1)"
+    },
+    {
+     "img": "frames/S3-01a-tg.png",
+     "note": "r13 #7: the tug: bag tipped onto its wheels, pulled to his leg, same top handle as 01a and w1"
     }
    ],
    "action": "Morning. Beta 25 lifts his trolley over the step; Mummy 48's arms start to open for a hug.",
@@ -828,6 +1024,18 @@
     {
      "img": "frames/S3-02f.png",
      "note": "02f NEW (front, plate B porch camera): Mummy 48 in the doorway, arms wide open on 'gale toh' / his 'Mummy, flight chhoot jayegi!'; his shoulder soft at the near left edge turning away; hopeful closed smile stalling, inner brows softly up, eyes on him with extra shine, lids still dry"
+    },
+    {
+     "img": "frames/S3-02f-br.png",
+     "note": "r12 breath (in-place edit of 02f): shoulders and open arms about 1 % up; whole-drawing pair with 02f, hold-swap once"
+    },
+    {
+     "img": "frames/S3-02f-gr.png",
+     "note": "r13 #8: left-temple (picture right) grey streak as 03c-cu, hair only"
+    },
+    {
+     "img": "frames/S3-02f-br-gr.png",
+     "note": "r13 #8: same grey patch on the breath drawing"
     }
    ],
    "action": "Her arms wide open; he is already turned to the cab.",
@@ -862,6 +1070,22 @@
      "note": "03a (f175-199): behind her, close: arms still open on the empty step; him at the cab's rear door with the trolley"
     },
     {
+     "img": "frames/S3-03a-v2.png",
+     "note": "r8 03a-v2: only the outside through the door redrawn to match 01a: path to the far gate, the cab beyond it on the LEFT, tail to us, rear right door open; him bending to the trolley by the cab. Her and the door untouched [APPROVED by Sourabh in chat 2026-12-05 ~11:00 (sheet reviews/r8-art-s3.png), recorded by orchestrator]"
+    },
+    {
+     "img": "frames/S3-03a-v2-l1.png",
+     "note": "r8 loading l1: he lifts the trolley in through the open rear door [APPROVED by Sourabh in chat 2026-12-05 ~11:00 (sheet reviews/r8-art-s3.png), recorded by orchestrator]"
+    },
+    {
+     "img": "frames/S3-03a-v2-l2.png",
+     "note": "r8 loading l2: bag in, he straightens, hand on the door [APPROVED by Sourabh in chat 2026-12-05 ~11:00 (sheet reviews/r8-art-s3.png), recorded by orchestrator]"
+    },
+    {
+     "img": "frames/S3-03a-v2-l3.png",
+     "note": "r8 loading l3: he steps into the back seat [APPROVED by Sourabh in chat 2026-12-05 ~11:00 (sheet reviews/r8-art-s3.png), recorded by orchestrator]"
+    },
+    {
      "img": "frames/S3-03c.png",
      "note": "03c NEW (after the slam, before the tease): features-only edit of 03b, same body and arms half down: brows up and together, lips pressed, chin pushed up, lower lids filling and glistening, eyes on the cab off-frame; 8-frame features dissolve into 03b"
     },
@@ -870,12 +1094,24 @@
      "note": "CLOSE of 03c (crop of the approved frame redrawn sharp, same set and light): face ~43% of width, eyes ~35% from top; pressed lips, chin up, brows up and together, water band on the lower lids, no drop"
     },
     {
+     "img": "frames/S3-03c-cu-bl.png",
+     "note": "r12 blink patch on the locked 03c-cu head: both eyes closed, brows and mouth unchanged"
+    },
+    {
      "img": "frames/S3-03b.png",
      "note": "03b (f200-292): FRONT camera on plate B (same as shot 5): arms coming down, hurt swallowed into a teasing smile, mouth open calling after him"
     },
     {
      "img": "frames/S3-03b-m-closed.png",
      "note": "03b-m-closed: 03b with only the mouth closed (lip flap on her tease f211-290)"
+    },
+    {
+     "img": "frames/S3-03b-wet.png",
+     "note": "r13 #11: tease, inner brows higher, fuller wet lower lids (features only). At phone size the face is ~20 px and still reads cheerful: needs a punch-in crop in the build"
+    },
+    {
+     "img": "frames/S3-03b-m-closed-wet.png",
+     "note": "r13 #11: same eye patch on the closed-mouth drawing"
     }
    ],
    "action": "He is gone; her open arms hold nothing. Cab door shuts; she drops her arms and teases after him.",
@@ -918,6 +1154,18 @@
     {
      "img": "frames/S3-04g.png",
      "note": "04g: 04f with only his mouth closed (closed grin), lip flap pair; paste only the lower face (jaw moves up slightly)"
+    },
+    {
+     "img": "frames/S3-04f-w1.png",
+     "note": "r13 #12: wave, hand only (04f > w1 > w3 > w2 > w3 > w1, on twos); mouth flap untouched"
+    },
+    {
+     "img": "frames/S3-04f-w2.png",
+     "note": "r13 #12: wave, hand tilted the other way"
+    },
+    {
+     "img": "frames/S3-04f-w3.png",
+     "note": "r13 #12: wave, fingers bent mid-wave"
     }
    ],
    "action": "He leans out of the cab window laughing: 'Bilkul nahi! Jab tak daantogi nahi...'; the cab rolls left from f351.",
@@ -950,12 +1198,24 @@
      "note": "CLOSE of 05b (crop redrawn sharp): face ~42% of width, eyes ~37% from top, bell switch at the right edge; small closed smile, brows up hard, eyes brimming"
     },
     {
+     "img": "frames/S3-05bc.png",
+     "note": "r12 in-between 05b-cu > 05c-cu: smile half gone (mouth level, closed), gaze dropping, eyes still brimming; brows locked"
+    },
+    {
+     "img": "frames/S3-05bc-bl.png",
+     "note": "r12 blink patch on 05bc: both eyes closed, everything else = 05bc"
+    },
+    {
      "img": "frames/S3-05c-cu.png",
      "note": "CLOSE 05c: features-only edit registered on 05b-cu: smile fails into pressed lips, corners down, chin up, brows up hard, eyes brimming to the edge, no drop"
     },
     {
      "img": "frames/S3-05c-catch-cu.png",
      "note": "CLOSE 05c-catch: 05c-cu with only the lips parted a little (one breath catch), registered"
+    },
+    {
+     "img": "frames/S3-05c-cu-pk.png",
+     "note": "r13 #11: peak face climbs past 03c-cu: brows knitted higher, corners down, chin bunched, brimming lids, no falling tear"
     }
    ],
    "action": "'...ungli nahi hataunga!' lands on the switch; she smiles at it.",
@@ -1056,11 +1316,1171 @@
     {
      "img": "frames/S4-03b.png",
      "note": "03b (f338-472): 03a with face and head tilt changed: soft smile, glassy eyes, at most one thin tear line, never crying; held 4.0 s"
+    },
+    {
+     "img": "frames/S4-03a-br.png",
+     "note": "r12b #14: 03a with the braid matched to S5-01 (same path, tie, tail to the tuft), tail behind her forearm; face/hand unchanged"
+    },
+    {
+     "img": "frames/S4-03b-br.png",
+     "note": "r12b #14: 03b with the braid matched to S5-01 (tail behind the forearm); replaces 03b for the hold"
+    },
+    {
+     "img": "frames/S4-03b-d1.png",
+     "note": "r12b #14: hand lifts off her chest (on 03b-br, braid shared from d3)"
+    },
+    {
+     "img": "frames/S4-03b-d2.png",
+     "note": "r12b #14: hand halfway down, at her waist"
+    },
+    {
+     "img": "frames/S4-03b-d3.png",
+     "note": "r12b #14: arm down to her lap (hand out of frame), full braid as S5-01: the pose S5-01 has; then the age dissolve"
     }
    ],
    "action": "Next morning by the phone: 'Khaana bhi kha liya, daanto mat!' Her relief.",
    "camera": "MCU chest height three-quarter front; push 1.00 to 1.04",
    "sound": "phone voice Part B; room, sparrows; score in the hold"
+  },
+  {
+   "id": "S5-01",
+   "scene": "Scene 5",
+   "secs": 2.2,
+   "panels": [
+    {
+     "img": "frames/S5-01.png",
+     "note": "01 (f0-65): S4-03b's framing, years later: Mummy 55, evening, keypad mobile at her ear, waiting on the ring, brows a little up, lips closed [APPROVED by Sourabh in chat 2026-12-05 (sheet reviews/s5-frames.png), recorded by orchestrator]"
+    }
+   ],
+   "action": "Years later, the same chair: she calls him and waits on the ring.",
+   "camera": "MCU chest height, three-quarter front (S4-03b framing); 30-frame time dissolve in; push 1.00 to 1.04",
+   "sound": "hall at evening, ringback in her ear"
+  },
+  {
+   "id": "S5-02",
+   "scene": "Scene 5",
+   "secs": 3.6,
+   "panels": [
+    {
+     "img": "frames/S5-02a.png",
+     "note": "02a (f66-80): Beta 30 at his desk at night, phone buzzing on the desk, hand reaching, eyes on the monitor [APPROVED by Sourabh in chat 2026-12-05 (sheet reviews/s5-frames.png), recorded by orchestrator] | r13b: redrawn EXHAUSTED (tired under-eye lines and bags, darker soft circles, heavier lids, duller skin, heavier stubble) per Sourabh 2026-12-08 [needs approval]"
+    },
+    {
+     "img": "frames/S5-02b.png",
+     "note": "02b (f81-150): 02a with the phone at his ear, eyes still on the monitor [APPROVED by Sourabh in chat 2026-12-05 (sheet reviews/s5-frames.png), recorded by orchestrator] | r13b: redrawn EXHAUSTED (tired under-eye lines and bags, darker soft circles, heavier lids, duller skin, heavier stubble) per Sourabh 2026-12-08 [needs approval]"
+    },
+    {
+     "img": "frames/S5-02c.png",
+     "note": "02c (f151-173): 02b + the colleague at the glass door tapping his watch; Beta's eyes flick to him [APPROVED by Sourabh in chat 2026-12-05 (sheet reviews/s5-frames.png), recorded by orchestrator] | r13b: redrawn EXHAUSTED (tired under-eye lines and bags, darker soft circles, heavier lids, duller skin, heavier stubble) per Sourabh 2026-12-08 [needs approval]"
+    },
+    {
+     "img": "frames/S5-02c-w1.png",
+     "note": "r12b #15: colleague enters at the right edge, front half in, mid-stride (on S5-02b) | r13b: redrawn EXHAUSTED (tired under-eye lines and bags, darker soft circles, heavier lids, duller skin, heavier stubble) per Sourabh 2026-12-08 [needs approval]"
+    },
+    {
+     "img": "frames/S5-02c-w2.png",
+     "note": "r12b #15: colleague three quarters in, mid-stride | r13b: redrawn EXHAUSTED (tired under-eye lines and bags, darker soft circles, heavier lids, duller skin, heavier stubble) per Sourabh 2026-12-08 [needs approval]"
+    },
+    {
+     "img": "frames/S5-02c-w3.png",
+     "note": "r12b #15: colleague takes his last step at the glass door; then S5-02c (watch tap) | r13b: redrawn EXHAUSTED (tired under-eye lines and bags, darker soft circles, heavier lids, duller skin, heavier stubble) per Sourabh 2026-12-08 [needs approval]"
+    }
+   ],
+   "action": "He picks up without looking away from his screens; her voice in his phone: 'Beta, is saal toh aaoge na?' A colleague taps his watch at the glass door.",
+   "camera": "Medium seated, eye height, three-quarter front; push 1.00 to 1.02",
+   "sound": "office air, buzz, her phone voice, two taps on the glass"
+  },
+  {
+   "id": "S5-03",
+   "scene": "Scene 5",
+   "secs": 4.43,
+   "panels": [
+    {
+     "img": "frames/S5-03a.png",
+     "note": "03a: MCU on him, phone at ear, eyes on the monitor, mouth open (talking), colleague soft behind the glass [APPROVED by Sourabh in chat 2026-12-05 (sheet reviews/s5-frames.png), recorded by orchestrator] | r13b: redrawn EXHAUSTED (tired under-eye lines and bags, darker soft circles, heavier lids, duller skin, heavier stubble) per Sourabh 2026-12-08 [needs approval]"
+    },
+    {
+     "img": "frames/S5-03b.png",
+     "note": "03b: 03a with the mouth closed (lip flap pair) [APPROVED by Sourabh in chat 2026-12-05 (sheet reviews/s5-frames.png), recorded by orchestrator] | r13b: redrawn EXHAUSTED (tired under-eye lines and bags, darker soft circles, heavier lids, duller skin, heavier stubble) per Sourabh 2026-12-08 [needs approval]"
+    },
+    {
+     "img": "frames/S5-03i.png",
+     "note": "03i: in-between, the phone halfway down from his ear [APPROVED by Sourabh in chat 2026-12-05 (sheet reviews/s5-frames.png), recorded by orchestrator] | r13b: redrawn EXHAUSTED (tired under-eye lines and bags, darker soft circles, heavier lids, duller skin, heavier stubble) per Sourabh 2026-12-08 [needs approval]"
+    },
+    {
+     "img": "frames/S5-03c.png",
+     "note": "03c: phone down at his chest, thumb on the screen (call ended), eyes on the monitor, colleague turning away [APPROVED by Sourabh in chat 2026-12-05 (sheet reviews/s5-frames.png), recorded by orchestrator] | r13b: redrawn EXHAUSTED (tired under-eye lines and bags, darker soft circles, heavier lids, duller skin, heavier stubble) per Sourabh 2026-12-08 [needs approval]"
+    }
+   ],
+   "action": "'Dekhta hoon, Mummy... meeting shuru ho rahi hai, kal karta hoon.' He ends the call.",
+   "camera": "MCU eye height, three-quarter front; push 1.00 to 1.03",
+   "sound": "his line direct, thumb on the glass"
+  },
+  {
+   "id": "S5-04",
+   "scene": "Scene 5",
+   "secs": 5.25,
+   "panels": [
+    {
+     "img": "frames/S5-04a.png",
+     "note": "04a: S5-01 with the face changed: soft small laugh, eyes open, mouth open (talking) [APPROVED by Sourabh in chat 2026-12-05 (sheet reviews/s5-frames.png), recorded by orchestrator]"
+    },
+    {
+     "img": "frames/S5-04b.png",
+     "note": "04b: 04a with the mouth closed, fond smile (lip flap pair) [APPROVED by Sourabh in chat 2026-12-05 (sheet reviews/s5-frames.png), recorded by orchestrator]"
+    },
+    {
+     "img": "frames/S5-04c.png",
+     "note": "04c: phone a little lower from her ear, eyes down at it, smile still there [APPROVED by Sourabh in chat 2026-12-05 (sheet reviews/s5-frames.png), recorded by orchestrator]"
+    }
+   ],
+   "action": "She does not know he has gone: 'Haan haan, tum kaam karo. Main kahan bhaagi ja rahi hoon.' She lowers the phone and looks at it.",
+   "camera": "MCU, the S5-01 framing; push 1.00 to 1.04",
+   "sound": "her line direct, the hall"
+  },
+  {
+   "id": "S5-05",
+   "scene": "Scene 5",
+   "secs": 1.4,
+   "panels": [
+    {
+     "img": "frames/S5-05.png",
+     "note": "05: insert, her hand in her lap with the keypad mobile, red handset icon on the screen (no text); screen goes dark in code [APPROVED by Sourabh in chat 2026-12-05 (sheet reviews/s5-frames.png), recorded by orchestrator]"
+    }
+   ],
+   "action": "The call ended.",
+   "camera": "Insert from above her lap; push 1.00 to 1.02",
+   "sound": "three small end beeps, the room"
+  },
+  {
+   "id": "S5-06",
+   "scene": "Scene 5",
+   "secs": 3.0,
+   "panels": [
+    {
+     "img": "frames/S5-06.png",
+     "note": "06: the next evening, new angle on S0-hall-55: Mummy 55 in her chair at picture right, three-quarter profile to the shut front door at picture left, phone dark in her lap, light glassy eyes [APPROVED by Sourabh in chat 2026-12-05 (sheet reviews/s5-frames.png), recorded by orchestrator]"
+    }
+   ],
+   "action": "The next evening: the phone silent in her lap, her eyes on the door. HOLD.",
+   "camera": "Medium seated, seated eye height, from the window wall across the hall; 24-frame time dissolve in; push 1.00 to 1.04",
+   "sound": "hall at evening only"
+  },
+  {
+   "id": "S7-01",
+   "scene": "Scene 7",
+   "secs": 0,
+   "action": "DROPPED, UNUSED (Sourabh 2026-12-05: scene 7 cut short; the hook already shows the chair, the ring, the head-up and the fall). Alone in her seat at dusk, head bowed to his school photo; the same long bell (the hook's echo), her head comes up to the door.",
+   "camera": "medium wide, 1.2 m, three-quarter front; push +6e-4/frame",
+   "sound": "fan, room; the hook's bell from 2.50; all cut dead at 4.00",
+   "panels": [
+    {
+     "img": "frames/S7-01a.png",
+     "note": "01a (f0-80): Mummy 68 alone in her chair, head bowed to the son's photo on the stool, phone in her lap; door far upper left"
+    },
+    {
+     "img": "frames/S7-01b.png",
+     "note": "01b (f81-119): in-place edit, head up to the door, hope, hands on the armrests"
+    }
+   ]
+  },
+  {
+   "id": "S7-02",
+   "scene": "Scene 7",
+   "secs": 0,
+   "action": "DROPPED, UNUSED (Sourabh 2026-12-05 12:40: scene 7 continues on the hook end frame S1-H9fa, same camera; this reverse angle is dropped). Scene 7 opens here (dissolve from scene 6), silence. On the floor: her head down on the tile, hand reaching; she lifts her head, the bump, eyes on the door: 'Beta...?'",
+   "camera": "close-up, floor height from the door side (reverse of H9f); one push +6e-4/frame through S7-02 and S7-04 (one shot)",
+   "sound": "near silence; exhale, 'Beta...?' (lip flap)",
+   "panels": [
+    {
+     "img": "frames/S7-02a.png",
+     "note": "02a (f0-17): head down on the tile, face hidden in white hair, left hand flat reaching to camera (picture right) Approved by Sourabh in chat 2026-12-05, recorded by orchestrator."
+    },
+    {
+     "img": "frames/S7-02ab.png",
+     "note": "02ab (f18-23): in-between, head half up, eyes down, bump starting to show Approved by Sourabh in chat 2026-12-05, recorded by orchestrator."
+    },
+    {
+     "img": "frames/S7-02b.png",
+     "note": "02b (f24-74): head lifted, bump on her LEFT forehead (picture right), eyes just above the lens, dazed hope, lips parted Approved by Sourabh in chat 2026-12-05, recorded by orchestrator."
+    },
+    {
+     "img": "frames/S7-02b-m.png",
+     "note": "02b-m: mouth-only, open on 'Be-' (lip flap) Approved by Sourabh in chat 2026-12-05, recorded by orchestrator."
+    }
+   ]
+  },
+  {
+   "id": "S7-03",
+   "scene": "Scene 7",
+   "secs": 0,
+   "action": "DROPPED, UNUSED (Sourabh 2026-12-05: scene 7 cut short; the hook already shows the chair, the ring, the head-up and the fall). Her view: the shut front door, the warm line under it. Nobody answers.",
+   "camera": "POV floor height; push 1.00 to 1.022",
+   "sound": "silence",
+   "panels": [
+    {
+     "img": "frames/S7-03.png",
+     "note": "03 (f225-260): the shut door (hinges left, handle right, as the hall ref), warm line of light under it, her left hand soft at lower left"
+    }
+   ]
+  },
+  {
+   "id": "S7-04",
+   "scene": "Scene 7",
+   "secs": 0,
+   "action": "DROPPED, UNUSED (Sourabh 2026-12-05 12:40: scene 7 continues on the hook end frame S1-H9fa, same camera; this reverse angle is dropped). The puzzled, fond smile: 'Abhi toh daanta bhi nahi... ungli kyun hata li?' Short HOLD 1.5: nobody comes.",
+   "camera": "the same close-up and push as S7-02 (no cut: features dissolve 02b > 02c)",
+   "sound": "silence; the line (lip flap); the room only in the hold",
+   "panels": [
+    {
+     "img": "frames/S7-02c.png",
+     "note": "02c (f75-192): features only: brows up and a little together, glistening eyes (lower lids lightly filled), small closed fond smile Approved by Sourabh in chat 2026-12-05, recorded by orchestrator."
+    },
+    {
+     "img": "frames/S7-02c-a.png",
+     "note": "02c-a: mouth-only, open 'aa' (lip flap) Approved by Sourabh in chat 2026-12-05, recorded by orchestrator."
+    },
+    {
+     "img": "frames/S7-02c-o.png",
+     "note": "02c-o: mouth-only, half open (lip flap) Approved by Sourabh in chat 2026-12-05, recorded by orchestrator."
+    },
+    {
+     "img": "frames/S7-02d.png",
+     "note": "02d (f193-238): HOLD 2.5, eyes a little wetter, no drop, same smile Approved by Sourabh in chat 2026-12-05, recorded by orchestrator."
+    }
+   ]
+  },
+  {
+   "id": "S7-H",
+   "scene": "Scene 7",
+   "secs": 3.07,
+   "action": "Back on the hook's end frame (S1-H9fa, same camera), minutes later: a FAINT pink-red mark on her LEFT forehead (no swelling; the full bump starts in scene 8). She lifts her head a little, eyes on the door: 'Beta...?'. The fond smile arrives; hard cut IN to S7-HC for the line.",
+   "camera": "the S1-H9fa framing; one push +6e-4/frame from 1.00 (f0-91)",
+   "sound": "voice/s7/scene7-voice-r2.wav: near silence, 'Beta...?' f50-70, the line f96-193, hold to f238",
+   "panels": [
+    {
+     "img": "frames/S7-H0.png",
+     "note": "H0 (f0-17): in-place edit of S1-H9fa: head down as the hook, a FAINT pink-red mark on her LEFT forehead (no swelling; the full bump starts in scene 8), the hook's tear removed, cheek dry Approved by Sourabh in chat 2026-12-05 (r3), recorded by orchestrator."
+    },
+    {
+     "img": "frames/S7-Hi.png",
+     "note": "Hi (f18-23): in-between, head half lifted Approved by Sourabh in chat 2026-12-05 (r3), recorded by orchestrator."
+    },
+    {
+     "img": "frames/S7-H1.png",
+     "note": "H1 (f24-74): head lifted a little, eyes on the door (picture left), brows up, lips parted: dazed hope Approved by Sourabh in chat 2026-12-05 (r3), recorded by orchestrator."
+    },
+    {
+     "img": "frames/S7-H1-m.png",
+     "note": "H1-m: mouth-only, open 'Be-' (lip flap f27-70) Approved by Sourabh in chat 2026-12-05 (r3), recorded by orchestrator."
+    },
+    {
+     "img": "frames/S7-H2.png",
+     "note": "H2 (f75-91, then cut in): features only on H1: fond puzzled smile, glistening eye (lower lid lightly filled), closed mouth; 10-frame dissolve in Approved by Sourabh in chat 2026-12-05 (r3), recorded by orchestrator."
+    },
+    {
+     "img": "frames/S7-H2-a.png",
+     "note": "H2-a: mouth-only, open 'aa' (SPARE: the line plays on the close-up S7-HC) Approved by Sourabh in chat 2026-12-05 (r3), recorded by orchestrator."
+    },
+    {
+     "img": "frames/S7-H2-o.png",
+     "note": "H2-o: mouth-only, half open (SPARE: the line plays on the close-up S7-HC) Approved by Sourabh in chat 2026-12-05 (r3), recorded by orchestrator."
+    },
+    {
+     "img": "frames/S7-H3.png",
+     "note": "H3: SPARE (the hold plays on the close-up S7-H3-cu) Approved by Sourabh in chat 2026-12-05 (r3), recorded by orchestrator."
+    },
+    {
+     "img": "frames/S7-H0-bp.png",
+     "note": "r12b #23 bump ledger: H0 with S8 red raised bump, LEFT forehead"
+    },
+    {
+     "img": "frames/S7-Hi-bp.png",
+     "note": "r12b #23: Hi with the red bump"
+    },
+    {
+     "img": "frames/S7-H1-bp.png",
+     "note": "r12b #23: H1 with the red bump"
+    },
+    {
+     "img": "frames/S7-H1-m-bp.png",
+     "note": "r12b #23: H1-m with the same bump patch as H1"
+    },
+    {
+     "img": "frames/S7-H2-bp.png",
+     "note": "r12b #23: H2 with the same bump patch"
+    },
+    {
+     "img": "frames/S7-H2-a-bp.png",
+     "note": "r12b #23: H2-a with the same bump patch"
+    },
+    {
+     "img": "frames/S7-H2-o-bp.png",
+     "note": "r12b #23: H2-o with the same bump patch"
+    },
+    {
+     "img": "frames/S7-H3-bp.png",
+     "note": "r12b #23: H3 with the same bump patch"
+    },
+    {
+     "img": "frames/S7-H0-r1.png",
+     "note": "r13 #22: head rise in-between 1 (H0 > r1 > r2 > H1, on twos); from one in-between sheet; its own worried face (the H1 features paste misregistered)"
+    },
+    {
+     "img": "frames/S7-H0-r2.png",
+     "note": "r13 #22: head rise in-between 2, just below H1; worried face as H1"
+    }
+   ]
+  },
+  {
+   "id": "S7-HC",
+   "scene": "Scene 7",
+   "secs": 4.87,
+   "action": "Close-up (same set, closer: a crop of S7-H2 redrawn sharp): the fond puzzled smile, glistening eye: 'Abhi toh daanta bhi nahi... ungli kyun hata li?'. Short HOLD 1.5: nobody comes.",
+   "camera": "close-up on the same axis, floor height, face about 44 % of the width, eyes 38 % from the top, the door and its warm light at picture left; hard cut in at f92; one push +6e-4/frame from 1.00 to f238",
+   "sound": "the line f96-193; the room only in the hold",
+   "panels": [
+    {
+     "img": "frames/S7-H2-cu.png",
+     "note": "H2-cu (f92-192): close-up of S7-H2, fond puzzled smile, glistening eye, closed mouth, a FAINT pink-red mark on her LEFT forehead (no swelling; the full bump starts in scene 8) Approved by Sourabh in chat 2026-12-05 (r3), recorded by orchestrator."
+    },
+    {
+     "img": "frames/S7-H2-cu-a.png",
+     "note": "H2-cu-a: mouth-only, open 'aa' (lip flap f96-193) Approved by Sourabh in chat 2026-12-05 (r3), recorded by orchestrator."
+    },
+    {
+     "img": "frames/S7-H2-cu-o.png",
+     "note": "H2-cu-o: mouth-only, half open (lip flap) Approved by Sourabh in chat 2026-12-05 (r3), recorded by orchestrator."
+    },
+    {
+     "img": "frames/S7-H3-cu.png",
+     "note": "H3-cu (f193-238): HOLD 1.5, eye a little wetter, no drop, same smile; 12-frame dissolve on the eye Approved by Sourabh in chat 2026-12-05 (r3), recorded by orchestrator."
+    },
+    {
+     "img": "frames/S7-H2-cu-bp.png",
+     "note": "r12b #23: close-up with the S8 red raised bump"
+    },
+    {
+     "img": "frames/S7-H2-cu-a-bp.png",
+     "note": "r12b #23: cu-a with the same bump patch"
+    },
+    {
+     "img": "frames/S7-H2-cu-o-bp.png",
+     "note": "r12b #23: cu-o with the same bump patch"
+    },
+    {
+     "img": "frames/S7-H3-cu-bp.png",
+     "note": "r12b #23: H3-cu with the same bump patch"
+    },
+    {
+     "img": "frames/S7-H3-cu-k1.png",
+     "note": "r13 #39: slow blink, lid half down (open > k1 > k2 > k1 > open, on threes)"
+    },
+    {
+     "img": "frames/S7-H3-cu-k2.png",
+     "note": "r13 #39: slow blink, eye closed"
+    }
+   ]
+  },
+  {
+   "id": "S8-01",
+   "scene": "Scene 8",
+   "secs": 2.0,
+   "action": "Dissolve in from S7-H3-cu (time passes, no face). The old trunk in the hall open; her old veined hands fold back the faded cloth bundle, the tiny dusty school shoes bare, her fingers close round them, starting to lift. Saree edge and knees at the frame bottom (she kneels).",
+   "camera": "INSERT, high three-quarter looking down into the open trunk, the hall's back wall behind; push +6e-4/frame",
+   "sound": "the room very low; the cloth (f17)",
+   "panels": [
+    {
+     "img": "frames/S8-01a.png",
+     "note": "01a (f0-29): her hands fold back the cloth bundle in the open trunk"
+    },
+    {
+     "img": "frames/S8-01i.png",
+     "note": "01i (f30-35): in-between, cloth back, hands moving to the shoes"
+    },
+    {
+     "img": "frames/S8-01b.png",
+     "note": "01b (f36-59): the shoes bare, her fingers closed round them, starting to lift"
+    }
+   ]
+  },
+  {
+   "id": "S8-02",
+   "scene": "Scene 8",
+   "secs": 2.0,
+   "action": "HARD CUT. Close-up: the tiny shoes held up in both hands under her chin at picture left; a bright, fond, busy smile at them; the bump on her LEFT forehead in view.",
+   "camera": "CLOSE-UP, eye level, kneeling by the trunk, she turns three-quarter to picture left; face 42-46 % of width, eyes ~38 % from top; push",
+   "sound": "room",
+   "panels": [
+    {
+     "img": "frames/S8-02.png",
+     "note": "02 (f60-119): shoes under her chin, bright fond smile, bump in view"
+    },
+    {
+     "img": "frames/S8-02-th.png",
+     "note": "r12 thumb wipe: her RIGHT thumb (picture-right hand) on the front shoe toe mid-wipe, dust smudged; left hand, shoes, face locked"
+    }
+   ]
+  },
+  {
+   "id": "S8-03",
+   "scene": "Scene 8",
+   "secs": 2.8,
+   "action": "The scene 2 shoes camera (S2-04b), years later: the door open, dusk porch, lamp on, old dull tile. Her hands set the dusty shoes down side by side, toes to the door; the hands lift away; the shoes alone.",
+   "camera": "INSERT, floor height inside the front door (S2-04/S2-04b camera); the scene 2 push-in answered",
+   "sound": "two soft taps (f129, f139); the lane J-cut from f189",
+   "panels": [
+    {
+     "img": "frames/S8-03a.png",
+     "note": "03a (f120-145): her hands set the shoes down side by side, toes to the door"
+    },
+    {
+     "img": "frames/S8-03i.png",
+     "note": "03i (f146-151): in-between, hands lifting away"
+    },
+    {
+     "img": "frames/S8-03b.png",
+     "note": "03b (f152-203): the shoes alone by the open door"
+    }
+   ]
+  },
+  {
+   "id": "S8-04",
+   "scene": "Scene 8",
+   "secs": 5.03,
+   "action": "HARD CUT outside. She stands in her open iron gate, one hand on it, porch lamp warm behind; a friendly kind smile, eyes down the lane at picture right. 'Suno!' (f214-231); back for 'Tumhare saath hi padhta hai.' (f291-337); end HOLD f417-465 mouth closed, watching the lane.",
+   "camera": "CLOSE-UP at her gate from the lane, eye level, near-frontal turned a little to picture right; face 42-46 % of width; push",
+   "sound": "the dusk lane; her lines direct with lip flap",
+   "panels": [
+    {
+     "img": "frames/S8-04.png",
+     "note": "04 (f204-233, f285-344, f417-465): kind smile, mouth closed, eyes down the lane picture right"
+    },
+    {
+     "img": "frames/S8-04-a.png",
+     "note": "04-a: mouth-only, open 'aa' (lip flap)"
+    },
+    {
+     "img": "frames/S8-04-o.png",
+     "note": "04-o: mouth-only, 'oh' (lip flap)"
+    }
+   ]
+  },
+  {
+   "id": "S8-05",
+   "scene": "Scene 8",
+   "secs": 1.7,
+   "action": "The same three lane boys walk by toward picture left (ringleader's head turning to her), stop, and stand turned to her at picture left, casual going wary. 'Mera Beta nahi dikha?' off screen.",
+   "camera": "MEDIUM-WIDE three-shot in the lane at the boys' height, her white compound wall behind, the gate edge at picture left; figures 55-65 % of height",
+   "sound": "'Mera Beta nahi dikha?' off screen f242-281",
+   "panels": [
+    {
+     "img": "frames/S8-05a.png",
+     "note": "05a (f234-245): walking by to picture left, mid-step, the ringleader's head turning to her"
+    },
+    {
+     "img": "frames/S8-05i.png",
+     "note": "05i (f246-251): in-between, stopping"
+    },
+    {
+     "img": "frames/S8-05b.png",
+     "note": "05b (f252-284): stopped, turned to her at picture left, wary; the smallest half behind the curly one"
+    },
+    {
+     "img": "frames/S8-05a-L.png",
+     "note": "r13 #19: 05a boys on the 05i plate (plate locked)"
+    },
+    {
+     "img": "frames/S8-05-j1.png",
+     "note": "r13 #19: 05i > 05b belly pat, in-between 1 (bodies only, 05i plate)"
+    },
+    {
+     "img": "frames/S8-05-j2.png",
+     "note": "r13 #19: belly pat in-between 2"
+    },
+    {
+     "img": "frames/S8-05b-L.png",
+     "note": "r13 #19: 05b boys on the 05i plate (plate locked)"
+    }
+   ]
+  },
+  {
+   "id": "S8-06",
+   "scene": "Scene 8",
+   "secs": 2.4,
+   "action": "HARD CUT. They back off a step; the ringleader, wide nervous eyes, half laughing: 'Pagal Dadi!' (Tinku, f350-398); on the last word they turn and RUN to picture right down the lane.",
+   "camera": "as S8-05",
+   "sound": "nervous laugh + 'Pagal Dadi!' f350-398; chappals running off from f400",
+   "panels": [
+    {
+     "img": "frames/S8-06i.png",
+     "note": "06i (f345-350): backing off a step"
+    },
+    {
+     "img": "frames/S8-06a.png",
+     "note": "06a (f351-398): ringleader wide nervous eyes, half laughing (closed laugh-grin), others edging behind him"
+    },
+    {
+     "img": "frames/S8-06a-o.png",
+     "note": "06a-o: mouth-only on 06a, open laugh / talking"
+    },
+    {
+     "img": "frames/S8-06b.png",
+     "note": "06b (f399-416): they run to picture right, mid-stride, the smallest last"
+    },
+    {
+     "img": "frames/S8-06a-L.png",
+     "note": "r13 #19: 06a boys on the 06i plate (plate locked)"
+    },
+    {
+     "img": "frames/S8-06-j1.png",
+     "note": "r13 #19: recoil > run, in-between 1 (06i plate)"
+    },
+    {
+     "img": "frames/S8-06-j2.png",
+     "note": "r13 #19: recoil > run, in-between 2 (close to 06b)"
+    },
+    {
+     "img": "frames/S8-06b-L.png",
+     "note": "r13 #19: 06b boys on the 06i plate (plate locked)"
+    }
+   ]
+  },
+  {
+   "id": "S9-01",
+   "scene": "Scene 9",
+   "secs": 3.97,
+   "panels": [
+    {
+     "img": "frames/S9-01a.png",
+     "note": "01a: S0-office-day corridor (9:16, window wall picture left, snow) + Beta 45 walking toward us, waist up ~55%, LEFT foot contact, laptop under RIGHT arm, smartphone at LEFT ear, busy easy face, mouth closed"
+    },
+    {
+     "img": "frames/S9-01b.png",
+     "note": "01b: 01a walk cycle, passing position (in-place edit of 01a)"
+    },
+    {
+     "img": "frames/S9-01c.png",
+     "note": "01c: 01a walk cycle, RIGHT foot contact (in-place edit of 01a)"
+    },
+    {
+     "img": "frames/S9-01d.png",
+     "note": "01d: 01a walk cycle, passing position (in-place edit of 01a)"
+    },
+    {
+     "img": "frames/S9-01s.png",
+     "note": "r13b re-stage (Sourabh: walking not important, still and talking): standing key, three-quarter medium by the snowy window, phone at his LEFT ear, laptop under his RIGHT arm, easy smile, lips closed [needs approval]"
+    },
+    {
+     "img": "frames/S9-01s-m1.png",
+     "note": "r13b: S9-01s, mouth only: open \"aa\" (talking, easy) [needs approval]"
+    },
+    {
+     "img": "frames/S9-01s-m2.png",
+     "note": "r13b: S9-01s, mouth only: small open \"oo/mm\" (talking) [needs approval]"
+    },
+    {
+     "img": "frames/S9-01s-f.png",
+     "note": "r13b: S9-01s, features only: smile fading, lips closed, corners level [needs approval]"
+    },
+    {
+     "img": "frames/S9-01s-b.png",
+     "note": "r13b: S9-01s, features only: smile gone, inner brows up, eyes to the middle distance, lips pressed [needs approval]"
+    },
+    {
+     "img": "frames/S9-01s-bm.png",
+     "note": "r13b: S9-01s-b eyes + mouth slightly open on \"...Mummy?\" [needs approval]"
+    }
+   ],
+   "action": "Place dissolve in from scene 8. Fifteen years on, abroad: he walks down a glass corridor, snow at the window, phone at his ear. It rings in India, she picks up. 'Mummy, two minute hain bas.'",
+   "camera": "Medium waist up, standing eye height, straight down the corridor; push 1.00 to 1.04",
+   "sound": "office air; ringback f23-53, pickup click f53; his line DIRECT f62-112"
+  },
+  {
+   "id": "S9-02",
+   "scene": "Scene 9",
+   "secs": 2.73,
+   "panels": [
+    {
+     "img": "frames/S9-02a.png",
+     "note": "02a: MCU in her hall (S0-hall-old, warm low light), Mummy 68 with the bump, keypad mobile at her RIGHT ear, brightest smile, mouth open (talking); shut door + tiny school shoes soft at picture left"
+    },
+    {
+     "img": "frames/S9-02b.png",
+     "note": "02b: 02a with only the mouth changed (closed wide smile), lip flap pair"
+    },
+    {
+     "img": "frames/S9-02a-bp.png",
+     "note": "r12b #23: bump recoloured to S8 red (not purple), same size and place"
+    },
+    {
+     "img": "frames/S9-02b-bp.png",
+     "note": "r12b #23: 02b with the same bump patch"
+    },
+    {
+     "img": "frames/S9-02a-m1.png",
+     "note": "r13 #26: mouth CLOSED soft smile (B), on her own face"
+    },
+    {
+     "img": "frames/S9-02a-m2.png",
+     "note": "r13 #26: mouth HALF open (ch), on her own face; 02a-bp is the open"
+    }
+   ],
+   "action": "Her, happier than we have ever heard her, the tiny shoes by the door behind her: 'Beta! School ki chhutti ho gayi?'",
+   "camera": "MCU chest up, seated eye height, from the window-wall side toward the front door; push 1.00 to 1.03",
+   "sound": "her line DIRECT f125-198; fan, lane"
+  },
+  {
+   "id": "S9-03",
+   "scene": "Scene 9",
+   "secs": 5.1,
+   "panels": [
+    {
+     "img": "frames/S9-03a.png",
+     "note": "03a: shot 1 setup a step closer (figure ~62%), a slowing step, smile fading"
+    },
+    {
+     "img": "frames/S9-03b.png",
+     "note": "03b: the last slowing step, smaller swing"
+    },
+    {
+     "img": "frames/S9-03c.png",
+     "note": "03c: stopped, feet together, eyes off to the middle distance, brows up, smile gone, phone still at his ear"
+    }
+   ],
+   "action": "Her voice in his phone: 'Seedha ghar aana... aur ghanti aaram se bajana!' His steps slow. He stops.",
+   "camera": "Medium, the shot 1 setup a step closer; push 1.00 to 1.03",
+   "sound": "her voice in his phone f214-341; office air"
+  },
+  {
+   "id": "S9-04",
+   "scene": "Scene 9",
+   "secs": 6.8,
+   "panels": [
+    {
+     "img": "frames/S9-04a.png",
+     "note": "04a: close-up Beta 45, face ~45% width, three-quarter facing picture left, phone at his LEFT ear on the far side, corridor soft behind; stunned, mouth closed"
+    },
+    {
+     "img": "frames/S9-04b.png",
+     "note": "04b: 04a with only the mouth changed: small open ('...Mummy?')"
+    },
+    {
+     "img": "frames/S9-04c.png",
+     "note": "04c: 04a features changed: brows up and drawn together, lips parted, eyes glassy lightly filled, no tear"
+    },
+    {
+     "img": "frames/S9-04d.png",
+     "note": "04d: 04c with the eyes a little more filled (no tear line), mouth closed"
+    },
+    {
+     "img": "frames/S9-04a-gr.png",
+     "note": "r13 #27: grey at both temples (picture-left temple added), hair only"
+    },
+    {
+     "img": "frames/S9-04b-gr.png",
+     "note": "r13 #27: same hair patch"
+    },
+    {
+     "img": "frames/S9-04c-gr.png",
+     "note": "r13 #27: same hair patch"
+    },
+    {
+     "img": "frames/S9-04d-gr.png",
+     "note": "r13 #27: same hair patch"
+    }
+   ],
+   "action": "'...Mummy?' Her voice, light and busy: 'Rakhti hoon, Beta. Tumhare aane se pehle bahut kaam hai.' The line goes dead. His eyes fill a little. He does not lower the phone.",
+   "camera": "Close-up, eye height, three-quarter front; push 1.00 to 1.04",
+   "sound": "his line DIRECT f372-393; her voice in his phone f409-524; call-ended tone f534"
+  },
+  {
+   "id": "S9-05",
+   "scene": "Scene 9",
+   "secs": 1.5,
+   "panels": [
+    {
+     "img": "frames/S9-05.png",
+     "note": "05: S0-office-day at the near meeting room door: the colleague 45 at picture right in profile holding the glass door open, Beta 45 still at picture left of centre, phone at his ear, laptop under his arm, face blank; snow behind"
+    }
+   ],
+   "action": "The colleague holds the meeting room door open for him. He does not move. HOLD 1.5.",
+   "camera": "Medium wide, standing eye height, across the corridor; push 1.00 to 1.03",
+   "sound": "office air; soft glass-door hush"
+  },
+  {
+   "id": "S10-01",
+   "scene": "Scene 10",
+   "secs": 3.0,
+   "panels": [
+    {
+     "img": "frames/S10-01.png",
+     "note": "f0-89: his back at picture right, 60 % of height; S0-porch-old set, porch lamp on, door shut"
+    }
+   ],
+   "action": "His back at our gate at dusk: grey temples, long coat, the grey trolley bag; he looks at the lit porch and the shut door. 0.7 s match dissolve in from scene 9.",
+   "camera": "MEDIUM-WIDE from behind him at the gate, eye level; push +6e-4/f",
+   "sound": "the lane at dusk; a cab pulling away"
+  },
+  {
+   "id": "S10-02",
+   "scene": "Scene 10",
+   "secs": 1.8,
+   "panels": [
+    {
+     "img": "frames/S10-02a.png",
+     "note": "02a (f90-107): a man's hand in a dark coat sleeve, mustard shirt cuff, finger near the switch"
+    },
+    {
+     "img": "frames/S10-02b.png",
+     "note": "02b (f108-143): in-place edit: the finger presses and STAYS"
+    }
+   ],
+   "action": "His finger on the old yellowed switch: it presses and stays.",
+   "camera": "INSERT, the S6-02 camera; push",
+   "sound": "the long ring starts f108"
+  },
+  {
+   "id": "S10-03",
+   "scene": "Scene 10",
+   "secs": 2.0,
+   "panels": [
+    {
+     "img": "frames/S10-03.png",
+     "note": "f144-203: grey temples, gold eye picture left, raised arm to the switch at picture right"
+    },
+    {
+     "img": "frames/S10-03-bl.png",
+     "note": "r12 blink patch: his eyes closed at the ring, smile and head locked"
+    },
+    {
+     "img": "frames/S10-03-dc.png",
+     "note": "r12b #29: the door behind him SHUT (as S10-01/02)"
+    }
+   ],
+   "action": "His face under the porch lamp: waiting, eyes glassy, a small nervous grin starting.",
+   "camera": "MCU three-quarter, eye level, face ~35 % of width; push",
+   "sound": "the ring"
+  },
+  {
+   "id": "S10-04",
+   "scene": "Scene 10",
+   "secs": 2.96,
+   "panels": [
+    {
+     "img": "frames/S10-04.png",
+     "note": "f204-292: S6-01 edited to Mummy 68 scene 10 (white hair neat bun, fading mark left forehead), face lit up, half rising"
+    }
+   ],
+   "action": "Inside, in her chair, her face lights up: \"Aa gaya! Mera Beta aa gaya!\"",
+   "camera": "the S6-01 camera (plate S6-01, state edit); push",
+   "sound": "the ring clear in the hall; her line f216-285"
+  },
+  {
+   "id": "S10-05",
+   "scene": "Scene 10",
+   "secs": 1.6,
+   "panels": [
+    {
+     "img": "frames/S10-05a.png",
+     "note": "05a (f293-316): S6-03a edited to Mummy 68 scene 10"
+    },
+    {
+     "img": "frames/S10-05b.png",
+     "note": "05b (f317-340): S6-03b edited the same way"
+    }
+   ],
+   "action": "She hurries down the hall, smiling; she does not fall.",
+   "camera": "the S6-03a/b hall camera (state edits); push",
+   "sound": "quick slippers; the ring"
+  },
+  {
+   "id": "S10-06",
+   "scene": "Scene 10",
+   "secs": 1.9,
+   "panels": [
+    {
+     "img": "frames/S10-06a.png",
+     "note": "06a (f341-349): the door swinging open, her hand on it"
+    },
+    {
+     "img": "frames/S10-06b.png",
+     "note": "06b (f350-384): arms out low, head bent down; doorway EMPTY to the dusk path and gate, a corner of the grey trolley at the left jamb"
+    },
+    {
+     "img": "frames/S10-06c.png",
+     "note": "06c (f385-397): in-between, her head lifts toward picture left"
+    },
+    {
+     "img": "frames/S10-06b-n.png",
+     "note": "r12b #31: rebuilt plate: from inside, door hinged picture RIGHT, our plaster porch (ceiling lamp, steps DOWN to the path and gate), mirrored from 06b so the pallu is on her LEFT shoulder; trolley removed (it is at the switch side, out of view)"
+    },
+    {
+     "img": "frames/S10-06a-n.png",
+     "note": "r12b #31/#32: on 06b-n: upright, her LEFT hand on the lever, leaf half open"
+    },
+    {
+     "img": "frames/S10-06-i1.png",
+     "note": "r12b #32: hand off the lever, bending, arms coming forward, leaf about 70 deg (swing step 1)"
+    },
+    {
+     "img": "frames/S10-06-i2.png",
+     "note": "r12b #32: bent further, arms forward at hip height, leaf nearly full (swing step 2)"
+    },
+    {
+     "img": "frames/S10-06-i3.png",
+     "note": "r12b #32: arms out and going down, a little above 06b-n; then 06b-n"
+    },
+    {
+     "img": "frames/S10-06c-n.png",
+     "note": "r12b #31: 06b-n with the head lifting toward picture left (the switch side)"
+    }
+   ],
+   "action": "From behind her the door opens; her arms go out LOW, she looks down at a child's height: the doorway is empty. She looks up.",
+   "camera": "OVER HER SHOULDER from inside (the S6-05 / S2-02a angle, plate S0-door-inside-old); push",
+   "sound": "the ring, now open air"
+  },
+  {
+   "id": "S10-07",
+   "scene": "Scene 10",
+   "secs": 1.5,
+   "panels": [
+    {
+     "img": "frames/S10-07.png",
+     "note": "f398-442: porch lamp behind his head (no halo)"
+    },
+    {
+     "img": "frames/S10-07-n.png",
+     "note": "r12b #31: him unchanged; set rebuilt: plaster jamb + switch picture left, door leaf picture right, plaster porch, ceiling lamp. Steps behind him still read as rising (one fix used)"
+    }
+   ],
+   "action": "Her eye line: a tall man, wet eyes, grinning, finger still on the switch.",
+   "camera": "LOW ANGLE up through the doorway at the left jamb; figure head to hips 65 % of height",
+   "sound": "the ring"
+  },
+  {
+   "id": "S10-08",
+   "scene": "Scene 10",
+   "secs": 2.9,
+   "panels": [
+    {
+     "img": "frames/S10-08.png",
+     "note": "f443-529: key close-up of him"
+    }
+   ],
+   "action": "\"[laughs softly] Daantogi nahi?\" grinning through wet eyes, the old game.",
+   "camera": "CU him, face 45 % of width, slightly low (her height); push",
+   "sound": "his line f450-526; the ring cut dead f529"
+  },
+  {
+   "id": "S10-09",
+   "scene": "Scene 10",
+   "secs": 3.5,
+   "panels": [
+    {
+     "img": "frames/S10-09a.png",
+     "note": "09a (f530-547): joy, eyes searching his face"
+    },
+    {
+     "img": "frames/S10-09i.png",
+     "note": "09i (f548-565): features-only in-between, the joy fading"
+    },
+    {
+     "img": "frames/S10-09b.png",
+     "note": "09b (f566-633): polite kind smile (features only, head locked)"
+    }
+   ],
+   "action": "The bell dies. Her face: joy, then the joy goes, a polite kind smile. \"Ji... aap kaun?\" HOLD 1.0.",
+   "camera": "CU her, face 45 %, slightly HIGH (his height), porch lamp warm on her face; push",
+   "sound": "silence; her line f544-605"
+  },
+  {
+   "id": "S10-10",
+   "scene": "Scene 10",
+   "secs": 5.2,
+   "panels": [
+    {
+     "img": "frames/S10-10a.png",
+     "note": "10a (f634-711): grin falls, brows up, lips parted, eyes brimming"
+    },
+    {
+     "img": "frames/S10-10b.png",
+     "note": "10b (f712-789): one tear spills down the cheek"
+    }
+   ],
+   "action": "His grin falls; the tears start. \"Mummy... pehchaana nahi? Sourabh... tumhara Beta.\"",
+   "camera": "CU him, the S10-08 camera; features only change",
+   "sound": "his line f644-778"
+  },
+  {
+   "id": "S10-11",
+   "scene": "Scene 10",
+   "secs": 4.7,
+   "panels": [
+    {
+     "img": "frames/S10-11a.png",
+     "note": "11a (f790-799): she laughs fondly, hands together at her chest"
+    },
+    {
+     "img": "frames/S10-11b.png",
+     "note": "11b (f800-930): her right hand out palm DOWN low at his waist: this big"
+    },
+    {
+     "img": "frames/S10-11-a1.png",
+     "note": "r13 #34: her hands unclasp, one hand going out (11a > a1 > a2 > a3 > 11b)"
+    },
+    {
+     "img": "frames/S10-11-a2.png",
+     "note": "r13 #34: arm half way out low"
+    },
+    {
+     "img": "frames/S10-11-a3.png",
+     "note": "r13 #34: arm nearly at 11b"
+    },
+    {
+     "img": "frames/S10-11-h1.png",
+     "note": "r13 #34: his head one third from 11a to 11b (head only, on 11a)"
+    },
+    {
+     "img": "frames/S10-11-h2.png",
+     "note": "r13 #34: his head two thirds (head only, on 11a)"
+    }
+   ],
+   "action": "At the door she laughs fondly; her hand low at his waist: \"Mera Beta? Woh toh itna sa hai.\"",
+   "camera": "TWO-SHOT at the threshold, the S0-doorstep-old camera; both 60 to 70 % of height",
+   "sound": "her line f797-920"
+  },
+  {
+   "id": "S10-12",
+   "scene": "Scene 10",
+   "secs": 4.9,
+   "panels": [
+    {
+     "img": "frames/S10-12a.png",
+     "note": "12a (f931-1004): kind face, small smile, index finger raised softly"
+    },
+    {
+     "img": "frames/S10-12b.png",
+     "note": "12b (f1005-1078): finger lowers, a small shy laugh at herself"
+    },
+    {
+     "img": "frames/S10-12a-f1.png",
+     "note": "r12b #36: finger folding, hand starting down (head locked = 12a)"
+    },
+    {
+     "img": "frames/S10-12a-f2.png",
+     "note": "r12b #36: hand halfway down at her chest"
+    },
+    {
+     "img": "frames/S10-12a-f3.png",
+     "note": "r12b #36: hand down at her waist"
+    },
+    {
+     "img": "frames/S10-12b-n.png",
+     "note": "r12b #36: end state: f3 + features patch on the 12a head (eyes lowered, small shy laugh); dissolve 8-10 frames from f3"
+    }
+   ],
+   "action": "The gentle scold of a stranger: \"Aur aap ghanti aise mat bajaya kijiye... mujhe laga woh aa gaya.\"",
+   "camera": "MCU her, the S10-09 camera (face 40 %)",
+   "sound": "her line f937-1070"
+  },
+  {
+   "id": "S10-13",
+   "scene": "Scene 10",
+   "secs": 1.6,
+   "panels": [
+    {
+     "img": "frames/S10-13a.png",
+     "note": "13a (f1079-1085): his finger resting on the switch"
+    },
+    {
+     "img": "frames/S10-13b.png",
+     "note": "13b (f1086-1096): the hand slides down"
+    },
+    {
+     "img": "frames/S10-13c.png",
+     "note": "13c (f1097-1126): the yellowed switch alone (clean plate)"
+    },
+    {
+     "img": "frames/S10-13-s1.png",
+     "note": "r12b #37: fingertip lifts off the button (on 13a)"
+    },
+    {
+     "img": "frames/S10-13-s2.png",
+     "note": "r12b #37: fingers flat on the wall just below the switch"
+    },
+    {
+     "img": "frames/S10-13-s3.png",
+     "note": "r12b #37: hand sliding down"
+    },
+    {
+     "img": "frames/S10-13-s4.png",
+     "note": "r12b #37: hand a little lower"
+    },
+    {
+     "img": "frames/S10-13-s5.png",
+     "note": "r12b #37: fingertips leaving at bottom right"
+    },
+    {
+     "img": "frames/S10-13-clean.png",
+     "note": "r12b #37: 13a plate with the hand removed (registered to s1-s5, use instead of 13c)"
+    }
+   ],
+   "action": "His hand slides off the switch. The switch alone. HOLD 1.0.",
+   "camera": "INSERT, the S10-02 camera",
+   "sound": "silence (the lane only)"
+  },
+  {
+   "id": "S10-14",
+   "scene": "Scene 10",
+   "secs": 3.4,
+   "panels": [
+    {
+     "img": "frames/S10-14a.png",
+     "note": "14a (f1127-1139): he sinks to his knees on the landing"
+    },
+    {
+     "img": "frames/S10-14b.png",
+     "note": "14b (f1140-1228): full bow, both hands on her feet, forehead low; she looks down, startled-gentle, hands lifting"
+    },
+    {
+     "img": "frames/S10-14b-sob.png",
+     "note": "r12 sob: his back and shoulders lifted; hands on her feet, head, her locked. Swap on the audible sobs (f1148-1203), never a loop"
+    },
+    {
+     "img": "frames/S10-14b-hands.png",
+     "note": "r12 her hands halfway up (earlier moment of the 14b lift): play hands > 14b so the lift is seen"
+    },
+    {
+     "img": "frames/S10-14-b1.png",
+     "note": "r12b #38: on 14a: bow starts, back tips forward"
+    },
+    {
+     "img": "frames/S10-14-b2.png",
+     "note": "r12b #38: back at 45 deg, hands reaching down"
+    },
+    {
+     "img": "frames/S10-14-b3.png",
+     "note": "r12b #38: hands on her feet, back nearly level"
+    },
+    {
+     "img": "frames/S10-14-b4.png",
+     "note": "r12b #38: full bow (as 14b) on the 14a plate; her hands still clasped"
+    },
+    {
+     "img": "frames/S10-14-h1.png",
+     "note": "r12b #38: her hands unclasp (6-8 frames after b4)"
+    },
+    {
+     "img": "frames/S10-14-h2.png",
+     "note": "r12b #38: her near hand out halfway"
+    },
+    {
+     "img": "frames/S10-14-h3.png",
+     "note": "r12b #38: her hand out low toward him (as 14b); her face stays 14a smile (face patch failed)"
+    }
+   ],
+   "action": "He goes down at her feet, the full bow he never gave, and sobs.",
+   "camera": "the S0-doorstep-old camera, a little wider than 11",
+   "sound": "sobs f1148-1203; music enters low"
+  },
+  {
+   "id": "S10-15",
+   "scene": "Scene 10",
+   "secs": 5.0,
+   "panels": [
+    {
+     "img": "frames/S10-15.png",
+     "note": "f1229-1379: her pallu end at his cheek; he looks up, face wet"
+    },
+    {
+     "img": "frames/S10-15-w1.png",
+     "note": "r12 wipe 1: pallu lower on the SAME (picture-left) cheek, halfway to the jaw; her left hand on his shoulder and both faces locked"
+    },
+    {
+     "img": "frames/S10-15-w2.png",
+     "note": "r12 wipe 2: pallu at his jaw corner, same cheek, end of the wipe; plays 15 > w1 > w2 once across \"Ghar jaiye, Beta\""
+    },
+    {
+     "img": "frames/S10-15-sb.png",
+     "note": "r13 #40: his features only, sobbing at her touch (brows up and together, corners down, chin quiver, wet eyes, tear line, no smile), pallu as the plate"
+    },
+    {
+     "img": "frames/S10-15-p1.png",
+     "note": "r13 #40: pallu wipe drawing 1 of 3: cloth at the top of his cheek under the eye; sob face laid under the cloth. Each wipe stroke = p1, p2, p3; play the 3 twice"
+    },
+    {
+     "img": "frames/S10-15-p2.png",
+     "note": "r13 #40: pallu wipe drawing 2 of 3: cloth mid cheek, sob face"
+    },
+    {
+     "img": "frames/S10-15-p3.png",
+     "note": "r13 #40: pallu wipe drawing 3 of 3: cloth at the jaw, end of the stroke, sob face"
+    },
+    {
+     "img": "frames/S10-15-w1-sb.png",
+     "note": "r13 #40: r12 w1 with the sob face"
+    },
+    {
+     "img": "frames/S10-15-w2-sb.png",
+     "note": "r13 #40: r12 w2 with the sob face"
+    }
+   ],
+   "action": "She bends and wipes a stranger's face with her pallu: \"Ghar jaiye, Beta. Aapki Maa raah dekh rahi hogi.\"",
+   "camera": "CLOSE TWO-SHOT, side, at kneeling height",
+   "sound": "her line f1247-1365; music"
+  },
+  {
+   "id": "S10-16",
+   "scene": "Scene 10",
+   "secs": 2.4,
+   "panels": [
+    {
+     "img": "frames/S10-16a.png",
+     "note": "16a (f1380-1394): eyes down on him"
+    },
+    {
+     "img": "frames/S10-16b.png",
+     "note": "16b (f1395-1451): eyes lift PAST him down the lane (picture left), soft hopeful look"
+    },
+    {
+     "img": "frames/S10-16a-e.png",
+     "note": "r13 #42: eyes level-to-down toward picture right (down the lane), features only; head not moved"
+    },
+    {
+     "img": "frames/S10-16b-e.png",
+     "note": "r13 #42: eyes down toward picture right, tender brows, features only (was looking up at the sky)"
+    }
+   ],
+   "action": "She straightens and looks past him, down the lane, for a school uniform.",
+   "camera": "MCU her, from the lane side, low; features only change",
+   "sound": "the lane; music"
+  },
+  {
+   "id": "S10-17",
+   "scene": "Scene 10",
+   "secs": 5.0,
+   "panels": [
+    {
+     "img": "frames/S10-17.png",
+     "note": "f1452-1602: S0-shoes-dusty on the threshold tile inside the door by her feet; trolley by the switch"
+    },
+    {
+     "img": "frames/S10-17-sob.png",
+     "note": "r12 sob: his shoulders lifted; swap on his last two sobs, then still"
+    },
+    {
+     "img": "frames/S10-17-e.png",
+     "note": "r13 #42: her eyes lowered, no longer up at the sky; head locked in left three-quarter view, so the gaze goes down-left, not picture right"
+    },
+    {
+     "img": "frames/S10-17-sob-e.png",
+     "note": "r13 #42: same eye patch on the sob drawing"
+    }
+   ],
+   "action": "LAST PICTURE: him at her feet on the step, her eyes on the lane, the tiny dusty school shoes by the door. HOLD 4.0, 1.0 s fade.",
+   "camera": "the S0-doorstep-old camera, wide (her 60 % of height)",
+   "sound": "music; his sobs low, fading"
   }
  ]
 }

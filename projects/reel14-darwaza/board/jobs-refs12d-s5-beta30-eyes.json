@@ -1,0 +1,13 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "jobs": [
+  {
+   "id": "S0-beta30-work",
+   "out": "/private/tmp/claude-501/s/223493185194/scratchpad/beta30-gen.png",
+   "aspect": "16:9",
+   "refs": ["/private/tmp/claude-501/s/223493185194/scratchpad/beta30-v2.png", "projects/thoda-waqt-hi/board/frames/S0-lead.png"],
+   "note": "v3 eyes fix (Sourabh): soft warm-brown tired shading under the eyes, no black arcs",
+   "prompt": "EDIT image 1 (character sheet of our lead at work). EYES-ONLY FIX. Keep EVERYTHING in image 1 exactly as it is, pixel-close: the three figures, poses, faces, stubble, hair, shirt, headset, phone, chair, layout, background, drawing style. Change ONLY the skin under the eyes on all three figures: the tired under-eyes are drawn as dark grey or black patches and black ink arcs: replace them with only a soft, thin, LIGHT warm-brown shading under each eye (a little tiredness from night work, natural, like a faint skin crease), the skin under the eyes otherwise the same tone as his cheeks; no black lines, no dark patches, no bruise look. Keep the eyes themselves exactly as they are: same shape, heavy-lidded tired look and gaze; his RIGHT eye (picture left when he faces us) gold/yellow, his left eye (picture right) brown, as image 2. No text, no labels."
+  }
+ ]
+}

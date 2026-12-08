@@ -1,0 +1,80 @@
+{
+ "version": "scene 9 r10 (BUILD-R10-BRIEF.md)",
+ "picture_end_s": 20.1,
+ "times": {
+  "in": 0.0,
+  "dial": 0.5,
+  "ring": 0.7333,
+  "pickup": 1.7333,
+  "b1": 2.0333,
+  "b1_end": 3.7333,
+  "cut2": 3.9667,
+  "m1a": 4.1667,
+  "m1a_end": 6.6,
+  "cut3": 6.7,
+  "m1b": 7.1333,
+  "m1b_end": 11.3333,
+  "stop": 10.9333,
+  "cut4": 11.8,
+  "b2": 12.4,
+  "b2_end": 13.1,
+  "m2": 13.6333,
+  "m2_end": 17.4667,
+  "dead": 17.8,
+  "cut5": 18.6,
+  "end": 20.1
+ },
+ "lines": [
+  {
+   "key": "s9 beta",
+   "text": "Mummy, two minute hain bas.",
+   "at": 2.033,
+   "end": 3.733
+  },
+  {
+   "key": "s9 mummy",
+   "text": "Beta! School ki chhutti ho gayi?",
+   "at": 4.167,
+   "end": 6.6
+  },
+  {
+   "key": "s9 phone1",
+   "text": "Seedha ghar aana... aur ghanti aaram se bajana!",
+   "at": 7.133,
+   "end": 11.333
+  },
+  {
+   "key": "s9 beta2",
+   "text": "...Mummy?",
+   "at": 12.4,
+   "end": 13.1
+  },
+  {
+   "key": "s9 phone2",
+   "text": "Rakhti hoon, Beta. Tumhare aane se pehle bahut kaam hai.",
+   "at": 13.633,
+   "end": 17.467
+  }
+ ],
+ "sources": {
+  "hvac": "fs-635732 (LP 900 Hz)",
+  "distant voices": "voice/dialogue-full.wav reversed (no words)",
+  "fan": "fs-803447",
+  "lane": "fs-562250",
+  "ringback, click, end tone, door hush": "synthesized"
+ },
+ "length_s": 20.8,
+ "fps": 30,
+ "master_db": 7.5,
+ "lufs": -14.0,
+ "true_peak_dbfs": -1.9,
+ "files": {
+  "mix": "scene9-r10.wav",
+  "stems": {
+   "voice-mummy": "stems/r10/voice-mummy.wav",
+   "voice-beta": "stems/r10/voice-beta.wav",
+   "beds": "stems/r10/beds.wav",
+   "fx": "stems/r10/fx.wav"
+  }
+ }
+}

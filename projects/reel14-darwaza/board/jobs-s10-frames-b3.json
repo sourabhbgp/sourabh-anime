@@ -1,0 +1,54 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S10-02a",
+   "out": "projects/reel14-darwaza/board/frames/S10-02a.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S10-02b.png"
+   ],
+   "note": "02a: in-place edit of 02b: the finger just short of the switch (coming in)",
+   "prompt": "EDIT image 1 (an insert of our film: a man's hand pressing the bell switch). Keep EXACTLY the same camera, framing, composition, background, light, colours and drawing style, pixel for pixel outside the change. Change only the hand: the same hand, the same sleeve and cuff, about 4 cm lower and further right, the index finger extended toward the switch but NOT touching it yet, a small gap of cream wall between the fingertip and the button. Repaint the wall where the hand was. One complete hand. Same anime drawing style as the attached frames of our film: clean ink outlines, flat cel colour with one or two shade tones, simple painted background in the same style. No text, no labels, no logos, no watermark, no borders."
+  },
+  {
+   "id": "S10-13a",
+   "out": "projects/reel14-darwaza/board/frames/S10-13a.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S10-02b.png"
+   ],
+   "note": "13a: in-place edit of 02b: the finger only RESTS on the switch (pressure gone, hand relaxed)",
+   "prompt": "EDIT image 1 (an insert of our film: a man's hand pressing the bell switch). Keep EXACTLY the same camera, framing, composition, background, light, colours and drawing style, pixel for pixel outside the change. Change only the hand: the fingertip still touches the button but only RESTS there, no pressure: the finger slightly bent and soft, the wrist dropped a little, the other fingers loose. One complete hand. Same anime drawing style as the attached frames of our film: clean ink outlines, flat cel colour with one or two shade tones, simple painted background in the same style. No text, no labels, no logos, no watermark, no borders."
+  },
+  {
+   "id": "S10-13b",
+   "out": "projects/reel14-darwaza/board/frames/S10-13b.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S10-02b.png",
+    "projects/reel14-darwaza/board/frames/S10-13c.png"
+   ],
+   "note": "13b: in-place edit of 02b: the hand slides down off the switch, half out of frame at the lower right",
+   "prompt": "EDIT image 1 (an insert of our film: a man's hand pressing the bell switch). Keep EXACTLY the same camera, framing, composition, background, light, colours and drawing style, pixel for pixel outside the change. Change only the hand: the hand has slid DOWN off the switch: the fingertips brush the cream wall below the button, the hand limp and lowering, the wrist and sleeve now lower toward the bottom right edge (about a third of the hand already out of frame). The switch and the wall above are as in image 2. Repaint the wall where the hand was. Same anime drawing style as the attached frames of our film: clean ink outlines, flat cel colour with one or two shade tones, simple painted background in the same style. No text, no labels, no logos, no watermark, no borders."
+  },
+  {
+   "id": "S10-06c",
+   "out": "projects/reel14-darwaza/board/frames/S10-06c.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S10-06b.png"
+   ],
+   "note": "06c: in-between of 06b: her head lifts toward picture left (toward the man at the jamb), arms still out low",
+   "prompt": "EDIT image 1 (over our mother's shoulder from inside, at the open door at dusk). Keep EXACTLY the same camera, framing, composition, background, light, colours and drawing style, pixel for pixel outside the change. Change only her head: it LIFTS from looking down to looking UP and a little to picture LEFT (toward the left side of the door frame where someone tall stands just outside, unseen), the bun and the back of her head tilting back accordingly; her arms are still out low, starting to drop a little. Nothing else changes; the doorway stays empty except the trolley corner. Same anime drawing style as the attached frames of our film: clean ink outlines, flat cel colour with one or two shade tones, simple painted background in the same style. No text, no labels, no logos, no watermark, no borders."
+  },
+  {
+   "id": "S10-12b",
+   "out": "projects/reel14-darwaza/board/frames/S10-12b.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S10-12a.png"
+   ],
+   "note": "12b: in-place edit of 12a: the finger lowers, a small shy laugh at herself",
+   "prompt": "EDIT image 1 (a close-up of our film: our mother at her door at dusk, one finger raised). Keep EXACTLY the same camera, framing, composition, background, light, colours and drawing style, pixel for pixel outside the change. Her head, hair, bun, face shape, the mark, her shoulders and saree stay exactly where they are (head locked); change ONLY her face and the hand: (1) the raised hand LOWERS: only the knuckles and fingertips are still visible at the very bottom edge, relaxed. (2) A small SHY laugh at herself: eyes lowered a little and to the side, a soft smile with the lips slightly parted, cheeks lifted gently, eyebrows softly up; warm, a little embarrassed, never sad. Eyes dry, no tears, no red. Same anime drawing style as the attached frames of our film: clean ink outlines, flat cel colour with one or two shade tones, simple painted background in the same style. No text, no labels, no logos, no watermark, no borders."
+  }
+ ]
+}

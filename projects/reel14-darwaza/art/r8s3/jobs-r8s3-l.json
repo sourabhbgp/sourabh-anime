@@ -1,0 +1,34 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "r8-03a-l1-raw",
+   "out": "projects/reel14-darwaza/art/r8s3/l1-raw.png",
+   "refs": [
+    "projects/reel14-darwaza/art/r8s3/S3-03a-v2.png",
+    "projects/reel14-darwaza/board/frames/S0-beta25-travel.png"
+   ],
+   "prompt": "Edit image 1. Keep IDENTICAL, pixel for pixel: the camera and crop, the mother seen from behind with both arms open, the hall, the door frame, the open door, the plant, the path, the gate pillars and the open iron gate, the trees, houses, sky, the light and the leaf shadows, and the white hatchback cab parked beyond the gate with its tail toward us and its right rear door open, in exactly the same place and size. Change ONLY the small far figure of the young man (image 2: denim jacket with mustard-yellow cuffs, navy t-shirt, dark jeans, white sneakers, black backpack on his back) and his dark grey trolley suitcase, both staying the same small size as in image 1, beside the cab's open right rear door. Now he has LIFTED the trolley suitcase off the ground with both hands and is pushing it in through the open right rear door onto the back seat: the suitcase is half inside the car, tilted, his body bent forward toward the open door, his back to us. Flat cel anime style exactly as image 1."
+  },
+  {
+   "id": "r8-03a-l2-raw",
+   "out": "projects/reel14-darwaza/art/r8s3/l2-raw.png",
+   "refs": [
+    "projects/reel14-darwaza/art/r8s3/S3-03a-v2.png",
+    "projects/reel14-darwaza/board/frames/S0-beta25-travel.png"
+   ],
+   "prompt": "Edit image 1. Keep IDENTICAL, pixel for pixel: the camera and crop, the mother seen from behind with both arms open, the hall, the door frame, the open door, the plant, the path, the gate pillars and the open iron gate, the trees, houses, sky, the light and the leaf shadows, and the white hatchback cab parked beyond the gate with its tail toward us and its right rear door open, in exactly the same place and size. Change ONLY the small far figure of the young man (image 2: denim jacket with mustard-yellow cuffs, navy t-shirt, dark jeans, white sneakers, black backpack on his back) and his dark grey trolley suitcase, both staying the same small size as in image 1, beside the cab's open right rear door. Now the trolley suitcase is INSIDE the car (not visible, or only its top edge visible through the open door), and he has STRAIGHTENED UP, standing upright beside the open right rear door, one hand on the top of the open door, his back three-quarter to us. Flat cel anime style exactly as image 1."
+  },
+  {
+   "id": "r8-03a-l3-raw",
+   "out": "projects/reel14-darwaza/art/r8s3/l3-raw.png",
+   "refs": [
+    "projects/reel14-darwaza/art/r8s3/S3-03a-v2.png",
+    "projects/reel14-darwaza/board/frames/S0-beta25-travel.png"
+   ],
+   "prompt": "Edit image 1. Keep IDENTICAL, pixel for pixel: the camera and crop, the mother seen from behind with both arms open, the hall, the door frame, the open door, the plant, the path, the gate pillars and the open iron gate, the trees, houses, sky, the light and the leaf shadows, and the white hatchback cab parked beyond the gate with its tail toward us and its right rear door open, in exactly the same place and size. Change ONLY the small far figure of the young man (image 2: denim jacket with mustard-yellow cuffs, navy t-shirt, dark jeans, white sneakers, black backpack on his back) and his dark grey trolley suitcase, both staying the same small size as in image 1, beside the cab's open right rear door. Now the trolley suitcase is inside the car (not visible). He is getting into the back seat: one foot lifted into the car through the open right rear door, his body bending to duck in under the roof, one hand on the door frame, his back three-quarter to us. Flat cel anime style exactly as image 1."
+  }
+ ]
+}

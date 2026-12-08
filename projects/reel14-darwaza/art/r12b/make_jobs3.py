@@ -1,0 +1,9 @@
+import json
+F='projects/reel14-darwaza/board/frames/'; R='projects/reel14-darwaza/art/r12b/raw/'
+KEEP=" Keep every other pixel of image 1 identical: same camera, framing, office, glass wall, light and colours. The young man at the desk does not change at all: same pose, phone at his ear, eyes on the monitor. Same anime style, same line weight and colours, do not simplify. No text."
+SZ=" The colleague is the same man as in image 2 (same face, hair, light shirt with rolled sleeves, ID card on a lanyard, dark trousers), behind the glass in the lit corridor, EXACTLY the same size and depth as in image 2: the top of his head at the same height as in image 2 and his feet on the same floor line as in image 2."
+jobs=[
+ {"id":"S5-02c-w2b","out":R+"S5-02c-w2b.png","refs":[F+"S5-02b.png",F+"S5-02c.png"],"prompt":"EDIT image 1. Add ONLY the colleague walking in from the right edge toward picture left, mid-stride, about three quarters of his body inside the picture: his back shoulder, back arm and back foot still cut off by the right edge of the picture, his front foot stepping forward, his front arm swinging, face in three-quarter view toward picture left. He is about 40 px to the right of where he stands in image 2, no further left."+SZ+KEEP},
+ {"id":"S5-02c-w3b","out":R+"S5-02c-w3b.png","refs":[F+"S5-02b.png",F+"S5-02c.png"],"prompt":"EDIT image 1. Add ONLY the colleague taking his last step to stop: he stands where he stands in image 2 (same place, about 15 px further right), his weight on his front foot, back heel just lifting, both arms down at his sides (not yet raised to his watch), face turned toward the young man at the desk."+SZ+KEEP},
+]
+json.dump({"board":"projects/reel14-darwaza/board","defaults":{"aspect":"9:16"},"jobs":jobs},open('projects/reel14-darwaza/art/r12b/jobs3.json','w'),indent=1)

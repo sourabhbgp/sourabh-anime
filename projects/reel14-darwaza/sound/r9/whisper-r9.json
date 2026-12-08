@@ -1,0 +1,79 @@
+[
+ {
+  "line": "s5 phone",
+  "text": "Beta, is saal toh aaoge na?",
+  "clean": "बेदा, इस साल तो आओगे ना?",
+  "mix_mono": "बेटा, इस साल तो आओगे ना?",
+  "mix_mono_sim": 0.91,
+  "phone": "बिदा, इस साल तो आओगे ना?",
+  "phone_sim": 1.0,
+  "phone_noise": "विदा, इस साल जो आओगे, ना?",
+  "phone_noise_sim": 0.82
+ },
+ {
+  "line": "s5 beta",
+  "text": "Dekhta hoon, Mummy... meeting shuru ho rahi hai, kal karta hoon.",
+  "clean": "देखता हूँ ममी मीटिंग शुरू हो रही है कल करता हूँ",
+  "mix_mono": "देखता हूँ ममी मीटिंग शुरू हो रही है कल करता हूँ",
+  "mix_mono_sim": 1.0,
+  "phone": "देखता हूँ ममी मीटिंग शुरू हो रही है कल करता हूँ",
+  "phone_sim": 1.0,
+  "phone_noise": "देखता हूँ ममी मीटिंग शुरू हो रही है कल करता हूँ",
+  "phone_noise_sim": 1.0
+ },
+ {
+  "line": "s5 mummy",
+  "text": "Haan haan, tum kaam karo. Main kahan bhaagi ja rahi hoon.",
+  "clean": "हाँ हाँ तुम काम करो मैं कहां भागी जा रही हूँ",
+  "mix_mono": "हाँ हाँ तुम काम करो मैं कहां भागी जा रही हूँ",
+  "mix_mono_sim": 1.0,
+  "phone": "हाँ हाँ तुम काम करो मैं कहां भागी जा रही हूँ",
+  "phone_sim": 1.0,
+  "phone_noise": "हाँ हाँ तुम काम करें मैं कहां भागी जा रहे हूँ",
+  "phone_noise_sim": 1.0
+ },
+ {
+  "line": "s6 hook",
+  "text": "aa rahi hoon!",
+  "clean": "आर हम रहुँ",
+  "mix_mono": "आर ही नूँ",
+  "mix_mono_sim": 0.6,
+  "phone": "आर ही नूँ",
+  "phone_sim": 0.6,
+  "phone_noise": "आर ही मुझा",
+  "phone_noise_sim": 0.73
+ },
+ {
+  "line": "s6 boy",
+  "text": "Aa rahi hai! Bhaag, bhaag!",
+  "clean": "आ रही है, भाग, भाग!",
+  "mix_mono": "आ रही है, भाग, भाग!",
+  "mix_mono_sim": 1.0,
+  "phone": "आ रही है, भाग, भाग",
+  "phone_sim": 1.0,
+  "phone_noise": "आड़ी है भाग भाग",
+  "phone_noise_sim": 0.8
+ },
+ {
+  "line": "s7 beta",
+  "text": "Beta...?",
+  "clean": "बेटा",
+  "mix_mono": "बेटा",
+  "mix_mono_sim": 1.0,
+  "phone": "बिटर",
+  "phone_sim": 0.8,
+  "phone_noise": "बितर",
+  "phone_noise_sim": 0.4
+ },
+ {
+  "line": "s7 ungli",
+  "text": "Abhi toh daanta bhi nahi... ungli kyun hata li?",
+  "clean": "अभी तो डाटा भी नहीं, उंगली क्यों हाटा ली?",
+  "mix_mono": "अभी तो डाटा भी नहीं, उंगली क्यों हटाली?",
+  "mix_mono_sim": 1.0,
+  "phone": "अभी तो डाटा भी नहीं, उंगली क्यों हटा ली?",
+  "phone_sim": 1.0,
+  "phone_noise": "अभे तो डाटा भी नहीं, उंगली क्यों हटाली?",
+  "phone_noise_sim": 1.0
+ }
+]

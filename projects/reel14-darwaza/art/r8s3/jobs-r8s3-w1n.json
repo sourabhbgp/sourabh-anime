@@ -1,0 +1,17 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "r8-w1n",
+   "out": "projects/reel14-darwaza/art/r8s3/w1n.png",
+   "refs": [
+    "projects/reel14-darwaza/art/r8s3/w2-c-al.png",
+    "projects/reel14-darwaza/art/r8s3/guide-w1.png",
+    "projects/reel14-darwaza/board/frames/S0-beta25-travel.png"
+   ],
+   "prompt": "Edit image 1: the same frame one moment EARLIER. Keep EVERYTHING identical (the mother on the left, her hand and bangle, the door, the frame, the path, the far gate, the cab, the trees, sky, light and leaf shadows); change only the young man and his trolley. He is ONE short step NEARER to us than in image 1: about 7 percent bigger, his shoes about 45 pixels lower in the picture, same place left to right, same three-quarter back view, same head turn back over his right shoulder with his mouth slightly open, same backpack, the phone in his RIGHT hand (picture right), his LEFT hand (picture left) pulling the trolley, which is upright on its wheels at his left and also a little nearer and bigger. Leg pose (CONTACT, as image 2): his RIGHT foot (picture right) is the FRONT foot, further from us and HIGHER in the picture, its heel just touching the path; his LEFT foot (picture left) is the BACK foot, nearer to us and LOWER in the picture, heel lifted so its sole shows. His right arm with the phone swings back a little. Image 2 is a pose guide only (ignore its background and size); image 3 is his look. Flat cel anime style exactly as image 1."
+  }
+ ]
+}

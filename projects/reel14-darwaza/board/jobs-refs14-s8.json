@@ -1,0 +1,28 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "jobs": [
+  {
+   "id": "S0-trunk-open",
+   "out": "projects/reel14-darwaza/board/frames/S0-trunk-open.png",
+   "aspect": "16:9",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S0-hall-old.png",
+    "projects/reel14-darwaza/board/frames/S2-04b.png",
+    "projects/reel14-darwaza/board/frames/S0-beta7.png"
+   ],
+   "note": "NEW prop sheet: the hall's old steel trunk, shut and open; inside small school clothes, a school bag and the tiny school shoes in a cloth",
+   "prompt": "Draw ONE prop reference sheet in EXACTLY the same anime style as image 1 (clean ink outline, flat cel colour, soft painted shading, the same muted dusk palette), on a plain light grey background, 16:9, no text, no labels. The prop is the OLD STEEL TRUNK that stands against the back wall of the hall in image 1 (the long low box in the middle of the back wall): keep it EXACTLY that trunk: a long, low rectangular galvanised steel trunk about 90 cm long, 45 cm deep, 40 cm high, dull blue-grey paint worn and chipped, brown rust patches along the edges and the bottom, a flat hinged lid with a raised rim, a small brass hasp latch in the middle of the front, small brass corner caps, a steel side handle at each end. Old, lived in, a little dented, never shiny. TWO VIEWS side by side, the same size and light (a soft warm lamp from the upper left, as in an evening hall): LEFT = the trunk SHUT, straight from the front at kneeling height (as it stands in image 1). RIGHT = the same trunk with its lid OPEN (lid tilted back on its hinges, resting against an unseen wall), seen three-quarter from the front and a little from above, so we see inside: the inside is plain bare grey steel; it holds a mother's carefully kept things of her son's childhood: at the back, a small folded navy school sweater and a small folded white half-sleeve school shirt (a 7 year old's size, as worn in image 3), a small faded navy school bag lying flat, and at the FRONT on top, an old faded cotton cloth bundle (pale floral print, soft and worn) folded open, holding the TINY pair of black school shoes from image 2 (the SAME shoes: the same shape, the same rounded toe, the same laces; a 7 year old's size, about 17 cm long, small inside the trunk: true scale against the clothes) sitting side by side, laces tucked inside, NO socks, a light grey film of dust on the black leather. Nothing else in the trunk. True scale: the shoes are small, the trunk is big. No people, no hands. No text, no labels, no logos, no readable words anywhere."
+  },
+  {
+   "id": "S0-shoes-dusty",
+   "out": "projects/reel14-darwaza/board/frames/S0-shoes-dusty.png",
+   "aspect": "16:9",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S2-04b.png",
+    "projects/reel14-darwaza/board/frames/S0-hall-old.png"
+   ],
+   "note": "NEW prop sheet: the SAME tiny school shoes as S2-04b, years later: dusty, set neatly side by side, laces tucked in, no socks",
+   "prompt": "Draw ONE prop reference sheet in EXACTLY the same anime style as image 1 (clean ink outline, flat cel colour, soft painted shading), on a plain light grey background, 16:9, no text, no labels. The prop is the SAME pair of tiny black school shoes as in image 1 (a 7 year old's size: the same lace-up shape, the same rounded toe cap, the same thick rubber sole with the zigzag tread, the same black laces), but now MANY YEARS LATER, taken out of an old trunk: the black leather is DULL and a little greyed, a thin film of grey DUST on the toes and the tops, fine creases and a few small cracks at the bend of the foot, the scuff on the toe from image 1 still there; NO socks; the laces tied loosely and tucked inside each shoe. They are set down NEATLY, SIDE BY SIDE, toes pointing the same way, touching at the sides, as a mother sets out her child's shoes for school. TWO VIEWS of the pair, the same size and light (a soft warm evening lamp from the upper left, a soft grey shadow under them): LEFT = the pair three-quarter from the front and a little from above; RIGHT = the pair from the side at floor height (toes to picture left). They stand on a small square of the hall floor tile from image 2 (pale beige-grey glazed tile, dull with age) under each view, nothing else. Small and real: they must read as a small child's shoes. No feet, no hands, no people. No text, no labels, no logos, no readable words."
+  }
+ ]
+}

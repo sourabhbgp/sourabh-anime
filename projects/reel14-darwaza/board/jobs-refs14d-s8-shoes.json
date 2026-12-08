@@ -1,0 +1,16 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "jobs": [
+  {
+   "id": "S0-shoes-dusty",
+   "out": "projects/reel14-darwaza/board/frames/S0-shoes-dusty.png",
+   "aspect": "16:9",
+   "refs": [
+    "/private/tmp/claude-501/s/743775867002/scratchpad/s8/shoes-v3.png",
+    "projects/reel14-darwaza/board/frames/S2-04b.png"
+   ],
+   "note": "One fix: BLACK leather and black laces (as S2-04), flatter cel shading",
+   "prompt": "EDIT image 1. Keep its layout, the two views, the shoe shapes, the tiles, the grey background and the ink outlines. Fix three things only: (1) the shoes are BLACK leather, the black of the shoes in image 2 (deep blue-black flat cel fill, a lighter grey-black shade tone), not brown; the dust stays as soft flat light GREY patches on the toes and tops. (2) Add the BLACK LACES as in image 2: laced through every eyelet, tied in a loose small bow, the bow and the ends tucked down inside each shoe opening. (3) Flatter 2D anime shading like image 2: clean ink lines, flat colour with one or two shade tones, no glossy or photographic texture. Nothing else changes. No text, no labels."
+  }
+ ]
+}

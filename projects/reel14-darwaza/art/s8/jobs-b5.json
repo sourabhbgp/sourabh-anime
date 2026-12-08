@@ -1,0 +1,18 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S8-03i",
+   "out": "projects/reel14-darwaza/board/frames/S8-03i.png",
+   "note": "in-between 03a > 03b: her hands lifting away from the shoes",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S8-03a.png",
+    "projects/reel14-darwaza/board/frames/S8-03b.png"
+   ],
+   "prompt": "EDIT image 1 (our frame) into the IN-BETWEEN drawing halfway between image 1 (her hands on the shoes) and image 2 (the shoes alone). Keep EVERYTHING identical to image 1: the same camera, framing, floor tiles, door, porch, lamp, light, colours, drawing style, and the shoes exactly in the same place, size and angle. Change ONLY her hands: they have let go and are lifting away, about 10 cm above and behind the shoes' heels, fingers relaxed and opening, palms down, moving back toward the lower right of the frame where her forearms and the maroon sleeve leave the frame. Old woman's hands: thin, lightly veined, short plain nails, no rings, no bangles, five fingers on each hand. A soft shadow of the hands on the tile. No text."
+  }
+ ]
+}

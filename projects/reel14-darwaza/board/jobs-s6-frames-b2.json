@@ -1,0 +1,68 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "jobs": [
+  {
+   "id": "S6-03a",
+   "resume": "01a244d8-5e7b-7cb0-a63b-beee0d758d7d",
+   "edit_last": 1,
+   "note": "03a fix: camera further back, her figure ~62 % of the frame height",
+   "prompt": "Fix the last image: move the CAMERA BACK so she is smaller in the frame: her whole figure, head to slippers, about 62 % of the frame height, her head about 22 % from the top of the frame, her slippers about 16 % above the bottom edge. Everything else stays the same: the same woman, the same pose, the same face and smile, the same hall, chair, stool, window, trunk and runner (more of the room now shows around her; the floor under 25 % of the frame). No text, no readable signs, no logos, no brands.",
+   "out": "projects/reel14-darwaza/board/frames/S6-03a.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "S6-06a",
+   "resume": "01a244d7-9aad-7141-be0b-3d7ac9170407",
+   "edit_last": 1,
+   "note": "06a fix: a little wider: face ~40 % of the width, chest and hands at the hem in frame",
+   "prompt": "Fix the last image: frame it a little WIDER so his face is about 40 % of the frame width (now it is too big): head and upper body down to his waist, both hands twisting the hem of his t-shirt visible above the bottom fifth of the frame, his eyes about 33 % from the top, more of the gate post and the dusk lane around him. Keep EXACTLY the same boy, face, hair, expression (eyes up at her toward picture right, brows up, mouth open mid-word), t-shirt, light and background. No text, no readable signs, no logos, no brands.",
+   "out": "projects/reel14-darwaza/board/frames/S6-06a.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "S6-04b",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S6-04a.png",
+    "projects/reel14-darwaza/board/frames/S0-laneboys.png"
+   ],
+   "note": "04b: in-place edit of 04a: big boys bolting toward camera, small one's finger still on the switch",
+   "prompt": "EDIT image 1. Keep EXACTLY the same camera, framing, house, door, steps, lamp, gate, plants, ground, light and drawing style, and the SMALLEST boy on the top step exactly as he is (finger still on the switch), only his head now turned back over his shoulder toward the camera, eyes wide, his grin gone. Change only the two bigger boys (image 2: red t-shirt with khaki shorts; the chubby one in the olive t-shirt with grey shorts): they have jumped up and are RUNNING toward the camera down the path, mid-stride, laughing, arms pumping, one passing out of the frame at the lower left and one at the lower right, big and close, with slight motion blur on their legs and arms. True scale: they are nearer the camera, so they are bigger than the small boy. No text, no readable signs, no logos, no brands.",
+   "out": "projects/reel14-darwaza/board/frames/S6-04b.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "S6-04c",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S6-04a.png",
+    "projects/reel14-darwaza/board/frames/S0-laneboys.png"
+   ],
+   "note": "04c: in-place edit of 04a: big boys gone, the small one jumping down the steps toward the gate, looking back",
+   "prompt": "EDIT image 1. Keep EXACTLY the same camera, framing, house, door (still SHUT), steps, lamp, gate, plants, ground, light and drawing style. Change only the boys: the two bigger boys are GONE (empty path and steps where they crouched). The SMALLEST boy (pale blue loose t-shirt, navy shorts, chappals) is now halfway down the steps, running toward the camera (the gate), mid-step, his arms out, his head turned back over his shoulder toward the door, eyes wide, mouth open: caught, too slow. True scale as image 1: he is a small boy of 7. No text, no readable signs, no logos, no brands.",
+   "out": "projects/reel14-darwaza/board/frames/S6-04c.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "S6-07b",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S6-07a.png"
+   ],
+   "note": "07b: features-only edit of 07a: small warm closed-mouth smile, eyes on the lane, glassy",
+   "prompt": "EDIT image 1. FEATURES-ONLY EDIT of her face: keep EXACTLY the same camera, framing, head position, head angle, hair, ears, earrings, neck, saree, door, lamp, light and background, pixel for pixel. Change only her mouth, eyes and eyebrows: the mouth now CLOSED in a small warm smile (corners gently up, lips together, soft), the eyes still looking at the same far point past the camera at the empty lane, now glassy and very lightly filled (a soft shine along the lower lids, no tear, no red), the eyebrows softly lifted at the inner ends: tender, warm, a little far away. She is not crying. Under the eyes only soft warm brown-pink shading, NEVER black lines, no red; warm brown irises with a small white catchlight. No text, no readable signs, no logos, no brands.",
+   "out": "projects/reel14-darwaza/board/frames/S6-07b.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "S6-08a",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S6-04a.png",
+    "projects/reel14-darwaza/board/frames/S6-05.png",
+    "projects/reel14-darwaza/board/frames/S0-mummy65.png",
+    "projects/reel14-darwaza/board/frames/S0-laneboys.png"
+   ],
+   "note": "08a: low from just outside the gate (04a's axis, wider): the boy at the gate half turned; she in the open doorway",
+   "prompt": "Portrait 9:16 frame of our film, same drawing style as the references. The place is EXACTLY image 1's house, steps, door, lamp, plants and gate at dusk, from the SAME camera axis as image 1 (low, a boy's eye height, straight on up the path at the front door) but standing a little further back in the lane so the two gate posts are near the edges and the whole doorway and steps are in frame. The front door is now OPEN (inward, as in image 2), the dim hall behind. In the open doorway at the top of the steps stands our mother (image 3: about 65, nearly white hair in a thin low bun, faded dusty-rose saree with maroon border, maroon blouse, rubber slippers), one hand on the door frame, the porch lamp warm above her; she looks past the camera at the lane, a small soft smile. In the near foreground at the gate, his back mostly to us and a little turned to picture left: the SMALLEST boy of image 4 (pale blue loose t-shirt, navy shorts), one foot stepping back toward the camera, his face in lost profile, mouth slightly open, not knowing what to say. Framing: she about 45 % of the frame height in the upper middle, the boy larger in the lower foreground, cut at the knees by the frame bottom, the ground at most 25 % of the frame. No text, no readable signs, no logos, no brands.",
+   "out": "projects/reel14-darwaza/board/frames/S6-08a.png",
+   "aspect": "9:16"
+  }
+ ]
+}

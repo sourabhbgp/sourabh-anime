@@ -1,0 +1,400 @@
+{
+ "10-mummy-aa-gaya": {
+  "file": "10-mummy-aa-gaya.wav",
+  "text": "Aa gaya! Mera Beta aa gaya!",
+  "speaker": "MUMMY",
+  "src": "voice/dialogue-full.wav",
+  "take": "s10-b",
+  "match": 1.0,
+  "src_from": 106.504,
+  "src_to": 108.814,
+  "post": "voice/scripts/age_voice.py defaults (OLD-MUMMY-RECIPE.md)",
+  "handle_pre": 0.02,
+  "length": 2.484,
+  "speech": 2.31,
+  "measure": {
+   "phrases_s": [
+    [
+     0.0,
+     0.61
+    ],
+    [
+     0.81,
+     2.3
+    ]
+   ],
+   "f0_p10_p50_p90": [
+    229,
+    344,
+    413
+   ],
+   "voiced_share": 0.82
+  }
+ },
+ "10-beta-daantogi": {
+  "file": "10-beta-daantogi.wav",
+  "text": "[laughs softly] Daantogi nahi?",
+  "speaker": "BETA",
+  "src": "voice/dialogue-full.wav",
+  "take": "s10-b",
+  "match": 0.83,
+  "src_from": 109.074,
+  "src_to": 111.845,
+  "post": "none (Beta 45 as taken)",
+  "handle_pre": 0.1,
+  "length": 2.771,
+  "speech": 2.51,
+  "measure": {
+   "phrases_s": [
+    [
+     0.02,
+     0.14
+    ],
+    [
+     0.7,
+     0.79
+    ],
+    [
+     1.63,
+     2.49
+    ]
+   ],
+   "f0_p10_p50_p90": [
+    154,
+    208,
+    248
+   ],
+   "voiced_share": 0.33
+  }
+ },
+ "10-mummy-aap-kaun": {
+  "file": "10-mummy-aap-kaun.wav",
+  "text": "Ji... aap kaun?",
+  "speaker": "MUMMY",
+  "src": "voice/dialogue-full.wav",
+  "take": "s10-b",
+  "match": 1.0,
+  "src_from": 112.446,
+  "src_to": 114.596,
+  "post": "voice/scripts/age_voice.py defaults (OLD-MUMMY-RECIPE.md)",
+  "handle_pre": 0.1,
+  "length": 2.312,
+  "speech": 2.03,
+  "measure": {
+   "phrases_s": [
+    [
+     0.01,
+     0.9
+    ],
+    [
+     1.33,
+     2.02
+    ]
+   ],
+   "f0_p10_p50_p90": [
+    162,
+    200,
+    268
+   ],
+   "voiced_share": 0.6
+  }
+ },
+ "10-beta-pehchaana": {
+  "file": "10-beta-pehchaana.wav",
+  "text": "Mummy... pehchaana nahi? Sourabh... tumhara Beta.",
+  "speaker": "BETA",
+  "src": "voice/dialogue-full.wav",
+  "take": "s10-b",
+  "match": 0.95,
+  "src_from": 115.595,
+  "src_to": 120.28,
+  "post": "none (Beta 45 as taken)",
+  "handle_pre": 0.1,
+  "length": 4.685,
+  "speech": 4.48,
+  "measure": {
+   "phrases_s": [
+    [
+     0.01,
+     0.52
+    ],
+    [
+     1.18,
+     1.92
+    ],
+    [
+     2.51,
+     3.02
+    ],
+    [
+     3.58,
+     4.47
+    ]
+   ],
+   "f0_p10_p50_p90": [
+    164,
+    209,
+    268
+   ],
+   "voiced_share": 0.5
+  }
+ },
+ "10-mummy-itna-sa": {
+  "file": "10-mummy-itna-sa.wav",
+  "text": "[laughs softly] Mera Beta? Woh toh itna sa hai.",
+  "speaker": "MUMMY",
+  "src": "voice/dialogue-full.wav",
+  "take": "s10-a",
+  "match": 0.91,
+  "src_from": 120.54,
+  "src_to": 124.629,
+  "post": "voice/scripts/age_voice.py defaults (OLD-MUMMY-RECIPE.md)",
+  "handle_pre": 0.11,
+  "length": 4.397,
+  "speech": 4.1,
+  "measure": {
+   "phrases_s": [
+    [
+     0.0,
+     0.35
+    ],
+    [
+     0.52,
+     0.79
+    ],
+    [
+     0.94,
+     2.11
+    ],
+    [
+     2.6,
+     4.09
+    ]
+   ],
+   "f0_p10_p50_p90": [
+    162,
+    226,
+    377
+   ],
+   "voiced_share": 0.59
+  }
+ },
+ "10-mummy-ghanti-mat": {
+  "file": "10-mummy-ghanti-mat.wav",
+  "text": "Aur aap ghanti aise mat bajaya kijiye... mujhe laga woh aa gaya.",
+  "speaker": "MUMMY",
+  "src": "voice/dialogue-full.wav",
+  "take": "s10-b",
+  "match": 0.98,
+  "src_from": 124.878,
+  "src_to": 129.216,
+  "post": "voice/scripts/age_voice.py defaults (OLD-MUMMY-RECIPE.md)",
+  "handle_pre": 0.11,
+  "length": 4.665,
+  "speech": 4.44,
+  "measure": {
+   "phrases_s": [
+    [
+     0.0,
+     2.43
+    ],
+    [
+     2.94,
+     4.43
+    ]
+   ],
+   "f0_p10_p50_p90": [
+    139,
+    214,
+    263
+   ],
+   "voiced_share": 0.72
+  }
+ },
+ "10-beta-crying": {
+  "file": "10-beta-crying.wav",
+  "text": "[crying] ... [sobs] ...",
+  "speaker": "BETA",
+  "src": "voice/dialogue-full.wav",
+  "take": "s10-b",
+  "match": 0.0,
+  "src_from": 130.477,
+  "src_to": 132.603,
+  "post": "none (Beta 45 as taken)",
+  "handle_pre": 0.1,
+  "length": 2.126,
+  "speech": 1.83,
+  "measure": {
+   "phrases_s": [
+    [
+     0.01,
+     0.36
+    ],
+    [
+     0.64,
+     0.71
+    ],
+    [
+     0.96,
+     1.04
+    ],
+    [
+     1.2,
+     1.28
+    ],
+    [
+     1.48,
+     1.57
+    ],
+    [
+     1.76,
+     1.83
+    ]
+   ],
+   "f0_p10_p50_p90": [
+    240,
+    266,
+    342
+   ],
+   "voiced_share": 0.16
+  }
+ },
+ "10-mummy-ghar-jaiye": {
+  "file": "10-mummy-ghar-jaiye.wav",
+  "text": "Ghar jaiye, Beta. Aapki Maa raah dekh rahi hogi.",
+  "speaker": "MUMMY",
+  "src": "voice/dialogue-full.wav",
+  "take": "s10-b",
+  "match": 0.97,
+  "src_from": 132.853,
+  "src_to": 136.799,
+  "post": "voice/scripts/age_voice.py defaults (OLD-MUMMY-RECIPE.md)",
+  "handle_pre": 0.1,
+  "length": 4.243,
+  "speech": 3.92,
+  "measure": {
+   "phrases_s": [
+    [
+     0.01,
+     1.2
+    ],
+    [
+     1.77,
+     3.91
+    ]
+   ],
+   "f0_p10_p50_p90": [
+    131,
+    164,
+    219
+   ],
+   "voiced_share": 0.68
+  }
+ },
+ "layout": {
+  "times": {
+   "s01_wide": 0.0,
+   "s02_switch": 3.0,
+   "press": 3.6,
+   "s03_face": 4.8,
+   "s04_seat": 6.8,
+   "aa_gaya": 7.2,
+   "s05_hurry": 9.76,
+   "s06_door": 11.36,
+   "s07_up": 13.26,
+   "s08_him": 14.76,
+   "daantogi": 15.01,
+   "bell_stop": 17.62,
+   "s09_her": 17.67,
+   "aap_kaun": 18.12,
+   "s10_him": 21.15,
+   "pehchaana": 21.45,
+   "s11_two": 26.33,
+   "itna_sa": 26.58,
+   "s12_her": 31.03,
+   "ghanti_mat": 31.23,
+   "s13_hand": 35.97,
+   "s14_bow": 37.57,
+   "sobs": 38.27,
+   "s15_pallu": 40.97,
+   "ghar_jaiye": 41.57,
+   "s16_lane": 45.99,
+   "s17_last": 48.39,
+   "fade": 52.39,
+   "end": 53.39
+  },
+  "lines_scene": {
+   "10-mummy-aa-gaya": [
+    7.2,
+    9.51
+   ],
+   "10-beta-daantogi": [
+    15.01,
+    17.52
+   ],
+   "10-mummy-aap-kaun": [
+    18.12,
+    20.15
+   ],
+   "10-beta-pehchaana": [
+    21.45,
+    25.93
+   ],
+   "10-mummy-itna-sa": [
+    26.58,
+    30.68
+   ],
+   "10-mummy-ghanti-mat": [
+    31.23,
+    35.67
+   ],
+   "10-beta-crying": [
+    38.27,
+    40.1
+   ],
+   "10-mummy-ghar-jaiye": [
+    41.57,
+    45.49
+   ]
+  },
+  "frames_30fps": {
+   "s01_wide": 0,
+   "s02_switch": 90,
+   "press": 108,
+   "s03_face": 144,
+   "s04_seat": 204,
+   "aa_gaya": 216,
+   "s05_hurry": 293,
+   "s06_door": 341,
+   "s07_up": 398,
+   "s08_him": 443,
+   "daantogi": 450,
+   "bell_stop": 529,
+   "s09_her": 530,
+   "aap_kaun": 544,
+   "s10_him": 634,
+   "pehchaana": 644,
+   "s11_two": 790,
+   "itna_sa": 797,
+   "s12_her": 931,
+   "ghanti_mat": 937,
+   "s13_hand": 1079,
+   "s14_bow": 1127,
+   "sobs": 1148,
+   "s15_pallu": 1229,
+   "ghar_jaiye": 1247,
+   "s16_lane": 1380,
+   "s17_last": 1452,
+   "fade": 1572,
+   "end": 1602
+  },
+  "length": 53.39,
+  "voice": "all lines DIRECT on the speaker's face (lip flap); the sobs on the bow (face down); Mummy aged by the approved post chain; Beta 45 as taken",
+  "sounds": {
+   "doorbell": "fs-709948 (hook src, CC0), held, 1.24 s strikes, cut dead after Daantogi nahi?",
+   "lane": "fs-689356 (hook src), dusk lane outside",
+   "room": "fs-635732 (hook src), the hall"
+  },
+  "note": "voice + rough sound layout for listening, not the final mix; no music here (the score enters low from his first sob: the mix's)"
+ }
+}

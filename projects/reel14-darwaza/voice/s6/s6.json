@@ -1,0 +1,154 @@
+{
+ "06-boy-kyun-aati": {
+  "file": "06-boy-kyun-aati.wav",
+  "text": "Dadi, aapko pata hai na, hum hi bajate hain? Phir bhi aap daud ke kyun aati hain?",
+  "src": "voice/dialogue-full.wav",
+  "take": "s06-b",
+  "post": "none",
+  "src_from": 55.27,
+  "handle_pre": 0.08,
+  "length": 6.004,
+  "speech": 5.75,
+  "measure": {
+   "phrases_s": [
+    [
+     0.0,
+     0.49
+    ],
+    [
+     0.91,
+     1.29
+    ],
+    [
+     1.45,
+     2.04
+    ],
+    [
+     2.4,
+     3.38
+    ],
+    [
+     3.88,
+     5.73
+    ]
+   ],
+   "words": [
+    "Dadi,",
+    "aapko pata hai na,",
+    "hum hi bajate hain?",
+    "Phir bhi aap daud ke kyun aati hain?"
+   ],
+   "syl_per_s_talking": 5.83,
+   "f0_p10_p50_p90": [
+    258,
+    350,
+    470
+   ],
+   "f0_first_q": 301,
+   "f0_last_q": 328
+  }
+ },
+ "06-mummy-lambi-ghanti": {
+  "file": "06-mummy-lambi-ghanti.wav",
+  "text": "Itni lambi ghanti sirf mera Beta bajata tha. [pause] Kisi din sach mein woh aa gaya toh?",
+  "src": "voice/dialogue-full.wav",
+  "take": "s06-b",
+  "post": "voice/scripts/age_voice.py defaults (OLD-MUMMY-RECIPE.md section 2)",
+  "src_from": 61.874,
+  "handle_pre": 0.08,
+  "length": 8.33,
+  "speech": 8.05,
+  "measure": {
+   "phrases_s": [
+    [
+     0.0,
+     0.12
+    ],
+    [
+     0.26,
+     3.8
+    ],
+    [
+     5.17,
+     5.96
+    ],
+    [
+     6.08,
+     8.04
+    ]
+   ],
+   "words": [
+    "Itni lambi ghanti sirf mera Beta bajata tha.",
+    "(pause)",
+    "Kisi din sach mein",
+    "woh aa gaya toh?"
+   ],
+   "syl_per_s_talking": 4.06,
+   "f0_p10_p50_p90": [
+    162,
+    220,
+    301
+   ],
+   "f0_first_q": 240,
+   "f0_last_q": 221
+  }
+ },
+ "layout": {
+  "times": {
+   "ring": 0.0,
+   "cut2": 0.0,
+   "cut3": 0.9,
+   "cut4": 2.1,
+   "boys_bolt": 2.3,
+   "bell_dead": 2.6,
+   "bolt": 2.9,
+   "cut5": 3.25,
+   "dadi": 4.55,
+   "cut6": 5.25,
+   "boy_end": 10.28,
+   "cut7": 10.53,
+   "mum": 11.43,
+   "mum_pause": 15.23,
+   "mum_end": 19.47,
+   "cut8": 20.57,
+   "boy_runs": 21.17,
+   "end": 23.77
+  },
+  "frames_30fps": {
+   "ring": 0,
+   "cut2": 0,
+   "cut3": 27,
+   "cut4": 63,
+   "boys_bolt": 69,
+   "bell_dead": 78,
+   "bolt": 87,
+   "cut5": 98,
+   "dadi": 136,
+   "cut6": 158,
+   "boy_end": 308,
+   "cut7": 316,
+   "mum": 343,
+   "mum_pause": 457,
+   "mum_end": 584,
+   "cut8": 617,
+   "boy_runs": 635,
+   "end": 713
+  },
+  "length": 24.17,
+  "voice": "both DIRECT (dry). Boy: 'Dadi,' on shot 2 (he is small on the step), the rest on his MCU. Mummy: plain-Kahani take through the approved old-Mummy post chain, on her close-up.",
+  "sounds": {
+   "old doorbell": "fs-440870 v23 (the hook bell, one held press from 2.75 s)",
+   "hall room tone": "fs-635732 kyles (hook src)",
+   "slipper steps": "fs-260120 SpliceSound + fs-452865 jrsevers3 (hook src)",
+   "finger off the switch": "fs-348225 tbrook (hook src)",
+   "boys giggling (stifled)": "fs-371342 Iamgiorgio (hook src)",
+   "door bolt": "fs-715659 TRP 'Lock, metal bolt unlock, door' (r2src)",
+   "her breath": "fs-471875 wintuh (hook src)",
+   "dusk lane": "fs-689356 felix.blume (hook src)",
+   "boys laughing off": "fs-480702 craigsmith (hook src)",
+   "chappals running": "fs-273100 sturmankin (hook src)",
+   "moth at the lamp": "fs-131340 nahmandub (hook src)"
+  },
+  "note": "all Freesound CC0; voice + rough sound layout for listening, not the final mix"
+ }
+}

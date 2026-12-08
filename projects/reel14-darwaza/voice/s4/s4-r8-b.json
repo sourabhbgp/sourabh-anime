@@ -1,0 +1,84 @@
+{
+ "line": "Mummy! Pahunch gaya! Aur haan, khaana bhi kha liya!",
+ "part_A": {
+  "text": "Mummy! Pahunch gaya!",
+  "file": "04-beta-pahunch-gaya.wav (approved, take s04-a, unchanged)",
+  "direct_at": 6.2,
+  "lip_flap_frames": "f186-233 unchanged"
+ },
+ "part_B": {
+  "text": "Aur haan, khaana bhi kha liya!",
+  "take": "s04r8-b",
+  "recorded": "scenes/s04-r8.txt, plain [happy]",
+  "file": "04-beta-r8-b.wav",
+  "length_s": 1.7,
+  "old_length_s": 1.89,
+  "phrases_in_take_s": [
+   [
+    1.85,
+    2.36
+   ],
+   [
+    2.62,
+    3.55
+   ]
+  ],
+  "f0_p10_p50_p90": [
+   159,
+   228,
+   319
+  ]
+ },
+ "phone_line": {
+  "start": 10.05,
+  "end": 11.75,
+  "start_frame": 302,
+  "end_frame": 352,
+  "aur_haan": [
+   10.05,
+   10.56
+  ],
+  "khaana_bhi_kha_liya": [
+   10.82,
+   11.75
+  ],
+  "old": {
+   "start": 9.86,
+   "end": 11.75,
+   "start_frame": 296,
+   "end_frame": 352
+  }
+ },
+ "layout": {
+  "times": {
+   "plane_in": 0.0,
+   "flight": 4.0,
+   "cut2": 5.2,
+   "L": 6.2,
+   "gaya_end": 7.76,
+   "cut3": 8.66,
+   "phone_end": 11.75,
+   "aur": 10.05,
+   "khaana": 10.82,
+   "smile_peak": 11.35,
+   "end": 15.75
+  },
+  "frames_30fps": {
+   "plane_in": 0,
+   "flight": 120,
+   "cut2": 156,
+   "L": 186,
+   "gaya_end": 233,
+   "cut3": 260,
+   "phone_end": 352,
+   "aur": 302,
+   "khaana": 325,
+   "smile_peak": 340,
+   "end": 472
+  },
+  "length": 16.15,
+  "voice": "A direct (dry) at the airport (approved cut); B phone (320-3300 Hz, light saturation, -1.5 dB) in her shot; B ends where the old line ended",
+  "video_note": "video frames unchanged: 03c f260-295, 03a from the phone line, 03a>03b dissolve f332-343 now on 'kha liya!', hold to f472",
+  "sounds": "same beds as s4.json (Freesound CC0)"
+ }
+}

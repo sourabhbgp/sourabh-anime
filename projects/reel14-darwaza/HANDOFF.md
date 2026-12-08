@@ -178,3 +178,32 @@ off), panes closed when done.
   face-over-face dissolve or a dissolve between two poses (use in-betweens or a cut); close-ups for emotional beats
   (face 40-50 % width); faces LIGHT (glassy, lightly filled eyes, no crying); the lead's mustard yellow visible in every
   costume; he leaves to STUDY abroad (no graduation photo); background `herdr agent wait` on every agent.
+
+## 2026-12-05 midday session (orchestrator notes)
+- r8 built and ACCEPTED as "better, fix at the end" (`video/r8/hook-s4-r8.mp4`, ~/Desktop/darwaza-r8.mp4): new S4 line
+  "Aur haan, khaana bhi kha liya!", young Mummy v2 (braid + pink saree), S3 trolley walk/foot landing/cab left/bag loading,
+  blink fix (mouth-only swaps), push 6e-4, shorter plane part. Diagnosis `video/r7/diag/REPORT.md`.
+- Scene 5: refs + 13 frames APPROVED (board/reviews/s5-frames.png). Voice voice/s5.
+- Scene 6 = THE HOOK'S DAY seen from outside (Sourabh): fast hook echo ending on S1-H9fa, then the OLD v7c hook's
+  approved outside shots H6/H7/H8 (boys laugh, "Aa rahi hai! Bhaag", switch lift, run). Lines dropped: the small boy's
+  question and "Itni lambi ghanti..." (commented out in script). Sheet `board/reviews/s6-frames-r3.png` WAITING his yes.
+  Open: v7c's porch has steps + gate, scenes 2/3 have a flat doorstep: his call.
+- Scene 7 = continues on S1-H9fa's camera (same floor), faint red mark only (full bump from scene 8), close-up S7-HC for
+  her line. Sheet `board/reviews/s7-frames-r3.png` WAITING his yes.
+- Next: BUILD-R9-BRIEF.md (scenes 5-7 onto r8; update it for the new S6/S7 plans before sending), then scenes 8-10
+  plan+refs agents (same pattern as S5/S6/S7-PLAN-REFS-BRIEF.md). Agents s5/s6/s7 still open in herdr panes.
+- He finds Studio confusing: show images with `open` (Preview), approvals recorded by agents as "approved by Sourabh in
+  chat, recorded by orchestrator". Under-eye: soft warm-brown shading, never black lines.
+- 13:40 scene 6 r3 APPROVED; porch steps accepted for now.
+- 13:45 scene 7 r3 APPROVED; build9 started on BUILD-R9-BRIEF.md (hook to S7 > video/r9/hook-s7-r9.mp4). Next: scenes 8-10 plan+refs.
+- 2026-12-08 15:08 r9 (hook to S7, 97.6 s) built and shown to him; scenes 8, 9, 10 plan+refs agents s8/s9/s10 started (S8/S9/S10-PLAN-REFS-BRIEF.md). He: fine-tune and more motion at the end, after all scenes.
+- 2026-12-08 17:14 S8, S9, S10 refs APPROVED in chat (beta45 + more grey; S9: Mummy seen once, colleague same man aged; S8: Tinku take for Pagal Dadi, no hum; S10: porch with steps, bump fading). Frames agents s8/s9/s10 on FRAMES-S8/9/10-BRIEF.md.
+- 2026-12-08 17:42 S8 (17), S9 (14), S10 (30) frames APPROVED in chat and posted to Studio by me (his calls: keep S10-16b, keep pillar bell, size later). build10 started on BUILD-R10-BRIEF.md (whole reel > video/r10/darwaza-r10.mp4).
+- 2026-12-08 18:06 r10 DONE: whole reel 185.6 s, ~/Desktop/darwaza-r10.mp4, video/r10/CHECK.md. Shown to him; waiting for his full notes (then cut-down + fine-tune + more motion).
+- 2026-12-08 18:27 cut plan video/r10/CUT-PLAN.md: he chose tier A safe cuts only (160.9 s), no tier B; bell stays faint till his hand slides off. build11 started (BUILD-R11-BRIEF.md > ~/Desktop/darwaza-r11.mp4).
+- 2026-12-08 19:01 r11 DONE 162.5 s (~/Desktop/darwaza-r11.mp4). Independent QA started: qavis, qasnd, motion (MOTION-R11-BRIEF), blind1/2 > reviews/r11/, reviews/blind-r11/. He asked: still-image feel, motion design, bad merges/transitions all checked and fixed.
+- 2026-12-08 19:22 r11 reviews: blind 7 and 8; visual FAIL (11 must), audio FAIL (1 crit, 5 major), motion-plan top 15. He: 'do all the fixes in r12'. Started art12 (ART-R12-BRIEF), art12b (ART-R12B-BRIEF), build12 (BUILD-R12-BRIEF > ~/Desktop/darwaza-r12.mp4).
+- 2026-12-08 20:11 r12 DONE (161.97 s, ~/Desktop/darwaza-r12.mp4, CHECK.md: motion 39/43, QA musts 11/11, shoulds 7+6 partly of 25, audio 9/14). Opened for him. Started art13 (ART-R13-BRIEF: remaining should items needing drawings) and blind judges on r12 (reviews/blind-r12). Open: 3 voice items need new ElevenLabs takes (his ear).
+- 2026-12-08 20:38 his r12 notes: restore flight (abroad), Beta 30 exhausted, walk off > re-staged standing (rule: re-stage over hard motion), sound perspective, ElevenLabs OK, every QA >= 7.5. art13/art13b/sound13 done; blind r12 = 7 and 8. build13 started (BUILD-R13-BRIEF > ~/Desktop/darwaza-r13.mp4). Next: QA loop (visual, audio, 2 blind) until >= 7.5.
+
+- 2026-12-08 SESSION END (his call, context 74%): r13 rendering in pane build13 (BUILD-R13-BRIEF.md); QA loop NOT started (briefs ready). Next session: read NEXT-SESSION-PLAN.md first.

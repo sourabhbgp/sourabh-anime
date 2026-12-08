@@ -1,0 +1,90 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S10-01",
+   "out": "projects/reel14-darwaza/board/frames/S10-01.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S0-porch-old.png",
+    "projects/reel14-darwaza/board/frames/S0-beta45-coat.png",
+    "projects/reel14-darwaza/board/frames/S1-H6.png"
+   ],
+   "note": "01: his back at our gate at dusk (S0-porch-old set), trolley at his side, looking at the lit porch and the shut door",
+   "prompt": "Draw a new 9:16 frame of our film in the set of image 1 (our house at dusk, old era: the same porch with its steps, the same wooden front door, the porch lamp, the cream walls, the small iron gate, the low boundary wall, the lane). Camera: on the lane just behind the gate, at standing eye height, looking at the house: the porch, its steps and the SHUT front door with the porch lamp ON above it sit in the left-centre of the frame. In the foreground at picture RIGHT, seen FROM BEHIND, a man stands at the open gate, still, looking at the shut door: he is our lead at about 45 exactly as the coat reference sheet: spiky black hair with GREY at the temples, a fuller face, fine lines at the eye corners; his RIGHT eye is gold-yellow (picture LEFT when he faces us), his left eye brown; a long plain dark charcoal-navy wool overcoat to the knee worn open, a charcoal crew-neck sweater, a MUSTARD YELLOW shirt collar and a loose MUSTARD YELLOW scarf (his colour must read at phone size), dark trousers, black shoes, a watch; adult man, average build. Under the eyes only soft warm-brown shading, never dark lines, no red. (image 2). We see his back and the back of his head only: the grey at his temples shows above the ears, the mustard scarf shows at his neck, the long dark coat to his knees. His figure is about 60 % of the frame height, head top about 15 % from the top, feet near the bottom; his medium grey hard-shell trolley bag stands beside his left leg (picture left of him), his left hand on its extended handle. The door is the same door as image 3 (the hook), the small yellowed bell switch on the right of the door frame. Nobody else; the lane quiet. Light: dusk, blue-violet sky, the porch lamp ON (warm amber, the main light outside), warm hall light only from inside the house. Same anime drawing style as the attached frames of our film: clean ink outlines, flat cel colour with one or two shade tones, simple painted background in the same style. No text, no labels, no logos, no watermark, no borders."
+  },
+  {
+   "id": "S10-13c",
+   "out": "projects/reel14-darwaza/board/frames/S10-13c.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S6-02.png"
+   ],
+   "note": "13c: clean plate of the S6-02 switch insert: the switch alone, no hand (S10-02/13 plate)",
+   "prompt": "EDIT image 1 (an insert of our film: the bell switch on the cream wall beside the wooden door frame). Keep EXACTLY the same camera, framing, the same switch, wall, the crack, the door frame, the light and the drawing style, pixel for pixel. Change only: remove the child's hand, arm and blue sleeve completely; paint the cream wall where they were, matching the wall texture and the warm dusk lamp light. The switch alone on the wall. Same anime drawing style as the attached frames of our film: clean ink outlines, flat cel colour with one or two shade tones, simple painted background in the same style. No text, no labels, no logos, no watermark, no borders."
+  },
+  {
+   "id": "S10-04",
+   "out": "projects/reel14-darwaza/board/frames/S10-04.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S6-01.png",
+    "projects/reel14-darwaza/board/frames/S0-mummy68-s10.png"
+   ],
+   "note": "04: S6-01 edited to Mummy 68 scene 10 (white hair neat bun, fading mark), her face lights up at the ring, half rising",
+   "prompt": "EDIT image 1 (a frame of our film: our mother rising from her plastic chair in the hall at dusk). Keep EXACTLY the same camera, framing, composition, room, chair, stool, phone, photo frame, pill strips, steel glass, window, curtains, light and drawing style; she stays in the same place, the same size and the same pose: both hands pushing on the armrests, body lifting off the seat, leaning forward toward the front door off picture left. Change only: (1) she is now the woman of image 2: Mummy at 68 exactly as the reference sheet: thin WHITE hair (a few grey strands) in a NEAT low bun, forehead lines, crow's feet, soft nasolabial lines, age spots, small stud earrings; a SMALL FADING bruise on her LEFT forehead above her left eyebrow (picture RIGHT when she faces us): a flat yellow-brown patch with a thin dried scab line, no swelling, no red; faded dusty-rose cotton saree with a maroon border, maroon half-sleeve blouse, worn rubber slippers; a widow: no sindoor, no bindi, no mangalsutra. Face LIGHT: under the eyes only soft warm-brown shading for age, NEVER black or dark lines, no red, no blush; warm brown irises with a small white catchlight; eyes dry, no tears. (2) Her expression: her face LIGHTS UP with joy: head up toward the door off picture left, eyebrows lifted, eyes wide open and bright, lower lids lifted by a big real smile with eye crinkles, a big warm happy smile with the lips closed (she is about to call out: he has come!). Not afraid, not shocked. Same anime drawing style as the attached frames of our film: clean ink outlines, flat cel colour with one or two shade tones, simple painted background in the same style. No text, no labels, no logos, no watermark, no borders."
+  },
+  {
+   "id": "S10-05a",
+   "out": "projects/reel14-darwaza/board/frames/S10-05a.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S6-03a.png",
+    "projects/reel14-darwaza/board/frames/S0-mummy68-s10.png"
+   ],
+   "note": "05a: S6-03a edited to Mummy 68 scene 10 (white hair neat bun, fading mark), hurrying, smiling",
+   "prompt": "EDIT image 1 (a frame of our film: our mother hurrying down the hall toward the front door at dusk). Keep EXACTLY the same camera, framing, hall, runner, trunk, chair, photos, window, ceiling lamp, light and drawing style; she stays in the same place, the same size, the same walking pose and the same step, her right hand lifting the saree hem. Change only: she is now the woman of image 2: Mummy at 68 exactly as the reference sheet: thin WHITE hair (a few grey strands) in a NEAT low bun, forehead lines, crow's feet, soft nasolabial lines, age spots, small stud earrings; a SMALL FADING bruise on her LEFT forehead above her left eyebrow (picture RIGHT when she faces us): a flat yellow-brown patch with a thin dried scab line, no swelling, no red; faded dusty-rose cotton saree with a maroon border, maroon half-sleeve blouse, worn rubber slippers; a widow: no sindoor, no bindi, no mangalsutra. Face LIGHT: under the eyes only soft warm-brown shading for age, NEVER black or dark lines, no red, no blush; warm brown irises with a small white catchlight; eyes dry, no tears. Her face: a happy eager smile, eyes bright on the door ahead (toward the camera). Same anime drawing style as the attached frames of our film: clean ink outlines, flat cel colour with one or two shade tones, simple painted background in the same style. No text, no labels, no logos, no watermark, no borders."
+  },
+  {
+   "id": "S10-05b",
+   "out": "projects/reel14-darwaza/board/frames/S10-05b.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S6-03b.png",
+    "projects/reel14-darwaza/board/frames/S0-mummy68-s10.png"
+   ],
+   "note": "05b: S6-03b edited to Mummy 68 scene 10 (white hair neat bun, fading mark), hurrying, smiling",
+   "prompt": "EDIT image 1 (a frame of our film: our mother hurrying down the hall toward the front door at dusk). Keep EXACTLY the same camera, framing, hall, runner, trunk, chair, photos, window, ceiling lamp, light and drawing style; she stays in the same place, the same size, the same walking pose and the same step, her right hand lifting the saree hem. Change only: she is now the woman of image 2: Mummy at 68 exactly as the reference sheet: thin WHITE hair (a few grey strands) in a NEAT low bun, forehead lines, crow's feet, soft nasolabial lines, age spots, small stud earrings; a SMALL FADING bruise on her LEFT forehead above her left eyebrow (picture RIGHT when she faces us): a flat yellow-brown patch with a thin dried scab line, no swelling, no red; faded dusty-rose cotton saree with a maroon border, maroon half-sleeve blouse, worn rubber slippers; a widow: no sindoor, no bindi, no mangalsutra. Face LIGHT: under the eyes only soft warm-brown shading for age, NEVER black or dark lines, no red, no blush; warm brown irises with a small white catchlight; eyes dry, no tears. Her face: a happy eager smile, eyes bright on the door ahead (toward the camera). Same anime drawing style as the attached frames of our film: clean ink outlines, flat cel colour with one or two shade tones, simple painted background in the same style. No text, no labels, no logos, no watermark, no borders."
+  },
+  {
+   "id": "S10-06a",
+   "out": "projects/reel14-darwaza/board/frames/S10-06a.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S6-05.png",
+    "projects/reel14-darwaza/board/frames/S0-door-inside-old.png",
+    "projects/reel14-darwaza/board/frames/S0-mummy68-s10.png"
+   ],
+   "note": "06a: the S6-05 over-her-shoulder door camera: the door swinging open, her left hand on its edge, the doorway empty",
+   "prompt": "EDIT image 1 (a frame of our film: over our mother's shoulder from inside the house, at the open front door at dusk). Keep EXACTLY the same camera, framing, the same porch, lamp, steps, gate, lane, walls, light and drawing style, and her at the same place at picture right, seen from behind (shoulder and the back of her head). Change only: (1) she is the woman of image 3: white hair in a neat low bun, the faded dusty-rose saree and maroon blouse. (2) The wooden door at picture left is only HALF open, swinging in toward us: her LEFT hand is on the door's edge pulling it open (arm from her left shoulder, a complete hand). (3) Remove every boy: the gate, the path and the lane are EMPTY. Nothing in the doorway. Light: dusk, blue-violet sky, the porch lamp ON (warm amber, the main light outside), warm hall light only from inside the house. Same anime drawing style as the attached frames of our film: clean ink outlines, flat cel colour with one or two shade tones, simple painted background in the same style. No text, no labels, no logos, no watermark, no borders."
+  },
+  {
+   "id": "S10-09a",
+   "out": "projects/reel14-darwaza/board/frames/S10-09a.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S6-07b.png",
+    "projects/reel14-darwaza/board/frames/S0-mummy68-s10.png"
+   ],
+   "note": "09a: KEY close-up of her at the door from his height (slightly high): joy, eyes searching his face, lamp warm on her face",
+   "prompt": "Draw a new 9:16 close-up of our film, the same place, light and style as image 1 (our mother in her open doorway at dusk, the porch lamp at top right, the dim warm hall behind her). She is Mummy at 68 exactly as the reference sheet: thin WHITE hair (a few grey strands) in a NEAT low bun, forehead lines, crow's feet, soft nasolabial lines, age spots, small stud earrings; a SMALL FADING bruise on her LEFT forehead above her left eyebrow (picture RIGHT when she faces us): a flat yellow-brown patch with a thin dried scab line, no swelling, no red; faded dusty-rose cotton saree with a maroon border, maroon half-sleeve blouse, worn rubber slippers; a widow: no sindoor, no bindi, no mangalsutra. Face LIGHT: under the eyes only soft warm-brown shading for age, NEVER black or dark lines, no red, no blush; warm brown irises with a small white catchlight; eyes dry, no tears. (image 2 is her face and the mark). Camera: in front of her at a tall man's eye height, a little ABOVE her, looking slightly down; she looks UP at him, just above and to the right of the lens (picture right). Medium close-up: her face about 45 % of the frame width, eyes about 33 % from the top, her shoulders and the top of her saree in frame, the face inside the middle of the frame (clear of the right edge and the bottom fifth). The porch lamp's warm light falls on her face. Expression: JOY, eyes searching his face: eyebrows lifted, eyes wide open and bright, a big warm smile with the lips closed, cheeks lifted with eye crinkles. Light: dusk, blue-violet sky, the porch lamp ON (warm amber, the main light outside), warm hall light only from inside the house. Same anime drawing style as the attached frames of our film: clean ink outlines, flat cel colour with one or two shade tones, simple painted background in the same style. No text, no labels, no logos, no watermark, no borders."
+  },
+  {
+   "id": "S10-16a",
+   "out": "projects/reel14-darwaza/board/frames/S10-16a.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S6-07b.png",
+    "projects/reel14-darwaza/board/frames/S0-mummy68-s10.png",
+    "projects/reel14-darwaza/board/frames/S0-doorstep-old.png"
+   ],
+   "note": "16a: KEY MCU of her standing in the doorway, from the lane side, LOW (kneeling height): eyes down on him (off frame bottom right)",
+   "prompt": "Draw a new 9:16 frame of our film: our mother standing in her open front doorway at dusk, the same doorway, lamp and light as images 1 and 3. She is Mummy at 68 exactly as the reference sheet: thin WHITE hair (a few grey strands) in a NEAT low bun, forehead lines, crow's feet, soft nasolabial lines, age spots, small stud earrings; a SMALL FADING bruise on her LEFT forehead above her left eyebrow (picture RIGHT when she faces us): a flat yellow-brown patch with a thin dried scab line, no swelling, no red; faded dusty-rose cotton saree with a maroon border, maroon half-sleeve blouse, worn rubber slippers; a widow: no sindoor, no bindi, no mangalsutra. Face LIGHT: under the eyes only soft warm-brown shading for age, NEVER black or dark lines, no red, no blush; warm brown irises with a small white catchlight; eyes dry, no tears. (image 2). Camera: outside on the porch landing, LOW at the height of a kneeling man's head, a little to her side, looking UP at her; behind her the warm-lit hall through the door, the door frame, the porch lamp glowing at the top of the frame. Medium close-up from the chest up: her face about 40 % of the frame width, eyes about 35 % from the top, inside the middle of the frame. She holds the end of her pallu bunched in her right hand at her chest. She looks DOWN, to picture lower right, at someone kneeling at her feet (out of frame): eyes lowered (iris visible), eyebrows softly up, a small warm, gentle, polite face, lips closed; never sad. Light: dusk, blue-violet sky, the porch lamp ON (warm amber, the main light outside), warm hall light only from inside the house. Same anime drawing style as the attached frames of our film: clean ink outlines, flat cel colour with one or two shade tones, simple painted background in the same style. No text, no labels, no logos, no watermark, no borders."
+  }
+ ]
+}

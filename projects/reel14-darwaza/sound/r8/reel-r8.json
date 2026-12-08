@@ -1,0 +1,685 @@
+{
+ "version": "r8 reel mix (BUILD-R8-BRIEF.md)",
+ "glue": {
+  "threshold_dbfs": -9.0,
+  "ratio": 2.0,
+  "attack_ms": 10.0,
+  "release_ms": 100,
+  "max_gr_db": 2.8
+ },
+ "voice_peak_control": {
+  "over_speech_rms_db": 12.0,
+  "max_gr_db": 4.8
+ },
+ "limiter_after_hook": {
+  "glued_peak_dbfs": 0.7,
+  "max_gr_db": 2.8,
+  "at": 7.24
+ },
+ "length_s": 61.8,
+ "frames": 1854,
+ "offsets": {
+  "hook": 0.0,
+  "s2": 6.733,
+  "s3": 18.333,
+  "s4": 46.6,
+  "end": 61.8
+ },
+ "trims_db": {
+  "s3": -5.1,
+  "s4": -4.9
+ },
+ "master_gain_db": 4.9,
+ "pre_limiter_peak_dbfs": 6.7,
+ "lufs": -14.1,
+ "true_peak_dbtp": -1.9,
+ "speech_rms_db": -14.1,
+ "music_gain_db": -2.0,
+ "music_under_speech_db": 17.3,
+ "music_in_gaps_under_speech_db": 9.0,
+ "lines": [
+  {
+   "line": "hook",
+   "text": "aa rahi hoon!",
+   "at": 0.2,
+   "end": 1.02,
+   "voice_db": -10.9,
+   "music_under": 229.1,
+   "scene_under": 6.4,
+   "phone_band_snr": 17.1,
+   "music_100ms_max_step": 0.0
+  },
+  {
+   "line": "s2",
+   "text": "Ghanti tod doge kya! Ungli hatao!",
+   "at": 8.933,
+   "end": 11.593,
+   "voice_db": -10.9,
+   "music_under": 19.1,
+   "scene_under": 11.4,
+   "phone_band_snr": 9.4,
+   "music_100ms_max_step": 5.5
+  },
+  {
+   "line": "s3 LA",
+   "text": "Mummy, flight chhoot jayegi!",
+   "at": 20.433,
+   "end": 22.183,
+   "voice_db": -14.0,
+   "music_under": 17.5,
+   "scene_under": 15.3,
+   "phone_band_snr": 10.9,
+   "music_100ms_max_step": 6.3
+  },
+  {
+   "line": "s3 L1",
+   "text": "Beta, ek baar gale toh...",
+   "at": 23.133,
+   "end": 25.483,
+   "voice_db": -11.7,
+   "music_under": 19.4,
+   "scene_under": 14.9,
+   "phone_band_snr": 11.0,
+   "music_100ms_max_step": 3.6
+  },
+  {
+   "line": "s3 LB",
+   "text": "Pahunch ke phone karta hoon.",
+   "at": 27.133,
+   "end": 28.093,
+   "voice_db": -13.2,
+   "music_under": 16.3,
+   "scene_under": 17.5,
+   "phone_band_snr": 13.1,
+   "music_100ms_max_step": 2.7
+  },
+  {
+   "line": "s3 L3",
+   "text": "Aaoge toh ghanti aaram se bajana!",
+   "at": 33.983,
+   "end": 36.613,
+   "voice_db": -12.9,
+   "music_under": 17.6,
+   "scene_under": 15.6,
+   "phone_band_snr": 13.5,
+   "music_100ms_max_step": 6.7
+  },
+  {
+   "line": "s3 L4a",
+   "text": "(laugh) Bilkul nahi!",
+   "at": 36.713,
+   "end": 38.343,
+   "voice_db": -12.6,
+   "music_under": 19.6,
+   "scene_under": 17.0,
+   "phone_band_snr": 12.5,
+   "music_100ms_max_step": 6.7
+  },
+  {
+   "line": "s3 L4b",
+   "text": "Jab tak daantogi nahi, ungli nahi hataunga!",
+   "at": 38.343,
+   "end": 41.063,
+   "voice_db": -14.4,
+   "music_under": 15.6,
+   "scene_under": 13.4,
+   "phone_band_snr": 10.1,
+   "music_100ms_max_step": 7.1
+  },
+  {
+   "line": "s4 A",
+   "text": "Mummy! Pahunch gaya!",
+   "at": 51.267,
+   "end": 52.827,
+   "voice_db": -12.1,
+   "music_under": 15.6,
+   "scene_under": 25.6,
+   "phone_band_snr": 12.7,
+   "music_100ms_max_step": 3.9
+  },
+  {
+   "line": "s4 B",
+   "text": "Aur haan, khaana bhi kha liya!",
+   "at": 54.867,
+   "end": 56.817,
+   "voice_db": -12.5,
+   "music_under": 14.8,
+   "scene_under": 28.4,
+   "phone_band_snr": 14.2,
+   "music_100ms_max_step": 11.0
+  }
+ ],
+ "music_over_scene_300_4k": {
+  "S3 arms open (02f, no line)": {
+   "window": [
+    25.58,
+    26.98
+   ],
+   "music_over_scene_db": 3.5
+  },
+  "S3 empty step to slam": {
+   "window": [
+    28.98,
+    31.48
+   ],
+   "music_over_scene_db": 8.6
+  },
+  "S3 05c hold": {
+   "window": [
+    43.08,
+    46.58
+   ],
+   "music_over_scene_db": 21.6
+  },
+  "S4 plane (1)": {
+   "window": [
+    47.0,
+    48.27
+   ],
+   "music_over_scene_db": 18.1
+  },
+  "S4 flight (1b)": {
+   "window": [
+    48.93,
+    50.27
+   ],
+   "music_over_scene_db": 17.1
+  },
+  "S4 her silent relief": {
+   "window": [
+    53.73,
+    54.87
+   ],
+   "music_over_scene_db": 17.1
+  },
+  "S4 relief hold": {
+   "window": [
+    56.82,
+    60.8
+   ],
+   "music_over_scene_db": 21.8
+  }
+ },
+ "worst_dip": {
+  "sec": "36-37",
+  "music_db": -33.3,
+  "median10": -29.0,
+  "dip": 4.3,
+  "speech_share": 1.0,
+  "duck_db": -8.0
+ },
+ "dip_table": [
+  {
+   "sec": "9-10",
+   "music_db": -31.3,
+   "median10": -30.2,
+   "dip": 1.1,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "10-11",
+   "music_db": -28.9,
+   "median10": -29.6,
+   "dip": -0.6,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "11-12",
+   "music_db": -30.2,
+   "median10": -28.9,
+   "dip": 1.2,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "12-13",
+   "music_db": -31.8,
+   "median10": -28.3,
+   "dip": 3.4,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "13-14",
+   "music_db": -27.6,
+   "median10": -27.7,
+   "dip": -0.1,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "14-15",
+   "music_db": -31.5,
+   "median10": -27.6,
+   "dip": 3.9,
+   "speech_share": 0.4,
+   "duck_db": -4.6
+  },
+  {
+   "sec": "15-16",
+   "music_db": -27.6,
+   "median10": -27.6,
+   "dip": 0.0,
+   "speech_share": 0.0,
+   "duck_db": -1.3
+  },
+  {
+   "sec": "16-17",
+   "music_db": -27.0,
+   "median10": -27.6,
+   "dip": -0.6,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "17-18",
+   "music_db": -26.1,
+   "median10": -27.6,
+   "dip": -1.5,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "18-19",
+   "music_db": -24.5,
+   "median10": -27.6,
+   "dip": -3.2,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "19-20",
+   "music_db": -23.6,
+   "median10": -28.1,
+   "dip": -4.4,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "20-21",
+   "music_db": -28.1,
+   "median10": -28.1,
+   "dip": 0.0,
+   "speech_share": 0.7,
+   "duck_db": -5.7
+  },
+  {
+   "sec": "21-22",
+   "music_db": -33.5,
+   "median10": -30.6,
+   "dip": 3.0,
+   "speech_share": 1.0,
+   "duck_db": -7.0
+  },
+  {
+   "sec": "22-23",
+   "music_db": -30.9,
+   "median10": -30.6,
+   "dip": 0.3,
+   "speech_share": 1.0,
+   "duck_db": -6.3
+  },
+  {
+   "sec": "23-24",
+   "music_db": -31.1,
+   "median10": -30.6,
+   "dip": 0.5,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "24-25",
+   "music_db": -31.0,
+   "median10": -30.6,
+   "dip": 0.5,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "25-26",
+   "music_db": -32.0,
+   "median10": -30.6,
+   "dip": 1.4,
+   "speech_share": 0.68,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "26-27",
+   "music_db": -30.6,
+   "median10": -30.6,
+   "dip": 0.0,
+   "speech_share": 0.14,
+   "duck_db": -4.3
+  },
+  {
+   "sec": "27-28",
+   "music_db": -29.4,
+   "median10": -30.1,
+   "dip": -0.6,
+   "speech_share": 1.0,
+   "duck_db": -7.0
+  },
+  {
+   "sec": "28-29",
+   "music_db": -30.1,
+   "median10": -29.4,
+   "dip": 0.6,
+   "speech_share": 0.22,
+   "duck_db": -6.0
+  },
+  {
+   "sec": "29-30",
+   "music_db": -26.5,
+   "median10": -28.5,
+   "dip": -1.9,
+   "speech_share": 0.0,
+   "duck_db": -2.6
+  },
+  {
+   "sec": "30-31",
+   "music_db": -20.1,
+   "median10": -28.5,
+   "dip": -8.3,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "31-32",
+   "music_db": -21.7,
+   "median10": -28.5,
+   "dip": -6.7,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "32-33",
+   "music_db": -17.6,
+   "median10": -28.5,
+   "dip": -10.9,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "33-34",
+   "music_db": -18.9,
+   "median10": -28.5,
+   "dip": -9.5,
+   "speech_share": 0.16,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "34-35",
+   "music_db": -28.5,
+   "median10": -28.5,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -8.0
+  },
+  {
+   "sec": "35-36",
+   "music_db": -32.2,
+   "median10": -29.0,
+   "dip": 3.2,
+   "speech_share": 1.0,
+   "duck_db": -8.0
+  },
+  {
+   "sec": "36-37",
+   "music_db": -33.3,
+   "median10": -29.0,
+   "dip": 4.3,
+   "speech_share": 1.0,
+   "duck_db": -8.0
+  },
+  {
+   "sec": "37-38",
+   "music_db": -31.5,
+   "median10": -29.0,
+   "dip": 2.5,
+   "speech_share": 1.0,
+   "duck_db": -5.4
+  },
+  {
+   "sec": "38-39",
+   "music_db": -29.0,
+   "median10": -29.0,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "39-40",
+   "music_db": -31.6,
+   "median10": -29.0,
+   "dip": 2.6,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "40-41",
+   "music_db": -30.7,
+   "median10": -29.0,
+   "dip": 1.7,
+   "speech_share": 1.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "41-42",
+   "music_db": -24.3,
+   "median10": -24.3,
+   "dip": 0.0,
+   "speech_share": 0.2,
+   "duck_db": -4.0
+  },
+  {
+   "sec": "42-43",
+   "music_db": -19.4,
+   "median10": -19.4,
+   "dip": 0.0,
+   "speech_share": 0.0,
+   "duck_db": -0.6
+  },
+  {
+   "sec": "43-44",
+   "music_db": -17.3,
+   "median10": -19.4,
+   "dip": -2.0,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "44-45",
+   "music_db": -16.8,
+   "median10": -19.4,
+   "dip": -2.6,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "45-46",
+   "music_db": -17.8,
+   "median10": -19.4,
+   "dip": -1.6,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "46-47",
+   "music_db": -16.3,
+   "median10": -19.4,
+   "dip": -3.0,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "47-48",
+   "music_db": -18.6,
+   "median10": -19.4,
+   "dip": -0.7,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "48-49",
+   "music_db": -22.1,
+   "median10": -19.5,
+   "dip": 2.6,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "49-50",
+   "music_db": -20.5,
+   "median10": -20.5,
+   "dip": 0.0,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "50-51",
+   "music_db": -19.5,
+   "median10": -22.1,
+   "dip": -2.6,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "51-52",
+   "music_db": -25.9,
+   "median10": -25.7,
+   "dip": 0.2,
+   "speech_share": 0.88,
+   "duck_db": -7.0
+  },
+  {
+   "sec": "52-53",
+   "music_db": -30.0,
+   "median10": -25.7,
+   "dip": 4.3,
+   "speech_share": 1.0,
+   "duck_db": -7.0
+  },
+  {
+   "sec": "53-54",
+   "music_db": -25.7,
+   "median10": -25.7,
+   "dip": 0.0,
+   "speech_share": 1.0,
+   "duck_db": -5.1
+  },
+  {
+   "sec": "54-55",
+   "music_db": -26.3,
+   "median10": -25.7,
+   "dip": 0.6,
+   "speech_share": 1.0,
+   "duck_db": -7.0
+  },
+  {
+   "sec": "55-56",
+   "music_db": -27.9,
+   "median10": -25.8,
+   "dip": 2.1,
+   "speech_share": 1.0,
+   "duck_db": -7.0
+  },
+  {
+   "sec": "56-57",
+   "music_db": -26.4,
+   "median10": -25.9,
+   "dip": 0.5,
+   "speech_share": 0.94,
+   "duck_db": -7.0
+  },
+  {
+   "sec": "57-58",
+   "music_db": -22.7,
+   "median10": -26.0,
+   "dip": -3.4,
+   "speech_share": 0.0,
+   "duck_db": -5.0
+  },
+  {
+   "sec": "58-59",
+   "music_db": -21.2,
+   "median10": -25.7,
+   "dip": -4.5,
+   "speech_share": 0.0,
+   "duck_db": -1.7
+  },
+  {
+   "sec": "59-60",
+   "music_db": -17.5,
+   "median10": -24.5,
+   "dip": -7.0,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  },
+  {
+   "sec": "60-61",
+   "music_db": -20.9,
+   "median10": -22.7,
+   "dip": -1.7,
+   "speech_share": 0.0,
+   "duck_db": 0.0
+  }
+ ],
+ "score": {
+  "file": "score/score_v5.wav",
+  "clock": {
+   "bloom": 5.866,
+   "s2": 6.733,
+   "bell_dead": 11.733,
+   "jump": 12.733,
+   "shoes": 15.333,
+   "timejump": 18.333,
+   "s3": 22.283,
+   "arms_open": 24.983,
+   "feet": 26.983,
+   "empty_step": 28.983,
+   "slam": 31.483,
+   "tease": 33.583,
+   "L3": 33.983,
+   "cab": 37.013,
+   "switch": 40.083,
+   "smile_fails_05c": 43.083,
+   "s3_end": 46.6,
+   "s4": 46.6,
+   "flight": 48.6,
+   "airport": 50.267,
+   "her": 53.727,
+   "khaana": 54.867,
+   "mat_end": 56.817,
+   "s4_end": 60.8,
+   "end": 61.8
+  },
+  "splices": [
+   [
+    12.579,
+    12.858999999999998
+   ],
+   [
+    31.253,
+    32.033
+   ],
+   [
+    52.073,
+    52.233
+   ],
+   [
+    56.083,
+    56.522999999999996
+   ]
+  ]
+ },
+ "files": {
+  "mix": "reel-r8.wav",
+  "stems": [
+   "stems/music.wav",
+   "stems/voice.wav",
+   "stems/scene.wav"
+  ]
+ }
+}

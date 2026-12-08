@@ -1,0 +1,15 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "r8-01a-plate",
+   "out": "projects/reel14-darwaza/art/r8s3/01a-plate-raw.png",
+   "refs": [
+    "projects/reel14-darwaza/art/r8s3/w4-c-al.png"
+   ],
+   "prompt": "Edit image 1. Remove ONLY the young man and his trolley suitcase and his shadow; fill where they were with the same sunny paving path and the same soft leaf shadows, continuing naturally. Keep EVERYTHING else identical pixel for pixel: the mother on the left, her hand and bangle, the door, the frame, the flower pot, the far gate, the cab, trees, sky, light. Nobody on the path. Flat cel anime style exactly as image 1."
+  }
+ ]
+}

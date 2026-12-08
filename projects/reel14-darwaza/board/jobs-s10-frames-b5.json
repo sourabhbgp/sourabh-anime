@@ -1,0 +1,39 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S10-10a",
+   "out": "projects/reel14-darwaza/board/frames/S10-10a.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S10-08.png"
+   ],
+   "note": "10a: features-only edit of 08: the grin falls, brows up, lips parted, eyes brimming",
+   "prompt": "EDIT image 1 (a close-up of our film: him at his mother's door at dusk). Keep EXACTLY the same camera, framing, composition, background, light, colours and drawing style, pixel for pixel outside the change. His head, hair, face shape, shoulders, coat and scarf stay exactly where they are (head locked); change ONLY his eyebrows, eyelids, eyes and mouth: the grin FALLS: mouth corners down, lips slightly parted (about to speak), eyebrows up and pulled together, eyes wide and searching her face, brimming: the lower lids full of water and shining, no tear on the cheek yet, no red under the eyes. Disbelief and hurt, not anger. Same anime drawing style as the attached frames of our film: clean ink outlines, flat cel colour with one or two shade tones, simple painted background in the same style. No text, no labels, no logos, no watermark, no borders."
+  },
+  {
+   "id": "S10-11b",
+   "out": "projects/reel14-darwaza/board/frames/S10-11b.png",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S10-11a.png"
+   ],
+   "note": "11b: in-place edit of 11a: her right hand out, palm DOWN, low at his waist height: this big",
+   "prompt": "EDIT image 1 (a two-shot of our film: the old mother in her doorway and the tall man at dusk). Keep EXACTLY the same camera, framing, composition, background, light, colours and drawing style, pixel for pixel outside the change. Change only her arms and face: her RIGHT arm reaches out toward him, low, the hand flat with the palm facing DOWN at the height of HIS WAIST (showing how small her son is: 'this big'), her left hand still at her chest; she smiles fondly with the lips closed, eyes kind on him. One complete hand on each arm, both from her own shoulders. He and everything else unchanged. Same anime drawing style as the attached frames of our film: clean ink outlines, flat cel colour with one or two shade tones, simple painted background in the same style. No text, no labels, no logos, no watermark, no borders."
+  },
+  {
+   "id": "S10-14a",
+   "out": "projects/reel14-darwaza/board/frames/S10-14a.png",
+   "refs": [
+    "projects/reel14-darwaza/art/s10/plate-W.png",
+    "projects/reel14-darwaza/board/frames/S10-11a.png",
+    "projects/reel14-darwaza/board/frames/S0-beta45-coat.png",
+    "projects/reel14-darwaza/board/frames/S0-mummy68-s10.png",
+    "projects/reel14-darwaza/board/frames/S0-shoes-dusty.png"
+   ],
+   "note": "14a: the S0-doorstep-old camera, a little wider than 11: he sinks to his knees on the landing in front of her",
+   "prompt": "EDIT image 1 (our house's open front door at dusk, seen from the foot of the porch steps; a soft enlarged crop: redraw it sharp and detailed in the same style). Keep the same camera, the door, door frame, bell switch, wall, steps and light. Add the same two people as image 2 (same faces, clothes, sizes): our old mother standing on the threshold in the doorway at picture left-centre, facing toward picture right, hands together at her chest, a puzzled kind look down at him; and the tall man in the long dark coat and MUSTARD scarf (images 2 and 3) on the landing in front of her, SINKING to his knees: both knees just touching the landing tiles, his body upright but folding, head bowing, arms hanging, side-on to us (facing picture left, toward her feet), about an arm's length from her. Her figure about 50 % of the frame height. His medium grey hard-shell trolley bag stands on the landing against the wall under the switch, at picture right. On the threshold tile just INSIDE the open door, beside the door leaf, stand the tiny black school shoes of image 4, side by side, neat, dusty, small (a seven year old's shoes, each about as long as an adult's hand). Light: dusk, blue-violet sky, the porch lamp ON (warm amber, the main light outside), warm hall light only from inside the house. Same anime drawing style as the attached frames of our film: clean ink outlines, flat cel colour with one or two shade tones, simple painted background in the same style. No text, no labels, no logos, no watermark, no borders."
+  }
+ ]
+}

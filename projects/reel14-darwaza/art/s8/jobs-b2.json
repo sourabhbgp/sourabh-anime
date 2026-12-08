@@ -1,0 +1,83 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S8-03b-fix",
+   "out": "projects/reel14-darwaza/art/s8/S8-03b-fix-raw.png",
+   "note": "fix: shoes turned, toes to the door",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S8-03b.png"
+   ],
+   "prompt": "EDIT image 1 (our frame). Keep EVERYTHING identical: the same camera, framing, floor tiles, door, threshold, porch, lamp, light, colours and drawing style. Change ONLY the shoes: turn the pair of tiny black dusty school shoes around so their TOES POINT TO THE OPEN DOOR (away from the camera, up the frame) and their HEELS face the camera; still neatly side by side, parallel, touching, in the same spot and the same size on the floor, laces tucked in, the heel counters and the back of the openings toward us, a little grey dust on the leather. No text."
+  },
+  {
+   "id": "S8-01b",
+   "out": "projects/reel14-darwaza/board/frames/S8-01b.png",
+   "note": "01a edit: the shoes bare, her fingers closed round them, starting to lift",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S8-01a.png",
+    "projects/reel14-darwaza/board/frames/S0-shoes-dusty.png"
+   ],
+   "prompt": "EDIT image 1 (our frame). Keep EVERYTHING identical to image 1: the same camera, framing, composition, background, light, colours, drawing style (clean ink outlines, flat cel colour) and every object in the same place and size. Change ONLY what follows. No text. The cream floral cloth is now folded fully back and open flat; the tiny black dusty school shoes (image 2) are fully bare, side by side; her two old hands have moved onto them: the left hand's fingers closed round the left shoe at its heel and instep, the right hand's fingers closed round the right shoe the same way, thumbs on top; the shoes lifted about two centimetres off the cloth (a thin gap and a soft shadow under them). The trunk, the clothes, the bag, the saree edge at the bottom stay exactly as image 1. Her hands are an old woman's hands: thin, lightly veined, soft wrinkles at the knuckles, short plain nails, no rings, no bangles, five fingers on each hand."
+  },
+  {
+   "id": "S8-04-a",
+   "out": "projects/reel14-darwaza/art/s8/S8-04-a-raw.png",
+   "note": "mouth 'aa'",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S8-04.png"
+   ],
+   "prompt": "EDIT image 1 (our frame). Keep EVERYTHING identical to image 1: the same camera, framing, composition, background, light, colours, drawing style (clean ink outlines, flat cel colour) and every object in the same place and size. Change ONLY what follows. No text. Change ONLY her mouth: open as she calls out a friendly word, 'aa' shape: the jaw dropped a little, the mouth open about a third of its width, the upper teeth's edge just visible, the tongue low, the lip corners still lifted in the same kind smile. Eyes, eyebrows, head, hair, bump, hand, gate and everything else exactly as image 1, pixel for pixel. Eyes clear with at most a light glassy shine; no tears, no wet streaks, no red rims, no red under the eyes, no blush. Under-eye age as soft warm-brown shading, never dark lines."
+  },
+  {
+   "id": "S8-04-o",
+   "out": "projects/reel14-darwaza/art/s8/S8-04-o-raw.png",
+   "note": "mouth 'oh'",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S8-04.png"
+   ],
+   "prompt": "EDIT image 1 (our frame). Keep EVERYTHING identical to image 1: the same camera, framing, composition, background, light, colours, drawing style (clean ink outlines, flat cel colour) and every object in the same place and size. Change ONLY what follows. No text. Change ONLY her mouth: half open in a soft rounded 'o' shape as she speaks, lips relaxed and a little rounded, no teeth showing, the mouth smaller than wide open. Eyes, eyebrows, head, hair, bump, hand, gate and everything else exactly as image 1, pixel for pixel. Eyes clear with at most a light glassy shine; no tears, no wet streaks, no red rims, no red under the eyes, no blush. Under-eye age as soft warm-brown shading, never dark lines."
+  },
+  {
+   "id": "S8-05a",
+   "out": "projects/reel14-darwaza/board/frames/S8-05a.png",
+   "note": "05b edit: walking by to picture left, mid-step, the ringleader's head turning to her",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S8-05b.png",
+    "projects/reel14-darwaza/board/frames/S1-H6a.png"
+   ],
+   "prompt": "EDIT image 1 (our frame). Keep EVERYTHING identical to image 1: the same camera, framing, composition, background, light, colours, drawing style (clean ink outlines, flat cel colour) and every object in the same place and size. Change ONLY what follows. No text. The boys stay exactly the same three boys as image 1 and image 2 (same faces, hair, clothes, chappals, same size in the frame). Change only their poses: the three are WALKING BY along the lane toward picture LEFT, mid-step, a moment before they stop: bodies in profile facing picture left, one foot forward and one back, arms swinging loosely, relaxed and chatting. The ringleader (red t-shirt) in front, his head just turning toward picture left-front, toward her voice; the curly boy (olive) a half step behind him, looking at the ringleader; the smallest (blue) at the back. Each boy stands about where he stands in image 1 (same height in the frame, feet on the same line of the lane), only shifted a little to the right. The wall, the gate edge, the trees, the lamps and the light stay exactly as image 1."
+  },
+  {
+   "id": "S8-06i",
+   "out": "projects/reel14-darwaza/board/frames/S8-06i.png",
+   "note": "05b edit: backing off a step",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S8-05b.png"
+   ],
+   "prompt": "EDIT image 1 (our frame). Keep EVERYTHING identical to image 1: the same camera, framing, composition, background, light, colours, drawing style (clean ink outlines, flat cel colour) and every object in the same place and size. Change ONLY what follows. No text. The boys stay exactly the same three boys as image 1 and image 2 (same faces, hair, clothes, chappals, same size in the frame). Change only their poses: they BACK OFF one step from her (she is off screen at picture left): each has stepped back toward picture right, still facing picture left, shoulders drawn back, weight on the back foot; the ringleader's eyes wide and wary, eyebrows up, a nervous half grin starting; the curly boy edging behind the ringleader's shoulder; the smallest behind the curly boy, peeking. Each boy about 8 % of the frame width further right than in image 1, same height and the same lane line. Background exactly as image 1."
+  },
+  {
+   "id": "S8-06a",
+   "out": "projects/reel14-darwaza/board/frames/S8-06a.png",
+   "note": "05b edit: ringleader wide nervous eyes, half laughing (closed grin), others behind him",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S8-05b.png"
+   ],
+   "prompt": "EDIT image 1 (our frame). Keep EVERYTHING identical to image 1: the same camera, framing, composition, background, light, colours, drawing style (clean ink outlines, flat cel colour) and every object in the same place and size. Change ONLY what follows. No text. The boys stay exactly the same three boys as image 1 and image 2 (same faces, hair, clothes, chappals, same size in the frame). Change only their poses and faces: they have backed off a step toward picture right (each about 8 % of the frame width further right than in image 1, same height and lane line), still facing picture left toward her. The ringleader (red t-shirt) in front: eyes WIDE and nervous, eyebrows up, a nervous half-laughing grin with the lips CLOSED (corners pulled wide, cheeks up), one hand half raised at chest height as if to fend her off, leaning back. The curly boy and the smallest edging behind him, peeking past his shoulder, uneasy. No sweat drops, no comic marks. Background exactly as image 1."
+  },
+  {
+   "id": "S8-06b",
+   "out": "projects/reel14-darwaza/board/frames/S8-06b.png",
+   "note": "05b edit: they turn and run to picture right, mid-stride, the smallest last",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S8-05b.png",
+    "projects/reel14-darwaza/board/frames/S1-H8.png"
+   ],
+   "prompt": "EDIT image 1 (our frame). Keep EVERYTHING identical to image 1: the same camera, framing, composition, background, light, colours, drawing style (clean ink outlines, flat cel colour) and every object in the same place and size. Change ONLY what follows. No text. The boys stay exactly the same three boys as image 1 and image 2 (same faces, hair, clothes, chappals, same size in the frame). Change only their poses: they have turned and are RUNNING away down the lane toward picture RIGHT (as in image 2, the same boys running), mid-stride, bodies in three-quarter back view leaning forward, arms pumping, one foot off the ground, chappals flicking: the ringleader (red) in front and furthest right (x about 70 to 85 %), the curly boy (olive) behind him, the smallest (blue) last at about x 45 %, glancing back over his shoulder toward picture left. Same size in the frame and same lane line as image 1. Background exactly as image 1."
+  }
+ ]
+}

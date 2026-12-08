@@ -1,0 +1,42 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "jobs": [
+  {
+   "id": "S6-04b",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S6-04a.png",
+    "/private/tmp/claude-501/s/650560263548/scratchpad/old-steps/S6-04b.png",
+    "projects/reel14-darwaza/board/frames/S0-laneboys.png"
+   ],
+   "note": "04b v2 (flat doorstep): in-place edit of 04a: big boys bolting toward camera, small one still on the switch",
+   "prompt": "EDIT image 1. Keep EXACTLY the same camera, framing, house front, door, lamp, switch, wall, plant, paving, light and drawing style, pixel for pixel; the doorstep stays FLAT (no steps). The SMALLEST boy stays exactly where he is on tiptoe with his finger still on the switch, only his head now turned back over his shoulder toward the camera, eyes wide, the grin gone. Change only the two bigger boys (red t-shirt with khaki shorts; chubby boy in olive t-shirt with grey shorts): they have jumped up and are RUNNING toward the camera, mid-stride, laughing, arms pumping, one passing out of frame at the lower left and one at the lower right, big and close, slight motion blur on legs and arms (as in image 2, but on this flat paving). No text, no readable signs, no logos.",
+   "out": "projects/reel14-darwaza/board/frames/S6-04b.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "S6-04c",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S6-04a.png",
+    "/private/tmp/claude-501/s/650560263548/scratchpad/old-steps/S6-04c.png",
+    "projects/reel14-darwaza/board/frames/S0-laneboys.png"
+   ],
+   "note": "04c v2 (flat doorstep): in-place edit of 04a: big boys gone, the small one running toward camera, looking back",
+   "prompt": "EDIT image 1. Keep EXACTLY the same camera, framing, house front, door, lamp, switch, wall, plant, paving, light and drawing style, pixel for pixel; the doorstep stays FLAT (no steps). The door stays SHUT. Change only the boys: the two bigger boys are GONE (empty paving and wall where they crouched, drawn whole). The SMALLEST boy (pale blue loose t-shirt, navy shorts, chappals) has let go of the switch and is RUNNING away from the door toward the camera, about a metre from the door now, mid-step, his arms out, his head turned back over his shoulder toward the door, eyes wide, mouth open: caught, too slow (pose as image 2). True scale: a small boy of 7. No text, no readable signs, no logos.",
+   "out": "projects/reel14-darwaza/board/frames/S6-04c.png",
+   "aspect": "9:16"
+  },
+  {
+   "id": "S6-08a",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S6-04a.png",
+    "projects/reel14-darwaza/board/frames/S0-mummy65.png",
+    "projects/reel14-darwaza/board/frames/S0-laneboys.png",
+    "/private/tmp/claude-501/s/650560263548/scratchpad/old-steps/S6-08a.png"
+   ],
+   "note": "08a v2 (flat doorstep, 04's camera): she in the open doorway; the boy in the foreground backing off",
+   "prompt": "EDIT image 1. Keep EXACTLY the same camera, framing, house front, door, lamp, switch, wall, plant, paving, light and drawing style, pixel for pixel; the doorstep stays FLAT (no steps). Change only: (1) The two bigger boys are GONE (empty paving and wall, drawn whole). (2) The front door is now OPEN, swung inward into the house, the hinge on the picture-LEFT side, the dim hall inside. (3) Our mother (image 2: about 65, nearly white hair in a thin low bun, faded dusty-rose saree with maroon border, maroon blouse, rubber slippers) stands in the open doorway on the flat doorstep, full figure, one hand on the door frame, the porch lamp warm above her, looking out past the camera at the lane with a small soft smile. (4) The SMALLEST boy of image 3 (pale blue loose t-shirt, navy shorts) stands in the near foreground at the lower left, nearer the camera, his back mostly to us, turned a little to picture left, one foot stepping back toward the camera, his face in lost profile, mouth slightly open, not knowing what to say. True scale: she about 1.55 m in the 2.1 m doorway; the boy larger only because he is nearer, cut at the knees by the bottom edge. No text, no readable signs, no logos.",
+   "out": "projects/reel14-darwaza/board/frames/S6-08a.png",
+   "aspect": "9:16"
+  }
+ ]
+}

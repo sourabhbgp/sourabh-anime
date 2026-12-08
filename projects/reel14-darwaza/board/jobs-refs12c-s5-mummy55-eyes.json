@@ -1,0 +1,13 @@
+{
+ "board": "projects/reel14-darwaza/board",
+ "jobs": [
+  {
+   "id": "S0-mummy55",
+   "out": "/private/tmp/claude-501/s/223493185194/scratchpad/mummy55-gen.png",
+   "aspect": "16:9",
+   "refs": ["/private/tmp/claude-501/s/223493185194/scratchpad/mummy55-v1.png", "projects/reel14-darwaza/board/frames/S0-mummy48.png"],
+   "note": "v2 eyes fix (Sourabh): natural under-eye shading, brown irises with catchlights",
+   "prompt": "EDIT image 1 (character sheet of our mother at 55). EYES-ONLY FIX. Keep EVERYTHING in image 1 exactly as it is, pixel-close: the four figures, poses, faces, hair, saree, layout, background, drawing style. Change ONLY the eye region of all four views (both eyes each): (1) the lines under her eyes are drawn as dark black ink arcs: replace them with soft, thin, warm brown-pink SHADING, like gentle natural skin creases of a 55 year old woman (age shown gently, no black lines, no dark bags); (2) her irises: a warm medium BROWN (as image 2) with a darker brown pupil and a clear white CATCHLIGHT in each eye, never a flat black blob; the upper lash line stays a clean dark line as in image 2. Same eye shape, size, gaze direction and expression in every view. No red under the eyes, no tears. No text, no labels."
+  }
+ ]
+}
