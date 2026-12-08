@@ -1,0 +1,82 @@
+{
+ "line": "Mummy, office mein hoon. Jaldi batao, kaisi ho?",
+ "replaces": "Mummy, two minute hain bas.",
+ "clock": "r12 s = r13 sound clock (sound/r13/NEW-TAKES.md); r13 picture with the flight restored = +4.0667 s",
+ "old": {
+  "take": "r13-s09b2-b",
+  "start": 94.49,
+  "end": 96.58,
+  "len_s": 2.09,
+  "gap_to_her_s": 0.24,
+  "start_flight": 98.557,
+  "end_flight": 100.647
+ },
+ "her_line_onset": 96.82,
+ "clip": {
+  "start": 92.27,
+  "end": 100.58
+ },
+ "old_window_vs_reel_r13_db": -125.7,
+ "picks": {
+  "pick1": {
+   "take": "r14-s09a-c",
+   "file": "pick1-r14-s09a-c.wav",
+   "source": "voice/beats/r14-s09a-c/09-beta-office.wav",
+   "start": 94.27,
+   "end": 96.58,
+   "len_s": 2.31,
+   "moved_earlier_s": 0.22,
+   "gap_to_her_s": 0.24,
+   "start_flight": 98.337,
+   "end_flight": 100.647,
+   "tempo": 1.122,
+   "pauses": {
+    "before": [
+     0.45,
+     0.24
+    ],
+    "after": [
+     0.16,
+     0.08
+    ]
+   },
+   "f0_hz": [
+    112,
+    165,
+    234
+   ],
+   "gain_db": 6.8,
+   "whisper_file": "see whisper.json"
+  },
+  "pick2": {
+   "take": "r14-s09a-b",
+   "file": "pick2-r14-s09a-b.wav",
+   "source": "voice/beats/r14-s09a-b/09-beta-office.wav",
+   "start": 94.28,
+   "end": 96.58,
+   "len_s": 2.3,
+   "moved_earlier_s": 0.21,
+   "gap_to_her_s": 0.24,
+   "start_flight": 98.347,
+   "end_flight": 100.647,
+   "tempo": 1.148,
+   "pauses": {
+    "before": [
+     0.44,
+     0.27
+    ],
+    "after": [
+     0.16,
+     0.08
+    ]
+   },
+   "f0_hz": [
+    111,
+    172,
+    239
+   ],
+   "gain_db": 6.9,
+   "whisper_file": "see whisper.json"
+  }
+ }
+}

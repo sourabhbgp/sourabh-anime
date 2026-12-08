@@ -1,39 +1,28 @@
-# Darwaza (reel 14): plan for the next session (written 2026-12-08, end of session)
+# Darwaza (reel 14): plan for the next session (written 2026-12-09 ~00:40, session end at his call, context 85 %)
 
 ## Where it stands
-- Whole reel exists. r13 is DONE and shown to Sourabh (`~/Desktop/darwaza-r13.mp4`, 2:46, 166.0 s; own check in
-  `video/r13/CHECK.md`, incl. its "What he should look at" and still-open art list). He watched it at session end and
-  will GIVE HIS r13 NOTES at the start of the next session.
-- r13 = r12 + his r12 notes: the flight/foreign airport restored (abroad must be SHOWN), Beta 30 exhausted (scene 5),
-  scene 9 re-staged STANDING (the walk read "completely off"), sound perspective per line (`sound/r13/PERSPECTIVE.md`),
-  new ElevenLabs takes, 12 drawn fixes (`board/reviews/r13-art.png`, `r13-art-b.png`).
-- Scores so far: blind r11 7 / 8, blind r12 7 / 8. Visual and audio QA failed on r11 (fixed in r12/r13).
+- Latest finished cut: `~/Desktop/darwaza-r14g.mp4` (164.1 s). In it, vs r13: trolley reverted (0:19), shoe shot v2
+  (0:13-0:18, superseded by v3), one contrast look for hook + scene 2 + S6 echo, scene 5 aged 55 > 62, the 0:48 chair
+  shot redrawn (phone at ear, age 48, drawn hand moves), scene 9 line "Mummy, office mein hoon. Kaisi ho?" (tired,
+  flat take r14v4-s09b-a), the 2:05 door-lean shot cut. Every step verified (`video/r14/SPLICE-*.md`).
+- Being finished by agent `finish14` (herdr pane, BUILD-R14H-FINAL-BRIEF.md): waits for s10lost-a / s10lost-b (scene 10
+  Mummy redrawn in the approved lost-mind look `S0-mummy68-lost`) and s8art (scene 8 shoe beat LIFT/POLISH/SET, 7.8 s,
+  approved plan `director/R14-S8-PLAN.md`, prop `S0-schoolshoes-old` approved), then builds the candidate
+  `~/Desktop/darwaza-r14h.mp4` with shoes v3 + scene 10 + scene 8 (+4.5 s). Report `video/r14/R14H-REPORT.md`.
 
-## Step 1: take ALL his r13 notes first (he brings them; full feedback before acting), log them in HANDOFF.md
+## Step 1 next session
+Check `finish14`'s report (head -10). Sourabh reviews r14h whole, plus the sheets he has NOT approved yet (built as a
+candidate at his request): `board/reviews/r14-shoes-v3.png` (true size 1.6x), `r14-s10-lost-A.png`, `r14-s10-lost-B.png`,
+`r14-s8-frames.png`. Post Studio verdicts for what he okays (curl, see memory chat-approvals-into-studio). Take ALL his
+notes first.
 
-## Step 2: the QA loop to 7.5 (his goal: every QA at 7.5 or more)
-Briefs are ready: `QA-R13-VISUAL-BRIEF.md` (every frame by script + every risky frame by eye, counts reported, a
-picture score), `QA-R13-SOUND-BRIEF.md` (perspective + an audio score), `BLIND-R13-BRIEF-1.md` / `-2.md` (copy each to
-its own empty folder under /private/tmp and start the judge there: no project context). Then one fix round (art agent
-for drawings, sound agent, one builder), re-score; repeat until all >= 7.5. Fold in his notes from step 1.
+## Step 2
+His cut list: the reel grows with scene 8 (+4.5 s); he will pick cuts. An agent lists safe cuts (set-up, repeats, long
+transitions; never emotional holds) with seconds each. Then the QA loop to 7.5 (QA-R13-* briefs, copy to R14).
 
-## Step 3: what to improve (known weak spots, from the reviews)
-1. After about 1:40 it still feels like pictures with moving mouths (both blind judges): the two-shot at the door, the
-   face touch, the last picture, the S7 floor face. Re-stage where a move is hard (his rule), add life (light, breath,
-   a cut to a new angle), never polish a bad move.
-2. Scene 9 to 10 (the swipe point before the climax): check the standing re-stage holds attention; his face must carry it.
-3. Expressions: his crying face (stiff), the scene 3 tease and peak faces read the same at phone size.
-4. Sound: perspective pass verified by ear; Mummy one woman across ages; music through the door scene (soft bed).
-5. Small: the second bell plate on the gate pillar (S10-01), S10-14/17 figure size (about 45 %), porch steps vs the
-   flat doorstep of scenes 2/3 (only if it shows), the boys' plate jumps.
-6. Length (2:48): only safe cuts if needed; the flight stays (`video/r10/CUT-PLAN.md` minus A8).
-
-## Then
-CTA (decided after the video), cover, caption, final QA gate, his MP4 approval; at reel close: delete list, media push
-to HF, merge.
-
-## How to work (this session's lessons)
-- His chat "ok" on art = I post the Studio verdicts myself at once (agents cannot): `curl -X POST
-  localhost:4747/api/boards/reel14-darwaza--board/verdicts`.
-- Show sheets with `open` (Preview), never "go to Studio".
-- Monitors: one background loop per wait; never wait on a closed pane (the loop spins forever).
+## How to work (learned this session, all in memory `fix-only-the-shot`)
+- r14g (or the last approved) is the MASTER; every fix = only its shot via `video/shot_splice.py` + `--verify`
+  (0 frames/packets outside, audio equal or PCM proof). Never re-render the whole reel; never chain build overrides.
+- A wrong drawing is redrawn FROM SCRATCH, never patched; a moved object is a whole-frame redraw.
+- Measure scale (shoe child vs adult ~1.5x); check level/gravity; one steady tone per line (gate f0/loudness);
+  never time-stretch a voice (cut words instead); dementia = lost mind shown in eyes/neglect/bump, never caricature.

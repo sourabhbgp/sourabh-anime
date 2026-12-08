@@ -208,3 +208,55 @@ off), panes closed when done.
 
 - 2026-12-08 SESSION END (his call, context 74%): r13 rendering in pane build13 (BUILD-R13-BRIEF.md); QA loop NOT started (briefs ready). Next session: read NEXT-SESSION-PLAN.md first.
 - 2026-12-08 21:15 r13 DONE (166.0 s, ~/Desktop/darwaza-r13.mp4, video/r13/CHECK.md). Opened for him; build13 pane closed, no agents running. SESSION END (his call): he brings his r13 notes to the next session. Next: NEXT-SESSION-PLAN.md step 1 (his notes), then the QA loop.
+
+## 2026-12-08 ~22:40 session: his r13 notes (first two) and the new fix method
+- 0:16 the sneaker shot is badly drawn (double sole, loose lace, foot not in the shoe): shoes14 redraws S2S3-b* on
+  ART-R14-SHOES-BRIEF.md, STOPS for his yes.
+- 0:19 the trolley broken in r13 (art13 tug patch left a ghost of the old trolley): REVERT to r12's shot (his yes).
+- His process note: "fixing one thing breaks another; why re-render everything?" New rule: r13 = master; a fix
+  replaces only its shot via `video/shot_splice.py` (GOP splice + verify: 0 frames differ outside the range, audio hash
+  equal); build14 makes the tool + the trolley revert > ~/Desktop/darwaza-r14a.mp4 (BUILD-R14-TROLLEY-BRIEF.md).
+- Still to take: the rest of his r13 notes ("many things").
+- His r13 note 3: the contrast differs between the hook, scene 2 and scene 3 ('changing the contrast too much'). contrast14 diagnoses (DIAG-R14-CONTRAST-BRIEF.md), no fix yet.
+- 22:43 shoes14 done: the 'two soles' at 0:16 = r12's legs_enter slide (b2 sliding over b1's own shoe, trolley floating), a build leak, not the art. b1/b2 laces + foot-in redrawn (video/r14/art, board/reviews/r14-shoes.png), waiting his yes; splice plan: drop the slide, hard cut b1 > b2 as r8.
+- 22:44 he REJECTED the patched b1/b2 (tilted, shoe physics wrong, leg too thin; 'think from scratch, never correct a wrong image'). shoes14b draws S2S3-c1..c3 new on ART-R14-SHOES-V2-BRIEF.md.
+- 22:48 r14a = r13 + trolley reverted (frames 553-610 only; verify PASS: 0 frames / 0 packets differ outside, audio equal). ~/Desktop/darwaza-r14a.mp4. Tool video/shot_splice.py. The reverted shot is r12's still pose + push.
+- 22:55 contrast report reviews/r14/contrast/REPORT.md: hook art flat/hazy (half scene 2's contrast) + hook bloom + S2 opening grade make the 5.8 s border jump; old-Mummy shots hazy again (S6/S7/S9/S10). Proposed: one look from scene 3, lightness-only levels per shot, hook first. Waiting his yes.
+- 22:50 his note 4: 0:48 chair/phone frame 'some issue' (unspecified). chair14 diagnoses (DIAG-R14-CHAIR-BRIEF.md).
+- 22:52 his note 5: Mummy ages too suddenly (55 = only grey hair, then the 68 design at 1:11); lines must come in gradually with the hair. age14: age map + ladder 48/55b/62/68 (ART-R14-AGE-LADDER-BRIEF.md), stops for his yes.
+- 22:58 chair report reviews/r14/chair/REPORT.md: ghost arm (r12 cross-dissolve h3>03a-br), patch seam on forearm (r7 patch in board h1-h3), hand drop 0.13 s snap, phone backwards on cheek, reads 35-40 not 48. Plan: redraw S4-03 from scratch at the ladder's 48, after the ladder yes.
+- 22:58 shoes v2: S2S3-c1/c2/c3 from scratch on S2-04b's camera (board/reviews/r14-shoes-v2.png), waiting his yes. Build: c1-c3 -hd replace b1/b2/b3r/b4, drop legs_enter.
+- 23:00 age ladder done: reviews/r14/age/age-ladder.png (48 | 55b | 62 | 68), PLAN.md: redraw S5-01, S5-04 at 55b; S5-06 = 55b > 62 dissolve on the locked chair wide (+1.2 s); optional 65 step. Waiting his yes (after his shoes answer).
+- 23:02 APPROVED in chat (Studio verdicts posted by me): S2S3-c1/c2/c3, S0-mummy55b, S0-mummy62.
+- 23:05 started build14b (BUILD-R14B-SHOES > r14b), s5age (ART-R14-S5-AGE), chair14r (ART-R14-CHAIR). Contrast fix waits his yes.
+- 23:16 r14b = r14a + new shoe shot (frames 396-552; verify PASS). ~/Desktop/darwaza-r14b.mp4. Small kink at the back of the knee on c3 (in the drawing).
+- 23:18 his note 6 = contrast jump hook > scene 2 (confirms the report). build14c: one look hook + S2 + S6 echo (BUILD-R14C-CONTRAST-BRIEF.md) > r14c.
+- 23:26 his note 7: sneaker same size as the school shoe (measured 1.15-1.2x, should be ~1.5x; feet tiny under legs in c2). shoes14c redraws c1-c3 at measured true size (ART-R14-SHOES-V3-BRIEF.md). r14b's shoe shot is NOT final.
+- 23:22 s5age done: board/reviews/r14-s5-age.png (S5-01/04/05/06 at 55b, S5-06-62), notes art/r14s5/NOTES.md. Waiting his yes.
+- 23:30 scene 5 redraws APPROVED ('ok'); Studio verdicts posted (all S5 needs_approval, incl. art13b's Beta-30 v2 already in r13). build14d splices them onto r14c (BUILD-R14D-S5-BRIEF.md), length unchanged.
+- 23:25 his note 8: 'Mummy, two minute hain bas' unclear: director s9line writes 5 options (DIRECTOR-R14-S9-LINE-BRIEF.md).
+- 23:35 S9 line options director/S9-LINE-OPTIONS.md; pick 1 'Mummy, office mein hoon. Jaldi batao, kaisi ho?' Waiting his choice.
+- 23:37 S9 line option 1 APPROVED ('Mummy, office mein hoon. Jaldi batao, kaisi ho?'), script updated; voice14 makes takes (VOICE-R14-S9-BRIEF.md).
+- 23:40 chair14r done: board/reviews/r14-chair.png (S4-03r-* from scratch, 48, phone at ear, chest + lap moves drawn). Framing a bit wider (head 87 %); ends hand on lap. Waiting his yes. build14d paused waiting for r14c PASS (build14c still working).
+- 23:42 chair set S4-03r APPROVED; Studio posted; build14e splices onto r14d (BUILD-R14E-CHAIR-BRIEF.md).
+- 23:45 voice14 done: sound/r14/s9-line/listen.html (old vs pick1 r14-s09a-c vs pick2 r14-s09a-b, 2.3 s each, sped ~1.12-1.15x, start 0.22 s earlier, her line unmoved). Waiting his ear.
+- 23:49 his note: v1 takes too fast (stretched 1.12-1.20x). Line shortened to 'Mummy, office mein hoon. Kaisi ho?' (my call), voice14b takes at tempo 1.00 (VOICE-R14-S9-V2-BRIEF.md).
+- 23:52 r14c DONE (contrast: hook + S2 + S6 echo; PASS; 77 frames of shot 38 re-encoded from master pixels, mean diff 1.6 levels). ~/Desktop/darwaza-r14c.mp4 opened for him. build14d now splicing S5 onto it.
+- 23:53 shoes v3 done: board/reviews/r14-shoes-v3.png, ratio 1.60x (kept), hem 0.45 of shoe length (slightly slim), far sneaker 6 % longer in c2 (mostly hidden). Waiting his yes after r14c.
+- 23:55 voice v2 ready: sound/r14/s9-line/listen-v2.html (pick1 r14v2-s09b-b 2.29 s, pick2 r14v2-s09a-a 2.10 s, both tempo 1.00). Queue for him: r14c look > shoes v3 sheet > voice v2 page.
+- 23:59 his note: v2 tone switches (tired > happy). voice14c: one steady calm-warm-tired tone, one generation per take, f0/loudness gate (VOICE-R14-S9-V3-BRIEF.md).
+- 00:02 voice v3 ready: sound/r14/s9-line/listen-v3.html (pick1 r14v3-s09a-b 2.29 s tempo 1.0; pick2 r14v3-s09c-a 2.31 s tempo 1.025), opened for him.
+- 00:05 his note on v3: natural, but too nice; make him tired/distracted, duty call, not rude. voice14d (VOICE-R14-S9-V4-BRIEF.md).
+- 00:12 voice v4: listen-v4.html, pick1 r14v4-s09b-a [flat] 2.31 s gate pass; pick2 fails the one-tone gate (-13.5 %). Opened for him.
+- 00:14 S9 line take r14v4-s09b-a APPROVED. build14f puts it in (sound + lip flap) onto r14e (BUILD-R14F-S9LINE-BRIEF.md).
+- 00:20 r14d DONE (scene 5 at 55 > 62, frames 1581-2142, Beta shots = master frames, PASS). Opened. Known: 3 voiced frames of 'hoon' on 04c with closed mouth (as old build).
+- 00:05 his notes 9-11 on r14d: (9) S10 bump gone + she looks younger; (10) CUT the 2:05 door-lean shot; (11) MAIN: she must look like she lost her mind after the fall, think from scratch. dementia14 (DIRECTOR-R14-DEMENTIA-BRIEF.md: plan + S0-mummy68-lost ref, stops for his yes); cut14g (BUILD-R14G-CUT-BRIEF.md, after r14f).
+- 00:08 his note 12: scene 8 shoe beat (taking out + cleaning the small shoes) off, think from scratch, Fable allowed. s8fable (Fable) re-stages it (DIRECTOR-R14-S8-SHOES-BRIEF.md); dementia14 told.
+- 00:12 dementia ref S0-mummy68-lost ready + director/R14-DEMENTIA-PLAN.md; opened for him.
+- 00:15 S0-mummy68-lost APPROVED (Studio posted). s10lostA / s10lostB redraw scene 10 Mummy from scratch (ART-R14-S10-LOST-A/B-BRIEF.md), skip S10-06 (being cut); stop for his yes.
+- 00:20 s8fable done: director/R14-S8-PLAN.md + board/reviews/r14-s8-rough.png (LIFT / POLISH / SET, 7.8 s vs 3.3 s, scene 8 +4.5 s; short option 6.7 s). Opened for him.
+- 00:22 scene 8 plan + rough APPROVED (full 7.8 s). s8art: prop ref S0-schoolshoes-old (stop) then 15 drawings (ART-R14-S8-BRIEF.md). s10lost-b told S10-17 shoes wait for that ref.
+- 00:30 S0-schoolshoes-old ready, opened for him; s8art waiting for his yes.
+- 00:32 S0-schoolshoes-old APPROVED; s8art on step 2; s10lost-b told.
+- 00:35 r14e (chair), r14f (S9 line, audio PCM proof), r14g (cut s10-6, 57 frames, 164.13 s) all PASS. Opened r14g for him. Pending his eye: shoes v3 sheet.
+- 00:40 SESSION END (his call, context 85 %). finish14 running (BUILD-R14H-FINAL-BRIEF.md). Read NEXT-SESSION-PLAN.md.

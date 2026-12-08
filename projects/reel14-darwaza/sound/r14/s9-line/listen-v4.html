@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Darwaza r14: scene 9, Beta 45's line, v4 (tired, just getting the call done)</title>
+<style>
+  body { font: 16px/1.5 -apple-system, system-ui, sans-serif; background: #15161a; color: #e8e6e1; margin: 0; padding: 32px; }
+  main { max-width: 760px; margin: 0 auto; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  p.sub { color: #a9a59c; margin: 0 0 28px; }
+  .card { background: #1f2026; border: 1px solid #2d2e36; border-radius: 10px; padding: 18px 20px; margin-bottom: 18px; }
+  .card.pick { border-color: #c9a24a; }
+  .tag { display: inline-block; font-size: 12px; letter-spacing: .04em; text-transform: uppercase; color: #15161a;
+         background: #8d8a83; border-radius: 4px; padding: 1px 7px; margin-right: 8px; }
+  .pick .tag { background: #c9a24a; }
+  h2 { font-size: 18px; margin: 8px 0 2px; }
+  .meta { color: #a9a59c; font-size: 14px; margin: 0 0 12px; }
+  audio { width: 100%; }
+  ul { color: #a9a59c; font-size: 14px; padding-left: 18px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Scene 9 v4: "Mummy, office mein hoon, kaisi ho?"</h1>
+  <p class="sub">Tired and a little distracted, not nice and not rude: a duty call between meetings. "Kaisi ho?" is a
+  routine question, no warmth, no smile. Each clip is the real r13 scene 9 mix (office room on his line, her reply
+  included), from 2 s before his line to 4 s after it. Same level chain as the reel. Her line does not move.</p>
+
+  <div class="card">
+    <span class="tag">v3 Pick 1 (natural, too nice)</span>
+    <h2>Mummy, office mein hoon, kaisi ho?</h2>
+    <p class="meta">Take r14v3-s09a-b, [calmly], 94.29 to 96.58 s, 2.29 s, speed 1.00. Pitch 163 Hz.</p>
+    <audio controls preload="auto" src="listen-v4-v3pick1.wav"></audio>
+  </div>
+
+  <div class="card pick">
+    <span class="tag">v4 Pick 1 (my pick)</span>
+    <h2>Mummy, office mein hoon, kaisi ho?</h2>
+    <p class="meta">Take r14v4-s09b-a, [flat], 94.27 to 96.58 s, 2.31 s, speed 1.00. Gap to her: 0.24 s. Pitch 155 Hz,
+    a narrow range (116 to 179 Hz, v3 was 95 to 216): flat, no lift. Part 1 vs "kaisi": 146 vs 132 Hz (-9.6 %),
+    loudness -0.6 dB. Passes the one-tone check.</p>
+    <audio controls preload="auto" src="listen-v4-pick1.wav"></audio>
+  </div>
+
+  <div class="card pick">
+    <span class="tag">v4 Pick 2</span>
+    <h2>Mummy, office mein hoon, kaisi ho.</h2>
+    <p class="meta">Take r14v4-s09d-a, [flat], with a full stop in the text so "kaisi ho" falls (same words spoken).
+    94.26 to 96.58 s, 2.32 s, speed 1.013 (spoken 2.34 s). Pitch 126 Hz, the lowest and most worn out. "Kaisi ho" sags
+    at the end: part 1 vs "kaisi" 133 vs 115 Hz (-13.5 %), loudness -1.9 dB. Misses the 10 % check, but by falling, not
+    by brightening.</p>
+    <audio controls preload="auto" src="listen-v4-pick2.wav"></audio>
+  </div>
+
+  <ul>
+    <li>Each take is one ElevenLabs generation used whole, one tag for the whole line. Nothing cut out or joined, no
+    pitch shift.</li>
+    <li>Tried and dropped: [distracted] (went high and bright, 223 Hz), [absentmindedly] (2.54 s, does not fit), a
+    second [flat] take (part 2 drops 12 %, same as pick 2 but less clear).</li>
+    <li>All three: Whisper hears every word, alone and inside the mix.</li>
+    <li>Times are the r13 sound clock. On the r13 picture with the flight restored, add 4.07 s.</li>
+  </ul>
+</main>
+</body>
+</html>

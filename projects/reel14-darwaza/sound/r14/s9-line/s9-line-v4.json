@@ -1,0 +1,185 @@
+{
+ "line": "Mummy, office mein hoon, kaisi ho?",
+ "replaces": "Mummy, two minute hain bas.",
+ "v1_rejected": "Mummy, office mein hoon. Jaldi batao, kaisi ho? (sped 1.12-1.20x: 'like 2x')",
+ "v2_rejected": "mood switch inside the line: tired part 1, happy 'Kaisi ho' ([tired] ... [warmly])",
+ "v3_rejected": "natural, but too nice and caring ([calmly]); wants tired, not rude, just getting the call done",
+ "slot": [
+  94.27,
+  96.58
+ ],
+ "clock": "r12 s = r13 sound clock (sound/r13/NEW-TAKES.md); r13 picture with the flight restored = +4.0667 s",
+ "old": {
+  "take": "r13-s09b2-b",
+  "start": 94.49,
+  "end": 96.58,
+  "len_s": 2.09,
+  "gap_to_her_s": 0.24,
+  "start_flight": 98.557,
+  "end_flight": 100.647
+ },
+ "her_line_onset": 96.82,
+ "clip": {
+  "start": 92.27,
+  "end": 100.58
+ },
+ "old_window_vs_reel_r13_db": -125.7,
+ "picks": {
+  "v3pick1": {
+   "take": "r14v3-s09a-b",
+   "file": "v4-v3pick1-r14v3-s09a-b.wav",
+   "source": "voice/beats/r14v3-s09a-b/09-beta-office.wav",
+   "start": 94.29,
+   "end": 96.58,
+   "len_s": 2.29,
+   "moved_earlier_s": 0.2,
+   "gap_to_her_s": 0.24,
+   "start_flight": 98.357,
+   "end_flight": 100.647,
+   "tempo": 1.0,
+   "natural_len_s": 2.29,
+   "fit_len_s": 2.29,
+   "semis": 0.0,
+   "edits": "none (one whole generation)",
+   "tag": "[calmly]",
+   "one_tone_gate": {
+    "f0_p1": [
+     94,
+     164,
+     221
+    ],
+    "f0_kaisi": [
+     125,
+     175,
+     212
+    ],
+    "f0_p2_with_rise": [
+     135,
+     160,
+     211
+    ],
+    "f0_diff_pct": 6.7,
+    "f0_diff_with_rise_pct": -2.4,
+    "db_p1": -20.8,
+    "db_p2": -21.3,
+    "db_diff": -0.4,
+    "gate": true
+   },
+   "f0_hz": [
+    95,
+    163,
+    216
+   ],
+   "gain_db": 5.6,
+   "whisper_file": "see whisper-v4.json"
+  },
+  "pick1": {
+   "take": "r14v4-s09b-a",
+   "file": "v4-pick1-r14v4-s09b-a.wav",
+   "source": "voice/beats/r14v4-s09b-a/09-beta-office.wav",
+   "start": 94.27,
+   "end": 96.58,
+   "len_s": 2.31,
+   "moved_earlier_s": 0.22,
+   "gap_to_her_s": 0.24,
+   "start_flight": 98.337,
+   "end_flight": 100.647,
+   "tempo": 1.0,
+   "natural_len_s": 2.31,
+   "fit_len_s": 2.31,
+   "semis": 0.0,
+   "edits": "none (one whole generation)",
+   "tag": "[flat]",
+   "one_tone_gate": {
+    "f0_p1": [
+     101,
+     146,
+     177
+    ],
+    "f0_kaisi": [
+     125,
+     132,
+     179
+    ],
+    "f0_p2_with_rise": [
+     126,
+     156,
+     195
+    ],
+    "f0_diff_pct": -9.6,
+    "f0_diff_with_rise_pct": 6.8,
+    "db_p1": -19.9,
+    "db_p2": -20.5,
+    "db_diff": -0.6,
+    "gate": true,
+    "f0_ho": [
+     155,
+     168,
+     205
+    ],
+    "ho_rise_pct": 27.3
+   },
+   "f0_hz": [
+    116,
+    155,
+    179
+   ],
+   "gain_db": 5.0,
+   "whisper_file": "see whisper-v4.json"
+  },
+  "pick2": {
+   "take": "r14v4-s09d-a",
+   "file": "v4-pick2-r14v4-s09d-a.wav",
+   "source": "voice/beats/r14v4-s09d-a/09-beta-office.wav",
+   "start": 94.26,
+   "end": 96.58,
+   "len_s": 2.32,
+   "moved_earlier_s": 0.23,
+   "gap_to_her_s": 0.24,
+   "start_flight": 98.327,
+   "end_flight": 100.647,
+   "tempo": 1.013,
+   "natural_len_s": 2.34,
+   "fit_len_s": 2.31,
+   "semis": 0.0,
+   "edits": "none (one whole generation)",
+   "tag": "[flat]",
+   "one_tone_gate": {
+    "f0_p1": [
+     94,
+     133,
+     168
+    ],
+    "f0_kaisi": [
+     111,
+     115,
+     127
+    ],
+    "f0_p2_with_rise": [
+     113,
+     125,
+     135
+    ],
+    "f0_diff_pct": -13.5,
+    "f0_diff_with_rise_pct": -6.0,
+    "db_p1": -21.2,
+    "db_p2": -23.2,
+    "db_diff": -1.9,
+    "gate": false,
+    "f0_ho": [
+     122,
+     128,
+     142
+    ],
+    "ho_rise_pct": 11.3
+   },
+   "f0_hz": [
+    100,
+    126,
+    166
+   ],
+   "gain_db": 7.0,
+   "whisper_file": "see whisper-v4.json"
+  }
+ }
+}

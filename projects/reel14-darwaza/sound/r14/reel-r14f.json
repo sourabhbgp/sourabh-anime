@@ -1,0 +1,37 @@
+{
+ "take": "r14v4-s09b-a",
+ "line": "Mummy, office mein hoon. Kaisi ho?",
+ "replaces": "Mummy, two minute hain bas.",
+ "new_flight": [
+  98.337,
+  100.647
+ ],
+ "old_flight": [
+  98.557,
+  100.647
+ ],
+ "window_flight": [
+  98.037,
+  100.947
+ ],
+ "shift_samples": 195200,
+ "gains_db": {
+  "r13": 0.2,
+  "flight": 0.2
+ },
+ "chain_old_vs_r13_db": -137.7,
+ "pcm_proof": {
+  "max_abs_diff_outside_window_int24": 0,
+  "first_diff_s": 98.038,
+  "last_diff_s": 100.947
+ },
+ "level": {
+  "old_active_db": -13.44,
+  "new_active_db": -13.04,
+  "diff_db": 0.4
+ },
+ "music_dip": "none (close line; the mix dips only under moved-away lines)",
+ "lufs": -14.1,
+ "true_peak_dbtp": -1.9,
+ "length_s": 166.0333
+}

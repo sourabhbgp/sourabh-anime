@@ -1,0 +1,124 @@
+{
+ "line": "Mummy, office mein hoon, kaisi ho?",
+ "replaces": "Mummy, two minute hain bas.",
+ "v1_rejected": "Mummy, office mein hoon. Jaldi batao, kaisi ho? (sped 1.12-1.20x: 'like 2x')",
+ "v2_rejected": "mood switch inside the line: tired part 1, happy 'Kaisi ho' ([tired] ... [warmly])",
+ "slot": [
+  94.27,
+  96.58
+ ],
+ "clock": "r12 s = r13 sound clock (sound/r13/NEW-TAKES.md); r13 picture with the flight restored = +4.0667 s",
+ "old": {
+  "take": "r13-s09b2-b",
+  "start": 94.49,
+  "end": 96.58,
+  "len_s": 2.09,
+  "gap_to_her_s": 0.24,
+  "start_flight": 98.557,
+  "end_flight": 100.647
+ },
+ "her_line_onset": 96.82,
+ "clip": {
+  "start": 92.28,
+  "end": 100.58
+ },
+ "old_window_vs_reel_r13_db": -125.7,
+ "picks": {
+  "pick1": {
+   "take": "r14v3-s09a-b",
+   "file": "v3-pick1-r14v3-s09a-b.wav",
+   "source": "voice/beats/r14v3-s09a-b/09-beta-office.wav",
+   "start": 94.29,
+   "end": 96.58,
+   "len_s": 2.29,
+   "moved_earlier_s": 0.2,
+   "gap_to_her_s": 0.24,
+   "start_flight": 98.357,
+   "end_flight": 100.647,
+   "tempo": 1.0,
+   "natural_len_s": 2.29,
+   "fit_len_s": 2.29,
+   "semis": 0.0,
+   "edits": "none (one whole generation)",
+   "tag": "[calmly]",
+   "one_tone_gate": {
+    "f0_p1": [
+     94,
+     164,
+     221
+    ],
+    "f0_kaisi": [
+     125,
+     175,
+     212
+    ],
+    "f0_p2_with_rise": [
+     135,
+     160,
+     211
+    ],
+    "f0_diff_pct": 6.7,
+    "f0_diff_with_rise_pct": -2.4,
+    "db_p1": -20.8,
+    "db_p2": -21.3,
+    "db_diff": -0.4,
+    "gate": true
+   },
+   "f0_hz": [
+    95,
+    163,
+    216
+   ],
+   "gain_db": 5.6,
+   "whisper_file": "see whisper-v3.json"
+  },
+  "pick2": {
+   "take": "r14v3-s09c-a",
+   "file": "v3-pick2-r14v3-s09c-a.wav",
+   "source": "voice/beats/r14v3-s09c-a/09-beta-office.wav",
+   "start": 94.27,
+   "end": 96.58,
+   "len_s": 2.31,
+   "moved_earlier_s": 0.22,
+   "gap_to_her_s": 0.24,
+   "start_flight": 98.337,
+   "end_flight": 100.647,
+   "tempo": 1.025,
+   "natural_len_s": 2.36,
+   "fit_len_s": 2.3,
+   "semis": 0.0,
+   "edits": "none (one whole generation)",
+   "tag": "[calmly]",
+   "one_tone_gate": {
+    "f0_p1": [
+     89,
+     145,
+     210
+    ],
+    "f0_kaisi": [
+     125,
+     137,
+     195
+    ],
+    "f0_p2_with_rise": [
+     126,
+     158,
+     195
+    ],
+    "f0_diff_pct": -5.5,
+    "f0_diff_with_rise_pct": 9.0,
+    "db_p1": -20.6,
+    "db_p2": -21.0,
+    "db_diff": -0.4,
+    "gate": true
+   },
+   "f0_hz": [
+    92,
+    151,
+    209
+   ],
+   "gain_db": 5.4,
+   "whisper_file": "see whisper-v3.json"
+  }
+ }
+}
