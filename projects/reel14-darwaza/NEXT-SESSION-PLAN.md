@@ -1,15 +1,15 @@
 # Darwaza (reel 14): plan for the next session (written 2026-12-08, end of session)
 
 ## Where it stands
-- Whole reel exists. Last shown to Sourabh: r12 (`~/Desktop/darwaza-r12.mp4`, 2:42). r13 was still rendering at
-  session end (builder pane `build13`, brief `BUILD-R13-BRIEF.md`): if `video/r13/CHECK.md` and
-  `~/Desktop/darwaza-r13.mp4` exist, it finished; else re-run the brief.
+- Whole reel exists. r13 is DONE and shown to Sourabh (`~/Desktop/darwaza-r13.mp4`, 2:46, 166.0 s; own check in
+  `video/r13/CHECK.md`, incl. its "What he should look at" and still-open art list). He watched it at session end and
+  will GIVE HIS r13 NOTES at the start of the next session.
 - r13 = r12 + his r12 notes: the flight/foreign airport restored (abroad must be SHOWN), Beta 30 exhausted (scene 5),
   scene 9 re-staged STANDING (the walk read "completely off"), sound perspective per line (`sound/r13/PERSPECTIVE.md`),
   new ElevenLabs takes, 12 drawn fixes (`board/reviews/r13-art.png`, `r13-art-b.png`).
 - Scores so far: blind r11 7 / 8, blind r12 7 / 8. Visual and audio QA failed on r11 (fixed in r12/r13).
 
-## Step 1: watch r13 with him, take ALL his notes first (full feedback before acting)
+## Step 1: take ALL his r13 notes first (he brings them; full feedback before acting), log them in HANDOFF.md
 
 ## Step 2: the QA loop to 7.5 (his goal: every QA at 7.5 or more)
 Briefs are ready: `QA-R13-VISUAL-BRIEF.md` (every frame by script + every risky frame by eye, counts reported, a

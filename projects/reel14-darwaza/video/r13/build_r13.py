@@ -152,7 +152,14 @@ def s2load13(name):
     if name in S2SW and have(S2SW[name]):
         k = "s2sw-" + name
         if k not in CACHE:
-            CACHE[k] = apply_art(_s2load(name), S2SW[name], "s2sw-" + name, minpix=150, grow=10)
+            b = _s2load(name)
+            if b.shape[:2] != (PH, PW):                       # the S2 plates are 2557 tall: paste on a 2559 copy
+                big = cv2.resize(b, (PW, PH), interpolation=cv2.INTER_CUBIC)
+                d = apply_art(big, S2SW[name], "s2sw-" + name, minpix=150, grow=10) - big
+                b = b + cv2.resize(d, (b.shape[1], b.shape[0]), interpolation=cv2.INTER_AREA)
+            else:
+                b = apply_art(b, S2SW[name], "s2sw-" + name, minpix=150, grow=10)
+            CACHE[k] = b
         return CACHE[k]
     return _s2load(name)
 
@@ -188,6 +195,19 @@ R8.plate3 = plate3_13
 # ---------------- the flight insert (his note 1) ----------------
 K0 = 30                                                       # r8 scene 4 local of q = 0
 QA = 80                                                       # q of the cut into the airport (r8 local 110)
+
+
+def _kit_lip():
+    """his airport line's lip states from the sound kit's own line (file t 0.5 = the cut = r8 local 110)"""
+    raw = json.loads(subprocess.run([sys.executable, str(ROOT / "scripts/lipflap.py"),
+                                     str(PRJ / "sound/r13/airport/airport-line.wav"), "30"],
+                                    capture_output=True, check=True, text=True).stdout)["states"]
+    st = R9.S3.cap_open(raw)
+    return [0] * 95 + list(st)                                 # index = r8 local k (k = i + 95)
+
+
+R8.LIP_4 = _kit_lip()
+R8.KG = 110 + 30 + 49                                         # "gaya!" ends (kit: line 1.50-3.06 s, cut at 0.50)
 
 
 def flight(q):

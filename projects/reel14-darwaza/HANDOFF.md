@@ -207,3 +207,4 @@ off), panes closed when done.
 - 2026-12-08 20:38 his r12 notes: restore flight (abroad), Beta 30 exhausted, walk off > re-staged standing (rule: re-stage over hard motion), sound perspective, ElevenLabs OK, every QA >= 7.5. art13/art13b/sound13 done; blind r12 = 7 and 8. build13 started (BUILD-R13-BRIEF > ~/Desktop/darwaza-r13.mp4). Next: QA loop (visual, audio, 2 blind) until >= 7.5.
 
 - 2026-12-08 SESSION END (his call, context 74%): r13 rendering in pane build13 (BUILD-R13-BRIEF.md); QA loop NOT started (briefs ready). Next session: read NEXT-SESSION-PLAN.md first.
+- 2026-12-08 21:15 r13 DONE (166.0 s, ~/Desktop/darwaza-r13.mp4, video/r13/CHECK.md). Opened for him; build13 pane closed, no agents running. SESSION END (his call): he brings his r13 notes to the next session. Next: NEXT-SESSION-PLAN.md step 1 (his notes), then the QA loop.

@@ -1,0 +1,27 @@
+{
+ "phoneA_gain": 1.0233,
+ "phoneA_left_db": -112.2,
+ "ring_removed": {
+  "at": 40.6667,
+  "gain": 0.0276,
+  "band_db": -18.0
+ },
+ "plane_gain_db": -0.2,
+ "music_jump": {
+  "at": 41.387,
+  "back_s": 4.067,
+  "dist": 0.681,
+  "median_dist": 1.363
+ },
+ "clock": "r13",
+ "length_s": 166.033,
+ "net_shift_s": 4.0667,
+ "cut_s": 41.1667,
+ "airport_cut_s": 43.8333,
+ "airport_line_s": 44.833,
+ "insert_end_s": 46.8333,
+ "gain_db": 0.2,
+ "lufs": -14.0,
+ "true_peak_dbtp": -1.9,
+ "note": "r13 time = r12 time for t < 41.167; r12 time + 4.0667 for r12 t >= 42.767"
+}
