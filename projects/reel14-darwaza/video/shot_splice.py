@@ -233,7 +233,8 @@ def runs(fs):
 def strip(master, out, a, b, name, w, h):
     st = max(4, -(-(b - a) // 40))          # at most ~40 picks: ffmpeg's select parser fails past ~100 terms (r14c)
     picks = [a - 1] + list(range(a, b, st)) + ([b - 1] if (b - 1 - a) % st else []) + [b]
-    picks = [f for f in picks if f >= 0]
+    nf = min(info(master)["nf"] or 10 ** 9, info(out)["nf"] or 10 ** 9)
+    picks = [f for f in picks if 0 <= f < nf]           # r14h: a range that ends at the last frame has no "after" frame
     tw, th = 240, round(240 * h / w)
     rows = []
     for src in (master, out):

@@ -1,0 +1,49 @@
+{
+ "gap_s": 4.5,
+ "gap_samples": 216000,
+ "beat_new": [
+  85.9333,
+  93.7333
+ ],
+ "window_old": [
+  85.0,
+  89.35
+ ],
+ "window_new": [
+  85.0,
+  93.85
+ ],
+ "scene": {
+  "old_kept_to": 85.48,
+  "old_from": 88.7,
+  "new_from": 93.2,
+  "bed_gain_db": 0.28,
+  "stem_gain_vs_scene8": 19.32,
+  "events_s": {
+   "knock": 86.767,
+   "rub1": 87.933,
+   "rub2": 88.333,
+   "rub3": 88.733,
+   "tap1": 91.133,
+   "tap2": 91.233,
+   "scrape": 91.567
+  }
+ },
+ "music": {
+  "T_m": 89.06,
+  "x1": 1.88,
+  "x2": 2.62,
+  "cost": 2.402,
+  "xfade_ms": 120
+ },
+ "voice_insert": 87.0,
+ "chain_old_vs_r14g_db": -132.3,
+ "pcm_proof": {
+  "max_abs_diff_before_int24": 0,
+  "max_abs_diff_after_shifted_int24": 0,
+  "voice_after_gap_identical_shifted": true
+ },
+ "lufs": -14.1,
+ "true_peak_dbtp": -1.9,
+ "length_s": 168.6333
+}

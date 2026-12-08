@@ -260,3 +260,9 @@ off), panes closed when done.
 - 00:32 S0-schoolshoes-old APPROVED; s8art on step 2; s10lost-b told.
 - 00:35 r14e (chair), r14f (S9 line, audio PCM proof), r14g (cut s10-6, 57 frames, 164.13 s) all PASS. Opened r14g for him. Pending his eye: shoes v3 sheet.
 - 00:40 SESSION END (his call, context 85 %). finish14 running (BUILD-R14H-FINAL-BRIEF.md). Read NEXT-SESSION-PLAN.md.
+- 01:25 finish14: r14h DONE, ONE candidate: video/r14/darwaza-r14h.mp4 (= ~/Desktop/darwaza-r14h.mp4), 2:48.63, 5059 frames; report video/r14/R14H-REPORT.md (first 10 lines = what to check), sheet reviews/r14/r14h-changed.png.
+- r14h content: shoes v3 (0:14-0:18), the new scene 8 beat LIFT/POLISH/SET 1:25.9-1:33.7 (+4.5 s), gate S8-04 lost look, scene 10 lost-mind redraws 2:05-2:48. All steps PASS (0 frames/packets differ outside); sound PCM proof 0; Whisper 40/40 lines >= 0.96; -14.2 LUFS / -1.8 dBTP.
+- r14h weak: S10-15 pallu wipe dropped (p1-p3 RED, art/r14/s10b/alt-v3-wipe/ changes his face); S10-14a/b still show the old adult shoes in the door; S10-14 pallu pop at h1; no blind QA run yet.
+- r14h scripts: video/r14/render_r14h.py (scene 10 + gate), render_r14h_s8.py + s8-ids.json (beat), insert_r14h.py (length-changing insert + verify), sheet_r14h.py; sound/r14/mix_r14h.py (gap), whisper_r14h.py. Master for further splices: darwaza-r14h.mp4 (r14h-c kept as the insert's master).
+- Studio: no verdicts posted. S8 (17), S10 part A/B and shoes v3 frames all needs_approval; he reviews them with r14h. Art panes s10lost-a/-b and s8art closed.
+- 01:19 r14h DONE (~/Desktop/darwaza-r14h.mp4, 2:48.6, all PASS); report video/r14/R14H-REPORT.md (S10-15 wipe dropped, S10-14 old shoes, S10-14 pallu pop). All agents closed.

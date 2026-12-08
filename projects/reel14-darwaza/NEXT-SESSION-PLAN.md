@@ -5,7 +5,7 @@
   (0:13-0:18, superseded by v3), one contrast look for hook + scene 2 + S6 echo, scene 5 aged 55 > 62, the 0:48 chair
   shot redrawn (phone at ear, age 48, drawn hand moves), scene 9 line "Mummy, office mein hoon. Kaisi ho?" (tired,
   flat take r14v4-s09b-a), the 2:05 door-lean shot cut. Every step verified (`video/r14/SPLICE-*.md`).
-- Being finished by agent `finish14` (herdr pane, BUILD-R14H-FINAL-BRIEF.md): waits for s10lost-a / s10lost-b (scene 10
+- r14h DONE: ~/Desktop/darwaza-r14h.mp4 (2:48.6), report video/r14/R14H-REPORT.md (read its 10 lines first).
   Mummy redrawn in the approved lost-mind look `S0-mummy68-lost`) and s8art (scene 8 shoe beat LIFT/POLISH/SET, 7.8 s,
   approved plan `director/R14-S8-PLAN.md`, prop `S0-schoolshoes-old` approved), then builds the candidate
   `~/Desktop/darwaza-r14h.mp4` with shoes v3 + scene 10 + scene 8 (+4.5 s). Report `video/r14/R14H-REPORT.md`.
