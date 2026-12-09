@@ -1,0 +1,33 @@
+{
+ "r14l_frames": 4243,
+ "out_frames": 4231,
+ "outside_frames_differ": 3,
+ "count_mismatch_at_end": false,
+ "ranges": {
+  "[1138,1231) s5-wide-1138-1231.mkv": {
+   "frames": 93,
+   "mean": 1.94,
+   "worst": 2.11
+  },
+  "[1231,1364) s5-close-1231-1364.mkv": {
+   "frames": 133,
+   "mean": 1.86,
+   "worst": 1.99
+  },
+  "[1635,1720) s6-a.mkv": {
+   "frames": 73,
+   "mean": 1.73,
+   "worst": 2.18
+  },
+  "[2343,2857) s9-r14l-2343-2857.mkv": {
+   "frames": 514,
+   "mean": 1.83,
+   "worst": 2.17
+  },
+  "[3584,3732) s10-r14m-3584-3732.mkv": {
+   "frames": 148,
+   "mean": 1.84,
+   "worst": 2.18
+  }
+ }
+}

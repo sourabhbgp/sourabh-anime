@@ -1,0 +1,9 @@
+{"defaults": {"aspect": "1:1"},
+ "jobs": [
+  {"id": "m11-mid", "refs": ["projects/reel14-darwaza/video/r14n/parts/n10/art/in/face11.png"],
+   "out": "projects/reel14-darwaza/video/r14n/parts/n10/art/raw/m11-mid.png",
+   "prompt": "Image 1 is a crop of an anime frame: an old Indian woman (white hair, bruise on her forehead) smiling fondly with her mouth closed. Change only her mouth: she is in the middle of a word, speaking fondly: lips parted a little, the upper teeth just showing with a thin dark gap, about half as open as a laugh, the corners still smiling. Keep everything else pixel-identical to image 1: same crop and framing, eyes, brows, wrinkles, hair, bruise, chin, jaw line, neck, background, lighting, colours and line weight."},
+  {"id": "m11-open", "refs": ["projects/reel14-darwaza/video/r14n/parts/n10/art/in/face11.png"],
+   "out": "projects/reel14-darwaza/video/r14n/parts/n10/art/raw/m11-open.png",
+   "prompt": "Image 1 is a crop of an anime frame: an old Indian woman (white hair, bruise on her forehead) smiling fondly with her mouth closed. Change only her mouth: she says 'aa' with a fond laugh in her voice: mouth open, upper teeth and the dark open mouth with a little tongue visible, corners smiling. Keep everything else pixel-identical to image 1: same crop and framing, eyes, brows, wrinkles, hair, bruise, chin, jaw line, neck, background, lighting, colours and line weight."}
+ ]}

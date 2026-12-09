@@ -1,0 +1,4 @@
+Step 0 (r14n n10): every scene 10 range re-rendered unchanged (r14l chain + r14m s10fix, build/render_n.py without --fix),
+every 4th frame, 182 frames: [2950,3084) [3431,3572) [3720,4009) [4081,4231).
+Raw RGB vs decoded r14m: mean 2.97, max 3.54, uniform signed +2.7, 0.00-0.01 % of pixels over 40 (no structural diff).
+Through the clips' yuv420p path (FFV1 round trip), frames 3050 3500 3800 4101: mean 1.80 to 1.86. Reproduced; nothing missing.

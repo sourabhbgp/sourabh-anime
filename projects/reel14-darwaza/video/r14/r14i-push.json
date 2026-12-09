@@ -1,0 +1,40 @@
+{
+ "push": {
+  "shoes": {
+   "ecc": 0.99994,
+   "push_scale_over_ref": 0.98789,
+   "centre_px": [
+    506,
+    1114
+   ],
+   "extra_zoom_pct": 1.27,
+   "ramp_frames": [
+    464,
+    499
+   ],
+   "residual_scale_after": 0.99937,
+   "residual_shift_px": [
+    2.86,
+    -0.69
+   ]
+  },
+  "chair": {
+   "ecc": 0.99977,
+   "push_scale_over_ref": 0.97661,
+   "centre_px": [
+    486,
+    614
+   ],
+   "extra_zoom_pct": 2.43,
+   "ramp_frames": [
+    1405,
+    1495
+   ],
+   "residual_scale_after": 1.00007,
+   "residual_shift_px": [
+    -0.04,
+    -0.01
+   ]
+  }
+ }
+}

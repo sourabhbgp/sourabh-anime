@@ -1,0 +1,12 @@
+{"defaults": {"aspect": "9:16"},
+ "jobs": [
+  {"id": "door-day2", "refs": ["projects/reel14-darwaza/art/r14n-s9/ref/s8-shoes-crop.png", "projects/reel14-darwaza/art/r14n-s9/raw/door-day.png"],
+   "prompt": "Portrait 9:16 vertical frame. Redraw the SECOND attached image exactly (same shut wooden front door, wall, plant, trunk, floor tiles and warm afternoon sunlight stripes, same framing and style), but REPLACE the brown leather shoes with the exact pair from the FIRST image: a small CHILD'S pair of old school shoes, grey and faded with dust, black rubber toe caps, thin grey laces, scuffed, worn soft. They are small (a young schoolboy's size, about the length of a hand), sitting neatly side by side on the floor right by the door, in the same spot. No people, no feet, no hands.",
+   "out": "projects/reel14-darwaza/art/r14n-s9/raw/door-day2.png"},
+  {"id": "his-hand-low", "refs": ["projects/reel14-darwaza/art/r14n-s9/raw/his-hand-mid.png", "projects/reel14-darwaza/art/r14n-s9/raw/his-hand-gone.png"],
+   "prompt": "Portrait 9:16 vertical frame. Redraw the FIRST attached anime frame exactly: same man, same face, eyes, mouth, hair, collar, sweater, corridor and window, every pixel the same. Change ONLY his right hand with the phone: it has sunk further, it is now at the very bottom edge of the picture, only the top of the hand, the fingers and the top half of the black phone still visible, the rest below the frame edge; no watch visible (it is below the frame). The second image shows the picture once the hand is fully gone. Nothing else changes.",
+   "out": "projects/reel14-darwaza/art/r14n-s9/raw/his-hand-low.png"},
+  {"id": "her-pallu-in", "refs": ["projects/reel14-darwaza/art/r14n-s9/ref/her-plate-941.png", "projects/reel14-darwaza/art/r14n-s9/raw/her-pallu.png"],
+   "prompt": "Portrait 9:16 vertical frame. Redraw the FIRST attached anime frame exactly: same old woman, same face, open laughing mouth, eyes, bump, hair, phone, blouse, saree, chair and hall, every pixel the same. Change ONLY this: her free left hand is halfway into the move shown in the SECOND image: it is rising from the bottom edge of the picture, the fingers just touching the lower edge of the pink pallu, lower than in the second image and still opening, the forearm going down out of the bottom of the frame. Same thin old hand. Nothing else changes.",
+   "out": "projects/reel14-darwaza/art/r14n-s9/raw/her-pallu-in.png"}
+ ]}

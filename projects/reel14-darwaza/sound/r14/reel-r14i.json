@@ -1,0 +1,152 @@
+{
+ "removed_frames": 479,
+ "removed_samples": 766400,
+ "length_s": 152.6667,
+ "voice_joins": [
+  {
+   "new_s": 16.667,
+   "pre_dbfs": -240.0,
+   "post_dbfs": -240.0
+  },
+  {
+   "new_s": 17.3,
+   "pre_dbfs": -240.0,
+   "post_dbfs": -240.0
+  },
+  {
+   "new_s": 29.3,
+   "pre_dbfs": -240.0,
+   "post_dbfs": -240.0
+  },
+  {
+   "new_s": 30.3,
+   "pre_dbfs": -240.0,
+   "post_dbfs": -240.0
+  },
+  {
+   "new_s": 35.933,
+   "pre_dbfs": -42.8,
+   "post_dbfs": -240.0
+  }
+ ],
+ "voice_zeroed_old_s": [
+  15.9,
+  18.43
+ ],
+ "scene_joins": [
+  {
+   "new_s": 16.417,
+   "shift_f": 28.0,
+   "xf_ms": 120
+  },
+  {
+   "new_s": 17.45,
+   "shift_f": 356.0,
+   "xf_ms": 150
+  },
+  {
+   "new_s": 29.0,
+   "shift_f": 397.0,
+   "xf_ms": 300
+  },
+  {
+   "new_s": 30.267,
+   "shift_f": 406.0,
+   "xf_ms": 30
+  },
+  {
+   "new_s": 32.9,
+   "shift_f": 418.0,
+   "xf_ms": 20
+  },
+  {
+   "new_s": 35.933,
+   "shift_f": 479.0,
+   "xf_ms": 150
+  }
+ ],
+ "music_joins": [
+  {
+   "new_s": 13.44,
+   "pre_old_s": 13.44,
+   "post_old_s": 25.307,
+   "removed_f": 356,
+   "spec": 2.221,
+   "level_db": 1.44,
+   "onset_x_median": 1.31,
+   "xf_ms": 600,
+   "why": "G# held into G# held, on the hug > school shoes cut: scene 3's swell carries the shoes"
+  },
+  {
+   "new_s": 29.4,
+   "pre_old_s": 41.267,
+   "post_old_s": 41.967,
+   "removed_f": 21,
+   "spec": 1.586,
+   "level_db": 3.32,
+   "onset_x_median": 1.53,
+   "xf_ms": 600,
+   "why": "B into B, 0.1 s after the wet close-up > jet cut"
+  },
+  {
+   "new_s": 30.64,
+   "pre_old_s": 43.207,
+   "post_old_s": 44.573,
+   "removed_f": 41,
+   "spec": 1.456,
+   "level_db": 0.16,
+   "onset_x_median": 1.62,
+   "xf_ms": 600,
+   "why": "D# into D#, under the jet > airport cut, before the duck for his line"
+  },
+  {
+   "new_s": 37.24,
+   "pre_old_s": 51.173,
+   "post_old_s": 53.207,
+   "removed_f": 61,
+   "spec": 1.277,
+   "level_db": 1.6,
+   "onset_x_median": 1.48,
+   "xf_ms": 600,
+   "why": "Sa into Sa, 0.5 s into scene 5, after the age flare"
+  }
+ ],
+ "music_worst_dips_db": [
+  [
+   32.5,
+   5.8
+  ],
+  [
+   33.0,
+   5.6
+  ],
+  [
+   23.0,
+   5.0
+  ],
+  [
+   22.5,
+   4.7
+  ],
+  [
+   18.0,
+   4.1
+  ]
+ ],
+ "chain_old_vs_r14h_db": -136.3,
+ "seam_db": {
+  "at_P0": -159.9,
+  "at_P1": -156.2
+ },
+ "copied_new_s": [
+  13.0,
+  38.533
+ ],
+ "pcm_proof": {
+  "max_abs_diff_before_int24": 0,
+  "max_abs_diff_after_shifted_int24": 0,
+  "voice_after_identical_shifted": true
+ },
+ "lufs_wav": -14.0,
+ "true_peak_wav": -1.9
+}

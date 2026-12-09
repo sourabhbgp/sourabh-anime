@@ -1,0 +1,15 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S10-15-mouth-a",
+   "prompt": "EDIT image 1 in place (a frame of our film: the old mother bends to a kneeling man and wipes his cheek with her pallu). Keep EVERYTHING exactly as image 1, pixel for pixel. She is speaking: change ONLY her mouth (lips, the opening, teeth, tongue): her lips open in the middle of the vowel 'aa': the jaw dropped a little, the edge of her upper teeth just showing, the dark inside of the mouth and a little of the tongue, soft lips. Keep her same fond smile at the mouth corners, the same lip colour, and her eyes, brows, cheeks, wrinkles, bruise, hair and head exactly as image 1; the man's face exactly as image 1. Same anime drawing style and dusk light as image 1. No text, no labels, no logos, no watermark, no borders.",
+   "refs": [
+    "projects/reel14-darwaza/art/r14/s10b/comp/S10-15.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14/s10b/raw/S10-15-mouth-a.png"
+  }
+ ]
+}

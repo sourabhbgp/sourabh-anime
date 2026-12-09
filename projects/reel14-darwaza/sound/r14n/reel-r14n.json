@@ -1,0 +1,517 @@
+{
+ "stems_proof_r14m": {
+  "method": "chain(r14m stems) vs reel-r14m.wav, whole reel, 24-bit LSB, 0.1 s blocks",
+  "max_lsb_blocks_le_8": 5,
+  "n_blocks_over_8": 7,
+  "blocks_over_8": [
+   [
+    51.8,
+    200
+   ],
+   [
+    75.5,
+    41
+   ],
+   [
+    80.4,
+    4461
+   ],
+   [
+    80.5,
+    1277
+   ],
+   [
+    80.6,
+    375
+   ],
+   [
+    80.7,
+    68
+   ],
+   [
+    80.8,
+    15
+   ]
+  ],
+  "max_lsb_overall": 4461
+ },
+ "V9": {
+  "muted_s": [
+   89.7667,
+   91.0667
+  ],
+  "voice_db_before_mute": -81.7
+ },
+ "T9": {
+  "at_s": 89.6667,
+  "len_s": 1.09,
+  "rms_on_db": -28.1,
+  "gain_db": 0.0
+ },
+ "D9": "scene stem eased -4 dB over 89.75-90.55 (r14m), held to the cut at 91.067",
+ "P8": {
+  "span_s": [
+   73.75,
+   75.45
+  ],
+  "voice_gain_db": 5.0,
+  "score_dip_db": -4.0,
+  "boys_db_before_after": [
+   -20.8,
+   -15.8
+  ],
+  "band_margin_over_score_before": {
+   "median": 15.3,
+   "min": 8.9,
+   "windows": 10
+  },
+  "band_margin_over_score_after": {
+   "median": 24.3,
+   "min": 17.9,
+   "windows": 10
+  },
+  "band_margin_over_scene_before": {
+   "median": 21.7,
+   "min": 14.4,
+   "windows": 10
+  },
+  "band_margin_over_scene_after": {
+   "median": 26.7,
+   "min": 19.4,
+   "windows": 10
+  }
+ },
+ "margins_before": {
+  "(laughs) Mera Beta? Woh toh itna sa hai.": {
+   "median": 33.6,
+   "p10": 27.8,
+   "min": 25.4,
+   "windows": 28
+  },
+  "Aur aap ghanti aise mat bajaya kijiye... mujhe laga woh aa gaya.": {
+   "median": 34.2,
+   "p10": 30.6,
+   "min": 27.6,
+   "windows": 32
+  },
+  "Ghar jaiye, Beta. Aapki Maa raah dekh rahi hogi.": {
+   "median": 28.2,
+   "p10": 24.7,
+   "min": 21.4,
+   "windows": 29
+  },
+  "sob (wordless)": {
+   "median": 24.8,
+   "p10": 14.7,
+   "min": 13.3,
+   "windows": 9
+  }
+ },
+ "A3": {
+  "drone_rise": "0 dB 114.9 > +10 dB 123.6 (raised cosine), held to 125.6, back to 0 by 126.6; gain = max(rise - word duck, 0)",
+  "word_duck_db": 2.5,
+  "word_duck_regions": [
+   [
+    114.47,
+    123.83
+   ]
+  ],
+  "bloom": "score P4 at the scene-10 entry offset (src = reel + -104.1333 s), in 123.55-124.3, full to 125.35, -10 dB by 126.2 for the sob, handed over to A2 (coherent, same samples) by 128.4",
+  "sob_duck_db": 16.5,
+  "sob_duck_regions": [
+   [
+    125.79,
+    127.87
+   ]
+  ],
+  "stem_db_old_new_0p5s": {
+   "108.0": [
+    -64.9,
+    -64.9
+   ],
+   "108.5": [
+    -29.8,
+    -29.8
+   ],
+   "109.0": [
+    -30.2,
+    -30.2
+   ],
+   "109.5": [
+    -43.7,
+    -43.7
+   ],
+   "110.0": [
+    -42.5,
+    -42.5
+   ],
+   "110.5": [
+    -41.8,
+    -41.8
+   ],
+   "111.0": [
+    -39.8,
+    -39.8
+   ],
+   "111.5": [
+    -44.0,
+    -44.0
+   ],
+   "112.0": [
+    -42.7,
+    -42.7
+   ],
+   "112.5": [
+    -40.8,
+    -40.8
+   ],
+   "113.0": [
+    -43.0,
+    -43.0
+   ],
+   "113.5": [
+    -42.1,
+    -42.1
+   ],
+   "114.0": [
+    -44.6,
+    -44.6
+   ],
+   "114.5": [
+    -44.6,
+    -44.6
+   ],
+   "115.0": [
+    -47.1,
+    -47.1
+   ],
+   "115.5": [
+    -44.0,
+    -44.0
+   ],
+   "116.0": [
+    -47.1,
+    -47.1
+   ],
+   "116.5": [
+    -45.2,
+    -45.2
+   ],
+   "117.0": [
+    -44.7,
+    -44.7
+   ],
+   "117.5": [
+    -46.9,
+    -46.8
+   ],
+   "118.0": [
+    -44.0,
+    -43.3
+   ],
+   "118.5": [
+    -43.1,
+    -41.4
+   ],
+   "119.0": [
+    -42.7,
+    -40.2
+   ],
+   "119.5": [
+    -45.2,
+    -41.8
+   ],
+   "120.0": [
+    -44.6,
+    -40.3
+   ],
+   "120.5": [
+    -42.9,
+    -37.8
+   ],
+   "121.0": [
+    -45.7,
+    -39.9
+   ],
+   "121.5": [
+    -46.2,
+    -39.7
+   ],
+   "122.0": [
+    -43.5,
+    -36.5
+   ],
+   "122.5": [
+    -42.8,
+    -35.5
+   ],
+   "123.0": [
+    -43.8,
+    -36.3
+   ],
+   "123.5": [
+    -44.3,
+    -34.1
+   ],
+   "124.0": [
+    -44.1,
+    -26.0
+   ],
+   "124.5": [
+    -44.2,
+    -25.0
+   ],
+   "125.0": [
+    -42.3,
+    -26.0
+   ],
+   "125.5": [
+    -44.3,
+    -30.2
+   ],
+   "126.0": [
+    -45.8,
+    -39.5
+   ],
+   "126.5": [
+    -53.9,
+    -39.9
+   ],
+   "127.0": [
+    -51.3,
+    -39.7
+   ],
+   "127.5": [
+    -47.6,
+    -40.6
+   ],
+   "128.0": [
+    -32.5,
+    -29.9
+   ],
+   "128.5": [
+    -33.9,
+    -33.9
+   ],
+   "129.0": [
+    -49.9,
+    -49.9
+   ],
+   "129.5": [
+    -45.4,
+    -45.4
+   ],
+   "130.0": [
+    -47.5,
+    -47.5
+   ],
+   "130.5": [
+    -47.2,
+    -47.2
+   ],
+   "131.0": [
+    -46.2,
+    -46.2
+   ],
+   "131.5": [
+    -47.7,
+    -47.7
+   ],
+   "132.0": [
+    -49.0,
+    -49.0
+   ],
+   "132.5": [
+    -48.6,
+    -48.6
+   ],
+   "133.0": [
+    -31.0,
+    -31.0
+   ],
+   "133.5": [
+    -24.5,
+    -24.5
+   ],
+   "134.0": [
+    -22.7,
+    -22.7
+   ],
+   "134.5": [
+    -20.7,
+    -20.7
+   ]
+  }
+ },
+ "margins_after": {
+  "(laughs) Mera Beta? Woh toh itna sa hai.": {
+   "median": 33.6,
+   "p10": 27.2,
+   "min": 25.4,
+   "windows": 28
+  },
+  "Aur aap ghanti aise mat bajaya kijiye... mujhe laga woh aa gaya.": {
+   "median": 28.6,
+   "p10": 24.5,
+   "min": 21.6,
+   "windows": 32
+  },
+  "Ghar jaiye, Beta. Aapki Maa raah dekh rahi hogi.": {
+   "median": 28.2,
+   "p10": 24.7,
+   "min": 21.4,
+   "windows": 29
+  },
+  "sob (wordless)": {
+   "median": 14.2,
+   "p10": 8.3,
+   "min": 8.2,
+   "windows": 9
+  },
+  "Mummy... pehchaana nahi? (A1, unchanged)": {
+   "median": 28.8,
+   "p10": 24.1,
+   "min": 20.8,
+   "windows": 23
+  }
+ },
+ "E2_relaid": {
+  "src_offset_samples": 1664656,
+  "src_gain_db": 7.37,
+  "ramp": "0 dB 50.6 > -40 dB 52.75 (2.15 s raised cosine in dB) > gone 52.85 (r14n clock)",
+  "note": "score not cut at scene 5: it plays on across the picture/scene-stem cut at 51.567",
+  "cut_music_equals_U_before_glide": true,
+  "cut_music_max_after_52_85": 0.0,
+  "stem_db_at": {
+   "50.30": -31.2,
+   "50.60": -27.8,
+   "51.00": -28.9,
+   "51.50": -40.5,
+   "52.00": -50.7,
+   "52.40": -63.2,
+   "52.70": -61.3,
+   "52.80": -101.2,
+   "52.90": -240.0
+  }
+ },
+ "windows_r14n_s": [
+  [
+   50.3,
+   53.3
+  ],
+  [
+   71.8,
+   74.3
+  ],
+  [
+   87.9,
+   90.067
+  ],
+  [
+   95.233,
+   96.533
+  ],
+  [
+   106.933,
+   122.033
+  ]
+ ],
+ "window_proof": {
+  "50.300-53.300": {
+   "chain_old_stems_vs_cut_r14m_max_lsb": 7.2,
+   "chain_old_stems_vs_cut_r14m_p99_lsb": 0.7,
+   "new_vs_cut_r14m_at_blend_edges_lsb": [
+    1.0,
+    0.0
+   ]
+  },
+  "71.800-74.300": {
+   "chain_old_stems_vs_cut_r14m_max_lsb": 41.0,
+   "chain_old_stems_vs_cut_r14m_p99_lsb": 1.0,
+   "new_vs_cut_r14m_at_blend_edges_lsb": [
+    1.0,
+    1.0
+   ]
+  },
+  "87.900-90.067": {
+   "chain_old_stems_vs_cut_r14m_max_lsb": 680.4,
+   "chain_old_stems_vs_cut_r14m_p99_lsb": 1.0,
+   "new_vs_cut_r14m_at_blend_edges_lsb": [
+    1.0,
+    0.0
+   ]
+  },
+  "95.233-96.533": {
+   "chain_old_stems_vs_cut_r14m_max_lsb": 30878.1,
+   "chain_old_stems_vs_cut_r14m_p99_lsb": 3037.7,
+   "new_vs_cut_r14m_at_blend_edges_lsb": [
+    1.0,
+    1.0
+   ]
+  },
+  "106.933-122.033": {
+   "chain_old_stems_vs_cut_r14m_max_lsb": 1.0,
+   "chain_old_stems_vs_cut_r14m_p99_lsb": 1.0,
+   "new_vs_cut_r14m_at_blend_edges_lsb": [
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "pcm_proof": {
+  "max_abs_diff_int24_r14n_vs_r14m_outside_windows_and_joins": 0,
+  "samples_compared": 5275200,
+  "length_s": 133.9667,
+  "length_frames": 4019.0,
+  "joins_r14n_s": [
+   95.7333,
+   89.4667,
+   51.5667
+  ]
+ },
+ "new_hf_spikes_vs_cut_r14m": {
+  "50.30-53.30": [],
+  "71.80-74.30": [
+   72.665,
+   72.67,
+   72.675,
+   72.7,
+   73.785
+  ],
+  "87.90-90.07": [
+   89.465
+  ],
+  "95.23-96.53": [],
+  "106.93-122.03": [
+   118.923
+  ]
+ },
+ "lufs_wav": -13.8,
+ "true_peak_wav": -1.9,
+ "stems_proof_r14n": {
+  "method": "chain(r14n stems) vs reel-r14n.wav, whole reel",
+  "n_blocks_over_8": 5,
+  "blocks_over_8": [
+   [
+    78.8,
+    4461
+   ],
+   [
+    78.9,
+    1277
+   ],
+   [
+    79.0,
+    375
+   ],
+   [
+    79.1,
+    68
+   ],
+   [
+    79.2,
+    15
+   ]
+  ]
+ }
+}

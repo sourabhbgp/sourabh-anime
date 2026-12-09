@@ -1,0 +1,1500 @@
+[
+ {
+  "id": "00-hook",
+  "scene": "S1 hook",
+  "t0": 0.0,
+  "t1": 0.57,
+  "dim": true,
+  "touched": true,
+  "before": {
+   "black": 32.0,
+   "white": 206.0,
+   "mean": 109.3
+  },
+  "after_mid": {
+   "black": 12.0,
+   "white": 206.0,
+   "mean": 108.6
+  },
+  "levels": {
+   "space": "Lab L (OpenCV 0-255)",
+   "in_black": 32.0,
+   "in_white": 206.0,
+   "out_black": 12.0,
+   "out_white": 206.0,
+   "gamma": 0.825
+  }
+ },
+ {
+  "id": "01-hook",
+  "scene": "S1 hook",
+  "t0": 0.57,
+  "t1": 1.27,
+  "dim": true,
+  "touched": true,
+  "before": {
+   "black": 33.0,
+   "white": 170.0,
+   "mean": 100.4
+  },
+  "after_mid": {
+   "black": 12.0,
+   "white": 214.0,
+   "mean": 100.0
+  },
+  "levels": {
+   "space": "Lab L (OpenCV 0-255)",
+   "in_black": 33.0,
+   "in_white": 170.0,
+   "out_black": 12.0,
+   "out_white": 222.0,
+   "gamma": 1.259
+  }
+ },
+ {
+  "id": "02-hook",
+  "scene": "S1 hook",
+  "t0": 1.27,
+  "t1": 1.57,
+  "dim": true,
+  "touched": true,
+  "before": {
+   "black": 31.0,
+   "white": 195.0,
+   "mean": 105.6
+  },
+  "after_mid": {
+   "black": 12.0,
+   "white": 217.0,
+   "mean": 104.9
+  },
+  "levels": {
+   "space": "Lab L (OpenCV 0-255)",
+   "in_black": 31.0,
+   "in_white": 195.0,
+   "out_black": 12.0,
+   "out_white": 222.0,
+   "gamma": 1.029
+  }
+ },
+ {
+  "id": "03-hook",
+  "scene": "S1 hook",
+  "t0": 1.57,
+  "t1": 3.17,
+  "dim": true,
+  "touched": true,
+  "before": {
+   "black": 27.0,
+   "white": 201.0,
+   "mean": 108.9
+  },
+  "after_mid": {
+   "black": 12.0,
+   "white": 222.0,
+   "mean": 108.0
+  },
+  "levels": {
+   "space": "Lab L (OpenCV 0-255)",
+   "in_black": 27.0,
+   "in_white": 201.0,
+   "out_black": 12.0,
+   "out_white": 222.0,
+   "gamma": 1.03
+  }
+ },
+ {
+  "id": "04-hook",
+  "scene": "S1 hook",
+  "t0": 3.17,
+  "t1": 5.77,
+  "dim": true,
+  "touched": true,
+  "before": {
+   "black": 25.0,
+   "white": 169.0,
+   "mean": 81.4
+  },
+  "after_mid": {
+   "black": 12.0,
+   "white": 222.0,
+   "mean": 79.8
+  },
+  "levels": {
+   "space": "Lab L (OpenCV 0-255)",
+   "in_black": 25.0,
+   "in_white": 169.0,
+   "out_black": 12.0,
+   "out_white": 222.0,
+   "gamma": 1.206
+  }
+ },
+ {
+  "id": "05-s2",
+  "scene": "S2",
+  "t0": 5.77,
+  "t1": 6.17,
+  "dim": false,
+  "touched": false,
+  "before": {
+   "black": 16.0,
+   "white": 251.0,
+   "mean": 185.0
+  },
+  "after_mid": {
+   "black": 10.0,
+   "white": 244.0,
+   "mean": 176.0
+  },
+  "levels": null
+ },
+ {
+  "id": "06-s2",
+  "scene": "S2",
+  "t0": 6.17,
+  "t1": 9.7,
+  "dim": false,
+  "touched": false,
+  "before": {
+   "black": 6.0,
+   "white": 247.0,
+   "mean": 136.1
+  },
+  "after_mid": {
+   "black": 3.0,
+   "white": 248.0,
+   "mean": 136.0
+  },
+  "levels": null
+ },
+ {
+  "id": "07-s2",
+  "scene": "S2",
+  "t0": 9.7,
+  "t1": 10.6,
+  "dim": false,
+  "touched": false,
+  "before": {
+   "black": 41.0,
+   "white": 251.0,
+   "mean": 185.4
+  },
+  "after_mid": {
+   "black": 35.0,
+   "white": 251.0,
+   "mean": 185.2
+  },
+  "levels": null
+ },
+ {
+  "id": "08-s2",
+  "scene": "S2",
+  "t0": 10.6,
+  "t1": 11.2,
+  "dim": false,
+  "touched": false,
+  "before": {
+   "black": 5.0,
+   "white": 246.0,
+   "mean": 135.0
+  },
+  "after_mid": {
+   "black": 2.0,
+   "white": 248.0,
+   "mean": 135.0
+  },
+  "levels": null
+ },
+ {
+  "id": "09-s2",
+  "scene": "S2",
+  "t0": 11.2,
+  "t1": 13.2,
+  "dim": false,
+  "touched": false,
+  "before": {
+   "black": 1.0,
+   "white": 242.0,
+   "mean": 122.6
+  },
+  "after_mid": {
+   "black": 0.0,
+   "white": 242.0,
+   "mean": 122.3
+  },
+  "levels": null
+ },
+ {
+  "id": "10-jump",
+  "scene": "S2>3 jump",
+  "t0": 13.2,
+  "t1": 15.57,
+  "dim": false,
+  "touched": false,
+  "before": {
+   "black": 16.0,
+   "white": 238.0,
+   "mean": 154.6
+  },
+  "after_mid": {
+   "black": 15.0,
+   "white": 238.0,
+   "mean": 154.4
+  },
+  "levels": null
+ },
+ {
+  "id": "11-jump",
+  "scene": "S2>3 jump",
+  "t0": 15.57,
+  "t1": 17.33,
+  "dim": false,
+  "touched": true,
+  "before": {
+   "black": 17.0,
+   "white": 222.0,
+   "mean": 159.5
+  },
+  "after_mid": {
+   "black": 17.0,
+   "white": 242.0,
+   "mean": 153.0
+  },
+  "levels": {
+   "space": "Lab L (OpenCV 0-255)",
+   "in_black": 17.0,
+   "in_white": 222.0,
+   "out_black": 17.0,
+   "out_white": 242.0,
+   "gamma": 1.369
+  }
+ },
+ {
+  "id": "12-jump",
+  "scene": "S2>3 jump",
+  "t0": 17.33,
+  "t1": 18.43,
+  "dim": false,
+  "touched": false,
+  "before": {
+   "black": 15.0,
+   "white": 233.0,
+   "mean": 152.6
+  },
+  "after_mid": {
+   "black": 9.0,
+   "white": 234.0,
+   "mean": 152.5
+  },
+  "levels": null
+ },
+ {
+  "id": "13-01a",
+  "scene": "S3",
+  "t0": 18.43,
+  "t1": 20.37,
+  "dim": false,
+  "touched": false,
+  "before": {
+   "black": 10.0,
+   "white": 250.0,
+   "mean": 135.6
+  },
+  "after_mid": {
+   "black": 7.0,
+   "white": 250.0,
+   "mean": 135.6
+  },
+  "levels": null
+ },
+ {
+  "id": "14-02f",
+  "scene": "S3",
+  "t0": 20.37,
+  "t1": 22.37,
+  "dim": false,
+  "touched": false,
+  "before": {
+   "black": 19.0,
+   "white": 247.0,
+   "mean": 153.4
+  },
+  "after_mid": {
+   "black": 14.0,
+   "white": 247.0,
+   "mean": 153.3
+  },
+  "levels": null
+ },
+ {
+  "id": "15-02bc",
+  "scene": "S3",
+  "t0": 22.37,
+  "t1": 24.37,
+  "dim": false,
+  "touched": false,
+  "before": {
+   "black": 18.0,
+   "white": 239.0,
+   "mean": 166.2
+  },
+  "after_mid": {
+   "black": 5.0,
+   "white": 239.0,
+   "mean": 166.3
+  },
+  "levels": null
+ },
+ {
+  "id": "16-03a",
+  "scene": "S3",
+  "t0": 24.37,
+  "t1": 26.83,
+  "dim": false,
+  "touched": false,
+  "before": {
+   "black": 7.0,
+   "white": 246.0,
+   "mean": 137.0
+  },
+  "after_mid": {
+   "black": 3.0,
+   "white": 247.0,
+   "mean": 136.9
+  },
+  "levels": null
+ },
+ {
+  "id": "17-03ccu",
+  "scene": "S3",
+  "t0": 26.83,
+  "t1": 29.37,
+  "dim": false,
+  "touched": true,
+  "before": {
+   "black": 1.0,
+   "white": 211.0,
+   "mean": 122.4
+  },
+  "after_mid": {
+   "black": 1.0,
+   "white": 234.0,
+   "mean": 121.4
+  },
+  "levels": {
+   "space": "Lab L (OpenCV 0-255)",
+   "in_black": 1.0,
+   "in_white": 211.0,
+   "out_black": 1.0,
+   "out_white": 242.0,
+   "gamma": 1.325
+  }
+ },
+ {
+  "id": "18-03b",
+  "scene": "S3",
+  "t0": 29.37,
+  "t1": 32.07,
+  "dim": false,
+  "touched": false,
+  "before": {
+   "black": 18.0,
+   "white": 247.0,
+   "mean": 153.4
+  },
+  "after_mid": {
+   "black": 14.0,
+   "white": 247.0,
+   "mean": 153.2
+  },
+  "levels": null
+ },
+ {
+  "id": "19-04fg",
+  "scene": "S3",
+  "t0": 32.07,
+  "t1": 33.7,
+  "dim": false,
+  "touched": false,
+  "before": {
+   "black": 0.0,
+   "white": 252.0,
+   "mean": 135.0
+  },
+  "after_mid": {
+   "black": 0.0,
+   "white": 252.0,
+   "mean": 135.1
+  },
+  "levels": null
+ },
+ {
+  "id": "20-04c",
+  "scene": "S3",
+  "t0": 33.7,
+  "t1": 35.43,
+  "dim": false,
+  "touched": false,
+  "before": {
+   "black": 16.0,
+   "white": 244.0,
+   "mean": 146.3
+  },
+  "after_mid": {
+   "black": 9.0,
+   "white": 246.0,
+   "mean": 146.0
+  },
+  "levels": null
+ },
+ {
+  "id": "21-05cu",
+  "scene": "S3",
+  "t0": 35.43,
+  "t1": 41.17,
+  "dim": false,
+  "touched": false,
+  "before": {
+   "black": 7.0,
+   "white": 252.0,
+   "mean": 128.8
+  },
+  "after_mid": {
+   "black": 5.0,
+   "white": 252.0,
+   "mean": 128.7
+  },
+  "levels": null
+ },
+ {
+  "id": "22-s4-1b",
+  "scene": "S4",
+  "t0": 41.17,
+  "t1": 42.53,
+  "dim": false,
+  "touched": true,
+  "before": {
+   "black": 10.0,
+   "white": 202.0,
+   "mean": 130.0
+  },
+  "after_mid": {
+   "black": 10.0,
+   "white": 235.0,
+   "mean": 130.4
+  },
+  "levels": {
+   "space": "Lab L (OpenCV 0-255)",
+   "in_black": 10.0,
+   "in_white": 202.0,
+   "out_black": 10.0,
+   "out_white": 242.0,
+   "gamma": 1.548
+  }
+ },
+ {
+  "id": "23-s4-1b",
+  "scene": "S4",
+  "t0": 42.53,
+  "t1": 43.83,
+  "dim": false,
+  "touched": false,
+  "before": {
+   "black": 62.0,
+   "white": 224.0,
+   "mean": 129.7
+  },
+  "after_mid": {
+   "black": 62.0,
+   "white": 224.0,
+   "mean": 129.6
+  },
+  "levels": null
+ },
+ {
+  "id": "24-s4-2",
+  "scene": "S4",
+  "t0": 43.83,
+  "t1": 46.83,
+  "dim": false,
+  "touched": false,
+  "before": {
+   "black": 5.0,
+   "white": 248.0,
+   "mean": 128.2
+  },
+  "after_mid": {
+   "black": 1.0,
+   "white": 250.0,
+   "mean": 128.1
+  },
+  "levels": null
+ },
+ {
+  "id": "25-s4-3",
+  "scene": "S4",
+  "t0": 46.83,
+  "t1": 52.7,
+  "dim": false,
+  "touched": false,
+  "before": {
+   "black": 8.0,
+   "white": 250.0,
+   "mean": 151.4
+  },
+  "after_mid": {
+   "black": 3.0,
+   "white": 250.0,
+   "mean": 151.1
+  },
+  "levels": null
+ },
+ {
+  "id": "26-s5-1",
+  "scene": "S5",
+  "t0": 52.7,
+  "t1": 53.9,
+  "dim": false,
+  "touched": false,
+  "before": {
+   "black": 18.0,
+   "white": 233.0,
+   "mean": 141.9
+  },
+  "after_mid": {
+   "black": 9.0,
+   "white": 233.0,
+   "mean": 135.4
+  },
+  "levels": null
+ },
+ {
+  "id": "27-s5-2",
+  "scene": "S5",
+  "t0": 53.9,
+  "t1": 57.0,
+  "dim": true,
+  "touched": false,
+  "before": {
+   "black": 5.0,
+   "white": 212.0,
+   "mean": 84.2
+  },
+  "after_mid": {
+   "black": 2.0,
+   "white": 214.0,
+   "mean": 84.4
+  },
+  "levels": null
+ },
+ {
+  "id": "28-s5-3",
+  "scene": "S5",
+  "t0": 57.0,
+  "t1": 61.43,
+  "dim": true,
+  "touched": false,
+  "before": {
+   "black": 1.0,
+   "white": 211.0,
+   "mean": 95.3
+  },
+  "after_mid": {
+   "black": 0.0,
+   "white": 211.0,
+   "mean": 95.1
+  },
+  "levels": null
+ },
+ {
+  "id": "29-s5-4",
+  "scene": "S5",
+  "t0": 61.43,
+  "t1": 66.67,
+  "dim": false,
+  "touched": false,
+  "before": {
+   "black": 16.0,
+   "white": 229.0,
+   "mean": 135.3
+  },
+  "after_mid": {
+   "black": 9.0,
+   "white": 230.0,
+   "mean": 135.1
+  },
+  "levels": null
+ },
+ {
+  "id": "30-s5-5",
+  "scene": "S5",
+  "t0": 66.67,
+  "t1": 68.47,
+  "dim": false,
+  "touched": true,
+  "before": {
+   "black": 8.0,
+   "white": 209.0,
+   "mean": 122.3
+  },
+  "after_mid": {
+   "black": 8.0,
+   "white": 234.0,
+   "mean": 120.8
+  },
+  "levels": {
+   "space": "Lab L (OpenCV 0-255)",
+   "in_black": 8.0,
+   "in_white": 209.0,
+   "out_black": 8.0,
+   "out_white": 242.0,
+   "gamma": 1.365
+  }
+ },
+ {
+  "id": "31-s5-6",
+  "scene": "S5",
+  "t0": 68.47,
+  "t1": 68.87,
+  "dim": false,
+  "touched": true,
+  "before": {
+   "black": 24.0,
+   "white": 219.0,
+   "mean": 127.3
+  },
+  "after_mid": {
+   "black": 24.0,
+   "white": 237.0,
+   "mean": 126.5
+  },
+  "levels": {
+   "space": "Lab L (OpenCV 0-255)",
+   "in_black": 24.0,
+   "in_white": 219.0,
+   "out_black": 24.0,
+   "out_white": 242.0,
+   "gamma": 1.208
+  }
+ },
+ {
+  "id": "32-s5-6",
+  "scene": "S5",
+  "t0": 68.87,
+  "t1": 71.43,
+  "dim": false,
+  "touched": true,
+  "before": {
+   "black": 15.0,
+   "white": 209.0,
+   "mean": 117.2
+  },
+  "after_mid": {
+   "black": 15.0,
+   "white": 239.0,
+   "mean": 116.3
+  },
+  "levels": {
+   "space": "Lab L (OpenCV 0-255)",
+   "in_black": 15.0,
+   "in_white": 209.0,
+   "out_black": 15.0,
+   "out_white": 242.0,
+   "gamma": 1.294
+  }
+ },
+ {
+  "id": "33-hook",
+  "scene": "S6",
+  "t0": 71.43,
+  "t1": 71.93,
+  "dim": true,
+  "touched": true,
+  "before": {
+   "black": 32.0,
+   "white": 206.0,
+   "mean": 109.7
+  },
+  "after_mid": {
+   "black": 12.0,
+   "white": 206.0,
+   "mean": 109.0
+  },
+  "levels": {
+   "space": "Lab L (OpenCV 0-255)",
+   "in_black": 32.0,
+   "in_white": 206.0,
+   "out_black": 12.0,
+   "out_white": 206.0,
+   "gamma": 0.826
+  }
+ },
+ {
+  "id": "34-hook",
+  "scene": "S6",
+  "t0": 71.93,
+  "t1": 72.63,
+  "dim": true,
+  "touched": true,
+  "before": {
+   "black": 33.0,
+   "white": 170.0,
+   "mean": 100.4
+  },
+  "after_mid": {
+   "black": 12.0,
+   "white": 214.0,
+   "mean": 100.0
+  },
+  "levels": {
+   "space": "Lab L (OpenCV 0-255)",
+   "in_black": 33.0,
+   "in_white": 170.0,
+   "out_black": 12.0,
+   "out_white": 222.0,
+   "gamma": 1.259
+  }
+ },
+ {
+  "id": "35-hook",
+  "scene": "S6",
+  "t0": 72.63,
+  "t1": 72.93,
+  "dim": true,
+  "touched": true,
+  "before": {
+   "black": 31.0,
+   "white": 194.0,
+   "mean": 105.6
+  },
+  "after_mid": {
+   "black": 12.0,
+   "white": 217.0,
+   "mean": 104.8
+  },
+  "levels": {
+   "space": "Lab L (OpenCV 0-255)",
+   "in_black": 31.0,
+   "in_white": 194.0,
+   "out_black": 12.0,
+   "out_white": 222.0,
+   "gamma": 1.038
+  }
+ },
+ {
+  "id": "36-hook",
+  "scene": "S6",
+  "t0": 72.93,
+  "t1": 73.47,
+  "dim": true,
+  "touched": true,
+  "before": {
+   "black": 26.0,
+   "white": 202.0,
+   "mean": 110.0
+  },
+  "after_mid": {
+   "black": 12.0,
+   "white": 222.0,
+   "mean": 109.1
+  },
+  "levels": {
+   "space": "Lab L (OpenCV 0-255)",
+   "in_black": 26.0,
+   "in_white": 202.0,
+   "out_black": 12.0,
+   "out_white": 222.0,
+   "gamma": 1.034
+  }
+ },
+ {
+  "id": "37-hook",
+  "scene": "S6",
+  "t0": 73.47,
+  "t1": 74.27,
+  "dim": true,
+  "touched": true,
+  "before": {
+   "black": 24.0,
+   "white": 169.0,
+   "mean": 81.0
+  },
+  "after_mid": {
+   "black": 24.0,
+   "white": 222.0,
+   "mean": 80.3
+  },
+  "levels": {
+   "space": "Lab L (OpenCV 0-255)",
+   "in_black": 24.0,
+   "in_white": 169.0,
+   "out_black": 24.0,
+   "out_white": 222.0,
+   "gamma": 1.384
+  }
+ },
+ {
+  "id": "38-v7c-as-built",
+  "scene": "S6",
+  "t0": 74.27,
+  "t1": 76.83,
+  "dim": true,
+  "touched": false,
+  "before": {
+   "black": 9.0,
+   "white": 206.0,
+   "mean": 118.9
+  },
+  "after_mid": {
+   "black": 3.0,
+   "white": 207.0,
+   "mean": 118.7
+  },
+  "levels": null
+ },
+ {
+  "id": "39-v7c-as-built",
+  "scene": "S6",
+  "t0": 76.83,
+  "t1": 77.8,
+  "dim": true,
+  "touched": false,
+  "before": {
+   "black": 32.0,
+   "white": 214.0,
+   "mean": 146.4
+  },
+  "after_mid": {
+   "black": 23.0,
+   "white": 215.0,
+   "mean": 145.0
+  },
+  "levels": null
+ },
+ {
+  "id": "40-s7-1",
+  "scene": "S7",
+  "t0": 77.8,
+  "t1": 80.87,
+  "dim": true,
+  "touched": true,
+  "before": {
+   "black": 24.0,
+   "white": 167.0,
+   "mean": 80.7
+  },
+  "after_mid": {
+   "black": 24.0,
+   "white": 220.0,
+   "mean": 80.3
+  },
+  "levels": {
+   "space": "Lab L (OpenCV 0-255)",
+   "in_black": 24.0,
+   "in_white": 167.0,
+   "out_black": 24.0,
+   "out_white": 222.0,
+   "gamma": 1.409
+  }
+ },
+ {
+  "id": "41-s7-cu",
+  "scene": "S7",
+  "t0": 80.87,
+  "t1": 85.93,
+  "dim": true,
+  "touched": false,
+  "before": {
+   "black": 15.0,
+   "white": 229.0,
+   "mean": 106.1
+  },
+  "after_mid": {
+   "black": 7.0,
+   "white": 236.0,
+   "mean": 105.8
+  },
+  "levels": null
+ },
+ {
+  "id": "42-s8-2",
+  "scene": "S8",
+  "t0": 85.93,
+  "t1": 87.93,
+  "dim": true,
+  "touched": false,
+  "before": {
+   "black": 19.0,
+   "white": 214.0,
+   "mean": 125.2
+  },
+  "after_mid": {
+   "black": 14.0,
+   "white": 220.0,
+   "mean": 125.0
+  },
+  "levels": null
+ },
+ {
+  "id": "43-s8-3",
+  "scene": "S8",
+  "t0": 87.93,
+  "t1": 89.23,
+  "dim": true,
+  "touched": true,
+  "before": {
+   "black": 12.0,
+   "white": 197.0,
+   "mean": 87.5
+  },
+  "after_mid": {
+   "black": 12.0,
+   "white": 217.0,
+   "mean": 84.6
+  },
+  "levels": {
+   "space": "Lab L (OpenCV 0-255)",
+   "in_black": 12.0,
+   "in_white": 197.0,
+   "out_black": 12.0,
+   "out_white": 222.0,
+   "gamma": 1.158
+  }
+ },
+ {
+  "id": "44-s8-4",
+  "scene": "S8",
+  "t0": 89.23,
+  "t1": 90.23,
+  "dim": true,
+  "touched": false,
+  "before": {
+   "black": 23.0,
+   "white": 236.0,
+   "mean": 120.2
+  },
+  "after_mid": {
+   "black": 18.0,
+   "white": 240.0,
+   "mean": 120.4
+  },
+  "levels": null
+ },
+ {
+  "id": "45-s8-5",
+  "scene": "S8",
+  "t0": 90.23,
+  "t1": 91.67,
+  "dim": true,
+  "touched": false,
+  "before": {
+   "black": 9.0,
+   "white": 220.0,
+   "mean": 102.6
+  },
+  "after_mid": {
+   "black": 3.0,
+   "white": 223.0,
+   "mean": 102.5
+  },
+  "levels": null
+ },
+ {
+  "id": "46-s8-4b",
+  "scene": "S8",
+  "t0": 91.67,
+  "t1": 93.67,
+  "dim": true,
+  "touched": false,
+  "before": {
+   "black": 23.0,
+   "white": 237.0,
+   "mean": 120.6
+  },
+  "after_mid": {
+   "black": 18.0,
+   "white": 241.0,
+   "mean": 120.7
+  },
+  "levels": null
+ },
+ {
+  "id": "47-s8-6",
+  "scene": "S8",
+  "t0": 93.67,
+  "t1": 96.07,
+  "dim": true,
+  "touched": false,
+  "before": {
+   "black": 5.0,
+   "white": 213.0,
+   "mean": 98.3
+  },
+  "after_mid": {
+   "black": 1.0,
+   "white": 216.0,
+   "mean": 98.8
+  },
+  "levels": null
+ },
+ {
+  "id": "48-s8-7",
+  "scene": "S8",
+  "t0": 96.07,
+  "t1": 98.2,
+  "dim": true,
+  "touched": false,
+  "before": {
+   "black": 23.0,
+   "white": 236.0,
+   "mean": 120.6
+  },
+  "after_mid": {
+   "black": 18.0,
+   "white": 240.0,
+   "mean": 120.8
+  },
+  "levels": null
+ },
+ {
+  "id": "49-s9-1",
+  "scene": "S9",
+  "t0": 98.2,
+  "t1": 100.7,
+  "dim": false,
+  "touched": false,
+  "before": {
+   "black": 8.0,
+   "white": 252.0,
+   "mean": 130.8
+  },
+  "after_mid": {
+   "black": 3.0,
+   "white": 252.0,
+   "mean": 130.7
+  },
+  "levels": null
+ },
+ {
+  "id": "50-s9-2",
+  "scene": "S9",
+  "t0": 100.7,
+  "t1": 103.43,
+  "dim": false,
+  "touched": true,
+  "before": {
+   "black": 32.0,
+   "white": 226.0,
+   "mean": 136.2
+  },
+  "after_mid": {
+   "black": 12.0,
+   "white": 226.0,
+   "mean": 135.6
+  },
+  "levels": {
+   "space": "Lab L (OpenCV 0-255)",
+   "in_black": 32.0,
+   "in_white": 226.0,
+   "out_black": 12.0,
+   "out_white": 226.0,
+   "gamma": 0.858
+  }
+ },
+ {
+  "id": "51-s9-3",
+  "scene": "S9",
+  "t0": 103.43,
+  "t1": 108.53,
+  "dim": false,
+  "touched": false,
+  "before": {
+   "black": 8.0,
+   "white": 252.0,
+   "mean": 130.5
+  },
+  "after_mid": {
+   "black": 2.0,
+   "white": 252.0,
+   "mean": 130.2
+  },
+  "levels": null
+ },
+ {
+  "id": "52-s9-4",
+  "scene": "S9",
+  "t0": 108.53,
+  "t1": 115.33,
+  "dim": false,
+  "touched": false,
+  "before": {
+   "black": 2.0,
+   "white": 248.0,
+   "mean": 118.0
+  },
+  "after_mid": {
+   "black": 0.0,
+   "white": 248.0,
+   "mean": 118.0
+  },
+  "levels": null
+ },
+ {
+  "id": "53-s9-5",
+  "scene": "S9",
+  "t0": 115.33,
+  "t1": 117.17,
+  "dim": false,
+  "touched": false,
+  "before": {
+   "black": 14.0,
+   "white": 251.0,
+   "mean": 128.4
+  },
+  "after_mid": {
+   "black": 7.0,
+   "white": 251.0,
+   "mean": 128.3
+  },
+  "levels": null
+ },
+ {
+  "id": "54-s10-1",
+  "scene": "S10",
+  "t0": 117.17,
+  "t1": 118.03,
+  "dim": true,
+  "touched": false,
+  "before": {
+   "black": 9.0,
+   "white": 206.0,
+   "mean": 96.8
+  },
+  "after_mid": {
+   "black": 5.0,
+   "white": 209.0,
+   "mean": 97.1
+  },
+  "levels": null
+ },
+ {
+  "id": "55-s10-2",
+  "scene": "S10",
+  "t0": 118.03,
+  "t1": 119.03,
+  "dim": true,
+  "touched": false,
+  "before": {
+   "black": 12.0,
+   "white": 209.0,
+   "mean": 137.2
+  },
+  "after_mid": {
+   "black": 7.0,
+   "white": 210.0,
+   "mean": 137.1
+  },
+  "levels": null
+ },
+ {
+  "id": "56-s10-3",
+  "scene": "S10",
+  "t0": 119.03,
+  "t1": 121.03,
+  "dim": true,
+  "touched": false,
+  "before": {
+   "black": 5.0,
+   "white": 217.0,
+   "mean": 97.0
+  },
+  "after_mid": {
+   "black": 2.0,
+   "white": 221.0,
+   "mean": 97.4
+  },
+  "levels": null
+ },
+ {
+  "id": "57-s10-4",
+  "scene": "S10",
+  "t0": 121.03,
+  "t1": 124.0,
+  "dim": true,
+  "touched": true,
+  "before": {
+   "black": 33.0,
+   "white": 214.0,
+   "mean": 117.7
+  },
+  "after_mid": {
+   "black": 12.0,
+   "white": 214.0,
+   "mean": 116.8
+  },
+  "levels": {
+   "space": "Lab L (OpenCV 0-255)",
+   "in_black": 33.0,
+   "in_white": 214.0,
+   "out_black": 12.0,
+   "out_white": 214.0,
+   "gamma": 0.826
+  }
+ },
+ {
+  "id": "58-s10-6",
+  "scene": "S10",
+  "t0": 124.0,
+  "t1": 125.9,
+  "dim": true,
+  "touched": true,
+  "before": {
+   "black": 38.0,
+   "white": 211.0,
+   "mean": 124.3
+  },
+  "after_mid": {
+   "black": 12.0,
+   "white": 211.0,
+   "mean": 123.0
+  },
+  "levels": {
+   "space": "Lab L (OpenCV 0-255)",
+   "in_black": 38.0,
+   "in_white": 211.0,
+   "out_black": 12.0,
+   "out_white": 211.0,
+   "gamma": 0.793
+  }
+ },
+ {
+  "id": "59-s10-7",
+  "scene": "S10",
+  "t0": 125.9,
+  "t1": 127.4,
+  "dim": true,
+  "touched": false,
+  "before": {
+   "black": 9.0,
+   "white": 207.0,
+   "mean": 96.2
+  },
+  "after_mid": {
+   "black": 8.0,
+   "white": 209.0,
+   "mean": 96.5
+  },
+  "levels": null
+ },
+ {
+  "id": "60-s10-8",
+  "scene": "S10",
+  "t0": 127.4,
+  "t1": 130.3,
+  "dim": true,
+  "touched": false,
+  "before": {
+   "black": 6.0,
+   "white": 231.0,
+   "mean": 104.0
+  },
+  "after_mid": {
+   "black": 3.0,
+   "white": 230.0,
+   "mean": 103.5
+  },
+  "levels": null
+ },
+ {
+  "id": "61-s10-9",
+  "scene": "S10",
+  "t0": 130.3,
+  "t1": 133.77,
+  "dim": true,
+  "touched": true,
+  "before": {
+   "black": 25.0,
+   "white": 229.0,
+   "mean": 120.9
+  },
+  "after_mid": {
+   "black": 12.0,
+   "white": 229.0,
+   "mean": 120.7
+  },
+  "levels": {
+   "space": "Lab L (OpenCV 0-255)",
+   "in_black": 25.0,
+   "in_white": 229.0,
+   "out_black": 12.0,
+   "out_white": 229.0,
+   "gamma": 0.891
+  }
+ },
+ {
+  "id": "62-s10-10",
+  "scene": "S10",
+  "t0": 133.77,
+  "t1": 138.97,
+  "dim": true,
+  "touched": false,
+  "before": {
+   "black": 7.0,
+   "white": 230.0,
+   "mean": 105.0
+  },
+  "after_mid": {
+   "black": 5.0,
+   "white": 232.0,
+   "mean": 105.3
+  },
+  "levels": null
+ },
+ {
+  "id": "63-s10-11",
+  "scene": "S10",
+  "t0": 138.97,
+  "t1": 143.67,
+  "dim": true,
+  "touched": false,
+  "before": {
+   "black": 8.0,
+   "white": 213.0,
+   "mean": 103.7
+  },
+  "after_mid": {
+   "black": 6.0,
+   "white": 213.0,
+   "mean": 103.1
+  },
+  "levels": null
+ },
+ {
+  "id": "64-s10-12",
+  "scene": "S10",
+  "t0": 143.67,
+  "t1": 148.6,
+  "dim": true,
+  "touched": true,
+  "before": {
+   "black": 26.0,
+   "white": 226.0,
+   "mean": 122.2
+  },
+  "after_mid": {
+   "black": 12.0,
+   "white": 226.0,
+   "mean": 123.5
+  },
+  "levels": {
+   "space": "Lab L (OpenCV 0-255)",
+   "in_black": 26.0,
+   "in_white": 226.0,
+   "out_black": 12.0,
+   "out_white": 226.0,
+   "gamma": 0.88
+  }
+ },
+ {
+  "id": "65-s10-13",
+  "scene": "S10",
+  "t0": 148.6,
+  "t1": 150.2,
+  "dim": true,
+  "touched": false,
+  "before": {
+   "black": 29.0,
+   "white": 208.0,
+   "mean": 151.9
+  },
+  "after_mid": {
+   "black": 30.0,
+   "white": 208.0,
+   "mean": 151.8
+  },
+  "levels": null
+ },
+ {
+  "id": "66-s10-14",
+  "scene": "S10",
+  "t0": 150.2,
+  "t1": 153.6,
+  "dim": true,
+  "touched": false,
+  "before": {
+   "black": 11.0,
+   "white": 217.0,
+   "mean": 111.2
+  },
+  "after_mid": {
+   "black": 9.0,
+   "white": 221.0,
+   "mean": 110.8
+  },
+  "levels": null
+ },
+ {
+  "id": "67-s10-15",
+  "scene": "S10",
+  "t0": 153.6,
+  "t1": 158.63,
+  "dim": true,
+  "touched": false,
+  "before": {
+   "black": 8.0,
+   "white": 214.0,
+   "mean": 105.9
+  },
+  "after_mid": {
+   "black": 6.0,
+   "white": 218.0,
+   "mean": 104.8
+  },
+  "levels": null
+ },
+ {
+  "id": "68-s10-16",
+  "scene": "S10",
+  "t0": 158.63,
+  "t1": 161.03,
+  "dim": true,
+  "touched": true,
+  "before": {
+   "black": 37.0,
+   "white": 225.0,
+   "mean": 138.5
+  },
+  "after_mid": {
+   "black": 14.0,
+   "white": 225.0,
+   "mean": 138.6
+  },
+  "levels": {
+   "space": "Lab L (OpenCV 0-255)",
+   "in_black": 37.0,
+   "in_white": 225.0,
+   "out_black": 12.0,
+   "out_white": 225.0,
+   "gamma": 0.816
+  }
+ },
+ {
+  "id": "69-s10-17",
+  "scene": "S10",
+  "t0": 161.03,
+  "t1": 166.03,
+  "dim": true,
+  "touched": false,
+  "before": {
+   "black": 15.0,
+   "white": 211.0,
+   "mean": 112.1
+  },
+  "after_mid": {
+   "black": 12.0,
+   "white": 213.0,
+   "mean": 112.3
+  },
+  "levels": null
+ }
+]

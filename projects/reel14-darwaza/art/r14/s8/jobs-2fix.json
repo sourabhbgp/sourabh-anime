@@ -1,0 +1,33 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "bumpA",
+   "refs": [
+    "projects/reel14-darwaza/art/r14/s8/norm/k2A2.png",
+    "projects/reel14-darwaza/art/r14/s8/norm/k042.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14/s8/raw/bumpA.png",
+   "prompt": "Edit image 1. Keep EVERYTHING identical, pixel for pixel. Change ONLY the bump on her LEFT forehead above her left eyebrow: make it look like the bump in image 2: a raised, swollen, fresh RED and pink bump the size of a large coin, with a small dark scab starting in its centre; not purple, not dark, no blood, no bandage. Same place, same size, nothing else changes."
+  },
+  {
+   "id": "bumpC",
+   "refs": [
+    "projects/reel14-darwaza/art/r14/s8/comp/m2C-a.png",
+    "projects/reel14-darwaza/art/r14/s8/norm/k042.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14/s8/raw/bumpC.png",
+   "prompt": "Edit image 1. Keep EVERYTHING identical, pixel for pixel. Change ONLY the bump on her LEFT forehead above her left eyebrow: make it look like the bump in image 2: a raised, swollen, fresh RED and pink bump the size of a large coin, with a small dark scab starting in its centre; not purple, not dark, no blood, no bandage. Same place, same size, nothing else changes."
+  },
+  {
+   "id": "blinkC",
+   "refs": [
+    "projects/reel14-darwaza/art/r14/s8/comp/m2C-a.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14/s8/raw/blinkC.png",
+   "prompt": "Edit image 1. Keep EVERYTHING identical, pixel for pixel: head, hair, brows, bump, mouth, smile, hands, shoe, room. Change ONLY her EYES: she BLINKS: both upper eyelids are fully closed, the closed lid lines curving gently DOWN with the lashes along them (a soft natural blink, not squeezed, no crescent smile-eyes, no lines added). The brows stay exactly where they are."
+  }
+ ]
+}

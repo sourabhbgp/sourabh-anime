@@ -1,0 +1,358 @@
+{
+ "removed_frames": 422,
+ "removed_samples": 675200,
+ "length_s": 138.6,
+ "cuts_new_frame_shift": [
+  [
+   1575,
+   17
+  ],
+  [
+   1635,
+   114
+  ],
+  [
+   1833,
+   227
+  ],
+  [
+   1926,
+   329
+  ],
+  [
+   2209,
+   344
+  ],
+  [
+   2802,
+   395
+  ],
+  [
+   2877,
+   410
+  ],
+  [
+   3683,
+   422
+  ]
+ ],
+ "voice_joins": [
+  {
+   "new_s": 52.5,
+   "pre_dbfs": -240.0,
+   "post_dbfs": -240.0
+  },
+  {
+   "new_s": 54.511,
+   "pre_dbfs": -240.0,
+   "post_dbfs": -240.0
+  },
+  {
+   "new_s": 61.1,
+   "pre_dbfs": -80.2,
+   "post_dbfs": -80.6
+  },
+  {
+   "new_s": 64.2,
+   "pre_dbfs": -240.0,
+   "post_dbfs": -240.0
+  },
+  {
+   "new_s": 73.633,
+   "pre_dbfs": -70.1,
+   "post_dbfs": -102.7
+  },
+  {
+   "new_s": 93.4,
+   "pre_dbfs": -240.0,
+   "post_dbfs": -240.0
+  },
+  {
+   "new_s": 95.733,
+   "pre_dbfs": -240.0,
+   "post_dbfs": -240.0
+  },
+  {
+   "new_s": 122.767,
+   "pre_dbfs": -240.0,
+   "post_dbfs": -240.0
+  }
+ ],
+ "scene_joins": [
+  {
+   "new_s": 52.5,
+   "shift_f": 17.0,
+   "xf_ms": 150
+  },
+  {
+   "new_s": 54.5,
+   "shift_f": 114.0,
+   "xf_ms": 20
+  },
+  {
+   "new_s": 61.1,
+   "shift_f": 227.0,
+   "xf_ms": 200
+  },
+  {
+   "new_s": 64.12,
+   "shift_f": 329.0,
+   "xf_ms": 120
+  },
+  {
+   "new_s": 73.633,
+   "shift_f": 344.0,
+   "xf_ms": 200
+  },
+  {
+   "new_s": 93.333,
+   "shift_f": 395.0,
+   "xf_ms": 100
+  },
+  {
+   "new_s": 95.55,
+   "shift_f": 410.0,
+   "xf_ms": 200
+  },
+  {
+   "new_s": 122.767,
+   "shift_f": 422.0,
+   "xf_ms": 150
+  }
+ ],
+ "thud": {
+  "new_s": 54.6,
+  "source": "sound/hook/stems/r6/fx.wav 1.53-2.43 s",
+  "lp_hz": 650,
+  "gain_db": -12.3,
+  "peak_dbfs": -10.6
+ },
+ "music_joins": [
+  {
+   "new_s": 52.1,
+   "old_s": 52.1,
+   "removed_f": 17,
+   "spec": 1.47,
+   "level_before_db": -20.8,
+   "level_after_db": -21.5,
+   "pitch_hz": [
+    422,
+    422
+   ],
+   "xf_ms": 600,
+   "why": "A into A, in scene 5's fade before the age-change wide (M1)"
+  },
+  {
+   "new_s": 54.5,
+   "removed_f": 97,
+   "why": "score silent after its fade: S5 wide tail + the hook echo (M2, on C2)"
+  },
+  {
+   "new_s": 66.66,
+   "old_s": 70.46,
+   "removed_f": 215,
+   "spec": 1.211,
+   "level_before_db": -25.4,
+   "level_after_db": -27.2,
+   "pitch_hz": [
+    328,
+    334
+   ],
+   "xf_ms": 600,
+   "why": "E into E, 0.13 s before the gate cut: the scene 7 lines and the polish (M3)"
+  },
+  {
+   "new_s": 74.373,
+   "old_s": 85.34,
+   "removed_f": 15,
+   "spec": 1.235,
+   "level_before_db": -22.4,
+   "level_after_db": -22.3,
+   "pitch_hz": [
+    434,
+    422
+   ],
+   "xf_ms": 600,
+   "why": "A into G#-A, under her alone at the gate (M5)"
+  },
+  {
+   "new_s": 93.4,
+   "removed_f": 51,
+   "why": "score silent: corridor tail + S10 opening wide (M6a, on C6)"
+  },
+  {
+   "new_s": 95.9,
+   "removed_f": 15,
+   "why": "score silent: the bell shot (M6b, on C7)"
+  },
+  {
+   "new_s": 123.953,
+   "old_s": 137.62,
+   "removed_f": 12,
+   "spec": 2.877,
+   "level_before_db": -45.7,
+   "level_after_db": -51.5,
+   "pitch_hz": [
+    164,
+    164
+   ],
+   "xf_ms": 400,
+   "why": "in the held chord after the last pulse (137.26), into the duck under his sobs (M7)"
+  }
+ ],
+ "music_worst_dips_db": [
+  [
+   104.0,
+   134.8
+  ],
+  [
+   103.5,
+   133.7
+  ],
+  [
+   104.5,
+   133.7
+  ],
+  [
+   105.0,
+   26.3
+  ],
+  [
+   76.0,
+   19.8
+  ],
+  [
+   54.0,
+   16.5
+  ]
+ ],
+ "chain_old_vs_r14i_db": -49.4,
+ "seam_db": {
+  "at_P0": -159.1,
+  "at_P1": -162.0
+ },
+ "copied_new_s": [
+  51.0,
+  125.953
+ ],
+ "pcm_proof": {
+  "max_abs_diff_before_int24": 0,
+  "max_abs_diff_after_shifted_int24": 0,
+  "voice_after_identical_shifted": true
+ },
+ "new_mix_windows": [
+  {
+   "new_s": [
+    51.0,
+    56.5
+   ],
+   "edge_new_vs_copied_db": [
+    -158.1,
+    -240.0
+   ]
+  },
+  {
+   "new_s": [
+    60.0,
+    67.96
+   ],
+   "edge_new_vs_copied_db": [
+    -153.6,
+    -153.0
+   ]
+  },
+  {
+   "new_s": [
+    72.53,
+    75.68
+   ],
+   "edge_new_vs_copied_db": [
+    -154.8,
+    -148.4
+   ]
+  },
+  {
+   "new_s": [
+    92.28,
+    94.4
+   ],
+   "edge_new_vs_copied_db": [
+    -240.0,
+    -240.0
+   ]
+  },
+  {
+   "new_s": [
+    94.45,
+    96.9
+   ],
+   "edge_new_vs_copied_db": [
+    -240.0,
+    -154.5
+   ]
+  },
+  {
+   "new_s": [
+    121.69,
+    125.16
+   ],
+   "edge_new_vs_copied_db": [
+    -164.6,
+    -157.1
+   ]
+  }
+ ],
+ "new_mix_seconds": 24.65,
+ "copied_spans_vs_r14i_shifted": [
+  {
+   "new_s": [
+    56.5,
+    60.0
+   ],
+   "shift_f": 114,
+   "max_abs_int24": 0
+  },
+  {
+   "new_s": [
+    67.96,
+    72.53
+   ],
+   "shift_f": 329,
+   "max_abs_int24": 0
+  },
+  {
+   "new_s": [
+    75.68,
+    92.28
+   ],
+   "shift_f": 344,
+   "max_abs_int24": 0
+  },
+  {
+   "new_s": [
+    94.4,
+    94.45
+   ],
+   "shift_f": 395,
+   "max_abs_int24": 0
+  },
+  {
+   "new_s": [
+    96.9,
+    121.69
+   ],
+   "shift_f": 410,
+   "max_abs_int24": 0
+  },
+  {
+   "new_s": [
+    125.16,
+    125.95
+   ],
+   "shift_f": 422,
+   "max_abs_int24": 0
+  }
+ ],
+ "lufs_wav": -13.9,
+ "true_peak_wav": -1.9
+}

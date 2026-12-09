@@ -1,0 +1,9 @@
+{"defaults": {"aspect": "9:16"},
+ "jobs": [
+  {"id": "ins13-s1b", "refs": ["projects/reel14-darwaza/video/r14n/parts/n10/art/raw/ins13-s1.png", "projects/reel14-darwaza/video/r14n/parts/n10/art/raw/ins13-s2.png"],
+   "out": "projects/reel14-darwaza/video/r14n/parts/n10/art/raw/ins13-s1b.png",
+   "prompt": "Images 1 and 2 are two frames of an anime insert: a man's hand sliding down a wall under a brass doorbell switch, his coat sleeve with a wristwatch, his shoulder and yellow scarf at the right edge sinking. Draw the frame exactly HALF WAY between image 1 and image 2: the hand half way down between its place in image 1 and its place in image 2, fingertips dragging on the wall, the wrist and watch between the two, the shoulder and scarf at the right edge half way between their heights in the two images. The wall, crack, switch, door frame, light, colours, line weight and framing pixel-identical to image 1. Five fingers. No text."},
+  {"id": "ins13-s2b", "refs": ["projects/reel14-darwaza/video/r14n/parts/n10/art/raw/ins13-s2.png"],
+   "out": "projects/reel14-darwaza/video/r14n/parts/n10/art/raw/ins13-s2b.png",
+   "prompt": "Image 1 is an anime insert: a man's hand near the bottom of a wall under a brass doorbell switch, his shoulder and yellow scarf low at the right edge, as he sinks to his knees. Draw the same frame one moment later: only the tips of two fingers still show at the very bottom edge of the frame, about to leave it; the shoulder and the end of the yellow scarf are almost out of frame at the bottom right corner. The wall, crack, switch, door frame, light, colours, line weight and framing pixel-identical to image 1. No text."}
+ ]}

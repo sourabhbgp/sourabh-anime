@@ -1,0 +1,26 @@
+{
+ "defaults": {
+  "aspect": "9:16",
+  "board": "projects/reel14-darwaza/board"
+ },
+ "jobs": [
+  {
+   "id": "c2-A",
+   "refs": [
+    "projects/reel14-darwaza/art/r14v3/raw/c1-final.png",
+    "projects/reel14-darwaza/board/frames/S3-01a.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14v3/raw/c2-A.png",
+   "prompt": "Edit image 1 in place, a frame of our anime film; the next moment. Keep the camera, framing, open door, hinge, doorway, doormat, porch, garden, threshold strip, every floor tile line, the warm golden late-afternoon sun, leaf shadows and floor reflections EXACTLY as in image 1. The two white sneakers keep EXACTLY the same place, size, angle and shape as in image 1 (side-on, toes pointing left toward the doorway): do not shrink or move them. Change ONLY this: a grown young man now stands IN the two sneakers, facing left toward the open doorway, seen from his LEFT side; the near sneaker is his left foot, the far sneaker his right foot. Both feet flat on the tile with his weight on them, soles flat with soft contact shadows. Feet fully inside: the padded collars hug his ankles, the laces are tied in small neat bows on top, no loose lace ends, nothing on the floor around the shoes. He wears the straight-leg dark-blue jeans of image 2 (plain solid denim, flat cel colour, orange-brown seams). TRUE SCALE: these are big adult feet, so his legs are big too: an AVERAGE-build man (not skinny, not heavy); each jeans leg, seen from the side, is about half as wide as the sneaker is long at the hem (about 290 px wide) and a little wider at the calf, the hem resting on the shoe collar with a small soft break. At this scale the frame shows him from the floor up to about the knees: both lower legs rise straight and vertical out of the top of the frame, the far leg partly hidden behind the near leg. His dark-grey hard-shell spinner suitcase (as in image 2, vertical ribs) stands UPRIGHT on its four small wheels on the floor on his far side, a little behind his heels (picture right of his legs, further from the camera than his feet), partly hidden behind his legs, its body perfectly vertical, its top cut by the top of the frame; all four wheels touch the floor with contact shadows; its right edge stays left of 90 percent of the frame width. Gravity everywhere: nothing leans, nothing floats. Camera level: door, legs and suitcase verticals vertical. Same anime cel style, warm light and contrast as image 1. No hands, no other people, no other objects."
+  },
+  {
+   "id": "c2-B",
+   "refs": [
+    "projects/reel14-darwaza/art/r14v3/raw/c1-final.png",
+    "projects/reel14-darwaza/board/frames/S3-01a.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14v3/raw/c2-B.png",
+   "prompt": "Edit image 1 in place, a frame of our anime film; the next moment. Keep the camera, framing, open door, hinge, doorway, doormat, porch, garden, threshold strip, every floor tile line, the warm golden late-afternoon sun, leaf shadows and floor reflections EXACTLY as in image 1. The two white sneakers keep EXACTLY the same place, size, angle and shape as in image 1 (side-on, toes pointing left toward the doorway): do not shrink or move them. Change ONLY this: a grown young man now stands IN the two sneakers, facing left toward the open doorway, seen from his LEFT side; the near sneaker is his left foot, the far sneaker his right foot. Both feet flat on the tile with his weight on them, soles flat with soft contact shadows. Feet fully inside: the padded collars hug his ankles, the laces are tied in small neat bows on top, no loose lace ends, nothing on the floor around the shoes. He wears the straight-leg dark-blue jeans of image 2 (plain solid denim, flat cel colour, orange-brown seams). TRUE SCALE: these are big adult feet, so his legs are big too: an AVERAGE-build man (not skinny, not heavy); each jeans leg, seen from the side, is about half as wide as the sneaker is long at the hem (about 290 px wide) and a little wider at the calf, the hem resting on the shoe collar with a small soft break. At this scale the frame shows him from the floor up to about the knees: both lower legs rise straight and vertical out of the top of the frame, the far leg partly hidden behind the near leg. His dark-grey hard-shell spinner suitcase (as in image 2, vertical ribs) stands UPRIGHT on its four small wheels on the floor on his far side, a little behind his heels (picture right of his legs, further from the camera than his feet), partly hidden behind his legs, its body perfectly vertical, its top cut by the top of the frame; all four wheels touch the floor with contact shadows; its right edge stays left of 90 percent of the frame width. Gravity everywhere: nothing leans, nothing floats. Camera level: door, legs and suitcase verticals vertical. Same anime cel style, warm light and contrast as image 1. No hands, no other people, no other objects."
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S10-16b-e-A",
+   "prompt": "EDIT image 1 in place (a frame of our film: the old mother in her doorway at dusk, seen from below). Keep EVERYTHING exactly as image 1, pixel for pixel: camera, framing, lamp, door, flowers, bell switch, her head position and tilt, hair, face shape, wrinkles, the bruise, ears, neck, blouse, saree. The head is LOCKED: it does not move or turn. Change ONLY (1) her eyes, eyebrows and mouth, and (2) the fingers of her hand at her chest. (1) Her eyes LIFT from the ground to the far distance at picture RIGHT, level with the horizon, looking down the lane past the man at her feet, searching far away for a small child: both irises move to the picture-RIGHT corners of her eyes and up to the middle of the eye opening, fully visible, eyelids open (never sleepy); her eyebrows lift softly, a little uneven; the face empties: lips parted a little, the lower lip slack, the mouth corners just lifting in a tiny hopeful smile (no teeth). (2) Her fingers twist the loose edge of the pallu: the thumb and first finger roll the cloth edge between them, the cloth edge twisted, the hand in the same place. Eyes dry, no tears, no red under or around the eyes. Same anime drawing style and light as image 1. No text, no labels, no logos, no watermark, no borders.",
+   "refs": [
+    "projects/reel14-darwaza/art/r14/s10b/comp/S10-16a-e.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14/s10b/raw/S10-16b-e-A.png"
+  },
+  {
+   "id": "S10-16b-e-B",
+   "prompt": "EDIT image 1 in place (a frame of our film: the old mother in her doorway at dusk, seen from below). Keep EVERYTHING exactly as image 1, pixel for pixel: camera, framing, lamp, door, flowers, bell switch, her head position and tilt, hair, face shape, wrinkles, the bruise, ears, neck, blouse, saree. The head is LOCKED: it does not move or turn. Change ONLY (1) her eyes, eyebrows and mouth, and (2) the fingers of her hand at her chest. (1) Her eyes LIFT from the ground to the far distance at picture RIGHT, level with the horizon, looking down the lane past the man at her feet, searching far away for a small child: both irises move to the picture-RIGHT corners of her eyes and up to the middle of the eye opening, fully visible, eyelids open (never sleepy); her eyebrows lift softly, a little uneven; the face empties: lips parted a little, the lower lip slack, the mouth corners just lifting in a tiny hopeful smile (no teeth). (2) Her fingers twist the loose edge of the pallu: the thumb and first finger roll the cloth edge between them, the cloth edge twisted, the hand in the same place. Eyes dry, no tears, no red under or around the eyes. Same anime drawing style and light as image 1. No text, no labels, no logos, no watermark, no borders.",
+   "refs": [
+    "projects/reel14-darwaza/art/r14/s10b/comp/S10-16a-e.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14/s10b/raw/S10-16b-e-B.png"
+  }
+ ]
+}

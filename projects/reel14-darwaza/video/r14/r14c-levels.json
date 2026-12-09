@@ -1,0 +1,54 @@
+{
+ "chroma_s2": 0.85,
+ "bloom_fade": [
+  158,
+  172
+ ],
+ "shots": {
+  "00": {
+   "in_black": 32,
+   "in_white": 206,
+   "out_black": 12.0,
+   "out_white": 206,
+   "gamma": 0.8241,
+   "mid_frame": 8,
+   "mean_L": 108.9
+  },
+  "01": {
+   "in_black": 33,
+   "in_white": 170,
+   "out_black": 12.0,
+   "out_white": 222,
+   "gamma": 1.2575,
+   "mid_frame": 27,
+   "mean_L": 100.01
+  },
+  "02": {
+   "in_black": 31,
+   "in_white": 195,
+   "out_black": 12.0,
+   "out_white": 222,
+   "gamma": 1.0266,
+   "mid_frame": 42,
+   "mean_L": 105.03
+  },
+  "03": {
+   "in_black": 27,
+   "in_white": 201,
+   "out_black": 12.0,
+   "out_white": 222,
+   "gamma": 1.0279,
+   "mid_frame": 71,
+   "mean_L": 108.19
+  },
+  "04": {
+   "in_black": 25,
+   "in_white": 169,
+   "out_black": 12.0,
+   "out_white": 222,
+   "gamma": 1.1974,
+   "mid_frame": 126,
+   "mean_L": 80.35
+  }
+ }
+}

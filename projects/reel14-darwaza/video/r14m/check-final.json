@@ -1,0 +1,53 @@
+{
+ "r14l_frames": 4243,
+ "out_frames": 4231,
+ "outside_frames_differ": 3,
+ "count_mismatch_at_end": false,
+ "ranges": {
+  "[1138,1231) s5-wide-1138-1231.mkv": {
+   "frames": 93,
+   "mean": 1.94,
+   "worst": 2.11
+  },
+  "[1231,1364) s5-close-1231-1364.mkv": {
+   "frames": 133,
+   "mean": 1.86,
+   "worst": 1.99
+  },
+  "[1635,1720) s6-a.mkv": {
+   "frames": 73,
+   "mean": 1.73,
+   "worst": 2.18
+  },
+  "[2343,2857) s9-r14l-2343-2857.mkv": {
+   "frames": 514,
+   "mean": 1.83,
+   "worst": 2.17
+  },
+  "[2917,2962) s10b-r14m-2917-2962.mkv": {
+   "frames": 45,
+   "mean": 1.83,
+   "worst": 2.11
+  },
+  "[3443,3584) s10-r14m-3443-3584.mkv": {
+   "frames": 141,
+   "mean": 1.9,
+   "worst": 2.14
+  },
+  "[3584,3732) s10-r14m-3584-3732.mkv": {
+   "frames": 148,
+   "mean": 1.84,
+   "worst": 2.18
+  },
+  "[3768,3870) s10-r14m-3768-3870.mkv": {
+   "frames": 102,
+   "mean": 1.91,
+   "worst": 2.18
+  },
+  "[4093,4243) s10-r14m-4093-4243.mkv": {
+   "frames": 150,
+   "mean": 1.79,
+   "worst": 2.15
+  }
+ }
+}

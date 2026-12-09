@@ -1,0 +1,15 @@
+{
+ "defaults": {
+  "aspect": "9:16",
+  "board": "projects/reel14-darwaza/board"
+ },
+ "jobs": [
+  {
+   "id": "c2-A4",
+   "resume": "01a256cb-f781-7e33-a0ca-7b7a045ef22a",
+   "edit_last": 1,
+   "out": "projects/reel14-darwaza/art/r14v3/raw/c2-A4.png",
+   "prompt": "Edit the last image in place. Keep the camera, floor, door, light, reflections, the suitcase, the NEAR sneaker and the near leg EXACTLY as they are. Change ONLY the FAR sneaker (picture right, his right foot) and the far leg above it: the far sneaker is drawn about 10 percent too short; both sneakers are the same size, so make the far sneaker as long as it was in the first image of this chat: its toe stays where it is (about 393 px from the left edge) and its heel back reaches about 855 px from the left edge, sole flat on the tile with its contact shadow. The far jeans leg moves right with it so its hem rests on that sneaker's collar above the heel, same width as now, vertical. Nothing else changes."
+  }
+ ]
+}

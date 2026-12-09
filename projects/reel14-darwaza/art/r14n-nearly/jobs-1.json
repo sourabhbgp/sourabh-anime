@@ -1,0 +1,47 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "CAB-mid",
+   "aspect": "1:1",
+   "refs": [
+    "projects/reel14-darwaza/art/r14n-nearly/in/CAB_FACE_g.png",
+    "projects/reel14-darwaza/art/r14n-nearly/in/CAB_FACE_f.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14n-nearly/raw/CAB-mid.png",
+   "prompt": "Edit this exact picture (the first image). Keep everything identical: the same drawing, line art, colours, light, framing, size and position of everything, the same anime style. Do not redraw, restyle, crop, zoom, shift or sharpen anything else. Change ONLY his mouth: he is talking, mid-word, mouth half open: the lips parted about a third as wide as the big laughing mouth in the second image, the upper teeth showing as a thin white band, a little dark mouth inside, a relaxed friendly talking shape (not a laugh, not a shout). The mouth sits in exactly the same place and width as the smile in the first image; the jaw line, chin, cheeks, nose, eyes, eyebrows, hair and jacket stay exactly as they are in the first image. Use the second image only to match how his teeth and mouth are drawn."
+  },
+  {
+   "id": "M55-A1",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel14-darwaza/art/r14n-nearly/in/M55_b.png",
+    "projects/reel14-darwaza/art/r14n-nearly/in/M55_c.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14n-nearly/raw/M55-A1.png",
+   "prompt": "Edit this exact picture (the first image). Keep everything identical: the same drawing, line art, colours, light, framing, size and position of everything, the same anime style. Do not redraw, restyle, crop, zoom, shift or sharpen anything else. Change ONLY her hand, phone and forearm: she has just started lowering the phone from her ear to look at it. The phone is now a third of the way from where it is in the first image toward where it is in the second image: just off her ear, slightly lower and a little away from her cheek, screen still facing her cheek, held in the same hand with the same gold bangle on that wrist. Where the phone and hand no longer cover her ear, cheek and hair, draw her ear (with the small earring), her cheek and her grey-black hair exactly as in the second image. Physics: one arm only (on the right of the picture), five fingers around the same small black phone, the phone rigid and exactly the same size, the forearm joins the elbow and sleeve naturally, no extra hands or phones. Her face, eyes, eyebrows, mouth, braid, sari, the chair, the window and the whole background stay exactly as in the first image."
+  },
+  {
+   "id": "M55-A2",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel14-darwaza/art/r14n-nearly/in/M55_b.png",
+    "projects/reel14-darwaza/art/r14n-nearly/in/M55_c.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14n-nearly/raw/M55-A2.png",
+   "prompt": "Edit this exact picture (the first image). Keep everything identical: the same drawing, line art, colours, light, framing, size and position of everything, the same anime style. Do not redraw, restyle, crop, zoom, shift or sharpen anything else. Change ONLY her hand, phone and forearm: she is lowering the phone from her ear to look at it. The phone is now two thirds of the way from where it is in the first image toward where it is in the second image: below her jaw, in front of her neck and shoulder, the screen starting to turn toward her face, held in the same hand with the same gold bangle on that wrist. Her ear (with the small earring), cheek and grey-black hair are fully visible, drawn exactly as in the second image. Physics: one arm only (on the right of the picture), five fingers around the same small black phone, the phone rigid and exactly the same size, the forearm joins the elbow and sleeve naturally, no extra hands or phones. Her face, eyes, eyebrows, mouth, braid, sari, the chair, the window and the whole background stay exactly as in the first image."
+  },
+  {
+   "id": "AIR-t",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel14-darwaza/art/r14n-nearly/in/AIR_i1.png",
+    "projects/reel14-darwaza/art/r14n-nearly/in/AIR_i2.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14n-nearly/raw/AIR-t.png",
+   "prompt": "Edit this exact picture (the first image). Keep everything identical: the same drawing, line art, colours, light, framing, size and position of everything, the same anime style. Do not redraw, restyle, crop, zoom, shift or sharpen anything else. Change ONLY his head (face, hair and knitted beanie): it is the in-between drawing halfway between the first image and the second image. He is lowering his head from looking up at the falling snow to looking ahead: the chin halfway between the two pictures, eyes halfway (looking up-forward), the same gentle closed smile. The striped grey and yellow knitted beanie is the same beanie, its size and position exactly halfway between its size and position in the two pictures. The phone, the hand holding it at his ear, the scarf, the fur hood, the green jacket, the backpack and the whole airport background stay exactly as in the first image."
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{"defaults": {"aspect": "9:16"},
+ "jobs": [
+  {"id": "chair-plate", "refs": ["projects/reel14-darwaza/board/frames/S4-03c.png", "projects/reel14-darwaza/board/frames/S0-hall-48.png"],
+   "out": "projects/reel14-darwaza/art/r14chair/raw/plate.png",
+   "prompt": "Edit image 1 in place. Remove the woman completely (her body, hair, braid, saree, hands, bangles and the phone) and show the empty room behind her: the empty cream plastic chair with its slatted back and armrests seen from the same angle, the beige wall, the floor tiles, exactly as the empty room in image 2 looks from this camera. Keep EVERYTHING else exactly as in image 1: the same camera, framing and perspective, the wooden window with its slats and green leaves outside, the curtain rod and the cream curtains with the gold leaf pattern, the warm afternoon window light, the small wooden side table with the steel glass and the framed photo of the smiling boy at the same place and size, the ceiling line top left. Same anime cel style, clean outlines, flat colours. No person, no hands, no phone anywhere."}
+ ]}

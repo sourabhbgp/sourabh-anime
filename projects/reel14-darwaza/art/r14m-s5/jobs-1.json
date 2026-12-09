@@ -1,0 +1,163 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "A1-cheek",
+   "refs": [
+    "projects/reel14-darwaza/art/r14m-s5/in/C_FULL.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14m-s5/raw/A1-cheek.png",
+   "prompt": "Edit this exact picture (the first image). Keep everything identical: the same drawing, line art, colours, light, framing, size and position of everything, the same anime style. Do not redraw, restyle, crop, zoom, shift or sharpen anything else. Change ONLY this: he has just started lowering the phone from his ear. The phone is now about a hand's width lower and a little away from his face, held beside his jaw and chin, screen still turned toward his cheek. The wrist and watch come down with it, the elbow drops slightly. Where the hand covered his ear, show his ear and the black hair behind it, drawn like the rest of his hair. Physics: it is the same one arm (his left arm, on the right of the picture, with the black wristwatch on that wrist), five fingers wrapped around the same black phone, the phone is rigid and exactly the same size as before, the forearm joins the elbow and the rolled yellow cuff naturally, no extra hands or phones. His face, eyes, mouth, hair, the black headphones round his neck, the shirt, the chair, the man behind the glass and the whole background stay exactly as they are."
+  },
+  {
+   "id": "A2-chest",
+   "refs": [
+    "projects/reel14-darwaza/art/r14m-s5/in/C_FULL.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14m-s5/raw/A2-chest.png",
+   "prompt": "Edit this exact picture (the first image). Keep everything identical: the same drawing, line art, colours, light, framing, size and position of everything, the same anime style. Do not redraw, restyle, crop, zoom, shift or sharpen anything else. Change ONLY this: he is halfway through lowering the phone from his ear to look at it. The phone is now in front of the middle of his chest, below his chin, screen tilted up toward his face, still in the same hand. The forearm runs down and across from the elbow at his side; the wrist and watch are at chest height. His ear and the hair beside it are visible again, and the headphone cup on his collarbone shows where the arm used to cover it. Physics: it is the same one arm (his left arm, on the right of the picture, with the black wristwatch on that wrist), five fingers wrapped around the same black phone, the phone is rigid and exactly the same size as before, the forearm joins the elbow and the rolled yellow cuff naturally, no extra hands or phones. His face, eyes, mouth, hair, the black headphones round his neck, the shirt, the chair, the man behind the glass and the whole background stay exactly as they are."
+  },
+  {
+   "id": "A3-low",
+   "refs": [
+    "projects/reel14-darwaza/art/r14m-s5/in/C_FULL.png",
+    "projects/reel14-darwaza/art/r14m-s5/in/C3_FULL.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14m-s5/raw/A3-low.png",
+   "prompt": "Edit this exact picture (the first image). Keep everything identical: the same drawing, line art, colours, light, framing, size and position of everything, the same anime style. Do not redraw, restyle, crop, zoom, shift or sharpen anything else. Change ONLY this: he has lowered the phone to look at it and end the call: the phone is held low in front of his stomach, screen up, his thumb on the screen, the hand and phone posed like the hand in the second image (use the second image ONLY for the hand, phone and forearm pose, nothing else). The forearm lies diagonally across his body, the elbow at his side. His ear and the hair beside it are visible, and the headphones on his collarbone show fully where the arm used to cover them, the same headphones as in the first image. Physics: it is the same one arm (his left arm, on the right of the picture, with the black wristwatch on that wrist), five fingers wrapped around the same black phone, the phone is rigid and exactly the same size as before, the forearm joins the elbow and the rolled yellow cuff naturally, no extra hands or phones. His face, eyes, mouth, hair, the black headphones round his neck, the shirt, the chair, the man behind the glass and the whole background stay exactly as they are."
+  },
+  {
+   "id": "F-blink",
+   "refs": [
+    "projects/reel14-darwaza/art/r14m-s5/in/C_FACE.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14m-s5/raw/F-blink.png",
+   "prompt": "Edit this exact picture (the first image). Keep everything identical: the same drawing, line art, colours, light, framing, size and position of everything, the same anime style. Do not redraw, restyle, crop, zoom, shift or sharpen anything else. Change ONLY this: he blinks: both eyes fully closed, the upper eyelids down with the lash line curving down, the same tired dark rings under the eyes. Eyebrows, mouth, face shape, hair, phone and hand stay exactly as they are."
+  },
+  {
+   "id": "F-half",
+   "refs": [
+    "projects/reel14-darwaza/art/r14m-s5/in/C_FACE.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14m-s5/raw/F-half.png",
+   "prompt": "Edit this exact picture (the first image). Keep everything identical: the same drawing, line art, colours, light, framing, size and position of everything, the same anime style. Do not redraw, restyle, crop, zoom, shift or sharpen anything else. Change ONLY this: his eyelids are half closed (the middle of a blink): the upper lids come down over the top half of the irises, the irises still looking in the same direction. Eyebrows, mouth, face shape, hair, phone and hand stay exactly as they are."
+  },
+  {
+   "id": "F-glance",
+   "refs": [
+    "projects/reel14-darwaza/art/r14m-s5/in/C_FACE.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14m-s5/raw/F-glance.png",
+   "prompt": "Edit this exact picture (the first image). Keep everything identical: the same drawing, line art, colours, light, framing, size and position of everything, the same anime style. Do not redraw, restyle, crop, zoom, shift or sharpen anything else. Change ONLY this: his eyes glance to the right side of the picture (toward someone standing behind the glass on that side): both irises move to the right corners of the eyes, the head does not move. Eyebrows, eyelids, mouth, face shape, hair, phone and hand stay exactly as they are."
+  },
+  {
+   "id": "F-mid",
+   "refs": [
+    "projects/reel14-darwaza/art/r14m-s5/in/C_FACE.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14m-s5/raw/F-mid.png",
+   "prompt": "Edit this exact picture (the first image). Keep everything identical: the same drawing, line art, colours, light, framing, size and position of everything, the same anime style. Do not redraw, restyle, crop, zoom, shift or sharpen anything else. Change ONLY this: he is speaking a soft vowel: his lips part a little in the middle (a small open mouth, about a third as open as a wide 'aa'), a thin dark gap and a hint of upper teeth between the lips, the same slight polite smile at the corners. The jaw, chin outline, stubble and every other part of the face stay exactly as they are."
+  },
+  {
+   "id": "F-down",
+   "refs": [
+    "projects/reel14-darwaza/art/r14m-s5/in/C_FACE.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14m-s5/raw/F-down.png",
+   "prompt": "Edit this exact picture (the first image). Keep everything identical: the same drawing, line art, colours, light, framing, size and position of everything, the same anime style. Do not redraw, restyle, crop, zoom, shift or sharpen anything else. Change ONLY this: the call is over and his tired face drops: his eyes look further down (toward his hands below the picture), the upper lids lower, his eyebrows knit very slightly, and the polite smile fades to a flat, closed, tired mouth. The head, jaw, chin outline, hair, phone and hand stay exactly as they are."
+  },
+  {
+   "id": "K-tap",
+   "refs": [
+    "projects/reel14-darwaza/art/r14m-s5/in/C_COLL.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14m-s5/raw/K-tap.png",
+   "prompt": "Edit this exact picture (the first image). Keep everything identical: the same drawing, line art, colours, light, framing, size and position of everything, the same anime style. Do not redraw, restyle, crop, zoom, shift or sharpen anything else. Change ONLY this: the man behind the glass is tapping his wristwatch to say 'hurry, it is time': his right index finger is lifted a little above the watch face (about a finger's width up), the other fingers curled, the hand otherwise in the same place. His face, body, lanyard, the glass, the plant and the corridor stay exactly as they are, with the same soft blur behind the glass."
+  },
+  {
+   "id": "K-turn",
+   "refs": [
+    "projects/reel14-darwaza/art/r14m-s5/in/C_COLL.png",
+    "projects/reel14-darwaza/art/r14m-s5/in/C3_COLL.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14m-s5/raw/K-turn.png",
+   "prompt": "Edit this exact picture (the first image). Keep everything identical: the same drawing, line art, colours, light, framing, size and position of everything, the same anime style. Do not redraw, restyle, crop, zoom, shift or sharpen anything else. Change ONLY this: the man behind the glass is turning away to walk off to the right: he is half turned, his body in three-quarter view from behind, his face in profile looking to the right, his arms dropping to his sides, at the same place and size. He is halfway between the first image and the second image (the second image shows him a moment later, walking away; use it only for his clothes and the walking pose). The glass, the plant and the corridor stay exactly as they are, with the same soft blur behind the glass."
+  },
+  {
+   "id": "K-walk1",
+   "refs": [
+    "projects/reel14-darwaza/art/r14m-s5/in/C_COLL.png",
+    "projects/reel14-darwaza/art/r14m-s5/in/C3_COLL.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14m-s5/raw/K-walk1.png",
+   "prompt": "Edit this exact picture (the first image). Keep everything identical: the same drawing, line art, colours, light, framing, size and position of everything, the same anime style. Do not redraw, restyle, crop, zoom, shift or sharpen anything else. Change ONLY this: the man behind the glass has turned and is walking away to the right, seen from behind, like the man in the second image (use the second image only for his pose), at the same size and height as in the first image, a little to the right of where he stood: his left foot forward, right arm swinging forward. The glass, the plant and the corridor stay exactly as they are, with the same soft blur behind the glass."
+  },
+  {
+   "id": "K-walk2",
+   "refs": [
+    "projects/reel14-darwaza/art/r14m-s5/in/C_COLL.png",
+    "projects/reel14-darwaza/art/r14m-s5/in/C3_COLL.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14m-s5/raw/K-walk2.png",
+   "prompt": "Edit this exact picture (the first image). Keep everything identical: the same drawing, line art, colours, light, framing, size and position of everything, the same anime style. Do not redraw, restyle, crop, zoom, shift or sharpen anything else. Change ONLY this: the man behind the glass has turned and is walking away to the right, seen from behind (like the man in the second image, used only for his pose), at the same size and height as in the first image, a little to the right of where he stood, in the other half of his step: his right foot forward, left arm swinging forward. The glass, the plant and the corridor stay exactly as they are, with the same soft blur behind the glass."
+  },
+  {
+   "id": "K-empty",
+   "refs": [
+    "projects/reel14-darwaza/art/r14m-s5/in/C_COLL.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14m-s5/raw/K-empty.png",
+   "prompt": "Edit this exact picture (the first image). Keep everything identical: the same drawing, line art, colours, light, framing, size and position of everything, the same anime style. Do not redraw, restyle, crop, zoom, shift or sharpen anything else. Change ONLY this: remove the man behind the glass completely: show the empty lit corridor and the glass wall behind where he stood, continuing the warm corridor light, the window frames and the floor exactly as around him. The plant, the glass frames and everything else stay exactly as they are, with the same soft blur behind the glass."
+  },
+  {
+   "id": "W-blink",
+   "refs": [
+    "projects/reel14-darwaza/art/r14m-s5/in/W_FACE.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14m-s5/raw/W-blink.png",
+   "prompt": "Edit this exact picture (the first image). Keep everything identical: the same drawing, line art, colours, light, framing, size and position of everything, the same anime style. Do not redraw, restyle, crop, zoom, shift or sharpen anything else. Change ONLY this: he blinks: both eyes fully closed, the upper eyelids down with the lash line curving down, the same tired dark rings. Eyebrows, mouth, face, hair, phone and hand stay exactly as they are."
+  },
+  {
+   "id": "W-half",
+   "refs": [
+    "projects/reel14-darwaza/art/r14m-s5/in/W_FACE.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14m-s5/raw/W-half.png",
+   "prompt": "Edit this exact picture (the first image). Keep everything identical: the same drawing, line art, colours, light, framing, size and position of everything, the same anime style. Do not redraw, restyle, crop, zoom, shift or sharpen anything else. Change ONLY this: his eyelids are half closed (the middle of a blink): the upper lids cover the top half of the irises, the irises looking in the same direction. Eyebrows, mouth, face, hair, phone and hand stay exactly as they are."
+  },
+  {
+   "id": "W-glance",
+   "refs": [
+    "projects/reel14-darwaza/art/r14m-s5/in/W_FACE.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14m-s5/raw/W-glance.png",
+   "prompt": "Edit this exact picture (the first image). Keep everything identical: the same drawing, line art, colours, light, framing, size and position of everything, the same anime style. Do not redraw, restyle, crop, zoom, shift or sharpen anything else. Change ONLY this: his eyes glance to the right side of the picture (toward a knock on the glass wall on that side): both irises move to the right corners of the eyes, the head does not move. Eyebrows, eyelids, mouth, face, hair, phone and hand stay exactly as they are."
+  },
+  {
+   "id": "W-mouse",
+   "refs": [
+    "projects/reel14-darwaza/art/r14m-s5/in/W_HAND.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14m-s5/raw/W-mouse.png",
+   "prompt": "Edit this exact picture (the first image). Keep everything identical: the same drawing, line art, colours, light, framing, size and position of everything, the same anime style. Do not redraw, restyle, crop, zoom, shift or sharpen anything else. Change ONLY this: his hand on the computer mouse has slid the mouse a little to the right and slightly up on the desk (about half the width of the mouse), the hand moving with it, the index finger pressing the left button. The same hand, the same five fingers, the same mouse. The keyboard, the mug, the desk, the monitor and the sleeve stay exactly as they are."
+  },
+  {
+   "id": "W-knock",
+   "refs": [
+    "projects/reel14-darwaza/art/r14m-s5/in/W_COLL.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14m-s5/raw/W-knock.png",
+   "prompt": "Edit this exact picture (the first image). Keep everything identical: the same drawing, line art, colours, light, framing, size and position of everything, the same anime style. Do not redraw, restyle, crop, zoom, shift or sharpen anything else. Change ONLY this: the man behind the glass door knocks on the glass: his raised right fist has moved forward and a little down so his knuckles touch the glass in front of him (the fist looks a little bigger, closer to us), the arm stretched forward from the shoulder. His other hand, his face with the same small smile, body, lanyard, the door, the handle and the corridor stay exactly as they are."
+  },
+  {
+   "id": "W-tap",
+   "refs": [
+    "projects/reel14-darwaza/art/r14m-s5/in/W_COLL.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14m-s5/raw/W-tap.png",
+   "prompt": "Edit this exact picture (the first image). Keep everything identical: the same drawing, line art, colours, light, framing, size and position of everything, the same anime style. Do not redraw, restyle, crop, zoom, shift or sharpen anything else. Change ONLY this: the man behind the glass door is tapping his wristwatch: the index finger of the hand at the watch is lifted a little above the watch face (about a finger's width up), the other fingers curled. His raised fist, face, body, lanyard, the door, the handle and the corridor stay exactly as they are."
+  }
+ ]
+}

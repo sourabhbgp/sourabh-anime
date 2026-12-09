@@ -1,0 +1,48 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S10-09a",
+   "refs": [
+    "projects/reel14-darwaza/board/frames/S0-mummy68-lost.png",
+    "projects/reel14-darwaza/art/r14/s10a/in/S10-09a-layout.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14/s10a/raw/S10-09a-v2.png",
+   "prompt": "Draw image 2's shot with the old woman of image 1 in it: a head-and-shoulders close-up of her at her front door at dusk. Image 2 is the SHOT: keep its camera, framing, the door frame, the wall lamp at the top right, the dusk lane and arches behind, light, colours and composition exactly. The flat grey oval in image 2 is only a placeholder that marks where her head is: it is not a thing in the picture; draw her head there at the same size. Redraw her whole figure from scratch from image 1 (face, hair, clothes), never copy her clothes or tidy pallu from image 2. She has just opened the door expecting her LITTLE boy home from school. Her face is turned three-quarter toward picture LEFT (as the head in image 2's layout faces), head tilted a little too far, as one tilts to a small child. FACE, pure innocent joy like close-up 2 of image 1: BOTH eyebrows raised high and soft, eyes wide open and bright, iris fully visible, looking DOWN and to picture LEFT at the height of a man's chest (where a little child's face would be), not up at any face; a big delighted child-like open smile, lips parted showing a few upper teeth, cheeks lifted. Nothing sly, coy or knowing: no side-eye, no smirk, no lowered brow. One loose white strand falls across her forehead near the bruise but does not cover it. The maroon blouse covers both shoulders. Her hands are not in the frame. The old woman is EXACTLY the character in image 1 (the approved character sheet): same face, same long thin face, same nose and thin lips, same small ear studs, same build, same thin white hair, same faded dusty-rose cotton saree with maroon border and maroon short-sleeved blouse; same anime cel style: clean dark outlines, flat colour, one or two shade tones, same line weight. About a week after a fall, her mind has gone (gentle dementia): lost, gentle, never comic, never frightening. Her neglected look, as image 1: the white bun has slipped low and loose at the nape and sags to one side, many loose thin white strands across the edge of her forehead and hanging down over her cheek, unbrushed (but no hair standing up in a wild halo); the pallu sliding off her LEFT shoulder; the blouse neckline pulled a little crooked; the same saree, creased. AGE 68 to 72, as old as image 1 or older, NEVER smoother or younger: deep forehead lines, crow's feet, nasolabial folds, sagging cheeks and jowls, loose neck skin, brown age spots, bony veined hands; realistic eye size, small dull eye highlights. Under the eyes only soft warm-brown shading: no dark strokes, no red under or around the eyes, no red rims, no blush. Eyes dry: no tears, no wet shine. No bindi, no sindoor. Never a cackle, wild eyes, a scary grin, bared teeth, drool. THE BRUISE, exactly as image 1: on HER LEFT forehead just above HER LEFT eyebrow (the picture-right side of her forehead in this shot): a healing bruise the size of a large coin, purple-brown centre, yellow-green edges, a small dark dried scab in the middle; flat, no blood, no bandage, no hair covering it; clearly visible even when the picture is small. Same anime style as image 1 and image 2. Vertical 9:16 frame. No text, no labels, no logos, no watermark, no borders."
+  },
+  {
+   "id": "S10-12a-v2",
+   "resume": "01a256f7-b392-76e2-b674-7aee8b4f0457",
+   "edit_last": 1,
+   "out": "projects/reel14-darwaza/art/r14/s10a/raw/S10-12a-v2.png",
+   "prompt": "Edit the last image. Change ONLY her blouse at her LEFT shoulder (picture right): the maroon short-sleeved blouse must cover BOTH shoulders, no bare shoulder: draw the blouse's short sleeve over her left shoulder and upper arm, the neckline only a little crooked, the pallu cloth sliding down over that sleeve. Everything else stays exactly the same, pixel for pixel: her face, expression, eyes, bruise, hair strands, raised hand and finger, the background, the lamp, the camera and framing. Same anime style. No text."
+  },
+  {
+   "id": "S10-11b",
+   "refs": [
+    "projects/reel14-darwaza/art/r14/s10a/in/S10-11a-key.png",
+    "projects/reel14-darwaza/board/frames/S0-mummy68-lost.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14/s10a/raw/S10-11b.png",
+   "prompt": "EDIT image 1 (a frame of our film: an old mother at her open front door at dusk and her grown son in a black coat). Keep EVERYTHING exactly the same, pixel for pixel: the camera, framing, the door, the hall, the steps, the light, the man (his face, hair, pose, hands, coat, scarf, suitcase) and her head, face, hair, bruise, body, saree and feet. Change ONLY her near arm (her RIGHT arm, the one hanging at her waist) and her eyes and smile: (1) her RIGHT arm now reaches out low in front of her toward the man, elbow nearly straight, the hand held out flat, palm DOWN, at about the height of his belt, showing how small a child was ('this small'); bony veined fingers, all five, joined to her wrist; (2) her eyes look DOWN at her own outstretched hand, iris visible; (3) she is laughing softly with the lips closed, cheeks lifted, a bright child-like smile. Her other hand stays at her chest fiddling with the pallu edge, exactly as image 1. She stays the old woman of image 2 (same age, same lines, same bruise). No tears. Same anime style. No text."
+  },
+  {
+   "id": "S10-04-a",
+   "refs": [
+    "projects/reel14-darwaza/art/r14/s10a/out/S10-04.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14/s10a/raw/S10-04-a.png",
+   "prompt": "EDIT image 1 (a frame of our film). Keep EVERYTHING exactly the same, pixel for pixel: camera, framing, the room, the chair, the stool, the head, its tilt and outline, the eyes, eyebrows, the bruise, the hair strands, hands, clothes, background, light and drawing style. Change ONLY her MOUTH: OPEN for the vowel 'aa': the jaw dropped a little, lips apart showing a dark mouth with a hint of the upper teeth, the same bright smile-shaped expression around it (cheeks as they are). Her old thin lips, same lip colour and line weight. Nothing else moves. No tears added, no red, no teeth bared in a grin. Same anime drawing style: clean ink outlines, flat cel colour. No text, no labels, no logos, no watermark, no borders."
+  },
+  {
+   "id": "S10-04-o",
+   "refs": [
+    "projects/reel14-darwaza/art/r14/s10a/out/S10-04.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14/s10a/raw/S10-04-o.png",
+   "prompt": "EDIT image 1 (a frame of our film). Keep EVERYTHING exactly the same, pixel for pixel: camera, framing, the room, the chair, the stool, the head, its tilt and outline, the eyes, eyebrows, the bruise, the hair strands, hands, clothes, background, light and drawing style. Change ONLY her MOUTH: ROUNDED for the vowel 'oo': lips pushed into a small round open 'o', a little narrower than closed, the same bright smile-shaped expression around it (cheeks as they are). Her old thin lips, same lip colour and line weight. Nothing else moves. No tears added, no red, no teeth bared in a grin. Same anime drawing style: clean ink outlines, flat cel colour. No text, no labels, no logos, no watermark, no borders."
+  }
+ ]
+}

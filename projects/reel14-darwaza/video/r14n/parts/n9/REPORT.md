@@ -1,0 +1,12 @@
+# r14n n9 report (revision 2)
+
+1. Scene 9 now ends on his "...Mummy?". The line goes dead (a small three-beep tone from his phone, `disconnect-tone.wav` at r14m 2690). His eyes go wide and his phone hand drops in 5 arm-only drawings (2698-2707). Then a stunned hold, and the cut at 2731 to his finger on the bell (r14m 2875). Her "Rakhti hoon..." line and the colleague wide are cut, picture and audio: r14m [2732, 2875).
+2. Her face (2406-2628): the mouth is re-charted on the voice stem. The open shape is on every loud open vowel, and the mouth changes every 2 to 4 frames while she talks (S-n3). His "Mu" now has a round "oo" (n-9). I checked every mouth frame at full size against the level.
+3. Revision 2, door insert (2555-2584, 1.0 s, on "ghanti aa-"): redrawn from scratch (`door-day3a`). It shows the shut front door with scene 8's pair at its foot: the small dusty grey-brown child shoes with black toe caps, matching the s10 shoe master, in the same spot as in the wide behind her. At full size the door leaf is 520 px wide, each shoe 68 px (0.13 of the door width) and the pair 140 px (0.27), seen toe-on.
+4. Revision 2: her hand on the pallu is removed (Sourabh's reject). Her hand stays out of frame as in r14m. Against revision 1, only r14m 2496-2628 changed (133 frames).
+5. Scene 5 is trimmed at shot edges only: the call-ended screen keeps 0.87 s, and the next-evening wide keeps 1.33 s with the whole age dissolve. That removes [1547, 1586) and [1626, 1635) from the picture. The audio loses one segment, [1547, 1595), so the echo ring stays 2 frames before the bell cut, and the score's E2 exit has to be re-laid (MANIFEST audio 4-6).
+6. Length: -191 frames (scene 9 -143, scene 5 -48). 4231 > 4040 frames, 2:14.67. One clip: `s9-r14m-2406-2732.mkv` (326 frames, FFV1 bgr0, pixel-exact to the renders, the same length as the range it replaces).
+7. NEEDS HIS YES: nothing. For orchestrator approval (small frames, full-size checked): the new door insert, the phone drop drawings and his "oo" mouth. Not done: her head bob (a new head pose). The swell at the call-ended screen (52.1 s) is lost with the scene 5 audio cut; MANIFEST item 6 gives the other choice and why I did not take it.
+8. Step 0 PASS: r14m's s9 build re-renders r14m [2331, 2845) at codec level (mean 1.83, max 2.17). Every frame was checked on sheets, mouths and the drop at full size, and the door at full size. There is no blind score, and the audio is not mixed (that is the integrator's job). Scratch is deleted.
+
+Details: `MANIFEST.md`. Before and after: `before-after.png`.

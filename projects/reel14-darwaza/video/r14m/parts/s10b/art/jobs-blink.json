@@ -1,0 +1,22 @@
+{
+ "jobs": [
+  {
+   "id": "eyeHalf",
+   "prompt": "Image 1 is a close crop of a finished anime frame: a 45-year-old man in right profile, grinning, eyes wet with tears. Redraw image 1 EXACTLY the same: same framing and size, every line, the hair, the grey temple, the ear, the grin, the brows, the wall behind, the colours and the warm lamp light all identical, nothing moved. Change ONLY his visible eye: the upper eyelid comes halfway down over the golden eye (a blink in progress), the lashes lowered with it, the iris half hidden, the tear still glistening on the lower lid.",
+   "out": "projects/reel14-darwaza/video/r14m/parts/s10b/art/raw/eyeHalf.png",
+   "refs": [
+    "projects/reel14-darwaza/video/r14m/parts/s10b/art/in/dface.png"
+   ],
+   "aspect": "1:1"
+  },
+  {
+   "id": "eyeShut",
+   "prompt": "Image 1 is a close crop of a finished anime frame: a 45-year-old man in right profile, grinning, eyes wet with tears. Redraw image 1 EXACTLY the same: same framing and size, every line, the hair, the grey temple, the ear, the grin, the brows, the wall behind, the colours and the warm lamp light all identical, nothing moved. Change ONLY his visible eye: the eye is closed in a soft blink: a relaxed closed lid line curving gently down with the lashes, the tear still glistening at the corner of the closed eye. Not a squeezed crescent, not a frown; the brows and the grin stay exactly as they are.",
+   "out": "projects/reel14-darwaza/video/r14m/parts/s10b/art/raw/eyeShut.png",
+   "refs": [
+    "projects/reel14-darwaza/video/r14m/parts/s10b/art/in/dface.png"
+   ],
+   "aspect": "1:1"
+  }
+ ]
+}

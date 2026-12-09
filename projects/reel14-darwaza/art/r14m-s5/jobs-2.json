@@ -1,0 +1,17 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "A2-chest",
+   "refs": [
+    "projects/reel14-darwaza/art/r14m-s5/in/C_FULL.png",
+    "projects/reel14-darwaza/art/r14m-s5/raw/A1-cheek.png",
+    "projects/reel14-darwaza/art/r14m-s5/raw/A3-low.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14m-s5/raw/A2-chest.png",
+   "prompt": "Edit this exact picture (the first image). Keep everything identical: the same drawing, line art, colours, light, framing, size and position of everything, the same anime style. Do not redraw, restyle, crop, zoom, shift or sharpen anything else. Change ONLY this: his phone arm is exactly halfway between the second image (phone beside his jaw) and the third image (phone low in front of his stomach): the phone is in front of the RIGHT side of his chest (the right of the picture), at the height of the headphone cup on his collarbone, a little in front of it, screen tilted up toward his face, held in the same hand with the same grip; the wrist and watch a little lower and to the right of the phone; the forearm angled down to the elbow at his side with the rolled yellow cuff. The phone stays on the right half of his chest: it never crosses to the left side. His ear and the hair beside it are visible as in the second and third images; the headphones round his neck are the same as in the third image. Physics: one arm, five fingers round the same rigid black phone of the same size, no extra hands or phones. His face, eyes, mouth, hair, shirt, chair, the man behind the glass and the background stay exactly as in the first image."
+  }
+ ]
+}

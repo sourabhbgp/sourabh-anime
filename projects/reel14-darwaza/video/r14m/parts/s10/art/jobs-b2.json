@@ -1,0 +1,22 @@
+{
+ "jobs": [
+  {
+   "id": "m12a-half",
+   "aspect": "1:1",
+   "refs": [
+    "projects/reel14-darwaza/video/r14m/parts/s10/art/in/face12a.png"
+   ],
+   "out": "projects/reel14-darwaza/video/r14m/parts/s10/art/raw/m12a-half.png",
+   "prompt": "Image 1 is a close crop of an old Indian woman's face (anime style, grey hair, a healing bruise on her forehead). Change only her mouth: she is saying 'ah' in the middle of a sentence: lips parted about half as wide as a laugh, the upper teeth visible with a dark gap of the open mouth below them, the lower lip dropped a little, the corners still in a soft smile. Keep every other line, colour and shape identical to image 1: same crop, same framing, same anime style and line weight. Eyes, brows, wrinkles, hair, bruise, chin, jaw line and neck do not change."
+  },
+  {
+   "id": "m12b-half",
+   "aspect": "1:1",
+   "refs": [
+    "projects/reel14-darwaza/video/r14m/parts/s10/art/in/face12b.png"
+   ],
+   "out": "projects/reel14-darwaza/video/r14m/parts/s10/art/raw/m12b-half.png",
+   "prompt": "Image 1 is a close crop of an old Indian woman's face (anime style, grey hair, a healing bruise on her forehead). Change only her mouth: she is saying 'ah' in the middle of a sentence: lips parted about half as wide as a laugh, the upper teeth visible with a dark gap of the open mouth below them, the lower lip dropped a little, the corners still in a soft smile. Keep every other line, colour and shape identical to image 1: same crop, same framing, same anime style and line weight. Eyes, brows, wrinkles, hair, bruise, chin, jaw line and neck do not change."
+  }
+ ]
+}

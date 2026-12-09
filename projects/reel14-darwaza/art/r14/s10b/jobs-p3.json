@@ -1,0 +1,34 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S10-15-p1-v3",
+   "prompt": "EDIT image 1 in place (a frame of our film: the old mother bends to the kneeling man and wipes his tears with the end of her pallu). Keep EVERYTHING exactly as image 1, pixel for pixel: camera, framing, his sobbing face (eyes, brows, nose, mouth, tears, the shape of his face), hair, coat, scarf, her face, hair, bruise, her LEFT arm and her LEFT hand resting on his shoulder (same place, same fingers, the forearm visible exactly as image 1), the big pallu folds hanging below her arms, the background. Change ONLY her right hand at his face, its forearm, and the bunched pallu cloth it holds, so that they sit exactly where the hand and the cloth sit in image 2 (image 2 is only a position guide for the hand and the cloth: copy their position, size and angle; take nothing else from it). The cloth stays on the picture-LEFT EDGE of his face, the side toward her, beside his nose, wiping down along that edge: NOW the cloth at the side of his nose just under his eye (never over the eye). Her old bony fingers curl around the cloth, the wrist bending naturally; the cloth end runs back from her hand along her right forearm and joins the pallu folds exactly where they are in image 1. Same anime drawing style and dusk light as image 1. No text, no labels, no logos, no watermark, no borders.",
+   "refs": [
+    "projects/reel14-darwaza/art/r14/s10b/comp/S10-15-sb.png",
+    "projects/reel14-darwaza/art/r14/s10b/in/S10-15-p1-guide.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14/s10b/raw/S10-15-p1-v3.png"
+  },
+  {
+   "id": "S10-15-p2-v3",
+   "prompt": "EDIT image 1 in place (a frame of our film: the old mother bends to the kneeling man and wipes his tears with the end of her pallu). Keep EVERYTHING exactly as image 1, pixel for pixel: camera, framing, his sobbing face (eyes, brows, nose, mouth, tears, the shape of his face), hair, coat, scarf, her face, hair, bruise, her LEFT arm and her LEFT hand resting on his shoulder (same place, same fingers, the forearm visible exactly as image 1), the big pallu folds hanging below her arms, the background. Change ONLY her right hand at his face, its forearm, and the bunched pallu cloth it holds, so that they sit exactly where the hand and the cloth sit in image 2 (image 2 is only a position guide for the hand and the cloth: copy their position, size and angle; take nothing else from it). The cloth stays on the picture-LEFT EDGE of his face, the side toward her, beside his nose, wiping down along that edge: NOW the cloth lower, at the edge of his face beside his mouth. Her old bony fingers curl around the cloth, the wrist bending naturally; the cloth end runs back from her hand along her right forearm and joins the pallu folds exactly where they are in image 1. Same anime drawing style and dusk light as image 1. No text, no labels, no logos, no watermark, no borders.",
+   "refs": [
+    "projects/reel14-darwaza/art/r14/s10b/comp/S10-15-sb.png",
+    "projects/reel14-darwaza/art/r14/s10b/in/S10-15-p2-guide.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14/s10b/raw/S10-15-p2-v3.png"
+  },
+  {
+   "id": "S10-15-p3-v3",
+   "prompt": "EDIT image 1 in place (a frame of our film: the old mother bends to the kneeling man and wipes his tears with the end of her pallu). Keep EVERYTHING exactly as image 1, pixel for pixel: camera, framing, his sobbing face (eyes, brows, nose, mouth, tears, the shape of his face), hair, coat, scarf, her face, hair, bruise, her LEFT arm and her LEFT hand resting on his shoulder (same place, same fingers, the forearm visible exactly as image 1), the big pallu folds hanging below her arms, the background. Change ONLY her right hand at his face, its forearm, and the bunched pallu cloth it holds, so that they sit exactly where the hand and the cloth sit in image 2 (image 2 is only a position guide for the hand and the cloth: copy their position, size and angle; take nothing else from it). The cloth stays on the picture-LEFT EDGE of his face, the side toward her, beside his nose, wiping down along that edge: NOW the cloth at the edge of his jaw near his chin, the end of the stroke. Her old bony fingers curl around the cloth, the wrist bending naturally; the cloth end runs back from her hand along her right forearm and joins the pallu folds exactly where they are in image 1. Same anime drawing style and dusk light as image 1. No text, no labels, no logos, no watermark, no borders.",
+   "refs": [
+    "projects/reel14-darwaza/art/r14/s10b/comp/S10-15-sb.png",
+    "projects/reel14-darwaza/art/r14/s10b/in/S10-15-p3-guide.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14/s10b/raw/S10-15-p3-v3.png"
+  }
+ ]
+}

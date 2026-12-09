@@ -1,0 +1,23 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S5-05-B-br1",
+   "refs": [
+    "projects/reel14-darwaza/art/r14s5/raw/S5-05-B.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14s5/raw/S5-05-B-br1.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING exactly as image 1, pixel for pixel: the camera, the floor, the light, her head, ear and hair at the top, the saree, the blouse, both hands, both thin gold bangles and the phone. Change ONLY the colour of the braid at the lower left: make it salt and pepper like the hair on her head, about one third grey: clear neutral grey and silver strands woven all through the dark brown-black braid, visible along its whole length (never blue, never one white streak); same braid shape, position, size and tie. Same anime cel style. No text."
+  },
+  {
+   "id": "S5-05-B-br2",
+   "refs": [
+    "projects/reel14-darwaza/art/r14s5/raw/S5-05-B.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14s5/raw/S5-05-B-br2.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING exactly as image 1, pixel for pixel: the camera, the floor, the light, her head, ear and hair at the top, the saree, the blouse, both hands, both thin gold bangles and the phone. Change ONLY the colour of the braid at the lower left: make it salt and pepper like the hair on her head, about one third grey: clear neutral grey and silver strands woven all through the dark brown-black braid, visible along its whole length (never blue, never one white streak); same braid shape, position, size and tie. Same anime cel style. No text."
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S5-04a-new",
+   "refs": [
+    "projects/reel14-darwaza/art/r14s5/raw/S5-04b-A.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14s5/raw/S5-04a-new.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING exactly as image 1, pixel for pixel: the camera, the room, the window, the light, her head position, size and angle, her hair and braid, her ears, nose and face outline, her body, the saree, her left hand and the black phone at her ear (we see only its back), her eyes and brows. Change ONLY her mouth and the line of her jaw under it: she is talking lightly, mid-word on 'Haan': lips open in a relaxed soft shape about as tall as half her nose, the mouth corners still turned up a little (a light friendly voice), the edge of the top teeth showing, the jaw dropped a little. Same anime cel style, same thin warm-brown lines. Eyes dry, no tears, no red under the eyes, no blush. No text."
+  },
+  {
+   "id": "S5-04-half",
+   "refs": [
+    "projects/reel14-darwaza/art/r14s5/raw/S5-04b-A.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14s5/raw/S5-04-half.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING exactly as image 1, pixel for pixel: the camera, the room, the window, the light, her head position, size and angle, her hair and braid, her ears, nose and face outline, her body, the saree, her left hand and the black phone at her ear (we see only its back), her eyes and brows. Change ONLY her mouth: lips just parted between words, a small gap about as tall as a quarter of her nose, the mouth corners still turned up a little, a hint of the top teeth edge. Same anime cel style, same thin warm-brown lines. Eyes dry, no tears, no red under the eyes, no blush. No text."
+  },
+  {
+   "id": "S5-04-laugh",
+   "refs": [
+    "projects/reel14-darwaza/art/r14s5/raw/S5-04b-A.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14s5/raw/S5-04-laugh.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING exactly as image 1, pixel for pixel: the camera, the room, the window, the light, her head position, size and angle, her hair and braid, her ears, nose and face outline, her body, the saree, her left hand and the black phone at her ear (we see only its back). Change ONLY her mouth, cheeks and lower eyelids: a little soft laugh, a breath of a laugh: mouth open in a small smile showing the top teeth, both corners up, cheeks lifted a little, the lower lids pushed up a little; her eyes stay OPEN with the iris and catchlights fully visible (NOT closed, NOT crescent), the inner brows still a little lifted (the hurt underneath). Same anime cel style, same thin warm-brown lines. Eyes dry, no tears, no red under the eyes, no blush. No text."
+  },
+  {
+   "id": "S5-04c-A",
+   "refs": [
+    "projects/reel14-darwaza/art/r14s5/raw/S5-04b-A.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14s5/raw/S5-04c-A.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING exactly as image 1, pixel for pixel: the camera, the room, the window, the light, her head position, size and angle, her hair, braid, ears, nose, face outline, mouth with its small soft smile, her body and the saree. Change ONLY her left hand, the phone, her left forearm and her eyes: she has just lowered the phone from her ear after the call: the small black keypad phone is now held in her LEFT hand (picture right) about a hand's length lower, in front of her left shoulder just below her chin, tilted so its screen and keypad face HER (we see the phone's black back and its edge), her fingers around the back of the phone and the thumb at its edge, her elbow down, the thin gold bangle on her wrist; her eyes look DOWN at the phone (upper lids lowered but the iris still visible), the inner brows a little lifted, the small smile still on her lips. Where the phone and hand were at her ear, show her cheek, jaw and the hair behind it as they are. Correct hand: five fingers, joined to the forearm. Same anime cel style, same thin warm-brown lines. Eyes dry, no tears, no red under the eyes, no blush. No text."
+  },
+  {
+   "id": "S5-04c-B",
+   "refs": [
+    "projects/reel14-darwaza/art/r14s5/raw/S5-04b-A.png"
+   ],
+   "out": "projects/reel14-darwaza/art/r14s5/raw/S5-04c-B.png",
+   "prompt": "Edit image 1 in place. Keep EVERYTHING exactly as image 1, pixel for pixel: the camera, the room, the window, the light, her head position, size and angle, her hair, braid, ears, nose, face outline, mouth with its small soft smile, her body and the saree. Change ONLY her left hand, the phone, her left forearm and her eyes: she has just lowered the phone from her ear after the call: the small black keypad phone is now held in her LEFT hand (picture right) about a hand's length lower, in front of her left shoulder just below her chin, tilted so its screen and keypad face HER (we see the phone's black back and its edge), her fingers around the back of the phone and the thumb at its edge, her elbow down, the thin gold bangle on her wrist; her eyes look DOWN at the phone (upper lids lowered but the iris still visible), the inner brows a little lifted, the small smile still on her lips. Where the phone and hand were at her ear, show her cheek, jaw and the hair behind it as they are. Correct hand: five fingers, joined to the forearm. Same anime cel style, same thin warm-brown lines. Eyes dry, no tears, no red under the eyes, no blush. No text."
+  }
+ ]
+}

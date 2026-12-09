@@ -1,0 +1,54 @@
+{
+ "added_frames": 85,
+ "length_s": 141.4333,
+ "join_new_s": 54.4227,
+ "ring_onset_new_s": 54.4347,
+ "picture_cut_new_s": 54.5,
+ "echo_to_boys_cut_new_s": 57.3333,
+ "checks": {
+  "scene_r14j_is_r14i_before_J": true,
+  "scene_switch_K_bit_identical": true,
+  "scene_at_J_pre_post_dbfs": [
+   -29.5,
+   -33.8
+  ],
+  "music_r14j_is_r14i_before_J": true,
+  "music_switch_K_bit_identical": true,
+  "music_at_J_pre_post_dbfs": [
+   -79.1,
+   -96.7
+  ],
+  "voice_r14j_is_r14i_before_J": true,
+  "voice_switch_K_bit_identical": true,
+  "voice_at_J_pre_post_dbfs": [
+   -240.0,
+   -240.0
+  ]
+ },
+ "window_new_s": [
+  53.423,
+  55.423
+ ],
+ "window_edges_new_vs_copied_db": [
+  -240.0,
+  -149.2
+ ],
+ "chain_on_r14i_stems_vs_r14i_db": -143.3,
+ "copied": {
+  "r14j_before_s": 53.423,
+  "r14i_shift29_s": [
+   55.423,
+   60.833
+  ],
+  "r14j_shift85_from_s": 60.833,
+  "r14j_vs_r14k_identical_after_s": 59.333
+ },
+ "pcm_proof": {
+  "before_window_vs_r14j_int24": 0,
+  "after_vs_r14j_shifted_int24": 0,
+  "restored_vs_r14i_shifted_int24": 0,
+  "switch_K2_seamless": true
+ },
+ "lufs_wav": -13.8,
+ "true_peak_wav": -1.9
+}
