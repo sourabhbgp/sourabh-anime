@@ -17,7 +17,7 @@
 | Language / category | Hindi / Education |
 | Comments | On (Basic moderation, anyone, sort Top) |
 | Checks | Complete: copyright no issues, Community Guidelines no issues |
-| Visibility | Unlisted (saved after "Checks complete") |
+| Visibility | Public (published by Sourabh 2026-12-09) |
 
 Logged-out check (fresh fetch of the watch page, not signed in): plays (`playabilityStatus` OK, 26 streams),
 title and description match `publish-youtube.md` word for word, `isUnlisted` true, category Education, length 134 s,
