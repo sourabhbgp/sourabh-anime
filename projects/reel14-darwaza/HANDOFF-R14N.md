@@ -45,3 +45,4 @@ Open fixes noted for a later round: watch wrist 1:57, phone-drop matte 1:28.5, s
 - r14p: whole-reel mouth sweep at 1:1 (agent mouth14p, R14P-MOUTH-BRIEF.md); I check the crop sheets before showing him.
 - r14p DONE by orchestrator (~16:55): whole-mouth pastes (video/r14p/build/p10fix.py + dot_clean.py), his close + her finger line; splice PASS (0 frames/packets differ outside, audio identical); 1:1 crops reviews/r14p/. ~/Desktop/darwaza-r14p.mp4 shown to him. Next if OK: Edits trial with r14p.
 - 16:33 Edits: r14n project deleted, 'Darwaza r14p trial' set up; he fills cover/caption/Trial ON and taps Share.
+- YouTube Short staged UNLISTED: https://youtube.com/shorts/9SMLkU35q0k (he makes it Public).
