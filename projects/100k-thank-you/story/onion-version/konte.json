@@ -1,0 +1,283 @@
+{
+ "title": "100K thank you",
+ "fps": 30,
+ "note": "8 key frames, 25.6 s (retime to the final voice). He is picture left, Mummy picture right, every camera looks at the counter wall. Faces, hands and onion inside x 6 to 87, y 12 to 78. Plan: PLAN.md.",
+ "cuts": [
+  {
+   "id": "S0-REF",
+   "refs": true,
+   "secs": 0,
+   "panels": [
+    {
+     "img": "frames/S0-lead.png",
+     "name": "Sourabh",
+     "kind": "character",
+     "aspect": "16:9",
+     "note": "APPROVED (Thoda Waqt), copied unchanged. Gold eye = picture left. Copy face, hair, build and outfit; not the half-smile (the hero mouth is straight)."
+    },
+    {
+     "img": "frames/S0-mother-evening.png",
+     "name": "Mummy",
+     "kind": "character",
+     "aspect": "16:9",
+     "note": "APPROVED (Thoda Waqt), copied unchanged. Sea-green saree, mustard blouse, braid, ladle.",
+     "scenes": [
+      "S2"
+     ]
+    },
+    {
+     "img": "frames/S0-kitchen.png",
+     "name": "The kitchen",
+     "kind": "place",
+     "aspect": "9:16",
+     "note": "APPROVED (Thoda Waqt), copied unchanged. Every camera looks this way, so it is the background of all 8 shots."
+    },
+    {
+     "img": "frames/S0-kitchen-table.png",
+     "name": "The kitchen with the dining table",
+     "kind": "place",
+     "aspect": "9:16",
+     "note": "TO DRAW: the approved kitchen, same camera, with the corner of the dining table coming in from the right. He stands behind it. Job: board/jobs-refs.json",
+     "scenes": [
+      "S2"
+     ]
+    },
+    {
+     "img": "frames/S0-onion-props.png",
+     "name": "The knife and the onion",
+     "kind": "place",
+     "aspect": "16:9",
+     "note": "TO DRAW: the kitchen knife, one red onion with ONE slice cut, the wooden board. Job: board/jobs-refs.json"
+    }
+   ]
+  },
+  {
+   "id": "S1-01",
+   "scene": "S1 Movie world (slow-mo)",
+   "secs": 1.7,
+   "panels": [
+    {
+     "img": "frames/S1-01.png",
+     "note": "Gold eye, open (key). Iris at (46,42), 16% of the width; brown eye out of frame. Dry skin, no tear.",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      0,
+      0,
+      95.2,
+      95.2
+     ]
+    }
+   ],
+   "action": "Frame 0: the eye is closed. It opens slowly, 0.4 to 0.9. Extra drawings: lid closed, lid half.",
+   "camera": "ECU, eye height, straight on. Slow push 1.00 to 1.05.",
+   "dialogue": [],
+   "sound": "0.0: deep drum hit, low strings, slowed breath."
+  },
+  {
+   "id": "S1-02",
+   "scene": "S1 Movie world (slow-mo)",
+   "secs": 2.3,
+   "panels": [
+    {
+     "img": "frames/S1-02.png",
+     "note": "His right fist, knife upright like a sword. Nothing below the fist: NO onion, board or table. Pose A: RIGHT fist, back of the hand to us, thumb on top next to the blade, blade straight up, flat side to us. Dark soft kitchen, steam.",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      0,
+      0,
+      94.3,
+      94.3
+     ]
+    }
+   ],
+   "action": "Held still. Steam drifts behind; one glint slides up the blade at 2.6.",
+   "camera": "Insert from table height, looking up. Slow push 1.00 to 1.06.",
+   "dialogue": [
+    "SOURABH (off screen, calm, low, film hero): Two months."
+   ],
+   "sound": "Drum 2 on the cut, low brass in. Slowed metal ring on the glint."
+  },
+  {
+   "id": "S1-03",
+   "scene": "S1 Movie world (slow-mo)",
+   "secs": 4.6,
+   "panels": [
+    {
+     "img": "frames/S1-03.png",
+     "note": "Hero face, head turned 20 degrees to picture right, eyes past the lens. Mouth straight, NORMAL hair (this key is the no-wind fallback), no tear in the key. No glow, the lamp never behind his head.",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      0,
+      0,
+      92.6,
+      92.6
+     ]
+    }
+   ],
+   "action": "Says the line; after it ONE tear falls from the gold eye (6.7) and reaches the jaw (8.1). He does not react. Extra: 2 mouths, 5 tear steps, one hair-wind try (4).",
+   "camera": "MCU, a little below his eyes, tilted up. Slow push 1.00 to 1.08.",
+   "dialogue": [
+    "SOURABH (calm, low, slow): Hundred K followers."
+   ],
+   "sound": "Music climbs to its biggest chord at 8.1; cut off mid-note at 8.6."
+  },
+  {
+   "id": "S2-01",
+   "scene": "S2 Normal kitchen",
+   "secs": 2.1,
+   "panels": [
+    {
+     "img": "frames/S2-01.png",
+     "note": "Wide: same pose, plain bright kitchen, one small red onion with ONE slice cut on the board. Mummy behind at picture right: ladle in her right hand, left hand on her hip, watching him. Pose A: RIGHT fist, back of the hand to us, thumb on top next to the blade, blade straight up, flat side to us. His left hand flat on the table. Wet line on the gold-eye cheek. Normal hair.",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      1.5,
+      1.5,
+      97.1,
+      97.1
+     ]
+    }
+   ],
+   "action": "The reveal. He still looks past us like a hero; one normal-speed blink at 8.9. Extra: his blink 1, her mouths 2.",
+   "camera": "The kitchen ref camera, 1.4 m. Very slow push 1.00 to 1.03.",
+   "dialogue": [
+    "MUMMY (teasing, amused, fond): Ek pyaaz kaatne mein..."
+   ],
+   "sound": "HARD CUT: music dead, no echo. Kadhai sizzle only for 0.5 s, then her line."
+  },
+  {
+   "id": "S2-02",
+   "scene": "S2 Normal kitchen",
+   "secs": 1.7,
+   "panels": [
+    {
+     "img": "frames/S2-02.png",
+     "note": "Mummy, medium close, three-quarter to picture left, eyes on him (just left of the lens). One brow a little up, half-hidden smile, eyes open. Ladle upright in her right hand. Stove, shelf and plant behind.",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      0,
+      0,
+      96.2,
+      96.2
+     ]
+    }
+   ],
+   "action": "Finishes the line and holds the amused look. Extra: mouths 2, blink 1.",
+   "camera": "Medium close, eye level, toward the stove. Slow push 1.00 to 1.04.",
+   "dialogue": [
+    "MUMMY (teasing, amused): ...itna drama?"
+   ],
+   "sound": "Sizzle; a small bangle clink."
+  },
+  {
+   "id": "S2-03",
+   "scene": "S2 Normal kitchen",
+   "secs": 6.9,
+   "panels": [
+    {
+     "img": "frames/S2-03.png",
+     "note": "His face straight to US (his own ask). Small honest closed-mouth smile, even on both sides, soft level brows. Wet line still on the gold-eye cheek, no red eyes. Knife down, out of frame. Window and shelf soft behind.",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      0.9,
+      0,
+      94.3,
+      94.3
+     ]
+    }
+   ],
+   "action": "Caught: eyes slide to picture right, one sniff, then into the lens at 13.2. Speaks. The smile grows a little at 16.3. Extra: side eyes 1, blink 1, mouths 3, bigger smile 1.",
+   "camera": "MCU, eye level, straight on. Slow push 1.00 to 1.06.",
+   "dialogue": [
+    "SOURABH (warm, honest, quiet): Thank you, mujh par bharosa karne ke liye. Aise hi nayi nayi kahaniyan laata rahunga."
+   ],
+   "sound": "Sniff at 12.9. Soft warm music from 13.2. Sizzle low."
+  },
+  {
+   "id": "S2-04",
+   "scene": "S2 Normal kitchen",
+   "secs": 2.8,
+   "panels": [
+    {
+     "img": "frames/S2-04.png",
+     "note": "Two-shot: he at picture left smiling at us; Mummy leaning in at picture right, her face at his chin level (she is shorter), looking at him. Both faces whole, no hands. Stove and shelf behind.",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      1.9,
+      0,
+      96.2,
+      96.2
+     ]
+    }
+   ],
+   "action": "She teases; at 20.5 his eyes slide to her. Extra: her mouths 2, his eyes 1, his blink 1.",
+   "camera": "Medium two-shot, eye level, 25 degrees round to the left. Slow push 1.00 to 1.04.",
+   "dialogue": [
+    "MUMMY (teasing, amused): Thank you ho gaya? Ab pyaaz kaat."
+   ],
+   "sound": "Soft music ends on the cut. Sizzle only."
+  },
+  {
+   "id": "S2-05",
+   "scene": "S2 Normal kitchen",
+   "secs": 3.5,
+   "panels": [
+    {
+     "img": "frames/S2-05.png",
+     "note": "END PICTURE. From table height: the onion huge in front, still only ONE slice cut; the knife level and frozen above it (RIGHT fist at picture left, blade to picture right, edge down, thumb hidden behind); his calm hero face over it, normal hair, no tear in the key. Dark warm kitchen, steam, lamp at picture right, clear of his head. No text in the art.",
+     "box": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "end": [
+      0.9,
+      0,
+      94.3,
+      94.3
+     ]
+    }
+   ],
+   "action": "Held hero picture: no cutting. New tear. Text fades in at 23.1: \"100K. Thank you.\" (added in the build, inside the safe box). Extra: tear 2.",
+   "camera": "Table height, looking up. Slow push 1.00 to 1.06, still moving on the last frame.",
+   "dialogue": [],
+   "sound": "HARD CUT: hero music slams back; last drum hit at 25.0. No cutting sound."
+  }
+ ]
+}

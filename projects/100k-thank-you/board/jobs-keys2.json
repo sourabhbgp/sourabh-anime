@@ -1,0 +1,25 @@
+{
+ "board": "projects/100k-thank-you/board",
+ "jobs": [
+  {
+   "id": "S2-04",
+   "aspect": "9:16",
+   "out": "projects/100k-thank-you/board/frames/S2-04.png",
+   "note": "Edit of S2-02, closer: one eyebrow up, a half-hidden smile",
+   "refs": [
+    "projects/100k-thank-you/board/work/S2-04-base.png",
+    "projects/100k-thank-you/board/frames/S0-mother-evening.png"
+   ],
+   "prompt": "Edit image 1, a finished anime film frame that is a little soft because it was enlarged. Redraw it sharp and clean at the same framing, keeping EVERYTHING in the same place: the same woman, head tilt, hair, braid, bindi, sindoor, earrings, bead necklace, mustard blouse, sea-green saree, pose, background, light and colours. Image 2 is only to keep her face exact. Change ONLY her expression: she has stopped laughing. Her mouth is CLOSED, lips pressed together, holding back a smile, both corners just lifted; the eyebrow on the picture-LEFT is raised clearly high in an arch, the other eyebrow stays level; both eyes open, irises fully visible, looking to the right of the lens at her son, waiting, amused. It reads as a teasing, fond 'well?'. Not angry, not stern, no frown. The centre of her face stays at 47 percent of the width and 34 percent of the height. No glow, no tears, no sweat drop, no comic marks, no other people, no text, no border."
+  },
+  {
+   "id": "S2-01-wide",
+   "aspect": "9:16",
+   "out": "projects/100k-thank-you/board/work/S2-01-wide.png",
+   "refs": [
+    "projects/100k-thank-you/board/work/S2-01-pad.png"
+   ],
+   "prompt": "Image 1 is a finished anime film frame with an empty WHITE strip down its right edge and along its bottom edge. Fill in ONLY the white strips, continuing the picture naturally: on the right, the window frame, cream wall, flowering plants, low wall, paving, kerb and road continue; along the bottom, the dry grey road with its warm bars of light continues. Everything already drawn stays exactly where it is, at the same size, unchanged: the man, the two garbage bags, the woman, the gate, the lamp. Same drawing style, line and light. No white left anywhere, no border, no new people or objects, no text."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "board": "projects/100k-thank-you/board",
+ "jobs": [
+  {
+   "id": "S0-lane-back",
+   "aspect": "9:16",
+   "out": "projects/100k-thank-you/board/frames/S0-lane-back.png",
+   "note": "The same lane, camera turned round (he walks off this way at the end)",
+   "refs": [
+    "projects/100k-thank-you/board/frames/S0-lane.png"
+   ],
+   "prompt": "Image 1 is an approved anime background: a narrow lane in Bengaluru at golden hour. Draw the SAME lane at the same minute, in exactly the same drawing style, line, colours and level of detail, with the camera standing in the middle of the road just past the arched black gate and TURNED ROUND, looking back the way image 1 was seen from. Tall 9:16 background, no people. Because the camera is turned round, left and right swap. RIGHT side of the picture: at the very edge, cut off, the end of the same cream compound wall; next to it the old small house of image 1 with the red clay tile roof, peeling cream plaster with a patch of bare brick, the teal wooden door with two stone steps, the teal window with bars, creepers and clay flower pots; beyond it two more small uneven houses with low walls, getting smaller. LEFT side: the same kerb, the strip of red soil, old concrete fence posts with wire, the plot of wild green grass, then a plain wall and trees. The same dry grey tarmac road runs straight away from the camera to a vanishing point at 48 percent of the width and 52 percent of the height, then bends gently out of sight between trees. Thin overhead cables; one leafy tree branch at the top right corner only. The sun is low and OUT of the picture on the LEFT: warm gold light comes from the left, long soft shadows lie across the road from left to right. The sky in the middle, from 8 to 24 percent of the height, is calm and open, peach gold to pale blue, with no branches, cables or bright clouds there. Camera height 0.9 m (a man's hip), level, normal lens. The lower 45 percent is the empty road, with the low light lying across it. No people, no animals, no cars, scooters or trucks, no bins, no text, no signs, no sun disc."
+  },
+  {
+   "id": "S0-bags",
+   "aspect": "16:9",
+   "out": "projects/100k-thank-you/board/frames/S0-bags.png",
+   "note": "The two full garbage bags",
+   "refs": [
+    "projects/100k-thank-you/board/frames/S0-lane.png"
+   ],
+   "prompt": "A prop reference sheet on a plain light grey background, in exactly the drawing style of image 1 (image 1 is ONLY for the style: clean ink line, soft painted shading; do not draw the street). Two ordinary BIG FULL black plastic household garbage bags hanging in the air side by side, well apart, each hanging by its twisted neck as if held from above, no hands drawn. Each bag: round and bulging, heavier at the bottom, about 36 cm wide and 55 cm tall, the plastic neck gathered and twisted tight with two short loose ends on top, thin shiny black plastic with creases, a few lumps pushing from inside, and clear pale blue-white highlights down the right side so that it never becomes a flat black shape. Both bags are the same size and shape. The LEFT bag has one yellow banana peel hanging out of its neck, two limp strips, drooping over the front of the bag. The RIGHT bag has no peel. They must be understood as garbage at once, at the size of a postage stamp. No hands, no people, no liquid, no flies, no smell lines, no logo, no text, no labels."
+  }
+ ]
+}

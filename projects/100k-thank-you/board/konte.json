@@ -1,0 +1,181 @@
+{
+ "title": "100K thank you",
+ "fps": 30,
+ "note": "7 pictures, 25.0 s, timed to the real voice. Mummy is picture left and further, he is picture right and nearer. Faces, bags and text inside x 6 to 87, y 12 to 78. Plan: PLAN.md.",
+ "cuts": [
+  {
+   "id": "S0-REF",
+   "refs": true,
+   "secs": 0,
+   "panels": [
+    {
+     "img": "frames/S0-lead-jacket.png",
+     "name": "Sourabh, denim jacket and shorts",
+     "kind": "character",
+     "aspect": "16:9",
+     "note": "The look from the healing video (Time Heals), copied unchanged."
+    },
+    {
+     "img": "frames/S0-mother-evening.png",
+     "name": "Mummy",
+     "kind": "character",
+     "aspect": "16:9",
+     "note": "APPROVED (Thoda Waqt), copied unchanged. Sea-green saree, mustard blouse, braid, ladle."
+    },
+    {
+     "img": "frames/S0-lane.png",
+     "name": "Our lane, gold light",
+     "kind": "place",
+     "aspect": "16:9",
+     "note": "You approved it for Darwaza, copied unchanged. The same lane and house as Time Heals, dry, in gold light."
+    },
+    {
+     "img": "frames/S0-gate.png",
+     "name": "Our gate",
+     "kind": "place",
+     "aspect": "9:16",
+     "scenes": [
+      "S2"
+     ],
+     "note": "You approved it for Time Heals, copied unchanged. Only for the shape of the gate and house: this film is dry and in gold light."
+    },
+    {
+     "img": "frames/S0-lane-back.png",
+     "name": "Our lane, looking the other way",
+     "kind": "place",
+     "aspect": "9:16",
+     "scenes": [
+      "S2"
+     ],
+     "note": "New. For the last shot, where you walk away from us."
+    },
+    {
+     "img": "frames/S0-bags.png",
+     "name": "The two garbage bags",
+     "kind": "place",
+     "aspect": "16:9",
+     "scenes": [
+      "S2"
+     ],
+     "note": "New. Big, full, black, shiny; a banana peel hangs out of one so it reads as garbage at once."
+    }
+   ]
+  },
+  {
+   "id": "S1-01",
+   "scene": "Movie slow-mo",
+   "secs": 2.4,
+   "panels": [
+    {
+     "img": "frames/S1-01.png",
+     "note": "The foot: his right white flip-flop lands on the lane, gold dust, a yellow leaf jumps. Leg cut off under the knee, nothing beside it."
+    }
+   ],
+   "action": "Frame 0: the right flip-flop an inch over the road, toes up. Lands 0.5, dust rises. The left foot lands nearer at 1.7.",
+   "camera": "Insert, on the road, looking up the lane. Slow push 1.00 to 1.06.",
+   "dialogue": [],
+   "sound": "Huge film drum at 0.5 and 1.7, music under. Slowed wind. No step sound."
+  },
+  {
+   "id": "S1-02",
+   "scene": "Movie slow-mo",
+   "secs": 4.0,
+   "panels": [
+    {
+     "img": "frames/S1-02.png",
+     "note": "Chest up, his calm hero face, hair and open jacket lifting, gold light from picture right. No hands, no Mummy, the lane soft behind."
+    }
+   ],
+   "action": "He walks at us in slow-mo, looking just past the lens. Mouth straight, no smirk.",
+   "camera": "MCU, face 42% wide, from his chest height looking up. Slow push 1.00 to 1.10.",
+   "dialogue": [
+    "SOURABH: Two months. Hundred K followers."
+   ],
+   "sound": "Music climbs to its biggest note, cut off mid-note at the end."
+  },
+  {
+   "id": "S2-01",
+   "scene": "Normal world",
+   "secs": 3.0,
+   "panels": [
+    {
+     "img": "frames/S2-01.png",
+     "note": "The truth: plain lane, a big full black bag in each hand (banana peel on the picture-left one), hero face still on. Mummy outside the shut gate behind him, picture left, hand on hip."
+    }
+   ],
+   "action": "He blinks; his eyes slide to the side on \"O hero!\". She leans forward, calling.",
+   "camera": "Wide, both people whole, eye level, plain. Very slow push 1.00 to 1.03.",
+   "dialogue": [
+    "MUMMY: O hero! Jaldi chal,"
+   ],
+   "sound": "Music dead. One plastic bag rustle, sparrows."
+  },
+  {
+   "id": "S2-02",
+   "scene": "Normal world",
+   "secs": 2.5,
+   "panels": [
+    {
+     "img": "frames/S2-02.png",
+     "note": "Mummy outside the gate, waist up, half laughing, hand on hip, the lit porch behind her."
+    }
+   ],
+   "action": "She finishes the line and holds the grin.",
+   "camera": "Medium, face 30% wide, eye level, 25 degrees round. Slow push 1.00 to 1.05.",
+   "dialogue": [
+    "MUMMY: kachre wali gaadi nikal jaayegi!"
+   ],
+   "sound": "Sparrows. Two small truck horn beeps, far away."
+  },
+  {
+   "id": "S2-03",
+   "scene": "Normal world",
+   "secs": 7.6,
+   "panels": [
+    {
+     "img": "frames/S2-03.png",
+     "note": "His face looking straight at us, small honest smile. Mummy small and soft behind his shoulder at picture left, waiting."
+    }
+   ],
+   "action": "Eyes to the side, then to us. Small nod. The smile grows a little on the second sentence. On Mummy's line his eyes slide to her.",
+   "camera": "MCU, face 40% wide, eye level, straight on. Slow push 1.00 to 1.12.",
+   "dialogue": [
+    "SOURABH: Thank you, mujh par bharosa karne ke liye. Aise hi nayi nayi kahaniyan laata rahunga.",
+    "MUMMY (behind him): Thank you ho gaya?"
+   ],
+   "sound": "Soft warm music under his lines, gone before she speaks."
+  },
+  {
+   "id": "S2-04",
+   "scene": "Normal world",
+   "secs": 1.4,
+   "panels": [
+    {
+     "img": "frames/S2-04.png",
+     "note": "Mummy again, closer (an edit of S2-02): one eyebrow up, a half-hidden smile."
+    }
+   ],
+   "action": "She says it and waits.",
+   "camera": "MCU, face 38% wide, eye level. Slow push 1.00 to 1.03.",
+   "dialogue": [
+    "MUMMY: Ab kachra phenk."
+   ],
+   "sound": "Sparrows only, then 0.3 s of nothing."
+  },
+  {
+   "id": "S2-05",
+   "scene": "Normal world",
+   "secs": 4.1,
+   "panels": [
+    {
+     "img": "frames/S2-05.png",
+     "note": "END. From behind: the garbage bag over his right shoulder like a jacket, banana peel down his back, the other bag in his left hand, one flip-flop lifted, walking off down the gold lane. Calm sky above his head for the text."
+    }
+   ],
+   "action": "The bag swings up and lands on his shoulder (0.4 s). He walks away in slow-mo and does not look back. Text: 100K. Thank you.",
+   "camera": "Full figure from behind, hip height. Slow push 1.00 to 1.07, moving to the last frame.",
+   "dialogue": [],
+   "sound": "Hero music slams in on the cut, biggest drum when the bag lands."
+  }
+ ]
+}
