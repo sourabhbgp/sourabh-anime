@@ -1,0 +1,30 @@
+{
+ "posted_level_db": -17.7,
+ "chain(voice+music+scene) minus reel-r14n.wav": {
+  "residual_db": -111.5,
+  "max_abs": 0.0005317926406860352
+ },
+ "chain(voice+music+scene) minus r14p decoded AAC": {
+  "residual_db": -56.7,
+  "note": "what is left is AAC coding noise"
+ },
+ "fresh AAC encode of reel-r14n.wav minus r14p AAC": {
+  "bitrate": "256k",
+  "residual_db": -240.0
+ },
+ "aac packets md5": {
+  "r14p": "MD5=6616a69275cfc9a5d23152eb03470c3a",
+  "fresh": "MD5=6616a69275cfc9a5d23152eb03470c3a"
+ },
+ "s6 limiter gain model vs hook-v2.wav": -76.4,
+ "s6 hook-v2 in scene stem": {
+  "offset_s": 50.4333,
+  "gain_db": -1.2,
+  "residual_db": -163.9
+ },
+ "s6 boy window 55.70-57.84: scene before / after / boy": [
+  -17.7,
+  -27.7,
+  -18.0
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "samples": 6216000,
+ "seconds": 129.5,
+ "4 stems minus premasters (rms dB)": -167.6,
+ "chain(stems) minus FULL-mix.wav": {
+  "residual_db": -143.6,
+  "level_db": -18.3,
+  "samples": [
+   6216000,
+   6216000
+  ]
+ },
+ "posted": {
+  "lag_samples": 0,
+  "gain_db": 0.046,
+  "level_db": -18.2
+ },
+ "G": 1.0053609492942923,
+ "gain*chain(stems) minus posted AAC": -51.4,
+ "fresh AAC minus posted AAC": -49.7,
+ "fresh AAC minus own source": -52.3,
+ "worst half seconds": [
+  [
+   0.0,
+   -39.1
+  ],
+  [
+   0.5,
+   -40.1
+  ],
+  [
+   30.0,
+   -40.7
+  ],
+  [
+   29.0,
+   -40.9
+  ],
+  [
+   75.0,
+   -43.0
+  ]
+ ]
+}
