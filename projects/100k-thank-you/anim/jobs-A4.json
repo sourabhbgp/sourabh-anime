@@ -1,0 +1,40 @@
+{
+ "jobs": [
+  {
+   "id": "A2-green",
+   "refs": [
+    "projects/100k-thank-you/board/frames/A2.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/100k-thank-you/anim/A2/raw/green.png",
+   "prompt": "Edit image 1 in place, a finished anime film frame. Same camera, same size, same position to the pixel. Keep ONLY the young man, seen from behind: black hair, ears, neck, yellow collar and denim jacket, exactly as drawn, with the same ink outline, colours and light, every loose hair strand included. Replace EVERYTHING else, all of the background, the sky, trees, poles, wires and house, with one flat pure green (#00FF00), no shadow, no gradient, no green light on him, no text, no border."
+  },
+  {
+   "id": "A2-plate",
+   "refs": [
+    "projects/100k-thank-you/board/frames/A2.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/100k-thank-you/anim/A2/raw/plate.png",
+   "prompt": "Edit image 1, a finished anime film frame. Remove ONLY the young man, completely, and draw the background that was behind him: the gold sunset sky, the treetops, the pole and wires, the tiled house on the right and, at the bottom, the soft end of the lane with its trees and walls, softly out of focus. Everything else stays exactly where it is, same size, same drawing style and light. No people, no text, no border."
+  },
+  {
+   "id": "A3-green",
+   "refs": [
+    "projects/100k-thank-you/board/frames/A3.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/100k-thank-you/anim/A3/raw/green.png",
+   "prompt": "Edit image 1 in place, a finished anime film frame. Same camera, same size, same position to the pixel. Keep ONLY the young man, chin, neck, yellow collar, navy t-shirt and the open denim jacket, exactly as drawn, with the same ink outline, colours and light, every loose hair strand included. Replace EVERYTHING else, all of the background, the sky, trees and pole, with one flat pure green (#00FF00), no shadow, no gradient, no green light on him, no text, no border."
+  },
+  {
+   "id": "A3-plate",
+   "refs": [
+    "projects/100k-thank-you/board/frames/A3.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/100k-thank-you/anim/A3/raw/plate.png",
+   "prompt": "Edit image 1, a finished anime film frame. Remove ONLY the young man, completely, and draw the background that was behind him: the soft out of focus gold evening sky with pink clouds, the soft dark treetops on the left and right and the pole on the right. Everything else stays exactly where it is, same size, same drawing style and light. No people, no text, no border."
+  }
+ ]
+}

@@ -339,6 +339,7 @@ Added 2026-10-01.
 | 2026-11-14 | Reading 6 (IG + FB + YT): Facebook 739 to 10.5K followers from R8; YouTube flat except Nani |
 | 2026-11-07 | Reel nine "Anjaan aadmi" (DfZg3n7Mp2G, posted 2026-11-06) at 15 h: 22,593 views, skip 29.5 %, avg watch 15.2 s |
 | 2026-12-04 | Reading 9 (API, all 12 reels): Poora 2.83M at 40 h in the sad-hit band; Chhota Sourabh trial missed its bar; followers 59,608 |
+| 2026-12-10 | Darwaza (reel 14 trial) at ~27 h, copied from the session notes, not fetched again: 38.2M views, skip 23.2 %, avg watch 55.0 s, shares 13.9/1k; account 100,399 followers. Needs a full reading (reel-analytics) |
 
 ## 2026-10-02: reel four part 1, hook question (to read on 2026-10-04)
 

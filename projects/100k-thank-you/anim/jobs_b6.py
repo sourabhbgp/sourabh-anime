@@ -1,0 +1,19 @@
+import json
+B='projects/100k-thank-you/'; r='anim/A10x/raw/'; o='anim/A10/raw/'
+K='Edit image 1, a finished anime film frame. Keep EVERYTHING else exactly as it is, pixel for pixel in the same place and size: pose, outlines, clothes, line thickness, colours and light. Do not move, zoom, crop, restyle or relight anything. Change ONLY this: '
+G='flat pure chroma green (#00FF00), one even colour, no shadow, no gradient'
+bg=f'(1) replace the whole background (sky, trees, poles, wires, fence, grass, road, kerbs, house, pots, the shadow on the road) with {G}; green also fills the gaps between arms, body and legs, and around the sandals. '
+P='Image 2 is only a pose guide for the right arm and its bag (a closer drawing of the same man); take that pose from it, nothing else: image 1 decides his size and place. '
+E=' The banana peel stays hooked on the knot of the bag, it never flies off. Where the bag no longer hides him, draw the plain right half of the denim jacket back, the same as the left half. One right arm only, yellow rolled cuff; the bag is whole and round, the same size as in image 1, nothing cut off. His head, hair, collar, back, hem, left arm, left bag, shorts, both legs, both feet and sandals stay exactly where they are. No text.'
+A=r+'start.png'
+J=[('plate',[A],K+'remove the man, both garbage bags and his shadow on the road completely. The empty lane stays exactly the same: sky, trees, poles, wires, fence, kerbs, house, door, steps, flower pots, road with its gold light stripes. Fill what was hidden behind him with the rest of the same lane going straight away to its far end.'),
+('green',[A],K+bg+'The man and both bags stay exactly as they are.'),
+('sw0',[A,o+'sw0.png'],P+K+bg+'(2) his RIGHT arm (picture right) hangs straight down at his right side, a hand\'s width off the body, the mirror of his left arm, the fist at the height of the left fist, the bag hanging straight below that fist beside his right leg.'+E),
+('sw05',[A,o+'sw05.png'],P+K+bg+'(2) his RIGHT arm (picture right) is straight, about 25 degrees out from the body to the right, the fist low, the bag hanging from it, trailing a little.'+E),
+('sw1',[A,o+'sw15.png'],P+K+bg+'(2) his RIGHT arm (picture right) is swung out to the side, straight, about 60 degrees out from the body, the fist at the height of his lower ribs, the bag swinging out to the right beyond the fist.'+E),
+('sw15',[A,o+'sw15.png'],P+K+bg+'(2) his RIGHT arm (picture right) is lifted out to the side at shoulder height, elbow a little bent, forearm rising, the fist at the height of his ear, the bag flying out to the right beyond the fist, its neck pointing to the fist.'+E),
+('sw2',[A,o+'sw2.png'],P+K+bg+'(2) his RIGHT arm (picture right) is up as in image 2: upper arm out at shoulder height, elbow bent, the fist beside his right ear, the bag flying above and behind the fist, up and to the right of his head.'+E),
+('sw25',[A,o+'sw25.png'],P+K+bg+'(2) his RIGHT arm (picture right) as in image 2: the elbow lower and closer to the body, the fist behind the top of the right shoulder beside the neck, the bag in the air to the right of his head, tipping over toward his back.'+E),
+('sw3',[A,o+'sw3.png'],P+K+bg+'(2) his RIGHT arm (picture right) as in image 2: elbow bent and pointing forward, the forearm hidden in front, the neck of the bag lies over the right shoulder, the round bag still up and out to the right at the height of his ear and shoulder, about to drop on his back.'+E),
+('hit',[A],K+bg+'(2) the instant the bag has landed on his shoulder: the bag on his back is squashed a little wider and flatter and about 1 percent lower, its two loose tied ends and the banana peel kicked a little upward. Everything else of him stays exactly the same. No text.')]
+json.dump({'jobs':[dict(id='A10x-'+n,aspect='9:16',refs=[B+x for x in f],out=B+r+n+'.png',prompt=p) for n,f,p in J]},open('anim/jobs-b6.json','w'),indent=1)

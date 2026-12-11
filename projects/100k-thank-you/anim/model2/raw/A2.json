@@ -1,0 +1,24 @@
+{
+ "model": "IndexTeam/Index-anisora V3.2 (Wan2.2 i2v-A14B base)",
+ "name": "A2",
+ "image": "in/A2.png",
+ "last": "in/A2.png",
+ "seed": 4096,
+ "prompt": "2D anime, golden sunset. Close view from low behind a young man's head and shoulders: messy spiky black hair and a blue denim jacket, sky, trees and wires ahead of him. He walks forward calmly and steadily, away from the camera, so his shoulders and head rise and settle gently with each heavy step, staying in the middle of the picture. A steady strong wind blows from the right: the loose tips of his black hair and the left corner of his jacket collar stream and flutter to the left the whole time. We only see his back, he never turns his head. The denim back is plain. Clean crisp anime line art, flat cel shading, the same clothes, colours and light from the first frame to the last. Locked static camera, no zoom, no pan. aesthetic score: 6.0. motion score: 2.5. There is no text in the video.",
+ "width": 832,
+ "height": 1472,
+ "fps": 16,
+ "gpu": "H100",
+ "gen_s": 227.2,
+ "shape": [
+  41,
+  1472,
+  832
+ ],
+ "load_s": 109.2,
+ "container_s": 336.4,
+ "attention": "flash_attn",
+ "gpu_name": "NVIDIA H100 80GB HBM3",
+ "peak_vram_gb": 49.9,
+ "cost_so_far_usd": 0.441
+}

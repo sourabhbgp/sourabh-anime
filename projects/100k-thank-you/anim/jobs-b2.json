@@ -1,0 +1,107 @@
+{
+ "jobs": [
+  {
+   "id": "A10-plate",
+   "aspect": "9:16",
+   "refs": [
+    "projects/100k-thank-you/board/frames/A10.png"
+   ],
+   "out": "projects/100k-thank-you/anim/A10/raw/plate.png",
+   "prompt": "Edit image 1, a finished anime film frame. Keep EVERYTHING else exactly as it is, pixel for pixel in the same place and size: pose, outlines, clothes, line thickness, colours and light. Do not move, zoom, crop, restyle or relight anything. Change ONLY this: remove the man and both garbage bags completely, with his shadow. The empty lane stays exactly the same: sky, trees, poles, fence, houses, kerbs, road with its soft gold light. Fill what was hidden behind him with the rest of the same lane going straight away to its far end, road, distant trees and a soft gold glow at the end. Same clean ink lines and flat cel colour as image 1. No text, no border, no comic marks."
+  },
+  {
+   "id": "A10-green",
+   "aspect": "9:16",
+   "refs": [
+    "projects/100k-thank-you/board/frames/A10.png"
+   ],
+   "out": "projects/100k-thank-you/anim/A10/raw/green.png",
+   "prompt": "Edit image 1, a finished anime film frame. Keep EVERYTHING else exactly as it is, pixel for pixel in the same place and size: pose, outlines, clothes, line thickness, colours and light. Do not move, zoom, crop, restyle or relight anything. Change ONLY this: replace the whole background (sky, trees, poles, wires, fence, grass, road, kerbs, houses, shadows on the ground) with flat pure chroma green (#00FF00), one even colour, no shadow, no gradient; the green also fills the gaps between his arms and his body and between his legs. The man and both bags stay exactly as they are. Same clean ink lines and flat cel colour as image 1. No text, no border, no comic marks."
+  },
+  {
+   "id": "A10-sw0",
+   "aspect": "9:16",
+   "refs": [
+    "projects/100k-thank-you/board/frames/A10.png",
+    "projects/100k-thank-you/anim/A10/raw/pose-sw0.png"
+   ],
+   "out": "projects/100k-thank-you/anim/A10/raw/sw0.png",
+   "prompt": "Image 2 is only a pose guide for the right arm and the bag (an older drawing of the same man, smaller); take the arm and bag pose from it, nothing else. Edit image 1, a finished anime film frame. Keep EVERYTHING else exactly as it is, pixel for pixel in the same place and size: pose, outlines, clothes, line thickness, colours and light. Do not move, zoom, crop, restyle or relight anything. Change ONLY this: (1) replace the whole background (sky, trees, poles, wires, fence, grass, road, kerbs, houses, shadows on the ground) with flat pure chroma green (#00FF00), one even colour, no shadow, no gradient; the green also fills the gaps between his arms and his body and between his legs. (2) his RIGHT arm (picture right) and its garbage bag with the banana peel: the arm now hangs straight down at his right side, a hand's width off the body, the mirror of his left arm, the fist at the height of the left fist, the bag hanging below the fist and leaving by the bottom edge. The peel stays hooked on the knot of the bag, it never flies off. Where the bag no longer hides him, draw the plain right side of the denim jacket back, the same as the left side. One right arm only, yellow rolled cuff, same bag size as in image 1. His head, hair, collar, shoulders line, back, hem, left arm, left bag and shorts stay exactly where they are. Parts outside the picture are simply cut off by the edge. Same clean ink lines and flat cel colour as image 1. No text, no border, no comic marks."
+  },
+  {
+   "id": "A10-sw1",
+   "aspect": "9:16",
+   "refs": [
+    "projects/100k-thank-you/board/frames/A10.png",
+    "projects/100k-thank-you/anim/A10/raw/pose-swing1.png"
+   ],
+   "out": "projects/100k-thank-you/anim/A10/raw/sw1.png",
+   "prompt": "Image 2 is only a pose guide for the right arm and the bag (an older drawing of the same man, smaller); take the arm and bag pose from it, nothing else. Edit image 1, a finished anime film frame. Keep EVERYTHING else exactly as it is, pixel for pixel in the same place and size: pose, outlines, clothes, line thickness, colours and light. Do not move, zoom, crop, restyle or relight anything. Change ONLY this: (1) replace the whole background (sky, trees, poles, wires, fence, grass, road, kerbs, houses, shadows on the ground) with flat pure chroma green (#00FF00), one even colour, no shadow, no gradient; the green also fills the gaps between his arms and his body and between his legs. (2) his RIGHT arm (picture right) and its garbage bag with the banana peel: the arm swings out to the side, straight, about 40 degrees away from the body, the fist low on the right near the picture edge, the bag swinging out from the fist, trailing, partly cut off by the right edge of the picture. The peel stays hooked on the knot of the bag, it never flies off. Where the bag no longer hides him, draw the plain right side of the denim jacket back, the same as the left side. One right arm only, yellow rolled cuff, same bag size as in image 1. His head, hair, collar, shoulders line, back, hem, left arm, left bag and shorts stay exactly where they are. Parts outside the picture are simply cut off by the edge. Same clean ink lines and flat cel colour as image 1. No text, no border, no comic marks."
+  },
+  {
+   "id": "A10-sw2",
+   "aspect": "9:16",
+   "refs": [
+    "projects/100k-thank-you/board/frames/A10.png",
+    "projects/100k-thank-you/anim/A10/raw/pose-swing2.png"
+   ],
+   "out": "projects/100k-thank-you/anim/A10/raw/sw2.png",
+   "prompt": "Image 2 is only a pose guide for the right arm and the bag (an older drawing of the same man, smaller); take the arm and bag pose from it, nothing else. Edit image 1, a finished anime film frame. Keep EVERYTHING else exactly as it is, pixel for pixel in the same place and size: pose, outlines, clothes, line thickness, colours and light. Do not move, zoom, crop, restyle or relight anything. Change ONLY this: (1) replace the whole background (sky, trees, poles, wires, fence, grass, road, kerbs, houses, shadows on the ground) with flat pure chroma green (#00FF00), one even colour, no shadow, no gradient; the green also fills the gaps between his arms and his body and between his legs. (2) his RIGHT arm (picture right) and its garbage bag with the banana peel: the arm is up: upper arm out to the side at shoulder height, elbow bent, the fist beside his right ear, the bag flying above and behind the fist, up and to the right of his head, its neck pointing to the fist, its round body partly cut off by the right edge of the picture. Do not copy the loose flying peel of image 2: the peel trails from the knot. The peel stays hooked on the knot of the bag, it never flies off. Where the bag no longer hides him, draw the plain right side of the denim jacket back, the same as the left side. One right arm only, yellow rolled cuff, same bag size as in image 1. His head, hair, collar, shoulders line, back, hem, left arm, left bag and shorts stay exactly where they are. Parts outside the picture are simply cut off by the edge. Same clean ink lines and flat cel colour as image 1. No text, no border, no comic marks."
+  },
+  {
+   "id": "A10-sw3",
+   "aspect": "9:16",
+   "refs": [
+    "projects/100k-thank-you/board/frames/A10.png",
+    "projects/100k-thank-you/anim/A10/raw/pose-sw2b.png"
+   ],
+   "out": "projects/100k-thank-you/anim/A10/raw/sw3.png",
+   "prompt": "Image 2 is only a pose guide for the right arm and the bag (an older drawing of the same man, smaller); take the arm and bag pose from it, nothing else. Edit image 1, a finished anime film frame. Keep EVERYTHING else exactly as it is, pixel for pixel in the same place and size: pose, outlines, clothes, line thickness, colours and light. Do not move, zoom, crop, restyle or relight anything. Change ONLY this: (1) replace the whole background (sky, trees, poles, wires, fence, grass, road, kerbs, houses, shadows on the ground) with flat pure chroma green (#00FF00), one even colour, no shadow, no gradient; the green also fills the gaps between his arms and his body and between his legs. (2) his RIGHT arm (picture right) and its garbage bag with the banana peel: the bag is just tipping over his right shoulder: the elbow bent and pointing down and forward so the forearm is hidden in front of his shoulder, only a bit of sleeve and yellow cuff seen at his right side, the twisted neck of the bag lies on top of the right shoulder, the round body of the bag is still up and out to the right at the height of his ear and shoulder, about to drop on his back. Do not copy the loose flying peel of image 2: the peel trails up from the knot. The peel stays hooked on the knot of the bag, it never flies off. Where the bag no longer hides him, draw the plain right side of the denim jacket back, the same as the left side. One right arm only, yellow rolled cuff, same bag size as in image 1. His head, hair, collar, shoulders line, back, hem, left arm, left bag and shorts stay exactly where they are. Parts outside the picture are simply cut off by the edge. Same clean ink lines and flat cel colour as image 1. No text, no border, no comic marks."
+  },
+  {
+   "id": "A10-hit",
+   "aspect": "9:16",
+   "refs": [
+    "projects/100k-thank-you/board/frames/A10.png"
+   ],
+   "out": "projects/100k-thank-you/anim/A10/raw/hit.png",
+   "prompt": "Edit image 1, a finished anime film frame. Keep EVERYTHING else exactly as it is, pixel for pixel in the same place and size: pose, outlines, clothes, line thickness, colours and light. Do not move, zoom, crop, restyle or relight anything. Change ONLY this: (1) replace the whole background (sky, trees, poles, wires, fence, grass, road, kerbs, houses, shadows on the ground) with flat pure chroma green (#00FF00), one even colour, no shadow, no gradient; the green also fills the gaps between his arms and his body and between his legs. (2) this is the instant the bag has landed on his shoulder: the bag on his back is squashed a little wider and flatter and about 2 percent lower, its two loose tied ends and the banana peel kicked a little upward. The right sleeve, the body, the left arm, the left bag and the shorts stay exactly the same. Same clean ink lines and flat cel colour as image 1. No text, no border, no comic marks."
+  },
+  {
+   "id": "A10-hair8",
+   "aspect": "16:9",
+   "refs": [
+    "projects/100k-thank-you/anim/A10/ref-hair.png"
+   ],
+   "out": "projects/100k-thank-you/anim/A10/raw/hair6.png",
+   "prompt": "An animation sheet: a 3x2 grid, six equal cells filling the picture, no lines, no gaps, no numbers, no text. Every cell is image 1, the same crop, same size, same place, on a flat pure chroma green (#00FF00) background in place of sky and trees: the back of a young man's head. Head, ears, neck and collar are locked and identical in all cells. ONLY the tips of his short black hair move, in a steady wind from the picture RIGHT to the picture LEFT: the tips on top and at both sides bend and stream toward the picture LEFT, a soft ripple running through them from right to left. Same hairstyle, same locks, only their ends move, about 5 percent of the head's width. The six drawings are ONE smooth looping wave in order, drawing 6 flows back into drawing 1, never swinging back against the wind. Small even changes from cell to cell. Crisp ink lines, flat cel colour."
+  },
+  {
+   "id": "A1-sheet",
+   "aspect": "16:9",
+   "refs": [
+    "projects/100k-thank-you/board/frames/A1.png"
+   ],
+   "out": "projects/100k-thank-you/anim/A1/raw/sheet.png",
+   "prompt": "An animation sheet: a 4x2 grid, eight equal cells filling the picture, no lines, no gaps, no numbers, no text, flat pure chroma green (#00FF00) background in every cell. Image 1 is the LAST drawing: a man's bare right leg in a white flip-flop, pure side view, outer side to us, toes to the picture right, leg cut off by the top edge. Draw the eight steps of this foot landing from a walk, locked side camera, same size and style in all cells, one leg only, the road level is the same invisible line in all cells. Cell 1: foot in the air, coming in from the left, toes pulled up about 25 degrees, heel lowest, the flip-flop hanging a little off the heel. Cell 2: same, lower and further right. Cell 3: the back edge of the heel touches the road, toes up 25 degrees, shin leaning back. Cell 4: heel down, toes up 16 degrees. Cell 5: toes up 8 degrees. Cell 6: toes up 3 degrees. Cell 7: foot flat. Cell 8: flat, pressed, toes gripping a little. Always a pure profile: the sole is seen only as its thin white side edge, never its underside, no toenails. Heel at the same place in cells 3 to 8. Crisp ink lines, flat cel colour."
+  },
+  {
+   "id": "A1-plate",
+   "aspect": "9:16",
+   "refs": [
+    "projects/100k-thank-you/board/frames/A1.png"
+   ],
+   "out": "projects/100k-thank-you/anim/A1/raw/plate.png",
+   "prompt": "Edit image 1, a finished anime film frame. Keep EVERYTHING else exactly as it is, pixel for pixel in the same place and size: pose, outlines, clothes, line thickness, colours and light. Do not move, zoom, crop, restyle or relight anything. Change ONLY this: remove the leg, the foot, the flip-flop and the long shadow of the leg on the road completely. The empty place stays exactly the same: sky, sun, trees, fence, grass, kerb and road with its gold light patches. Fill what was hidden with the same out-of-focus grass, fence, kerb and road. Same clean ink lines and flat cel colour as image 1. No text, no border, no comic marks."
+  },
+  {
+   "id": "A1-green",
+   "aspect": "9:16",
+   "refs": [
+    "projects/100k-thank-you/board/frames/A1.png"
+   ],
+   "out": "projects/100k-thank-you/anim/A1/raw/green.png",
+   "prompt": "Edit image 1, a finished anime film frame. Keep EVERYTHING else exactly as it is, pixel for pixel in the same place and size: pose, outlines, clothes, line thickness, colours and light. Do not move, zoom, crop, restyle or relight anything. Change ONLY this: replace the whole background (sky, sun, trees, fence, grass, kerb, road, the shadow on the road) with flat pure chroma green (#00FF00), one even colour, no shadow, no gradient. The leg, the foot and the flip-flop stay exactly as they are. Same clean ink lines and flat cel colour as image 1. No text, no border, no comic marks."
+  }
+ ]
+}

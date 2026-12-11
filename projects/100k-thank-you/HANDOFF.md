@@ -1,29 +1,19 @@
-# 100K thank-you: handoff (session closed by Sourabh 2026-12-10 evening). Branch reel/15-100k-thank-you.
-## START HERE NEXT SESSION
-He will say "resume". Then ASK him for his feedback (one open question, take ALL his notes), with FEEDBACK.md read first. Build nothing before that.
+# 100K thank-you: CLOSED 2026-12-11 (branch reel/15-100k-thank-you, merged to main)
+He asked to close. Nothing here was posted by Claude; whether and where he posted is not known: ask before assuming.
 
-## State
-v1 is done and NOT approved: out/100k-v1.mp4 (25 s, 750 frames, no hero song); with the song in Edits, project "100K hero entry v1".
-Not posted. 100,399 followers on 2026-12-10. Format: 25 s Instagram STORY, may become a reel.
+## What was made
+1. **Poster (what he took):** `poster/100k-poster-FINAL.png` (941x1672, not upscaled). The auto with Sourabh 19, Maa, Nani, Mummy, Papa, the purple-suit
+   mother and her boy; board "THANK YOU 100K FOLLOWERS". Made live in his Chrome: https://chatgpt.com/c/6b1b8398-05b0-83ee-a734-e93593021c9e
+   Known faults: both of Sourabh's eyes look golden, Maa's eyes are bluish, the purple-suit mother and boy have nothing to stand on. The four
+   physics-correct versions (A1 to A4) are only in that chat; he did not pick one.
+2. **Video v4 (31.4 s, he approved it: "It's okay"):** `out/100k-v4-music.mp4` (free music, any app), `out/100k-v4-nosong.mp4`, `out/100k-v4-phone.mp4`.
+   Also in Edits as **"100K thank you v4"** (401DF9EB-1864-4068-963A-388B531D6318) with Salaam Rocky Bhai. Nobody has checked the song by ear at
+   0:06 to 0:10 (new part of the song) or its level under his line. Blind viewers never saw v3 or v4.
 
-## Approved by him (keep)
-- Script: script-roman.txt (garbage version; "100K followers" and "2 months" are his words). Onion version is dead (story/).
-- Look: healing-video jacket (board/frames/S0-lead-jacket.png); hero costumes rejected ("do not overdress him").
-- Stills: 13/13 in Studio, but see FEEDBACK.md: he now says he does not like the frames.
-- Voices, timing (sound/timing.json; a longer cut changes it) and the song "Salaam Rocky Bhai". No Gemini music.
+## Bring the media back
+`.venv-voice/bin/python scripts/media.py pull projects/100k-thank-you`. Rebuild the video: `out/join4.py` (python from .venv-parler). Drafts (v1 to v3, rejected art) went to the
+Mac's Trash on 2026-12-11, folder `100k-thank-you-drafts-2026-12-11`; they are not on HF.
 
-## Files
-COMMON.md (rules), PLAN.md (shots, floor plan), BUILD-BRIEF.md, FLUID-BRIEF.md, anim/<shot>/build.py, out/clips/<shot>.mp4, out/join.txt,
-sound/stem-final.wav (voices + effects + soft thank-you music), sound/NOTES.md (all CC0/PD), LEARNINGS.md.
-Media (art, voice, clips) is local only, not on HF, until the video is posted.
-
-## Song in Edits (MCP metapilot-native)
-Final-test project id B1EAB457-F916-4619-B77E-5526B7DD632E; older test 5799E260-40FF-4106-9F49-584E59729EC5 (can be deleted).
-audioAssetId 593705594422287, source 91.367 s at 0.5 to 6.4 s (volume 0.4 from 2.833 to 5.533), dead stop, again from 91.367 at
-20.9 to 25.0. Add with addSongToComposition at the playhead, then slip, splitAt, delete: addMediaPanelItemsToTimeline makes it
-"localAudio" (not licensed). Copy the MP4 to ~/Library/Containers/com.burbn.basel.mac/Data/tmp first. Licensed songs are stripped on
-export: Instagram only; YouTube needs the free mix (sound/mix-A.wav). Untested: sharing from Edits to a STORY. Never press Share.
-
-## Also open
-- Darwaza (Dgub7LMTNET) at ~27 h: 38.2M views, skip 23.2 %, avg watch 55.0 s, shares 13.9/1k. Add a reading to docs/analytics.md and check in the
-  app whether it is still a trial. Suggested pins (no answer yet): Darwaza, Agli Diwali, birthday part 1.
+## Song in Edits (MCP metapilot-native), the method that worked
+addSongToComposition (audioAssetId 593705594422287) at 0, splitAt, slipClip each piece to source 91.367, delete the rest, setVolume, setFade. The main beat (source 91.38)
+sits on the foot slam (0.6) and on the bag landing (26.1). beatMarkers works on licensed songs; audioLevels and audioOnsets do not. Never press Share.

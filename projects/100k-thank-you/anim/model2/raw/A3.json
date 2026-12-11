@@ -1,0 +1,24 @@
+{
+ "model": "IndexTeam/Index-anisora V3.2 (Wan2.2 i2v-A14B base)",
+ "name": "A3",
+ "image": "in/A3.png",
+ "last": "in/A3.png",
+ "seed": 4096,
+ "prompt": "2D anime, golden sunset, strong steady wind. Tight close view of a young man's neck and chest: navy blue t-shirt with a plain mustard-yellow neck band, open blue denim jacket with metal snap buttons. The wind blows the loose open front edge of the jacket on the left side of the picture: it lifts, flutters and streams back to the left, away from his chest, then swings home again, heavy denim cloth. The collar corner flutters too. His chest rises with a slow breath, his neck and chin stay still. The t-shirt stays plain navy with no print, the buttons stay in their places. His mouth and eyes stay out of the picture. Clean crisp anime line art, flat cel shading, the same clothes, colours and light from the first frame to the last. Locked static camera, no zoom, no pan. aesthetic score: 6.0. motion score: 3.0. There is no text in the video.",
+ "width": 832,
+ "height": 1472,
+ "fps": 16,
+ "gpu": "H100",
+ "gen_s": 210.2,
+ "shape": [
+  41,
+  1472,
+  832
+ ],
+ "load_s": 109.2,
+ "container_s": 546.5,
+ "attention": "flash_attn",
+ "gpu_name": "NVIDIA H100 80GB HBM3",
+ "peak_vram_gb": 50.5,
+ "cost_so_far_usd": 0.716
+}

@@ -1,0 +1,121 @@
+{
+ "jobs": [
+  {
+   "id": "A4-eyesL",
+   "prompt": "Edit image 1, a square crop of a finished anime film frame. Keep EVERYTHING else exactly as it is, pixel for pixel in the same place and size: head position and tilt, hair, ears, nose, jaw and face outline, skin colour, clothes, background, line thickness and light. Do not move, zoom, crop, restyle or relight anything. Change ONLY this: (1) only his two irises slide to the corner of the eyes toward picture LEFT, as if someone called him from picture left, the eyes the same size and open, the picture-left iris stays gold, the picture-right iris stays brown; (2) both eyebrows lift a little and lose their frown: softer, flatter, slightly raised, mildly surprised. The closed straight mouth is unchanged and the head does not turn. Same clean ink lines and flat cel colour as image 1. No tears, no sweat drop, no blush, no comic marks, no text, no border.",
+   "refs": [
+    "projects/100k-thank-you/anim/A4/crop.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/100k-thank-you/anim/A4/eyesL.png"
+  },
+  {
+   "id": "A4-half",
+   "prompt": "Edit image 1, a square crop of a finished anime film frame. Keep EVERYTHING else exactly as it is, pixel for pixel in the same place and size: head position and tilt, hair, ears, nose, jaw and face outline, skin colour, clothes, background, line thickness and light. Do not move, zoom, crop, restyle or relight anything. Change ONLY this: both eyes are HALF closed, the middle drawing of a normal calm blink: the upper eyelids have come down to the middle of the irises, the lower half of each iris still shows with the same colour (gold on picture left, brown on picture right), looking straight at the viewer. Eyebrows and mouth unchanged. Same clean ink lines and flat cel colour as image 1. No tears, no sweat drop, no blush, no comic marks, no text, no border.",
+   "refs": [
+    "projects/100k-thank-you/anim/A4/crop.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/100k-thank-you/anim/A4/half.png"
+  },
+  {
+   "id": "A4-ee",
+   "prompt": "Edit image 1, a square crop of a finished anime film frame. Keep EVERYTHING else exactly as it is, pixel for pixel in the same place and size: head position and tilt, hair, ears, nose, jaw and face outline, skin colour, clothes, background, line thickness and light. Do not move, zoom, crop, restyle or relight anything. Change ONLY this: his mouth is open saying 'ee' in normal calm talking: a low wide opening about as wide as the closed mouth, upper teeth showing as one clean white band, a thin dark line under it, even on both sides, not smiling. Eyes and eyebrows unchanged, the chin does not move. Same clean ink lines and flat cel colour as image 1. No tears, no sweat drop, no blush, no comic marks, no text, no border.",
+   "refs": [
+    "projects/100k-thank-you/anim/A4/crop.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/100k-thank-you/anim/A4/ee.png"
+  },
+  {
+   "id": "A8-green",
+   "prompt": "Edit image 1 in place, a finished anime film frame. Same camera, same size, same position to the pixel. Keep ONLY the young man in the open denim jacket, exactly as drawn, with the same ink outline, colours and light, every loose hair strand included. Replace EVERYTHING else, all of the background, the woman, the house and the lane, with one flat pure green (#00FF00), no shadow, no gradient, no green light on the figure, no text, no border.",
+   "refs": [
+    "projects/100k-thank-you/board/frames/S2-03.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/100k-thank-you/anim/A8/green.png"
+  },
+  {
+   "id": "A5-green",
+   "prompt": "Edit image 1 in place, a finished anime film frame. Same camera, same size, same position to the pixel. Keep ONLY the woman in the green saree, exactly as drawn, with the same ink outline, colours and light, every loose hair strand included. Replace EVERYTHING else, all of the background, with one flat pure green (#00FF00), no shadow, no gradient, no green light on the figure, no text, no border.",
+   "refs": [
+    "projects/100k-thank-you/board/frames/S2-02.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/100k-thank-you/anim/A5/green.png"
+  },
+  {
+   "id": "A9-green",
+   "prompt": "Edit image 1 in place, a finished anime film frame. Same camera, same size, same position to the pixel. Keep ONLY the woman in the green saree, exactly as drawn, with the same ink outline, colours and light, every loose hair strand included. Replace EVERYTHING else, all of the background, with one flat pure green (#00FF00), no shadow, no gradient, no green light on the figure, no text, no border.",
+   "refs": [
+    "projects/100k-thank-you/board/frames/S2-04.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/100k-thank-you/anim/A9/green.png"
+  },
+  {
+   "id": "A5-plate",
+   "prompt": "Edit image 1, a finished anime film frame. Remove ONLY the woman, completely, and draw the background that was behind: the cream house wall, the wooden door, the gate pillar with the flower pot, the black iron gate, the paving and the kerb. Everything else stays exactly where it is, same size, same drawing style and light. No people, no text, no border.",
+   "refs": [
+    "projects/100k-thank-you/board/frames/S2-02.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/100k-thank-you/anim/A5/plate.png"
+  },
+  {
+   "id": "A9-plate",
+   "prompt": "Edit image 1, a finished anime film frame. Remove ONLY the woman, completely, and draw the background that was behind: the cream house wall, the wooden door, the pot and the black iron gate, the paving. Everything else stays exactly where it is, same size, same drawing style and light. No people, no text, no border.",
+   "refs": [
+    "projects/100k-thank-you/board/frames/S2-04.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/100k-thank-you/anim/A9/plate.png"
+  },
+  {
+   "id": "A8-half",
+   "prompt": "Edit image 1, a square crop of a finished anime film frame. Keep EVERYTHING else exactly as it is, pixel for pixel in the same place and size: head position and tilt, hair, ears, nose, jaw and face outline, skin colour, clothes, background, line thickness and light. Do not move, zoom, crop, restyle or relight anything. Change ONLY this: both eyes are HALF closed, the middle drawing of a normal calm blink: the upper eyelids have come down to the middle of the irises, the lower half of each iris still shows with the same colour (gold on picture left, brown on picture right), looking straight at the viewer. Eyebrows, hair and mouth unchanged. Same clean ink lines and flat cel colour as image 1. No tears, no sweat drop, no blush, no comic marks, no text, no border.",
+   "refs": [
+    "projects/100k-thank-you/anim/S2-03/crop-him.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/100k-thank-you/anim/A8/half.png"
+  },
+  {
+   "id": "A8-soft",
+   "prompt": "Edit image 1, a square crop of a finished anime film frame. Keep EVERYTHING else exactly as it is, pixel for pixel in the same place and size: head position and tilt, hair, ears, nose, jaw and face outline, skin colour, clothes, background, line thickness and light. Do not move, zoom, crop, restyle or relight anything. Change ONLY this: (1) both eyebrows become soft, relaxed and LEVEL, no frown, inner ends no lower than the outer ends, the two brows matching each other; (2) his closed mouth becomes a very small gentle honest smile, lips together, perfectly EVEN: both corners at the same height, the same short length on both sides of the nose, never a smirk. Eyes unchanged, open and looking at the viewer. Same clean ink lines and flat cel colour as image 1. No tears, no sweat drop, no blush, no comic marks, no text, no border.",
+   "refs": [
+    "projects/100k-thank-you/anim/S2-03/crop-him.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/100k-thank-you/anim/A8/soft.png"
+  },
+  {
+   "id": "A8-ah",
+   "prompt": "Edit image 1, a square crop of a finished anime film frame. Keep EVERYTHING else exactly as it is, pixel for pixel in the same place and size: head position and tilt, hair, ears, nose, jaw and face outline, skin colour, clothes, background, line thickness and light. Do not move, zoom, crop, restyle or relight anything. Change ONLY this: his mouth is open saying 'ah' in normal calm friendly talking: a medium opening, a little wider than it is tall, about 60 percent of the width of the closed smile in image 1, centred under the nose, upper teeth as one clean band, dark inside, even on both sides. Eyes and eyebrows unchanged, the chin does not move. Same clean ink lines and flat cel colour as image 1. No tears, no sweat drop, no blush, no comic marks, no text, no border.",
+   "refs": [
+    "projects/100k-thank-you/anim/S2-03/crop-him.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/100k-thank-you/anim/A8/ah.png"
+  },
+  {
+   "id": "A8-ee",
+   "prompt": "Edit image 1, a square crop of a finished anime film frame. Keep EVERYTHING else exactly as it is, pixel for pixel in the same place and size: head position and tilt, hair, ears, nose, jaw and face outline, skin colour, clothes, background, line thickness and light. Do not move, zoom, crop, restyle or relight anything. Change ONLY this: his mouth is open saying 'ee' in normal calm friendly talking: a low wide opening about 70 percent of the width of the closed smile in image 1, centred under the nose, upper teeth showing as one clean white band, a thin dark line under it, corners very slightly up, even on both sides. Eyes and eyebrows unchanged, the chin does not move. Same clean ink lines and flat cel colour as image 1. No tears, no sweat drop, no blush, no comic marks, no text, no border.",
+   "refs": [
+    "projects/100k-thank-you/anim/S2-03/crop-him.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/100k-thank-you/anim/A8/ee.png"
+  },
+  {
+   "id": "A8-oo",
+   "prompt": "Edit image 1, a square crop of a finished anime film frame. Keep EVERYTHING else exactly as it is, pixel for pixel in the same place and size: head position and tilt, hair, ears, nose, jaw and face outline, skin colour, clothes, background, line thickness and light. Do not move, zoom, crop, restyle or relight anything. Change ONLY this: his mouth is open saying 'oh' in normal calm talking: a rounded oval opening about 35 percent of the width of the closed smile in image 1 and nearly as tall as wide, lips slightly rounded, dark inside, no teeth, centred under the nose. Eyes and eyebrows unchanged, the chin does not move. Same clean ink lines and flat cel colour as image 1. No tears, no sweat drop, no blush, no comic marks, no text, no border.",
+   "refs": [
+    "projects/100k-thank-you/anim/S2-03/crop-him.png"
+   ],
+   "aspect": "1:1",
+   "out": "projects/100k-thank-you/anim/A8/oo.png"
+  }
+ ]
+}

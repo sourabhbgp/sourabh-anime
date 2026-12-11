@@ -1,0 +1,35 @@
+{
+ "board": "projects/100k-thank-you/board",
+ "jobs": [
+  {
+   "id": "A10-fix",
+   "aspect": "9:16",
+   "out": "projects/100k-thank-you/board/work/A10-v2.png",
+   "refs": [
+    "projects/100k-thank-you/board/frames/A10.png",
+    "projects/100k-thank-you/board/frames/S0-lead-jacket.png"
+   ],
+   "prompt": "Edit image 1, a finished anime film frame. Change ONLY his RIGHT arm, the one at the picture's right, behind the garbage bag: now it is drawn wrong, with a piece of bare skin above a yellow cuff and denim below the cuff. Correct it: the blue denim jacket sleeve comes off the right shoulder at about 76 percent of the width and 46 percent of the height and runs DOWN along the right outer edge of the garbage bag as one unbroken denim upper arm, to a bent elbow pointing down at about 90 percent of the width and 57 percent of the height, where one wide mustard cuff just shows; the forearm goes forward, away from us, and is hidden behind the elbow and the bag. Between the shoulder and the cuff there is only denim: NO bare skin, no hand, no fingers, no second cuff, no denim after the cuff. The strong right shoulder is as broad and as high as the left one. The wall, window and vines behind continue naturally. Image 2 shows the jacket. Everything else stays exactly as it is: same framing, same size and position of everything, same lines, colours, light and background. No text, no border."
+  },
+  {
+   "id": "A3-fix",
+   "aspect": "9:16",
+   "out": "projects/100k-thank-you/board/work/A3-v2.png",
+   "refs": [
+    "projects/100k-thank-you/board/work/A3-base.png",
+    "projects/100k-thank-you/board/frames/S0-lead-jacket.png"
+   ],
+   "prompt": "Edit image 1, a finished anime film frame that is a little soft because it was enlarged. Redraw it sharp and clean at exactly the same framing. The top edge of the picture cuts his face just above the point of the chin: we see only the chin and jaw line at the very top, no mouth, no lips, no nose. Remove the small yellow dust specks from the jacket and the air: the jacket is clean blue denim. Image 2 shows the jacket. No hands, no bags, no pockets. Everything else stays exactly as it is: same framing, same size and position of everything, same lines, colours, light and background. No text, no border."
+  },
+  {
+   "id": "A1-fix",
+   "aspect": "9:16",
+   "out": "projects/100k-thank-you/board/work/A1-v2.png",
+   "refs": [
+    "projects/100k-thank-you/board/frames/A1.png",
+    "projects/100k-thank-you/board/frames/S0-lead-jacket.png"
+   ],
+   "prompt": "Edit image 1, a finished anime film frame. Change only two things. ONE: remove all the gold dust and sand grains at the heel, in the air and on the sole: the road, air and flip-flop there are clean. TWO: the front of the foot: this is the OUTER side of a RIGHT foot, so nearest to us at the toes is the LITTLE toe, with two or three short toe outlines stepping behind it and ending in the big toe tip at the far right, all low and rounded, drawn with a few thin ink lines, no toenails; the outer edge of the foot lies flat along the sole with no raised arch. The true side view, the white flip-flop lying flat, the strap, the leg, the sun behind and the warm rim stay. Everything else stays exactly as it is: same framing, same size and position of everything, same lines, colours, light and background. No text, no border."
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "model": "IndexTeam/Index-anisora V3.2 (Wan2.2 i2v-A14B base)",
+ "name": "A10w",
+ "image": "in/A10w.png",
+ "seed": 4096,
+ "frames": 73,
+ "prompt": "2D anime, golden evening, slow motion. A strong young man seen from straight behind walks away from the camera down the middle of the quiet lane, with slow, heavy, powerful, confident steps, like a film hero. His feet stay hip-wide apart: the right foot steps forward on the right side and plants flat, then the left foot steps forward on the left side and plants flat, and again, right, left. His legs stay apart, with road visible between his knees; they never cross and never touch. His shoulders stay level and steady, his back straight, his head still and facing away. A fat black garbage bag with a banana peel rests on his right shoulder, another black garbage bag hangs from his left hand and swings a little. Blue denim jacket with rolled mustard-yellow cuffs, black shorts, bare legs, white flip-flops. He gets slowly smaller as he walks away. The lane, the house, the fence and the trees stay still, the leaves stir a little. Clean crisp anime line art, flat cel shading, the same clothes, colours and light from the first frame to the last. Locked static camera, no zoom, no pan. aesthetic score: 6.0. motion score: 3.0. There is no text in the video.",
+ "width": 832,
+ "height": 1472,
+ "fps": 16,
+ "gpu": "H100",
+ "gen_s": 461.5,
+ "shape": [
+  73,
+  1472,
+  832
+ ],
+ "load_s": 109.2,
+ "container_s": 1008.0,
+ "attention": "flash_attn",
+ "gpu_name": "NVIDIA H100 80GB HBM3",
+ "peak_vram_gb": 67.0,
+ "cost_so_far_usd": 1.321
+}

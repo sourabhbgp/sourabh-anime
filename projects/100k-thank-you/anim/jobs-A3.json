@@ -1,0 +1,22 @@
+{
+ "jobs": [
+  {
+   "id": "A5-arm2",
+   "prompt": "Edit image 1 in place. Same camera, same size, same flat pure green (#00FF00) background, same ink outline, flat cel colours and light, the same woman drawn by the same hand. This is the next drawing of the same animation, so the change is SMALL: ONLY her raised hand on picture RIGHT changes, from the bangles up. She is beckoning someone to come quickly: the wrist is the same, the four fingers together are bent forward at the knuckles, half way down, so we see them shorter (foreshortened), their tips coming toward us and a little down, the palm half hidden; the thumb stays relaxed at the picture-left side of the hand. The forearm, the two gold bangles, the elbow, her head, face, laugh, braid, saree and her other arm stay exactly where they are, to the pixel. Four fingers and one thumb, natural size, no extra fingers. No text, no border, no green light on the figure.",
+   "refs": [
+    "projects/100k-thank-you/anim/A5/arm1.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/100k-thank-you/anim/A5/arm2.png"
+  },
+  {
+   "id": "A5-arm3",
+   "prompt": "Edit image 1 in place. Same camera, same size, same flat pure green (#00FF00) background, same ink outline, flat cel colours and light, the same woman drawn by the same hand. This is the next drawing of the same animation, so the change is SMALL: ONLY her raised hand on picture RIGHT changes, from the bangles up. She is beckoning someone to come quickly: the four fingers together are folded down toward her palm, the fingertips pointing down at the palm, so we see the first finger joints on top and the fingers covering the palm, a loose relaxed curl, not a tight fist; the thumb stays relaxed at the picture-left side of the hand. The forearm, the two gold bangles, the elbow, her head, face, laugh, braid, saree and her other arm stay exactly where they are, to the pixel. Four fingers and one thumb, natural size, no extra fingers. No text, no border, no green light on the figure.",
+   "refs": [
+    "projects/100k-thank-you/anim/A5/arm1.png"
+   ],
+   "aspect": "9:16",
+   "out": "projects/100k-thank-you/anim/A5/arm3.png"
+  }
+ ]
+}

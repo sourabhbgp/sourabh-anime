@@ -1,0 +1,44 @@
+{
+ "jobs": [
+  {
+   "id": "A10-sw05",
+   "aspect": "9:16",
+   "refs": [
+    "projects/100k-thank-you/anim/A10/raw/sw0.png",
+    "projects/100k-thank-you/anim/A10/raw/sw1.png"
+   ],
+   "out": "projects/100k-thank-you/anim/A10/raw/sw05.png",
+   "prompt": "Edit image 1 in place. Same flat pure chroma green (#00FF00) background, same camera, size and position to the pixel, same ink lines and flat cel colours. Change ONLY his RIGHT arm (picture right) with its garbage bag: image 2 is the next moment of the swing. Draw the moment HALFWAY between image 1 and image 2: the straight arm about 20 degrees away from the body, the fist halfway between the two fists, the bag hanging from it and trailing a little. The banana peel stays hooked on the knot of the bag. One right arm only, yellow rolled cuff. His head, hair, collar, back, hem, left arm, left bag and shorts stay exactly the same; where the arm or bag no longer hides him, draw the plain denim jacket. Parts outside the picture are cut off by its edge. No text."
+  },
+  {
+   "id": "A10-sw15",
+   "aspect": "9:16",
+   "refs": [
+    "projects/100k-thank-you/anim/A10/raw/sw1.png",
+    "projects/100k-thank-you/anim/A10/raw/sw2.png",
+    "projects/100k-thank-you/anim/A10/raw/pose-sw1c.png"
+   ],
+   "out": "projects/100k-thank-you/anim/A10/raw/sw15.png",
+   "prompt": "Edit image 1 in place. Same flat pure chroma green (#00FF00) background, same camera, size and position to the pixel, same ink lines and flat cel colours. Change ONLY his RIGHT arm (picture right) with its garbage bag: image 2 is the later moment of the swing, image 3 an old small pose guide. Draw the moment HALFWAY between image 1 and image 2: the arm is lifted straight out to the side at shoulder height, elbow a little bent, forearm rising, the fist near the right edge of the picture; the bag swings out beyond the fist, almost all of it cut off by the right edge of the picture. The banana peel stays hooked on the knot of the bag. One right arm only, yellow rolled cuff. His head, hair, collar, back, hem, left arm, left bag and shorts stay exactly the same; where the arm or bag no longer hides him, draw the plain denim jacket. Parts outside the picture are cut off by its edge. No text."
+  },
+  {
+   "id": "A10-sw25",
+   "aspect": "9:16",
+   "refs": [
+    "projects/100k-thank-you/anim/A10/raw/sw2.png",
+    "projects/100k-thank-you/anim/A10/raw/sw3.png"
+   ],
+   "out": "projects/100k-thank-you/anim/A10/raw/sw25.png",
+   "prompt": "Edit image 1 in place. Same flat pure chroma green (#00FF00) background, same camera, size and position to the pixel, same ink lines and flat cel colours. Change ONLY his RIGHT arm (picture right) with its garbage bag: image 2 is the next moment of the swing. Draw the moment HALFWAY between image 1 and image 2: the elbow has come down lower and closer to the body, the fist is just behind the top of the right shoulder beside the neck, the bag is up in the air to the right of his head, between its two places, tipping over toward his back. The banana peel stays hooked on the knot of the bag. One right arm only, yellow rolled cuff. His head, hair, collar, back, hem, left arm, left bag and shorts stay exactly the same; where the arm or bag no longer hides him, draw the plain denim jacket. Parts outside the picture are cut off by its edge. No text."
+  },
+  {
+   "id": "A10-hem6",
+   "aspect": "16:9",
+   "refs": [
+    "projects/100k-thank-you/anim/A10/ref-hem.png"
+   ],
+   "out": "projects/100k-thank-you/anim/A10/raw/hem6.png",
+   "prompt": "An animation sheet: a 3x2 grid, six equal cells filling the picture, no lines, no gaps, no numbers, no text. Every cell is image 1, the same crop, same size, same place, same flat pure chroma green (#00FF00) background: the lower back of a denim jacket with a black bag on the right. ONLY the lower hem of the jacket (the bottom band and the part just above it, with the navy t-shirt strip below) lifts and flutters softly in a steady wind from the picture RIGHT to the picture LEFT: the left bottom corner flicks out a little to the left, one soft fold travels along the hem from right to left. The bag, the shorts, the belt line and the upper jacket are locked and identical. The six drawings are ONE smooth looping wave in order, drawing 6 flows back into drawing 1. Small even changes. Crisp ink lines, flat cel colour."
+  }
+ ]
+}

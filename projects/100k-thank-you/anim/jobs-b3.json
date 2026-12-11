@@ -1,0 +1,44 @@
+{
+ "jobs": [
+  {
+   "id": "A1-air",
+   "aspect": "9:16",
+   "refs": [
+    "projects/100k-thank-you/anim/A1/raw/green.png",
+    "projects/100k-thank-you/anim/A1/raw/cell-air.png"
+   ],
+   "out": "projects/100k-thank-you/anim/A1/raw/air.png",
+   "prompt": "Image 2 is only a pose guide (a small animation drawing of the same leg); take the angle of the foot, the sandal and the shin from it, nothing else. Edit image 1 in place: same flat pure chroma green (#00FF00) background, same size of leg and foot, same ink lines, colours, golden rim light on the right edge of the shin, leg still leaving by the top edge of the picture. Change ONLY the pose: the foot is in the air just before it lands: toes pulled up about 25 degrees, the heel is the lowest point; the back end of the sandal hangs about 1 percent of the picture width away from the heel. The back end of the sandal is at 20 percent of the picture width and 72 percent of the height; the shin leans back a little more, as in image 2. Pure side view: the sole is seen only as its thin pale side edge, never its underside, no toenails. One leg only. No text."
+  },
+  {
+   "id": "A1-heel",
+   "aspect": "9:16",
+   "refs": [
+    "projects/100k-thank-you/anim/A1/raw/green.png",
+    "projects/100k-thank-you/anim/A1/raw/cell-heel.png"
+   ],
+   "out": "projects/100k-thank-you/anim/A1/raw/heel.png",
+   "prompt": "Image 2 is only a pose guide (a small animation drawing of the same leg); take the angle of the foot, the sandal and the shin from it, nothing else. Edit image 1 in place: same flat pure chroma green (#00FF00) background, same size of leg and foot, same ink lines, colours, golden rim light on the right edge of the shin, leg still leaving by the top edge of the picture. Change ONLY the pose: the back edge of the sandal has just touched the road: the lowest back corner of the sole stays at exactly the same point as in image 1 (20 percent of the width, 72 percent of the height), the toes are up about 22 degrees; the shin leans back a little more, as in image 2. Pure side view: the sole is seen only as its thin pale side edge, never its underside, no toenails. One leg only. No text."
+  },
+  {
+   "id": "A1-t16",
+   "aspect": "9:16",
+   "refs": [
+    "projects/100k-thank-you/anim/A1/raw/green.png",
+    "projects/100k-thank-you/anim/A1/raw/cell-t16.png"
+   ],
+   "out": "projects/100k-thank-you/anim/A1/raw/t16.png",
+   "prompt": "Image 2 is only a pose guide (a small animation drawing of the same leg); take the angle of the foot, the sandal and the shin from it, nothing else. Edit image 1 in place: same flat pure chroma green (#00FF00) background, same size of leg and foot, same ink lines, colours, golden rim light on the right edge of the shin, leg still leaving by the top edge of the picture. Change ONLY the pose: the heel is on the road at exactly the same point as in image 1, the toes are still up about 14 degrees, the sandal bends slightly; the shin leans back almost as in image 1. Pure side view: the sole is seen only as its thin pale side edge, never its underside, no toenails. One leg only. No text."
+  },
+  {
+   "id": "A1-t8",
+   "aspect": "9:16",
+   "refs": [
+    "projects/100k-thank-you/anim/A1/raw/green.png",
+    "projects/100k-thank-you/anim/A1/raw/cell-t8.png"
+   ],
+   "out": "projects/100k-thank-you/anim/A1/raw/t8.png",
+   "prompt": "Image 2 is only a pose guide (a small animation drawing of the same leg); take the angle of the foot, the sandal and the shin from it, nothing else. Edit image 1 in place: same flat pure chroma green (#00FF00) background, same size of leg and foot, same ink lines, colours, golden rim light on the right edge of the shin, leg still leaving by the top edge of the picture. Change ONLY the pose: the heel is on the road at exactly the same point as in image 1, the toes are up only about 7 degrees, the front of the sandal just over the road. The shin is the same as in image 1. Pure side view: the sole is seen only as its thin pale side edge, never its underside, no toenails. One leg only. No text."
+  }
+ ]
+}
