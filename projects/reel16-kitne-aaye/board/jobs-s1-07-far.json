@@ -1,0 +1,15 @@
+{
+ "board": "projects/reel16-kitne-aaye/board",
+ "jobs": [
+  {
+   "id": "s107-far",
+   "aspect": "9:16",
+   "prompt": "Edit this picture. REMOVE the two children seen from behind at the bottom (the girl with the braid in the patterned top and the boy with black hair in the navy t-shirt), completely, with no shadow or trace of them. Where they were, complete the empty passage floor: the same floor tiles, same tile size, same joint lines continuing straight toward us in the same perspective, the same warm evening light. The arch edge and the leaves at the right edge stay. Everything else stays exactly the same, same position, same size: the man with his arm up, the bat on the almirah, the almirah, the door, the walls, the arch. No people other than the man. Nothing new on the floor. No text.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/frames/S1-06.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/refs/s107-far-raw.png",
+   "note": "S1-06 without the children"
+  }
+ ]
+}

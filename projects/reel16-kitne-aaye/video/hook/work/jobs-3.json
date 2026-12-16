@@ -1,0 +1,23 @@
+{
+ "jobs": [
+  {
+   "id": "EM",
+   "out": "projects/reel16-kitne-aaye/video/hook/work/EM.png",
+   "aspect": "1:1",
+   "prompt": "Edit image 1, a crop of a 2D anime film frame of a sad little girl of 8. This is an animation drawing: every line of the head, hair, ear, brows, nose, chin, cheek outline, bat, background and mouth stays at exactly the same place and size, same crop, same flat cel colours, same ink line weight. No tears, no blush, no text, mouth closed as it is. Change ONLY where her eyes look: halfway between down and level: the dark brown irises sit in the middle height of the eyes, at the picture-right side of each eye, looking straight across to picture right. The upper lid line is the same as now or slightly higher, almost touching the top of the iris. Same highlights, glassy but dry.",
+   "refs": [
+    "projects/reel16-kitne-aaye/video/hook/work/face-base.png"
+   ]
+  },
+  {
+   "id": "EU2",
+   "out": "projects/reel16-kitne-aaye/video/hook/work/EU2.png",
+   "aspect": "1:1",
+   "prompt": "Edit image 1, a crop of a 2D anime film frame of a sad little girl of 8. This is an animation drawing: every line of the head, hair, ear, brows, nose, chin, cheek outline, bat, background and mouth stays at exactly the same place and size, same crop, same flat cel colours, same ink line weight. No tears, no blush, no text, mouth closed as it is. Change ONLY where her eyes look: she quietly raises her eyes to a man's face a little above her, to picture right, like the far right face in image 2. The irises sit high, their top third tucked under the upper lid, at the picture-right side of each eye, a thin even band of white below them, not a wide one. The upper lids stay soft, never wide or startled. Sad, asking, calm. Same dark brown irises, one white highlight, glassy but dry.",
+   "refs": [
+    "projects/reel16-kitne-aaye/video/hook/work/face-base.png",
+    "projects/reel16-kitne-aaye/board/frames/S0-sister.png"
+   ]
+  }
+ ]
+}

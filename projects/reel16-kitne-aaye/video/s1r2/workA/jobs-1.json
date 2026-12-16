@@ -1,0 +1,42 @@
+{
+ "jobs": [
+  {
+   "id": "r2A-03-IB",
+   "out": "projects/reel16-kitne-aaye/video/s1r2/workA/out/03-IB.png",
+   "aspect": "1:1",
+   "prompt": "Edit image 1, a crop of a 2D anime film frame: a boy of 18 with spiky black hair; his picture-left eye is golden yellow and his picture-right eye is dark brown, keep these two colours. Image 2 is a later drawing of the same held shot. Draw the in-between drawing that lies exactly halfway between image 1 and image 2. every line of the head, hair, ears, nose, jaw, cheek outline, neck, clothes and background stays at exactly the same place and size, same crop, same flat cel colours, same ink line weight. Do not move, turn or zoom anything. Dry eyes, no tears, no red, no blush, no text. Change ONLY the eyebrows and the eyelids of image 1: both eyebrows halfway down between the high happy arches of image 1 and the lower slanted brows of image 2, the upper lids halfway between the two. The irises look in the same direction as in both images. The open smile stays exactly as it is.",
+   "refs": [
+    "projects/reel16-kitne-aaye/video/s1r2/workA/in/f-grin.png",
+    "projects/reel16-kitne-aaye/video/s1r2/workA/in/f-stop.png"
+   ]
+  },
+  {
+   "id": "r2A-03-EM",
+   "out": "projects/reel16-kitne-aaye/video/s1r2/workA/out/03-EM.png",
+   "aspect": "1:1",
+   "prompt": "Edit image 1, a crop of a 2D anime film frame: a boy of 18 with spiky black hair; his picture-left eye is golden yellow and his picture-right eye is dark brown, keep these two colours. Image 2 is a later drawing of the same held shot: he has lifted his eyes. Draw the in-between drawing exactly halfway. every line of the head, hair, ears, nose, jaw, cheek outline, neck, clothes and background stays at exactly the same place and size, same crop, same flat cel colours, same ink line weight. Do not move, turn or zoom anything. Dry eyes, no tears, no red, no blush, no text. Change ONLY the eyes: both irises halfway between their place in image 1 (looking down at the table) and in image 2 (looking to the picture right and a little up), upper lids halfway. Eyebrows and the small closed smile stay exactly as they are.",
+   "refs": [
+    "projects/reel16-kitne-aaye/video/s1r2/workA/in/f-down.png",
+    "projects/reel16-kitne-aaye/video/s1r2/workA/in/f-up.png"
+   ]
+  },
+  {
+   "id": "r2A-03-H3a",
+   "out": "projects/reel16-kitne-aaye/video/s1r2/workA/out/03-H3a.png",
+   "aspect": "1:1",
+   "prompt": "Edit image 1, a crop of a 2D anime film frame, the next drawing of the same held animation shot. The boy kneels behind a low wooden table and his right arm comes from the navy sleeve with the yellow band; his hand lies flat, fingers spread, on the corner of a lined test sheet. The sheet, its written lines, the table, the navy sleeve with its yellow band, the elbow and the upper arm stay at exactly the same place and size, same crop, same flat cel colours, same ink line weight. Do not move or zoom the picture. He stops showing the sheet: he has drawn his hand back, away from us and off the sheet, about a hand's width towards the picture top, so it now rests on the bare brown wood just behind the sheet's far edge, close below his elbow, and his fingers have folded in: a loose, soft, half closed hand lying on the wood, knuckles towards us, four fingers curled under side by side with the thumb resting beside the index finger on the picture left, not a hard fist, not tense. Where the hand lay before, the sheet is complete: plain cream paper, its straight far edge and left margin line, blue written lines continue. The hand is a natural size, not bigger than before. Exactly four fingers and one thumb. No text, no other change.",
+   "refs": [
+    "projects/reel16-kitne-aaye/video/s1r2/workA/in/hand0.png"
+   ]
+  },
+  {
+   "id": "r2A-03-H3b",
+   "out": "projects/reel16-kitne-aaye/video/s1r2/workA/out/03-H3b.png",
+   "aspect": "1:1",
+   "prompt": "Edit image 1, a crop of a 2D anime film frame, the next drawing of the same held animation shot. The boy kneels behind a low wooden table and his right arm comes from the navy sleeve with the yellow band; his hand lies flat, fingers spread, on the corner of a lined test sheet. The sheet, its written lines, the table, the navy sleeve with its yellow band, the elbow and the upper arm stay at exactly the same place and size, same crop, same flat cel colours, same ink line weight. Do not move or zoom the picture. He stops showing the sheet: he has drawn his hand back, away from us and off the sheet, about a hand's width towards the picture top, so it now rests on the bare brown wood just behind the sheet's far edge, close below his elbow, and his fingers have folded in: a loose, soft, half closed hand lying on the wood, knuckles towards us, four fingers curled under side by side with the thumb resting beside the index finger on the picture left, not a hard fist, not tense. Where the hand lay before, the sheet is complete: plain cream paper, its straight far edge and left margin line, blue written lines continue. The hand is a natural size, not bigger than before. Exactly four fingers and one thumb. No text, no other change.",
+   "refs": [
+    "projects/reel16-kitne-aaye/video/s1r2/workA/in/hand0.png"
+   ]
+  }
+ ]
+}

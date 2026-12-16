@@ -1,0 +1,25 @@
+{
+ "board": "projects/reel16-kitne-aaye/board",
+ "jobs": [
+  {
+   "id": "s107-boy3",
+   "aspect": "9:16",
+   "prompt": "Edit image 1: a boy cut out on flat green, his navy blue t-shirt stops in a straight cut line before the bottom of the picture. COMPLETE THE SHIRT: continue the chest, both sleeves and the arms naturally straight down to the bottom edge of the picture, same navy blue, same soft fold lines, same dark ink outline on the picture-left side, so that he is cut only by the bottom edge and the right edge of the picture. Arms hang down relaxed, no hands visible. Everything else stays exactly the same: same place, same size, same head, hair, face, expression, neck, collar and light; do not move or enlarge him. Image 2 is his character sheet, for his shirt only. The background stays completely flat, even, pure bright GREEN (#00FF00), no shadow, no floor. Nothing printed on the shirt, nothing round his neck. One single picture, no text.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/s107-layout-boy3.png",
+    "projects/reel16-kitne-aaye/board/frames/S1-lead.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/refs/s107-boy3-raw.png",
+   "note": "A try 3: shirt completed to the bottom"
+  },
+  {
+   "id": "s107-B3",
+   "aspect": "9:16",
+   "resume": "01a27dec-38bd-7ce0-a878-1647c3413415",
+   "edit_last": 1,
+   "prompt": "Edit the last picture. Change ONLY the boy's face; everything else stays exactly the same, same place, same size: the room, the man, his hair outline, neck, shirt. His face now: head in THREE-QUARTER view turned toward picture left (the near cheek and ear on picture right, the far cheek narrow on picture left), as in the first version of this picture. EYES: his own long almond shape with strong black upper lashes, big whole round irises of normal size, upper lids a little lowered, gaze down to the floor at lower picture left; only a little white visible, no white ring above the iris. Far eye on picture left GOLD YELLOW, near eye dark BROWN. His own thick black eyebrows, one clean stroke each, inner ends gently raised. Mouth closed in a small real gentle smile, both corners a little up. He smiles to hide that he is worried: warm, quiet, awake; not crying, not sulking, not sly. No text.",
+   "out": "projects/reel16-kitne-aaye/board/refs/s107-B3.png",
+   "note": "B try 3: eyes"
+  }
+ ]
+}

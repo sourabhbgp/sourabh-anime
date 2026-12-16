@@ -1,0 +1,290 @@
+{
+ "title": "Reel 16 Kitne aaye: hook",
+ "fps": 30,
+ "note": "Hook only (0:00 to 0:04). Spec: director/PLAN-HOOK.md.",
+ "cuts": [
+  {
+   "id": "S0-REF",
+   "refs": true,
+   "secs": 0,
+   "panels": [
+    {
+     "img": "frames/S0-sister.png",
+     "name": "Little sister",
+     "kind": "character",
+     "aspect": "16:9",
+     "note": "NEW. 8 years old, Mummy's daughter: round soft face, both eyes dark brown, one low uneven plait, her big brother's maroon hand-knitted sweater over a faded blue frock, grey leggings. Standing, kneeling with the bat, two head close-ups (sad, eyes open; eyes up to Papa)."
+    },
+    {
+     "img": "frames/S0-papa-45.png",
+     "name": "Papa, 45, not slept",
+     "kind": "character",
+     "aspect": "16:9",
+     "note": "EDIT of Chhota Sourabh's Papa, older: grey temples, receding hair, stubble, realistic eyes, grey-blue kurta, sleeveless brown sweater, dark trousers. Seated front and three-quarter, head close-up, his right hand on the knee with the tennis ball."
+    },
+    {
+     "img": "frames/S0-hall-sofa-day.png",
+     "name": "Hall, sofa side, winter morning",
+     "kind": "place",
+     "aspect": "9:16",
+     "note": "EDIT of the approved living room: pale flat winter light, lamp and TV off, cleared, one low empty wooden centre table added. Nothing else moved."
+    },
+    {
+     "img": "frames/S0-mummy-shawl.png",
+     "name": "Mummy, saree and grey cardigan",
+     "kind": "character",
+     "aspect": "16:9",
+     "note": "EDIT, clothes only, of the approved Thoda Waqt Mummy. Dull green saree, open grey cardigan. Seated three-quarter, and her two hands lying in her lap."
+    },
+    {
+     "img": "frames/S0-hook-props.png",
+     "name": "Bat, ball and phone",
+     "kind": "character",
+     "aspect": "16:9",
+     "note": "NEW props sheet (no props kind in Studio). Old bat, worn tennis ball, dark blue phone with a blank card: the word Result is added in code."
+    },
+    {
+     "img": "frames/S1-passage-evening.png",
+     "name": "Almirah and his door, evening",
+     "kind": "place",
+     "aspect": "9:16",
+     "scenes": [
+      "S1"
+     ],
+     "note": "NEW. From the hall through the arch: old steel almirah with an empty top, his half-open door beside it. No people."
+    },
+    {
+     "img": "frames/S1-passage-top.png",
+     "name": "The hall from above the almirah",
+     "kind": "place",
+     "aspect": "9:16",
+     "scenes": [
+      "S1"
+     ],
+     "note": "NEW, second view of the same place, for the bat shot: over the almirah's empty top, back through the arch to the hall."
+    },
+    {
+     "img": "frames/S1-hall-evening.png",
+     "name": "Hall, evening, lamp on",
+     "kind": "place",
+     "aspect": "9:16",
+     "scenes": [
+      "S1"
+     ],
+     "note": "EDIT, light only, of the approved hall: lamp on, blue dusk outside, red cushion gone, his school bag on the left seat."
+    },
+    {
+     "img": "frames/S1-papa-evening.png",
+     "name": "Papa, 100 days earlier",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S1"
+     ],
+     "note": "EDIT of the approved Papa: rested, shaved, warm, home from work in a brown and beige check shirt."
+    },
+    {
+     "img": "frames/S1-mummy-evening.png",
+     "name": "Mummy, 100 days earlier",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S1"
+     ],
+     "note": "REUSE, unchanged: the approved Thoda Waqt Mummy, teal saree with the mustard border."
+    },
+    {
+     "img": "frames/S1-sister-evening.png",
+     "name": "Little sister, 100 days earlier",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S1"
+     ],
+     "note": "EDIT of the approved sister: no maroon sweater, neat plait with a mustard ribbon, eager and bossy."
+    },
+    {
+     "img": "frames/S1-props.png",
+     "name": "Test sheet, two cups, school bag",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S1"
+     ],
+     "note": "NEW props sheet (no props kind in Studio). The red 82 is added in code."
+    },
+    {
+     "img": "frames/S1-lead.png",
+     "name": "The son: our lead, home from coaching",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S1"
+     ],
+     "note": "The approved lead, unchanged face. Navy tee with mustard, dark jeans."
+    }
+   ]
+  },
+  {
+   "id": "H1",
+   "secs": 1.8,
+   "panels": [
+    {
+     "img": "frames/H1-01.png",
+     "name": "H1 sister and the phone",
+     "note": "Her face, the lit phone, Papa still behind."
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "secs": 2.2,
+   "panels": [
+    {
+     "img": "frames/H2-01.png",
+     "name": "H2 the phone and Papa's hand",
+     "note": "The phone, his hand round the ball, nobody reaches."
+    }
+   ]
+  },
+  {
+   "id": "S1-00",
+   "secs": 2.6,
+   "panels": [
+    {
+     "img": "frames/S1-00.png",
+     "name": "Same table, 100 days earlier",
+     "note": "Evening, the table is empty. Text is added in code. Spec: director/PLAN-S1-R2.md"
+    },
+    {
+     "img": "frames/S1-00b.png",
+     "name": "His paper lands on the table",
+     "note": "His hand holds the test sheet. The red 82 is added in code (see preview/S1-00b.png). Spec: director/PLAN-S1-R2.md"
+    }
+   ]
+  },
+  {
+   "id": "S1-01",
+   "secs": 1.65,
+   "panels": [
+    {
+     "img": "frames/S1-01.png",
+     "name": "He brings home 82",
+     "note": "Spec: director/PLAN-S1.md"
+    }
+   ]
+  },
+  {
+   "id": "S1-02",
+   "secs": 2.45,
+   "panels": [
+    {
+     "img": "frames/S1-02.png",
+     "name": "Papa is proud, then jokes",
+     "note": "Spec: director/PLAN-S1.md"
+    }
+   ]
+  },
+  {
+   "id": "S1-03",
+   "secs": 2.5,
+   "panels": [
+    {
+     "img": "frames/S1-03.png",
+     "name": "The smile goes, then he laughs too",
+     "note": "Spec: director/PLAN-S1.md"
+    },
+    {
+     "img": "frames/S1-03b.png",
+     "name": "A small smile, for them",
+     "note": "Same head as S1-03. He looks up at them, lips closed. Spec: director/PLAN-S1-R2.md"
+    }
+   ]
+  },
+  {
+   "id": "S1-04",
+   "secs": 1.5,
+   "panels": [
+    {
+     "img": "frames/S1-04.png",
+     "name": "Sister: ek over!",
+     "note": "Spec: director/PLAN-S1.md"
+    },
+    {
+     "img": "frames/S1-04b.png",
+     "name": "Glad of her, still hurt",
+     "note": "Same picture, new face: no grin. Spec: director/PLAN-S1-R2.md"
+    },
+    {
+     "img": "frames/S1-04c.png",
+     "name": "He holds the bat",
+     "note": "His fingers closed round the blade, grip free, rug of 05. Spec: FIXES-S1-R2.md"
+    }
+   ]
+  },
+  {
+   "id": "S1-05",
+   "secs": 1.85,
+   "panels": [
+    {
+     "img": "frames/S1-05.png",
+     "name": "Papa lifts the bat",
+     "note": "Spec: director/PLAN-S1.md"
+    },
+    {
+     "img": "frames/S1-05b.png",
+     "name": "He still holds the bat",
+     "note": "First moment: his hands round the blade, small smile, eyes up. Spec: director/PLAN-S1-R2.md"
+    }
+   ]
+  },
+  {
+   "id": "S1-05h",
+   "secs": 2.0,
+   "panels": [
+    {
+     "img": "frames/S1-05h-A.png",
+     "name": "His hands are empty",
+     "note": "Still curved round a bat that is gone. Spec: director/PLAN-S1-R2.md"
+    },
+    {
+     "img": "frames/S1-05h-close.png",
+     "name": "His hands close on nothing",
+     "note": "Same body and face, only the hands. Spec: S1-05-HANDOVER-BRIEF.md"
+    }
+   ]
+  },
+  {
+   "id": "S1-06",
+   "secs": 3.05,
+   "panels": [
+    {
+     "img": "frames/S1-06.png",
+     "name": "The bat goes on the almirah",
+     "note": "Spec: director/PLAN-S1.md"
+    }
+   ]
+  },
+  {
+   "id": "S1-07",
+   "secs": 3.0,
+   "panels": [
+    {
+     "img": "frames/S1-07.png",
+     "name": "The promise",
+     "note": "Spec: director/PLAN-S1.md"
+    },
+    {
+     "img": "frames/S1-07a.png",
+     "name": "Kisi ko dena mat",
+     "note": "While he speaks: light smile for Papa, sad eyes. Spec: director/PLAN-S1-R2.md"
+    },
+    {
+     "img": "frames/S1-07b.png",
+     "name": "The smile goes",
+     "note": "Papa cannot see his face now. Spec: director/PLAN-S1-R2.md"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reel 16 scene 1, round 2: the sound</title>
+<style>
+body{margin:0;background:#f6f5f2;color:#22252a;font:17px/1.5 system-ui,sans-serif}
+main{max-width:660px;margin:0 auto;padding:32px 20px 60px}
+h1{font-size:24px;margin:0 0 6px}h2{font-size:19px;margin:34px 0 6px}p{margin:0 0 12px}
+audio{width:100%}
+.main{position:sticky;top:0;background:#f6f5f2;padding:10px 0;border-bottom:1px solid #dcd9d2}
+ol{list-style:none;margin:10px 0 0;padding:0}
+li button{display:grid;grid-template-columns:128px 1fr;gap:12px;width:100%;text-align:left;font:inherit;color:inherit;background:none;border:0;border-bottom:1px solid #e4e1da;padding:9px 8px;cursor:pointer}
+li button:hover,li button:focus-visible{background:#eceae4}li.on button{background:#f3e3e5}
+time{font-variant-numeric:tabular-nums;color:#7a2e3a}
+.take{margin:0 0 18px}.take b{display:block}
+</style></head><body><main>
+<h1>Reel 16 scene 1, round 2: the sound</h1>
+<p>The hook and scene 1 together, 29.6 seconds. Tap a line to hear it from there.</p>
+<div class="main"><audio id="a" controls preload="metadata" src="hook-plus-s1-r2.wav"></audio></div>
+<ol><li data-t="0.00"><button type="button"><time>0.00 to 4.00</time><span>The hook, exactly as you approved it.</span></button></li><li data-t="4.00"><button type="button"><time>4.00</time><span>The phone's last buzz rings out. The same quiet room simply carries on.</span></button></li><li data-t="4.30"><button type="button"><time>4.30</time><span>Evening comes in: a street far away, and a spoon turning in a cup.</span></button></li><li data-t="5.60"><button type="button"><time>5.60</time><span>"Papa!" from outside the room, a little far.</span></button></li><li data-t="6.10"><button type="button"><time>6.10</time><span>The paper lands on the table. Then, close: "Eighty-two aaye!"</span></button></li><li data-t="7.35"><button type="button"><time>7.35 to 8.35</time><span>He waits for Papa. Only the spoon.</span></button></li><li data-t="8.35"><button type="button"><time>8.35</time><span>"Arre waah! Aur baaki eighteen kahan gaye?"</span></button></li><li data-t="11.40"><button type="button"><time>11.40</time><span>Everyone laughs. From about 12.2 the laugh moves far away, and by 13.2 it is gone.</span></button></li><li data-t="13.20"><button type="button"><time>13.20 to 14.35</time><span>Only the room. This is where it hurts him.</span></button></li><li data-t="14.35"><button type="button"><time>14.35</time><span>One small breath through the nose. He does not really laugh.</span></button></li><li data-t="15.25"><button type="button"><time>15.25</time><span>"Bhaiya, ek over!" and her ball hops once.</span></button></li><li data-t="17.95"><button type="button"><time>17.95</time><span>"Bat ab entrance ke baad," and the bat leaves his hands, very softly.</span></button></li><li data-t="20.45"><button type="button"><time>20.45</time><span>"Haan?" Nobody answers. Only the room.</span></button></li><li data-t="21.70"><button type="button"><time>21.70</time><span>The first soft piano note.</span></button></li><li data-t="22.25"><button type="button"><time>22.25</time><span>The bat slides onto the almirah.</span></button></li><li data-t="23.00"><button type="button"><time>23.00</time><span>"Sau din hi toh hain." New take.</span></button></li><li data-t="24.15"><button type="button"><time>24.15 to 25.60</time><span>Nobody speaks. One piano note.</span></button></li><li data-t="25.85"><button type="button"><time>25.85</time><span>"Papa... kisi ko dena mat." New take. No piano note starts while he asks.</span></button></li><li data-t="28.50"><button type="button"><time>28.50</time><span>One soft pat, far behind him.</span></button></li><li data-t="28.70"><button type="button"><time>28.70 to 29.60</time><span>The last piano note rings on.</span></button></li></ol>
+<h2>The boy's last line, other takes</h2>
+<p>Voice only. The one in the film is new take 1.</p><div class="take"><b>New take 2</b>Flatter and more breathy. Less of a joke.<audio controls preload="metadata" src="boy-last-r2-new-2.wav"></audio></div><div class="take"><b>New take 3</b>The lowest and calmest of the new ones.<audio controls preload="metadata" src="boy-last-r2-new-3.wav"></audio></div><div class="take"><b>Old take 3</b>From last time. Low, close to the new one in the mix.<audio controls preload="metadata" src="boy-last-r2-old-3.wav"></audio></div><div class="take"><b>Old take 1</b>The one in the last version. Higher and younger, but the end goes up.<audio controls preload="metadata" src="boy-last-r2-old-1.wav"></audio></div>
+<script>
+const a=document.getElementById("a"),L=[...document.querySelectorAll("li")];
+L.forEach(l=>l.firstChild.onclick=()=>{a.currentTime=+l.dataset.t;a.play()});
+a.ontimeupdate=()=>{let k=null;L.forEach(l=>{if(+l.dataset.t<=a.currentTime+.02)k=l});L.forEach(l=>l.classList.toggle("on",l===k))};
+document.querySelectorAll("audio").forEach(x=>x.onplay=()=>document.querySelectorAll("audio").forEach(y=>y!==x&&y.pause()));
+</script>
+</main></body></html>

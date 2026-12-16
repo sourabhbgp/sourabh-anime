@@ -1,0 +1,18 @@
+{
+ "board": "projects/reel16-kitne-aaye/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S1-passage-evening",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/frames/S0-hall-sofa-day.png",
+    "projects/chhota-sourabh/character/frames/PL-door.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/frames/S1-passage-evening.png",
+   "note": "Almirah and his door, seen from the hall through the arch, evening",
+   "prompt": "Same TV-anime drawing style as the attached pictures: clean dark ink outline, flat cel colour with one or two shade tones, simplified detail. Not painterly, not 3D, not photo-real. No people. No text, no letters, no logo, no brand. Both attached pictures show the same Indian flat; they give the walls, the pale rounded arch, the brown panelled wooden doors with a steel lever handle, the skirting and the floor tiles. Draw a NEW view of that flat: we stand in the hall and look STRAIGHT through the arch at the flat cream far wall of the small lobby behind it. Camera level, 1.3 m above the floor, the far wall parallel to the picture, about 3 m away. The arch's pale curved edge frames the picture along the left edge, the right edge and the top edge, close to the borders. ON THE FAR WALL, standing side by side: (1) LEFT, from 12 percent to 50 percent of the picture width: an old plain STEEL ALMIRAH (Indian steel cupboard), two tall flat doors with one thin gap between them, dull grey-green paint with a few small chips and one scratch, one simple steel handle, short feet. It is 1.80 m high, 0.90 m wide, 0.45 m deep, standing on the floor against the wall. Its flat top edge is at 24 percent down from the top of the picture. THE TOP OF THE ALMIRAH IS COMPLETELY EMPTY, and above it is only a wide area of bare cream wall. (2) RIGHT, from 56 percent to 88 percent of the picture width: HIS ROOM DOOR in its brown wooden frame, the same brown panelled wood as in image 2, 2.05 m high, so the top of the door frame is a little HIGHER than the top of the almirah. The door's hinges are on the picture-RIGHT side of the frame; the door leaf is half open, swung away from us into his room, so the opening is at the picture-left part of the frame. Through the opening only a plain strip of warm softly lit cream wall is seen: no bed, no window, no ceiling, no fan, no chair, nothing else. Between the almirah and the door frame is only a hand's width of bare wall. The almirah's feet and the door's bottom stand on the same floor line, with the same skirting and the same large matte floor tiles as image 1 running toward us. LIGHT: evening. Soft warm amber light comes from the hall behind us onto the arch and the near floor; the lobby is a little dimmer and calm, gentle soft shadows, nothing spooky. A few leaves of the hall's green potted plant may touch the right edge low down. NOTHING hangs on this wall and nothing stands on the almirah: no hook, no cord, no rope, no key holder, no switch board, no photo, no painting, no calendar, no clock, no lamp, no ceiling fan, no mirror, no sticker, no suitcase, no box. Matte floor, no shiny reflections."
+  }
+ ]
+}

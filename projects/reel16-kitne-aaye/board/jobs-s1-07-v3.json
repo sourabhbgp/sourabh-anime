@@ -1,0 +1,29 @@
+{
+ "board": "projects/reel16-kitne-aaye/board",
+ "jobs": [
+  {
+   "id": "s107-boy",
+   "aspect": "9:16",
+   "prompt": "Draw ONE boy alone on a completely flat, even, pure bright GREEN background (#00FF00), like a green screen: no room, no floor, no shadow on the background, no glow, no green light on him. Image 1 and image 2 show the boy. Image 3 shows only the LIGHT he stands in: warm amber evening light of a home, coming softly from picture left; use that colour of light on his skin, hair and shirt, with soft warm brown shade on the picture-right side of his face and neck. Do not draw anything from image 3. THE BOY is exactly the teenager of the two lead reference pictures, about 16: same wild spiky black hair, same jaw, same nose, same thick black eyebrows, same build, same warm brown skin, navy blue t-shirt with yellow-gold collar band. His RIGHT eye, on PICTURE LEFT, is GOLD YELLOW; his LEFT eye, on picture right, is dark BROWN. PLACE AND SIZE: he stands very near the camera, in the right half of the picture, seen from the chest up, cut by the bottom edge. Top of his hair at 43 % from the top of the picture, chin at 73 %, shoulders start at 79 %. Head with hair is 30 % of the picture height, face about 32 % of the picture width, centre of the face 68 % across. His far shoulder may run out of the right edge. Normal sloping shoulders, normal neck of normal length and width, head a natural size for the shoulders, arms hanging down relaxed out of the picture. POSE AND FACE: body and head in three-quarter view turned toward PICTURE LEFT. He looks DOWN and to picture left, at the floor a few steps ahead of him, thinking. Eyes clearly OPEN, both irises clearly visible under lowered lids, gaze down left. Eyebrows: the ends next to the nose are raised, a soft worried roof shape. Mouth CLOSED in a small gentle real smile, both corners lifted a little. Someone who smiles so that nobody sees he is worried. Not sulking, not angry, not sleepy, not a smirk. Eyes dry, no tears, no blush, nothing round his neck. Clean TV anime drawing: dark ink outline, flat cel colours, one or two shade tones. Crisp complete dark outline all round him, no white or pale edge, every hair tip sharp. Everything in focus. One boy only, one single picture, no text.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/frames/S1-lead.png",
+    "projects/thoda-waqt-hi/board/frames/S0-lead.png",
+    "projects/reel16-kitne-aaye/board/refs/s107-far.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/refs/s107-boy-raw.png",
+   "note": "A: the boy alone on green"
+  },
+  {
+   "id": "s107-B1",
+   "aspect": "9:16",
+   "prompt": "Image 1 is the finished room: KEEP IT exactly as it is, same camera, same arch, same almirah, bat, door, floor tiles and the same man at the same place and the same size (he is 53 % of the picture height, from 24 % to 78 % from the top, his bare feet and the empty floor round them visible). Do not move closer to him, do not enlarge him. Add ONE person: the boy of images 2 and 3, standing in the room near us, about two metres in front of the man, with his BACK to the man. THE BOY is exactly the teenager of the two lead reference pictures, about 16: same wild spiky black hair, same jaw, same nose, same thick black eyebrows, same build, same warm brown skin, navy blue t-shirt with yellow-gold collar band. His RIGHT eye, on PICTURE LEFT, is GOLD YELLOW; his LEFT eye, on picture right, is dark BROWN. PLACE AND SIZE: he stands very near the camera, in the right half of the picture, seen from the chest up, cut by the bottom edge. Top of his hair at 43 % from the top of the picture, chin at 73 %, shoulders start at 79 %. Head with hair is 30 % of the picture height, face about 32 % of the picture width, centre of the face 68 % across. His far shoulder may run out of the right edge. Normal sloping shoulders, normal neck of normal length and width, head a natural size for the shoulders, arms hanging down relaxed out of the picture. POSE AND FACE: body and head in three-quarter view turned toward PICTURE LEFT. He looks DOWN and to picture left, at the floor a few steps ahead of him, thinking. Eyes clearly OPEN, both irises clearly visible under lowered lids, gaze down left. Eyebrows: the ends next to the nose are raised, a soft worried roof shape. Mouth CLOSED in a small gentle real smile, both corners lifted a little. Someone who smiles so that nobody sees he is worried. Not sulking, not angry, not sleepy, not a smirk. Eyes dry, no tears, no blush, nothing round his neck. He covers part of the door and the right side, but NOT the man's face, the bat, the raised arm or the man's feet. Between the man's feet and the boy the empty tiled floor is clearly seen, the tile lines running from the far wall toward us. DEPTH: the boy is sharp with strong contrast; the man and the room behind are slightly soft, like a long distance behind. Same warm amber evening light on the boy as in the room, coming softly from picture left, warm brown shade on his picture-right side. The man smiles toward the boy's back. Only these two people, nobody else. Nothing hangs on the walls, nothing else on the almirah. Clean TV anime drawing: dark ink outline, flat cel colours, one or two shade tones. One single picture, no text.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/s107-far.png",
+    "projects/reel16-kitne-aaye/board/frames/S1-lead.png",
+    "projects/thoda-waqt-hi/board/frames/S0-lead.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/refs/s107-B1.png",
+   "note": "B: whole frame in one drawing"
+  }
+ ]
+}

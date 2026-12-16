@@ -1,0 +1,14 @@
+{
+ "board": "projects/reel16-kitne-aaye/board",
+ "jobs": [
+  {
+   "id": "S1-03",
+   "aspect": "9:16",
+   "resume": "01a27a87-5476-70d1-904f-06a8e8a8c6b8",
+   "edit_last": 1,
+   "prompt": "Edit the last picture. Change ONLY two small things at the right side, everything else stays pixel for pixel the same: the boy, his face, hair, hand and paper, the faces and poses of the parents, the room. (1) THE FATHER'S WATCH IS ON THE WRONG ARM: remove the wristwatch from the arm that hangs down over his knee (the picture-left arm, his right): bare wrist there, plain skin. The wristwatch with brown strap and round white dial belongs on the wrist of the OTHER arm, the one whose hand holds the tea cup; show it there if that wrist is inside the picture. (2) THE MOTHER now holds her own cream steel-rimmed tea cup in both hands in her lap, where her hands already rest. No text, no other change.",
+   "out": "projects/reel16-kitne-aaye/board/refs/s103-edit.png",
+   "note": "watch to the left wrist, Mummy's cup"
+  }
+ ]
+}

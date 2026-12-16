@@ -1,0 +1,21 @@
+{
+ "board": "projects/reel16-kitne-aaye/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "H1-01",
+   "out": "projects/reel16-kitne-aaye/board/frames/H1-01.png",
+   "note": "H1 frame 0, try 2: face larger, phone nearer centre, eyes more open, Papa softer, cushion",
+   "prompt": "Edit image 1, a finished film frame. Image 2 is the girl's approved sheet, image 3 her father's, image 4 her mother's (clothes only), image 5 the room (use it for the leaf-print cushion); keep them all the same people and the same place. Keep the same scene, camera, style, girl, father, clothes, bat, hands, sofa, window, curtains, table and rug. Change ONLY these things. (1) The girl is a little nearer to us: she and her bat about 12 percent larger, so her face from ear to far cheek is about 43 percent of the picture width; the centre of her face 38 percent across, both eyes at 34 percent from the top; her chin still rests on the picture-right shoulder of the bat's blade; both hands still hold the blade; the lower part of her and the bat may run out of the bottom edge. (2) The table reaches further to the LEFT, its near left corner at about 42 percent across, in front of her sleeve, and the PHONE moves left with it: the centre of the phone is at 64 percent across and 62 percent down, about a quarter of the picture width, completely visible, with bare table top on both sides. Same phone, same single blank pale card, same cold glow. (3) HER EYES: they still look down at the phone, irises low and toward picture right, but the UPPER LIDS ARE RAISED so each eye is clearly taller and rounder, open and awake, with a little white showing above the iris; never sleepy or bored. Inner ends of the eyebrows a little higher and closer together. A thin pale moist shine along the lower rim of each eye, glassy but dry: no tear drop, no wet cheek, no red. Mouth as now. (4) PAPA and everything behind her are further away in feeling: his outlines thinner and softer, his colours a step darker, cooler and lower in contrast, like a figure against a pale window; same face, same pose, his head still at 80 percent across and his eyes at 16 percent from the top, still looking down toward the phone, his right hand still over the ball. (5) MUMMY behind the girl: the grey shape must read as a woman's upper arm and shoulder in a grey knitted cardigan with a sleeve seam, with a narrow strip of her dull green saree beside it; no face and no hair of hers visible. (6) On the empty LEFT seat of the sofa, behind the girl at the left edge, one cream cushion with the green leaf print of the curtains leans on the backrest. The wall stays plain and empty. No text.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/H1-try1.png",
+    "projects/reel16-kitne-aaye/board/frames/S0-sister.png",
+    "projects/reel16-kitne-aaye/board/frames/S0-papa-45.png",
+    "projects/reel16-kitne-aaye/board/frames/S0-mummy-shawl.png",
+    "projects/reel16-kitne-aaye/board/frames/S0-hall-sofa-day.png"
+   ]
+  }
+ ]
+}

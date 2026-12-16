@@ -1,0 +1,8 @@
+import json
+REL='projects/reel16-kitne-aaye/video/s1r2/workA/'
+A=("Edit image 1, a crop of a 2D anime film frame. Image 1 is the first drawing and image 2 the last drawing of one slow movement in a locked shot: the boy draws his hand back off the corner of the lined test sheet and his fingers fold in. The sheet, its written lines, the table, the navy sleeve with its yellow band, the elbow and everything else stay at exactly the same place and size as in image 1, same crop, same flat cel colours, same ink line weight. ")
+Z=" Where the hand no longer covers the sheet, the paper shows complete as in image 2. The same hand, same size and same arm as in image 1: four fingers and one thumb, the thumb on the picture left, soft contact shadow under it. No text, no other change."
+T={'H1':"Draw the in-between drawing ONE THIRD of the way from image 1 to image 2: the palm has slid back a little towards the picture top, the fingers are no longer spread wide: they come closer together and bend a little at the knuckles, the fingertips still just touch the top of the sheet, pulled back by about one third of the way to their place in image 2.",
+   'H2':"Draw the in-between drawing TWO THIRDS of the way from image 1 to image 2: the hand has almost reached its place in image 2, the fingers lie side by side, clearly bent, not yet fully folded, the fingertips just at the far edge of the sheet, leaving it."}
+J=[dict(id='r2A-03-'+k,out=REL+f'out/03-{k}.png',aspect='1:1',prompt=A+t+Z,refs=[REL+'in/hand0.png',REL+'out/03-H3b.png']) for k,t in T.items()]
+json.dump(dict(jobs=J),open('jobs-2.json','w'),indent=1)

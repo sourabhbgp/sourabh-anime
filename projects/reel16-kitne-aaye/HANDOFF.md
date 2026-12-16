@@ -1,0 +1,46 @@
+# Reel 16 "Kitne aaye?": handoff, 2026-12-16 (end of session 1)
+
+## Start here
+1. **Sourabh will give ALL his feedback on scene 1** (he said so; he has not said yes to it). The video he is judging: `video/s1r2/hook-plus-s1-r4.mp4` (29.6 s = hook + scene 1; scene alone: `s1-r4.mp4`). Wait for all his notes, then fix in one round.
+2. **In parallel start scene 2** (his words: "we can parallelly also start on the next scene").
+He works scene by scene: only the art, voices and sound that the scene needs.
+
+## What is decided
+| Thing | State | File |
+|---|---|---|
+| Script v4 (about 1:53 before scene 1 grew by 10 s) | approved; Papa's line is now "Sau din hi toh hain." (he asked) | `script/script-v4.txt`: words and the binding SAFETY block; fuller picture notes in `script-v3.txt` (ignore its shawls and white clothes) |
+| Hook, 0.00 to 4.00 | approved 2026-12-15, final | `video/hook/hook-r1.mp4`. Only its black card was replaced, because he disliked it |
+| The son | OUR LEAD, voice Chinku (`BETA`). Never a new boy | ref `S1-lead` (navy tee with mustard, jeans) |
+| Sister's voice | Mithi, `CHHOTI` in `brand/voice/cast.json` | |
+| Scene 1 refs (8) | approved in Studio | `board/frames/S1-*` |
+| Scene 1 sound | approved ("go with your suggestion") | `sound/s1/hook-plus-s1-r3.wav`; report R2 + R3 |
+| Scene 1 plan | his notes are in it | `director/PLAN-S1-R2.md`, then `FIXES-S1-R2.md` (wins) |
+| Scene 1 pictures | Only `S1-05h-A` (low camera, hands and face) got his yes; I later took the soft Papa out of it and told him. The other stills were shown and he named no fault, but he never said yes: Studio still lists them "to review" | |
+| Scene 1 video | WAITING for his notes | r4 above |
+
+## What I know is weak in r4 (do not wait to be told)
+- Nobody has played it in real time with sound. The second continuity check was made on r2; its faults were fixed in r3 and r4 and checked only by the builder and me on still strips (`qa/CONTINUITY-1.md`, `-2.md`).
+- 17.90: the bat goes from lying to upright inside the cut. 18.1: Papa's open hand shows only 0.23 s, then one step to the closed hand.
+- 14.2: the small smile "for them" may read as only sad on a phone. Dissolves left at 4.0, 22.1 and 25.5; straight cuts everywhere else.
+- Do not reuse `sound/s1/s1-r1.wav` or the round 1 room stem: a faint siren is in it.
+
+## His notes so far on scene 1 (the taste to keep for every scene)
+Sadness carries forward, the face does not change much; holds and emotion over speed; transitions cinematic, no black card; "Sau din" in Hindi; a hiding line = acts as if nothing happened but is definitely sad; real depth between
+people, not on one plane; physically possible places (he asked how the boy climbed the almirah); no cut-off head, no default front camera; every handover of an object must be seen; run a proper continuity QA.
+
+## How a scene is made now (worked best here)
+1. Director (Fable, herdr pane) writes plan + cast for ONE scene with holds and one feeling line. 2. Tell him the scene in plain words. 3. Refs, then stills in Studio (Opus). 4. Sound first to his ear. 5. **Continuity check of the stills by a fresh
+agent BEFORE the animation**; brief `QA-CONTINUITY-S1-BRIEF.md` can be copied. 6. Two builders, then join. 7. Fresh check of the joined video, fix, my own look at strips, then him.
+Briefs to copy: `DIRECTOR-S1-R2-`, `ART-S1-R2-`, `AUDIO-S1-R2-`, `BUILD-S1-R2-BRIEF.md`. Codex image edits: use `video/s1/workA/img.py` (the main script tells Codex to read no files, so it refuses edits); one image run per board at a time.
+herdr agent names: lowercase letters, digits, - and _ only. Report files, not "idle", tell when an agent is done.
+
+## Scene 2, next
+Script: Mummy smells the chai and does not drink it: "Sirf soongh rahi hoon! Tumhare result tak chai band, mannat hai." Funny and sweet on top, one more weight on him; blind readers called this the place where they might scroll, so it must be short and
+alive. It starts after scene 1's last piano note (28.70, may ring over). His face starts from where scene 1 left it: no full joy. The cup comes back in scene 8 ("ab toh chai pi lo", the cup goes down full), so its look is fixed now. Mummy's approved
+evening look is `S1-mummy-evening`; voice `MUMMY` (Kahani). First job: the scene 2 director.
+
+## Still open for Sourabh
+- A counsellor or psychologist should read the script before the heavy scenes are recorded. Asked once on 2026-12-15 if he knows one; no answer. I offered to write the message.
+- Call 14416 once before the final render; the number also goes in the caption.
+- Recommended: post as a trial reel first. Instagram may not recommend a reel about suicide, even a careful one. Posting is his action.
+- Nothing of this reel's media is on HF yet (it goes there when the reel is live); it exists only on this Mac, about 2 GB.

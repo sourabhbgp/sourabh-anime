@@ -1,0 +1,3 @@
+1. `shots/S1-04-r4.mp4` (88 frames, film 457 to 544): no arm from above. His sister lets go at 522, then the boy holds the bat alone to the cut at 537, eyes on it. Same as r3 up to 523.
+2. `shots/S1-05-r4.mp4` (57 frames, film 529 to 585): 537 to 543 the grip is free and Papa's right hand is open beside it; 544 to 547 the fingers close (the loose fist from r2); from 548 the fist and the lift as before. 2 of 4 tries used.
+3. Measured against r2: in 05 only Papa's right forearm, hand, sleeve edge and the grip change, and only before 548. His elbow and sleeve edge sit slightly further out while the hand is open and move in at 544. Checked on stills and by measuring, not played in real time.

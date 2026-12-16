@@ -1,0 +1,17 @@
+{
+ "board": "projects/reel16-kitne-aaye/board",
+ "jobs": [
+  {
+   "id": "S1-05",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/frames/S1-05.png",
+    "projects/reel16-kitne-aaye/board/frames/S1-papa-evening.png",
+    "projects/reel16-kitne-aaye/board/frames/S1-lead.png"
+   ],
+   "prompt": "Image 1 is a finished TV-anime film frame of a happy family: a father, his teenage son and his little daughter playing cricket at home. Image 2 is the father's character sheet. Redraw image 1 exactly as it is: same camera, same people, same poses, places, sizes, clothes, colours, bat, ball, room and light, same clean ink line and flat cel colour. Correct ONLY these four small drawing mistakes: (1) The father's eyes are OPEN and friendly: behind his glasses clear eyes with white and warm brown irises visible, looking down at his son with love, not narrow slits. (2) No white fringe around his curly hair, the dark ink outline sits directly against the wall. (3) His hand with the wristwatch, resting on his son's shoulder, is a complete relaxed hand: thumb at the picture-left side and four fingers. (4) The grey-green cupboard in the back has only ONE upright steel handle beside its middle line, no second handle, no keyhole. The son's picture-left eye stays gold yellow, his other eye dark brown. No text, no border.",
+   "out": "projects/reel16-kitne-aaye/board/refs/s105-edit.png",
+   "note": "eyes open, clean hair edge, whole hand, one handle"
+  }
+ ]
+}

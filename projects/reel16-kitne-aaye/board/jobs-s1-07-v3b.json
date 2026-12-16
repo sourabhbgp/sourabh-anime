@@ -1,0 +1,27 @@
+{
+ "board": "projects/reel16-kitne-aaye/board",
+ "jobs": [
+  {
+   "id": "s107-boy2",
+   "aspect": "9:16",
+   "prompt": "Draw ONE boy alone on a completely flat, even, pure bright GREEN background (#00FF00), like a green screen: no room, no floor, no other person, no shadow on the background, no green light on him. Image 1 shows exactly WHERE he is in the picture, how BIG he is, his pose and his shirt: the same boy at the same place and the same size, same head size, same hair outline, same shoulders, cut by the bottom edge. Take only the boy from image 1, nothing of the room or the man. Images 2 and 3 are his character sheets: same face, same wild spiky hair that stays BLACK, same build, navy blue t-shirt with yellow-gold collar band. Image 4 shows the LIGHT on him: soft warm amber evening light from picture left on cheek, neck and shirt, warm brown shade on the picture-right side. His RIGHT eye, on PICTURE LEFT, is GOLD YELLOW; his LEFT eye, on picture right, is dark BROWN. FACE: he looks DOWN at the floor in front of him, a little to picture left; the irises sit LOW in the eyes, touching the lower lids, with white of the eye seen ABOVE AND BESIDE them, not looking sideways. Upper lids lifted enough that both eyes are clearly open and awake. EYEBROWS, his own thick black ones: the two ends next to the nose are raised clearly HIGHER than the outer ends, a soft roof shape, one small crease between them. MOUTH: closed, a SMALL, short, slightly unsure smile, about two thirds as wide as before, corners lifted only a little, nothing smug. He smiles so that nobody sees he is worried. Not sly, not a smirk, not sleepy, not sulking. Dry eyes, no tears, no blush. Nothing round his neck. Clean TV anime drawing, dark ink outline closed all round him, flat cel colours, one or two shade tones, no white or pale edge, every hair tip sharp. One boy only, one single picture, no text.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/s107-B1.png",
+    "projects/reel16-kitne-aaye/board/frames/S1-lead.png",
+    "projects/thoda-waqt-hi/board/frames/S0-lead.png",
+    "projects/reel16-kitne-aaye/board/refs/s107-boy-raw.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/refs/s107-boy2-raw.png",
+   "note": "A try 2: boy on green, right size"
+  },
+  {
+   "id": "s107-B2",
+   "aspect": "9:16",
+   "resume": "01a27dec-38bd-7ce0-a878-1647c3413415",
+   "edit_last": 1,
+   "prompt": "Edit the last picture. The room, the man, the bat, the almirah, the door and the floor stay exactly the same, same place, same size. Change only the boy: 1) move him a little to picture right, about 5 % of the picture width, so that the man's hanging hand is fully visible with clear space between that hand and the boy's hair; his hair may be cut a little by the right edge. Same size, same hair, same clothes. 2) FACE: he looks DOWN at the floor in front of him, a little to picture left; the irises sit LOW in the eyes, touching the lower lids, with white of the eye seen ABOVE AND BESIDE them, not looking sideways. Upper lids lifted enough that both eyes are clearly open and awake. EYEBROWS, his own thick black ones: the two ends next to the nose are raised clearly HIGHER than the outer ends, a soft roof shape, one small crease between them. MOUTH: closed, a SMALL, short, slightly unsure smile, about two thirds as wide as before, corners lifted only a little, nothing smug. He smiles so that nobody sees he is worried. Not sly, not a smirk, not sleepy, not sulking. Dry eyes, no tears, no blush. Far eye on picture left GOLD YELLOW, near eye dark BROWN. 3) The man and the room behind are a little softer, like far away; the boy is perfectly sharp. No text.",
+   "out": "projects/reel16-kitne-aaye/board/refs/s107-B2.png",
+   "note": "B try 2: face, hand clear"
+  }
+ ]
+}

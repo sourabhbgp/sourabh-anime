@@ -1,0 +1,17 @@
+{
+ "board": "projects/reel16-kitne-aaye/board",
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "S1-lead",
+   "prompt": "Image 1 is the APPROVED character sheet of our main character, a fixed person who must never be restyled. Make a new 16:9 character sheet of EXACTLY the same person in EXACTLY the same drawing style: same clean ink line, same flat cel colour, same light warm-grey plain background. Copy from image 1 without any change: his face shape, pointed chin, nose, ears, thick straight black brows, skin colour, the same age, the same spiky black hair with the same volume and the same long pointed fringe strands, the same average slim build and body proportions. HIS EYES: his RIGHT eye, the one on the PICTURE-LEFT side, is bright GOLD YELLOW; his LEFT eye, on the PICTURE-RIGHT side, is dark BROWN. This is the same in every drawing, never swapped, never both the same colour. CLOTHES: his own loose navy blue T-shirt with the mustard yellow crew collar and the mustard yellow sleeve cuffs, exactly as in image 1. CHANGE ONLY his lower clothes: instead of the shorts and slippers he wears plain DARK BLUE-BLACK JEANS, full length, simple, no rips, and plain GREY SOCKS, no shoes. Nothing round his neck: no chain, no cord, no lanyard, no headphones. No bag, no watch, nothing in his hands. FOUR DRAWINGS with clear space between them. DRAWING 1 (far left): standing, full figure, front view, relaxed, arms loose at his sides, hands open, the same light smile as in image 1. DRAWING 2: on his knees on the floor, full figure, body three-quarter toward picture RIGHT, leaning a little forward, looking eagerly to picture right with a happy open grin; his right hand rests on his own thigh, his left arm reaches low in front of him, palm down, as if on the edge of a low table, but there is no table; grey socks on his folded feet. DRAWING 3: large head-and-shoulders close-up, head three-quarter toward picture right, both eyes visible, the gold one nearer to us: a wide OPEN GRIN, upper teeth showing, brows lifted, eyes open and bright, full of joy, not cocky. DRAWING 4: the same head, same size and same angle as drawing 3, the moment the smile has just gone: the INNER ends of both eyebrows are raised and pulled a little together, the outer ends lower; both eyes OPEN with the upper lids up and most of each iris visible, gold and brown clearly seen, the gaze dropped down to something low in front of him at picture right; mouth closed and small, the corners very slightly down. He is hurt and trying not to show it: brows never lowered, not angry, not sleepy, not crying. Dry eyes: no tears, no wet streaks, no red, no blush, no sweat drops. Every hand has exactly five fingers, thumbs on the correct side. No text, no letters, no labels, no logo, no brand.",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S0-lead.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/frames/S1-lead.png",
+   "note": "Our lead, same face; dark jeans and grey socks; kneeling, grin, smile just gone"
+  }
+ ]
+}

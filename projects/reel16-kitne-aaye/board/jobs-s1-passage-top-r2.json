@@ -1,0 +1,16 @@
+{
+ "board": "projects/reel16-kitne-aaye/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S1-passage-top",
+   "resume": "01a27a7c-cd90-7f10-96ec-a811780581bf",
+   "edit_last": 1,
+   "out": "projects/reel16-kitne-aaye/board/frames/S1-passage-top.png",
+   "note": "Try 2: the almirah's top edge higher, room for the bat",
+   "prompt": "Edit the last image. Keep the hall, sofa, backpack, side table, plants, table, rug, window, TV, cabinet, shelf, arch, floor, light, colours and line exactly the same, in the same places. Change ONLY the almirah top in the foreground: it reaches HIGHER up in the picture, because the camera is a little further back over it. Its straight horizontal front edge is now at 63 percent down from the top of the picture (a little less than two thirds down), and the dull grey-green painted steel top fills everything from there to the bottom edge, covering the nearest floor tiles and the feet of the arch behind it. The top is COMPLETELY EMPTY, matte, with the same few small paint chips at the front edge and one faint scratch. Nothing lies on it and nothing hangs anywhere. No people, no text."
+  }
+ ]
+}

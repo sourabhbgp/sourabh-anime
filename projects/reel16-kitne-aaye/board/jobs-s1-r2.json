@@ -1,0 +1,35 @@
+{
+ "board": "projects/reel16-kitne-aaye/board",
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "S1-hall-evening",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/frames/S0-hall-sofa-day.png",
+    "projects/chhota-sourabh/character/frames/PL-living.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/frames/S1-hall-evening.png",
+   "note": "Light only: lamp on, blue dusk, red cushion out, school bag on the left seat",
+   "prompt": "Same TV-anime drawing style as the attached pictures: clean dark ink outline, flat cel colour with one or two shade tones, simplified detail. Not painterly, not 3D, not photo-real. No people. No text, no letters, no logo, no brand. EDIT image 1. Keep it exactly: same camera, same framing, same room, same arch, sofa, side table with the plant, centre table, rug, painting, curtains, window with its grille, TV, TV cabinet, plant shelf, hanging lamp, floor tiles, every object in the same place at the same size. Nothing is moved. Image 2 is the same room and is used ONLY for the warm glow colour of the lit ceiling lamp; take no sunlight, no objects and no shiny floor from it. CHANGE ONLY: (1) EVENING LIGHT. The ceiling lamp is ON, its bulb glowing, and it is the one warm light source: a soft amber pool on the sofa, the centre table and the rug, warm on the cream wall behind the sofa, falling off to soft darker shadows in the corners, the ceiling edges and the lobby beyond the arch. Cosy and alive, not gloomy. (2) THE WINDOW shows deep blue dusk: the tree a dark blue shape, the far buildings dark blue with only two or three small warm lit windows far off. No daylight and no sunlight anywhere. (3) Remove the RED cushion from the sofa completely and show the plain mustard sofa there; the two leaf-print cushions stay. (4) A worn DARK GREEN canvas school backpack has been thrown on the LEFT seat of the sofa, lying tilted against the leaf cushion, one strap hanging loose over the seat edge, plain, no badge. The middle seat and the right seat are empty. (5) The TV stays off, dark. The centre table is empty. The floor is matte, no reflections. No festival lights, no candles, nothing red in the room.",
+   "aspect": "9:16"
+  },
+  {
+   "id": "S1-papa-evening",
+   "resume": "01a27a79-7d46-7ff2-9088-1f5a4ba94009",
+   "edit_last": 1,
+   "out": "projects/reel16-kitne-aaye/board/frames/S1-papa-evening.png",
+   "note": "Try 2: LEFT arm up, looking back over his right shoulder; teasing face kinder; clean shave",
+   "prompt": "Edit the last image. Keep everything else exactly the same: the same person, the same four drawings in the same places and at the same sizes, same clothes, hair, colours, line and background. Change ONLY: (1) SECOND DRAWING, the standing man seen from behind: the wrong arm is raised. We see his back, so his LEFT arm is the one on the PICTURE-LEFT side. Redraw this figure: his back is toward us, the arm on the PICTURE-LEFT side is stretched up and forward, its hand palm down a little above the height of his head, with the brown-strap watch on THAT wrist; the arm on the PICTURE-RIGHT side hangs relaxed at his side with NO watch. His head is turned to PICTURE RIGHT, looking back over his picture-right shoulder toward us, the face clearly visible in three-quarter view, the upper body turning a little with it; warm easy smile. No shelf, no object. (2) FOURTH DRAWING: he is joking lovingly with his own child, not smug: head almost upright, not tilted back; BOTH eyebrows lifted, one only a little higher than the other; both eyes open, round and warm, looking straight at the child, not sideways; a soft friendly smile with a little of the upper teeth showing under the moustache. (3) Both large faces: cheeks and chin perfectly clean shaven, remove all the small stubble dots."
+  },
+  {
+   "id": "S1-sister-evening",
+   "resume": "01a27a79-d701-7fd0-afd3-80d5a8699067",
+   "edit_last": 1,
+   "out": "projects/reel16-kitne-aaye/board/frames/S1-sister-evening.png",
+   "note": "Try 2: brows up (eager, not cross), bat at true size, 8 years",
+   "prompt": "Edit the last image. Keep everything else exactly the same: the same person, the same four drawings in the same places and at the same sizes, same clothes, hair, colours, line and background. Change ONLY: (1) EYEBROWS in the first, second and third drawings: the inner ends now point down and make her look cross. Draw both eyebrows as soft high ARCHES, raised, the inner ends not lower than the outer ends, so she looks eager, excited and happy. Mouths and eyes stay. (2) THE BAT in the first and second drawings is a little too small for a real full-size bat: make it about one fifth longer and wider in the same position and angle, held in the same way, same design. (3) FIRST DRAWING: she reads as 8 years old, not 5: her legs and arms a little longer and slimmer, the head slightly smaller for the body, about 6 heads tall."
+  }
+ ]
+}

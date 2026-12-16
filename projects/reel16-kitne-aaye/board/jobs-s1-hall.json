@@ -1,0 +1,18 @@
+{
+ "board": "projects/reel16-kitne-aaye/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S1-hall-evening",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/frames/S0-hall-sofa-day.png",
+    "projects/chhota-sourabh/character/frames/PL-living.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/frames/S1-hall-evening.png",
+   "note": "Light only: lamp on, blue dusk, red cushion out, school bag on the left seat",
+   "prompt": "Same TV-anime drawing style as the attached pictures: clean dark ink outline, flat cel colour with one or two shade tones, simplified detail. Not painterly, not 3D, not photo-real. No people. No text, no letters, no logo, no brand. EDIT image 1. Keep it exactly: same camera, same framing, same room, same arch, sofa, side table with the plant, centre table, rug, painting, curtains, window with its grille, TV, TV cabinet, plant shelf, hanging lamp, floor tiles, every object in the same place at the same size. Nothing is moved. Image 2 is the same room and is used ONLY for the warm glow colour of the lit ceiling lamp; take no sunlight, no objects and no shiny floor from it. CHANGE ONLY: (1) EVENING LIGHT. The ceiling lamp is ON, its bulb glowing, and it is the one warm light source: a soft amber pool on the sofa, the centre table and the rug, warm on the cream wall behind the sofa, falling off to soft darker shadows in the corners, the ceiling edges and the lobby beyond the arch. Cosy and alive, not gloomy. (2) THE WINDOW shows deep blue dusk: the tree a dark blue shape, the far buildings dark blue with only two or three small warm lit windows far off. No daylight and no sunlight anywhere. (3) Remove the RED cushion from the sofa completely and show the plain mustard sofa there; the two leaf-print cushions stay. (4) A worn DARK GREEN canvas school backpack has been thrown on the LEFT seat of the sofa, lying tilted against the leaf cushion, one strap hanging loose over the seat edge, plain, no badge. The middle seat and the right seat are empty. (5) The TV stays off, dark. The centre table is empty. The floor is matte, no reflections. No festival lights, no candles, nothing red in the room."
+  }
+ ]
+}

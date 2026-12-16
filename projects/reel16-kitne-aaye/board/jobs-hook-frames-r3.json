@@ -1,0 +1,19 @@
+{
+ "board": "projects/reel16-kitne-aaye/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "H2-01",
+   "out": "projects/reel16-kitne-aaye/board/frames/H2-01.png",
+   "note": "H2, try 2: full-length table runs out of frame, phone hand-sized",
+   "prompt": "Edit image 1, a finished film frame. Image 2 shows the same table and phone in the shot just before: match its wood colour, grain, worn pale front edge and the phone. Image 3 is the room: the table is 1 metre long. Keep the same camera, drawing style, both people, their clothes, all hands, the tennis ball, the sofa, the cushion and the cold light exactly as they are in image 1. Change ONLY the table and the phone's scale on it. THE TABLE is a full 1 metre long, much wider than this close picture: its top and its front edge run straight OUT of the picture on BOTH the left and the right side. No table end, no corner, no side edge and no leg is visible anywhere. The far edge of the table top is one straight horizontal line at about 45 percent from the top across the whole width, the near edge one straight horizontal line at about 76 percent across the whole width, with the worn pale wood line, then the flat front board of the table, then shadow and the rug below it. THE PHONE lies at the same place, centre 56 percent across and 57 percent down, a little smaller: about 29 percent of the picture width at its near edge, an ordinary hand-sized phone, same dark blue case, same near-black screen with the one blank pale cool-white rounded card, completely empty, same soft cold glow on the wood around it. Wide empty table top to its left and right. Nothing else on the table. No text, no people added, no girl, no bat.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/H2-try1.png",
+    "projects/reel16-kitne-aaye/board/frames/H1-01.png",
+    "projects/reel16-kitne-aaye/board/frames/S0-hall-sofa-day.png"
+   ]
+  }
+ ]
+}

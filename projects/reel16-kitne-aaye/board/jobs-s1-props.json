@@ -1,0 +1,17 @@
+{
+ "board": "projects/reel16-kitne-aaye/board",
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "S1-props",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/frames/S0-hook-props.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/frames/S1-props.png",
+   "note": "Test sheet without the number, two cups of chai, worn green school bag",
+   "prompt": "Same drawing style as the attached picture (use it only for line, flat colour and the plain background; draw none of its objects and no girl): clean dark ink outline, flat cel colour, one or two shade tones, plain flat light warm-grey background. Not painterly, not 3D, not photo-real. A 16:9 PROPS SHEET with four separate objects and nothing else, no people, no hands, no table. LEFT, large: ONE A4 school answer sheet lying flat, seen from slightly above, portrait shape: off-white ruled paper with thin pale blue lines and one thin margin line, it was folded once across the middle and opened again so a soft fold line crosses it, one soft bent corner. It is covered with BLUE ballpoint handwriting drawn only as loose unreadable wavy lines, never real letters or numbers, with five or six small plain tick marks in the side margin. THE TOP RIGHT QUARTER of the page is left EMPTY and clean, only ruled lines, for something to be added later. Nothing red on the paper, no number, no circle, no name, no date, no school, no stamp, no printed heading. MIDDLE: TWO identical plain CREAM tea cups with a thin shiny steel rim and a simple handle, filled with milky brown chai, a little soft steam above each; one seen from the side, one from slightly above so the chai is visible. RIGHT: ONE worn DARK GREEN canvas school backpack standing upright, soft and a bit sagging, two front pockets, faded edges, one shoulder strap loose and hanging to the side; no badge, no label, no keychain. No text, no letters, no numbers, no logo, no brand anywhere."
+  }
+ ]
+}

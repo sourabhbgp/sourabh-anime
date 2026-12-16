@@ -1,0 +1,18 @@
+{
+ "board": "projects/reel16-kitne-aaye/board",
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "S1-papa-evening",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/frames/S0-papa-45.png",
+    "brand/characters/chhota-sourabh/papa.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/frames/S1-papa-evening.png",
+   "note": "Same man rested and shaved, brown and beige check shirt, four drawings",
+   "prompt": "Keep the same TV-anime drawing: clean dark ink outline of even weight, flat cel colour, one or two shade tones, plain flat light warm-grey background. Not painterly, not 3D, not photo-real. No text, no letters, no labels, no logo, no brand. Make a new 16:9 character sheet of the SAME man as in image 1, an Indian father of about 45: same face, nose, jaw, realistic eye size, same rectangular dark glasses, same thick dark moustache, same wavy dark hair with grey temples and receding hairline. Image 2 is the same man when he was younger and lively: use it only for his good mood and his build, NOT for its big round eyes and not for its clothes. This is him 100 days BEFORE image 1, happy and rested: skin warm and healthy, cheeks and chin CLEAN SHAVEN with no stubble at all, only the moustache; hair combed back neatly; no shadows under the eyes; eyes OPEN and bright behind the glasses, smile lines at the eye corners. CLOTHES, the same in all drawings: a half-sleeved everyday shirt in a soft BROWN AND BEIGE CHECK, collar open at the top button, no vest visible, dark charcoal trousers, bare feet, a simple wristwatch with a brown strap on his LEFT wrist only. No sweater, no kurta, no pen. FOUR DRAWINGS with clear space between them: DRAWING 1 (far left), seated on a plain grey block, full figure, three-quarter toward picture left, leaning forward with his elbows on his knees, holding a plain cream steel-rimmed tea cup in his LEFT hand, his right hand loose and open, smiling. DRAWING 2, standing, full figure, seen three-quarter from behind-left, his back partly toward us: his LEFT arm (with the watch) is stretched up and forward, palm down at the height of something just above his head, as if pushing an object onto a high shelf, but there is no shelf and no object; his head is turned back over his RIGHT shoulder toward us, face clearly visible, warm easy smile; his right arm hangs relaxed. The turn is natural: the shoulders turn a little with the head. DRAWING 3, large head-and-shoulders close-up: PROUD, brows lifted, eyes open and shining, a wide warm smile under the moustache. DRAWING 4, large head-and-shoulders close-up, same angle: TEASING kindly, one eyebrow raised, eyes warm and crinkled but open, moustache lifted on a closed playful smile. A loving father: never smug, never stern, never mocking, no cold look. Every hand has exactly five fingers, thumbs on the correct side. No text."
+  }
+ ]
+}

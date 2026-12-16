@@ -1,0 +1,3 @@
+1. `shots/S1-04-r3.mp4` (88 frames, film 457 to 544): new from 522. His sister's hand leaves the blade at 522, Papa's right arm comes down between the two heads from 524, his hand is closed on the free grip 530 to the cut at 537. Half sleeve in his check, no watch. 2 of 4 tries used.
+2. `shots/S1-05h-r3.mp4` (85 frames, film 586 to 670): no fist. The fingers stop half closed at 634 and rest; shoulders and hands sink about 5 px as he breathes out. New picture from 622. Studio slot `S1-05h-close` has the new end still.
+3. Same lengths and start frames as r2. Before those frames the drawings are the same; the files differ only by encoding (under 0.5 of 255 on average). Checked on stills and by measuring, not played in real time.

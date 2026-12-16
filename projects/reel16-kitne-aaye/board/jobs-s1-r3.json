@@ -1,0 +1,25 @@
+{
+ "board": "projects/reel16-kitne-aaye/board",
+ "jobs": [
+  {
+   "id": "S1-papa-evening",
+   "aspect": "16:9",
+   "resume": "01a27a79-7d46-7ff2-9088-1f5a4ba94009",
+   "edit_last": 1,
+   "out": "projects/reel16-kitne-aaye/board/frames/S1-papa-evening.png",
+   "note": "Try 3: standing pose looks back over his RIGHT shoulder (picture right)",
+   "prompt": "Edit the last image. Keep everything else exactly the same: the same man, the same four drawings in the same places and sizes, same clothes, hair, colours, line and background. Change ONLY: (1) SECOND DRAWING, the standing man seen from behind with his picture-left arm raised: keep his body, both arms, the watch, legs and feet as they are, but turn his HEAD the other way. Now his nose, glasses and moustache point to PICTURE RIGHT, toward the side of his hanging arm, looking back over his picture-right shoulder at someone at lower picture right, away from the raised hand. We see his face in three-quarter view turned to picture right, the back of his head is on the picture-left side. Neck and shoulders turn a little with it, natural and comfortable. Warm easy smile, brows relaxed, eyes open. (2) FOURTH DRAWING: the eyes a little less wide, relaxed and crinkled with fun, still open; the picture-right eyebrow clearly higher than the other one; the same warm smile."
+  },
+  {
+   "id": "S1-passage-top",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/frames/S1-hall-evening.png",
+    "projects/reel16-kitne-aaye/board/frames/S1-passage-evening.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/frames/S1-passage-top.png",
+   "note": "Second view: over the almirah's empty top, back through the arch into the hall",
+   "prompt": "Same TV-anime drawing style as the attached pictures: clean dark ink outline, flat cel colour, one or two shade tones, simplified detail. Not painterly, not 3D. No people. No text, no logo. Both pictures show the SAME home on the same evening. Image 1 is the hall, seen from its front. Image 2 is the small lobby seen from the hall through the arch, with the old grey-green steel almirah standing against the lobby's far wall. Draw the REVERSE VIEW of image 2: the camera is just above and behind the front edge of the almirah's top, close to that far wall, 2.0 m above the floor, tilted DOWN about 25 degrees, looking back over the empty almirah top, across the lobby floor and through the same pale rounded arch into the hall. NEAR, across the whole width of the lower part of the picture, from about 68 percent down to the bottom edge: the flat TOP of the almirah seen from above, dull grey-green painted steel with a few small chips and a soft worn front edge, COMPLETELY EMPTY, nothing lying on it; its front edge is a straight horizontal line. BEYOND AND BELOW that edge: the lobby's floor tiles, then the pale arch whose two sides frame the view left and right and whose curve crosses the top of the picture. THROUGH THE ARCH, seen from the side and a little from above: in the MIDDLE the patterned rug with the LEFT END of the low wooden centre table; on the picture-LEFT the mustard three-seat sofa standing along the left wall, seen from its left end, its near seat closest to us with the dark green school backpack and a leaf-print cushion, the wooden side table with the green potted plant beside it nearest to the arch; far away straight ahead and toward the picture-RIGHT the opposite wall with the dark switched-off TV on its low wooden cabinet and the small plant shelf above it. The far part is soft and simple, in warm amber evening light pooled on the rug, table and sofa; the lobby and the almirah top nearer to us are a little dimmer. The ceiling lamp is outside the picture, not visible, and no ceiling is visible. Nothing hangs in the picture anywhere: no lamp, no cord, no hook, no rope, no fan. Nothing red. Matte floor, no shiny reflections. Keep the middle of the picture calm and open, a person will be added there later.",
+   "aspect": "9:16"
+  }
+ ]
+}
