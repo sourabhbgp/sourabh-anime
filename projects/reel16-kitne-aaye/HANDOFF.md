@@ -40,7 +40,8 @@ alive. It starts after scene 1's last piano note (28.70, may ring over). His fac
 evening look is `S1-mummy-evening`; voice `MUMMY` (Kahani). First job: the scene 2 director.
 
 ## Still open for Sourabh
-- A counsellor or psychologist should read the script before the heavy scenes are recorded. Asked once on 2026-12-15 if he knows one; no answer. I offered to write the message.
+- Counsellor reading the script: he asked why it is needed (2026-12-16). I told him: recommended, not required; one 10-minute read before the heavy scenes are recorded; a school or college counsellor is enough; without one we go on
+  with the SAFETY rules and I am extra strict on the last three scenes. He has not decided. It blocks nothing now. Ask once more before the heavy scenes (from scene 6), not earlier.
 - Call 14416 once before the final render; the number also goes in the caption.
 - Recommended: post as a trial reel first. Instagram may not recommend a reel about suicide, even a careful one. Posting is his action.
 - Nothing of this reel's media is on HF yet (it goes there when the reel is live); it exists only on this Mac, about 2 GB.
