@@ -1,0 +1,8 @@
+Stage 1 done: 8 stills (take1, take2, swing30, swing62, stand, lift, hold, slip) in board/frames and konte.json; stills-sheet.png shows 11 states, 588 = r4 558.
+Bat in S1-04: one rigid cut-out, 839 px in all six (plan said 835). Close to the hands it is the drawn bat, toned to match, about 1 px off.
+Weak, 582 to 588: after the slip the near hand still drops about 170 px to r4's place in one step; stage 2 may need one more in-between.
+Weak, 495 to 501: the open hand already touches or covers the handle, the 2 cm gap does not show; it also closes about 30 px nearer the blade.
+Weak, 537 to 566: shirt folds differ a little between the four moving drawings; at 30 deg the bat covers the sister's open fingers.
+Weak, cut at 567: the blade has square shoulders in 04 and sloped ones in 05 (as in r4, not touched).
+Order changed: the 4 x 4 guide (out/sheet.png) was drawn together with the first swings, not before; both agree with it. At most 4 tries each.
+Not checked in motion. The maker checked every hand enlarged; no fresh checker yet. Rebuild: .venv-parler python final.py (in this folder).

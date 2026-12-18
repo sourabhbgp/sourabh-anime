@@ -1,0 +1,19 @@
+{
+  "_": "All times are FILM time of r4 in seconds. If the picture between 4.0 and 6.6 gets longer, change ONLY shift_s (for example 1.0): everything after shift_at moves by it.",
+  "shift_s": 0.0,
+  "shift_at": 5.40,
+  "scene_start": 4.0,
+  "scene_end": 29.6,
+  "music_tail_s": 4.0,
+  "levels_under_voice_dB": "time, dB of the music against the voice level; straight lines between, then smoothed over about 0.6 s",
+  "level": [[4.0, -14], [5.0, -14], [5.9, -16.5], [11.2, -16.5], [12.6, -8], [14.4, -8], [15.6, -16.5], [20.85, -17.5], [21.5, -6], [22.15, -6], [23.0, -16.5], [27.4, -17], [29.0, -6.5], [30.4, -6.5], [33.6, -9]],
+  "notes_options": "tilt_dB lifts everything above about 400 Hz for the phone; trim adds dB to the level line for that piece only", 
+  "options": {
+    "1": {"file": "src/static-scottbuckley.mp3", "tilt_dB": 3.5, "trim": [], "reverb_dB": null, "comp": 1.5, "level_s": 2.2, "highpass": 70,
+          "segments": [{"src": 2.31, "film": 4.00, "xf": 0.01}, {"src": 13.10, "film": 6.69, "xf": 0.06}, {"src": 73.87, "film": 12.03, "xf": 0.35}]},
+    "2": {"file": "src/schubert-d959-andantino-pitman.flac", "tilt_dB": 1.5, "trim": [], "reverb_dB": -15, "comp": 1.6, "level_s": 2.2, "highpass": 60,
+          "segments": [{"src": 2.53, "film": 4.00, "xf": 0.01}, {"src": 7.49, "film": 6.56, "xf": 0.06}, {"src": 23.03, "film": 21.13, "xf": 0.06}, {"src": 30.94, "film": 26.25, "xf": 0.06}]},
+    "3": {"file": "src/romanza-espanola-gladyseva.ogg", "tilt_dB": 0, "trim": [[4, 0], [11.4, 0], [12.2, 1.5], [13.0, 0], [20.85, 0], [21.4, 1.5], [22.1, 0], [27.6, 0], [28.6, 3], [29.8, 0.5], [30.2, -2], [33.6, 0]], "reverb_dB": -6.5, "comp": 2.5, "level_s": 1.8, "highpass": 70,
+          "segments": [{"src": 29.63, "film": 4.00, "xf": 0.01}, {"src": 37.38, "film": 10.18, "xf": 0.04}, {"src": 38.64, "film": 28.00, "xf": 0.04}]}
+  }
+}

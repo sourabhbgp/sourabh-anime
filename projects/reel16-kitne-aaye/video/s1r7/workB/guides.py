@@ -1,0 +1,33 @@
+"""Guides and image jobs for round 7. Run from the project root."""
+import sys,json; sys.path.insert(0,'video/s1r6/workB'); import shot05h as s; from shot05h import *
+W7='video/s1r7/workB/'; Q='projects/reel16-kitne-aaye/'+W7; Q6=Q.replace('s1r7','s1r6'); DB=(0,731,941,1672)
+sq=lambda i,b=DB:cv2.resize(i[b[1]:b[3],b[0]:b[2]],(1254,1254),interpolation=cv2.INTER_CUBIC); SV=lambda n,i:cv2.imwrite(W7+'in/'+n,np.asarray(i).clip(0,255).round().astype(np.uint8))
+def bat(im,up):
+    T=np.float32([[1,0,0],[0,1,-up]]); w=lambda q:cv2.warpAffine(q.astype(np.float32),T,(Wd,H)); m=w(BM)[:,:,None]; return im*(1-m)+w(o.wood*BM[:,:,None])
+def arms(n):
+    q,_=ST[n]; m=ARMS[n]; return q,m
+ARMS={}
+for k,n in (('G1','g1'),): q=ST[k][0]; d=(np.abs(q-NH).max(2)>2).astype(np.float32); ARMS[k]=cv2.morphologyEx(d,cv2.MORPH_CLOSE,EL(7))
+ss=lambda t:np.clip(t,0,1)**2*(3-2*np.clip(t,0,1))
+def lifted(u,up):
+    q,m=arms('G1'); X=np.arange(Wd); dy=u*np.where(X<470,ss((X-150)/170.),ss((722-X)/85.)); my,mx=np.mgrid[0:H,0:Wd].astype(np.float32); yy=ss((np.arange(H)-1000)/90.)[:,None]; far=np.where(X<470,ss((240-X)/60.),ss((X-640)/30.))[None]; my=(my+dy[None]*(1-far*(1-yy))).astype(np.float32); im=bat(NH,up); r=cv2.remap(q,mx,my,cv2.INTER_CUBIC); a=cv2.remap(G(m,.6),mx,my,cv2.INTER_LINEAR)[:,:,None]; return im*(1-a)+r*a
+END=json.load(open('video/s1r6/workB/jobs-9.json'))['jobs'][0]['prompt'].split('four fingers and one thumb.')[1]
+CNT=" Count the fingers: on EACH hand all four fingers (index, middle, ring and little finger) are clearly separate, one under the other, each with its own nail, plus one thumb. The little finger is fully visible below the ring finger. Everything else in image 1 stays exactly as it is, same place, size, lines and colours: sleeves, shirt with every fold, trousers, rug, wall, framing. Clean dark ink outline, flat cel colours with one shadow tone, exactly like image 1."+END
+if __name__=='__main__':
+    J=[]; a=lambda i,refs,p:J.append(dict(id='b7-'+i,out=Q+f'out/{i}.png',aspect='1:1',refs=refs,prompt=p))
+    cv2.imwrite(W7+'in/g1-ref.png',cv2.imread('video/s1r6/workB/out/g1.png'))
+    h="Image 1 is a rough paste-up of a 2D anime film frame: a boy kneels on a rug, seen from the front, his two hands hold an upright cricket bat that is being pulled straight up out of his hands. Image 2 is the finished drawing a moment earlier. "
+    for n,u,up in (('u1',30,120),('u2',60,155)):
+        SV(n+'-guide.png',sq(lifted(u,up))); a(n,[Q+f'in/{n}-guide.png',Q6+'out/g1.png'],h+"He does not want to let go: his hands have been carried UP a little with the bat. The height of the hands in image 1 is FINAL, higher than in image 2; the bat in image 1 is FINAL. Draw his two bare arms clean: upper arms and elbows as in image 2, the forearms now slope up towards the bat, smooth outlines without any step, the palms pressed against the two edges, all four fingers of each hand flat on the front of the blade, touching the wood."+CNT)
+    g=bat(NH,425); SV('v2-guide.png',sq(lifted(60,425)))
+    a('v2',[Q+'in/v2-guide.png',Q6+'out/g1.png'],h+"Now the taped toe of the bat is just sliding up out of his hands. The bat in image 1 is FINAL: its taped end stops between his hands. Keep the height of his hands and the line of his arms as in image 1, with smooth outlines. Change the fingers: the thumb and the index finger of each hand have just let go and stand a little off in the air; the middle, ring and little finger of each hand still lie on the front of the taped toe and touch it."+CNT)
+    SV('v3-guide.png',sq(lifted(64,505)))
+    a('v3',[Q+'in/v3-guide.png',Q6+'out/g1.png'],h+"Now the bat is almost gone: only its rounded taped toe is still between his hands. The bat in image 1 is FINAL. Keep the height of his hands and the line of his arms as in image 1, with smooth outlines. Change the fingers: only the tips of the index and middle finger of each hand still touch the two lower corners of the toe, reaching up after it; the ring and the little finger are already open in the air below, loosely bent; the thumbs stand open. The inside of the hands is empty."+CNT)
+    SV('o1-guide.png',sq(lifted(60,1500)))
+    a('o1',[Q+'in/o1-guide.png',Q6+'in/hm-sq.png'],"Image 1 is a rough paste-up of a 2D anime film frame: a boy kneels on a rug, seen from the front. A moment ago a bat was pulled up out of his hands; now they are empty. Image 2 is the finished drawing a little LATER, when his hands have sunk. Draw the moment just after the bat has left: arms and hands as HIGH as in image 1, the finger pose open and loosely curved round the empty space as in image 2, a wide gap between the two hands as in image 2. Paint his navy shirt where the old fingers were."+CNT)
+    a('e2n',[Q6+'out/e2.png'],"Image 1 is a finished 2D anime film frame: a boy kneels on a rug, seen from the front, his hands half closed and empty. Each hand shows a thumb and only THREE fingers: the little finger is missing. Draw only the missing LITTLE finger of each hand: it lies directly under the ring finger, curled in the same way, a little shorter and thinner, with its own nail, its own ink outline, and joins the lower edge of the palm. The other fingers, the thumbs, the palms, wrists and arms stay where they are; they may only move a few pixels to make room."+CNT)
+    cv2.imwrite(W7+'in/t2-sq.png',cv2.resize(cv2.imread('video/s1r6/workB/out/F-07-t2.png')[330:1030,60:760],(1254,1254),interpolation=cv2.INTER_CUBIC))
+    p="Image 1 is a finished 2D anime film frame: a father stands with his back to us at a green cupboard, both arms hanging, and looks over his shoulder to the right and down, a small kind closed smile under his moustache. He gives a small slow nod. Change ONLY his head: same face, same size, same hair, same glasses, same closed smile. "
+    z=" The neck, the collar, the shirt, both arms, the cupboard, the bat and the wall stay exactly as they are, same place, size, lines and colours. Clean dark ink outline, flat cel colours, exactly like image 1."+END
+    a('n1',[Q+'in/t2-sq.png'],p+"The chin has gone DOWN a little, by about 5 degrees, the face turned slightly down."+z); a('n2',[Q+'in/t2-sq.png'],p+"The chin has gone DOWN clearly, by about 12 degrees: the lowest point of the nod, we see a little more of the top of his hair, his eyes look down warmly, the lids half lowered."+z)
+    json.dump(dict(jobs=J),open(W7+'jobs-1.json','w'),indent=1); print(len(J)); cv2.imwrite('/private/tmp/claude-501/s/165746986297/scratchpad/r7/gd.png',np.hstack([cv2.resize(cv2.imread(W7+f'in/{n}-guide.png')[200:900,50:1204],None,fx=.5,fy=.5) for n in ('u1','u2','v2','v3')]))

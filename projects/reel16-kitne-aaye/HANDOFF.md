@@ -1,3 +1,10 @@
+# UPDATE 2026-12-16 ~20:30 (wins over everything below)
+- **Scene 1 now: `video/s1r7/hook-plus-s1-r7b.mp4`, 29.80 s, technical check PASS. APPROVED by Sourabh 2026-12-18 ("everything looks fine"): LOCKED, never redraw it.** Blind score of the version before it (r6): 6.8 / 6.8, gate is above 7.5; r7b has not been scored blind. Nobody has heard the mix by ear.
+  His notes and the rounds: `NOTES-S1-R4.md`, `FIXES-S1-R6.md`, `FIXES-S1-R7.md`; checks in `qa/`. Way in = table glide, 2.8 s. Bat exchange redrawn. 07 is a closer angle, Papa lowers his arm.
+- **Music decided:** Schubert, Andantino D959, Paul Pitman, public domain, one theme for the whole reel (`sound/music/`). Level: no note from him yet.
+- **Scene 2 (OPEN, START HERE on "resume"): three texts rejected by him: the chai sniffing ("not relatable"), the boy bringing chai, and on 2026-12-18 "Main jaag rahi hoon!" ("I don't think I like this script", no reason yet).** First ask him in one short question what was wrong with it, then a new director round + blind vote. See (`DECISIONS-S2.md`, last entries; ideas `script/S2-IDEAS.md`). It also replaces the chai in scene 8, so `script-v4.txt` must be changed after his yes. Nothing is drawn or recorded before that.
+- He wants independent agents for every task and fix, technical and blind QA, and only then him.
+
 # Reel 16 "Kitne aaye?": handoff, 2026-12-16 (end of session 1)
 
 ## Start here

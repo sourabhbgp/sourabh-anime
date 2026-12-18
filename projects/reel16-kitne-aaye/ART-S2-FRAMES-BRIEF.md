@@ -1,0 +1,12 @@
+# Reel 16 scene 2: the frames (stills only)
+
+You are a worker agent: never call the advisor, start no other agents; if stuck, write it down and stop. Commit nothing, post nothing. Paths are relative to `projects/reel16-kitne-aaye/`; `docs/`, `.claude/`, `brand/`, `scripts/` are in the repo root.
+Load `studio`, `reel-art`, `reel-expression`, `hand-action`, `continuity-check`, `cinematic`. Spec: `director/PLAN-S2.md` (shot table, "Pictures to draw"), `director/CAST-S2.md`, and `DECISIONS-S2.md`, which wins. SAFETY block of `script/script-v4.txt` binds. Notes of the drawer of the refs: `board/REFS-S2-REPORT.md`.
+0. First put his chat approval of the five `S2-*` refs into Studio the way the skill says (his words and the date are in `DECISIONS-S2.md`). Touch no other approval.
+1. **One sequence sheet for the whole scene first** (about 8 small panels, one image): to judge staging, sizes, who sits where, eye-lines and whether the joke reads without sound. Check it against the plan. Then the full size stills in the plan's order: S2-01a, S2-03, S2-02, S2-01b, S2-01p, then the one-eye state, the hand
+   with the curled finger, and the face states of S2-02 and S2-03. Image jobs: `video/s1/workA/img.py` (no `board` key), outputs in `board/work-s2/`. Two builders of scene 1 also make images: one job at a time, wait on a throttle, never kill a process that is not yours.
+2. Built for animation: people, hands, cup and room on separate layers where the plan says so; heads locked between face states (change only eyes, brows, mouth). No steam in the drawings. Mummy's face from `S1-mummy-evening`, Papa's from `S1-papa-evening`.
+3. Must be true: the one open eye is dry comedy, not a wink; nobody saintly, tired or cold; the boy's small smile is real in S2-02 and stays on for her in S2-03 while his eyes go to the cup; the bat can be recognised on the almirah in S2-02 and S2-03; the cup's chip shows; who sits where is the same in all pictures;
+   every hand at full size (five fingers, thumb side, watch on Papa's LEFT wrist); no framing of scene 1 comes back.
+4. Max 4 tries each; second fail on the same fault = another method. Stills as slots in `board/konte.json`, scene S2, plain names. `board/preview/s2-sheet.png`: the scene in film order, with scene times, words and one plain line each.
+5. `board/FRAMES-S2-REPORT.md` LAST (max 20 lines, what is weak). Reply only with that path. A fresh checker looks at them before Sourabh.

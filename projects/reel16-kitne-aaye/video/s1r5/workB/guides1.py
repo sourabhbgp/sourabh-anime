@@ -1,0 +1,11 @@
+import cv2,numpy as np,json,bat
+S=lambda p,i:cv2.imwrite(p,i.clip(0,255).astype(np.uint8)); up=lambda i,n:cv2.resize(i,(n,n),interpolation=cv2.INTER_CUBIC)
+a=bat.rd('in/p465.png'); S('in/take-src.png',up(a[740:1540,141:941],1254))
+ST=((550,830),90-13-bat.ANG0)
+e=bat.rd('in/p530.png'); g=e.copy()
+def fill(poly,c): cv2.fillPoly(g,[np.int32(poly)],c,cv2.LINE_AA)
+navy,ol,bl,fl=(62,28,22),(72,104,118),(140,92,62),(84,134,208)
+fill([(0,972),(150,955),(150,1060),(75,1080),(0,1072)],(90,130,190)); fill([(80,972),(325,945),(330,1052),(75,1082)],bl); fill([(300,945),(505,920),(505,1130),(330,1130)],ol); fill([(345,1130),(560,1130),(560,1245),(375,1245)],fl)
+fill([(502,915),(855,905),(835,980),(780,1060),(760,1270),(566,1240),(562,1120),(515,1020)],navy)
+g=bat.lay(g,bat.at(*ST)); S('in/stand-guide.png',up(g[731:1672],1254)); S('in/stand-src.png',up(e[731:1672],1254))
+p=bat.rd('in/p552.png'); S('in/hold-src.png',up(p[620:1280,280:940],1254)); s=bat.rd('../../../board/frames/S1-04b.png'); S('in/fist-ref.png',up(s[860:1260,480:880],1000))

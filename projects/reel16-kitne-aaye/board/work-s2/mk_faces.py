@@ -1,0 +1,18 @@
+from facts import *
+from PIL import Image
+L=Image.LANCZOS
+g=Image.open('S2-03-green.png').convert('RGB'); g.crop((285,470,665,850)).resize((1254,1254),L).save('c-03.png')
+a=Image.open('S2-02-t2.png').convert('RGB'); BOX={'boy':(215,660,375,820),'sis':(450,880,630,1060),'papa':(640,570,830,760)}
+s=Image.new('RGB',(1254,1254),'white')
+for n,(x,y) in {'boy':(0,0),'sis':(637,0),'papa':(0,637)}.items(): s.paste(a.crop(BOX[n]).resize((617,617),L),(x,y))
+s.paste(a.crop(BOX['papa']).resize((617,617),L),(637,637)); s.save('c-02.png')
+H="Edit IMAGE 1, a close crop of one film frame. Keep the head, the hair, every strand, the ear, the skin, the nose, the face outline, the neck and the green background exactly as they are, pixel for pixel, same crop, same size. "
+G="Eye colours stay: the eye at picture left GOLD, the eye at picture right dark BROWN. He is an honest, gentle boy of 18. No tears, no wet shine, no blush, no teeth. No text."
+job('f-03-cup',H+"CHANGE ONLY HIS EYES, EYEBROWS AND MOUTH. His eyes have gone DOWN to a cup that stands in front of him, low at picture right: both irises now sit low in the eyes and towards picture right, the upper lids lowered by about a third, so that he clearly looks DOWN to the lower right, but both eyes are open and both irises can be seen. The inner ends of the eyebrows are a little higher than before, a small worry. The closed smile is STILL THERE for his mother, with both corners up, but a little smaller than before. "+G,[W+'c-03.png'],'1:1')
+job('f-03-rest',H+"CHANGE ONLY HIS EYES, EYEBROWS AND MOUTH. His eyes look DOWN to a cup that stands in front of him, low at picture right: both irises low in the eyes and towards picture right, upper lids lowered by about a third, both eyes open, both irises visible. The inner ends of the eyebrows are raised a little. The smile has gone: the lips lie closed and at rest, a short quiet almost straight line, corners neither up nor pulled down; not crying, not sulking, not angry: he looks at the cup as at something he must carry without spilling. "+G,[W+'c-03.png'],'1:1')
+job('f-03-blink',H+"CHANGE ONLY HIS EYES: both eyes are gently CLOSED in a blink, smooth lids in skin colour, each lash line one soft dark curve hanging downward at the place of the lower lid, no squeeze. Eyebrows and the small closed smile stay. No tears, no blush, no text.",[W+'c-03.png'],'1:1')
+job('f-02-states',"Edit IMAGE 1, a sheet of four square face crops with white gutters (top left the boy, top right the girl, bottom left the man, bottom right the same man again). Keep every head, hair, glasses, skin, outline, hand and background exactly as they are, pixel for pixel, same crops, same sizes, same gutters. CHANGE ONLY EYES, EYEBROWS AND MOUTHS: "
+"TOP LEFT, THE BOY: the smile is not there yet: lips closed in a short quiet nearly straight line, inner ends of the eyebrows raised a little, a small leftover sadness, eyes still open and looking to picture right as before, gold eye at picture left, brown eye at picture right. "
+"TOP RIGHT, THE GIRL: she now presses the fist against her mouth to hold the giggle in: the mouth behind the fist almost closed, only one laughing mouth corner visible, cheeks pushed up, both eyes OPEN, a little narrowed with laughter, looking to picture right. The fist does not move. "
+"BOTTOM LEFT, THE MAN: the laugh half way: mouth only a little open under the moustache, upper teeth just visible, both eyes open behind the glasses, laughter lines. "
+"BOTTOM RIGHT, THE SAME MAN: mouth closed in a broad amused smile under the moustache, both eyes open, eyebrows high, laughter lines. No text.",[W+'c-02.png'],'1:1')

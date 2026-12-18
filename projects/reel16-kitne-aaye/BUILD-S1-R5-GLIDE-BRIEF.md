@@ -1,0 +1,11 @@
+# Builder G: part A of the plan, the glide (film frames 120 to 227)
+You are a worker agent: never call the advisor, start no other agents; if stuck, write it down and stop. Commit nothing, post nothing. Paths are relative to `projects/reel16-kitne-aaye/`; `docs/`, `.claude/`, `brand/`, `scripts/` are in the repo root.
+Spec: `director/PLAN-S1-R5.md` (binding, read all of it), `NOTES-S1-R4.md` (his words), the SAFETY block of `script/script-v4.txt`. Sourabh: the quality bar is going up, cinematic. Approved pictures and r4 files are never overwritten.
+Image jobs: `video/s1/workA/img.py` (no `board` key, outputs in your own folder; the main script refuses edits). The Mac has 16 GB and another builder works beside you: one heavy render at a time, never kill a process that is not yours.
+Load `reel-art`, `continuity-check`, `cinematic`, `studio`. Your folder: `video/s1r5/workG/`.
+1. **Grey blockout first, no art.** Virtual camera, plane, words, cup box, laps, sheet, light as flat tones. `blockout.mp4` and `blockout-strip.jpg` (the 10 frames of the test in the plan, with frame numbers). Do the test honestly. If it does not read as a camera glide,
+   change the camera path yourself within the plan's idea and write what you changed. Then write `BLOCKOUT.DONE` (3 lines) and go on at once; do not wait.
+2. The four pictures: `woodR`, `woodL`, `cup`, `sheet`, with the plan's must-check points, every finger at full size. Max 4 tries each. The wood must look drawn like the rest of the film, not like a computer floor.
+3. The shot: frame 119 to 120 may show no jump (measure the difference of r4 frame 118 to 119 and yours 119 to 120; same push speed feeling). Light, words, cup with steam, sheet and hand, the slap at 213, straight cut to r4 frame 198 at 228. `video/s1r5/S1-00-r5.mp4`: frames 120 to 227, 1080x1920, 30 fps, silent, high quality.
+4. Check at full size and at 360 px: no flicker or strobing (measure mean brightness frame by frame, max 3 changes a second), no shimmering wood grain while it moves, no seam between the plates, words readable for at least 1.2 s, cup matches S1-02, nothing pops. Make one improvement round on what you find.
+5. `video/s1r5/strip-G.jpg` (about 24 frames with numbers). `video/s1r5/REPORT-G.md` LAST (max 15 lines, honest weak spots, exact times of words readable and slap). Reply only with that path.

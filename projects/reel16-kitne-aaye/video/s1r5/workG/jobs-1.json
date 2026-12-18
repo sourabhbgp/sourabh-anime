@@ -1,0 +1,35 @@
+{
+ "jobs": [
+  {
+   "id": "woodR-1",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel16-kitne-aaye/video/s1r5/workG/in/woodR-guide.png",
+    "projects/reel16-kitne-aaye/board/frames/H2-01.png"
+   ],
+   "prompt": "Image 1 is an unfinished painting of a wooden table top seen exactly from straight above, like a scan. Its upper middle part is finished wood, the plain brown area around it and below it is still empty. Finish it: paint the same wood over the whole picture, right up to all four edges. Keep the finished part exactly as it is: same place, same size, same colour, same thin dark grain lines running left to right. Continue every grain line sideways out of the finished part, and fill everything below with the same hand drawn grain: fine horizontal ink lines of uneven length and weight, warm red brown wood of average colour RGB 120, 84, 67. Image 2 shows the same table in the film, for the drawing style and the colour. The wood is one single piece: no planks, no gaps, no seams, no border, no table edge. Perfectly even flat light: no shadow, no highlight, no gradient, no vignette, no reflection. Add only very few quiet signs of long use: a few slightly darker long grain streaks, one or two tiny old dents. Nothing else lies on the table. No phone, no hands. It must look drawn by hand like image 2, not like a photo and not like a computer texture. No text.",
+   "out": "projects/reel16-kitne-aaye/video/s1r5/workG/out/woodR-1.png"
+  },
+  {
+   "id": "cup-1",
+   "aspect": "1:1",
+   "refs": [
+    "projects/reel16-kitne-aaye/video/s1r5/workG/in/cup-ref.png",
+    "projects/reel16-kitne-aaye/board/frames/S1-02.png"
+   ],
+   "prompt": "2D anime film art: clean ink lines, flat cel colours with one shade tone, the same drawing hand as the reference. No text, no letters, no numbers. Draw one cup alone in the middle of a plain flat middle grey background (RGB 150,150,150), filling about two thirds of the picture. It is exactly the cup of image 1: the same cream enamel cup with the thin steel rim, the same simple rounded body and small foot ring, but turned so that its handle points to the picture LEFT, and seen from higher up: the camera looks down at it at about 45 degrees, so the opening is a wide, clean, regular ellipse about two thirds as high as it is wide. It is full of milky Indian chai, light brown, the surface about one centimetre under the rim, with a few small bubbles at the edge. Warm lamp light from the upper right, one soft shade tone on the left side of the body. No steam, no shadow on the background, no table, no hand, no saucer. Image 2 shows the same cup in the film, for the colours and line weight.",
+   "out": "projects/reel16-kitne-aaye/video/s1r5/workG/out/cup-1.png"
+  },
+  {
+   "id": "sheet-1",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel16-kitne-aaye/video/s1r5/workG/in/sheet-guide.png",
+    "projects/reel16-kitne-aaye/video/s1r5/workG/in/hand-ref.png",
+    "projects/reel16-kitne-aaye/board/frames/S1-01.png"
+   ],
+   "prompt": "2D anime film art: clean ink lines, flat cel colours with one shade tone, the same drawing hand as the reference. No text, no letters, no numbers. Edit image 1: a blank sheet of paper lying flat, seen from above and slightly from the front, on a plain grey background. Keep the sheet's outline, its four corners, its size and its place, and the plain grey background, exactly as they are. Turn the sheet into the school test paper of image 2: cream paper, thin light blue ruled lines parallel to its upper and lower edge, one thin blue margin line near its left edge, short rows of small blue wavy pen strokes standing for handwriting, and three small blue tick marks in the left margin; one soft horizontal fold line across the middle. The upper right quarter of the sheet has only the ruled lines: no handwriting there, it stays empty. Then draw the boy's bare LEFT hand of image 2 lying flat on the left half of the sheet, palm down, just slapped down: we see the back of the hand, the four fingers spread a little and pointing to the picture RIGHT, the thumb at the bottom, pointing down right. The bare forearm comes in from the left edge of the picture, at about 58 percent of the picture height, and the wrist is at the sheet's left edge. The hand from wrist to the tip of the middle finger is about half as long as the sheet is wide and no finger goes further right than the middle of the sheet. Exactly four fingers and one thumb, natural joints, short clean nails, warm tan skin as in image 2. Young man's hand of 18. One small soft shadow right under the hand and fingers. Warm evening lamp light. No number, no red ink, no other object, no table.",
+   "out": "projects/reel16-kitne-aaye/video/s1r5/workG/out/sheet-1.png"
+  }
+ ]
+}

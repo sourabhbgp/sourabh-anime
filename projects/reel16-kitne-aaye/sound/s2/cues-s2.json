@@ -1,0 +1,19 @@
+{
+  "_": "Everything in SCENE seconds (0.00 = the cut from his fallen smile to the cup). THE ONE NUMBER for the joiner: film_start = film second where scene 2 begins (round 5: 30.60, round 6: 29.80), together with the cue file of that scene 1 round.",
+  "film_start": 30.60,
+  "s1_cues": "../s1r5/cues-r5.json",
+  "s1_voice_stem": "../s1r5/stems/voice.wav",
+  "s1_music_stem": "../s1r5/stems/music-2-with-tail.wav",
+  "length": 7.9,
+  "takes": {
+    "1": {"file": "mum-b3.mp3", "parts": {"sirf": [0.05, 1.56, 2.03], "tumhare": [2.15, 4.12, 3.60], "mannat": [4.28, 5.06, 5.60]}},
+    "2": {"file": "mum-b2.mp3", "parts": {"sirf": [0.00, 1.49, 2.01], "tumhare": [1.86, 4.08, 3.54], "mannat": [4.27, 5.06, 5.74]}}
+  },
+  "_takes": "file start, file end, scene second where the piece starts",
+  "line_level_dB": {"sirf": -0.7, "tumhare": -1.2, "mannat": -2.0},
+  "breath_in": 0.62, "mmm": 1.24, "papa_throat": 1.49, "bangles": 1.95, "laugh": 3.45, "boy_breath": 4.00, "laugh_far": 6.42, "clock": [7.00, 7.50],
+  "music_segment": {"src": 50.80, "at": 2.17, "xf": 0.06},
+  "music_trim_dB": [[2.1, 0], [2.5, 3], [3.1, 0], [5.0, 0], [5.5, 7], [6.25, 7], [6.6, 0], [7.9, 0]],
+  "_trim": "lifts the pianist's own soft bars so that the music never drops out under her words",
+  "music_level_under_voice_dB": [[0.0, -6.5], [0.3, -8], [1.0, -14.5], [1.9, -16.5], [5.9, -16.5], [6.3, -15.5], [7.3, -8], [7.9, -8], [11.9, -12]]
+}

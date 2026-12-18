@@ -1,0 +1,7 @@
+# Technical and visual QA of hook + scene 1, round 6. You made none of this; find what is wrong
+You are a worker agent: never call the advisor, start no other agents, change no picture, video or plan, commit nothing. Paths are relative to `projects/reel16-kitne-aaye/`.
+Load `reel-qa`, `continuity-check`, `sound-mix`. Film: `video/s1r6/hook-plus-s1-r6.mp4` (894 frames, 29.80 s). Order: `FIXES-S1-R6.md`; reports in `video/s1r6/`; before: `video/s1r5/hook-plus-s1-r5-m2.mp4` and `qa/TECH-S1-R5.md`. SAFETY block: `script/script-v4.txt`.
+1. Frame by frame only what changed: the glide (120 to 203), 04, 05, 05h, 07 and every join (119/120, 203/204, 470/471, 542/543, 591/592, the dissolve near 669, the new straight cut at 771). Jumps, popping lines, fingers, sleeves, bat length from picture to picture, his arm colour, Papa's arm and watch, the cup. The rest must equal r5: prove it by numbers.
+2. Flicker of the glide as in round 5. Words readable for 1.2 s. Does the moment 137 to 147 feel hurried?
+3. Sound: levels, jumps, holes, the piano under every line and in its three rises, full and phone band; words read back; mouths; small sounds on their pictures; the toe tap no knock; hook identical.
+4. `qa/TECH-S1-R6.md` (max 30 lines): scores for picture and sound, faults A must fix, B should, C leave, each with time, smallest fix and who. LAST line `VERDICT: PASS` or `VERDICT: FIX`. Reply only with the path.

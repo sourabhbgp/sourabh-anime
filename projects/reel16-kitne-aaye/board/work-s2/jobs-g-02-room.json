@@ -1,0 +1,14 @@
+{
+ "jobs": [
+  {
+   "id": "g-02-room",
+   "prompt": "Edit IMAGE 1. Keep the room exactly as it is, pixel for pixel: same camera, same lines, same colours, same light. REMOVE THE THREE PEOPLE completely (the boy, the girl, the man with his arm, legs and feet) and the green book and all their shadows, and complete what they covered: the whole empty mustard sofa with its seat cushions and back, the green leaf cushion, the rug with its flower border, the tiled floor, the brown door, the cupboard, and the whole empty wooden table with its straight edges, in exactly the same place. IMAGE 2 is the same room empty: copy how the sofa, the curtain, the window sill and the side table look from it. No cup, no people, no text, nothing new.",
+   "out": "projects/reel16-kitne-aaye/board/work-s2/g-02-room.png",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-s2/S2-02-t2.png",
+    "projects/reel16-kitne-aaye/board/frames/S2-hall-left.png"
+   ],
+   "aspect": "9:16"
+  }
+ ]
+}

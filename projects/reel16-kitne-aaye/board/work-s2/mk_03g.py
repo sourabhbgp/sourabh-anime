@@ -1,0 +1,5 @@
+from facts import *
+p=("Edit IMAGE 1. Keep THE BOY, his hand, his forearm and the green book exactly as they are, pixel for pixel: same place in the frame, same size, same face, same expression, same hair tips, same lines, same colours. CHANGE ONLY TWO THINGS. "
+"ONE: the whole background (room, almirah, bat, door, plant, sofa, picture) AND the whole wooden table are replaced by one completely flat, even, pure bright GREEN (#00FF00) like a green screen, with no shadow, no gradient and no green light on him. His shirt ends at the bottom in the same straight horizontal line as now, where the table edge was; below that line only his hand, his forearm and the book remain, on flat green. Every hair tip stays sharp, no pale or dark halo. "
+"TWO: on the hand on the book the THUMB becomes visible: a short natural thumb lies on the FAR side of the hand (the side towards his body), pointing to picture right and a little up, its tip just peeking out behind the index finger on the book, so that four fingers and one thumb can be counted. The four fingers do not move. No text.")
+job('S2-03-green',p,[W+'S2-03.png'])

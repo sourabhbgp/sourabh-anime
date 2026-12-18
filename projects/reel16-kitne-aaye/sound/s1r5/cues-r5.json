@@ -1,0 +1,14 @@
+{
+  "_": "Film times of the new 30.60 s film. Everything from 7.60 on is round 3 + 1.00 s. shift_s stays 0: this file already holds the new times.",
+  "shift_s": 0.0, "shift_at": 5.4, "scene_start": 4.0, "scene_end": 30.6, "music_tail_s": 4.0,
+  "effects": {"spoon_1": 5.90, "spoon_2": 6.30, "evening_in": [5.80, 6.70], "fingers_on_grip": 16.70, "toe_on_rug": 18.10, "papa_on_grip": 19.15},
+  "level": [[4.0, -15], [5.6, -15], [6.6, -16.5], [12.2, -16.5], [13.6, -8], [15.4, -8], [16.6, -16.5], [20.9, -17], [21.3, -18.5], [21.8, -18.5], [22.5, -6], [23.15, -6], [24.1, -16.5], [28.4, -17], [30.0, -6.5], [31.4, -6.5], [34.6, -9]],
+  "options": {
+    "1": {"file": "src/static-scottbuckley.mp3", "tilt_dB": 6, "trim": [[4, 0], [12.4, 0], [13.6, 1], [15.4, 1], [16.4, 0], [21.9, 0], [22.5, 2.3], [23.1, 2.3], [23.9, 0], [29.0, 0], [29.7, 2], [31.4, 2], [33, 0]], "reverb_dB": null, "comp": 1.5, "level_s": 2.2, "highpass": 70,
+          "segments": [{"src": 2.31, "film": 4.00, "xf": 0.01}, {"src": 2.31, "film": 4.955, "xf": 0.03}, {"src": 13.10, "film": 7.645, "xf": 0.06}, {"src": 73.87, "film": 12.985, "xf": 0.35}]},
+    "2": {"file": "src/schubert-d959-andantino-pitman.flac", "tilt_dB": 1.5, "trim": [], "reverb_dB": -15, "comp": 1.6, "level_s": 2.2, "highpass": 60,
+          "segments": [{"src": 2.53, "film": 4.00, "xf": 0.01}, {"src": 7.49, "film": 6.56, "xf": 0.06}, {"src": 30.94, "film": 27.24, "xf": 0.06}]},
+    "3": {"file": "src/romanza-espanola-gladyseva.ogg", "tilt_dB": 0, "trim": [[4, 0], [20.6, 0], [21.2, 2], [21.6, 0], [29.3, 0], [30.0, 0.6], [31.2, 0]], "reverb_dB": -6.5, "comp": 2.5, "level_s": 1.8, "highpass": 70,
+          "segments": [{"src": 29.63, "film": 4.00, "xf": 0.01}, {"src": 38.64, "film": 29.56, "xf": 0.04}]}
+  }
+}

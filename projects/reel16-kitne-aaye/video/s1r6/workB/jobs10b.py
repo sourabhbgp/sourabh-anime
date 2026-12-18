@@ -1,0 +1,3 @@
+from base import *
+I=Q+'in/'
+jobs('10',[('nohands','1:1',[I+'hm-sq.png'],"Image 1 is a finished 2D anime film frame: a boy kneels on a rug, seen from the front. Make a clean background plate from it for animation: his two bare forearms and hands are removed completely, from the mustard sleeve hems down, and what is behind them is painted: the lower part of the navy t-shirt with its hem and calm folds, the dark trousers, and at the sides the wall. Just the clothes, nothing in front of them. Everything else stays exactly as it is, same place, size, lines and colours: the sleeves, collar, shirt folds, trousers, knees, rug, wall. Clean dark ink outline, flat cel colours, exactly like image 1."+END)])

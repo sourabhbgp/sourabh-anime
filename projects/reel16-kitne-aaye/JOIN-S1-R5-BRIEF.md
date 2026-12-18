@@ -1,0 +1,11 @@
+# Sound round 5 and the join: hook + scene 1, 918 frames, 30.60 s (same audio agent)
+
+Never call the advisor, start no other agents, commit nothing, overwrite nothing of r3, r4 or your options. Spec: the Sound section and frame table of `director/PLAN-S1-R5.md`; real times of the new shots: `video/s1r5/REPORT-G.md`, `video/s1r5/REPORT-B.md` (wait for this file, then use it).
+1. **Voices, effects, room** for the new length, in `sound/s1r5/`: hook 0.00 to 4.00 sample for sample as approved; from 7.60 on everything is r3 + 1.00 s, unchanged; 4.00 to 7.60 as in the plan (buzz rings out; only room and music until 5.80; spoon with the cup; "Papa!" 6.61; slap at frame 213;
+   "Eighty-two aaye!" 7.45). New small sounds: fingers on the grip, the toe on the rug (a soft dull tap, never a knock or thud, after "over!" has ended), Papa's hand on the grip. The light and the camera make no sound. CC0 sources, listed in `sound/s1r5/CREDITS.md`.
+2. **Music, all three options** (Sourabh has not chosen yet), same plan shifted: rises 12.50 to 16.20, 21.80 to 23.10, 29.00 to the end. Do NOT slow the opening by 14 to 28 %: find one more bar or another entry of the piece, or move the entry, so that it plays at its own speed and the glide has a clean,
+   quiet start at 4.00. Papa's "haan?" must be heard in the full run: lower the music there. Repair option 2's dropped beat. In the phone band the music in the three rises should sit as close to option 2's figures as the piece allows, without harming a word.
+3. **Join:** hook 0 to 119 from r4, `S1-00-r5` 120 to 227, r4 198 to 464 at 228 to 494, `S1-04-r5` 495 to 566, `S1-05-r5` 567 to 615, r4 586 to 887 at 616 to 917. Build from the same high quality sources as r4 (see `video/s1r2/REPORT-R4.md`), one encode only, no visible quality step.
+   Keep r4's dissolves at 693 and 795. `video/s1r5/hook-plus-s1-r5-m1.mp4`, `-m2.mp4`, `-m3.mp4` (one per music), 1080x1920, 30 fps, 918 frames, H.264 + AAC.
+4. Check: frame count, every unchanged frame equals r4, no black, repeated or missing frame at the joins, mouths in sync at four lines, words heard back full and on a phone band, loudness and peak as your options, hook unchanged.
+5. `sound/music/listen-r5.html`: the three new videos, same order and names. `video/s1r5/REPORT-JOIN.md` LAST (max 15 lines). Reply only with that path.

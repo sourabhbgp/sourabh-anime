@@ -1,0 +1,14 @@
+{
+ "jobs": [
+  {
+   "id": "S2-hall-left",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/s2/hall-left-col.png",
+    "projects/reel16-kitne-aaye/board/refs/s2/hall-left-try1.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/refs/s2/S2-hall-left.png",
+   "prompt": "EDIT image 1, a background drawing of a living room. Keep everything exactly as it is: camera, framing, size and place of every object, line, colours, light, the bat on the almirah, the half-open door, the sofa, the cushion, the window. CHANGE ONLY THE RUG: the same cream and terracotta flower-border rug that is now visible only as a strip between the table and the sofa continues on the floor all round the table, as one rectangular rug in correct perspective: it also shows beyond the FAR end of the table as a band about as wide as its flower border plus a little more, with its short fringe, and to the LEFT of the table down to the left picture edge. Image 2 shows the same rug from a higher camera, use it only for the pattern. The rug lies flat under the table, the tiles show again beyond it. No people, no new object, no text."
+  }
+ ]
+}

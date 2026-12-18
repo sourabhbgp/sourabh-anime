@@ -1,0 +1,25 @@
+{
+ "jobs": [
+  {
+   "id": "b7-u0",
+   "out": "projects/reel16-kitne-aaye/video/s1r7/workB/out/u0.png",
+   "aspect": "1:1",
+   "refs": [
+    "projects/reel16-kitne-aaye/video/s1r7/workB/in/u0-guide.png",
+    "projects/reel16-kitne-aaye/video/s1r6/workB/out/g1.png",
+    "projects/reel16-kitne-aaye/video/s1r7/workB/out/u1.png"
+   ],
+   "prompt": "Image 1 is a rough paste-up of a 2D anime film frame: a boy kneels on a rug, seen from the front, his two hands hold an upright cricket bat that is being pulled straight up. Image 2 is the finished drawing just BEFORE, image 3 the finished drawing just AFTER this moment. Draw the in-between: the height of the hands is exactly half way between image 2 and image 3, as in image 1, which is FINAL for the hands and the bat; not higher. Draw the two bare arms clean, the forearms level, smooth outlines without any step, the palms pressed against the two edges, all four fingers of each hand flat on the front of the blade, touching the wood. Count the fingers: on EACH hand all four fingers (index, middle, ring and little finger) are clearly separate, one under the other, each with its own nail, plus one thumb. The little finger is fully visible below the ring finger. Everything else in image 1 stays exactly as it is, same place, size, lines and colours: sleeves, shirt with every fold, trousers, rug, wall, framing. Clean dark ink outline, flat cel colours with one shadow tone, exactly like image 1. Flat cel colours, clean dark ink outlines, the same line weight and skin colours as in the picture. Every hand has exactly four fingers and one thumb, joined to its own arm. No text."
+  },
+  {
+   "id": "b7-o2",
+   "out": "projects/reel16-kitne-aaye/video/s1r7/workB/out/o2.png",
+   "aspect": "1:1",
+   "refs": [
+    "projects/reel16-kitne-aaye/video/s1r7/workB/out/o1.png",
+    "projects/reel16-kitne-aaye/video/s1r6/workB/in/hm-sq.png"
+   ],
+   "prompt": "Image 1 is a finished 2D anime film frame: a boy kneels on a rug, seen from the front, his hands are empty, open and still high. Image 2 is the finished drawing a moment LATER: his hands have sunk. Draw the in-between: the height of the hands, the elbows and the slope of the forearms exactly HALF WAY between image 1 and image 2, the same open, loosely curved finger pose, the same wide gap between the hands. Count the fingers: on EACH hand all four fingers (index, middle, ring and little finger) are clearly separate, one under the other, each with its own nail, plus one thumb. The little finger is fully visible below the ring finger. Everything else in image 1 stays exactly as it is, same place, size, lines and colours: sleeves, shirt with every fold, trousers, rug, wall, framing. Clean dark ink outline, flat cel colours with one shadow tone, exactly like image 1. Flat cel colours, clean dark ink outlines, the same line weight and skin colours as in the picture. Every hand has exactly four fingers and one thumb, joined to its own arm. No text."
+  }
+ ]
+}

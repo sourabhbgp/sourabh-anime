@@ -1,0 +1,14 @@
+{
+ "jobs": [
+  {
+   "id": "woodL-1",
+   "aspect": "9:16",
+   "out": "projects/reel16-kitne-aaye/video/s1r5/workG/out/woodL-1.png",
+   "refs": [
+    "projects/reel16-kitne-aaye/video/s1r5/workG/in/woodL-guide.png",
+    "projects/reel16-kitne-aaye/video/s1r5/workG/in/woodR-graded.png"
+   ],
+   "prompt": "Image 2 is a finished painting of a wooden table top seen exactly from straight above, like a scan. Image 1 is the next piece of the same table top, directly to the LEFT of image 2, still unfinished: only the narrow strip at its right edge is finished wood, the rest is a plain brown area with four rough place marks. Finish image 1: paint the same wood over the whole picture right up to all four edges, the same hand drawn grain as image 2: fine horizontal ink lines of uneven length and weight running left to right, the same line spacing, the same contrast, the same average colour RGB 120, 84, 67. The grain lines of the strip at the right edge run on to the left without a break. One single piece of wood: no planks, no gaps, no seams, no border, no table edge. Perfectly even flat light: no shadow, no highlight, no gradient, no vignette. Turn the four rough marks into old, soft, quiet traces of a family table, each at exactly the place and size shown: the two dark ovals become two natural wood knots, drawn with a few thin dark rings, the grain lines bending softly around them; the straight pale slanting line becomes one long thin old scratch, slightly lighter than the wood, a little uneven; the pale circle becomes one faint pale ring left long ago by a hot wet cup, broken and uneven, very soft. Nothing else lies on the table, no other marks. It must look drawn by hand like image 2, not like a photo and not like a computer texture. No text."
+  }
+ ]
+}
