@@ -10,3 +10,12 @@
 - A fresh checker on the stills found 10 and 9 faults the artists had not seen; most were solved by leaving a still out. Sound first, then stills, check, build, check again: hook to scene 5 took one day. (reel, reel-qa)
 - Plan sizes drift in the drawing: check the head width of every master against the percent table before the in-betweens (scene 4's opening came back full length). (reel-art)
 - Image cap of 90 starts an hour is the bottleneck with three artists: masters first, faces and grades in code. (reel-art)
+
+## 2026-12-21, the ending
+- **Crying is a release; shock is not.** To leave the viewer with the weight, end at the highest tension and cut to black: no tear, no word, no fall. Three crying versions were dropped for this. (reel-script, reel-direction, cinematic)
+- **The story ends when the thing happens.** Everything after it (photo, result day, grief) was explaining. The ending went from 65 s to about 28 s and blind readers understood it as well as before. (reel-script)
+- **A line the owner has to ask about has failed,** even when four blind AI readers name it as the best one. (reel-script)
+- **AI crying without words sounds like moaning, sighing or laughing;** crying through a word is clearer; silence is safest. A cry sits an octave above the speaking voice and stops being that person. (reel-sound)
+- **If he wants a parent to do something, give him an action now, not a plan:** "Subah bol dete hain" while he walks to the door was a hole; "Main baat karta hoon" and then "So gaya. Subah." makes the delay an act of love. (reel-script)
+- AI blind readers score every version 9: use them for "is it understood", never for "is it strong enough". (reel-qa)
+- Shock on a face: never everything at once. The eyes die first under a smile that stays, then the jaw, then the colour. (reel-expression)

@@ -1,3 +1,29 @@
+# UPDATE 2026-12-21, end of the fifth session (wins over everything below). START HERE on "resume"
+**The film now ENDS at the boy's door in the morning, on Papa's shock, then black.** Script `script/script-v14.txt`; every decision of the day, in order, the last ones win: `DECISIONS-S6-S8.md`. Film about 2:05.
+## State
+| Part | State | File |
+|---|---|---|
+| Hook to scene 5 | built, 96.20 s; the head of scene 4 is 0.67 s shorter than the version he okayed (he has not played this one) | `video/join/hook-to-s5-r3.mp4`, join `join-r3.sh` |
+| Scene 6 words | his own, approved: "Yeh kisne utaara?" / "Usne khud de diya." / "Khud?" / "Main baat karta hoon. Exam hi toh hai." / "So gaya. Subah." | script v14 |
+| Scene 6 sheets | `S6-papa`, `S6-mummy-sister`, `S6-places` approved in chat and in Studio | `board/frames/` |
+| Scene 6 and morning stills (36) | DRAWN, in Studio "to review"; I saw only the small sheets, no fresh checker yet. Weak spots are listed first in the reports | `board/preview/s6a-sheet.png`, `s6b-sheet.png`; `board/FRAMES-S6-1.md`, `board/FRAMES-S6-2.md` |
+| The last scene | plan accepted by me: four pictures, 12.7 s + 1 s black. **He does not fall, only the ball falls. Sourabh was told, his yes is OPEN** (he once asked for a fall; variant F is in the plan) | `director/PLAN-DOOR.md` |
+| Sound of the ending | `shock-A` chosen by me on his word ("choose wisely"): no voice after his line, only the ball. MIXED, 28.10 s, nobody has heard it: play `film-end-listen.wav` (cut at 20.00). Doubt: the sleeping breath at 4.82 after "Khud?" may seem to be Papa's: take it out if so. Join with `join_s6.py`, not a plain join | `sound/s6/s6-r1.wav`, `REPORT-MIX.md`, `cues-s6.json` |
+| Blind tests (AI readers, text only) | ending at the door with a "Beta" cry: 8 of 8 say he took his own life (70 to 96 %), 9/10. The SHOCK version without a cry is NOT tested | `qa/cause-test-v11` to `-v15` |
+## Next session, in this order
+1. Look at the scene 6 stills (small copies), one fresh continuity check, then his yes in Studio.
+2. **`ART-DOOR-REFS-BRIEF.md`: Papa's shock faces.** The gate of the whole ending: strangers must say loss or horror, not surprise. His yes, then the stills of S6-4 and S6-5.
+3. His ear on the mixed ending; build scene 6 and the door (one heavy render at a time); join; technical and blind QA; then the full video.
+4. **Then the talk he wants with the whole film in front of him: "I think the hook is going irrelevant now."** For that talk: the hook (the result nobody opens, the sister in his sweater, the ball in Papa's still fist) is the only thing that says he is dead, and blind readers found it by themselves at the end ("that is why nobody picks up the result"); but it no longer comes back, and its line "Papa... bhaiya ka result aa gaya" is never answered. Decide with the film playing, not on paper. "100 din pehle" depends on it too.
+5. Open, small: Mummy's "Result aaya, beta?" (scene 4): about half of all readers ask which result. A ready option in the mix: "Paper ka result aaya, beta?" `sound/s4/s4-r5-option.wav`. He did not answer; the locked line stays.
+All agents are closed. Servers that may still run: Studio (:4747), listening pages (:8770, :8771).
+## Never again on the table unless he raises it
+Photo and garland, crying family, "Bhaiya... ek over?", the "40" card, helpline card in the film (say once at posting: helpline 14416 in the CAPTION). **Hanging leg or its shadow: refused twice, also as a small part** (teen viewers, copying; Instagram bans it even as a drawing).
+## His principle of the ending
+"Crying is just a release of the emotion. I want a complete shock." No release: the tension is highest on the last frame.
+## Rules learned today
+- When he asks what a line means, the line has failed. - Do not ask him to judge the sound of a scene that lives from the picture: show both together. - The herdr waiter must wait for the report FILE; an artist looks "done" while images run (`waitart` idea: 12 min idle before waking). - A permission question inside an agent: never answer it for the user; let it time out and tell the agent another way.
+
 # UPDATE 2026-12-21, end of the fourth session (wins over everything below). START HERE on "resume"
 **Hook to scene 5 is done and he said "everything looks okay until now": `video/join/hook-to-s5-r2.mp4`, 96.87 s** (= `s2r3d` + `video/s3r2/S3-r2.mp4` + `video/s4r3/S4-r3.mp4` + `video/s5r2/S5-r2.mp4`, joined by `video/join/join.sh`). Sound locked: `s3-r2`, `s4-r3`, `s5-r3`. All 250 pictures approved in Studio. Script `script/script-v10.txt`.
 ## Next session, in his words: "we will decide what we can cut off and what to keep", then the ending

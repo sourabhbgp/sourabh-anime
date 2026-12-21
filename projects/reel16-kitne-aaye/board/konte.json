@@ -9,6 +9,36 @@
    "secs": 0,
    "panels": [
     {
+     "img": "frames/S6-papa.png",
+     "name": "Scene 6: Papa on the last night and the next morning",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S6"
+     ],
+     "note": "Four faces: amused, the smile gone, \"Khud?\", warm again. At the bed, at the door, and in the morning with the ball."
+    },
+    {
+     "img": "frames/S6-mummy-sister.png",
+     "name": "Scene 6: Mummy with her shawl; the little one asleep with the bat",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S6"
+     ],
+     "note": "Mummy fond, then her smile stops. The little one sleeps well, his bat in her arms."
+    },
+    {
+     "img": "frames/S6-places.png",
+     "name": "Scene 6: Her bed, his door at night, his door in the morning",
+     "kind": "place",
+     "aspect": "9:16",
+     "scenes": [
+      "S6"
+     ],
+     "note": "The door is shut in both. No people."
+    },
+    {
      "img": "frames/S3-lead-states.png",
      "name": "Scene 3: The son, a little worse in scenes 3, 4 and 5",
      "kind": "character",
@@ -1604,6 +1634,204 @@
      "img": "frames/S5-3-11.png",
      "name": "One blink",
      "note": "16.10. 16.10 to 16.30, then picture 10 again to 16.90. Cut on his face. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    }
+   ]
+  },
+  {
+   "id": "S6-1",
+   "secs": 9.2,
+   "panels": [
+    {
+     "img": "frames/S6-1-01.png",
+     "name": "The bed, nobody",
+     "note": "0.00. Room and bed only, one tenth larger than the film window. For layers. Spec: director/PLAN-S6-S8-R2.md."
+    },
+    {
+     "img": "frames/S6-1-02.png",
+     "name": "Papa sees the bat",
+     "note": "0.00. He smiles down at her fists on the bat. Ball in his RIGHT hand. Also between his words. Spec: director/PLAN-S6-S8-R2.md."
+    },
+    {
+     "img": "frames/S6-1-09a.png",
+     "name": "\"Yeh kisne utaara?\" small mouth",
+     "note": "0.50. Smiling set, small mouth. 0.50 to 1.96. Spec: director/PLAN-S6-S8-R2.md."
+    },
+    {
+     "img": "frames/S6-1-09b.png",
+     "name": "\"Yeh kisne utaara?\" wide mouth",
+     "note": "0.60. Smiling set, wide mouth, for the \"aa\". Spec: director/PLAN-S6-S8-R2.md."
+    },
+    {
+     "img": "frames/S6-1-11a.png",
+     "name": "\"Usne khud de diya.\" small mouth",
+     "note": "2.20. Mummy, eyes on the child. 2.20 to 3.70. Spec: director/PLAN-S6-S8-R2.md."
+    },
+    {
+     "img": "frames/S6-1-11b.png",
+     "name": "\"Usne khud de diya.\" wide mouth",
+     "note": "2.30. Mummy, wide mouth of the same line. Spec: director/PLAN-S6-S8-R2.md."
+    },
+    {
+     "img": "frames/S6-1-03.png",
+     "name": "The crinkle goes",
+     "note": "2.95. Only the eyes. Corners of the mouth still up. Mouth goes 3.25 to 3.60. Spec: director/PLAN-S6-S8-R2.md."
+    },
+    {
+     "img": "frames/S6-1-04.png",
+     "name": "The smile is gone",
+     "note": "3.60. Level mouth, eyes on the bat. No frown. Spec: director/PLAN-S6-S8-R2.md."
+    },
+    {
+     "img": "frames/S6-1-05.png",
+     "name": "He looks to Mummy",
+     "note": "3.80. Eyes only. Also after \"Khud?\", to 4.90. Spec: director/PLAN-S6-S8-R2.md."
+    },
+    {
+     "img": "frames/S6-1-06.png",
+     "name": "\"Khud?\"",
+     "note": "3.95. Inner brows up, one small mouth. 3.95 to 4.40. Spec: director/PLAN-S6-S8-R2.md."
+    },
+    {
+     "img": "frames/S6-1-12.png",
+     "name": "Mummy looks at him",
+     "note": "3.95. Her smile small and stopped, there to the cut. Spec: director/PLAN-S6-S8-R2.md."
+    },
+    {
+     "img": "frames/S6-1-07.png",
+     "name": "One blink",
+     "note": "4.90. 4.90 to 5.05, brings his eyes back to the bat. Spec: director/PLAN-S6-S8-R2.md."
+    },
+    {
+     "img": "frames/S6-1-08.png",
+     "name": "The brows let go",
+     "note": "6.20. Eyes on the bat, level mouth. No second smile. Also between his words, to the cut. Spec: director/PLAN-S6-S8-R2.md."
+    },
+    {
+     "img": "frames/S6-1-10a.png",
+     "name": "\"Main baat karta hoon. Exam hi toh hai.\" small mouth",
+     "note": "6.20. Level set, small mouth. 6.20 to 8.65. Spec: director/PLAN-S6-S8-R2.md."
+    },
+    {
+     "img": "frames/S6-1-10b.png",
+     "name": "The same, wide mouth",
+     "note": "6.40. Level set, for the \"aa\" sounds. Spec: director/PLAN-S6-S8-R2.md."
+    },
+    {
+     "img": "frames/S6-1-13.png",
+     "name": "The little one breathes in",
+     "note": "0, 3, 6. Only her side and the quilt. Top of a breath, one every 3 s. Spec: director/PLAN-S6-S8-R2.md."
+    }
+   ]
+  },
+  {
+   "id": "S6-2",
+   "secs": 5.2,
+   "panels": [
+    {
+     "img": "frames/S6-2-01.png",
+     "name": "The shut door, night",
+     "note": "0.00. No people. Behind everything; never seen alone. Spec: director/PLAN-S6-S8-R2.md, DECISIONS-S6-S8.md points 2 and 3."
+    },
+    {
+     "img": "frames/S6-2-02.png",
+     "name": "He listens",
+     "note": "0.00. Knuckles stopped before the wood, mouth level. Held still to 1.60: turn in bed 0.20, easy breath out 0.75 to 1.30. Spec: director/PLAN-S6-S8-R2.md, DECISIONS-S6-S8.md points 2 and 3."
+    },
+    {
+     "img": "frames/S6-2-03.png",
+     "name": "He smiles",
+     "note": "1.60. He has heard him sleep. Only his face; the hand is still up. Spec: director/PLAN-S6-S8-R2.md, DECISIONS-S6-S8.md points 2 and 3."
+    },
+    {
+     "img": "frames/S6-2-04.png",
+     "name": "The hand comes down",
+     "note": "1.85. A third of the way. Never touches the door. Spec: director/PLAN-S6-S8-R2.md, DECISIONS-S6-S8.md points 2 and 3."
+    },
+    {
+     "img": "frames/S6-2-05.png",
+     "name": "The hand, lower",
+     "note": "2.10. Two thirds, fingers loosening. Spec: director/PLAN-S6-S8-R2.md, DECISIONS-S6-S8.md points 2 and 3."
+    },
+    {
+     "img": "frames/S6-2-06.png",
+     "name": "Hand loose at his chest",
+     "note": "2.40. Held to the cut at 5.20. Also between the words, mouth shut. Spec: director/PLAN-S6-S8-R2.md, DECISIONS-S6-S8.md points 2 and 3."
+    },
+    {
+     "img": "frames/S6-2-07.png",
+     "name": "\"So gaya. Subah.\"",
+     "note": "2.45. Open sounds: 2.45 to 3.20 and 3.76 to 4.50. Spec: director/PLAN-S6-S8-R2.md, DECISIONS-S6-S8.md points 2 and 3."
+    },
+    {
+     "img": "frames/S6-2-07h.png",
+     "name": "The same, half open",
+     "note": "2.45. Half mouth of the same words. Spec: director/PLAN-S6-S8-R2.md, DECISIONS-S6-S8.md points 2 and 3."
+    },
+    {
+     "img": "frames/S6-2-07o.png",
+     "name": "The same, round",
+     "note": "2.45. The o of \"so\", the u of \"subah\". Spec: director/PLAN-S6-S8-R2.md, DECISIONS-S6-S8.md points 2 and 3."
+    },
+    {
+     "img": "frames/S6-2-08.png",
+     "name": "One blink",
+     "note": "3.35. 3.35 to 3.50, between the two words. Only his eyelids. Spec: director/PLAN-S6-S8-R2.md, DECISIONS-S6-S8.md points 2 and 3."
+    }
+   ]
+  },
+  {
+   "id": "S6-3",
+   "secs": 4.4,
+   "panels": [
+    {
+     "img": "frames/S6-3-01.png",
+     "name": "The shut door, morning",
+     "note": "0.00. No people. Behind everything; never seen alone. Spec: director/PLAN-S6-S8-R2.md, DECISIONS-S6-S8.md points 2 and 3."
+    },
+    {
+     "img": "frames/S6-3-02.png",
+     "name": "Morning, happy",
+     "note": "0.00. Ball on his open RIGHT palm, LEFT hand loose at his chest. Held from 0.80. Spec: director/PLAN-S6-S8-R2.md, DECISIONS-S6-S8.md points 2 and 3."
+    },
+    {
+     "img": "frames/S6-3-03.png",
+     "name": "The toss",
+     "note": "0.30. RIGHT hand up at 0.45, empty; the ball flies 0.45 to 0.80, about 15 cm. Spec: director/PLAN-S6-S8-R2.md, DECISIONS-S6-S8.md points 2 and 3."
+    },
+    {
+     "img": "frames/S6-3-03b.png",
+     "name": "The hand waits",
+     "note": "0.62. RIGHT hand back in its place, the ball coming down. In the palm at 0.80, no sound. Spec: director/PLAN-S6-S8-R2.md, DECISIONS-S6-S8.md points 2 and 3."
+    },
+    {
+     "img": "frames/S6-3-07.png",
+     "name": "\"Beta... subah ho gayi.\"",
+     "note": "1.15. Open sounds, 1.15 to 3.05. Spec: director/PLAN-S6-S8-R2.md, DECISIONS-S6-S8.md points 2 and 3."
+    },
+    {
+     "img": "frames/S6-3-07h.png",
+     "name": "The same, half open",
+     "note": "1.15. Half mouth of the same words. Spec: director/PLAN-S6-S8-R2.md, DECISIONS-S6-S8.md points 2 and 3."
+    },
+    {
+     "img": "frames/S6-3-07o.png",
+     "name": "The same, round",
+     "note": "1.15. The u of \"subah\", the o of \"ho\". Spec: director/PLAN-S6-S8-R2.md, DECISIONS-S6-S8.md points 2 and 3."
+    },
+    {
+     "img": "frames/S6-3-04.png",
+     "name": "The LEFT hand rises",
+     "note": "3.28. Half way, fingers opening. Spec: director/PLAN-S6-S8-R2.md, DECISIONS-S6-S8.md points 2 and 3."
+    },
+    {
+     "img": "frames/S6-3-05.png",
+     "name": "Just before the wood",
+     "note": "3.40. Open hand, not yet touching. Spec: director/PLAN-S6-S8-R2.md, DECISIONS-S6-S8.md points 2 and 3."
+    },
+    {
+     "img": "frames/S6-3-06.png",
+     "name": "The palm on the door",
+     "note": "3.50. Lies flat, no sound. Still to the cut at 4.40. Spec: director/PLAN-S6-S8-R2.md, DECISIONS-S6-S8.md points 2 and 3."
     }
    ]
   }

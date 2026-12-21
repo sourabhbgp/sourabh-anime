@@ -1,0 +1,10 @@
+# The ending, joined to the film (2026-12-21). Measured only: nobody has heard it by ear. 0.00 = the cut out of scene 5
+- **`s6-r1.wav`: 28.10 s** (bed 9.20, door at night 5.20, door in the morning 12.70, black 1.00), -15.8 LUFS, peak -1.9. Also `s6-r1-nomusic.wav`, `cues-s6.json`, `stems-r1/`. **Listen first: `film-end-listen.wav`, 48.10 s, the cut is at 20.00.**
+- **Words:** "Yeh kisne utaara?" 0.50 to 1.92; "Usne khud de diya." 2.23 to 3.69; "Khud?" 3.96 to 4.38; "Main baat karta hoon." 6.25 to 7.14, "Exam hi toh hai." 7.62 to 8.67; "So gaya." 11.65 to 12.39, "Subah." 13.27 to 13.74; "Beta... subah ho gayi." 15.59 to 17.52. All understood, also through a phone filter.
+- **Sounds:** her breath 1.81, 4.82, 7.29 (over by 8.15); he turns over 9.40 to 10.02, breathes out 9.99 to 11.29; vessel 17.55; tick 17.91; **all sound stops 18.85**; ball 22.10, 22.73, 23.19, 23.52, 23.76; roll 23.71 to 24.23; then nothing, black 27.10. Air under the silence -61 dB.
+- **Piano:** runs on from scene 5 with no break, 23 dB under the voice; 6 dB lower for the listening (9.20 to 10.80); back by 14.20; cut dead at 18.85.
+- **Moved from the plan:** the vessel, 2.90 to 3.15 (it fell on "gayi"); the boy's breath runs to 11.29, plan 10.50, so it lies under his smile. "Digital silence" is room air, as your brief says.
+- **Weak:** the breath sounds. The tagger hears "snort" and some "gasp" in both; hers falls in the pause after "Khud?" and must not seem to be Papa's: if it does, take out the one at 4.82. Both come from one recorded sleeper at two pitches. The test "he is asleep" with someone new is still to do.
+- **Roll:** about 11 dB under the first bounce, 24 over the silence; a real rubber ball, since no usable tennis ball roll was found. Try it on a real phone.
+- **For the film join:** `s5-r3.wav` fades to zero in its last 2 ms; `join_s6.py` repairs that from the stems. A plain join leaves a tiny gap there. Locked files not written to.
+- Credits: 0 spent. Sources in `CREDITS.md`. Earlier tries are in `old-mix/`, nothing deleted.

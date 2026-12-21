@@ -1,0 +1,14 @@
+{
+ "jobs": [
+  {
+   "id": "door-night-t1",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/s6/door-day-F.png",
+    "projects/reel16-kitne-aaye/board/refs/s6/src-passage-night.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/refs/s6/door-night-t1.png",
+   "prompt": "Edit image 1. It is the same place, the same camera, the same drawing, at NIGHT. Keep every line, the door, its four panels, the frame, the cupboard, the wall, the skirting, the tiles, all shapes and edges EXACTLY where they are, to the pixel; same size, same crop. CHANGE ONLY THE LIGHT AND COLOUR: late night in the passage, the warm dim colours of image 2 (image 2 only for the colour of the night light on this wall, cupboard and tiles). One weak warm light comes from behind us only: the near wall, door and floor at the right are dimly warm, everything falls off softly into brownish darkness to the far left; the cupboard is dim dark olive. The white patch of window light on the door is GONE, the door is evenly dim. The gap under the shut door is BLACK, no light comes from it. The door stays completely plain wood: no handle, no knob, no latch, no bolt, no lock, no keyhole, no hinges, no metal. The top of the cupboard stays bare. No lamp, no person, nothing hangs, no text. Drawing style exactly as in the reference images: 2D TV anime, clean dark ink outlines, flat cel colour with one shade tone, simple detail, not painterly, not a photo, no 3D. No text, no letters, no watermark."
+  }
+ ]
+}

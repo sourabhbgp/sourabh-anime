@@ -1,0 +1,11 @@
+# Scene 6 and 7 refs, 2026-12-21, agent r16-arta. Drawer's own check at full size, no fresh checker. All 4 are in their slots, to review; each loads in Studio, headless
+- **27 images.** Tries: photo 1; heads h1 1, h2 2, h3 4, h4 2 (try 1 used, try 2 lost the moustache); bodies a 2, b 3, c 2, d 1; Mummy 1 and 1; the little one 2; bed 2; door morning 2, night 1. Singles in `refs/s6/`, `refs/s7/`.
+- **DECISIONS-S6-S8, points 1 to 3:** h3 looks to Mummy; b and c: face in clean profile to picture right, LEFT forearm clear of his chin; d as in the cast. The TORSO is three-quarter from behind (cast), not profile: if you want that too, `papa-b-t1.png` has it, but his lips are apart and the buttons show.
+- **Weak, h3:** his eyes go to picture right but hardly UP; the try that looked clearly up (`papa-h3-t3.png`) read as rolling his eyes. All 4 tries are used.
+- **Weak, hands:** in c the little finger is only a smudge under the others (redraw it in the frame). In d a sliver of teeth shows; his LEFT hand is up while the ball is in the air, but in the plan the toss comes first and the hand after.
+- **Weak, Mummy m2:** a little more worried than "smile small and stopped". Her head is lifted too, so m1 to m2 is not an eyes-only change.
+- **Weak, bed:** the empty hollow for the ball reads as a hole until the ball lies in it; its centre is at 23 % across, not 26. The quilt is greyer than on the sleeping sheet (night light).
+- **The little one:** her pocket is not in view; a trace of the bat's blade only, its shoulder squarer than on `S5-grip`, as the cut-out.
+- **Door:** night is an edit of the morning, lines match with no shift found (2 px steps). The spec's percentages need the camera turned 40 degrees, not 50 (`refs/s6/guides.py`). The clean strip in the dust is not drawn. The morning wall is whiter than the walls of `S8-hall-day` and `S8-passage-day`.
+- **Code:** skin of b, c, d set to `S3-papa-night`; a scratch painted out on the almirah's side; sheets joined by `refs/s6/sheets.py`.
+- **Not checked:** Papa against the door (size, hand on the wood, whether he covers the handle's place); the three people together at the bed; "that is him" by anyone but me.

@@ -1,0 +1,23 @@
+{
+ "jobs": [
+  {
+   "id": "smile-A1",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/s7/src-face.png"
+   ],
+   "prompt": "Edit image 1, a close crop of a plain framed home photo of a teenage boy, drawn in flat 2D anime style, dead front, eyes into the lens. Keep the crop, head, face width, ears, nose, neck, collar, navy shirt, every hair strand, skin colour, flat pale grey-blue background, line and flat cel style EXACTLY in the same place to the pixel; the head does not turn or tilt. The eye at PICTURE LEFT stays golden yellow, the eye at PICTURE RIGHT stays dark brown, both looking straight into the lens, both OPEN with the irises clearly seen. BOTH eyebrows relaxed, softly curved, at the SAME height, a mirror pair, neither one raised. THE ONLY CHANGE is the expression: a SMALL WARM CLOSED-MOUTH smile that reaches the eyes: lips together, both mouth corners gently up by the same amount, a tiny soft crease beside each corner, cheeks lifted a little, the lower eyelids pushed up a little so the eyes smile too. It is a real, ordinary, slightly shy family snapshot, an everyday boy, not a poster, not a hero, not a model. The smile is SYMMETRICAL, both corners the same height, never a smirk. No blush, no sparkle, no glow, no halo, no soft focus, no tears, no text. Clean dark ink outlines, flat cel colour with one shade tone.",
+   "aspect": "1:1",
+   "out": "projects/reel16-kitne-aaye/board/refs/s7/smile-A1.png"
+  },
+  {
+   "id": "smile-B1",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/s7/src-face.png",
+    "projects/reel16-kitne-aaye/board/refs/s7/src-s1-happy.png"
+   ],
+   "prompt": "Edit image 1, a close crop of a plain framed home photo of a teenage boy, drawn in flat 2D anime style, dead front, eyes into the lens. Keep the crop, head, face width, ears, nose, neck, collar, navy shirt, every hair strand, skin colour, flat pale grey-blue background, line and flat cel style EXACTLY in the same place to the pixel; the head does not turn or tilt. The eye at PICTURE LEFT stays golden yellow, the eye at PICTURE RIGHT stays dark brown, both looking straight into the lens, both OPEN with the irises clearly seen. BOTH eyebrows relaxed, softly curved, at the SAME height, a mirror pair, neither one raised. THE ONLY CHANGE is the expression: the OPEN HAPPY smile the same boy has in image 2 (image 2 only for his smile, never for the head angle, crop or light), here seen from the front: mouth open in a broad glad smile, the upper row of teeth as one clean white band, a little of the tongue, both corners up high by the same amount, cheeks lifted, lower eyelids pushed up a little, eyes open and bright with gladness. The mouth is a little smaller and calmer than in image 2, as when somebody at home says smile and he really does; the chin stays where it is or goes down only a little. It is a real, ordinary, slightly shy family snapshot, an everyday boy, not a poster, not a hero, not a model. The smile is SYMMETRICAL, both corners the same height, never a smirk. No blush, no sparkle, no glow, no halo, no soft focus, no tears, no text. Clean dark ink outlines, flat cel colour with one shade tone.",
+   "aspect": "1:1",
+   "out": "projects/reel16-kitne-aaye/board/refs/s7/smile-B1.png"
+  }
+ ]
+}

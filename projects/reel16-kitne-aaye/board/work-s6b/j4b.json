@@ -1,0 +1,24 @@
+{
+ "jobs": [
+  {
+   "id": "s6b-n-third-1",
+   "aspect": "1:1",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-s6b/c-narm.png",
+    "projects/reel16-kitne-aaye/board/work-s6b/n-low-2.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-s6b/n-third-1.png",
+   "prompt": "Edit image 1 in place. It is a crop of an anime film frame. Keep the crop, the door, wall, cupboard, frame, light patch, the man's body, colours, outlines and flat cel style EXACTLY where they are, to the pixel. THE ONLY CHANGE: his raised hand (his LEFT hand) has started to come DOWN and away from the door, one third of the way to the place it has in image 2: the hand's centre at 64 % across and 24 % down of this crop, forearm lower and flatter than now, the elbow a little further back, sleeve following from the same shoulder; the fist is opening, fingers loose and curved, thumb near us. It does not touch the door; its soft dim shadow lies on the wood beside it. Image 2 is only for the direction of the movement. The wood, frame and wall where that hand and arm were before are clean again with all their lines. The lower hand and the ball do not change at all. Clean dark outlines and flat cel colour as in image 1. Every hand has one thumb and four fingers. No handle, latch, hinge or metal on the door, no new objects, no text."
+  },
+  {
+   "id": "s6b-n-twothird-1",
+   "aspect": "1:1",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-s6b/n-low-2.png",
+    "projects/reel16-kitne-aaye/board/work-s6b/c-narm.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-s6b/n-twothird-1.png",
+   "prompt": "Edit image 1 in place. It is a crop of an anime film frame. Keep the crop, the door, wall, cupboard, frame, light patch, the man's body, colours, outlines and flat cel style EXACTLY where they are, to the pixel. THE ONLY CHANGE: his upper hand (his LEFT hand) is a little higher and further forward, two thirds of the way down from the place it has in image 2: the hand's centre at 48 % across and 36 % down of this crop, elbow bent, a longer piece of forearm and sleeve seen than now, the fingers loosening, softly curved, drooping forward, thumb below them near us. It touches nothing; its soft dim shadow lies on the wood. Image 2 is only for where the hand comes from. The wood, frame and wall where that hand and arm were before are clean again with all their lines. The lower hand and the ball do not change at all. Clean dark outlines and flat cel colour as in image 1. Every hand has one thumb and four fingers. No handle, latch, hinge or metal on the door, no new objects, no text."
+  }
+ ]
+}

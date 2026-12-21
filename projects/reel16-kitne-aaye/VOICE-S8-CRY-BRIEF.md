@@ -1,0 +1,8 @@
+# Brief: real crying for scene 8. 2026-12-21
+Sourabh heard your page: "they are just breathing loud", far too little emotion; their son died, the worst thing that can happen. My earlier "no sobbing" was wrong. ElevenLabs, voices only, same cast voices, your same method. Credits: stay under 1500 for all of this.
+1. PAPA crying, no words, 5 to 8 s, 5 different takes: a man who has held it for ten days and cannot any more: a low broken sob, then real crying, voice in it, deep, ugly and true. Not a sigh, not breathing, not a gasp or choking sound (safety), not a scream. Try v3 tags such as [crying], [sobbing], [sobs], [voice breaking], with a sound to carry the voice ("hhh... ahh...").
+2. PAPA the same, with one word breaking inside it: "Beta...", 3 takes.
+3. MUMMY crying, no words, 4 to 6 s, 4 takes: pressed into her saree at first, then it gets out.
+4. CHHOTI: "Bhaiya... ek over?", 4 takes: small, plain, to an empty room; she does not cry; she knows nobody will answer. Compare with her "Bhaiya, ek over?" of scene 1 so the echo is heard.
+5. ONE rough listening piece, about 25 s, `sound/s6/grief-rough.wav`: "Papa... thoda sa kha lo.", silence, Papa breaks (best take), Mummy joins under him, then quiet room, "Bhaiya... ek over?", 3 s of nothing. Under it the film's own Schubert (`sound/music/`, `sound/s5`), coming back as he breaks and swelling, then thinning to single notes at the door.
+Reject every take that is only breath. Put this on top of `sound/s6/listen.html` under "New: scene 8, real grief" (rough piece first, then the takes, picks marked). Write `sound/s6/REPORT-CRY.md` LAST, max 12 lines, honest about which takes sound false.

@@ -1,0 +1,5 @@
+import json
+src=open('board/refs/s6/jobs/mk1.py').read(); exec(src[:src.index("j('photo-t1'")])
+T=lambda n:s6+n
+j('papa-c-t2','2:3',[T('papa-c-t1.png'),T('papa-b-t3.png')],"Edit image 1, a man seen from behind his right shoulder, head in profile to picture right. Keep everything EXACTLY where it is, to the pixel: size, head, hair, ear, glasses, moustache, closed smiling mouth, smile crease, body, kurta, both arms, the near hand with the ball, colours, line, crop, plain grey background. CHANGE ONLY TWO THINGS. 1: his EYE behind the glasses is OPEN, a dark iris seen looking ahead and a little down, soft upper lid, as the eye in image 2. 2: the open FAR hand at chest height, same place, same size, same direction: draw it clearly with ONE thumb toward us and FOUR separate fingers, fanned a little apart so that all four fingertips can be counted one behind the other, relaxed, slightly curved, palm down. His skin colour as in image 2."+HAND+SAFE+ST)
+json.dump({'jobs':J},open('board/refs/s6/jobs/j7.json','w'),indent=1)

@@ -1,0 +1,11 @@
+# Reel 16, scene 8: real grief (2026-12-21). Nobody has heard it by ear
+- **Hear first:** `grief-rough.wav` (24.7 s, -14.7 LUFS), on top of `listen.html`. Sister 0.3 to 3.5; silence; Papa 5.2 to 13.1; Mummy under him 10.1 to 16.3, the last 3 s alone; sister at the empty room 18.8 to 20.9; then 3 s of room. Schubert (file 480.4 on, no cut) enters on his first sob, swells at 7, single notes at the door, out by 21.6. Rebuild: `build_grief.py`.
+- **How I judged:** voice in it or only breath (measured), pictures of the sound, a sound tagger. The tagger never clearly says "crying" (Mummy 6 comes nearest), so only an ear can say if it is true.
+- **Papa, no words:** `papa-cry-12` (picked: voiced sobs in long falling runs, no laugh in it), then 11, 8, 10, 7. He cries at about 260 Hz, his speech is about 140: **not as deep as you asked.** 11 is deepest and ugliest, but its jumps to a high crack may sound false.
+- **Papa with "Beta":** `papa-beta-6` (picked, "Beta" low and cracked), 4, 7. The word was heard right in nearly every check. 7 has loud breaths between the sobs, near to gasping: careful (safety).
+- **Mummy:** `mum-cry-5` in the piece, then 6, 8, 7. **6 is the best alone, but the tagger hears laughing when it plays together with Papa's crying,** so it is not under him. 5 and 8 are plainer and may feel thin.
+- **Biggest risk in every sob take: "ha ha" runs can sound like laughing.** Papa 8 and 10 have some of it, 13 a lot (rejected). Listen for exactly this, on a phone too.
+- **Sister:** `sis-empty-1`: same rise as "Bhaiya, ek over!" in scene 1, lower and slower, 0.8 s wait. Heard right in the piece; alone "Bhaiya" was read as "bhaya".
+- **Rejected:** `papa-cry-1` (nearly all breath), 2, 4, 6, 9 (even, separate puffs, false), 3 (too short), 5 (mostly breath), 13; `papa-beta-1`, 2, 3, 5; `mum-cry-1` to 4; `sis-empty-2`, 4. Files kept in `takes/`.
+- **Rough only:** no buzz, cloth or picture timing. `grief-rough-quiet-notes.wav` is the same with softer last notes.
+- **Credits:** 1,102 (34 requests, limit 1,500); about 4,990 left until 28 Dec. Older files and mixes unchanged.
