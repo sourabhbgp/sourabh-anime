@@ -45,3 +45,4 @@
 - 2026-12-21: R3b stills fix round 1 done (board/FIXES-S2R3B-R1-REPORT.md: all 6 A + 2 B by the drawer's check; no fresh re-check). Shown to Sourabh in Studio with the sheet.
 - 2026-12-21: Sourabh approved all scene 2 R3b stills ('everything looks okay, go ahead'); recorded in Studio. Next: build per PLAN-S2-R3b with sound/s2r3b/s2-r3b.wav, joined after r7b.
 - 2026-12-21: Sourabh approved the scene 8 Papa breakdown text ('looks okay'). Next session: parallel scenes (2 to 3 at once). Handoff written.
+- 2026-12-21: scene 2 R3b video built (video/s2r3b/hook-s1-s2-r3b.mp4), opened for Sourabh; tech QA + 3 blind judges running at session end. He raised: viewers can't tell it was suicide (vs accident/disease): discuss first next session. Session closed at his ask (context full).
