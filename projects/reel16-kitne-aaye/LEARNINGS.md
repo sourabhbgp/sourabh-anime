@@ -1,0 +1,12 @@
+# Reel 16 learnings (for the skills when the reel is posted and Sourabh says so)
+## 2026-12-21, scenes 3 to 5
+- **Nobody says what he feels.** "Ab khelne ka mann nahi karta" cut: "generic AI videos" tell everything in words. Show it by what he does or fails to do; a line that hides a feeling is fine. (reel-script)
+- **Few things, each held.** More feeling = take actions out. My first answer added an action and he rejected it. Scene 5 went from six pictures to four in the same 17 s. (reel-script, reel-direction)
+- **Nobody is seen coming, sitting down or leaving:** cut from the ask to his head on her arm, from the fallen smile to the empty seat; Papa only heard. It also removed the weakest drawings and needed no sound change. (reel-direction)
+- **But the key object must be seen arriving:** both blind viewers lost the bat between "she plays alone" and "he kneels with it". (reel-direction)
+- **An emotion turn needs a way out that is heard and seen:** snap > caught breath > empty door > time passes > shame in the next line. A "warm" take right after a snap = "angry one second, fine the next". (reel-script, reel-sound)
+- **Check the name once per reel before he hears the sound:** v8 had none. (reel-script)
+- **"Test" in Mummy's voice sounds like "taste":** reword instead of re-taking. (reel-sound)
+- A fresh checker on the stills found 10 and 9 faults the artists had not seen; most were solved by leaving a still out. Sound first, then stills, check, build, check again: hook to scene 5 took one day. (reel, reel-qa)
+- Plan sizes drift in the drawing: check the head width of every master against the percent table before the in-betweens (scene 4's opening came back full length). (reel-art)
+- Image cap of 90 starts an hour is the bottleneck with three artists: masters first, faces and grades in code. (reel-art)

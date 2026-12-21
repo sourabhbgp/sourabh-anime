@@ -1,0 +1,129 @@
+{
+ "_": "Scene 5, MEASURED from the stems of s5-r2.wav. SCENE seconds, 0.00 = the cut in; frame = round(s * 30). Word groups: audible start and end (28 dB under the line's loudest). Sounds: start, end, loudest moment.",
+ "length_s": 16.8,
+ "word_groups": {
+  "SISTER Bhaiya,": [
+   0.1,
+   0.61
+  ],
+  "SISTER ek over?": [
+   0.81,
+   1.48
+  ],
+  "BETA Dikhta nahi?": [
+   1.5,
+   2.13
+  ],
+  "BETA Padh raha hoon!": [
+   2.17,
+   3.18
+  ],
+  "BETA (caught breath in)": [
+   3.27,
+   3.65
+  ],
+  "BETA (slow breath out)": [
+   4.97,
+   5.96
+  ],
+  "SISTER Aapne bola tha,": [
+   8.95,
+   10.22
+  ],
+  "SISTER kisi ko nahi.": [
+   10.52,
+   11.39
+  ],
+  "BETA Tum 'kisi' thodi ho.": [
+   11.88,
+   13.32
+  ],
+  "BETA Ab khelne ka mann nahi karta.": [
+   13.7,
+   15.46
+  ]
+ },
+ "sounds": {
+  "bat-slide": [
+   {
+    "start": 8.31,
+    "end": 8.81,
+    "loudest": 8.67
+   }
+  ],
+  "chair": [
+   {
+    "start": 7.51,
+    "end": 8.01,
+    "loudest": 7.76
+   }
+  ],
+  "grip": [
+   {
+    "start": 14.3,
+    "end": 14.54,
+    "loudest": 14.49
+   }
+  ],
+  "palms": [
+   {
+    "start": 13.3,
+    "end": 13.51,
+    "loudest": 13.32
+   }
+  ],
+  "sleeves": [
+   {
+    "start": 6.84,
+    "end": 7.06,
+    "loudest": 6.85
+   }
+  ],
+  "tick": [
+   {
+    "start": 8.8,
+    "end": 9.0,
+    "loudest": 8.81
+   }
+  ],
+  "toe": [
+   {
+    "start": 10.27,
+    "end": 10.44,
+    "loudest": 10.28
+   }
+  ],
+  "vessels": [
+   {
+    "start": 0.64,
+    "end": 4.2,
+    "loudest": 0.68
+   }
+  ]
+ },
+ "music": {
+  "piece": "the same, running on from scene 4",
+  "file at 0.00": 61.57,
+  "hidden join": "1.97 (file 63.54 to 78.41, 0.20 s crossfade, under the snap)",
+  "drawn level under the voice (dB)": {
+   "0.00": -24.3,
+   "1.30 to 3.30": -28,
+   "6.10 to 16.80": -23
+  },
+  "more": "stems-r2/music-with-4s-more.wav"
+ },
+ "plan_times_moved (plan > now)": {
+  "length": "16.80, as planned (504 frames)",
+  "all": "every cut stays: 3.20, 6.20, 8.20, 10.00, 13.50",
+  "moved": {
+   "snap": "1.55 to 3.15 > 1.50 to 3.18",
+   "caught breath": "3.25 to 3.60 > 3.27 to 3.65",
+   "slow breath out": "4.95 to 6.05 > 4.97 to 5.96",
+   "chair": "7.50 to 8.00 > 7.51 to 8.01",
+   "toe on the tile": "10.15 > 10.27 (off her word, into the gap)",
+   "palms on the rubber": "12.95 > 13.30 (off his word; her hands close as he ends)",
+   "Tum 'kisi' thodi ho.": "11.90 to 13.40 > 11.88 to 13.32"
+  },
+  "holds": "all as planned"
+ }
+}

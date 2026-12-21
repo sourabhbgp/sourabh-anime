@@ -132,6 +132,16 @@
      "note": "Pale yellow dotted nightsuit, the yellow-green tennis ball. Her bodies and four heads."
     },
     {
+     "img": "frames/S5-sister-play.png",
+     "name": "Scene 5: Little sister playing alone, from behind",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S5"
+     ],
+     "note": "She plays cricket alone outside his door, two empty fists round a bat that is not there: ready, and after the stroke."
+    },
+    {
      "img": "frames/S5-grip.png",
      "name": "Scene 5: Her two fists on the bat",
      "kind": "character",
@@ -960,9 +970,44 @@
    "secs": 2.8,
    "panels": [
     {
-     "img": "frames/S3-1.png",
-     "name": "His desk, the 51/100, he hides it",
-     "note": "Not drawn yet: waits for the characters and places of this scene."
+     "img": "frames/S3-1a.png",
+     "name": "His finger on a line",
+     "note": "0.45. His own eyes on the desk: the book, and the test beside it, 51/100 in red."
+    },
+    {
+     "img": "frames/S3-1b.png",
+     "name": "The finger moves along",
+     "note": "0.65."
+    },
+    {
+     "img": "frames/S3-1c.png",
+     "name": "The finger stops: 51/100",
+     "note": "0.90 to 1.80. Nothing else moves; he is looking at the marks."
+    },
+    {
+     "img": "frames/S3-1d.png",
+     "name": "His palm takes the book",
+     "note": "1.80, over Papa's \"Ab so jao, Sourabh\" (1.49 to 2.98)."
+    },
+    {
+     "img": "frames/S3-1e.png",
+     "name": "The book slides over it 1",
+     "note": "2.00."
+    },
+    {
+     "img": "frames/S3-1f.png",
+     "name": "The book slides over it 2",
+     "note": "2.10."
+    },
+    {
+     "img": "frames/S3-1g.png",
+     "name": "The marks are gone",
+     "note": "2.20, no red left."
+    },
+    {
+     "img": "frames/S3-1h.png",
+     "name": "Hidden, hand stays",
+     "note": "2.30 to the cut at 2.80."
     }
    ]
   },
@@ -971,9 +1016,129 @@
    "secs": 8.2,
    "panels": [
     {
-     "img": "frames/S3-2.png",
-     "name": "Papa... agar nahi hua toh?",
-     "note": "Not drawn yet: waits for the characters and places of this scene."
+     "img": "frames/S3-2a.png",
+     "name": "He pretends to read",
+     "note": "2.80. The same hand on the same book, from the front."
+    },
+    {
+     "img": "frames/S3-2b.png",
+     "name": "His eyes slip to the corner",
+     "note": "2.95 to 3.20, then back to the page. Only the eyes change."
+    },
+    {
+     "img": "frames/S3-2c.png",
+     "name": "Papa is there",
+     "note": "3.55. Papa comes in from the left edge 3.30 to 3.55 (layer), hand on the chair."
+    },
+    {
+     "img": "frames/S3-2d.png",
+     "name": "A small yawn starts",
+     "note": "3.61, and again 4.10. Lids shut."
+    },
+    {
+     "img": "frames/S3-2e.png",
+     "name": "The yawn",
+     "note": "3.75 to 4.05."
+    },
+    {
+     "img": "frames/S3-2f.png",
+     "name": "He turns to Papa",
+     "note": "3.95 to 4.25, in-between. The hand comes off the book."
+    },
+    {
+     "img": "frames/S3-2g.png",
+     "name": "He looks up at Papa",
+     "note": "4.25."
+    },
+    {
+     "img": "frames/S3-2h.png",
+     "name": "\"Papa...\" 1",
+     "note": "4.35 to 4.97, lip flap."
+    },
+    {
+     "img": "frames/S3-2i.png",
+     "name": "\"Papa...\" 2",
+     "note": "4.35 to 4.97, lip flap."
+    },
+    {
+     "img": "frames/S3-2j.png",
+     "name": "Papa picks up the fallen shawl",
+     "note": "5.00. Papa's eyes on the cloth, not on him."
+    },
+    {
+     "img": "frames/S3-2k.png",
+     "name": "\"agar nahi hua toh?\" 1",
+     "note": "5.86 to 7.41, lip flap."
+    },
+    {
+     "img": "frames/S3-2l.png",
+     "name": "\"agar nahi hua toh?\" 2",
+     "note": "\"hua toh\"."
+    },
+    {
+     "img": "frames/S3-2m.png",
+     "name": "\"agar nahi hua toh?\" 3",
+     "note": "5.86 to 7.41, lip flap."
+    },
+    {
+     "img": "frames/S3-2n.png",
+     "name": "Only a smile comes",
+     "note": "7.55. He waits; Papa smiles at the shawl."
+    },
+    {
+     "img": "frames/S3-2o.png",
+     "name": "The shawl goes up",
+     "note": "7.95, in-between, on \"Aisa...\""
+    },
+    {
+     "img": "frames/S3-2p.png",
+     "name": "\"Aisa sochte bhi nahi.\" 1",
+     "note": "8.30 to 9.49. Shawl on both shoulders, open in front; Papa's hand on the outer shoulder."
+    },
+    {
+     "img": "frames/S3-2q.png",
+     "name": "\"Aisa sochte bhi nahi.\" 2",
+     "note": "lip flap."
+    },
+    {
+     "img": "frames/S3-2r.png",
+     "name": "\"Aisa sochte bhi nahi.\" 3",
+     "note": "lip flap, \"sochte\"."
+    },
+    {
+     "img": "frames/S3-2s.png",
+     "name": "Papa smiles",
+     "note": "rests between the words and to 9.55."
+    },
+    {
+     "img": "frames/S3-2t.png",
+     "name": "Papa folds the book over",
+     "note": "9.60. His eyes drop to the hand (from 9.50)."
+    },
+    {
+     "img": "frames/S3-2u.png",
+     "name": "The book is shut",
+     "note": "9.75 to 9.85. The palm lands before the line. His eyes on that hand."
+    },
+    {
+     "img": "frames/S3-2v.png",
+     "name": "He looks up again",
+     "note": "9.85."
+    },
+    {
+     "img": "frames/S3-2w.png",
+     "name": "\"Tum kar loge.\" 1",
+     "note": "9.95 to the cut at 11.00, lip flap."
+    },
+    {
+     "img": "frames/S3-2x.png",
+     "name": "\"Tum kar loge.\" 2",
+     "note": "lip flap, \"Tum\", \"lo\"."
+    },
+    {
+     "img": "frames/S3-2y.png",
+     "name": "His lips part to go on",
+     "note": "10.55. Nobody sees it. Papa's 'loge' mouths run to the cut at 11.00."
     }
    ]
   },
@@ -982,9 +1147,24 @@
    "secs": 2.6,
    "panels": [
     {
-     "img": "frames/S3-3.png",
-     "name": "Alone, his mouth still open",
-     "note": "Not drawn yet: waits for the characters and places of this scene."
+     "img": "frames/S3-3a.png",
+     "name": "His mouth is still open",
+     "note": "11.00. From the door side; his eyes follow Papa out."
+    },
+    {
+     "img": "frames/S3-3b.png",
+     "name": "His eyes reach the door",
+     "note": "11.40."
+    },
+    {
+     "img": "frames/S3-3c.png",
+     "name": "The lips close",
+     "note": "12.60. The words are not said."
+    },
+    {
+     "img": "frames/S3-3d.png",
+     "name": "Alone",
+     "note": "12.80 to 13.60. The lamp stays on."
     }
    ]
   },
@@ -993,9 +1173,44 @@
    "secs": 4.9,
    "panels": [
     {
-     "img": "frames/S4-1.png",
-     "name": "Scene 4, picture 1",
-     "note": "Not drawn yet: waits for the characters and places of this scene."
+     "img": "frames/S4-1a.png",
+     "name": "Standing, before he asks",
+     "note": "0.95 to 2.30 between the mouths. Locked base of this shot: room, him, her hands. Eyes on the seat, lips shut. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
+    },
+    {
+     "img": "frames/S4-1b.png",
+     "name": "Eyes go away first",
+     "note": "0.00 to 0.95, the first picture of the scene. Only his eyes and brows: eyes to the side, then down to the seat (a). The mouth of (c) goes on top for Mummy. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
+    },
+    {
+     "img": "frames/S4-1c.png",
+     "name": "\"Mummy...\"",
+     "note": "0.35 to 1.05 \"Mummy...\" and the open sounds of 1.90 to 2.30. Only the mouth. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
+    },
+    {
+     "img": "frames/S4-1d.png",
+     "name": "She knits on (second needle state)",
+     "note": "0.10 to 0.95, swapped with (a) on the needle ticks 0.52 and 0.80. Only her two hands and needle tips. New: needle and wrist whole. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
+    },
+    {
+     "img": "frames/S4-1e.png",
+     "name": "Needles parked, her hand on the ball, he talks",
+     "note": "2.30 to 2.75, \"thodi der...\" (round mouth). Both needles in her left hand, tips down, right hand on the ball. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
+    },
+    {
+     "img": "frames/S4-1f.png",
+     "name": "The ball comes off the seat, he talks",
+     "note": "2.75 to 3.05, (wide mouth). The ball in her hand, the yarn runs only from ball to knitting. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
+    },
+    {
+     "img": "frames/S4-1g.png",
+     "name": "Ball in her lap: the seat is free",
+     "note": "3.05 to 4.30, lips shut after 3.84. The ball under her hand in her lap; the seat is free. \"Aao na, beta.\" 3.88 to 5.00 is heard over it. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
+    },
+    {
+     "img": "frames/S4-1h.png",
+     "name": "Brows ease, held",
+     "note": "4.30 to 4.90, held to the straight cut. Only his brows ease. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
     }
    ]
   },
@@ -1004,9 +1219,29 @@
    "secs": 2.35,
    "panels": [
     {
-     "img": "frames/S4-2.png",
-     "name": "Scene 4, picture 2",
-     "note": "Not drawn yet: waits for the characters and places of this scene."
+     "img": "frames/S4-2d.png",
+     "name": "Already resting on her arm",
+     "note": "4.90 to 6.17. Opens the shot on the cushion sound: already resting on her arm, shoulders still up. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
+    },
+    {
+     "img": "frames/S4-2e.png",
+     "name": "Shoulders begin to let go",
+     "note": "6.17 to 6.50, on his long breath out (6.17 to 6.99). Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
+    },
+    {
+     "img": "frames/S4-2f.png",
+     "name": "The whole weight lands",
+     "note": "6.50 to 7.25. Locked base of this shot: the whole weight in her sleeve, eyes open. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
+    },
+    {
+     "img": "frames/S4-2g.png",
+     "name": "One blink",
+     "note": "6.90, three frames. Only his eyelids. He never sleeps here. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
+    },
+    {
+     "img": "frames/S4-2h.png",
+     "name": "She knits on (second needle state)",
+     "note": "Swapped with the crossed needles on the ticks 5.31, 5.62, 6.31. Only her hands and needle tips. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
     }
    ]
   },
@@ -1015,86 +1250,360 @@
    "secs": 4.15,
    "panels": [
     {
-     "img": "frames/S4-3.png",
-     "name": "Scene 4, picture 3",
-     "note": "Not drawn yet: waits for the characters and places of this scene."
+     "img": "frames/S4-3a.png",
+     "name": "The lean, close",
+     "note": "7.25 to 7.50. Locked base of this shot. Face 45 % of the width; her neck and chin are out of the picture. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
+    },
+    {
+     "img": "frames/S4-3b.png",
+     "name": "Blink",
+     "note": "One blink before the breath, about 7.35, three frames. Only his eyelids. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
+    },
+    {
+     "img": "frames/S4-3c.png",
+     "name": "Breath in, about to speak",
+     "note": "7.57 to 8.04, short breath in: chest and collar rise (dissolve 4 f from a), lips part. New: clean fringe. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
+    },
+    {
+     "img": "frames/S4-3d.png",
+     "name": "Her question: he stops, lips still apart",
+     "note": "8.04 to 9.50, over \"Result aaya, beta?\" (8.05 to 9.20, off picture). Same tired eyes as (c); the chest goes back at 9.20. New: the tired eyes of (c), clean fringe. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
+    },
+    {
+     "img": "frames/S4-3e.png",
+     "name": "Lips close",
+     "note": "9.50 to 9.65. Only the mouth shuts. New: the tired eyes of (c), clean fringe. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
+    },
+    {
+     "img": "frames/S4-3f.png",
+     "name": "Eyes drop",
+     "note": "9.65 to 9.85. Only the eyes. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
+    },
+    {
+     "img": "frames/S4-3g.png",
+     "name": "The head comes off her sleeve",
+     "note": "9.85 to 10.00. Half off; her sleeve starts to fill out. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
+    },
+    {
+     "img": "frames/S4-3h.png",
+     "name": "A gap between them",
+     "note": "10.00 to 10.11 and between the mouths to 11.40. The sleeve is smooth again. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
+    },
+    {
+     "img": "frames/S4-3i.png",
+     "name": "\"Abhi nahi aaya.\" (open)",
+     "note": "10.11 to 11.36, the a sounds. Only the mouth. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
+    },
+    {
+     "img": "frames/S4-3j.png",
+     "name": "\"Abhi nahi aaya.\" (wide)",
+     "note": "10.11 to 11.36, the i sounds. Only the mouth. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
+    },
+    {
+     "img": "frames/S4-3k.png",
+     "name": "\"Abhi nahi aaya.\" (lips shut)",
+     "note": "10.13, the bh of \"Abhi\". Only the mouth. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
+    },
+    {
+     "img": "frames/S4-3l.png",
+     "name": "Her hand works on (second state)",
+     "note": "Swapped on the ticks 7.32, 9.43, 9.79. Only her right hand and the needle. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
     }
    ]
   },
   {
    "id": "S4-4",
-   "secs": 3.7,
+   "secs": 3.73,
    "panels": [
     {
-     "img": "frames/S4-4.png",
-     "name": "Scene 4, picture 4",
-     "note": "Not drawn yet: waits for the characters and places of this scene."
+     "img": "frames/S4-4a.png",
+     "name": "He straightens, eyes down",
+     "note": "11.40 to 11.55. Hands push on his knees; she is on the wool. New: left eye brown, curtain clean. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
+    },
+    {
+     "img": "frames/S4-4b.png",
+     "name": "The thin cover smile",
+     "note": "11.55 on and between the mouths. Corners barely up, brows up, eyes not smiling. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
+    },
+    {
+     "img": "frames/S4-4c.png",
+     "name": "\"Aa jayega.\" (open)",
+     "note": "11.57 to 12.32, the a sounds. Only the mouth. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
+    },
+    {
+     "img": "frames/S4-4d.png",
+     "name": "\"Aa jayega.\" (round)",
+     "note": "11.57 to 12.45, the round sounds. Only the mouth. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
+    },
+    {
+     "img": "frames/S4-4e.png",
+     "name": "\"Aap tension mat lo.\" She looks at him",
+     "note": "12.61 to 13.62, his wide mouth. Her head has turned to him at 12.45 (dissolve 4 f). Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
+    },
+    {
+     "img": "frames/S4-4f.png",
+     "name": "She smiles, he holds the cover",
+     "note": "13.62 to 13.70, her warm smile. Locked base of this shot. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
+    },
+    {
+     "img": "frames/S4-4g.png",
+     "name": "Her eyes back on the wool, the smile goes",
+     "note": "13.70 to 13.90. She is back on the wool, his smile is half gone. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
+    },
+    {
+     "img": "frames/S4-4h.png",
+     "name": "The face she does not see, held",
+     "note": "13.90 to 15.13, held to the straight cut. Only his eyes, brows and mouth; dry eyes. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
+    },
+    {
+     "img": "frames/S4-4j.png",
+     "name": "She knits on (second needle state)",
+     "note": "Swapped on the ticks 13.92, 14.28, 14.70. Only her hands and needle tips. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
     }
    ]
   },
   {
    "id": "S4-5",
-   "secs": 2.4,
+   "secs": 2.37,
    "panels": [
     {
-     "img": "frames/S4-5.png",
-     "name": "Scene 4, picture 5",
-     "note": "Not drawn yet: waits for the characters and places of this scene."
+     "img": "frames/S4-5c.png",
+     "name": "She knits beside the empty seat",
+     "note": "15.13 to 16.45. Opens the shot on the cushion sound: he has gone, the seat beside her is empty. Locked base of this shot; hands still from 16.10. New: some evening gold back in the window. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
+    },
+    {
+     "img": "frames/S4-5d.png",
+     "name": "Second needle state",
+     "note": "Swapped on the ticks 15.31 and 15.76. Only her hands and needle tips. New: window as (c). Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
+    },
+    {
+     "img": "frames/S4-5e.png",
+     "name": "Her hands stop, she looks at the empty seat",
+     "note": "16.45 to 17.50, held to the cut. Only her head; the smile is nearly gone. New: window as (c), her neck and chain repaired. Spec: director/PLAN-S4-R2.md and the last S4 entry of DECISIONS-S3-S5.md, times from sound/s4/cues-s4-r3.json. 1x stills work-s4/out/film/, layers work-s4/layers/r2/."
     }
    ]
   },
   {
    "id": "S5-1a",
-   "secs": 3.65,
+   "secs": 3.2,
    "panels": [
     {
-     "img": "frames/S5-1a.png",
-     "name": "Bhaiya, ek over? He snaps",
-     "note": "Not drawn yet: waits for the characters and places of this scene."
+     "img": "frames/S5-1a-1.png",
+     "name": "She comes to the door",
+     "note": "0.00. Before and between her words: small closed smile, ball up. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-1a-2.png",
+     "name": "\"Bhaiya, ek over?\"",
+     "note": "0.10. Open sounds of 0.10 to 1.48. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-1a-3.png",
+     "name": "Her \"o\"",
+     "note": "0.81. The o of \"over\". Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-1a-4.png",
+     "name": "He snaps: \"Dikhta nahi?\"",
+     "note": "1.50. Shoulders up, head stays down. Open sounds of 1.50 to 2.13. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-1a-5.png",
+     "name": "The snap, half open",
+     "note": "1.62. Half mouth of the same line. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-1a-6.png",
+     "name": "\"Padh raha hoon!\"",
+     "note": "2.17. Shoulders already down again. Open sounds of 2.17 to 3.18. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-1a-7.png",
+     "name": "The same, half open",
+     "note": "2.30. Half mouth of the same line. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-1a-8.png",
+     "name": "Her smile is gone",
+     "note": "2.95. Only her face changes. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-1a-8o.png",
+     "name": "The same, his words go on",
+     "note": "2.95. His open mouth of 2.95 to 3.18 with her flat face. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-1a-8h.png",
+     "name": "The same, half open",
+     "note": "3.02. Half mouth of the same words. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-1a-9.png",
+     "name": "He stops",
+     "note": "3.10. He draws back from the book. Cut at 3.20. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
     }
    ]
   },
   {
    "id": "S5-1b",
-   "secs": 2.1,
+   "secs": 3.5,
    "panels": [
     {
-     "img": "frames/S5-1b.png",
-     "name": "The guilt",
-     "note": "Not drawn yet: waits for the characters and places of this scene."
+     "img": "frames/S5-1b-1.png",
+     "name": "He hears himself",
+     "note": "3.20. The breath caught, 3.27 to 3.65. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-1b-2.png",
+     "name": "Eyes up, to nobody",
+     "note": "3.50. Only his eyes. He does not look at her. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-1b-3.png",
+     "name": "Her arm sinks",
+     "note": "3.70. 3.70 to 4.20. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-1b-4.png",
+     "name": "His lips shut, she turns",
+     "note": "4.45. Lips 4.45, she turns 4.50. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-1b-4b.png",
+     "name": "She passes",
+     "note": "4.60. Between 4 and 5: feet together, weight on the front foot, which stands where it stood in 4. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-1b-5.png",
+     "name": "She is going",
+     "note": "4.75. Half behind the door frame. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-1b-6.png",
+     "name": "The empty door",
+     "note": "5.00. Held. Nobody there any more. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-1b-7.png",
+     "name": "The breath goes out",
+     "note": "5.45. One small sinking, soft dissolve on the breath, then held. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-1b-9.png",
+     "name": "Lids down",
+     "note": "6.10. Same body. They stay down to the cut at 6.70. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
     }
    ]
   },
   {
    "id": "S5-2",
-   "secs": 2.2,
+   "secs": 2.9,
    "panels": [
     {
-     "img": "frames/S5-2.png",
-     "name": "He takes the bat down",
-     "note": "Not drawn yet: waits for the characters and places of this scene."
+     "img": "frames/S5-2-1.png",
+     "name": "What he sees",
+     "note": "6.70. She plays alone, nothing in her hands. Held for the whole shot. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-2-2.png",
+     "name": "The bat lifted",
+     "note": "7.80. 7.80 to 8.00 only (sleeves), then picture 1 again to 9.60. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
     }
    ]
   },
   {
    "id": "S5-3",
-   "secs": 4.8,
+   "secs": 7.3,
    "panels": [
     {
-     "img": "frames/S5-3.png",
-     "name": "Tum 'kisi' thodi ho",
-     "note": "Not drawn yet: waits for the characters and places of this scene."
-    }
-   ]
-  },
-  {
-   "id": "S5-4",
-   "secs": 3.55,
-   "panels": [
+     "img": "frames/S5-3-01.png",
+     "name": "The bat between them",
+     "note": "9.60. He is already on his knees, eyes down. Also between her words. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
     {
-     "img": "frames/S5-4.png",
-     "name": "Ab khelne ka mann nahi karta",
-     "note": "Not drawn yet: waits for the characters and places of this scene."
+     "img": "frames/S5-3-02.png",
+     "name": "\"Aapne bola tha, kisi ko nahi.\"",
+     "note": "9.84. Her mouth, 9.84 to 11.09 and 11.41 to 12.29. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-3-03.png",
+     "name": "It lands",
+     "note": "11.45. Only his brows. The pause 12.29 to 12.95 is this picture. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-3-03m.png",
+     "name": "\"kisi ko nahi\"",
+     "note": "11.45. Her open mouth with his raised brows, to 12.29. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-3-04.png",
+     "name": "\"Tum 'kisi' thodi ho.\"",
+     "note": "12.95. The handle leans to her. His mouth, 12.95 to 14.38. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-3-04s.png",
+     "name": "The same, mouth shut",
+     "note": "12.95. Between his words. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-3-04b.png",
+     "name": "Her left hand on the way",
+     "note": "13.55. Half way up, his mouth open. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-3-04bs.png",
+     "name": "The same, mouth shut",
+     "note": "13.55. Between his words. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-3-05.png",
+     "name": "Her left hand",
+     "note": "13.75. Top of the handle, his mouth open. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-3-05s.png",
+     "name": "The same, mouth shut",
+     "note": "13.75. Between his words. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-3-05b.png",
+     "name": "Her right hand on the way",
+     "note": "14.25. Half way up under the left arm, open. His mouth shut. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-3-06.png",
+     "name": "Her right hand",
+     "note": "14.45. Under it. Palms sound 14.45. Grip A. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-3-07.png",
+     "name": "She is happy",
+     "note": "14.75. Closed smile, eyes on the bat. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-3-08.png",
+     "name": "His fingers open",
+     "note": "15.15. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-3-09.png",
+     "name": "His hand is clear",
+     "note": "15.45. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-3-09b.png",
+     "name": "His hand half way down",
+     "note": "15.62. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-3-10.png",
+     "name": "His hand sinks",
+     "note": "15.80. It stays there to the end. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
+    },
+    {
+     "img": "frames/S5-3-11.png",
+     "name": "One blink",
+     "note": "16.10. 16.10 to 16.30, then picture 10 again to 16.90. Cut on his face. Spec: director/PLAN-S5-R4.md, times from sound/s5/cues-s5-r3.json."
     }
    ]
   }

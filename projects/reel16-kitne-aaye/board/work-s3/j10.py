@@ -1,0 +1,4 @@
+import j9; from common import *
+SHC=(130,240,560,670); LC=(90,150,520,580)
+j9.g([('st/shut.png',SHC)]*4+[('st/lift.png',LC)]*2,'2-pf3-guide.png')
+if __name__=='__main__': jobs("j10",[("2-pf3-t1","3:2",[W+"2-pf3-guide.png"],j9.G+"The same loving father six times; in every cell the whole chin and jaw stay exactly as given, with clear wall or kurta below the chin inside the cell, and his eyes stay looking DOWN behind the thin glasses exactly as they are. Only the mouth under the moustache and the cheek lines change. Top left: a warm, pleased, fond closed-mouth smile, both mouth corners clearly lifted. Top middle: mouth a little open, speaking softly, still smiling. Top right: mouth more open as saying a soft AA, warm, chin where it was. Bottom left: mouth small and rounded as saying OO. Bottom middle: mouth a little open, speaking softly, smiling. Bottom right: mouth more open as saying a soft AA, warm, chin where it was.")])

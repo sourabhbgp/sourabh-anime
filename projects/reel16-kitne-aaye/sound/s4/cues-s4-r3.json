@@ -1,0 +1,164 @@
+{
+ "_": "Scene 4, MEASURED from the stems of s4-r3.wav. SCENE seconds, 0.00 = the cut in; frame = round(s * 30). Word groups: audible start and end (28 dB under the line's loudest). Sounds: start, end, loudest moment.",
+ "length_s": 17.5,
+ "word_groups": {
+  "BETA Mummy...": [
+   0.35,
+   1.05
+  ],
+  "BETA thodi der aapke paas baith jaaun?": [
+   1.9,
+   3.84
+  ],
+  "MUMMY Aao na,": [
+   3.88,
+   4.51
+  ],
+  "MUMMY beta.": [
+   4.53,
+   5.0
+  ],
+  "MUMMY Result aaya, beta?": [
+   8.05,
+   9.2
+  ],
+  "BETA Abhi nahi aaya.": [
+   10.11,
+   11.36
+  ],
+  "BETA Aa jayega.": [
+   11.57,
+   12.32
+  ],
+  "BETA Aap tension mat lo.": [
+   12.61,
+   13.62
+  ],
+  "BETA (long breath out)": [
+   6.17,
+   6.99
+  ],
+  "BETA (short breath in)": [
+   7.57,
+   8.04
+  ]
+ },
+ "sounds": {
+  "cloth": [
+   {
+    "start": 5.2,
+    "end": 5.75,
+    "loudest": 5.56
+   },
+   {
+    "start": 11.47,
+    "end": 11.89,
+    "loudest": 11.78
+   }
+  ],
+  "cushion-back": [
+   {
+    "start": 15.13,
+    "end": 15.66,
+    "loudest": 15.33
+   }
+  ],
+  "cushion": [
+   {
+    "start": 4.9,
+    "end": 5.59,
+    "loudest": 5.09
+   }
+  ],
+  "needles": [
+   {
+    "start": 0.1,
+    "end": 0.15,
+    "loudest": 0.1
+   },
+   {
+    "start": 0.52,
+    "end": 0.55,
+    "loudest": 0.52
+   },
+   {
+    "start": 0.8,
+    "end": 0.9,
+    "loudest": 0.8
+   },
+   {
+    "start": 5.3,
+    "end": 5.35,
+    "loudest": 5.31
+   },
+   {
+    "start": 5.62,
+    "end": 5.68,
+    "loudest": 5.62
+   },
+   {
+    "start": 6.3,
+    "end": 6.39,
+    "loudest": 6.31
+   },
+   {
+    "start": 7.32,
+    "end": 7.36,
+    "loudest": 7.32
+   },
+   {
+    "start": 9.42,
+    "end": 9.45,
+    "loudest": 9.43
+   },
+   {
+    "start": 9.78,
+    "end": 9.82,
+    "loudest": 9.79
+   },
+   {
+    "start": 13.92,
+    "end": 13.98,
+    "loudest": 13.92
+   },
+   {
+    "start": 14.28,
+    "end": 14.36,
+    "loudest": 14.28
+   },
+   {
+    "start": 14.7,
+    "end": 14.71,
+    "loudest": 14.7
+   },
+   {
+    "start": 15.3,
+    "end": 15.34,
+    "loudest": 15.31
+   },
+   {
+    "start": 15.76,
+    "end": 15.79,
+    "loudest": 15.76
+   }
+  ]
+ },
+ "music": {
+  "piece": "Schubert, Andantino D959 (Pitman), file 49.87 s on",
+  "first_note": 5.8,
+  "fade": "none: it runs on into scene 5"
+ },
+ "plan_times_moved (plan > now)": {
+  "length": "17.50, as planned",
+  "all": "every cut and drawn move stays",
+  "moved": {
+   "thodi der... jaaun?": "1.35 to 4.00 > 1.90 to 3.84",
+   "Aao na, beta.": "3.95 to 4.85 > 3.88 to 5.00 (0.1 s over the cut at 4.90)",
+   "Result aaya, beta? (was Test ka...)": "8.05 to 9.65 > 8.06 to 9.20",
+   "Abhi nahi aaya.": "10.25 to 11.25 > 10.11 to 11.36",
+   "Aa jayega. Aap tension mat lo.": "11.55 to 13.65 > 11.57 to 13.62"
+  },
+  "holds": "all as planned",
+  "music": "no fade: from 14.20 it goes on, -20 to 16.00, then down to -28 at 1.30 of scene 5"
+ }
+}

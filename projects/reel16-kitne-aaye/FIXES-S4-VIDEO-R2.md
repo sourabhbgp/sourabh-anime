@@ -1,0 +1,6 @@
+# Scene 4 video, round 2 (orchestrator, 2026-12-21). Sound locked, 525 frames, same cuts (4.90, 7.27, 11.40, 15.13)
+1. **S4-1 (0.00 to 4.90) closer:** crop the enlarged stills to him from the hips up, head with hair about 30 % of the width or more, eyes near 34 % down, the arch and the ajar door still seen, room to the right where he looks. His asking face IS the shot. Her hands and the wool ball leave the picture (they step, and it is one thing too many). Never enlarge past 2x of the original pixels; same slow push.
+2. **Blinks:** one in S4-1 (about 3.3, not on a word), one in S4-4 (on the fallen smile, about 14.3, slow). Lids pasted on the locked head, at most 2 image edits with `video/s1/workA/img.py`, or his closed eyes of S4-3b fitted in code. No other pixel moves.
+3. **His head leaves her sleeve slower:** start about 9.55, done by 10.05 (10 to 12 frames, eased, on twos); clean the rough sofa and sleeve lines there. 11.47 sitting up: 5 to 6 frames, no ragged curtain bits.
+4. S4-5 window: a little warmer again if it is code only, so that 15.13 is a small step.
+Folder `video/s4r2/`, `S4-r2.mp4`, `S4-r2-sound.mp4`, `strip.jpg`, `REPORT.md` last (max 10 lines). Same checks and render lock as before.

@@ -1,0 +1,54 @@
+{
+ "jobs": [
+  {
+   "id": "s5f-1a-thumb",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-s5/s51a-2.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-s5/s51a-thumb-1.png",
+   "prompt": "Edit image 1 in place. Keep everything identical and in the same place to the pixel (camera, room, door, desk, book, plate, light, colours, outlines, both people) except THE ONE CHANGE: his LEFT hand (the hand at picture right on the book) gets its missing THUMB: a short thumb lying relaxed on the page beside the index finger, at the picture-left side of that hand, its tip pointing down-left. The four fingers, the wrist and the book stay as they are. No text, no new objects."
+  },
+  {
+   "id": "s5f-1a-shoulders",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-s5/s51a-2.png",
+    "projects/reel16-kitne-aaye/board/refs/s3/headS5-final.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-s5/s51a-shoulders-1.png",
+   "prompt": "Edit image 1 in place. Keep everything identical and in the same place to the pixel (camera, room, door, desk, book, plate, light, colours, outlines, both people) except THE ONE CHANGE: he tenses: both his SHOULDERS are pulled UP a little toward his ears (about a sixth of his head height), neck shorter, the t-shirt creases with it. His head stays down over the book in exactly the same place, his eyes stay on the page, both hands stay on the book. His brows are drawn a little together, tired and impatient, mouth shut. No text, no new objects."
+  },
+  {
+   "id": "s5f-1a-back",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-s5/s51a-2.png",
+    "projects/reel16-kitne-aaye/board/refs/s3/headS5-final.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-s5/s51a-back-1.png",
+   "prompt": "Edit image 1 in place. Keep everything identical and in the same place to the pixel (camera, room, door, desk, book, plate, light, colours, outlines, both people) except THE ONE CHANGE: he has stopped himself: his head and upper body are drawn BACK and up a little from the book (his head about a fifth of its own height higher and slightly further to picture right), shoulders low, chin level, eyes still lowered and not looking at the girl, inner ends of the brows up a little, lips just apart. Both hands stay on the book. The girl is not changed. No text, no new objects."
+  },
+  {
+   "id": "s5f-1a-smile",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-s5/s51a-2.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-s5/s51a-smile-1.png",
+   "prompt": "Edit image 1 in place. Keep everything identical and in the same place to the pixel (camera, room, door, desk, book, plate, light, colours, outlines, both people) except THE ONE CHANGE: the GIRL'S FACE only: her smile is gone. Mouth small and closed, a short flat line; brows level, eyes big and open, still looking at him, not crying. Head, hair, ball, both arms, body stay exactly the same. No text, no new objects."
+  },
+  {
+   "id": "s5f-s51b",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-s5/mock-s51b.png",
+    "projects/reel16-kitne-aaye/board/refs/s3/headS5-final.png",
+    "projects/reel16-kitne-aaye/board/refs/s5/lead-guilt-F.png",
+    "projects/reel16-kitne-aaye/board/refs/s5/sis-full-3-sk.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-s5/s51b-1.png",
+   "prompt": "2D TV anime film frame, vertical 9:16, clean dark ink outlines of even weight, flat cel colour with one or two shade tones, exactly the drawing style of the reference images; no painterly texture, no grain, no blur. Image 1 is a rough cut-and-paste LAYOUT of this frame. Draw it as ONE clean finished picture and keep EXACTLY its layout: size and place of his head, body, hands, book, the doorway, the girl and the ball, to the pixel; repair the cut edges, the wall and the brown door leaf behind him go on straight and whole. HIM, 18, thin, exactly as in the reference: spiky black hair, his RIGHT eye golden yellow, his LEFT eye dark brown, never swapped, tired lids and one soft flat grey-brown shadow under each eye, navy ringer t-shirt with mustard yellow collar and sleeve cuffs, dark charcoal jeans, grey socks, bare forearms, nothing at his neck or on his wrists. HER, his sister, 8, exactly as in the reference: black side-parted hair, one long plait with a small mustard ribbon, pale yellow nightsuit with small white dots, long sleeves, long trousers, bare feet, both eyes dark brown; standing, her head reaches his lowest rib. He is near us at PICTURE LEFT, chest up, HIS FACE IS THE PICTURE: he has just heard his own voice. His breath is caught: chest and shoulders a little up, head drawn back a little from the book, chin level. Eyes lowered into nothing, upper lids only a little up so that both irises show, INNER ENDS OF THE BROWS UP, lips just apart, no teeth, no smile, not crying, not frightened. The gold eye is the one at picture left. The shadows under his eyes are soft and thin. He does not look at the girl. Behind him in the bright doorway the girl stands small and a little SOFT (slightly out of focus), facing us, the ball still held up in her hand at picture right, her smile gone: mouth small and closed, eyes big. Room cool dark blue, clearly readable, warm light only from the passage and a little lamp light on the edge of his face. Dry eyes, no tears, no red, no blush. Every hand has exactly one thumb and four fingers and belongs to its own arm. No text, letters, numbers, paper, pen, phone, clock, calendar, bottle; no window, bed, ceiling, fan, hook, cord, stool or box in the picture."
+  }
+ ]
+}

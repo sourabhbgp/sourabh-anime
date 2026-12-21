@@ -1,0 +1,16 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "s3v2-lean-q",
+   "refs": [
+    "projects/reel16-kitne-aaye/video/s3r2/work/art/ref-shawl-smile.png",
+    "projects/reel16-kitne-aaye/video/s3r2/work/art/lean-a.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/video/s3r2/work/art/lean-q.png",
+   "prompt": "Image 1 is our finished film frame. Edit image 1 IN PLACE: same framing, same size, same line, colours and night light; the wall, the wooden chair, the desk and the open green book do not move by a pixel. THE BOY does not change by a pixel: his head, hair, face, open eyes, neck, t-shirt front, left shoulder with shawl, left hand on the desk. Only the MAN moves (same man, same head size, curly hair, grey temple, thin glasses, moustache, blue-grey kurta), his eyes stay DOWN, lids heavy, a small fond closed-mouth smile. Clean dark ink outlines, flat cel colour as in the images. Every hand has exactly one thumb and four fingers, joined to its own arm. No text, no other object. This is the moment just AFTER image 1 and well BEFORE image 2: the man is only starting to bend forward and down. His head is exactly halfway between its place in image 1 and its place in image 2: the top of his curly hair at 9 percent down, his glasses at 26 percent across and 22 percent down; same tilt as in image 1. His hand on the boy's shoulder stays exactly where it is. His OTHER arm, which hangs at the left edge in image 1, is just swinging forward: the sleeve comes down from the upper left, the forearm is bent a little, the relaxed hand is in the air just above the desk edge at the far left, at about 9 percent across and 72 percent down, fingers together, pointing down and right. It touches nothing. The book lies open and flat exactly as in image 1. The shawl lies on both the boy's shoulders exactly as in image 1."
+  }
+ ]
+}

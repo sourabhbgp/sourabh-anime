@@ -14,3 +14,7 @@ Freesound HQ previews; new licence pages read on 2026-12-21 (CC0 1.0). Times are
 Optional, polite credit: `Music: Schubert, Andantino D959, played by Paul Pitman (Musopen, public domain)`
 Voices: ElevenLabs (our plan), voices only, eleven_v4, voices from `brand/voice/cast.json`; every take and its cost in `takes/log.jsonl`. The breaths and the yawn are voice takes. No sound effect comes from ElevenLabs.
 Tried, not used: src/fs-849892.mp3 (a squeezed cushion, too faint). Rebuild: `build_s4.py`, checks `../s3/check345.py s4`.
+
+Round 2 mix (`s4-r2.wav`): same sources; the piano no longer fades, it runs on into scene 5 (file 49.87 to 61.57 in this scene). Rebuild: `build_s4_r2.py`.
+
+Round 3 mix (`s4-r3.wav`): same sources, one new voice line ("Result aaya, beta?"). Rebuild: `build_s4_r3.py`.

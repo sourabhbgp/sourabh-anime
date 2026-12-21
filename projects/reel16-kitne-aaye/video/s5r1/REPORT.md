@@ -1,0 +1,11 @@
+# Scene 5 round 1: report
+- Files: `S5-r1-sound.mp4` (with the locked s5-r3 sound), `S5-r1.mp4` (silent), `strip.jpg`, `TIMING.md`. 507 frames, 16.90 s, 1080x1920, 30 fps. `S5-test1*.mp4` = the render before the improvement round, ignore it.
+- Did: every picture is a Studio still, or parts of those stills moved in code; no image was redrawn. Mouths only on the words, stepped moves on twos. S5-2 holds the stance; picture 2 only 7.80 to 8.00 (one step in and out each side).
+- Blinks: hers (14.73, hides the smile coming) and his one slow one (16.10 to 16.33). In 1b his lids go down and stay down.
+- Checks: 0 flash frames, 0 dropouts, no frame without motion (longest still run 0), sound offset 0. Mouths strip-checked frame by frame; hands looked at large in sample frames of each step. Not checked: played live with sound; no independent QA yet.
+- Improvement round fixed: head jump at 1.70, jaw nick at 2.27, doubled collar 5.6 to 5.9, ink ticks by her hand 4.5 to 4.8, push starting late.
+- Weak 1: she leaves (4.67 to 5.00) by sliding two walking drawings; the legs do not step. Turn at 4.50 is one narrowed drawing.
+- Weak 2: her right hand comes up in 3 quick drawings (14.23 to 14.43), the roughest ones: small loose lines at sleeve and cuff.
+- Weak 3: small line faults for 2 to 7 frames: door edge by his hair 3.03 to 3.17, her arm 3.80 to 4.00, collarbones and neck 5.30 to 5.97.
+- Weak 4: in S5-3 each has one drawn open mouth; the half and wide ones are that mouth made flatter or taller, so they are small on a phone.
+- Stills: none rejected in Studio while I worked; the shot stills still wait for Sourabh's approval.

@@ -1,0 +1,7 @@
+from jl import *
+import re
+K=re.search(r'^K="(.*)"$',open(__file__.replace('mk_m4','mk_m2')).read(),re.M).group(1)
+job('e1-sit2','9:16',['work-s4/layers/S41-room-balldown.png','work-s4/e1-sit.png'],f"{K} The room, the sofa, the cricket bat with its navy handle, the door with the strip of light, and the woman's two hands with needles and wool ball in the bottom right corner stay exactly as in image 1. Add only the boy of image 2, the same pose, same place, same size: sitting down toward the mustard seat, knees bending, one open hand on the seat, eyes on the seat. His near foot is partly behind her hand. {BOY} He is a little sharper than the room behind him. {G}")
+job('e2-tip1','9:16',['work-s4/e2-seated2.png','work-s4/e2-tip2.png'],f"{K} Change only the boy: the drawing exactly halfway between image 1 and image 2: he begins to tip toward his mother and to slide down. His head is halfway in place, height and tilt between the two pictures, eyes about 33 percent across and 41 percent down, lowered; his near shoulder and back halfway round. His hands stay loose between his thighs, his jeans stay. His mother does not change: head turned to him, warm small smile. {G}")
+job('e2-sink1','9:16',['work-s4/B2.png','work-s4/e2-held.png'],f"{K} Change only the boy: the drawing exactly halfway between image 2 and image 1: his cheek rests on her sleeve, his head stays where it is, his shoulders are halfway down, beginning to let go. His hands and jeans stay. {G}")
+write('m4')

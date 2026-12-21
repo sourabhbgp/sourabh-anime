@@ -1,0 +1,26 @@
+# Tech QA of `hook-to-s5-r1.mp4` (2026-12-21). Times: film (scene; f = film frame). All 2906 frames decoded and scanned; from f1450 every measured change viewed, hands, mouths and lids at 2 to 4x. Not played in real time; sound measured, not heard
+**Scores: picture 7.5/10 (scenes 3 and 4 about 8.5, scene 5 about 6.5: the sister's moves pull it down), sound 8.5/10.**
+- **Proven:** 2906 f, 96.87 s, 1080x1920, 30 fps, AAC 48 kHz. f0 to 1465 = r3d: same picture (PSNR mean 46.9, lowest 35.8 dB, encode noise) and sound (offset 0). Scenes 3 to 5 carry the locked wavs, 2 samples off (0.04 ms). 0 flash, black or freeze; the 11 dropout suspects are all before f240 (locked).
+## A, must fix (scene 5)
+1. **94.20 to 94.40 (14.23 to 14.43, f2826 to 2831): her RIGHT hand arrives broken, on the action the scene is built for.** Hanging arm to closed grip in 6 frames: sleeve goes flat like an empty ribbon (f2828, 2829), then a fist with a cut-off thumb, a cuff stub without an arm and loose ticks (f2830, 2831). Art: 1 in-place drawing, right forearm half way up under the left one, hand open. build5: drop r1 to r3, start right after his last word (about f2822), on threes, grip closed at f2832 as now (palms sound at 94.44).
+2. **84.47 to 84.97 (4.50 to 5.00, f2534 to 2548): she slides out.** Front to back view in one frame, then one walking drawing moves about 55 px (f2536 to 2542) and a second one leaves, no foot planted: she glides, and she is the only thing moving beside his still face. Art: 1 passing drawing (feet together, weight on one leg). build5: contact, passing, contact, on threes, planted foot fixed to the floor; may run to about 85.2, no sound is tied to it.
+## B, should fix
+3. **83.77 to 83.93 (3.80 to 3.97, f2513 to 2518): the ball arm is cut off.** 3 frames with the forearm free of the sleeve and a loose line by her cheek, then 3 with a notch at the shoulder and a broken trouser line. build5: leave out ga1 (hold f2512's picture to 2515), close the outline in ga2.
+4. **72.17 and 72.23 (9.70, 9.77, f2165, 2167): the sofa behind him gets about 12 % brighter in two steps** (red 182, 193, 205) and stays so, while his head leaves her; her sleeve folds also vanish in one frame (f2165). build4: grade the sofa of 3g and 3h to 3f, code only.
+5. **87.73 to 87.80 and 87.97 to 88.07 (7.77, 8.00; f2631, 2632, 2639 to 2642): torn shoulder and armpit** in the swing's in-betweens (gaps in the outline, dark ticks). build5: redraw those lines in code, or go straight from 2-1 to 2-2 and back.
+6. **89.57 to 92.90 (9.60 to 12.93): nearly dead.** The push is only 0.7 % a second (5 % in all, plan 9 %), under a tenth of a pixel a frame on a phone; the pause before his line (92.3 to 92.9) can look like a stopped video. build5: push 1.00 to 1.08, her hair and his face kept in the safe box. No idle blink.
+## C, leave
+7. 58.27 to 58.57 (9.40 to 9.70), Papa's lean: 4 whole, clean drawings on twos; quick for a sleepy man, about 70 px at the biggest step (58.40), covered by the book sound. 57.8 is clean (mouth only). Shawl 57.10 to 57.20: one step, on its cloth sound. 53.87 to 54.37: cloth heard, nothing moves.
+8. 53.03: his palm lies on the book, in the next picture that arm hangs and the book is free; reads as time passed. 50.67: finger to flat palm in one frame, on Papa's voice.
+9. Line crumbs, 2 to 7 frames, not seen at phone size: 68.73 to 68.90 (sofa top by his hair), 73.93 to 74.03 (arms), 83.00 to 83.13 (door edge by his hair), 85.33 to 85.93 (collarbones, cuffs), 93.43 to 93.53 (her elbow), 95.63 (his far arm).
+10. 83.17: sister, ball and wall turn more orange at the cut, her RIGHT hand is off the jamb. 85.27 to 85.97: chair back comes up as he sinks; small now, on the breath.
+## Rooms, hands, mouths, blinks
+- Rooms locked in every shot but fault 4. Thumb and four fingers wherever the hand is open to view, right side, no swaps: palm on the book, Papa on shoulder and cover, the knitting, his hands on his knees, his grip and letting go. His hand leaving the bat (95.10 to 95.97) is clean and even: the best move of scene 5.
+- Mouths open on the voice, 0 to 3 frames off, closed in the pauses: all lines pass. Scene 5's (89.8 to 94.2) are small on a phone but change on the syllables. Blinks 54.1, 57.6, 60.9, 66.4, 69.7, 76.6, 94.7, 96.1: clean lids, heads locked. The 51 is fully covered by 51.03.
+## Joins and sound
+- 48.87: dissolve of 12 f, no face on a face. 62.47 and 79.97: clean straight cuts. No click (step at the cut 0.004 to 0.008, below the sound around it), no hole, no digital silence, room even at -46 dB.
+- Music across 79.97 runs through: -38 to -45 dB before, about 7 dB lower to 84.0 (planned), back by 85. On a phone it sits level with or under the room 80.5 to 84.0. Locked: leave.
+- Loudness: to scene 2 -15.6, scene 3 -16.0, scene 4 -15.7, scene 5 -15.5, whole -15.7 LUFS; true peak -1.8 dBTP. Voices lose 1 to 7 dB in the phone band (300 Hz to 4 kHz), still well over the room. Bring to about -14 on the finished reel only.
+## Motion at phone speed
+- Dead: 89.6 to 92.9 (code, B6). Steppy: 84.5 to 85.0 and 94.2 to 94.4 (one drawing each, A1, A2). Quick but whole: 58.3, 73.9 to 74.1 (leave). Smooth: head off her sleeve 72.1 to 72.5, the sinking 67.7 to 69.4, bat lean 92.9 to 93.4. Holds with only the push (51.2 to 53.0, 88.1 to 89.6) read as holds.
+VERDICT: FIX

@@ -1,0 +1,11 @@
+# Scene 3 round 1 (2026-12-21). Checked on frames and numbers; NOT played in real time with sound
+- **Made:** `S3-r1.mp4` (408 f, 13.60 s, silent), `S3-r1-sound.mp4` (locked `s3-r2.wav`), `strip.jpg`, `TIMING.md`; code in `work/`. No still redrawn; the states between them come from the approved layers.
+- **Join:** frames 0 to 11 already hold the dissolve out of scene 2 (its own last shot runs on under it), so the file goes straight after `S2-r3d.mp4`.
+- **Checks:** no still run at all, 0 flash, 0 dropout, 0 black frames; mouths checked frame by frame; hands at full size thumb + four fingers. One improvement round: two mouth closings ("Aisa", "loge"), Papa's coat edge while he comes in.
+- **Different from the plan:** both cuts (2.80, 11.00) are clean cuts, not 6 f blends (a blend shows two hands on the book, then two of his faces). Push of S3-2 is 1.07, not 1.10 (heads are bigger than planned). Two blinks added (5.27, 8.70) from the art layers.
+- **Weak, most visible first:** (1) Papa's pose jumps in one step at 5.00 (bends), 8.30 (shawl is on) and 9.53 (leans to the book); 5.00 and 9.53 have no in-between, 8.30 has one held 0.5 s.
+- (2) 3.30 to 3.53: Papa slides in as one stiff piece, 7 frames; no step is seen.
+- (3) 11.00 to 13.60: he never blinks (no such drawing); only the eyes at 11.40, the lips at 12.60 and 12.80, and the push.
+- (4) 3.93 to 4.17: his turn to Papa is one in-between held 7 frames, a little steppy. 9.53 to 9.83: his lowered eyes look slightly sulky (0.33 s).
+- (5) S3-3 still: a ragged orange patch on the desk's front edge at the far left (about 0 to 7 %, 60 %), seen 11.00 to 13.60; it is in the approved picture, left as it is.
+- (6) The desk under the book in S3-2 stays empty (bottom fifth). Papa's "loge" runs 0.03 s over the cut at 11.00, as in the locked sound.

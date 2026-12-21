@@ -1,3 +1,16 @@
+# UPDATE 2026-12-21, end of the fourth session (wins over everything below). START HERE on "resume"
+**Hook to scene 5 is done and he said "everything looks okay until now": `video/join/hook-to-s5-r2.mp4`, 96.87 s** (= `s2r3d` + `video/s3r2/S3-r2.mp4` + `video/s4r3/S4-r3.mp4` + `video/s5r2/S5-r2.mp4`, joined by `video/join/join.sh`). Sound locked: `s3-r2`, `s4-r3`, `s5-r3`. All 250 pictures approved in Studio. Script `script/script-v10.txt`.
+## Next session, in his words: "we will decide what we can cut off and what to keep", then the ending
+1. **Cut or keep, WITH him (discussion first, nothing is cut before his yes).** Now 1:37; the rest on paper (scene 6 24 s, morning 5, photo 4, scene 8 24, cards 8) makes about 2:42; our sad hits run 2:02 to 2:30, average watch about 58 s. He refused dropping whole scenes 3 to 5, so bring moments, not scenes. Where the two blind viewers would scroll (`qa/blind-s5r1/`): 0:24 to 0:30 (Papa's back, "kisi ko dena mat"), 0:40 to 0:43 (second morning, empty sofa), 1:02 to 1:07 (he stands and asks Mummy), a little 1:00 to 1:02.
+2. **The ending, scene 6 on, WITH him** (parked by him until now). Plans on paper: script v10 scenes 6 to 8; ideas `script/CAUSE-IDEAS-R2.md`, `qa/cause-test/`; open: the sister's thumbs up inside the hug. SAFETY block binds. **Put scenes 6 to 8 through his two new rules before showing them:** Mummy's "Aaj kuch kehna bhi chahta tha" explains; scene 8 has many actions.
+## Open points
+- Extra picture offered, he did not answer and then said all is okay: his hand on the bat on the almirah, 89.6 to 91.4, under "Aapne bola tha", no extra time. Both blind viewers missed how the bat arrives (scores 7.5 and 8). Ask once in the cut-or-keep talk.
+- Technical check of the version before (`qa/TECH-S5R1.md`: FIX); its A and B faults were fixed after it, checked by the builders and on still frames only. Nobody but him has played r2 in real time. Run a fresh technical check on the finished film.
+- His Claude Doc (https://claude.ai/artifact/TBFLZtb3hvN8Zvj9gmDpFB) is still on v8: bring it to v10 when the ending is decided. Loudness is -15.7 LUFS: to about -14 only on the finished film.
+## His rules from today (also in memory)
+Nobody says what he feels. Few things happen, each is held: when he wants more feeling, take actions out. Nobody is seen coming, sitting down or leaving. The name "Sourabh" once (scene 3). An emotion turn needs a way out that is heard and seen.
+All agents are closed. Studio runs in pane "Studio server (:4747)"; the listen page server on port 8770 may still run.
+
 # UPDATE 2026-12-21, 14:30, third session (wins over everything below). START HERE on "resume"
 **Waiting for Sourabh: (1) his yes on 13 sheets in Studio, (2) his notes on the sound page.** `S3-lead-states` is already approved. He said he has "few feedback" to give: take ALL of it first.
 | Part | State | File |

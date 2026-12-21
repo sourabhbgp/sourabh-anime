@@ -1,0 +1,2 @@
+from common import *
+jobs("j8",[("2-P5-t3","9:16",[W+"2-P5-t2.png"],"Edit image 1, a finished film frame. Keep everything exactly as it is, same framing, size, line, colours and light. Change ONLY the man's hand that pushes the standing green book cover: same place, same size, same wrist and forearm, but FIVE digits clearly seen: the thumb on top as now, and below it FOUR fingers side by side one under the other, each with its own fingertip and nail, the little finger lowest and shortest, all resting flat against the green cover. "+HANDS+" "+NEVER)])

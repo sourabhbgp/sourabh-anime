@@ -1,0 +1,22 @@
+{
+ "jobs": [
+  {
+   "id": "s5f-h-low",
+   "aspect": "1:1",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-s5/hand-low.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-s5/h-low-1.png",
+   "prompt": "Edit image 1, a close crop of an anime picture. Keep the crop, wrist, forearm, clothes, wall, every other line and colour in EXACTLY the same place to the pixel. THE ONLY CHANGE: the relaxed hanging RIGHT hand in the middle (seen from its back) must have FOUR fingers AND a thumb, five digits in all; now there are only four digits. Keep the hand in the same place and size: thumb at picture right, nearest to the other arm, short; then index, middle, ring and little finger side by side toward picture left, all hanging loosely. Same clean dark outlines and flat cel skin. No text."
+  },
+  {
+   "id": "s5f-h-clear",
+   "aspect": "1:1",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-s5/hand-clear.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-s5/h-clear-1.png",
+   "prompt": "Edit image 1, a close crop of an anime picture. Keep the crop, wrist, forearm, clothes, wall, every other line and colour in EXACTLY the same place to the pixel. THE ONLY CHANGE: the open RIGHT hand (seen from its back, fingers pointing to picture right) must have FOUR fingers AND a thumb, five digits in all; now only the four fingers are there. Keep the four fingers exactly as they are and add the short relaxed THUMB: it starts at the upper edge of the hand near the wrist and lies above and a little behind the index finger, pointing to the upper right, clear of the navy handle. Same clean dark outlines and flat cel skin. No text."
+  }
+ ]
+}

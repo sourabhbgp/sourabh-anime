@@ -1,0 +1,87 @@
+{
+ "jobs": [
+  {
+   "id": "s5f-1b-arm",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-s5/s51b-master.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-s5/s51b-arm-1.png",
+   "prompt": "Edit image 1 in place. Keep everything identical and in the same place to the pixel (camera, room, door, desk, book, plate, light, colours, outlines, softness of the background) except THE ONE CHANGE: THE BOY is not touched at all. The girl stays small and a little soft, same size, same clothes, plait and ribbon as now. her hand with the ball has SUNK: that arm (at picture right) now hangs down almost straight, the ball held low beside her thigh; head a little lowered, eyes down, mouth small and closed. No text, no new objects. Every hand has one thumb and four fingers."
+  },
+  {
+   "id": "s5f-1b-turn",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-s5/s51b-master.png",
+    "projects/reel16-kitne-aaye/board/refs/s5/sis-full-3-sk.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-s5/s51b-turn-1.png",
+   "prompt": "Edit image 1 in place. Keep everything identical and in the same place to the pixel (camera, room, door, desk, book, plate, light, colours, outlines, softness of the background) except THE ONE CHANGE: THE BOY is not touched at all. The girl stays small and a little soft, same size, same clothes, plait and ribbon as now. she has TURNED to leave: seen from three-quarter behind, body and feet turned to PICTURE RIGHT, face almost hidden, plait on her back, head low, the ball held low in the hand on the far side; she stands in the same place in the doorway. No text, no new objects. Every hand has one thumb and four fingers."
+  },
+  {
+   "id": "s5f-1b-out",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-s5/s51b-master.png",
+    "projects/reel16-kitne-aaye/board/refs/s5/sis-full-3-sk.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-s5/s51b-out-1.png",
+   "prompt": "Edit image 1 in place. Keep everything identical and in the same place to the pixel (camera, room, door, desk, book, plate, light, colours, outlines, softness of the background) except THE ONE CHANGE: THE BOY is not touched at all. The girl stays small and a little soft, same size, same clothes, plait and ribbon as now. she is walking out of sight to PICTURE RIGHT: seen from behind and side, already half hidden behind the RIGHT door jamb, only her back half, plait and one bare foot still in the opening. The rest of the doorway is empty. No text, no new objects. Every hand has one thumb and four fingers."
+  },
+  {
+   "id": "s5f-1b-empty",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-s5/s51b-master.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-s5/s51b-empty-1.png",
+   "prompt": "Edit image 1 in place. Keep everything identical and in the same place to the pixel (camera, room, door, desk, book, plate, light, colours, outlines, softness of the background) except THE ONE CHANGE: THE BOY is not touched at all. The girl, the ball and her shadow are GONE: the bright doorway is empty, plain warm wall, skirting, tiled floor and the warm light patch go on where she stood, just as soft as now. No text, no new objects. Every hand has one thumb and four fingers."
+  },
+  {
+   "id": "s5f-1b-eyes",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-s5/s51b-master.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-s5/s51b-eyes-1.png",
+   "prompt": "Edit image 1 in place. Keep everything identical and in the same place to the pixel (camera, room, door, desk, book, plate, light, colours, outlines, softness of the background) except THE ONE CHANGE: only the features of the BOY'S FACE change; his head, hair, neck, shoulders, body and hands stay exactly where they are, and the girl is not touched. The gold eye stays at picture left, the brown one at picture right, dry eyes, no tears. his EYES have come up a little from the page and look straight ahead at nothing, past the camera at picture left, lids still heavy; inner ends of the brows still up; lips just apart. No text, no new objects. Every hand has one thumb and four fingers."
+  },
+  {
+   "id": "s5f-1b-lips",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-s5/s51b-master.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-s5/s51b-lips-1.png",
+   "prompt": "Edit image 1 in place. Keep everything identical and in the same place to the pixel (camera, room, door, desk, book, plate, light, colours, outlines, softness of the background) except THE ONE CHANGE: only the features of the BOY'S FACE change; his head, hair, neck, shoulders, body and hands stay exactly where they are, and the girl is not touched. The gold eye stays at picture left, the brown one at picture right, dry eyes, no tears. his LIPS are now shut and pressed together, flat, corners a little down; eyes look straight ahead at nothing, lids heavy, inner ends of the brows still up. No text, no new objects. Every hand has one thumb and four fingers."
+  },
+  {
+   "id": "s5f-1b-lids",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-s5/s51b-master.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-s5/s51b-lids-1.png",
+   "prompt": "Edit image 1 in place. Keep everything identical and in the same place to the pixel (camera, room, door, desk, book, plate, light, colours, outlines, softness of the background) except THE ONE CHANGE: only the features of the BOY'S FACE change; his head, hair, neck, shoulders, body and hands stay exactly where they are, and the girl is not touched. The gold eye stays at picture left, the brown one at picture right, dry eyes, no tears. his EYES ARE CLOSED, lids lowered softly, a calm downward lash line, not squeezed; inner ends of the brows still up; lips shut, flat, corners a little down. No text, no new objects. Every hand has one thumb and four fingers."
+  },
+  {
+   "id": "s5f-1b-sink1",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-s5/s51b-master.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-s5/s51b-sink1-1.png",
+   "prompt": "Edit image 1 in place. Keep everything identical and in the same place to the pixel (camera, room, door, desk, book, plate, light, colours, outlines, softness of the background) except THE ONE CHANGE: he lets the breath out: the boy's SHOULDERS and chest sink a little (about a tenth of his head height) and the collar and sleeves go down with them. His head and face, both hands and the book stay exactly where they are. The girl is not touched. No text, no new objects. Every hand has one thumb and four fingers."
+  },
+  {
+   "id": "s5f-1b-sink2",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-s5/s51b-master.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-s5/s51b-sink2-1.png",
+   "prompt": "Edit image 1 in place. Keep everything identical and in the same place to the pixel (camera, room, door, desk, book, plate, light, colours, outlines, softness of the background) except THE ONE CHANGE: he has let all the breath out: the boy's SHOULDERS and chest have sunk clearly (about a fifth of his head height), shoulders rounded and low, collar and sleeves lower with them. His head and face, both hands and the book stay exactly where they are. The girl is not touched. No text, no new objects. Every hand has one thumb and four fingers."
+  }
+ ]
+}

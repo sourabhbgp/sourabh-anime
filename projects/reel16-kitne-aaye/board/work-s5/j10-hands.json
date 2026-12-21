@@ -1,0 +1,41 @@
+{
+ "jobs": [
+  {
+   "id": "s5f-53-left",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-s5/out/s53-both.png",
+    "projects/reel16-kitne-aaye/board/work-s5/out/s53-lean.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-s5/s53-left-1.png",
+   "prompt": "Edit image 1 in place. Keep everything identical and in the same place to the pixel (both heads and faces, hair, bodies, clothes, the bat and its lean, wall, door frame, light, colours, outlines) except THE ONE CHANGE: the girl's RIGHT arm (the far one, lower fist) is not on the bat yet: it hangs down at her side again at picture left of her body, hand open and empty beside her trousers. Her LEFT hand (upper fist) stays closed on the handle exactly as it is. The bare navy handle shows between her fist and his hand. He is not touched. Every hand has one thumb and four fingers. Nobody touches the blade. No text, no new objects."
+  },
+  {
+   "id": "s5f-53-open",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-s5/out/s53-both.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-s5/s53-open-1.png",
+   "prompt": "Edit image 1 in place. Keep everything identical and in the same place to the pixel (both heads and faces, hair, bodies, clothes, the bat and its lean, wall, door frame, light, colours, outlines) except THE ONE CHANGE: the girl's two fists on the handle, her arms and sleeves stay exactly as they are. Only his RIGHT hand and forearm change; his upper arm, sleeve and shoulder stay. his fingers have OPENED: the hand is still at the same place at the low end of the handle, but the four fingers are loosely straightened and no longer press on it, the thumb apart; the navy handle shows between them, he is about to let go. Every hand has one thumb and four fingers. Nobody touches the blade. No text, no new objects."
+  },
+  {
+   "id": "s5f-53-clear",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-s5/out/s53-both.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-s5/s53-clear-1.png",
+   "prompt": "Edit image 1 in place. Keep everything identical and in the same place to the pixel (both heads and faces, hair, bodies, clothes, the bat and its lean, wall, door frame, light, colours, outlines) except THE ONE CHANGE: the girl's two fists on the handle, her arms and sleeves stay exactly as they are. Only his RIGHT hand and forearm change; his upper arm, sleeve and shoulder stay. his hand has come OFF the handle: open and relaxed, fingers a little curved, about a finger's width of empty wall between his fingertips and the handle, at the same height; the low navy handle is now completely bare below her fists. Every hand has one thumb and four fingers. Nobody touches the blade. No text, no new objects."
+  },
+  {
+   "id": "s5f-53-low",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-s5/out/s53-both.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-s5/s53-low-1.png",
+   "prompt": "Edit image 1 in place. Keep everything identical and in the same place to the pixel (both heads and faces, hair, bodies, clothes, the bat and its lean, wall, door frame, light, colours, outlines) except THE ONE CHANGE: the girl's two fists on the handle, her arms and sleeves stay exactly as they are. Only his RIGHT hand and forearm change; his upper arm, sleeve and shoulder stay. his hand has let go and is SINKING: the forearm points down to picture right, the relaxed open hand hangs well below the handle, at the height of his belt, in front of his own thigh and clear of the bat; the low navy handle is completely bare below her fists. Every hand has one thumb and four fingers. Nobody touches the blade. No text, no new objects."
+  }
+ ]
+}

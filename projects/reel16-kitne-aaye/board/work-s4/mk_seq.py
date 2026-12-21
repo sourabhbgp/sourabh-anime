@@ -1,0 +1,11 @@
+from jl import *
+job('seq-t1','1:1',['frames/S4-hall-dusk.png','frames/S4-lead.png','frames/S4-lean.png','frames/S4-mummy.png','frames/S4-knitting.png'],f"""One storyboard sheet: eight tall 9:16 panels, four across and two down, thin white gutters, each panel a finished colour frame of the same film scene. {STYLE} Place: image 1, an Indian living room at dusk with a mustard sofa under a window (three views of one room). {BOY} (images 2 and 3) {MUM} (images 3 and 4) {KNIT} (image 5) In all panels he is at the left, she is at the right.
+Panel 1: the left view of image 1, soft background: the boy stands beside the sofa, seen from the hips up, a little from below, eyes one fifth from the top, head 29 percent of the panel width, left of centre, arms loose, looking down to the seat beside the camera; in the bottom right corner only the mother's two hands with the knitting, seen over her shoulder.
+Panel 2: the middle view of image 1, camera 45 degrees to his side: both on the sofa, knees up; he sits nearer on the middle seat, eyes on his own hands; she sits further and higher on the seat at the sofa arm and smiles at him, the window behind them.
+Panel 3: the same camera: he has slid low, his cheek lies on her upper arm, on the mustard sleeve, his whole weight in her; she looks at her knitting.
+Panel 4: very close on his face alone, 45 percent of the panel width, cheek on the mustard sleeve; the top edge cuts at her collar bone, her neck, chin and head are outside the picture; her braid and forearm at the right; his eyes lifted to the distance, lips parted for a breath.
+Panel 5: the same close camera: his cheek is a finger's width off the sleeve, lips pressed shut, eyes down.
+Panel 6: the camera of panel 2, closer, chest up: he sits up too straight, face to the front, a small closed cover smile, a hand's width of sofa back between them; she looks at him with a warm smile.
+Panel 7: the same picture: his small smile has fallen, heavy lids, eyes on nothing, shoulders still up; she looks down at the wool.
+Panel 8: the right view of image 1, low camera straight in front: the mother alone at the right, knees up, hands still, eyes lowered to the empty seat at the left. {G}""")
+write('seq')

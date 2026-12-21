@@ -1,0 +1,82 @@
+{
+ "_": "Scene 5, MEASURED from the stems of s5-r3.wav. SCENE seconds, 0.00 = the cut in; frame = round(s * 30). Word groups: audible start and end (28 dB under the line's loudest). Sounds: start, end, loudest moment.",
+ "length_s": 16.9,
+ "word_groups": {
+  "SISTER Bhaiya,": [
+   0.1,
+   0.61
+  ],
+  "SISTER ek over?": [
+   0.81,
+   1.48
+  ],
+  "BETA Dikhta nahi?": [
+   1.5,
+   2.13
+  ],
+  "BETA Padh raha hoon!": [
+   2.17,
+   3.18
+  ],
+  "BETA (caught breath in)": [
+   3.27,
+   3.65
+  ],
+  "BETA (slow breath out)": [
+   5.25,
+   6.24
+  ],
+  "SISTER Aapne bola tha,": [
+   9.84,
+   11.09
+  ],
+  "SISTER kisi ko nahi.": [
+   11.41,
+   12.29
+  ],
+  "BETA Tum 'kisi' thodi ho.": [
+   12.95,
+   14.38
+  ]
+ },
+ "sounds": {
+  "palms": [
+   {
+    "start": 14.45,
+    "end": 14.66,
+    "loudest": 14.47
+   }
+  ],
+  "sleeves": [
+   {
+    "start": 7.8,
+    "end": 8.02,
+    "loudest": 7.81
+   }
+  ],
+  "vessels": [
+   {
+    "start": 0.64,
+    "end": 4.2,
+    "loudest": 0.68
+   }
+  ]
+ },
+ "music": {
+  "piece": "the same, running on from scene 4",
+  "file at 0.00": 61.57,
+  "hidden join": "1.97 (file 63.54 to 78.41, 0.20 s crossfade, under the snap)",
+  "drawn level under the voice (dB)": {
+   "0.00": -24.3,
+   "1.30 to 3.30": -28,
+   "6.10 to 16.90": -23
+  },
+  "more": "stems-r3/music-with-4s-more.wav"
+ },
+ "plan_times_moved (plan > now)": {
+  "length": "16.90, as planned (507 frames)",
+  "all": "every cut stays: 3.20, 6.70, 9.60",
+  "moved": {},
+  "holds": "all as planned"
+ }
+}

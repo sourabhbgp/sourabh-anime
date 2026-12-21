@@ -1,0 +1,7 @@
+# Scene 4, round 2: `S4-r2.mp4`, `S4-r2-sound.mp4` (525 frames, 17.50 s, 1080x1920, cuts unchanged), `strip.jpg`, `TIMING.md`
+1. S4-1: him from the hips up, head with hair about 45 % of the width, eyes about 33 % down, arch and ajar door seen, room on the right; her hands and the ball are out. Enlarged 1.85x to 2.0x, same slow push.
+2. Blinks: S4-1 at 3.90 to 4.13, **not 3.3** (his question runs 2.73 to 3.80 without a gap); S4-4 at 14.20 to 14.57, slow, on the fallen smile. Lids drawn in code on the locked head, 0 image edits. In S4-1 the brows ease under the shut lids.
+3. Head off her sleeve: eyes drop 9.57, head moves 9.63 to 10.07, eased, on twos; her sleeve and arm glide with it. Sitting up: 5 drawings, 11.47 to 11.63. S4-5 window warmer, code only.
+4. Not asked, fixed: in S4-2 (5.20 to 6.47) his shoulder jumped in round 1 while his head sank; now it goes down with him.
+5. Checks: 0 flashes, 0 dropouts, no black or freeze, every frame moves, biggest brightness step 1.48 (346, his dark shirt), sound offset 0. Moves, mouths and lids looked at on enlarged crops, whole scene at phone size. One improvement round done (stray lines under his chin and at the sleeve, notch in his shoulder).
+6. Weak spots: 9.90 is the biggest step of the head move (change from drawing 3g to 3h); at 6.27 and 6.37 his back widens quickly and tiny line bits show on the sofa and by his cuff, 3 frames each; a few small hair and line crumbs at 11.47 to 11.60.

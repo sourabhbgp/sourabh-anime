@@ -14,3 +14,14 @@ Freesound HQ previews; new licence pages read on 2026-12-21 (CC0 1.0). Times are
 
 Voices: ElevenLabs (our plan), voices only, eleven_v4, voices from `brand/voice/cast.json`; every take and its cost in `takes/log.jsonl`. The breaths and the yawn are voice takes. No sound effect comes from ElevenLabs.
 Rebuild: `build_s5.py`, checks `../s3/check345.py s5`.
+
+## Round 2 mix (`s5-r2.wav`, 2026-12-21): what changed
+| File | Source | Author | Use |
+|---|---|---|---|
+| src/fs-590171.mp3 | https://freesound.org/s/590171/ "Creaking in Room 8.wav" (CC0 1.0, page read 2026-12-21) | Greg_Surr | his chair as he gets up, 7.51 (file 0 to 0.50 s) |
+| ../music/src/schubert-d959-andantino-pitman.flac | as in ../s4/CREDITS.md, public domain | Schubert; Paul Pitman | runs on from scene 4: file 61.57 to 63.54, then 78.41 on |
+
+Vessels now 0.64 to 4.20 (file 4.25 s on); her sleeves 6.84 from fs-481075; the two-wheeler (fs-828204) is out. Rebuild: `build_s5_r2.py`, checks `../s3/check_r2.py s5`, piano level `../s3/curve_r2.py`.
+
+## Round 3 mix (`s5-r3.wav`, 2026-12-21, plan round 4)
+Out: the chair (fs-590171), the bat off the almirah (fs-368654), tick and toe (fs-735435), the grip creak (fs-734598). Left: room, crickets, vessels, her sleeves 7.80, her palms 14.45, the Schubert. Rebuild: `build_s5_r3.py`, checks `../s3/check_r3.py s5`.

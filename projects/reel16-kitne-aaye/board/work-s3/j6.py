@@ -1,0 +1,6 @@
+from common import *
+E="Edit image 1, a finished film frame. Keep the drawing exactly as it is, same framing, same size, same line, colours and night light: wall, chair, desk, the boy, the shawl and the man's head, body and his hand on the boy's shoulder do not move by a pixel. "
+jobs("j6",[
+("2-P5-t2","9:16",[W+"2-P6-t1.png",W+"2-P5-t1.png"],E+"This is the moment just BEFORE image 1: the green book is not shut yet. Only the reaching hand, its forearm and the book change, as in image 2: the picture-RIGHT half of the open book lies flat with its cream page and plain grey lines, the picture-LEFT half stands up straight, half folded over toward it, its green cover to the left, its pages to the right; the man's reaching hand pushes that standing cover gently from the left, fingers together behind it, thumb and four fingers seen. The man's OTHER hand stays resting on the boy's shoulder as in image 1. "+HANDS+" "+NEVER),
+("2-P7-t2","9:16",[W+"2-P7-t1.png",W+"2-P6-t1.png"],E+"ONE change: the open book is replaced by the SHUT green book of image 2, in exactly the same place, size and drawing as in image 2, but with no hand on it: plain green cover, spine at its picture-left side, cream page block toward us. The desk where the open left half lay is empty and plain. The boy's left hand stays where it is. "+HANDS+" "+NEVER),
+])

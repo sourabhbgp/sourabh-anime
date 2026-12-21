@@ -1,0 +1,13 @@
+# Reel 16 scenes 3, 4, 5: sound round 2 (2026-12-21). No picture yet. **Nobody has heard any of it by ear.**
+- **Hear:** `listen.html` (`s3-s4-s5-listen-r2.wav`, 53.9 s, NEW marked). Mixes `s3-r2.wav`, `../s4/s4-r2.wav`, `../s5/s5-r2.wav`, each with `-nomusic`, `stems-r2/`, `cues-*-r2.json`. Round 1 sound files are unchanged (checksums).
+- **Papa "Ab so jao, Sourabh.":** `papa-naam-2`, same tag and warmth as `papa-jao-5`; the name was clearest in this take.
+- **Snap:** new, because `beta-snap-4` raised his voice twice. "Dikhta nahi?" from `beta-snap-8`, "Padh raha hoon" from `beta-snap-6`, joined at the pause: up once, then about 3 dB down. Take 8 alone was heard as "badh" on a phone. **Listen for the join (2.13 to 2.17).**
+- **"Tum 'kisi' thodi ho":** `beta-kisi-9`: low, sinking, a little breathy but voiced. "Ab khelne..." stays `beta-mann-2`: same low tone. **Breaths:** caught `beta-saans-1`, slow out `beta-saans-2` (0.99 s, plan 1.1).
+- **Lengths:** 13.60 / 17.50 / 16.80, all as planned; no cut moves. Scene 3 changes only in Papa's line (name 2.46 to 2.98).
+- **Scene 5 moved, plan > now:** snap 1.55 to 3.15 > 1.50 to 3.18; toe 10.15 > 10.27 and palms 12.95 > 13.30 (both off a word: **the picture should follow or say no**). The rest is within 0.06 s, but the breath out ends 5.96 (6.05). List: `moves345-r2.json`.
+- **Music: no hole, no jump.** Half seconds against the drawn line: scene 5 +2.2 to -3.5 dB, scene 4 +3.5 to -5.9 (its own quiet bars, as in round 1; same to the sample until 14.20). Lowest -31 under the snap. Step at the scene join 0.0006 (usual 0.0035). Its thinnest half second (0.5, under her "Bhaiya, ek over?") only equals the room on a phone.
+- **One hidden join** at 1.97, under the snap (file 63.54 to 78.41): straight on, a hard chord fell between "Aapne bola tha" and "kisi ko nahi". 4 s more music: `../s5/stems-r2/music-with-4s-more.wav`.
+- **Loudness:** -16.0 / -15.7 / -15.3 LUFS, true peak -1.9 dBTP.
+- **Read-back, full and phone:** scenes 3 and 5 every word right in the final mixes. **"Aa jayega" (scene 4, audio unchanged) slipped to "Aaj aayega" in 2 of 16 new cuts, both phone.** Not certain on a phone: please listen.
+- **Listen for:** his chair at 7.51 (tagged creak, must not sound like more than a seat giving); the breaths (tired, not fright or sob); the washing-up until 4.2.
+- **Credits used:** 343 this round (limit 1,500), 1,537 in all; about 6,900 left until 28 Dec. New sound: one CC0 creak, in `../s5/CREDITS.md`.

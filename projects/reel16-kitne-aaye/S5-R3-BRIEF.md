@@ -1,0 +1,20 @@
+# Reel 16, scene 5 round 3: the anger must cool like a real person's (2026-12-21)
+Worker agents: never call the advisor, start no other agents; stuck = write it down and stop. Commit nothing, post nothing. Paths from `projects/reel16-kitne-aaye/`. SAFETY block of `script/script-v8.txt` binds.
+**Read first:** the last entries of `DECISIONS-S3-S5.md` (Sourabh's words). His fault with round 1, heard as sound only: angry in one second, fine in the next.
+**Why it fails (orchestrator):** the guilt lives only in a face, so in sound it is 2.2 s of empty room; then "Tum 'kisi' thodi ho" comes warm with a smile in it; no music ties the two; and S5-2 is seen from the sister's side, not his.
+## What must be true in round 3
+1. All five lines and the snap stay, words unchanged. Length 17.0 s at most. Nothing crammed: if time is needed, take it from handling the bat, never from the cooling down.
+2. The snap is a worn-out boy whose voice gets away from him: careless, raised once, falling. Never a scolding, never rage.
+3. One line of feeling, no switch: tight > voice slips > he hears himself > shame > quiet, heavy care. He is never "fine", no smile in voice or face at "Tum 'kisi' thodi ho"; "Ab khelne ka mann nahi karta" sits in the same low tone.
+4. The cooling is HEARD: his own caught breath, a slow breath out, the chair as he gets up. Seen: some time has plainly passed before he stands with the bat (your choice how; not a dissolve on a locked frame).
+5. We are with HIM: his face or what he sees from where he is, in every shot. No shot from her side looking at him. His sight of her back, or of the empty bright doorway, is the picture that turns him.
+6. Music: the Schubert goes on from scene 4 without a hole, lowest under the snap (the line itself stays dry and clear), comes back slowly while he hears himself, stays low and level to the end. No swell at the grip: nothing may read as a farewell. Ramps 2.5 to 3 s, never a jump.
+7. Kept: full plate on his desk, feet flat on the floor at the almirah, the exact grip, he looks at nobody's face, dry eyes, no footsteps, thud, heartbeat, sting.
+## Director writes
+`director/PLAN-S5-R3.md` (max 80 lines, complete, replaces R2: shot table, framing numbers, holds, music line, voice notes, joins to scenes 4 and 6, SAFETY check, plain words for Sourabh in max 6 short lines), `director/CAST-S5-R3.md` ONLY if a sheet changes (say for each of the four "Scene 5" sheets and `S3-room`: still right, or what must change), and `script/script-v9.txt` = v8 + the name in scene 3 + the new SEE lines of scene 5 + header fixed ("Named once"). LAST `director/PLAN-S5-R3.DONE`. Reply only with the paths.
+## Sound does (agent r16-sound)
+- **Now, without waiting:** voice takes, 3 each, matched to the approved tone: PAPA "Ab so jao, Sourabh." (same sleepy warmth as `papa-jao-5`, the name said the way a father says it, read back must hear "Sourabh"); BETA snap, only if `beta-snap-4` is a scolding and not a slip; BETA "Tum 'kisi' thodi ho." low, heavy, ashamed; BETA "Ab khelne..." only if it no longer sits in the same tone; BETA caught breath, slow breath out. Say credits used; stay under 1,500.
+- **After `director/PLAN-S5-R3.DONE`:** scene 5 mix `sound/s5/s5-r2.wav`; scene 3 with the new line `sound/s3/s3-r2.wav` (no other change, no cut moves); scene 4 only its ending, so that the music runs on: `sound/s4/s4-r2.wav`. No-music versions, stems and `cues-*-r2.json` with each. Old files stay untouched.
+- **One listen file** `sound/s3/s3-s4-s5-listen-r2.wav` (last 6 s of scene 2, then 3, 4, 5, complete) and the page `sound/s3/listen.html` rebuilt on it, new lines marked, romanized Hindi, no em-dashes.
+- Check on the joined file: the music has no hole and no jump from scene 4's piano entry to the end of scene 5 (level curve, numbers in the report); every word read back, full and phone version.
+- LAST `sound/s3/REPORT-R2.md` (max 15 lines: picks, moved times against the plan, lengths, credits, what nobody has heard by ear). Reply only with that path.
