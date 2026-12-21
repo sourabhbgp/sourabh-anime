@@ -1,5 +1,5 @@
 {
- "title": "Reel 16 Kitne aaye: hook",
+ "title": "Reel 16 Kitne aaye",
  "fps": 30,
  "note": "Hook only (0:00 to 0:04). Spec: director/PLAN-HOOK.md.",
  "cuts": [
@@ -8,6 +8,149 @@
    "refs": true,
    "secs": 0,
    "panels": [
+    {
+     "img": "frames/S3-lead-states.png",
+     "name": "Scene 3: The son, a little worse in scenes 3, 4 and 5",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S3",
+      "S4",
+      "S5"
+     ],
+     "note": "Three columns, left to right scene 3, 4, 5: head at rest on top, body of that scene below. Tired, never ill. He hides it."
+    },
+    {
+     "img": "frames/S3-lead-desk.png",
+     "name": "Scene 3: The son on his chair, the shawl",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S3"
+     ],
+     "note": "The cover, the reach up to Papa, shawl back on, turned to the door; his hand on the book."
+    },
+    {
+     "img": "frames/S3-papa-night.png",
+     "name": "Scene 3: Papa, half asleep at 1:40",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S3"
+     ],
+     "note": "Creased pale grey-blue kurta, hair flat on one side. Three bodies, five heads, eyes always down."
+    },
+    {
+     "img": "frames/S3-room.png",
+     "name": "Scene 3: His room at night, two views",
+     "kind": "place",
+     "aspect": "1:1",
+     "scenes": [
+      "S3",
+      "S5"
+     ],
+     "note": "New place, empty: from the door toward the desk; from the left end of the desk toward the door."
+    },
+    {
+     "img": "frames/S3-desk-top.png",
+     "name": "Scene 3: His desk from his own eyes",
+     "kind": "place",
+     "aspect": "9:16",
+     "scenes": [
+      "S3"
+     ],
+     "note": "The green book in three states and the test sheet, corner empty (the red 51/100 is added in code, like the 82/100)."
+    },
+    {
+     "img": "frames/S4-lead.png",
+     "name": "Scene 4: The son: he asks Mummy, he turns to go",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S4"
+     ],
+     "note": "Standing to ask, turned to go, five expressions."
+    },
+    {
+     "img": "frames/S4-mummy.png",
+     "name": "Scene 4: Mummy knitting on the sofa",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S4"
+     ],
+     "note": "Sitting with the needles, her hands from above her shoulder, three heads."
+    },
+    {
+     "img": "frames/S4-lean.png",
+     "name": "Scene 4: His head on her shoulder",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S4"
+     ],
+     "note": "Five poses of the two, and the close of his face on her sleeve."
+    },
+    {
+     "img": "frames/S4-knitting.png",
+     "name": "Scene 4: The sweater, nearly done",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S4"
+     ],
+     "note": "The front piece in her hands, three needle positions; the finished back piece folded."
+    },
+    {
+     "img": "frames/S4-hall-dusk.png",
+     "name": "Scene 4: The hall at dusk, three views",
+     "kind": "place",
+     "aspect": "16:9",
+     "scenes": [
+      "S4"
+     ],
+     "note": "Last grey-gold light in the window, lamp just on. Toward the arch; the sofa from his side; the sofa from the front."
+    },
+    {
+     "img": "frames/S5-lead-poses.png",
+     "name": "Scene 5: The son: desk, almirah, kneeling",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S5"
+     ],
+     "note": "His five bodies of scene 5."
+    },
+    {
+     "img": "frames/S5-sister-night.png",
+     "name": "Scene 5: Little sister in her nightsuit",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S5"
+     ],
+     "note": "Pale yellow dotted nightsuit, the yellow-green tennis ball. Her bodies and four heads."
+    },
+    {
+     "img": "frames/S5-grip.png",
+     "name": "Scene 5: Her two fists on the bat",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S5"
+     ],
+     "note": "The exact grip, three views. It comes back in the last picture of the reel."
+    },
+    {
+     "img": "frames/S5-places-night.png",
+     "name": "Scene 5: The passage and his room, tonight",
+     "kind": "place",
+     "aspect": "1:1",
+     "scenes": [
+      "S5"
+     ],
+     "note": "The passage at night with the bat on the almirah; his room with tonight's full plate."
+    },
     {
      "img": "frames/S0-sister.png",
      "name": "Little sister",
@@ -809,6 +952,149 @@
      "img": "frames/S2-P-breath-r1.png",
      "name": "One breath",
      "note": "Fix round 1: Built from the clean slide-end, shawl only (A3). peak of 17.85 to 18.85 (builder: 4 in-betweens = blends of the lift). Shoulders and shawl up 1 % by code; head, hands, plate fixed. Spec: director/PLAN-S2-R3b.md. Build notes: work-s2r3b/r1/ (1x stills in out/, layers in layers/)."
+    }
+   ]
+  },
+  {
+   "id": "S3-1",
+   "secs": 2.8,
+   "panels": [
+    {
+     "img": "frames/S3-1.png",
+     "name": "His desk, the 51/100, he hides it",
+     "note": "Not drawn yet: waits for the characters and places of this scene."
+    }
+   ]
+  },
+  {
+   "id": "S3-2",
+   "secs": 8.2,
+   "panels": [
+    {
+     "img": "frames/S3-2.png",
+     "name": "Papa... agar nahi hua toh?",
+     "note": "Not drawn yet: waits for the characters and places of this scene."
+    }
+   ]
+  },
+  {
+   "id": "S3-3",
+   "secs": 2.6,
+   "panels": [
+    {
+     "img": "frames/S3-3.png",
+     "name": "Alone, his mouth still open",
+     "note": "Not drawn yet: waits for the characters and places of this scene."
+    }
+   ]
+  },
+  {
+   "id": "S4-1",
+   "secs": 4.9,
+   "panels": [
+    {
+     "img": "frames/S4-1.png",
+     "name": "Scene 4, picture 1",
+     "note": "Not drawn yet: waits for the characters and places of this scene."
+    }
+   ]
+  },
+  {
+   "id": "S4-2",
+   "secs": 2.35,
+   "panels": [
+    {
+     "img": "frames/S4-2.png",
+     "name": "Scene 4, picture 2",
+     "note": "Not drawn yet: waits for the characters and places of this scene."
+    }
+   ]
+  },
+  {
+   "id": "S4-3",
+   "secs": 4.15,
+   "panels": [
+    {
+     "img": "frames/S4-3.png",
+     "name": "Scene 4, picture 3",
+     "note": "Not drawn yet: waits for the characters and places of this scene."
+    }
+   ]
+  },
+  {
+   "id": "S4-4",
+   "secs": 3.7,
+   "panels": [
+    {
+     "img": "frames/S4-4.png",
+     "name": "Scene 4, picture 4",
+     "note": "Not drawn yet: waits for the characters and places of this scene."
+    }
+   ]
+  },
+  {
+   "id": "S4-5",
+   "secs": 2.4,
+   "panels": [
+    {
+     "img": "frames/S4-5.png",
+     "name": "Scene 4, picture 5",
+     "note": "Not drawn yet: waits for the characters and places of this scene."
+    }
+   ]
+  },
+  {
+   "id": "S5-1a",
+   "secs": 3.65,
+   "panels": [
+    {
+     "img": "frames/S5-1a.png",
+     "name": "Bhaiya, ek over? He snaps",
+     "note": "Not drawn yet: waits for the characters and places of this scene."
+    }
+   ]
+  },
+  {
+   "id": "S5-1b",
+   "secs": 2.1,
+   "panels": [
+    {
+     "img": "frames/S5-1b.png",
+     "name": "The guilt",
+     "note": "Not drawn yet: waits for the characters and places of this scene."
+    }
+   ]
+  },
+  {
+   "id": "S5-2",
+   "secs": 2.2,
+   "panels": [
+    {
+     "img": "frames/S5-2.png",
+     "name": "He takes the bat down",
+     "note": "Not drawn yet: waits for the characters and places of this scene."
+    }
+   ]
+  },
+  {
+   "id": "S5-3",
+   "secs": 4.8,
+   "panels": [
+    {
+     "img": "frames/S5-3.png",
+     "name": "Tum 'kisi' thodi ho",
+     "note": "Not drawn yet: waits for the characters and places of this scene."
+    }
+   ]
+  },
+  {
+   "id": "S5-4",
+   "secs": 3.55,
+   "panels": [
+    {
+     "img": "frames/S5-4.png",
+     "name": "Ab khelne ka mann nahi karta",
+     "note": "Not drawn yet: waits for the characters and places of this scene."
     }
    ]
   }

@@ -1,0 +1,32 @@
+{
+ "jobs": [
+  {
+   "id": "s3-figS5-t1",
+   "aspect": "1:1",
+   "out": "projects/reel16-kitne-aaye/board/refs/s3/figS5-t1.png",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/s3/headS5-t2f.png",
+    "projects/reel16-kitne-aaye/board/frames/S1-lead.png"
+   ],
+   "prompt": "Character model sheet drawing, 2D TV anime, clean ink outlines, flat cel colour with one shade tone, plain light grey background (#DEDADA), even plain light. ONE boy of 18, the same person as image 1: exactly the same face, same spiky black hair, his picture-left eye golden yellow and his picture-right eye dark brown, never swapped, the same skin colour and the same tired eyes with the same shadow under them as image 1. Half figure from the top of the hair to the hips, whole hair inside the picture, three-quarter front view turned to picture right, normal adult proportions, head not too big. Navy t-shirt with mustard yellow collar and mustard yellow sleeve cuffs, dark charcoal jeans, bare forearms, nothing on his wrists. No shawl. POSE: he sits at the edge of a plain pale grey-green desk, both forearms on the desk top, one plain open book with grey lines instead of words in front of him. He has just snapped one raised word without looking up at anyone: both shoulders pulled up toward his ears, neck short and tense, jaw set with a small knot of muscle at the corner of the jaw, eyebrows drawn together but only a little lowered, mouth open on one loud short word with the upper teeth just seen, his eyes on the book. Irritated and worn out, not furious, not shouting at the viewer. The hand on the desk is half closed. Every hand has one thumb and four fingers and joins its own arm. Tired, never ill: no sunken cheeks, no sweat, no red in or around the eyes, no tears, no blush, no stoop, head not bowed. No other person, no text. The last attached image is the approved character sheet of the same boy, for face, hair and clothes only."
+  },
+  {
+   "id": "s3-book-half-t1",
+   "aspect": "1:1",
+   "out": "projects/reel16-kitne-aaye/board/refs/s3/book-half-t1.png",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/s3/book-open-t2.png"
+   ],
+   "prompt": "Edit image 1, a 2D anime prop drawing of an open green hard-cover textbook lying flat, seen by its reader from steeply above, on a flat magenta background. Same drawing style, ink line weight, colours, light and view; the spine fold stays exactly vertical at the middle of the picture. The LEFT half of the book stays exactly where it is, same size, same outline. CHANGE: the RIGHT half (its pages together with the back cover) is being closed: it is lifted on the spine fold like a door and stands up steeply, leaning over a little toward the left half. From above it is now a narrow tall shape directly beside the spine fold, about one third as wide as the left page, and we see mostly the outside of its plain dark olive green back cover, the cream page edges along its top and bottom rim. Right of it only magenta, where the right half lay before. The left page with its lines is still visible. Plain flat pure magenta background (#FF00FF), no shadow on the background, no hands, no text, no title, no paper sheet."
+  },
+  {
+   "id": "s3-book-shut-t1",
+   "aspect": "1:1",
+   "out": "projects/reel16-kitne-aaye/board/refs/s3/book-shut-t1.png",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/s3/book-open-t2.png"
+   ],
+   "prompt": "Edit image 1, a 2D anime prop drawing of an open green hard-cover textbook lying flat, seen by its reader from steeply above, on a flat magenta background. Same drawing style, ink line weight, colours, light and view; the spine fold stays exactly vertical at the middle of the picture. The LEFT half of the book stays exactly where it is, same size, same outline. CHANGE: the RIGHT half has been folded over completely onto the left half: the book is SHUT. Only one closed book is left, lying exactly where the LEFT half was, with exactly the left half's outline and size: tall and narrow, its plain dark olive green back cover facing up and filling it, the rounded spine at its right side along the old fold line, a thin rim of cream page edges showing along the left side and the bottom. The cover is plain: no title, no picture, no label. The whole right half of the picture is empty magenta. Plain flat pure magenta background (#FF00FF), no shadow on the background, no hands, no text, no title, no paper sheet."
+  }
+ ]
+}

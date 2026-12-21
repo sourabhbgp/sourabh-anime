@@ -1,0 +1,14 @@
+{
+ "jobs": [
+  {
+   "id": "s3-book-open-t2",
+   "aspect": "1:1",
+   "out": "projects/reel16-kitne-aaye/board/refs/s3/book-open-t2.png",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/s3/book-open-t1.png",
+    "projects/reel16-kitne-aaye/board/frames/S2-plate.png"
+   ],
+   "prompt": "Edit image 1, a 2D anime prop drawing of an open textbook on a flat magenta background. Same open book, same view from above, spine fold exactly vertical in the middle, same drawing style and ink line weight. CHANGE: (1) make the book taller: the whole open book is now slightly TALLER than wide (about 15 wide to 16 tall), both pages tall and narrow, still upright and symmetrical. (2) The cover rim is a dark muted olive green, the green of the book in image 2, not bright. (3) The printed lines are thinner, lighter warm grey, and more of them, about 24 rows on each page in two or three paragraphs, like a real textbook seen at reading distance, not real letters. (4) The small plant drawing in its thin frame stays on the right page, smaller and in light grey. Cream pages, one soft shade along the spine fold. Plain flat pure magenta background (#FF00FF), no shadow on it, the whole book inside the picture with a margin. No text, no hands."
+  }
+ ]
+}

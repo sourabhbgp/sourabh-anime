@@ -1,0 +1,46 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "down-a",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-s2r3b/r1/out/E3b-empty.png",
+    "projects/reel16-kitne-aaye/board/work-s2r3b/r1/out/E3b-down1.png"
+   ],
+   "prompt": "Image 1 is our film frame. Edit image 1 IN PLACE: keep everything else identical to image 1: the room, the camera, every line and colour, the light. Same TV-anime style as the images: clean dark ink outline, flat cel colour, one or two shade tones. No text, no letters, no numbers anywhere. This is the moment exactly HALFWAY between image 1 (arm up) and image 2 (arm sunk): CHANGE ONLY his RIGHT forearm and hand (picture left). The forearm has tipped halfway over to picture left and down: the same fist with the thumb still UP, its centre at 31 percent across and 45 percent down, the thumb tilted a little to the left, its tip at 38 percent down; the elbow low at 32 percent across and 59 percent down, as in the images. Same size of hand as in image 1. The shoulder and the shawl over it do not rise, drop or lean: the shawl's outer line from the neck to the elbow stays one clean smooth unbroken line; the bare forearm comes out of the shawl with NO blue cuff. His head, hair, face, eyes (down on the book), chest, other side, the plate, the book, the table and the empty room do not change. Where the arm was, draw the door frame, wall and purple floor tiles behind it, cleanly. The hand has one thumb and four fingers, complete, nothing cut. Everything not named stays exactly as in image 1, pixel for pixel. No steam, no clock, no pen, no loose paper, no cup, no phone, no other person.",
+   "out": "projects/reel16-kitne-aaye/video/s2r3d/work/art/down-a-1.png"
+  },
+  {
+   "id": "down-b",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-s2r3b/r1/out/E3b-down1.png",
+    "projects/reel16-kitne-aaye/board/work-s2r3b/r1/out/E3b-down2.png"
+   ],
+   "prompt": "Image 1 is our film frame. Edit image 1 IN PLACE: keep everything else identical to image 1: the room, the camera, every line and colour, the light. Same TV-anime style as the images: clean dark ink outline, flat cel colour, one or two shade tones. No text, no letters, no numbers anywhere. This is the moment exactly HALFWAY between image 1 (fist, thumb up) and image 2 (open hand hanging, almost on the table): CHANGE ONLY his RIGHT forearm and hand (picture left). The forearm has sunk halfway from image 1 to image 2: the hand at 25 percent across and 54 percent down, in the air over the floor tiles; the fist is OPENING, the four fingers half uncurled and loose, the palm turning DOWN, the back of the hand toward us and up, the thumb no longer up but relaxed beside the first finger on the picture-right side. Same size of hand as in the images. The shoulder and the shawl over it do not rise, drop or lean: the shawl's outer line from the neck to the elbow stays one clean smooth unbroken line; the bare forearm comes out of the shawl with NO blue cuff. His head, hair, face, eyes (down on the book), chest, other side, the plate, the book, the table and the empty room do not change. Where the arm was, draw the door frame, wall and purple floor tiles behind it, cleanly. The hand has one thumb and four fingers, complete, nothing cut. Everything not named stays exactly as in image 1, pixel for pixel. No steam, no clock, no pen, no loose paper, no cup, no phone, no other person.",
+   "out": "projects/reel16-kitne-aaye/video/s2r3d/work/art/down-b-1.png"
+  },
+  {
+   "id": "papa-half",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-s2r3b/r1/Papa-neutral.png",
+    "projects/reel16-kitne-aaye/board/work-s2r3b/r1/Papa-turn.png",
+    "projects/reel16-kitne-aaye/board/frames/S2-papa-days.png"
+   ],
+   "prompt": "Draw a full-figure cut-out of PAPA, exactly the man of the images: curly brown hair greying at the temple, thin glasses, moustache, slate sleeveless sweater over the striped shirt with sleeves rolled to the elbow, dark brown-black trousers, brown leather bag with its strap across his back hanging at his RIGHT hip, BROWN leather watch strap on his LEFT wrist, bare feet (no shoes, no socks), the same warm light. He is in the MIDDLE of turning around: image 1 is just before (he faces us), image 2 is just after (his back to us, leaving to picture left). In this drawing his body is turned THREE-QUARTER AWAY from us toward picture left: we see mostly his back and his left side, his head in profile looking to picture left. BOTH bare feet stand flat on the floor, the feet close together, pointing to picture left and a little away from us; standing upright, weight on both feet, no step yet. His LEFT arm (nearest to us) hangs relaxed with the BROWN watch, thumb and four fingers; the bag at his right hip shows behind his back at picture right. The whole man is visible from hair to toes, centred, same proportions as image 1, about 85 percent of the picture height. The WHOLE background is ONE completely flat pure bright green, hex 00FF00, no shadow, no gradient, no floor line. Same TV-anime style as the images: clean dark ink outline, flat cel colour, one or two shade tones. No text, no letters, no numbers anywhere.",
+   "out": "projects/reel16-kitne-aaye/video/s2r3d/work/art/papa-half-1.png"
+  },
+  {
+   "id": "papa-walk",
+   "aspect": "16:9",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-s2r3b/r1/Papa-turn.png",
+    "projects/reel16-kitne-aaye/board/work-s2r3b/r1/Papa-neutral.png",
+    "projects/reel16-kitne-aaye/board/frames/S2-papa-days.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/video/s2r3d/work/art/papa-walk-1.png",
+   "prompt": "A walk sheet: THREE full-figure drawings side by side, same size, same floor height, wide gaps between them, of PAPA, exactly the man of the images: curly brown hair greying at the temple, thin glasses, moustache, slate sleeveless sweater over the striped shirt with sleeves rolled to the elbow, dark brown-black trousers, brown leather bag with its strap across his back hanging at his RIGHT hip, BROWN leather watch strap on his LEFT wrist, bare feet (no shoes, no socks), the same warm light. All three are seen from behind and a little from his left, walking slowly away toward picture LEFT, exactly the view of image 1 (image 1 is cut by the picture edge: here he is COMPLETE, head in lost profile to the left, both arms, both legs). One calm step in order: LEFT drawing = exactly the pose of image 1: front foot flat on the floor, the back foot pushing off with the heel up and toes on the floor. MIDDLE drawing = the passing moment: he stands on that same front foot, straight leg, flat on the floor right under his body, the other knee bent, its foot just off the floor passing beside the standing ankle. RIGHT drawing = the next step: the other foot has landed in front to picture left, flat, and the foot he stood on is now the back foot, its heel just lifting. Arms hang and swing only a little. Each figure whole from hair to toes, 88 percent of the picture height. The WHOLE background is ONE completely flat pure bright green, hex 00FF00, no shadow, no gradient, no floor line. Same TV-anime style as the images: clean dark ink outline, flat cel colour, one or two shade tones. No text, no letters, no numbers anywhere."
+  }
+ ]
+}

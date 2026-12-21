@@ -1,0 +1,89 @@
+{
+ "_": "Scene 3, MEASURED from the stems of s3-r1.wav. SCENE seconds, 0.00 = the cut in; frame = round(s * 30). Word groups: audible start and end (28 dB under the line's loudest). Sounds: start, end, loudest moment.",
+ "length_s": 13.6,
+ "word_groups": {
+  "PAPA Ab so jao,": [
+   1.5,
+   2.21
+  ],
+  "PAPA beta.": [
+   2.46,
+   2.91
+  ],
+  "PAPA (yawn)": [
+   3.61,
+   4.21
+  ],
+  "BETA Papa...": [
+   4.35,
+   4.97
+  ],
+  "BETA agar nahi hua toh?": [
+   5.86,
+   7.41
+  ],
+  "PAPA Aisa sochte bhi nahi.": [
+   7.84,
+   9.49
+  ],
+  "PAPA Tum kar loge.": [
+   9.95,
+   11.03
+  ]
+ },
+ "sounds": {
+  "book-drag": [
+   {
+    "start": 1.88,
+    "end": 2.35,
+    "loudest": 2.14
+   }
+  ],
+  "book-shut": [
+   {
+    "start": 9.52,
+    "end": 9.89,
+    "loudest": 9.72
+   }
+  ],
+  "chair": [
+   {
+    "start": 3.46,
+    "end": 3.79,
+    "loudest": 3.5
+   }
+  ],
+  "cloth": [
+   {
+    "start": 5.0,
+    "end": 5.5,
+    "loudest": 5.24
+   },
+   {
+    "start": 7.96,
+    "end": 8.41,
+    "loudest": 8.18
+   }
+  ],
+  "finger": [
+   {
+    "start": 0.46,
+    "end": 0.9,
+    "loudest": 0.65
+   }
+  ]
+ },
+ "music": null,
+ "plan_times_moved (plan > now)": {
+  "length": "13.60, as planned",
+  "all": "every cut stays (2.80, 11.00)",
+  "moved": {
+   "his question ends": "7.75 > 7.41",
+   "Papa's smile": "7.90 > 7.55",
+   "Aisa sochte bhi nahi": "8.15 to 9.35 > 7.84 to 9.49",
+   "shawl edge goes up": "8.25 to 8.60 > 7.95 to 8.30",
+   "Tum kar loge": "9.95 to 10.80 > 9.95 to 11.03"
+  },
+  "holds": "question hangs 7.41 to 7.84 (0.43, plan 0.40); alone 11.03 to 13.60; book 9.45 / 9.60 / 9.75 unchanged"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "jobs": [
+  {
+   "id": "s3-papa-c-t3",
+   "aspect": "2:3",
+   "out": "projects/reel16-kitne-aaye/board/refs/s3/papa-c-t3.png",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/s3/papa-c-t2.png",
+    "projects/reel16-kitne-aaye/board/refs/s3/papa-b-t2.png"
+   ],
+   "prompt": "Edit image 1, a 2D anime model drawing of a man leaning over a desk. Everything stays at exactly the same place and size: head, face, hair, glasses, body, both arms, the grey block, the desk, the green book, same crop, same ink line weight, same light grey background. CHANGE only two things: (1) his RIGHT hand, the one lying flat on the green book: its thumb now shows, a natural thumb lying flat on the cover on the FAR side of the hand (above the index finger in the picture), a little spread from the index finger; the four fingers stay as they are, so the hand has exactly one thumb and four fingers. (2) the kurta colour becomes the pale grey-blue of the kurta in image 2, not violet. No text."
+  }
+ ]
+}

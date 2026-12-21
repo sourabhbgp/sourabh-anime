@@ -1,0 +1,115 @@
+{
+ "_": "Scene 5, MEASURED from the stems of s5-r1.wav. SCENE seconds, 0.00 = the cut in; frame = round(s * 30). Word groups: audible start and end (28 dB under the line's loudest). Sounds: start, end, loudest moment.",
+ "length_s": 16.3,
+ "word_groups": {
+  "SISTER Bhaiya,": [
+   0.1,
+   0.61
+  ],
+  "SISTER ek over?": [
+   0.81,
+   1.48
+  ],
+  "BETA Dikhta nahi?": [
+   1.55,
+   2.22
+  ],
+  "BETA Padh raha hoon!": [
+   2.56,
+   3.23
+  ],
+  "SISTER Aapne bola tha,": [
+   8.26,
+   9.53
+  ],
+  "SISTER kisi ko nahi.": [
+   9.82,
+   10.7
+  ],
+  "BETA Tum 'kisi' thodi ho.": [
+   10.95,
+   12.34
+  ],
+  "BETA Ab khelne ka mann nahi karta.": [
+   12.96,
+   14.72
+  ]
+ },
+ "sounds": {
+  "bat-slide": [
+   {
+    "start": 6.03,
+    "end": 6.54,
+    "loudest": 6.39
+   }
+  ],
+  "grip": [
+   {
+    "start": 13.74,
+    "end": 13.98,
+    "loudest": 13.93
+   }
+  ],
+  "palms": [
+   {
+    "start": 12.36,
+    "end": 12.57,
+    "loudest": 12.38
+   }
+  ],
+  "tick": [
+   {
+    "start": 6.65,
+    "end": 6.85,
+    "loudest": 6.66
+   }
+  ],
+  "toe": [
+   {
+    "start": 8.05,
+    "end": 8.23,
+    "loudest": 8.07
+   }
+  ],
+  "two-wheeler": [
+   {
+    "start": 6.84,
+    "end": 8.57,
+    "loudest": 7.3
+   }
+  ],
+  "vessels": [
+   {
+    "start": 0.53,
+    "end": 1.2,
+    "loudest": 0.97
+   }
+  ]
+ },
+ "music": null,
+ "plan_times_moved (plan > now)": {
+  "length": "16.00 > 16.30 (489 frames)",
+  "all": "S5-1a from 1.20 to its end, S5-1b and S5-2: +0.40 (snap itself +0.30)",
+  "moved": {
+   "snap": "1.25 to 2.85 > 1.55 to 3.23",
+   "shoulders up": "1.20 > 1.50",
+   "cut to S5-1b": "3.25 > 3.65",
+   "cut to S5-2": "5.35 > 5.75",
+   "bat drawn": "5.60 to 6.05 > 6.00 to 6.50",
+   "cut to S5-3": "7.55 > 7.95",
+   "Aapne bola tha...": "7.85 to 9.85 > 8.26 to 10.70",
+   "her eyes to his face": "9.20 > 9.65",
+   "his half smile": "10.00 > 10.85",
+   "Tum 'kisi' thodi ho.": "10.10 to 11.50 > 10.95 to 12.34",
+   "he tips the handle": "11.00 > 11.85",
+   "she takes it": "11.50 to 11.75 > 12.35 to 12.60",
+   "her smile": "11.90 > 12.70",
+   "cut to S5-4": "12.05 > 12.75",
+   "Ab khelne ka...": "12.25 to 14.45 > 12.96 to 14.72",
+   "grip pushed": "13.05 to 13.50 > 13.75 to 14.20",
+   "his hand off / out": "13.90 / 14.15 > 14.30 / 14.45",
+   "blink / eyes down": "15.00 / 15.50 > 15.30 / 15.80"
+  },
+  "holds": "guilt 3.23 to 5.45 (2.22, plan 2.20); face after the slip 14.72 to 16.30 (1.58, plan 1.55); grip alone 14.45 to 16.30 (1.85, as planned)"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "jobs": [
+  {
+   "id": "s3-desk-t1",
+   "aspect": "9:16",
+   "out": "projects/reel16-kitne-aaye/board/refs/s3/desk-t1.png",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/frames/S1-props.png",
+    "projects/reel16-kitne-aaye/board/frames/S2-plate.png"
+   ],
+   "prompt": "2D TV anime prop drawing, clean dark ink outlines, flat cel colour with one shade tone, simplified detail, no text, no real letters, no hands, no people. In the drawing style of the attached images, but do NOT draw any object from them. PICTURE: the top of a student's study desk at night, seen from the eyes of the person sitting at it, looking steeply down (about 60 degrees). The desk top fills the whole picture edge to edge: plain pale grey-green laminate, very faint wear, no wood grain, empty. At the very bottom edge a thin worn front edge of the desk may show. At the top right corner, centred at 90 percent across and 14 percent down, only the round brass foot and the short lower stem of a small desk lamp, cut by the right edge; its shade is out of the picture and no wire is drawn. The lamp makes one soft warm pool of light in the upper middle and centre of the desk; toward all edges, most at the bottom left, the desk falls into deep blue night shadow, still readable. NOTHING else on the desk: no book, paper, pen, plate, cup, glass, clock, wire."
+  },
+  {
+   "id": "s3-book-open-t1",
+   "aspect": "1:1",
+   "out": "projects/reel16-kitne-aaye/board/refs/s3/book-open-t1.png",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/frames/S2-plate.png"
+   ],
+   "prompt": "2D TV anime prop drawing, clean dark ink outlines, flat cel colour with one shade tone, simplified detail, no text, no real letters, no hands, no people. Draw ONLY the open green hard-cover textbook at the right of image 1, the same book: dark green cover edge showing as a thin rim all round, cream page blocks, plain grey lines instead of words, one small framed plant drawing with roots on the right page. NEW VIEW: seen by its reader from steeply above, lying open and flat, exactly upright and symmetrical, not turned: spine fold exactly vertical in the middle, left page and right page the same size, outer sides vertical, both pages tall and narrow, the whole open book about as wide as it is tall. Light from the upper right. Plain flat pure magenta background (#FF00FF), no shadow on the background, the whole book inside the picture with a margin."
+  },
+  {
+   "id": "s3-sheet-t1",
+   "aspect": "9:16",
+   "out": "projects/reel16-kitne-aaye/board/refs/s3/sheet-t1.png",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/frames/S1-props.png"
+   ],
+   "prompt": "2D TV anime prop drawing, clean dark ink outlines, flat cel colour with one shade tone, simplified detail, no text, no real letters, no hands, no people. Draw ONLY the test sheet at the left of image 1, the same lined paper: cream paper, pale blue ruled lines, one thin blue margin line at the left, blue ink writing drawn as short wavy scribbles that are not real letters, small blue ticks in the margin, one soft fold across the middle, a little dog-ear at the bottom right corner. NEW SHAPE: a long narrow exam sheet, about twice as tall as wide, seen straight on, edges straight and upright. The upper right part of the sheet, from 28 percent of its width to its right edge and from the top edge down to one third of its height, stays completely EMPTY of writing and ticks (only the ruled lines): in those rows the scribbles are very short and stay beside the margin line at the left. Below that the scribble lines run normally. No number, no red, no circle anywhere. Plain flat pure magenta background (#FF00FF), no shadow."
+  }
+ ]
+}

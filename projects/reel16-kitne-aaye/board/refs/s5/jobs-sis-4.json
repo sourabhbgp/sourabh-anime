@@ -1,0 +1,41 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "sis-full-3",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/s5/sis-full-2.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/refs/s5/sis-full-3.png",
+   "prompt": "Edit image 1. Keep everything identical except what is named here: same girl, same line, flat cel colours, background, framing, sizes. THE ONLY CHANGE is in the FOURTH figure, the girl seen from behind at the far right: the ball is in the wrong hand. Take the ball out of the hand at picture-right and leave that hand empty, hanging loose beside her thigh. Put the ball into her OTHER hand, the one at picture-left (her LEFT hand, seen from behind): the arm hangs down and the fingers close round the same dull yellow-green tennis ball low beside her thigh, the back of the hand toward us. Only one ball for this figure. Each hand one thumb and four fingers. The first three figures stay exactly as they are. No text."
+  },
+  {
+   "id": "sis-stand-2",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/s5/sis-stand-1.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/refs/s5/sis-stand-2.png",
+   "prompt": "Edit image 1. Keep everything identical except what is named here: same girl, same line, flat cel colours, background, framing, sizes. THE ONLY CHANGE is the pocket on both girls: now a second round shape made of cloth sticks out above the pocket, this is wrong. Draw one ordinary patch pocket on the front of the top, a little stretched, with the tennis ball completely INSIDE it: the pocket cloth itself bulges out in one smooth round shape, a soft shade under the bulge, two or three small pull folds at its corners, the top edge of the pocket curved outward and nearly closed over the ball. NO circle, no line and no shape above the pocket's top edge: above it the plain dotted top is flat. Everything else, faces, hands, bat, feet, identical. No text."
+  },
+  {
+   "id": "sis-near-2",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/s5/sis-near-1.png",
+    "projects/reel16-kitne-aaye/board/refs/s5/sis-full-2.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/refs/s5/sis-near-2.png",
+   "prompt": "Edit image 1. Keep everything identical except what is named here: same girl, same line, flat cel colours, background, framing, sizes. The LEFT drawing stays exactly as it is. THE ONLY CHANGE is the RIGHT drawing: redraw the same girl, waist up, same size, now TURNED AWAY from us to look at something BEHIND her, deep in the background at picture left. Head, shoulders and chest have turned together: we see her from behind, three-quarter back view: the back of her right shoulder and upper back, the plait hanging down her back with the mustard ribbon, her right ear, and of her face only the cheek, the tip of the nose and the lashes of one open eye in a lost profile pointing to picture left and away from us. Her chin is lifted a little, she is alert, still. No pocket is visible. Her arms hang down. The ball is not visible. Clothes and hair as in image 2, fourth figure. No text."
+  },
+  {
+   "id": "sis-heads-3",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/s5/sis-heads-2.png",
+    "projects/reel16-kitne-aaye/board/refs/s5/sis-full-2.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/refs/s5/sis-heads-3.png",
+   "prompt": "Edit image 1. Keep everything identical except what is named here: same girl, same line, flat cel colours, background, framing, sizes. THE ONLY CHANGES, on all four heads: 1. the wide flat collar with two round flaps is removed; the nightsuit has the plain narrow round neckband of image 2, no collar flaps, no button. 2. a few thin soft loose strands of hair at the temple and at the nape, as in image 2, because the plait has loosened by night. All four faces, brows, eyes and mouths stay exactly as they are. No text."
+  }
+ ]
+}

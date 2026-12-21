@@ -1,3 +1,16 @@
+# UPDATE 2026-12-21, 14:30, third session (wins over everything below). START HERE on "resume"
+**Waiting for Sourabh: (1) his yes on 13 sheets in Studio, (2) his notes on the sound page.** `S3-lead-states` is already approved. He said he has "few feedback" to give: take ALL of it first.
+| Part | State | File |
+|---|---|---|
+| Script | v8 (51/100 as a glance, morning door); his Claude Doc in step | `script/script-v8.txt`, `script/V8-REPORT.md` |
+| Plans | scene 3 = R3 (13.6 s); 4 and 5 = R2; **`DECISIONS-S3-S5.md` wins over all plans** | `director/` |
+| 14 sheets | drawn, checked by me, in Studio (names "Scene N: ..."); weak spots in the reports | `board/REFS-S3.md`, `-S4`, `-S5` |
+| Sound 3, 4, 5 | mixed, NOT heard by him yet; "Aa jayega" uses the calm take, take D is lighter | `sound/s3/REPORT.md`, page http://127.0.0.1:8770/listen.html (`python3 scripts/serve_listen.py projects/reel16-kitne-aaye/sound/s3 8770`) |
+**Next, on his yes:** post the verdicts in Studio (memory `chat-approvals-into-studio`), then three artists on `ART-S3-S5-FRAMES-BRIEF.md` (herdr agents `r16-art3`, `-art4`, `-art5` are open and know their scene; `r16-sound` is open for sound notes). Then a fresh continuity checker over the stills of all three scenes, his yes, then builds one at a time.
+Images: up to 6 at once, 90 starts an hour for all agents (115 only for the refs batch); full again about 15:20.
+Open question to him: the sister's thumbs up inside the hug (scene 8), asked, not answered.
+**Keep the orchestrator's context small:** a checker agent looks at full-size pictures and writes a short verdict; I open only small copies (800 px or less). Do not read whole plans: agents read them.
+
 # UPDATE 2026-12-21, end of the second session (wins over everything below). START HERE on "resume"
 **Next session = scenes 3, 4 and 5 IN PARALLEL, frames and everything (Sourabh's plan).** He said yes to all three scenes ("everything looks okay"):
 - **The 51: SETTLED, it stays** (Sourabh: "if it is the mark then it's fine, you can keep it"). He had read it as days, so make it plainly marks: "51/100" on the same kind of sheet as the 82, a glance and not a 1.0 s hold. First small job: `PLAN-S3-R2.md` S3-1 and `CAST-S3-R2.md` get this.

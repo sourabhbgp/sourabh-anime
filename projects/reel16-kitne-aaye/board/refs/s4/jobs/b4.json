@@ -1,0 +1,22 @@
+{
+ "jobs": [
+  {
+   "id": "r16s4-lead-ask-t2",
+   "out": "projects/reel16-kitne-aaye/board/refs/s4/lead-ask-t2.png",
+   "aspect": "2:3",
+   "prompt": "Edit image 1, a 2D anime drawing of a tired boy standing, on plain light grey. Keep the boy at exactly the same place and size: same hair, head outline, face shape, skin, brown shadow under the eyes, t-shirt, arms, ink lines, flat colours. Two changes. (1) At the bottom the drawing is cut off: complete it down to the picture's bottom edge: both hands whole, loose and open, fingertips free, each with one thumb and four fingers, and the dark jeans down to mid thigh, on the same plain grey. (2) The eyes and brows: his head stays level, but his eyes are clearly lowered: upper lids heavy, both irises low in the eyes, looking DOWN to picture right at a seat beside us; the inner ends of both brows raised a little, a shy, tired, small asking look. Picture-left iris golden yellow, picture-right iris dark brown. Mouth stays closed. Eyes dry, no blush, no text.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/s4/src-ask-pad.png"
+   ]
+  },
+  {
+   "id": "r16s4-mum-hands-b-t2",
+   "out": "projects/reel16-kitne-aaye/board/refs/s4/mum-hands-b-t2.png",
+   "aspect": "1:1",
+   "prompt": "Edit image 1, a 2D anime drawing of a seated woman's lap and forearms. Keep everything exactly as it is, same place, lines and flat colours. Change only the empty open hand at the top: it has three fingers and a thumb; draw it as a complete relaxed open woman's hand with one thumb and FOUR fingers, the little finger added at the far side, slightly shorter and partly behind the ring finger, natural finger lengths, same size, wrist, bangle. No text.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/s4/mum-hands-b-t1.png"
+   ]
+  }
+ ]
+}

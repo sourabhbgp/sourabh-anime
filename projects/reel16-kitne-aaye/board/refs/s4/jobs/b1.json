@@ -1,0 +1,76 @@
+{
+ "jobs": [
+  {
+   "id": "r16s4-v1-t1",
+   "out": "projects/reel16-kitne-aaye/board/refs/s4/v1-t1.png",
+   "aspect": "9:16",
+   "prompt": "Redraw image 1, a rough layout, as one finished clean background: 2D anime film drawing for an Indian family story: clean dark ink outlines, flat cel colour with one shade tone, simple detail, same line weight as the reference images. No text, no letters, no logo. Image 2 is the same home, approved: same green metal almirah, same bat, same door, same curtain and window, same line and colour style. Keep every object of image 1 at exactly its place and size in the picture. The view: from the sofa, at a seated person's shoulder height, toward the cream-edged arch. Inside the arch at the left the green two-door almirah, the cricket bat lying flat on its top, its navy handle ending almost flush with the almirah's right edge. Right of it his brown wooden door in its frame, hinged at its right side, now only AJAR: nearly closed, the gap at its left just a hand's width, and in that narrow gap one strip of warm desk-lamp light on a cream wall; the rest of the arch space is dim cool grey. Right of the arch the grey-cream hall wall, a narrow framed flower picture seen very much from the side, then at the right edge the end of the cream curtain with green leaf twigs and a slice of the window with brown grille. At the lower right corner the mustard sofa we sit on: its back, its two seats and the far armrest running away from us toward the arch, tidy and simple in correct perspective. The floor is grey tiles only, no rug. The wall above the arch is one plain even wall up to the top edge. The middle of the picture stays clear and calm, a person will stand there later. Light: dusk, before dinner. The window holds the last grey-gold daylight: pale gold low on the sky, plain grey above; no orange, no pink, no violet, no blue night, no lit windows. Walls a soft fading grey, cool grey shadows in the corners. The ceiling lamp, out of the picture, is just switched on: one weak soft amber pool on the sofa seats, clearly weaker than the window. Nobody in the picture. No lamp, no ceiling, no television light, no table, no plate, book, cup, phone, paper, pen, clock, calendar, shawl, bag or cushion.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/s4/layout-v1.png",
+    "projects/reel16-kitne-aaye/board/frames/S2-view.png"
+   ]
+  },
+  {
+   "id": "r16s4-v2-t1",
+   "out": "projects/reel16-kitne-aaye/board/refs/s4/v2-t1.png",
+   "aspect": "9:16",
+   "prompt": "Redraw image 1, a rough perspective layout, as one finished clean background: 2D anime film drawing for an Indian family story: clean dark ink outlines, flat cel colour with one shade tone, simple detail, same line weight as the reference images. No text, no letters, no logo. Images 2 and 3 are the same living room, approved: take the sofa, the window with brown wooden frame and brown grille and the cream curtains with green leaf twigs from image 2, the line and flat cel colour style from image 3. Keep the perspective, places and sizes of image 1: the mustard three-seat sofa seen from its left end at 45 degrees, camera at 1 metre height; the middle seat nearer at the left and centre, the right-end seat farther at the right with the sofa's far armrest at the right edge, only a corner of the third seat at the lower left edge; soft rounded cushions and piping like image 2, never boxes. Behind the sofa back the wall, and in the upper right the grille window, with one cream curtain hanging at its left and one at its right running up out of the picture. In front of the sofa only grey floor tiles and the edge of the cream rug with small red-brown flowers at the bottom right. Light: dusk, before dinner. The window holds the last grey-gold daylight: pale gold low on the sky, plain grey above; no orange, no pink, no violet, no blue night, no lit windows. Walls a soft fading grey, cool grey shadows in the corners. The ceiling lamp, out of the picture, is just switched on: one weak soft amber pool on the sofa seats, clearly weaker than the window. Nobody in the picture. No lamp, no ceiling, no television light, no table, no plate, book, cup, phone, paper, pen, clock, calendar, shawl, bag or cushion.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/s4/layout-v2.png",
+    "projects/reel16-kitne-aaye/board/frames/S0-hall-sofa-day.png",
+    "projects/reel16-kitne-aaye/board/frames/S2-view.png"
+   ]
+  },
+  {
+   "id": "r16s4-mum-sit-t1",
+   "out": "projects/reel16-kitne-aaye/board/refs/s4/mum-sit-t1.png",
+   "aspect": "2:3",
+   "prompt": "2D anime film drawing for an Indian family story: clean dark ink outlines, flat cel colour with one shade tone, simple detail, same line weight as the reference images. No text, no letters, no logo. Character reference drawing on a plain light grey background, whole figure from head to toe, about 88 % of the picture height. The woman is Mummy exactly as in image 1: the same face, about 45, a clear adult, soft full cheeks, realistic eye size, fine lines only at the eye corners, small dark red bindi, red sindoor in the parting, dark hair with a few grey strands at the temples and loose fine strands, small gold ear studs, black bead chain with small gold beads, mustard yellow short-sleeved blouse, teal green saree with a mustard border. The saree end goes over her LEFT shoulder (picture right); her RIGHT shoulder and upper arm (picture left) show the mustard sleeve, and her loose thick braid lies forward over her RIGHT shoulder (picture left). No cardigan, no shawl. Image 2 is only her saree's skirt with the pleats and border and her bare feet. She sits seen straight from the front on one plain mustard sofa seat block, back upright, knees together, both bare feet flat on the floor. Her head is bent a little down to her knitting, eyes lowered and open on it, a content quiet face, lips closed. Both hands are low in her lap, knitting: one steel needle in each hand, the knob ends up and outward beside her wrists, the pointed tips DOWN and inward, crossing low over her lap. From the needles hangs a long wide maroon knitted piece, colour and stitches of image 3, a ribbed hem at its lower end: it falls over her RIGHT knee (picture left) down to mid shin. A small maroon ball of wool lies on the seat beside her LEFT hip (picture right); one single strand runs from the ball straight to the needles in her lap, nowhere near her neck. One thin gold bangle on each wrist. Every hand has exactly one thumb and four fingers, joined to its own wrist.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/s4/src-mummy-face.png",
+    "projects/reel16-kitne-aaye/board/refs/s4/src-saree-low.png",
+    "projects/reel16-kitne-aaye/board/refs/s4/src-knit-half.png"
+   ]
+  },
+  {
+   "id": "r16s4-mum-heads-t1",
+   "out": "projects/reel16-kitne-aaye/board/refs/s4/mum-heads-t1.png",
+   "aspect": "16:9",
+   "prompt": "2D anime film drawing for an Indian family story: clean dark ink outlines, flat cel colour with one shade tone, simple detail, same line weight as the reference images. No text, no letters, no logo. Expression sheet on a plain light grey background: the same woman three times side by side, head and shoulders, all three heads the same size, well apart, none cut. The woman is Mummy exactly as in image 1: the same face, about 45, a clear adult, soft full cheeks, realistic eye size, fine lines only at the eye corners, small dark red bindi, red sindoor in the parting, dark hair with a few grey strands at the temples and loose fine strands, small gold ear studs, black bead chain with small gold beads, mustard yellow short-sleeved blouse, teal green saree with a mustard border. The saree end goes over her LEFT shoulder (picture right); her RIGHT shoulder and upper arm (picture left) show the mustard sleeve, and her loose thick braid lies forward over her RIGHT shoulder (picture left). No cardigan, no shawl. In image 1 she laughs; here only her face changes. LEFT drawing: head turned to her right (toward picture left) and a little down, looking at someone sitting close beside her, a real small warm smile: lower lids pushed up, a small crinkle at the eye corners, eyes open, brows relaxed, lips closed, both corners up. MIDDLE drawing: face bent down a little, eyes lowered to the knitting in her lap, irises still visible, brows relaxed, content, the mouth a little open in soft everyday speech; caring, not searching, not stern. RIGHT drawing: head turned about 30 degrees to her right (toward picture left) and down, eyes lowered and open, looking at an empty seat beside her; the smile is almost but not fully gone, lips closed, the inner ends of the brows a little up: a small wondering, not worry, not fear, not sadness. All eyes dry, no tears, no red, no blush. No hands in the picture.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/s4/src-mummy-face.png"
+   ]
+  },
+  {
+   "id": "r16s4-mum-hands-a-t1",
+   "out": "projects/reel16-kitne-aaye/board/refs/s4/mum-hands-a-t1.png",
+   "aspect": "1:1",
+   "prompt": "2D anime film drawing for an Indian family story: clean dark ink outlines, flat cel colour with one shade tone, simple detail, same line weight as the reference images. No text, no letters, no logo. Close drawing on a plain light grey background, no head, no face, no neck in the picture. A seated woman's lap and forearms seen from just above her own shoulder, as she would see them if she turned her head aside: her body is outside the picture at the lower right, so both forearms come in from the lower right corner and reach toward the upper left, and her lap in a teal green saree with mustard border (image 1) stretches from the lower right toward the left. She sits facing picture left. Her RIGHT arm is the far, upper one; her LEFT arm is the near, lower one; the two thumbs face each other. Bare forearms, light brown skin as in image 3, one thin gold bangle on each wrist, the edge of a mustard short sleeve at the right edge. Both hands are knitting: one steel needle in each hand held like a pencil from above, knob ends up near the wrists, tips pointing down and inward to the lap where they cross. From the needles a wide maroon knitted piece, colour and stitches of image 2, falls over her knee toward picture left. One strand of maroon wool leaves the needles toward the top left edge. Every hand has exactly one thumb and four fingers, joined to its own wrist.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/s4/src-saree-low.png",
+    "projects/reel16-kitne-aaye/board/refs/s4/src-knit-half.png",
+    "projects/reel16-kitne-aaye/board/refs/s4/src-mummy-face.png"
+   ]
+  },
+  {
+   "id": "r16s4-knit-cross-t1",
+   "out": "projects/reel16-kitne-aaye/board/refs/s4/knit-cross-t1.png",
+   "aspect": "1:1",
+   "prompt": "2D anime film drawing for an Indian family story: clean dark ink outlines, flat cel colour with one shade tone, simple detail, same line weight as the reference images. No text, no letters, no logo. Prop reference drawing on a plain light grey background, no head, no face. A seated woman's lap seen straight from the front and low: both knees in a teal green saree with a mustard border (image 2), her two forearms coming in from the left and right edges, light brown skin as in image 3, one thin gold bangle on each wrist. Her hands hold two steel knitting needles low over the lap: knob ends up and outward beside her wrists, tips pointing down and inward, the tips crossing at the centre. From the needles hangs a nearly finished sweater FRONT in maroon wool, colour and stitches of image 1: a big flat piece, about six hands long and two and a half hands wide, falling over the lap and down in front of the shins; a ribbed hem at its bottom end; near the needles both side edges step inward for the armholes, so the top part is clearly narrower than the body. It is a flat unfinished front piece: no sleeves, no neck hole, not a sweater. A small maroon ball of wool, smaller than her fist, lies at the right on the seat beside her hip, one strand running from it to the needles. Every hand has exactly one thumb and four fingers, joined to its own wrist.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/s4/src-knit-half.png",
+    "projects/reel16-kitne-aaye/board/refs/s4/src-saree-low.png",
+    "projects/reel16-kitne-aaye/board/refs/s4/src-mummy-face.png"
+   ]
+  },
+  {
+   "id": "r16s4-knit-back-t1",
+   "out": "projects/reel16-kitne-aaye/board/refs/s4/knit-back-t1.png",
+   "aspect": "1:1",
+   "prompt": "2D anime film drawing for an Indian family story: clean dark ink outlines, flat cel colour with one shade tone, simple detail, same line weight as the reference images. No text, no letters, no logo. Prop reference drawing on a plain light grey background: on the same rounded mustard sofa armrest as in image 1, seen from the same angle, lies one finished knitted maroon piece, exactly the wool colour and stitches of image 1, folded in four into a neat flat square packet about two hands wide, the folded layers visible at its front edge, one ribbed hem edge visible. No needles, no ball of wool, no loose strand, no other cloth, no hands.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/s4/src-knit-half.png"
+   ]
+  }
+ ]
+}
