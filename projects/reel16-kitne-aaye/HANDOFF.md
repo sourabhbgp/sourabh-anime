@@ -1,18 +1,19 @@
 # UPDATE 2026-12-21, end of the second session (wins over everything below). START HERE on "resume"
-**Next session = scenes 3, 4 and 5 IN PARALLEL, frames and everything (Sourabh's plan).** He said yes to all three scenes ("apart from that, everything looks okay"); ONE open point:
-- **OPEN, settle it first (one short question): the 51 in scene 3.** He read it as "days remaining" and said it is not important. It is the boy's test score (82 in scene 1, now 51); that he misread it is itself a warning. Scene 4 needs it: "Abhi nahi aaya" is only a lie if we saw the result. My recommendation: keep the sheet but make it plainly marks ("51/100", same sheet as the 82), a glance and not a 1.0 s hold. If he still wants it out: he hides nothing, scene 3 opens on his face, and scene 4's lie must be shown in another way. Then the scene 3 director (or a small edit) updates `PLAN-S3-R2.md` S3-1.
+**Next session = scenes 3, 4 and 5 IN PARALLEL, frames and everything (Sourabh's plan).** He said yes to all three scenes ("everything looks okay"):
+- **The 51: SETTLED, it stays** (Sourabh: "if it is the mark then it's fine, you can keep it"). He had read it as days, so make it plainly marks: "51/100" on the same kind of sheet as the 82, a glance and not a 1.0 s hold. First small job: `PLAN-S3-R2.md` S3-1 and `CAST-S3-R2.md` get this.
+- **Why he hides it (he asked; keep this for acting and faces):** not fear of a scolding. At 82 Papa joked "baaki eighteen kahan gaye?"; at 51 he does not want to break their happiness and their trust ("Tum kar loge"). He does try to tell, twice, sideways: "agar nahi hua toh?" and the breath on Mummy's shoulder.
 ## State
 | Part | State | File |
 |---|---|---|
 | Hook, scenes 1, 2 | LOCKED, no queue, QA or fix unless he asks | `video/s2r3d/hook-s1-s2-r3d.mp4`, 48.87 s |
 | Script | v7 (Papa's breakdown in scene 8); words of scenes 3 to 5 unchanged | `script/script-v7.txt` |
-| Scenes 3, 4, 5 plans | round 2, told to him in plain words, OK except the 51; 14.0 / 17.5 / 16.0 s | `director/PLAN-S3-R2.md`, `-S4-R2`, `-S5-R2`, `CAST-*-R2.md`; decisions `DIRECTOR-S3-S5-REVISE.md` |
+| Scenes 3, 4, 5 plans | round 2, told to him in plain words, OK; 14.0 / 17.5 / 16.0 s | `director/PLAN-S3-R2.md`, `-S4-R2`, `-S5-R2`, `CAST-*-R2.md`; decisions `DIRECTOR-S3-S5-REVISE.md` |
 | Changes to SEE lines he was told | shawl slips and Papa lifts it back; scene 4 at dusk; tonight's full plate on his desk in scene 5 | not yet in the script: goes into v8 |
 | Ending | shown ONLY by the surroundings: no words, no text, no new people, almost no extra time; it may stay open. The morning door stays (Papa happy, ball, "Beta... subah ho gayi", palm on the door, silent cut to the photo; never opens) | ideas `script/CAUSE-IDEAS-R2.md`, blind test `qa/cause-test/` |
 | Ending, asked, NOT answered | the sister's thumbs up to Mummy inside the hug (0 s): my pick | ask again when v8 is shown |
 | Reel length | about 2:40 | |
 ## Order of work next session
-1. The 51 question. 2. `script/script-v8.txt`: the SEE changes above, the morning door, the thumb if yes (writer agent); keep his Claude Doc in step (https://claude.ai/artifact/TBFLZtb3hvN8Zvj9gmDpFB). It is still on v6.
+1. The "51/100" edit in the scene 3 plan. 2. `script/script-v8.txt`: the SEE changes above, the morning door, the thumb if yes (writer agent); keep his Claude Doc in step (https://claude.ai/artifact/TBFLZtb3hvN8Zvj9gmDpFB). It is still on v6.
 3. **`S3-lead-states` FIRST, alone** (his face and body a little worse in 3, 4, 5): all three scenes build on it. Then the other 13 sheets, three art agents at once, one per scene (S3: room, desk top, Papa night, lead at desk; S4: hall dusk, Mummy, lead, lean, knitting; S5: grip, sister night, lead poses, places night). S5's room view C waits for `S3-room`. His yes in Studio before any frame.
 4. Sound at the same time as the refs (voices for 3 scenes, his ear). 5. Stills per scene in parallel, a fresh continuity check of the stills of all three together. 6. Builds: ONE heavy render at a time (16 GB RAM). 7. Join, QA, then him.
 ## Rules learned today
