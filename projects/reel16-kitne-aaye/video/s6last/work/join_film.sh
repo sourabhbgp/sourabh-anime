@@ -1,0 +1,6 @@
+#!/bin/zsh
+# join_film.sh S6-4b.mp4 SOUND.wav OUT.mp4 : the whole film from its parts, each part encoded once before; one encode here. Run from the reel folder
+O=$3; [ -e $O ] && { echo "exists: $O"; exit 1; }; until mkdir video/.render-lock 2>/dev/null; do sleep 5; done; trap 'rmdir video/.render-lock' EXIT
+c(){ echo "[${1}:v]trim=start_frame=${2}:end_frame=${3},setpts=PTS-STARTPTS,setsar=1,format=yuv420p[v${1}];"; }
+F="$(c 0 0 1466)$(c 1 0 408)$(c 2 0 505)$(c 3 0 507)$(c 4 0 300)$(c 5 156 261)$(c 6 0 120)$(c 7 0 78)$(c 8 0 78)[9:v]trim=end_frame=30,setpts=PTS-STARTPTS,setsar=1,format=yuv420p[v9];[v0][v1][v2][v3][v4][v5][v6][v7][v8][v9]concat=n=10:v=1:a=0,fps=30[v]"
+ffmpeg -nostdin -v error -i video/s2r3d/hook-s1-s2-r3d.mp4 -i video/s3r2/S3-r2.mp4 -i video/s4r4/S4-r4.mp4 -i video/s5r2/S5-r2.mp4 -i video/s6bed-r2/S6-1-r2.mp4 -i video/s6door/S6-23-r1.mp4 -i video/s6face-r2/S6-4a-r2.mp4 -i video/s6floor/S6-5-r2.mp4 -i $1 -f lavfi -i color=black:s=1080x1920:r=30:d=2,format=yuv420p -i $2 -filter_complex "$F" -map "[v]" -map 10:a -c:v libx264 -preset medium -crf 15 -profile:v high -threads 6 -pix_fmt yuv420p -color_range tv -colorspace bt709 -color_primaries bt709 -color_trc bt709 -r 30 -c:a aac -b:a 256k -ar 48000 -movflags +faststart $O && ffprobe -v error -count_frames -select_streams v -show_entries stream=nb_read_frames,duration,bit_rate -of csv=p=0 $O

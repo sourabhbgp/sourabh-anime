@@ -1,0 +1,5 @@
+import sys; sys.argv=['x']; exec(open('video/s6bed-r2/work/build.py').read().split("@lru_cache(24)")[0].replace(', breath2 as breath',''))
+s=open('video/s6bed-r2/work/build.py').read(); exec(s[s.index('# the camera'):s.index('def shoot')])
+c=np.array([cam(f) for f in range(END)])
+for f in (0,15,30,36,45,60,75,85,90,100,110,120,130,145,176,210,260,299): x,y,w=c[f]; print(f'{f:3d} {f/30:.2f}s x {x:.0f} y {y:.0f} w {w:.0f} head {597/w*100:.1f}% hairtop {(470-y)/(w*16/9)*100:.0f}% chin {(1122-y)/(w*16/9)*100:.0f}% bat {(2165-y)/(w*16/9)*100:.0f}% right {x+w:.0f} bottom {y+w*16/9:.0f}')
+d=np.diff(np.log(c[:,2]))*100; print('zoom speed % per frame',np.round(d[::10],2),'max jump of speed',np.abs(np.diff(d)).max().round(3))

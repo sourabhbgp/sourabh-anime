@@ -1,3 +1,26 @@
+# UPDATE 2026-12-21, end of the sixth session (wins over everything below). START HERE on "resume"
+**The whole film is built: `video/film/film-r3.mp4`, 2:10.2, hook to the last picture** (r3 = r2 with the fall in 7 frames; opened for him at the end of the session, no word on r3 yet; on r2: "Everything looks very better now"). Script as built: `script/script-v15.txt`. Decisions in order: `DECISIONS-S6-S8.md`.
+## Next session, WITH him, in his words: "work on few more things, like improvement on the hook, what to do for the hook, because the hook is not making any sense", then "all the fine tunings, improvement, everything"
+1. **The hook first.** Ready on paper: `director/HOOK-OPTIONS.md` (A keep, B "3 mahine pehle", C start on the 82, D another morning at the same door) and the blind test `qa/hook-test/RESULT.md`. The hard fact: "100 din pehle" is false by the film's own count (Papa: "Sau din hi toh hain" to the entrance, and the boy dies before it), so whose result comes? B did not cure the confusion (5 of 8 stumble); C had no date trouble and the same scores; D joins best with the end and starts weakest. **New since that paper:** the end now has "Ek over, mere saath?", the knees, black and white and the theme of scene 1, so D and C may be stronger and the hook less needed; think again before showing options. He judged the hook himself: start from his reason.
+2. **Fine tuning, his notes first.** Known weak spots: `qa/TECH-FILM-R2.md` (first two: the pull back at 2:02 is too fast and needs about 0.7 s more silence before the knees; the last piano note fades unnaturally, `build_s6_r5.py` line 55), `video/film/REPORT-r2.md`, `-r3.md`, `qa/blind-film-r1/RESULT.md` (7.75 of 10 on r1, before the new door line and the last picture; the drag is 0:31 to 0:50). **The 51 sheet is NOT held longer: he said no, never again.**
+3. New blind viewers on the film with the new ending: not done.
+4. Then the parked work: cover and caption drafts in `cover/` (my pick A, caption 1 with 14416), only when he opens it. Call 14416 once before posting. The counsellor read: told, not decided, ask once more before posting.
+5. His Claude Doc of the script is still on v8: bring it to v15 when the hook is settled.
+## Files of the ending
+| Part | Film time | File |
+|---|---|---|
+| Hook to scene 5 | 0 to 96.20 | `video/join/hook-to-s5-r3.mp4` |
+| 6, the bat | 96.20 | `video/s6bed-r2/S6-1-r2.mp4` |
+| The door, "Ek over, mere saath?" | 106.20 | `video/s6door-r5/S6-3-r5.mp4` |
+| His face | 112.00 | `video/s6face-r3/S6-4a-r3.mp4` |
+| The ball | 116.00 | `video/s6floor/S6-5-r3.mp4` |
+| The last face | 118.60 | `video/s6last/S6-4b-r3.mp4` |
+| Black and white, the knees | 121.20 | `video/s6end/S6-6-r2.mp4` |
+| Sound of the end | from 96.20 | `sound/s6/s6-r5.wav`, `cues-s6-r5.json`; whole film `video/film/film-r2.wav` (-14.2 LUFS) |
+Other takes ready: `papa-exam-3` (slower "Exam hi toh hai. Subah baat karta hoon."), `papa-over-3` (shyer door line).
+Studio: his yes in chat covered the first five shock faces only; the stills of scenes 6 and the end stand on "to review" there although he has okayed the film.
+All agents closed at the end of the session.
+
 # UPDATE 2026-12-21, end of the fifth session (wins over everything below). START HERE on "resume"
 **The film now ENDS at the boy's door in the morning, on Papa's shock, then black.** Script `script/script-v14.txt`; every decision of the day, in order, the last ones win: `DECISIONS-S6-S8.md`. Film about 2:05.
 ## State

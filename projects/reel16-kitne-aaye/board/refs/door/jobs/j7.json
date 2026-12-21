@@ -1,0 +1,32 @@
+{
+ "board": "projects/reel16-kitne-aaye/board",
+ "jobs": [
+  {
+   "id": "door-s2-t3",
+   "out": "projects/reel16-kitne-aaye/board/refs/door/s2-t3.png",
+   "aspect": "1:1",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/door/s0-t1.png"
+   ],
+   "prompt": "This is the next drawing of the locked shot in the reference picture: same camera, same size, same place of everything, same line weight, same flat cel colours. UNCHANGED at exactly the same place: hair, ear, skull, head angle, glasses frame, nose, moustache hairs, neck, clothes, arm, background. Do not move, turn, tilt, zoom or redraw anything that is not named. The head stays level and upright. The eyes keep looking at the SAME one point just outside the right edge at his own eye height: both pupils at the same height, turned a little to picture right, never down, never up, never at us. Glasses fully clear, no reflection. CHANGE ONLY his brows, forehead skin, eyelids, cheeks, mouth and jaw. The mouth, moustache, cheeks and brows stay EXACTLY as they are: the same small warm smile, frozen. ONLY THE EYES CHANGE: the eyes stay normally OPEN as in the reference, upper lids at the same height, never half closed, never sleepy, never sly. The crinkle lines at the outer corners are gone, the lower lids are flat and straight, the shine in the pupils is only a pinpoint. The gaze is fixed and empty. A father's smile that has been left standing on a face that has just stopped understanding what it sees. NO tears, no tear line on the cheeks, no red skin, no red or pink eye rims, no blush, no sweat drops, no comic marks, no tongue, no stubble, no hand in the picture."
+  },
+  {
+   "id": "door-up-t3",
+   "out": "projects/reel16-kitne-aaye/board/refs/door/up-t3.png",
+   "aspect": "1:1",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/door/low-t1.png"
+   ],
+   "prompt": "This is the next drawing of the locked shot in the reference picture: same camera, same size, same line weight and flat cel colours. UNCHANGED at exactly the same place: the whole head, hair, face, glasses, ear, chin, the background. CHANGE ONLY the shoulders and the kurta: he has pulled a sharp breath in and holds it. BOTH shoulders are lifted clearly UP toward the ears, about 5 percent of the picture height higher than in the reference, the collar rides up and closer round the neck, less neck is seen, the chest is lifted and full, short tight folds run from the armpits to the collar. The far arm still runs down out of the picture near the bottom right corner. No hand is seen."
+  },
+  {
+   "id": "door-up-t4",
+   "out": "projects/reel16-kitne-aaye/board/refs/door/up-t4.png",
+   "aspect": "1:1",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/door/low-t1.png"
+   ],
+   "prompt": "This is the next drawing of the locked shot in the reference picture: same camera, same size, same line weight and flat cel colours. UNCHANGED at exactly the same place: the whole head, hair, face, glasses, ear, chin, the background. CHANGE ONLY the shoulders and the kurta: he has pulled a sharp breath in and holds it. BOTH shoulders are lifted clearly UP toward the ears, about 5 percent of the picture height higher than in the reference, the collar rides up and closer round the neck, less neck is seen, the chest is lifted and full, short tight folds run from the armpits to the collar. The far arm still runs down out of the picture near the bottom right corner. No hand is seen."
+  }
+ ]
+}

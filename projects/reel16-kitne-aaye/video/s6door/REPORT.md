@@ -1,0 +1,11 @@
+# DOOR, S6-2 and S6-3, round 1: report
+- Files: `S6-23-r1-sound.mp4` (locked s6-r1, 9.20 to 17.90), `S6-23-r1.mp4` (silent), `strip.jpg`, `TIMING.md`, `FIXES.md`, `fixes.jpg`. 261 frames, 8.70 s, straight cut at 5.20.
+- Stills: B4, B5, B6 fixed and in their Studio slots, waiting for review. 6 images used, the limit: 1 for the sleeve, 5 in-betweens.
+- Night: he listens still to 1.60, smile complete at 1.77, the hand sinks 1.80 to 2.37 in 8 drawings and never touches the door. One blink at 3.37.
+- Morning: the ball leaves the palm at 0.45 and is back in it at 0.80, about 17 cm up with the hand's lift (plan 15), no slide. Hand 3.13, 3.23, palm flat from 3.33 to the cut.
+- Checked: 0 flash frames, 0 dropouts, no frame without motion, sound offset 0; the door has the same pixels in every drawing at the spots measured; hands, sleeve and mouths looked at large and at 360 px. No fault left that needed a second render.
+- Not checked: nobody has watched it play with sound; no independent QA; mouths were set from sound levels, not by ear.
+- Weak, S6-2 1.80: the first step of the hand, fist to open fingers, is the biggest one.
+- Weak, S6-2 1.60: in the locked sound the boy's breath runs 0.79 to 2.09, so Papa smiles while it is still heard, not after it.
+- Weak, S6-3 0.27 to 0.60: the toss has three arm drawings; the elbow folds change on the top one.
+- Weak, S6-3 3.13: the LEFT hand goes from chest to door in one step (C10, left as told); the palm is seen for 5 frames only.

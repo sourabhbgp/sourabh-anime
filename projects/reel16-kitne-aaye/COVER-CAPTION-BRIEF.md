@@ -1,0 +1,6 @@
+# Reel 16 "Kitne aaye?": cover drafts and caption drafts
+Worker agent: never call the advisor, start no other agents; if stuck, write it down and stop. Commit nothing, post nothing, write no Studio verdict. No `rm`: new folders. Paths from `projects/reel16-kitne-aaye/`; `.claude/`, `scripts/`, `studio/`, `docs/` in the repo root.
+Load `reel` (cover and caption parts), `insta-upload` (caption rules), `reel-script`. Read `script/script-v14.txt` with the SAFETY block of `script/script-v10.txt`, the music credit in `sound/music/`, and earlier covers and captions of the posted reels: never reuse a tagline or pill.
+1. Three cover drafts, 1080x1920, made in code from pictures already approved in `board/frames/` (no new images): faces big, few words in Latin Hinglish, readable at phone size and inside the 3:4 grid crop. Nothing that shows or hints at how he dies, no photo with garland, and no spoiler that he dies. `cover/draft-A.png`, B, C and one sheet `cover/sheet.jpg` (max 1400 px wide).
+2. Two caption drafts for Instagram, short, plain Hinglish, no lesson, no em-dash: the helpline Tele-MANAS 14416 in a warm, plain line, the music credit last. YouTube title and description too. Never name a cause or a method. `cover/CAPTIONS.md`.
+3. `cover/REPORT.md` LAST, max 10 lines, with your pick. Reply only with that path.

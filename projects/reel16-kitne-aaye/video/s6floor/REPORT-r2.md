@@ -1,0 +1,5 @@
+- **S6-5 r2:** `S6-5-r2-sound.mp4`, `S6-5-r2.mp4`, `strip-r2.jpg` (78 frames; r1 untouched). 1.2 times tighter from the 2x stills, push 1.00 to 1.03 kept. Cropped 13 % off the bottom, 15 % right, 4 % top, 1.5 % left.
+- **In frame:** both feet whole, the fall from 0.07 (r1: 0.03), the first rebound whole. The ball rests at 53 across; empty floor under it is 28 % of the height (r1: 36 %).
+- **Hem:** each step holds two frames, up to about 1.5 px on screen (r1: 1.9). Bounces on frames 6, 25, 39, 49, 56 as in r1; sound offset 0; 0 flash frames, 0 dropouts, no freeze.
+- **Weak:** 1.27 to 1.80 the ball still passes in front of his toe tips; the ball rests low, its bottom at 72 down; the legs are cut by the top edge with no kurta hem.
+- **Not checked:** played live with sound. The Studio stills S6-5-01 to 03 still show the wider r1 frame.

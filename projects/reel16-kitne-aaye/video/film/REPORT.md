@@ -1,0 +1,13 @@
+# The whole film, round 1: report
+- **Files:** `film-r1.mp4` (119.90 s, 3597 frames), `ending-from-s6-r1.mp4` (23.70 s), `last-second-fall.mp4` (6.20 s, he starts to go down in the last 5 frames; comparison only), `film-r1.wav` (the mix). Last shot: `video/s6last/S6-4b-r2.mp4`, `strip.jpg`; r1 there is the first try, not used. 0 new images.
+- **Last shot, 116.30 to 118.90:** grey face, lips press once, part, jaw drops into D and holds from 117.97; the shake grows, black at its worst. No blink, no tear falls, no release, nothing shown of what he sees.
+- **Stranger test (3 cold calls a round, Sonnet, muted, 8 stills of the ending only):** what they say he feels: "crushing grief", "heartbreak", "loss", "mourning". What happened: whoever he came to play with "is gone", one says "probably dead or moved away". **PARTLY:** all read a loss, but as an empty room; nobody says he FOUND something terrible. They did not know the film before it.
+- **Improvement round:** in round 1 two of three said his face "ages". I made the forehead, under-eye and cheek folds of steps 5, 6 and D paler (so D is a little softer than the approved picture). In round 2 nobody says it. Answers: `qa/s6-last-stranger/`.
+- **Joins (film time):** 48.87, 62.47, 79.30, 96.20, 106.20, 109.70, 113.70, 116.30, black 118.90. Each is on its right frame; the 2 ms gap in the sound at 96.20 is repaired.
+- **Sound:** -14.2 LUFS, true peak -1.2 dBTP. One gain for the whole film, limiter at most 1.1 dB, so the balance is unchanged. The ending's silence has only room air (about -59 dB) from 110.65 to the first bounce and from 116.04 on.
+- **Sync:** sound offset 0 against the approved parts at 10 places (hook, 82, scene 5, bat, palm shot, ball); the 5 bounces are within half a frame.
+- **Scans:** 0 flash frames, nothing black or frozen before 118.90. The dropout scan marks 11 frames, all in the first 8 s, the same 11 as in the approved `hook-to-s5-r3.mp4`. I did not look at them one by one.
+- **Weak, last shot:** 117.50 (mouth) and about 117.80 (eyes turn wet) are changes of drawing on one frame, they may feel like a small snap. The kurta fills the lower 40 %.
+- **Weak, ending:** 113.70 to 116.30 his feet are warm orange between two grey faces; the grey does not carry over. 109.70 his arm is down, while it was up on the door one frame before.
+- **Weak, scene 6 (from its report):** 97.30 to 97.80 Papa's first words come before his mouth is in the picture.
+- **Not checked:** nobody has watched or heard it play. I looked at stills only: one a second for the whole film at 360 px, the scene 6 joins, and every frame of the last shot small. No independent QA yet.

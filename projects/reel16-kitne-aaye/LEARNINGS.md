@@ -19,3 +19,14 @@
 - **If he wants a parent to do something, give him an action now, not a plan:** "Subah bol dete hain" while he walks to the door was a hole; "Main baat karta hoon" and then "So gaya. Subah." makes the delay an act of love. (reel-script)
 - AI blind readers score every version 9: use them for "is it understood", never for "is it strong enough". (reel-qa)
 - Shock on a face: never everything at once. The eyes die first under a smile that stays, then the jaw, then the colour. (reel-expression)
+
+## 2026-12-21, sixth session: the ending built, full film
+- **Show the thing they talk about first:** nobody knew what "yeh kisne utaara?" meant until the scene opened close on the bat and pulled back. (reel-direction)
+- **"How does he know that?" = the scene has a hole.** The night door (he hears him sleep) went out; "Subah baat karta hoon" at the bed, cut to the morning, says it better and is 5 s shorter. (reel-script)
+- **A shock can have a release after it, never in it.** Silence and a standing man in the close-up; then black and white, the knees, and only then the music. He did not want plain black as the end. (reel-direction, reel-sound)
+- **Bring the film's own first notes back at the end** instead of a new sad track. (reel-sound)
+- **In shock the body drops at once:** a fall of 0.7 s looked slow to him; about a quarter of a second, speeding up, no ease. (anime-motion, reel-direction)
+- **The main face shot must fill the width:** the plan's numbers gave a face of a quarter of the frame; ask for the FACE without hair at 42 to 48 %. (cinematic, reel-art)
+- Strangers judge a shock face on a blank ground too low: test it as a strip after the faces before it. (reel-expression)
+- Give a payoff line to the one who caused it: Papa put the bat away until after the entrance, Papa asks "ek over, mere saath?" at the shut door. His idea. (reel-script)
+- Start every unblocked job at once; he noticed waiting work before I did. (reel)

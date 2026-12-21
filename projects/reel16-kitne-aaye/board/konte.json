@@ -39,6 +39,17 @@
      "note": "The door is shut in both. No people."
     },
     {
+     "img": "frames/S6-papa-shock.png",
+     "name": "The last scene: Papa's shock at the door",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S6-4a",
+      "S6-5"
+     ],
+     "note": "Five faces: happy; eyes dead; the smile gone; grey, worse; the lips pressed. The last face has its own sheet. Right: shoulders, feet."
+    },
+    {
      "img": "frames/S3-lead-states.png",
      "name": "Scene 3: The son, a little worse in scenes 3, 4 and 5",
      "kind": "character",
@@ -395,6 +406,16 @@
       "S2"
      ],
      "note": "EDIT of the approved son at the table (adds poses): from his right front over the book, the same with the tired thumb up; close in the shawl, thumb up; his hand on the full plate's far rim, then the plate a hand nearer."
+    },
+    {
+     "img": "frames/S6-papa-lastface.png",
+     "name": "The last scene: Papa's last face",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S6-4b"
+     ],
+     "note": "Being redrawn: frozen, not wailing."
     }
    ]
   },
@@ -1832,6 +1853,99 @@
      "img": "frames/S6-3-06.png",
      "name": "The palm on the door",
      "note": "3.50. Lies flat, no sound. Still to the cut at 4.40. Spec: director/PLAN-S6-S8-R2.md, DECISIONS-S6-S8.md points 2 and 3."
+    }
+   ]
+  },
+  {
+   "id": "S6-4a",
+   "secs": 4.0,
+   "panels": [
+    {
+     "img": "frames/S6-4a-01.png",
+     "name": "Behind him, nobody",
+     "note": "The hall in the morning, far out of focus: two pale walls and light, no thing. Never seen alone. Round 2: close-up (BUILD-S6-4A-R2-BRIEF.md)."
+    },
+    {
+     "img": "frames/S6-4a-02.png",
+     "name": "He looks in, happy",
+     "note": "0.00 to 0.63. The approved first face, close. Plain cut in, the tick alone. Round 2: close-up (BUILD-S6-4A-R2-BRIEF.md)."
+    },
+    {
+     "img": "frames/S6-4a-03.png",
+     "name": "The breath in",
+     "note": "0.93 to 1.73. The mouth opens for the next word, shoulders up. All sound stops at 0.95; nothing moves but the push. Round 2: close-up (BUILD-S6-4A-R2-BRIEF.md)."
+    },
+    {
+     "img": "frames/S6-4a-04.png",
+     "name": "The eyes die",
+     "note": "2.00 to 2.30. Crinkle gone, lids flat, the lights gone from the eyes. The mouth still smiles. Round 2: close-up (BUILD-S6-4A-R2-BRIEF.md)."
+    },
+    {
+     "img": "frames/S6-4a-05.png",
+     "name": "The smile dies in place",
+     "note": "About 2.60. Corners without lift, jaw hanging; eyes still as before. Round 2: close-up (BUILD-S6-4A-R2-BRIEF.md)."
+    },
+    {
+     "img": "frames/S6-4a-06.png",
+     "name": "The smile is gone",
+     "note": "2.90 to 4.00. The approved third face, eye lights kept small and dim; the colour drains slowly, cooler and darker. Round 2: close-up (BUILD-S6-4A-R2-BRIEF.md)."
+    }
+   ]
+  },
+  {
+   "id": "S6-5",
+   "secs": 2.6,
+   "panels": [
+    {
+     "img": "frames/S6-5-01.png",
+     "name": "The passage floor, nobody",
+     "note": "No people. Behind everything; never seen alone. Spec: director/PLAN-DOOR.md."
+    },
+    {
+     "img": "frames/S6-5-02.png",
+     "name": "His feet, toes pressed",
+     "note": "0.00 to the cut. They never move; from 1.40 only the hems tremble (code). Spec: director/PLAN-DOOR.md."
+    },
+    {
+     "img": "frames/S6-5-03.png",
+     "name": "The ball at rest",
+     "note": "2.33 to 2.60. The ball is code: it lands at 0.20, 0.83, 1.30, 1.63, 1.87 and rolls out. Spec: director/PLAN-DOOR.md."
+    }
+   ]
+  },
+  {
+   "id": "S6-6",
+   "secs": 9.0,
+   "panels": [
+    {
+     "img": "frames/S6-6-01.png",
+     "name": "Papa, down to the knees",
+     "note": "For the sharp pull back out of his last face. Grey ground; colour goes to black and white in code. Spec: S6-R5-BRIEF.md, update."
+    },
+    {
+     "img": "frames/S6-6-02.png",
+     "name": "Papa whole, standing",
+     "note": "0.00 to 2.75. Arms hang, eyes on the same point. Spec: S6-R5-BRIEF.md, update."
+    },
+    {
+     "img": "frames/S6-6-03.png",
+     "name": "His knees give way",
+     "note": "2.80 to 3.20. The three drawings: buckled, lower, half way. Feet stay where they are. Spec: S6-R5-BRIEF.md, update."
+    },
+    {
+     "img": "frames/S6-6-04.png",
+     "name": "Just before the tile",
+     "note": "3.33. Knees still in the air, on his toes. Spec: S6-R5-BRIEF.md, update."
+    },
+    {
+     "img": "frames/S6-6-05.png",
+     "name": "Down on his knees",
+     "note": "3.40 the knees touch, from 3.53 settled. He stays so. Spec: S6-R5-BRIEF.md, update."
+    },
+    {
+     "img": "frames/S6-6-06.png",
+     "name": "The last picture",
+     "note": "9.00. Black and white, small in the lit doorway, the ball by his feet. The film ends on it. Spec: S6-R5-BRIEF.md, update."
     }
    ]
   }

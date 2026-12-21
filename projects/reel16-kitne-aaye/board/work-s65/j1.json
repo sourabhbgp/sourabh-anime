@@ -1,0 +1,15 @@
+{
+ "board": "projects/reel16-kitne-aaye/board",
+ "jobs": [
+  {
+   "id": "floor-1",
+   "out": "projects/reel16-kitne-aaye/board/work-s65/floor-1.png",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-s65/guide.png",
+    "projects/reel16-kitne-aaye/board/work-s65/ref-place.png"
+   ],
+   "prompt": "Portrait 9:16 vertical frame, full bleed, no border. An EMPTY background, NO people, no feet, no ball, no object on the floor: the tiled floor of a home passage in the morning, seen from low down and close, camera looking a little downward at the place where the wall meets the floor. Image 1 is the LAYOUT GUIDE: keep every line exactly where it is in image 1 (same positions in percent of the picture), but draw it properly. Image 2 shows the same place, same colours, same drawing style (this is the look to match), seen from further away: the taupe-pink floor tiles with thin dark joints, the brown-grey skirting board, the cream wall, the olive green steel cupboard with its square green foot blocks. What is in the picture: (1) the cream wall, plain and empty; (2) the brown-grey skirting strip along the bottom of the wall, meeting the floor at 38 percent down, sloping very slightly down to the right; (3) at the left, from 0 to 37 percent across, the lower part of the olive green steel cupboard standing against the wall, going out of the top of the frame, its bottom edge at 34 percent down, one square green foot block under its right corner from 28 to 37 percent across, standing on the floor, a dark soft shade under the cupboard; (4) the floor, large plain square tiles in perspective, filling everything below 40 percent, clean and empty. LIGHT: plain, even, clean white morning daylight, the same everywhere: no light patch, no beam, no window shape, no glow, no reflection, no gradient on the floor, no cast shadow except the shade under the cupboard. The right edge is only plain wall, skirting and floor: NO door, NO door frame, no brown wood anywhere. Drawing style EXACTLY as in image 2: 2D TV anime, clean thin dark ink outlines, flat cel colour with one shade tone, simple detail, not painterly, not a photo, no 3D render. No text, no watermark."
+  }
+ ]
+}

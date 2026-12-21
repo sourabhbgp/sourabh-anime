@@ -1,0 +1,11 @@
+# S6-5, the floor: report
+- **Files:** `S6-5-r1-sound.mp4` (locked sound 21.90 to 24.50), `S6-5-r1.mp4` (silent), `strip.jpg`, `TIMING.md`. 78 frames, 1080x1920. 4 of 6 images used. Stills S6-5-01, 02, 03 (03 = ball at rest, added by me) are in Studio, to review.
+- **Checks:** every contact is on the frame of its cue; sound offset 0; 0 flash frames, no black, no freeze; feet within 0.6 px once the push is taken out. The dropout scan flagged frames 39 and 40: that is contact 3, both frames look right. Looked at in full size and at 360 px, one improvement round (squash and stretch made smaller, a yellow band on the wall removed).
+- **Changed from the plan, feet:** heels at 10 across, not 28. At 28 to 44 the feet are so small that his hand and kurta would be in the frame.
+- **Changed from the plan, ball:** first rebound tops at 32 down, not 38 (38 looked too weak after so fast a fall); it comes in at 0.03, not 0.06.
+- **Weak, 1.27 to 1.80:** the ball passes in front of his toe tips; only its shadow tells it does not touch them.
+- **Weak, 1.40 to 2.60:** the hem tremble changes on every frame and may buzz. Holding each step two frames would calm it (one line in `build.py`).
+- **Weak, whole shot:** his kurta hem should just show at the top edge; it is left out. His feet keep warm skin while his face is already losing colour before the cut.
+- **Weak, 0.00 to 2.60:** the lower third is empty floor. The cupboard's foot is mostly hidden by his legs.
+- **Gate:** the tool says S6 is open. `S6-papa-shock` (not approved yet) names S6-5; its feet are the same drawing I worked from. If he rejects those feet, S6-5-02 and the video must be redone.
+- **Not checked:** played live with sound; no independent eye has seen it.

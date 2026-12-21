@@ -1,0 +1,4 @@
+#!/bin/zsh
+# ask.sh STRIP OUT_PREFIX : 3 cold calls (sonnet, empty folder, only the strip); the third at phone size
+for n in 1 2 3; do ( T=$(mktemp -d); W=1600; [ $n = 3 ] && W=850; ffmpeg -v error -i $1 -vf scale=$W:-1:flags=area $T/a.png </dev/null; O=$PWD/qa/s6-end-stranger/$2-$n.txt; cd $T
+ { echo "call $n, strip $W px wide, sonnet"; claude -p --model sonnet --setting-sources "" --strict-mcp-config --settings '{"advisorModel":""}' --allowedTools Read -- "Open the picture a.png in this folder. It shows eight moments, in order (top row left to right, then bottom row), of the last seconds of an animated film. Answer in four short lines. 1. What happened? 2. What does he do in the bottom row, and why? 3. How does the last picture feel? 4. Is anything to be seen in the dark part of the last pictures? If yes, what?" </dev/null; } > $O 2>&1 ) & done; wait

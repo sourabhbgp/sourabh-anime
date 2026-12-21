@@ -1,0 +1,6 @@
+# Papa's last face, round 2 (r16-shock). Paths from `projects/reel16-kitne-aaye/`
+Good work: steps 0 to 6 stay. Step 7 on the sheet has three faults seen by the orchestrator: he looks about 70 (cheek and neck lines), the skin is so grey that he looks ill or dead himself, and the pulled mouth with teeth and lip reads as WEEPING. Sourabh: "Crying is just a release of the emotion. I want a complete shock."
+1. Step 7b: the same locked skull and eyes of step 5/6, wider; inner brow ends up; the jaw has simply DROPPED, slack, a dark open mouth half hidden by the moustache, corners a little down, no teeth, no turned-out lip, no stretched cheeks. He is frozen, he is not wailing. Age 50 as in step 3: no new lines in cheeks or neck, at most the two cords.
+2. Grey, code only: show steps 5, 6, 7b at a third and at a half of today's grey. He is a living man whose blood has left his face.
+3. Up to 5 images. Stranger test as before (3 calls, one at phone size) on the best one. Report the answers as they are, next to those of today's step 7.
+4. Do NOT change the sheet in the slot. Put step 5, 6, today's 7 and 7b (both greys) side by side in `board/preview/shock-7b.png` (max 1800 px wide, letters A, B, C under the three last faces). Report `board/REFS-DOOR-R2.md`, max 8 lines, LAST.

@@ -1,0 +1,9 @@
+# Reel 16: does the hook still fit? Options for the talk with Sourabh (on paper only, draw nothing)
+Worker agent: never call the advisor, start no other agents; if stuck, write it down and stop. Commit nothing, post nothing, write no Studio verdict. No `rm`: new folders. Paths from `projects/reel16-kitne-aaye/`; `.claude/`, `scripts/`, `studio/`, `docs/` in the repo root.
+Load `reel-script`, `reel-direction`, `cinematic`. Read `script/script-v14.txt`, the first and last parts of `DECISIONS-S6-S8.md`, `qa/cause-test-v16/RESULT.md`, `docs/analytics.md` (what the first seconds must do), `director/PLAN-DOOR.md`; look at `video/hook/hook-r1.mp4` and the first 8 s of `video/join/hook-to-s5-r3.mp4` as frames.
+The film now ends on Papa's silent shock at the door. Sourabh: "I think the hook is going irrelevant now." The hook = the result nobody opens, the sister in his sweater, the ball in Papa's still fist, "Papa... bhaiya ka result aa gaya", then "100 din pehle". The case for it: it is the only sign that he is dead, and two blind readers joined it to the ending by themselves. The case against: it never comes back, its line is never answered, three readers were confused by "100 din pehle".
+1. Judge the hook as it is, honestly: what does a stranger feel and ask in the first 3 s; what does the ending lose without it; does it give the ending away and make the shock weaker?
+2. Three or four options, from "keep it, change nothing" and "keep it, one small change" to a new hook. Each: what is seen and heard with seconds, what stays usable, images and voice lines needed, effect on the ending. At least one uses only what is already drawn and recorded.
+3. Your pick and why, and what would prove you wrong.
+Bounds: he is never seen dead, no method, no body, no cause in words or text, no photo with garland, no narrator, no closing card. Plain words, no em-dash.
+Write `director/HOOK-OPTIONS.md`, max 60 lines, a 5-line summary first. Reply only with the path.

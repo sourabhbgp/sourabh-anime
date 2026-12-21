@@ -1,0 +1,10 @@
+# S6-6, the last picture: done
+- **For the join:** `video/s6end/S6-6-r1.mp4`, silent, 1080x1920, 30 fps, **270 frames = 9.00 s** (as in `cues-s6-r5.json`, not 8). Goes straight after `S6-4b-r3.mp4`; it starts from that shot's last frame and the shake carries on. No black after it.
+- **What is seen:** full black and white by 1.20; whole in the lit doorway at 2.60, 52 % of the frame's height; knees go from 2.70, touch the tile at 3.40 (the sound is at 3.41), settled at 3.73; slow pull on to the end, kneeling, about 26 %. Last second nearly still. His face, eyes and mouth stay as in the last close-up; no blink.
+- **Drawings:** 5 new images (allowed 8 to 10): waist to knees, whole man, 3 sheets for the way down. Six drawings after standing, moved on twos, no cross-fade between poses, one locked head on all. Doorway, wall, tiles, ball and dark are code.
+- **Stranger test, 2 rounds of 3 cold calls** (`qa/s6-end-stranger/`): last picture "lonely", "heartbreaking", "grief-stricken" in all 6. In the dark: 6 of 6 say nothing but black. Why he kneels: grief or loss; they guess a child or pet who is gone. Two add that he may be reaching for the ball. Nobody says he FOUND something terrible (they had only these 8 stills).
+- **Improvement round:** his skin lighter in black and white. After round 2 I only smoothed the shading of the wall, not tested again.
+- **Checks:** 270 frames, no black frame, no colour left after 1.20, the dark brightened 6 times shows nothing. Strip: `video/s6end/strip.jpg`.
+- **Weak:** between 1.0 and 2.2 the pull back is quick (he gets about 2.7 times smaller per second), because he must stand whole by 2.60. From 0.07 to 0.13 his sleeve at the right edge changes drawing in a 3-frame blend. The ball lies close to his hanging hand.
+- **Not checked:** nobody has watched it play in real time or with the sound; I looked at stills and frame differences.
+- Studio: S6-6-01 to 06, to review, no verdict. Code: `video/s6end/work/build.py`, `board/work-s6-6/`; first try kept in `video/s6end/work/`.

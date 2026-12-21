@@ -1,0 +1,7 @@
+import json
+from jobs4 import SAME,NO,D,P
+J=[dict(id=f'door-s2-t{i}',out=D+f's2-t{i}.png',aspect='1:1',refs=[D+'s0-t1.png'],prompt=SAME+"The mouth, moustache, cheeks and brows stay EXACTLY as they are: the same small warm smile, frozen. ONLY THE EYES CHANGE: the eyes stay normally OPEN as in the reference, upper lids at the same height, never half closed, never sleepy, never sly. The crinkle lines at the outer corners are gone, the lower lids are flat and straight, the shine in the pupils is only a pinpoint. The gaze is fixed and empty. A father's smile that has been left standing on a face that has just stopped understanding what it sees."+NO) for i in (3,)]
+UP="This is the next drawing of the locked shot in the reference picture: same camera, same size, same line weight and flat cel colours. UNCHANGED at exactly the same place: the whole head, hair, face, glasses, ear, chin, the background. CHANGE ONLY the shoulders and the kurta: he has pulled a sharp breath in and holds it. BOTH shoulders are lifted clearly UP toward the ears, about 5 percent of the picture height higher than in the reference, the collar rides up and closer round the neck, less neck is seen, the chest is lifted and full, short tight folds run from the armpits to the collar. The far arm still runs down out of the picture near the bottom right corner. No hand is seen."
+import sys
+J+=[dict(id=f'door-up-t{i}',out=D+f'up-t{i}.png',aspect='1:1',refs=[D+sys.argv[1]+'.png'],prompt=UP) for i in (3,4)]
+json.dump({'board':P[:-1],'jobs':J},open('jobs/j7.json','w'),indent=1)

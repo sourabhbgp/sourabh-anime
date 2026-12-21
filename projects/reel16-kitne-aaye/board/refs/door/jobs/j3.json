@@ -1,0 +1,41 @@
+{
+ "board": "projects/reel16-kitne-aaye/board",
+ "jobs": [
+  {
+   "id": "door-up-t1",
+   "out": "projects/reel16-kitne-aaye/board/refs/door/up-t1.png",
+   "aspect": "1:1",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/door/s1-t2.png"
+   ],
+   "prompt": "Square picture. Edit image 1, the next drawing of the same locked shot: same camera, same size, same line weight and flat cel colours. UNCHANGED at exactly the same place: the whole head, hair, face, glasses, ear, chin, the background. CHANGE ONLY the shoulders and the kurta: he has drawn a sharp breath in and holds it: BOTH shoulders are pulled clearly UP toward the ears, about 5 percent of the picture height higher than in image 1, the collar rides up and closer round the neck, less neck is seen, the chest is lifted and full, short tight folds run from the armpits to the collar. The far arm (picture right) still runs out of the right edge, now stiff and straight. No hand is seen. The face does not change."
+  },
+  {
+   "id": "door-up-t2",
+   "out": "projects/reel16-kitne-aaye/board/refs/door/up-t2.png",
+   "aspect": "1:1",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/door/s1-t2.png"
+   ],
+   "prompt": "Square picture. Edit image 1, the next drawing of the same locked shot: same camera, same size, same line weight and flat cel colours. UNCHANGED at exactly the same place: the whole head, hair, face, glasses, ear, chin, the background. CHANGE ONLY the shoulders and the kurta: he has drawn a sharp breath in and holds it: BOTH shoulders are pulled clearly UP toward the ears, about 5 percent of the picture height higher than in image 1, the collar rides up and closer round the neck, less neck is seen, the chest is lifted and full, short tight folds run from the armpits to the collar. The far arm (picture right) still runs out of the right edge, now stiff and straight. No hand is seen. The face does not change."
+  },
+  {
+   "id": "door-feet-t1",
+   "out": "projects/reel16-kitne-aaye/board/refs/door/feet-t1.png",
+   "aspect": "3:2",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/door/src-feet.png"
+   ],
+   "prompt": "Same 2D TV-anime drawing as image 1: clean dark ink outline, flat cel colour, one or two shade tones. Not painterly, not photo-real. No text. Wide 3:2 picture, plain flat light warm-grey background with a soft small contact shadow under the feet, no floor lines. ONLY the two bare feet and ankles of the man in image 1, side view, camera 25 cm above the floor, toes pointing to PICTURE RIGHT, heels to picture left, standing flat, one foot a little in front of the other. The straight hems of his white cotton pyjama end just above the ankles; nothing above the shins is seen. The toes are pressed hard and gripping into the floor: toe joints bent, the front of the toes pushed flat, the thin tendons on the back of the foot standing out. Each foot has exactly five toes, big toe nearest to us on the far foot and little toe nearest to us on the near foot where a side view shows it. The man stands rigid. Same warm tan skin as image 1. No red, no wounds."
+  },
+  {
+   "id": "door-feet-t2",
+   "out": "projects/reel16-kitne-aaye/board/refs/door/feet-t2.png",
+   "aspect": "3:2",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/door/src-feet.png"
+   ],
+   "prompt": "Same 2D TV-anime drawing as image 1: clean dark ink outline, flat cel colour, one or two shade tones. Not painterly, not photo-real. No text. Wide 3:2 picture, plain flat light warm-grey background with a soft small contact shadow under the feet, no floor lines. ONLY the two bare feet and ankles of the man in image 1, side view, camera 25 cm above the floor, toes pointing to PICTURE RIGHT, heels to picture left, standing flat, one foot a little in front of the other. The straight hems of his white cotton pyjama end just above the ankles; nothing above the shins is seen. The toes are pressed hard and gripping into the floor: toe joints bent, the front of the toes pushed flat, the thin tendons on the back of the foot standing out. Each foot has exactly five toes, big toe nearest to us on the far foot and little toe nearest to us on the near foot where a side view shows it. The man stands rigid. Same warm tan skin as image 1. No red, no wounds."
+  }
+ ]
+}

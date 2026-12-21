@@ -1,0 +1,109 @@
+{
+ "_": "The ending, round 4 (no night door), MEASURED from the stems of s6-r4.wav. SCENE seconds, 0.00 = the cut out of scene 5; frame = round(s * 30). S6-1 is 10.00 s, not 10.20: so the piano stops on a held note.",
+ "length_s": 23.7,
+ "pictures": {
+  "S6-1 bed": 0.0,
+  "S6-3 door morning": 10.0,
+  "S6-4a his face": 13.5,
+  "S6-5 floor": 17.5,
+  "S6-4b his face": 20.1,
+  "black": 22.7,
+  "end": 23.7
+ },
+ "all_sound_stops": 14.45,
+ "word_groups": {
+  "PAPA Yeh kisne utaara?": [
+   1.1,
+   2.52
+  ],
+  "MUMMY Usne khud de diya.": [
+   2.85,
+   4.32
+  ],
+  "PAPA Khud?": [
+   4.84,
+   5.27
+  ],
+  "PAPA Exam hi toh hai.": [
+   6.9,
+   7.98
+  ],
+  "PAPA Subah baat karta hoon.": [
+   8.43,
+   9.36
+  ],
+  "PAPA Beta... subah ho gayi.": [
+   11.19,
+   13.12
+  ]
+ },
+ "sounds": {
+  "vessel": [
+   {
+    "start": 13.15,
+    "end": 13.4,
+    "loudest": 13.16
+   }
+  ],
+  "tick": [
+   {
+    "start": 13.51,
+    "end": 13.67,
+    "loudest": 13.52
+   }
+  ],
+  "ball": [
+   {
+    "start": 17.7,
+    "loudest": 17.701,
+    "end": 17.8
+   },
+   {
+    "start": 18.33,
+    "loudest": 18.332,
+    "end": 18.43
+   },
+   {
+    "start": 18.79,
+    "loudest": 18.791,
+    "end": 18.89
+   },
+   {
+    "start": 19.12,
+    "loudest": 19.121,
+    "end": 19.22
+   },
+   {
+    "start": 19.36,
+    "loudest": 19.361,
+    "end": 19.46
+   }
+  ],
+  "roll": [
+   {
+    "start": 19.31,
+    "end": 19.83,
+    "loudest": 19.43
+   }
+  ],
+  "her-breath": [
+   {
+    "start": 0.1,
+    "end": 0.96,
+    "loudest": 0.32
+   },
+   {
+    "start": 3.19,
+    "end": 4.04,
+    "loudest": 3.41
+   }
+  ]
+ },
+ "music": {
+  "piece": "Schubert, Andantino D959 (Pitman), running on from scene 5, file 93.34 at 0.00",
+  "under the voice (dB)": {
+   "0.00 to 14.45": -23
+  },
+  "stops dead": 14.45
+ }
+}

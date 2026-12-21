@@ -1,0 +1,8 @@
+#!/bin/zsh
+# extras.sh FRAMES FALL_FRAMES : from the reel folder. ending-from-s6-r1.mp4 (film from 96.20) and last-second-fall.mp4 (from S6-5 on, variant F), from the parts
+until mkdir video/.render-lock 2>/dev/null; do sleep 3; done; trap 'rmdir video/.render-lock' EXIT
+X=(-c:v libx264 -preset medium -crf 15 -profile:v high -threads 6 -pix_fmt yuv420p -color_range tv -colorspace bt709 -color_primaries bt709 -color_trc bt709 -r 30 -c:a aac -b:a 256k -ar 48000 -movflags +faststart)
+B=(-f lavfi -i color=black:s=1080x1920:r=30:d=1,format=yuv420p); W=video/film/film-r1.wav; P=",setpts=PTS-STARTPTS,setsar=1,format=yuv420p"
+O=video/film/ending-from-s6-r1.mp4; [ -e $O ] || ffmpeg -nostdin -v error -i video/s6bed-r2/S6-1-r2.mp4 -i video/s6door/S6-23-r1.mp4 -i video/s6face-r2/S6-4a-r2.mp4 -i video/s6floor/S6-5-r2.mp4 -i video/s6last/S6-4b-r2.mp4 $B -ss 96.2 -i $W -filter_complex "[0:v]trim=end_frame=300${P}[a];[1:v]trim=start_frame=156:end_frame=261${P}[b];[2:v]trim=end_frame=120${P}[c];[3:v]trim=end_frame=78${P}[d];[4:v]trim=end_frame=78${P}[e];[5:v]trim=end_frame=30${P}[f];[a][b][c][d][e][f]concat=n=6:v=1:a=0,fps=30[v]" -map "[v]" -map 6:a $X $O
+T=$(mktemp -d); for i in {0..73}; do ln -s ${1:A}/$(printf %04d $i).png $T/; done; for i in {74..77}; do ln -s ${2:A}/$(printf %04d $i).png $T/; done
+O=video/film/last-second-fall.mp4; [ -e $O ] || ffmpeg -nostdin -v error -i video/s6floor/S6-5-r2.mp4 -framerate 30 -i $T/%04d.png $B -ss 113.7 -i $W -filter_complex "[0:v]trim=end_frame=78${P}[d];[1:v]scale=out_color_matrix=bt709:out_range=tv${P}[e];[2:v]trim=end_frame=30${P}[f];[d][e][f]concat=n=3:v=1:a=0,fps=30[v]" -map "[v]" -map 3:a $X $O

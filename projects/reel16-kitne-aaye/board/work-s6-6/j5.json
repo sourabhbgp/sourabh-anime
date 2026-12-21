@@ -1,0 +1,15 @@
+{
+ "defaults": {
+  "aspect": "16:9",
+  "refs": [
+   "projects/reel16-kitne-aaye/board/work-s6-6/guide-inb2.png"
+  ]
+ },
+ "jobs": [
+  {
+   "id": "inb-2",
+   "prompt": "Image 1 is an animator's sheet with three equal columns on a plain light grey page, one thin floor line at 93 percent down. Column 1 (left) and column 3 (right) hold two finished drawings of a man whose knees give way: on the left he is in a half squat, feet on the floor; on the right both knees have reached the floor. KEEP columns 1 and 3 exactly as they are. The MIDDLE column holds only a rough: his upper body, already at the right height and size (top of his hair at 24 percent down). FINISH THE MIDDLE DRAWING as the exact in-between of left and right: keep his head, face, shoulders, arms and hands where the rough has them, and draw his lower half: a very deep crouch, falling onto his knees. BOTH KNEES ARE CLEARLY STILL IN THE AIR, about as high above the floor line as his hand is long, pushed forward and down toward us, seen from the front as two rounded white pyjama knees; empty grey page is visible between the knees and the floor line; the shins run steeply back and down behind the knees to the feet; both feet stand on their toes behind, heels lifted high, toes on the floor line, partly hidden behind the knees; the blue-grey kurta lies over the thighs, its hem hanging just under the knees, a few folds in the lap. NOT kneeling yet: nothing but the toes touches the floor. Arms hang straight down, limp, hands open and empty, not touching the floor. Same man, same fixed camera, same scale. No shadow, no ball, no text, no arrows. Style: identical to the two finished drawings: 2D TV anime, clean dark ink outlines, flat cel colour with one shade tone.",
+   "out": "projects/reel16-kitne-aaye/board/work-s6-6/inb-2.png"
+  }
+ ]
+}

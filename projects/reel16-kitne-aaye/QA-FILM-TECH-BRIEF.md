@@ -1,0 +1,6 @@
+# Reel 16: technical check of the whole film
+Worker agent: never call the advisor, start no other agents. Report only, change nothing, commit nothing. Paths from `projects/reel16-kitne-aaye/`. Load `reel-qa`, `continuity-check`. You did not make this.
+Film `video/film/film-r1.mp4` (about 119.9 s). The part to 96.20 was checked today (`qa/TECH-S5R3.md`): there only the sound level and that nothing changed. **Look hard from 95 s to the end**, frame by frame where something moves: joins at 96.20, 106.20, 109.70, 113.70, 116.30, 118.90; the pull back from the bat; mouths on the words; hands (thumb and four fingers); the same Papa, kurta, light and wall from door to face to floor to face; age and colour of his face only getting worse, never better, over the ball shot; each bounce on its sound; no flash, pop, double drawing; the silence (no hum, click, dropout heard as a fault); the black on one frame.
+SAFETY: nothing of the room, a body, a shadow, a reflection, a method anywhere. Safe zones. Loudness and true peak.
+Do the parts beside each other where it is safe; no full renders.
+`qa/TECH-FILM-R1.md`, max 25 lines, first line PASS or FIX; faults with film time, A must / B should / C leave, smallest fix. Reply only with the path.

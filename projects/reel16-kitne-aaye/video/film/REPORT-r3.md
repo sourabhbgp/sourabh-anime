@@ -1,0 +1,6 @@
+- **Files:** `video/film/film-r3.mp4` (130.20 s, 3906 frames), `video/film/ending-from-s6-r3.mp4` (34.00 s), `video/s6end/S6-6-r2.mp4` (270 frames), `video/s6end/strip-fall.jpg`. Code: `video/s6end/work/build_r2.py`, `render_r2.sh`.
+- **The fall:** frozen until 3.17, then down in 7 frames, faster every frame, knees on the tile at 3.40 as before (film 124.60). The body sinks a little too deep at 3.47 and 3.50 and is still from 3.57. Existing drawings, on ones, none left out, no cross-fade; the feet stay planted until the knees land.
+- **Nothing else changed:** S6-6 rendered old and new: frames 0 to 81 and 112 to 269 (before 2.73, from 3.73) are identical bit for bit. In the film only frames 3718 to 3747 differ from r2 (the rest only by encoding, 50 dB or better).
+- **Sound:** same `film-r2.wav`, decoded sound identical to r2. The knock peaks within 5 ms of the knee frame; the cloth sound starts at about 3.18, now together with the fall.
+- **Checks:** 0 flash frames in the film and in the ending; render lock removed.
+- **Not checked:** nobody has watched it play in real time; I looked at every frame from 3.13 to 3.60 as stills. No independent QA.

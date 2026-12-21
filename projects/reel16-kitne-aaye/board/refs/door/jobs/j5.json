@@ -1,0 +1,23 @@
+{
+ "board": "projects/reel16-kitne-aaye/board",
+ "jobs": [
+  {
+   "id": "door-up-t1",
+   "out": "projects/reel16-kitne-aaye/board/refs/door/up-t1.png",
+   "aspect": "1:1",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/door/s1-t2.png"
+   ],
+   "prompt": "Square picture. This is the next drawing of the locked shot in the reference picture: same camera, same size, same line weight and flat cel colours. UNCHANGED at exactly the same place: the whole head, hair, face, glasses, ear, chin, the background. CHANGE ONLY the shoulders and the kurta: he has drawn a sharp breath in and holds it: BOTH shoulders are pulled clearly UP toward the ears, about 5 percent of the picture height higher than in image 1, the collar rides up and closer round the neck, less neck is seen, the chest is lifted and full, short tight folds run from the armpits to the collar. The far arm (picture right) still runs out of the right edge, now stiff and straight. No hand is seen. The face does not change."
+  },
+  {
+   "id": "door-up-t2",
+   "out": "projects/reel16-kitne-aaye/board/refs/door/up-t2.png",
+   "aspect": "1:1",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/door/s1-t2.png"
+   ],
+   "prompt": "Square picture. This is the next drawing of the locked shot in the reference picture: same camera, same size, same line weight and flat cel colours. UNCHANGED at exactly the same place: the whole head, hair, face, glasses, ear, chin, the background. CHANGE ONLY the shoulders and the kurta: he has drawn a sharp breath in and holds it: BOTH shoulders are pulled clearly UP toward the ears, about 5 percent of the picture height higher than in image 1, the collar rides up and closer round the neck, less neck is seen, the chest is lifted and full, short tight folds run from the armpits to the collar. The far arm (picture right) still runs out of the right edge, now stiff and straight. No hand is seen. The face does not change."
+  }
+ ]
+}

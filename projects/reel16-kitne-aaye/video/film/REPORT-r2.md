@@ -1,0 +1,10 @@
+# The whole film, round 2, and the longer door: report
+- **Files:** `film-r2.mp4` (**130.20 s**, 3906 frames), `ending-from-s6-r2.mp4` (34.00 s), `film-r2.wav`; the door: `video/s6door-r5/S6-3-r5.mp4`, `S6-3-r5-sound.mp4`, `strip.jpg`. Longer than the 2:06 to 2:09 planned: S6-6 is 9.0 s because of the last piano note.
+- **Door, 106.20 to 112.00:** mouths set to the new line. On "Ek over" (109.53 to 110.30) he looks down at the ball and it hops once, low; his eyes are back on the door before "mere saath?". Then he waits, smiling: one blink at 111.20. LEFT hand in five drawings from 111.47, palm flat from 111.80 to the cut, 6 frames.
+- **Images:** 2 new in-betweens of the LEFT hand. A third (the ball hand half up) failed 4 times without a picture, so the hop uses the toss drawings of round 1. The lowered eye and the blink are drawn in code. No Studio slot changed.
+- **Joins (film time):** 48.87, 62.47, 79.30, 96.20, 106.20, 112.00, 116.00, 118.60, 121.20. First and last frames of every part match its own file; 121.20 runs through with no jump.
+- **Sound:** -14.2 LUFS, true peak -1.1 dBTP, one gain for the whole film, limiter at most 1.2 dB. Offset 0 at 7 places in the film, 5 in the ending. Silence from 112.95 and round the ball about -58 dB; the theme from 125.30 about -33 dB.
+- **Scans:** 0 flash frames, nothing black or frozen. The dropout scan marks 15 frames: 11 in the first 8 s (r1 had 11 there too; I did not look at them) and 121.17 to 121.27, looked at: only the shake.
+- **Weak, door:** (1) the hop has two hand drawings, so the hand jumps up and down in one frame each. (2) The still part of the wait is about 0.35 s, because the hand must start at 111.47 to land on the cue. (3) The hop makes no sound.
+- **Weak, end (from END and SOUND):** the pull back is quick between 122.2 and 123.4; the knees are faint on a phone; the theme ends open, not on its home note.
+- **Not checked:** nobody has watched or heard it play. I looked at stills: the door on every second frame from the new words on, the ending two a second. Scenes 1 to 5 are the same files as in r1 and were not looked at again. No independent QA.

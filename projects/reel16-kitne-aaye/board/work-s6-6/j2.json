@@ -1,0 +1,16 @@
+{
+ "defaults": {
+  "aspect": "9:16",
+  "refs": [
+   "projects/reel16-kitne-aaye/board/work-s6-6/guide-stand.png",
+   "projects/reel16-kitne-aaye/board/frames/S6-3-06.png"
+  ]
+ },
+ "jobs": [
+  {
+   "id": "stand-1",
+   "prompt": "Complete image 1. Image 1 is a finished drawing of a standing man from his hair down to his knees, placed at the top of an empty light grey page. KEEP everything that is already drawn EXACTLY as it is: same position, same size, same face, glasses, open mouth, hair, kurta, rolled sleeves, hanging arms and hands, every outline and every fold. ONLY draw what is missing below his knees: the lower part of the loose white cotton pyjama trousers, straight, a few pale lilac-grey folds, hems at the ankles, and TWO BARE FEET standing flat on the floor, soles at about 94 percent down, seen from the front at the same three-quarter angle as his body: toes pointing toward us and a little to picture right, five toes on each foot, feet a hand's width apart, full weight on both. The feet have the same tan skin as his hands. Camera at his eye height, far away, so we look only slightly down on the feet. Image 2 shows the same man's bare feet and trouser hems from the side, for the drawing style only. Remove the visible edge of the pasted part: one even plain light grey background everywhere, no floor line, no shadow, no ball, nothing else. Style: 2D TV anime, clean dark ink outlines of the same weight as in image 1, flat cel colour with one shade tone. No text, no watermark.",
+   "out": "projects/reel16-kitne-aaye/board/work-s6-6/stand-1.png"
+  }
+ ]
+}

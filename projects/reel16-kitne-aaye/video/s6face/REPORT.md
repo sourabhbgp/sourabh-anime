@@ -1,0 +1,9 @@
+# S6-4a, his face: report
+- **Files:** `S6-4a-r1-sound.mp4` (locked sound 17.90 to 21.90), `S6-4a-r1.mp4` (silent), `strip.jpg`, `TIMING.md`. 120 frames. Six stills S6-4a-01 to 06 in Studio, to review. Layers for S6-4b: `board/work-s6-4/layers/README.md`. 3 of 8 images used (the body only); no face redrawn, features only joined and moved in code.
+- **Checks:** 0 flash frames, 0 dropouts, sound offset 0; glasses 0 change, hair 0.2 % on one frame, from 0.97 to 1.73 nothing in him moves; clean skin only gets darker (luma 192 to 186). Looked at in full size and at 360 px.
+- **Stranger test, 3 cold calls (Sonnet, 6 stills, muted): PARTLY.** All three: happy, then he sees or hears something. 1: "worried, shocked or alarmed ... sudden concern". 2: "worried, shocked, or dismayed ... something upsetting". 3 (360 px): "shocked or alarmed ... startled". Nobody said "terrible" or a death. Run on the render before the last hair fix (faces the same); the first version scored the same. Texts: `qa/s6-4a-stranger/`.
+- **Weak, 2.77 to 4.00:** the approved third face has big white eye highlights; the dead eyes before it have none, so a little life comes back. Not changed (faces as they are). Smaller highlights are my first try for a stronger test.
+- **Weak, 0.33 to 1.73:** without the door shot before it, strangers read the arm as a gesture or a welcome.
+- **Weak, 0.00 to 0.20:** the door leaf may look like a glitch; to drop it, empty `DOOR` in `build.py`. **2.47 and 2.77:** two drawings overlap faintly for 1 to 2 frames.
+- **Choices:** his wider smile in the held breath is the artist's `s1-t2`, the one on the sheet's body picture; the end colour is 0.33 (third face 0.2, fourth 0.5). The locked sound keeps a floor of about -62 dB after 18.85, not digital silence.
+- **Not checked:** nobody has watched it play with sound; no independent eye has seen it.

@@ -1,0 +1,23 @@
+{
+ "jobs": [
+  {
+   "id": "door-lift-1",
+   "aspect": "1:1",
+   "refs": [
+    "projects/reel16-kitne-aaye/video/s6door/work/img/c-lift.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/video/s6door/work/img/lift-1.png",
+   "prompt": "Edit image 1 in place. It is a crop of an anime film frame. Keep the crop, camera, door, wall, cupboard, light, the man's body, his upper hand, colours, line weight and flat cel style EXACTLY where they are, to the pixel. THE ONLY CHANGE: repair the rolled sleeve and elbow of the lower arm (his RIGHT arm, the one with the open empty palm). At present the sleeve is cut by a straight vertical seam at about 35 % across, 50 to 62 % down of the crop: folds stop dead, a loose curl of ink hangs under the elbow, and a paler rectangle lies on the kurta below. Draw the sleeve as ONE whole piece: the upper sleeve comes down to the elbow, the bunched folds run on without a break into the rolled cuff, the cuff keeps its place and its slant, the underside of the sleeve is one closed dark outline from the elbow to the cuff. Below the sleeve the kurta is one even blue-grey with its soft fold shadows, no rectangle, no seam, no loose lines. The bare forearm, the hand and the tennis ball in the air do not change at all. Clean dark outlines and flat cel colour as in image 1. One hand = one thumb and four fingers. No new objects, no text."
+  },
+  {
+   "id": "door-mid-1",
+   "aspect": "1:1",
+   "refs": [
+    "projects/reel16-kitne-aaye/video/s6door/work/img/c-empty.png",
+    "projects/reel16-kitne-aaye/video/s6door/work/img/c-lift.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/video/s6door/work/img/mid-1.png",
+   "prompt": "Edit image 1 in place. It is a crop of an anime film frame. Keep the crop, camera, door, wall, cupboard, light, the man's body, his upper hand, colours, line weight and flat cel style EXACTLY where they are, to the pixel. THE ONLY CHANGE: the lower arm (his RIGHT arm, open empty palm facing up) is raised a little, as in the first half of a small easy toss: the bare forearm turns up from the same elbow by about 9 degrees, so that the open palm's fingertips end at about 80 % across and 45 % down of the crop instead of 53 % down; same hand, palm up, four fingers together, thumb on the near side. The rolled cuff turns with the forearm by the same small amount, the sleeve folds follow without a break, one closed outline under the elbow. The wood, wall and kurta where the arm was before are clean and complete. Clean dark outlines and flat cel colour as in image 1. One hand = one thumb and four fingers. No new objects, no text. Image 2 only shows the same arm at the TOP of the toss (its sleeve is drawn badly, do not copy the sleeve): the new arm is half way between image 1 and image 2."
+  }
+ ]
+}

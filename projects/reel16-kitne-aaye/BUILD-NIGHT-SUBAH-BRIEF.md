@@ -1,0 +1,7 @@
+# Reel 16: the night door with only "Subah." (a version for Sourabh to compare; he has not chosen yet)
+Worker agent: never call the advisor, start no other agents; if stuck, write it down and stop. Commit nothing. No `rm`, never write over an existing file. Paths from `projects/reel16-kitne-aaye/`. Load `sound-mix`, `sound-ambience`, `reel-qa`.
+Spec: `director/NIGHT-LINE-OPTIONS.md`, option 1 and the part "The other half". Base: `video/s6door/` (its `work/` code, `TIMING.md`), sound `sound/s6/` (`stems-r1/`, `parts_mix.py`, `cues-s6.json`).
+1. Sound: new files `sound/s6/s6-r2-subah.wav` (28.10 s) and `cues-s6-r2-subah.json`. Out: the words "So gaya" (with no hole in the room sound). The boy: he turns over 0.15 to 0.75 of S6-2, then two short, even, easy sleeping breaths 0.80 to 1.90, a little louder than now, clearly a boy asleep: no snort, no gasp, no strain, no long last breath. "Subah." stays at 4.07 to 4.54. Nothing outside S6-2 changes: prove it.
+2. Picture: S6-2 only, from the same stills: smile 2.05 to 2.25, hand 2.20 to 2.80, blink about 3.60, mouth shut until "Subah.", cut at 5.20 on the smile. New folder `video/s6door-r2/`: `S6-2-r2.mp4`, and `scene6-to-palm-r2-subah.mp4` = `video/s6bed/S6-1-r1.mp4` + the new S6-2 + S6-3 as it is, with the new sound to 17.90 (as `video/s6join/scene6-to-palm-r1.mp4`).
+3. Render lock: `mkdir video/.render-lock`, `rmdir` after, also on failure. Check: sync, no click, the breaths heard through a phone filter, no pop in the picture.
+4. `video/s6door-r2/REPORT.md` LAST, max 8 lines. Reply only with that path.

@@ -33,3 +33,16 @@ Not used: src/fs-476029.mp3 (CC0; someone speaks in it).
 | ../music/src/schubert-d959-andantino-pitman.flac | ../music/CREDITS.md | Paul Pitman (Musopen) | public domain | the theme, to 18.85 |
 
 Downloaded, not used (CC0): fs-372222, fs-735296, fs-680668, fs-388454, fs-737994, fs-512805.
+
+# `s6-r4.wav` (round 4, no night door)
+Same sources as `s6-r1.wav`, less the boy's turn and breath (fs-856380) and the quilt (fs-481075). fs-207116 is now only the little one's breath, 0.10 and 3.18. Vessel 13.15, tick 13.51, ball 17.70 to 19.46, roll 19.31 to 19.83, birds 10.00 to 14.45, piano to 14.45.
+
+# `s6-r5.wav` (round 5: "Ek over, mere saath?", the knees, the theme)
+Same sources as `s6-r4.wav`. Vessel 10.27, tick 15.81, ball 20.00 to 21.76, roll 21.61 to 22.13, birds 10.00 to 16.75 (file 56.0 to 63.2), piano to 16.75, theme (same Pitman recording, file 8.38 to 12.50) 29.10 to 34.00. New, pages read 2026-12-21:
+
+| File | Page | Author | Licence | Used for |
+|---|---|---|---|---|
+| src/fs-496187.mp3 | https://freesound.org/s/496187/ "Light Body thud (on clothing)" | JonasTisell | CC0 | the two knees on the tile, 28.40 |
+| ../s3/src/fs-481075.mp3 | as in ../s3/CREDITS.md | khenshom | CC0 | the cloth round them |
+
+Downloaded, not used (CC0): fs-393021 (josecruz98), fs-841852 (Dreadman247), fs-369889 (SpliceSound).

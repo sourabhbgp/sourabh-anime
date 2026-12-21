@@ -1,0 +1,23 @@
+{
+ "board": "projects/reel16-kitne-aaye/board",
+ "jobs": [
+  {
+   "id": "door-up-t5",
+   "out": "projects/reel16-kitne-aaye/board/refs/door/up-t5.png",
+   "aspect": "1:1",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/door/low-t1.png"
+   ],
+   "prompt": "This is the next drawing of the locked shot in the reference picture: same camera, same size, same line weight and flat cel colours. UNCHANGED at exactly the same place: the whole head, hair, face, glasses, ear, chin, the background. CHANGE ONLY the shoulders and the kurta: he has pulled a sharp breath in and holds it. It is a SMALL natural lift, never a shrug, never a cringe: both shoulders sit only a little higher than in the reference, about 3 percent of the picture height, still sloping down from the collar, never level with the chin. The collar and the buttons move up only a hair. The chest is a little fuller. He does not lean back. The far arm still runs down out of the picture near the bottom right corner. No hand is seen."
+  },
+  {
+   "id": "door-up-t6",
+   "out": "projects/reel16-kitne-aaye/board/refs/door/up-t6.png",
+   "aspect": "1:1",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/refs/door/low-t1.png"
+   ],
+   "prompt": "This is the next drawing of the locked shot in the reference picture: same camera, same size, same line weight and flat cel colours. UNCHANGED at exactly the same place: the whole head, hair, face, glasses, ear, chin, the background. CHANGE ONLY the shoulders and the kurta: he has pulled a sharp breath in and holds it. It is a SMALL natural lift, never a shrug, never a cringe: both shoulders sit only a little higher than in the reference, about 3 percent of the picture height, still sloping down from the collar, never level with the chin. The collar and the buttons move up only a hair. The chest is a little fuller. He does not lean back. The far arm still runs down out of the picture near the bottom right corner. No hand is seen."
+  }
+ ]
+}

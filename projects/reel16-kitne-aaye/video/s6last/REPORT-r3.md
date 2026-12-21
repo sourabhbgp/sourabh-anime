@@ -1,0 +1,8 @@
+# Ending fixes r3: B1, B2, B3, C4, C6 done in code, 0 new images. Film not joined. Before and after: `video/s6last/fixes-r3.jpg`
+- **B1 + C4, `video/s6face-r3/S6-4a-r3.mp4`:** 112.03 to 112.27, eight real in-between drawings (smile, half smile, almost flat, flat); moustache and cheek line go with the mouth, never two mouths. The two forehead lines stay from 112.47 to 113.70.
+- **B2 + C6, `video/s6last/S6-4b-r3.mp4`:** 117.67 to 117.83 brows and forehead folds, bags under the eyes gain ink until 117.90, the wet edge rises out of the lower lid 117.87 to 118.00. The orange speck is now moustache brown.
+- **B3, `video/s6floor/S6-5-r3.mp4`:** feet about (219,179,144), before (247,183,135), all 78 frames; only the feet's skin changed.
+- **Proof, rendered frames old against new:** S6-4a 0 to 69 and 78 to 82 identical, 83 to 119 differ only at the forehead lines. S6-4b 0 to 35 identical, 36 to 40 and 52 to 77 differ only at the speck (about 20 x 20 px). 120, 78, 78 frames as before, same cuts and push; 0 flash frames, 0 dropouts.
+- **Weak:** at 117.77 the brows still change drawing on one frame (they now meet in place, the new folds start at half ink). For two or three frames there the thin outer end of his left brow (picture left) is cut short, seen only when zoomed.
+- **Not checked:** nobody has watched it play in real time. The files are silent like the r2 parts used in the join; no `-sound` versions made, the sound is untouched.
+- Code: `video/s6face-r3/work/build.py`, `video/s6last/work/build_r3.py`, `video/s6floor/work/build_r3.py`. For the join: swap in these three files, nothing else changes.
