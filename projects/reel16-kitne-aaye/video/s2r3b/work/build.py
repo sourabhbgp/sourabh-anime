@@ -4,7 +4,7 @@
 Every frame = approved stills (2x) + one camera window (always a downscale). E1 comes from the approved r3 build, imported."""
 import os, sys, subprocess
 import numpy as np, cv2
-cv2.setNumThreads(3)
+cv2.setNumThreads(2)
 F = 'board/frames/S2-'; W2 = 'video/s2r3b/work/src2x/'; N, SPARE = 572, 12
 # shot starts (first frame of each dissolve) and full-in frames
 E1, M1, E2, M2, E3, P = 0, 164, 215, 332, 383, 506; D = 15
@@ -47,10 +47,10 @@ def shot_M1(f):
     o = shoot(im, 1 / .91, .5, (.012 + .02 * .91 * t) / .09)             # tilt down 2 % of the frame a second
     rng = np.random.default_rng(7); L = np.zeros((1920, 1080), np.float32)
     for i in range(34):                                               # dust in the sun between the window and the table
-        x, y, r = rng.uniform(140, 900), rng.uniform(420, 1330), rng.uniform(1.6, 3.4); vx, vy = rng.uniform(-9, 14), rng.uniform(5, 16); ph = rng.uniform(0, 6.3)
+        x, y, r = rng.uniform(140, 900), rng.uniform(420, 1330), rng.uniform(2.4, 5.0); vx, vy = rng.uniform(-9, 14), rng.uniform(5, 16); ph = rng.uniform(0, 6.3)
         X, Y = x + vx * t + 5 * np.sin(1.3 * t + ph), y + vy * t - 34 * t
-        cv2.circle(L, (int(X * 16), int(Y * 16)), int(r * 16), float(.34 + .22 * np.sin(1.7 * t + ph)), -1, cv2.LINE_AA, 4)
-    L = cv2.GaussianBlur(L, (0, 0), 1.3)[..., None]
+        cv2.circle(L, (int(X * 16), int(Y * 16)), int(r * 16), float(.30 + .18 * np.sin(1.7 * t + ph)), -1, cv2.LINE_AA, 4)
+    L = cv2.GaussianBlur(L, (0, 0), 2.2)[..., None]
     return np.clip(o * (1 - L) + np.float32([225, 246, 255]) * L, 0, 255)
 _yx = np.mgrid[0:1920, 0:1080].astype(np.float32)
 def shot_M2(f):
@@ -91,7 +91,7 @@ def shot_E2(f):
 
 # ---------- E3
 E3T = [(0, F + 'E3b-base-r1.png'), (410, W2 + 'papa-nc-33.png'), (413, W2 + 'papa-nc-67.png'), (416, F + 'E3b-papa-chin-r1.png'), (431, W2 + 'papa-cs-50.png'), (433, F + 'E3b-papa-smile-r1.png'),
-       (443, F + 'E3b-papa-turn-r1.png'), (458, F + 'E3b-empty-r1.png'), (482, F + 'E3b-down1-r1.png'), (490, F + 'E3b-down2-r1.png'), (498, F + 'E3b-down3-r1.png')]
+       (443, F + 'E3b-papa-turn-r1.png'), (458, F + 'E3b-empty-r1.png'), (482, W2 + 'E3b-down0a.png'), (486, W2 + 'E3b-down0b.png'), (490, F + 'E3b-down1-r1.png'), (495, F + 'E3b-down2-r1.png'), (500, F + 'E3b-down3-r1.png')]
 def shot_E3(f):
     im = S(pick(E3T, f))
     if 452 <= f < 458:                                                # Papa's layer: gone behind the left wall in 6 frames, stepping out on twos while it fades

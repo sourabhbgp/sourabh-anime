@@ -1,3 +1,27 @@
+# UPDATE 2026-12-21, end of the second session (wins over everything below). START HERE on "resume"
+**Next session = scenes 3, 4 and 5 IN PARALLEL, frames and everything (Sourabh's plan).** He said yes to all three scenes ("apart from that, everything looks okay"); ONE open point:
+- **OPEN, settle it first (one short question): the 51 in scene 3.** He read it as "days remaining" and said it is not important. It is the boy's test score (82 in scene 1, now 51); that he misread it is itself a warning. Scene 4 needs it: "Abhi nahi aaya" is only a lie if we saw the result. My recommendation: keep the sheet but make it plainly marks ("51/100", same sheet as the 82), a glance and not a 1.0 s hold. If he still wants it out: he hides nothing, scene 3 opens on his face, and scene 4's lie must be shown in another way. Then the scene 3 director (or a small edit) updates `PLAN-S3-R2.md` S3-1.
+## State
+| Part | State | File |
+|---|---|---|
+| Hook, scenes 1, 2 | LOCKED, no queue, QA or fix unless he asks | `video/s2r3d/hook-s1-s2-r3d.mp4`, 48.87 s |
+| Script | v7 (Papa's breakdown in scene 8); words of scenes 3 to 5 unchanged | `script/script-v7.txt` |
+| Scenes 3, 4, 5 plans | round 2, told to him in plain words, OK except the 51; 14.0 / 17.5 / 16.0 s | `director/PLAN-S3-R2.md`, `-S4-R2`, `-S5-R2`, `CAST-*-R2.md`; decisions `DIRECTOR-S3-S5-REVISE.md` |
+| Changes to SEE lines he was told | shawl slips and Papa lifts it back; scene 4 at dusk; tonight's full plate on his desk in scene 5 | not yet in the script: goes into v8 |
+| Ending | shown ONLY by the surroundings: no words, no text, no new people, almost no extra time; it may stay open. The morning door stays (Papa happy, ball, "Beta... subah ho gayi", palm on the door, silent cut to the photo; never opens) | ideas `script/CAUSE-IDEAS-R2.md`, blind test `qa/cause-test/` |
+| Ending, asked, NOT answered | the sister's thumbs up to Mummy inside the hug (0 s): my pick | ask again when v8 is shown |
+| Reel length | about 2:40 | |
+## Order of work next session
+1. The 51 question. 2. `script/script-v8.txt`: the SEE changes above, the morning door, the thumb if yes (writer agent); keep his Claude Doc in step (https://claude.ai/artifact/TBFLZtb3hvN8Zvj9gmDpFB). It is still on v6.
+3. **`S3-lead-states` FIRST, alone** (his face and body a little worse in 3, 4, 5): all three scenes build on it. Then the other 13 sheets, three art agents at once, one per scene (S3: room, desk top, Papa night, lead at desk; S4: hall dusk, Mummy, lead, lean, knitting; S5: grip, sister night, lead poses, places night). S5's room view C waits for `S3-room`. His yes in Studio before any frame.
+4. Sound at the same time as the refs (voices for 3 scenes, his ear). 5. Stills per scene in parallel, a fresh continuity check of the stills of all three together. 6. Builds: ONE heavy render at a time (16 GB RAM). 7. Join, QA, then him.
+## Rules learned today
+- "Nothing is fixed ... our main goal is to create the good video": reopen approved things only by proposing it to him first.
+- No breath, shoulder or sway made by stretching a still, however small (he saw 1 %). The boy gets visibly worse in every scene AND hides it: name the cover and the slip in each plan.
+- Several directors in parallel need one shared sheet of his state and one list of props before they start: this time they contradicted each other (plate, book, lamp, sides).
+- Agents: Claude with `--permission-mode bypassPermissions` and advisor off; Codex with `-c check_for_update_on_startup=false` (its Herdr hook is trusted now). One tab per scene, every pane labelled. A watcher that wakes on the FIRST blocked agent. A brief sent to a working agent is queued: `ctrl+enter` sends it at once.
+- All agents were closed at the end of this session. Studio server runs in pane "Studio server (:4747)".
+
 # UPDATE 2026-12-21 (wins over everything below). START HERE on "resume"
 - **Script now: `script/script-v6.txt`** + ONE approved change not yet written into a file: **scene 8 Papa breaks down** (approved by Sourabh 2026-12-21, "looks okay"): after "Papa... thoda sa kha lo", Papa lifts a piece of roti, it does not go in, his hand shakes, he covers his face and breaks (silent, shaking tears, breath catching, no words); the sister puts both arms round him; Mummy at the photo presses her saree end to her mouth; then the last picture as before. No sorry, no kaash, the act never shown. First job next session: write `script/script-v7.txt` (v6 + this).
 - **Full script for him to read: his Claude Doc "Kitne aaye? Full script" https://claude.ai/artifact/TBFLZtb3hvN8Zvj9gmDpFB** (scenes with English meaning, version and ending history). Keep it in step with the script.

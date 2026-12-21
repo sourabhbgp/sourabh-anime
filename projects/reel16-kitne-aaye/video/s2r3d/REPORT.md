@@ -1,0 +1,13 @@
+# Scene 2 r3d: Papa turns and walks out solid, the thumb comes down in steps, the plate slide is clean (2026-12-21). Checked on frames and numbers; NOT played in real time with sound
+- **Made:** `S2-r3d.mp4` (572 f), `hook-s1-s2-r3d.mp4` (1466 f, 48.87 s), `strip.jpg`. Scripts and new drawings in `work/`. Approved stills and sound untouched, nothing committed.
+- **1 Papa turns (443 to 446):** new three-quarter-away drawing, both feet flat, brown strap. Back view from 447: the approved drawing with only its strap made brown (it was not brown there).
+- **2 Papa leaves (447 to 455):** no fade, solid in every frame. Back view 3 f, then on twos: feet passing, long step, last bit of bag and heel at the edge; empty from 456. **Beyond the brief:** the passing and stepping poses are new drawings, without them one leg would slide frozen.
+- **3 Thumb down (482 to 505):** forearm lower with thumb up 482, approved down1 486, palm turning down 490, approved down2 494, down3 498. That is 5 drawings on fours (6 with the held thumb at 481), not "about 7". The torn `down0a/0b` are out. Thumb + four fingers on each, shoulder steady.
+- **4 Plate slide (512 to 521):** four in-betweens rebuilt; arm, plate and shadow move as one over bare wood. No orange outline seen. Approved mid (516) and end (522) unchanged.
+- **Image runs:** 5, one at a time. All first try except the passing pose (second try; the first looked like the push-off).
+- **Only 443 to 521 changed:** 38 frames there differ from r3c (443 to 457, 482 to 494, 498, 499, 512 to 515, 518 to 521); the other 534 rendered frames are identical files.
+- **Inside the changed frames, against the approved stills:** face and ear 0 px changed in all; book 0 px in the slide. In the two thumb drawings the shawl's arm side is redrawn, and hair tips beside the old thumb differ faintly (at most 20 of 255 levels). Push code unchanged.
+- **Film:** 0 to 893 decode md5-identical to r7b, 894 to 1465 to `S2-r3d.mp4`; sound md5-identical to r3c. Mp4 against renders 47.97 dB. No brightness flash in 440 to 525.
+- **How I looked:** each new drawing in a full frame, the strip at phone size; the held frames between them by numbers only, not one by one.
+- **Weak spots:** Papa goes from facing us to gone in 13 frames (0.43 s), which may feel quick. His shirt is slightly pinker at 443 and 450 than at 447. At 490 the hand swings out left before it comes down.
+- **Weak spots, slide:** a small dark mark under the table edge, right of the arm, stays still through the slide (it is in the approved mid too). The plate shadow is close to the approved mid and end, not identical.
