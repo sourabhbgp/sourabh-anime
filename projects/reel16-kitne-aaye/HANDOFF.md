@@ -1,6 +1,6 @@
 # UPDATE 2026-12-22, 00:05, end of the seventh session (wins over everything below). START HERE on "resume"
 **In short:** the old hook is out; the film gets a new hook (the push), a new middle in the Mummy scene, "entrance" three times, and the push also in scene 5. Words and most sounds are approved by him. The pictures and videos were being made by agents when the session closed. Every decision in order: the "seventh session" entries at the end of `DECISIONS-S6-S8.md` (the last ones win).
-## 1. First thing: look at the five agents (herdr workspace w7, they go on without the orchestrator)
+## 1. First thing: look at the four agents (herdr workspace w7, they go on without the orchestrator)
 `herdr agent list`. An agent that shows "done" may still have an image job waiting (limit: 90 image calls an hour, all agents together). Finished = its report file exists.
 | Agent | Makes | Finished when | Then |
 |---|---|---|---|
@@ -8,7 +8,7 @@
 | `push-build` | hook as video | `video/hook-push/REPORT.md` | look at the strip, then OPEN `hook-push-v1.mp4` for him: the first thing he waits for |
 | `s4-art` | at most 7 new faces, Mummy scene | `board/FRAMES-S4-KUCHNAHI.md`, row `board/preview/s4-kuchnahi.png` | hands and faces checked by a fresh viewer, then show him the row |
 | `s36-build` | lips for the two new lines | `video/s3r3/REPORT.md` | ready for the join |
-| `s5-director` | plan of the push in scene 5 | `director/PLAN-S5-PUSH.md` (NOT `-R3`, that is the old plan) | read it, tell him in plain words, his yes, then pictures and sound |
+| scene 5 plan | DONE, `director/PLAN-S5-PUSH.md` (20.40 s, +3.50 s, 5 new pictures), orchestrator finds it good; agent closed | | told to him in plain words 2026-12-22 00:05, his yes is OPEN; then pictures and sound |
 If an agent is gone: its brief (table 2) starts it again; drafts are in `board/work-hook-push/`, `board/work-s4k/`, `video/hook-push/work/`.
 ## 2. State
 | Part | His word | File | Brief |
