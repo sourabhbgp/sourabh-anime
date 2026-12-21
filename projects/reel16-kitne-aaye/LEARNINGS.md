@@ -30,3 +30,11 @@
 - Strangers judge a shock face on a blank ground too low: test it as a strip after the faces before it. (reel-expression)
 - Give a payoff line to the one who caused it: Papa put the bat away until after the entrance, Papa asks "ek over, mere saath?" at the shut door. His idea. (reel-script)
 - Start every unblocked job at once; he noticed waiting work before I did. (reel)
+
+## 2026-12-22, seventh session
+- **One word for one thing.** Test, entrance and result were three things to us and one mud to a viewer. Now "taiyaari" and three times "entrance". Ask of each script: what would somebody who half listens believe? (reel-script)
+- **A hook for a sad film hurts somebody innocent in 3 s.** Mild sadness tied with a quiet door in the blind test; the push scored far better on "go on watching" (other wording, not comparable). (reel-idea, reel-script)
+- **He does not have to be cruel to hurt:** face in pain and turned away, small force, she falls because she is small. (reel-expression, reel-direction)
+- **Silence that he chooses beats an interruption:** nobody else is to blame, and the viewer thinks with him. (reel-script)
+- **Hands in a rough six-panel sheet are wrong more often:** say it when showing, draw finals one by one, let a fresh checker see every hand enlarged. (reel-art, continuity-check)
+- **A hit needs its cause drawn:** three strangers asked why the plate falls; now she grabs it. (continuity-check)

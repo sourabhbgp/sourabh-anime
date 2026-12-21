@@ -1,0 +1,82 @@
+{
+ "_": "Scene 3 round 3, MEASURED from stems/. SCENE seconds, 0.00 = the cut in; frame = round(s * 30). Word groups: 28 dB under the line's loudest.",
+ "length_s": 14.2,
+ "cuts": {
+  "was 2.80": 2.8,
+  "was 11.00": 11.6
+ },
+ "word_groups": {
+  "PAPA Ab so jao,": [
+   1.49,
+   2.21
+  ],
+  "PAPA Sourabh.": [
+   2.46,
+   2.98
+  ],
+  "PAPA (yawn)": [
+   3.61,
+   4.21
+  ],
+  "BETA Papa...": [
+   4.35,
+   4.94
+  ],
+  "BETA agar entrance mein fail ho gaya toh?": [
+   5.62,
+   8.0
+  ],
+  "PAPA Aisa sochte bhi nahi.": [
+   8.44,
+   10.09
+  ],
+  "PAPA Tum kar loge.": [
+   10.55,
+   11.63
+  ]
+ },
+ "sounds": {
+  "book-drag": [
+   {
+    "start": 1.88,
+    "end": 2.35,
+    "loudest": 2.14
+   }
+  ],
+  "book-shut": [
+   {
+    "start": 10.12,
+    "end": 10.49,
+    "loudest": 10.32
+   }
+  ],
+  "chair": [
+   {
+    "start": 3.46,
+    "end": 3.79,
+    "loudest": 3.5
+   }
+  ],
+  "cloth": [
+   {
+    "start": 5.0,
+    "end": 5.5,
+    "loudest": 5.24
+   },
+   {
+    "start": 8.56,
+    "end": 9.01,
+    "loudest": 8.78
+   }
+  ],
+  "finger": [
+   {
+    "start": 0.46,
+    "end": 0.9,
+    "loudest": 0.65
+   }
+  ]
+ },
+ "music": null,
+ "moved": "everything after his question 0.60 s (18 frames) later than in s3-r2"
+}

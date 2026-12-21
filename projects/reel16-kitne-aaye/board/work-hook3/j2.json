@@ -1,0 +1,45 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "hk3-him-b",
+   "prompt": "Portrait 9:16 vertical frame, full bleed, no border. 2D TV anime film frame: clean dark ink outlines of even weight, flat cel colour with one or two shade tones, exactly the drawing style of the reference images; not painterly, no grain, no blur, no 3D. No text anywhere. Image 1 is an enlarged, soft crop of an approved film frame: draw this same picture again, sharp, with the finer line detail of a close-up. Keep the camera, the size and place of head, eyes, nose, mouth, ear, hair spikes, shoulders, the brown door leaf at picture right, the dark blue night wall, light and colours exactly as in image 1. Image 2 is his whole approved frame, image 3 his character sheet: the same boy, 18, thin, black spiky hair, his RIGHT eye (picture left) golden yellow, his LEFT eye (picture right) dark brown, never swapped, tired half-lowered lids, one flat grey-brown shadow under each eye, navy ringer t-shirt with a mustard yellow collar band. He is bent over his book, the head stays turned down to the book, eyes on the page: he does not look up. EXPRESSION: he snaps at somebody without looking up, frustrated and worn out, at the end of his strength, not evil, not furious: brows drawn together but NOT slanting down like a villain: the inner ends pinched and a little raised, two short creases between them, tired and desperate, the lids heavy, MOUTH WIDE OPEN in the middle of a shouted word, clearly larger than in image 1, dark inside, the edge of the upper teeth and the tongue just visible, jaw dropped, a tense line in the neck. No tears, no sweat, no blush, no vein mark.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-hook3/him-crop.png",
+    "projects/reel16-kitne-aaye/board/frames/S5-1a-4.png",
+    "projects/reel16-kitne-aaye/board/frames/S5-lead-poses.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-hook3/him-b.png"
+  },
+  {
+   "id": "hk3-op-b",
+   "prompt": "Portrait 9:16 vertical frame. Edit image 1, an anime film frame, in place. Keep everything identical and in the same place to the pixel: camera, plain warm peach wall, light, colours, outlines, her head, face outline, nose, ears, every hair strand, plait, ribbon, collar, dotted nightsuit, her face, her other arm at picture left. TWO CHANGES at picture right, nothing else: (1) THE BALL IS GONE, it has just slipped out of her hand: there is no ball anywhere in the picture. (2) HER LEFT HAND, at the same place in the air with the same wrist, cuff, sleeve and forearm, is now OPEN and EMPTY, its fingers have just let go and gone limp: palm toward us, the short thumb at its picture-left side hanging open to picture left, and four limp, half curled, uneven fingers, bent at the knuckles with their tips drooping toward us, NOT a wave, NOT a stop sign, NOT stretched: index, middle, ring and little finger, the little finger at picture right. Exactly five digits, a small child's hand of the same size as before. Behind it only the peach wall. Dry eyes, no tears, no wet shine, no red, no blush, no sweat drop, no motion lines. No text.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-hook2/n2-a.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-hook3/op-b.png"
+  },
+  {
+   "id": "hk3-floor-a",
+   "prompt": "Portrait 9:16 vertical frame, full bleed, no border. 2D TV anime film frame: clean dark ink outlines of even weight, flat cel colour with one or two shade tones, exactly the drawing style of the reference images; not painterly, no grain, no blur, no 3D. No text anywhere. Image 1 is an approved film frame: a man's bare feet on the floor of a passage. Make the SISTER PICTURE of it: the same low camera, the same framing, the same place of the line where wall and floor meet (38 percent down), the same few large tile joints, the feet standing at the same place at the left, but with other things in it. WHO: a small girl of 8 stands there instead of the man. Two small bare CHILD'S feet seen from the side, toes to picture right, flat and still on the floor, about three quarters of the size of the man's feet: the near foot from 12 to 38 percent across, its sole at 52 percent down, five toes; the far foot a little behind it, half hidden. Smooth round child's feet and ankles, no tendons, no veins. Straight thin legs in pale yellow cotton pyjama trousers with small white dots, hems at the ankles, both legs going up and out of the TOP of the frame; trousers all the way up, no hands, no plait. Image 3 shows her trousers and feet. PLACE AND LIGHT: image 2 shows where she stands at night: a warm lit doorway. The wall is the plain warm peach orange wall of image 2, a flat brown skirting strip along its bottom, the floor is the warm orange-brown tiled floor of image 2 with thin darker joints, warm soft lamp light. At the left, behind her legs, instead of the green cupboard, stands the straight plain BROWN WOODEN POST of the door frame of image 2, from 0 to 30 percent across, going out of the top, standing on the floor. A small soft contact shadow under each foot. The right side and the whole lower half are empty floor and wall. NO ball, no man, no cupboard, no object on the floor.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-hook3/papa-floor.png",
+    "projects/reel16-kitne-aaye/board/work-hook3/door-floor.png",
+    "projects/reel16-kitne-aaye/board/work-hook3/sis-feet.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-hook3/floor-a.png"
+  },
+  {
+   "id": "hk3-floor-b",
+   "prompt": "Portrait 9:16 vertical frame, full bleed, no border. 2D TV anime film frame: clean dark ink outlines of even weight, flat cel colour with one or two shade tones, exactly the drawing style of the reference images; not painterly, no grain, no blur, no 3D. No text anywhere. Image 1 is an approved film frame: a man's bare feet on the floor of a passage. Make the SISTER PICTURE of it: the same low camera, the same framing, the same place of the line where wall and floor meet (38 percent down), the same few large tile joints, the feet standing at the same place at the left, but with other things in it. WHO: a small girl of 8 stands there instead of the man. Two small bare CHILD'S feet seen from the side, toes to picture right, flat and still on the floor, about three quarters of the size of the man's feet: the near foot from 12 to 38 percent across, its sole at 52 percent down, five toes; the far foot a little behind it, half hidden. Smooth round child's feet and ankles, no tendons, no veins. Straight thin legs in pale yellow cotton pyjama trousers with small white dots, hems at the ankles, both legs going up and out of the TOP of the frame; trousers all the way up, no hands, no plait. Image 3 shows her trousers and feet. PLACE AND LIGHT: image 2 shows where she stands at night: a warm lit doorway. The wall is the plain warm peach orange wall of image 2, a flat brown skirting strip along its bottom, the floor is the warm orange-brown tiled floor of image 2 with thin darker joints, warm soft lamp light. At the left, behind her legs, instead of the green cupboard, stands the straight plain BROWN WOODEN POST of the door frame of image 2, from 0 to 30 percent across, going out of the top, standing on the floor. A small soft contact shadow under each foot. The right side and the whole lower half are empty floor and wall. NO ball, no man, no cupboard, no object on the floor.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-hook3/papa-floor.png",
+    "projects/reel16-kitne-aaye/board/work-hook3/door-floor.png",
+    "projects/reel16-kitne-aaye/board/work-hook3/sis-feet.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-hook3/floor-b.png"
+  }
+ ]
+}

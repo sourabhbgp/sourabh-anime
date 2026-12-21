@@ -1,0 +1,7 @@
+# Scene 4, round 7: 1.0 s of no voice after "Mummy..." (2026-12-21). Hear `s4-r7.wav`
+1. **Weak, listen for:** nobody has heard it by ear. His small breath in (7.73 to 8.07, his own, same take) is as quiet as the piano; on a phone it may not be heard. Two soft needle clicks are new in the pause (7.36, 7.72).
+2. **Scene 5 must be rebuilt with it** (as for r6): piano `stems/music-for-s5.wav`, room bed 4.67 s later in its recording. Only its first 1.75 s has other piano notes, after that it is the present music. The hidden piano join now sits 0.23 s before the note at 1.97, because a plain shift would have cut between two notes. The joined mix of scenes 4 and 5 is not built.
+3. **Length 21.50 s = 645 frames**, 20 frames (0.667 s) longer than r6: the pause was 0.34 s, now 1.00 s (7.19 to 8.19). Everything up to 7.19 is as in r6, everything after it 20 frames later.
+4. **Times:** Mummy... 6.55 to 7.19, main 8.19 to 8.61, Taiyaari 8.46 to 9.90 (still cuts off "main"), Haan 11.09 to 12.54, Kuch bol 12.95 to 14.11, silence 1.79 s, Kuch nahi 15.90 to 17.71. All in `cues-s4-r7.json` (film clock).
+5. **Checked:** piano in the pause does not swell (median -41.3 dB, scene -39.8); -15.5 LUFS, peak -1.9, no clipping; no jump in the piano at the cut to scene 5; every word right in 4 of 4 read-backs, phone too.
+6. Files: `s4-r7.wav`, `s4-r7-nomusic.wav`, `stems/`, `cues-s4-r7.json`. 0 credits. My first try is in `check/first/`. Rebuild: `build_s4_r7.py`, `check_s4_r7.py`.

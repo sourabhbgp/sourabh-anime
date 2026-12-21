@@ -1,0 +1,7 @@
+# Scene 4, round 8: he stops himself (2026-12-21). Hear `s4-r8.wav`
+1. **Weak, listen for:** nobody has heard it by ear. "kaisi" is heard as "kaise" when the check begins at her line, right as "kaisi" when it begins at "Mummy..."; on a phone "tension" can read as "pension". His two breaths are only about 2 dB over the room and piano, so a phone may lose them.
+2. **Times (film clock):** Mummy... 6.55 to 7.19, **2.80 s with no voice** (breath in +0.86, held, let go +2.16), "Taiyaari kaisi chal rahi hai, beta?" 9.99 to 11.64, 1.01 s, "Haan... theek hai." 12.65 to 14.25, then r7 from "Kuch bol rahe the?" 14.65 on, 51 frames later, same gaps. All in `cues-s4-r8.json`.
+3. **Length 23.20 s = 696 frames** (r7: 645). "main" is out. Needles go on evenly, every 0.6 s; none under her words.
+4. **Takes:** Mummy `t-2` (softer `t-3` is out: it says "kaise"), Beta `h-2` (`h-3` is lower and sadder). Both breaths are his, from an old take (`beta-breath-1`); the sound tagger hardly hears a gasp. 133 credits, 3 takes a line.
+5. **Scene 5 must be rebuilt with it:** piano `stems/music-for-s5.wav` (from its 1.97 s on, the present music), room bed 6.37 s later in its recording. The joined mix is not built.
+6. **Checked:** piano level in the pause, no swell; -15.8 LUFS, peak -1.9, no clipping; no jump in the piano at the cut. My earlier tries are in `check/first`, `second`, `third`. Rebuild: `build_s4_r8.py`, `check_s4_r8.py`.

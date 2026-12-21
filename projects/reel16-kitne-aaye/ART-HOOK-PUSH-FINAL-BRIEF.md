@@ -1,0 +1,11 @@
+# Brief: the push, six final key pictures (2026-12-21). Follows HOOK-PUSH-BRIEF.md, same rules
+Sourabh's note on the rough sheet: **picture 1, the sister's hand is wrong.** Cause seen at full size: on the hand that pulls the sleeve the thumb is missing (a pointed sliver under the fist), the fingers are stubs, the arm is too short to pull; the ball hand is bent at the wrist.
+Draw each as a single full picture 9:16 (no grid), the rough sheet as the staging reference, scene 5 stills as the set and look. File names `S0-push-1` to `-6`.
+1. Her pull: she leans BACK a little with her weight, the arm nearly straight, a real fist round a fold of his sleeve: four curled fingers, thumb closed over them on the side it belongs to. Ball in the other palm, fingers round it, wrist in line with the forearm. One happy face. Food: plate at the desk corner by his elbow, dal, rice, two rotis, spoon.
+2. The fling: his arm at HER CHEST height, clearly away from her face, the back of his forearm and open hand, not a palm strike; his elbow visibly takes the plate over the edge. Eyes on the book. One chair back. His hand anatomically right.
+3. The fall: only HER, falling back on her seat, ball in the air, the plate falling at the edge. He is out of the picture, at most his desk.
+4. Landed: camera down at floor height, layout drawn first; she sits on the tiles, hands behind her; plate true to size (about as wide as her thigh is long), the same food spilled, the ball rolling off.
+5. Her face: HURT more than surprised: eyes wet and glistening, inner brows up, lower lip starting to tremble, looking up at him. No falling tear, no red round the eyes.
+6. His hand and his face as in the rough (the best one): his left hand, the horror at himself, both eye colours clear.
+Same clothes, food, light and room in all six. Check every hand, foot and eye at FULL SIZE before you accept a picture; a wrong one is redrawn whole, not patched twice. Then one cold look at all six in a row.
+Put them on the Studio board of this reel in a group "Hook: the push" (skill studio, state to review), and make `board/preview/hook-push-final.png` (six in a row like the rough) and `board/preview/hook-push-1-hands.png` (both her hands of picture 1, large). Report `board/FRAMES-HOOK-PUSH-FINAL.md`, max 15 lines, weak spots first. Never use rm. Then stop.

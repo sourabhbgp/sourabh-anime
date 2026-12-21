@@ -1,0 +1,130 @@
+{
+ "W2": {
+  "take": "w2-2",
+  "line": "Aur, entrance ki taiyaari kaisi chal rahi hai?",
+  "dry_file": "picks/w2-2-dry.wav",
+  "from": [
+   {
+    "file": "takes/w2-2.mp3",
+    "s": [
+     0.15,
+     3.0
+    ]
+   }
+  ],
+  "chain (gain, pan, wet, lowpass)": [
+   -1.1,
+   -0.35,
+   -13,
+   7000
+  ]
+ },
+ "W3": {
+  "take": "w3-1",
+  "line": "Papa... agar entrance mein fail ho gaya toh?",
+  "dry_file": "picks/w3-1-dry.wav",
+  "from": [
+   {
+    "file": "takes/w3-1.mp3",
+    "s": [
+     0.15,
+     4.02
+    ]
+   }
+  ],
+  "chain (gain, pan, wet, lowpass)": [
+   -1.5,
+   0.12,
+   -18,
+   null
+  ]
+ },
+ "W4A": {
+  "take": "w4a-4",
+  "line": "Entrance ki taiyaari ho gayi, beta?",
+  "dry_file": "picks/w4a-4-dry.wav",
+  "from": [
+   {
+    "file": "takes/w4a-4.mp3",
+    "s": [
+     0.1,
+     2.02
+    ]
+   }
+  ],
+  "chain (gain, pan, wet, lowpass)": [
+   -1.5,
+   0.18,
+   -18,
+   null
+  ]
+ },
+ "W4B": {
+  "take": "w4b-3",
+  "line": "Ho rahi hai.",
+  "dry_file": "picks/w4b-3-dry.wav",
+  "from": [
+   {
+    "file": "takes/w4b-3.mp3",
+    "s": [
+     2.47,
+     3.36
+    ]
+   }
+  ],
+  "chain (gain, pan, wet, lowpass)": [
+   -2.5,
+   -0.1,
+   -19,
+   null
+  ]
+ },
+ "W4C": {
+  "take": "w4c-1",
+  "line": "Ho jayegi. Aap tension mat lo.",
+  "dry_file": "picks/w4c-1-dry.wav",
+  "from": [
+   {
+    "file": "takes/w4c-1.mp3",
+    "s": [
+     0.02,
+     2.28
+    ]
+   }
+  ],
+  "chain (gain, pan, wet, lowpass)": [
+   -1,
+   -0.1,
+   -18,
+   null
+  ]
+ },
+ "W6": {
+  "take": "w6-j3",
+  "line": "Entrance hi toh hai. Subah baat karta hoon.",
+  "dry_file": "picks/w6-j3-dry.wav",
+  "from": [
+   {
+    "file": "takes/w6-3.mp3",
+    "s": [
+     3.58,
+     4.92
+    ]
+   },
+   {
+    "file": "../s6/takes/papa-exam-5.mp3",
+    "s": [
+     5.25,
+     6.36
+    ],
+    "at": 1.63
+   }
+  ],
+  "chain (gain, pan, wet, lowpass)": [
+   -1.0,
+   -0.12,
+   -19,
+   null
+  ]
+ }
+}

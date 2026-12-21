@@ -1,0 +1,25 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "hk2-h-a",
+   "prompt": "Portrait 9:16 vertical frame. Edit image 1, an anime film frame, in place. Keep everything identical and in the same place to the pixel: camera, wall, head, face outline, hair, ears, nose, plait, body, both arms, hand, ball, colours, outlines. The head does not turn, tilt or move. THE ONLY CHANGE is her EYES, BROWS and MOUTH: in image 1 she looks bored or annoyed because the upper lids are flat straight lines; now she must look HURT, close to crying but holding it back, a small child who was shouted at. UPPER LIDS: soft round curves, highest near the nose and sloping clearly DOWN toward the outer corners, so that the outer corner of each eye is the LOWEST point of the lid; about half lowered, long soft lashes at the outer corners pointing down. IRISES: large, dark brown, low in the eyes, looking DOWN at the ball, well visible, each with one small soft light. BROWS: inner ends near the nose raised HIGH and close together, outer ends low, a strong soft roof shape, as in image 2. MOUTH: small, closed, pressed together, both corners turned down, the lower lip pushed up with one tiny short line under it. Never angry: no lid or brow slopes down toward the nose. Not sleepy, not bored. Dry eyes, no tears, no wet shine, no red, no blush, no text.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-hook2/n3-a.png",
+    "projects/reel16-kitne-aaye/board/work-hook2/ref-hurt.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-hook2/h-a.png"
+  },
+  {
+   "id": "hk2-h-b",
+   "prompt": "Portrait 9:16 vertical frame. Edit image 1, an anime film frame, in place. Keep everything identical and in the same place to the pixel: camera, wall, head, face outline, hair, ears, nose, plait, body, both arms, hand, ball, colours, outlines. The head does not turn, tilt or move. THE ONLY CHANGE is her EYES, BROWS and MOUTH: in image 1 she looks bored or annoyed because the upper lids are flat straight lines; now she must look HURT, close to crying but holding it back, a small child who was shouted at. UPPER LIDS: soft round curves, highest near the nose and sloping clearly DOWN toward the outer corners, so that the outer corner of each eye is the LOWEST point of the lid; about half lowered, long soft lashes at the outer corners pointing down. IRISES: large, dark brown, low in the eyes, looking DOWN at the ball, well visible, each with one small soft light. BROWS: inner ends near the nose raised HIGH and close together, outer ends low, a strong soft roof shape, as in image 2. MOUTH: small, closed, pressed together, both corners turned down, the lower lip pushed up with one tiny short line under it. Never angry: no lid or brow slopes down toward the nose. Not sleepy, not bored. Dry eyes, no tears, no wet shine, no red, no blush, no text.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-hook2/n3-a.png",
+    "projects/reel16-kitne-aaye/board/work-hook2/ref-hurt.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-hook2/h-b.png"
+  }
+ ]
+}

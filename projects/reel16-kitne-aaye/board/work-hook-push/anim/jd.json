@@ -1,0 +1,39 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "an-5-m-press",
+   "prompt": "Portrait 9:16 vertical frame. 2D TV anime film frame, clean dark ink outlines, flat cel colour. EDIT of image 1: the same close picture of the same little girl, everything pixel for pixel at the same place: head, hair, eyes, brows, nose, cheeks, plait, clothes, floor, light, line weight and colour. Change ONLY the MOUTH: her lower lip is pushed UP and out a little against the upper lip, the wavy mouth line is a bit shorter and more curved downward, one small dimple line under it: she holds back crying. Mouth shut. No tears running.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-hook-push/f5-final-r2.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-hook-push/anim/5-m-press.png"
+  },
+  {
+   "id": "an-5-m-open",
+   "prompt": "Portrait 9:16 vertical frame. 2D TV anime film frame, clean dark ink outlines, flat cel colour. EDIT of image 1: the same close picture of the same little girl, everything pixel for pixel at the same place: head, hair, eyes, brows, nose, cheeks, plait, clothes, floor, light, line weight and colour. Change ONLY the MOUTH: a small shaky breath in, the lips part by a thin gap in the middle, a small dark opening with soft downturned corners, same width and place as now. No teeth. No tears running.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-hook-push/f5-final-r2.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-hook-push/anim/5-m-open.png"
+  },
+  {
+   "id": "an-5-m-wave",
+   "prompt": "Portrait 9:16 vertical frame. 2D TV anime film frame, clean dark ink outlines, flat cel colour. EDIT of image 1: the same close picture of the same little girl, everything pixel for pixel at the same place: head, hair, eyes, brows, nose, cheeks, plait, clothes, floor, light, line weight and colour. Change ONLY the MOUTH: the same shut downturned trembling mouth at the same place, but the wavy line trembles the other way: where the line had a small hill it now has a small dip, the left corner a touch lower than the right one, lower lip pulled a touch in. No tears running.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-hook-push/f5-final-r2.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-hook-push/anim/5-m-wave.png"
+  },
+  {
+   "id": "an-5-lids",
+   "prompt": "Portrait 9:16 vertical frame. 2D TV anime film frame, clean dark ink outlines, flat cel colour. EDIT of image 1: the same close picture of the same little girl, everything pixel for pixel at the same place: head, hair, eyes, brows, nose, cheeks, plait, clothes, floor, light, line weight and colour. Change ONLY the EYES: both upper lids and lashes are lowered to cover the upper third of the eyes, irises at the same place and still looking up at him, the lower lids a little raised and wet. Brows, mouth and everything else the same. No tears running.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-hook-push/f5-final-r2.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-hook-push/anim/5-lids.png"
+  }
+ ]
+}

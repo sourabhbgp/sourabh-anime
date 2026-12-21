@@ -1,0 +1,41 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "hk2-2-a",
+   "prompt": "Portrait 9:16 vertical frame. Edit image 1, an anime film frame, in place. Keep everything identical and in the same place to the pixel: camera, plain warm peach wall, light, colours, outlines, her head, face outline, nose, ears, every hair strand, plait, ribbon, neck, collar, dotted nightsuit, both arms, the hand and the ball. THE ONLY CHANGE is her FACE, eyes, brows and mouth; the head does not turn, tilt or move. Her brother has just shouted at her. The smile is GONE. MOUTH: small and closed, a short line with both corners turned clearly DOWN, lower lip pushed up a little. BROWS: the inner ends near the nose are raised clearly HIGHER than the outer ends and drawn a little together, a soft roof shape. EYES: still wide open and still looking at him, to picture left, the same irises in the same place, upper lids high. She is hurt and does not understand. NOT angry: the brows never go down in the middle. NOT bored: the lids are not lowered. Dry eyes, no tears, no wet shine, no red under the eyes, no blush, no sweat drop. No text, no motion lines, no new object.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-hook2/n1-a.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-hook2/n2-a.png"
+  },
+  {
+   "id": "hk2-2-b",
+   "prompt": "Portrait 9:16 vertical frame. Edit image 1, an anime film frame, in place. Keep everything identical and in the same place to the pixel: camera, plain warm peach wall, light, colours, outlines, her head, face outline, nose, ears, every hair strand, plait, ribbon, neck, collar, dotted nightsuit, both arms, the hand and the ball. THE ONLY CHANGE is her FACE, eyes, brows and mouth; the head does not turn, tilt or move. Her brother has just shouted at her. The smile is GONE. MOUTH: small and closed, a short line with both corners turned clearly DOWN, lower lip pushed up a little. BROWS: the inner ends near the nose are raised clearly HIGHER than the outer ends and drawn a little together, a soft roof shape. EYES: still wide open and still looking at him, to picture left, the same irises in the same place, upper lids high. She is hurt and does not understand. NOT angry: the brows never go down in the middle. NOT bored: the lids are not lowered. Dry eyes, no tears, no wet shine, no red under the eyes, no blush, no sweat drop. No text, no motion lines, no new object.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-hook2/n1-a.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-hook2/n2-b.png"
+  },
+  {
+   "id": "hk2-3-a",
+   "prompt": "Portrait 9:16 vertical frame. Edit image 1, an anime film frame, in place. Keep everything identical and in the same place to the pixel: camera, plain warm peach wall, light, colours, outlines, her head, face outline, nose, ears, every hair strand, plait, ribbon, neck, collar, dotted nightsuit. The head does not turn, tilt or move. TWO CHANGES. (1) HER FACE: she is hurt and has given up asking. EYES look DOWN at the ball: upper lids lowered about half way with a clear dark lash line, the dark brown irises sit low in the eyes and are still clearly visible under the lids, pointing down and a little to picture right; not closed. BROWS: inner ends near the nose clearly HIGHER than the outer ends, drawn a little together, a soft roof shape. MOUTH: small, closed, both corners turned clearly DOWN, lower lip pushed up a little. NOT angry, NOT bored, NOT sleepy. (2) HER LEFT ARM, at picture right: the hand with the ball has SUNK from beside her cheek to the middle of her CHEST. The elbow stays bent close at her side at picture right, the forearm in its yellow dotted sleeve goes across in front of her, from the elbow up and inward to picture left, the cuff at the wrist, and the hand holds the same yellow-green tennis ball in front of her chest, below the collar, about 62 percent down the picture: thumb in front of the ball, four fingers under and round it, the same size of hand and ball as in image 1. Image 2 shows this way of holding it. Where the raised hand, ball and forearm were, there is now only the plain peach wall. Her other arm, at picture left, stays. One left hand only, no extra arm. Dry eyes, no tears, no wet shine, no red under the eyes, no blush, no sweat drop. No text, no motion lines, no new object.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-hook2/n1-a.png",
+    "projects/reel16-kitne-aaye/board/work-hook2/ref-hurt.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-hook2/n3-a.png"
+  },
+  {
+   "id": "hk2-3-b",
+   "prompt": "Portrait 9:16 vertical frame. Edit image 1, an anime film frame, in place. Keep everything identical and in the same place to the pixel: camera, plain warm peach wall, light, colours, outlines, her head, face outline, nose, ears, every hair strand, plait, ribbon, neck, collar, dotted nightsuit. The head does not turn, tilt or move. TWO CHANGES. (1) HER FACE: she is hurt and has given up asking. EYES look DOWN at the ball: upper lids lowered about half way with a clear dark lash line, the dark brown irises sit low in the eyes and are still clearly visible under the lids, pointing down and a little to picture right; not closed. BROWS: inner ends near the nose clearly HIGHER than the outer ends, drawn a little together, a soft roof shape. MOUTH: small, closed, both corners turned clearly DOWN, lower lip pushed up a little. NOT angry, NOT bored, NOT sleepy. (2) HER LEFT ARM, at picture right: the hand with the ball has SUNK from beside her cheek to the middle of her CHEST. The elbow stays bent close at her side at picture right, the forearm in its yellow dotted sleeve goes across in front of her, from the elbow up and inward to picture left, the cuff at the wrist, and the hand holds the same yellow-green tennis ball in front of her chest, below the collar, about 62 percent down the picture: thumb in front of the ball, four fingers under and round it, the same size of hand and ball as in image 1. Image 2 shows this way of holding it. Where the raised hand, ball and forearm were, there is now only the plain peach wall. Her other arm, at picture left, stays. One left hand only, no extra arm. Dry eyes, no tears, no wet shine, no red under the eyes, no blush, no sweat drop. No text, no motion lines, no new object.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-hook2/n1-a.png",
+    "projects/reel16-kitne-aaye/board/work-hook2/ref-hurt.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-hook2/n3-b.png"
+  }
+ ]
+}

@@ -1,3 +1,40 @@
+# UPDATE 2026-12-22, 00:05, end of the seventh session (wins over everything below). START HERE on "resume"
+**In short:** the old hook is out; the film gets a new hook (the push), a new middle in the Mummy scene, "entrance" three times, and the push also in scene 5. Words and most sounds are approved by him. The pictures and videos were being made by agents when the session closed. Every decision in order: the "seventh session" entries at the end of `DECISIONS-S6-S8.md` (the last ones win).
+## 1. First thing: look at the five agents (herdr workspace w7, they go on without the orchestrator)
+`herdr agent list`. An agent that shows "done" may still have an image job waiting (limit: 90 image calls an hour, all agents together). Finished = its report file exists.
+| Agent | Makes | Finished when | Then |
+|---|---|---|---|
+| `hook-art` | S0-push-2p (push picture with the plate standing still) | `board/FRAMES-HOOK-PUSH-FINAL.md` has "# r5p" | `push-build` needs it; close the pane |
+| `push-build` | hook as video | `video/hook-push/REPORT.md` | look at the strip, then OPEN `hook-push-v1.mp4` for him: the first thing he waits for |
+| `s4-art` | at most 7 new faces, Mummy scene | `board/FRAMES-S4-KUCHNAHI.md`, row `board/preview/s4-kuchnahi.png` | hands and faces checked by a fresh viewer, then show him the row |
+| `s36-build` | lips for the two new lines | `video/s3r3/REPORT.md` | ready for the join |
+| `s5-director` | plan of the push in scene 5 | `director/PLAN-S5-PUSH.md` (NOT `-R3`, that is the old plan) | read it, tell him in plain words, his yes, then pictures and sound |
+If an agent is gone: its brief (table 2) starts it again; drafts are in `board/work-hook-push/`, `board/work-s4k/`, `video/hook-push/work/`.
+## 2. State
+| Part | His word | File | Brief |
+|---|---|---|---|
+| Words of the whole film | approved | `DECISIONS-S6-S8.md` | `script/script-v16.txt` is NOT written yet |
+| Hook "the push": pictures | approved in chat (1, 2, 5 posted in Studio; 2c, 4, 6 are small repairs I accepted, still "to review" there) | `board/frames/S0-push-*`, row `board/preview/hook-push-final-r5.png` | `BUILD-HOOK-PUSH-BRIEF.md` |
+| Hook sound, 5.1 s, then "100 din pehle" from film second 4.60 | approved by ear | `sound/hook-push/hook-push-r7*.wav`, `cues-r7.json` | |
+| Scene 2 | unchanged ("Aur, taiyaari kaisi chal rahi hai?") | as in film-r3 | |
+| Scene 3, "agar entrance mein fail ho gaya toh?" (14.20 s, +0.60) | words approved, mix not heard by him | `sound/s3-r3/` | `BUILD-S3-S6-R3-BRIEF.md` |
+| Scene 4, he stops himself (23.20 s, +6.37) | sound LOCKED by ear | `sound/s4-r8/` | `ART-S4-KUCHNAHI-BRIEF.md` (CHANGE block wins), table `board/S4-KUCHNAHI-TABLE.md` |
+| Scene 5, push + bat | push in scene 5 told to him, no objection; plan open | present scene `video/s5r2/`; its music must be rebuilt with `sound/s4-r8/stems/music-for-s5.wav`, room bed 6.37 s later | `DIRECTOR-S5-PUSH-BRIEF.md` |
+| Scene 6 bed, "Entrance hi toh hai. Subah baat karta hoon." | words approved, mix not heard | `sound/s6-r6/` (also a natural end of the last piano note) | `BUILD-S3-S6-R3-BRIEF.md` |
+| The ending (door, shock, knees) | approved last session, untouched | `video/film/film-r3.mp4` | |
+## 3. Order of work left
+1. Hook video to him. 2. Mummy pictures to him, then build scene 4. 3. Scene 5: plan to him, pictures (at most 5), sound, build. 4. Join the whole film (about 2:18 plus what scene 5 adds), without the old hook, no frame of its phone. 5. `script-v16.txt`. 6. Technical check and fresh blind viewers on the whole film. 7. He watches it all. 8. Then only when he opens it: cover, caption, posting as a trial (call 14416 once before; ask once more about the counsellor read). His Claude Doc of the script is still on v8.
+One render at a time (16 GB RAM).
+## 4. How he works, learned today
+- OPEN every sound, picture and video on his screen myself (QuickTime, Preview): "You've never opened it." A link is not enough. Copies for his ear: `sound/for-sourabh/`.
+- The hook must hurt (his words: hard, hurt, painful), not amuse. Rejected: falling ball, door, alarm, funny cricket.
+- Force of the push: "not too much". He is angry, frustrated, depressed, not violent. My first strong version looked "like he's trying to kill".
+- A hand he sees as wrong is wrong: two agents and I had passed it. Fresh checkers look at every hand enlarged before he sees a picture. Rough sheets of six have bad hands: say so.
+- Mummy never cuts him off; the fight is inside him.
+- Caption: no claim that most suicides come from entrance exams. NCRB 2024: 14,488 students, about 40 a day, all causes.
+- An agent at a permission question: never answer for him; it stops by itself after 2 minutes, then tell the agent another way. Briefs must say "no rm".
+- Before naming an output file in a brief, check that the name is free.
+
 # UPDATE 2026-12-21, end of the sixth session (wins over everything below). START HERE on "resume"
 **The whole film is built: `video/film/film-r3.mp4`, 2:10.2, hook to the last picture** (r3 = r2 with the fall in 7 frames; opened for him at the end of the session, no word on r3 yet; on r2: "Everything looks very better now"). Script as built: `script/script-v15.txt`. Decisions in order: `DECISIONS-S6-S8.md`.
 ## Next session, WITH him, in his words: "work on few more things, like improvement on the hook, what to do for the hook, because the hook is not making any sense", then "all the fine tunings, improvement, everything"

@@ -1,0 +1,11 @@
+# Round 1, 2 takes a line. M1-1 speaks a whole sentence and is cut after "main", so the word stays open
+M1 m1-1 0.5 "BETA|[nervously] Mummy... [pause] main aapko kuch batana chahta hoon. [pause]"
+M1 m1-2 0.0 "BETA|Mummy... main aapse kuch kehna chahta hoon. [pause]"
+M2 m2-1 0.5 "MUMMY|[warmly] Taiyaari ho gayi, beta? [pause]"
+M2 m2-2 0.5 "MUMMY|[casually, warmly] Taiyaari ho gayi beta? [pause]"
+M3 m3-1 0.5 "BETA|Haan... [pause] ho rahi hai. [pause]"
+M3 m3-2 0.5 "MUMMY|[warmly] Taiyaari ho gayi, beta?" "BETA|Haan... ho rahi hai. [pause]"
+M4 m4-1 0.5 "MUMMY|[warmly] Kuch bol rahe the? [pause]"
+M4 m4-2 0.5 "BETA|Haan... ho rahi hai." "MUMMY|[casually, kindly] Kuch bol rahe the? [pause]"
+M5 m5-1 0.0 "BETA|[casually] Kuch nahi. Aap tension mat lo. [pause]"
+M5 m5-2 0.5 "MUMMY|[warmly] Kuch bol rahe the?" "BETA|[quickly] Kuch nahi. [pause] [casually] Aap tension mat lo. [pause]"

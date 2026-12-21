@@ -1,0 +1,5 @@
+#!/bin/zsh
+# join.sh CACHE SOUND OUT : hook frames + film-r3 frames 189 to 368 (6.0 s from the landed paper) + sound, one encode. From the reel folder.
+[ -e $3 ] && { echo "exists: $3"; exit 1; }
+until mkdir video/.render-lock 2>/dev/null; do sleep 2; done; trap 'rmdir video/.render-lock' EXIT
+ffmpeg -nostdin -v error -framerate 30 -i $1/%04d.png -ss 5 -i video/film/film-r3.mp4 -i $2 -filter_complex "[0:v]scale=out_color_matrix=bt709:in_range=pc:out_range=tv:flags=lanczos+accurate_rnd+full_chroma_int+full_chroma_inp,setsar=1,format=yuv420p[a];[1:v]trim=start_frame=39:end_frame=219,setpts=PTS-STARTPTS,setsar=1,format=yuv420p[b];[a][b]concat=n=2:v=1:a=0,fps=30[v]" -map "[v]" -map 2:a -c:v libx264 -preset medium -crf 14 -threads 6 -pix_fmt yuv420p -color_range tv -colorspace bt709 -color_primaries bt709 -color_trc bt709 -r 30 -c:a aac -b:a 256k -ar 48000 -movflags +faststart $3 && ffprobe -v error -count_packets -show_entries stream=codec_type,nb_read_packets,duration,width,height -of csv=p=0 $3
