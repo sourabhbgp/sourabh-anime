@@ -1,0 +1,12 @@
+# Scene 2 v5 round 2 (builder, 2026-12-19). `S2-v5-r2.mp4` (507 f + 12 spare), `hook-s1-s2-v5-r2.mp4` (46.70 s, `s2-r2.wav`). Times film (scene)
+- **Checks:** frames 0 to 893 md5-identical to r7b, 894 to 1400 = S2-v5-r2; 1401 f, 0 flash, no black/freeze/silence, dropout suspects only in scene 1 (60 to 236, as r1); -15.2 LUFS, -1.9 dBTP; audio = r1 join except 43.8 to 44.5. Every fix seen at 3x in the render.
+- **A1 done** 43.97 to 44.27: push2 re-cleaned with a hand-traced arm outline (`pushclean2.py`); all fingers intact, 0 px changed inside the arm or outside the patch, no smear.
+- **A2 done** 44.27 to 46.70: streak and both rim stubs gone; only steel/rice/ink is replaced, wood shading kept (arm shadow stays), book guarded. `board/work-s2v5-r2/push3-clean.png` given to art.
+- **A3 / E done** 40.80 to 41.60 (11.00 to 11.80): art's turn34 3 f, step1 5, step2 5, step3 6, then exit2-r1 (legs rebuilt in front of the almirah, `legpatch.py`) 5 f; positions change only on drawings. H cut moved 41.47 to 41.60, so thumb-up for the empty door holds 0.77 s; down starts 42.37 as before.
+- **B4 done** 30.70 to 31.10: ghost fingertips inpainted from the wood (`ghostfix.py`); E1-pick could not be the source (its plate sits differently).
+- **B5 done** 42.37 to 43.17: down1, down2, down2a, down2b, down3 on fours, down4 from 43.03. Art flag: thumbs in 2a/2b/handmid are tucked, not clear.
+- **B6 done** 31.10: handmid held 3 f, chew from 31.20.
+- **B7 done** 34.73 to 34.93: E2 armmid2, armmid1, armlow arms graded onto E1-master on twos (`thumbdrop.py`), E1-turn under the old resting hand; master from 34.93.
+- **B8 done** 29.80 to 29.97: scene 1's Papa fades into scene 1's own room behind him (inpainted) in 6 frames; the rest of the melt unchanged. A plain cut-out showed a Papa-shaped window, so not used.
+- **B10 done** 45.60 to 46.60: art's breath (same lift as its code) plus 4 in-betweens at 20 to 80 % of that lift (`breathsteps.py`), eased in 0.4 s, held 0.13 s, out 0.47 s. No dissolve between drawings 33 px apart.
+- **Addendum:** 37.40 thumb: held on armmid2's arm (thumb differs from it only in the arm, so the same hand size as the step before); blink eyes pasted. Rug over wrist: in down3 only (42.97 to 43.10); forearm refilled in front of the rug (`rugwrist.py`); down2a/2b, down4, push clear. B9 is sound's (in). Not done: nothing. Build: `work/build_r2.py`.

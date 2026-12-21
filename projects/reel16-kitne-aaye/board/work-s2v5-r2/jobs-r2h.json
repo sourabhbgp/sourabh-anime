@@ -1,0 +1,23 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "h-breath-a",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-s2v5-r2/base-push3-clean.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-s2v5-r2/h-breath-a.png",
+   "prompt": "Image 1 is our film frame. Edit image 1 IN PLACE: keep everything else identical to image 1, pixel for pixel where possible: the room, the camera, the framing, the table, the plate and its food, the book, every line and colour, the night light. Same TV-anime style, clean dark ink outline, flat cel colour, same darkness and colour grade. No text. CHANGE ONLY his shoulders and the shawl on them: he takes one slow quiet breath in, so both shoulders and the shawl over them rise very slightly, by about one percent of the picture height (a small lift, the shawl's top edge a little higher against the wall, its folds lifted with it). His head, face, eyes (on the food), hair and mouth stay exactly as image 1, in exactly the same place. Both his hands stay exactly where they are: the right hand at the plate's far rim, the left hand on the book. Eyes dry, no tears. Each hand a thumb and four fingers."
+  },
+  {
+   "id": "h-breath-b",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-s2v5-r2/base-push3-clean.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-s2v5-r2/h-breath-b.png",
+   "prompt": "Image 1 is our film frame. Edit image 1 IN PLACE: keep everything else identical to image 1, pixel for pixel where possible: the room, the camera, the framing, the table, the plate and its food, the book, every line and colour, the night light. Same TV-anime style, clean dark ink outline, flat cel colour, same darkness and colour grade. No text. CHANGE ONLY his shoulders and the shawl on them: he takes one slow quiet breath in, so both shoulders and the shawl over them rise very slightly, by about one percent of the picture height (a small lift, the shawl's top edge a little higher against the wall, its folds lifted with it). His head, face, eyes (on the food), hair and mouth stay exactly as image 1, in exactly the same place. Both his hands stay exactly where they are: the right hand at the plate's far rim, the left hand on the book. Eyes dry, no tears. Each hand a thumb and four fingers."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+# Fix round 1, scene 2 R3b: all 6 A and 2 B done by my own check, not yet by a fresh checker (sheet: preview/s2r3b-sheet.png)
+- A1 done: the push shot is redrawn in E3's room: arch lit warm, handles and bat as in E3, plain tiles, no rug. P-contact is a whole new picture.
+- A2 done: hand on top of the closed far rim in mid, end and breath; orange disc gone. True bare table for the builder: `work-s2r3b/r1/layers/P-table-noarm.png`.
+- A3 done: shawl arm is one clean drape; on the end face only the two eyes change; breath rebuilt from the clean end, shawl only.
+- A4 done: down3 is an open hand, palm down, tips at the plate's far rim. Plate 30 % in all E3 stills, 34 % at contact; as drawn it grows to about 37 % at the end of the push (1 over the 32 to 36 target).
+- A5 done: new thumb stands clear against the wall beside his head; smile and blink are built on it.
+- A6 done: Papa is a whole barefoot figure in 4 stills, trousers one colour, no almirah in his layers; room clean, no ghost.
+- B7 done: down1 and armC redrawn with whole hands, collar whole; blink changes only the boy's eyes. B8 done: Papa looks down at the boy in all 8 E2 stills.
+- C items also done: bare forearm (no navy cuff) in down3 and P; rain mask trimmed off the wall strip (`r1/layers/E2-glass-mask.png`). Left: down1 to down2 is still a big step.
+- Proof (`r1/proof.py`, 1x files before rain and 2x): 0 changed px outside the fix masks in 19 stills. P-contact has no such proof (new picture). E3's mask is large, 35 % (arch room and plate).
+- Placed: 20 new `-r1` stills, konte slots switched, M1 and M2 unchanged, nothing overwritten. Studio: 121 slots, 87 to review, 34 approved.
+- Retired from konte: S2-E2, S2-E3, S2-H (30 slots, 20 of them approved earlier); all their files are kept in `frames/`.

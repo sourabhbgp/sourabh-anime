@@ -1,0 +1,47 @@
+s2-r3b.wav len 19.05 I -18.4 TP -1.9 clipped 0 digital zeros 0 mono change 0.1
+s2-r3b-nomusic.wav len 19.05 I -14.8 TP -1.9 clipped 0 digital zeros 0 mono change 0.3
+loudest 3 s window -14.7 LUFS
+word groups:
+   A [(1.25, 1.84, -14.0), (2.12, 3.42, -12.8)]
+   BETA [(3.45, 4.38, -11.4)]
+   B [(8.1, 8.59, -12.2), (8.65, 9.14, -12.1)]
+sounds (start-end, loudest at):
+   fx-ball [(4.62, 4.87, 4.64)]
+   fx-bike [(13.69, 15.15, 14.39)]
+   fx-broom [(10.82, 11.37, 11.1), (11.49, 12.01, 11.76), (12.13, 12.77, 12.47)]
+   fx-cooker [(5.42, 6.29, 5.64)]
+   fx-door [(0.12, 1.05, 0.72)]
+   fx-door-rain [(7.25, 7.51, 7.32), (7.7, 8.06, 7.74)]
+   fx-ladle [(18.23, 18.52, 18.33)]
+   fx-latch [(12.95, 13.37, 13.14)]
+   fx-needles [(4.98, 5.38, 5.0)]
+   fx-scrape [(17.03, 17.46, 17.34)]
+   bed-rain [(7.07, 10.96, -33.4)]
+   bed-birds [(5.61, 7.17, -39.8), (10.95, 12.63, -43.8)]
+   bed-kids [(0.47, 4.9, -39.1)]
+music against the scene 1 voice level (LU) | phone band music over room (dB):
+   E1 Papa               -17.0     10.3
+   E1 Badhiya Papa       -19.8      7.7
+   E1 hold               -15.0     13.8
+   M1                    -10.0     17.3
+   E2 Aur taiyaari       -19.5      4.4
+   E2 hold               -15.4     10.5
+   M2                    -13.1     16.2
+   E3 to last note       -21.2      7.9
+   ring                  -21.5      9.8
+   after 16.05           -99.0   -128.4
+   voice 1.25-3.37 over music: full 14.5, phone 15.7; over room 23.9, phone 26.0
+   voice 3.45-4.34 over music: full 18.7, phone 21.2; over room 26.5, phone 28.8
+   voice 8.1-9.25 over music: full 17.2, phone 22.1; over room 23.5, phone 26.6
+music RMS per 1 s: 0:-27 1:-35 2:-31 3:-37 4:-32 5:-30 6:-26 7:-31 8:-35 9:-35 10:-31 11:-29 12:-31 13:-35 14:-36 15:-39
+room RMS per 0.5 s: 0.0:-43 0.5:-44 1.0:-43 1.5:-41 2.0:-43 2.5:-43 3.0:-43 3.5:-43 4.0:-43 4.5:-42 5.0:-43 5.5:-43 6.0:-41 6.5:-41 7.0:-38 7.5:-38 8.0:-43 8.5:-43 9.0:-42 9.5:-41 10.0:-41 10.5:-41 11.0:-44 11.5:-44 12.0:-44 12.5:-45 13.0:-46 13.5:-45 14.0:-46 14.5:-47 15.0:-47 15.5:-47 16.0:-46 16.5:-46 17.0:-46 17.5:-47 18.0:-47 18.5:-45
+   quiet 15.25-16.05: effects -89 room -45 music -40
+   quiet 17.7-18.15: effects -180 room -46 music -999
+   quiet 18.5-19.05: effects -70 room -44 music -999
+scrape loudest 30 ms at 17.34, -29.6 dB (s2-r2's: -) ; mix around it -46.7 dB
+   s2-r2 vs r3b 0-1: difference -41.4 dB under r2
+   s2-r2 vs r3b 1-3.4: difference -49.0 dB under r2
+   s2-r2 vs r3b 3.4-4.4: difference -49.2 dB under r2
+   s2-r2 vs r3b 4.4-5.45: difference -26.1 dB under r2
+join to scene 1 r7: step at the cut 0.0105, largest in the 0.1 s around 0.0144, normal before 0.0220 | 0.1 s levels: [np.float64(-18.5), np.float64(-20.3), np.float64(-21.8), np.float64(-21.9), np.float64(-21.7), np.float64(-23.4), np.float64(-24.9), np.float64(-26.0), np.float64(-27.4), np.float64(-27.3), np.float64(-26.9)]
+wrote cues-s2r3b.json

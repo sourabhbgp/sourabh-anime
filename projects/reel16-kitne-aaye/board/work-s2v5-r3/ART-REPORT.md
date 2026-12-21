@@ -1,0 +1,11 @@
+# Scene 2 v5 fix round 3, art (s2art3, 2026-12-19). The whole exit in order at 1:1: `strip-r3.jpg`
+(smile-r1, turn34-r3, step0-r3, step1-r2, step2-r2, step2b-r3, step3-r3, exit3-r3, thumb-up-r1)
+
+- **Placed** 5 new stills `board/frames/<id>-r3.png` (Studio: S2-E3, needs approval, v1); nothing overwritten, r2 files kept on disk. Same method as round 2 (in-place Codex edits, solid figure matte vs the empty arch, Real-ESRGAN x2, pasted onto `S2-H-thumb-up-r1`): every still proven 0 changed pixels outside its matte (`comp_r3.py`, `place_r3.py`). konte S2-E3 order: smile, turn34-r3, step0-r3, step1-r2, step2-r2, step2b-r3, step3-r3, exit3-r3.
+- **A1 done:** `S2-E3-step3-r3`. Cause: Codex had drawn the whole vest; round 2's diff matte dropped it because the dark grey vest is the same tone as the dark green almirah. Fix = the same drawing with the matte filled from the body edge to the strap (one polygon). Vest continuous, far arm joined to the shoulder. Differs from r2 (>24 levels) only inside x 108-193, y 775-1055 (2x still).
+- **B5 done:** `S2-E3-turn34-r3`: bag at the back of his hip on the picture-right side, strap over the same shoulder as step1; pose, face and feet as r2 (feet mask 71-295 1x, same as r2).
+- **B4 done:** `S2-E3-step2b-r3`: step2's front foot still planted on its spot, back foot passing, head turning to three-quarter back. Head centre 1x x 82 (step2 145, step3 about 20, halfway 83). Same vest matte fill as A1 needed and done.
+- **B6 done:** `S2-E3-exit3-r3`: only the trailing leg (heel up, toes last) and the bag at the left edge; the foot is ahead of step3's back foot, so nothing moves backward.
+- **step0 done:** `S2-E3-step0-r3`: weight on the picture-right foot, picture-left heel lifting on the same toe spot (toe at 1x x 70 vs turn34's 71; a first try slid the foot back 35 px, redone with the toes pinned).
+- **Flag (builder/orchestrator):** the bag now swaps sides between smile-r1 (front, picture left) and turn34-r3 (behind, picture right). B5 moved the jump from turn34→step1 to the cut into the turn, where the whole body changes. If it still pops, the next step is a smile-to-turn34 in-between with the bag swinging.
+- Codex: 12 images, week 74 %. No checker run (orchestrator's gate); nothing committed.

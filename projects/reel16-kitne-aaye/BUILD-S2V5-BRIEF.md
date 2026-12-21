@@ -1,0 +1,17 @@
+# Builder: scene 2 v5 "Teen shaamein", animate and join after scene 1
+You are a worker agent: never call the advisor, start no other agents; if stuck, write it down and stop. Commit nothing, post nothing. Paths are relative to `projects/reel16-kitne-aaye/`; `docs/`, `.claude/`, `brand/`, `scripts/` are in the repo root.
+
+**Spec (binding, read all of it):** `director/PLAN-S2-V5.md` (times, camera, melts, holds, joins), the SAFETY block of `script/script-v5.txt`, `board/FRAMES-S2V5-REPORT.md` and `board/FIXES-S2V5-R1-REPORT.md` (what the stills are and their weak spots).
+**Approved by Sourabh (never overwrite, never redraw):** the 39 S2 stills in Studio (scene S2, cuts S2-E1, S2-E2, S2-E3, S2-H; files `board/frames/<id>.png`, slots in `board/konte.json`), the audio `sound/s2v5/s2-r1.wav` (16.90 s, final), and the locked hook + scene 1 `video/s1r7/hook-plus-s1-r7b.mp4` (29.80 s). Layers and masks: `board/work-s2v5/layers/` (1x). Scene 1 build files: `video/s1r7/workJ/` (how r7b was joined; its spare frames).
+**His calls for this build:**
+- No Papa nod (the nod stills were dropped). You MAY dip the WHOLE Papa layer 2 to 3 px down and back at 4.45 and 7.90 (no part warp, no head swap). If it reads as a slide rather than a nod at phone size, leave it out and say so.
+- Evening 3 stays the night grade of fix round 1.
+- If you need any new drawing at all, stop and write down what and why; do not make it.
+
+Load `reel-qa`, `continuity-check`, `cinematic`, `hand-action`. The Mac has 16 GB: one heavy render at a time. Your folder: `video/s2v5/` (work files in `video/s2v5/work/`).
+
+1. **Timing sheet first:** every still to its frame range (scene frames 0 to 506, 30 fps), the camera (scale and centre per frame from the plan), the melts (in 0.00 to 0.70 from scene 1's last picture, 5.45 to 6.25, 8.55 to 9.45), the arm and thumb ladders on twos, blinks, the push. Words land where the audio says (read `sound/s2v5/cues-s2v5.json`; the picture follows the sound, never the other way). Write `video/s2v5/TIMING.md`.
+2. **Build** `video/s2v5/S2-v5.mp4`: 1080x1920, 30 fps, 507 frames, high quality, silent. Camera from the 2x stills (crop, never upscale past 2x). Melts are same-plate dissolves (his head and body must stay registered: no double face). Everything moves: the slow push never stops before 14.20; breath in the long hold (16.0); his mouth opens only for "Badhiya, Papa." (strip-check the mouth frame by frame against the word). Render 12 spare frames after 16.90 for scene 3.
+3. **Join:** `video/s2v5/hook-s1-s2-v5.mp4`: r7b unchanged (0 to 893 bit-identical in picture, sound untouched) + scene 2 with `s2-r1.wav` laid at 29.80 s. Check the music runs on across the join without a jump (level and phase at 29.80), loudness of the whole near -16 to -17 LUFS, true peak under -1 dBTP.
+4. **Check honestly** at full size and at 360 px: no flicker (mean brightness per frame, the melts excepted), no pop or jump at any still change, no double face in the melts, every hand counted (thumb + four fingers), the plate reads (clean, half, full, pushed), the thumb is up for the empty doorway 11.65 to 12.55, nothing shimmers during the push. One improvement round on what you find.
+5. `video/s2v5/strip.jpg` (about 30 frames with scene times), then `video/s2v5/REPORT.md` LAST (max 15 lines: what you did, honest weak spots with times, whether the Papa dip was kept). Reply only with that path.

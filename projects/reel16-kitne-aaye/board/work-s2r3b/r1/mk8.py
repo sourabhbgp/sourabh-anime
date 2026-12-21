@@ -1,0 +1,5 @@
+import json
+exec(open('projects/reel16-kitne-aaye/board/work-s2r3b/mk_jobs1.py').read().split('jobs=[]')[0])
+R1=W+'r1/'
+p=EDIT+" Image 1 is a rough composite; image 2 is the same shot a moment later, finished. Keep the layout of image 1 EXACTLY: the plate, hand, forearm, shawl, head, book and room stay at the same place and size. CHANGE ONLY: clean the line work of the forearm, hand and plate so they look as finished as in image 2: one unbroken dark ink outline down BOTH sides of the forearm and round the hand, the forearm coming out from under the shawl's lip, the table's far edge one straight dark line that passes behind the arm, one soft clean shadow on the wood just right of the arm and under the plate, no stray marks on the wood. The hand: a thumb and four fingers, tips on the plate's far rim. Everything else stays pixel for pixel as in image 1. "+NEVER
+json.dump({'jobs':[dict(id='P-mid2-'+v,aspect='9:16',refs=[R1+'P-mid-rough.png',R1+'out/P-slide-end.png'],out=R1+'P-mid2-'+v+'.png',prompt=p) for v in 'ab']},open(R1+'jobs-8.json','w'))

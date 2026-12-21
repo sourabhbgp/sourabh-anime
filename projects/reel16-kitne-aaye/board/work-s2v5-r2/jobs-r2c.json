@@ -1,0 +1,32 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "e3-turn34-c",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-s2v5-r2/base-E3-smile.png",
+    "projects/reel16-kitne-aaye/board/work-s2v5-r2/x1/e3-step1-b.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-s2v5-r2/e3-turn34-c.png",
+   "prompt": "Image 1 is our film frame. Edit image 1 IN PLACE: keep everything else identical to image 1, pixel for pixel where possible: the room, the camera, the framing, the arch, the green almirah with the cricket bat lying on top, the brown door, the floor tiles, the boy in the foreground with his thumb up, every line and colour, the night light. Same TV-anime style, clean dark ink outline, flat cel colour, same darkness and colour grade as image 1. No text anywhere. Image 2 shows the same father a moment LATER, already walking: use image 2 ONLY for how the bag and its strap sit on him (the strap across his body, the bag hanging behind his hip on the picture-RIGHT side of his body), nothing else. CHANGE ONLY the father (the man in the arch). Keep him EXACTLY the same man at EXACTLY the same size as in image 1: curly greying hair, glasses, moustache, white shirt with thin blue stripes and rolled sleeves, dark grey sleeveless sweater, dark brown trousers, barefoot, wristwatch on his left wrist, the brown leather bag hanging from a strap over his RIGHT shoulder with his right hand on the strap. His feet stand on the lobby floor tiles at the same floor level as in image 1, in FRONT of the almirah: his legs and trousers are drawn whole and solid over the almirah's bottom edge, the almirah's base line never crosses his legs. Calm, tired body, no big gestures. He has just turned to leave: standing on the same spot as in image 1, his body and head turned three-quarter toward PICTURE LEFT, almost in profile, looking toward picture left where he will walk; we still see the side of his face, his glasses and moustache, a small leftover smile. The bag has swung round with the turn: the strap sits on his shoulder and runs across his body exactly as in image 2, the bag hangs behind his hip on the picture-RIGHT side of his body as in image 2, NOT in front of him. One hand holds the strap at his chest, the other arm relaxed down. Both feet on the floor where he stood in image 1, the front foot pointing to picture left, the back heel just lifting. Two arms, two legs, two feet, each hand a thumb and four fingers. The bat stays on the almirah untouched. The boy and his raised thumb unchanged."
+  },
+  {
+   "id": "e3-turn34-d",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-s2v5-r2/base-E3-smile.png",
+    "projects/reel16-kitne-aaye/board/work-s2v5-r2/x1/e3-step1-b.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-s2v5-r2/e3-turn34-d.png",
+   "prompt": "Image 1 is our film frame. Edit image 1 IN PLACE: keep everything else identical to image 1, pixel for pixel where possible: the room, the camera, the framing, the arch, the green almirah with the cricket bat lying on top, the brown door, the floor tiles, the boy in the foreground with his thumb up, every line and colour, the night light. Same TV-anime style, clean dark ink outline, flat cel colour, same darkness and colour grade as image 1. No text anywhere. Image 2 shows the same father a moment LATER, already walking: use image 2 ONLY for how the bag and its strap sit on him (the strap across his body, the bag hanging behind his hip on the picture-RIGHT side of his body), nothing else. CHANGE ONLY the father (the man in the arch). Keep him EXACTLY the same man at EXACTLY the same size as in image 1: curly greying hair, glasses, moustache, white shirt with thin blue stripes and rolled sleeves, dark grey sleeveless sweater, dark brown trousers, barefoot, wristwatch on his left wrist, the brown leather bag hanging from a strap over his RIGHT shoulder with his right hand on the strap. His feet stand on the lobby floor tiles at the same floor level as in image 1, in FRONT of the almirah: his legs and trousers are drawn whole and solid over the almirah's bottom edge, the almirah's base line never crosses his legs. Calm, tired body, no big gestures. He has just turned to leave: standing on the same spot as in image 1, his body and head turned three-quarter toward PICTURE LEFT, almost in profile, looking toward picture left where he will walk; we still see the side of his face, his glasses and moustache, a small leftover smile. The bag has swung round with the turn: the strap sits on his shoulder and runs across his body exactly as in image 2, the bag hangs behind his hip on the picture-RIGHT side of his body as in image 2, NOT in front of him. One hand holds the strap at his chest, the other arm relaxed down. Both feet on the floor where he stood in image 1, the front foot pointing to picture left, the back heel just lifting. Two arms, two legs, two feet, each hand a thumb and four fingers. The bat stays on the almirah untouched. The boy and his raised thumb unchanged."
+  },
+  {
+   "id": "e-handmid-a2",
+   "resume": "01a28d6c-4e77-71f2-9da4-5f99bde3fa04",
+   "edit_last": 1,
+   "out": "projects/reel16-kitne-aaye/board/work-s2v5-r2/e-handmid-a2.png",
+   "prompt": "Edit the last image: change ONLY his right hand (the empty hand in front of his chest). Keep its place, size, angle and the four curled fingers exactly; make his THUMB clearly visible: the thumb relaxed along the lower edge of the hand, its tip just below the index finger, pointing the same way as the fingers. Exactly one thumb and four fingers. Everything else in the image stays exactly the same."
+  }
+ ]
+}

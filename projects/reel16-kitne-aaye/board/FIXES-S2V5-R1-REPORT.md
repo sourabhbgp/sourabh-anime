@@ -1,0 +1,11 @@
+# Scene 2 v5, fix round 1 (2026-12-18): 23 new stills `frames/<id>-r1.png`, konte slots switched, nod slots removed. Not re-checked by a fresh checker
+- **A1 third hand: done.** Turnhalf, turn, badhiya: the resting hand is gone; table edge and rug filled by code (`work-s2v5/cleanpatch.py`: Codex's hand-free edit moved the table edge 15 px, so only its rug rows are used). Checked at 4x crops.
+- **A2 shawl in the blink: done.** `H-blink-r1` = H-down4 plus only the eyes and brows (x 425 to 594, y 646 to 740 at 1x). Shawl intact.
+- **B1 ghost fingers and rug stroke: done** on every E2, E3 and H still, under the arm, same patch, graded per evening. Checked at 3x crops.
+- **B2 gold eye: done.** Visible iris recoloured to the master's brown left iris (turn, badhiya; near eye in turnhalf, far eye stays gold).
+- **B3 almirah during the exit: done.** Exit drawings pasted with a figure-only mask; Codex's dark bar, edge handle and third handle cut out. Small risk: a few pixels of the bag's right edge in exit 1.
+- **B4 night: done**, one grade on all E3 and H stills, lamp pool kept. Whole-frame mean E2 100, E3 old 93.5, new 81.3 (19 % under E2); wall E2 172/127/90, E3 120/97/82.
+- **B5 Papa's nod: NOT done, nod left out (RED).** Codex lids edit redrew his head with shut eyes; moving the master head 4 px left curl and almirah marks three ways. `S2-E1-nod` and `S2-E2-nod` slots are removed: no head swap now, but no nod either (4.45 and 7.90). Needs his call: no nod, or a camera-side nod in the edit.
+- **Push: done.** Plate moved by code 75 px toward us (4.5 % of height), half at push 2; hand drawn by Codex at the far rim each step, `H-push1-r1` = hand at the rim, plate not moved. Hand is palm down hooking the rim, not clearly the backs of the fingers. Plate centre ends at 69 % down.
+- **C belt: done** in the three E3 Papa stills (sweater hem from the evening 3 edit).
+- **Proof:** `work-s2v5/PROOF-R1.txt`: 1x stills vs old (E1, E2) or vs night-only rebuild (E3, H): 0 changed pixels outside each fix box, except 17 single-level rounding pixels in the push stills. 2x is Real-ESRGAN of the whole still, so its edges near a box shift slightly. Codex week 73 %.

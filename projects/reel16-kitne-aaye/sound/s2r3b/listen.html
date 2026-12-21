@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reel 16 scene 2 round 3b: three evenings, sound only</title>
+<style>
+body{margin:0;background:#f6f5f2;color:#22252a;font:17px/1.5 system-ui,sans-serif}
+main{max-width:660px;margin:0 auto;padding:32px 20px 60px}
+h1{font-size:24px;margin:0 0 6px}h2{font-size:19px;margin:30px 0 4px}p{margin:0 0 10px}
+audio{width:100%;margin:6px 0 14px}
+ol{padding-left:0;list-style:none;margin:0}li{margin:0 0 8px}
+button{font:inherit;font-variant-numeric:tabular-nums;background:#e4e1da;border:0;border-radius:6px;padding:1px 8px;margin-right:8px;cursor:pointer}
+</style></head><body><main>
+<h1>Scene 2, three evenings: sound only</h1>
+<p>There is no picture yet. This is the last 4 seconds of scene 1 as you approved it, running straight into the new scene 2 (19 seconds), so you hear the join. Tap a time to jump there.</p>
+<audio id="a" controls preload="auto" src="join-s1r7-s2r3b.wav"></audio>
+<h2>What you hear</h2>
+<ol>
+<li><button data-t="0">0:00</button>The end of scene 1, with its piano.</li>
+<li><button data-t="4">0:04</button>Scene 2 begins. The same piano keeps playing, it never starts again. The front door far away: keys, the lock.</li>
+<li><button data-t="5.2">0:05</button>Papa: "Aur, taiyaari kaisi chal rahi hai?"</li>
+<li><button data-t="7.4">0:07</button>The boy: "Badhiya, Papa." Then a ball on a bat far outside, and Mummy's needles.</li>
+<li><button data-t="9.3">0:09</button>The first morning: a neighbour's cooker whistles once, far and soft, and birds. The piano comes up a little.</li>
+<li><button data-t="11">0:11</button>The second evening: rain comes in first, the front door opens on a burst of rain and shuts.</li>
+<li><button data-t="12">0:12</button>Papa: "Aur, taiyaari?" over the rain. The piano is thinner now.</li>
+<li><button data-t="14.7">0:15</button>The second morning: the rain fades, a broom sweeps a yard far off, fewer birds.</li>
+<li><button data-t="16.9">0:17</button>The third evening, night: only the front door latch, far. A two-wheeler passes very far off, very soft.</li>
+<li><button data-t="18.6">0:19</button>The piano's last note, as Papa turns away. It rings out and stops. No music after this.</li>
+<li><button data-t="20.8">0:21</button>He slides the plate away: one small scrape.</li>
+<li><button data-t="22">0:22</button>A ladle on a pot, far off in the kitchen. Then only the quiet room to the end.</li>
+</ol>
+<h2>The same scene without music</h2>
+<p>Scene 2 alone, voices and sounds only, if you want to hear the sounds clearly.</p>
+<audio controls preload="metadata" src="s2-r3b-nomusic.wav"></audio>
+<script>
+const A=[...document.querySelectorAll("audio")];A.forEach(x=>x.onplay=()=>A.forEach(y=>y!==x&&y.pause()));
+const a=document.getElementById("a");document.querySelectorAll("button").forEach(b=>b.onclick=()=>{a.currentTime=+b.dataset.t;a.play()});
+</script>
+</main></body></html>

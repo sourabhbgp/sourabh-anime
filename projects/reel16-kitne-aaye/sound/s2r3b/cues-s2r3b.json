@@ -1,0 +1,147 @@
+{
+ "_": "Scene 2 r3b, MEASURED from the stems of s2-r3b.wav. SCENE seconds, 0.00 = end of scene 1 (film 29.80); frame = round(s * 30). Word groups: start and end of the audible voice (30 dB under its loudest). Sounds: start and end (30 dB under the sound's loudest), and its loudest moment.",
+ "length_s": 19.05,
+ "word_groups": {
+  "E1 PAPA Aur,": [
+   1.25,
+   1.84
+  ],
+  "E1 PAPA taiyaari kaisi chal rahi hai?": [
+   2.12,
+   3.42
+  ],
+  "E1 BETA Badhiya,": [
+   3.45,
+   3.99
+  ],
+  "E1 BETA Papa.": [
+   4.04,
+   4.38
+  ],
+  "E2 PAPA Aur,": [
+   8.1,
+   8.59
+  ],
+  "E2 PAPA taiyaari?": [
+   8.65,
+   9.14
+  ]
+ },
+ "sounds": {
+  "ball": [
+   {
+    "start": 4.62,
+    "end": 4.87,
+    "loudest": 4.64
+   }
+  ],
+  "bike": [
+   {
+    "start": 13.69,
+    "end": 15.15,
+    "loudest": 14.39
+   }
+  ],
+  "broom": [
+   {
+    "start": 10.82,
+    "end": 11.37,
+    "loudest": 11.1
+   },
+   {
+    "start": 11.49,
+    "end": 12.01,
+    "loudest": 11.76
+   },
+   {
+    "start": 12.13,
+    "end": 12.77,
+    "loudest": 12.47
+   }
+  ],
+  "cooker": [
+   {
+    "start": 5.42,
+    "end": 6.29,
+    "loudest": 5.64
+   }
+  ],
+  "door": [
+   {
+    "start": 0.12,
+    "end": 1.05,
+    "loudest": 0.72
+   }
+  ],
+  "door-rain": [
+   {
+    "start": 7.25,
+    "end": 7.51,
+    "loudest": 7.32
+   },
+   {
+    "start": 7.7,
+    "end": 8.06,
+    "loudest": 7.74
+   }
+  ],
+  "ladle": [
+   {
+    "start": 18.23,
+    "end": 18.52,
+    "loudest": 18.33
+   }
+  ],
+  "latch": [
+   {
+    "start": 12.95,
+    "end": 13.37,
+    "loudest": 13.14
+   }
+  ],
+  "needles": [
+   {
+    "start": 4.98,
+    "end": 5.38,
+    "loudest": 5.0
+   }
+  ],
+  "scrape": [
+   {
+    "start": 17.03,
+    "end": 17.46,
+    "loudest": 17.34
+   }
+  ]
+ },
+ "beds": {
+  "rain": [
+   [
+    7.07,
+    10.96
+   ]
+  ],
+  "birds": [
+   [
+    5.61,
+    7.17
+   ],
+   [
+    10.95,
+    12.63
+   ]
+  ],
+  "kids": [
+   [
+    0.47,
+    4.9
+   ]
+  ]
+ },
+ "music": {
+  "runs_on_from_scene_1": true,
+  "last_note_struck": 14.75,
+  "silent_from": 16.04,
+  "restarts": []
+ }
+}
