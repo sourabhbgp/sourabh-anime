@@ -1,0 +1,150 @@
+{
+ "_": "The ending, round 7, MEASURED from the stems of s6-r7.wav. SCENE seconds, 0.00 = the cut out of scene 5; frame = round(s * 30). S6-3 is 5.80 s. S6-6 is 9.00 s, NOT 8: the theme's last note is struck 7.39 into it and needs 1.6 s to ring out.",
+ "length_s": 34.0,
+ "pictures": {
+  "S6-1 bed": 0.0,
+  "S6-3 door morning": 10.0,
+  "S6-4a his face": 15.8,
+  "S6-5 floor": 19.8,
+  "S6-4b his face": 22.4,
+  "S6-6 the pull back": 25.0,
+  "end": 34.0
+ },
+ "all_sound_stops": 16.75,
+ "word_groups": {
+  "PAPA Yeh kisne utaara?": [
+   1.1,
+   2.52
+  ],
+  "MUMMY Usne khud de diya.": [
+   2.85,
+   4.32
+  ],
+  "PAPA Khud?": [
+   4.84,
+   5.27
+  ],
+  "PAPA Entrance hi toh hai.": [
+   6.8,
+   7.97
+  ],
+  "PAPA Subah baat karta hoon.": [
+   8.43,
+   9.36
+  ],
+  "PAPA Beta... subah ho gayi.": [
+   11.28,
+   13.02
+  ],
+  "PAPA Ek over, mere saath?": [
+   13.5,
+   14.91
+  ]
+ },
+ "words_of_the_new_line": {
+  "Beta...": [
+   11.28,
+   11.9
+  ],
+  "subah ho gayi.": [
+   12.28,
+   13.02
+  ],
+  "Ek over,": [
+   13.5,
+   14.06
+  ],
+  "mere saath?": [
+   14.38,
+   14.91
+  ]
+ },
+ "sounds": {
+  "vessel": [
+   {
+    "start": 10.27,
+    "end": 10.52,
+    "loudest": 10.28
+   }
+  ],
+  "tick": [
+   {
+    "start": 15.81,
+    "end": 15.97,
+    "loudest": 15.82
+   }
+  ],
+  "ball": [
+   {
+    "start": 20.0,
+    "loudest": 20.001,
+    "end": 20.1
+   },
+   {
+    "start": 20.63,
+    "loudest": 20.632,
+    "end": 20.73
+   },
+   {
+    "start": 21.09,
+    "loudest": 21.091,
+    "end": 21.19
+   },
+   {
+    "start": 21.42,
+    "loudest": 21.421,
+    "end": 21.52
+   },
+   {
+    "start": 21.66,
+    "loudest": 21.661,
+    "end": 21.76
+   }
+  ],
+  "roll": [
+   {
+    "start": 21.61,
+    "end": 22.13,
+    "loudest": 21.73
+   }
+  ],
+  "her-breath": [
+   {
+    "start": 0.1,
+    "end": 0.92,
+    "loudest": 0.29
+   },
+   {
+    "start": 3.18,
+    "end": 3.96,
+    "loudest": 3.37
+   }
+  ],
+  "knees": [
+   {
+    "start": 28.18,
+    "end": 28.76,
+    "loudest": 28.405,
+    "note": "knees TOUCH the tile on the loudest; the cloth is heard just before"
+   }
+  ]
+ },
+ "he_waits": [
+  14.91,
+  15.6
+ ],
+ "palm_lands": 15.6,
+ "S6-6 in its own seconds": {
+  "length": 9.0,
+  "knees touch": 3.41,
+  "theme starts": 4.1,
+  "theme second note (G sharp)": 5.78,
+  "last note struck": 7.39,
+  "last note has rung out": 8.8
+ },
+ "music": {
+  "piece": "Schubert, Andantino D959 (Pitman). Runs on from scene 5 (20.40 s long now), file 96.84 at 0.00; one hidden step back of 3.50 s at 4.94, under Papa's \"Khud?\" (C sharp chord at file 101.78 > C sharp chord at 98.28); from there as r6: stops dead at 16.75 (file 110.09, on the ringing C sharp chord, just before the home chord)",
+  "theme": "back at 29.10: file 8.38 to 12.50, the notes that open scene 1; the last note (32.39) dies steadily from 32.80, under -60 dB at 33.6, silent at 33.97",
+  "loudness of the theme": "-33 LUFS (under scenes 5 and 6 it runs at -36)"
+ }
+}

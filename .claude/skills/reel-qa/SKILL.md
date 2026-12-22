@@ -93,6 +93,12 @@ panel carries more than about 4 s of lines.
 The last 3 s of the previous scene next to the first 3 s of this one: same style, colour, character looks, loudness
 and bed; no repeated or skipped line; the join feels like one reel.
 
+## 6. Blind viewers (whole film; reel 16)
+
+- They retell the film first, and only then see the pointed questions. Same questions and same written scale (5 = average
+  reel, 10 = best) every round, or the scores cannot be compared; one point from one viewer is noise.
+- Say in the report that nobody heard it: agents judge stills, lists and numbers. Voices and music need Sourabh's ear.
+
 ## Output
 
 Write `projects/<reel>/reviews/qa-<render-name>.md`:

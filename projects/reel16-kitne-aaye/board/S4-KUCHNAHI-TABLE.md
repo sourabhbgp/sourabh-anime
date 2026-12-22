@@ -1,17 +1,17 @@
-# Scene 4, new middle, second by second (his change of 2026-12-21: nobody interrupts him)
-Up to the end of "Mummy..." (7.19) the film clock is that of `sound/s4-r6`. After it the times come from the pauses in the brief and the line lengths of r6; the new mix decides.
-| Seconds, about | Sound | Picture | Have it? |
+# Scene 4, new middle, second by second (film clock of `sound/s4-r8`, 23.20 s; his change: nobody interrupts him)
+| Seconds | Sound | Picture | New? |
 |---|---|---|---|
-| 0.00 to 4.23 | the ask, "Aao na, beta." | S4-1 as in the film | yes |
-| 4.23 to 6.40 | cushion, his long breath out | S4-2d, e, f (h, g) | yes |
-| 6.40 to 7.19 | "Mummy..." from 6.55 | S4-3a, mouth of 3c | yes |
-| 7.19 to 10.00 | **2.8 s, nobody speaks; her needles** | on the locked head of S4-3a: **S4-3m** eyes lift to her (0.8 s) / **S4-3n** lips part, about to (0.8) / **S4-3o** eyes slide away, brows together (0.5) / **S4-3p** lips close, he swallows it (held on) | NEW 1 to 4 |
-| 10.00 to 11.5 | "Taiyaari kaisi chal rahi hai, beta?" off picture | S4-3p held; her hand works at the edge (3l) | same |
-| 11.5 to 12.5 | 1.0 s | S4-3p, then S4-3f (eyes open a little, still down) | yes |
-| 12.5 to 13.6 | "Haan... theek hai." | S4-3f with the mouths of 3c, 3d | mouths by code |
-| 14.0 to 15.0 | "Kuch bol rahe the?" | **S4-6a: Mummy's face turned to him, really asking** (6b: open mouth) | NEW 5 + mouth |
-| 15.0 to 16.8 | 1.8 s | same camera as the first silence, closer crop: **S4-3q** his eyes meet hers once, wet (0.8 s), then S4-3f: they give up | NEW 6, then yes |
-| 16.8 to 17.1 | cloth: he sits up | S4-4a, with her head looking at him | her head by code |
-| 17.1 to 18.9 | "Kuch nahi. Aap tension mat lo." | **S4-4k: the cover smile; she looks at him, waiting** + mouths of 4c, 4d, 4e | NEW 7 |
-| then | the old end | S4-4f, g, h (j), S4-5c, d, e | yes |
-**Whose face on "Kuch bol rahe the?":** hers, about 1 s, so we see she means it and is not to blame; both silences are his.
+| 0.00 to 4.23 | the ask, "Aao na, beta." | S4-1 as in the film | no |
+| 4.23 to 6.40 | cushion, his long breath out 5.50 to 6.32 | S4-2d, e, f (g, h) | no |
+| 6.40 to 7.45 | "Mummy..." 6.55 to 7.19 | S4-3a, mouth of 3c | no |
+| 7.45 to 8.05 | nobody speaks (7.19 to 9.99); her needles | **S4-3m** eyes up to her | 1 |
+| 8.05 to 8.95 | his breath in, held | **S4-3n** lips part, about to | 2 |
+| 8.95 to 9.60 | he lets it go from 9.35 | **S4-3o** eyes slide away, brows together | 3 |
+| 9.60 to 12.65 | "Taiyaari kaisi chal rahi hai, beta?" 9.99 to 11.64, then 1.0 s | **S4-3p** lips shut, he swallows it, held (3l for her hand) | 4 |
+| 12.65 to 14.35 | "Haan... theek hai." to 14.26 | S4-3p with mouths **3s, 3t** | mouths |
+| 14.35 to 15.75 | "Kuch bol rahe the?" 14.65 to 15.81 | **S4-6a** her face, mouths **6b, 6d** | 5 |
+| 15.75 to 16.60 | silence to 17.60 | **S4-3q** his eyes meet hers once, wet; closer crop | 6 |
+| 16.60 to 17.32 | | S4-3f, same closer crop: the eyes give up | no |
+| 17.32 to 17.60 | cloth: he sits up | **S4-4l** = S4-4a with her face listening | code |
+| 17.60 to 19.41 | "Kuch nahi. Aap tension mat lo." | **S4-4k** the cover smile, mouths of 4c, 4d, 4e | 7 |
+| 19.41 to 23.20 | the old end | S4-4f, g, h (j), S4-5c, d, e | no |

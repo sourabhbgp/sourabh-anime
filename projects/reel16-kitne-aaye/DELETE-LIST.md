@@ -1,0 +1,9 @@
+# Reel 16: what can be deleted (2026-12-22). Nothing has been deleted or moved. Paths: `DELETE-LIST.txt` (1853 lines)
+- **Delete: 25.2 GB** (7,779 files). **Keep: 15.3 GB** (`board/frames/` 2.9, `board/refs/` 0.9, the rest is what the final is built from).
+- **10 biggest:** `board/work-s4` 5.1 GB; `board/studio/versions` 4.1; `sound/s6` old mixes 1.3; `video/s3r1` old rounds 0.9; `video/join` 0.8; `board/work-s2v5-r2` 0.8; `board/work-s3` enlarged copies 0.7; `board/work-s5` 0.7; `sound/s5-r4/check` 0.6; `sound/s4-r8/check` 0.6.
+- **Different from the brief: `film-r3.mp4` stays.** The join of r6 takes 1,306 frames of scenes 1 and 2 from it. The sound of r6 is built on `film-r2`, `r4` and `r5.wav`, so these stay too.
+- **Check:** no input of `join_film_r6.sh` is on the list. I rendered sample frames of all 12 scene builds behind the final (nothing saved) and logged every file they read: only Python cache files are on the list. The sound and the older scene 1 shots were checked by reading their scripts, not by running them.
+- **Will stop working:** scripts that only compare with old versions (for example `check_picture_r6.py` needs `film-r5.mp4`), the old joins (`join_film_r2.sh`, `r4`, `r5`) and some listening pages.
+- **Studio versions:** 443 of 447 newest versions are the same file as in `board/frames/`; the other 4 (`S1-05h-B`, `S1-boy-A/B/C`) are options that never went there. Studio loses its history of old pictures. Lock the board in Studio first.
+- **Unsure, kept:** 99 pictures in `board/frames/` that Studio does not list (old scene 2 poses; the scene 2 code still looks for some of them) and 87 still marked "needs approval" (scenes 4 to 6 and the push).
+- **Unsure, kept:** all of `board/refs/` (tries are mixed with approved characters and places), the scene 1 work folders of five rounds (they build on each other), `video/s4r2/work/mid` (0.4 GB, only read when making scene 4's drawings), all sound sources.

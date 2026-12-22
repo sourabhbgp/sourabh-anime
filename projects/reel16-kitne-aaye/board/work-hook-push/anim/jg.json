@@ -1,0 +1,23 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "an-room3-a",
+   "prompt": "Portrait 9:16 vertical frame, one single full picture. 2D TV anime film frame: clean dark ink outlines of even weight, flat cel colour with one or two shade tones, exactly the drawing style of the reference images; not painterly, no blur anywhere, no 3D, no text, no motion lines. EDIT of image 1: the same picture with BOTH PEOPLE, the STEEL PLATE, the bowl and all FOOD and the BALL taken away, with their shadows. Same locked camera, everything else pixel for pixel at the same place, above all the DESK: its corner, its light front edge line, its dark edge strip and its brown side with the thin line stay exactly where they are in image 1, and go on as straight lines where the plate and bowl hid them; the desk top is bare grey except for the open green book. What was hidden is drawn finished: the whole wooden chair back behind the desk with its brass studs, the two open book pages with printed lines, the plain blue violet wall, the open wooden door leaf, the empty doorway with the warm passage, the dark blue square floor tiles with their thin lines and the warm wedge of light. No people, no shadows of people, no ball, no food. IMPORTANT: the desk stays as NARROW as in image 1: its far right corner stays at 51 percent of the picture width, and at the bottom half of the picture its brown side ends in a vertical line at 41 percent of the picture width; right of that line is blue tiled floor. Do not make the desk wider.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-hook-push/anim/b5-a.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-hook-push/anim/room3-a.png"
+  },
+  {
+   "id": "an-room3-b",
+   "prompt": "Portrait 9:16 vertical frame, one single full picture. 2D TV anime film frame: clean dark ink outlines of even weight, flat cel colour with one or two shade tones, exactly the drawing style of the reference images; not painterly, no blur anywhere, no 3D, no text, no motion lines. EDIT of image 1: the same picture with BOTH PEOPLE, the STEEL PLATE, the bowl and all FOOD and the BALL taken away, with their shadows. Same locked camera, everything else pixel for pixel at the same place, above all the DESK: its corner, its light front edge line, its dark edge strip and its brown side with the thin line stay exactly where they are in image 1, and go on as straight lines where the plate and bowl hid them; the desk top is bare grey except for the open green book. What was hidden is drawn finished: the whole wooden chair back behind the desk with its brass studs, the two open book pages with printed lines, the plain blue violet wall, the open wooden door leaf, the empty doorway with the warm passage, the dark blue square floor tiles with their thin lines and the warm wedge of light. No people, no shadows of people, no ball, no food. IMPORTANT: the desk stays as NARROW as in image 1: its far right corner stays at 51 percent of the picture width, and at the bottom half of the picture its brown side ends in a vertical line at 41 percent of the picture width; right of that line is blue tiled floor. Do not make the desk wider.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-hook-push/f2c-r5.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-hook-push/anim/room3-b.png"
+  }
+ ]
+}

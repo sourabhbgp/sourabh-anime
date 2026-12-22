@@ -15,9 +15,12 @@ def tone(im,ref,lim=20):
     """broad colour difference taken off, measured where the two agree"""
     d=ref-im; w=(np.abs(cv2.GaussianBlur(d,(0,0),1.5)).max(2)<lim).astype(np.float32); k=cv2.GaussianBlur(w,(0,0),40)[...,None]+.02
     return im+np.clip(cv2.GaussianBlur(d*w[...,None],(0,0),40)/k,-14,14)
-def matte(im,plate,thr=16,small=260,zone=None):
+def matte(im,plate,thr=16,small=260,zone=None,floor=1062):
+    E=lambda k:cv2.getStructuringElement(2,(2*k+1,2*k+1))
     d=np.abs(cv2.GaussianBlur(im-plate,(0,0),.7)).max(2); m=(d>thr).astype(np.uint8)
+    warm=((im[...,2]>im[...,0]+22)&(im[...,2]>105)|(im.min(2)>112)).astype(np.uint8); warm=cv2.morphologyEx(warm,cv2.MORPH_OPEN,E(1)); shade=cv2.dilate(cv2.morphologyEx(m,cv2.MORPH_OPEN,E(5)),E(2))   # on the floor: skin, cloth, food and whole shadows, never a tile line
+    m[floor:]=(m&(cv2.dilate(warm,E(4))|shade))[floor:]
     if zone is not None: m&=zone.astype(np.uint8)
     m=cv2.morphologyEx(m,cv2.MORPH_CLOSE,cv2.getStructuringElement(2,(7,7))); n,l,s,_=cv2.connectedComponentsWithStats(m); keep=np.isin(l,[i for i in range(1,n) if s[i,4]>small]).astype(np.uint8)
-    inv=1-keep; n,l,s,_=cv2.connectedComponentsWithStats(inv); keep|=np.isin(l,[i for i in range(1,n) if s[i,4]<150]).astype(np.uint8)
+    inv=1-keep; n,l,s,_=cv2.connectedComponentsWithStats(inv); keep|=np.isin(l,[i for i in range(1,n) if s[i,4]<26000 and (s[i,4]<150 or s[i,1]+s[i,3]<floor+40)]).astype(np.uint8)
     return cv2.GaussianBlur(cv2.dilate(keep,cv2.getStructuringElement(2,(7,7))).astype(np.float32),(0,0),1.1)

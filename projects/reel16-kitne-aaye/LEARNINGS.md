@@ -38,3 +38,16 @@
 - **Silence that he chooses beats an interruption:** nobody else is to blame, and the viewer thinks with him. (reel-script)
 - **Hands in a rough six-panel sheet are wrong more often:** say it when showing, draw finals one by one, let a fresh checker see every hand enlarged. (reel-art, continuity-check)
 - **A hit needs its cause drawn:** three strangers asked why the plate falls; now she grabs it. (continuity-check)
+
+## 2026-12-22, eighth session: scenes 4 and 5 rebuilt, film r4 to r6, cover, posted as a trial
+- **His rule: "show nothing in the middle, only the full film."** After words and sound were agreed, the orchestrator accepted pictures and scenes with fresh checkers, and the next thing he opened was the whole film. It was approved the same night. (reel)
+- **The push as the hook works:** hook 8.0 with blind viewers (7, 7, 9, 9). His look at his own hand (3.9 to 4.8 s) turns "bad brother" into "he scared himself too" for all four. (reel-script)
+- **The push a second time, in scene 5, half works:** all four understand that we are back, but on r5 and r6 all four also find 87 to 92 s long ("a replay"). When a hook moment comes back, show what is new (a new angle, what happens after) and keep the repeated part short. (reel-direction)
+- **"He stops himself" works:** "Mummy..." and silence, then her ordinary question. 4 of 4 do not blame her; they read that he nearly says it and loses the nerve. (reel-script)
+- **Blind scores:** r4 8.0 (no scale given), r5 7.75, r6 8.0 (same scale). r6 also has visual 7.7 (r5 7.4) and sound 7.3 (r5 7.0). A change of one point by one viewer proves nothing. Compare rounds only with the same questions and the same scale. (reel-qa)
+- **The same weak place in every round, never fixed:** 31 to 50 s, the third thumbs-up. "I had already got the point." Three of a kind is one too many; check it first in the trial's retention curve. (reel-direction)
+- **An action nobody sees is a question:** the door opening is only heard; r4 and r5 confused people, the soft door sound helped. It can hardly be heard on a phone, so draw the gap of the door. (reel-direction)
+- **Nobody heard the film in any check:** agents used stills, lists and numbers. Only his ear judged voices and music. (reel-qa)
+- **The cover comes from the hook's strongest picture:** he did not like three quiet covers (A to C). The push with the line heard in the film, "Jao yahan se!", won: the whole conflict in one approved frame, nothing new drawn. (reel)
+- **`codex_image.py` fault:** the job text said "read no files", so Codex refused the reference pictures in about a third of the calls, and each refusal used up one of the 90 hourly starts. The text now tells it to view the references first. (reel-art)
+- **Closed agents leave temp folders** in `/private/tmp/claude-501/s`: the disk was down to 3 GB free in the middle of the film round. Check free disk space before a join. (reel)

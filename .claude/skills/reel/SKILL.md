@@ -52,7 +52,8 @@ Improve this file after every reel.
 14 clean     once live: scripts/clean_reel.sh projects/<reel> --yes (frees renders, drafts)
 ```
 **Audio is final before any video work starts.** Sourabh reviews the script (text), the audio
-(listening page) and then only the finished MP4.
+(listening page) and then only the finished MP4. "Show nothing in the middle, only the full film" (2026-12-22): the
+orchestrator accepts pictures and scenes with fresh checkers.
 
 ### 2 and 3. Run and script
 - Load the **reel-script** skill first, every time (story, language, emotion, process).
@@ -205,6 +206,8 @@ clear question as the title (reel two: "AC kitne pe chalayein?" / red 16 vs blue
 "Ghar ki bahas, AI ka faisla" was reel two's; each cover gets its own line, e.g. a tease of the tip). All text
 auto-sized inside the margins and inside the 3:4 profile-grid crop (y 240 to 1680), faces clear.
 The title must read as natural Hindi on its own: no half-phrases.
+Start from the hook's strongest approved frame and a line heard in the film (reel 16: the push, "Jao yahan se!"); he
+rejected three quiet covers first.
 
 Never answer the film's question in the cover or caption (reel ten "TIME HEALS" + "sab theek hone lagta hai" told the
 ending before the first frame).

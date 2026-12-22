@@ -45,3 +45,12 @@ issues. Visibility set to Public; stopped at the Publish button for him.
 Chrome DevTools MCP (Sourabh's ask; Claude in Chrome's upload tool caps files at 10 MB). Thumbnail T4c-2, description +
 music credit, not for kids, no paid promotion, AI use Yes, 10 tags, Hindi, Film & Animation, saved PRIVATE. No end
 screen yet (needs a public video or playlist element). Sourabh publishes. Details: `projects/film-02-mummy-birthday/copy/PUBLISH-YOUTUBE.md`.
+
+## 2026-12-22: channel text + reel 16 as a Short (private)
+
+- Channel name is now "Sourabh Anime" (was "Sourabh"), new Hinglish + English description (family stories in anime),
+  7 channel keywords, country India. This replaces the "Who is Sourabh?" text of 2026-10-22. Handle, banner, picture
+  and links unchanged. Changing the name triggers Google's "Verify it's you": only Sourabh can pass it.
+- Reel 16 "Kitne aaye?" uploaded PRIVATE: https://youtube.com/shorts/6z3Un5GTRQs . Sourabh publishes. Details:
+  `projects/reel16-kitne-aaye/PUBLISH-YOUTUBE.md`.
+- Chrome DevTools MCP uploads only files inside the project folder (Desktop paths are refused).

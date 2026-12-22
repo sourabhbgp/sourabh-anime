@@ -1,0 +1,8 @@
+# Brief: build scene 5 with the push (2026-12-22)
+CLAUDE.md rules and SAFETY bind. Never call the advisor, start no other agents, no rm, overwrite nothing, do not touch `video/film/`. Skills first: `reel` (in-betweens), hand-action, continuity-check, reel-qa.
+Plan `director/PLAN-S5-PUSH.md` (wins), sound `sound/s5-r4/s5-r4.wav`, 20.40 s = 612 frames, `cues-s5-r4.json` (the picture follows it; there is no rice sound, so NEW 4 > NEW 5 needs none). Base: `video/s5r2/` (report, TIMING, work).
+**Two things are still being made:** the 5 new pictures (agent `s5-art`, `board/FRAMES-S5-PUSH.md`, drafts `board/work-s5p/`) and the hook video (agent `push-build`, `video/hook-push/REPORT.md`): scene frames 0 to 68 and the hand picture are taken from its frames, not made again. Prepare now: frame plan, old parts (from 10.20 on untouched), layers, code. Wait for both files (background until-loop, max 9 min each time).
+**What matters most:** he HEARS it and does not turn (eyes wide, pain, never anger); she gets up small behind him and goes; the empty door held 1.4 s; the hand with the rice never goes toward his mouth. If NEW 4 to NEW 5 jumps, hold NEW 4 and lift only his eyes, as the plan says. Slow push in every picture, never a frozen frame. No warping or rotating of stills, no cross-fade between poses.
+Outputs `video/s5r3/S5-r3.mp4`, `S5-r3-sound.mp4` (1080x1920, 30 fps, bt709, 612 frames), `strip.jpg` (max 1400 px).
+Render only when no other render or ffmpeg runs (ps, wait), one at a time.
+Check: every hand at full size, 3 frames round each cut, sound on picture (thud, clang, ball), frames 306 to 611 identical to the old scene's, no flash, black, freeze or double. `video/s5r3/REPORT.md`, max 15 lines, weak spots first. Then stop.

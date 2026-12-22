@@ -25,6 +25,8 @@ Same ChatGPT image model; each image lands straight at its `out` path. Run `--he
 - References are file paths (`refs`), so anchors and approved frames go in without uploads. One chat per scene becomes:
   pass the scene's approved anchors and previous frame as refs (parallel). For a small fix to one image, continue its
   chat with `resume` (session id from `codex-images.jsonl`) and `edit_last: 1`; jobs in one chat run one after another.
+- **Never tell Codex "read no files" in a job that has `refs`** (reel 16): it then refuses the references, and each refused
+  call still costs one of the 90 starts. The script's own text now says to view them first; keep that out of your prompts.
 - `aspect`: 9:16 for reels (941x1672), 16:9 for YouTube (1672x941), 1:1. Output is ~1.6 MP whatever the prompt
   says (no 4K, no quality, seed, mask or model choice); upscale to 1080x1920 or 1920x1080 as before.
 - Every call spends the weekly Codex limit; the log records `used_percent` after each call. Check it before big batches.

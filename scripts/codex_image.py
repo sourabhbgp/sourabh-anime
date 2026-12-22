@@ -353,11 +353,17 @@ def build_args(job):
 
 
 def instruction(args):
+    # Codex refuses to use reference pictures it has not seen, so viewing them must be allowed in words: a plain
+    # "read no files" made about a third of the calls fail in 10 s (2026-12-21), and each one used up an hourly call.
+    refs = args.get("referenced_image_paths")
+    first = ("First view every file in referenced_image_paths below with your image viewing tool: you may open these "
+             "files. Then call" if refs else "Call")
+    rest = "Open no other files and run no other commands." if refs else "Run no shell commands and read no files."
     return (
-        "Call your built-in image_gen tool exactly once with exactly these arguments (JSON):\n"
+        first + " your built-in image_gen tool exactly once with exactly these arguments (JSON):\n"
         + json.dumps(args, ensure_ascii=False)
-        + "\nUse the prompt word for word: do not rewrite, shorten or add to it. Run no shell commands and read no "
-        "files. When the image is saved, reply with only its full file path."
+        + "\nUse the prompt word for word: do not rewrite, shorten or add to it. " + rest
+        + " When the image is saved, reply with only its full file path."
     )
 
 

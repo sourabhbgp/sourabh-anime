@@ -1,0 +1,16 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "r5p-a",
+   "prompt": "Portrait 9:16 vertical frame, one single full picture. Edit image 1 IN PLACE: draw exactly the same picture again, same size, same framing, every line, face, hair, hand, arm, leg, foot, ball, book, desk, door, floor line, colour and light in exactly the same place. Change ONLY ONE THING: THE PLATE. In image 1 the round steel plate tips over the corner of the desk and food falls. In the new picture the plate has not moved yet: it stands FLAT and quiet on the corner of the grey desk top, exactly as in image 2: same place on the desk, same wide flat ellipse, same size, a small part of its rim over the desk edge, its flat shadow under it, and on it the same full meal: the small steel bowl standing upright full of yellow dal at the left, the heap of white rice behind, two folded rotis in front, the steel spoon lying at the right. NOTHING falls: no food, no rice grains, no dal in the air or on the floor. Where the falling rotis and grains were, show the clean grey desk edge, the brown wooden desk side, the lower end of the brown door leaf and the dark blue floor tiles with their thin lines. From image 2 take ONLY the plate, its food and its shadow; not the poses, not her smile, not her hand, not her plait. 2D TV anime film frame, clean dark ink outlines, flat cel colour, no blur, no text.",
+   "refs": [
+    "projects/reel16-kitne-aaye/board/work-hook-push/f2-r4.png",
+    "projects/reel16-kitne-aaye/board/work-hook-push/f1-a.png"
+   ],
+   "out": "projects/reel16-kitne-aaye/board/work-hook-push/p2-a.png"
+  }
+ ]
+}

@@ -1,3 +1,6 @@
+# r5p, 2026-12-22: `frames/S0-push-2p.png` = picture 2 with the plate standing flat and full as in 1, nothing in the air. In Studio to review, before 2; the approved 2 stays as it was.
+Only the plate area differs (x 262 to 566, y 908 to 1221 at 941x1672); he, she, the ball and the rest are the pixels of 2. Order for the build: 1, 2p, 2c, 4, 5, 6. No motion checked.
+
 # r5, small repairs after three fresh viewers, 2026-12-21
 Studio, to review: S0-push-2c (new), 4 and 6 (new versions); 2 not touched. Row: `preview/hook-push-final-r5.png`. Old: `work-hook-push/S0-push-4-v2.png`, `S0-push-6-v1.png`.
 **Weak first:** in 2 the plate already tips and food falls BEFORE she grabs it in 2c, so the cause comes late. Better: 2 with the plate still standing as in 1 (only the plate changes). Not done: he has approved 2, so it needs his word. In the build, cut 2 short or go to 2c early.

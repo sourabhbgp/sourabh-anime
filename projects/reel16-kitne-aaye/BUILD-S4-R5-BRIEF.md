@@ -1,0 +1,8 @@
+# Brief: build scene 4, he stops himself (2026-12-22)
+CLAUDE.md rules bind. Never call the advisor, start no other agents, no rm, overwrite nothing, do not touch `video/film/`. Skills first: `reel` (in-betweens, mouths), continuity-check, reel-expression, reel-qa.
+Sound LOCKED: `sound/s4-r8/s4-r8.wav`, 23.20 s = 696 frames, `cues-s4-r8.json`. Base: `video/s4r4/` and `video/s4r3/` (reports, work): r4 is the scene as it is in film-r3 (head 0.67 s shorter). Table: `board/S4-KUCHNAHI-TABLE.md`; the CHANGE block of `ART-S4-KUCHNAHI-BRIEF.md` wins.
+**The new pictures are still being drawn** (agent `s4-art`, drafts `board/work-s4k/`). Prepare now: frame plan, old parts, mouth maps, code. Render when `board/FRAMES-S4-KUCHNAHI.md` exists (background until-loop, max 9 min each time).
+**What matters most:** the 2.8 s after "Mummy..." with no word. One plate, head still, only eyes, brows and lips change, each face held; soft in-betweens, blinks only at changes. The viewer must read: he wants to tell her, he does not. Second silence shorter, his eyes meet hers once and give up. Mummy really asks "Kuch bol rahe the?"; she is not to blame. Slow push, never a frozen frame. Everything old stays frame for frame, only moved in time.
+Lips frame by frame against measured word times. Outputs `video/s4r5/S4-r5.mp4`, `S4-r5-sound.mp4` (1080x1920, 30 fps, bt709, 696 frames), `strip.jpg` (max 1400 px).
+Render only when no other render or ffmpeg runs (ps, wait), one at a time.
+Check: lips, eyes and hands at full size, 3 frames round each cut, no flash, black, freeze or double. `video/s4r5/REPORT.md`, max 15 lines, weak spots first. Then stop.

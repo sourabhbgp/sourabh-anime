@@ -1,4 +1,20 @@
-# UPDATE 2026-12-22, 00:05, end of the seventh session (wins over everything below). START HERE on "resume"
+# POSTED 2026-12-22 as a TRIAL about 10:10 IST (film-r6, cover push-A). Next steps, and the unfinished media push: top of `docs/STATE.md`. Everything below is history.
+
+# UPDATE 2026-12-22, 00:42, eighth session (wins over everything below). START HERE on "resume"
+**His word: show him NOTHING in the middle; the next thing he sees is the full film, picture and sound.** The orchestrator accepts pictures and scenes until then. All decisions: end of `DECISIONS-S6-S8.md`.
+| Part | State | File |
+|---|---|---|
+| Hook, the push | DONE, accepted | `video/hook-push/hook-push-v1-alone.mp4` |
+| Scene 3, scene 6 bed | DONE | `video/s3r3/`, `video/s6bed-r3/` |
+| Scene 4 | pictures accepted, `s4-build` renders (`BUILD-S4-R5-BRIEF.md`) | `video/s4r5/REPORT.md` |
+| Scene 5 with the push | sound and pictures accepted, `s5-build` renders (`BUILD-S5-R3-BRIEF.md`) | `video/s5r3/S5-r4.mp4` (r3 plus two small changes) |
+| Whole film r4 | `film-join` prepares and waits (`JOIN-FILM-R4-BRIEF.md`) | `video/film/REPORT-r4.md` |
+| **Film r5** | **APPROVED by him** ("looks okay"); rated 7.75 blind, 7.4 visual, 7.0 sound | `video/film/film-r5.mp4` |
+| **Film r6** | **FINAL MASTER, his word 2026-12-22** ("this is final"). Use unchanged. Next: cover, caption (helpline 14416 in it; call it once before), trial post, then media push and cleanup | `video/film/film-r6.mp4` |
+| (done on r4) | technical check and blind viewers AT THE SAME TIME (`QA-FILM-TECH-R4-BRIEF.md`, `QA-FILM-BLIND-R4-BRIEF.md`), fix what is a must, then OPEN the film for him | `qa/TECH-FILM-R4.md`, `qa/blind-film-r4/RESULT.md` |
+`scripts/codex_image.py` is repaired (Codex refused calls because of "read no files").
+
+# UPDATE 2026-12-22, 00:05, end of the seventh session 
 **In short:** the old hook is out; the film gets a new hook (the push), a new middle in the Mummy scene, "entrance" three times, and the push also in scene 5. Words and most sounds are approved by him. The pictures and videos were being made by agents when the session closed. Every decision in order: the "seventh session" entries at the end of `DECISIONS-S6-S8.md` (the last ones win).
 ## 1. First thing: look at the four agents (herdr workspace w7, they go on without the orchestrator)
 `herdr agent list`. An agent that shows "done" may still have an image job waiting (limit: 90 image calls an hour, all agents together). Finished = its report file exists.
@@ -7,8 +23,8 @@
 | `hook-art` | S0-push-2p (push picture with the plate standing still) | `board/FRAMES-HOOK-PUSH-FINAL.md` has "# r5p" | `push-build` needs it; close the pane |
 | `push-build` | hook as video | `video/hook-push/REPORT.md` | look at the strip, then OPEN `hook-push-v1.mp4` for him: the first thing he waits for |
 | `s4-art` | at most 7 new faces, Mummy scene | `board/FRAMES-S4-KUCHNAHI.md`, row `board/preview/s4-kuchnahi.png` | hands and faces checked by a fresh viewer, then show him the row |
-| `s36-build` | lips for the two new lines | `video/s3r3/REPORT.md` | ready for the join |
-| scene 5 plan | DONE, `director/PLAN-S5-PUSH.md` (20.40 s, +3.50 s, 5 new pictures), orchestrator finds it good; agent closed | | told to him in plain words 2026-12-22 00:05, his yes is OPEN; then pictures and sound |
+| `s36-build` | DONE, agent closed | `video/s3r3/REPORT.md` | ready for the join, nobody has watched it with sound |
+| scene 5 | plan APPROVED by Sourabh 2026-12-22. `s5-art` draws 5 pictures (`ART-S5-PUSH-BRIEF.md`), `s5-sound` mixes (`AUDIO-S5-PUSH-BRIEF.md`) | `board/FRAMES-S5-PUSH.md`; `sound/s5-r4/REPORT.md` | open the sound for him, show the row, then build |
 If an agent is gone: its brief (table 2) starts it again; drafts are in `board/work-hook-push/`, `board/work-s4k/`, `video/hook-push/work/`.
 ## 2. State
 | Part | His word | File | Brief |

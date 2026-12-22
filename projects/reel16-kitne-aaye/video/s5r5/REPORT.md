@@ -1,0 +1,10 @@
+# Film r5, part 1 (2026-12-22): `video/s4r6/S4-r6.mp4` (696 f, 23.20 s), `video/s5r5/S5-r5.mp4` (612 f, 20.40 s), each also as `-sound.mp4`, with `strip.jpg`
+**Weak spots first**
+1. **Nobody has watched it play.** I looked at stills, enlargements and numbers only; no fresh viewer has said yet whether the rice now reads as cleaning up.
+2. **Rice, the end (f305):** the plate's rim just reaches the 10 % line, not further in. For that the push is 1.12 > 1.22 (r4: 1.15 > 1.28), so his face is about 5 % smaller at the end; his left upper arm still leaves the picture a little.
+3. **The look up is smaller than before:** irises rise less, so the brows carry more of it. Lips open in one step (f243), as in r5.
+4. The grain he picks (old pixels) is a bit bigger and whiter than the new loose ones. The fingers still close in one step (f246).
+5. In the spill picture before it (f230) both rotis lie in front near the plate; now one lies behind it. Minutes lie between; reads as moved.
+**1, look at Mummy, S4 f228 to 266 (film 71.37 to 72.63):** 3q's eyes without the water, irises touch the lower lid, no white under them; then 3n's lips on the same eyes. Code only, 0 image calls. The way up and the way out to 3o are redrawn in-betweens.
+**2, desk, S5 f67 to 101:** six grains gone, desk texture kept, edge untouched. **3, rice, f231 to 305:** one roti on the plate, crooked; one on the tile behind it; dal smear with two drops, 12 more loose grains, small uneven rice, bowl nearly empty. 1 image call. Only food, plate and spoon are pasted, item by item; hand, arm, body, face and floor light are the old pixels.
+**Proof:** source pictures differ only in S4 228 to 266 and S5 67 to 101, 231 to 305; all others are byte for byte r5 / r4. In the mp4, S4 188 to 433 and S5 66, 184 to 230, 306 to 392 are the same pictures compressed anew (42.8 and 44.7 dB or better), the rest decodes identical. Sound streams identical. No brightness step inside the changed parts except the cut at 231. Rebuild: `s4r6/work/faces.py, tween.py, clean.py, build.py`; `s5r5/work/prep.py, build.py, render.sh`; proof `s5r5/work/prove.py`.
