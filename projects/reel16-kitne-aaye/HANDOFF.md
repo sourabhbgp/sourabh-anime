@@ -1,4 +1,4 @@
-# POSTED 2026-12-22 as a TRIAL about 10:10 IST (film-r6, cover push-A). Next steps, and the unfinished media push: top of `docs/STATE.md`. Everything below is history.
+# POSTED 2026-12-22 as a TRIAL about 10:10 IST (film-r6, cover push-A). Next steps: top of `docs/STATE.md`. Media: `media.py pull projects/reel16-kitne-aaye`. Everything below is history.
 
 # UPDATE 2026-12-22, 00:42, eighth session (wins over everything below). START HERE on "resume"
 **His word: show him NOTHING in the middle; the next thing he sees is the full film, picture and sound.** The orchestrator accepts pictures and scenes until then. All decisions: end of `DECISIONS-S6-S8.md`.
