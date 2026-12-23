@@ -1,0 +1,15 @@
+<!doctype html><meta charset="utf-8"><title>sourabhanime.com</title>
+<!-- The one large line on the picture, 18.36 to about 21.7 s. 1080 x 1920, transparent. Render: work/address.mjs -->
+<style>
+@font-face{font-family:"Baloo 2";src:url(work/baloo-2-latin.woff2);font-weight:400 800}
+*{margin:0}html,body{width:1080px;height:1920px;background:transparent;overflow:hidden}
+svg{position:absolute;inset:0;filter:drop-shadow(0 3px 10px rgba(5,9,28,.75))}
+text{font:800 100px "Baloo 2";fill:#fff}
+</style>
+<svg width="1080" height="1920" viewBox="0 0 1080 1920"><text id="t">sourabhanime.com</text></svg>
+<script>
+// fit the letters themselves (not the font's empty space) into x 78 to 921, bottom at y 303
+document.fonts.load('800 100px "Baloo 2"').then(()=>{const c=document.createElement('canvas').getContext('2d');c.font='800 100px "Baloo 2"';const m=c.measureText('sourabhanime.com');
+  const s=Math.min(843/(m.actualBoundingBoxLeft+m.actualBoundingBoxRight),(303-230)/(m.actualBoundingBoxAscent+m.actualBoundingBoxDescent)),w=(m.actualBoundingBoxLeft+m.actualBoundingBoxRight)*s,t=document.getElementById('t');
+  t.setAttribute('transform',`translate(${78+(843-w)/2+m.actualBoundingBoxLeft*s} ${303-m.actualBoundingBoxDescent*s}) scale(${s})`);window.done=true});
+</script>

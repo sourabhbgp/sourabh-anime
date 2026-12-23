@@ -114,3 +114,9 @@ Reply under 250 words: verdict, counts by severity, the top 5 fixes. No Devanaga
 or missing key text, private data on screen, an em-dash. Major = sync off more than 0.25 s on a key event, a hand or
 anatomy error, a part-warp, anything under Instagram's UI, an SFX with no cause, text too short to read, a dead still
 over about 1.5 s. Minor = timing polish, small framing, taste.
+
+## Every arm is a real arm (Sourabh, 2026-12-23, reel 17)
+
+For every pose and in-between, follow shoulder, elbow, wrist: could a person sitting or standing there really do it? A hand on something BEHIND the
+chest while the chest faces us is impossible: the body must turn first. Counting hands and fingers does not catch this; an artist, a builder and the
+orchestrator all passed it, and he saw it at once.

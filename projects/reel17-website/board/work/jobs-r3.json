@@ -1,0 +1,15 @@
+{
+ "board": "projects/reel17-website/board",
+ "jobs": [
+  {
+   "id": "S0-room",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel17-website/board/work/room-50k-v1.png"
+   ],
+   "out": "projects/reel17-website/board/frames/S0-room.png",
+   "note": "chair moved right so his head clears the monitor, plant raised, more rain",
+   "prompt": "Edit image 1 in place. Keep the camera, framing, big monitor, its stand and sticky notes, lamp, window, curtain, second monitor, desk, keyboard, mug, pen cup, pen tablet, headphones, pinned sheets, light, colours, line weight and drawing style exactly where and as they are. THREE changes only. (1) THE CHAIR stands too far left: move the same empty chair, same design, still facing us, to the RIGHT and slightly nearer, so the middle of its back is at 66 percent of the picture width: the back spans from 32 to 100 percent of the width, its top edge at 58 percent of the picture height, the left armrest at about 18 to 33 percent of the width, the right armrest outside the picture. Behind where the chair was, show the desk front and the dark wall under the desk. The keyboard stays fully visible. (2) THE SHELF AND PLANT at the top left hang too low: move the bookshelf and the trailing plant UP, partly out of the top of the picture, so the shelf's bottom edge is at 13 percent of the picture height and the lowest leaf ends at 15 percent. Below it the wall is bare and plain down to the lamp. (3) RAIN: a little more rain on the window glass: more small drops and a few more thin streams, clear to see. The big monitor's screen stays one flat blank very dark blue-black. No people, no text, no logos."
+  }
+ ]
+}

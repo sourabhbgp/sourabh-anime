@@ -1,0 +1,49 @@
+{
+ "space": "plate-room.png, 1080x1920",
+ "lamp": {
+  "bulb_centre": [
+   148,
+   572
+  ],
+  "shade_box": [
+   78,
+   452,
+   220,
+   607
+  ],
+  "glow": "warm, radius about 330 px on the wall and desk; flicker at most 3 %"
+ },
+ "rain_glass": [
+  [
+   654,
+   218,
+   803,
+   876
+  ],
+  [
+   825,
+   218,
+   852,
+   876
+  ],
+  [
+   876,
+   218,
+   898,
+   876
+  ]
+ ],
+ "rain_note": "rain is drawn in; add moving streams only inside these panes, behind him",
+ "second_monitor_screen": [
+  904,
+  752,
+  1080,
+  948
+ ],
+ "big_screen": [
+  32.1,
+  655.3,
+  485.5,
+  902.1
+ ]
+}

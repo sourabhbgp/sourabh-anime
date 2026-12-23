@@ -1,0 +1,111 @@
+{
+ "title": "Reel 17 Website",
+ "fps": 30,
+ "note": "Spec: PLAN.md and DIRECTOR-R2.md",
+ "cuts": [
+  {
+   "id": "S0-REF",
+   "refs": true,
+   "secs": 0,
+   "panels": [
+    {
+     "img": "frames/S0-room.png",
+     "name": "His desk room, night, rain",
+     "kind": "place",
+     "aspect": "9:16",
+     "scenes": [
+      "S1"
+     ],
+     "note": "Where he makes the videos. No people."
+    },
+    {
+     "img": "frames/S0-lead-desk.png",
+     "name": "Sourabh at his desk",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S1"
+     ],
+     "note": "In his chair: from behind, half turned, facing us, thumb to the screen."
+    }
+   ]
+  },
+  {
+   "id": "S1-01",
+   "secs": 1.9,
+   "panels": [
+    {
+     "img": "frames/S1-01.png",
+     "name": "Close on his monitor",
+     "note": "The pull back starts here. Screen blank: film goes on it later."
+    }
+   ]
+  },
+  {
+   "id": "S1-02",
+   "secs": 1.6,
+   "panels": [
+    {
+     "img": "frames/S1-02.png",
+     "name": "From behind, watching his own film",
+     "note": "Hand by the keyboard, then the space bar."
+    }
+   ]
+  },
+  {
+   "id": "S1-03",
+   "secs": 1.2,
+   "panels": [
+    {
+     "img": "frames/S1-03.png",
+     "name": "He notices us",
+     "note": "Chair turned, brows up. Arre, aap!"
+    }
+   ]
+  },
+  {
+   "id": "S1-04",
+   "secs": 4.2,
+   "panels": [
+    {
+     "img": "frames/S1-04.png",
+     "name": "Everyone asks",
+     "note": "Amused, one palm open."
+    }
+   ]
+  },
+  {
+   "id": "S1-05",
+   "secs": 5.8,
+   "panels": [
+    {
+     "img": "frames/S1-05.png",
+     "name": "He shows the website",
+     "note": "Thumb to the screen, quietly proud."
+    }
+   ]
+  },
+  {
+   "id": "S1-06",
+   "secs": 4.1,
+   "panels": [
+    {
+     "img": "frames/S1-06.png",
+     "name": "You can make it too",
+     "note": "Leans in, warm. Link bio mein."
+    }
+   ]
+  },
+  {
+   "id": "S1-07",
+   "secs": 2.8,
+   "panels": [
+    {
+     "img": "frames/S1-07.png",
+     "name": "See you, back to work",
+     "note": "Smiling, chair starting to turn back."
+    }
+   ]
+  }
+ ]
+}

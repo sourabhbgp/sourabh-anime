@@ -1,0 +1,42 @@
+{
+ "jobs": [
+  {
+   "id": "k0",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel17-website/board/work/fix2/k1-raw.png",
+    "projects/reel17-website/board/work/src/front-raw.png"
+   ],
+   "out": "projects/reel17-website/board/work/fix2/k0-raw.png",
+   "prompt": "Image 1 is a young man in his chair on flat green, reaching back with his right arm (left side of the picture) to a keyboard that is not drawn. Image 2 is the same man with that hand resting on his thigh. Edit image 1 in place and CHANGE ONLY THAT ARM: draw it exactly HALFWAY between the two poses: same shoulder, sleeve half raised with its mustard cuff, elbow a little out to the left, the forearm swung out to the left and nearly level, the relaxed hand palm down in the air at the left of the chair, between 14 and 30 percent of the picture width and between 66 and 74 percent of the height. One thumb and four fingers, natural arm length and thickness. Everything else stays exactly where and as it is, same size and place in the picture. Clean dark ink outlines, flat cel colour, same light, the green perfectly flat. No text, no motion lines."
+  },
+  {
+   "id": "k2",
+   "aspect": "1:1",
+   "refs": [
+    "projects/reel17-website/board/work/fix2/g-press2.png"
+   ],
+   "out": "projects/reel17-website/board/work/fix2/k2-raw.png",
+   "prompt": "Edit image 1 in place: a close crop of a hand, palm down, on flat green, pressing an invisible key. CHANGE ONLY THE INDEX FINGER (the front finger that points furthest to the right): it bends and presses DOWN, its fingertip clearly lower by about one finger thickness. The other fingers, thumb, back of the hand, wrist, forearm, sleeve and the green stay exactly where and as they are. Clean dark ink outlines, flat cel colour, no text, no motion lines."
+  },
+  {
+   "id": "w1",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel17-website/board/work/src/front-raw.png",
+    "projects/reel17-website/board/work/fix2/w2-raw.png"
+   ],
+   "out": "projects/reel17-website/board/work/fix2/w1-raw.png",
+   "prompt": "Images 1 and 2 are two animation drawings of the same young man in his black swivel chair on flat green; in image 2 he has shifted his weight a little and tilted his head. Draw the ONE drawing exactly HALFWAY between them: half of the head tilt, half of the lean, same head size, same line and colours. Use the friendly amused face of image 2, brows lifted, small closed smile. Hands on his thighs, chair and legs as in image 1. Eye on the left side of the picture GOLD, eye on the right side dark BROWN. Clean dark ink outlines, flat cel colour, the green perfectly flat. No text."
+  },
+  {
+   "id": "t3n",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel17-website/board/work/fix2/t3n-raw.png"
+   ],
+   "out": "projects/reel17-website/board/work/fix2/t3nb-raw.png",
+   "prompt": "Edit image 1 in place, a young man in his chair on flat green, seen from behind with his head in left profile. CHANGE ONLY THE MOUTH LINE: replace the little smile by a very short straight level line, corner NOT turned up, no cheek mark: a neutral, serious, calm mouth; and lift the eyebrow a little so he does not look stern. Everything else stays exactly where and as it is, same size and place in the picture. Clean dark ink outlines, flat cel colour, same light, the green perfectly flat. No text, no motion lines."
+  }
+ ]
+}

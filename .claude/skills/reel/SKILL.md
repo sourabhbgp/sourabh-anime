@@ -199,10 +199,10 @@ npx hyperframes render --quality high --output ../out/final.mp4
 - Safe zones: nothing that matters in y < 230, y > 1500, x > 940 between y 900 and 1500, or the
   60 px side margins, including during tilt and shake.
 
-**Watermark (Sourabh, 2026-12-22): every new video, from reel 17 on, carries "Sourabh Anime"** so re-uploads still show
-whose it is. Starting point, he has not approved a design yet: small, white, slightly see-through, inside the picture (not
-a corner that can be cropped), clear of faces and the safe zones, moving at a few cuts, off the most emotional shots.
-Check it on the final render, on both the Instagram and YouTube files.
+**Watermark (Sourabh, approved 2026-12-23): every new video, from reel 17 on, carries `brand/watermark/watermark.png`** (SA logo with
+"Sourabh Anime" under it, white, about 62 % visible). He leaves the place to us; it must never hide anything. Rules for the place:
+`brand/watermark/README.md` (empty area inside the picture, tested against every frame, off the most emotional shots). Check it on the
+final render, on both the Instagram and YouTube files.
 
 ### 10. Cover
 A designed cover, not a raw frame: the key character panel full-bleed with the room visible, a

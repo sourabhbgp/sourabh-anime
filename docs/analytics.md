@@ -242,6 +242,18 @@ account-only (see below; R4 p1 ~2.7 per 1k in Reading 5). Followers
 - Low-share types (under 6/1k): R9 short comedy, CS01 kid comedy, R10 romance, R1. Shares stay the cleanest split
   between what spreads and what does not.
 
+### Reading 10: 2026-12-23 14:44 IST (Graph API; Kitne aaye? at 29 h, provisional)
+
+| Reel | Age | Views | Reach | Skip % | Avg s | Shares/1k | Saves/1k | Likes/1k | Comments/1k |
+|---|---|---|---|---|---|---|---|---|---|
+| R16 Kitne aaye? (posted as trial) | 29 h | 40,895,198 | 27,755,041 | 23.5 | 57.9 (41 % of 141.8 s) | 10.8 | 6.7 | 97.2 | 0.5 |
+| R14 Darwaza | 14 d | 48,764,465 | 34,934,217 | 25.1 | 52.8 | 14.4 | 4.2 | 91.1 | 1.3 |
+| R13 Poora | 21 d | 4,146,077 | 2,899,120 | 30.3 | 51.1 | 12.6 | 5.2 | 118.4 | 2.0 |
+| R6 Agli Diwali | 61 d | 30,930,716 | 24,514,081 | 30.4 | 58.3 | 23.7 | 5.6 | 114.3 | 1.5 |
+
+- Kitne aaye? passed the trial bar easily (skip 23.5 % against our 27 to 35 %). On 2026-12-23 it already shows on the profile grid and reads
+  is_shared_to_feed=true: shared to everyone by him or by Instagram, not confirmed. Followers 161,142.
+
 ## What we learned so far
 
 Each item: date written. When a later reading changes one, add the new date and what changed.
@@ -358,4 +370,5 @@ Added 2026-10-01.
 | 2026-11-18 | Reel ten "Time Heals" (Thoda Waqt, 2:30.7) posted 1:28 PM IST from Edits as a normal reel (Df4BYGnpcQO, cover "TIME HEALS"). Skip 43 % (50 min) > 39 % > 47 % (1 h 20, first non-follower batch, our worst) > 45 % (1 h 40); avg watch 15.5 > 19.3 s (completion ~13 %); saves 7 to 10/1k, comments 4 to 7/1k (our best). Last read 3:08 PM: 2,190 views, 1,361 reach. Deleted by Sourabh ~3:45 PM (about 2 h 15 min). Diagnosis: far faceless wide on frames 0 to 3 s, first line mixed far and quiet, ~26 s with no line after 14 s. Re-cut "HOOK1" (opens on his plea, first 6.57 s cut) to go out as a TRIAL reel first |
 | 2026-11-18 | Reel ten TRIAL "TIME HEALS TRIAL" (2:19.9: opens on his plea, first 6.57 s cut, silent stretch -4.2 s) posted 4:21 PM IST from Edits as a TRIAL reel, manual graduation: Df4VH8itQuh. Read at 24 h |
 | 2026-12-02 | Reel 13 "Poora" (burnt tiffin, 2:09.5; copied frame by frame from an AI reference reel, made Indian) posted on the evening of 2026-12-02 as a normal reel (not a trial), cover A ("Roz tiffin jal kyun jaata hai?"), caption `projects/reel13-story-copy/CAPTION.md`, no narrator, CTA text pills only. No numbers yet: read at ~24 h with reel-analytics |
-| 2026-12-22 | Reel 16 "Kitne aaye?" (exam pressure, 2:21.8) posted ~10:10 AM IST from Edits as a TRIAL reel, cover push-A ("Jao yahan se!"), caption 1 without #AIjugaad. Not read yet: read at ~24 h |
+| 2026-12-22 | Reel 16 "Kitne aaye?" (exam pressure, 2:21.8) posted ~10:10 AM IST from Edits as a TRIAL reel, cover push-A ("Jao yahan se!"), caption 1 without #AIjugaad. Read at 29 h: Reading 10 |
+| 2026-12-23 | Reel 17 website promo (22.8 s) posted 2:50 PM IST by API as a normal reel (DhSSskuBqsj), cover "Ye videos kaise banate ho?", AI label on, same video as a Story. Judge by profile and website visits, not views. Read at 24 to 48 h |

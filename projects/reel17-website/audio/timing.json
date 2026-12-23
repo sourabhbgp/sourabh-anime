@@ -1,0 +1,156 @@
+{
+ "version": "r1",
+ "length_s": 17.7667,
+ "frames": 533,
+ "fps": 30,
+ "lufs": -14.1,
+ "true_peak_db": -1.9,
+ "film_offset_s": 0.5675,
+ "lines": [
+  {
+   "kind": "line",
+   "id": "1",
+   "text": "Arre, aap!",
+   "start": 4.713,
+   "end": 5.712,
+   "take_from": 0.0,
+   "cut_at": 4.68
+  },
+  {
+   "kind": "line",
+   "id": "2",
+   "text": "Sab poochte hain, ye videos kaise banate ho?",
+   "start": 6.195,
+   "end": 8.613,
+   "take_from": 1.4,
+   "cut_at": 6.12
+  },
+  {
+   "kind": "line",
+   "id": "3a",
+   "text": "Toh maine website bana di.",
+   "start": 8.901,
+   "end": 10.282,
+   "take_from": 4.12,
+   "cut_at": 8.76
+  },
+  {
+   "kind": "line",
+   "id": "3b",
+   "text": "Kahani, awaaz, tasveerein, sab step by step.",
+   "start": 10.652,
+   "end": 13.997,
+   "take_from": 6.02,
+   "cut_at": 10.52
+  },
+  {
+   "kind": "line",
+   "id": "4",
+   "text": "Aap bhi bana sakte ho. Link bio mein.",
+   "start": 14.407,
+   "end": 16.831,
+   "take_from": 9.9,
+   "cut_at": 14.3
+  }
+ ],
+ "sounds": [
+  {
+   "kind": "film",
+   "id": "film sound, full",
+   "start": 0,
+   "end": 1.5,
+   "film_time": [
+    0.567,
+    2.067
+   ]
+  },
+  {
+   "kind": "film",
+   "id": "the thud",
+   "start": 1.0,
+   "end": 1.45,
+   "film_time": [
+    1.567,
+    2.0
+   ]
+  },
+  {
+   "kind": "film",
+   "id": "film narrows to small desk speakers",
+   "start": 1.5,
+   "end": 2.6
+  },
+  {
+   "kind": "bed",
+   "id": "rain on the window",
+   "start": 1.5,
+   "end": 17.767
+  },
+  {
+   "kind": "bed",
+   "id": "quiet room",
+   "start": 1.5,
+   "end": 17.767
+  },
+  {
+   "kind": "film",
+   "id": "film on desk speakers",
+   "start": 2.6,
+   "end": 3.6,
+   "film_time": [
+    3.167,
+    4.167
+   ]
+  },
+  {
+   "kind": "fx",
+   "id": "space bar: film stops dead",
+   "start": 3.6,
+   "end": 3.873
+  },
+  {
+   "kind": "beat",
+   "id": "rain only",
+   "start": 3.72,
+   "end": 4.0
+  },
+  {
+   "kind": "fx",
+   "id": "chair turns to us",
+   "start": 4.0,
+   "end": 4.72
+  },
+  {
+   "kind": "music",
+   "id": "Simple Duet (Kevin MacLeod)",
+   "start": 5.9,
+   "end": 17.767,
+   "file_time": [
+    6.9,
+    18.767
+   ]
+  },
+  {
+   "kind": "fx",
+   "id": "chair turns back",
+   "start": 16.86,
+   "end": 17.41
+  },
+  {
+   "kind": "film",
+   "id": "film plays again, opens to full (loop pre-roll)",
+   "start": 17.199,
+   "end": 17.767,
+   "film_time": [
+    0,
+    0.567
+   ]
+  },
+  {
+   "kind": "fx",
+   "id": "space bar: film plays again",
+   "start": 17.2,
+   "end": 17.405
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "jobs": [
+  {
+   "id": "k3",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel17-website/board/work/fix3/g-k3box.png"
+   ],
+   "out": "projects/reel17-website/board/work/fix3/k3-raw.png",
+   "prompt": "Edit image 1 in place: a young man in his black swivel chair on flat green, his chest facing the left side of the picture, typing on a keyboard that is not drawn; the keyboard is where the MAGENTA BOX is. CHANGE ONLY his forearm and hand: raise them a little so the whole hand, fingertips and knuckles, lies INSIDE the magenta box, as when typing: palm DOWN, wrist nearly STRAIGHT in line with the forearm (not bent like a hook), four relaxed slightly curved fingers side by side pointing left, fingertips lowest, the thumb on the far side hidden behind the hand. It is his LEFT hand. The elbow stays bent below the sleeve, forearm rising to the left. Natural arm length and thickness. REMOVE the magenta box completely: flat green there. Head, hair, face, sleeve, body, legs, chair and armrest stay exactly where and as they are. Clean dark ink outlines, flat cel colour, same light, the green perfectly flat, no shadow, no text, no motion lines."
+  },
+  {
+   "id": "talk",
+   "aspect": "9:16",
+   "refs": [
+    "projects/reel17-website/board/work/mo/b05.png",
+    "projects/reel17-website/board/work/fix2/t5n-raw.png"
+   ],
+   "out": "projects/reel17-website/board/work/fix3/talk-raw.png",
+   "prompt": "Image 1: a young man facing us in his black swivel chair on flat green. Image 2: the same man with body and chair turned to the LEFT side of the picture. Draw image 1 again with his HEAD, HAIR, FACE and expression EXACTLY where and as they are in image 1 (same place, size, angle, small closed proud smile), but with the BODY, ARMS, LEGS and CHAIR turned like image 2, about 45 degrees to the left: he sits half turned to his desk and looks round to us over his shoulder. His neck joins naturally from the turned collar up to the head. His right hand (left side of the picture) rests on his right thigh near the knee, his left forearm rests on the armrest with the hand on his left thigh, both elbows bent and relaxed. Two arms, two hands with one thumb and four fingers each, two legs with a gap. Eye on the left side of the picture GOLD, eye on the right side dark BROWN. Clean dark ink outlines, flat cel colour, same light, the green perfectly flat, no shadow, no text, no motion lines."
+  }
+ ]
+}

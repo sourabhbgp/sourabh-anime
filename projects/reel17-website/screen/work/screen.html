@@ -1,0 +1,65 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:B;src:url(baloo-2-latin.woff2);font-weight:400 800}*{margin:0}body{background:#000;font-family:B}canvas{display:block;width:3840px;height:2090px}</style>
+<canvas id="c" width="3840" height="2090"></canvas><script src="data.js"></script><script>
+// Everything on his monitor. seek(f) draws reel frame f (30 fps). Units below: 1920 x 1045, drawn at double size.
+const c=document.getElementById('c').getContext('2d');c.imageSmoothingQuality='high';
+const FILM=[762,30,396,704], STOP=102, OPEN=319, HOW=372, BACK=654, TAP=675, FADE=6;
+const X0=150,PPS=(1890-X0)/6.7, tx=t=>X0+t*PPS, CUTS=[0,17/30,31/30,48/30,95/30,175/30,6.7], cache=new Map();
+// v2: nobody sees her lying there while he talks. CALM = pictures for clips 3 to 5; REST = how far the paused player is dimmed
+const CALM=['calm-walk','calm-door','calm-car'], DIM0=102, DIM=13, WAKE0=657, WAKE=11;
+const sm=u=>{u=Math.min(1,Math.max(0,u));return u*u*(3-2*u)}, rest=f=>f<BACK?sm((f-DIM0)/DIM):1-sm((f-WAKE0)/WAKE);
+const COL={bg:'#121a33',panel:'#1a2547',line:'#2b3a68',cream:'#f8ecd3',gold:'#f0b23c',dim:'#8e9bc4'};
+const img=src=>{if(!cache.has(src)){if(cache.size>60)for(const k of cache.keys()){if(!k.startsWith('film/')){cache.delete(k)}}cache.set(src,new Promise((r,j)=>{const i=new Image();i.onload=()=>i.decode().then(()=>r(i));i.onerror=()=>j(new Error('missing '+src));i.src=src}))}return cache.get(src)};
+const film=n=>img('film/'+(typeof n==='string'?n:String(n).padStart(4,'0'))+'.jpg'), page=f=>img('site/f'+String(f).padStart(4,'0')+'.jpg');
+const box=(x,y,w,h,r,fill)=>{c.beginPath();c.roundRect(x,y,w,h,r);c.fillStyle=fill;c.fill()};
+const text=(s,x,y,size,col,w=700,al='left')=>{c.font=`${w} ${size}px B`;c.fillStyle=col;c.textAlign=al;c.textBaseline='middle';c.fillText(s,x,y)};
+const cover=(i,x,y,w,h,r=0,fy=.4)=>{const k=Math.max(w/i.width,h/i.height),sw=w/k,sh=h/k;c.save();c.beginPath();c.roundRect(x,y,w,h,r);c.clip();c.drawImage(i,(i.width-sw)/2,(i.height-sh)*fy,sw,sh,x,y,w,h);c.restore()};
+async function editor(n,playing,pressed,dark=0){ // n: film frame in the player
+  const t=n/30; c.fillStyle=COL.bg;c.fillRect(0,0,1920,1045);
+  // left: the film's own shots
+  box(24,30,700,704,18,COL.panel);
+  const bin=[5,24,...CALM,195]; // calm shots instead of the three that show her fallen
+  for(let k=0;k<6;k++){const x=48+(k%3)*222,y=54+(k>2)*334,cur=t>=CUTS[k]&&t<CUTS[k+1];cover(await film(bin[k]),x,y,208,318,12);if(cur){c.strokeStyle=COL.gold;c.lineWidth=5;c.beginPath();c.roundRect(x,y,208,318,12);c.stroke()}}
+  // middle: the film, upright
+  c.fillStyle='#060a18';c.fillRect(738,30,444,704);c.drawImage(await film(n),...FILM);
+  if(dark>0){const [x,y,w,h]=FILM,X=x+w/2,Y=y+h/2;c.globalAlpha=dark;c.fillStyle='#0b1124';c.fillRect(x,y,w,h);
+    c.strokeStyle=COL.cream;c.lineWidth=11;c.beginPath();c.arc(X,Y,92,0,7);c.stroke();c.fillStyle=COL.cream;c.lineJoin='round';c.beginPath();c.moveTo(X-27,Y-46);c.lineTo(X+51,Y);c.lineTo(X-27,Y+46);c.closePath();c.fill();c.globalAlpha=1}
+  // right: name, time, play button, sound levels
+  box(1196,30,700,704,18,COL.panel);
+  text('Darwaza',1240,92,58,COL.cream,800);
+  const s=Math.floor(t),ff=n%30;text(`0:0${s}:${String(ff).padStart(2,'0')}`,1240,190,92,COL.gold,700);
+  c.fillStyle=COL.line;c.fillRect(1240,258,612,3);
+  const names=[['Awaaz','voice','#f0b23c'],['Sound','fx','#e8785a'],['Kamra','beds','#6fa8e8']];
+  names.forEach(([lab,key,col],k)=>{const y=312+k*72;text(lab,1240,y,34,COL.cream,600);const v=playing?Math.max(...WAVE[key].slice(Math.max(0,Math.round(t*100)-4),Math.round(t*100)+4)):0;
+    for(let j=0;j<20;j++)box(1392+j*23,y-16,17,32,5,j<v*20?col:COL.line)});
+  c.beginPath();c.arc(1546,618,74,0,7);c.fillStyle=pressed?COL.cream:COL.gold;c.fill();c.fillStyle=COL.bg;
+  if(playing||pressed){c.fillRect(1518,586,20,64);c.fillRect(1554,586,20,64)}else{c.beginPath();c.moveTo(1524,580);c.lineTo(1588,618);c.lineTo(1524,656);c.fill()}
+  // timeline
+  c.fillStyle='#0c1328';c.fillRect(0,752,1920,293);
+  for(let q=0;q<=6.7*5;q++){const x=tx(q/5),big=q%5===0;c.fillStyle=big?COL.dim:COL.line;c.fillRect(x-1,752,2,big?20:11);if(big)text(q/5+'s',x+8,768,19,COL.dim,600)}
+  for(let k=0;k<6;k++){const x=tx(CUTS[k])+2,w=tx(CUTS[k+1])-tx(CUTS[k])-4;box(x,784,w,112,10,'#31457f');c.save();c.beginPath();c.roundRect(x,784,w,112,10);c.clip();
+    for(let j=0;j*70<w;j++){const fr=Math.min(200,Math.round((CUTS[k]+(j*70+30)/PPS)*30));cover(await film(k>1&&k<5?CALM[k-2]:Math.min(fr,Math.round(CUTS[k+1]*30)-1)),x+j*70,784,68,112,0,.55)}c.restore();
+    c.strokeStyle=COL.gold;c.lineWidth=3;c.beginPath();c.roundRect(x,784,w,112,10);c.stroke()}
+  names.forEach(([lab,key,col],k)=>{const y=904+k*46;text(lab,24,y+21,28,COL.cream,600);box(X0,y,1890-X0,42,8,'#17213f');c.fillStyle=col;const W=WAVE[key];for(let j=0;j<670;j+=2){const v=Math.max(W[j],W[j+1]||0)*18+1;c.fillRect(tx(j/100),y+21-v,3.4,v*2)}});
+  text('Film',24,840,28,COL.cream,600);
+  const px=tx(t);c.fillStyle='#fff';c.fillRect(px-3,752,6,293);c.beginPath();c.moveTo(px-18,752);c.lineTo(px+18,752);c.lineTo(px+18,770);c.lineTo(px,790);c.lineTo(px-18,770);c.fill();
+}
+async function browser(f,a){ // a: 0 closed, 1 fully open
+  c.save();c.globalAlpha=a;c.translate(0,(1-a)*46);
+  const im=await page(f);c.fillStyle='#0a1228';c.fillRect(0,205,1920,840);c.drawImage(im,0,205,1920,im.height/2);
+  if(f>=HOW&&f<HOW+4){c.globalAlpha=a*(1-(f-HOW+1)/5);c.drawImage(await page(HOW-1),0,205,1920,im.height/2);c.globalAlpha=a}
+  c.fillStyle='#e9dfca';c.fillRect(0,0,1920,205);
+  c.strokeStyle='#5b5340';c.lineWidth=13;c.lineCap='round';c.lineJoin='round';
+  c.beginPath();c.moveTo(82,62);c.lineTo(44,102);c.lineTo(82,142);c.stroke();
+  box(136,20,1750,165,82,'#fffdf7');
+  c.strokeStyle='#2c7a4b';c.lineWidth=12;c.beginPath();c.arc(236,86,24,Math.PI,0);c.stroke();box(198,88,76,58,12,'#2c7a4b'); // the site is https
+  text('sourabhanime.com',1060,115,170,'#121a33',700,'center');
+  c.restore();
+}
+window.seek=async f=>{c.setTransform(2,0,0,2,0,0);c.globalAlpha=1;
+  const ease=u=>1-(1-Math.min(1,Math.max(0,u)))**2, a=f<OPEN?0:f<BACK?ease((f-OPEN+1)/FADE):1-ease((f-BACK+1)/FADE);
+  if(a<1){if(f<BACK)await editor(17+Math.min(f,STOP),f<STOP,f>=STOP&&f<STOP+4,rest(f));else await editor(17,false,f>=TAP,rest(f))}
+  if(a>0){const g=Math.min(f,BACK-1);await browser(g,a);}
+};
+window.ready=document.fonts.load('700 40px B').then(()=>document.fonts.load('800 40px B'));
+</script>

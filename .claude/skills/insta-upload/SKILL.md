@@ -79,7 +79,14 @@ If it does well, tap "Share to everyone" on the SAME trial (keeps its views and 
 (starts at zero, risks duplicate/unoriginal). If it does badly, leave it as a trial; never delete it (the insights
 are lost). Auto-share after 72 h is ON by default: turn it off when we want to decide from the numbers ourselves.
 
+## Stories
+
+`python3 scripts/ig_story.py VIDEO --post` (without `--post`: dry run) publishes a video of up to 60 s as a Story (worked 2026-12-23). No link
+sticker, no highlight: he adds those in the app (share the reel to the Story, link sticker, highlight).
+
 ## Not in the API
+
+Pinning a reel to the profile (also not on instagram.com, checked 2026-12-23): phone app only.
 
 Alt text for reels, auto-captions, "Link a reel", music from Instagram's library, pinning comments, and
 scheduling. Do these in the app (or Chrome) if needed.
