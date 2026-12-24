@@ -91,5 +91,6 @@ brand) is not this brand.
 | `docs/ideas.md` | Picking the next reel or campaign |
 | `docs/analytics.md` | Reel numbers and what they teach; read when picking or writing a reel, add a reading after each check |
 | `~/Desktop/sourabh-community/` | Audience work (comment/DM replies, fans, analytics dashboard): a separate project, work there |
+| `~/Desktop/sourabh-explains/` | The teaching YouTube channel (his face and voice, AI in Hindi): a separate project, plan and work there |
 | `~/Desktop/sourabh-website/` | The Sourabh Anime website (sourabhanime.com): a separate project, work there |
 | `~/Desktop/ai-filmmaker/` | Sourabh's filmmaking learning (separate project): course, his notes, references. Check it when a reel needs a craft idea (cuts, shots, holds) |

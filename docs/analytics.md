@@ -254,6 +254,19 @@ account-only (see below; R4 p1 ~2.7 per 1k in Reading 5). Followers
 - Kitne aaye? passed the trial bar easily (skip 23.5 % against our 27 to 35 %). On 2026-12-23 it already shows on the profile grid and reads
   is_shared_to_feed=true: shared to everyone by him or by Instagram, not confirmed. Followers 161,142.
 
+### Reading 11: 2026-12-24 ~11:50 IST (Graph API, provisional)
+
+| Reel | Age | Views | Reach | Skip % | Avg s | Shares/1k | Saves/1k | Likes/1k | Comments/1k |
+|---|---|---|---|---|---|---|---|---|---|
+| R17 website promo | 21 h | 198,880 | 145,027 | 36.4 | 8.8 of 22.8 | 4.4 | 8.7 | 24.3 | 0.4 |
+| R16 Kitne aaye? | 50 h | 43,401,756 | 29,596,938 | 23.8 | 57.6 | 10.8 | 6.6 | 96.8 | 0.5 |
+| R14 Darwaza | 355 h | 48,974,354 | 35,129,293 | 25.1 | 52.7 | 14.4 | 4.2 | 90.9 | 1.3 |
+
+- Followers 161,978. On 2026-12-22 the account gained 41,557 follows on 38.5M views, about 1.1 per 1,000 views.
+- R17: about 9 of 52 comments ask for the link.
+- Outside check: @kavya.ki.kahani.official (17 days old, AI family stories) has one reel at 53.3M views in about 18 h, its next best at 110K,
+  and 59,347 followers: at most about 1.1 follows per 1,000 views, the same as ours. Viewers follow the story, not yet the maker.
+
 ## What we learned so far
 
 Each item: date written. When a later reading changes one, add the new date and what changed.
