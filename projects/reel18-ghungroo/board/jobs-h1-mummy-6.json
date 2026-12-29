@@ -1,0 +1,17 @@
+{
+ "board": "projects/reel18-ghungroo/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "EH2b",
+   "refs": [
+    "projects/reel18-ghungroo/media/h1-mummy/EH3-raw.png",
+    "projects/reel18-ghungroo/media/h1-mummy/EH2-raw.png"
+   ],
+   "out": "projects/reel18-ghungroo/media/h1-mummy/EH2b-raw.png",
+   "prompt": "Images 2 and 1 are two drawings of one motion, in this order: first image 2, then image 1. Draw the in-between drawing halfway. Edit image 1 and keep framing, head, face, hair, necklace, saree, sleeves, upper arms, knees, bed, table, lamp and floor exactly as they are, line for line; change ONLY her two hands, forearms and the ghungroo. Her right hand (picture-left) has come down on the near coil from above: back of the hand toward us, fingers open and just touching the outside of the bells, not gripping. Her left hand (picture-right) has turned halfway: no longer flat under the coils, it now cups the outer side of the other coil, thumb on top, fingers beneath. Both coils are half tipped up from lying flat toward standing, side by side, still two separate coils, slightly apart. One cream cord with tassel hangs over each knee. Exactly two hands, each four fingers and a thumb, natural size, one gold bangle on each wrist."
+  }
+ ]
+}

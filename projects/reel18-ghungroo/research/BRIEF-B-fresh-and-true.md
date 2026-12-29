@@ -1,0 +1,6 @@
+Read COMMON.md in this folder first. **Your job: is it fresh, is it true, and what would make it gripping?** Write `B-fresh-and-true.md`.
+1. Films, short films, ads, reels and serials with the same plot: a mother who was a dancer; a mother selling jewellery or a loved object for a child's fee; ghungroo as the symbol. Say how close each is, what they did, how the audience reacted. Which beats are worn out? What has nobody done?
+2. Facts: price of new ghungroo (brass, and silver if real), what a used pair brings, who would really buy it (scrap dealer, jeweller, music or dance shop, another dancer), how it is weighed, customs about selling, giving away or placing them on the ground.
+3. Money: how ordinary middle-class families really pay for a course (loan, gold loan, jewellery, instalments), with a believable reason the last bit is short. Is selling ghungroo believable at all? If not, give the most painful believable alternative that keeps the locked points.
+4. Sad stories where the viewer knows and the character never finds out: why they work, and what makes viewers comment and share.
+End with: a verdict 1 to 10 on how interesting the story is today, the 3 changes that would lift it most, and the strongest argument for dropping it.

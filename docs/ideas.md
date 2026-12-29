@@ -6,6 +6,12 @@ only link here. Unresearched unless marked.
 Goal now (Sourabh, 2026-09-29): **followers first**, so funny plus a little informative. Purely
 informative series wait until the account has a real audience.
 
+## Social issue stories (2026-12-24, Sourabh's direction: sad stories on societal issues, followers and a known lead)
+
+Research, about 60 issues with sources: `docs/research/social-issues-2026-12-24/` (A home violence and rape, B caste, C what spreads, rules and law,
+D wide map of 48 issues, E people's own words). Shortlist, no pick by him yet: the bag at the door (sister sent back, "adjust kar lo"), funeral of a
+living girl, one star (Papa secretly a delivery rider), alag glass, kidney kaun dega, mithai and the signature.
+
 ## Parked (2026-11-14)
 
 - **Pahunch Gaya** (Sourabh: "the only good one", but it is really a son and mother story; parked for later).

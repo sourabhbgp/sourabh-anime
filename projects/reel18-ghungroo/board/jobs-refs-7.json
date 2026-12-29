@@ -1,0 +1,15 @@
+{
+ "board": "projects/reel18-ghungroo/board",
+ "jobs": [
+  {
+   "id": "S0-mummy-faces",
+   "aspect": "16:9",
+   "refs": [
+    "projects/reel18-ghungroo/media/refs/faces-base.png"
+   ],
+   "out": "projects/reel18-ghungroo/board/frames/S0-mummy-faces.png",
+   "note": "face 5: wet eyes, lips pressed, bindi kept",
+   "prompt": "Edit the attached expression sheet of five drawings of the same woman. Every drawing has a small round maroon bindi on the forehead and every one of the five must keep it. Keep four drawings completely unchanged: the three in the top row and the bottom left one. Keep the layout and all heads, hair, braids, clothes, sizes, outlines and colours. Change ONLY the eyes, eyebrows and mouth of the BOTTOM RIGHT drawing. She looks down in front of her, holding back tears: the eyes are a little more open than now, so most of each dark iris is visible below the lowered upper lid; the lower part of each eye is filled with the same clear pale-blue water as in the bottom left drawing, a wet band inside the eye resting on the lower eyelid line, with two crisp white glints on it that show even when the picture is small. The inner ends of her eyebrows are raised, tired. Her lips are pressed together, thin and almost level, corners slightly down, no smile. The round maroon bindi stays in the middle of her forehead. No water on the skin, no falling tear, no streaks, no pouches under the eyes. No red or pink around the eyes, no blush. Not angry. No text."
+  }
+ ]
+}

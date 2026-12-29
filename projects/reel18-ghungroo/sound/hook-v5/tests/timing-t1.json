@@ -1,0 +1,130 @@
+{
+ "file": "hook-v5-t1.wav",
+ "length": 14.0,
+ "unit": "seconds [start, end]",
+ "cuts": {
+  "A (door shut, S1-01a)": [
+   0,
+   0.8
+  ],
+  "A (door open)": [
+   0.8,
+   2.5
+  ],
+  "B1 open eyes": [
+   2.5,
+   3.35
+  ],
+  "B2 hurt": [
+   3.35,
+   4.9
+  ],
+  "C boys": [
+   4.9,
+   6.3
+  ],
+  "B2 again, slightly closer": [
+   6.3,
+   8.88
+  ],
+  "D hem and door": [
+   8.88,
+   10.7
+  ],
+  "E silent bells": [
+   10.7,
+   14.0
+  ]
+ },
+ "lines": [
+  {
+   "who": "SOURABH",
+   "text": "Mummy!",
+   "start": 2.7,
+   "end": 3.27,
+   "take": "takes/beta-2.mp3"
+  },
+  {
+   "who": "SOURABH",
+   "text": "Is umar mein dance?",
+   "start": 3.5,
+   "end": 4.67,
+   "take": "takes/beta-2.mp3"
+  },
+  {
+   "who": "SOURABH",
+   "text": "Sharam nahi aati?",
+   "start": 5.12,
+   "end": 6.01,
+   "take": "takes/beta-2.mp3"
+  },
+  {
+   "who": "SOURABH",
+   "text": "Chal yaar, game laga.",
+   "start": 9.12,
+   "end": 10.48,
+   "take": "takes/scene-3.mp3"
+  },
+  {
+   "who": "MUMMY",
+   "text": "Woh... bas aise hi, beta.",
+   "start": 6.52,
+   "end": 8.96,
+   "take": "takes/scene-1.mp3"
+  }
+ ],
+ "sounds": {
+  "bells: dance steps": [
+   0,
+   1.8
+  ],
+  "room tone: ceiling fan": [
+   0,
+   14.0
+  ],
+  "door handle and door opening": [
+   0.42,
+   1.45
+  ],
+  "friend's laugh": [
+   1.2,
+   2.55
+  ],
+  "bells: stop dead": [
+   1.77,
+   1.8
+  ],
+  "bells: one late chhan (she flinches)": [
+   3.26,
+   3.54
+  ],
+  "silence: only room tone under her line": [
+   6.1,
+   8.84
+  ],
+  "bells: muffled chhan, hem comes down": [
+   8.86,
+   9.16
+  ],
+  "door thud": [
+   10.52,
+   10.9
+  ],
+  "bells: last tick": [
+   11.55,
+   11.87
+  ],
+  "bells: silent": [
+   11.9,
+   14.0
+  ],
+  "boys laughing through the wall": [
+   11.95,
+   14.0
+  ],
+  "their game, faint, through the wall": [
+   12.3,
+   13.7
+  ]
+ }
+}

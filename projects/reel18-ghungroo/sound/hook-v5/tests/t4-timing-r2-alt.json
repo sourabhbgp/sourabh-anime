@@ -1,0 +1,145 @@
+{
+ "file": "hook-v5-r2-alt.wav",
+ "length": 14.4,
+ "unit": "seconds [start, end]",
+ "cuts": {
+  "A1 step 1": [
+   0,
+   0.6
+  ],
+  "A2 step 2": [
+   0.6,
+   1.0
+  ],
+  "A3 door, laugh": [
+   1.0,
+   1.8
+  ],
+  "A4 caught": [
+   1.8,
+   2.67
+  ],
+  "C boys": [
+   2.67,
+   3.65
+  ],
+  "B2 hurt": [
+   3.65,
+   8.25
+  ],
+  "D hem and door": [
+   8.25,
+   11.1
+  ],
+  "E silent bells": [
+   11.1,
+   14.4
+  ]
+ },
+ "lines": [
+  {
+   "who": "SOURABH",
+   "text": "Mummy!",
+   "start": 1.95,
+   "end": 2.47,
+   "take": "takes/n-hiss-1.mp3"
+  },
+  {
+   "who": "SOURABH",
+   "text": "Yeh kya kar rahi ho?",
+   "start": 2.52,
+   "end": 3.48,
+   "take": "takes/n-hiss-1.mp3"
+  },
+  {
+   "who": "SOURABH",
+   "text": "Is umar mein?",
+   "start": 3.53,
+   "end": 4.37,
+   "take": "takes/n-hiss-1.mp3"
+  },
+  {
+   "who": "SOURABH",
+   "text": "Sharam nahi aati?",
+   "start": 4.42,
+   "end": 5.2,
+   "take": "takes/n-hiss-1.mp3"
+  },
+  {
+   "who": "SOURABH",
+   "text": "[chuckle] Chal yaar, game laga.",
+   "start": 8.46,
+   "end": 10.48,
+   "take": "takes/n-chal-1.mp3"
+  },
+  {
+   "who": "MUMMY",
+   "text": "Woh... bas aise hi, beta.",
+   "start": 5.8,
+   "end": 8.2,
+   "take": "takes/scene-1.mp3"
+  }
+ ],
+ "sounds": {
+  "room tone: ceiling fan": [
+   0,
+   14.4
+  ],
+  "foot strike 1, bells": [
+   0.1,
+   0.64
+  ],
+  "bells: soft sway between steps": [
+   0.38,
+   1.55
+  ],
+  "door handle and door opening": [
+   0.64,
+   1.67
+  ],
+  "foot strike 2, bells": [
+   0.65,
+   1.34
+  ],
+  "friend's laugh": [
+   1.1,
+   2.45
+  ],
+  "foot strike 3 begins": [
+   1.58,
+   1.88
+  ],
+  "bells: choked dead, caught": [
+   1.77,
+   1.8
+  ],
+  "silence: only room tone under her line": [
+   5.3,
+   8.25
+  ],
+  "bells: muffled chhan, hem comes down": [
+   8.25,
+   8.43
+  ],
+  "both boys laugh, walking off": [
+   10.44,
+   10.95
+  ],
+  "door thud": [
+   10.95,
+   11.3
+  ],
+  "laughing down the corridor, fading": [
+   10.95,
+   13.4
+  ],
+  "bells: last tick": [
+   11.95,
+   12.27
+  ],
+  "bells: silent": [
+   12.3,
+   14.4
+  ]
+ }
+}

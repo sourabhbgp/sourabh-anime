@@ -1,0 +1,39 @@
+{
+ "board": "projects/reel18-ghungroo/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "B-door",
+   "refs": [
+    "projects/reel18-ghungroo/board/frames/S1-03b.png",
+    "projects/reel18-ghungroo/board/frames/S0-room-door-open.png"
+   ],
+   "out": "projects/reel18-ghungroo/media/h1-mummy/B-door.png",
+   "prompt": "Edit image 1. Keep the woman exactly as she is, line for line: same framing, head, every hair strand, face, eyes, mouth, braid, jewellery, clothes, and the same lamp, bed and wall on the left. Change ONLY the out-of-focus background at the right edge, where a closed brown door is now: that doorway is now OPEN, as in image 2. Same brown wooden door frame, its left upright at the same place as now (about 83 to 88 percent of the width) and its top at the same height; inside the frame, instead of the door panel, a warm bright lit corridor wall, soft cream-yellow. The door leaf has swung into the room to the right, outside the picture, so no door panel and no handle are seen. Low in the lit opening, partly cut by the right edge of the picture and behind her hair and shoulder, only a hint of a person standing there: a very blurred plain dark navy T-shirt shape, no face, no head detail, no hands. All of this background is softly out of focus like the lamp. The loose hair strands over it stay sharp and unchanged."
+  },
+  {
+   "id": "D1-raw",
+   "refs": [
+    "projects/reel18-ghungroo/board/frames/S0-room-floor.png",
+    "projects/reel18-ghungroo/board/frames/S0-mummy-dance-b.png",
+    "projects/reel18-ghungroo/board/frames/S0-sourabh-controller.png",
+    "projects/reel18-ghungroo/board/frames/S0-friend.png"
+   ],
+   "out": "projects/reel18-ghungroo/media/h1-mummy/D1-raw.png",
+   "prompt": "Final colour frame of a flat clean TV-anime film, portrait 9:16: clean thin dark outlines, flat cel colour with one or two shade tones, simplified background, never painterly or photo-real. No text, no logos, no borders. Image 1 is the approved empty room from floor height: keep this exact picture, same camera, same room, bed, towel, slippers, bedside table, lamp, glass, wall, tiles, and the same open doorway and open door leaf at the right, every line in the same place. Add people into it. Image 2 shows Mummy's clothes, her bare feet, her ghungroo and bangles (use the figure's drawing style). Image 3 is Sourabh, image 4 is his friend. NEAR, big, in the LEFT part of the picture only, between 6 and 60 percent of the width, never in front of the doorway: Mummy stands bending down, very close to the camera; we see only her lower legs, feet, saree and arms, her body above is cut off by the top of the picture. Her two bare feet stand flat on the tiles near the bottom, soles down at about 88 percent of the height, toes toward us, five toes each, each foot about 20 percent of the picture width, a small gap between them. Round each ankle a ghungroo of five close rows of small brass bells on cream cord, completely visible from top row to bottom row. The sage green saree hangs in folds from the top of the picture down to just ABOVE the bells, its lower edge a broad yellow border that runs across both shins at about 60 percent of the height; a hand's breadth of bare shin may show under it. Both her arms come down from the top of the picture, one on each outer side of the saree: natural length, soft elbows bent just inside the top part of the picture, a forearm only about two and a half times as long as her hand, never stretched. Each hand holds the YELLOW HEM ITSELF at its lowest edge: the yellow border cloth is pinched between thumb in front and four curled fingers behind it, one hand at the left end, one hand at the right end, fingertips right at the edge of the cloth. She is just about to pull it down. One thin gold bangle on each wrist. Exactly two hands, two feet. FAR, small, inside the lit doorway at the right: the two young men are OUTSIDE the room in the corridor, a step behind the door frame, walking away to picture-left along the corridor, seen from behind in three-quarter back view, whole figures head to feet, their feet on the corridor floor just beyond the threshold. Their complete bodies fit inside the lit opening: the left door upright, and the door leaf, are in front of them and NOTHING of them, no leg, foot, arm or shoulder, crosses or overlaps the wooden frame, the door leaf or its edge. Both are true adult height, heads at about 70 percent of the height of the doorway. SOURABH on the right: spiky black hair, navy T-shirt with yellow collar and sleeve edges, black shorts, bare calves, white flip-flops; his right arm stretches back toward the door as if to pull it, the hand still inside the lit opening, a small lit gap between the hand and the door leaf. THE FRIEND on the left, a step ahead: short brown-black side-combed hair, plain grey T-shirt, blue jeans, white flip-flops. No faces seen. Exactly two young men, each with two legs."
+  },
+  {
+   "id": "E1-raw",
+   "refs": [
+    "projects/reel18-ghungroo/board/frames/S1-05b.png",
+    "projects/reel18-ghungroo/board/frames/S0-ghungroo.png",
+    "projects/reel18-ghungroo/rough/r1/E-silent.png",
+    "projects/reel18-ghungroo/board/frames/S0-mummy-dance-b.png"
+   ],
+   "out": "projects/reel18-ghungroo/media/h1-mummy/E1-raw.png",
+   "prompt": "Final colour frame of a flat clean TV-anime film, portrait 9:16: clean thin dark outlines, flat cel colour with one or two shade tones, simplified background, never painterly or photo-real. No text, no logos, no borders. Image 1 is the approved shot: copy the SAME woman, face, hair, clothes, bed, folded lavender blanket, towel, bedside table, lamp, night light and style. Image 2 is her pair of ghungroo: brass bells on cream cotton cord, each with a long loose cord ending in a knot and a small tassel. Image 3 is only a guide for framing and sitting pose, NOT for the hands. Image 4 shows her body and bangles. Mummy is a clear adult of about 42 to 45, average mother's build, black wavy hair with grey temples, one long braid in front of her right shoulder (picture-left), maroon bindi, red sindoor, small gold ear stud, black bead necklace with three gold beads, yellow short-sleeved blouse, sage green cotton saree with yellow border, one thin gold bangle on each wrist. She sits on the floor in front of the bed, knees drawn up, seen from the front, camera a little further back than image 1 as in image 3: her face about 36 percent of the picture width, top of her head about 12 percent from the top, both arms, both hands and her knees in frame. Alone, just after being shamed. Head bowed a little. HANDS, large and clear in the centre of the picture between 54 and 78 percent of the height, in front of her chest and just above her knees: she has just untied both ghungroo. Her LEFT hand (picture-right), palm up, holds BOTH ghungroo from below: two separate coils of brass bells lying side by side, clearly TWO, each coil three rows of bells on cream cord like image 2, supported by the open palm and on her knees. Her RIGHT hand (picture-left) is held slightly higher with the palm toward herself, fingers loose and softly curved, and one long cream cord is slipping out between her thumb and first two fingers: the cord runs from the nearer coil up over the fingers and hangs down with its knotted tassel end about to slide free. Each hand has exactly four fingers and a thumb, natural size (a hand is about as long as her face from chin to brow), joined to a natural wrist and forearm, elbows at her sides. One thin gold bangle on each wrist. FACE: looking down at the bells, dark irises still clearly visible under lowered lids; eyes wet, a thin bright line of water on the lower lids, no tear fallen; inner eyebrows up and together; lips pressed closed, corners down. Quiet and still. No red rims, no red under the eyes, no blush. The bells are not on her ankles any more. Exactly two hands, one person."
+  }
+ ]
+}

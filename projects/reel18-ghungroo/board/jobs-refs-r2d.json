@@ -1,0 +1,23 @@
+{
+ "defaults": {
+  "aspect": "16:9"
+ },
+ "jobs": [
+  {
+   "id": "eyes4",
+   "prompt": "Edit this close view of a cartoon woman's eyes. Keep the framing, face, brows, creases, hair, nose, bindi, skin colour, outlines, upper lids, lashes and the size and gaze of both eyes exactly where they are. Change ONLY this: her eyes are filled with tears that have not fallen, drawn in clean flat TV-anime style. In each eye a THIN smooth curved line of clear water rests along the inside of the lower lid, following its curve, bright white with a very faint cool edge, about one tenth of the eye's height, slightly thicker at the outer corner; it stays inside the eye, above the lower lid line. A soft lighter reflection of the water shows in the bottom of each dark brown iris. Each iris gets one large round white highlight at its upper side and two small round ones near the bottom. The line under each eye becomes shorter and fainter. The skin below the lower lid is plain skin colour: no band, no patch, no pouch, no drop, no streak, no blue, no grey, no red. No text.",
+   "refs": [
+    "/private/tmp/claude-501/s/842266808976/scratchpad/r2/e4.png"
+   ],
+   "out": "/private/tmp/claude-501/s/842266808976/scratchpad/r2/eyes4.png"
+  },
+  {
+   "id": "eyes5",
+   "prompt": "Edit this close view of a cartoon woman's eyes. Keep the framing, face, brows, creases, hair, nose, bindi, skin colour, outlines, upper lids, lashes and the size and gaze of both eyes exactly where they are. Change ONLY this: her eyes are filled with tears that have not fallen, drawn in clean flat TV-anime style. In each eye a THIN smooth curved line of clear water rests along the inside of the lower lid, following its curve, bright white with a very faint cool edge, about one tenth of the eye's height, slightly thicker at the outer corner; it stays inside the eye, above the lower lid line. A soft lighter reflection of the water shows in the bottom of each dark brown iris. Each iris gets one large round white highlight at its upper side and two small round ones near the bottom. The line under each eye becomes shorter and fainter. The skin below the lower lid is plain skin colour: no band, no patch, no pouch, no drop, no streak, no blue, no grey, no red. No text.",
+   "refs": [
+    "/private/tmp/claude-501/s/842266808976/scratchpad/r2/e5.png"
+   ],
+   "out": "/private/tmp/claude-501/s/842266808976/scratchpad/r2/eyes5.png"
+  }
+ ]
+}

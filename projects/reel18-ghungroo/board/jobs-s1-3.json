@@ -1,0 +1,34 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "03a-4",
+   "refs": [
+    "/private/tmp/claude-501/s/842266808976/scratchpad/s1/03a-1.png"
+   ],
+   "out": "/private/tmp/claude-501/s/842266808976/scratchpad/s1/03a-4.png",
+   "prompt": "Edit image 1. Keep everything exactly as it is, line for line: framing, head shape and angle, hair, braid, bindi, nose, ear, jewellery, neck, clothes, background, light, outlines, colours, and her age of about 42 (the two soft lines at the outer eye corner stay). Change ONLY the eyes, eyebrows and mouth. She was dancing with closed eyes, smiling to herself, and has just heard that somebody is listening: she has frozen in that instant. EYES: open and alert, a normal adult size but clearly more open than now, upper lids just touching the top of the irises, the whole dark iris nearly visible; both irises sit only slightly to the picture-left of the middle of each eye, fixed on one point just beside the camera. EYEBROWS: almost level, lifted a very little at the inner ends, held still. MOUTH: the smile is still half there and has stopped: both mouth corners still slightly turned up from the smile, lips just parted by a small thin dark gap, no teeth, as if the breath stopped. Not sad, not pleading, not surprised, not a sly smirk. Eyes dry, no tears, no blush, no text."
+  },
+  {
+   "id": "03b-1",
+   "refs": [
+    "/private/tmp/claude-501/s/842266808976/scratchpad/s1/03a-1.png",
+    "/private/tmp/claude-501/s/842266808976/scratchpad/s1/e-shame.png"
+   ],
+   "out": "/private/tmp/claude-501/s/842266808976/scratchpad/s1/03b-1.png",
+   "prompt": "Edit image 1. Keep everything exactly as it is, line for line: framing, head shape and angle, hair, braid, bindi, nose, ear, jewellery, neck, clothes, background, light, outlines, colours, and her age of about 42 (the two soft lines at the outer eye corner stay). Change ONLY the eyes, eyebrows and mouth. Image 2 shows the expression only; do not copy its older face. EYES: turned down and away to the lower picture-left, upper lids heavy and lowered over them, but a clear part of each dark iris still visible. EYEBROWS: inner ends pulled up and a little together, outer ends lower. MOUTH: shut, lips pulled in and pressed so they look thin, both corners down. She is ashamed and has made herself small. Not angry, brows never pushed down. Eyes dry, no tears, no blush, no text."
+  },
+  {
+   "id": "01b-2",
+   "prompt": "Final colour frame of a flat clean TV-anime film, portrait 9:16: clean dark outlines, flat cel colour with one or two shade tones, simplified background, never painterly or photo-real. No text. Image 1 is the approved close shot of this film: copy the SAME woman (about 42), her face, hair, braid, grey temples, jewellery, clothes, colours, night light and drawing style. Image 2 shows her full body, saree tucked at the waist and build. Image 3 is her bedroom at night: use it as the background exactly, same wall, lit lamp on the bedside table at the left with the end of the wooden bed, brown four-panel door at the right, slightly soft. Draw her from the top of the head down to the upper thighs, standing in the middle of the room, camera at her eye level, facing us with her body turned very slightly to picture-left. Head top about 17 percent from the top edge, eyes about 28 percent, waist about 66 percent. She stands just right of the centre, drawn a little smaller, so that BOTH arms fit completely inside the picture: every fingertip of the open arm at the left AND the whole bent left elbow at the right, each with a clear margin of wall between it and the edge. DANCE POSE, quiet and private, with the ease of a woman trained in Kathak long ago: shoulders low and level, long neck. Her RIGHT arm (picture-left) has opened outward from the chest: soft bent elbow, forearm rising outward, wrist at shoulder height, palm turned out towards us, thumb and four long relaxed fingers gently fanned. Her LEFT hand (picture-right) stays in front of the middle of her chest, elbow lifted out to the side, palm facing in to her body, thumb and four fingers visible. One thin gold bangle on each wrist. Face: both eyes softly closed in smooth downward curves, brows relaxed, a small private closed-mouth smile, both corners up, her head is turned gently three-quarters to PICTURE-LEFT, towards her open hand, the same head angle as image 1. Eyes dry, no blush. Braid in front of her right shoulder (picture-left). Saree end tucked at the waist. No ankle bells in frame, no keys, no other person.",
+   "refs": [
+    "/private/tmp/claude-501/s/842266808976/scratchpad/s1/03a-1.png",
+    "/private/tmp/claude-501/s/842266808976/scratchpad/s1/m-stand.png",
+    "projects/reel18-ghungroo/board/frames/S0-mummy-room.png"
+   ],
+   "out": "/private/tmp/claude-501/s/842266808976/scratchpad/s1/01b-2.png"
+  }
+ ]
+}

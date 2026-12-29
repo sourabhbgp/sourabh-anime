@@ -1,0 +1,6 @@
+# Rough video of the hook without voices (2026-12-29)
+Same agent and rules as before. ElevenLabs stays empty for now, so the lines appear as big readable subtitles (Latin letters, lower third, only in this rough), held as long as the line would take to say. No robot voice.
+Pictures: `rough/r1/`. Order and time: A 0-2.2 | B1 2.2-3.0 | B2 3.0-3.8 (on "Mummy!") | C 3.8-5.8 ("Is umar mein dance?") | B2 5.8-8.4 ("Sharam nahi aati?" then "Woh... bas aise hi, beta.") | D 8.4-10 ("Chal yaar, game laga.") | E 10-13.
+A opens on `board/frames/S1-01a.png` for the first second, then soft change to A-door as the handle clicks. Very slow push on each shot (at most 1.06), 6-frame soft joins, B2 to C hard. Name the speaker in each subtitle (SOURABH / MUMMY).
+Sound: full free sound track as in ROUGH-AUDIO-BRIEF.md minus voices: bells, handle, friend's giggle, bells stopping dead, one late chhan, real silence, muffled chhan, door thud, far laughing through the wall. Credits file. No music.
+Out: `rough/Hook rough 1.mp4` (1080x1920, 30 fps, -16 LUFS or quieter if mostly silence, true peak at most -1). Check frames at each cut and that audio and video lengths match. Time box 25 minutes. Reply only: done, or what failed.

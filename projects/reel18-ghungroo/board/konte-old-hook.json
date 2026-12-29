@@ -1,0 +1,120 @@
+{
+ "note": "NOT IN USE since 2026-12-29: cuts of the old gaming-noise hook, taken out of konte.json. Pictures stay in frames/ (Studio shows them as Unplaced). HOOK-V4 reuses S1-01a, S1-01b, S1-03a, S1-03b as bases.",
+ "cuts": [
+  {
+   "id": "S1-01",
+   "scene": "Scene 1",
+   "secs": 1.4,
+   "panels": [
+    {
+     "img": "frames/S1-01a.png",
+     "note": "Eyes closed, private smile, both hands at her chest."
+    },
+    {
+     "img": "frames/S1-01b.png",
+     "note": "Only the right arm changes: opened at shoulder height, palm out."
+    }
+   ],
+   "action": "She dances for herself. Two soft rings.",
+   "camera": "Waist up, eye level.",
+   "dialogue": [
+    "SOURABH (through the wall, thrilled): Bhai, revive de!"
+   ],
+   "sound": "Mouse clicks and game sounds through the wall; her bells close and soft."
+  },
+  {
+   "id": "S1-02",
+   "scene": "Scene 1",
+   "secs": 0.7,
+   "panels": [
+    {
+     "img": "frames/S1-02.png",
+     "note": "Foot frame, standing: right sole strikes flat, bells swing, left foot planted."
+    }
+   ],
+   "action": "Her foot strikes. This one gets away.",
+   "camera": "Foot frame, camera 20 cm up, still.",
+   "dialogue": [],
+   "sound": "CHHAN at 1.4."
+  },
+  {
+   "id": "S1-02S",
+   "scene": "Scene 1",
+   "secs": 2.0,
+   "panels": [
+    {
+     "img": "frames/S1-02Sa.png",
+     "note": "The friend laughs: eyes on the phone, his grin goes stiff."
+    },
+    {
+     "img": "frames/S1-02Sb.png",
+     "note": "Same body. Head to picture-left, shouting at the wall; thumbs stay on the phone."
+    }
+   ],
+   "action": "Sourabh, gaming in his room, is embarrassed and shouts at Mummy without getting up.",
+   "camera": "Medium from the foot of his bed, cool blue night, slow push.",
+   "dialogue": [
+    "FRIEND (laughing): Chhan chhan! Kaun hai?",
+    "SOURABH (embarrassed): Mummy! Band karo na!"
+   ],
+   "sound": "Friend on the phone speaker; game sounds."
+  },
+  {
+   "id": "S1-03",
+   "scene": "Scene 1",
+   "secs": 1.8,
+   "panels": [
+    {
+     "img": "frames/S1-03a.png",
+     "note": "Caught: the smile stopping."
+    },
+    {
+     "img": "frames/S1-03b.png",
+     "note": "Same head. Shame: eyes down."
+    }
+   ],
+   "action": "Her eyes open; the smile goes; her eyes drop.",
+   "camera": "Face 50% of width, eye level, slow push.",
+   "dialogue": [
+    "SOURABH: Sab hans rahe hain!"
+   ],
+   "sound": "Her side goes quiet."
+  },
+  {
+   "id": "S1-04",
+   "scene": "Scene 1",
+   "secs": 1.0,
+   "panels": [
+    {
+     "img": "frames/S1-04.png",
+     "note": "Same foot frame: both hands closed tight round the bells."
+    }
+   ],
+   "action": "Her hands clamp the bells. Hold.",
+   "camera": "Foot frame, same camera.",
+   "dialogue": [],
+   "sound": "Bells die at once. Silence on her side."
+  },
+  {
+   "id": "S1-05",
+   "scene": "Scene 1",
+   "secs": 3.3,
+   "panels": [
+    {
+     "img": "frames/S1-05a.png",
+     "note": "Crouched. Laughing along: the false smile."
+    },
+    {
+     "img": "frames/S1-05b.png",
+     "note": "Same head. Alone: the smile just gone, wet eyes down to the bells."
+    }
+   ],
+   "action": "She tries to smile along. It falls.",
+   "camera": "Face 50% of width, slightly high, bed soft behind.",
+   "dialogue": [
+    "SOURABH (to friends, careless): Koi nahi yaar, Mummy hai."
+   ],
+   "sound": "They laugh, the game roars."
+  }
+ ]
+}

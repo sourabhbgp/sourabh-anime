@@ -1,0 +1,11 @@
+# Hook, finished picture (2026-12-29)
+- **Final file:** `video/Ghungroo hook v2.mp4`, 1080x1920, 30 fps, 570 frames, picture and sound both 19.000 s. v1 is the same with a faster pull-back in E. No fresh checker and no ear has judged it.
+- **Rebuild:** `video/render_hook.py <new version>` and `video/parts.py` (run with `.venv-parler/bin/python`).
+- **Checked:** strips at 10 fps or closer round every cut, both mouths against the voice level frame by frame, no black, frozen or flashing frames, -14.1 LUFS, peak -1.5 dB in the MP4. The sound is the r3 wav, only encoded to AAC.
+- **Changed, A:** on "Mummy!" Sourabh now opens his mouth and looks at her (shot C's mouths, made smaller); his glance at the friend comes just before it. Step 3 waits for its bell at 1.58.
+- **Changed, D:** her arms were too long in the last hem state, so her hands stop halfway and the cloth falls over the bells (made in code). The boys walk out inside the doorway, are gone by 12.1 s, and only then the door closes. Nothing crosses the leaf.
+- **Changed, C:** his line starts on the cut, so there is no silent glance first.
+- **B2 to D** goes through 12 frames of the dark wall colour, over the asked 10, because a dissolve would show two of her faces. D to E is a 9 frame dissolve.
+- **Watermark:** on the empty wall in A and D only; none on C, B or E (pale wall, faces, moving camera). No slippers by the bed in A, D or E.
+- **Weak:** the hem drops in three drawings and starts about 0.2 s after its bell sound; the boys' walk has only two leg drawings, so their feet slide a little.
+- **Weak:** E starts at about twice the drawing's size, so its lines are a bit soft; the pull-back takes about 4 s and the tear is small on a phone.

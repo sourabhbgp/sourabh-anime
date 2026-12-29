@@ -1,0 +1,149 @@
+{
+ "file": "hook-v5-r2t1.wav",
+ "length": 16.4,
+ "unit": "seconds [start, end]",
+ "cuts": {
+  "A1 foot lifted": [
+   0,
+   0.2
+  ],
+  "A2 step 1 lands": [
+   0.2,
+   0.9
+  ],
+  "A1 step 2 lands": [
+   0.9,
+   1.4
+  ],
+  "A3 door, laugh": [
+   1.4,
+   2.6
+  ],
+  "A4 caught": [
+   2.6,
+   3.78
+  ],
+  "C boys": [
+   3.78,
+   4.87
+  ],
+  "B2 hurt": [
+   4.87,
+   9.74
+  ],
+  "D hem and door": [
+   9.74,
+   12.95
+  ],
+  "E silent bells": [
+   12.95,
+   16.4
+  ]
+ },
+ "lines": [
+  {
+   "who": "SOURABH",
+   "text": "Mummy!",
+   "start": 3.2,
+   "end": 3.74,
+   "take": "takes/n-hiss-1.mp3"
+  },
+  {
+   "who": "SOURABH",
+   "text": "Yeh kya kar rahi ho?",
+   "start": 3.83,
+   "end": 4.83,
+   "take": "takes/n-hiss-1.mp3"
+  },
+  {
+   "who": "SOURABH",
+   "text": "Is umar mein?",
+   "start": 4.95,
+   "end": 5.82,
+   "take": "takes/n-hiss-1.mp3"
+  },
+  {
+   "who": "SOURABH",
+   "text": "Sharam nahi aati?",
+   "start": 5.91,
+   "end": 6.72,
+   "take": "takes/n-hiss-1.mp3"
+  },
+  {
+   "who": "SOURABH",
+   "text": "[chuckle] Chal yaar, game laga.",
+   "start": 9.96,
+   "end": 11.98,
+   "take": "takes/n-chal-1.mp3"
+  },
+  {
+   "who": "MUMMY",
+   "text": "Woh... bas aise hi, beta.",
+   "start": 7.28,
+   "end": 9.68,
+   "take": "takes/scene-1.mp3"
+  }
+ ],
+ "sounds": {
+  "room tone: ceiling fan": [
+   0,
+   16.4
+  ],
+  "foot strike 1, bells": [
+   0.2,
+   0.74
+  ],
+  "bells: soft sway between steps": [
+   0.55,
+   2.2
+  ],
+  "foot strike 2, bells": [
+   0.9,
+   1.59
+  ],
+  "door handle and door opening": [
+   1.12,
+   2.15
+  ],
+  "friend's laugh": [
+   1.8,
+   3.15
+  ],
+  "foot strike 3 begins": [
+   2.36,
+   2.66
+  ],
+  "bells: choked dead, caught": [
+   2.57,
+   2.6
+  ],
+  "silence: only room tone under her line": [
+   6.75,
+   9.74
+  ],
+  "bells: muffled chhan, hem comes down": [
+   9.74,
+   9.92
+  ],
+  "both boys laugh, walking off": [
+   11.8,
+   12.75
+  ],
+  "door thud": [
+   12.75,
+   13.1
+  ],
+  "laughing down the corridor, fading": [
+   12.75,
+   15.6
+  ],
+  "bells: last tick": [
+   13.85,
+   14.17
+  ],
+  "bells: silent": [
+   14.2,
+   16.4
+  ]
+ }
+}

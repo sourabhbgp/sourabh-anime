@@ -1,0 +1,35 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "01a-1",
+   "refs": [
+    "/private/tmp/claude-501/s/842266808976/scratchpad/s1/01b-2.png"
+   ],
+   "out": "/private/tmp/claude-501/s/842266808976/scratchpad/s1/01a-1.png",
+   "prompt": "Edit image 1. Keep EVERYTHING exactly as it is: framing, head, face, closed eyes, smile, hair, braid, clothes, her left arm and left hand (picture-right) in front of her chest, waist, saree, room, lamp, bed, door, floor, light, outlines and colours. Change ONLY her RIGHT arm (the one that is open at picture-left): it is now folded in, before the opening. Upper arm goes from the same right shoulder and yellow sleeve down and out to the side, soft bent elbow at chest height to picture-left, forearm comes back horizontally to the middle of her chest, the hand held in front of the chest facing the other hand, palm in towards her body, thumb and four relaxed fingers visible, fingertips almost meeting the fingertips of her left hand but not touching, both hands at the same height. The thin gold bangle stays on that wrist. The braid hangs behind the forearm. Where the open arm was, the plain wall, lamp and bed of the room continue. Two arms and two hands in total. No text."
+  },
+  {
+   "id": "04-1",
+   "refs": [
+    "/private/tmp/claude-501/s/842266808976/scratchpad/s1/02-1.png",
+    "/private/tmp/claude-501/s/842266808976/scratchpad/s1/m-hands.png"
+   ],
+   "out": "/private/tmp/claude-501/s/842266808976/scratchpad/s1/04-1.png",
+   "prompt": "Edit image 1, a low close shot of a woman's feet with ankle bells. Keep EXACTLY as they are: camera, framing, both feet and toes, saree pleats and hem, floor tiles, joints, chipped corner, skirting, wall, bed, light, outlines and colours, and five rows of bells on each leg. TWO CHANGES. 1) The bells hang still and close to the legs, none flying out. 2) She has bent down and grabbed the bells to silence them: both her bare arms come down into the picture from the top edge at the upper right, in front of the saree. Her RIGHT hand, nearest to us, is closed tight round the bells of the near leg: it comes from the picture-right side, thumb across the front of the bells towards us, four fingers wrapped round the back of the leg with the fingertips just showing at the picture-left side, knuckles tense, bells visible above and below the hand and between the fingers. Her LEFT hand, further back and slightly softer, is closed the same way round the bells of the far leg, its arm passing behind the right arm. One thin gold bangle on each wrist. Adult hands of a 42 year old woman, natural size (a hand is a little shorter than her foot), each with one thumb and four fingers. Image 2 shows how her hands hold the bells; it is another camera angle, take only the hands and skin from it. No face, no text."
+  },
+  {
+   "id": "05a-1",
+   "refs": [
+    "/private/tmp/claude-501/s/842266808976/scratchpad/s1/03a-4.png",
+    "/private/tmp/claude-501/s/842266808976/scratchpad/s1/e-laugh.png",
+    "projects/reel18-ghungroo/board/frames/S0-mummy-room.png",
+    "/private/tmp/claude-501/s/842266808976/scratchpad/s1/m-crouch.png"
+   ],
+   "out": "/private/tmp/claude-501/s/842266808976/scratchpad/s1/05a-1.png",
+   "prompt": "Final colour frame of a flat clean TV-anime film, portrait 9:16: clean dark outlines, flat cel colour with one or two shade tones, simplified background, never painterly or photo-real. No text. Image 1 is the approved close shot from the SAME scene: copy this woman exactly, same head, same three-quarter head angle to picture-left, same face about 42 years old, hair, braid over her right shoulder (picture-left), grey temples, bindi, jewellery, clothes, colours and night light. Image 2 is for the EXPRESSION only (do not copy its older skin). Image 3 is her bedroom. Image 4 shows how she crouches. NEW SHOT: she has dropped into a low crouch on the floor and holds her ankle bells below the picture. Camera close, slightly ABOVE her eye level, looking a little down at her. Her face from cheek to cheek is about HALF the frame width; top of the hair about 15 percent from the top edge, eyes about 37 percent, chin about 55 percent. Her shoulders are rounded forward and low, closer to the chin than when standing; both upper arms go straight down out of the picture; her two knees under the green saree rise into the bottom of the frame in front of her chest. No hands in the picture. BEHIND HER, soft and out of focus, seen from slightly high: the side of the wooden bed with its pale sheet and lilac folded blanket behind her head at picture-left and centre, pinkish-beige floor tiles lower down, the lower part of the bedside table and warm lamp glow at picture-right of the bed, dim warm-brown night. No door, no ceiling. EXPRESSION, the most important picture of the film: people are laughing at her and she pretends to laugh along. The mouth and the eyes disagree. MOUTH: a closed-lip smile a little too wide and stiff, stretched sideways, small tight creases at both corners. EYES: open, looking just past the camera at picture-left, not into the lens, full of tears that do not fall: one thin clean bright white line of water along the inside of each lower lid, one large white highlight and two small ones in each dark iris; upper lids sag at the outer ends; no happy squint, cheeks not lifted. EYEBROWS: inner ends pulled very high and pinched together, two small creases between them. Anyone must see at once that the smile is false and she is hurt. No tear on the cheek, no blue or grey patch under the eyes, no red, no blush, not angry."
+  }
+ ]
+}

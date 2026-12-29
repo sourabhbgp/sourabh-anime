@@ -1,0 +1,35 @@
+{
+ "board": "projects/reel18-ghungroo/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "S0-friend",
+   "refs": [
+    "/private/tmp/claude-501/s/131309129070/scratchpad/friend-crop.png"
+   ],
+   "prompt": "Vertical 9:16 character sheet for a flat clean TV-anime film, plain light warm-grey background. The attached picture is a rough drawing of this young man's head: keep his look (long oval face, short wavy dark-brown hair swept to the side with a parting, thick soft brows, two ordinary brown eyes, slim neck, ordinary light-brown Indian skin) and its drawing style. Flat clean TV-anime style: clean thin dark outlines, flat cel colour, one or two shade tones, never painterly or photo-real. He is an ordinary Indian college friend, clearly an adult of about 20, friendly and harmless, not cool, not a bully, not a hero. Slim, a little lanky, natural slightly rounded shoulders. Clean-shaven. LAYOUT: LEFT HALF of the sheet: one full-body front view, complete from hair to toes with a small margin above and below, standing relaxed, weight on both feet, arms hanging loose at his sides, hands empty, five fingers on each hand, thumbs toward the front of the thighs, a mild ordinary closed-mouth expression. Head about one seventh of his standing height and narrower than his shoulders. Clothes: plain mid-grey round-neck short-sleeve T-shirt with no print, plain medium-blue straight jeans full length to the ankle, simple white rubber flip-flops with bare toes, five toes on each foot. RIGHT HALF: two head-and-shoulders drawings of the same man one above the other, both the same size, clear space between them. TOP RIGHT, surprised laugh: both eyebrows lifted, eyes OPEN and bright with the brown irises fully visible, looking toward picture-left at something that surprised him, cheeks raised, mouth open in a sudden short laugh showing the upper teeth; amused by surprise, not mocking, not evil. BOTTOM RIGHT, sheepish smile: head tilted slightly down, eyes looking down at the floor, lids lowered but a line of brown iris still visible, inner ends of the brows slightly raised, a small closed crooked smile he is trying to hold back; awkward, a little sorry. Same hair, face and grey T-shirt in all three drawings. No blush, no sweat drop, no glasses, no beard, no earrings, no watch, no phone, no bag, no text, no labels, no logo.",
+   "note": "the friend, body and two faces",
+   "out": "projects/reel18-ghungroo/board/frames/S0-friend.png"
+  },
+  {
+   "id": "S0-sourabh-controller",
+   "refs": [
+    "projects/thoda-waqt-hi/board/frames/S0-lead.png"
+   ],
+   "prompt": "Vertical 9:16 character sheet for a flat clean TV-anime film, plain light warm-grey background. The attached picture is the APPROVED character: copy him exactly and change nothing about his look: same face, same spiky black hair shape and parting, same warm brown skin, same thick straight brows, same eyes (the eye on PICTURE-LEFT is GOLD, the eye on PICTURE-RIGHT is DARK BROWN, in every drawing), same average build, same loose navy T-shirt with mustard-yellow round collar and mustard sleeve cuffs, same black knee-length shorts, same white flip-flops. Clearly an adult of about 20. Same drawing style as the attachment: clean dark outlines, flat cel colours. LAYOUT: LEFT HALF of the sheet: one full-body front view, complete from hair to toes with a small margin above and below, same proportions as the attachment, standing upright and still on both feet, calm closed mouth. His RIGHT arm (picture-left) is bent at the elbow and that hand holds a plain matte-black game controller in front of his stomach: the hand is wrapped round one grip of the controller, four fingers behind the grip and the thumb resting on top, and the controller's front with two small thumbsticks and a few plain black buttons is tilted up and toward us; whole controller visible, true size, about as wide as one and a half hands. His LEFT arm (picture-right) hangs loose at his side, hand empty. Five fingers on each hand, five toes on each foot. The controller has NO logo, NO letters, NO symbols, NO coloured buttons, NO lights, NO cable. RIGHT HALF: two head-and-shoulders drawings of him one above the other, same size, clear space between them. TOP RIGHT, embarrassed glance: head almost facing us, both irises turned to PICTURE-RIGHT looking sideways at someone beside him, inner ends of the brows raised a little and drawn together, lips pressed and pulled slightly to one side, soft flat red blush across both cheeks and the ears; he wishes the floor would swallow him, not angry. BOTTOM RIGHT, embarrassed and sharp: facing slightly picture-left, both eyes looking to picture-left, brows drawn together and only a little lowered with a small crease between them, mouth open mid-word, small and tense with a little of the upper teeth, soft flat red blush across both cheeks and the ears, chin pulled in; ashamed and snapping quietly, not shouting, not furious, no veins. The gold and brown eyes must both be clearly visible in both faces. No sweat drop, no glow, no text, no labels.",
+   "note": "approved Sourabh with controller, two faces",
+   "out": "projects/reel18-ghungroo/board/frames/S0-sourabh-controller.png"
+  },
+  {
+   "id": "S0-room-door-open",
+   "refs": [
+    "projects/reel18-ghungroo/board/frames/S0-mummy-room.png"
+   ],
+   "prompt": "Edit the attached picture. It is an approved film background: a bedroom at night. Keep the camera, framing, bed, pillows, folded blanket, towel, slippers, bedside table, lamp, steel glass, wall, wall mark, skirting, door FRAME, floor tiles, chipped tile, colours, light and drawing style exactly as they are, same place and same size. Change ONLY the door: it is now OPEN, swung INTO this room, toward the camera. The hinges are on the door's RIGHT side: the leaf stays attached to the RIGHT jamb of the frame and its free edge has swung toward us, so the leaf stands almost at a right angle to the wall at the right edge of the picture, seen strongly foreshortened as a narrow tall slab, its near free edge taller and lower than its hinged edge, its bottom just above the floor tiles in front of the wall. We see a narrow strip of its four-panel face, with the steel lever handle close to the NEAR FREE edge at the same height as before. No hinges on the free edge. The leaf fits fully inside the picture or is just touched by the right edge. The doorway itself is now completely clear and open across its full width: through it we see the corridor of the same house, LIT: a plain cream wall a little over a metre behind the doorway in warm even light, grey-brown skirting along its bottom, the same pinkish-beige floor tiles continuing through the doorway at the same level with no step. A soft strip of the corridor's light falls through the doorway onto the bedroom floor just in front of it. No people, no shadows of people, no furniture or pictures in the corridor, no text.",
+   "note": "room master with the door open",
+   "out": "projects/reel18-ghungroo/board/frames/S0-room-door-open.png"
+  }
+ ]
+}

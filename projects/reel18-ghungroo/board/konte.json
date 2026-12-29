@@ -1,0 +1,330 @@
+{
+ "title": "Reel 18 Ghungroo",
+ "fps": 30,
+ "note": "Hook 'Is umar mein': characters and places. Lines: HOOK-LOCKED.md. Shots: director/HOOK-V4.md. Old hook cuts: konte-old-hook.json (not in use).",
+ "cuts": [
+  {
+   "id": "S0-REF",
+   "refs": true,
+   "secs": 0,
+   "panels": [
+    {
+     "img": "frames/S0-ghungroo.png",
+     "name": "The ghungroo",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S1"
+     ],
+     "note": "A pair: small brass bells in close rows, hand-knotted on thick off-white cotton cord, a little worn."
+    },
+    {
+     "img": "frames/S0-mummy-dance-b.png",
+     "name": "Mummy, dance look, older",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S1"
+     ],
+     "note": "Round 2: a clear adult of 40 to 45, five rows of bells, heavier crouch."
+    },
+    {
+     "img": "frames/S0-mummy-faces-b.png",
+     "name": "Mummy, five faces, stronger",
+     "kind": "character",
+     "aspect": "16:9",
+     "scenes": [
+      "S1"
+     ],
+     "note": "Round 2: joy, caught, shame, laughing along, alone. Older, further apart, clean wet eyes."
+    },
+    {
+     "img": "frames/S0-mummy-room.png",
+     "name": "Mummy's room, night",
+     "kind": "place",
+     "aspect": "9:16",
+     "scenes": [
+      "S1"
+     ],
+     "note": "Her bedroom, nobody in it. Same house as the passage. Clear floor to dance."
+    },
+    {
+     "img": "frames/S0-friend.png",
+     "name": "The friend",
+     "kind": "character",
+     "aspect": "9:16",
+     "scenes": [
+      "S1"
+     ],
+     "note": "About 20, plain grey T-shirt, jeans, flip-flops. Surprised laugh; sheepish smile looking down."
+    },
+    {
+     "img": "frames/S0-sourabh-controller.png",
+     "name": "Sourabh with controller",
+     "kind": "character",
+     "aspect": "9:16",
+     "scenes": [
+      "S1"
+     ],
+     "note": "Approved Sourabh, unchanged. Embarrassed glance sideways; embarrassed and sharp."
+    },
+    {
+     "img": "frames/S0-room-door-open.png",
+     "name": "Mummy's room, door open",
+     "kind": "place",
+     "aspect": "9:16",
+     "scenes": [
+      "S1"
+     ],
+     "note": "Same room and camera. Door opens into the room, hinges right, lit corridor behind."
+    },
+    {
+     "img": "frames/S0-room-floor.png",
+     "name": "Mummy's room, from the floor",
+     "kind": "place",
+     "aspect": "9:16",
+     "scenes": [
+      "S1"
+     ],
+     "note": "Same room from floor height, facing the open door."
+    }
+   ]
+  },
+  {
+   "id": "H1-A",
+   "scene": "Scene 1",
+   "secs": 2.4,
+   "panels": [
+    {
+     "img": "frames/H1-A1.png",
+     "note": "Step 1: right foot lifted, eyes closed, door shut."
+    },
+    {
+     "img": "frames/H1-A2.png",
+     "note": "Step 2: arms and feet changed over."
+    },
+    {
+     "img": "frames/H1-A3.png",
+     "note": "Third step starts. Door open: friend laughs at her, Sourabh glances at him, red."
+    },
+    {
+     "img": "frames/H1-A4.png",
+     "note": "She freezes mid-step: eyes wide, smile gone from her lips."
+    }
+   ],
+   "action": "Two real steps, then caught.",
+   "camera": "Wide, locked. Mummy left, door right. Layers and in-betweens: H1-BOYS-MAP.md.",
+   "dialogue": [
+    "SOURABH: Mummy!"
+   ],
+   "sound": "Bells; handle 0.9; laugh; bells dead 1.8."
+  },
+  {
+   "id": "H1-C",
+   "scene": "Scene 1",
+   "secs": 1.2,
+   "panels": [
+    {
+     "img": "frames/H1-C1.png",
+     "note": "Sourabh looks at the friend; friend holds in a laugh."
+    },
+    {
+     "img": "frames/H1-C1-friend2.png",
+     "note": "Same, the laugh slips out."
+    },
+    {
+     "img": "frames/H1-C2.png",
+     "note": "Eyes on her, scolding. Mouth closed."
+    },
+    {
+     "img": "frames/H1-C2-small.png",
+     "note": "Mouth small (ee)."
+    },
+    {
+     "img": "frames/H1-C2-wide.png",
+     "note": "Mouth wide (aa)."
+    },
+    {
+     "img": "frames/H1-C2-round.png",
+     "note": "Mouth round (o)."
+    },
+    {
+     "img": "frames/H1-C2-friend2.png",
+     "note": "Mouth closed, the friend's laugh slips out."
+    }
+   ],
+   "action": "Ashamed in front of his friend, he scolds her.",
+   "camera": "Beside her, eye height, boys chest up; her blurred shoulder at left.",
+   "dialogue": [
+    "SOURABH: Yeh kya kar rahi ho?"
+   ],
+   "sound": "Room tone."
+  },
+  {
+   "id": "H1-B",
+   "scene": "Scene 1",
+   "secs": 3.4,
+   "panels": [
+    {
+     "img": "frames/H1-B1.png",
+     "note": "Shock: eyes wide, lips parted."
+    },
+    {
+     "img": "frames/H1-B1-2a.png",
+     "note": "In-between 1, shock to hurt."
+    },
+    {
+     "img": "frames/H1-B1-2b.png",
+     "note": "In-between 2, shock to hurt."
+    },
+    {
+     "img": "frames/H1-B2.png",
+     "note": "Hurt: wet eyes, inner brows up, corners down."
+    }
+   ],
+   "action": "She stands frozen, then it turns to hurt. Held in silence.",
+   "camera": "Her face, eye level, very slow push. One locked head.",
+   "dialogue": [
+    "SOURABH (off screen): Is umar mein? Sharam nahi aati?"
+   ],
+   "sound": "Silence, then the first note about 0.5 s after his last word."
+  },
+  {
+   "id": "H1-B2x",
+   "scene": "Scene 1",
+   "secs": 3.5,
+   "panels": [
+    {
+     "img": "frames/H1-B2-3.png",
+     "note": "Eyes dropping."
+    },
+    {
+     "img": "frames/H1-B3-blink-half.png",
+     "note": "Blink, half."
+    },
+    {
+     "img": "frames/H1-B3-blink-shut.png",
+     "note": "Blink, shut."
+    },
+    {
+     "img": "frames/H1-B3.png",
+     "note": "The small smile that fails. Closed mouth."
+    },
+    {
+     "img": "frames/H1-B3-m-small.png",
+     "note": "Mouth: small."
+    },
+    {
+     "img": "frames/H1-B3-m-round.png",
+     "note": "Mouth: round."
+    },
+    {
+     "img": "frames/H1-B3-m-wide.png",
+     "note": "Mouth: wide-small."
+    }
+   ],
+   "action": "Her eyes drop, a small smile fails, she speaks.",
+   "camera": "Same shot as H1-B, the push goes on.",
+   "dialogue": [
+    "MUMMY: Woh... bas aise hi, beta."
+   ],
+   "sound": "Music very low under her."
+  },
+  {
+   "id": "H1-D",
+   "scene": "Scene 1",
+   "secs": 2.6,
+   "panels": [
+    {
+     "img": "frames/H1-D1.png",
+     "note": "Hem above the bells. Boys outside, walking off."
+    },
+    {
+     "img": "frames/H1-D1-2a.png",
+     "note": "Next step, his arm down."
+    },
+    {
+     "img": "frames/H1-D1-2b.png",
+     "note": "Hem halfway. Friend gone, Sourabh leaving."
+    },
+    {
+     "img": "frames/H1-D1-2c.png",
+     "note": "Empty corridor, door starts to close."
+    },
+    {
+     "img": "frames/H1-D2.png",
+     "note": "Door half shut, empty lit gap."
+    },
+    {
+     "img": "frames/H1-D2-3a.png",
+     "note": "Hem covers the bells, door almost shut."
+    },
+    {
+     "img": "frames/H1-D3.png",
+     "note": "Door shut, a thin line of light."
+    }
+   ],
+   "action": "She crouches and pulls the hem down over the bells while the boys leave.",
+   "camera": "Floor height, locked.",
+   "dialogue": [
+    "SOURABH: Chal yaar, game laga."
+   ],
+   "sound": "Both laugh, walking away; thud."
+  },
+  {
+   "id": "H1-E",
+   "scene": "Scene 1",
+   "secs": 5.0,
+   "panels": [
+    {
+     "img": "frames/H1-E1.png",
+     "note": "A loose cord slips through her fingers; both ghungroo seen."
+    },
+    {
+     "img": "frames/H1-E1-2a.png",
+     "note": "The cord's end leaves her fingers."
+    },
+    {
+     "img": "frames/H1-E1-2b.png",
+     "note": "Cord fallen, hand coming down."
+    },
+    {
+     "img": "frames/H1-E1-2c.png",
+     "note": "Both hands take the bells."
+    },
+    {
+     "img": "frames/H1-E1-2d.png",
+     "note": "Fingers closing."
+    },
+    {
+     "img": "frames/H1-E2.png",
+     "note": "Fists closed on both ghungroo."
+    },
+    {
+     "img": "frames/H1-E2-blink-half.png",
+     "note": "Blink, half."
+    },
+    {
+     "img": "frames/H1-E2-blink-shut.png",
+     "note": "Blink, shut."
+    },
+    {
+     "img": "frames/H1-E2-tear1.png",
+     "note": "Tear at the lid."
+    },
+    {
+     "img": "frames/H1-E2-tear2.png",
+     "note": "Tear on the cheek."
+    },
+    {
+     "img": "frames/H1-E2-tear3.png",
+     "note": "Tear low on the cheek."
+    }
+   ],
+   "action": "Alone by the bed, she holds the bells silent.",
+   "camera": "Opens tight on her hands, slow pull back to her bowed face.",
+   "dialogue": [],
+   "sound": "Last tick, laughter fades, music carries on."
+  }
+ ]
+}

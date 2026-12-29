@@ -1,0 +1,33 @@
+{
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "03a-3",
+   "resume": "01a2b703-1946-7d20-a78e-8665d65d44d5",
+   "edit_last": 1,
+   "out": "/private/tmp/claude-501/s/842266808976/scratchpad/s1/03a-3.png",
+   "prompt": "Edit the last picture. Keep everything exactly as it is: framing, head, hair, braid, jewellery, clothes, background, light, outlines, colours. Change ONLY the eyes, eyebrows and mouth. EYES: both irises move back towards the middle of the eyes so she looks almost at us, at a point just beside the camera on the picture-left side, not into the lens; eyes open, still, fixed, normal adult size, upper lids just touching the irises; remove the lines under the eyes. EYEBROWS: inner ends lifted a little, a small worried tilt, not raised high. MOUTH: her smile has just stopped: lips parted by one small thin dark line, no teeth, mouth corners only a trace up, cheeks relaxed. She has been caught doing something private. Not surprise, not a smirk, not suspicion. Eyes dry, no tears, no blush, no text."
+  },
+  {
+   "id": "01b-1",
+   "prompt": "Final colour frame of a flat clean TV-anime film, portrait 9:16: clean dark outlines, flat cel colour with one or two shade tones, simplified background, never painterly or photo-real. No text. Image 1 is the approved close shot of this film: copy the SAME woman (about 42), her face, hair, braid, grey temples, jewellery, clothes, colours, night light and drawing style. Image 2 shows her full body, saree tucked at the waist and build. Image 3 is her bedroom at night: use it as the background exactly, same wall, lit lamp on the bedside table at the left with the end of the wooden bed, brown four-panel door at the right, slightly soft. Draw her from the top of the head down to the upper thighs, standing in the middle of the room, camera at her eye level, facing us with her body turned very slightly to picture-left. Head top about 17 percent from the top edge, eyes about 28 percent, waist about 66 percent. She stands a little right of the centre so that her whole open arm with every fingertip fits inside the picture at the left with a margin. DANCE POSE, quiet and private, with the ease of a woman trained in Kathak long ago: shoulders low and level, long neck. Her RIGHT arm (picture-left) has opened outward from the chest: soft bent elbow, forearm rising outward, wrist at shoulder height, palm turned out towards us, thumb and four long relaxed fingers gently fanned. Her LEFT hand (picture-right) stays in front of the middle of her chest, elbow lifted out to the side, palm facing in to her body, thumb and four fingers visible. One thin gold bangle on each wrist. Face: both eyes softly closed in smooth downward curves, brows relaxed, a small private closed-mouth smile, both corners up, head tilted a very little. Eyes dry, no blush. Braid in front of her right shoulder (picture-left). Saree end tucked at the waist. No ankle bells in frame, no keys, no other person.",
+   "refs": [
+    "/private/tmp/claude-501/s/842266808976/scratchpad/s1/03a-1.png",
+    "/private/tmp/claude-501/s/842266808976/scratchpad/s1/m-stand.png",
+    "projects/reel18-ghungroo/board/frames/S0-mummy-room.png"
+   ],
+   "out": "/private/tmp/claude-501/s/842266808976/scratchpad/s1/01b-1.png"
+  },
+  {
+   "id": "02-1",
+   "prompt": "Edit image 1. Keep the picture EXACTLY as it is: camera, framing, both feet and shins, toes, saree and hem, floor tiles, joints, chipped corner, skirting, wall, bed, light, shadows, outlines and colours. Change ONLY this: add ghungroo, classical dancer's ankle bells, on BOTH legs. On each leg a thick off-white cotton cord is wound round the bare shin from just above the ankle bone up towards the hem, carrying round brass bells with small slits, exactly like image 2, in exactly FIVE rows one above the other; count them from the top on the near leg: one, two, three, four, five; and the same five rows on the far leg, which is a little softer. Thin cord just visible between rows, no white band, skin visible between the top row and the hem and at the ankle bone. The near foot has just struck the floor flat: the bells are swinging, the bells on the outer edges fly out a little from the leg to both sides at slightly different angles, and one or two hang tilted. No motion lines, no sparkles, no text.",
+   "refs": [
+    "/private/tmp/claude-501/s/842266808976/scratchpad/s1/foot-1.png",
+    "projects/reel18-ghungroo/board/frames/S0-ghungroo.png"
+   ],
+   "out": "/private/tmp/claude-501/s/842266808976/scratchpad/s1/02-1.png"
+  }
+ ]
+}

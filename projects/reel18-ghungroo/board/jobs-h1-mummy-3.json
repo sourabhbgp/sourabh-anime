@@ -1,0 +1,79 @@
+{
+ "board": "projects/reel18-ghungroo/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "D1sq",
+   "refs": [
+    "projects/reel18-ghungroo/board/frames/S0-room-floor.png",
+    "projects/reel18-ghungroo/media/h1-mummy/ref-crouch.png",
+    "projects/reel18-ghungroo/media/h1-mummy/D1hem-raw.png"
+   ],
+   "out": "projects/reel18-ghungroo/media/h1-mummy/D1sq-raw.png",
+   "prompt": "Final colour frame of a flat clean TV-anime film, portrait 9:16: clean thin dark outlines, flat cel colour with one or two shade tones, never painterly or photo-real. No text, no logos, no borders. Image 1 is the approved empty room from floor height: keep this exact picture, same camera, every line of the room, the open EMPTY doorway and open door leaf in the same place. Add ONE person: the woman of image 2, crouching exactly in that approved deep crouch, seen from the front, near to the camera in the LEFT part of the picture, between 1 and 62 percent of the width, never in front of the doorway frame. Image 3 is only for the look of the feet and bells; its standing pose and long arms are WRONG, do not copy them. She squats low, knees bent up in front of her and close together. The TOP EDGE OF THE PICTURE CUTS HER AT THE CHEST: her neck, head and face are outside the picture, nothing of the face is visible; only the tip of her dark braid may hang in from the top. Her two sage green knees are at about 35 percent of the picture height. Her two bare feet stand flat on the tiles, close together, toes toward us, soles at about 82 percent of the height, five toes each, big toes on the inner sides. Round each ankle a ghungroo of five close rows of small brass bells on cream cord, both completely uncovered from top row to bottom row. The saree is drawn over her knees and its cloth hangs down in front of her shins like a curtain, with the broad yellow border at its lowest edge ending JUST ABOVE the top row of bells, one continuous yellow hem across both shins. Her arms come down on the outer sides of her knees, elbows bent at knee height, upper arms going up out of the picture, yellow blouse sleeve edges may show at the very top. Forearms SHORT and natural as in image 2, a forearm only about one and a half times the length of her hand. Each hand holds the YELLOW HEM ITSELF at its lowest edge, one hand at the left end, one at the right end: thumb in front on the yellow cloth, four fingers curled behind it, just beginning to pull it down. One thin gold bangle on each wrist. Exactly two hands with five fingers, two feet, one person. No other people."
+  },
+  {
+   "id": "B3v2",
+   "refs": [
+    "projects/reel18-ghungroo/media/h1-mummy/B2-raw.png",
+    "projects/reel18-ghungroo/media/h1-mummy/B-door.png"
+   ],
+   "out": "projects/reel18-ghungroo/media/h1-mummy/B3v2-raw.png",
+   "prompt": "Edit image 1. Keep everything exactly as it is, line for line, including the strongly raised inner eyebrows and creases. Change ONLY the eyes and the mouth. EYES: she has dropped her gaze DOWN toward the floor in front of her: upper lids lowered about halfway, both dark irises sit low in the eye, touching the lower lid, looking down, not sideways, still clearly visible; wet, a thin bright line of water along each lower lid, no tear fallen. MOUTH: closed lips trying a very small smile that fails: narrow, about as wide as the mouth now, the lips pressed, the two corners turned up only a tiny bit, chin still tight. Not a smirk, not one-sided, no teeth, not wide, no cheerful cheeks. She must read as a hurt mother pretending it is nothing. No red rims, no blush, cheeks dry. Image 2 only shows the same head for reference."
+  },
+  {
+   "id": "SH1",
+   "refs": [
+    "projects/reel18-ghungroo/media/h1-mummy/B1-raw.png",
+    "projects/reel18-ghungroo/media/h1-mummy/B2-raw.png"
+   ],
+   "out": "projects/reel18-ghungroo/media/h1-mummy/SH1-raw.png",
+   "prompt": "Image 1 is the first key drawing (shock) and image 2 the last key drawing (hurt) of one slow face change with the head locked. Draw the in-between drawing ONE THIRD of the way from image 1 to image 2. Edit image 1, keep everything identical line for line, change only eyes, eyebrows and mouth: the upper lids have come down a little from the wide stare, the dark irises in the same place, the first small gleam of water on the lower lids; the inner ends of the brows start to rise and draw together; the lips are closing, only a thin dark gap left. No tear, no red, no blush."
+  },
+  {
+   "id": "SH2",
+   "refs": [
+    "projects/reel18-ghungroo/media/h1-mummy/B2-raw.png",
+    "projects/reel18-ghungroo/media/h1-mummy/B1-raw.png"
+   ],
+   "out": "projects/reel18-ghungroo/media/h1-mummy/SH2-raw.png",
+   "prompt": "Image 2 is the first key drawing (shock) and image 1 the last key drawing (hurt) of one slow face change with the head locked. Draw the in-between drawing TWO THIRDS of the way from image 2 to image 1. Edit image 1, keep everything identical line for line, change only eyes, eyebrows and mouth: eyes a little wider open than in image 1, irises in the same place, a thinner line of water on the lower lids; the brows a little less slanted than in image 1; lips just closed, corners straight to slightly down, not yet pulled down. No tear, no red, no blush."
+  },
+  {
+   "id": "E2",
+   "refs": [
+    "projects/reel18-ghungroo/media/h1-mummy/E1-raw.png",
+    "projects/reel18-ghungroo/board/frames/S0-ghungroo.png",
+    "projects/reel18-ghungroo/board/frames/S1-04.png"
+   ],
+   "out": "projects/reel18-ghungroo/media/h1-mummy/E2-raw.png",
+   "prompt": "Edit image 1. Keep everything exactly as it is, line for line: framing, head, face, hair, braid, necklace, saree, blouse sleeves, both upper arms and elbows, knees, bed, table, lamp, floor. Change ONLY her two hands, forearms and the ghungroo: she now holds the bells SILENT. Both fists are closed tight, side by side in front of the lower chest just above her knees, at about 60 to 70 percent of the picture height, each fist squeezing one whole ghungroo coil: picture-left fist round one bundle, picture-right fist round the other, the two bundles pressed against each other. Clearly TWO bundles: brass bells and cream cord bulge out above and below each fist and between the fingers. Backs of the fingers toward us, four fingers curled over the bells on each hand, thumb across them, knuckles tight. The two loose cream cord ends with knotted tassels hang limp below the fists over the knees. Natural hand size as in image 1, forearms joined naturally to the same elbows, one thin gold bangle on each wrist. Exactly two hands, five fingers each. The braid lies unbroken behind the hands."
+  },
+  {
+   "id": "E-half",
+   "refs": [
+    "projects/reel18-ghungroo/media/h1-mummy/E-face.png"
+   ],
+   "out": "projects/reel18-ghungroo/media/h1-mummy/E-half-raw.png",
+   "prompt": "Edit image 1, a close view of a woman of about 45 looking down. Keep everything exactly as it is, line for line: framing, head, hair, bindi, nose, mouth, eyebrows, jewellery, background, colours. Change ONLY the eyes: the middle of one slow blink: both upper lids and lashes lowered so that only a narrow slit of the dark irises is left above the lower lids; the thin bright line of water still on the lower lids. No tear, no red, no blush."
+  },
+  {
+   "id": "E-shut",
+   "refs": [
+    "projects/reel18-ghungroo/media/h1-mummy/E-face.png"
+   ],
+   "out": "projects/reel18-ghungroo/media/h1-mummy/E-shut-raw.png",
+   "prompt": "Edit image 1, a close view of a woman of about 45 looking down. Keep everything exactly as it is, line for line: framing, head, hair, bindi, nose, mouth, eyebrows, jewellery, background, colours. Change ONLY the eyes: both eyes softly fully CLOSED in a slow blink: one dark downward curved lash line each at the height of the lower lid, smooth lid above, a tiny wet gleam along the lash line. Not squeezed. No tear, no red, no blush."
+  },
+  {
+   "id": "boys2",
+   "refs": [
+    "projects/reel18-ghungroo/media/h1-mummy/boys1-raw.png"
+   ],
+   "out": "projects/reel18-ghungroo/media/h1-mummy/boys2-raw.png",
+   "prompt": "Edit image 1. Keep the background, the door, both heads, both backs and clothes in the same place and size. Next drawing of the same walk toward picture-left, half a step later: change ONLY the legs and Sourabh's right arm. Each young man's other leg is now forward: the leg that was behind passes and steps ahead to picture-left, the other heel lifts behind. Sourabh's right arm has come down and hangs naturally by his side, nothing near the door. Same white flip-flops, blue jeans, black shorts, soles on the same floor line. Each has exactly two legs."
+  }
+ ]
+}

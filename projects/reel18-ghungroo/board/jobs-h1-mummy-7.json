@@ -1,0 +1,18 @@
+{
+ "board": "projects/reel18-ghungroo/board",
+ "defaults": {
+  "aspect": "9:16"
+ },
+ "jobs": [
+  {
+   "id": "boys3t",
+   "refs": [
+    "projects/reel18-ghungroo/media/h1-mummy/boys1t.png",
+    "projects/reel18-ghungroo/media/h1-mummy/boys2t.png"
+   ],
+   "transparent": true,
+   "out": "projects/reel18-ghungroo/media/h1-mummy/boys3t.png",
+   "prompt": "Edit image 1, a cut-out of two young men walking away on a transparent background. Keep everything exactly the same, same size, same place in the picture, line for line: heads, backs, clothes, all four legs, flip-flops. Change ONLY the right arm of the one in the navy T-shirt (picture-right): it no longer reaches out, it hangs down naturally by his side, slightly bent, hand relaxed next to his black shorts, as in image 2. Fully transparent background, no shadow."
+  }
+ ]
+}
