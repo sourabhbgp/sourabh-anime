@@ -98,3 +98,4 @@ Shared engine: someone who loves the family asks for something tiny, is told "la
 - **Achaar** (my pick): a pickle jar smashes, Papa kneels and eats a piece off the floor; flashback: the last jar Mummy ever made, everyone taking less each day.
 - **Haath**: he taught his little sister never to let go of his hand on the road; one morning, on his phone, he sends her alone. A brake screeches, cut. Risk: a child's death soon after Kitne aaye.
 - **Ek photo**: no photo of Mummy for the frame; her phone is full of crooked selfies with him asleep or studying behind her.
+- **Parents fighting, from the small child's side** (HIS idea, 2027-01-02; the three above are not it). He rejected two quick plots ("Ab nahi karunga", "Papa ko mat batana") and asked for deep psychology research first: `docs/research/parents-fighting-2027-01-02/` (A child now, B adult he becomes, C India, D own words). Story not chosen yet.
