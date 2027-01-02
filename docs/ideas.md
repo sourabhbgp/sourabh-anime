@@ -92,3 +92,9 @@ His Mac (M5, 16 GB) cannot run the big open models at a useful speed. Plus stays
 - "Sorry Papa" (critic 6): typed and deleted each night; sent at last, it rings in the drawer. Fix: make clear why the phone is there.
 - "Nahaya?" (critic 6): winter fake-bath comedy, fastest to make.
 - "Pakda hai na?" (critic 5): cycling, then a hospital; too much to draw in two days.
+
+## Very sad stories (2027-01-02, Sourabh: "too emotional, make people cry", like the three 30M+ reels; shown, no pick yet)
+Shared engine: someone who loves the family asks for something tiny, is told "later" kindly, and then it can never be given. About 90 s.
+- **Achaar** (my pick): a pickle jar smashes, Papa kneels and eats a piece off the floor; flashback: the last jar Mummy ever made, everyone taking less each day.
+- **Haath**: he taught his little sister never to let go of his hand on the road; one morning, on his phone, he sends her alone. A brake screeches, cut. Risk: a child's death soon after Kitne aaye.
+- **Ek photo**: no photo of Mummy for the frame; her phone is full of crooked selfies with him asleep or studying behind her.
