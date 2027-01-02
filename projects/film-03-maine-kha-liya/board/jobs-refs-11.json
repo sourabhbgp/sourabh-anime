@@ -1,0 +1,26 @@
+{
+ "board": "projects/film-03-maine-kha-liya/board",
+ "jobs": [
+  {
+   "id": "S0-yard-top",
+   "aspect": "16:9",
+   "out": "projects/film-03-maine-kha-liya/board/frames/S0-yard-top.png",
+   "refs": [
+    "projects/film-03-maine-kha-liya/board/src/yard-top-base.png",
+    "projects/film-03-maine-kha-liya/board/frames/S0-door.png"
+   ],
+   "note": "Straight down (camera T2), same objects in the same places.",
+   "prompt": "Image 1 is an unfinished background for a flat clean TV-anime film: a hut's yard seen from EXACTLY straight above, camera pointing vertically down like a map. Finish it. Keep the thatch roof, plinth strip, swept earth with broom marks, grey stone with its shadow, and all their positions, sizes, colours and line style exactly as they are. Image 2 shows the same place from the side, only so you know the objects' colours; do not copy its viewpoint. ADD: (1) THE FIELDS: the plain flat areas at the top, right and bottom are harvested rice fields, seen from high above: thin close parallel rows of short dry straw drawn as fine broken pale-yellow dashes and tiny irregular strokes running left to right, like a woven texture on pale earth, low contrast, fading into soft white mist toward the right edge. No separate plants, NO flowers, NO stars, NO round shapes. A soft uneven edge between field and yard. (2) THE PATH: at the yard's lower right corner one narrow band of bare earth, as wide as the plinth strip, leaves the yard and runs straight to the right edge through the field. (3) THE STOVE, centred 40 percent from the left and 35 percent from the top, about 130 pixels across: a horseshoe of thick grey-brown mud seen from above, its OPENING FACING LEFT toward the plinth, three thin firewood sticks lying in the opening and pointing left, small orange glow; on it a round blackened clay pot seen from straight above: a wide dark round shoulder, a lighter rim ring, a dark mouth, all concentric. (4) A wooden LADLE lying flat on the earth just below the stove. (5) THE FOOD BUNDLE to the lower right of the stove, about 75 pixels across: soft crumpled undyed off-white cloth gathered and tied, seen from above: lumpy irregular outline, a small knot in the middle with four loose cloth corners flopping outward, soft folds; clearly cloth, not a plate, not a flower. (6) Soft shadows falling to the left. A faint small wisp of steam over the pot. No people, no text."
+  },
+  {
+   "id": "S0-yard",
+   "aspect": "16:9",
+   "out": "projects/film-03-maine-kha-liya/board/frames/S0-yard.png",
+   "refs": [
+    "projects/film-03-maine-kha-liya/board/src/yard-v2c.png"
+   ],
+   "note": "Wide at adult height, from the south. Home, stove, stone, path, palm.",
+   "prompt": "Edit image 1, an empty background for a flat clean TV-anime film. Keep the camera, hut, thatch, doorway, plinth, path, palm, field, stone, mist, sky, smoke, light, colours and line style exactly as they are. Change ONLY the small group at the stove: (1) the mud stove is turned a quarter turn: its fire opening now faces LEFT, toward the plinth and the hut, so from our side we see its closed smooth rounded mud side, with only a small warm orange glow and the ends of two or three firewood sticks poking out at its LEFT edge; no fire opening on the front. The same black clay pot stands on it in the same place. (2) The ladle leans on the stove's front right as now. (3) The same tied off-white cloth bundle stands a little nearer to us and to the right of the stove, on the earth. No people, no text."
+  }
+ ]
+}

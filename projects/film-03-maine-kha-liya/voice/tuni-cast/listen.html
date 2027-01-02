@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tuni's voice</title>
+<style>:root{color-scheme:light}body{margin:0;background:#fff;color:#222;font:19px/1.5 system-ui,sans-serif}main{max-width:640px;margin:0 auto;padding:40px 20px}h1{font-size:30px;margin:0 0 6px}h2{font-size:24px;margin:0}p{margin:6px 0 14px}section{border-top:1px solid #ddd;padding:22px 0}audio{width:100%}ol{margin:6px 0 24px;padding-left:24px}</style></head><body><main>
+<h1>Tuni's voice</h1><p>Three voices, the same five lines. Which one is Tuni?</p>
+<ol><li>Nahin!</li><li>Babuji... mishri laoge?</li><li>Khaali hai.</li><li>Maine kha liya.</li><li>Babuji! Bada wala laana!</li></ol>
+<section><h2>A</h2><p>The slowest of the three. She takes her time over the mishri question.</p><audio controls preload="metadata" src="A.mp3"></audio></section>
+<section><h2>B</h2><p>The quickest. Her "Nahin!" is short, and "Khaali hai" is the lowest and plainest.</p><audio controls preload="metadata" src="B.mp3"></audio></section>
+<section><h2>C</h2><p>A long, drawn out "Nahin!", rougher than the other two.</p><audio controls preload="metadata" src="C.mp3"></audio></section>
+</main><script>const a=[...document.querySelectorAll('audio')];a.forEach(x=>x.onplay=()=>a.forEach(y=>y!==x&&y.pause()))</script></body></html>

@@ -1,0 +1,14 @@
+{
+ "board": "projects/film-03-maine-kha-liya/board",
+ "jobs": [
+  {
+   "id": "S0-village-stove",
+   "aspect": "16:9",
+   "out": "projects/film-03-maine-kha-liya/board/src/village-stove.png",
+   "refs": [
+    "projects/film-03-maine-kha-liya/board/src/r2a/S0-village.png"
+   ],
+   "prompt": "Edit image 1, a wide background picture of a village for a flat clean TV-anime film. Change ONLY the small black mud stove in the yard at the lower left of the picture: turn it a quarter turn so its fire opening faces LEFT toward the hut; from here we see its closed smooth sooty mud side, only a small warm orange glow and two stick ends at its left edge. Pot, ladle, bundle, smoke stay. Everything else in the whole picture stays exactly the same: people, huts, trees, pond, animals, light, framing. No text."
+  }
+ ]
+}

@@ -86,3 +86,9 @@ five or six S8 edits, side by side with the ChatGPT art: (1) OpenAI API `gpt-ima
 limit (about $0.02 to $0.03 an image; gpt-image-2 medium about $0.07 with references, high about $0.19); (2) Qwen-Image-Edit
 (Apache 2.0) on a rented GPU for one hour (about $0.40 to $1 an hour), maybe with a LoRA trained on our ~230 panels.
 His Mac (M5, 16 GB) cannot run the big open models at a useful speed. Plus stays the default until a test wins.
+
+## Quick reels, 1 to 2 days (2027-01-02, film 03 paused; shown to Sourabh, no pick yet)
+- **"Ek minute haath do"** (my pick, critic 8/10 before the strengthening): Mummy knits his sweater and needs his arm for a minute to measure the sleeve; he keeps pulling it away. Next winter: the sweater with one sleeve missing, needles still in it.
+- "Sorry Papa" (critic 6): typed and deleted each night; sent at last, it rings in the drawer. Fix: make clear why the phone is there.
+- "Nahaya?" (critic 6): winter fake-bath comedy, fastest to make.
+- "Pakda hai na?" (critic 5): cycling, then a hospital; too much to draw in two days.

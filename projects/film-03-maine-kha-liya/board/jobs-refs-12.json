@@ -1,0 +1,15 @@
+{
+ "board": "projects/film-03-maine-kha-liya/board",
+ "jobs": [
+  {
+   "id": "S0-yard-top",
+   "aspect": "16:9",
+   "out": "projects/film-03-maine-kha-liya/board/frames/S0-yard-top.png",
+   "refs": [
+    "projects/film-03-maine-kha-liya/board/src/yard-top-v4.png"
+   ],
+   "note": "Straight down (camera T2), same objects in the same places.",
+   "prompt": "Edit image 1, a flat clean TV-anime background: a hut's yard seen from exactly straight above. Keep the framing, thatch, plinth strip, stove, pot, sticks, ladle, grey stone, fields, path, mist, shadows, colours, line style and every object's exact position and size. Change ONLY two things: (1) THE SMALL WHITE BUNDLE right of the ladle: it now looks like a flower with petals, which is wrong. In the same place and size draw a lunch tied in a cloth, seen from above: one round soft lump of wrinkled undyed off-white cotton, irregular outline, many small creases running into one off-centre twisted knot, and only TWO short crumpled cloth ends lying loosely to one side. No petals, no symmetry. (2) THE BROOM MARKS on the swept earth: no diamond or pointed pattern, no centre whirl; instead natural overlapping wide curved fan strokes left by a hand broom, faint, a little irregular, running continuously over the whole yard up to the objects. No people, no text."
+  }
+ ]
+}
